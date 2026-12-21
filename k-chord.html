@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>K on a straight relation space</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* Layout: one quiet column. Ink and greys for the page; the only colours are the two relations, blue for a and red for b. */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3;
+  --curve: #dfe3e9; --held: #aab2bf; --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --a: #2a5cff; --b: #ff3228;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a;
+  --curve: #2a2f38; --held: #5a6270; --line: #6b7280; --on: #e9ebef; --on-fg: #111317; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a;
+  --curve: #2a2f38; --held: #5a6270; --line: #6b7280; --on: #e9ebef; --on-fg: #111317; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body);
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.lede { margin: 8px 0 0; max-width: 62ch; color: var(--muted); }
+.lede b { font-weight: 600; } .lede .ka { color: var(--a); } .lede .kb { color: var(--b); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: flex-end; }
+.finds { margin: -6px 0 0; font-size: 13px; color: var(--muted); overflow-wrap: anywhere; }
+.finds b { color: var(--fg); font-weight: 600; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl > span { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px 14px 10px; }
+#fig { width: 100%; min-width: 0; touch-action: pan-y; cursor: grab; user-select: none; -webkit-user-select: none; }
+#fig.held { cursor: grabbing; }
+#fig:focus-visible { outline: 2px solid var(--fg); outline-offset: 4px; border-radius: 4px; }
+#fig svg { display: block; width: 100%; }
+#fig text { font: 11px var(--body); fill: var(--muted); font-variant-numeric: tabular-nums; }
+.rowlab { font-size: 12px; color: var(--muted); margin: 6px 0 0; }
+.rowlab.top { margin: 0 0 8px; }
+.pic { display: flex; justify-content: center; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair); border-radius: 7px; padding: 9px 12px; cursor: pointer; }
+.about:hover { border-color: var(--line); } .about[aria-expanded="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.about:focus-visible, .x:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.pop { box-sizing: border-box; position: fixed; top: 16px; right: 16px; bottom: 16px; width: min(460px, calc(100vw - 32px)); overflow-y: auto; z-index: 10; background: var(--panel);
+  border: 1px solid var(--hair); border-radius: 12px; padding: 14px 18px 18px; box-shadow: 0 12px 40px rgba(0, 0, 0, 0.22); display: flex; flex-direction: column; gap: 18px; }
+.pop[hidden] { display: none; }
+.pophead { display: flex; align-items: center; justify-content: space-between; position: sticky; top: -14px; background: var(--panel); margin: -14px 0 0; padding: 14px 0 6px; }
+.pophead h2 { font: 600 18px/1.2 var(--display); margin: 0; }
+.x { font: 400 22px/1 var(--body); color: var(--fg); background: none; border: 1px solid var(--hair); border-radius: 7px; width: 34px; height: 34px; cursor: pointer; }
+.pop .lede { margin: 0; }
+@media (max-width: 560px) { .pop { top: 8px; right: 8px; bottom: 8px; width: calc(100vw - 16px); } }
+.pic .art { flex: 0 1 440px; min-width: 240px; }
+.pic .art svg { display: block; width: 100%; height: auto; }
+.pic .art text { font: 11px var(--body); fill: var(--muted); font-variant-numeric: tabular-nums; }
+.pic .art text.halo { paint-order: stroke; stroke: var(--panel); stroke-width: 4px; stroke-linejoin: round; }
+.txt { min-width: 0; color: var(--muted); font-size: 14px; }
+.txt h2 { font: 600 11px/1 var(--body); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; }
+.txt p { margin: 0 0 8px; } .txt b { color: var(--fg); font-weight: 600; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px 24px; margin: 0; }
+.stat { border-top: 1px solid var(--hair); padding: 10px 0 0; min-width: 0; }
+.stat dt { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.stat dd { margin: 4px 0 0; font: 600 24px/1.15 var(--display); font-variant-numeric: tabular-nums; }
+.stat small { display: block; font: 400 12px/1.4 var(--body); color: var(--muted); margin-top: 3px; }
+.math { border-top: 1px solid var(--hair); padding-top: 14px; max-width: 66ch; }
+.math h2 { font: 600 11px/1 var(--body); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; }
+.math ol { margin: 0; padding-left: 1.4em; display: flex; flex-direction: column; gap: 6px; }
+.math .pr { font-family: var(--display); font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.math p { margin: 12px 0 0; color: var(--muted); font-size: 14px; }
+.notes { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; max-width: 66ch;
+  color: var(--muted); font-size: 14px; border-top: 1px solid var(--hair); padding-top: 14px; }
+.notes b { color: var(--fg); font-weight: 600; }
+@media (max-width: 560px) { h1 { font-size: 25px; }
+  .figure { padding: 10px 8px 8px; } }
+.chips text { font: 11px var(--body); fill: var(--muted); font-variant-numeric: tabular-nums; }
+#fig, #flat { width: 100%; min-width: 0; user-select: none; -webkit-user-select: none; }
+#flat svg { display: block; width: 100%; }
+#flat text { font: 11px var(--body); fill: var(--muted); font-variant-numeric: tabular-nums; }
+#fig { cursor: pointer; }
+  /* The page carries no text: the account is the paper's (Tom, 21 Dec 2026). */
+  svg text { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>K on a straight relation space</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="ctl"><span id="lk">Pointers in the look, K</span><div class="seg" id="segK" role="group" aria-labelledby="lk"></div></div>
+    <div class="ctl"><span id="lm">Turn at the pivot, one slot</span><div class="seg" role="group" aria-labelledby="lm">
+      <button type="button" id="tBack">Turn right</button><button type="button" id="tOn">Turn left</button>
+    </div></div>
+    <div class="ctl"><span id="lp">What it points into</span><div class="seg" id="segP" role="group" aria-labelledby="lp"></div></div>
+    <div class="ctl"><span id="lr">Once round, storing each find</span><div class="seg" role="group" aria-labelledby="lr">
+      <button type="button" id="tRec">Record</button><button type="button" id="tClr">Clear</button>
+    </div></div>
+  </div>
+
+  <div class="figure pic">
+    <div class="art" id="quarter" role="img" aria-label="The relation space and the look"></div>
+  </div>
+
+  <div class="figure">
+    <div id="rec" role="img" aria-label="The record once round"></div>
+  </div>
+
+  <div class="figure pic">
+    <div class="art" id="cut" role="img" aria-label="The cut shot"></div>
+  </div>
+
+  <div class="figure">
+    <div id="fig" tabindex="0" role="application" aria-label="The relation space and the K places"></div>
+  </div>
+
+  <div class="figure">
+    <div id="flat" role="img" aria-label="The look laid flat"></div>
+  </div>
+
+
+  </main>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id) || document.createElement('div'); };
+  var clamp = function (v, a, b) { return Math.max(a, Math.min(b, v)); };
+  var dens = function (x) { return 1 / (x * x + (1 - x) * (1 - x)); };
+  // Places of equal weight, all a to all b, with no total: halve the slope from the apex until one step is 1/Q of
+  // the weight, then step out by tangent addition; the far half is the near half exchanged.
+  var cache = {};
+  function equalWeight(Q) {
+    if (cache[Q]) return cache[Q];
+    var e = new Float64Array(Q + 1), s = 0, s1 = 1; e[0] = 0; e[Q] = 1;
+    if (Q > 1) { for (var m = Q; m > 2; m >>= 1) s1 = (Math.sqrt(1 + s1 * s1) - 1) / s1;
+      for (var j = 1; j <= Q / 2; j++) { s = (s + s1) / (1 - s * s1); e[j] = s / (1 + s); e[Q - j] = 1 - e[j]; }
+      e[Q / 2] = 0.5; }
+    return (cache[Q] = e);
+  }
+  function at(R, t) { var n = R.length - 1; t = clamp(t, 0, n); var i = Math.min(n - 1, Math.floor(t)); return R[i] + (R[i + 1] - R[i]) * (t - i); }
+  function find(R, x) { var lo = 0, hi = R.length - 1;
+    while (hi - lo > 1) { var m = (lo + hi) >> 1; if (R[m] <= x) lo = m; else hi = m; }
+    return lo + (R[hi] > R[lo] ? clamp((x - R[lo]) / (R[hi] - R[lo]), 0, 1) : 0); }
+  var FINE = 8192, EF = equalWeight(FINE);
+  var wrap = function (w) { return w - Math.floor(w); };
+  var shareOf = function (w) { return at(EF, w * FINE); };      // a share of the weight, from all a, as b's share
+  var placeOf = function (x) { return find(EF, x) / FINE; };    // b's share as a share of the weight
+  var BLUE = [42, 92, 255], RED = [255, 50, 40];
+  function mix(x) { var out = [];
+    for (var j = 0; j < 3; j++) out.push(Math.round(Math.pow((1 - x) * Math.pow(BLUE[j], 2.2) + x * Math.pow(RED[j], 2.2), 1 / 2.2)));
+    return 'rgb(' + out.join(',') + ')'; }
+  var fmt = function (n) { return n.toLocaleString('en-US'); };
+  function shares(x, dec) { var a = 100 * (1 - x); return a.toFixed(dec) + ' : ' + (100 - a).toFixed(dec); }
+  function slopeNum(s) { return s < 0.01 ? s.toExponential(2) : s < 10 ? s.toFixed(2) : s < 1000 ? s.toFixed(1) : fmt(Math.round(s)); }
+  var P = function (pt) { return pt[0].toFixed(2) + ',' + pt[1].toFixed(2); };
+  var unit = function (x, y) { var n = Math.sqrt(x * x + y * y) || 1; return [x / n, y / n]; };
+  var times = function (p, q) { return unit(p[0] * q[0] - p[1] * q[1], p[0] * q[1] + p[1] * q[0]); };
+
+  var KS = [2, 4, 8, 16, 32, 64];
+  // WHAT IT POINTS INTO: the paint, swapped. The relation space is the same in each (every way a and b stand,
+  // a + b = 1, no size); a share is a proportion and points into a paint of any size. Ten fruit laid along it, or a
+  // million things numbered, or the colours, a continuum with no count. The pointers, the slots, the turn and the
+  // record are laid from the map and K alone and do not change; only what shows up at each pointer does.
+  var FRUITS = ['apple', 'pear', 'plum', 'fig', 'lime', 'kiwi', 'date', 'grape', 'peach', 'lemon'];
+  var PAINTS = [{ id: 'colour', name: 'Colours', N: null }, { id: 'ten', name: 'Ten fruit', N: 10 }, { id: 'million', name: 'A million things', N: 1000000 }];
+  var paintOf = function () { return PAINTS.filter(function (pp) { return pp.id === state.paint; })[0]; };
+  var paintLabel = function (x) { var pp = paintOf(); if (x == null) return 'the join';
+    if (pp.N == null) return Math.round(100 * (1 - x)) + ' : ' + Math.round(100 * x);
+    var i = Math.min(pp.N - 1, Math.floor(x * pp.N));
+    return pp.id === 'ten' ? FRUITS[i] : '#' + (i + 1).toLocaleString('en-US'); };
+  var state = { K: 8, r: [1, 0], rec: null, paint: 'colour' };   // rec: the finds stored once round, for one K     // r: the pair the pivot is turned to
+  // The centre, from the turn: h = s/(1 + c), u = h/(1 + √(1 + h²)), b's share (1 − u)/2. Right behind there is none.
+  function faced() { var c = state.r[0], s = state.r[1]; if (1 + c < 1e-12) return null;
+    var h = s / (1 + c), u = h / (1 + Math.sqrt(1 + h * h)); return (1 - u) / 2; }
+  // and back, rationally: u = 1 − 2x, doubled twice by tangent addition
+  function faceShare(x) { var u = 1 - 2 * x, h = 2 * u / (1 - u * u + 1e-300), n = 1 + h * h; state.r = isFinite(n) ? [(1 - h * h) / n, 2 * h / n] : [-1, 0]; }
+  var centreW = function () { var x = faced(); return x == null ? 0 : placeOf(x); };
+  // The look's slot j runs over its own share of the look from j/K to (j + 1)/K, and so over the weight
+  // w = centre + (l − 1/2)/2 of the whole, wrapped through the point behind, where all a meets all b.
+  var wAt = function (wc, l) { return wc + (l - 0.5) / 2; };
+  // one slot of turn: a Kth of the half turn, from the quarter turn (0, 1) halved
+  function stepPair(K) { var p = [0, 1]; for (var k = K; k > 2; k >>= 1) p = unit(1 + p[0], p[1]); return p; }
+
+  var geo = null;
+  function draw() {
+    var K = state.K, wc = centreW(), xc = faced(), k, j, q;
+    // ── THE LOOK ──
+    var qx = 220, qy = 168, qr = 96, qw = 13, c = [], tc = state.r[0], ts = state.r[1];
+    var T = function (dx, dy) { return [qx + dx, qy + dy]; };
+    var L = function (dx, dy) { return [qx + tc * dx + ts * dy, qy + tc * dy - ts * dx]; };
+    var onQ = function (x, rad) { var a = 1 - x, n = a * a + x * x; return T(rad * (x * x - a * a) / n, -rad * 2 * a * x / n); };
+    var onL = function (x, rad) { var a = 1 - x, n = a * a + x * x; return L(rad * (x * x - a * a) / n, -rad * 2 * a * x / n); };
+    var E = equalWeight(48), ro = qr + qw / 2 + 6, lr = ro + 10, lR = lr + 18, lw = 14;
+    c.push('<circle cx="' + qx + '" cy="' + qy + '" r="' + lr + '" fill="none" stroke="var(--hair)" stroke-width="1.5" stroke-dasharray="2 4"/>');
+    // THE RELATION SPACE, LAID STRAIGHT: the chord a + b = 1 through the pivot, its middle on it, even in shares. b's share x stands x
+    // of the way from all a to all b: whole numbers and a division, and no density drawn on it. The Cauchy is only
+    // the look's, outside: its K equal arcs, and where their pointers land here.
+    var CY = qy, hl = 92, cth = 12, ch = [];
+    var onC = function (x) { return [qx + hl * (2 * x - 1), CY]; };
+    var stops = ''; for (q = 0; q <= 16; q++) stops += '<stop offset="' + (q / 16) + '" stop-color="' + mix(q / 16) + '"/>';
+    ch.push('<defs><linearGradient id="chordp" x1="0" x2="1" y1="0" y2="0">' + stops + '</linearGradient>' +
+      '<linearGradient id="cfL" x1="1" x2="0" y1="0" y2="0"><stop offset="0" stop-color="var(--panel)" stop-opacity="0"/><stop offset="1" stop-color="var(--panel)" stop-opacity="0.9"/></linearGradient>' +
+      '<linearGradient id="cfR" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="var(--panel)" stop-opacity="0"/><stop offset="1" stop-color="var(--panel)" stop-opacity="0.9"/></linearGradient></defs>');
+    ch.push('<rect x="' + (qx - hl) + '" y="' + (CY - cth / 2) + '" width="' + (2 * hl) + '" height="' + cth + '" fill="url(#chordp)"/>' +
+      '<rect x="' + (qx - hl) + '" y="' + (CY - cth / 2) + '" width="10" height="' + cth + '" fill="url(#cfL)"/><rect x="' + (qx + hl - 10) + '" y="' + (CY - cth / 2) + '" width="10" height="' + cth + '" fill="url(#cfR)"/>');
+    [-1, 1].forEach(function (e) { var xe = qx + e * hl; ch.push('<line x1="' + xe + '" x2="' + xe + '" y1="' + (CY - cth / 2 - 4) + '" y2="' + (CY + cth / 2 + 4) + '" stroke="var(--fg)" stroke-width="1.5" stroke-dasharray="2 2"/>'); });
+    // the half the look holds, a bar above the chord, in one piece or two
+    var lo = wc - 0.25, hi = wc + 0.25, pieces = lo < 0 ? [[0, hi], [1 + lo, 1]] : hi > 1 ? [[lo, 1], [0, hi - 1]] : [[lo, hi]];
+    pieces.forEach(function (pc) { var a0 = onC(shareOf(clamp(pc[0], 0, 1))), a1 = onC(shareOf(clamp(pc[1], 0, 1))); if (a1[0] - a0[0] < 0.5) return;
+      ch.push('<line x1="' + a0[0].toFixed(2) + '" x2="' + a1[0].toFixed(2) + '" y1="' + (CY - cth / 2 - 5) + '" y2="' + (CY - cth / 2 - 5) + '" stroke="var(--fg)" stroke-width="2.5" stroke-linecap="round"/>'); });
+    // the doublings of b/a below it: on shares they crowd toward the ends too, b/a = s at s/(1 + s)
+    var nm = { 1: '2', 2: '4', 3: '8' };
+    for (j = -8; j <= 8; j++) { if (!j) continue; var sj = Math.pow(2, j), xj = sj / (1 + sj), aj = Math.abs(j), pj = onC(xj);
+      ch.push('<line x1="' + pj[0].toFixed(2) + '" x2="' + pj[0].toFixed(2) + '" y1="' + (CY + cth / 2) + '" y2="' + (CY + cth / 2 + (aj <= 3 ? 6 : 3)) + '" stroke="var(--fg)" stroke-width="1.1"/>');
+      if (aj <= 2) ch.push('<text x="' + pj[0].toFixed(1) + '" y="' + (CY + cth / 2 + 17) + '" text-anchor="middle" style="font-size:10px;fill:var(--fg)">' + (j > 0 ? nm[aj] : '1/' + nm[aj]) + '</text>'); }
+    // THE K POINTERS: the look cut into K equal arcs, each slot coloured by the place its pointer points at, and a
+    // line from the pointer in to that place
+    var lines = [], band = [], edges = [], slots = [];
+    // where in the look the join falls, if it does: the point behind, all a meeting all b, at the share jl of the look
+    var n0 = Math.ceil(wc - 0.25 + 1e-9), jl = n0 <= wc + 0.25 - 1e-9 ? (n0 - wc) * 2 + 0.5 : null;
+    if (xc == null) jl = 0.5;
+    var jSlot = jl == null ? -1 : (Math.abs(jl * K - Math.round(jl * K)) < 1e-6 ? -1 : Math.floor(jl * K));
+    for (j = 0; j < K; j++) {
+      var l0 = j / K, l1 = (j + 1) / K, lm = (j + 0.5) / K, wm = wAt(wc, lm), w0 = wAt(wc, l0), w1 = wAt(wc, l1);
+      var join = j === jSlot;
+      slots.push({ j: j, wm: wrap(wm), w0: w0, w1: w1, join: join, xm: shareOf(wrap(wm)) });
+      var y0 = j === 0 ? at(EF, 0.004 * FINE) : at(EF, l0 * FINE), y1 = j === K - 1 ? at(EF, 0.996 * FINE) : at(EF, l1 * FINE);
+      band.push('<path d="M' + P(onL(y0, lR)) + 'A' + lR + ',' + lR + ' 0 0 1 ' + P(onL(y1, lR)) + '" fill="none" stroke="' + mix(shareOf(wrap(wm))) + '" stroke-width="' + lw + '"/>');
+      if (j > 0) edges.push('<line x1="' + P(onL(at(EF, l0 * FINE), lR - lw / 2 - 1)).replace(',', '" y1="') + '" x2="' + P(onL(at(EF, l0 * FINE), lR + lw / 2 + 1)).replace(',', '" y2="') + '" stroke="var(--panel)" stroke-width="' + (K > 16 ? 1 : 2) + '"/>');
+      var pm = onL(at(EF, lm * FINE), lR - lw / 2), pin = onC(shareOf(wrap(wm)));
+      lines.push('<line x1="' + P(pm).replace(',', '" y1="') + '" x2="' + P(pin).replace(',', '" y2="') + '" stroke="var(--line)" stroke-width="' + (K > 16 ? 0.6 : 1) + '"/>');
+      if (false) {
+        edges.push('<line x1="' + P(onL(xjn, lR - lw / 2 - 4)).replace(',', '" y1="') + '" x2="' + P(onL(xjn, lR + lw / 2 + 4)).replace(',', '" y2="') + '" stroke="var(--fg)" stroke-width="2.5"/>'); }
+    }
+    if (jl != null) { var xjn = at(EF, clamp(jl, 0, 1) * FINE);
+      edges.push('<line x1="' + P(onL(xjn, lR - lw / 2 - 4)).replace(',', '" y1="') + '" x2="' + P(onL(xjn, lR + lw / 2 + 4)).replace(',', '" y2="') + '" stroke="var(--fg)" stroke-width="2.5"/>'); }
+    c.push(lines.join('') + band.join('') + edges.join('') + ch.join(''));
+    // the K cuts on the chord itself: where each pointer lands, a white tick across it, the same K cuts the cut shot
+    // marks on the energy's shares
+    if (paintOf().id === 'ten') { var dv = []; for (var fi = 1; fi < 10; fi++) { var pf = onC(fi / 10);
+      dv.push('<line x1="' + pf[0].toFixed(2) + '" x2="' + pf[0].toFixed(2) + '" y1="' + (CY - cth / 2 - 2) + '" y2="' + (CY + cth / 2 + 2) + '" stroke="var(--fg)" stroke-width="1"/>'); }
+      c.push(dv.join('')); }
+    c.push(slots.map(function (sl) { var pk = onC(sl.xm);
+      return '<line x1="' + pk[0].toFixed(2) + '" x2="' + pk[0].toFixed(2) + '" y1="' + (CY - cth / 2) + '" y2="' + (CY + cth / 2) + '" stroke="var(--panel)" stroke-width="' + (K > 16 ? 1 : 1.6) + '"/>'; }).join(''));
+    // the centre, ringed on the chord, and the turn's pointer on its circle
+    if (xc != null) { var C1 = onC(xc); c.push('<circle cx="' + P(C1).replace(',', '" cy="') + '" r="7" fill="none" stroke="var(--fg)" stroke-width="2.5"/>'); }
+    var AP = onC(0.5);
+    c.push('<circle cx="' + AP[0].toFixed(2) + '" cy="' + AP[1].toFixed(2) + '" r="3" fill="var(--fg)" stroke="var(--panel)" stroke-width="1.5"/>');
+    // THE RECORD on the turn's circle: each stored find a dot where the turn stood when it was found, coloured by the
+    // place the centre stood at; facing behind there is no centre, the join, marked hollow. Once round, 2K finds
+    // stand evenly round the circle the double vantage declares whole.
+    if (state.rec) { var rr = state.rec.K > 16 ? 2.6 : 3.8;
+      c.push(state.rec.finds.map(function (fd) { var px0 = qx - fd.s * lr, py0 = qy - fd.c * lr;
+        return fd.x == null ? '<circle cx="' + px0.toFixed(1) + '" cy="' + py0.toFixed(1) + '" r="' + rr + '" fill="var(--panel)" stroke="var(--fg)" stroke-width="1.5"/>' :
+          '<circle cx="' + px0.toFixed(1) + '" cy="' + py0.toFixed(1) + '" r="' + rr + '" fill="' + mix(fd.x) + '" stroke="var(--panel)" stroke-width="1"/>'; }).join('')); }
+    var tip = L(0, -lr + 9), t1 = L(-4, -lr + 1), t2 = L(4, -lr + 1);
+    c.push('<line x1="' + P(L(0, -lr - 2)).replace(',', '" y1="') + '" x2="' + P(L(0, -lr + 4)).replace(',', '" y2="') + '" stroke="var(--fg)" stroke-width="1.5"/><path d="M' + P(tip) + 'L' + P(t1) + 'L' + P(t2) + 'Z" fill="var(--fg)"/>');
+    c.push('<circle cx="' + qx + '" cy="' + qy + '" r="4" fill="var(--fg)"/>');
+    var sayC = function (pt, words, bold) { return '<text class="halo" x="' + pt[0].toFixed(1) + '" y="' + (pt[1] + 4).toFixed(1) + '" text-anchor="middle"' + (bold ? ' style="fill:var(--fg);font-weight:600"' : '') + '>' + words + '</text>'; };
+    c.push('<text class="halo" x="' + (qx - hl - 7) + '" y="' + (CY + 4) + '" text-anchor="end">all a</text><text class="halo" x="' + (qx + hl + 7) + '" y="' + (CY + 4) + '">all b</text>');
+    c.push(sayC([qx, CY - cth / 2 - 27], 'the apex, a = b'), sayC(T(0, cth / 2 + 32), 'pivot', true));
+    c.push('<text class="halo" x="' + qx + '" y="' + (qy + lR + 26) + '" text-anchor="middle">the relation space laid straight; outside, the look\u2019s K pointers</text>');
+    $('quarter').innerHTML = '<svg viewBox="0 0 440 360" style="touch-action:none;cursor:grab">' + c.join('') + '</svg>';
+
+    // ── THE STRIP AND THE SLOTS ──
+    var fig = $('fig'), W = Math.max(280, Math.floor(fig.clientWidth)), x0 = 2, x1 = W - 2, s = [];
+    var X = function (u) { return x0 + (x1 - x0) * u; };
+    var yBase = 40, yStrip = 66, yNm = 84, yChip = 128, chipH = 46, yLab = 184;
+    s.push('<defs><linearGradient id="paint" x1="0" x2="1" y1="0" y2="0">');
+    for (k = 0; k <= 32; k++) s.push('<stop offset="' + (k / 32) + '" stop-color="' + mix(k / 32) + '"/>');
+    s.push('</linearGradient></defs><rect x="' + x0 + '" y="' + yBase + '" width="' + (x1 - x0) + '" height="' + (yStrip - yBase) + '" fill="url(#paint)"/>');
+    // the half the look holds, a bar above; the K + 1 slot edges of the look, on the chord
+    pieces.forEach(function (pc) { var a0 = X(shareOf(clamp(pc[0], 0, 1))), a1 = X(shareOf(clamp(pc[1], 0, 1))); if (a1 - a0 > 0.5) s.push('<rect x="' + a0.toFixed(1) + '" y="' + (yBase - 9) + '" width="' + (a1 - a0).toFixed(1) + '" height="5" rx="2" fill="var(--fg)"/>'); });
+    for (j = 0; j <= K; j++) { var wr = wrap(wAt(wc, j / K)), xe = X(shareOf(wr));
+      s.push('<line x1="' + xe.toFixed(1) + '" x2="' + xe.toFixed(1) + '" y1="' + (yBase - 2) + '" y2="' + (yStrip + 3) + '" stroke="var(--fg)" stroke-width="' + (j === 0 || j === K ? 2 : 1) + '"' + (j === 0 || j === K ? ' stroke-dasharray="3 2"' : '') + '/>'); }
+    s.push('<line x1="' + x0 + '" x2="' + x0 + '" y1="' + (yBase - 4) + '" y2="' + (yStrip + 4) + '" stroke="var(--fg)" stroke-width="1.5" stroke-dasharray="3 3"/><line x1="' + x1 + '" x2="' + x1 + '" y1="' + (yBase - 4) + '" y2="' + (yStrip + 4) + '" stroke="var(--fg)" stroke-width="1.5" stroke-dasharray="3 3"/>');
+    s.push('<text x="' + (x0 + 6) + '" y="' + (yBase - 14) + '">all a, never reached</text><text x="' + (x1 - 6) + '" y="' + (yBase - 14) + '" text-anchor="end">all b, never reached</text>' +
+      '<text x="' + X(0.5) + '" y="' + (yBase - 14) + '" text-anchor="middle">the apex, a = b</text>');
+    s.push('<text x="' + x0 + '" y="' + yNm + '">' + (W >= 520 ? 'the relation space laid straight, even in shares; the half the look holds above, its K slot edges on it' : 'even in shares; the look\u2019s half above, its K slot edges on it') + '</text>');
+    // the K slots of the look in a row, in the look's order
+    var cw = (x1 - x0) / K, cg = K > 16 ? 1 : K > 8 ? 2 : 4, room = cw >= 56;
+    geo = { x0: x0, cw: cw, yChip: yChip, chipH: chipH, slots: slots };
+    slots.forEach(function (sl, j) {
+      var cl = x0 + j * cw + cg / 2, wd = cw - cg;
+      if (!sl.join) s.push('<rect x="' + cl.toFixed(1) + '" y="' + yChip + '" width="' + wd.toFixed(1) + '" height="' + chipH + '" rx="' + (K > 16 ? 2 : K > 8 ? 4 : 7) + '" fill="' + mix(sl.xm) + '"/>');
+      else { var tj = jl * K - j, wa = wd * tj;
+        s.push('<rect x="' + cl.toFixed(1) + '" y="' + yChip + '" width="' + wa.toFixed(1) + '" height="' + chipH + '" fill="' + mix(shareOf(wrap((sl.w0 + Math.ceil(sl.w0)) / 2))) + '"/>' +
+          '<rect x="' + (cl + wa).toFixed(1) + '" y="' + yChip + '" width="' + (wd - wa).toFixed(1) + '" height="' + chipH + '" fill="' + mix(shareOf(wrap((Math.ceil(sl.w0) + sl.w1) / 2))) + '"/>' +
+          ''); }
+      if (room) s.push('<text x="' + (cl + wd / 2).toFixed(1) + '" y="' + yLab + '" text-anchor="middle">' + (sl.join ? 'all b | all a' : shares(sl.xm, 0)) + '</text>');
+    });
+    if (jl != null) { var xjr = x0 + jl * (x1 - x0);
+      s.push('<line x1="' + xjr.toFixed(1) + '" x2="' + xjr.toFixed(1) + '" y1="' + (yChip - 5) + '" y2="' + (yChip + chipH + 5) + '" stroke="var(--fg)" stroke-width="2.5"/>' +
+        '<text x="' + clamp(xjr, x0 + 30, x1 - 30).toFixed(1) + '" y="' + (yChip - 9) + '" text-anchor="middle" style="fill:var(--fg);font-weight:600">the join</text>'); }
+    var H = room ? yLab + 8 : yChip + chipH + 8;
+    fig.innerHTML = '<svg viewBox="0 0 ' + W + ' ' + H + '" height="' + H + '">' + s.join('') + '</svg>';
+
+    // ── THE LOOK LAID FLAT ── each slot set down where its line meets the look's line ahead, (x² − y²)/2xy of the radius
+    var fl = $('flat'), FW = Math.max(280, Math.floor(fl.clientWidth)), half = 2.4, Pf = (FW / 2 - 6) / half, f = [], seen = 0, yc = 34, ch = 34;
+    var uOf = function (l) { var x = at(EF, l * FINE), y = 1 - x; return (x * x - y * y) / (2 * x * y); };
+    var gap = K >= 2 ? Pf * (uOf((K / 2 + 0.5) / K) - uOf((K / 2 - 0.5) / K)) : 40, tw = clamp(gap * 0.86, 3, 44);
+    f.push('<line x1="4" x2="' + (FW - 4) + '" y1="' + (yc + ch / 2) + '" y2="' + (yc + ch / 2) + '" stroke="var(--hair)" stroke-width="1"/>');
+    f.push('<rect x="2" y="' + (yc - 6) + '" width="' + (FW - 4) + '" height="' + (ch + 12) + '" rx="8" fill="none" stroke="var(--line)" stroke-width="1" stroke-dasharray="3 3"/>');
+    slots.forEach(function (sl, j) { var u = uOf((j + 0.5) / K), xm = FW / 2 + Pf * u;
+      if (Math.abs(Pf * u) + tw / 2 > FW / 2 - 4) return; seen++;
+      f.push('<rect x="' + (xm - tw / 2).toFixed(1) + '" y="' + yc + '" width="' + tw.toFixed(1) + '" height="' + ch + '" rx="' + Math.min(7, tw / 4).toFixed(1) + '" fill="' + mix(sl.xm) + '"' + '/>'); });
+    if (jl != null && Math.abs(jl - 0.5) < 0.5 - 1e-9) { var uj = uOf(jl), xjf = FW / 2 + Pf * uj;
+      if (Math.abs(Pf * uj) < FW / 2 - 4) f.push('<line x1="' + xjf.toFixed(1) + '" x2="' + xjf.toFixed(1) + '" y1="' + (yc - 4) + '" y2="' + (yc + ch + 4) + '" stroke="var(--fg)" stroke-width="2.5"/>'); }
+    f.push('<text x="' + (FW / 2) + '" y="' + (yc + ch + 26) + '" text-anchor="middle">' + (FW >= 520 ? 'the look laid flat on its line ahead, ' + half + ' radii either way: ' + seen + ' of ' + K + ' slots fall on it' : seen + ' of ' + K + ' slots on a strip ' + half + ' radii each way') + '</text>');
+    f.push('<text x="' + (FW / 2) + '" y="16" text-anchor="middle">straight ahead</text><line x1="' + (FW / 2) + '" x2="' + (FW / 2) + '" y1="20" y2="' + (yc - 8) + '" stroke="var(--fg)" stroke-width="1"/>');
+    fl.innerHTML = '<svg viewBox="0 0 ' + FW + ' ' + (yc + ch + 36) + '" height="' + (yc + ch + 36) + '">' + f.join('') + '</svg>';
+
+    // THE CUT SHOT, from the pool engine: two equal balls, no spin, nothing lost. The cue ball comes in as the pair
+    // (along, across) = (√a, √b) and leaves across the line of centres with speed √b, the object ball along it with
+    // √a, at right angles; their shares of the energy are a and b, a point of a + b = 1, here the centre the turn has
+    // put on the relation space. Each of the look's K pointers points at a place, so each is a cut too: they are the
+    // white ticks on the energy's chord, K cuts held at once.
+    (function () {
+      var g = [], xs = xc, Ox = 220, Oy = 100, Rb = 18, Cx = Ox, Cy = Oy + 2 * Rb, Lo = 70, Li = 90;
+      var arrow = function (x0, y0, x1, y1, col, wd) { var dx = x1 - x0, dy = y1 - y0, n = Math.hypot(dx, dy); if (n < 2) return '';
+        var ux = dx / n, uy = dy / n, hx = x1 - ux * 8, hy = y1 - uy * 8;
+        return '<line x1="' + x0.toFixed(1) + '" y1="' + y0.toFixed(1) + '" x2="' + hx.toFixed(1) + '" y2="' + hy.toFixed(1) + '" stroke="' + col + '" stroke-width="' + wd + '"/>' +
+          '<path d="M' + x1.toFixed(1) + ',' + y1.toFixed(1) + 'L' + (hx - uy * 4.5).toFixed(1) + ',' + (hy + ux * 4.5).toFixed(1) + 'L' + (hx + uy * 4.5).toFixed(1) + ',' + (hy - ux * 4.5).toFixed(1) + 'Z" fill="' + col + '"/>'; };
+      var tx = function (x, y, w, an) { return '<text class="halo" x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" text-anchor="' + (an || 'middle') + '">' + w + '</text>'; };
+      var st = ''; for (var q2 = 0; q2 <= 16; q2++) st += '<stop offset="' + (q2 / 16) + '" stop-color="' + mix(q2 / 16) + '"/>';
+      g.push('<defs><linearGradient id="cutp" x1="0" x2="1" y1="0" y2="0">' + st + '</linearGradient></defs>');
+      g.push('<line x1="' + Ox + '" y1="8" x2="' + Ox + '" y2="' + (Cy + 96) + '" stroke="var(--hair)" stroke-width="1" stroke-dasharray="3 4"/>');
+      g.push('<line x1="' + (Cx - 110) + '" y1="' + Cy + '" x2="' + (Cx + 110) + '" y2="' + Cy + '" stroke="var(--hair)" stroke-width="1" stroke-dasharray="3 4"/>');
+      var bx0 = 100, bw = 240, by = 240;
+      g.push('<rect x="' + bx0 + '" y="' + (by - 5) + '" width="' + bw + '" height="10" fill="url(#cutp)"/>');
+      slots.forEach(function (sl) { var xt = bx0 + bw * sl.xm;
+        g.push('<line x1="' + xt.toFixed(2) + '" x2="' + xt.toFixed(2) + '" y1="' + (by - 5) + '" y2="' + (by + 5) + '" stroke="var(--panel)" stroke-width="' + (K > 16 ? 1 : 1.6) + '"/>'); });
+      g.push('<line x1="' + (bx0 + bw / 2) + '" x2="' + (bx0 + bw / 2) + '" y1="' + (by - 9) + '" y2="' + (by + 9) + '" stroke="var(--fg)" stroke-width="1" opacity="0.5"/>');
+      if (xs == null) {
+        g.push('<circle cx="' + Ox + '" cy="' + Oy + '" r="' + Rb + '" fill="' + mix(0) + '"/>');
+        g.push(tx(Ox, Cy + 40, 'facing behind, there is no centre and no cut'));
+        g.push(tx(bx0 + bw / 2, by + 24, 'the K pointers\u2019 cuts on the energy\u2019s shares, a + b = 1'));
+      } else {
+        var al = Math.sqrt(1 - xs), ac = Math.sqrt(xs);
+        g.push('<line x1="' + (Cx - Li * ac).toFixed(1) + '" y1="' + (Cy + Li * al).toFixed(1) + '" x2="' + Cx + '" y2="' + Cy + '" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="4 3"/>');
+        g.push('<circle cx="' + Ox + '" cy="' + Oy + '" r="' + Rb + '" fill="' + mix(0) + '"/>');
+        g.push('<circle cx="' + Cx + '" cy="' + Cy + '" r="' + Rb + '" fill="var(--panel)" stroke="var(--fg)" stroke-width="1.5"/>');
+        g.push(arrow(Ox, Oy - Rb, Ox, Oy - Rb - Lo * al, mix(0), 3), arrow(Cx + Rb, Cy, Cx + Rb + Lo * ac, Cy, mix(1), 3));
+        if (al > 0.15) g.push(tx(Ox + 10, Oy - Rb - Lo * al / 2 + 4, 'object ball, along', 'start'));
+        if (ac > 0.15) g.push(tx(Cx + Rb + 6, Cy + 20, 'cue ball, across', 'start'));
+        var sl0 = xs >= 1 - 1e-12 ? null : Math.sqrt(xs / (1 - xs));
+        g.push(tx(Cx - Li * ac - 6, Math.min(Cy + 88, Cy + Li * al + 4), 'cut slope ' + (sl0 == null ? 'without end' : slopeNum(sl0)), 'end'));
+        var xr = bx0 + bw * xs;
+        g.push('<circle cx="' + xr.toFixed(1) + '" cy="' + by + '" r="6" fill="none" stroke="var(--fg)" stroke-width="2.2"/>');
+        g.push(tx(bx0 - 8, by + 4, 'along\u00b2 ' + (100 * (1 - xs)).toFixed(1) + '%', 'end'), tx(bx0 + bw + 8, by + 4, (100 * xs).toFixed(1) + '% across\u00b2', 'start'));
+        g.push(tx(bx0 + bw / 2, by + 24, 'the energy\u2019s shares, a + b = 1; the ticks are the K pointers\u2019 cuts'));
+      }
+      $('cut').innerHTML = '<svg viewBox="0 0 440 272">' + g.join('') + '</svg>';
+    })();
+
+    // THE RECORD, laid out in the order it was stored: 2K finds, one a slot step of the turn, from where the turn
+    // began, round through the join and back. Counted, find by find: a record of the whole at the slots' resolution,
+    // with no π and no total declared. The double vantage's circle holds every point at once by declaring the whole.
+    (function () {
+      var RW = Math.max(300, Math.round($('rec').getBoundingClientRect().width) || 900), n = 2 * state.K, rg = [], fs = state.rec ? state.rec.finds : [], x0 = 20, w = (RW - 40) / n, y0 = 30, h = 34;
+      rg.push('<text x="' + x0 + '" y="18" style="font-size:12px;fill:var(--muted)">the record, once round in ' + n + ' slot steps</text>');
+      for (var i = 0; i < n; i++) { var fd = fs[i], xx = x0 + i * w;
+        if (!fd) { rg.push('<rect x="' + (xx + 0.5).toFixed(1) + '" y="' + y0 + '" width="' + Math.max(0.5, w - 1).toFixed(1) + '" height="' + h + '" fill="none" stroke="var(--hair)"/>'); continue; }
+        if (fd.x == null) rg.push('<rect x="' + (xx + 0.5).toFixed(1) + '" y="' + y0 + '" width="' + Math.max(0.5, w - 1).toFixed(1) + '" height="' + h + '" fill="var(--panel)" stroke="var(--fg)" stroke-width="1.5"/>');
+        else rg.push('<rect x="' + xx.toFixed(1) + '" y="' + y0 + '" width="' + (w + 0.3).toFixed(1) + '" height="' + h + '" fill="' + mix(fd.x) + '"/>'); }
+      var jn = fs.findIndex(function (fd) { return fd.x == null; });
+      if (jn >= 0) rg.push('<text x="' + (x0 + (jn + 0.5) * w).toFixed(1) + '" y="' + (y0 + h + 16) + '" text-anchor="middle" style="font-size:12px;fill:var(--fg)">the join</text>');
+      rg.push('<text x="' + (RW - 20) + '" y="' + (y0 + h + 16) + '" text-anchor="end" style="font-size:12px;fill:var(--muted)">' +
+        (fs.length ? fs.length + ' of ' + n + ' stored' : 'nothing stored: press Record') + '</text>');
+      $('rec').innerHTML = '<svg viewBox="0 0 ' + RW + ' ' + (y0 + h + 26) + '" style="width:100%;height:auto;display:block">' + rg.join('') + '</svg>';
+      $('sR').textContent = fs.length ? fs.length + ' of ' + n : 'none';
+      var pp = paintOf(), cap = function (arr) { return arr.length > 24 ? arr.slice(0, 24).join(', ') + ', … (' + (arr.length - 24) + ' more)' : arr.join(', '); };
+      var look = slots.map(function (sl) { return sl.join ? 'the join' : paintLabel(sl.xm); });
+      $('finds').innerHTML = '<b>The look\u2019s ' + state.K + ' pointers find:</b> ' + cap(look) +
+        (fs.length ? '<br><b>The record holds:</b> ' + cap(fs.map(function (fd) { return paintLabel(fd.x); })) : '');
+      $('sN').textContent = pp.N == null ? 'no count' : 'N = ' + pp.N.toLocaleString('en-US');
+      var reads = pp.N == null ? null : Math.max(1, Math.ceil(Math.log(pp.N) / Math.log(state.K) - 1e-9));
+      $('sNOf').textContent = (pp.N == null ? 'a continuum: no read singles out one thing' :
+        'about ' + reads + ' read' + (reads > 1 ? 's' : '') + ' of K to single out one thing, a count the record keeps') +
+        '; the same K, slots and record whatever is pointed at';
+      $('sROf').textContent = fs.length === n ? 'once round, counted find by find: the whole at the slots’ resolution, no π, nothing declared' :
+        fs.length ? 'storing a find at each slot step of the turn' : 'press Record to turn once round, storing each find';
+    })();
+
+    // ── THE READINGS ──
+    $('sK').textContent = K;
+    $('sS').textContent = '1/' + (2 * K); $('sSOf').textContent = '1/' + K + ' of the look, 1/' + (2 * K) + ' of the whole weight; once round the turn is ' + (2 * K) + ' slots';
+    var bits = Math.round(Math.log(K) / Math.LN2); $('sBits').textContent = bits + (bits === 1 ? ' bit' : ' bits');
+    if (xc == null) { $('sC').textContent = 'none'; $('sCOf').textContent = 'turned right behind, where all a meets all b'; }
+    else { $('sC').textContent = shares(xc, 1); $('sCOf').textContent = 'b/a = ' + slopeNum(xc / (1 - xc)) + ', where the turn has put it'; }
+    var anyJoin = pieces.length > 1 || (xc == null);
+    if (!anyJoin) { var ha = shareOf(lo), hb = shareOf(hi); $('sH').textContent = slopeNum(ha / (1 - ha)) + ' to ' + slopeNum(hb / (1 - hb)); $('sHOf').textContent = 'b/a, half the relation space about the centre'; }
+    else { $('sH').textContent = 'through the join'; $('sHOf').textContent = 'half the relation space, running on past one edge into the other side'; }
+    var wds = slots.filter(function (sl) { return !sl.join; }).map(function (sl) { return Math.abs(shareOf(wrap(sl.w1 - 1e-12)) - shareOf(wrap(sl.w0 + 1e-12))); }).filter(function (v) { return v < 0.9; });
+    var wmax = Math.max.apply(null, wds), wmin = Math.min.apply(null, wds);
+    $('sW').textContent = (wmax / wmin).toFixed(2) + ' : 1'; $('sWOf').textContent = 'the widest slot on the chord to the narrowest; at most 2 : 1 anywhere, the apex’s density against an edge’s';
+    $('sT').textContent = seen + ' of ' + K; $('sTOf').textContent = 'slots that fall on a flat strip ' + half + ' radii either way; the rest lie farther out';
+  }
+
+  // TURNING: a drag on the look turns the pivot by the turn from where the press began, both held as pairs and
+  // multiplied; the buttons and arrow keys turn it one slot.
+  var qbox = $('quarter'), turn = null;
+  function dirAt(e) { var r = qbox.getBoundingClientRect(), k = 440 / r.width; return unit((e.clientX - r.left) * k - 220, -((e.clientY - r.top) * k - 168)); }
+  qbox.addEventListener('pointerdown', function (e) { if (e.button !== 0) return; var d0 = dirAt(e); turn = { id: e.pointerId, r0: state.r.slice(), inv: [d0[0], -d0[1]] };
+    try { qbox.setPointerCapture(e.pointerId); } catch (_) {} e.preventDefault(); });
+  qbox.addEventListener('pointermove', function (e) { if (!turn || turn.id !== e.pointerId) return; state.r = times(turn.r0, times(dirAt(e), turn.inv)); draw(); e.preventDefault(); });
+  var endTurn = function (e) { if (turn && turn.id === e.pointerId) turn = null; };
+  qbox.addEventListener('pointerup', endTurn); qbox.addEventListener('pointercancel', endTurn);
+  var turnBy = function (sign) { var p = stepPair(state.K); state.r = times(state.r, [p[0], sign * p[1]]); draw(); };
+  // RECORD: turn once round, a slot at a time, storing what the centre found at each step (none, behind: the join),
+  // and end where it began. A change of K clears the record, which belongs to the K it was made with.
+  var recT = null, stopRec = function () { if (recT) { clearInterval(recT); recT = null; $('tRec').textContent = 'Record'; } };
+  var recFind = function () { return { c: state.r[0], s: state.r[1], x: faced() }; };
+  $('tRec').addEventListener('click', function () {
+    if (recT) { stopRec(); return; }
+    var n = 2 * state.K; state.rec = { K: state.K, finds: [recFind()] }; $('tRec').textContent = 'Stop'; draw();
+    recT = setInterval(function () { turnBy(1); if (state.rec.finds.length < n) { state.rec.finds.push(recFind()); draw(); } if (state.rec.finds.length >= n && recT) { var last = state.rec.finds.length; if (last >= n) { stopRec(); turnBy(1); } } }, Math.max(30, 2400 / n));
+  });
+  $('tClr').addEventListener('click', function () { stopRec(); state.rec = null; draw(); });
+  $('tBack').addEventListener('click', function () { stopRec(); turnBy(-1); });
+  $('tOn').addEventListener('click', function () { stopRec(); turnBy(1); });
+  var fig = $('fig');
+  fig.addEventListener('keydown', function (e) { if (e.key === 'ArrowLeft') { turnBy(1); e.preventDefault(); } else if (e.key === 'ArrowRight') { turnBy(-1); e.preventDefault(); } });
+  // a tap on a slot turns the look to face the place that slot points at
+  fig.addEventListener('click', function (e) { if (!geo) return; var r = fig.getBoundingClientRect(), sc = fig.querySelector('svg').viewBox.baseVal.width / r.width;
+    var px = (e.clientX - r.left) * sc, py = (e.clientY - r.top) * sc; if (py < geo.yChip - 10 || py > geo.yChip + geo.chipH + 30) return;
+    var j = Math.floor((px - geo.x0) / geo.cw); if (j < 0 || j >= geo.slots.length) return;
+    var sl = geo.slots[j]; if (sl.join) { state.r = [-1, 0]; } else faceShare(sl.xm); draw(); });
+
+  var pbox = $('segP');
+  PAINTS.forEach(function (pp) { var b = document.createElement('button'); b.type = 'button'; b.id = 'segP-' + pp.id; b.textContent = pp.name;
+    b.addEventListener('click', function () { state.paint = pp.id; syncP(); draw(); }); pbox.appendChild(b); });
+  function syncP() { PAINTS.forEach(function (pp) { $('segP-' + pp.id).setAttribute('aria-pressed', String(state.paint === pp.id)); }); }
+  syncP();
+  var box = $('segK');
+  KS.forEach(function (k) { var b = document.createElement('button'); b.type = 'button'; b.id = 'segK-' + k; b.textContent = String(k);
+    b.addEventListener('click', function () { stopRec(); if (state.K !== k) state.rec = null; state.K = k; sync(); draw(); }); box.appendChild(b); });
+  function sync() { KS.forEach(function (k) { $('segK-' + k).setAttribute('aria-pressed', String(state.K === k)); }); }
+  sync();
+  var pop = $('pop'), popBtn = $('popBtn');
+  function setPop(on) { pop.hidden = !on; popBtn.setAttribute('aria-expanded', String(on)); if (on) $('popX').focus(); else popBtn.focus(); }
+  popBtn.addEventListener('click', function () { setPop(pop.hidden); });
+  $('popX').addEventListener('click', function () { setPop(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !pop.hidden) setPop(false); });
+  window.__k = { state: state, draw: draw, faced: faced };
+  draw();
+  if (window.ResizeObserver) { new ResizeObserver(draw).observe(fig); } else window.addEventListener('resize', draw);
+})();
+</script>
+</body>
+</html>
