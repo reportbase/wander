@@ -1140,6 +1140,28 @@ found from inside by composing until home returns. Counted in scratch on the 348
   8, 16 and 32. What stands open is how such places are browsed when more than K things are wanted singly (R1607's more
   reads and their record), which the toolbar did by turning. Not ruled beyond his words. Nothing run in the repo; no
   new number (R1698).
+- **A page that feels like a relation space.** (21 Dec 2026; Tom, of four versions of the page in turn: "k is wrong
+  again"; "in don't follow. the entire point of this demo is relation space."; "it does not seem like a relation space.
+  iits the full color spectrum not blue and red and it does not wrap around"; "this feels like a relation space") What
+  he turned down, in order: K places spread over the whole with a row of N laid on by proportion (a place at thing ⌊xN⌋
+  + 1, the cut of N he had turned down before); a row of things slid through a fixed stage (the relation space did no
+  work, eight equal boxes would have shown the same); the whole from all a to all b with K showing a portion, painted
+  as a spectrum and stopping at its two ends. What he says feels like one: only a and b, a blue and b red, a place's
+  colour its own mix of the two; every way they stand from all a to all b and round again to all a, a ring with no
+  first place and no last, turned without end; K places showing a portion of it at once, each a proportion a : b that
+  stays its own wherever the view goes (95 : 5 to 52 : 48 at the start, 8 places showing a quarter of the way round);
+  closer halving the portion and wider doubling it, a tap going into a place, so the count of places all the way round
+  (K, 2K, 4K, …) is only how close the view is and K is the same at each. The places are laid by halving from the nexus
+  and tangent addition, one step carrying each place to the next and the last to the first (R1706); the page stops at
+  twelve steps closer, its own limit. This withdraws two of the reasons the note above gave, as its own reading, for
+  the toolbar not being one: that a bar shows only a stretch, and that its slopes run both ways from the focus; the
+  page he accepts does both. What still parts the page from the toolbar is that it asks no N (the step is the nexus
+  halved, not tan(π/N)) and that a place's paint is its proportion's own. Not ruled, and his to say: that a relation
+  space wraps (R1704's ring through all b, where R1648 has two unlike ends), that K shows a portion where R1675 and
+  R1630 have the whole held in K slots and R1643 has no part of a relation space a relation space, and whether the wrap
+  is the continuous one drawn (all b back down to all a, the relation space met twice a trip round) or a join of all b
+  to all a. Checked in a browser: four turns of K from all a pass the nexus, all b and the nexus and return to all a;
+  each place's weight equal by a plain sum. Nothing run in the repo; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
