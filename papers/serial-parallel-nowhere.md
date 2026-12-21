@@ -11783,6 +11783,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   addition with no N. Two of the reasons the note before gave for the toolbar not being one (a stretch only; slopes
   both ways) are withdrawn. Not ruled: that a relation space wraps (R1704, R1648), that K shows a portion (R1675,
   R1630, R1643), and which wrap. No new number (R1698).
+- **π is the full cycle** (21 Dec 2026; Tom, of the page: "why relation space over pi not pi/2"; "no I think you just
+  discovered why pi. it's the full cycle"; `plans/stage-at-a-prime.md` §8). A working note, no ruling. The page's ring
+  is the relation space out and back: one pass, all a to all b, π/2 (R1728); the full cycle, back to all a, π. His
+  reading: that is why π. Checked in whole numbers with the nexus as the step, (a, b) to (a − b, a + b): one pass
+  carries (a, b) to (−2b, 2a); the full cycle to (−4a, −4b), every proportion itself again; two cycles bring the pair
+  back, (16a, 16b). By a plain sum on the chord: 1.570796327 and 3.141592654. Classical piece by piece (the Cauchy's
+  total over the whole line of slopes; a line's direction returning after a half turn; the tangent's period); the
+  reading his, not searched. The closing takes no π; the number is still a total (R1639). Not ruled: whether the full
+  cycle is the read–write cycle. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

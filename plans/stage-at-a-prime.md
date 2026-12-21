@@ -1162,6 +1162,22 @@ found from inside by composing until home returns. Counted in scratch on the 348
   is the continuous one drawn (all b back down to all a, the relation space met twice a trip round) or a join of all b
   to all a. Checked in a browser: four turns of K from all a pass the nexus, all b and the nexus and return to all a;
   each place's weight equal by a plain sum. Nothing run in the repo; no new number (R1698).
+- **π is the full cycle.** (21 Dec 2026; Tom, of the page: "why relation space over pi not pi/2"; then, told that the
+  ring is the relation space out and back and offered a ring of π/2 with all b joined straight to all a: "no I think
+  you just discovered why pi. it's the full cycle") The page's ring runs all a, all b, all a. One pass, all a to all b,
+  is the relation space, π/2 by weight (R1728, R1603); the ring is that pass out and back, π. His reading is that this
+  is why π: it is the full cycle. Checked in whole numbers, the step the nexus, (a, b) to (a − b, a + b): two steps,
+  one pass, carry (a, b) to (−2b, 2a), all a to all b, the exchange with one sign turned; four steps, the full cycle,
+  carry it to (−4a, −4b), so every proportion b/a is itself again, both signs turned and gone from the ratio; eight
+  steps bring the pair itself back, (16a, 16b). So a proportion returns after the full cycle and the pair with its
+  signs after two. By weight, a plain sum on the chord: one pass 1.570796327, out and back 3.141592654. Classical,
+  piece by piece: the Cauchy's total over the whole line of slopes is π (its constant 1/π); a line's direction returns
+  after a half turn and an arrow's after a whole one (the projective line, covered twice by the circle); the tangent's
+  period. The reading, that π is the relation space out and back, the full cycle, is his; not searched (R1619). How it
+  sits with the record: the closing takes no π (the proportion returns in whole numbers, the ring closed from inside,
+  R1711), and the number π is still that cycle's weight totalled, a completion (R1639); R1603's π/2 stands as one pass.
+  The page says it in a line. Not ruled, and his to say: whether the full cycle is the read–write cycle, and whether
+  the pass back is anything but the pass out met in reverse. Nothing run in the repo; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
