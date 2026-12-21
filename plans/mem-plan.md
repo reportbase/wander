@@ -113,3 +113,19 @@ for every n from 3 to 8, with the places split into thirds by x₃/|x|, every K 
 N/3 band. Killed if any exceeds 1.25 times its band. Same N, the same bands, a new seed (20261222). If it holds, the
 members are independent of one another in directions and not in shares, and "whatever the others do" is true of their
 directions only.
+
+### Run 2 (21 Dec 2026): not killed
+
+`python3 runs/mem/mem2.py`, output `runs/mem/mem-run2.txt`. S2′ holds: for every n from 3 to 8 and every third by
+x₃/|x|, the worst statistic is between 0.55 and 0.97 of its band, none above 1. So the members are independent of one
+another in directions and not in shares.
+
+### What MEM shows
+
+Tom's test, as he put it, passes: the number of members does not change the read of a pair (S1, n = 2 to 8, K = 2 to
+64), while the numbers that are the configuration's change as R1732 says (C1 to C3). Two limits came with it. The
+pair's read is the same with the other members left free, or held in direction (run 2), and not with their share of the
+whole held (run 1): on the shares the members are not independent. And a member added keeps the old places as a face of
+the new, not the old weight there: on the face c = 0 the weight is 1/(a² + b²)^(3/2), not the chord's 1/(a² + b²). A
+reproduction (R1598): the classical facts are the turn-invariance of the even weight on directions and the dependence
+that a fixed total puts among shares (the Dirichlet's neutrality fails for the radial weight); no new number (R1698).

@@ -192,6 +192,10 @@ other (Tom: "a member is just an expanded definition of a facing"; "the relation
 ways the facing stand relative to each other"; "yes"): §1's definition and its note on the word facing, and §2's
 "Configured by the read".*
 
+*21 December 2026, MEM: §2's "Configured by the read" gains what MEM measured (Tom: "to test this, the number of
+members to the relation space should not matter, the should give the same result"; "Write and run MEM"): the pair's
+read is the same for 2 to 8 members; and a member added keeps the old places as a face, not the old weight there.*
+
 ---
 
 ## Opening
@@ -517,21 +521,29 @@ simplex). The weight on it is 1/|x|ⁿ per unit, |x| the length of the shares ta
 full and the rest empty, greatest at the nexus where all are equal, 2 for two and 3√3 for three. Its total is the
 all-positive share of the sphere of n directions, 2π^(n/2)/Γ(n/2)/2ⁿ: π/2 for two, π/2 again for three (an octant,
 4π/8), π²/8 for four, π²/12 for five. Counted instead by facings, π/2 each, one is π/2, two π, four 2π, eight 4π, the
-sphere held whole, and the count stops there because the next orthant is π²/8. A member added keeps the old relation
-space whole as a face of the new: where the new member is empty is the old one. All of it, the count and how it is
-counted, the freedoms, the weight, the total and where K pointers lie, is the stage's configuration, set by the read.
-The paint is whatever shows up where a pointer points, and it is the same under every configuration: the paint has no
-reason to care whether the relation space has one member or eight (R1732). That gives the split a clean reason.
-Whatever a configuration changes is the stage, and whatever stays the same under every configuration is the paint. So
-every total, π included, is a configuration's and never the paint's, the completion said for every count (R1639), and
-no data settle the configuration, as none settle the weight (R1695). "The stage is fixed" means the same whatever is
-played; configured means set by the read, as K is (§3). Why a read has the members it has is not known: the reason is
-not in the paint, which is the same under all of them, and not in the total, which follows from the count. A member is
-a facing, and three relations a, b and c are three members standing relative to each other, the triangle's π/2 that
+sphere held whole, and the count stops there because the next orthant is π²/8. A member added keeps the old places as a
+face of the new, where the new member is empty, but not the old weight there: on the face c = 0 of the triangle the
+weight is 1/(a² + b²)^(3/2), not the chord's 1/(a² + b²) (MEM run 1). All of it, the count and how it is counted, the
+freedoms, the weight, the total and where K pointers lie, is the stage's configuration, set by the read. The paint is
+whatever shows up where a pointer points, and it is the same under every configuration: the paint has no reason to care
+whether the relation space has one member or eight (R1732). That gives the split a clean reason. Whatever a
+configuration changes is the stage, and whatever stays the same under every configuration is the paint. So every total,
+π included, is a configuration's and never the paint's, the completion said for every count (R1639), and no data settle
+the configuration, as none settle the weight (R1695). "The stage is fixed" means the same whatever is played;
+configured means set by the read, as K is (§3). Why a read has the members it has is not known: the reason is not in
+the paint, which is the same under all of them, and not in the total, which follows from the count. A member is a
+facing, and three relations a, b and c are three members standing relative to each other, the triangle's π/2 that
 configuration's total; facings laid side by side, π/2 each, are another configuration (R1733). The statement is partly
 true by definition, the paint being what is pointed at, and bears on data only where data are shown to fall on one
 side. The pieces are classical (the orthants' areas; a chart chosen freely and what is described indifferent to it;
-parametricity, Reynolds 1983); the assembly is the series', not searched; no new number (R1698).
+parametricity, Reynolds 1983); the assembly is the series', not searched; no new number (R1698). **Measured (MEM).**
+The read of a pair does not change with the number of members: for n = 2 to 8, a million places each, the pair's median
+and its K slots (K = 2 to 64, laid from the map alone) stand within bands sized beforehand from simulated whole
+samples, while one member's being the greatest (1/n), the total and one member's median share change with n as the
+configuration's own (MEM run 1). The same holds with the others held in direction (x₃/|x| in thirds, run 2) and fails
+with their share of the whole held (x₃/Σx in thirds, run 1, killed, by up to 10.5 times the band): in directions the
+members are independent of one another, in shares they are not. A reproduction, the classical fact the turn-invariance
+of the even weight on directions; no new number (R1698; `plans/mem-plan.md`).
 
 **Charts.** The same weight in other coordinates: per unit of s it is 1/(1 + s²), steepest descent at s = 1/√3; per unit
 of ln s it is flat at the nexus; in log-odds it is the hyperbolic secant, Jeffreys's prior at twice the scale (R1643);

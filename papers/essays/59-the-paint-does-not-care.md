@@ -131,3 +131,8 @@ each, up to eight; the stage is configured by the read; why one member or eight 
 R1732 in `papers/serial-parallel-nowhere.md`. Classical: the simplex; the area of the sphere of n directions,
 2π^(n/2)/Γ(n/2), shared among its 2ⁿ orthants; J. C. Reynolds, "Types, abstraction and parametric polymorphism",
 *Information Processing 83* (1983).*
+
+*Erratum, 21 December 2026 (MEM run 1, `plans/mem-plan.md`): "A member added keeps the old stage whole" is true of the
+places, not of the weight. Where the new member is empty, the triangle's weight along the chord is 1/(a² + b²)^(3/2),
+not the chord's own 1/(a² + b²). What does stay the same, for any number of members, is the read of a pair with the
+others left free (MEM).*
