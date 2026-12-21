@@ -1423,6 +1423,14 @@ found from inside by composing until home returns. Counted in scratch on the 348
   map one package). Say the stage is configured by the read, naming no one who configures it (R1332, R1679). Not ruled:
   whether the number of members is a setting like K or fixed by the vantage, as the corner is (R1703). The note's
   reading. Nothing run; no new number (R1698).
+- **Why one member or eight is unknown** (21 Dec 2026; Tom: "unknown why a read would be configured with 1 member or 8
+  members.") The open point of the note above is answered as open: why a read has the members it has is not known. What
+  can be said is where the reason is not: not in the paint, which is the same under every configuration (R1705), so
+  nothing measured of what shows up will tell a one-member read from an eight; and not in the total, which follows from
+  the count (π/2 to 4π) and does not choose it. It stands beside what sets K, open until routes that share no premise
+  agree (R1659), and beside what a write is (R1706, R1713). State the count as a configuration and give no reason for
+  it; never say the paint or the play sets it, or that a count is preferred. Not ruled. Nothing run; no new number
+  (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
