@@ -1030,6 +1030,25 @@ found from inside by composing until home returns. Counted in scratch on the 348
   weight is mirrored about a = b, so mean, median and nexus are one place; in the slope chart there is no mean, and the
   word that holds in every chart is the stage's median (R1718). Classical throughout; nothing run; no new number
   (R1698).
+- **The relation space is N, K a subset.** Tom: "k would only show a portion of the relation space at once."; asked
+  whether the portion is of the paint or of the relation space: "the relation space is N. k would just be a a subset of
+  n." Where this stands against the record. It agrees with R1685, which names the whole the N relation space and what
+  is held in K slots the K relation space; with R1707, where a ring of K lies inside every finer ring and inside the
+  line's ring; and with "browse n, k at a time". It differs in wording from R1675 and R1678, which give N to the paint
+  (the river) and say the whole relation space is held at every K. K places can be a subset of a finer ring of N places
+  in two ways, both exact. Spread: where K divides N the K-layout's edges are every (N/K)th edge of the N-layout, so
+  the K places reach from all a to all b and hold the whole coarsely, which is R1675's reading. A stretch: K
+  neighbouring slots of the N-layout, a window. The stretch is what a read is after a write (the working wording,
+  R1713): K slots laid over the kept slot j are slots jK to jK + K − 1 of the K² layout, and after m writes the read is
+  a stretch of K among K^(m + 1), its place the record of the writes, m digits in base K. Checked in scratch at K = 8
+  for slots 0, 3 and 7: the 64-layout's nine edges about the slot, turned back by the slot's near edge and stepped
+  eightfold (slopes held as pairs, three doublings), land on the 8-layout's nine edges to 1.2·10⁻¹⁵. So the first read
+  is the spread and every later read a stretch, and a stretch is itself a whole relation space (home at its near edge,
+  the horizon at its far edge), which is why a read cannot tell which it is (R1707). The toolbar is the stretch: K
+  buttons showing of N, turned to the rest. "A portion at once" reads as the stretch. Not ruled: which of the two Tom
+  means, and that N is the relation space's and not the paint's, which would be a new ruling refining R1675 and R1678;
+  no ruling is changed here. The page "Blue to red" draws the spread. Classical (nested partitions, digits in base K);
+  nothing run; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
