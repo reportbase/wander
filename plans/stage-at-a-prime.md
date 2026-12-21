@@ -1457,6 +1457,10 @@ found from inside by composing until home returns. Counted in scratch on the 348
   relative to one another. Both are the stage's (R1732), and the paint is the same under either. It is R1684 ("the set
   of all possible ways two relations stand relative to each other") said of facings and for any number. The note's
   reading, not ruled. Nothing run; no new number (R1698).
+- **Ruled: R1733** (21 Dec 2026; Tom: "yes") The notes "A member is a facing, expanded" and "The relation space is
+  every way the facings stand" are ruled as R1733: a member is a facing, and the relation space is every way the
+  facings stand relative to each other; a, b and c are three members. Still not ruled: the quarter turn against the
+  pages' full turn, and why a read has the members it has.
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number

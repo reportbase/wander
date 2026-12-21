@@ -187,6 +187,11 @@ total are the stage's configuration, set by the read, and the paint is the same 
 the split (Tom: "record and update the papers and essays. to me this provides a clean reason for the stage and the
 paint."); §1 points to it. Essay 59 tells it.*
 
+*21 December 2026, R1733: a member is a facing, and the relation space is every way the facings stand relative to each
+other (Tom: "a member is just an expanded definition of a facing"; "the relation space is just the set of all possible
+ways the facing stand relative to each other"; "yes"): §1's definition and its note on the word facing, and §2's
+"Configured by the read".*
+
 ---
 
 ## Opening
@@ -295,16 +300,20 @@ so, the chord through the pivot (the working note's reading, not ruled).
   containers are two things, and "filling one empties the other" has to be imposed by fixing a total. A container is a
   fair
   picture of a thing with an amount, a write (§4), and never of a relation (R1681).
-- *A facing apart from it.* What the series long called a facing is the relation space itself (R1679). The word is kept
-  only where the double vantage names its quarter turn (R1637, §6).
+- *A facing apart from it.* What the series long called a facing is the relation space itself (R1679). The word was
+  kept only where the double vantage names its quarter turn (R1637, §6); since R1733 it is back as the member: a
+  relation space is every way its facings stand relative to each other, and one facing alone is the relation space of
+  one member, the quarter turn.
 
 **The relation space is what is read.** It is the set of all possible ways two relations stand relative to each other
-(R1684). A thing is a write (§4); a write leaves a bit, which of two ends; and two ends named are a relation space,
-every way they stand, which is the next read (R1645, R1679). The premise of the series is this, in its plainest form:
-what a read holds is a relation space; the classical echoes are Leibniz's space as relations, Kant's space given before
-experience and Rovelli's relational quantum mechanics (R1672). What the series adds is that one specific structure
-follows from two relations alone and is the same for every pair. Where a relation space comes from is the single
-vantage: forced, it has one (§5; R1719).
+(R1684). Its members are facings: the relation space is the set of all possible ways the facings stand relative to each
+other, a facing being one member, full or empty, its quarter turn π/2 when it stands alone (R1733). A thing is a write
+(§4); a write leaves a bit, which of two ends; and two ends named are a relation space, every way they stand, which is
+the next read (R1645, R1679). The premise of the series is this, in its plainest form: what a read holds is a relation
+space; the classical echoes are Leibniz's space as relations, Kant's space given before experience and Rovelli's
+relational quantum mechanics (R1672). What the series adds is that one specific structure follows from two relations
+alone and is the same for every pair. Where a relation space comes from is the single vantage: forced, it has one (§5;
+R1719).
 
 **One relation space, and prior to geometry.** Relation spaces are rare: one has been identified (R1692), and a and b
 are that one (R1724). Whatever two things are anchored to each other, different, and composed by the turn are a and b,
@@ -514,14 +523,15 @@ counted, the freedoms, the weight, the total and where K pointers lie, is the st
 The paint is whatever shows up where a pointer points, and it is the same under every configuration: the paint has no
 reason to care whether the relation space has one member or eight (R1732). That gives the split a clean reason.
 Whatever a configuration changes is the stage, and whatever stays the same under every configuration is the paint. So
-every total, π included, is a configuration's and never the paint's, the completion said for every count (R1639),
-and no data settle the configuration, as none settle the weight (R1695). "The stage is fixed" means the same whatever
-is played; configured means set by the read, as K is (§3). Why a read has the members it has is not known: the reason
-is not in the paint, which is the same under all of them, and not in the total, which follows from the count. Whether a
-member is a share or a facing is itself a configuration, and is not ruled. The statement is partly true by definition,
-the paint being what is pointed at, and bears on data only where data are shown to fall on one side. The pieces are
-classical (the orthants' areas; a chart chosen freely and what is described indifferent to it; parametricity, Reynolds
-1983); the assembly is the series', not searched; no new number (R1698).
+every total, π included, is a configuration's and never the paint's, the completion said for every count (R1639), and
+no data settle the configuration, as none settle the weight (R1695). "The stage is fixed" means the same whatever is
+played; configured means set by the read, as K is (§3). Why a read has the members it has is not known: the reason is
+not in the paint, which is the same under all of them, and not in the total, which follows from the count. A member is
+a facing, and three relations a, b and c are three members standing relative to each other, the triangle's π/2 that
+configuration's total; facings laid side by side, π/2 each, are another configuration (R1733). The statement is partly
+true by definition, the paint being what is pointed at, and bears on data only where data are shown to fall on one
+side. The pieces are classical (the orthants' areas; a chart chosen freely and what is described indifferent to it;
+parametricity, Reynolds 1983); the assembly is the series', not searched; no new number (R1698).
 
 **Charts.** The same weight in other coordinates: per unit of s it is 1/(1 + s²), steepest descent at s = 1/√3; per unit
 of ln s it is flat at the nexus; in log-odds it is the hyperbolic secant, Jeffreys's prior at twice the scale (R1643);

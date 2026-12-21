@@ -9769,6 +9769,30 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - **Carried out.** *Reads and Writes* §1 (a sentence after the three parties) and §2 ("Configured by the read", after
     the Cauchy's two uses), and a header line. Essay 59, *The paint does not care*. CLAUDE.md: a line at the top of
     "The stage and the paint". `plans/stage-at-a-prime.md` §8: the five notes say they are ruled.
+- **R1733** (21 Dec 2026; Tom: "a member is just an expanded definition of a facing"; "the relation space is just the
+  set of all possible ways the facing stand relative to each other"; "yes"). A member is a facing, and the relation
+  space is the set of all possible ways the facings stand relative to each other. Refines R1684, R1732, R1679, R1637,
+  R1721.
+  - **The ruling.** Tom's two sentences, and his yes to the question put ("Record the facing definition as R1733,
+    refining R1684 and R1732?"). A member is a facing, expanded: one member, full or empty by itself, is a facing, its
+    quarter turn π/2 when it stands alone. The relation space is every way the facings stand relative to each other.
+    R1684 ("the set of all possible ways two relations stand relative to each other") said of facings and for any
+    number.
+  - **Three relations.** a, b and c are three facings, three members, and the triangle a + b + c = 1 is every way they
+    stand relative to each other (R1721). Its total, π/2, is what that configuration gives, not three quarter turns
+    added. Facings laid side by side, each its own quarter, are another configuration: n·π/2, four the turn, eight the
+    sphere held whole. Both are the stage's, and the paint is the same under either (R1732).
+  - **The word facing.** R1679 said "say relation space, not facing" and R1637 kept "facing" for the double vantage's
+    quarter turn. The word is back as the member, the unit a relation space is made of; one facing alone is the
+    relation space of one member, which is what R1106 called a facing. Say "facing" for a member and "relation space"
+    for every way the facings stand; R1637's quarter turn is one facing standing alone.
+  - **Answers.** R1732's first open point (a share or a facing): a facing. What the shares counted (the simplex's
+    totals) is how the facings stand within one configuration, not how many members there are.
+  - **Not ruled.** Whether the whole relation space takes a quarter turn or the pages' full turn; why a read has the
+    members it has (R1732).
+  - **Carried out.** *Reads and Writes* §1 (the definition and the note on the word facing) and §2 ("Configured by the
+    read"), a header line; CLAUDE.md a line at the top of "The sweep, the read and Ω"; `plans/stage-at-a-prime.md` §8,
+    the two notes marked ruled. No new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -11994,6 +12018,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   The members are facings and the relation space every way they stand relative to each other: a, b, c are three
   members, the triangle's π/2 that configuration's; n·π/2 is facings laid side by side, another configuration (R1732).
   R1684 said of facings. No new number (R1698).
+- **R1733 recorded** (21 Dec 2026; Tom: "yes"). A member is a facing; the relation space is every way the facings stand
+  relative to each other. *Reads and Writes* §1 and §2, CLAUDE.md. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
