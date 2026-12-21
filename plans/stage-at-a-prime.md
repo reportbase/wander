@@ -1346,6 +1346,19 @@ found from inside by composing until home returns. Counted in scratch on the 348
   record is the counted route to the double vantage's whole, and the two typically agree and need not (R1710): the
   record has 2K finds and no π, the declared circle every point and π. Not ruled: whether the double vantage is the
   full rotation and its record, or the declared circle the record approaches. Nothing run; no new number (R1698).
+- **Empty to full is a description, not a relation.** (21 Dec 2026; Tom: "this is a good question. a single relation
+  can be empty to full. the more full it is, the less empty it is. but that is not a relation, it just a description of
+  the situation,", of whether the whole relation space takes a quarter turn or a full one) One relation, filled from
+  empty to full, is x and 1 − x: the more full, the less empty, and the two add to one. That satisfies a + b = 1, and
+  it passes §1's test of *Reads and Writes* as written ("does more of a mean less of b because of what a and b are?"):
+  full and empty are each other's by what they are. Yet it is one relation said twice, a description of where it
+  stands, not two relations standing to each other. What excludes it is R1689's second word: a and b are anchored *and
+  different*, not two lots of the same stuff, and full and empty are one stuff and its complement. Along and across are
+  two directions; the full and the empty of a glass are one amount. So §1's test is necessary and not sufficient, and
+  the chord a + b = 1 read as a fill (b's share from empty to full) is a description laid on the relation space, not
+  the relation. The note's reading, not ruled; it bears on R1732, drafted and not recorded (the whole relation space a
+  full turn at the pivot). R204's "I don't like the term fill levels" said something near it. Nothing run; no new
+  number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
