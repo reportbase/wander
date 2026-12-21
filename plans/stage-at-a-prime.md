@@ -1334,6 +1334,18 @@ found from inside by composing until home returns. Counted in scratch on the 348
   sums to 1, but that 1 is a total kept between two balls, buckets by R1689. In one line: a relation space is a + b = 1
   for an anchored pair, and the Cauchy is what a turn lays on it. The note's reading, not ruled. Nothing run; no new
   number (R1698).
+- **One demo, both vantages.** (21 Dec 2026; Tom: "so this is a demo of both shv and dhv. the dhv would be the full
+  rotation and storing what we found at each point.") The pages show the single vantage as one look from the pivot: one
+  hemisphere, K pointers each pointing at whatever is there, nothing kept from one look to the next. Turned once round,
+  the pivot passes every place of the relation space in 2K slots, through the join behind where all a meets all b;
+  storing what each slot found as the turn goes leaves a record of the whole at the slots' resolution, a count of
+  writes and no declaration (R1607). The note's reading of how this stands to the rulings: R1667 names the record of
+  many writes, counted, as a third way to the whole, beside the double vantage, which joins every read into one sphere
+  by declaring the whole at once (V = H, π at the total) rather than visiting it; the turn's dotted circle is that
+  circle, and it closes behind by a total where the turn crosses the join (R1711, R1731). So the full rotation with a
+  record is the counted route to the double vantage's whole, and the two typically agree and need not (R1710): the
+  record has 2K finds and no π, the declared circle every point and π. Not ruled: whether the double vantage is the
+  full rotation and its record, or the declared circle the record approaches. Nothing run; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
