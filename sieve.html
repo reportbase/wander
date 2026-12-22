@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rings along a row</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages; gold marks a ring's join. The page carries no text: the
+   account is the paper's (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #eceef2;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #d99a00;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #20242b;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #f0b429; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #20242b;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #f0b429; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: flex-end; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl > span { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+@media (max-width: 640px) { h1 { font-size: 25px; } .figure { padding: 8px; } }
+.figure svg { display: block; width: 100%; height: auto; }
+svg text { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Rings along a row</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="ctl"><span id="lm">Row</span><div class="seg" id="segM" role="group" aria-labelledby="lm"></div></div>
+    <div class="ctl"><span id="ll">What the places hold</span><div class="seg" id="segL" role="group" aria-labelledby="ll"></div></div>
+    <div class="ctl"><span id="lr">Roll the rings</span><div class="seg" role="group" aria-labelledby="lr">
+      <button type="button" id="bStep">Step</button><button type="button" id="bPlay">Play</button><button type="button" id="bAll">To the end</button><button type="button" id="bReset">Reset</button>
+    </div></div>
+    <div class="ctl"><span id="ls">Speed</span><div class="seg" id="segS" role="group" aria-labelledby="ls"></div></div>
+  </div>
+
+  <div class="figure"><svg id="row" role="img" aria-label="The row, the rings and where their joins land"></svg></div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // THE SIEVE AS RINGS (R1712, R1715). Three acts and no other: a ring begins at a place nothing has landed on, its
+  // places as many as the places from the start to it; the ring is rolled along the row, its size at a time; each time
+  // its join comes round, the place under it is marked with the ring's colour. No label is looked at. A place no
+  // shorter ring lands on is where a new ring begins. The row is laid from its first place, where a ring of two can
+  // first begin; the mark before it is the row's own start.
+  var MS = [[60, '60'], [120, '120'], [240, '240']];
+  var LABELS = [['plain', 'Nothing'], ['fruit', 'Fruit'], ['colour', 'Colours'], ['shuffle', 'Shuffled fruit']];
+  var SPEEDS = [[420, 'Slow'], [120, 'Medium'], [25, 'Fast']];
+  var RINGC = ['#2a5cff', '#ff3228', '#1aa36b', '#a347d6', '#ef7d1a', '#0aa3b8', '#c2337a', '#6b8e23', '#8a5a2b', '#4b5bd6'];
+  var state = { M: 120, label: 'fruit', i: 0, play: false, ms: 120, shuffle: 1 };
+  var css = function (v) { return getComputedStyle(document.documentElement).getPropertyValue(v).trim(); };
+  var f1 = function (x) { return x.toFixed(1); };
+  function hash(n) { var h = Math.imul(n + 0x9E3779B9 | 0, 0x85EBCA6B); h ^= h >>> 13; h = Math.imul(h, 0xC2B2AE35); h ^= h >>> 16; return (h >>> 0) / 4294967296; }
+
+  // The schedule of acts, worked out by the same three acts: begin, roll, mark.
+  var events = [], forM = 0;
+  function schedule() {
+    if (forM === state.M) return; forM = state.M; events = [];
+    var M = state.M, landed = new Uint8Array(M + 1), ring = 0;
+    for (var p = 2; p <= M; p++) {
+      if (landed[p]) { events.push({ t: 'pass', at: p }); continue; }
+      events.push({ t: 'begin', at: p, k: p, ring: ring });
+      for (var m = 2 * p; m <= M; m += p) { events.push({ t: 'hop', at: m, k: p, ring: ring }); landed[m] = 1; }
+      ring++;
+    }
+  }
+
+  var FRUITC = ['#e0382f', '#b6cc3a', '#7a3fa6', '#f2cf1d', '#5b3ab0', '#ef7d1a'];
+  function decor(place, x, y, s) {
+    var lab = state.label; if (lab === 'plain') return '';
+    if (lab === 'colour') return '<rect x="' + f1(x + 3) + '" y="' + f1(y + 3) + '" width="' + f1(s - 6) + '" height="' + f1(s - 6) + '" rx="6" fill="hsl(' + Math.round(hash(place) * 360) + ' 60% 60%)" opacity="0.35"/>';
+    var h = lab === 'shuffle' ? hash(place * 31 + state.shuffle * 977) : hash(place);
+    var c = FRUITC[Math.floor(h * FRUITC.length)], cx = x + s * 0.5, cy = y + s * 0.42, r = s * 0.17;
+    return '<circle cx="' + f1(cx) + '" cy="' + f1(cy) + '" r="' + f1(r) + '" fill="' + c + '" opacity="0.85"/>' +
+      '<ellipse cx="' + f1(cx + r * 0.5) + '" cy="' + f1(cy - r * 1.05) + '" rx="' + f1(r * 0.45) + '" ry="' + f1(r * 0.2) + '" fill="#3aa34a" opacity="0.85"/>';
+  }
+  // a ring of k places drawn as beads, its join gold (past sixteen a plain ring, the join still gold)
+  function ringGlyph(k, cx, cy, r, col) {
+    var o = ['<circle cx="' + f1(cx) + '" cy="' + f1(cy) + '" r="' + f1(r) + '" fill="none" stroke="' + col + '" stroke-width="1.6"/>'];
+    if (k <= 16) for (var j = 0; j < k; j++) { var a = -Math.PI / 2 + 2 * Math.PI * j / k;
+      o.push('<circle cx="' + f1(cx + r * Math.cos(a)) + '" cy="' + f1(cy + r * Math.sin(a)) + '" r="' + f1(Math.max(1.2, Math.min(2.6, r * 0.9 * Math.sin(Math.PI / k)))) + '" fill="' + col + '"/>'); }
+    var a0 = -Math.PI / 2 - Math.PI / Math.max(k, 6), a1 = -Math.PI / 2;
+    o.push('<path d="M' + f1(cx + r * Math.cos(a0)) + ' ' + f1(cy + r * Math.sin(a0)) + ' A' + f1(r) + ' ' + f1(r) + ' 0 0 1 ' + f1(cx + r * Math.cos(a1)) + ' ' + f1(cy + r * Math.sin(a1)) + '" fill="none" stroke="' + css('--join') + '" stroke-width="3.2" stroke-linecap="round"/>');
+    return o.join('');
+  }
+
+  function draw() {
+    schedule();
+    var M = state.M, cols = M > 120 ? 16 : 12, svg = document.getElementById('row');
+    var W = 820, pad = 10, s = (W - 2 * pad) / cols, rows = Math.ceil((M - 1) / cols), H = rows * s + 2 * pad;
+    var pos = function (place) { var k = place - 2; return [pad + (k % cols) * s, pad + Math.floor(k / cols) * s]; };
+    // what the acts so far have left
+    var marks = [], began = {}, scanned = 1, cur = null, i;
+    for (i = 0; i < state.i && i < events.length; i++) { var e = events[i];
+      if (e.t === 'hop') (marks[e.at] = marks[e.at] || []).push(e.ring);
+      else { scanned = e.at; if (e.t === 'begin') began[e.at] = e; } }
+    if (state.i > 0 && state.i <= events.length) cur = events[state.i - 1];
+    var o = [];
+    for (var place = 2; place <= M; place++) {
+      var p = pos(place), x = p[0], y = p[1], m = marks[place] || [], b = began[place];
+      var reached = place <= scanned;
+      o.push('<rect x="' + f1(x + 2) + '" y="' + f1(y + 2) + '" width="' + f1(s - 4) + '" height="' + f1(s - 4) + '" rx="7" fill="' +
+        (b ? css('--panel') : reached && m.length ? css('--faint') : css('--panel')) + '" stroke="' + (b ? css('--fg') : css('--hair')) + '" stroke-width="' + (b ? 2 : 1) + '"/>');
+      o.push(decor(place, x, y, s));
+      if (b) o.push(ringGlyph(b.k, x + s / 2, y + s * 0.44, s * 0.27, RINGC[b.ring % RINGC.length]));
+      // the marks: one dot a ring whose join landed here, in that ring's colour
+      var n = m.length, dr = Math.min(s * 0.07, 4.2), gap = dr * 2.6, x0 = x + s / 2 - (n - 1) * gap / 2;
+      for (var j = 0; j < n; j++) o.push('<circle cx="' + f1(x0 + j * gap) + '" cy="' + f1(y + s * 0.8) + '" r="' + f1(dr) + '" fill="' + RINGC[m[j] % RINGC.length] + '"/>');
+    }
+    // the act just done: the rolling ring on the place its join came round to
+    if (cur && cur.t === 'hop') {
+      var q = pos(cur.at), col = RINGC[cur.ring % RINGC.length];
+      o.push('<rect x="' + f1(q[0] + 1) + '" y="' + f1(q[1] + 1) + '" width="' + f1(s - 2) + '" height="' + f1(s - 2) + '" rx="8" fill="none" stroke="' + col + '" stroke-width="3"/>');
+      o.push(ringGlyph(cur.k, q[0] + s / 2, q[1] + s * 0.44, s * 0.27, col));
+    } else if (cur) {
+      var q2 = pos(cur.at);
+      o.push('<rect x="' + f1(q2[0] + 1) + '" y="' + f1(q2[1] + 1) + '" width="' + f1(s - 2) + '" height="' + f1(s - 2) + '" rx="8" fill="none" stroke="' + css('--fg') + '" stroke-width="3"/>');
+    }
+    svg.setAttribute('viewBox', '0 0 ' + W + ' ' + f1(H)); svg.innerHTML = o.join('');
+    controls();
+  }
+
+  var timer = 0;
+  function step() { if (state.i >= events.length) { stop(); return; } state.i++; draw(); }
+  function stop() { state.play = false; clearInterval(timer); timer = 0; draw(); }
+  function start() { if (state.i >= events.length) state.i = 0; state.play = true; clearInterval(timer); timer = setInterval(step, state.ms); draw(); }
+  function seg(id, items, get, set) {
+    var el = document.getElementById(id); el.innerHTML = '';
+    items.forEach(function (it) { var b = document.createElement('button'); b.type = 'button'; b.textContent = it[1];
+      b.setAttribute('aria-pressed', String(String(get()) === String(it[0])));
+      b.onclick = function () { set(it[0]); draw(); }; el.appendChild(b); });
+  }
+  function controls() {
+    seg('segM', MS, function () { return state.M; }, function (v) { state.M = +v; state.i = 0; stop(); });
+    seg('segL', LABELS, function () { return state.label; }, function (v) { if (v === 'shuffle') state.shuffle++; state.label = v; });
+    seg('segS', SPEEDS, function () { return state.ms; }, function (v) { state.ms = +v; if (state.play) start(); });
+    var bp = document.getElementById('bPlay'); bp.textContent = state.play ? 'Pause' : 'Play'; bp.setAttribute('aria-pressed', String(state.play));
+    document.getElementById('bStep').disabled = document.getElementById('bAll').disabled = state.i >= events.length;
+  }
+  document.getElementById('bStep').onclick = function () { stop(); step(); };
+  document.getElementById('bPlay').onclick = function () { if (state.play) stop(); else start(); };
+  document.getElementById('bAll').onclick = function () { stop(); state.i = events.length; draw(); };
+  document.getElementById('bReset').onclick = function () { stop(); state.i = 0; draw(); };
+  if (window.matchMedia) window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', draw);
+  schedule(); state.i = 0; draw();
+})();
+</script>
+</body>
+</html>
