@@ -12579,6 +12579,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   to the arithmetic's error at K = 5, 8, 16, and misses a bell curve's by 0.58 to 0.96 of a radian. A rippled density
   with 8 even slots at the Cauchy's edges is uneven in 5. §3 of *Reads and Writes* has the passage, and two sentences
   of §2 and one of §5 are corrected. R1751.
+- **Any centre, a demo of the read by itself** (22 Dec 2026; Tom: "make the demo"; `any-centre.html`, R1751). One read
+  three ways: the places on a ring with the density drawn outward, the density by the share from the centre, and the K
+  slots counted. Moving the centre moves the peak and leaves the slots even; the page's own slots hold equal weight
+  under either rule (summed on the page to four places). The buckets' rule is there to show an even read with no peak.
+  No claim added.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
