@@ -208,11 +208,11 @@ c/a. Each two of the three are a pair with its own nexus, the lines a = b, b = c
 The even measure is the two-dimensional Cauchy, on the triangle db dc/(a² + b² + c²)^(3/2): each pair's nexus halves
 it, and the near field, where a is the greatest, is a third (R220, R221). One against the other two is not a pair of
 that kind: no place is both its nexus and its median (a greater than b + c holds 0.21635 of the weight). The
-composition of shares (§2) and the handover, the step that lays the half a write keeps over the whole again (§5), leave
-the stage, the read's weight (§2), as it was only when there are two members, so the cycle is still a pair's (§5). With
-n other parties the same, once per party, the near field 1/(n + 1) (R225). Drawn as directions they are the same three
-(§10). How many members a relation space has, and so its freedoms, its weight and its total, is the stage's
-configuration, set by the read; the paint is the same under every one (§2, R1732).
+composition of shares (§2) and the handover, the step that lays the half a write keeps over the whole again (§5),
+leave the stage, the read's weight (§2), as it was only when there are two members, so the cycle is still a pair's
+(§5). With n other parties the same, once per party, the near field 1/(n + 1) (R225). Drawn as directions they are the
+same three (§10). How many members a relation space has, and so its freedoms, its weight and its total, belongs to the
+shape held whole, and no read can tell it; the paint is the same under every one (§2; R1732, R1769).
 
 ## 2. The weight on a relation space
 
@@ -482,7 +482,7 @@ listed as known; the derivation from the thumb was searched for and not found st
 at once: the middle is then not at 1 but at 1.73 with three facings, 2.26 with four and 6.35 with twenty. That is the
 shape held whole, the dual vantage's, and what follows is about it.
 
-**Configured by the read.** Build a relation space one member at a time. One thing full or empty by itself is one
+**The shape, member by member.** Build a relation space one member at a time. One thing full or empty by itself is one
 freedom, a share from 0 to 1, the quarter turn, π/2 in the share's angle. A second adds a partner and no freedom, the
 chord, still one share. A third adds one, the triangle (§1). With n members the relation space is every way n shares
 stand that total 1, n − 1 freedoms (classically the simplex).
@@ -523,15 +523,18 @@ and they give shapes the count does not: a ring whose every place is a ring is a
 one where no read has set a home is a question about the world, how things aggregate (R1671), and two finished systems
 with nothing tying them are still two amounts (§1).
 
-*The stage is what is configured.* All of it, the count and how it is counted, the freedoms, the weight, the total and
-where K pointers lie, is the stage's configuration, set by the read. The paint is whatever shows up where a pointer
-points, and it is the same under every configuration: the paint has no reason to care whether the relation space has
-one member or eight (R1732).
+*The stage is what is configured.* The stage's configuration has two parts, and they have different owners (R1769).
+The count of facings, how it is counted, the freedoms, the weight over all of them and the total belong to the shape
+held whole. How finely a read is held, K, and so where its pointers lie, belong to the read. A read is one relation
+whatever the count, so it neither sets the number of facings nor can tell it (R1764); what does set it is not known.
+The paint is whatever shows up where a pointer points, and it is the same under every configuration: the paint has no
+reason to care whether the relation space has one member or eight (R1732).
 
 That gives the split a clean reason. Whatever a configuration changes is the stage, and whatever stays the same under
 every configuration is the paint. So every total, π included, is a configuration's and never the paint's, the
 completion said for every count (R1639), and no data settle the configuration, as none settle the weight (R1695). "The
-stage is fixed" means the same whatever is played; configured means set by the read, as K is (§3).
+stage is fixed" means the same whatever is played, and a configuration, the shape's or the read's, is never the
+paint's to set.
 
 **Measured (MEM).** The read of a pair does not change with the number of members: for n = 2 to 8, a million places
 each, the pair's median and its K slots (K = 2 to 64, laid from the map alone) stand within bands sized beforehand from
@@ -3235,16 +3238,16 @@ large body of work (R1650): its failed mean and its median (Poisson 1824; Cauchy
 **What is ours** is the framing, and first the assembly: relation space prior to geometry (R1682), a read as one
 relation with its thumb at 1, however many facings there are (§2; R1761, R1764), read and write as the two acts on it,
 the Cauchy as the stage, derived from the single vantage and held as a read where classical takes it as the law of a
-record (§2; R1699), and the K relation space against the N relation space (R1658, R1666). The stage is configured by
-the read, and the paint is the same under every configuration (§2; R1732). Then a chain from one premise (§5; R1716,
-R1719). A single vantage, forced, has one hemisphere, no size and a finite capacity. The capacity closes into a ring
-by the join, from inside, with no total and no N (§5; R1704, R1711). The ring rolled along a row gives the arithmetic
-of whole numbers (§6a), and K equal shares of it, repeated, give the Cauchy. The order is the reverse of the classical
-one, which takes the circle as given or builds it from the whole numbers already had (R1717). The chain is not from
-nothing: it puts in that no facing is preferred, that a and b recombine linearly, or the conditions from which that
-follows (§2; R1741, R1742), and for the arithmetic a row of discrete things, same or different, and a mark. Every
-piece is classical; as an assembly and a derivation it is a candidate for new, on a thin search, and it gives no new
-number (R1698).
+record (§2; R1699), and the K relation space against the N relation space (R1658, R1666). The stage is configured, by
+the shape held whole in how many facings there are and by the read in K, and the paint is the same under every
+configuration (§2; R1732, R1769). Then a chain from one premise (§5; R1716, R1719). A single vantage, forced, has one
+hemisphere, no size and a finite capacity. The capacity closes into a ring by the join, from inside, with no total and
+no N (§5; R1704, R1711). The ring rolled along a row gives the arithmetic of whole numbers (§6a), and K equal shares
+of it, repeated, give the Cauchy. The order is the reverse of the classical one, which takes the circle as given or
+builds it from the whole numbers already had (R1717). The chain is not from nothing: it puts in that no facing is
+preferred, that a and b recombine linearly, or the conditions from which that follows (§2; R1741, R1742), and for the
+arithmetic a row of discrete things, same or different, and a mark. Every piece is classical; as an assembly and a
+derivation it is a candidate for new, on a thin search, and it gives no new number (R1698).
 
 The read has a mechanism besides (§5a; R1756): any a and b that something acts on alike, tied so that a + b = 1, a
 thumb driven by which way they tip to where they are level, and the ring of K counted in it. No size is known and no
