@@ -1,0 +1,9 @@
+1. a ball keeps a=(1-s^2)/(1+s^2) of its weighed speed and passes on b=2s/(1+s^2), s^2 the masses' ratio; 3200 cases, wrong: {'share': 0, 'arc': 0, 'whole': 0, 'same if s inverted': 0}
+   passed on, s = 1/10 1/4 1/2 1 2 10: ['20/101', '8/17', '4/5', '1', '4/5', '20/101']
+2. of 3,000 kicks: {'unequal, another arrival leaves it the same': 2978, 'unequal': 2978, 'its start known, told exactly': 3000, 'equal, told exactly': 3000}
+3. K = 2 to 64: start not known, the keeper alone tells nothing; with its start it tells all; wrong: 0
+4. 2 places, rest 1: can settle False; 4. 2 places, rest 2: can settle True; 4. 2 places, rest 3: can settle True; 4. 3 places, rest 1: can settle False; 4. 3 places, rest 2: can settle False; 4. 3 places, rest 3: can settle True; 
+5. loop of 3, whole passed on at the first: with the thing again after [0, 4, 8] ; in part (4/5 passed): fresh others leave a^n True , just before 2.2e-01, just after +0.770, a^(N+1)+b^2 True
+5. loop of 10, whole passed on at the first: with the thing again after [0, 11, 22] ; in part (4/5 passed): fresh others leave a^n True , just before 6.0e-03, just after +0.644, a^(N+1)+b^2 True
+5. loop of 30, whole passed on at the first: with the thing again after [0, 31, 62] ; in part (4/5 passed): fresh others leave a^n True , just before 2.2e-07, just after +0.640, a^(N+1)+b^2 True
+6. 10 places shuffled: never fails to come back; mean wait 6; 6. 100 places shuffled: never fails to come back; mean wait 49; 6. 1000 places shuffled: never fails to come back; mean wait 507; 6. 10000 places shuffled: never fails to come back; mean wait 4886; 
