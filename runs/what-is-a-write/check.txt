@@ -1,0 +1,15 @@
+1. the handover on the read's own ring: far half of s(+)1 is the near half of s: True ; the share is dropped to a pair {s, s(+)1}
+2. every keeping rule, tried in full: rules, rules with no break (ring), with none when opened, total of breaks mod K
+   K=2 M=4: 16 rules, unbroken on the ring 0, unbroken with the join opened 2, total [1] (= -1)
+   K=2 M=12: 4096 rules, unbroken on the ring 0, unbroken with the join opened 2, total [1] (= -1)
+   K=3 M=6: 729 rules, unbroken on the ring 0, unbroken with the join opened 3, total [2] (= -1)
+   K=3 M=9: 19683 rules, unbroken on the ring 0, unbroken with the join opened 3, total [2] (= -1)
+   K=4 M=6: 4096 rules, unbroken on the ring 0, unbroken with the join opened 4, total [3] (= -1)
+   K=5 M=5: 3125 rules, unbroken on the ring 0, unbroken with the join opened 5, total [4] (= -1)
+   K=8 M=4: 4096 rules, unbroken on the ring 0, unbroken with the join opened 8, total [7] (= -1)
+3. 4,000 walks that come home below: change in the record differs between rules: 0 ; one step further, it differs in 3056
+4. a share drops a size and nothing else; size by three rules scales with the pair; wrong: 0
+   counted in a unit by doubling: size = u*2^q*r rebuilt, wrong: 0 ; sizes with nothing left over: 1 of 3,000
+5. home (1,0) carried on by the nexus, as pairs: [(1, 1), (0, 2), (-2, 2), (-4, 0), (-4, -4), (0, -8), (8, -8), (16, 0)] (share home again at the 4th with the sign turned, at the 8th with it back)
+6. a kick v -> v+d is undone by d alone at every v; wrong: 0 ; two kicks land together only from one v
+7. the distance a slope drops, had back from a second pivot a link away; wrong: 0

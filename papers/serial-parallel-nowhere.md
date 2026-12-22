@@ -12410,6 +12410,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   transformation bias where it said Lutz and Kelker's, the Březno depths (16% high, 21% low), Fama as Mandelbrot's
   supporter. The mass, the drone's calls, BKT's quartiles and "ties elsewhere" in *Reads and Writes* too. No run's
   output, plan or ruling changed. The small items are in `plans/physics-paper-check.md`.
+- **What a write is, one candidate** (22 Dec 2026; Tom: "Work on the write"; `plans/what-is-a-write.md`,
+  `runs/what-is-a-write/`; no ruling). The candidate: a write is what the reads do not hold, kept where a later read
+  can meet it. What they do not hold is of two kinds, which one of K (the handover lands s and s ⊕ 1 on one share) and
+  the size (a share is the same for every multiple of its pair), so the two senses of R896 and R1664 are one. Which
+  one of K has to jump: once round the ring handed on is one K-th round the ring before, so no rule names the slot
+  without a break, the breaks' total always one slot, and with the join opened K unbroken rules exist. A size is kept
+  with no break (a + b, or the greater) until it is counted in a unit, when the join comes
+  back. So R1704's first conjecture is shown necessary for slots and counts and false for a bare size. Of nine uses of
+  the word six fit and three fit in part: a kick, a which-way record, the browse page's mark, each an act that changes
+  something. Not said: that anything keeps it, what does, or what making a write does. Classical (coverings, moving
+  frames, units as torsors, Bennett 1973), four thin searches; no new number (R1698). Asked of Tom: whether a bare
+  size, with no unit, is a write.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
