@@ -34,6 +34,12 @@ the world, that is what the paper calls a **write**, and a thing is a write (§4
 known, and what is said of it is provisional (R1713). No thing reads. A bit picked names two ends, and two ends are a
 relation space, the next read; so reads and writes go in a cycle (§5).
 
+**A mechanism.** Take any two continuous things that something acts on alike, as gravity does on two weights, and tie
+them so that a + b = 1. Which way they tip drives a point, the **thumb**, to where the two are level, with neither
+size known, and the read is counted in it (§5; R1755 to R1757). By itself it says nothing of a and b. It sets the
+unit, and is for reading other things against them (R1758). Its parts are old; put together so, they were not found,
+on a thin search.
+
 **Two vantages** (§6). The **single vantage** (the SHV, single hemispherical vantage) faces one hemisphere, gives a and
 b no size, and reads how they stand. The **double vantage** (the DHV, dual hemispherical vantage) holds both
 hemispheres, gives a and b sizes A and B and declares them equal, B = A; so it has amounts, a total, a mean, the circle
@@ -1162,6 +1168,18 @@ gives (R1744), not a and b. So what drives the thumb sets how far, and the orien
 picked point of R1633, the thumb the gap between them. Any place can still be home (§3); two streams do not say which
 (`plans/centre-or-unit.md`, `runs/read-alone/centre-unit.py`).
 
+**What it is for.** The level sets the unit, and by itself the mechanism tells nothing more (R1758). The thumb is half
+way round whatever a and b are, so its ring says nothing of them; what they did is in where the thumb went, a size and
+not one of K. The ring is for reading other things against them. A share, like a strength, is told in slots only
+against another.
+
+Take a third stream c, and set it against a on a plank of its own, with the same home. Its thumb rests where c and a
+are level, and that place falls in one of the K slots of the first thumb's ring. Which one is the slot of c/a counted
+in b/a, and that is c/b. So c goes to another slot when b changes, though c has not changed; all three made ten times
+as large leave it where it was; and a, which the two planks share, moves both thumbs and drops out of the slot once
+they are at rest. The slot says how c stands to b, with neither size known and nothing agreed beforehand. It is the
+third pair's share, got from the other two (§1; R1721). `plank.html` shows it, with the tube as well as the plank.
+
 **What was found of it.** The parts are old, and a thin search (twenty web searches, few of the papers opened;
 `plans/mechanism-literature.md`) found no one who had put them together so. Balances that give a proportion with
 neither weight known are an old trade (Ward 1988 names several). The nearest thing found is an electrical one, the
@@ -1172,10 +1190,8 @@ It is the same balance. Each holds a pair (p, q) and is moved by the sign of b p
 the plank on the chord, and they are level at the same share. They part in what the share is for. The converter asks
 which slot of a ring already there the share falls in, and so must be told beforehand that one of a counts as one of
 b; its ring is the whole turn, closed from outside, a read's slots one quarter of it. The driven thumb makes the share
-the unit. It need not be told, and it pays for that: the thumb is half way round whatever a and b are, so its ring
-says nothing of a and b, and is for reading other things against them. A change of unit carries the one to the other,
-and the converter's answer is where one driven thumb falls on another's ring. So a share, like a strength, is told in
-slots only against another (R1758; `plans/resolver-and-thumb.md`, `runs/read-alone/resolver.py`, in fractions).
+the unit, and need not be told. A change of unit carries the one to the other, and the converter's answer is where one
+driven thumb falls on another's ring (`plans/resolver-and-thumb.md`, `runs/read-alone/resolver.py`, in fractions).
 
 **The cycle closed, with no ledger.** Run on a page (`browse-cycle.html`), the cycle needs nothing beside the read and
 the write:
@@ -3084,6 +3100,12 @@ The chain is not from nothing: it puts in that a and b recombine linearly, or th
 (§2; R1741, R1742), and for the arithmetic a row of discrete things, same or different, and a mark. Every piece is
 classical; as an assembly and a derivation it is a candidate for new, on a thin search, and it gives no new number
 (R1698).
+
+The read has a mechanism besides (§5; R1756): any a and b that something acts on alike, tied so that a + b = 1, a
+thumb driven by which way they tip to where they are level, and the ring of K counted in it. No size is known and no
+unit is agreed beforehand; the level sets the unit, for reading other things against a and b (R1758). Driving to level
+is not ours: weighing by proportion is an old trade, and the tracking resolver converter is the same balance put to
+another use. The assembly was not found, on a thin search, and it gives no new number (R1698).
 
 **One prediction, and small results.** One physical prediction is registered, Ω_m = 1/π, its derivation not accepted:
 0.3183 against Planck's 0.3153 ± 0.0073 (0.4σ) and DESI DR2's 0.2975 ± 0.0086 (2.4σ below), to be killed if more than

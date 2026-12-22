@@ -384,3 +384,5 @@ for it"; `plans/mechanism-literature.md`).*
 *22 December 2026: "What was found of it" in §5 says how the resolver converter stands to the driven thumb: one
 balance, two uses (Tom: "yes, work it out"; `plans/resolver-and-thumb.md`).*
 *22 December 2026: R1758 recorded, and tagged in "What was found of it" in §5 (Tom: "yes, record the ruling").*
+*22 December 2026: "What it is for" given its own passage in §5, before the search, with a third stream; the mechanism
+named in the Opening and the Closing (Tom: "yes, do both. than add a third stream").*
