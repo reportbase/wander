@@ -10099,6 +10099,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   shares are counted; it has no peak. A read takes nothing back, so it is not a write's inverse: essay 61 and
   `reels.html` corrected. Put in: the linear rule, a finite capacity. Free: K, the thumb. No paint can show it
   (R1695). Classical pieces, not searched; no new number (R1698).
+- **R1752** (22 Dec 2026; Tom: "this assembly is a mechanism, you can replace red and blue with any continuous thing
+  you can create the relation space artificially by using a scroll bar to force a+b=1"; then, of the wording Claude
+  offered, "yes, record the ruling. the Nexus is not maximum density, it's where a and b are equal, and you can know
+  that without knowing. what the paint is."). The wording: the read is a mechanism; it works the same on any two
+  continuous things held to a + b = 1. That relation space may be natural, or made by something that forces the sum.
+  Natural ones are rare, and only they say something about the things related. And the nexus is where a and b are
+  equal, known with no density and no paint; it is not the place of greatest density, which is the chart's: home per
+  unit of the share, the nexus per unit of the chord, nowhere in the angle's. Refines R1692 and R1693 (rare is said of
+  natural ones), R1681 and R1689 (two buckets are not one by themselves, and a conserved total does not anchor them;
+  tied by a third thing they can be read as a made one) and R1718. A log line of the same day, that the pages' slider
+  says nothing of what a relation space is, is superseded: it makes one. The linear rule stays put in (R1751). No new
+  number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
