@@ -1,0 +1,6 @@
+1. K = 2 to 64, 3,780 pairs: undone by exchanging, wrong 0 ; crossings = slot, wrong 0 ; a ring of K pointers steps to one place, each count of crossings once, wrong 0 ; one place drawn in by K is the ring, wrong 0
+2. read by K and written by M, 2 to 12: nothing doubled and nothing left empty exactly when M = K, wrong 0
+3. a keeper of L places always tells the last d writes of K exactly when K^d divides L, wrong 0 ; e.g. K=3, share of L's slots in doubt: {2: '1', 3: '0', 4: '1/2', 5: '2/5', 6: '0', 9: '0', 10: '1/5'}
+4. K and then M: places agree with KM at once, and crossings M*c1 + c2, wrong 0
+5. out by K: a Cauchy goes to a Cauchy, wrong 0 (floats, 1e-9)
+   steps of K for a Cauchy that begins 2^-16 wide to come within 1% of the stage: K=2: 18; K=4: 9; K=16: 5; K=256: 3; 

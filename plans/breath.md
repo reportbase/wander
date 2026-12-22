@@ -16,6 +16,9 @@ other's inverse, and they are equal at one place only, the nexus.
 **The breath that writes is the handover.** Out, a Cauchy goes to a wider Cauchy, and one bit falls out of it. In, the
 bit has to come back. The one that breathes out writes, and the one that breathes in holds what a read can hold.
 
+**K serves both ends.** A ring of K pointers, breathed out, is one place; one place, breathed in, is a ring of K. The
+K written has to be the K read.
+
 ## In and out are inverses, and meet at the nexus
 
 Give the Cauchy a width k, so that half its weight lies nearer than k. On the stage k is 1. Breathe in and k gets
@@ -72,6 +75,40 @@ drawn is how many writes it has in it.** A true single point never comes to the 
 has no end of bits. The stage, even, is where the breath has nothing left to give: there it stays, and each further
 side is an even bit.
 
+## K on both sides
+
+Added the same day (Tom: "k could used in the write as well. reading and writing k, via the cautchy rings"). It can,
+and it comes out cleaner than the breath by two. `runs/breath/rings.py`, output beside it; in fractions but for the
+Cauchy's own lines, which are floats.
+
+**A ring of K pointers and a single place are the two ends of one breath.** Take a ring of K pointers, evenly laid on
+the Cauchy. Breathe out by K, the K-fold step: all K land on one place, and what tells them apart is how many times
+each crossed the join, 0, 1, up to K − 1, each once. Breathe in by K: the one place opens into the ring of K, a
+pointer in each slot (K = 2 to 64, none wrong). So the K to be read are the K slots of a ring, and the K that is
+written is the count of crossings. The count dropped by the one ring is the slot of K the other ring holds, and
+exchanging the two undoes the step. This is Tom's "single point", met on the ring: K pointers gather to one, and the
+one gives back K.
+
+**The K written has to be the K read.** Let the one ring be read by K and the other take it in by M. If M is smaller,
+two different starts end in the same place and something is lost. If M is larger, nothing is lost but part of the
+second ring can never be reached. Only at M = K is nothing doubled and nothing left empty (K and M from 2 to 12, all
+pairs). So K is not two numbers, one to read with and one to write with. It is one, shared by the two ends of the
+step.
+
+**When the keeper can tell.** Let the second ring be seen only in L places. It always tells the last write exactly
+when K divides L, and the last d writes exactly when K, taken d times over, divides L. Otherwise some of its places
+lie across an edge, and there it cannot say: with K = 3 and L = 4, half of them. That is the tie of R1715 again, one
+ring landing on another's edges, and here it decides whether a record can be read back whole.
+
+**A Cauchy of any width goes the same way.** Out by K, a Cauchy goes to a Cauchy (K = 2 to 16). One K-fold step spends
+log₂ K bits of its narrowness at once: begun 2⁻¹⁶ wide, it comes within a hundredth of the stage in 18 steps of two, 9
+of four, 5 of sixteen and 3 of 256. And K then M is KM in one, with the crossings running together as digits do.
+
+**What this does not say.** K is still put in, on both sides at once; that a thing has a K, and which, is open as
+before (R1659). That the two are equal is so *if* nothing is to be lost and no room is to be wasted. A record in the
+world may well waste room. The K-fold step is classical, the baker's step by K and the digits of a number; this
+section was not searched for.
+
 ## The Cauchy for both
 
 The paper has the Cauchy as one function with two uses (§2, "One function, two uses"; R1699): the read's stage, and,
@@ -99,8 +136,9 @@ read, or the bits in a breath counted this way: thin. The wording is ours. No ne
 
 ## A wording, if it is to be ruled
 
-*The Cauchy serves both the read and the write. Drawn in by any amount and let out by the same amount it is its own
-inverse under the exchange, the two equal only at the nexus and their halfway places multiplying to 1; that is a
-change of thumb and writes nothing. The breath out that writes is the handover: a Cauchy goes to a wider one and drops
-a side. The breath in is the same step taken back, and needs that side. How far in it was drawn is how many bits it
-has to write.*
+*The Cauchy serves both the read and the write, and K is one number on both sides. A ring of K pointers let out by K
+is written as one place, and what is dropped is the count of crossings of the join; one place drawn in by K is read as
+a ring of K, and the count is its slot. The two are one step seen from its two ends, and exchanging the ends undoes
+it. The K written is the K read, if nothing is to be lost and nothing left empty. Under it a Cauchy goes to a wider
+Cauchy, and how far in it was drawn is how many bits it has to write. Drawing in and letting out by a change of width
+alone, k and 1/k, inverses equal only at the nexus, is a change of thumb and writes nothing.*
