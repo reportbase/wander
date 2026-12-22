@@ -383,3 +383,4 @@ read stand about the thumb and are corrected (Tom: "work it out first"; "yes, re
 for it"; `plans/mechanism-literature.md`).*
 *22 December 2026: "What was found of it" in §5 says how the resolver converter stands to the driven thumb: one
 balance, two uses (Tom: "yes, work it out"; `plans/resolver-and-thumb.md`).*
+*22 December 2026: R1758 recorded, and tagged in "What was found of it" in §5 (Tom: "yes, record the ruling").*

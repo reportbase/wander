@@ -2,7 +2,8 @@
 
 22 Dec 2026. Tom: "yes, work it out". `plans/mechanism-literature.md` found the tracking resolver converter to be the
 nearest relative of the mechanism (R1756, R1757). This says exactly how the two stand. Checks:
-`runs/read-alone/resolver.py` (`resolver.txt`), exact in fractions but for part 6.
+`runs/read-alone/resolver.py` (`resolver.txt`), exact in fractions but for part 6. Ruled the same
+day, R1758.
 
 ## They are one balance
 

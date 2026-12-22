@@ -10162,6 +10162,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   `runs/read-alone/centre-unit.py`. Put in: linear recombination (R1686), and that the driver gives a ratio and
   nothing more; something that turned a read as well would be a second driver, and none is known here. Classical
   pieces; no new number (R1698).
+- **R1758** (22 Dec 2026; Tom: "yes, work it out"; then, of the wording Claude offered, "yes, record the ruling").
+  The wording: "The level sets the unit. The mechanism tells nothing of a and b by itself; it is for reading other
+  things against them. A share is told in slots only against another share." Nothing of a and b is in the ring, the
+  thumb half way round at any share; what they did is where the thumb went, held as a size. The tracking resolver
+  converter is the same balance, the sign of b p − a q, put to the other use: a slot found on a ring already there,
+  with the unit told beforehand. A change of unit carries one to the other, and the converter's answer is where one
+  driven thumb falls on another's ring. Its ring is the circle and not the join's (R1711, R1735). Extends R1709 from
+  strengths to shares; refines R1756 and R1757. Worked in `plans/resolver-and-thumb.md` and
+  `runs/read-alone/resolver.py`. Classical pieces; no new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -12715,7 +12724,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   `runs/read-alone/resolver.py`). The tracking resolver converter and the driven thumb are one balance (the sign of b
   p − a q) with two uses: a slot found on a ring already there, with the unit told beforehand, against the share made
   the unit, with none told and nothing of a and b left in the ring. A change of unit carries one to the other. Its
-  ring is the circle (R1735), not the join's. Not ruled.
+  ring is the circle (R1735), not the join's. Ruled after,
+  R1758.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
