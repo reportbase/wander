@@ -232,6 +232,8 @@ paragraph").*
 the stage preferring neither (Tom: "Take up the pair"; "Record the ruling").*
 *22 December 2026: §5 is put in order, in five parts (the cycle, the ring, three members, the single vantage, the cycle
 run), its repeated statements merged and no claim changed (Tom: "Tidy section 5").*
+*22 December 2026, R1740: §2 says what gives the linear rule: with three members it comes out, with two it is put in;
+§5 points to it (Tom: "Work on the premise"; "Record the ruling").*
 
 ---
 
@@ -483,6 +485,23 @@ Coleman and McGuinness 1991 for the ratio law's form and its three kinds). Setti
 premises is the series': the circle and the lemniscate are often set side by side (Eisenstein 1845 does it for
 reciprocity), and a search found the contrast nowhere tied to the Cauchy's weight or to the pair
 (`plans/calibrated-capacity.md` §7, §8).
+
+**With three members the first premise comes out.** Two members do not force it: any increasing map that keeps the
+exchange gives a composition that reaches both ends, the lemniscate's among them, so with two the linear rule is put
+in. Three members do, from three statements none of which names it (R1740). *Any place can be home, and any place
+across.* *A read from one member keeps the ratio of the other two*, since what lies across is a place in their relation
+space (§5, "The pair"). *The ends are ordinary places*: recombining moves the shares smoothly there. The first two,
+with the stage treating the members alike (R1739), make the reads from each home the straight ones, and reads from
+three homes must meet in the same places. Their bearings' ratios then multiply to 1 exactly when the three shares do,
+so the map from a share to its bearing's slope is a power, s^k. On the pair its weight is k s^(k−1)/(1 + s^(2k)), which
+at home is 0 for k above 1 and infinite for k below 1; ordinary ends leave k = 1, and the shares recombine linearly
+with the Cauchy the pair's weight. At k = ½ the weight is Jeffreys's, and a, b and c are then the squares of a
+direction's components, as probabilities are of amplitudes. This trades premises and removes none. The first statement
+is strong, the sphere's turns said without the word, and the third does the last step alone. K plays no part.
+**Checked** in exact and 30-digit arithmetic: the powers meet, the lemniscate misses by up to 0.111 and Bayes–Laplace
+by 0.139 (`plans/linear-premise.md`). The pieces are classical (Ceva's theorem on the sphere; Cauchy's functional
+equation; the surface with free mobility), and so is the pattern, a line leaving its coordinates free and a plane not
+(the fundamental theorem of projective geometry; Salzmann 1975). No new number (R1698).
 
 **The nexus is the stage's median.** The nexus is a = b, the one place the exchange leaves unmoved, and it is there
 before any weight. A median is where half of a weight lies on each side, and it needs the weight. Under the density the
@@ -1194,8 +1213,9 @@ nexus unmoved (§2). The capacity gives the rest: K places closed into a ring by
 equal shares. The ring is joined through the horizon, so neither end is kept fixed; and of the ways a and b recombine
 linearly only the turn fixes no end (adding fixes one, scaling two; §2), so the map the ring lies evenly on is the
 Cauchy. The capacity to read and the single vantage are then all the read's geometry needs, with one premise named:
-that a and b recombine linearly (R1686, R1719). Geometry held whole, with sizes, the circle and π, takes one thing
-more, the declaration B = A (§6), and that is the thumb's own declaration, carried and then made for the whole (R1631).
+that a and b recombine linearly (R1686, R1719), put in for two members and coming out for three (§2; R1740). Geometry
+held whole, with sizes, the circle and π, takes one thing more, the declaration B = A (§6), and that is the thumb's own
+declaration, carried and then made for the whole (R1631).
 
 **From the single vantage.** The ring, the remainder held, the ties and the map can be set in one chain, each step
 marked for what it stands on.
@@ -1212,8 +1232,9 @@ marked for what it stands on.
 
 So the Cauchy and the arithmetic of whole numbers both come out of one premise about a vantage (R1716), in the reverse
 of the classical order: the ring first, from the capacity, and the whole numbers after, as the record of times round.
-The chain puts in what the vantage does not give: linear recombination and, for the arithmetic, a row of discrete
-things, same or different, and a mark. The relation space is not among them, since the vantage has it (R1719).
+The chain puts in what the vantage does not give: linear recombination, or for three members what it comes out of (§2;
+R1740); and, for the arithmetic, a row of discrete things, same or different, and a mark. The relation space is not
+among them, since the vantage has it (R1719).
 
 Every piece is classical. The two derived together from one premise were searched for and not found, on a thin search
 (some thirty web searches, two papers read, no book). The nearest are the Cauchy as a Brownian particle's first exit
