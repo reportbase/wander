@@ -91,6 +91,6 @@ a declared total (R1639).
   standard, and whether the assembly is stated is open (R1619).
 - **It moves the premise once more and does not remove it** (R1645): the weight is now the price of premise (1).
 
-**Later** (22 Dec 2026, R1740; `plans/linear-premise.md`). Premise (1) is put in for two members. With three it comes
-out, given that any place can be home and any across, that a read from one member keeps the ratio of the other two, and
-that the ends are ordinary places.
+**Later** (22 Dec 2026, R1741; `plans/linear-premise.md`). Premise (1) is put in for two members. With three it comes
+out, given that any place can be home and any across, and that a read is every mixture, in shares, of its home and what
+lies across, whatever the home.

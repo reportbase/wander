@@ -2,7 +2,7 @@
 
 22 Dec 2026 (Tom: "Work on the premise"). A working note on the one premise the read's geometry still puts in, that a
 and b recombine linearly (R1686, R1719). No run on data: exact mathematics, checked by `runs/linear-premise/check.py`
-(output beside it). Ruled since, R1740 (at the end).
+(output beside it). Ruled since, R1740, corrected by R1741 (at the end).
 
 ## The question
 
@@ -152,3 +152,5 @@ across, and a read is every mixture, in shares, of its home and what lies across
 for every power s^k of a share, and the second is what leaves k = 1. The powers are names for one stage and not rival
 weights; at k = ½ shares add as lots pooled.* It would correct R1740's third condition, and the paper's §2 with it.
 Classical: the fundamental theorem of projective geometry, from memory; nothing searched, no new number (R1698).
+
+**Ruled** (22 Dec 2026; Tom: "Correct the ruling"): R1741, correcting R1740, in the wording offered.

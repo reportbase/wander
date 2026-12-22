@@ -9935,10 +9935,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     alike); classical (a facing plus a roll gives an orientation in space), the reading ours. No new number (R1698).
   - **Carried out.** CLAUDE.md a line, R1738's open point pointed here; *Reads and Writes* §5 and a header line;
     `plans/stage-at-a-prime.md` §8; `docs/files.md`.
-- **R1740** (22 Dec 2026; Tom: "Work on the premise"; the wording offered, "Record the ruling"). With three members
-  linear recombination is not a premise. Any place can be home and any across, a read from one member keeps the ratio
-  of the other two, and the ends are ordinary places; from these the shares recombine linearly and the pair's weight is
-  the Cauchy. With two members alone the linear rule is still put in. Refines R1686, R1719, R1739.
+- **R1740** (corrected by R1741: its third condition) (22 Dec 2026; Tom: "Work on the premise"; the wording offered,
+  "Record the ruling"). With three members linear recombination is not a premise. Any place can be home and any across,
+  a read from one member keeps the ratio of the other two, and the ends are ordinary places; from these the shares
+  recombine linearly and the pair's weight is the Cauchy. With two members alone the linear rule is still put in.
+  Refines R1686, R1719, R1739.
   - **Two.** Any increasing map of the share that keeps the exchange gives a composition reaching both ends, the
     lemniscate's among them, smooth at the ends too. No size does not help.
   - **Three.** Reads from three homes must meet in the same places. By Ceva on the sphere their bearings' ratios
@@ -9955,6 +9956,32 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     the ends are ordinary. Every piece classical, thinly searched. No new number (R1698).
   - **Carried out.** CLAUDE.md a line, R1719's open point pointed here; *Reads and Writes* §2, §5 and a header line;
     notes in `plans/linear-premise.md`, `plans/cauchy-own-terms.md` and `plans/assembly-map.md`; `docs/files.md`.
+- **R1741** (22 Dec 2026; Tom: "Work on the ends"; the wording offered, "Correct the ruling"). Corrects R1740. With
+  three members the linear rule comes out of two conditions: any place can be home and any across, and a read is every
+  mixture, in shares, of its home and what lies across, whatever the home. The first holds for every power s^k of a
+  share, and the second is what leaves k = 1. The powers are names for one stage and not rival weights; at k = ½ shares
+  add as lots pooled. With two members alone the linear rule is still put in.
+  - **What was wrong.** R1740's third condition, "the ends are ordinary places". They are, for every k: a power renames
+    the places and moves none, and changes neither a turn nor the weight on the places. The condition was on the
+    shares' names, and it does not follow from the other two. The error was Claude's wording.
+  - **The rule.** R1740's second condition is this one asked from the three members only, which leaves every power. A
+    read p a^k + q b^k = r c^k bends in the shares in proportion to (k − 1) p r/q², so one home off the members, the
+    nexus for instance, leaves k = 1. Turns then carry straight reads to straight reads and are linear (the fundamental
+    theorem of projective geometry); with the members alike and a quarter turn apart (R1737, R1739) the pair's weight
+    is the Cauchy.
+  - **What it is.** The linear rule in a small form: two places added lie on the read between them. A premise moved and
+    named, not removed.
+  - **Lots.** At k = ½ the pooled lot lies off the read between the two (0.075 in the check). That k = 1 is R1681's
+    "never buckets" in a formula is a reading: R1681 does not mention mixtures.
+  - **Wording.** Name the two conditions. Never say the ends are what choose the Cauchy, that the powers or Jeffreys's
+    weight are rivals to it, that the vantage or the capacity forces the linear rule, or that it holds for a pair
+    alone.
+  - **Checked.** `runs/linear-premise/ends.py`, beside R1740's `check.py`; account in `plans/linear-premise.md`, "The
+    ends".
+  - **Not ruled.** That a faced hemisphere has three members of itself; why a read's rule should be mixture. Classical,
+    the theorem from memory; no new number (R1698).
+  - **Carried out.** CLAUDE.md's line rewritten; *Reads and Writes* §2 rewritten, §5's two pointers, a header line;
+    notes in three plans; `docs/files.md`.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -12250,6 +12277,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   shares, of its home and what lies across, whatever the home; it leaves k = 1 and is the linear rule in a small form.
   At k = ½ shares add as lots pooled. `plans/linear-premise.md`, `runs/linear-premise/ends.py`. A correction to R1740
   offered; no ruling.
+- **R1741 recorded** (22 Dec 2026; Tom: "Correct the ruling"). R1740's condition on the ends replaced by one rule for a
+  read from any home; the powers of a share are names for one stage. The error was Claude's.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

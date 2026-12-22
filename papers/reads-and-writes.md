@@ -234,6 +234,8 @@ the stage preferring neither (Tom: "Take up the pair"; "Record the ruling").*
 run), its repeated statements merged and no claim changed (Tom: "Tidy section 5").*
 *22 December 2026, R1740: §2 says what gives the linear rule: with three members it comes out, with two it is put in;
 §5 points to it (Tom: "Work on the premise"; "Record the ruling").*
+*22 December 2026, R1741: §2's conditions corrected: one rule for a read from any home in place of one on the ends, and
+the powers of a share called names for one stage (Tom: "Work on the ends"; "Correct the ruling").*
 
 ---
 
@@ -488,20 +490,27 @@ reciprocity), and a search found the contrast nowhere tied to the Cauchy's weigh
 
 **With three members the first premise comes out.** Two members do not force it: any increasing map that keeps the
 exchange gives a composition that reaches both ends, the lemniscate's among them, so with two the linear rule is put
-in. Three members do, from three statements none of which names it (R1740). *Any place can be home, and any place
-across.* *A read from one member keeps the ratio of the other two*, since what lies across is a place in their relation
-space (§5, "The pair"). *The ends are ordinary places*: recombining moves the shares smoothly there. The first two,
-with the stage treating the members alike (R1739), make the reads from each home the straight ones, and reads from
-three homes must meet in the same places. Their bearings' ratios then multiply to 1 exactly when the three shares do,
-so the map from a share to its bearing's slope is a power, s^k. On the pair its weight is k s^(k−1)/(1 + s^(2k)), which
-at home is 0 for k above 1 and infinite for k below 1; ordinary ends leave k = 1, and the shares recombine linearly
-with the Cauchy the pair's weight. At k = ½ the weight is Jeffreys's, and a, b and c are then the squares of a
-direction's components, as probabilities are of amplitudes. This trades premises and removes none. The first statement
-is strong, the sphere's turns said without the word, and the third does the last step alone. K plays no part.
-**Checked** in exact and 30-digit arithmetic: the powers meet, the lemniscate misses by up to 0.111 and Bayes–Laplace
-by 0.139 (`plans/linear-premise.md`). The pieces are classical (Ceva's theorem on the sphere; Cauchy's functional
-equation; the surface with free mobility), and so is the pattern, a line leaving its coordinates free and a plane not
-(the fundamental theorem of projective geometry; Salzmann 1975). No new number (R1698).
+in. With three it comes out of two conditions (R1741). *Any place can be home, and any place across*: turns carry any
+home and any across to any other, and so reads to reads. *A read is every mixture, in shares, of its home and what lies
+across, whatever the home.* From a member this is what a read already is, the ratio of the other two kept and the
+home's share run from all to none (§5, "The pair"); any place can be home, so the rule is the same from every home.
+Reads are then straight in the shares and turns carry straight to straight, which only a linear recombination does (the
+fundamental theorem of projective geometry); and with the members alike and a quarter turn apart (§5) the pair's weight
+is the Cauchy.
+
+Asked of the three members' homes alone, the second condition leaves a number open. Reads from three homes must meet in
+the same places, and that rules out the lemniscate and Bayes–Laplace (they miss by up to 0.111 and 0.139) but holds for
+every power s^k of a share. One home off the members, the nexus for instance, leaves k = 1. The powers are names for
+one stage and not rival weights: the places, the turns, the weight on the places and the K slots are the same under
+each, and the Cauchy in s is Jeffreys's weight in s². What differs is what adding shares does. At k = 1 two places
+added lie on the read between them. At k = ½ shares add as lots pooled, and the pooled lot lies off that read; a and b
+are not two lots of the same stuff (§1).
+
+This moves the premise and does not remove it. The first condition is the sphere's turns said without the word, and the
+second is the linear rule in a small form, said of two places and not of how a and b recombine. K plays no part.
+Checked in symbols, in whole numbers and to 30 digits or more (`plans/linear-premise.md`). The pieces are classical
+(the theorem above, from the plane up; Ceva's theorem on the sphere and Cauchy's functional equation for the powers;
+the surface with free mobility; Salzmann 1975), with no new number (R1698).
 
 **The nexus is the stage's median.** The nexus is a = b, the one place the exchange leaves unmoved, and it is there
 before any weight. A median is where half of a weight lies on each side, and it needs the weight. Under the density the
@@ -1213,7 +1222,7 @@ nexus unmoved (§2). The capacity gives the rest: K places closed into a ring by
 equal shares. The ring is joined through the horizon, so neither end is kept fixed; and of the ways a and b recombine
 linearly only the turn fixes no end (adding fixes one, scaling two; §2), so the map the ring lies evenly on is the
 Cauchy. The capacity to read and the single vantage are then all the read's geometry needs, with one premise named:
-that a and b recombine linearly (R1686, R1719), put in for two members and coming out for three (§2; R1740). Geometry
+that a and b recombine linearly (R1686, R1719), put in for two members and coming out for three (§2; R1741). Geometry
 held whole, with sizes, the circle and π, takes one thing more, the declaration B = A (§6), and that is the thumb's own
 declaration, carried and then made for the whole (R1631).
 
@@ -1233,7 +1242,7 @@ marked for what it stands on.
 So the Cauchy and the arithmetic of whole numbers both come out of one premise about a vantage (R1716), in the reverse
 of the classical order: the ring first, from the capacity, and the whole numbers after, as the record of times round.
 The chain puts in what the vantage does not give: linear recombination, or for three members what it comes out of (§2;
-R1740); and, for the arithmetic, a row of discrete things, same or different, and a mark. The relation space is not
+R1741); and, for the arithmetic, a row of discrete things, same or different, and a mark. The relation space is not
 among them, since the vantage has it (R1719).
 
 Every piece is classical. The two derived together from one premise were searched for and not found, on a thin search
