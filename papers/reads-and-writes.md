@@ -270,17 +270,18 @@ statement on the line (Kapur) needs a constraint that is the angle's chart in di
 Each moves the premise; none removes it. What is the relation space's own, needing no premise, is the pair, the ends,
 the nexus and the exchange (§1); the weight is laid on them.
 
-**Where the weight comes from.** The premise can be stated in a and b with no angle, as two (R1686). *Relations compose
-by recombining their two parts*: a′ = pa + qb, b′ = ra + ub, which moves the share by a fractional-linear map. A way of
-composing that can be repeated and run backwards is one of three kinds (classical: the one-parameter subgroups of
-PSL(2, ℝ)): adding, s ↦ s + t, which leaves unchanged the weight even in s; scaling, s ↦ ts, whose weight is 1/s; and
-relating, s ⊕ t = (s + t)/(1 − st), whose weight is 1/(1 + s²). *The composition reaches every way of standing, the
-ends included*: only relating does. Adding never moves the horizon and scaling never moves either end; relating carries
-home to t and the horizon to −1/t, and s ⊕ ∞ = −1/s is the exchange with the share's sign turned. So the density is the
-weight of relations composed. It comes with no constant, and its one free number is a scale, where the nexus sits: the
-thumb, which nothing in the two premises sets (§3). The handover of §5 is a relation composed with itself, s ⊕ s. The
-angle, the circle and π are a drawing of this composition at B = A (§6). The three kinds and their weights are
-classical; the derivation in a and b, begun from the thumb, is the series' (`plans/cauchy-own-terms.md`).
+**Where the weight comes from.** The premise can be stated in a and b with no angle, as two (R1686). *Relations
+compose by recombining their two parts*: a′ = pa + qb, b′ = ra + ub, which moves the share by a fractional-linear map.
+A way of composing that can be repeated and run backwards is one of three kinds (classical: the one-parameter
+subgroups of PSL(2, ℝ)): adding, s ↦ s + t, which leaves unchanged the weight even in s; scaling, s ↦ ts, whose weight
+is 1/s; and relating, s ⊕ t = (s + t)/(1 − st), whose weight is 1/(1 + s²). *The composition reaches every way of
+standing, the ends included*, and leaves no share where it was, negative ones counted: only relating does. Adding
+never moves the horizon and scaling never moves either end; relating carries home to t and the horizon to −1/t, and s
+⊕ ∞ = −1/s is the exchange with the share's sign turned. So the density is the weight of relations composed. It comes
+with no constant, and its one free number is a scale, where the nexus sits: the thumb, which nothing in the two
+premises sets (§3). The handover of §5 is a relation composed with itself, s ⊕ s. The angle, the circle and π are a
+drawing of this composition at B = A (§6). The three kinds and their weights are classical; the derivation in a and b,
+begun from the thumb, is the series' (`plans/cauchy-own-terms.md`).
 
 **What a negative share is.** Relating two shares can go past the horizon. With 2 and 1 the pairs compose to (1,
 2)(1, 1) = (−1, 3), a share of −3, though a and b are never negative (§1). The −3 is not a way a and b can stand. It
@@ -324,18 +325,20 @@ two values as the relation space's two ends, from the density's own premises, is
 first shows which gives what. The lemniscate's weight, dr/√(1 − r⁴) on r from 0 to 1, composes: r ⊕ t = (r√(1 − t⁴) +
 t√(1 − r⁴))/(1 + r²t²). Its total is proper, 1.311029, and its far end composed with itself is home. So it leaves a
 pair as relating does: the pair is the second premise's, any composition's that reaches its ends. But its law is no
-recombination of two parts; it has roots in it. A fraction composed with itself is then no fraction (1/2 gives 4√15/17;
-a fraction would need q⁴ − p⁴ a square, which Fermat's descent allows only at the ends), and its nexus, the edge of two
-equal slots, is √(√2 − 1), of degree 4, where relating's is the fraction 1. What the first premise gives is what a
-count can name: fractions that compose to fractions, the nexus at a fraction, the K = 2 read exact (§3) and the prime
-shares (§6a). A law that is a ratio of polynomials is (s + t + αst)/(1 + βst), a recombination of the two parts, and it
-is adding, scaling or relating as α² + 4β is zero, above zero or below it; only when it is below is there no share that
-composing leaves where it was, so relating alone reaches every way of standing. The pair, then, is not the Cauchy's
-alone; the pair together with the fractions is. Each piece is classical (Fagnano 1718; Euler; Abel 1827; Fermat;
-Coleman and McGuinness 1991 for the ratio law's form and its three kinds, cited and not worked). Setting the lemniscate
-beside the two premises is the series': the circle and the lemniscate are often set side by side (Eisenstein 1845 does
-it for reciprocity), and a search found the contrast nowhere tied to the Cauchy's weight or to the pair
-(`plans/calibrated-capacity.md` §7, §8).
+recombination of two parts; it has roots in it. A fraction composed with itself is then no fraction (1/2 gives
+4√15/17; a fraction would need q⁴ − p⁴ a square, which Fermat's descent allows only at the ends), and its nexus, the
+edge of two equal slots, is √(√2 − 1), of degree 4, where relating's is the fraction 1. What the first premise gives
+is what a count can name: fractions that compose to fractions, the nexus at a fraction, the K = 2 read exact (§3) and
+the prime shares (§6a). A law that is a ratio of polynomials is (s + t + αst)/(1 + βst), a recombination of the two
+parts, and it is adding, scaling or relating as α² + 4β is zero, above zero or below it; only when it is below is
+there no share that composing leaves where it was. Negative shares have to be counted here. With α = 2 and β = −1, b
+gains what a loses: that law reaches both ends and leaves only the share −1 where it was, which is no way a and b can
+stand. What rules it out among a and b themselves is that its density has no peak (§3, "The read by itself"). The
+pair, then, is not the Cauchy's alone; the pair together with the fractions is. Each piece is classical (Fagnano 1718;
+Euler; Abel 1827; Fermat; Coleman and McGuinness 1991 for the ratio law's form and its three kinds, cited and not
+worked). Setting the lemniscate beside the two premises is the series': the circle and the lemniscate are often set
+side by side (Eisenstein 1845 does it for reciprocity), and a search found the contrast nowhere tied to the Cauchy's
+weight or to the pair (`plans/calibrated-capacity.md` §7, §8).
 
 **What the first premise comes out of.** Two members by themselves do not force it: any increasing map that keeps the
 exchange gives a composition that reaches both ends, the lemniscate's among them. With three it comes out of two
@@ -479,10 +482,32 @@ and it does not resolve infinity: past the last edge, distance is a writer's to 
 read, and K sets how finely it is laid.
 
 **The read is a ring of K pointers.** The capacity is K pointers, each to the next and the last to the first (how the
-ring closes is §5), and it is the single vantage's (R1703); the map has no pointers and makes none. Each pointer points
-at whatever shows up there. The read is that ring, K places and no more. Joined, it has no first place, no last and no
-gap, and that is the continuity a read has; the continuum is the relation space's, the map's and the paint's (R1707).
-The map is the one on which such a ring lies evenly, each slot the last one turned (R1706).
+ring closes is §5), and it is the single vantage's (R1703); the map has no pointers and makes none. Each pointer
+points at whatever shows up there. The read is that ring, K places and no more. Joined, it has no first place, no last
+and no gap, and that is the continuity a read has; the continuum is the relation space's, the map's and the paint's
+(R1707). The map is the one on which such a ring lies evenly, each slot the last one turned (R1706).
+
+**The read by itself.** The whole of a read can be put as two facts and a capacity, with nothing said of what is read
+(R1751). *It is densest at its centre*: with a side either way, the density is greatest there. *It is read evenly*:
+every slot holds the same share, and any place could have been the centre, the read looking the same from there. The
+two seem to pull against each other, and they are one fact seen two ways. Density times width is the same for every
+slot, so the slots are narrow near the centre and wide far out; and the peak is no mark on a place, since every place
+has it when it is the centre.
+
+Let a and b recombine linearly (§2), which is what moves a centre. The densities that look the same from every centre
+are then 1/(1 + αs + γs²), with two numbers free. A peak at the centre needs the density level there, so α = 0, and
+falling on either side, so γ is above 0. What is left is 1/(1 + γs²), the Cauchy, γ being only the thumb. Adding is
+flat, a boost is least at its centre, and only the turn has the peak. The peak also tells a relation from two buckets.
+Let b gain what a loses, the total kept: that is linear too, moves both ends and closes into K even slots, but its
+density is the same all along the chord and has no centre (§1; R1681).
+
+The capacity does the rest. K places with no last one close into a ring, the last slot turned into the first. The
+edges, the nexus with its exchange, the far end reached in K steps, the bit and the want of a mean all follow, and
+none of them asks what falls in a slot. The paint falls in the K slots, evenly or not, and is not changed by being
+read. So a read can be understood completely with no idea of the paint. What is put in is the linear rule and that the
+capacity is finite; how large K is, and the thumb, are left free. The price is the same fact turned round: no paint
+could show it (R1695). Checked in symbols and in fractions; the pieces are classical, and that the peak picks the turn
+was not searched for (`plans/read-alone.md`).
 
 **Nothing picks a point.** A thing faces, and the single vantage inherently forces a selected point (R1701, R1703): one
 vantage holds one hemisphere, no size and a finite capacity, and the forcing is the vantage's, never a thing's. The
@@ -1021,14 +1046,15 @@ stated.
 **What the vantage has.** One hemisphere faced has a home and a horizon: the direction faced and the one across it.
 They are anchored, neither had without the other, and different (R1689); and with no size there is nothing of them but
 how they stand, from all a to all b. That is a relation space, the one identified, a and b. So the single vantage,
-forced, has everything a relation space needs: it has one, and is not one (R1642). With no size the exchange leaves the
-nexus unmoved (§2). The capacity gives the rest: K places closed into a ring by the join, and the need of a map for K
-equal shares. The ring is joined through the horizon, so neither end is kept fixed; and of the ways a and b recombine
-linearly only the turn fixes no end (adding fixes one, scaling two; §2), so the map the ring lies evenly on is the
+forced, has everything a relation space needs: it has one, and is not one (R1642). With no size the exchange leaves
+the nexus unmoved (§2). The capacity gives the rest: K places closed into a ring by the join, and the need of a map
+for K equal shares. The ring is joined through the horizon, so neither end is kept fixed; and of the ways a and b
+recombine linearly only the turn does that and is densest at its centre (adding fixes one end, scaling two, and moving
+a share from one bucket to the other fixes neither but has no peak; §3), so the map the ring lies evenly on is the
 Cauchy. The capacity to read and the single vantage are then all the read's geometry needs, with one premise named:
-that a and b recombine linearly (R1686, R1719), which comes out for three members, and for a pair that is the same with
-or without a third (§2; R1741, R1742). Geometry held whole, with sizes, the circle and π, takes one thing more, the
-declaration B = A (§6), and that is the thumb once more, carried from read to read and then declared for the whole
+that a and b recombine linearly (R1686, R1719), which comes out for three members, and for a pair that is the same
+with or without a third (§2; R1741, R1742). Geometry held whole, with sizes, the circle and π, takes one thing more,
+the declaration B = A (§6), and that is the thumb once more, carried from read to read and then declared for the whole
 (R1631).
 
 **From the single vantage.** The ring, the remainder held, the ties and the map can be set in one chain, each step

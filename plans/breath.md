@@ -142,3 +142,7 @@ a ring of K, and the count is its slot. The two are one step seen from its two e
 it. The K written is the K read, if nothing is to be lost and nothing left empty. Under it a Cauchy goes to a wider
 Cauchy, and how far in it was drawn is how many bits it has to write. Drawing in and letting out by a change of width
 alone, k and 1/k, inverses equal only at the nexus, is a change of thumb and writes nothing.*
+
+*Later the same day (R1751; Tom: "the paint does not change when it is read."): the breath in is not a read, since a
+read leaves everything where it was. What this note works is a step out and its reverse on the stage. The checks stand;
+the words "read" and "write" for the two steps do not. The read by itself is in `plans/read-alone.md`.*

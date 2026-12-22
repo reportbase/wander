@@ -56,7 +56,7 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
 
   <div class="controls">
     <div class="ctl"><span id="lm">Breath</span><div class="seg" role="group" aria-labelledby="lm">
-      <button type="button" id="bRead">Read</button><button type="button" id="bWrite">Write</button><button type="button" id="bPlay">Play</button><button type="button" id="bReset">Reset</button>
+      <button type="button" id="bRead">Step in</button><button type="button" id="bWrite">Step out</button><button type="button" id="bPlay">Play</button><button type="button" id="bReset">Reset</button>
     </div></div>
     <div class="ctl"><span id="lu">By hand</span><input class="range" id="u" type="range" min="0" max="1" step="0.001" value="0" aria-labelledby="lu"></div>
     <div class="ctl"><span id="lk">Places, K</span><div class="seg" id="segK" role="group" aria-labelledby="lk"></div></div>
@@ -64,8 +64,8 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   </div>
 
   <div class="duo">
-    <div class="figure" id="figA"><svg id="ringA" role="img" aria-label="The first ring: K pointers, gathered to one place by a write and opened again by a read"></svg></div>
-    <div class="figure" id="figB"><svg id="ringB" role="img" aria-label="The second ring: one place, opened into a ring of K by a write and gathered again by a read"></svg></div>
+    <div class="figure" id="figA"><svg id="ringA" role="img" aria-label="The first ring: K pointers, gathered to one place by a step out and opened again by a step in"></svg></div>
+    <div class="figure" id="figB"><svg id="ringB" role="img" aria-label="The second ring: one place, opened into a ring of K by a step out and gathered again by a step in"></svg></div>
   </div>
 
   <div class="figure"><svg id="tape" role="img" aria-label="The slots as a tape, passed across the join from one ring to the other"></svg></div>
@@ -77,6 +77,8 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
 <script>
 (function () {
   'use strict';
+  // (R1751: the paint does not change when it is read, so the step in is no read; "write" and "read" below are the
+  // step out and the step in.)
   // TWO REELS: a write and a read as one step seen from its two ends (essay 61; plans/breath.md, plans/keeper.md; Tom,
   // 22 Dec 2026: "I'm thinking like a read and write are inverse operations").  A place on a ring is the share of the
   // stage's weight before it, x on the first ring and t on the second.  A write takes (x, t) to (Kx mod 1, (c + t)/K),
