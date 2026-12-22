@@ -1,0 +1,7 @@
+1. 2202 shares: s+s crosses the join iff s is past the nexus, wrong 0 ; two land together, one each side, wrong 0
+2. 69458 pairs: the same step with the two exchanged gives back the start, wrong 0
+3. 300 starts, 40 writes and 40 back: start or order (newest first) wrong 0
+4. K = 2 to 256: the place kept is the last log2 K bits, wrong 0
+5. K = 2 to 32 slots at once: crossings in the one = place in the other, and undone, wrong 0
+6. 4x4 slots onto 16 of the same weight; 6. 16x16 slots onto 256 of the same weight; 6. 64x64 slots onto 4096 of the same weight; 
+7. 5 rings of 2, each kept by the next: one ring of 32 = 32: True; 7. 4 rings of 3, each kept by the next: one ring of 81 = 81: True; 7. 3 rings of 10, each kept by the next: one ring of 1000 = 1000: True; 

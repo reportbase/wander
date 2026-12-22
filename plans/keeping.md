@@ -3,8 +3,9 @@
 22 December 2026 (Tom: "work on the keeping"). A note after `kick.md`, `pull.md` and `record-in-part.md`. R1713 left
 open what does the keeping in general. Three cases were worked, and each had its own answer: the other ball, the other
 body, the two together. This note asks if they are one. Whole numbers and fractions, checked by
-`runs/keeping/check.py` (output beside it), and ordinary mechanics; no run on data (R1698). Not ruled, and the paper
-is unchanged. A wording is offered at the end.
+`runs/keeping/check.py` (output beside it), and ordinary mechanics; no run on data (R1698). A wording was offered at
+the end and not taken up (Tom: "I don't think we have anything new to say about this."), so nothing here is ruled and
+the paper is unchanged; the question is asked again in our own terms in `keeper.md`.
 
 ## In short
 
