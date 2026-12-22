@@ -23,6 +23,9 @@ put right; if one turns up again, the paper's side stands):
   what a stream does is paint (R1695).
 - *A facing is the relation space* (31, 42, 43). A facing is a member; the relation space is every way the facings
   stand (R1733).
+- *The read sets how many members there are* (59, 60). The number belongs to the shape held whole, and no read can
+  tell it; K is the read's (R1769). The heading both cite, "Configured by the read", is now "The shape, member by
+  member" in the paper's §2.
 - *What a write is, said as settled*, or as needing a mass (1, 6, 16, 42). The wording is provisional, and no mass is
   needed (R1713, R1463).
 

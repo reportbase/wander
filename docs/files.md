@@ -1,3 +1,5 @@
+*The number of facings is the shape's (22 Dec 2026, Tom: "yes"; R1769).* `papers/reads-and-writes.md` §1, §2 and the Closing: how many facings there are belongs to the shape held whole, K to the read; R1732 had both set by the read.
+
 *The mechanism as a bridge (22 Dec 2026, Tom: "rule the bridge reading too"; R1768).* `papers/reads-and-writes.md` §5a, §6 and §9: with a's size known and both amounts on one beam, where the thumb rests gives B*/A.
 
 *B = A, and the dual vantage (22 Dec 2026, Tom: "yes, rename and record the b=a ruling"; R1766, R1767).* `papers/reads-and-writes.md`: the Opening, §1 and §6 say B = A declares that the 1 is a length, not that a and b are equal; the double vantage is renamed the dual vantage in the paper and `CLAUDE.md`.

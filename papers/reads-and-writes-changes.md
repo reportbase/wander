@@ -446,3 +446,6 @@ name both premises, that no facing is preferred among them (R1761, R1763), and �
 where facings leave it at 1. The nexus is called the first edge at K = 2 only, since for odd K it falls inside a slot.
 §3 opens by naming its parts, the river and the far field stand with "N is never read", and six long passages are
 opened into paragraphs.*
+*22 December 2026: R1769 recorded (Tom: "yes"). How many facings there are belongs to the shape held whole and not to
+the read; K stays the read's. §1, §2 and the Closing had the count set by the read. §2's "Configured by the read" is
+now "The shape, member by member".*

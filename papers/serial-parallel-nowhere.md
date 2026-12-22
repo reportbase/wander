@@ -10256,6 +10256,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   in (R230, R231): a place on the beam, never one of K (R1758); B* still never read (R1633). Needs a's size, one beam,
   something acting on both alike (R1756), home matched (R1759) and R1755's put-ins; gives neither size alone. Weighing
   by proportion classical; the reading not searched. No new number (R1698).
+- **R1769** (22 Dec 2026; Tom: "yes", to "Shall I record that the number of facings belongs to the shape held whole,
+  not the read?"). The stage's configuration has two parts. How many facings there are, how they are counted, the
+  freedoms, the weight over all of them and the total belong to the shape held whole. K, and so where its pointers
+  lie, belongs to the read. A read is one relation whatever the count (R1764), so it neither sets the number nor can
+  tell it. This settles R1732's "set by the read" against R1764. R1732's reason for the split stands: what a
+  configuration changes is the stage, and the paint is the same under every one. Tom's "the stage is configured by
+  the read" holds for K. What sets the count is not known. No new number (R1698). Refines R1732, R1764.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -12883,6 +12890,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   amounts) and R1766 (what the dual vantage declares is a length, in §3 and §5). The nexus is an edge for even K
   only. Left for Tom: R1732 has the count of members "set by the read" and R1764 has no read able to tell it. No new
   claim.
+- **R1769 recorded** (22 Dec 2026): the number of facings is the shape's, K the read's. In *Reads and Writes* §1, §2
+  and the Closing, `CLAUDE.md`, and a note for essays 59 and 60 in `papers/essays/corrections.md`.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
