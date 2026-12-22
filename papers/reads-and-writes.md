@@ -494,6 +494,10 @@ two seem to pull against each other, and they are one fact seen two ways. Densit
 slot, so the slots are narrow near the centre and wide far out; and the peak is no mark on a place, since every place
 has it when it is the centre.
 
+Every place is one whole, a + b = 1. No place has more in it than another; what differs from place to place is only
+the ratio of a to b, and that ratio is which place it is. So the peak can't come from the places. It is the read's,
+and it goes where the centre goes. This is the same whatever a and b are (`any-centre.html`).
+
 Let a and b recombine linearly (§2), which is what moves a centre. The densities that look the same from every centre
 are then 1/(1 + αs + γs²), with two numbers free. A peak at the centre needs the density level there, so α = 0, and
 falling on either side, so γ is above 0. What is left is 1/(1 + γs²), the Cauchy, γ being only the thumb. Adding is

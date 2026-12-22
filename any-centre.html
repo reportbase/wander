@@ -68,8 +68,8 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   <div class="figure"><svg id="pair" role="img" aria-label="The centre's place: one bar, a in blue and b in red, and one divider between them; moving it makes more of one and less of the other"></svg></div>
 
   <div class="duo">
-    <div class="figure"><svg id="ring" role="img" aria-label="The places on a ring, cut into K even slots about the centre, the paint one even band and the density a line outside it: the peak goes where the centre goes"></svg></div>
-    <div class="figure"><svg id="line" role="img" aria-label="The same read by distance from the centre: the paint one even band, the density a line above it with its peak at the centre, every slot the same area under the line"></svg></div>
+    <div class="figure"><svg id="ring" role="img" aria-label="The places on a ring, cut into K even slots about the centre, the places one even band and the density a line outside it: the peak goes where the centre goes"></svg></div>
+    <div class="figure"><svg id="line" role="img" aria-label="The same read by distance from the centre: the places one even band, the density a line above it with its peak at the centre, every slot the same area under the line"></svg></div>
   </div>
   <div class="figure"><svg id="even" role="img" aria-label="The same read counted by slots: K even slots, no place marked out"></svg></div>
 </main>
@@ -91,9 +91,10 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   // u(f) is the share seen from the centre and w(u) the density per unit of it.  The relation's rule is the turn,
   // w = 1/(1 + u^2); the two buckets' (b gains what a loses) is w = 1/(1 + u)^2, which looks the same from every centre too
   // and has no peak at any.  The tangent here is the drawing's; the slots are even in f under either.
-  // THE PAINT IS EVEN (Tom, the same day: "but notice, the paint is equally dense, only the ratio between red and blue is
-  // changed").  Every place holds one whole, a + b = 1, so the paint is a band of one height everywhere, and the density,
-  // which is the read's alone, is a line clear of it with no colour under it.
+  // THE PLACES ARE EVEN (Tom, the same day: "but notice, the paint is equally dense, only the ratio between red and blue is
+  // changed", then "blue and red are irrelevant.   they are place holders for any two realtions.").  Every place is one
+  // whole, a + b = 1, and its ratio is which place it is, so the places are a band of one height everywhere, and the
+  // density, which is the read's alone, is a line clear of it with no colour under it.  No paint is drawn on this page.
   var RULES = {
     turn: { u: function (f) { return Math.tan(Math.PI * f); }, f: function (u) { return Math.atan(u) / Math.PI; }, w: function (u) { return 1 / (1 + u * u); }, top: 1 },
     buckets: { u: function (f) { return 2 * f / (1 - 2 * f); }, f: function (u) { return u / (1 + u) / 2; }, w: function (u) { return 1 / ((1 + u) * (1 + u)); }, top: 4 }

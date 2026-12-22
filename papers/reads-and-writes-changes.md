@@ -352,3 +352,7 @@ corrected: that the turn alone reaches every way of standing, or alone fixes no 
 and what rules that out is the peak at the centre. `reels.html` now says a step in and a step out.*
 *22 December 2026: `any-centre.html` added to the list of pages, for §3 "The read by itself" (Tom: "make the demo").
 No claim changed.*
+*22 December 2026: §3 "The read by itself" says that every place is one whole and only the ratio of a to b differs, so
+the peak is the read's and not the places' (Tom: "but notice, the paint is equally dense, only the ratio between red
+and blue is changed"; "but notice that blue and red are irrelevant.   they are place holders for any two realtions.";
+"yes, add the passage to section 3").*
