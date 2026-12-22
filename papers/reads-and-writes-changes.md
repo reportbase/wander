@@ -256,3 +256,8 @@ whole of Part I (Tom: "Trim the repeats").*
 *22 December 2026: terms explained in a few words where each first appears: anchored, different, composed by the turn,
 paint and thumb in the Opening; pivot, bridge, handover and stage in §1; play, join, near and far field, Bayes–Laplace
 and Jeffreys in §2 (Tom: "Explain the terms").*
+*22 December 2026: Part II put right: §7's table has the location 0 at home, not the corner, and ln(A/metre) is an
+amount, not the write (R1421); "write" is marked provisional there (R1713); §8 says its near and far are of distance,
+another pair than §2's, no longer sets K before the thumb (R1702), and has the density per ln s as ½·sech(ln s), not
+twice that; §10's stretch loop is 0.2086 against 0.2079; §11's 11/7 and 355/226 are Ω's, and the share in its mean
+share times a length is named (Tom: "Read Part II"; "Fix those first").*
