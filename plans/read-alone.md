@@ -78,3 +78,6 @@ asks what falls in a slot. The paint falls in the K slots, evenly or not, and re
 The pieces are classical: the one-parameter groups of linear fractional maps and their invariant weights; the ratio
 law's three kinds (Coleman and McGuinness 1991); the Cauchy as the circle's even weight. That a peak at the centre
 picks the turn from among them is two lines of calculus. It was not searched for, and no number here is new (R1698).
+
+The demo is `any-centre.html` (22 Dec 2026; Tom: "make the demo"): the centre moved anywhere, the peak with it and the
+K slots even, and the two buckets' rule beside it, even too and with no peak.

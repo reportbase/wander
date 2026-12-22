@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Any centre</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages; gold marks the far end, where the ring joins. The page carries no text: the account
+   is the paper's (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #d99a00;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #f0b429; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #f0b429; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: flex-end; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl > span { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+@media (max-width: 640px) { .duo { grid-template-columns: 1fr; } h1 { font-size: 25px; } .figure { padding: 10px; } }
+.figure svg { display: block; width: 100%; height: auto; }
+.range { width: 190px; max-width: 100%; height: 34px; margin: 0; accent-color: var(--on); }
+.duo { grid-template-columns: 5fr 7fr; align-items: stretch; } @media (max-width: 640px) { .duo { grid-template-columns: 1fr; } }
+.duo .figure { display: flex; align-items: center; }
+#ring { touch-action: none; cursor: grab; } #line, #even { touch-action: pan-y; cursor: grab; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Any centre</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="ctl"><span id="lc">Centre</span><input class="range" id="c" type="range" min="0" max="1" step="0.001" value="0" aria-labelledby="lc"></div>
+    <div class="ctl"><span id="lm">Move it</span><div class="seg" role="group" aria-labelledby="lm">
+      <button type="button" id="bNext">One slot on</button><button type="button" id="bPlay">Play</button>
+    </div></div>
+    <div class="ctl"><span id="lk">Slots, K</span><div class="seg" id="segK" role="group" aria-labelledby="lk"></div></div>
+    <div class="ctl"><span id="lr">Rule</span><div class="seg" id="segR" role="group" aria-labelledby="lr"></div></div>
+  </div>
+
+  <div class="duo">
+    <div class="figure"><svg id="ring" role="img" aria-label="The places on a ring, cut into K even slots about the centre, the density drawn outward: the peak goes where the centre goes"></svg></div>
+    <div class="figure"><svg id="line" role="img" aria-label="The same read by distance from the centre: the peak stays at the centre and the places pass under it, every slot the same area"></svg></div>
+  </div>
+  <div class="figure"><svg id="even" role="img" aria-label="The same read counted by slots: K even slots, no place marked out"></svg></div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // THE READ BY ITSELF (R1751; plans/read-alone.md; Tom, 22 Dec 2026: "the read forces a density, maximum in the center.
+  // however the density at the center must be read uniformly across the read").  A place is p, its share of the weight once
+  // round, and a colour is only its name: it says which place is which and nothing of what is there.  The read is centred at
+  // state.c; f = p - c, from -1/2 to 1/2, is where a place stands in the read.  The ring keeps the places still and moves
+  // the centre; the line keeps the centre still and moves the places.  Once round is one relation space to either side.
+  //
+  // u(f) is the share seen from the centre and w(u) the density per unit of it.  The relation's rule is the turn,
+  // w = 1/(1 + u^2); the two buckets' (b gains what a loses) is w = 1/(1 + u)^2, which looks the same from every centre too
+  // and has no peak at any.  The tangent here is the drawing's; the slots are even in f under either.
+  var RULES = {
+    turn: { u: function (f) { return Math.tan(Math.PI * f); }, f: function (u) { return Math.atan(u) / Math.PI; }, w: function (u) { return 1 / (1 + u * u); }, top: 1 },
+    buckets: { u: function (f) { return 2 * f / (1 - 2 * f); }, f: function (u) { return u / (1 + u) / 2; }, w: function (u) { return 1 / ((1 + u) * (1 + u)); }, top: 4 }
+  };
+  var KS = [2, 3, 5, 8, 12, 16], N = 240;
+  var state = { c: 0, K: 8, rule: 'turn', play: false };
+  var css = function (v) { return getComputedStyle(document.documentElement).getPropertyValue(v).trim(); };
+  var f1 = function (x) { return x.toFixed(1); }, $ = function (id) { return document.getElementById(id); };
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function wrap(p) { return p - Math.floor(p); }
+  function colour(p) { return 'hsl(' + f1(20 + 360 * wrap(p)) + ' 62% 54%)'; }
+  // the K slots' edges, the centre always in the middle of a slot; with K odd one edge is at the join, with K even the
+  // far slot lies across it
+  function edges() { var o = [], K = state.K; for (var j = 1; (j - 0.5) / K < 0.5 - 1e-9; j++) o.push(-(j - 0.5) / K, (j - 0.5) / K); if (K % 2) o.push(-0.5); return o.sort(function (a, b) { return a - b; }); }
+
+  function ring() {
+    var R = RULES[state.rule], S = 400, m = 200, r0 = 86, tall = 88, o = [], i;
+    var at = function (p, r) { var a = -Math.PI / 2 + 2 * Math.PI * p; return f1(m + r * Math.cos(a)) + ' ' + f1(m + r * Math.sin(a)); };
+    var rad = function (f) { return r0 + 14 + tall * R.w(R.u(Math.max(-0.4999, Math.min(0.4999, f)))) / R.top; };
+    for (i = 0; i < N; i++) { var f = i / N - 0.5, g = (i + 1) / N - 0.5, col = colour(state.c + (f + g) / 2);
+      o.push('<path d="M' + at(state.c + f, r0) + 'L' + at(state.c + f, rad(f)) + 'L' + at(state.c + g, rad(g)) + 'L' + at(state.c + g, r0) + 'Z" fill="' + col + '" stroke="' + col + '" stroke-width="0.7"/>'); }
+    edges().forEach(function (e) { var far = Math.abs(e) > 0.4999; if (!far) o.push('<path d="M' + at(state.c + e, r0 - 4) + 'L' + at(state.c + e, rad(e) + 5) + '" stroke="' + css('--panel') + '" stroke-width="3.5"/>'); });
+    o.push('<path d="M' + at(state.c + 0.5, r0 - 8) + 'L' + at(state.c + 0.5, rad(0.4999) + 10) + '" stroke="' + css('--join') + '" stroke-width="4" stroke-linecap="round"/>');
+    o.push('<path d="M200 200L' + at(state.c, r0 - 14) + '" stroke="' + css('--fg') + '" stroke-width="3" stroke-linecap="round"/><circle cx="200" cy="200" r="5" fill="' + css('--fg') + '"/>');
+    var h = at(state.c, r0 - 14).split(' '); o.push('<circle cx="' + h[0] + '" cy="' + h[1] + '" r="9" fill="' + colour(state.c) + '" stroke="' + css('--fg') + '" stroke-width="3"/>');
+    var svg = $('ring'); svg.setAttribute('viewBox', '0 0 ' + S + ' ' + S); svg.innerHTML = o.join('');
+  }
+
+  var LINE = { W: 560, H: 380, X: 3.6 };
+  function line() {
+    var R = RULES[state.rule], W = LINE.W, H = LINE.H, X = LINE.X, base = H - 40, high = base - 24, o = [], i, pts = '';
+    var px = function (u) { return W / 2 + u / X * (W / 2); }, py = function (u) { return base - high * R.w(u) / R.top; };
+    var lo = Math.max(-0.5 + 1e-6, R.f(-X)), hi = Math.min(0.5 - 1e-6, R.f(X)); if (state.rule === 'buckets') lo = -0.5;
+    for (i = 0; i < N; i++) { var f = lo + (hi - lo) * i / N, g = lo + (hi - lo) * (i + 1) / N, u = R.u(f), v = R.u(g), col = colour(state.c + (f + g) / 2);
+      o.push('<path d="M' + f1(px(u)) + ' ' + base + 'L' + f1(px(u)) + ' ' + f1(py(u)) + 'L' + f1(px(v)) + ' ' + f1(py(v)) + 'L' + f1(px(v)) + ' ' + base + 'Z" fill="' + col + '" stroke="' + col + '" stroke-width="0.7"/>');
+      pts += (i ? 'L' : 'M') + f1(px(u)) + ' ' + f1(py(u)); if (i === N - 1) pts += 'L' + f1(px(v)) + ' ' + f1(py(v)); }
+    edges().forEach(function (e) { if (Math.abs(e) > 0.4999) return; var u = R.u(e); if (Math.abs(u) < X) o.push('<path d="M' + f1(px(u)) + ' ' + (base + 6) + 'V' + f1(py(u) - 6) + '" stroke="' + css('--panel') + '" stroke-width="3.5"/>'); });
+    o.push('<path d="' + pts + '" fill="none" stroke="' + css('--fg') + '" stroke-width="2.5" stroke-linejoin="round"/>');
+    o.push('<path d="M0 ' + base + 'H' + W + '" stroke="' + css('--line') + '" stroke-width="2"/>');
+    if (state.rule === 'buckets') o.push('<path d="M' + f1(px(-0.5)) + ' ' + (base + 10) + 'V10" stroke="' + css('--join') + '" stroke-width="4" stroke-linecap="round"/>');
+    o.push('<path d="M' + W / 2 + ' ' + (base + 20) + 'V' + f1(py(0)) + '" stroke="' + css('--fg') + '" stroke-width="3" stroke-linecap="round"/><circle cx="' + W / 2 + '" cy="' + (base + 20) + '" r="9" fill="' + colour(state.c) + '" stroke="' + css('--fg') + '" stroke-width="3"/>');
+    var svg = $('line'); svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.innerHTML = o.join('');
+  }
+
+  function even() {
+    var W = $('even').parentNode.clientWidth < 560 ? 420 : 860, H = 92, x0 = 8, x1 = W - 8, o = [], i, px = function (f) { return x0 + (f + 0.5) * (x1 - x0); };
+    for (i = 0; i < N; i++) { var col = colour(state.c + (i + 0.5) / N - 0.5); o.push('<rect x="' + f1(px(i / N - 0.5)) + '" y="14" width="' + f1((x1 - x0) / N + 0.7) + '" height="44" fill="' + col + '"/>'); }
+    edges().forEach(function (e) { if (Math.abs(e) < 0.4999) o.push('<path d="M' + f1(px(e)) + ' 10V62" stroke="' + css('--panel') + '" stroke-width="4"/>'); });
+    [x0, x1].forEach(function (x) { o.push('<path d="M' + x + ' 8V64" stroke="' + css('--join') + '" stroke-width="4" stroke-linecap="round"/>'); });
+    o.push('<path d="M' + W / 2 + ' 14V76" stroke="' + css('--fg') + '" stroke-width="3"/><circle cx="' + W / 2 + '" cy="78" r="9" fill="' + colour(state.c) + '" stroke="' + css('--fg') + '" stroke-width="3"/>');
+    var svg = $('even'); svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.innerHTML = o.join('');
+  }
+  function draw() { ring(); line(); even(); $('c').value = wrap(state.c); }
+
+  // ── A DRAG KEEPS THE PLACE UNDER THE FINGER: on the ring the centre goes with it, on the other two the places do. ──
+  function where(id, e) { var r = $(id).getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+    if (id === 'ring') return Math.atan2(x - 0.5, 0.5 - y) / (2 * Math.PI);
+    if (id === 'even') return -x;
+    var u = (2 * x - 1) * LINE.X; if (state.rule === 'buckets') u = Math.max(-0.499, u); return -RULES[state.rule].f(u); }
+  ['ring', 'line', 'even'].forEach(function (id) { var el = $(id), on = false, last = 0;
+    el.addEventListener('pointerdown', function (e) { stop(); on = true; last = where(id, e); el.setPointerCapture(e.pointerId); });
+    el.addEventListener('pointermove', function (e) { if (!on) return; var n = where(id, e), step = n - last; if (id === 'ring') step -= Math.round(step); last = n; state.c = wrap(state.c + step); draw(); });
+    ['pointerup', 'pointercancel'].forEach(function (k) { el.addEventListener(k, function () { on = false; }); }); });
+
+  var raf = 0;
+  function halt() { cancelAnimationFrame(raf); }
+  function stop() { halt(); if (state.play) { state.play = false; buttons(); } }
+  function next() { stop(); var from = state.c, to = from + 1 / state.K, t0 = 0; if (calm) { state.c = wrap(to); draw(); return; }
+    var tick = function (t) { t0 = t0 || t; var k = Math.min(1, (t - t0) / 600); state.c = wrap(from + (to - from) * k * k * (3 - 2 * k)); draw(); if (k < 1) raf = requestAnimationFrame(tick); }; raf = requestAnimationFrame(tick); }
+  function play() { var t0 = 0, tick = function (t) { if (!state.play) return; state.c = wrap(state.c + (t0 ? Math.min(60, t - t0) : 0) / 12000); t0 = t; draw(); raf = requestAnimationFrame(tick); }; raf = requestAnimationFrame(tick); }
+
+  function seg(id, items, get, set) {
+    var el = $(id); el.innerHTML = '';
+    items.forEach(function (it) { var b = document.createElement('button'); b.type = 'button'; b.textContent = it[1];
+      b.setAttribute('aria-pressed', String(String(get()) === String(it[0]))); b.onclick = function () { set(it[0]); buttons(); draw(); }; el.appendChild(b); });
+  }
+  function buttons() {
+    seg('segK', KS.map(function (v) { return [v, v]; }), function () { return state.K; }, function (v) { state.K = +v; });
+    seg('segR', [['turn', 'Relation'], ['buckets', 'Two buckets']], function () { return state.rule; }, function (v) { state.rule = v; });
+    $('bPlay').textContent = state.play ? 'Pause' : 'Play'; $('bPlay').setAttribute('aria-pressed', String(state.play));
+  }
+  $('bNext').onclick = next;
+  $('bPlay').onclick = function () { if (state.play) { stop(); return; } halt(); state.play = true; buttons(); play(); };
+  $('c').oninput = function () { var v = +this.value; stop(); halt(); state.c = v; draw(); };
+  if (window.matchMedia) window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', draw);
+  var rt = 0; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(draw, 120); });
+  window.__centre = { state: state, rules: RULES, edges: edges };
+  buttons(); draw();
+})();
+</script>
+</body>
+</html>
