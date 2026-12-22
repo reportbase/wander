@@ -10051,6 +10051,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   since a stone's size uncounted has none. A record never read is a write by this wording and by no measurement
   (R1435). Agrees with R1175 and R1176. Narrows R1713 to what is still open: what does the keeping, and what making a
   write does. No new number (R1698).
+- **R1747** (22 Dec 2026; after R1746, Tom: "things that life do, like consciousness, ideas math, love, those are out
+  of scope. better to not complicate the already very complicated situation.") What living things do, consciousness,
+  ideas, mathematics as something people do, love, is out of scope: the series says nothing of it, neither that it is
+  a write nor that it is not. R1746's wording of a write stands; its examples from the mind (an idea, an AI's output)
+  are dropped from the paper. A number in a unit stays an amount and not a write (R1176, R1421). The mathematics the
+  papers use is not touched by this.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no

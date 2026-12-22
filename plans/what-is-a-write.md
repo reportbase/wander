@@ -151,3 +151,7 @@ What it costs. The slot a cycle keeps is a write only when something in the worl
 the cycle on LIGO's data or KiDS's are bookkeeping about the data. The sieve worked in the head writes nothing, on
 paper the writes are ink, and "write" there is a picture (R1712). R1704's first conjecture is left for slots and
 counts.
+
+**Out of scope** (R1747, the same day). Tom: "things that life do, like consciousness, ideas math, love, those are out
+of scope. better to not complicate the already very complicated situation." So the examples above from the mind are
+dropped, and the paper says nothing of them. The first sentence of the ruling stands.
