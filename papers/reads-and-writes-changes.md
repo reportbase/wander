@@ -462,3 +462,6 @@ vantage's alone (§6a). §10 had the hemisphere's density as a read's, where R17
 middle at 1; it is now one vantage's, its middle at √3, and whether the hemisphere is one read is marked as not ruled.
 §10's "mechanism" is told apart from §5a's. An example from animals is reworded to the ratio itself (R1747). Each
 section opens by naming what it holds, and the longest passages are opened into paragraphs.*
+*22 December 2026: R1769 recorded (Tom: "work on what gives a read its orientation"; "yes"). §5 has "The orientation is
+carried, never made" after "The pair"; §2, §7 and the Closing's open questions now ask where the orientation was given,
+not what gives it.*

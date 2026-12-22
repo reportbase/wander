@@ -1,3 +1,5 @@
+*The orientation (22 Dec 2026, Tom: "work on what gives a read its orientation"; "yes"; R1769).* `plans/orientation.md`, with `runs/orientation/check.py` and `check.txt` (four parts, under a second, `python3 -I`): relating and the handover keep which way the ring runs, the exchange turns it round; one read cannot tell its orientation, two of one paint tell same or opposite; with three members the turns keep which way round. In `papers/reads-and-writes.md` §5, "The orientation is carried, never made".
+
 *The number of facings is the shape's (22 Dec 2026, Tom: "yes"; R1769).* `papers/reads-and-writes.md` §1, §2 and the Closing: how many facings there are belongs to the shape held whole, K to the read; R1732 had both set by the read.
 
 *The mechanism as a bridge (22 Dec 2026, Tom: "rule the bridge reading too"; R1768).* `papers/reads-and-writes.md` §5a, §6 and §9: with a's size known and both amounts on one beam, where the thumb rests gives B*/A.

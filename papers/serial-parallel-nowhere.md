@@ -10256,6 +10256,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   in (R230, R231): a place on the beam, never one of K (R1758); B* still never read (R1633). Needs a's size, one beam,
   something acting on both alike (R1756), home matched (R1759) and R1755's put-ins; gives neither size alone. Weighing
   by proportion classical; the reading not searched. No new number (R1698).
+- **R1769** (22 Dec 2026; Tom: "work on what gives a read its orientation"; then, of the wording Claude offered, "yes").
+  The wording: "Nothing in a cycle gives a read its orientation or changes it: every composition, the handover on either
+  half, and whatever the paint does keep it, and only a mirror turns it round, which is no composition. So it is carried
+  from read to read, and a read alone cannot tell it: two reads of one paint tell only whether theirs are the same or
+  opposite." Relating has det 1 + t² > 0, the exchange −1; the handover keeps the sense on both halves; the write moves
+  where home stands and never which way the ring runs; with three members the turns keep which way round, the mirrors
+  turn it (R1738, R1739). One read's record fits either orientation, the paint mirrored. Refines R1744, R1764, R1739,
+  R1736. Curie 1894 classical; the reading not searched. Open: where it was given. No new number (R1698).
 - **R1769** (22 Dec 2026; Tom: "yes", to "Shall I record that the number of facings belongs to the shape held whole,
   not the read?"). The stage's configuration has two parts. How many facings there are, how they are counted, the
   freedoms, the weight over all of them and the total belong to the shape held whole. K, and so where its pointers
@@ -12884,6 +12892,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1766 and R1767 recorded** (22 Dec 2026): B = A declares a length and no equality; "dual vantage" for the DHV. In
   *Reads and Writes* (the Opening, §1, §6, and the name throughout) and `CLAUDE.md`.
 - **R1768 recorded** (22 Dec 2026): the mechanism is a bridge for B*/A. In *Reads and Writes* §5a, §6 and §9, and `CLAUDE.md`.
+- **R1769 recorded** (22 Dec 2026): the orientation is carried, never made. In *Reads and Writes* §2, §5, §7 and the Closing, `CLAUDE.md`, `plans/orientation.md` and `runs/orientation/`.
 - **§1 to §3 read through** (22 Dec 2026; Tom: "yes", to a rereading of sections 1 to 3). *Reads and Writes* is
   brought up to R1735 and R1765 (the exchange leaves the join as well as the nexus), R1761 and R1763 (no facing
   preferred is named as a premise in §5 and the Closing beside the linear rule, and §5a's driven thumb is moved by
