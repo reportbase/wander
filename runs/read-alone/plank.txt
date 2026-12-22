@@ -1,0 +1,4 @@
+motion, I th" = S (g cos th + R th'^2): True
+at rest where it touches at u = -L*(a - b)/(a + b) ; share of the plank from a's end: b/(a + b)
+no push there: True ; curvature there: R*g*(a + b)*cos(L*a/(R*a + R*b) - L*b/(R*a + R*b)) (above 0 for a tilt under a right angle)
+both loads k times: the same motion: True

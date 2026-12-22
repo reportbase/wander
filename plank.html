@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The thumb, driven</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages; gold marks where the two are level. The page carries no text: the account
+   is the paper's (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: flex-end; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl > span { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+@media (max-width: 640px) { .duo { grid-template-columns: 1fr; } h1 { font-size: 25px; } .figure { padding: 10px; } }
+.figure svg { display: block; width: 100%; height: auto; }
+.range { width: 190px; max-width: 100%; height: 34px; margin: 0; accent-color: var(--on); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>The thumb, driven</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="ctl"><span id="la" style="text-transform:none">a</span><input class="range" id="a" type="range" min="1" max="9" step="0.05" value="3" aria-labelledby="la" style="accent-color:var(--a)"></div>
+    <div class="ctl"><span id="lb" style="text-transform:none">b</span><input class="range" id="b" type="range" min="1" max="9" step="0.05" value="6" aria-labelledby="lb" style="accent-color:var(--b)"></div>
+    <div class="ctl"><span id="lt">Both times</span><div class="seg" id="segT" role="group" aria-labelledby="lt"></div></div>
+    <div class="ctl"><span id="lp">Streams</span><div class="seg" role="group" aria-labelledby="lp"><button type="button" id="bPlay">Let them vary</button></div></div>
+  </div>
+
+  <div class="figure"><svg id="plank" role="img" aria-label="A plank lying across a round log, a hung from its left end in blue and b from its right in red. The thumb is where the plank touches the log; gravity rolls it to the gold mark, where the two are level"></svg></div>
+  <div class="figure"><svg id="pull" role="img" aria-label="The two pulls about the thumb, one bar and one divider: the plank rolls until the divider stands on the middle"></svg></div>
+  <div class="figure"><svg id="trace" role="img" aria-label="The plank laid flat, all a to all b, with the thumb on it, and under it where the thumb and the level place have been, the newest at the top"></svg></div>
+</main>
+
+<script src="divider.js"></script>
+<script>
+(function () {
+  'use strict';
+  // THE THUMB, DRIVEN BY GRAVITY (Tom, 22 Dec 2026: "without knowing anything about the size of a and b, we know their
+  // combined Nexus with the help of gravity.    with that we drive the thumb").  A plank lies across a round log and a and b
+  // hang from its ends.  It touches the log in one place, and that place is the thumb.  The heavier side goes down, the
+  // plank rolls, and the place it touches at moves toward the heavier side, until the two pulls about it are equal.  Nobody
+  // moves a pivot and no step is chosen.
+  //
+  // Places on the plank are u, from its middle, -L to L; R is the log's radius and th the tilt.  Rolling without slipping
+  // it touches at u = c = R*th.  With S = sum m(u - c) and I = sum m(u - c)^2 the motion is
+  //   I th'' = S (g cos th + R th'^2),  less a friction k I th'
+  // (runs/read-alone/plank.py, in symbols).  It rests where S = 0, which is at b's share of the plank from a's end, exactly,
+  // and every term has the loads once, so both ten times as large is the same motion.  The plank is thin and has no weight.
+  var L = 250, R = 420, G = 1350, K = 2.6, DT = 1 / 480, W = 700;
+  var state = { a: 3, b: 6, times: 1, c: 0, v: 0, vary: false, t: 0 }, past = [];
+  var $ = function (id) { return document.getElementById(id); }, f1 = function (x) { return x.toFixed(1); };
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function level() { return L * (state.b - state.a) / (state.a + state.b); }
+  // one small step of the plank, in c = R*th and its rate
+  function step(dt) {
+    var a = state.a * state.times, b = state.b * state.times, c = state.c, w = state.v / R, l = -L - c, r = L - c;
+    var acc = (a * l + b * r) * (G * Math.cos(c / R) + R * w * w) / (a * l * l + b * r * r) - K * w;
+    state.v += R * acc * dt; state.c += state.v * dt;
+    if (Math.abs(state.c) > 0.98 * L) { state.c = Math.sign(state.c) * 0.98 * L; state.v = 0; } }
+  function resting() { return Math.abs(state.c - level()) < 0.05 && Math.abs(state.v) < 0.05; }
+
+  function plank() {
+    var H = 420, ox = W / 2, oy = 226, th = state.c / R, cs = Math.cos(th), sn = Math.sin(th), o = [];
+    // a place u of the plank, lifted h off its face
+    var at = function (u, h) { h = h || 0; return [ox + R * sn + (u - state.c) * cs + h * sn, oy + R - R * cs + (u - state.c) * sn - h * cs]; };
+    var P = function (p) { return f1(p[0]) + ' ' + f1(p[1]); };
+    o.push('<circle cx="' + ox + '" cy="' + (oy + R) + '" r="' + R + '" fill="var(--faint)" stroke="var(--line)" stroke-width="2"/>');
+    // the plank: a's share of each place under the cut and b's over it, as every relation space here is drawn
+    o.push('<path d="M' + P(at(-L)) + 'L' + P(at(L)) + 'L' + P(at(L, 16)) + 'L' + P(at(-L, 16)) + 'Z" fill="var(--b)"/><path d="M' + P(at(-L)) + 'L' + P(at(L)) + 'L' + P(at(-L, 16)) + 'Z" fill="var(--a)"/>');
+    [[-L, state.a, '--a'], [L, state.b, '--b']].forEach(function (q) { var p = at(q[0]), r = 4.6 * Math.sqrt(q[1] * state.times);
+      o.push('<path d="M' + P(p) + 'V' + f1(p[1] + 26) + '" stroke="var(--fg)" stroke-width="2"/><circle cx="' + f1(p[0]) + '" cy="' + f1(p[1] + 26 + r) + '" r="' + f1(r) + '" fill="var(' + q[2] + ')"/>'); });
+    // where the two are level, on the plank; and the thumb, where it touches
+    var n = at(level(), 8), T = at(state.c, 0);
+    o.push('<path d="M' + P(at(state.c, 34)) + 'L' + P(T) + '" stroke="var(--fg)" stroke-width="3" stroke-linecap="round"/>' + DIVIDER.nexus(n[0], n[1], 9));
+    o.push('<circle cx="' + f1(T[0]) + '" cy="' + f1(T[1]) + '" r="8" fill="var(--panel)" stroke="var(--fg)" stroke-width="3"/>');
+    var svg = $('plank'); svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.innerHTML = o.join(''); }
+
+  // the two pulls about the thumb: each load by how far off it hangs
+  function shares() { var pa = state.a * (state.c + L), pb = state.b * (L - state.c); return pa / (pa + pb); }
+  function pull() {
+    var w = W - 24, x = 12 + w * shares();
+    $('pull').setAttribute('viewBox', '0 0 ' + W + ' 62');
+    $('pull').innerHTML = DIVIDER.pivot(W / 2, 43) + '<rect x="12" y="10" width="' + f1(x - 12) + '" height="32" fill="var(--a)"/><rect x="' + f1(x) + '" y="10" width="' + f1(W - 12 - x) + '" height="32" fill="var(--b)"/><path d="M' + f1(x) + ' 5V47" stroke="var(--fg)" stroke-width="4" stroke-linecap="round"/>'; }
+
+  var ROWS = 180;
+  function trace() {
+    var x0 = 12, x1 = W - 12, X = function (c) { return x0 + (x1 - x0) * (c + L) / (2 * L); }, H = 250, y0 = 58, dy = (H - y0 - 8) / ROWS;
+    var way = function (k) { return past.map(function (p, i) { return f1(X(p[k])) + ' ' + f1(y0 + i * dy); }).join('L'); };
+    var o = [DIVIDER.strip(x0, 14, x1 - x0, 26)];
+    if (past.length > 1) o.push('<path d="M' + way(1) + '" fill="none" stroke="var(--nexus, #e8a500)" stroke-width="4" stroke-linejoin="round"/><path d="M' + way(0) + '" fill="none" stroke="var(--fg)" stroke-width="2" stroke-linejoin="round"/>');
+    o.push(DIVIDER.nexus(X(level()), 27, 9) + '<path d="M' + f1(X(state.c)) + ' 8V50" stroke="var(--fg)" stroke-width="3" stroke-linecap="round"/><circle cx="' + f1(X(state.c)) + '" cy="50" r="7" fill="var(--panel)" stroke="var(--fg)" stroke-width="3"/>');
+    $('trace').setAttribute('viewBox', '0 0 ' + W + ' ' + H); $('trace').innerHTML = o.join(''); }
+  function draw() { plank(); pull(); trace(); }
+
+  // ── IT RUNS WHILE IT MOVES, and stops a little after it has come to rest. ──
+  var raf = 0, last = 0, owed = 0, still = 0, row = 0;
+  function tick(now) {
+    var dt = Math.min(0.05, last ? (now - last) / 1000 : 0); last = now; owed += dt;
+    while (owed >= DT) { owed -= DT;
+      if (state.vary) { state.t += DT; state.a = 5 + 3.8 * Math.sin(0.61 * state.t + 3.7); state.b = 5 + 3.8 * Math.sin(0.43 * state.t + 0.4); }
+      step(DT); row += DT; if (row > 1 / 30) { row = 0; past.unshift([state.c, level()]); if (past.length > ROWS + 1) past.pop(); } }
+    if (state.vary) { $('a').value = state.a; $('b').value = state.b; }
+    draw(); still = !state.vary && resting() ? still + dt : 0;
+    raf = still > 1.5 ? 0 : requestAnimationFrame(tick); }
+  function run() { still = 0; if (calm && !state.vary) { state.c = level(); state.v = 0; past = []; draw(); return; } if (!raf) { last = 0; raf = requestAnimationFrame(tick); } }
+
+  function buttons() { $('segT').innerHTML = ''; [1, 4, 10].forEach(function (k) { var b = document.createElement('button'); b.type = 'button'; b.textContent = '\u00d7' + k; b.setAttribute('aria-pressed', String(state.times === k));
+      b.onclick = function () { state.times = k; buttons(); draw(); run(); }; $('segT').appendChild(b); });
+    $('bPlay').textContent = state.vary ? 'Hold them' : 'Let them vary'; $('bPlay').setAttribute('aria-pressed', String(state.vary)); }
+  ['a', 'b'].forEach(function (k) { $(k).oninput = function () { var v = +this.value; if (state.vary) { state.vary = false; buttons(); } state[k] = v; run(); }; });
+  // two slow swings of unlike length, so the pair does not soon repeat; it begins with a jump, which the thumb follows
+  $('bPlay').onclick = function () { state.vary = !state.vary; buttons(); run(); };
+  window.__plank = { state: state, level: level, step: step, shares: shares, L: L };
+  buttons(); draw(); run();
+})();
+</script>
+</body>
+</html>

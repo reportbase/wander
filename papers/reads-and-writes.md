@@ -1126,6 +1126,17 @@ read; the write moves the pivot toward level by that bit, as a steelyard is leve
 choice is the step rule (halve, fixed, a gear), measured in BTL. What tips it need not be gravity: the tilt is the sign
 of a − b for any two parties. *The Balance* is a retired bench, to be re-run before it is cited.
 
+**A plank on a log.** The step rule need not be chosen (Tom: "without knowing anything about the size of a and b, we
+know their combined Nexus with the help of gravity. with that we drive the thumb"; not ruled). Lay a thin plank across
+a round log and let a and b pull on its ends. It touches the log in one place, which is the thumb. The heavier side
+goes down, the plank rolls, and the place it touches at moves toward the heavier side until the two pulls about it are
+equal. Rolling without slipping, it rests at the share b/(a + b) from a's end, exactly, and the rest is stable at any
+tilt under a right angle; both loads k times as large make the same motion (in symbols, `runs/read-alone/plank.py`;
+`plank.html` shows it). So gravity drives the thumb to where the two are level, and nothing in it holds either size.
+It needs friction to come to rest, it lags behind streams that change, and a plank with a weight of its own rests
+nearer the middle. It is one thing in the world that drives a thumb so, and not a showing that every thumb is driven.
+The rocking plank is classical, the reading the series'.
+
 **The cycle closed, with no ledger.** Run on a page (`browse-cycle.html`), the cycle needs nothing beside the read and
 the write:
 - the K slots are laid once, from K;
@@ -3111,7 +3122,7 @@ assessments plainly, and they change with the evidence (R1203). What has changed
 Pages that show what the paper says, with no text of their own: *A relation space* (`relation-space.html`), *K, the
 capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-chord.html`), for §1 to §3 and §6;
 `apex.html` for §1, `members.html` for §2; `compare.html` and `tipping.html` for §4; `join.html`, `sieve.html` and
-`reels.html` for §5; `any-centre.html` for §3.
+`reels.html` for §5; `any-centre.html` for §3; `plank.html` for §5.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and

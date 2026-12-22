@@ -366,3 +366,6 @@ each other" (Tom: "the Nexus is important because it serves as a balance beam.";
 *22 December 2026: R1754 recorded, with a passage in §1, "A new nexus", after "Natural or made" (Tom: "a and b both
 have their own nexus or median. bring a and b together into a relation space creates a new nexus between a and b";
 "yes, record the ruling").*
+*22 December 2026: §5 has a passage, "A plank on a log", after the balance beam, and `plank.html` is in the list of
+pages (Tom: "without knowing anything about the size of a and b, we know their combined Nexus with the help of
+gravity. with that we drive the thumb"; "yes, make the demo"). Not ruled; no claim changed.*
