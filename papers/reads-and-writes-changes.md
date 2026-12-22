@@ -289,3 +289,10 @@ ones with lead-ins, the longest now 238 words, and the eight longest give their 
 what the section holds and says once that no data settle the stage. The letter K is the capacity's alone (ERA's K is I,
 its purity s is p, HND's digits are n). The old text is kept word for word but for those letters and two repeats, so
 the section is some 700 words longer, not shorter (Tom: "Break up section 15").*
+*22 December 2026: the opening rewritten against the finished paper. It begins with a swing's height and rate, then
+takes relation space, the read, the stage and the paint, the write and the cycle, the two vantages, the order, what is
+claimed and where it stands, a short paragraph each. It now names the stage, K as the capacity to read, the premise the
+weight rests on, the ring and the whole numbers, and the write as provisional; the Cauchy is derived from the single
+vantage where it said the thumb. The subtitle's "first case" is "completion" (R1694). The front's housekeeping is at
+the paper's end, "How this paper is kept". §1's "a choice of chart" is the orientation's (R1744), and the closing
+points to §5 for the chain (Tom: "Rewrite the Opening").*
