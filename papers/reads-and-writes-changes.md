@@ -377,3 +377,5 @@ add the ring of K").*
 assembly seems like a mechanism, just plug in a and b"; "yes, record the ruling").*
 *22 December 2026: `plank.html` has the gas tube as a second driver, and "One mechanism" in §5 says so (Tom: "yes,
 make the tube demo").*
+*22 December 2026: R1757 recorded, with a passage in §5, "The thumb is the unit"; the two passages before it had the
+read stand about the thumb and are corrected (Tom: "work it out first"; "yes, record the ruling and correct them").*

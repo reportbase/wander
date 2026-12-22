@@ -1134,23 +1134,33 @@ equal. Rolling without slipping, it rests at the share b/(a + b) from a's end, e
 tilt under a right angle; both loads k times as large make the same motion (in symbols, `runs/read-alone/plank.py`;
 `plank.html` shows it). So the read forces a thumb, and something outside it, here gravity, drives the thumb to the
 nexus, by which way the two tip and without either size: at rest the two are level about the thumb. The place on the
-plank is their share; the nexus is that they are equal about it. The read goes where the thumb goes: beside the plank
-the page draws its ring of K about the thumb, the peak and the slots carried round as the plank rolls, each slot the
-same share of the ring at every moment, whether the thumb has come to rest or not. The plank needs friction to come to
-rest, it lags behind streams that change, and a plank with a weight of its own rests nearer the middle. It is one
-thing in the world that drives a thumb so, and not a showing that every thumb is driven. The rocking plank is
-classical, the reading the series'.
+plank is their share; the nexus is that they are equal about it. The read is counted in the thumb (R1757, below):
+beside the plank the page draws its ring of K, which stands still, the thumb half way round at every moment, and marks
+on the plank where the slots' edges fall, which go with the thumb. The plank needs friction to come to rest, it lags
+behind streams that change, and a plank with a weight of its own rests nearer the middle. It is one thing in the world
+that drives a thumb so, and not a showing that every thumb is driven. The rocking plank is classical, the reading the
+series'.
 
 **One mechanism.** The whole assembly is one mechanism (Tom: "this assembly seems like a mechanism, just plug in a and
 b"; R1756). Plug in any two continuous things that something acts on alike, tied so that a + b = 1. Which way they tip
-drives the thumb to where they are level, and the read, its peak and its ring of K, stands about the thumb. Only a and
-b change; the mechanism does not, and neither size is ever known. What acts on both can change as well. Seal a gas on
+drives the thumb to where they are level, and the read, with its ring of K, is counted in the thumb. Only a and b
+change; the mechanism does not, and neither size is ever known. What acts on both can change as well. Seal a gas on
 each side of a wall that slides in a tube, both at one temperature. The harder push moves the wall until the two
 pushes are equal, and the wall then cuts the tube as a is to b, exactly and stably, with no gravity in it (the ideal
 gas law; `runs/read-alone/tube.py`). That is the one bar and the one divider of the demos as a thing, its divider
 moved by a and b themselves. `plank.html` has both drivers, and changing the one for the other when all is at rest
 leaves the thumb and the read where they were. The plank and the tube both make the relation space (R1752), so what
 they give is how a and b compare there, and says nothing of whether they were related before.
+
+**The thumb is the unit.** The thumb is the read's unit, and not its centre (R1757). What drives it says how a stands
+to b, one number, and leaves the two ends alone, all a and all b; and a linear recombination that keeps both ends is a
+change of unit and nothing else. So that is the one thing the read has free. Half of the read lies on each side of the
+thumb, at every share: home to the thumb, and the thumb to all b. Stood on the thumb as a centre, the read would have
+2 atan(b/a)/π of its weight on a's side, 0.156 at eight parts to two, and a half only at a = b; and it would have to
+be told that one of a counts as one of b before anything was level. The read's centre is home, which the orientation
+gives (R1744), not a and b. So what drives the thumb sets how far, and the orientation from where: the pivot and the
+picked point of R1633, the thumb the gap between them. Any place can still be home (§3); two streams do not say which
+(`plans/centre-or-unit.md`, `runs/read-alone/centre-unit.py`).
 
 **The cycle closed, with no ledger.** Run on a page (`browse-cycle.html`), the cycle needs nothing beside the read and
 the write:

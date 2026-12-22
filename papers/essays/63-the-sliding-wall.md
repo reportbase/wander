@@ -1,7 +1,7 @@
 # The sliding wall: one mechanism, any a and b
 
 *The sixty-third of a series of essays on what can be known from where one stands. Draft, 22 December 2026 (Tom:
-"this assembly seems like a mechanism, just plug in a and b"). It tells from start to finish what R1751 to R1756
+"this assembly seems like a mechanism, just plug in a and b"). It tells from start to finish what R1751 to R1757
 rule in pieces. The demo is `plank.html`, with its two drivers; the checks are `runs/read-alone/tube.py` and
 `plank.py`, in symbols. The pieces are classical and there is no new number (R1698). It can be read alone.*
 
@@ -57,9 +57,13 @@ sides. It is also even, since a read has only so many slots, K of them, and each
 together in one way, if a and b recombine as the turn has it: narrow slots where it is dense, wide ones where it is
 thin, and the last joined to the first. That is the ring of K, and the density is the Cauchy (R1751).
 
-None of that asked what a and b are, or how the centre came to be where it is. So put the ring about the thumb and
-let the gases move. The peak goes with the wall. The slots go with it. They are even while it swings and even when
-it stops.
+None of that asked what a and b are. It asks for two things and no more: where home is, and how large the read's
+unit is. Home is where the read faces from, all a here, and the gases have no say in it. The unit is the thumb, and
+that is what the wall gives. Count the read in it and half of it lies on a's side of the wall and half on b's,
+wherever the wall is.
+
+So let the gases move. The ring stands still. What moves is where its slots fall in the tube: close together about a
+wall near one end, wide on the far side of it. They are even while the wall swings and even when it stops.
 
 On the page, change the tube for the plank when all is at rest. One picture goes and another comes, and the ring
 does not stir.
@@ -69,7 +73,7 @@ does not stir.
 So there are two halves, and they touch at one place. One half takes a and b and gives the thumb. The other takes
 the thumb and gives the read. The first knows nothing of K. The second knows nothing of gas. This is why it can be
 called a mechanism (R1756): a and b are plugged in at one end, what drives them can be changed like a motor, and
-what comes out at the other end is the same read about another place.
+what comes out at the other end is the same read in another unit.
 
 What must be asked before plugging anything in is short. Are both continuous, and never below nothing? Does
 something act on both alike? Does something tie them, so that a + b = 1? If any answer is no, there is no wall to
@@ -79,17 +83,17 @@ And what comes out is as short. How a stands to b. Not how much of either, and n
 
 ## Centre or unit
 
-Writing this from one end to the other showed something that the pieces hid. The word "thumb" is doing two jobs.
+It is easy to go wrong here, and this essay did at first, with the page. It stood the read's peak on the wall, as if the
+thumb were its *centre*. The wall is no centre. It says how the one gas stands to the other, one number, and leaves
+the two ends where they are: all of one, all of the other. A read that keeps both its ends has one thing left to
+set, and that is its unit.
 
-On the page the thumb is the read's *centre*: the peak stands on it. Elsewhere in the series it is the read's
-*unit*: home stays at all a, and the thumb is the place that has half the read on each side (R1580, R1677). These
-are different reads. Take eight parts and two, so that b is a quarter of a at the wall. With the thumb as centre,
-the nearest half of the read runs out as far as where b is five thirds of a, and the other way through home and
-beyond it. With the thumb as unit, half the read lies between home and the wall itself, and half past it.
+The balance shows it. With eight parts and two, a read counted in the thumb has half of itself on each side of the
+wall, as the pushes are. A read stood on the wall as its centre has 0.156 of itself on the one side and the rest on
+the other. It would also have to be told beforehand that one part of the first gas counts as one part of the second,
+which is what the wall is there to find.
 
-The wall does not choose between them. It gives a place. Which use the read makes of that place is not in the tube,
-and I do not think it has been ruled. The mechanism works either way, as the thumb is the middle of the read in
-both. But the slots do not fall in the same places.
+So the wall sets how far, and the direction faced sets from where (R1757).
 
 ## What is not shown
 
@@ -113,6 +117,6 @@ exactly where the one is to the other as the tube is cut.
 
 *Sources.* `plank.html`, `any-centre.html`; `runs/read-alone/tube.py`, `plank.py` and `check.py`, with their
 outputs; *Reads and Writes* §1 ("Natural or made", "A new nexus"), §3 ("The read by itself"), §4 ("The nexus is a
-balance") and §5 ("A plank on a log", "One mechanism"); essay 62; the rulings R1580, R1677, R1692, R1698, R1701,
-R1703 and R1751 to R1756 in `papers/serial-parallel-nowhere.md`. Classical: Boyle's law and the ideal gas;
-Archimedes on the lever; tangent addition.
+balance") and §5 ("A plank on a log", "One mechanism", "The thumb is the unit"); `plans/centre-or-unit.md`; essay
+62; the rulings R1580, R1677, R1692, R1698, R1701, R1703 and R1751 to R1757 in `papers/serial-parallel-nowhere.md`.
+Classical: Boyle's law and the ideal gas; Archimedes on the lever; tangent addition.
