@@ -1508,6 +1508,9 @@ found from inside by composing until home returns. Counted in scratch on the 348
   Closed about c: the a–b ring at every share of c, c's share open and even in its component (edges j/K); reversing the
   pair turns c over, so the axis carries the ring's way round. One pair closes; what is faced is its home. Open: why
   that pair, why that axis.
+- **Read: the sky word** (22 Dec 2026, Tom: "Tie the sky word"). CBU run 7's word reads by the closure about one axis:
+  sign bits the octant, ring the axis's share, bearing the pair's; HPX's polar wedges the pair's ring shrinking at the
+  axis. An account in *Reads and Writes* §5; no run, no new number.
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number

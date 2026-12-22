@@ -225,6 +225,8 @@ only in slopes (Tom: "Yes").*
 
 *22 December 2026, R1738: §5 gains the axis: the member outside the read's pair, carrying which way the ring runs, its
 share open and even in its component (Tom: "Record the ruling").*
+*22 December 2026: §5 reads CBU run 7's sky word by the closure: the sign bits the octants, the ring the axis's share,
+the bearing the pair's, HPX's polar wedges the pair's ring shrinking at the axis (Tom: "Tie the sky word").*
 
 ---
 
@@ -1019,6 +1021,18 @@ Cauchy in its slope at every height; the axis's is even in its component (Archim
 What is faced is the pair's home, inside the read; the axis is outside it, so it is not depth, a name a writer gives to
 whichever member it means.
 
+**The sky word, read by the closure.** CBU run 7's word for a direction (a face by the sign of the axis's component, a
+ring by q = (a² + b²)/c² against rational edges, a bearing by two sign bits and the bit cycle on b/a) has the closure's
+parts in it. Its three sign bits name one of eight octants, the copies the sphere held whole lays down, the double
+vantage's (R1737); within an octant it reads two shares and no more. The ring is the axis's share, open and even in its
+component, so its equal-area edges are rational: Archimedes' hat-box theorem in slope form, already named in CBU run 7.
+The bearing is the pair's share, the Cauchy in its slope at every height, read by the line's own bit cycle. That ring
+and bearing are independent under a round law is the closure as the a–b ring at every share of c. The wedges HPX run 2
+found at the poles (4.3 √Ω against HEALPix's 1.03) are the pair's ring shrinking to a point at the axis, where the four
+quadrants meet: equal bearings on every ring must thin there, and rings carrying 4·2^m bearings, more of them away from
+the axis, are the remedy run 4 measured (1.022). This reads results already had; the pieces are classical (Archimedes;
+the igloo grids, Crittenden and Turok 1998; HEALPix, Górski et al. 2005), and there is no new number (R1698).
+
 **What crosses the join.** The join is where going round is registered. A step across it is one whole turn; the whole
 numbers that count turns are the ring's own (classically the circle's winding number; Poincaré 1895); and anything
 wrapped K at a time is n = qK + r, r the place and q the crossings. The paint decides only where a thing lies, and so
@@ -1312,23 +1326,23 @@ in every coordinate but home's, a record carried); it merges what should be apar
 R1636). Agreement in number between the two is the expected baseline, not confirmation: their premises are shared
 (R1615, R1652).
 
-**Where each is the route.** The single vantage is the preferred path, each at its measured size (R1627): computing with
-directions (pairs, tangent addition); estimating from heavy-tailed or directional data (the median, the turn's weight);
-deriving the even weight, with π only at a declared total; naming what is assumed. It ties elsewhere but for one number,
-which favours the double vantage, paid in calls: spherical coordinates reach float64 on a smooth octant integral in
-fewer nodes, paying transcendental calls at each (OCT). Recovery after a jump is the write's on either route, as in
-the classical account (Robbins–Monro, Kesten): its memory, a gear, and the slots it keeps among, whose layout is
-calibrated against the map whatever the paint (R1699, R1700); the read's part is that layout and its cost, fixed from
-K. A constant-gain log filter beats every memoryless loop on a finite read (K = 2 to 128; BTL runs 1, 2 and 4)
-and loses four to five times to a one-bit read with a gear (run 3); given the gear, the filter settles faster and
+**Where each is the route.** The single vantage is the preferred path, each at its measured size (R1627): computing
+with directions (pairs, tangent addition); estimating from heavy-tailed or directional data (the median, the turn's
+weight); deriving the even weight, with π only at a declared total; naming what is assumed. It ties elsewhere but for
+one number, which favours the double vantage, paid in calls: spherical coordinates reach float64 on a smooth octant
+integral in fewer nodes, paying transcendental calls at each (OCT). Recovery after a jump is the write's on either
+route, as in the classical account (Robbins–Monro, Kesten): its memory, a gear, and the slots it keeps among, whose
+layout is calibrated against the map whatever the paint (R1699, R1700); the read's part is that layout and its cost,
+fixed from K. A constant-gain log filter beats every memoryless loop on a finite read (K = 2 to 128; BTL runs 1, 2 and
+4) and loses four to five times to a one-bit read with a gear (run 3); given the gear, the filter settles faster and
 overshoots less while it reads a float to the bit (run 4); matched in both, a gear and 128 Cauchy slots with no
 transcendental call recover at the geared filter's pace, settle within 28% and overshoot equally on LIGO, unresolved on
-KiDS (run 5, killed there on its bands). On the sky's equal-area grid the routes part by input and shape (HPX runs 2 and
-4): from a vector, the root-free word needs no transcendental call to HEALPix's 2.34 and is 4 bits deeper at edges; from
-angles HEALPix needs 1.33 calls to the word's 4; the cells' shapes level once rings carry 4·2^m bearings (1.022 √Ω). The
-double vantage is the route used for a figure held whole (nonlinear gravity's whole-sphere Green's function), a share of
-a declared whole, a carried average, and mass. Neither is called preferred in quantum mechanics or gravity until
-measured there.
+KiDS (run 5, killed there on its bands). On the sky's equal-area grid the routes part by input and shape (HPX runs 2
+and 4): from a vector, the root-free word needs no transcendental call to HEALPix's 2.34 and is 4 bits deeper at edges;
+from angles HEALPix needs 1.33 calls to the word's 4; the cells' shapes level once rings carry 4·2^m bearings (1.022
+√Ω; why, §5's sky word). The double vantage is the route used for a figure held whole (nonlinear gravity's whole-sphere
+Green's function), a share of a declared whole, a carried average, and mass. Neither is called preferred in quantum
+mechanics or gravity until measured there.
 
 **The median is the read's, the mean the double vantage's.** The median is present-tense, the read's; the mean is
 carried, needs B and a total, and is the double vantage's. Real time against history is that split, following from the

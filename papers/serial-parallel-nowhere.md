@@ -12170,6 +12170,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1738 recorded** (22 Dec 2026; Tom: "Record the ruling"). The axis is the member outside the read's pair: by turns
   one pair closes, the third an open share, even in its component (Archimedes); reversing the pair turns the axis over;
   what is faced is the pair's home. CLAUDE.md, *Reads and Writes* §5, plans §8. No new number (R1698).
+- **Sky word read** (22 Dec 2026; Tom: "Tie the sky word"). No ruling: an account. *Reads and Writes* §5 reads CBU run
+  7's word by R1737 and R1738: three sign bits the octant (the sphere held whole's), the ring the axis's even share
+  (Archimedes, credited in CBU run 7 already), the bearing the pair's Cauchy share, their independence the a–b ring at
+  every share of c; HPX run 2's polar wedges are the pair's ring shrinking at the axis, run 4's 4·2^m bearings the
+  remedy. Notes added at the end of `plans/cbu7-plan.md` and `plans/hpx-plan.md`. Claude had said in chat that the
+  word's result was found and not explained; CBU run 7 had named the hat-box theorem, so the account claims only the
+  reading. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
