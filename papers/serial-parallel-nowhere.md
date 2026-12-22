@@ -10180,6 +10180,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   common". It says how two shares stand to each other, not that the pairs are related (R1692). Refines R1758 and
   R1756. Shown in `plank.html` (200 settings, both drivers in all four pairings). Classical, one ratio against
   another; no new number (R1698).
+- **R1760** (22 Dec 2026; Tom: "notice how the thumb is no longer a free parameter"; then, of the wording Claude
+  offered, "yes"). The wording: "A pair leaves its thumb free; relations that close fix it, and one thumb shared by all
+  is 1." A quarter turn of one pair closes in four whatever its thumb. Three pairs close only where their thumbs
+  multiply to 1: a member carried round the loop comes back as the product of the three (R1721's rule for shares, said
+  of thumbs), so two fix the third, and one shared by all has t³ = 1. That it is shared is put in, 2, 3 and 1/6 closing
+  too, each member in a unit of its own; closing alone does not make it 1. Settled as a ratio, never as a length. The
+  driven thumb still goes wherever its share is (R1755, R1757). Not ruled: that the count of members makes the shape,
+  and a relation space as a member of another, a supposition (R1671). Refines R1757 and R1721. Checked in fractions
+  (`runs/closing-thumb/check.py`). Classical pieces, not searched; no new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -12773,7 +12782,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   their thumbs multiply to 1, §1's rule for shares said of thumbs, so one thumb shared by all is 1. That it is shared is
   put in, and as a length it stays free. The count of members gives the round shapes only. A relation space as a member
   of another is a supposition: what ties two systems is open (R1671, R1692). In *Reads and Writes*, the end of §2.
-  Classical pieces, not searched; no new number (R1698); no ruling recorded.
+  Classical pieces, not searched; no new number (R1698). Ruled after, R1760.
+- **R1760 recorded** (22 Dec 2026): joining fixes the thumb. In *Reads and Writes* §2 and `CLAUDE.md`.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

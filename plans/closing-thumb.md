@@ -5,7 +5,8 @@ each aggregation has it's own nexus."; "8 relations equals a sphere"; "notice ho
 parameter"; "its a complete mechanism, alll to do is add relations and the numbers of relations creatd its shape";
 "what if a relation space was a complete system and it was a relation to another system. fractal like"; then "yes, add
 it to Part I and save the check". Exact mathematics, with one part drawn; checked by `runs/closing-thumb/check.py`
-(output beside it). No run on data (R1698). No ruling is recorded.
+(output beside it). No run on data (R1698). The thumb was ruled after,
+R1760; the count and a system as a member are not ruled.
 
 ## In short
 

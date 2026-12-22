@@ -494,7 +494,7 @@ Cauchy has to have fitted. Three pairs that close do say. Give a and b, b and c,
 from a to b to c to a: a comes back as the product of the three thumbs. Unless that is 1, it comes back different every
 time and the turns never close. So two of the thumbs fix the third, which is §1's rule for shares said of thumbs. And
 if the three are one thumb, t³ = 1, and it is 1: one of each member counts as one of every other, and the three pairs'
-nexuses meet at a = b = c. Thumbs of 1.01 each do not close.
+nexuses meet at a = b = c (R1760). Thumbs of 1.01 each do not close.
 
 That the members share a thumb is put in. Thumbs of 2, 3 and 1/6 close too, the same relation space with each member
 told in a unit of its own. And what is settled is a ratio: as a length the thumb stays free, and no direction sees it.
