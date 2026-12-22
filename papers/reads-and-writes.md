@@ -230,6 +230,8 @@ quadrants quarter turns, the face a mirror and not one of the closure's turns (T
 paragraph").*
 *22 December 2026, R1739: §5 says a read's pair is a home, the facing's, and what lies across, open with three members,
 the stage preferring neither (Tom: "Take up the pair"; "Record the ruling").*
+*22 December 2026: §5 is put in order, in five parts (the cycle, the ring, three members, the single vantage, the cycle
+run), its repeated statements merged and no claim changed (Tom: "Tidy section 5").*
 
 ---
 
@@ -956,6 +958,9 @@ only (R1670).
 
 ## 5. The cycle
 
+The section goes in five parts: the cycle, a bit and the relation space it implies; the ring its K places make; what
+closes when there are three members; how the ring and the map follow from the single vantage; and the cycle run.
+
 **A bit and its relation space imply each other.** A write leaves a bit and, by moving the pivot, fixes the next read's
 two ends; a bit picked implies its relation space, two ends and every way they relate, which is the next read (R1645).
 The bit implies the space, never its weight: the weight is the premise of §2. Nothing carries the discrete over to the
@@ -977,161 +982,6 @@ in K equal steps and met again every cycle (R1648).
 half's nexus as the new home: on the focused slot by s ↦ 2s/(1 − s²), on the diffuse by s ↦ ½(s − 1/s), each a
 rational map (R1653). This is the baker's fold: stretch, fold, and the slab is a slab again, even, ready for the next
 (essay 42). The kept slot's bit is recorded; the relation space is renewed.
-
-**The join.** K places are a ring when a step on from the last is the first, and that join is all that closes it: one
-step, the same whether the ring has two places, the p + 1 of a prime (§3) or the line's continuum. It is there before
-anything is in the places, and before number. A finite capacity with no last place must close: step from any place to
-its next and go on, and with finitely many places, each with a next, the steps come back to a place already had; where
-no two places share a next, they come back to the one begun from. Finite, here, takes no number: a collection is finite
-when it cannot be matched one to one with a part of itself (Dedekind 1888). Both halves are already in hand: the
-capacity is finite (R1702), and the horizon is a place and no edge, relating two shares always giving a share (R1630).
-So the join is the stage's, all of it (R1704): no paint enters it, numbers or anything else. Number comes after, and
-takes a mark: the counting numbers begin at a first that nothing leads to (Peano 1889), which is a ring cut at a marked
-place. A circle is closed from outside, by a total, π or N, and is the double vantage's; a ring from inside, by the
-join, with no total (R1711): on the line the join is the horizon, and four steps of the nexus are home, in whole
-numbers. The exchange leaves two places unmoved on either closure, as a reflection of any ring does, and under the
-stage's even weight the two are alike (R1734, R1735). Carried on past all b, the turn makes the circle, whose second is
-a = −b, outside the relation space. Closed by the join, a step from all b to all a through no place between, the
-relation space is the read's ring, whose second is the join itself, inside it. The ring is the circle folded by the
-quarter turn: the circle's two apexes, a = b and a = −b, fall together into the one nexus, and its two ends into the
-one join. On the ring the half turn s ↦ (s + 1)/(1 − s) carries the nexus to the join and the join to the nexus,
-commutes with the exchange and keeps the K equal-weight edges for even K; so the stage cannot tell them apart, and the
-nexus is told from the join only by the facing that closed the ring, home all a (R1703). (On the chord the nexus stands
-at density 2 and the join at 1; that is the chord's, not the stage's.) The relation space is never put on a circle
-(R1731).
-
-The join is the horizon and home at once (R1736). On the ring all a and all b are one place, so K slots have K edges,
-not K + 1, and "home" and "the horizon" name the join's two sides, the first slot's and the last's, as the facing that
-closed the ring names them. Whether the horizon is reached is the chart's: in slopes it is s = ∞, approached and never
-a slope; in pairs it is (0, b), and K equal steps of the turn land on it exactly, the denominator 1 − st becoming zero
-and nothing more. On the circle past all b comes a = −b, the next facing; on the ring past the horizon is home, and the
-facing meets itself.
-
-With three members the closing is not a ring (R1737). The octant a, b, c ≥ 0, total π/2, is laid once over the sphere
-by exactly three groups of eight of the cube's turns, each built on the quarter turns about one member: turns close the
-three only about an axis. Closed about c, the quarter turn joins all a to all b and the a–c edge to the b–c edge, which
-is the pair's ring made as for two, and a half turn folds the a–b edge at the pair's nexus. Three places stay unmoved:
-all c by four turns, the pair's join and the pair's nexus by two each. No closure of a sphere by turns leaves every
-place moved, as the ring's does, since every turn keeps its axis (Euler). The eighth turn about c, s ⊕ 1 on the pair,
-swaps the pair's join and nexus and keeps the closure, so the stage tells the axis from them and not the two apart, as
-for two members; the triple nexus a = b = c is an ordinary place on the closed stage.
-
-The axis is the member outside the read's pair (R1738). Closed about c, the stage is the a–b ring at every share of c,
-shrinking to a point at all c and folded by the pair's exchange at c = 0; c's share is the one thing every turn keeps,
-and it stays open. So by turns exactly one pair closes, and the third is a share across. Every turn that runs the pair
-the other way round turns the axis over: the axis carries which way the pair's ring runs. The pair's share is the
-Cauchy in its slope at every height; the axis's is even in its component (Archimedes), its K equal-weight edges j/K.
-What is faced is the pair's home, inside the read; the axis is outside it, so it is not depth, a name a writer gives to
-whichever member it means.
-
-A read's pair is a home and what lies across it (R1739), and the stage prefers neither: written as home, across and
-axis, three members give six reads, one renaming carries any to any other, and the weight is the same under every
-renaming. The facing gives the home. With two members only one is left to lie across, and the pair is settled. With
-three, what lies across is a place in the relation space of the other two: the horizon of a is every way b and c stand
-to each other, and a read runs from home toward any place in it with the same Cauchy, b and c its two ends. A turn that
-only carries the three members into one another changes which is home and never which way round they run; a quarter
-roll about home puts the third member across. What gives a read its facing, or what lies across, is not known.
-
-**The sky word, read by the closure.** CBU run 7's word for a direction is a face by the sign of the axis's component,
-a ring by q = (a² + b²)/c² against rational edges, and a bearing by the quadrant and the bit cycle on b/a. Within an
-octant it reads two shares and no more. The ring is the axis's share, open and even in its component, so its equal-area
-edges are rational: Archimedes' hat-box theorem in slope form, named in CBU run 7. The bearing is the pair's share, the
-Cauchy in its slope at every height, read by the line's own bit cycle. That ring and bearing are independent under a
-round law is the a–b ring at every share of c. The four quadrants are laid by quarter turns about the axis, as the
-closure's are (R1737), each quadrant's home the last one's horizon. The face is not the closure's: the word drops the
-sign of c and leaves the pair as it was, a mirror, where a turn that turns the axis over runs the pair the other way
-round (R1738). So the word is the four quarter turns and a mirror, not the closure's eight turns; its areas are the
-same either way. The wedges at the poles (HPX run 2, 4.3 √Ω against HEALPix's 1.03) are what the HPX plan said
-beforehand, the cost of equal bearings on every ring, and rings with different numbers of bearings its remedy (run 4,
-1.022); in these terms, the pair's ring shrinks to a point at the axis. The word was built before R1738, and any grid
-of latitude and longitude parts a direction so: this is an example, not evidence. The pieces are classical (Archimedes;
-the igloo grids, Crittenden and Turok 1998; HEALPix, Górski et al. 2005), with no new number (R1698).
-
-**What crosses the join.** The join is where going round is registered. A step across it is one whole turn; the whole
-numbers that count turns are the ring's own (classically the circle's winding number; Poincaré 1895); and anything
-wrapped K at a time is n = qK + r, r the place and q the crossings. The paint decides only where a thing lies, and so
-whether its next step crosses. The bit a cycle keeps is whether its handover crossed the join, since the handover of a
-share passes the horizon exactly when the share is past the nexus, and a slot among K is the number of crossings in K
-steps (K = 2 to 16, exact in whole numbers; `plans/stage-at-a-prime.md` §8). So the place is what a read holds, the
-crossings are what writes count, and N is the two together, had by neither alone (R1675, R1607). That the join is how
-reads and writes are connected is a conjecture: what is shown is the bit and the slot as crossings, not that every
-write is one. A second conjecture stands beside it: that the join, the first pointer and the last connected, is how the
-discrete connects to the continuous (R1714). Half of it is shown. K pieces with ends on the line leave some of the
-weight unheld however far out the ends are put; joined, the last piece's far end and the first's are one place, the
-horizon, and nothing is left out (R1630; classically the line with one point added is covered by finitely many pieces,
-and the open line by none with ends). So the join is why K places can hold the whole; how the whole is shared among
-them is the map's (R1700, R1702), and that the join alone is the connection is not shown.
-
-**What the rings write.** The sieve is the join at work on a row of places, and it asks nothing of what the places
-hold. There are three acts and no other. A ring is begun at a place nothing is written on, with a place for each place
-from the mark to there. It is rolled along the row, K places at a time, the row never held whole. And each time it is
-at its join, that crossing is written on the place under it, with a pointer back along the row. The record read back
-gives every place its factoring, in one way only, and the places with nothing written are the primes (3,000 places, 430
-rings begun, 6,416 crossings written, the same under numerals, letters and no labels, no exception;
-`plans/stage-at-a-prime.md` §8). So a number is what the rings write at a place, and a prime is a place no ring wrote
-on, where a new ring begins (R1712). The number is the record read back and not itself a write; the writes are the
-crossings recorded. The mathematics is classical (Eratosthenes' sieve; Euler's, found again by Gries and Misra 1978;
-Pritchard's wheel, 1979 to 1987), and the wording is the series', a wording and no result. It is said of the sieve
-only: that a write in general is a join's crossing recorded is not shown, and there is no number the classical account
-lacks (R1698).
-
-**The tie.** A tie is a place that lands exactly on a join. On the line the places that land are the stage's own edges:
-the edges of K equal-weight slots are the places the K-fold step takes to the horizon or home (K = 2 to 40), so a tie
-is a paint's place being one of those edges. An edge belongs to both slots it parts, so a place on it has two records,
-the two neighbouring slots, and a rule, not the ring, says which is kept (R1646's tie: a value on an edge goes up). On
-a row of counted places a ring of k places is at its join exactly where k divides. So divisibility is a tie, a place's
-arithmetic is its list of ties, and a prime is a place no shorter ring of two places or more lands on (R1715; 3,000
-places, 430 such, the primes). Counted lots always land on rings of their own, pairing off ending on their common
-measure; lengths with no common measure never do (Euclid, *Elements* X.2); and with a continuous paint a tie almost
-never happens. Halving the link and halving by the handover share one edge only, the nexus (Niven's theorem for the
-tangent; Lehmer 1933, Niven 1956), which is why a balance's tips and the cycle's bits agree in the first bit and no
-further. Every piece is classical (`plans/stage-at-a-prime.md` §8). That a write is a landing is not shown (R1706).
-
-**From the single vantage.** The ring, the remainder held, the ties and the map can be set in one chain, each step
-marked for what it stands on. A single vantage holds one hemisphere, no size and a finite capacity, K places (R1703,
-R1702; the premise). A finite capacity with no last place must close, so the K places are a ring (shown; classically a
-cyclic order on a finite set is a permutation with a single cycle). The ring has no N in it. Anything longer laid on it
-wraps, n = qK + r, and the ring holds the place r and cannot hold the times round, q (shown; classically the ring
-unrolled along a line, its universal cover, the whole numbers given to unroll with). That q, if it is had at all, is
-had as a record is the first conjecture above, not shown. A ring rolled along a row lands where it divides, which gives
-divisibility, the primes, the common measure and a number's digits (shown, in whole numbers). K equal shares need a
-map, and the cycle repeating makes it the Cauchy (R1702, R1686). So the Cauchy and the arithmetic of whole numbers both
-come out of one premise about a vantage (R1716), in the reverse of the classical order: the ring first, from the
-capacity, and the whole numbers after, as the record of times round. The chain puts in what the vantage does not give:
-linear recombination (R1686) and, for the arithmetic, a row of discrete things, same or different, and a mark. The
-relation space is not among them: the vantage has it (next; R1719). Every piece is classical. The two derived together
-from one premise were searched for and not found, on a thin search (some thirty web searches, two papers read, no
-book). The nearest are the Cauchy as a Brownian particle's first exit from the half-plane, its parameter the point it
-began at (McCullagh 1996), beside the Farey tessellation's continued fractions in the same plane (Series 1985); the
-circle's loops as the whole numbers (Poincaré 1895); and the carry, the classical name for the crossing written
-(Isaksen 2002). Each of these takes the circle, or the plane it lies in, as given; the chain builds the ring up from
-the capacity. Where classical does build a circle, it builds it from the whole numbers already had (as the Z-torsors,
-Bezem, Buchholtz, Grayson and Shulman 2021; as the completion of the finite rings at a prime, Prüfer's group); it was
-not found building it before them (R1717). It is a candidate for new as an assembly and a derivation, and it names no
-number the classical account lacks (R1698).
-
-**What the vantage has.** One hemisphere faced has a home and a horizon: the direction faced and the one across it.
-They are anchored, neither had without the other, and different (R1689); and with no size there is nothing of them but
-how they stand, from all a to all b. That is a relation space, the one identified, a and b. So the single vantage,
-forced, has everything a relation space needs: it has one, and is not one (R1642). With no size the exchange leaves one
-place unmoved, the nexus (§2). The capacity gives the rest: K places closed into a ring by the join, and the need of a
-map for K equal shares. The ring is joined through the horizon, so neither end is kept fixed; and of the ways a and b
-recombine linearly only the turn fixes no end (adding fixes one, scaling two; §2), so the map the ring lies evenly on
-is the Cauchy. The capacity to read and the single vantage are then all the read's geometry needs, with one premise
-named: that a and b recombine linearly (R1686, R1719). Geometry held whole, with sizes, the circle and π, takes one
-thing more, the declaration B = A (§6), and that is the thumb's own declaration, carried and then made for the whole
-(R1631).
-
-**A paint on the stage.** A paint laid on the stage finds no ends to have. The line of shares has one far place, the
-horizon, the same to either side, before any paint is on it. So a paint laid in order along it, however long, has its
-first and last items in the two slots adjoining the horizon once it runs past the last edge, and an endless paint has
-both there, with no count of what lies between. From inside, then, a paint has no end: its end is one more pair of
-neighbours, and a ring of N items seen K at a time shows what an endless row repeating every N shows. N is had from
-inside in one way only, by marking an item and counting until it comes round again, which takes a record: the size of
-the paint is never read, it is counted, and what is counted is crossings of the join (R1607). The games page's toolbar
-ring is the example, K the buttons shown (R1574). The pieces are classical (the pigeonhole argument, Dedekind's finite,
-division with remainder, the doubling map and its digits, the winding number, the line closed by one point and the line
-laid round the circle), and there is no number the classical account lacks (R1698).
 
 **One write, two routes: a guarantee.** A write of K slots can be had two ways.
 - **Held whole.** Every two neighbouring spans of equal weight are a fair beam, K − 1 beams in a tree. With the paint
@@ -1165,9 +1015,154 @@ series'.
   the parting came at the first power of 2 past 1/2δ or the next.
 
 So keeping home, the nexus and the exchange is not enough; the Cauchy's weight is. The uniqueness is classical: the
-Cauchy is the one law the handover leaves unchanged (Chin, Jung and Markowsky 2019, Lemma 6; Umeno 1998; Aaronson 1978).
-The criterion at finite K and its band are the series' own statements; they were not searched for. UNQ's first run put
-the criterion at K, not K/2, and was killed where a middle strayed into its sibling's slot without parting the routes.
+Cauchy is the one law the handover leaves unchanged (Chin, Jung and Markowsky 2019, Lemma 6; Umeno 1998; Aaronson
+1978). The criterion at finite K and its band are the series' own statements; they were not searched for. UNQ's first
+run put the criterion at K, not K/2, and was killed where a middle strayed into its sibling's slot without parting the
+routes.
+
+**The Cauchy as a number system.** On shares the cycle is arithmetic (R1649). Writing a share as w = (1 + is)/(1 − is),
+eight cycles read a byte, w ↦ ±w²⁵⁶; adding two shares by tangent addition adds their positions mod 1 with carries; w ↦
+±wᵏ multiplies by k; radices mix. The arithmetic is exact under every law; the Cauchy is the one law it leaves
+unchanged, Haar measure through the Cayley map, and the same fact makes the bits fair and independent. So the premise
+moves, to the law that adding and doubling leave unchanged; it is not removed. **Checked** (CBU run 5): the arithmetic
+exact in fractions under every law; the half-Cauchy unchanged by adding a share to 5·10⁻³⁸, rival laws moved 0.13 to
+0.46; rivals' bytes 7.50 to 7.97 bits, all leaning; every LIGO and KiDS byte exact, with no root or transcendental
+call. Its shape (CBU run 6): home is zero, the exchange is negation, the nexus has order 2, the K slots are Z/K, and
+the only rational edges are home and the nexus; halving and division by k need a root of degree k and a k-way choice, a
+write; a product of two numbers is no continuous map; floating-point chains lose half a bit per doubling. On a plane
+(CBU run 7): two shares as two bytes lean (0.0817 bits); a word of face, ring and bearing is equal-area with no root.
+
+**The cycle as a system.** (CNS runs 1 and 2.) The kept bit undoes the doubling in fractions: 1 + double(a)² is a
+rational square, and 4,000 shares were read and written back exactly. The read's sum tends to the Cauchy as |c₁|ⁿ
+(Lévy; Kawada–Itô); a writer's sum tends to the Gaussian as 1/√n; the thumb sets the pace, fastest at the median.
+
+**The read's frame needs no angle.** A bit is two poles and the relation space between them: its frame is the chord,
+the weight da/(a² + b²), the nexus the chord's midpoint, the exchange s ↔ 1/s, with no plane, right angle or arc
+(R1646). The Thales semicircle on the two poles is the double vantage's drawing. A reader with no table and no
+transcendental call, the tie at an edge named (a value on an edge goes up), matches BIT's slots exactly and reads 3 to
+4 bits deeper in float64 than the arctangent, its depth the first steps' rounding carried (CBU run 3). The nexus's turn
+carries Bayes–Laplace's uniform prior to the posit's Pareto, and only the Cauchy survives the carry.
+
+**The join.** K places are a ring when a step on from the last is the first. That one step is all that closes it, the
+same whether the ring has two places, the p + 1 of a prime (§3) or the line's continuum, and it is there before
+anything is in the places and before number. A finite capacity with no last place must close: step from any place to
+its next and go on, and with finitely many places, each with a next, the steps come back to a place already had; where
+no two places share a next, they come back to the one begun from. Finite, here, takes no number: a collection is finite
+when it cannot be matched one to one with a part of itself (Dedekind 1888). Both halves are in hand: the capacity is
+finite (R1702), and the horizon is a place and no edge, relating two shares always giving a share (R1630). So the join
+is the stage's, all of it, and no paint enters it (R1704). Number comes after, and takes a mark: the counting numbers
+begin at a first that nothing leads to (Peano 1889), which is a ring cut at a marked place.
+
+**Ring and circle.** A ring is closed from inside, by the join, with no total. A circle is closed from outside, by a
+total, π or N, and is the double vantage's (R1711). Closed by the join, a step from all b to all a through no place
+between, the relation space is the read's ring. Carried on past all b instead, the turn makes the circle, by way of a =
+−b, outside the relation space, and four steps of the nexus come home, in whole numbers. The exchange leaves two places
+unmoved on either, as a reflection of any ring does (R1735): the nexus and the join on the ring, the nexus and a = −b
+on the circle. The ring is the circle folded by the quarter turn: the circle's two apexes fall together into the one
+nexus, and its two ends into the one join. Under the stage's even weight the two unmoved places are alike. On the ring
+the half turn s ↦ (s + 1)/(1 − s) carries each to the other, commutes with the exchange and keeps the K equal-weight
+edges for even K; so the nexus is told from the join only by the facing that closed the ring, home all a (R1703). (On
+the chord the nexus stands at density 2 and the join at 1; that is the chord's, not the stage's.) The relation space is
+never put on a circle (R1731).
+
+**The join is the horizon and home at once** (R1736). On the ring all a and all b are one place, so K slots have K
+edges, not K + 1; "home" and "the horizon" name the join's two sides, the first slot's and the last's, as the facing
+names them. Whether the horizon is reached is the chart's: in slopes it is s = ∞, approached and never a slope; in
+pairs it is (0, b), and K equal steps of the turn land on it exactly, the denominator 1 − st becoming zero and nothing
+more. On the circle past all b comes a = −b, the next facing; on the ring past the horizon is home, and the facing
+meets itself.
+
+**A paint on the stage.** A paint laid on the stage finds no ends to have, since the horizon is one far place, the same
+to either side, before any paint is on it. A paint laid in order, however long, has its first and last items in the two
+slots adjoining the horizon once it runs past the last edge, and an endless paint has both there, with no count of what
+lies between. From inside, then, a paint's end is one more pair of neighbours, and a ring of N items seen K at a time
+shows what an endless row repeating every N shows. N is had from inside in one way only, by marking an item and
+counting until it comes round again, which takes a record: the size of the paint is never read, it is counted, and what
+is counted is crossings of the join (R1607). The games page's toolbar ring is the example, K the buttons shown (R1574).
+
+**What crosses the join.** The join is where going round is registered. A step across it is one whole turn, the whole
+numbers that count turns are the ring's own, and anything wrapped K at a time is n = qK + r, r the place and q the
+crossings. The paint decides only where a thing lies, and so whether its next step crosses. The bit a cycle keeps is
+whether its handover crossed the join, since the handover of a share passes the horizon exactly when the share is past
+the nexus, and a slot among K is the number of crossings in K steps (K = 2 to 16, exact in whole numbers;
+`plans/stage-at-a-prime.md` §8). So the place is what a read holds, the crossings are what writes count, and N is the
+two together, had by neither alone (R1675, R1607).
+
+**Two conjectures about the join.** The first is that the join is how reads and writes are connected (R1704). What is
+shown is the bit and the slot as crossings, not that every write is one. The second is that the join, the first pointer
+and the last connected, is how the discrete connects to the continuous (R1714). Half of it is shown. K pieces with ends
+on the line leave some of the weight unheld however far out the ends are put; joined, the last piece's far end and the
+first's are one place, the horizon, and nothing is left out (R1630; classically the line with one point added is
+covered by finitely many pieces, and the open line by none with ends). So the join is why K places can hold the whole;
+how the whole is shared among them is the map's (R1700, R1702), and that the join alone is the connection is not shown.
+
+**What the rings write.** The sieve is the join at work on a row of places, and it asks nothing of what the places
+hold. There are three acts and no other. A ring is begun at a place nothing is written on, with a place for each place
+from the mark to there. It is rolled along the row, K places at a time, the row never held whole. And each time it is
+at its join, that crossing is written on the place under it, with a pointer back along the row. The record read back
+gives every place its factoring, in one way only, and the places with nothing written are the primes (3,000 places, 430
+rings begun, 6,416 crossings written, the same under numerals, letters and no labels, no exception;
+`plans/stage-at-a-prime.md` §8). So a number is what the rings write at a place, and a prime is a place no ring wrote
+on, where a new ring begins (R1712). The number is the record read back and not itself a write; the writes are the
+crossings recorded. The wording is the series', and it is a wording, not a result. It is said of the sieve only: that a
+write in general is a join's crossing recorded is not shown.
+
+**The tie.** A tie is a place that lands exactly on a join. On the row a ring of k places is at its join exactly where
+k divides. So divisibility is a tie, a place's arithmetic is its list of ties, and a prime is a place no shorter ring
+of two places or more lands on (R1715; the same 430 of the 3,000). On the line the places that land are the stage's own
+edges: the edges of K equal-weight slots are the places the K-fold step takes to the horizon or home (K = 2 to 40), so
+a tie is a paint's place being one of those edges. An edge belongs to both slots it parts, so a place on it has two
+records, and a rule, not the ring, says which is kept (R1646's tie: a value on an edge goes up). Counted lots always
+land on rings of their own, pairing off ending on their common measure; lengths with no common measure never do; and
+with a continuous paint a tie almost never happens. Halving the link and halving by the handover share one edge only,
+the nexus, which is why a balance's tips and the cycle's bits agree in the first bit and no further
+(`plans/stage-at-a-prime.md` §8). That a write is a landing is not shown (R1706).
+
+**What is classical in the ring.** Every piece of it: the pigeonhole argument and Dedekind's finite; division with
+remainder; the winding number (Poincaré 1895); the doubling map and its digits; the line closed by one point and the
+line laid round the circle; Eratosthenes' sieve, Euler's, found again by Gries and Misra 1978, and Pritchard's wheel,
+1979 to 1987; Euclid's common measure (*Elements* X.2); and Niven's theorem for the tangent (Lehmer 1933, Niven 1956).
+There is no number the classical account lacks (R1698).
+
+**Three members close about one.** With three members the closing is not a ring (R1737). The octant a, b, c ≥ 0, total
+π/2, is laid once over the sphere by exactly three groups of eight of the cube's turns, each built on the quarter turns
+about one member. Every turn keeps its axis (Euler), so no closure of a sphere by turns leaves every place moved, as
+the ring's does. Closed about c, the quarter turn joins all a to all b and the a–c edge to the b–c edge, which is the
+pair's ring made as for two, and a half turn folds the a–b edge at the pair's nexus. Three places stay unmoved: all c
+by four turns, the pair's join and the pair's nexus by two each. The eighth turn about c, s ⊕ 1 on the pair, swaps the
+pair's join and nexus and keeps the closure, so the stage tells all c from them and not the two apart, as for two
+members. The triple nexus a = b = c is an ordinary place on the closed stage.
+
+**The axis** is the member outside the read's pair (R1738). Closed about c, the stage is the a–b ring at every share of
+c, shrinking to a point at all c and folded by the pair's exchange at c = 0. The share of c is the one thing every turn
+keeps, and it stays open: by turns exactly one pair closes, and the third is a share across. Every turn that runs the
+pair the other way round turns the axis over, so the axis carries which way the pair's ring runs. The pair's share is
+the Cauchy in its slope at every height; the axis's is even in its component (Archimedes), its K equal-weight edges
+j/K. What is faced is the pair's home, inside the read, and the axis is outside it; so the axis is not depth, a name a
+writer gives to whichever member it means.
+
+**The pair** is a home and what lies across it (R1739), and the stage prefers neither. Written as home, across and
+axis, three members give six reads; one renaming carries any to any other, and the weight is the same under every
+renaming. The facing gives the home. With two members only one is left to lie across, and the pair is settled. With
+three, what lies across is a place in the relation space of the other two: the horizon of a is every way b and c stand
+to each other, and a read runs from home toward any place in it with the same Cauchy, b and c its two ends. A turn that
+only carries the three members into one another changes which is home and never which way round they run; a quarter
+roll about home puts the third member across. What gives a read its facing, or what lies across, is not known.
+
+**The sky word, read by the closure.** CBU run 7's word for a direction is an example of the axis and the pair. It is a
+face by the sign of c, a ring by q = (a² + b²)/c² against rational edges, and a bearing by the quadrant and the bit
+cycle on b/a; within an octant it reads two shares and no more. The ring is the axis's share, open and even in its
+component, so its equal-area edges are rational: Archimedes' hat-box theorem in slope form, named in CBU run 7. The
+bearing is the pair's share, read by the line's own bit cycle. The two are independent under a round law: the a–b ring
+at every share of c. The four quadrants are laid by quarter turns about the axis, as the closure's are, each one's home
+the last one's horizon. The face is not the closure's: the word drops the sign of c and leaves the pair as it was, a
+mirror, where a turn would run the pair the other way round. So the word is four quarter turns and a mirror, not the
+closure's eight turns; its areas are the same either way. The wedges at the poles (HPX run 2, 4.3 √Ω against HEALPix's
+1.03) are where the pair's ring shrinks to a point. The HPX plan said them beforehand, the cost of equal bearings on
+every ring, and gave the remedy, rings with different numbers of bearings (run 4, 1.022). The word was built before
+R1738, and any grid of latitude and longitude parts a direction so: this is an example, not evidence. The pieces are
+classical (Archimedes; the igloo grids, Crittenden and Turok 1998; HEALPix, Górski et al. 2005), with no new number
+(R1698).
 
 **With three parties the cycle is still a pair's.** A share composes with a share; a direction of three parties does
 not compose with a direction. What composes there is a turn, a quadruple (a; v), and in slope vectors the law is the
@@ -1191,28 +1186,44 @@ have both a composition and a handover that leaves the stage as it was. Checked 
 share about its direction: Rains 2003), the reading the series'; the 0.55730 bits were searched for and not found
 stated.
 
-**The Cauchy as a number system.** On shares the cycle is arithmetic (R1649). Writing a share as w = (1 + is)/(1 − is),
-eight cycles read a byte, w ↦ ±w²⁵⁶; adding two shares by tangent addition adds their positions mod 1 with carries; w ↦
-±wᵏ multiplies by k; radices mix. The arithmetic is exact under every law; the Cauchy is the one law it leaves
-unchanged, Haar measure through the Cayley map, and the same fact makes the bits fair and independent. So the premise
-moves, to the law that adding and doubling leave unchanged; it is not removed. **Checked** (CBU run 5): the arithmetic
-exact in fractions under every law; the half-Cauchy unchanged by adding a share to 5·10⁻³⁸, rival laws moved 0.13 to
-0.46; rivals' bytes 7.50 to 7.97 bits, all leaning; every LIGO and KiDS byte exact, with no root or transcendental call.
-Its shape (CBU run 6): home is zero, the exchange is negation, the nexus has order 2, the K slots are Z/K, and the only
-rational edges are home and the nexus; halving and division by k need a root of degree k and a k-way choice, a write; a
-product of two numbers is no continuous map; floating-point chains lose half a bit per doubling. On a plane (CBU run 7):
-two shares as two bytes lean (0.0817 bits); a word of face, ring and bearing is equal-area with no root.
+**What the vantage has.** One hemisphere faced has a home and a horizon: the direction faced and the one across it.
+They are anchored, neither had without the other, and different (R1689); and with no size there is nothing of them but
+how they stand, from all a to all b. That is a relation space, the one identified, a and b. So the single vantage,
+forced, has everything a relation space needs: it has one, and is not one (R1642). With no size the exchange leaves the
+nexus unmoved (§2). The capacity gives the rest: K places closed into a ring by the join, and the need of a map for K
+equal shares. The ring is joined through the horizon, so neither end is kept fixed; and of the ways a and b recombine
+linearly only the turn fixes no end (adding fixes one, scaling two; §2), so the map the ring lies evenly on is the
+Cauchy. The capacity to read and the single vantage are then all the read's geometry needs, with one premise named:
+that a and b recombine linearly (R1686, R1719). Geometry held whole, with sizes, the circle and π, takes one thing
+more, the declaration B = A (§6), and that is the thumb's own declaration, carried and then made for the whole (R1631).
 
-**The cycle as a system.** (CNS runs 1 and 2.) The kept bit undoes the doubling in fractions: 1 + double(a)² is a
-rational square, and 4,000 shares were read and written back exactly. The read's sum tends to the Cauchy as |c₁|ⁿ (Lévy;
-Kawada–Itô); a writer's sum tends to the Gaussian as 1/√n; the thumb sets the pace, fastest at the median.
+**From the single vantage.** The ring, the remainder held, the ties and the map can be set in one chain, each step
+marked for what it stands on.
+- **The premise.** A single vantage holds one hemisphere, no size and a finite capacity, K places (R1703, R1702).
+- **The ring** (shown). A finite capacity with no last place must close. Classically a cyclic order on a finite set is
+  a permutation with a single cycle. The ring has no N in it.
+- **The wrapping** (shown). Anything longer laid on the ring wraps, n = qK + r, and the ring holds the place r and
+  cannot hold the times round, q. Classically this is the ring unrolled along a line, its universal cover, the whole
+  numbers given to unroll with. That q, if it is had at all, is had as a record is the first conjecture above, not
+  shown.
+- **The arithmetic** (shown, in whole numbers). A ring rolled along a row lands where it divides, which gives
+  divisibility, the primes, the common measure and a number's digits.
+- **The map.** K equal shares need a map, and the cycle repeating makes it the Cauchy (R1702, R1686).
 
-**The read's frame needs no angle.** A bit is two poles and the relation space between them: its frame is the chord, the
-weight da/(a² + b²), the nexus the chord's midpoint, the exchange s ↔ 1/s, with no plane, right angle or arc (R1646).
-The Thales semicircle on the two poles is the double vantage's drawing. A reader with no table and no transcendental
-call, the tie at an edge named (a value on an edge goes up), matches BIT's slots exactly and reads 3 to 4 bits deeper in
-float64 than the arctangent, its depth the first steps' rounding carried (CBU run 3). The nexus's turn carries
-Bayes–Laplace's uniform prior to the posit's Pareto, and only the Cauchy survives the carry.
+So the Cauchy and the arithmetic of whole numbers both come out of one premise about a vantage (R1716), in the reverse
+of the classical order: the ring first, from the capacity, and the whole numbers after, as the record of times round.
+The chain puts in what the vantage does not give: linear recombination and, for the arithmetic, a row of discrete
+things, same or different, and a mark. The relation space is not among them, since the vantage has it (R1719).
+
+Every piece is classical. The two derived together from one premise were searched for and not found, on a thin search
+(some thirty web searches, two papers read, no book). The nearest are the Cauchy as a Brownian particle's first exit
+from the half-plane, its parameter the point it began at (McCullagh 1996), beside the Farey tessellation's continued
+fractions in the same plane (Series 1985); the circle's loops as the whole numbers (Poincaré 1895); and the carry, the
+classical name for the crossing written (Isaksen 2002). Each of these takes the circle, or the plane it lies in, as
+given; the chain builds the ring up from the capacity. Where classical does build a circle, it builds it from the whole
+numbers already had (as the Z-torsors, Bezem, Buchholtz, Grayson and Shulman 2021; as the completion of the finite
+rings at a prime, Prüfer's group); it was not found building it before them (R1717). It is a candidate for new as an
+assembly and a derivation, and it names no number the classical account lacks (R1698).
 
 **A candidate mechanism: the balance beam.** How the next act is set is not shown; one candidate is a beam (R1654,
 R1655). Its reading, (A − B)/(A + B), is a − b on the chord, level at the nexus, and its tilt is the bit of a K = 2
@@ -1230,21 +1241,22 @@ the write:
   from −(√2 − 1) to √2 − 1, the K = 8 face's two slots by home, a root and no angle.
 
 The next read holds a stream that carries the write. Nothing reads a record of writes, because there is none apart from
-the stream: the world's state is its writes (R1607). Writing the write into the stream is the page's rule, a play's: the
-read and its map say nothing of the paint, which in another play need not change at all (R1699). The rule is the
-classical one of inhibition of return (Posner and Cohen 1984; in scans of saliency, Itti, Koch and Niebur 1998), read as the cycle; a further search was not made. What follows, the share a write takes
-and where the browse goes, is the play's tuning on that rule.
+the stream: the world's state is its writes (R1607). Writing the write into the stream is the page's rule, a play's:
+the read and its map say nothing of the paint, which in another play need not change at all (R1699). The rule is the
+classical one of inhibition of return (Posner and Cohen 1984; in scans of saliency, Itti, Koch and Niebur 1998), read
+as the cycle; a further search was not made. What follows, the share a write takes and where the browse goes, is the
+play's tuning on that rule.
 
 What that does to the browse, over 2,000 acts with the stream not changing:
-- with the writes not written, the balance comes to rest at a bright moment, at every K: 1,981 to 1,991 acts at the finest
-  grain;
+- with the writes not written, the balance comes to rest at a bright moment, at every K: 1,981 to 1,991 acts at the
+  finest grain;
 - with them written, the browse keeps moving by itself, with nothing outside changing. At K = 8, 16, 32, 64 and 128 the
   acts at the finest grain are 1,200, 520, 128, 56 and 15.
 
 At K = 4 nothing frees it: its two far slots reach the horizon and hold the stream's level.
 
-**How much a write takes** (KSW runs 1 to 4, five streams, every prediction written first). The share of the next read a
-write darkens is what sets whether the browse keeps moving; K does not.
+**How much a write takes** (KSW runs 1 to 4, five streams, every prediction written first). The share of the next read
+a write darkens is what sets whether the browse keeps moving; K does not.
 - **Taking only its own slot.** The write darkens about 1/K of the next read: 1.4/K to 1.6/K when the thumb is held at
   the finest grain, 2/K to 2.4/K when it is not (run 2). The browse is freest at K = 16 and comes to rest again past it
   (run 1, where that kill stands, KSC).
@@ -1255,16 +1267,16 @@ write darkens is what sets whether the browse keeps moving; K does not.
 - **Six shares tried.** Of 1/64 to 1/2, a quarter frees the browse most at every K from 8 to 128. The prediction that
   the best share grows with K was killed (KSP), and K = 8 is never freed below half (KSR) (run 4).
 
-That a quarter is best is placed only between neighbours a factor of two apart, and it is not explained. The page checks on its own
-code that the read and both routes call no angle, trigonometric function or π, and name no record. It is a
-demonstration on a made-up stream, not evidence about any play.
+That a quarter is best is placed only between neighbours a factor of two apart, and it is not explained. The page
+checks on its own code that the read and both routes call no angle, trigonometric function or π, and name no record. It
+is a demonstration on a made-up stream, not evidence about any play.
 
-**Where the browse goes is the stream's** (LBR runs 1 to 5 on LIGO strain, TRV run 1 on exact streams, every
-prediction written first). The page's stream has the same amplitude at every scale, and on it the browse keeps moving.
-On other paint it does not always.
+**Where the browse goes is the stream's** (LBR runs 1 to 5 on LIGO strain, TRV run 1 on exact streams, every prediction
+written first). The page's stream has the same amplitude at every scale, and on it the browse keeps moving. On other
+paint it does not always.
 - **On measured paint.** The cycle was run on 508 s of LIGO strain from each of two detectors.
-  - **Whitened power**, white sample to sample: the browse rests at one sample in 1,912 to 1,997 acts of 2,000, with
-    or without the writes.
+  - **Whitened power**, white sample to sample: the browse rests at one sample in 1,912 to 1,997 acts of 2,000, with or
+    without the writes.
   - **Unwhitened power**, structured over tenths of a second: the quarter frees it from that floor (114 to 518 acts),
     but it moves only milliseconds to tens of milliseconds.
   - It does not find the record's loud places, which a full scan of every sample does.
@@ -1274,8 +1286,9 @@ On other paint it does not always.
   same amount from every slot on both sides of home, which cancels in the beams. The written browse then retraces the
   unwritten one exactly in 20 of 24 runs (LBR run 5). That is why the share a write takes matters (above).
 - **On exact streams.** The page's 25 sines were run again with their amplitudes reshaped across scale.
-  - The browse's thumb settles where the amplitude lies: at the floor on white paint, at a fiftieth to a four-hundredth of
-    the start on paint that peaks at the start, and at ten to eight hundred times the start on paint red at every scale.
+  - The browse's thumb settles where the amplitude lies: at the floor on white paint, at a fiftieth to a four-hundredth
+    of the start on paint that peaks at the start, and at ten to eight hundred times the start on paint red at every
+    scale.
   - How far it travels follows the thumb, from about one start thumb (white) to thousands (red).
   - Equal amplitude at every scale is not needed for travel. What the page's stream shows is a heavy tail: some of its
     browses go far.
@@ -1286,9 +1299,10 @@ is the stream's: its play, not the read's. The cycle is not a search, and it is 
 
 **One cycle, not a world of cycles.** This is one read–write cycle, stated operationally. Whether the world is made of
 such cycles is a separate hypothesis (its handle TCK), not argued here. Time, where it enters, is counted in cycles,
-between acts, where the writes are (R1620). That hypothesis's handle is a tick, and it fixes none: measured orbits bound
-one below 3·10⁻⁷ of Mercury's period and a twentieth of a second in the double pulsar, and find no trace (TCK). Until
-the tick is tied to something the cycle names, the world of cycles is a reading, and no run is planned on it (R1698).
+between acts, where the writes are (R1620). That hypothesis's handle is a tick, and it fixes none: measured orbits
+bound one below 3·10⁻⁷ of Mercury's period and a twentieth of a second in the double pulsar, and find no trace (TCK).
+Until the tick is tied to something the cycle names, the world of cycles is a reading, and no run is planned on it
+(R1698).
 
 ## 6. The two vantages
 
