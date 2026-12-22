@@ -413,3 +413,4 @@ parameter"; "yes, add it to Part I and save the check"; `plans/closing-thumb.md`
 *22 December 2026: R1761 recorded in §2, "Joining fixes the thumb", where the shared thumb had been said to be put in;
 and "Packaging" takes the place of "A relation space as a member" there (Tom: "it's forced by facings"; "yes, refine
 R1760 and add packaging to Part I").*
+*22 December 2026: R1762 recorded, and tagged in "Packaging" in §2 (Tom: "record packaging as a ruling").*

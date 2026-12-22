@@ -511,7 +511,7 @@ choose is how many there are. One member is two opposite points; two are the cir
 eight; four are the sphere one dimension up, sixteen. The pair's read is the same in every one of them. These are the
 double vantage's shapes, held whole, and only the round ones; and nothing here says why a read would have three.
 
-*Packaging.* Some of the members can be taken together and stand as one. Package four members as a with b and c with d,
+*Packaging* (R1762). Some of the members can be taken together and stand as one. Package four members as a with b and c with d,
 and there are three relations of two: a to b, c to d, and the one package to the other. Nothing is lost: from the
 three shares every member comes back. And the outer share is the same whatever the inner ones are. Any number of members
 can be packaged so, down to pairs, and n members always make n − 1 relations of two, one for the circle and two for the

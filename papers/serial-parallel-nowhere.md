@@ -10197,6 +10197,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   premise of its own; it rests on no facing being preferred, partly true by definition. Amounts move the thumb (R1755,
   R1757), the paint's doing. Refines R1760, R1757, R1733 and R1739. Checked in fractions (`runs/closing-thumb/check.py`,
   part 5). Classical, not searched; no new number (R1698).
+- **R1762** (22 Dec 2026; Tom: "then the multiple relation spaces are packagef as a single relation"; then "record
+  packaging as a ruling"; the wording Claude's). "Any relation space can be packaged as relations of two, nested, with
+  nothing lost. A package is a member by being full or empty relative to another. Counted as one it keeps the Cauchy at
+  every level, and adds an order, who is packaged with whom." n members make n − 1 relations of two however they are
+  packaged; every member comes back from the shares, and the outer share is the same whatever the inner ones are. A
+  package counted as one is a facing (R1733) and its thumb is 1 (R1761). With its members counted the levels run
+  together and the members make the round sphere, all alike; counted as one they are not alike (a against the package of
+  b and c the greatest 53% of the time, b and c 23% each). Not known: what decides which are packaged together, and
+  whether a package counts as one (R1671); two finished systems with nothing tying them stay two amounts (R1681, R1692).
+  Refines R1761, R1733 and R1721. Checked in a million draws (`runs/closing-thumb/check.py`, parts 4 and 6).
+  Classical, not searched; no new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -12797,7 +12808,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   "A relation space as a member". Shown: n members are n − 1 relations of two, nested, every member coming back from the
   shares and the outer share the same whatever the inner ones are. A package counted as one keeps the Cauchy at every
   level and adds an order, who is with whom (a the greatest 53% of the time, b and c 23% each); its members counted, the
-  round sphere. Open: what decides the packaging (R1671). Not ruled.
+  round sphere. Open: what decides the packaging (R1671). Ruled after, R1762.
+- **R1762 recorded** (22 Dec 2026): packaging. In *Reads and Writes* §2 and `CLAUDE.md`.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
