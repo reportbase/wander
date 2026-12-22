@@ -12496,6 +12496,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   join in a part kept; the jump is the later read's. Leans on quantum mechanics put in; how one answer is left is not
   touched. All known; the chord against the arc as the test was not found in two searches. Candidate, not ruled; the
   paper is unchanged. No new number (R1698).
+- **What keeps a write, a note** (22 Dec 2026; Tom: "work on the keeping"; `plans/keeping.md`,
+  `runs/keeping/check.py`). The three cases worked (kick, pull, a part kept) are one: given that a meeting loses
+  nothing, a law put in, what a thing stops holding is with the two that met and then with whatever those meet. A kick
+  is kept in part too: with s² the masses' ratio and speeds weighed by the root of mass, the striker keeps (1 − s²)/(1
+  + s²) and passes on 2s/(1 + s²), whole only at s = 1 (3,200 cases, exact). The struck ball alone tells what was
+  brought only if its start is known or the balls are equal; a keeper of K places moved on by x tells nothing of x
+  without its start (K = 2 to 64). A thing cannot settle by itself: ending in one place from any of m needs m places
+  in the rest. It stays so until what was passed on comes back: round a loop of N others, after N + 1 meetings. Not
+  covered: why nothing is lost, and how one answer comes to be left. Known pieces (Poincaré, Zermelo, Landauer,
+  Bennett, Kac); an unreviewed preprint argues much the same of records (Rahnama 2026). Candidate, not ruled; the
+  paper is unchanged. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
