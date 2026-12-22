@@ -228,18 +228,32 @@ thumb, which nothing in the two premises sets (§3). The handover of §5 is a re
 angle, the circle and π are a drawing of this composition at B = A (§6). The three kinds and their weights are
 classical; the derivation in a and b, begun from the thumb, is the series' (`plans/cauchy-own-terms.md`).
 
+**What a negative share is.** Relating two shares can go past the horizon. With 2 and 1 the pairs compose to (1, 2)(1,
+1) = (−1, 3), a share of −3, though a and b are never negative (§1). The −3 is not a way a and b can stand. It says
+that the turn went past all b, and by how much. On the ring, where past the horizon is home again (§5), the place is
+read back by taking one quarter turn off: (−1, 3) becomes (3, 1), the share 1/3. The rule is t ↦ −1/t. So 2 ⊕ 1 is the
+place 1/3 and one crossing of the join, and the crossing happens exactly when the two shares multiply to 1 or more. The
+density is the same after reading back, and it makes no difference whether shares are read back at each step or at the
+end (exact on 7,056 pairs of shares; `runs/linear-premise/negative.py`).
+
+The sign is used in one other way. Where slots are laid on both sides of home (§5), a negative share is a place on the
+other side and is not read back. Each passage says which it means; the next keeps the sign as composing gives it, and
+then reads it back.
+
 **What the composition leaves: a pair.** Hold a share as the pair (a, b); composing is (a, b)(c, d) = (ac − bd, ad +
 bc), with no division, so the ends compose like any other way of standing. Then the horizon composed with itself is
 home: (0, 1)(0, 1) = (−1, 0), ∞ ⊕ ∞ = 0. So a relation composed with itself cannot tell s from s ⊕ ∞: both land on s ⊕
 s. No third does, since s ⊕ s = t ⊕ t only when s ⊖ t is home or the horizon. What the handover cannot tell apart is a
 pair, and the pair is the relation space's own two ends (§5). In it the two are s and 1/s, the far one with its sign
 turned; the edge between them is the nexus; and which of the two it was is the sign of a − b, the K = 2 read's slot
-(§3). With the which kept, nothing is lost: s ↦ (which, s ⊕ s) is one to one. No weight, total or π is used in any of
-this. Adding and scaling leave nothing: 2s and, on shares, s² are one to one, and neither has a far end that composes
-with itself to home. For a composition that can be repeated and run backwards these are one fact said four ways
-(classical: such a composition is a line or a circle): it reaches both ends; its weight's integral is proper; some way
-of standing other than home, composed with itself, is home; composed with itself it is two to one. So a pair is left
-exactly where the weight's total is proper, and the two premises that give the density give the pair.
+(§3). Read back on the ring, where the two ends are one place, the two are s and s ⊕ 1, a nexus apart: 1/2 and 3 both
+land on 4/3. It is the same pair and the same bit, which side of the nexus. With the which kept, nothing is lost: s ↦
+(which, s ⊕ s) is one to one. No weight, total or π is used in any of this. Adding and scaling leave nothing: 2s and,
+on shares, s² are one to one, and neither has a far end that composes with itself to home. For a composition that can
+be repeated and run backwards these are one fact said four ways (classical: such a composition is a line or a circle):
+it reaches both ends; its weight's integral is proper; some way of standing other than home, composed with itself, is
+home; composed with itself it is two to one. So a pair is left exactly where the weight's total is proper, and the two
+premises that give the density give the pair.
 
 The weight says what becomes of the pair. Under the density f, with T the handover, each of the two shares that land on
 T(s) carries exactly half of what stands there, f(s)/|T′(s)| = f(T(s))/2, a rational identity: the stage is the same
@@ -904,8 +918,8 @@ The relation space is never put on a circle (R1731).
 edges, not K + 1; "home" and "the horizon" name the join's two sides, the first slot's and the last's, as the
 orientation names them. Whether the horizon is reached is the chart's: in slopes it is s = ∞, approached and never a
 slope; in pairs it is (0, b), and K equal steps of the turn land on it exactly, the denominator 1 − st becoming zero
-and nothing more. On the circle past all b comes the next quarter turn, a = −b in it; on the ring past the horizon is home, and the
-relation space meets itself.
+and nothing more. On the circle past all b comes the next quarter turn, a = −b in it; on the ring past the horizon is
+home, and the relation space meets itself.
 
 **A paint on the stage.** A paint laid on the stage finds no ends to have, since the horizon is one far place, the same
 to either side, before any paint is on it. A paint laid in order, however long, has its first and last items in the two

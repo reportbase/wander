@@ -1,0 +1,6 @@
+read back by -1/w, one crossing exactly when st>=1: 7056 wrong 0
+grouping does not matter, wrong 0
+1/2 +itself = 4/3 -> read back 4/3
+-2 +itself = 4/3 -> read back 4/3
+3 +itself = -3/4 -> read back 4/3
+far half: read back = half(s-1/s), wrong 0
