@@ -518,19 +518,23 @@ can be packaged so, down to pairs, and n members always make n − 1 relations o
 sphere. So every relation space is one kind of thing, a relation of two, nested. A package need not point anywhere to
 be a member. It has only to be full or empty relative to the other, which is what a facing is.
 
-How a package counts is a choice, and it shows. *Its members counted*, the levels run together: a against the package
-of b and c has its middle at 1.73 and not 1, each of the three is the greatest a third of the time, and joined whole
-they are the round sphere. Whole against whole then narrows about the nexus as the packages grow, half of all shares
-from 0.58 to 1.73 for two against two and from 0.92 to 1.09 for sixty-four against sixty-four; large things told so
-look settled against each other, which is averaging. *The package counted as one*, it is a facing like any other: its
-thumb is 1, whole stands to whole as a stands to b, and the Cauchy is the same at every level, without end. Then a is
-the greatest 53% of the time and b and c 23% each, so the members are no longer alike, and who was packaged with whom
-has been added. The round sphere has no such order in it. Packages of one inside another go outward as the cycle goes
-inward, where a slot kept is laid out as a whole relation space (§5), and they give shapes the count does not: a ring
-whose every place is a ring is a torus.
+Relation space makes no choice in this (R1763). No facing is preferred, and b and c are still facings inside a package,
+so *the members inside always count*, and packaging is only a way of writing the space down. The levels then run
+together: a against the package of b and c has its middle at 1.73 and not 1, each of the three is the greatest a third
+of the time, and joined whole they are the round sphere, however they were packaged. Whole against whole narrows about
+the nexus as the packages grow, half of all shares from 0.58 to 1.73 for two against two and from 0.92 to 1.09 for
+sixty-four against sixty-four; large things told so look settled against each other, which is averaging.
 
-What decides which relations are packaged together, and whether a package counts as one, is not known. It is the open
-question of how things aggregate (R1671), and two finished systems with nothing tying them are still two amounts (§1).
+*A package that counts as one* is made so from outside. Its thumb is then 1, whole stands to whole as a stands to b,
+and the Cauchy is the same at every level, without end. But a is now the greatest 53% of the time and b and c 23% each.
+The members are not alike, and who was packaged with whom has been added, which nothing in relation space could have
+said. Packages of one inside another go outward as the cycle goes inward, where a slot kept is laid out as a whole
+relation space (§5), and they give shapes the count does not: a ring whose every place is a ring is a torus.
+
+So what is left open is a question about the world and not about relation space: what makes some things count as one. It
+is how things aggregate (R1671), and two finished systems with nothing tying them are still two amounts (§1). That no
+facing is preferred, and that a and b recombine by the turn, are premises and not choices, and they are still put in;
+and how many members a read has is not said here at all.
 
 The pieces are classical (loops that must multiply to 1, as exchange rates do; the cube's turns; the spheres' areas;
 nested spherical coordinates; the F law); the assembly was not searched.
@@ -1276,6 +1280,20 @@ density. The beam is also a third thing that ties the two (§1, "Natural or made
 is level, its place divides the beam's fixed length between them, and that length is what makes a + b = 1. What
 compares them must act on both alike, as gravity does on weight; two streams of different kinds need something else
 that acts on both. The lever's law is classical, and the reading is the series' (`tipping.html`).
+
+**Where relation space and the world meet.** Relation space makes no choices, so it can meet the world only at a place
+that both can find without being told (Tom: "that's why the Nexus is so remarkable, it's the hook into physical
+space"). The nexus is that place. Relation space singles it out: exchange a and b and it stays where it is, with no
+size, unit or direction. And a balance finds it, by which way the two tip, with no size known. Any other place takes
+more than that: to say that a is three of b takes something to count in, and to say that they are level takes nothing.
+The exchange leaves the join unmoved as well (§5), but there one of the two is empty and there is nothing to set
+against the other; so of the two places the nexus is the one a balance can settle on.
+
+It carries a ratio and never a length: where the pivot stands when the two are level is how a stands to b, and a size
+takes something carried from place to place (§9). Something has to act on both alike, which relation space cannot
+supply; that is the world's half of the meeting, and why there is a pull is not said (§13). K is called the connection
+to physics as well (§4), and the two do different work: the nexus is where the two sides meet, and K is how finely.
+This is a reading, on the lever's law and the exchange, and no ruling.
 
 **The balance beam.** How the next act is set is not shown; one candidate is a beam (R1654, R1655). Its reading, (A −
 B)/(A + B), is a − b on the chord, level at the nexus, and its tilt is the bit of a K = 2 read; the write moves the
