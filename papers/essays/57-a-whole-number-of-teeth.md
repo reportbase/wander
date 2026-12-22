@@ -255,8 +255,8 @@ and Zhigljavsky's paper, and Frobenius 1878 for which numbers of parties compose
 
 *Sources.* `plans/calibrated-capacity.md` (the four ideas, what is forced of K, the ten theorems, the references looked
 up); `plans/far-end-twice.md` (the pair); `plans/pair-three-parties.md` (three parties and four); *Reads and Writes*
-§2, "What each premise gives", §3, "Calibrated against the map", "More of number theory in the same reading" and "A
-second batch", and §5, "With three parties the cycle is still a pair's"; the rulings R1686 and R1698 to R1703 in
+§2, "What each premise gives", §3, "Calibrated against the map", and §6a, "More of number theory in the same reading"
+and "A second batch", and §5, "With three parties the cycle is still a pair's"; the rulings R1686 and R1698 to R1703 in
 `papers/serial-parallel-nowhere.md`; essay 56 (the fast dial first) for the handover. Classical (which were looked up,
 and what was corrected, is in `plans/calibrated-capacity.md` §8): Archimedes; Fagnano 1718; Lagrange 1770; Legendre
 1798; Gauss 1801, 1832; Abel 1827–1828; Jacobi 1828; Wantzel 1837; Dirichlet 1839; Rodrigues 1840; Eisenstein 1845;

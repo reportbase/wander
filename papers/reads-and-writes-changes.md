@@ -243,3 +243,6 @@ which declared (that it stands for where the thing read lies); "facing" is kept 
 is the orientation, which gives home (§1, §3, §5) (Tom: "Record both").*
 *22 December 2026: §2 says what a negative share is and how it is read back on the ring, and that there the two shares
 the handover cannot tell apart are a nexus apart (Tom: "Draft the passage"; "Put both in").*
+*22 December 2026: §2 and §3 put in order, whole paragraphs moved and no claim changed: §2 the weight and what is plain
+of it, then where it comes from, then its uses; §3 the slots, the selected point and the package first; the four number
+theory paragraphs of §3 are §6a (Tom: "Reorder 2 and 3").*
