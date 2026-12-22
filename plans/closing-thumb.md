@@ -6,7 +6,7 @@ parameter"; "its a complete mechanism, alll to do is add relations and the numbe
 "what if a relation space was a complete system and it was a relation to another system. fractal like"; then "yes, add
 it to Part I and save the check". Exact mathematics, with one part drawn; checked by `runs/closing-thumb/check.py`
 (output beside it). No run on data (R1698). The thumb was ruled after,
-R1760 and R1761; the count and packaging are not ruled.
+R1760 and R1761, and packaging, R1762; the count is not ruled.
 
 ## In short
 
