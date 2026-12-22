@@ -228,6 +228,8 @@ share open and even in its component (Tom: "Record the ruling").*
 *22 December 2026: §5 reads CBU run 7's sky word by the closure: the ring the axis's share, the bearing the pair's, the
 quadrants quarter turns, the face a mirror and not one of the closure's turns (Tom: "Tie the sky word"; "Correct the
 paragraph").*
+*22 December 2026, R1739: §5 says a read's pair is a home, the facing's, and what lies across, open with three members,
+the stage preferring neither (Tom: "Take up the pair"; "Record the ruling").*
 
 ---
 
@@ -1021,6 +1023,14 @@ the other way round turns the axis over: the axis carries which way the pair's r
 Cauchy in its slope at every height; the axis's is even in its component (Archimedes), its K equal-weight edges j/K.
 What is faced is the pair's home, inside the read; the axis is outside it, so it is not depth, a name a writer gives to
 whichever member it means.
+
+A read's pair is a home and what lies across it (R1739), and the stage prefers neither: written as home, across and
+axis, three members give six reads, one renaming carries any to any other, and the weight is the same under every
+renaming. The facing gives the home. With two members only one is left to lie across, and the pair is settled. With
+three, what lies across is a place in the relation space of the other two: the horizon of a is every way b and c stand
+to each other, and a read runs from home toward any place in it with the same Cauchy, b and c its two ends. A turn that
+only carries the three members into one another changes which is home and never which way round they run; a quarter
+roll about home puts the third member across. What gives a read its facing, or what lies across, is not known.
 
 **The sky word, read by the closure.** CBU run 7's word for a direction is a face by the sign of the axis's component,
 a ring by q = (a² + b²)/c² against rational edges, and a bearing by the quadrant and the bit cycle on b/a. Within an
