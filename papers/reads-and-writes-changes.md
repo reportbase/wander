@@ -333,3 +333,6 @@ none and one" is said of head on only.*
 *22 December 2026: what a pull does (R1749; Tom: "work on the pull", then "Record the ruling"). §4 has the wording,
 §13 a new passage, "What a pull does", and §5 and the open questions follow. What holds the motion while a pull is on
 its way, and a record had in part, stay open.*
+*22 December 2026: a write kept in part (R1750; Tom: "work on the record", then "yes" to recording the wording). §4
+has the wording in a new passage, §15 a new passage, "In part, or now and then", and the open questions follow. How
+one answer comes to be left when a record is read stays open.*

@@ -3,7 +3,8 @@
 22 December 2026 (Tom: "work on the record"). A note after `what-is-a-write.md`, `kick.md` and `pull.md`. R1746 says a
 write is what the reads do not hold, kept in the world. It has no word for half kept, and in quantum physics half kept
 is ordinary. Exact mathematics, checked by `runs/record-in-part/check.py` (output beside it), and one table of points
-ERA had already read; no new run (R1698). Not ruled, and the paper is unchanged. A wording is offered at the end.
+ERA had already read; no new run (R1698). A wording is offered at the end. (Ruled the same day, R1750; the paper has
+it in §4 and §15.)
 
 ## In short
 

@@ -668,7 +668,16 @@ contact the write also turns closing into leaving, which is one crossing of the 
 none and one, and a graze has the one with as little motion in it as you like. That the total is kept is a law of
 motion put in, and relation space does not give it. A pull passes motion on and makes nothing new, as a kick does, but
 a little at a time (R1749; §13). Along its own push it turns the motion over, by as little as you like. Only head on
-does anything jump: the thing comes back, or it does not. A record had only in part stays outside (§15).
+does anything jump: the thing comes back, or it does not.
+
+**A write can be kept in part** (R1750; `plans/record-in-part.md`). A photon that scatters off an atom going two ways
+at once may only half tell which way. How much is kept is a share, from none to all: how far the photon has been
+turned. A part kept is not a whole one kept now and then, and measurements tell the two apart (§15). What is kept is
+kept between the two that met: the atom no longer shows its whole two-way pattern, the photon by itself does not hold
+what is missing, and the two together have lost nothing. One meeting seldom keeps the whole. Many come as near to it
+as you like, and so a stone, met more often than can be counted, is written whole for any measurement that could be
+made, with many things each holding part of the same record. Nothing jumps when a part is kept; the jump is where the
+photon is read and one of two answers is left, and how one comes to be left is not said here.
 
 **Reads are synthesized into writes.** A read leaves one bit; a write is the slot kept, one of K, and holds log₂ K
 bits, so it is a synthesis of log₂ K reads: a byte, a write of 256 slots, is eight reads (R1664). Two ways of synthesis
@@ -2377,6 +2386,19 @@ series of four, and one series scatters past its allowance (19 of 26 points). An
 gases are 0.50 to 0.86 of the bare formula's, 6 of 9 within 30%, the paper's own plotted theory standing at 0.80 to
 0.85 of it. The ratios of the rates for each photon between separations held (4.05 and 7.26).
 
+**In part, or now and then** (R1750; `runs/record-in-part/check.py`). On the pair alone a meeting of overlap a
+cannot be told from a whole write landing with chance 1 − a. On the pair and the third party both it can. Whole
+writes by chance f leave a contrast of at most 1 − f and tell the way at most f, so a + b ≤ 1, the chord; a write in
+part has a² + b² = 1, the arc, where a + b reaches √2 at the corner (R1618's two ways for parts to stand, end to end
+and square). The points of Schwindt, Kwiat and Englert (1999), as ERA read them from the figure, pass 1 by more than
+0.03 at six settings of seven and reach 1.397. So the part is a part each time. The chord comes back in the reading:
+a read of the third party that is never wrong, and sometimes gives no answer, answers with chance 1 − a exactly
+(Ivanovic 1987; Dieks and Peres 1988), so a record can be read all or nothing and is not kept so. After the meeting
+the two are left equally mixed, each alone short of the same amount, and together short of nothing (741 slopes,
+exact). A thousand meetings at a = 99/101 leave 2·10⁻⁹ of the contrast, never nought (Zurek's many holders of one
+record). Quantum mechanics is put in, the seven points are one experiment's, and the chord against the arc as the
+test was looked for in two searches and not found, which is thin.
+
 **What follows.** So on these measurements a write lands at a meeting, by the count of meetings and on no tick; its
 size is 1 − a, a share set by the slope at which the third party is left; and it starts level because the kick has a
 variance. ZNO's ion, read so, had at most 0.204 of a whole write's worth land in 960 s, over every meeting in that
@@ -2934,9 +2956,9 @@ Kant and Rovelli are echoes; Klein's programme is the form of the sort.
 **Open questions.**
 - *What keeps a write.* What a write is has its wording: what the reads do not hold, kept in the world whether or not
   anyone knows it (§4; R1746). Making one passes something on and makes nothing new, worked for a contact (R1748) and
-  a pull (R1749), and not for a record had in part. In a contact the other party does the keeping, and in a pull too,
-  apart from the time it takes to arrive; what does it in general is open (R1664, R1706), and what rests on it is
-  provisional (R1713).
+  a pull (R1749), and for a record kept in part (R1750), where the keeping is between the two that met. In a contact
+  the other party does the keeping, and in a pull too, apart from the time it takes to arrive; what does it in general
+  is open (R1664, R1706), and what rests on it is provisional (R1713).
 - *What sets K for a thing* (R1659).
 - *What gives a read its orientation*, and what lies across it (§5, §7; R1739, R1744). The stage prefers no member for
   either, so it is not the stage. Why a read has the members it has is open in the same way (§2; R1732).
@@ -2944,7 +2966,7 @@ Kant and Rovelli are echoes; Klein's programme is the form of the sort.
   the Cauchy, follows from it or is put in.
 - *Whether the join is what connects.* Two conjectures: that it connects reads and writes, and that it connects the
   discrete and the continuous (§5; R1704, R1714). The first holds for slots, counts and contacts and not for a size
-  left uncounted (R1746, R1748); half of the second is shown.
+  left uncounted or a part kept (R1746, R1748, R1750); half of the second is shown.
 - *How things aggregate*, faces cancelling or giving a collective face: physics, no mechanism proposed (R1671).
 - *A test of the first kind*: a different number for the same question, the data choosing. None yet.
 - *Joinings with no gap.* Orders (R792) and maps between reads (R825, R826) are different structures: an order has no
