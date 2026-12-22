@@ -9891,6 +9891,28 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     orbifold S²/D₄), the assembly ours. No new number (R1698).
   - **Carried out.** CLAUDE.md a line, R1721's open point pointed here; *Reads and Writes* §5 and a header line;
     `plans/stage-at-a-prime.md` §8; `docs/files.md`.
+- **R1738** (22 Dec 2026; Tom: "Yes", to working out what the axis is; "Record the ruling"). The axis is the member
+  outside the read's pair; by turns only one pair closes. Refines R1737, R1721, R1735, R1736.
+  - **The ruling.** Closed about c, the stage is the a–b pair's ring at every share of c, shrinking to a point at all c
+    and folded by the pair's exchange at c = 0; c's share is the one thing every turn keeps, and it stays open: by
+    turns exactly one pair closes, the third a share across. Every turn that runs the pair the other way round (a ↔ b)
+    turns the axis over, so the axis carries which way the pair's ring runs. The pair's share is the Cauchy in its
+    slope at every height; the axis's is even in its component, its K equal-weight edges j/K, and in its slope t its
+    density is 1/(1 + t²)^(3/2), not the Cauchy. Three roles: the axis, told by the stage once closed; home and the
+    horizon, the join's sides, told by the facing.
+  - **Answers.** R1737's two open points: the axis is neither depth nor what is faced (what is faced is the pair's
+    home, inside the read), and a read closes only its pair. R1721's "depth is whichever of the three is faced": depth
+    is a writer's name, naming which member it means.
+  - **Wording.** Say "the axis" for the member a closure turns about; "depth" only as a writer's name, the member
+    named.
+  - **Checked.** The eight turns: each that keeps c acts on (a, b) as a turn, each that reverses the pair turns c over;
+    |c| kept by all. The octant's area with c-component ≤ x is (π/2)x (exact; 400,000 directions: 0.3013 at 0.3, 0.6009
+    at 0.6). At a fixed height the pair's slope falls half at s = 1 (0.4976) and a quarter at tan(π/8) (0.2541)
+    (scratch).
+  - **Not ruled.** Why a read has the pair it has, or why a closure has the axis it has. Classical pieces (handedness,
+    Archimedes' hat-box theorem); the assembly ours. No new number (R1698).
+  - **Carried out.** CLAUDE.md a line, R1737's and R1721's open points pointed here; *Reads and Writes* §5 and a header
+    line; `plans/stage-at-a-prime.md` §8; `docs/files.md`.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -12145,6 +12167,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1737 recorded** (22 Dec 2026; Tom: "Record the ruling"). Three members close by turns only about one member: three
   groups of eight of the cube's turns, each about an axis; unmoved all c (four turns), the pair's join and nexus (two
   each); the triple nexus ordinary. CLAUDE.md, *Reads and Writes* §5, plans §8. No new number (R1698).
+- **R1738 recorded** (22 Dec 2026; Tom: "Record the ruling"). The axis is the member outside the read's pair: by turns
+  one pair closes, the third an open share, even in its component (Archimedes); reversing the pair turns the axis over;
+  what is faced is the pair's home. CLAUDE.md, *Reads and Writes* §5, plans §8. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
