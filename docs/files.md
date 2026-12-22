@@ -1,3 +1,5 @@
+*The one relation carried further (22 Dec 2026, Tom: "this simplification might be helpful to other parts of the paper"; "yes").* `papers/reads-and-writes.md`: the Opening, §2's table, §3's read by itself (the thumb no longer left free), §6a and the Closing.
+
 *Section 2 rewritten from the one relation (22 Dec 2026, Tom: "yes, rewrite §2 starting from the one relation").* `papers/reads-and-writes.md` §2 begins with the one relation a read has and its thumb at 1; the weight and where it comes from follow; the count, packaging and the configuration stand last, as the shape held whole.
 
 *Where relation space and the world meet (22 Dec 2026, Tom: "that's why the Nexus is so remarkable, it's the hook into physical space."; "record the nexus as a ruling"; R1765).* A passage in `papers/reads-and-writes.md` §5a, after "The nexus is a balance": relation space singles the nexus out and a balance finds it, with no size on either side; a ratio and never a length; K says how finely.

@@ -428,3 +428,8 @@ the weight, where it comes from and the two uses follow, nearly word for word; t
 configuration come last, under "More facings: the shape held whole", with one account of what is put in and what is not
 known. "Where the weight comes from" had said that nothing sets the thumb; facings do (R1761). "Joining fixes the thumb"
 and "A read is one relation" are no longer headings. No point, ruling or number is dropped, and none is new.*
+*22 December 2026: the one relation carried into five other places (Tom: "this simplification might be helpful to
+other parts of the paper"; "yes"). The Opening has "One relation" before "The read", and names no facing preferred
+among what is put in; §2's table gives the thumb at 1, the fitted scale the paint's; §3's read by itself had left the
+thumb free, and the exchange makes γ 1 there, K alone left free; §6a says the sums of two squares are the thumb at 1;
+the Closing's assembly begins with the one relation. No new claim.*

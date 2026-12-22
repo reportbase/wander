@@ -12851,6 +12851,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   from the one relation"). *Reads and Writes* §2 begins with the one relation (R1764) and its thumb at 1 (R1761), with
   closing (R1760) as what agrees; the count, packaging (R1762, R1763) and the configuration (R1732) stand last, as what
   belongs to the shape held whole. One sentence put right: that nothing sets the thumb. No new claim.
+- **The one relation carried further** (22 Dec 2026; Tom: "this simplification might be helpful to other parts of the
+  paper"; "yes"). The Opening, §2's table, §3's read by itself, §6a and the Closing. §3 had left the thumb free, against
+  R1761; the exchange sets γ at 1 there. In §6a, with a thumb of t relating is (s + u)/(1 − t²su), its K = 2 edge s = 1/t
+  and its sums a² + t²b² (checked in fractions). No ruling, no new claim. Not done, for a ruling first: that the double
+  vantage's B = A only declares the thumb's 1 a length.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

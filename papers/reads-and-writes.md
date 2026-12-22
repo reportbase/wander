@@ -20,6 +20,10 @@ relation space has been identified (R1692), and whatever two things are so relat
 different stuff: a swing's height and rate, a direction's two components, a spin's two amplitudes (R1693, R1724). The
 place where the two are equal is the **nexus**.
 
+**One relation.** A read is always one relation, home and what lies across, however many facings there are (§2; R1764).
+One of a counts as one of b, since a facing has no unit and none is preferred (R1761). How many facings there are makes
+the shape held whole, and no read can tell it.
+
 **The read.** What is read is a relation space, and a **read** holds it whole: every way a and b can stand, at once, in
 K slots of equal weight (§3). K is the capacity to read. It is finite and the same whatever is out there. One read
 leaves one bit, which side of the nexus.
@@ -58,14 +62,14 @@ route, and saying so (R1598). Part I commits to no number the classical account 
 once for every passage of it. Every piece used is classical and is named where it comes from, and no Cauchy fact is
 presented as the series' own (R1650).
 
-What the series adds is a reading and a derivation. The reading is the assembly: one definition, relation a and
-relation b, from which one structure follows for every pair, read whole and sized by no one, with things kept apart as
-the writes it leaves. The derivation begins from the single vantage and from no whole, by relations composed, where
-classical takes the Cauchy as the law of a record (§2; R1699). Its two premises are that relations compose by
-recombining a and b linearly, and that the composition reaches every way of standing, the two ends included; the Cauchy
-is the weight that composition leaves unchanged (§2; R1686). Neither the assembly nor the derivation was found stated,
-on a thin search. A result is called new only when its prediction was written first and a search did not find it; none
-is claimed in Part I.
+What the series adds is a reading and a derivation. The reading is the assembly: one definition, relation a and relation
+b, from which one structure follows for every pair, read whole and sized by no one, with things kept apart as the writes
+it leaves. The derivation begins from the single vantage and from no whole, by relations composed, where classical takes
+the Cauchy as the law of a record (§2; R1699). Its two premises are that relations compose by recombining a and b
+linearly, and that the composition reaches every way of standing, the two ends included; the Cauchy is the weight that
+composition leaves unchanged (§2; R1686). That no facing is preferred is put in as well, partly true by definition, and
+it sets the thumb at 1 (§2; R1761). Neither the assembly nor the derivation was found stated, on a thin search. A result
+is called new only when its prediction was written first and a search did not find it; none is claimed in Part I.
 
 **Where it stands.** Where a claim was checked, the run is named; where it is a reading, it is called one (R1530).
 Every claim of the cycle checked so far is an identity of its construction or a reproduction. So it stands as a
@@ -443,7 +447,7 @@ number and gives it no role:
 
 | The read's part | The classical fact |
 | --- | --- |
-| the thumb | the scale parameter, a fitted amount |
+| the thumb, at 1 | the scale parameter, a fitted amount, which is the paint's ("Its thumb is 1", above) |
 | the nexus | the quartile, one scale from the centre |
 | the near field and the far field | half the mass within one scale of the centre, half beyond |
 | the exchange | 1/X is Cauchy again |
@@ -583,18 +587,19 @@ and it goes where the centre goes. This is the same whatever a and b are (`any-c
 
 Let a and b recombine linearly (§2), which is what moves a centre. The densities that look the same from every centre
 are then 1/(1 + αs + γs²), with two numbers free. A peak at the centre needs the density level there, so α = 0, and
-falling on either side, so γ is above 0. What is left is 1/(1 + γs²), the Cauchy, γ being only the thumb. Adding is
-flat, a boost is least at its centre, and only the turn has the peak. The peak also tells a relation from two buckets.
-Let b gain what a loses, the total kept: that is linear too, moves both ends and closes into K even slots, but its
-density is the same all along the chord and has no centre (§1; R1681).
+falling on either side, so γ is above 0. What is left is 1/(1 + γs²), and the exchange makes γ 1: swapping a and b turns
+it into 1/(s² + γ), the same only at γ = 1, which is the thumb at 1 (§2, "Its thumb is 1"). That is the Cauchy. Adding
+is flat, a boost is least at its centre, and only the turn has the peak. The peak also tells a relation from two
+buckets. Let b gain what a loses, the total kept: that is linear too, moves both ends and closes into K even slots, but
+its density is the same all along the chord and has no centre (§1; R1681).
 
-The capacity does the rest. K places with no last one close into a ring, the last slot turned into the first. The
-edges, the nexus with its exchange, the far end reached in K steps, the bit and the want of a mean all follow, and
-none of them asks what falls in a slot. The paint falls in the K slots, evenly or not, and is not changed by being
-read. So a read can be understood completely with no idea of the paint. What is put in is the linear rule and that the
-capacity is finite; how large K is, and the thumb, are left free. The price is the same fact turned round: no paint
-could show it (R1695). Checked in symbols and in fractions; the pieces are classical, and that the peak picks the turn
-was not searched for (`plans/read-alone.md`).
+The capacity does the rest. K places with no last one close into a ring, the last slot turned into the first. The edges,
+the nexus with its exchange, the far end reached in K steps, the bit and the want of a mean all follow, and none of them
+asks what falls in a slot. The paint falls in the K slots, evenly or not, and is not changed by being read. So a read
+can be understood completely with no idea of the paint. What is put in is the linear rule, that the capacity is finite
+and that no facing is preferred; the size of K is left free, and the thumb only as a length. The price is the same fact
+turned round: no paint could show it (R1695). Checked in symbols and in fractions; the pieces are classical, and that
+the peak picks the turn was not searched for (`plans/read-alone.md`).
 
 **Nothing picks a point.** A thing faces, and the single vantage inherently forces a selected point (R1701, R1703): one
 vantage holds one hemisphere, no size and a finite capacity, and the forcing is the vantage's, never a thing's. The
@@ -1495,24 +1500,26 @@ even without end is a classical open question, the normality of an arctangent's 
 the reading, the whole numbers as throttles and φ(K) as what a calibration costs, is the series' and was not searched
 for (`plans/calibrated-capacity.md`).
 
-**More of number theory in the same reading.** Five classical results, each worked once and each said in the terms
-above (`plans/calibrated-capacity.md`). *Fractions factor one way under relating.* Every rational share is, in one way
-only, one of the four exact points (home, the nexus, the horizon, the nexus mirrored) composed with whole multiples
-of prime shares, one for each prime that is a sum of two squares: 1/2 for 5, 2/3 for 13, 1/4 for 17, 2/5 for 29
-(Fermat; Gauss 1832; Tan 1996; exact on 1,960 shares). So 1/3 is the nexus less 1/2, 1/5 the nexus less 2/3, and
-Machin's identity (§11) is the one prime share 2/3 cancelling (Størmer 1897). *Euler's product for φ is the price list
-of passes.* The first pass at a prime p costs p − 1, each later pass at p costs p, a root of that degree, and passes at
-different primes multiply: at 2 the first pass is free and each later one a square root, which is the handover (found
-so for sixteen K to 30). *Fermat's little theorem is how soon an edge comes back.* Under the K-fold an edge of M slots
-returns after as many passes as K's order among the remainders of M, never more than φ(M): at K = 2, three passes for M
-= 7, five for 31, seven for 127. For how many primes the handover visits every edge is Artin's conjecture, open; of the
-9,591 odd primes below 100,000 it does for 3,603, a share 0.3757 against Artin's 0.3740 (Hooley 1967). *Archimedes'
-polygons are the calibration.* K times the first slot's width is a quarter of the 2K-sided polygon drawn round the
-circle; by the handover's square roots alone it closes on the total by a factor of 4 a pass and reaches it at no K
-(Archimedes; Viète 1593). *The total knows the primes.* Half the total is a product over the odd primes, p/(p − 1) for
-each that gives a prime share and p/(p + 1) for each that gives none; that its value is π/4 is the same fact as the
-factoring being of one kind (Dirichlet 1839), so the one number a read lacks is fixed by the arithmetic of what counts
-can name. All five are classical and none is a result of the series; what the reading adds is the roles.
+**More of number theory in the same reading.** Five classical results, each worked once and each said in the terms above
+(`plans/calibrated-capacity.md`). *Fractions factor one way under relating.* Every rational share is, in one way only,
+one of the four exact points (home, the nexus, the horizon, the nexus mirrored) composed with whole multiples of prime
+shares, one for each prime that is a sum of two squares: 1/2 for 5, 2/3 for 13, 1/4 for 17, 2/5 for 29 (Fermat; Gauss
+1832; Tan 1996; exact on 1,960 shares). The sums of two squares weigh a and b alike, which is the thumb at 1 (§2, "Its
+thumb is 1"): with one of a counted as t of b, relating would be (s + u)/(1 − t²su), the share that composes with itself
+to the horizon s = 1/t and not a = b, and the sums a² + t²b² (checked in fractions). So 1/3 is the nexus less 1/2, 1/5
+the nexus less 2/3, and Machin's identity (§11) is the one prime share 2/3 cancelling (Størmer 1897). *Euler's product
+for φ is the price list of passes.* The first pass at a prime p costs p − 1, each later pass at p costs p, a root of
+that degree, and passes at different primes multiply: at 2 the first pass is free and each later one a square root,
+which is the handover (found so for sixteen K to 30). *Fermat's little theorem is how soon an edge comes back.* Under
+the K-fold an edge of M slots returns after as many passes as K's order among the remainders of M, never more than φ(M):
+at K = 2, three passes for M = 7, five for 31, seven for 127. For how many primes the handover visits every edge is
+Artin's conjecture, open; of the 9,591 odd primes below 100,000 it does for 3,603, a share 0.3757 against Artin's 0.3740
+(Hooley 1967). *Archimedes' polygons are the calibration.* K times the first slot's width is a quarter of the 2K-sided
+polygon drawn round the circle; by the handover's square roots alone it closes on the total by a factor of 4 a pass and
+reaches it at no K (Archimedes; Viète 1593). *The total knows the primes.* Half the total is a product over the odd
+primes, p/(p − 1) for each that gives a prime share and p/(p + 1) for each that gives none; that its value is π/4 is the
+same fact as the factoring being of one kind (Dirichlet 1839), so the one number a read lacks is fixed by the arithmetic
+of what counts can name. All five are classical and none is a result of the series; what the reading adds is the roles.
 
 **A second batch.** Five more, the same way (`plans/calibrated-capacity.md` §7). *Quadratic reciprocity is two
 throttles on each other's edges.* For an odd q, call the shares the q-fold sends home q's edges. The q-fold is the
@@ -3198,18 +3205,18 @@ until then no run is planned on it.
 large body of work (R1650): its failed mean and its median (Poisson 1824; Cauchy and Bienaymé 1853), its Möbius side
 (Knight 1976; Letac 1977; McCullagh 1992, 1996), the lighthouse, harmonic measure.
 
-**What is ours** is the framing, and first the assembly: relation space prior to geometry (R1682), read and write as
-the two acts on it, the Cauchy as the stage, derived from the single vantage and held as a read where classical takes
-it as the law of a record (§2; R1699), and the K relation space against the N relation space (R1658, R1666). The stage
-is configured by the read, and the paint is the same under every configuration (§2; R1732). Then a chain from one
-premise (§5; R1716, R1719). A single vantage, forced, has one hemisphere, no size and a finite capacity. The capacity
-closes into a ring by the join, from inside, with no total and no N (§5; R1704, R1711). The ring rolled along a row
-gives the arithmetic of whole numbers (§6a), and K equal shares of it, repeated, give the Cauchy. The order is the
-reverse of the classical one, which takes the circle as given or builds it from the whole numbers already had (R1717).
-The chain is not from nothing: it puts in that a and b recombine linearly, or the conditions from which that follows
-(§2; R1741, R1742), and for the arithmetic a row of discrete things, same or different, and a mark. Every piece is
-classical; as an assembly and a derivation it is a candidate for new, on a thin search, and it gives no new number
-(R1698).
+**What is ours** is the framing, and first the assembly: relation space prior to geometry (R1682), a read as one
+relation with its thumb at 1, however many facings there are (§2; R1761, R1764), read and write as the two acts on it,
+the Cauchy as the stage, derived from the single vantage and held as a read where classical takes it as the law of a
+record (§2; R1699), and the K relation space against the N relation space (R1658, R1666). The stage is configured by the
+read, and the paint is the same under every configuration (§2; R1732). Then a chain from one premise (§5; R1716, R1719).
+A single vantage, forced, has one hemisphere, no size and a finite capacity. The capacity closes into a ring by the
+join, from inside, with no total and no N (§5; R1704, R1711). The ring rolled along a row gives the arithmetic of whole
+numbers (§6a), and K equal shares of it, repeated, give the Cauchy. The order is the reverse of the classical one, which
+takes the circle as given or builds it from the whole numbers already had (R1717). The chain is not from nothing: it
+puts in that a and b recombine linearly, or the conditions from which that follows (§2; R1741, R1742), and for the
+arithmetic a row of discrete things, same or different, and a mark. Every piece is classical; as an assembly and a
+derivation it is a candidate for new, on a thin search, and it gives no new number (R1698).
 
 The read has a mechanism besides (§5a; R1756): any a and b that something acts on alike, tied so that a + b = 1, a
 thumb driven by which way they tip to where they are level, and the ring of K counted in it. No size is known and no
