@@ -12892,6 +12892,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   claim.
 - **R1769 recorded** (22 Dec 2026): the number of facings is the shape's, K the read's. In *Reads and Writes* §1, §2
   and the Closing, `CLAUDE.md`, and a note for essays 59 and 60 in `papers/essays/corrections.md`.
+- **§6 and §6a read through** (22 Dec 2026; Tom: "yes, read 6 and 6a"). *Reads and Writes*, the last of Part I: the
+  number of facings is given to the dual vantage in §6 (R1764, R1769); §6a's slot edges are the shares the K-fold
+  sends to the join, where it had the K that land on home; ten classical results get a paragraph each. The prices
+  φ(K), the Artin count (3,603 of 9,591), the products for π/4 and for 8 and the 0.39051 bits came out the same when
+  worked again. No new claim.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
