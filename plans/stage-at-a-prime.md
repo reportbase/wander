@@ -1511,6 +1511,10 @@ found from inside by composing until home returns. Counted in scratch on the 348
 - **Read: the sky word** (22 Dec 2026, Tom: "Tie the sky word"; "Correct the paragraph"). CBU run 7's word reads by the
   closure about one axis: ring the axis's share, bearing the pair's, quadrants its quarter turns; the face is a mirror,
   not one of its turns. An example in *Reads and Writes* §5, not evidence; no run, no new number.
+- **Ruled: R1739, the pair** (22 Dec 2026, Tom: "Take up the pair"; "Record the ruling"). A read's pair is a home, the
+  facing's, and what lies across it, a place in the other members' relation space: one with two members, open with
+  three. The stage prefers neither: six orders, one renaming between any two, the weight unchanged. Open: what gives a
+  read its facing or its across.
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number

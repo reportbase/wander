@@ -9909,10 +9909,32 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     |c| kept by all. The octant's area with c-component ≤ x is (π/2)x (exact; 400,000 directions: 0.3013 at 0.3, 0.6009
     at 0.6). At a fixed height the pair's slope falls half at s = 1 (0.4976) and a quarter at tan(π/8) (0.2541)
     (scratch).
-  - **Not ruled.** Why a read has the pair it has, or why a closure has the axis it has. Classical pieces (handedness,
-    Archimedes' hat-box theorem); the assembly ours. No new number (R1698).
+  - **Not ruled.** Why a read has the pair it has, or why a closure has the axis it has (R1739 since). Classical pieces
+    (handedness, Archimedes' hat-box theorem); the assembly ours. No new number (R1698).
   - **Carried out.** CLAUDE.md a line, R1737's and R1721's open points pointed here; *Reads and Writes* §5 and a header
     line; `plans/stage-at-a-prime.md` §8; `docs/files.md`.
+- **R1739** (22 Dec 2026; Tom: "Take up the pair"; the wording offered, "Record the ruling"). A read's pair is a home
+  and what lies across it. The facing gives the home. What lies across is a place in the relation space of the other
+  members: with two members there is only one, and with three it is open. The stage prefers no home and no across.
+  Refines R1738, R1737, R1701, R1721.
+  - **The stage is silent.** Written as an order (home, across, axis), three members give six reads. Exactly one
+    renaming of the members carries any to any other, and every renaming leaves the weight unchanged, so no pair, home
+    or order is kept by them all: whatever the stage says of one pair it says of all three.
+  - **The home.** A read is always faced and what is faced is the pair's home (R1701, R1738). With two members that
+    settles the pair. With three it leaves b and c alike.
+  - **What lies across.** The three of the cube's 24 turns that keep the octant change which member is home and never
+    which way round the three run. A quarter roll about home puts the third member across and turns the new axis over.
+    The horizon of a is every way b and c stand to each other (`plans/pair-three-parties.md` §3), and a read runs from
+    home toward any place in it with the same Cauchy; b and c are its two ends.
+  - **Answers.** R1738's open point, as far as the stage and the facing go.
+  - **Wording.** Say "the facing gives the home"; never that a facing, the stage or the closure gives the pair, nor
+    that the paint or the play sets it.
+  - **Checked.** Every case listed in a scratch script (the six orders, the renamings, the 24 turns); the horizon and
+    the Cauchy along each bearing are the earlier note's, not rechecked.
+  - **Not known.** What gives a read its facing or its across. Partly by definition (the weight treats the members
+    alike); classical (a facing plus a roll gives an orientation in space), the reading ours. No new number (R1698).
+  - **Carried out.** CLAUDE.md a line, R1738's open point pointed here; *Reads and Writes* §5 and a header line;
+    `plans/stage-at-a-prime.md` §8; `docs/files.md`.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -12184,6 +12206,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   and independence are unchanged. The polar wedges and their remedy were the HPX plan's before its run 2, now credited.
   The word is an example of R1738, not evidence for it: any grid of latitude and longitude parts a direction so. The
   error was Claude's. No ruling, no new number (R1698).
+- **R1739 recorded** (22 Dec 2026; Tom: "Record the ruling"). A read's pair is a home, the facing's, and what lies
+  across it, a place in the other members' relation space, open with three. The stage prefers neither. What gives a
+  read its facing or its across is not known.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
