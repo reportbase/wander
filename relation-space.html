@@ -226,8 +226,8 @@ header { display: flex; align-items: center; justify-content: space-between; gap
     // The portion shown, magnified: the density over it, cut into the K places. The slices differ in width, narrow
     // where the map is dense and wide where it is thin, and every one holds the same weight.
     var BX = function (u) { return x0 + (x1 - x0) * (u - ga) / Math.max(1e-15, gb - ga); };
-    // The paint is even, one whole at every place and only a's part to b's changing, so it is a band of one height; the
-    // density is the map's and not the paint's, a line above the band with no colour under it (Tom, 22 Dec 2026).
+    // The places are even, each one whole, and its ratio of a to b is which place it is, so they are a band of one height;
+    // the density is the map's and not the places', a line above the band with no colour under it (Tom, 22 Dec 2026).
     var band = 30, yD = yBB - band - 5, BY = function (v) { return yD - (yD - yBT) * v / 2; };
     var fa = X(ga), fb = X(gb), fw = Math.max(4, fb - fa), fx = clamp((fa + fb) / 2 - fw / 2, x0, x1 - fw);
     s.push('<path d="M' + fx.toFixed(1) + ',' + (yNm + 5) + 'L' + x0 + ',' + (yBT - 6) + 'L' + x1 + ',' + (yBT - 6) + 'L' + (fx + fw).toFixed(1) + ',' + (yNm + 5) +
