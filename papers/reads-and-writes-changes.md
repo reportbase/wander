@@ -284,3 +284,8 @@ R1719), the Cauchy derived from the single vantage where it said the thumb; five
 is, what sets K, the orientation, the pair with or without a third, the join); its first paragraph split in four and
 its lines rewrapped. The opening no longer says the vantages share their numbers as owed (R1710) (Tom: "Update the
 Closing").*
+*22 December 2026: §15 broken up. Eleven passages that stood as single paragraphs of up to 880 words are cut into short
+ones with lead-ins, the longest now 238 words, and the eight longest give their result first; an opening paragraph says
+what the section holds and says once that no data settle the stage. The letter K is the capacity's alone (ERA's K is I,
+its purity s is p, HND's digits are n). The old text is kept word for word but for those letters and two repeats, so
+the section is some 700 words longer, not shorter (Tom: "Break up section 15").*

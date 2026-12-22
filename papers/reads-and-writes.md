@@ -2199,235 +2199,331 @@ chart cases, and the edge between a direction and an amount of turn never settle
 
 ## 15. The cycle, measured
 
+The runs here put the cycle to work, in five groups: when a write lands and what it takes (TCK, ZNO, DCH, QND, ERA,
+HND, SFT); what a pass holds and forgets (OBP); what a cycle keeps of a turn or a stream (KSC, SWN, and the beam's
+loops); streams and catalogues read by address, pairs and votes; and the cycle on whole numbers (GPD to EUC). Each long
+passage gives its result first. One thing is said here for all of them: no data settle the stage (R1695). Where slots
+are even in the writer's turn, as in QND, HND and SFT, that is the play's layout, and bears on nothing of the Cauchy's.
+
 **The central hypothesis** (R1320; Tom: "This is read write cycle is very elegant, so much so that it might be engine
 of reality. Just a hypothesis."). What happens in the world is reads and writes in turn: a read holds a relation space
 whole, a write is what it leaves, the next read is of the writes accumulated, and continuous laws are the cycle at its
 limit (R807, R1239). A hypothesis, the paper's central one, not a result. It fails where a write has no read behind it
-(R1319); a nucleus decaying is the open case (R1435). Its handle is the tick's bound (TCK): a finite tick turns the
-periapsis back by C(e)·(2πh/P)² an orbit (C = −1.81 at Mercury's eccentricity, −3.95 at ½), so Mercury puts any tick
-under 3·10⁻⁷ of its orbit (2.4 s) and the double pulsar under 0.05 s. Reads from the retarded place are excluded, and
-on the binary pulsars the aimed read fails too (π(4μ/M)(v/c)³ an orbit, 1.2·10⁸ times the double pulsar's allowance),
-so only the present read, Newton's, passes (R1503, R1506). One shared tick is the double vantage's (ENG, PEB); late
-reads at the speed of light break angular momentum by 4π(μ/M)(v_rel/c) an orbit, aimed reads lose only third order (RWC
-runs 3 and 4; Laplace 1805; in general relativity aberration is cancelled by velocity terms, Carlip 2000); a clock per
-pair keeps momentum exactly. Open: a first read, what sets a tick, whether the limit is reached. Its neighbours (cited
-from memory, to be checked): Heraclitus; Leibniz's monads (1714); Whitehead's *Process and Reality* (1929), the nearest
-("the many become one, and are increased by one"); Peirce; Zuse (1969), Fredkin and Wolfram (2002, 2020); Wheeler ("no
-elementary phenomenon is a phenomenon until it is a registered phenomenon"); Rovelli (1996); causal sets (Bombelli,
-Lee, Meyer and Sorkin 1987, "order plus number equals geometry"). What the series adds is the sort by a test, and the
-classical result wherever the cycle can be computed (R1229); unlike Rovelli's, no thing here reads (R1679).
+(R1319); a nucleus decaying is the open case (R1435).
 
-**The tick on a write that keeps** (ZNO). TCK's write adds an amount, a kick; the write of §5 keeps a slot (R1664). The
-two go to different limits as the tick shrinks, so "continuous laws are the cycle at its limit" holds for the first and
-not for the second. Exactly, on the smallest cases: the cycle that reads a height and adds to its rate (the leapfrog on
-x″ = −x) keeps x²(1 − h²/4) + v² at every tick h (a time here, TCK's letter) and its error falls by 4 a halving, the
-continuous turn at the limit; a turning pair composed 1,024 times with no write loses 0.7081 of home, the writer's cos²
-to 10⁻⁴¹, and with home kept at Born's weight 1/(1 + s²) every tick it loses 9.8·10⁻⁴, the loss halving with the tick:
-at the limit nothing happens (the quantum Zeno effect; Misra and Sudarshan 1977). On the hypothesis's open case, a
-decay, a keeping cycle at tick h reads the rate −ln P(h)/h off the play, P the play's survival when untouched. That
-rate is the same at every tick only when P is exponential (Cauchy's functional equation), which a Cauchy map in energy
-gives (by quadrature to 10⁻³⁸ at ticks from 10⁻³ to 30 lifetimes, in run 2; run 1's quadrature failed at the shortest
-tick and is recorded killed) and no map with a least energy can (Paley and Wiener 1934; Khalfin 1957). The map is
-paint, the play's (R1695). Given a threshold E^p and a cutoff Λ, the same map has three regimes: at short ticks the
-rate is h·ΔE², ΔE the spread (0.9999 of it at h = 0.01/Λ); then a plateau, Γ − ln|Z|²/h, Z the pole's residue (within
-0.2% at 1 to 10 lifetimes); and past a crossover t_L, 25 to 55 lifetimes on the four sets, a power law t^(−2(p+1)). To
-1% the tick does not matter only on a window, from 100·|ln|Z|²| lifetimes (3.5, 0.35 and 0.035 with the line 10, 100
-and 1,000 widths above the threshold) to a few lifetimes short of t_L, wider as the threshold recedes. Two predictions
-were killed there: ln|Z|² is negative at p = 3/2, where the cycle hastens the decay at every tick up to the crossover,
-by 4.75 times at its worst (the anti-Zeno effect; Kofman and Kurizki 2000); and the window's top lies 3.3 to 5.9
-lifetimes under t_L, not within 3, the pole and the background beating. The least tick that can write a certain bit is
-the stage's total in units of ħ/E, (π/2)·ħ/E (Margolus and Levitin 1998; held on 1,000 spectra), the corner at half of
-it. On measurements: one pair of a ¹⁷¹Yb⁺ ion's states kept a Ramsey contrast of 0.816 after 960 s (Wang et al. 2021,
-the points recovered from the figure's drawing), so keeping writes land on that pair no oftener than once in 4,715 s,
-9·10⁴ times the 0.05 s ceiling on the adding tick: one tick for both kinds of write is excluded, which the hypothesis
-does not ask for. And where the tick was turned by hand (Fischer, Gutiérrez-Medina and Raizen 2001: sodium atoms
-tunnelling out of an accelerated standing wave, the decay interrupted every 1 or 5 μs), the formula P_free(h)ⁿ, from
-the paper's own uninterrupted curve with nothing fitted, has the side right in every series whose interruption the
+**The tick's bound** (TCK) is the hypothesis's handle. A finite tick turns the periapsis back by C(e)·(2πh/P)² an orbit
+(C = −1.81 at Mercury's eccentricity, −3.95 at ½), so Mercury puts any tick under 3·10⁻⁷ of its orbit (2.4 s) and the
+double pulsar under 0.05 s. Reads from the retarded place are excluded, and on the binary pulsars the aimed read fails
+too (π(4μ/M)(v/c)³ an orbit, 1.2·10⁸ times the double pulsar's allowance), so only the present read, Newton's, passes
+(R1503, R1506). One shared tick is the double vantage's (ENG, PEB); late reads at the speed of light break angular
+momentum by 4π(μ/M)(v_rel/c) an orbit, aimed reads lose only third order (RWC runs 3 and 4; Laplace 1805; in general
+relativity aberration is cancelled by velocity terms, Carlip 2000); a clock per pair keeps momentum exactly. Open: a
+first read, what sets a tick, whether the limit is reached.
+
+**The hypothesis's neighbours** (cited from memory, to be checked): Heraclitus; Leibniz's monads (1714); Whitehead's
+*Process and Reality* (1929), the nearest ("the many become one, and are increased by one"); Peirce; Zuse (1969),
+Fredkin and Wolfram (2002, 2020); Wheeler ("no elementary phenomenon is a phenomenon until it is a registered
+phenomenon"); Rovelli (1996); causal sets (Bombelli, Lee, Meyer and Sorkin 1987, "order plus number equals geometry").
+What the series adds is the sort by a test, and the classical result wherever the cycle can be computed (R1229); unlike
+Rovelli's, no thing here reads (R1679).
+
+**The tick on a write that keeps** (ZNO). Two kinds of write have two limits. A write that adds an amount goes to a
+continuous law as the tick shrinks. A write that keeps a slot goes to nothing happening at all, and at any tick what it
+gives is a rate the tick sets. Nothing measured finds a tick.
+
+TCK's write adds an amount, a kick; the write of §5 keeps a slot (R1664). The two go to different limits as the tick
+shrinks, so "continuous laws are the cycle at its limit" holds for the first and not for the second.
+
+**The smallest cases,** exactly. The cycle that reads a height and adds to its rate (the leapfrog on x″ = −x) keeps
+x²(1 − h²/4) + v² at every tick h (a time here, TCK's letter) and its error falls by 4 a halving, the continuous turn
+at the limit; a turning pair composed 1,024 times with no write loses 0.7081 of home, the writer's cos² to 10⁻⁴¹, and
+with home kept at Born's weight 1/(1 + s²) every tick it loses 9.8·10⁻⁴, the loss halving with the tick: at the limit
+nothing happens (the quantum Zeno effect; Misra and Sudarshan 1977).
+
+**A decay.** On the hypothesis's open case, a decay, a keeping cycle at tick h reads the rate −ln P(h)/h off the play,
+P the play's survival when untouched. That rate is the same at every tick only when P is exponential (Cauchy's
+functional equation), which a Cauchy map in energy gives (by quadrature to 10⁻³⁸ at ticks from 10⁻³ to 30 lifetimes, in
+run 2; run 1's quadrature failed at the shortest tick and is recorded killed) and no map with a least energy can (Paley
+and Wiener 1934; Khalfin 1957). The map is paint, the play's (R1695).
+
+**Three regimes.** Given a threshold E^p and a cutoff Λ, the same map has three regimes: at short ticks the rate is
+h·ΔE², ΔE the spread (0.9999 of it at h = 0.01/Λ); then a plateau, Γ − ln|Z|²/h, Z the pole's residue (within 0.2% at 1
+to 10 lifetimes); and past a crossover t_L, 25 to 55 lifetimes on the four sets, a power law t^(−2(p+1)). To 1% the
+tick does not matter only on a window, from 100·|ln|Z|²| lifetimes (3.5, 0.35 and 0.035 with the line 10, 100 and 1,000
+widths above the threshold) to a few lifetimes short of t_L, wider as the threshold recedes. Two predictions were
+killed there: ln|Z|² is negative at p = 3/2, where the cycle hastens the decay at every tick up to the crossover, by
+4.75 times at its worst (the anti-Zeno effect; Kofman and Kurizki 2000); and the window's top lies 3.3 to 5.9 lifetimes
+under t_L, not within 3, the pole and the background beating.
+
+**The least tick for a bit.** The least tick that can write a certain bit is the stage's total in units of ħ/E,
+(π/2)·ħ/E (Margolus and Levitin 1998; held on 1,000 spectra), the corner at half of it.
+
+**An ion that kept its contrast.** On measurements: one pair of a ¹⁷¹Yb⁺ ion's states kept a Ramsey contrast of 0.816
+after 960 s (Wang et al. 2021, the points recovered from the figure's drawing), so keeping writes land on that pair no
+oftener than once in 4,715 s, 9·10⁴ times the 0.05 s ceiling on the adding tick: one tick for both kinds of write is
+excluded, which the hypothesis does not ask for.
+
+**The tick turned by hand.** And where the tick was turned by hand (Fischer, Gutiérrez-Medina and Raizen 2001: sodium
+atoms tunnelling out of an accelerated standing wave, the decay interrupted every 1 or 5 μs), the formula P_free(h)ⁿ,
+from the paper's own uninterrupted curve with nothing fitted, has the side right in every series whose interruption the
 paper counts complete, slower at 1 μs and faster at 5 μs, and the size within 9% at 1 μs; the 5 μs series fall short of
 it by a share that grows with the ticks, 28% after four and up to 56%, outside the 15% band: killed. The plan's rule
 for the side, the rate at the tick against the late rate, was killed as well: late, the curve is |Z|²·e^(−Γt), and |Z|²
-is under 1 there. So a keeping cycle on a continuous stream gives no continuous law at any tick; it gives a rate set by
+is under 1 there.
+
+**What follows.** So a keeping cycle on a continuous stream gives no continuous law at any tick; it gives a rate set by
 the tick, and the exponential is the stream whose rate no tick changes. The tick costs ln|Z|² a tick on the plateau and
 everything at the limit. Nothing here finds a tick, or says whether a decay is written (R1435 stays open). Every piece
 is classical, a reproduction (R1598) with four clauses killed; the reading, two kinds of write with two limits, is ours
 and was not searched for.
 
-**When a write lands, and how much of one** (DCH). ZNO found no tick, and a pair that turned about 10¹³ times with at
-most a fifth of a keeping write landed: a pair's own turning does not write. The hypothesis says what does, a write
-records a read (R1319), and physics has measured it as decoherence: a pair (one thing on two paths) is met by a third
-party, which leaves in one of two states by the path it met. Those two states are anchored and turned, a and b
-themselves (R1693): a is their overlap, s = b/a. With the third party not looked at, the pair's contrast is multiplied
-by a = 1/√(1 + s²), and a² is the density at that slope, Born's weight (R1558); what the third party alone can tell of
-the path is b, so the contrast and the knowledge lie on the arc (Englert 1996); meetings compose as products. Exactly,
-in fractions at twelve Pythagorean slopes and on the joint state built to ten meetings: for the pair, a meeting of
-overlap a is a whole write landing with chance 1 − a; at the corner 0.7071 of the contrast is kept and the best K = 2
-read of the third party holds 0.3991 bits (Helstrom 1976); at home both go by s², 1/ln 2 = 1.4427 bits for each unit of
-contrast lost; and the record's bits do not add (64 meetings at s = 1/8 hold 0.520 bits, not 0.712). For a photon
-scattered the overlap is the characteristic function of its kick at the paths' separation (Stern, Aharonov and Imry
-1990), g(x) = (3/2)[sin x/x + cos x/x² − sin x/x³] for the dipole's pattern, x the separation in the photon's unit. So
-the one event is both of ZNO's writes: an amount added to the thing, and a slot kept, in part, on its two paths (10⁶
-seeded kicks: the mean turned relation is e^(ix)g(x) within 1.2 standard errors, the kick's variance (2/5)k₀²). A kick
-with a variance starts level, 1 − x²/5; Cauchy kicks would give e^(−γd), the first power, and are the one case where n
-kicks at d equal one at nd. On measurements, the points recovered from the e-prints' figure files, which are drawings:
-sodium atoms scattering photons in an interferometer (Kokorowski et al. 2001) lose contrast as exp(−½κ′²d²) with κ′
-within 5.6% of the value worked from the paper's stated photon numbers, nothing fitted, and the power of d fitted to
-the points is 1.89 ± 0.10 and 1.99 ± 0.11: the level start, not the first power. The single photon's curve in the file
-touches zero at d/λ = 0.4369 (g's first zero is 0.4367). With about one photon scattered, the contrast far apart
-settles at 0.289, the share that met none. A whole write for every photon misses the points nearer than 0.3λ by 0.32 to
-0.47 in contrast, where the partial write, one number fitted a series, is within 0.02 to 0.03. C₇₀ molecules in methane
-(Hornberger et al. 2003) lose visibility as the chance of no collision, a line in ln V against pressure over 2.9 mean
-collisions, at p₀ = 0.810·10⁻⁶ mbar, 15% under the paper's formula as worked here. Three predictions were killed, each
-on a size the plan set for the apparatus and not for the meeting. The contrast against photon number at d/λ = 0.06
-falls below the plan's envelope past seven photons (5 of 8 points inside): the plan's form for the detector's
-acceptance flattens too much there. The photon numbers' spread fitted on the few-photon series is σ_n²/n̄ = 0.12 to
-0.73, narrower than Poisson's and under the plan's band at two series of four, and one series scatters past its
-allowance (19 of 26 points). And the decoherence pressures of nine gases are 0.50 to 0.86 of the bare formula's, 6 of 9
-within 30%, the paper's own plotted theory standing at 0.80 to 0.85 of it. The ratios of the rates for each photon
-between separations held (4.05 and 7.26). So on these measurements a write lands at a meeting, by the count of meetings
-and on no tick; its size is 1 − a, a share set by the slope at which the third party is left; and it starts level
-because the kick has a variance. ZNO's ion, read so, had at most 0.204 of a whole write's worth land in 960 s, over
-every meeting in that time. Every piece is decoherence theory (Joos and Zeh 1985; Zurek 1991), a reproduction (R1598)
-with three predictions killed. Nothing here says whether a record never read is a write (Chapman et al. 1995 regained
-the contrast by selecting on the photon), and R1435 stays open. The reading is ours and was not searched for.
+**When a write lands, and how much of one** (DCH). A write lands at a meeting, on no tick, and it is mostly a part of
+one: its size is set by how far the third party met is turned. On measured atoms and molecules the contrast is lost by
+the count of meetings, and the loss starts level. Three predictions were killed, on the apparatus and not on the
+meeting.
 
-**One write by many reads** (QND). DCH measured what a pair loses at a meeting and never which slot was kept. §5 says a
-write of K slots can be held whole or synthesized from reads at K = 2, and a measured play does the second (Guerlin et
-al. 2007). A field of a few photons stands in one of eight slots. Atoms cross it one at a time; each leaves at a
-half-slope s from a pivot, set by the slot, and is read at K = 2 with the density 1/(1 + s²) as its chance. Exactly:
-two slots at half-slopes s and t from the pivot give records of overlap (1 + |s||t|)/√((1 + s²)(1 + t²)), the overlap a
-of the two slopes' sizes subtracted by tangent addition. So a read holds a slope's size from its pivot and not its
-side: a slot and its mirror image in the pivot are not told apart, and with one pivot the eight slots are five classes
-however many reads (2.25 of log₂ 5 = 2.32 bits at 64 reads). The play moves the pivot (R1665); four pivots an eighth of
-a turn apart tell every two slots apart, neighbours at the pair's own overlap. No read tells two slots apart at less
-than their own overlap (Fuchs and Caves 1994): the loss DCH measured and the record's gain are two sides of one
-meeting, and the gain is never the faster. One read holds 0.45 bits at full contrast and c²/(4 ln 2) at small contrast
-c, the level start again; bits do not add (a cycle of four holds 1.40, not 1.80); and the chance that the kept slot is
-wrong falls, late, by the neighbours' overlap a read (0.0834 a read against 0.0792 at full contrast). From a flat
-start, 100,000 simulated sequences keep each slot as often as the paint weights it, within 1.9 standard errors. On the
-measurement, at the paper's stated numbers (contrast 0.674, a photon's turn 0.233π, four pivots in random order, 110
-atoms in 0.0256 s, the cavity's time 0.130 s, a mean of 3.82 photons, 2,000 sequences) and with nothing fitted: the
-eight peaks of the paper's histogram, read from its picture, are 0.043, 0.089, 0.142, 0.158, 0.145, 0.098, 0.058, 0.032
-against simulated 0.036, 0.089, 0.149, 0.163, 0.142, 0.100, 0.057, 0.032, all eight inside the band for 2,000
-sequences; the share of sequences that settle is 0.769 against the paper's 0.77; and the kept slots follow the paint as
-it stood at the middle of the reading (a mean of 3.46 against 3.82·e^(−T/2T_c) = 3.461, not blind, and the paper's own
-account). The stream wrote by itself, a photon lost, in half the sequences while it was read. A read there holds 0.176
-bits, so 3 bits need at least 17 reads and the play used 110; the record holds 1.14 bits at 10 reads and 2.74 at 110.
-The reads a write costs were tested only weakly (the paper's "after ~50 atoms" of two sequences against a simulated
-median of 49). Two predictions could not be tested: the paper draws the same slot read again and the stream's own steps
-down, and states no number for either. The paper names the other route itself, a photon's turn halved from read to
-read, "each atom providing a bit", the fewest atoms: that is the handover's route (§5), not taken there and not tested
-here. The eight slots are even in the writer's turn, the play's layout, so nothing here bears on the Cauchy's slots.
-Every piece is the theory of repeated measurement (Brune et al. 1990; Bauer and Bernard 2011), a reproduction (R1598)
-with nothing killed; the plan's first clause on the two routes was misstated and is recorded so. The reading, one route
-of a write by two on a measured play, is ours and was not searched for.
+ZNO found no tick, and a pair that turned about 10¹³ times with at most a fifth of a keeping write landed: a pair's own
+turning does not write. The hypothesis says what does, a write records a read (R1319), and physics has measured it as
+decoherence: a pair (one thing on two paths) is met by a third party, which leaves in one of two states by the path it
+met. Those two states are anchored and turned, a and b themselves (R1693): a is their overlap, s = b/a. With the third
+party not looked at, the pair's contrast is multiplied by a = 1/√(1 + s²), and a² is the density at that slope, Born's
+weight (R1558); what the third party alone can tell of the path is b, so the contrast and the knowledge lie on the arc
+(Englert 1996); meetings compose as products.
 
-**What a later read sorts** (ERA). DCH closed on a record never read and QND on one write by many reads. Between them
-stands what the eraser experiments ask (Scully and Drühl 1982): a pair is met by a third party at overlap a, and the
-third party is read later, at K = 2. Let the third party's two states stand either side of their midline at the
-half-slope tφ, so a = (1 − tφ²)/(1 + tφ²) and D = 2tφ/(1 + tφ²), and let the read's pivot stand at slope τ from the
-midline, with c = (1 − τ²)/(1 + τ²) and w = 2τ/(1 + τ²). Exactly, in fractions, with no root: the read sorts the pair
-into two halves, each on the arc, with contrast (1 − t²)/(1 + t²) and lean 2t/(1 + t²) at t = tφ·τ, the product of the
-meeting's half-slope and the pivot's; the second half is the first at the pivot −1/τ. The halves' contrasts are a ⊞ c
-and a ⊟ c, where x ⊞ y = (x + y)/(1 + xy), in shares (1 ± c·a)/2, and their signed sum by share is a at every pivot: no
-later read moves the pair as DCH left it, wherever the pivot stands. The meeting is the loss; the later read sorts. One
-read tells K = D·w of the way and gives back E = max(|c|, a) of the contrast, and E² + K² = 1 only at the midline
-(nothing told, everything given back, as two halves half a period apart), at the corner pivot (D told, nothing given
-back) or when a = 0; between them it falls short by a²w² or D²c² (Englert 1996; Björk and Karlsson 1998; Englert and
-Bergou 2000). A third party of purity s is sorted as well as a pure one: the pair's contrast is V_u = s·a, K = s·D·w,
-the halves V_u ⊞ c and V_u ⊟ c, at full contrast at the midline for every s, s = 0 included, where the third party
-tells nothing of the way at any pivot. A record met again, by a fourth party at overlap G on the third's corner slots,
-gives back less: G multiplies the pivot's c, and once G ≤ a no read of the third party alone gives anything back. On
-the measurements, the points taken from the e-prints' own figure files as coordinates, every predicted contrast times
-the empty interferometer's stated 0.98, and nothing fitted but the chart of one figure (its axis's origin and sense).
-Schwindt, Kwiat and Englert (1999), one photon with its polarization the third party: the unread pair's contrast
-follows 0.98·a and K at the corner pivot follows D (rms 0.004 and 0.001, within the 1° allowed on a plate's setting);
-at purity 0.65, V follows 0.98·s·a and K follows s·D (0.010, 0.017); with the third party fully mixed K and V stay
-under 0.052; and one half's contrast, as the pivot is moved, follows |V_u ⊞ c| in four series of 80 points (rms 0.005
-to 0.012), the settings of no contrast read at −15.67 and +60.70 on the figure's axis against −15.68 and +60.68, the
-fully mixed series at 0.981 and 0.975 at its midline and across it. Ma et al. (2013), the third party a second photon
-read far away: ten points on the arc scaled by the authors' own factors, none farther from it than one of its own bars.
-Two predictions were killed. With no setting used, K at the pivot τ = tφ was to be the square of K at the corner pivot;
-it sits under the square at five of seven settings (by 0.018 to 0.052, rms 0.034 against a band of 0.030, past the
-points' own bars at three). A pivot 2° to 4° off the stated one, a writer's angle, would account for it; that was
-worked after the verdict and is not established. And the plan's sentence on the second half had the wrong sign turned
-(the lean's turns, not the contrast's). A record met again and the signed sum were not measured. Every piece is the
-theory of which-way marking and erasure, a reproduction (R1598); that erasure sorts and destroys nothing is the
-authors' own account (Schwindt et al.: it "sorts the photons into sub-ensembles", and their mixed case is "non-erasing
-quantum erasure"). The series' part is the statement in slopes, the halves at the product of two half-slopes and an
-eraser a pivot at the midline; it was not searched for. The unsorted pair is the same whether or not the third party is
-ever read, so nothing measured on the pair alone says whether a record never read is a write, and R1435 stays open.
+**The arithmetic.** Exactly, in fractions at twelve Pythagorean slopes and on the joint state built to ten meetings:
+for the pair, a meeting of overlap a is a whole write landing with chance 1 − a; at the corner 0.7071 of the contrast
+is kept and the best K = 2 read of the third party holds 0.3991 bits (Helstrom 1976); at home both go by s², 1/ln 2 =
+1.4427 bits for each unit of contrast lost; and the record's bits do not add (64 meetings at s = 1/8 hold 0.520 bits,
+not 0.712).
 
-**The handover's route, measured** (HND). QND measured one of §4's two ways reads are synthesized into a write, the
-pivot moved, and the paper it read names the other. Higgins, Berry, Bartlett, Wiseman and Pryde (2007) take it: a
-photon, a pair on two ways, is sent p times through an unknown turn and read at K = 2, p halved from stage to stage,
-with a feedback set by the earlier outcomes (Kitaev's algorithm at one read a stage). In slopes: a read at K = 2 has
-the density 1/(1 + t²) at the half-slope t of the stretched turn; the passes doubled is t ↦ t ⊕ t, the handover on the
-focused slot (§5), the paint moved; the feedback is t ⊖ f, the pivot moved. Both ways stand in one scheme, each with
-its part. A slope read by its sign is certain everywhere, so §5's digits come first digit first with no pivot moved. A
-share is certain only at home and at the horizon. With the paint on an edge of L = 2^(K+1) slots even in the writer's
-turn, the most stretched read stands at home or at the horizon and holds the last digit; with the pivot moved by the
-digits kept, so does every later read: K + 1 reads, K + 1 bits, exactly, on every edge to L = 1024. With no pivot moved
-the same reads hold 1.5 bits of 2 and 3.28 of 6, and first digit first holds no more with the best pivot at each read.
-Off an edge, with the paint a leftover half-slope u from it, the chance that the edge's slot is kept is the product of
-the densities along the handover's orbit, Π 1/(1 + u_j²) with u_(j+1) = u_j ⊕ u_j, equal in fractions to U²(1 +
-u²)/(L²u²(1 + U²)), U the orbit's last (Fejér's kernel in the writer's chart). Over paint even in the turn the
-sharpness, the mean of (1 − u²)/(1 + u²), is exactly N/(N + 1), N = L − 1 the passes, so Holevo's variance is (2N +
-1)/N², the paper's 2/N + 1/N²: the pair (N, √(2N + 1)) on the hypotenuse N + 1, the deviation a leftover slope (R1697).
-The leftover parts the two measures. The nearest edge is kept in 0.7737 of the records, and the median of |u| falls as
-1/L (0.2705 of a slot's width), the limit's scaling, from the first; the mean of |u| falls as (ln L)/L; the mean of u²
-does not fall at all, 1 exactly at every L; and the double vantage's capped mean, of u²/(1 + u²), is 1/(2L) exactly,
-which falls only as N single reads' does. The tail is an inverse square, L·P(|u| > 1) → 1/π. So one read a digit has
-the limit's median and not its mean: simulated, its median stays at 0.54π/N while its deviation grows past it as √N
-(10.1π/N at N = 511), all but 0.4% of the capped squared slope beyond the 90% point; with six reads a digit the
-deviation settles at 1.56π/N (simulated at N = 3,066) and the median at 1.01π/N, nearly twice the single read's. The
-repeats buy the mean and cost the median. The record of K + 1 single reads holds K + 1 − 1.22 bits about the slot, 0.88
-of a bit a read at L = 1024, where QND's reads held 0.176 (0.45 at full contrast). On the measurement, Fig. 4's points
-taken from its file as coordinates, each against a band from simulated whole samples of 1,000 estimates (R1668) running
-from full contrast to the lowest the paper states, nothing fitted: all sixteen points drawn lie in their bands, and in
-the sharper bands that end at the paper's typical contrasts (two of the single-read series' six are off the figure's
-axis). Six reads a digit give 0.486, 0.209, 0.109, 0.0540, 0.0269, 0.0153 at N = 6 to 378, which is 0.93 to 1.84 times
-π/N, the last 1/√4,266 against the paper's stated 4,333. The slopes on logarithms are −0.845 (six reads a digit),
-−0.535 (N single reads) and −0.422 (one read a digit, four points), each in its band. The points lie within a tenth of
-the simulated medians at the typical contrasts, and the paper's own lines, drawn in the file, agree with the scheme as
-rebuilt from its words within 0.5%. Nothing was killed. The median and the 90% point were not measured: the paper draws
-deviations only. The slots are even in the writer's turn, the play's layout, so nothing here bears on the stage
-(R1695). Every piece is known: Kitaev's algorithm, the phase estimation of Cleve et al., Fejér's kernel, Holevo's
-variance, Berry and Wiseman's limit, and the authors' own remark that with one read a stage a confidence interval
-narrows as 2^(−K) while the deviation does not, for the "broad wings". A reproduction (R1598). The series' part is the
-statement in slopes: §4's two ways in one measured scheme, the chance of a slot as the product of the densities along
-the handover's orbit, the pair (N, √(2N + 1)), and the mean square that stays at 1; it was not searched for.
+**A photon's kick.** For a photon scattered the overlap is the characteristic function of its kick at the paths'
+separation (Stern, Aharonov and Imry 1990), g(x) = (3/2)[sin x/x + cos x/x² − sin x/x³] for the dipole's pattern, x the
+separation in the photon's unit. So the one event is both of ZNO's writes: an amount added to the thing, and a slot
+kept, in part, on its two paths (10⁶ seeded kicks: the mean turned relation is e^(ix)g(x) within 1.2 standard errors,
+the kick's variance (2/5)k₀²). A kick with a variance starts level, 1 − x²/5; Cauchy kicks would give e^(−γd), the
+first power, and are the one case where n kicks at d equal one at nd.
 
-**The kept slot off an edge, measured** (SFT). HND's product of the densities was arithmetic; its paper draws
-deviations only. A search for a measured spread of repeated estimates made with one read a digit found none in six
-papers, so the leftover's median, its 90% point and its tail stay unmeasured. What was found is the smallest case in
-which the product is not trivial. Martín-López, Laing, Lawson, Alvarez, Zhou and O'Brien (2012) find the order 3 of 4
-modulo 21 to two bits with one control photon used twice, by the semiclassical Fourier transform of Griffiths and Niu:
-the paint is at none, a third or two thirds of a turn, mixed evenly; the slots are four; a photon is sent through the
-turn doubled and read at K = 2, the last digit, and a second through the turn as it is, with the pivot moved a quarter
-turn if that digit was 1. Two paints of three are a third of a slot's width off an edge. There the leftover half-slopes
-from the four edges are √3, 2 − √3, −1/√3 and −(2 + √3), and the product of the densities along each orbit keeps the
-slots in 1/16, 3/8 + (3/16)√3, 3/16 and 3/8 − (3/16)√3, exactly: the nearest slot in 0.6998 of the records. Mixed over
-the paints the four outputs are 3/8, 1/4, 1/8, 1/4, the paper's ideal, and the compiled circuit's amplitudes give the
-same. The experiment then sets the pivot wrong on purpose. With the pivot off by a half-slope f the read parts in two:
-on the half of the records where the pair arrives whole its shares are the density 1/(1 + f²) and f²/(1 + f²), and on
-the other half they are a half each, whatever the pivot. Where the pair arrives whole its slot is kept in 1/(1 + f²) of
-the records, half of them at f = 1. On the measurement, the paper's Fig. 3 taken from its file as coordinates, against
-bands from simulated whole samples (R1668): the four outputs are 0.386, 0.243, 0.124, 0.247 on 121 counts, each within
-0.011 of the product's shares where the bands are a tenth wide; the first digit is 0 in 0.510; over sixteen pivots,
-about 400 counts each, the share where the pair arrives whole follows the density's shape with an rms of 0.025 (band
-0.050) at a contrast of 0.986, and where it does not it holds at a half, its fitted part along the pivot 0.007 (band
-0.041). Nothing was killed. Three things are said plainly. The figure's two panels are one series and its complement to
-a half, so the complement predicted was the figure's construction and tested nothing. The settings are a fourteenth of
-a turn apart on the figure's axis, not the sixteenth the plan assumed, and the points' own period is nearer a
-fifteenth; at a fifteenth the fringe's zero would stand half a setting from the pivot called correct. And the paper's
-stated 91.6% for these panels is 0.977 from the figure by the paper's own measure. Monz et al. (2016), 15 factored to
-three digits with the paints on edges of eight slots, is reported beside it: 0.90 to 0.97 of the records on the orbit's
-slots, where the arithmetic has every read at home or at the horizon. The slots are even in the writer's turn, the
-play's layout, so nothing here bears on the stage (R1695). Every piece is known: Shor's order finding, the
-semiclassical Fourier transform, the iterative order finding of Parker and Plenio and of Mosca and Ekert, Fejér's
-kernel, and the authors' own ideal curves. A reproduction (R1598). The series' part is the statement in slopes: the
-four shares as products of densities along the handover's orbit, and the read against the pivot as the density from
-home to the horizon, with the corner where the pair does not arrive whole.
+**Atoms scattering photons.** On measurements, the points recovered from the e-prints' figure files, which are
+drawings: sodium atoms scattering photons in an interferometer (Kokorowski et al. 2001) lose contrast as exp(−½κ′²d²)
+with κ′ within 5.6% of the value worked from the paper's stated photon numbers, nothing fitted, and the power of d
+fitted to the points is 1.89 ± 0.10 and 1.99 ± 0.11: the level start, not the first power. The single photon's curve in
+the file touches zero at d/λ = 0.4369 (g's first zero is 0.4367). With about one photon scattered, the contrast far
+apart settles at 0.289, the share that met none. A whole write for every photon misses the points nearer than 0.3λ by
+0.32 to 0.47 in contrast, where the partial write, one number fitted a series, is within 0.02 to 0.03.
+
+**Molecules in a gas.** C₇₀ molecules in methane (Hornberger et al. 2003) lose visibility as the chance of no
+collision, a line in ln V against pressure over 2.9 mean collisions, at p₀ = 0.810·10⁻⁶ mbar, 15% under the paper's
+formula as worked here.
+
+**What was killed.** Three predictions were killed, each on a size the plan set for the apparatus and not for the
+meeting. The contrast against photon number at d/λ = 0.06 falls below the plan's envelope past seven photons (5 of 8
+points inside): the plan's form for the detector's acceptance flattens too much there. The photon numbers' spread
+fitted on the few-photon series is σ_n²/n̄ = 0.12 to 0.73, narrower than Poisson's and under the plan's band at two
+series of four, and one series scatters past its allowance (19 of 26 points). And the decoherence pressures of nine
+gases are 0.50 to 0.86 of the bare formula's, 6 of 9 within 30%, the paper's own plotted theory standing at 0.80 to
+0.85 of it. The ratios of the rates for each photon between separations held (4.05 and 7.26).
+
+**What follows.** So on these measurements a write lands at a meeting, by the count of meetings and on no tick; its
+size is 1 − a, a share set by the slope at which the third party is left; and it starts level because the kick has a
+variance. ZNO's ion, read so, had at most 0.204 of a whole write's worth land in 960 s, over every meeting in that
+time. Every piece is decoherence theory (Joos and Zeh 1985; Zurek 1991), a reproduction (R1598) with three predictions
+killed. Nothing here says whether a record never read is a write (Chapman et al. 1995 regained the contrast by
+selecting on the photon), and R1435 stays open. The reading is ours and was not searched for.
+
+**One write by many reads** (QND). A write of one slot in eight was synthesized from 110 reads holding 0.176 bits each,
+the pivot moved between them, and it came out as the arithmetic says with nothing fitted. Nothing was killed.
+
+DCH measured what a pair loses at a meeting and never which slot was kept. §5 says a write of K slots can be held whole
+or synthesized from reads at K = 2, and a measured play does the second (Guerlin et al. 2007). A field of a few photons
+stands in one of eight slots. Atoms cross it one at a time; each leaves at a half-slope s from a pivot, set by the
+slot, and is read at K = 2 with the density 1/(1 + s²) as its chance.
+
+**The arithmetic.** Exactly: two slots at half-slopes s and t from the pivot give records of overlap (1 +
+|s||t|)/√((1 + s²)(1 + t²)), the overlap a of the two slopes' sizes subtracted by tangent addition. So a read holds a
+slope's size from its pivot and not its side: a slot and its mirror image in the pivot are not told apart, and with one
+pivot the eight slots are five classes however many reads (2.25 of log₂ 5 = 2.32 bits at 64 reads). The play moves the
+pivot (R1665); four pivots an eighth of a turn apart tell every two slots apart, neighbours at the pair's own overlap.
+No read tells two slots apart at less than their own overlap (Fuchs and Caves 1994): the loss DCH measured and the
+record's gain are two sides of one meeting, and the gain is never the faster.
+
+**What a read holds.** One read holds 0.45 bits at full contrast and c²/(4 ln 2) at small contrast c, the level start
+again; bits do not add (a cycle of four holds 1.40, not 1.80); and the chance that the kept slot is wrong falls, late,
+by the neighbours' overlap a read (0.0834 a read against 0.0792 at full contrast). From a flat start, 100,000 simulated
+sequences keep each slot as often as the paint weights it, within 1.9 standard errors.
+
+**The field measured.** On the measurement, at the paper's stated numbers (contrast 0.674, a photon's turn 0.233π, four
+pivots in random order, 110 atoms in 0.0256 s, the cavity's time 0.130 s, a mean of 3.82 photons, 2,000 sequences) and
+with nothing fitted: the eight peaks of the paper's histogram, read from its picture, are 0.043, 0.089, 0.142, 0.158,
+0.145, 0.098, 0.058, 0.032 against simulated 0.036, 0.089, 0.149, 0.163, 0.142, 0.100, 0.057, 0.032, all eight inside
+the band for 2,000 sequences; the share of sequences that settle is 0.769 against the paper's 0.77; and the kept slots
+follow the paint as it stood at the middle of the reading (a mean of 3.46 against 3.82·e^(−T/2T_c) = 3.461, not blind,
+and the paper's own account). The stream wrote by itself, a photon lost, in half the sequences while it was read.
+
+**What the write cost.** A read there holds 0.176 bits, so 3 bits need at least 17 reads and the play used 110; the
+record holds 1.14 bits at 10 reads and 2.74 at 110. The reads a write costs were tested only weakly (the paper's "after
+~50 atoms" of two sequences against a simulated median of 49). Two predictions could not be tested: the paper draws the
+same slot read again and the stream's own steps down, and states no number for either.
+
+**The route not taken.** The paper names the other route itself, a photon's turn halved from read to read, "each atom
+providing a bit", the fewest atoms: that is the handover's route (§5), not taken there and not tested here.
+
+**What is known.** Every piece is the theory of repeated measurement (Brune et al. 1990; Bauer and Bernard 2011), a
+reproduction (R1598) with nothing killed; the plan's first clause on the two routes was misstated and is recorded so.
+The reading, one route of a write by two on a measured play, is ours and was not searched for.
+
+**What a later read sorts** (ERA). A read of the third party afterwards sorts the pair and moves nothing: each half
+stands on the arc again, and the pair unsorted is as the meeting left it, whatever is read later. On two experiments
+the halves follow the rule. Two predictions were killed.
+
+DCH closed on a record never read and QND on one write by many reads. Between them stands what the eraser experiments
+ask (Scully and Drühl 1982): a pair is met by a third party at overlap a, and the third party is read later, at K = 2.
+Let the third party's two states stand either side of their midline at the half-slope tφ, so a = (1 − tφ²)/(1 + tφ²)
+and D = 2tφ/(1 + tφ²), and let the read's pivot stand at slope τ from the midline, with c = (1 − τ²)/(1 + τ²) and w =
+2τ/(1 + τ²).
+
+**The arithmetic.** Exactly, in fractions, with no root: the read sorts the pair into two halves, each on the arc, with
+contrast (1 − t²)/(1 + t²) and lean 2t/(1 + t²) at t = tφ·τ, the product of the meeting's half-slope and the pivot's;
+the second half is the first at the pivot −1/τ. The halves' contrasts are a ⊞ c and a ⊟ c, where x ⊞ y = (x + y)/(1 +
+xy), in shares (1 ± c·a)/2, and their signed sum by share is a at every pivot: no later read moves the pair as DCH left
+it, wherever the pivot stands. The meeting is the loss; the later read sorts.
+
+**What one read tells and gives back.** One read tells I = D·w of the way (the papers' K, a letter kept here for the
+capacity) and gives back E = max(|c|, a) of the contrast, and E² + I² = 1 only at the midline (nothing told, everything
+given back, as two halves half a period apart), at the corner pivot (D told, nothing given back) or when a = 0; between
+them it falls short by a²w² or D²c² (Englert 1996; Björk and Karlsson 1998; Englert and Bergou 2000).
+
+**A mixed third party, and a fourth.** A third party of purity p is sorted as well as a pure one: the pair's contrast
+is V_u = p·a, I = p·D·w, the halves V_u ⊞ c and V_u ⊟ c, at full contrast at the midline for every p, p = 0 included,
+where the third party tells nothing of the way at any pivot. A record met again, by a fourth party at overlap G on the
+third's corner slots, gives back less: G multiplies the pivot's c, and once G ≤ a no read of the third party alone
+gives anything back.
+
+**One photon and its polarization.** On the measurements, the points taken from the e-prints' own figure files as
+coordinates, every predicted contrast times the empty interferometer's stated 0.98, and nothing fitted but the chart of
+one figure (its axis's origin and sense). Schwindt, Kwiat and Englert (1999), one photon with its polarization the
+third party: the unread pair's contrast follows 0.98·a and I at the corner pivot follows D (rms 0.004 and 0.001, within
+the 1° allowed on a plate's setting); at purity 0.65, V follows 0.98·p·a and I follows p·D (0.010, 0.017); with the
+third party fully mixed I and V stay under 0.052; and one half's contrast, as the pivot is moved, follows |V_u ⊞ c| in
+four series of 80 points (rms 0.005 to 0.012), the settings of no contrast read at −15.67 and +60.70 on the figure's
+axis against −15.68 and +60.68, the fully mixed series at 0.981 and 0.975 at its midline and across it.
+
+**A third party read far away.** Ma et al. (2013), the third party a second photon read far away: ten points on the arc
+scaled by the authors' own factors, none farther from it than one of its own bars.
+
+**What was killed.** Two predictions were killed. With no setting used, I at the pivot τ = tφ was to be the square of I
+at the corner pivot; it sits under the square at five of seven settings (by 0.018 to 0.052, rms 0.034 against a band of
+0.030, past the points' own bars at three). A pivot 2° to 4° off the stated one, a writer's angle, would account for
+it; that was worked after the verdict and is not established. And the plan's sentence on the second half had the wrong
+sign turned (the lean's turns, not the contrast's). A record met again and the signed sum were not measured.
+
+**What is known.** Every piece is the theory of which-way marking and erasure, a reproduction (R1598); that erasure
+sorts and destroys nothing is the authors' own account (Schwindt et al.: it "sorts the photons into sub-ensembles", and
+their mixed case is "non-erasing quantum erasure"). The series' part is the statement in slopes, the halves at the
+product of two half-slopes and an eraser a pivot at the midline; it was not searched for.
+
+**What follows.** The unsorted pair is the same whether or not the third party is ever read, so nothing measured on the
+pair alone says whether a record never read is a write, and R1435 stays open.
+
+**The handover's route, measured** (HND). On the handover's route a read holds a digit. With the paint on an edge the
+slot is kept exactly; off an edge the chance is the product of the densities along the handover's orbit. One read a
+digit then has the limit's median and not its mean, and repeats buy the mean at the median's cost. Every point drawn
+lies in its band; nothing was killed.
+
+QND measured one of §4's two ways reads are synthesized into a write, the pivot moved, and the paper it read names the
+other. Higgins, Berry, Bartlett, Wiseman and Pryde (2007) take it: a photon, a pair on two ways, is sent p times
+through an unknown turn and read at K = 2, p halved from stage to stage, with a feedback set by the earlier outcomes
+(Kitaev's algorithm at one read a stage).
+
+**Both ways in one scheme.** In slopes: a read at K = 2 has the density 1/(1 + t²) at the half-slope t of the stretched
+turn; the passes doubled is t ↦ t ⊕ t, the handover on the focused slot (§5), the paint moved; the feedback is t ⊖ f,
+the pivot moved. Both ways stand in one scheme, each with its part. A slope read by its sign is certain everywhere, so
+§5's digits come first digit first with no pivot moved. A share is certain only at home and at the horizon. With the
+paint on an edge of L = 2^n slots even in the writer's turn, the most stretched read stands at home or at the horizon
+and holds the last digit; with the pivot moved by the digits kept, so does every later read: n reads, n bits, exactly,
+on every edge to L = 1024. With no pivot moved the same reads hold 1.5 bits of 2 and 3.28 of 6, and first digit first
+holds no more with the best pivot at each read.
+
+**The chance of a slot.** Off an edge, with the paint a leftover half-slope u from it, the chance that the edge's slot
+is kept is the product of the densities along the handover's orbit, Π 1/(1 + u_j²) with u_(j+1) = u_j ⊕ u_j, equal in
+fractions to U²(1 + u²)/(L²u²(1 + U²)), U the orbit's last (Fejér's kernel in the writer's chart). Over paint even in
+the turn the sharpness, the mean of (1 − u²)/(1 + u²), is exactly N/(N + 1), N = L − 1 the passes, so Holevo's variance
+is (2N + 1)/N², the paper's 2/N + 1/N²: the pair (N, √(2N + 1)) on the hypotenuse N + 1, the deviation a leftover slope
+(R1697).
+
+**Median and mean.** The leftover parts the two measures. The nearest edge is kept in 0.7737 of the records, and the
+median of |u| falls as 1/L (0.2705 of a slot's width), the limit's scaling, from the first; the mean of |u| falls as
+(ln L)/L; the mean of u² does not fall at all, 1 exactly at every L; and the double vantage's capped mean, of u²/(1 +
+u²), is 1/(2L) exactly, which falls only as N single reads' does. The tail is an inverse square, L·P(|u| > 1) → 1/π. So
+one read a digit has the limit's median and not its mean: simulated, its median stays at 0.54π/N while its deviation
+grows past it as √N (10.1π/N at N = 511), all but 0.4% of the capped squared slope beyond the 90% point; with six reads
+a digit the deviation settles at 1.56π/N (simulated at N = 3,066) and the median at 1.01π/N, nearly twice the single
+read's. The repeats buy the mean and cost the median.
+
+**What the record holds.** The record of n single reads holds n − 1.22 bits about the slot, 0.88 of a bit a read at L =
+1024, where QND's reads held 0.176 (0.45 at full contrast).
+
+**The deviations measured.** On the measurement, Fig. 4's points taken from its file as coordinates, each against a
+band from simulated whole samples of 1,000 estimates (R1668) running from full contrast to the lowest the paper states,
+nothing fitted: all sixteen points drawn lie in their bands, and in the sharper bands that end at the paper's typical
+contrasts (two of the single-read series' six are off the figure's axis). Six reads a digit give 0.486, 0.209, 0.109,
+0.0540, 0.0269, 0.0153 at N = 6 to 378, which is 0.93 to 1.84 times π/N, the last 1/√4,266 against the paper's stated
+4,333. The slopes on logarithms are −0.845 (six reads a digit), −0.535 (N single reads) and −0.422 (one read a digit,
+four points), each in its band. The points lie within a tenth of the simulated medians at the typical contrasts, and
+the paper's own lines, drawn in the file, agree with the scheme as rebuilt from its words within 0.5%. Nothing was
+killed. The median and the 90% point were not measured: the paper draws deviations only.
+
+**What is known.** Every piece is known: Kitaev's algorithm, the phase estimation of Cleve et al., Fejér's kernel,
+Holevo's variance, Berry and Wiseman's limit, and the authors' own remark that with one read a stage a confidence
+interval narrows as 2^(−n) while the deviation does not, for the "broad wings". A reproduction (R1598). The series'
+part is the statement in slopes: §4's two ways in one measured scheme, the chance of a slot as the product of the
+densities along the handover's orbit, the pair (N, √(2N + 1)), and the mean square that stays at 1; it was not searched
+for.
+
+**The kept slot off an edge, measured** (SFT). With the paint a third of a slot off an edge the four slots are kept in
+the shares the product of the densities gives, the nearest in 0.70 of the records, and the four outputs measured are
+within 0.011 of them. The pivot set wrong on purpose draws the density itself. Nothing was killed.
+
+HND's product of the densities was arithmetic; its paper draws deviations only. A search for a measured spread of
+repeated estimates made with one read a digit found none in six papers, so the leftover's median, its 90% point and its
+tail stay unmeasured.
+
+**The smallest case.** What was found is the smallest case in which the product is not trivial. Martín-López, Laing,
+Lawson, Alvarez, Zhou and O'Brien (2012) find the order 3 of 4 modulo 21 to two bits with one control photon used
+twice, by the semiclassical Fourier transform of Griffiths and Niu: the paint is at none, a third or two thirds of a
+turn, mixed evenly; the slots are four; a photon is sent through the turn doubled and read at K = 2, the last digit,
+and a second through the turn as it is, with the pivot moved a quarter turn if that digit was 1. Two paints of three
+are a third of a slot's width off an edge.
+
+**The shares.** There the leftover half-slopes from the four edges are √3, 2 − √3, −1/√3 and −(2 + √3), and the product
+of the densities along each orbit keeps the slots in 1/16, 3/8 + (3/16)√3, 3/16 and 3/8 − (3/16)√3, exactly: the
+nearest slot in 0.6998 of the records. Mixed over the paints the four outputs are 3/8, 1/4, 1/8, 1/4, the paper's
+ideal, and the compiled circuit's amplitudes give the same.
+
+**The pivot set wrong.** The experiment then sets the pivot wrong on purpose. With the pivot off by a half-slope f the
+read parts in two: on the half of the records where the pair arrives whole its shares are the density 1/(1 + f²) and
+f²/(1 + f²), and on the other half they are a half each, whatever the pivot. Where the pair arrives whole its slot is
+kept in 1/(1 + f²) of the records, half of them at f = 1.
+
+**The outputs measured.** On the measurement, the paper's Fig. 3 taken from its file as coordinates, against bands from
+simulated whole samples (R1668): the four outputs are 0.386, 0.243, 0.124, 0.247 on 121 counts, each within 0.011 of
+the product's shares where the bands are a tenth wide; the first digit is 0 in 0.510; over sixteen pivots, about 400
+counts each, the share where the pair arrives whole follows the density's shape with an rms of 0.025 (band 0.050) at a
+contrast of 0.986, and where it does not it holds at a half, its fitted part along the pivot 0.007 (band 0.041).
+Nothing was killed.
+
+**What the figure does not show.** Three things are said plainly. The figure's two panels are one series and its
+complement to a half, so the complement predicted was the figure's construction and tested nothing. The settings are a
+fourteenth of a turn apart on the figure's axis, not the sixteenth the plan assumed, and the points' own period is
+nearer a fifteenth; at a fifteenth the fringe's zero would stand half a setting from the pivot called correct. And the
+paper's stated 91.6% for these panels is 0.977 from the figure by the paper's own measure. Monz et al. (2016), 15
+factored to three digits with the paints on edges of eight slots, is reported beside it: 0.90 to 0.97 of the records on
+the orbit's slots, where the arithmetic has every read at home or at the horizon.
+
+**What is known.** Every piece is known: Shor's order finding, the semiclassical Fourier transform, the iterative order
+finding of Parker and Plenio and of Mosca and Ekert, Fejér's kernel, and the authors' own ideal curves. A reproduction
+(R1598). The series' part is the statement in slopes: the four shares as products of densities along the handover's
+orbit, and the read against the pivot as the density from home to the horizon, with the corner where the pair does not
+arrive whole.
 
 **One bit a pass** (OBP). The handover T has stretch T′(s) = 2(1 + T(s)²)/(1 + s²) on both branches, and (1/n)Σ ln T′ =
 ln 2 + [ln(1 + (Tⁿs)²) − ln(1 + s²)]/n: under the Cauchy the mean stretch is ln 2 exactly, one bit a pass
@@ -2495,17 +2591,21 @@ departure 1.76 sd.
 by √2 − 1 and reading against 1 (no difference on a million slopes); the handover is a zoom; BYS's two routes give one
 byte bit for bit. Carried on, the moved pivots give every value its exact equal-weight address, address order slope
 order: every LIGO and KiDS slope's 8-, 16- and 24-bit address exact, LIGO's slots filling as evenly as chance with
-every edge from K alone (PBY). Two streams addressed apart merge by address into their joint sort, bit for bit, lookups
-stepping out of the slot as predicted (3.140% against 3.150%), and edges taken from one stream's data double the
-other's shortfall where the stage's add none (PIW). 67 million LIGO slopes over 4.55 hours fill 65,536 slots as evenly
-as chance at every N from a million to the whole, Miller's shortfall to the percent, no edge moved, where an index with
-edges from the first million is 61 times as uneven (ENS run 3); on a leaning stream the shortfall floors at the paint's
-lean, the model's to 2.5%, and addresses stay exact: "what K geometry gives up on a leaning stream is balance, never
-place" (ENS run 4). Hipparcos-2 in Gaia DR3 at 2″: the same 1,850 pairs as a k-d tree on the sphere held whole, Gaia's
-published best neighbour for 99.73% (XMT). A word of K slots carries log₂ K less the paint's contrast with the stage,
-8.000 bits a byte of the turn's paint and 7.50 of Jeffreys's, 47 of 47 within tolerance (WRI), the miss lying at the
-two ends, the corner whole (DGT). Reproductions: a radix tree on the Cauchy's distribution, bucket merging,
-interpolation search, a gnomonic grid match.
+every edge from K alone (PBY).
+
+**Streams joined and streams at length.** Two streams addressed apart merge by address into their joint sort, bit for
+bit, lookups stepping out of the slot as predicted (3.140% against 3.150%), and edges taken from one stream's data
+double the other's shortfall where the stage's add none (PIW). 67 million LIGO slopes over 4.55 hours fill 65,536 slots
+as evenly as chance at every N from a million to the whole, Miller's shortfall to the percent, no edge moved, where an
+index with edges from the first million is 61 times as uneven (ENS run 3); on a leaning stream the shortfall floors at
+the paint's lean, the model's to 2.5%, and addresses stay exact: "what K geometry gives up on a leaning stream is
+balance, never place" (ENS run 4).
+
+**A catalogue matched, and a word weighed.** Hipparcos-2 in Gaia DR3 at 2″: the same 1,850 pairs as a k-d tree on the
+sphere held whole, Gaia's published best neighbour for 99.73% (XMT). A word of K slots carries log₂ K less the paint's
+contrast with the stage, 8.000 bits a byte of the turn's paint and 7.50 of Jeffreys's, 47 of 47 within tolerance (WRI),
+the miss lying at the two ends, the corner whole (DGT). Reproductions: a radix tree on the Cauchy's distribution,
+bucket merging, interpolation search, a gnomonic grid match.
 
 **Clusters, read as pairs.** A cluster's motion is a pair: the bearing scale-free, shared with the field; the speed's
 mode by parallax, the cluster's. The Pleiades: 96% of members at 83% purity, then with a second pivot at its parallax
@@ -2514,13 +2614,16 @@ on 37 clusters (BLC, runs 1 to 12): clusters and members reproduced (90% recover
 (purity not reproduced; lost where a second group shares the cone). The Hyades' convergent point from bearings alone,
 0.145° from the mean velocity's, every distance from one bridge (v_r) to 0.7% in the median, 46.32 against 46.43 km/s
 (HYC); by votes, one bit a star, no squares, 0.034° from the least-squares point, and with a tenth field stars 0.74°
-against 17.65° (CPV, both carried off at a quarter). Correlation from comparison bits with pivots at the ratio's
-quartiles: within 0.0038 of full resolution and 0.0006 of Van Vleck's one-bit correlator, no π (OBC). The Z's peak by
-votes, one bit an event: 90.758 against the Voigt fit's 90.765 GeV, the quartiles' half-width 1.698 against the blurred
-line's 1.719, both 0.43 under the PDG's (ZBW, 2,304 CMS dimuons). Cosmic rays: a dipole within 0.1 to 0.4σ of Rayleigh,
-variance ratio 0.80 to 0.83 against 8/π² = 0.811 (AUG); the spectral index within 1σ in three windows, the ankle at
-5.4σ, one read holding about ¾ of the information and six all of it, blind 3.296 against 3.31 (CRS); Λ 49.6 ± 4.0
-against 47.9 ± 2.9 g/cm² (XTL).
+against 17.65° (CPV, both carried off at a quarter).
+
+**One bit an event.** Correlation from comparison bits with pivots at the ratio's quartiles: within 0.0038 of full
+resolution and 0.0006 of Van Vleck's one-bit correlator, no π (OBC). The Z's peak by votes, one bit an event: 90.758
+against the Voigt fit's 90.765 GeV, the quartiles' half-width 1.698 against the blurred line's 1.719, both 0.43 under
+the PDG's (ZBW, 2,304 CMS dimuons).
+
+**Air showers.** Cosmic rays: a dipole within 0.1 to 0.4σ of Rayleigh, variance ratio 0.80 to 0.83 against 8/π² = 0.811
+(AUG); the spectral index within 1σ in three windows, the ankle at 5.4σ, one read holding about ¾ of the information
+and six all of it, blind 3.296 against 3.31 (CRS); Λ 49.6 ± 4.0 against 47.9 ± 2.9 g/cm² (XTL).
 
 **The beam, measured** (R1654). On the beam the reading is x = a − b = (1 − s)/(1 + s), the density over its travel
 1/(1 + x²); the next pick √2 − 1 after bit 0, 1 + √2 after bit 1; halving locks in O(log 1/ε) but follows no jump. A
@@ -2544,68 +2647,93 @@ Z[√2]'s 1.55376 against √ε = 1.55377 (RQF); Z[∛2]'s 2.7474 against ε^¾ 
 9.27 comparisons a two-bit digit (TRC). A reproduction of Hecke; the identification is the reason, not an instance, and
 it neither removes the premise nor says anything of observation.
 
-**The cutoff paints, the Cauchy culls** (HTS, HTT). A pair of whole numbers in lowest terms, b/a, is the direction of a
-point of the whole-number grid, its two components with the size removed, a and b themselves (R1692, R1693): the
-rational slopes are a discrete count, N points laid on the relation space. The Cauchy is the density map over it, K
-slots of equal weight from home to the horizon, fixed from K alone, and its purpose is to cull N into K: it is how the
-discrete meets the continuous (R1687). Counting the points needs a declared size, and the size sets how the paint falls
-on the map, never the map. Sized by the Euclidean norm (the Gaussian integers) the paint falls on the map's own edges,
-its quartiles tan(π/8) and tan(3π/8); sized by the sum (fractions up to a denominator) it leans to the ends, the sum
-share's 1/3 and 3; by the larger it leans to the corner, the line's 1/2 and 2: FWD's three laws, in integers, as three
-paints on one map, within 1.4·10⁻⁴ at N = 10⁴, the lean settling as 1/N, lowest terms changing nothing. Sized by the
-product, no norm, the counts have no total (the cutoff only caps the logarithms' sum, independent amounts under a lid)
-and the paint never settles: ln s spreads as ln N, the ray's dx/x, more of the count landing in the end slots as N
-grows, while the map's K slots still hold all of it; the paint's quartiles at finite N are ±(½ + c/ln N), the lattice's
-rows giving c = γ − ½ and lowest terms c = γ − ½ − ζ′(2)/ζ(2) (Dirichlet's hyperbola method; a guess from the area
-alone, a smooth stand-in for the count, was killed, this one held blind at N = 10⁸ to 2·10⁻⁵). What is the map's alone
-held without exception: the cull at K = 2, half the points each side of the corner, exactly, under all four sizes at
-every N. The four sizes are R1618's four ways two parts stand against a whole, now as four paints on one map. A
-reproduction (Peyre 1995; Franel and Landau 1924); the four read as one fact was not found in two searches. On the
-map's own 256 slots the Gaussian lattice is some 600 times more even than chance, where the Gaussian primes sit near
-chance (GPD): that evenness is the primes'. In three parties (HTT) the map is the 2D Cauchy on the octant and the cull
-at K = 2 holds again: the six orderings of (a, b, c) equal in count at every N. Under the sum, the length and the
-larger each pair's paint falls on its two-party map as with two parties, while statistics of all three tell the paints
-apart at values fixed beforehand (the cone a² ≥ b² + c² holds 1 − ln 2, 1 − 1/√2 and π/12 of the triples, within
-2.7·10⁻⁴ at N = 400); under the product the counts have no total, the cutoff caps the three logarithms' sum at ln N
-(independent amounts under a lid, not a relation space), and read against that cap the pair's paint narrows, its scaled
-quartile from ½ to 1 − 1/√2, approached as 0.303 at N = 10⁹, its first-order term the count's (an even simplex of total
-ln N + 3γ − 1, held blind). Where a norm declares a total a pair's paint is the same read alone or in the whole; under
-the product the third party moves the pair's share of the cap; in every case the cull is the map's and the paint the
-count's.
+**The cutoff paints, the Cauchy culls** (HTS, HTT). Fractions counted up to a size fall on the map in a way the size
+sets, four sizes four ways, while the map's K slots stay where they are; and the cull at K = 2, half on each side of
+the corner, is exact under all four, for pairs and for triples.
 
-**The fold that ends on a fraction** (EUC). The handover never closes on a fraction (§11, CHS), and number theory has a
-fold that does: Euclid's subtraction, the smaller count taken from the larger, which on the share s = b/a is s/(1 − s)
-below the corner and s − 1 above it. Like the doubling it is rational, with no root and no π, commutes with the
-exchange, lays each side of the corner over the whole, and keeps which side: one bit a pass. Set beside the doubling,
-in fractions and integers: on every fraction with a + b ≤ 1,000 (304,191 of them) it reaches the corner, in as many
-passes as the partial quotients add up to less one, and the kept bits written back are the fraction, its path in the
-Stern–Brocot tree. Read as a binary number the word is Minkowski's ?(b/(a + b)): that is the chart carrying Euclid's
-fold to the doubling, as the turn's share (the double vantage's writing) carries the handover, and it sends every
-fraction to a dyadic one, where the turn's share of a rational slope is rational only at home and the corner (Niven).
-What Euclid's fold keeps is ds/s, the product's paint above, which has no total; a law with a total passed through it
-drains to the ends, the weight between ½ and 2 falling from 1/3 to 0.185 in twenty passes from Bayes–Laplace and from
-0.410 to 0.187 from the Cauchy, where the doubling brings Bayes–Laplace within 10⁻⁸ of the Cauchy's 0.409666 in twelve.
-Its bits are fair only under Minkowski's law, which has no density (Salem 1943). Under a law with a density the n-th
-bit holds less each pass, 0.918, 0.865, … 0.596 at n = 24 under Bayes–Laplace and 0.976, 0.919, … 0.602 under the
-Cauchy, the shortfall 7.03 bits of 24 and rising where the doubling's stops at the lean, 0.0323; and its 2ⁿ slots hold
-weights from (2/π)·arctan(1/n) at the ends to (2/π)·arctan(1/F₂ₙ) at the alternating word, 2·10⁸ to 1 at n = 24. The
-record is long: over the fractions with a + b ≤ 3·10⁴ the mean word is 72.6 bits, (6/π²)·ln²N to leading order (Yao and
-Knuth 1975), against the 28.0 that naming one of them needs. And Euclid's fold is the chord's fold (§2) with its factor
-2 taken out: λs/(1 − s) below the corner and (s − 1)/λ above keeps ds/((s + c)(1 + cs)), c = λ − 1, the sum's paint and
-a whole bit at λ = 2; its total is 2 ln(1/c)/(1 − c²) and a pass's entropy goes as π²/(6 ln(1/c)) when λ → 1, the bit a
-pass going to nothing as the total goes without bound (Giampieri and Isola 2005, in another form). So each of the four
-paints is the kept law of a fold with the exchange: the length's of the composition, the sum's of the chord's fold, the
-larger's of the doubling carried through its own share (four pieces), the product's of Euclid's. The reading: Euclid's
-fold works on the counts and ends at their common unit, a counted total reached in finitely many steps (R1607), a
-writer's arithmetic; the doubling works on the relation and asks no count. A density, a total and a whole bit a pass
-come together only for the doubling of the two; an end on every fraction is Euclid's alone. In the map's terms (R1687):
-the discrete side's own fold keeps no density map that culls. Its ds/s reaches neither end in any number of slots of
-equal weight, where the Cauchy reaches both in K (R1630); its 2²⁴ slots, cut at fractions, hold on the Cauchy density
-map what about 172,000 slots of equal weight would (24 less the 6.61 short), the map's own edges being fractions only
-at home and the corner (Niven); and the cull's cost is fixed from K where Euclid's is set by N. Every piece is
-classical (Euclid; Stern 1858; Brocot 1861; Minkowski 1904; Parry 1962; Thaler 1983): a reproduction, nothing killed,
-the reading ours. It places Euclid's fold beside the handover and does not force the Cauchy, since the chord's fold has
-a whole bit too (R1686).
+A pair of whole numbers in lowest terms, b/a, is the direction of a point of the whole-number grid, its two components
+with the size removed, a and b themselves (R1692, R1693): the rational slopes are a discrete count, N points laid on
+the relation space. The Cauchy is the density map over it, K slots of equal weight from home to the horizon, fixed from
+K alone, and its purpose is to cull N into K: it is how the discrete meets the continuous (R1687).
+
+**Three sizes, three paints.** Counting the points needs a declared size, and the size sets how the paint falls on the
+map, never the map. Sized by the Euclidean norm (the Gaussian integers) the paint falls on the map's own edges, its
+quartiles tan(π/8) and tan(3π/8); sized by the sum (fractions up to a denominator) it leans to the ends, the sum
+share's 1/3 and 3; by the larger it leans to the corner, the line's 1/2 and 2: FWD's three laws, in integers, as three
+paints on one map, within 1.4·10⁻⁴ at N = 10⁴, the lean settling as 1/N, lowest terms changing nothing.
+
+**A size that is no norm.** Sized by the product, no norm, the counts have no total (the cutoff only caps the
+logarithms' sum, independent amounts under a lid) and the paint never settles: ln s spreads as ln N, the ray's dx/x,
+more of the count landing in the end slots as N grows, while the map's K slots still hold all of it; the paint's
+quartiles at finite N are ±(½ + c/ln N), the lattice's rows giving c = γ − ½ and lowest terms c = γ − ½ − ζ′(2)/ζ(2)
+(Dirichlet's hyperbola method; a guess from the area alone, a smooth stand-in for the count, was killed, this one held
+blind at N = 10⁸ to 2·10⁻⁵).
+
+**What the size does not touch.** What is the map's alone held without exception: the cull at K = 2, half the points
+each side of the corner, exactly, under all four sizes at every N. The four sizes are R1618's four ways two parts stand
+against a whole, now as four paints on one map. A reproduction (Peyre 1995; Franel and Landau 1924); the four read as
+one fact was not found in two searches. On the map's own 256 slots the Gaussian lattice is some 600 times more even
+than chance, where the Gaussian primes sit near chance (GPD): that evenness is the primes'.
+
+**Triples.** In three parties (HTT) the map is the 2D Cauchy on the octant and the cull at K = 2 holds again: the six
+orderings of (a, b, c) equal in count at every N. Under the sum, the length and the larger each pair's paint falls on
+its two-party map as with two parties, while statistics of all three tell the paints apart at values fixed beforehand
+(the cone a² ≥ b² + c² holds 1 − ln 2, 1 − 1/√2 and π/12 of the triples, within 2.7·10⁻⁴ at N = 400); under the product
+the counts have no total, the cutoff caps the three logarithms' sum at ln N (independent amounts under a lid, not a
+relation space), and read against that cap the pair's paint narrows, its scaled quartile from ½ to 1 − 1/√2, approached
+as 0.303 at N = 10⁹, its first-order term the count's (an even simplex of total ln N + 3γ − 1, held blind). Where a
+norm declares a total a pair's paint is the same read alone or in the whole; under the product the third party moves
+the pair's share of the cap; in every case the cull is the map's and the paint the count's.
+
+**The fold that ends on a fraction** (EUC). Euclid's subtraction ends on every fraction, where the handover never does;
+but the law it keeps has no total, and no law with a density gives it fair bits at every pass. Of the two folds only
+the doubling has a density, a total and a whole bit a pass together. Nothing was killed.
+
+The handover never closes on a fraction (§11, CHS), and number theory has a fold that does: Euclid's subtraction, the
+smaller count taken from the larger, which on the share s = b/a is s/(1 − s) below the corner and s − 1 above it. Like
+the doubling it is rational, with no root and no π, commutes with the exchange, lays each side of the corner over the
+whole, and keeps which side: one bit a pass.
+
+**On fractions.** Set beside the doubling, in fractions and integers: on every fraction with a + b ≤ 1,000 (304,191 of
+them) it reaches the corner, in as many passes as the partial quotients add up to less one, and the kept bits written
+back are the fraction, its path in the Stern–Brocot tree. Read as a binary number the word is Minkowski's ?(b/(a + b)):
+that is the chart carrying Euclid's fold to the doubling, as the turn's share (the double vantage's writing) carries
+the handover, and it sends every fraction to a dyadic one, where the turn's share of a rational slope is rational only
+at home and the corner (Niven).
+
+**What it keeps.** What Euclid's fold keeps is ds/s, the product's paint above, which has no total; a law with a total
+passed through it drains to the ends, the weight between ½ and 2 falling from 1/3 to 0.185 in twenty passes from
+Bayes–Laplace and from 0.410 to 0.187 from the Cauchy, where the doubling brings Bayes–Laplace within 10⁻⁸ of the
+Cauchy's 0.409666 in twelve. Its bits are fair only under Minkowski's law, which has no density (Salem 1943). Under a
+law with a density the n-th bit holds less each pass, 0.918, 0.865, … 0.596 at n = 24 under Bayes–Laplace and 0.976,
+0.919, … 0.602 under the Cauchy, the shortfall 7.03 bits of 24 and rising where the doubling's stops at the lean,
+0.0323; and its 2ⁿ slots hold weights from (2/π)·arctan(1/n) at the ends to (2/π)·arctan(1/F₂ₙ) at the alternating
+word, 2·10⁸ to 1 at n = 24.
+
+**What its record costs.** The record is long: over the fractions with a + b ≤ 3·10⁴ the mean word is 72.6 bits,
+(6/π²)·ln²N to leading order (Yao and Knuth 1975), against the 28.0 that naming one of them needs.
+
+**One family of folds.** And Euclid's fold is the chord's fold (§2) with its factor 2 taken out: λs/(1 − s) below the
+corner and (s − 1)/λ above keeps ds/((s + c)(1 + cs)), c = λ − 1, the sum's paint and a whole bit at λ = 2; its total
+is 2 ln(1/c)/(1 − c²) and a pass's entropy goes as π²/(6 ln(1/c)) when λ → 1, the bit a pass going to nothing as the
+total goes without bound (Giampieri and Isola 2005, in another form). So each of the four paints is the kept law of a
+fold with the exchange: the length's of the composition, the sum's of the chord's fold, the larger's of the doubling
+carried through its own share (four pieces), the product's of Euclid's.
+
+**Two folds, two jobs.** The reading: Euclid's fold works on the counts and ends at their common unit, a counted total
+reached in finitely many steps (R1607), a writer's arithmetic; the doubling works on the relation and asks no count. A
+density, a total and a whole bit a pass come together only for the doubling of the two; an end on every fraction is
+Euclid's alone.
+
+**Against the map.** In the map's terms (R1687): the discrete side's own fold keeps no density map that culls. Its ds/s
+reaches neither end in any number of slots of equal weight, where the Cauchy reaches both in K (R1630); its 2²⁴ slots,
+cut at fractions, hold on the Cauchy density map what about 172,000 slots of equal weight would (24 less the 6.61
+short), the map's own edges being fractions only at home and the corner (Niven); and the cull's cost is fixed from K
+where Euclid's is set by N.
+
+**What is known.** Every piece is classical (Euclid; Stern 1858; Brocot 1861; Minkowski 1904; Parry 1962; Thaler 1983):
+a reproduction, nothing killed, the reading ours. It places Euclid's fold beside the handover and does not force the
+Cauchy, since the chord's fold has a whole bit too (R1686).
 
 ## 16. The thesis met
 
