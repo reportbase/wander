@@ -206,6 +206,11 @@ the harder to understand concepts. what do you suggest"; "all of the top three")
 or by direction), `join.html` (§5, "The join" and "What crosses the join": K places stepped together under two paints)
 and `sieve.html` (§5, "What the rings write" and "The tie": the rings rolled along a row, under any labels).*
 
+*22 December 2026: three more (Tom: "build the next three"): `apex.html` (§1 and R1731: one place the exchange leaves
+unmoved, and the loop closed into a circle running past all b into a second), `compare.html` (§4 and R1708: two rings
+of pointers a link apart, a thing's place from the two pointers compared, whatever the thing is) and `tipping.html`
+(R1709: a pivot moved by which way the beam tips, the record a bit a move, the same for the pair scaled alike).*
+
 ---
 
 ## Opening

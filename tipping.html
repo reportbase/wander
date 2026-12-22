@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Which way it tips</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages: blue for a, red for b, gold for what stays put. The page
+   carries no text: the account is the paper's (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #d99a00; --a: #2a5cff; --b: #ff3228;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #f0b429; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #f0b429; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: flex-end; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl > span { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+@media (max-width: 640px) { .duo { grid-template-columns: 1fr; } h1 { font-size: 25px; } .figure { padding: 10px; } }
+.figure svg, .figure canvas { display: block; width: 100%; height: auto; }
+input[type=range] { width: min(320px, 80vw); accent-color: var(--fg); }
+svg text { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Which way it tips</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="ctl"><span id="la">Left</span><input type="range" id="sa" min="1" max="12" value="3" aria-labelledby="la"></div>
+    <div class="ctl"><span id="lb">Right</span><input type="range" id="sb" min="1" max="12" value="8" aria-labelledby="lb"></div>
+    <div class="ctl"><span id="lk">The lower pair, both times</span><div class="seg" id="segX" role="group" aria-labelledby="lk"></div></div>
+    <div class="ctl"><span id="lr">Move the pivot</span><div class="seg" role="group" aria-labelledby="lr">
+      <button type="button" id="bStep">Step</button><button type="button" id="bPlay">Play</button><button type="button" id="bReset">Reset</button>
+    </div></div>
+  </div>
+
+  <div class="figure"><svg id="beams" role="img" aria-label="Two beams, the same pair at two scales, the pivot moved by which way each tips"></svg></div>
+  <div class="figure"><svg id="record" role="img" aria-label="The record of tips and the place it reads back to"></svg></div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // A STRENGTH IS TOLD ONLY AGAINST ANOTHER (R1709). Two things on a link, the pivot between them; each move asks one
+  // question, which side is down, and moves the pivot half its last step toward that side. The record is a bit a move;
+  // read back it is a place on the link, the share b/(a + b), where the beam would be level. The lower beam carries
+  // the same pair scaled alike (counted as lots): its record is the same, bit for bit, so neither strength has a value
+  // of its own. No quotient is formed: the beam is asked only a sign (a·x against b·(1 − x)).
+  var XS = [[1, '×1'], [4, '×4'], [10, '×10']];
+  var state = { a: 3, b: 8, k: 4, bits: [], play: false };
+  var MAX = 14;
+  var css = function (v) { return getComputedStyle(document.documentElement).getPropertyValue(v).trim(); };
+  var f1 = function (x) { return x.toFixed(1); };
+  var BLUE = [42, 92, 255], RED = [255, 50, 40];
+  function mix(x) { var o = [], j; x = Math.max(0, Math.min(1, x));
+    for (j = 0; j < 3; j++) o.push(Math.round(Math.pow((1 - x) * Math.pow(BLUE[j], 2.2) + x * Math.pow(RED[j], 2.2), 1 / 2.2)));
+    return 'rgb(' + o.join(',') + ')'; }
+
+  // the pivot after the bits so far: start at the middle, each bit a half step toward the side that was down
+  function pivotOf(bits) { var x = 0.5, h = 0.25; bits.forEach(function (b) { if (b === 0) x -= h; else if (b === 1) x += h; h /= 2; }); return { x: x, h: h * 2 }; }
+  // the one question: which side is down at pivot x (0 left, 1 right, 2 level)
+  function tip(a, b, x) { var l = a * x, r = b * (1 - x); return l > r ? 0 : r > l ? 1 : 2; }
+
+  function beam(o, y, a, b, k, W) {
+    var x0 = 70, x1 = W - 70, L = x1 - x0, pv = pivotOf(state.bits), px = x0 + L * pv.x;
+    var t = state.bits.length < MAX ? tip(a * k, b * k, pv.x) : 2, ang = t === 0 ? 1 : t === 1 ? -1 : 0, s = 0.16;
+    // the beam turned about the pivot by the sign alone (the drawing's slope is fixed, only its sign is asked)
+    var yl = y + ang * s * (px - x0), yr = y - ang * s * (x1 - px);
+    o.push('<line x1="' + x0 + '" y1="' + f1(yl) + '" x2="' + x1 + '" y2="' + f1(yr) + '" stroke="' + css('--fg') + '" stroke-width="5" stroke-linecap="round"/>');
+    o.push('<path d="M' + f1(px) + ' ' + y + ' l14 26 l-28 0Z" fill="' + css('--join') + '"/>');
+    // each side's strength as a pile of lots, as many as strength × scale
+    var pile = function (cx, cy, n, col) {
+      var per = n <= 12 ? 4 : n <= 48 ? 8 : 12, r = n <= 12 ? 7 : n <= 48 ? 4.2 : 2.8, g = r * 2.3;
+      for (var i = 0; i < n; i++) { var row = Math.floor(i / per), c = i % per;
+        o.push('<circle cx="' + f1(cx + (c - (per - 1) / 2) * g) + '" cy="' + f1(cy - r - 3 - row * g) + '" r="' + f1(r) + '" fill="' + col + '"/>'); } };
+    pile(x0, yl, a * k, mix(0)); pile(x1, yr, b * k, mix(1));
+  }
+
+  function draw() {
+    var W = 820, H = 470, o = [];
+    beam(o, 190, state.a, state.b, 1, W); beam(o, 420, state.a, state.b, state.k, W);
+    var sv = document.getElementById('beams'); sv.setAttribute('viewBox', '0 0 ' + W + ' ' + H); sv.innerHTML = o.join('');
+    record(); controls();
+  }
+
+  // the record: one row of bits a beam, the two rows the same; under them the link as a chord, blue to red, the
+  // places the record still allows narrowing about the pivot, and where it reads back to
+  function record() {
+    var svg = document.getElementById('record'), W = 820, H = 200, o = [], i, r, x0 = 40, x1 = W - 40, cw = (x1 - x0) / MAX;
+    for (r = 0; r < 2; r++) { var y = 16 + r * 40, k = r ? state.k : 1, bits = [], x = 0.5, h = 0.25;
+      for (i = 0; i < state.bits.length; i++) { var b = tip(state.a * k, state.b * k, x); bits.push(b); if (b === 0) x -= h; else if (b === 1) x += h; h /= 2; }
+      for (i = 0; i < MAX; i++) { var bb = bits[i];
+        o.push('<rect x="' + f1(x0 + i * cw + 2) + '" y="' + y + '" width="' + f1(cw - 4) + '" height="30" rx="6" fill="' +
+          (bb === undefined ? css('--panel') : bb === 2 ? css('--join') : mix(bb)) + '" stroke="' + (bb === undefined ? css('--hair') : 'none') + '"/>'); } }
+    var cy = 150, pv = pivotOf(state.bits), X = function (t) { return x0 + (x1 - x0) * t; };
+    o.push('<defs><linearGradient id="rg"><stop offset="0" stop-color="' + mix(0) + '"/><stop offset="1" stop-color="' + mix(1) + '"/></linearGradient></defs>');
+    o.push('<rect x="' + x0 + '" y="' + (cy - 4) + '" width="' + (x1 - x0) + '" height="8" rx="4" fill="url(#rg)" opacity="0.35"/>');
+    var lo = Math.max(0, pv.x - pv.h), hi = Math.min(1, pv.x + pv.h);
+    if (state.bits.length) o.push('<rect x="' + f1(X(lo)) + '" y="' + (cy - 12) + '" width="' + f1(Math.max(2, X(hi) - X(lo))) + '" height="24" rx="5" fill="none" stroke="' + css('--fg') + '" stroke-width="2"/>');
+    o.push('<path d="M' + f1(X(pv.x)) + ' ' + (cy + 16) + ' l9 16 l-18 0Z" fill="' + css('--join') + '"/>');
+    svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.innerHTML = o.join('');
+  }
+
+  function seg(id, items, get, set) {
+    var el = document.getElementById(id); el.innerHTML = '';
+    items.forEach(function (it) { var b = document.createElement('button'); b.type = 'button'; b.textContent = it[1];
+      b.setAttribute('aria-pressed', String(String(get()) === String(it[0])));
+      b.onclick = function () { set(it[0]); draw(); }; el.appendChild(b); });
+  }
+  function controls() {
+    seg('segX', XS, function () { return state.k; }, function (v) { state.k = +v; });
+    var bp = document.getElementById('bPlay'); bp.textContent = state.play ? 'Pause' : 'Play'; bp.setAttribute('aria-pressed', String(state.play));
+    document.getElementById('bStep').disabled = done();
+  }
+  function done() { var n = state.bits.length; return n >= MAX || (n > 0 && state.bits[n - 1] === 2); }
+  var timer = 0;
+  function step() { if (done()) { stop(); return; } state.bits.push(tip(state.a, state.b, pivotOf(state.bits).x)); draw(); }
+  function stop() { state.play = false; clearInterval(timer); timer = 0; draw(); }
+  document.getElementById('bStep').onclick = function () { stop(); step(); };
+  document.getElementById('bPlay').onclick = function () { if (state.play) { stop(); return; } if (done()) state.bits = [];
+    state.play = true; clearInterval(timer); timer = setInterval(step, 520); draw(); };
+  document.getElementById('bReset').onclick = function () { stop(); state.bits = []; draw(); };
+  ['sa', 'sb'].forEach(function (id) { document.getElementById(id).oninput = function (e) {
+    state[id === 'sa' ? 'a' : 'b'] = +e.target.value; state.bits = []; stop(); }; });
+  if (window.matchMedia) window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', draw);
+  draw();
+})();
+</script>
+</body>
+</html>
