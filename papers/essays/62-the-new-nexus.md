@@ -3,9 +3,9 @@
 *The sixty-second of a series of essays on what can be known from where one stands. Draft, 22 December 2026 (Tom: "a
 and b both have their own nexus or median. bring a and b together into a relation space creates a new nexus between
 a and b"). It also gathers the day's rulings on the read by itself (R1751, R1752, R1753). The demos are
-`any-centre.html` and `tipping.html`; the check is `runs/read-alone/two.py`, exact but for one table by quadrature.
-Tom's sentence above is not a ruling, the pieces are classical, and there is no new number (R1698). It can be read
-alone.*
+`any-centre.html` and `tipping.html`; the check is `runs/read-alone/two.py`, in fractions but for two lines in
+decimals. Tom's sentence above is not a ruling, the pieces are classical, and there is no new number (R1698). It can
+be read alone.*
 
 ## Two heaps and a pair of pans
 
@@ -68,7 +68,8 @@ the stones in either. So there are three facts here, and none can be had from th
 within itself, where the second does, and how the two stand to each other. The third did not exist until they were
 brought together.
 
-No size was asked at any point. Make both heaps ten times as large and every level is where it was.
+The stones had to be put in order, but no amount was asked at any point. Make both heaps ten times as large and
+every level is where it was.
 
 ## One bar more for each thing added
 
@@ -93,7 +94,7 @@ them into the nexus. Four steps, then, each needing only the ones before:
    So the peak goes where the centre goes, past the nexus and out the other side. The nexus does not move.
 4. *A finite capacity makes a ring of K.* K slots, each with the same share, the last joined to the first.
 
-The third is where I went wrong this week: I wrote that the density is greatest at the nexus. That is so on the
+The third is where I went wrong at first: I wrote that the density is greatest at the nexus. That is so on the
 straight chord, not in the share b/a, where it is greatest at home, and not in the angle, where it is flat. The
 nexus is a = b in every one of them. On `any-centre.html` the gold diamonds stay and the peak walks past.
 
@@ -118,8 +119,8 @@ afterwards.
 ## The pans again
 
 Two heaps stand on the ground, each with its own level somewhere inside it. Nothing about either one mentions the
-other. Then someone sets them on two pans. No stone has changed, and no stone was added. But there is now a place,
-level, that was not in either heap, and both of them stand somewhere to one side of it or the other.
+other. Then set them on two pans. No stone has changed, and no stone was added. But there is now a place, level,
+that was not in either heap, and the two of them stand at it or to one side of it.
 
 ---
 
