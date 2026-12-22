@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Two rings, compared</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages: blue for a, red for b, gold for what stays put. The page
+   carries no text: the account is the paper's (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #d99a00; --a: #2a5cff; --b: #ff3228;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #f0b429; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #f0b429; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: flex-end; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl > span { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+@media (max-width: 640px) { .duo { grid-template-columns: 1fr; } h1 { font-size: 25px; } .figure { padding: 10px; } }
+.figure svg, .figure canvas { display: block; width: 100%; height: auto; }
+input[type=range] { width: min(320px, 80vw); accent-color: var(--fg); }
+svg text { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Two rings, compared</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="ctl"><span id="lk">Pointers, K</span><div class="seg" id="segK" role="group" aria-labelledby="lk"></div></div>
+    <div class="ctl"><span id="lt">Which thing</span><div class="seg" id="segT" role="group" aria-labelledby="lt"></div></div>
+    <div class="ctl"><span id="lp">What the things are</span><div class="seg" id="segP" role="group" aria-labelledby="lp"></div></div>
+    <div class="ctl"><span id="lm">Things</span><div class="seg" role="group" aria-labelledby="lm"><button type="button" id="bMove">Move them</button></div></div>
+  </div>
+
+  <div class="figure"><canvas id="field" role="img" aria-label="Two pivots a link apart, their rings of pointers and the things"></canvas></div>
+  <div class="figure"><svg id="rows" role="img" aria-label="The two rings laid flat, the thing's pointer in each"></svg></div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // PARALLAX COMPARES POINTERS (R1708). Two pivots a link apart each lay a ring of K pointers across the hemisphere
+  // they face, K slots of equal weight, which on directions are equal turns (laid here from the quarter turn halved,
+  // no angle). A thing falls in one slot of each. Comparing the two pointers, this one with that one, gives the thing's
+  // place in links: the two slots cross in one cell. Nothing is asked of the thing but that it is the same thing in both
+  // rings; what it is (a number, a fruit, a colour) changes nothing drawn but itself.
+  var KS = [4, 8, 16, 32, 64], PAINTS = [['dot', 'Dots'], ['fruit', 'Fruit'], ['colour', 'Colours']];
+  var state = { K: 8, thing: 0, paint: 'fruit', seed: 3 };
+  var css = function (v) { return getComputedStyle(document.documentElement).getPropertyValue(v).trim(); };
+  var unit = function (p) { var n = Math.hypot(p[0], p[1]) || 1; return [p[0] / n, p[1] / n]; };
+  var times = function (p, q) { return [p[0] * q[0] - p[1] * q[1], p[0] * q[1] + p[1] * q[0]]; };
+  function rng(seed) { var t = seed >>> 0; return function () { t = (t + 0x6D2B79F5) >>> 0; var r = Math.imul(t ^ (t >>> 15), 1 | t);
+    r ^= r + Math.imul(r ^ (r >>> 7), 61 | r); return ((r ^ (r >>> 14)) >>> 0) / 4294967296; }; }
+  // the K edge directions of a hemisphere, from the horizon on the right round to the horizon on the left
+  function edges(K) { var s = [0, 1], k, out = [[1, 0]]; for (k = K; k > 2; k >>= 1) s = unit([1 + s[0], s[1]]);
+    for (k = 1; k <= K; k++) out.push(unit(times(out[k - 1], s))); return out; }
+  // which slot a direction (dx, dy up) falls in: count the edges it has passed (a cross product's sign, no angle)
+  function slotOf(E, dx, dy) { for (var j = 1; j < E.length; j++) if (E[j][0] * dy - E[j][1] * dx < 0) return j - 1; return E.length - 2; }
+
+  var things = [];
+  function place() { var r = rng(state.seed * 131); things = [];
+    for (var i = 0; i < 5; i++) things.push({ x: -0.6 + 2.2 * r(), y: 0.35 + 1.5 * r(), h: r() }); }
+
+  var FRUITC = ['#e0382f', '#b6cc3a', '#7a3fa6', '#f2cf1d', '#5b3ab0', '#ef7d1a'];
+  function thingAt(g, t, x, y, r, chosen) {
+    if (state.paint === 'dot') { g.fillStyle = css('--fg'); g.beginPath(); g.arc(x, y, r * 0.55, 0, 2 * Math.PI); g.fill(); }
+    else if (state.paint === 'colour') { g.fillStyle = 'hsl(' + Math.round(t.h * 360) + ' 72% 54%)'; g.beginPath(); g.arc(x, y, r * 0.8, 0, 2 * Math.PI); g.fill(); }
+    else { g.fillStyle = FRUITC[Math.floor(t.h * FRUITC.length)]; g.beginPath(); g.arc(x, y + r * 0.1, r * 0.75, 0, 2 * Math.PI); g.fill();
+      g.fillStyle = '#3aa34a'; g.beginPath(); g.ellipse(x + r * 0.3, y - r * 0.7, r * 0.3, r * 0.13, -0.5, 0, 2 * Math.PI); g.fill(); }
+    if (chosen) { g.strokeStyle = css('--fg'); g.lineWidth = 2; g.beginPath(); g.arc(x, y, r * 1.35, 0, 2 * Math.PI); g.stroke(); }
+  }
+
+  function field() {
+    var cv = document.getElementById('field'), w = Math.max(240, cv.parentNode.clientWidth - 28), h = Math.round(w * 0.62), dpr = window.devicePixelRatio || 1;
+    cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr); cv.style.height = h + 'px';
+    var g = cv.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, w, h);
+    // the link is one unit; pivots at 0 and 1 on the ground line
+    var U = w / 3.4, ox = w * 0.5 - U * 0.5, oy = h - 30, far = w * 3;
+    var S = function (x, y) { return [ox + x * U, oy - y * U]; };
+    var P = [S(0, 0), S(1, 0)], E = edges(state.K), t = things[state.thing], j, i;
+    var wedge = function (p, j) { g.beginPath(); g.moveTo(p[0], p[1]);
+      g.lineTo(p[0] + far * E[j][0], p[1] - far * E[j][1]); g.lineTo(p[0] + far * E[j + 1][0], p[1] - far * E[j + 1][1]); g.closePath(); };
+    var s1 = slotOf(E, t.x - 0, t.y), s2 = slotOf(E, t.x - 1, t.y);
+    // each ring's chosen slot, faint; where they cross, the place
+    g.globalAlpha = 0.13; g.fillStyle = css('--a'); wedge(P[0], s1); g.fill(); g.fillStyle = css('--b'); wedge(P[1], s2); g.fill();
+    g.globalAlpha = 0.45; g.save(); wedge(P[0], s1); g.clip(); g.fillStyle = css('--fg'); wedge(P[1], s2); g.fill(); g.restore(); g.globalAlpha = 1;
+    // the rings' edges
+    g.lineWidth = 1;
+    for (i = 0; i < 2; i++) { g.strokeStyle = i ? css('--b') : css('--a'); g.globalAlpha = 0.35;
+      for (j = 0; j <= state.K; j++) { g.beginPath(); g.moveTo(P[i][0], P[i][1]); g.lineTo(P[i][0] + far * E[j][0], P[i][1] - far * E[j][1]); g.stroke(); } }
+    g.globalAlpha = 1;
+    // the ground, the link and the pivots
+    g.strokeStyle = css('--hair'); g.lineWidth = 2; g.beginPath(); g.moveTo(0, oy); g.lineTo(w, oy); g.stroke();
+    g.strokeStyle = css('--join'); g.lineWidth = 5; g.lineCap = 'round'; g.beginPath(); g.moveTo(P[0][0], oy); g.lineTo(P[1][0], oy); g.stroke();
+    [css('--a'), css('--b')].forEach(function (c, k) { g.fillStyle = c; g.beginPath(); g.arc(P[k][0], P[k][1], 8, 0, 2 * Math.PI); g.fill(); });
+    for (i = 0; i < things.length; i++) { var q = S(things[i].x, things[i].y); thingAt(g, things[i], q[0], q[1], Math.max(9, U * 0.07), i === state.thing); }
+  }
+
+  // the two rings laid flat: K pointers each, the one this thing falls under lit; the pair of pointers is all parallax compares
+  function rows() {
+    var svg = document.getElementById('rows'), W = 820, H = 150, K = state.K, E = edges(K), t = things[state.thing], o = [], i, j;
+    var s = [slotOf(E, t.x, t.y), slotOf(E, t.x - 1, t.y)], x0 = 30, x1 = W - 30, cw = (x1 - x0) / K;
+    for (i = 0; i < 2; i++) { var y = 30 + i * 64, col = i ? css('--b') : css('--a');
+      for (j = 0; j < K; j++) { var lit = j === K - 1 - s[i];   // laid from the left horizon to the right, as the field is seen
+        o.push('<rect x="' + (x0 + j * cw + 1).toFixed(1) + '" y="' + y + '" width="' + Math.max(1, cw - 2).toFixed(1) + '" height="34" rx="' + Math.min(6, cw / 3).toFixed(1) +
+          '" fill="' + (lit ? col : css('--panel')) + '" stroke="' + (lit ? col : css('--hair')) + '"/>'); } }
+    svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.innerHTML = o.join('');
+  }
+
+  function seg(id, items, get, set) {
+    var el = document.getElementById(id); el.innerHTML = '';
+    items.forEach(function (it) { var b = document.createElement('button'); b.type = 'button'; b.textContent = it[1];
+      b.setAttribute('aria-pressed', String(String(get()) === String(it[0])));
+      b.onclick = function () { set(it[0]); draw(); }; el.appendChild(b); });
+  }
+  function draw() {
+    seg('segK', KS.map(function (v) { return [v, v]; }), function () { return state.K; }, function (v) { state.K = +v; });
+    seg('segT', things.map(function (t, i) { return [i, i + 1]; }), function () { return state.thing; }, function (v) { state.thing = +v; });
+    seg('segP', PAINTS, function () { return state.paint; }, function (v) { state.paint = v; });
+    field(); rows();
+  }
+  document.getElementById('bMove').onclick = function () { state.seed++; place(); draw(); };
+  document.getElementById('field').addEventListener('click', function (e) {
+    var cv = e.currentTarget, rc = cv.getBoundingClientRect(), w = rc.width, h = rc.height, U = w / 3.4, ox = w * 0.5 - U * 0.5, oy = h - 30, best = -1, bd = 1e9;
+    things.forEach(function (t, i) { var d = Math.hypot(ox + t.x * U - (e.clientX - rc.left), oy - t.y * U - (e.clientY - rc.top)); if (d < bd) { bd = d; best = i; } });
+    if (best >= 0 && bd < 40) { state.thing = best; draw(); }
+  });
+  var rt = 0; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(draw, 120); });
+  if (window.matchMedia) window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', draw);
+  place(); draw();
+})();
+</script>
+</body>
+</html>
