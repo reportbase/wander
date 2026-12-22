@@ -10038,6 +10038,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   claimed of them rests on it. It keeps its handle, the tick, which measured orbits only bound (TCK), and its open
   case, a decay (R1435); no run is planned on it (R1698). The name "the world-of-cycles hypothesis" is Claude's, to
   keep it apart from the cycle itself. Refines R1320; no new number (R1698).
+- **R1746** (22 Dec 2026; asked whether a bare size, with no unit, is a write, and given a stone and "three thumbs" as
+  the example, Tom: "if humans only do it, and it's in our mind only, its probably not a write. for example, is ai
+  output a write, not really. ideas are not writes."; then "Record the ruling"). A write is what the reads do not
+  hold, kept in the world whether or not anyone knows it. An idea, a count, a number or an AI's output is not a write;
+  the thing that carries it is. The test: would it still be there, and still make a difference, if nobody knew what it
+  meant. What the reads do not hold is which one of K, or the size (`plans/what-is-a-write.md`), so one wording covers
+  R896's thing with a size and R1664's slot kept. The slot is a write when something in the world keeps it, as a
+  scattered photon keeps a path; otherwise it is the mathematics of what a write would have to keep, and bits got by
+  running the cycle on data are bookkeeping about the data. The sieve's "write" is a picture (R1712). R1704's first
+  conjecture holds for slots and counts, which cannot be recorded without a break at a join, and not for every write,
+  since a stone's size uncounted has none. A record never read is a write by this wording and by no measurement
+  (R1435). Agrees with R1175 and R1176. Narrows R1713 to what is still open: what does the keeping, and what making a
+  write does. No new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
