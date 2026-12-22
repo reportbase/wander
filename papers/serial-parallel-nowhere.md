@@ -12214,6 +12214,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   ring's earlier ones are rewritten as one account, the repeated classical notes gathered in one paragraph, the two
   conjectures about the join in another, and the chain set as steps; the rest is moved unchanged. No claim changed and
   every ruling tag kept but R1734's, corrected by R1735 and so left to this record. No ruling, no new number.
+- **The linear premise** (22 Dec 2026; Tom: "Work on the premise"). Is linear recombination (R1686, R1719) forced? Not
+  by two members: any increasing map that keeps the exchange will do, the lemniscate among them. With three, reads from
+  three homes must meet, which leaves only the powers s^k, and ordinary ends leave k = 1, the Cauchy; k = ½ is
+  Jeffreys's. A trade of premises, not a removal. Checked (`runs/linear-premise/check.py`); account and an offered
+  wording in `plans/linear-premise.md`. No ruling, no new number. Also §5's rewritten paragraphs were read against the
+  old text: no claim changed; one sentence, that four steps of the nexus come home, now stands with the circle and not
+  the ring.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

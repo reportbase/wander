@@ -1,0 +1,99 @@
+# Is linear recombination forced? Not by two members; by three, all but one number
+
+22 Dec 2026 (Tom: "Work on the premise"). A working note on the one premise the read's geometry still puts in, that a
+and b recombine linearly (R1686, R1719). No run on data: exact mathematics, checked by `runs/linear-premise/check.py`
+(output beside it). No ruling. Nothing here changes the paper until one is made.
+
+## The question
+
+The single vantage gives a relation space, and the capacity gives the ring and the need of a map. The map is the Cauchy
+only when a′ = pa + qb, b′ = ra + ub is put in by hand. Do the things a read already has force it?
+
+## Two members: no
+
+Let F carry the share s = b/a to the slope of an even turn. Any increasing F with F(0) = 0 and F(1/s) = 1/F(s) gives a
+composition that can be repeated and undone, reaches both ends, closes into a ring and keeps the exchange. There are
+endlessly many. The lemniscate is one (`plans/calibrated-capacity.md` §7), and it is smooth at the ends too. "No size"
+does not help: scaling a and b together leaves the share alone under every one of them. So with two members the premise
+is free, and has to be named.
+
+## Three members: all but one number
+
+With three members the reads from three homes have to meet in the same places, and that is a condition two members
+never meet. Take three things, none of which says "linear".
+
+- **Any place can be home, and any place across.** Turns carry any place of the closed stage to any other, and a roll
+  about home carries what lies across to anything else across (R1739: the stage prefers neither). Classically a closed
+  surface with such turns is the sphere, or the sphere with opposite places joined, under the sphere's turns (Helmholtz
+  and Lie's problem in two dimensions).
+- **A read from a keeps b : c.** What lies across a is a place in the relation space of b and c (R1739), and it does
+  not change along the read. The same holds for b and for c. The roll about a carries these reads into one another and
+  the exchange of b and c keeps the stage, so the read b = c is unmoved by a mirror and is a great circle, and so are
+  the rest.
+- **The ends are ordinary places.** Recombining moves the shares smoothly, home and the horizon included.
+
+**The step.** Let the bearing of a read from a be a function of b : c, and so for b and c. Three great circles from
+three homes meet in one place exactly when the three bearings' ratios multiply to 1 (Ceva's theorem on the sphere). The
+three shares (b/a)(c/b)(a/c) multiply to 1 as well. So F(x)F(y) = F(xy) for every pair of shares, and an increasing F
+that does this is a power, F(s) = s^k (Cauchy's functional equation; with members not alike, each brings a constant, a
+unit of its own). Of all the F's that two members allow, one number k is left.
+
+**The last number.** On the pair the weight is k s^(k−1)/(1 + s^(2k)). At home it is 0 for k above 1, infinite for k
+below 1, and finite only at k = 1; and s ⊕ t moves smoothly off home only at k = 1 (its rate there 0, 1 + t², infinite
+for k = 2, 1, ½). So the third condition gives k = 1. The shares are then the components of a direction, each in its
+member's unit, every turn is a linear recombination of a, b and c, and the pair, the edge c = 0, has 1/(1 + s²). **The
+linear rule comes out; it is not put in.**
+
+## What k means
+
+At k = ½ the pair's weight is 1/(2√s (1 + s)), Jeffreys's, and a, b and c are the squares of a direction's components:
+shares as probabilities, where k = 1 has them as amplitudes. So the one number three members leave open is whether the
+members are the components or their squares, and it is the third condition that settles it. That condition is the weak
+point: the second is R1739's and the first extends it, and the third is new here. It says that a very small share of b
+gets weight in proportion, which is the near field in proportion (R1580); but R1580 took that from the thumb's own
+laying, so it cannot be cited as proof.
+
+## Checked
+
+- F(b/a)F(c/b)F(a/c) = 1 over 40 places: the powers k = ½, 1, 1.3 and 2 hold it to 4·10⁻³¹. The lemniscate misses by up
+  to 0.111 and Bayes–Laplace (the tent) by 0.139, though both keep the exchange to the arithmetic's own error (2·10⁻¹⁶
+  and 4·10⁻³⁰).
+- Whatever the three homes, the reads at a place aA + bB + cC are b : c, c : a and a : b exactly (200 triangles in
+  whole numbers), so nothing rests on the homes standing square.
+- At k = 1 a linear turn keeps 1/(a² + b² + c²)^(3/2) exactly (two turns with fractions for entries).
+- If the homes are alike and their triangle tiles the closed stage, m triangles meet at a corner, m = 3, 4 or 5. A
+  pair's read carried on past its end stays the pair's only for even m, so m = 4: the octant, homes a quarter turn
+  apart. This is why R1737's triangle is the octant and not the other two.
+
+## What it rests on, plainly
+
+- **A trade, not a removal.** One rule put in by hand (linear) is traded for a statement about homes and reads, and one
+  about the ends. The first is strong: it is the sphere's turns said without the word. What is gained is that no
+  formula for recombining is assumed, that the second condition is R1739's own, and that the first extends what R1739
+  says of the three members to every place.
+- **Three members are needed.** With two, nothing changes: the premise stays. Whether a read has three is not settled
+  (R1732: why a read has the members it has is not known). One reading, not ruled: a hemisphere faced has a whole ring
+  of directions across it, not one, so a single vantage in space has three members of itself. Then the pair's Cauchy is
+  the edge of the vantage's own three, and a vantage in a plane, with only two, would have to be given the linear rule.
+- **K plays no part.** Neither the capacity nor the ring enters the step.
+
+## Classical
+
+Each piece is classical: Ceva on the sphere; Cauchy's functional equation; the sphere's turns from free mobility; the
+pair's and the triangle's weights. The pattern is classical too, that a line leaves its coordinates free and a plane
+does not. The fundamental theorem of projective geometry has it (maps that keep lines are linear from the plane up),
+and Salzmann (1975, *Pacific J. Math.* 60, 217–234) shows that a compact projective plane whose places are all alike is
+one of the classical ones. Gleason's theorem (1957) has the same shape in quantum mechanics, forcing its rule from
+dimension three and failing at two; a likeness in shape, not a link shown. The step here is a short road to a known
+kind of result. Of five web searches four were for the pieces, and only one asked for a derivation of the Cauchy's
+weight without linear maps; it found none, which is too thin to call it new. No number the classical account lacks
+(R1698). Salzmann's abstract was read, not the proof; Ceva, the projective theorem and the free-mobility classification
+are cited from memory.
+
+## If it is ruled
+
+The wording offered: *with three members linear recombination is not a premise. Any place can be home and any across, a
+read from one member keeps the ratio of the other two, and the ends are ordinary places; from these the shares
+recombine linearly and the pair's weight is the Cauchy. With two members alone the linear rule is still put in.* It
+would refine R1686 and R1719, and change §2 ("What each premise gives") and §5 ("What the vantage has", "From the
+single vantage").
