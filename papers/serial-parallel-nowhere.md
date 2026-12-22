@@ -12518,6 +12518,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   none of them holds. A plain form of R1704's first conjecture and no proof: the second share is put in, by asking
   that nothing be dropped. Classical (the baker's map, Rokhlin's natural extension, the odometer). Not a ruling; in
   the paper as a passage in §5 (Tom: "add the passage to section 5"). No new number (R1698).
+- **Does a kick keep in our way, a note** (22 Dec 2026; Tom: "try the kick next"; `plans/kick-keeper.md`,
+  `runs/kick-keeper/check.py`). One kick has the form of `plans/keeper.md`; a row of kicks does not. With the line of
+  approach as home and m the slope of the push, in the pair's own frame each ball leaves on the line m ⊕ m, the
+  handover, and gains along m (4,000 kicks, any two masses, exact). The pushes m and −1/m share a leaving line and
+  differ in whether the ball came back (|m| < 1) or went on, so that bit is dropped by a read of the leaving line and
+  held as the side of the corner of the other's gain. The same for any meeting that keeps the speed, a pull and a
+  mirror too. Not whole: the ball's own motion has the bit, the other holds all of m, its start must be known, and the
+  frame is chosen. With loss e the border moves to |m| = √e. In a row a line s goes to (n ⊕ n) ⊖ s, so nothing left is
+  handed over again; the stretching between kicks is by lengths, the play's (Sinai 1970). Nothing in favour of R1745's
+  hypothesis. Mechanics classical. Candidate, not ruled; the paper is unchanged. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
