@@ -10111,6 +10111,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   tied by a third thing they can be read as a made one) and R1718. A log line of the same day, that the pages' slider
   says nothing of what a relation space is, is superseded: it makes one. The linear rule stays put in (R1751). No new
   number (R1698).
+- **R1753** (22 Dec 2026; Tom: "the Nexus is important because it serves as a balance beam. think about how amazing
+  that is. a and b represent continuous streams of unknown size, yet we can know there nexus point just but using the
+  gravity as the balance beam."; then, of the wording Claude offered, "yes, record the ruling"). The wording: the
+  nexus is a balance: two streams of unknown size, set against each other, are level only where a = b, and which way
+  they tip says which is the greater. Neither size is known or needed. What compares them must act on both alike, as
+  gravity does on weight. The beam's pivot stands in the middle for this; moved until the beam is level, its place is
+  the share (R1709), the beam's fixed length making a + b = 1, so the beam is a third thing and the relation space a
+  made one (R1752) where the loads are buckets (R1681). Refines R1654 and R1655: the beam as how the next act is set
+  stays a candidate, and gravity stays one play among others. The lever's law is classical, the reading ours; no new
+  number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no

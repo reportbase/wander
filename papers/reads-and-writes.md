@@ -748,6 +748,14 @@ thumb, the rest are in thumbs. Three questions, then, by what they ask of what i
 two, gives places; which is more, of two, gives shares of strength; how much, of one, is an amount, and is not read
 (R1709). The balance is the lever's, classical, and here a picture (§5; R1654).
 
+**The nexus is a balance** (R1753). Set two streams of unknown size against each other, on a beam with its pivot in
+the middle. They are level only where a = b, and which way they tip says which is the greater. Neither size is known
+or needed: make both ten times as large and nothing changes. So the nexus is found with no amount, no total and no
+density. The beam is also a third thing that ties the two (§1, "Natural or made"): with the pivot moved until the beam
+is level, its place divides the beam's fixed length between them, and that length is what makes a + b = 1. What
+compares them must act on both alike, as gravity does on weight; two streams of different kinds need something else
+that acts on both. The lever's law is classical, and the reading is the series' (`tipping.html`).
+
 **The record.** The world's state is the record of its writes, kept nowhere else (R1607). A total is either declared (B
 = A, with π) or counted (finitely many writes, no declaration; a count gives a size); a relation space open to the
 horizon has neither, so a read is never given a total. The counted total is never called the true one.
