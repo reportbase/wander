@@ -327,3 +327,6 @@ sorts ideas and an AI's output against writes: it says nothing of them. The word
 passage: it passes something on and makes nothing new. §14 has "Inside the contact": a kick turns closing into
 leaving, one crossing of the join, and the other ball holds what one no longer does. §5 and the open questions follow.
 A pull that bends a path, a record had in part, and what does the keeping in general stay open.*
+*22 December 2026: a correction (Tom: "work on the pull"; `plans/pull.md`). §4 said a pull that bends a path has no
+crossing to count. It has one, along its own push, as small as you like, as a grazing contact has; "nothing between
+none and one" is said of head on only.*

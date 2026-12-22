@@ -10067,6 +10067,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   Outside it: a pull that bends a path (a size building up, no crossing) and a record had in part. In a contact the
   other party does the keeping; in general that stays open (R1713). Mechanics classical, contact as one time round not
   found on a thin search; no new number (R1698).
+  *(Corrected the same day, `plans/pull.md`: a pull that bends a path does have a crossing, one, along its own push,
+  and it can be as small as you like. "No crossing" was Claude's mistake; the wording Tom ruled stands.)*
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -12459,6 +12461,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   √(m/M), and their count gives π's digits (Galperin 2003, a reproduction). Leans on the laws of motion put in; a pull
   that bends a path has no crossing. Candidate, not ruled: making a write passes something on and makes nothing new.
   The paper is unchanged. No new number (R1698).
+- **What a pull does, a note** (22 Dec 2026; Tom: "work on the pull"; `plans/pull.md`, `runs/pull/check.py`). Two
+  bodies passing: what one gains the other loses, motion and energy (3,000 cases in fractions), and in the pair's own
+  frame each is only turned. The half-bend's slope GM/(b v²) (RUT) is a share, straight on at home, a right angle at
+  the corner, straight back at the horizon, bends composing by tangent addition. Along its own push the motion is
+  turned over and across it kept, as in a glancing kick, true of any change that keeps the speed; the motion toward
+  the nearest place turns over once, by as little as you like. So the jump belongs to head on (a stone thrown up comes
+  back or is gone), not to contact; this corrects R1748's entry. An inverse-cube pull can go round many times, which
+  the directions before and after do not hold; an orbit gives back all it passed on, with one more time round.
+  Candidate, not ruled. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

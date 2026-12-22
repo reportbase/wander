@@ -82,8 +82,9 @@ space and not one more of it (R1688).
 - *It leans on physics put in.* That the total is kept, and that nothing is lost, are laws of motion. Relation space
   does not give them. "Passed on, not made" is those laws in other words.
 - *Head on, or along the line of contact.* In a glancing hit the part along that line turns over and the part across
-  it is kept. A pull that bends a path has no contact: its push is a size that builds up, with no crossing to count.
-  So not every change of motion is a jump, and this note is about contact.
+  it is kept. A pull that bends a path has no contact: its push is a size that builds up. (This note first said that a
+  pull has no crossing. It has one, along its own push, and it can be as small as you like, as a graze's can:
+  `pull.md`.) So not every change of motion is a jump.
 - *Not how a kick is kept in part.* A photon's record had in part (DCH, QND) is still not covered.
 - *Not that anything reads.* The balls do not read each other here. The shares are what a read could hold.
 - *Nothing about a tick* (R1745).

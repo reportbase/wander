@@ -1,0 +1,12 @@
+1. two bodies pass, 3,000: motion not passed on 0 ; energy not passed on 0 ; along its own push not turned over, or across it not kept 0 ; bends not composed by tangent addition 0
+2. bend for share s = GM/(b v^2), its cosine: {'0': '1', '1/2': '3/5', '1': '0', '2': '-3/5', '100': '-9999/10001'}
+3. pulls: law, b: slope of half the bend, times round for the motion toward the nearest point (speed after/before)
+   no pull | 1.0: -0.00000 x0 (1.000000)
+   inverse square, slope should be 1/b | 4.0: 0.25000 x1 (1.000000); 2.0: 0.50000 x1 (1.000000); 1.0: 1.00000 x1 (1.000000); 0.5: 2.00000 x1 (1.000000); 0.2: 5.00000 x1 (1.000000); 0.01: 100.00000 x1 (1.000000)
+   a push, inverse square | 2.0: -0.50000 x1 (1.000000); 1.0: -1.00000 x1 (1.000000); 0.5: -2.00000 x1 (1.000000)
+   softened | 2.0: 0.30329 x1 (1.000000); 0.5: 0.12722 x1 (1.000000)
+   dying off | 2.0: 0.17241 x1 (1.000000); 0.5: 5.82484 x1 (1.000000)
+   inverse cube, k=1 | 2.0: 0.24790 x1 (1.000000); 1.1: -1.37458 x1 (1.000000); 1.01: 0.19726 x7 (1.000000); 1.001: -1.48422 x21 (1.000000)
+   inverse cube, whole turns swept past straight on, 1/(2 sqrt(1-1/b^2)) - 1/2: [0.077, 0.7, 3.062, 10.689]
+4. thrown straight up from r=1 against 1/r^2; it is back or gone: 0.5: back -1.002, 1; 1.0: back -1.000, 1; 1.4: back -1.000, 1; 1.41: back -1.000, 1; 1.4143: gone, 0; 1.5: gone, 0; 2.0: gone, 0; 
+5. an orbit let run for one period (start r=1, across at v): v=0.8: off by 6e-08, motion turned 1.0000 times, passed on at most 2.50 and then all of it back; v=1.0: off by 5e-08, motion turned 1.0000 times, passed on at most 2.00 and then all of it back; v=1.2: off by 1e-06, motion turned 1.0000 times, passed on at most 1.67 and then all of it back; 

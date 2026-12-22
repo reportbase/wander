@@ -664,9 +664,10 @@ of representative; the unit as such a choice); the one wording for both was not 
 something else in the world holds. The case worked is a kick, one ball striking another head on (§14). Equal balls
 swap: each leaves with the motion the other brought, so one ball alone no longer shows how it came in, and the other
 holds that. If they stick, the two together no longer show how fast they closed, and their warmth holds it. In a
-contact the write also turns closing into leaving, which is one crossing of the join, with nothing between none and
-one. That the total is kept is a law of motion put in, and relation space does not give it. Two things stay outside: a
-pull that bends a path, whose push builds up as a size with no crossing to count, and a record had only in part (§15).
+contact the write also turns closing into leaving, which is one crossing of the join; head on there is nothing between
+none and one, and a graze has the one with as little motion in it as you like. That the total is kept is a law of
+motion put in, and relation space does not give it. A pull that bends a path passes motion on in the same way, a
+little at a time (`plans/pull.md`). A record had only in part stays outside (§15).
 
 **Reads are synthesized into writes.** A read leaves one bit; a write is the slot kept, one of K, and holds log₂ K
 bits, so it is a synthesis of log₂ K reads: a byte, a write of 256 slots, is eight reads (R1664). Two ways of synthesis
@@ -2916,9 +2917,9 @@ Kant and Rovelli are echoes; Klein's programme is the form of the sort.
 
 **Open questions.**
 - *What keeps a write.* What a write is has its wording: what the reads do not hold, kept in the world whether or not
-  anyone knows it (§4; R1746). Making one passes something on and makes nothing new, worked for a contact and not for
-  a pull or a record had in part (R1748). In a contact the other party does the keeping; what does it in general is
-  open (R1664, R1706), and what rests on it is provisional (R1713).
+  anyone knows it (§4; R1746). Making one passes something on and makes nothing new, worked for a contact (R1748) and
+  in a note for a pull (`plans/pull.md`), and not for a record had in part. In a contact the other party does the
+  keeping; what does it in general is open (R1664, R1706), and what rests on it is provisional (R1713).
 - *What sets K for a thing* (R1659).
 - *What gives a read its orientation*, and what lies across it (§5, §7; R1739, R1744). The stage prefers no member for
   either, so it is not the stage. Why a read has the members it has is open in the same way (§2; R1732).
