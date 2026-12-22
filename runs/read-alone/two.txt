@@ -1,0 +1,5 @@
+1. pooled median outside the two own medians: 0 of 4000
+2. own medians 1 and 4; pooled median at amounts 1/10, 1/2, 9/10 of the first: [3.5688, 2.0, 1.1208]
+3. share unmoved by scaling both: True
+4. P(b over a), each in its own median: Cauchy/Cauchy 0.500000, Laplace/Cauchy 0.500000, exponential/uniform 0.458989, exponential/exponential 0.500000
+5. level point between, dividing as b : a, grouping free: 4000 of 4000; the middle exactly when a = b: 4000 of 4000

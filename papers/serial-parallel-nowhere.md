@@ -12629,6 +12629,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   seven pages). In gold, a diamond where a and b are equal and a balance's pivot under the scroll bar. Beside R1654,
   R1655 and R1709, which have the beam as a candidate mechanism and strengths told by tipping; that the nexus itself
   serves as the balance is Tom's, noted here and not yet ruled. No claim changed.
+- **Essay 62, The new nexus** (22 Dec 2026; Tom: "yes. think about it, a and b both have their own nexus or median.
+  bring a and b together into a relation space creates a new nexus between a and b";
+  `papers/essays/62-the-new-nexus.md`, `runs/read-alone/two.py`). A stream's own median is the nexus of the two parts
+  a cut makes of it. Brought together, two streams have a new one, a = b, which neither had. Checked: the two own
+  medians do not settle it (1 and 4 give 3.57, 2.00 or 1.12 together, by how much there is of each), and the place
+  where a beam is level lies between the two always, in the middle exactly when a = b. Each stream set in its own
+  median is the greater half the time when the two fall by one law or each evenly in ratio about its median, and not
+  in general (0.459). Not ruled. Classical pieces; no new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
