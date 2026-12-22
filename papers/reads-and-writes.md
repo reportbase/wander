@@ -211,6 +211,9 @@ unmoved, and the loop closed into a circle running past all b into a second), `c
 of pointers a link apart, a thing's place from the two pointers compared, whatever the thing is) and `tipping.html`
 (R1709: a pivot moved by which way the beam tips, the record a bit a move, the same for the pair scaled alike).*
 
+*22 December 2026, R1734: §5's "The join" gains the two closures: the circle with two apexes alike, the ring with one
+apex and the join (Tom: "Record the ruling").*
+
 ---
 
 ## Opening
@@ -969,7 +972,11 @@ So the join is the stage's, all of it (R1704): no paint enters it, numbers or an
 takes a mark: the counting numbers begin at a first that nothing leads to (Peano 1889), which is a ring cut at a marked
 place. A circle is closed from outside, by a total, π or N, and is the double vantage's; a ring from inside, by the
 join, with no total (R1711): on the line the join is the horizon, and four steps of the nexus are home, in whole
-numbers.
+numbers. The exchange leaves two places unmoved on either closure, as a reflection of any ring does (R1734). Carried on
+past all b, the turn makes the circle, whose second is a = −b, outside the relation space and alike with the first: two
+apexes. Closed by the join, a step from all b to all a through no place between, the relation space is the read's ring,
+whose second is the join itself: on the chord the nexus is densest, 2, and the join least dense, 1 at either end. So
+the ring has one apex and the join, and the relation space is never put on a circle (R1731).
 
 **What crosses the join.** The join is where going round is registered. A step across it is one whole turn; the whole
 numbers that count turns are the ring's own (classically the circle's winding number; Poincaré 1895); and anything
