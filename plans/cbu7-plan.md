@@ -148,4 +148,8 @@ What it shows: two slopes are not two bytes, and the plane has a word of its own
 edges, bearing by η/ξ through the bit cycle), equal-area on the sphere with independent parts, read with no root, no
 call and no table of irrational edges; measured burst directions land in it exactly, and fill its cells evenly within
 χ², with a pole-ward excess of a few per cent at p = 0.055 in the rings.
-
+- **Read later** (22 Dec 2026, Tom: "Tie the sky word"; *Reads and Writes* §5). The word's parts are the closure of
+  three members about one axis (R1737, R1738): the three sign bits the octant, the ring the axis's share (even in its
+  component, hence the rational edges this plan already credited to Archimedes), the bearing the pair's share (the
+  Cauchy in b/a at every height), their independence the a–b ring at every share of c. The pole-ward excess (D4) is not
+  read by it. No run, no new number.
