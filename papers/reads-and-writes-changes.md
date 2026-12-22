@@ -306,3 +306,9 @@ and agrees with the paper.*
 (R1745; Tom: "Separate hypothesis"). §9 and §15 called it central and §5 separate. §15's passage is "The
 world-of-cycles hypothesis", §5 points to it, and the closing's "The hypothesis's own claims" is "The cycle's own
 claims".*
+*22 December 2026: four small faults found while the physics paper was checked against this one (Tom: "Check physics
+paper", "Fix those first"). §13: the mass about Sgr A\* is within 4% of what the published S2 orbit implies and 8%
+above the published 4.28·10⁶, where it said within 4%. §16: the drone run's exponential makes 2 transcendental calls a
+step beside two roots, where it said 4. §12: BKT's predicted quartiles are 0.5905 and 1.6936, reciprocals of each
+other, where it gave the run's 0.5906 and 1.6946; no verdict changes. §6: the single vantage "ties elsewhere" now says
+that it loses where the errors are honest and the sample clean, as §16 has it.*

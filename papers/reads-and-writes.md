@@ -1126,21 +1126,22 @@ geometry, R1636).
 
 **Where each is the route.** The single vantage is the preferred path, each at its measured size (R1627): computing
 with directions (pairs, tangent addition); estimating from heavy-tailed or directional data (the median, the turn's
-weight); deriving the even weight, with π only at a declared total; naming what is assumed. It ties elsewhere but for
-one number, which favours the double vantage, paid in calls: spherical coordinates reach float64 on a smooth octant
-integral in fewer nodes, paying transcendental calls at each (OCT). Recovery after a jump is the write's on either
-route, as in the classical account (Robbins–Monro, Kesten): its memory, a gear, and the slots it keeps among, whose
-layout is calibrated against the map whatever the paint (R1699, R1700); the read's part is that layout and its cost,
-fixed from K. A constant-gain log filter beats every memoryless loop on a finite read (K = 2 to 128; BTL runs 1, 2 and
-4) and loses four to five times to a one-bit read with a gear (run 3); given the gear, the filter settles faster and
-overshoots less while it reads a float to the bit (run 4); matched in both, a gear and 128 Cauchy slots with no
-transcendental call recover at the geared filter's pace, settle within 28% and overshoot equally on LIGO, unresolved on
-KiDS (run 5, killed there on its bands). On the sky's equal-area grid the routes part by input and shape (HPX runs 2
-and 4): from a vector, the root-free word needs no transcendental call to HEALPix's 2.34 and is 4 bits deeper at edges;
-from angles HEALPix needs 1.33 calls to the word's 4; the cells' shapes level once rings carry 4·2^m bearings (1.022
-√Ω; why, §5's sky word). The double vantage is the route used for a figure held whole (nonlinear gravity's whole-sphere
-Green's function), a share of a declared whole, a carried average, and mass. Neither is called preferred in quantum
-mechanics or gravity until measured there.
+weight); deriving the even weight, with π only at a declared total; naming what is assumed. Elsewhere it ties, or
+loses where the errors are honest and the sample clean (§16); and of the numbers both compute one favours the double
+vantage, paid in calls: spherical coordinates reach float64 on a smooth octant integral in fewer nodes, paying
+transcendental calls at each (OCT). Recovery after a jump is the write's on either route, as in the classical account
+(Robbins–Monro, Kesten): its memory, a gear, and the slots it keeps among, whose layout is calibrated against the map
+whatever the paint (R1699, R1700); the read's part is that layout and its cost, fixed from K. A constant-gain log
+filter beats every memoryless loop on a finite read (K = 2 to 128; BTL runs 1, 2 and 4) and loses four to five times
+to a one-bit read with a gear (run 3); given the gear, the filter settles faster and overshoots less while it reads a
+float to the bit (run 4); matched in both, a gear and 128 Cauchy slots with no transcendental call recover at the
+geared filter's pace, settle within 28% and overshoot equally on LIGO, unresolved on KiDS (run 5, killed there on its
+bands). On the sky's equal-area grid the routes part by input and shape (HPX runs 2 and 4): from a vector, the
+root-free word needs no transcendental call to HEALPix's 2.34 and is 4 bits deeper at edges; from angles HEALPix needs
+1.33 calls to the word's 4; the cells' shapes level once rings carry 4·2^m bearings (1.022 √Ω; why, §5's sky word).
+The double vantage is the route used for a figure held whole (nonlinear gravity's whole-sphere Green's function), a
+share of a declared whole, a carried average, and mass. Neither is called preferred in quantum mechanics or gravity
+until measured there.
 
 **The median is the read's, the mean the double vantage's.** The median is present-tense, the read's; the mean is
 carried, needs B and a total, and is the double vantage's. Real time against history is that split, following from the
@@ -1905,10 +1906,10 @@ tangent the Cauchy, and the tide and the wobble are classical; what it shows is 
 two parts are anchored and turned (R1693). Physics §9.
 
 **Buckets, and one turn seen twice** (BKT). The same gauges, 2023, the same method, with only the anchoring changed.
-Two tidal constituents at one station, M2 (twice a day) and K1 (once a day), are each an oscillation with its own stage
-(its height and rate), but nothing turns the one's height into the other's: buckets (R1692). Between them there is no
-relation space, so no map under their ratio; what a count of that ratio shows is the paint alone, each sine's own
-spread of values, divided. Predicted from that paint, |s| over its median has quartiles 0.5906 and 1.6946, not the
+Two tidal constituents at one station, M2 (twice a day) and K1 (once a day), are each an oscillation with its own
+stage (its height and rate), but nothing turns the one's height into the other's: buckets (R1692). Between them there
+is no relation space, so no map under their ratio; what a count of that ratio shows is the paint alone, each sine's
+own spread of values, divided. Predicted from that paint, |s| over its median has quartiles 0.5905 and 1.6936, not the
 map's edges 0.4142 and 2.4142 (tan(π/8), tan(3π/8)); Seattle and Los Angeles give 0.5915, 1.6907 and 0.5906, 1.7130,
 0.091 from the map in Kolmogorov distance and 0.005 to 0.006 from the paint's own law. M2 at two stations a continent
 apart is two instruments, each had alone, as LIGO's two detectors are; but one phase drives both, so their heights are
@@ -1916,10 +1917,10 @@ two components of one turned vector, a and b (R1693), and under their ratio stan
 pair: the ratio is (b/a)(cos φ + sin φ tan θ), which keeps the stage and moves its frame, the pivot to Re z and the
 thumb to |Im z|, with z = (b/a)e^{iφ} from 2024's amplitudes and lag. Seattle over Boston and Charleston over Boston
 put 2023's hours in that map's slots, the centre and the edges within 0.007 of where z put them (−0.116 − 0.761i,
-−0.094 − 0.550i). What decides whether a map stands under a ratio is what turns what, not how many instruments read it;
-LIGO's ratio showed the map's numbers with no map under it, because its paint, two centred normals of equal spread,
-happens to fall that way. A reproduction in its pieces (the ratio of independent arcsine laws, a Möbius map carrying a
-Cauchy to a Cauchy, tidal harmonic constants); the sort is what was tested. Physics §9.
+−0.094 − 0.550i). What decides whether a map stands under a ratio is what turns what, not how many instruments read
+it; LIGO's ratio showed the map's numbers with no map under it, because its paint, two centred normals of equal
+spread, happens to fall that way. A reproduction in its pieces (the ratio of independent arcsine laws, a Möbius map
+carrying a Cauchy to a Cauchy, tidal harmonic constants); the sort is what was tested. Physics §9.
 
 **The same law in other roles** (physics §12.3). On Gaia DR3 (GSC, 168,766 stars to G 8.95, 4,000 foci), the pooled
 near share is within 0.42% of the stage's third whatever the paint, while each focus reads the paint (54 times the even
@@ -2060,15 +2061,17 @@ in four homes (R1485; physics §6.4.1–6.4.4):
   and the second-order source are put in rather than derived, short of strong fields.
 - *Bookkeeping and measured ground.* Overlapping Cauchys pulled apart, each a standpoint m + iγ, the difficulty a
   function of their half-plane distance alone (SEP); a row of stations' twin x/sin x (ACS); past the corner a read
-  cannot tell discrete writes from a continuum, the ripple about 2e^(−2πA) (CDW). Tunnels from gravity: Březno's depths
-  18.9 ± 2.3 m and 13.6 ± 1.8 m against 16.25 and 17.25 m (FCL run 11); 1.64 ± 0.39 m against 2.0 m on Stray et al.'s
-  quantum gravimeter (FCL runs 13 and 14); the mass line −3,778 ± 1,434 kg/m against −7,454, killed at 2.6σ and within
-  half an error of the site model's −4,377 (DEN); the curve's total gives the missing mass, 71 and 61 t/m against 75–97
-  (OCD). The whole pull with no π, by half-slope pairs joined by multiplying (Van Oosterom and Strackee 1983), to
-  5.6·10⁻¹⁵ (GSH). A smear and a row of N masses part at K = 4.807·N, by |x/sinh x − 1| = 1, within 0.4% across six
-  geometries, the first number here worked out ahead rather than recovered, and from the classical pull (§16), its
-  closed form not found in a snippet-depth search (ACT; Trefethen and Weideman 2014). S2 about Sgr A\* gives 8.6 kpc
-  and 4.6·10⁶ suns within 4%, the period in the observer's years from the reads alone (KPL; Gillessen et al. 2017).
+  cannot tell discrete writes from a continuum, the ripple about 2e^(−2πA) (CDW). Tunnels from gravity: Březno's
+  depths 18.9 ± 2.3 m and 13.6 ± 1.8 m against 16.25 and 17.25 m (FCL run 11); 1.64 ± 0.39 m against 2.0 m on Stray et
+  al.'s quantum gravimeter (FCL runs 13 and 14); the mass line −3,778 ± 1,434 kg/m against −7,454, killed at 2.6σ and
+  within half an error of the site model's −4,377 (DEN); the curve's total gives the missing mass, 71 and 61 t/m
+  against 75–97 (OCD). The whole pull with no π, by half-slope pairs joined by multiplying (Van Oosterom and Strackee
+  1983), to 5.6·10⁻¹⁵ (GSH). A smear and a row of N masses part at K = 4.807·N, by |x/sinh x − 1| = 1, within 0.4%
+  across six geometries, the first number here worked out ahead rather than recovered, and from the classical pull
+  (§16), its closed form not found in a snippet-depth search (ACT; Trefethen and Weideman 2014). S2 about Sgr A\*
+  gives 8.6 kpc, within 4% of the published distance, and 4.6·10⁶ suns, within 4% of what the published S2 orbit
+  implies there and 8% above the 4.28·10⁶ published from all the stars, the period in the observer's years from the
+  reads alone (KPL; Gillessen et al. 2017).
 
 **When faces cancel.** The aggregation law, named where it is used (R1624): the paint along each direction, P(u) = ∫ρ
 dr (or ∫T_μν dr), and the pull Σᵢ ∫ w(nᵢ·u) P(u) u dΩ, faceless when W(u) = Σᵢ w(nᵢ·u) is constant; then ∫ P(u) u dΩ =
@@ -2771,13 +2774,14 @@ SHF, QFC, quantum's weirdness (16 paradoxes classed blind, about 7 dissolving, 6
 different number for the same question*: empty, four candidates searched and found stated. Under the kinds lies the K
 relation space against the N relation space (R1658, R1666), a framing, not a number.
 
-**The double vantage's flaws** (R1625). No number it gives for a question the read also answers has come out wrong; its
-flaws cost steps and declarations, not correctness. Its middle, the mean, misses (SHS's 10%; PLX, where the prior set
-the per-star answer, 4.6 kpc against 2.4 in one cluster and 2.0 against 4.55 in the other); its turns by angles are 2
-to 4 times less accurate in floats (SHX, SHS); it calls transcendentals a read does not, 13 a shot (PSV), 3 a
-particle-step (VSK), 4 a step (DRN); its coordinate is transcendental at every nonzero rational slope; it declares
-without naming (B = A; the whole-sphere Green's function with 4π built in, SHF); it merges stage and play (general
-relativity; spin-½'s half angle, R1626). Beside the flaws, its contribution: it gives mass a geometry (R1640, R1641).
+**The double vantage's flaws** (R1625). No number it gives for a question the read also answers has come out wrong;
+its flaws cost steps and declarations, not correctness. Its middle, the mean, misses (SHS's 10%; PLX, where the prior
+set the per-star answer, 4.6 kpc against 2.4 in one cluster and 2.0 against 4.55 in the other); its turns by angles
+are 2 to 4 times less accurate in floats (SHX, SHS); it calls transcendentals a read does not, 13 a shot (PSV), 3 a
+particle-step (VSK), 2 a step beside two roots (DRN); its coordinate is transcendental at every nonzero rational
+slope; it declares without naming (B = A; the whole-sphere Green's function with 4π built in, SHF); it merges stage
+and play (general relativity; spin-½'s half angle, R1626). Beside the flaws, its contribution: it gives mass a
+geometry (R1640, R1641).
 
 **Where the read wins, measured, and only there** (physics §13.5; `plans/stock-take-dec-2026.md`,
 `plans/stock-take-2-dec-2026.md`). Three conditions, all from one thing, the read's having no total, mean or declared
