@@ -12356,6 +12356,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   ∞, is said of signed shares: on the ring the two ends are one place, and the two that land together are s and s ⊕ 1,
   a nexus apart, the same bit. Not taken up: what that does to the reading of the bit's two values as the relation
   space's two ends. `runs/linear-premise/negative.py`. No ruling, no new number (R1698).
+- **§2 and §3 put in order** (22 Dec 2026; Tom: "Reorder 2 and 3"). *Reads and Writes*: whole paragraphs moved, no
+  claim changed. The four number theory paragraphs that were in §3 ("What the composition forces of K", "More of number
+  theory in the same reading", "A second batch", "The same density at a prime") are the new §6a; an earlier entry that
+  puts them in §3 means that. No section is renumbered.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
