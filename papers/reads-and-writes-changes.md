@@ -422,3 +422,9 @@ is now why a shape held whole has the members it has, and not why a read has (To
 ruling").*
 *22 December 2026: R1765 recorded, and tagged in "Where relation space and the world meet" in §5a (Tom: "record the
 nexus as a ruling").*
+*22 December 2026: §2 rewritten to begin from the one relation a read has (Tom: "yes, rewrite §2 starting from the one
+relation"). "One relation" and "Its thumb is 1" stand first, and closing is there as what agrees and not as the way in;
+the weight, where it comes from and the two uses follow, nearly word for word; the count, packaging and the
+configuration come last, under "More facings: the shape held whole", with one account of what is put in and what is not
+known. "Where the weight comes from" had said that nothing sets the thumb; facings do (R1761). "Joining fixes the thumb"
+and "A read is one relation" are no longer headings. No point, ruling or number is dropped, and none is new.*

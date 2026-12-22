@@ -211,8 +211,34 @@ configuration, set by the read; the paint is the same under every one (§2, R173
 
 ## 2. The weight on a relation space
 
-The section goes in three parts: the weight, and what is plain of it (the nexus its median, no mean, its total, its
-charts); where it comes from; and how it is used and configured.
+The section begins from the one relation a read has, and takes the rest as what follows from it. It goes in four parts:
+the one relation, its thumb and its weight, with what is plain of the weight (the nexus its median, no mean, its total,
+its charts); where the weight comes from; the one function's two uses; and what more facings add, which is the shape
+held whole and nothing to a read.
+
+**One relation.** A read has a home and what lies across from it, and that is one relation, however many facings there
+are (R1764). Read from home toward any one place across, it is the same Cauchy with its middle at 1, whether there are
+two facings or twenty (checked in `runs/closing-thumb/check.py`; for any pair in MEM, below). So no one read can tell
+how many there are, and what is said of a and b here is said of every read. Which facing is home comes with the
+orientation (R1744), and never from relation space, which prefers none; what gives a read its orientation is not known.
+Many reads, from different homes and kept, may tell the number, and that is their record's to say and not a read's.
+
+**Its thumb is 1.** One of a counts as one of b, because nothing in the relation could say otherwise (R1761). A member
+is a facing, full or empty and no more, so it has no unit in which one of a could count as two of b. And none is
+preferred (§5, "The pair"): name a as b and b as a and the relation space is the same, while a thumb of t has become
+1/t, and the one thumb that is its own inverse is 1. This rests on no facing being preferred, which is partly true by
+definition. Amounts are what move the thumb: put loads on a and b and it goes to where they are level (§5a). So facings
+fix the thumb, which is the stage, and what is laid on them moves it, which is the paint; the scale a classical Cauchy
+has to have fitted is the paint's. What is fixed is a ratio. As a length the thumb stays free, and no direction sees it.
+
+*Closing agrees* (R1760). A quarter turn that takes a to t b, and b to −a/t, comes back to the start in four whatever t
+is, so a pair's closing does not say what its thumb is. Three pairs' closing does say something. Give a and b, b and c,
+c and a a thumb each and go round from a to b to c to a: a comes back as the product of the three thumbs, and unless
+that is 1 it comes back different every time and the turns never close. So two of the thumbs fix the third, which is
+§1's rule for shares said of thumbs; and if the three are one thumb, t³ = 1 and so t = 1, and the three pairs' nexuses
+meet at a = b = c. Thumbs of 1.01 each do not close. Closing alone does not make it 1, since 2, 3 and 1/6 close too, the
+same relation space with each member told in a unit of its own: it is facings that have no unit. Checked in fractions
+(`plans/closing-thumb.md`, `runs/closing-thumb/check.py`).
 
 **The weight.** A read weights the ways a and b can stand by one law. In the share s = b/a it is
 
@@ -227,18 +253,16 @@ b/a and a = 1/(1 + s), the same weight is
 Cauchy law: in the series' word, the **stage**, the same whatever stuff a and b are made of and whatever is painted on
 it (R1560, R1636, R1693). What is laid on the stage, the paint and whatever happens to it, is the **play**.
 
-**The nexus is the stage's median.** The nexus is a = b, the one place the exchange leaves unmoved, and it is there
-before any weight. A median is where half of a weight lies on each side, and it needs the weight. Under the density the
-two are one place: the exchange carries the weight below the nexus onto the weight above it, so half the weight lies on
-each side of s = 1, with no total taken; the halves are equal because the exchange swaps them. So it is for every
-weight the exchange keeps, not the Cauchy alone, whatever stuff a and b are, and the nexus is found by every read
-(R1580). The nexus is therefore the stage's median, and is called so. "Median" with no owner named is the paint's:
-where half of what arrives falls on each side, the play's, which need not be the nexus (R1718).
+**The nexus is the stage's median.** The nexus is there before any weight (§1). A median is where half of a weight lies
+on each side, and it needs the weight. Under the density the two are one place: the exchange carries the weight below
+the nexus onto the weight above it, so half the weight lies on each side of s = 1, with no total taken; the halves are
+equal because the exchange swaps them. So it is for every weight the exchange keeps, not the Cauchy alone, whatever
+stuff a and b are, and the nexus is found by every read (R1580). "Median" with no owner named is the paint's: where half
+of what arrives falls on each side, the play's, which need not be the nexus (R1718).
 
-The nexus is not the place of greatest density (R1752). It is where a and b are equal, and that is known with no
-density laid and with no idea of what the paint is. Where the density is greatest depends on the chart: at home per
-unit of the share, at the nexus per unit of the chord, nowhere in the angle's chart, where it is flat. The nexus is a
-= b in all three.
+The nexus is not the place of greatest density (R1752). That a and b are equal is known with no density laid and with no
+idea of what the paint is. Where the density is greatest depends on the chart: at home per unit of the share, at the
+nexus per unit of the chord, nowhere in the angle's chart, where it is flat.
 
 **There is no mean.** The density falls off as 1/s² toward the horizon, too slowly for the share to have an average:
 the integral of s against the density grows without bound. A mean needs a finite first moment, and the Cauchy has none
@@ -251,14 +275,13 @@ The sample median estimates the Cauchy's centre with asymptotic efficiency 8/π�
 
 is a proper integral: both ends are reached, a = 0 is an ordinary end of the chord, and no infinity is declared. Its
 value is the one number that does not depend on the chart, 1.5707963…, which the angle's chart names π/2. Writing the
-decimals does not remove π: evaluating the total is a completion, by a limit or a transcendental call, and that is
-where π enters a relation space, and the only place (R1633, R1639). The read's own operations, the density, its ratios,
-the nexus and the composition of shares (§5), stay rational. The total has two routes and one number: integrated on the
+decimals does not remove π: evaluating the total is a completion, by a limit or a transcendental call, and that is where
+π enters a relation space, and the only place (R1633, R1639). The read's own operations, the density, its ratios, the
+nexus and the composition of shares (§5), stay rational. The total has two routes and one number: integrated on the
 chord, each point a fraction, float64 rounding is reached at 20 Gauss–Legendre points (12 when split at the nexus),
 exact Simpson error falling as m⁻⁶; by the round trip through a hemisphere's arc it is still 0.014 off at 40 points,
-about 1/n (SWD run 1). The result does not change, only the route. The relation space is every way its two parts stand,
-the slope s = b/a through every value, and it is always the same: whole it totals this one number, whatever the two
-things are and whatever it points at (R1727, R1728).
+about 1/n (SWD run 1). The result does not change, only the route. Whole, a relation space totals this one number,
+whatever the two things are and whatever it points at (R1727, R1728).
 
 **Charts.** The same weight in other coordinates: per unit of s it is 1/(1 + s²), steepest descent at s = 1/√3; per
 unit of ln s it is flat at the nexus; in log-odds it is the hyperbolic secant, Jeffreys's prior, 1/√(x(1 − x)) on a
@@ -298,18 +321,18 @@ statement on the line (Kapur) needs a constraint that is the angle's chart in di
 Each moves the premise; none removes it. What is the relation space's own, needing no premise, is the pair, the ends,
 the nexus and the exchange (§1); the weight is laid on them.
 
-**Where the weight comes from.** The premise can be stated in a and b with no angle, as two (R1686). *Relations
-compose by recombining their two parts*: a′ = pa + qb, b′ = ra + ub, which moves the share by a fractional-linear map.
-A way of composing that can be repeated and run backwards is one of three kinds (classical: the one-parameter
-subgroups of PSL(2, ℝ)): adding, s ↦ s + t, which leaves unchanged the weight even in s; scaling, s ↦ ts, whose weight
-is 1/s; and relating, s ⊕ t = (s + t)/(1 − st), whose weight is 1/(1 + s²). *The composition reaches every way of
-standing, the ends included*, and leaves no share where it was, negative ones counted: only relating does. Adding
-never moves the horizon and scaling never moves either end; relating carries home to t and the horizon to −1/t, and s
-⊕ ∞ = −1/s is the exchange with the share's sign turned. So the density is the weight of relations composed. It comes
-with no constant, and its one free number is a scale, where the nexus sits: the thumb, which nothing in the two
-premises sets (§3). The handover of §5 is a relation composed with itself, s ⊕ s. The angle, the circle and π are a
-drawing of this composition at B = A (§6). The three kinds and their weights are classical; the derivation in a and b,
-begun from the thumb, is the series' (`plans/cauchy-own-terms.md`).
+**Where the weight comes from.** The premise can be stated in a and b with no angle, as two (R1686). *Relations compose
+by recombining their two parts*: a′ = pa + qb, b′ = ra + ub, which moves the share by a fractional-linear map. A way of
+composing that can be repeated and run backwards is one of three kinds (classical: the one-parameter subgroups of PSL(2,
+ℝ)): adding, s ↦ s + t, which leaves unchanged the weight even in s; scaling, s ↦ ts, whose weight is 1/s; and relating,
+s ⊕ t = (s + t)/(1 − st), whose weight is 1/(1 + s²). *The composition reaches every way of standing, the ends
+included*, and leaves no share where it was, negative ones counted: only relating does. Adding never moves the horizon
+and scaling never moves either end; relating carries home to t and the horizon to −1/t, and s ⊕ ∞ = −1/s is the exchange
+with the share's sign turned. So the density is the weight of relations composed. It comes with no constant, and its one
+free number is a scale, where the nexus sits: the thumb, which nothing in the two premises sets. Facings set it at 1,
+and amounts move it ("Its thumb is 1", above; §3). The handover of §5 is a relation composed with itself, s ⊕ s. The
+angle, the circle and π are a drawing of this composition at B = A (§6). The three kinds and their weights are
+classical; the derivation in a and b, begun from the thumb, is the series' (`plans/cauchy-own-terms.md`).
 
 **What a negative share is.** Relating two shares can go past the horizon. With 2 and 1 the pairs compose to (1,
 2)(1, 1) = (−1, 3), a share of −3, though a and b are never negative (§1). The −3 is not a way a and b can stand. It
@@ -440,11 +463,14 @@ moved. That is as far as the connection is shown. It does not show that a record
 does, or that anything in the paint changed. The classical routes are listed as known; the derivation from the thumb
 was searched for and not found stated (`plans/far-end-twice.md`).
 
+**More facings: the shape held whole.** The number of facings shows only when every place across from home is added up
+at once: the middle is then not at 1 but at 1.73 with three facings, 2.26 with four and 6.35 with twenty. That is the
+shape held whole, the double vantage's, and what follows is about it.
+
 **Configured by the read.** Build a relation space one member at a time. One thing full or empty by itself is one
-freedom, a share from 0 to 1, the quarter turn, π/2 in the share's angle. A second thing, full or empty relative to the
-first, adds a partner and no freedom: the chord a + b = 1, still one share. A third adds one: the triangle a + b + c =
-1 (§1). With n members the relation space is every way n shares stand that total 1, n − 1 freedoms (classically the
-simplex).
+freedom, a share from 0 to 1, the quarter turn, π/2 in the share's angle. A second adds a partner and no freedom, the
+chord, still one share. A third adds one, the triangle (§1). With n members the relation space is every way n shares
+stand that total 1, n − 1 freedoms (classically the simplex).
 
 *The weight and the total.* The weight on that relation space is 1/|x|ⁿ per unit, |x| the length of the shares taken as
 a vector: 1 where one member is full and the rest empty, greatest at the nexus where all are equal, 2 for two and 3√3
@@ -454,8 +480,33 @@ again for three (an octant, 4π/8), π²/8 for four, π²/12 for five.
 *Counted by facings.* At π/2 each, one is π/2, two π, four 2π, eight 4π, the sphere held whole, and the count stops
 there because the next orthant is π²/8.
 
+*The count makes the shape.* With the members alike and joined whole, each pointing either way, all that is left to
+choose is how many there are. One member is two opposite points; two are the circle, four pieces; three are the sphere,
+eight; four are the sphere one dimension up, sixteen. These are the round shapes and only those.
+
 *A member added* keeps the old places as a face of the new, where the new member is empty, but not the old weight
 there: on the face c = 0 of the triangle the weight is 1/(a² + b²)^(3/2), not the chord's 1/(a² + b²) (MEM run 1).
+
+*Packaging is a way of writing* (R1762, R1763). Take four members as a with b and c with d, and there are three
+relations of two: a to b, c to d, and the one package to the other. Nothing is lost: from the three shares every member
+comes back, and the outer share is the same whatever the inner ones are. A package need not point anywhere to be a
+member. It has only to be full or empty relative to the other, which is what a facing is. So n members, packaged down to
+pairs, always make n − 1 relations of two, one for the circle and two for the sphere, and every relation space is one
+kind of thing, a relation of two, nested. Relation space makes no choice in this. No facing is preferred, and b and c
+are still facings inside a package, so *the members inside always count*: a against the package of b and c has its
+middle at 1.73, each of the three is the greatest a third of the time, and joined whole they are the round sphere
+however they were packaged. Whole against whole narrows about the nexus as the packages grow, half of all shares from
+0.58 to 1.73 for two against two and from 0.92 to 1.09 for sixty-four against sixty-four; large things told so look
+settled against each other, which is averaging.
+
+*A package that counts as one* is made so from outside relation space, and a read does it, all that lies across from its
+home standing as one. The thumb between packages is then 1, whole stands to whole as a stands to b, and the Cauchy is
+the same at every level, without end. But a is now the greatest 53% of the time and b and c 23% each. The members are
+not alike, and who was packaged with whom has been added, which nothing in relation space could have said. Packages of
+one inside another go outward as the cycle goes inward, where a slot kept is laid out as a whole relation space (§5),
+and they give shapes the count does not: a ring whose every place is a ring is a torus. What makes some things count as
+one where no read has set a home is a question about the world, how things aggregate (R1671), and two finished systems
+with nothing tying them are still two amounts (§1).
 
 *The stage is what is configured.* All of it, the count and how it is counted, the freedoms, the weight, the total and
 where K pointers lie, is the stage's configuration, set by the read. The paint is whatever shows up where a pointer
@@ -467,17 +518,6 @@ every configuration is the paint. So every total, π included, is a configuratio
 completion said for every count (R1639), and no data settle the configuration, as none settle the weight (R1695). "The
 stage is fixed" means the same whatever is played; configured means set by the read, as K is (§3).
 
-*What is not known, and what is ours.* Why a read has the members it has is not known: the reason is not in the paint,
-which is the same under all of them, and not in the total, which follows from the count. A read cannot tell how many
-there are ("A read is one relation", below; R1764), so what is left open is why a shape held whole has the members it
-has.
-
-A member is a facing, and three relations a, b and c are three members standing relative to each other, the triangle's
-π/2 that configuration's total; facings laid side by side, π/2 each, are another configuration (R1733). The statement
-is partly true by definition, the paint being what is pointed at, and bears on data only where data are shown to fall
-on one side. The pieces are classical (the orthants' areas; a chart chosen freely and what is described indifferent to
-it; parametricity, Reynolds 1983); the assembly is the series', not searched.
-
 **Measured (MEM).** The read of a pair does not change with the number of members: for n = 2 to 8, a million places
 each, the pair's median and its K slots (K = 2 to 64, laid from the map alone) stand within bands sized beforehand from
 simulated whole samples, while one member's being the greatest (1/n), the total and one member's median share change
@@ -486,70 +526,22 @@ with n as the configuration's own (MEM run 1). The same holds with the others he
 directions the members are independent of one another, in shares they are not. A reproduction, the classical fact the
 turn-invariance of the even weight on directions (`plans/mem-plan.md`).
 
-It measures the half of R1732 that is not true by definition: the read's own result is the same under every count of
-members while the stage's numbers move on the same draws, and the one place the count reaches into a pair is where a
+This is the half of R1732 that is not true by definition, and the one place the count reaches into a pair is where a
 whole, the double vantage's, has been put in (essay 60).
 
-**Joining fixes the thumb.** A pair by itself leaves its thumb free. A quarter turn that takes a to t b, and b to
-−a/t, comes back to the start in four whatever t is, and so a pair never says what its thumb is: the scale a classical
-Cauchy has to have fitted. Three pairs that close do say. Give a and b, b and c, c and a a thumb each and go round
-from a to b to c to a: a comes back as the product of the three thumbs. Unless that is 1, it comes back different every
-time and the turns never close. So two of the thumbs fix the third, which is §1's rule for shares said of thumbs. And
-if the three are one thumb, t³ = 1, and it is 1: one of each member counts as one of every other, and the three pairs'
-nexuses meet at a = b = c (R1760). Thumbs of 1.01 each do not close.
+**What is put in, what is not known, and what is ours.** Two things are put in, premises and not choices: that no facing
+is preferred, and that a and b recombine by the turn, or what that comes out of (R1741, R1742). Two things are not
+known: what gives a read its orientation, and why a shape held whole has the members it has. The second is no question a
+read can put, since a read cannot tell how many there are (R1764), and its reason is not in the paint, which is the same
+under every count, nor in the total, which follows from the count.
 
-Closing alone does not make it 1: thumbs of 2, 3 and 1/6 close too, the same relation space with each member told in a
-unit of its own. *Facings do* (R1761). A member is a facing, full or empty and no more, so it has no unit in which one
-of a could count as two of b. And none is preferred (§5, "The pair"): name a as b and b as a and the relation space is
-the same, while a thumb of t has become 1/t, and the one thumb that is its own inverse is 1. So what closing leaves free
-in a pair, facings have settled, and where three close they agree. It rests on no facing being preferred, which is
-partly true by definition. Amounts are what move the thumb: put loads on a and b and it goes to where they are level
-(§5a). So facings fix it, which is the stage, and what is laid on them moves it, which is the paint. And what is fixed
-is a ratio; the thumb as a length stays free, and no direction sees it. Checked in fractions (`plans/closing-thumb.md`,
-`runs/closing-thumb/check.py`).
-
-*The count makes the shape.* With the members alike and joined whole, each pointing either way, all that is left to
-choose is how many there are. One member is two opposite points; two are the circle, four pieces; three are the sphere,
-eight; four are the sphere one dimension up, sixteen. The pair's read is the same in every one of them. These are the
-double vantage's shapes, held whole, and only the round ones; and nothing here says why a shape would have three.
-
-*Packaging* (R1762). Some of the members can be taken together and stand as one. Package four members as a with b and c
-with d, and there are three relations of two: a to b, c to d, and the one package to the other. Nothing is lost: from
-the three shares every member comes back. And the outer share is the same whatever the inner ones are. Any number of
-members can be packaged so, down to pairs, and n members always make n − 1 relations of two, one for the circle and two
-for the sphere. So every relation space is one kind of thing, a relation of two, nested. A package need not point
-anywhere to be a member. It has only to be full or empty relative to the other, which is what a facing is.
-
-Relation space makes no choice in this (R1763). No facing is preferred, and b and c are still facings inside a package,
-so *the members inside always count*, and packaging is only a way of writing the space down. The levels then run
-together: a against the package of b and c has its middle at 1.73 and not 1, each of the three is the greatest a third
-of the time, and joined whole they are the round sphere, however they were packaged. Whole against whole narrows about
-the nexus as the packages grow, half of all shares from 0.58 to 1.73 for two against two and from 0.92 to 1.09 for
-sixty-four against sixty-four; large things told so look settled against each other, which is averaging.
-
-*A package that counts as one* is made so from outside relation space, and a read does it (R1764, below). Its thumb is
-then 1, whole stands to whole as a stands to b, and the Cauchy is the same at every level, without end. But a is now the
-greatest 53% of the time and b and c 23% each. The members are not alike, and who was packaged with whom has been added,
-which nothing in relation space could have said. Packages of one inside another go outward as the cycle goes inward,
-where a slot kept is laid out as a whole relation space (§5), and they give shapes the count does not: a ring whose
-every place is a ring is a torus.
-
-*A read is one relation* (R1764). A read has a home, and all that lies across from it stands as one. Read from home
-toward any one place across, the relation is the same Cauchy with its middle at 1, whether there are two facings or
-twenty. So no one read can tell how many there are. No facing has been preferred in this by relation space: which is
-home comes with the orientation (R1744), and what gives a read its orientation is not known. The number shows only when
-every place across is added up at once: the middle is then at 1.73 with three facings, 2.26 with four and 6.35 with
-twenty. That is the shape held whole, the double vantage's. So the number of facings makes the shape, and a read is one
-relation whatever the shape. Many reads, from different homes and kept, may tell the number; that is their record's to
-say, and not a read's.
-
-What is left open beside a read is a question about the world: what makes some things count as one where no read has set
-a home. It is how things aggregate (R1671), and two finished systems with nothing tying them are still two amounts (§1).
-That no facing is preferred, and that a and b recombine by the turn, are premises and not choices, and they are still
-put in.
-
-The pieces are classical (loops that must multiply to 1, as exchange rates do; the cube's turns; the spheres' areas;
-nested spherical coordinates; the F law); the assembly was not searched.
+A member is a facing, and three relations a, b and c are three members standing relative to each other, the triangle's
+π/2 that configuration's total; facings laid side by side, π/2 each, are another configuration (R1733). That the paint
+is the same under every configuration is partly true by definition, the paint being what is pointed at, and bears on
+data only where data are shown to fall on one side. The pieces are classical (loops that must multiply to 1, as exchange
+rates do; the cube's turns; the spheres' areas and the orthants'; nested spherical coordinates; the F law; a chart
+chosen freely and what is described indifferent to it; parametricity, Reynolds 1983). The assembly is the series', not
+searched.
 
 ## 3. The read
 
