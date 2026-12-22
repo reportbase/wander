@@ -249,7 +249,6 @@ are broken toward fewer rings. Everything else is run 3's: the same seeds, data,
 - **Not run again.** A fifth run to clear 1.0 would chase the bound. The seam is recorded as closed: the shape lost in
   run 2 was the equal-bearing layout's, not the root-free route's. HEALPix keeps what this run did not test (its nested
   hierarchy, its use for spherical harmonics).
-- **Read later** (22 Dec 2026, Tom: "Tie the sky word"; *Reads and Writes* §5). Run 2's polar wedges are the pair's
-  ring shrinking to a point at the axis (R1738), where the four quadrants meet, so equal bearings on every ring thin
-  there; run 4's rings of 4·2^m bearings, more away from the axis, size the bearings to the ring. No run, no new
-  number.
+- **Read later** (22 Dec 2026, Tom: "Tie the sky word"; "Correct the paragraph"; *Reads and Writes* §5). This plan gave
+  the cause of the polar wedges, equal bearings on every ring, and the remedy, before run 2. In R1738's terms the
+  pair's ring shrinks to a point at the axis: a rewording, no further explanation. No run, no new number.
