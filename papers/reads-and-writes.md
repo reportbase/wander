@@ -225,8 +225,9 @@ held whole and nothing to a read.
 are (R1764). Read from home toward any one place across, it is the same Cauchy with its middle at 1, whether there are
 two facings or twenty (checked in `runs/closing-thumb/check.py`; for any pair in MEM, below). So no one read can tell
 how many there are, and what is said of a and b here is said of every read. Which facing is home comes with the
-orientation (R1744), and never from relation space, which prefers none; what gives a read its orientation is not known.
-Many reads, from different homes and kept, may tell the number, and that is their record's to say and not a read's.
+orientation (R1744), and never from relation space, which prefers none; nothing in a cycle gives the orientation or
+changes it, so it is carried from read to read, and where it was given is not known (§5; R1769). Many reads, from
+different homes and kept, may tell the number, and that is their record's to say and not a read's.
 
 **Its thumb is 1.** One of a counts as one of b, because nothing in the relation could say otherwise (R1761). A member
 is a facing, full or empty and no more, so it has no unit in which one of a could count as two of b. And none is
@@ -549,9 +550,10 @@ whole, the dual vantage's, has been put in (essay 60).
 
 **What is put in, what is not known, and what is ours.** Two things are put in, premises and not choices: that no facing
 is preferred, and that a and b recombine by the turn, or what that comes out of (R1741, R1742). Two things are not
-known: what gives a read its orientation, and why a shape held whole has the members it has. The second is no question a
-read can put, since a read cannot tell how many there are (R1764), and its reason is not in the paint, which is the same
-under every count, nor in the total, which follows from the count.
+known: where a read's orientation was given, since it is carried from read to read and made by nothing in a cycle (§5;
+R1769), and why a shape held whole has the members it has. The second is no question a read can put, since a read cannot
+tell how many there are (R1764), and its reason is not in the paint, which is the same under every count, nor in the
+total, which follows from the count.
 
 A member is a facing, and three relations a, b and c are three members standing relative to each other, the triangle's
 π/2 that configuration's total; facings laid side by side, π/2 each, are another configuration (R1733). That the paint
@@ -1128,14 +1130,33 @@ the Cauchy in its slope at every height; the axis's is even in its component (Ar
 j/K. What is faced is the pair's home, inside the read, and the axis is outside it; so the axis is not depth, a name a
 writer gives to whichever member it means.
 
-**The pair** is a home and what lies across it (R1739), and the stage prefers neither. Written as home, across and
-axis, three members give six reads; one renaming carries any to any other, and the weight is the same under every
-renaming. The orientation, the direction faced, gives the home (R1744). With two members only one is left to lie
-across, and the pair is settled. With three, what lies across is a place in the relation space of the other two: the
-horizon of a is every way b and c stand to each other, and a read runs from home toward any place in it with the same
-Cauchy, b and c its two ends. A turn that only carries the three members into one another changes which is home and
-never which way round they run; a quarter roll about home puts the third member across. What gives a read its
-orientation, or what lies across, is not known.
+**The pair** is a home and what lies across it (R1739), and the stage prefers neither. Written as home, across and axis,
+three members give six reads; one renaming carries any to any other, and the weight is the same under every renaming.
+The orientation, the direction faced, gives the home (R1744). With two members only one is left to lie across, and the
+pair is settled. With three, what lies across is a place in the relation space of the other two: the horizon of a is
+every way b and c stand to each other, and a read runs from home toward any place in it with the same Cauchy, b and c
+its two ends. A turn that only carries the three members into one another changes which is home and never which way
+round they run; a quarter roll about home puts the third member across. What lies across is not known, and the
+orientation is carried and never made (below).
+
+**The orientation is carried, never made** (R1769). The orientation is one bit, which way the read's ring runs from home
+through the nexus to the horizon: on the ring home and the horizon are the join's two sides (R1736), so to say which is
+home is to say which way round. Nothing in a cycle gives it or changes it. Relating by t has determinant 1 + t², above
+0, and keeps which way three places run; the exchange has −1 and turns it round, and no chain of compositions reaches
+it. The handover keeps it on either half, s ↦ 2s/(1 − s²) and s ↦ ½(s − 1/s). Which half is kept is the paint's, and the
+write moves where home stands (the old nexus becomes home when the diffuse half is kept), but never which way the ring
+runs. With three members, the turns that keep the octant keep which way round a, b and c run, and the mirrors turn it
+round (R1738, R1739). So the orientation is carried from read to read. That an asymmetry in an effect is found in its
+causes is classical (Curie 1894), and relation space, the composition and the cycle are each the same in a mirror, so
+none of them can make one.
+
+A read alone cannot tell its orientation. Read with home all b, the same paint falls in slot K − 1 − j where it fell in
+j, and a paint mirrored and read the other way round leaves the very same record. Two reads of one paint tell whether
+their orientations are the same or opposite, and not which: it is told only against another, as a strength (R1709) and a
+share (R1758) are, and it is what R1759 has to match between two pairs. Where it was given is not known; it lies outside
+relation space and the cycle, as what makes things count as one does (R1671). Checked in fractions, the mirrored record
+in floats (`plans/orientation.md`, `runs/orientation/check.py`); the pieces are classical, and the reading was not
+searched for.
 
 **The sky word, read by the closure.** CBU run 7's word for a direction is an example of the axis and the pair. It is
 a face by the sign of c, a ring by q = (a² + b²)/c² against rational edges, and a bearing by the quadrant and the bit
@@ -1701,11 +1722,11 @@ write, and by §4's wording it is one only where something in the world keeps it
 provisional (R1713).
 
 **The orientation gives home.** From the pivot alone every direction is alike, so which direction is all a takes one
-thing more: the direction faced, the **orientation** (R1624, R1744). Home is the direction faced and the horizon the
-one square across it. The orientation is not a facing. A facing is a member, a or b (R1733), and it measures a quarter
-turn when it stands alone; the orientation says which of them is home. In the plane that settles the pair, since only
-one line lies square to home. In space it does not, since a whole ring of directions does (§10). What gives a read its
-orientation is not known.
+thing more: the direction faced, the **orientation** (R1624, R1744). Home is the direction faced and the horizon the one
+square across it. The orientation is not a facing. A facing is a member, a or b (R1733), and it measures a quarter turn
+when it stands alone; the orientation says which of them is home. In the plane that settles the pair, since only one
+line lies square to home. In space it does not, since a whole ring of directions does (§10). Nothing in a cycle gives
+the orientation or changes it, and where it was given is not known (§5; R1769).
 
 **a and b as directions.** Picking sets the hypotenuse, not a leg (R1170). The legs are the thumb's shares, with the
 premise that they have one extent (R1159), which is the facings' one for one made a length, B = A (§6; R1766): in the
@@ -3401,9 +3422,10 @@ Kant and Rovelli are echoes; Klein's programme is the form of the sort.
   the other party does the keeping, and in a pull too, apart from the time it takes to arrive; what does it in general
   is open (R1664, R1706), and what rests on it is provisional (R1713).
 - *What sets K for a thing* (R1659).
-- *What gives a read its orientation*, and what lies across it (§5, §7; R1739, R1744). The stage prefers no member for
-  either, so it is not the stage. Why a shape held whole has the members it has is open in the same way; a read cannot
-  tell how many there are (§2; R1732, R1764).
+- *Where a read's orientation was given*, and what lies across it (§5, §7; R1739, R1744, R1769). Nothing in a cycle
+  makes or changes the orientation; it is carried from read to read, so it is not the stage's, the paint's or the
+  write's. Why a shape held whole has the members it has is open in the same way; a read cannot tell how many there are
+  (§2; R1732, R1764).
 - *Why a pair is the same pair with or without a third* (§2; R1742). For a pair by itself linear recombination, and so
   the Cauchy, follows from it or is put in.
 - *Whether the join is what connects.* Two conjectures: that it connects reads and writes, and that it connects the

@@ -1,0 +1,24 @@
+1. Every way of composing keeps the sense; the exchange turns it round.
+   home -> nexus -> horizon has sense -1
+   relating by t, 1977 triples: sense kept 1977 | exchange: sense turned round 1977
+   det of relating by t is 1 + t^2 > 0; det of the exchange is -1
+   fifty relatings composed: det > 0: True | the exchange has det < 0, so it is never reached
+
+2. The handover keeps the sense on either half (s -> 2s/(1 - s^2) and s -> (s - 1/s)/2).
+   of 1996 triples: focused half kept, sense kept 1996 | diffuse half kept, sense kept 1996
+   which half is kept is the paint's; either way the next read runs the way this one did
+
+3. A read alone cannot tell its orientation; two reads of one paint tell same or opposite.
+   same paint, opposite orientations: slots j and K-1-j everywhere: True
+   mirrored paint read the other way round gives the very same record: True
+   counts per slot, home all a : [792, 2031, 2309, 2626, 2993, 3257, 3725, 2267]
+   counts per slot, home all b : [2267, 3725, 3257, 2993, 2626, 2309, 2031, 792]
+   so a record of one read fits either orientation, with the paint mirrored; only two reads compared tell which
+
+4. Three members: the turns that keep the octant keep which way round a, b, c run; mirrors turn it round.
+   members carried abc : which way round + (a turn)
+   members carried acb : which way round - (a mirror)
+   members carried bac : which way round - (a mirror)
+   members carried bca : which way round + (a turn)
+   members carried cab : which way round + (a turn)
+   members carried cba : which way round - (a mirror)
