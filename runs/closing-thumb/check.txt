@@ -1,0 +1,30 @@
+1. ONE PAIR
+   thumb 1 and its inverse back: turns 4
+   thumb 2 and its inverse back: turns 4
+   thumb 7/3 and its inverse back: turns 4
+   thumb 1 the same both ways: turns 4
+   thumb 2 the same both ways: turns None
+   thumb 1/2 the same both ways: turns None
+2. THREE PAIRS, a thumb each, a-b, b-c, c-a
+   ['1', '1', '1'] round the loop 1  a comes back as 1 of itself; turns 24
+   ['2', '3', '1/6'] round the loop 1  a comes back as 1 of itself; turns 24
+   ['2', '3', '1/5'] round the loop 6/5  a comes back as 6/5 of itself; turns None
+   ['2', '2', '2'] round the loop 8  a comes back as 8 of itself; turns None
+   ['101/100', '101/100', '101/100'] round the loop 1030301/1000000  a comes back as 1030301/1000000 of itself; turns None
+   2,000 triples: a comes back as the product of itself, wrong 0
+   60 triples whose product is 1: turns not 24, 0
+3. THE COUNT: members, pieces, total of one, total joined, pairs, thumbs free, turns
+   1 2 1.000000 2.000000 0 0 1
+   2 4 1.570796 6.283185 1 1 4
+   3 8 1.570796 12.566371 3 2 24
+   4 16 1.233701 19.739209 6 3 192
+   5 32 0.822467 26.318945 10 4 1920
+4. A SYSTEM AS A MEMBER: quarter, middle and three quarters of the share (the Cauchy: 0.414 1 2.414)
+   its members counted, 1 against 1 : 0.416 1.002 2.419
+   its members counted, 2 against 2 : 0.576 1.000 1.732
+   its members counted, 4 against 4 : 0.696 1.000 1.435
+   its members counted, 16 against 16 : 0.842 1.000 1.187
+   its members counted, 64 against 64 : 0.919 1.000 1.089
+   two and two counted, a member of one against a member of the other: 0.413 1.001 2.416
+   each system one member, whole against whole: 0.414 1.002 2.414  inside one: 0.415 1.001 2.417
+   each system one member, a member inside one against a member inside the other: 0.306 1.003 3.269

@@ -488,6 +488,36 @@ It measures the half of R1732 that is not true by definition: the read's own res
 members while the stage's numbers move on the same draws, and the one place the count reaches into a pair is where a
 whole, the double vantage's, has been put in (essay 60).
 
+**Joining fixes the thumb.** A pair by itself leaves its thumb free. A quarter turn that takes a to t b, and b to
+−a/t, comes back to the start in four whatever t is, and so a pair never says what its thumb is: the scale a classical
+Cauchy has to have fitted. Three pairs that close do say. Give a and b, b and c, c and a a thumb each and go round
+from a to b to c to a: a comes back as the product of the three thumbs. Unless that is 1, it comes back different every
+time and the turns never close. So two of the thumbs fix the third, which is §1's rule for shares said of thumbs. And
+if the three are one thumb, t³ = 1, and it is 1: one of each member counts as one of every other, and the three pairs'
+nexuses meet at a = b = c. Thumbs of 1.01 each do not close.
+
+That the members share a thumb is put in. Thumbs of 2, 3 and 1/6 close too, the same relation space with each member
+told in a unit of its own. And what is settled is a ratio: as a length the thumb stays free, and no direction sees it.
+Checked in fractions (`plans/closing-thumb.md`, `runs/closing-thumb/check.py`).
+
+*The count makes the shape.* With the members alike and joined whole, each pointing either way, all that is left to
+choose is how many there are. One member is two opposite points; two are the circle, four pieces; three are the sphere,
+eight; four are the sphere one dimension up, sixteen. The pair's read is the same in every one of them. These are the
+double vantage's shapes, held whole, and only the round ones; and nothing here says why a read would have three.
+
+*A relation space as a member.* Suppose two whole relation spaces are tied, so that they are a relation and not two
+amounts (§1). If each counts as one member, whole stands to whole as a stands to b: the same Cauchy, the nexus where
+the two are equal, and the same again a level up, without end. That goes outward as the cycle goes inward, where a slot
+kept is laid out as a whole relation space (§5), and it gives shapes the count does not: a ring whose every place is a
+ring is a torus. If instead the members inside are counted, the levels run together, two and two are four, and whole
+against whole is no longer the Cauchy: it narrows about the nexus as the two grow, half of all shares from 0.58 to 1.73
+for two against two and from 0.92 to 1.09 for sixty-four against sixty-four. Large things told so look settled against
+each other, which is averaging. What would tie two systems, or make one count as a single member, is not known (R1671).
+This passage is a supposition and not a finding.
+
+The pieces of all three are classical (loops that must multiply to 1, as exchange rates do; the cube's turns; the
+spheres' areas; the F law); the assembly was not searched.
+
 ## 3. The read
 
 **What a read is.** A read holds a relation space whole: every way a and b stand, from home to the horizon, with the
