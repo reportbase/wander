@@ -158,7 +158,7 @@ exactly where the one is to the other as the tube is cut.
 
 *Sources.* `plank.html`, `any-centre.html`; `runs/read-alone/tube.py`, `plank.py` and `check.py`, with their
 outputs; *Reads and Writes* §1 ("Natural or made", "A new nexus"), §3 ("The read by itself"), §4 ("The nexus is a
-balance") and §5 ("A plank on a log", "One mechanism", "The thumb is the unit", "What it is for");
+balance") and §5a ("A plank on a log", "One mechanism", "The thumb is the unit", "What it is for");
 `plans/centre-or-unit.md`, `resolver-and-thumb.md`; essay 62; the rulings R1580, R1677, R1692, R1698, R1701, R1703
 and R1751 to R1759 in `papers/serial-parallel-nowhere.md`.
 Classical: Boyle's law and the ideal gas; Archimedes on the lever; tangent addition.

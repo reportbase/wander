@@ -36,7 +36,7 @@ relation space, the next read; so reads and writes go in a cycle (§5).
 
 **A mechanism.** Take any two continuous things that something acts on alike, as gravity does on two weights, and tie
 them so that a + b = 1. Which way they tip drives a point, the **thumb**, to where the two are level, with neither
-size known, and the read is counted in it (§5; R1755 to R1757). By itself it says nothing of a and b. It sets the
+size known, and the read is counted in it (§5a; R1755 to R1757). By itself it says nothing of a and b. It sets the
 unit, and is for reading other things against them (R1758). Its parts are old; put together so, they were not found,
 on a thin search.
 
@@ -760,7 +760,7 @@ them moved by halving, each move asked only which side is down: the answer is a 
 back, is the share B/(A + B), the same when both are scaled alike. So a strength alone has no value; one taken as the
 thumb, the rest are in thumbs. Three questions, then, by what they ask of what is pointed at: same or different, of
 two, gives places; which is more, of two, gives shares of strength; how much, of one, is an amount, and is not read
-(R1709). The balance is the lever's, classical, and here a picture (§5; R1654).
+(R1709). The balance is the lever's, classical, and here a picture (§5a; R1654).
 
 **The nexus is a balance** (R1753). Set two streams of unknown size against each other, on a beam with its pivot in
 the middle. They are level only where a = b, and which way they tip says which is the greater. Neither size is known
@@ -823,9 +823,9 @@ metaphor only (R1670).
 
 ## 5. The cycle
 
-The section goes in six parts: the cycle, a bit and the relation space it implies; the ring its K places make; what
-closes when there are three members; how the ring and the map follow from the single vantage; the mechanism that
-drives the thumb to the nexus, and what it is for; and the cycle run.
+The section goes in five parts: the cycle, a bit and the relation space it implies; the ring its K places make; what
+closes when there are three members; how the ring and the map follow from the single vantage; and the cycle run. How
+the next act is set is not shown; a mechanism that could set it has a section of its own (§5a).
 
 **A bit and its relation space imply each other.** A write leaves a bit and, by moving the pivot, fixes the next read's
 two ends; a bit picked implies its relation space, two ends and every way they relate, which is the next read (R1645).
@@ -1141,83 +1141,6 @@ numbers already had (as the Z-torsors, Bezem, Buchholtz, Grayson and Shulman 202
 rings at a prime, Prüfer's group); it was not found building it before them (R1717). It is a candidate for new as an
 assembly and a derivation, and not as a number (R1698).
 
-**The balance beam.** How the next act is set is not shown; one candidate is a beam (R1654, R1655). Its reading, (A −
-B)/(A + B), is a − b on the chord, level at the nexus, and its tilt is the bit of a K = 2 read; the write moves the
-pivot toward level by that bit, as a steelyard is levelled, with no quotient formed. Its one choice is the step rule
-(halve, fixed, a gear), measured in BTL. What tips it need not be gravity: the tilt is the sign of a − b for any two
-parties. *The Balance* is a retired bench, to be re-run before it is cited.
-
-**A plank on a log.** The step rule need not be chosen (Tom: "without knowing anything about the size of a and b, we
-know their combined Nexus with the help of gravity. with that we drive the thumb"; R1755). Lay a thin plank across a
-round log and let a and b pull on its ends. It touches the log in one place, which is the thumb. The heavier side goes
-down, the plank rolls, and the place it touches at moves toward the heavier side until the two pulls about it are
-equal. Rolling without slipping, it rests at the share b/(a + b) from a's end, exactly, and the rest is stable at any
-tilt under a right angle; both loads k times as large make the same motion (in symbols, `runs/read-alone/plank.py`;
-`plank.html` shows it). So the read forces a thumb, and something outside it, here gravity, drives the thumb to the
-nexus, by which way the two tip and without either size.
-
-The place on the plank is their share; the nexus is that they are equal about it. The read is counted in the thumb
-(R1757, below): beside the plank the page draws its ring of K, which stands still, the thumb half way round at every
-moment, and marks on the plank where the slots' edges fall, which go with the thumb. The plank needs friction to come
-to rest, it lags behind streams that change, and a plank with a weight of its own rests nearer the middle. It is one
-thing in the world that drives a thumb so, and not a showing that every thumb is driven. The rocking plank is
-classical, the reading the series'.
-
-**One mechanism.** The whole assembly is one mechanism (Tom: "this assembly seems like a mechanism, just plug in a and
-b"; R1756). Plug in any two continuous things that something acts on alike, tied so that a + b = 1, and all goes as on
-the plank: only a and b change, and the mechanism does not. What acts on both can change as well. Seal a gas on each
-side of a wall that slides in a tube, both at one temperature. The harder push moves the wall until the two pushes are
-equal, and the wall then cuts the tube as a is to b, exactly and stably, with no gravity in it (the ideal gas law;
-`runs/read-alone/tube.py`). That is the one bar and the one divider of the demos as a thing, its divider moved by a
-and b themselves. The plank and the wall rest opposite ways round, the plank touching toward the heavier side and the
-wall standing away from the greater amount, so home must be matched in going from one to the other. `plank.html` has
-both drivers and matches it: changing the one for the other when all is at rest leaves the share and the read as they
-were.
-
-The plank and the tube both make the relation space (R1752), so what they give is how a and b compare there, and says
-nothing of whether they were related before.
-
-**The thumb is the unit.** The thumb is the read's unit, and not its centre (R1757). What drives it says how a stands
-to b, one number, and leaves the two ends alone, all a and all b; and a linear recombination that keeps both ends is a
-change of unit and nothing else. So that is the one thing the read has free. Half of the read lies on each side of the
-thumb, at every share: home to the thumb, and the thumb to all b. Stood on the thumb as a centre, the read would have
-2 atan(b/a)/π of its weight on a's side, 0.156 at eight parts to two, and a half only at a = b; and it would have to
-be told that one of a counts as one of b before anything was level. The read's centre is home, which the orientation
-gives (R1744), not a and b. So what drives the thumb sets how far, and the orientation from where: the pivot and the
-picked point of R1633, the thumb the gap between them. Any place can still be home (§3); two streams do not say which
-(`plans/centre-or-unit.md`, `runs/read-alone/centre-unit.py`).
-
-**What it is for.** The level sets the unit, and by itself the mechanism tells nothing more (R1758). Its own ring says
-nothing of a and b, the thumb being half way round it whatever they are; what they did is in where the thumb went, a
-size and not one of K. The ring is for reading other things against them. A share, like a strength, is told in slots
-only against another.
-
-Take two more streams, c and d, and give them a mechanism of their own, with a thumb of its own. That thumb rests
-where c and d are level, and its place falls in one of the K slots of the first thumb's ring: the slot of d/c counted
-in b/a, which is (d/c)/(b/a). Now any of the four, changed by itself, moves it. So c and d can go to another slot when
-b changes, though neither of them has changed. Either pair made ten times as large, with the other left alone, leaves
-it where it was, so the two pairs need no size and no unit in common. Nor need the same thing act on both pairs:
-gravity can drive the one thumb and two gases the other. Only the share is carried across (R1759). What must be
-matched is which of each pair is home, since c and d named the other way round put c/d in place of d/c, and that is
-another slot. The slot says how the two shares stand to each other, and that is all there is to tell.
-
-One stream more, and not two, is told against b alone. Set c against a, with a on both planks, and its slot is that of
-(c/a)/(b/a) = c/b: a moves both thumbs and, once they are at rest, drops out. It is the third pair's share, got from
-the other two (§1; R1721). `plank.html` shows two pairs, each on a plank or in a tube.
-
-**What was found of the mechanism.** The parts are old, and a thin search (twenty web searches, few of the papers
-opened; `plans/mechanism-literature.md`) found no one who had put them together so. Balances that give a proportion
-with neither weight known are an old trade (Ward 1988 names several). The nearest thing found is an electrical one,
-the tracking resolver converter: two signals go in, a loop is driven by which way they are out until nothing is left
-over, only their ratio counts, and the answer is one of K equal steps of a turn.
-
-It is the same balance. Each holds a pair (p, q) and is moved by the sign of b p − a q, the converter on the arc and
-the plank on the chord, and they are level at the same share. They part in what the share is for. The converter asks
-which slot of a ring already there the share falls in, and so must be told the unit beforehand; its ring is the whole
-turn, closed from outside, a read's slots one quarter of it. The driven thumb makes the share the unit, and need not
-be told. A change of unit carries the one to the other, and the converter's answer is where one driven thumb falls on
-another's ring (`plans/resolver-and-thumb.md`, `runs/read-alone/resolver.py`, in fractions).
-
 **The cycle closed, with no ledger.** Run on a page (`browse-cycle.html`), the cycle needs nothing beside the read and
 the write:
 - the K slots are laid once, from K;
@@ -1290,6 +1213,89 @@ cycle rests on it. §15 states it, with what was measured. Time, where it enters
 where the writes are (R1620). That hypothesis's handle is a tick, and it fixes none: measured orbits bound one below
 3·10⁻⁷ of Mercury's period and a twentieth of a second in the double pulsar, and find no trace (TCK). Until the tick is
 tied to something the cycle names, the world of cycles is a reading, and no run is planned on it (R1698).
+
+## 5a. A mechanism
+
+A read is whole by itself (§3), and where its thumb goes is not the read's to say (R1701). This section gives one
+thing that says it: a mechanism that drives the thumb to the nexus. It comes to the mechanism by way of a balance
+beam, says what it is for, and says what was found of it. Neither the read nor the cycle rests on it.
+
+**The balance beam.** How the next act is set is not shown; one candidate is a beam (R1654, R1655). Its reading, (A −
+B)/(A + B), is a − b on the chord, level at the nexus, and its tilt is the bit of a K = 2 read; the write moves the
+pivot toward level by that bit, as a steelyard is levelled, with no quotient formed. Its one choice is the step rule
+(halve, fixed, a gear), measured in BTL. What tips it need not be gravity: the tilt is the sign of a − b for any two
+parties. *The Balance* is a retired bench, to be re-run before it is cited.
+
+**A plank on a log.** The step rule need not be chosen (Tom: "without knowing anything about the size of a and b, we
+know their combined Nexus with the help of gravity. with that we drive the thumb"; R1755). Lay a thin plank across a
+round log and let a and b pull on its ends. It touches the log in one place, which is the thumb. The heavier side goes
+down, the plank rolls, and the place it touches at moves toward the heavier side until the two pulls about it are
+equal. Rolling without slipping, it rests at the share b/(a + b) from a's end, exactly, and the rest is stable at any
+tilt under a right angle; both loads k times as large make the same motion (in symbols, `runs/read-alone/plank.py`;
+`plank.html` shows it). So the read forces a thumb, and something outside it, here gravity, drives the thumb to the
+nexus, by which way the two tip and without either size.
+
+The place on the plank is their share; the nexus is that they are equal about it. The read is counted in the thumb
+(R1757, below): beside the plank the page draws its ring of K, which stands still, the thumb half way round at every
+moment, and marks on the plank where the slots' edges fall, which go with the thumb. The plank needs friction to come
+to rest, it lags behind streams that change, and a plank with a weight of its own rests nearer the middle. It is one
+thing in the world that drives a thumb so, and not a showing that every thumb is driven. The rocking plank is
+classical, the reading the series'.
+
+**One mechanism.** The whole assembly is one mechanism (Tom: "this assembly seems like a mechanism, just plug in a and
+b"; R1756). Plug in any two continuous things that something acts on alike, tied so that a + b = 1, and all goes as on
+the plank: only a and b change, and the mechanism does not. What acts on both can change as well. Seal a gas on each
+side of a wall that slides in a tube, both at one temperature. The harder push moves the wall until the two pushes are
+equal, and the wall then cuts the tube as a is to b, exactly and stably, with no gravity in it (the ideal gas law;
+`runs/read-alone/tube.py`). That is the one bar and the one divider of the demos as a thing, its divider moved by a
+and b themselves. The plank and the wall rest opposite ways round, the plank touching toward the heavier side and the
+wall standing away from the greater amount, so home must be matched in going from one to the other. `plank.html` has
+both drivers and matches it: changing the one for the other when all is at rest leaves the share and the read as they
+were.
+
+The plank and the tube both make the relation space (R1752), so what they give is how a and b compare there, and says
+nothing of whether they were related before.
+
+**The thumb is the unit.** The thumb is the read's unit, and not its centre (R1757). What drives it says how a stands
+to b, one number, and leaves the two ends alone, all a and all b; and a linear recombination that keeps both ends is a
+change of unit and nothing else. So that is the one thing the read has free. Half of the read lies on each side of the
+thumb, at every share: home to the thumb, and the thumb to all b. Stood on the thumb as a centre, the read would have
+2 atan(b/a)/π of its weight on a's side, 0.156 at eight parts to two, and a half only at a = b; and it would have to
+be told that one of a counts as one of b before anything was level. The read's centre is home, which the orientation
+gives (R1744), not a and b. So what drives the thumb sets how far, and the orientation from where: the pivot and the
+picked point of R1633, the thumb the gap between them. Any place can still be home (§3); two streams do not say which
+(`plans/centre-or-unit.md`, `runs/read-alone/centre-unit.py`).
+
+**What it is for.** The level sets the unit, and by itself the mechanism tells nothing more (R1758). Its own ring says
+nothing of a and b, the thumb being half way round it whatever they are; what they did is in where the thumb went, a
+size and not one of K. The ring is for reading other things against them. A share, like a strength, is told in slots
+only against another.
+
+Take two more streams, c and d, and give them a mechanism of their own, with a thumb of its own. That thumb rests
+where c and d are level, and its place falls in one of the K slots of the first thumb's ring: the slot of d/c counted
+in b/a, which is (d/c)/(b/a). Now any of the four, changed by itself, moves it. So c and d can go to another slot when
+b changes, though neither of them has changed. Either pair made ten times as large, with the other left alone, leaves
+it where it was, so the two pairs need no size and no unit in common. Nor need the same thing act on both pairs:
+gravity can drive the one thumb and two gases the other. Only the share is carried across (R1759). What must be
+matched is which of each pair is home, since c and d named the other way round put c/d in place of d/c, and that is
+another slot. The slot says how the two shares stand to each other, and that is all there is to tell.
+
+One stream more, and not two, is told against b alone. Set c against a, with a on both planks, and its slot is that of
+(c/a)/(b/a) = c/b: a moves both thumbs and, once they are at rest, drops out. It is the third pair's share, got from
+the other two (§1; R1721). `plank.html` shows two pairs, each on a plank or in a tube.
+
+**What was found of it.** The parts are old, and a thin search (twenty web searches, few of the papers opened;
+`plans/mechanism-literature.md`) found no one who had put them together so. Balances that give a proportion with
+neither weight known are an old trade (Ward 1988 names several). The nearest thing found is an electrical one, the
+tracking resolver converter: two signals go in, a loop is driven by which way they are out until nothing is left over,
+only their ratio counts, and the answer is one of K equal steps of a turn.
+
+It is the same balance. Each holds a pair (p, q) and is moved by the sign of b p − a q, the converter on the arc and
+the plank on the chord, and they are level at the same share. They part in what the share is for. The converter asks
+which slot of a ring already there the share falls in, and so must be told the unit beforehand; its ring is the whole
+turn, closed from outside, a read's slots one quarter of it. The driven thumb makes the share the unit, and need not
+be told. A change of unit carries the one to the other, and the converter's answer is where one driven thumb falls on
+another's ring (`plans/resolver-and-thumb.md`, `runs/read-alone/resolver.py`, in fractions).
 
 ## 6. The two vantages
 
@@ -3126,7 +3132,7 @@ The chain is not from nothing: it puts in that a and b recombine linearly, or th
 classical; as an assembly and a derivation it is a candidate for new, on a thin search, and it gives no new number
 (R1698).
 
-The read has a mechanism besides (§5; R1756): any a and b that something acts on alike, tied so that a + b = 1, a
+The read has a mechanism besides (§5a; R1756): any a and b that something acts on alike, tied so that a + b = 1, a
 thumb driven by which way they tip to where they are level, and the ring of K counted in it. No size is known and no
 unit is agreed beforehand; the level sets the unit, for reading other things against a and b (R1758). Driving to level
 is not ours: weighing by proportion is an old trade, and the tracking resolver converter is the same balance put to
@@ -3209,7 +3215,7 @@ assessments plainly, and they change with the evidence (R1203). What has changed
 Pages that show what the paper says, with no text of their own: *A relation space* (`relation-space.html`), *K, the
 capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-chord.html`), for §1 to §3 and §6;
 `apex.html` for §1, `members.html` for §2; `compare.html` and `tipping.html` for §4; `join.html`, `sieve.html` and
-`reels.html` for §5; `any-centre.html` for §3; `plank.html` for §5.
+`reels.html` for §5; `any-centre.html` for §3; `plank.html` for §5a.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and

@@ -12757,6 +12757,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   moved beside the bit, and four long passages are opened up. One thing added: the plank touches toward the heavier
   side and the tube's wall stands away from the greater amount, so home must be matched between them, as essay 63
   had it. No new claim.
+- **§5a, the mechanism** (22 Dec 2026; Tom: "yes, give the mechanism its own section"). *Reads and Writes* §5a, "A
+  mechanism", holds the passages from the balance beam to the search, moved whole out of §5; entries above that say
+  §5 of them mean §5a. The new section says that neither the read nor the cycle rests on it. No new claim.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
