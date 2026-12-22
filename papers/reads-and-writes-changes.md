@@ -437,3 +437,5 @@ the Closing's assembly begins with the one relation. No new claim.*
 the dual vantage throughout, but in one quoted line in §14. The Opening, §1 and §6 say what B = A declares: that the 1
 between a and b is a length, the equality being the facings' (§2); §6's "B = A and B*" adds that B*/A is the amounts';
 one of the dual vantage's flaws now reads "a size A as if measured".*
+*22 December 2026: R1768 recorded (Tom: "rule the bridge reading too"). §5a's "What it is for", §6's "B = A and B*" and
+§9's list of physics' bridges each say that the mechanism, with a's size known and both amounts on one beam, gives B*/A.*
