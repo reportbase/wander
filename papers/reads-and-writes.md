@@ -1353,7 +1353,9 @@ picked point of R1633, the thumb the gap between them. Any place can still be ho
 **What it is for.** The level sets the unit, and by itself the mechanism tells nothing more (R1758). Its own ring says
 nothing of a and b, the thumb being half way round it whatever they are; what they did is in where the thumb went, a
 size and not one of K. The ring is for reading other things against them. A share, like a strength, is told in slots
-only against another.
+only against another. Where the thumb went is still worth having: where a's size is known and both amounts can be set on
+one beam, the place it rests at gives b's size against it, B*/A, so the mechanism is one of the bridges of §6 and §9
+(R1768). That is a place on the beam, an amount, and never one of K.
 
 Take two more streams, c and d, and give them a mechanism of their own, with a thumb of its own. That thumb rests
 where c and d are level, and its place falls in one of the K slots of the first thumb's ring: the slot of d/c counted
@@ -1415,9 +1417,10 @@ an assembly, resting on searches already made, and it is a framing, not a new nu
 **B = A and B*.** B = A is declared in every case where amounts are wanted; what is inferred is B*, b's true size. The
 equality is the facings' and is no guess; the declaration is the size, and how far the true sizes stand from it, B*/A,
 is the amounts', the paint's, as amounts are what move a thumb (§2; R1766). A wrong B* costs one factor in amounts, the
-same on both sides of the nexus and least at the median, and one bridge corrects it. Drawing B at other than A costs the
-structure: no turn, no Cauchy at the nexus (R1613, R215). The B of B = A is a drawing, never a measured breadth; B* is
-the breadth, never read (R1633).
+same on both sides of the nexus and least at the median, and one bridge corrects it. The mechanism of §5a is one: where
+a's size is A and both amounts can be set on one beam, the place the thumb rests at, b/(a + b) of the way from a's end,
+gives B*/A (R1768). Drawing B at other than A costs the structure: no turn, no Cauchy at the nexus (R1613, R215). The B
+of B = A is a drawing, never a measured breadth; B* is the breadth, never read (R1633).
 
 **What the dual vantage reconciles, and what it costs.** It joins two opposites in one figure by B = A: things
 (discrete, with sizes, held from both sides) and the relation (continuous, without size); it gives the relation a scale
@@ -1890,20 +1893,21 @@ chain completed and plotted (R1428), and only it has a mean of the figure. A cir
 
 **The zero: a unit carried in.** No read or extent gives a size; an amount needs a unit carried in, a write (R230,
 R231). The routes are physics' bridges: a survey from one measured baseline (Snellius 1617; Roy 1784–85); a bounce,
-whose height and period give g = 8y/P²; a candle of known output, d = √(L/4πF). The dual vantage gets amounts by
-declaring B = A, every amount then off by B\*/A until a bridge corrects it (R1613). Set side by side on one scene the
-two came out the same, "0 missing and 0 extra"; the record keeps up with the read (TWK runs 15 to 17). **Similarity,
-from one standpoint and from none** (SHD). An embedding holds every vector in one frame, each coordinate an amount on
-its own axis: the dual vantage, its cosine x·y/(|x||y|) a function of an angle with no standpoint and both
-hemispheres. Read from a query q, a is the part along q and every reading is over that one a: the shared denominator
-ties the readings, their logs correlating at exactly ½ against 0 over their own denominators, and the share with every
-reading inside its corner is 1/(n + 1) against ½ⁿ, one in 769 against 2⁻⁷⁶⁸ at 768 readings. In front, s grows as the
-cosine falls, so the two rank alike. On GloVe with SimLex-999 and WordSim-353 both ranked 0.265 and 0.503, unmoved when
-each vector is scaled by its own factor, where Euclidean distance, an amount, fell to 0.04 and below 0.15; own
-denominators scored worst, 0.192 and 0.238; 1.4% of WordSim's pairs lie behind q, where cosine ranks and the read does
-not reach. Two findings are the embedding's: on SimLex Euclidean edges cosine, 0.276 against 0.265 (the prediction that
-cosine beats it on both lists was killed), and its directions are far from an even sky, about 133,000 times the even
-share within 45° of a word (58,000 with the mean removed). Neither vantage is called better (essay 27).
+whose height and period give g = 8y/P²; a candle of known output, d = √(L/4πF); a balance, both amounts on one beam and
+a's known, the thumb resting at b's share of the two (§5a; R1768). The dual vantage gets amounts by declaring B = A,
+every amount then off by B\*/A until a bridge corrects it (R1613). Set side by side on one scene the two came out the
+same, "0 missing and 0 extra"; the record keeps up with the read (TWK runs 15 to 17). **Similarity, from one standpoint
+and from none** (SHD). An embedding holds every vector in one frame, each coordinate an amount on its own axis: the dual
+vantage, its cosine x·y/(|x||y|) a function of an angle with no standpoint and both hemispheres. Read from a query q, a
+is the part along q and every reading is over that one a: the shared denominator ties the readings, their logs
+correlating at exactly ½ against 0 over their own denominators, and the share with every reading inside its corner is
+1/(n + 1) against ½ⁿ, one in 769 against 2⁻⁷⁶⁸ at 768 readings. In front, s grows as the cosine falls, so the two rank
+alike. On GloVe with SimLex-999 and WordSim-353 both ranked 0.265 and 0.503, unmoved when each vector is scaled by its
+own factor, where Euclidean distance, an amount, fell to 0.04 and below 0.15; own denominators scored worst, 0.192 and
+0.238; 1.4% of WordSim's pairs lie behind q, where cosine ranks and the read does not reach. Two findings are the
+embedding's: on SimLex Euclidean edges cosine, 0.276 against 0.265 (the prediction that cosine beats it on both lists
+was killed), and its directions are far from an even sky, about 133,000 times the even share within 45° of a word
+(58,000 with the mean removed). Neither vantage is called better (essay 27).
 
 **A worked example: the mountain and the thumb.** Hold out a thumb, one mile wide in an agreed unit, at a range twenty
 miles wide and ten miles off.

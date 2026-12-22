@@ -1,3 +1,5 @@
+*The mechanism as a bridge (22 Dec 2026, Tom: "rule the bridge reading too"; R1768).* `papers/reads-and-writes.md` §5a, §6 and §9: with a's size known and both amounts on one beam, where the thumb rests gives B*/A.
+
 *B = A, and the dual vantage (22 Dec 2026, Tom: "yes, rename and record the b=a ruling"; R1766, R1767).* `papers/reads-and-writes.md`: the Opening, §1 and §6 say B = A declares that the 1 is a length, not that a and b are equal; the double vantage is renamed the dual vantage in the paper and `CLAUDE.md`.
 
 *The one relation carried further (22 Dec 2026, Tom: "this simplification might be helpful to other parts of the paper"; "yes").* `papers/reads-and-writes.md`: the Opening, §2's table, §3's read by itself (the thumb no longer left free), §6a and the Closing.
