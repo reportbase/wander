@@ -1166,9 +1166,16 @@ picked point of R1633, the thumb the gap between them. Any place can still be ho
 `plans/mechanism-literature.md`) found no one who had put them together so. Balances that give a proportion with
 neither weight known are an old trade (Ward 1988 names several). The nearest thing found is an electrical one, the
 tracking resolver converter: two signals go in, a loop is driven by which way they are out until nothing is left over,
-only their ratio counts, and the answer is one of K equal steps of a turn, which are K equal shares of the Cauchy in
-b/a. There the ring is fixed and the level finds a place on it; here the level sets the unit, and the ring is counted
-in that. That step is small, and was not found.
+only their ratio counts, and the answer is one of K equal steps of a turn.
+
+It is the same balance. Each holds a pair (p, q) and is moved by the sign of b p − a q, the converter on the arc and
+the plank on the chord, and they are level at the same share. They part in what the share is for. The converter asks
+which slot of a ring already there the share falls in, and so must be told beforehand that one of a counts as one of
+b; its ring is the whole turn, closed from outside, a read's slots one quarter of it. The driven thumb makes the share
+the unit. It need not be told, and it pays for that: the thumb is half way round whatever a and b are, so its ring
+says nothing of a and b, and is for reading other things against them. A change of unit carries the one to the other,
+and the converter's answer is where one driven thumb falls on another's ring. So a share, like a strength, is told in
+slots only against another (`plans/resolver-and-thumb.md`, `runs/read-alone/resolver.py`, in fractions).
 
 **The cycle closed, with no ledger.** Run on a page (`browse-cycle.html`), the cycle needs nothing beside the read and
 the write:

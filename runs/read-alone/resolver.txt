@@ -1,0 +1,21 @@
+1. One level condition. Held pair (p, q); what is left over is b p - a q.
+   the same sign at every place held, and plank = converter/(p + q): 20000 of 20000
+   all three level at the one share b/a: 20000 of 20000
+2. The converter answers with a slot; the driven thumb always stands half way.
+   a=  8 b=  2: converter slot  2 of 16; in its own thumb (m a, b) slot 8 (the edge at half way, tie up)
+   a=  2 b=  8: converter slot 13 of 16; in its own thumb (m a, b) slot 8 (the edge at half way, tie up)
+   a=  5 b=  5: converter slot  8 of 16; in its own thumb (m a, b) slot 8 (the edge at half way, tie up)
+   a=100 b=  1: converter slot  0 of 16; in its own thumb (m a, b) slot 8 (the edge at half way, tie up)
+3. A change of unit carries one ring to the other.
+   slot of s on the ring counted in m = slot of s/m on the fixed ring: 4000 of 4000
+4. Count b in another unit (b becomes g b).
+   converter's answer changes: 3751 of 4000; what falls in the thumb's slots stays: 4000 of 4000
+5. The converter's answer is one thumb read on another's ring.
+   reference thumb of a level pair gives the converter's slot: 4000 of 4000
+   with a reference sent through the same two channels the unit drops out: 4000 of 4000
+6. A gain g left in one channel (floats): worst error, found and by (g - 1)/(2 sqrt g).
+   g=1.01: 0.004975 at b/a=0.9950; 0.004975 at 0.9950
+   g=1.1: 0.047637 at b/a=0.9535; 0.047637 at 0.9535
+   g=2.0: 0.339837 at b/a=0.7071; 0.339837 at 0.7071
+7. The ring. One turn of the converter is four facings; past all b it goes on to a = -b, not home.
+   steps with a, b both 0 or more: 4 of 16 ; the step after the last of them has a = -0.195

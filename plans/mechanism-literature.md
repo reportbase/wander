@@ -31,11 +31,13 @@ steps of the turn are equal shares of the Cauchy in b/a: that is one identity, s
 built and sold for decades with a driver, a level, no sizes and a ring of K, and no page seen calls its steps the
 Cauchy's.
 
-It differs in three ways.
+It differs in four ways; the first is worked out in `plans/resolver-and-thumb.md`.
 
 - **What is found.** Its ring is fixed and the null finds a *place* on it. In ours the null sets the *unit* and the
   ring is counted in that. At eight parts to two its answer is a slot near home; ours has the thumb half way round,
   always.
+- **Its ring.** It is the whole turn, four facings, and past all b it goes on to a below 0. A read's ring closes at the
+  join, and its slots are one quarter of the converter's.
 - **What ties a and b.** They are the two parts of one turned thing, a² + b² its strength. The plank and the tube
   tie two things that need have nothing to do with each other, by a + b = 1.
 - **What is said of it.** It is a way to measure an angle, and says nothing of what any read must be.

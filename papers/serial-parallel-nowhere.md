@@ -12711,6 +12711,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   on the ratio of two signals giving one of K equal steps of a turn, the Cauchy's equal shares: its ring is fixed and
   the level finds a place on it, where ours has the level set the unit (R1757). Never call the assembly new; name the
   converter with it.
+- **The converter and the thumb** (22 Dec 2026; Tom: "yes, work it out"; `plans/resolver-and-thumb.md`,
+  `runs/read-alone/resolver.py`). The tracking resolver converter and the driven thumb are one balance (the sign of b
+  p − a q) with two uses: a slot found on a ring already there, with the unit told beforehand, against the share made
+  the unit, with none told and nothing of a and b left in the ring. A change of unit carries one to the other. Its
+  ring is the circle (R1735), not the join's. Not ruled.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
