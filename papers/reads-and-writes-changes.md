@@ -235,3 +235,6 @@ the powers of a share called names for one stage (Tom: "Work on the ends"; "Corr
 for two as for three; §5 points to it (Tom: "Work on three members"; "Record the ruling").*
 *22 December 2026: these notes moved here from the front of the paper, no word of them changed (Tom: "Move the change
 notes").*
+*22 December 2026: Part I put right in four places: §5's handover says where home, the nexus and the horizon go for
+each half, and that the two routes are laid on both sides of home; §1 no longer calls "what a read holds is a relation
+space" the premise (R1719); §1's count and the Opening's "corner" (Tom: "Read Part I"; "Fix those first").*
