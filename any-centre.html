@@ -77,7 +77,10 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   'use strict';
   // THE READ BY ITSELF (R1751; plans/read-alone.md; Tom, 22 Dec 2026: "the read forces a density, maximum in the center.
   // however the density at the center must be read uniformly across the read").  A place is p, its share of the weight once
-  // round, and a colour is only its name: it says which place is which and nothing of what is there.  The read is centred at
+  // round, and its colour is the relation there: a parts of blue and b parts of red, mixed as light is, as on the other
+  // relation-space pages (Tom, the same day: "it would be better to use a true relation source"; it was a colour wheel,
+  // which is no relation of anything).  Home, all a, is at p = 0; all b is half way round; past it are the same ways of
+  // standing on home's other side.  Nothing in the colours says what a and b are.  The read is centred at
   // state.c; f = p - c, from -1/2 to 1/2, is where a place stands in the read.  The ring keeps the places still and moves
   // the centre; the line keeps the centre still and moves the places.  Once round is one relation space to either side.
   //
@@ -94,7 +97,11 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   var f1 = function (x) { return x.toFixed(1); }, $ = function (id) { return document.getElementById(id); };
   var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   function wrap(p) { return p - Math.floor(p); }
-  function colour(p) { return 'hsl(' + f1(20 + 360 * wrap(p)) + ' 62% 54%)'; }
+  // b's share of a place, on the chord a + b = 1: |s|/(1 + |s|), s the place's share seen from home.  The buckets' rule has
+  // no other side of home: past all b it begins again at all a.
+  var BLUE = [42, 92, 255], RED = [255, 50, 40];
+  function share(p) { if (state.rule === 'buckets') return wrap(2 * p); var a = Math.abs(Math.cos(Math.PI * p)), b = Math.abs(Math.sin(Math.PI * p)); return b / (a + b); }
+  function colour(p) { var x = share(p), out = []; for (var j = 0; j < 3; j++) out.push(Math.round(Math.pow((1 - x) * Math.pow(BLUE[j], 2.2) + x * Math.pow(RED[j], 2.2), 1 / 2.2))); return 'rgb(' + out.join(',') + ')'; }
   // the K slots' edges, the centre always in the middle of a slot; with K odd one edge is at the join, with K even the
   // far slot lies across it
   function edges() { var o = [], K = state.K; for (var j = 1; (j - 0.5) / K < 0.5 - 1e-9; j++) o.push(-(j - 0.5) / K, (j - 0.5) / K); if (K % 2) o.push(-0.5); return o.sort(function (a, b) { return a - b; }); }
@@ -170,7 +177,7 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   $('c').oninput = function () { var v = +this.value; stop(); halt(); state.c = v; draw(); };
   if (window.matchMedia) window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', draw);
   var rt = 0; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(draw, 120); });
-  window.__centre = { state: state, rules: RULES, edges: edges };
+  window.__centre = { state: state, share: share, rules: RULES, edges: edges };
   buttons(); draw();
 })();
 </script>
