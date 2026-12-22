@@ -12540,6 +12540,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   halving with the side given back, at rational chances, even on the stage, is the breath in and undoes it. A width of
   2^−n is spent in about n + 2 handovers (to 1%). It fits R1699's two uses and leaves R1695 as it is; no return to 2/π
   and π/2 (R1042, R1603). Candidate, not ruled; the paper is unchanged. No new number (R1698).
+- **K on both sides of the breath, added to the note** (22 Dec 2026; Tom: "k could used in the write as well.
+  reading and writing k, via the cautchy rings"; `plans/breath.md` "K on both sides", `runs/breath/rings.py`). A ring
+  of K pointers under the K-fold step lands on one place, each pointer with its own count of crossings, 0 to K − 1;
+  the one place drawn in by K is that ring; the count dropped by the one is the slot of K the other holds (K = 2 to
+  64, exact). Read by K and written by M, nothing is doubled and nothing left empty exactly when M = K (2 to 12). A
+  keeper seen in L places always tells the last d writes exactly when K^d divides L (R1715's tie). A Cauchy goes to a
+  Cauchy under it, log₂ K bits of narrowness a step. K is put in, on both sides at once (R1659 open). Classical (the
+  baker's step by K, digits); not searched. Candidate, not ruled; the paper is unchanged. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
