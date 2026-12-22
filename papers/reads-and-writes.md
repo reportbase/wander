@@ -1127,15 +1127,17 @@ choice is the step rule (halve, fixed, a gear), measured in BTL. What tips it ne
 of a − b for any two parties. *The Balance* is a retired bench, to be re-run before it is cited.
 
 **A plank on a log.** The step rule need not be chosen (Tom: "without knowing anything about the size of a and b, we
-know their combined Nexus with the help of gravity. with that we drive the thumb"; not ruled). Lay a thin plank across
-a round log and let a and b pull on its ends. It touches the log in one place, which is the thumb. The heavier side
-goes down, the plank rolls, and the place it touches at moves toward the heavier side until the two pulls about it are
+know their combined Nexus with the help of gravity. with that we drive the thumb"; R1755). Lay a thin plank across a
+round log and let a and b pull on its ends. It touches the log in one place, which is the thumb. The heavier side goes
+down, the plank rolls, and the place it touches at moves toward the heavier side until the two pulls about it are
 equal. Rolling without slipping, it rests at the share b/(a + b) from a's end, exactly, and the rest is stable at any
 tilt under a right angle; both loads k times as large make the same motion (in symbols, `runs/read-alone/plank.py`;
-`plank.html` shows it). So gravity drives the thumb to where the two are level, and nothing in it holds either size.
-It needs friction to come to rest, it lags behind streams that change, and a plank with a weight of its own rests
-nearer the middle. It is one thing in the world that drives a thumb so, and not a showing that every thumb is driven.
-The rocking plank is classical, the reading the series'.
+`plank.html` shows it). So the read forces a thumb, and something outside it, here gravity, drives the thumb to the
+nexus, by which way the two tip and without either size: at rest the two are level about the thumb. The place on the
+plank is their share; the nexus is that they are equal about it. It needs friction to come to rest, it lags behind
+streams that change, and a plank with a weight of its own rests nearer the middle. It is one thing in the world that
+drives a thumb so, and not a showing that every thumb is driven. The rocking plank is classical, the reading the
+series'.
 
 **The cycle closed, with no ledger.** Run on a page (`browse-cycle.html`), the cycle needs nothing beside the read and
 the write:

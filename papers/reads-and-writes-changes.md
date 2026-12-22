@@ -369,3 +369,5 @@ have their own nexus or median. bring a and b together into a relation space cre
 *22 December 2026: §5 has a passage, "A plank on a log", after the balance beam, and `plank.html` is in the list of
 pages (Tom: "without knowing anything about the size of a and b, we know their combined Nexus with the help of
 gravity. with that we drive the thumb"; "yes, make the demo"). Not ruled; no claim changed.*
+*22 December 2026: R1755 recorded, and the passage "A plank on a log" in §5 now says it (Tom, of the wording offered:
+"yes, record the ruling").*
