@@ -90,7 +90,7 @@ svg text { display: none; }
     // no density curve: the chord's 2 at the nexus and 1 at the ends are the chart's, not the stage's (R1735)
     o.push(DIVIDER.strip(x0, y - 9, x1 - x0, 18));
     // the nexus, the place the exchange leaves where it was
-    o.push('<path d="M' + X(0.5) + ' ' + (y - 15) + ' l10 15 l-10 15 l-10 -15Z" fill="' + css('--join') + '"/>');
+    o.push(DIVIDER.nexus(+X(0.5), y, 11));
     var a = state.p[0], b = state.p[1];
     if (a * b >= 0 && (a !== 0 || b !== 0)) {
       var t1 = b / (a + b), t2 = 1 - t1, xa = X(t1), xb = X(t2), top = y - 150;
@@ -117,7 +117,7 @@ svg text { display: none; }
       o.push('<circle cx="' + cx + '" cy="' + (cy + R) + '" r="14" fill="' + css('--panel') + '" stroke="' + css('--b') + '" stroke-width="4"/>');
       o.push('<line x1="' + (cx - 9) + '" y1="' + (cy + R - 9) + '" x2="' + (cx + 9) + '" y2="' + (cy + R + 9) + '" stroke="' + css('--b') + '" stroke-width="3"/>');
     }
-    o.push('<path d="M' + cx + ' ' + (cy - R - 16) + ' l11 16 l-11 16 l-11 -16Z" fill="' + css('--join') + '"/>');
+    o.push(DIVIDER.nexus(cx, cy - R, 11));
     // the place and its exchange, joined across the mirror
     var p = state.p, ex = [p[1], p[0]], P = pt(p[0], p[1]), Q = pt(ex[0], ex[1]), on = p[0] * p[1] >= 0;
     var col = on ? cut(Math.abs(p[1]) / (Math.abs(p[0]) + Math.abs(p[1]))) : css('--line');

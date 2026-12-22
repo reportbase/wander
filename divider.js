@@ -36,6 +36,14 @@ var DIVIDER = (function () {
     var shape = function (p, q, c) { return '<path d="M' + p.join('L') + 'L' + q.slice().reverse().join('L') + 'Z" fill="' + c + '"/>'; };
     return shape(mid, hi, B) + shape(lo, mid, A); }
 
+  // THE NEXUS, where a and b are equal, marked in gold on every page (Tom, the same day: "yes, mark the nexus on the
+  // demos.   the Nexus is important because it serves as a balance beam."). On a strip or an arc it is a diamond on the
+  // cut itself, where the two colours are the same height; under a bar, whose middle is the only place its divider makes
+  // them equal, it is a balance's pivot. It says nothing of the density, whose peak is the centre's (R1752).
+  var GOLD = 'var(--nexus, #e8a500)';
+  function nexus(x, y, r) { r = r || 7; return '<path class="nexus" d="M' + f(x) + ' ' + f(y - r) + 'l' + r + ' ' + r + 'l' + -r + ' ' + r + 'l' + -r + ' ' + -r + 'Z" fill="' + GOLD + '" stroke="var(--panel)" stroke-width="1.6"/>'; }
+  function pivot(x, y) { return '<path class="nexus" d="M' + f(x) + ' ' + f(y) + 'l11 18h-22Z" fill="' + GOLD + '"/>'; }
+
   // THE SCROLL BAR: one bar, one divider, moved by hand. get() gives b's share, or null where the page has no centre;
   // set(x) takes it. Its ends are leaned on and not reached. Returns what redraws it.
   function scroll(el, get, set) {
@@ -51,10 +59,10 @@ var DIVIDER = (function () {
     function draw() {
       W = el.clientWidth < 560 ? 420 : 860; var x = get(), w = W - 24, d = x == null ? 0 : 12 + w * (1 - x);
       svg.setAttribute('viewBox', '0 0 ' + W + ' 62'); svg.setAttribute('aria-valuenow', x == null ? '' : Math.round(100 * x));
-      svg.innerHTML = x == null ? '<rect x="12" y="10" width="' + w + '" height="32" fill="none" stroke="var(--hair)" stroke-width="2"/>' :
+      svg.innerHTML = pivot(W / 2, 43) + (x == null ? '<rect x="12" y="10" width="' + w + '" height="32" fill="none" stroke="var(--hair)" stroke-width="2"/>' :
         '<rect x="12" y="10" width="' + w + '" height="32" fill="' + B + '"/><rect x="12" y="10" width="' + f(d - 12) + '" height="32" fill="' + A + '"/>' +
-        '<path d="M' + f(d) + ' 6V46" stroke="var(--fg)" stroke-width="4" stroke-linecap="round"/><circle cx="' + f(d) + '" cy="48" r="9" fill="var(--panel)" stroke="var(--fg)" stroke-width="3"/>'; }
+        '<path d="M' + f(d) + ' 6V46" stroke="var(--fg)" stroke-width="4" stroke-linecap="round"/><circle cx="' + f(d) + '" cy="48" r="9" fill="var(--panel)" stroke="var(--fg)" stroke-width="3"/>'); }
     return draw; }
 
-  return { cut: cut, strip: strip, band: band, scroll: scroll };
+  return { cut: cut, strip: strip, band: band, nexus: nexus, pivot: pivot, scroll: scroll };
 })();
