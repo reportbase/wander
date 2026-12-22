@@ -10140,6 +10140,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   and b are equal about it (R1752). Not shown: that every thumb is driven so, or what drives one in general; R1655
   stands, gravity one play among others. Put in: no slipping, a friction, a plank with no weight. Classical; no new
   number (R1698).
+- **R1756** (22 Dec 2026; Tom: "this assembly seems like a mechanism, just plug in a and b"; then, of the wording
+  Claude offered, "yes, record the ruling"). The wording: the whole assembly is one mechanism. Plug in any two
+  continuous things that something acts on alike, tied so that a + b = 1: which way they tip drives the thumb to where
+  they are level, and the read, its peak and its ring of K, stands about the thumb. Only a and b change. The mechanism
+  does not, and neither size is ever known. Widens R1752, which said it of the read alone, to the read with what
+  drives its thumb (R1755). Three things are asked of a and b: continuous and never below nothing; something that acts
+  on both alike (R1753); something fixed that ties them. That the driver can be changed is shown by a second one: a
+  wall sliding in a sealed tube between two gases at one temperature rests at a/(a + b) from a's end, exactly and
+  stably, with no gravity (`runs/read-alone/tube.py`). Not shown: that any two things have something that acts on both
+  alike; that the result says anything of the two outside the tie, both drivers making the relation space (R1752).
+  Classical pieces, the assembly not searched; no new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
