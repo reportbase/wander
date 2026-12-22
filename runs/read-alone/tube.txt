@@ -1,3 +1,5 @@
 the wall rests at [a/(a + b)] of the tube from a's end
 slope of the push there: -q*(a + b)**3/(a*b*l) (below 0: it comes back)
 both k times as much, the same place: True
+as centre, the nearest half of the read runs from b/a = -3/5 to 5/3 ; as unit, half lies from home to b/a = 1/4
+checked by weight: 0.500000000000 and 0.500000000000
