@@ -154,3 +154,65 @@ weights; at k = ½ shares add as lots pooled.* It would correct R1740's third co
 Classical: the fundamental theorem of projective geometry, from memory; nothing searched, no new number (R1698).
 
 **Ruled** (22 Dec 2026; Tom: "Correct the ruling"): R1741, correcting R1740, in the wording offered.
+
+## Three members (22 Dec 2026, later)
+
+Tom: "Work on three members". R1741 needs three members, and the papers do not say a single vantage has three. Does it,
+of itself? Claude's guess beforehand was that a faced hemisphere does, having a whole ring of directions across it,
+with the risk that the word "hemisphere" already assumes it. Checked by `runs/linear-premise/members.py`. A wording is
+offered at the end; nothing is ruled and the paper is unchanged.
+
+**No, not of itself.** In space a faced hemisphere has a ring of directions across it, and that is three members at
+once. But the ring is there because space was put in the word: half of a circle, faced, has one direction across it,
+and the papers use "hemisphere" of the plane too (one hemisphere is two facings, four facings in the plane; R1106). So
+the question is whether anything else said of the vantage rules two members out. Nothing does. Here is a vantage of two
+members that has all of it, with a rule that is not linear, the lemniscate's: home and a horizon, anchored and
+different; no size; the exchange kept and the nexus its fixed place and its median; K equal slots closed into a ring by
+the join, neither end kept; any place as good a home as any other. Its K = 8 edges are 0.168, 0.365, 0.624, 1, … where
+the Cauchy's are 0.199, 0.414, 0.668, 1, …. So one hemisphere, no size and a finite capacity do not give three members,
+and with two they do not give the linear rule.
+
+**A pair cannot say.** The read of a pair is the same with 2 to 8 members (MEM), so nothing found in one, its nexus,
+its slots or its bit, tells how many there are. This agrees with R1732: why a read has the members it has is not known.
+
+**What a third gives a pair.** With three members shares can be added and multiplied by reads crossing, with nothing
+added by hand. To add t to s, both on the edge from a to b: go up from s toward c until the read from b to the nexus of
+a and c; the read from home through that place meets the b–c edge at s; the read from t to there crosses the same read
+from b at s + t; come down from c. Products are as short. In 500 pairs of fractions every sum and product was right and
+none of the 6,501 crossings fell outside the relation space, so no negative share is needed. The nexus's share added to
+itself gives 1, 2, 3, 4, 5. Two members have nothing to cross: a pair alone has no such sums, and its shares are named
+from outside. So with three members a share need not be given a name; reads name it, the name is k = 1, and R1741's
+second condition is then what a share is. That last step is a reading: shares had some other way, as lots, can still be
+named otherwise.
+
+**What a pair needs instead.** Not that a third member is there, only that one could be. Say that *a pair is the same
+pair whether or not a third member stands beside it*: what composes b/a with c absent is what composes it with c there.
+With c there the rule is linear, by R1741, and the turn about c moves b/a alike at every share of c (300 cases, exact).
+So it is linear with c absent. The lemniscate's pair fails this: it can be a pair by itself and never one of three.
+Then the linear rule comes out for two members as well, and the vantage need not be shown to have three.
+
+**What that costs.** It is a premise too, and it leans on R1741's two conditions for the three. It is one the series is
+already near: one relation space has been identified, and any two things anchored and turned are that one, whatever
+they are made of (R1692, R1693), which leaves no room for a pair that keeps another rule because it stands alone. MEM
+is not evidence for it: its places were drawn from the turn's even weight, where it holds as a classical fact. Its weak
+point is a pair that has no third in nature, a swing's height and rate or a spin's two amplitudes: that one could be
+there is said of the relation space, not of the thing.
+
+**Checked.**
+
+- The lemniscate's vantage by quadrature, 30 digits worked and the exchange kept to 10⁻¹⁷. That it is not linear: a
+  step of its ring changes four shares' cross-ratio (1.514, 1.506, 1.501, …), where the Cauchy's keeps it.
+- Sums and products by crossings, and the turn about c, in fractions.
+- Not checked: that nothing else in the papers rules out two members. What was read is §1, §5 and the rulings on the
+  vantage.
+
+**Classical.** Sums and products by crossings are von Staudt's algebra of throws (1857). The pattern is Desargues's
+theorem: a plane by itself need not have it, a plane that lies in a space does, and then its coordinates are numbers of
+a kind; a line by itself has nothing of the sort, and a line in a plane does. One search each, from summaries and not
+the works; one search for the Cauchy got from a pair's place among more, not found, which is thin. No new number
+(R1698).
+
+**The wording offered.** *A single vantage does not have three members of itself: a vantage of two meets everything
+said of it and can keep a rule that is not linear. It need not have them. A pair is the same pair whether or not a
+third member stands beside it, and with that the linear rule comes out for two members as it does for three (R1741).
+The premise is moved to the pair's sameness and not removed.*
