@@ -300,3 +300,5 @@ points to §5 for the chain (Tom: "Rewrite the Opening").*
 the mean removed), where it said 67,000 and 29,000. SHD's script counts over every word, those behind included, and
 divided by the front hemisphere's even share, twice the whole sky's; the counts are the run's own and its output is not
 edited.*
+*22 December 2026: §1 no longer says essay 43 "predates R1692"; the essay was rewritten to that ruling on 18 December
+and agrees with the paper.*

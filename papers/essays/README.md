@@ -1,5 +1,10 @@
 # What can be known from where one stands
 
+**Read [corrections.md](corrections.md) first.** These essays are working notes for AI sessions, not for publication,
+and many are behind the paper. It lists what each still says that the paper now denies. The accounts of reading,
+writing and the Cauchy further down this page are old too: where they call a read continuous, or say what a write is,
+the paper has it otherwise.
+
 A series of sixty essays, read in order, drafted from 28 October 2026. Each opens on something familiar, shows the geometry in
 full, says which older work saw which piece, and ends with what it changes. *Reads and Writes* (`../reads-and-writes.md`)
 is the source of truth; where an essay and it differ, the essay is the one to fix. Its physics, known physics sorted by
