@@ -12177,6 +12177,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   remedy. Notes added at the end of `plans/cbu7-plan.md` and `plans/hpx-plan.md`. Claude had said in chat that the
   word's result was found and not explained; CBU run 7 had named the hat-box theorem, so the account claims only the
   reading. No new number (R1698).
+- **Sky word corrected** (22 Dec 2026; Tom: "Correct the paragraph"). The entry above gave the word's three sign bits
+  to the closure. The scripts (`runs/cbu7/cbu7.py`, `runs/hpx/hpx2.py`) show the quadrants laid by quarter turns about
+  the axis, as R1737's are, but the face taken by |z| with the pair left as it was: a mirror, where R1738's turn runs
+  the pair the other way round. So the word is four quarter turns and a mirror, not the closure's eight turns; areas
+  and independence are unchanged. The polar wedges and their remedy were the HPX plan's before its run 2, now credited.
+  The word is an example of R1738, not evidence for it: any grid of latitude and longitude parts a direction so. The
+  error was Claude's. No ruling, no new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

@@ -225,8 +225,9 @@ only in slopes (Tom: "Yes").*
 
 *22 December 2026, R1738: §5 gains the axis: the member outside the read's pair, carrying which way the ring runs, its
 share open and even in its component (Tom: "Record the ruling").*
-*22 December 2026: §5 reads CBU run 7's sky word by the closure: the sign bits the octants, the ring the axis's share,
-the bearing the pair's, HPX's polar wedges the pair's ring shrinking at the axis (Tom: "Tie the sky word").*
+*22 December 2026: §5 reads CBU run 7's sky word by the closure: the ring the axis's share, the bearing the pair's, the
+quadrants quarter turns, the face a mirror and not one of the closure's turns (Tom: "Tie the sky word"; "Correct the
+paragraph").*
 
 ---
 
@@ -1021,17 +1022,20 @@ Cauchy in its slope at every height; the axis's is even in its component (Archim
 What is faced is the pair's home, inside the read; the axis is outside it, so it is not depth, a name a writer gives to
 whichever member it means.
 
-**The sky word, read by the closure.** CBU run 7's word for a direction (a face by the sign of the axis's component, a
-ring by q = (a² + b²)/c² against rational edges, a bearing by two sign bits and the bit cycle on b/a) has the closure's
-parts in it. Its three sign bits name one of eight octants, the copies the sphere held whole lays down, the double
-vantage's (R1737); within an octant it reads two shares and no more. The ring is the axis's share, open and even in its
-component, so its equal-area edges are rational: Archimedes' hat-box theorem in slope form, already named in CBU run 7.
-The bearing is the pair's share, the Cauchy in its slope at every height, read by the line's own bit cycle. That ring
-and bearing are independent under a round law is the closure as the a–b ring at every share of c. The wedges HPX run 2
-found at the poles (4.3 √Ω against HEALPix's 1.03) are the pair's ring shrinking to a point at the axis, where the four
-quadrants meet: equal bearings on every ring must thin there, and rings carrying 4·2^m bearings, more of them away from
-the axis, are the remedy run 4 measured (1.022). This reads results already had; the pieces are classical (Archimedes;
-the igloo grids, Crittenden and Turok 1998; HEALPix, Górski et al. 2005), and there is no new number (R1698).
+**The sky word, read by the closure.** CBU run 7's word for a direction is a face by the sign of the axis's component,
+a ring by q = (a² + b²)/c² against rational edges, and a bearing by the quadrant and the bit cycle on b/a. Within an
+octant it reads two shares and no more. The ring is the axis's share, open and even in its component, so its equal-area
+edges are rational: Archimedes' hat-box theorem in slope form, named in CBU run 7. The bearing is the pair's share, the
+Cauchy in its slope at every height, read by the line's own bit cycle. That ring and bearing are independent under a
+round law is the a–b ring at every share of c. The four quadrants are laid by quarter turns about the axis, as the
+closure's are (R1737), each quadrant's home the last one's horizon. The face is not the closure's: the word drops the
+sign of c and leaves the pair as it was, a mirror, where a turn that turns the axis over runs the pair the other way
+round (R1738). So the word is the four quarter turns and a mirror, not the closure's eight turns; its areas are the
+same either way. The wedges at the poles (HPX run 2, 4.3 √Ω against HEALPix's 1.03) are what the HPX plan said
+beforehand, the cost of equal bearings on every ring, and rings with different numbers of bearings its remedy (run 4,
+1.022); in these terms, the pair's ring shrinks to a point at the axis. The word was built before R1738, and any grid
+of latitude and longitude parts a direction so: this is an example, not evidence. The pieces are classical (Archimedes;
+the igloo grids, Crittenden and Turok 1998; HEALPix, Górski et al. 2005), with no new number (R1698).
 
 **What crosses the join.** The join is where going round is registered. A step across it is one whole turn; the whole
 numbers that count turns are the ring's own (classically the circle's winding number; Poincaré 1895); and anything
