@@ -12401,6 +12401,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   was measured. The physics paper, fourteen essays, the README of the essays, `essays.html`, `demos.html` and
   `pool.html` follow; plans, the archive and this log keep their words. "The hypothesis's own claims" is "The cycle's
   own claims".
+- **The physics paper put right** (22 Dec 2026; Tom: "Check physics paper", then "Fix those first"). Read whole
+  against *Reads and Writes* by six readers, each finding with its line; the serious ones put right. Most were
+  wordings older than the rulings: the stage credited with what a line, the bursts or the primes do (R1695, R1699), a
+  read called continuous (R1707), bodies that read (R1679), energy with momentum and LIGO's two detectors given a
+  relation space (R1692), agreement as owed (R1710). Facts put right: S2's mass (8% above the published 4.28·10⁶,
+  within 4% of what its orbit implies), A = gP²/8 as Galileo's law of fall, 104/41 as the Doppler factor squared, the
+  transformation bias where it said Lutz and Kelker's, the Březno depths (16% high, 21% low), Fama as Mandelbrot's
+  supporter. The mass, the drone's calls, BKT's quartiles and "ties elsewhere" in *Reads and Writes* too. No run's
+  output, plan or ruling changed. The small items are in `plans/physics-paper-check.md`.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
