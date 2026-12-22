@@ -9982,6 +9982,32 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     the theorem from memory; no new number (R1698).
   - **Carried out.** CLAUDE.md's line rewritten; *Reads and Writes* §2 rewritten, §5's two pointers, a header line;
     notes in three plans; `docs/files.md`.
+- **R1742** (22 Dec 2026; Tom: "Work on three members"; the wording offered, "Record the ruling"). A pair is the same
+  pair whether or not a third member stands beside it, and with that the linear rule comes out for two members as it
+  does for three (R1741). A single vantage does not have three members of itself: a vantage of two meets everything
+  said of it and can keep a rule that is not linear. It need not have them. The premise is moved to the pair's sameness
+  and not removed.
+  - **Why.** What composes b/a with c absent is what composes it with c there; with c there the rule is linear by
+    R1741's two conditions, and the turn about c moves b/a alike at every share of c. The lemniscate's pair can stand
+    by itself and never as one of three.
+  - **The vantage.** In space a faced hemisphere has a ring of directions across it, three members, but the space puts
+    them there; "hemisphere" is said of the plane too (R1106). With two members the lemniscate's rule keeps home,
+    horizon, no size, the exchange, the nexus as median, and K equal slots closed into a ring. Settles R1740's and
+    R1741's open point.
+  - **A third to cross.** With three members shares are added and multiplied by reads crossing, inside the relation
+    space. That a share is then what reads build, and R1741's second condition what a share is, is a reading.
+  - **What it leans on.** R1741's conditions, and nearness to R1692 and R1693, one relation space whatever it is made
+    of, which do not state it. That a third could stand there is said of the relation space, not of the thing. MEM is
+    not evidence for it: its places were drawn from the turn's even weight, where it holds as a classical fact.
+  - **Wording.** Say "the same pair with or without a third" and name R1741's two conditions. Never say a vantage has
+    three members of itself, that the vantage or the capacity forces the linear rule, that nothing is put in, or that
+    every pair has a third in nature.
+  - **Checked.** `runs/linear-premise/members.py`; account in `plans/linear-premise.md`, "Three members". Classical
+    (von Staudt 1857; Desargues's theorem), from search summaries; the Cauchy got this way not found, on one search. No
+    new number (R1698).
+  - **Not ruled.** Why a read's rule should be mixture; why a pair should be the same with a third beside it.
+  - **Carried out.** CLAUDE.md, a new line, with R1741's and R1719's lines pointed to it; *Reads and Writes* §2 and §5,
+    a header line; notes in three plans; `docs/files.md`.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -12286,6 +12312,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   third stands beside it, and then the linear rule comes out for two members too; that is a premise in its place, near
   R1692 and R1693. Classical (von Staudt; Desargues). `plans/linear-premise.md`, `runs/linear-premise/members.py`. A
   wording offered; no ruling.
+- **R1742 recorded** (22 Dec 2026; Tom: "Record the ruling"). A pair is the same pair with or without a third member,
+  so the linear rule comes out for two members as for three; a vantage does not have three of itself and need not.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

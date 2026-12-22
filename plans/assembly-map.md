@@ -49,7 +49,8 @@ The chain never starts from nothing (R1716). Its premises:
 - **Linear recombination.** Relations compose as (s + t)/(1 − st), the one linear recombination of a and b that reaches
   every way of standing (R1686). The premise for the Cauchy; no data settle the weight (R1695). The ring's join picks
   the turn from among the linear ways (it fixes no end); it does not give linearity (R1719). With three members it
-  comes out of two conditions, on homes and on reads; with two members it is put in (R1741).
+  comes out of two conditions, on homes and on reads (R1741); a pair takes it from the three, if it is the same pair
+  with or without a third (R1742).
 - **A row of discrete things, same or different, a mark.** What the arithmetic arm needs beyond the ring (R1716); the
   things can be fruit, no label looked at (R1705).
 
