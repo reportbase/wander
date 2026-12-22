@@ -392,3 +392,8 @@ the case where a drops out (Tom: "yes, add a fourth stream").*
 (Tom: "yes").*
 *22 December 2026: §5, "What it is for": c and d named the other way round put c/d for d/c, another slot; "give the
 inverse" was loose (found writing essay 63, "A second tube").*
+*22 December 2026: §5 read through from start to finish (Tom: "yes"). Its opening names six parts, the mechanism among
+them; "The read's frame needs no angle" stands beside the bit it is about; "A candidate mechanism: the balance beam"
+is "The balance beam" and "What was found of it" is "What was found of the mechanism"; what the mechanism passages
+said twice is said once; "One mechanism" says the plank and the tube rest opposite ways round, so home must be
+matched; four long passages are opened into paragraphs.*

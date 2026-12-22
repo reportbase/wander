@@ -823,8 +823,9 @@ metaphor only (R1670).
 
 ## 5. The cycle
 
-The section goes in five parts: the cycle, a bit and the relation space it implies; the ring its K places make; what
-closes when there are three members; how the ring and the map follow from the single vantage; and the cycle run.
+The section goes in six parts: the cycle, a bit and the relation space it implies; the ring its K places make; what
+closes when there are three members; how the ring and the map follow from the single vantage; the mechanism that
+drives the thumb to the nexus, and what it is for; and the cycle run.
 
 **A bit and its relation space imply each other.** A write leaves a bit and, by moving the pivot, fixes the next read's
 two ends; a bit picked implies its relation space, two ends and every way they relate, which is the next read (R1645).
@@ -837,6 +838,13 @@ between any two parties, the density over it, the nexus their equal share; writt
 old nexus becomes an end of the next read. Bits are read over a continuum and written as a choice, the continuum being
 the relation space's and its map's and the read a ring of K places (R1707); the read is not "a continuous bit", since
 "bit" is the record (R1644). Only under the Cauchy is the next read's structure the same again (CBU).
+
+**The read's frame needs no angle.** A bit is two poles and the relation space between them: its frame is the chord,
+the weight da/(a² + b²), the nexus the chord's midpoint, the exchange s ↔ 1/s, with no plane, right angle or arc
+(R1646). The Thales semicircle on the two poles is the double vantage's drawing. A reader with no table and no
+transcendental call, the tie at an edge named (a value on an edge goes up), matches BIT's slots exactly and reads 3 to
+4 bits deeper in float64 than the arctangent, its depth the first steps' rounding carried (CBU run 3). The nexus's turn
+carries Bayes–Laplace's uniform prior to the posit's Pareto, and only the Cauchy survives the carry.
 
 **The ends and infinity.** In the share's chart home has the greatest density and the horizon none, and a write's old
 nexus lands on one of the two, on the horizon when the half next to home is kept and on home when the other is; the
@@ -894,28 +902,24 @@ Cauchy is the one law the handover leaves unchanged (Chin, Jung and Markowsky 20
 run put the criterion at K, not K/2, and was killed where a middle strayed into its sibling's slot without parting the
 routes.
 
-**The Cauchy as a number system.** On shares the cycle is arithmetic (R1649). Writing a share as w = (1 + is)/(1 − is),
-eight cycles read a byte, w ↦ ±w²⁵⁶; adding two shares by tangent addition adds their positions mod 1 with carries; w ↦
-±wᵏ multiplies by k; radices mix. The arithmetic is exact under every law; the Cauchy is the one law it leaves
-unchanged, Haar measure through the Cayley map, and the same fact makes the bits fair and independent. So the premise
-moves, to the law that adding and doubling leave unchanged; it is not removed. **Checked** (CBU run 5): the arithmetic
-exact in fractions under every law; the half-Cauchy unchanged by adding a share to 5·10⁻³⁸, rival laws moved 0.13 to
-0.46; rivals' bytes 7.50 to 7.97 bits, all leaning; every LIGO and KiDS byte exact, with no root or transcendental
-call. Its shape (CBU run 6): home is zero, the exchange is negation, the nexus has order 2, the K slots are Z/K, and
-the only rational edges are home and the nexus; halving and division by k need a root of degree k and a k-way choice, a
+**The Cauchy as a number system.** On shares the cycle is arithmetic (R1649). Writing a share as w = (1 + is)/(1 −
+is), eight cycles read a byte, w ↦ ±w²⁵⁶; adding two shares by tangent addition adds their positions mod 1 with
+carries; w ↦ ±wᵏ multiplies by k; radices mix. The arithmetic is exact under every law; the Cauchy is the one law it
+leaves unchanged, Haar measure through the Cayley map, and the same fact makes the bits fair and independent. So the
+premise moves, to the law that adding and doubling leave unchanged; it is not removed.
+
+**Checked** (CBU run 5): the arithmetic exact in fractions under every law; the half-Cauchy unchanged by adding a
+share to 5·10⁻³⁸, rival laws moved 0.13 to 0.46; rivals' bytes 7.50 to 7.97 bits, all leaning; every LIGO and KiDS
+byte exact, with no root or transcendental call.
+
+Its shape (CBU run 6): home is zero, the exchange is negation, the nexus has order 2, the K slots are Z/K, and the
+only rational edges are home and the nexus; halving and division by k need a root of degree k and a k-way choice, a
 write; a product of two numbers is no continuous map; floating-point chains lose half a bit per doubling. On a plane
 (CBU run 7): two shares as two bytes lean (0.0817 bits); a word of face, ring and bearing is equal-area with no root.
 
 **The cycle as a system.** (CNS runs 1 and 2.) The kept bit undoes the doubling in fractions: 1 + double(a)² is a
 rational square, and 4,000 shares were read and written back exactly. The read's sum tends to the Cauchy as |c₁|ⁿ
 (Lévy; Kawada–Itô); a writer's sum tends to the Gaussian as 1/√n; the thumb sets the pace, fastest at the median.
-
-**The read's frame needs no angle.** A bit is two poles and the relation space between them: its frame is the chord,
-the weight da/(a² + b²), the nexus the chord's midpoint, the exchange s ↔ 1/s, with no plane, right angle or arc
-(R1646). The Thales semicircle on the two poles is the double vantage's drawing. A reader with no table and no
-transcendental call, the tie at an edge named (a value on an edge goes up), matches BIT's slots exactly and reads 3 to
-4 bits deeper in float64 than the arctangent, its depth the first steps' rounding carried (CBU run 3). The nexus's turn
-carries Bayes–Laplace's uniform prior to the posit's Pareto, and only the Cauchy survives the carry.
 
 **The join.** K places are a ring when a step on from the last is the first. That one step is all that closes it, the
 same whether the ring has two places, the p + 1 of a prime (§6a) or the line's continuum, and it is there before
@@ -981,17 +985,19 @@ share t take it. Every share has two halves, one on each side of the nexus, and 
 Then nothing is dropped from the two together, and the step undoes itself: exchange the two shares and take the same
 step, and each is back (69,458 pairs in fractions, none wrong). So the bit goes out of the one by the handover and
 into the other by the handover run backward, and one act is a crossing on one ring and a place on another: times
-round, which the first cannot hold, and a side, which is what a read holds. With K slots for two, the crossings in K
-steps on the one are the place among K on the other (K = 2 to 32). A keeper of K places, K a power of two, holds the
-last log₂ K bits and the next pushes the oldest out, so the capacity to keep is the capacity to read. A row of rings,
-each moved on by one when the one before it crosses, is one bigger ring, whose own crossings none in the row holds; so
-there is no last keeper. This is a form for the conjecture and no proof of it. Nothing in the first relation space
-makes a second exist: the second is put in, by asking that nothing be dropped. In the world one act of this form is
-found, in a kick and in any meeting that keeps the speed (§14), given the laws of motion; a row of kicks does not
-repeat the act on what it leaves, which is what the cycle does. The step is the baker's map, spreading one number and
-drawing in the other, and that the second number is the least that makes the doubling lossless, and the only one up to
-renaming, is classical (Rokhlin 1961, from memory); the statement in the join and the nexus was not found, on one
-search.
+round, which the first cannot hold, and a side, which is what a read holds.
+
+With K slots for two, the crossings in K steps on the one are the place among K on the other (K = 2 to 32). A keeper
+of K places, K a power of two, holds the last log₂ K bits and the next pushes the oldest out, so the capacity to keep
+is the capacity to read. A row of rings, each moved on by one when the one before it crosses, is one bigger ring,
+whose own crossings none in the row holds; so there is no last keeper.
+
+This is a form for the conjecture and no proof of it. Nothing in the first relation space makes a second exist: the
+second is put in, by asking that nothing be dropped. In the world one act of this form is found, in a kick and in any
+meeting that keeps the speed (§14), given the laws of motion; a row of kicks does not repeat the act on what it
+leaves, which is what the cycle does. The step is the baker's map, spreading one number and drawing in the other, and
+that the second number is the least that makes the doubling lossless, and the only one up to renaming, is classical
+(Rokhlin 1961, from memory); the statement in the join and the nexus was not found, on one search.
 
 **What the rings write.** The sieve is the join at work on a row of places, and it asks nothing of what the places
 hold. There are three acts and no other. A ring is begun at a place nothing is written on, with a place for each place
@@ -1047,41 +1053,50 @@ Cauchy, b and c its two ends. A turn that only carries the three members into on
 never which way round they run; a quarter roll about home puts the third member across. What gives a read its
 orientation, or what lies across, is not known.
 
-**The sky word, read by the closure.** CBU run 7's word for a direction is an example of the axis and the pair. It is a
-face by the sign of c, a ring by q = (a² + b²)/c² against rational edges, and a bearing by the quadrant and the bit
+**The sky word, read by the closure.** CBU run 7's word for a direction is an example of the axis and the pair. It is
+a face by the sign of c, a ring by q = (a² + b²)/c² against rational edges, and a bearing by the quadrant and the bit
 cycle on b/a; within an octant it reads two shares and no more. The ring is the axis's share, open and even in its
 component, so its equal-area edges are rational: Archimedes' hat-box theorem in slope form, named in CBU run 7. The
 bearing is the pair's share, read by the line's own bit cycle. The two are independent under a round law: the a–b ring
-at every share of c. The four quadrants are laid by quarter turns about the axis, as the closure's are, each one's home
-the last one's horizon. The face is not the closure's: the word drops the sign of c and leaves the pair as it was, a
-mirror, where a turn would run the pair the other way round. So the word is four quarter turns and a mirror, not the
-closure's eight turns; its areas are the same either way. The wedges at the poles (HPX run 2, 4.3 √Ω against HEALPix's
-1.03) are where the pair's ring shrinks to a point. The HPX plan said them beforehand, the cost of equal bearings on
-every ring, and gave the remedy, rings with different numbers of bearings (run 4, 1.022). The word was built before
-R1738, and any grid of latitude and longitude parts a direction so: this is an example, not evidence. The pieces are
-classical (Archimedes; the igloo grids, Crittenden and Turok 1998; HEALPix, Górski et al. 2005).
+at every share of c. The four quadrants are laid by quarter turns about the axis, as the closure's are, each one's
+home the last one's horizon.
+
+The face is not the closure's: the word drops the sign of c and leaves the pair as it was, a mirror, where a turn
+would run the pair the other way round. So the word is four quarter turns and a mirror, not the closure's eight turns;
+its areas are the same either way. The wedges at the poles (HPX run 2, 4.3 √Ω against HEALPix's 1.03) are where the
+pair's ring shrinks to a point. The HPX plan said them beforehand, the cost of equal bearings on every ring, and gave
+the remedy, rings with different numbers of bearings (run 4, 1.022).
+
+The word was built before R1738, and any grid of latitude and longitude parts a direction so: this is an example, not
+evidence. The pieces are classical (Archimedes; the igloo grids, Crittenden and Turok 1998; HEALPix, Górski et al.
+2005).
 
 **With three parties the cycle is still a pair's.** A share composes with a share; a direction of three parties does
 not compose with a direction. What composes there is a turn, a quadruple (a; v), and in slope vectors the law is the
 pair's with one term more, w ⊕ w′ = (w + w′ + w × w′)/(1 − w·w′) (Rodrigues 1840). A turn composed with itself keeps
 its direction v, and the turns about one direction are a relation space of their own, home to a far end, composing as
 pairs: in it two land together and no third, so the bit is a bit in every one. Over home lands every far end, one for
-each direction: a direction is a turn that composed with itself is home, and the which at home is which relation space.
+each direction: a direction is a turn that composed with itself is home, and the which at home is which relation
+space.
+
 The weight is not kept. Composing leaves unchanged d³w/(1 + |w|²)², under which a turn's share t about its direction
 has weight t²/(1 + t²)², its nexus not its median (0.18169 inside it); the two that land together carry weights as t²
 to 1, and added they give exactly 1/(1 + t²). So one handover takes the three-party weight to the pair's density, its
 which telling 2 − 1/ln 2 = 0.55730 bits, and every later one is a whole bit on an unchanged stage. On directions, with
-a home named, the two carry weights as t to 1, and the even weight closes on the pair's density by a factor of 4 a pass
-(the which 0.79825, 0.99335, 0.99963 bits). So three parties are held as a direction and a relation space about it;
-that relation space carries the cycle, and the direction is not had by a handover (§1, "More than two"; R1564). The
-edges of three equal slots, which cost a pair a square root (§6a), are whole numbers in the relation space about (1, 1,
-1), whose size is that root. The turns of three parties are the directions of four: quadruples compose, so four parties
-compose with one another as two do, and still the handover does not keep their weight. For n parties the two that land
-together carry weights as t^(n − 2) to 1, and only at two is that 1 to 1. Of two, three and four parties, two alone
-have both a composition and a handover that leaves the stage as it was. Checked in whole numbers and by quadrature
-(`plans/pair-three-parties.md`); each piece is classical (that an evenly drawn turn composed with itself has an even
-share about its direction: Rains 2003), the reading the series'; the 0.55730 bits were searched for and not found
-stated.
+a home named, the two carry weights as t to 1, and the even weight closes on the pair's density by a factor of 4 a
+pass (the which 0.79825, 0.99335, 0.99963 bits).
+
+So three parties are held as a direction and a relation space about it; that relation space carries the cycle, and the
+direction is not had by a handover (§1, "More than two"; R1564). The edges of three equal slots, which cost a pair a
+square root (§6a), are whole numbers in the relation space about (1, 1, 1), whose size is that root. The turns of
+three parties are the directions of four: quadruples compose, so four parties compose with one another as two do, and
+still the handover does not keep their weight.
+
+For n parties the two that land together carry weights as t^(n − 2) to 1, and only at two is that 1 to 1. Of two,
+three and four parties, two alone have both a composition and a handover that leaves the stage as it was. Checked in
+whole numbers and by quadrature (`plans/pair-three-parties.md`); each piece is classical (that an evenly drawn turn
+composed with itself has an even share about its direction: Rains 2003), the reading the series'; the 0.55730 bits
+were searched for and not found stated.
 
 **What the vantage has.** One hemisphere faced has a home and a horizon: the direction faced and the one across it.
 They are anchored, neither had without the other, and different (R1689); and with no size there is nothing of them but
@@ -1126,11 +1141,11 @@ numbers already had (as the Z-torsors, Bezem, Buchholtz, Grayson and Shulman 202
 rings at a prime, Prüfer's group); it was not found building it before them (R1717). It is a candidate for new as an
 assembly and a derivation, and not as a number (R1698).
 
-**A candidate mechanism: the balance beam.** How the next act is set is not shown; one candidate is a beam (R1654,
-R1655). Its reading, (A − B)/(A + B), is a − b on the chord, level at the nexus, and its tilt is the bit of a K = 2
-read; the write moves the pivot toward level by that bit, as a steelyard is levelled, with no quotient formed. Its one
-choice is the step rule (halve, fixed, a gear), measured in BTL. What tips it need not be gravity: the tilt is the sign
-of a − b for any two parties. *The Balance* is a retired bench, to be re-run before it is cited.
+**The balance beam.** How the next act is set is not shown; one candidate is a beam (R1654, R1655). Its reading, (A −
+B)/(A + B), is a − b on the chord, level at the nexus, and its tilt is the bit of a K = 2 read; the write moves the
+pivot toward level by that bit, as a steelyard is levelled, with no quotient formed. Its one choice is the step rule
+(halve, fixed, a gear), measured in BTL. What tips it need not be gravity: the tilt is the sign of a − b for any two
+parties. *The Balance* is a retired bench, to be re-run before it is cited.
 
 **A plank on a log.** The step rule need not be chosen (Tom: "without knowing anything about the size of a and b, we
 know their combined Nexus with the help of gravity. with that we drive the thumb"; R1755). Lay a thin plank across a
@@ -1139,24 +1154,28 @@ down, the plank rolls, and the place it touches at moves toward the heavier side
 equal. Rolling without slipping, it rests at the share b/(a + b) from a's end, exactly, and the rest is stable at any
 tilt under a right angle; both loads k times as large make the same motion (in symbols, `runs/read-alone/plank.py`;
 `plank.html` shows it). So the read forces a thumb, and something outside it, here gravity, drives the thumb to the
-nexus, by which way the two tip and without either size: at rest the two are level about the thumb. The place on the
-plank is their share; the nexus is that they are equal about it. The read is counted in the thumb (R1757, below):
-beside the plank the page draws its ring of K, which stands still, the thumb half way round at every moment, and marks
-on the plank where the slots' edges fall, which go with the thumb. The plank needs friction to come to rest, it lags
-behind streams that change, and a plank with a weight of its own rests nearer the middle. It is one thing in the world
-that drives a thumb so, and not a showing that every thumb is driven. The rocking plank is classical, the reading the
-series'.
+nexus, by which way the two tip and without either size.
+
+The place on the plank is their share; the nexus is that they are equal about it. The read is counted in the thumb
+(R1757, below): beside the plank the page draws its ring of K, which stands still, the thumb half way round at every
+moment, and marks on the plank where the slots' edges fall, which go with the thumb. The plank needs friction to come
+to rest, it lags behind streams that change, and a plank with a weight of its own rests nearer the middle. It is one
+thing in the world that drives a thumb so, and not a showing that every thumb is driven. The rocking plank is
+classical, the reading the series'.
 
 **One mechanism.** The whole assembly is one mechanism (Tom: "this assembly seems like a mechanism, just plug in a and
-b"; R1756). Plug in any two continuous things that something acts on alike, tied so that a + b = 1. Which way they tip
-drives the thumb to where they are level, and the read, with its ring of K, is counted in the thumb. Only a and b
-change; the mechanism does not, and neither size is ever known. What acts on both can change as well. Seal a gas on
-each side of a wall that slides in a tube, both at one temperature. The harder push moves the wall until the two
-pushes are equal, and the wall then cuts the tube as a is to b, exactly and stably, with no gravity in it (the ideal
-gas law; `runs/read-alone/tube.py`). That is the one bar and the one divider of the demos as a thing, its divider
-moved by a and b themselves. `plank.html` has both drivers, and changing the one for the other when all is at rest
-leaves the thumb and the read where they were. The plank and the tube both make the relation space (R1752), so what
-they give is how a and b compare there, and says nothing of whether they were related before.
+b"; R1756). Plug in any two continuous things that something acts on alike, tied so that a + b = 1, and all goes as on
+the plank: only a and b change, and the mechanism does not. What acts on both can change as well. Seal a gas on each
+side of a wall that slides in a tube, both at one temperature. The harder push moves the wall until the two pushes are
+equal, and the wall then cuts the tube as a is to b, exactly and stably, with no gravity in it (the ideal gas law;
+`runs/read-alone/tube.py`). That is the one bar and the one divider of the demos as a thing, its divider moved by a
+and b themselves. The plank and the wall rest opposite ways round, the plank touching toward the heavier side and the
+wall standing away from the greater amount, so home must be matched in going from one to the other. `plank.html` has
+both drivers and matches it: changing the one for the other when all is at rest leaves the share and the read as they
+were.
+
+The plank and the tube both make the relation space (R1752), so what they give is how a and b compare there, and says
+nothing of whether they were related before.
 
 **The thumb is the unit.** The thumb is the read's unit, and not its centre (R1757). What drives it says how a stands
 to b, one number, and leaves the two ends alone, all a and all b; and a linear recombination that keeps both ends is a
@@ -1168,10 +1187,10 @@ gives (R1744), not a and b. So what drives the thumb sets how far, and the orien
 picked point of R1633, the thumb the gap between them. Any place can still be home (§3); two streams do not say which
 (`plans/centre-or-unit.md`, `runs/read-alone/centre-unit.py`).
 
-**What it is for.** The level sets the unit, and by itself the mechanism tells nothing more (R1758). The thumb is half
-way round whatever a and b are, so its ring says nothing of them; what they did is in where the thumb went, a size and
-not one of K. The ring is for reading other things against them. A share, like a strength, is told in slots only
-against another.
+**What it is for.** The level sets the unit, and by itself the mechanism tells nothing more (R1758). Its own ring says
+nothing of a and b, the thumb being half way round it whatever they are; what they did is in where the thumb went, a
+size and not one of K. The ring is for reading other things against them. A share, like a strength, is told in slots
+only against another.
 
 Take two more streams, c and d, and give them a mechanism of their own, with a thumb of its own. That thumb rests
 where c and d are level, and its place falls in one of the K slots of the first thumb's ring: the slot of d/c counted
@@ -1186,18 +1205,18 @@ One stream more, and not two, is told against b alone. Set c against a, with a o
 (c/a)/(b/a) = c/b: a moves both thumbs and, once they are at rest, drops out. It is the third pair's share, got from
 the other two (§1; R1721). `plank.html` shows two pairs, each on a plank or in a tube.
 
-**What was found of it.** The parts are old, and a thin search (twenty web searches, few of the papers opened;
-`plans/mechanism-literature.md`) found no one who had put them together so. Balances that give a proportion with
-neither weight known are an old trade (Ward 1988 names several). The nearest thing found is an electrical one, the
-tracking resolver converter: two signals go in, a loop is driven by which way they are out until nothing is left over,
-only their ratio counts, and the answer is one of K equal steps of a turn.
+**What was found of the mechanism.** The parts are old, and a thin search (twenty web searches, few of the papers
+opened; `plans/mechanism-literature.md`) found no one who had put them together so. Balances that give a proportion
+with neither weight known are an old trade (Ward 1988 names several). The nearest thing found is an electrical one,
+the tracking resolver converter: two signals go in, a loop is driven by which way they are out until nothing is left
+over, only their ratio counts, and the answer is one of K equal steps of a turn.
 
 It is the same balance. Each holds a pair (p, q) and is moved by the sign of b p − a q, the converter on the arc and
 the plank on the chord, and they are level at the same share. They part in what the share is for. The converter asks
-which slot of a ring already there the share falls in, and so must be told beforehand that one of a counts as one of
-b; its ring is the whole turn, closed from outside, a read's slots one quarter of it. The driven thumb makes the share
-the unit, and need not be told. A change of unit carries the one to the other, and the converter's answer is where one
-driven thumb falls on another's ring (`plans/resolver-and-thumb.md`, `runs/read-alone/resolver.py`, in fractions).
+which slot of a ring already there the share falls in, and so must be told the unit beforehand; its ring is the whole
+turn, closed from outside, a read's slots one quarter of it. The driven thumb makes the share the unit, and need not
+be told. A change of unit carries the one to the other, and the converter's answer is where one driven thumb falls on
+another's ring (`plans/resolver-and-thumb.md`, `runs/read-alone/resolver.py`, in fractions).
 
 **The cycle closed, with no ledger.** Run on a page (`browse-cycle.html`), the cycle needs nothing beside the read and
 the write:
