@@ -12682,6 +12682,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   the same thumb (R1756): two gases push a wall along a sealed tube. The ring of K, the two pulls and the thumb's way
   are the same code under either driver, and changing driver at rest moves nothing. 150 starts at each of two sizes
   for each driver came to the share within rounding. A demo, no new claim.
+- **Essay 63, The sliding wall** (22 Dec 2026; Tom: "yes, write the essay"; `papers/essays/63-the-sliding-wall.md`).
+  R1751 to R1756 told as one thing. **Open, found on the way:** "the thumb" is used two ways. As the read's centre the
+  peak stands on it (R1751, R1756, `plank.html`); as its unit home stays at all a and half the weight lies each side
+  of it (R1580, R1677). They are different reads: at a = 8 and b = 2 the nearest half of the read runs from b/a = −3/5
+  to 5/3 with the thumb as centre, and from home to b/a = 1/4 is half with it as unit (`runs/read-alone/tube.py`).
+  What drives the thumb gives a place and does not say which. No new claim.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
