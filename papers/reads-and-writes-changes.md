@@ -267,3 +267,7 @@ R1739) (Tom: "Add what is missing").*
 *22 December 2026: the runs on what the cycle keeps of a turn (KSC, SWN) moved whole from §10 "Three loops" to §15, in
 five short paragraphs from "A turn kept through the cycle"; the step itself, exact (THP), stays in §10, with a pointer.
 No number or claim changed (Tom: "Yes", to moving the cycle runs).*
+*22 December 2026: Part II's repeats trimmed (what §7 or Part I says already is pointed to: the circle's equation
+divided by x², the resting of trigonometry on B = A, the landing map, κ's composition, the lighthouse, the chord),
+every ruling tag and run code kept; and stray and overlong lines in Parts II and III rewrapped, no word changed by it
+(Tom: "Trim the repeats").*
