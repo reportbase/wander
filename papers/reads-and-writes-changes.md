@@ -361,3 +361,5 @@ the nexus as median that the nexus is where a and b are equal and not the place 
 assembly is a mechanism, you can replace red and blue with any continuous thing you can create the relation space
 artificially by using a scroll bar to force a+b=1"; "yes, record the ruling. the Nexus is not maximum density, it's
 where a and b are equal, and you can know that without knowing. what the paint is.").*
+*22 December 2026: R1753 recorded, with a passage in §4, "The nexus is a balance", after "Strengths are told against
+each other" (Tom: "the Nexus is important because it serves as a balance beam."; "yes, record the ruling").*
