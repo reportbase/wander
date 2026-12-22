@@ -3,8 +3,8 @@
 22 December 2026 (Tom, of `keeping.md`: "I don't think we have anything new to say about this. it might be interesting
 to explore however through our reading"). So `keeping.md` is not ruled, and stays as a note on what is known. This one
 asks the question again with nothing but shares: the ring, the join, the nexus, the handover and the capacity. No
-motion, no warmth, no quantum mechanics. Exact, in fractions, by `runs/keeper/check.py` (output beside it). Not ruled,
-and the paper is unchanged.
+motion, no warmth, no quantum mechanics. Exact, in fractions, by `runs/keeper/check.py` (output beside it). Not a
+ruling; the paper has it as a passage in §5 (Tom: "add the passage to section 5").
 
 ## In short
 
@@ -94,9 +94,9 @@ extension). Essay 42 has the baker's fold and the paper's §5 names it, but neit
 rings that carry is an odometer. One search did not find the step in shares, nor a crossing of the join in one read as
 a side of the nexus in the other: thin, and it is a renaming of a known thing. No new number (R1698).
 
-## If it is to go in the paper
+## In the paper
 
-One short passage in §5 beside the conjectures about the join, saying: *what one relation space drops by crossing its
-join, a second can hold as a side of its nexus. The step that does it is the handover for the one and the handover run
-backward for the other, and it undoes itself when the two are exchanged. A keeper of K places holds log₂ K bits. That
-there is a second is put in.*
+The wording offered, put in §5 the same day beside the conjectures about the join, saying:
+*what one relation space drops by crossing its join, a second can hold as a side of its nexus. The step that does it
+is the handover for the one and the handover run backward for the other, and it undoes itself when the two are
+exchanged. A keeper of K places holds log₂ K bits. That there is a second is put in.*

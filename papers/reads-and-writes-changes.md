@@ -336,3 +336,7 @@ its way, and a record had in part, stay open.*
 *22 December 2026: a write kept in part (R1750; Tom: "work on the record", then "yes" to recording the wording). §4
 has the wording in a new passage, §15 a new passage, "In part, or now and then", and the open questions follow. How
 one answer comes to be left when a record is read stays open.*
+*22 December 2026: a second share, to hold the crossing (Tom: "add the passage to section 5"; `plans/keeper.md`). §5
+has a new passage after the two conjectures about the join, giving the first a form in shares: a crossing of the join
+in one relation space held as a side of the nexus in a second. It is a form and no proof, and the open questions
+stand.*

@@ -909,6 +909,23 @@ out (R1630; classically the line with one point added is covered by finitely man
 with ends). So the join is why K places can hold the whole; how the whole is shared among them is the map's (R1700,
 R1702), and that the join alone is the connection is not shown.
 
+**A second share, to hold the crossing** (`plans/keeper.md`). The first conjecture has a plain form in shares. What
+one relation space drops by crossing its join, a second can hold as a side of its nexus. The handover adds a share s
+to itself, and s and s ⊕ 1, one on each side of the nexus, land together; which side it was is dropped. Let a second
+share t take it. Every share has two halves, one on each side of the nexus, and t is halved to the side s stood on.
+Then nothing is dropped from the two together, and the step undoes itself: exchange the two shares and take the same
+step, and each is back (69,458 pairs in fractions, none wrong). So the bit goes out of the one by the handover and
+into the other by the handover run backward, and one act is a crossing on one ring and a place on another: times
+round, which the first cannot hold, and a side, which is what a read holds. With K slots for two, the crossings in K
+steps on the one are the place among K on the other (K = 2 to 32). A keeper of K places, K a power of two, holds the
+last log₂ K bits and the next pushes the oldest out, so the capacity to keep is the capacity to read. A row of rings,
+each moved on by one when the one before it crosses, is one bigger ring, whose own crossings none in the row holds; so
+there is no last keeper. This is a form for the conjecture and no proof of it. Nothing in the first relation space
+makes a second exist: the second is put in, by asking that nothing be dropped. That things in the world keep in this
+way is not shown. The step is the baker's map, spreading one number and drawing in the other, and that the second
+number is the least that makes the doubling lossless, and the only one up to renaming, is classical (Rokhlin 1961,
+from memory); the statement in the join and the nexus was not found, on one search.
+
 **What the rings write.** The sieve is the join at work on a row of places, and it asks nothing of what the places
 hold. There are three acts and no other. A ring is begun at a place nothing is written on, with a place for each place
 from the mark to there. It is rolled along the row, K places at a time, the row never held whole. And each time it is
@@ -3205,6 +3222,8 @@ order, the map from the records and the checklist of what must survive are in `p
   10.5281/zenodo.7767046.
 - Rodrigues, O. (1840). Des lois géométriques qui régissent les déplacements d'un système solide dans l'espace. *Journal
   de Mathématiques Pures et Appliquées* 5, 380–440.
+- Rokhlin, V. A. (1961). Exact endomorphisms of a Lebesgue space. *Izvestiya Akademii Nauk SSSR, Seriya
+  Matematicheskaya* 25, 499–530. (From memory, unchecked.)
 - Roy, W. (1785). An account of the measurement of a base on Hounslow-Heath. *Philosophical Transactions* 75, 385–480.
 - Sanov, I. N. (1957). On the probability of large deviations of random variables. *Matematicheskii Sbornik* 42(84),
   11–44.
