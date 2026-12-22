@@ -250,3 +250,6 @@ theory paragraphs of §3 are §6a (Tom: "Reorder 2 and 3").*
 read and K the capacity (§3), the package (§3), the ring of K pointers (now a paragraph of §3, from §2), the lemniscate
 (§2), the crossings of the join (§5), and "no number the classical account lacks", said once in the Opening for the
 whole of Part I (Tom: "Trim the repeats").*
+*22 December 2026: three long passages broken into short paragraphs with their own headings, no claim changed: §2
+"Configured by the read", the four points of §3 "Calibrated against the map", and §6a "The same density at a prime"
+(Tom: "Break up the passages").*

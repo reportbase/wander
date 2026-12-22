@@ -12364,6 +12364,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   and pointed to elsewhere, every ruling tag kept and no claim changed. R1698's "no number the classical account lacks"
   is said in the Opening for the whole of Part I and is left out of its passages; the ring of K pointers (R1703, R1706,
   R1707) is a paragraph of §3, where it was inside §2.
+- **Three long passages broken up** (22 Dec 2026; Tom: "Break up the passages"). *Reads and Writes* §2 "Configured by
+  the read", §3 "Calibrated against the map" and §6a "The same density at a prime", under their old titles; no claim
+  changed.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
