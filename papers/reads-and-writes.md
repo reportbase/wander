@@ -27,13 +27,16 @@ read.
 
 A **relation space** is relation a and relation b and every way they can stand, from all a to all b, given at once
 (§1). Only one has been identified, two relations anchored to each other, different, and composed by the turn (R1692),
-and a and b are that one (R1724). Whatever two things are anchored and turned are a and b, made of different stuff: a
-direction's two components, an oscillation's height and rate, a spin's two amplitudes, polarization (R1693). Relation
-space is prior to geometry (R1682). Geometry is its completion: a and b as directions from a point, given sizes, A and
-B, and declared equal, which brings in distances, the circle, the angle, totals and π (R1694). Physics is a and b met
-in other stuff, with its paint. The order of the paper follows: **relation space** (Part I, with no point, plane or
-length in it), **geometry** (Part II, a and b as directions, completed) and **a and b in other stuff** (Part III, with
-their runs in the physics paper).
+and a and b are that one (R1724). *Anchored*: neither can be had without the other, as an axis comes with the axis
+across it and a rate with the thing whose rate it is. *Different*: they are not two lots of the same stuff (R1689).
+*Composed by the turn*: one way of standing is added to another as one turn follows another, so that neither end is
+left where it was (§2). Whatever two things are anchored and turned are a and b, made of different stuff: a direction's
+two components, an oscillation's height and rate, a spin's two amplitudes, polarization (R1693). Relation space is
+prior to geometry (R1682). Geometry is its completion: a and b as directions from a point, given sizes, A and B, and
+declared equal, which brings in distances, the circle, the angle, totals and π (R1694). Physics is a and b met in other
+stuff, with its **paint**, whatever shows up at each way they can stand. The order of the paper follows: **relation
+space** (Part I, with no point, plane or length in it), **geometry** (Part II, a and b as directions, completed) and
+**a and b in other stuff** (Part III, with their runs in the physics paper).
 
 A **read** holds a relation space whole: every way a and b can stand, weighted by one law, the Cauchy, in K slots of
 equal weight from all a to all b, whatever is out there (§2, §3). It is one act and leaves one bit, which side of the
@@ -58,14 +61,15 @@ large body of work, the Gaussian's counterpart among the stable laws, and no Cau
 series' own (R1650). What the series adds is an assembly, searched for and not found stated: one definition, relation a
 and relation b, from which one structure follows for every pair, read whole and sized by no one, with things kept apart
 as the writes it leaves. That is a reading. It adds a derivation too: the Cauchy's weight from relations composed,
-begun from the thumb and from no whole, with the pair the composition leaves and with what it defines taken as the
-read's, where classical takes the Cauchy as the law of a record (§2; R1699). The classical law is the baseline it
-agrees with. A search found the weight carried from the circle's even measure through the tangent chart, begun from an
-angle and a whole; the derivation from the two premises was not found stated (§2). Where a claim was checked, the run
-is named; where it is a reading, it is called one (R1530). Sorted by what could show it false, every claim of the cycle
-checked so far is an identity of its construction or a reproduction: it stands as a complete π-free reformulation,
-adequate wherever it has been taken, that as stated predicts nothing of its own. It would predict something once its
-tick is tied to something it names or a thing's K is named before its data (§4, §5, §16; R1698).
+begun from the thumb (the read's own reference, the nexus; §3) and from no whole, with the pair the composition leaves
+and with what it defines taken as the read's, where classical takes the Cauchy as the law of a record (§2; R1699). The
+classical law is the baseline it agrees with. A search found the weight carried from the circle's even measure through
+the tangent chart, begun from an angle and a whole; the derivation from the two premises was not found stated (§2).
+Where a claim was checked, the run is named; where it is a reading, it is called one (R1530). Sorted by what could show
+it false, every claim of the cycle checked so far is an identity of its construction or a reproduction: it stands as a
+complete π-free reformulation, adequate wherever it has been taken, that as stated predicts nothing of its own. It
+would predict something once its tick is tied to something it names or a thing's K is named before its data (§4, §5,
+§16; R1698).
 
 **How it is kept.** Rulings are tagged R-numbers in SPN (`papers/serial-parallel-nowhere.md`), with Tom's words; runs
 are three-letter codes with their plans in `plans/` and their scripts in `runs/`. This is an internal working document:
@@ -89,7 +93,9 @@ Nothing else is in the definition. What follows from it is taken a point at a ti
 a place with more of a is a place with less of b, with no total fixed from outside. Nothing is added or taken away: the
 relation space is every such place at once, and "more" and "less" compare two of them (R1721). This is the test that
 separates a relation space from its imitations: **does more of a mean less of b because of what a and b are?** If that
-has to be arranged from outside, there are two things, not one relation.
+has to be arranged from outside, there are two things, not one relation. What makes it so is that a and b are
+**anchored**, neither to be had without the other, and **different**, not two lots of the same stuff (R1689), and that
+they compose by the turn and not by another law ("Not relation spaces", below; R1692).
 
 *Two ends and a middle.* All a is **home**, all b is the **horizon**, and a = b is the **nexus**, where the two are
 equal. Between them every split is one way the two can stand, and all of them at once are the relation space. There is
@@ -117,13 +123,13 @@ space is even: no place is favoured, which is the definition's symmetry and noth
 equation. The weight a read lays on it is §2's, the turn's premise. And the anchoring is the test above: two pools with
 a fixed total satisfy a + b = 1 as well, and are buckets (R1689). So a relation space is a + b = 1 for an anchored
 pair, and the nexus follows from the exchange once a and b are named alike. *K on a straight relation space* draws it
-so, the chord through the pivot (the working note's reading, not ruled).
+so, the chord through the pivot, the place the read is taken from (the working note's reading, not ruled).
 
 **What it is not.** Three pictures have been tried and each fails in a way that teaches.
 
 - *Lengths.* A and B, a breadth for each party, are amounts placed on the relation space by a writer. Taken for it,
-  they bring in scale, a second size and an error B*/A that only a bridge removes (§6). The relation is the same
-  whatever lengths are placed on it (R1673).
+  they bring in scale, a second size and an error B*/A, B* being b's true size, that only a bridge, an amount known
+  from outside, removes (§6). The relation is the same whatever lengths are placed on it (R1673).
 - *Containers.* A bucket, a tank, an account: each holds its own amount and changes without the other noticing. Two
   containers are two things, and "filling one empties the other" has to be imposed by fixing a total. A container is a
   fair picture of a thing with an amount, a write (§4), and never of a relation (R1681).
@@ -182,9 +188,10 @@ c/a. Each two of the three are a pair with its own nexus, the lines a = b, b = c
 The even measure is the two-dimensional Cauchy, on the triangle db dc/(a² + b² + c²)^(3/2): each pair's nexus halves
 it, and the near field, where a is the greatest, is a third (R220, R221). One against the other two is not a pair of
 that kind: no place is both its nexus and its median (a greater than b + c holds 0.21635 of the weight). The
-composition and the handover that leave the stage as it was are a pair's alone, so the cycle is still a pair's (§5).
-With n other parties the same, once per party, the near field 1/(n + 1) (R225). Drawn as directions they are the same
-three (§10). How many members a relation space has, and so its freedoms, its weight and its total, is the stage's
+composition of shares (§2) and the handover, the step that lays the half a write keeps over the whole again (§5), leave
+the stage, the read's weight (§2), as it was only when there are two members, so the cycle is still a pair's (§5). With
+n other parties the same, once per party, the near field 1/(n + 1) (R225). Drawn as directions they are the same three
+(§10). How many members a relation space has, and so its freedoms, its weight and its total, is the stage's
 configuration, set by the read; the paint is the same under every one (§2, R1732).
 
 ## 2. The weight on a relation space
@@ -203,7 +210,7 @@ b/a and a = 1/(1 + s), the same weight is
 
 1 at either end and 2 at the nexus. The two are one weight in two charts, carried by the chain rule (R1619). It is the
 Cauchy law: in the series' word, the **stage**, the same whatever stuff a and b are made of and whatever is painted on
-it (R1560, R1636, R1693).
+it (R1560, R1636, R1693). What is laid on the stage, the paint and whatever happens to it, is the **play**.
 
 **The nexus is the stage's median.** The nexus is a = b, the one place the exchange leaves unmoved, and it is there
 before any weight. A median is where half of a weight lies on each side, and it needs the weight. Under the density the
@@ -234,21 +241,22 @@ the slope s = b/a through every value, and it is always the same: whole it total
 things are and whatever it points at (R1727, R1728).
 
 **Charts.** The same weight in other coordinates: per unit of s it is 1/(1 + s²), steepest descent at s = 1/√3; per
-unit of ln s it is flat at the nexus; in log-odds it is the hyperbolic secant, Jeffreys's prior at twice the scale
-(R1643); in the angle's chart, which the double vantage uses, it is flat, and every coordinate is then an
-inverse-trigonometric function of the share, every nonzero rational share's coordinate transcendental
-(Lindemann–Weierstrass; home the one exception), a rational multiple of π only at s = 0 and s = 1 (Niven). The rational
-charts pay π once, at a declared total; the angle's chart pays a transcendental in the coordinate at every point but
-home (R1619). Geometry's charts are Part II's.
+unit of ln s it is flat at the nexus; in log-odds it is the hyperbolic secant, Jeffreys's prior, 1/√(x(1 − x)) on a
+share x, at twice the scale (R1643); in the angle's chart, which the double vantage uses, it is flat, and every
+coordinate is then an inverse-trigonometric function of the share, every nonzero rational share's coordinate
+transcendental (Lindemann–Weierstrass; home the one exception), a rational multiple of π only at s = 0 and s = 1
+(Niven). The rational charts pay π once, at a declared total; the angle's chart pays a transcendental in the coordinate
+at every point but home (R1619). Geometry's charts are Part II's.
 
 **On shares the density is mild.** Per unit of b's share x the density is 1/(a² + b²): 1 at both ends and 2 at the
 nexus, so K slots of equal weight laid on the chord differ in width by at most 2 to 1 (on the page, 1.13 to 1 with the
-look facing the nexus at K = 8, 1.88 to 1 with it through the join at K = 16). What crowds the ends is the slope, not
-the weight: b/a = 2ⁿ stands at the share 2ⁿ/(1 + 2ⁿ), so the doublings bunch against the ends of any drawing in shares,
-each taking about half the room of the one before. Drawn instead on a semicircle at r·(b² − a², 2ab)/(a² + b²), the
-circle's rational parametrisation (classical), equal arc is equal weight with no angle computed: the arc from home is
-2·arctan(b/a), whose step is 2·ds/(1 + s²). Laying shares evenly round a semicircle would need cos πx at every point,
-the double vantage's price. *A relation space* draws both, the hemisphere and the chord.
+look (§3) facing the nexus at K = 8, 1.88 to 1 with it through the join, where all b meets all a (§5), at K = 16). What
+crowds the ends is the slope, not the weight: b/a = 2ⁿ stands at the share 2ⁿ/(1 + 2ⁿ), so the doublings bunch against
+the ends of any drawing in shares, each taking about half the room of the one before. Drawn instead on a semicircle at
+r·(b² − a², 2ab)/(a² + b²), the circle's rational parametrisation (classical), equal arc is equal weight with no angle
+computed: the arc from home is 2·arctan(b/a), whose step is 2·ds/(1 + s²). Laying shares evenly round a semicircle
+would need cos πx at every point, the double vantage's price. *A relation space* draws both, the hemisphere and the
+chord.
 
 **Four ways two parts fill a whole.** The chord, a + b = 1, is how two parts stand end to end, and it is the relation
 space's own frame. Three other forms are set by other ways of standing: the arc, a² + b² = 1, for one thing's two legs
@@ -264,10 +272,11 @@ is the anchor: the measure a group of undetectable changes leaves unmoved, here 
 statements of the same premise come from the cycle (§5): the weight every other weight is carried to, pass by pass
 (OBP), and, among the laws the handover keeps, the one under which a pass yields a whole bit, each of the 2ⁿ slots cut
 by the nexus and its preimages carrying 2⁻ⁿ of the weight (Parry 1964; Zdunik 1990); another fold, the tent on the
-chord, gives Bayes–Laplace a whole bit too, so the handover itself carries the premise (R1686). The last is stated in a
-and b alone, with no chart; the familiar maximum-entropy statement on the line (Kapur) needs a constraint that is the
-angle's chart in disguise, the double vantage's (§15). Each moves the premise; none removes it. What is the relation
-space's own, needing no premise, is the pair, the ends, the nexus and the exchange (§1); the weight is laid on them.
+chord, gives Bayes–Laplace, the weight even in the share x, 1/(1 + s)² per unit of s, a whole bit too, so the handover
+itself carries the premise (R1686). The last is stated in a and b alone, with no chart; the familiar maximum-entropy
+statement on the line (Kapur) needs a constraint that is the angle's chart in disguise, the double vantage's (§15).
+Each moves the premise; none removes it. What is the relation space's own, needing no premise, is the pair, the ends,
+the nexus and the exchange (§1); the weight is laid on them.
 
 **Where the weight comes from.** The premise can be stated in a and b with no angle, as two (R1686). *Relations compose
 by recombining their two parts*: a′ = pa + qb, b′ = ra + ub, which moves the share by a fractional-linear map. A way of
@@ -382,8 +391,9 @@ fitted from the sample, a mean looked for and not found (Poisson 1824; Cauchy an
 begin from a whole: the tangent of an angle laid evenly round a circle, the ratio of two normal amounts, the stable
 law, the place where Brownian motion first meets a line. The nearest to the route above, the Möbius characterization
 (Knight 1976; Letac 1977; McCullagh 1996), needs no angle; it characterizes the normalized family and names no read and
-no pair. The derivation from the thumb gives the same function as a read: the density map, the near field, the far
-field, the nexus, the exchange. None of them is a record. Classical has each as a number and gives it no role:
+no pair. The derivation from the thumb gives the same function as a read: the density map, the near field (a the
+greater), the far field (b the greater), the nexus, the exchange. None of them is a record. Classical has each as a
+number and gives it no role:
 
 | The read's part | The classical fact |
 | --- | --- |
@@ -489,12 +499,12 @@ shares the read needs nothing more: the nexus, s = 1, and the density carry no s
 premise (§2). The single vantage forces *that* a point is selected: K slots must have edges, the first the nexus, and
 they cannot leave a continuous paint unheld, so a slot is kept each act, and a capacity is never done with it, moved or
 still. Which slot is kept is the play's: the write's tip comes from outside (R1669). "The thumb" stays, as a metaphor
-for what the single vantage forces, the selected point and the gap a write leaves between the old pivot and the new; it
-is never a choice and never a length the read holds, and it is the Cauchy's scale parameter only where amounts are laid
-on. "Take any point; from it pick another" (§7) describes the outcome, never an act. Classical: a finite-state system
-on a continuous input must quantize, and which cell is kept is the input's. What the single vantage declares is another
-thing, that this point, the nexus, stands for where the thing read lies (§6; R1743). In the double vantage the point
-itself is not forced but declared: B = A, the thumb drawn as a radius (§7).
+for what the single vantage forces, the selected point and the gap a write leaves between the old pivot, where the last
+read was taken from, and the new; it is never a choice and never a length the read holds, and it is the Cauchy's scale
+parameter only where amounts are laid on. "Take any point; from it pick another" (§7) describes the outcome, never an
+act. Classical: a finite-state system on a continuous input must quantize, and which cell is kept is the input's. What
+the single vantage declares is another thing, that this point, the nexus, stands for where the thing read lies (§6;
+R1743). In the double vantage the point itself is not forced but declared: B = A, the thumb drawn as a radius (§7).
 
 **Capacity, thumb and map, one package.** The discrete meets a continuous stream through a finite capacity, K slots,
 and three things come together, each implying the others, none first (R1702). The slots need the thumb: they must have
@@ -532,12 +542,12 @@ they run from about π/(2K) to 2K/π thumbs, centred on the nexus on a logarithm
 factor (2K/π)², and the step at the nexus is about π/K. At K = 256 the edges run from about thumb/163 to 163 × thumb.
 
 **Equal slots carry the most.** Slots of equal weight carry the most bits per slot, the quantile quantizer's classical
-result. **Measured** (BIT run 1, LIGO and KiDS, K = 2 to 64): the Cauchy's slots, fixed from K alone, came within
-3·10⁻⁵ to 2.6·10⁻⁴ bits of log₂ K; the chord's equal steps, rational and π-free, fell short by up to 0.03 bits (exact
-limit 0.0310378, which is (4G/π − ln π)/ln 2 with G Catalan's constant; EUC); and the doublings about one bit lost a
-doubling of K past 16 (R1644). When data are counted in slots, exact ties at an edge a symmetry fixes must be allowed
-for: 553 KiDS float32 shares sit exactly on the nexus, and numpy's tan(π/4) is one unit in the last place below 1,
-where the π-free nexus is exact.
+result. **Measured** (BIT run 1, on LIGO's strain and KiDS's galaxy shapes, K = 2 to 64): the Cauchy's slots, fixed
+from K alone, came within 3·10⁻⁵ to 2.6·10⁻⁴ bits of log₂ K; the chord's equal steps, rational and π-free, fell short
+by up to 0.03 bits (exact limit 0.0310378, which is (4G/π − ln π)/ln 2 with G Catalan's constant; EUC); and the
+doublings about one bit lost a doubling of K past 16 (R1644). When data are counted in slots, exact ties at an edge a
+symmetry fixes must be allowed for: 553 KiDS float32 shares sit exactly on the nexus, and numpy's tan(π/4) is one unit
+in the last place below 1, where the π-free nexus is exact.
 
 **What K slots hold of the whole.** A read of K equal-weight slots holds the share sinc²(π/2K) of what the whole
 relation space holds about where the nexus sits (its Fisher information, ½ under the weight): 8/π² for one bit, 0.95

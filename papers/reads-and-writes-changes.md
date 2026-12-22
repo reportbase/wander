@@ -253,3 +253,6 @@ whole of Part I (Tom: "Trim the repeats").*
 *22 December 2026: three long passages broken into short paragraphs with their own headings, no claim changed: §2
 "Configured by the read", the four points of §3 "Calibrated against the map", and §6a "The same density at a prime"
 (Tom: "Break up the passages").*
+*22 December 2026: terms explained in a few words where each first appears: anchored, different, composed by the turn,
+paint and thumb in the Opening; pivot, bridge, handover and stage in §1; play, join, near and far field, Bayes–Laplace
+and Jeffreys in §2 (Tom: "Explain the terms").*
