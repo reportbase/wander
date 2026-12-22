@@ -12760,6 +12760,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **§5a, the mechanism** (22 Dec 2026; Tom: "yes, give the mechanism its own section"). *Reads and Writes* §5a, "A
   mechanism", holds the passages from the balance beam to the search, moved whole out of §5; entries above that say
   §5 of them mean §5a. The new section says that neither the read nor the cycle rests on it. No new claim.
+- **§4 read through** (22 Dec 2026; Tom: "yes", to a rereading of section 4). Places in *Reads and Writes* §4 that
+  had fallen behind later rulings are put right: human choosing and selecting (R1670) is out of the paper, being out
+  of scope (R1747); the size a share drops is A + B and not a + b (the case rule, R1724); a record is forced except
+  at a tie only where it is a division with a remainder, and how one of two answers is left stays open (R1750); the
+  world's state as the record of its writes is marked provisional (R1713). "The nexus is a balance" (R1753) is now
+  in §5a. No new claim.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
