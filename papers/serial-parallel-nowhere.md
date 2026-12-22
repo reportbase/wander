@@ -9850,6 +9850,23 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - **Not ruled.** Whether the join is "the horizon" (R1731). No new number (R1698).
   - **Carried out.** CLAUDE.md, the R1734 line rewritten as R1735; *Reads and Writes* §5 ("The join") and a header
     line; `plans/stage-at-a-prime.md` §8; `docs/files.md`.
+- **R1736** (22 Dec 2026; Tom: "Draft the horizon"; "Yes"). The join is the horizon and home at once; whether the
+  horizon is reached is the chart's. Refines R1735, R1731, R1630, R1648.
+  - **The ruling.** On the ring all a and all b are one place, so K slots have K edges, not K + 1. "Home" and "the
+    horizon" are the facing's names for the join's two sides, the first slot's and the last's (R1703), not two places.
+    In slopes the horizon is s = ∞ and only approached, no slope being it; in pairs it is (0, b), reached exactly in K
+    equal steps of the turn, R1630's sense. "The facing meets the next" (R1648) is the circle's, where past all b comes
+    a = −b; on the ring past the horizon is home, the facing meeting itself.
+  - **Wording.** Say "approached" only in the slope chart; say "the join" for the place and "home" or "the horizon" for
+    the side a slot meets it from.
+  - **Answers.** R1731's open point, that the horizon is approached and never reached (against R1630, R1633, R1648),
+    and R1735's, whether the join is "the horizon"; Tom's "you can approach the horizon but never reach it" (on the
+    relation-space demo) is the slope chart's, R1630's "reached" the pairs' and the ring's.
+  - **Checked.** Pairs composed by complex multiplication from (1, 0) with the step (1, 1), (1 + √2, 1), (√3, 1), (2 +
+    √3, 1): after K = 2, 4, 3, 6 steps a = 0 exactly (sympy, scratch); no step lands on the nexus for K = 3, as R1735
+    has it for odd K.
+  - **Carried out.** CLAUDE.md a line, R1735's open point closed; *Reads and Writes* §5 ("The join") and a header line;
+    `plans/stage-at-a-prime.md` §8; `docs/files.md`. No new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -12098,6 +12115,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   and the join, commutes with the exchange and keeps the K slots for even K, so the two are alike under the stage's
   weight, as the circle's two apexes are; the ring is the circle folded by the quarter turn; "densest" and "least
   dense" were the chord's. CLAUDE.md, *Reads and Writes* §5, plans §8. No new number (R1698).
+- **R1736 recorded** (22 Dec 2026; Tom: "Yes"). The join is the horizon and home at once, K slots on the ring having K
+  edges; the horizon is approached in slopes and reached in pairs, (0, b) after K equal steps. CLAUDE.md, *Reads and
+  Writes* §5, plans §8. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

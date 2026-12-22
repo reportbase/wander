@@ -217,6 +217,9 @@ apex and the join (Tom: "Record the ruling").*
 *22 December 2026, R1735: "The join" corrected: the two fixed places are alike on both closures under the stage's
 weight, the ring the circle folded by the quarter turn, the densities 2 and 1 the chord's (Tom: "Record the ruling").*
 
+*22 December 2026, R1736: §5 says the join is the horizon and home at once, the horizon reached in pairs and approached
+only in slopes (Tom: "Yes").*
+
 ---
 
 ## Opening
@@ -985,6 +988,13 @@ commutes with the exchange and keeps the K equal-weight edges for even K; so the
 nexus is told from the join only by the facing that closed the ring, home all a (R1703). (On the chord the nexus stands
 at density 2 and the join at 1; that is the chord's, not the stage's.) The relation space is never put on a circle
 (R1731).
+
+The join is the horizon and home at once (R1736). On the ring all a and all b are one place, so K slots have K edges,
+not K + 1, and "home" and "the horizon" name the join's two sides, the first slot's and the last's, as the facing that
+closed the ring names them. Whether the horizon is reached is the chart's: in slopes it is s = ∞, approached and never
+a slope; in pairs it is (0, b), and K equal steps of the turn land on it exactly, the denominator 1 − st becoming zero
+and nothing more. On the circle past all b comes a = −b, the next facing; on the ring past the horizon is home, and the
+facing meets itself.
 
 **What crosses the join.** The join is where going round is registered. A step across it is one whole turn; the whole
 numbers that count turns are the ring's own (classically the circle's winding number; Poincaré 1895); and anything
