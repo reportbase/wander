@@ -155,3 +155,6 @@ counts.
 **Out of scope** (R1747, the same day). Tom: "things that life do, like consciousness, ideas math, love, those are out
 of scope. better to not complicate the already very complicated situation." So the examples above from the mind are
 dropped, and the paper says nothing of them. The first sentence of the ruling stands.
+
+**The kick** (the same day, `plans/kick.md`). The table says that adding a kick "drops nothing". That is so of the two
+balls together. Each ball alone drops the motion it came with, and the other holds it.
