@@ -12766,6 +12766,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   at a tie only where it is a division with a remainder, and how one of two answers is left stays open (R1750); the
   world's state as the record of its writes is marked provisional (R1713). "The nexus is a balance" (R1753) is now
   in §5a. No new claim.
+- **Joining fixes the thumb** (22 Dec 2026; Tom: "notice how the thumb is no longer a free parameter"; "its a complete
+  mechanism, alll to do is add relations and the numbers of relations creatd its shape"; "what if a relation space was
+  a complete system and it was a relation to another system. fractal like"; "yes, add it to Part I and save the
+  check"; `plans/closing-thumb.md`, `runs/closing-thumb/check.py`). A pair closes at any thumb; three pairs only where
+  their thumbs multiply to 1, §1's rule for shares said of thumbs, so one thumb shared by all is 1. That it is shared is
+  put in, and as a length it stays free. The count of members gives the round shapes only. A relation space as a member
+  of another is a supposition: what ties two systems is open (R1671, R1692). In *Reads and Writes*, the end of §2.
+  Classical pieces, not searched; no new number (R1698); no ruling recorded.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

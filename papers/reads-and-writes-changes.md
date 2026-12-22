@@ -406,3 +406,6 @@ a balance" moves to §5a, before the balance beam. The sentence on human choosin
 of scope (R1747). The size a share drops is written A + B, an amount, where it stood as a + b, which is always 1. "A
 write is forced except at a tie" is said of the records it was found in, and not of a photon's one of two answers,
 which stays open. "The record" is marked provisional (R1713). A slot kept is one kind of write and not the only one.*
+*22 December 2026: "Joining fixes the thumb" added at the end of §2, with what the count of members gives and a
+relation space as a member of another, the last marked a supposition (Tom: "notice how the thumb is no longer a free
+parameter"; "yes, add it to Part I and save the check"; `plans/closing-thumb.md`). No ruling recorded.*
