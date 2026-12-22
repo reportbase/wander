@@ -69,6 +69,7 @@ svg text { display: none; }
   <div class="figure"><svg id="pair" role="img" aria-label="One pair's K slots"></svg></div>
 </main>
 
+<script src="divider.js"></script>
 <script>
 (function () {
   'use strict';
@@ -107,10 +108,8 @@ svg text { display: none; }
   function slotOf(e, t) { var lo = 0, hi = e.length - 1, md;
     while (hi - lo > 1) { md = (lo + hi) >> 1; if (e[md] <= t) lo = md; else hi = md; } return lo; }
 
-  var BLUE = [42, 92, 255], RED = [255, 50, 40];
-  function mix(x) { var o = [], j;
-    for (j = 0; j < 3; j++) o.push(Math.round(Math.pow((1 - x) * Math.pow(BLUE[j], 2.2) + x * Math.pow(RED[j], 2.2), 1 / 2.2)));
-    return 'rgb(' + o.join(',') + ')'; }
+  // A place's colour: never blue and red mixed, which is no relation, but both, cut where the divider stands (divider.js)
+  var cut = DIVIDER.cut, BLUE = 'var(--a)', RED = 'var(--b)';
 
   // Which places the hold keeps: with the third member held by its share of the whole, x3/Σx, or by its part of the
   // direction, x3/|x|, the places in one third of that number; free keeps them all.
@@ -127,8 +126,11 @@ svg text { display: none; }
     return keep;
   }
 
-  // ── THE STAGE: the members' simplex laid flat on a polygon, the pair's edge at the foot, blue to red. ──
+  // ── THE STAGE: the members' simplex laid flat on a polygon, the pair's edge at the foot. ──
+  // Two colours are no relation unless something holds them together, so a place is not coloured by its pair mixed: it is
+  // blue where there is more of a than of b and red where there is more of b, and where the two meet is the pair's nexus.
   function drawStage(keep) {
+    var BLUE = css('--a'), RED = css('--b');
     var cv = document.getElementById('stage'), w = cv.parentNode.clientWidth - 28, dpr = window.devicePixelRatio || 1;
     w = Math.max(200, w); var h = Math.round(w * 0.86);
     cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr); cv.style.height = h + 'px';
@@ -137,9 +139,10 @@ svg text { display: none; }
     if (n === 1) {
       // one member alone: full or empty by itself, the quarter turn
       var px = w * 0.2, py = h * 0.82, rr = Math.min(w * 0.62, h * 0.66);
-      var gr = g.createLinearGradient(px, py, px, py - rr); gr.addColorStop(0, mix(0)); gr.addColorStop(1, mix(1));
-      g.globalAlpha = 0.14; g.fillStyle = gr; g.beginPath(); g.moveTo(px, py); g.arc(px, py, rr, -Math.PI / 2, 0); g.closePath(); g.fill();
-      g.globalAlpha = 1; g.strokeStyle = gr; g.lineWidth = 4; g.beginPath(); g.arc(px, py, rr, -Math.PI / 2, 0); g.stroke();
+      g.globalAlpha = 0.12; g.fillStyle = BLUE; g.beginPath(); g.moveTo(px, py); g.arc(px, py, rr, -Math.PI / 2, 0); g.closePath(); g.fill(); g.globalAlpha = 1;
+      // round the turn from full to empty: how full it is, the width of the band; there is no second colour, being no second member
+      g.beginPath(); for (i = 0; i <= 60; i++) g.lineTo(px + (rr - 8) * Math.cos(Math.PI * i / 120), py - (rr - 8) * Math.sin(Math.PI * i / 120));
+      for (i = 60; i >= 0; i--) { var ful = rr - 8 + 16 * (1 - i / 60); g.lineTo(px + ful * Math.cos(Math.PI * i / 120), py - ful * Math.sin(Math.PI * i / 120)); } g.closePath(); g.fill();
       g.fillStyle = css('--fg'); g.beginPath(); g.arc(px, py, 4, 0, 2 * Math.PI); g.fill();
       return;
     }
@@ -156,14 +159,15 @@ svg text { display: none; }
       for (j = 0; j < n; j++) { var wgt = X[i * n + j] / sum; px2 += wgt * V[j][0]; py2 += wgt * V[j][1]; }
       if (n === 2) py2 += (rj() - 0.5) * h * 0.5 * Math.pow(rj(), 2);
       t = X[i * n + 1] / (X[i * n] + X[i * n + 1]);
-      if (keep[i]) { g.globalAlpha = 0.5; g.fillStyle = mix(t); } else { g.globalAlpha = 0.35; g.fillStyle = faint; }
+      if (keep[i]) { g.globalAlpha = 0.5; g.fillStyle = t > 0.5 ? RED : BLUE; } else { g.globalAlpha = 0.35; g.fillStyle = faint; }
       g.fillRect(px2 - 1, py2 - 1, 2, 2);
     }
     g.globalAlpha = 1;
-    var lg = g.createLinearGradient(V[0][0], V[0][1], V[1][0], V[1][1]); lg.addColorStop(0, mix(0)); lg.addColorStop(1, mix(1));
-    g.strokeStyle = lg; g.lineWidth = 4; g.beginPath(); g.moveTo(V[0][0], V[0][1]); g.lineTo(V[1][0], V[1][1]); g.stroke();
-    for (i = 0; i < n; i++) { g.fillStyle = i === 0 ? mix(0) : i === 1 ? mix(1) : css('--line');
-      g.beginPath(); g.arc(V[i][0], V[i][1], i < 2 ? 6 : 4.5, 0, 2 * Math.PI); g.fill(); }
+    // the pair's own edge, every place on it cut where its divider stands
+    var ex = V[0][0], ey = V[0][1] - 5, ew = V[1][0] - ex;
+    g.fillStyle = RED; g.fillRect(ex, ey, ew, 10); g.fillStyle = BLUE; g.beginPath(); g.moveTo(ex, ey); g.lineTo(ex + ew, ey + 10); g.lineTo(ex, ey + 10); g.closePath(); g.fill();
+    for (i = 0; i < n; i++) { g.fillStyle = i === 0 ? BLUE : i === 1 ? RED : css('--line');
+      g.beginPath(); g.arc(V[i][0], V[i][1], i < 2 ? 7 : 4.5, 0, 2 * Math.PI); g.fill(); }
     if (n >= 3 && state.hold !== 'free') { g.strokeStyle = css('--fg'); g.lineWidth = 2; g.beginPath(); g.arc(V[2][0], V[2][1], 10, 0, 2 * Math.PI); g.stroke(); }
   }
 
@@ -180,12 +184,12 @@ svg text { display: none; }
     o.push('<rect x="' + x0 + '" y="' + (y1 - 22) + '" width="' + tw.toFixed(1) + '" height="44" rx="6" fill="' + css('--fg') + '"/>');
     var seg = bw / Math.max(1, n);
     for (i = 0; i < n; i++) o.push('<rect x="' + (x0 + i * seg + 1).toFixed(1) + '" y="' + (y2 - 22) + '" width="' + (seg - 2).toFixed(1) +
-      '" height="44" rx="5" fill="' + (i === 0 ? mix(0) : i === 1 ? mix(1) : css('--faint')) + '"/>');
+      '" height="44" rx="5" fill="' + (i === 0 ? BLUE : i === 1 ? RED : css('--faint')) + '"/>');
     // one member's share of the whole at its median, a dot on a line from none to all
     var med = n === 1 ? 1 : medianShare(n), xm = x0 + bw * med;
     o.push('<line x1="' + x0 + '" y1="' + y3 + '" x2="' + x1 + '" y2="' + y3 + '" stroke="' + css('--hair') + '" stroke-width="3" stroke-linecap="round"/>');
-    o.push('<line x1="' + x0 + '" y1="' + y3 + '" x2="' + xm.toFixed(1) + '" y2="' + y3 + '" stroke="' + mix(0) + '" stroke-width="3" stroke-linecap="round"/>');
-    o.push('<circle cx="' + xm.toFixed(1) + '" cy="' + y3 + '" r="8" fill="' + mix(0) + '"/>');
+    o.push('<line x1="' + x0 + '" y1="' + y3 + '" x2="' + xm.toFixed(1) + '" y2="' + y3 + '" stroke="' + BLUE + '" stroke-width="3" stroke-linecap="round"/>');
+    o.push('<circle cx="' + xm.toFixed(1) + '" cy="' + y3 + '" r="8" fill="' + BLUE + '"/>');
     svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.innerHTML = o.join('');
   }
   var medCache = {};
@@ -200,9 +204,7 @@ svg text { display: none; }
     var x0 = 20, x1 = W - 20, base = 236, top = 26, hh = base - top, e = edges(K);
     var X0 = function (t) { return x0 + (x1 - x0) * t; };
     // the chord a + b = 1 and its slot edges: equal weight, unequal width, narrowest at the nexus
-    var cg = '<linearGradient id="cg"><stop offset="0" stop-color="' + mix(0) + '"/><stop offset="1" stop-color="' + mix(1) + '"/></linearGradient>';
-    o.push('<defs>' + cg + '</defs>');
-    o.push('<rect x="' + x0 + '" y="' + (base + 14) + '" width="' + (x1 - x0) + '" height="8" rx="4" fill="url(#cg)"/>');
+    o.push(DIVIDER.strip(x0, base + 12, x1 - x0, 14));
     for (j = 0; j <= K; j++) o.push('<line x1="' + X0(e[j]).toFixed(1) + '" y1="' + (base + 8) + '" x2="' + X0(e[j]).toFixed(1) + '" y2="' + (base + 28) +
       '" stroke="' + css('--fg') + '" stroke-width="' + (j === K / 2 ? 2 : 1) + '"/>');
     if (n < 2) { svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.innerHTML = o.join(''); return; }
@@ -213,8 +215,7 @@ svg text { display: none; }
     o.push('<rect x="' + x0 + '" y="' + yv(1 + 2 * sd).toFixed(1) + '" width="' + (x1 - x0) + '" height="' + (yv(1 - 2 * sd) - yv(1 + 2 * sd)).toFixed(1) + '" fill="' + css('--band') + '"/>');
     for (j = 0; j < K; j++) {
       var r = cnt[j] * K / m, xa = X0(e[j]) + 1, xb = X0(e[j + 1]) - 1;
-      o.push('<rect x="' + xa.toFixed(1) + '" y="' + yv(r).toFixed(1) + '" width="' + Math.max(1, xb - xa).toFixed(1) +
-        '" height="' + (base - yv(r)).toFixed(1) + '" fill="' + mix((e[j] + e[j + 1]) / 2) + '"/>');
+      o.push(DIVIDER.strip(xa, yv(r), Math.max(1, xb - xa), base - yv(r), e[j], e[j + 1]));
     }
     o.push('<line x1="' + x0 + '" y1="' + yv(1) + '" x2="' + x1 + '" y2="' + yv(1) + '" stroke="' + css('--fg') + '" stroke-width="1.5" stroke-dasharray="5 4"/>');
     o.push('<line x1="' + x0 + '" y1="' + base + '" x2="' + x1 + '" y2="' + base + '" stroke="' + css('--line') + '"/>');

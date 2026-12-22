@@ -108,6 +108,7 @@ header { display: flex; align-items: center; justify-content: space-between; gap
     </div></div>
   </div>
 
+  <div class="figure"><div id="divide"></div></div>
   <div class="figure pic">
     <div class="art" id="quarter" role="img" aria-label="The relation space and the look"></div>
   </div>
@@ -131,6 +132,7 @@ header { display: flex; align-items: center; justify-content: space-between; gap
 
   </main>
 
+<script src="divider.js"></script>
 <script>
 (function () {
   var $ = function (id) { return document.getElementById(id) || document.createElement('div'); };
@@ -155,10 +157,8 @@ header { display: flex; align-items: center; justify-content: space-between; gap
   var wrap = function (w) { return w - Math.floor(w); };
   var shareOf = function (w) { return at(EF, w * FINE); };      // a share of the weight, from all a, as b's share
   var placeOf = function (x) { return find(EF, x) / FINE; };    // b's share as a share of the weight
-  var BLUE = [42, 92, 255], RED = [255, 50, 40];
-  function mix(x) { var out = [];
-    for (var j = 0; j < 3; j++) out.push(Math.round(Math.pow((1 - x) * Math.pow(BLUE[j], 2.2) + x * Math.pow(RED[j], 2.2), 1 / 2.2)));
-    return 'rgb(' + out.join(',') + ')'; }
+  // A place's colour: never blue and red mixed, which is no relation, but both, cut where the divider stands (divider.js)
+  var cut = DIVIDER.cut, BLUE = 'var(--a)', RED = 'var(--b)';
   var fmt = function (n) { return n.toLocaleString('en-US'); };
   function shares(x, dec) { var a = 100 * (1 - x); return a.toFixed(dec) + ' : ' + (100 - a).toFixed(dec); }
   function slopeNum(s) { return s < 0.01 ? s.toExponential(2) : s < 10 ? s.toFixed(2) : s < 1000 ? s.toFixed(1) : fmt(Math.round(s)); }
@@ -169,16 +169,16 @@ header { display: flex; align-items: center; justify-content: space-between; gap
   var KS = [2, 4, 8, 16, 32, 64];
   // WHAT IT POINTS INTO: the paint, swapped. The relation space is the same in each (every way a and b stand,
   // a + b = 1, no size); a share is a proportion and points into a paint of any size. Ten fruit laid along it, or a
-  // million things numbered, or the colours, a continuum with no count. The pointers, the slots, the turn and the
+  // million things numbered, or where the divider stands, a continuum with no count. The pointers, the slots, the turn and the
   // record are laid from the map and K alone and do not change; only what shows up at each pointer does.
   var FRUITS = ['apple', 'pear', 'plum', 'fig', 'lime', 'kiwi', 'date', 'grape', 'peach', 'lemon'];
-  var PAINTS = [{ id: 'colour', name: 'Colours', N: null }, { id: 'ten', name: 'Ten fruit', N: 10 }, { id: 'million', name: 'A million things', N: 1000000 }];
+  var PAINTS = [{ id: 'divider', name: 'The divider', N: null }, { id: 'ten', name: 'Ten fruit', N: 10 }, { id: 'million', name: 'A million things', N: 1000000 }];
   var paintOf = function () { return PAINTS.filter(function (pp) { return pp.id === state.paint; })[0]; };
   var paintLabel = function (x) { var pp = paintOf(); if (x == null) return 'the join';
     if (pp.N == null) return Math.round(100 * (1 - x)) + ' : ' + Math.round(100 * x);
     var i = Math.min(pp.N - 1, Math.floor(x * pp.N));
     return pp.id === 'ten' ? FRUITS[i] : '#' + (i + 1).toLocaleString('en-US'); };
-  var state = { K: 8, r: [1, 0], rec: null, paint: 'colour' };   // rec: the finds stored once round, for one K     // r: the pair the pivot is turned to
+  var state = { K: 8, r: [1, 0], rec: null, paint: 'divider' };   // rec: the finds stored once round, for one K     // r: the pair the pivot is turned to
   // The centre, from the turn: h = s/(1 + c), u = h/(1 + √(1 + h²)), b's share (1 − u)/2. Right behind there is none.
   function faced() { var c = state.r[0], s = state.r[1]; if (1 + c < 1e-12) return null;
     var h = s / (1 + c), u = h / (1 + Math.sqrt(1 + h * h)); return (1 - u) / 2; }
@@ -192,7 +192,10 @@ header { display: flex; align-items: center; justify-content: space-between; gap
   function stepPair(K) { var p = [0, 1]; for (var k = K; k > 2; k >>= 1) p = unit(1 + p[0], p[1]); return p; }
 
   var geo = null;
+  // the relation made by hand: one bar, one divider, which is the centre (divider.js)
+  var bar = DIVIDER.scroll($('divide'), faced, function (x) { stopRec(); faceShare(x); draw(); });
   function draw() {
+    bar();
     var K = state.K, wc = centreW(), xc = faced(), k, j, q;
     // ── THE LOOK ──
     var qx = 220, qy = 168, qr = 96, qw = 13, c = [], tc = state.r[0], ts = state.r[1];
@@ -207,11 +210,9 @@ header { display: flex; align-items: center; justify-content: space-between; gap
     // the look's, outside: its K equal arcs, and where their pointers land here.
     var CY = qy, hl = 92, cth = 12, ch = [];
     var onC = function (x) { return [qx + hl * (2 * x - 1), CY]; };
-    var stops = ''; for (q = 0; q <= 16; q++) stops += '<stop offset="' + (q / 16) + '" stop-color="' + mix(q / 16) + '"/>';
-    ch.push('<defs><linearGradient id="chordp" x1="0" x2="1" y1="0" y2="0">' + stops + '</linearGradient>' +
-      '<linearGradient id="cfL" x1="1" x2="0" y1="0" y2="0"><stop offset="0" stop-color="var(--panel)" stop-opacity="0"/><stop offset="1" stop-color="var(--panel)" stop-opacity="0.9"/></linearGradient>' +
+    ch.push('<defs><linearGradient id="cfL" x1="1" x2="0" y1="0" y2="0"><stop offset="0" stop-color="var(--panel)" stop-opacity="0"/><stop offset="1" stop-color="var(--panel)" stop-opacity="0.9"/></linearGradient>' +
       '<linearGradient id="cfR" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="var(--panel)" stop-opacity="0"/><stop offset="1" stop-color="var(--panel)" stop-opacity="0.9"/></linearGradient></defs>');
-    ch.push('<rect x="' + (qx - hl) + '" y="' + (CY - cth / 2) + '" width="' + (2 * hl) + '" height="' + cth + '" fill="url(#chordp)"/>' +
+    ch.push(DIVIDER.strip(qx - hl, CY - cth / 2, 2 * hl, cth) +
       '<rect x="' + (qx - hl) + '" y="' + (CY - cth / 2) + '" width="10" height="' + cth + '" fill="url(#cfL)"/><rect x="' + (qx + hl - 10) + '" y="' + (CY - cth / 2) + '" width="10" height="' + cth + '" fill="url(#cfR)"/>');
     [-1, 1].forEach(function (e) { var xe = qx + e * hl; ch.push('<line x1="' + xe + '" x2="' + xe + '" y1="' + (CY - cth / 2 - 4) + '" y2="' + (CY + cth / 2 + 4) + '" stroke="var(--fg)" stroke-width="1.5" stroke-dasharray="2 2"/>'); });
     // the half the look holds, a bar above the chord, in one piece or two
@@ -223,7 +224,7 @@ header { display: flex; align-items: center; justify-content: space-between; gap
     for (j = -8; j <= 8; j++) { if (!j) continue; var sj = Math.pow(2, j), xj = sj / (1 + sj), aj = Math.abs(j), pj = onC(xj);
       ch.push('<line x1="' + pj[0].toFixed(2) + '" x2="' + pj[0].toFixed(2) + '" y1="' + (CY + cth / 2) + '" y2="' + (CY + cth / 2 + (aj <= 3 ? 6 : 3)) + '" stroke="var(--fg)" stroke-width="1.1"/>');
       if (aj <= 2) ch.push('<text x="' + pj[0].toFixed(1) + '" y="' + (CY + cth / 2 + 17) + '" text-anchor="middle" style="font-size:10px;fill:var(--fg)">' + (j > 0 ? nm[aj] : '1/' + nm[aj]) + '</text>'); }
-    // THE K POINTERS: the look cut into K equal arcs, each slot coloured by the place its pointer points at, and a
+    // THE K POINTERS: the look cut into K equal arcs, each slot cut as the place its pointer points at is, and a
     // line from the pointer in to that place
     var lines = [], band = [], edges = [], slots = [];
     // where in the look the join falls, if it does: the point behind, all a meeting all b, at the share jl of the look
@@ -235,7 +236,8 @@ header { display: flex; align-items: center; justify-content: space-between; gap
       var join = j === jSlot;
       slots.push({ j: j, wm: wrap(wm), w0: w0, w1: w1, join: join, xm: shareOf(wrap(wm)) });
       var y0 = j === 0 ? at(EF, 0.004 * FINE) : at(EF, l0 * FINE), y1 = j === K - 1 ? at(EF, 0.996 * FINE) : at(EF, l1 * FINE);
-      band.push('<path d="M' + P(onL(y0, lR)) + 'A' + lR + ',' + lR + ' 0 0 1 ' + P(onL(y1, lR)) + '" fill="none" stroke="' + mix(shareOf(wrap(wm))) + '" stroke-width="' + lw + '"/>');
+      var arc = []; for (q = 0; q <= 12; q++) arc.push([at(EF, clamp((j + q / 12) / K, 0.004, 0.996) * FINE), shareOf(wrap(wm))]);
+      band.push(DIVIDER.band(onL, arc, lR, lw));
       if (j > 0) edges.push('<line x1="' + P(onL(at(EF, l0 * FINE), lR - lw / 2 - 1)).replace(',', '" y1="') + '" x2="' + P(onL(at(EF, l0 * FINE), lR + lw / 2 + 1)).replace(',', '" y2="') + '" stroke="var(--panel)" stroke-width="' + (K > 16 ? 1 : 2) + '"/>');
       var pm = onL(at(EF, lm * FINE), lR - lw / 2), pin = onC(shareOf(wrap(wm)));
       lines.push('<line x1="' + P(pm).replace(',', '" y1="') + '" x2="' + P(pin).replace(',', '" y2="') + '" stroke="var(--line)" stroke-width="' + (K > 16 ? 0.6 : 1) + '"/>');
@@ -262,7 +264,7 @@ header { display: flex; align-items: center; justify-content: space-between; gap
     if (state.rec) { var rr = state.rec.K > 16 ? 2.6 : 3.8;
       c.push(state.rec.finds.map(function (fd) { var px0 = qx - fd.s * lr, py0 = qy - fd.c * lr;
         return fd.x == null ? '<circle cx="' + px0.toFixed(1) + '" cy="' + py0.toFixed(1) + '" r="' + rr + '" fill="var(--panel)" stroke="var(--fg)" stroke-width="1.5"/>' :
-          '<circle cx="' + px0.toFixed(1) + '" cy="' + py0.toFixed(1) + '" r="' + rr + '" fill="' + mix(fd.x) + '" stroke="var(--panel)" stroke-width="1"/>'; }).join('')); }
+          '<circle cx="' + px0.toFixed(1) + '" cy="' + py0.toFixed(1) + '" r="' + rr + '" fill="' + cut(fd.x) + '" stroke="var(--panel)" stroke-width="1"/>'; }).join('')); }
     var tip = L(0, -lr + 9), t1 = L(-4, -lr + 1), t2 = L(4, -lr + 1);
     c.push('<line x1="' + P(L(0, -lr - 2)).replace(',', '" y1="') + '" x2="' + P(L(0, -lr + 4)).replace(',', '" y2="') + '" stroke="var(--fg)" stroke-width="1.5"/><path d="M' + P(tip) + 'L' + P(t1) + 'L' + P(t2) + 'Z" fill="var(--fg)"/>');
     c.push('<circle cx="' + qx + '" cy="' + qy + '" r="4" fill="var(--fg)"/>');
@@ -276,9 +278,7 @@ header { display: flex; align-items: center; justify-content: space-between; gap
     var fig = $('fig'), W = Math.max(280, Math.floor(fig.clientWidth)), x0 = 2, x1 = W - 2, s = [];
     var X = function (u) { return x0 + (x1 - x0) * u; };
     var yBase = 40, yStrip = 66, yNm = 84, yChip = 128, chipH = 46, yLab = 184;
-    s.push('<defs><linearGradient id="paint" x1="0" x2="1" y1="0" y2="0">');
-    for (k = 0; k <= 32; k++) s.push('<stop offset="' + (k / 32) + '" stop-color="' + mix(k / 32) + '"/>');
-    s.push('</linearGradient></defs><rect x="' + x0 + '" y="' + yBase + '" width="' + (x1 - x0) + '" height="' + (yStrip - yBase) + '" fill="url(#paint)"/>');
+    s.push(DIVIDER.strip(x0, yBase, x1 - x0, yStrip - yBase));
     // the half the look holds, a bar above; the K + 1 slot edges of the look, on the chord
     pieces.forEach(function (pc) { var a0 = X(shareOf(clamp(pc[0], 0, 1))), a1 = X(shareOf(clamp(pc[1], 0, 1))); if (a1 - a0 > 0.5) s.push('<rect x="' + a0.toFixed(1) + '" y="' + (yBase - 9) + '" width="' + (a1 - a0).toFixed(1) + '" height="5" rx="2" fill="var(--fg)"/>'); });
     for (j = 0; j <= K; j++) { var wr = wrap(wAt(wc, j / K)), xe = X(shareOf(wr));
@@ -292,10 +292,10 @@ header { display: flex; align-items: center; justify-content: space-between; gap
     geo = { x0: x0, cw: cw, yChip: yChip, chipH: chipH, slots: slots };
     slots.forEach(function (sl, j) {
       var cl = x0 + j * cw + cg / 2, wd = cw - cg;
-      if (!sl.join) s.push('<rect x="' + cl.toFixed(1) + '" y="' + yChip + '" width="' + wd.toFixed(1) + '" height="' + chipH + '" rx="' + (K > 16 ? 2 : K > 8 ? 4 : 7) + '" fill="' + mix(sl.xm) + '"/>');
+      if (!sl.join) s.push('<rect x="' + cl.toFixed(1) + '" y="' + yChip + '" width="' + wd.toFixed(1) + '" height="' + chipH + '" rx="' + (K > 16 ? 2 : K > 8 ? 4 : 7) + '" fill="' + cut(sl.xm) + '"/>');
       else { var tj = jl * K - j, wa = wd * tj;
-        s.push('<rect x="' + cl.toFixed(1) + '" y="' + yChip + '" width="' + wa.toFixed(1) + '" height="' + chipH + '" fill="' + mix(shareOf(wrap((sl.w0 + Math.ceil(sl.w0)) / 2))) + '"/>' +
-          '<rect x="' + (cl + wa).toFixed(1) + '" y="' + yChip + '" width="' + (wd - wa).toFixed(1) + '" height="' + chipH + '" fill="' + mix(shareOf(wrap((Math.ceil(sl.w0) + sl.w1) / 2))) + '"/>' +
+        s.push('<rect x="' + cl.toFixed(1) + '" y="' + yChip + '" width="' + wa.toFixed(1) + '" height="' + chipH + '" fill="' + cut(shareOf(wrap((sl.w0 + Math.ceil(sl.w0)) / 2))) + '"/>' +
+          '<rect x="' + (cl + wa).toFixed(1) + '" y="' + yChip + '" width="' + (wd - wa).toFixed(1) + '" height="' + chipH + '" fill="' + cut(shareOf(wrap((Math.ceil(sl.w0) + sl.w1) / 2))) + '"/>' +
           ''); }
       if (room) s.push('<text x="' + (cl + wd / 2).toFixed(1) + '" y="' + yLab + '" text-anchor="middle">' + (sl.join ? 'all b | all a' : shares(sl.xm, 0)) + '</text>');
     });
@@ -313,7 +313,7 @@ header { display: flex; align-items: center; justify-content: space-between; gap
     f.push('<rect x="2" y="' + (yc - 6) + '" width="' + (FW - 4) + '" height="' + (ch + 12) + '" rx="8" fill="none" stroke="var(--line)" stroke-width="1" stroke-dasharray="3 3"/>');
     slots.forEach(function (sl, j) { var u = uOf((j + 0.5) / K), xm = FW / 2 + Pf * u;
       if (Math.abs(Pf * u) + tw / 2 > FW / 2 - 4) return; seen++;
-      f.push('<rect x="' + (xm - tw / 2).toFixed(1) + '" y="' + yc + '" width="' + tw.toFixed(1) + '" height="' + ch + '" rx="' + Math.min(7, tw / 4).toFixed(1) + '" fill="' + mix(sl.xm) + '"' + '/>'); });
+      f.push('<rect x="' + (xm - tw / 2).toFixed(1) + '" y="' + yc + '" width="' + tw.toFixed(1) + '" height="' + ch + '" rx="' + Math.min(7, tw / 4).toFixed(1) + '" fill="' + cut(sl.xm) + '"' + '/>'); });
     if (jl != null && Math.abs(jl - 0.5) < 0.5 - 1e-9) { var uj = uOf(jl), xjf = FW / 2 + Pf * uj;
       if (Math.abs(Pf * uj) < FW / 2 - 4) f.push('<line x1="' + xjf.toFixed(1) + '" x2="' + xjf.toFixed(1) + '" y1="' + (yc - 4) + '" y2="' + (yc + ch + 4) + '" stroke="var(--fg)" stroke-width="2.5"/>'); }
     f.push('<text x="' + (FW / 2) + '" y="' + (yc + ch + 26) + '" text-anchor="middle">' + (FW >= 520 ? 'the look laid flat on its line ahead, ' + half + ' radii either way: ' + seen + ' of ' + K + ' slots fall on it' : seen + ' of ' + K + ' slots on a strip ' + half + ' radii each way') + '</text>');
@@ -332,25 +332,23 @@ header { display: flex; align-items: center; justify-content: space-between; gap
         return '<line x1="' + x0.toFixed(1) + '" y1="' + y0.toFixed(1) + '" x2="' + hx.toFixed(1) + '" y2="' + hy.toFixed(1) + '" stroke="' + col + '" stroke-width="' + wd + '"/>' +
           '<path d="M' + x1.toFixed(1) + ',' + y1.toFixed(1) + 'L' + (hx - uy * 4.5).toFixed(1) + ',' + (hy + ux * 4.5).toFixed(1) + 'L' + (hx + uy * 4.5).toFixed(1) + ',' + (hy - ux * 4.5).toFixed(1) + 'Z" fill="' + col + '"/>'; };
       var tx = function (x, y, w, an) { return '<text class="halo" x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" text-anchor="' + (an || 'middle') + '">' + w + '</text>'; };
-      var st = ''; for (var q2 = 0; q2 <= 16; q2++) st += '<stop offset="' + (q2 / 16) + '" stop-color="' + mix(q2 / 16) + '"/>';
-      g.push('<defs><linearGradient id="cutp" x1="0" x2="1" y1="0" y2="0">' + st + '</linearGradient></defs>');
       g.push('<line x1="' + Ox + '" y1="8" x2="' + Ox + '" y2="' + (Cy + 96) + '" stroke="var(--hair)" stroke-width="1" stroke-dasharray="3 4"/>');
       g.push('<line x1="' + (Cx - 110) + '" y1="' + Cy + '" x2="' + (Cx + 110) + '" y2="' + Cy + '" stroke="var(--hair)" stroke-width="1" stroke-dasharray="3 4"/>');
       var bx0 = 100, bw = 240, by = 240;
-      g.push('<rect x="' + bx0 + '" y="' + (by - 5) + '" width="' + bw + '" height="10" fill="url(#cutp)"/>');
+      g.push(DIVIDER.strip(bx0, by - 5, bw, 10));
       slots.forEach(function (sl) { var xt = bx0 + bw * sl.xm;
         g.push('<line x1="' + xt.toFixed(2) + '" x2="' + xt.toFixed(2) + '" y1="' + (by - 5) + '" y2="' + (by + 5) + '" stroke="var(--panel)" stroke-width="' + (K > 16 ? 1 : 1.6) + '"/>'); });
       g.push('<line x1="' + (bx0 + bw / 2) + '" x2="' + (bx0 + bw / 2) + '" y1="' + (by - 9) + '" y2="' + (by + 9) + '" stroke="var(--fg)" stroke-width="1" opacity="0.5"/>');
       if (xs == null) {
-        g.push('<circle cx="' + Ox + '" cy="' + Oy + '" r="' + Rb + '" fill="' + mix(0) + '"/>');
+        g.push('<circle cx="' + Ox + '" cy="' + Oy + '" r="' + Rb + '" fill="' + BLUE + '"/>');
         g.push(tx(Ox, Cy + 40, 'facing behind, there is no centre and no cut'));
         g.push(tx(bx0 + bw / 2, by + 24, 'the K pointers\u2019 cuts on the energy\u2019s shares, a + b = 1'));
       } else {
         var al = Math.sqrt(1 - xs), ac = Math.sqrt(xs);
         g.push('<line x1="' + (Cx - Li * ac).toFixed(1) + '" y1="' + (Cy + Li * al).toFixed(1) + '" x2="' + Cx + '" y2="' + Cy + '" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="4 3"/>');
-        g.push('<circle cx="' + Ox + '" cy="' + Oy + '" r="' + Rb + '" fill="' + mix(0) + '"/>');
+        g.push('<circle cx="' + Ox + '" cy="' + Oy + '" r="' + Rb + '" fill="' + BLUE + '"/>');
         g.push('<circle cx="' + Cx + '" cy="' + Cy + '" r="' + Rb + '" fill="var(--panel)" stroke="var(--fg)" stroke-width="1.5"/>');
-        g.push(arrow(Ox, Oy - Rb, Ox, Oy - Rb - Lo * al, mix(0), 3), arrow(Cx + Rb, Cy, Cx + Rb + Lo * ac, Cy, mix(1), 3));
+        g.push(arrow(Ox, Oy - Rb, Ox, Oy - Rb - Lo * al, BLUE, 3), arrow(Cx + Rb, Cy, Cx + Rb + Lo * ac, Cy, RED, 3));
         if (al > 0.15) g.push(tx(Ox + 10, Oy - Rb - Lo * al / 2 + 4, 'object ball, along', 'start'));
         if (ac > 0.15) g.push(tx(Cx + Rb + 6, Cy + 20, 'cue ball, across', 'start'));
         var sl0 = xs >= 1 - 1e-12 ? null : Math.sqrt(xs / (1 - xs));
@@ -372,7 +370,7 @@ header { display: flex; align-items: center; justify-content: space-between; gap
       for (var i = 0; i < n; i++) { var fd = fs[i], xx = x0 + i * w;
         if (!fd) { rg.push('<rect x="' + (xx + 0.5).toFixed(1) + '" y="' + y0 + '" width="' + Math.max(0.5, w - 1).toFixed(1) + '" height="' + h + '" fill="none" stroke="var(--hair)"/>'); continue; }
         if (fd.x == null) rg.push('<rect x="' + (xx + 0.5).toFixed(1) + '" y="' + y0 + '" width="' + Math.max(0.5, w - 1).toFixed(1) + '" height="' + h + '" fill="var(--panel)" stroke="var(--fg)" stroke-width="1.5"/>');
-        else rg.push('<rect x="' + xx.toFixed(1) + '" y="' + y0 + '" width="' + (w + 0.3).toFixed(1) + '" height="' + h + '" fill="' + mix(fd.x) + '"/>'); }
+        else rg.push('<rect x="' + xx.toFixed(1) + '" y="' + y0 + '" width="' + (w + 0.3).toFixed(1) + '" height="' + h + '" fill="' + cut(fd.x) + '"/>'); }
       var jn = fs.findIndex(function (fd) { return fd.x == null; });
       if (jn >= 0) rg.push('<text x="' + (x0 + (jn + 0.5) * w).toFixed(1) + '" y="' + (y0 + h + 16) + '" text-anchor="middle" style="font-size:12px;fill:var(--fg)">the join</text>');
       rg.push('<text x="' + (RW - 20) + '" y="' + (y0 + h + 16) + '" text-anchor="end" style="font-size:12px;fill:var(--muted)">' +

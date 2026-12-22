@@ -12588,6 +12588,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   "it's not a true relation space, more red does not mean less blue. however you can simulate a relation space with a
   third thing moving the colors again."): the colour wheel it began with, and a mixing of blue and red after it, gave
   way to one bar and one divider, a on one side and b on the other.
+- **One bar and one divider, on the other pages** (22 Dec 2026; Tom: "yes.    a relation space is a+b=1 naturally or
+  you can create a+b=1 with a scroll bar."; `divider.js`). Six pages mixed blue and red as two lights, where more of
+  one is not less of the other; each place is now a bar cut where the divider stands, and four pages have the scroll
+  bar itself. Noted, not ruled: the bar's a + b = 1 is a total put in, which two buckets have too (R1681, R1689), so
+  it gives the nexus and the exchange and not the peak, which is the rule's (R1751). No claim changed.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

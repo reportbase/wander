@@ -55,17 +55,18 @@ svg text { display: none; }
   </header>
 
   <div class="controls">
-    <div class="ctl"><span id="lp">A place</span><input type="range" id="place" min="0" max="1000" value="220" aria-labelledby="lp"></div>
     <div class="ctl"><span id="lc">The loop</span><div class="seg" id="segC" role="group" aria-labelledby="lc"></div></div>
     <div class="ctl"><span id="lr">Go round</span><div class="seg" role="group" aria-labelledby="lr">
       <button type="button" id="bPlay">Play</button><button type="button" id="bStep">Step</button>
     </div></div>
   </div>
 
+  <div class="figure"><div id="divide"></div></div>
   <div class="figure"><svg id="chord" role="img" aria-label="The relation space, a place and its exchange"></svg></div>
   <div class="figure"><svg id="circle" role="img" aria-label="The relation space drawn on a circle"></svg></div>
 </main>
 
+<script src="divider.js"></script>
 <script>
 (function () {
   'use strict';
@@ -76,10 +77,8 @@ svg text { display: none; }
   // on past all b into a = −b, where the mirror leaves a second place unmoved.
   var css = function (v) { return getComputedStyle(document.documentElement).getPropertyValue(v).trim(); };
   var f1 = function (x) { return x.toFixed(1); };
-  var BLUE = [42, 92, 255], RED = [255, 50, 40];
-  function mix(x) { var o = [], j; x = Math.max(0, Math.min(1, x));
-    for (j = 0; j < 3; j++) o.push(Math.round(Math.pow((1 - x) * Math.pow(BLUE[j], 2.2) + x * Math.pow(RED[j], 2.2), 1 / 2.2)));
-    return 'rgb(' + o.join(',') + ')'; }
+  // A place's colour: never blue and red mixed, which is no relation, but both, cut where the divider stands (divider.js)
+  var cut = DIVIDER.cut, BLUE = 'var(--a)', RED = 'var(--b)';
   var unit = function (p) { var n = Math.hypot(p[0], p[1]) || 1; return [p[0] / n, p[1] / n]; };
   // a small turn of the pair, from the quarter turn (0, 1) halved six times: no angle
   var STEP = (function () { var p = [0, 1]; for (var k = 0; k < 6; k++) p = unit([1 + p[0], p[1]]); return p; })();
@@ -88,18 +87,16 @@ svg text { display: none; }
   function chord() {
     var svg = document.getElementById('chord'), W = 820, H = 250, x0 = 40, x1 = W - 40, y = 190, o = [], i;
     var X = function (t) { return x0 + (x1 - x0) * t; };
-    var g = '<linearGradient id="cg"><stop offset="0" stop-color="' + mix(0) + '"/><stop offset="1" stop-color="' + mix(1) + '"/></linearGradient>';
-    o.push('<defs>' + g + '</defs>');
     // no density curve: the chord's 2 at the nexus and 1 at the ends are the chart's, not the stage's (R1735)
-    o.push('<rect x="' + x0 + '" y="' + (y - 4) + '" width="' + (x1 - x0) + '" height="8" rx="4" fill="url(#cg)"/>');
+    o.push(DIVIDER.strip(x0, y - 9, x1 - x0, 18));
     // the nexus, the place the exchange leaves where it was
-    o.push('<path d="M' + X(0.5) + ' ' + (y - 13) + ' l9 13 l-9 13 l-9 -13Z" fill="' + css('--join') + '"/>');
+    o.push('<path d="M' + X(0.5) + ' ' + (y - 15) + ' l10 15 l-10 15 l-10 -15Z" fill="' + css('--join') + '"/>');
     var a = state.p[0], b = state.p[1];
     if (a * b >= 0 && (a !== 0 || b !== 0)) {
       var t1 = b / (a + b), t2 = 1 - t1, xa = X(t1), xb = X(t2), top = y - 150;
       o.push('<path d="M' + f1(xa) + ' ' + (y - 14) + ' C' + f1(xa) + ' ' + top + ' ' + f1(xb) + ' ' + top + ' ' + f1(xb) + ' ' + (y - 14) + '" fill="none" stroke="' + css('--line') + '" stroke-width="1.5" stroke-dasharray="5 4"/>');
-      o.push('<circle cx="' + f1(xb) + '" cy="' + y + '" r="10" fill="' + css('--panel') + '" stroke="' + mix(t2) + '" stroke-width="4"/>');
-      o.push('<circle cx="' + f1(xa) + '" cy="' + y + '" r="11" fill="' + mix(t1) + '" stroke="' + css('--panel') + '" stroke-width="2"/>');
+      o.push('<circle cx="' + f1(xb) + '" cy="' + y + '" r="10" fill="' + css('--panel') + '" stroke="' + cut(t2) + '" stroke-width="4"/>');
+      o.push('<circle cx="' + f1(xa) + '" cy="' + y + '" r="11" fill="' + cut(t1) + '" stroke="' + css('--panel') + '" stroke-width="2"/>');
     }
     svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.innerHTML = o.join('');
   }
@@ -107,12 +104,11 @@ svg text { display: none; }
   function circle() {
     var svg = document.getElementById('circle'), W = 820, H = state.closed ? 470 : 280, cx = W / 2, cy = 245, R = 200, o = [], i;
     // the point for the pair (a, b): all a at the left, all b at the right, the nexus at the top
-    var pt = function (a, b) { var n = a * a + b * b; return [cx + R * (b * b - a * a) / n, cy - R * 2 * a * b / n]; };
-    // the relation space as the diameter, and as the upper arc, coloured by b's share
+    var pt = function (a, b, r) { var n = a * a + b * b; r = r || R; return [cx + r * (b * b - a * a) / n, cy - r * 2 * a * b / n]; };
+    // the relation space as the diameter, and as the upper arc, each place cut where its divider stands
     o.push('<line x1="' + (cx - R) + '" y1="' + cy + '" x2="' + (cx + R) + '" y2="' + cy + '" stroke="' + css('--hair') + '" stroke-width="3"/>');
-    var M = 120, prev = pt(1, 0);
-    for (i = 1; i <= M; i++) { var b = i / M, a = 1 - b, q = pt(a, b);
-      o.push('<line x1="' + f1(prev[0]) + '" y1="' + f1(prev[1]) + '" x2="' + f1(q[0]) + '" y2="' + f1(q[1]) + '" stroke="' + mix((i - 0.5) / M) + '" stroke-width="6" stroke-linecap="round"/>'); prev = q; }
+    var arc = []; for (i = 0; i <= 120; i++) arc.push([i / 120, i / 120]);
+    o.push(DIVIDER.band(function (b, r) { return pt(1 - b, b, r); }, arc, R, 14));
     // the mirror the exchange is, the upright through the centre
     o.push('<line x1="' + cx + '" y1="' + (cy - R - 20) + '" x2="' + cx + '" y2="' + (cy + (state.closed ? R + 20 : 20)) + '" stroke="' + css('--line') + '" stroke-dasharray="3 5"/>');
     if (state.closed) {
@@ -124,12 +120,12 @@ svg text { display: none; }
     o.push('<path d="M' + cx + ' ' + (cy - R - 16) + ' l11 16 l-11 16 l-11 -16Z" fill="' + css('--join') + '"/>');
     // the place and its exchange, joined across the mirror
     var p = state.p, ex = [p[1], p[0]], P = pt(p[0], p[1]), Q = pt(ex[0], ex[1]), on = p[0] * p[1] >= 0;
-    var col = on ? mix(Math.abs(p[1]) / (Math.abs(p[0]) + Math.abs(p[1]))) : css('--line');
-    var col2 = on ? mix(Math.abs(p[0]) / (Math.abs(p[0]) + Math.abs(p[1]))) : css('--line');
+    var col = on ? cut(Math.abs(p[1]) / (Math.abs(p[0]) + Math.abs(p[1]))) : css('--line');
+    var col2 = on ? cut(Math.abs(p[0]) / (Math.abs(p[0]) + Math.abs(p[1]))) : css('--line');
     o.push('<line x1="' + f1(P[0]) + '" y1="' + f1(P[1]) + '" x2="' + f1(Q[0]) + '" y2="' + f1(Q[1]) + '" stroke="' + css('--line') + '" stroke-width="1.5" stroke-dasharray="5 4"/>');
     o.push('<circle cx="' + f1(Q[0]) + '" cy="' + f1(Q[1]) + '" r="10" fill="' + css('--panel') + '" stroke="' + col2 + '" stroke-width="4"/>');
     o.push('<circle cx="' + f1(P[0]) + '" cy="' + f1(P[1]) + '" r="11" fill="' + col + '" stroke="' + css('--panel') + '" stroke-width="2"/>');
-    if (on) { var t = p[1] / (p[0] + p[1]); o.push('<line x1="' + f1(P[0]) + '" y1="' + f1(P[1]) + '" x2="' + f1(cx - R + 2 * R * t) + '" y2="' + cy + '" stroke="' + col + '" stroke-width="1.5" opacity="0.6"/>');
+    if (on) { var t = p[1] / (p[0] + p[1]); o.push('<line x1="' + f1(P[0]) + '" y1="' + f1(P[1]) + '" x2="' + f1(cx - R + 2 * R * t) + '" y2="' + cy + '" stroke="' + css('--line') + '" stroke-width="1.5"/>');
       o.push('<circle cx="' + f1(cx - R + 2 * R * t) + '" cy="' + cy + '" r="5" fill="' + col + '"/>'); }
     svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.innerHTML = o.join('');
   }
@@ -140,11 +136,14 @@ svg text { display: none; }
       b.setAttribute('aria-pressed', String(String(get()) === String(it[0])));
       b.onclick = function () { set(it[0]); draw(); }; el.appendChild(b); });
   }
+  // the relation made by hand: one bar, one divider, which is the place (divider.js)
+  var bar = DIVIDER.scroll(document.getElementById('divide'), function () { var p = state.p; return p[0] * p[1] < 0 ? null : p[1] / (p[0] + p[1]); },
+    function (x) { state.play = false; clearInterval(timer); state.p = unit([1 - x, x]); draw(); });
   function draw() {
+    bar();
     seg('segC', [['0', 'Open'], ['1', 'Closed into a circle']], function () { return state.closed ? '1' : '0'; },
       function (v) { state.closed = v === '1'; if (!state.closed && state.p[0] * state.p[1] < 0) state.p = [0.78, 0.22]; });
     var bp = document.getElementById('bPlay'); bp.textContent = state.play ? 'Pause' : 'Play'; bp.setAttribute('aria-pressed', String(state.play));
-    var p = state.p; if (p[0] * p[1] >= 0) document.getElementById('place').value = Math.round(1000 * p[1] / (p[0] + p[1]));
     chord(); circle();
   }
   // one step of the turn, on the pair; open, the place stops at all a and at all b and turns back
@@ -158,7 +157,6 @@ svg text { display: none; }
   var timer = 0;
   document.getElementById('bPlay').onclick = function () { state.play = !state.play; clearInterval(timer); if (state.play) timer = setInterval(step, 50); draw(); };
   document.getElementById('bStep').onclick = function () { state.play = false; clearInterval(timer); step(); };
-  document.getElementById('place').oninput = function (e) { var t = +e.target.value / 1000; state.p = unit([1 - t, t]); draw(); };
   if (window.matchMedia) window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', draw);
   state.p = unit(state.p); draw();
 })();

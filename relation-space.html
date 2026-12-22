@@ -101,6 +101,7 @@ header { display: flex; align-items: center; justify-content: space-between; gap
     </div></div>
   </div>
 
+  <div class="figure"><div id="divide"></div></div>
   <div class="figure pic">
     <div class="art" id="quarter" role="img" aria-label="The relation space and the look"></div>
     
@@ -128,6 +129,7 @@ header { display: flex; align-items: center; justify-content: space-between; gap
   
   </main>
 
+<script src="divider.js"></script>
 <script>
 (function () {
   var $ = function (id) { return document.getElementById(id) || document.createElement('div'); };
@@ -155,11 +157,8 @@ header { display: flex; align-items: center; justify-content: space-between; gap
   // The double vantage's cycle in whole numbers, for its circle: one step (a, b) to (a − b, a + b), four steps round.
   var CYCLE = (function () { var p = [1, 0], out = [p]; for (var k = 0; k < 4; k++) { p = [p[0] - p[1], p[0] + p[1]]; out.push(p); } return out; })();
   var pairText = function (p) { return '(' + String(p[0]).replace('-', '−') + ', ' + String(p[1]).replace('-', '−') + ')'; };
-  // The colour of a place: a parts of blue and b parts of red, mixed as light is
-  var BLUE = [42, 92, 255], RED = [255, 50, 40];
-  function mix(x) { var out = [];
-    for (var j = 0; j < 3; j++) out.push(Math.round(Math.pow((1 - x) * Math.pow(BLUE[j], 2.2) + x * Math.pow(RED[j], 2.2), 1 / 2.2)));
-    return 'rgb(' + out.join(',') + ')'; }
+  // A place's colour: never blue and red mixed, which is no relation, but both, cut where the divider stands (divider.js)
+  var cut = DIVIDER.cut, BLUE = 'var(--a)', RED = 'var(--b)';
 
   var KS = [2, 4, 8, 16], DMAX = 12;
   // d: how close (each step halves the portion shown); f: the first place shown, counted from home among the
@@ -187,7 +186,10 @@ header { display: flex; align-items: center; justify-content: space-between; gap
   // Turned, the K places follow the centre: the portion's middle is the centre, as near as the ends allow.
   function follow() { var x = faced(); if (x == null) return; var M = Mof(state.d);
     state.f = clamp(placeOf(x) * M - state.K / 2, 0, M - state.K); }
+  // the relation made by hand: one bar, one divider, which is the centre (divider.js)
+  var bar = DIVIDER.scroll($('divide'), faced, function (x) { cancelAnimationFrame(anim); state.d = Math.round(state.d); faceShare(x); follow(); draw(); });
   function draw() {
+    bar();
     var fig = $('fig'), W = Math.max(280, Math.floor(fig.clientWidth)), x0 = 2, x1 = W - 2, K = state.K, d = state.d, M = Mof(d), k, i, s = [];
     var f = clamp(state.f, 0, M - K);
     // home toward the horizon laid in Q equal pieces, fine enough that every place at rest falls on one
@@ -205,12 +207,10 @@ header { display: flex; align-items: center; justify-content: space-between; gap
     // THE STRIP: the whole relation space under its density, home at the left, the horizon at the right
     var ga = px(f), gb = px(f + K);
     s.push('<path d="' + area(0, 1) + '" fill="var(--curve)"/><path d="' + area(ga, gb) + '" fill="var(--held)"/>');
-    s.push('<defs><linearGradient id="paint" x1="0" x2="1" y1="0" y2="0">');
-    for (k = 0; k <= 32; k++) s.push('<stop offset="' + (k / 32) + '" stop-color="' + mix(k / 32) + '"/>');
-    s.push('</linearGradient><linearGradient id="fade" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="var(--panel)" stop-opacity="0"/><stop offset="1" stop-color="var(--panel)" stop-opacity="0.85"/></linearGradient>' +
+    s.push('<defs><linearGradient id="fade" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="var(--panel)" stop-opacity="0"/><stop offset="1" stop-color="var(--panel)" stop-opacity="0.85"/></linearGradient>' +
       '<linearGradient id="fadeL" x1="1" x2="0" y1="0" y2="0"><stop offset="0" stop-color="var(--panel)" stop-opacity="0"/><stop offset="1" stop-color="var(--panel)" stop-opacity="0.85"/></linearGradient>' +
       '<clipPath id="bar"><rect x="' + x0 + '" y="' + (yChip - 2) + '" width="' + (x1 - x0) + '" height="' + (yLab - yChip + 14) + '"/></clipPath></defs>');
-    s.push('<rect x="' + x0 + '" y="' + yBase + '" width="' + (x1 - x0) + '" height="' + (yStrip - yBase) + '" fill="url(#paint)"/>');
+    s.push(DIVIDER.strip(x0, yBase, x1 - x0, yStrip - yBase));
     // both ends are open, the edges of the look: the strip fades into each and a dashed line stands where it would be
     s.push('<rect x="' + x0 + '" y="' + (yPeak - 2) + '" width="26" height="' + (yStrip - yPeak + 2) + '" fill="url(#fadeL)"/>' +
       '<line x1="' + x0 + '" x2="' + x0 + '" y1="' + (Y(1) - 4) + '" y2="' + (yStrip + 4) + '" stroke="var(--fg)" stroke-width="1.5" stroke-dasharray="3 3"/>');
@@ -234,9 +234,10 @@ header { display: flex; align-items: center; justify-content: space-between; gap
     var dlo = 9, dhi = 0, cuts = [], ptrs = [];
     for (i = Math.max(0, Math.floor(f)); i <= Math.min(M - 1, Math.ceil(f + K) - 1); i++) {
       var ua = Math.max(px(i), ga), ub = Math.min(px(i + 1), gb); if (ub - ua < 1e-15) continue;
-      var m = Math.max(2, Math.ceil(40 * (ub - ua) / (gb - ga))), p = 'M' + BX(ua).toFixed(1) + ',' + yBB;
-      for (k = 0; k <= m; k++) { var u = ua + (ub - ua) * k / m, v = dens(u); if (v < dlo) dlo = v; if (v > dhi) dhi = v; p += 'L' + BX(u).toFixed(1) + ',' + BY(v).toFixed(1); }
-      s.push('<path d="' + p + 'L' + BX(ub).toFixed(1) + ',' + yBB + 'Z" fill="' + mix(px(i + 0.5)) + '"/>');
+      var m = Math.max(2, Math.ceil(40 * (ub - ua) / (gb - ga))), p = 'M' + BX(ua).toFixed(1) + ',' + yBB, pa2 = p;
+      for (k = 0; k <= m; k++) { var u = ua + (ub - ua) * k / m, v = dens(u); if (v < dlo) dlo = v; if (v > dhi) dhi = v; p += 'L' + BX(u).toFixed(1) + ',' + BY(v).toFixed(1); pa2 += 'L' + BX(u).toFixed(1) + ',' + BY(v * (1 - u)).toFixed(1); }
+      var shut = 'L' + BX(ub).toFixed(1) + ',' + yBB + 'Z';                       // b to the top of the slice, a up to the divider
+      s.push('<path d="' + p + shut + '" fill="' + RED + '"/><path d="' + pa2 + shut + '" fill="' + BLUE + '"/>');
       geo.band.push({ i: i, a: BX(ua), b: BX(ub) });
       if (ua > ga + 1e-15) cuts.push('<line x1="' + BX(ua).toFixed(1) + '" x2="' + BX(ua).toFixed(1) + '" y1="' + (yBT - 4) + '" y2="' + yBB + '" stroke="var(--panel)" stroke-width="' + (K > 8 ? 1.5 : 2.5) + '"/>');
       var up = px(i + 0.5), cc = x0 + (i - f + 0.5) * cw;
@@ -263,7 +264,7 @@ header { display: flex; align-items: center; justify-content: space-between; gap
     for (i = Math.max(0, Math.floor(f)); i <= Math.min(M - 1, Math.ceil(f + K) - 1); i++) {
       var cl = x0 + (i - f) * cw, xp = px(i + 0.5);
       s.push('<rect x="' + (cl + cg / 2).toFixed(1) + '" y="' + yChip + '" width="' + (cw - cg).toFixed(1) + '" height="' + chipH + '" rx="' + (K > 8 ? 4 : 7) +
-        '" fill="' + mix(xp) + '"/>');
+        '" fill="' + cut(xp) + '"/>');
       if (room) s.push('<text x="' + (cl + cw / 2).toFixed(1) + '" y="' + yLab + '" text-anchor="middle">' + shares(xp, dec) + '</text>');
     }
     s.push('</g>');
@@ -297,11 +298,8 @@ header { display: flex; align-items: center; justify-content: space-between; gap
     c.push('<line x1="' + P(T(-far, 0)).replace(',', '" y1="') + '" x2="' + P(T(far, 0)).replace(',', '" y2="') + '" stroke="var(--fg)" stroke-width="1.5" stroke-dasharray="3 3"/>');
     // the arc of the look, both ends stopping short and fading: neither edge is reached
     var ar = [];
-    for (q = 1; q < 47; q++) {
-      ar.push('<path d="M' + P(onQ(E[q], qr)) + 'A' + qr + ',' + qr + ' 0 0 1 ' + P(onQ(at(E, q + 1.2), qr)) + '" fill="none" stroke="' + mix(at(E, q + 0.5)) + '" stroke-width="' + qw + '"/>');
-    }
-    ar.push('<path d="M' + P(onQ(cap0, qr)) + 'A' + qr + ',' + qr + ' 0 0 1 ' + P(onQ(E[1], qr)) + '" fill="none" stroke="' + mix(at(E, 0.6)) + '" stroke-width="' + qw + '" opacity="0.5"/>');
-    ar.push('<path d="M' + P(onQ(E[47], qr)) + 'A' + qr + ',' + qr + ' 0 0 1 ' + P(onQ(cap, qr)) + '" fill="none" stroke="' + mix(at(E, 47.4)) + '" stroke-width="' + qw + '" opacity="0.5"/>');
+    var whole = []; equalWeight(64).forEach(function (e) { e = clamp(e, cap0, cap); whole.push([e, e]); });
+    ar.push(DIVIDER.band(onQ, whole, qr, qw));
     c.push(ar.join(''));
     // the lines of the edges of the K places, from the pivot through the arc and on to the line ahead
     var lines = [], ticks = [];
@@ -331,11 +329,9 @@ header { display: flex; align-items: center; justify-content: space-between; gap
     // ticks across it and the centre is ringed on it, where the arc above has them; the Cauchy is the arc's.
     var CY = qy, hl = 84, cth = 10, chd = [], xc0 = faced();
     var onS = function (x) { return [qx + hl * (2 * x - 1), CY]; };
-    var cst = ''; for (q = 0; q <= 16; q++) cst += '<stop offset="' + (q / 16) + '" stop-color="' + mix(q / 16) + '"/>';
-    chd.push('<defs><linearGradient id="chordp" x1="0" x2="1" y1="0" y2="0">' + cst + '</linearGradient>' +
-      '<linearGradient id="cfL" x1="1" x2="0" y1="0" y2="0"><stop offset="0" stop-color="var(--panel)" stop-opacity="0"/><stop offset="1" stop-color="var(--panel)" stop-opacity="0.9"/></linearGradient>' +
+    chd.push('<defs><linearGradient id="cfL" x1="1" x2="0" y1="0" y2="0"><stop offset="0" stop-color="var(--panel)" stop-opacity="0"/><stop offset="1" stop-color="var(--panel)" stop-opacity="0.9"/></linearGradient>' +
       '<linearGradient id="cfR" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="var(--panel)" stop-opacity="0"/><stop offset="1" stop-color="var(--panel)" stop-opacity="0.9"/></linearGradient></defs>');
-    chd.push('<rect x="' + (qx - hl) + '" y="' + (CY - cth / 2) + '" width="' + (2 * hl) + '" height="' + cth + '" fill="url(#chordp)"/>' +
+    chd.push(DIVIDER.strip(qx - hl, CY - cth / 2, 2 * hl, cth) +
       '<rect x="' + (qx - hl) + '" y="' + (CY - cth / 2) + '" width="10" height="' + cth + '" fill="url(#cfL)"/><rect x="' + (qx + hl - 10) + '" y="' + (CY - cth / 2) + '" width="10" height="' + cth + '" fill="url(#cfR)"/>');
     [-1, 1].forEach(function (e) { var xe = qx + e * hl; chd.push('<line x1="' + xe + '" x2="' + xe + '" y1="' + (CY - cth / 2 - 4) + '" y2="' + (CY + cth / 2 + 4) + '" stroke="var(--fg)" stroke-width="1.5" stroke-dasharray="2 2"/>'); });
     for (k = 0; k <= K; k++) { var bk = px(f + k); if (bk <= 1e-12 || bk >= 1 - 1e-12) continue; var pk = onS(bk);
@@ -361,10 +357,10 @@ header { display: flex; align-items: center; justify-content: space-between; gap
     var wc = xc == null ? 0 : placeOf(xc), lR = lr + 16, lw = 9, EL = equalWeight(48), EF = equalWeight(FINE), lk = [];
     var onL = function (x, rad) { var a = 1 - x, n = a * a + x * x; return L(rad * (x * x - a * a) / n, -rad * 2 * a * x / n); };
     var wrapW = function (w) { return w - Math.floor(w); };
-    for (q = 0; q < 48; q++) {
-      var l0 = q === 0 ? at(EL, 0.3) : EL[q], l1 = q === 47 ? at(EL, 47.7) : at(EL, q + 1.15), wm = wrapW(wc + ((q + 0.5) / 48 - 0.5) / 2);
-      lk.push('<path d="M' + P(onL(l0, lR)) + 'A' + lR + ',' + lR + ' 0 0 1 ' + P(onL(l1, lR)) + '" fill="none" stroke="' + mix(at(EF, wm * FINE)) + '" stroke-width="' + lw + '"' + (q === 0 || q === 47 ? ' opacity="0.5"' : '') + '/>');
-    }
+    // laid in one piece, or in two where the join falls
+    var laid = [[]], wl = null; for (q = 0; q <= 240; q++) { var lq = clamp(q / 240, 0.004, 0.996), wq = wrapW(wc + (lq - 0.5) / 2);
+      if (wl != null && Math.abs(wq - wl) > 0.5) laid.push([]); laid[laid.length - 1].push([at(EF, lq * FINE), at(EF, wq * FINE)]); wl = wq; }
+    laid.forEach(function (pc) { if (pc.length > 1) lk.push(DIVIDER.band(onL, pc, lR, lw)); });
     var lj = wc < 0.25 ? 0.5 - 2 * wc : wc > 0.75 ? 0.5 + 2 * (1 - wc) : -1;
     if (lj > 0 && lj < 1) { var xj = at(EF, lj * FINE);
       lk.push('<line x1="' + P(onL(xj, lR - lw / 2 - 3)).replace(',', '" y1="') + '" x2="' + P(onL(xj, lR + lw / 2 + 3)).replace(',', '" y2="') + '" stroke="var(--fg)" stroke-width="2.5"/>'); }
@@ -395,14 +391,8 @@ header { display: flex; align-items: center; justify-content: space-between; gap
     // quarter turn never reaches, and through a = b twice.
     var o = [], ccx = 180, ccy = 148, cr = 96, rw = 14;
     var onC = function (x, back, rad) { var a = 1 - x, n = a * a + x * x; return [ccx - rad * (a * a - x * x) / n, ccy + (back ? 1 : -1) * rad * 2 * a * x / n]; };
-    o.push('<defs><linearGradient id="diam" x1="0" x2="1" y1="0" y2="0">');
-    for (k = 0; k <= 16; k++) o.push('<stop offset="' + (k / 16) + '" stop-color="' + mix(k / 16) + '"/>');
-    o.push('</linearGradient></defs>');
-    for (q = 0; q < 48; q++) {
-      var col = mix(at(E, q + 0.5)), c0 = E[q], c1 = at(E, q + 1.2);
-      o.push('<path d="M' + P(onC(c0, false, cr)) + 'A' + cr + ',' + cr + ' 0 0 1 ' + P(onC(c1, false, cr)) + '" fill="none" stroke="' + col + '" stroke-width="' + rw + '"/>');
-      o.push('<path d="M' + P(onC(c0, true, cr)) + 'A' + cr + ',' + cr + ' 0 0 0 ' + P(onC(c1, true, cr)) + '" fill="none" stroke="' + col + '" stroke-width="' + rw + '" opacity="0.3"/>');
-    }
+    var once = Array.from(equalWeight(64), function (e) { return [e, e]; });
+    o.push(DIVIDER.band(function (x, r) { return onC(x, false, r); }, once, cr, rw), '<g opacity="0.3">' + DIVIDER.band(function (x, r) { return onC(x, true, r); }, once, cr, rw) + '</g>');
     var crays = [], cticks = [];
     for (k = 0; k <= K; k++) {
       var cx2 = px(f + k), dx = ccx - cr + 2 * cr * cx2, T = onC(cx2, false, cr - rw / 2);
@@ -412,7 +402,7 @@ header { display: flex; align-items: center; justify-content: space-between; gap
         '<line x1="' + dx.toFixed(2) + '" x2="' + dx.toFixed(2) + '" y1="' + (ccy - 7) + '" y2="' + (ccy + 7) + '" stroke="var(--fg)" stroke-width="1.5"/>');
     }
     o.push(crays.join(''));
-    o.push('<rect x="' + (ccx - cr) + '" y="' + (ccy - 3.5) + '" width="' + (2 * cr) + '" height="7" fill="url(#diam)"/>' + cticks.join(''));
+    o.push(DIVIDER.strip(ccx - cr, ccy - 5, 2 * cr, 10) + cticks.join(''));
     var co = cr + rw / 2 + 6;
     o.push('<path d="M' + P(onC(ga, false, co)) + 'A' + co + ',' + co + ' 0 0 1 ' + P(onC(gb, false, co)) + '" fill="none" stroke="var(--fg)" stroke-width="2.5" stroke-linecap="round"/>');
     o.push('<circle cx="' + ccx + '" cy="' + (ccy - cr) + '" r="3.5" fill="var(--fg)" stroke="var(--panel)" stroke-width="1.5"/><circle cx="' + ccx + '" cy="' + (ccy + cr) +
@@ -443,22 +433,22 @@ header { display: flex; align-items: center; justify-content: space-between; gap
       g.push('<line x1="' + Ox + '" y1="8" x2="' + Ox + '" y2="' + (Cy + 96) + '" stroke="var(--hair)" stroke-width="1" stroke-dasharray="3 4"/>');
       g.push('<line x1="' + (Cx - 110) + '" y1="' + Cy + '" x2="' + (Cx + 110) + '" y2="' + Cy + '" stroke="var(--hair)" stroke-width="1" stroke-dasharray="3 4"/>');
       if (xs == null) {
-        g.push('<circle cx="' + Ox + '" cy="' + Oy + '" r="' + Rb + '" fill="' + mix(0) + '"/>');
+        g.push('<circle cx="' + Ox + '" cy="' + Oy + '" r="' + Rb + '" fill="' + BLUE + '"/>');
         g.push(tx(Ox, Cy + 40, 'facing behind, there is no centre and no cut', 'middle'));
       } else {
         var al = Math.sqrt(1 - xs), ac = Math.sqrt(xs);
         // the cue ball's way in, the pair (across, along) scaled; then the two ways out, at right angles
         g.push('<line x1="' + (Cx - Li * ac).toFixed(1) + '" y1="' + (Cy + Li * al).toFixed(1) + '" x2="' + Cx + '" y2="' + Cy + '" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="4 3"/>');
-        g.push('<circle cx="' + Ox + '" cy="' + Oy + '" r="' + Rb + '" fill="' + mix(0) + '"/>');
+        g.push('<circle cx="' + Ox + '" cy="' + Oy + '" r="' + Rb + '" fill="' + BLUE + '"/>');
         g.push('<circle cx="' + Cx + '" cy="' + Cy + '" r="' + Rb + '" fill="var(--panel)" stroke="var(--fg)" stroke-width="1.5"/>');
-        g.push(arrow(Ox, Oy - Rb, Ox, Oy - Rb - Lo * al, mix(0), 3), arrow(Cx + Rb, Cy, Cx + Rb + Lo * ac, Cy, mix(1), 3));
+        g.push(arrow(Ox, Oy - Rb, Ox, Oy - Rb - Lo * al, BLUE, 3), arrow(Cx + Rb, Cy, Cx + Rb + Lo * ac, Cy, RED, 3));
         if (al > 0.15) g.push(tx(Ox + 10, Oy - Rb - Lo * al / 2 + 4, 'object ball, along', 'start'));
         if (ac > 0.15) g.push(tx(Cx + Rb + 6, Cy + 20, 'cue ball, across', 'start'));
         var sl = xs >= 1 - 1e-12 ? null : Math.sqrt(xs / (1 - xs));
         g.push(tx(Cx - Li * ac - 6, Cy + Li * al + 4 > Cy + 88 ? Cy + 88 : Cy + Li * al + 4, 'cut slope ' + (sl == null ? 'without end' : slopeNum(sl, 0)), 'end'));
         // the energy's two shares, a point of the chord a + b = 1, ringed where the centre is
         var bx0 = 100, bw = 240, by = 240, xr = bx0 + bw * xs;
-        g.push('<rect x="' + bx0 + '" y="' + (by - 5) + '" width="' + bw + '" height="10" fill="url(#chordp)"/>');
+        g.push(DIVIDER.strip(bx0, by - 5, bw, 10));
         // each of the K places shown is a cut too, at its middle: K cuts held at once, white ticks on the energy's chord
         for (var kc = 0; kc < K; kc++) { var xk = px(f + kc + 0.5), xt = bx0 + bw * xk; if (xk <= 1e-9 || xk >= 1 - 1e-9) continue;
           g.push('<line x1="' + xt.toFixed(2) + '" x2="' + xt.toFixed(2) + '" y1="' + (by - 5) + '" y2="' + (by + 5) + '" stroke="var(--panel)" stroke-width="' + (K > 16 ? 1 : 1.6) + '"/>'); }
