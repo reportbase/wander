@@ -246,3 +246,7 @@ the handover cannot tell apart are a nexus apart (Tom: "Draft the passage"; "Put
 *22 December 2026: §2 and §3 put in order, whole paragraphs moved and no claim changed: §2 the weight and what is plain
 of it, then where it comes from, then its uses; §3 the slots, the selected point and the package first; the four number
 theory paragraphs of §3 are §6a (Tom: "Reorder 2 and 3").*
+*22 December 2026: Part I's repeats trimmed, each point argued once and pointed to elsewhere, no claim changed: N never
+read and K the capacity (§3), the package (§3), the ring of K pointers (now a paragraph of §3, from §2), the lemniscate
+(§2), the crossings of the join (§5), and "no number the classical account lacks", said once in the Opening for the
+whole of Part I (Tom: "Trim the repeats").*
