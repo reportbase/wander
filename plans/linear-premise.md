@@ -99,3 +99,56 @@ would refine R1686 and R1719, and change §2 ("What each premise gives") and §5
 single vantage").
 
 **Ruled** (22 Dec 2026; Tom: "Record the ruling"): R1740, in the wording offered.
+
+## The ends (22 Dec 2026, later)
+
+Tom: "Work on the ends". Is R1740's third condition, that the ends are ordinary places, already given by the first two?
+Claude's guess beforehand was that it might be: if any place can be home, home is no different from the places round
+it. Checked by `runs/linear-premise/ends.py`. A ruling is offered at the end; the paper is unchanged until one is made.
+
+**No.** Take the stage as it is and name each place's shares by the k-th roots of what they were, so that the slope of
+the even turn is s^k. Every turn, every place and the weight on the places are untouched. Any place can still be home,
+and a read from a still keeps b : c, exactly. So the first two conditions hold for every k, and nothing that follows
+from them can choose one.
+
+**What k is.** It is no property of the stage. The ends are ordinary places for every k; what runs unevenly there is
+the share, the name. The Cauchy in s and Jeffreys's weight in s² are one weight on the same places, and the K slots
+have the same edges, called 0.4142 and 1 under one name and 0.1716 and 1 under the other. So R1740's words "the ends
+are ordinary places" say it wrongly: the condition is on how shares are named, that they run smoothly at the ends. Its
+bracket had it right.
+
+**A better condition.** The second condition speaks of three homes only, a, b and c. A read from a is every mixture of
+a with one place across it: b : c is kept and a's share runs from all to none. Say the same of any home: *a read is
+every mixture, in shares, of its home and what lies across.* Any place can be home, so the rule should not know which
+homes are members. That gives k = 1 with nothing said of the ends. Along a read p a^k + q b^k = r c^k the shares bend
+by an amount in proportion to (k − 1) p r/q². So a read through a member, where one of p, q and r is 0, is straight for
+every k, and any other is straight only at k = 1. One home off the three members is enough; the nexus will do.
+
+**What that comes to.** Mixing two places means adding their shares, so the linear rule is back, in a small form: not
+how a and b recombine, only that two places added lie on the read between them. This is the known theorem of projective
+geometry, that maps keeping straight lines are linear, and the four homes are its frame of four points. So the premise
+is moved and named once more, and not removed. What is gained is a condition of one kind with the second, where
+smoothness at the ends was a condition of another.
+
+**What k = ½ is.** There, adding shares pools lots: put a lot with shares a : b : c beside another and the shares of
+the two together are the sum. That is a good rule, and the pooled lot does not lie on the read between the two (by up
+to 0.075 in the check, as a volume of three unit directions). At k = 1 the sum lies on the read. So the choice of k is
+the choice between lots pooled and places on a read. The series has already said which a and b are: never two lots of
+the same stuff, never buckets (R1681, R1688). On that reading k = 1 is what R1681 says, in a formula. It is a reading:
+R1681 was ruled on other grounds and does not mention mixtures.
+
+**Checked.**
+
+- Reads from six homes, 30 each, k = 2, 1, ½ and ⅓: from a, b and c straight in the shares for every k; from the nexus
+  of three, the nexus of a and b, and (2, 1, 5) straight only at k = 1 (exactly for whole-number powers, to 40 digits
+  for the root).
+- The bend was worked out in symbols for every k.
+- Two places' shares added, 40 pairs: on the read at k = 1, off it by up to 0.075 at ½ and 0.118 at ⅓.
+
+**Two members.** Nothing changes. Every home's read is then the whole relation space, and any increasing name will do.
+
+**The wording offered.** *With three members the linear rule comes out of two conditions: any place can be home and any
+across, and a read is every mixture, in shares, of its home and what lies across, whatever the home. The first holds
+for every power s^k of a share, and the second is what leaves k = 1. The powers are names for one stage and not rival
+weights; at k = ½ shares add as lots pooled.* It would correct R1740's third condition, and the paper's §2 with it.
+Classical: the fundamental theorem of projective geometry, from memory; nothing searched, no new number (R1698).
