@@ -10228,6 +10228,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   a read can put; why a shape held whole has them stays open. Many reads kept may tell the number (R1607), no one read.
   Not known: what gives a read its orientation. Refines R1763, R1739 and R1732. `runs/closing-thumb/check.py`, part 7.
   Classical, not searched; no new number (R1698).
+- **R1765** (22 Dec 2026; Tom: "that's why the Nexus is so remarkable, it's the hook into physical space."; then, of the
+  wording Claude offered, "record the nexus as a ruling"). The wording: "The nexus is where geometry and the physical
+  world meet: geometry singles it out with no choice made, and a balance finds it with no size known. It carries a ratio
+  and never a length." The exchange leaves the nexus where it is, with no size, unit or direction, and which way two
+  things tip finds it (R1753, R1755). The exchange leaves the join as well (R1735), where one of the two is empty and
+  nothing can balance; of the two places the nexus is the one a balance can settle on. A size takes something carried
+  from place to place (R1635). Something must act on both alike (R1756), the world's half, and why there is a pull is not
+  said (R1749). The nexus says where the two sides meet, K how finely (R1659). "Geometry" here is relation space's own
+  (R1672), as in R1763. Refines R1753, R1755, R1735 and R1659. A reading, its pieces classical, not searched; no new
+  number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -12834,8 +12844,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   remarkable, it's the hook into physical space."; "yes, write both into Part I"). *Reads and Writes* §2, "Packaging", is
   corrected, and §5a has a passage after "The nexus is a balance": the nexus is the one place relation space singles
   out that a balance can settle on, found with no size on either side; it carries a ratio and never a length; it says
-  where the two meet, as K (R1659) says how finely. A reading, on R1753, R1755 and R1735; not ruled.
+  where the two meet, as K (R1659) says how finely. A reading, on R1753, R1755 and R1735. Ruled after, R1765.
 - **R1764 recorded** (22 Dec 2026): a read is one relation. In *Reads and Writes* §2, its open questions, and `CLAUDE.md`.
+- **R1765 recorded** (22 Dec 2026): the nexus is where geometry and the world meet. In *Reads and Writes* §5a and `CLAUDE.md`.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

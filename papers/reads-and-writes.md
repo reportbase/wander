@@ -1293,7 +1293,7 @@ is level, its place divides the beam's fixed length between them, and that lengt
 compares them must act on both alike, as gravity does on weight; two streams of different kinds need something else
 that acts on both. The lever's law is classical, and the reading is the series' (`tipping.html`).
 
-**Where relation space and the world meet.** Relation space makes no choices, so it can meet the world only at a place
+**Where relation space and the world meet** (R1765). Relation space makes no choices, so it can meet the world only at a place
 that both can find without being told (Tom: "that's why the Nexus is so remarkable, it's the hook into physical
 space"). The nexus is that place. Relation space singles it out: exchange a and b and it stays where it is, with no
 size, unit or direction. And a balance finds it, by which way the two tip, with no size known. Any other place takes
@@ -1305,7 +1305,7 @@ It carries a ratio and never a length: where the pivot stands when the two are l
 takes something carried from place to place (§9). Something has to act on both alike, which relation space cannot
 supply; that is the world's half of the meeting, and why there is a pull is not said (§13). K is called the connection
 to physics as well (§4), and the two do different work: the nexus is where the two sides meet, and K is how finely.
-This is a reading, on the lever's law and the exchange, and no ruling.
+The lever's law and the exchange are classical, and the reading is the series'.
 
 **The balance beam.** How the next act is set is not shown; one candidate is a beam (R1654, R1655). Its reading, (A −
 B)/(A + B), is a − b on the chord, level at the nexus, and its tilt is the bit of a K = 2 read; the write moves the
