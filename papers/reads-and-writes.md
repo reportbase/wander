@@ -223,6 +223,9 @@ only in slopes (Tom: "Yes").*
 *22 December 2026, R1737: §5 gains the three-member closing: by turns only about one member, three places unmoved (Tom:
 "Record the ruling").*
 
+*22 December 2026, R1738: §5 gains the axis: the member outside the read's pair, carrying which way the ring runs, its
+share open and even in its component (Tom: "Record the ruling").*
+
 ---
 
 ## Opening
@@ -1006,8 +1009,15 @@ is the pair's ring made as for two, and a half turn folds the a–b edge at the 
 all c by four turns, the pair's join and the pair's nexus by two each. No closure of a sphere by turns leaves every
 place moved, as the ring's does, since every turn keeps its axis (Euler). The eighth turn about c, s ⊕ 1 on the pair,
 swaps the pair's join and nexus and keeps the closure, so the stage tells the axis from them and not the two apart, as
-for two members; the triple nexus a = b = c is an ordinary place on the closed stage. Whether the axis is what is
-faced, depth, is not ruled.
+for two members; the triple nexus a = b = c is an ordinary place on the closed stage.
+
+The axis is the member outside the read's pair (R1738). Closed about c, the stage is the a–b ring at every share of c,
+shrinking to a point at all c and folded by the pair's exchange at c = 0; c's share is the one thing every turn keeps,
+and it stays open. So by turns exactly one pair closes, and the third is a share across. Every turn that runs the pair
+the other way round turns the axis over: the axis carries which way the pair's ring runs. The pair's share is the
+Cauchy in its slope at every height; the axis's is even in its component (Archimedes), its K equal-weight edges j/K.
+What is faced is the pair's home, inside the read; the axis is outside it, so it is not depth, a name a writer gives to
+whichever member it means.
 
 **What crosses the join.** The join is where going round is registered. A step across it is one whole turn; the whole
 numbers that count turns are the ring's own (classically the circle's winding number; Poincaré 1895); and anything

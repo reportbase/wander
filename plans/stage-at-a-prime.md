@@ -1504,6 +1504,10 @@ found from inside by composing until home returns. Counted in scratch on the 348
   a–b edge folded at its nexus; unmoved all c (4), the pair's join and nexus (2, 2); the triple nexus ordinary. Unlike
   the ring, no closure is free (Euler). Open: whether the axis is what is faced, and whether a read closes three
   members at all.
+- **Ruled: R1738, the axis** (22 Dec 2026, Tom: "Record the ruling"). The axis is the member outside the read's pair.
+  Closed about c: the a–b ring at every share of c, c's share open and even in its component (edges j/K); reversing the
+  pair turns c over, so the axis carries the ring's way round. One pair closes; what is faced is its home. Open: why
+  that pair, why that axis.
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
