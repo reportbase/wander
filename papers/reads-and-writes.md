@@ -15,7 +15,8 @@ the closing. The old files are pointers since the same day (R1683), their text k
 
 Pages that show what the paper says, with no text of their own: *A relation space* (`relation-space.html`), *K, the
 capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-chord.html`), for §1 to §3 and §6;
-`members.html` for §2, `apex.html` for §1; `join.html`, `sieve.html`, `compare.html` and `tipping.html` for §5.
+`apex.html` for §1, `members.html` for §2; `compare.html` and `tipping.html` for §4; `join.html` and `sieve.html` for
+§5.
 
 ---
 
