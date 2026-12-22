@@ -12279,6 +12279,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   offered; no ruling.
 - **R1741 recorded** (22 Dec 2026; Tom: "Correct the ruling"). R1740's condition on the ends replaced by one rule for a
   read from any home; the powers of a share are names for one stage. The error was Claude's.
+- **Three members of itself** (22 Dec 2026; Tom: "Work on three members"). A single vantage does not have three members
+  of itself: in space a faced hemisphere does, but the word puts it there, and a vantage of two members with the
+  lemniscate's rule meets everything said of the vantage. With a third member, shares are added and multiplied by reads
+  crossing, inside the relation space (500 pairs of fractions). A pair need only be the same pair whether or not a
+  third stands beside it, and then the linear rule comes out for two members too; that is a premise in its place, near
+  R1692 and R1693. Classical (von Staudt; Desargues). `plans/linear-premise.md`, `runs/linear-premise/members.py`. A
+  wording offered; no ruling.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

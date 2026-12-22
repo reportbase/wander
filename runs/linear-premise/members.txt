@@ -1,0 +1,12 @@
+1. A vantage of two members with a rule that is not linear: the lemniscate's, share t = sl(x), x from 0 to L.
+   exchange kept:            worst |s(x)·s(L-x) - 1| = 1.44e-17
+   nexus at the median:      s(L/2) = 1.0
+   K = 8 equal slots, edges:  ['0.16833', '0.36457', '0.62361', '1.0', '1.6036', '2.743', '5.9408']  (the last step lands on the first: the ring closes)
+   the Cauchy's edges:        ['0.19891', '0.41421', '0.66818', '1.0', '1.4966', '2.4142', '5.0273']
+   not linear: a step of the ring carries four shares' cross-ratio from 1.5136113 1.5058574 1.5010817 1.500541 1.5042931
+   the same for the Cauchy:                                             1.5097956 1.5097956 1.5097956 1.5097956 1.5097956
+2. With a third member: shares added and multiplied by reads crossing, nothing added by hand.
+   500 pairs of fractions: wrong 0; crossings that fell outside the relation space 0 of 6501
+   the nexus's share added to itself, over and over: 1, 2, 3, 4, 5
+3. A pair among more members, others free: the turn about c moves b/a the same way at every share of c.
+   shares that did not compose as (s + t)/(1 - st), c left as it was: 0
