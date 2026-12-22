@@ -12529,6 +12529,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   handed over again; the stretching between kicks is by lengths, the play's (Sinai 1970). Nothing in favour of R1745's
   hypothesis. Mechanics classical. Not a ruling; in the paper as a passage in §14, §5's line on the world put right
   (Tom: "yes"). No new number (R1698).
+- **A breath in and a breath out, a note** (22 Dec 2026; Tom: "seems to me the cautchy  could be used by both reads
+  and writes.   it's just math,  cauchy has very unique properties to concrete the density to a single point.
+  maybe sometime like the read is a breath in and write is a breath out, both inverse cauchies at the Nexus.";
+  `plans/breath.md`, `runs/breath/check.py`; R804's breath come back). A Cauchy of width k and one of width 1/k are
+  carried into each other by the exchange, equal at the nexus only, halfway places multiplying to 1 (exact). The
+  meeting is any law's and the inverse any exchange-kept law's; the Cauchy's own is doing it about any place, by turns
+  (classical, Knight 1976). That breath is one to one, a change of thumb, and writes nothing. The handover is the
+  breath out that writes: a Cauchy goes to a Cauchy, place and width by the handover's own rule, a side dropped;
+  halving with the side given back, at rational chances, even on the stage, is the breath in and undoes it. A width of
+  2^−n is spent in about n + 2 handovers (to 1%). It fits R1699's two uses and leaves R1695 as it is; no return to 2/π
+  and π/2 (R1042, R1603). Candidate, not ruled; the paper is unchanged. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
