@@ -1495,6 +1495,10 @@ found from inside by composing until home returns. Counted in scratch on the 348
   and keeps the K slots for even K (fractions), so under the stage's weight they are alike, as the circle's are. The
   ring is the circle folded by the quarter turn: two apexes into one nexus, two ends into one join. The nexus is told
   from the join only by the facing (R1703), or by odd K. The open point on the join's low density goes with it.
+- **Ruled: R1736, the join is the horizon** (22 Dec 2026, Tom: "Yes"). Home and the horizon are the join's two sides,
+  so a ring of K slots has K edges. In pairs the horizon is (0, b), reached exactly in K steps (a = 0 for K = 2, 3, 4,
+  6, sympy); "approached, never reached" is the slope chart's, s = ∞. On the ring the facing meets itself; "meets the
+  next" is the circle's.
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
