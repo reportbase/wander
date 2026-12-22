@@ -397,3 +397,7 @@ them; "The read's frame needs no angle" stands beside the bit it is about; "A ca
 is "The balance beam" and "What was found of it" is "What was found of the mechanism"; what the mechanism passages
 said twice is said once; "One mechanism" says the plank and the tube rest opposite ways round, so home must be
 matched; four long passages are opened into paragraphs.*
+*22 December 2026: the mechanism has a section of its own, §5a, "A mechanism", taken out of §5 whole: "The balance
+beam", "A plank on a log", "One mechanism", "The thumb is the unit", "What it is for" and "What was found of it" (its
+short name again). §5 is in five parts and points to it; notes above that place these passages in §5 mean §5a (Tom:
+"yes, give the mechanism its own section").*
