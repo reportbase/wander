@@ -67,6 +67,7 @@ svg text { display: none; }
   <div class="figure"><svg id="record" role="img" aria-label="The record of tips and the place it reads back to"></svg></div>
 </main>
 
+<script src="divider.js"></script>
 <script>
 (function () {
   'use strict';
@@ -80,10 +81,8 @@ svg text { display: none; }
   var MAX = 14;
   var css = function (v) { return getComputedStyle(document.documentElement).getPropertyValue(v).trim(); };
   var f1 = function (x) { return x.toFixed(1); };
-  var BLUE = [42, 92, 255], RED = [255, 50, 40];
-  function mix(x) { var o = [], j; x = Math.max(0, Math.min(1, x));
-    for (j = 0; j < 3; j++) o.push(Math.round(Math.pow((1 - x) * Math.pow(BLUE[j], 2.2) + x * Math.pow(RED[j], 2.2), 1 / 2.2)));
-    return 'rgb(' + o.join(',') + ')'; }
+  // A place's colour: never blue and red mixed, which is no relation, but both, cut where the divider stands (divider.js)
+  var cut = DIVIDER.cut, BLUE = 'var(--a)', RED = 'var(--b)';
 
   // the pivot after the bits so far: start at the middle, each bit a half step toward the side that was down
   function pivotOf(bits) { var x = 0.5, h = 0.25; bits.forEach(function (b) { if (b === 0) x -= h; else if (b === 1) x += h; h /= 2; }); return { x: x, h: h * 2 }; }
@@ -102,7 +101,7 @@ svg text { display: none; }
       var per = n <= 12 ? 4 : n <= 48 ? 8 : 12, r = n <= 12 ? 7 : n <= 48 ? 4.2 : 2.8, g = r * 2.3;
       for (var i = 0; i < n; i++) { var row = Math.floor(i / per), c = i % per;
         o.push('<circle cx="' + f1(cx + (c - (per - 1) / 2) * g) + '" cy="' + f1(cy - r - 3 - row * g) + '" r="' + f1(r) + '" fill="' + col + '"/>'); } };
-    pile(x0, yl, a * k, mix(0)); pile(x1, yr, b * k, mix(1));
+    pile(x0, yl, a * k, BLUE); pile(x1, yr, b * k, RED);
   }
 
   function draw() {
@@ -112,7 +111,7 @@ svg text { display: none; }
     record(); controls();
   }
 
-  // the record: one row of bits a beam, the two rows the same; under them the link as a chord, blue to red, the
+  // the record: one row of bits a beam, the two rows the same; under them the link as a chord, cut at every place, the
   // places the record still allows narrowing about the pivot, and where it reads back to
   function record() {
     var svg = document.getElementById('record'), W = 820, H = 200, o = [], i, r, x0 = 40, x1 = W - 40, cw = (x1 - x0) / MAX;
@@ -120,12 +119,11 @@ svg text { display: none; }
       for (i = 0; i < state.bits.length; i++) { var b = tip(state.a * k, state.b * k, x); bits.push(b); if (b === 0) x -= h; else if (b === 1) x += h; h /= 2; }
       for (i = 0; i < MAX; i++) { var bb = bits[i];
         o.push('<rect x="' + f1(x0 + i * cw + 2) + '" y="' + y + '" width="' + f1(cw - 4) + '" height="30" rx="6" fill="' +
-          (bb === undefined ? css('--panel') : bb === 2 ? css('--join') : mix(bb)) + '" stroke="' + (bb === undefined ? css('--hair') : 'none') + '"/>'); } }
+          (bb === undefined ? css('--panel') : bb === 2 ? css('--join') : bb ? RED : BLUE) + '" stroke="' + (bb === undefined ? css('--hair') : 'none') + '"/>'); } }
     var cy = 150, pv = pivotOf(state.bits), X = function (t) { return x0 + (x1 - x0) * t; };
-    o.push('<defs><linearGradient id="rg"><stop offset="0" stop-color="' + mix(0) + '"/><stop offset="1" stop-color="' + mix(1) + '"/></linearGradient></defs>');
-    o.push('<rect x="' + x0 + '" y="' + (cy - 4) + '" width="' + (x1 - x0) + '" height="8" rx="4" fill="url(#rg)" opacity="0.35"/>');
+    o.push('<g opacity="0.45">' + DIVIDER.strip(x0, cy - 9, x1 - x0, 18) + '</g>');
     var lo = Math.max(0, pv.x - pv.h), hi = Math.min(1, pv.x + pv.h);
-    if (state.bits.length) o.push('<rect x="' + f1(X(lo)) + '" y="' + (cy - 12) + '" width="' + f1(Math.max(2, X(hi) - X(lo))) + '" height="24" rx="5" fill="none" stroke="' + css('--fg') + '" stroke-width="2"/>');
+    if (state.bits.length) o.push('<rect x="' + f1(X(lo)) + '" y="' + (cy - 14) + '" width="' + f1(Math.max(2, X(hi) - X(lo))) + '" height="28" rx="5" fill="none" stroke="' + css('--fg') + '" stroke-width="2"/>');
     o.push('<path d="M' + f1(X(pv.x)) + ' ' + (cy + 16) + ' l9 16 l-18 0Z" fill="' + css('--join') + '"/>');
     svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.innerHTML = o.join('');
   }
