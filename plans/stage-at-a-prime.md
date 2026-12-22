@@ -1490,6 +1490,11 @@ found from inside by composing until home returns. Counted in scratch on the 348
   so the join moves the second fixed place from a = −b onto the join rather than removing it. Ruled instead: the circle
   has two apexes alike, the ring one apex (densest, 2 on the chord) and the join (least dense, 1). Open: what the
   join's being least dense means for a read.
+- **Corrected: R1735** (22 Dec 2026, Tom: "Record the ruling"). The note above has the ring's two places unlike (2 and
+  1); that was the chord's. The half turn s ↦ (s + 1)/(1 − s) swaps the nexus and the join, commutes with the exchange
+  and keeps the K slots for even K (fractions), so under the stage's weight they are alike, as the circle's are. The
+  ring is the circle folded by the quarter turn: two apexes into one nexus, two ends into one join. The nexus is told
+  from the join only by the facing (R1703), or by odd K. The open point on the join's low density goes with it.
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
