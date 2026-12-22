@@ -420,3 +420,5 @@ Nexus is so remarkable, it's the hook into physical space."; "yes, write both in
 *22 December 2026: R1764 recorded, with "A read is one relation" in §2; what is open there, and in the open questions,
 is now why a shape held whole has the members it has, and not why a read has (Tom: "yes, add it to Part I and record the
 ruling").*
+*22 December 2026: R1765 recorded, and tagged in "Where relation space and the world meet" in §5a (Tom: "record the
+nexus as a ruling").*
