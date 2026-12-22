@@ -12376,6 +12376,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **What Part II was missing** (22 Dec 2026; Tom: "Add what is missing"). *Reads and Writes* §7 has the orientation
   (R1744) and ties the turn's premise to §2's (R1686, R1741, R1742); §10 has the axis and the closing of three members
   drawn as directions (R1737 to R1739). No ruling, no new claim.
+- **The cycle runs moved to §15** (22 Dec 2026; Tom: "Yes"). *Reads and Writes*: KSC and SWN from §10 "Three loops" to
+  §15, whole; THP's exact step stays in §10. No ruling, no number changed.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

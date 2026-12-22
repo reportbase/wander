@@ -1733,30 +1733,8 @@ angle-keeping maps of the sky are Möbius). Held as pairs at rational half-slope
 fractions, and Thomas's step is exact in slopes, tan(Ω/2)/t = (1 − γ)/(1 + γt²), its ½ the limit of γ²/(γ + 1); the
 angle route reaches 1 − γ only as the step shrinks, and a cycle of steps keeps the pair exactly at a price in bits each
 step (THP run 1; Thomas 1926; the pair is Ungar's gyration); the angle route's departure is the arctangents' series,
-its terms growing as γ^(k+1)·t^(2k) (THP run 2, to γ ≈ 99.5). Kept through the cycle in K slots of the frame's turn,
-the step is held to log₂ K binary digits of a turn and its rounding repeats: nothing is kept until the step reaches
-past the middle of home's slot (K = 256 here), and above it the drift is linear; the count of steps with the one step
-pair keeps the whole exactly in 29 bits (KSC run 1). Laid about the kept frame with the thumb at the step's own scale,
-the slots keep a turn at every K and the drift falls one to three orders at the same K; with the thumb geared by the
-one-bit read, K = 2 and no call, the drift stops at a leftover slope of 0.0026, paid for by a thumb that gains a bit
-each step (KSC run 2). When the step varies, the count's shortcut is gone and the one-bit cycle follows only with
-memory in its gear: a gear that only converges fails, one that re-opens follows a smooth change but sinks below a jump,
-and a floor on its step bounds a jump's lag (a leftover slope of 0.21 here) by giving up precision (KSC run 3). The
-slots need no call: read by the handover's signs they are the slots the angle route gives at every K to 2²⁰, and the
-kept middle needs only square roots; a gear moved in equal weight is no cheaper than one moved in the slope, so the
-read is free in weight and the thumb's write cheapest in the slope (KSC run 4, HOV's route). KSC's errors are leftover
-slopes, the whole's pair against the kept frame's with whole turns counted, and runs 1 to 3's angles are the writer's
-(R1697); carried again with every transcendental call barred, the whole turn's slots read by the handover on the
-frame's pair, they come out the same in every slot and slope, the whole turns counted only when the kept pair keeps its
-sign (KSC runs 5 and 6). With the step drawn at random, a one-bit gear keeps the median and the whole drifts from it by
-the mean's excess; its memory pays only on a play with memory of its own, and a play with none is kept only by holding
-more of each step in the read (KSC run 7). A floor carried as an amount ties the gear to one zoom of the play; for a
-gear with no amount, a ratio floor or the gear in the log of the thumb, a zoom is only a move of its start (KSC run 8,
-R1449, R1635). On a periodic play a gear whose moves up and down undo each other falls into an exact cycle and carries
-its start for ever as which cycle, its record bounded; a ratio floor never repeats, pays about six bits an act, and
-still keeps part of its start (KSC run 9). On a measured stream, the solar wind's density, the one-bit write keeps the
-read at the stream's corner by a count, half the hours above the thumb, where a mean carried at the same rate has 43%
-above it (SWN run 1, R1605).
+its terms growing as γ^(k+1)·t^(2k) (THP run 2, to γ ≈ 99.5). What the cycle keeps of such a turn, step after step, is
+§15's ("A turn kept through the cycle").
 
 **Gauss–Bonnet, from no standpoint and from one.** Whole, it is Girard (1629), Gauss (1828), Bonnet (1848): 4π for the
 sphere, the double vantage's, a completion. From one standpoint the turn between frames is ρ = −z_ij/z_ji, composed by
@@ -2589,6 +2567,39 @@ kept law yields more than ln 2 a pass, and a whole bit a pass needs each of 2ⁿ
 (Parry
 1964; Zdunik 1990); Jeffreys's shortfall climbs 0.156, 0.358, 0.498, 0.540 toward 0.543. A third route to the weight,
 beside CBU (kept) and OBP (carried to).
+
+**A turn kept through the cycle** (KSC). The step here is §10's, the small turn two boosts leave (THP), taken again and
+again; the question is what the cycle keeps of the whole turn. Kept through the cycle in K slots of the frame's turn,
+the step is held to log₂ K binary digits of a turn and its rounding repeats: nothing is kept until the step reaches
+past the middle of home's slot (K = 256 here), and above it the drift is linear; the count of steps with the one step
+pair keeps the whole exactly in 29 bits (KSC run 1). Laid about the kept frame with the thumb at the step's own scale,
+the slots keep a turn at every K and the drift falls one to three orders at the same K; with the thumb geared by the
+one-bit read, K = 2 and no call, the drift stops at a leftover slope of 0.0026, paid for by a thumb that gains a bit
+each step (KSC run 2).
+
+**Memory in the gear.** When the step varies, the count's shortcut is gone and the one-bit cycle follows only with
+memory in its gear: a gear that only converges fails, one that re-opens follows a smooth change but sinks below a jump,
+and a floor on its step bounds a jump's lag (a leftover slope of 0.21 here) by giving up precision (KSC run 3).
+
+**No call in the read.** The slots need no call: read by the handover's signs they are the slots the angle route gives
+at every K to 2²⁰, and the kept middle needs only square roots; a gear moved in equal weight is no cheaper than one
+moved in the slope, so the read is free in weight and the thumb's write cheapest in the slope (KSC run 4, HOV's route).
+KSC's errors are leftover slopes, the whole's pair against the kept frame's with whole turns counted, and runs 1 to 3's
+angles are the writer's (R1697); carried again with every transcendental call barred, the whole turn's slots read by
+the handover on the frame's pair, they come out the same in every slot and slope, the whole turns counted only when the
+kept pair keeps its sign (KSC runs 5 and 6).
+
+**A step at random, a zoom, a period.** With the step drawn at random, a one-bit gear keeps the median and the whole
+drifts from it by the mean's excess; its memory pays only on a play with memory of its own, and a play with none is
+kept only by holding more of each step in the read (KSC run 7). A floor carried as an amount ties the gear to one zoom
+of the play; for a gear with no amount, a ratio floor or the gear in the log of the thumb, a zoom is only a move of its
+start (KSC run 8, R1449, R1635). On a periodic play a gear whose moves up and down undo each other falls into an exact
+cycle and carries its start for ever as which cycle, its record bounded; a ratio floor never repeats, pays about six
+bits an act, and still keeps part of its start (KSC run 9).
+
+**The same write, against a mean carried** (SWN). On a measured stream, the solar wind's density, the one-bit write
+keeps the read at the stream's corner by a count, half the hours above the thumb, where a mean carried at the same rate
+has 43% above it (SWN run 1, R1605).
 
 **The lean read from how a reading is taken** (FDD, FDC, GRC). Whitened LIGO H over L as a ratio of totals of d squared
 samples has law F(d, d): the Cauchy at d = 0, Jeffreys at 1, Bayes–Laplace at 2, d = 3 leaning least (0.0167 bits) and d

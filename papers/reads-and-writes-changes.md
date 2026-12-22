@@ -264,3 +264,6 @@ share times a length is named (Tom: "Read Part II"; "Fix those first").*
 *22 December 2026: Part II gains three passages, from rulings Part I already has: §7 "The orientation gives home"
 (R1744), the turn's premise tied to §2's (R1686, R1741, R1742), and §10 "The axis, and how three close" (R1737 to
 R1739) (Tom: "Add what is missing").*
+*22 December 2026: the runs on what the cycle keeps of a turn (KSC, SWN) moved whole from §10 "Three loops" to §15, in
+five short paragraphs from "A turn kept through the cycle"; the step itself, exact (THP), stays in §10, with a pointer.
+No number or claim changed (Tom: "Yes", to moving the cycle runs).*
