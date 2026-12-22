@@ -390,3 +390,5 @@ named in the Opening and the Closing (Tom: "yes, do both. than add a third strea
 the case where a drops out (Tom: "yes, add a fourth stream").*
 *22 December 2026: R1759 recorded in §5, "What it is for", with what must still be matched, which of each pair is home
 (Tom: "yes").*
+*22 December 2026: §5, "What it is for": c and d named the other way round put c/d for d/c, another slot; "give the
+inverse" was loose (found writing essay 63, "A second tube").*
