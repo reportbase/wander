@@ -10121,6 +10121,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   made one (R1752) where the loads are buckets (R1681). Refines R1654 and R1655: the beam as how the next act is set
   stays a candidate, and gravity stays one play among others. The lever's law is classical, the reading ours; no new
   number (R1698).
+- **R1754** (22 Dec 2026; Tom: "think about it, a and b both have their own nexus or median. bring a and b together
+  into a relation space creates a new nexus between a and b"; then, of the wording Claude offered, "yes, record the
+  ruling"). The wording: a stream's own median is the nexus of the two parts a cut makes of it. Bringing two streams
+  together into a relation space creates a new nexus, a = b, which neither had and which their own medians do not
+  give. Keeps R1722: "nexus" is still said only of a relation space, the two parts of a cut stream being a made one
+  (R1752). Keeps R1718: a stream's median is the paint's, and nothing of the stage's is read off it. Refines R1753.
+  Checked in `runs/read-alone/two.py` (essay 62): medians 1 and 4 give 3.57, 2.00 or 1.12 together, by how much there
+  is of each. Classical pieces, not searched; no new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -12636,7 +12644,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   medians do not settle it (1 and 4 give 3.57, 2.00 or 1.12 together, by how much there is of each), and the place
   where a beam is level lies between the two always, in the middle exactly when a = b. Each stream set in its own
   median is the greater half the time when the two fall by one law or each evenly in ratio about its median, and not
-  in general (0.459). Not ruled. Classical pieces; no new number (R1698).
+  in general (0.459). Ruled after, R1754. Classical pieces; no new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

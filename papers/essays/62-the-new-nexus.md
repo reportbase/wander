@@ -4,8 +4,8 @@
 and b both have their own nexus or median. bring a and b together into a relation space creates a new nexus between
 a and b"). It also gathers the day's rulings on the read by itself (R1751, R1752, R1753). The demos are
 `any-centre.html` and `tipping.html`; the check is `runs/read-alone/two.py`, in fractions but for two lines in
-decimals. Tom's sentence above is not a ruling, the pieces are classical, and there is no new number (R1698). It can
-be read alone.*
+decimals. Tom's sentence above was ruled the same day (R1754), the pieces are classical, and there is no new number
+(R1698). It can be read alone.*
 
 ## Two heaps and a pair of pans
 

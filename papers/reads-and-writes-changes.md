@@ -363,3 +363,6 @@ artificially by using a scroll bar to force a+b=1"; "yes, record the ruling. the
 where a and b are equal, and you can know that without knowing. what the paint is.").*
 *22 December 2026: R1753 recorded, with a passage in §4, "The nexus is a balance", after "Strengths are told against
 each other" (Tom: "the Nexus is important because it serves as a balance beam."; "yes, record the ruling").*
+*22 December 2026: R1754 recorded, with a passage in §1, "A new nexus", after "Natural or made" (Tom: "a and b both
+have their own nexus or median. bring a and b together into a relation space creates a new nexus between a and b";
+"yes, record the ruling").*

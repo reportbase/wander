@@ -178,6 +178,14 @@ density and K slots either way. What differs is what they tell. In a natural one
 in a made one it is where the third thing puts half. Natural ones are rare, and only they say something about the
 things related.
 
+**A new nexus.** A stream's own median is the nexus of the two parts a cut makes of it: what lies below the cut and
+what lies above are one whole, a made relation space, equal where the cut stands at the median (R1754). Bringing two
+streams together into a relation space creates a new nexus, a = b, which neither had, since one alone has nothing to
+be equal to; and their own medians do not give it. Two streams with medians 1 and 4, each falling as the half-Cauchy
+and laid together, have a median of 3.57, 2.00 or 1.12 as the first is a tenth, a half or nine tenths of the whole:
+how the two stand to each other is a third fact, in neither. The pieces are classical (`runs/read-alone/two.py`; essay
+62).
+
 **More than two.** Three points give a relation space of three: relation a, relation b and relation c, and every way
 the three can stand, given at once (R1721). In its own frame it is the triangle,
 
