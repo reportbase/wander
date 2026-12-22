@@ -12688,6 +12688,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   of it (R1580, R1677). They are different reads: at a = 8 and b = 2 the nearest half of the read runs from b/a = −3/5
   to 5/3 with the thumb as centre, and from home to b/a = 1/4 is half with it as unit (`runs/read-alone/tube.py`).
   What drives the thumb gives a place and does not say which. No new claim.
+- **Centre or unit, worked out** (22 Dec 2026; Tom: "work it out first"; `plans/centre-or-unit.md`,
+  `runs/read-alone/centre-unit.py`). The driven thumb is the read's unit. As centre it changes no density, only where
+  the slots are cut; as unit half the weight from all a to all b lies up to the thumb at every m, where as centre it
+  is 2 atan(m)/π; with all a and all b kept, a linear recombination has one number free, the scale, and the driver
+  gives one number; and only as unit do the slots' edges stay the same places when b is counted in another unit. The
+  centre is home, the orientation's (R1739, R1744). Would correct a clause of R1756 and the ring on `plank.html`.
+  Offered, not ruled. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
