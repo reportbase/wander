@@ -921,10 +921,12 @@ steps on the one are the place among K on the other (K = 2 to 32). A keeper of K
 last log₂ K bits and the next pushes the oldest out, so the capacity to keep is the capacity to read. A row of rings,
 each moved on by one when the one before it crosses, is one bigger ring, whose own crossings none in the row holds; so
 there is no last keeper. This is a form for the conjecture and no proof of it. Nothing in the first relation space
-makes a second exist: the second is put in, by asking that nothing be dropped. That things in the world keep in this
-way is not shown. The step is the baker's map, spreading one number and drawing in the other, and that the second
-number is the least that makes the doubling lossless, and the only one up to renaming, is classical (Rokhlin 1961,
-from memory); the statement in the join and the nexus was not found, on one search.
+makes a second exist: the second is put in, by asking that nothing be dropped. In the world one act of this form is
+found, in a kick and in any meeting that keeps the speed (§14), given the laws of motion; a row of kicks does not
+repeat the act on what it leaves, which is what the cycle does. The step is the baker's map, spreading one number and
+drawing in the other, and that the second number is the least that makes the doubling lossless, and the only one up to
+renaming, is classical (Rokhlin 1961, from memory); the statement in the join and the nexus was not found, on one
+search.
 
 **What the rings write.** The sieve is the join at work on a row of places, and it asks nothing of what the places
 hold. There are three acts and no other. A ring is begun at a place nothing is written on, with a place for each place
@@ -2194,6 +2196,23 @@ is 1, 100, 10,000 and 1,000,000 times the light one, π's digits by crossings al
 a glancing hit this is said of the part along the line of centres. The mechanics is classical, and contact as one time
 round was not found stated, on a thin search.
 
+**What the other ball holds** (`plans/kick-keeper.md`). A kick keeps by the step of §5, once. Take the line of
+approach as home, and let m be the slope of the push, the line of centres at contact. In the pair's own frame, nothing
+lost and no spin, each ball leaves on the line m ⊕ m, which is the handover, and what each gained lies along m (4,000
+kicks, any two masses, exact in fractions). The pushes m and −1/m, one on each side of the corner, give the same
+leaving line. They differ in which way along it the ball goes: back when |m| < 1, on when it is past the corner. So a
+read of the leaving line drops whether the ball came back or went on, and the slope of the other ball's gain holds it,
+as the side of the corner it is on. A ball that was at rest leaves along m itself. Contact is not needed: whatever
+keeps a thing's speed gives it a gain whose line, added to itself, is its new line, so a pull does the same (§13), and
+so does light off a mirror. The fit is not whole. The ball's own motion still has the bit, and only a read of its line
+as a share lacks it; the other's gain holds all of m and not the side alone, and shows it only if how that ball stood
+before is known; and the leaving line is m ⊕ m in the pair's own frame only. Where the closing rate comes back at a
+part e of itself, back and on part at |m| = √e and not at the corner. Nor does a row of kicks repeat the step. A ball
+on the line s, pushed along n off something heavy, leaves on (n ⊕ n) ⊖ s: the push is doubled and not what the last
+act left. The stretching known in such rows comes of the flights between and the roundness of what is struck, by
+lengths, which are the play's (Sinai 1970). The mechanics is classical, the slope across two equal sides halving the
+angle between them; no new number (R1698).
+
 **The cut shot on the chord.** The engine holds a direction as a pair, along and across, with along² + across² = 1
 (R1604); squared, a = along² and b = across², it lies on the chord, and along and across are anchored, an axis and the
 axis across it (R1689). A cut shot reads it off. Between two equal balls with no spin and nothing lost, the cue ball
@@ -3231,6 +3250,8 @@ order, the map from the records and the checklist of what must survive are in `p
   L51.
 - Shepard, R. N. (1964). Circularity in judgments of relative pitch. *Journal of the Acoustical Society of America*
   36(12), 2346–2353.
+- Sinai, Ya. G. (1970). Dynamical systems with elastic reflections. *Russian Mathematical Surveys* 25(2), 137–189.
+  (From memory, unchecked.)
 - Snellius, W. (1617). *Eratosthenes Batavus.* Leiden.
 - Srinivasan, M. V., Zhang, S. W., Chahl, J. S., Barth, E. and Venkatesh, S. (2000). How honeybees make grazing
   landings on flat surfaces. *Biological Cybernetics* 83(3), 171–183.

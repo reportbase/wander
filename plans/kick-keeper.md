@@ -3,8 +3,8 @@
 22 December 2026 (Tom: "try the kick next"). `keeper.md` gave a form for keeping in shares alone: one share is handed
 over, which drops the side it stood on, and a second share, a half of what the first becomes, holds that side. It said
 nothing in the world had been shown to do this. This note tries the kick. Exact, in fractions, by
-`runs/kick-keeper/check.py` (output beside it); the laws of motion are put in; no run on data (R1698). Not ruled, and
-the paper is unchanged.
+`runs/kick-keeper/check.py` (output beside it); the laws of motion are put in; no run on data (R1698). Not a ruling;
+the paper has it as a passage in §14.
 
 ## In short
 
@@ -89,9 +89,9 @@ themselves (R1693), so this is the relation space met and not a new one. One sea
 it said as one line's crossing held by the other's side; that is a way of putting it, and the search was thin. No new
 number (R1698).
 
-## If it is to go in the paper
+## In the paper
 
-A few lines in §14 after "Inside the contact": *in the pair's own frame, the line a ball leaves on is the push's line
-added to itself, and what the other ball gained lies on the push's line. So the first line drops whether the ball came
-back or went on, and the other holds it, as the side of the corner the push stood on. It is so of any meeting that
-keeps the speed. A row of kicks does not repeat the step.*
+The wording offered, put in §14 the same day after "Inside the contact" and worked out there: *in the pair's own
+frame, the line a ball leaves on is the push's line added to itself, and what the other ball gained lies on the push's
+line. So the first line drops whether the ball came back or went on, and the other holds it, as the side of the corner
+the push stood on. It is so of any meeting that keeps the speed. A row of kicks does not repeat the step.*
