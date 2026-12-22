@@ -9927,6 +9927,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     The horizon of a is every way b and c stand to each other (`plans/pair-three-parties.md` §3), and a read runs from
     home toward any place in it with the same Cauchy; b and c are its two ends.
   - **Answers.** R1738's open point, as far as the stage and the facing go.
+  - (*22 Dec 2026*, R1744: "the orientation gives the home".)
   - **Wording.** Say "the facing gives the home"; never that a facing, the stage or the closure gives the pair, nor
     that the paint or the play sets it.
   - **Checked.** Every case listed in a scratch script (the six orders, the renamings, the 24 turns); the horizon and
@@ -10008,6 +10009,29 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - **Not ruled.** Why a read's rule should be mixture; why a pair should be the same with a third beside it.
   - **Carried out.** CLAUDE.md, a new line, with R1741's and R1719's lines pointed to it; *Reads and Writes* §2 and §5,
     a header line; notes in three plans; `docs/files.md`.
+- **R1743** (22 Dec 2026; Tom: "Read Part I"; the wording offered, "Record both"). The single vantage forces that a
+  point is selected. What it declares is that this point, the nexus, stands for where the thing read lies. Refines
+  R1580, R1578, R1701, R1703, R1718.
+  - **Why.** *Reads and Writes* §3 set the single vantage's point, forced, against the double vantage's, declared
+    (R1703), while §6 called the thumb as median the single vantage's one declaration (R1580). Both stand, being about
+    different things.
+  - **Against the double vantage.** There the point itself is declared, B = A, the thumb drawn as a radius. Each
+    vantage still rests on one declaration, and only a completed shape held whole declares nothing (R1578, R1580).
+  - **Not touched.** That the nexus is the stage's median is a result and no declaration (R1718). R1631's "one
+    declaration" is said of the thumb carried and declared for the whole, the double vantage's step.
+  - **Wording.** Say which is meant: "forced" of a point's being selected, "declared" of its standing for where the
+    thing read lies. Never that the single vantage declares the point. No new number (R1698).
+- **R1744** (22 Dec 2026; Tom: "Read Part I"; the wording offered, "Record both"). A facing is a member. The direction
+  faced is the orientation, and it is the orientation that gives home. A quarter turn is how much one facing measures
+  when it stands alone. Refines R1733, R1624, R1739, R1701, R1637.
+  - **Why.** "Facing" was used three ways in Part I: a member (R1733), the direction faced, which gives home (R1701,
+    R1739), and a quarter turn (R1637). R1624 had already named the direction the orientation, after the same clash.
+  - **What it rewords.** R1739's "the facing gives the home" is "the orientation gives the home", and what is not known
+    is what gives a read its orientation or its across. The join's two sides are named by the orientation (R1735,
+    R1736). R1701's "the facing gives the relation space its orientation" is said of the direction faced. Quoted words
+    and earlier entries keep the old word.
+  - **Wording.** "Faces" stays the verb and "faced" may be said of a direction or a home. R1624's "two facings" about
+    an orientation counts quarter turns. No new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -12323,6 +12347,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   corner lands" on the horizon holds of s ⊕ s, the focused half's map; under the diffuse half's it lands on home. §1's
   "premise" follows R1719. No claim changed. Left for a ruling: whether the thumb is forced or declared, and the three
   uses of "facing".
+- **R1743 and R1744 recorded** (22 Dec 2026; Tom: "Record both"). The thumb: that a point is selected is forced, that
+  it stands for where the thing read lies is declared. A facing is a member; the direction faced is the orientation,
+  which gives home. *Reads and Writes* §1, §3, §5 and §6.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

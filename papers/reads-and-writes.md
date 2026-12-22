@@ -126,10 +126,10 @@ so, the chord through the pivot (the working note's reading, not ruled).
   containers are two things, and "filling one empties the other" has to be imposed by fixing a total. A container is a
   fair
   picture of a thing with an amount, a write (§4), and never of a relation (R1681).
-- *A facing apart from it.* What the series long called a facing is the relation space itself (R1679). The word was
-  kept only where the double vantage names its quarter turn (R1637, §6); since R1733 it is back as the member: a
-  relation space is every way its facings stand relative to each other, and one facing alone is the relation space of
-  one member, the quarter turn.
+- *One facing.* A facing is a member (R1733), and a relation space is every way its facings stand relative to each
+  other, not any one of them. One facing alone is the relation space of one member, and it measures a quarter turn, the
+  double vantage's name for it (R1637, R1679; §6). The direction faced is another thing, the **orientation**, and it is
+  the orientation that gives home (R1624, R1744).
 
 **The relation space is what is read.** It is the set of all possible ways two relations stand relative to each other
 (R1684). Its members are facings: the relation space is the set of all possible ways the facings stand relative to each
@@ -642,17 +642,18 @@ classical. No relation space and nothing read is shown at a prime (R1692); what 
 size is a prime's.
 
 **Nothing picks a point.** A thing faces, and the single vantage inherently forces a selected point (R1701, R1703): one
-vantage holds one hemisphere, no size and a finite capacity, and the forcing is the vantage's, never a thing's. The facing
-gives the relation space its orientation: which end is home, all a, and which the horizon, all b. In shares the read
-needs nothing more: the nexus, s = 1, and the density carry no scale and no point; the weight stays a premise (§2). The
-single vantage forces *that* a point is selected: K slots must have edges, the first the nexus, and they cannot leave a
-continuous paint unheld, so a slot is kept each act, and a capacity is never done with it, moved or still. Which slot
-is kept is the play's: the write's tip comes from outside (R1669). "The thumb" stays, as a metaphor for what the
-single vantage forces, the selected point and the gap a write leaves between the old pivot and the new; it is never a choice
-and never a length the read holds, and it is the Cauchy's scale parameter only where amounts are laid on. "Take any
-point; from it pick another" (§7) describes the outcome, never an act. Classical: a finite-state system on a
-continuous input must quantize, and which cell is kept is the input's. In the double vantage the point is not forced but
-declared: B = A, the thumb drawn as a radius (§7).
+vantage holds one hemisphere, no size and a finite capacity, and the forcing is the vantage's, never a thing's. The
+direction faced is the orientation, and it sets which end is home, all a, and which the horizon, all b (R1744). In
+shares the read needs nothing more: the nexus, s = 1, and the density carry no scale and no point; the weight stays a
+premise (§2). The single vantage forces *that* a point is selected: K slots must have edges, the first the nexus, and
+they cannot leave a continuous paint unheld, so a slot is kept each act, and a capacity is never done with it, moved or
+still. Which slot is kept is the play's: the write's tip comes from outside (R1669). "The thumb" stays, as a metaphor
+for what the single vantage forces, the selected point and the gap a write leaves between the old pivot and the new; it
+is never a choice and never a length the read holds, and it is the Cauchy's scale parameter only where amounts are laid
+on. "Take any point; from it pick another" (§7) describes the outcome, never an act. Classical: a finite-state system
+on a continuous input must quantize, and which cell is kept is the input's. What the single vantage declares is another
+thing, that this point, the nexus, stands for where the thing read lies (§6; R1743). In the double vantage the point
+itself is not forced but declared: B = A, the thumb drawn as a radius (§7).
 
 **Capacity, thumb and map, one package.** The discrete meets a continuous stream through a finite capacity, K slots,
 and three things come together, each implying the others, none first (R1702). The slots need the thumb: they must have
@@ -895,16 +896,16 @@ unmoved on either, as a reflection of any ring does (R1735): the nexus and the j
 on the circle. The ring is the circle folded by the quarter turn: the circle's two apexes fall together into the one
 nexus, and its two ends into the one join. Under the stage's even weight the two unmoved places are alike. On the ring
 the half turn s ↦ (s + 1)/(1 − s) carries each to the other, commutes with the exchange and keeps the K equal-weight
-edges for even K; so the nexus is told from the join only by the facing that closed the ring, home all a (R1703). (On
-the chord the nexus stands at density 2 and the join at 1; that is the chord's, not the stage's.) The relation space is
-never put on a circle (R1731).
+edges for even K; so the nexus is told from the join only by the orientation the ring was closed from, home all a
+(R1703, R1744). (On the chord the nexus stands at density 2 and the join at 1; that is the chord's, not the stage's.)
+The relation space is never put on a circle (R1731).
 
 **The join is the horizon and home at once** (R1736). On the ring all a and all b are one place, so K slots have K
-edges, not K + 1; "home" and "the horizon" name the join's two sides, the first slot's and the last's, as the facing
-names them. Whether the horizon is reached is the chart's: in slopes it is s = ∞, approached and never a slope; in
-pairs it is (0, b), and K equal steps of the turn land on it exactly, the denominator 1 − st becoming zero and nothing
-more. On the circle past all b comes a = −b, the next facing; on the ring past the horizon is home, and the facing
-meets itself.
+edges, not K + 1; "home" and "the horizon" name the join's two sides, the first slot's and the last's, as the
+orientation names them. Whether the horizon is reached is the chart's: in slopes it is s = ∞, approached and never a
+slope; in pairs it is (0, b), and K equal steps of the turn land on it exactly, the denominator 1 − st becoming zero
+and nothing more. On the circle past all b comes the next quarter turn, a = −b in it; on the ring past the horizon is home, and the
+relation space meets itself.
 
 **A paint on the stage.** A paint laid on the stage finds no ends to have, since the horizon is one far place, the same
 to either side, before any paint is on it. A paint laid in order, however long, has its first and last items in the two
@@ -977,11 +978,12 @@ writer gives to whichever member it means.
 
 **The pair** is a home and what lies across it (R1739), and the stage prefers neither. Written as home, across and
 axis, three members give six reads; one renaming carries any to any other, and the weight is the same under every
-renaming. The facing gives the home. With two members only one is left to lie across, and the pair is settled. With
-three, what lies across is a place in the relation space of the other two: the horizon of a is every way b and c stand
-to each other, and a read runs from home toward any place in it with the same Cauchy, b and c its two ends. A turn that
-only carries the three members into one another changes which is home and never which way round they run; a quarter
-roll about home puts the third member across. What gives a read its facing, or what lies across, is not known.
+renaming. The orientation, the direction faced, gives the home (R1744). With two members only one is left to lie
+across, and the pair is settled. With three, what lies across is a place in the relation space of the other two: the
+horizon of a is every way b and c stand to each other, and a read runs from home toward any place in it with the same
+Cauchy, b and c its two ends. A turn that only carries the three members into one another changes which is home and
+never which way round they run; a quarter roll about home puts the third member across. What gives a read its
+orientation, or what lies across, is not known.
 
 **The sky word, read by the closure.** CBU run 7's word for a direction is an example of the axis and the pair. It is a
 face by the sign of c, a ring by q = (a² + b²)/c² against rational edges, and a bearing by the quadrant and the bit
@@ -1030,7 +1032,8 @@ linearly only the turn fixes no end (adding fixes one, scaling two; §2), so the
 Cauchy. The capacity to read and the single vantage are then all the read's geometry needs, with one premise named:
 that a and b recombine linearly (R1686, R1719), which comes out for three members, and for a pair that is the same with
 or without a third (§2; R1741, R1742). Geometry held whole, with sizes, the circle and π, takes one thing more, the
-declaration B = A (§6), and that is the thumb's own declaration, carried and then made for the whole (R1631).
+declaration B = A (§6), and that is the thumb once more, carried from read to read and then declared for the whole
+(R1631).
 
 **From the single vantage.** The ring, the remainder held, the ties and the map can be set in one chain, each step
 marked for what it stands on.
@@ -1145,8 +1148,9 @@ Until the tick is tied to something the cycle names, the world of cycles is a re
 **Sizes or none.** The two vantages differ on one question: does the relation get sizes? (R1674, R1681)
 
 - The **single vantage** (SHV) gives a and b no size. It reads how they stand, the share s = b/a or the chord's a =
-  1/(1 + s), held in K slots, half the weight each side of the nexus whatever N. Its one declaration is the thumb as
-  the median (R1580).
+  1/(1 + s), held in K slots, half the weight each side of the nexus whatever N. Its one declaration is that the nexus,
+  the stage's median, stands for where the thing read lies (R1580); that a point is selected at all is forced and not
+  declared (§3; R1743).
 - The **double vantage** (DHV) gives a a size A and b a size B and declares them equal, B = A. That buys a closed
   figure, the
   sphere held whole, with a total 2A, scale, places, a mean, the circle and π. It assumes what there is fits, so every
@@ -1157,10 +1161,11 @@ How a and b stand never asks a size, so B = A enters only where the relation is 
 relation space becomes geometry held whole: the single vantage reads relation space, sizes left out, with the π-free
 part of geometry (a pivot and a picked point, slopes, the chord, tangent addition; R1600); the double vantage completes
 it into geometry held whole, with sizes, the circle, angles, a total and π (R1694). Neither is the thing it holds
-(R1642): the single vantage reads relation space, the double vantage completes it. The line falls at the change of case:
-the single vantage has a and b, the unit relations, shares with no size, and no A or B; the double vantage has A and B,
-breadths placed on a and b, declared equal (R1633, R1694). Neither vantage is clean: each rests on a declaration, the
-thumb as median or B = A. Only a completed shape held whole, both sizes and N known, declares nothing (R1578).
+(R1642): the single vantage reads relation space, the double vantage completes it. The line falls at the change of
+case: the single vantage has a and b, the unit relations, shares with no size, and no A or B; the double vantage has A
+and B, breadths placed on a and b, declared equal (R1633, R1694). Neither vantage is clean: each rests on a
+declaration, the nexus standing for where the thing read lies, or B = A. Only a completed shape held whole, both sizes
+and N known, declares nothing (R1578).
 
 **K and N relation spaces.** The single vantage is the **K relation space**: everything from K alone, K one package
 with the thumb and the map (R1702); N never enters; the cost is the same whatever N; it has the median, the nexus,
