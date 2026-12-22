@@ -30,9 +30,9 @@ swing's affair and tells nothing of the stage. The weight is a premise, and is n
 recombining linearly (§2; R1741, R1742), and no data settle it (R1695).
 
 **The write, and the cycle.** What a read leaves is discrete: a slot kept, a bit, and the record those build. Kept in
-the world, that is what the paper calls a **write**, and a thing is a write; an idea, a count or a number is not (§4;
-R1746). What does the keeping is not known, and what is said of it is provisional (R1713). No thing reads. A bit
-picked names two ends, and two ends are a relation space, the next read; so reads and writes go in a cycle (§5).
+the world, that is what the paper calls a **write**, and a thing is a write (§4; R1746). What does the keeping is not
+known, and what is said of it is provisional (R1713). No thing reads. A bit picked names two ends, and two ends are a
+relation space, the next read; so reads and writes go in a cycle (§5).
 
 **Two vantages** (§6). The **single vantage** (the SHV, single hemispherical vantage) faces one hemisphere, gives a and
 b no size, and reads how they stand. The **double vantage** (the DHV, dual hemispherical vantage) holds both
@@ -639,16 +639,15 @@ the structure of §1–§3 does not come from things. Carrying a thing into the 
 space, is the confusion this division keeps out.
 
 **What counts as a write.** A write is what the reads do not hold, kept in the world whether or not anyone knows it
-(R1746). An idea, a count, a number or an AI's output is not a write; the thing that carries it is. The test is
-whether it would still be there, and still make a difference, if nobody knew what it meant. A stone passes, and so
-does the ink on a page, as ink. What the page says does not, nor does "three thumbs", the count taken along the stone.
-So a thing with a size is a write, whether or not it is measured (R896); a number in a unit is an amount and never a
-write; a count gives a size and does not write one; and a convention or a frame is never a write (R1421, R1176,
-R1175). The slot a cycle keeps (R1664) is a write when something in the world keeps it, as a scattered photon keeps
-which path an atom took (§15). Where nothing does, it is the mathematics of what a write would have to keep, and the
-bits this paper takes from data by running the cycle on them are bookkeeping about the data. A write need not have
-mass (R1463), and there is no write without a read: the pair is read–write (R1128). What does the keeping, and what
-making a write does, are not known (R1706), and what rests on either stands provisionally (R1713).
+(R1746). A stone is one: a thing with a size is a write, whether or not it is measured (R896). What living things do,
+consciousness, ideas, mathematics as something people do, love, is out of scope, and nothing here is said of it
+(R1747). A number in a unit is an amount and never a write; a count gives a size and does not write one; and a
+convention or a frame is never a write (R1421, R1176, R1175). The slot a cycle keeps (R1664) is a write when something
+in the world keeps it, as a scattered photon keeps which path an atom took (§15). Where nothing does, it is the
+mathematics of what a write would have to keep, and the bits this paper takes from data by running the cycle on them
+are bookkeeping about the data. A write need not have mass (R1463), and there is no write without a read: the pair is
+read–write (R1128). What does the keeping, and what making a write does, are not known (R1706), and what rests on
+either stands provisionally (R1713).
 
 **What the reads do not hold** is of two kinds (`plans/what-is-a-write.md`). One is *which one of K*. The handover
 lands s and s ⊕ 1 on one share (§5), so the next read holds that share and not which of the two it came from. The
@@ -899,9 +898,9 @@ gives every place its factoring, in one way only, and the places with nothing wr
 430 rings begun, 6,416 crossings written, the same under numerals, letters and no labels, no exception;
 `plans/stage-at-a-prime.md` §8). So a number is what the rings write at a place, and a prime is a place no ring wrote
 on, where a new ring begins (R1712). The number is the record read back and not itself a write; the writes are the
-crossings recorded, where something in the world records them; worked in the head the sieve writes nothing, on paper
-the writes are ink, and "write" here is a picture (R1746). The wording is the series', and it is a wording, not a
-result. It is said of the sieve only: that a write in general is a join's crossing recorded is not shown.
+crossings recorded, where something in the world records them; the sieve itself is mathematics, and "write" here is a
+picture (R1746). The wording is the series', and it is a wording, not a result. It is said of the sieve only: that a
+write in general is a join's crossing recorded is not shown.
 
 **The tie.** A tie is a place that lands exactly on a join. On the row a ring of k places is at its join exactly where
 k divides. So divisibility is a tie, a place's arithmetic is its list of ties, and a prime is a place no shorter ring

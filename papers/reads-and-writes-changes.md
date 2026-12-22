@@ -320,3 +320,6 @@ has to jump and a size does not until it is counted. §5 says the join conjectur
 for a size left uncounted, and that the sieve's "write" is a picture; §15's record never read is a write by the
 wording and by no measurement; the opening and the open questions follow. What does the keeping, and what making a
 write does, stay open (R1713).*
+*22 December 2026: what living things do is out of scope (R1747; Tom: "things that life do, like consciousness, ideas
+math, love, those are out of scope. better to not complicate the already very complicated situation."). §4 no longer
+sorts ideas and an AI's output against writes: it says nothing of them. The wording of a write stands.*
