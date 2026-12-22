@@ -1326,6 +1326,13 @@ writer's name (R1633); the read has a pivot and a picked point, nothing more, an
 not a write: one read's thumb scales with the world. A link carried between pivots, whose size scaling moves, is a
 write (R1639; §9). Here and through Part II "write" is the working wording, provisional (§4; R1713).
 
+**The orientation gives home.** From the pivot alone every direction is alike, so which direction is all a takes one
+thing more: the direction faced, the **orientation** (R1624, R1744). Home is the direction faced and the horizon the
+one square across it. The orientation is not a facing. A facing is a member, a or b (R1733), and it measures a quarter
+turn when it stands alone; the orientation says which of them is home. In the plane that settles the pair, since only
+one line lies square to home. In space it does not, since a whole ring of directions does (§10). What gives a read its
+orientation is not known.
+
 **a and b as directions.** Picking sets the hypotenuse, not a leg (R1170). The legs are the thumb's shares, with the
 premise that they have one extent (R1159): in the plane a² + b² = 1, in space a² + b² + c² = 1. These are the **arc's**
 shares, the double vantage's drawing of a direction. The read's own frame is the **chord**, a + b = 1, a = 1/(1 + s),
@@ -1345,9 +1352,14 @@ readings. Dividing x² + y² + z² = r² by x² gives 1 + s² + s₂² = (r/x)²
 once (R1540, R1541, R1546); the **turn** is how the double vantage draws it. The turn keeps the hypotenuse, so a² + b²
 = 1 in every direction. That is not free: a drawing that is one motion repeated, continuous, and returns after a whole
 turn keeps exactly one inner product, and in it the legs are square (OFS Proposition 3(g); R263, R547). So the premise
-is a rigid motion that returns. Other measures taken as the length kept (the sum, a + b = 1, a pick on a straight edge;
-the largest component, on a square) give other densities; only the round one gives the Cauchy (§2's four fills, FRM).
-Every rational direction with rational shares comes from one half-slope t: a = (1 − t²)/(1 + t²), b = 2t/(1 + t²) (G3).
+is a rigid motion that returns. It is §2's premise drawn. There, with no length kept, it is that a and b recombine
+linearly (R1686), which comes out for three members when any place can be home and any across, and a read is every
+mixture of its home and what lies across; and for a pair that is the same pair with or without a third (R1741, R1742).
+The rigid motion is the first of those conditions said of directions, and drawing it as one length turned declares B =
+A. The premise is moved here as it is there, and not removed. Other measures taken as the length kept (the sum, a + b =
+1, a pick on a straight edge; the largest component, on a square) give other densities; only the round one gives the
+Cauchy (§2's four fills, FRM). Every rational direction with rational shares comes from one half-slope t: a = (1 −
+t²)/(1 + t²), b = 2t/(1 + t²) (G3).
 
 **The weight per unit of slope.** Each step ds carries weight ds/(1 + s²) = a²·ds (G5), the Cauchy's shape before any
 constant. It is the cost of laying the readings on a line (R1163, R1170): lay each s as a place on a line square to a
@@ -1649,6 +1661,16 @@ side; the near field in both is a third; each of the six orders of the legs is a
 parties, the same once per party: the near field in all is 1/(n + 1) (R225). Unequal extents move the corner off 1
 (G10). The triple corner, a = b = c, lies at what the double vantage calls azimuth 45° and altitude 35.26°, 54.74° off
 a leg, each leg 1/√3 of the thumb; the three pairs' corners are three planes meeting in one line. **Checked** (THM).
+
+**The axis, and how three close.** Part I's closing (§5) can be seen in the drawing. The wedge is laid once over the
+sphere by turns in exactly three ways, each built on the quarter turns about one leg (R1737). Closed about c, a quarter
+turn carries a's leg to b's and b's to −a's, so four wedges stand round c's leg, and a half turn about the a–b corner
+folds the other four onto the far side. The leg of c is the one line every turn keeps or turns over: c is the **axis**,
+the member outside the read's pair (R1738). The pair's slope b/a is the Cauchy at every height along c, and c's own
+share is even in its component, the hat-box above. The pair is home and what lies across it, and the wedge prefers none
+of the three for either (R1739). The orientation gives home and leaves the across open: b, c and every direction
+between them lie square to a, and a quarter roll about a puts c across and makes b, turned over, the axis. So the axis
+is not depth, and it is not what is faced; what is faced is home, inside the pair.
 
 **Two thumbs crossed.** Space is the one thumb crossed with itself, not Cartesian: dimension is the number of thumbs
 square to the read's direction (R1633). One thumb gives the 1D Cauchy, the two crossed the 2D. A writer's B = C = A
