@@ -433,3 +433,7 @@ other parts of the paper"; "yes"). The Opening has "One relation" before "The re
 among what is put in; §2's table gives the thumb at 1, the fitted scale the paint's; §3's read by itself had left the
 thumb free, and the exchange makes γ 1 there, K alone left free; §6a says the sums of two squares are the thumb at 1;
 the Closing's assembly begins with the one relation. No new claim.*
+*22 December 2026: R1766 and R1767 recorded (Tom: "yes, rename and record the b=a ruling"). The double vantage is now
+the dual vantage throughout, but in one quoted line in §14. The Opening, §1 and §6 say what B = A declares: that the 1
+between a and b is a length, the equality being the facings' (§2); §6's "B = A and B*" adds that B*/A is the amounts';
+one of the dual vantage's flaws now reads "a size A as if measured".*

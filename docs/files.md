@@ -1,3 +1,5 @@
+*B = A, and the dual vantage (22 Dec 2026, Tom: "yes, rename and record the b=a ruling"; R1766, R1767).* `papers/reads-and-writes.md`: the Opening, §1 and §6 say B = A declares that the 1 is a length, not that a and b are equal; the double vantage is renamed the dual vantage in the paper and `CLAUDE.md`.
+
 *The one relation carried further (22 Dec 2026, Tom: "this simplification might be helpful to other parts of the paper"; "yes").* `papers/reads-and-writes.md`: the Opening, §2's table, §3's read by itself (the thumb no longer left free), §6a and the Closing.
 
 *Section 2 rewritten from the one relation (22 Dec 2026, Tom: "yes, rewrite §2 starting from the one relation").* `papers/reads-and-writes.md` §2 begins with the one relation a read has and its thumb at 1; the weight and where it comes from follow; the count, packaging and the configuration stand last, as the shape held whole.

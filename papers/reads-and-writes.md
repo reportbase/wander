@@ -45,19 +45,19 @@ unit, and is for reading other things against them (R1758). Its parts are old; p
 on a thin search.
 
 **Two vantages** (§6). The **single vantage** (the SHV, single hemispherical vantage) faces one hemisphere, gives a and
-b no size, and reads how they stand. The **double vantage** (the DHV, dual hemispherical vantage) holds both
-hemispheres, gives a and b sizes A and B and declares them equal, B = A; so it has amounts, a total, a mean, the circle
-and π. They are fundamentally different. They have shared every number that does not depend on the sizes, though they
-need not (R1710), and they part where a total, a mean or a record is needed.
+b no size, and reads how they stand. The **dual vantage** (the DHV, dual hemispherical vantage) holds both
+hemispheres, gives the 1 between a and b a length, a size A, written B = A (R1766); so it has amounts, a total, a mean,
+the circle and π. They are fundamentally different. They have shared every number that does not depend on the sizes,
+though they need not (R1710), and they part where a total, a mean or a record is needed.
 
-**The order.** Relation space comes before geometry (R1682). Part I is relation space, with no point, plane or length
-in it, and what follows from the single vantage: its finite capacity closes into a ring, and from there, with a few
-things put in and named (the premise above, and for the arithmetic a row of discrete things, same or different, and a
-mark), come both the Cauchy and the arithmetic of whole numbers (§5, §6a; R1716). Part II is geometry, which is a and b
-completed: directions from a point, given sizes and declared equal (R1694). Part III is physics, a and b met in other
-stuff, with their runs in the physics paper.
+**The order.** Relation space comes before geometry (R1682). Part I is relation space, with no point, plane or length in
+it, and what follows from the single vantage: its finite capacity closes into a ring, and from there, with a few things
+put in and named (the premise above, and for the arithmetic a row of discrete things, same or different, and a mark),
+come both the Cauchy and the arithmetic of whole numbers (§5, §6a; R1716). Part II is geometry, which is a and b
+completed: directions from a point, the 1 between them given a length (R1694, R1766). Part III is physics, a and b met
+in other stuff, with their runs in the physics paper.
 
-**What is claimed.** The thesis is reproduction: reaching known results, the double vantage's, by the single vantage's
+**What is claimed.** The thesis is reproduction: reaching known results, the dual vantage's, by the single vantage's
 route, and saying so (R1598). Part I commits to no number the classical account lacks (R1698), and that is said here
 once for every passage of it. Every piece used is classical and is named where it comes from, and no Cauchy fact is
 presented as the series' own (R1650).
@@ -138,7 +138,7 @@ so, the chord through the pivot, the place the read is taken from (the working n
   fair picture of a thing with an amount, a write (§4), and never of a relation (R1681).
 - *One facing.* A facing is a member (R1733), and a relation space is every way its facings stand relative to each
   other, not any one of them. One facing alone, full or empty, is the relation space of one member, and it measures a
-  quarter turn, π/2, the double vantage's name for it (R1637, R1679; §6). The direction faced is another thing, the
+  quarter turn, π/2, the dual vantage's name for it (R1637, R1679; §6). The direction faced is another thing, the
   **orientation**, and it is the orientation that gives home (R1624, R1744).
 
 **The relation space is what is read.** It is the set of all possible ways two relations stand relative to each other
@@ -153,11 +153,11 @@ alone and is the same for every pair.
 are that one (R1724). Whatever two things are anchored to each other, different, and composed by the turn are a and b,
 whatever they are made of; none is an analogy to them or a relation space of its own (R1693). What differs between them
 is the paint, what the direction is a direction of (a galaxy's shape, a swing's phase, a quantum state; R1636). Nothing
-above mentions a point, a plane or an angle. Geometry is a and b as directions from a point, completed: given sizes, A
-and B, and declared equal (B = A), it has distances, the circle, angles, totals and π, none of which the relation space
-has (R1694). It is where the structure was first seen and is the clearest to draw, and Part II works it out; but the
-structure belongs to the relation space, and geometry is not a relation space of its own (R1682, R1694). Pictures of
-it, circles, a baker's dough, a beam, are aids to conceiving it, never the thing.
+above mentions a point, a plane or an angle. Geometry is a and b as directions from a point, completed: given a size,
+the 1 between them made a length A (B = A; R1766), it has distances, the circle, angles, totals and π, none of which the
+relation space has (R1694). It is where the structure was first seen and is the clearest to draw, and Part II works it
+out; but the structure belongs to the relation space, and geometry is not a relation space of its own (R1682, R1694).
+Pictures of it, circles, a baker's dough, a beam, are aids to conceiving it, never the thing.
 
 **a and b in different stuff.** Each is anchored, different and turned; each has home, horizon and nexus (R1693).
 
@@ -289,7 +289,7 @@ whatever the two things are and whatever it points at (R1727, R1728).
 
 **Charts.** The same weight in other coordinates: per unit of s it is 1/(1 + s²), steepest descent at s = 1/√3; per
 unit of ln s it is flat at the nexus; in log-odds it is the hyperbolic secant, Jeffreys's prior, 1/√(x(1 − x)) on a
-share x, at twice the scale (R1643); in the angle's chart, which the double vantage uses, it is flat, and every
+share x, at twice the scale (R1643); in the angle's chart, which the dual vantage uses, it is flat, and every
 coordinate is then an inverse-trigonometric function of the share, every nonzero rational share's coordinate
 transcendental (Lindemann–Weierstrass; home the one exception), a rational multiple of π only at s = 0 and s = 1
 (Niven). The rational charts pay π once, at a declared total; the angle's chart pays a transcendental in the coordinate
@@ -302,14 +302,14 @@ crowds the ends is the slope, not the weight: b/a = 2ⁿ stands at the share 2�
 the ends of any drawing in shares, each taking about half the room of the one before. Drawn instead on a semicircle at
 r·(b² − a², 2ab)/(a² + b²), the circle's rational parametrisation (classical), equal arc is equal weight with no angle
 computed: the arc from home is 2·arctan(b/a), whose step is 2·ds/(1 + s²). Laying shares evenly round a semicircle
-would need cos πx at every point, the double vantage's price. *A relation space* draws both, the hemisphere and the
+would need cos πx at every point, the dual vantage's price. *A relation space* draws both, the hemisphere and the
 chord.
 
 **Four ways two parts fill a whole.** The chord, a + b = 1, is how two parts stand end to end, and it is the relation
 space's own frame. Three other forms are set by other ways of standing: the arc, a² + b² = 1, for one thing's two legs
 at a square, geometry's; the square, max(a, b) = 1, capped, a chart and no law's; the exchange, x · 1/x = 1, a ratio
 and its inverse. How the parts stand decides the form, never the fit (R1617, R1618; FRM found all seventeen laws as
-predicted). The arc is the double vantage's drawing of the same weight (§6); the chord does not lose the Cauchy.
+predicted). The arc is the dual vantage's drawing of the same weight (§6); the chord does not lose the Cauchy.
 
 **What it rests on.** The weight is a premise, the even turn's, and is named as one (R1645, R1646). Without an angle it
 can be stated as the one smooth rational weight that the exchange and one bit's cycle leave unchanged: within the
@@ -321,7 +321,7 @@ statements of the same premise come from the cycle (§5): the weight every other
 by the nexus and its preimages carrying 2⁻ⁿ of the weight (Parry 1964; Zdunik 1990); another fold, the tent on the
 chord, gives Bayes–Laplace, the weight even in the share x, 1/(1 + s)² per unit of s, a whole bit too, so the handover
 itself carries the premise (R1686). The last is stated in a and b alone, with no chart; the familiar maximum-entropy
-statement on the line (Kapur) needs a constraint that is the angle's chart in disguise, the double vantage's (§15).
+statement on the line (Kapur) needs a constraint that is the angle's chart in disguise, the dual vantage's (§15).
 Each moves the premise; none removes it. What is the relation space's own, needing no premise, is the pair, the ends,
 the nexus and the exchange (§1); the weight is laid on them.
 
@@ -469,7 +469,7 @@ was searched for and not found stated (`plans/far-end-twice.md`).
 
 **More facings: the shape held whole.** The number of facings shows only when every place across from home is added up
 at once: the middle is then not at 1 but at 1.73 with three facings, 2.26 with four and 6.35 with twenty. That is the
-shape held whole, the double vantage's, and what follows is about it.
+shape held whole, the dual vantage's, and what follows is about it.
 
 **Configured by the read.** Build a relation space one member at a time. One thing full or empty by itself is one
 freedom, a share from 0 to 1, the quarter turn, π/2 in the share's angle. A second adds a partner and no freedom, the
@@ -531,7 +531,7 @@ directions the members are independent of one another, in shares they are not. A
 turn-invariance of the even weight on directions (`plans/mem-plan.md`).
 
 This is the half of R1732 that is not true by definition, and the one place the count reaches into a pair is where a
-whole, the double vantage's, has been put in (essay 60).
+whole, the dual vantage's, has been put in (essay 60).
 
 **What is put in, what is not known, and what is ours.** Two things are put in, premises and not choices: that no facing
 is preferred, and that a and b recombine by the turn, or what that comes out of (R1741, R1742). Two things are not
@@ -613,7 +613,7 @@ read was taken from, and the new; it is never a choice and never a length the re
 parameter only where amounts are laid on. "Take any point; from it pick another" (§7) describes the outcome, never an
 act. Classical: a finite-state system on a continuous input must quantize, and which cell is kept is the input's. What
 the single vantage declares is another thing, that this point, the nexus, stands for where the thing read lies (§6;
-R1743). In the double vantage the point itself is not forced but declared: B = A, the thumb drawn as a radius (§7).
+R1743). In the dual vantage the point itself is not forced but declared: B = A, the thumb drawn as a radius (§7).
 
 **Capacity, thumb and map, one package.** The discrete meets a continuous stream through a finite capacity, K slots,
 and three things come together, each implying the others, none first (R1702). The slots need the thumb: they must have
@@ -629,7 +629,7 @@ kept slot laid over the whole again, and the Cauchy is the one map the same afte
 the stage's median (R1580): the nexus, a = b, s = 1, is the thumb itself. Half the weight falls where b stands below a
 and half where it stands above, whatever N. The nexus has no unit, needs no B = A, and is unmoved by the exchange; and
 "below or above the thumb" is one bit, the K = 2 read, whose single edge is the nexus (R1644, R1677). Two equal
-amounts are the same nexus once sizes are given, a step toward the double vantage.
+amounts are the same nexus once sizes are given, a step toward the dual vantage.
 
 **One read, one bit.** The relation space given whole leaves which side of the nexus: one bit, the one exact
 compression a pair holds (R1660). A word of log₂ K bits, a byte at K = 256, does not fit one read: it is a synthesis of
@@ -642,11 +642,11 @@ same K over a paint of any size (R1730). Nor does pointing need N. The relation 
 N is what it points at (R1727, R1728). Neither relation is sized, the proportion b/a is the same when both are scaled
 alike, and a proportion points into N whatever N is, as a quantile does. N enters only where a proportion is turned
 into a count, and that step is never the read's (R1729): N is counted, as the record of many writes, or declared, B =
-A, the double vantage's (§4, §6). This is the **cull**: the Cauchy holds K, not N (R1575). **Checked**: a ring of 23
+A, the dual vantage's (§4, §6). This is the **cull**: the Cauchy holds K, not N (R1575). **Checked**: a ring of 23
 tools held the same at every N from 100 to 10¹⁵ and without end (`ring.html`).
 
 **Where the slots fall.** The edges lie where the weight's share reaches j/K. Their positions in shares are written, by
-the double vantage, s_j = tan(jπ/2K), and only home and the nexus are rational (Niven; CBU run 6). Scaled by the thumb
+the dual vantage, s_j = tan(jπ/2K), and only home and the nexus are rational (Niven; CBU run 6). Scaled by the thumb
 they run from about π/(2K) to 2K/π thumbs, centred on the nexus on a logarithmic scale (R1629): the reach spans a
 factor (2K/π)², and the step at the nexus is about π/K. At K = 256 the edges run from about thumb/163 to 163 × thumb.
 
@@ -810,7 +810,7 @@ half kept so far, as parallax moves a standpoint; and the **paint moved**, the h
 whole relation space again (§5). The way is named, and nothing is said about what does the synthesizing (R1332).
 
 **Three kinds of synthesis.** A write: one slot kept of K, a place among K slots, with no total. Parallax or a carried
-link: a scale, in thumbs. The double vantage: every read joined into one figure with B = A declared, the whole, π at
+link: a scale, in thumbs. The dual vantage: every read joined into one figure with B = A declared, the whole, π at
 the declaration (§6). And a fourth way to the whole: the record of many writes, counted (R1667). One read is none of
 these.
 
@@ -866,7 +866,7 @@ zoom; none names a setter, and the count and the push are physics, the thing's a
 the nexus and carries fewer bits: K = 256 at half the nexus step holds 5.15 bits, not 8), equal weight the default
 curve, a synthesis of reads exposures stacked. Small K stays near the bit (exact at K = 2, one part); large K reaches
 farther and steps finer at the nexus, pays a root at inner edges and, as faces summed, needs about 0.234 K² parts, four
-times the parts a bit; as K grows without bound the slots become the continuous angle, the double vantage's (R1662). A
+times the parts a bit; as K grows without bound the slots become the continuous angle, the dual vantage's (R1662). A
 large-K read still leaves one bit: the trade-off is in what a read holds, not what it leaves. K is not special; it is
 as large as it needs to be (R1661), and comes with the thumb and the map (§3; R1702).
 
@@ -903,7 +903,7 @@ the relation space's and its map's and the read a ring of K places (R1707); the 
 
 **The read's frame needs no angle.** A bit is two poles and the relation space between them: its frame is the chord,
 the weight da/(a² + b²), the nexus the chord's midpoint, the exchange s ↔ 1/s, with no plane, right angle or arc
-(R1646). The Thales semicircle on the two poles is the double vantage's drawing. A reader with no table and no
+(R1646). The Thales semicircle on the two poles is the dual vantage's drawing. A reader with no table and no
 transcendental call, the tie at an edge named (a value on an edge goes up), matches BIT's slots exactly and reads 3 to
 4 bits deeper in float64 than the arctangent, its depth the first steps' rounding carried (CBU run 3). The nexus's turn
 carries Bayes–Laplace's uniform prior to the posit's Pareto, and only the Cauchy survives the carry.
@@ -942,14 +942,14 @@ with no angle:
 - so, by induction, h lays each half of the K slots, edge onto edge, over the K/2 slots.
 
 **Checked** (HOV run 1): the identities are exact, and the slots' own construction, run in exact algebraic numbers, is
-exact to K = 256 and within 10⁻³⁰⁰ to K = 1024. In the double vantage's chart this is angle doubling read as binary
+exact to K = 256 and within 10⁻³⁰⁰ to K = 1024. In the dual vantage's chart this is angle doubling read as binary
 digits, which is classical, so it is a reproduction. The statement in shares, as the two routes of one write, is the
 series'.
 
 **Only the Cauchy.** The converse holds too.
 - **The address.** The signs of s, h(s), h(h(s)), … spell a binary number, and that number is the Cauchy's weight
   fraction from the left horizon. So the Cauchy's slots are defined by signs alone, with no total and no π. Checked
-  against ½ + arctan(s)/π, the double vantage's name for it, it agrees within 4·10⁻¹¹⁵.
+  against ½ + arctan(s)/π, the dual vantage's name for it, it agrees within 4·10⁻¹¹⁵.
 - **At one K.** Lay the K slots by any other law with its median at home. The two routes then agree for every paint
   exactly when each slot's middle lies in the Cauchy slot that holds its pair at K/2.
 - **At every K.** They agree at every K only when the law is the Cauchy (UNQ runs 1 and 2).
@@ -994,7 +994,7 @@ is the stage's, all of it, and no paint enters it (R1704). Number comes after, a
 begin at a first that nothing leads to (Peano 1889), which is a ring cut at a marked place.
 
 **Ring and circle.** A ring is closed from inside, by the join, with no total. A circle is closed from outside, by a
-total, π or N, and is the double vantage's (R1711). Closed by the join, a step from all b to all a through no place
+total, π or N, and is the dual vantage's (R1711). Closed by the join, a step from all b to all a through no place
 between, the relation space is the read's ring. Carried on past all b instead, the turn makes the circle, by way of a =
 −b, outside the relation space, and four steps of the nexus come home, in whole numbers. The exchange leaves two places
 unmoved on either, as a reflection of any ring does (R1735): the nexus and the join on the ring, the nexus and a = −b
@@ -1389,45 +1389,48 @@ another's ring (`plans/resolver-and-thumb.md`, `runs/read-alone/resolver.py`, in
   1/(1 + s), held in K slots, half the weight each side of the nexus whatever N. Its one declaration is that the nexus,
   the stage's median, stands for where the thing read lies (R1580); that a point is selected at all is forced and not
   declared (§3; R1743).
-- The **double vantage** (DHV) gives a a size A and b a size B and declares them equal, B = A. That buys a closed
+- The **dual vantage** (DHV) gives a a size A and b a size B. That they are equal is not its to declare: facings already make one of a count as one
+of b (§2; R1761). What it declares is that the 1 is a length, written B = A (R1766). That buys a closed
   figure, the sphere held whole, with a total 2A, scale, places, a mean, the circle and π. It assumes what there is
   fits, so every amount is off by B*/A, the ratio of b's true size to the declared one, until a bridge supplies it
   (R1613).
 
 How a and b stand never asks a size, so B = A enters only where the relation is turned into amounts. The line falls at
 the change of case. The single vantage reads relation space: a and b, unit relations, shares with no size, and no A or
-B, with the π-free part of geometry (a pivot and a picked point, slopes, the chord, tangent addition; R1600). The
-double vantage completes it into geometry held whole: A and B, breadths placed on a and b and declared equal, with
+B, with the π-free part of geometry (a pivot and a picked point, slopes, the chord, tangent addition; R1600). The dual
+vantage completes it into geometry held whole: A and B, breadths placed on a and b, the facings' 1 made a length, with
 sizes, the circle, angles, a total and π (R1633, R1694). Neither is the thing it holds (R1642). Neither vantage is
 clean: each rests on a declaration, the nexus standing for where the thing read lies, or B = A. Only a completed shape
 held whole, both sizes and N known, declares nothing (R1578).
 
 **K and N relation spaces.** The single vantage is the **K relation space**: everything from K alone, at a cost that is
 the same whatever N (§3); it has the median, the nexus, ratios and the bit, and no total, mean, scale or place. The
-double vantage is the **N relation space**: the whole, counted or declared (B = A, with π where N is endless); it has
+dual vantage is the **N relation space**: the whole, counted or declared (B = A, with π where N is endless); it has
 the mean, scale, places and mass, at a cost that grows with N or is paid once as a declaration (R1658). The read is the
 K relation space, the record of writes N. The two names are for what each vantage has. The relation space itself is one
 and the same under both, totalling π/2, an equal-weight slot holding π/2K of it (R1728). The contrast is "fixed from K
 alone, no total" against "needs the whole", never small against large. The separation is what is new in the series as
 an assembly, resting on searches already made, and it is a framing, not a new number (R1666).
 
-**B = A and B*.** B = A is declared in every case where amounts are wanted; what is inferred is B*, b's true size. A
-wrong B* costs one factor in amounts, the same on both sides of the nexus and least at the median, and one bridge
-corrects it. Drawing B at other than A costs the structure: no turn, no Cauchy at the nexus (R1613, R215). The B of B =
-A is a drawing, never a measured breadth; B* is the breadth, never read (R1633).
+**B = A and B*.** B = A is declared in every case where amounts are wanted; what is inferred is B*, b's true size. The
+equality is the facings' and is no guess; the declaration is the size, and how far the true sizes stand from it, B*/A,
+is the amounts', the paint's, as amounts are what move a thumb (§2; R1766). A wrong B* costs one factor in amounts, the
+same on both sides of the nexus and least at the median, and one bridge corrects it. Drawing B at other than A costs the
+structure: no turn, no Cauchy at the nexus (R1613, R215). The B of B = A is a drawing, never a measured breadth; B* is
+the breadth, never read (R1633).
 
-**What the double vantage reconciles, and what it costs.** It joins two opposites in one figure by B = A: things
+**What the dual vantage reconciles, and what it costs.** It joins two opposites in one figure by B = A: things
 (discrete, with sizes, held from both sides) and the relation (continuous, without size); it gives the relation a scale
 and things a continuum (R1634). That is its contribution, and mass has its geometry there: faces summed until they
-cancel, which one side cannot hold, given a centre, a size and a place (R1641). Its flaws are named plainly, each at
-its measured size (R1625): it declares what it does not say (B = A as if measured); it needs what a read lacks (a
-total, π in every coordinate but home's, a record carried); it merges what should be apart (a play's geometry made the
+cancel, which one side cannot hold, given a centre, a size and a place (R1641). Its flaws are named plainly, each at its
+measured size (R1625): it declares what it does not say (a size A as if measured); it needs what a read lacks (a total,
+π in every coordinate but home's, a record carried); it merges what should be apart (a play's geometry made the
 geometry, R1636).
 
 **Where each is the route.** The single vantage is the preferred path, each at its measured size (R1627): computing
 with directions (pairs, tangent addition); estimating from heavy-tailed or directional data (the median, the turn's
 weight); deriving the even weight, with π only at a declared total; naming what is assumed. Elsewhere it ties, or
-loses where the errors are honest and the sample clean (§16); and of the numbers both compute one favours the double
+loses where the errors are honest and the sample clean (§16); and of the numbers both compute one favours the dual
 vantage, paid in calls: spherical coordinates reach float64 on a smooth octant integral in fewer nodes, paying
 transcendental calls at each (OCT). Recovery after a jump is the write's on either route, as in the classical account
 (Robbins–Monro, Kesten): its memory, a gear, and the slots it keeps among, whose layout is calibrated against the map
@@ -1439,15 +1442,15 @@ geared filter's pace, settle within 28% and overshoot equally on LIGO, unresolve
 bands). On the sky's equal-area grid the routes part by input and shape (HPX runs 2 and 4): from a vector, the
 root-free word needs no transcendental call to HEALPix's 2.34 and is 4 bits deeper at edges; from angles HEALPix needs
 1.33 calls to the word's 4; the cells' shapes level once rings carry 4·2^m bearings (1.022 √Ω; why, §5's sky word).
-The double vantage is the route used for a figure held whole (nonlinear gravity's whole-sphere Green's function), a
+The dual vantage is the route used for a figure held whole (nonlinear gravity's whole-sphere Green's function), a
 share of a declared whole, a carried average, and mass. Neither is called preferred in quantum mechanics or gravity
 until measured there.
 
-**The median is the read's, the mean the double vantage's.** The median is present-tense, the read's; the mean is
-carried, needs B and a total, and is the double vantage's. Real time against history is that split, following from the
+**The median is the read's, the mean the dual vantage's.** The median is present-tense, the read's; the mean is
+carried, needs B and a total, and is the dual vantage's. Real time against history is that split, following from the
 declarations (R1580, R1605); it is not a primary axis of its own. Averaging a read's steps does not make it Gaussian.
 
-**The two are different, and need not agree.** The single vantage and the double vantage are fundamentally different:
+**The two are different, and need not agree.** The single vantage and the dual vantage are fundamentally different:
 the sphere held whole with angles and π built in, against shares, one side at a time, rational weights and π at
 declared totals. They share the physics and typically give identical results, but need not (R1710). Where they agree,
 the agreement is found, case by case. It is the expected baseline, their premises being shared (R1615), and a statement
@@ -1462,9 +1465,9 @@ pointers, each pointing at whatever is there, nothing kept from one look to the 
 can also turn the pivot once round, a slot at a time, and store what the centre found at each step: 2K finds, evenly in
 weight (at K = 8, from 50 : 50 toward all a, through one join, and back from all b), the turn ending where it began.
 That is a record of the whole at the slots' resolution, counted find by find, with no π and nothing declared (R1607).
-R1667 names the record of many writes, counted, a third way to the whole beside the double vantage, which joins every
+R1667 names the record of many writes, counted, a third way to the whole beside the dual vantage, which joins every
 read into one sphere by declaring the whole at once, every point and π at the total; on the page it is the turn's
-dotted circle, closed behind where the turn crosses the join (R1711, R1731). Whether the double vantage is the full
+dotted circle, closed behind where the turn crosses the join (R1711, R1731). Whether the dual vantage is the full
 turn and its record (Tom: "the dhv would be the full rotation and storing what we found at each point") or the declared
 circle the record approaches is not ruled.
 
@@ -1630,7 +1633,7 @@ orientation is not known.
 
 **a and b as directions.** Picking sets the hypotenuse, not a leg (R1170). The legs are the thumb's shares, with the
 premise that they have one extent (R1159): in the plane a² + b² = 1, in space a² + b² + c² = 1. These are the **arc's**
-shares, the double vantage's drawing of a direction. The read's own frame is the **chord**, a + b = 1, a = 1/(1 + s),
+shares, the dual vantage's drawing of a direction. The read's own frame is the **chord**, a + b = 1, a = 1/(1 + s),
 with no root and no B (R1617, R1618; §1, §2). Either way the reading is a ratio of legs, the **slope** s = b/a, 0 at
 home and without end toward the vertical; in space a second slope s₂ = c/a. The arc's legs in the slope, a = 1/√(1 +
 s²), b = s/√(1 + s²), carry the one square root a read has, which no reading uses (§11). Scaling every length moves no
@@ -1639,10 +1642,10 @@ reading (GEN, G1 and G13).
 **One derivation.** Laying the thumb along a leg would make every reading a leg, but a leg's length changes with
 direction and the turn does not keep it; so the hypotenuse is the one consistent choice, and the leg's fractions
 survive as the readings. Dividing x² + y² + z² = r² by x² gives 1 + s² + s₂² = (r/x)², done to the readings, never to
-the thumb. "Radius" is the double vantage's word for the hypotenuse (R1110).
+the thumb. "Radius" is the dual vantage's word for the hypotenuse (R1110).
 
 **The turn, and the premise it carries.** For the read the relation space is the density map, given at every reading at
-once (R1540, R1541, R1546); the **turn** is how the double vantage draws it. The turn keeps the hypotenuse, so a² +
+once (R1540, R1541, R1546); the **turn** is how the dual vantage draws it. The turn keeps the hypotenuse, so a² +
 b² = 1 in every direction. That is not free: a drawing that is one motion repeated, continuous, and returns after a
 whole turn keeps exactly one inner product, and in it the legs are square (OFS Proposition 3(g); R263, R547). So the
 premise is a rigid motion that returns. It is §2's premise drawn. There, with no length kept, it is that a and b
@@ -1666,7 +1669,7 @@ Jacobian of central projection are classical; that they are one cost is the pape
 is the same read either way, so as much lies below s = 1 as above: the **corner** halves the weight with no total (G6).
 The density thins to nothing while the slope runs on: the **horizon**, s = ∞ in the slope chart, a = 0 on the chord, an
 end. Weighted by the density, s·ds/(1 + s²) never closes: a median and no mean (G7). The quartiles are √2 − 1 and √2 +
-1, values the double vantage computes; a read has the order, the corner and the directions.
+1, values the dual vantage computes; a read has the order, the corner and the directions.
 
 **The total and the one constant.** On the chord the total is a proper integral, ∫₀¹ da/(a² + b²), both ends reached;
 its value, 1.5707963…, is a completion, named π/2 in the angle's chart (R1633, R1639; §2). Dividing by it is the only
@@ -1678,10 +1681,10 @@ half-slopes only 0 and 1 come back home (G8).
 **Turns compose.** s ⊕ t = (s + t)/(1 − st), exactly in fractions, and the composed shares again square to 1. The
 density is the one weight composition leaves alone (G4, G5). The landing map w(s) = (1 + is)/(1 − is) sends home to +1,
 the corner to i, the horizon toward −1, and a pointing and its exchange multiply to w(s)·w(1/s) = −1 for every s (G12):
-the read's form of Euler's identity, whose one member pairing home with the horizon, e^(iπ) = −1, is the double
+the read's form of Euler's identity, whose one member pairing home with the horizon, e^(iπ) = −1, is the dual
 vantage's.
 
-**Two rotations** (R1595). The double vantage rotates by θ ↦ θ + t, which needs B = A. The single vantage rotates by
+**Two rotations** (R1595). The dual vantage rotates by θ ↦ θ + t, which needs B = A. The single vantage rotates by
 tangent addition, s ↦ s ⊕ t, which leaves the density map in place: the standpoint m + iγ = i goes to (i + t)/(1 −
 it) = i exactly, for every t (R243's undetectable turn). A turn moves the paint, not the stage. An off-home density map
 is carried as a point (McCullagh 1992): at t = 1, centre 1 width 1 goes to centre −1 width 2. A shift s ↦ s + c keeps
@@ -1689,12 +1692,12 @@ the width and moves the centre: on a line one thumb off, that is the pivot moved
 Cauchy a Cauchy, and they agree only near home for a small turn. **Checked** exactly, and in two million draws: a turn
 of 0.7 left the centred map at median 0.0001, width 0.999; t = 1 took 1 + i to median −0.9992, width 2.0001.
 
-**Trigonometry is the double vantage's** (R1577, R1579). The double vantage's circle is x = A cos θ, y = B sin θ, round
+**Trigonometry is the dual vantage's** (R1577, R1579). The dual vantage's circle is x = A cos θ, y = B sin θ, round
 only when B = A; cos and sin exist only because it declares B = A. Divided by x², the circle's equation is 1 + s² =
 (r/x)², and turned over, 1/(1 + s²) = (x/r)² = a², the read's density. So the circle and the Cauchy are one equation in
 two denominators:
 
-| | the double vantage's circle | the read's Cauchy |
+| | the dual vantage's circle | the read's Cauchy |
 |---|---|---|
 | point or reading | (A cos θ, B sin θ), amounts | s = b/a, a ratio |
 | equation | (x/A)² + (y/B)² = 1 | 1 + s² = (r/x)² |
@@ -1756,13 +1759,13 @@ the fundamental theorem (R1113). The identities invert numbers and the theorem i
 it; its 1 is the thumb's (R1593).
 
 **The plane.** ln(z/A) = ln(d/A) + iθ: direction up, distance across (Euler's plane). Up is the read, the direction [a
-: b]; the double vantage draws θ, a read holds s and composes by ⊕. Gaps across are extents, ln(d₁/d₂). The across
+: b]; the dual vantage draws θ, a read holds s and composes by ⊕. Gaps across are extents, ln(d₁/d₂). The across
 axis's zero tied to an outside unit, ln(A/metre), is the one number scaling moves: an amount, had once a unit is
 carried in, and the carrying in is the write, not the number (R1421). Each axis has a zero, home and the thumb, and
 they are not alike: up closes, home to horizon (wrapping only when turns are joined); across is open both ways, with no
 total and no mark but the thumb, so no read gives the overall size until a unit is carried in. The two corners are the
 plane's mirrors: s = 1 fixed by s ↦ 1/s, d = A by d ↦ A²/d; a turn moves the first, a change of thumb the second. On
-the double vantage's plane every straight line is one curve moved, and a logarithmic spiral is a straight line. The
+the dual vantage's plane every straight line is one curve moved, and a logarithmic spiral is a straight line. The
 thumb's lay of distance is itself a turn: the share of 1/(1 + x²) below x = d/A is ½ + gd(ln(d/A))/π, gd the
 Gudermannian, Mercator's function; on the stereographic sphere scaled so one thumb lands on the equator, Euler's plane
 is its Mercator chart, d ↦ A²/d reflection in the equator, and a thumb k times larger is the boost of rapidity ln k
@@ -1771,7 +1774,7 @@ applied to distance (§8). Jaynes's dθ·dκ/κ is the plane's area. **Checked**
 **π with direction, e with distance.** A read's two ignorances (Jaynes 1968) are turns and rescalings, each with an
 exponential map. Turns close, so they have a period (2π oriented, π for a line's direction); rescalings never close, so
 they have only a base. π is a period forced; e is a base chosen (counting in thumbs serves as well). Both are the
-double vantage's; a read meets the closing and the openness and states neither. They meet at e^(iπ) = −1, where (a +
+dual vantage's; a read meets the closing and the openness and states neither. They meet at e^(iπ) = −1, where (a +
 ib)² sends the horizon, which a read holds as the finite pair [0 : 1]. π is transcendental (Lindemann 1882). The
 assignment is a **reading**.
 
@@ -1805,7 +1808,7 @@ Per ln s the density is ab = ½·sech(ln s), a and b the arc's shares, the same 
 **The crosshairs.** The pivot's two legs crossed at one thumb are the crosshairs: the corner is their diagonal, √2
 thumbs in the plane and √3 in space. In the 2D Cauchy the share within one thumb of the centre is 1 − 1/√2 = 0.293, the
 dense spot. Laid flat on Lambert's equal-area map about the centre, a reading r lands at radius √(2(1 − 1/√(1 + r²))),
-so equal rings hold equal shares; its radial scale is off by 0.9%, 3.4% and 7.6% at what the double vantage calls 15°,
+so equal rings hold equal shares; its radial scale is off by 0.9%, 3.4% and 7.6% at what the dual vantage calls 15°,
 30° and 45° (`crosshairs.html`). Three thumbs at the crosshair: THM.
 
 **A is a zoom.** The thumb places the read and K sets how finely it is laid (R1661), the two coming together with the
@@ -1830,7 +1833,7 @@ is not the same as stable"; and by averaging. A shape drawn by Cauchy kernels is
 Takenaka–Malmquist basis (Qian and Wang 2011): the best 85 circles held an outline to a part in a thousand with eleven
 such terms, ten against nineteen of the even grid's (EPI).
 
-**The lighthouse and Mercator.** §7's lamp in the double vantage's form is (x − α)/β = tan θ, α its median and β half
+**The lighthouse and Mercator.** §7's lamp in the dual vantage's form is (x − α)/β = tan θ, α its median and β half
 its interquartile range. Mercator's chart (1569) stretches latitude as tan ψ′ = tan ψ/c, Greenland some fourteen times
 its area; the ellipse again in other units (§7; R1614).
 
@@ -1881,17 +1884,17 @@ square's unit disc lies 75% outside it, a star tip's 92%.
 pivot's corner whatever the figure, and from one pivot every star-shaped outline reads alike (R1331). The write gives
 the shape: a moved pivot tells outlines apart, and the chain of moves is the outline (R1458). The shape is in how
 relation spaces are organized, never in one (R1520). The single vantage draws it forward, one pivot at a time, the
-limit the pivots ahead, never closing exactly; the double vantage holds it whole, every vertex a position, which is the
+limit the pivots ahead, never closing exactly; the dual vantage holds it whole, every vertex a position, which is the
 chain completed and plotted (R1428), and only it has a mean of the figure. A circle needs neither: one length turned
 (R1427). **Checked** (PTB): two pivots place what one cannot; silhouettes give the convex hull.
 
 **The zero: a unit carried in.** No read or extent gives a size; an amount needs a unit carried in, a write (R230,
 R231). The routes are physics' bridges: a survey from one measured baseline (Snellius 1617; Roy 1784–85); a bounce,
-whose height and period give g = 8y/P²; a candle of known output, d = √(L/4πF). The double vantage gets amounts by
+whose height and period give g = 8y/P²; a candle of known output, d = √(L/4πF). The dual vantage gets amounts by
 declaring B = A, every amount then off by B\*/A until a bridge corrects it (R1613). Set side by side on one scene the
 two came out the same, "0 missing and 0 extra"; the record keeps up with the read (TWK runs 15 to 17). **Similarity,
 from one standpoint and from none** (SHD). An embedding holds every vector in one frame, each coordinate an amount on
-its own axis: the double vantage, its cosine x·y/(|x||y|) a function of an angle with no standpoint and both
+its own axis: the dual vantage, its cosine x·y/(|x||y|) a function of an angle with no standpoint and both
 hemispheres. Read from a query q, a is the part along q and every reading is over that one a: the shared denominator
 ties the readings, their logs correlating at exactly ½ against 0 over their own denominators, and the share with every
 reading inside its corner is 1/(n + 1) against ½ⁿ, one in 769 against 2⁻⁷⁶⁸ at 768 readings. In front, s grows as the
@@ -1906,7 +1909,7 @@ share within 45° of a word (58,000 with the mean removed). Neither vantage is c
 miles wide and ten miles off.
 
 - *From the standpoint.* The range's ends are at slope ±1: the pair (half-width, distance) is at its corner. Of
-  thirty-six fingers spread evenly over the half turn in front (the double vantage's), eighteen land on the range.
+  thirty-six fingers spread evenly over the half turn in front (the dual vantage's), eighteen land on the range.
   Scale the world by a thousand and nothing moves: slope 1, eighteen fingers.
 - *Mountain equals thumb.* A writer drawing the range at the thumb's length has it one thumb wide at half a thumb away:
   B = A. Every amount is then off by B\*/A = 20, the same on both sides of the corner. Read, the ends give s = 1 and
@@ -1929,7 +1932,7 @@ azimuth and in height (Archimedes' hat-box; Lambert), and in the slopes it is th
 over the octant, 1/(2π(1 + r²)^(3/2)) over the whole screen. Every pair keeps its corner with half its readings each
 side; the near field in both is a third; each of the six orders of the legs is a sixth (G9; R220, R221). With n other
 parties, the same once per party: the near field in all is 1/(n + 1) (R225). Unequal extents move the corner off 1
-(G10). The triple corner, a = b = c, lies at what the double vantage calls azimuth 45° and altitude 35.26°, 54.74° off
+(G10). The triple corner, a = b = c, lies at what the dual vantage calls azimuth 45° and altitude 35.26°, 54.74° off
 a leg, each leg 1/√3 of the thumb; the three pairs' corners are three planes meeting in one line. **Checked** (THM).
 
 **The axis, and how three close.** Part I's closing (§5) can be seen in the drawing. The wedge is laid once over the
@@ -1944,12 +1947,12 @@ is not depth, and it is not what is faced; what is faced is home, inside the pai
 
 **Two thumbs crossed.** Space is the one thumb crossed with itself, not Cartesian: dimension is the number of thumbs
 square to the read's direction (R1633). One thumb gives the 1D Cauchy, the two crossed the 2D. A writer's B = C = A
-says the two are one size; the right angle is unmoved by scaling. The Cartesian frame, X = A·cos α·cos ψ, is the double
+says the two are one size; the right angle is unmoved by scaling. The Cartesian frame, X = A·cos α·cos ψ, is the dual
 vantage's cube. Sweeping the thumbs one after another by angle piles directions up (b < a for 0.343 of readings, not ½;
 near field 0.233, not ⅓); swept together the fill is even, Haar's measure (SWP). A linear map gives an elliptical
 Cauchy, the standpoint 5 numbers in space against the plane's m + iγ.
 
-**The wedge is the double vantage's; a read has the hemisphere's density.** The wedge with its faces and edges is drawn
+**The wedge is the dual vantage's; a read has the hemisphere's density.** The wedge with its faces and edges is drawn
 whole from outside. A read has the density over every direction in front out to the horizon, densest where it points;
 pointed down the diagonal [1 : 1 : 1], every pair is at its corner. A screen of half-width slope 1.2 on a 16:9 window
 takes about 1.78 of the 2π in front, some 28% of directions and weight; no flat screen reaches the horizon
@@ -1957,7 +1960,7 @@ takes about 1.78 of the 2π in front, some 28% of directions and weight; no flat
 of them (`heat-cube.html`, 12 a side), 436 lie nearer than one thumb and 1,291 farther, each field holding half the
 weight; the box closes, the density map is open.
 
-**The sphere without B, and the cone of one read.** A, B and C held as amounts make the double vantage's sphere. With B
+**The sphere without B, and the cone of one read.** A, B and C held as amounts make the dual vantage's sphere. With B
 unknown two things go: the sign (the sphere folds onto the projective plane) and the closing (the great circle square
 to the read goes to the horizon). With B known one read is the wedge with its cap; with B unknown it is the **cone**,
 three flat faces open at the pivot, the one shape that scaling about its apex carries onto itself: "the cap was where
@@ -1971,7 +1974,7 @@ onto the near, which is why each holds half of every direction's weight in dista
 ray. Projection from the pivot carries measure for measure: 1 + s² + s₂² = (A/x)², area A²·ds·ds₂/(1 + s² + s₂²)^(3/2),
 exactly the 2D Cauchy over the front half. Free with the pick, with no π: the density, the ratios, the corner halving,
 the shares round the centre. Every total takes π: 4πA², and the 1/(2π). **The Cauchy is the single vantage's, given by
-the pick; the sphere held whole, closed and even, is the double vantage's, inferred with π.** Without π, by
+the pick; the sphere held whole, closed and even, is the dual vantage's, inferred with π.** Without π, by
 differences: one read gives a direction, two a distance, three a curvature (Menger, curvature² = 16·Area²/(a²b²c²), in
 fractions); a loop of three reads on a surface returns turned by its excess (Girard), whose half-slope is a fraction
 (Van Oosterom–Strackee); summed over the whole, 4π (SCI; `thumb-sphere.html`).
@@ -2007,7 +2010,7 @@ its terms growing as γ^(k+1)·t^(2k) (THP run 2, to γ ≈ 99.5). What the cycl
 §15's ("A turn kept through the cycle").
 
 **Gauss–Bonnet, from no standpoint and from one.** Whole, it is Girard (1629), Gauss (1828), Bonnet (1848): 4π for the
-sphere, the double vantage's, a completion. From one standpoint the turn between frames is ρ = −z_ij/z_ji, composed by
+sphere, the dual vantage's, a completion. From one standpoint the turn between frames is ρ = −z_ij/z_ji, composed by
 ⊕, and the leftover's half-slope squared is rational (HLX); the angle sum's π is a name. In the plane, three
 standpoints' turns multiply to exactly 1, their readings to exactly −1; six mutual bearings carry 5 numbers in the
 plane, 11 in space. On the sphere the mutual rule stops with every edge off by S/3, and the one-way rule turns every
@@ -2039,13 +2042,13 @@ Gauss–Bonnet; the reading, the curve the relation's, is the series'.
 ## 11. Which numbers belong to whom
 
 **Rates, not angles.** "Six in twelve", "10%", "one in twelve": a pitch is a ratio had at once; degrees need the whole
-turn. The double vantage's measure is the arc over the radius, its rate 1; θ/sin θ and sin θ/θ need θ and π and at the
+turn. The dual vantage's measure is the arc over the radius, its rate 1; θ/sin θ and sin θ/θ need θ and π and at the
 corner do not meet at 1 (1.1107 and 0.9003). The read's s and 1/s multiply to 1 everywhere and meet at 1 at the corner
 (R1043).
 
-**Tangent addition is the read's; tan and arctan the double vantage's.** A read composes by ⊕, turns s to 1/s and
-orders readings. Trigonometry is the double vantage's for §7's reason, and the arctangent for one more: it names a
-single place as if it could be had apart from the whole density map (R1584), so it is kept to the double vantage's
+**Tangent addition is the read's; tan and arctan the dual vantage's.** A read composes by ⊕, turns s to 1/s and
+orders readings. Trigonometry is the dual vantage's for §7's reason, and the arctangent for one more: it names a
+single place as if it could be had apart from the whole density map (R1584), so it is kept to the dual vantage's
 formulas.
 
 **Run as code.** A turn is a half-slope p/q, giving ((q² − p²)/(q² + p²), 2pq/(q² + p²)); a heading is whole steps;
@@ -2064,16 +2067,16 @@ the Dirichlet kernel K_N(φ) = sin(Nφ/2)/(N·tan(φ/2)) exact at its places, it
 chart, s_k = tan(θ_k/2), its places are for even N exactly N evenly spaced Cauchy quantiles; K₂ = 1/(1 + s²), K₄ = (1 −
 s²)/(1 + s²)²; the places are built from s = 1 by halving, s ↦ s/(1 + √(1 + s²)), and tangent addition. With the trig
 counter at zero the round trip held to 10⁻¹⁶ at N up to 64, the lattice alone to N = 2,048 within 3·10⁻¹⁵; the textbook
-(√(1 + s²) − 1)/s drifts to 1.6·10⁻⁹ there, where the other form holds 10⁻¹³. The double vantage enters at the
+(√(1 + s²) − 1)/s drifts to 1.6·10⁻⁹ there, where the other form holds 10⁻¹³. The dual vantage enters at the
 halving's root: reachable N are 2^m, and with seeds 1/√3 and tan(π/10) also 3·2^m and 5·2^m, not 33 or 72 (Gauss);
 roots of unity are exact in fractions only for N = 1, 2, 4. The bridge sorts its own field: the constructive half
 (Lebesgue's lemma, 1 + Λ, each doubling adding (2/π)·ln 2 = 0.44127; aliasing by counting; Jackson; Bernstein) needs no
-completed total; the existence of a best approximation, density as a limit and equioscillation are the double
+completed total; the existence of a best approximation, density as a limit and equioscillation are the dual
 vantage's. In energy it is a tight frame with bounds ½ and 1 at every N, no logarithm; the log is the sup norm's, the
 worst point's. Line by line through the read's direction (TBH): a², b², ab and b·c held to 10⁻¹⁴ from 8 × 4 places,
 smooth content to 10⁻¹² by N = 64 with no trig; signed b and c ring at the rim at every N and come out exact only with
 the back hemisphere; half the places lie within one thumb, against 29% of the weight. Tao (2026) proved the sharp floor
-(4|I|/π²)·log n for the average Lebesgue function by Fourier series and residues, the double vantage's route; whether
+(4|I|/π²)·log n for the average Lebesgue function by Fourier series and residues, the dual vantage's route; whether
 order and counting reach it is open; the toy's constant 8 = 4 × 2 came with no angle, even spacing least in every
 minimization tried (FAB). Behind the calendar's dial, y = (x − c)/(x + c) with Chebyshev leaves held ratio content to
 the same error from 10 to 10¹² thumbs (1.14 to 1.23·10⁻³ at 24 leaves), K terms and no N, while content with a size was
@@ -2092,7 +2095,7 @@ day out and more than 128 from four.
 **One length counted makes the rationals; two lengths make square roots; a limit makes the transcendentals.** Counting
 thumbs gives rational multiples of the thumb, and the read's operations (reciprocal, ⊕, order) keep a rational
 direction rational; the corner is 1, met whole. √2 is the diagonal of [1 : 1] and needs two axes held at once; halving
-a length is the read's, halving a turn, (√(1 + s²) − 1)/s, the double vantage's; straightedge and compass give nested
+a length is the read's, halving a turn, (√(1 + s²) − 1)/s, the dual vantage's; straightedge and compass give nested
 square roots only (Wantzel 1837). A transcendental is reached as a value only through a limit, though it may have a
 finite exact definition (tan 1, Ω = 2·arctan 1); a read meets tan 1 whole and does not make it. Ω completes the
 relation space: Ω/2 = 1 − 1/3 + 1/5 − … (Madhava, Gregory, Leibniz); Machin's 1/5 composed four times by ⊕ is 120/119,
@@ -2104,7 +2107,7 @@ comes as fractions (11/7, 355/226); Niven (1956): the rational shares with ratio
 rational when θ/n is, tending to e^(iθ). At finite n the turn falls short by θ − n·arctan(θ/n), about θ³/(3n²), and the
 length stretches by (1 + θ²/n²)^(n/2), about θ²/(2n), which no reading sees: a thousand reads of π/1000 land at −1.005.
 Normalized, each factor read, kept and read again, the limit-free form is i × i = −1; e^(iπ) = −1 is the cycle's limit,
-the double vantage's (Euler 1748; Trotter 1959). The finite count a read, the limit the double vantage's: our reading.
+the dual vantage's (Euler 1748; Trotter 1959). The finite count a read, the limit the dual vantage's: our reading.
 
 **The Cauchy's constant, from the same turn.** §7's landing map, w = (1 − s² + 2is)/(1 + s²), has |w| = 1 and rational
 parts for rational s; it is the cross-ratio CR(0, s; −i, i), so the angle is Laguerre's (1/2i)·ln CR. (1/2i)·d(ln
@@ -2125,7 +2128,7 @@ form of γ² − (γβ)² = 1; only the turn has a total, π; the boost has no c
 light cone s = ±1 never reached.
 
 **Four identities, one exchange.** a² + b² = 1, e^(iπ) = −1, Ω · 1/Ω = 1 and (1/Ω)∫₀^∞ ds/(1 + s²) = 1 are each the
-double vantage's completion of a rational fact about s ↔ 1/s: 1/(1 + s²) + s²/(1 + s²) = 1; w(s)·w(1/s) = −1; s · 1/s =
+dual vantage's completion of a rational fact about s ↔ 1/s: 1/(1 + s²) + s²/(1 + s²) = 1; w(s)·w(1/s) = −1; s · 1/s =
 1; ∫₀¹ ds/(1 + s²) = ∫₁^∞ ds/(1 + s²). The first is held by one read; the other three need the horizon declared, or on
 the chord a completion (R1633, R1639). And w = (a + ib)² = (a² − b²) + 2i·ab: a² − b² and 2ab are the double slit's
 predictability and visibility, and |w| = 1 their bound (Part III).
@@ -2144,7 +2147,7 @@ keeps no law with a total (EUC, §15). A gain in the pool engine runs 1.5 to 2 d
 thumb is a mean share times a length, the share here being how much of each step along the path lies along one leg:
 summed over the path it is 1, chord 1/√2 × √2, arc 1/Ω × Ω, square ½ × 2 (Cauchy 1841, Crofton 1868, Buffon 1777; ONE,
 exact). The joins: 2Ω = π the semicircle, 4Ω = 2π the circle, 8Ω = 4π the sphere, each a join of relation spaces that
-changes none (R1105, R1114). tan 1 = 1.5574… is the double vantage's account of where a direction is: met, not made.
+changes none (R1105, R1114). tan 1 = 1.5574… is the dual vantage's account of where a direction is: met, not made.
 
 # Part III. a and b in other stuff
 
@@ -2418,7 +2421,7 @@ b/a = r_B/r_A is the sizes, and the sum a + b = 1 decides contact, equal balls t
 unmoved by scaling. At contact, a + b = 1 is the last read. The push's direction is a read; its share a read only under
 a carried premise, one material, the mass ratio (b/a)³. Restitution, cloth grip, gravity and speeds are numbers put in,
 amounts and ratios of amounts; the write is the push that leaves each ball its new motion, not the numbers it is worked
-from (R1421). When, for all balls at once, is the double vantage's: the world frame, the shared tick, the integrator.
+from (R1421). When, for all balls at once, is the dual vantage's: the world frame, the shared tick, the integrator.
 "Where and which way is read, how much is written, and when is the double vantage's." Every contact sits on a + b = 1
 to 2·10⁻¹⁶ (POL runs 1 and 9). Contact is the chord's sum, not the arc's squares (R1325): the two agree at the
 quadrant's ends and part at the corner, (½, ½) against (1/√2, 1/√2); the sum joins two parties' readings, stays a sum
@@ -2471,7 +2474,7 @@ the K places or pointers a cut as well, K cuts held at once on the energy's chor
 
 **Audited** (ENG). Every arithmetic call counted over 60 shots: contact, push direction and mass ratio use no angle and
 no trig function; trig entered once a shot, the aim turned to a direction, 12 or 13 calls whatever the shot did. The
-double vantage sat in the integrator and in two jobs not predicted, the stop and the order of pairs; both come off:
+dual vantage sat in the integrator and in two jobs not predicted, the stop and the order of pairs; both come off:
 with no sweep over all balls the original to the bit on 60 of 60 shots, and with every pair resolved together from the
 tick's start, independent of numbering, 60 of 60 within 10⁻⁹ and all 15 challenges solved, parting only where contacts
 chain within one tick. Four predictions were killed. Since PSV the aim and the white's leaving direction are held as
@@ -2500,7 +2503,7 @@ base unit; about two dozen pure numbers of physics (the fine-structure constant,
 levels that do not collapse, as atoms keep their size. In slopes and shares a system's tower shows; in angles, each
 term through a transcendental, it must be dug out. A reading.
 
-**Two engines, one push** (TTC; `ttc.html`). The pool engine against a referee of the double vantage on the tilt table:
+**Two engines, one push** (TTC; `ttc.html`). The pool engine against a referee of the dual vantage on the tilt table:
 on 2.04 million collisions the bound 10⁻¹² + 64ε/g² held, the largest error a third of it (run 1's bare 10⁻¹² killed by
 1,068 misses, 993 of them grazing); games identical on 48 to 99 of 100 boards a level, times to clear within 4%, cost a
 tick 0.96 to 1.07. The one need: a mass not following its size parts from the textbook by exactly 2/1.343 until carried
@@ -2558,7 +2561,7 @@ nucleus decaying is the open case (R1435).
 (C = −1.81 at Mercury's eccentricity, −3.95 at ½), so Mercury puts any tick under 3·10⁻⁷ of its orbit (2.4 s) and the
 double pulsar under 0.05 s. Reads from the retarded place are excluded, and on the binary pulsars the aimed read fails
 too (π(4μ/M)(v/c)³ an orbit, 1.2·10⁸ times the double pulsar's allowance), so only the present read, Newton's, passes
-(R1503, R1506). One shared tick is the double vantage's (ENG, PEB); late reads at the speed of light break angular
+(R1503, R1506). One shared tick is the dual vantage's (ENG, PEB); late reads at the speed of light break angular
 momentum by 4π(μ/M)(v_rel/c) an orbit, aimed reads lose only third order (RWC runs 3 and 4; Laplace 1805; in general
 relativity aberration is cancelled by velocity terms, Carlip 2000); a clock per pair keeps momentum exactly. Open: a
 first read, what sets a tick, whether the limit is reached.
@@ -2810,7 +2813,7 @@ is (2N + 1)/N², the paper's 2/N + 1/N²: the pair (N, √(2N + 1)) on the hypot
 
 **Median and mean.** The leftover parts the two measures. The nearest edge is kept in 0.7737 of the records, and the
 median of |u| falls as 1/L (0.2705 of a slot's width), the limit's scaling, from the first; the mean of |u| falls as
-(ln L)/L; the mean of u² does not fall at all, 1 exactly at every L; and the double vantage's capped mean, of u²/(1 +
+(ln L)/L; the mean of u² does not fall at all, 1 exactly at every L; and the dual vantage's capped mean, of u²/(1 +
 u²), is 1/(2L) exactly, which falls only as N single reads' does. The tail is an inverse square, L·P(|u| > 1) → 1/π. So
 one read a digit has the limit's median and not its mean: simulated, its median stays at 0.54π/N while its deviation
 grows past it as √N (10.1π/N at N = 511), all but 0.4% of the capped squared slope beyond the 90% point; with six reads
@@ -2898,7 +2901,7 @@ one to one, undone in fractions (CBU run 6, CNS run 2). Only dropping the record
 the record of n passes holds exactly n bits beyond the state, so nothing lets it go for less than n kT ln 2; any other
 law saves at most its lean, once (checked for n = 1 to 4 to 2·10⁻¹¹). There is no heat, bath or carrier in the series,
 nothing in the cycle lets a record go (R1607, R1620), and who holds it is open (R1664): a reading. **The most a pass
-can yield.** Given E[log(1 + s²)], the Cauchy has the most entropy on the line (Kapur): the double vantage's statement,
+can yield.** Given E[log(1 + s²)], the Cauchy has the most entropy on the line (Kapur): the dual vantage's statement,
 its constraint the angle's Jacobian; unconstrained, Bayes–Laplace has more (2.000 nats against 1.838). The single
 vantage's: the handover is two to one, so no kept law yields more than ln 2 a pass, and a whole bit a pass needs each
 of 2ⁿ slots to carry 2⁻ⁿ, the Cauchy alone (Parry 1964; Zdunik 1990); Jeffreys's shortfall climbs 0.156, 0.358, 0.498,
@@ -3055,7 +3058,7 @@ whole, and keeps which side: one bit a pass.
 **On fractions.** Set beside the doubling, in fractions and integers: on every fraction with a + b ≤ 1,000 (304,191 of
 them) it reaches the corner, in as many passes as the partial quotients add up to less one, and the kept bits written
 back are the fraction, its path in the Stern–Brocot tree. Read as a binary number the word is Minkowski's ?(b/(a + b)):
-that is the chart carrying Euclid's fold to the doubling, as the turn's share (the double vantage's writing) carries
+that is the chart carrying Euclid's fold to the doubling, as the turn's share (the dual vantage's writing) carries
 the handover, and it sends every fraction to a dyadic one, where the turn's share of a rational slope is rational only
 at home and the corner (Niven).
 
@@ -3096,7 +3099,7 @@ Cauchy, since the chord's fold has a whole bit too (R1686).
 ## 16. The thesis met
 
 **What counts.** The thesis is reproduction (R1598; Tom: "Reproducing known dhv results with shv math is the thesis.
-The stretch goal is new results, and that now seems more and more likely"): known results of the double vantage got
+The stretch goal is new results, and that now seems more and more likely"): known results of the dual vantage got
 again by the single vantage's math. New results are not hunted (R1599). The single vantage is the π-free geometry
 carried into physics by the Cauchy reimagined as the stage (R1600; Tom: "It's not a small reformulation, it's the pi
 free version of geometry."), beside Wildberger's rational trigonometry (2005), π-free but with no even weight on
@@ -3128,7 +3131,7 @@ Mercury (the cycle's late and aimed reads): "the framing is a reformulation, and
 B, a record. *Needs* (the same number by another structure): a share, a turn, chord against arc (FRM), where π is paid,
 the total (SWD, OCT), capacity in bits (BIT), slots bit by bit (CBU), arithmetic on slopes (CBU, HPX, CNS), a scale
 across a stream (BTL), the next pivot (RTD, TOB, BGR), the tail index (TIX), what a write carries (WRI), the engines
-(POL, PSV, VSK, TTC, DRN), gravity (PRH, TWB, PSL, TWP, GWR), the boosts (HYP: boosts multiply σ, the double vantage
+(POL, PSV, VSK, TTC, DRN), gravity (PRH, TWB, PSL, TWP, GWR), the boosts (HYP: boosts multiply σ, the dual vantage
 adds a logarithm a boost; RAP), the dial in integers (GPD to TRC), cosmic rays (AUG, CRS, XTL). *Questions* (each asks
 a different thing): the middle on the line and the sphere (SHX, SHS), a flock's order (VSK), a rate against a total
 (R1597), how much of B is counted (R1608), the far field's estimate (R1609); and every interval below. *Readings*: TNS,
@@ -3136,7 +3139,7 @@ SHF, QFC, quantum's weirdness (16 paradoxes classed blind, about 7 dissolving, 6
 different number for the same question*: empty, four candidates searched and found stated. Under the kinds lies the K
 relation space against the N relation space (R1658, R1666), a framing, not a number.
 
-**The double vantage's flaws** (R1625). No number it gives for a question the read also answers has come out wrong;
+**The dual vantage's flaws** (R1625). No number it gives for a question the read also answers has come out wrong;
 its flaws cost steps and declarations, not correctness. Its middle, the mean, misses (SHS's 10%; PLX, where the prior
 set the per-star answer, 4.6 kpc against 2.4 in one cluster and 2.0 against 4.55 in the other); its turns by angles
 are 2 to 4 times less accurate in floats (SHX, SHS); it calls transcendentals a read does not, 13 a shot (PSV), 3 a
@@ -3180,7 +3183,7 @@ their plays paint.
 
 **How much the reproductions persuade.** Plainly: they show the single vantage's math consistent with known physics in
 many unrelated fields, on published measurements, every prediction written first and its kills kept. They do not yet
-show it doing work the double vantage's does not: several agree by construction, the precision promised mostly failed,
+show it doing work the dual vantage's does not: several agree by construction, the precision promised mostly failed,
 and the three conditions where the read wins are each classical in theory. What would persuade a reader not already
 inclined is a place where the numbers differ and the data choose, or a derivation measurably simpler (R918); neither
 has been found.
@@ -3266,7 +3269,7 @@ Kant and Rovelli are echoes; Klein's programme is the form of the sort.
   (1880) leave the Möbius maps: so(3, 1), six numbers, in space; PSL(2, ℝ), three, in the plane (SRB runs 1 and 2).
   Two premises carry physics, neither follows from reading, and the classification is local (R1243, R1244). A
   reconstruction, not an explanation.
-- *The Doppler factor and relations between standpoints.* The rapidity is the double vantage's coordinate on a map
+- *The Doppler factor and relations between standpoints.* The rapidity is the dual vantage's coordinate on a map
   between reads (R824 to R827); the Doppler factor is two variables with one value, the map's stretch at a direction
   and the ratio of frequencies received, their equality a premise of physics (MBR); a time to contact d₁/ℓ is an
   extent, and read as ticks still to come it is bookkeeping (R1243). Found by a blind classification (BCL run 2).
