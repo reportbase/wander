@@ -48,8 +48,8 @@ Two **vantages** arrange the same pieces (§6), and they part where relation spa
 The single vantage (the SHV, for single hemispherical vantage) gives the two relations no size and reads how they
 stand: it reads relation space. The double vantage (the DHV, dual hemispherical vantage) gives each a size and declares
 them equal, B = A, and so has amounts, a total, a mean, the circle and π: it completes relation space into geometry
-held whole. They share every number that does not depend on the sizes; they part where a total, a mean or a record is
-needed.
+held whole. They have shared every number that does not depend on the sizes, though they need not (R1710); they part
+where a total, a mean or a record is needed.
 
 **What kind of claim this is.** The thesis is reproduction: reaching known results, the DHV's, by the single vantage's
 route, and saying so (R1598). A result is called new only when the prediction was written first and a search of the
@@ -2715,50 +2715,58 @@ until then no run is planned on it.
 ## Closing
 
 **Classical, and ours.** The mathematics and physics are classical throughout unless marked (R1530). The Cauchy is a
-large
-body of work (R1650): its failed mean and its median (Poisson 1824; Cauchy and Bienaymé 1853), its Möbius side (Knight
-1976;
-Letac 1977; McCullagh 1992, 1996), the lighthouse, harmonic measure. What is ours is the framing, and first the
-assembly:
-relation space prior to geometry (R1682), read and write as the two acts on it, the Cauchy as the stage, derived from the thumb and held as a read where classical takes it as the law of a
-record (§2; R1699), the K relation
-space against the N
-relation space (R1658, R1666). One physical prediction is registered, Ω_m = 1/π, its derivation not accepted: 0.3183
-against Planck's 0.3153 ± 0.0073 (0.4σ) and DESI DR2's 0.2975 ± 0.0086 (2.4σ below), to
-be killed if more than 3σ off on DESI's five-year data with Euclid and Roman (physics §12.2). Small results not found in
-print, each from one snippet-depth search and so unconfirmed: K ≈ 4.807·N where a row of masses parts from its smear
-(ACT);
-the law of ln ρ symmetric about ln c (PRX); the linear term ln(1 + 1/√2)·k in the Grassmannian corner probability (GRS);
-the
-orbit as a wrapped-Cauchy stage times the payload r/a (ORB); the Cauchy as the only law on slopes unchanged by tangent
-addition of one fixed rational slope other than 0 and ±1 (Niven; Weyl and Kronecker's unique ergodicity; the Cayley map;
-four searches, 17 December). Searched for, the assembly not found: the π-free path (Wildberger, quaternions,
-Penrose–Terrell, Kato–McCullagh, egocentric frames, Kalman filters); the thumb as a synthesis bridge (Weyl 1918,
-Helmholtz,
-Reichenbach, SLAM's Sim(3)); K against the Cauchy (posits; Schwartz's map). Jaynes's transformation groups (1968, 1973)
-give
-the method; Poincaré's universe made a thousand times larger overnight is the first test; Leibniz's order of
-coexistences,
+large body of work (R1650): its failed mean and its median (Poisson 1824; Cauchy and Bienaymé 1853), its Möbius side
+(Knight 1976; Letac 1977; McCullagh 1992, 1996), the lighthouse, harmonic measure.
+
+**What is ours** is the framing, and first the assembly: relation space prior to geometry (R1682), read and write as
+the two acts on it, the Cauchy as the stage, derived from the single vantage and held as a read where classical takes
+it as the law of a record (§2; R1699), and the K relation space against the N relation space (R1658, R1666). The stage
+is configured by the read, and the paint is the same under every configuration (§2; R1732). Then a chain from one
+premise (§6a; R1716, R1719). A single vantage, forced, has one hemisphere, no size and a finite capacity. The capacity
+closes into a ring by the join, from inside, with no total and no N (§5; R1704, R1711). The ring rolled along a row
+gives the arithmetic of whole numbers, and K equal shares of it, repeated, give the Cauchy. The order is the reverse of
+the classical one, which takes the circle as given or builds it from the whole numbers already had (R1717). The chain
+is not from nothing: it puts in that a and b recombine linearly, or the conditions from which that follows (§2; R1741,
+R1742), and for the arithmetic a row of discrete things, same or different, and a mark. Every piece is classical; as an
+assembly and a derivation it is a candidate for new, on a thin search, and it gives no new number (R1698).
+
+**One prediction, and small results.** One physical prediction is registered, Ω_m = 1/π, its derivation not accepted:
+0.3183 against Planck's 0.3153 ± 0.0073 (0.4σ) and DESI DR2's 0.2975 ± 0.0086 (2.4σ below), to be killed if more than
+3σ off on DESI's five-year data with Euclid and Roman (physics §12.2). Small results not found in print, each from one
+snippet-depth search and so unconfirmed: K ≈ 4.807·N where a row of masses parts from its smear (ACT); the law of ln ρ
+symmetric about ln c (PRX); the linear term ln(1 + 1/√2)·k in the Grassmannian corner probability (GRS); the orbit as a
+wrapped-Cauchy stage times the payload r/a (ORB); the Cauchy as the only law on slopes unchanged by tangent addition of
+one fixed rational slope other than 0 and ±1 (Niven; Weyl and Kronecker's unique ergodicity; the Cayley map; four
+searches, 17 December).
+
+**Searched for.** The assembly was not found stated for: the π-free path (Wildberger, quaternions, Penrose–Terrell,
+Kato–McCullagh, egocentric frames, Kalman filters); the thumb as a synthesis bridge (Weyl 1918, Helmholtz, Reichenbach,
+SLAM's Sim(3)); K against the Cauchy (posits; Schwartz's map). Jaynes's transformation groups (1968, 1973) give the
+method; Poincaré's universe made a thousand times larger overnight is the first test; Leibniz's order of coexistences,
 Kant and Rovelli are echoes; Klein's programme is the form of the sort.
 
 **Open questions.**
-- *What sets K for a thing*, and what holds a write (R1659, R1664).
+- *What a write is.* The working wording, the slot a cycle keeps, is provisional (§4; R1706, R1713), and so is what
+  rests on it. What holds a write is open too (R1664).
+- *What sets K for a thing* (R1659).
+- *What gives a read its orientation*, and what lies across it (§5, §7; R1739, R1744). The stage prefers no member for
+  either, so it is not the stage. Why a read has the members it has is open in the same way (§2; R1732).
+- *Why a pair is the same pair with or without a third* (§2; R1742). For a pair by itself linear
+  recombination, and so the Cauchy, follows from it or is put in.
+- *Whether the join is what connects.* Two conjectures: that it connects reads and writes, and that it connects the
+  discrete and the continuous (§5; R1704, R1714). Half of the second is shown, and neither whole.
 - *How things aggregate*, faces cancelling or giving a collective face: physics, no mechanism proposed (R1671).
 - *A test of the first kind*: a different number for the same question, the data choosing. None yet.
 - *Joinings with no gap.* Orders (R792) and maps between reads (R825, R826) are different structures: an order has no
-  cycle,
-  a map has an inverse and can cycle, and two quarter turns of space joined in the two orders land 120° apart. That the
-  maps
-  are the Möbius maps is conditional on O8's premises (ORD illustrates it, nine maps and six slopes, and proves
-  nothing); a
-  cross ratio is an invariant of maps, not a fourth joining (R1243). Open: whether orders and maps exhaust the joinings
-  with no gap, and whether extents, orders and maps exhaust the relations between reads.
+  cycle, a map has an inverse and can cycle, and two quarter turns of space joined in the two orders land 120° apart.
+  That the maps are the Möbius maps is conditional on O8's premises (ORD illustrates it, nine maps and six slopes, and
+  proves nothing); a cross ratio is an invariant of maps, not a fourth joining (R1243). Open: whether orders and maps
+  exhaust the joinings with no gap, and whether extents, orders and maps exhaust the relations between reads.
 - *Why the sky is conformal.* Four premises (a change of standpoint acts on directions alone, is fixed by finitely many
   numbers, includes the turns, and carries directions from the back toward the front) with Lie's classification (1880)
   leave the Möbius maps: so(3, 1), six numbers, in space; PSL(2, ℝ), three, in the plane (SRB runs 1 and 2). Two
-  premises
-  carry physics, neither follows from reading, and the classification is local (R1243, R1244). A reconstruction, not an
-  explanation.
+  premises carry physics, neither follows from reading, and the classification is local (R1243, R1244). A
+  reconstruction, not an explanation.
 - *The Doppler factor and relations between standpoints.* The rapidity is the double vantage's coordinate on a map
   between reads (R824 to R827); the Doppler factor is two variables with one value, the map's stretch at a direction
   and the ratio of frequencies received, their equality a premise of physics (MBR); a time to contact d₁/ℓ is an
@@ -2773,20 +2781,16 @@ Kant and Rovelli are echoes; Klein's programme is the form of the sort.
   §12.2).
 - *Posits and Schwartz's map* against the slots; the gravitational energy reading; why cluster edges are not reproduced
   (BLC); where the primes' switch to chance lies (GPD); a clean single-mode cavity for FPK; a carried interval widened
-  to
-  match the read's (CCV).
+  to match the read's (CCV).
 - *Why the cycle should yield the most*, a whole bit a pass (§15).
 
-**Code and data.** Every check cited is in this repository (reportbase/wander), each with its plan written before it was
-run:
-a code XXX names `plans/xxx-plan.md` and `runs/xxx/`, and the run-by-run record is in `papers/reads-and-writes-runs.md`.
-The
-known physics sorted by the same tests is *Reads and Writes in Physics* (`papers/reads-and-writes-physics.md`). Pages:
-`read.html`, `crosshairs.html`, `heat-cube.html`, `euler.html`, `approach.html`, `slide-rule.html`,
-`byte-synthesis.html`,
+**Code and data.** Every check cited is in this repository (reportbase/wander), each with its plan written before it
+was run: a code XXX names `plans/xxx-plan.md` and `runs/xxx/`, and the run-by-run record is in
+`papers/reads-and-writes-runs.md`. The known physics sorted by the same tests is *Reads and Writes in Physics*
+(`papers/reads-and-writes-physics.md`). Pages, beside those the front of the paper names: `read.html`,
+`crosshairs.html`, `heat-cube.html`, `euler.html`, `approach.html`, `slide-rule.html`, `byte-synthesis.html`,
 `ttc.html`, `ring.html`, `dial-bridge.html`, `thumb-sphere.html`, `sky-city.html`. The read as a control:
-reportbase/calendar
-(`dial.js`). The engines: `pool-engine.js` and `swarm-engine.js`. The rewrite's map and checklist:
+reportbase/calendar (`dial.js`). The engines: `pool-engine.js` and `swarm-engine.js`. The rewrite's map and checklist:
 `plans/rw-relation-space-outline.md`; the records it was written from: `papers/archive/rw/`.
 
 ## References

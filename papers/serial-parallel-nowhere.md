@@ -12383,6 +12383,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **Part III read, and nine places put right** (22 Dec 2026; Tom: "Read Part III"; "Fix those first"). *Reads and
   Writes* §12 to §16: five errors and four wordings behind the rulings (R1718, R1421, R1692, R1710, R1698, R1679,
   R1713). ACT's and Ω_m's predictions stand, said not to be the cycle's. No ruling.
+- **The closing brought up to date** (22 Dec 2026; Tom: "Update the Closing"). *Reads and Writes*' closing carries
+  R1732, the chain of R1716, R1717 and R1719, and the open points of R1713, R1739, R1742, R1744 and R1714. No ruling,
+  no new claim.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

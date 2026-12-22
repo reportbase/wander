@@ -278,3 +278,9 @@ counts" (R1692). Conflicts: §16 no longer has the vantages' agreement follow fr
 and Ω_m's predictions are said not to be the cycle's (R1698); no ball reads (R1679); "write" is marked provisional
 (R1713). The note before this one counts its passages rightly as nine, not the ten its pull request says (Tom: "Read
 Part III"; "Fix those first").*
+*22 December 2026: the closing brought up to date: "What is ours" has the configured stage (R1732) and the chain from
+the single vantage to the ring, the whole numbers and the Cauchy, a candidate for new on a thin search (R1716, R1717,
+R1719), the Cauchy derived from the single vantage where it said the thumb; five open questions put first (what a write
+is, what sets K, the orientation, the pair with or without a third, the join); its first paragraph split in four and
+its lines rewrapped. The opening no longer says the vantages share their numbers as owed (R1710) (Tom: "Update the
+Closing").*
