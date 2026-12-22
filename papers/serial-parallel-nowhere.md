@@ -12243,6 +12243,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   the ring.
 - **R1740 recorded** (22 Dec 2026; Tom: "Record the ruling"). With three members linear recombination comes out of
   three conditions on homes, reads and ends; with two it is put in.
+- **The ends** (22 Dec 2026; Tom: "Work on the ends"). R1740's third condition does not follow from its first two: they
+  hold exactly for every power s^k, which renames the places and changes neither the places nor the weight on them.
+  Claude's guess beforehand, that any place being home makes the ends ordinary, was wrong, and "the ends are ordinary
+  places" is worded wrongly: the condition is on the shares' names. A better one is that a read is every mixture, in
+  shares, of its home and what lies across, whatever the home; it leaves k = 1 and is the linear rule in a small form.
+  At k = ½ shares add as lots pooled. `plans/linear-premise.md`, `runs/linear-premise/ends.py`. A correction to R1740
+  offered; no ruling.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
