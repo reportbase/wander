@@ -81,6 +81,7 @@ form the keeper then has to take.
 ## What it does not say
 
 - *That things in the world keep in this way.* The kick, the photon and the stone were not put in these terms.
+  (Later the same day the kick was tried: one act of this form, and no repetition; `kick-keeper.md`.)
 - *Anything of a part kept* (R1750). Here a bit is kept or not.
 - *That the keeper reads the first*, or that anything does.
 - *That this picks the Cauchy.* The weight is the premise it was (R1695). The same step can be written for other laws
