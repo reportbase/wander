@@ -9824,6 +9824,32 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     1/(1 + s²) is ½ at s = 1 and at s = −1. No new number (R1698).
   - **Carried out.** *Reads and Writes* §5 ("The join"), a header line; CLAUDE.md a line at the top of "The sweep, the
     read and Ω"; `plans/stage-at-a-prime.md` §8, a note; `docs/files.md`.
+  - **Corrected by R1735.** Its contrast, the circle's two places alike and the ring's not (densest 2, least dense 1),
+    set a slope-chart statement beside a chord-chart one; under the stage's even weight both pairs are alike. The two
+    closures, where each second place lies and the wording stand.
+- **R1735** (22 Dec 2026; Tom: "yes", to taking up R1734's open point; "Record the ruling"). Corrects R1734: on both
+  closures the two places the exchange leaves are alike under the stage's even weight; the ring is the circle folded by
+  the quarter turn. Refines R1731, R1704, R1711, R1703.
+  - **The ruling.** Taking up R1734's open point (what the join's being least dense means for a read), the half turn of
+    the ring, s ↦ s ⊕ 1 = (s + 1)/(1 − s), a slope t < 0 read on the ring as −1/t, was checked in fractions: it carries
+    the nexus to the join and the join to the nexus, commutes with the exchange (1/3 → 2 → ½ either way round) and
+    carries the K equal-weight edges onto edges for even K. So the stage cannot tell the nexus from the join. The
+    densities 2 and 1 are the chord's, which is not an even chart; on the chord the circle's second apex, a = −b, lies
+    at the line's far end, density 0, so R1734's "alike" for the circle and "not alike" for the ring compared two
+    charts. Under the even weight both pairs are alike. What stands from R1734: the two closures, the second place
+    outside (a = −b) on the circle and inside (the join) on the ring, and its wording.
+  - **Folded.** The ring is the circle folded by the quarter turn (a, b) ↦ (−b, a), which commutes with the exchange:
+    the circle's two apexes, a = b and a = −b, fall together into the one nexus, and its two ends, all a and all b,
+    into the one join. That is the sense in which the ring has one apex; the exchange still leaves two places on it.
+  - **For a read.** The nexus is told from the join only by the facing that closed the ring, home all a (R1703): the
+    apex and the join pick each other out. A read's own slots tell them apart only for odd K (the join an edge, the
+    nexus mid-slot); for even K both are edges and the half turn permutes the slots.
+  - **Withdrawn.** "Densest" and "least dense" of R1734, and its open point on the join's being least dense, which was
+    the chord's.
+  - **Found by.** Claude, drafting the answer to R1734's open point an hour after recording it; the error was Claude's.
+  - **Not ruled.** Whether the join is "the horizon" (R1731). No new number (R1698).
+  - **Carried out.** CLAUDE.md, the R1734 line rewritten as R1735; *Reads and Writes* §5 ("The join") and a header
+    line; `plans/stage-at-a-prime.md` §8; `docs/files.md`.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -12068,6 +12094,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   space, each with two places the exchange leaves: the circle two apexes alike (s = 1 and s = −1), the ring one apex
   and the join (densities 2 and 1 on the chord). Corrects the same day's "keeps one apex". *Reads and Writes* §5,
   CLAUDE.md, plans §8. No new number (R1698).
+- **R1735 recorded** (22 Dec 2026; Tom: "Record the ruling"). Corrects R1734: the half turn s ↦ s ⊕ 1 swaps the nexus
+  and the join, commutes with the exchange and keeps the K slots for even K, so the two are alike under the stage's
+  weight, as the circle's two apexes are; the ring is the circle folded by the quarter turn; "densest" and "least
+  dense" were the chord's. CLAUDE.md, *Reads and Writes* §5, plans §8. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

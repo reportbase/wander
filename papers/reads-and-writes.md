@@ -214,6 +214,9 @@ of pointers a link apart, a thing's place from the two pointers compared, whatev
 *22 December 2026, R1734: §5's "The join" gains the two closures: the circle with two apexes alike, the ring with one
 apex and the join (Tom: "Record the ruling").*
 
+*22 December 2026, R1735: "The join" corrected: the two fixed places are alike on both closures under the stage's
+weight, the ring the circle folded by the quarter turn, the densities 2 and 1 the chord's (Tom: "Record the ruling").*
+
 ---
 
 ## Opening
@@ -972,11 +975,16 @@ So the join is the stage's, all of it (R1704): no paint enters it, numbers or an
 takes a mark: the counting numbers begin at a first that nothing leads to (Peano 1889), which is a ring cut at a marked
 place. A circle is closed from outside, by a total, π or N, and is the double vantage's; a ring from inside, by the
 join, with no total (R1711): on the line the join is the horizon, and four steps of the nexus are home, in whole
-numbers. The exchange leaves two places unmoved on either closure, as a reflection of any ring does (R1734). Carried on
-past all b, the turn makes the circle, whose second is a = −b, outside the relation space and alike with the first: two
-apexes. Closed by the join, a step from all b to all a through no place between, the relation space is the read's ring,
-whose second is the join itself: on the chord the nexus is densest, 2, and the join least dense, 1 at either end. So
-the ring has one apex and the join, and the relation space is never put on a circle (R1731).
+numbers. The exchange leaves two places unmoved on either closure, as a reflection of any ring does, and under the
+stage's even weight the two are alike (R1734, R1735). Carried on past all b, the turn makes the circle, whose second is
+a = −b, outside the relation space. Closed by the join, a step from all b to all a through no place between, the
+relation space is the read's ring, whose second is the join itself, inside it. The ring is the circle folded by the
+quarter turn: the circle's two apexes, a = b and a = −b, fall together into the one nexus, and its two ends into the
+one join. On the ring the half turn s ↦ (s + 1)/(1 − s) carries the nexus to the join and the join to the nexus,
+commutes with the exchange and keeps the K equal-weight edges for even K; so the stage cannot tell them apart, and the
+nexus is told from the join only by the facing that closed the ring, home all a (R1703). (On the chord the nexus stands
+at density 2 and the join at 1; that is the chord's, not the stage's.) The relation space is never put on a circle
+(R1731).
 
 **What crosses the join.** The join is where going round is registered. A step across it is one whole turn; the whole
 numbers that count turns are the ring's own (classically the circle's winding number; Poincaré 1895); and anything
