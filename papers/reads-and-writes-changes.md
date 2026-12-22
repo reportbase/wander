@@ -238,3 +238,6 @@ notes").*
 *22 December 2026: Part I put right in four places: §5's handover says where home, the nexus and the horizon go for
 each half, and that the two routes are laid on both sides of home; §1 no longer calls "what a read holds is a relation
 space" the premise (R1719); §1's count and the Opening's "corner" (Tom: "Read Part I"; "Fix those first").*
+*22 December 2026, R1743 and R1744: §3 and §6 say which part of the thumb is forced (that a point is selected) and
+which declared (that it stands for where the thing read lies); "facing" is kept for a member, and the direction faced
+is the orientation, which gives home (§1, §3, §5) (Tom: "Record both").*
