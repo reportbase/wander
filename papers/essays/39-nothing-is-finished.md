@@ -32,9 +32,10 @@ What happens at a place with no single facing is a **read** whose payload is sum
 That is the whole mechanism in the series' central hypothesis (*Reads and Writes*, before its abstract): reads and writes in turn, each at its own place, the read the stage to various plays (R1632). It is a hypothesis, not a result. But the cases worked so
 far all have its shape:
 
-- **A planet.** Each moment it reads the pull of the Sun from where the Sun is now, and writes itself a step on along its
-  velocity. Its velocity is the running sum of the pulls it has read (essay 38). Stepped this way the orbit keeps its
-  momentum and angular momentum exactly at every step, and Newton's ellipse is what the steps tend to (RWC).
+- **A planet.** Each moment the pull of the Sun is read at its place, from where the Sun is now, and the planet is put
+  down a step on along its velocity. Its velocity is the running sum of the pulls read there (essay 38). Stepped this
+  way the orbit keeps its momentum and angular momentum exactly at every step, and Newton's ellipse is what the steps
+  tend to (RWC).
 - **The pull itself.** At a place, gravity adds every direction with no π in it (GSH: each triangle seen from a mass a
   pair of whole numbers, joined by multiplying). The 4πG of Gauss's law appears only when someone adds the pull over a
   whole closed surface, which no place ever does.
@@ -50,9 +51,9 @@ And yet the planet comes back. After one year it is where it was, and the ellips
 of the whole: as if the planet had the ellipse in view and kept to it.
 
 It had nothing of the kind. Each read is from the present, each write a step on. That the steps, added up, come back to
-the start is a property of the inverse square and of nothing the planet does. Other laws of pull give orbits that do not
-close (a pull as 1/r³, or the slow turn of Mercury's ellipse under relativity). The planet is doing the same thing in
-every case: taking and writing. What closes or does not close is our sum of its steps.
+the start is a property of the inverse square and of nothing the planet does. Other laws of pull give orbits that do
+not close (a pull as 1/r³, or the slow turn of Mercury's ellipse under relativity). The same thing happens at the
+planet in every case: a pull read, a step written. What closes or does not close is our sum of its steps.
 
 The series has said this about circles before. A read closes nothing; a cycle is a count already known, the round's
 number held (R1289). Coming back to the start, as a *fact*, is a statement about the whole of a path. The path has no
@@ -185,9 +186,10 @@ write and by no read.
 
 Tom put it this way: "we marvel that any thing at all is completed."
 
-The marvel is real, but it is worth being exact about where it is. It is not that the world reaches its completions. The world reaches nothing; it reads and writes, here and now, and goes on. The marvel is that local steps, with nothing to
-guide them but what is at hand, add up to shapes that close: an orbit that returns, a bubble that is round, light that
-keeps to the quickest path. Under some laws they do not close. Under the ones we find, they do.
+The marvel is real, but it is worth being exact about where it is. It is not that the world reaches its completions.
+The world reaches nothing; reads and writes happen in it, here and now, and it goes on. The marvel is that local steps,
+with nothing to guide them but what is at hand, add up to shapes that close: an orbit that returns, a bubble that is
+round, light that keeps to the quickest path. Under some laws they do not close. Under the ones we find, they do.
 
 And the marvel is ours in a second way. To marvel at a completion you have to see the whole, and seeing the whole is the
 inference. A planet does not find its orbit wonderful. The wonder happens where the record is: where someone has added the
@@ -234,4 +236,11 @@ liquides* (1873); all from memory, to check. Plans: `plans/rwc-plan.md`, `plans/
 Demos: `thumb-sphere.html` (the sphere inferred, the Cauchy picked), `look-pull.html` (a look and a pull), `pool.html`
 (a cycle played from inside), `gravity-ring.html`.
 
-*Note, 20 December 2026 (R1701, R1702; Tom: "nothing  picks a point, they are just facing and  their capacity forces a selected point.", then "it's still unclear the order, it all seems to come to together as a package", then "update the papers and essays"): where this essay takes a point and picks another, read it as the outcome, never an act. Nothing picks: a thing faces, which gives the relation space its orientation, and the read's finite capacity forces a selected point, since K slots need edges and the first is the corner; which slot is kept is the play's. "The thumb" stays, as a metaphor for what the capacity forces. The capacity, the thumb and the density map come as one package, each implying the others, none first; the cycle repeating makes the map the Cauchy, still a premise (R1686). No number changes (R1698); *Reads and Writes* §3 has the account. Body unchanged.*
+*Note, 20 December 2026 (R1701, R1702; Tom: "nothing picks a point, they are just facing and their capacity forces a
+selected point.", then "it's still unclear the order, it all seems to come to together as a package", then "update the
+papers and essays"): where this essay takes a point and picks another, read it as the outcome, never an act. Nothing
+picks: a thing faces, which gives the relation space its orientation, and the read's finite capacity forces a selected
+point, since K slots need edges and the first is the corner; which slot is kept is the play's. "The thumb" stays, as a
+metaphor for what the capacity forces. The capacity, the thumb and the density map come as one package, each implying
+the others, none first; the cycle repeating makes the map the Cauchy, still a premise (R1686). No number changes
+(R1698); *Reads and Writes* §3 has the account.*

@@ -18,12 +18,13 @@ was about the one thing a line through a point does not carry.
 
 ## The play and the question
 
-The play is THP's. A velocity at half the speed of light is turned a little each step, and each step leaves the moving
-frame turned back by Thomas's small step. Held as a pair of fractions the step is exact, its half-turn slope −40/6001;
-over a thousand steps the frame goes round twice and a little more. KSC asked how that run of steps is kept through the
-cycle, where each act keeps one slot of K and the next act is laid on what was kept, and what each way of keeping it
-costs. Every error below is a leftover slope: the whole frame's pair against the kept frame's, the slope of their
-quotient, with whole turns counted (R1697). For a small error the slope is about half the writer's angle.
+The play is THP's. A velocity at half-slope ½, four fifths of the speed of light, is turned a little each step, and
+each step leaves the moving frame turned back by Thomas's small step. Held as a pair of fractions the step is exact,
+its half-turn slope −40/6001; over a thousand steps the frame goes round twice and a little more. KSC asked how that
+run of steps is kept through the cycle, where each act keeps one slot of K and the next act is laid on what was kept,
+and what each way of keeping it costs. Every error below is a leftover slope: the whole frame's pair against the kept
+frame's, the slope of their quotient, with whole turns counted (R1697). For a small error the slope is about half the
+writer's angle.
 
 ## Three keepers
 
@@ -93,10 +94,10 @@ short. The read and the record differ by exactly the half turn a slope forgets.
 
 ## A step drawn at random
 
-The seventh run took away the rule. The speed was drawn each act, two ways: independently, from seventeen speeds between
-three eighths and five eighths of the speed of light, and as a walk, a 256th up or down each act. Forty seeds of each were
-carried exactly, with no call, and the median of each keeper's error was set against a band drawn beforehand from 8,000
-simulated seeds (R1668).
+The seventh run took away the rule. The speed was drawn each act, two ways: independently, from seventeen half-slopes
+between three eighths and five eighths (0.66 to 0.90 of the speed of light), and as a walk, the half-slope a 256th up
+or down each act. Forty seeds of each were carried exactly, with no call, and the median of each keeper's error was set
+against a band drawn beforehand from 8,000 simulated seeds (R1668).
 
 The theory said what a one-bit gear keeps. A gear that can let out moves up when the step is above its thumb and down
 when it is below, and it comes to rest where the step is above as often as below: at the median. The whole is a sum, and
@@ -155,11 +156,13 @@ reading is the series'.
 
 ## Where it leaves the series
 
-Nine runs give one division of labour. The read is fixed and free: one slot of K, read by signs, set after the thumb,
-paying nothing but K. Following a play that changes is the write's: a gear, with its memory and a floor that refuses
-precision so it can follow. Holding the whole exactly is the count's while the step is constant and the record's once it
-is not. A gear's memory is worth its cost only on a play with memory; on a play without, the read must hold more of
-each step. A floor with no size makes a zoom only a move of the gear's start, and a gear whose moves undo each other carries that start for ever as the cycle it settles into. And counting whole turns needs a sign that the read never needed.
+Nine runs give one division of labour. The read is fixed and free: one slot of K, read by signs, K one package with the
+thumb and the map (R1702), paying nothing but K. Following a play that changes is the write's: a gear, with its memory
+and a floor that refuses precision so it can follow. Holding the whole exactly is the count's while the step is
+constant and the record's once it is not. A gear's memory is worth its cost only on a play with memory; on a play
+without, the read must hold more of each step. A floor with no size makes a zoom only a move of the gear's start, and a
+gear whose moves undo each other carries that start for ever as the cycle it settles into. And counting whole turns
+needs a sign that the read never needed.
 
 None of this is a new number. KSC reproduces Thomas's step by the single vantage's route and maps what each part of the
 cycle pays for it (R1598). The play is a boost, so it is not a relation space (R1692), and no measured stream was used.
@@ -173,6 +176,21 @@ lag is a known tracking filter's, and the heat gear's residue. KSC's gear thread
 *Note, 19 December 2026: an earlier version of "A floor with no size" said the ratio floors gave the same leftover "at
 every zoom"; run 9 showed that held for the zooms by powers of two that run 8 used, and the text now says so.*
 
-*Note, 20 December 2026 (R1698; Tom: "proceed with your recommendation", then "yes" to bringing the essays in line): a stock-take sorted every run on the cycle by what could show the hypothesis false (`../../plans/stock-take-3-dec-2026.md`). What KSC's nine runs found is identities of the gears and classical filter design; most verdicts could fail only by a script. None of it could have failed because the hypothesis was wrong. The read–write cycle stands as a complete π-free reformulation, adequate wherever it has been taken, that as stated predicts nothing of its own: its tick and K are free numbers, and its weight is a premise. The division of labour it ends on is a fact of the construction, not evidence about the world. Runs on it wait for a claim that commits to a number the classical account does not give: the tick tied to something the cycle names, or a thing's K named before its data.*
+*Note, 20 December 2026 (R1698; Tom: "proceed with your recommendation", then "yes" to bringing the essays in line): a
+stock-take sorted every run on the cycle by what could show the hypothesis false
+(`../../plans/stock-take-3-dec-2026.md`). What KSC's nine runs found is identities of the gears and classical filter
+design; most verdicts could fail only by a script. None of it could have failed because the hypothesis was wrong. The
+read–write cycle stands as a complete π-free reformulation, adequate wherever it has been taken, that as stated
+predicts nothing of its own: its tick and K are free numbers, and its weight is a premise. The division of labour it
+ends on is a fact of the construction, not evidence about the world. Runs on it wait for a claim that commits to a
+number the classical account does not give: the tick tied to something the cycle names, or a thing's K named before its
+data.*
 
-*Note, 20 December 2026 (R1701, R1702; Tom: "nothing  picks a point, they are just facing and  their capacity forces a selected point.", then "it's still unclear the order, it all seems to come to together as a package", then "update the papers and essays"): where this essay takes a point and picks another, read it as the outcome, never an act. Nothing picks: a thing faces, which gives the relation space its orientation, and the read's finite capacity forces a selected point, since K slots need edges and the first is the corner; which slot is kept is the play's. "The thumb" stays, as a metaphor for what the capacity forces. The capacity, the thumb and the density map come as one package, each implying the others, none first; the cycle repeating makes the map the Cauchy, still a premise (R1686). Where it says K is set after the thumb, or comes second, that order is withdrawn, not reversed (R1661's); what K sets, a focus or a spread, stands. No number changes (R1698); *Reads and Writes* §3 has the account. Body unchanged.*
+*Note, 20 December 2026 (R1701, R1702; Tom: "nothing  picks a point, they are just facing and  their capacity forces a
+selected point.", then "it's still unclear the order, it all seems to come to together as a package", then "update the
+papers and essays"): where this essay takes a point and picks another, read it as the outcome, never an act. Nothing
+picks: a thing faces, which gives the relation space its orientation, and the read's finite capacity forces a selected
+point, since K slots need edges and the first is the corner; which slot is kept is the play's. "The thumb" stays, as a
+metaphor for what the capacity forces. The capacity, the thumb and the density map come as one package, each implying
+the others, none first; the cycle repeating makes the map the Cauchy, still a premise (R1686). No number changes
+(R1698); *Reads and Writes* §3 has the account.*

@@ -91,7 +91,7 @@ other's breadth, stands.
 The human is all four at the same time, not by turns: it reads the universe, faces the apple, and holds as a representation what it
 holds in the hand or draws.
 
-V is knowable, not known: the universe's horizon is only approached, a bounded thing's rim is reached at a point by
+V is knowable, not known: no walk comes to the universe's horizon, a bounded thing's rim is reached at a point by
 walking, and only a hand or a mark holds it whole.
 
 ---
@@ -109,8 +109,8 @@ the line of slots: at some place m along the array, and some distance γ out fro
 a point of the upper half-plane. This is the degree of freedom a read adds: the declared array is one-dimensional,
 and the standpoint is not on it.
 
-From there the observer turns, steadily. Each step of the turn is a direction, and each direction meets the array at some
-slot. The direction whose slope from the foot is s lands at
+From there every direction meets the array at some slot, and the directions are spread evenly, as a steady turn
+spreads them. The direction whose slope from the foot is s lands at
 
   i = m + γ·s
 
@@ -130,16 +130,15 @@ past it, thinning as 1/i².
 
 `sizeof` is not among them. The read's breadth is its own, never the array's.
 
-So a read takes in a sweep of the array, not the array. It holds the part of the turn it has passed, the directions
-from the foot up to where it is now, each with whatever it found there. With the foot at slot 0 and γ = 1, half of its
-turn is spent on the first slot, and the other half on everything from there on. With γ = 10, half its turn lands on the
-first ten slots.
+So a read has the whole turn laid over the array, and not the array. Every direction from home to the horizon is there
+at once, each with whatever lies along it (R1540, R1541). With the foot at slot 0 and γ = 1, half of the turn lies on
+the first slot, and the other half on everything from there on. With γ = 10, half of it lies on the first ten slots.
+
+Nothing in it is stepped through. An array has a length, and slots gone to one at a time; a read is one frame, the
+heat map its layout and the paint landing in every slot at once, with no length and no index. The array is how a
+writer lays the read down; the frame is what the read is.
 
 ---
-
-So a read is not an array laid out and stepped through (R1540, R1541). An array has a length and slots gone to one at
-a time; a read is one frame, the heat map its layout and the paint landing in every slot at once, with no length and
-no index. The array is how a writer lays the read down; the frame is what the read is.
 
 ## 4. The horizon
 
@@ -161,23 +160,28 @@ view moves. A read has the array's length only as a ratio to its own breadth, as
 thumbs.
 
 Now take away even that. Suppose the size is not merely unheld but unknowable: there is no last slot to be found, and
-no amount could ever be carried in to say how far the array goes. Then the sweep does not stop at an edge. It runs on
-toward the end of the turn, where the reading v/h has no bound, and never arrives. That is a **horizon**.
+no amount could ever be carried in to say how far the array goes. Then the paint does not stop at an edge. Whatever
+slope v/h is named, there is a steeper one past it, and none of them is the end. The end is a **horizon**.
+
+No slope is the horizon, so in slopes it is never reached. That is the chart's doing. As a pair it is [0 : 1], as
+ordinary a place as home, and the last of a read's K slots ends on it, after K equal steps of the turn (R1630, R1736).
+What is never had there is a size.
 
 A horizon is not an edge. The apple's rim is an edge: the reading of its slant also runs without bound there, but past
 it is the back, and the back can be got by turning the apple. A horizon has no back. It is not the far side of a thing.
 It is what the read's geometry has where a size would be, and no size ever will be.
 
 And so, at a horizon, there is no inside and no outside. Those words presuppose a boundary, and a boundary presupposes
-N. There are no halves of anything: "half" would be half of a whole a read cannot have. There is no "toward" or
-"away", because those put a side on the standpoint. What remains is only the reading's own structure, and the mathematics
-for it is standard:
+N. There is no half of an amount: "half" would be half of a whole a read cannot have. Half of the heat is another
+matter. It lies on each side of the corner with nothing totalled, because swapping near for far carries the one side
+onto the other. There is no "toward" or "away", because those put a side on the standpoint. What remains is only the
+reading's own structure, and the mathematics for it is standard:
 
 - **The readings are the projective line.** A reading is a direction [h : v]. The sweep is the closed arc from
   home, [1 : 0], to [0 : 1].
-- **Two ends.** The dilations x ↦ kx move every reading v/h and fix exactly two, 0 and ∞. When no scale is given, these
-  two fixed points are what is left: the end where the size would be unbounded and the end where it would vanish.
-  Neither is ever reached.
+- **Two ends.** The dilations x ↦ kx move every reading v/h and fix exactly two, 0 and ∞. When no scale is given,
+  these two fixed points are what is left: the end where the size would be unbounded and the end where it would
+  vanish. No scaling carries any other reading to either.
 - **The reciprocal swaps them.** x ↦ 1/x exchanges 0 and ∞. It is an involution, and its one fixed point is x = 1, the
   corner.
 - **Which end is "the horizon" is a choice of chart.** The chart v/h sends [0 : 1] to infinity; the chart h/v sends
@@ -202,16 +206,17 @@ fourteenth essay). Arc over chord, θ/sin θ, is 1 at the start, 1.1107 at the c
 is 1, 0.9003 and 2/π. Their product is 1 at every θ, but they never meet at 1 at the corner. Neither is a facing or a
 read: both need the angle and π.
 
-Where π/2 and 2/π belong is the horizon. The total of the heat, ∫₀^∞ ds/(1 + s²), is π/2, approached by a count and
-never reached; 2/π is the mean share. They are limits at the horizon, not rates.
+Where π/2 and 2/π belong is the finished turn. The total of the heat, ∫₀^∞ ds/(1 + s²), is π/2, a completion: no count
+of its parts gives it, and it is had by taking the sum as done (R1639). 2/π is the mean share, stated against that
+whole. They belong to the turn taken entire, to the horizon, and are not rates along it.
 
 So the DHV has three numbers for the one chord, one held and two measured:
 
 | | how it has the chord | the DHV's number |
 |---|---|---|
 | a counted walk | walks it | 1, an amount, held |
-| arc over chord | θ/sin θ, in angles | π/2, a limit at the horizon |
-| chord over arc | sin θ/θ, in angles | 2/π, a limit at the horizon |
+| arc over chord | θ/sin θ, in angles | π/2, its value at the horizon |
+| chord over arc | sin θ/θ, in angles | 2/π, its value at the horizon |
 
 ---
 
@@ -237,15 +242,17 @@ a number that can be computed with, a turn measured from outside. And the floor,
 done holding the array whole, with both of its ends in hand. It is the declared array stepped off and drawn whole
 on a quarter circle, and it works because everything the drawing uses is already held.
 
-**What a read has instead.** A read lays nothing. It has its own turn from home, and the turn is not a range it
-knows to run from 0° to 90°: 0 is home, and 90° is the horizon, which it never reaches and which no slot sits
-next to. It does not compute an arctangent. The share of its turn already passed is what the turning gives it, met as it
-goes; the arctangent is the DHV's formula for that share, not something a read works out. There is no last slot
-for it either, because a last slot is where an N ends. Whatever lies past what it has swept is not "the horizon's slot";
-it is simply not yet passed, and at a horizon never will be.
+**What a read has instead.** A read does not lay out the array. What it has is K places of its own on the whole turn,
+from home to the horizon. The first begins at home and the last ends on the horizon, and the edges between them follow
+from K alone, with no N, no total and no π (R1630, R1700). All K are there at once: none is passed on the way to
+another, and none waits to be filled (R1541). So the last slot is not where an N ends. With K = 10 it holds everything
+past 6.3 thumbs, a thing at seven, a thing at a million, or a world with no end, and no size was needed to say so. The
+arctangent is the DHV's formula for a slope's share of the turn. A read needs none: it has the whole, and nothing in
+it is gone to.
 
-So the construction is a faithful representation of the read's turn, the same quantiles, the same corner, drawn
-with N held. A read has the turn itself: the share passed so far, the corner when it is met, and no end.
+So the construction is a faithful drawing of a read's slots, the same quantiles and the same corner, with the wrong
+number under it: N, which is the array's, where a read has K. A read has the turn whole, the corner, and a last slot
+that ends on the horizon, with no amount at its end.
 
 **The read's situation, recreated in code.** A computer holds amounts, positions and counts. So a
 program cannot be a read. What it can do is recreate a read's situation, by splitting itself in three and letting
@@ -278,43 +285,46 @@ And where the world does end, the paint stops. A world of 100 elements leaves th
 reads N/H, the world's length in thumbs, as between 6.7 and 10.2 (the truth, 99/10, inside). The read has N/H to its
 slot's width, never N. The script is `runs/arr/reader.mjs`.
 
-**What the program does not have: the Cauchy itself.** The program recreates the read's heat as K addresses, a
-count of it: a finite picture of the Cauchy cut into K quantiles. It does not recreate the Cauchy, because the Cauchy handles a true infinity and a
-computer cannot. In the program the whole tail past the last boundary is one slot, and the code stops there by fiat: it
-never holds the tail as a tail, only a token for it. The arithmetic shows the same edge. The largest double is about
-1.8·10³⁰⁸, and past it there is only the symbol +∞; `Math.atan(Infinity)` returns π/2, but no element ever sits there,
-and `Math.tan(Math.PI/2)` returns about 1.6·10¹⁶, not infinity, because π/2 itself is not a double. A Cauchy drawn the
-usual way, tan(π(U − ½)) with U a uniform double, never exceeds about 2·10¹⁵, so a computer's "Cauchy" is truncated, and
-a truncated Cauchy has a mean: its readings' sizes average about 23. The true Cauchy has none. Its missing mean is the
-trace of a horizon that is never reached, and a machine that must stop somewhere has a horizon it reaches. So a program
-can recreate the read's heat cut into K slots and what paints them, never the horizon. That the geometry gives the
-Cauchy free is not a figure of speech: it gives what no computation can.
+**What the program does not have: the Cauchy itself.** The program's K slots are faithful to a read's. The whole tail
+past the last finite edge is one slot in the program, and it is one slot in a read too, ending on the horizon. What a
+machine does not have is what the slots are laid on, the continuous heat, with slopes that have no last. The
+arithmetic shows it as soon as slopes are drawn as numbers. The largest double is about 1.8·10³⁰⁸, and past it there
+is only the symbol +∞; `Math.atan(Infinity)` returns π/2, but no element ever sits there, and `Math.tan(Math.PI/2)`
+returns about 1.6·10¹⁶, not infinity, because π/2 itself is not a double. A Cauchy drawn the usual way, tan(π(U − ½))
+with U a uniform double, never exceeds about 2·10¹⁵, so a computer's "Cauchy" is truncated, and a truncated Cauchy has
+a mean: its readings' sizes average about 23. The true Cauchy has none, because its slopes have no largest, and a
+machine's draws must have one. So a program can hold a read's K slots, home to the horizon, and what paints them. It
+cannot hold the heat under them, only a finite list of numbers drawn from it. That is what the geometry gives and no
+computation can.
 
 ---
 
-**An iterator, not an index.** This is the read's situation in a programmer's words. `a[30]` goes straight to slot
-30; it needs the slots laid out in advance and counted from a fixed origin, which is what a declared array holds. A read
-has only "next": a sweep forward from the standpoint, and where it stops is the new start. The observer can turn round and
-sweep the other way, a second iterator pointed back, but to land exactly on the slot left behind, a count must have been
-kept or a mark left. The DHV's arctangent is the index operator, the function that turns a reading straight into a
-slot; that is why this section gives it to the DHV and why it should be used with care. It eliminates the sweep.
+**A frame, not an index and not an iterator.** A programmer goes through an array in one of two ways, and a read is
+neither. `a[30]` goes straight to slot 30; it needs the slots laid out in advance and counted from a fixed origin,
+which is what a declared array holds. `next` needs no such layout, but it takes one element at a time and has to
+remember where it has got to. A read is a frame: its own K slots, all filled at once, none looked up and none before
+another (R1541). Order comes in only between reads. Move the standpoint along the array and read again, and the second
+read comes after the first, joined to it by the step that was taken. To come back to exactly the standpoint left
+behind, a count must have been kept or a mark left. The DHV's arctangent is the index operator, the function that
+turns a slope straight into a slot; that is why this section gives it to the DHV and why it should be used with care.
+It puts one place where the whole frame was.
 
 ## 7. The array, read twice
 
 Back to `int a[10]`. Read from a standpoint, it splits in two: the index and the values.
 
-**The index as directions.** Give the read a fineness K, equal steps of turn over its sweep; counted
-out, they are K places, and they land at
+**The index as directions.** Give the read a capacity K. Its places are K equal steps of the turn, and their middles
+land at
 
   i = m + γ·tan((k + ½)·π/2K),  k = 0, 1, …, K − 1.
 
 For K = 10, in units of γ from the foot, that is 0.079, 0.240, 0.414, 0.613, 0.854, 1.171, 1.632, 2.414, 4.165 and
-12.71. Five of the ten fall inside the corner, whatever the array holds and however long it is. These are the half-Cauchy's
-quantiles. They are where a read can look, laid before anything is stored, and the same for every array. Far slots
-share a place; near slots each get several. That is not a fault of the read's resolution. It is what a sweep is.
-To a read there are no K places at all, only a heat: a continuous weight over its directions, the Cauchy, hottest
-at the foot and cooling toward the horizon, which these ten quantiles cut into equal shares. The heat is given; the paint
-is met.
+12.71. Five of the ten fall inside the corner, whatever the array holds and however long it is. These are the
+half-Cauchy's quantiles. They are where a read can look, laid before anything is stored, and the same for every array.
+Far slots share a place; near slots each get several. That is not a fault of the read's resolution. It is what K
+places laid evenly on the turn are. The places are the read's, K of them and no more, and what they are laid on is
+continuous (R1707): a heat over directions, the Cauchy, hottest at the foot and cooling toward the horizon, which
+these ten cut into equal shares. The heat is given; the paint is met.
 
 **The values as payload.** In the classical polar picture of the dual hemispherical vantage (DHV), lay the slots round a circle instead, one per equal step of turn, and stand at its
 centre. Now the directions are given, one per slot, and what each slot holds arrives along its direction as an amount:
@@ -329,9 +339,10 @@ end at the same point of the circle. The direction is the ray; the payload is wh
 point and nothing else. Change what is stored and no direction moves. That is the third essay's theorem, met in the most
 ordinary data structure there is. The papers' first intuition for the Cauchy came from arrays, and this is why.
 
-**The floor is a counted index.** `Math.floor(N·x)` turns a share into a slot, and it needs N. The read's direction is
-continuous. What the floor throws away, the fraction below the slot, is not noise: its binary digits are the direction halved
-again and again, toward the end at 0 of section 4. The eighth essay gives it its full room.
+**The floor is a counted index.** `Math.floor(N·x)` turns a share into a slot, and it needs N. A read's slots need
+only K, and the heat they are laid on is continuous. What the floor throws away, the fraction below the slot, is not
+noise: its binary digits are the direction halved again and again, toward the end at 0 of section 4. The eighth essay
+gives it its full room.
 
 ---
 
@@ -354,10 +365,10 @@ cannot follow. With no N there is no array to declare. A read loses nothing: it 
 
 ## 9. What computer science can make real
 
-Section 6 ended on a limit: a program cannot hold the Cauchy, because the Cauchy handles a true infinity and a machine
-must stop somewhere. That is where computer science can step in, not by simulating the infinity but by representing it,
-so that the program never has to reach it. The pieces already exist. What the geometry adds is which of them to use, and
-why.
+Section 6 ended on a limit: a program can hold a read's K slots but not the Cauchy they are laid on, whose slopes have
+no last, while a machine's numbers do. That is where computer science can step in, not by simulating the infinity but
+by representing it, so that the program never has to reach it. The pieces already exist. What the geometry adds is
+which of them to use, and why.
 
 **Keep the pair, not the ratio.** A computer cannot hold v/h at the horizon. It can hold the direction [h : v] as two
 finite numbers, and then the horizon is [0 : 1]: exact, finite and ordinary. The infinity belonged to one chart, the one
@@ -414,20 +425,23 @@ abstract gifts, given free in the world, become operational in a machine.
 An array, as programmers know it, is a declared object. Its size is held, its index is an amount, its shares are shares
 of a known total, and every one of those moves when the world is scaled. That is exactly right for whoever made it.
 
-Read from where one stands, the same array is something else. A read adds one degree of freedom, its standpoint off the
-line, and gets exactly two things: a density, the Cauchy laid over the slots by its turn, and a breadth, its own H, the
-thumb. It takes in a sweep, not the array. The dual hemispherical vantage (DHV) can lay any array on the quarter turn and move between slots and ratios by
-tangent and arctangent, but that drawing needs N; a read has only its turn, the share passed and no end. Where an N
-exists it reads N only as N/H. Where none does, or none could, the sweep is open to a horizon, and at a horizon there is no
-inside, no outside and no half of anything, only the two ends 0 and ∞ of the projective line, the reciprocal that swaps
-them, and the corner it fixes. The near and far readings, s and 1/s, multiply to 1 and meet at 1 at the corner; π/2 and 2/π, the DHV's arc over
-chord and chord over arc, are limits at the horizon, and the DHV's.
+Read from where one stands, the same array is something else. A read adds one degree of freedom, its standpoint off
+the line, and gets exactly two things: a density, the Cauchy laid over the slots by its turn, and a breadth, its own
+H, the thumb. It has the whole turn laid over the array at once, not the array. The dual hemispherical vantage (DHV)
+can lay any array on the quarter turn and move between slots and ratios by tangent and arctangent, but that drawing
+needs N; a read has the turn and its own K slots on it, home to the horizon. Where an N exists it reads N only as N/H.
+Where none does, or none could, the sweep is open to a horizon, which is no slope and which the last of the K slots
+ends on. At a horizon there is no inside, no outside and no half of any amount, only the two ends 0 and ∞ of the
+projective line, the reciprocal that swaps them, and the corner it fixes, with half the heat on each side. The near
+and far readings, s and 1/s, multiply to 1 and meet at 1 at the corner; π/2 and 2/π, the DHV's arc over chord and
+chord over arc, are what the finished turn gives, and the DHV's.
 
-Holding is how a thing read becomes a thing known whole: the hand holds the back and knows the turn. What cannot be held
-(a street, the sky, a list too long to iterate) can only be swept, and a program can hold such a sweep faithfully: keep
-directions as pairs, compute with their order, and let the type system keep the declared N on the world's side. And `a[i]`, the most ordinary expression in
-programming, is the place where an address meets a payload, two things that share a point and nothing else. A declaration
-puts them down as one. A read, from a standpoint, never could.
+Holding is how a thing read becomes a thing known whole: the hand holds the back and knows the turn. What cannot be
+held (a street, the sky, a list too long to iterate) can still be read, from where one stands, and a program can hold
+such a read faithfully: keep directions as pairs, compute with their order, and let the type system keep the declared
+N on the world's side. And `a[i]`, the most ordinary expression in programming, is the place where an address meets a
+payload, two things that share a point and nothing else. A declaration puts them down as one. A read, from a
+standpoint, never could.
 
 ---
 

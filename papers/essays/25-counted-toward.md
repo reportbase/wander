@@ -56,16 +56,17 @@ error that shrinks as 1/m. The digits are the writer's choice of how to name m.
 ## 3. Where it lands exactly
 
 There is one m at which the clicks do not pass the horizon but land on it: m = 1. Two clicks of slope 1, (1 + i)² = 2i,
-put the pair at [0 : 2], exactly on the horizon. Every other m passes it in between two clicks.
+put the pair at [0 : 2], exactly on the horizon. Every other whole m passes it in between two clicks.
 
 This was the other prediction that could have failed, and it is Niven's theorem met from the read's side. At a rational
 fraction of a turn, the slope is rational only at 0, 1 and ∞: home, the corner and the horizon. A slope of 1 is the
-corner. Two corners make the horizon, i·i = −1 in the landing-point chart (R811, R848). So the only small read that walks
-exactly onto the horizon in a whole number of clicks is the corner itself, in two clicks, and no count of any other equal
-read ever lands there.
+corner. Two corners make the horizon, i·i = −1 in the landing-point chart (R811, R848). So the only small read with a
+rational slope that walks exactly onto the horizon in a whole number of clicks is the corner itself, in two clicks, and
+no count of any other equal read with a rational slope ever lands there. Reads whose slopes are not fractions do land:
+slope 1/√3 is on the horizon in three clicks, and for every K there is a slope that is there in K (R1630).
 
-That is a sharper statement than "π is irrational". It says where a count of reads can land at all: on the three places
-a read already has.
+That is a sharper statement than "π is irrational". It says which fractions stand at a whole share of the turn at all:
+the three places a read already has.
 
 ## 4. e from the other axis
 
@@ -128,8 +129,8 @@ already had. The transcendence of π, read this way, is a statement about the DH
 the completed turn. That is R807 and R808 again, π the DHV's limit, now with a theorem under it.
 
 And the reverse construction of §1 to §5 is the read's side of the same fact. Counts of reads get every member of the
-sequence toward π and e exactly, as fractions, and get them from one side only. The limit itself they never make: no
-reads or writes, finite or carried to a limit, make the DHV (R922).
+sequence toward π and e exactly, as fractions, and get them from one side only. The limit itself no finite count of
+them makes (R922). The DHV has it by declaring the whole: every read joined into one figure, with V = H (R1667).
 
 ## 8. How hard a test it was
 

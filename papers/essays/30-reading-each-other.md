@@ -14,16 +14,20 @@ stops, or laughs, or says "you go".
 Everyone has done this. It is two readers reading each other. Each reads where the other is, and each writes its own
 next step from that read. Then each reads the other's write and writes again. Nothing in the rule says when to stop.
 
-The series has said that everything reads and writes. Each thing reads from its own standpoint, writes its own state,
-and what it reads is the writes of others (R1065). Not every thing reads as an observer does, but there is no write without a read first (R1317, R1435, R1632), and things without life read differently, with no look, no aim and nothing kept (R1088; R1632). Tom took the next step: "every reader / writer is reading and
-writing each other based on their geometric heat". Then he named the worry: "this quickly creates infinite computation
-complexity. but observers don't walk infinity, they are rational. geometric laws collapse infinite complexity into a
-inevitable single conclusion." And then the doubt that this essay follows: "i doubt it is so easily handled."
+In the series' words the two walkers are two standpoints, and what goes on between them goes on between any two things.
+No thing reads; a thing is a write (R1679). At each thing's place there is a read, what is read there is the writes of
+others, and the thing's own next state is written after it (R1065). There is no write without a read first (R1317,
+R1435), and at a thing without life the read has no look, no aim and nothing kept: it is a read of a payload (R1088,
+R1632). Below, "A reads B" is short for the read of B at A's place, and a thing's readings are the readings at its
+place. Tom took the next step: "every reader / writer is reading and writing each other based on their geometric heat".
+Then he named the worry: "this quickly creates infinite computation complexity. but observers don't walk infinity, they
+are rational. geometric laws collapse infinite complexity into a inevitable single conclusion." And then the doubt that
+this essay follows: "i doubt it is so easily handled."
 
 The order: two readings and two corners (§1), the endless exchange (§2), where it closes (§3), what closed it (§4),
-strides, not shares (§5), together or in turn (§6), the heat (§7), many things (§8), where there is no law (§9), laws
-between systems (§10), facings round a loop and among many (§11), what it leaves (§12), what is classical and what is
-ours (§13), and what is still open (§14).
+strides, not shares (§5), together or in turn (§6), a scatter on the readings (§7), many things (§8), where there is no
+law (§9), laws between systems (§10), facings round a loop and among many (§11), what it leaves (§12), what is
+classical and what is ours (§13), and what is still open (§14).
 
 ---
 
@@ -59,9 +63,9 @@ necessary. With N things all reading each other it is worse: every write changes
 of the whole exchange grows without bound, which is essay 16's and §6 of *Reads and Writes*'s "a record the size of
 what it records" (R1050).
 
-Tom's claim is that this is the problem of the dual hemispherical vantage (DHV), not the things'. Each thing does one read and one write a step.
-None of them walks the infinity. And where there is a law, the infinity is not walked at all: one expression covers
-every length of the exchange at once (R864, R871).
+Tom's claim is that this is the problem of the dual hemispherical vantage (DHV), not the things'. At each thing there
+is one read and one write a step. None of them walks the infinity. And where there is a law, the infinity is not walked
+at all: one expression covers every length of the exchange at once (R864, R871).
 
 ## 3. Where it closes
 
@@ -107,9 +111,9 @@ conclusion changes:
 
 Each rule is a law, and each law collapses its own infinity. But they collapse it to different places.
 
-By R1065 the rule is each thing's own write. A thing's write belongs to the thing. So the "single conclusion" is the
-geometry's only once the things' writing is fixed, and what fixes it is not in any read. That is the first place the
-idea is harder than it looked.
+By R1065 what is written at a thing is the thing's own, and so is the rule it is written by. So the "single conclusion"
+is the geometry's only once that rule is fixed, and what fixes it is not in any read. That is the first place the idea
+is harder than it looked.
 
 ## 5. Strides, not shares
 
@@ -158,30 +162,34 @@ while the share is below ½, against 1 when nothing is late. The check agrees (`
 
 Being late by one round halves the room for a write.
 
-POL met this already. Pool balls reading each other late at the speed c came right only when they carried the late
-image forward, and the error followed the lateness in ticks. Reading each other is where timing enters, and timing is
-not in a read.
+POL met this already. Pool balls whose reads of each other came late, at the speed c, came right only when the late
+image was carried forward, and the error followed the lateness in ticks. Reading each other is where timing enters, and
+timing is not in a read.
 
-## 7. The heat
+## 7. A scatter laid on the readings
 
-Tom's sentence had "based on their geometric heat" in it, and run 1 left the heat out. Every reading was exact. A real
-read is not a point. It is the Cauchy's heat about the look, spread with some half-width, here written g in levels.
+Tom's sentence had "based on their geometric heat" in it, and run 1 had every reading exact. The heat itself is the
+stage: how a read weighs the ways two things can stand, all at once. It is not a law of how readings scatter, and
+nothing about a scatter can be read off it (R1695, R1699). But the same function can be put to a second use, as a
+paint, and that makes a test worth doing. Suppose each reading is a Cauchy draw about the true one, with some
+half-width, here written g in levels.
 
-So spread each read. I worked out where the walk goes. Because sums of Cauchy variables are Cauchy and their widths add,
-the walk does not settle at all. It wanders for ever about the geometric mean, as a Cauchy of half-width
-g·(α + β)/(1 − |1 − α − β|). For any shares adding to 1 or less, that half-width is exactly g: the read's own, no matter
-how many rounds. The check (`mut3-checks.py`, g = 0.05, 200,000 pairs over 400 rounds) found:
+So scatter each reading. I worked out where the walk goes. Because sums of Cauchy variables are Cauchy and their widths
+add, the walk does not settle at all. It wanders for ever about the geometric mean, as a Cauchy of half-width g·(α +
+β)/(1 − |1 − α − β|). For any shares adding to 1 or less, that half-width is exactly g: one draw's own, no matter how
+many rounds. The check (`mut3-checks.py`, g = 0.05, 200,000 pairs over 400 rounds) found:
 - a median of 1.500 every time;
 - a half-width of 0.0501, 0.0500 and 0.0500 for shares of 0.1, 0.25 and 0.5 each;
 - 0.1167 at 0.7 each, against the worked 0.11667.
 
-This is the series' oldest Cauchy fact turning up again: averaging Cauchy readings gains nothing (ADR). The exchange
-does not sharpen what the two things know of where they stand. It keeps them exactly as uncertain as one read.
+This is the series' oldest Cauchy fact turning up again: averaging Cauchy draws gains nothing (ADR). The exchange does
+not narrow where the pair stands. It leaves it exactly as wide as one draw. That is the chosen paint's doing and not
+the read's: with a normal scatter and shares of ½, the pair would be narrower than one draw by a factor of √2.
 
 So is this still "one conclusion"? In one sense yes. The whole endless exchange is again one expression: a Cauchy about
-√(d_A·d_B) with the read's own width. In another sense no. It is a law of where the pair wanders, not a place where it
-stops. The law collapses the infinity into a distribution, and the distribution has no mean. The conclusion is
-inevitable as a heat, never as a point.
+√(d_A·d_B) with one draw's width. In another sense no. It is a law of where the pair wanders, not a place where it
+stops. The law collapses the infinity into a distribution, and the distribution has no mean. Under this paint the
+conclusion is inevitable as a spread, never as a point.
 
 ## 8. Many things
 
@@ -205,9 +213,9 @@ first unequal contact. After that the state to keep spreads, and no expression i
 spends the start's digits at the rule's own rate. In those cases nothing collapses. The exchange is reached one step at
 a time.
 
-Even there no thing walks an infinity. Each does one read and one write a step, locally, and carries its own state.
-Only the dual hemispherical vantage, trying to hold every thing at once, has the growing record (R1050). So the infinity was never the
-things' problem. But "inevitable" belongs only to the cases with a law.
+Even there no thing walks an infinity. At each there is one read and one write a step, locally, and each carries its
+own state. Only the dual hemispherical vantage, trying to hold every thing at once, has the growing record (R1050). So
+the infinity was never the things' problem. But "inevitable" belongs only to the cases with a law.
 
 ## 10. Laws between systems
 
@@ -227,13 +235,13 @@ Three held as predicted:
   s_A·s_B = 1, and nowhere else. Every exchange rule that is odd and strictly increasing (x/2, tanh, x³/3, arctan) has one
   rest point, there. A fixed stride rests on the whole stretch between the two corners, so it has no single conclusion.
 
-One pair of mutual readings gives three things, and pool shows all three. On a table each ball reads another as
-v = r_B/d and is told the other's reading h = r_A/d, radii over the distance between centres, in one unit and so with no
-bridge (POL). Their product r_A·r_B/d² is shared, the same from either side. Their ratio v/h = r_B/r_A is the sizes, owned,
-told once and never changed by play. And their sum decides contact: the balls touch at h + v = 1, the ℓ₁ cut of the
-pair's two shares, equal balls at the corner. All three are unmoved when the world is scaled. Every contact in a game
-played this way, each ball in its own size, falls on h + v = 1 to rounding, and the game is the referee's (POL runs 1, 9;
-POR).
+One pair of mutual readings gives three things, and pool shows all three. On a table another ball is read at each
+ball's place as v = r_B/d, and the other's reading, h = r_A/d, is told there, radii over the distance between centres,
+in one unit and so with no bridge (POL). Their product r_A·r_B/d² is shared, the same from either side. Their ratio
+v/h = r_B/r_A is the sizes, owned, told once and never changed by play. And their sum decides contact: the balls touch
+at h + v = 1, the ℓ₁ cut of the pair's two shares, equal balls at the corner. All three are unmoved when the world is
+scaled. Every contact in a game played this way, each ball in its own size, falls on h + v = 1 to rounding, and the
+game is the referee's (POL runs 1, 9; POR).
 
 The contact's sum sits beside the circle's squares, h² + v² = 1, and the two are one "fill the 1" for two ways the parts
 stand (R1325). In a contact the radii lie end to end on the line of centres, and lengths on one line add; in the circle
@@ -265,20 +273,21 @@ square root at a graze, on the side where the two balls just touch. That root is
 mutual reads were never the trouble; the shared clock, the one thing kept from no standpoint, was. A third of the pieces
 still need more leaves than I allowed, and I do not yet know why.
 
-So a collision sorts like this. Before it, the two balls only read each other. At it, h + v = 1 is the last read, and
-what makes it a touch is that each ball writes its own new state. Which way the push goes is a read, along the line of
-centres. How it is shared is a read too, the sizes cubed, but only because one material was assumed; a second material
-would need the densities, which are amounts. How much speed comes back, the grip of the cloth and every speed in a unit
-are amounts too, kept about the balls and the cloth, which are the writes. And when it all happens, for every ball at once, is the dual hemispherical vantage's (the DHV's): one frame, one tick, one
-integrator. Where and which way is read, how much is an amount about the writes, and when is the DHV's.
+So a collision sorts like this. Before it there are only the two reads, one at each ball. At it, h + v = 1 is the last
+read, and what makes it a touch is that a new state is written at each ball. Which way the push goes is a read, along
+the line of centres. How it is shared is a read too, the sizes cubed, but only because one material was assumed; a
+second material would need the densities, which are amounts. How much speed comes back, the grip of the cloth and every
+speed in a unit are amounts too, kept about the balls and the cloth, which are the writes. And when it all happens, for
+every ball at once, is the dual hemispherical vantage's (the DHV's): one frame, one tick, one integrator. Where and
+which way is read, how much is an amount about the writes, and when is the DHV's.
 
 A cannonball is the other kind of case. In a vacuum its arc is all read, set by the launch slope alone, with gravity
 writing only how far and how long; with air, the drag reaches the shape only as one ratio of amounts (CNB). But a real
 flight is written by many things at once, all the way along it: the pull, the air, a wind that changes with height, the
-ball's spin, and the arc is what they wrote. The ball reads too, but differently from the gunner (R1632): it turns no look,
-aims at nothing and keeps nothing, and what reaches it may be read as each source's share of its sky times that source's
-amount, the inverse square's form. The gunner reads from the cannon, and one read of the arc cannot sort which did what. Pool is clean
-because so little is written between contacts; a flight is written the whole way.
+ball's spin, and the arc is what they wrote. The ball does not read (R1679): it turns no look, aims at nothing and
+keeps nothing. The pull at its place is a read of a payload (R1632), each source's share of the sky there times that
+source's amount, the inverse square's form. The gunner reads from the cannon, and one read of the arc cannot sort which
+did what. Pool is clean because so little is written between contacts; a flight is written the whole way.
 
 So Tom's guess is right in this sense: the pair's corner of §3 is the reader's form of Euler's identity held between two
 systems. It says where a rest can be. Whether the exchange gets there is still §5–§7's question.
@@ -299,11 +308,11 @@ counts); the sorting into a shared product, an owned ratio and the Möbius freed
 ## 11. Facings round a loop, and among many
 
 Two plans took up the loop of three and the many (TLP and MNY, predictions first, exact at 50 digits or in fractions;
-the heat seeded).
+the scatter seeded).
 
-**Each thing has its own facing**, a frame it reads directions in. Between two things, the turn from one's frame to
-the other's is read from the two mutual directions alone: in the plane ρ = −z_ij/z_ji, the distance cancelling and so
-does every other thing. That turn is owned by neither reading; it is the pair's, read from both.
+**Each thing has its own facing**, a frame that directions are read in at its place. Between two things, the turn from
+one's frame to the other's is read from the two mutual directions alone: in the plane ρ = −z_ij/z_ji, the distance
+cancelling and so does every other thing. That turn is owned by neither reading; it is the pair's, read from both.
 
 **In the plane the loop closes.** Round a triangle the three turns multiply to exactly 1, in three private frames, and
 the three things' own readings of the angle each sees multiply to exactly −1: Euler's −1 is the triangle's angle sum
@@ -324,12 +333,12 @@ an exchange of turns can remove, and a part made of the loops' leftovers, E − 
 A mutual rule on any graph keeps every leftover, removes the rest, and stops, at the rate the graph's Laplacian sets. A
 one-way ring cannot stop: its frames turn α·S/N a round for ever.
 
-**The heat grows with the many.** With the Cauchy heat on every read, a chain's gaps stay Cauchy, centred where the
-noiseless chain rests, their half-width γ·Σ_k |row of M^k·B|, the stable law passed through the linear rule. The pair
-keeps exactly one read's width (for shares up to 1). A chain does not: its gaps are 2.7 to 12.6 reads wide, narrowest at
-the ends, widest in the middle, wider as the chain grows. Each gap is spread by every read in the chain, passed along it.
-(B1 was killed by my tolerance: I asked the medians for 0.02γ against a sampling error of up to 0.06γ. Run 2's B1′, at
-four standard errors, was not.)
+**The scatter grows with the many.** With §7's Cauchy scatter laid on every reading, a chain's gaps stay Cauchy,
+centred where the noiseless chain rests, their half-width γ·Σ_k |row of M^k·B|, the stable law passed through the
+linear rule. The pair keeps exactly one draw's width (for shares adding to 1 or less). A chain does not: its gaps are
+2.7 to 12.6 draws wide, narrowest at the ends, widest in the middle, wider as the chain grows. Each gap is spread by
+every draw in the chain, passed along it. (B1 was killed by my tolerance: I asked the medians for 0.02γ against a
+sampling error of up to 0.06γ. Run 2's B1′, at four standard errors, was not.)
 
 The theorem underneath is Gauss–Bonnet, and it sorts the same way. As usually stated it holds the region whole, its
 curvature added up over the area equal to what the boundary falls short of straight, a total from no standpoint (the
@@ -340,10 +349,11 @@ it does need the edges taken in order, so a loop is reads held together across s
 kept. Essay 13 §4 has it for a direction carried round a loop.
 
 So the loop that §8 doubted does what curvature lets it. Where no size enters, the exchange of facings settles, as the
-pair's did. Where one does, the loop keeps a leftover that belongs to no thing: a mutual exchange stops short of agreeing,
-and a one-way exchange turns for ever. Among many, each thing's own facing is the part a rule can settle; the leftovers
-and the heat are not, and the heat grows with the number reading each other. The sorting (R1071): the turn on an edge is two reads, each facing its thing's own write, a loop's leftover the world's curvature,
-which a read meets and a size sets.
+pair's did. Where one does, the loop keeps a leftover that belongs to no thing: a mutual exchange stops short of
+agreeing, and a one-way exchange turns for ever. Among many, each thing's own facing is the part a rule can settle; the
+leftovers and the scatter are not, and the scatter grows with the number reading each other. The sorting (R1071): the
+turn on an edge is two reads, each facing its thing's own write, a loop's leftover the world's curvature, which a read
+meets and a size sets.
 
 ## 12. What it leaves
 
@@ -354,14 +364,15 @@ The doubt was right. Taken together:
   weighted version of it.
 - **Whether there is an answer is not the geometry's.** It depends on how each thing writes (shares or strides, in
   levels or amounts), on timing (together, in turn, late), and on the size of a step against a distance. None of those
-  is in a read, and by R1065 each belongs to the thing that writes.
-- **When there is an answer, the heat keeps it a heat.** With Cauchy reads the exchange collapses to a law of where the
-  pair wanders, as wide as one read, never narrower.
+  is in a read, and by R1065 each belongs to the thing.
+- **When there is an answer and the readings scatter, the answer scatters too.** With readings drawn from a Cauchy, a
+  paint chosen for the test, the exchange collapses to a law of where the pair wanders, as wide as one draw, never
+  narrower.
 - **When there is no law, there is no collapse,** only steps, each finite.
 
 So I would restate Tom's sentence. Geometric laws collapse the infinite exchange into a single conclusion where the
-writes are small, timely and in proportion. The conclusion is then the corner, held as a heat. Otherwise the exchange
-cycles, drifts or wanders, and no read can tell a thing which case it is in.
+writes are small, timely and in proportion. The conclusion is then the corner, or, where the readings scatter, a spread
+about it. Otherwise the exchange cycles, drifts or wanders, and no read tells which case it is.
 
 ## 13. What is classical and what is ours
 
@@ -377,8 +388,8 @@ None of it is a new result. But, as Tom put it, "Classical gives the tools, not 
 or how they combine." Each tool above is proved and used in its own field. What is ours is what they mean here and how
 they combine: the sorting.
 - the readings and the corner as the geometry's;
-- the rule, the stride and the timing as each thing's own writes;
-- the heat as what keeps the conclusion a distribution;
+- the rule, the stride and the timing as each thing's own;
+- the scatter, a paint, as what makes the conclusion a distribution;
 - the infinity as the dual hemispherical vantage's;
 - the shared product, the owned ratio and the Möbius freedom as one account of many systems reading each other, with
   Euler's −1 as the place a fair exchange rests.
@@ -393,8 +404,9 @@ they combine: the sorting.
 - **Steps from reads alone.** Can a thing keep its steps short against a distance it cannot read, for example by
   stepping in proportion to how fast its reading changes, which is τ, the time to contact (essay 6 §2)? Lee's τ̇ ≥ −½
   says something like that already for one thing approaching another.
-- **The heat in the many.** Answered in §11 (MNY): no; a chain's gaps are 2.7 to 12.6 reads wide and widen with N.
-  Left: whether a rule can be chosen that keeps one read's width among many, and at what cost.
+- **The scatter in the many.** Answered in §11 (MNY): a chain does not keep one draw's width; its gaps are 2.7 to 12.6
+  draws wide and widen with N. Left: whether a rule can be chosen that keeps one draw's width among many, and at what
+  cost.
 
 Each of these should be a plan with its predictions first, before anything here is carried into *Reads and Writes*.
 

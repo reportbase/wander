@@ -17,10 +17,10 @@ places carry by their weights. The weighting is a read: it looks from one place 
 and the rules that turn words into the vectors it compares, are writes: they were made, they are kept, and they are what
 training changed.
 
-The series has two acts for this. A read is continuous and unmoved by scaling; a write is discrete and has a size
-(R896, R1039). The question here is what happens when the read the series has studied, the single hemispherical vantage
-(SHV, one standpoint facing one way), is put where attention's read is, and what a trained model's own read looks like
-when it is measured without training anything.
+The series has two acts for this. A read is one act on a continuous map, unmoved by scaling; a write is discrete and
+has a size (R896, R1039, R1707). The question here is what happens when the read the series has studied, the single
+hemispherical vantage (SHV, one standpoint facing one way), is put where attention's read is, and what a trained
+model's own read looks like when it is measured without training anything.
 
 The short answer, from five tests: the read given by the geometry needs no training and is unmoved by sizes; in many
 dimensions almost every key lies at its horizon; on language, the given read lost; a language model reads a record of
@@ -76,9 +76,11 @@ learned attention in general.
 
 ## 3. Many dimensions: every key at the horizon
 
-The series' Cauchy keeps half its heat inside the corner, where the slope is 1. That is the plane's fact. NAT counted it
-exactly in more dimensions: directions spread evenly over the front hemisphere of n dimensions, the share with slope at
-most 1.
+The series' Cauchy keeps half its heat inside the corner, where the slope is 1. With more directions across, each pair
+of readings still does, its corner at its median in any number of dimensions (R225). What is the plane's alone is that
+one against all the rest taken together does. NAT counted that exactly in more dimensions: directions spread evenly
+over the front hemisphere of n dimensions, the share whose slope, the whole reach across against the reach along the
+look, is at most 1.
 
 | n | 2 | 3 | 4 | 8 | 16 | 32 | 64 |
 |---|---|---|---|---|---|---|---|
@@ -92,9 +94,10 @@ horizon, nearly square to the look.
 
 That is what the transformer's designers corrected for. The cosine between two random directions in n dimensions has
 spread exactly 1/√n; softmax's logits are divided by √d (Vaswani et al. 2017) so that they do not shrink toward zero as
-the dimension grows. Read in the series' terms, the 1/√d is the high-dimensional way's correction for every key lying at
-its horizon. This part is classical, the concentration of measure; the sorting is ours: the corner at the median of a
-read is the plane's alone, and the read's heat gives the front a structure only in few dimensions.
+the dimension grows. Read in the series' terms, the 1/√d is the high-dimensional way's correction for every key lying
+at its horizon. This part is classical, the concentration of measure; the sorting is ours: a corner that is also the
+median, for one against all the rest together, is the plane's alone, and the heat taken by that one slope gives the
+front a structure only in few dimensions, while each pair of readings keeps its own corner in any number.
 
 ## 4. When the read met language
 
@@ -218,10 +221,11 @@ Tegmark 2017, from memory); attention biased toward near positions (sliding wind
 attention sink (Xiao et al. 2023). The Cauchy's heat and its corner are the series' earlier results (R700, R728).
 
 Ours: the sorting. The weighting is the read and the embeddings, keys, values and weights the writes; the given read
-needs no parameter and is unmoved by size; in many dimensions the read's front loses its structure, and the 1/√d is the
-correction for keys at the horizon; softmax has no facing, as the DHV's form, and a trained model builds one from its
-own zero; a language model reads a record of human writes, which nature's reads do not resemble. None of this is
-claimed as new about AI. It is the series' account of what attention is doing, checked where it could fail.
+needs no parameter and is unmoved by size; in many dimensions the front, taken by the one slope off the look, loses its
+structure, and the 1/√d is the correction for keys at the horizon; softmax has no facing, as the DHV's form, and a
+trained model builds one from its own zero; a language model reads a record of human writes, which nature's reads do
+not resemble. None of this is claimed as new about AI. It is the series' account of what attention is doing, checked
+where it could fail.
 
 ## 10. What it changes
 

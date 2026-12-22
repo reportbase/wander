@@ -126,8 +126,8 @@ Then the eye was scaled down by 2⁻²⁰, a millionth, standing among things a 
 same counts to within 4%: the view a millionth deep is the same view.
 
 So scales without end, both ways, cost a fixed amount, set by the grain and the share law, and not by how many scales
-there are. That is the Cauchy's tail doing what it does in every essay of this series: it gives each far stretch the same
-share as the last one in and the next one out, so an endless run of them has a finite total.
+there are. That is the Cauchy's tail doing what it does in every essay of this series: each doubling farther out gets a
+smaller share than the one before it, soon close to half as much, so an endless run of them has a finite total.
 
 ## 6. Nearness and distance cost the place, not the read
 
@@ -247,11 +247,14 @@ needs no list once places change with time.
   only the sets of velocity components are kept (runs 19, 19b). One dimension was special.
 
 So interaction alone is not where a read from T stops. A law in T is: where there is one, the read needs no list; where
-there is none, the state to keep spreads to everything that has touched, and each thing has to carry its own. On the page
-that state would be a stored list; in the world there is no list, only the things, each carrying its own state, which the
-read meets as paint (R950, R951). The state each thing carries is its own write, made from its own read of what reaches it (R1065). A stone reads differently from an observer, with no look to turn and nothing kept (R1088; R1632: a read of a payload). And no state is written without a read before it: each write is some read recorded, faceless once written, there for the next read to focus within (R1316, R1317, R1319). Classical geometry agrees with the read wherever both apply, since they share the
-geometry; the runs matched it to the digit. The dual hemispherical vantage is the idealization that holds the whole at once, from no
-standpoint; a read always has one.
+there is none, the state to keep spreads to everything that has touched, and each thing has to carry its own. On the
+page that state would be a stored list; in the world there is no list, only the things, each carrying its own state,
+which the read meets as paint (R950, R951). The state each thing carries is a write (R1065), and no thing reads
+(R1679): at a stone there is no look to turn and nothing kept (R1088), and what reaches it is a payload, read at the
+place it stands (R1632). And no state is written without a read before it: each write is some read recorded, faceless
+once written, there for the next read to focus within (R1316, R1317, R1319). In every one of these runs classical
+geometry and the read agreed, to the digit; that was found, run by run, and is not owed (R1710). The dual hemispherical
+vantage is the idealization that holds the whole at once, from no standpoint; a read always has one.
 
 ## 11. A view that holds still while the look moves
 

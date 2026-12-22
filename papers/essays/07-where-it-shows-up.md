@@ -12,12 +12,11 @@ square pixels, a sky seen from a moving ship. Each field found the same thing fo
 show one requirement and one freedom. The requirement is that whatever is drawn with two axes must be drawn with both at
 one length, or the turn is lost. The freedom is the size, which every one of them leaves to be fixed some other way.
 
-The third essay already took three cases from data: LIGO's two detectors, the quasar dipole, and photons arriving one at a
-time. Those sorted heat from paint. The cases here are older and more familiar, and they sort something else:
-what the one-length circle, the dual hemispherical vantage's drawing of the thumb's pointing, looks like once it is drawn on a page, a shore
-or a chart, where a second axis exists and can be stretched.
-
-*Erratum, 18 December 2026.* The first of those cases is a ratio, not a direction. LIGO's two detectors are two instruments, each had alone: buckets, not h and v (R1692). Their ratio carries the turn's numbers because the ratio of two independent channels of equal spread is a Cauchy, as the ratio of two normals is; it shows the law, not a direction. The direction read as h and v itself is a galaxy's shape, e₁ against e₂ (ISO), and ground motion, north against east (SMN); see the physics paper §9 and `plans/ligo-audit.md`.
+The third essay already took its cases from data: the shapes of distant galaxies, the quasar dipole, photons arriving
+one at a time, and the ratio of LIGO's two detectors, which is of two buckets and no direction (R1692). Those sorted
+heat from paint. The cases here are older and more familiar, and they sort something else: what the one-length circle,
+the dual hemispherical vantage's drawing of the thumb's pointing, looks like once it is drawn on a page, a shore or a
+chart, where a second axis exists and can be stretched.
 
 ---
 
@@ -334,14 +333,16 @@ be seen in a photograph (Penrose 1959; Terrell 1959).
 
 which scales each photon's energy and the rate at which photons arrive.
 
-The first is a map of directions, carrying their heat. The third essay showed that Möbius maps carry the Cauchy's family onto itself, moving
-only its point, and here they do.
+The first is a map of directions: it moves the places where the stars lie, and the heat a read lays over its
+directions stays where it was (*Reads and Writes* §8, "A moving sky"). The third essay showed that Möbius maps carry
+the Cauchy's family onto itself, moving only its point, and here they do.
 - A sky uniform in the stars' own frame is seen from the moving frame as the spherical Cauchy, with density
   (1 − β²)/(4π(1 − β cos θ′)²) (Kato and McCullagh 2020). Its parameter is ρ = tanh(η/2). With one dimension fewer it is
   the wrapped Cauchy with the same ρ. On the circle that law is also where a random walk from the standpoint lands, its
   mean ρ; on the sphere those two come apart, and the boosted sky is the Möbius law alone, its mean cosine
   coth η − η/sinh² η (the second essay, section 9).
-- That density is D²/4π. The Doppler factor squared is the crowding of directions, their heat, toward the motion.
+- That density is D²/4π. The Doppler factor squared is the crowding of the stars' places toward the motion, on a heat
+  that has not moved.
 - No law on the sky is unchanged by a boost: the even sky is the one unchanged by turns, and a boost carries it to
   another member of its family. On the stereographic chart the even sky itself is (1/π)·dA/(1 + |z|²)², not the plane's
   two-dimensional Cauchy (that one is half the sky on a flat screen, the cos³ of essay 17); the chart is a Cauchy only for
@@ -351,9 +352,10 @@ only its point, and here they do.
   fixed by three points (Penrose and Rindler 1984).
 
 The second is a weighting of the payload along each direction, and it moves no direction.
-- An isotropic sky's intensity brightens ahead by D⁴ (Rybicki and Lightman 1979). Of that, D² is the directions'
-  crowding, and D² is the payload: energy and arrival rate, D each. The D⁴ is standard. The split into two squares, one
-  for the heat of directions and one for payload, is these essays' reading.
+- An isotropic sky's intensity brightens ahead by D⁴ (Rybicki and Lightman 1979). Of that, D² is the crowding of the
+  places, and D² is what each place carries: energy and arrival rate, D each. The D⁴ is standard. The split into two
+  squares, one for where the paint lies and one for what it carries, both of them the paint's, is these essays'
+  reading.
 
 **Reading one's own speed from directions alone.** Lay each direction on the axis ξ = −ln tan(θ/2), the quantity particle
 physicists call pseudorapidity. On that axis aberration is a shift by η exactly: every star slides the same distance. A sky

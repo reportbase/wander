@@ -109,8 +109,9 @@ record, a thing.
 sides, and carry a different weight, the sum share's, not the turn's (FWD, ISO; ISO's shuffle reproduces Arnold and
 Brockett 1992). Telling the two apart in data is a measurement, and the series has made it.
 
-**Not a facing, as a separate object.** What the series long called a facing is the relation space itself (R1679). The
-word stays only where the double vantage names its quarter turn (R1637).
+**Not one facing.** A facing is a member, and the relation space is every way its facings stand relative to each other,
+not any one of them (R1679, R1733). One facing alone, full or empty, measures a quarter turn, π/2, the double vantage's
+name for it (R1637).
 
 ## 5. Relation space and things
 
@@ -165,4 +166,11 @@ completion and things kept apart as the writes it leaves. That is a reading, not
 ("Near and far") and 42 (§7) tell parts of the same story. Demos: `ring.html` (a ring of slopes), `two-points.html` (two
 points, turned), `one-read.html` (one turn, one read).
 
-*Note, 20 December 2026 (R1701, R1702; Tom: "nothing  picks a point, they are just facing and  their capacity forces a selected point.", then "it's still unclear the order, it all seems to come to together as a package", then "update the papers and essays"): where this essay takes a point and picks another, read it as the outcome, never an act. Nothing picks: a thing faces, which gives the relation space its orientation, and the read's finite capacity forces a selected point, since K slots need edges and the first is the corner; which slot is kept is the play's. "The thumb" stays, as a metaphor for what the capacity forces. The capacity, the thumb and the density map come as one package, each implying the others, none first; the cycle repeating makes the map the Cauchy, still a premise (R1686). No number changes (R1698); *Reads and Writes* §3 has the account. Body unchanged.*
+*Note, 20 December 2026 (R1701, R1702; Tom: "nothing picks a point, they are just facing and their capacity forces a
+selected point.", then "it's still unclear the order, it all seems to come to together as a package", then "update the
+papers and essays"): where this essay takes a point and picks another, read it as the outcome, never an act. Nothing
+picks: a thing faces, which gives the relation space its orientation, and the read's finite capacity forces a selected
+point, since K slots need edges and the first is the corner; which slot is kept is the play's. "The thumb" stays, as a
+metaphor for what the capacity forces. The capacity, the thumb and the density map come as one package, each implying
+the others, none first; the cycle repeating makes the map the Cauchy, still a premise (R1686). No number changes
+(R1698); *Reads and Writes* §3 has the account.*

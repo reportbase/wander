@@ -18,12 +18,12 @@ there is more than one way to make one.
 
 ## 1. Two points, and what each does
 
-*Reads and Writes* §0 starts the geometry with two points: take any point, and from it pick another (R1157). The compass
-is that start in steel and graphite. The point taken is the **pivot**, the needle. The point picked is the centre of the **sweep**, the
-pencil. The spread between them is the **thumb**, H, the one length the read holds (R1154, R1170: the thumb is the
-hypotenuse, the distance to what is picked). §0 ends by taking the picked point as the next point taken (its step 16):
-the needle lifted and set down where the pencil stood. That is §8's chain of needles, and it is how a compass draws
-anything that is not round.
+*Reads and Writes* §0 starts the geometry with two points: take any point, and from it pick another (R1157). The
+compass is that start in steel and graphite. The point taken is the **pivot**, the needle. The point picked is the
+centre of the **sweep**, the pencil. The spread between them is the **thumb**, a reference and no length the read
+holds; H is a writer's name for it as a length (R1633; R1154, R1170: the thumb is the hypotenuse, the distance to what
+is picked). §0 ends by taking the picked point as the next point taken (its step 16): the needle lifted and set down
+where the pencil stood. That is §8's chain of needles, and it is how a compass draws anything that is not round.
 
 The two points do opposite work (R1324). The pivot stays put through a sweep, carries no distance, and is where the read
 stands. A new pivot is parallax: it places things, and it needs the earlier look kept in a write. The pick, the sweep's centre, sets the
@@ -56,10 +56,12 @@ which no count reaches and no read computes (R807, R1524), where a write is disc
 
 What has no face is what the two ends leave together: s × (1/s) = 1, Ω × 1/Ω = 1, both facings at once, no facing, the
 discrete value of one thumb (R1033, R1042). Both identities hold whatever s is and whatever the total is, so the
-thumb's true value is had though no read holds π/2; the facing cancels and nothing performs it (R1592). **That
-faceless 1 is the write.** In Tom's words (R1323): *the trace and the
-pivot are the read of the write's thumb.* The spread of the compass, set and kept, is the write. Read, it parts into a
-needle and a pencil, and their product hands back the spread it read. The thumb is never Ω; Ω is the sweep's total, π/2, had only with the vertical, the DHV's and never the read's (R1524, R1591).
+thumb's true value is had though no read holds π/2; the facing cancels and nothing performs it (R1592). **That faceless
+1 is the thumb's, and the thumb is a reference, not a write** (R1639). In Tom's words (R1323): *the trace and the pivot
+are the read of the write's thumb.* The write is a spread carried: the needle lifted and set down again a counted link
+away, which scaling the drawing moves. Read, the spread parts into a needle and a pencil, and their product hands back
+the spread it read. The thumb is never Ω; Ω is the sweep's total, π/2, had only with the vertical, the DHV's and never
+the read's (R1524, R1591).
 
 ## 3. Same spread, a new arc
 
@@ -158,9 +160,9 @@ keeps nothing (R652) and composes only within it. The joins of facings are the D
 So the drawn circle is a synthesis: the arcs joined into a round. The paper holds it, every facing at once, and it is then
 read one facing at a time.
 
-A geometric law is a synthesis too. w(s)·w(1/s) = −1 holds every slope at once, where a read holds one: a read is one
-member of the law and never holds it. The law needs no memory of steps taken (§1 of the paper, "A law needs no memory"),
-but it is held when it is stated.
+A geometric law is a synthesis too. w(s)·w(1/s) = −1 is stated for every slope at once. A read has every slope at once
+too: it is the whole density map, not one slope of it (R1540, R1584). What parts them is keeping. A read is one act and
+keeps nothing, while the law, which needs no memory of steps taken, is held once it is stated.
 
 ## 8. Ways of synthesis
 
@@ -201,7 +203,7 @@ the landings drift from the start, the share within one round's height falling a
 Writes* §9). Stop thinking of the round and think of an irregular shape, a coastline. A draughtsman does not draw it
 with one needle; they step a pair of dividers along it. Put the needle on a point of the outline, swing, and where the
 pencil meets the outline again, put the needle down there. Then swing again.
-- **The swing is the read.** It is continuous, it has a face, and scaling the drawing moves nothing in it.
+- **The swing is the read.** Its map is continuous, it has a face, and scaling the drawing moves nothing in it.
 - **The stretch from one needle to the next is the write.** It has a size, so scaling moves it. In itself it is 1, the
   faceless 1 of §2, now one for each link. Nothing multiplies it by Ω and then by 1/Ω; those two say where the next
   needle is, as limits. Every link is told by a slope and its reciprocal, s and 1/s.
@@ -320,11 +322,10 @@ Is the universe continuous or discrete? The question is about the whole, and the
 depends on the way it is held (Tom, R1334, read by R1346 as the way rather than who holds it).
 - **Held by a page**, the paper at the limit (R808), it is continuous: a count completed, the number line whole, π and e.
   The page's marks as actually made are discrete writes; the continuity is the limit's, not the ink's.
-- **Held by a read–write cycle**, it is discrete in what is written and continuous in each read, the two alternating and
-  never whole at once.
-- **No read can decide between them.** Past the corner a continuous read cannot tell discrete writes from a continuum:
-  the ripple is about 2e^(−2πH), four parts in a thousand at one thumb (CDW). And any test of the question is itself a
-  read.
+- **Held by a read–write cycle**, it is discrete in its acts: each write is discrete, and each read is one act, a ring
+  of K places on a continuous map (R1707). The two alternate, and the world is never held whole at once.
+- **No read can decide between them.** Past the corner a read cannot tell discrete writes from a continuum: the ripple
+  is about 2e^(−2πH), four parts in a thousand at one thumb (CDW). And any test of the question is itself a read.
 
 This is a reading, and a consequence of the central hypothesis where the whole is held as the cycle holds it. It is not a claim about the
 world (R645, R900). Whether the world is discrete is physics' question, settled by measurement, not by this sorting.
@@ -341,7 +342,7 @@ other clocks, other syntheses; the completed time t of the page is the one held 
 
 The compass makes the whole of this essay visible.
 - The needle points and the pencil walks: both ends are the read's, Ω and 1/Ω, and the spread they leave together, the
-  faceless 1, is the write.
+  faceless 1, is the thumb's. The write is that spread carried to the next needle.
 - The same spread draws only the round, arc after arc. A shape that is not round takes the spread changed, which the
   needle cannot see, so it takes another needle, and the baseline between the needles is the new thumb.
 - A fold takes needles inside it; from outside, only the convex hull.
@@ -382,4 +383,11 @@ standpoint*; 33, *One stage, three plays* (a pull is not a look but a read of a 
 *Demos: `two-points.html` (the pivot and the sweep, facings 1, 2 and 4); `levels.html` (a perturbed circle across the
 levels); `pool.html` (contact on h + v = 1); `one-read.html` (one turn, one read).*
 
-*Note, 20 December 2026 (R1701, R1702; Tom: "nothing  picks a point, they are just facing and  their capacity forces a selected point.", then "it's still unclear the order, it all seems to come to together as a package", then "update the papers and essays"): where this essay takes a point and picks another, read it as the outcome, never an act. Nothing picks: a thing faces, which gives the relation space its orientation, and the read's finite capacity forces a selected point, since K slots need edges and the first is the corner; which slot is kept is the play's. "The thumb" stays, as a metaphor for what the capacity forces. The capacity, the thumb and the density map come as one package, each implying the others, none first; the cycle repeating makes the map the Cauchy, still a premise (R1686). No number changes (R1698); *Reads and Writes* §3 has the account. Body unchanged.*
+*Note, 20 December 2026 (R1701, R1702; Tom: "nothing picks a point, they are just facing and their capacity forces a
+selected point.", then "it's still unclear the order, it all seems to come to together as a package", then "update the
+papers and essays"): where this essay takes a point and picks another, read it as the outcome, never an act. Nothing
+picks: a thing faces, which gives the relation space its orientation, and the read's finite capacity forces a selected
+point, since K slots need edges and the first is the corner; which slot is kept is the play's. "The thumb" stays, as a
+metaphor for what the capacity forces. The capacity, the thumb and the density map come as one package, each implying
+the others, none first; the cycle repeating makes the map the Cauchy, still a premise (R1686). No number changes
+(R1698); *Reads and Writes* §3 has the account.*

@@ -68,14 +68,16 @@ A geometry can be tidy and say nothing about the world. The test is whether the 
 physics already has, on data it did not choose, with its predictions written before the data were opened. These are the
 cases that did.
 
-**A direction taken from two parts** (FWD, ISO). The ratio of two independent normal parts is Cauchy, a textbook result;
-the SHV says the turn needs only that the pair be even over its facings, normal or not. On LIGO's two detectors the
-ratio's quartiles came within 0.6% of the turn's, with the curvature per ln s predicted at −½ and found at −0.49 and
-−0.47. On about three million KiDS galaxies the quartiles again came within 0.6%. Shuffling each galaxy's two parts, to
-make them independent while keeping each, moved the law 4–6% toward the sum share's, the law of a split of two totals, as predicted. The turn went with
-isotropy, not normality: Arnold and Brockett's theorem of 1992, found again from a standpoint.
-
-*Erratum, 18 December 2026.* The LIGO half of this is a ratio of two detectors, not a direction from two parts. LIGO's two detectors are two instruments, each had alone: buckets, not h and v (R1692). Their ratio carries the turn's numbers because the ratio of two independent channels of equal spread is a Cauchy, as the ratio of two normals is; it shows the law, not a direction. The direction read as h and v itself is a galaxy's shape, e₁ against e₂ (ISO), and ground motion, north against east (SMN); see the physics paper §9 and `plans/ligo-audit.md`.
+**A direction taken from two parts** (ISO, FWD). The ratio of two independent normal parts is Cauchy, a textbook
+result; the SHV says the turn needs only that the pair be even over its facings, normal or not. A galaxy's shape has
+two parts, e₁ and e₂, and their ratio is a direction, h and v itself. On about three million KiDS galaxies the ratio's
+quartiles came within 0.6% of the turn's. Shuffling each galaxy's two parts, to make them independent while keeping
+each, moved the law 4–6% toward the sum share's, the law of a split of two totals, as predicted. The turn went with
+isotropy, not normality: Arnold and Brockett's theorem of 1992, found again from a standpoint. Ground motion, north
+against east, is a direction of the same kind (SMN). The ratio of LIGO's two detectors is not one. They are two
+instruments, each had alone: buckets, not h and v (R1692). Their ratio follows the law all the same, because the ratio
+of two independent normal channels of equal spread does: its quartiles came within 0.6% of the turn's too, with the
+curvature per ln s predicted at −½ and found at −0.49 and −0.47 (FWD; the physics paper §9, `plans/ligo-audit.md`).
 
 **Widths that add** (VGT). A spectral line broadened by collisions is a Lorentzian whose width is linear in pressure. The
 SHV reads this as the stage's one property that matters here: it is the one fair weight closed under adding scales, so
@@ -127,9 +129,10 @@ tick is the same. It is the textbook impulse got by SHV arithmetic, as POL found
 
 Read together, these say the thing the thesis needs said: **the SHV gets the DHV's numbers**, in particle physics,
 astronomy, spectroscopy, geodesy and dynamics, on published measurements, with every prediction written first and every
-kill kept. In three of them (FWD and ISO, VGT, GRH) the same law turned up in three roles on four unrelated instruments:
-as the law of a direction taken from two parts, as the profile whose widths add, and as the kernel that carries a pull
-across a height. The DHV has three formulas there; the SHV reads one law in three roles.
+kill kept. In three of them (FWD and ISO, VGT, GRH) the same law turned up in three roles on four unrelated
+instruments: as the law of a direction taken from two parts (and of a ratio of two like channels), as the profile whose
+widths add, and as the kernel that carries a pull across a height. The DHV has three formulas there; the SHV reads one
+law in three roles.
 
 ---
 
@@ -139,8 +142,8 @@ The cases above share more than arithmetic. The physics paper's central reading 
 *stage*, the same baseline under a look, a pull and a measurement, and what differs between them is the *paint*, the
 play laid on it.
 - **A look** lays the stage over directions, and the paint is coloured light.
-- **A pull** stands on the same stage (GRH's kernel is it, laid on a plane), and the paint is mass. A pull is not a look;
-  it is a *take*, with no facing (R1173).
+- **A pull** stands on the same stage (GRH's kernel is it, laid on a plane), and the paint is mass. A pull is not a
+  look; it is a read of a payload whose faces cancel, both hemispheres summed at a place (R1632).
 - **A measurement** in quantum mechanics stands on it too: Born's weight is the stage's heat at one slope, and the paint
   is the arriving state, met only as ρ (R1557, R1558).
 
@@ -158,9 +161,10 @@ separate trick for each field. It has one stage, read from one standpoint, and t
 ## 4. Where the roads part
 
 With the numbers reproduced, R1606 turned the question round: "we seem to now be looking for difference, not
-similarities." The physics paper's §13 maps where the two vantages part, by what each needs (a total, π, a V, a record),
-and the series is on the SHV's side (R1625): with the numbers expected to agree, the argument is in what each road
-needs. Every seam found so far is one of two kinds, and the third is empty.
+similarities." The physics paper's §13 maps where the two vantages part, by what each needs (a total, π, a V, a
+record), and the series is on the SHV's side (R1625): the numbers have agreed so far, case by case, though nothing says
+they must (R1710), so the argument is in what each road needs. Every seam found so far is one of two kinds, and the
+third is empty.
 
 **Needs (N): the same number by another structure.** The DHV states a share as a fraction of the whole and needs the
 whole declared; the read has the heat and the identities (s × 1/s = 1) whatever the total. The DHV adds angles and calls
@@ -204,7 +208,7 @@ its default tools: what they cost, what they declare, and where they answer wors
 - *It pays a transcendental at every point.* The angle flattens the weight by making its coordinate an inverse-trigonometric function of the slope, transcendental at every nonzero rational slope (Lindemann–Weierstrass; home, s = 0, the one exception; R1619); a share needs the
   whole declared; a boost adds a logarithm where slopes multiply rationally (HYP).
 - *It declares without naming.* Trigonometry rests on V = H (R1577); gravity's Green's function holds the whole sphere
-  from no standpoint, with 4π built in, where each face reads its own hemisphere (SHF).
+  from no standpoint, with 4π built in, where the read through each face holds its own hemisphere (SHF).
 - *It merges stage and play.* General relativity makes the geometry the gravitational field, and spin-½'s half angle is
   given as the particle's rather than the stage's layout (R1626). The numbers agree; this one is a reading.
 
@@ -268,18 +272,19 @@ Go back to the road sign. A slope of 12% is everything the road needs. The angle
 known step with a known price: draw the unit circle, which means declaring V = H, and π comes with it.
 
 The physics paper's best ideas, gathered, say the same of a great deal of physics. A standpoint's slopes, turned by
-tangent addition, exchanged at the corner and weighted by the heat 1/(1 + s²), get the textbook's numbers in fields that
-have nothing else in common, on measured data, with π entering only where a total or a V is declared, and the declaration
-named. That is the thesis, and the physics supports it as a reproduction. Where the two vantages part, they part by what
-each needs, never by the numbers they give to the same question. That map of needs is what the SHV adds to the record so
-far. The two vantages are very different, and that they largely accomplish the same thing is, in Tom's word,
-remarkable (R1615). It has a reason: both describe one turn in two charts, the angle and the slope, with one even weight,
-so every number a measurement can see is shared, and they part only where a number depends on the chart or on a whole
-completed. So the agreement is expected, and it is a statement about the mathematics, not about the universe: the two
-share the physics and its premises, which are put in, and a number reached both ways is not confirmed twice. What they
-offer differently is the conception, the sphere held whole with angles, the mean and π built in, against one hemisphere
-at a time in slopes, with the median and π paid at a declared total (R1652). A new number, if one comes, is the stretch goal, and it will be called new only when a prediction written first
-meets a literature that does not have it.
+tangent addition, exchanged at the corner and weighted by the heat 1/(1 + s²), get the textbook's numbers in fields
+that have nothing else in common, on measured data, with π entering only where a total or a V is declared, and the
+declaration named. That is the thesis, and the physics supports it as a reproduction. Where the two vantages part, they
+have parted so far by what each needs, and not by a number given to the same question. That map of needs is what the
+SHV adds to the record so far. The two vantages are very different, and that they largely accomplish the same thing is,
+in Tom's word, remarkable (R1615). It has a reason: both describe one turn in two charts, the angle and the slope, with
+one even weight, so a number that depends on neither the chart nor a completed whole should come out the same by both.
+That makes agreement the baseline to expect, not something owed: the two are different, need not agree, and each
+agreement is found case by case (R1710). It is a statement about the mathematics, not about the universe: the two share
+the physics and its premises, which are put in, and a number reached both ways is not confirmed twice. What they offer
+differently is the conception, the sphere held whole with angles, the mean and π built in, against one hemisphere at a
+time in slopes, with the median and π paid at a declared total (R1652). A new number, if one comes, is the stretch
+goal, and it will be called new only when a prediction written first meets a literature that does not have it.
 
 ---
 

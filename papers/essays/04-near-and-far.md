@@ -87,20 +87,22 @@ So distance is read in two ways, and they meet at the corner.
 
 - **Inside the corner, distance is read in proportion.** Each step out is the same distance.
 - **Past the corner, it is read in ratios.** Each stretch over which the reading halves, one in two to one in four, one
-  in four to one in eight, holds the same share of the heat. Laid out as counted places, the heat puts the same
-  number in each, and counted in thumbs these stretches are one to two, two to four, four to eight.
+  in four to one in eight, takes the same room on the logarithmic lay, the same number of places counted along it.
+  Counted in thumbs these stretches are one to two, two to four, four to eight. The heat is not shared out so evenly:
+  the same three hold 0.205, 0.139 and 0.077 of it, less each time.
 
 They join without a kink. There is only one such corner built into the relation: the one point the swap of the two parties
 leaves fixed, where v equals h. Past it the far field is plain stretches laid side by side, the reading halving across
 each. They have no corners of their own and nothing nested inside them.
 
-**The crosshairs.** Picture H as a thumb held out at arm's length; in space, two thumbs crossed at a right angle across the
-line of sight, one reading up and one across, both the same H (the fifth essay). Where they cross is the corner: the thing
-there reads one thumb up for one thumb along, v equal to h, and it is drawn one thumb wide. That crossing, with H, lays
-the near field and the far field over the read; the Cauchy of directions has neither (the fifth essay, section 10). The near field is a single thumb, laid evenly: everything nearer than the crossing is read
-in proportion. The far field is read in ratios: a thing one thumb wide reads one in two, then one in four, then one in
-eight, each stretch with as much of the heat as the one before, out toward the horizon. Counted across, as extents, the same stretches
-are two thumbs, four, eight.
+**The crosshairs.** Picture H as a thumb held out at arm's length; in space, two thumbs crossed at a right angle across
+the line of sight, one reading up and one across, both the same H (the fifth essay). Where they cross is the corner:
+the thing there reads one thumb up for one thumb along, v equal to h, and it is drawn one thumb wide. That crossing,
+with H, lays the near field and the far field over the read; the Cauchy of directions has neither (the fifth essay,
+section 10). The near field is a single thumb, laid evenly: everything nearer than the crossing is read in proportion.
+The far field is read in ratios: a thing one thumb wide reads one in two, then one in four, then one in eight, each
+stretch taking as much room on the logarithmic lay as the one before, and holding less of the heat, out toward the
+horizon. Counted across, as extents, the same stretches are two thumbs, four, eight.
 
 **A declaration, not a measurement.** The read knows no V, only its own thumb, and it declares the thumb the median: one
 thumb splits each direction's heat in distance in half, whatever H is. Everything in this section follows from that one
@@ -127,9 +129,9 @@ of 2 minus h/v from home, in units of H, in thumbs. Then the stretch past the co
 up half of the next thumb; from two to four takes a quarter; from four to eight an eighth. The whole far field, out to
 infinity, fits between one thumb and two, H and 2H.
 
-A read holds the same heat either way, the same share over each stretch where the reading halves. Laid by count it
-runs on forever; laid by length it crowds toward a wall at 2H. A read of finite fineness K runs out of what it can tell
-apart at the end of its own range in either case.
+A read holds the same heat either way, less of it over each stretch where the reading halves than over the one before.
+Laid by count it runs on forever; laid by length it crowds toward a wall at 2H. A read of finite fineness K runs out of
+what it can tell apart at the end of its own range in either case.
 
 | drawing of the same heat | measured by | bounded? | corner at |
 |---|---|---|---|
@@ -175,9 +177,13 @@ A read meets three different edges, and they are easily confused.
 
 - **The corner,** where v equals h, lies between the two sides of the reading. Every read finds it, whatever its
   length or its count of places.
-- **The end of its range** is where its count of places runs out, well short of the horizon. A read can reach it, as a
-  floating-point number overflows when its exponent runs out.
-- **The horizon** is the reading's own infinity, where h is zero and v/h has no end. No read reaches it.
+- **The end of its range** is the last finite edge of its places, H·tan((K − 1)π/2K), about 2K/π thumbs out. It falls
+  short of the horizon, and nothing past it is cut away: the last place runs from there to the horizon and holds its
+  1/K of the heat like any other (R1630, R1675). What ends there is only the telling apart of distances. A
+  floating-point number, when its exponent runs out, overflows instead.
+- **The horizon** is the reading's own infinity, where h is zero and v/h has no end. No slope is the horizon. A read
+  holds it all the same, as the far edge of its last place, which K equal steps of the turn land on exactly (R1630,
+  R1736).
 
 The horizon is not the vanishing point. A thing infinitely far straight ahead reads 0: it sits at zero, dead centre. The
 reading's infinity lies at the sides, in what is nearest, at right angles to where you face.
@@ -297,10 +303,11 @@ done to distance. The sphere is the DHV's drawing; the read has the lay.
 
 ## 10. The count is the detail
 
-The forms of the near and far fields are fixed by the geometry: proportion, then ratios, one in two, one in four, one in
-eight (as extents, two thumbs, four, eight). Their *counts* are not. How many places the near field is divided into, and how
-many each stretch where the reading halves gets, is the **detail**, how finely things are drawn. The geometry gives the forms. The detail gives the count. A read holds that
-fineness, K, continuously; laid out as K places it is a count, K addresses.
+The forms of the near and far fields are fixed by the geometry: proportion, then ratios, one in two, one in four, one
+in eight (as extents, two thumbs, four, eight). Their *counts* are not. How many places the near field is divided into,
+and how many each stretch where the reading halves gets, is the **detail**, how finely things are drawn. The geometry
+gives the forms. The detail gives the count. A read holds the forms at that fineness and no finer: K places, a ring of
+them, on a map that is continuous (R1706, R1707). K is a count, K addresses.
 
 A thing that spans n of the read's places can be halved about log₂ n times before its halves are single places, one fewer
 each time it halves. When it spans a single place it is a point. Nothing is requested: the span sets how finely it is
@@ -308,11 +315,12 @@ drawn.
 
 Two clarifications keep this honest.
 
-- **The count is a resolution, not a set of boxes.** A thing between two places is not rounded to either. It is held at the
-  coarser grain, and the grain is a continuous number whose fractional part says how far the finest detail has faded.
-  Rounding to cells is a device of storage, not of reading. (The Cauchy carries such a grain in its own height: seen from
-  height γ, a pattern's ripple of frequency k is kept as e to the power −kγ, each finer ripple fading faster, none cut
-  off.)
+- **The map is continuous and the read is K places on it.** What arrives lands in one of the places, and where in that
+  place it lies is not in the read; only a finer count or another read tells it. A picture drawn from the read can do
+  something softer. It can let the grain be a continuous number whose fractional part says how far the finest detail
+  has faded, so that nothing jumps as a thing comes nearer. That is a device of drawing, not of reading. (The map
+  itself has a grain of the soft kind, in its height: seen from height γ, a pattern's ripple of frequency k is kept as
+  e to the power −kγ, each finer ripple fading faster, none cut off.)
 - **Holding is not telling apart.** Things that share a place arrive there as one payload. Only a finer count or another
   standpoint separates them.
 
@@ -373,8 +381,10 @@ room is the read's. Look at another dot and the split goes with it; scale the bo
 
 ## 12. A fixed count, aimed by H
 
-Call the observer's whole count of places **K**: its fixed capacity to observe, the same whatever it looks at. K comes before
-H. Choosing H, the size of the thumb, does not change K; it splits it.
+Call the observer's whole count of places **K**: its fixed capacity to observe, the same whatever it looks at. K, the
+thumb and the map come together, none of them first (R1702): the places need an edge to begin from, and that is the
+thumb; the thumb is selected only because the places need edges; and places of equal share need the map. Another thumb,
+another H, does not change K; it moves where the K places fall.
 
 Lay the K places of a steady turn along distance. Their boundaries fall at H times the tangent of kπ/2K, for k from 1 to
 K − 1. These are the Cauchy's quantiles with its scale at H.

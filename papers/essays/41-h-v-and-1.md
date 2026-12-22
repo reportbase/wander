@@ -22,10 +22,13 @@ same pieces differently.
 ## 1. Four ways to fill the 1
 
 The cake is the simplest case. The two pieces lie side by side, and their shares add: **h + v = 1**. Call this the
-*chord*. It is the form for parts that stand end to end along one line. Two balls touching: each radius, as a share of the
-distance between centres, adds to 1. A thin lens: the focal length over each distance, 1/u + 1/w = 1/f, is f/u + f/w = 1.
-Two resistors in parallel: each one's share of the current. A head-on collision: the share of energy one ball keeps and the
-share it passes on.
+*chord*. It is the form for parts that stand end to end along one line. Two balls touching: each radius, as a share of
+the distance between centres, adds to 1. A thin lens: the focal length over each distance, 1/u + 1/w = 1/f, is f/u +
+f/w = 1. Two resistors in parallel: each one's share of the current. A head-on collision: the share of energy one ball
+keeps and the share it passes on. The sum alone does not make the two parts a relation space. The cake's pieces are two
+lots of one stuff, and the currents and the energies are amounts held to one total from outside: buckets (R1681). A
+relation space needs parts that are anchored, neither to be had without the other, and different, and that compose by
+the turn (R1689, R1692). The four forms sort how parts stand against a whole, not which pairs are relation spaces.
 
 The carpenter's corner is different. The two sides stand square to each other, and it is their squares that add:
 **h² + v² = 1**. Call this the *arc*. It is the form for parts that are one thing's two legs. A thumb held out and turned:
@@ -77,8 +80,12 @@ These are not four weights. Calculus shows they are one:
 
 In bits (R1644, BIT run 1): K slots of the weight, equal shares of it, carry log₂ K bits by their equality alone, no total needed, and the corner is the first bit, h = v. Laid evenly on the chord, h = j/K, the plainest arrangement of the three pieces, a fraction a slot, they keep all but 0.031 bits, whatever K; on measured directions (LIGO, KiDS) the equal-share slots came within a few ten-thousandths of a bit of log₂ K and the chord's cost its exact 0.03. The arc's arrangement lays the same equal slots by jπ/2K, π at every edge.
 
-And the other way (R1645): a bit picked, 0 or 1, is h and v at their ends, and naming both ends gives back every way h and v share the 1. Two parts against one whole is already a bit's two values with the whole sweep between them, so the bit implies its relation space; the convex hull of {0, 1} and barycentric coordinates on a segment are the classical names for that, and the chord is the same thing in the series' terms. The bit implies the space, not its weight: the heat on it comes
-from the even turn, a premise, and Bayes–Laplace, Jeffreys and the sweep are three weights on the same chord.
+And the other way (R1645): a bit picked, 0 or 1, is h and v at their ends, and naming both ends gives back every way h
+and v share the 1. Two relations against one whole, anchored and different, are already a bit's two values with the
+whole sweep between them, so the bit implies its relation space; the convex hull of {0, 1} and barycentric coordinates
+on a segment are the classical names for that, and the chord is the same thing in the series' terms. The bit implies
+the space, not its weight: the heat on it comes from the even turn, a premise, and Bayes–Laplace, Jeffreys and the
+sweep are three weights on the same chord.
 
 And as a picture (R1646, CBU run 1): the bit's two values are two points, and the chord between them is the read's arrangement, h + v = 1, its middle the corner, the weight dh/(h² + v²) on it. The half circle on the same two points, a right angle at every point of it (Thales), is the arc's arrangement, h² + v² = 1, with the two legs drawn at one length, V = H; an even pace along it gives the same weight on the ratio of the legs, π paid at the total. Which weight the chord carries is still a premise, but CBU states it without an angle: a cut at the corner carrying each half back onto the whole by one smooth rational map, with the exchange of the ends, leaves of all the Cauchys only the standard one. Beyond the Cauchys too: in the variable (1 + is)/(1 − is) the doubling is squaring, so no other law stays put under it (Chin, Jung and Markowsky 2019; checked in CBU run 2). Seen in passing there and checked exactly in a third run, the posit's Pareto is Bayes–Laplace turned by the corner, (1 + s)/(1 − s), tangent addition with slope 1: two of the rival weights are one weight a corner apart, and of the four only the Cauchy is left where it was by that turn.
 
@@ -122,14 +129,16 @@ arrangement changes the cost of the road, not where it ends, and the total is a 
 
 ## 4. The pieces in action
 
-Put together, the package reads like this. Two unit relations and a 1, in four forms decided by how the parts stand. One
-weight on the relation space between them, its derivative rational and the read's, carried between forms by the chain
-rule. One total, π/2, the integral, the same in every chart, a completion with the vertical. The DHV takes the angle and
-pays a transcendental at every point; the SHV keeps the points rational and pays π once.
+Put together, the package reads like this. Two unit relations and a 1, in four forms decided by how the parts stand.
+One weight on the relation space between them, where they make one, its derivative rational and the read's, carried
+between forms by the chain rule. One total, π/2, the integral, the same in every chart, a completion with the vertical.
+The DHV takes the angle and pays a transcendental at every point; the SHV keeps the points rational and pays π once.
 
 Under that package sit a lens, a collision, a moving clock, a quantum state, a polarizer, a pane of glass, a lever, a
-deflected α particle, and the four oldest ways of computing π. No one of these is new. A student meets each of them in a
-different course, in a different year, written in a different chart, and is rarely told they are one weight.
+deflected α particle, and the four oldest ways of computing π. No one of these is new. A student meets each of them in
+a different course, in a different year, written in a different chart, and is rarely told that they are set in the same
+few forms, or that where the two parts are a relation space, as in the quantum state and the polarizer, one weight lies
+on them.
 
 That is the distinction Tom drew: classical does not mean well known. Every piece here is trivial, and every piece has
 been in print for a long time. Barycentric coordinates are Möbius's, from 1827. The rational circle is older than
@@ -182,4 +191,11 @@ centre, a size and a place. The SHV is the read's vantage and the DHV mass's (R1
 
 The full list, with the seams, is the physics paper's §13.4.
 
-*Note, 20 December 2026 (R1701, R1702; Tom: "nothing  picks a point, they are just facing and  their capacity forces a selected point.", then "it's still unclear the order, it all seems to come to together as a package", then "update the papers and essays"): where this essay takes a point and picks another, read it as the outcome, never an act. Nothing picks: a thing faces, which gives the relation space its orientation, and the read's finite capacity forces a selected point, since K slots need edges and the first is the corner; which slot is kept is the play's. "The thumb" stays, as a metaphor for what the capacity forces. The capacity, the thumb and the density map come as one package, each implying the others, none first; the cycle repeating makes the map the Cauchy, still a premise (R1686). No number changes (R1698); *Reads and Writes* §3 has the account. Body unchanged.*
+*Note, 20 December 2026 (R1701, R1702; Tom: "nothing picks a point, they are just facing and their capacity forces a
+selected point.", then "it's still unclear the order, it all seems to come to together as a package", then "update the
+papers and essays"): where this essay takes a point and picks another, read it as the outcome, never an act. Nothing
+picks: a thing faces, which gives the relation space its orientation, and the read's finite capacity forces a selected
+point, since K slots need edges and the first is the corner; which slot is kept is the play's. "The thumb" stays, as a
+metaphor for what the capacity forces. The capacity, the thumb and the density map come as one package, each implying
+the others, none first; the cycle repeating makes the map the Cauchy, still a premise (R1686). No number changes
+(R1698); *Reads and Writes* §3 has the account.*

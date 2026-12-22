@@ -36,9 +36,9 @@ size in it. Nothing behind the look is read; the horizon is where s runs off to 
 goes from home toward a horizon and closes no circle. What a read has is the slope, the exchange s ↔ 1/s, the corner
 s = 1 where the exchange stands still, and the heat 1/(1 + s²) over the readings.
 
-The two agree wherever both apply, since they describe one geometry (R950). The difference is in what each statement
-needs: the dual hemispherical vantage's needs a completed turn or an amount; the single vantage's needs only slopes, and sometimes one
-square root.
+In every theorem below that has both forms, the two agree; that is found theorem by theorem, and is not owed (R950,
+R1710). The difference is in what each statement needs: the dual hemispherical vantage's needs a completed turn or an
+amount; the single vantage's needs only slopes, and sometimes one square root.
 
 ## 2. Three kinds of outcome
 
@@ -67,10 +67,10 @@ There are no lengths left. In shares of the hypotenuse the same fact is
 
   1/(1 + s²) + s²/(1 + s²) = 1,
 
-the heat below a reading and the heat above it filling the whole. At s = 1, the corner, the two shares are equal. What
-the single vantage does not have is the hypotenuse as a length: √(1 + s²) is the one square root a read meets (R793),
-and the corner's share 1/√2 is not a fraction (R814). Exact whole-number triangles, 3, 4, 5 and the rest, are rational
-slopes, s = 4/3 among them, and there the square root is a whole number too.
+the direction's two squared shares filling the whole. At s = 1, the corner, the two shares are equal. What the single
+vantage does not have is the hypotenuse as a length: √(1 + s²) is the one square root a read meets (R793), and the
+corner's share 1/√2 is not a fraction (R814). Exact whole-number triangles, 3, 4, 5 and the rest, are rational slopes,
+s = 4/3 among them, and there the square root is a whole number too.
 
 **Kind: whole.** The circle x² + y² = r² is the same theorem; divided by the thumb it is 1 + s² = (r/x)², and its heat
 is 1/(1 + s²). *Reads and Writes* calls that "the paper in one equation" (R725).

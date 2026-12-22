@@ -71,74 +71,86 @@ This is the whole essay in miniature. There are two acts here, and they are very
 The first act is **reading**. You read directions from where you stand. From two standpoints you have the room's shape
 and every ratio in it, in steps: what *Reads and Writes* calls an **extent**, unmoved when the world is scaled, like a
 reading. Held by two looks at once (two eyes, the step the gap between them) it is still reading: a ratio of the two
-looks' slopes, continuous, with nothing counted in it. Taken as it was here, by one observer stepping, the first look
-has to be kept while the second is taken, and the step is a thing with a size. Reading and placing needed no unit, and
-they gave you everything except one number.
+looks' slopes, a place on a continuous map, with nothing counted in it. Taken as it was here, by one observer stepping,
+the first look has to be kept while the second is taken, and the step is a thing with a size. Reading and placing
+needed no unit, and they gave you everything except one number.
 
-The second act is **writing**. A write is a thing in the world with a size and a mass that other reads can meet: a
-stone, a stride, a mark on a tree, a metre bar. Your stride was one; scaling the world moves it. To say how many metres
-the table is, you must be given an amount from outside your readings: the stride measured once against a rule, which is
+The second act is **writing**. A write here is a thing in the world with a size that other reads can meet: a stone, a
+stride, a mark on a tree, a metre bar. Your stride was one; scaling the world moves it. To say how many metres the
+table is, you must be given an amount from outside your readings: the stride measured once against a rule, which is
 another such thing. The map in metres cost that one number, and nothing your eyes could do would have supplied it. The
-number itself, 0.7 m, is your bookkeeping about the stride, not a write. The map in steps does not move, and it is
-not a write either.
+number itself, 0.7 m, is your bookkeeping about the stride, not a write. The map in steps does not move, and it is not
+a write either.
 
-Two properties do the sorting, and the series reads everything by them (a reading, the series' own). Is the thing
-continuous or discrete? And does it move when the world is scaled, the thumb and the stride with it, the units left
-outside?
+Two properties do the sorting, and the series reads everything by them (a reading, the series' own). Does it lie on a
+continuous map, or is it a discrete thing? And does it move when the world is scaled, the thumb and the stride with it,
+the units left outside?
 
 | | unmoved by scaling | moved by scaling |
 |---|---|---|
-| continuous | reading: a read, and what reads held together give, a distance in thumbs or a map | the number line in a unit (the dual hemispherical vantage) |
-| discrete | a count or an order, descriptions laid over writes | a write |
+| on a continuous map | reading: a read, one discrete act on the map, and what reads held together give, a distance in thumbs or a map | the number line in a unit (the dual hemispherical vantage) |
+| a discrete thing | a count or an order, descriptions laid over writes; the slot a cycle keeps, a write with no size | a write with a size |
 
-A read is continuous and unmoved: a direction, a slope, a ratio of slopes. A write is discrete and moved: a stone, a
-stride, a mark on a wall, a metre bar: a thing in the world, with a mass, that other reads can meet. What an observer
-calls it, 0.7 m, is the observer's bookkeeping about it and no write. A write is over once made, and it is used
-only by being read: reading is continuous, and what is read is discrete. The other two boxes are tools of description.
-A count, "three trees", "514 strides", is discrete and unmoved: the strides are writes, the count is an account laid
-over them, the counter's own; where it is kept as things others can meet (marks, pebbles), each of those is a write. A length as an exact number in a
-unit, or the circle held whole at a size, is continuous and moved: the DHV, set beside the two acts for comparison.
+A read is unmoved, and what it gives, a direction, a slope, a ratio of slopes, lies on a continuous map. The read
+itself is one discrete act, K places and no more, given whole; the continuum belongs to the relation space it holds, to
+the map and to the paint, never to the act (R1620, R1707). A write is discrete and moved: a stone, a stride, a mark on
+a wall, a metre bar: a thing in the world with a size, that other reads can meet. The other use of the word is for the
+slot a cycle keeps, one of K (R1664), which has no size for scaling to move. Neither needs a mass (R1463), and both are
+the working wording, provisional, since what a write is is not yet understood (R1713). What an observer calls it, 0.7
+m, is the observer's bookkeeping about it and no write. A write is over once made, and it is used only by being met in
+a read: the map is continuous, the read a discrete act on it, the write discrete. The other two boxes hold tools of
+description. A count, "three trees", "514 strides", is discrete and unmoved: the strides are writes, the count is an
+account laid over them, the counter's own; where it is kept as things others can meet (marks, pebbles), each of those
+is a write. A length as an exact number in a unit, or the circle held whole at a size, is continuous and moved: the
+DHV, set beside the two acts for comparison.
 
 A write belongs to whoever made it. The world we read is painted without pause, so every read meets it as it is now;
-what we set down about it, a count, a measured amount, a record, is ours, not the world's. And the world reads and writes
-too. Each thing in it reads its surroundings from its own standpoint and, from that read, writes its own state: the
-stone's size is the stone's write, the stride counted is the walker's. So a read reads the writes of another, which were
-written from that one's read of another's writes, and no one holds the whole. How the paint was made, or how it got here,
-is in no read: a read holds its heat and the paint on it, and any account of the paint's journey (a lamp, a window, a
-paint gun) is told from no standpoint, the DHV's. "Reads" here names the geometry of a standpoint, what arrives as
-directions and slopes with no scale, never awareness. It has been built and checked where each pool ball reads the
-others and writes its own contact at h + v = 1 (pool played from inside, `pool.html`, POL); that natural processes do it throughout is expected, not tested
+what we set down about it, a count, a measured amount, a record, is ours, not the world's. And the cycle does not need
+us. No thing reads: a thing is a write, and what is read is a relation space, every way two things can stand to each
+other (R1679, R1684). But a read can be taken at a thing's place, and the thing's own change of state is the write that
+follows it: the stone's size is the stone's write, the stride counted is the walker's. So a read at one place meets
+writes made at others, each of which followed a read taken there, and no one holds the whole. How the paint was made,
+or how it got here, is in no read: a read holds its heat and the paint on it, and any account of the paint's journey (a
+lamp, a window, a paint gun) is told from no standpoint, the DHV's. "Read" here names the geometry of a standpoint,
+what arrives as directions and slopes with no scale, never a thing that reads, and never awareness. It has been built
+and checked on a pool table, where the others are read at each ball's place and the ball's own contact is written at
+h + v = 1 (pool played from inside, `pool.html`, POL); that natural processes do it throughout is expected, not tested
 (*Reads and Writes* §1, "Whose writes").
 
 A read has a face and a write has lost it (R1316). A read is focused: it reads something, the place where the look
 falls, never everything and never nothing (R1319). A write records that read, and once written it has lost its face and
 joins every other write, faceless, in one pool; the next read focuses within that pool and writes again. There is no
-write without a read before it (R1317, R1435, R1632): a stone's size, a stride, a mark are each some read recorded. So reading and
-writing run as a cycle, read, write, read, and *Reads and Writes* takes that cycle as its central hypothesis, that it
-may be the engine of reality: a hypothesis, stated with what stands behind it and what would make it fail, never a
-result. Gravity is the cycle's one worked case: a read (each body reading the pull of the others' writes at its own place, its payload summed; R1632) and a write (each moving by what it read), stepped in turn, keep momentum and angular momentum exactly at every
-step, and Newton's motion is their limit as the step shrinks (RWC, exact; essay 33 §19).
+write without a read before it (R1317, R1435, R1632): a stone's size, a stride, a mark are each some read recorded. So
+reading and writing run as a cycle, read, write, read, and *Reads and Writes* takes that cycle as its central
+hypothesis, that it may be the engine of reality: a hypothesis, stated with what stands behind it and what would make
+it fail, never a result. Gravity is the cycle's one worked case: a read (the pull of the others' writes read at each
+body's place, its payload summed; R1632) and a write (each body moving by what was read there), stepped in turn, keep
+momentum and angular momentum exactly at every step, and Newton's motion is their limit as the step shrinks (RWC,
+exact; essay 33 §19).
 
-Among acts the two properties are one. A thing that is discrete has a boundary, so it has a size, so scaling moves it;
-a direction has no boundary and no size. Discreteness has no face (essay 26): a write has scale and size and faces
-nothing; a read has no scale and no size, and it is a face. That is exactly what reads and writes are. The read is the
-stage, the write is the play. A write reaches out into the world to touch it, and the touch takes temporary
-writes to manage (a look kept, a reach counted, a start marked), each over once the touch has given its number; touch
-guided by looking is parallax along the line of sight, carried to the end (essay 19 §8). So reading is
-the verb for the continuous and writing the verb for the discrete, and the two mixed boxes hold no act: a count and the number line are nouns, descriptions laid over what was
-read or written. The friction between continuous and discrete shows wherever one is made to hold the other, a count
-holding a slope no fraction lands on, or a walk cut into strides so that the looks at its two ends give a size. π and e
-are not in the table. Each is a pure ratio that scaling does not move and that no count reaches; they are how both
-hemispheres at once, completeness and a view from no standpoint are put into numbers (essay 15). So whether the
-universe itself is continuous or discrete depends on the way the whole is held: the page at the limit holds a
-continuum, a read–write cycle holds discrete writes read continuously, and no read can tell the two apart (R1334; essay
-26 §7). And the two interlock: a discrete thing is what reads, and what a continuous read leaves is discrete, so they
-change places at every step of the cycle (R1587). A sweep is synthesized into larger shapes in various ways (facings joined, new pivots, silhouettes, a count of
-steps), each adding one thing the sweep lacks; a read takes none of them (R1346; essay 35 §8). The read–write cycle is among them, perhaps the form of most: it adds
-keeping, and closes a shape only as a limit (R1348). Its cleanest example is a relay: reads turned from a height, each
-landing a faceless write the next reads from, any number of them one read with the heights added (R1356). An irregular
-shape shows the same cycle: a chain of pivots, the sweep from each the read, the stretch to the next the write, the unit
-circle at each pivot and not round the whole shape (R1389; essay 35 §8).
+Between a read and a write with a size the two properties are one. A thing that is discrete has a boundary, so it has a
+size, so scaling moves it; a direction has no boundary and no size (a read is discrete as an act, not as a thing).
+Discreteness has no face (essay 26): a write has scale and size and faces nothing; a read has no scale and no size, and
+it is a face. That is exactly what reads and writes are. The read is the stage, the write is the play. A write reaches
+out into the world to touch it, and the touch takes temporary writes to manage (a look kept, a reach counted, a start
+marked), each over once the touch has given its number; touch guided by looking is parallax along the line of sight,
+carried to the end (essay 19 §8). So reading is the verb for what is held on a continuous map and writing the verb for
+the discrete thing, and a count and the number line, in the two mixed boxes, are nouns and no acts, descriptions laid
+over what was read or written. The friction between continuous and discrete shows wherever one is made to hold the
+other, a count holding a slope no fraction lands on, or a walk cut into strides so that the looks at its two ends give
+a size. π and e are not in the table. Each is a pure ratio that scaling does not move and that no count reaches; they
+are how both hemispheres at once, completeness and a view from no standpoint are put into numbers (essay 15). So
+whether the universe itself is continuous or discrete depends on the way the whole is held: the page at the limit holds
+a continuum, a read–write cycle holds discrete writes and discrete reads on a continuous map, and no read can tell the
+two apart (R1334; essay 26 §7). And the two interlock: what is read is a relation space, which is continuous, and what
+the read leaves is discrete, a bit; the bit names two ends, and two ends are the next relation space (R1645), so they
+change places at every step of the cycle (R1587). A sweep is synthesized into larger shapes in various ways (facings
+joined, new pivots, silhouettes, a count of steps), each adding one thing the sweep lacks; a read takes none of them
+(R1346; essay 35 §8). The read–write cycle is among them, perhaps the form of most: it adds keeping, and closes a shape
+only as a limit (R1348). Its cleanest example is a relay: reads turned from a height, each landing a faceless write the
+next reads from, any number of them one read with the heights added (R1356). An irregular shape shows the same cycle: a
+chain of pivots, the sweep from each the read, the stretch to the next the write, the unit circle at each pivot and not
+round the whole shape (R1389; essay 35 §8).
 
 The rest of the essay takes these two acts apart. They have a structure, and the structure has two sides.
 
@@ -153,14 +165,16 @@ each answer either ends the sorting or leads to the next question. So every read
 places do not overlap. There are two of them: the dual hemispherical vantage's (DHV's), which has no standpoint and is set here for comparison, and
 the read's.
 
-Before the questions, a little language. You, the observer, have a length of your own. It might be your stride, your thumb
-held at arm's length, your eye height above the floor, or the length of a rod you happen to be carrying. Call it **H**; the
-essays picture it as the thumb. You always have it, because it is yours. Anything else in the world, the mountain, the
-table, the other end of a measurement, has a breadth of its own. Call that **V**; the essays picture it as the mountains in
-the distance, the far thing the thumb is held up against. How far a thing reaches along your length is a share of H,
-written **h**, a number between 0 and 1. How far it reaches along the other is **v**, also between 0 and 1. These small
-letters are *relations*: how much of a length is filled, with no unit in them. The capital letters are amounts. Keeping the
-two apart is most of the work.
+Before the questions, a little language. You, the observer, have something to hold things up against. It might be your
+stride, your thumb held at arm's length, your eye height above the floor, or the length of a rod you happen to be
+carrying. The essays picture it as the thumb. A read has it only as a gap: a pivot, the place the read is taken from,
+and a picked point, whatever is picked being one thumb off. As a length it is called **H**, and that is a writer's
+name; the read has no H and no V (R1633). Anything else in the world, the mountain, the table, the other end of a
+measurement, has a breadth of its own. Call that **V**; the essays picture it as the mountains in the distance, the far
+thing the thumb is held up against. How far a thing reaches along the thumb is a share of H, written **h**, a number
+between 0 and 1. How far it reaches along the other is **v**, also between 0 and 1. These small letters are
+*relations*: how much of a length is filled, with no unit in them. The capital letters are amounts. Keeping the two
+apart is most of the work.
 
 Now the questions.
 
@@ -168,27 +182,29 @@ Now the questions.
 length, then there is nothing to read. You have your own length and nothing to hold it against. Having a length is not
 the same as having a reading. A ruler in a dark room measures nothing.
 
-**Second: is the other's breadth V known?** If it is, the whole thing is in your hands: both lengths, both amounts, and
-everything that follows from them. That is the **DHV**. If V equals H in every direction, the whole is a circle, the
-equation h² + v² = 1, held whole: the DHV's circle is the thumb held to equal the mountain. If V is known but differs
-from H, or differs from one direction to another, the whole is some other shape, an ellipse, a coastline, a floor plan, a
-breadth given in every direction.
+**Second: is the other given a breadth V?** If it is, the whole thing is in your hands: both lengths, both amounts, and
+everything that follows from them. That is the **DHV**. The breadth can come in two ways. It can be *declared* equal to
+H in every direction, and then the whole is a circle, the equation h² + v² = 1, held whole: the DHV's circle is the
+thumb declared equal to the mountain. No one has measured the mountain; every amount the circle gives is off by one
+factor, the mountain's true breadth over H, until an outside amount corrects it (R1613). Or it can be *known*, a
+completed shape held whole with both sizes in hand, and then nothing is declared (R1578): V may differ from H, or from
+one direction to another, and the whole is an ellipse, a coastline, a floor plan, a breadth given in every direction.
 
-If V is not known, you have a standpoint, and what you have from it is a **read**. You are
-somewhere, looking out, and what you have is what arrives at that place. It comes in two parts. One part is the directions themselves, the places on your view
-where something can be: each one a ratio of v to h and nothing more. These are the *directions*, and the read weighs
-them as a *heat*: hottest along the look, cooling toward the horizon, continuous, with nothing counted in it. The other
-part is what arrives along each direction, its colour, brightness and texture, laid onto those directions: the *paint*.
-The paint never comes without its direction, because whatever arrives arrives along some direction. The directions can
-come without the paint: a direction along which nothing arrives is still a direction, with its heat. *The heat is given;
-the paint is met.* Heat and paint are not two kinds of read.
-They are two parts of the one read, and the read gives two readings of where the paint sits, which later essays call
-the near reading s = v/h (V in terms of H) and the far reading 1/s = h/v (H in terms of V).
+If no V is given, neither known nor declared, you have a standpoint, and what you have from it is a **read**. You are
+somewhere, looking out, and what you have is what arrives at that place. It comes in two parts. One part is the
+directions themselves, the places on your view where something can be: each one a ratio of v to h and nothing more.
+These are the *directions*, and the read weighs them as a *heat*: hottest along the look, cooling toward the horizon,
+continuous, with nothing counted in it. The other part is what arrives along each direction, its colour, brightness and
+texture, laid onto those directions: the *paint*. The paint never comes without its direction, because whatever arrives
+arrives along some direction. The directions can come without the paint: a direction along which nothing arrives is
+still a direction, with its heat. *The heat is given; the paint is met.* Heat and paint are not two kinds of read. They
+are two parts of the one read, and the read gives two readings of where the paint sits, which later essays call the
+near reading s = v/h (V in terms of H) and the far reading 1/s = h/v (H in terms of V).
 
-| side | what you know | what you have | a picture of it |
+| side | what is given | what you have | a picture of it |
 |---|---|---|---|
-| the DHV | the other's breadth V, equal to H or not | the whole, as a circle or a shape | the equation h² + v² = 1; an architect's drawing |
-| a read | your length H, and a standpoint; never V | the directions, and what arrives along each | a hand held up to a stained-glass window |
+| the DHV | the other's breadth V, declared equal to H, or known | the whole, as a circle or a shape | the equation h² + v² = 1; an architect's drawing |
+| a read | a pivot and a picked point; no H and no V | the directions, and what arrives along each | a hand held up to a stained-glass window |
 
 Each has a scene that fits it.
 
@@ -258,21 +274,22 @@ DHV has no point to turn from.
 **The directions, their heat and their paint are reading alone.** They are what a standpoint has: directions, and what arrives along
 them. No second breadth is known, and none is needed to read.
 
-**The circle is the DHV's, and the read's geometry looks just like it, which is why the whole distinction is so easy
-to miss.** The circle is the most familiar object in mathematics. The DHV holds it as an equation, h² + v² = 1, with V
-known to equal H: the thumb held to equal the mountain. A read has no circle. The observer points its crossed thumbs (in the
-plane, one thumb) at the mountain, and that pointing generates a geometry of its own, which section 4 will explain: a
-corner where the thumbs cross, directions laid by turning, near and far read as ratios of the thumb. That geometry has every feature
-of the circle except the circle. Because of that, the line between reading and writing runs straight through the middle of
-the thing everyone starts from, and it is very hard to see. Classical geometry works almost entirely on the DHV's side.
-It never needs to say so, because the circle it begins with looks, from a standpoint, like what the pointing gives.
+**The circle is the DHV's, and the read's geometry looks just like it, which is why the whole distinction is so easy to
+miss.** The circle is the most familiar object in mathematics. The DHV holds it as an equation, h² + v² = 1, with V
+declared equal to H: the thumb taken to equal the mountain. A read has no circle. The observer points its crossed
+thumbs (in the plane, one thumb) at the mountain, and that pointing generates a geometry of its own, which section 4
+will explain: a corner where the thumbs cross, directions laid by turning, near and far read as ratios of the thumb.
+That geometry has every feature of the circle except the circle. Because of that, the line between reading and writing
+runs straight through the middle of the thing everyone starts from, and it is very hard to see. Classical geometry
+works almost entirely on the DHV's side. It never needs to say so, because the circle it begins with looks, from a
+standpoint, like what the pointing gives.
 
 So the map is simple:
 
 | what | whose |
 |---|---|
 | nothing related | no one's: nothing to read |
-| the circle | the DHV's: V = H, the thumb equal to the mountain; the thumbs' pointing gives its features, not the circle |
+| the circle | the DHV's: V = H declared, the thumb taken to equal the mountain; the thumbs' pointing gives its features, not the circle |
 | any other shape, in amounts | the DHV's alone |
 | the directions, their heat and their paint | the read's alone |
 
@@ -319,9 +336,9 @@ sees.
 
 Here is the part of the story that seems to me the most surprising.
 
-Look again at the circle, the place where a read and the dual hemispherical vantage (DHV) meet. The DHV's circle is an equation in
-two breadths. To write h² + v² = 1, and to mean it as a statement about lengths, you must know V and know that it
-equals H. Two amounts, and a claim about how they compare.
+Look again at the circle, the place where a read and the dual hemispherical vantage (DHV) meet. The DHV's circle is an
+equation in two breadths. To write h² + v² = 1, and to mean it as a statement about lengths, you must give the other a
+breadth V and declare it equal to H. Two amounts, and a claim about how they compare, made and not measured.
 
 A read has no V. More than that, it never comes to hold one. Every reading is a ratio of the thumb's own shares, and V was
 never in it: not missing, never there. So no reading, however many, carries it. V against the thumb, V\*/H, is placed by
@@ -371,9 +388,9 @@ Every one of those features survives in the Cauchy, and none of them needs V.
   corner, between a half and two. The rest thin out toward each end. Every equal step of turning holds equal weight;
   only the slope, read as a number, crowds and thins.
 
-The DHV's circle has every one of these properties, with V known. The pointed thumb has every one of them with V
-unknown, and no circle. That is the sense in which the Cauchy is the circle without the V. It is the circle's geometry, the
-corner, the halves and the swap, generated by one thumb pointed, with no circle held.
+The DHV's circle has every one of these properties, with V declared equal to H. The pointed thumb has every one of them
+with no V, and no circle. That is the sense in which the Cauchy is the circle without the V. It is the circle's
+geometry, the corner, the halves and the swap, generated by one thumb pointed, with no circle held.
 
 ### What the missing V does
 
@@ -399,10 +416,11 @@ on the circle, and its circle has no horizon, because it closes.
 
 Three consequences follow, and each is a reason the distinction is worth having.
 
-**First, the Cauchy is not a law of what is out there.** It is the measure of the directions a read has before
-anything arrives, and before the size of anything is known. A spectral line, a lighthouse, a ratio of two measurements:
-each of these has a Cauchy in it because each has a turn in it somewhere, and the law is the turn's. What arrives, the
-brightness of the line, the strength of the flash, is painted on top.
+**First, the Cauchy is not a law of what is out there.** It is the measure of the directions a read has before anything
+arrives, and before the size of anything is known. Where a record shows a Cauchy, as a spectral line does, or a
+lighthouse's flashes, or a ratio of two measurements, it is what arrived that has fallen that way. Often something in
+it turns evenly, as the lighthouse does; sometimes nothing does, and two independent spreads of equal size have done
+it. Either way it is the paint, and it tells nothing of the stage (R1695).
 
 **Second, it is reading through and through.** Section 5 gives a test: scale the whole world by any factor and see
 what changes. Under that test nothing in the Cauchy moves. No V ever entered it, so there is nothing for the scaling to
@@ -410,9 +428,11 @@ grab.
 
 **Third, it explains a habit that practice already has.** People who work with Cauchy-type quantities, spectroscopists,
 astronomers and engineers, report the median and the half-width. They do not report the mean, and they are right. The
-usual explanation is that the mean does not exist, which is true but not a reason. The reason is that the quantity is a
-direction read from a standpoint. Its median is the corner, a feature of the geometry. Its mean would be an amount, and
-there is no amount to be had.
+usual explanation is that the mean does not exist, which is true, and the read's geometry shows the same thing from its
+side: a weight laid evenly over the directions has a middle and no mean. But the two medians are not one. The corner is
+the stage's median. A line's centre is the paint's, the place with half of that line's light on each side, and nothing
+of one can be read off the other (R1718). They meet only when the paint is even and is laid on its own centre m and
+half-width γ: then half of it falls within one γ of m and half beyond, and the half-width stands at the corner.
 
 One more point, about a phrase that appears often in the writings this essay draws on: "V = H". When the observer
 points its thumb, one length is turned; the DHV draws the circle its tip would trace, and describes it in its own
@@ -430,12 +450,11 @@ projected the same way, is not the plane's two-dimensional Cauchy; essay 13 says
 missing mean are textbook facts.
 
 None of these mentions a second breadth, and none needs one. The slope v/h is already a ratio of two shares of one
-radius, so the absence of a V is never remarked. What is new is the reading of what holds what: a read holds one
-length and never has V, and each feature of the Cauchy is a feature of the circle that survives without V. The corner
-is the median, the near and far halves are mirrored by the reciprocal, and the lack of a mean is what a read of directions
-is, with no V in it to leave anything behind.
-The DHV, holding V, has its far end as an amount: no horizon, and the corner only a point. We did not find this
-assembly in print; the pieces are classical.
+radius, so the absence of a V is never remarked. What is new is the reading of what holds what: a read has a pivot and
+a picked point, no H and no V, and each feature of the Cauchy is a feature of the circle that survives without V. The
+corner is the median, the near and far halves are mirrored by the reciprocal, and the lack of a mean is what a read of
+directions is, with no V in it to leave anything behind. The DHV, holding V, has its far end as an amount: no horizon,
+and the corner only a point. We did not find this assembly in print; the pieces are classical.
 
 The Cauchy's own story is long, and it has its own essay, the third: how its directions and their heat are kept apart from what arrives,
 why it is the law a reasoner ignorant of scale must assign, and a second test to go with the one below. For now the point
@@ -463,8 +482,8 @@ before, and ask what happened to it.
   boost does in essay 7; neither has a gap in space, and neither moves.)
 - If it changed by the factor k, it is a **write's size, or an amount kept about one**. A length in metres, a distance
   on a map's scale bar, the size of the table in centimetres: all of these move, and each moved because somewhere an
-  amount was carried in to state it. Being moved is needed for a write and is not enough: the number is the observer's
-  bookkeeping, and only the thing measured is the write.
+  amount was carried in to state it. Being moved is needed for a write with a size and is not enough: the number is the
+  observer's bookkeeping, and only the thing measured is the write.
 
 Nothing length-like can do anything else. It is either fixed or it moves by k.
 
@@ -684,15 +703,16 @@ stood, which loops it closed, what it was handed. That is not a lesser achieveme
 
 *Demo: a read is a slide rule: chains, loops and a misread link.*
 
-**One write, and where physics enters.** "Write" could be asked to do several jobs in this essay, and only one of
-them is a write. The stride itself is a write, and so is a mark left where one started that others can meet: bounded
-things in the world, with a size and a mass. An amount in a unit carried in, the stride given in metres, is not: scale
-the world and it moves, but being moved is not enough. The 0.7 m is the observer's bookkeeping about the stride, the
-stride over the metre bar, and the bar is another write.
-A count of strides is not a write either. Scale the world and it does not move, and it is discrete: a count, a description
-laid over the strides, the counter's own. Where it is kept in things others can meet, marks or pebbles, each of those is a write; a read
-keeps nothing. So physics enters with the first write, the first thing with a size, and it is orthogonal to the
-geometry: the geometry is complete without it, and physics, when it comes, assigns amounts and moves no read. (The
+**One write, and where physics enters.** "Write" could be asked to do several jobs in this essay, and only one of them
+is a write. The stride itself is a write, and so is a mark left where one started that others can meet: bounded things
+in the world, with a size, and no mass needed (R1463). An amount in a unit carried in, the stride given in metres, is
+not: scale the world and it moves, but being moved is not enough. The 0.7 m is the observer's bookkeeping about the
+stride, the stride over the metre bar, and the bar is another write. A count of strides is not a write either. Scale
+the world and it does not move, and it is discrete: a count, a description laid over the strides, the counter's own.
+Where it is kept in things others can meet, marks or pebbles, each of those is a write; a read keeps nothing. The slot
+a cycle keeps, one of K, is the word's other use, and a place among slots has no size (R1664). Both uses are the
+working wording, provisional (R1713). So physics enters with the first write that has a size, and it is orthogonal to
+the geometry: the geometry is complete without it, and physics, when it comes, assigns amounts and moves no read. (The
 sorting is a reading, the series' own.)
 
 **Steps, never positions.** One more thing separates the two acts, and it is the plainest. A read is one map, home to
@@ -708,15 +728,60 @@ someone keeps the steps and lays them end to end.
 
 **The sweep and the bit** (R1643, 13 December 2026; Tom: "what I'm driving at is the idea that sweep is one synchronous and complete, its its not iterated or indexed, like the arctangent implies.    That the sweep is the bit of observation and can't be sub-divided."). The read's smallest unit is the sweep: one map, home to the horizon, given whole, and not to be cut, since any piece of it loses an end and with it the corner. The write's smallest unit is the bit, one mark, what a write leaves for the next read to meet. That is the cycle at its smallest: a whole, read in one act, and a mark, left between acts. The sweep does not turn into the bit. A write does not shrink the sweep or choose one of its ends; it closes the cycle, and the next thumb gives a whole sweep again. Only where a play names the two ends, as a spin names its two poles, does a measurement record one end, and there the sweep is met as a bit; that is the play's physics, not the stage's. And the bit is a count, not itself a write: the write is the change, with its size, and the bit the fewest marks that can record it.
 
-**One cycle in bits** (R1644, BIT run 1). Put a number on it. A read leaves one bit, near or far, the corner (R1660); a write, which of K slots, log₂ K bits, is a synthesis of log₂ K reads (R1664). On measured directions, LIGO's strain ratios and KiDS's galaxy shapes, slots that each hold 1/K of the turn, fixed from K alone, carry log₂ K to within a few ten-thousandths of a bit, the count resting on the slots' equality and on no total; slots even on the chord keep all but 0.03 bits. That is one cycle stated so it can be measured; whether the world is such cycles is the central hypothesis, and its handle is still the tick's bound.
+**One cycle in bits** (R1644, BIT run 1). Put a number on it. A read leaves one bit, near or far, the corner (R1660); a
+write, which of K slots, log₂ K bits, is a synthesis of log₂ K reads (R1664). On LIGO's strain ratios (two detectors,
+two buckets, so a ratio and no direction; R1692) and on KiDS's galaxy shapes, which are directions, slots that each
+hold 1/K of the turn, fixed from K alone, carry log₂ K to within a few ten-thousandths of a bit, the count resting on
+the slots' equality and on no total; slots even on the chord keep all but 0.03 bits. That is one cycle stated so it can
+be measured; whether the world is such cycles is the central hypothesis, and its handle is still the tick's bound.
 
-**A bit and the sweep over it** (R1645; Tom: "the full cycle is explained by the bit, which can be 0 or 1, which can be swept again continuosly.   seems like  0 and 1 are how the reads and writes cycle."; "picking a bit implies a relation space over that bit"). Pick a bit and you have picked two things, 0 and 1, and two things named are two parties: every way they can share the whole comes with them, the sweep, centred on the one picked. The continuum is not added to the bit afterwards; it is what makes 0 and 1 the two ends of one thing rather than two unrelated marks. What the bit gives is the space, not how it is weighted: the even weight, with its
-corner, comes from the turn being even, which is a premise, not from the bit. Two outcomes give the interval of chances
-but no prior on it. So the cycle turns without anything carrying it over. A write leaves a bit, and by moving the pivot it sets where the next sweep's 0 and 1 are; the bit implies its sweep, and that sweep is the next read; the read, whole and continuous, leaves a bit in turn. The discrete implies the continuous and the continuous leaves the discrete. Physics knows the shape: two distinguishable states imply every superposition between them, and probability's two outcomes imply the interval of chances; a clocked latch holds a bit between ticks. What is the series' own is the reading: the space a bit implies is the sweep, and that is how a write becomes the next read.
+**A bit and the sweep over it** (R1645; Tom: "the full cycle is explained by the bit, which can be 0 or 1, which can be
+swept again continuosly.   seems like  0 and 1 are how the reads and writes cycle."; "picking a bit implies a relation
+space over that bit"). Pick a bit and you have picked two things, 0 and 1, and two things named are two parties: every
+way they can share the whole comes with them, the sweep, centred on the one picked. The continuum is not added to the
+bit afterwards; it is what makes 0 and 1 the two ends of one thing rather than two unrelated marks. What the bit gives
+is the space, not how it is weighted: the even weight, with its corner, comes from the turn being even, which is a
+premise, not from the bit. Two outcomes give the interval of chances but no prior on it. So the cycle turns without
+anything carrying it over. A write leaves a bit, and by moving the pivot it sets where the next sweep's 0 and 1 are;
+the bit implies its sweep, and that sweep is the next read; the read, one act, whole on its continuous map, leaves a
+bit in turn. The discrete implies the continuous, and the read of the continuous leaves the discrete. Physics knows the
+shape: two distinguishable states imply every superposition between them, and probability's two outcomes imply the
+interval of chances; a clocked latch holds a bit between ticks. What is the series' own is the reading: the space a bit
+implies is the sweep, and that is how a write becomes the next read.
 
-**A bit's geometry** (R1646, CBU run 1, 14 December 2026; Tom: "Saying openly that a bit is *two poles plus the relation space facing them* keeps the geometry airtight"). Draw the bit as two points, a pivot and a picked point. The straight line between them is the chord: every way the two can share the whole, h + v = 1, with the corner at its middle and the exchange of the ends, 0 for 1, turning slope s into 1/s. That is all the read needs: no plane, no right angle, no arc. The half circle on the two points (Thales') is the same turn as the dual vantage draws it, with a plane, a fixed length and π at its total. Where the weight on the chord comes from stays a premise, but it can be said without an angle: ask that cutting at the corner leave one bit and carry each half back onto the whole by one smooth rational map, and that the exchange of the ends change nothing, and of all the Cauchys only the standard one survives, the map being tangent addition, 2s/(1 − s²). Nor can any law other than that Cauchy stay put under the doubling: written in the variable (1 + is)/(1 − is), which carries the line onto a circle, the doubling simply squares it, so a law that stayed put would have each of its moments equal to the one twice as far out, and those fade to nothing; only the standard Cauchy has every moment nothing. That argument is a published one (Chin, Jung and Markowsky, 2019); a second run checked its identity exactly. That is the premise said another way, not removed. It also reads in bits with nothing laid beforehand: ask the corner, carry the half you are in onto the whole, ask again. On the same measured directions as BIT, every one of 2.68 million slopes landed in the slot the arctangent gives, except 553 lying exactly on the corner, with no square root, no transcendental call and no table. Those 553 are a convention: say beforehand that a value on an edge goes up, and the second run matched BIT exactly, every slot, every count. A float goes 38 to 41 bits deep before an index in a hundred thousand slips, each bit doubling the error. A third run found where that limit comes from: the rounding of the first few steps, which the doubling then carries forward exactly, so the share of slots wrong at each depth can be worked out in advance and was, within a hundredth, from 40 bits to 70. The obvious way with the angle, an arctangent scaled to the slots, slips 3 to 4 bits sooner. And two of the rival weights proved one: turned by the corner, Bayes–Laplace becomes the posit's Pareto, while the Cauchy alone stays put.
+**A bit's geometry** (R1646, CBU run 1, 14 December 2026; Tom: "Saying openly that a bit is *two poles plus the
+relation space facing them* keeps the geometry airtight"). Draw the bit as two points, a pivot and a picked point. The
+straight line between them is the chord: every way the two can share the whole, h + v = 1, with the corner at its
+middle and the exchange of the ends, 0 for 1, turning slope s into 1/s. That is all the read needs: no plane, no right
+angle, no arc. The half circle on the two points (Thales') is the same turn as the dual vantage draws it, with a plane,
+a fixed length and π at its total. Where the weight on the chord comes from stays a premise, but it can be said without
+an angle: ask that cutting at the corner leave one bit and carry each half back onto the whole by one smooth rational
+map, and that the exchange of the ends change nothing, and of all the Cauchys only the standard one survives, the map
+being tangent addition, 2s/(1 − s²). Nor can any law other than that Cauchy stay put under the doubling: written in the
+variable (1 + is)/(1 − is), which carries the line onto a circle, the doubling simply squares it, so a law that stayed
+put would have each of its moments equal to the one twice as far out, and those fade to nothing; only the standard
+Cauchy has every moment nothing. That argument is a published one (Chin, Jung and Markowsky, 2019); a second run
+checked its identity exactly. That is the premise said another way, not removed. It also reads in bits with nothing
+laid beforehand: ask the corner, carry the half you are in onto the whole, ask again. On the same measured slopes as
+BIT, every one of the 2.68 million landed in the slot the arctangent gives, except 553 lying exactly on the corner,
+with no square root, no transcendental call and no table. Those 553 are a convention: say beforehand that a value on an
+edge goes up, and the second run matched BIT exactly, every slot, every count. A float goes 38 to 41 bits deep before
+an index in a hundred thousand slips, each bit doubling the error. A third run found where that limit comes from: the
+rounding of the first few steps, which the doubling then carries forward exactly, so the share of slots wrong at each
+depth can be worked out in advance and was, within a hundredth, from 40 bits to 70. The obvious way with the angle, an
+arctangent scaled to the slots, slips 3 to 4 bits sooner. And two of the rival weights proved one: turned by the
+corner, Bayes–Laplace becomes the posit's Pareto, while the Cauchy alone stays put.
 
-**Bits are read as a continuum and written as a choice** (R1647, 14 December 2026; Tom: "or more provacatively, bits are read continlusly but written discretely."). The pair {0, 1} never changes; only its use does. Read, its two ends bound a continuum: every way two things can stand, one empty and the other full, then the reverse, with the Cauchy's weight over the space between and the corner where they are equal. The two things need not be lengths: two counts, two amplitudes, two shares will do. Written, the pair is two values, and the record keeps one. Then the next read is laid on that write: the end the bit names stays an end, and the old corner becomes the other one, so the last read's middle is always an edge of the next. Only under the Cauchy does that leave the read's geometry as it was, which is what the CBU runs checked. Strictly, "bit" is the record, a unit of information; the continuum is the space between its two ends, and the read is one act whose map is continuous, not a reading that goes on. The pieces are old (the interval between two values, superposition and measurement); the reading is ours.
+**Bits are read over a continuum and written as a choice** (R1647, 14 December 2026; Tom: "or more provacatively, bits
+are read continlusly but written discretely."). The pair {0, 1} never changes; only its use does. Read, its two ends
+bound a continuum: every way two things can stand, one empty and the other full, then the reverse, with the Cauchy's
+weight over the space between and the corner where they are equal. The two things need not be lengths: two counts, two
+amplitudes, two shares will do. Written, the pair is two values, and the record keeps one. Then the next read is laid
+on that write: the end the bit names stays an end, and the old corner becomes the other one, so the last read's middle
+is always an edge of the next. Only under the Cauchy does that leave the read's geometry as it was, which is what the
+CBU runs checked. Strictly, "bit" is the record, a unit of information; the continuum is the space between its two
+ends, and the read is one act, a ring of K places on a continuous map, not a reading that goes on (R1707). The pieces
+are old (the interval between two values, superposition and measurement); the reading is ours.
 
 **The Cauchy as a number system** (R1649, CBU runs 5 to 7 and CNS, 14 December 2026; Tom: "the fact that you can do math with cauchy is new to me.     and if true, does seem to prove our cauchy to bit connection."). Keep going round the cycle and the record grows: eight cycles read a byte, one of 256 slots, every cycle reading the last write. The slope is then a number system in its own right, worked with fractions only. Two slopes add by (a + b)/(1 − ab), turned once by −1/t when the sum passes the facing, and the byte of the sum is the sum of the bytes, carries and all, like a car's odometer; doubling and tripling are the bit's own map and the three-slot reader's. Home is zero. Turning a slope over, s for 1/s, is the minus sign: a slope added to its exchange gives zero. The corner is the one number that added to itself gives zero, and the K slots are a clock of K hours, each slot an hour; of all the slot edges only home and the corner are fractions, the rest irrational, as Niven proved. All of that is exact whatever spread the slopes came from.
 
@@ -726,9 +791,20 @@ What only the Cauchy has is that this arithmetic leaves it alone: add a fixed sl
 
 A direction in the sky, read from home, is two slopes, east and north of straight ahead. Read as two separate bytes they are each fair, but they lean on each other: the patch where both are small holds a third of the view, not a quarter. The sky has a word of its own instead: which half of the sky, how far from the centre, and which way round. How far from the centre is read against edges that are plain fractions, thanks to a theorem Archimedes knew (a band of a sphere has the area of the cylinder around it); which way round is read by the same bit cycle. Every cell holds exactly the same share of the sky, and reading it needs no square root and no angle. On 4,441 gamma-ray bursts seen by the Fermi satellite every word came out exact, and the bursts filled the cells evenly, with slightly more toward the poles than the equator, which may be where the instrument looked longest; that was not tested.
 
-The mathematics is old (the circle and its even measure seen through slopes, sums on a circle becoming even, Archimedes); putting the bit, the number system and the Cauchy together as one structure of the read–write cycle is the essay's. It restates the weight's premise and does not prove the world uses it: that is the data's to say.
+The mathematics is old (the circle and its even measure seen through slopes, sums on a circle becoming even,
+Archimedes); putting the bit, the number system and the Cauchy together as one structure of the read–write cycle is the
+essay's. It restates the weight's premise and does not remove it, and no data settle it (R1695).
 
-**The cycle as a loop** (BTL run 1). Close it and measure it: a read of two slots asks each arrival only whether it lies above or below the thumb, and writes one step of the pivot. On measured directions, with the scale put anywhere across ten decades, that one bit a cycle held the scale as well as a filter reading a full number and its logarithm, at equal response (1.013 and 0.993 of its error), and the turn's own score, with no logarithm, 10% better. After a jump in scale the filter, reading how far off it is, recovered faster, nearly four times at ten decades: one bit costs slew. Later runs found where the slew goes (BTL runs 2 to 4): more slots a cycle buy little of it; memory in the write buys it, a step that grows while the answers keep coming one way. With that memory one bit a cycle crossed ten decades in a fifth of the filter's time; given the same memory, the filter settled faster still and overshot less, at the cost of a full number and a logarithm a cycle; and given 128 slots as well as the memory, one read a cycle with no logarithm recovered at the filter's pace.
+**The cycle as a loop** (BTL run 1). Close it and measure it: a read of two slots asks each arrival only whether it
+lies above or below the thumb, and writes one step of the pivot. On the same measured slopes, with the scale put
+anywhere across ten decades, that one bit a cycle held the scale as well as a filter reading a full number and its
+logarithm, at equal response (1.013 and 0.993 of its error), and the turn's own score, with no logarithm, 10% better.
+After a jump in scale the filter, reading how far off it is, recovered faster, nearly four times at ten decades: one
+bit costs slew. Later runs found where the slew goes (BTL runs 2 to 4): more slots a cycle buy little of it; memory in
+the write buys it, a step that grows while the answers keep coming one way. With that memory one bit a cycle crossed
+ten decades in a fifth of the filter's time; given the same memory, the filter settled faster still and overshot less,
+at the cost of a full number and a logarithm a cycle; and given 128 slots as well as the memory, one read a cycle with
+no logarithm recovered at the filter's pace.
 
 **In physics.** Physics already runs both tests. Scaling the world is dimensional analysis (Bridgman's and
 Buckingham's): a ratio unmoved by it is a read, and anything that moves had an amount carried in. Changing what arrives
@@ -756,11 +832,12 @@ a small symmetric error becomes, once turned upside down into a distance, a dist
 catalogues that treat the distances as if they were the measurements come out biased (astronomers know the effect as
 the Lutz–Kelker bias). Keeping the reading and the amount apart is most of the cure.
 
-**It asks one question of any quantity.** Was it read, or is it an amount in a unit? Was it a direction, something painted on a
-direction, a shape held whole, or an amount stated in a unit? The answer says what the quantity can and cannot contain.
-A record that scaling the world would leave unchanged cannot contain the world's size, however carefully it was made.
-Measured data sorts the same way: the third essay's three cases (two gravitational-wave detectors, the quasar dipole,
-photons arriving one at a time) each split into a part read as a direction and a part that is the payload's.
+**It asks one question of any quantity.** Was it read, or is it an amount in a unit? Was it a direction, something
+painted on a direction, a shape held whole, or an amount stated in a unit? The answer says what the quantity can and
+cannot contain. A record that scaling the world would leave unchanged cannot contain the world's size, however
+carefully it was made. Measured data sorts the same way: the third essay's three cases (the shapes of distant galaxies,
+the quasar dipole, photons arriving one at a time) each split into a part read as a direction and a part that is the
+payload's.
 
 **It counts what must be brought in.** One step for a lone observer's places, one number exchanged for each observer
 who must agree, one amount for a public standard. When a measurement fails, the count says where to look: at the amounts carried in, not at
