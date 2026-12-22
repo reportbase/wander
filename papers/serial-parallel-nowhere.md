@@ -10281,6 +10281,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   with nothing in common cannot; paints of one known law count as in common. Refines R1770, R1738, R1759, R1681.
   Leibniz's side against Kant 1768. Not ruled: the dual vantage declaring a handedness. Pointer only, not searched: the
   Ozma problem (Gardner 1964), the weak interaction (Wu et al. 1957). No new number (R1698).
+- **R1772** (22 Dec 2026; Tom: "yes", to "Shall I rule that a read in space is one relation, and the hemisphere is
+  every read across taken together?"). In space a read is still one relation, home and one place across, its middle
+  at 1 (R1764). A whole ring of places lies across from one home, so one vantage has a ring of reads, and the
+  hemisphere's density, (1 + s² + s₂²)^(−3/2), is all of them taken together. Its middle at √3 is in the reads
+  together and in none of them. Together means the one density that gives every one of them: along any line across,
+  the rest left free, it is 2/(1 + s²), and what it is along every line fixes it (Cramér and Wold 1936). It does not
+  mean averaged: evenly averaged the middle stays at 1 and the weight piles up at home. The cost, told beforehand:
+  one vantage has many reads at once in space, so "one vantage, one read" is not said there. In the plane it has
+  two, one a side (R1624, whose "read one at a time" is said of each read). A direction in space takes two reads,
+  not one. Refines R1764, whose number "shows only when every place across is totalled": one vantage's reads
+  together show it already, and the shape held whole stays the dual vantage's (R1769). Not ruled: how one K is
+  shared among a vantage's reads. Checked in symbols, and with two million draws (`runs/space-read/check.py`).
+  Classical pieces; the reading not searched. No new number (R1698). Refines R1764, R1769, R1624, R1739.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -12921,6 +12934,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   R1746, R1747, R1761, R1764 and R1766. Left for Tom: in space the density over the hemisphere has its middle at √3,
   not 1, so by R1764 it is every place across taken at once and not one relation; §10 now gives it to one vantage
   and marks as not ruled whether it is one read. No new claim.
+- **R1772 recorded** (22 Dec 2026): a read in space is one relation, the hemisphere every read across taken
+  together. In *Reads and Writes* §2, §5, §7, §10 and `CLAUDE.md`, with `runs/space-read/`.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
