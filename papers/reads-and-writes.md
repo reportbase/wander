@@ -1597,8 +1597,8 @@ cosine falls, so the two rank alike. On GloVe with SimLex-999 and WordSim-353 bo
 each vector is scaled by its own factor, where Euclidean distance, an amount, fell to 0.04 and below 0.15; own
 denominators scored worst, 0.192 and 0.238; 1.4% of WordSim's pairs lie behind q, where cosine ranks and the read does
 not reach. Two findings are the embedding's: on SimLex Euclidean edges cosine, 0.276 against 0.265 (the prediction that
-cosine beats it on both lists was killed), and its directions are far from an even sky, about 67,000 times the even
-share within 45° of a word (29,000 with the mean removed). Neither vantage is called better (essay 27).
+cosine beats it on both lists was killed), and its directions are far from an even sky, about 133,000 times the even
+share within 45° of a word (58,000 with the mean removed). Neither vantage is called better (essay 27).
 
 **A worked example: the mountain and the thumb.** Hold out a thumb, one mile wide in an agreed unit, at a range twenty
 miles wide and ten miles off.

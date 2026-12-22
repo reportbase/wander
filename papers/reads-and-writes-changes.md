@@ -296,3 +296,7 @@ weight rests on, the ring and the whole numbers, and the write as provisional; t
 vantage where it said the thumb. The subtitle's "first case" is "completion" (R1694). The front's housekeeping is at
 the paper's end, "How this paper is kept". §1's "a choice of chart" is the orientation's (R1744), and the closing
 points to §5 for the chain (Tom: "Rewrite the Opening").*
+*22 December 2026: §9's share of a vocabulary within 45° of a word is about 133,000 times the even share (58,000 with
+the mean removed), where it said 67,000 and 29,000. SHD's script counts over every word, those behind included, and
+divided by the front hemisphere's even share, twice the whole sky's; the counts are the run's own and its output is not
+edited.*
