@@ -1,7 +1,8 @@
 # What gives a read its orientation
 
 22 December 2026. Tom: "work on what gives a read its orientation"; "yes" (to adding it to Part I, saving the check and
-recording the ruling). R1769.
+recording the ruling). R1770 (merged as R1769, the number another session had just used, and
+renumbered).
 
 ## The question
 
@@ -34,3 +35,24 @@ the same in a mirror. Where it was given is not known, and lies outside relation
 
 A pointer only, not searched and not in the paper: in physics, mirror symmetry is known to be broken by the weak
 interaction (Lee and Yang 1956; Wu et al. 1957).
+
+## Where it was given (R1771)
+
+Tom: "work on where the orientation was given"; "yes". `runs/orientation/given.py`, about a second.
+
+1. Over every turn and mirror of n members (the signed permutations), the sense the pair (a, b) is carried to, times
+   the sense of the members outside it, is the whole's handedness: 48 of 48 for three, 384 of 384 for four, 3,840 of
+   3,840 for five. Classical: an oriented whole and an oriented complement orient the plane. With three members that
+   is R1738's axis.
+2. Two reads of one paint tell same or opposite exactly. Two reads of paints with nothing in common cannot: the second
+   read the other way round with its paint mirrored leaves the same pair of records. Paints known to follow one law are
+   something in common, and their counts would tell; the check does not cover that case.
+
+Reading: a read's orientation by itself is no fact (Leibniz's side; Kant 1768 the other). What is fixed is how
+orientations stand to each other. The dual vantage declaring a handedness, as it declares a size (R1766), is not ruled.
+
+Pointers only, not searched and kept out of the paper: the Ozma problem (Gardner 1964), how to tell a distant listener
+which hand is left with nothing in common but physics; the weak interaction (Lee and Yang 1956; Wu et al. 1957), and
+neutrino helicity (Goldhaber, Grodzins and Sunyar 1958), where what the world fixes is a spin against a momentum, a
+relation between two directions.
+
