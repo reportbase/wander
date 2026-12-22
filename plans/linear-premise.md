@@ -2,7 +2,7 @@
 
 22 Dec 2026 (Tom: "Work on the premise"). A working note on the one premise the read's geometry still puts in, that a
 and b recombine linearly (R1686, R1719). No run on data: exact mathematics, checked by `runs/linear-premise/check.py`
-(output beside it). Ruled since, R1740, corrected by R1741 (at the end).
+(output beside it). Ruled since, R1740, corrected by R1741, and R1742.
 
 ## The question
 
@@ -216,3 +216,5 @@ the works; one search for the Cauchy got from a pair's place among more, not fou
 said of it and can keep a rule that is not linear. It need not have them. A pair is the same pair whether or not a
 third member stands beside it, and with that the linear rule comes out for two members as it does for three (R1741).
 The premise is moved to the pair's sameness and not removed.*
+
+**Ruled** (22 Dec 2026; Tom: "Record the ruling"): R1742, in the wording offered.

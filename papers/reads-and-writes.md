@@ -236,6 +236,8 @@ run), its repeated statements merged and no claim changed (Tom: "Tidy section 5"
 §5 points to it (Tom: "Work on the premise"; "Record the ruling").*
 *22 December 2026, R1741: §2's conditions corrected: one rule for a read from any home in place of one on the ends, and
 the powers of a share called names for one stage (Tom: "Work on the ends"; "Correct the ruling").*
+*22 December 2026, R1742: §2 says a pair is the same pair with or without a third member, so the linear rule comes out
+for two as for three; §5 points to it (Tom: "Work on three members"; "Record the ruling").*
 
 ---
 
@@ -488,15 +490,14 @@ premises is the series': the circle and the lemniscate are often set side by sid
 reciprocity), and a search found the contrast nowhere tied to the Cauchy's weight or to the pair
 (`plans/calibrated-capacity.md` §7, §8).
 
-**With three members the first premise comes out.** Two members do not force it: any increasing map that keeps the
-exchange gives a composition that reaches both ends, the lemniscate's among them, so with two the linear rule is put
-in. With three it comes out of two conditions (R1741). *Any place can be home, and any place across*: turns carry any
-home and any across to any other, and so reads to reads. *A read is every mixture, in shares, of its home and what lies
-across, whatever the home.* From a member this is what a read already is, the ratio of the other two kept and the
-home's share run from all to none (§5, "The pair"); any place can be home, so the rule is the same from every home.
-Reads are then straight in the shares and turns carry straight to straight, which only a linear recombination does (the
-fundamental theorem of projective geometry); and with the members alike and a quarter turn apart (§5) the pair's weight
-is the Cauchy.
+**What the first premise comes out of.** Two members by themselves do not force it: any increasing map that keeps the
+exchange gives a composition that reaches both ends, the lemniscate's among them. With three it comes out of two
+conditions (R1741). *Any place can be home, and any place across*: turns carry any home and any across to any other,
+and so reads to reads. *A read is every mixture, in shares, of its home and what lies across, whatever the home.* From
+a member this is what a read already is, the ratio of the other two kept and the home's share run from all to none (§5,
+"The pair"); any place can be home, so the rule is the same from every home. Reads are then straight in the shares and
+turns carry straight to straight, which only a linear recombination does (the fundamental theorem of projective
+geometry); and with the members alike and a quarter turn apart (§5) the pair's weight is the Cauchy.
 
 Asked of the three members' homes alone, the second condition leaves a number open. Reads from three homes must meet in
 the same places, and that rules out the lemniscate and Bayes–Laplace (they miss by up to 0.111 and 0.139) but holds for
@@ -506,11 +507,28 @@ each, and the Cauchy in s is Jeffreys's weight in s². What differs is what addi
 added lie on the read between them. At k = ½ shares add as lots pooled, and the pooled lot lies off that read; a and b
 are not two lots of the same stuff (§1).
 
+*And so for a pair* (R1742). A pair is the same pair whether or not a third member stands beside it: what composes b/a
+with c absent is what composes it with c there. With c there the rule is linear, and the turn about c moves b/a alike
+at every share of c; so it is linear with c absent. The lemniscate's pair fails this: it can stand by itself and never
+as one of three. A single vantage then need not have three members, and of itself it does not. In space a faced
+hemisphere has a ring of directions across it, which is three members, but the space is what puts them there: a vantage
+of two members with the lemniscate's rule has a home, a horizon, no size, the exchange with the nexus its median, and K
+equal slots closed into a ring (its K = 8 edges 0.168, 0.365, 0.624, 1, … against the Cauchy's 0.199, 0.414, 0.668, 1,
+…). That a third could stand there is said of the relation space and not of the thing: a swing's height and rate have
+none. The sameness is near what §1 says already, one relation space whatever it is made of (R1692, R1693).
+
+*What a third gives a pair to do.* With three members shares are added and multiplied by reads crossing, nothing added
+by hand and no crossing outside the relation space (checked on 500 pairs of fractions); the nexus's share added to
+itself gives 1, 2, 3, 4, 5. Two members have nothing to cross, so a pair alone takes its shares' names from outside.
+Classically this is von Staudt's algebra of throws (1857), and the pattern is Desargues's theorem's: a plane need not
+have it, and a plane that lies in a space does.
+
 This moves the premise and does not remove it. The first condition is the sphere's turns said without the word, and the
-second is the linear rule in a small form, said of two places and not of how a and b recombine. K plays no part.
-Checked in symbols, in whole numbers and to 30 digits or more (`plans/linear-premise.md`). The pieces are classical
-(the theorem above, from the plane up; Ceva's theorem on the sphere and Cauchy's functional equation for the powers;
-the surface with free mobility; Salzmann 1975), with no new number (R1698).
+second is the linear rule in a small form, said of two places and not of how a and b recombine; and for a pair the
+premise is its sameness. K plays no part. Checked in symbols, in whole numbers and to 30 digits or more
+(`plans/linear-premise.md`). The pieces are classical (the theorem above, from the plane up; Ceva's theorem on the
+sphere and Cauchy's functional equation for the powers; the surface with free mobility; Salzmann 1975), with no new
+number (R1698).
 
 **The nexus is the stage's median.** The nexus is a = b, the one place the exchange leaves unmoved, and it is there
 before any weight. A median is where half of a weight lies on each side, and it needs the weight. Under the density the
@@ -1222,9 +1240,9 @@ nexus unmoved (§2). The capacity gives the rest: K places closed into a ring by
 equal shares. The ring is joined through the horizon, so neither end is kept fixed; and of the ways a and b recombine
 linearly only the turn fixes no end (adding fixes one, scaling two; §2), so the map the ring lies evenly on is the
 Cauchy. The capacity to read and the single vantage are then all the read's geometry needs, with one premise named:
-that a and b recombine linearly (R1686, R1719), put in for two members and coming out for three (§2; R1741). Geometry
-held whole, with sizes, the circle and π, takes one thing more, the declaration B = A (§6), and that is the thumb's own
-declaration, carried and then made for the whole (R1631).
+that a and b recombine linearly (R1686, R1719), which comes out for three members, and for a pair that is the same with
+or without a third (§2; R1741, R1742). Geometry held whole, with sizes, the circle and π, takes one thing more, the
+declaration B = A (§6), and that is the thumb's own declaration, carried and then made for the whole (R1631).
 
 **From the single vantage.** The ring, the remainder held, the ties and the map can be set in one chain, each step
 marked for what it stands on.
@@ -1241,9 +1259,9 @@ marked for what it stands on.
 
 So the Cauchy and the arithmetic of whole numbers both come out of one premise about a vantage (R1716), in the reverse
 of the classical order: the ring first, from the capacity, and the whole numbers after, as the record of times round.
-The chain puts in what the vantage does not give: linear recombination, or for three members what it comes out of (§2;
-R1741); and, for the arithmetic, a row of discrete things, same or different, and a mark. The relation space is not
-among them, since the vantage has it (R1719).
+The chain puts in what the vantage does not give: linear recombination, or what it comes out of (§2; R1741, R1742);
+and, for the arithmetic, a row of discrete things, same or different, and a mark. The relation space is not among them,
+since the vantage has it (R1719).
 
 Every piece is classical. The two derived together from one premise were searched for and not found, on a thin search
 (some thirty web searches, two papers read, no book). The nearest are the Cauchy as a Brownian particle's first exit
