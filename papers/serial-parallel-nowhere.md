@@ -12507,6 +12507,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   covered: why nothing is lost, and how one answer comes to be left. Known pieces (Poincaré, Zermelo, Landauer,
   Bennett, Kac); an unreviewed preprint argues much the same of records (Rahnama 2026). Candidate, not ruled; the
   paper is unchanged. No new number (R1698).
+- **The keeper, through our own reading, a note** (22 Dec 2026; Tom, of `plans/keeping.md`: "I don't think we have
+  anything new to say about this.   it might be interesting to explore however through our reading";
+  `plans/keeper.md`, `runs/keeper/check.py`). The wording offered in `plans/keeping.md` is not ruled. In shares alone:
+  a share added to itself crosses the join exactly when it stood past the nexus, so the bit the handover drops is a
+  crossing. A second share t, halved to the side s stood on, holds it: (s, t) ↦ (s handed over, t's half on that side)
+  loses nothing and undoes itself when the two are exchanged (69,458 pairs, exact). So a crossing of the join in one
+  relation space is a side of the nexus in another; for K slots, crossings in the one are the place in the other. A
+  keeper of K places holds the last log₂ K bits, the oldest pushed out; any finite row of keepers is one bigger ring,
+  whose own crossings none of them holds. A plain form of R1704's first conjecture and no proof: the second share is
+  put in, by asking that nothing be dropped. Classical (the baker's map, Rokhlin's natural extension, the odometer).
+  Candidate, not ruled; the paper is unchanged. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
