@@ -285,7 +285,7 @@ the deeper part: a present that keeps nothing, a past kept only as a sum, and an
 
 ## 9. Where it leads
 
-Essay 37 was offered as the way in to the series' central hypothesis, that what happens in the world is reads and
+Essay 37 was offered as the way in to the series' separate hypothesis, that what happens in the world is reads and
 writes in turn. Gravity was already the hypothesis's best exact case (RWC). Seen through the partnership it is also the
 clearest picture of it: what is there now is read at a body's place, the body puts itself down a step on, it carries
 only the sum of what was read, and the read comes again. Newton's cannonball falls round the Earth that way, a present

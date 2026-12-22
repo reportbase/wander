@@ -189,7 +189,7 @@ keeps. The cycle reaches shapes: gravity read as a kick (a read of the pull, R16
 closed ellipse its limit (RWC). But it never completes a count, so it closes a shape only as a limit; the round closed
 with its total is exact only on paper at the limit. That the others are its forms is a sorting by hand, not a test, and
 the part most likely to break it is the total in "facings joined". Who takes the cycle is still not said here; whether
-the world does is the series' central hypothesis.
+the world does is the series' world-of-cycles hypothesis.
 
 The cleanest example is a relay of standpoints (RLY, R1356–R1357). Each round reads by a uniform turn from some height
 above a line and writes where the turn lands: a point on the line that keeps no direction, the next round's foot. Any
@@ -234,7 +234,7 @@ next link taken in terms of the link just walked, a pair of whole numbers. Nothi
 
 Two cautions. Several of these checks are identities, true by how the chain is built, so they show the account is
 consistent, not that it is right. And the chain is the cycle of the paragraph above, so it stands where that stands: a
-way of synthesis and the central hypothesis, not a result.
+way of synthesis; that the world takes it is a separate hypothesis, not a result.
 
 Three things followed the same day (Tom, R1398–R1405; *Reads and Writes* §9; CHN runs 2–5, predictions first). What
 follows each first sentence is Claude's reading, not ruled.
@@ -327,7 +327,8 @@ depends on the way it is held (Tom, R1334, read by R1346 as the way rather than 
 - **No read can decide between them.** Past the corner a read cannot tell discrete writes from a continuum: the ripple
   is about 2e^(−2πH), four parts in a thousand at one thumb (CDW). And any test of the question is itself a read.
 
-This is a reading, and a consequence of the central hypothesis where the whole is held as the cycle holds it. It is not a claim about the
+This is a reading, and a consequence of the world-of-cycles hypothesis where the whole is held as the cycle holds it.
+It is not a claim about the
 world (R645, R900). Whether the world is discrete is physics' question, settled by measurement, not by this sorting.
 
 A clock is where this shows (R1498). Its one job is to bridge the continuous and the discrete, and it does it as a
@@ -360,7 +361,7 @@ contact. All of PTB's numbers could be predicted, and were, before it ran. What 
 - where a read runs out (at the first shape not star-shaped from it),
 - and the ways a sweep becomes the circle and the shapes beyond it.
 
-The read–write cycle remains the series' central hypothesis, not a result.
+That the world is made of such cycles remains a separate hypothesis, not a result.
 
 ---
 

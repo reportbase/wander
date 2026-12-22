@@ -2,7 +2,7 @@
 
 *The fifty-first of a series of essays on what can be known from where one stands. Draft, 19 December 2026 (Tom: "write
 an essay on what dch taught"). It tells what DCH found in its one run (`plans/dch-plan.md`; the runs file §79): the
-series' central hypothesis, that what happens is reads and writes in turn, asked when a write lands and how much of
+series' separate hypothesis, that what happens is reads and writes in turn, asked when a write lands and how much of
 one, on measurements of decoherence. It can be read alone, though essays 42 and 49 are behind it. It is written in
 R1687's and R1695's terms: the Cauchy is a density map whose purpose is to cull N into K, it is the stage, and a map of
 the same form met in a measurement is paint. The physics is decoherence theory and is named where it comes from; the
@@ -22,11 +22,11 @@ DCH was about that mark: when one is made, and how much of one.
 
 ## The clause that had no test
 
-The central hypothesis of *Reads and Writes* (§15) says what happens in the world is reads and writes in turn. Its two
-tests so far put the tick on by hand. TCK kicked an orbit once a tick. ZNO, the subject of essay 49, kept a slot once a
-tick, and found no tick. It found more than that. One pair of an ion's states turned about 10¹³ times in 960 seconds
-and kept 0.816 of its contrast, so at most a fifth of a keeping write landed on it in all that turning. A pair's own
-turning does not write.
+The world-of-cycles hypothesis of *Reads and Writes* (§15) says what happens in the world is reads and writes in turn.
+Its two tests so far put the tick on by hand. TCK kicked an orbit once a tick. ZNO, the subject of essay 49, kept a
+slot once a tick, and found no tick. It found more than that. One pair of an ion's states turned about 10¹³ times in
+960 seconds and kept 0.816 of its contrast, so at most a fifth of a keeping write landed on it in all that turning. A
+pair's own turning does not write.
 
 The hypothesis already says what does. A write records a read (R1319), and the hypothesis fails where a write has no
 read behind it. That clause had never been tested, and no paper or plan in the series spoke of the place where physics
@@ -214,11 +214,11 @@ a write landing at a meeting in a share set by a slope, is stated anywhere was n
 
 *Sources.* `plans/dch-plan.md` (predictions X1 to X4, K1 to K3, H1, H2, and the run's record); `runs/dch/` (`dch.py`,
 `dch_data.py` and their outputs); `papers/reads-and-writes-runs.md` §79; *Reads and Writes* §15, "When a write lands,
-and how much of one", with the central hypothesis above it and §5; the rulings R896, R1319, R1320, R1435, R1558, R1598,
-R1664, R1687, R1693 and R1695 in `papers/serial-parallel-nowhere.md`; essays 42 (the cycle), 44 (the density map and
-the cull) and 49 (the tick). Classical: Helstrom 1976; Wootters and Zurek 1979; Joos and Zeh 1985; Greenberger and
-Yasin 1988; Stern, Aharonov and Imry 1990; Gallis and Fleming 1990; Zurek 1991; Tegmark 1993; Pfau and others 1994;
-Chapman and others 1995; Englert 1996. Measurements: Kokorowski, Cronin, Roberts and Pritchard 2001 (arXiv
+and how much of one", with the world-of-cycles hypothesis above it and §5; the rulings R896, R1319, R1320, R1435,
+R1558, R1598, R1664, R1687, R1693 and R1695 in `papers/serial-parallel-nowhere.md`; essays 42 (the cycle), 44 (the
+density map and the cull) and 49 (the tick). Classical: Helstrom 1976; Wootters and Zurek 1979; Joos and Zeh 1985;
+Greenberger and Yasin 1988; Stern, Aharonov and Imry 1990; Gallis and Fleming 1990; Zurek 1991; Tegmark 1993; Pfau and
+others 1994; Chapman and others 1995; Englert 1996. Measurements: Kokorowski, Cronin, Roberts and Pritchard 2001 (arXiv
 quant-ph/0009044); Hornberger, Uttenthaler, Brezger, Hackermüller, Arndt and Zeilinger 2003 (arXiv quant-ph/0303093).
 Demos: `read-write.html` (the read–write cycle, running), `pool-cycle.html` (an engine's contacts as cycles),
 `cauchy-map.html` (the Cauchy map).

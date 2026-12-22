@@ -121,12 +121,12 @@ A read has a face and a write has lost it (R1316). A read is focused: it reads s
 falls, never everything and never nothing (R1319). A write records that read, and once written it has lost its face and
 joins every other write, faceless, in one pool; the next read focuses within that pool and writes again. There is no
 write without a read before it (R1317, R1435, R1632): a stone's size, a stride, a mark are each some read recorded. So
-reading and writing run as a cycle, read, write, read, and *Reads and Writes* takes that cycle as its central
-hypothesis, that it may be the engine of reality: a hypothesis, stated with what stands behind it and what would make
-it fail, never a result. Gravity is the cycle's one worked case: a read (the pull of the others' writes read at each
-body's place, its payload summed; R1632) and a write (each body moving by what was read there), stepped in turn, keep
-momentum and angular momentum exactly at every step, and Newton's motion is their limit as the step shrinks (RWC,
-exact; essay 33 §19).
+reading and writing run as a cycle, read, write, read, and *Reads and Writes* keeps as a separate hypothesis that the
+cycle may be the engine of reality: a hypothesis, stated with what stands behind it and what would make it fail, never
+a result. Gravity is the cycle's one worked case: a read (the pull of the others' writes read at each body's place, its
+payload summed; R1632) and a write (each body moving by what was read there), stepped in turn, keep momentum and
+angular momentum exactly at every step, and Newton's motion is their limit as the step shrinks (RWC, exact; essay 33
+§19).
 
 Between a read and a write with a size the two properties are one. A thing that is discrete has a boundary, so it has a
 size, so scaling moves it; a direction has no boundary and no size (a read is discrete as an act, not as a thing).
@@ -733,7 +733,8 @@ write, which of K slots, log₂ K bits, is a synthesis of log₂ K reads (R1664)
 two buckets, so a ratio and no direction; R1692) and on KiDS's galaxy shapes, which are directions, slots that each
 hold 1/K of the turn, fixed from K alone, carry log₂ K to within a few ten-thousandths of a bit, the count resting on
 the slots' equality and on no total; slots even on the chord keep all but 0.03 bits. That is one cycle stated so it can
-be measured; whether the world is such cycles is the central hypothesis, and its handle is still the tick's bound.
+be measured; whether the world is such cycles is the world-of-cycles hypothesis, and its handle is still the tick's
+bound.
 
 **A bit and the sweep over it** (R1645; Tom: "the full cycle is explained by the bit, which can be 0 or 1, which can be
 swept again continuosly.   seems like  0 and 1 are how the reads and writes cycle."; "picking a bit implies a relation

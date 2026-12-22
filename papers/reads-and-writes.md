@@ -1075,11 +1075,11 @@ slot kept and carried into the next read, by both routes alike. Where the browse
 is the stream's: its play, not the read's. The cycle is not a search, and it is not offered as one.
 
 **One cycle, not a world of cycles.** This is one read–write cycle, stated operationally. Whether the world is made of
-such cycles is a separate hypothesis (its handle TCK), not argued here. Time, where it enters, is counted in cycles,
-between acts, where the writes are (R1620). That hypothesis's handle is a tick, and it fixes none: measured orbits
-bound one below 3·10⁻⁷ of Mercury's period and a twentieth of a second in the double pulsar, and find no trace (TCK).
-Until the tick is tied to something the cycle names, the world of cycles is a reading, and no run is planned on it
-(R1698).
+such cycles is a separate hypothesis (R1745): nothing the paper claims of relation space, the read, the stage or the
+cycle rests on it. §15 states it, with what was measured. Time, where it enters, is counted in cycles, between acts,
+where the writes are (R1620). That hypothesis's handle is a tick, and it fixes none: measured orbits bound one below
+3·10⁻⁷ of Mercury's period and a twentieth of a second in the double pulsar, and find no trace (TCK). Until the tick is
+tied to something the cycle names, the world of cycles is a reading, and no run is planned on it (R1698).
 
 ## 6. The two vantages
 
@@ -1567,12 +1567,12 @@ the link between them, with a size and no face, is the write. Every link is s fr
 end. The unit circle is at each pivot, never round the whole shape; the one-pivot round is a chain of one. For a closed
 chain the interior is the near field, the exterior the far, the outline the corner all round, with the reach to the
 outline as the thumb (R1484, R1398). A shape has no face, so the next pivot may lie back past square, as at a star's
-tip: a pair's sign says so where a single slope cannot. Read, write, read, write: the cycle drawn as a shape, the
-central hypothesis, not a result. **Checked** exactly (CHN): with the read at a pivot defined as the next link against
-the last, n pivots are 2n − 4 fractions, unmoved by place, turn and size; the outline is rebuilt exactly; walked back
-each read is the reciprocal pair; one pivot sees 72% of a letter U and 38% of a spiral, the chain all of both; a
-misread link shows as a gap at closure. Several checks are identities by construction. A square's unit disc lies 75%
-outside it, a star tip's 92%.
+tip: a pair's sign says so where a single slope cannot. Read, write, read, write: the cycle drawn as a shape. That the
+world goes so is the separate hypothesis (§15), not a result. **Checked** exactly (CHN): with the read at a pivot
+defined as the next link against the last, n pivots are 2n − 4 fractions, unmoved by place, turn and size; the outline
+is rebuilt exactly; walked back each read is the reciprocal pair; one pivot sees 72% of a letter U and 38% of a spiral,
+the chain all of both; a misread link shows as a gap at closure. Several checks are identities by construction. A
+square's unit disc lies 75% outside it, a star tip's 92%.
 
 **Irregular shapes are the split's worked example** (R1431, R1610). The read gives the stage: the median at each
 pivot's corner whatever the figure, and from one pivot every star-shaped outline reads alike (R1331). The write gives
@@ -2197,11 +2197,12 @@ loops); streams and catalogues read by address, pairs and votes; and the cycle o
 passage gives its result first. One thing is said here for all of them: no data settle the stage (R1695). Where slots
 are even in the writer's turn, as in QND, HND and SFT, that is the play's layout, and bears on nothing of the Cauchy's.
 
-**The central hypothesis** (R1320; Tom: "This is read write cycle is very elegant, so much so that it might be engine
-of reality. Just a hypothesis."). What happens in the world is reads and writes in turn: a read holds a relation space
-whole, a write is what it leaves, the next read is of the writes accumulated, and continuous laws are the cycle at its
-limit (R807, R1239). A hypothesis, the paper's central one, not a result. It fails where a write has no read behind it
-(R1319); a nucleus decaying is the open case (R1435).
+**The world-of-cycles hypothesis** (R1320, R1745; Tom: "This is read write cycle is very elegant, so much so that it
+might be engine of reality. Just a hypothesis."). What happens in the world is reads and writes in turn: a read holds a
+relation space whole, a write is what it leaves, the next read is of the writes accumulated, and continuous laws are
+the cycle at its limit (R807, R1239). It is a separate hypothesis and not the paper's thesis: the read, the stage and
+the one cycle of §5 stand without it. Nor is it a result. It fails where a write has no read behind it (R1319); a
+nucleus decaying is the open case (R1435).
 
 **The tick's bound** (TCK) is the hypothesis's handle. A finite tick turns the periapsis back by C(e)·(2πh/P)² an orbit
 (C = −1.81 at Mercury's eccentricity, −3.95 at ½), so Mercury puts any tick under 3·10⁻⁷ of its orbit (2.4 s) and the
@@ -2818,12 +2819,12 @@ and the three conditions where the read wins are each classical in theory. What 
 inclined is a place where the numbers differ and the data choose, or a derivation measurably simpler (R918); neither
 has been found.
 
-**The hypothesis's own claims** (R1698; `plans/stock-take-3-dec-2026.md`). Sorted by what could show it false, every
-claim tested so far is an identity of the construction (no call, cost from K alone, the read's balance a count of
-steps, the curvatures), a reproduction (QND to SWN on measured plays, and all above), or a simple model of the cycle
-meeting a laboratory whose own theory does better (DCH, ZNO). The claims the classical account does not make are a tick
-and a physical K, both free numbers: measured orbits bound the tick below 3·10⁻⁷ of Mercury's period and a twentieth of
-a second in the double pulsar (TCK), and nothing names its size. So the read–write cycle stands as a complete π-free
+**The cycle's own claims** (R1698; `plans/stock-take-3-dec-2026.md`). Sorted by what could show it false, every claim
+tested so far is an identity of the construction (no call, cost from K alone, the read's balance a count of steps, the
+curvatures), a reproduction (QND to SWN on measured plays, and all above), or a simple model of the cycle meeting a
+laboratory whose own theory does better (DCH, ZNO). The claims the classical account does not make are a tick and a
+physical K, both free numbers: measured orbits bound the tick below 3·10⁻⁷ of Mercury's period and a twentieth of a
+second in the double pulsar (TCK), and nothing names its size. So the read–write cycle stands as a complete π-free
 reformulation, adequate wherever it has been taken, that as stated predicts nothing of its own. Two numbers named
 elsewhere are not the cycle's: ACT's K ≈ 4.807·N (§13) was worked out ahead from the classical pull of a row of masses,
 so the classical account gives it too, and Ω_m = 1/π is a registered prediction whose derivation is not accepted (the

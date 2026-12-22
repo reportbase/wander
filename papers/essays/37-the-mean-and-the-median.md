@@ -124,8 +124,8 @@ replaces the other, just as the weather report keeps both its numbers.
 
 Look at what the last three sections described: a read that holds the present and leaves a write; writes that
 accumulate into a record; a next read that meets those writes as paint and leaves another write. That is a cycle, and
-the series' central hypothesis is that it is not only how observing works but what happens in the world: reads and
-writes in turn (*Reads and Writes*, "The central hypothesis").
+the series' separate hypothesis is that it is not only how observing works but what happens in the world: reads and
+writes in turn (*Reads and Writes*, "The world-of-cycles hypothesis").
 
 **A read, on a continuous map, leaves a discrete write.** No thing reads: a thing is a write, discrete (R1679; the
 working wording, provisional until a write is understood, R1713), and what is read is a relation space. The read is one
@@ -163,11 +163,11 @@ date, a history joined into one whole, is the DHV's kind, the N relation space.
 ---
 
 **Sources and demos.** *Reads and Writes*, "Start here: the mean and the median", §1 "Why the read, deeper: the present
-and the past" and "DHV is the mean; SHV is the median" (R1438, R1439); the central hypothesis (R1320) and the gravity
-cycle (RWC). The Cauchy's median at the corner and missing mean: essay 2, essay 17, `theorem6.html`. Records as
+and the past" and "DHV is the mean; SHV is the median" (R1438, R1439); the world-of-cycles hypothesis (R1320) and the
+gravity cycle (RWC). The Cauchy's median at the corner and missing mean: essay 2, essay 17, `theorem6.html`. Records as
 history: essay 22 §13, essay 27 §11. Munro, J. I., and Paterson, M. S. (1980), "Selection and sorting with limited
-storage", *Theoretical Computer Science* 12(3), 315–323. Demos: `theorem6.html` (the
-median kept, the mean not), `one-read.html` (one read), `pool.html` (the cycle played).
+storage", *Theoretical Computer Science* 12(3), 315–323. Demos: `theorem6.html` (the median kept, the mean not),
+`one-read.html` (one read), `pool.html` (the cycle played).
 
 *Note, 20 December 2026 (R1701, R1702; Tom: "nothing  picks a point, they are just facing and  their capacity forces a
 selected point.", then "it's still unclear the order, it all seems to come to together as a package", then "update the

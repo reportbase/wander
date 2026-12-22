@@ -44,7 +44,7 @@ the single hemispherical vantage is the median, what one moment can compute (the
 no mean). A read holds no history, so a write made from the present can depart from the average. This is a
 correspondence between the two vantages and the two statistics, not a law of statistics: a present set of amounts can be
 averaged (a pull's payload at a place, §6.4.2), and the median of a history needs more than its mean. This is the way into
-the central hypothesis of* Reads and Writes *(its "Start here"; essay 37).*
+the world-of-cycles hypothesis of* Reads and Writes *(its "Start here"; essay 37).*
 
 *A first full draft (8 November 2026), from the outline in `plans/phy-outline.md`. Its geometry is* Reads and Writes*'s
 (`papers/readers-and-writers.md`), and where the two differ that paper stands. A read uses no trigonometry (*Reads
@@ -219,7 +219,7 @@ none of the ways. So whether the world physics describes is continuous or discre
 cycle, it is discrete in what is written and continuous in each read, the two taking turns and never whole at once. No
 read can decide between them: past the corner a continuous read cannot tell discrete writes from a continuum, the
 ripple about 2e^(−2πH) [exact: CDW], and any test of the question is itself a read. This is a reading, a consequence of
-*Reads and Writes*' central hypothesis where the cycle holds the whole, and no claim about the world: whether space,
+*Reads and Writes*' world-of-cycles hypothesis where the cycle holds the whole, and no claim about the world: whether space,
 time or matter is discrete is physics' question, settled, if at all, by measurement.
 
 This paper takes the line at its word and turns to physics. If physics is the writing, two questions follow. Which
@@ -356,7 +356,7 @@ screen square to the look follow the two-dimensional Cauchy, 1/(2π(1 + r²)^(3/
 look (the dual hemispherical vantage's cos³α, α the angle off the look, r = tan α). The Cauchy is best read as a *heat*: a continuous weight over the directions, hottest along the
 look, given whole before anything arrives.
 
-**The sweep, one unit** (R1643). The sweep is given whole and at once, not iterated, indexed or totalled as it goes (which is what the arctangent, written as a function of s, implies), and it cannot be divided: no part of it is a sweep, since a piece loses home or the horizon and with them the exchange that fixes the corner. What is laid on it in parts is an address or a slot, the play. So it is observation's unit, smallest as a unit and not as a size: a density map over every value between 0 and 1, whose own symmetry fixes the corner, the near field's border. Its ends are a bit's 0 and 1; the bit is the write's unit, the sweep the read's (*Reads and Writes*, §3 and the central hypothesis). [reading]
+**The sweep, one unit** (R1643). The sweep is given whole and at once, not iterated, indexed or totalled as it goes (which is what the arctangent, written as a function of s, implies), and it cannot be divided: no part of it is a sweep, since a piece loses home or the horizon and with them the exchange that fixes the corner. What is laid on it in parts is an address or a slot, the play. So it is observation's unit, smallest as a unit and not as a size: a density map over every value between 0 and 1, whose own symmetry fixes the corner, the near field's border. Its ends are a bit's 0 and 1; the bit is the write's unit, the sweep the read's (*Reads and Writes*, §3 and the world-of-cycles hypothesis). [reading]
 
 **The read is the heat map, and synchronous.** (R1539–R1542.) A read is the whole map, the heat at every reading at
 once, not one value on it; arctan, which turns the map into one number accumulated from home, is the DHV's. The same
@@ -1073,7 +1073,7 @@ direction (R1319), joining no facings, keeping nothing, a faceless sum (R1240). 
 the field at every place at once, Newton's continuous motion as the cycle's limit), by its way (R1332, R1346),
 continuous or discrete by how it is held (R1334). GRV was exact at 50 digits, one clause killed by my guess (how many
 of a cube shell's opposite columns differ). Ease of derivation persuades and is not evidence that the world is
-arranged by the stage, which stays the central hypothesis's question (R1229). Say that a pull read at a place, laid on a plane, has the stage's form, never that gravity uses the Cauchy (R1343). [exact: GRV]
+arranged by the stage, which stays the world-of-cycles hypothesis's question (R1229). Say that a pull read at a place, laid on a plane, has the stage's form, never that gravity uses the Cauchy (R1343). [exact: GRV]
 
 *Cauchy, then the inverse square, then gravity* (R1228, R1344). Three steps, each adding one thing; an order of need,
 not of time or cause.
@@ -1148,7 +1148,7 @@ rounding (the pericentre turned 10⁻¹⁴ rad in 1000 orbits), where a fixed ti
 tick set naively by the place drifts in energy; the orbit's clock parts from the seconds' by 0.11 in 6283. The clock
 that keeps the shape is not the one that counts seconds. [float64: CLK]
 
-*Reads and Writes* takes the cycle as its central hypothesis (R1320, R1484): one read–write cycle on one stage, played two ways (dynamics with no single face, faced observation; two cycles until R1632), continuous laws their limit; reads kept as writes build
+*Reads and Writes* keeps as a separate hypothesis that the world is such cycles (R1320, R1484): one read–write cycle on one stage, played two ways (dynamics with no single face, faced observation; two cycles until R1632), continuous laws their limit; reads kept as writes build
 RWC's ellipse, closed only in the limit (R1348). Its one handle on data is a bound on a
 tick. Late reads break angular momentum secularly at 4π(μ/M)(v_rel/c) an orbit, and momentum for unequal masses; reads aimed where the partner is carried are third order; per-body clocks keep the laws only paired (RWC run 3); with a
 clock per pair and the time common, momentum and angular momentum stay exact and the figure-eight breaks at coarse
@@ -2541,7 +2541,7 @@ It changes no physics. It sorts, and the sort gives four working rules.
   third order (angular momentum, (π/3)(v_rel/c)³ for equal masses) and second or third (momentum, ((m₂ − m₁)/M)(v_rel/c)²
   for unequal masses), as a moving source's field carries them (MVM; Carlip 2000 for general relativity). A clock per
   body keeps both laws only when the kicks are paired, and paired the pair's ticks are a shared clock again; the energy
-  band survived a never-repeating schedule. Every number is classical. What it says about the central hypothesis, read
+  band survived a never-repeating schedule. Every number is classical. What it says about the world-of-cycles hypothesis, read
   plainly: the cycle's exact laws, as RWC has them, belong to the present read and a common time, so a cycle of late reads with no common time does not yet keep them; whether a read carrying more (the acceleration, or EIH's velocity terms)
   or something in the space between closes the budget is open. Recorded here, not in *Reads and Writes*; Darwin's and
   EIH's direct interactions keep momentum to first post-Newtonian order at equal coordinate times, and Wheeler–Feynman's

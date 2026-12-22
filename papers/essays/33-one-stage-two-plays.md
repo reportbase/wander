@@ -670,7 +670,7 @@ squared, and the closed ellipse is the limit (R1318). The cycle is also a way of
 orbit) from reads kept as writes, and closing it only in the limit (R1348). Read-then-write and write-then-read are one
 cycle seen a read apart, so from inside it no first term shows. A read is specific, focused on something; a write
 records it and joins every other write, faceless; the next read focuses within them all (R1319). Tom then took the step
-to a hypothesis: that this cycle "might be engine of reality" (R1320). *Reads and Writes* has it as its central
+to a hypothesis: that this cycle "might be engine of reality" (R1320). *Reads and Writes* has it as a separate
 hypothesis (§15), with its precedents (Leibniz's monads, Whitehead's occasions, the cellular automata, Wheeler's
 registrations, relational quantum mechanics, causal sets) and what sets it apart: the test that sorts read from write,
 and the cycle computed where it can be.

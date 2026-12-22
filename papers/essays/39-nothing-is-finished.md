@@ -29,7 +29,9 @@ This essay is about that gap: between a world that only ever acts where it is, a
 
 What happens at a place with no single facing is a **read** whose payload is summed (R1632): everything arriving there, from every direction, its faces cancelling, nothing kept. Gravity at a place is one: the pull of each mass, weighted by its direction, summed, no memory (essay 33, essay 38). After a read, a **write**: the thing puts down its new state, a step on, a dent, a mark. Then the next read finds it there.
 
-That is the whole mechanism in the series' central hypothesis (*Reads and Writes*, before its abstract): reads and writes in turn, each at its own place, the read the stage to various plays (R1632). It is a hypothesis, not a result. But the cases worked so
+That is the whole mechanism in the series' world-of-cycles hypothesis (*Reads and Writes* §15): reads and writes in
+turn, each at its own place, the read the stage to various plays (R1632). It is a hypothesis, not a result. But the
+cases worked so
 far all have its shape:
 
 - **A planet.** Each moment the pull of the Sun is read at its place, from where the Sun is now, and the planet is put
@@ -209,7 +211,7 @@ about where the whole lives, in records that close things, not about which creat
 running sum of its flight, which is a record; whether any such record ever closes into a whole is not taken up here.
 
 It does not say the world is discrete, or that it runs a program. A read and a write are the series' words for what the
-cases show; whether the world is a cycle of them is the central hypothesis, untested in general.
+cases show; whether the world is a cycle of them is the world-of-cycles hypothesis, untested in general.
 
 It does not make a claim about cause or purpose. Maupertuis read least action as design; this essay reads it as a sum.
 Neither reading changes a number.
@@ -226,7 +228,8 @@ thing, made by summing the other two to their end. It is made in records, and it
 
 ---
 
-**Sources and demos.** *Reads and Writes*, the central hypothesis; §1 "Why the read, deeper" (R1239, R1438–R1443); §7's
+**Sources and demos.** *Reads and Writes*, the world-of-cycles hypothesis; §1 "Why the read, deeper" (R1239,
+R1438–R1443); §7's
 gravity homes (RWC, GSH, R1241, R1435); §8 "One pick, three surfaces, and where π enters" (R1508–R1514); §9 "What is free,
 and what π costs" (R807). Essays 33 (*One stage, three plays*), 36 (*What a count cannot finish*), 37 (*The mean and the
 median*), 38 (*The pull and the carried sum*). Hero of Alexandria, *Catoptrica*; Fermat's letters on refraction

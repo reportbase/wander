@@ -2,7 +2,7 @@
 
 *The fifty-third of a series of essays on what can be known from where one stands. Draft, 19 December 2026 (Tom: "write
 an essay on what qnd taught"). It tells what QND found in its one run (`plans/qnd-plan.md`; the runs file §80): the
-series' central hypothesis, that what happens is reads and writes in turn, asked how one write is made of many reads,
+series' separate hypothesis, that what happens is reads and writes in turn, asked how one write is made of many reads,
 on a measurement that counted photons without losing them. It can be read alone, though essays 49 to 52 are behind it.
 It is written in R1687's and R1695's terms: the Cauchy is a density map whose purpose is to cull N into K, it is the
 stage, and what a measured play lays on it is paint. The physics is the theory of repeated measurement and is named
@@ -28,8 +28,8 @@ detector. Each opening is one atom.
 
 ## Half of a write
 
-The series' central hypothesis says what happens in the world is reads and writes in turn (R1320). A read holds a
-relation space whole. A write is what it leaves, one slot kept of K. The next read is of the writes so far.
+The series' world-of-cycles hypothesis says what happens in the world is reads and writes in turn (R1320). A read holds
+a relation space whole. A write is what it leaves, one slot kept of K. The next read is of the writes so far.
 
 Three runs had tested it. TCK put a write that adds an amount on a tick and bounded the tick. ZNO put a write that
 keeps a slot on a tick and found no tick. DCH then asked when a write lands, on measurements of decoherence, and found
@@ -226,7 +226,8 @@ was not searched.
 
 *Sources.* `plans/qnd-plan.md` (predictions X1 to X5, M1 to M4, and the run's record); `runs/qnd/` (`qnd.py`,
 `bands.py`, `qnd_data.py` and their outputs); `papers/reads-and-writes-runs.md` §80; *Reads and Writes* §15, "One write
-by many reads", with the central hypothesis above it, and §5, "One write, two routes" and "The cycle closed, with no
+by many reads", with the world-of-cycles hypothesis above it, and §5, "One write, two routes" and "The cycle closed,
+with no
 ledger"; the rulings R1319, R1320, R1435, R1558, R1598, R1626, R1664, R1665, R1668, R1687 and R1695 in
 `papers/serial-parallel-nowhere.md`; essays 49 (the tick), 50 and 52 (the K-slot cycle) and 51 (the meetings).
 Classical: Chernoff 1952; Brune, Haroche, Lefevre, Raimond and Zagury 1990; Fuchs and Caves 1994; Bauer and Bernard
