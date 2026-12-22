@@ -12478,6 +12478,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   back or is gone), not to contact; this corrects R1748's entry. An inverse-cube pull can go round many times, which
   the directions before and after do not hold; an orbit gives back all it passed on, with one more time round.
   Candidate, not ruled. No new number (R1698).
+- **A record kept in part, a note** (22 Dec 2026; Tom: "work on the record"; `plans/record-in-part.md`,
+  `runs/record-in-part/check.py`). How much is kept is a share, a² + b² = 1 (the arc), and not a whole write now and
+  then, which would keep a + b ≤ 1 (the chord): the points ERA run 1 read from Schwindt, Kwiat and Englert (1999) pass
+  1 at six settings of seven, reaching 1.397. After a meeting the two are left equally mixed and together lose nothing
+  (741 slopes, exact), so what is kept is kept between them, by neither alone. A read never wrong but sometimes silent
+  answers with chance 1 − a: the record can be read all or nothing and is not kept so. Many meetings multiply their
+  overlaps, so the whole write is the limit of parts, and a record is firm by how many hold it. No crossing of the
+  join in a part kept; the jump is the later read's. Leans on quantum mechanics put in; how one answer is left is not
+  touched. All known; the chord against the arc as the test was not found in two searches. Candidate, not ruled; the
+  paper is unchanged. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
