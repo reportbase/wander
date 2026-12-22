@@ -10151,6 +10151,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   stably, with no gravity (`runs/read-alone/tube.py`). Not shown: that any two things have something that acts on both
   alike; that the result says anything of the two outside the tie, both drivers making the relation space (R1752).
   Classical pieces, the assembly not searched; no new number (R1698).
+- **R1757** (22 Dec 2026; Tom: "work it out first"; then, of the wording Claude offered, "yes, record the ruling and
+  correct them"). The wording: the thumb is the read's unit. What drives it says how a stands to b, and that is the
+  one thing a read has free once its two ends are kept. Half of the read lies on each side of the thumb. The read's
+  centre is home, which the orientation gives, not a and b. Corrects one clause of R1756: for "the read, its peak and
+  its ring of K, stands about the thumb" read "the read, with its ring of K, is counted in the thumb". R1755 stands:
+  counted in the thumb, a = b is where it is. Agrees with R1580 and R1677 (the thumb the stage's median) and sorts the
+  pivot from the picked point (R1633): the orientation gives the one (R1739, R1744), what drives the thumb the other.
+  R1751 is untouched, any place able to be home. Worked in `plans/centre-or-unit.md` and
+  `runs/read-alone/centre-unit.py`. Put in: linear recombination (R1686), and that the driver gives a ratio and
+  nothing more; something that turned a read as well would be a second driver, and none is known here. Classical
+  pieces; no new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -12687,14 +12698,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   peak stands on it (R1751, R1756, `plank.html`); as its unit home stays at all a and half the weight lies each side
   of it (R1580, R1677). They are different reads: at a = 8 and b = 2 the nearest half of the read runs from b/a = −3/5
   to 5/3 with the thumb as centre, and from home to b/a = 1/4 is half with it as unit (`runs/read-alone/tube.py`).
-  What drives the thumb gives a place and does not say which. No new claim.
+  Settled after, R1757: its unit. No new claim.
 - **Centre or unit, worked out** (22 Dec 2026; Tom: "work it out first"; `plans/centre-or-unit.md`,
   `runs/read-alone/centre-unit.py`). The driven thumb is the read's unit. As centre it changes no density, only where
   the slots are cut; as unit half the weight from all a to all b lies up to the thumb at every m, where as centre it
   is 2 atan(m)/π; with all a and all b kept, a linear recombination has one number free, the scale, and the driver
   gives one number; and only as unit do the slots' edges stay the same places when b is counted in another unit. The
   centre is home, the orientation's (R1739, R1744). Would correct a clause of R1756 and the ring on `plank.html`.
-  Offered, not ruled. No new number (R1698).
+  Ruled after, R1757. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

@@ -1,13 +1,14 @@
 # Is the driven thumb the read's centre or its unit?
 
 *22 December 2026 (Tom: "work it out first"). Exact mathematics, no data. `runs/read-alone/centre-unit.py`, a second.
-Essay 63 left the question open; this is the answer offered. Not ruled.*
+Essay 63 left the question open; this is the answer. Ruled the same day, R1757 (Tom: "yes, record the ruling and
+correct them").*
 
 ## The question
 
 What drives the thumb (R1755, R1756) gives one place: m = b/a where the two are level. As the read's *centre*, the
 ring is turned to stand on m, s → (s − m)/(1 + ms). As its *unit*, home stays at all a and places are counted in the
-thumb, s → s/m. `plank.html` draws the first. R1580 and R1677 say the second.
+thumb, s → s/m. `plank.html` drew the first. R1580 and R1677 say the second.
 
 ## What was found
 
@@ -34,13 +35,13 @@ picked point of R1633, with the thumb the gap between them.
 "Any centre" (R1751) is untouched. Any place can still be home, and the read is the same from each. It is only that
 the two streams do not say which.
 
-## What would have to change
+## What was changed
 
-- **R1756**, one clause. "The read, its peak and its ring of K, stands about the thumb" would read "the read is
-  counted in the thumb, half on each side, with home where the orientation puts it".
-- **`plank.html`.** Its ring is turned to the thumb. It should be counted in the thumb: home stays, the thumb always
-  has half on each side, and what moves is which places the slots' edges fall on. Those edges can be drawn on the tube
-  and the plank themselves.
+- **R1756**, one clause. "The read, its peak and its ring of K, stands about the thumb" now reads "the read is counted
+  in the thumb, half on each side, with home where the orientation puts it".
+- **`plank.html`.** Its ring was turned to the thumb. It is counted in the thumb now: home stays, the thumb always has
+  half on each side, and what moves is which places the slots' edges fall on. Those edges are drawn on the tube and
+  the plank themselves.
 - **The paper**, §5, "A plank on a log" and "One mechanism", the same clause; **essay 63**, its open section.
 - **R1755** stands as it is: the thumb is driven to the nexus, and counted in the thumb a = b is where it is.
 
