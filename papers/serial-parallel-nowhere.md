@@ -9468,8 +9468,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - **What it changes.** R1716's list of what the chain puts in loses the relation space: linear recombination for the
     geometry; a row of discrete things, same or different and a mark for the arithmetic. R1684 stands as what the claim
     is about (the read, not existence).
-  - **What it does not rule.** That linear recombination is forced; what a write is (R1706, R1713); R1704's
-    conjectures. Every piece classical; no new number (R1698).
+  - **What it does not rule.** That linear recombination is forced (R1740 since); what a write is (R1706, R1713);
+    R1704's conjectures. Every piece classical; no new number (R1698).
   - **In the papers.** *Reads and Writes* §5 gains "What the vantage has", "From the single vantage" names what is
     still put in, and §1's "The relation space is what is read" points to it; `plans/assembly-map.md` moves the
     relation space out of "Put in".
@@ -9935,6 +9935,26 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     alike); classical (a facing plus a roll gives an orientation in space), the reading ours. No new number (R1698).
   - **Carried out.** CLAUDE.md a line, R1738's open point pointed here; *Reads and Writes* §5 and a header line;
     `plans/stage-at-a-prime.md` §8; `docs/files.md`.
+- **R1740** (22 Dec 2026; Tom: "Work on the premise"; the wording offered, "Record the ruling"). With three members
+  linear recombination is not a premise. Any place can be home and any across, a read from one member keeps the ratio
+  of the other two, and the ends are ordinary places; from these the shares recombine linearly and the pair's weight is
+  the Cauchy. With two members alone the linear rule is still put in. Refines R1686, R1719, R1739.
+  - **Two.** Any increasing map of the share that keeps the exchange gives a composition reaching both ends, the
+    lemniscate's among them, smooth at the ends too. No size does not help.
+  - **Three.** Reads from three homes must meet in the same places. By Ceva on the sphere their bearings' ratios
+    multiply to 1, as the shares do, so the map is a power, s^k (Cauchy's functional equation). Ordinary ends leave k =
+    1. At k = ½ the weight is Jeffreys's, the members squares of components.
+  - **A trade, not a removal.** The first condition is the sphere's turns said without the word; the second is R1739's;
+    the third is new and does the last step alone, and R1580's near field in proportion cannot be cited as its proof. K
+    plays no part.
+  - **Wording.** Say "with three members the linear rule comes out", naming the three conditions; never that the
+    vantage or the capacity forces it, that it is derived from nothing, or that it holds for a pair alone.
+  - **Checked.** `runs/linear-premise/check.py`: the powers meet, the lemniscate misses by up to 0.111, Bayes–Laplace
+    by 0.139; any three homes, 200 cases in whole numbers. Account: `plans/linear-premise.md`.
+  - **Not ruled.** That a faced hemisphere, with a whole ring of directions across it, has three members of itself; why
+    the ends are ordinary. Every piece classical, thinly searched. No new number (R1698).
+  - **Carried out.** CLAUDE.md a line, R1719's open point pointed here; *Reads and Writes* §2, §5 and a header line;
+    notes in `plans/linear-premise.md`, `plans/cauchy-own-terms.md` and `plans/assembly-map.md`; `docs/files.md`.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -12221,6 +12241,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   wording in `plans/linear-premise.md`. No ruling, no new number. Also §5's rewritten paragraphs were read against the
   old text: no claim changed; one sentence, that four steps of the nexus come home, now stands with the circle and not
   the ring.
+- **R1740 recorded** (22 Dec 2026; Tom: "Record the ruling"). With three members linear recombination comes out of
+  three conditions on homes, reads and ends; with two it is put in.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

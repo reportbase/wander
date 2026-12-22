@@ -2,7 +2,7 @@
 
 22 Dec 2026 (Tom: "Work on the premise"). A working note on the one premise the read's geometry still puts in, that a
 and b recombine linearly (R1686, R1719). No run on data: exact mathematics, checked by `runs/linear-premise/check.py`
-(output beside it). No ruling. Nothing here changes the paper until one is made.
+(output beside it). Ruled since, R1740 (at the end).
 
 ## The question
 
@@ -97,3 +97,5 @@ read from one member keeps the ratio of the other two, and the ends are ordinary
 recombine linearly and the pair's weight is the Cauchy. With two members alone the linear rule is still put in.* It
 would refine R1686 and R1719, and change §2 ("What each premise gives") and §5 ("What the vantage has", "From the
 single vantage").
+
+**Ruled** (22 Dec 2026; Tom: "Record the ruling"): R1740, in the wording offered.
