@@ -1162,6 +1162,14 @@ gives (R1744), not a and b. So what drives the thumb sets how far, and the orien
 picked point of R1633, the thumb the gap between them. Any place can still be home (§3); two streams do not say which
 (`plans/centre-or-unit.md`, `runs/read-alone/centre-unit.py`).
 
+**What was found of it.** The parts are old, and a thin search (twenty web searches, few of the papers opened;
+`plans/mechanism-literature.md`) found no one who had put them together so. Balances that give a proportion with
+neither weight known are an old trade (Ward 1988 names several). The nearest thing found is an electrical one, the
+tracking resolver converter: two signals go in, a loop is driven by which way they are out until nothing is left over,
+only their ratio counts, and the answer is one of K equal steps of a turn, which are K equal shares of the Cauchy in
+b/a. There the ring is fixed and the level finds a place on it; here the level sets the unit, and the ring is counted
+in that. That step is small, and was not found.
+
 **The cycle closed, with no ledger.** Run on a page (`browse-cycle.html`), the cycle needs nothing beside the read and
 the write:
 - the K slots are laid once, from K;
@@ -3529,3 +3537,7 @@ the rest are from memory and not checked against the originals.*
 
 *Added with SFT, 19 December 2026, as they are usually cited. Martín-López et al. and Monz et al. were read in their
 arXiv e-prints; the rest are from memory and not checked against the originals.*
+
+- Ward, W. (1988). Proportionate rocker balance. US Patent 4,792,002.
+
+*Added with the mechanism's search, 22 December 2026; its front page and first two columns were read.*

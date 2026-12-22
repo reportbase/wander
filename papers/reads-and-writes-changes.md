@@ -379,3 +379,5 @@ assembly seems like a mechanism, just plug in a and b"; "yes, record the ruling"
 make the tube demo").*
 *22 December 2026: R1757 recorded, with a passage in §5, "The thumb is the unit"; the two passages before it had the
 read stand about the thumb and are corrected (Tom: "work it out first"; "yes, record the ruling and correct them").*
+*22 December 2026: §5 says what a thin search found of the mechanism, after "The thumb is the unit" (Tom: "yes, search
+for it"; `plans/mechanism-literature.md`).*
