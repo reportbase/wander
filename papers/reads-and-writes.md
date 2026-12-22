@@ -411,35 +411,49 @@ was searched for and not found stated (`plans/far-end-twice.md`).
 freedom, a share from 0 to 1, the quarter turn, π/2 in the share's angle. A second thing, full or empty relative to the
 first, adds a partner and no freedom: the chord a + b = 1, still one share. A third adds one: the triangle a + b + c =
 1 (§1). With n members the relation space is every way n shares stand that total 1, n − 1 freedoms (classically the
-simplex). The weight on it is 1/|x|ⁿ per unit, |x| the length of the shares taken as a vector: 1 where one member is
-full and the rest empty, greatest at the nexus where all are equal, 2 for two and 3√3 for three. Its total is the
-all-positive share of the sphere of n directions, 2π^(n/2)/Γ(n/2)/2ⁿ: π/2 for two, π/2 again for three (an octant,
-4π/8), π²/8 for four, π²/12 for five. Counted instead by facings, π/2 each, one is π/2, two π, four 2π, eight 4π, the
-sphere held whole, and the count stops there because the next orthant is π²/8. A member added keeps the old places as a
-face of the new, where the new member is empty, but not the old weight there: on the face c = 0 of the triangle the
-weight is 1/(a² + b²)^(3/2), not the chord's 1/(a² + b²) (MEM run 1). All of it, the count and how it is counted, the
-freedoms, the weight, the total and where K pointers lie, is the stage's configuration, set by the read. The paint is
-whatever shows up where a pointer points, and it is the same under every configuration: the paint has no reason to care
-whether the relation space has one member or eight (R1732). That gives the split a clean reason. Whatever a
-configuration changes is the stage, and whatever stays the same under every configuration is the paint. So every total,
-π included, is a configuration's and never the paint's, the completion said for every count (R1639), and no data settle
-the configuration, as none settle the weight (R1695). "The stage is fixed" means the same whatever is played;
-configured means set by the read, as K is (§3). Why a read has the members it has is not known: the reason is not in
-the paint, which is the same under all of them, and not in the total, which follows from the count. A member is a
-facing, and three relations a, b and c are three members standing relative to each other, the triangle's π/2 that
-configuration's total; facings laid side by side, π/2 each, are another configuration (R1733). The statement is partly
-true by definition, the paint being what is pointed at, and bears on data only where data are shown to fall on one
-side. The pieces are classical (the orthants' areas; a chart chosen freely and what is described indifferent to it;
-parametricity, Reynolds 1983); the assembly is the series', not searched. **Measured (MEM).** The read of a pair does
-not change with the number of members: for n = 2 to 8, a million places each, the pair's median and its K slots (K = 2
-to 64, laid from the map alone) stand within bands sized beforehand from simulated whole samples, while one member's
-being the greatest (1/n), the total and one member's median share change with n as the configuration's own (MEM run 1).
-The same holds with the others held in direction (x₃/|x| in thirds, run 2) and fails with their share of the whole held
-(x₃/Σx in thirds, run 1, killed, by up to 10.5 times the band): in directions the members are independent of one
-another, in shares they are not. A reproduction, the classical fact the turn-invariance of the even weight on
-directions (`plans/mem-plan.md`). It measures the half of R1732 that is not true by definition: the read's own result
-is the same under every count of members while the stage's numbers move on the same draws, and the one place the count
-reaches into a pair is where a whole, the double vantage's, has been put in (essay 60).
+simplex).
+
+*The weight and the total.* The weight on that relation space is 1/|x|ⁿ per unit, |x| the length of the shares taken as
+a vector: 1 where one member is full and the rest empty, greatest at the nexus where all are equal, 2 for two and 3√3
+for three. Its total is the all-positive share of the sphere of n directions, 2π^(n/2)/Γ(n/2)/2ⁿ: π/2 for two, π/2
+again for three (an octant, 4π/8), π²/8 for four, π²/12 for five.
+
+*Counted by facings.* At π/2 each, one is π/2, two π, four 2π, eight 4π, the sphere held whole, and the count stops
+there because the next orthant is π²/8.
+
+*A member added* keeps the old places as a face of the new, where the new member is empty, but not the old weight
+there: on the face c = 0 of the triangle the weight is 1/(a² + b²)^(3/2), not the chord's 1/(a² + b²) (MEM run 1).
+
+*The stage is what is configured.* All of it, the count and how it is counted, the freedoms, the weight, the total and
+where K pointers lie, is the stage's configuration, set by the read. The paint is whatever shows up where a pointer
+points, and it is the same under every configuration: the paint has no reason to care whether the relation space has
+one member or eight (R1732).
+
+That gives the split a clean reason. Whatever a configuration changes is the stage, and whatever stays the same under
+every configuration is the paint. So every total, π included, is a configuration's and never the paint's, the
+completion said for every count (R1639), and no data settle the configuration, as none settle the weight (R1695). "The
+stage is fixed" means the same whatever is played; configured means set by the read, as K is (§3).
+
+*What is not known, and what is ours.* Why a read has the members it has is not known: the reason is not in the paint,
+which is the same under all of them, and not in the total, which follows from the count.
+
+A member is a facing, and three relations a, b and c are three members standing relative to each other, the triangle's
+π/2 that configuration's total; facings laid side by side, π/2 each, are another configuration (R1733). The statement
+is partly true by definition, the paint being what is pointed at, and bears on data only where data are shown to fall
+on one side. The pieces are classical (the orthants' areas; a chart chosen freely and what is described indifferent to
+it; parametricity, Reynolds 1983); the assembly is the series', not searched.
+
+**Measured (MEM).** The read of a pair does not change with the number of members: for n = 2 to 8, a million places
+each, the pair's median and its K slots (K = 2 to 64, laid from the map alone) stand within bands sized beforehand from
+simulated whole samples, while one member's being the greatest (1/n), the total and one member's median share change
+with n as the configuration's own (MEM run 1). The same holds with the others held in direction (x₃/|x| in thirds, run
+2) and fails with their share of the whole held (x₃/Σx in thirds, run 1, killed, by up to 10.5 times the band): in
+directions the members are independent of one another, in shares they are not. A reproduction, the classical fact the
+turn-invariance of the even weight on directions (`plans/mem-plan.md`).
+
+It measures the half of R1732 that is not true by definition: the read's own result is the same under every count of
+members while the stage's numbers move on the same draws, and the one place the count reaches into a pair is where a
+whole, the double vantage's, has been put in (essay 60).
 
 ## 3. The read
 
@@ -545,31 +559,42 @@ classical theorem, and each has had a first working, in exact fractions or to 30
   against the stage as K slots hold it. An even paint fills the capacity and says nothing of itself (D_K = 0); a paint
   that always arrives in one slot leaves the write nothing (H_K = 0, D_K = log₂ K). D_K never falls as K doubles and
   rises to D(ν‖μ): for Bayes–Laplace 0, 0.0213, 0.0293, 0.0315 bits at K = 2, 4, 8, 16, to 0.0323 = (ln(π/2) + π/2 −
-  2)/ln 2; for 2/(1 + s)³, which the exchange does not keep, 0.189 at K = 2, to 0.311. What a record learns of the
-  paint is this lean: the chance that an even paint leaves a record with these slot counts falls as 2^(−n·D_K) in n
-  writes (Sanov 1957; Stein's lemma, Cover and Thomas 2006). The stage is the reference that entropy on a continuum
-  needs (Jaynes 1963, 1968, the limiting density of discrete points). The shortfalls from log₂ K measured above are D_K
-  for those paints; a test that asks whether a stream falls as the Cauchy measures D, the play's lean, and never the
-  stage.
+  2)/ln 2; for 2/(1 + s)³, which the exchange does not keep, 0.189 at K = 2, to 0.311.
+
+  What a record learns of the paint is this lean: the chance that an even paint leaves a record with these slot counts
+  falls as 2^(−n·D_K) in n writes (Sanov 1957; Stein's lemma, Cover and Thomas 2006). The stage is the reference that
+  entropy on a continuum needs (Jaynes 1963, 1968, the limiting density of discrete points).
+
+  The shortfalls from log₂ K measured above are D_K for those paints; a test that asks whether a stream falls as the
+  Cauchy measures D, the play's lean, and never the stage.
+
 - **Recalibrating is a Möbius map.** A calibration is a pivot m and a thumb c, and the share against it is w = (x −
   m)/c. Recombine the two parts by any real Möbius map g that keeps the order: the pivot and the thumb go to g(m + ic)
   (McCullagh 1992), the density's form c dx/((x − m)² + c²) is unchanged, and the new share is the old with one
-  relation composed, w′ = w ⊕ τ, τ the same for every x. So two calibrations differ by three numbers and no more: a
-  pivot moved, a thumb changed, the slots slid. These are §2's three ways of composing, adding, scaling and relating,
-  each doing one part of every recalibration (classical: Iwasawa 1949). The Cauchy family's closure under Möbius maps,
-  which classical has as a fact about a family of laws, is here the set of all calibrations of one map. K slots land on
-  K slots only when τ composed K times is home; otherwise they are slid. Checked exactly on 209 maps.
+  relation composed, w′ = w ⊕ τ, τ the same for every x.
+
+  So two calibrations differ by three numbers and no more: a pivot moved, a thumb changed, the slots slid. These are
+  §2's three ways of composing, adding, scaling and relating, each doing one part of every recalibration (classical:
+  Iwasawa 1949). The Cauchy family's closure under Möbius maps, which classical has as a fact about a family of laws,
+  is here the set of all calibrations of one map. K slots land on K slots only when τ composed K times is home;
+  otherwise they are slid. Checked exactly on 209 maps.
+
 - **A still paint and a moved one.** With the pivot, the thumb and K left as they are, a paint that has not moved
-  leaves the same slot, and a change registers only when an edge is crossed. Under the handover it is otherwise: a
-  paint that has not moved leaves another bit at every pass, the next digit of its address, and the digits do not end.
-  Of 294 rational shares none came to home, the nexus or the horizon in 11 passes, and each one's bits were the binary
-  digits of its weight fraction (classical: Niven; the doubling map); the exact remainder is a fraction twice as long
-  at each pass. So the cycle's writes do not need the paint to move. A finite capacity laid on a continuous paint
-  leaves a remainder at every pass, and under the Cauchy the remainder stands on the same calibrated stage (§5), so one
-  calibration serves every pass. A lean is paid in the first passes: Bayes–Laplace's carry 1, 0.979, 0.992, 0.998 bits,
-  and 0.99999 at the eighth. That a paint moved shows as digits that differ on a second reading; that it has not moved
-  is never shown, only bounded, the bound halving at each pass. This ties the tick to nothing: a pass on a still paint
-  writes as a pass on a moved one does.
+  leaves the same slot, and a change registers only when an edge is crossed.
+
+  Under the handover it is otherwise: a paint that has not moved leaves another bit at every pass, the next digit of
+  its address, and the digits do not end. Of 294 rational shares none came to home, the nexus or the horizon in 11
+  passes, and each one's bits were the binary digits of its weight fraction (classical: Niven; the doubling map); the
+  exact remainder is a fraction twice as long at each pass. So the cycle's writes do not need the paint to move.
+
+  A finite capacity laid on a continuous paint leaves a remainder at every pass, and under the Cauchy the remainder
+  stands on the same calibrated stage (§5), so one calibration serves every pass. A lean is paid in the first passes:
+  Bayes–Laplace's carry 1, 0.979, 0.992, 0.998 bits, and 0.99999 at the eighth.
+
+  That a paint moved shows as digits that differ on a second reading; that it has not moved is never shown, only
+  bounded, the bound halving at each pass. This ties the tick to nothing: a pass on a still paint writes as a pass on a
+  moved one does.
+
 - **The write's unit is the map's.** A write keeps one of K calibrated slots, so its unit is one of K, the same at
   every pass and under every paint. On a still paint n passes are one write of 2ⁿ slots (§5), its last finite edge
   2·2ⁿ/π thumbs out, 163 at n = 8; a paint that moves between passes breaks the compounding, and the passes then follow
@@ -1217,37 +1242,52 @@ result of the series.
 **The same density at a prime.** The identity that makes the density the weight relating leaves unchanged is algebra,
 so it holds however size is taken, so long as size respects multiplying. Take size at a prime p, a number small as p
 divides it more often (Hensel 1897): the weight relating leaves unchanged is ds/|1 + s²| again, with that size. What it
-is like turns on whether −1 is a square at p. Where it is not (3, 7, 11, …), relating leaves no share where it was, the
-total is proper, (p + 1)/p, and the p + 1 classes of shares by their remainders are equal slots, with p more in each at
-every further pass: slots named by fractions at no cost, where on the line only K = 2 is (above). Where it is (5, 13,
-17, …), two shares are left where they were, the w = (1 + is)/(1 − is) of §5 is a number there and turns relating into
-scaling, and there is no total: every shell about a fixed share holds (p − 1)/p. Those are the primes with a prime
-share, and the prime share is the fraction whose composing is one step of that scaling at its own prime and moves no
-shell at any other, so a fraction's factoring into prime shares is its shell at each. At p every share is an edge: the
-(p + 1)-fold, or the (p − 1)-fold, sends it home. The handover there is two-to-one and lands on half the shares only,
-and after as many passes as 2 divides p ± 1 it loses nothing more, so the cycle of §5, a fair which on every pass, is
-had with size taken on the line and not at a prime. And the product for half the total is the weights multiplied: π for
-all slopes, 2 at the prime 2, and for each odd prime its total or one shell come to 8, a whole number (Dirichlet 1839:
-the four exact points, and fractions factoring one way). What is painted at a prime is numbers by their remainders, and
-the primes are an even paint there, as their prime shares are on the line (Dirichlet 1837; Hecke 1918, 1920; GPD): how
-fast that paint's lean falls away is the open question about the primes, and it is the paint's, never the stage's
-(R1699). A prime is a K. The whole numbers are browsed K at a time by their remainders: K equal slots, fixed from K
-alone however far the numbers go, and a ring, the first slot joined to the last, on which slots are added and
-multiplied with no count of how many times round (Gauss 1801); that count is what the next act browses, a digit an act.
-The join and its crossings are the ones the line has at the horizon (§5, "What crosses the join"; the slot by signs,
-R1697, R1700). None of this needs numbers: a ring of K places holding fruit closes the same way, and the numbers are a
-paint on the ring as the fruit would be. A browse of K is its primes' browses, side by side and one after another, in
-one way (a ring of six places is a ring of two and a ring of three turned together, so which K split is the rings' own;
-and a prime needs no number either, being a ring of places that every turning other than none takes one place through
-every place, on which fruit of several kinds, unless all one kind, looks different under every turning, which counted
-is Fermat's theorem, Golomb 1956), and the stage at p is the browse p at a time carried on without end, where no whole
-number is far. The shares at p are a ring too, of p + 1 or p − 1, its size found from inside by composing until home
-returns. The edges of K slots, which cost φ(K) on the line, are remainders at p exactly when 2K divides that count, and
-that is so at 1/φ(K) of the primes (K = 2 to 16, the primes below five million), the primes falling evenly in φ(K) of a
-browse's K slots: what a capacity costs on the line is how rare the primes are at which its edges are remainders, and K
-= 2 is free on the line and at every odd prime. So for the odd primes below 200 and by exact count
-(`plans/stage-at-a-prime.md`). Every piece is classical. No relation space and nothing read is shown at a prime
-(R1692); what is shown is the density's form where size is a prime's.
+is like turns on whether −1 is a square at p.
+
+*Where −1 is not a square* (3, 7, 11, …), relating leaves no share where it was, the total is proper, (p + 1)/p, and
+the p + 1 classes of shares by their remainders are equal slots, with p more in each at every further pass: slots named
+by fractions at no cost, where on the line only K = 2 is (above).
+
+*Where it is* (5, 13, 17, …), two shares are left where they were, the w = (1 + is)/(1 − is) of §5 is a number there
+and turns relating into scaling, and there is no total: every shell about a fixed share holds (p − 1)/p. Those are the
+primes with a prime share, and the prime share is the fraction whose composing is one step of that scaling at its own
+prime and moves no shell at any other, so a fraction's factoring into prime shares is its shell at each.
+
+*Every share is an edge.* At p the (p + 1)-fold, or the (p − 1)-fold, sends every share home. The handover there is
+two-to-one and lands on half the shares only, and after as many passes as 2 divides p ± 1 it loses nothing more, so the
+cycle of §5, a fair which on every pass, is had with size taken on the line and not at a prime.
+
+*The total over the primes.* The product for half the total is the weights multiplied: π for all slopes, 2 at the prime
+2, and for each odd prime its total or one shell come to 8, a whole number (Dirichlet 1839: the four exact points, and
+fractions factoring one way).
+
+*What is painted at a prime* is numbers by their remainders, and the primes are an even paint there, as their prime
+shares are on the line (Dirichlet 1837; Hecke 1918, 1920; GPD): how fast that paint's lean falls away is the open
+question about the primes, and it is the paint's, never the stage's (R1699).
+
+*A prime is a K.* The whole numbers are browsed K at a time by their remainders: K equal slots, fixed from K alone
+however far the numbers go, and a ring, the first slot joined to the last, on which slots are added and multiplied with
+no count of how many times round (Gauss 1801); that count is what the next act browses, a digit an act. The join and
+its crossings are the ones the line has at the horizon (§5, "What crosses the join"; the slot by signs, R1697, R1700).
+
+*None of this needs numbers.* A ring of K places holding fruit closes the same way, and the numbers are a paint on the
+ring as the fruit would be.
+
+*A browse of K* is its primes' browses, side by side and one after another, in one way: a ring of six places is a ring
+of two and a ring of three turned together, so which K split is the rings' own. A prime needs no number either. It is a
+ring of places on which every turning other than none takes one place through every place, so fruit of several kinds,
+unless all one kind, looks different under every turning, which counted is Fermat's theorem (Golomb 1956). The stage at
+p is the browse p at a time carried on without end, where no whole number is far.
+
+*What a capacity costs, at the primes.* The shares at p are a ring too, of p + 1 or p − 1, its size found from inside
+by composing until home returns. The edges of K slots, which cost φ(K) on the line, are remainders at p exactly when 2K
+divides that count, and that is so at 1/φ(K) of the primes (K = 2 to 16, the primes below five million), the primes
+falling evenly in φ(K) of a browse's K slots: what a capacity costs on the line is how rare the primes are at which its
+edges are remainders, and K = 2 is free on the line and at every odd prime.
+
+*What it stands on.* Checked for the odd primes below 200, by exact count (`plans/stage-at-a-prime.md`). Every piece is
+classical. No relation space and nothing read is shown at a prime (R1692); what is shown is the density's form where
+size is a prime's.
 
 ---
 
