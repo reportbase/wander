@@ -1,0 +1,11 @@
+1. 741 slopes, exact. arc, and beyond the chord: wrong 0; the two left equally mixed: wrong 0; sorted halves at full contrast: wrong 0; never-wrong read tells 1-a: wrong 0; whole-or-none tells less: wrong 0
+2. many meetings, each leaving the third party at half-slope 1/10 (a = 99/101): contrast left after 1: 0.98; 10: 0.819; 100: 0.135; 1000: 2.06e-09; never nought
+3. Schwindt, Kwiat and Englert 1999, Fig. 2, as ERA run 1 read it (runs/era/run1-data.txt): plate, V kept, K told, V+K, V^2+K^2
+       0: 0.980 0.013  0.993  0.961
+    7.51: 0.947 0.260  1.207  0.964
+      15: 0.843 0.495  1.338  0.956
+   22.51: 0.690 0.707  1.397  0.976
+      30: 0.475 0.869  1.344  0.981
+   37.51: 0.242 0.967  1.209  0.994
+      45: 0.045 0.998  1.043  0.998
+   whole-or-none by chance allows V+K up to 1; beyond it by more than 0.03: 6 of 7; most, by 0.397
