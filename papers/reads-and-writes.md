@@ -1859,7 +1859,8 @@ two amplitudes, the near and far of a source, a pull whose parts cancel, the slo
 cluster against its field. Each section names what plays a and b, what is the stage and what the paint, and what was
 checked, and points to *Reads and Writes in Physics* (`papers/reads-and-writes-physics.md`) and the runs file
 (`papers/reads-and-writes-runs.md`) for the run-by-run record. Every number is a reproduction of a known result (R1598)
-unless it says otherwise.
+unless it says otherwise. "Write" is the working wording here as in Part II, provisional until a write is understood
+(§4; R1713).
 
 ## 12. Directions in data
 
@@ -1906,8 +1907,8 @@ sine's): the even fill is the turn's, not the paint's shape. The tide's height, 
 the mixed tides of the Pacific with M2 under half the variance, move nothing on the stage. In the pole, a and b are its
 place on the crust, x and y, turned by the Chandler wobble, Earth's free nutation; the stage is the same map, the paint
 the wobble's size (about 0.1 arcsecond) and its wandering pace. Over 1990–2015, about 20 turns, the days' quartiles
-land at −0.956, +0.017 and +1.000, and x and y are within 1.4% in amplitude: the count's corner falls at the map's
-corner, the triaxial ellipse named beforehand not shown at that size. A reproduction: an evenly turning phase gives its
+land at −0.956, +0.017 and +1.000, and x and y are within 1.4% in amplitude: the paint falls about as evenly on x as on
+y, the triaxial ellipse named beforehand not shown at that size. A reproduction: an evenly turning phase gives its
 tangent the Cauchy, and the tide and the wobble are classical; what it shows is one map under two more paints, where
 two parts are anchored and turned (R1693). Physics §9.
 
@@ -2022,11 +2023,11 @@ Spalding 2016), on neutrons foils keeping √a and a chopper a (DUO). A Bell tes
 the linear share a total would give needs v = 1.365 ± 0.012 to meet Weihs et al.'s S = 2.728 ± 0.024, 30σ past 1, and
 is killed, while the read's at v = 0.965 gives 2.729; on Dehlinger and Mitchell the triangle's third harmonic is
 excluded at 8.3σ (BNT). No mechanism for the correlations is offered; that is Bell's. Concurrence is 2ab = sech(ln s),
-the density per ratio (Wootters 1998), and the Bell maximum 2√(1 + (2ab)²) runs from 2 at home to 2√2 at the corner
-(ENH, exact on 2,000 rational slopes). Berry's phase per turn round a cone is a full turn × b² (BWL, HOL): held at 1%
-on Leek et al., killed on an NV centre whose field path bent (slope 1.204 ± 0.003), a line slope of 1.0065 ± 0.0025 on
-Ericsson et al. Faraday rotation from the angle alone gives the rotation measure on 14 of 15 sources, median 0.19σ from
-the full fit, dividing by intensity moving it 10⁻¹⁴ (FRD; Anderson et al. 2016).
+twice the density per ln s (§8; Wootters 1998), and the Bell maximum 2√(1 + (2ab)²) runs from 2 at home to 2√2 at the
+corner (ENH, exact on 2,000 rational slopes). Berry's phase per turn round a cone is a full turn × b² (BWL, HOL): held
+at 1% on Leek et al., killed on an NV centre whose field path bent (slope 1.204 ± 0.003), a line slope of 1.0065 ±
+0.0025 on Ericsson et al. Faraday rotation from the angle alone gives the rotation measure on 14 of 15 sources, median
+0.19σ from the full fit, dividing by intensity moving it 10⁻¹⁴ (FRD; Anderson et al. 2016).
 
 **A pull** (R1632; physics §6.4). A pull at a place is a read whose payload's parts' orientations cancel: both
 hemispheres, the sum and the move under scaling are the payload's, never the read's. There is one read–write cycle,
@@ -2073,9 +2074,9 @@ in four homes (R1485; physics §6.4.1–6.4.4):
   half an error of the site model's −4,377 (DEN); the curve's total gives the missing mass, 71 and 61 t/m against 75–97
   (OCD). The whole pull with no π, by half-slope pairs joined by multiplying (Van Oosterom and Strackee 1983), to
   5.6·10⁻¹⁵ (GSH). A smear and a row of N masses part at K = 4.807·N, by |x/sinh x − 1| = 1, within 0.4% across six
-  geometries, the first result the framing predicted rather than recovered, its closed form not found in a
-  snippet-depth search (ACT; Trefethen and Weideman 2014). S2 about Sgr A\* gives 8.6 kpc and 4.6·10⁶ suns within 4%,
-  the period in the observer's years from the reads alone (KPL; Gillessen et al. 2017).
+  geometries, the first number here worked out ahead rather than recovered, and from the classical pull (§16), its
+  closed form not found in a snippet-depth search (ACT; Trefethen and Weideman 2014). S2 about Sgr A\* gives 8.6 kpc
+  and 4.6·10⁶ suns within 4%, the period in the observer's years from the reads alone (KPL; Gillessen et al. 2017).
 
 **When faces cancel.** The aggregation law, named where it is used (R1624): the paint along each direction, P(u) = ∫ρ
 dr (or ∫T_μν dr), and the pull Σᵢ ∫ w(nᵢ·u) P(u) u dΩ, faceless when W(u) = Σᵢ w(nᵢ·u) is constant; then ∫ P(u) u dΩ =
@@ -2101,16 +2102,18 @@ residual 0.028 to 0.047 against 0.43 for the turn's, the pPb frame 104/41 (RAP).
 ## 14. The engines
 
 **The pool engine is the single vantage in code** (R1604). A collision sorts in four steps. Before contact there are
-only reads: ball A reads B as b = r_B/d and is told a = r_A/d; the product r_A·r_B/d² is shared, the ratio b/a =
-r_B/r_A is the sizes, and the sum a + b = 1 decides contact, equal balls touching at the corner; all three are unmoved
-by scaling. At contact, a + b = 1 is the last read. The push's direction is a read; its share a read only under a
-carried premise, one material, the mass ratio (b/a)³. Restitution, cloth grip, gravity and speeds are writes. When, for
-all balls at once, is the double vantage's: the world frame, the shared tick, the integrator. "Where and which way is
-read, how much is written, and when is the double vantage's." Every contact sits on a + b = 1 to 2·10⁻¹⁶ (POL runs 1
-and 9). Contact is the chord's sum, not the arc's squares (R1325): the two agree at the quadrant's ends and part at the
-corner, (½, ½) against (1/√2, 1/√2); the sum joins two parties' readings, stays a sum in every dimension, and needs no
-root. In space whether two balls touch is one sum on one line; where the contact points takes legs, one slope in the
-plane and two in space; an engine holding positions compares d² with (r_A + r_B)², the frame's (R1326).
+only reads: from A the ball B is read as b = r_B/d, and a = r_A/d is told; the product r_A·r_B/d² is shared, the ratio
+b/a = r_B/r_A is the sizes, and the sum a + b = 1 decides contact, equal balls touching at the corner; all three are
+unmoved by scaling. At contact, a + b = 1 is the last read. The push's direction is a read; its share a read only under
+a carried premise, one material, the mass ratio (b/a)³. Restitution, cloth grip, gravity and speeds are numbers put in,
+amounts and ratios of amounts; the write is the push that leaves each ball its new motion, not the numbers it is worked
+from (R1421). When, for all balls at once, is the double vantage's: the world frame, the shared tick, the integrator.
+"Where and which way is read, how much is written, and when is the double vantage's." Every contact sits on a + b = 1
+to 2·10⁻¹⁶ (POL runs 1 and 9). Contact is the chord's sum, not the arc's squares (R1325): the two agree at the
+quadrant's ends and part at the corner, (½, ½) against (1/√2, 1/√2); the sum joins two parties' readings, stays a sum
+in every dimension, and needs no root. In space whether two balls touch is one sum on one line; where the contact
+points takes legs, one slope in the plane and two in space; an engine holding positions compares d² with (r_A + r_B)²,
+the frame's (R1326).
 
 **The cut shot on the chord.** The engine holds a direction as a pair, along and across, with along² + across² = 1
 (R1604); squared, a = along² and b = across², it lies on the chord, and along and across are anchored, an axis and the
@@ -2118,11 +2121,11 @@ axis across it (R1689). A cut shot reads it off. Between two equal balls with no
 comes in as the pair (√a, √b) about the line of centres; the object ball leaves along it with speed √a and the cue ball
 across it with √b, at right angles, sharing the energy as a and b (classically the 90° rule; in the engine near it,
 since E_BALL < 1). A full hit is all a, the cue ball stopping; a graze is all b; and the energy is shared equally at
-the nexus, a cut of slope 1, 45° (a half-ball hit is a 30° cut, 3/4 to 1/4). The engine's own cut slope, across over
+the corner, a cut of slope 1, 45° (a half-ball hit is a 30° cut, 3/4 to 1/4). The engine's own cut slope, across over
 along, is √(b/a). The split of speed on a full hit, (1 + e)/2 to the object ball and (1 − e)/2 kept by the cue ball,
-also sums to 1, but that 1 is a total kept between two balls: buckets. The three pages draw the cut from the centre the
-turn puts on the relation space, with each of the K places or pointers a cut as well, K cuts held at once on the
-energy's chord. No new number (R1698).
+also sums to 1, but that 1 is a total kept between two balls: buckets. The three pages `relation-space.html`,
+`k-capacity.html` and `k-chord.html` draw the cut from the centre the turn puts on the relation space, with each of the
+K places or pointers a cut as well, K cuts held at once on the energy's chord. No new number (R1698).
 
 **Audited** (ENG). Every arithmetic call counted over 60 shots: contact, push direction and mass ratio use no angle and
 no trig function; trig entered once a shot, the aim turned to a direction, 12 or 13 calls whatever the shot did. The
@@ -2477,8 +2480,8 @@ cycle and carries its start for ever as which cycle, its record bounded; a ratio
 bits an act, and still keeps part of its start (KSC run 9).
 
 **The same write, against a mean carried** (SWN). On a measured stream, the solar wind's density, the one-bit write
-keeps the read at the stream's corner by a count, half the hours above the thumb, where a mean carried at the same rate
-has 43% above it (SWN run 1, R1605).
+keeps the thumb at the stream's median by a count, half the hours above it, where a mean carried at the same rate has
+43% above it (SWN run 1, R1605).
 
 **The lean read from how a reading is taken** (FDD, FDC, GRC). Whitened LIGO H over L as a ratio of totals of d squared
 samples has law F(d, d): the Cauchy at d = 0, Jeffreys at 1, Bayes–Laplace at 2, d = 3 leaning least (0.0167 bits) and
@@ -2541,33 +2544,34 @@ Z[√2]'s 1.55376 against √ε = 1.55377 (RQF); Z[∛2]'s 2.7474 against ε^¾ 
 9.27 comparisons a two-bit digit (TRC). A reproduction of Hecke; the identification is the reason, not an instance, and
 it neither removes the premise nor says anything of observation.
 
-**The cutoff paints, the Cauchy culls** (HTS, HTT). A pair of whole numbers in lowest terms, b/a, is a relation of two
-counts with the size removed: the rational slopes are a discrete count, N points laid on the relation space of counts.
-The Cauchy is the density map over that relation space, K slots of equal weight from home to the horizon, fixed from K
-alone, and its purpose is to cull N into K: it is how the discrete meets the continuous (R1687). Counting the points
-needs a declared size, and the size sets how the paint falls on the map, never the map. Sized by the Euclidean norm
-(the Gaussian integers) the paint falls on the map's own edges, its quartiles tan(π/8) and tan(3π/8); sized by the sum
-(fractions up to a denominator) it leans to the ends, the sum share's 1/3 and 3; by the larger it leans to the corner,
-the line's 1/2 and 2: FWD's three laws, in integers, as three paints on one map, within 1.4·10⁻⁴ at N = 10⁴, the lean
-settling as 1/N, lowest terms changing nothing. Sized by the product, no norm, the counts have no total (the cutoff
-only caps the logarithms' sum, independent amounts under a lid) and the paint never settles: ln s spreads as ln N, the
-ray's dx/x, more of the count landing in the end slots as N grows, while the map's K slots still hold all of it; the
-paint's quartiles at finite N are ±(½ + c/ln N), the lattice's rows giving c = γ − ½ and lowest terms c = γ − ½ −
-ζ′(2)/ζ(2) (Dirichlet's hyperbola method; a guess from the area alone, a smooth stand-in for the count, was killed,
-this one held blind at N = 10⁸ to 2·10⁻⁵). What is the map's alone held without exception: the cull at K = 2, half the
-points each side of the corner, exactly, under all four sizes at every N. The four sizes are R1618's four ways two
-parts stand against a whole, now as four paints on one map. A reproduction (Peyre 1995; Franel and Landau 1924); the
-four read as one fact was not found in two searches. On the map's own 256 slots the Gaussian lattice is some 600 times
-more even than chance, where the Gaussian primes sit near chance (GPD): that evenness is the primes'. In three parties
-(HTT) the map is the 2D Cauchy on the octant and the cull at K = 2 holds again: the six orderings of (a, b, c) equal in
-count at every N. Under the sum, the length and the larger each pair's paint falls on its two-party map as with two
-parties, while statistics of all three tell the paints apart at values fixed beforehand (the cone a² ≥ b² + c² holds 1
-− ln 2, 1 − 1/√2 and π/12 of the triples, within 2.7·10⁻⁴ at N = 400); under the product the counts have no total, the
-cutoff caps the three logarithms' sum at ln N (independent amounts under a lid, not a relation space), and read against
-that cap the pair's paint narrows, its scaled quartile from ½ to 1 − 1/√2, approached as 0.303 at N = 10⁹, its
-first-order term the count's (an even simplex of total ln N + 3γ − 1, held blind). Where a norm declares a total a
-pair's paint is the same read alone or in the whole; under the product the third party moves the pair's share of the
-cap; in every case the cull is the map's and the paint the count's.
+**The cutoff paints, the Cauchy culls** (HTS, HTT). A pair of whole numbers in lowest terms, b/a, is the direction of a
+point of the whole-number grid, its two components with the size removed, a and b themselves (R1692, R1693): the
+rational slopes are a discrete count, N points laid on the relation space. The Cauchy is the density map over it, K
+slots of equal weight from home to the horizon, fixed from K alone, and its purpose is to cull N into K: it is how the
+discrete meets the continuous (R1687). Counting the points needs a declared size, and the size sets how the paint falls
+on the map, never the map. Sized by the Euclidean norm (the Gaussian integers) the paint falls on the map's own edges,
+its quartiles tan(π/8) and tan(3π/8); sized by the sum (fractions up to a denominator) it leans to the ends, the sum
+share's 1/3 and 3; by the larger it leans to the corner, the line's 1/2 and 2: FWD's three laws, in integers, as three
+paints on one map, within 1.4·10⁻⁴ at N = 10⁴, the lean settling as 1/N, lowest terms changing nothing. Sized by the
+product, no norm, the counts have no total (the cutoff only caps the logarithms' sum, independent amounts under a lid)
+and the paint never settles: ln s spreads as ln N, the ray's dx/x, more of the count landing in the end slots as N
+grows, while the map's K slots still hold all of it; the paint's quartiles at finite N are ±(½ + c/ln N), the lattice's
+rows giving c = γ − ½ and lowest terms c = γ − ½ − ζ′(2)/ζ(2) (Dirichlet's hyperbola method; a guess from the area
+alone, a smooth stand-in for the count, was killed, this one held blind at N = 10⁸ to 2·10⁻⁵). What is the map's alone
+held without exception: the cull at K = 2, half the points each side of the corner, exactly, under all four sizes at
+every N. The four sizes are R1618's four ways two parts stand against a whole, now as four paints on one map. A
+reproduction (Peyre 1995; Franel and Landau 1924); the four read as one fact was not found in two searches. On the
+map's own 256 slots the Gaussian lattice is some 600 times more even than chance, where the Gaussian primes sit near
+chance (GPD): that evenness is the primes'. In three parties (HTT) the map is the 2D Cauchy on the octant and the cull
+at K = 2 holds again: the six orderings of (a, b, c) equal in count at every N. Under the sum, the length and the
+larger each pair's paint falls on its two-party map as with two parties, while statistics of all three tell the paints
+apart at values fixed beforehand (the cone a² ≥ b² + c² holds 1 − ln 2, 1 − 1/√2 and π/12 of the triples, within
+2.7·10⁻⁴ at N = 400); under the product the counts have no total, the cutoff caps the three logarithms' sum at ln N
+(independent amounts under a lid, not a relation space), and read against that cap the pair's paint narrows, its scaled
+quartile from ½ to 1 − 1/√2, approached as 0.303 at N = 10⁹, its first-order term the count's (an even simplex of total
+ln N + 3γ − 1, held blind). Where a norm declares a total a pair's paint is the same read alone or in the whole; under
+the product the third party moves the pair's share of the cap; in every case the cull is the map's and the paint the
+count's.
 
 **The fold that ends on a fraction** (EUC). The handover never closes on a fraction (§11, CHS), and number theory has a
 fold that does: Euclid's subtraction, the smaller count taken from the larger, which on the share s = b/a is s/(1 − s)
@@ -2610,13 +2614,14 @@ The stretch goal is new results, and that now seems more and more likely"): know
 again by the single vantage's math. New results are not hunted (R1599). The single vantage is the π-free geometry
 carried into physics by the Cauchy reimagined as the stage (R1600; Tom: "It's not a small reformulation, it's the pi
 free version of geometry."), beside Wildberger's rational trigonometry (2005), π-free but with no even weight on
-directions; π-free proofs show it exists as a structure of its own (R1602). The two are one turn in two charts with one
-weight, so every chart-free number is shared, and they part only where a quantity depends on the chart or a completed
-whole (R1615); their agreement is about the mathematics, not the universe (R1652), and a known number reached by the
-read's route counts by that agreement (R1651). The split between stage and paint is itself reproduced (MEM): a pair's
-nexus and its K equal-weight slots come out the same for 2 to 8 members, within bands sized first, while the
-configuration's own numbers (1/n, the totals) change, the classical fact the turn-invariance of the even weight on
-directions (§2).
+directions; π-free proofs show it exists as a structure of its own (R1602). The two vantages are fundamentally
+different and need not agree; that they typically do is found case by case, never owed (R1710). Drawn, they are one
+turn in two charts with one weight, which is why the numbers that ask no chart and no completed whole have come out
+shared, and where they have parted a quantity asked for one or the other (R1615); their agreement is about the
+mathematics, not the universe (R1652), and a known number reached by the read's route counts by that agreement (R1651).
+The split between stage and paint is itself reproduced (MEM): a pair's nexus and its K equal-weight slots come out the
+same for 2 to 8 members, within bands sized first, while the configuration's own numbers (1/n, the totals) change, the
+classical fact the turn-invariance of the even weight on directions (§2).
 
 **The π-free core, exact.** Tangent addition leaves 1/(1 + s²) unchanged and the small turn leaves only C/(1 + s²) with
 C free; on the plane C(1 + s₁² + s₂²)^(−3/2); only the total fixes C, the one step with π (RCP; "searched for and not
@@ -2699,9 +2704,11 @@ steps, the curvatures), a reproduction (QND to SWN on measured plays, and all ab
 meeting a laboratory whose own theory does better (DCH, ZNO). The claims the classical account does not make are a tick
 and a physical K, both free numbers: measured orbits bound the tick below 3·10⁻⁷ of Mercury's period and a twentieth of
 a second in the double pulsar (TCK), and nothing names its size. So the read–write cycle stands as a complete π-free
-reformulation, adequate wherever it has been taken, that as stated predicts nothing of its own. It becomes testable
-when the tick is tied to something it names or a thing's K is named before its data; until then no run is planned on
-it.
+reformulation, adequate wherever it has been taken, that as stated predicts nothing of its own. Two numbers named
+elsewhere are not the cycle's: ACT's K ≈ 4.807·N (§13) was worked out ahead from the classical pull of a row of masses,
+so the classical account gives it too, and Ω_m = 1/π is a registered prediction whose derivation is not accepted (the
+closing). It becomes testable when the tick is tied to something it names or a thing's K is named before its data;
+until then no run is planned on it.
 
 ---
 

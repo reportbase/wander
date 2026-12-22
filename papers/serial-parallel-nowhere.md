@@ -12380,6 +12380,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   §15, whole; THP's exact step stays in §10. No ruling, no number changed.
 - **Part II's repeats trimmed** (22 Dec 2026; Tom: "Trim the repeats"). *Reads and Writes* §7, §8 and §11, about 90
   words, and the stray lines of Parts II and III rewrapped. No ruling, no claim changed.
+- **Part III read, and nine places put right** (22 Dec 2026; Tom: "Read Part III"; "Fix those first"). *Reads and
+  Writes* §12 to §16: five errors and four wordings behind the rulings (R1718, R1421, R1692, R1710, R1698, R1679,
+  R1713). ACT's and Ω_m's predictions stand, said not to be the cycle's. No ruling.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

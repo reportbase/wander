@@ -271,3 +271,10 @@ No number or claim changed (Tom: "Yes", to moving the cycle runs).*
 divided by x², the resting of trigonometry on B = A, the landing map, κ's composition, the lighthouse, the chord),
 every ruling tag and run code kept; and stray and overlong lines in Parts II and III rewrapped, no word changed by it
 (Tom: "Trim the repeats").*
+*22 December 2026: Part III put right in nine places. Errors: concurrence is twice the density per ln s; SWN's write
+keeps the stream's median, not its corner, and KDT's "count's corner" is gone (R1718); the engine's restitution and
+speeds are numbers, not writes (R1421); the cut shot's three pages are named; there is no second relation space "of
+counts" (R1692). Conflicts: §16 no longer has the vantages' agreement follow from one turn in two charts (R1710); ACT's
+and Ω_m's predictions are said not to be the cycle's (R1698); no ball reads (R1679); "write" is marked provisional
+(R1713). The note before this one counts its passages rightly as nine, not the ten its pull request says (Tom: "Read
+Part III"; "Fix those first").*
