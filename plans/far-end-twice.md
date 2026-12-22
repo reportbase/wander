@@ -154,3 +154,6 @@ who holds the record is open (R1664).
 - **In the paper** (Tom, 19 Dec 2026: "yes", to writing the read-and-write account of the Cauchy into Part I §2).
   *Reads and Writes* §2 has it since that day: "Where the weight comes from", "What the composition leaves: a pair" and
   "One function, two uses". This note keeps the steps, the checks and the K-fold part, which the paper does not carry.
+
+*22 December 2026: "No continuous choice" is given above as the double vantage's statement. Since R1704 and R1735 the
+read's own ring is closed too, by the join, so it is the single vantage's as well (`plans/what-is-a-write.md`).*
