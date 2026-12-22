@@ -12847,6 +12847,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   where the two meet, as K (R1659) says how finely. A reading, on R1753, R1755 and R1735. Ruled after, R1765.
 - **R1764 recorded** (22 Dec 2026): a read is one relation. In *Reads and Writes* §2, its open questions, and `CLAUDE.md`.
 - **R1765 recorded** (22 Dec 2026): the nexus is where geometry and the world meet. In *Reads and Writes* §5a and `CLAUDE.md`.
+- **§2 rewritten from the one relation** (22 Dec 2026; Tom: "this is a nice simplification"; "yes, rewrite §2 starting
+  from the one relation"). *Reads and Writes* §2 begins with the one relation (R1764) and its thumb at 1 (R1761), with
+  closing (R1760) as what agrees; the count, packaging (R1762, R1763) and the configuration (R1732) stand last, as what
+  belongs to the shape held whole. One sentence put right: that nothing sets the thumb. No new claim.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
