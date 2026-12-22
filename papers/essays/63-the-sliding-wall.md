@@ -1,7 +1,7 @@
 # The sliding wall: one mechanism, any a and b
 
 *The sixty-third of a series of essays on what can be known from where one stands. Draft, 22 December 2026 (Tom:
-"this assembly seems like a mechanism, just plug in a and b"). It tells from start to finish what R1751 to R1757
+"this assembly seems like a mechanism, just plug in a and b"). It tells from start to finish what R1751 to R1759
 rule in pieces. The demo is `plank.html`, with its two drivers; the checks are `runs/read-alone/tube.py` and
 `plank.py`, in symbols. The pieces are classical and there is no new number (R1698). It can be read alone.*
 
@@ -95,11 +95,48 @@ which is what the wall is there to find.
 
 So the wall sets how far, and the direction faced sets from where (R1757).
 
+## What it is for
+
+Look at the ring once more, by itself. The wall is half way round it. Let in more gas and the wall moves along the
+tube, and it is still half way round. It cannot be anywhere else, since the ring is counted in it. So the ring says
+nothing about the two gases, and never will. What they did is all in where the wall went, and that is a length of
+tube and not one of K slots.
+
+That looks like a fault, and it is what a unit is. A foot rule laid against itself reads one foot. It is of use when
+something else is laid beside it. The level sets the unit, and the ring is for reading other things in it (R1758).
+Nothing had to be agreed first. No one said how much of the first gas is worth one part of the second.
+
+## A second tube
+
+So lay something else beside it: another tube with two other gases, c and d, and a wall of its own. When it is
+still, its wall stands somewhere, and that place falls in one of the slots of the first wall's ring.
+
+Put eight and two in the first tube and six and three in the second. The first wall has a quarter as much on its far
+side as on its near, the second has half as much. Half is two of those quarters, so the second wall stands at two of
+the first wall's units. In a ring of eight that is the sixth slot. Now make the first tube eighty and twenty, or the
+second sixty and thirty. It is still the sixth. Then leave the second tube alone and let more in on the far side of
+the first, until that is eight and eight. The second wall has not stirred, and it is in the third slot.
+
+The slot, then, belongs to neither tube. It says how the one share stands to the other. Only the share is carried
+across (R1759). The two tubes need not be of a size, nor their gases measured in one unit. They need not even both
+be tubes: weigh c and d on the plank, let gravity do the driving, and the slot is the same.
+
+One thing must be matched, and it is easy to miss. Which of c and d goes with a? Name them the other way round and
+the share is two in place of a half, and the slot is the eighth. The plank and the tube show how easily that goes
+wrong, since they stand their thumbs opposite ways round: the plank's lies toward the heavier end, and the tube's
+wall lies away from the greater amount. So each pair must say which of its two is home, and that is the
+orientation's to give, as it was for one pair.
+
+With one new stream and not two, less is told. Set c against a again, in a tube of its own. Now a is in both, and it
+drops out: the slot says how c stands to b.
+
 ## What is not shown
 
 - *That every read's thumb is driven so.* Two things in the world do it. That is two.
 - *That the two gases were related before.* The tube relates them. Take it away and they are two amounts again. A
   natural relation space, where more of the one already is less of the other, is rare (R1692), and this is not one.
+- *That the second pair has anything to do with the first.* The slot says how two shares stand to each other. Any two
+  shares do.
 - *That it settles by itself for nothing.* The wall must rub a little, and the plank too, or they swing for ever. If
   the amounts keep changing, the thumb is always a little behind.
 - *That a and b must recombine as they do.* The linear rule is put in, for the read (R1751). The tube does not give
@@ -121,6 +158,7 @@ exactly where the one is to the other as the tube is cut.
 
 *Sources.* `plank.html`, `any-centre.html`; `runs/read-alone/tube.py`, `plank.py` and `check.py`, with their
 outputs; *Reads and Writes* §1 ("Natural or made", "A new nexus"), §3 ("The read by itself"), §4 ("The nexus is a
-balance") and §5 ("A plank on a log", "One mechanism", "The thumb is the unit"); `plans/centre-or-unit.md`; essay
-62; the rulings R1580, R1677, R1692, R1698, R1701, R1703 and R1751 to R1757 in `papers/serial-parallel-nowhere.md`.
+balance") and §5 ("A plank on a log", "One mechanism", "The thumb is the unit", "What it is for");
+`plans/centre-or-unit.md`, `resolver-and-thumb.md`; essay 62; the rulings R1580, R1677, R1692, R1698, R1701, R1703
+and R1751 to R1759 in `papers/serial-parallel-nowhere.md`.
 Classical: Boyle's law and the ideal gas; Archimedes on the lever; tangent addition.
