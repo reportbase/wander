@@ -1,9 +1,9 @@
 # The two piles: what the eraser taught
 
 *The fifty-fifth of a series of essays on what can be known from where one stands. Draft, 19 December 2026 (Tom: "Write
-an essay on ERA"). It tells what ERA found in its one run (`plans/era-plan.md`; the runs file §81): the series' central
-hypothesis, that what happens is reads and writes in turn, asked what a later read of a record does to the pair the
-record is of, on two measurements that are called quantum erasers. It can be read alone, though essays 51 (the
+an essay on ERA"). It tells what ERA found in its one run (`plans/era-plan.md`; the runs file §81): the series'
+separate hypothesis, that what happens is reads and writes in turn, asked what a later read of a record does to the
+pair the record is of, on two measurements that are called quantum erasers. It can be read alone, though essays 51 (the
 meetings) and 53 (the draught) are behind it. It is written in R1695's and R1697's terms: the Cauchy is the stage, what
 a measured play lays on it is paint, and a direction is held as a slope, an angle only where a writer set one. The
 physics is the theory of which-way marking and erasure and is named where it comes from. So, it turned out, is the word
@@ -27,8 +27,8 @@ of the third party, made later. The box is too simple in one place, and the plac
 
 ## A record nobody read
 
-The series' central hypothesis says what happens in the world is reads and writes in turn (R1320). A read holds a
-relation space whole. A write is what it leaves, one slot kept of K. The next read is of the writes so far.
+The series' world-of-cycles hypothesis says what happens in the world is reads and writes in turn (R1320). A read holds
+a relation space whole. A write is what it leaves, one slot kept of K. The next read is of the writes so far.
 
 DCH asked when a write lands, and found it lands at a meeting: a pair is met by a third party and loses contrast by the
 overlap h of the two states the third party is left in. QND asked the other half, what the record gains, and found the
@@ -247,7 +247,7 @@ for the figures, for a count printed wrongly and a rectangle the reader did not 
 
 *Sources.* `plans/era-plan.md` (predictions X1 to X5, M1 to M4, S1 to S3, and the run's record); `runs/era/` (`era.py`,
 `era_data.py` and their outputs); `papers/reads-and-writes-runs.md` §81; *Reads and Writes* §15, "What a later read
-sorts", with the central hypothesis above it; the rulings R1320, R1435, R1598, R1602, R1664, R1695 and R1697 in
+sorts", with the world-of-cycles hypothesis above it; the rulings R1320, R1435, R1598, R1602, R1664, R1695 and R1697 in
 `papers/serial-parallel-nowhere.md`; essays 51 (the meetings) and 53 (the draught). Classical: Wootters and Zurek 1979;
 Scully and Drühl 1982; Englert 1996; Björk and Karlsson 1998; Englert and Bergou 2000. The measurements: Schwindt,
 Kwiat and Englert 1999 (arXiv quant-ph/9908072); Ma, Kofler, Qarry, Tetik, Scheidl, Ursin, Ramelow, Herbst,

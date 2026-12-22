@@ -103,8 +103,7 @@ December. Gaps in the numbering are items already put right.
 | 04 | some | "heat" for room on a lay; "near and far" means distance here, as §8 says |
 | 05 | some | "the read's length"; "home", "corner" and "crosshair" are explained |
 
-Looked at and dropped: "central hypothesis ... the engine of reality" (01 l.117, 711), which paper §15 and §9 still say, though
-§5 calls the world of cycles "a separate hypothesis ... not argued here" (the paper's own unevenness); bodies reading a pull (01
+Looked at and dropped:  bodies reading a pull (01
 l.119, 04 l.497), which §15 also says; "one length turned" as the read's (02), which §7's own table keeps.
 
 ## 06 Many standpoints
@@ -379,7 +378,7 @@ Writes* cited.
 
 - low, A, l.116-117 "states the same results as the read wherever both apply", l.152-153 "they agree on every number that needs no chart and no whole". Paper §6: they agree so far as found, and need not (R1710). Fix: "have agreed wherever both were tried".
 - low, A, l.152: "two complete geometries of one relation space". Paper §6: K and N relation spaces; geometry is the double vantage's completion (R1685, R1694). Fix: "two ways to hold one relation space".
-- C: 2 wrong, each twice (l.4, l.160): "Start here" (gone) and §1 "Why the read, deeper" (gone; §6 "The two vantages" is nearest). "The central hypothesis" exists (§15).
+- C: 2 wrong, each twice (l.4, l.160): "Start here" (gone) and §1 "Why the read, deeper" (gone; §6 "The two vantages" is nearest). "The world-of-cycles hypothesis" is §15.
 
 ## 38 The pull and the carried sum
 
@@ -454,7 +453,7 @@ nothing. (C: 0.)
 
 ## 49 The watched pot
 
-- **low, D. The opening against the note of 20 December (l.233).** The body presents the run as a test of the central hypothesis; the note says it could not have failed because the hypothesis was wrong (R1698). The same holds of 51 (l.4–6), 53 (l.31–32, "Three runs had tested it"), 55 and 56. Listed once here. Fix, where the body is touched: "asked of the hypothesis" for "tested it".
+- **low, D. The opening against the note of 20 December (l.233).** The body presents the run as a test of the world-of-cycles hypothesis; the note says it could not have failed because the hypothesis was wrong (R1698). The same holds of 51 (l.4–6), 53 (l.31–32, "Three runs had tested it"), 55 and 56. Listed once here. Fix, where the body is touched: "asked of the hypothesis" for "tested it".
 - C: 0 links wrong.
 
 ## 50 Below the slot

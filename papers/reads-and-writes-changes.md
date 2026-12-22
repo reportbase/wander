@@ -302,3 +302,7 @@ divided by the front hemisphere's even share, twice the whole sky's; the counts 
 edited.*
 *22 December 2026: §1 no longer says essay 43 "predates R1692"; the essay was rewritten to that ruling on 18 December
 and agrees with the paper.*
+*22 December 2026: that the world is made of read–write cycles is a separate hypothesis, not the paper's central one
+(R1745; Tom: "Separate hypothesis"). §9 and §15 called it central and §5 separate. §15's passage is "The
+world-of-cycles hypothesis", §5 points to it, and the closing's "The hypothesis's own claims" is "The cycle's own
+claims".*

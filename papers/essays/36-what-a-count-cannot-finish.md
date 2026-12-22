@@ -307,7 +307,7 @@ orbits have rims. It says which acts bring which completions.
 It does not say that the read/write line decides completions. It sorted the two pegs' lengths in the plane and failed
 to sort their surfaces in space; the degree under the root is what held in both.
 
-It does not take the read–write cycle, the series' central hypothesis, any further than a hypothesis.
+It does not take the world-of-cycles hypothesis any further than a hypothesis.
 
 ## 11. What it changes
 

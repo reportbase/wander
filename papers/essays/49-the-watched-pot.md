@@ -1,9 +1,9 @@
 # The watched pot: what the tick taught
 
-*The forty-ninth of a series of essays on what can be known from where one stands. Draft, 19 December 2026 (Tom:
-"write an essay on what zno taught"). It tells what ZNO found in its two runs (`plans/zno-plan.md`; the runs file §76):
-the series' central hypothesis, that what happens is reads and writes in turn, put to a write that keeps a slot, where
-its one test so far had a write that adds an amount. It can be read alone, though essays 42 and 44 are behind it. It is
+*The forty-ninth of a series of essays on what can be known from where one stands. Draft, 19 December 2026 (Tom: "write
+an essay on what zno taught"). It tells what ZNO found in its two runs (`plans/zno-plan.md`; the runs file §76): the
+series' separate hypothesis, that what happens is reads and writes in turn, put to a write that keeps a slot, where its
+one test so far had a write that adds an amount. It can be read alone, though essays 42 and 44 are behind it. It is
 written in R1687's and R1695's terms: the Cauchy is a density map whose purpose is to cull N into K, it is the stage,
 and a map of the same form met in a measurement is paint. The physics is classical and is named where it comes from;
 the reading is the series' own.*
@@ -11,9 +11,9 @@ the reading is the series' own.*
 ## A staircase and a pot
 
 Halve the steps of a staircase, and halve them again, and it comes nearer to a ramp. Nothing is lost on the way. Each
-step adds its small rise, the rises add up to the same height, and at the limit the stair is the slope. Most of
-physics is computed this way, and the central hypothesis of *Reads and Writes* (§15) says the world goes this way:
-what happens is reads and writes in turn, and the continuous laws are that cycle with its tick gone to nothing.
+step adds its small rise, the rises add up to the same height, and at the limit the stair is the slope. Most of physics
+is computed this way, and the world-of-cycles hypothesis of *Reads and Writes* (§15) says the world goes this way: what
+happens is reads and writes in turn, and the continuous laws are that cycle with its tick gone to nothing.
 
 A proverb says the opposite, of a different act. A watched pot never boils: check often enough and the thing checked
 for never happens. Of pots it is false. Lift the lid every minute or every second and the water boils when the stove
@@ -222,12 +222,12 @@ were not read. And whether the reading, two kinds of write with two limits, is s
 
 *Sources.* `plans/zno-plan.md` (predictions Z1 to Z5 and D1 to D3, the two runs' records); `runs/zno/` (`zno.py`,
 `zno_data.py`, `zno2.py` and their outputs); `papers/reads-and-writes-runs.md` §76; *Reads and Writes* §15, "The tick
-on a write that keeps", with the central hypothesis above it and §5; the rulings R896, R1320, R1435, R1558, R1598,
-R1664, R1687 and R1695 in `papers/serial-parallel-nowhere.md`; essays 42 (the cycle) and 44 (the density map and the
-cull). Classical: Störmer and Verlet (the leapfrog); Cauchy (the functional equation); Paley and Wiener 1934;
+on a write that keeps", with the world-of-cycles hypothesis above it and §5; the rulings R896, R1320, R1435, R1558,
+R1598, R1664, R1687 and R1695 in `papers/serial-parallel-nowhere.md`; essays 42 (the cycle) and 44 (the density map and
+the cull). Classical: Störmer and Verlet (the leapfrog); Cauchy (the functional equation); Paley and Wiener 1934;
 Mandelstam and Tamm 1945; Fock and Krylov 1947; Khalfin 1957; Misra and Sudarshan 1977; Itano, Heinzen, Bollinger and
 Wineland 1990; Margolus and Levitin 1998; Kofman and Kurizki 2000. Measurements: Fischer, Gutiérrez-Medina and Raizen
-2001 (arXiv quant-ph/0104035); Wang and others 2021 (arXiv 2008.00251). Demos: `read-write.html` (the read–write
-cycle, running), `pool-cycle.html` (an engine's contacts as cycles), `cauchy-map.html` (the Cauchy map).
+2001 (arXiv quant-ph/0104035); Wang and others 2021 (arXiv 2008.00251). Demos: `read-write.html` (the read–write cycle,
+running), `pool-cycle.html` (an engine's contacts as cycles), `cauchy-map.html` (the Cauchy map).
 
 *Note, 20 December 2026 (R1698; Tom: "proceed with your recommendation", then "yes" to bringing the essays in line): a stock-take sorted every run on the cycle by what could show the hypothesis false (`../../plans/stock-take-3-dec-2026.md`). What ZNO found is a reproduction of the Zeno effect and its limits; its measured kill was the plan's simple formula against a laboratory whose own account explains it, and TCK's bound on a tick touches no number the hypothesis names. None of it could have failed because the hypothesis was wrong. The read–write cycle stands as a complete π-free reformulation, adequate wherever it has been taken, that as stated predicts nothing of its own: its tick and K are free numbers, and its weight is a premise. Where this essay says a run asked something of the hypothesis, read it as asking whether the reformulation reaches the known answer. Runs on it wait for a claim that commits to a number the classical account does not give: the tick tied to something the cycle names, or a thing's K named before its data.*
