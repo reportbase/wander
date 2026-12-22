@@ -68,8 +68,8 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   <div class="figure"><svg id="pair" role="img" aria-label="The centre's place: one bar, a in blue and b in red, and one divider between them; moving it makes more of one and less of the other"></svg></div>
 
   <div class="duo">
-    <div class="figure"><svg id="ring" role="img" aria-label="The places on a ring, cut into K even slots about the centre, the density drawn outward: the peak goes where the centre goes"></svg></div>
-    <div class="figure"><svg id="line" role="img" aria-label="The same read by distance from the centre: the peak stays at the centre and the places pass under it, every slot the same area"></svg></div>
+    <div class="figure"><svg id="ring" role="img" aria-label="The places on a ring, cut into K even slots about the centre, the paint one even band and the density a line outside it: the peak goes where the centre goes"></svg></div>
+    <div class="figure"><svg id="line" role="img" aria-label="The same read by distance from the centre: the paint one even band, the density a line above it with its peak at the centre, every slot the same area under the line"></svg></div>
   </div>
   <div class="figure"><svg id="even" role="img" aria-label="The same read counted by slots: K even slots, no place marked out"></svg></div>
 </main>
@@ -91,6 +91,9 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   // u(f) is the share seen from the centre and w(u) the density per unit of it.  The relation's rule is the turn,
   // w = 1/(1 + u^2); the two buckets' (b gains what a loses) is w = 1/(1 + u)^2, which looks the same from every centre too
   // and has no peak at any.  The tangent here is the drawing's; the slots are even in f under either.
+  // THE PAINT IS EVEN (Tom, the same day: "but notice, the paint is equally dense, only the ratio between red and blue is
+  // changed").  Every place holds one whole, a + b = 1, so the paint is a band of one height everywhere, and the density,
+  // which is the read's alone, is a line clear of it with no colour under it.
   var RULES = {
     turn: { u: function (f) { return Math.tan(Math.PI * f); }, f: function (u) { return Math.atan(u) / Math.PI; }, w: function (u) { return 1 / (1 + u * u); }, top: 1 },
     buckets: { u: function (f) { return 2 * f / (1 - 2 * f); }, f: function (u) { return u / (1 + u) / 2; }, w: function (u) { return 1 / ((1 + u) * (1 + u)); }, top: 4 }
@@ -111,12 +114,13 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   function edges() { var o = [], K = state.K; for (var j = 1; (j - 0.5) / K < 0.5 - 1e-9; j++) o.push(-(j - 0.5) / K, (j - 0.5) / K); if (K % 2) o.push(-0.5); return o.sort(function (a, b) { return a - b; }); }
 
   function ring() {
-    var R = RULES[state.rule], S = 400, m = 200, r0 = 86, tall = 88, o = [], i;
+    var R = RULES[state.rule], S = 400, m = 200, r0 = 78, thick = 34, tall = 66, o = [], i, ln = '';
     var at = function (p, r) { var a = -Math.PI / 2 + 2 * Math.PI * p; return f1(m + r * Math.cos(a)) + ' ' + f1(m + r * Math.sin(a)); };
-    var rad = function (f) { return r0 + 14 + tall * R.w(R.u(Math.max(-0.4999, Math.min(0.4999, f)))) / R.top; };
-    for (i = 0; i < N; i++) { var f = i / N - 0.5, g = (i + 1) / N - 0.5, k = 1 - share(state.c + (f + g) / 2), P = state.c + f, Q = state.c + g, rf = rad(f), rg = rad(g), mf = r0 + (rf - r0) * k, mg = r0 + (rg - r0) * k;
-      o.push(piece('M' + at(P, r0) + 'L' + at(P, mf) + 'L' + at(Q, mg) + 'L' + at(Q, r0), '--a'), piece('M' + at(P, mf) + 'L' + at(P, rf) + 'L' + at(Q, rg) + 'L' + at(Q, mg), '--b')); }
-    edges().forEach(function (e) { var far = Math.abs(e) > 0.4999; if (!far) o.push('<path d="M' + at(state.c + e, r0 - 4) + 'L' + at(state.c + e, rad(e) + 5) + '" stroke="' + css('--panel') + '" stroke-width="3.5"/>'); });
+    var rad = function (f) { return r0 + thick + 8 + tall * R.w(R.u(Math.max(-0.4999, Math.min(0.4999, f)))) / R.top; };
+    for (i = 0; i < N; i++) { var f = i / N - 0.5, g = (i + 1) / N - 0.5, k = 1 - share(state.c + (f + g) / 2), P = state.c + f, Q = state.c + g, rf = r0 + thick, mf = r0 + thick * k; ln += (i ? 'L' : 'M') + at(P, rad(f)) + (i === N - 1 ? 'L' + at(Q, rad(g)) : '');
+      o.push(piece('M' + at(P, r0) + 'L' + at(P, mf) + 'L' + at(Q, mf) + 'L' + at(Q, r0), '--a'), piece('M' + at(P, mf) + 'L' + at(P, rf) + 'L' + at(Q, rf) + 'L' + at(Q, mf), '--b')); }
+    edges().forEach(function (e) { var far = Math.abs(e) > 0.4999; if (!far) o.push('<path d="M' + at(state.c + e, r0 - 4) + 'L' + at(state.c + e, r0 + thick + 4) + '" stroke="' + css('--panel') + '" stroke-width="3.5"/><path d="M' + at(state.c + e, r0 + thick + 4) + 'L' + at(state.c + e, rad(e)) + '" stroke="' + css('--line') + '" stroke-width="1.5"/>'); });
+    o.push('<path d="' + ln + '" fill="none" stroke="' + css('--fg') + '" stroke-width="2.5" stroke-linejoin="round"/>');
     o.push('<path d="M' + at(state.c + 0.5, r0 - 8) + 'L' + at(state.c + 0.5, rad(0.4999) + 10) + '" stroke="' + css('--join') + '" stroke-width="4" stroke-linecap="round"/>');
     o.push('<path d="M200 200L' + at(state.c, r0 - 14) + '" stroke="' + css('--fg') + '" stroke-width="3" stroke-linecap="round"/><circle cx="200" cy="200" r="5" fill="' + css('--fg') + '"/>');
     var h = at(state.c, r0 - 14).split(' '); o.push(knob(h[0], h[1]));
@@ -125,17 +129,17 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
 
   var LINE = { W: 560, H: 380, X: 3.6 };
   function line() {
-    var R = RULES[state.rule], W = LINE.W, H = LINE.H, X = LINE.X, base = H - 40, high = base - 24, o = [], i, pts = '';
+    var R = RULES[state.rule], W = LINE.W, H = LINE.H, X = LINE.X, foot = H - 40, thick = 54, base = foot - thick - 10, high = base - 20, o = [], i, pts = '';
     var px = function (u) { return W / 2 + u / X * (W / 2); }, py = function (u) { return base - high * R.w(u) / R.top; };
     var lo = Math.max(-0.5 + 1e-6, R.f(-X)), hi = Math.min(0.5 - 1e-6, R.f(X)); if (state.rule === 'buckets') lo = -0.5;
-    for (i = 0; i < N; i++) { var f = lo + (hi - lo) * i / N, g = lo + (hi - lo) * (i + 1) / N, u = R.u(f), v = R.u(g), k = 1 - share(state.c + (f + g) / 2), X0 = f1(px(u)) + ' ', X1 = f1(px(v)) + ' ', mu = f1(base - (base - py(u)) * k), mv = f1(base - (base - py(v)) * k);
-      o.push(piece('M' + X0 + base + 'L' + X0 + mu + 'L' + X1 + mv + 'L' + X1 + base, '--a'), piece('M' + X0 + mu + 'L' + X0 + f1(py(u)) + 'L' + X1 + f1(py(v)) + 'L' + X1 + mv, '--b'));
+    for (i = 0; i < N; i++) { var f = lo + (hi - lo) * i / N, g = lo + (hi - lo) * (i + 1) / N, u = R.u(f), v = R.u(g), k = 1 - share(state.c + (f + g) / 2), X0 = f1(px(u)) + ' ', X1 = f1(px(v)) + ' ', top = foot - thick, mu = f1(foot - thick * k);
+      o.push(piece('M' + X0 + foot + 'L' + X0 + mu + 'L' + X1 + mu + 'L' + X1 + foot, '--a'), piece('M' + X0 + mu + 'L' + X0 + top + 'L' + X1 + top + 'L' + X1 + mu, '--b'));
       pts += (i ? 'L' : 'M') + f1(px(u)) + ' ' + f1(py(u)); if (i === N - 1) pts += 'L' + f1(px(v)) + ' ' + f1(py(v)); }
-    edges().forEach(function (e) { if (Math.abs(e) > 0.4999) return; var u = R.u(e); if (Math.abs(u) < X) o.push('<path d="M' + f1(px(u)) + ' ' + (base + 6) + 'V' + f1(py(u) - 6) + '" stroke="' + css('--panel') + '" stroke-width="3.5"/>'); });
+    edges().forEach(function (e) { if (Math.abs(e) > 0.4999) return; var u = R.u(e); if (Math.abs(u) < X) o.push('<path d="M' + f1(px(u)) + ' ' + (foot + 6) + 'V' + (foot - thick - 4) + '" stroke="' + css('--panel') + '" stroke-width="3.5"/><path d="M' + f1(px(u)) + ' ' + base + 'V' + f1(py(u)) + '" stroke="' + css('--line') + '" stroke-width="1.5"/>'); });
     o.push('<path d="' + pts + '" fill="none" stroke="' + css('--fg') + '" stroke-width="2.5" stroke-linejoin="round"/>');
     o.push('<path d="M0 ' + base + 'H' + W + '" stroke="' + css('--line') + '" stroke-width="2"/>');
-    if (state.rule === 'buckets') o.push('<path d="M' + f1(px(-0.5)) + ' ' + (base + 10) + 'V10" stroke="' + css('--join') + '" stroke-width="4" stroke-linecap="round"/>');
-    o.push('<path d="M' + W / 2 + ' ' + (base + 20) + 'V' + f1(py(0)) + '" stroke="' + css('--fg') + '" stroke-width="3" stroke-linecap="round"/>' + knob(W / 2, base + 20));
+    if (state.rule === 'buckets') o.push('<path d="M' + f1(px(-0.5)) + ' ' + (foot + 10) + 'V10" stroke="' + css('--join') + '" stroke-width="4" stroke-linecap="round"/>');
+    o.push('<path d="M' + W / 2 + ' ' + (foot + 20) + 'V' + f1(py(0)) + '" stroke="' + css('--fg') + '" stroke-width="3" stroke-linecap="round"/>' + knob(W / 2, foot + 20));
     var svg = $('line'); svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.innerHTML = o.join('');
   }
 

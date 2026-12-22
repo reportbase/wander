@@ -226,7 +226,9 @@ header { display: flex; align-items: center; justify-content: space-between; gap
     // The portion shown, magnified: the density over it, cut into the K places. The slices differ in width, narrow
     // where the map is dense and wide where it is thin, and every one holds the same weight.
     var BX = function (u) { return x0 + (x1 - x0) * (u - ga) / Math.max(1e-15, gb - ga); };
-    var BY = function (v) { return yBB - (yBB - yBT) * v / 2; };
+    // The paint is even, one whole at every place and only a's part to b's changing, so it is a band of one height; the
+    // density is the map's and not the paint's, a line above the band with no colour under it (Tom, 22 Dec 2026).
+    var band = 30, yD = yBB - band - 5, BY = function (v) { return yD - (yD - yBT) * v / 2; };
     var fa = X(ga), fb = X(gb), fw = Math.max(4, fb - fa), fx = clamp((fa + fb) / 2 - fw / 2, x0, x1 - fw);
     s.push('<path d="M' + fx.toFixed(1) + ',' + (yNm + 5) + 'L' + x0 + ',' + (yBT - 6) + 'L' + x1 + ',' + (yBT - 6) + 'L' + (fx + fw).toFixed(1) + ',' + (yNm + 5) +
       'Z" fill="var(--curve)" opacity="0.55"/>');
@@ -234,12 +236,12 @@ header { display: flex; align-items: center; justify-content: space-between; gap
     var dlo = 9, dhi = 0, cuts = [], ptrs = [];
     for (i = Math.max(0, Math.floor(f)); i <= Math.min(M - 1, Math.ceil(f + K) - 1); i++) {
       var ua = Math.max(px(i), ga), ub = Math.min(px(i + 1), gb); if (ub - ua < 1e-15) continue;
-      var m = Math.max(2, Math.ceil(40 * (ub - ua) / (gb - ga))), p = 'M' + BX(ua).toFixed(1) + ',' + yBB, pa2 = p;
-      for (k = 0; k <= m; k++) { var u = ua + (ub - ua) * k / m, v = dens(u); if (v < dlo) dlo = v; if (v > dhi) dhi = v; p += 'L' + BX(u).toFixed(1) + ',' + BY(v).toFixed(1); pa2 += 'L' + BX(u).toFixed(1) + ',' + BY(v * (1 - u)).toFixed(1); }
-      var shut = 'L' + BX(ub).toFixed(1) + ',' + yBB + 'Z';                       // b to the top of the slice, a up to the divider
-      s.push('<path d="' + p + shut + '" fill="' + RED + '"/><path d="' + pa2 + shut + '" fill="' + BLUE + '"/>');
+      var m = Math.max(2, Math.ceil(40 * (ub - ua) / (gb - ga))), p = '';
+      for (k = 0; k <= m; k++) { var u = ua + (ub - ua) * k / m, v = dens(u); if (v < dlo) dlo = v; if (v > dhi) dhi = v; p += (k ? 'L' : 'M') + BX(u).toFixed(1) + ',' + BY(v).toFixed(1); }
+      s.push(DIVIDER.strip(BX(ua), yBB - band, BX(ub) - BX(ua), band, ua, ub) + '<path d="' + p + '" fill="none" stroke="var(--fg)" stroke-width="2" stroke-linejoin="round"/>');
+      if (ua > ga + 1e-15) cuts.push('<line x1="' + BX(ua).toFixed(1) + '" x2="' + BX(ua).toFixed(1) + '" y1="' + BY(dens(ua)).toFixed(1) + '" y2="' + yD + '" stroke="var(--line)" stroke-width="1.2"/>');
       geo.band.push({ i: i, a: BX(ua), b: BX(ub) });
-      if (ua > ga + 1e-15) cuts.push('<line x1="' + BX(ua).toFixed(1) + '" x2="' + BX(ua).toFixed(1) + '" y1="' + (yBT - 4) + '" y2="' + yBB + '" stroke="var(--panel)" stroke-width="' + (K > 8 ? 1.5 : 2.5) + '"/>');
+      if (ua > ga + 1e-15) cuts.push('<line x1="' + BX(ua).toFixed(1) + '" x2="' + BX(ua).toFixed(1) + '" y1="' + (yBB - band - 1) + '" y2="' + yBB + '" stroke="var(--panel)" stroke-width="' + (K > 8 ? 1.5 : 2.5) + '"/>');
       var up = px(i + 0.5), cc = x0 + (i - f + 0.5) * cw;
       if (up >= ga && up <= gb && cc >= x0 && cc <= x1) ptrs.push('<line x1="' + BX(up).toFixed(1) + '" y1="' + (yBB + 5) + '" x2="' + cc.toFixed(1) + '" y2="' + (yChip - 5) + '" stroke="var(--line)" stroke-width="1"/>');
     }
