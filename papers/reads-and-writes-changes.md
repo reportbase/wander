@@ -449,3 +449,9 @@ opened into paragraphs.*
 *22 December 2026: R1769 recorded (Tom: "yes"). How many facings there are belongs to the shape held whole and not to
 the read; K stays the read's. §1, §2 and the Closing had the count set by the read. §2's "Configured by the read" is
 now "The shape, member by member".*
+*22 December 2026: §6 and §6a read through (Tom: "yes, read 6 and 6a"), which ends the reading of Part I. §6 gives the
+number of facings to the dual vantage (R1764, R1769), opens by naming its parts, and one "double" left over is "dual".
+§6a had the K, and not the shares, landing on home, and named home alone: the edges of K slots are the shares the
+K-fold sends to the join. It points to §5 for the ring rolled along a row, says the count of times round is browsed
+next only where it is kept, and gives each of the ten classical results a paragraph; "More of number theory in the
+same reading" and "A second batch" are now "Five classical results in these terms" and "Five more, the same way".*
