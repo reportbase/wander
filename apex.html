@@ -88,13 +88,9 @@ svg text { display: none; }
   function chord() {
     var svg = document.getElementById('chord'), W = 820, H = 250, x0 = 40, x1 = W - 40, y = 190, o = [], i;
     var X = function (t) { return x0 + (x1 - x0) * t; };
-    var dens = function (t) { return 1 / (t * t + (1 - t) * (1 - t)); };
     var g = '<linearGradient id="cg"><stop offset="0" stop-color="' + mix(0) + '"/><stop offset="1" stop-color="' + mix(1) + '"/></linearGradient>';
     o.push('<defs>' + g + '</defs>');
-    var path = 'M' + X(0) + ' ' + y;
-    for (i = 0; i <= 200; i++) { var t = i / 200; path += ' L' + f1(X(t)) + ' ' + f1(y - 60 * dens(t)); }
-    path += ' L' + X(1) + ' ' + y + 'Z';
-    o.push('<path d="' + path + '" fill="url(#cg)" opacity="0.16"/>');
+    // no density curve: the chord's 2 at the nexus and 1 at the ends are the chart's, not the stage's (R1735)
     o.push('<rect x="' + x0 + '" y="' + (y - 4) + '" width="' + (x1 - x0) + '" height="8" rx="4" fill="url(#cg)"/>');
     // the nexus, the place the exchange leaves where it was
     o.push('<path d="M' + X(0.5) + ' ' + (y - 13) + ' l9 13 l-9 13 l-9 -13Z" fill="' + css('--join') + '"/>');
