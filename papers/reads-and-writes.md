@@ -29,10 +29,10 @@ called the **stage** (§2). Whatever shows up there is the **paint**: where the 
 swing's affair and tells nothing of the stage. The weight is a premise, and is named as one. It rests on a and b
 recombining linearly (§2; R1741, R1742), and no data settle it (R1695).
 
-**The write, and the cycle.** What a read leaves is discrete: a slot kept, a bit, and the record those build. That is
-what the paper calls a **write**, and a thing is a write (§4). The wording is provisional, since what a write is is not
-yet understood (R1713). No thing reads. A bit picked names two ends, and two ends are a relation space, the next read;
-so reads and writes go in a cycle (§5).
+**The write, and the cycle.** What a read leaves is discrete: a slot kept, a bit, and the record those build. Kept in
+the world, that is what the paper calls a **write**, and a thing is a write; an idea, a count or a number is not (§4;
+R1746). What does the keeping is not known, and what is said of it is provisional (R1713). No thing reads. A bit
+picked names two ends, and two ends are a relation space, the next read; so reads and writes go in a cycle (§5).
 
 **Two vantages** (§6). The **single vantage** (the SHV, single hemispherical vantage) faces one hemisphere, gives a and
 b no size, and reads how they stand. The **double vantage** (the DHV, dual hemispherical vantage) holds both
@@ -638,12 +638,30 @@ bit left, and the record those build. The smallest thing is the smallest write, 
 the structure of §1–§3 does not come from things. Carrying a thing into the read, as if it read or owned the relation
 space, is the confusion this division keeps out.
 
-**What counts as a write.** "Write" is used only for a thing with a size or an amount in a unit, or for the slot a
-cycle keeps (R896, R1664). A number in a unit is an amount, never a write; a count gives a size and does not write one;
-a convention, a frame, a count or a number is never a write (R1421, R1176, R1175). A write need not have mass (R1463),
-and there is no write without a read: the pair is read–write (R1128). These statements of what a write is, with "a
-thing is a write" above, the synthesis below and the record, are the working wording. What a write is is not understood
-(R1706), and each stands provisionally until it is (R1713).
+**What counts as a write.** A write is what the reads do not hold, kept in the world whether or not anyone knows it
+(R1746). An idea, a count, a number or an AI's output is not a write; the thing that carries it is. The test is
+whether it would still be there, and still make a difference, if nobody knew what it meant. A stone passes, and so
+does the ink on a page, as ink. What the page says does not, nor does "three thumbs", the count taken along the stone.
+So a thing with a size is a write, whether or not it is measured (R896); a number in a unit is an amount and never a
+write; a count gives a size and does not write one; and a convention or a frame is never a write (R1421, R1176,
+R1175). The slot a cycle keeps (R1664) is a write when something in the world keeps it, as a scattered photon keeps
+which path an atom took (§15). Where nothing does, it is the mathematics of what a write would have to keep, and the
+bits this paper takes from data by running the cycle on them are bookkeeping about the data. A write need not have
+mass (R1463), and there is no write without a read: the pair is read–write (R1128). What does the keeping, and what
+making a write does, are not known (R1706), and what rests on either stands provisionally (R1713).
+
+**What the reads do not hold** is of two kinds (`plans/what-is-a-write.md`). One is *which one of K*. The handover
+lands s and s ⊕ 1 on one share (§5), so the next read holds that share and not which of the two it came from. The
+other is *the size*. A share is the same for (a, b) and for every multiple of it, so a read holds the share and no
+size. The first has to jump. Go once round the ring of shares handed on, and the share before has gone one K-th of the
+way round; so no rule names the slot without a break, and the breaks always come to one slot in all. Open the ring and
+there are K unbroken rules; join it and there is none, so it is the join that does this, with no total and no weight.
+The size need not jump: a + b names it, unbroken from home to the horizon. It jumps once it is counted in a unit, the
+count the times round and the share left over the next read. So a slot is discrete by itself, and a stone's size is
+not made of steps until someone counts it. What this leaves out is change: a kick, a photon's record had in part, and
+a mark that darkens a stream (§5) are writes that alter something, and the wording says only what is kept. The
+mathematics is classical (coverings of a ring; a quotient and a choice of representative; the unit as such a choice);
+the one wording for both was not found, on a thin search.
 
 **Reads are synthesized into writes.** A read leaves one bit; a write is the slot kept, one of K, and holds log₂ K
 bits, so it is a synthesis of log₂ K reads: a byte, a write of 256 slots, is eight reads (R1664). Two ways of synthesis
@@ -675,24 +693,24 @@ two, gives places; which is more, of two, gives shares of strength; how much, of
 = A, with π) or counted (finitely many writes, no declaration; a count gives a size); a relation space open to the
 horizon has neither, so a read is never given a total. The counted total is never called the true one.
 
-**What the mathematics says of a write.** In every record the series has, what is written is the quotient of a division
-and what a read holds is its remainder: n = qK + r, r the place among K and q the times round (§5). That is exact for
-the bit a cycle keeps, a slot among K, the sieve's marks, lots paired off, a balance's tips and parallax by a moved
-pivot, each on a ring made of its own things (`plans/stage-at-a-prime.md` §8). It is weaker than six instances sound,
-since any record that is a division with a remainder is a count of times round by what division is. Five things were
-not put in. A write is forced except at a tie: where the paint lies decides every bit, and only a place exactly on an
-edge leaves two records and a rule to pick one (§5, "The tie"). The remainder is the next read: each act writes its
-quotient and hands its remainder on, and in pairing off the remainder is the next ring, so Euclid's taking away in turn
-has the cycle's form in whole numbers. A record ends only at a landing: counted things paired against each other always
-land, with same or different alone and no number, and a continuous paint almost never does. A record is relative to a
-ring: the same share gives different records on different rings, and only the first bit, which of two is more, is the
-same on all. And times round are not the whole record: the order they came in, and in the sieve the pointer left at
-each, are kept too. The mathematics does not say what does the writing, why the paint lies where it does, which ring or
-which rule at a tie, or whether an amount in a unit or a mass is a count of times round at all. Every piece is
-classical, and so is the shape: a record as the pieces an orbit visits in turn is an itinerary (symbolic dynamics;
-Hadamard 1898, Morse and Hedlund 1938), a place doubled round giving a number's binary digits and a ring rolled along a
-row a cutting sequence (Morse and Hedlund 1940). The wording, the quotient written and the remainder held, was not
-found there in a thin search. The working wording above stays provisional (R1713).
+**What the mathematics says of a write.** In every record the series has, what is written is the quotient of a
+division and what a read holds is its remainder: n = qK + r, r the place among K and q the times round (§5). That is
+exact for the bit a cycle keeps, a slot among K, the sieve's marks, lots paired off, a balance's tips and parallax by
+a moved pivot, each on a ring made of its own things (`plans/stage-at-a-prime.md` §8). It is weaker than six instances
+sound, since any record that is a division with a remainder is a count of times round by what division is. Five things
+were not put in. A write is forced except at a tie: where the paint lies decides every bit, and only a place exactly
+on an edge leaves two records and a rule to pick one (§5, "The tie"). The remainder is the next read: each act writes
+its quotient and hands its remainder on, and in pairing off the remainder is the next ring, so Euclid's taking away in
+turn has the cycle's form in whole numbers. A record ends only at a landing: counted things paired against each other
+always land, with same or different alone and no number, and a continuous paint almost never does. A record is
+relative to a ring: the same share gives different records on different rings, and only the first bit, which of two is
+more, is the same on all. And times round are not the whole record: the order they came in, and in the sieve the
+pointer left at each, are kept too. The mathematics does not say what does the writing, why the paint lies where it
+does, which ring or which rule at a tie, or whether an amount in a unit or a mass is a count of times round at all.
+Every piece is classical, and so is the shape: a record as the pieces an orbit visits in turn is an itinerary
+(symbolic dynamics; Hadamard 1898, Morse and Hedlund 1938), a place doubled round giving a number's binary digits and
+a ring rolled along a row a cutting sequence (Morse and Hedlund 1940). The wording, the quotient written and the
+remainder held, was not found there in a thin search.
 
 **K, where read and write meet.** K is the slots a write keeps one of (R1679): the count both sides name, how finely a
 read is laid and how many parts a write has. It is unitless, so it crosses from the read to the write with no B = A and
@@ -864,23 +882,26 @@ the nexus, and a slot among K is the number of crossings in K steps (K = 2 to 16
 two together, had by neither alone (R1675, R1607).
 
 **Two conjectures about the join.** The first is that the join is how reads and writes are connected (R1704). What is
-shown is the bit and the slot as crossings, not that every write is one. The second is that the join, the first pointer
-and the last connected, is how the discrete connects to the continuous (R1714). Half of it is shown. K pieces with ends
-on the line leave some of the weight unheld however far out the ends are put; joined, the last piece's far end and the
-first's are one place, the horizon, and nothing is left out (R1630; classically the line with one point added is
-covered by finitely many pieces, and the open line by none with ends). So the join is why K places can hold the whole;
-how the whole is shared among them is the map's (R1700, R1702), and that the join alone is the connection is not shown.
+shown is the bit and the slot as crossings, and that neither can be named without a break at a join, nor can a count
+(§4). It is not so of every write: a stone's size, not counted, is a write with no crossing (R1746). And a crossing by
+itself is no write until something in the world keeps it. The second is that the join, the first pointer and the last
+connected, is how the discrete connects to the continuous (R1714). Half of it is shown. K pieces with ends on the line
+leave some of the weight unheld however far out the ends are put; joined, the last piece's far end and the first's are
+one place, the horizon, and nothing is left out (R1630; classically the line with one point added is covered by
+finitely many pieces, and the open line by none with ends). So the join is why K places can hold the whole; how the
+whole is shared among them is the map's (R1700, R1702), and that the join alone is the connection is not shown.
 
 **What the rings write.** The sieve is the join at work on a row of places, and it asks nothing of what the places
 hold. There are three acts and no other. A ring is begun at a place nothing is written on, with a place for each place
 from the mark to there. It is rolled along the row, K places at a time, the row never held whole. And each time it is
 at its join, that crossing is written on the place under it, with a pointer back along the row. The record read back
-gives every place its factoring, in one way only, and the places with nothing written are the primes (3,000 places, 430
-rings begun, 6,416 crossings written, the same under numerals, letters and no labels, no exception;
+gives every place its factoring, in one way only, and the places with nothing written are the primes (3,000 places,
+430 rings begun, 6,416 crossings written, the same under numerals, letters and no labels, no exception;
 `plans/stage-at-a-prime.md` §8). So a number is what the rings write at a place, and a prime is a place no ring wrote
 on, where a new ring begins (R1712). The number is the record read back and not itself a write; the writes are the
-crossings recorded. The wording is the series', and it is a wording, not a result. It is said of the sieve only: that a
-write in general is a join's crossing recorded is not shown.
+crossings recorded, where something in the world records them; worked in the head the sieve writes nothing, on paper
+the writes are ink, and "write" here is a picture (R1746). The wording is the series', and it is a wording, not a
+result. It is said of the sieve only: that a write in general is a join's crossing recorded is not shown.
 
 **The tie.** A tie is a place that lands exactly on a join. On the row a ring of k places is at its join exactly where
 k divides. So divisibility is a tie, a place's arithmetic is its list of ties, and a prime is a place no shorter ring
@@ -2324,7 +2345,8 @@ size is 1 − a, a share set by the slope at which the third party is left; and 
 variance. ZNO's ion, read so, had at most 0.204 of a whole write's worth land in 960 s, over every meeting in that
 time. Every piece is decoherence theory (Joos and Zeh 1985; Zurek 1991), a reproduction (R1598) with three predictions
 killed. Nothing here says whether a record never read is a write (Chapman et al. 1995 regained the contrast by
-selecting on the photon), and R1435 stays open. The reading is ours and was not searched for.
+selecting on the photon). By the wording of §4 it is one, kept in the world whether or not anyone reads it (R1746);
+that is the wording's doing and not a measurement's. The reading is ours and was not searched for.
 
 **One write by many reads** (QND). A write of one slot in eight was synthesized from 110 reads holding 0.176 bits each,
 the pivot moved between them, and it came out as the arithmetic says with nothing fitted. Nothing was killed.
@@ -2417,8 +2439,9 @@ sorts and destroys nothing is the authors' own account (Schwindt et al.: it "sor
 their mixed case is "non-erasing quantum erasure"). The series' part is the statement in slopes, the halves at the
 product of two half-slopes and an eraser a pivot at the midline; it was not searched for.
 
-**What follows.** The unsorted pair is the same whether or not the third party is ever read, so nothing measured on the
-pair alone says whether a record never read is a write, and R1435 stays open.
+**What follows.** The unsorted pair is the same whether or not the third party is ever read, so nothing measured on
+the pair alone says whether a record never read is a write. The wording of §4 says it is (R1746), and no measurement
+does.
 
 **The handover's route, measured** (HND). On the handover's route a read holds a digit. With the paint on an edge the
 slot is kept exactly; off an edge the chance is the product of the densities along the handover's orbit. One read a
@@ -2871,16 +2894,15 @@ SLAM's Sim(3)); K against the Cauchy (posits; Schwartz's map). Jaynes's transfor
 method; Poincaré's universe made a thousand times larger overnight is the first test; Leibniz's order of coexistences,
 Kant and Rovelli are echoes; Klein's programme is the form of the sort.
 
-**Open questions.**
-- *What a write is.* The working wording, the slot a cycle keeps, is provisional (§4; R1706, R1713), and so is what
-  rests on it. What holds a write is open too (R1664).
+**Open questions.** - *What keeps a write, and what making one does.* What a write is has its wording: what the reads
+do not hold, kept in the world whether or not anyone knows it (§4; R1746). What does the keeping is open (R1664,
+R1706), and so is what a write changes; what rests on either is provisional (R1713).
 - *What sets K for a thing* (R1659).
 - *What gives a read its orientation*, and what lies across it (§5, §7; R1739, R1744). The stage prefers no member for
   either, so it is not the stage. Why a read has the members it has is open in the same way (§2; R1732).
 - *Why a pair is the same pair with or without a third* (§2; R1742). For a pair by itself linear
   recombination, and so the Cauchy, follows from it or is put in.
-- *Whether the join is what connects.* Two conjectures: that it connects reads and writes, and that it connects the
-  discrete and the continuous (§5; R1704, R1714). Half of the second is shown, and neither whole.
+- *Whether the join is what connects.* Two conjectures: that it connects reads and writes, and that it connects the discrete and the continuous (§5; R1704, R1714). The first holds for slots and counts and not for a size left uncounted (R1746); half of the second is shown.
 - *How things aggregate*, faces cancelling or giving a collective face: physics, no mechanism proposed (R1671).
 - *A test of the first kind*: a different number for the same question, the data choosing. None yet.
 - *Joinings with no gap.* Orders (R792) and maps between reads (R825, R826) are different structures: an order has no

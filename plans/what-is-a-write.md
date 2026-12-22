@@ -1,8 +1,8 @@
 # What a write is: one candidate, and what it leaves out
 
 22 Dec 2026 (Tom: "Work on the write"). A working note on the question R1706 and R1713 leave open. Exact mathematics
-only, checked by `runs/what-is-a-write/check.py` (output beside it); no run on data (R1698). Nothing here is ruled, and
-the paper is unchanged. A wording is offered at the end.
+only, checked by `runs/what-is-a-write/check.py` (output beside it); no run on data (R1698). Ruled the same day,
+R1746, with the second half of the wording changed by Tom's answer ("Ruled", at the end).
 
 ## The question
 
@@ -13,10 +13,9 @@ remainder. That is right for the slot and says nothing of a size.
 
 ## The candidate
 
-**A write is what the reads do not hold, kept where a later read can meet it.**
+**A write is what the reads do not hold, kept in the world whether or not anyone knows it.**
 
-It has two halves. What the reads do not hold is mathematics, and can be worked out for each case. That something keeps
-it, and that a later read can meet it, is not mathematics, and has to be found in the world.
+It has two halves. What the reads do not hold is mathematics, and can be worked out for each case. That something in the world keeps it is not mathematics, and has to be found there. (First written "kept where a later read can meet it", which let in an idea put on paper: a later read can meet that. What it meets is the ink.)
 
 ## What the reads do not hold
 
@@ -64,28 +63,28 @@ So a slot is discrete by itself, and a size is continuous until it is counted.
 R1704's conjecture is that the join is how reads and writes are connected. For a slot, and for anything counted, the
 join is where the record must jump, and one join gives one slot's worth of jump whatever the rule. That is more than
 was shown before, which was that the bit and the slot can be had by counting crossings. It is now also shown that they
-cannot be had without one. For a size with no unit it is false: such a size is kept with no join and no crossing. So
-"every write is a crossing" holds only if a bare size is not a write, or once it is counted.
+cannot be had without one. For a size with no unit it is false: such a size is kept with no join and no crossing. A
+bare size is a write (R1746), so "every write is a crossing" is false; what holds is that a slot or a count cannot be
+recorded without one.
 
 ## The uses of the word, one at a time
 
 | Use | What the reads do not hold | Does it fit? |
 | --- | --- | --- |
-| a bit, a slot of K, a byte (§4, §5) | which one of K | yes |
-| a crossing in the sieve; lots paired off; a balance's tips (§4, §5) | the times round | yes |
-| a thing with a size (R896) | its size | yes; the thing is what keeps it |
-| a link carried between pivots (R1639) | the distance a slope drops | yes; the link gives it back |
-| a private mark, "3 metres" said to oneself (R1175, R1176) | a count | kept, and no later read meets it: rightly not a write |
+| a thing with a size (R896) | its size | yes; the thing is what keeps it, measured or not |
+| a link carried between pivots (R1639) | the distance a slope drops | yes, where the link is a thing |
+| a bit, a slot of K, a byte (§4, §5) | which one of K | a write where something in the world keeps it |
+| a crossing in the sieve; lots paired off; a balance's tips (§4, §5) | the times round | the same: a balance's tip is in the world; the sieve's crossings are worked out, and on paper only the ink is a write |
+| "3 metres", an idea, an AI's output (R1175, R1176, R1746) | a count, or a meaning | rightly not writes; the ink or the chip that carries them is |
 | the size of everything at once; the sign of a pair, turned by going round | both | nothing keeps them: rightly not writes |
-| the way a third party can tell of a pair (DCH, QND, ERA) | which of two, in part | partly: this keeping has degrees, and the candidate has none |
+| the way a third party can tell of a pair (DCH, QND, ERA) | which of two, in part | partly: this keeping has degrees, and the wording has none |
 | a kick, an amount added (TCK, ZNO) | its size | partly: the amount fits, but adding it drops nothing |
 | the browse page's mark, darkening the stream (§5) | where the read stood | partly: it also changes what comes next |
 
-Six fit, two of them by being ruled out as they should be. Three fit in part. All three are acts that change something,
-and the candidate describes what is kept and not a change. That is its main fault. It says what a write is once it is
-there, and not what making one does.
+Six sort as they should. Three fit in part. All three are acts that change something, and the wording describes what is
+kept and not a change. That is its main fault. It says what a write is once it is there, and not what making one does.
 
-## What follows if it stands
+## What follows
 
 - *There is no write without a read* (R1128) becomes true by what the word means: with no read, nothing is dropped.
 - *A strength is told only against another* (R1709), *a record is relative to a ring* (§4) and *number takes a mark*
@@ -136,12 +135,19 @@ thin to call it new, and it gives no number (R1698).
 statement, since it needs the relation space closed. R1704 and R1735 came after it: the read's own ring is closed, by
 the join, so the statement is the single vantage's too. That is how it is used here.
 
-## If it is ruled
+## Ruled
 
-The wording offered: *a write is what the reads do not hold, kept where a later read can meet it. What the reads do not
-hold is of two kinds: which one of K, and the size. Which one of K has to jump, because the read's places are joined
-into a ring; a size does not, until it is counted in a unit. What does the keeping is not known.* It would replace the
-two-way wording of R896 and R1664, narrow R1713 to what is still open (what keeps, and what making a write does), and
-narrow R1704's conjecture to slots and counts. Tom's call before any of it goes into the paper: whether a bare size,
-with no unit, is a write at all. If it is not, a write is always a jump, R1704's conjecture holds for all of them, and
-"a thing with a size" leaves the definition.
+Offered first with the question whether a bare size, with no unit, is a write. Tom asked for an example, and was given a
+stone, its size, and "three thumbs", the count taken along it. His answer: "if humans only do it, and it's in our mind
+only, its   probably not a write.   for example, is ai output a write,  not really.   ideas are not writes." So the stone
+is the write and the count is not. That agrees with R1175 and R1176, which this note had listed and not brought to bear
+on the question. It also showed the first wording too wide. The test since: would it still be there, and still make a
+difference, if nobody knew what it meant?
+
+Then "Record the ruling" (R1746): *a write is what the reads do not hold, kept in the world whether or not anyone knows
+it. An idea, a count, a number or an AI's output is not a write; the thing that carries it is.*
+
+What it costs. The slot a cycle keeps is a write only when something in the world keeps it. The bits got by running
+the cycle on LIGO's data or KiDS's are bookkeeping about the data. The sieve worked in the head writes nothing, on
+paper the writes are ink, and "write" there is a picture (R1712). R1704's first conjecture is left for slots and
+counts.

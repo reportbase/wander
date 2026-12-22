@@ -312,3 +312,11 @@ above the published 4.28·10⁶, where it said within 4%. §16: the drone run's 
 step beside two roots, where it said 4. §12: BKT's predicted quartiles are 0.5905 and 1.6936, reciprocals of each
 other, where it gave the run's 0.5906 and 1.6946; no verdict changes. §6: the single vantage "ties elsewhere" now says
 that it loses where the errors are honest and the sample clean, as §16 has it.*
+*22 December 2026: what a write is (R1746; Tom: "if humans only do it, and it's in our mind only, its probably not a
+write. for example, is ai output a write, not really. ideas are not writes."). §4 has one wording for the slot and the
+size: what the reads do not hold, kept in the world whether or not anyone knows it. An idea, a count, a number or an
+AI's output is not a write; the thing that carries it is. A new passage, "What the reads do not hold", says why a slot
+has to jump and a size does not until it is counted. §5 says the join conjecture holds for slots and counts and not
+for a size left uncounted, and that the sieve's "write" is a picture; §15's record never read is a write by the
+wording and by no measurement; the opening and the open questions follow. What does the keeping, and what making a
+write does, stay open (R1713).*

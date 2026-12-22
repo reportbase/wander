@@ -184,10 +184,10 @@ approached in slopes and reached as a pair (R1736), and the Cauchy, the weight l
 arrives, a premise (§2). An extent is a distance as a ratio, in thumbs or steps, with no unit: two standpoints held at
 once have it by reading, and one standpoint moved has it only with its earlier look kept and the step taken. A write
 is a bounded thing with a size; an amount put down in a unit carried in is bookkeeping about one; a stride and a mark
-that keeps a look are writes, and a count laid over them is a description. (What a write is is not yet understood, and
-these statements are the working wording, R1713.) Reads, and extents held by two looks together, carry no amount;
-physics enters with the first write. (The sorting on these two properties, continuous or discrete and moved by scaling
-or not, is a reading.)
+that keeps a look are writes, and a count laid over them is a description. (A write is what the reads do not hold,
+kept in the world whether or not anyone knows it, R1746; what does the keeping is not known, and what rests on it is
+provisional, R1713.) Reads, and extents held by two looks together, carry no amount; physics enters with the first
+write. (The sorting on these two properties, continuous or discrete and moved by scaling or not, is a reading.)
 
 | | unmoved by scaling | moved by scaling |
 |---|---|---|
@@ -2977,10 +2977,10 @@ tenth of the sample (0.74° against the least-squares point's 17.65°) and gives
 
 A thing is a write; the relation space is what is read (R1679, R1684). A relation space is two points and every way
 they relate, continuous and read; a thing is a write, discrete, the smallest one bit, and the record of writes is what
-this paper's counts, means, masses and places come from (the working wording, provisional until what a write is is
-understood, R1713). No thing reads. The relation space is the set of all possible ways two relations stand relative to
-each other; a bit picked implies its two ends and every way they stand, the next read (R1645). A facing is a member,
-and a relation space is every way its facings stand relative to each other (R1733).
+this paper's counts, means, masses and places come from (kept in the world whether or not anyone knows it, R1746; what
+keeps it is not known, R1713). No thing reads. The relation space is the set of all possible ways two relations stand
+relative to each other; a bit picked implies its two ends and every way they stand, the next read (R1645). A facing is
+a member, and a relation space is every way its facings stand relative to each other (R1733).
 
 Relation space comes first (R1672, R1679). What the papers describe is relation space, and their pictures are human
 aids. Its geometry is universal, free to every actor and play, and logically prior to any physics: each play in this
