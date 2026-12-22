@@ -371,3 +371,5 @@ pages (Tom: "without knowing anything about the size of a and b, we know their c
 gravity. with that we drive the thumb"; "yes, make the demo"). Not ruled; no claim changed.*
 *22 December 2026: R1755 recorded, and the passage "A plank on a log" in §5 now says it (Tom, of the wording offered:
 "yes, record the ruling").*
+*22 December 2026: `plank.html` has the ring of K about the thumb, and "A plank on a log" in §5 says so (Tom: "yes,
+add the ring of K").*

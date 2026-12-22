@@ -1134,10 +1134,12 @@ equal. Rolling without slipping, it rests at the share b/(a + b) from a's end, e
 tilt under a right angle; both loads k times as large make the same motion (in symbols, `runs/read-alone/plank.py`;
 `plank.html` shows it). So the read forces a thumb, and something outside it, here gravity, drives the thumb to the
 nexus, by which way the two tip and without either size: at rest the two are level about the thumb. The place on the
-plank is their share; the nexus is that they are equal about it. It needs friction to come to rest, it lags behind
-streams that change, and a plank with a weight of its own rests nearer the middle. It is one thing in the world that
-drives a thumb so, and not a showing that every thumb is driven. The rocking plank is classical, the reading the
-series'.
+plank is their share; the nexus is that they are equal about it. The read goes where the thumb goes: beside the plank
+the page draws its ring of K about the thumb, the peak and the slots carried round as the plank rolls, each slot the
+same share of the ring at every moment, whether the thumb has come to rest or not. The plank needs friction to come to
+rest, it lags behind streams that change, and a plank with a weight of its own rests nearer the middle. It is one
+thing in the world that drives a thumb so, and not a showing that every thumb is driven. The rocking plank is
+classical, the reading the series'.
 
 **The cycle closed, with no ledger.** Run on a page (`browse-cycle.html`), the cycle needs nothing beside the read and
 the write:
