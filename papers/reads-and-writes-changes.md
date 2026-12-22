@@ -219,110 +219,128 @@ only in slopes (Tom: "Yes").*
 "Record the ruling").*
 
 *22 December 2026, R1738: §5 gains the axis: the member outside the read's pair, carrying which way the ring runs, its
-share open and even in its component (Tom: "Record the ruling").* *22 December 2026: §5 reads CBU run 7's sky word by
-the closure: the ring the axis's share, the bearing the pair's, the quadrants quarter turns, the face a mirror and not
-one of the closure's turns (Tom: "Tie the sky word"; "Correct the paragraph").* *22 December 2026, R1739: §5 says a
-read's pair is a home, the facing's, and what lies across, open with three members, the stage preferring neither (Tom:
-"Take up the pair"; "Record the ruling").* *22 December 2026: §5 is put in order, in five parts (the cycle, the ring,
-three members, the single vantage, the cycle run), its repeated statements merged and no claim changed (Tom: "Tidy
-section 5").* *22 December 2026, R1740: §2 says what gives the linear rule: with three members it comes out, with two
-it is put in; §5 points to it (Tom: "Work on the premise"; "Record the ruling").* *22 December 2026, R1741: §2's
-conditions corrected: one rule for a read from any home in place of one on the ends, and the powers of a share called
-names for one stage (Tom: "Work on the ends"; "Correct the ruling").* *22 December 2026, R1742: §2 says a pair is the
-same pair with or without a third member, so the linear rule comes out for two as for three; §5 points to it (Tom:
-"Work on three members"; "Record the ruling").* *22 December 2026: these notes moved here from the front of the paper,
-no word of them changed (Tom: "Move the change notes").* *22 December 2026: Part I put right in four places: §5's
-handover says where home, the nexus and the horizon go for each half, and that the two routes are laid on both sides
-of home; §1 no longer calls "what a read holds is a relation space" the premise (R1719); §1's count and the Opening's
-"corner" (Tom: "Read Part I"; "Fix those first").* *22 December 2026, R1743 and R1744: §3 and §6 say which part of the
-thumb is forced (that a point is selected) and which declared (that it stands for where the thing read lies); "facing"
-is kept for a member, and the direction faced is the orientation, which gives home (§1, §3, §5) (Tom: "Record both").*
+share open and even in its component (Tom: "Record the ruling").*
+*22 December 2026: §5 reads CBU run 7's sky word by the closure: the ring the axis's share, the bearing the pair's, the
+quadrants quarter turns, the face a mirror and not one of the closure's turns (Tom: "Tie the sky word"; "Correct the
+paragraph").*
+*22 December 2026, R1739: §5 says a read's pair is a home, the facing's, and what lies across, open with three members,
+the stage preferring neither (Tom: "Take up the pair"; "Record the ruling").*
+*22 December 2026: §5 is put in order, in five parts (the cycle, the ring, three members, the single vantage, the cycle
+run), its repeated statements merged and no claim changed (Tom: "Tidy section 5").*
+*22 December 2026, R1740: §2 says what gives the linear rule: with three members it comes out, with two it is put in;
+§5 points to it (Tom: "Work on the premise"; "Record the ruling").*
+*22 December 2026, R1741: §2's conditions corrected: one rule for a read from any home in place of one on the ends, and
+the powers of a share called names for one stage (Tom: "Work on the ends"; "Correct the ruling").*
+*22 December 2026, R1742: §2 says a pair is the same pair with or without a third member, so the linear rule comes out
+for two as for three; §5 points to it (Tom: "Work on three members"; "Record the ruling").*
+*22 December 2026: these notes moved here from the front of the paper, no word of them changed (Tom: "Move the change
+notes").*
+*22 December 2026: Part I put right in four places: §5's handover says where home, the nexus and the horizon go for
+each half, and that the two routes are laid on both sides of home; §1 no longer calls "what a read holds is a relation
+space" the premise (R1719); §1's count and the Opening's "corner" (Tom: "Read Part I"; "Fix those first").*
+*22 December 2026, R1743 and R1744: §3 and §6 say which part of the thumb is forced (that a point is selected) and
+which declared (that it stands for where the thing read lies); "facing" is kept for a member, and the direction faced
+is the orientation, which gives home (§1, §3, §5) (Tom: "Record both").*
 *22 December 2026: §2 says what a negative share is and how it is read back on the ring, and that there the two shares
-the handover cannot tell apart are a nexus apart (Tom: "Draft the passage"; "Put both in").* *22 December 2026: §2 and
-§3 put in order, whole paragraphs moved and no claim changed: §2 the weight and what is plain of it, then where it
-comes from, then its uses; §3 the slots, the selected point and the package first; the four number theory paragraphs
-of §3 are §6a (Tom: "Reorder 2 and 3").* *22 December 2026: Part I's repeats trimmed, each point argued once and
-pointed to elsewhere, no claim changed: N never read and K the capacity (§3), the package (§3), the ring of K pointers
-(now a paragraph of §3, from §2), the lemniscate (§2), the crossings of the join (§5), and "no number the classical
-account lacks", said once in the Opening for the whole of Part I (Tom: "Trim the repeats").* *22 December 2026: three
-long passages broken into short paragraphs with their own headings, no claim changed: §2 "Configured by the read", the
-four points of §3 "Calibrated against the map", and §6a "The same density at a prime" (Tom: "Break up the passages").*
+the handover cannot tell apart are a nexus apart (Tom: "Draft the passage"; "Put both in").*
+*22 December 2026: §2 and §3 put in order, whole paragraphs moved and no claim changed: §2 the weight and what is plain
+of it, then where it comes from, then its uses; §3 the slots, the selected point and the package first; the four number
+theory paragraphs of §3 are §6a (Tom: "Reorder 2 and 3").*
+*22 December 2026: Part I's repeats trimmed, each point argued once and pointed to elsewhere, no claim changed: N never
+read and K the capacity (§3), the package (§3), the ring of K pointers (now a paragraph of §3, from §2), the lemniscate
+(§2), the crossings of the join (§5), and "no number the classical account lacks", said once in the Opening for the
+whole of Part I (Tom: "Trim the repeats").*
+*22 December 2026: three long passages broken into short paragraphs with their own headings, no claim changed: §2
+"Configured by the read", the four points of §3 "Calibrated against the map", and §6a "The same density at a prime"
+(Tom: "Break up the passages").*
 *22 December 2026: terms explained in a few words where each first appears: anchored, different, composed by the turn,
 paint and thumb in the Opening; pivot, bridge, handover and stage in §1; play, join, near and far field, Bayes–Laplace
-and Jeffreys in §2 (Tom: "Explain the terms").* *22 December 2026: Part II put right: §7's table has the location 0 at
-home, not the corner, and ln(A/metre) is an amount, not the write (R1421); "write" is marked provisional there
-(R1713); §8 says its near and far are of distance, another pair than §2's, no longer sets K before the thumb (R1702),
-and has the density per ln s as ½·sech(ln s), not twice that; §10's stretch loop is 0.2086 against 0.2079; §11's 11/7
-and 355/226 are Ω's, and the share in its mean share times a length is named (Tom: "Read Part II"; "Fix those
-first").* *22 December 2026: Part II gains three passages, from rulings Part I already has: §7 "The orientation gives
-home" (R1744), the turn's premise tied to §2's (R1686, R1741, R1742), and §10 "The axis, and how three close" (R1737
-to R1739) (Tom: "Add what is missing").* *22 December 2026: the runs on what the cycle keeps of a turn (KSC, SWN)
-moved whole from §10 "Three loops" to §15, in five short paragraphs from "A turn kept through the cycle"; the step
-itself, exact (THP), stays in §10, with a pointer. No number or claim changed (Tom: "Yes", to moving the cycle runs).*
+and Jeffreys in §2 (Tom: "Explain the terms").*
+*22 December 2026: Part II put right: §7's table has the location 0 at home, not the corner, and ln(A/metre) is an
+amount, not the write (R1421); "write" is marked provisional there (R1713); §8 says its near and far are of distance,
+another pair than §2's, no longer sets K before the thumb (R1702), and has the density per ln s as ½·sech(ln s), not
+twice that; §10's stretch loop is 0.2086 against 0.2079; §11's 11/7 and 355/226 are Ω's, and the share in its mean
+share times a length is named (Tom: "Read Part II"; "Fix those first").*
+*22 December 2026: Part II gains three passages, from rulings Part I already has: §7 "The orientation gives home"
+(R1744), the turn's premise tied to §2's (R1686, R1741, R1742), and §10 "The axis, and how three close" (R1737 to
+R1739) (Tom: "Add what is missing").*
+*22 December 2026: the runs on what the cycle keeps of a turn (KSC, SWN) moved whole from §10 "Three loops" to §15, in
+five short paragraphs from "A turn kept through the cycle"; the step itself, exact (THP), stays in §10, with a pointer.
+No number or claim changed (Tom: "Yes", to moving the cycle runs).*
 *22 December 2026: Part II's repeats trimmed (what §7 or Part I says already is pointed to: the circle's equation
 divided by x², the resting of trigonometry on B = A, the landing map, κ's composition, the lighthouse, the chord),
 every ruling tag and run code kept; and stray and overlong lines in Parts II and III rewrapped, no word changed by it
-(Tom: "Trim the repeats").* *22 December 2026: Part III put right in nine places. Errors: concurrence is twice the
-density per ln s; SWN's write keeps the stream's median, not its corner, and KDT's "count's corner" is gone (R1718);
-the engine's restitution and speeds are numbers, not writes (R1421); the cut shot's three pages are named; there is no
-second relation space "of counts" (R1692). Conflicts: §16 no longer has the vantages' agreement follow from one turn
-in two charts (R1710); ACT's and Ω_m's predictions are said not to be the cycle's (R1698); no ball reads (R1679);
-"write" is marked provisional (R1713). The note before this one counts its passages rightly as nine, not the ten its
-pull request says (Tom: "Read Part III"; "Fix those first").* *22 December 2026: the closing brought up to date: "What
-is ours" has the configured stage (R1732) and the chain from the single vantage to the ring, the whole numbers and the
-Cauchy, a candidate for new on a thin search (R1716, R1717, R1719), the Cauchy derived from the single vantage where
-it said the thumb; five open questions put first (what a write is, what sets K, the orientation, the pair with or
-without a third, the join); its first paragraph split in four and its lines rewrapped. The opening no longer says the
-vantages share their numbers as owed (R1710) (Tom: "Update the Closing").* *22 December 2026: §15 broken up. Eleven
-passages that stood as single paragraphs of up to 880 words are cut into short ones with lead-ins, the longest now 238
-words, and the eight longest give their result first; an opening paragraph says what the section holds and says once
-that no data settle the stage. The letter K is the capacity's alone (ERA's K is I, its purity s is p, HND's digits are
-n). The old text is kept word for word but for those letters and two repeats, so the section is some 700 words longer,
-not shorter (Tom: "Break up section 15").* *22 December 2026: the opening rewritten against the finished paper. It
-begins with a swing's height and rate, then takes relation space, the read, the stage and the paint, the write and the
-cycle, the two vantages, the order, what is claimed and where it stands, a short paragraph each. It now names the
-stage, K as the capacity to read, the premise the weight rests on, the ring and the whole numbers, and the write as
-provisional; the Cauchy is derived from the single vantage where it said the thumb. The subtitle's "first case" is
-"completion" (R1694). The front's housekeeping is at the paper's end, "How this paper is kept". §1's "a choice of
-chart" is the orientation's (R1744), and the closing points to §5 for the chain (Tom: "Rewrite the Opening").* *22
-December 2026: §9's share of a vocabulary within 45° of a word is about 133,000 times the even share (58,000 with the
-mean removed), where it said 67,000 and 29,000. SHD's script counts over every word, those behind included, and
-divided by the front hemisphere's even share, twice the whole sky's; the counts are the run's own and its output is
-not edited.* *22 December 2026: §1 no longer says essay 43 "predates R1692"; the essay was rewritten to that ruling on
-18 December and agrees with the paper.* *22 December 2026: that the world is made of read–write cycles is a separate
-hypothesis, not the paper's central one (R1745; Tom: "Separate hypothesis"). §9 and §15 called it central and §5
-separate. §15's passage is "The world-of-cycles hypothesis", §5 points to it, and the closing's "The hypothesis's own
-claims" is "The cycle's own claims".* *22 December 2026: four small faults found while the physics paper was checked
-against this one (Tom: "Check physics paper", "Fix those first"). §13: the mass about Sgr A\* is within 4% of what the
-published S2 orbit implies and 8% above the published 4.28·10⁶, where it said within 4%. §16: the drone run's
-exponential makes 2 transcendental calls a step beside two roots, where it said 4. §12: BKT's predicted quartiles are
-0.5905 and 1.6936, reciprocals of each other, where it gave the run's 0.5906 and 1.6946; no verdict changes. §6: the
-single vantage "ties elsewhere" now says that it loses where the errors are honest and the sample clean, as §16 has
-it.* *22 December 2026: what a write is (R1746; Tom: "if humans only do it, and it's in our mind only, its probably
-not a write. for example, is ai output a write, not really. ideas are not writes."). §4 has one wording for the slot
-and the size: what the reads do not hold, kept in the world whether or not anyone knows it. An idea, a count, a number
-or an AI's output is not a write; the thing that carries it is. A new passage, "What the reads do not hold", says why
-a slot has to jump and a size does not until it is counted. §5 says the join conjecture holds for slots and counts and
-not for a size left uncounted, and that the sieve's "write" is a picture; §15's record never read is a write by the
+(Tom: "Trim the repeats").*
+*22 December 2026: Part III put right in nine places. Errors: concurrence is twice the density per ln s; SWN's write
+keeps the stream's median, not its corner, and KDT's "count's corner" is gone (R1718); the engine's restitution and
+speeds are numbers, not writes (R1421); the cut shot's three pages are named; there is no second relation space "of
+counts" (R1692). Conflicts: §16 no longer has the vantages' agreement follow from one turn in two charts (R1710); ACT's
+and Ω_m's predictions are said not to be the cycle's (R1698); no ball reads (R1679); "write" is marked provisional
+(R1713). The note before this one counts its passages rightly as nine, not the ten its pull request says (Tom: "Read
+Part III"; "Fix those first").*
+*22 December 2026: the closing brought up to date: "What is ours" has the configured stage (R1732) and the chain from
+the single vantage to the ring, the whole numbers and the Cauchy, a candidate for new on a thin search (R1716, R1717,
+R1719), the Cauchy derived from the single vantage where it said the thumb; five open questions put first (what a write
+is, what sets K, the orientation, the pair with or without a third, the join); its first paragraph split in four and
+its lines rewrapped. The opening no longer says the vantages share their numbers as owed (R1710) (Tom: "Update the
+Closing").*
+*22 December 2026: §15 broken up. Eleven passages that stood as single paragraphs of up to 880 words are cut into short
+ones with lead-ins, the longest now 238 words, and the eight longest give their result first; an opening paragraph says
+what the section holds and says once that no data settle the stage. The letter K is the capacity's alone (ERA's K is I,
+its purity s is p, HND's digits are n). The old text is kept word for word but for those letters and two repeats, so
+the section is some 700 words longer, not shorter (Tom: "Break up section 15").*
+*22 December 2026: the opening rewritten against the finished paper. It begins with a swing's height and rate, then
+takes relation space, the read, the stage and the paint, the write and the cycle, the two vantages, the order, what is
+claimed and where it stands, a short paragraph each. It now names the stage, K as the capacity to read, the premise the
+weight rests on, the ring and the whole numbers, and the write as provisional; the Cauchy is derived from the single
+vantage where it said the thumb. The subtitle's "first case" is "completion" (R1694). The front's housekeeping is at
+the paper's end, "How this paper is kept". §1's "a choice of chart" is the orientation's (R1744), and the closing
+points to §5 for the chain (Tom: "Rewrite the Opening").*
+*22 December 2026: §9's share of a vocabulary within 45° of a word is about 133,000 times the even share (58,000 with
+the mean removed), where it said 67,000 and 29,000. SHD's script counts over every word, those behind included, and
+divided by the front hemisphere's even share, twice the whole sky's; the counts are the run's own and its output is not
+edited.*
+*22 December 2026: §1 no longer says essay 43 "predates R1692"; the essay was rewritten to that ruling on 18 December
+and agrees with the paper.*
+*22 December 2026: that the world is made of read–write cycles is a separate hypothesis, not the paper's central one
+(R1745; Tom: "Separate hypothesis"). §9 and §15 called it central and §5 separate. §15's passage is "The
+world-of-cycles hypothesis", §5 points to it, and the closing's "The hypothesis's own claims" is "The cycle's own
+claims".*
+*22 December 2026: four small faults found while the physics paper was checked against this one (Tom: "Check physics
+paper", "Fix those first"). §13: the mass about Sgr A\* is within 4% of what the published S2 orbit implies and 8%
+above the published 4.28·10⁶, where it said within 4%. §16: the drone run's exponential makes 2 transcendental calls a
+step beside two roots, where it said 4. §12: BKT's predicted quartiles are 0.5905 and 1.6936, reciprocals of each
+other, where it gave the run's 0.5906 and 1.6946; no verdict changes. §6: the single vantage "ties elsewhere" now says
+that it loses where the errors are honest and the sample clean, as §16 has it.*
+*22 December 2026: what a write is (R1746; Tom: "if humans only do it, and it's in our mind only, its probably not a
+write. for example, is ai output a write, not really. ideas are not writes."). §4 has one wording for the slot and the
+size: what the reads do not hold, kept in the world whether or not anyone knows it. An idea, a count, a number or an
+AI's output is not a write; the thing that carries it is. A new passage, "What the reads do not hold", says why a slot
+has to jump and a size does not until it is counted. §5 says the join conjecture holds for slots and counts and not
+for a size left uncounted, and that the sieve's "write" is a picture; §15's record never read is a write by the
 wording and by no measurement; the opening and the open questions follow. What does the keeping, and what making a
-write does, stay open (R1713).* *22 December 2026: what living things do is out of scope (R1747; Tom: "things that
-life do, like consciousness, ideas math, love, those are out of scope. better to not complicate the already very
-complicated situation."). §4 no longer sorts ideas and an AI's output against writes: it says nothing of them. The
-wording of a write stands.* *22 December 2026: what making a write does (R1748; Tom: "work on the kick", then "Record
-the ruling"). §4 has a new passage: it passes something on and makes nothing new. §14 has "Inside the contact": a kick
-turns closing into leaving, one crossing of the join, and the other ball holds what one no longer does. §5 and the
-open questions follow. A pull that bends a path, a record had in part, and what does the keeping in general stay
-open.* *22 December 2026: a correction (Tom: "work on the pull"; `plans/pull.md`). §4 said a pull that bends a path
-has no crossing to count. It has one, along its own push, as small as you like, as a grazing contact has; "nothing
-between none and one" is said of head on only.* *22 December 2026: what a pull does (R1749; Tom: "work on the pull",
-then "Record the ruling"). §4 has the wording, §13 a new passage, "What a pull does", and §5 and the open questions
-follow. What holds the motion while a pull is on its way, and a record had in part, stay open.* *22 December 2026: a
-write kept in part (R1750; Tom: "work on the record", then "yes" to recording the wording). §4 has the wording in a
-new passage, §15 a new passage, "In part, or now and then", and the open questions follow. How one answer comes to be
-left when a record is read stays open.* *22 December 2026: a second share, to hold the crossing (Tom: "add the passage
-to section 5"; `plans/keeper.md`). §5 has a new passage after the two conjectures about the join, giving the first a
-form in shares: a crossing of the join in one relation space held as a side of the nexus in a second. It is a form and
-no proof, and the open questions stand.* *22 December 2026: what the other ball holds (Tom: "try the kick next", then
-"yes" to putting it in; `plans/kick-keeper.md`). §14 has a new passage after "Inside the contact": one kick has the
-form of §5's second share, and a row of kicks does not repeat it. §5 no longer says that nothing in the world is shown
-to keep in this way; it says one act is, and that a row of kicks does not repeat it.*
+write does, stay open (R1713).*
+*22 December 2026: what living things do is out of scope (R1747; Tom: "things that life do, like consciousness, ideas
+math, love, those are out of scope. better to not complicate the already very complicated situation."). §4 no longer
+sorts ideas and an AI's output against writes: it says nothing of them. The wording of a write stands.*
+*22 December 2026: what making a write does (R1748; Tom: "work on the kick", then "Record the ruling"). §4 has a new
+passage: it passes something on and makes nothing new. §14 has "Inside the contact": a kick turns closing into
+leaving, one crossing of the join, and the other ball holds what one no longer does. §5 and the open questions follow.
+A pull that bends a path, a record had in part, and what does the keeping in general stay open.*
+*22 December 2026: a correction (Tom: "work on the pull"; `plans/pull.md`). §4 said a pull that bends a path has no
+crossing to count. It has one, along its own push, as small as you like, as a grazing contact has; "nothing between
+none and one" is said of head on only.*
+*22 December 2026: what a pull does (R1749; Tom: "work on the pull", then "Record the ruling"). §4 has the wording,
+§13 a new passage, "What a pull does", and §5 and the open questions follow. What holds the motion while a pull is on
+its way, and a record had in part, stay open.*
+*22 December 2026: a write kept in part (R1750; Tom: "work on the record", then "yes" to recording the wording). §4
+has the wording in a new passage, §15 a new passage, "In part, or now and then", and the open questions follow. How
+one answer comes to be left when a record is read stays open.*
+*22 December 2026: a second share, to hold the crossing (Tom: "add the passage to section 5"; `plans/keeper.md`). §5
+has a new passage after the two conjectures about the join, giving the first a form in shares: a crossing of the join
+in one relation space held as a side of the nexus in a second. It is a form and no proof, and the open questions
+stand.*
+*22 December 2026: what the other ball holds (Tom: "try the kick next", then "yes" to putting it in;
+`plans/kick-keeper.md`). §14 has a new passage after "Inside the contact": one kick has the form of §5's second share,
+and a row of kicks does not repeat it. §5 no longer says that nothing in the world is shown to keep in this way; it
+says one act is, and that a row of kicks does not repeat it.*
