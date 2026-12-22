@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Two reels</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages; gold marks the join. The page carries no text: the account
+   is the paper's (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #d99a00;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #f0b429; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #f0b429; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: flex-end; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl > span { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+@media (max-width: 640px) { .duo { grid-template-columns: 1fr; } h1 { font-size: 25px; } .figure { padding: 10px; } }
+.figure svg { display: block; width: 100%; height: auto; }
+.range { width: 190px; max-width: 100%; height: 34px; margin: 0; accent-color: var(--on); }
+.figure.fade svg { opacity: 0.15; } .duo svg { transition: opacity 0.14s; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Two reels</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="ctl"><span id="lm">Breath</span><div class="seg" role="group" aria-labelledby="lm">
+      <button type="button" id="bRead">Read</button><button type="button" id="bWrite">Write</button><button type="button" id="bPlay">Play</button><button type="button" id="bReset">Reset</button>
+    </div></div>
+    <div class="ctl"><span id="lu">By hand</span><input class="range" id="u" type="range" min="0" max="1" step="0.001" value="0" aria-labelledby="lu"></div>
+    <div class="ctl"><span id="lk">Places, K</span><div class="seg" id="segK" role="group" aria-labelledby="lk"></div></div>
+    <div class="ctl"><span id="lr">Second ring</span><div class="seg" id="segR" role="group" aria-labelledby="lr"></div></div>
+  </div>
+
+  <div class="duo">
+    <div class="figure" id="figA"><svg id="ringA" role="img" aria-label="The first ring: K pointers, gathered to one place by a write and opened again by a read"></svg></div>
+    <div class="figure" id="figB"><svg id="ringB" role="img" aria-label="The second ring: one place, opened into a ring of K by a write and gathered again by a read"></svg></div>
+  </div>
+
+  <div class="figure"><svg id="tape" role="img" aria-label="The slots as a tape, passed across the join from one ring to the other"></svg></div>
+
+  <div class="controls"><div class="ctl"><span id="lw">Drawn in, and let out, by</span><div class="seg" id="segW" role="group" aria-labelledby="lw"></div></div></div>
+  <div class="figure"><svg id="humps" role="img" aria-label="The Cauchy drawn in and the Cauchy let out, equal at the nexus"></svg></div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // TWO REELS: a write and a read as one step seen from its two ends (essay 61; plans/breath.md, plans/keeper.md; Tom,
+  // 22 Dec 2026: "I'm thinking like a read and write are inverse operations").  A place on a ring is the share of the
+  // stage's weight before it, x on the first ring and t on the second.  A write takes (x, t) to (Kx mod 1, (c + t)/K),
+  // c the crossings of the join; a read is the same step with the rings exchanged.  In base K that is a row of slots, d(i),
+  // with the join standing between d(n - 1) and d(n): x is the row from the join one way, t the row the other way, and a
+  // write moves the join on by one.  Each ring is drawn as a reel: at one end of the breath a circle of K slots, at the
+  // other the same length wound K times round, so that a lap is a crossing.  The second ring's figure is the first's with
+  // the breath run the other way, which is the whole point of the page.
+  var KS = [2, 3, 4, 6, 8, 12], WS = [1, 2, 4, 8, 16, 32];
+  var state = { K: 4, kept: true, n: 0, u: 0, W: 4, play: false }, lost = {};
+  var css = function (v) { return getComputedStyle(document.documentElement).getPropertyValue(v).trim(); };
+  var f1 = function (x) { return x.toFixed(1); }, $ = function (id) { return document.getElementById(id); };
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function hash(n) { var h = Math.imul(n + 0x9E3779B9 | 0, 0x85EBCA6B); h ^= h >>> 13; h = Math.imul(h, 0xC2B2AE35); h ^= h >>> 16; return (h >>> 0) / 4294967296; }
+  function d(i) { return lost[i] ? -1 : Math.floor(hash(i * 7 + 3) * state.K); }
+  function colour(j) { return 'hsl(' + Math.round(20 + 360 * j / state.K) + ' 64% 52%)'; }
+  // the row read off from the join: dir 1 is the first ring's x, dir -1 the second ring's t
+  function row(from, dir) { var v = 0, w = 1; for (var i = 0; i < 26; i++) { w /= state.K; v += Math.max(0, d(from + dir * i)) * w; } return v; }
+
+  // The pointers of the first ring: K of them, a slot apart.  The slot kept picks one out.  Where slots were dropped no
+  // one is picked, and every place the ring could have stood at is shown, K for each slot dropped.
+  function first() {
+    var K = state.K, m = 0, j; while (m < 3 && d(state.n + m) < 0) m++;
+    var out = [], base = row(state.n + Math.max(1, m), 1), depth = Math.max(1, m), all = Math.pow(K, depth);
+    if (all > 600) { depth = 2; all = K * K; }
+    for (j = 0; j < all; j++) { var v = (base + j) / all; out.push({ v: v, j: Math.floor(v * K), on: m === 0 && j === d(state.n), many: depth > 1 }); }
+    return out;
+  }
+  function second() { var K = state.K, t = row(state.n - 1, -1), out = []; for (var j = 0; j < K; j++) out.push({ v: (t + j) / K, j: j, on: j === d(state.n) }); return out; }
+
+  // ── A REEL: the slots 0 to 1 laid from the join, wound f times round, f from 1 to K; the join gold at the top. ──
+  function reel(id, pts, wound, still) {
+    var K = state.K, S = 400, c = 200, R = 168, inner = 58, gap = Math.min(26, (R - inner) / K), o = [], j, i;
+    var f = 1 + (K - 1) * wound, thick = Math.max(4, gap * (K > 6 ? 0.55 : 0.5)), lw = 14 + (thick - 14) * wound;
+    var at = function (v) { var a = -Math.PI / 2 + 2 * Math.PI * v * f, r = R - gap * wound * v * K; return [c + r * Math.cos(a), c + r * Math.sin(a)]; };
+    if (still) o.push('<circle cx="200" cy="200" r="' + R + '" fill="none" stroke="' + css('--faint') + '" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>');
+    else {
+      for (j = 0; j < K; j++) { var path = '', n = 48;
+        for (i = 0; i <= n; i++) { var p = at((j + i / n) / K); path += (i ? 'L' : 'M') + f1(p[0]) + ' ' + f1(p[1]); }
+        o.push('<path d="' + path + '" fill="none" stroke="' + colour(j) + '" stroke-opacity="0.42" stroke-width="' + f1(lw) + '"/>'); }
+      o.push('<line x1="200" y1="' + f1(c - R - 16) + '" x2="200" y2="' + f1(c - R + 14 + (gap * K) * wound) + '" stroke="' + css('--join') + '" stroke-width="4" stroke-linecap="round"/>');
+      pts.slice().sort(function (a, b) { return a.on - b.on; }).forEach(function (q) { var p = at(q.v), r = q.on ? Math.max(8, 12 - wound * (K > 6 ? 4 : 1)) : q.many ? 3.4 : Math.max(4, 7 - wound * (K > 6 ? 2.5 : 1));
+        o.push('<circle cx="' + f1(p[0]) + '" cy="' + f1(p[1]) + '" r="' + f1(r) + '" fill="' + colour(q.j) + '" stroke="' + (q.on ? css('--fg') : css('--panel')) + '" stroke-width="' + (q.on ? 3 : 1.5) + '"/>'); });
+    }
+    var svg = $(id); svg.setAttribute('viewBox', '0 0 ' + S + ' ' + S); svg.innerHTML = o.join('');
+  }
+
+  // ── THE TAPE: the row of slots, the join still in the middle.  What the first ring has yet to drop is to its left, next
+  // one nearest; what the second ring holds is to its right, newest nearest.  A write passes one over, a read passes it back. ──
+  function tape() {
+    var W = $('tape').parentNode.clientWidth < 560 ? 420 : 860, H = 84, g = 40, mid = W / 2, half = Math.ceil(W / 2 / g) + 1, o = [], u = ease(state.u);
+    for (var i = -half - 1; i <= half; i++) { var k = d(state.n + i), x = mid - (i + 0.5 - u) * g, gone = !state.kept && x > mid + g / 2 || k < 0;
+      if (x < -g || x > W + g) continue;
+      o.push('<rect x="' + f1(x - 15) + '" y="24" width="30" height="36" rx="6" ' + (gone ? 'fill="none" stroke="' + css('--hair') + '" stroke-width="2" stroke-dasharray="3 4"' : 'fill="' + colour(k) + '"' + (x > mid ? '' : ' fill-opacity="0.5"')) + '/>'); }
+    o.push('<line x1="' + mid + '" y1="8" x2="' + mid + '" y2="76" stroke="' + css('--join') + '" stroke-width="4" stroke-linecap="round"/>');
+    var svg = $('tape'); svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.innerHTML = o.join('');
+  }
+
+  // ── DRAWN IN AND LET OUT: the Cauchy of width k and of width 1/k, per unit of ln s, home at the left and the horizon at
+  // the right.  Each is the other turned over by s to 1/s, and they are equal at the nexus and nowhere else. ──
+  function humps() {
+    var narrow = $('humps').parentNode.clientWidth < 560, W = narrow ? 420 : 860, H = 210, base = 186, top = 24, X = 6.2, L = Math.log(state.W), o = [];
+    var px = function (x) { return W / 2 + x / X * (W / 2 - 14); }, py = function (y) { return base - y * (base - top); };
+    var curve = function (m, col, fill) { var p = ''; for (var i = 0; i <= 160; i++) { var x = -X + 2 * X * i / 160; p += (i ? 'L' : 'M') + f1(px(x)) + ' ' + f1(py(1 / Math.cosh(x - m))); }
+      if (fill) o.push('<path d="' + p + 'L' + f1(px(X)) + ' ' + base + 'L' + f1(px(-X)) + ' ' + base + 'Z" fill="' + col + '" fill-opacity="0.2"/>');
+      o.push('<path d="' + p + '" fill="none" stroke="' + col + '" stroke-width="' + (fill ? 3 : 2) + '"' + (fill ? '' : ' stroke-dasharray="3 6"') + '/>'); };
+    o.push('<line x1="14" y1="' + base + '" x2="' + (W - 14) + '" y2="' + base + '" stroke="' + css('--hair') + '" stroke-width="2"/>');
+    o.push('<line x1="' + W / 2 + '" y1="12" x2="' + W / 2 + '" y2="' + base + '" stroke="' + css('--line') + '" stroke-width="1.5"/>');
+    curve(0, css('--line'), false); curve(-L, '#2f7fd6', true); curve(L, '#d9603b', true);
+    [[-L, '#2f7fd6'], [L, '#d9603b']].forEach(function (m) { o.push('<circle cx="' + f1(px(m[0])) + '" cy="' + base + '" r="5" fill="' + m[1] + '"/>'); });
+    o.push('<circle cx="' + W / 2 + '" cy="' + f1(py(1 / Math.cosh(L))) + '" r="7" fill="' + css('--fg') + '" stroke="' + css('--panel') + '" stroke-width="2"/>');
+    var svg = $('humps'); svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.innerHTML = o.join('');
+  }
+
+  function ease(u) { return u * u * (3 - 2 * u); }
+  function rings() { var u = ease(state.u); reel('ringA', first(), u); reel('ringB', state.kept ? second() : [], 1 - u, !state.kept); tape(); $('u').value = state.u; }
+  // a write done with no second ring drops its slot for good
+  function settle() { if (!state.kept && state.u >= 1) lost[state.n] = true; }
+
+  var raf = 0, wait = 0, leg = 0;
+  function halt() { cancelAnimationFrame(raf); clearTimeout(wait); ['figA', 'figB'].forEach(function (id) { $(id).classList.remove('fade'); }); }
+  function run(to, done) {
+    if (calm) { state.u = to; settle(); rings(); if (done) wait = setTimeout(done, 700); return; }
+    var from = state.u, t0 = 0, ms = 1300 * Math.abs(to - from);
+    var tick = function (t) { t0 = t0 || t; var k = ms ? Math.min(1, (t - t0) / ms) : 1; state.u = from + (to - from) * k; if (k >= 1) settle(); rings(); if (k < 1) raf = requestAnimationFrame(tick); else if (done) wait = setTimeout(done, 420); };
+    raf = requestAnimationFrame(tick);
+  }
+  // to = 1 is a write and to = 0 a read.  At the end of a breath the rings are drawn again for the next one: the same two
+  // places, the first now a ring of its own K pointers and the second wound up.
+  function go(to, done) {
+    halt();
+    if (state.u !== to) { run(to, done); return; }
+    ['figA', 'figB'].forEach(function (id) { $(id).classList.add('fade'); });
+    wait = setTimeout(function () { state.n += to ? 1 : -1; state.u = 1 - to; if (!state.kept && !to) lost[state.n] = true; rings(); halt(); run(to, done); }, calm ? 0 : 150);
+  }
+  function loop() { if (!state.play) return; var to = leg % 6 < 3 ? 1 : 0; leg++; go(to, loop); }
+  function stop() { state.play = false; halt(); buttons(); }
+  function reset() { stop(); state.n = 0; state.u = 0; leg = 0; lost = {}; if (!state.kept) for (var i = -40; i < 0; i++) lost[i] = true; rings(); }
+
+  function seg(id, items, get, set) {
+    var el = $(id); el.innerHTML = '';
+    items.forEach(function (it) { var b = document.createElement('button'); b.type = 'button'; b.textContent = it[1];
+      b.setAttribute('aria-pressed', String(String(get()) === String(it[0]))); b.onclick = function () { set(it[0]); buttons(); }; el.appendChild(b); });
+  }
+  function buttons() {
+    seg('segK', KS.map(function (v) { return [v, v]; }), function () { return state.K; }, function (v) { state.K = +v; reset(); });
+    seg('segR', [['kept', 'There'], ['none', 'Not there']], function () { return state.kept ? 'kept' : 'none'; }, function (v) { state.kept = v === 'kept'; reset(); });
+    seg('segW', WS.map(function (v) { return [v, v]; }), function () { return state.W; }, function (v) { state.W = +v; humps(); });
+    $('bPlay').textContent = state.play ? 'Pause' : 'Play'; $('bPlay').setAttribute('aria-pressed', String(state.play));
+  }
+  $('bWrite').onclick = function () { stop(); go(1); };
+  $('bRead').onclick = function () { stop(); go(0); };
+  $('bPlay').onclick = function () { if (state.play) { stop(); return; } state.play = true; leg = 0; buttons(); loop(); };
+  $('bReset').onclick = reset;
+  $('u').oninput = function () { var v = +this.value; stop(); state.u = v; settle(); rings(); };
+  if (window.matchMedia) window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function () { rings(); humps(); });
+  var rt = 0; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { rings(); humps(); }, 120); });
+  window.__reels = { state: state, x: function () { return row(state.n, 1); }, t: function () { return row(state.n - 1, -1); }, first: first, second: second };
+  buttons(); reset(); humps();
+})();
+</script>
+</body>
+</html>

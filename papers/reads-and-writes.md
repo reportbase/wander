@@ -3050,8 +3050,8 @@ assessments plainly, and they change with the evidence (R1203). What has changed
 
 Pages that show what the paper says, with no text of their own: *A relation space* (`relation-space.html`), *K, the
 capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-chord.html`), for §1 to §3 and §6;
-`apex.html` for §1, `members.html` for §2; `compare.html` and `tipping.html` for §4; `join.html` and `sieve.html` for
-§5.
+`apex.html` for §1, `members.html` for §2; `compare.html` and `tipping.html` for §4; `join.html`, `sieve.html` and
+`reels.html` for §5.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and
