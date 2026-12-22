@@ -12663,6 +12663,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   stably, by the same motion at any size of the two together. Fits R1701 and R1703 (the read forces a thumb, and where
   it goes comes from outside). Put in: a thin plank with no weight, no slipping, a friction. Ruled after, R1755; that
   every thumb is driven so is not. Classical; no new number (R1698).
+- **The ring of K on the plank** (22 Dec 2026; Tom: "yes, add the ring of K"; `plank.html`). The read by itself
+  (R1751) and the driven thumb (R1755) on one page: gravity moves the thumb, the thumb is the read's centre, and the
+  peak and the K slots go with it, even at every moment. The read asks nothing of the rolling, and the rolling nothing
+  of the read. A demo, no new claim.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

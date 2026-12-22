@@ -44,6 +44,9 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
 @media (max-width: 640px) { .duo { grid-template-columns: 1fr; } h1 { font-size: 25px; } .figure { padding: 10px; } }
 .figure svg { display: block; width: 100%; height: auto; }
 .range { width: 190px; max-width: 100%; height: 34px; margin: 0; accent-color: var(--on); }
+  .duo { display: grid; grid-template-columns: 1.62fr 1fr; gap: inherit; align-items: stretch; }
+  .duo > .figure { min-width: 0; margin: 0; display: grid; align-items: center; }
+  @media (max-width: 760px) { .duo { grid-template-columns: minmax(0, 1fr); } }
 </style>
 </head>
 <body>
@@ -57,10 +60,14 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
     <div class="ctl"><span id="la" style="text-transform:none">a</span><input class="range" id="a" type="range" min="1" max="9" step="0.05" value="3" aria-labelledby="la" style="accent-color:var(--a)"></div>
     <div class="ctl"><span id="lb" style="text-transform:none">b</span><input class="range" id="b" type="range" min="1" max="9" step="0.05" value="6" aria-labelledby="lb" style="accent-color:var(--b)"></div>
     <div class="ctl"><span id="lt">Both times</span><div class="seg" id="segT" role="group" aria-labelledby="lt"></div></div>
+    <div class="ctl"><span id="lk">Slots, K</span><div class="seg" id="segK" role="group" aria-labelledby="lk"></div></div>
     <div class="ctl"><span id="lp">Streams</span><div class="seg" role="group" aria-labelledby="lp"><button type="button" id="bPlay">Let them vary</button></div></div>
   </div>
 
-  <div class="figure"><svg id="plank" role="img" aria-label="A plank lying across a round log, a hung from its left end in blue and b from its right in red. The thumb is where the plank touches the log; gravity rolls it to the gold mark, where the two are level"></svg></div>
+  <div class="duo">
+    <div class="figure"><svg id="plank" role="img" aria-label="A plank lying across a round log, a hung from its left end in blue and b from its right in red. The thumb is where the plank touches the log; gravity rolls it to the gold mark, where the two are level"></svg></div>
+    <div class="figure"><svg id="ring" role="img" aria-label="The read about the thumb: the places on a ring, cut into K even slots, the density a line outside it. The peak and the slots go where gravity takes the thumb"></svg></div>
+  </div>
   <div class="figure"><svg id="pull" role="img" aria-label="The two pulls about the thumb, one bar and one divider: the plank rolls until the divider stands on the middle"></svg></div>
   <div class="figure"><svg id="trace" role="img" aria-label="The plank laid flat, all a to all b, with the thumb on it, and under it where the thumb and the level place have been, the newest at the top"></svg></div>
 </main>
@@ -81,7 +88,7 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   // (runs/read-alone/plank.py, in symbols).  It rests where S = 0, which is at b's share of the plank from a's end, exactly,
   // and every term has the loads once, so both ten times as large is the same motion.  The plank is thin and has no weight.
   var L = 250, R = 420, G = 1350, K = 2.6, DT = 1 / 480, W = 700;
-  var state = { a: 3, b: 6, times: 1, c: 0, v: 0, vary: false, t: 0 }, past = [];
+  var state = { a: 3, b: 6, times: 1, K: 8, c: 0, v: 0, vary: false, t: 0 }, past = [];
   var $ = function (id) { return document.getElementById(id); }, f1 = function (x) { return x.toFixed(1); };
   var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   function level() { return L * (state.b - state.a) / (state.a + state.b); }
@@ -124,7 +131,31 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
     if (past.length > 1) o.push('<path d="M' + way(1) + '" fill="none" stroke="var(--nexus, #e8a500)" stroke-width="4" stroke-linejoin="round"/><path d="M' + way(0) + '" fill="none" stroke="var(--fg)" stroke-width="2" stroke-linejoin="round"/>');
     o.push(DIVIDER.nexus(X(level()), 27, 9) + '<path d="M' + f1(X(state.c)) + ' 8V50" stroke="var(--fg)" stroke-width="3" stroke-linecap="round"/><circle cx="' + f1(X(state.c)) + '" cy="50" r="7" fill="var(--panel)" stroke="var(--fg)" stroke-width="3"/>');
     $('trace').setAttribute('viewBox', '0 0 ' + W + ' ' + H); $('trace').innerHTML = o.join(''); }
-  function draw() { plank(); pull(); trace(); }
+  // ── THE READ ABOUT THE THUMB (Tom, the same day: "yes, add the ring of K").  The ring is any-centre.html's: every way a
+  // and b can stand, home (all a) at the top, all b half way round, the other side of home on the left.  The places stand
+  // still.  The read's centre is the thumb's place, which gravity moves and no hand does, so the peak and the K slots go
+  // where the thumb goes, each slot the same share of the ring at every moment.  A place b/(a + b) = x of the plank is
+  // atan2(x, 1 - x)/pi of the way round (the drawing's angle; the slots are even in it).  Gold is where the two are level, as on
+  // the plank: the place the streams set, not the ring's own a = b, which is not marked here.
+  var r0 = 78, thick = 34, tall = 66, TAU = 2 * Math.PI;
+  function round(x) { return Math.atan2(x, 1 - x) / Math.PI; }
+  function centre() { return round((state.c + L) / (2 * L)); }
+  function on(p, r) { var q = TAU * p; return [200 + r * Math.sin(q), 200 - r * Math.cos(q)]; }
+  function at2(p, r) { var q = on(p, r); return f1(q[0]) + ' ' + f1(q[1]); }
+  function dens(f) { var k = Math.cos(Math.PI * f); return r0 + thick + 8 + tall * k * k; }
+  function edges() { var o = [], K = state.K; for (var j = 1; (j - 0.5) / K < 0.5 - 1e-9; j++) o.push(-(j - 0.5) / K, (j - 0.5) / K); return o; }
+  (function () { var list = []; for (var i = 0; i <= 240; i++) { var s = Math.abs(Math.sin(Math.PI * i / 240)), k = Math.abs(Math.cos(Math.PI * i / 240)); list.push([i / 240, s / (s + k)]); }
+    $('ring').setAttribute('viewBox', '0 0 400 400'); $('ring').innerHTML = DIVIDER.band(on, list, r0 + thick / 2, thick) + '<g id="look"></g>'; })();
+  function ring() {
+    var c = centre(), o = [], pts = [];
+    edges().forEach(function (e) { o.push('<path d="M' + at2(c + e, r0 - 4) + 'L' + at2(c + e, r0 + thick + 4) + '" stroke="var(--panel)" stroke-width="3.5"/><path d="M' + at2(c + e, r0 + thick + 4) + 'L' + at2(c + e, dens(e)) + '" stroke="var(--line)" stroke-width="1.5"/>'); });
+    for (var i = 0; i <= 120; i++) pts.push(at2(c + i / 120, dens(i / 120)));
+    o.push('<path d="M' + pts.join('L') + 'Z" fill="none" stroke="var(--fg)" stroke-width="2.5" stroke-linejoin="round"/>');
+    o.push('<path d="M' + at2(c + 0.5, r0 - 8) + 'L' + at2(c + 0.5, dens(0.5) + 10) + '" stroke="var(--join)" stroke-width="4" stroke-linecap="round"/>');
+    var n = on(round((level() + L) / (2 * L)), r0 + thick / 2), h = on(c, r0 - 14);
+    o.push(DIVIDER.nexus(n[0], n[1], 9) + '<path d="M200 200L' + f1(h[0]) + ' ' + f1(h[1]) + '" stroke="var(--fg)" stroke-width="3" stroke-linecap="round"/><circle cx="200" cy="200" r="5" fill="var(--fg)"/><circle cx="' + f1(h[0]) + '" cy="' + f1(h[1]) + '" r="9" fill="var(--panel)" stroke="var(--fg)" stroke-width="3"/>');
+    $('look').innerHTML = o.join(''); }
+  function draw() { plank(); ring(); pull(); trace(); }
 
   // ── IT RUNS WHILE IT MOVES, and stops a little after it has come to rest. ──
   var raf = 0, last = 0, owed = 0, still = 0, row = 0;
@@ -140,11 +171,13 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
 
   function buttons() { $('segT').innerHTML = ''; [1, 4, 10].forEach(function (k) { var b = document.createElement('button'); b.type = 'button'; b.textContent = '\u00d7' + k; b.setAttribute('aria-pressed', String(state.times === k));
       b.onclick = function () { state.times = k; buttons(); draw(); run(); }; $('segT').appendChild(b); });
+    $('segK').innerHTML = ''; [2, 3, 5, 8, 12, 16].forEach(function (k) { var b = document.createElement('button'); b.type = 'button'; b.textContent = k; b.setAttribute('aria-pressed', String(state.K === k));
+      b.onclick = function () { state.K = k; buttons(); draw(); }; $('segK').appendChild(b); });
     $('bPlay').textContent = state.vary ? 'Hold them' : 'Let them vary'; $('bPlay').setAttribute('aria-pressed', String(state.vary)); }
   ['a', 'b'].forEach(function (k) { $(k).oninput = function () { var v = +this.value; if (state.vary) { state.vary = false; buttons(); } state[k] = v; run(); }; });
   // two slow swings of unlike length, so the pair does not soon repeat; it begins with a jump, which the thumb follows
   $('bPlay').onclick = function () { state.vary = !state.vary; buttons(); run(); };
-  window.__plank = { state: state, level: level, step: step, shares: shares, L: L };
+  window.__plank = { state: state, level: level, step: step, shares: shares, centre: centre, edges: edges, L: L };
   buttons(); draw(); run();
 })();
 </script>
