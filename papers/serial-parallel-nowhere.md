@@ -9799,6 +9799,31 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - **Carried out.** *Reads and Writes* §1 (the definition and the note on the word facing) and §2 ("Configured by the
     read"), a header line; CLAUDE.md a line at the top of "The sweep, the read and Ω"; `plans/stage-at-a-prime.md` §8,
     the two notes marked ruled. No new number (R1698).
+- **R1734** (22 Dec 2026; Tom: "the problem that I see is that we can't put the relation space on a circle it requires
+  two apex" (R1731); "what's next"; "yes"; "Record the ruling"). The ring of K pointers and the circle are two closures
+  of the relation space, and the exchange leaves two places unmoved on each; the circle's two are alike, two apexes,
+  and the ring's are one apex and the join. Refines R1731, R1704, R1711.
+  - **The ruling.** The wording offered after the apex page was built, and Tom's "Record the ruling". The exchange
+    swaps a and b, so on any ring it reverses the order and is a reflection, which leaves exactly two places unmoved
+    (classical). Carried on past all b, the turn closes the relation space into the circle: its second fixed place is a
+    = −b, outside the relation space, and the two are alike (the density per unit of slope ½ at s = 1 and at s = −1):
+    two apexes, the double vantage's, closed from outside by a total. Closed by the join, a step from all b to all a
+    through no place between (R1704), it is the read's ring: its second fixed place is the join, inside the relation
+    space, and on the chord the nexus is densest (2) and the join least dense (1 at either end, so the join is one
+    consistent place). So the ring has one apex and the join.
+  - **Corrects.** The working proposal of the same day (said in conversation, not written down) that the ring closed by
+    the join "keeps one apex": a reflection of a ring cannot leave one place alone, so the join does not escape a
+    second fixed place; it moves it from a = −b onto the join. Found drafting this ruling.
+  - **Wording.** Say "one apex and the join" of the ring and "two apexes" of the circle; never that the ring has one
+    fixed place, nor that the relation space lies on a circle (R1731).
+  - **Answers.** R1731's open point, how the ring of K pointers stands to the relation space under it: it is the
+    relation space closed by the join, not by the turn carried on, and its second fixed place is the join.
+  - **Not ruled.** Whether the join is "the horizon" (R1731's open rewording); what the join's being least dense means
+    for a read, the far edge of its last slot landing there (R1630).
+  - **Checked.** The densities in exact fractions: 1/(a² + b²) on the chord is 2 at a = b and 1 at a = 0 and a = 1;
+    1/(1 + s²) is ½ at s = 1 and at s = −1. No new number (R1698).
+  - **Carried out.** *Reads and Writes* §5 ("The join"), a header line; CLAUDE.md a line at the top of "The sweep, the
+    read and Ω"; `plans/stage-at-a-prime.md` §8, a note; `docs/files.md`.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -12039,6 +12064,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   out thesis significantly"). CLAUDE.md's R1732 line corrected and measured; R1732 a "Corrected by MEM" sub-bullet;
   *Reads and Writes* §2 and §16 and a header line; essay 60, "The same read, any number: what MEM taught"; essay 59's
   erratum extended. No new number (R1698).
+- **R1734 recorded** (22 Dec 2026; Tom: "Record the ruling"). The ring and the circle are two closures of the relation
+  space, each with two places the exchange leaves: the circle two apexes alike (s = 1 and s = −1), the ring one apex
+  and the join (densities 2 and 1 on the chord). Corrects the same day's "keeps one apex". *Reads and Writes* §5,
+  CLAUDE.md, plans §8. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
