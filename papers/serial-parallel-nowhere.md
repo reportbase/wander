@@ -12752,6 +12752,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (R1759). Found writing the example: "the other way round give the inverse" in R1759 was loose. Renaming c and d
   inverts d/c and not the slot's number, which goes from 2 to 8 in the essay's case; renaming both pairs inverts that.
   Put right in R1759's entry, `CLAUDE.md` and *Reads and Writes* §5. No new claim.
+- **§5 read through** (22 Dec 2026; Tom: "yes", to a rereading of section 5). *Reads and Writes* §5 has six parts,
+  the mechanism now named among them; the repeats in the mechanism's passages are taken out, the bit's frame is
+  moved beside the bit, and four long passages are opened up. One thing added: the plank touches toward the heavier
+  side and the tube's wall stands away from the greater amount, so home must be matched between them, as essay 63
+  had it. No new claim.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
