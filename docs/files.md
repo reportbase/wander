@@ -1,4 +1,4 @@
-*A record kept in part (22 Dec 2026, Tom: "work on the record").* `plans/record-in-part.md`, a note after `plans/what-is-a-write.md`, with exact checks in `runs/record-in-part/check.py`: how much is kept is a share (the arc) and not a whole write now and then (the chord), shown on points ERA had already read; what is kept is kept between the two that met. A candidate, not ruled; the paper is unchanged.
+*A record kept in part (22 Dec 2026, Tom: "work on the record").* `plans/record-in-part.md`, a note after `plans/what-is-a-write.md`, with exact checks in `runs/record-in-part/check.py`: how much is kept is a share (the arc) and not a whole write now and then (the chord), shown on points ERA had already read; what is kept is kept between the two that met. Ruled the same day, R1750; in the paper at §4 and §15.
 
 *What a pull does, ruled (22 Dec 2026, Tom: "Record the ruling"; R1749).* It passes motion on and makes nothing new, a little at a time; only head on does anything jump. In `papers/reads-and-writes.md` §4 and §13 ("What a pull does"), §5 and the open questions; `plans/pull.md`, `runs/pull/check.py`.
 

@@ -10077,6 +10077,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   straight back. The directions before and after do not hold the times round; an orbit gives back what it passed on,
   one time round more. The laws of motion are put in, and why there is a pull is not said (R1632). Open: what holds
   the motion while a pull is on its way (classically the field), and a record had in part. No new number (R1698).
+- **R1750** (22 Dec 2026; Tom: "work on the record", then, of the wording offered in `plans/record-in-part.md`,
+  "yes"). A write can be kept in part. How much is kept is a share, from none to all, and a part kept is not a whole
+  one kept now and then. What is kept is kept between the two that met. One meeting seldom keeps the whole; many come
+  as near to it as you like. Adds to R1746, whose wording stands, and refines R1748: what one thing stops holding,
+  something else holds, and here it is the two together and neither alone. The test between "in part" (a² + b² = 1,
+  the arc) and "now and then" (a + b ≤ 1, the chord) is made on points ERA had already read. R1704's first conjecture
+  does not cover a part kept, in which nothing jumps; the later read has the jump. Quantum mechanics is put in. Open:
+  how one answer comes to be left; what does the keeping in general (R1713). Known pieces; no new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
