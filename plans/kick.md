@@ -2,8 +2,7 @@
 
 22 December 2026 (Tom: "work on the kick"). A note, after `what-is-a-write.md`, which said what a write is once it is
 there and not what making one does. Exact mathematics and ordinary mechanics, checked by `runs/kick/check.py` (output
-beside it); no run on data (R1698). Nothing here is ruled, and the paper is unchanged. A wording is offered at the
-end.
+beside it); no run on data (R1698). A wording was offered at the end and ruled the same day (R1748).
 
 ## In short
 
@@ -96,11 +95,12 @@ in billiards. Going round in the plane of a thing and its rate is a winding numb
 only: the first found Galperin's count, the second did not find contact described as one time round. That is thin. No
 new number (R1698).
 
-## If it is ruled
+## Ruled
 
-The wording offered: *making a write passes something on; it makes nothing new. What a thing stops holding, something
-else in the world holds. In a contact it also turns closing into leaving, which is one crossing of the join.*
+Tom, of the wording offered: "Record the ruling" (R1748). *Making a write passes something on; it makes nothing new.
+What a thing stops holding, something else in the world holds. In a contact it also turns closing into leaving, which
+is one crossing of the join.*
 
-It would answer half of what R1713 leaves open, what making a write does, for contacts. What does the keeping would
-then have a first answer too: the other party. It would go in §4 of *Reads and Writes* beside the wording of a write,
-and in §14 with the collision.
+It answers half of what R1713 left open, what making a write does, for contacts. What does the keeping has a first
+answer there too: the other party. It is in §4 of *Reads and Writes* beside the wording of a write, and in §14 with
+the collision.

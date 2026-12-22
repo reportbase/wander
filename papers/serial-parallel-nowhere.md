@@ -10057,6 +10057,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   a write nor that it is not. R1746's wording of a write stands; its examples from the mind (an idea, an AI's output)
   are dropped from the paper. A number in a unit stays an amount and not a write (R1176, R1421). The mathematics the
   papers use is not touched by this.
+- **R1748** (22 Dec 2026; Tom: "work on the kick", then, of the wording offered in `plans/kick.md`, "Record the
+  ruling"). Making a write passes something on; it makes nothing new. What a thing stops holding, something else in
+  the world holds. In a contact it also turns closing into leaving, which is one crossing of the join. Worked for two
+  balls head on (`runs/kick/check.py`): the pair keeps its total and the closing rate changes only its sign; one ball
+  alone does not hold what it came with, the other does; stuck, their warmth holds how fast they closed; the share of
+  press to its rate goes from home once round to home. R1704's first conjecture so holds for a contact as for slots
+  and counts, and not for a size left uncounted (R1746). Leans on the laws of motion, put in and not relation space's.
+  Outside it: a pull that bends a path (a size building up, no crossing) and a record had in part. In a contact the
+  other party does the keeping; in general that stays open (R1713). Mechanics classical, contact as one time round not
+  found on a thin search; no new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no

@@ -646,8 +646,8 @@ convention or a frame is never a write (R1421, R1176, R1175). The slot a cycle k
 in the world keeps it, as a scattered photon keeps which path an atom took (§15). Where nothing does, it is the
 mathematics of what a write would have to keep, and the bits this paper takes from data by running the cycle on them
 are bookkeeping about the data. A write need not have mass (R1463), and there is no write without a read: the pair is
-read–write (R1128). What does the keeping, and what making a write does, are not known (R1706), and what rests on
-either stands provisionally (R1713).
+read–write (R1128). What making a write does is below (R1748); what does the keeping is known only where the other
+party can be named (R1706), and what rests on it stands provisionally (R1713).
 
 **What the reads do not hold** is of two kinds (`plans/what-is-a-write.md`). One is *which one of K*. The handover
 lands s and s ⊕ 1 on one share (§5), so the next read holds that share and not which of the two it came from. The
@@ -657,10 +657,16 @@ way round; so no rule names the slot without a break, and the breaks always come
 there are K unbroken rules; join it and there is none, so it is the join that does this, with no total and no weight.
 The size need not jump: a + b names it, unbroken from home to the horizon. It jumps once it is counted in a unit, the
 count the times round and the share left over the next read. So a slot is discrete by itself, and a stone's size is
-not made of steps until someone counts it. What this leaves out is change: a kick, a photon's record had in part, and
-a mark that darkens a stream (§5) are writes that alter something, and the wording says only what is kept. The
-mathematics is classical (coverings of a ring; a quotient and a choice of representative; the unit as such a choice);
-the one wording for both was not found, on a thin search.
+not made of steps until someone counts it. The mathematics is classical (coverings of a ring; a quotient and a choice
+of representative; the unit as such a choice); the one wording for both was not found, on a thin search.
+
+**Making a write passes something on; it makes nothing new** (R1748; `plans/kick.md`). What a thing stops holding,
+something else in the world holds. The case worked is a kick, one ball striking another head on (§14). Equal balls
+swap: each leaves with the motion the other brought, so one ball alone no longer shows how it came in, and the other
+holds that. If they stick, the two together no longer show how fast they closed, and their warmth holds it. In a
+contact the write also turns closing into leaving, which is one crossing of the join, with nothing between none and
+one. That the total is kept is a law of motion put in, and relation space does not give it. Two things stay outside: a
+pull that bends a path, whose push builds up as a size with no crossing to count, and a record had only in part (§15).
 
 **Reads are synthesized into writes.** A read leaves one bit; a write is the slot kept, one of K, and holds log₂ K
 bits, so it is a synthesis of log₂ K reads: a byte, a write of 256 slots, is eight reads (R1664). Two ways of synthesis
@@ -882,13 +888,14 @@ two together, had by neither alone (R1675, R1607).
 
 **Two conjectures about the join.** The first is that the join is how reads and writes are connected (R1704). What is
 shown is the bit and the slot as crossings, and that neither can be named without a break at a join, nor can a count
-(§4). It is not so of every write: a stone's size, not counted, is a write with no crossing (R1746). And a crossing by
-itself is no write until something in the world keeps it. The second is that the join, the first pointer and the last
-connected, is how the discrete connects to the continuous (R1714). Half of it is shown. K pieces with ends on the line
-leave some of the weight unheld however far out the ends are put; joined, the last piece's far end and the first's are
-one place, the horizon, and nothing is left out (R1630; classically the line with one point added is covered by
-finitely many pieces, and the open line by none with ends). So the join is why K places can hold the whole; how the
-whole is shared among them is the map's (R1700, R1702), and that the join alone is the connection is not shown.
+(§4). A contact is a third case: it cannot happen without one crossing (§14; R1748). It is not so of every write: a
+stone's size, not counted, is a write with no crossing (R1746). And a crossing by itself is no write until something
+in the world keeps it. The second is that the join, the first pointer and the last connected, is how the discrete
+connects to the continuous (R1714). Half of it is shown. K pieces with ends on the line leave some of the weight
+unheld however far out the ends are put; joined, the last piece's far end and the first's are one place, the horizon,
+and nothing is left out (R1630; classically the line with one point added is covered by finitely many pieces, and the
+open line by none with ends). So the join is why K places can hold the whole; how the whole is shared among them is
+the map's (R1700, R1702), and that the join alone is the connection is not shown.
 
 **What the rings write.** The sieve is the join at work on a row of places, and it asks nothing of what the places
 hold. There are three acts and no other. A ring is begun at a place nothing is written on, with a place for each place
@@ -2130,17 +2137,31 @@ in every dimension, and needs no root. In space whether two balls touch is one s
 points takes legs, one slope in the plane and two in space; an engine holding positions compares d² with (r_A + r_B)²,
 the frame's (R1326).
 
+**Inside the contact** (R1748; `runs/kick/check.py`). Take two balls head on, nothing lost. The pair keeps its total
+motion, and the rate at which they close keeps its size and changes its sign; that is the whole change, and the same
+kick again undoes it. The kick's size is not made by it: each ball changes by twice the closing rate times the
+*other's* share of the mass. While they touch, how far they are pressed and the rate of pressing are a thing and its
+rate, h and v (R1692). Their share starts at home, with nothing pressed; runs out to the join at the deepest press,
+where the rate is nought; and comes back in from the other side to home. A read of the share finds nothing changed,
+and what changed is the times round, by one. It is one for any push that only pushes back and loses nothing, since the
+rate can only fall and so passes nought once. A ball rolled at a soft lump comes back, with one crossing, or goes
+over, with none; stopping exactly on top is the tie (R1715). Put a wall behind the light ball and two kicks, ball then
+wall, make a turn by the handover of √(m/M); the kicks counted until they stop are 3, 31, 314, 3141 as the heavy ball
+is 1, 100, 10,000 and 1,000,000 times the light one, π's digits by crossings alone (Galperin 2003, a reproduction). In
+a glancing hit this is said of the part along the line of centres. The mechanics is classical, and contact as one time
+round was not found stated, on a thin search.
+
 **The cut shot on the chord.** The engine holds a direction as a pair, along and across, with along² + across² = 1
 (R1604); squared, a = along² and b = across², it lies on the chord, and along and across are anchored, an axis and the
 axis across it (R1689). A cut shot reads it off. Between two equal balls with no spin and nothing lost, the cue ball
-comes in as the pair (√a, √b) about the line of centres; the object ball leaves along it with speed √a and the cue ball
-across it with √b, at right angles, sharing the energy as a and b (classically the 90° rule; in the engine near it,
-since E_BALL < 1). A full hit is all a, the cue ball stopping; a graze is all b; and the energy is shared equally at
-the corner, a cut of slope 1, 45° (a half-ball hit is a 30° cut, 3/4 to 1/4). The engine's own cut slope, across over
-along, is √(b/a). The split of speed on a full hit, (1 + e)/2 to the object ball and (1 − e)/2 kept by the cue ball,
-also sums to 1, but that 1 is a total kept between two balls: buckets. The three pages `relation-space.html`,
-`k-capacity.html` and `k-chord.html` draw the cut from the centre the turn puts on the relation space, with each of the
-K places or pointers a cut as well, K cuts held at once on the energy's chord. No new number (R1698).
+comes in as the pair (√a, √b) about the line of centres; the object ball leaves along it with speed √a and the cue
+ball across it with √b, at right angles, sharing the energy as a and b (classically the 90° rule; in the engine near
+it, since E_BALL < 1). A full hit is all a, the cue ball stopping; a graze is all b; and the energy is shared equally
+at the corner, a cut of slope 1, 45° (a half-ball hit is a 30° cut, 3/4 to 1/4). The engine's own cut slope, across
+over along, is √(b/a). The split of speed on a full hit, (1 + e)/2 to the object ball and (1 − e)/2 kept by the cue
+ball, also sums to 1, but that 1 is a total kept between two balls: buckets. The three pages `relation-space.html`,
+`k-capacity.html` and `k-chord.html` draw the cut from the centre the turn puts on the relation space, with each of
+the K places or pointers a cut as well, K cuts held at once on the energy's chord. No new number (R1698).
 
 **Audited** (ENG). Every arithmetic call counted over 60 shots: contact, push direction and mass ratio use no angle and
 no trig function; trig entered once a shot, the aim turned to a direction, 12 or 13 calls whatever the shot did. The
@@ -2893,15 +2914,19 @@ SLAM's Sim(3)); K against the Cauchy (posits; Schwartz's map). Jaynes's transfor
 method; Poincaré's universe made a thousand times larger overnight is the first test; Leibniz's order of coexistences,
 Kant and Rovelli are echoes; Klein's programme is the form of the sort.
 
-**Open questions.** - *What keeps a write, and what making one does.* What a write is has its wording: what the reads
-do not hold, kept in the world whether or not anyone knows it (§4; R1746). What does the keeping is open (R1664,
-R1706), and so is what a write changes; what rests on either is provisional (R1713).
+**Open questions.**
+- *What keeps a write.* What a write is has its wording: what the reads do not hold, kept in the world whether or not
+  anyone knows it (§4; R1746). Making one passes something on and makes nothing new, worked for a contact and not for
+  a pull or a record had in part (R1748). In a contact the other party does the keeping; what does it in general is
+  open (R1664, R1706), and what rests on it is provisional (R1713).
 - *What sets K for a thing* (R1659).
 - *What gives a read its orientation*, and what lies across it (§5, §7; R1739, R1744). The stage prefers no member for
   either, so it is not the stage. Why a read has the members it has is open in the same way (§2; R1732).
-- *Why a pair is the same pair with or without a third* (§2; R1742). For a pair by itself linear
-  recombination, and so the Cauchy, follows from it or is put in.
-- *Whether the join is what connects.* Two conjectures: that it connects reads and writes, and that it connects the discrete and the continuous (§5; R1704, R1714). The first holds for slots and counts and not for a size left uncounted (R1746); half of the second is shown.
+- *Why a pair is the same pair with or without a third* (§2; R1742). For a pair by itself linear recombination, and so
+  the Cauchy, follows from it or is put in.
+- *Whether the join is what connects.* Two conjectures: that it connects reads and writes, and that it connects the
+  discrete and the continuous (§5; R1704, R1714). The first holds for slots, counts and contacts and not for a size
+  left uncounted (R1746, R1748); half of the second is shown.
 - *How things aggregate*, faces cancelling or giving a collective face: physics, no mechanism proposed (R1671).
 - *A test of the first kind*: a different number for the same question, the data choosing. None yet.
 - *Joinings with no gap.* Orders (R792) and maps between reads (R825, R826) are different structures: an order has no
@@ -2909,26 +2934,26 @@ R1706), and so is what a write changes; what rests on either is provisional (R17
   That the maps are the Möbius maps is conditional on O8's premises (ORD illustrates it, nine maps and six slopes, and
   proves nothing); a cross ratio is an invariant of maps, not a fourth joining (R1243). Open: whether orders and maps
   exhaust the joinings with no gap, and whether extents, orders and maps exhaust the relations between reads.
-- *Why the sky is conformal.* Four premises (a change of standpoint acts on directions alone, is fixed by finitely many
-  numbers, includes the turns, and carries directions from the back toward the front) with Lie's classification (1880)
-  leave the Möbius maps: so(3, 1), six numbers, in space; PSL(2, ℝ), three, in the plane (SRB runs 1 and 2). Two
-  premises carry physics, neither follows from reading, and the classification is local (R1243, R1244). A
+- *Why the sky is conformal.* Four premises (a change of standpoint acts on directions alone, is fixed by finitely
+  many numbers, includes the turns, and carries directions from the back toward the front) with Lie's classification
+  (1880) leave the Möbius maps: so(3, 1), six numbers, in space; PSL(2, ℝ), three, in the plane (SRB runs 1 and 2).
+  Two premises carry physics, neither follows from reading, and the classification is local (R1243, R1244). A
   reconstruction, not an explanation.
 - *The Doppler factor and relations between standpoints.* The rapidity is the double vantage's coordinate on a map
   between reads (R824 to R827); the Doppler factor is two variables with one value, the map's stretch at a direction
   and the ratio of frequencies received, their equality a premise of physics (MBR); a time to contact d₁/ℓ is an
-  extent, and read as ticks still to come it is bookkeeping (R1243). Found by a blind classification (BCL run 2). Open:
-  whether relations between standpoints need a name of their own, and whether the rapidity is always recoverable from
-  one sky.
+  extent, and read as ticks still to come it is bookkeeping (R1243). Found by a blind classification (BCL run 2).
+  Open: whether relations between standpoints need a name of their own, and whether the rapidity is always recoverable
+  from one sky.
 - *Do observers put the thing read on the corner?* The best thumb puts it there; that is a "should", not a claim about
   instruments.
 - *The cycle without a shared tick* (RWC runs 3 and 4): whether a read carrying more closes the budget.
 - *Why the counts by light give 1.2*, a ratio against an angle in looming (θ/θ̇ overstating by π/2 at the corner), a
   calibration as one shift (a parallax zero-point), and a scale test generalised as a test for convention (physics
   §12.2).
-- *Posits and Schwartz's map* against the slots; the gravitational energy reading; why cluster edges are not reproduced
-  (BLC); where the primes' switch to chance lies (GPD); a clean single-mode cavity for FPK; a carried interval widened
-  to match the read's (CCV).
+- *Posits and Schwartz's map* against the slots; the gravitational energy reading; why cluster edges are not
+  reproduced (BLC); where the primes' switch to chance lies (GPD); a clean single-mode cavity for FPK; a carried
+  interval widened to match the read's (CCV).
 - *Why the cycle should yield the most*, a whole bit a pass (§15).
 
 **Code and data.** Every check cited is in this repository (reportbase/wander), each with its plan written before it
