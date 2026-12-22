@@ -41,10 +41,11 @@ and π. They are fundamentally different. They have shared every number that doe
 need not (R1710), and they part where a total, a mean or a record is needed.
 
 **The order.** Relation space comes before geometry (R1682). Part I is relation space, with no point, plane or length
-in it, and what follows from the single vantage alone: its finite capacity closes into a ring, and from the ring come
-both the Cauchy and the arithmetic of whole numbers (§5, §6a). Part II is geometry, which is a and b completed:
-directions from a point, given sizes and declared equal (R1694). Part III is physics, a and b met in other stuff, with
-their runs in the physics paper.
+in it, and what follows from the single vantage: its finite capacity closes into a ring, and from there, with a few
+things put in and named (the premise above, and for the arithmetic a row of discrete things, same or different, and a
+mark), come both the Cauchy and the arithmetic of whole numbers (§5, §6a; R1716). Part II is geometry, which is a and b
+completed: directions from a point, given sizes and declared equal (R1694). Part III is physics, a and b met in other
+stuff, with their runs in the physics paper.
 
 **What is claimed.** The thesis is reproduction: reaching known results, the double vantage's, by the single vantage's
 route, and saying so (R1598). Part I commits to no number the classical account lacks (R1698), and that is said here
