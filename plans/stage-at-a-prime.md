@@ -1465,6 +1465,26 @@ found from inside by composing until home returns. Counted in scratch on the 348
   the old stage is kept whole as a face of the new (c = 0 the chord). The places are kept; the weight is not: on the
   face the three-member weight is 1/(a² + b²)^(3/2), not the chord's 1/(a² + b²) (MEM run 1). What a member added keeps
   is the pair's read with the others left free or held in direction (MEM runs 1 and 2).
+- **Seen building the pages: the one apex is the positivity's, not the turn's** (22 Dec 2026, Tom: "what did you learn
+  from these demos"; "yes"). On `apex.html` a place is a pair turned by small steps; left to itself the turn does not
+  stop at all b but runs on into a = −b, and the open page needs a rule to turn it back at the ends. So the one apex of
+  R1731 comes from a and b never being negative (R240), put in from outside the turn; drop it and the loop is the
+  circle and the second apex comes with it. Each small step costs a square root to stay on the circle: no angle and no
+  trigonometric call, roots only (R1697). An observation from building a page, no ruling and no run.
+- **Seen building the pages: the beam's ties are R1715's** (22 Dec 2026, Tom: "what did you learn from these demos";
+  "yes"). On `tipping.html` the pivot starts at the middle and moves by halves, so it stands only on fractions with a
+  power of two beneath; the beam comes out exactly level, a gold bit, just when the share b/(a + b) is such a fraction
+  (½ for equal strengths, ¾ for 1 against 3), and otherwise never levels and the halving goes on. That is the tie of
+  R1715 (a place landing on an edge, the two expansions of a fraction with a power of two beneath) met on a beam with
+  no ring drawn. Two corrections to the page's own account: the record's being the same for the pair scaled alike is
+  trivial (a sign is unchanged by a factor k > 0), and the beam forms no quotient but does form products, a·x against
+  b·(1 − x); only the question asked of it is a sign. Classical, no new number (R1698).
+- **Seen building the pages: the sieve needs the record** (22 Dec 2026, Tom: "what did you learn from these demos";
+  "yes"). On `sieve.html` a ring may begin only at a place nothing has landed on, and to know that the page keeps a
+  list of every place landed on so far: the record of writes (R1607), without which the rings cannot tell a prime from
+  a place a ring has crossed. The row is also laid from a first place, the mark R1716 names among what the arithmetic
+  puts in. Both agree with R1712 (the number is the record read back); the page makes them hard to miss. What a write
+  is stays not understood (R1706, R1713).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
