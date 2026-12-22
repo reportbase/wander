@@ -2,8 +2,8 @@
 
 22 December 2026 (Tom: "work on the pull"). A note after `kick.md`: does R1748, *making a write passes something on;
 it makes nothing new*, still hold when a path bends with no contact? Ordinary mechanics, checked by
-`runs/pull/check.py` (output beside it); no run on data (R1698). Not ruled. It corrects one thing `kick.md` and the
-paper said. A wording is offered at the end.
+`runs/pull/check.py` (output beside it); no run on data (R1698). It corrects one thing `kick.md` and the paper said. A
+wording was offered at the end and ruled the same day (R1749).
 
 ## In short
 
@@ -78,10 +78,11 @@ All the mechanics is classical, and a spacecraft's swing past a planet worked ou
 textbook remark. One search, read as a summary only, found that remark and not the wording of the times round. Thin.
 No new number (R1698).
 
-## If it is ruled
+## Ruled
 
-The wording offered: *a pull passes motion on and makes nothing new, as a kick does, but a little at a time. Along its
-own push it turns the motion over, by as little as you like. Only head on does anything jump: the thing comes back, or
-it does not.*
+Tom, of the wording offered: "Record the ruling" (R1749). *A pull passes motion on and makes nothing new, as a kick
+does, but a little at a time. Along its own push it turns the motion over, by as little as you like. Only head on does
+anything jump: the thing comes back, or it does not.*
 
-It would widen R1748 from contacts to pulls, and move "nothing between none and one" from contact to head on.
+It widens R1748 from contacts to pulls, and moves "nothing between none and one" from contact to head on. It is in §4 and
+§13 of *Reads and Writes*.

@@ -666,8 +666,9 @@ swap: each leaves with the motion the other brought, so one ball alone no longer
 holds that. If they stick, the two together no longer show how fast they closed, and their warmth holds it. In a
 contact the write also turns closing into leaving, which is one crossing of the join; head on there is nothing between
 none and one, and a graze has the one with as little motion in it as you like. That the total is kept is a law of
-motion put in, and relation space does not give it. A pull that bends a path passes motion on in the same way, a
-little at a time (`plans/pull.md`). A record had only in part stays outside (§15).
+motion put in, and relation space does not give it. A pull passes motion on and makes nothing new, as a kick does, but
+a little at a time (R1749; §13). Along its own push it turns the motion over, by as little as you like. Only head on
+does anything jump: the thing comes back, or it does not. A record had only in part stays outside (§15).
 
 **Reads are synthesized into writes.** A read leaves one bit; a write is the slot kept, one of K, and holds log₂ K
 bits, so it is a synthesis of log₂ K reads: a byte, a write of 256 slots, is eight reads (R1664). Two ways of synthesis
@@ -889,14 +890,15 @@ two together, had by neither alone (R1675, R1607).
 
 **Two conjectures about the join.** The first is that the join is how reads and writes are connected (R1704). What is
 shown is the bit and the slot as crossings, and that neither can be named without a break at a join, nor can a count
-(§4). A contact is a third case: it cannot happen without one crossing (§14; R1748). It is not so of every write: a
-stone's size, not counted, is a write with no crossing (R1746). And a crossing by itself is no write until something
-in the world keeps it. The second is that the join, the first pointer and the last connected, is how the discrete
-connects to the continuous (R1714). Half of it is shown. K pieces with ends on the line leave some of the weight
-unheld however far out the ends are put; joined, the last piece's far end and the first's are one place, the horizon,
-and nothing is left out (R1630; classically the line with one point added is covered by finitely many pieces, and the
-open line by none with ends). So the join is why K places can hold the whole; how the whole is shared among them is
-the map's (R1700, R1702), and that the join alone is the connection is not shown.
+(§4). A contact is a third case: it cannot happen without one crossing (§14; R1748). Nor can a path bend under a pull,
+though there what crosses can be as small as you like (§13; R1749). It is not so of every write: a stone's size, not
+counted, is a write with no crossing (R1746). And a crossing by itself is no write until something in the world keeps
+it. The second is that the join, the first pointer and the last connected, is how the discrete connects to the
+continuous (R1714). Half of it is shown. K pieces with ends on the line leave some of the weight unheld however far
+out the ends are put; joined, the last piece's far end and the first's are one place, the horizon, and nothing is left
+out (R1630; classically the line with one point added is covered by finitely many pieces, and the open line by none
+with ends). So the join is why K places can hold the whole; how the whole is shared among them is the map's (R1700,
+R1702), and that the join alone is the connection is not shown.
 
 **What the rings write.** The sieve is the join at work on a row of places, and it asks nothing of what the places
 hold. There are three acts and no other. A ring is begun at a place nothing is written on, with a place for each place
@@ -2115,12 +2117,26 @@ are writes, and how they aggregate is not known, no mechanism proposed (R1671, R
 the coherent monopole and cancelling dipole said of spin (Wen, Xiao and Yan 2026) but not the pull's lack of
 orientation as the exact sum of faced parts' orientations; four searches are not a survey.
 
-**Neighbouring cases** (physics §6.5–6.8). Rutherford scattering by the half-slope, s·b = d/2 from Hamilton's hodograph
-and the exchange, within the Geiger–Marsden counts (gold 0.90 to 1.29, silver at 15° killing the ±50% band; RUT);
-flybys four of five within 0.13%, Galileo off by 0.62%. A drone's attitude in Cayley and modified Rodrigues charts
-agrees with the exponential to 1.4·10⁻¹¹ rad against gyro errors of 10⁻² to 10⁻¹ rad, no root or trig call a step,
-gimbal lock the angle chart's corner (DRN). The rapidity plateau on the detector's chord fits the boost's law with log
-residual 0.028 to 0.047 against 0.43 for the turn's, the pPb frame 104/41 (RAP).
+**What a pull does** (R1749; `plans/pull.md`, `runs/pull/check.py`). Two bodies pass and bend each other's paths. What
+one gains the other loses, motion and energy both, and seen moving along with the pair each has only been turned; so
+the pull puts in nothing. A stone thrown up slows, and what its speed no longer holds its height does. How far the
+path bends is a share, the slope of half the bend, GM/(b v²) (physics §6.6): straight on at home, a right angle at the
+corner, straight back, as a head-on kick is, at the horizon; and one bend after another adds by tangent addition.
+Along the line of its own push the motion is turned over, and across it kept, as in a glancing kick; that is so of any
+change that keeps the speed, whatever caused it. The amount turned over can be as small as you like, and so can a
+graze's, so the jump is not contact's. It is head on's: a stone thrown straight up comes back, with one crossing, or
+is gone, with none. The directions before and after hold the share and not the times round, which a pull steep enough
+close in can make several. An orbit gives back all the motion it passed on, and what is left changed is the times
+round, by one. That motion and energy are kept is put in, and why there is a pull is not said. A pull takes time to
+arrive, so something between must hold the motion meanwhile, classically the field; that is not worked here. The
+mechanics is classical, and no number is new (R1698).
+
+**Neighbouring cases** (physics §6.5–6.8). Rutherford scattering by the half-slope, s·b = d/2 from Hamilton's
+hodograph and the exchange, within the Geiger–Marsden counts (gold 0.90 to 1.29, silver at 15° killing the ±50% band;
+RUT); flybys four of five within 0.13%, Galileo off by 0.62%. A drone's attitude in Cayley and modified Rodrigues
+charts agrees with the exponential to 1.4·10⁻¹¹ rad against gyro errors of 10⁻² to 10⁻¹ rad, no root or trig call a
+step, gimbal lock the angle chart's corner (DRN). The rapidity plateau on the detector's chord fits the boost's law
+with log residual 0.028 to 0.047 against 0.43 for the turn's, the pPb frame 104/41 (RAP).
 
 ## 14. The engines
 
@@ -2918,8 +2934,9 @@ Kant and Rovelli are echoes; Klein's programme is the form of the sort.
 **Open questions.**
 - *What keeps a write.* What a write is has its wording: what the reads do not hold, kept in the world whether or not
   anyone knows it (§4; R1746). Making one passes something on and makes nothing new, worked for a contact (R1748) and
-  in a note for a pull (`plans/pull.md`), and not for a record had in part. In a contact the other party does the
-  keeping; what does it in general is open (R1664, R1706), and what rests on it is provisional (R1713).
+  a pull (R1749), and not for a record had in part. In a contact the other party does the keeping, and in a pull too,
+  apart from the time it takes to arrive; what does it in general is open (R1664, R1706), and what rests on it is
+  provisional (R1713).
 - *What sets K for a thing* (R1659).
 - *What gives a read its orientation*, and what lies across it (§5, §7; R1739, R1744). The stage prefers no member for
   either, so it is not the stage. Why a read has the members it has is open in the same way (§2; R1732).
