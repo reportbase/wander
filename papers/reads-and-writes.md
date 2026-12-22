@@ -167,8 +167,7 @@ total makes more of one less of the other (R1681); the beam's tilt reads a − b
 buckets. Anchored pairs under another law, the boost (an event's time and place, energy and momentum) and the shear (a
 free particle's place and momentum) (R1692). One quantity alone (a temperature, a mass; a single number is a record, a
 thing). A split of two totals, which arrives as totals and carries a different weight, the sum share's (FWD, ISO; Part
-III). Essay 43 gives examples at length; it predates R1692, and the pairs it counts as relation spaces are read here as
-above.
+III). Essay 43 gives examples at length.
 
 **More than two.** Three points give a relation space of three: relation a, relation b and relation c, and every way
 the three can stand, given at once (R1721). In its own frame it is the triangle,
