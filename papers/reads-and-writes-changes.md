@@ -356,3 +356,8 @@ No claim changed.*
 the peak is the read's and not the places' (Tom: "but notice, the paint is equally dense, only the ratio between red
 and blue is changed"; "but notice that blue and red are irrelevant.   they are place holders for any two realtions.";
 "yes, add the passage to section 3").*
+*22 December 2026: R1752 recorded. §1 has a new passage, "Natural or made", after "Not relation spaces"; §2 says after
+the nexus as median that the nexus is where a and b are equal and not the place of greatest density (Tom: "this
+assembly is a mechanism, you can replace red and blue with any continuous thing you can create the relation space
+artificially by using a scroll bar to force a+b=1"; "yes, record the ruling. the Nexus is not maximum density, it's
+where a and b are equal, and you can know that without knowing. what the paint is.").*

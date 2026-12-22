@@ -169,6 +169,15 @@ free particle's place and momentum) (R1692). One quantity alone (a temperature, 
 thing). A split of two totals, which arrives as totals and carries a different weight, the sum share's (FWD, ISO; Part
 III). Essay 43 gives examples at length.
 
+**Natural or made.** The read is a mechanism: it works the same on any two continuous things held to a + b = 1
+(R1752). That relation space may be natural, as it is for a and b above, where more of one already is less of the
+other; or it may be made, by something outside the two that forces the sum, as a scroll bar does with two colours. Two
+buckets are not a relation space by themselves (R1681), and a conserved total does not make them a natural one
+(R1689); tied by such a third thing they can be read as a made one. The mechanism gives the same home, horizon, nexus,
+density and K slots either way. What differs is what they tell. In a natural one a = b is a fact about the two things;
+in a made one it is where the third thing puts half. Natural ones are rare, and only they say something about the
+things related.
+
 **More than two.** Three points give a relation space of three: relation a, relation b and relation c, and every way
 the three can stand, given at once (R1721). In its own frame it is the triangle,
 
@@ -211,6 +220,11 @@ each side of s = 1, with no total taken; the halves are equal because the exchan
 weight the exchange keeps, not the Cauchy alone, whatever stuff a and b are, and the nexus is found by every read
 (R1580). The nexus is therefore the stage's median, and is called so. "Median" with no owner named is the paint's:
 where half of what arrives falls on each side, the play's, which need not be the nexus (R1718).
+
+The nexus is not the place of greatest density (R1752). It is where a and b are equal, and that is known with no
+density laid and with no idea of what the paint is. Where the density is greatest depends on the chart: at home per
+unit of the share, at the nexus per unit of the chord, nowhere in the angle's chart, where it is flat. The nexus is a
+= b in all three.
 
 **There is no mean.** The density falls off as 1/s² toward the horizon, too slowly for the share to have an average:
 the integral of s against the density grows without bound. A mean needs a finite first moment, and the Cauchy has none
