@@ -98,4 +98,12 @@ Corrected the same day (Tom: "this geometry, no choices to make"; R1763). How a 
 space has. No facing is preferred, and b and c are facings inside a package or out of it, so their members always
 count, and packaging is a way of writing the same shape. To count as one is put on from outside.
 
-Open: what in the world makes some things count as one (R1671).
+## A read is one relation
+
+Added the same day (Tom: "maybe the number of facings does not matter,  the relation space is always packaged up as one
+relation."; R1764). Home against any one place across is the same Cauchy for 2, 3, 4, 8 and 20 facings, its middle at
+1. Home against every place across, totalled, has its middle at 1, 1.73, 2.26, 3.72 and 6.35. So a read counts what lies
+across from its home as one, and cannot tell how many facings there are; the shape held whole can. The home comes with
+the orientation, and what gives that is not known.
+
+Open: what in the world makes some things count as one where no read has set a home (R1671).

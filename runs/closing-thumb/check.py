@@ -123,3 +123,11 @@ print('   a against (b, c), the members inside counted:', q(np.hypot(Y[1], Y[2])
 t, u = (pi / 2 * rng.random(M) for _ in range(2))
 Z = np.array([np.cos(t), np.sin(t) * np.cos(u), np.sin(t) * np.sin(u)])
 print('   a against (b, c), the package counted as one:', q(np.tan(t)), ' greatest a, b, c:', *(f'{(Z.argmax(0) == k).mean():.3f}' for k in range(3)))
+
+print('7. A READ IS ONE RELATION: home against one place across, and against every place across totalled')
+N = M // 4
+for n in (2, 3, 4, 8, 20):
+    X = rng.standard_normal((n, N))
+    u = np.abs(rng.standard_normal(n - 1))
+    u /= np.linalg.norm(u)
+    print('  ', n, 'facings: toward one place', q(u @ X[1:] / X[0]), ' totalled', q(np.sqrt((X[1:] ** 2).sum(0)) / X[0]))

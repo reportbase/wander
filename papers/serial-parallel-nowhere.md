@@ -10218,6 +10218,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   things aggregate (R1671). "Geometry" here is relation space's own (R1672). Premises are not choices, and are still put
   in: no facing preferred, the linear rule. How many members is not said. Refines R1762, R1739 and R1733; no new number
   (R1698).
+- **R1764** (22 Dec 2026; Tom: "maybe the number of facings does not matter,  the relation space is always packaged up as
+  one relation."; then, of the wording Claude offered, "yes, add it to Part I and record the ruling"). The wording: "A
+  read is always one relation, home and what lies across, however many facings there are. The number of facings makes the
+  shape held whole, and no read can tell it." Read from home toward any one place across, the relation is the same
+  Cauchy, its middle at 1, for 2, 3, 4, 8 and 20 facings; with every place across totalled the middle is at 1, 1.73,
+  2.26, 3.72 and 6.35. So a read is what makes what lies across count as one, R1763's "from outside": the home comes with
+  the orientation (R1744), and relation space prefers none. Why a read has the members it has (R1732) is not a question
+  a read can put; why a shape held whole has them stays open. Many reads kept may tell the number (R1607), no one read.
+  Not known: what gives a read its orientation. Refines R1763, R1739 and R1732. `runs/closing-thumb/check.py`, part 7.
+  Classical, not searched; no new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -12825,6 +12835,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   corrected, and §5a has a passage after "The nexus is a balance": the nexus is the one place relation space singles
   out that a balance can settle on, found with no size on either side; it carries a ratio and never a length; it says
   where the two meet, as K (R1659) says how finely. A reading, on R1753, R1755 and R1735; not ruled.
+- **R1764 recorded** (22 Dec 2026): a read is one relation. In *Reads and Writes* §2, its open questions, and `CLAUDE.md`.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

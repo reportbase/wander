@@ -37,3 +37,9 @@
    the four members rebuilt from the three shares, worst miss 5.6e-16
    a against (b, c), the members inside counted: 0.882 1.732 3.868  greatest a, b, c: 0.333 0.333 0.334
    a against (b, c), the package counted as one: 0.416 1.002 2.418  greatest a, b, c: 0.534 0.234 0.233
+7. A READ IS ONE RELATION: home against one place across, and against every place across totalled
+   2 facings: toward one place 0.415 1.002 2.428  totalled 0.415 1.002 2.428
+   3 facings: toward one place 0.415 0.998 2.404  totalled 0.879 1.726 3.848
+   4 facings: toward one place 0.413 0.996 2.417  totalled 1.218 2.259 4.953
+   8 facings: toward one place 0.414 0.995 2.408  totalled 2.107 3.718 7.954
+   20 facings: toward one place 0.411 0.996 2.410  totalled 3.666 6.349 13.483
