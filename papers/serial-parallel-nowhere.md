@@ -10085,6 +10085,20 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   the arc) and "now and then" (a + b ≤ 1, the chord) is made on points ERA had already read. R1704's first conjecture
   does not cover a part kept, in which nothing jumps; the later read has the jump. Quantum mechanics is put in. Open:
   how one answer comes to be left; what does the keeping in general (R1713). Known pieces; no new number (R1698).
+- **R1751** (22 Dec 2026; Tom: "the read itself is cauchy, and combined with the read having a discrete capacity, it
+  forces the k ring."; "the read forces a density, maximum in the center. however the density at the center must be
+  read uniformly across the read. so we have to combine those two facts about a read."; then, of the wording Claude
+  offered, "this assembly is elegant. let's focus on this assembly without the distraction of the write. that is what
+  makes it elegant, we can understand the read completely without having any idea about the paint"). The wording: a
+  read is densest at its centre, and it is read uniformly, every slot holding the same share and any slot able to be
+  the centre. Together, with a and b combining linearly, these make the read the Cauchy, and a finite capacity makes
+  it a ring of K. The paint falls in those K slots and is not changed by being read. Worked after
+  (`plans/read-alone.md`, `runs/read-alone/check.py`): "any place" is what gives the Cauchy, one K fixing only its own
+  edges; and given the linear rule the peak is what picks the turn, α = 0 and γ > 0 in 1/(1 + αs + γs²). Refines R1686
+  and R1719, whose reasons (reaches the ends, fixes no end) also let in the buckets' rule, a + b kept, unless negative
+  shares are counted; it has no peak. A read takes nothing back, so it is not a write's inverse: essay 61 and
+  `reels.html` corrected. Put in: the linear rule, a finite capacity. Free: K, the thumb. No paint can show it
+  (R1695). Classical pieces, not searched; no new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -12557,6 +12571,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   takes the record back, where looking at a slot leaves it, and R1746's later read is a look; the paper's read leaves
   everything as it was, so the claim is of the step and not of what the two words mean. The second ring is put in.
   Candidate, not ruled. Classical; no new number (R1698).
+- **The read by itself, worked** (22 Dec 2026; Tom: "let's focus on this assembly without the distraction of the
+  write."; `plans/read-alone.md`, `runs/read-alone/check.py`). The densities the same from every centre under a linear
+  rule are 1/(1 + αs + γs²) (symbols); a peak at the centre leaves the Cauchy. The even weight on the chord is α = 2,
+  γ = 1: linear, both ends moved, K even slots, no peak (1 all along the chord, where the Cauchy is 1, 2, 1). Every
+  place made the centre has the peak (13,155 pairs in fractions). One linear step carries the Cauchy's K slots round
+  to the arithmetic's error at K = 5, 8, 16, and misses a bell curve's by 0.58 to 0.96 of a radian. A rippled density
+  with 8 even slots at the Cauchy's edges is uneven in 5. §3 of *Reads and Writes* has the passage, and two sentences
+  of §2 and one of §5 are corrected. R1751.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

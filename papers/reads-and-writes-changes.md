@@ -346,3 +346,7 @@ and a row of kicks does not repeat it. §5 no longer says that nothing in the wo
 says one act is, and that a row of kicks does not repeat it.*
 *22 December 2026: `reels.html` added to the list of pages, for §5 "A second share, to hold the crossing" (Tom:
 "explore it in a demo, then write an essay about what you learned"; essay 61). No claim changed.*
+*22 December 2026: the read by itself (R1751; Tom: "we can understand the read completely without having any idea
+about the paint"; `plans/read-alone.md`). §3 has a new passage after "The read is a ring of K pointers". §2 and §5 are
+corrected: that the turn alone reaches every way of standing, or alone fixes no end, let in the rule of two buckets,
+and what rules that out is the peak at the centre. `reels.html` now says a step in and a step out.*

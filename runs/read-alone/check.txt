@@ -1,0 +1,25 @@
+1. the family
+   composing is associative: True
+   home moves to t         : True
+   the weight is unchanged : True
+2. densest at the centre, home, with a side either way
+   slope of the density at home  : -A  so a peak needs A = 0
+   its bend there, with A = 0    : -2*G  so a peak needs G > 0
+   what is left                  : 1/(G*s**2 + 1) , the Cauchy with its thumb at 1/sqrt(G)
+   G = 0 flat (adding), G < 0 least at the centre (a boost)
+3. two buckets: b gains what a loses, a + b kept
+   the law                       : (2*s*t + s + t)/(-s*t + 1)
+   it adds shares of the chord   : True
+   nexus with nexus              : the far end, its bottom is 0
+   the only share it leaves alone: [-1]
+   its density at -1/2, 0, 1/2   : [4, 1, 4/9]  no peak
+   on the chord the Cauchy is    : [1, 2, 1] at the ends and the nexus; the buckets are 1 everywhere
+4. any place made the centre has the peak
+   places seen from 115 centres: 13155 pairs, wrong 0
+5. K slots of equal weight, each turned into the next, the last into the first
+   K = 5  Cauchy misses by 4.4e-16 ; a bell curve by 0.961
+   K = 8  Cauchy misses by 3.3e-16 ; a bell curve by 0.748
+   K = 16  Cauchy misses by 1.1e-14 ; a bell curve by 0.582
+6. one K fixes the edges, not what lies between them
+   a second density, its 8 slots  : [0.125]
+   the same density in 5 slots    : [0.1965, 0.2092, 0.1886, 0.2092, 0.1965]  not even
