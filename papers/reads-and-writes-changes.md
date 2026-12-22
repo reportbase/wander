@@ -455,3 +455,10 @@ number of facings to the dual vantage (R1764, R1769), opens by naming its parts,
 K-fold sends to the join. It points to §5 for the ring rolled along a row, says the count of times round is browsed
 next only where it is kept, and gives each of the ten classical results a paragraph; "More of number theory in the
 same reading" and "A second batch" are now "Five classical results in these terms" and "Five more, the same way".*
+*22 December 2026: Part II, §7 to §11, read through (Tom: "yes, read Part II"), against the rulings to R1769. The
+thumb is 1 as a ratio before it is given a length, and B = A is said to give the length (§7, §10; R1761, R1766); a
+moved pivot is a write only where something keeps it (R1746); the quartiles are one square root and not the dual
+vantage's alone (§6a). §10 had the hemisphere's density as a read's, where R1764 has a read one relation with its
+middle at 1; it is now one vantage's, its middle at √3, and whether the hemisphere is one read is marked as not ruled.
+§10's "mechanism" is told apart from §5a's. An example from animals is reworded to the ratio itself (R1747). Each
+section opens by naming what it holds, and the longest passages are opened into paragraphs.*

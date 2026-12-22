@@ -12897,6 +12897,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   sends to the join, where it had the K that land on home; ten classical results get a paragraph each. The prices
   φ(K), the Artin count (3,603 of 9,591), the products for π/4 and for 8 and the 0.39051 bits came out the same when
   worked again. No new claim.
+- **Part II read through** (22 Dec 2026; Tom: "yes, read Part II"). *Reads and Writes* §7 to §11 brought up to
+  R1746, R1747, R1761, R1764 and R1766. Left for Tom: in space the density over the hemisphere has its middle at √3,
+  not 1, so by R1764 it is every place across taken at once and not one relation; §10 now gives it to one vantage
+  and marks as not ruled whether it is one read. No new claim.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
