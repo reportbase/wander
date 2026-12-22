@@ -10129,6 +10129,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (R1752). Keeps R1718: a stream's median is the paint's, and nothing of the stage's is read off it. Refines R1753.
   Checked in `runs/read-alone/two.py` (essay 62): medians 1 and 4 give 3.57, 2.00 or 1.12 together, by how much there
   is of each. Classical pieces, not searched; no new number (R1698).
+- **R1755** (22 Dec 2026; Tom: "but think about it, without knowing anything about the size of a and b, we know their
+  combined Nexus with the help of gravity. with that we drive the thumb."; then, of the wording Claude offered, "yes,
+  record the ruling"). The wording: the read forces a thumb, and something outside it, such as gravity, drives the
+  thumb to the nexus. It does so by which way the two tip, without knowing the size of either, and at rest the two are
+  level about the thumb. Joins R1703 (that there is a thumb is forced), R1701 and R1669 (where it goes comes from
+  outside, the play's) and R1753 (the nexus is a balance). Settles that R1654's step rule need not be chosen: a plank
+  rolling on a round log has none, and rests at the share b/(a + b) from a's end, exactly and stably, the motion the
+  same at any size (`runs/read-alone/plank.py`, `plank.html`). The place it rests at is the share; the nexus is that a
+  and b are equal about it (R1752). Not shown: that every thumb is driven so, or what drives one in general; R1655
+  stands, gravity one play among others. Put in: no slipping, a friction, a plank with no weight. Classical; no new
+  number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -12650,8 +12661,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   `runs/read-alone/plank.py`). R1654 left the beam's step rule as its one choice. A plank rolling on a round log has
   none: it touches at one place, the thumb, and gravity rolls that place to b/(a + b) from a's end, exactly and
   stably, by the same motion at any size of the two together. Fits R1701 and R1703 (the read forces a thumb, and where
-  it goes comes from outside). Put in: a thin plank with no weight, no slipping, a friction. Not ruled: that gravity,
-  or a thing like it, drives the thumb in general. Classical; no new number (R1698).
+  it goes comes from outside). Put in: a thin plank with no weight, no slipping, a friction. Ruled after, R1755; that
+  every thumb is driven so is not. Classical; no new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
