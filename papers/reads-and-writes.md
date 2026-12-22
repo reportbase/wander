@@ -468,7 +468,9 @@ completion said for every count (R1639), and no data settle the configuration, a
 stage is fixed" means the same whatever is played; configured means set by the read, as K is (§3).
 
 *What is not known, and what is ours.* Why a read has the members it has is not known: the reason is not in the paint,
-which is the same under all of them, and not in the total, which follows from the count.
+which is the same under all of them, and not in the total, which follows from the count. A read cannot tell how many
+there are ("A read is one relation", below; R1764), so what is left open is why a shape held whole has the members it
+has.
 
 A member is a facing, and three relations a, b and c are three members standing relative to each other, the triangle's
 π/2 that configuration's total; facings laid side by side, π/2 each, are another configuration (R1733). The statement
@@ -499,24 +501,24 @@ nexuses meet at a = b = c (R1760). Thumbs of 1.01 each do not close.
 Closing alone does not make it 1: thumbs of 2, 3 and 1/6 close too, the same relation space with each member told in a
 unit of its own. *Facings do* (R1761). A member is a facing, full or empty and no more, so it has no unit in which one
 of a could count as two of b. And none is preferred (§5, "The pair"): name a as b and b as a and the relation space is
-the same, while a thumb of t has become 1/t, and the one thumb that is its own inverse is 1. So what closing
-leaves free in a pair, facings have settled, and where three close they agree. It rests on no facing being preferred, which is partly true
-by definition. Amounts are what move the thumb: put loads on a and b and it goes to where they are level (§5a). So
-facings fix it, which is the stage, and what is laid on them moves it, which is the paint. And what is fixed is a
-ratio; the thumb as a length stays free, and no direction sees it. Checked in fractions (`plans/closing-thumb.md`,
+the same, while a thumb of t has become 1/t, and the one thumb that is its own inverse is 1. So what closing leaves free
+in a pair, facings have settled, and where three close they agree. It rests on no facing being preferred, which is
+partly true by definition. Amounts are what move the thumb: put loads on a and b and it goes to where they are level
+(§5a). So facings fix it, which is the stage, and what is laid on them moves it, which is the paint. And what is fixed
+is a ratio; the thumb as a length stays free, and no direction sees it. Checked in fractions (`plans/closing-thumb.md`,
 `runs/closing-thumb/check.py`).
 
 *The count makes the shape.* With the members alike and joined whole, each pointing either way, all that is left to
 choose is how many there are. One member is two opposite points; two are the circle, four pieces; three are the sphere,
 eight; four are the sphere one dimension up, sixteen. The pair's read is the same in every one of them. These are the
-double vantage's shapes, held whole, and only the round ones; and nothing here says why a read would have three.
+double vantage's shapes, held whole, and only the round ones; and nothing here says why a shape would have three.
 
-*Packaging* (R1762). Some of the members can be taken together and stand as one. Package four members as a with b and c with d,
-and there are three relations of two: a to b, c to d, and the one package to the other. Nothing is lost: from the
-three shares every member comes back. And the outer share is the same whatever the inner ones are. Any number of members
-can be packaged so, down to pairs, and n members always make n − 1 relations of two, one for the circle and two for the
-sphere. So every relation space is one kind of thing, a relation of two, nested. A package need not point anywhere to
-be a member. It has only to be full or empty relative to the other, which is what a facing is.
+*Packaging* (R1762). Some of the members can be taken together and stand as one. Package four members as a with b and c
+with d, and there are three relations of two: a to b, c to d, and the one package to the other. Nothing is lost: from
+the three shares every member comes back. And the outer share is the same whatever the inner ones are. Any number of
+members can be packaged so, down to pairs, and n members always make n − 1 relations of two, one for the circle and two
+for the sphere. So every relation space is one kind of thing, a relation of two, nested. A package need not point
+anywhere to be a member. It has only to be full or empty relative to the other, which is what a facing is.
 
 Relation space makes no choice in this (R1763). No facing is preferred, and b and c are still facings inside a package,
 so *the members inside always count*, and packaging is only a way of writing the space down. The levels then run
@@ -525,16 +527,26 @@ of the time, and joined whole they are the round sphere, however they were packa
 the nexus as the packages grow, half of all shares from 0.58 to 1.73 for two against two and from 0.92 to 1.09 for
 sixty-four against sixty-four; large things told so look settled against each other, which is averaging.
 
-*A package that counts as one* is made so from outside. Its thumb is then 1, whole stands to whole as a stands to b,
-and the Cauchy is the same at every level, without end. But a is now the greatest 53% of the time and b and c 23% each.
-The members are not alike, and who was packaged with whom has been added, which nothing in relation space could have
-said. Packages of one inside another go outward as the cycle goes inward, where a slot kept is laid out as a whole
-relation space (§5), and they give shapes the count does not: a ring whose every place is a ring is a torus.
+*A package that counts as one* is made so from outside relation space, and a read does it (R1764, below). Its thumb is
+then 1, whole stands to whole as a stands to b, and the Cauchy is the same at every level, without end. But a is now the
+greatest 53% of the time and b and c 23% each. The members are not alike, and who was packaged with whom has been added,
+which nothing in relation space could have said. Packages of one inside another go outward as the cycle goes inward,
+where a slot kept is laid out as a whole relation space (§5), and they give shapes the count does not: a ring whose
+every place is a ring is a torus.
 
-So what is left open is a question about the world and not about relation space: what makes some things count as one. It
-is how things aggregate (R1671), and two finished systems with nothing tying them are still two amounts (§1). That no
-facing is preferred, and that a and b recombine by the turn, are premises and not choices, and they are still put in;
-and how many members a read has is not said here at all.
+*A read is one relation* (R1764). A read has a home, and all that lies across from it stands as one. Read from home
+toward any one place across, the relation is the same Cauchy with its middle at 1, whether there are two facings or
+twenty. So no one read can tell how many there are. No facing has been preferred in this by relation space: which is
+home comes with the orientation (R1744), and what gives a read its orientation is not known. The number shows only when
+every place across is added up at once: the middle is then at 1.73 with three facings, 2.26 with four and 6.35 with
+twenty. That is the shape held whole, the double vantage's. So the number of facings makes the shape, and a read is one
+relation whatever the shape. Many reads, from different homes and kept, may tell the number; that is their record's to
+say, and not a read's.
+
+What is left open beside a read is a question about the world: what makes some things count as one where no read has set
+a home. It is how things aggregate (R1671), and two finished systems with nothing tying them are still two amounts (§1).
+That no facing is preferred, and that a and b recombine by the turn, are premises and not choices, and they are still
+put in.
 
 The pieces are classical (loops that must multiply to 1, as exchange rates do; the cube's turns; the spheres' areas;
 nested spherical coordinates; the F law); the assembly was not searched.
@@ -3236,7 +3248,8 @@ Kant and Rovelli are echoes; Klein's programme is the form of the sort.
   is open (R1664, R1706), and what rests on it is provisional (R1713).
 - *What sets K for a thing* (R1659).
 - *What gives a read its orientation*, and what lies across it (§5, §7; R1739, R1744). The stage prefers no member for
-  either, so it is not the stage. Why a read has the members it has is open in the same way (§2; R1732).
+  either, so it is not the stage. Why a shape held whole has the members it has is open in the same way; a read cannot tell how many
+  there are (§2; R1732, R1764).
 - *Why a pair is the same pair with or without a third* (§2; R1742). For a pair by itself linear recombination, and so
   the Cauchy, follows from it or is put in.
 - *Whether the join is what connects.* Two conjectures: that it connects reads and writes, and that it connects the
