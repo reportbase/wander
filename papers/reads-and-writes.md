@@ -1175,7 +1175,7 @@ b; its ring is the whole turn, closed from outside, a read's slots one quarter o
 the unit. It need not be told, and it pays for that: the thumb is half way round whatever a and b are, so its ring
 says nothing of a and b, and is for reading other things against them. A change of unit carries the one to the other,
 and the converter's answer is where one driven thumb falls on another's ring. So a share, like a strength, is told in
-slots only against another (`plans/resolver-and-thumb.md`, `runs/read-alone/resolver.py`, in fractions).
+slots only against another (R1758; `plans/resolver-and-thumb.md`, `runs/read-alone/resolver.py`, in fractions).
 
 **The cycle closed, with no ledger.** Run on a page (`browse-cycle.html`), the cycle needs nothing beside the read and
 the write:
