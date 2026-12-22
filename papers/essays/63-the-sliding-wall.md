@@ -108,7 +108,8 @@ So the wall sets how far, and the direction faced sets from where (R1757).
   together so. I did find a near relation, sold for decades: a resolver converter. Two signals go in, a loop is
   driven by which way they are out until they are level, only their ratio counts, and out comes one of K equal steps
   of a turn. Its ring is fixed and the level finds a place on it. Here the level sets the unit, and the ring is
-  counted in that. The step between them is small (`plans/mechanism-literature.md`).
+  counted in that. A change of unit carries
+  one to the other (`plans/resolver-and-thumb.md`).
 
 ## The wall again
 

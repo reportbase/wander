@@ -381,3 +381,5 @@ make the tube demo").*
 read stand about the thumb and are corrected (Tom: "work it out first"; "yes, record the ruling and correct them").*
 *22 December 2026: §5 says what a thin search found of the mechanism, after "The thumb is the unit" (Tom: "yes, search
 for it"; `plans/mechanism-literature.md`).*
+*22 December 2026: "What was found of it" in §5 says how the resolver converter stands to the driven thumb: one
+balance, two uses (Tom: "yes, work it out"; `plans/resolver-and-thumb.md`).*
