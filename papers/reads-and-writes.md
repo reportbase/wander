@@ -200,6 +200,12 @@ read is the same for 2 to 8 members; and a member added keeps the old places as 
 significantly"): §2's "Configured by the read" says what MEM measures of R1732, and §16's "What counts" names the split
 reproduced. Essay 60 tells it.*
 
+*22 December 2026: three pages show what this paper says, with no text of their own (Tom: "let's create some demos of
+the harder to understand concepts. what do you suggest"; "all of the top three"): `members.html` (§1 and §2,
+"Configured by the read", and MEM: the members counted 1 to 8, one pair's K slots, and the third member held by share
+or by direction), `join.html` (§5, "The join" and "What crosses the join": K places stepped together under two paints)
+and `sieve.html` (§5, "What the rings write" and "The tie": the rings rolled along a row, under any labels).*
+
 ---
 
 ## Opening
