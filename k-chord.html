@@ -256,8 +256,6 @@ header { display: flex; align-items: center; justify-content: space-between; gap
       return '<line x1="' + pk[0].toFixed(2) + '" x2="' + pk[0].toFixed(2) + '" y1="' + (CY - cth / 2) + '" y2="' + (CY + cth / 2) + '" stroke="var(--panel)" stroke-width="' + (K > 16 ? 1 : 1.6) + '"/>'; }).join(''));
     // the centre, ringed on the chord, and the turn's pointer on its circle
     if (xc != null) { var C1 = onC(xc); c.push('<circle cx="' + P(C1).replace(',', '" cy="') + '" r="7" fill="none" stroke="var(--fg)" stroke-width="2.5"/>'); }
-    var AP = onC(0.5);
-    c.push('<circle cx="' + AP[0].toFixed(2) + '" cy="' + AP[1].toFixed(2) + '" r="3" fill="var(--fg)" stroke="var(--panel)" stroke-width="1.5"/>');
     // THE RECORD on the turn's circle: each stored find a dot where the turn stood when it was found, coloured by the
     // place the centre stood at; facing behind there is no centre, the join, marked hollow. Once round, 2K finds
     // stand evenly round the circle the double vantage declares whole.
@@ -265,9 +263,11 @@ header { display: flex; align-items: center; justify-content: space-between; gap
       c.push(state.rec.finds.map(function (fd) { var px0 = qx - fd.s * lr, py0 = qy - fd.c * lr;
         return fd.x == null ? '<circle cx="' + px0.toFixed(1) + '" cy="' + py0.toFixed(1) + '" r="' + rr + '" fill="var(--panel)" stroke="var(--fg)" stroke-width="1.5"/>' :
           '<circle cx="' + px0.toFixed(1) + '" cy="' + py0.toFixed(1) + '" r="' + rr + '" fill="' + cut(fd.x) + '" stroke="var(--panel)" stroke-width="1"/>'; }).join('')); }
+    var ln5 = 1.5 - 2 * wc; if (ln5 > 0.01 && ln5 < 0.99) c.push((function (q) { return DIVIDER.nexus(q[0], q[1], 6); })(onL(at(EF, ln5 * FINE), lR)));
     var tip = L(0, -lr + 9), t1 = L(-4, -lr + 1), t2 = L(4, -lr + 1);
     c.push('<line x1="' + P(L(0, -lr - 2)).replace(',', '" y1="') + '" x2="' + P(L(0, -lr + 4)).replace(',', '" y2="') + '" stroke="var(--fg)" stroke-width="1.5"/><path d="M' + P(tip) + 'L' + P(t1) + 'L' + P(t2) + 'Z" fill="var(--fg)"/>');
-    c.push('<circle cx="' + qx + '" cy="' + qy + '" r="4" fill="var(--fg)"/>');
+    // the chord's middle is the pivot and the nexus both
+    c.push(DIVIDER.nexus(qx, qy, 7));
     var sayC = function (pt, words, bold) { return '<text class="halo" x="' + pt[0].toFixed(1) + '" y="' + (pt[1] + 4).toFixed(1) + '" text-anchor="middle"' + (bold ? ' style="fill:var(--fg);font-weight:600"' : '') + '>' + words + '</text>'; };
     c.push('<text class="halo" x="' + (qx - hl - 7) + '" y="' + (CY + 4) + '" text-anchor="end">all a</text><text class="halo" x="' + (qx + hl + 7) + '" y="' + (CY + 4) + '">all b</text>');
     c.push(sayC([qx, CY - cth / 2 - 27], 'the apex, a = b'), sayC(T(0, cth / 2 + 32), 'pivot', true));
@@ -278,7 +278,7 @@ header { display: flex; align-items: center; justify-content: space-between; gap
     var fig = $('fig'), W = Math.max(280, Math.floor(fig.clientWidth)), x0 = 2, x1 = W - 2, s = [];
     var X = function (u) { return x0 + (x1 - x0) * u; };
     var yBase = 40, yStrip = 66, yNm = 84, yChip = 128, chipH = 46, yLab = 184;
-    s.push(DIVIDER.strip(x0, yBase, x1 - x0, yStrip - yBase));
+    s.push(DIVIDER.strip(x0, yBase, x1 - x0, yStrip - yBase) + DIVIDER.nexus(X(0.5), (yBase + yStrip) / 2));
     // the half the look holds, a bar above; the K + 1 slot edges of the look, on the chord
     pieces.forEach(function (pc) { var a0 = X(shareOf(clamp(pc[0], 0, 1))), a1 = X(shareOf(clamp(pc[1], 0, 1))); if (a1 - a0 > 0.5) s.push('<rect x="' + a0.toFixed(1) + '" y="' + (yBase - 9) + '" width="' + (a1 - a0).toFixed(1) + '" height="5" rx="2" fill="var(--fg)"/>'); });
     for (j = 0; j <= K; j++) { var wr = wrap(wAt(wc, j / K)), xe = X(shareOf(wr));
@@ -338,7 +338,7 @@ header { display: flex; align-items: center; justify-content: space-between; gap
       g.push(DIVIDER.strip(bx0, by - 5, bw, 10));
       slots.forEach(function (sl) { var xt = bx0 + bw * sl.xm;
         g.push('<line x1="' + xt.toFixed(2) + '" x2="' + xt.toFixed(2) + '" y1="' + (by - 5) + '" y2="' + (by + 5) + '" stroke="var(--panel)" stroke-width="' + (K > 16 ? 1 : 1.6) + '"/>'); });
-      g.push('<line x1="' + (bx0 + bw / 2) + '" x2="' + (bx0 + bw / 2) + '" y1="' + (by - 9) + '" y2="' + (by + 9) + '" stroke="var(--fg)" stroke-width="1" opacity="0.5"/>');
+      g.push(DIVIDER.nexus(bx0 + bw / 2, by, 6));
       if (xs == null) {
         g.push('<circle cx="' + Ox + '" cy="' + Oy + '" r="' + Rb + '" fill="' + BLUE + '"/>');
         g.push(tx(Ox, Cy + 40, 'facing behind, there is no centre and no cut'));

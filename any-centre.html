@@ -6,20 +6,20 @@
 <title>Any centre</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
 <style>
-/* One quiet column, as the other relation-space pages; gold marks the far end, where the ring joins. The page carries no text: the account
+/* One quiet column, as the other relation-space pages; gold marks the nexus, a grey bar the far end, where the ring joins. The page carries no text: the account
    is the paper's (Tom, 21 Dec 2026). */
 :root {
   --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
-  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #d99a00; --a: #2a5cff; --b: #ff3228;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228;
   --display: "Space Grotesk", "Inter", system-ui, sans-serif;
   --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
   --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
-  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #f0b429; color-scheme: dark } }
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark } }
 :root[data-theme="dark"] {
   --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
-  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #f0b429; color-scheme: dark }
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark }
 body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
   padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
   padding-block: 28px 40px; }
@@ -74,6 +74,7 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   <div class="figure"><svg id="even" role="img" aria-label="The same read counted by slots: K even slots, no place marked out"></svg></div>
 </main>
 
+<script src="divider.js"></script>
 <script>
 (function () {
   'use strict';
@@ -114,6 +115,10 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   // far slot lies across it
   function edges() { var o = [], K = state.K; for (var j = 1; (j - 0.5) / K < 0.5 - 1e-9; j++) o.push(-(j - 0.5) / K, (j - 0.5) / K); if (K % 2) o.push(-0.5); return o.sort(function (a, b) { return a - b; }); }
 
+  // THE NEXUS, a = b, is on either side of home, a quarter of the way round each way: one way of standing met twice, as
+  // every other is here.  It is the divider at the middle of its bar, known with no density: the peak goes past it.
+  function nexuses() { return [0.25, 0.75].map(function (p) { return wrap(p - state.c + 0.5) - 0.5; }); }
+
   function ring() {
     var R = RULES[state.rule], S = 400, m = 200, r0 = 78, thick = 34, tall = 66, o = [], i, ln = '';
     var at = function (p, r) { var a = -Math.PI / 2 + 2 * Math.PI * p; return f1(m + r * Math.cos(a)) + ' ' + f1(m + r * Math.sin(a)); };
@@ -121,6 +126,7 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
     for (i = 0; i < N; i++) { var f = i / N - 0.5, g = (i + 1) / N - 0.5, k = 1 - share(state.c + (f + g) / 2), P = state.c + f, Q = state.c + g, rf = r0 + thick, mf = r0 + thick * k; ln += (i ? 'L' : 'M') + at(P, rad(f)) + (i === N - 1 ? 'L' + at(Q, rad(g)) : '');
       o.push(piece('M' + at(P, r0) + 'L' + at(P, mf) + 'L' + at(Q, mf) + 'L' + at(Q, r0), '--a'), piece('M' + at(P, mf) + 'L' + at(P, rf) + 'L' + at(Q, rf) + 'L' + at(Q, mf), '--b')); }
     edges().forEach(function (e) { var far = Math.abs(e) > 0.4999; if (!far) o.push('<path d="M' + at(state.c + e, r0 - 4) + 'L' + at(state.c + e, r0 + thick + 4) + '" stroke="' + css('--panel') + '" stroke-width="3.5"/><path d="M' + at(state.c + e, r0 + thick + 4) + 'L' + at(state.c + e, rad(e)) + '" stroke="' + css('--line') + '" stroke-width="1.5"/>'); });
+    [0.25, 0.75].forEach(function (p) { var q = at(p, r0 + thick / 2).split(' '); o.push(DIVIDER.nexus(+q[0], +q[1], 9)); });
     o.push('<path d="' + ln + '" fill="none" stroke="' + css('--fg') + '" stroke-width="2.5" stroke-linejoin="round"/>');
     o.push('<path d="M' + at(state.c + 0.5, r0 - 8) + 'L' + at(state.c + 0.5, rad(0.4999) + 10) + '" stroke="' + css('--join') + '" stroke-width="4" stroke-linecap="round"/>');
     o.push('<path d="M200 200L' + at(state.c, r0 - 14) + '" stroke="' + css('--fg') + '" stroke-width="3" stroke-linecap="round"/><circle cx="200" cy="200" r="5" fill="' + css('--fg') + '"/>');
@@ -140,6 +146,7 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
     o.push('<path d="' + pts + '" fill="none" stroke="' + css('--fg') + '" stroke-width="2.5" stroke-linejoin="round"/>');
     o.push('<path d="M0 ' + base + 'H' + W + '" stroke="' + css('--line') + '" stroke-width="2"/>');
     if (state.rule === 'buckets') o.push('<path d="M' + f1(px(-0.5)) + ' ' + (foot + 10) + 'V10" stroke="' + css('--join') + '" stroke-width="4" stroke-linecap="round"/>');
+    nexuses().forEach(function (e) { var u = Math.abs(e) > 0.4999 ? 1e9 : R.u(e); if (Math.abs(u) < X - 0.05) o.push(DIVIDER.nexus(px(u), foot - thick / 2, 9)); });
     o.push('<path d="M' + W / 2 + ' ' + (foot + 20) + 'V' + f1(py(0)) + '" stroke="' + css('--fg') + '" stroke-width="3" stroke-linecap="round"/>' + knob(W / 2, foot + 20));
     var svg = $('line'); svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.innerHTML = o.join('');
   }
@@ -150,6 +157,7 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
       o.push(piece('M' + A + 68 + 'L' + A + y + 'L' + B + y + 'L' + B + 68, '--a'), piece('M' + A + y + 'L' + A + 14 + 'L' + B + 14 + 'L' + B + y, '--b')); }
     edges().forEach(function (e) { if (Math.abs(e) < 0.4999) o.push('<path d="M' + f1(px(e)) + ' 10V72" stroke="' + css('--panel') + '" stroke-width="4"/>'); });
     [x0, x1].forEach(function (x) { o.push('<path d="M' + x + ' 8V74" stroke="' + css('--join') + '" stroke-width="4" stroke-linecap="round"/>'); });
+    nexuses().forEach(function (e) { o.push(DIVIDER.nexus(px(e), 41, 9)); });
     o.push('<path d="M' + W / 2 + ' 14V86" stroke="' + css('--fg') + '" stroke-width="3"/>' + knob(W / 2, 88));
     var svg = $('even'); svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.innerHTML = o.join('');
   }
@@ -157,7 +165,7 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   function pair() {
     var W = $('pair').parentNode.clientWidth < 560 ? 420 : 860, x0 = 12, x1 = W - 12, x = f1(x0 + (1 - share(state.c)) * (x1 - x0));
     var svg = $('pair'); svg.setAttribute('viewBox', '0 0 ' + W + ' 62');
-    svg.innerHTML = '<rect x="' + x0 + '" y="10" width="' + f1(x - x0) + '" height="32" fill="' + css('--a') + '"/><rect x="' + x + '" y="10" width="' + f1(x1 - x) + '" height="32" fill="' + css('--b') + '"/><path d="M' + x + ' 6V46" stroke="' + css('--fg') + '" stroke-width="4" stroke-linecap="round"/>' + knob(x, 48);
+    svg.innerHTML = DIVIDER.pivot(W / 2, 43) + '<rect x="' + x0 + '" y="10" width="' + f1(x - x0) + '" height="32" fill="' + css('--a') + '"/><rect x="' + x + '" y="10" width="' + f1(x1 - x) + '" height="32" fill="' + css('--b') + '"/><path d="M' + x + ' 6V46" stroke="' + css('--fg') + '" stroke-width="4" stroke-linecap="round"/>' + knob(x, 48);
   }
   // the divider moved by hand moves the centre, on the side of home it is on
   function divide(e) { var r = $('pair').getBoundingClientRect(), W = $('pair').viewBox.baseVal.width, x = 1 - Math.max(0, Math.min(1, ((e.clientX - r.left) / r.width * W - 12) / (W - 24))), far = wrap(state.c) > 0.5;

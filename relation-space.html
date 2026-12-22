@@ -210,7 +210,7 @@ header { display: flex; align-items: center; justify-content: space-between; gap
     s.push('<defs><linearGradient id="fade" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="var(--panel)" stop-opacity="0"/><stop offset="1" stop-color="var(--panel)" stop-opacity="0.85"/></linearGradient>' +
       '<linearGradient id="fadeL" x1="1" x2="0" y1="0" y2="0"><stop offset="0" stop-color="var(--panel)" stop-opacity="0"/><stop offset="1" stop-color="var(--panel)" stop-opacity="0.85"/></linearGradient>' +
       '<clipPath id="bar"><rect x="' + x0 + '" y="' + (yChip - 2) + '" width="' + (x1 - x0) + '" height="' + (yLab - yChip + 14) + '"/></clipPath></defs>');
-    s.push(DIVIDER.strip(x0, yBase, x1 - x0, yStrip - yBase));
+    s.push(DIVIDER.strip(x0, yBase, x1 - x0, yStrip - yBase) + DIVIDER.nexus(X(0.5), (yBase + yStrip) / 2));
     // both ends are open, the edges of the look: the strip fades into each and a dashed line stands where it would be
     s.push('<rect x="' + x0 + '" y="' + (yPeak - 2) + '" width="26" height="' + (yStrip - yPeak + 2) + '" fill="url(#fadeL)"/>' +
       '<line x1="' + x0 + '" x2="' + x0 + '" y1="' + (Y(1) - 4) + '" y2="' + (yStrip + 4) + '" stroke="var(--fg)" stroke-width="1.5" stroke-dasharray="3 3"/>');
@@ -249,7 +249,7 @@ header { display: flex; align-items: center; justify-content: space-between; gap
     // the one apex, marked on the magnified portion when the portion holds it
     if (ga <= 0.5 + 1e-12 && gb >= 0.5 - 1e-12) {
       var ax = clamp(BX(0.5), x0 + 1, x1 - 1), an = ax < x0 + 60 ? 'start' : ax > x1 - 60 ? 'end' : 'middle';
-      s.push('<line x1="' + ax.toFixed(1) + '" x2="' + ax.toFixed(1) + '" y1="' + (yBT - 5) + '" y2="' + yBB + '" stroke="var(--fg)" stroke-width="1.5" stroke-dasharray="3 3"/>' +
+      s.push('<line x1="' + ax.toFixed(1) + '" x2="' + ax.toFixed(1) + '" y1="' + (yBT - 5) + '" y2="' + yBB + '" stroke="var(--fg)" stroke-width="1.5" stroke-dasharray="3 3"/>' + DIVIDER.nexus(clamp(ax, x0 + 8, x1 - 8), yBB - band / 2) +
         '<text x="' + ax.toFixed(1) + '" y="' + (yBT - 9) + '" text-anchor="' + an + '" style="fill:var(--fg);font-weight:600">' + (wide ? 'the apex, a = b' : 'apex') + '</text>');
     }
     // an edge, when the portion leans on it: open, never a place
@@ -347,7 +347,7 @@ header { display: flex; align-items: center; justify-content: space-between; gap
     c.push('<path d="M' + P(onQ(pa, ro)) + 'A' + ro + ',' + ro + ' 0 0 1 ' + P(onQ(pb, ro)) + '" fill="none" stroke="var(--fg)" stroke-width="2.5" stroke-linecap="round"/>');
     var AP = onQ(0.5, qr);
     c.push('<line x1="' + qx + '" y1="' + qy + '" x2="' + P(T(0, -qr)).replace(',', '" y2="') + '" stroke="var(--fg)" stroke-width="1" opacity="0.5"/>');
-    c.push('<circle cx="' + AP[0].toFixed(2) + '" cy="' + AP[1].toFixed(2) + '" r="3.5" fill="var(--fg)" stroke="var(--panel)" stroke-width="1.5"/>');
+    c.push(DIVIDER.nexus(AP[0], AP[1], 7));
     var xc = faced();
     if (xc != null) { var C0 = onQ(xc, qr + qw / 2 + 3), C1 = onQ(xc, qr);
       c.push('<line x1="' + qx + '" y1="' + qy + '" x2="' + P(C0).replace(',', '" y2="') + '" stroke="var(--fg)" stroke-width="2"/>' +
@@ -368,6 +368,7 @@ header { display: flex; align-items: center; justify-content: space-between; gap
       lk.push('<line x1="' + P(onL(xj, lR - lw / 2 - 3)).replace(',', '" y1="') + '" x2="' + P(onL(xj, lR + lw / 2 + 3)).replace(',', '" y2="') + '" stroke="var(--fg)" stroke-width="2.5"/>'); }
     c.push(lk.join(''));
     // the turn's own pointer, on the circle of the turn
+    var ln5 = 1.5 - 2 * wc; if (ln5 > 0.01 && ln5 < 0.99) c.push((function (q) { return DIVIDER.nexus(q[0], q[1], 6); })(onL(at(EF, ln5 * FINE), lR)));
     var tip = L(0, -lr + 9), t1 = L(-4, -lr + 1), t2 = L(4, -lr + 1);
     c.push('<line x1="' + P(L(0, -lr - 2)).replace(',', '" y1="') + '" x2="' + P(L(0, -lr + 4)).replace(',', '" y2="') + '" stroke="var(--fg)" stroke-width="1.5"/><path d="M' + P(tip) + 'L' + P(t1) + 'L' + P(t2) + 'Z" fill="var(--fg)"/>');
     c.push('<circle cx="' + qx + '" cy="' + qy + '" r="4" fill="var(--fg)"/>');
@@ -404,10 +405,10 @@ header { display: flex; align-items: center; justify-content: space-between; gap
         '<line x1="' + dx.toFixed(2) + '" x2="' + dx.toFixed(2) + '" y1="' + (ccy - 7) + '" y2="' + (ccy + 7) + '" stroke="var(--fg)" stroke-width="1.5"/>');
     }
     o.push(crays.join(''));
-    o.push(DIVIDER.strip(ccx - cr, ccy - 5, 2 * cr, 10) + cticks.join(''));
+    o.push(DIVIDER.strip(ccx - cr, ccy - 5, 2 * cr, 10) + cticks.join('') + DIVIDER.nexus(ccx, ccy, 6));
     var co = cr + rw / 2 + 6;
     o.push('<path d="M' + P(onC(ga, false, co)) + 'A' + co + ',' + co + ' 0 0 1 ' + P(onC(gb, false, co)) + '" fill="none" stroke="var(--fg)" stroke-width="2.5" stroke-linecap="round"/>');
-    o.push('<circle cx="' + ccx + '" cy="' + (ccy - cr) + '" r="3.5" fill="var(--fg)" stroke="var(--panel)" stroke-width="1.5"/><circle cx="' + ccx + '" cy="' + (ccy + cr) +
+    o.push(DIVIDER.nexus(ccx, ccy - cr, 8) + '<circle cx="' + ccx + '" cy="' + (ccy + cr) +
       '" r="3.5" fill="var(--fg)" stroke="var(--panel)" stroke-width="1.5"/>');
     o.push('<circle cx="' + (ccx + cr) + '" cy="' + ccy + '" r="4" fill="none" stroke="var(--fg)" stroke-width="1.5"/>');
     var lx = ccx - cr - rw / 2 - 13, rx = ccx + cr + rw / 2 + 13;
@@ -455,7 +456,7 @@ header { display: flex; align-items: center; justify-content: space-between; gap
         for (var kc = 0; kc < K; kc++) { var xk = px(f + kc + 0.5), xt = bx0 + bw * xk; if (xk <= 1e-9 || xk >= 1 - 1e-9) continue;
           g.push('<line x1="' + xt.toFixed(2) + '" x2="' + xt.toFixed(2) + '" y1="' + (by - 5) + '" y2="' + (by + 5) + '" stroke="var(--panel)" stroke-width="' + (K > 16 ? 1 : 1.6) + '"/>'); }
         g.push('<circle cx="' + xr.toFixed(1) + '" cy="' + by + '" r="6" fill="none" stroke="var(--fg)" stroke-width="2.2"/>');
-        g.push('<line x1="' + (bx0 + bw / 2) + '" x2="' + (bx0 + bw / 2) + '" y1="' + (by - 9) + '" y2="' + (by + 9) + '" stroke="var(--fg)" stroke-width="1" opacity="0.5"/>');
+        g.push(DIVIDER.nexus(bx0 + bw / 2, by, 6));
         g.push(tx(bx0 - 8, by + 4, 'along\u00b2 ' + (100 * (1 - xs)).toFixed(1) + '%', 'end'), tx(bx0 + bw + 8, by + 4, (100 * xs).toFixed(1) + '% across\u00b2', 'start'));
         g.push(tx(bx0 + bw / 2, by + 24, 'the energy\u2019s shares, a + b = 1; the ticks are the K places\u2019 cuts', 'middle'));
       }

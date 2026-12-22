@@ -121,7 +121,7 @@ svg text { display: none; }
         o.push('<rect x="' + f1(x0 + i * cw + 2) + '" y="' + y + '" width="' + f1(cw - 4) + '" height="30" rx="6" fill="' +
           (bb === undefined ? css('--panel') : bb === 2 ? css('--join') : bb ? RED : BLUE) + '" stroke="' + (bb === undefined ? css('--hair') : 'none') + '"/>'); } }
     var cy = 150, pv = pivotOf(state.bits), X = function (t) { return x0 + (x1 - x0) * t; };
-    o.push('<g opacity="0.45">' + DIVIDER.strip(x0, cy - 9, x1 - x0, 18) + '</g>');
+    o.push('<g opacity="0.45">' + DIVIDER.strip(x0, cy - 9, x1 - x0, 18) + '</g>' + DIVIDER.nexus(X(0.5), cy));
     var lo = Math.max(0, pv.x - pv.h), hi = Math.min(1, pv.x + pv.h);
     if (state.bits.length) o.push('<rect x="' + f1(X(lo)) + '" y="' + (cy - 14) + '" width="' + f1(Math.max(2, X(hi) - X(lo))) + '" height="28" rx="5" fill="none" stroke="' + css('--fg') + '" stroke-width="2"/>');
     o.push('<path d="M' + f1(X(pv.x)) + ' ' + (cy + 16) + ' l9 16 l-18 0Z" fill="' + css('--join') + '"/>');

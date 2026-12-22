@@ -12613,6 +12613,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   and red are irrelevant. they are place holders for any two realtions."), so what was called the paint here is the
   places, a place's ratio being which place it is; the paint is whatever shows up at a place (R1705), and these
   figures draw none. The passage is in *Reads and Writes* §3 (Tom: "yes, add the passage to section 3").
+- **The nexus marked on the pages** (22 Dec 2026; Tom: "yes, mark the nexus on the demos. the Nexus is important
+  because it serves as a balance beam. think about how amazing that is. a and b represent continuous streams of
+  unknown size, yet we can know there nexus point just but using the gravity as the balance beam."; `divider.js` and
+  seven pages). In gold, a diamond where a and b are equal and a balance's pivot under the scroll bar. Beside R1654,
+  R1655 and R1709, which have the beam as a candidate mechanism and strengths told by tipping; that the nexus itself
+  serves as the balance is Tom's, noted here and not yet ruled. No claim changed.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
