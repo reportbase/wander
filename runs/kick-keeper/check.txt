@@ -1,0 +1,6 @@
+1. 4000 kicks, any two masses. Line after = push's line added to itself, wrong 0 ; gain on the push's line, wrong 0 ; back iff |m|<1, wrong 0
+   the other half gives the same line the other way, wrong 0 ; same gain in any frame, wrong 0 ; struck at rest, leaves on m, wrong 0
+2. in space, any change keeping the speed: line after = gain's line added to itself, wrong 0
+3. with loss e: two pushes, m and -e/m, still share a line, parted at |m| = sqrt e, wrong 0
+4. rows of 5 kicks off heavy things: the line is each push doubled, added and taken in turn, wrong 0
+5. pulls: GM/bv2=0.3: gain's line +3.3333 (1/g = 3.3333), line after -0.6593, doubled -0.6593, back False; GM/bv2=0.7: gain's line +1.4286 (1/g = 1.4286), line after -2.7451, doubled -2.7451, back False; GM/bv2=1.5: gain's line +0.6667 (1/g = 0.6667), line after +2.4000, doubled +2.4000, back True; GM/bv2=3.0: gain's line +0.3333 (1/g = 0.3333), line after +0.7500, doubled +0.7500, back True; 
