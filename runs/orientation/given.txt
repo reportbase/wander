@@ -1,0 +1,13 @@
+1. Inside n members, a pair's orientation is set by the members outside it, against the whole's handedness.
+   For every turn or mirror of the members (signed permutations), the sense the pair (a, b) is carried to,
+   times the sense of the members outside it, equals the sense of the whole.
+   n = 3: 48 of 48
+   n = 4: 384 of 384
+   n = 5: 3840 of 3840
+   So with three members the axis carries which way the pair runs (R1738), and the whole's handedness is the
+   one thing left; it is kept by every turn and turned round by every mirror, as the pair's is by itself (R1769).
+
+2. Between two reads only same or opposite is a fact, and only where they share paint.
+   one paint, read twice: same orientations give equal slots: True | opposite give j and K-1-j: True
+   two paints, nothing shared: the second read the other way round, its paint mirrored, leaves the same pair of records: True
+   so with no paint in common nothing tells whether the two reads face the same way
