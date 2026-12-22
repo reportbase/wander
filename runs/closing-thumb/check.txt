@@ -28,3 +28,12 @@
    two and two counted, a member of one against a member of the other: 0.413 1.001 2.416
    each system one member, whole against whole: 0.414 1.002 2.414  inside one: 0.415 1.001 2.417
    each system one member, a member inside one against a member inside the other: 0.306 1.003 3.269
+5. FACINGS: swap a and b, and a quarter turn of thumb t is one of thumb 1/t (run the other way)
+   2,000 thumbs, wrong 0 ; so unchanged by the swap only where t = 1/t, t = 1
+6. PACKAGING: four members as (a, b) and (c, d)
+   whole against whole where b/a is 0 to 0.5: 0.576 1.000 1.733
+   whole against whole where b/a is 0.5 to 2: 0.578 1.004 1.740
+   whole against whole where b/a is 2 to inf: 0.577 0.997 1.726
+   the four members rebuilt from the three shares, worst miss 5.6e-16
+   a against (b, c), the members inside counted: 0.882 1.732 3.868  greatest a, b, c: 0.333 0.333 0.334
+   a against (b, c), the package counted as one: 0.416 1.002 2.418  greatest a, b, c: 0.534 0.234 0.233

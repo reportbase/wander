@@ -99,3 +99,27 @@ print('   two and two counted, a member of one against a member of the other:', 
 a = [pi / 2 * rng.random(M) for _ in range(3)]
 print('   each system one member, whole against whole:', q(np.tan(a[0])), ' inside one:', q(np.tan(a[1])))
 print('   each system one member, a member inside one against a member inside the other:', q(np.tan(a[0]) * np.cos(a[2]) / np.cos(a[1])))
+
+print('5. FACINGS: swap a and b, and a quarter turn of thumb t is one of thumb 1/t (run the other way)')
+P = ((F(0), F(1)), (F(1), F(0)))
+bad = 0
+for _ in range(2000):
+    t = F(rnd.randint(1, 60), rnd.randint(1, 60))
+    bad += mul(P, mul(turn(2, 0, 1, t, 1 / t), P)) != turn(2, 0, 1, -1 / t, -t)
+print('   2,000 thumbs, wrong', bad, '; so unchanged by the swap only where t = 1/t, t = 1')
+
+print('6. PACKAGING: four members as (a, b) and (c, d)')
+X = np.abs(X)
+X /= np.sqrt((X ** 2).sum(0))
+p, r = np.hypot(X[0], X[1]), np.hypot(X[2], X[3])
+o, i, j = r / p, X[1] / X[0], X[3] / X[2]
+for lo, hi in ((0, .5), (.5, 2), (2, np.inf)):
+    print(f'   whole against whole where b/a is {lo} to {hi}:', q(o[(i > lo) & (i < hi)]))
+c = 1 / np.sqrt(1 + o * o)
+back = np.array([c / np.sqrt(1 + i * i), c * i / np.sqrt(1 + i * i), c * o / np.sqrt(1 + j * j), c * o * j / np.sqrt(1 + j * j)])
+print(f'   the four members rebuilt from the three shares, worst miss {np.abs(back - X).max():.1e}')
+Y = np.abs(rng.standard_normal((3, M)))
+print('   a against (b, c), the members inside counted:', q(np.hypot(Y[1], Y[2]) / Y[0]), ' greatest a, b, c:', *(f'{(Y.argmax(0) == k).mean():.3f}' for k in range(3)))
+t, u = (pi / 2 * rng.random(M) for _ in range(2))
+Z = np.array([np.cos(t), np.sin(t) * np.cos(u), np.sin(t) * np.sin(u)])
+print('   a against (b, c), the package counted as one:', q(np.tan(t)), ' greatest a, b, c:', *(f'{(Z.argmax(0) == k).mean():.3f}' for k in range(3)))

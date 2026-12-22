@@ -6,7 +6,7 @@ parameter"; "its a complete mechanism, alll to do is add relations and the numbe
 "what if a relation space was a complete system and it was a relation to another system. fractal like"; then "yes, add
 it to Part I and save the check". Exact mathematics, with one part drawn; checked by `runs/closing-thumb/check.py`
 (output beside it). No run on data (R1698). The thumb was ruled after,
-R1760; the count and a system as a member are not ruled.
+R1760 and R1761; the count and packaging are not ruled.
 
 ## In short
 
@@ -32,7 +32,7 @@ the same both ways, a to t b and b to −t a: it closes only at t = 1.)
 
 What is not settled:
 
-- That the members share a thumb is put in. Thumbs 2, 3 and 1/6 close as well: the same sphere with each member told in
+- That the members share a thumb is not had from closing (it is had from facings, below). Thumbs 2, 3 and 1/6 close as well: the same sphere with each member told in
   a unit of its own.
 - The size. A thumb as a ratio is settled; as a length it is not, and directions never see it.
 
@@ -73,3 +73,25 @@ gives shapes the count does not: a ring whose every place is a ring is a torus.
 All the pieces: the free scale of a Cauchy; matrices whose loops must multiply to 1 (a loop of exchange rates); the
 cube's turns; the spheres' areas; the F law for sizes of groups; the torus. Whether the assembly has been put so was
 not searched.
+
+## Facings force it
+
+Added the same day (Tom: "it's forced by facings"; R1761). A facing is full or empty and has no unit, so nothing in it
+could count one of a as two of b. And no facing is preferred (R1739): swap a and b and the relation space is the same,
+while a quarter turn of thumb t has become one of thumb 1/t (2,000 in fractions). Only t = 1 is unchanged. That needs no
+loop, and closing agrees with it. It rests on no facing being preferred, which is partly true by definition.
+
+## Packaging
+
+Added the same day (Tom: "then the multiple relation spaces are packagef as a single relation"). It takes further the
+section "A system as a member" above.
+
+- n members, packaged down to pairs, are n − 1 relations of two. Four members as (a, b) and (c, d) come back from the
+  three shares, to rounding, in a million draws; by hand it is the nesting of spherical coordinates.
+- The outer share is the same whatever the inner one is (quarters 0.58 and 1.73 in each of three ranges of b/a).
+- A package needs no direction of its own to be a member, only to be full or empty relative to the other.
+- a against the package of b and c: with the members inside counted, the middle is 1.73 and each member is the greatest
+  a third of the time. With the package counted as one, the middle is 1 and a is the greatest 53% of the time, b and c
+  23% each. So counting it as one adds an order, who is with whom, which the round sphere does not have.
+
+Open: what decides which are packaged together, and whether a package counts as one.

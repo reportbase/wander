@@ -410,3 +410,6 @@ which stays open. "The record" is marked provisional (R1713). A slot kept is one
 relation space as a member of another, the last marked a supposition (Tom: "notice how the thumb is no longer a free
 parameter"; "yes, add it to Part I and save the check"; `plans/closing-thumb.md`). No ruling recorded.*
 *22 December 2026: R1760 recorded, and tagged in "Joining fixes the thumb" in §2 (Tom: "yes").*
+*22 December 2026: R1761 recorded in §2, "Joining fixes the thumb", where the shared thumb had been said to be put in;
+and "Packaging" takes the place of "A relation space as a member" there (Tom: "it's forced by facings"; "yes, refine
+R1760 and add packaging to Part I").*

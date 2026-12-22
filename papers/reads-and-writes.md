@@ -496,27 +496,44 @@ time and the turns never close. So two of the thumbs fix the third, which is §1
 if the three are one thumb, t³ = 1, and it is 1: one of each member counts as one of every other, and the three pairs'
 nexuses meet at a = b = c (R1760). Thumbs of 1.01 each do not close.
 
-That the members share a thumb is put in. Thumbs of 2, 3 and 1/6 close too, the same relation space with each member
-told in a unit of its own. And what is settled is a ratio: as a length the thumb stays free, and no direction sees it.
-Checked in fractions (`plans/closing-thumb.md`, `runs/closing-thumb/check.py`).
+Closing alone does not make it 1: thumbs of 2, 3 and 1/6 close too, the same relation space with each member told in a
+unit of its own. *Facings do* (R1761). A member is a facing, full or empty and no more, so it has no unit in which one
+of a could count as two of b. And none is preferred (§5, "The pair"): name a as b and b as a and the relation space is
+the same, while a thumb of t has become 1/t, and the one thumb that is its own inverse is 1. So what closing
+leaves free in a pair, facings have settled, and where three close they agree. It rests on no facing being preferred, which is partly true
+by definition. Amounts are what move the thumb: put loads on a and b and it goes to where they are level (§5a). So
+facings fix it, which is the stage, and what is laid on them moves it, which is the paint. And what is fixed is a
+ratio; the thumb as a length stays free, and no direction sees it. Checked in fractions (`plans/closing-thumb.md`,
+`runs/closing-thumb/check.py`).
 
 *The count makes the shape.* With the members alike and joined whole, each pointing either way, all that is left to
 choose is how many there are. One member is two opposite points; two are the circle, four pieces; three are the sphere,
 eight; four are the sphere one dimension up, sixteen. The pair's read is the same in every one of them. These are the
 double vantage's shapes, held whole, and only the round ones; and nothing here says why a read would have three.
 
-*A relation space as a member.* Suppose two whole relation spaces are tied, so that they are a relation and not two
-amounts (§1). If each counts as one member, whole stands to whole as a stands to b: the same Cauchy, the nexus where
-the two are equal, and the same again a level up, without end. That goes outward as the cycle goes inward, where a slot
-kept is laid out as a whole relation space (§5), and it gives shapes the count does not: a ring whose every place is a
-ring is a torus. If instead the members inside are counted, the levels run together, two and two are four, and whole
-against whole is no longer the Cauchy: it narrows about the nexus as the two grow, half of all shares from 0.58 to 1.73
-for two against two and from 0.92 to 1.09 for sixty-four against sixty-four. Large things told so look settled against
-each other, which is averaging. What would tie two systems, or make one count as a single member, is not known (R1671).
-This passage is a supposition and not a finding.
+*Packaging.* Some of the members can be taken together and stand as one. Package four members as a with b and c with d,
+and there are three relations of two: a to b, c to d, and the one package to the other. Nothing is lost: from the
+three shares every member comes back. And the outer share is the same whatever the inner ones are. Any number of members
+can be packaged so, down to pairs, and n members always make n − 1 relations of two, one for the circle and two for the
+sphere. So every relation space is one kind of thing, a relation of two, nested. A package need not point anywhere to
+be a member. It has only to be full or empty relative to the other, which is what a facing is.
 
-The pieces of all three are classical (loops that must multiply to 1, as exchange rates do; the cube's turns; the
-spheres' areas; the F law); the assembly was not searched.
+How a package counts is a choice, and it shows. *Its members counted*, the levels run together: a against the package
+of b and c has its middle at 1.73 and not 1, each of the three is the greatest a third of the time, and joined whole
+they are the round sphere. Whole against whole then narrows about the nexus as the packages grow, half of all shares
+from 0.58 to 1.73 for two against two and from 0.92 to 1.09 for sixty-four against sixty-four; large things told so
+look settled against each other, which is averaging. *The package counted as one*, it is a facing like any other: its
+thumb is 1, whole stands to whole as a stands to b, and the Cauchy is the same at every level, without end. Then a is
+the greatest 53% of the time and b and c 23% each, so the members are no longer alike, and who was packaged with whom
+has been added. The round sphere has no such order in it. Packages of one inside another go outward as the cycle goes
+inward, where a slot kept is laid out as a whole relation space (§5), and they give shapes the count does not: a ring
+whose every place is a ring is a torus.
+
+What decides which relations are packaged together, and whether a package counts as one, is not known. It is the open
+question of how things aggregate (R1671), and two finished systems with nothing tying them are still two amounts (§1).
+
+The pieces are classical (loops that must multiply to 1, as exchange rates do; the cube's turns; the spheres' areas;
+nested spherical coordinates; the F law); the assembly was not searched.
 
 ## 3. The read
 
