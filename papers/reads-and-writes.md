@@ -220,6 +220,9 @@ weight, the ring the circle folded by the quarter turn, the densities 2 and 1 th
 *22 December 2026, R1736: §5 says the join is the horizon and home at once, the horizon reached in pairs and approached
 only in slopes (Tom: "Yes").*
 
+*22 December 2026, R1737: §5 gains the three-member closing: by turns only about one member, three places unmoved (Tom:
+"Record the ruling").*
+
 ---
 
 ## Opening
@@ -995,6 +998,16 @@ closed the ring names them. Whether the horizon is reached is the chart's: in sl
 a slope; in pairs it is (0, b), and K equal steps of the turn land on it exactly, the denominator 1 − st becoming zero
 and nothing more. On the circle past all b comes a = −b, the next facing; on the ring past the horizon is home, and the
 facing meets itself.
+
+With three members the closing is not a ring (R1737). The octant a, b, c ≥ 0, total π/2, is laid once over the sphere
+by exactly three groups of eight of the cube's turns, each built on the quarter turns about one member: turns close the
+three only about an axis. Closed about c, the quarter turn joins all a to all b and the a–c edge to the b–c edge, which
+is the pair's ring made as for two, and a half turn folds the a–b edge at the pair's nexus. Three places stay unmoved:
+all c by four turns, the pair's join and the pair's nexus by two each. No closure of a sphere by turns leaves every
+place moved, as the ring's does, since every turn keeps its axis (Euler). The eighth turn about c, s ⊕ 1 on the pair,
+swaps the pair's join and nexus and keeps the closure, so the stage tells the axis from them and not the two apart, as
+for two members; the triple nexus a = b = c is an ordinary place on the closed stage. Whether the axis is what is
+faced, depth, is not ruled.
 
 **What crosses the join.** The join is where going round is registered. A step across it is one whole turn; the whole
 numbers that count turns are the ring's own (classically the circle's winding number; Poincaré 1895); and anything

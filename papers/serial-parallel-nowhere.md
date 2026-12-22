@@ -9867,6 +9867,30 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     has it for odd K.
   - **Carried out.** CLAUDE.md a line, R1735's open point closed; *Reads and Writes* §5 ("The join") and a header line;
     `plans/stage-at-a-prime.md` §8; `docs/files.md`. No new number (R1698).
+- **R1737** (22 Dec 2026; Tom: "Three members"; "Record the ruling"). With three members the relation space closes by
+  turns only about one member, and three places stay unmoved. Refines R1735, R1721, R1704, R1733.
+  - **The ruling.** The octant a, b, c ≥ 0 (total π/2) is laid once over the sphere by exactly three groups of eight of
+    the cube's 24 turns, each built on the quarter turns about one member's axis. Closed about c: the quarter turn
+    joins all a to all b and the a–c edge to the b–c edge (the pair's ring, made as for two members); a half turn folds
+    the a–b edge at the pair's nexus. Unmoved: all c by four turns, the pair's join (all a ≡ all b) and the pair's
+    nexus (a = b, c = 0) by two each; S²/D₄, cone points 4, 2, 2, area π/2. The eighth turn about c, s ⊕ 1 on the pair,
+    maps the closure onto itself and swaps the pair's join and nexus (R1735), so the stage tells the axis from them but
+    not the two apart. The triple nexus a = b = c is an ordinary place on the closed stage.
+  - **Against two members.** The ring is the circle folded by the quarter turns with no place left unmoved; no closure
+    of the sphere by turns leaves every place moved (Euler: every turn keeps its axis), and a triangle's three edges
+    cannot be paired into a closed surface. Mirrors (sign changes) leave the open triangle, as apex.html's open loop
+    bounces; the sphere held whole, eight octants, is the double vantage's.
+  - **Wording.** Say "closed about c", naming the axis; never that three members close into a ring.
+  - **Answers.** R1721's open point, what the join is with two directions across.
+  - **Checked.** The 24 signed permutation matrices of determinant 1, every subgroup of order 8 found from pairs of
+    generators (three, each a dihedral group about a coordinate axis), each octant hit once by each; stabilizers
+    counted at the corners, the pair nexus, a = c, a = b = c and an edge place; the eighth turn about c conjugating the
+    group onto itself; 3,000 random directions each with exactly one image in the octant (scratch).
+  - **Not ruled.** That the axis is depth or what is faced (R1721); whether a read closes three members at all, or only
+    its pairs (R1721's cycle is a pair's). Classical pieces (Euler's rotation theorem, Klein's finite groups, the
+    orbifold S²/D₄), the assembly ours. No new number (R1698).
+  - **Carried out.** CLAUDE.md a line, R1721's open point pointed here; *Reads and Writes* §5 and a header line;
+    `plans/stage-at-a-prime.md` §8; `docs/files.md`.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -12118,6 +12142,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1736 recorded** (22 Dec 2026; Tom: "Yes"). The join is the horizon and home at once, K slots on the ring having K
   edges; the horizon is approached in slopes and reached in pairs, (0, b) after K equal steps. CLAUDE.md, *Reads and
   Writes* §5, plans §8. No new number (R1698).
+- **R1737 recorded** (22 Dec 2026; Tom: "Record the ruling"). Three members close by turns only about one member: three
+  groups of eight of the cube's turns, each about an axis; unmoved all c (four turns), the pair's join and nexus (two
+  each); the triple nexus ordinary. CLAUDE.md, *Reads and Writes* §5, plans §8. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
