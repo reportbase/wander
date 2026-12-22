@@ -1,0 +1,15 @@
+1. ALONG ONE LINE, the rest left free
+   the antiderivative holds: True
+   the whole line gives 2/(s**2 + 1) , the Cauchy, its middle 1
+   the same along every line, the density unmoved by a roll: True
+2. ALL TAKEN TOGETHER, the hemisphere
+   share within r: 1 - 1/sqrt(r**2 + 1) ; it is r dr/(1+r^2)^(3/2): True
+   its middle: [sqrt(3)]
+3. AVERAGED ROUND THE RING INSTEAD, one read a direction, evenly
+   middle [1] ; density by area over the hemisphere's, at r -> 0: oo
+4. DRAWS, two million directions, evenly over the hemisphere in front
+   the read at   0 round the ring: middle 1.0017
+   the read at  30 round the ring: middle 1.0021
+   the read at  77 round the ring: middle 0.9999
+   the read at 140 round the ring: middle 1.0011
+   the hemisphere: middle 1.7341

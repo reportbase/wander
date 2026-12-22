@@ -468,3 +468,7 @@ not what gives it.*
 *22 December 2026: R1771 recorded (Tom: "work on where the orientation was given"; "yes"). §5 has "Where it was given"
 after "The orientation is carried, never made"; §2, §7 and the Closing's open questions now say that a read's
 orientation by itself is no fact and that what is given is how orientations stand to each other.*
+*22 December 2026: R1772 recorded (Tom: "yes"). A read in space is one relation, home and one place across; the
+hemisphere's density is the reads toward every place across, taken together. §10's "How this stands to §2" says so in
+place of "not ruled", with what "together" means; §2, §5, §7 and "What the read alone holds" follow. Where §10 said
+one read gives a direction in space, it is one pivot, a direction taking two reads.*

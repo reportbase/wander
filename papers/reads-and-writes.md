@@ -481,8 +481,9 @@ that a record is kept, why a draw lands where it does, or that anything in the p
 listed as known; the derivation from the thumb was searched for and not found stated (`plans/far-end-twice.md`).
 
 **More facings: the shape held whole.** The number of facings shows only when every place across from home is added up
-at once: the middle is then not at 1 but at 1.73 with three facings, 2.26 with four and 6.35 with twenty. That is the
-shape held whole, the dual vantage's, and what follows is about it.
+at once: the middle is then not at 1 but at 1.73 with three facings, 2.26 with four and 6.35 with twenty. So it is in
+all the reads from one home taken together, and in none of them (§10; R1772). What it is the number of is the shape
+held whole, the dual vantage's, and what follows is about that.
 
 **The shape, member by member.** Build a relation space one member at a time. One thing full or empty by itself is one
 freedom, a share from 0 to 1, the quarter turn, π/2 in the share's angle. A second adds a partner and no freedom, the
@@ -1223,18 +1224,20 @@ composed with itself has an even share about its direction: Rains 2003), the rea
 were searched for and not found stated.
 
 **What the vantage has.** One hemisphere faced has a home and a horizon: the direction faced and the one across it.
-They are anchored, neither had without the other, and different (R1689); and with no size there is nothing of them but
-how they stand, from all a to all b. That is a relation space, the one identified, a and b. So the single vantage,
-forced, has everything a relation space needs: it has one, and is not one (R1642). With no size the exchange leaves
-the nexus unmoved (§2). The capacity gives the rest: K places closed into a ring by the join, and the need of a map
-for K equal shares. The ring is joined through the horizon, so neither end is kept fixed; and of the ways a and b
-recombine linearly only the turn does that and is densest at its centre (adding fixes one end, scaling two, and moving
-a share from one bucket to the other fixes neither but has no peak; §3), so the map the ring lies evenly on is the
-Cauchy. The capacity to read and the single vantage are then all the read's geometry needs, with two premises named:
-that no facing is preferred, which puts the thumb at 1 (§2; R1761, R1763), and that a and b recombine linearly (R1686,
-R1719), which comes out for three members, and for a pair that is the same with or without a third (§2; R1741, R1742).
-Geometry held whole, with sizes, the circle and π, takes one thing more, the declaration B = A (§6). That is the thumb
-once more, carried from read to read, and what is declared of it is that its 1 is a length (R1631, R1766).
+(In space a whole ring of directions lies across, and home with each is a read of its own; §10, R1772. What is said
+here is said of each.) They are anchored, neither had without the other, and different (R1689); and with no size there
+is nothing of them but how they stand, from all a to all b. That is a relation space, the one identified, a and b. So
+the single vantage, forced, has everything a relation space needs: it has one, and is not one (R1642). With no size
+the exchange leaves the nexus unmoved (§2). The capacity gives the rest: K places closed into a ring by the join, and
+the need of a map for K equal shares. The ring is joined through the horizon, so neither end is kept fixed; and of the
+ways a and b recombine linearly only the turn does that and is densest at its centre (adding fixes one end, scaling
+two, and moving a share from one bucket to the other fixes neither but has no peak; §3), so the map the ring lies
+evenly on is the Cauchy. The capacity to read and the single vantage are then all the read's geometry needs, with two
+premises named: that no facing is preferred, which puts the thumb at 1 (§2; R1761, R1763), and that a and b recombine
+linearly (R1686, R1719), which comes out for three members, and for a pair that is the same with or without a third
+(§2; R1741, R1742). Geometry held whole, with sizes, the circle and π, takes one thing more, the declaration B = A
+(§6). That is the thumb once more, carried from read to read, and what is declared of it is that its 1 is a length
+(R1631, R1766).
 
 **From the single vantage.** The ring, the remainder held, the ties and the map can be set in one chain, each step
 marked for what it stands on.
@@ -1741,11 +1744,12 @@ write, and by §4's wording it is one only where something in the world keeps it
 provisional (R1713).
 
 **The orientation gives home.** From the pivot alone every direction is alike, so which direction is all a takes one
-thing more: the direction faced, the **orientation** (R1624, R1744). Home is the direction faced and the horizon the one
-square across it. The orientation is not a facing. A facing is a member, a or b (R1733), and it measures a quarter turn
-when it stands alone; the orientation says which of them is home. In the plane that settles the pair, since only one
-line lies square to home. In space it does not, since a whole ring of directions does (§10). Nothing in a cycle gives
-the orientation or changes it, and by itself it is no fact: only how it stands to another is (§5; R1770, R1771).
+thing more: the direction faced, the **orientation** (R1624, R1744). Home is the direction faced and the horizon the
+one square across it. The orientation is not a facing. A facing is a member, a or b (R1733), and it measures a quarter
+turn when it stands alone; the orientation says which of them is home. In the plane that settles the pair, since only
+one line lies square to home. In space it does not, since a whole ring of directions does, and home with each of them
+is a read (§10; R1772). Nothing in a cycle gives the orientation or changes it, and by itself it is no fact: only how
+it stands to another is (§5; R1770, R1771).
 
 **a and b as directions.** Picking sets the hypotenuse, not a leg (R1170). The legs are the thumb's shares, with the
 premise that they have one extent (R1159), which is the facings' one for one made a length, B = A (§6; R1766): in the
@@ -2097,24 +2101,34 @@ says that the 1 is one length every way (R1766); the right angle is unmoved by s
 map gives an elliptical Cauchy, the standpoint 5 numbers in space against the plane's m + iγ.
 
 **The wedge is the dual vantage's; one vantage has the hemisphere's density.** The wedge with its faces and edges is
-drawn whole from outside. One vantage has the density over every direction in front out to the horizon, densest where
-it points; pointed down the diagonal [1 : 1 : 1], every pair is at its corner.
+drawn whole from outside. One vantage has, in its reads taken together, the density over every direction in front out
+to the horizon, densest where it points; pointed down the diagonal [1 : 1 : 1], every pair is at its corner.
 
-*How this stands to §2.* From home toward any one place across, a read is one relation with its middle at 1, however
-many facings there are (R1764). The hemisphere's density is every such place taken at once, and its middle stands at
-√3 thumbs from the centre, the 1.73 by which three facings show. So the number is in the hemisphere and not in the
-relation. Whether the hemisphere is one read, or the reads toward every place across taken together, is not ruled.
+*How this stands to §2* (R1772). From home toward any one place across, a read is one relation with its middle at 1,
+however many facings there are (R1764). In space a whole ring of places lies across from one home, so one vantage has
+a ring of reads, and the hemisphere's density is all of them taken together. Read along any one line across, with the
+rest left free, it is 2/(1 + s²), the Cauchy; and what it is along every line settles what it is, with no other
+density possible (classical: Cramér and Wold 1936). Its middle is at √3, the 1.73 by which three facings show, and the
+reads' are all at 1. So the number is in the reads together and in no one of them.
+
+Together does not mean averaged. Averaged evenly round the ring the reads keep their middle at 1, and the weight piles
+up at home without end. Taken together they are the one density that gives every one of them. Two of them place a
+direction, the two thumbs crossed, above; it takes them all to give the weight.
+
+One vantage, then, has many reads at once in space, and in the plane it has two, one to each side of home (R1624). How
+one capacity K is shared among them is not ruled. **Checked** in symbols and with two million draws
+(`runs/space-read/check.py`).
 
 A screen of half-width slope 1.2 on a 16:9 window takes about 1.78 of the 2π in front, some 28% of directions and
 weight; no flat screen reaches the horizon (`sky-city.html`). An equal-area disc reads as a ball and gives the read a
 false shape. In a cube of dots read from one of them (`heat-cube.html`, 12 a side), 436 lie nearer than one thumb and
 1,291 farther, each field holding half the weight; the box closes, the density map is open.
 
-**The sphere without B, and the cone of one read.** A, B and C held as amounts make the dual vantage's sphere. With B
-unknown two things go: the sign (the sphere folds onto the projective plane) and the closing (the great circle square
-to the read goes to the horizon). With B known one read is the wedge with its cap; with B unknown it is the **cone**,
-three flat faces open at the pivot, the one shape that scaling about its apex carries onto itself: "the cap was where
-the scale lived".
+**The sphere without B, and the cone of one vantage.** A, B and C held as amounts make the dual vantage's sphere. With
+B unknown two things go: the sign (the sphere folds onto the projective plane) and the closing (the great circle
+square to home goes to the horizon). With B known one vantage's is the wedge with its cap; with B unknown it is the
+**cone**, three flat faces open at the pivot, the one shape that scaling about its apex carries onto itself: "the cap
+was where the scale lived".
 
 Cut one thumb out the cone shows 1/(Ω(1 + s² + s₂²)^(3/2)); cut elsewhere, the same law at another size, which is why
 A only zooms. In the plane, a quarter disc with its arc against a right angle with none.
@@ -2130,7 +2144,7 @@ Free with the pick, with no π: the density, the ratios, the corner halving, the
 takes π: 4πA², and the 1/(2π). **The Cauchy is the single vantage's, given by the pick; the sphere held whole, closed
 and even, is the dual vantage's, inferred with π.**
 
-Without π, by differences: one read gives a direction, two a distance, three a curvature (Menger, curvature² =
+Without π, by differences: one pivot gives a direction, two a distance, three a curvature (Menger, curvature² =
 16·Area²/(a²b²c²), in fractions); a loop of three reads on a surface returns turned by its excess (Girard), whose
 half-slope is a fraction (Van Oosterom–Strackee); summed over the whole, 4π (SCI; `thumb-sphere.html`).
 
@@ -2260,11 +2274,12 @@ Behind the calendar's dial, y = (x − c)/(x + c) with Chebyshev leaves held rat
 at once (DBR, `dial-bridge.html`). **Checked** (`tb_classical.md`, `tb_algebra.md` and `tb_spectral.md`, in the draw
 repository; Merilees 1973, Orszag 1974).
 
-**What the read alone holds: what is rational in its slopes** (RAH). Of the 84 monomials a^p b^q c^r to degree 6, the
-50 of even degree are rational in the slopes and the 34 of odd degree carry √(1 + s₁² + s₂²). The read alone holds the
-50 to 4·10⁻¹³ with no trig and none of the 34 exactly (those with a^p reached as N^(−p), those without a never); both
-hemispheres hold all 84 (6·10⁻¹⁵). Rational in the slopes, even on the sphere, held by the read alone: one class. The
-halving's root marks where the second hemisphere is needed.
+**What the read alone holds: what is rational in its slopes** (RAH). The read alone is here one vantage's reads taken
+together (§10; R1772), against both hemispheres. Of the 84 monomials a^p b^q c^r to degree 6, the 50 of even degree
+are rational in the slopes and the 34 of odd degree carry √(1 + s₁² + s₂²). The read alone holds the 50 to 4·10⁻¹³
+with no trig and none of the 34 exactly (those with a^p reached as N^(−p), those without a never); both hemispheres
+hold all 84 (6·10⁻¹⁵). Rational in the slopes, even on the sphere, held by the read alone: one class. The halving's
+root marks where the second hemisphere is needed.
 
 On measured lists (MSR): WikiText-103's ranks from about 300 to 30,000 are held in ratios with 6 leaves at every
 centre, while its head needs 32 and 16, not ratio content; the San Francisco tide's 12.42 h cycle needs 48 leaves in a
