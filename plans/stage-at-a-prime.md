@@ -1499,6 +1499,11 @@ found from inside by composing until home returns. Counted in scratch on the 348
   so a ring of K slots has K edges. In pairs the horizon is (0, b), reached exactly in K steps (a = 0 for K = 2, 3, 4,
   6, sympy); "approached, never reached" is the slope chart's, s = ∞. On the ring the facing meets itself; "meets the
   next" is the circle's.
+- **Ruled: R1737, three members closed** (22 Dec 2026, Tom: "Record the ruling"). Turns close the octant only about one
+  member (three groups of eight of the cube's turns, each about an axis). About c: the pair a, b joined as a ring, the
+  a–b edge folded at its nexus; unmoved all c (4), the pair's join and nexus (2, 2); the triple nexus ordinary. Unlike
+  the ring, no closure is free (Euler). Open: whether the axis is what is faced, and whether a read closes three
+  members at all.
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
