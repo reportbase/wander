@@ -323,3 +323,7 @@ write does, stay open (R1713).*
 *22 December 2026: what living things do is out of scope (R1747; Tom: "things that life do, like consciousness, ideas
 math, love, those are out of scope. better to not complicate the already very complicated situation."). §4 no longer
 sorts ideas and an AI's output against writes: it says nothing of them. The wording of a write stands.*
+*22 December 2026: what making a write does (R1748; Tom: "work on the kick", then "Record the ruling"). §4 has a new
+passage: it passes something on and makes nothing new. §14 has "Inside the contact": a kick turns closing into
+leaving, one crossing of the join, and the other ball holds what one no longer does. §5 and the open questions follow.
+A pull that bends a path, a record had in part, and what does the keeping in general stay open.*

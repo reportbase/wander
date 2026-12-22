@@ -1,3 +1,5 @@
+*What making a write does, ruled (22 Dec 2026, Tom: "Record the ruling"; R1748).* It passes something on and makes nothing new; in a contact it turns closing into leaving, one crossing of the join. In `papers/reads-and-writes.md` §4 and §14 ("Inside the contact"), §5 and the open questions; `plans/kick.md`, `runs/kick/check.py`.
+
 *What a kick does (22 Dec 2026, Tom: "work on the kick").* `plans/kick.md`, a note after `plans/what-is-a-write.md`, with exact checks in `runs/kick/check.py`: a kick passes on what was there and turns closing into leaving, one crossing of the join; the other ball holds what one no longer does. A candidate, not ruled; the paper is unchanged.
 
 *Out of scope (22 Dec 2026, Tom: "things that life do, like consciousness, ideas math, love, those are out of scope. better to not complicate the already very complicated situation." R1747).* What living things do is out of scope: `papers/reads-and-writes.md` §4 drops the examples from the mind that R1746 brought in, and the wording of a write stands.
