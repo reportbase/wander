@@ -37,9 +37,9 @@ their runs in the physics paper).
 
 A **read** holds a relation space whole: every way a and b can stand, weighted by one law, the Cauchy, in K slots of
 equal weight from all a to all b, whatever is out there (§2, §3). It is one act and leaves one bit, which side of the
-corner. A **write** is a thing: discrete, the slot kept, the bit left, and the record those build (§4). No thing reads,
-and the structure does not come from things; it comes from the relation space. Read and write make a cycle: a bit picked
-names two ends, and two ends are a relation space, the next read (§5).
+**nexus**, the place where a and b are equal. A **write** is a thing: discrete, the slot kept, the bit left, and the
+record those build (§4). No thing reads, and the structure does not come from things; it comes from the relation space.
+Read and write make a cycle: a bit picked names two ends, and two ends are a relation space, the next read (§5).
 
 Two **vantages** arrange the same pieces (§6), and they part where relation space and geometry part, at B = A (R1694).
 The single vantage (the SHV, for single hemispherical vantage) gives the two relations no size and reads how they stand:
@@ -81,7 +81,7 @@ frame, the chord, they add to one,
 
   a + b = 1.
 
-Nothing else is in the definition. Four things follow from it.
+Nothing else is in the definition. What follows from it is taken a point at a time.
 
 *More of a is less of b, by what they are.* a and b are not two of anything. They are the two sides of one relation, so
 a place with more of a is a place with less of b, with no total fixed from outside. Nothing is added or taken away: the
@@ -135,11 +135,11 @@ so, the chord through the pivot (the working note's reading, not ruled).
 (R1684). Its members are facings: the relation space is the set of all possible ways the facings stand relative to each
 other, a facing being one member, full or empty, its quarter turn π/2 when it stands alone (R1733). A thing is a write
 (§4); a write leaves a bit, which of two ends; and two ends named are a relation space, every way they stand, which is
-the next read (R1645, R1679). The premise of the series is this, in its plainest form: what a read holds is a relation
-space; the classical echoes are Leibniz's space as relations, Kant's space given before experience and Rovelli's
-relational quantum mechanics (R1672). What the series adds is that one specific structure follows from two relations
-alone and is the same for every pair. Where a relation space comes from is the single vantage: forced, it has one (§5;
-R1719).
+the next read (R1645, R1679). What the series is about is this, in its plainest form: what a read holds is a relation
+space. It is not a separate premise: the single vantage, forced, has a relation space (§5; R1719). The classical echoes
+are Leibniz's space as relations, Kant's space given before experience and Rovelli's relational quantum mechanics
+(R1672). What the series adds is that one specific structure follows from two relations alone and is the same for every
+pair.
 
 **One relation space, and prior to geometry.** Relation spaces are rare: one has been identified (R1692), and a and b
 are that one (R1724). Whatever two things are anchored to each other, different, and composed by the turn are a and b,
@@ -798,15 +798,24 @@ old nexus becomes an end of the next read. Bits are read over a continuum and wr
 the relation space's and its map's and the read a ring of K places (R1707); the read is not "a continuous bit", since
 "bit" is the record (R1644). Only under the Cauchy is the next read's structure the same again (CBU).
 
-**The ends and infinity.** In the share's chart home has the greatest density and the horizon none, and the horizon is
-where each write's old nexus lands; the exchange swaps them, so which is home is the chart's choice (on the chord both
-ends weigh 1 and the nexus 2). Through the pair a read of capacity K meets infinity, the last slot's far edge, reached
-in K equal steps and met again every cycle (R1648).
+**The ends and infinity.** In the share's chart home has the greatest density and the horizon none, and a write's old
+nexus lands on one of the two, on the horizon when the half next to home is kept and on home when the other is; the
+exchange swaps the two ends, so which is home is the chart's choice (on the chord both ends weigh 1 and the nexus 2). Through
+the pair a read of capacity K meets infinity, the last slot's far edge, reached in K equal steps and met again every
+cycle (R1648).
 
-**The handover.** After a write keeps a slot, the slot is laid over the whole relation space again, with the kept
-half's nexus as the new home: on the focused slot by s ↦ 2s/(1 − s²), on the diffuse by s ↦ ½(s − 1/s), each a
-rational map (R1653). This is the baker's fold: stretch, fold, and the slab is a slab again, even, ready for the next
-(essay 42). The kept slot's bit is recorded; the relation space is renewed.
+**The handover.** After a write keeps a half, that half is laid over the whole relation space again. The focused half,
+from home to the nexus, is laid by s ↦ 2s/(1 − s²): home stays home and the old nexus goes to the horizon. The diffuse
+half, from the nexus to the horizon, is laid by s ↦ ½(s − 1/s): the old nexus becomes home and the horizon stays the
+horizon. Either way the kept half's own middle, √2 − 1 or √2 + 1, is the new nexus. Each is a rational map (R1653), the
+first s ⊕ s and the second (s ⊕ s) ⊕ ∞. This is the baker's fold: stretch, fold, and the slab is a slab again, even,
+ready for the next (essay 42). The kept half's bit is recorded; the relation space is renewed.
+
+**The same on both sides of home.** From here to the end of "Only the Cauchy" the slots are laid on both sides of home,
+from one horizon through home to the other, and a share has a sign that says which side. The one edge of a K = 2 read
+is then home and not the nexus, and s ↦ ½(s − 1/s) lays either half over the whole, its middle becoming home. It is the
+same arithmetic: in each laying the handover doubles a place's weight fraction and drops the whole, so the bits are the
+fraction's binary digits in both (on 2,000 places at K = 128 both gave the same slot).
 
 **One write, two routes: a guarantee.** A write of K slots can be had two ways.
 - **Held whole.** Every two neighbouring spans of equal weight are a fair beam, K − 1 beams in a tree. With the paint
