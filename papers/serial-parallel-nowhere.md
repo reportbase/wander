@@ -12209,6 +12209,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1739 recorded** (22 Dec 2026; Tom: "Record the ruling"). A read's pair is a home, the facing's, and what lies
   across it, a place in the other members' relation space, open with three. The stage prefers neither. What gives a
   read its facing or its across is not known.
+- **§5 put in order** (22 Dec 2026; Tom: "Tidy section 5"). *Reads and Writes* §5 goes in five parts: the cycle, the
+  ring, three members, the single vantage, the cycle run. The day's paragraphs (R1735 to R1739, the sky word) and the
+  ring's earlier ones are rewritten as one account, the repeated classical notes gathered in one paragraph, the two
+  conjectures about the join in another, and the chain set as steps; the rest is moved unchanged. No claim changed and
+  every ruling tag kept but R1734's, corrected by R1735 and so left to this record. No ruling, no new number.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
