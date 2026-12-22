@@ -10,7 +10,7 @@
    is the paper's (Tom, 21 Dec 2026). */
 :root {
   --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
-  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --c: #12924b;
   --display: "Space Grotesk", "Inter", system-ui, sans-serif;
   --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
@@ -44,9 +44,12 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
 @media (max-width: 640px) { .duo { grid-template-columns: 1fr; } h1 { font-size: 25px; } .figure { padding: 10px; } }
 .figure svg { display: block; width: 100%; height: auto; }
 .range { width: 190px; max-width: 100%; height: 34px; margin: 0; accent-color: var(--on); }
-  .duo { display: grid; grid-template-columns: 1.62fr 1fr; gap: inherit; align-items: stretch; }
+  .duo { display: grid; grid-template-columns: 1fr 1fr; gap: inherit; align-items: stretch; }
+  .duo.read { grid-template-columns: 1fr 1.62fr; }
+  .stack { display: grid; gap: inherit; align-content: stretch; min-width: 0; }
+  .stack > .figure { display: grid; align-items: center; }
   .duo > .figure { min-width: 0; margin: 0; display: grid; align-items: center; }
-  @media (max-width: 760px) { .duo { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 760px) { .duo, .duo.read { grid-template-columns: minmax(0, 1fr); } }
 </style>
 </head>
 <body>
@@ -60,17 +63,23 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
     <div class="ctl"><span id="ld">Driven by</span><div class="seg" id="segD" role="group" aria-labelledby="ld"></div></div>
     <div class="ctl"><span id="la" style="text-transform:none">a</span><input class="range" id="a" type="range" min="1" max="9" step="0.05" value="3" aria-labelledby="la" style="accent-color:var(--a)"></div>
     <div class="ctl"><span id="lb" style="text-transform:none">b</span><input class="range" id="b" type="range" min="1" max="9" step="0.05" value="6" aria-labelledby="lb" style="accent-color:var(--b)"></div>
-    <div class="ctl"><span id="lt">Both times</span><div class="seg" id="segT" role="group" aria-labelledby="lt"></div></div>
+    <div class="ctl"><span id="lc" style="text-transform:none">c</span><input class="range" id="c" type="range" min="1" max="9" step="0.05" value="2" aria-labelledby="lc" style="accent-color:var(--c)"></div>
+    <div class="ctl"><span id="lt">All times</span><div class="seg" id="segT" role="group" aria-labelledby="lt"></div></div>
     <div class="ctl"><span id="lk">Slots, K</span><div class="seg" id="segK" role="group" aria-labelledby="lk"></div></div>
     <div class="ctl"><span id="lp">Streams</span><div class="seg" role="group" aria-labelledby="lp"><button type="button" id="bPlay">Let them vary</button></div></div>
   </div>
 
   <div class="duo">
-    <div class="figure"><svg id="plank" role="img" aria-label="A plank lying across a round log, a hung from its left end in blue and b from its right in red. The thumb is where the plank touches the log; gravity rolls it to the gold mark, where the two are level"></svg></div>
-    <div class="figure"><svg id="ring" role="img" aria-label="The read, counted in the thumb: a ring of K even slots from all a round to all b, the thumb always half way round, the density a line outside it. The ring stands still and the places move through it as the thumb is driven"></svg></div>
+    <div class="figure"><svg id="plank" role="img"></svg></div>
+    <div class="figure"><svg id="third" role="img"></svg></div>
   </div>
-  <div class="figure"><svg id="pull" role="img" aria-label="The two pulls about the thumb, one bar and one divider: the plank rolls until the divider stands on the middle"></svg></div>
-  <div class="figure"><svg id="trace" role="img" aria-label="The plank laid flat, all a to all b, with the thumb on it, and under it where the thumb and the level place have been, the newest at the top"></svg></div>
+  <div class="duo read">
+    <div class="figure"><svg id="ring" role="img" aria-label="The read, counted in the first thumb: a ring of K even slots from all a round to all b, the thumb always half way round, the density a line outside it. The green dot is where the third stream's thumb falls on it, with its slot marked in green inside"></svg></div>
+    <div class="stack">
+      <div class="figure"><svg id="pull" role="img" aria-label="The pulls of a and b about the first thumb, one bar and one divider: the plank rolls until the divider stands on the middle"></svg></div>
+      <div class="figure"><svg id="trace" role="img" aria-label="The first plank laid flat, all a to all b, with the thumb on it, and under it where the thumb, the level place and the third stream's thumb have been, the newest at the top"></svg></div>
+    </div>
+  </div>
 </main>
 
 <script src="divider.js"></script>
@@ -89,10 +98,17 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   // (runs/read-alone/plank.py, in symbols).  It rests where S = 0, which is at b's share of the plank from a's end, exactly,
   // and every term has the loads once, so both ten times as large is the same motion.  The plank is thin and has no weight.
   var L = 250, R = 420, G = 1350, K = 2.6, DT = 1 / 480, W = 700, TAU = 2 * Math.PI;
-  var state = { a: 3, b: 6, times: 1, K: 8, drive: 'plank', c: 0, v: 0, vary: false, t: 0 }, past = [];
+  // ── A THIRD STREAM (Tom, the same day: "yes, do both.   than add a third stream"; R1758).  By itself the mechanism says
+  // nothing of a and b: the thumb is half way round whatever they are.  It is for reading other things against them.  So z,
+  // the third stream (c on the page and in the paper), is set against a on a plank of its own, with a thumb of its own, and
+  // the place that thumb stands at is looked for on the first thumb's ring.  At rest that is the slot of (z/a)/(b/a) = z/b:
+  // a moves both thumbs and drops out, b moves z to another slot, and all three ten times as large change nothing.
+  // A body is one thumb: c where it is, v its rate, and its far load by name; both are driven by the one step below.
+  var state = { a: 3, b: 6, z: 2, times: 1, K: 8, drive: 'plank', c: 0, v: 0, far: 'b', vary: false, t: 0 }, past = [];
+  var third = { c: 0, v: 0, far: 'z' }; state.q = third;
   var $ = function (id) { return document.getElementById(id); }, f1 = function (x) { return x.toFixed(1); };
   var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function level() { return L * (state.b - state.a) / (state.a + state.b); }
+  function level(q) { var far = state[(q || state).far]; return L * (far - state.a) / (state.a + far); }
   // ── THE OTHER DRIVER: TWO GASES IN A TUBE (Tom, the same day: "this assembly seems like a mechanism, just plug in a and
   // b", then "yes, make the tube demo"; R1756).  A sealed tube with a wall that slides, a on its left and b on its right, at
   // one temperature.  Each pushes as its amount over its room, the harder push moves the wall, and it rests where the pushes
@@ -101,36 +117,38 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   // drivers, and nothing else on the page asks which.  The wall has a weight of its own here, so more gas gets it there
   // sooner; where it rests is the same.
   var PUSH = 0.4, DRAG = 3.2;
-  function wall() { return (1 - state.c / L) / 2; }
-  function slide(dt) { var x = wall(), v = -state.v / (2 * L), k = PUSH * state.times;
-    v += (k * (state.a / x - state.b / (1 - x)) - DRAG * v) * dt; state.v = -2 * L * v; state.c += state.v * dt;
-    if (Math.abs(state.c) > 0.98 * L) { state.c = Math.sign(state.c) * 0.98 * L; state.v = 0; } }
-  // one small step of the plank, in c = R*th and its rate
-  function step(dt) {
-    if (state.drive === 'tube') { slide(dt); return; }
-    var a = state.a * state.times, b = state.b * state.times, c = state.c, w = state.v / R, l = -L - c, r = L - c;
+  function wall(q) { return (1 - (q || state).c / L) / 2; }
+  function stop(q) { if (Math.abs(q.c) > 0.98 * L) { q.c = Math.sign(q.c) * 0.98 * L; q.v = 0; } }
+  function slide(q, dt) { var x = wall(q), v = -q.v / (2 * L), k = PUSH * state.times;
+    v += (k * (state.a / x - state[q.far] / (1 - x)) - DRAG * v) * dt; q.v = -2 * L * v; q.c += q.v * dt; stop(q); }
+  // one small step of a plank, in c = R*th and its rate
+  function roll(q, dt) {
+    var a = state.a * state.times, b = state[q.far] * state.times, c = q.c, w = q.v / R, l = -L - c, r = L - c;
     var acc = (a * l + b * r) * (G * Math.cos(c / R) + R * w * w) / (a * l * l + b * r * r) - K * w;
-    state.v += R * acc * dt; state.c += state.v * dt;
-    if (Math.abs(state.c) > 0.98 * L) { state.c = Math.sign(state.c) * 0.98 * L; state.v = 0; } }
-  function resting() { return Math.abs(state.c - level()) < 0.05 && Math.abs(state.v) < 0.05; }
+    q.v += R * acc * dt; q.c += q.v * dt; stop(q); }
+  function step(dt) { var f = state.drive === 'tube' ? slide : roll; f(state, dt); f(third, dt); }
+  function resting() { return [state, third].every(function (q) { return Math.abs(q.c - level(q)) < 0.05 && Math.abs(q.v) < 0.05; }); }
+  // a green pin, the third thumb's place, wherever the first pair's relation space is drawn
+  function pin(p, q) { return '<path d="M' + f1(p[0]) + ' ' + f1(p[1]) + 'L' + f1(q[0]) + ' ' + f1(q[1]) + '" stroke="var(--c)" stroke-width="4" stroke-linecap="round"/><circle cx="' + f1(q[0]) + '" cy="' + f1(q[1]) + '" r="8" fill="var(--c)" stroke="var(--panel)" stroke-width="2"/>'; }
 
-  function plank() {
-    var H = 420, ox = W / 2, oy = 226, th = state.c / R, cs = Math.cos(th), sn = Math.sin(th), o = [];
+  function plank(q0, id) {
+    var first = q0 === state, far = first ? '--b' : '--c', H = 420, ox = W / 2, oy = 226, th = q0.c / R, cs = Math.cos(th), sn = Math.sin(th), o = [];
     // a place u of the plank, lifted h off its face
-    var at = function (u, h) { h = h || 0; return [ox + R * sn + (u - state.c) * cs + h * sn, oy + R - R * cs + (u - state.c) * sn - h * cs]; };
+    var at = function (u, h) { h = h || 0; return [ox + R * sn + (u - q0.c) * cs + h * sn, oy + R - R * cs + (u - q0.c) * sn - h * cs]; };
     var P = function (p) { return f1(p[0]) + ' ' + f1(p[1]); };
     o.push('<circle cx="' + ox + '" cy="' + (oy + R) + '" r="' + R + '" fill="var(--faint)" stroke="var(--line)" stroke-width="2"/>');
     // the plank: a's share of each place under the cut and b's over it, as every relation space here is drawn
-    o.push('<path d="M' + P(at(-L)) + 'L' + P(at(L)) + 'L' + P(at(L, 16)) + 'L' + P(at(-L, 16)) + 'Z" fill="var(--b)"/><path d="M' + P(at(-L)) + 'L' + P(at(L)) + 'L' + P(at(-L, 16)) + 'Z" fill="var(--a)"/>');
-    [[-L, state.a, '--a'], [L, state.b, '--b']].forEach(function (q) { var p = at(q[0]), r = 4.6 * Math.sqrt(q[1] * state.times);
+    o.push('<path d="M' + P(at(-L)) + 'L' + P(at(L)) + 'L' + P(at(L, 16)) + 'L' + P(at(-L, 16)) + 'Z" fill="var(' + far + ')"/><path d="M' + P(at(-L)) + 'L' + P(at(L)) + 'L' + P(at(-L, 16)) + 'Z" fill="var(--a)"/>');
+    [[-L, state.a, '--a'], [L, state[q0.far], far]].forEach(function (q) { var p = at(q[0]), r = 4.6 * Math.sqrt(q[1] * state.times);
       o.push('<path d="M' + P(p) + 'V' + f1(p[1] + 26) + '" stroke="var(--fg)" stroke-width="2"/><circle cx="' + f1(p[0]) + '" cy="' + f1(p[1] + 26 + r) + '" r="' + f1(r) + '" fill="var(' + q[2] + ')"/>'); });
     // the read's K slots, where their edges fall on the plank: they go with the thumb, half the slots on each side of it
-    edges().forEach(function (q) { var u = L * (2 * q - 1); o.push('<path d="M' + P(at(u, 18)) + 'L' + P(at(u, 28)) + '" stroke="var(--fg)" stroke-width="2"/>'); });
+    if (first) edges().forEach(function (q) { var u = L * (2 * q - 1); o.push('<path d="M' + P(at(u, 18)) + 'L' + P(at(u, 28)) + '" stroke="var(--fg)" stroke-width="2"/>'); });
     // where the two are level, on the plank; and the thumb, where it touches
-    var n = at(level(), 8), T = at(state.c, 0);
-    o.push('<path d="M' + P(at(state.c, 34)) + 'L' + P(T) + '" stroke="var(--fg)" stroke-width="3" stroke-linecap="round"/>' + DIVIDER.nexus(n[0], n[1], 9));
+    var n = at(level(q0), 8), T = at(q0.c, 0);
+    o.push('<path d="M' + P(at(q0.c, 34)) + 'L' + P(T) + '" stroke="var(--fg)" stroke-width="3" stroke-linecap="round"/>' + DIVIDER.nexus(n[0], n[1], 9));
     o.push('<circle cx="' + f1(T[0]) + '" cy="' + f1(T[1]) + '" r="8" fill="var(--panel)" stroke="var(--fg)" stroke-width="3"/>');
-    var svg = $('plank'); svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.innerHTML = o.join(''); }
+    if (first) o.push(pin(at(third.c, 20), at(third.c, 50)));
+    var svg = $(id); svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.innerHTML = o.join(''); }
 
   // the gas is specks, as many as there is of it; at one temperature both kinds go about at one pace.  At rest they lie
   // equally close on the two sides, which is what equal pushes are.
@@ -138,14 +156,15 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   function gas(from, n, x, w, y, h, time) { var d = '', fold = function (z) { z = Math.abs(z) % 2; return z > 1 ? 2 - z : z; };
     if (w < 8) return ''; for (var i = 0; i < n; i++) { var q = SPECK[from + i]; d += 'M' + f1(x + 5 + (w - 10) * fold(q[0] + 3 + q[2] * time)) + ' ' + f1(y + 6 + (h - 12) * fold(q[1] + 3 + q[3] * time)) + 'h0'; }
     return '<path d="' + d + '" stroke="var(--panel)" stroke-width="6" stroke-linecap="round" fill="none"/>'; }
-  function tube(time) {
-    var x0 = 40, w = W - 80, y = 130, h = 160, x = x0 + w * wall(), g = x0 + w * state.a / (state.a + state.b), o = [];
-    o.push('<rect x="' + x0 + '" y="' + y + '" width="' + f1(x - x0) + '" height="' + h + '" fill="var(--a)"/><rect x="' + f1(x) + '" y="' + y + '" width="' + f1(x0 + w - x) + '" height="' + h + '" fill="var(--b)"/>');
-    o.push(gas(0, Math.round(3 * state.a * state.times), x0, x - x0 - 5, y, h, time), gas(320, Math.round(3 * state.b * state.times), x + 5, x0 + w - x - 5, y, h, time));
+  function tube(q0, id, time) {
+    var first = q0 === state, far = state[q0.far], x0 = 40, w = W - 80, y = 130, h = 160, x = x0 + w * wall(q0), g = x0 + w * state.a / (state.a + far), o = [];
+    o.push('<rect x="' + x0 + '" y="' + y + '" width="' + f1(x - x0) + '" height="' + h + '" fill="var(--a)"/><rect x="' + f1(x) + '" y="' + y + '" width="' + f1(x0 + w - x) + '" height="' + h + '" fill="var(' + (first ? '--b' : '--c') + ')"/>');
+    o.push(gas(0, Math.round(3 * state.a * state.times), x0, x - x0 - 5, y, h, time), gas(320, Math.round(3 * far * state.times), x + 5, x0 + w - x - 5, y, h, time));
     o.push('<rect x="' + (x0 - 6) + '" y="' + (y - 6) + '" width="' + (w + 12) + '" height="' + (h + 12) + '" rx="10" fill="none" stroke="var(--line)" stroke-width="12"/>');
     o.push('<path d="M' + f1(x) + ' ' + (y - 2) + 'V' + (y + h + 2) + '" stroke="var(--fg)" stroke-width="10"/>' + DIVIDER.nexus(g, y + h + 34, 10) + '<path d="M' + f1(x) + ' ' + (y - 4) + 'V' + (y - 30) + '" stroke="var(--fg)" stroke-width="3"/><circle cx="' + f1(x) + '" cy="' + (y - 34) + '" r="8" fill="var(--panel)" stroke="var(--fg)" stroke-width="3"/>');
-    edges().forEach(function (q) { var u = f1(x0 + w * (1 - q)); o.push('<path d="M' + u + ' ' + (y - 14) + 'v-12" stroke="var(--fg)" stroke-width="2"/>'); });
-    var svg = $('plank'); svg.setAttribute('viewBox', '0 0 ' + W + ' 420'); svg.innerHTML = o.join(''); }
+    if (first) edges().forEach(function (q) { var u = f1(x0 + w * (1 - q)); o.push('<path d="M' + u + ' ' + (y - 14) + 'v-12" stroke="var(--fg)" stroke-width="2"/>'); });
+    if (first) { var z = x0 + w * wall(third); o.push(pin([z, y - 14], [z, y - 50])); }
+    var svg = $(id); svg.setAttribute('viewBox', '0 0 ' + W + ' 420'); svg.innerHTML = o.join(''); }
 
   // the two pulls about the thumb: each load by how far off it hangs; in the tube the two pushes, each amount over its room
   function shares() { if (state.drive === 'tube') { var x = wall(), qa = state.a / x, qb = state.b / (1 - x); return qa / (qa + qb); } var pa = state.a * (state.c + L), pb = state.b * (L - state.c); return pa / (pa + pb); }
@@ -162,8 +181,9 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
     var way = function (k) { return past.map(function (p, i) { return f1(X(p[k])) + ' ' + f1(y0 + i * dy); }).join('L'); };
     var o = [DIVIDER.strip(x0, 14, x1 - x0, 26, T ? 1 : 0, T ? 0 : 1)];
     edges().forEach(function (q) { var u = f1(X(L * (2 * q - 1))); o.push('<path d="M' + u + ' 12V42" stroke="var(--panel)" stroke-width="3"/>'); });
-    if (past.length > 1) o.push('<path d="M' + way(1) + '" fill="none" stroke="var(--nexus, #e8a500)" stroke-width="4" stroke-linejoin="round"/><path d="M' + way(0) + '" fill="none" stroke="var(--fg)" stroke-width="2" stroke-linejoin="round"/>');
+    if (past.length > 1) o.push('<path d="M' + way(1) + '" fill="none" stroke="var(--nexus, #e8a500)" stroke-width="4" stroke-linejoin="round"/><path d="M' + way(2) + '" fill="none" stroke="var(--c)" stroke-width="2" stroke-linejoin="round"/><path d="M' + way(0) + '" fill="none" stroke="var(--fg)" stroke-width="2" stroke-linejoin="round"/>');
     o.push(DIVIDER.nexus(X(level()), 27, 9) + '<path d="M' + f1(X(state.c)) + ' 8V50" stroke="var(--fg)" stroke-width="3" stroke-linecap="round"/><circle cx="' + f1(X(state.c)) + '" cy="50" r="7" fill="var(--panel)" stroke="var(--fg)" stroke-width="3"/>');
+    o.push(pin([X(third.c), 8], [X(third.c), 50]));
     $('trace').setAttribute('viewBox', '0 0 ' + W + ' ' + H); $('trace').innerHTML = o.join(''); }
   // ── THE READ, COUNTED IN THE THUMB (Tom, the same day: "yes, add the ring of K", then "yes, record the ruling and correct
   // them"; R1757).  The thumb is the read's unit and not its centre (plans/centre-or-unit.md): what drives it says how a
@@ -176,6 +196,9 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   // Gold is where the two are level, which at rest is the thumb.
   var r0 = 78, thick = 34, tall = 66;
   function unit() { return (state.c + L) / (L - state.c); }
+  // how far round the third thumb falls, and the slot that is in
+  function where() { return Math.atan((third.c + L) / (L - third.c) / unit()) / (Math.PI / 2); }
+  function slot() { return Math.min(state.K - 1, Math.floor(where() * state.K)); }
   function placeAt(f) { var s = unit() * Math.tan(Math.min(0.999999, f) * Math.PI / 2); return s / (1 + s); }
   function edges() { var o = []; for (var j = 1; j < state.K; j++) o.push(placeAt(j / state.K)); return o; }
   function on(p, r) { var q = TAU * p; return [200 + r * Math.sin(q), 200 - r * Math.cos(q)]; }
@@ -190,9 +213,12 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
     o.push('<path d="M' + at2(0, r0 - 8) + 'L' + at2(0, dens(0)) + '" stroke="var(--join)" stroke-width="4" stroke-linecap="round"/>');
     var x = (level() + L) / (2 * L), n = on(Math.atan(x / (1 - x) / unit()) / (Math.PI / 2), r0 + thick / 2), h = on(0.5, r0 - 14);
     o.push(DIVIDER.nexus(n[0], n[1], 9) + '<path d="M200 200L' + f1(h[0]) + ' ' + f1(h[1]) + '" stroke="var(--fg)" stroke-width="3" stroke-linecap="round"/><circle cx="200" cy="200" r="5" fill="var(--fg)"/><circle cx="' + f1(h[0]) + '" cy="' + f1(h[1]) + '" r="9" fill="var(--panel)" stroke="var(--fg)" stroke-width="3"/>');
+    var j = slot(), arc = [], g = on(where(), r0 + thick / 2);
+    for (i = 0; i <= 24; i++) arc.push(at2((j + 0.06 + 0.88 * i / 24) / K, r0 - 32));
+    o.push('<path d="M' + arc.join('L') + '" fill="none" stroke="var(--c)" stroke-width="7" stroke-linecap="round"/><circle cx="' + f1(g[0]) + '" cy="' + f1(g[1]) + '" r="11" fill="var(--c)" stroke="var(--panel)" stroke-width="3"/>');
     $('ring').setAttribute('viewBox', '0 0 400 400'); $('ring').innerHTML = o.join(''); }
   var clock = 0;
-  function driver() { if (state.drive === 'tube') tube(clock); else plank(); }
+  function driver() { [[state, 'plank'], [third, 'third']].forEach(function (d) { if (state.drive === 'tube') tube(d[0], d[1], clock); else plank(d[0], d[1]); }); }
   function draw() { driver(); ring(); pull(); trace(); }
 
   // ── IT RUNS WHILE IT MOVES, and stops a little after it has come to rest; in the tube the specks go on. ──
@@ -202,26 +228,29 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
     if (still > 1.5) { owed = 0; if (state.drive !== 'tube') { raf = 0; return; } driver(); raf = requestAnimationFrame(tick); return; }
     while (owed >= DT) { owed -= DT;
       if (state.vary) { state.t += DT; state.a = 5 + 3.8 * Math.sin(0.61 * state.t + 3.7); state.b = 5 + 3.8 * Math.sin(0.43 * state.t + 0.4); }
-      step(DT); row += DT; if (row > 1 / 30) { row = 0; past.unshift([state.c, level()]); if (past.length > ROWS + 1) past.pop(); } }
+      step(DT); row += DT; if (row > 1 / 30) { row = 0; past.unshift([state.c, level(), third.c]); if (past.length > ROWS + 1) past.pop(); } }
     if (state.vary) { $('a').value = state.a; $('b').value = state.b; }
     draw(); still = !state.vary && resting() ? still + dt : 0;
     raf = requestAnimationFrame(tick); }
-  function run() { still = 0; if (calm && !state.vary) { state.c = level(); state.v = 0; past = []; draw(); return; } if (!raf) { last = 0; raf = requestAnimationFrame(tick); } }
+  function run() { still = 0; if (calm && !state.vary) { [state, third].forEach(function (q) { q.c = level(q); q.v = 0; }); past = []; draw(); return; } if (!raf) { last = 0; raf = requestAnimationFrame(tick); } }
 
-  var LABEL = { plank: $('plank').getAttribute('aria-label'), tube: 'A sealed tube with a sliding wall, a gas in blue on its left and another in red on its right. The thumb is the wall; the two push it to the gold mark, where they are level' };
+  function label() { [['plank', 'b', 'red'], ['third', 'c', 'green']].forEach(function (d) { $(d[0]).setAttribute('aria-label', state.drive === 'plank' ?
+    'A plank lying across a round log, a hung from its left end in blue and ' + d[1] + ' from its right in ' + d[2] + '. The thumb is where the plank touches the log; gravity rolls it to the gold mark, where the two are level' :
+    'A sealed tube with a sliding wall, a gas in blue on its left and another in ' + d[2] + ' on its right. The thumb is the wall; the two push it to the gold mark, where they are level'); }); }
   function buttons() { $('segD').innerHTML = ''; [['plank', 'A plank'], ['tube', 'A gas tube']].forEach(function (d) { var b = document.createElement('button'); b.type = 'button'; b.textContent = d[1]; b.setAttribute('aria-pressed', String(state.drive === d[0]));
       // the thumb stays where it is: one driver hands it to the other, and the read does not move
-      b.onclick = function () { state.drive = d[0]; state.v = 0; $('plank').setAttribute('aria-label', LABEL[d[0]]); buttons(); draw(); run(); }; $('segD').appendChild(b); });
+      b.onclick = function () { state.drive = d[0]; state.v = third.v = 0; label(); buttons(); draw(); run(); }; $('segD').appendChild(b); });
     $('segT').innerHTML = ''; [1, 4, 10].forEach(function (k) { var b = document.createElement('button'); b.type = 'button'; b.textContent = '\u00d7' + k; b.setAttribute('aria-pressed', String(state.times === k));
       b.onclick = function () { state.times = k; buttons(); draw(); run(); }; $('segT').appendChild(b); });
     $('segK').innerHTML = ''; [2, 3, 5, 8, 12, 16].forEach(function (k) { var b = document.createElement('button'); b.type = 'button'; b.textContent = k; b.setAttribute('aria-pressed', String(state.K === k));
       b.onclick = function () { state.K = k; buttons(); draw(); }; $('segK').appendChild(b); });
     $('bPlay').textContent = state.vary ? 'Hold them' : 'Let them vary'; $('bPlay').setAttribute('aria-pressed', String(state.vary)); }
-  ['a', 'b'].forEach(function (k) { $(k).oninput = function () { var v = +this.value; if (state.vary) { state.vary = false; buttons(); } state[k] = v; run(); }; });
+  [['a', 'a'], ['b', 'b'], ['c', 'z']].forEach(function (k) { $(k[0]).oninput = function () { var v = +this.value; if (state.vary && k[1] !== 'z') { state.vary = false; buttons(); } state[k[1]] = v; run(); }; });
+  // a and b are varied and the third stream is left alone, so it is seen to change slot without having changed
   // two slow swings of unlike length, so the pair does not soon repeat; it begins with a jump, which the thumb follows
   $('bPlay').onclick = function () { state.vary = !state.vary; buttons(); run(); };
-  window.__plank = { state: state, level: level, step: step, shares: shares, unit: unit, edges: edges, L: L };
-  buttons(); draw(); run();
+  window.__plank = { state: state, level: level, step: step, shares: shares, unit: unit, edges: edges, where: where, slot: slot, L: L };
+  label(); buttons(); draw(); run();
 })();
 </script>
 </body>

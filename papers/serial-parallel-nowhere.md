@@ -12726,6 +12726,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   the unit, with none told and nothing of a and b left in the ring. A change of unit carries one to the other. Its
   ring is the circle (R1735), not the join's. Ruled after,
   R1758.
+- **A third stream** (22 Dec 2026; Tom: "yes, do both. than add a third stream"). What R1758 says the mechanism is
+  for, shown in `plank.html` and written in *Reads and Writes* §5: c set against a on a plank of its own falls, at
+  rest, in the slot of c/a counted in b/a, which is c/b, the third pair's share (R1721). It corrects what Claude had
+  told Tom, that c would change slot as a changes: a moves both thumbs and drops out. To be read against the share of
+  a and b, a thing brings a share of its own, and here a is the half the two have in common. No new claim, no new
+  number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
