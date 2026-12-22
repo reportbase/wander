@@ -261,3 +261,6 @@ amount, not the write (R1421); "write" is marked provisional there (R1713); §8 
 another pair than §2's, no longer sets K before the thumb (R1702), and has the density per ln s as ½·sech(ln s), not
 twice that; §10's stretch loop is 0.2086 against 0.2079; §11's 11/7 and 355/226 are Ω's, and the share in its mean
 share times a length is named (Tom: "Read Part II"; "Fix those first").*
+*22 December 2026: Part II gains three passages, from rulings Part I already has: §7 "The orientation gives home"
+(R1744), the turn's premise tied to §2's (R1686, R1741, R1742), and §10 "The axis, and how three close" (R1737 to
+R1739) (Tom: "Add what is missing").*

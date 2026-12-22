@@ -12373,6 +12373,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   §7 to §11: five errors of number or label and four wordings behind the rulings (R1702, R1421, R1713). §8's "the
   Cauchy itself has no near and far" is R703's and stands, said now of directions and distance; §2's near and far field
   are the two sides of the nexus in a share (R1699), another pair. No ruling.
+- **What Part II was missing** (22 Dec 2026; Tom: "Add what is missing"). *Reads and Writes* §7 has the orientation
+  (R1744) and ties the turn's premise to §2's (R1686, R1741, R1742); §10 has the axis and the closing of three members
+  drawn as directions (R1737 to R1739). No ruling, no new claim.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
