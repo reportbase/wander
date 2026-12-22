@@ -388,3 +388,5 @@ balance, two uses (Tom: "yes, work it out"; `plans/resolver-and-thumb.md`).*
 named in the Opening and the Closing (Tom: "yes, do both. than add a third stream").*
 *22 December 2026: §5, "What it is for", now told of two pairs, c and d read against a and b, with one stream alone
 the case where a drops out (Tom: "yes, add a fourth stream").*
+*22 December 2026: R1759 recorded in §5, "What it is for", with what must still be matched, which of each pair is home
+(Tom: "yes").*
