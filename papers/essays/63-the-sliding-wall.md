@@ -104,8 +104,11 @@ So the wall sets how far, and the direction faced sets from where (R1757).
   the amounts keep changing, the thumb is always a little behind.
 - *That a and b must recombine as they do.* The linear rule is put in, for the read (R1751). The tube does not give
   it.
-- *That it has not been put together before.* The gas law, the balance and the Cauchy are old. I have not searched
-  for the assembly.
+- *That it is new.* The gas law, the balance and the Cauchy are old. I searched, thinly, and did not find them put
+  together so. I did find a near relation, sold for decades: a resolver converter. Two signals go in, a loop is
+  driven by which way they are out until they are level, only their ratio counts, and out comes one of K equal steps
+  of a turn. Its ring is fixed and the level finds a place on it. Here the level sets the unit, and the ring is
+  counted in that. The step between them is small (`plans/mechanism-literature.md`).
 
 ## The wall again
 

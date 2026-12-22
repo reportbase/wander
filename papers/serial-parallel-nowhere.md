@@ -12706,6 +12706,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   gives one number; and only as unit do the slots' edges stay the same places when b is counted in another unit. The
   centre is home, the orientation's (R1739, R1744). Would correct a clause of R1756 and the ring on `plank.html`.
   Ruled after, R1757. No new number (R1698).
+- **The mechanism searched for** (22 Dec 2026; Tom: "yes, search for it"; `plans/mechanism-literature.md`). R1756's
+  assembly was not found on a thin search of twenty queries. The nearest is the tracking resolver converter, a null loop
+  on the ratio of two signals giving one of K equal steps of a turn, the Cauchy's equal shares: its ring is fixed and
+  the level finds a place on it, where ours has the level set the unit (R1757). Never call the assembly new; name the
+  converter with it.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
