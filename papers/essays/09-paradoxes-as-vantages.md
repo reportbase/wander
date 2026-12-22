@@ -214,11 +214,13 @@ complete. "Finished" is the DHV's notion. A read meets only the horizon closing 
 order of limits, the step taken to zero first and the count grown after, the frontier stays visible for ever, which is the
 DHV's assumption built into the mathematics.
 
-**More points, less seen.** An observer that resolves directions to a step ε sees N points spread evenly round a circle from
-its centre. When N is small every point is seen apart. As N grows, neighbours fall within one step of each other and merge,
-and the number told apart is (N/π)·arccos(εN/2π). That rises, peaks at about 1.1222/ε, and then falls: past a point, more
-points mean fewer told apart. N is a count; what one standpoint resolves is a read's. The peak is exact:
-x·arccos x is largest at x ≈ 0.6522, where it is 0.5611, and twice that is 1.1222.
+**More points, less seen.** Stand well outside a circle, side on to it, with N points spread evenly round it, and tell
+apart whatever lies more than a step ε across the view, ε a share of the circle's radius. When N is small, every point
+of the half that faces you is seen apart. As N grows, neighbours fall within one step of each other and merge, those
+near the two rims first, where the circle is seen most aslant, and the number told apart is (N/π)·arccos(εN/2π). That
+rises, peaks at about 1.1222/ε, and then falls: past a point, more points mean fewer told apart. N is a count; what
+one standpoint resolves is a read's. The peak is exact: x·arccos x is largest at x ≈ 0.6522, where it is 0.5611, and
+twice that is 1.1222.
 
 ---
 

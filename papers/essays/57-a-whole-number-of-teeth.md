@@ -178,8 +178,8 @@ The pair is not the Cauchy's alone. The pair together with the fractions is.
 
 ## Three parties, and four
 
-*Reads and Writes* says that a relation space is a pair, and that three parties are three pairs. The last note asked
-why.
+*Reads and Writes* says that three parties have one relation space of three (R1721), and that the cycle is still a
+pair's. The last note asked why the cycle is.
 
 A direction of three parties does not compose with a direction. What composes is a turn, and in slope vectors its law
 is the pair's with one term more (Rodrigues 1840):

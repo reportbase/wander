@@ -19,8 +19,8 @@ again, the same shape, evenly spread, ready for the next.
 This essay is about those two things. Its claim is that the series' read and write are the baker's two moves: the read
 holds the whole pair and its relation space at once and keeps nothing; the write keeps one end and moves on. They
 handle the same pair, the bit, in opposite ways, and the way the one hands over to the other is a cycle. Each piece of
-that is classical, mathematics a century old or more. The cycle, the read's continuum and the write's choice joined so
-that each makes the next, is what the series adds.
+that is classical, mathematics a century old or more. The cycle, the relation space's continuum held in a read and the
+write's choice joined so that each makes the next, is what the series adds.
 
 ---
 
@@ -38,7 +38,8 @@ kept, no end preferred. It has no scale: one read has a ratio, never a size (R16
 heat's total, the one chart-free number the angle's chart names π/2, is a completion the read never makes (R1639).
 
 So the read uses the pair as a *frame*. Both ends are present, as the bounds of a continuum, and neither is chosen. In
-the series' gloss, bits are read as a continuum and written as a choice (R1647).
+the series' gloss, bits are read over a continuum and written as a choice (R1647): the continuum is the relation
+space's and its map's, and the read on it is a ring of K places (R1707).
 
 ## 2. How the write uses it
 
@@ -72,8 +73,9 @@ it is
 
 which keeps the horizon and sends the old corner home. Each branch is the slope of a doubled turn, and together they
 are the doubling map, written on slopes; the second is half of Boole's map s − 1/s. Run the cycle and each pass peels
-off one binary digit of where the first picked point lay: the record of the writes is the binary word of the read's
-continuum, digit by digit, as the baker's list of halves is the raisin's place (CBU run 1, CNS run 1).
+off one binary digit of where the first picked point lay: the record of the writes is the binary word of that place on
+the relation space's continuum, digit by digit, as the baker's list of halves is the raisin's place (CBU run 1,
+CNS run 1).
 
 The cycle can also be run backwards, but only with the record. Without the kept bits the map is two-to-one, and the
 past is lost; with them each step is undone exactly, in fractions: 1 + double(a)² is a rational square, so the inverse
@@ -157,13 +159,13 @@ maps, the two processes, the cost of erasure, the cycle of occasions. Not found 
 - process 1 and process 2, or their counterparts, as two uses of one pair, a frame and a choice;
 - the handover, the old median become the next end, as the step of the cycle;
 - the Cauchy as the condition for such a cycle to repeat with the same geometry;
-- a cycle whose record is the digit stream of the read's continuum.
+- a cycle whose record is the digit stream of a place on the relation space's continuum.
 
 That is the claim and its limit: the pieces are known; the assembly is the series' reading, new only as far as searched
 (R1598, R1650). It changes no number. The SHV and the DHV share the physics and are expected to (R1652); what this
 reading offers is a way to see why the read and the write are two and how they make one cycle.
 
-## 7. The bit, the word, and K after the thumb
+## 7. The bit, the word, and K
 
 Back to the baker. Each fold leaves one answer, which half, and the essay has spoken as if a write were that answer,
 one bit. On 15 December Tom asked whether it need be: "maybe a write is bytes not bits. a sweep is over a range of
@@ -184,13 +186,15 @@ needs no data to set them.
 
 Does K cost the essay its beginning, two points? It does not. Tom first said "k is what the read compresses to."
 (R1657), and then: "don't't think k is special, it is as large as it needs to be, and probably a second choice after
-selecting the thumb"; and "Small k is a focus, large k is diffused" (R1661). The pivot and the picked point give the
-read, as before, and the read has no K. K comes second, after the thumb, as large as it needs to be. The thumb places
-the read, where the corner sits; K sets how focused or diffuse it is. At K = 2 there is one edge, at the thumb: the
-baker's one fold, nearer or farther. At K = 256 the edges run from about a hundred-and-sixtieth of the thumb to about
-a hundred and sixty thumbs, the heat spread evenly over all of it. The bit is the smallest K and the one compression
-the pair holds exactly: its edges are home, the corner and the horizon, rational, no π. Every finer compression pays π
-or a root at its inner edges (Niven), which is why a diffuse read is a synthesis of bits, not one fold.
+selecting the thumb"; and "Small k is a focus, large k is diffused" (R1661). What holds of that is the size and the
+focus, not an order: the capacity, the thumb and the map come as one package, each implying the others and none first
+(R1702). The pivot and the picked point stand as before, the picked point the one a finite capacity forces, since K
+slots need edges and the first is the corner (R1701). K is as large as it needs to be. The thumb places the read, where
+the corner sits; K sets how focused or diffuse it is. At K = 2 there is one edge, at the thumb: the baker's one fold,
+nearer or farther. At K = 256 the edges run from about a hundred-and-sixtieth of the thumb to about a hundred and sixty
+thumbs, the heat spread evenly over all of it. The bit is the smallest K and the one compression the pair holds
+exactly: its edges are home, the corner and the horizon, rational, no π. Every finer compression pays π or a root at
+its inner edges (Niven), which is why a diffuse read is a synthesis of bits, not one fold.
 
 K is a trade-off, and it has settings. Small K is exact and cheap and holds little per sweep; large K holds a wider
 span and a finer step at the corner, paid in roots at its inner edges and in about 0.234 K² parts, four times the
@@ -414,12 +418,12 @@ And there is a limit (KNV). Where many old measurements of one quantity, now kno
 middle of them missed with them. The fold's steadiness is against stray values, not against values that lean the same
 way.
 
-In one place the heat is nature's own (ZBW). A particle that lives a moment has no one mass: its masses spread about a
-centre on exactly the stage's shape, the Breit–Wigner. Folding the Z boson's masses from real collisions, one question
-an event, is it more than the guess or less, lands on its peak 0.007 GeV from where the careful fit puts it. Both sit
-0.43 GeV low, together, from how that year's detector measured. The folds' spread is the particle's own width blurred
-by the detector; parting the two takes the blur declared, and the fit left to find both alone mistakes one for the
-other.
+In one place the paint has the stage's form (ZBW). A particle that lives a moment has no one mass: its masses spread
+about a centre in exactly that form, the Breit–Wigner. The spread is the particle's, not the stage's, and says nothing
+of why the stage is the Cauchy (R1695). Folding the Z boson's masses from real collisions, one question an event, is it
+more than the guess or less, lands on its peak 0.007 GeV from where the careful fit puts it. Both sit 0.43 GeV low,
+together, from how that year's detector measured. The folds' spread is the particle's own width blurred by the
+detector; parting the two takes the blur declared, and the fit left to find both alone mistakes one for the other.
 
 And the folds are arithmetic (GPD). A slope that is a fraction b/a folds by squaring the whole number a + bi: the
 question is only which of a and b is bigger, and the fold multiplies. So the place a prime sits among 256 slots, or
@@ -590,8 +594,9 @@ the turn's faces summed in time order drifted from the binomial's bits, and kept
   (R1626), the heat at a slope; it is not the spread of random states, and nothing here says it is.
 - **The weight is a premise** (§4). The cycle closes under the Cauchy; that it must be the Cauchy is the even turn's, not
   the cycle's.
-- **The words.** The read is a continuum read, never "read continuously"; the bit is the record, never a continuous bit
-  (R1644); the read is one act and leaves a write, it does not run or take time (R1620).
+- **The words.** The read is a ring of K places on a continuous map, and the continuum is the relation space's and the
+  map's (R1707); never say "read continuously"; the bit is the record, never a continuous bit (R1644); the read is one
+  act and leaves a write, it does not run or take time (R1620).
 - **What has since been run** (OBP run 1, 14 December 2026, `plans/obp-plan.md`; predictions written first, none
   killed). One bit a pass: on both branches T′(s) = 2(1 + T(s)²)/(1 + s²), a rational identity, so the stretch along
   any orbit telescopes to ln 2 a pass (exact in fractions; 10⁷ orbit points within 3·10⁻⁶; LIGO 0.229% under, KiDS
@@ -630,6 +635,21 @@ and arXiv:2507.21192; A. N. Whitehead, *Process and Reality* (1929); the quantum
 arXiv:2309.04520, arXiv:2405.14936, arXiv:quant-ph/9908040; lecture notes on the Bernoulli shift's entropy (Bristol,
 Caltech). Demos: `one-read.html` (one turn, one read), `writer-readers.html`, `sweep-zero.html`.
 
-*Note, 20 December 2026 (R1698; Tom: "proceed with your recommendation", then "yes" to bringing the essays in line): a stock-take sorted every run on the cycle by what could show the hypothesis false (`../../plans/stock-take-3-dec-2026.md`). What this essay gathers is the cycle's structure and its classical pieces, identities of the construction and reproductions. None of it could have failed because the hypothesis was wrong. The read–write cycle stands as a complete π-free reformulation, adequate wherever it has been taken, that as stated predicts nothing of its own: its tick and K are free numbers, and its weight is a premise. The cycle it describes is that reformulation; the search it reports found the pieces stated and the assembly not. Runs on it wait for a claim that commits to a number the classical account does not give: the tick tied to something the cycle names, or a thing's K named before its data.*
+*Note, 20 December 2026 (R1698; Tom: "proceed with your recommendation", then "yes" to bringing the essays in line): a
+stock-take sorted every run on the cycle by what could show the hypothesis false
+(`../../plans/stock-take-3-dec-2026.md`). What this essay gathers is the cycle's structure and its classical pieces,
+identities of the construction and reproductions. None of it could have failed because the hypothesis was wrong. The
+read–write cycle stands as a complete π-free reformulation, adequate wherever it has been taken, that as stated
+predicts nothing of its own: its tick and K are free numbers, and its weight is a premise. The cycle it describes is
+that reformulation; the search it reports found the pieces stated and the assembly not. Runs on it wait for a claim
+that commits to a number the classical account does not give: the tick tied to something the cycle names, or a thing's
+K named before its data.*
 
-*Note, 20 December 2026 (R1701, R1702; Tom: "nothing  picks a point, they are just facing and  their capacity forces a selected point.", then "it's still unclear the order, it all seems to come to together as a package", then "update the papers and essays"): where this essay takes a point and picks another, read it as the outcome, never an act. Nothing picks: a thing faces, which gives the relation space its orientation, and the read's finite capacity forces a selected point, since K slots need edges and the first is the corner; which slot is kept is the play's. "The thumb" stays, as a metaphor for what the capacity forces. The capacity, the thumb and the density map come as one package, each implying the others, none first; the cycle repeating makes the map the Cauchy, still a premise (R1686). Where it says K is set after the thumb, or comes second, that order is withdrawn, not reversed (R1661's); what K sets, a focus or a spread, stands. No number changes (R1698); *Reads and Writes* §3 has the account. Body unchanged.*
+*Note, 20 December 2026 (R1701, R1702; Tom: "nothing  picks a point, they are just facing and  their capacity forces a
+selected point.", then "it's still unclear the order, it all seems to come to together as a package", then "update the
+papers and essays"): where this essay takes a point and picks another, read it as the outcome, never an act. Nothing
+picks: a thing faces, which gives the relation space its orientation, and the read's finite capacity forces a selected
+point, since K slots need edges and the first is the corner; which slot is kept is the play's. "The thumb" stays, as a
+metaphor for what the capacity forces. The capacity, the thumb and the density map come as one package, each implying
+the others, none first; the cycle repeating makes the map the Cauchy, still a premise (R1686). No number changes
+(R1698); *Reads and Writes* §3 has the account.*

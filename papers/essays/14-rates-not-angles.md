@@ -56,10 +56,11 @@ A rate has two places. Light per square metre, cars per hour, rise per run: ther
 is counted against. The first is what the rate is *of*; the second is what it is *per*.
 
 For a read the two places are filled from opposite sides. The per is the sweep's. Turned from the standpoint, one
-length gives a read its directions in order, one after the next, before anything arrives (the third essay). The of is
-the payload: the light, the colour, whatever arrives along each direction. So a rate is always payload per
-direction, and the third essay's split between the two is a fraction, the direction underneath and the payload on top: the
-per is read, and is geometry; the of is met, the world's things and marks, and is physics.
+length gives a read its directions, all of them at once and each with its place in their order, before anything
+arrives (the third essay). The of is the payload: the light, the colour, whatever arrives along each direction. So a
+rate is always payload per direction, and the third essay's split between the two is a fraction, the direction
+underneath and the payload on top: the per is read, and is geometry; the of is met, the world's things and marks, and
+is physics.
 
 The two places behave differently when the world is scaled. Scale everything by k and every direction stays where it was,
 since a direction has no size. So the per never moves. The of may or may not: a payload compared with another payload
@@ -272,13 +273,13 @@ included; it does not make them. Constructing one, or naming it as a number, is 
 
 ---
 
-**The arctangent eliminates the sweep.** Of the DHV's tools the arctangent is the one to avoid, and the reason is
-this essay's subject. A rate is had at each reading of the sweep, where the read holds it. An angle is a position: a total of
-the turn from a starting mark. The arctangent hands over that total as though the place could be gone to directly, a
-third of the way to the horizon say, with nothing swept to get there. It cannot be: a direction is had only within its
-sweep, with everything between it and home before it. A read has steps, never positions; every sweep resets, and
-there is no dial for a position to sit on. So where a constant must be named, name the one sweep's, π/2 or 2/π, before
-π, and keep the arctangent for the DHV's formulas.
+**The arctangent eliminates the sweep.** Of the DHV's tools the arctangent is the one to avoid, and the reason is this
+essay's subject. A rate is had at each reading of the sweep, where the read holds it. An angle is a position: a total
+of the turn from a starting mark. The arctangent hands over that total as though one place could be gone to directly,
+a third of the way to the horizon say, and had apart from the rest. It cannot be: a direction is had only as a place
+in the whole relation space, with every other direction there beside it, all at once (R1541, R1584). A read goes to no
+place in it, and there is no dial for a position to sit on. So where a constant must be named, name the one sweep's,
+π/2 or 2/π, before π, and keep the arctangent for the DHV's formulas.
 
 **Run as code.** A first-person view can be built this way. Turning, projecting, picking and walking call no trigonometric
 function: a turn is a half-slope p/q, its rotation the rational pair ((q² − p²)/(q² + p²), 2pq/(q² + p²)), and a heading is
@@ -297,19 +298,23 @@ On 107 standard formulas the count is 18 (NTX): a textbook's laws mostly carry a
 and take no limit lose π or e about three times in five on either list (DVA, looked at afterwards).
 
 **An angle is a completion, and a tower hides in it.** Two more differences between the angle and the rate came out of
-a pool engine. First, a sine or an arctangent is had only as a limit, a series or an iteration cut off at some precision
-with π inside it; a slope or a share is had in a fixed number of steps, fractions and at most one square root. The line
-is finite against completed, not algorithm against none: a rate costs arithmetic too, but it finishes. The engine plays
-its whole game, every contact, cushion and spin, with no trigonometric call; the angles are the dual hemispherical
-vantage's way of writing the game down afterwards. ("The universe does not have a CPU," Tom put it: his reading, since
-these essays say how a description is written, not what the world does.) Second, a system's constants, each stated
-against the one above, cancel down a tower to one amount at the top (a/b · b/c = a/c); written in angles the same chain
-is a sum of angles, each term reached through one transcendental function and read back through another, and the
-cancellation happens out of sight. The cushion's contact, quoted with an angle and its sine and cosine, is in rates the
-height of the cushion's nose over the ball's radius, s = h/R − 1, and √(1 − s²): one step down from the ball, in view.
-The arctangent conflates the sweep to make it look like an index (Tom's words): it folds the sweep from home into one number, so a direction seems a slot gone to. It does that by being an integral, arctan s = ∫₀ˢ du/(1 + u²), the sweep's heat summed from home against its whole: a slope is a relation had where one stands, an angle a total over the fan from home, which is why it reads as an index. "Passed first" means order, not time: a direction is a place in the ordered fan anchored at home, every direction there at once. So the arctangent's index and the angle's hidden tower are one complaint: an angle stands where a sweep's steps should,
-and the steps are where the geometry is easiest to see. Whether that matters is a preference; that it is a difference is
-not (*Reads and Writes* §1, after "Collapsing the tower is such a law").
+a pool engine. First, a sine or an arctangent is had only as a limit, a series or an iteration cut off at some
+precision with π inside it; a slope or a share is had in a fixed number of steps, fractions and at most one square
+root. The line is finite against completed, not algorithm against none: a rate costs arithmetic too, but it finishes.
+The engine plays its whole game, every contact, cushion and spin, with no trigonometric call; the angles are the dual
+hemispherical vantage's way of writing the game down afterwards. ("The universe does not have a CPU," Tom put it: his
+reading, since these essays say how a description is written, not what the world does.) Second, a system's constants,
+each stated against the one above, cancel down a tower to one amount at the top (a/b · b/c = a/c); written in angles
+the same chain is a sum of angles, each term reached through one transcendental function and read back through
+another, and the cancellation happens out of sight. The cushion's contact, quoted with an angle and its sine and
+cosine, is in rates the height of the cushion's nose over the ball's radius, s = h/R − 1, and √(1 − s²): one step down
+from the ball, in view. The arctangent conflates the sweep to make it look like an index (Tom's words): it folds the
+sweep from home into one number, so a direction seems a slot gone to. It does that by being an integral, arctan s =
+∫₀ˢ du/(1 + u²), the sweep's heat summed from home against its whole: a slope is a relation had where one stands, an
+angle a total over the fan from home, which is why it reads as an index. The fan has an order and no time in it: every
+direction is there at once. So the arctangent's index and the angle's hidden tower are one complaint: an angle stands
+where the rates should, and the rates are where the geometry is easiest to see. Whether that matters is a preference;
+that it is a difference is not (*Reads and Writes* §1, after "Collapsing the tower is such a law").
 
 What the arctangent hides is what a read is (R1540). A read is the heat map itself, the heat at every reading of the
 sweep at once: 1/(1 + s²) counted per slope, highest at home, and hv counted per ratio, highest at the corner, one

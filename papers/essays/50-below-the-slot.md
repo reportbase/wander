@@ -17,11 +17,11 @@ That is what KSC found, on a play from physics instead of a clock.
 
 ## The play and the four keepings
 
-The play is THP's: a velocity at half the speed of light, turned a little each step, and each step leaving the moving
-frame turned back by Thomas's small step, a half-turn slope of −40/6001 (Ω₁ ≈ −0.0133 rad in the writer's angle). After a
-thousand steps the frame has turned back by two whole turns and a leftover slope of 0.40 (13.33 rad).
-THP had already shown that the step can be held exactly as a pair of fractions. KSC asked how the run of steps can be
-kept, four ways.
+The play is THP's: a velocity at half-slope ½, which is four fifths of the speed of light (essay 48: a half-slope w is
+a speed 2w/(1 + w²)), turned a little each step, and each step leaving the moving frame turned back by Thomas's small
+step, a half-turn slope of −40/6001 (Ω₁ ≈ −0.0133 rad in the writer's angle). After a thousand steps the frame has
+turned back by two whole turns and a leftover slope of 0.40 (13.33 rad). THP had already shown that the step can be
+held exactly as a pair of fractions. KSC asked how the run of steps can be kept, four ways.
 
 **The exact record**: every step multiplied in, in fractions. Nothing lost; but the record grows by about fifteen bits a
 step, 15,288 bits after a thousand, and does not stop growing.
@@ -81,12 +81,12 @@ play the whole is kept best by counting writes, not by keeping the slot each wri
 
 ## The K a play demands
 
-How large must K be for the slot to move at all? Large enough that the step reaches past the middle of home's slot:
-236 at half the speed of light (π/|Ω₁| in the writer's angle), so 256; at
-a quarter, 1,178, so 2,048; at a tenth, 7,776, so 8,192. All three came out as written. Thomas's turn is of second order
-in the speed, so the K it needs just to register grows as 1/(β²t): small effects need large K. This is R1659's link to
-physics in a concrete case: the K a write needs is set by the play, by the size of what it must keep against the size of
-a slot.
+How large must K be for the slot to move at all? Large enough that the step reaches past the middle of home's slot: 236
+at half-slope ½ (π/|Ω₁| in the writer's angle), so 256; at half-slope ¼, 0.47 of the speed of light, 1,178, so 2,048;
+at half-slope 1/10, 0.20 of it, 7,776, so 8,192. All three came out as written. Thomas's turn is of second order in the
+speed, so the K it needs just to register grows as 1/(β²t): small effects need large K. This is R1659's link to physics
+in a concrete case: the K a write needs is set by the play, by the size of what it must keep against the size of a
+slot.
 
 ## What it means, and what is next
 
@@ -118,4 +118,11 @@ against the kept frame's, with whole turns counted; for small errors the slope i
 them in radians, through the arctangent, which is the writer's translation, and the first three runs laid or read their
 slots through it as well; `runs/ksc/slopes.txt` gives each in both.*
 
-*Note, 20 December 2026 (R1698; Tom: "proceed with your recommendation", then "yes" to bringing the essays in line): a stock-take sorted every run on the cycle by what could show the hypothesis false (`../../plans/stock-take-3-dec-2026.md`). What KSC's first run found is identities of the slots and a known step kept, a reproduction. None of it could have failed because the hypothesis was wrong. The read–write cycle stands as a complete π-free reformulation, adequate wherever it has been taken, that as stated predicts nothing of its own: its tick and K are free numbers, and its weight is a premise. What it says the write keeps or loses is true of the construction, not evidence about the world. Runs on it wait for a claim that commits to a number the classical account does not give: the tick tied to something the cycle names, or a thing's K named before its data.*
+*Note, 20 December 2026 (R1698; Tom: "proceed with your recommendation", then "yes" to bringing the essays in line): a
+stock-take sorted every run on the cycle by what could show the hypothesis false
+(`../../plans/stock-take-3-dec-2026.md`). What KSC's first run found is identities of the slots and a known step kept,
+a reproduction. None of it could have failed because the hypothesis was wrong. The read–write cycle stands as a
+complete π-free reformulation, adequate wherever it has been taken, that as stated predicts nothing of its own: its
+tick and K are free numbers, and its weight is a premise. What it says the write keeps or loses is true of the
+construction, not evidence about the world. Runs on it wait for a claim that commits to a number the classical account
+does not give: the tick tied to something the cycle names, or a thing's K named before its data.*

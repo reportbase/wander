@@ -127,7 +127,11 @@ accumulate into a record; a next read that meets those writes as paint and leave
 the series' central hypothesis is that it is not only how observing works but what happens in the world: reads and
 writes in turn (*Reads and Writes*, "The central hypothesis").
 
-**Discrete things read; continuous reads write.** A thing is its writes, discrete, with a size; what it does is read, and the read is continuous, one whole map with no scale. What the read leaves is a write, discrete again, which becomes part of a thing or its record and is met as paint by the next read. The discrete and the continuous change places at every step of the read–write cycle.
+**A read, on a continuous map, leaves a discrete write.** No thing reads: a thing is a write, discrete (R1679; the
+working wording, provisional until a write is understood, R1713), and what is read is a relation space. The read is one
+act, discrete too, a ring of K places on a map that is continuous and has no scale (R1707). What it leaves is a write,
+which becomes part of a thing or its record and is met as paint by the next read. So read and write take turns, both of
+them discrete, and what is continuous is the map each read lies on.
 
 The mean and the median are the cycle seen at its two ends. The median is what the cycle's present half can compute;
 the mean is what its kept half can carry. In the exact cases the series has run, the cycle does real work: a gravity
@@ -139,13 +143,14 @@ each is the kind of number it is.
 ## 6. Since: K and N relation spaces
 
 Added 15 December 2026. The split this essay draws, the sky now against the normal for the date, has since been given
-its plainest name. Tom: "so it's really k geometry vs n geometry" (R1658). K is set after the thumb, its layout free to
-every thing (R1669), as large as it needs to be (R1657, R1661, R1663), and a read is fixed by K alone: the median at the corner,
-ratios, the bit, at a cost that does not grow with what lies out there. The mean belongs to the N relation space: it needs every
-value, a whole counted or declared, and a finite first moment. One care: §2's point that a running mean is two numbers,
-and Munro and Paterson's that an exact median of a stream needs more storage, still stand. The read's median is not a
-data median kept; it is the stage's, at the corner whatever the paint. The contrast is what each needs, K alone against
-the whole, not how much memory either keeps.
+its plainest name. Tom: "so it's really k geometry vs n geometry" (R1658). K, the thumb and the map come as one
+package, none first (R1702). K's layout is free to every thing (R1669), it is as large as it needs to be (R1657, R1661,
+R1663), a small K a focus and a large one a spread, and a read is fixed by K alone: the median at the corner, ratios,
+the bit, at a cost that does not grow with what lies out there. The mean belongs to the N relation space: it needs
+every value, a whole counted or declared, and a finite first moment. One care: §2's point that a running mean is two
+numbers, and Munro and Paterson's that an exact median of a stream needs more storage, still stand. The read's median
+is not a data median kept; it is the stage's, at the corner whatever the paint. The contrast is what each needs, K
+alone against the whole, not how much memory either keeps.
 
 A day later the split was named as the series' own: Tom: "Separating k geometry from n  geometry is what is new" (R1666).
 The weather report's two numbers are old, and so are the median's robustness, the mean's need for a whole and a stream's
@@ -164,4 +169,11 @@ history: essay 22 §13, essay 27 §11. Munro, J. I., and Paterson, M. S. (1980),
 storage", *Theoretical Computer Science* 12(3), 315–323. Demos: `theorem6.html` (the
 median kept, the mean not), `one-read.html` (one read), `pool.html` (the cycle played).
 
-*Note, 20 December 2026 (R1701, R1702; Tom: "nothing  picks a point, they are just facing and  their capacity forces a selected point.", then "it's still unclear the order, it all seems to come to together as a package", then "update the papers and essays"): where this essay takes a point and picks another, read it as the outcome, never an act. Nothing picks: a thing faces, which gives the relation space its orientation, and the read's finite capacity forces a selected point, since K slots need edges and the first is the corner; which slot is kept is the play's. "The thumb" stays, as a metaphor for what the capacity forces. The capacity, the thumb and the density map come as one package, each implying the others, none first; the cycle repeating makes the map the Cauchy, still a premise (R1686). Where it says K is set after the thumb, or comes second, that order is withdrawn, not reversed (R1661's); what K sets, a focus or a spread, stands. No number changes (R1698); *Reads and Writes* §3 has the account. Body unchanged.*
+*Note, 20 December 2026 (R1701, R1702; Tom: "nothing  picks a point, they are just facing and  their capacity forces a
+selected point.", then "it's still unclear the order, it all seems to come to together as a package", then "update the
+papers and essays"): where this essay takes a point and picks another, read it as the outcome, never an act. Nothing
+picks: a thing faces, which gives the relation space its orientation, and the read's finite capacity forces a selected
+point, since K slots need edges and the first is the corner; which slot is kept is the play's. "The thumb" stays, as a
+metaphor for what the capacity forces. The capacity, the thumb and the density map come as one package, each implying
+the others, none first; the cycle repeating makes the map the Cauchy, still a premise (R1686). No number changes
+(R1698); *Reads and Writes* §3 has the account.*

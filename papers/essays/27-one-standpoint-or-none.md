@@ -14,8 +14,8 @@ Ask the same question standing somewhere ("what here looks like the thing in fro
 differently. There is a look, a front and a behind, and everything is seen in terms of the one thing looked at.
 
 This essay sets the two side by side. In the series' words, cosine similarity is the dual hemispherical vantage (DHV),
-from no standpoint; a read about a query is the single hemispherical vantage (SHV), from one standpoint.
-They agree wherever both apply, and the places they part show what each one is.
+from no standpoint; a read about a query is the single hemispherical vantage (SHV), from one standpoint. In front of
+the look they rank things alike, and the places they part show what each one is.
 
 The order: the two questions (§1), cosine from no standpoint (§2), a read from the query (§3), one shared denominator
 (§4), where the two agree and where they part (§5), what the words showed (§6), what the lengths carry (§7), not a
@@ -108,25 +108,29 @@ This was checked on the data (SHD run 2): rounded to twelve figures, the two ran
 (Run 1 missed by the last digit: each list holds a pair twice, the two copies' cosines equal to the last bit and their s,
 read from each word in turn, not. Run 2 rounded first and the ranks met.)
 
-So the read cannot beat cosine on the things in front. It is not meant to. Two accounts of one geometry agree wherever both
-apply (R950). What separates them is what each needs and what each covers:
+So the read cannot beat cosine on the things in front. It is not meant to. Here the two accounts agree, for the reason
+just worked out; that was found for this case and is not owed in every one (R950, R1710). What separates them is what
+each needs and what each covers:
 
 - **The standpoint.** Cosine needs none. The read needs one: the query, which is not compared but looked from.
 - **The behind.** Cosine ranks what is behind the query. The read has a horizon there. In one of the word lists, five
   pairs of 353 (1.4%) were behind; cosine gave them values, the read gave them none.
 - **The trigonometry.** Cosine is the cosine of an angle. The read is a ratio of parts.
 
-The same thing happens in a menu bar, which shows why the two are so easily taken for each other. The games page's bottom
-bar holds a game's tools on a ring: with more tools than the screen fits, it shows about as many as fit, whatever the
-number of tools, the rest past the bar's ends, brought round by turning it. That is K, not N, on a screen (essay 16). But
-the code that does it is the dual hemispherical vantage's: each tool at an equal turn, `angle + i·π/N`, put on the screen by
-`tan`, the ones drawn found by `atan`, the ring closing on itself after a half turn. A single vantage would hold a slope for
-the focus, place the others by composing slopes, (s + a)/(1 − sa), cull by comparing slopes, and have a fan running to a
-horizon, never a loop; the wrap would be a count of the tools, not a turn. Both give the same chips in the same places. So
-the bar works, and it is still not a read. Nothing in what it shows says which form made it; only what the code holds does:
-an angle, π and a closing, or a slope, a composition and a horizon. They part only where the dual vantage has what a read
-cannot (a closing, a total, turns in space that do not commute), and until a problem reaches one of those nothing forces
-anyone to tell them apart. That is how the conflation survives: because it can. (R1264.)
+The same thing happens in a menu bar, which shows why the two are so easily taken for each other. The games page's
+bottom bar holds a game's tools on a ring: with more tools than the screen fits, it shows about as many as fit,
+whatever the number of tools, the rest past the bar's ends, brought round by turning it. That is K, not N, on a screen
+(essay 16), and a ring is a read's own shape: places joined each to the next and the last to the first, closed from
+inside by that join with no total (R1704, R1707). The bar is the stage, and the tools on it are the play (R1574). But
+the code that does it is the dual hemispherical vantage's: each tool at an equal turn, `angle + i·π/N`, put on the
+screen by `tan`, the ones drawn found by `atan`, the ring closed by measuring a half turn round it. A single vantage
+would hold a slope for the focus, place the others by composing slopes, (s + a)/(1 − sa), and cull by comparing slopes.
+Past the horizon the composing brings a tool back on the other side, so the ring closes by its join, the last tool to
+the first, with no turn measured. Both give the same chips in the same places. So the bar has a read's shape, and the
+code that draws it is still not a read's. Nothing in what it shows says which form made it; only what the code holds
+does: an angle and π, or a slope, a composition and a join. They part only where the dual vantage has what a read
+cannot (a total, turns in space that do not commute), and until a problem reaches one of those nothing forces anyone to
+tell them apart. That is how the conflation survives: because it can. (R1264.)
 
 ## 6. What the words showed
 
@@ -167,10 +171,10 @@ The kill stays recorded. It is a fact about these vectors and this list, not a r
 The Cauchy is the law of directions spread evenly from a standpoint: a uniform sky. Are a vocabulary's directions like
 that, seen from any one word?
 
-Far from it. Within 45° of a word, the corner in every direction at once, a uniform sky in 50 dimensions would put about
-seven in a billion of all directions. The vocabulary puts four in ten thousand there: about 67,000 times as many. Taking
-away the mean vector, which is known to lean all the vectors one way (Mu and Viswanath 2018; Ethayarajh 2019, cited from
-memory, not opened), roughly halves it, and leaves it still about 29,000 times the uniform share.
+Far from it. Within 45° of a word, the corner in every direction at once, a uniform sky in 50 dimensions would put
+about three in a billion of all directions. The vocabulary puts four in ten thousand there: about 133,000 times as
+many. Taking away the mean vector, which is known to lean all the vectors one way (Mu and Viswanath 2018; Ethayarajh
+2019, cited from memory, not opened), roughly halves it, and leaves it still about 58,000 times the uniform share.
 
 So the Cauchy about a query is not the law of a vocabulary. The vectors bunch in a narrow cone. That is a fact about what
 the training wrote, not about the read.
@@ -222,10 +226,10 @@ writes, kept between inputs. The activations and the attention cache are tempora
 reaches through one input, and cleared after. (R1048; the sorting a reading.)
 
 And one more, after Tom: "The problem with dhv and why the natural world does not use it is because it's not real time,
-it's historical, it's a record of writes that have occurred." An embedding is that record. It is trained on writing that
-has already happened and frozen at its cutoff, so "more like this" is history consulted: two entries of the record
-compared, from no standpoint. A look is now. (R1049; the DHV whole, the limit, is still made by no writes, R890;
-what is a record is every representation anyone has.) It is a compressed record, far smaller than its corpus, which is what
+it's historical, it's a record of writes that have occurred." An embedding is that record. It is trained on writing
+that has already happened and frozen at its cutoff, so "more like this" is history consulted: two entries of the record
+compared, from no standpoint. A look is now. (R1049; the DHV whole is a declaration, not a record, R890, R1667; what is
+a record is every representation anyone has.) It is a compressed record, far smaller than its corpus, which is what
 lets it be held at all; a complete record of what it was trained on would be as large as the writing itself (R1050).
 
 ---

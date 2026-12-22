@@ -90,10 +90,10 @@ Run 1 ran Thomas's step as a cycle: a thousand steps, each a pure boost in the m
 leftover kept and the next laid on it. Three ways of keeping were set side by side.
 
 In fractions the frame's turn was kept exactly: after a thousand steps it was the step's pair raised to the thousandth
-power, to 10⁻⁶¹, and the speed was still exactly ½. The price was the record: 12.55 bits more every step, 12,551 bits by
-the end, without bound. In floating point, kept as pairs with no function call, or as angles summed with five calls a
-step, the size stayed fixed and the drift was tiny, about 10⁻¹⁷ of a radian a step, under 2·10⁻¹⁴ in all against a
-total turn of −13.33.
+power, to 10⁻⁶¹, and the half-slope was still exactly ½, a speed of four fifths of light's. The price was the record:
+12.55 bits more every step, 12,551 bits by the end, without bound. In floating point, kept as pairs with no function
+call, or as angles summed with five calls a step, the size stayed fixed and the drift was tiny, about 10⁻¹⁷ of a radian
+a step, under 2·10⁻¹⁴ in all against a total turn of −13.33.
 
 That is the read–write trade in a small case. To keep the leftover exactly is to keep a record that grows with every
 write. To keep a fixed size is to lose a little each time. A write that kept one of K slots, the cycle's own way, would

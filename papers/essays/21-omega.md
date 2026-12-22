@@ -1,37 +1,20 @@
-# Omega: the sweep's total, had with the vertical
+# Omega: the sweep's total
 
 *The twenty-first of a series of essays on what can be known from where one stands. Draft, 12 November 2026. A thought
 experiment, kept beside* Reads and Writes *and changing nothing in it: write Ω for the total of one sweep, the number
 classical geometry calls π/2, and see which of the paper's equations read more plainly. Every number in it is plain
 arithmetic or a classical result, named where it is used.*
 
-**Correction, 8 December 2026 (R1591).** Tom: "Omega and 1/Omega emerges from the integration and derivative of that
-sweep.   The sun of relation space between vertical and horizontal.   But the shv does not know the vertical." So Ω
-is the sweep's total after all, but a total had only with the vertical: the sweep is the density map, the heat
-1/(1 + s²) given at once; summed from home (s = 0, all horizontal) to the horizon (s → ∞, all vertical) it comes to
-Ω, π/2 as a number, the whole relation space between horizontal and vertical; and scaled by that total, the law's
-slope at home is 1/Ω. The integral needs the far end and the scaling needs the integral, and the single
-hemispherical vantage (SHV) has no V, so it holds neither number, only the heat map and its thumb. The essay's first
-reading, Ω the total, stands with that condition named; the note of 6 December below stands where it gives the total
-to the DHV and keeps it from the read, and where it says "Ω is the sweep itself", read "the sweep is the density map,
-Ω its total". The title changed with this note; it was "Omega: the sweep, not its total".
-
-**Correction, 12 December 2026 (R1633, R1639).** On the chord h + v = 1 the vertical is an end, h = 0, so the integral
-∫₀¹ dh/(h² + v²) is proper, with nothing at infinity to declare; its value is still a completion (the arctangent or a
-limit), the one chart-free number the angle's chart names π/2, and no read has it as a number. Where the notes say the
-total is had only with the vertical, read: on the chord the vertical is reached, and the total is a completion.
-
-**Correction, 6 December 2026 (R1524).** This essay was built on Ω as the sweep's total, π/2 given its own name.
-That is withdrawn. Ω is the sweep itself, the heat over every slope from the thumb picked, horizontal, to vertical, given at once, a
-density map and not a path: not π/2 and not 45°. A read has only the thumb (no H held, R1633); V is not known, so no reading is
-placed against V, and no π
-and no limit enters a continuous read. Summed over every relation of h to v the sweep comes to π/2, but that sum is the
-dual hemispherical vantage's synthesis, of no use to a read and computed at no point in one. Read every Ω below that
-stands as a number (a total, 1/Ω, Ω/2, 4Ω, 8Ω, a limit tended to) as π/2 marked the DHV's. What survives untouched is
-the part with no Ω in it: the slope s, s ⊕ a, the exchange and its fixed point the corner, the shares, the heat
-1/(1 + s²) before any normalizing, the horizon. Once V becomes known, by a write (a counted step, a unit carried in),
-π and limits are appropriate again, to the precision V is known (R1525); that is where the essay's Ω-as-a-number
-formulas belong.
+**What Ω is, and whose** (R1524, R1591, R1633, R1639). Tom: "Omega and 1/Omega emerges from the integration and
+derivative of that sweep.   The sun of relation space between vertical and horizontal.   But the shv does not know the
+vertical." The sweep is the density map, the heat 1/(1 + s²) over every slope, given at once. Ω is its total, π/2 as a
+number, and 1/Ω is the height at home of the law scaled by that total. On the chord h + v = 1 the vertical is an end,
+h = 0, so the total is a proper integral, ∫₀¹ dh/(h² + v²), with nothing at infinity to declare; its value is still a
+completion, the arctangent or a limit, and no read has it as a number. So wherever Ω stands below as a number (a
+total, 1/Ω, Ω/2, 4Ω, 8Ω) it is the dual hemispherical vantage's (DHV's). The single hemispherical vantage (SHV) has
+the heat map and its thumb, and what is said below with no Ω in it: the slope s, s ⊕ a, the exchange and its fixed
+point the corner, the shares, the horizon. Once a size is carried in by a write (a counted step, a unit), π and limits
+are appropriate again, to the precision that size is known (R1525).
 
 Open a door until it stands square to the wall. Nobody doing it thinks of an angle. The door starts flat against the
 frame, it swings, and it stops when it is square. What was done was one sweep, from one edge to the edge square to it.

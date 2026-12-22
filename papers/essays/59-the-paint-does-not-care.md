@@ -74,9 +74,11 @@ if the relation space has 1 or 8 members. it doesn't. the stage is configured by
 The paint is whatever shows up where a pointer points: a colour, a fruit, a number, a measured star. Adding a member to
 the relation space changes how many freedoms there are, the weight, how dense the nexus is, the total and where a
 read's K pointers lie. It does not change what any pointer finds. The same fruit shows up wherever the pointers now
-point. There is even a sense in which nothing is lost. Where the new member is empty, the new relation space is the old
-one: the chord is an edge of the triangle. A member added keeps the old stage whole and adds the ways the others stand
-with it.
+point. There is even a sense in which no place is lost. Where the new member is empty, the places are the old ones: the
+chord is an edge of the triangle. A member added keeps the old places and adds the ways the others stand with it. It
+does not keep the old weight on them: along that edge the triangle's weight is 1/(a² + b²)^(3/2), not the chord's own
+1/(a² + b²). What does stay the same, for any number of members, is the read of a pair with the others left free (MEM
+run 1, `plans/mem-plan.md`).
 
 So the count of members is the stage's. It is a configuration, the way K is. Whether a member is a share or a facing is
 a question about how the stage is configured, and the paint is the same under either answer.
@@ -131,11 +133,6 @@ each, up to eight; the stage is configured by the read; why one member or eight 
 R1732 in `papers/serial-parallel-nowhere.md`. Classical: the simplex; the area of the sphere of n directions,
 2π^(n/2)/Γ(n/2), shared among its 2ⁿ orthants; J. C. Reynolds, "Types, abstraction and parametric polymorphism",
 *Information Processing 83* (1983).*
-
-*Erratum, 21 December 2026 (MEM run 1, `plans/mem-plan.md`): "A member added keeps the old stage whole" is true of the
-places, not of the weight. Where the new member is empty, the triangle's weight along the chord is 1/(a² + b²)^(3/2),
-not the chord's own 1/(a² + b²). What does stay the same, for any number of members, is the read of a pair with the
-others left free (MEM).*
 
 *Erratum, 21 December 2026 (R1733): "Whether a member is a share or a facing is not ruled" was ruled the same day: a
 member is a facing. MEM measured what this essay said is the same under every count: a pair's read, for 2 to 8 members

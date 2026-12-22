@@ -224,15 +224,18 @@ other (1/Ω the scaled law's height at home, Ω the heat summed to the vertical,
 The left column is the read's arithmetic: fractions, composition and one rule in three kinds. The right column is where
 a count is held or carried to a limit.
 
-The two columns hold one relation space with different facings (R1105, R1106). A facing is the relation space from
-all of h to all of v (the DHV's quarter turn), with the same heat, corner and exchange in every facing. The left column stays within one facing,
-and so stays in fractions. The right column is a total over facings joined: the clock time a step stands for is its
-share of Ω, one facing's total; an oscillator's period is four facings, 2π/ω; Kepler's period is the whole turn, and his
-time to a point a part of it. One hemisphere is two facings, two heat maps side by side, each with two halves, facing V and facing away from V
-(the near reading s and the far reading 1/s), meeting at its corner; a read holds one hemisphere, and the dual vantage holds both, four facings.
-The Cauchy is the relation, not the paint, so it is the same law in one facing, two or four; only the total changes. And it is
-the same for every shape (R1107): the curve differentiated, the orbit, the oscillator's path change the paint, never the
-stage the steps are taken on.
+The two columns hold one relation space, met over different stretches of the turn (R1105, R1106). The relation space is
+every way h and v stand relative to each other, from all of h to all of v; h and v are its two facings, its members
+(R1733), and it has one heat, one corner and one exchange. The left column stays within it, and so stays in fractions.
+The right column is a total, and the DHV counts its totals in quarter turns joined, a quarter turn being its name for
+the whole relation space once over: the clock time a step stands for is its share of Ω, one quarter turn's total; an
+oscillator's period is four, 2π/ω; Kepler's period is the whole turn, and his time to a point a part of it. One
+hemisphere is two quarter turns, one to each side of home (two facings laid side by side, in the DHV's count), with the
+same relation space on both; that relation space has two halves, V in terms of H and H in terms of V (the near reading
+s and the far reading 1/s), meeting at its corner; a read holds one hemisphere, and the dual vantage holds both, four
+quarter turns. The Cauchy is the relation, not the paint, so it is the same law over one quarter turn, two or four;
+only the total changes. And it is the same for every shape (R1107): the curve differentiated, the orbit, the
+oscillator's path change the paint, never the stage the steps are taken on.
 
 ## 10. What is classical and what is ours
 
@@ -283,4 +286,11 @@ owns, the slope's own flow, it is in the clock, not in the steps.
   an algebraic function of the line) after Pourciau 2001, as usually cited, not opened.
 - SPN rulings cited: R871, R883, R1037, R1062, R1071, R1099, R1100, R1101, R1103, R1104, R1105, R1106, R1107, R1110, R1113.
 
-*Note, 20 December 2026 (R1701, R1702; Tom: "nothing  picks a point, they are just facing and  their capacity forces a selected point.", then "it's still unclear the order, it all seems to come to together as a package", then "update the papers and essays"): where this essay takes a point and picks another, read it as the outcome, never an act. Nothing picks: a thing faces, which gives the relation space its orientation, and the read's finite capacity forces a selected point, since K slots need edges and the first is the corner; which slot is kept is the play's. "The thumb" stays, as a metaphor for what the capacity forces. The capacity, the thumb and the density map come as one package, each implying the others, none first; the cycle repeating makes the map the Cauchy, still a premise (R1686). No number changes (R1698); *Reads and Writes* §3 has the account. Body unchanged.*
+*Note, 20 December 2026 (R1701, R1702; Tom: "nothing picks a point, they are just facing and their capacity forces a
+selected point.", then "it's still unclear the order, it all seems to come to together as a package", then "update the
+papers and essays"): where this essay takes a point and picks another, read it as the outcome, never an act. Nothing
+picks: a thing faces, which gives the relation space its orientation, and the read's finite capacity forces a selected
+point, since K slots need edges and the first is the corner; which slot is kept is the play's. "The thumb" stays, as a
+metaphor for what the capacity forces. The capacity, the thumb and the density map come as one package, each implying
+the others, none first; the cycle repeating makes the map the Cauchy, still a premise (R1686). No number changes
+(R1698); *Reads and Writes* §3 has the account.*

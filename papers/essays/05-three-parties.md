@@ -53,24 +53,30 @@ ratios hold in every drawing. Statements about lengths, angles and areas belong 
 
 ## 3. The sum, and where a read lies in it
 
-One cut is special, because it needs no standpoint: the sum h + v + v₂ = 1. It treats every party alike and uses
-nothing but addition. Each share is a share of a whole, and only a view that holds the whole has shares. It is the
-dual hemispherical vantage's (DHV's) drawing: a line for two parties, a flat triangle for three.
+One cut is special, because it needs no standpoint and no length: the sum h + v + v₂ = 1. It treats every party alike
+and uses nothing but addition. It is the relation space's own frame, every way the three can stand given at once, a
+flat triangle for three parties as it is a line for two, and so it is the frame of what a read holds (R1721, R1617).
+Its 1 is no total counted from outside. More of one party is less of the other two, because the three are sides of one
+relation. The cuts by length, the quarter circle and the octant, are the dual hemispherical vantage's (DHV's) drawings
+of the same ratios.
 
-The triangle shows something about a read very clearly. It holds every way three breadths can share a whole. A
-system's true breadths, taken as shares of their total, would be one point of it, and no common unit moves that point.
-Finding it needs the true breadths, which are amounts, and a read does not have them.
+The triangle also shows very clearly what a read does not have. A system's true breadths, taken as shares of their
+total, would be one point of it, and no common unit moves that point. The point is the DHV's: finding it needs the true
+breadths, which are amounts, and a read does not have them. It has the ways the three can stand, and not which of them
+the sizes make.
 
-What a read has is its thumb, the gap from its pivot to the point picked (H its length, a writer's name; R1633). With a third party it holds two thumbs crossed at a right angle across
-the line of sight, one reading up, v against h, the other across, v₂ against h, and both are the same thumb: no second length.
-So it gives every party that same length; the DHV would write V = V₂ = H, the thumb held to equal both mountains in the
-distance. On the triangle that is equal shares, the centre (⅓, ⅓, ⅓). That centre is the *triple corner*, where every pair
-of parties is at its own corner at once, where the two thumbs both read 1. The whole of the read's geometry follows from
-standing there.
+What a read has is a pivot and a picked point, the gap between them the thumb (H its length, a writer's name; R1633).
+With a third party the picture is two thumbs crossed at a right angle across the line of sight, one reading up, v
+against h, the other across, v₂ against h, and both are the same thumb: no second length. That sizes no one. A read
+gives none of the parties a length (R1674, R1681). What marks a place on its triangle is the swaps. Exchange any two
+parties and one point stays where it is whichever two they are, the centre (⅓, ⅓, ⅓). That centre is the *triple
+corner*, where every pair of parties is at its own corner at once, where the two thumbs both read 1, and the pairs'
+corners and the near field are laid about it with no size in them. The DHV comes to the same centre by declaring sizes:
+it writes V = V₂ = H, the thumb held to equal both mountains in the distance, and equal lengths are equal shares.
 
-The truth lies off the centre by two ratios that no reading carries: how many of the read's lengths, how many thumbs, the
-second party really is, and how many the third is. Amounts brought in from outside move the observer's amounts toward the
-true point. They do not redraw anything.
+The truth lies off the centre by two ratios that no reading carries: how many thumbs the second party really is, and
+how many the third is. Amounts brought in from outside move the observer's amounts toward the true point. They do not
+redraw anything.
 
 **The triangle and the even weight** (OCT run 1, 13 December 2026; Tom: "run oct"). Lay the octant's directions on the
 triangle by sending each along its ray until it meets h + v + v₂ = 1, and ask what even weight the triangle then
@@ -84,7 +90,8 @@ at the line's. Cut into equal pieces of the triangle, measured directions (4,441
 triangle's uneven weight predicts, 0.035 to 0.067 bits a read; cut into equal pieces of solid angle, laid with no
 transcendental call, they lose nothing.
 
-*Demo: the sphere in the cube, step 7 (the triangle, the read's drawing at the centre and a true point beside it).*
+*Demo: the sphere in the cube, step 7 (the triangle, the drawing at V = V₂ = H at the centre and a true point beside
+it).*
 
 ---
 
@@ -256,7 +263,7 @@ other party the same question is asked of each: each party's breadth is known, a
 - **Both known.** The dual hemispherical vantage's (DHV's) view in three dimensions: the solid held whole, its corners computed, no horizon. The
   truth is one point of the triangle.
 - **One known, one not.** One pair is held as the DHV holds it; the other is read from somewhere. With V known, the
-  corner of h and v is computed and V's amounts are exact. V₂ is read on the read's length, its corner with h found,
+  corner of h and v is computed and V's amounts are exact. V₂ is read against the thumb, its corner with h found,
   and its amounts known up to one missing ratio. An amount in one freedom, read in the other.
 - **Both read.** Every direction of the octant is a reading [h : v : v₂], two numbers, laid evenly by area and painted
   by whatever arrives along it.
@@ -493,10 +500,12 @@ Physics* (`../reads-and-writes-physics.md`), §6.1).
 
 ## 12. What it comes to
 
-**Reading and writing.** The dual hemispherical vantage's (DHV's) drawing of three parties is the flat triangle, the sum, needing no standpoint and
-holding the truth as one point. The DHV's description of a read is the wedge, built from a standpoint, holding every
-party at its one length: the triangle's centre. The difference between them is two numbers, one per party, and both are
-amounts. What the observer itself looks down is neither: it is the horizon's heat map, generated from the thumb wherever it looks.
+**Reading and writing.** The flat triangle, the sum, is the relation space's own frame: every way the three parties can
+stand, with no standpoint drawn and no size, and it is what a read holds. Two things on it are the dual hemispherical
+vantage's (DHV's). One is the truth, the true breadths as a single point. The other is the declaration V = V₂ = H,
+which is the centre, and from which the DHV draws the wedge, every party at one length. The difference between the two
+is two numbers, one per party, and both are amounts. A read gives no party a length and has neither. What the observer
+itself looks down is no figure at all: it is the horizon's heat map, generated from the thumb wherever it looks.
 
 **The Cauchy.** It does not stay a one-party curiosity. Swept evenly by area, the wedge's readings are the Cauchy's
 two-dimensional form, every pair keeps its corner, and the near field becomes a third, then a quarter, then 1/(n + 1).

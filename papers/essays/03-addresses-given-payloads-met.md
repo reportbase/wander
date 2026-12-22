@@ -202,21 +202,21 @@ points at the corner, at length 2√2/π, the DHV's measure with π in it. Cap t
 mean, set by the extent (about 8.8 at a cap of a million): the mean appears only once an extent is carried in, and its
 value is set by that bound, not equal to it. A computer's Cauchy has one for the same reason.
 
-**The payload is not lost.** None of the payload goes into making the heat, so all of it arrives, along directions whose heat
-was known before it came, and the Cauchy gives it back four ways. By its ratios: two payloads read against each other, one light over
-another, one colour channel over another, one radius over another, make a direction in the payload's own space, read
-exactly as a direction is and unchanged when the world is scaled (a ratio of two payloads carries no unit; scaling the world
-leaves it, and it is read as a direction is); a shape about a centre comes back whole this way, every
-mode but its overall size, and that size is V again. (Radio astronomers read polarization so: a source's own
-polarization angle, from the ratio of two of its Stokes parameters, is a reading of the payload, unchanged by scale, while
-the Faraday rotation that turns it on the way carries a rotation measure in radians per square metre, and is an amount.)
-By dividing the heat out: what is counted is the heat of the directions
-times the payload's weight, and the heat is known in advance, so dividing by it leaves the payload's distribution,
-as an astronomer flat-fields an image. By undoing the blur: seen from a height, the payload arrives smoothed by the Cauchy
-kernel, whose transform e^(−γ|k|) is never zero, so every mode comes back, as far as the resolution allows; a Gaussian
-blur keeps every mode too, damping the fine ones by k² rather than |k|, but the floor's box blur has zeros, and what it
-drops is gone. And by averaging it: the payload is amounts, and amounts have means. What
-arrives can be averaged; where it arrives cannot.
+**The payload is not lost.** None of the payload goes into making the heat, so all of it arrives, along directions
+whose heat was known before it came, and the Cauchy gives it back four ways. By its ratios: two payloads set against
+each other, one light over another, one colour channel over another, one radius over another, make a ratio with no unit
+in it, unchanged when the world is scaled. Two amounts, each had alone, are two buckets, and their ratio is a ratio and
+no direction (R1681, R1692), however steady it is; a shape about a centre comes back whole this way, every mode but its
+overall size, and that size is V again. (Some payloads do have a direction of their own, where they come as two parts
+of one thing. A source's own polarization angle, which radio astronomers read from the ratio of two of its Stokes
+parameters, is a reading of that kind, a direction in the payload's own space, unchanged by scale, while the Faraday
+rotation that turns it on the way carries a rotation measure in radians per square metre, and is an amount.) By
+dividing the heat out: what is counted is the heat of the directions times the payload's weight, and the heat is known
+in advance, so dividing by it leaves the payload's distribution, as an astronomer flat-fields an image. By undoing the
+blur: seen from a height, the payload arrives smoothed by the Cauchy kernel, whose transform e^(−γ|k|) is never zero,
+so every mode comes back, as far as the resolution allows; a Gaussian blur keeps every mode too, damping the fine ones
+by k² rather than |k|, but the floor's box blur has zeros, and what it drops is gone. And by averaging it: the payload
+is amounts, and amounts have means. What arrives can be averaged; where it arrives cannot.
 
 *Demo: Theorem 6 at a glance: scale, reshape, reshuffle or thin what arrives, and no direction moves.*
 
@@ -276,18 +276,22 @@ Those three properties together are what make the Cauchy usable as the heat of d
 
 ---
 
-## 7. A test: find the turn, find the amount
+## 7. A sort: find the turn, find the amount
 
-The reading gives a rule, offered as a reading and not as a law of nature. A Cauchy variable is a direction, never an
-amount. Where a Cauchy appears beside an amount, the two are separate factors: the amount is the payload, the Cauchy is
-where it lands.
+The reading gives a rule, offered as a reading and not as a law of nature. What the Cauchy weighs, as the heat of a
+read, is directions, never amounts. A Cauchy met in data is something else. It is the paint of some play, fallen evenly
+over the directions, and it says how that play goes and nothing about the heat, which is a premise that no data settle
+(R1695). Where such a Cauchy appears beside an amount, the two are separate factors: the amount is how much arrived,
+the Cauchy is how it fell.
 
-So for any Cauchy met in practice there is a test: **find the turn, and find the amount.**
+So any Cauchy met in practice can be sorted by asking what made it fall that way: **find the turn, and find the
+amount.**
 
 - **The lighthouse.** The lamp turns; that is the turn. The flash is the amount.
-- **A ratio of two normal measurements.** The pair of measurements is a point in the plane. Its direction is uniform,
-  because two independent normals of equal spread look the same in every direction. That is the turn. Its length is the
-  amount, and it cancels from the ratio.
+- **A ratio of two normal measurements.** The pair of measurements is a point in the plane. The points fall alike all
+  the way round, because two independent normals of equal spread look the same in every direction, and that is why the
+  ratio is a Cauchy. Nothing turns, though. Two measurements each had alone are two buckets, and the evenness is their
+  spreads' (R1692). The point's length is the amount, and it cancels from the ratio.
 - **A spectral line.** Spectroscopy already writes a line as a strength times a profile. The strength is an amount, in
   physical units, and the strengths of separate lines add. The profile of a resonance is laid by a phase that turns
   through half a turn as the frequency crosses the line; that is the turn. Spectroscopists read the profile by its centre
@@ -297,12 +301,15 @@ So for any Cauchy met in practice there is a test: **find the turn, and find the
 
 Practice got there first. The reading says why it got it right.
 
-The test can fail, and it has. Seeds falling from a plant spread with a fat tail, and a turn can be named for them: a
-seed leaving its release point straight, every downward direction alike, would land as the hemisphere's Cauchy, its tail
-falling as the cube of the distance. Written down before any data were read and checked on 35 measured wind-dispersed
-kernels, it was wrong: the tails fall about as the square, and the shapes vary as a mixture over wind speeds would make
-them. There the fat tail is amounts, not a turn. So the test is a test: a Cauchy-like law is a turn's heat only where the
-turn can be found, and a fat tail alone does not find it.
+The sort can come out no, and it has. Seeds falling from a plant spread with a fat tail, and a turn can be named for
+them: a seed leaving its release point straight, every downward direction alike, would land as the hemisphere's Cauchy,
+its tail falling as the cube of the distance. Written down before any data were read and checked on 35 measured
+wind-dispersed kernels, it was wrong: the tails fall about as the square, and the shapes vary as a mixture over wind
+speeds would make them. There the fat tail is amounts, not a turn. Nor does every true Cauchy have a turn behind it. Of
+thirty cases classed blind, 17 had a turn or a resonance's pole, 4 were sums whose law is stable, and 7 were a
+designer's choice of the Cauchy for its tail, with nothing producing it (CMU; *Reads and Writes* §12). A turn is the
+read's way to the Cauchy, and the Cauchy has other ways. So a Cauchy-like law in data is an even turn's paint only
+where the turn can be found, and a fat tail alone does not find it.
 
 ---
 
@@ -312,13 +319,15 @@ The theorem is classical in its parts. Here are four cases where the reading let
 answers are known. What the reading adds is where each answer's facts belong.
 
 **Water and wine.** Richard von Mises posed it in 1928: a glass holds wine and water, and the ratio of wine to water is
-somewhere between a third and three. What is the chance it is at most two? Spread your ignorance evenly over the ratio and
-you get 5/8. Spread it evenly over the inverse ratio, water to wine, and you get 15/16. It is the standard case of the
-principle of indifference contradicting itself, and Jaynes left it open. Read from a standpoint, the ratio is a direction,
-[water : wine]. Swapping the liquids carries it to its reciprocal, so every answer that treats them alike puts the chance
-of at most one at exactly a half: the corner, whatever else is assumed. And if one law must hold on every range of the
-ratio, as Jaynes required in his own problems, the only law left is the one even in the logarithm of the ratio, as much
-chance between 1 and 2 as between 2 and 4, and the answer is ln 6 over ln 9, about 0.816.
+somewhere between a third and three. What is the chance it is at most two? Spread your ignorance evenly over the ratio
+and you get 5/8. Spread it evenly over the inverse ratio, water to wine, and you get 15/16. It is the standard case of
+the principle of indifference contradicting itself, and Jaynes left it open. The ratio is no direction: water and wine
+are two amounts, each had alone, two buckets (R1681). But it has the one thing the argument needs, the swap. Exchanging
+the liquids carries the ratio to its reciprocal, so every answer that treats them alike puts the chance of at most one
+at exactly a half, whatever else is assumed, as the swap puts half of any even-handed weight on each side of the
+corner. And if one law must hold on every range of the ratio, as Jaynes required in his own problems, the only law left
+is the one even in the logarithm of the ratio, as much chance between 1 and 2 as between 2 and 4, and the answer is ln
+6 over ln 9, about 0.816.
 
 **The marginalization paradox.** In the 1970s Philip Dawid, Mervyn Stone and James Zidek showed that, under certain
 improper priors, two reasoners from the same data can disagree. One integrates an unknown scale out of the likelihood; the
@@ -336,17 +345,19 @@ from a point on the circle it is ⅓. As the circle recedes it rises to ½. Jayn
 Bertrand's is the near observer's. The answer depends on where the circle lies relative to the one who asks.
 
 **Directions are read by their order.** Robust statistics treats a Cauchy tail as outliers, to be resisted. Read as
-directions, the same readings need no defence. A ratio of two amounts, a slope, the tangent of a bearing: each is a
-direction, and on the slope scale its law has a median and no mean. Over a steady turn the median stays at 1, while the
-part of the mean contributed by readings up to any reach climbs by the same amount, about 1.47, for every tenfold
-further the reach goes, and never settles. So: to summarize directions, take
-the median or the quartiles. To combine two, compose them as turns. To average, average the angle, which is bounded.
+directions, the same readings need no defence. A slope, the tangent of a bearing, the ratio of a vector's two
+components: each is a direction, and on the slope scale the law of an even turn has a median and no mean. (A ratio of
+two separate amounts is not a direction, but where it falls the same way, as with two independent spreads of equal
+size, the same advice serves.) Over a steady turn the median stays at 1, while the part of the mean contributed by
+readings up to any reach climbs by the same amount, about 1.47, for every tenfold further the reach goes, and never
+settles. So: to summarize directions, take the median or the quartiles. To combine two, compose them as turns. To
+average, average the angle, which is bounded.
 
 *Demo: sweeping from zero, the turn counted against itself and against other clocks.*
 
 ---
 
-## 9. What is observed, and a test that can fail
+## 9. What is observed, and what it can say
 
 The heat of directions is not the law of anything observed, and it is easy to run the two together. Every Cauchy met in
 practice, a ratio of measurements, a heavy-tailed sample, a line's profile, is the law of something observed. The reading
@@ -357,12 +368,14 @@ directions*. It is the Cauchy exactly when what arrives is spread evenly by turn
 independent normal measurements of equal spread is. Otherwise it departs from the Cauchy, and the departure is that
 spread, which can be measured on its own.
 
-That makes a claim the usual readings do not, and the claim can fail. An observed law of Cauchy type should have a steady
-turn behind it: a rotation, a phase advancing steadily, or the direction of a pair of independent amounts of equal
-spread. Its departure from the Cauchy should be accounted for by the spread of what arrives, measured independently. Its
-median should stay at the corner exactly when that spread weighs the two sides alike. A Cauchy-type law with no turn to
-be named behind it, or a departure the measured spread does not explain, counts against the reading. Writing a law as the
-tangent of something does not pass the test; the turn has to be there.
+That gives each observed law of Cauchy type two questions to answer, and the answers are about the play. What makes it
+fall evenly? It may be a rotation, a phase advancing steadily, a resonance, a sum of such laws, or two independent
+amounts of equal spread. And does the spread of what arrives, measured independently, account for the departure from
+the Cauchy? The median should stay at the corner exactly when that spread weighs the two sides alike. An account of a
+play can fail here: a turn named for it may not be there, or the measured spread may not explain the departure. Writing
+a law as the tangent of something does not name a turn; the turn has to be found. But what fails then is the account of
+that play. The heat of the directions is not on trial. It is a premise, and a stream that falls as the Cauchy supports
+it no more than a stream that does not counts against it (R1695).
 
 ### The second test
 
@@ -390,7 +403,17 @@ given, so it holds from the start (the first essay, §9; the sixteenth, §1).
 
 ---
 
-## 10. Three cases in data
+## 10. Cases in data
+
+**The shapes of galaxies.** A distant galaxy looks slightly drawn out, and its shape is written as two numbers, e₁ and
+e₂, the two components of one thing. Neither is had without the other: turn the axes and each becomes some of both. So
+here is a direction in data, e₁ against e₂, the relation of h and v itself (R1692). On about three million galaxies of
+the KiDS survey, in five patches of sky, the angle is spread evenly all the way round, and the ratio of the two falls
+as the Cauchy, its quartiles within 0.6 per cent of the even turn's. Shuffle the galaxies, so that each keeps its e₁
+and takes another's e₂, and the quartiles move off by 4 to 6 per cent: the law was the pair's, and not either number's.
+The predictions were written down before the data were fetched (ISO). What this shows is how the sky's shapes fall,
+which way round being no matter to them, and not that the heat of a read's directions is the Cauchy. Ground motion,
+north against east, is a second case of the kind (SMN).
 
 **Gravitational-wave noise.** The LIGO detectors at Hanford and Livingston record a strain that, after whitening, is
 mostly noise. Take one detector alone, sample by sample, and a Cauchy fits its values far better than a normal
@@ -399,17 +422,17 @@ one loud transient: a Student t with about sixteen degrees of freedom fits far b
 the values shrink as one over the square root of the block length, which nothing with a Cauchy law could do. The values
 are amounts, and they behave like amounts.
 
-The Cauchy is elsewhere: in the *direction* of the pair, Livingston against Hanford, read at the same instant. That
-direction is close to uniform by turn. Drawn at one length by each channel's own spread, the median ratio sits at 0.999,
-the quartiles at −0.998 and +1.000, and averaging over blocks of up to a thousand samples does not shrink its spread at
-all. Its small departure from uniform is the test. Pair each sample of one detector with the other's from eight seconds
-away. That keeps each channel's own law and destroys their joint timing, changing what arrives together while keeping
-each direction's ingredients. The departure comes back to within a ten-thousandth, on two separate stretches of data,
-with the predictions written down before the data were fetched. So the departure belongs to each channel's own spread,
-not to anything the two share. The reading said where to look, in the direction and not in the amount, and what a
-departure would mean.
-
-*Erratum, 18 December 2026.* What is called the direction of the pair below is their ratio. LIGO's two detectors are two instruments, each had alone: buckets, not h and v (R1692). Their ratio carries the turn's numbers because the ratio of two independent channels of equal spread is a Cauchy, as the ratio of two normals is; it shows the law, not a direction. The direction read as h and v itself is a galaxy's shape, e₁ against e₂ (ISO), and ground motion, north against east (SMN); see the physics paper §9 and `plans/ligo-audit.md`.
+The Cauchy is elsewhere: in the *ratio* of the two, Livingston over Hanford, read at the same instant. It is a ratio
+and no direction. The detectors are two instruments, each had alone, two buckets (R1692), and the ratio of two
+independent channels of equal spread is a Cauchy as the ratio of two normals is, with no turn behind it. Drawn at one
+length by each channel's own spread, the median ratio sits at 0.999, the quartiles at −0.998 and +1.000, and averaging
+over blocks of up to a thousand samples does not shrink its spread at all. Plotted as a point the pair falls almost
+evenly all the way round, and its small departure from even is the test. Pair each sample of one detector with the
+other's from eight seconds away. That keeps each channel's own law and destroys their joint timing, changing what
+arrives together while keeping each ratio's ingredients. The departure comes back to within a ten-thousandth, on two
+separate stretches of data, with the predictions written down before the data were fetched. So the departure belongs to
+each channel's own spread, not to anything the two share. The sort said where to look, in the ratio and not in either
+amount, and what a departure would mean (the physics paper §9; `plans/ligo-audit.md`).
 
 **The quasar dipole.** An observer moving through a sky of distant sources counts more of them ahead than behind. With no
 limit on brightness, that census is a count of directions alone, and the motion turns a uniform sky into a Cauchy on the
@@ -457,16 +480,15 @@ apart, while the telescope reads the hole itself.
 long ago without its name. A spectral line's Lorentzian is the heat of a phase's turn: the Cauchy in frequency from a
 standpoint whose height is the fading rate. Its width and the excited state's lifetime are that one height read two
 ways, and for the sodium D2 line, measured independently by spectroscopy and by decay in flight, their product is
-1.0010 ± 0.0025. Berry's geometric phase belongs to the directions visited (half their solid angle), the dynamical phase
-is an amount. Quantum mechanics makes the split with its density matrix. Born's weight over the slope between the
+1.0010 ± 0.0025. Berry's geometric phase belongs to the directions visited (half their solid angle), the dynamical
+phase is an amount. Quantum mechanics makes the split with its density matrix. Born's weight over the slope between the
 analyser and the state is the heat, the same law whatever arrives, and the state that arrives is the paint, met only as
 its density matrix, each click a write. Change a source of one pure state, or turn it, and the law's shape over the
 analyser's turn stays, while where it peaks and how many clicks come move, as the second test sorts them. A source that
 spreads its states evenly, by real-valued amplitudes or by complex ones, sends one paint either way, unpolarized light,
 which every analyser setting passes half of: the same paint in every slot, so the frame is the heat's layout alone. How
-the source spread them is its own build, and no read on single copies meets it. And the test that can fail has failed
-once, in the open: wind-dispersed seeds have fat tails but not the turn's shape, a mixture of amounts (§4.3, §8.1, §8.4,
-§11).
+the source spread them is its own build, and no read on single copies meets it. And the sort has come out no in the
+open: wind-dispersed seeds have fat tails but not the turn's shape, a mixture of amounts (§4.3, §8.1, §8.4, §11).
 
 ---
 
@@ -477,9 +499,11 @@ report the median and quartiles; spectroscopists report a line's centre and half
 methods were built to do the same wherever tails are heavy.
 
 The usual reasons are that the mean does not exist and that the median is robust. Both are true, and both say only that
-the median *works*. The reading says why it is the *right* summary. The quantity is a direction read from a standpoint;
-its law, on the scale it is reported in, has a median and no mean; and the median is the corner, the place where the two
-parties' readings meet. Reporting the median is reporting where the read's own geometry puts the middle.
+the median *works*. The reading adds whose it is. The median that practice reports is the paint's: the place with half
+of what arrived on each side. The corner is the stage's median, the read's own middle, there whatever arrives, and
+nothing of one can be read off the other (R1718). They fall together when the paint is even over the directions. Then
+the record has the shape of the read's own law, a middle and no mean, and the median, with the quartiles either side of
+it, is the *right* summary: there is no mean to report.
 
 The reading also says when the median stops being right.
 

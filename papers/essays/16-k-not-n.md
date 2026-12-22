@@ -53,10 +53,11 @@ readings link to it (§11).
 Then the two pairs part, in five places.
 
 - **Who lays out the addresses.** A computer's address space exists before the first read: a known size, addresses
-  counted from 0 to N − 1, an end, and an error past it. Someone laid that out, and laying out a space of known size takes
-  a count held. An array whose `sizeof` is known is a declared thing (essay 12). A read has no addresses at all: it
-  has directions and their heat, given by its turn, uniform by the turn's own measure, from home toward a horizon it never
-  reaches. There is no N among them, no last place, and no end to fall off.
+  counted from 0 to N − 1, an end, and an error past it. Someone laid that out, and laying out a space of known size
+  takes a count held. An array whose `sizeof` is known is a declared thing (essay 12). Nobody lays out a read's
+  places. It has its directions and their heat, given by its turn and uniform by the turn's own measure, and its K
+  places on them, from home to the horizon, the last one ending there. There is no N among them, and no end to fall
+  off.
 - **What a read returns.** A computer's read returns an amount: a byte, an integer, a float, in whatever unit the
   program agreed. A read here returns a direction and the paint arriving along it, with every amount along that
   direction already gone. Nothing in it would change if the world were k times as large.
@@ -116,12 +117,13 @@ memory, not to the geometry, which is given before anything arrives.
 
 ### Heat, not addresses
 
-The words in this essay are the programmer's, and a programmer's addresses are discrete: places counted in a layout.
-A read has none. What it has is a heat over its directions, the Cauchy: continuous, hottest along the look
-and cooling toward the horizon, with nothing counted in it (*Reads and Writes* §3, "Where the heat comes from"). Where this
-essay says "the read's addresses" or "K addresses", it uses the word as a metaphor, the one that connects the Cauchy to
-computing: read it as K places counted off at the heat's quantiles, the heat under them. The heat is given; the paint is
-met.
+The words in this essay are the programmer's, and a programmer's addresses are discrete: places counted in a layout,
+from an origin, so many of them. A read has no such layout. What it has is a heat over its directions, the Cauchy:
+continuous, hottest along the look and cooling toward the horizon, with nothing counted in it (*Reads and Writes* §3,
+"Where the heat comes from"); and on that heat K places, equal in heat, each meeting whatever shows up there (R1707).
+The map is continuous and the read on it is discrete. Where this essay says "the read's addresses" or "K addresses",
+it uses the word as a metaphor, the one that connects the Cauchy to computing: those K places, with the heat under
+them. The heat is given; the paint is met.
 
 This is not a claim that geometry proves anything new about concurrency. It is the other way: a principle computing
 already holds, applied to geometry, says why the read's world has no races to manage. It does not make a computer
@@ -139,9 +141,11 @@ Read the two letters by the two acts:
 
 - **N is a count of the whole.** To know N is to know the whole: how many there are, which is to know the size, V, and how much
   is in it. No read gives that. The first essay's test sorts it at once: double the world and N doubles.
-- **K is a read's.** A read never has V, the mountain in the distance (it has one length, its own H, the thumb
-  held up, and V was never in a reading), so it never has N. What it has is K, its own fineness, read continuously (counted, it is K addresses), fixed before
-  H is chosen and unchanged by anything looked at.
+- **K is a read's.** A read never has V, the mountain in the distance, and V was never in a reading, so it never has
+  N. What it has is K, its capacity: K places on a continuous map, home to the horizon, and no more than K (R1707).
+  The K places, the thumb they are laid about and the map come as one package, none first (R1702). The thumb is the
+  corner of that layout; H is a writer's name for its length, and no length is held in the read. Nothing looked at
+  changes K.
 
 The Cauchy is the map from a world of N to a holding of K. Its heat spreads the read's K over a world of any size, and
 counted as K addresses it puts them: in
@@ -341,10 +345,13 @@ the places' middles are the half-Cauchy's eight evenly spaced quantiles, 0.099 t
 between places 3 and 4, found with no length; a reading and its reciprocal go to places k and K − 1 − k; scaling v and h
 together moves no index.
 
-That code belongs to the dual hemispherical vantage (DHV), and it should be said so. It evaluates an arctangent, which takes π, and it floors, which
-takes K; both are the DHV's tools for describing where the read's addresses fall. A read evaluates nothing: its
-turn passes the places in order, and the share passed is met, not computed. A program recreates the read's situation
-by a boundary: the world a generator with no length across, the read K slots of its own, and the DHV's arithmetic
+The arctangent in that code belongs to the dual hemispherical vantage (DHV), and it should be said so: it takes π, and
+it names one place by its share of the whole turn. K and the places are the read's. K is its capacity (R1703), and the
+places follow from the map and K alone: a program can find which one a slope is in by comparing with the corner and
+carrying the half kept over the whole again, with no table, no total and no π (R1700; §10, "Reading the slots without
+a table"). That is the program's work, and it takes steps. In the read itself nothing is computed and nothing is
+passed in order: the paint lands in all K places at once (R1541). A program recreates the read's situation by a
+boundary: the world a generator with no length across, the read K slots of its own, and the geometry's arithmetic
 between them (essay 12, §6).
 
 Against it, an array of known length: `Math.floor(N * x / X)` needs the size X. With N = 8 and X = 100 the amounts 10,
@@ -376,12 +383,12 @@ constant: the payload without its size is the log-values less their mean, unchan
 by exactly its logarithm.
 
 **One array per facing.** A circle has four facings, the quadrants, and can be stored as four arrays on one lattice,
-places at (k + ½)·(π/2)/K. Reading one backwards is the reciprocal. A sphere is eight, one per octant. A reading carries no
-sign, so from a standpoint every facing is the same array, and a read stays within one. Joining two needs their values
-to meet at the shared end in one unit, which needs each array's size, which no reading fixes. The DHV has the sizes
-and the four joined into a closed circle; a read cannot tell whether two ends meet. Not knowing the size is also what
-makes the corner and the horizon: the declared array ends at an amount; the read's ends at a direction, [0 : 1], where
-its chart runs out.
+places at (k + ½)·(π/2)/K. Reading one backwards is the reciprocal. A sphere is eight, one per octant. A reading
+carries no sign, so from a standpoint every facing is the same array, and a read stays within one. Joining two needs
+their values to meet at the shared end in one unit, which needs each array's size, which no reading fixes. The DHV has
+the sizes and the four joined into a closed circle; a read cannot tell whether two ends meet. Not knowing the size
+shows at the far end, not at the corner, which is there with sizes or without them (R1718): the declared array ends at
+an amount; the read's ends at a direction, [0 : 1], where the chart v/h runs out.
 
 **Growth.** A dynamic array still holds its count, but every growth rewrites the one number, and what moves when it does is
 exactly what divided by it. An index counted from the start survives an append. An index from the end moves, and so does
@@ -467,12 +474,14 @@ The *horizon*, h = 0, the reading's own infinity, which no read reaches.
 
 ## 10. The cull
 
-Now the K addresses can be laid along distance. The dual hemispherical vantage's (DHV's) account of where they fall, with its tangent and its π, is
+Now the K addresses can be laid along distance. The dual hemispherical vantage's (DHV's) account of where they fall,
+with its tangent and its π, is
 
   d_k = H·tan(kπ/2K),  k = 1, …, K − 1,
 
-the Cauchy's quantiles with its scale at H. The heat they sample is the read's; the places are a count, and the formula placing
-them is the DHV's.
+the Cauchy's quantiles with its scale at H. The heat is the map's. The places are the read's, K of them laid from the
+map and K alone (R1700); the tangent and its π are the DHV's way of writing down where they fall, and H is an amount,
+put in to lay them along distance.
 
 - Since tan(π/4) = 1, the middle boundary is d = H, one thumb away, whatever H is: half the addresses inside the corner and
   half past it, at every H. H moves the split; it never changes the count.
@@ -704,12 +713,14 @@ and everything a machine calls a measurement. A law needs no memory; a
 history does. ("Law" in the geometric sense only, a relation among one read's directions: the sorting stays read and
 write, with no third kind.)
 
-**An iterator, not an index.** One more contrast belongs in this list. Random access, `mem[a]`, needs an address
-space laid out beforehand with a fixed origin: a counted one. The read of this essay is sequential and relative. It
-sweeps forward from where it stands, and where it stops is the next start; it holds a step, never a position. It can
-turn round and sweep back, but landing exactly where it began takes a count kept or a mark left, which is state the
-read itself does not carry. The arctangent, which turns a reading straight into a slot number, is the index operator;
-used on the read's side it eliminates the sweep.
+**A frame, not an index and not an iterator.** One more contrast belongs in this list. Random access, `mem[a]`, needs
+an address space laid out beforehand with a fixed origin: a counted one. An iterator needs no layout, but it takes one
+element at a time and keeps where it has got to. The read of this essay is neither. It is the frame of §1: K places
+from home to the horizon, all filled at once, none looked up and none before another (R1541, R1584). Order belongs to
+reads taken one after another. Between two of them the pivot may have moved, and coming back to exactly where the
+first was taken needs a count kept or a mark left, which is state the read itself does not carry. The arctangent,
+which turns a slope straight into a slot number, is the index operator; used on the read's side it puts one place
+where the whole frame was.
 
 ## 14. What it changes
 

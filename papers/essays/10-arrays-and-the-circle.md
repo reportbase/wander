@@ -78,13 +78,15 @@ in amounts. A read holds each array only up to its own factor, the size no readi
 two ends meet. The DHV holds the sizes, and which facing each array is, and so it joins the four into the closed
 circle or the eight into the sphere.
 
-**Not knowing the size makes the corner and the horizon.** This is the array's way of saying what the first essay said
-about the missing V. With an array's size known, its far end is at an amount, the other party's whole, the
-mountain in the distance. The ruler is then the number line, on which the point where the two parties are equal is simply
-computed. Not knowing it, a read whose sweep is a turn has only its own one length, its thumb, and v = h becomes its
-split of near from far and the median of its readings: the corner. With no size, the array's far end is no amount at all,
-only a direction, [0 : 1], where the chart v/h runs out: the horizon. Both are the read's because the size is missing.
-With the size held, there is neither.
+**The corner needs no size; the horizon stands where one would be.** The corner is v = h, the one place the exchange
+of the two parties leaves unmoved. It is there before any size is given and before any heat is laid, and under the
+turn's heat it is the median of the readings (R1718). Give the two parties sizes and it is still there: two equal
+amounts are the same corner, found in amounts only up to V*/H, the other's true size over the thumb (R1677). What a
+size changes is the far end. With an array's size known, the array ends at an amount, the other party's whole, the
+mountain in the distance, and the ruler is the number line. Without it the far end is no amount at all, only a
+direction, [0 : 1], where the chart v/h runs out: the horizon. This is the array's way of saying what the first essay
+said about the missing V. A read has the corner either way; what it lacks is a size, and where the size would be it
+has the horizon.
 
 **The read's arrays and the DHV's.** The first essay's two sides give four kinds of array, two each.
 - **The DHV's circle** is a constant array of known length, every entry the radius. Its one value needs no storing, so the
@@ -259,10 +261,12 @@ is not a count (essay 2 §9).
 
 ## 5. The nesting, the pyramid and the fast transform
 
-**The places nest.** The map θ ↦ 2θ, each angle taken twice, carries the lattice at depth d two to one onto the lattice at
-depth d − 1: twice an odd multiple of π/N is an odd multiple of π/(N/2). So refining from one depth to the next adds places
-between the existing ones and leaves the coarser ones where they were. Each finer depth is places within places. This is
-the eighth essay's hyperbolic plane again, read on a circle: each halving one step down, every step the same.
+**The arcs nest.** The map θ ↦ 2θ, each angle taken twice, carries the lattice at depth d two to one onto the
+lattice at depth d − 1: twice an odd multiple of π/N is an odd multiple of π/(N/2). So refining from one depth to the
+next replaces each coarser place by two, one either side of it and a quarter of the coarser step away. The two depths
+share no place. Each coarser arc is cut in half, and a finer place sits at the middle of each
+half. This is the eighth essay's hyperbolic plane again, read on a circle: each halving one step down, every step the
+same.
 
 **The cosines of the same places are Chebyshev's nodes.** Read the places by their cosine instead of their tangent and they
 are the Chebyshev nodes of the first kind on an interval, crowded at its ends; the map θ ↦ 2θ becomes Chebyshev's relation
@@ -282,7 +286,7 @@ a rational function of the slope. The papers run a whole radix-2 transform with 
 call, against a standard library: agreement to 10⁻¹⁵ at N = 8 and 10⁻¹² at N = 1024, the drift ordinary accumulation over
 the stages.
 
-The map θ ↦ 2θ that nests the places, the pyramid of depths, and the fast transform of the values are one recursion.
+The map θ ↦ 2θ that nests the arcs, the pyramid of depths, and the fast transform of the values are one recursion.
 
 ---
 
@@ -341,10 +345,11 @@ or the point, for the read. The map is the read; the slots are where a count mee
 
 **Reading and writing.** An array on a circle is the clearest small instance of the whole split. Its index is the
 address, laid before anything is stored, the Cauchy's quantiles. Its values are the payload, and storing them moves no
-place. The index is a count laid on the read's heat, which counts nothing: *the heat is given; the paint is
-met.* Its length is what the finished array has and a read lacks, and the lack is what makes the corner and the horizon.
-The four kinds of array, the constant, the known-length, the values without the length and the index alone, are the
-dual hemispherical vantage's two and the one read, counted two ways. Joining arrays into a closed circle is the DHV's; reading within one
+place. The index is a count laid on the read's heat, which counts nothing: *the heat is given; the paint is met.* Its
+length is what the finished array has and a read lacks. The corner is there with a length or without one; the lack
+shows at the far end, where a read has the horizon and the finished array its last amount. The four kinds of array,
+the constant, the known-length, the values without the length and the index alone, are the dual hemispherical
+vantage's two and the one read, counted two ways. Joining arrays into a closed circle is the DHV's; reading within one
 is a read's.
 
 **The Cauchy.** With two places on a circle, the kernel that carries each stored value round the circle is the Cauchy's

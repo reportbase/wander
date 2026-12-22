@@ -1,13 +1,22 @@
 # One stage, three plays: a look, a pull and a measurement
 
 *The thirty-third of a series of essays on what can be known from where one stands. Draft, 24 November 2026; brought up
-to FCL's twelfth run on 25 November, and to ORB's orbit (§13) the same day; on 25 November too, bodies, motion and light's delay (§14, GDI, MVM, LDL, ACC and COS,
-`plans/gdi-plan.md`, `plans/mvm-plan.md`, `plans/ldl-plan.md`, `plans/acc-plan.md`, `plans/cos-plan.md`), and one premise for light and gravity (§15, CLM, LGS, LNS, `plans/clm-plan.md`, `plans/lgs-plan.md`, `plans/lns-plan.md`); on 26 November, a read laid over a pull and a rock let go (§16, CRC, `plans/crc-plan.md`, `runs/crc/`). It writes up these tests and three earlier ones: GRV (`plans/grv-plan.md`, `runs/grv/`), the twelve runs
-of FCL (`plans/fcl-plan.md`, `runs/fcl/`) and ORB runs 2–8 (`plans/orb-plan.md`, `runs/orb/`). On 30 November §19 gained the stage's order, the Cauchy, then the inverse square, then gravity (ISD, `plans/isd-plan.md`, `runs/isd/`, R1343, R1344), and a write read in all directions, its payload a sum (R1345, R1435, R1632). On 7 December §19 gained a third play on the same stage, a measurement (R1560, R1561), and the title took it in (R1566; the file keeps its first name, so links hold); the same day, the stage was found one law on a line and a pair on a plane (PFL, `plans/pfl-plan.md`, `runs/pfl/`, R1564), and why it is the Cauchy, by two routes that name no paint (R1573). Every run but one had its predictions committed before it ran (the exception,
-on measured data, is said in §11), and the kills are gathered in §17. Every number below is from those runs. It began as
-exploration and ends on one ruling (§18): a place with no facing is not a look (a read of a payload whose faces cancel, R1632). The pull is never
-called a look, and nothing here is new physics. The mathematics is classical throughout and is named where it is used; the sorting is the series' own,
-and is marked as a reading.*
+to FCL's twelfth run on 25 November, and to ORB's orbit (§13) the same day; on 25 November too, bodies, motion and
+light's delay (§14, GDI, MVM, LDL, ACC and COS, `plans/gdi-plan.md`, `plans/mvm-plan.md`, `plans/ldl-plan.md`,
+`plans/acc-plan.md`, `plans/cos-plan.md`), and one premise for light and gravity (§15, CLM, LGS, LNS,
+`plans/clm-plan.md`, `plans/lgs-plan.md`, `plans/lns-plan.md`); on 26 November, a read laid over a pull and a rock let
+go (§16, CRC, `plans/crc-plan.md`, `runs/crc/`). It writes up these tests and three earlier ones: GRV
+(`plans/grv-plan.md`, `runs/grv/`), the twelve runs of FCL (`plans/fcl-plan.md`, `runs/fcl/`) and ORB runs 2–8
+(`plans/orb-plan.md`, `runs/orb/`). On 30 November §19 gained the stage's order, the Cauchy, then the inverse square,
+then gravity (ISD, `plans/isd-plan.md`, `runs/isd/`, R1343, R1344), and a write read in all directions, its payload a
+sum (R1345, R1435, R1632). On 7 December §19 gained a third play on the same stage, a measurement (R1560, R1561), and
+the title took it in (R1566; the file keeps its first name, so links hold); the same day, the stage was found one law
+on a line and a pair on a plane (PFL, `plans/pfl-plan.md`, `runs/pfl/`, R1564), and two routes to the Cauchy that name
+no paint, each with a premise of its own (R1573). Every run but one had its predictions committed before it ran (the
+exception, on measured data, is said in §11), and the kills are gathered in §17. Every number below is from those runs.
+It began as exploration and ends on one ruling (§18): a place with no facing is not a look (a read of a payload whose
+faces cancel, R1632). The pull is never called a look, and nothing here is new physics. The mathematics is classical
+throughout and is named where it is used; the sorting is the series' own, and is marked as a reading.*
 
 A plumb line is a weight on a string. Let it hang and it shows which way is down. Builders have used one for as long as
 there have been walls.
@@ -22,7 +31,7 @@ directions apart, and of each direction it has only the first thing on that line
 
 The series has been about the second of these: a look from one standpoint facing one way, the single hemispherical
 vantage (SHV). This essay puts the first beside it. The question came from Tom on 24 November: "if you don't have a
-facing, you get all facings at once". What does a place with no facing read, and how does it compare with a look?
+facing, you get all facings at once". What is read at a place with no facing, and how does it compare with a look?
 
 The short answer, from thirteen runs: the two stand on one stage. The weight a look lays over directions, the Cauchy, is
 the same weight a mass lays over a plane. A pull differs from a look in two ways only. It carries an amount, where a
@@ -61,7 +70,8 @@ crosses, is one whole map meeting another, which is why a single formula can car
 
 ## 2. A place with no facing
 
-Give a place no facing and let it read every direction at once, its payload summed. FCL's first run asked what it then holds.
+Take a place with no facing and read every direction there at once, the payload summed. FCL's first run asked what such
+a read holds.
 
 It holds three numbers, however much there is around it: the direction and the size of the one pull that is left. A
 scene of one mass and a scene of a thousand leave the same kind of thing. Inside a uniform shell it holds nothing at
@@ -92,7 +102,8 @@ moves when the world is scaled.
 Along the line through the body, no. Inside a uniform ball the pull grows in proportion to the distance from the
 centre; outside it falls as the inverse square; it is greatest exactly at the surface. So the body's own border splits
 near from far. But the places of equal pull are x and 1/√x, not x and 1/x. Along the line the pull is an amount, and
-the ball's radius stands where the thumb stands for a look. The radius is the body's own. The thumb is chosen.
+the ball's radius stands where the thumb stands for a look. The radius is the body's own, an amount. The thumb is
+neither an amount nor a choice: the single vantage forces it (R1701, R1703).
 
 ## 4. A facing given back
 
@@ -192,8 +203,8 @@ and they move.
 
 ## 8. Light past a mass
 
-Everything so far has a mass playing on the stage. In one case a mass acts on the stage itself: it bends the
-directions a look receives.
+Everything so far has a mass as the play. In one case a mass stands between a look and what it looks at, and bends the
+directions the look receives. The stage is the same; what arrives on it has changed.
 
 Take a point mass between the eye and a far sky, and the standard lens equation for weak bending. Lay directions on a
 flat screen and measure in Einstein radii, the radius of the ring that a source exactly behind the mass is seen as.
@@ -212,7 +223,8 @@ Over the whole screen it does not. The images of a Cauchy sky are no Cauchy: the
 ring, where every Cauchy is positive. What breaks the family is the stretch round the ring, which a line does not
 have.
 
-So the ring is a corner too. But its place is set by the mass, an amount. The look's corner is chosen with the thumb.
+So the ring is a corner too. But its place is set by the mass, an amount. The look's corner comes with the thumb, which
+the vantage forces and no amount sets.
 
 ## 9. What a pull's direction can find
 
@@ -466,19 +478,20 @@ plane must have nothing on the reader's side of it: matter between the plane and
 matter above the reader 96%. Afterwards, not predicted: what lies on a layer's own side is read as its mirror in the
 plane. Classical throughout: the Poisson kernel's semigroup, geophysics' upward continuation, Kelvin's images.
 
-The plane's matter need not be smooth. Tom, the next day: "seems to me you can have a SHV sweep of a DHV sweep. in other
-words a continuous read heat sweeping a discrete write heat." Lay the read's weight over writes standing at the whole
-numbers and the sum is exact (CDW, Poisson summation): sinh(2πH)/(cosh(2πH) − cos(2πf)), the wrapped Cauchy, a smooth
-value with a ripple of about 2e^(−2πH) on it. At one write a thumb the ripple is four parts in a thousand, at eight
-thumbs three parts in 10²². Past one write a thumb the read cannot tell its writes from a continuum. A row of masses s
-apart at depth d is the same with u = (a + d)/s: an equal row's ripple is exactly 2/sinh(2πu), and masses that differ
-are told apart only as e^(−πu). Pulled back out (Tom: "do they pull out the payload?", "we use this for gravity"), the
-total mass always comes back and the arrangement goes near u ≈ ln(1/σ)/π, σ the reading's error: the old fact that one
-field fits many arrangements, read as the writes' discreteness falling below the read's reach. `gravity-ring.html`'s
-row shows it. A search afterwards found the equation and its uses classical (upward continuation fades each wavelength
-as e^(−kh); the half-plane's harmonic measure of an interval is the angle it subtends over π), and did not find the
-continuation kernel named as a look's law, nor the sorting of a continuous read over discrete writes; the numbers are
-others', the sorting ours (*Reads and Writes* §7, "Writes the read takes for a continuum").
+The plane's matter need not be smooth. Tom, the next day: "seems to me you can have a SHV sweep of a DHV sweep. in
+other words a continuous read heat sweeping a discrete write heat." Lay the read's weight over writes standing at the
+whole numbers and the sum is exact (CDW, Poisson summation): sinh(2πH)/(cosh(2πH) − cos(2πf)), the wrapped Cauchy, a
+smooth value with a ripple of about 2e^(−2πH) on it. At one write a thumb the ripple is four parts in a thousand, at
+eight thumbs three parts in 10²². Past one write a thumb the read cannot tell its writes from a continuum. A row of
+masses s apart at depth d is the same with u = (a + d)/s: an equal row's ripple is exactly 2/sinh(2πu), and masses that
+differ are told apart only as e^(−πu). Pulled back out (Tom: "do they pull out the payload?", "we use this for
+gravity"), the total mass always comes back and the arrangement goes near u ≈ ln(1/σ)/π, σ the reading's error: the old
+fact that one field fits many arrangements, read as the writes' discreteness falling below the read's reach.
+`gravity-ring.html`'s row shows it. A search afterwards found the equation and its uses classical (upward continuation
+fades each wavelength as e^(−kh); the half-plane's harmonic measure of an interval is the angle it subtends over π),
+and did not find the continuation kernel named as a look's law, nor the sorting of a read, on a continuous map, over
+discrete writes; the numbers are others', the sorting ours (*Reads and Writes* §7, "Writes the read takes for a
+continuum").
 
 How deep does it go? Tom: "human continuous reads a continuous tellisicope read of a discrete write." As deep as you like,
 and it is still one read (CDW run 3, predictions first, nothing killed). An objective from h₁, a magnification M, an
@@ -506,15 +519,16 @@ by no one. And "the Cauchy" names a density. The read has one over its direction
 Gravity has one over a plane, from the inverse square, each direction counting its whole column. The two have the same
 form for different reasons, and the shared form is why they compose. It is not one density that both own.
 
-The same goes for any discrete thing, not gravity alone. Tom: "Cauchy asks us to pick a point and the heat map builds out
-from there. So the first cauchy is shv by definitionb because we have a vantage or facing. A discrete object has heat map
-as well, but we can't pick a point on it, so it has no vantage". And, asked whether that made a thing's heat the dual
-vantage: "dhv is not actually physically possible. It's a synthesis. So the read heat map and the write heat map are the
-same but decided derived differently". A read's heat is built out about the look from a point taken and another picked; a
-write's heat, a mass's pull or the ripple a row of writes leaves, is built from the thing itself, with no point picked and
-so no facing, and it is still not the synthesis. One heat map, two derivations. And the read is not aimed at one thing
-(Tom: "the read is not for a specific objective, but for their complete visual horizon"): its heat covers the whole
-hemisphere in front, and the many things in view land in it together as paint, each with its own heat and no vantage.
+The same goes for any discrete thing, not gravity alone. Tom: "Cauchy asks us to pick a point and the heat map builds
+out from there. So the first cauchy is shv by definitionb because we have a vantage or facing. A discrete object has
+heat map as well, but we can't pick a point on it, so it has no vantage". And, asked whether that made a thing's heat
+the dual vantage: "dhv is not actually physically possible. It's a synthesis. So the read heat map and the write heat
+map are the same but decided derived differently". Tom's "pick a point" names the outcome, never an act: nothing picks
+(R1701). A read's heat is built out about the look, from the point its vantage forces; a write's heat, a mass's pull or
+the ripple a row of writes leaves, is built from the thing itself, with no point forced and so no facing, and it is
+still not the synthesis. One heat map, two derivations. And the read is not aimed at one thing (Tom: "the read is not
+for a specific objective, but for their complete visual horizon"): its heat covers the whole hemisphere in front, and
+the many things in view land in it together as paint, each with its own heat and no vantage.
 
 What is experienced of gravity is then a read of its effects. Tom: "we observe the affects of gravity. dropping a rock
 from your hand. where is read geometry in that". Hold a rock at arm's length L and let it go. It is a direction going
@@ -548,23 +562,24 @@ slice's curvature −r_s/(2r³) at second order. In tetrahedra the deficit sits 
 one root, the edge's own length. π returns with the deficit as an angle and with Regge's action, the part that makes
 it gravity rather than geometry.
 
-Three checks followed (R1302). On real ground, the Březno tunnel's profiles: the curve's area gives the tunnel's missing
-mass, 71 and 61 tonnes a metre against 75 to 97 from its size and the clay, roughly right; but a survey a hundred metres
-wide, its trend taken from its ends, keeps only about half the area, and how much depends on the depth, so on real ground
-the depth has to be brought in. On a fine read: a smooth smear of mass and a row of separate masses look alike until the
-read has places enough, about 4.8 places for every mass (ACT: 9, 27 and 66 for 4, 8 and 16, climbing to 4.81 per mass
-as the row grows, the midpoint rule's aliasing in closed form), so discreteness acts only on a read fine enough to see
-it. And the 4.8 is not fixed: it is set by where the read stands and where the matter ends. Worked out from the far
-end of the row alone, it was predicted for six different layouts, from 2.5 to 38 places a mass, and each came out within
-half a percent. The arithmetic behind it is the textbook midpoint rule; surveyors of gravity have long had rules of thumb
-for when point masses can stand in for a body (equivalent sources a few station spacings deep); the threshold in closed
-form was not found in one search. It is the first thing in this essay the framing predicted rather than recovered.
-A real survey does not stand at the read's places but on stations spaced evenly along the ground (ACS). There the same
-law turns from a hyperbolic sine to an ordinary one: the row and the smear part at about 0.6 stations for every mass,
-and at exactly one station per mass the row resonates, reading a thousand times worse than the smear, which the read's
-own places never do. The law belongs to each end of the row; a whole survey adds the two ends, and where they cancel
-it can stray as far as it likes. And the surveyors' rule of thumb for how deep to put their stand-in masses turns out
-to be one curve: too shallow and the stand-ins ripple between stations by 1/sinh(2πu), too deep and fitting them is
+Three checks followed (R1302). On real ground, the Březno tunnel's profiles: the curve's area gives the tunnel's
+missing mass, 71 and 61 tonnes a metre against 75 to 97 from its size and the clay, roughly right; but a survey a
+hundred metres wide, its trend taken from its ends, keeps only about half the area, and how much depends on the depth,
+so on real ground the depth has to be brought in. On a fine read: a smooth smear of mass and a row of separate masses
+look alike until the read has places enough, about 4.8 places for every mass (ACT: 9, 27 and 66 for 4, 8 and 16,
+climbing to 4.81 per mass as the row grows, the midpoint rule's aliasing in closed form), so discreteness acts only on
+a read fine enough to see it. And the 4.8 is not fixed: it is set by where the read stands and where the matter ends.
+Worked out from the far end of the row alone, it was predicted for six different layouts, from 2.5 to 38 places a mass,
+and each came out within half a percent. The arithmetic behind it is the textbook midpoint rule; surveyors of gravity
+have long had rules of thumb for when point masses can stand in for a body (equivalent sources a few station spacings
+deep); the threshold in closed form was not found in one search. It is the first number in this essay worked out ahead
+rather than recovered, and it was worked out from the classical pull of a row of masses, not from the framing. A real
+survey does not stand at the read's places but on stations spaced evenly along the ground (ACS). There the same law
+turns from a hyperbolic sine to an ordinary one: the row and the smear part at about 0.6 stations for every mass, and
+at exactly one station per mass the row resonates, reading a thousand times worse than the smear, which the read's own
+places never do. The law belongs to each end of the row; a whole survey adds the two ends, and where they cancel it can
+stray as far as it likes. And the surveyors' rule of thumb for how deep to put their stand-in masses turns out to be
+one curve: too shallow and the stand-ins ripple between stations by 1/sinh(2πu), too deep and fitting them is
 ill-conditioned by cosh(πu), and the one is the other squared, near enough. Put together: when a read sees a row as
 pieces is a matter of layout, not of counting; even spacing buys a resonance; a finite survey keeps the law only where
 its two ends do not cancel; and the surveyors' lower bound has some reason other than discreteness. None of it has yet
@@ -630,37 +645,45 @@ directions is shared. (A pull is a read, but never a look: a read of a payload w
 
 It does not say that anything in the world takes a pull with a facing. The faced pull is a definition, made to test one sentence.
 
-The question it started from, whether a place with no facing is a second way to read, was settled by rulings made after the runs (R1318, R1418, R1632; Tom: "why call it take, its just a read of a payload", then "yes.   read is the stage to various plays,"): a read of a payload, not a second way to read, the one read with another play. A look is one facing, continuous, unmoved by scaling, and carries no amount. A pull's payload has no facing, is a sum, moves with scaling, and carries an amount. What the two share is the stage. The sixth run
-gives the exact sense in which no facing is all facings at once: each facing taken with its direction attached, and
-each joined to its opposite by subtracting.
+The question it started from, whether a place with no facing is a second way to read, was settled by rulings made after
+the runs (R1318, R1418, R1632; Tom: "why call it take, its just a read of a payload", then "yes.   read is the stage to
+various plays,"): a read of a payload, not a second way to read, the one read with another play. A look is one facing,
+one act on a continuous map (R1707), unmoved by scaling, and carries no amount. A pull's payload has no facing, is a
+sum, moves with scaling, and carries an amount. What the two share is the stage. The sixth run gives the exact sense in
+which no facing is all facings at once: each facing taken with its direction attached, and each joined to its opposite
+by subtracting.
 
 ## 19. What it changes
 
 For the series, thirteen things, each a reading.
 
 A read has a face, and a write has lost it (R1316; Tom, 29 November: "The natural world records it's reads as writes. A
-write has already been written. It's lost is face, writes are faceless, but writes organize into shv reads, which creates
-more writes."). A plumb line read the pull at its place and hung, and the hanging is a write: anyone can meet it later,
-and no one can tell from it which way the reading faced. Writes are what later reads stand on and take in, and those
-reads write again. Read, write, read: the faced and the faceless in turn. And never a write first (R1317; Tom: "You can't write, without
-first having read."): every write was a read once. Whether the cycle has a first read is open. Tom's next step, "gravity is just this read write read write at the limit",
-was checked exactly (RWC): each body reads its pull, moves a step, reads again (R1632). Every finite cycle keeps momentum and
-angular momentum exactly; only its energy and its orbit's closing are short, by the step squared, and the closed ellipse
-is the limit (R1318). The cycle is also a way of synthesis, building a shape (the orbit) from reads kept as writes, and
-closing it only in the limit (R1348). Read-then-write and write-then-read are one cycle seen a read apart, so from inside it no first
-term shows. A read is specific, focused on something; a write records it and joins every other write, faceless; the next
-read focuses within them all (R1319). Tom then took the step to a hypothesis: that this cycle "might be engine of
-reality" (R1320). *Reads and Writes* now opens on it as its central hypothesis, with its precedents (Leibniz's monads,
-Whitehead's occasions, the cellular automata, Wheeler's registrations, relational quantum mechanics, causal sets) and
-what sets it apart: the test that sorts read from write, and the cycle computed where it can be.
+write has already been written. It's lost is face, writes are faceless, but writes organize into shv reads, which
+creates more writes."). The pull was read at a plumb line's place and the line hung, and the hanging is a write: anyone
+can meet it later, and no one can tell from it which way the reading faced. Writes are what later reads stand on and
+take in, and those reads write again. Read, write, read: the faced and the faceless in turn. And never a write first
+(R1317; Tom: "You can't write, without first having read."): every write was a read once. Whether the cycle has a first
+read is open. Tom's next step, "gravity is just this read write read write at the limit", was checked exactly (RWC):
+the pull is read at each body's place, the body moves a step, and the pull is read there again (R1632). Every finite
+cycle keeps momentum and angular momentum exactly; only its energy and its orbit's closing are short, by the step
+squared, and the closed ellipse is the limit (R1318). The cycle is also a way of synthesis, building a shape (the
+orbit) from reads kept as writes, and closing it only in the limit (R1348). Read-then-write and write-then-read are one
+cycle seen a read apart, so from inside it no first term shows. A read is specific, focused on something; a write
+records it and joins every other write, faceless; the next read focuses within them all (R1319). Tom then took the step
+to a hypothesis: that this cycle "might be engine of reality" (R1320). *Reads and Writes* has it as its central
+hypothesis (§15), with its precedents (Leibniz's monads, Whitehead's occasions, the cellular automata, Wheeler's
+registrations, relational quantum mechanics, causal sets) and what sets it apart: the test that sorts read from write,
+and the cycle computed where it can be.
 
-There are two stages, and the look is not the first (R1313, R1314; Tom, 29 November: "Read geometry reads write
-geometry"; "Read geometry is the same as write geometry but it has a face"; "the write geometries play is the ubiverse
-itself. The read geometries play is the write geometry."). The masses, their pulls and their motions are write
-geometry, and they go on perfectly well with no one reading them: that stage's play is the universe. A look is the same
-geometry given a face, and its play is the first stage. So gravity is told first with no observer at all, then read, and
-only then named and measured by someone, the unusual part, where the tunnel's mass came out half what the plans said
-because the curve held the whole site's. The dual vantage stands on neither stage: it is a synthesis of looks.
+There is one stage, and each play on it has its own geometry (R1560, R1636). A mass can be told as a play in its own
+right, and then a look at it as another (R1313, R1314; Tom, 29 November: "Read geometry reads write geometry"; "Read
+geometry is the same as write geometry but it has a face"; "the write geometries play is the ubiverse itself. The read
+geometries play is the write geometry."). The masses, their pulls and their motions are write geometry, and they go on
+perfectly well with no observer looking on: that play is the universe. A look has a face, and its paint is the light
+from those same masses. Both are laid on the one stage. So gravity is told first with no observer at all, each pull
+read at its place (R1632), then looked at, and only then named and measured by someone, the unusual part, where the
+tunnel's mass came out half what the plans said because the curve held the whole site's. The dual vantage is neither
+play: it is a synthesis of looks.
 
 The stage is wider than the look. The Cauchy was met as the weight a standpoint lays over directions. It is also the
 weight a mass lays over a plane, the weight a sheet's pull is averaged with, and, along a line, a law the bending of
@@ -685,12 +708,13 @@ like a baseline. Gravity, like light, is the inverse square carrying an amount, 
 step is given, not derived: the geometry places gravity and does not explain it. Ease of derivation persuades; it is not
 evidence.
 
-And a write is read in every direction at its place (R1345, R1435, R1632; Tom, 30 November: "A write has no face, so it reads in all directions."). A
-write has no face, so it is read in every direction at its place and its payload adds them up, keeping only totals. That is a sum,
-not a synthesis, and not the dual vantage. What it keeps and what it loses can be said exactly. Counted by plain solid
-angle, a disc of angular radius α takes (1 − cos α)/2 of the sky, which far off still falls as (a/d)²/4: the inverse
-square survives with no face. What is lost is the corner. The exchange and the half at one thumb need a face's cosine
-weight, so the falloff belongs to every read, and the corner only to a face. The plumb line is that again: it reads its place in all directions and shows only the sum, down.
+And a write is read in every direction at its place (R1345, R1435, R1632; Tom, 30 November: "A write has no face, so it
+reads in all directions."). A write has no face, so it is read in every direction at its place and its payload adds
+them up, keeping only totals. That is a sum, not a synthesis, and not the dual vantage. What it keeps and what it loses
+can be said exactly. Counted by plain solid angle, a disc of angular radius α takes (1 − cos α)/2 of the sky, which far
+off still falls as (a/d)²/4: the inverse square survives with no face. What is lost is the corner. The exchange and the
+half at one thumb need a face's cosine weight, so the falloff belongs to every read, and the corner only to a face. The
+plumb line is that again: the pull is read at its place in all directions, and it shows only the sum, down.
 
 The stage holds a third play too (R1560, R1561; Tom, 7 December: "the play that takes place on the stage is very
 different for each, but seems to me that the stage is the same for all."; "right, its not the cauchy's paint, its the
@@ -712,25 +736,28 @@ face does; no read meets these spreads (R1558).
 On the stage the sweep is one unit, whole and not divided (R1643); a measurement's play names its two ends, the analyser's pass and block, and the outcome records one of them. There, and only where a play names the ends, the sweep is met as a bit. The next read is a whole sweep again; the bit is the play's, not the stage's.
  And the bit implies its sweep again (R1645): the outcome's two named states imply every superposition between them (the space, not its weight: the half-angle Cauchy on it is the even turn's, a premise), the state moves continuously over that sweep, and the next measurement leaves a bit; measurement and evolution are the cycle's write and read.
 
-Why the stage is the Cauchy can be proved, and the proof says what the stage can hold (R1573; Tom, 7 December: "i think
-thats what we should try to prove, that cauchy is a stage, and it can host different physics."). There are two routes,
-and neither names a paint. The first is turning. Turn a lighthouse's lamp evenly and the places its beam meets a
-straight shore are spread as the Cauchy, the one law on the shore that every turn of the lamp leaves as it was. The
-second is stacking. If a spread is set by a height alone, with no other length, the same on both sides of the foot, and
-the spread from two heights together is the one from each laid over the other, it is the Cauchy and nothing else, Lévy's
-stable law of index 1; had the squares of the widths stacked instead, the same steps would give the Gaussian. Each play
-comes in by a route, through its own physics. A look and a measurement come in by turning. A pull comes in by both: over
-a sheet its downward part counts the mass evenly over the directions, the weight the stage's and the mass the play, and
-above the masses the pull at one height is the pull at a lower one carried up, Newton's law having no length of its own.
-It is still not a look. A line fading in a spectrum comes in by stacking, in frequency: independent fadings add their
-rates, and the width is the rate. A spread whose widths add as squares, a gas's thermal velocities or an instrument's
-noise, is the Gaussian and never the stage; a measured line is the stage's shape with the blur of the atoms' velocities
-laid over it. One walk shows both: a random walker's spread after a set time is Gaussian, and where it first meets a
-line from a height is the Cauchy, because what adds there is the height. Three cases have kept to their routes on
-measured data, with the shape fixed beforehand: a line's width against its lifetime, a tunnel's depth from its dip's
-width, and Born's weight's shape on hand-turned polarizers. On all three the stage's account and the textbook's agree,
-which is a result of its own (below). Stacking itself has not been tried on data. The mathematics is in print, the
-stable laws Lévy's; reading it as a stage is the series'.
+Why the stage is the Cauchy can be derived, by either of two routes, and the derivations say what the stage can hold
+(R1573; Tom, 7 December: "i think thats what we should try to prove, that cauchy is a stage, and it can host different
+physics."). Neither route names a paint. Each has a premise of its own, so each moves the premise that the stage is the
+Cauchy and neither removes it (R1686, R1695). The first is turning, its premise that the turn is even. Turn a
+lighthouse's lamp evenly and the places its beam meets a straight shore are spread as the Cauchy, the one law on the
+shore that every turn of the lamp leaves as it was. The second is stacking, its premise that heights are what add. If a
+spread is set by a height alone, with no other length, the same on both sides of the foot, and the spread from two
+heights together is the one from each laid over the other, it is the Cauchy and nothing else, Lévy's stable law of
+index 1; had the squares of the widths stacked instead, the same steps would give the Gaussian. Each play comes in by a
+route, through its own physics. A look and a measurement come in by turning. A pull comes in by both: over a sheet its
+downward part counts the mass evenly over the directions, the weight the stage's and the mass the play, and above the
+masses the pull at one height is the pull at a lower one carried up, Newton's law having no length of its own. It is
+still not a look. A line fading in a spectrum comes in by stacking, in frequency: independent fadings add their rates,
+and the width is the rate. A spread whose widths add as squares, a gas's thermal velocities or an instrument's noise,
+is the Gaussian and never the stage; a measured line is the stage's shape with the blur of the atoms' velocities laid
+over it. One walk shows both: a random walker's spread after a set time is Gaussian, and where it first meets a line
+from a height is the Cauchy, because what adds there is the height. Three cases have kept to their routes on measured
+data, with the shape fixed beforehand: a line's width against its lifetime, a tunnel's depth from its dip's width, and
+Born's weight's shape on hand-turned polarizers. On all three the stage's account and the textbook's agree, which is a
+result of its own (below). It shows how those plays paint and does not support the stage, which no data settle (R1695).
+Stacking itself is tried on data in §20. The mathematics is in print, the stable laws Lévy's; reading it as a stage is
+the series'.
 
 The heat and the paint come apart. Tom, 25 November: "classical does not distinguish the payload from the heat. We show
 that gravity is separate from the heat". The classical formula does have two factors, a weight over directions and the
@@ -745,9 +772,13 @@ it self". Each run was a place where the stage's account and the classical one c
 What tells the two forms apart is what each needs. The shape of a pull through a plane, and a buried line's depth
 (§11), come with no amount at all.
 
-A corner can be chosen or owned. The look's corner sits where the thumb puts it. A pair of masses has a corner at √μ,
-a lens has one at its ring, a ball has one at its surface. The exchange is the same in each. What sets the corner's
-place is different: a choice for the look, an amount for the rest.
+A corner can be forced or owned. The look's corner is forced. A single vantage holds one hemisphere, no size and a
+finite capacity; its K slots must have edges, and the first edge is the corner (R1701, R1703). Tom, 20 December:
+"nothing  picks a point, they are just facing and  their capacity forces a selected point." The capacity, the thumb and
+the map come as one package, none first (R1702); the cycle repeating makes the map the Cauchy, still a premise (R1686).
+Which slot is kept is the play's. A pair of masses has a corner at √μ, a lens has one at its ring, a ball has one at
+its surface. The exchange is the same in each. What sets the corner's place is different: the vantage itself for the
+look, an amount for the rest.
 
 And a facing is what separates adding from subtracting. A look's two halves add to a whole. A pull's two halves
 subtract to a difference, and only the difference has a limit. One facing of an endless even world has no total, as the
@@ -769,31 +800,34 @@ front. That is why it can show which way is down.
 results" (R1598). Claude's account of four runs; the records are in the plans named and in* Reads and Writes in
 Physics *§9, §12.2 and §12.3.*
 
-If the Cauchy is a stage that hosts different physics, it should turn up in places that have nothing to do with each
-other, and it should do the same job each time. Four tests in one week looked for it on measured data, each with its
-prediction written down before the data were opened.
+No data settle the stage or its weight. The weight is a premise, and whatever a measured stream does is paint (R1695).
+What can be measured is how a play paints. Where directions come evenly, or independent widths add, the paint should
+fall as the Cauchy, in places that have nothing to do with each other and each for its own reason. Four tests in one
+week asked that of measured data, each with its prediction written down before the data were opened. They are
+reproductions about their plays.
 
-**A direction from two detectors.** LIGO's two detectors each record a strain. Take one over the other and the ratio is
-a direction. The even turn from one standpoint says its quartiles sit at 0.414 and 2.414, with the median at 1, the
-corner. Two segments of data gave 0.414 and 2.414 to within 0.6%. The ratio of two *totals*, an energy over an energy,
-gave a different fair weight, one with quartiles at 1/3 and 3, as the turn's sum share says it should. Which law
-appears depends on what is divided by what.
+**A ratio of two detectors.** LIGO's two detectors each record a strain. They are two instruments, each had alone:
+buckets, not h and v (R1692). So the ratio of one to the other is no direction. It follows the even turn's law all the
+same, because the ratio of two independent normal channels of equal spread does: quartiles at 0.414 and 2.414, the
+median at 1. Two segments of data gave 0.414 and 2.414 to within 0.6%. The ratio of two *totals*, an energy over an
+energy, gave a different law, one with quartiles at 1/3 and 3, as the turn's sum share says it should. Which law
+appears depends on what is divided by what. A direction read as h and v itself is a galaxy's shape, e₁ against e₂, next
+(ISO), or ground motion, north against east (SMN); the account is in the physics paper §9 and `plans/ligo-audit.md`.
 
-*Erratum, 18 December 2026.* The ratio of the two detectors is not a direction. LIGO's two detectors are two instruments, each had alone: buckets, not h and v (R1692). Their ratio carries the turn's numbers because the ratio of two independent channels of equal spread is a Cauchy, as the ratio of two normals is; it shows the law, not a direction. The direction read as h and v itself is a galaxy's shape, e₁ against e₂ (ISO), and ground motion, north against east (SMN); see the physics paper §9 and `plans/ligo-audit.md`.
+**The shapes of three million galaxies.** A galaxy's shape has two parts, and their ratio is a direction. The usual
+derivation of the Cauchy asks for the two parts to be normal. An even turn's paint needs only that the pair be even
+over the facings. KiDS's weak-lensing shapes gave the turn's quartiles to 0.6% on all five of its patches. Then the
+parts were shuffled between galaxies: each part kept its own spread, but the pair lost its evenness. The quartiles
+moved 4 to 6%, always toward the sum share. The turn went with the pair being even, not with the parts being normal.
 
-**The shapes of three million galaxies.** A galaxy's shape has two parts, and their ratio is again a direction. The
-usual derivation of the Cauchy asks for the two parts to be normal. The stage asks only that the pair be even over the
-facings. KiDS's weak-lensing shapes gave the turn's quartiles to 0.6% on all five of its patches. Then the parts were
-shuffled between galaxies: each part kept its own spread, but the pair lost its evenness. The quartiles moved 4 to 6%,
-always toward the sum share. The turn went with the pair being even, not with the parts being normal.
-
-**Widths that add.** A spectral line is widened by collisions, and the widening is the stage's shape. A Cauchy carried
-over a Cauchy is a Cauchy whose width is the sum of the two, so the line's own width and the collisions' should add as
-lengths, straight in pressure. On carbon dioxide and carbon monoxide, at pressures from a fraction of a millibar to an
-atmosphere, they did, through zero to about 1%. The other spread, from the molecules' thermal motion, is a different law,
-a Gaussian. At 0.2 millibars it sat on top as a separate layer at exactly its thermal width. By 30 millibars collisions
-had begun to narrow it, and by a few hundred it could not be told apart. That prediction, a separate layer at every
-pressure, was killed. The stage covers the collisions; the thermal spread joins it cleanly only when collisions are rare.
+**Widths that add.** A spectral line is widened by collisions, and the widening has the Cauchy's shape. A Cauchy
+carried over a Cauchy is a Cauchy whose width is the sum of the two, so the line's own width and the collisions' should
+add as lengths, straight in pressure. On carbon dioxide and carbon monoxide, at pressures from a fraction of a millibar
+to an atmosphere, they did, through zero to about 1%. The other spread, from the molecules' thermal motion, is a
+different law, a Gaussian. At 0.2 millibars it sat on top as a separate layer at exactly its thermal width. By 30
+millibars collisions had begun to narrow it, and by a few hundred it could not be told apart. That prediction, a
+separate layer at every pressure, was killed. The collisions paint as the Cauchy; the thermal spread stands beside them
+as a clean layer of its own only when collisions are rare.
 
 **A pull carried up.** Gravity measured on the ground over Colorado, carried up to where an aircraft measured it, five
 to eight kilometres higher. The rule that carries it weights each patch of ground by the share of directions it fills
@@ -806,9 +840,10 @@ None of the four is new. Every number was in the literature before the run, got 
 parts, a collision model, Laplace's equation. That is the thesis: the same numbers, from directions counted evenly from
 one standpoint. The agreement is expected, since the physics and its premises are shared; it says the read's
 mathematics carries the computation, not something new about the universe, and what differs is the conception (R1652).
-What the four add together is that one law does three jobs on four instruments, the law of a direction,
-the shape whose widths add and the weight that carries a pull, and that two of these are one property, widths adding,
-seen twice. Whether the stage can also say something not already known is the stretch goal; three places to look are
+What the four add together is that one law does three jobs on four instruments, the law of a direction (and of two like
+channels), the shape whose widths add and the weight that carries a pull, and that two of these are one property,
+widths adding, seen twice. That is a fact about how four plays paint. It neither supports the stage nor counts against
+it (R1695). Whether the stage can also say something not already known is the stretch goal; three places to look are
 named in R1598.
 
 ## Sources
@@ -864,5 +899,3 @@ named in R1598.
   Writes in Physics* §2, "Why the Cauchy: two routes", where the proof is given in full.
 - SPN rulings cited: R890, R967, R1173, R1174–R1178, R1180–R1183, R1197–R1202, R1318, R1319, R1343–R1345, R1435.
 - §20 (R1598): `plans/fwd-plan.md`, `plans/iso-plan.md`, `plans/vgt-plan.md`, `plans/grh-plan.md` and their `runs/`; LIGO open data (GWOSC); KiDS-450 lensfit shapes; Mondelain et al. 2022 (Zenodo 7685149); ESA SEOM-IAS CO spectra (Zenodo 1009122); NGS, Colorado 1 cm geoid experiment.
-
-*Note, 20 December 2026 (R1701, R1702; Tom: "nothing  picks a point, they are just facing and  their capacity forces a selected point.", then "it's still unclear the order, it all seems to come to together as a package", then "update the papers and essays"): where this essay takes a point and picks another, read it as the outcome, never an act. Nothing picks: a thing faces, which gives the relation space its orientation, and the read's finite capacity forces a selected point, since K slots need edges and the first is the corner; which slot is kept is the play's. "The thumb" stays, as a metaphor for what the capacity forces. The capacity, the thumb and the density map come as one package, each implying the others, none first; the cycle repeating makes the map the Cauchy, still a premise (R1686). The words quoted from Tom about picking a point stand as said then; R1701 reads them as the outcome the capacity forces. No number changes (R1698); *Reads and Writes* §3 has the account. Body unchanged.*

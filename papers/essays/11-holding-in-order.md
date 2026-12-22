@@ -45,16 +45,21 @@ a balance. Whatever settles each comparison decides *that* a result occurs and c
 
 ## 2. One slot
 
-To read an arrival against something, the observer must already hold something. Call it **the hold**. Each look states one
-reading: the arrival in terms of the hold. In the third essay's notation that is a direction,
+To read an arrival against something, the observer must already hold something. Call it **the hold**. Each look states
+one reading, the arrival in terms of the hold:
 
-  [hold : arrival],  with v/h = arrival ÷ hold.
+  arrival ÷ hold.
 
-The landmarks are the ones every essay has met.
-- **Home**: the arrival is nothing, v/h = 0. The screen shows black, truthfully.
-- **The corner**: the arrival equals the hold, v/h = 1. Nothing has changed.
-- **The horizon**: the hold becomes small against the arrival. A register of finite size cannot follow the reading
-  there; past its last step everything reads the same, and that clip is the register's edge, not an error.
+It is a ratio of two amounts of one stuff, each with its own size: two buckets, not a direction and not a relation
+space (R1681, R1692). It passes the scale test because the gain cancels, and what the hold uses of it is which of the
+two is more. It has three landmarks.
+- **Nothing**: the arrival is nothing, a ratio of 0. The screen shows black, truthfully.
+- **Level**: the arrival equals the hold, a ratio of 1. Nothing has changed. Exchanging the two leaves only this ratio
+  where it was, as the exchange leaves the corner of a direction, so the sections below borrow the word and call it
+  the corner.
+- **Past the register**: the hold becomes small against the arrival. A register of finite size cannot follow the
+  reading there; past its last step everything reads the same, and that clip is the register's edge, not an error. The
+  sections below call it the horizon, borrowed in the same way.
 
 *The Unit Rule* specified its observer as a short list of capabilities, each paid for in state, never in a unit.
 
@@ -297,16 +302,17 @@ The pier, then, in one sentence:
 
 That rule for the rate was fitted on tides and has not been tested on anything else.
 
-**Ten decades, one bit a look** (BTL run 1, 13 December 2026; Tom: "run the btl plan"). The side bit of §6 was then run
-as a loop on measured directions: two million ratios of LIGO's two detectors and six hundred thousand galaxy shapes
-from KiDS, each slope multiplied by a scale the run knew and the hold did not, anywhere from 10⁻⁵ to 10⁵. Each look the
-hold asks one question, above or below, and steps up or down by a fixed ratio; what it keeps is a count of steps, moved
-by one multiplication, with no logarithm and no square root. Set against a filter that reads every arrival as a 64-bit
-number, takes its logarithm and averages, with the two tuned to respond equally fast, the hold's error at rest was the
-filter's to 1%: 1.013 of it on LIGO, 0.993 on KiDS. That tie was predicted from the turn's weight alone, under which the
-median and the mean of the logarithm are equally good estimates (8/π² of the best possible, each). A third rule, the
-turn's own score (x² − H²)/(x² + H²), also free of logarithms, was 10% tighter than both, as predicted. Holds that
-averaged the amounts themselves never settled.
+**Ten decades, one bit a look** (BTL run 1, 13 December 2026; Tom: "run the btl plan"). The side bit of §6 was then
+run as a loop on measured ratios: two million of LIGO's two detectors, which are two instruments and so two buckets,
+their ratio showing the turn's law and no direction (R1692), and six hundred thousand galaxy shapes from KiDS, which
+are directions. Each ratio was multiplied by a scale the run knew and the hold did not, anywhere from 10⁻⁵ to 10⁵.
+Each look the hold asks one question, above or below, and steps up or down by a fixed ratio; what it keeps is a count
+of steps, moved by one multiplication, with no logarithm and no square root. Set against a filter that reads every
+arrival as a 64-bit number, takes its logarithm and averages, with the two tuned to respond equally fast, the hold's
+error at rest was the filter's to 1%: 1.013 of it on LIGO, 0.993 on KiDS. That tie was predicted from the turn's
+weight alone, under which the median and the mean of the logarithm are equally good estimates (8/π² of the best
+possible, each). A third rule, the turn's own score (x² − H²)/(x² + H²), also free of logarithms, was 10% tighter than
+both, as predicted. Holds that averaged the amounts themselves never settled.
 
 After a jump in the scale the filter wins. It reads how far off it is and closes the gap in proportion; the hold can only
 step, so it closes at one step a look. At one decade the two took about the same time (78 looks against 77 on LIGO; 92
@@ -418,9 +424,10 @@ closed. It cannot say how high the water was. That needs a gauge and a datum, a 
 The races priced the difference. Rules that hold amounts track the amounts better, by about 1.2 at a fair bill, and lose
 the turns in the gaps by seven to fourteen times.
 
-**The Cauchy.** It does not appear in a stream as a law of the arrivals; the arrivals are whatever they are. It appears,
-as everywhere in these essays, in what the observer keeps: order and the median, the corner as a crossing, a statistic that
-no increasing change of what arrives can move. The tide was a test of exactly that, and it held at ten stations.
+**The Cauchy.** It does not appear in a stream as a law of the arrivals; the arrivals are whatever they are, and one
+of them over another is a ratio of two amounts, not a direction. What this essay shares with the others is what the
+observer keeps: order and the median, the look at level as a crossing, a statistic that no increasing change of what
+arrives can move. The tide was a test of exactly that, and it held at ten stations.
 
 Back to the pier. You glanced at the water and compared it with your last glance, and at one glance the answer changed.
 You did not know how high the water was, and you did not need to. Two people counting in different units, glancing at

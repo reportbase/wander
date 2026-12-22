@@ -111,40 +111,44 @@ of one length. It would be the same for a thumb, a telescope or a lighthouse bea
 
 ---
 
-## 4. Why 45°, and what the chord does not have
+## 4. Why 45°: the chord and the arc
 
-There is a second way to see why the corner sits at 45°, and it shows what a turned length has that a straight line does
-not.
+There is a second way to see why the corner sits at 45°, and it shows what is the read's own and what belongs to the
+drawing of a turn.
 
-Draw a straight line from a point A to a point B. Walk along it from A to B, and at every step you can say how far along
-you are: a share h of the way still to go to B, a share v already come from A, with h + v = 1. Every ratio of v to h
-appears once on the walk. In that sense the line, the *chord*, already holds every reading. It holds them in the way the
-dual hemispherical vantage (DHV) holds them, both ends at once, with a length of 1 between.
+Draw a straight line from a point A to a point B. Every place on it is one way two shares can make up a whole: a share
+h of the way still to go to B, a share v already come from A, with h + v = 1. Every ratio of v to h is there once, and
+all of them are there together; nothing has to be walked to have them. That line, the *chord*, is the read's own frame:
+every way the two can stand, from all of h to all of v, given at once, with no plane, no right angle and no angle in it
+(R1617, R1646). Its 1 is the whole the two shares make up, and no total brought in from outside.
 
-The arc holds the same readings in a different way. Turn a length from pointing along the chord to pointing square to it,
-and its tip sweeps a quarter circle that bows out from the chord. The arc passes through every ratio too, but it has
-something the chord lacks: a direction it *faces* as it goes. At the start the arc runs square to the chord; at the end
-it runs along it. In between it turns.
+The arc holds the same ratios in a different way, and it is the dual hemispherical vantage's (DHV's) drawing of them
+(R1618). Turn a length from pointing along the chord to pointing square to it, and its tip sweeps a quarter circle that
+bows out from the chord. The arc passes through every ratio too, but it has something the chord lacks: a direction it
+*faces* as it goes. At the start the arc runs square to the chord; at the end it runs along it. In between it turns.
 
 Picture your arm's quarter arc against the straight line joining its two ends, from straight ahead to straight up. At
 the start the arc leaves that line leaning one way; at the end it meets it leaning the other. Halfway, at 45°, it runs
 parallel to the line, leaning toward neither end, and the arm itself points square to the line. That halfway point is
 the corner. There the arc stands farthest from the line, by 1 − 1/√2 of the arm's length, about 0.29.
 
-So the corner is 45° because that is where the facing is square to the line between the two parties. A straight line has
-no facing, so on it nothing marks the middle except arithmetic. On the arc the middle is the place where the turning
-favours neither side.
+So on the arc the corner is at 45°, because that is where the facing is square to the line between the two parties, and
+the turning favours neither side. The chord has no facing, and it marks its middle all the same. Swap h and v and every
+place on the line goes to its mirror place, except one, the place where h equals v. That is the swap's one fixed point,
+the corner of section 3, and it is there before anything turns. The 45° is what the arc's drawing calls it.
 
 This marks a difference that runs through the whole series.
 
-- **The DHV holds the chord.** It has both ends at once, the length 1 between them, and it faces nothing. It does not
-  turn.
-- **A read faces the arc.** It is no walk along the chord. The standpoint stays where it is and turns, and the point
-  read crosses from one end to the other.
+- **A read's frame is the chord.** It holds every way h and v can stand, both ends and the corner between them, in one
+  act. It is no walk along the line and no turn: an arm raised goes through the ratios one after another, and a read
+  has them all at once.
+- **The DHV draws the arc.** It keeps one length the same in every direction, h² + v² = 1, and that takes a plane, a
+  right angle and V drawn equal to H. Carried on, the arc closes into the circle.
 
-The chord is what the DHV holds, and so is the circle the arc closes into. A read holds neither: the thumb is
-pointed, and the arc is what that pointing sweeps. Circles and spheres are the DHV's. A read has a vantage, not a
-shape, and walking the shape, round it or along it, is strides, counted.
+The two carry the same ratios, the same corner and the same law. On the arc the law is the even turn. On the chord it
+is dh/(h² + v²), a fraction at every fraction of the way, twice as heavy at the corner as at either end, and it is the
+same Cauchy. The arc adds the turning, the angle and the length kept, and those are the DHV's, as circles and spheres
+are. A read has a vantage, not a shape, and walking the shape, round it or along it, is strides, counted.
 
 *Demo: the facing: one sweep from A to B, the facing turning through square to the line at the corner.*
 
@@ -664,15 +668,18 @@ many things and are not a third kind beside reading and writing. A law is a synt
 case at once, where a read holds one, so "needs no memory" means no memory of the steps taken, not nothing holding it. A
 law stated is held, in an equation, on paper or in memory, and a read meets one member of it at a time.
 
-**No dial, and one sweep's two numbers.** The circle of this essay is the DHV's in a stronger sense than
-its shape. A read is one sweep from h to v on the thumb H, with no V in it; it stops at its horizon and closes nothing,
-and each read stands by itself. Steps kept are kept in things, which are writes, and laid end to end they are counted; the circle whole, with no standpoint in it, is the DHV's, set here for comparison. So the numbers that belong to one sweep
-are those the DHV gives its quarter turn, π/2 and 2/π, and they are the ones to state first; π and 2π belong to the join of several. The
-arctangent is the worst of the DHV's tools to lend a read, because it eliminates the sweep: it names one place
-on the turn as though it could be gone to directly, where a direction is had only within its sweep, with everything
-between it and home before it. The quarter turn even reaches sums that show no turn. Carried past one read by the
-DHV's join, the slope meets a horizon at every odd multiple of the quarter turn, and Euler's expansion of the slope
-over those horizons gives 1 + 1/9 + 1/25 + … = ½·(π/2)², from which Basel's π²/6 follows as ⅔·(π/2)².
+**No dial, and one sweep's two numbers.** The circle of this essay is the DHV's in a stronger sense than its shape. A
+read is one sweep from h to v on the thumb H, with no V in it. It closes into no circle, only into the ring its join
+makes: its K places run from home to the horizon, and the step on from the last is the first again, closed from inside
+with no total (R1704, R1711). Each read stands by itself. Steps kept are kept in things, which are writes, and laid end
+to end they are counted; the circle whole, with no standpoint in it, is the DHV's, set here for comparison. So the
+numbers that belong to one sweep are those the DHV gives its quarter turn, π/2 and 2/π, and they are the ones to state
+first; π and 2π belong to the join of several. The arctangent is the worst of the DHV's tools to lend a read, because
+it eliminates the sweep: it names one place on the turn as though it could be gone to directly, where a direction is
+had only within its sweep, with every other direction there beside it, all at once. The quarter turn even reaches sums
+that show no turn. Carried past one read by the DHV's join, the slope meets a horizon at every odd multiple of the
+quarter turn, and Euler's expansion of the slope over those horizons gives 1 + 1/9 + 1/25 + … = ½·(π/2)², from which
+Basel's π²/6 follows as ⅔·(π/2)².
 
 **In physics.** The one-length circle sits in relativity in plain sight. Divide E² = (pc)² + (mc²)² by E² and it is the
 unit circle of (pc, mc²) in the one unit E, c the bridge: its shares are β and 1/γ, the moving clock's rate, and v/h is
@@ -848,4 +855,11 @@ The geometry is set out with proofs in *Observation from Somewhere* (archived si
 the chord, the ratio and the square in §4, the one-length circle in §5 (Proposition 3, with the derivation of the
 circle from a uniform returning sweep as part (g)), and the three paths in §12.2.
 
-*Note, 20 December 2026 (R1701, R1702; Tom: "nothing  picks a point, they are just facing and  their capacity forces a selected point.", then "it's still unclear the order, it all seems to come to together as a package", then "update the papers and essays"): where this essay takes a point and picks another, read it as the outcome, never an act. Nothing picks: a thing faces, which gives the relation space its orientation, and the read's finite capacity forces a selected point, since K slots need edges and the first is the corner; which slot is kept is the play's. "The thumb" stays, as a metaphor for what the capacity forces. The capacity, the thumb and the density map come as one package, each implying the others, none first; the cycle repeating makes the map the Cauchy, still a premise (R1686). No number changes (R1698); *Reads and Writes* §3 has the account. Body unchanged.*
+*Note, 20 December 2026 (R1701, R1702; Tom: "nothing picks a point, they are just facing and their capacity forces a
+selected point.", then "it's still unclear the order, it all seems to come to together as a package", then "update the
+papers and essays"): where this essay takes a point and picks another, read it as the outcome, never an act. Nothing
+picks: a thing faces, which gives the relation space its orientation, and the read's finite capacity forces a selected
+point, since K slots need edges and the first is the corner; which slot is kept is the play's. "The thumb" stays, as a
+metaphor for what the capacity forces. The capacity, the thumb and the density map come as one package, each implying
+the others, none first; the cycle repeating makes the map the Cauchy, still a premise (R1686). No number changes
+(R1698); *Reads and Writes* §3 has the account.*

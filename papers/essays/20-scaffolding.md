@@ -51,15 +51,17 @@ with it.
 
 ## 3. Never zero
 
-Scaffolding can be of any make. It cannot be missing. Let the denominator go to zero and the reading does not become
-free of it; the reading runs off without limit.
+Scaffolding can be of any make. It cannot be missing, if the reading is to be one number. Let the denominator go to
+zero and the reading does not become free of it; the reading runs off without limit.
 
-The series has a name for that place: the horizon. In the sweep from the thumb to the thing, the thumb's share h empties
-as the up share v fills, and where h is empty the slope v/h has nothing under it. The horizon is not a place too far
-away. It is the place where the thing a reading is in terms of has gone. A read does not arrive there, and for the
-same reason no arithmetic gets past it.
+The series has a name for that place: the horizon. In the sweep from the thumb to the thing, the thumb's share h
+empties as the up share v fills, and where h is empty the slope v/h has nothing under it. The horizon is not a place
+too far away. It is the place where the thing a reading is in terms of has gone. No slope is it, so written as one
+number the reading has no value there. Held as a pair, h and v side by side, it is a place like any other, and the
+arithmetic goes through it (§10); a read laid in K equal steps ends its last slot on it (R1630, R1736).
 
-So the two properties sit together. Any size: the result does not care. Never zero: there is no result without it.
+So the two properties sit together. Any size: the result does not care. Never zero: there is no single number without
+it.
 
 ## 4. The tower: the middle comes down
 

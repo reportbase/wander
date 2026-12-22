@@ -338,13 +338,13 @@ far reverses, and only a shape alike near and far puts it on the corner. The map
 of gravity; the thing has a centre of gravity, the density's.
 
 ## 9. Addresses, a word for counts
-
-The essays used to call a read's directions its *addresses*. That word is discrete: an address is a place in a
-layout, counted, one of so many, the thing a computer looks up in memory. Such places can be counted out on the map: K
-of them at its quantiles, each holding an equal share of the heat; along distance, at H·tan(kπ/2K), half inside the thumb
-and half past it at every H. Those are good tools, and essays 8, 12 and 16 use them. But they are a counted sampling of
-the map, not the map. A read counts nothing. Its fineness, K, is read continuously; laid out as K places, it is a
-count (R706).
+The essays used to call a read's directions its *addresses*. That word is discrete: an address is a place in a layout,
+counted, one of so many, the thing a computer looks up in memory. The map has no such thing in it (R706). It is
+continuous, and it is the same whatever is laid on it. The read on it is another matter: K places, each holding an
+equal share of the heat and each meeting whatever shows up there, and no more than K (R1707). Along distance their
+edges stand at H·tan(kπ/2K), half inside the thumb and half past it at every H; essays 8, 12 and 16 use them. K is the
+capacity to read. It is not a count of anything out there, and the places need no numbers. Number them from home, as a
+computer does, and they are addresses.
 
 As a metaphor, the word still serves where it connects the Cauchy to computing (R707). A direction looked along is like an
 address looked up: fixed before anything is stored there, unmoved by what is written there, reached in one step. The
@@ -365,8 +365,8 @@ decomposition (2011).
 
 What the essays add is a division of it. The density is a map of where a standpoint is looking: given before anything
 arrives, centred wherever it looks, continuous, and not the law of anything measured. What lands on it is the world's,
-met there. The map has a middle and no mean; near and far are a second map laid on it by a length; and the
-places a computer counts on it are a counted sampling, useful and not the thing itself.
+met there. The map has a middle and no mean; near and far are a second map laid on it by a length; and the read is K
+places on it, which a computer numbers and calls addresses.
 
 **In physics.** A spectral line's Lorentzian is the Cauchy map in frequency: a phase turning at a steady rate and fading
 is a standpoint z = m + iγ, the line's centre the rate, its half-width the fading: its shape the stage's, its centre and
@@ -414,8 +414,8 @@ every change of chart. Practice already takes the median of a Cauchy and never i
 It changes what a camera's corners mean. The darkening at the edge of a photograph is not mostly a fault of the glass;
 three of its four cosines are the map showing through.
 
-And it changes the word. A read has no addresses. It has a map, given whole wherever the look points, and the world's paint
-landing on it. *The heat is given; the paint is met.*
+And it changes the word. The map has no addresses in it. It is given whole wherever the look points; a read is K
+places on it, and the world's paint lands in all of them at once. *The heat is given; the paint is met.*
 
 **Demos.** `cauchy-map.html` (the look and the walker on one wall, in the plane and in space; stepping back; the
 second map in distance), `read.html` (the read with no world: the hemisphere in front, the 3D Cauchy as a hill, painted by both maps),
@@ -455,4 +455,11 @@ relay of standpoints SUM (`../../plans/sum-plan.md`), the aimed terms EPI (`../.
 this one: 2 (the turn), 3 (heat and paint, no mean), 4 (near and far), 5 (the wedge and the heat map), 6 (parallax's
 corner), 13 (where the plane's one law parts), 14 (rates, the per), 16 (addresses in computing).
 
-*Note, 20 December 2026 (R1701, R1702; Tom: "nothing  picks a point, they are just facing and  their capacity forces a selected point.", then "it's still unclear the order, it all seems to come to together as a package", then "update the papers and essays"): where this essay takes a point and picks another, read it as the outcome, never an act. Nothing picks: a thing faces, which gives the relation space its orientation, and the read's finite capacity forces a selected point, since K slots need edges and the first is the corner; which slot is kept is the play's. "The thumb" stays, as a metaphor for what the capacity forces. The capacity, the thumb and the density map come as one package, each implying the others, none first; the cycle repeating makes the map the Cauchy, still a premise (R1686). No number changes (R1698); *Reads and Writes* §3 has the account. Body unchanged.*
+*Note, 20 December 2026 (R1701, R1702; Tom: "nothing picks a point, they are just facing and their capacity forces a
+selected point.", then "it's still unclear the order, it all seems to come to together as a package", then "update the
+papers and essays"): where this essay takes a point and picks another, read it as the outcome, never an act. Nothing
+picks: a thing faces, which gives the relation space its orientation, and the read's finite capacity forces a selected
+point, since K slots need edges and the first is the corner; which slot is kept is the play's. "The thumb" stays, as a
+metaphor for what the capacity forces. The capacity, the thumb and the density map come as one package, each implying
+the others, none first; the cycle repeating makes the map the Cauchy, still a premise (R1686). No number changes
+(R1698); *Reads and Writes* §3 has the account.*

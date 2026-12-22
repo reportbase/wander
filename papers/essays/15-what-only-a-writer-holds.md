@@ -189,13 +189,16 @@ readings: facing V, s = v/h, V in terms of H; facing away from V, 1/s = h/v, H i
 every reading and meet at 1 at the corner. The two numbers the DHV puts on the sweep, 2/π and π/2, are limits
 at the horizon: the thumb's mean share, and the heat's total approached by a count (essay 26 §7).
 
-This essay's title, "what only a writer holds", needs one more distinction, which the ladder of §1 already drew. A walk counted is
-a count laid over writes, the strides, and every walk actually made is a finite count, so what it holds is a fraction: 22/7, 355/113, a series
-stopped at some term. It uses π's name and its approximants; it never has the value, which would take a count without end. Only the
-DHV holds π itself, the completed whole, every facing at once; it is held from no standpoint, so it is not counting carried
-further, and whole, with π at its exact value, it is a limit, never a thing anyone has made. So π only seems free. What the sweep gives at no cost is the relation, the corner, the equal
-halves, the four facings (π/2 of relations, four times, is the circle) and the 1 that the two numbers multiply to; and that 1 needs no π,
-since the two are reciprocals and any fraction held for π/2 gives it exactly, 11/7 × 7/11 = 1 (essay 2 §7).
+This essay's title, "what only a writer holds", needs one more distinction, which the ladder of §1 already drew. A
+walk counted is a count laid over writes, the strides, and every walk actually made is a finite count, so what it
+holds is a fraction: 22/7, 355/113, a series stopped at some term. It uses π's name and its approximants; it never has
+the value, which would take a count without end. Only the DHV holds π itself, the completed whole, every facing at
+once; it is held from no standpoint, so it is not counting carried further, and whole, with π at its exact value, it
+is a limit, never a thing anyone has made. So π only seems free. What the sweep gives at no cost is the relation, the
+corner, the equal halves and the 1 that a reading and its reciprocal multiply to, s · 1/s. The circle is not on that
+list. Four facings joined, π/2 four times, are the DHV's, declared whole, and the read's relation space is never put
+on a circle (R1731). The DHV's own two numbers multiply to 1 as well, and that 1 needs no π, since the two are
+reciprocals and any fraction held for π/2 gives it exactly, 11/7 × 7/11 = 1 (essay 2 §7).
 
 The identity this section is about goes the same way: the −1 never needed e or π. The corner is the quarter turn,
 exactly and with no root in it, (1 + i)/(1 − i) = i, and two corners composed are the half turn, i × i = −1. That is the

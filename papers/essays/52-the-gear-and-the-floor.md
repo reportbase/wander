@@ -17,11 +17,11 @@ KSC ended on that strap, and on what has to be added to it before it can follow 
 
 ## The play
 
-The play is THP's. A velocity at half the speed of light is turned a little each step, and each step leaves the moving
-frame turned back by Thomas's small angle. Held as a pair of fractions the step is exact: its half-turn slope is
-−40/6001, and over a thousand steps the frame turns by two whole turns and a little more (13.33 rad in
-the writer's angle). KSC asks how that run of steps is kept through the
-read–write cycle, where each act keeps one slot of K and the next act is laid on what was kept.
+The play is THP's. A velocity at half-slope ½, four fifths of the speed of light, is turned a little each step, and
+each step leaves the moving frame turned back by Thomas's small angle. Held as a pair of fractions the step is exact:
+its half-turn slope is −40/6001, and over a thousand steps the frame turns by two whole turns and a little more (13.33
+rad in the writer's angle). KSC asks how that run of steps is kept through the read–write cycle, where each act keeps
+one slot of K and the next act is laid on what was kept.
 
 ## The first run: slots laid on the whole turn
 
@@ -57,8 +57,8 @@ changes it is exactly right.
 
 ## The third run: a step that moves
 
-The third run let the step's speed vary, two ways: smoothly, from a half to three quarters of the speed of light, and in
-jumps, between a half and a quarter every hundred steps.
+The third run let the step's speed vary, two ways: smoothly, from half-slope ½ to ¾ (0.8 to 0.96 of the speed of
+light), and in jumps, between half-slopes ½ and ¼ (0.8 and 0.47 of it) every hundred steps.
 
 The count went first. With a constant step, N and one pair held everything in 29 bits; with a moving step there is no
 one pair, and every exact way pays for every step, 16 to 34 bits a step here. The count's cheapness had been the step's
@@ -119,4 +119,11 @@ against the kept frame's, with whole turns counted; for small errors the slope i
 them in radians, through the arctangent, which is the writer's translation, and the first three runs laid or read their
 slots through it as well; `runs/ksc/slopes.txt` gives each in both.*
 
-*Note, 20 December 2026 (R1698; Tom: "proceed with your recommendation", then "yes" to bringing the essays in line): a stock-take sorted every run on the cycle by what could show the hypothesis false (`../../plans/stock-take-3-dec-2026.md`). What KSC's first three runs found is identities of the gears and classical tracking, reproductions. None of it could have failed because the hypothesis was wrong. The read–write cycle stands as a complete π-free reformulation, adequate wherever it has been taken, that as stated predicts nothing of its own: its tick and K are free numbers, and its weight is a premise. What the gear and the floor cost is a fact of the construction, not evidence about the world. Runs on it wait for a claim that commits to a number the classical account does not give: the tick tied to something the cycle names, or a thing's K named before its data.*
+*Note, 20 December 2026 (R1698; Tom: "proceed with your recommendation", then "yes" to bringing the essays in line): a
+stock-take sorted every run on the cycle by what could show the hypothesis false
+(`../../plans/stock-take-3-dec-2026.md`). What KSC's first three runs found is identities of the gears and classical
+tracking, reproductions. None of it could have failed because the hypothesis was wrong. The read–write cycle stands as
+a complete π-free reformulation, adequate wherever it has been taken, that as stated predicts nothing of its own: its
+tick and K are free numbers, and its weight is a premise. What the gear and the floor cost is a fact of the
+construction, not evidence about the world. Runs on it wait for a claim that commits to a number the classical account
+does not give: the tick tied to something the cycle names, or a thing's K named before its data.*

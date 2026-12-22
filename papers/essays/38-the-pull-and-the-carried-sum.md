@@ -21,15 +21,15 @@ one change of play and one change of statistic.
 
 Split the cannonball's motion the way RWC split it, into a read and a write, and repeat.
 
-- **The read.** At its place, the ball reads the pull of everything else, from where everything else is *now*: each
-  source's amount over its distance squared, along the line to it. Nothing in the pull remembers. Put the Earth where it
-  is, and the pull is fixed, whatever the Earth or the ball did before.
+- **The read.** The pull of everything else is read at the ball's place, from where everything else is *now*: each
+  source's amount over its distance squared, along the line to it. Nothing in the pull remembers. Put the Earth where
+  it is, and the pull is fixed, whatever the Earth or the ball did before.
 - **The write.** The ball puts itself down a step on, along its velocity.
 
 What the ball carries from one moment to the next is its velocity and its place. And here is the whole point: the
-velocity is the running sum of every pull it has read (its starting velocity plus each pull times its step), and the
-place is the running sum of its velocities. The ball does not keep its history. It keeps the sum of its history, in a
-fixed handful of numbers, however long it has been falling.
+velocity is the running sum of every pull read at its place (its starting velocity plus each pull times its step), and
+the place is the running sum of its velocities. The ball does not keep its history. It keeps the sum of its history, in
+a fixed handful of numbers, however long it has been falling.
 
 That is exactly what essay 37 called what a history can carry. A running mean needs only a total and a count; the ball
 needs only its velocity, which is a running total of pulls. The past enters nowhere else.
@@ -83,18 +83,19 @@ both are sums and the only difference is when.
 Nor is the carried velocity the DHV, the view held whole from no standpoint. A pull's payload spans both hemispheres but is no vantage (R1240), and the velocity is a body's own record, held at its place. The partnership here is a present read and a carried sum, two parts of one body's motion, not two vantages. Where the DHV does come in is the payload's geometry (R1641; Tom: "but look at what the dhv, it gives mass the geometry, by accounting for both hemispheres."). The sum spans both hemispheres, which no read holds; the DHV's one sphere holds both and gives the summed mass a centre, a size and a place. It is the vantage of mass as the SHV is the read's (R1642), a vantage on the payload and never the payload.
 
 **Two apples.** Let go of a light apple and a heavy one together and they fall together (Galileo's result, checked
-since by Newton's pendulums and Eötvös's balance). Seen as the partnership, this has a plain reason. The pull at a place
-has three roles in it, not two. The stage is the weight per direction from the place, the same at every place and for
-every source; laid on a plane it is the Cauchy, and in space it falls as the inverse square. The play is the amount of
-mass met along each direction. The occupant is the apple, and it enters neither: its mass multiplies the pull and its
-resistance alike and cancels. Its record is mass-free too, since what it carries is velocity, a sum of pulls per unit
-mass. Classical writes the stage and the play as one field and then adds that the test body does not matter. The number
-comes out right; fused, it does not say which part answers which question: the inverse square is the stage's (which is
-why light dims the same way), how much pull is the play's, and the apple's mass drops out because the apple is neither.
-So a pull, read at a place, has both marks of a stage: an even weight per direction, and an independence from whoever stands in
-it. That is strong support for reading the Cauchy as the stage, of the kind the series accepts: the same results, each
-part in its place. It is not a test that could have failed, since classical physics already has both facts and equal
-fall is a premise here, not a conclusion (SPN R1446; Claude's reading, not ruled).
+since by Newton's pendulums and Eötvös's balance). Seen as the partnership, this has a plain reason. The pull at a
+place has three roles in it, not two. The stage is the weight per direction from the place, the same at every place and
+for every source; laid on a plane it is the Cauchy, and in space it falls as the inverse square. The play is the amount
+of mass met along each direction. The occupant is the apple, and it enters neither: its mass multiplies the pull and
+its resistance alike and cancels. Its record is mass-free too, since what it carries is velocity, a sum of pulls per
+unit mass. Classical writes the stage and the play as one field and then adds that the test body does not matter. The
+number comes out right; fused, it does not say which part answers which question: the inverse square is the stage's
+(which is why light dims the same way), how much pull is the play's, and the apple's mass drops out because the apple
+is neither. So a pull, read at a place, has both marks of a stage: an even weight per direction, and an independence
+from whatever stands in it. That is the stage showing in a pull, the same results with each part in its place. It does
+not support the weight, which is a premise no data settle (R1695), and it is not a test that could have failed, since
+classical physics already has both facts and equal fall is a premise here, not a conclusion (SPN R1446; Claude's
+reading, not ruled).
 
 ## 5. The present is not quite now
 
@@ -152,19 +153,21 @@ cosines come to the same total in every direction, π, whichever direction it is
 with them the corner. What is left is a plain count over the whole sky, both hemispheres, with no face: exactly a read of a summed payload (§4; the physics paper §6.1, "a payload summed with no face keeps the falloff and loses the corner"). So it is not a different kind of thing from a read: it is every read at a place, its payloads summed (R1632). The sum has no face, holds both hemispheres and carries an amount; each read in it keeps its face. And the summing has a price. Its constant, π, is a total over every
 orientation, and a total is declared (R1607). The reads close without π; the sum of them does not.
 
-**Every part of a body, summed.** A body's pull on something outside it is the sum of its parts' pulls, each part's pull from the others the sum of its own reads. So a body's pull is reads summed over orientations and then over parts: sums of
-sums. Nothing new appears at any level, because the pull adds (superposition) and the order of the sums does not
-matter. That is the whole of "all the way down" in arithmetic: the linearity of the pull lets the same step repeat at
-every scale. Newton's shell theorem is the first place it shows: a round body pulls from outside as if its mass sat at
-its centre, the sum of its parts' pulls collapsing to one.
+**Every part of a body, summed.** A body's pull on something outside it is the sum of its parts' pulls, the pull of the
+others on each part the sum of the reads at its place. So a body's pull is reads summed over orientations and then over
+parts: sums of sums. Nothing new appears at any level, because the pull adds (superposition) and the order of the sums
+does not matter. That is the whole of "all the way down" in arithmetic: the linearity of the pull lets the same step
+repeat at every scale. Newton's shell theorem is the first place it shows: a round body pulls from outside as if its
+mass sat at its centre, the sum of its parts' pulls collapsing to one.
 
 **Where it stops.** The descent can end in one of two ways, the two ways a total can be had (R1607). If there are
-finitely many smallest parts, the sum is a count: each smallest part reads with a thumb fixed by how it stands (its
-reach to its nearest neighbour), and the body's pull is their finite sum, with no declaration. If instead the parts go on
-without end, the sum becomes an integral over a density, and a density needs a declared whole. Classical gravity takes
-the second road: mass as a continuous density, the field from Poisson's equation. Which road nature takes is physics, not
-geometry. At the smallest scale physics already says what arrives there is met only as a state (ρ), on the same stage
-(Born's weight is the heat at one slope; R1557, R1558). The descent's last step would be there.
+finitely many smallest parts, the sum is a count: a read at each smallest part's place, its thumb fixed by how the part
+stands (its reach to its nearest neighbour), and the body's pull is their finite sum, with no declaration. If instead
+the parts go on without end, the sum becomes an integral over a density, and a density needs a declared whole.
+Classical gravity takes the second road: mass as a continuous density, the field from Poisson's equation. Which road
+nature takes is physics, not geometry. At the smallest scale physics already says what arrives there is met only as a
+state (ρ), on the same stage (Born's weight is the heat at one slope; R1557, R1558). The descent's last step would be
+there.
 
 **What it does not make cheap.** A read's fineness is K whatever N: it holds a few addresses however much is out there
 (R1575). A sum over parts has no such cull. Distance culls a pull only over a sheet or round a bounded cluster, never
@@ -172,11 +175,14 @@ through evenly filled space (R1576). So reads all the way down does not make gra
 counts.
 
 **Where the facelessness comes from.** Tom turned the descent the other way up: "Each discrete thing concists of
-discrete things.  That's were the no facing comes from.." A composite sums its parts' faces until they cancel, so the facelessness is the composite's payload. At the bottom the smallest thing has a face and reads, its read laid on the stage through that face
-(R1621). The one smallest faced thing known exactly, spin-½, does this: its weight along a direction at half-slope t from
-its orientation is 1/(1 + t²) (Born's probability of finding it along that direction when measured there), and its
-orientations summed are the unpolarized state, faceless (SML). Its face reaches the whole sphere through the half-angle,
-so even two opposite orientations cancel it exactly, where a face cut off at its hemisphere needs every orientation.
+discrete things.  That's were the no facing comes from.." A composite sums its parts' faces until they cancel, so the
+facelessness is the composite's payload. How things add up into larger ones is not known (R1671), so what follows is a
+reading. The smallest thing is the smallest write, one bit, and like any thing it does not read (R1679). It has a face,
+and what arrives at its place is laid on the stage through that face (R1621). The one smallest faced thing known
+exactly, spin-½, has such a face: its weight along a direction at half-slope t from its orientation is 1/(1 + t²)
+(Born's probability of finding it along that direction when measured there), and its orientations summed are the
+unpolarized state, faceless (SML). Its face reaches the whole sphere through the half-angle, so even two opposite
+orientations cancel it exactly, where a face cut off at its hemisphere needs every orientation.
 
 Tom put the point in a child's terms: "Facings are just the direction something is  faced, you can't face all directions
 at one.  A child knows that.  Thats why gravity is thought this be weird, it does not have a facing, but it actually
@@ -202,14 +208,15 @@ made of faced reads. The spin is ruled out as the face, and nothing else has bee
 physical supplies the faces, or the face-sum is only a way to compute, would need a plan of its own; until then this
 stays a way to think about gravity (R1184).
 
-**A toy world.** Tom asked for a toy to show the idea could work (TOY, `plans/toy-plan.md`; a simulation, so it shows the
-idea hangs together, not that nature is built this way). In it only the smallest things read: each has a face and reads
-through it at a few thousand addresses, drawn where its face looks, and all it sees is how far a ray runs through a
-ball. Nothing computes a pull. Twenty thousand of them in faced pairs, summed, give Newton's pull on a ball, pointed at
-it and falling as the inverse square (slope −1.98) at the size Newton gives. Inside a hollow shell their sum is zero,
-the shell theorem, though each one alone feels the shell along its face. The price came out too: a far ball falls between
-addresses, so the sum's noise grows with distance; I predicted it would grow as the distance itself and it grew more
-slowly (as its 0.8 power over the range run), a killed prediction.
+**A toy world.** Tom asked for a toy to show the idea could work (TOY, `plans/toy-plan.md`; a simulation, so it shows
+the idea hangs together, not that nature is built this way). In it reads are taken only at the smallest things: each
+has a face, the read at its place is laid through that face at a few thousand addresses, drawn where the face looks,
+and all that arrives is how far a ray runs through a ball. Nothing computes a pull. Twenty thousand of them in faced
+pairs, summed, give Newton's pull on a ball, pointed at it and falling as the inverse square (slope −1.98) at the size
+Newton gives. Inside a hollow shell their sum is zero, the shell theorem, though each one alone feels the shell along
+its face. The price came out too: a far ball falls between addresses, so the sum's noise grows with distance; I
+predicted it would grow as the distance itself and it grew more slowly (as its 0.8 power over the range run), a killed
+prediction.
 
 **Newton's equations, and where it stops.** Summing faced reads gives Newton's law exactly, because a sliver of volume
 seen from a point grows as the square of its distance while its pull falls as the same square: the two cancel, and the
@@ -227,20 +234,21 @@ fields are still out of reach. (I first wrote that the sum gave none of general 
 had wrong.)
 
 **One hemisphere at a time.** Those sums still took every direction around a point at once, the sphere held whole. Done
-with each face reading only its own half, in its own slopes, the field comes out the same: a ball read through one half
-pulls by Newton's law, and a ball straddling the boundary is read half by each of two opposite faces, their sideways
-parts cancelling. π never appears in the pull, the field or the bend, only where a total over every direction is
-declared. A body crossing the field at speed β feels it in proportion to 1 + β² under Einstein's field and 1 − β² under
-the scalar one; light, at β = 1, is the corner, and Einstein's doubling is 1 + s² with s = 1 (SHF). That last is a
-reading of a known formula, not a new result, and the run leaves open why the paint is a tensor at all.
+with the read through each face holding only its own half, in its own slopes, the field comes out the same: a ball read
+through one half pulls by Newton's law, and a ball straddling the boundary is read half by each of two opposite faces,
+their sideways parts cancelling. π never appears in the pull, the field or the bend, only where a total over every
+direction is declared. A body crossing the field at speed β feels it in proportion to 1 + β² under Einstein's field and
+1 − β² under the scalar one; light, at β = 1, is the corner, and Einstein's doubling is 1 + s² with s = 1 (SHF). That
+last is a reading of a known formula, not a new result, and the run leaves open why the paint is a tensor at all.
 
-**The quadratic face.** A face can be sharper than a spin's. The next one up, the square of it, needs more faces around it
-before they cancel: a pair cancels the plain face, but the square needs at least the four corners of a tetrahedron, the
-fourth power the twelve of an icosahedron, and the sixth power is not cancelled by any of the regular solids (QFC). So the
-sharper the smallest faces, the more of them a thing must hold before its faces cancel. And the square is already
-where Einstein's gravity is: light reads a moving mass by the mass's own motion dotted with light's direction, taken twice,
-so a mass running along the ray bends it less, by √((1 − v)/(1 + v)), the boost's own ratio. Whether the smallest things'
-faces are that square is not shown; the run only finds the square where the tensor puts it.
+**The quadratic face.** A face can be sharper than a spin's. The next one up, the square of it, needs more faces around
+it before they cancel: a pair cancels the plain face, but the square needs at least the four corners of a tetrahedron,
+the fourth power the twelve of an icosahedron, and the sixth power is not cancelled by any of the regular solids (QFC).
+So the sharper the smallest faces, the more of them a thing must hold before its faces cancel. And the square is
+already where Einstein's gravity is: what bends light past a moving mass is the mass's own motion dotted with light's
+direction, taken twice, so a mass running along the ray bends it less, by √((1 − v)/(1 + v)), the boost's own ratio.
+Whether the smallest things' faces are that square is not shown; the run only finds the square where the tensor puts
+it.
 
 **What the four runs add up to.** Every number came out as Einstein and Newton have it, and none came out different. That
 is the result: a road from one standpoint, reading half the directions at a time, with no π except where a total is
@@ -277,10 +285,11 @@ the deeper part: a present that keeps nothing, a past kept only as a sum, and an
 
 ## 9. Where it leads
 
-Essay 37 was offered as the way in to the series' central hypothesis, that what happens in the world is reads and writes
-in turn. Gravity was already the hypothesis's best exact case (RWC). Seen through the partnership it is also the clearest
-picture of it: a body reads what is there now, writes itself a step on, carries only the sum of what it read, and reads again. Newton's cannonball falls round the Earth that way, a present pull and a carried sum, for as long as nothing else
-writes on it.
+Essay 37 was offered as the way in to the series' central hypothesis, that what happens in the world is reads and
+writes in turn. Gravity was already the hypothesis's best exact case (RWC). Seen through the partnership it is also the
+clearest picture of it: what is there now is read at a body's place, the body puts itself down a step on, it carries
+only the sum of what was read, and the read comes again. Newton's cannonball falls round the Earth that way, a present
+pull and a carried sum, for as long as nothing else writes on it.
 
 ---
 
