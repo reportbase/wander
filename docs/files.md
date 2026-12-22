@@ -1,3 +1,5 @@
+*What a pull does, ruled (22 Dec 2026, Tom: "Record the ruling"; R1749).* It passes motion on and makes nothing new, a little at a time; only head on does anything jump. In `papers/reads-and-writes.md` §4 and §13 ("What a pull does"), §5 and the open questions; `plans/pull.md`, `runs/pull/check.py`.
+
 *What a pull does (22 Dec 2026, Tom: "work on the pull").* `plans/pull.md`, a note after `plans/kick.md`, with checks in `runs/pull/check.py`: a pull passes motion on and makes nothing new, a little at a time; the bend is a share; the jump belongs to head on, not to contact. A candidate, not ruled. It corrects a line in `papers/reads-and-writes.md` §4, `CLAUDE.md`, SPN and `plans/kick.md` that said a pull has no crossing.
 
 *What making a write does, ruled (22 Dec 2026, Tom: "Record the ruling"; R1748).* It passes something on and makes nothing new; in a contact it turns closing into leaving, one crossing of the join. In `papers/reads-and-writes.md` §4 and §14 ("Inside the contact"), §5 and the open questions; `plans/kick.md`, `runs/kick/check.py`.

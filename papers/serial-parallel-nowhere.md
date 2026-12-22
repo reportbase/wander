@@ -10069,6 +10069,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   found on a thin search; no new number (R1698).
   *(Corrected the same day, `plans/pull.md`: a pull that bends a path does have a crossing, one, along its own push,
   and it can be as small as you like. "No crossing" was Claude's mistake; the wording Tom ruled stands.)*
+- **R1749** (22 Dec 2026; Tom: "work on the pull", then, of the wording offered in `plans/pull.md`, "Record the
+  ruling"). A pull passes motion on and makes nothing new, as a kick does, but a little at a time. Along its own push
+  it turns the motion over, by as little as you like. Only head on does anything jump: the thing comes back, or it
+  does not. Refines R1748: "nothing between none and one" is head on's, not contact's, since a graze and a gentle bend
+  both turn over as little as you like. The bend is a share (GM/(b v²), RUT), its corner a right angle and its horizon
+  straight back. The directions before and after do not hold the times round; an orbit gives back what it passed on,
+  one time round more. The laws of motion are put in, and why there is a pull is not said (R1632). Open: what holds
+  the motion while a pull is on its way (classically the field), and a record had in part. No new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no

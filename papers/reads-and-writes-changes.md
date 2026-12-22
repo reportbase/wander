@@ -330,3 +330,6 @@ A pull that bends a path, a record had in part, and what does the keeping in gen
 *22 December 2026: a correction (Tom: "work on the pull"; `plans/pull.md`). §4 said a pull that bends a path has no
 crossing to count. It has one, along its own push, as small as you like, as a grazing contact has; "nothing between
 none and one" is said of head on only.*
+*22 December 2026: what a pull does (R1749; Tom: "work on the pull", then "Record the ruling"). §4 has the wording,
+§13 a new passage, "What a pull does", and §5 and the open questions follow. What holds the motion while a pull is on
+its way, and a record had in part, stay open.*
