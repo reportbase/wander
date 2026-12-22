@@ -12388,6 +12388,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   no new claim.
 - **§15 broken up** (22 Dec 2026; Tom: "Break up section 15"). *Reads and Writes* §15: results first, short paragraphs,
   K for the capacity only. No ruling, no number changed.
+- **The opening rewritten** (22 Dec 2026; Tom: "Rewrite the Opening"). *Reads and Writes* opens on a swing's height and
+  rate and carries R1695, R1713, R1741, R1742 and R1744 where it did not. No ruling, no new claim.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
