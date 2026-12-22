@@ -690,6 +690,9 @@ turn needing a whole one, and which is the read's is Tom's to say.
 
 ## 4. Things are writes
 
+The section goes in five parts: what a write is, and what making one does; how reads are put together into a write;
+the record writes build; K, which read and write share; and how things aggregate.
+
 **A thing is a write.** A relation space is continuous and read; a thing is discrete and written: the slot kept, the
 bit left, and the record those build. The smallest thing is the smallest write, one bit (R1679). No thing reads, and
 the structure of §1–§3 does not come from things. Carrying a thing into the read, as if it read or owned the relation
@@ -704,18 +707,20 @@ in the world keeps it, as a scattered photon keeps which path an atom took (§15
 mathematics of what a write would have to keep, and the bits this paper takes from data by running the cycle on them
 are bookkeeping about the data. A write need not have mass (R1463), and there is no write without a read: the pair is
 read–write (R1128). What making a write does is below (R1748); what does the keeping is known only where the other
-party can be named (R1706), and what rests on it stands provisionally (R1713).
+party can be named, and what rests on it stands provisionally (R1713).
 
 **What the reads do not hold** is of two kinds (`plans/what-is-a-write.md`). One is *which one of K*. The handover
 lands s and s ⊕ 1 on one share (§5), so the next read holds that share and not which of the two it came from. The
-other is *the size*. A share is the same for (a, b) and for every multiple of it, so a read holds the share and no
-size. The first has to jump. Go once round the ring of shares handed on, and the share before has gone one K-th of the
-way round; so no rule names the slot without a break, and the breaks always come to one slot in all. Open the ring and
+other is *the size*. A share is the same for two amounts, A and B, and for every multiple of the two together, so a
+read holds the share and no size.
+
+The first has to jump. Go once round the ring of shares handed on, and the share before has gone one K-th of the way
+round; so no rule names the slot without a break, and the breaks always come to one slot in all. Open the ring and
 there are K unbroken rules; join it and there is none, so it is the join that does this, with no total and no weight.
-The size need not jump: a + b names it, unbroken from home to the horizon. It jumps once it is counted in a unit, the
-count the times round and the share left over the next read. So a slot is discrete by itself, and a stone's size is
-not made of steps until someone counts it. The mathematics is classical (coverings of a ring; a quotient and a choice
-of representative; the unit as such a choice); the one wording for both was not found, on a thin search.
+The size need not jump: the sum A + B names it, unbroken from home to the horizon. It jumps once it is counted in a
+unit, the count the times round and the share left over the next read. So a slot is discrete by itself, and a stone's
+size is not made of steps until someone counts it. The mathematics is classical (coverings of a ring; a quotient and a
+choice of representative; the unit as such a choice); the one wording for both was not found, on a thin search.
 
 **Making a write passes something on; it makes nothing new** (R1748; `plans/kick.md`). What a thing stops holding,
 something else in the world holds. The case worked is a kick, one ball striking another head on (§14). Equal balls
@@ -723,9 +728,11 @@ swap: each leaves with the motion the other brought, so one ball alone no longer
 holds that. If they stick, the two together no longer show how fast they closed, and their warmth holds it. In a
 contact the write also turns closing into leaving, which is one crossing of the join; head on there is nothing between
 none and one, and a graze has the one with as little motion in it as you like. That the total is kept is a law of
-motion put in, and relation space does not give it. A pull passes motion on and makes nothing new, as a kick does, but
-a little at a time (R1749; §13). Along its own push it turns the motion over, by as little as you like. Only head on
-does anything jump: the thing comes back, or it does not.
+motion put in, and relation space does not give it.
+
+A pull passes motion on and makes nothing new, as a kick does, but a little at a time (R1749; §13). Along its own push
+it turns the motion over, by as little as you like. Only head on does anything jump: the thing comes back, or it does
+not.
 
 **A write can be kept in part** (R1750; `plans/record-in-part.md`). A photon that scatters off an atom going two ways
 at once may only half tell which way. How much is kept is a share, from none to all: how far the photon has been
@@ -736,12 +743,11 @@ as you like, and so a stone, met more often than can be counted, is written whol
 made, with many things each holding part of the same record. Nothing jumps when a part is kept; the jump is where the
 photon is read and one of two answers is left, and how one comes to be left is not said here.
 
-**Reads are synthesized into writes.** A read leaves one bit; a write is the slot kept, one of K, and holds log₂ K
-bits, so it is a synthesis of log₂ K reads: a byte, a write of 256 slots, is eight reads (R1664). Two ways of synthesis
-give the same write bit for bit (BYS run 1): the **pivot moved**, each new read laid at the nexus of the half kept so
-far, as parallax moves a standpoint; and the **paint moved**, the handover laying the kept slot over the whole relation
-space again (§5). The way is named, and nothing is said about what does the synthesizing (R1332). Who holds the write
-is open.
+**Reads are synthesized into writes.** A read leaves one bit; a write, where it is a slot kept, one of K, holds log₂ K
+bits, so it is a synthesis of log₂ K reads: a byte, a write of 256 slots, is eight reads (R1664). Two ways of
+synthesis give the same write bit for bit (BYS run 1): the **pivot moved**, each new read laid at the nexus of the
+half kept so far, as parallax moves a standpoint; and the **paint moved**, the handover laying the kept slot over the
+whole relation space again (§5). The way is named, and nothing is said about what does the synthesizing (R1332).
 
 **Three kinds of synthesis.** A write: one slot kept of K, a place among K slots, with no total. Parallax or a carried
 link: a scale, in thumbs. The double vantage: every read joined into one figure with B = A declared, the whole, π at
@@ -762,36 +768,33 @@ thumb, the rest are in thumbs. Three questions, then, by what they ask of what i
 two, gives places; which is more, of two, gives shares of strength; how much, of one, is an amount, and is not read
 (R1709). The balance is the lever's, classical, and here a picture (§5a; R1654).
 
-**The nexus is a balance** (R1753). Set two streams of unknown size against each other, on a beam with its pivot in
-the middle. They are level only where a = b, and which way they tip says which is the greater. Neither size is known
-or needed: make both ten times as large and nothing changes. So the nexus is found with no amount, no total and no
-density. The beam is also a third thing that ties the two (§1, "Natural or made"): with the pivot moved until the beam
-is level, its place divides the beam's fixed length between them, and that length is what makes a + b = 1. What
-compares them must act on both alike, as gravity does on weight; two streams of different kinds need something else
-that acts on both. The lever's law is classical, and the reading is the series' (`tipping.html`).
-
-**The record.** The world's state is the record of its writes, kept nowhere else (R1607). A total is either declared (B
-= A, with π) or counted (finitely many writes, no declaration; a count gives a size); a relation space open to the
-horizon has neither, so a read is never given a total. The counted total is never called the true one.
+**The record.** The world's state is the record of its writes, kept nowhere else (R1607), which is provisional as what
+does the keeping is (R1713). A total is either declared (B = A, with π) or counted (finitely many writes, no
+declaration; a count gives a size); a relation space open to the horizon has neither, so a read is never given a
+total. The counted total is never called the true one.
 
 **What the mathematics says of a write.** In every record the series has, what is written is the quotient of a
 division and what a read holds is its remainder: n = qK + r, r the place among K and q the times round (§5). That is
 exact for the bit a cycle keeps, a slot among K, the sieve's marks, lots paired off, a balance's tips and parallax by
 a moved pivot, each on a ring made of its own things (`plans/stage-at-a-prime.md` §8). It is weaker than six instances
-sound, since any record that is a division with a remainder is a count of times round by what division is. Five things
-were not put in. A write is forced except at a tie: where the paint lies decides every bit, and only a place exactly
-on an edge leaves two records and a rule to pick one (§5, "The tie"). The remainder is the next read: each act writes
-its quotient and hands its remainder on, and in pairing off the remainder is the next ring, so Euclid's taking away in
-turn has the cycle's form in whole numbers. A record ends only at a landing: counted things paired against each other
-always land, with same or different alone and no number, and a continuous paint almost never does. A record is
-relative to a ring: the same share gives different records on different rings, and only the first bit, which of two is
-more, is the same on all. And times round are not the whole record: the order they came in, and in the sieve the
-pointer left at each, are kept too. The mathematics does not say what does the writing, why the paint lies where it
-does, which ring or which rule at a tie, or whether an amount in a unit or a mass is a count of times round at all.
-Every piece is classical, and so is the shape: a record as the pieces an orbit visits in turn is an itinerary
-(symbolic dynamics; Hadamard 1898, Morse and Hedlund 1938), a place doubled round giving a number's binary digits and
-a ring rolled along a row a cutting sequence (Morse and Hedlund 1940). The wording, the quotient written and the
-remainder held, was not found there in a thin search.
+sound, since any record that is a division with a remainder is a count of times round by what division is.
+
+Five things were not put in. A record is forced except at a tie: where the paint lies decides every bit, and only a
+place exactly on an edge leaves two records and a rule to pick one (§5, "The tie"). That is said of these records; how
+one of two answers comes to be left when a photon is read is not one of them, and is open. The remainder is the next
+read: each act writes its quotient and hands its remainder on, and in pairing off the remainder is the next ring, so
+Euclid's taking away in turn has the cycle's form in whole numbers. A record ends only at a landing: counted things
+paired against each other always land, with same or different alone and no number, and a continuous paint almost never
+does. A record is relative to a ring: the same share gives different records on different rings, and only the first
+bit, which of two is more, is the same on all. And times round are not the whole record: the order they came in, and
+in the sieve the pointer left at each, are kept too.
+
+The mathematics does not say what does the writing, why the paint lies where it does, which ring or which rule at a
+tie, or whether an amount in a unit or a mass is a count of times round at all. Every piece is classical, and so is
+the shape: a record as the pieces an orbit visits in turn is an itinerary (symbolic dynamics; Hadamard 1898, Morse and
+Hedlund 1938), a place doubled round giving a number's binary digits and a ring rolled along a row a cutting sequence
+(Morse and Hedlund 1940). The wording, the quotient written and the remainder held, was not found there in a thin
+search.
 
 **K, where read and write meet.** K is the slots a write keeps one of (R1679): the count both sides name, how finely a
 read is laid and how many parts a write has. It is unitless, so it crosses from the read to the write with no B = A and
@@ -817,9 +820,8 @@ by logic for now. A K named in advance and met by two routes is one of the two w
 the classical account does not (R1698).
 
 **Things aggregate; how is not known.** Writes put together are larger things: their faces may cancel, as in a pull
-whose parts sum to no single direction (Part III), or give one collective face. How they aggregate is physics and open;
-no mechanism is proposed (R1671). Human choosing and selecting are writes put together, far more complicated, a
-metaphor only (R1670).
+whose parts sum to no single direction (Part III), or give one collective face. How they aggregate is physics and
+open; no mechanism is proposed (R1671).
 
 ## 5. The cycle
 
@@ -1219,6 +1221,14 @@ tied to something the cycle names, the world of cycles is a reading, and no run 
 A read is whole by itself (§3), and where its thumb goes is not the read's to say (R1701). This section gives one
 thing that says it: a mechanism that drives the thumb to the nexus. It comes to the mechanism by way of a balance
 beam, says what it is for, and says what was found of it. Neither the read nor the cycle rests on it.
+
+**The nexus is a balance** (R1753). Set two streams of unknown size against each other, on a beam with its pivot in
+the middle. They are level only where a = b, and which way they tip says which is the greater. Neither size is known
+or needed: make both ten times as large and nothing changes. So the nexus is found with no amount, no total and no
+density. The beam is also a third thing that ties the two (§1, "Natural or made"): with the pivot moved until the beam
+is level, its place divides the beam's fixed length between them, and that length is what makes a + b = 1. What
+compares them must act on both alike, as gravity does on weight; two streams of different kinds need something else
+that acts on both. The lever's law is classical, and the reading is the series' (`tipping.html`).
 
 **The balance beam.** How the next act is set is not shown; one candidate is a beam (R1654, R1655). Its reading, (A −
 B)/(A + B), is a − b on the chord, level at the nexus, and its tilt is the bit of a K = 2 read; the write moves the
@@ -3214,8 +3224,8 @@ assessments plainly, and they change with the evidence (R1203). What has changed
 
 Pages that show what the paper says, with no text of their own: *A relation space* (`relation-space.html`), *K, the
 capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-chord.html`), for §1 to §3 and §6;
-`apex.html` for §1, `members.html` for §2; `compare.html` and `tipping.html` for §4; `join.html`, `sieve.html` and
-`reels.html` for §5; `any-centre.html` for §3; `plank.html` for §5a.
+`apex.html` for §1, `members.html` for §2; `compare.html` and `tipping.html` for §4 and §5a; `join.html`, `sieve.html`
+and `reels.html` for §5; `any-centre.html` for §3; `plank.html` for §5a.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and

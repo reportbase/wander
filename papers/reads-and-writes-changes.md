@@ -401,3 +401,8 @@ matched; four long passages are opened into paragraphs.*
 beam", "A plank on a log", "One mechanism", "The thumb is the unit", "What it is for" and "What was found of it" (its
 short name again). §5 is in five parts and points to it; notes above that place these passages in §5 mean §5a (Tom:
 "yes, give the mechanism its own section").*
+*22 December 2026: §4 read through from start to finish (Tom: "yes"). It opens by naming its five parts. "The nexus is
+a balance" moves to §5a, before the balance beam. The sentence on human choosing and selecting is taken out, being out
+of scope (R1747). The size a share drops is written A + B, an amount, where it stood as a + b, which is always 1. "A
+write is forced except at a tie" is said of the records it was found in, and not of a photon's one of two answers,
+which stays open. "The record" is marked provisional (R1713). A slot kept is one kind of write and not the only one.*

@@ -126,6 +126,6 @@ that was not in either heap, and the two of them stand at it or to one side of i
 
 *Sources.* `any-centre.html`, `tipping.html`; `runs/read-alone/two.py` with its output, `runs/read-alone/check.py`;
 `plans/read-alone.md`; *Reads and Writes* §1 ("Natural or made"), §2 ("The nexus is the stage's median"), §3 ("The
-read by itself") and §4 ("The nexus is a balance"); the rulings R1698, R1709, R1718, R1721, R1732, R1751, R1752 and
+read by itself") and §5a ("The nexus is a balance"); the rulings R1698, R1709, R1718, R1721, R1732, R1751, R1752 and
 R1753 in `papers/serial-parallel-nowhere.md`. Classical: Archimedes on the lever; the median as the cut with half on
 each side.
