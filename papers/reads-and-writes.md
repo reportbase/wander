@@ -1324,7 +1324,7 @@ neither measured nor chosen: the single vantage forces the point (§3), and what
 thumb" names that, a metaphor for what the single vantage forces (R1701, R1703). As a length the thumb is named A, a
 writer's name (R1633); the read has a pivot and a picked point, nothing more, and no A or B. The thumb is a reference,
 not a write: one read's thumb scales with the world. A link carried between pivots, whose size scaling moves, is a
-write (R1639; §9).
+write (R1639; §9). Here and through Part II "write" is the working wording, provisional (§4; R1713).
 
 **a and b as directions.** Picking sets the hypotenuse, not a leg (R1170). The legs are the thumb's shares, with the
 premise that they have one extent (R1159): in the plane a² + b² = 1, in space a² + b² + c² = 1. These are the **arc's**
@@ -1413,7 +1413,7 @@ a second geometry (R1614).
 
 | form | what is held | scale | location | kind |
 |---|---|---|---|---|
-| one length turned | the thumb | 1 | 0 (the corner) | read |
+| one length turned | the thumb | 1 | 0 (home) | read |
 | two axes drawn | A and B | B/A | 0 | extent |
 | a line in the world | the line's place | d | m | amounts |
 
@@ -1462,16 +1462,16 @@ it; its 1 is the thumb's (R1593).
 
 **The plane.** ln(z/A) = ln(d/A) + iθ: direction up, distance across (Euler's plane). Up is the read, the direction [a
 : b]; the double vantage draws θ, a read holds s and composes by ⊕. Gaps across are extents, ln(d₁/d₂). The across
-axis's zero tied to an outside unit, ln(A/metre), is the one number scaling moves, and it is the write. Each axis has a
-zero, home and the thumb, and they are not alike: up closes, home to horizon (wrapping only when turns are joined);
-across is open both ways, with no total and no mark but the thumb, so no read gives the overall size until a unit is
-carried in. The two corners are the plane's mirrors: s = 1 fixed by s ↦ 1/s, d = A by d ↦ A²/d; a turn moves the first,
-a change of thumb the second. On the double vantage's plane every straight line is one curve moved, and a logarithmic
-spiral is a straight line. The thumb's lay of distance is itself a turn: the share of 1/(1 + x²) below x = d/A is ½ +
-gd(ln(d/A))/π, gd the Gudermannian, Mercator's function; on the stereographic sphere scaled so one thumb lands on the
-equator, Euler's plane is its Mercator chart, d ↦ A²/d reflection in the equator, and a thumb k times larger is the
-boost of rapidity ln k applied to distance (§8). Jaynes's dθ·dκ/κ is the plane's area. **Checked** to thirty digits
-(`euler.html`).
+axis's zero tied to an outside unit, ln(A/metre), is the one number scaling moves: an amount, had once a unit is
+carried in, and the carrying in is the write, not the number (R1421). Each axis has a zero, home and the thumb, and
+they are not alike: up closes, home to horizon (wrapping only when turns are joined); across is open both ways, with no
+total and no mark but the thumb, so no read gives the overall size until a unit is carried in. The two corners are the
+plane's mirrors: s = 1 fixed by s ↦ 1/s, d = A by d ↦ A²/d; a turn moves the first, a change of thumb the second. On
+the double vantage's plane every straight line is one curve moved, and a logarithmic spiral is a straight line. The
+thumb's lay of distance is itself a turn: the share of 1/(1 + x²) below x = d/A is ½ + gd(ln(d/A))/π, gd the
+Gudermannian, Mercator's function; on the stereographic sphere scaled so one thumb lands on the equator, Euler's plane
+is its Mercator chart, d ↦ A²/d reflection in the equator, and a thumb k times larger is the boost of rapidity ln k
+applied to distance (§8). Jaynes's dθ·dκ/κ is the plane's area. **Checked** to thirty digits (`euler.html`).
 
 **π with direction, e with distance.** A read's two ignorances (Jaynes 1968) are turns and rescalings, each with an
 exponential map. Turns close, so they have a period (2π oriented, π for a line's direction); rescalings never close, so
@@ -1496,15 +1496,16 @@ numbers **checked**.
 
 ## 8. Near and far, and the paint
 
-**Near and far.** The split is at one thumb on every direction. In the near field a thing reads as d/A, in proportion;
-in
-the far field as A/d, in ratios: one in two, one in four, one in eight (R1116, R1117). The density in distance,
-(1/π)·sech(ln(d/A)), splits half and half at the thumb: sech is 0.8 at two thumbs, 0.47 at four, 0.25 at eight, and the
-share beyond is 0.295, 0.156, 0.079. Laid by address count the far field runs 1 + ln(d/A); laid in place, 2 − A/d. The
-Cauchy itself has no near and far: the split is an overlay the thumb lays on it, and its law is a chart chosen (R703).
-The
-point picked is where the read is finest, the focus at the corner (R500, R701); another selected point moves the split, no law
-moving with it (R1107). Per ln s the density is 2ab = sech(ln s), the same at s and 1/s.
+**Near and far.** In Part I the near field and the far field are the two sides of the nexus in a share, b below a and b
+above it (§2). Here the pair is another one, an object's size against its distance (§1's table), with x = d/A in place
+of s and the thumb where the two are equal. The split is at one thumb on every direction. In the near field a thing
+reads as d/A, in proportion; in the far field as A/d, in ratios: one in two, one in four, one in eight (R1116, R1117).
+The density in distance, (1/π)·sech(ln(d/A)), splits half and half at the thumb: sech is 0.8 at two thumbs, 0.47 at
+four, 0.25 at eight, and the share beyond is 0.295, 0.156, 0.079. Laid by address count the far field runs 1 + ln(d/A);
+laid in place, 2 − A/d. The Cauchy of directions has no length in it, and so no near and far of this kind: the split in
+distance is an overlay the thumb lays on it, and its law is a chart chosen (R703). The point picked is where the read
+is finest, the focus at the corner (R500, R701); another selected point moves the split, no law moving with it (R1107).
+Per ln s the density is ab = ½·sech(ln s), a and b the arc's shares, the same at s and 1/s.
 
 **The crosshairs.** The pivot's two legs crossed at one thumb are the crosshairs: the corner is their diagonal, √2
 thumbs in the plane and √3 in space. In the 2D Cauchy the share within one thumb of the centre is 1 − 1/√2 = 0.293, the
@@ -1512,16 +1513,13 @@ dense spot. Laid flat on Lambert's equal-area map about the centre, a reading r 
 so equal rings hold equal shares; its radial scale is off by 0.9%, 3.4% and 7.6% at what the double vantage calls 15°,
 30° and 45° (`crosshairs.html`). Three thumbs at the crosshair: THM.
 
-**A is a zoom; K comes first.** The thumb places the read and K sets how finely it is laid (R1661): a small thumb is
-fine
-near, a large one fine far, and re-sizing is not zooming. The cull's span is (2K/π)², about 0.4·K², 8.80 in ln at K =
-128.
-A ring of 23 tools at A = 8 across 1,200 pixels is the toolbar's case, where the line chart tells about 27 apart.
-**Where K goes** (KAL, runs 1 and 2; R1628): slots spent all near the corner carry 1 + ½·log₂(K − 1) bits with an error
-in
-ln r of at least 0.375; laid by the square root of the density they place best, error about (ln K)/K, twice the
-best
-at K = 512; the prediction was killed by 0.012 bits. Lambert's rings fall at √(j/(K − j)), within 0.05% at K = 512.
+**A is a zoom.** The thumb places the read and K sets how finely it is laid (R1661), the two coming together with the
+map (§3; R1702): a small thumb is fine near, a large one fine far, and re-sizing is not zooming. The cull's span is
+(2K/π)², about 0.4·K², 8.80 in ln at K = 128. A ring of 23 tools at A = 8 across 1,200 pixels is the toolbar's case,
+where the line chart tells about 27 apart. **Where K goes** (KAL, runs 1 and 2; R1628): slots spent all near the corner
+carry 1 + ½·log₂(K − 1) bits with an error in ln r of at least 0.375; laid by the square root of the density they place
+best, error about (ln K)/K, twice the best at K = 512; the prediction was killed by 0.012 bits. Lambert's rings fall at
+√(j/(K − j)), within 0.05% at K = 512.
 
 **Something to read in every doubling.** The density at 2^k thumbs is sech(k ln 2): a read finds something at every
 scale, a decimal digit per 3⅓ doublings; measured on the walk at about 4.5 doublings a factor against π/ln 2 ≈ 4.53
@@ -1705,7 +1703,7 @@ two, a loop comes back turned.
 
 **Three loops.** A turn and a scaling close. Two turns leave cos(Θ/2) = 1 − 2·sin²(α/2)·sin²(β/2)·sin²φ, about αβ·sin φ
 (1.741° at 10° and 10°, against 1.745°), bounded. A turn and an unequal stretch, B = cA, leave cosh ζ = 1 +
-2·sin²α·sinh²(½ ln c), about |α·ln c|, the same at c and 1/c (0.220 against 0.209 at α = 0.3, c = 2), growing n-fold
+2·sin²α·sinh²(½ ln c), about |α·ln c|, the same at c and 1/c (0.2086 against 0.2079 at α = 0.3, c = 2), growing n-fold
 when repeated: they close only at c = 1 (BRL). Two boosts along one axis add rapidities; along two, Thomas–Wigner,
 tan(Θ/2) = ab·sin φ/(1 + ab·cos φ), inferred from three stars with no frequency or distance, its small loop ε²·sin φ,
 of curvature −1 against the turns' +1 (TWG, to 10⁻⁵⁸; Thomas 1926, Wigner 1939; Liouville for the premise that
@@ -1830,7 +1828,7 @@ square roots only (Wantzel 1837). A transcendental is reached as a value only th
 finite exact definition (tan 1, Ω = 2·arctan 1); a read meets tan 1 whole and does not make it. Ω completes the
 relation space: Ω/2 = 1 − 1/3 + 1/5 − … (Madhava, Gregory, Leibniz); Machin's 1/5 composed four times by ⊕ is 120/119,
 taken back by 1/239 to exactly 1, the corner, rational; Viète's 1/Ω is a product of nested roots. e completes the
-scale: a read reads one in eight as a ratio; ln 2 is a series. Three grades: free, a square root, a limit. Counted, π
+scale: a read reads one in eight as a ratio; ln 2 is a series. Three grades: free, a square root, a limit. Counted, Ω
 comes as fractions (11/7, 355/226); Niven (1956): the rational shares with rational angles are 0, ½ and 1 only.
 
 **Euler's formula as a count of reads** (ELM). n reads [1 : θ/n] composed by ⊕ give (1 + iθ/n)ⁿ, exact at every n and
@@ -1876,10 +1874,10 @@ The Student t's peaks carry π at odd ν (1/π, 2/(π√3), 8/(3π√5)) and non
 s ↦ 2s/(1 − s²) is Boole's (1857) and the logistic map's (Ulam–von Neumann 1947), ln 2 a step; from 3/7 its twelfth
 denominator has 9,950 binary digits (CHS); the fold that does end on every fraction is Euclid's subtraction, which
 keeps no law with a total (EUC, §15). A gain in the pool engine runs 1.5 to 2 digits a contact (POL runs 8 and 9). The
-thumb is a mean share times a length: ∫ a dℓ = 1, chord 1/√2 × √2, arc 1/Ω × Ω, square ½ × 2 (Cauchy 1841, Crofton
-1868, Buffon 1777; ONE, exact). The joins: 2Ω = π the semicircle, 4Ω = 2π the circle, 8Ω = 4π the sphere, each a join
-of relation spaces that changes none (R1105, R1114). tan 1 = 1.5574… is the double vantage's account of where a
-direction is: met, not made.
+thumb is a mean share times a length, the share here being how much of each step along the path lies along one leg:
+summed over the path it is 1, chord 1/√2 × √2, arc 1/Ω × Ω, square ½ × 2 (Cauchy 1841, Crofton 1868, Buffon 1777; ONE,
+exact). The joins: 2Ω = π the semicircle, 4Ω = 2π the circle, 8Ω = 4π the sphere, each a join of relation spaces that
+changes none (R1105, R1114). tan 1 = 1.5574… is the double vantage's account of where a direction is: met, not made.
 
 # Part III. a and b in other stuff
 
