@@ -241,3 +241,5 @@ space" the premise (R1719); §1's count and the Opening's "corner" (Tom: "Read P
 *22 December 2026, R1743 and R1744: §3 and §6 say which part of the thumb is forced (that a point is selected) and
 which declared (that it stands for where the thing read lies); "facing" is kept for a member, and the direction faced
 is the orientation, which gives home (§1, §3, §5) (Tom: "Record both").*
+*22 December 2026: §2 says what a negative share is and how it is read back on the ring, and that there the two shares
+the handover cannot tell apart are a nexus apart (Tom: "Draft the passage"; "Put both in").*

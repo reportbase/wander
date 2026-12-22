@@ -12350,6 +12350,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1743 and R1744 recorded** (22 Dec 2026; Tom: "Record both"). The thumb: that a point is selected is forced, that
   it stands for where the thing read lies is declared. A facing is a member; the direction faced is the orientation,
   which gives home. *Reads and Writes* §1, §3, §5 and §6.
+- **Negative shares explained** (22 Dec 2026; Tom: "Draft the passage"; "Put both in"). *Reads and Writes* §2: a
+  negative share says the turn went past all b; on the ring it is read back by t ↦ −1/t, a place and one crossing of
+  the join, the crossing exactly when the two shares multiply to 1 or more. The check found that §2's pair, s and s ⊕
+  ∞, is said of signed shares: on the ring the two ends are one place, and the two that land together are s and s ⊕ 1,
+  a nexus apart, the same bit. Not taken up: what that does to the reading of the bit's two values as the relation
+  space's two ends. `runs/linear-premise/negative.py`. No ruling, no new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
