@@ -10238,6 +10238,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   said (R1749). The nexus says where the two sides meet, K how finely (R1659). "Geometry" here is relation space's own
   (R1672), as in R1763. Refines R1753, R1755, R1735 and R1659. A reading, its pieces classical, not searched; no new
   number (R1698).
+- **R1766** (22 Dec 2026; Tom: "yes, propose the B = A ruling"; then, of the wording Claude offered and after "dual
+  vantage", "yes, rename and record the b=a ruling"). The wording: "B = A declares no equality: facings already make one
+  of a count as one of b. What the dual vantage declares is that the 1 is a length, a size A, and its amounts, total,
+  mean, circle and π come from that. How far the true sizes stand from it, B*/A, is the amounts' business, the paint's."
+  Drawing B at other than A costs the structure (R1613, R215), which is R1761 said in lengths; an ellipse at c ≠ 1 is
+  B = A in other units (R1614). The dual vantage still rests on a declaration, a size (R1578); a wrong B* still costs one
+  factor, corrected by a bridge (R1613). Refines R1613, R1631 (the thumb's 1 is no declaration, only its length),
+  R1694 and R1674. Not ruled: that B*/A, where a's size is A, is the share a driven thumb settles at (R1755), the
+  mechanism of §5a then a bridge. No new number (R1698).
+- **R1767** (22 Dec 2026; Tom: "dual vantage"; "yes, rename and record the b=a ruling"). Say "dual vantage" for the DHV,
+  the dual hemispherical vantage, in *Reads and Writes* and `CLAUDE.md`; "double vantage" stays in quoted words, in this
+  record, the legacy papers, the essays, the plans and the pages. A rewording.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -12856,6 +12868,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   R1761; the exchange sets γ at 1 there. In §6a, with a thumb of t relating is (s + u)/(1 − t²su), its K = 2 edge s = 1/t
   and its sums a² + t²b² (checked in fractions). No ruling, no new claim. Not done, for a ruling first: that the double
   vantage's B = A only declares the thumb's 1 a length.
+- **R1766 and R1767 recorded** (22 Dec 2026): B = A declares a length and no equality; "dual vantage" for the DHV. In
+  *Reads and Writes* (the Opening, §1, §6, and the name throughout) and `CLAUDE.md`.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
