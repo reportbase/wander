@@ -10208,6 +10208,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   whether a package counts as one (R1671); two finished systems with nothing tying them stay two amounts (R1681, R1692).
   Refines R1761, R1733 and R1721. Checked in a million draws (`runs/closing-thumb/check.py`, parts 4 and 6).
   Classical, not searched; no new number (R1698).
+- **R1763** (22 Dec 2026; Tom: "this geometry, no choices to make"; then, of the wording Claude offered, "yes, write both
+  into Part I"). The wording: "Geometry makes no choice in packaging: no facing is preferred, so the members inside
+  always count, and packaging is only a way of writing. A package that counts as one is made so from outside." Corrects
+  the paper, which had said that how a package counts is a choice. b and c are still facings inside a package (R1733),
+  and none is preferred (R1739), so the members are alike and joined whole they are the round sphere however they are
+  packaged. A package counted as one makes them unalike (53%, 23% and 23% the greatest), which relation space could not
+  say. So the levels that repeat are not relation space's alone, and what makes things count as one is the world's, how
+  things aggregate (R1671). "Geometry" here is relation space's own (R1672). Premises are not choices, and are still put
+  in: no facing preferred, the linear rule. How many members is not said. Refines R1762, R1739 and R1733; no new number
+  (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -12810,6 +12820,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   level and adds an order, who is with whom (a the greatest 53% of the time, b and c 23% each); its members counted, the
   round sphere. Open: what decides the packaging (R1671). Ruled after, R1762.
 - **R1762 recorded** (22 Dec 2026): packaging. In *Reads and Writes* §2 and `CLAUDE.md`.
+- **R1763 recorded, and where relation space and the world meet** (22 Dec 2026; Tom: "that's why the Nexus is so
+  remarkable, it's the hook into physical space."; "yes, write both into Part I"). *Reads and Writes* §2, "Packaging", is
+  corrected, and §5a has a passage after "The nexus is a balance": the nexus is the one place relation space singles
+  out that a balance can settle on, found with no size on either side; it carries a ratio and never a length; it says
+  where the two meet, as K (R1659) says how finely. A reading, on R1753, R1755 and R1735; not ruled.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

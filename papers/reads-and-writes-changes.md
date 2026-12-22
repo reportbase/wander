@@ -414,3 +414,6 @@ parameter"; "yes, add it to Part I and save the check"; `plans/closing-thumb.md`
 and "Packaging" takes the place of "A relation space as a member" there (Tom: "it's forced by facings"; "yes, refine
 R1760 and add packaging to Part I").*
 *22 December 2026: R1762 recorded, and tagged in "Packaging" in §2 (Tom: "record packaging as a ruling").*
+*22 December 2026: R1763 recorded, and "Packaging" in §2 corrected by it: how a package counts had been called a choice
+(Tom: "this geometry, no choices to make"). "Where relation space and the world meet" added to §5a (Tom: "that's why the
+Nexus is so remarkable, it's the hook into physical space."; "yes, write both into Part I").*

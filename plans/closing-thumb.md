@@ -6,7 +6,7 @@ parameter"; "its a complete mechanism, alll to do is add relations and the numbe
 "what if a relation space was a complete system and it was a relation to another system. fractal like"; then "yes, add
 it to Part I and save the check". Exact mathematics, with one part drawn; checked by `runs/closing-thumb/check.py`
 (output beside it). No run on data (R1698). The thumb was ruled after,
-R1760 and R1761, and packaging, R1762; the count is not ruled.
+R1760 and R1761, and packaging, R1762 and R1763; the count is not ruled.
 
 ## In short
 
@@ -94,4 +94,8 @@ section "A system as a member" above.
   a third of the time. With the package counted as one, the middle is 1 and a is the greatest 53% of the time, b and c
   23% each. So counting it as one adds an order, who is with whom, which the round sphere does not have.
 
-Open: what decides which are packaged together, and whether a package counts as one.
+Corrected the same day (Tom: "this geometry, no choices to make"; R1763). How a package counts is not a choice relation
+space has. No facing is preferred, and b and c are facings inside a package or out of it, so their members always
+count, and packaging is a way of writing the same shape. To count as one is put on from outside.
+
+Open: what in the world makes some things count as one (R1671).
