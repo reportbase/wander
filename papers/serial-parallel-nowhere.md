@@ -12732,6 +12732,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   told Tom, that c would change slot as a changes: a moves both thumbs and drops out. To be read against the share of
   a and b, a thing brings a share of its own, and here a is the half the two have in common. No new claim, no new
   number (R1698).
+- **A fourth stream** (22 Dec 2026; Tom: "yes, add a fourth stream"). c and d as a pair of their own, read against a
+  and b: the second thumb falls in the first ring's slot of (d/c)/(b/a). Any of the four moves it; either pair scaled
+  by itself does not; the two pairs may have different drivers, only a share being carried across. This is R1758's "a
+  share is told in slots only against another share" in full, the third stream the case with a on both sides. Shown in
+  `plank.html`, written in *Reads and Writes* §5. No new claim, no new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

@@ -1173,12 +1173,17 @@ way round whatever a and b are, so its ring says nothing of them; what they did 
 not one of K. The ring is for reading other things against them. A share, like a strength, is told in slots only
 against another.
 
-Take a third stream c, and set it against a on a plank of its own, with the same home. Its thumb rests where c and a
-are level, and that place falls in one of the K slots of the first thumb's ring. Which one is the slot of c/a counted
-in b/a, and that is c/b. So c goes to another slot when b changes, though c has not changed; all three made ten times
-as large leave it where it was; and a, which the two planks share, moves both thumbs and drops out of the slot once
-they are at rest. The slot says how c stands to b, with neither size known and nothing agreed beforehand. It is the
-third pair's share, got from the other two (§1; R1721). `plank.html` shows it, with the tube as well as the plank.
+Take two more streams, c and d, and give them a mechanism of their own, with a thumb of its own. That thumb rests
+where c and d are level, and its place falls in one of the K slots of the first thumb's ring: the slot of d/c counted
+in b/a, which is (d/c)/(b/a). Now any of the four, changed by itself, moves it. So c and d can go to another slot when
+b changes, though neither of them has changed. Either pair made ten times as large, with the other left alone, leaves
+it where it was, so the two pairs need no size and no unit in common. Nor need the same thing act on both: gravity can
+drive the one thumb and two gases the other, since all that is carried across is a share. The slot says how the two
+shares stand to each other, and that is all there is to tell.
+
+One stream more, and not two, is told against b alone. Set c against a, with a on both planks, and its slot is that of
+(c/a)/(b/a) = c/b: a moves both thumbs and, once they are at rest, drops out. It is the third pair's share, got from
+the other two (§1; R1721). `plank.html` shows two pairs, each on a plank or in a tube.
 
 **What was found of it.** The parts are old, and a thin search (twenty web searches, few of the papers opened;
 `plans/mechanism-literature.md`) found no one who had put them together so. Balances that give a proportion with
