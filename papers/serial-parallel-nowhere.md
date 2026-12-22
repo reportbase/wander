@@ -10171,6 +10171,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   driven thumb falls on another's ring. Its ring is the circle and not the join's (R1711, R1735). Extends R1709 from
   strengths to shares; refines R1756 and R1757. Worked in `plans/resolver-and-thumb.md` and
   `runs/read-alone/resolver.py`. Classical pieces; no new number (R1698).
+- **R1759** (22 Dec 2026; Tom: "yes, add a fourth stream"; then, of the wording Claude offered, "yes"). The wording:
+  "Only the share is carried across. Two pairs can be read against each other with no size, no unit and no driver in
+  common." c and d drive a thumb of their own; its place on the ring of a and b is in the slot of (d/c)/(b/a). Either
+  pair scaled by itself leaves it there, and so does which driver either has. Two things are still needed: within a
+  pair what acts must act on both alike (R1756), and which member of each pair is home must be matched, c and d the
+  other way round giving the inverse; so never "nothing in common". It says how two shares stand to each other, not
+  that the pairs are related (R1692). Refines R1758 and R1756. Shown in `plank.html` (200 settings, both drivers in
+  all four pairings). Classical, one ratio against another; no new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -12737,6 +12745,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   by itself does not; the two pairs may have different drivers, only a share being carried across. This is R1758's "a
   share is told in slots only against another share" in full, the third stream the case with a on both sides. Shown in
   `plank.html`, written in *Reads and Writes* §5. No new claim, no new number (R1698).
+- **R1759 recorded** (22 Dec 2026): only the share is carried across. In *Reads and Writes* §5 and `CLAUDE.md`.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

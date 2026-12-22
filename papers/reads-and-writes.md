@@ -1177,9 +1177,10 @@ Take two more streams, c and d, and give them a mechanism of their own, with a t
 where c and d are level, and its place falls in one of the K slots of the first thumb's ring: the slot of d/c counted
 in b/a, which is (d/c)/(b/a). Now any of the four, changed by itself, moves it. So c and d can go to another slot when
 b changes, though neither of them has changed. Either pair made ten times as large, with the other left alone, leaves
-it where it was, so the two pairs need no size and no unit in common. Nor need the same thing act on both: gravity can
-drive the one thumb and two gases the other, since all that is carried across is a share. The slot says how the two
-shares stand to each other, and that is all there is to tell.
+it where it was, so the two pairs need no size and no unit in common. Nor need the same thing act on both pairs:
+gravity can drive the one thumb and two gases the other. Only the share is carried across (R1759). What must be
+matched is which of each pair is home, since c and d named the other way round give the inverse. The slot says how the
+two shares stand to each other, and that is all there is to tell.
 
 One stream more, and not two, is told against b alone. Set c against a, with a on both planks, and its slot is that of
 (c/a)/(b/a) = c/b: a moves both thumbs and, once they are at rest, drops out. It is the third pair's share, got from
