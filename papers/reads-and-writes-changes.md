@@ -344,3 +344,5 @@ stand.*
 `plans/kick-keeper.md`). §14 has a new passage after "Inside the contact": one kick has the form of §5's second share,
 and a row of kicks does not repeat it. §5 no longer says that nothing in the world is shown to keep in this way; it
 says one act is, and that a row of kicks does not repeat it.*
+*22 December 2026: `reels.html` added to the list of pages, for §5 "A second share, to hold the crossing" (Tom:
+"explore it in a demo, then write an essay about what you learned"; essay 61). No claim changed.*

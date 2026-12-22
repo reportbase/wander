@@ -1,0 +1,8 @@
+2800 cases, K from 2 to 16
+   both rings: read undoes write and write undoes read, wrong 0
+   read is write with the rings exchanged, wrong 0
+   one ring: read then write is nothing, wrong 0
+   one ring: write then read leaves K places, the start among them, wrong 0
+   six writes come back newest first, wrong 0
+   looked at, the slot tells the count, wrong 0
+   read back, the ring is as before the write, wrong 0

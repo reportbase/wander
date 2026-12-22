@@ -12548,6 +12548,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   keeper seen in L places always tells the last d writes exactly when K^d divides L (R1715's tie). A Cauchy goes to a
   Cauchy under it, log₂ K bits of narrowness a step. K is put in, on both sides at once (R1659 open). Classical (the
   baker's step by K, digits); not searched. Candidate, not ruled; the paper is unchanged. No new number (R1698).
+- **Two reels, a demo and essay 61** (22 Dec 2026; Tom: "explore it in a demo, then write an essay about what you
+  learned.   I'm thinking like a read and write are inverse operations."; `reels.html`,
+  `papers/essays/61-the-two-reels.md`, `runs/breath/inverse.py`). On two rings a read undoes a write and a write a
+  read, and a read is a write with the rings exchanged (2,800 pairs, K = 2 to 16, exact). With one ring read then
+  write is nothing, and write then read leaves K places: an inverse one way round only. Told apart: inverse numbers, k
+  and 1/k, a change of thumb that writes nothing, and inverse operations (R1593). Cautions: a read that undoes a write
+  takes the record back, where looking at a slot leaves it, and R1746's later read is a look; the paper's read leaves
+  everything as it was, so the claim is of the step and not of what the two words mean. The second ring is put in.
+  Candidate, not ruled. Classical; no new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
