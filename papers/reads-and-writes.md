@@ -1148,8 +1148,9 @@ b change; the mechanism does not, and neither size is ever known. What acts on b
 each side of a wall that slides in a tube, both at one temperature. The harder push moves the wall until the two
 pushes are equal, and the wall then cuts the tube as a is to b, exactly and stably, with no gravity in it (the ideal
 gas law; `runs/read-alone/tube.py`). That is the one bar and the one divider of the demos as a thing, its divider
-moved by a and b themselves. The plank and the tube both make the relation space (R1752), so what they give is how a
-and b compare there, and says nothing of whether they were related before.
+moved by a and b themselves. `plank.html` has both drivers, and changing the one for the other when all is at rest
+leaves the thumb and the read where they were. The plank and the tube both make the relation space (R1752), so what
+they give is how a and b compare there, and says nothing of whether they were related before.
 
 **The cycle closed, with no ledger.** Run on a page (`browse-cycle.html`), the cycle needs nothing beside the read and
 the write:

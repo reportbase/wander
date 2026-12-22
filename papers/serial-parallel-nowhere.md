@@ -12678,6 +12678,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (R1751) and the driven thumb (R1755) on one page: gravity moves the thumb, the thumb is the read's centre, and the
   peak and the K slots go with it, even at every moment. The read asks nothing of the rolling, and the rolling nothing
   of the read. A demo, no new claim.
+- **The gas tube on the plank page** (22 Dec 2026; Tom: "yes, make the tube demo"; `plank.html`). A second driver for
+  the same thumb (R1756): two gases push a wall along a sealed tube. The ring of K, the two pulls and the thumb's way
+  are the same code under either driver, and changing driver at rest moves nothing. 150 starts at each of two sizes
+  for each driver came to the share within rounding. A demo, no new claim.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

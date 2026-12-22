@@ -375,3 +375,5 @@ gravity. with that we drive the thumb"; "yes, make the demo"). Not ruled; no cla
 add the ring of K").*
 *22 December 2026: R1756 recorded, with a passage in §5, "One mechanism", after "A plank on a log" (Tom: "this
 assembly seems like a mechanism, just plug in a and b"; "yes, record the ruling").*
+*22 December 2026: `plank.html` has the gas tube as a second driver, and "One mechanism" in §5 says so (Tom: "yes,
+make the tube demo").*
