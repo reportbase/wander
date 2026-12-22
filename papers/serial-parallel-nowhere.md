@@ -12441,6 +12441,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   something. Not said: that anything keeps it, what does, or what making a write does. Classical (coverings, moving
   frames, units as torsors, Bennett 1973), four thin searches; no new number (R1698). Asked of Tom: whether a bare
   size, with no unit, is a write.
+- **What a kick does, a note** (22 Dec 2026; Tom: "work on the kick"; `plans/kick.md`, `runs/kick/check.py`). Two
+  balls head on, nothing lost: the pair keeps its total and the closing rate changes only its sign, so the same kick
+  undoes it (5,000 cases in fractions); one ball alone does not hold what it came with, and the other does. Inside the
+  contact the share of press to its rate goes from home once round to home, one crossing of the join, for any push
+  that only pushes back; passing over a soft lump has none. Two kicks, ball then wall, are a turn by the handover of
+  √(m/M), and their count gives π's digits (Galperin 2003, a reproduction). Leans on the laws of motion put in; a pull
+  that bends a path has no crossing. Candidate, not ruled: making a write passes something on and makes nothing new.
+  The paper is unchanged. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
