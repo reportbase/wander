@@ -107,9 +107,10 @@ the same things (R1720, R1722, R1724).
 
 *The exchange.* Swapping a and b turns home into the horizon and the horizon into home, and leaves the nexus where it
 is. Written as the share s = b/a, which runs from 0 at home without end toward the horizon, the exchange is s ↔ 1/s,
-and the nexus is its one fixed point, s = 1. Because the exchange is a symmetry of the definition, neither end is
-preferred: nothing in the relation space says which end is home. The orientation does, the direction a read faces
-(R1744).
+and of all the shares only the nexus, s = 1, is its own inverse. (Joined into a ring, the relation space has a second
+place the exchange leaves where it is, the join, where all b meets all a; one of the two is empty there; §5, R1735.)
+Because the exchange is a symmetry of the definition, neither end is preferred: nothing in the relation space says
+which end is home. The orientation does, the direction a read faces (R1744).
 
 *No circle.* The relation space cannot be put on a circle: a circle requires two apexes (R1731). The exchange leaves
 unmoved exactly the shares with s² = 1, s = 1 and s = −1; with a and b never negative only a = b is here, the one
@@ -311,17 +312,20 @@ at a square, geometry's; the square, max(a, b) = 1, capped, a chart and no law's
 and its inverse. How the parts stand decides the form, never the fit (R1617, R1618; FRM found all seventeen laws as
 predicted). The arc is the dual vantage's drawing of the same weight (§6); the chord does not lose the Cauchy.
 
-**What it rests on.** The weight is a premise, the even turn's, and is named as one (R1645, R1646). Without an angle it
-can be stated as the one smooth rational weight that the exchange and one bit's cycle leave unchanged: within the
+**What it rests on.** The weight is a premise, the even turn's, and is named as one (R1645, R1646). Without an angle
+it can be stated as the one smooth rational weight that the exchange and one bit's cycle leave unchanged: within the
 Cauchy family CBU checked that the doubling w ↦ ±w² (k = 2) keeps only it, and its uniqueness over all densities is
 classical (Chin, Jung and Markowsky 2019; its identity checked in CBU run 2). Jaynes's method of transformation groups
-is the anchor: the measure a group of undetectable changes leaves unmoved, here the exchange and the doubling. Two more
-statements of the same premise come from the cycle (§5): the weight every other weight is carried to, pass by pass
-(OBP), and, among the laws the handover keeps, the one under which a pass yields a whole bit, each of the 2ⁿ slots cut
-by the nexus and its preimages carrying 2⁻ⁿ of the weight (Parry 1964; Zdunik 1990); another fold, the tent on the
-chord, gives Bayes–Laplace, the weight even in the share x, 1/(1 + s)² per unit of s, a whole bit too, so the handover
-itself carries the premise (R1686). The last is stated in a and b alone, with no chart; the familiar maximum-entropy
-statement on the line (Kapur) needs a constraint that is the angle's chart in disguise, the dual vantage's (§15).
+is the anchor: the measure a group of undetectable changes leaves unmoved, here the exchange and the doubling.
+
+Two more statements of the same premise come from the cycle (§5): the weight every other weight is carried to, pass by
+pass (OBP), and, among the laws the handover keeps, the one under which a pass yields a whole bit, each of the 2ⁿ
+slots cut by the nexus and its preimages carrying 2⁻ⁿ of the weight (Parry 1964; Zdunik 1990); another fold, the tent
+on the chord, gives Bayes–Laplace, the weight even in the share x, 1/(1 + s)² per unit of s, a whole bit too, so the
+handover itself carries the premise (R1686). The last is stated in a and b alone, with no chart; the familiar
+maximum-entropy statement on the line (Kapur) needs a constraint that is the angle's chart in disguise, the dual
+vantage's (§15).
+
 Each moves the premise; none removes it. What is the relation space's own, needing no premise, is the pair, the ends,
 the nexus and the exchange (§1); the weight is laid on them.
 
@@ -356,14 +360,17 @@ home: (0, 1)(0, 1) = (−1, 0), ∞ ⊕ ∞ = 0. So a relation composed with its
 s. No third does, since s ⊕ s = t ⊕ t only when s ⊖ t is home or the horizon. What the handover cannot tell apart is a
 pair, and the pair is the relation space's own two ends (§5). In it the two are s and 1/s, the far one with its sign
 turned; the edge between them is the nexus; and which of the two it was is the sign of a − b, the K = 2 read's slot
-(§3). Read back on the ring, where the two ends are one place, the two are s and s ⊕ 1, a nexus apart: 1/2 and 3 both
-land on 4/3. It is the same pair and the same bit, which side of the nexus. With the which kept, nothing is lost: s ↦
-(which, s ⊕ s) is one to one. No weight, total or π is used in any of this. Adding and scaling leave nothing: 2s and,
-on shares, s² are one to one, and neither has a far end that composes with itself to home. For a composition that can
-be repeated and run backwards these are one fact said four ways (classical: such a composition is a line or a circle):
-it reaches both ends; its weight's integral is proper; some way of standing other than home, composed with itself, is
-home; composed with itself it is two to one. So a pair is left exactly where the weight's total is proper, and the two
-premises that give the density give the pair.
+(§3).
+
+Read back on the ring, where the two ends are one place, the two are s and s ⊕ 1, a nexus apart: 1/2 and 3 both land
+on 4/3. It is the same pair and the same bit, which side of the nexus. With the which kept, nothing is lost: s ↦
+(which, s ⊕ s) is one to one. No weight, total or π is used in any of this.
+
+Adding and scaling leave nothing: 2s and, on shares, s² are one to one, and neither has a far end that composes with
+itself to home. For a composition that can be repeated and run backwards these are one fact said four ways (classical:
+such a composition is a line or a circle): it reaches both ends; its weight's integral is proper; some way of standing
+other than home, composed with itself, is home; composed with itself it is two to one. So a pair is left exactly where
+the weight's total is proper, and the two premises that give the density give the pair.
 
 The weight says what becomes of the pair. Under the density f, with T the handover, each of the two shares that land on
 T(s) carries exactly half of what stands there, f(s)/|T′(s)| = f(T(s))/2, a rational identity: the stage is the same
@@ -382,18 +389,21 @@ t√(1 − r⁴))/(1 + r²t²). Its total is proper, 1.311029, and its far end c
 pair as relating does: the pair is the second premise's, any composition's that reaches its ends. But its law is no
 recombination of two parts; it has roots in it. A fraction composed with itself is then no fraction (1/2 gives
 4√15/17; a fraction would need q⁴ − p⁴ a square, which Fermat's descent allows only at the ends), and its nexus, the
-edge of two equal slots, is √(√2 − 1), of degree 4, where relating's is the fraction 1. What the first premise gives
-is what a count can name: fractions that compose to fractions, the nexus at a fraction, the K = 2 read exact (§3) and
-the prime shares (§6a). A law that is a ratio of polynomials is (s + t + αst)/(1 + βst), a recombination of the two
-parts, and it is adding, scaling or relating as α² + 4β is zero, above zero or below it; only when it is below is
-there no share that composing leaves where it was. Negative shares have to be counted here. With α = 2 and β = −1, b
-gains what a loses: that law reaches both ends and leaves only the share −1 where it was, which is no way a and b can
-stand. What rules it out among a and b themselves is that its density has no peak (§3, "The read by itself"). The
-pair, then, is not the Cauchy's alone; the pair together with the fractions is. Each piece is classical (Fagnano 1718;
-Euler; Abel 1827; Fermat; Coleman and McGuinness 1991 for the ratio law's form and its three kinds, cited and not
-worked). Setting the lemniscate beside the two premises is the series': the circle and the lemniscate are often set
-side by side (Eisenstein 1845 does it for reciprocity), and a search found the contrast nowhere tied to the Cauchy's
-weight or to the pair (`plans/calibrated-capacity.md` §7, §8).
+edge of two equal slots, is √(√2 − 1), of degree 4, where relating's is the fraction 1.
+
+What the first premise gives is what a count can name: fractions that compose to fractions, the nexus at a fraction,
+the K = 2 read exact (§3) and the prime shares (§6a). A law that is a ratio of polynomials is (s + t + αst)/(1 + βst),
+a recombination of the two parts, and it is adding, scaling or relating as α² + 4β is zero, above zero or below it;
+only when it is below is there no share that composing leaves where it was. Negative shares have to be counted here.
+With α = 2 and β = −1, b gains what a loses: that law reaches both ends and leaves only the share −1 where it was,
+which is no way a and b can stand. What rules it out among a and b themselves is that its density has no peak (§3,
+"The read by itself").
+
+The pair, then, is not the Cauchy's alone; the pair together with the fractions is. Each piece is classical (Fagnano
+1718; Euler; Abel 1827; Fermat; Coleman and McGuinness 1991 for the ratio law's form and its three kinds, cited and
+not worked). Setting the lemniscate beside the two premises is the series': the circle and the lemniscate are often
+set side by side (Eisenstein 1845 does it for reciprocity), and a search found the contrast nowhere tied to the
+Cauchy's weight or to the pair (`plans/calibrated-capacity.md` §7, §8).
 
 **What the first premise comes out of.** Two members by themselves do not force it: any increasing map that keeps the
 exchange gives a composition that reaches both ends, the lemniscate's among them. With three it comes out of two
@@ -456,16 +466,17 @@ number and gives it no role:
 So it is one function used two ways, and they say different things. Read, it is the stage to a continuous paint: the
 weight by which one act holds the relation space whole, and it says nothing about the paint itself. The paint may fall
 evenly or any other way, and it may not have moved at all between one act and the next; the stage is the same (§8). It
-holds turned round as well: the paint says nothing about the stage. Nothing said of the stage turns on what lies in its
-places, of whatever kinds and mixed, so no meaning found in what a place holds is the stage's, and no data settle the
-weight (R1705, R1695). What the map gives a read is something to calibrate a capacity against (§3; R1700). Written, it
-is a statement about a paint: that a record's draws fall as the density, which is so when the paint is even and not
-otherwise, the play's to settle and never the stage's (R1695). Of everything the derivation gives, only the pair is the
-write's: it is where the read's own composition stops being able to hold something, and what it cannot hold is
-two-valued. The pair is the stage's as well, left whatever is painted, by a paint that stood still as by one that
-moved. That is as far as the connection is shown. It does not show that a record is kept, why a draw lands where it
-does, or that anything in the paint changed. The classical routes are listed as known; the derivation from the thumb
-was searched for and not found stated (`plans/far-end-twice.md`).
+holds turned round as well: the paint says nothing about the stage. Nothing said of the stage turns on what lies in
+its places, of whatever kinds and mixed, so no meaning found in what a place holds is the stage's, and no data settle
+the weight (R1705, R1695). What the map gives a read is something to calibrate a capacity against (§3; R1700).
+Written, it is a statement about a paint: that a record's draws fall as the density, which is so when the paint is
+even and not otherwise, the play's to settle and never the stage's (R1695).
+
+Of everything the derivation gives, only the pair is the write's: it is where the read's own composition stops being
+able to hold something, and what it cannot hold is two-valued. The pair is the stage's as well, left whatever is
+painted, by a paint that stood still as by one that moved. That is as far as the connection is shown. It does not show
+that a record is kept, why a draw lands where it does, or that anything in the paint changed. The classical routes are
+listed as known; the derivation from the thumb was searched for and not found stated (`plans/far-end-twice.md`).
 
 **More facings: the shape held whole.** The number of facings shows only when every place across from home is added up
 at once: the middle is then not at 1 but at 1.73 with three facings, 2.26 with four and 6.35 with twenty. That is the
@@ -549,6 +560,10 @@ searched.
 
 ## 3. The read
 
+The section goes in five parts: what a read is, held in K slots that close into a ring; the read by itself, with
+nothing said of what is read; what the single vantage forces, a point, a capacity and a map together; N, which is
+never read; and what K slots hold, and what they are calibrated against. It ends with a drawing of a look, not ruled.
+
 **What a read is.** A read holds a relation space whole: every way a and b stand, from home to the horizon, with the
 density over it, at once (R1540, R1584). It is one act, discrete, with no duration; what is continuous is the map it
 holds, never the act (R1620). It is synchronous: whatever arrives lands in every slot of the layout in one frame, not
@@ -601,29 +616,33 @@ and that no facing is preferred; the size of K is left free, and the thumb only 
 turned round: no paint could show it (R1695). Checked in symbols and in fractions; the pieces are classical, and that
 the peak picks the turn was not searched for (`plans/read-alone.md`).
 
-**Nothing picks a point.** A thing faces, and the single vantage inherently forces a selected point (R1701, R1703): one
-vantage holds one hemisphere, no size and a finite capacity, and the forcing is the vantage's, never a thing's. The
-direction faced is the orientation, and it sets which end is home, all a, and which the horizon, all b (R1744). In
+**Nothing picks a point.** A thing faces, and the single vantage inherently forces a selected point (R1701, R1703):
+one vantage holds one hemisphere, no size and a finite capacity, and the forcing is the vantage's, never a thing's.
+The direction faced is the orientation, and it sets which end is home, all a, and which the horizon, all b (R1744). In
 shares the read needs nothing more: the nexus, s = 1, and the density carry no scale and no point; the weight stays a
-premise (§2). The single vantage forces *that* a point is selected: K slots must have edges, the first the nexus, and
-they cannot leave a continuous paint unheld, so a slot is kept each act, and a capacity is never done with it, moved or
-still. Which slot is kept is the play's: the write's tip comes from outside (R1669). "The thumb" stays, as a metaphor
-for what the single vantage forces, the selected point and the gap a write leaves between the old pivot, where the last
-read was taken from, and the new; it is never a choice and never a length the read holds, and it is the Cauchy's scale
-parameter only where amounts are laid on. "Take any point; from it pick another" (§7) describes the outcome, never an
-act. Classical: a finite-state system on a continuous input must quantize, and which cell is kept is the input's. What
-the single vantage declares is another thing, that this point, the nexus, stands for where the thing read lies (§6;
-R1743). In the dual vantage the point itself is not forced but declared: B = A, the thumb drawn as a radius (§7).
+premise (§2). The single vantage forces *that* a point is selected: K slots must have edges, the first of them, at K =
+2, the nexus, and they cannot leave a continuous paint unheld, so a slot is kept each act, and a capacity is never
+done with it, moved or still. Which slot is kept is the play's: the write's tip comes from outside (R1669).
+
+"The thumb" stays, as a metaphor for what the single vantage forces, the selected point and the gap a write leaves
+between the old pivot, where the last read was taken from, and the new; it is never a choice and never a length the
+read holds, and it is the Cauchy's scale parameter only where amounts are laid on. "Take any point; from it pick
+another" (§7) describes the outcome, never an act. Classical: a finite-state system on a continuous input must
+quantize, and which cell is kept is the input's.
+
+What the single vantage declares is another thing: that this point, the nexus, stands for where the thing read lies
+(§6; R1743). The dual vantage declares that the thumb is a length, B = A, and draws it as a radius (§6, §7; R1766).
 
 **Capacity, thumb and map, one package.** The discrete meets a continuous stream through a finite capacity, K slots,
 and three things come together, each implying the others, none first (R1702). The slots need the thumb: they must have
-edges, and the first is the nexus. The thumb needs the slots: nothing selects a point but the capacity. The three are
-what a single vantage is, which is why they come together (R1703). The map needs both, and they need it: equal shares
-of the whole are laid about a unit, so many of them, and without the map the slots have no equal shares and the nexus
-no exchange to fix it. The pattern is §5's, a bit and its relation space each implying the other (R1645). Capacity
-alone does not make the map the Cauchy, since any density can be cut into K equal shares; the cycle repeating does, the
-kept slot laid over the whole again, and the Cauchy is the one map the same after it (§5; CBU; Chin, Jung and Markowsky
-2019). That is §2's premise stated as the cycle's. The package is the reading of classical quantization.
+edges, and at K = 2 the one edge is the nexus. The thumb needs the slots: nothing selects a point but the capacity.
+The three are what a single vantage is, which is why they come together (R1703). The map needs both, and they need it:
+equal shares of the whole are laid about a unit, so many of them, and without the map the slots have no equal shares
+and the nexus no exchange to fix it. The pattern is §5's, a bit and its relation space each implying the other
+(R1645). Capacity alone does not make the map the Cauchy, since any density can be cut into K equal shares; the cycle
+repeating does, the kept slot laid over the whole again, and the Cauchy is the one map the same after it (§5; CBU;
+Chin, Jung and Markowsky 2019). That is §2's premise stated as the cycle's. The package is the reading of classical
+quantization.
 
 **The nexus is the thumb.** The single vantage gives neither relation a size (§6), and its one reference is the thumb,
 the stage's median (R1580): the nexus, a = b, s = 1, is the thumb itself. Half the weight falls where b stands below a
@@ -644,6 +663,19 @@ alike, and a proportion points into N whatever N is, as a quantile does. N enter
 into a count, and that step is never the read's (R1729): N is counted, as the record of many writes, or declared, B =
 A, the dual vantage's (§4, §6). This is the **cull**: the Cauchy holds K, not N (R1575). **Checked**: a ring of 23
 tools held the same at every N from 100 to 10¹⁵ and without end (`ring.html`).
+
+**The river and the reservoir.** A picture for the throttle (R1678): N is a river, flowing continuously, the play's; K
+is a reservoir, the relation space laid in K slots of equal weight, the whole river held at every K. The reservoir is
+not a volume (K is a count of slots, with no unit) and does not fill over time (the read is one act; what builds up is
+the record of writes). What keeps the river throttled is the exchange, folding the far field onto the near so that half
+of an endless river stands each side of the nexus. No water device does that: a spillway holds a level by throwing the
+excess away, which the Cauchy never does; a valve meters a rate, and a read has none. The picture is a picture only.
+
+**A far field never outruns the read.** However large the far side grows, the stage's median stays at the nexus (the
+exchange), the read holds the far field at once in ratios, and heavy tails make a carried mean fail, never the median
+(R1609). As the far side grows, less of it is counted and more read in ratios: a read's addresses grow as its
+logarithm, the count per unit falling as 1/s (R1608), a law of its own, kept apart from the holographic bound's area
+law and ordinary matter's volume.
 
 **Where the slots fall.** The edges lie where the weight's share reaches j/K. Their positions in shares are written, by
 the dual vantage, s_j = tan(jπ/2K), and only home and the nexus are rational (Niven; CBU run 6). Scaled by the thumb
@@ -719,19 +751,6 @@ classical theorem, and each has had a first working, in exact fractions or to 30
   2·2ⁿ/π thumbs out, 163 at n = 8; a paint that moves between passes breaks the compounding, and the passes then follow
   it. To place a thing N thumbs out to within a thumb takes K = (π/2)(1 + N²) slots, about 2 log₂ N bits. This lands on
   the step and the reach as they are already tied (R1659) and adds only where the unit comes from.
-
-**The river and the reservoir.** A picture for the throttle (R1678): N is a river, flowing continuously, the play's; K
-is a reservoir, the relation space laid in K slots of equal weight, the whole river held at every K. The reservoir is
-not a volume (K is a count of slots, with no unit) and does not fill over time (the read is one act; what builds up is
-the record of writes). What keeps the river throttled is the exchange, folding the far field onto the near so that half
-of an endless river stands each side of the nexus. No water device does that: a spillway holds a level by throwing the
-excess away, which the Cauchy never does; a valve meters a rate, and a read has none. The picture is a picture only.
-
-**A far field never outruns the read.** However large the far side grows, the stage's median stays at the nexus (the
-exchange), the read holds the far field at once in ratios, and heavy tails make a carried mean fail, never the median
-(R1609). As the far side grows, less of it is counted and more read in ratios: a read's addresses grow as its
-logarithm, the count per unit falling as 1/s (R1608), a law of its own, kept apart from the holographic bound's area
-law and ordinary matter's volume.
 
 **A look and the turn** (the pages' reading, not ruled). *K, the capacity to read* lays the relation space as a fixed
 hemisphere about a pivot and a look as one hemisphere from it. The turn at the pivot, a unit pair (p, q), moves only
@@ -1168,11 +1187,11 @@ the nexus unmoved (§2). The capacity gives the rest: K places closed into a rin
 for K equal shares. The ring is joined through the horizon, so neither end is kept fixed; and of the ways a and b
 recombine linearly only the turn does that and is densest at its centre (adding fixes one end, scaling two, and moving
 a share from one bucket to the other fixes neither but has no peak; §3), so the map the ring lies evenly on is the
-Cauchy. The capacity to read and the single vantage are then all the read's geometry needs, with one premise named:
-that a and b recombine linearly (R1686, R1719), which comes out for three members, and for a pair that is the same
-with or without a third (§2; R1741, R1742). Geometry held whole, with sizes, the circle and π, takes one thing more,
-the declaration B = A (§6), and that is the thumb once more, carried from read to read and then declared for the whole
-(R1631).
+Cauchy. The capacity to read and the single vantage are then all the read's geometry needs, with two premises named:
+that no facing is preferred, which puts the thumb at 1 (§2; R1761, R1763), and that a and b recombine linearly (R1686,
+R1719), which comes out for three members, and for a pair that is the same with or without a third (§2; R1741, R1742).
+Geometry held whole, with sizes, the circle and π, takes one thing more, the declaration B = A (§6). That is the thumb
+once more, carried from read to read, and what is declared of it is that its 1 is a length (R1631, R1766).
 
 **From the single vantage.** The ring, the remainder held, the ties and the map can be set in one chain, each step
 marked for what it stands on.
@@ -1189,9 +1208,9 @@ marked for what it stands on.
 
 So the Cauchy and the arithmetic of whole numbers both come out of one premise about a vantage (R1716), in the reverse
 of the classical order: the ring first, from the capacity, and the whole numbers after, as the record of times round.
-The chain puts in what the vantage does not give: linear recombination, or what it comes out of (§2; R1741, R1742);
-and, for the arithmetic, a row of discrete things, same or different, and a mark. The relation space is not among them,
-since the vantage has it (R1719).
+The chain puts in what the vantage does not give: that no facing is preferred (§2; R1763); linear recombination, or
+what it comes out of (§2; R1741, R1742); and, for the arithmetic, a row of discrete things, same or different, and a
+mark. The relation space is not among them, since the vantage has it (R1719).
 
 Every piece is classical. The two derived together from one premise were searched for and not found, on a thin search
 (some thirty web searches, two papers read, no book). The nearest are the Cauchy as a Brownian particle's first exit
@@ -1342,13 +1361,14 @@ nothing of whether they were related before.
 
 **The thumb is the unit.** The thumb is the read's unit, and not its centre (R1757). What drives it says how a stands
 to b, one number, and leaves the two ends alone, all a and all b; and a linear recombination that keeps both ends is a
-change of unit and nothing else. So that is the one thing the read has free. Half of the read lies on each side of the
-thumb, at every share: home to the thumb, and the thumb to all b. Stood on the thumb as a centre, the read would have
-2 atan(b/a)/π of its weight on a's side, 0.156 at eight parts to two, and a half only at a = b; and it would have to
-be told that one of a counts as one of b before anything was level. The read's centre is home, which the orientation
-gives (R1744), not a and b. So what drives the thumb sets how far, and the orientation from where: the pivot and the
-picked point of R1633, the thumb the gap between them. Any place can still be home (§3); two streams do not say which
-(`plans/centre-or-unit.md`, `runs/read-alone/centre-unit.py`).
+change of unit and nothing else. So that is the one thing in the read that amounts can move; with none laid on,
+facings leave it at 1 (§2; R1761). Half of the read lies on each side of the thumb, at every share: home to the thumb,
+and the thumb to all b. Stood on the thumb as a centre, the read would have 2 atan(b/a)/π of its weight on a's side,
+0.156 at eight parts to two, and a half only at a = b; and it would have to be told that one of a counts as one of b
+before anything was level. The read's centre is home, which the orientation gives (R1744), not a and b. So what drives
+the thumb sets how far, and the orientation from where: the pivot and the picked point of R1633, the thumb the gap
+between them. Any place can still be home (§3); two streams do not say which (`plans/centre-or-unit.md`,
+`runs/read-alone/centre-unit.py`).
 
 **What it is for.** The level sets the unit, and by itself the mechanism tells nothing more (R1758). Its own ring says
 nothing of a and b, the thumb being half way round it whatever they are; what they did is in where the thumb went, a
@@ -3211,15 +3231,16 @@ large body of work (R1650): its failed mean and its median (Poisson 1824; Cauchy
 **What is ours** is the framing, and first the assembly: relation space prior to geometry (R1682), a read as one
 relation with its thumb at 1, however many facings there are (§2; R1761, R1764), read and write as the two acts on it,
 the Cauchy as the stage, derived from the single vantage and held as a read where classical takes it as the law of a
-record (§2; R1699), and the K relation space against the N relation space (R1658, R1666). The stage is configured by the
-read, and the paint is the same under every configuration (§2; R1732). Then a chain from one premise (§5; R1716, R1719).
-A single vantage, forced, has one hemisphere, no size and a finite capacity. The capacity closes into a ring by the
-join, from inside, with no total and no N (§5; R1704, R1711). The ring rolled along a row gives the arithmetic of whole
-numbers (§6a), and K equal shares of it, repeated, give the Cauchy. The order is the reverse of the classical one, which
-takes the circle as given or builds it from the whole numbers already had (R1717). The chain is not from nothing: it
-puts in that a and b recombine linearly, or the conditions from which that follows (§2; R1741, R1742), and for the
-arithmetic a row of discrete things, same or different, and a mark. Every piece is classical; as an assembly and a
-derivation it is a candidate for new, on a thin search, and it gives no new number (R1698).
+record (§2; R1699), and the K relation space against the N relation space (R1658, R1666). The stage is configured by
+the read, and the paint is the same under every configuration (§2; R1732). Then a chain from one premise (§5; R1716,
+R1719). A single vantage, forced, has one hemisphere, no size and a finite capacity. The capacity closes into a ring
+by the join, from inside, with no total and no N (§5; R1704, R1711). The ring rolled along a row gives the arithmetic
+of whole numbers (§6a), and K equal shares of it, repeated, give the Cauchy. The order is the reverse of the classical
+one, which takes the circle as given or builds it from the whole numbers already had (R1717). The chain is not from
+nothing: it puts in that no facing is preferred, that a and b recombine linearly, or the conditions from which that
+follows (§2; R1741, R1742), and for the arithmetic a row of discrete things, same or different, and a mark. Every
+piece is classical; as an assembly and a derivation it is a candidate for new, on a thin search, and it gives no new
+number (R1698).
 
 The read has a mechanism besides (§5a; R1756): any a and b that something acts on alike, tied so that a + b = 1, a
 thumb driven by which way they tip to where they are level, and the ring of K counted in it. No size is known and no
@@ -3250,8 +3271,8 @@ Kant and Rovelli are echoes; Klein's programme is the form of the sort.
   is open (R1664, R1706), and what rests on it is provisional (R1713).
 - *What sets K for a thing* (R1659).
 - *What gives a read its orientation*, and what lies across it (§5, §7; R1739, R1744). The stage prefers no member for
-  either, so it is not the stage. Why a shape held whole has the members it has is open in the same way; a read cannot tell how many
-  there are (§2; R1732, R1764).
+  either, so it is not the stage. Why a shape held whole has the members it has is open in the same way; a read cannot
+  tell how many there are (§2; R1732, R1764).
 - *Why a pair is the same pair with or without a third* (§2; R1742). For a pair by itself linear recombination, and so
   the Cauchy, follows from it or is put in.
 - *Whether the join is what connects.* Two conjectures: that it connects reads and writes, and that it connects the
