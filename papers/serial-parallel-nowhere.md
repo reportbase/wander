@@ -12645,6 +12645,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   where a beam is level lies between the two always, in the middle exactly when a = b. Each stream set in its own
   median is the greater half the time when the two fall by one law or each evenly in ratio about its median, and not
   in general (0.459). Ruled after, R1754. Classical pieces; no new number (R1698).
+- **The thumb, driven, a demo** (22 Dec 2026; Tom: "without knowing anything about the size of a and b, we know their
+  combined Nexus with the help of gravity. with that we drive the thumb"; "yes, make the demo"; `plank.html`,
+  `runs/read-alone/plank.py`). R1654 left the beam's step rule as its one choice. A plank rolling on a round log has
+  none: it touches at one place, the thumb, and gravity rolls that place to b/(a + b) from a's end, exactly and
+  stably, by the same motion at any size of the two together. Fits R1701 and R1703 (the read forces a thumb, and where
+  it goes comes from outside). Put in: a thin plank with no weight, no slipping, a friction. Not ruled: that gravity,
+  or a thing like it, drives the thumb in general. Classical; no new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
