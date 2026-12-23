@@ -10563,6 +10563,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   the Closing's "What sets K for a thing". The check is the paper's own: §16 names ACT's K as worked out ahead from the
   classical pull and not the cycle's, so naming ahead alone is not enough. A wording; no new check. Refines R1659, R1698
   and R1796 by R1802. No new number (R1698).
+- **R1806** (23 Dec 2026; Tom, to "Rule on the new wordings", the fourth item left for Tom from the Part I read-through,
+  after Claude first offered to forbid "new" of an assembly: "loosen up the what constitutes as new. this paper should
+  show ai to fully explore and evaluate and iterate."; to the loosened wording, "Add and record"). The wording: "New"
+  may be said of what the series puts forward, naming what kind of new it is and how hard it was looked for. A framing,
+  an assembly, a derivation or a small result is new when it was not found on a named search (one search, thin,
+  repeated); a number is new only when its prediction was written first and met, and none is so far. Each "new" is a
+  claim to test and to push: an AI reader is asked to search deeper, a prior statement found being a finding, to ask
+  what follows from it, and where it could give a number of the series' own. Lifts R1804's "never 'new'" and R1716's "a
+  candidate for new"; widens the Opening's rule. New as such: the Opening's assembly and derivation (thin), J's assembly
+  (repeated), the chain (thin), the K and N separation (searches for neighbouring claims, none of its own), and the
+  Closing's small results (one search each). A wording; no new check. Refines R1804, R1716, R1666, R1619. No new number
+  (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -13247,6 +13259,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   the connection to physics", §16 "The cycle's own claims", the Closing's "What sets K for a thing", claims C0.2, C4.7,
   C16.9 and CL.5, the state page (item 2 of Left for Tom settled and removed, the rest renumbered), `docs/files.md`, the
   changes file.
+- **R1806 recorded** (23 Dec 2026): "new" said with its kind and its search, a number new only when predicted first and
+  met, and each "new" a claim for an AI reader to test and push. CLAUDE.md (a new rule; the J, R1716 and R1666 lines),
+  *Reads and Writes* "For the reader" (a "To push it" bullet; "Its words"), the Opening's "What is claimed", §4 "J in an
+  aggregate", §5, §6 "K and N relation spaces", the Closing's "What is ours"; claims page (the "Searched" note, "Push
+  what is new", rows C0.3, C4.13, C5.19, C6.2, CL.1); the state page (Left for Tom item 4 settled and removed, the rest
+  renumbered); `docs/files.md`, the changes file.
 - **Stock-take 4** (23 Dec 2026; Tom: "Stock take"; `plans/stock-take-4-dec-2026.md`; no new rule). What R1699 to R1804
   gained after R1698: nothing offered as evidence for the cycle; the premises fewer and named (R1719, R1761, R1742); the
   read alone and its mechanism; the limits catalogued; candidate assemblies (R1716, R1775, R1756, R1804). Costs named:

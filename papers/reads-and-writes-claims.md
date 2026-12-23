@@ -36,6 +36,11 @@ proposes a change with its check and its wording, and records it when Tom approv
 "Left for Tom" by itself. A finding from an evaluation goes to Tom the same way. When a claim changes, change its row
 here in the same pull request.
 
+Push what is new (R1806). For each claim the paper calls new (C0.3, C4.13, C5.19, C6.2, CL.1, and the small results of
+CL.3): search deeper for a prior statement, and a prior statement found is a finding, with its citation; ask what
+follows from the claim that the paper has not drawn; and ask where it could give a number of the series' own, which is
+what R1698 and R1805 ask for and none has yet given. Bring what is found to Tom as a proposed change.
+
 ## Kinds
 
 | Kind | What it is | How to evaluate it |
@@ -51,7 +56,9 @@ here in the same pull request.
 
 "Searched" uses the depth words of `plans/assembly-claims.md`: none (not searched), one search, thin, repeated. A
 blank means a classical result, whose source is cited and which no search is needed for; "not recorded" means the paper
-says a search was made and not how deep.
+says a search was made and not how deep. A claim the paper calls new says what kind of new it is (a framing, an
+assembly, a derivation, a small result, or a number, whose prediction must be written first and met) and rests on the
+search in this column (R1806).
 
 ## Terms, in standard words
 
@@ -97,7 +104,7 @@ C16 by section, then CL for the Closing.
 | --- | --- | --- | --- | --- | --- | --- |
 | C0.1 | The thesis is reproduction: known results, the dual vantage's, reached by the single vantage's route. | reading | | | R1598 | Opening "What is claimed" |
 | C0.2 | Part I commits to no number the classical account lacks, and predicts nothing of its own. It would predict once its tick is tied to something it names, or a thing's K is named before its data by two routes physics does not already tie. | limit | | | R1698, R1802, R1805 | Opening "Where it stands" |
-| C0.3 | The assembly (one definition from which one structure follows for every pair) and the derivation (the Cauchy from composition, beginning from the single vantage and no whole) were not found stated. | reading | `plans/assembly-claims.md` | thin | R1699, R1716 | Opening "What is claimed" |
+| C0.3 | The assembly (one definition from which one structure follows for every pair) and the derivation (the Cauchy from composition, beginning from the single vantage and no whole) were not found stated. Both are new as such, on that thin search. | reading | `plans/assembly-claims.md` | thin | R1699, R1716, R1806 | Opening "What is claimed" |
 
 ### §1. Relation a and relation b
 
@@ -165,7 +172,7 @@ C16 by section, then CL for the Closing.
 | C4.10 | Any whole K of 2 or more holds the whole; a relation has no size, so a minimum size means nothing there. | reading | | | R1803 | §4 "Any K, and no size" |
 | C4.11 | J = 1 − sinc²(π/2K): 0.189 at K = 2, falling as π²/(12K²), 0 only in the limit; the slot edges are the quantiles j/K exactly at every K; J·K < 1 at every K; J is noticed only against a finer read. | exact | `runs/which-k/aggregate.py` | repeated | R1804 | §4 "J, the read's distortion" |
 | C4.12 | An array toolbar's distortion is the count's, its edge stretch (πK/2N)²; a relation space, having no N, has none. | exact | `two-toolbars.html` | repeated | R1804 | §4 "Two distortions" |
-| C4.13 | m lumped parts carry m·J, so an aggregate holds its slot only if K grows at least as √n; assumes independent errors. | exact | `runs/which-k/aggregate.py` | repeated | R1804 | §4 "J in an aggregate" |
+| C4.13 | m lumped parts carry m·J, so an aggregate holds its slot only if K grows at least as √n; assumes independent errors. The assembly is new, on repeated searches. | exact | `runs/which-k/aggregate.py` | repeated | R1804, R1806 | §4 "J in an aggregate" |
 | C4.14 | Things aggregate; how is not known. | open | | | R1671 | §4 "Things aggregate; how is not known" |
 
 ### §5. The cycle
@@ -190,7 +197,7 @@ C16 by section, then CL for the Closing.
 | C5.16 | Three is the one count of parties at which the renaming is a turn and the turns are relations. Not why space has three dimensions. | exact | `runs/pair-three-parties/why-three.py` | | R1794 | §5 "Why three" |
 | C5.17 | At three parties each odd prime p splits p + 1 ways, 2 one way. | exact | `runs/pair-three-parties/primes.py` | | R1797 | §5 "How a prime splits at three parties" |
 | C5.18 | The sign is no read's; it is the record's, two crossings of the join. | exact | `runs/unseen-sign/check.py` | | R1798 | §5 "The sign no read sees" |
-| C5.19 | From the single vantage, with named premises, come the ring, the whole numbers as times round, divisibility and the Cauchy, in that order, the reverse of the classical one. | reading | `plans/assembly-claims.md` | thin | R1716, R1717, R1719 | §5 "From the single vantage" |
+| C5.19 | From the single vantage, with named premises, come the ring, the whole numbers as times round, divisibility and the Cauchy, in that order, the reverse of the classical one. New as an assembly and a derivation, on a thin search. | reading | `plans/assembly-claims.md` | thin | R1716, R1717, R1719, R1806 | §5 "From the single vantage" |
 | C5.20 | The cycle closes with no ledger: each write takes the paint over part of the next read, which holds a stream carrying the writes, never a record. | reading | `browse-cycle.html` | none | R1699 | §5 "The cycle closed, with no ledger" |
 | C5.21 | One cycle is described; that the world is made of cycles is a separate hypothesis, and nothing here rests on it. | limit | | | R1745 | §5 "One cycle, not a world of cycles" |
 
@@ -211,7 +218,7 @@ C16 by section, then CL for the Closing.
 | ID | Claim | Kind | Check or source | Searched | Rulings | Where |
 | --- | --- | --- | --- | --- | --- | --- |
 | C6.1 | The single vantage gives a and b no size; the dual vantage declares the 1 a length (B = A) and so has amounts, a total, a mean, the circle and π. | def | | | R1694, R1766 | §6 "Sizes or none" |
-| C6.2 | K and N are two relation spaces, the read's and the whole's. | reading | | none | R1666 | §6 "K and N relation spaces" |
+| C6.2 | K and N are two relation spaces, the read's and the whole's. New as an assembly and a framing, on the searches made for neighbouring claims; it has had no search of its own. | reading |  | none | R1666, R1806 | §6 "K and N relation spaces" |
 | C6.3 | No record tells the whole's place, turn, size or handedness, seven numbers and a bit in space; the dual vantage declares only the length and names the rest. | limit | `runs/eight/check.py` | none | R1784, R1786 | §6 "Declared and named" |
 | C6.4 | The median is the read's, the mean the dual vantage's. | reading | | | R1580, R1605 | §6 "The median is the read's, the mean the dual vantage's" |
 | C6.5 | The two vantages are different and need not agree. | reading | | | R1615, R1710 | §6 "The two are different, and need not agree" |
@@ -413,7 +420,7 @@ C16 by section, then CL for the Closing.
 
 | ID | Claim | Kind | Check or source | Searched | Rulings | Where |
 | --- | --- | --- | --- | --- | --- | --- |
-| CL.1 | What is the series' own is the framing and the assembly; the chain and the mechanism were not found, each on a thin search; neither gives a new number. | reading | `plans/assembly-claims.md` | thin | R1698, R1716, R1756 | Closing "What is ours" |
+| CL.1 | What is the series' own is the framing and the assembly; the chain and the mechanism were not found, each on a thin search, and are new as assemblies on it; neither gives a new number. | reading | `plans/assembly-claims.md` | thin | R1698, R1716, R1756, R1806 | Closing "What is ours" |
 | CL.2 | One physical prediction is registered, Ω_m = 1/π, its derivation not accepted: 0.4σ from Planck, 2.4σ below DESI DR2, to be killed if more than 3σ off on DESI's five-year data. | open | physics §12.2 | | | Closing "One prediction, and small results" |
 | CL.3 | Small results not found in print: ACT, PRX, GRS, ORB, each from one snippet-depth search, and the Cauchy as the only law unchanged by tangent addition of one fixed rational slope other than 0 and ±1 (four searches). | exact | ACT; PRX; GRS; ORB | one search | | Closing "One prediction, and small results" |
 | CL.4 | The assembly was not found stated for the π-free path, the thumb as a synthesis bridge, and K against the Cauchy. | reading | | not recorded | | Closing "Searched for" |

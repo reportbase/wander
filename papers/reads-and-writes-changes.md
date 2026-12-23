@@ -654,3 +654,8 @@ page.*
 the connection to physics"), §16 ("The cycle's own claims") and the Closing now say a K named before its data predicts
 only by two routes physics does not already tie (R1802); §16 adds that ACT's K, named ahead, shows naming ahead is not
 enough.*
+
+*23 December 2026: R1806 (Tom: "loosen up the what constitutes as new. this paper should show ai to fully explore and
+evaluate and iterate."; "Add and record"). "New" is said with its kind and its search: the Opening, §4 ("J in an
+aggregate"), §5, §6 and the Closing reworded; "For the reader" gains "To push it". A number is new only when predicted
+first and met.*
