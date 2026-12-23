@@ -492,3 +492,5 @@ share is one relation" after "Fractions factor one way under relating"; Eckert 1
 share" after "A prime share is one relation"; Brillhart 1972, Hermite 1848 and Serret 1848 added to the references.*
 *23 December 2026: §6a's "Why 3, 7, 11 have no share" says that 1 + s² is both the stage weight's denominator and the
 expression whose zeros at p are the quarter turns (Tom: "yes, add the sentence"). No ruling.*
+*23 December 2026: R1777 recorded (Tom: "work on why the quarter turn is the horizon"; "yes"). §6a has "Why the
+quarter turn is the horizon" after "Why 3, 7, 11 have no share"; Dedekind 1871 added to the references.*

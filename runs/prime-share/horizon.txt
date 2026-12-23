@@ -1,0 +1,25 @@
+1. On the line the horizon is the quarter turn of relating:
+   home, then related to the horizon again and again: [(1, 0), (0, 1), (-1, 0), (0, -1), (1, 0)]
+   twice it is home turned round, (−1, 0); four times home again. The nexus is the eighth turn: nexus with nexus = (0, 2) (the horizon, length 2)
+   relating multiplies a² + b² (20,000 random pairs): True
+   relations with a² + b² = 1: [(-1, 0), (0, -1), (0, 1), (1, 0)] ; those whose square is home turned round: [(0, -1), (0, 1)]
+   so the horizon, either way round, is the only quarter turn relating has, and it keeps the sense (det +1);
+   the exchange (a, b) -> (b, a) is the horizon with b turned round, and reverses it (det −1)
+
+2. On shares the sense is forgotten, so the horizon is half of that: s -> −1/s, twice s again.
+   −1/(−1/s) = s for 1,000 shares: True
+
+3. At a prime 4k + 1, take its relation (a, b) as nothing: c + di goes to c + d·x at p, with x = b/a there.
+   That is a relating-and-adding map onto the ring of p places, and it sends the horizon to x, the quarter turn:
+   609 of 609 primes 4k + 1 below 10^4: (a, b) goes to 0, the horizon to x, products and sums kept;
+   taken at the mirror (a, −b) instead, the horizon goes to −x, the quarter turn the other way round
+     5: (a, b) = (2, 1); the horizon lands on 3, and 3·3 = 9 = −1 at 5
+     13: (a, b) = (3, 2); the horizon lands on 5, and 5·5 = 25 = −1 at 13
+     17: (a, b) = (4, 1); the horizon lands on 13, and 13·13 = 169 = −1 at 17
+
+4. At a prime 4k + 3 there is no such map: the horizon has nowhere to land on the ring of p places. It lands
+   on the ring of p² places, c + di with c, d taken at p, which stays whole (every relation but nothing has an
+   inverse there); at 4k + 1 that ring breaks, the relation and its mirror both nothing:
+   4k + 3, primes below 200 (24): relations with no inverse besides nothing: none at every one
+   4k + 1, primes below 200 (21): relations with no inverse besides nothing: 2(p − 1) at every one
+   and in the ring of p² places the horizon is a quarter turn at every p: (0, 1)·(0, 1) = (−1, 0)

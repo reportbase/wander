@@ -10327,6 +10327,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   prime squares to −1, the other end is −x; Euclid on (p, x) gives the share back; relating leaves two shares in place
   at 4k + 1, none at 4k + 3; a thumb splits the same primes. Classical, not searched. Refines R1775, R1770, R1761. No
   new number (R1698).
+- **R1777** (23 Dec 2026; Tom: "work on why the quarter turn is the horizon"; then, of the wording Claude offered,
+  "yes"). The wording: "The quarter turn at a prime is the horizon. Relating has one quarter turn, the horizon, and a prime's ring is relating with that prime's relation counted as nothing; the horizon is carried along and lands on the prime share, or, counted at the mirror, on the quarter turn the other way round. At 3, 7, 11 no relation short of p counts as nothing, so the horizon lands only on the ring of p² places, which stays whole. On shares the horizon is a half turn; the quarter turn needs the sense a relation carries. This is classical (Gauss 1832; Dedekind); the reading is the series'." Only ±horizon among the relations of length 1 square to home turned round; the map
+  c + di ↦ c + d·x at p keeps products and sums and sends the horizon to the prime share (609 primes 4k + 1 below
+  10⁴); the ring of p² places whole at 4k + 3, broken at 4k + 1 (primes below 200). Classical, not searched. Refines
+  R1776, R1775, R1770. No new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -12975,6 +12980,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1773 recorded** (23 Dec 2026): what the world gives two reads is a paint not the same in a mirror. In *Reads and Writes* §5 and the Closing, `CLAUDE.md`, `plans/orientation.md` and `runs/orientation/shared.py`.
 - **R1775 recorded** (23 Dec 2026): a prime share is one relation, its prime that relation against its mirror. In *Reads and Writes* §6a, `CLAUDE.md`, `plans/prime-share.md` and `runs/prime-share/check.py`.
 - **R1776 recorded** (23 Dec 2026): 3, 7, 11 have no share because their ring holds no quarter turn. In *Reads and Writes* §6a, `CLAUDE.md`, `plans/prime-share.md` and `runs/prime-share/no-share.py`.
+- **R1777 recorded** (23 Dec 2026): the quarter turn at a prime is the horizon. In *Reads and Writes* §6a, `CLAUDE.md`, `plans/prime-share.md` and `runs/prime-share/horizon.py`.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
