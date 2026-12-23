@@ -1,3 +1,5 @@
+*A pull is the reads of two vantages (23 Dec 2026, Tom: "yes"; R1774).* `papers/reads-and-writes.md` §13, the physics paper, `demos.html`'s card and CLAUDE.md say a pull at a place is the reads of two vantages there, back to back, taken together, where they said one read (R1632); SHF (`runs/shf/shf.txt`) had already checked the two halves; no new run.
+
 *What the world gives two reads (23 Dec 2026, Tom: "work on what of the world two reads share"; "yes"; R1773).* `runs/orientation/shared.py` and `shared.txt` (three parts, about 6 s, `python3 -I`): laws the same in a mirror read the same reversed; D ≈ 1.9μ² for a lognormal at e^μ; two reads' wrong guesses by n·D alone, a coin toss at the nexus. In `papers/reads-and-writes.md` §5, "What the world gives two reads".
 
 *Part III reread (23 Dec 2026, Tom: "yes, read Part III").* `papers/reads-and-writes.md` §12 to §16 against the rulings to R1772: the part's opening, the disc's two relations (§13), the balls' letters (§14), which writes are kept and which are bookkeeping (§15), whose the totals are (§16); long passages split; no number changed.

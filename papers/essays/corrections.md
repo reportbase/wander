@@ -8,6 +8,9 @@ wording, old section numbers and old vocabulary.
 **The ideas the older essays had wrong, and what the paper says** (the numbers name the essays where each was found and
 put right; if one turns up again, the paper's side stands):
 
+- *A pull is one read* (33, 38, and any that say "a read of a payload"). Found after the sixty were read, and left
+  in the bodies. A pull is the reads of two vantages at the place, back to back, taken together; the payload is as
+  R1632 has it (R1774).
 - *Things read* (1, 12, 22, 26, 30, 33, 37, 38, 39). No thing reads; a thing is a write, and what is read is a relation
   space (R1679, R1684).
 - *The read is continuous* (1, 4, 12, 16, 17, 26, 35, 37, 42). The read is one act, a ring of K places; the map it lies

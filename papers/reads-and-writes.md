@@ -2528,9 +2528,9 @@ pull: what it is, how its faces cancel, what it does, and its neighbours.
 
 **Light: the inverse square as density and paint** (physics §6.1–6.3). The two relations are the distance d along the
 axis of a lit disc and the disc's reach a across it, an axis and the one across it (R1689); a is a radius in this
-passage. The slope is s = d/a: flat in the near field, 1/s² in the far, the exchange making the two complements and
-the corner d = a. The paint per direction does not carry the law (the radiance theorem); the law is in the count of
-directions.
+passage. The slope is s = d/a, and the light on the axis is flat in the near field and falls as 1/s² in the far, the
+exchange making the two complements and the corner d = a. The paint per direction does not carry the law (the radiance
+theorem); the law is in the count of directions.
 
 An even emitter on a flat receiver is the (D − 1)-dimensional Cauchy of scale d, ½·c_D·d/(d² + r²)^(D/2), c_D =
 Γ(D/2)/π^(D/2); its height is the inverse square only at D = 3, the receiver catching exactly half: the cos³ law, a
@@ -2588,11 +2588,14 @@ whose field path bent (slope 1.204 ± 0.003), a line slope of 1.0065 ± 0.0025 o
 the angle alone gives the rotation measure on 14 of 15 sources, median 0.19σ from the full fit, dividing by intensity
 moving it 10⁻¹⁴ (FRD; Anderson et al. 2016).
 
-**A pull** (R1632; physics §6.4). A pull at a place is a read whose payload's parts' orientations cancel: both
-hemispheres, the sum and the move under scaling are the payload's, never the read's. There is one read–write cycle,
-played as dynamics with no single face or as faced observation; gravity is a play on the read, never a read itself
-(R1173). It takes in every direction from the place: the weight per direction is the stage, the column along it the
-paint, and the body's mass the occupant, which cancels, so equal fall is a premise (R1229).
+**A pull** (R1632, R1774; physics §6.4). A pull at a place is the reads of two vantages there, back to back, taken
+together, with a payload whose parts' orientations cancel. It is reads and not one read: in space a read is home and
+one place across, and one vantage has a ring of them (§10; R1772), which cover one hemisphere, where a pull takes in
+every direction. The sum and the move under scaling are the payload's, never the reads'.
+
+There is one read–write cycle, played as dynamics with no single face or as faced observation; gravity is a play on
+the reads, never a read itself (R1173). The weight per direction is the stage, the column along it the paint, and the
+body's mass the occupant, which cancels, so equal fall is a premise (R1229).
 
 Read geometry and write geometry meet only in what each direction carries; all the hard parts are on the write side
 (R1234). Say "a pull read at a place, laid on a plane, has the stage's form", never that gravity uses the Cauchy; ease
@@ -2642,10 +2645,10 @@ The passages sit in four homes (R1485; physics §6.4.1–6.4.4):
   implies there and 8% above the 4.28·10⁶ published from all the stars, the period in the observer's years from the
   reads alone (KPL; Gillessen et al. 2017).
 
-*How this stands to §10.* In space a read is home and one place across, and one vantage has a ring of them (R1772). A
-pull at a place takes in every direction, both hemispheres. It is called one read here because R1632 calls it so, the
-hemispheres and the sum being the payload's. Whether it is one read, or the reads of two vantages back to back taken
-together, as SHF's two halves added suggest, is not ruled.
+*Two vantages, checked.* A ball lying across the plane between two opposite vantages gives each of them half its pull,
+with sideways parts that cancel, and the two halves add to Newton's M/D² (SHF, to 10⁻¹⁶). Which way the two face makes
+no difference to the sum, the weight per direction being the same in every direction. No length is declared by taking
+them together, so this is not yet the dual vantage, which declares that the 1 is a length (R1766).
 
 **When faces cancel.** The aggregation law, named where it is used (R1624): the paint along each direction, P(u) = ∫ρ
 dr (or ∫T_μν dr), and the pull Σᵢ ∫ w(nᵢ·u) P(u) u dΩ, faceless when W(u) = Σᵢ w(nᵢ·u) is constant; then ∫ P(u) u dΩ =

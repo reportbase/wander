@@ -10302,6 +10302,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   wrong guesses depend on n·D alone (0.198, 0.199 at 4.8) and stay a coin toss at the nexus. Refines R1771, R1770,
   R1718, R1753. Chernoff 1952 classical; the reading not searched. Pointer only: the weak interaction (Wu et al. 1957),
   the Ozma problem (Gardner 1964). No new number (R1698).
+- **R1774** (23 Dec 2026; Tom: "yes", to Claude's question whether to rule that a pull is the reads of two vantages,
+  back to back, taken together, asked after Part III was reread): **a pull at a place is the reads of two vantages
+  there, back to back, taken together, and not one read.** R1632 called a pull "a read of a payload whose faces
+  cancel". R1772 since says that a read in space is home and one place across, and that one vantage has a ring of
+  them, which cover one hemisphere. A pull takes in every direction, so it cannot be one read in that sense. What
+  R1632 gave to the payload stays there: the faces cancelling, the sum, the move under scaling. What moves is the
+  two hemispheres, which are now the two vantages'. SHF had it checked: a ball across the plane between two opposite
+  pivots gives each half its pull, the sideways parts cancel, and the halves add to M/D² to 10⁻¹⁶. Two clauses are
+  Claude's working out and were not put to Tom: which way the two face makes no difference (the weight per direction
+  is one), and the two together are not yet the dual vantage, no length being declared (R1766). Carried through
+  *Reads and Writes* §13, the physics paper, `demos.html` and CLAUDE.md; the essays and the plans keep "a read of a
+  payload", noted in `papers/essays/corrections.md`. Classical in its parts, the reading not searched; no new
+  number.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no

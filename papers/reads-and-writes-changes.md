@@ -483,3 +483,6 @@ changed.*
 *23 December 2026: R1773 recorded (Tom: "work on what of the world two reads share"; "yes"). §5 has "What the world
 gives two reads" after "Where it was given"; the Closing's open question now asks which laws of the world are not the
 same in a mirror.*
+*23 December 2026: R1774 recorded (Tom: "yes"). §13 says a pull is the reads of two vantages at the place, back to
+back, taken together, and not one read, with SHF's check; the note that left it open is gone. A phrase in §13's light
+passage that seemed to say the slope was flat near by now says it of the light.*

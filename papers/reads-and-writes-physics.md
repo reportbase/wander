@@ -88,8 +88,8 @@ whole as positions in one frame, as a plotted traverse does; and the read–writ
 stage (the relay) and does not close in the play (RWC). Since R1433 (R1431 carried in) §1.1 adds that from a
 standpoint the shape is drawn forward, its limit the stations ahead, not the hemisphere behind, and the rolled frame
 of a room swept is said as holonomy, the classical laws of eye movement taken out (R1426). Since R1632 the read is the
-stage to various plays and a pull a read of a payload whose faces cancel; there is no write without a read, and a
-facing is every way the vertical and the horizontal relate (the DHV's quarter turn, R1637), its two halves s and 1/s.
+stage to various plays and a pull reads of a payload whose faces cancel (R1774); there is no write without a read, and
+a facing is every way the vertical and the horizontal relate (the DHV's quarter turn, R1637), its two halves s and 1/s.
 Since R1500 (R1498 carried in) a clock is a synthesis that bridges the continuous and the discrete, the read's own the
 heat trail of sweeps, the coordinate time the completed one (§4.1); Bondi's two clocks read a corner and a mean
 (§5.1); an orbit's own clock keeps its shape and parts from seconds (§6.4). Since R1510 (R1508–R1510 carried in) one
@@ -131,7 +131,7 @@ that turns evenly and fades, in the stage's form and no evidence for the stage, 
 answers to are one quantity read two ways. The quasar dipole's expected size is 2β from directions plus a payload term
 read from the catalogue, the payload carrying 60–70% of it. Interference's visibility is bounded by 2hv, the two
 paths' shares, at most 1 at their corner. A pull stands on the stage a look lays (the Cauchy through a plane) and is
-not a look (a read of a summed payload, R1632): its directions give places and ratios, its mass an amount, and a mass
+not a look (reads of a summed payload, R1774): its directions give places and ratios, its mass an amount, and a mass
 speeding up pulls toward a place seven times as far along its acceleration as the look points. A measurement stands on
 the same stage: Born's weight is the stage's heat at one slope. The stage is the same under a look, a pull and a
 measurement; the paint, coloured light for a look, mass for a pull, the arriving state for a measurement, is the play,
@@ -1116,8 +1116,10 @@ quadrature at d = 1, R = 10, agreeing to 10⁻¹⁰; the offset ball by the shel
 R = 10, c = 2 and −3, within its noise of about ±1 on 8.4 and 12.6] [known: Seeliger; Barnes and Hut]
 
 The two heats are alike, not the same. A read takes one hemisphere, its fineness is no amount, and its slopes have no
-mean; a pull takes every direction, its strength is the write's amount, and it is a sum of amounts, as paint is. So a pull is not a look: it is a read whose payload is a sum of amounts (R1632). Given a facing for a moment, a
-pull's two halves subtract to the pull along that facing, where a read's two halves add to all there is (FCL run 6).
+mean; a pull takes every direction, its strength is the write's amount, and it is a sum of amounts, as paint is. So a
+pull is not a look: it is the reads of two vantages at the place, back to back, taken together, with a payload that is
+a sum of amounts (R1632, R1774). Given a facing for a moment, a pull's two halves subtract to the pull along that
+facing, where a read's two halves add to all there is (FCL run 6).
 
 *One stage, even from a point* (R1184, R1343). The Cauchy is the law of anything spread evenly over directions from
 one point, laid on a plane at one height. It takes almost nothing to derive: one length turned evenly, its slope s
@@ -1174,7 +1176,7 @@ force growing as r. One ball's pull over its light, Gρ(4R/3)/B, is a mass-to-li
 face-on cube's moves 76% between half a side and twenty sides off, and an absorbing medium breaks light's half of the
 premise while gravity's stands. [exact: CLM, LGS, COS, ISD]
 
-*A write is read with its faces cancelled* (R1286, R1345, R1632). A write is faceless (R1039, R1316) and its read is focused on its place (R1319), both hemispheres at once (R1240).
+*A write is read with its faces cancelled* (R1286, R1345, R1632). A write is faceless (R1039, R1316) and its read is focused on its place (R1319), both hemispheres at once (R1240): the reads of two vantages there, back to back (R1774).
 - **It sums; it joins nothing.** Joining facings is a synthesis (R1332); a write adds every direction and keeps only
   totals, a pull's three numbers and its moments from afar (FCL). So it is not the DHV (R1286).
 - **It keeps the inverse square and loses the corner.** A face weights what arrives by the cosine (Lambert), which
@@ -1281,7 +1283,7 @@ play has its own geometry beside it (R1636, R1682).
 (R1105); what is done with it is two in the world, and the DHV is a third thing, no use of it at all. This table is
 the one place the three are set apart.
 
-| | the read's density | gravity's density (its payload, read at a place) | the DHV |
+| | the read's density | gravity's density (its payload, read at a place by two vantages back to back, R1774) | the DHV |
 |---|---|---|---|
 | Directions | one hemisphere, in front of a facing | every direction, both hemispheres, summed | every direction, both hemispheres, held apart |
 | Where | a standpoint, now | one place, now | nowhere: drawn and completed |
@@ -1354,19 +1356,20 @@ matter at 2 reads as a plane at 2 over matter at 1, and no reader can count the 
 inverse problem in this form). Every layer passes on directions; the amount enters once, where the last fingers meet
 the matter (R1197).
 
-*Newton's equations from faced reads summed.* Let the pull at a place be a read whose payload's faces cancel (R1624,
-R1632): along each direction the payload is the mass the ray meets, ∫ρ dr, and faces summed over every orientation
-weigh every direction alike, so the sum is ∫ (∫ρ dr) u dΩ. A volume element seen from a point is r² dr dΩ, so this is
-∫ ρ (x − p)/|x − p|³ dV, Newton's field: the r² of the volume cancels the 1/r² of the pull, and no inverse square is
-put in (a ball: (4π/3)a³/D² exactly; a Gaussian: to 10⁻⁴⁰, inside the mass as well). Its flux through any closed
-surface is 4π times the mass inside and 0 for mass outside (a sphere, a cube with the mass at and off its centre), and
-its divergence is −4πρ, Poisson's equation; the 4π is the total over every orientation, the whole sphere declared, and
-no single read holds it. The toy world of faced reads (TOY) gives the same flux through a sphere of sampled
-composites, −52.640 ± 0.077 against −4πM = −52.638. What the sum of mass alone cannot give: light bent twice the
-Newtonian angle, which needs the paint to be the whole source and not its mass alone (below); and, because the sum is
-linear, Einstein's nonlinear equations (gravity's own energy gravitating), the perihelion advance and strong fields;
-the equality of inertial and gravitational mass stays a premise; and reads of arriving paint point at retarded places,
-where a moving mass's pull points at its present place (MVM). [exact: GEQ; simulation: TOY; the reading R1621's]
+*Newton's equations from faced reads summed.* Let the pull at a place be the reads of two vantages there, back to
+back, whose payload's faces cancel (R1624, R1632, R1774): along each direction the payload is the mass the ray meets,
+∫ρ dr, and faces summed over every orientation weigh every direction alike, so the sum is ∫ (∫ρ dr) u dΩ. A volume
+element seen from a point is r² dr dΩ, so this is ∫ ρ (x − p)/|x − p|³ dV, Newton's field: the r² of the volume
+cancels the 1/r² of the pull, and no inverse square is put in (a ball: (4π/3)a³/D² exactly; a Gaussian: to 10⁻⁴⁰,
+inside the mass as well). Its flux through any closed surface is 4π times the mass inside and 0 for mass outside (a
+sphere, a cube with the mass at and off its centre), and its divergence is −4πρ, Poisson's equation; the 4π is the
+total over every orientation, the whole sphere declared, and no single read holds it. The toy world of faced reads
+(TOY) gives the same flux through a sphere of sampled composites, −52.640 ± 0.077 against −4πM = −52.638. What the sum
+of mass alone cannot give: light bent twice the Newtonian angle, which needs the paint to be the whole source and not
+its mass alone (below); and, because the sum is linear, Einstein's nonlinear equations (gravity's own energy
+gravitating), the perihelion advance and strong fields; the equality of inertial and gravitational mass stays a
+premise; and reads of arriving paint point at retarded places, where a moving mass's pull points at its present place
+(MVM). [exact: GEQ; simulation: TOY; the reading R1621's]
 
 *The tensor paint and light's full bend.* Let each read carry the whole source, energy and momentum T_μν, and sum it the
 same way: each component gives ∫ T_μν/|x − x′| dV, and four times that is linearized general relativity's trace-reversed
@@ -2385,7 +2388,7 @@ Each simulation here is checked against a referee that computes the known physic
 - **A flight, many writes.** A cannonball in a vacuum is all read (shape set by the launch slope alone; g gives only
   size); with quadratic drag the shape depends only on β = v₀²/(g·L), a ratio of two amounts (to 10⁻¹¹), the best
   slope below the corner (≈ 1 − 0.2100·β small). A real flight is written by many things at once (air, wind with
-  height, spin); the pull at the ball is a read of one kind, its payload's faces cancelling (R1632: no look, no aim,
+  height, spin); the pull at the ball is reads of one kind, their payload's faces cancelling (R1774: no look, no aim,
   nothing kept; possibly each source's share of the sky there times its amount, the inverse square's form), the
   shooter's are of another, and one read of the path cannot separate them; pool is the clean case (CNB runs 1–2).
   [exact]
