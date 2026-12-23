@@ -1,0 +1,78 @@
+# The primes as a guidepost
+
+23 December 2026. Tom: "maybe primes are a guidepost and we adapt to what it tells us"; "could be the reverse, what
+relation space is needed to create the primes"; "maybe primrs can be used to help model the relation space for every
+thing to click into place"; "Lay out the map".
+
+A map of what the series' premises do with the arithmetic of the primes, from R1775 to R1794. It is a plan, not a
+ruling: it records no new result and changes nothing in the paper. Each row names the ruling that holds it and the
+check that runs it.
+
+## The discipline
+
+The primes are the one part of this account the series did not make and cannot tune. That is what makes them worth
+testing against, and it holds only as long as they are tested against and not aimed at.
+
+- **Forced by the premises:** the primes confirm it, and agreement is evidence.
+- **Left open by the premises:** the primes may pick it, and the paper says that they did.
+- **Not reached, or forbidden:** record the limit. Do not add machinery to get past it. The limit at 3 (R1789) and the
+  half points at eight (R1793) were both kept as limits, and both turned out to say something.
+- **Counted, not made:** the primes are already there in the whole numbers. A prime is a K-fold that does not factor.
+  What a relation space decides is which primes it can count, and how (R1790). Do not say where primes are "made" or
+  "created".
+- **Classical, read in the series' terms:** every result below is classical. The reading is the series', and no new
+  number is claimed (R1698).
+
+## The map
+
+| What | Premises | What the primes say | Ruling | Check |
+|---|---|---|---|---|
+| Whole numbers | forced: the K-folds of a relation are whole | agree | §6a, "What the composition forces of K" | §6a (33,744 cases) |
+| Thumb 1 | forced: naming a as b turns t into 1/t, and only 1 stays put | agree: fractions factor one way, four exact points | R1761, R1785, R1787 | `runs/prime-share/exact-points.py`, `thumbs.py` |
+| Prime shares | forced: a prime share is one relation that is not two composed | agree: the Gaussian primes | R1775 | `runs/prime-share/check.py` |
+| Which primes split | forced: the quarter turn is the horizon, and a prime splits where its ring holds it, 4 \| p − 1 | agree | R1776, R1777 | `no-share.py`, `horizon.py` |
+| The nexus | forced: the eighth turn, of length 2 | agree: 2 ramifies, and is a square at 8k ± 1 | R1778, R1779, R1781 | `nexus.py`, `two.py`, `two-nexus.py` |
+| The orientation at 2 | forced: it has nothing to hold there, since −1 = 1 | agree | R1782 | `orientation-two.py` |
+| 3, and the sixth turn on the line | not reached: no relation is a sixth or twelfth turn | 3 is counted only at the prime | R1789 | `three.py` |
+| Each prime q | forced on the stage: q's turns are the edges of its slots, the shares the q-fold sends home, laid at cost q − 1 | agree: √±q is q's turns summed, or q's edges multiplied; the p-fold keeping it is reciprocity | R1790 | `turns.py` |
+| The half point at three parties | forced: renaming is a turn there, prefers no party, so has length 1 | agree: Hurwitz, one way to factor, 24 turns | R1791 | `runs/pair-three-parties/half-point.py` |
+| 3, at three parties | forced: the renaming is the sixth turn | agree: both of 3's turns are held | R1791 | `half-point.py` |
+| Composing sizes | forced by the classical theorem: 1, 2, 4, 8 parts | — | R1792 | `eight.py` |
+| The half points at eight | forbidden: seven ways, cycled by renaming, so choosing one prefers a party | they ask for them: 240 turns, one way to factor | R1793 | `gap-eight.py` |
+| Why three | forced: the one count where renaming is a turn and the turns are relations | — | R1794 | `why-three.py` |
+| Two | forced: of two, three and four parties, the one count with a handover that keeps the stage | — | §3, "For n parties" | `plans/pair-three-parties.md` |
+
+## The pattern
+
+- **The line counts what its turns allow.** It has exact eighth turns and no others. So it counts −1, 2 and −2 by
+  itself (R1779, R1790), 3 only halfway (R1789), and every other prime at the price of laying its slots (R1790).
+- **Each size of party has its own relation to the nexus.** At two, the nexus is a relation (length 2) and renaming is a
+  mirror. At three, renaming is the nexus, a turn of length 1 (R1791). At seven, renaming is no relation, and the
+  primes' clean order would prefer a party (R1793).
+- **Two and three are special for different reasons.** Two alone keeps the stage under the handover. Three alone has
+  the nexus as a turn (R1794). The series' stage is the pair's, and its nexus at three is the renaming.
+- **Where the premises stop, the primes still have something to say.** That is where the limits are: 3 on the line,
+  the half points at eight.
+
+## Open, roughly in order of promise
+
+1. **Packaging.** Does packaging relation spaces into one relation split uniquely into prime parts, the way a ring of
+   six places is the rings of two and three turned together (§6a, "A browse of K")? The prime model is the Chinese
+   remainder theorem.
+2. **Which K a read uses.** §3 leaves it open. At the primes each K has a price, φ(K), and that is how rare the primes
+   are at which its edges exist (§6a). Of the open questions, this is the one most likely to slide into fitting.
+3. **The laws beyond the quadratic.** Only the quadratic laws were checked (R1790). Kronecker–Weber says turns give
+   every commutative law, and that has not been checked in the series' terms. Past it lies Langlands, which is open in
+   general.
+4. **The three-party primes.** At three parties every prime is a length, in 24(p + 1) turns (R1791). How a prime
+   splits there, and whether the reads see it, is unasked.
+5. **A sign the reads don't see.** On the line, (a, b) and (−a, −b) are one share, so a share comes round when its
+   relation has turned only half way; at three parties a full round about a leg is −1 (R1794). What, if anything, a
+   read could tell from that sign is unasked. Spin stays out of the paper (R1794).
+
+## Wording
+
+- "Counted", not "made" or "created" (R1790).
+- Do not say this explains why space has three dimensions (R1794).
+- The six-point stage and the sixth turn on the line are not the series' own (R1787, R1789).
+- At eight, say "forbid", from "no party preferred" (R1793).
