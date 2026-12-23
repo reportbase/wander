@@ -526,3 +526,5 @@ references.*
 *23 December 2026: R1784 recorded (Tom: "Yes"). §11's "What no record tells" states it as ruled, with its limit, that
 more reads tell how things stand only as finely as their slots go and only of the same things; the open question says
 which of the seven numbers and a bit the dual vantage declares.*
+*23 December 2026: R1785 recorded (Tom: "1", then "Add and record"). §6a has "Why there are four exact points" after
+"Why the orientation has nothing to hold at 2", and "Fractions factor one way" points to it.*

@@ -145,3 +145,18 @@ nothing, and the horizon's two senses meet on the nexus. A remark at the time, r
 
 Classical (characteristic 2), not searched. At an odd prime the orientation is turn against mirror, positivity meaning
 nothing there. The prime 2 and K = 2 are kept apart: the two-slot read keeps its orientation, home being marked.
+
+## Why there are four exact points (R1785)
+
+23 December 2026. Tom: "What's next"; "1"; "Add and record". `runs/prime-share/exact-points.py`, exact, about a
+second.
+
+1. 4,408 shares b/a in lowest terms, a and |b| up to 60, the horizon included, each related by itself up to 60 times:
+   only 0 (at once), ∞ (2 steps), 1 and −1 (4 steps) come home.
+2. Comes home ⇔ a² + b² ∈ {1, 2}, every share; every other share has a prime 4k + 1 in its length.
+3. 1/2, 2/3, 1/3, 3/4, 5/12: none of the first 60 powers equals the mirror's up to a turn.
+4. With relating (a, b)(c, d) = (ac − t²bd, ad + bc), shares up to 30: t² = 1, four exact points; t² = 2, two (0, ∞);
+   t² = 3, six (0, ∞, ±1 in 3 steps, ±1/3 in 6).
+
+Classical (Niven 1956, the rational tangents of rational parts of a turn; proved here through Gaussian factoring),
+not searched. Steps on shares are half the turns of a relation: 4 steps the eighth turn, 3 the sixth.

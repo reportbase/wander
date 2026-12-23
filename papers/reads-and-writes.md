@@ -1623,13 +1623,13 @@ series' and was not searched for (`plans/calibrated-capacity.md`).
 **Five classical results in these terms.** Each was worked once, and none is a result of the series; what the reading
 adds is the roles (`plans/calibrated-capacity.md`).
 
-*Fractions factor one way under relating.* Every rational share is, in one way only, one of the four exact points
-(home, the nexus, the horizon, the nexus mirrored) composed with whole multiples of prime shares, one for each prime
-that is a sum of two squares: 1/2 for 5, 2/3 for 13, 1/4 for 17, 2/5 for 29 (Fermat; Gauss 1832; Tan 1996; exact on
-1,960 shares). The sums of two squares weigh a and b alike, which is the thumb at 1 (§2, "Its thumb is 1"): with one
-of a counted as t of b, relating would be (s + u)/(1 − t²su), the share that composes with itself to the horizon s =
-1/t and not a = b, and the sums a² + t²b² (checked in fractions). So 1/3 is the nexus less 1/2, 1/5 the nexus less
-2/3, and Machin's identity (§11) is the one prime share 2/3 cancelling (Størmer 1897).
+*Fractions factor one way under relating.* Every rational share is, in one way only, one of the four exact points (home,
+the nexus, the horizon, the nexus mirrored; why four, below, R1785) composed with whole multiples of prime shares, one
+for each prime that is a sum of two squares: 1/2 for 5, 2/3 for 13, 1/4 for 17, 2/5 for 29 (Fermat; Gauss 1832; Tan
+1996; exact on 1,960 shares). The sums of two squares weigh a and b alike, which is the thumb at 1 (§2, "Its thumb is
+1"): with one of a counted as t of b, relating would be (s + u)/(1 − t²su), the share that composes with itself to the
+horizon s = 1/t and not a = b, and the sums a² + t²b² (checked in fractions). So 1/3 is the nexus less 1/2, 1/5 the
+nexus less 2/3, and Machin's identity (§11) is the one prime share 2/3 cancelling (Størmer 1897).
 
 *A prime share is one relation.* A relation in lowest terms is two others composed, neither an exact point, exactly when
 a² + b², its 2s taken out, is not a prime (8,706 relations below 120, every divisor tried). So a prime share is one
@@ -1723,6 +1723,18 @@ up to 200), so a ring of 2 places run backward is the same ring run on. This is 
 slots has home marked, below the nexus or above, and the reverse read moves every share but the nexus to the other slot,
 so it still holds its orientation. Classical: in characteristic 2 a determinant's sign is trivial and a reflection is a
 rotation; the reading is the series' (`plans/prime-share.md`, `runs/prime-share/orientation-two.py`).
+
+*Why there are four exact points.* Because only the nexus is its own mirror up to a turn (R1785). An exact point is a
+share that relating by itself brings home. Of every share b/a in lowest terms with a and |b| up to 60, the horizon
+included (4,408), related by itself up to 60 times, four come home: home at once, the horizon after 2, the nexus either
+way round after 4. A share comes home exactly when its length a² + b² is 1 or 2. Every other share has a prime 4k + 1 in
+its length, a relation whose mirror is another relation and no turn of it (above), so its powers never line up with its
+mirror's: for 1/2, 2/3, 1/3, 3/4 and 5/12, none of the first 60 does. So the shares that come home are made of the nexus
+and turns alone, the eighth turns. The count is the thumb's. With a thumb t, relating is (s + u)/(1 − t²su) (above): at
+t² = 2 only home and the horizon come home; at t² = 3 six do, ±1 and ±1/3 with them, the share 1 a sixth turn of a
+relation after 3 steps. The facings fix the thumb at 1 (§2, "Its thumb is 1"), and with it four. Classical: the only
+rational tangents of rational parts of a turn are 0 and ±1 (Niven 1956), here by Gaussian factoring; the reading is the
+series' (`plans/prime-share.md`, `runs/prime-share/exact-points.py`).
 
 *Euler's product for φ is the price list of passes.* The first pass at a prime p costs p − 1, each later pass at p
 costs p, a root of that degree, and passes at different primes multiply: at 2 the first pass is free and each later
