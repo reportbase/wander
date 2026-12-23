@@ -591,3 +591,8 @@ number is changed.*
 *23 December 2026: how a prime splits at three parties (Tom: "Three-party primes"; "Add and record"; R1797). §3, after
 "Why three": every prime splits, each odd prime p in p + 1 ways, one for each share at p; a split prime is a turn of the
 directions over p; a length factors one way once the order of its primes is chosen. No number is changed.*
+
+*23 December 2026: the sign no read sees (Tom: "The unseen sign"; "Add and record"; R1798). §3, after R1797: the sign of
+a relation is the record's, two crossings of the join on the line, told at three parties by a record of the directions
+in steps under a half turn, never by where a relation is. §5's "What crosses the join" points to it. No number is
+changed.*

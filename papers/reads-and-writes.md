@@ -1073,7 +1073,8 @@ crossings. The paint decides only where a thing lies, and so whether its next st
 whether its handover crossed the join, since the handover of a share passes the horizon exactly when the share is past
 the nexus, and a slot among K is the number of crossings in K steps (K = 2 to 16, exact in whole numbers;
 `plans/stage-at-a-prime.md` §8). So the place is what a read holds, the crossings are what writes count, and N is the
-two together, had by neither alone (R1675, R1607).
+two together, had by neither alone (R1675, R1607). The relation's sign, (a, b) against (−a, −b), is two crossings, so it
+too is the record's and never a read's (§3, R1798).
 
 **Two conjectures about the join.** The first is that the join is how reads and writes are connected (R1704). What is
 shown is the bit and the slot as crossings, and that neither can be named without a break at a join, nor can a count
@@ -1324,6 +1325,25 @@ checked, from 3·5 to 13·5, each one way). That is R1795's in order, at three p
 every way of 3 dividing 3 itself. Classical: the primes of the three-party relations and their factoring in order
 (Hurwitz 1919; Conway and Smith 2003, cited from memory); the reading is the series'
 (`runs/pair-three-parties/primes.py`).
+
+**The sign no read sees** (R1798). It is the record's. On the line a read holds a place on the ring, and the ring is the
+circle folded by the quarter turn (§5, R1735), so a relation shares its place with itself turned by any whole number of
+quarter turns: (a, b) and (−a, −b), two quarter turns apart, are one place. No read tells them apart, nor does relating,
+nor a record of places: over 368 relations the place and the slot of every K to 16 are the same, the place of a product
+is the same whichever sign each part has, and eight relatings with each step's sign at random read the same places. The
+crossings of the join tell it (§5, "What crosses the join"), counted while each step turns less than a quarter: the
+relation is its place turned on by the crossings, and it is the negative exactly when they come to 2 or 3 past a
+multiple of 4 (2,000 records, none wrong); (3, 4) related with itself four times is (−527, −336), after two crossings. A
+step of a quarter turn or more loses the count, (1, 1) and its quarter turn leaving one place. At three parties the
+directions' turn is the same for a relation and its negative (2,400 relations), so no read of the directions tells them
+apart: a half turn about a leg twice, or the renaming three times (above), brings the directions home and the relation
+turned round, and twice as many bring it back. A record of the directions tells it, if each step turns them less than a
+half turn and is taken the near way: the sign read back from the directions alone, with no root, is the relation's in
+1,000 records; with half turns allowed, (0; 1, 0, 0) twice and (0; 1, 0, 0) then (0; −1, 0, 0) turn the directions alike
+and end at −1 and +1. The stage never has the sign, its parts never being negative (R240). So the sign is kept where the
+whole turns are, in the record of how a relation got where it is (R1704), and never in where it is. Classical: the turns
+of three as quadruples cover the directions' turns twice (Rodrigues 1840; Hamilton 1843), and a path of small steps
+lifts one way; the reading is the series' (`runs/unseen-sign/check.py`).
 
 **What the vantage has.** One hemisphere faced has a home and a horizon: the direction faced and the one across it.
 (In space a whole ring of directions lies across, and home with each is a read of its own; §10, R1772. What is said
