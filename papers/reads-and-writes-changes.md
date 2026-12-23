@@ -663,3 +663,9 @@ first and met.*
 *23 December 2026: the K and N separation searched (Tom: "Search the separation"; `plans/kn-search.md`). §6 "K and N
 relation spaces" now says it is new on a thin search of its own and names its nearest neighbours: Cayley–Klein, Stevens
 1946, Barbour and Bertotti 1982 (both added to the references, not opened).*
+
+*23 December 2026: R1807, facings the writes' concern (Tom: "Add and record"). §2 "One relation" gains a paragraph: any
+assembly of facings is one relation to a read, its J the same at every K; the count is a record's, after at least n
+reads and as finely as J allows; the packaging is in the record's key; one read is the t with one degree of freedom, the
+total the t with n − 1. Sentences in "More facings", "Packaging is a way of writing", §4's J and §11's "What no record
+tells". Cacoullos 2014, Comon 1994 and Locatello et al. 2019 added, not opened.*

@@ -10575,6 +10575,23 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (repeated), the chain (thin), the K and N separation (searches for neighbouring claims, none of its own), and the
   Closing's small results (one search each). A wording; no new check. Refines R1804, R1716, R1666, R1619. No new number
   (R1698).
+- **R1807** (23 Dec 2026; Tom: "I would prefer to continue to iterate and strengthen the core ideas such as j distortion
+  and why facings are a write concern, any assembly of facings resolves to a single relation space."; of the first
+  check, "1. is a very new idea, let's sit with that.  much human effort has been spent trying to disentangle that.";
+  "Search it"; of the wording offered, "Add and record"). The wording: Facings are the writes' concern. Any assembly of
+  facings, however many and however packaged, is one relation to a read, home and one place across: the same Cauchy, the
+  same K even slots and the same J at every K. The parts and their count are not hard to see in a read; they are not in
+  it. A record tells the count: m reads have min(m + 1, n) free directions, so n facings are told by the first read the
+  record already fixes, after at least n reads, and only as finely as the reads' J allows. How they are packaged no
+  record tells, since packaging changes only which directions are named, which is the record's key. One read is
+  Student's t with one degree of freedom, the Cauchy, whatever the number of facings; home against every place across,
+  totalled, is the t with n − 1, so the count is the total's degrees of freedom. A paint carries a trace of the count
+  only where its parts are not Gaussian, fading as parts are added. Checked in `runs/facings-write/check.py` (five
+  checks); searched thinly in `plans/facings-search.md` (nine searches): the arithmetic classical (Cacoullos 2014), the
+  wall known from outside as an indeterminacy of methods (factor rotation; Comon 1994; Locatello et al. 2019), the ways
+  round it known (rank with more sensors than sources; delay embedding; non-Gaussianity); the wall placed in the read,
+  with the count sorted to the record and the parts to the paint, not found, so new as a framing on a thin search
+  (R1806). Refines R1764, R1762, R1763, R1784, R1804. No new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -13265,6 +13282,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   aggregate", §5, §6 "K and N relation spaces", the Closing's "What is ours"; claims page (the "Searched" note, "Push
   what is new", rows C0.3, C4.13, C5.19, C6.2, CL.1); the state page (Left for Tom item 4 settled and removed, the rest
   renumbered); `docs/files.md`, the changes file.
+- **R1807 recorded** (23 Dec 2026): facings the writes' concern. *Reads and Writes* §2 "One relation" (a new paragraph),
+  "More facings: the shape held whole" and "Packaging is a way of writing" (a sentence each), §4 "J, the read's
+  distortion" (a sentence), §11 "What no record tells" (the count after at least n reads); three references (Cacoullos
+  2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
+  limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
+  rule); `docs/files.md`, the changes file.
 - **Any assembly of facings is one relation to a read: checks and a search** (23 Dec 2026; Tom: "why facings are a write
   concern, any assembly of facings resolves to a single relation space"; of the first check, "a very new idea, let's sit
   with that. much human effort has been spent trying to disentangle that"; "Search it"; `plans/facings-search.md`,

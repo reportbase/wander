@@ -261,6 +261,23 @@ how many there are, and what is said of a and b here is said of every read. Whic
 orientation, which is §5's (R1744, R1770, R1771), and never from relation space, which prefers none. Many reads, from
 different homes and kept, may tell the number, and that is their record's to say and not a read's.
 
+So facings are the writes' concern (R1807). Any assembly of facings, however many and however packaged, is one relation
+to a read: from a member or a package as home, toward any place across, its K slots are even and its J is the same at
+every K, for two facings or twenty (`runs/facings-write/check.py`). The parts and their count are not hard to see in a
+read; they are not in it. A record tells the count: m reads have min(m + 1, n) free directions, so n facings are told by
+the first read the record already fixes, after at least n reads, and only as finely as the reads' J allows, the gap that
+marks n closing as K falls and as n grows. How they are packaged no record tells, since packaging changes only which
+directions are named, and that is the record's key (§11, "What no record tells"). In a classical word, one read is
+Student's t with one degree of freedom, the Cauchy, whatever the number of facings, and home against every place across,
+totalled and taken √(n − 1) times, is the t with n − 1: the count is the total's degrees of freedom and no read's. A
+paint carries a trace of it only where its parts are not Gaussian, and the trace fades as parts are added; a Gaussian
+paint with its members unequal moves only the thumb. The arithmetic is classical (a ratio of two components under
+spherical symmetry is the Cauchy in any dimension; Cacoullos 2014), and so is the wall, met from outside as an
+indeterminacy of methods that try to get the parts back from a mix: factor analysis's rotation, ICA's Gaussian sources
+(Comon 1994), and the theorem that disentangling needs assumptions put in (Locatello et al. 2019). Placing the wall in
+the read itself, with the count sorted to the record and the parts to the paint, was not found on a thin search of its
+own (`plans/facings-search.md`): new as a framing on that search (R1806). It gives no number (R1698).
+
 **Its thumb is 1.** One of a counts as one of b, because nothing in the relation could say otherwise (R1761). A member
 is a facing, full or empty and no more, so it has no unit in which one of a could count as two of b. And none is
 preferred (§5, "The pair"): name a as b and b as a and the relation space is the same, while a thumb of t has become
@@ -514,8 +531,9 @@ listed as known; the derivation from the thumb was searched for and not found st
 
 **More facings: the shape held whole.** The number of facings shows only when every place across from home is added up
 at once: the middle is then not at 1 but at 1.73 with three facings, 2.26 with four and 6.35 with twenty. So it is in
-all the reads from one home taken together, and in none of them (§10; R1772). What it is the number of is the shape
-held whole, the dual vantage's, and what follows is about that.
+all the reads from one home taken together, and in none of them (§10; R1772). What it is the number of is the shape held
+whole, the dual vantage's, and what follows is about that. Taken √(n − 1) times, home against every place across is
+Student's t with n − 1 degrees of freedom, so the count is the total's and no read's ("One relation" above; R1807).
 
 **The shape, member by member.** Build a relation space one member at a time. One thing full or empty by itself is one
 freedom, a share from 0 to 1, the quarter turn, π/2 in the share's angle. A second adds a partner and no freedom, the
@@ -542,13 +560,14 @@ relations of two: a to b, c to d, and the one package to the other. Nothing is l
 comes back, and the outer share is the same whatever the inner ones are. A package need not point anywhere to be a
 member. It has only to be full or empty relative to the other, which is what a facing is. So n members, packaged down to
 pairs, always make n − 1 relations of two, one for the circle and two for the sphere, and every relation space is one
-kind of thing, a relation of two, nested. Relation space makes no choice in this. No facing is preferred, and b and c
-are still facings inside a package, so *the members inside always count*: a against the package of b and c has its
-middle at 1.73, each of the three is the greatest a third of the time, and joined whole they are the round sphere
-however they were packaged. Whole against whole narrows about the nexus as the packages grow, half of all shares from
-0.58 to 1.73 for two against two and from 0.92 to 1.09 for sixty-four against sixty-four; large things told so look
-settled against each other, which is averaging. So packaging adds; reads taken one inside another multiply, and there
-the primes split them (§6a, R1795).
+kind of thing, a relation of two, nested. Which packaging was written no record tells: it names the directions and moves
+nothing, so it is kept in the record's key (R1784, R1807). Relation space makes no choice in this. No facing is
+preferred, and b and c are still facings inside a package, so *the members inside always count*: a against the package
+of b and c has its middle at 1.73, each of the three is the greatest a third of the time, and joined whole they are the
+round sphere however they were packaged. Whole against whole narrows about the nexus as the packages grow, half of all
+shares from 0.58 to 1.73 for two against two and from 0.92 to 1.09 for sixty-four against sixty-four; large things told
+so look settled against each other, which is averaging. So packaging adds; reads taken one inside another multiply, and
+there the primes split them (§6a, R1795).
 
 *A package that counts as one* is made so from outside relation space, and a read does it, all that lies across from its
 home standing as one. The thumb between packages is then 1, whole stands to whole as a stands to b, and the Cauchy is
@@ -989,7 +1008,9 @@ of the map at every K, the nexus first, at K = 2, and only between the edges doe
 it stays below one of the read's slots at every K, 38% of a slot at K = 2 and 4% at K = 21, falling as 0.82/K (a share
 of information set against a share of weight, so a reading). J is noticed only against a finer read, one whose slots
 fall inside the coarser read's; how much finer counts as noticing is a criterion, the comparer's, never the read's or
-the relation space's.
+the relation space's. J is the same for every assembly of facings, each being one relation to a read (§2, "One
+relation"; R1807), and what an assembly costs is paid in the record, which tells the count of facings only as finely as
+J allows.
 
 *Two distortions.* A toolbar over an array of N does what the read does, very differently (`two-toolbars.html`). There K
 is the bar's width over a button's, each item stands at its own turn, exact, and what lies past the bar's ends is not
@@ -2708,13 +2729,13 @@ tells where the whole stands, which way it is turned, how large it is, which is 
 of a mirror's two it is, which is the orientation's bit (R1771). In space that is three numbers, three, one and a bit;
 in the plane two, one, one and a bit.
 
-There is no more of this kind. Two vantages in space, anywhere and turned anyhow, reading the same five things or
-more, leave exactly seven numbers free, and more vantages or more things leave the same seven. In the plane it takes
-three vantages to come down to four. The count is classical, bundle adjustment's (Triggs et al. 2000). So everything a
-record never tells is of the whole, and how things stand to each other is told by more reads, as finely as their slots
-go, so long as they are reads of the same things (§5; R1771). One vantage leaves each thing's distance free, and a
-second gives them, in thumbs (§9). Reads from many homes tell how many facings there are, which no one read can (§2;
-R1764).
+There is no more of this kind. Two vantages in space, anywhere and turned anyhow, reading the same five things or more,
+leave exactly seven numbers free, and more vantages or more things leave the same seven. In the plane it takes three
+vantages to come down to four. The count is classical, bundle adjustment's (Triggs et al. 2000). So everything a record
+never tells is of the whole, and how things stand to each other is told by more reads, as finely as their slots go, so
+long as they are reads of the same things (§5; R1771). One vantage leaves each thing's distance free, and a second gives
+them, in thumbs (§9). Reads, from one home or many, tell how many facings there are, which no one read can: n facings
+take at least n reads, told only as finely as their J allows (§2; R1764, R1807).
 
 A record needs its key as well. One record under two keys is two places, so the key is kept with it: K, since one act
 at K = 4 keeps the very slot that two acts at K = 2 toward the same place keep; the rule for the place across (§10;
@@ -4274,6 +4295,9 @@ order, the map from the records and the checklist of what must survive are in `p
   distributions. arXiv:1905.10965.
 - Clark, J. S., Silman, M., Kern, R., Macklin, E. and HilleRisLambers, J. (1999). Seed dispersal near and far:
   patterns across temperate and tropical forests. *Ecology* 80(5), 1475–1494.
+- Cacoullos, T. (2014). On ratios of components of spherically and elliptically symmetric random vectors. *Journal of
+  Multivariate Analysis* 128, 147–153. (Not opened; the title as the search described the paper, unchecked; the volume
+  and pages from the search.)
 - Cauchy, A.-L. (1841). Note sur divers théorèmes relatifs à la rectification des courbes et à la quadrature des
   surfaces. *Comptes rendus de l'Académie des Sciences* 13, 1060–1063.
 - Cayley, A. (1846). Sur quelques propriétés des déterminants gauches. *Journal für die reine und angewandte
@@ -4281,6 +4305,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Cayley, A. (1859). A sixth memoir upon quantics. *Philosophical Transactions of the Royal Society* 149, 61–90.
 - Coleman, R. F. and McGuinness, F. O. (1991). Rational formal group laws. *Pacific Journal of Mathematics* 147(1),
   25–27.
+- Comon, P. (1994). Independent component analysis, a new concept? *Signal Processing* 36(3), 287–314. (Not opened;
+  found through papers citing it, the volume and pages from memory.)
 - Conway, J. H. and Smith, D. A. (2003). *On Quaternions and Octonions.* Natick, MA: A K Peters. (Not opened; the
   count of seven orders from memory, confirmed by the check.)
 - Cover, T. M. and Thomas, J. A. (2006). *Elements of Information Theory*, 2nd ed. Wiley.
@@ -4399,6 +4425,9 @@ order, the map from the records and the checklist of what must survive are in `p
 - Liouville, J. (1850). Extension au cas des trois dimensions de la question du tracé géographique. Note VI in
   G. Monge, *Application de l'analyse à la géométrie*, 5th ed., Paris, 609–616.
 - Lipschitz, R. (1886). *Untersuchungen über die Summen von Quadraten.* Bonn: Max Cohen. (Not opened.)
+- Locatello, F., Bauer, S., Lucic, M., Rätsch, G., Gelly, S., Schölkopf, B. and Bachem, O. (2019). Challenging common
+  assumptions in the unsupervised learning of disentangled representations. *Proceedings of the 36th International
+  Conference on Machine Learning*, PMLR 97, 4114–4124. (Not opened.)
 - Lopez et al. (2025). Performance study of the vibrating wire technique to determine longitudinal magnetic field
   profile using scans to high wire harmonic. Data: Zenodo 10.5281/zenodo.15485044.
 - Machin, J. (1706), in W. Jones, *Synopsis palmariorum matheseos.* London.
