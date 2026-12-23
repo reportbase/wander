@@ -1520,6 +1520,23 @@ thumb rests at, b/(a + b) of the way from a's end, gives B*/A (R1768).
 Drawing B at other than A costs the structure: no turn, no Cauchy at the nexus (R1613, R215). The B of B = A is a
 drawing, never a measured breadth; B* is the breadth, never read (R1633).
 
+**Declared and named.** No record tells seven numbers and a bit (§11; R1784): where the whole stands, which way it is
+turned, how large it is, and which of a mirror's two it is. The dual vantage declares one of them, the length. One
+sphere held whole is a centre and a radius, and the turns about its centre and the mirror through it leave it as it
+was, so it has no turn and no bit to declare. Its amounts, mean distances, areas, volumes, change with the length and
+with nothing else; only a sense, which way round something runs, asks for the bit. The centre is a vantage already in
+the record. Where a turn or a bit is wanted, that vantage's home, across, axis and orientation supply it. These are
+names, taken from inside, and a name cannot be wrong.
+
+A declared length can be wrong, because the world has lengths of its own to set against it. Three unequal bodies under
+a pull and a push that has a length, balanced at rest, stay so; the same three made three times larger do not, and
+with the law's length made larger too they balance again. So a length, like a strength (R1709), is told only against
+another. Moved or turned, a scene runs on as before under any law that is the same everywhere and every way round,
+which physics finds its laws to be. That leaves a place and a turn with nothing to be wrong against. The bit is told
+by a law that is not the same in a mirror (§5; R1773). The pieces are classical (Galileo's square and cube; a frame
+chosen from inside the data); the reading was not searched for, and is offered and not ruled. **Checked**
+(`runs/eight/check.py`; `plans/eight.md`).
+
 **What the dual vantage reconciles, and what it costs.** It joins two opposites in one figure by B = A: things
 (discrete, with sizes, held from both sides) and the relation (continuous, without size); it gives the relation a scale
 and things a continuum (R1634). That is its contribution, and mass has its geometry there: faces summed until they
@@ -3781,9 +3798,9 @@ Kant and Rovelli are echoes; Klein's programme is the form of the sort.
   Which laws of the world are so is physics' question, and is not worked. What sets which place lies across from one
   act to the next is in neither the relation space nor the record (§10; R1783); what does set it, for a thing in the
   world, is not known. Of the seven numbers and a bit that no record tells (§11; R1784) the dual vantage declares one,
-  the length; whether it declares the bit, a handedness, is not ruled (R1771), nor where the whole stands or which way
-  it is turned. Why a shape held whole has the members it has is open; a read cannot tell how many there are (§2;
-  R1732, R1764).
+  the length; that the place, the turn and the bit are only named, from inside the record, is offered and not ruled
+  (§6). Why a shape held whole has the members it has is open; a read cannot tell how many there are (§2; R1732,
+  R1764).
 - *Why a pair is the same pair with or without a third* (§2; R1742). For a pair by itself linear recombination, and so
   the Cauchy, follows from it or is put in. With three, it comes out of two conditions, and why a read should be every
   mixture of its home and what lies across is open too (R1741).

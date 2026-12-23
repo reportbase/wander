@@ -1,0 +1,18 @@
+1. WHAT DOES EACH MOVE DO TO ONE SPHERE HELD WHOLE (centre, radius)
+   of seven small moves, 4 change it (its place 3, its radius 1); 3 leave it as it was (the turns about its centre), and so does the mirror through its centre
+2. WHAT THE FIGURE GIVES, UNDER EACH MOVE (factor; 1 = unchanged)
+                                             moved       turned   resized x3  in a mirror
+   mean distance                                 1            1            3            1
+   radius about its centre                       1            1            3            1
+   area of the sphere                            1            1            9            1
+   volume of the sphere                          1            1           27            1
+   volume of four things, unsigned               1            1           27            1
+   the same, signed                              1            1           27           -1
+3. CAN THE WORLD TELL? three bodies run on, the moved scene beside the first; the largest gap between their shares
+                                             moved       turned   resized x3  in a mirror
+   a pull alone                            4.3e-14      1.5e-15      2.1e-15      0.0e+00
+   with a push that has a length           1.2e-14      8.3e-16      7.7e-02      0.0e+00
+   with a handed push                      2.7e-14      3.6e-15      1.4e-15      5.7e-02
+   balanced at rest, places [0.     0.9217 1.8657]: its share moves by 5.6e-17
+   the same three resized x3, the same stuff:       by 4.3e-01
+   resized x3 and the law's own length with it:     by 1.1e-16

@@ -528,3 +528,7 @@ more reads tell how things stand only as finely as their slots go and only of th
 which of the seven numbers and a bit the dual vantage declares.*
 *23 December 2026: R1785 recorded (Tom: "1", then "Add and record"). §6a has "Why there are four exact points" after
 "Why the orientation has nothing to hold at 2", and "Fractions factor one way" points to it.*
+*23 December 2026: §6 has "Declared and named" (Tom: "Work it out"): of the seven numbers and the bit no record tells,
+the dual vantage declares one, the length, and names the rest from a vantage in the record; a declared length can be
+wrong because the world has lengths of its own. The open question points to it. Offered and not ruled
+(`plans/eight.md`).*
