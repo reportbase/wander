@@ -514,3 +514,6 @@ nexus" after "Why 2 is a square at 8k ± 1".*
 *23 December 2026: R1782 recorded (Tom: "work on why the orientation has nothing to hold at 2"; "yes"). §6a has "Why
 the orientation has nothing to hold at 2" after "Why 2 comes from the nexus"; §5's "The orientation is carried, never
 made" points to it.*
+*23 December 2026: §10 has "What sets the place across" (Tom: "yes, work on what sets the place across"): nothing in a
+pair's cycle brings in the third member, the kept slot could set the roll, and no record can tell what did. Offered
+and not ruled (`plans/place-across.md`).*
