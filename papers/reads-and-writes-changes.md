@@ -563,3 +563,6 @@ tick points to it. Offered and not ruled (`plans/even-acts.md`).*
 *23 December 2026: R1790 recorded (Tom: "what relation space is needed to create the primes"; "Add and record"). §6a
 has "What a relation space needs to count each prime" after "Why 3 is not counted the way 2 is", and the group's
 heading and closing note name it.*
+*23 December 2026: R1791 recorded (Tom: "Three parties first"; "Add and record"). §3 has "Three parties have a nexus of
+their own" after "With three parties the cycle is still a pair's"; §6a's "In three parties a direction and a turn part"
+and "Why 3 is not counted the way 2 is" point to it. Hurwitz 1896 and 1919 and Lipschitz 1886 added to the references.*

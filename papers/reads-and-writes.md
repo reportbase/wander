@@ -1237,6 +1237,23 @@ square root (§6a), are whole numbers in the relation space about (1, 1, 1), who
 three parties are the directions of four: quadruples compose, so four parties compose with one another as two do, and
 still the handover does not keep their weight.
 
+**Three parties have a nexus of their own** (R1791). With three parties the renaming a to b to c is a turn, about the
+triple corner, where with two the renaming a ↔ b is a mirror (§5). A renaming that prefers no party changes no length,
+so it is the turn (½; ½, ½, ½), of length 1: it carries a's leg to b's, b's to c's and c's to a's, three of it turn home
+round and six bring it home. In whole parts the nearest is (1; 1, 1, 1), all four parts alike as a = b in the pair's
+nexus, renaming the same way at length 4 = 2·2. The primes ask for the half point too. In two parties the farthest point
+from a whole relation, (½, ½), lies at length ½, so a relation divided by another always leaves a shorter remainder; in
+four parts the farthest, (½, ½, ½, ½), lies at length 1, and (1; 1, 1, 1) divided by 2 leaves none shorter (of 20,000
+random divisions, 2 fail in whole parts and none with the half points). About the renaming axis, a + b·u with u·u = −3,
+whole parts factor 4 two ways, 2·2 and (1 + u)(1 − u); with the half point, 1 + u is 2 times the renaming turn, and
+there is one way. With it the turns of length 1 are 24, not 8, and every odd prime p is the length of 24(p + 1) turns
+(all below 200), 3, 7 and 11 among them, which on the line come from no relation (§6a). And the renaming is a sixth
+turn, the turn the line lacks: three parties hold both of the turns 3 needs, the quarter turn about a leg and the sixth
+about the renaming axis, where the line holds one (§6a, R1789; all 9,590 primes from 5 below 100,000). So the half point
+the primes ask for is the one the premises give. Classical: the Lipschitz and Hurwitz quaternions (Lipschitz 1886;
+Hurwitz 1896, 1919) and Jacobi's count (Jacobi 1828); the reading, the renaming as a turn of length 1 because it prefers
+no party, is the series' (`runs/pair-three-parties/half-point.py`).
+
 For n parties the two that land together carry weights as t^(n − 2) to 1, and only at two is that 1 to 1. Of two,
 three and four parties, two alone have both a composition and a handover that leaves the stage as it was. Checked in
 whole numbers and by quadrature (`plans/pair-three-parties.md`); each piece is classical (that an evenly drawn turn
@@ -1672,8 +1689,9 @@ of odd primes below 60).
 
 *In three parties a direction and a turn part.* With two parties a pair is both, and the arithmetic above is the
 arithmetic of pairs. With three, a direction of whole parts is a triple and a turn a quadruple: every whole number is
-the size of a turn (Lagrange 1770; Jacobi 1828 for how many), those of the form 4^a(8b + 7) are the size of no
-direction (Legendre 1798), and turns do not commute.
+the size of a turn (Lagrange 1770; Jacobi 1828 for how many), those of the form 4^a(8b + 7) are the size of no direction
+(Legendre 1798), and turns do not commute. With the renaming of the parties as a turn of length 1, the half point, turns
+factor one way and hold the sixth turn (§3, R1791).
 
 *Farey neighbours are a unit share apart.* Two fractions p/q and p′/q′ differ under relating by (p′q − pq′)/(qq′ +
 pp′), and neighbours among the fractions to a height N by 1/(qq′ + pp′), whose weight is the slot between them. So
@@ -1835,18 +1853,19 @@ x)²/x, a square exactly when the quarter turn halves into an eighth turn, p = 8
 exactly when 2 is a square (Gauss's lemma; all 9,591 odd primes below 100,000). Classical: the second supplement (Gauss
 1801, art. 112–116), Gauss's lemma (Gauss 1808), and √2 as the eighth turn and its reverse under the p-fold.
 
-*Why 3 is not counted the way 2 is.* Because the line has no twelfth turn (R1789). Whether 3 is a square at p is two
-questions, whether p has the quarter turn and whether it has the sixth turn, a turning y with y·y − y + 1 = 0; 3 is a
-square exactly when the two answers are the same, both or neither, p = 12k ± 1 (all 9,590 primes from 5 below 100,000:
-12k + 1 both, 12k + 11 neither, 12k + 5 and 12k + 7 one each). The line answers the first, since the quarter turn is the
-horizon (above), and not the second: no relation is a sixth or a twelfth turn at any length, every relation with |a|,
-|b| up to 60 whose 12-fold lands on home or home turned round doing so already at the 4-fold, an eighth turn (all 480).
-At a prime both are there: the ring of p² places holds a twelfth turn z, z + 1/z squares to 3, and the p-fold keeps it
-exactly when p = 12k ± 1 (all 1,227 primes from 5 below 10,000), the step that for 2 had a form on the line, the nexus
-turned p times, and for 3 has none. So 2 is counted by the line alone and 3 at the prime: the line's eighth turns count
-−1, 2 and −2 (8k + 1, 8k + 3 for −2; all 9,590), and of what 3 needs they share only −1, the horizon. Reciprocity says
-it the same way: 3 at p is p at 3, turned round by the horizon at p. 3 has no share itself (above), and nothing here
-makes it one. Classical: the first supplement and the law for 3 (Gauss 1801), √3 as the twelfth turn and its reverse.
+*Why 3 is not counted the way 2 is.* Because the line has no twelfth turn (R1789); three parties hold the sixth turn it
+lacks (§3, R1791). Whether 3 is a square at p is two questions, whether p has the quarter turn and whether it has the
+sixth turn, a turning y with y·y − y + 1 = 0; 3 is a square exactly when the two answers are the same, both or neither,
+p = 12k ± 1 (all 9,590 primes from 5 below 100,000: 12k + 1 both, 12k + 11 neither, 12k + 5 and 12k + 7 one each). The
+line answers the first, since the quarter turn is the horizon (above), and not the second: no relation is a sixth or a
+twelfth turn at any length, every relation with |a|, |b| up to 60 whose 12-fold lands on home or home turned round doing
+so already at the 4-fold, an eighth turn (all 480). At a prime both are there: the ring of p² places holds a twelfth
+turn z, z + 1/z squares to 3, and the p-fold keeps it exactly when p = 12k ± 1 (all 1,227 primes from 5 below 10,000),
+the step that for 2 had a form on the line, the nexus turned p times, and for 3 has none. So 2 is counted by the line
+alone and 3 at the prime: the line's eighth turns count −1, 2 and −2 (8k + 1, 8k + 3 for −2; all 9,590), and of what 3
+needs they share only −1, the horizon. Reciprocity says it the same way: 3 at p is p at 3, turned round by the horizon
+at p. 3 has no share itself (above), and nothing here makes it one. Classical: the first supplement and the law for 3
+(Gauss 1801), √3 as the twelfth turn and its reverse.
 
 *What a relation space needs to count each prime.* That prime's turns (R1790). With z a q-th turn, add the turns z^a
 with + where a is a square at q and − where it is not: in whole numbers the sum squares to ±q, + for q = 4k + 1 (q = 3,
@@ -4079,6 +4098,9 @@ order, the map from the records and the checklist of what must survive are in `p
 - Hopf, H. (1935). Über die Drehung der Tangenten und Sehnen ebener Kurven. *Compositio Mathematica* 2, 50–62. (From
   memory, unchecked.)
 - Hölder, O. (1889). Ueber einen Mittelwerthssatz. *Göttinger Nachrichten*, 38–47.
+- Hurwitz, A. (1896). Über die Zahlentheorie der Quaternionen. *Nachrichten von der Gesellschaft der
+  Wissenschaften zu Göttingen, Math.-phys. Klasse*, 313–340. (Not opened.)
+- Hurwitz, A. (1919). *Vorlesungen über die Zahlentheorie der Quaternionen.* Berlin: Springer. (Not opened.)
 - Huxley, M. N. (2003). Exponential sums and lattice points III. *Proceedings of the London Mathematical Society* (3)
   87, 591–609.
 - IAU (2015). Resolution B2, on recommended zero points for the absolute and apparent bolometric magnitude scales
@@ -4115,6 +4137,7 @@ order, the map from the records and the checklist of what must survive are in `p
 - Lindemann, F. (1882). Ueber die Zahl π. *Mathematische Annalen* 20, 213–225.
 - Liouville, J. (1850). Extension au cas des trois dimensions de la question du tracé géographique. Note VI in
   G. Monge, *Application de l'analyse à la géométrie*, 5th ed., Paris, 609–616.
+- Lipschitz, R. (1886). *Untersuchungen über die Summen von Quadraten.* Bonn: Max Cohen. (Not opened.)
 - Lopez et al. (2025). Performance study of the vibrating wire technique to determine longitudinal magnetic field
   profile using scans to high wire harmonic. Data: Zenodo 10.5281/zenodo.15485044.
 - Machin, J. (1706), in W. Jones, *Synopsis palmariorum matheseos.* London.

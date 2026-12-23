@@ -114,3 +114,21 @@ other two. So here too the which at home is not a bit: it is a share.
   quadruple and its negative counted once, as slopes count them; counted apart, the angle is even only from the third
   power. The 2 − 1/ln 2 bits were searched for and not found stated; they are the mean of the two-way entropy of sin²u
   over an even u. The reading was not searched for.
+
+## Three parties have a nexus of their own (R1791)
+
+23 December 2026. Tom: "maybe primrs can be used to help model the relation space for every thing to click into
+place."; "Three parties first"; "Add and record". `runs/pair-three-parties/half-point.py`, exact, about 12 s.
+
+1. R = (½; ½, ½, ½): v ↦ R v R̄ carries (1, 0, 0) → (0, 1, 0) → (0, 0, 1) → (1, 0, 0); N(R) = 1; R³ = −1, R⁶ = 1.
+   (1; 1, 1, 1) does the same at N = 4.
+2. Euclid: deep hole of Z² at N = ½, of Z⁴ at N = 1. (1; 1, 1, 1)/2 fails in Lipschitz. 20,000 random divisions
+   (seed 1): Gaussian 0 fail, Lipschitz 2, Hurwitz 0.
+3. u = (0; 1, 1, 1), u² = −3: in Z[u], 4 = 2·2 = (1 + u)(1 − u), no element of norm 2, units ±1; with the half point
+   1 + u = 2R.
+4. Units 8 → 24; r₄-type counts 8(p + 1) Lipschitz and 24(p + 1) Hurwitz for the 45 odd primes below 200.
+5. x² + xy + y² = p ⇔ 3 | p − 1, primes 5 … 1,999; (3 | p) = 1 ⇔ (4 | p − 1) = (3 | p − 1), 9,590 primes.
+
+Classical (Lipschitz 1886; Hurwitz 1896, 1919; Jacobi 1828), not searched. The reading: renaming the parties is a turn
+from three parties on, and "no party preferred" gives it length 1, so the half point is the premises'. Not checked:
+whether four or more parties have a nexus the same way (the octonions lose associativity).
