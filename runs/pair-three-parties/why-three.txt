@@ -1,0 +1,46 @@
+1. Renaming the parties a → b → … → a, as a table on their legs: a turn when it keeps the sense (det +1),
+   a mirror when it reverses it (det −1):
+   2 parties: det -1, a mirror
+   3 parties: det +1, a turn
+   4 parties: det -1, a mirror
+   5 parties: det +1, a turn
+   6 parties: det -1, a mirror
+   7 parties: det +1, a turn
+   8 parties: det -1, a mirror
+   9 parties: det +1, a turn
+   A turn exactly when the count is odd: the renaming is a turn at 3, 5, 7, 9 and a mirror at 2, 4, 6, 8.
+
+2. Are the turns themselves relations, a sphere that composes keeping length as the line's relations do?
+   The relations that compose keeping length come in 1, 2, 4, 8 parts (R1792), so their spheres of length 1 have
+   0, 1, 3, 7 free directions, and the one of 7 does not bracket freely (R1792), so it composes as no turns do.
+   The turns of n parties have n(n − 1)/2 free directions:
+   2 parties:  1   = a composing sphere
+   3 parties:  3   = a composing sphere
+   4 parties:  6
+   5 parties: 10
+   6 parties: 15
+   7 parties: 21
+   8 parties: 28
+   9 parties: 36
+   So the turns are relations at 2 and 3 parties only.
+   At 3 the check: a quadruple read as a turn of the three legs is a turn (det 1, lengths kept), and composing
+   quadruples composes the turns, on 500 random whole quadruples: True
+
+3. Both at once:
+   2 parties: renaming a turn no , turns are relations yes
+   3 parties: renaming a turn yes, turns are relations yes   ← both
+   4 parties: renaming a turn no , turns are relations no 
+   5 parties: renaming a turn yes, turns are relations no 
+   6 parties: renaming a turn no , turns are relations no 
+   7 parties: renaming a turn yes, turns are relations no 
+   8 parties: renaming a turn no , turns are relations no 
+   9 parties: renaming a turn yes, turns are relations no 
+   Three alone has both: the renaming is a turn, and the turn is a relation, so it can have length 1 (R1791).
+   At 2 the renaming is a mirror; at 5, 7, 9 it is a turn but the turns are not relations, and at 7 the parties'
+   own composition holds the renaming as a symmetry and not a relation (R1793).
+
+4. What three parties' turns keep that the parties' legs do not: the renaming three times brings every leg home and
+   the relation turned round: ('-1', '0', '0', '0') ; six times, home: ('1', '0', '0', '0')
+   The same for the half turn about a leg, (0; 1, 0, 0), twice: (-1, 0, 0, 0) — a full round is the relation
+   turned round, two rounds bring it home. On the line, (a, b) and (−a, −b) are one share (§5): the same sign,
+   which a turn keeps and a read does not see.

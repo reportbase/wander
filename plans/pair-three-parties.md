@@ -166,3 +166,20 @@ exact, about 4 s.
 Classical (Coxeter 1946; Conway and Smith 2003, from memory: seven octavian orders contain the Gravesian integers), not
 searched. The reading: "no party preferred" forbids choosing one of the seven, so at eight the premises forbid the
 half points the primes' clean order needs; at three they give it (R1791).
+
+## Why three (R1794)
+
+23 December 2026. Tom: "What's next"; "Why three"; "Add and record". `runs/pair-three-parties/why-three.py`, exact,
+under a second.
+
+1. Cyclic renaming of n legs: det = (−1)^(n−1), a turn at 3, 5, 7, 9, a mirror at 2, 4, 6, 8.
+2. dim SO(n) = n(n − 1)/2 against the unit spheres of the composition algebras, 0, 1, 3, 7; 7 excluded as
+   non-associative (R1792). Match at n = 2, 3 only. A dimension count; the theorem behind it (the spheres that are
+   groups are S⁰, S¹, S³) is classical and not checked here. At n = 3: 500 random whole quadruples, rot(pq) =
+   rot(p)rot(q), det 1, orthogonal.
+3. Both only at n = 3.
+4. R³ = −1 for R = (½; ½, ½, ½), R⁶ = 1; (0; 1, 0, 0)² = −1.
+
+Classical (Rodrigues 1840; Hamilton 1843; Hurwitz 1898), not searched. The reading: three is where the premises' symmetry
+is a relation. Not a claim about why space has three dimensions; the spin sign is classical physics, mentioned in
+conversation and not in the paper.
