@@ -944,6 +944,16 @@ before 2019 is read. Set `SWN_CACHE` for where the year files go.
 **SWN run 1** (19 Dec 2026; Tom: "yes"). `runs/swn/swn1.py` → `run1.txt` (`run1-first.txt` the first output, with an unstated
 check folded into P1); nothing killed; runs file §84, record in `plans/swn-plan.md`.
 
+**`papers/reads-and-writes-claims.md`** (23 Dec 2026; Tom: "ai is the audience so they can evaluate and iterate on
+it."). The claims of *Reads and Writes* for an evaluator, kept by hand: how to evaluate the paper (four questions: do
+the checks reproduce, is each classical claim the classical result, is each claim of its kind, was a "not found" said
+before), how to iterate on it, the eight kinds and how each is evaluated, a table of the paper's terms in standard words
+(the page's translation; the paper's words stand), and Part I's claims, C0.1 to C6a.16, each a row of seven cells: ID,
+claim, kind, check or source, searched, rulings, and place as §N "head". `python3 -I runs/rw-map/build.py --check` fails
+on a row whose ID repeats, whose kind is not one of the eight, whose head is not in that section, whose ruling has no
+SPN entry, or whose file or saved output is missing. Parts II and III not yet in it. A change to a claim changes its row
+in the same pull request.
+
 **`papers/reads-and-writes-state.md`** (23 Dec 2026; Tom: "this paper is for ai iteration. arrange so it's useful for
 that purpose."). The paper's state for a session iterating on it, kept by hand: how to begin (CLAUDE.md, this page, the
 map, the paper by offset), the eight places a ruling is recorded, where the paper stands (R1698), the premises put in,
@@ -960,7 +970,10 @@ says whether it is current.
 cites with a saved output, the list read from the paper, in parallel, and prints SAME, DIFF or FAIL for each: 31 of 31
 reproduce, about 100 seconds. Needs numpy, scipy and sympy (scipy and sympy were not in the container and were
 installed). Not run by it: `runs/vsk/engine-check.mjs` (node, three steps) and the cited scripts with no saved output
-(`runs/cnb`, `runs/eng`, `runs/two/two_thumbs.py`).
+(`runs/cnb`, `runs/eng`, `runs/two/two_thumbs.py`). Since the claims page (later the same day): `build.py` also checks
+each row of `papers/reads-and-writes-claims.md` and lists each paragraph's claims on the map; `checks.sh` reads the
+claims' runs as well as the paper's, and given claim IDs (`bash runs/rw-map/checks.sh C4.7 C6a.3`) reruns only theirs.
+43 of 43 then reproduced.
 
 **`plans/assembly-claims.md`** (23 Dec 2026; Tom: "1 than 2", stock-take 4's second recommendation). What the series
 claims as its own, on one page: six main assemblies (the frame, the K and N relation spaces, the chain from the single

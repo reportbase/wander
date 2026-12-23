@@ -8,7 +8,8 @@ paper is for ai iteration. arrange so it's useful for that purpose.").*
 ## How to begin a session on the paper
 
 1. `CLAUDE.md` is already loaded: its standing rules are the wording the paper must keep, newest first in each group.
-2. Read this page.
+2. Read this page. To evaluate the paper rather than change it, read `papers/reads-and-writes-claims.md` next: the
+   claims by kind and check, the four questions an evaluation asks, and the paper's terms in standard words.
 3. Read `papers/reads-and-writes-map.md` for the section and paragraph that the work touches, and read those lines of
    the paper by offset, never the whole paper. The map gives every place a ruling is used.
 4. For a ruling's own words, search SPN (`papers/serial-parallel-nowhere.md`) for `**R1234**`.
@@ -29,7 +30,9 @@ request is merged without asking (CLAUDE.md):
 6. **The plan** in `plans/` the work came from: a section for the ruling.
 7. **This page**, where the ruling moves a premise, a limit or an open item; then
    `python3 -I runs/rw-map/build.py` to regenerate the map.
-8. **Checks**: a new check's script in `runs/<topic>/` with its output beside it as `.txt`, reproduced by
+8. **The claims page** (`papers/reads-and-writes-claims.md`): a row for each claim the ruling adds or changes, with
+   its kind, check, search and place; `build.py --check` then checks the row.
+9. **Checks**: a new check's script in `runs/<topic>/` with its output beside it as `.txt`, reproduced by
    `python3 -I script | diff - script.txt`.
 
 Before taking a number, check it is free: `grep -c '\*\*R1234\*\*' papers/serial-parallel-nowhere.md`.
@@ -44,6 +47,9 @@ Before taking a number, check it is free: `grep -c '\*\*R1234\*\*' papers/serial
   separate one (R1745), stated in §15.
 - **Its claims and their searches** are on one page, `plans/assembly-claims.md`. Add a new "not found" there when it is
   recorded, with its search, in the paper's own words for depth.
+- **Its reader** is an AI model that evaluates it or iterates on it (23 Dec 2026, Tom: "ai is the audience so they can
+  evaluate and iterate on it."). The paper's "For the reader" says so at the top, and the claims page serves the
+  evaluator. Part I's claims are on it (102 rows); Parts II and III are not yet.
 - **Its last stock-take** is `plans/stock-take-4-dec-2026.md` (23 Dec 2026).
 
 ## What is put in
@@ -102,6 +108,8 @@ Smaller:
 10. Sheppard's correction, cited for the variance only: its year, 1897 or 1898, is to be checked (R1804).
 11. The Closing's open questions still say "corner" in one item ("Is the thing read put on the corner?"); Part II and
     Part III have not been read through since R1804.
+12. The claims page covers Part I only. Whether to add Parts II and III, and whether to rewrite the prose itself in a
+    terser form for an AI reader (the change that addressed the paper to an AI reader kept the prose), are Tom's.
 
 ## Open questions
 

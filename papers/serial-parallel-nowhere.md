@@ -13253,6 +13253,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   wordings, five small results, each with its pieces and its search. Only J (R1804) has had repeated searches; the chain
   (R1716) and the mechanism (R1756) one thin search each; the K and N separation (R1666) none of its own. The paper's
   "candidate for new" (R1716) and "new as an assembly" (R1666) are left for Tom against R1804's wording.
+- **Reads and Writes addressed to an AI reader** (23 Dec 2026; Tom, asked whether to keep the prose or rewrite it in a
+  terser form for AI: "ai is the audience so they can evaluate and iterate on it."; no new R-number). The prose kept. A
+  section "For the reader" at the top of the paper says what it is, the four questions an evaluation asks, and where to
+  begin for each. `papers/reads-and-writes-claims.md`, kept by hand: 102 claims of Part I, each with its kind (def,
+  premise, exact, classical, measured, reading, limit, open), its check or source, its search depth, its rulings and its
+  place by head; how to evaluate and how to iterate; and the paper's terms in standard words. `runs/rw-map/build.py` now
+  checks every row (ID, kind, head, ruling in SPN, file and saved output) and puts each paragraph's claims on the map;
+  `runs/rw-map/checks.sh` reads the claims' runs too and takes claim IDs. Parts II and III not yet in the claims. All 43
+  cited checks reproduce, twelve of them named for the first time by the claims (the eleven scripts of
+  `runs/prime-share/` and `runs/read-alone/check.py`, which the paper cites by folder or plan).
 - **Reads and Writes arranged for AI iteration** (23 Dec 2026; Tom: "this paper is for ai iteration. arrange so it's
   useful for that purpose."; no new R-number, a standing rule in `CLAUDE.md`). The prose left as it is; beside it a
   state page kept by hand (`papers/reads-and-writes-state.md`), a generated map (`papers/reads-and-writes-map.md`,

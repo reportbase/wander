@@ -636,3 +636,7 @@ lists, what the primes changed last. No number changed; six seams left for Tom, 
 *23 December 2026: arranged for AI iteration (Tom: "this paper is for ai iteration. arrange so it's useful for that
 purpose."). A line under the byline and a paragraph in "How this paper is kept" point to the state page, the generated
 map and the recheck of its checks. No passage changed.*
+
+*23 December 2026: addressed to an AI reader (Tom: "ai is the audience so they can evaluate and iterate on it."). A
+section "For the reader" at the top; the claims of Part I gathered with their kinds and checks in
+`papers/reads-and-writes-claims.md`; "How this paper is kept" names it. No passage changed.*
