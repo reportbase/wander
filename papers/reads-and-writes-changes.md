@@ -539,3 +539,7 @@ R1778 no longer repeats R1781 on the nexus's mirror. Each passage keeps its clas
 searches are named once, at the group's end. No number is changed.*
 *23 December 2026: R1786 recorded (Tom: "Record the ruling"). §6's "Declared and named" states it as ruled, and the
 open question no longer asks what the dual vantage declares.*
+*23 December 2026: §11 has "What no record tells about time" (Tom: "Work on time"): the order of the acts is told and
+their spacing is not; one rate is told against another by order alone; a law put in leaves a start and a pace; a tick
+is two declarations, that the acts are even and how long each is. The open question on the tick points to it. Offered
+and not ruled (`plans/untold-time.md`).*

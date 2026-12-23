@@ -1,3 +1,5 @@
+*What no record tells about time (23 Dec 2026, Tom: "Work on time").* `plans/untold-time.md`, `runs/untold-time/check.py` (about 7 s): a record tells the order of its acts and not their spacing; a law put in leaves a start and a pace; a tick is two declarations, that the acts are even and how long each is. A passage in *Reads and Writes* §11; not ruled.
+
 *§6a reread (23 Dec 2026, Tom: "Read 6a through").* `papers/reads-and-writes.md` §6a: the prime passages R1775 to R1785 gathered as "Why the prime shares are as they are", after "The same density at a prime"; pointers turned upward; two repeats cut; no number changed.
 
 *Why there are four exact points (23 Dec 2026, Tom: "1"; "Add and record"; R1785).* `runs/prime-share/exact-points.py` and `exact-points.txt` (four parts, about a second, `python3 -I`): only 0, ∞ and ±1 come home under relating by themselves; that is a² + b² of 1 or 2; non-exact shares never line up with their mirrors; the count with thumbs t² = 1, 2, 3. In `papers/reads-and-writes.md` §6a.
