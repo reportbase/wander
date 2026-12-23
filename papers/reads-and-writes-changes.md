@@ -539,3 +539,6 @@ R1778 no longer repeats R1781 on the nexus's mirror. Each passage keeps its clas
 searches are named once, at the group's end. No number is changed.*
 *23 December 2026: R1786 recorded (Tom: "Record the ruling"). §6's "Declared and named" states it as ruled, and the
 open question no longer asks what the dual vantage declares.*
+*23 December 2026: R1787 recorded (Tom: "Thumbs and exact points"; "Add and record"). §6a has "Which thumbs give exact
+points" after "Why there are four exact points", and the group's heading and closing note name it; §2's "Its thumb is
+1" points to it.*
