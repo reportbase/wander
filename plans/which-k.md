@@ -68,3 +68,24 @@ Kept out of the paper: ħ and the Planck length as physics' amounts. A reading, 
 
 Open, if wanted: physics' own unit-free numbers are what the mechanism handles natively; any look at where they fall
 would need a rule written before any number is looked at, and a way for it to fail (R1698), or it is numerology.
+
+## J, the read's distortion (R1804)
+
+23 December 2026. Tom named J the distortion, greatest at K = 2, and asked whether the discrete and the continuous lock
+into place as J goes to 0; then that J is unnoticeable well before the limit, that small N has a distortion of its own,
+that only life could judge J small enough, and that for non-life aggregation itself might need J small enough; then
+"yes" to recording, after a search.
+
+Recorded: J = 1 − sinc²(π/2K), leading term the lumping variance (π/K)²/12; 0 only in the limit; the edges exact at
+every K; J below one slot at every K (a reading); noticed only against a finer read; two distortions (the read's by K,
+the count's by N, `two-toolbars.html`); m·J in an aggregate; the parts read about √m finer than the aggregate; K
+growing at least as √n keeps n·J level (0.193 by entropy, 1/12 one sd apart). Run: `runs/which-k/aggregate.py`.
+
+Searched: Schrödinger's √n law (1944), Bennett 1948 and Widrow 1956 for the noise model, Sheppard (1897 or 1898) for the
+variance only, Vardeman 2005 parting the two, Farias and Brossier 2013 for Fisher information under quantization (the
+loss exponential in bits), Gray and Neuhoff 1998; the √m resolution rule for aggregation not found. The assembly was
+not found in repeated searches.
+
+Open: whether things in the world compose lumped values with independent errors (physics'); a test would take an
+aggregate's K from physics by two routes (R1659) and ask whether it grows as √n where the aggregate holds and more
+slowly where it does not. Not planned: it would need a named system and a kill condition first (R1698).

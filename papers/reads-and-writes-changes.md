@@ -621,3 +621,9 @@ criteria for telling counts apart.*
 *23 December 2026: §4 gains "Any K, and no size" (R1803; Tom: "any k would work"; "a relation has no size. so a
 miniminum size is meaningless"; "Add and record"), after "What K's routes give": every K holds the whole, nothing in a
 relation is small or large, the smallest it has is a slot, and a minimum size is physics' amount.*
+
+*23 December 2026: §4 gains "J, the read's distortion", "Two distortions" and "J in an aggregate" (R1804; Tom: "lets
+call J distortion"; "J is unoticable well before that"; "small N would have its own distortion"; "aggregatsions must
+discover a J that is small enough"; "yes"), after "Any K, and no size", with `two-toolbars.html` and
+`runs/which-k/aggregate.py`; the references gain Bennett 1948, Farias and Brossier 2013, Gray and Neuhoff 1998,
+Schrödinger 1944 and Widrow 1956.*

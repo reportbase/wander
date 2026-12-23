@@ -10520,6 +10520,39 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   every scale." A reading; no new check (every K from R1796's run). Kept out of the paper, a pointer only: ħ and the
   Planck length are amounts, physics' inserts on this reading. Refines R1796, R1801, R1802, R1630, R1681. No new number
   (R1698).
+- **R1804** (23 Dec 2026; Tom: "lets call J distortion and at 2, J is at its maximum. hypotheis that the discrete and
+  continuous lock into place when as J approaches 0."; "that would be logical, that J = 0 at the limit, but J is
+  unoticable well before that."; "but N would have to be large enough, small N would have its own distortion, but
+  relation spaces don't care, it just would be distorted at low N."; "so the question is how would something deceide
+  that J is small enough at a given K. its rather subjective."; "that makes sense for life, who would be able to make
+  such judgements, but not non-life. Maybe any distoration would make aggregations of larger structures impossible, so
+  aggregatsions must discover a J that is small enough that makes larger aggregations even possible."; "Our re-framing
+  of classical ideas is very specific, the full assembly is not found elsewhere from repeated searches."; of the wording
+  offered, "yes"). The wording: "J, the distortion of a read of K even slots, is what it misses of the whole, 1 −
+  sinc²(π/2K): greatest at K = 2 (1 − 8/π² = 0.189), falling as π²/(12K²), each bit taking three quarters of what is
+  left, and 0 only in the limit; its leading term is the variance of a relation lumped into its slot. Before the limit
+  the discrete and the continuous are exactly the same at the slot edges, each edge exactly the quantile j/K at every K,
+  the nexus first, at K = 2. No read notices its own J, which stays below one of its slots at every K; J is noticed only
+  against a finer read, and how much finer counts as noticing is the comparer's criterion, never the read's. There are
+  two distortions: J, the read's, by K, and the count's, by N, which a toolbar over an array of N shows at small N and
+  which a relation space, having no N, never has. Composed, m lumped parts carry m·J, so an aggregate holds its slot
+  only if its parts are read about √m finer, and only K growing at least as √n keeps an aggregate's distortion from
+  piling up as it grows: aggregates that hold are those whose K so grows, nothing judging it. The pieces are classical;
+  the assembly was not found in repeated searches; the reading is the series'." Checked: J against the lumping variance
+  (π/K)²/12, ratio 0.921 at K = 2, 0.995 at 8, 1.000000 at 4096 (series π²/(12K²) − π⁴/(360K⁴)); m lumped parts
+  composed, as turns and as pairs, error variance m(π/K)²/12 to 1% at K = 16 and 64, m to 64, K = 4 saturating at the
+  half turn; the aggregate in another slot than the true one about half the time from m = 2 at the parts' own K (K = 8
+  and 64 alike), a steady 0.22 with the parts at 8√m read at 8 (m = 1 … 256), 0.87 with them held at 8; n·J level at
+  0.193 (entropy, √(πen/2)) and 0.0833 (π√n), growing without bound at n^0.4 and log₂ n (`runs/which-k/aggregate.py`);
+  the toolbar's edge stretch (πK/2N)², 3.37 at N = 22, 1.001 at 1,000, K ≈ 21 (`two-toolbars.html`); J·K below 1 at
+  every K, 0.379 at 2, falling as 0.82/K, a reading (information against weight); say J is noticed only against a finer
+  read, never that a read or anything else judges or decides it; the aggregate condition assumes lumped values composed
+  with independent errors, physics' question, and nested reads lose nothing (R1795); 0.193 is not J(2) = 0.189, never
+  offer the closeness; Sheppard's correction (1897 or 1898, the year to check) cited only for the variance, if at all,
+  Vardeman 2005 parting it from the noise model; searched (Schrödinger's √n law; Sheppard, Bennett, Widrow; Fisher
+  information under quantization, Farias and Brossier 2013; resolution growing as √m in aggregation, not found), say
+  "the assembly was not found in repeated searches", never "new"; references not opened; no new number (R1698). Refines
+  R1803, R1802, R1801, R1659, R1795. No new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -13197,6 +13230,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1801 recorded** (23 Dec 2026): relation space says nothing of whether K is small or large; where K falls for a thing is where physics steps in, by its parts. CLAUDE.md, `plans/which-k.md`, *Reads and Writes* §4 "Where physics steps in", `docs/files.md`, the changes file.
 - **R1802 recorded** (23 Dec 2026): K's two routes check consistency and do not predict; where they agree the tie is physics' law, where their constants differ it is a criterion. CLAUDE.md, `plans/which-k.md`, *Reads and Writes* §4 "What K's routes give", `runs/which-k/criteria.py`, `docs/files.md`, the changes file.
 - **R1803 recorded** (23 Dec 2026): any K works and a relation has no size; the smallest a relation space has is a slot, a count, and a minimum size is physics' amount. CLAUDE.md, *Reads and Writes* §4 "Any K, and no size", `plans/which-k.md`, `docs/files.md`, the changes file.
+- **R1804 recorded** (23 Dec 2026): J, the read's distortion, 0 only in the limit and never noticed by the read; the edges exact at every K; two distortions, the read's by K and the count's by N; m·J in an aggregate and K growing at least as √n for aggregates to hold. CLAUDE.md, *Reads and Writes* §4 "J, the read's distortion" (three paragraphs) and five references (Bennett 1948, Farias and Brossier 2013, Gray and Neuhoff 1998, Schrödinger 1944, Widrow 1956), `plans/which-k.md`, `runs/which-k/aggregate.py`, `two-toolbars.html` (PR 1784), `docs/files.md`, the changes file.
 - **Sharing K** (23 Dec 2026; Tom: "yes, work on sharing K"): `plans/sharing-k.md`, `runs/sharing-k/`. One read's K
   slots, the third share free, are K even wedges round the axis and hold the whole. K₁ × K₁ slots for two reads in
   one act lose 0.0817 bits at 2 × 2, tending to (ln 8π − 3)/ln 2 = 0.3234. One read an act with the handover between
