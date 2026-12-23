@@ -94,3 +94,20 @@ exact but for part 3.
 Classical (the second supplement, Euler and Gauss 1801; 2 = −i(1 + i)²), not searched. The reading: the nexus as the
 stage's middle and as the eighth turn are one fact, and its length is the prime 2; the horizon answers to 4, the nexus
 to 8.
+
+## Why 2 is a square at 8k ± 1 (R1779)
+
+23 December 2026. Tom: "work on why 2 is a square at 8k ± 1"; "yes". `runs/prime-share/two.py`, exact, about 3 s.
+
+1. (1, 1)^p + (1, −1)^p, in whole numbers: +2^((p+1)/2) at p = 8k ± 1, −2^((p+1)/2) at 8k ± 3; 999 of 999 odd p
+   below 2,000.
+2. On the ring of p² places (u + v√n, n a non-square at p), an eighth turn z: (z + 1/z)² = 2; the p-fold keeps z + 1/z
+   and carries z to z or 1/z exactly at 8k ± 1, exactly when 2 is a square at p (Euler's criterion): 1,228 of 1,228
+   odd primes below 10⁴.
+3. At p = 4k + 1, (1 + x)²/x = 2, and x is a square exactly when 2 is, exactly at 8k + 1: 4,783 of 4,783 below 10⁵.
+4. Gauss's lemma: of 1 … (p − 1)/2 doubled at p, the number past the middle is even exactly when 2 is a square:
+   counted, 2,261 of 2,261 below 20,000; by the closed form (p − 1)/2 − ⌊(p − 1)/4⌋, 9,591 of 9,591 below 10⁵.
+
+Classical (the second supplement, Gauss 1801 art. 112–116; Gauss's lemma, 1808; √2 = ζ₈ + ζ₈⁻¹ and the Frobenius), not
+searched. The reading: the line's count of eight turns decides where 2 is a square. A first draft named the lemma's
+doubling "the handover"; it is plain doubling at p, and the series' handover was not checked against it.

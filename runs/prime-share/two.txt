@@ -1,0 +1,17 @@
+1. On the line. The nexus's length, √2, is the eighth turn and the eighth turn back added together. Turn the
+   nexus p times and add its mirror turned p times: the result is +2^((p+1)/2), the length kept, exactly when
+   p = 8k ± 1, and −2^((p+1)/2), the length turned round, when p = 8k ± 3 (whole numbers, odd p below 2,000):
+   999 of 999 odd numbers
+
+2. At a prime the p-fold keeps exactly the values of the ring of p places (Fermat). On the ring of p² places
+   there is always an eighth turn z; z + 1/z squares to 2; and the p-fold keeps z + 1/z exactly when it
+   carries z to itself or back, p = 8k ± 1. So 2 is a square at p exactly then (odd primes below 10^4):
+   1228 of 1228
+
+3. Where the horizon is at p (p = 4k + 1), 2 is the nexus twice over the horizon, (1 + x)²/x, so 2 is a square
+   exactly when the quarter turn is a square, when it halves into an eighth turn, p = 8k + 1 (below 10^5):
+   4783 of 4783
+
+4. Doubling counts it too (Gauss's lemma): double each of the near half 1 … (p − 1)/2 at p; the number carried
+   past the middle is even exactly when 2 is a square, p = 8k ± 1:
+   counted: 2261 of 2261 below 20,000; by the count's closed form, (p − 1)/2 − ⌊(p − 1)/4⌋: 9591 of 9591

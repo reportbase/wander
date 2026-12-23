@@ -10336,6 +10336,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   "yes"). The wording: "The nexus is the eighth turn because it halves the quarter turn from home to the horizon: related with itself it gives the horizon, and it is the stage's middle, half the weight each side. Its price is a length: no relation in whole numbers is an eighth turn of length 1, and the nexus's length is 2, so 2 is the nexus twice turned back a quarter, read the same from either end. At a prime the nexus's length comes out exactly when 2 is a square there, p = 8k ± 1, as the horizon's quarter turn is there exactly when p = 4k + 1. This is classical (Euler; Gauss 1801); the reading is the series'." The nexus's round on shares is the four exact points; half the stage's weight lies
   below it; 2 is (1, 1)² turned back a quarter; (1 + x)² = 2x at primes 4k + 1; 2 a square ⇔ p = 8k ± 1, an eighth
   turn ⇔ 8 | p − 1. Classical, not searched. Refines R1777, R1775, R1753. No new number (R1698).
+- **R1779** (23 Dec 2026; Tom: "work on why 2 is a square at 8k ± 1"; then, of the wording Claude offered, "yes").
+  The wording: "2 is a square at p = 8k ± 1 because the nexus's length is the eighth turn and the eighth turn back added together, and at a prime the p-fold keeps exactly the values of the ring of p places: it keeps the nexus's length exactly when it carries the eighth turn to itself or back, p = 8k ± 1, the same count as on the line, where p turns of the nexus and p of its mirror keep the length then and turn it round at 8k ± 3. Where the horizon is at p, 2 is the nexus twice over the horizon, a square exactly when the quarter turn halves. This is classical (Gauss 1801, 1808); the reading is the series'." On the line (1, 1)^p + (1, −1)^p = ±2^((p+1)/2), + exactly at 8k ± 1; at p the p-fold
+  keeps z + 1/z, z an eighth turn on p² places, exactly then; 2 = (1 + x)²/x where the horizon is at p; Gauss's lemma
+  by doubling. Classical, not searched. Refines R1778, R1777. No new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -12989,6 +12993,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   R1777, which ends the rereading of the whole paper begun with §4 and §5. What was stale put right, the open
   questions brought up to date, no ruling and no number changed.
 - **R1778 recorded** (23 Dec 2026): the nexus is the eighth turn, its length the prime 2. In *Reads and Writes* §6a, `CLAUDE.md`, `plans/prime-share.md` and `runs/prime-share/nexus.py`.
+- **R1779 recorded** (23 Dec 2026): 2 is a square at 8k ± 1 because the line counts eight turns. In *Reads and Writes* §6a, `CLAUDE.md`, `plans/prime-share.md` and `runs/prime-share/two.py`.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
