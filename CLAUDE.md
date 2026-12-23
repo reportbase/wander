@@ -15,12 +15,15 @@ Merging to `main` publishes.
 | what the smoke test checks, part by part | `docs/tests.md` |
 | the rulings in full, with Tom's words | `papers/serial-parallel-nowhere.md` (SPN), Appendix A and the R-list |
 | *Reads and Writes*: where it stands, what it rests on, what is left, how to record a ruling in it; then its map | `papers/reads-and-writes-state.md`, then `papers/reads-and-writes-map.md` |
+| *Reads and Writes* to evaluate: its claims by kind and check, its terms in standard words | `papers/reads-and-writes-claims.md` |
 
 **Reads and Writes is for AI iteration** (23 Dec 2026, Tom: "this paper is for ai iteration. arrange so it's useful for
-that purpose."): a pull request that changes `papers/reads-and-writes.md` also brings `papers/reads-and-writes-state.md`
-up to date where it moves a premise, a limit or an item left for Tom, regenerates the map (`python3 -I
-runs/rw-map/build.py`), and, where it touches a check, runs `runs/rw-map/checks.sh`. Read the paper by section from the
-map, never whole.
+that purpose."; "ai is the audience so they can evaluate and iterate on it."): its reader is an AI model that evaluates
+it or iterates on it. A pull request that changes `papers/reads-and-writes.md` also brings
+`papers/reads-and-writes-state.md` up to date where it moves a premise, a limit or an item left for Tom, changes the row
+of `papers/reads-and-writes-claims.md` for any claim it adds or changes, regenerates the map (`python3 -I
+runs/rw-map/build.py`, which also checks the claim rows), and, where it touches a check, runs `runs/rw-map/checks.sh`.
+Read the paper by section from the map, never whole.
 
 When a change adds something a later session needs, put its account in `docs/files.md` under its file, dated, in the voice
 those have, and the ruling in SPN; a new standing rule also goes in this file in a line.
