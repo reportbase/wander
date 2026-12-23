@@ -10353,6 +10353,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   wording: "2 comes from the nexus because at 2 turning round is nothing, −1 = 1, so every relation is its own mirror there and the quarter turn's two senses meet; where the horizon lands at 2, both senses land together, on the nexus, since 1 + s² is (1 + s)² there. The nexus is the one relation that is its own mirror up to a turn, so 2 is one relation twice, read the same from either end, and it enters a length in lowest terms once at most. This is classical (2 ramifies, 2 = −i(1 + i)²); the reading is the series'." 1 + s² = (1 + s)² at 2; c + di ↦ c + d at 2 sends the nexus and its mirror to 0, the horizon
   to 1; only 2 of 610 primes below 10⁴ has its mirror a turn of itself; the nexus divides a relation in lowest terms
   once at most. Classical, not searched. Refines R1779, R1778, R1777, R1775. No new number (R1698).
+- **R1782** (23 Dec 2026; Tom: "work on why the orientation has nothing to hold at 2"; then, of the wording Claude
+  offered, "yes"). The wording: "At 2 the orientation has nothing to hold. It is a sign, same or opposite, and at 2 the two signs are one, −1 = 1: the exchange, which turns the sense round at every other prime, is there the horizon's quarter turn, so every mirror is a turn and a ring of 2 places run backward is the same ring run on. At an odd prime the orientation survives as turn against mirror. This is the prime 2, not K = 2: a read with two slots has home marked and still holds its orientation. This is classical (characteristic 2); the reading is the series'." The exchange is a relating only at 2, the horizon there; the invertible
+  tables at 2 all have det 1; a ring's reversal is a turn only for 1 or 2 places; a two-slot read still shows its
+  orientation. Classical, not searched. Rules the remark left open under R1781. Refines R1781, R1770, R1771. No new
+  number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -13008,6 +13013,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1778 recorded** (23 Dec 2026): the nexus is the eighth turn, its length the prime 2. In *Reads and Writes* §6a, `CLAUDE.md`, `plans/prime-share.md` and `runs/prime-share/nexus.py`.
 - **R1779 recorded** (23 Dec 2026): 2 is a square at 8k ± 1 because the line counts eight turns. In *Reads and Writes* §6a, `CLAUDE.md`, `plans/prime-share.md` and `runs/prime-share/two.py`.
 - **R1781 recorded** (23 Dec 2026): 2 comes from the nexus because at 2 turning round is nothing. In *Reads and Writes* §6a, `CLAUDE.md`, `plans/prime-share.md` and `runs/prime-share/two-nexus.py`.
+- **R1782 recorded** (23 Dec 2026): at 2 the orientation has nothing to hold. In *Reads and Writes* §5 and §6a, `CLAUDE.md`, `plans/prime-share.md` and `runs/prime-share/orientation-two.py`.
 - **Sharing K** (23 Dec 2026; Tom: "yes, work on sharing K"): `plans/sharing-k.md`, `runs/sharing-k/`. One read's K
   slots, the third share free, are K even wedges round the axis and hold the whole. K₁ × K₁ slots for two reads in
   one act lose 0.0817 bits at 2 × 2, tending to (ln 8π − 3)/ln 2 = 0.3234. One read an act with the handover between

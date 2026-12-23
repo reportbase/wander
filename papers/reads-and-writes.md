@@ -1164,9 +1164,9 @@ none of them can make one.
 A read alone cannot tell its orientation. Read with home all b, the same paint falls in slot K − 1 − j where it fell in
 j, and a paint mirrored and read the other way round leaves the very same record. Two reads of one paint tell whether
 their orientations are the same or opposite, and not which: it is told only against another, as a strength (R1709) and a
-share (R1758) are, and it is what R1759 has to match between two pairs. Checked in fractions, the mirrored record in
-floats (`plans/orientation.md`, `runs/orientation/check.py`); the pieces are classical, and the reading was not searched
-for.
+share (R1758) are, and it is what R1759 has to match between two pairs. At the prime 2 it has nothing to hold, since
+there −1 = 1 and the exchange is a turn (§6a; R1782). Checked in fractions, the mirrored record in floats
+(`plans/orientation.md`, `runs/orientation/check.py`); the pieces are classical, and the reading was not searched for.
 
 **Where it was given** (R1771). By itself, nowhere. A read's orientation by itself is no fact: nothing a read or a
 record holds can tell it, so it was never given, as the thumb's length never was (§2). What is fixed is how orientations
@@ -1712,6 +1712,17 @@ divides (a, b) exactly when a and b are both odd, exactly when a² + b² is even
 (all 54,635 such relations with a, b below 300). At 2 the four exact points are three, 0, 1 and ∞, the nexus mirrored
 the nexus itself. Classical: 2 is the one prime that ramifies, 2 = −i(1 + i)²; the reading is the series'
 (`plans/prime-share.md`, `runs/prime-share/two-nexus.py`).
+
+*Why the orientation has nothing to hold at 2.* Because it is a sign, same or opposite, and at 2 the two signs are one,
+−1 = 1 (R1782). The exchange turns the sense round and relating keeps it (§5). At every odd prime below 200 the exchange
+is no relating, so turn and mirror stay two classes and the orientation survives as turn against mirror, positivity
+meaning nothing at a prime. At 2 the exchange is the horizon's quarter turn, (0, 1): every mirror is a turn, all six
+invertible 2 × 2 tables there have determinant 1, and on the shares at 2, 0, 1 and ∞, the exchange s to 1/s and the
+horizon s to −1/s are one map. A ring of places has a reversal that is a turn only when it has 1 or 2 places (every ring
+up to 200), so a ring of 2 places run backward is the same ring run on. This is the prime 2, not K = 2: a read with two
+slots has home marked, below the nexus or above, and the reverse read moves every share but the nexus to the other slot,
+so it still holds its orientation. Classical: in characteristic 2 a determinant's sign is trivial and a reflection is a
+rotation; the reading is the series' (`plans/prime-share.md`, `runs/prime-share/orientation-two.py`).
 
 *Euler's product for φ is the price list of passes.* The first pass at a prime p costs p − 1, each later pass at p
 costs p, a root of that degree, and passes at different primes multiply: at 2 the first pass is free and each later
