@@ -1,3 +1,5 @@
+*What the world gives two reads (23 Dec 2026, Tom: "work on what of the world two reads share"; "yes"; R1773).* `runs/orientation/shared.py` and `shared.txt` (three parts, about 6 s, `python3 -I`): laws the same in a mirror read the same reversed; D ≈ 1.9μ² for a lognormal at e^μ; two reads' wrong guesses by n·D alone, a coin toss at the nexus. In `papers/reads-and-writes.md` §5, "What the world gives two reads".
+
 *Part III reread (23 Dec 2026, Tom: "yes, read Part III").* `papers/reads-and-writes.md` §12 to §16 against the rulings to R1772: the part's opening, the disc's two relations (§13), the balls' letters (§14), which writes are kept and which are bookkeeping (§15), whose the totals are (§16); long passages split; no number changed.
 
 *A read in space (22 Dec 2026, Tom: "yes"; R1772).* `runs/space-read/check.py` and `check.txt` (four parts, about a second, `python3 -I`; needs sympy and numpy): the hemisphere's density is the Cauchy along every line across with the rest left free, its own middle at √3; the reads averaged round the ring are not it. In `papers/reads-and-writes.md` §10, "How this stands to §2".

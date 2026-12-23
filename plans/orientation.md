@@ -56,3 +56,22 @@ which hand is left with nothing in common but physics; the weak interaction (Lee
 neutrino helicity (Goldhaber, Grodzins and Sunyar 1958), where what the world fixes is a spin against a momentum, a
 relation between two directions.
 
+## What the world gives two reads (R1773)
+
+23 December 2026. Tom: "work on what of the world two reads share"; "yes". `runs/orientation/shared.py`, about 6 s, K = 8.
+
+1. A law with s as likely as 1/s gives slot weights that read the same reversed: the half-Cauchy (exactly), a
+   lognormal centred on the nexus and an uneven mix of a half-Cauchy and its mirror (to 1e-16). Such paint tells two
+   reads nothing at any length of record.
+2. D = KL(p ‖ p reversed) for a lognormal with median e^μ: 0.0048, 0.077, 0.478, 1.864 for μ = 0.05, 0.2, 0.5, 1;
+   D/μ² 1.93 near the nexus.
+3. Two reads, n draws each of their own, the law unknown to both, guessing same when the second's counts lie nearer
+   the first's than their reverse: wrong 0.52, 0.48, 0.47 at the nexus for n = 10, 100, 1,000 (the last from 400
+   trials, within noise of 0.5); elsewhere by n·D alone, 0.198 and 0.199 at n·D = 4.8 from μ = 0.05, n = 1,000 and
+   μ = 0.5, n = 10; 0.001 or fewer wrong from n·D of about 50.
+
+Reading: what tells two reads how they face is how the paint leans, the world's and the play's, never the stage's.
+Classical: Chernoff 1952 (error falling with n times a divergence). Not searched.
+
+Pointer only, not in the paper: the weak interaction (Lee and Yang 1956; Wu et al. 1957) is a law of the world not the
+same in a mirror, which is how the Ozma problem (Gardner 1964) is answered; even then up to matter and antimatter.

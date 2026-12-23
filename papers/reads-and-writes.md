@@ -1178,6 +1178,19 @@ side, as it does for size. The identity for a pair is classical (an oriented who
 plane). Checked exactly over the signed permutations, the reads in floats (`plans/orientation.md`,
 `runs/orientation/given.py`); the reading was not searched for.
 
+**What the world gives two reads** (R1773). A paint that is not the same in a mirror. One paint read by both tells same
+or opposite at once (above). Paints known only to follow one law tell it after enough draws, and neither read need know
+the law. A law the same as its mirror, the share s as likely as 1/s, gives slot weights that read the same reversed, and
+tells nothing however long the record: the stage's own weight is one (§2), and so is any paint balanced about the nexus,
+as a beam is at rest (§5a). A law that is not tells at a pace set by how far it stands from its mirror, D, the
+divergence of its slot weights from their reverse. For a lognormal paint with its median at e^μ, D is about 1.9μ² near
+the nexus, so a paint leaning a little tells slowly. Two reads with n draws each of their own, guessing same when the
+other's counts lie nearer their own than reversed, are wrong half the time at the nexus for every n, and elsewhere by
+n·D alone: 0.198 and 0.199 at n·D = 4.8, from two different paints, and one in a thousand or fewer from about 50. So
+what tells two reads how they face is how the paint leans, its median off the nexus or its shape uneven, and that is the
+world's, the play's, and never the stage's. Hypothesis testing's rate is classical (Chernoff 1952). Checked with K = 8,
+the reads by simulation (`plans/orientation.md`, `runs/orientation/shared.py`); the reading was not searched for.
+
 **The sky word, read by the closure.** CBU run 7's word for a direction is an example of the axis and the pair. It is
 a face by the sign of c, a ring by q = (a² + b²)/c² against rational edges, and a bearing by the quadrant and the bit
 cycle on b/a; within an octant it reads two shares and no more. The ring is the axis's share, open and even in its
@@ -3584,10 +3597,11 @@ Kant and Rovelli are echoes; Klein's programme is the form of the sort.
   the other party does the keeping, and in a pull too, apart from the time it takes to arrive; what does it in general
   is open (R1664, R1706), and what rests on it is provisional (R1713).
 - *What sets K for a thing* (R1659).
-- *What lies across a read*, and what of the world two reads have in common (§5, §7; R1739, R1744, R1770, R1771). A
-  read's orientation is made and changed by nothing in a cycle, and by itself is no fact; a pair's is given by the
-  members outside it, and two reads' by what of the world they share, which is not worked. Why a shape held whole has
-  the members it has is open; a read cannot tell how many there are (§2; R1732, R1764).
+- *What lies across a read*, and which laws of the world are not the same in a mirror (§5, §7; R1739, R1744, R1770,
+  R1771, R1773). A read's orientation is made and changed by nothing in a cycle, and by itself is no fact; a pair's is
+  given by the members outside it, and two reads' by a paint, or a law of paint, that is not the same in a mirror. Which
+  laws of the world are so is physics' question, and is not worked. Why a shape held whole has the members it has is
+  open; a read cannot tell how many there are (§2; R1732, R1764).
 - *Why a pair is the same pair with or without a third* (§2; R1742). For a pair by itself linear recombination, and so
   the Cauchy, follows from it or is put in.
 - *Whether the join is what connects.* Two conjectures: that it connects reads and writes, and that it connects the

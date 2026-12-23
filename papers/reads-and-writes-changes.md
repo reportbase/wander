@@ -480,3 +480,6 @@ kept in the world and which are bookkeeping about data (R1746), and points from 
 §16 gives the totals to the shape held whole (R1769) and B = A as a declared length (R1766). Things no longer read
 (R1679). Each section opens by naming what it holds, and the longest passages are opened into paragraphs. No number is
 changed.*
+*23 December 2026: R1773 recorded (Tom: "work on what of the world two reads share"; "yes"). §5 has "What the world
+gives two reads" after "Where it was given"; the Closing's open question now asks which laws of the world are not the
+same in a mirror.*

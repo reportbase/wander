@@ -1,0 +1,22 @@
+1. A law the same in a mirror (law of s = law of 1/s) gives slot weights that read the same reversed:
+   the stage (half-Cauchy)                              largest |p_j - p_(K-1-j)| = 0.0e+00
+   lognormal, centred on the nexus                      largest |p_j - p_(K-1-j)| = 1.1e-16
+   half-Cauchy and its mirror mixed, unevenly scaled    largest |p_j - p_(K-1-j)| = 5.6e-17
+   so two reads of such paint, however long the record, cannot tell same from opposite
+
+2. A law not the same in a mirror tells it; how far it stands from its mirror, D = KL(p || p reversed), in nats:
+   lognormal, median e^0.05 : D = 0.00482   D/mu^2 = 1.927
+   lognormal, median e^0.2  : D = 0.07699   D/mu^2 = 1.925
+   lognormal, median e^0.5  : D = 0.47795   D/mu^2 = 1.912
+   lognormal, median e^1.0  : D = 1.86431   D/mu^2 = 1.864
+   near the nexus D grows as the square of how far the paint's median stands from it
+
+3. Two reads, each n draws of its own from the same law, the law unknown to both. Guess "same" when the second
+   read's counts lie nearer the first's than their reverse does; the share of wrong guesses, 2,000 trials each:
+   median    n = 10      n = 100     n = 1000      n·D at n = 100
+   e^0.0    0.521       0.481       0.470          –
+   e^0.05   0.488       0.452       0.198          0.48
+   e^0.2    0.441       0.116       0.000          7.70
+   e^0.5    0.199       0.001       0.000         47.80
+   e^1.0    0.018       0.000       0.000        186.43
+   centred on the nexus the guess stays a coin toss at every n; elsewhere it falls once n·D is past about one
