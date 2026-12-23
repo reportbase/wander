@@ -1,0 +1,30 @@
+1. On the line no read tells the sign
+   368 relations: the ring place of (a, b), (-a, -b) and the quarter turn of (a, b) is one: True
+   their slot of K, K = 2..16: the same: True
+   relating: the place of z w is the same whichever sign each has (3,000 pairs): True
+   a record of 8 relatings, each step's sign at random: the places read are the same (500 records): True
+   so the sign, like every whole quarter turn, is folded away on the read's ring (the circle folded by the
+   quarter turn, R1735); the sign is two quarter turns
+
+2. The crossings of the join tell it, if each step turns less than a quarter
+   2000 records: the relation is its ring place turned on by the crossings counted; the sign is whether
+   crossings mod 4 is 2 or 3: True
+   (3, 4) related with itself n times:
+     n = 1: (3, 4), crossings 0, sign +; n = 2: (-7, 24), crossings 1, sign +; n = 3: (-117, 44), crossings 1, sign +
+     n = 4: (-527, -336), crossings 2, sign -; n = 5: (-237, -3116), crossings 2, sign -; n = 6: (11753, -10296), crossings 3, sign -
+   with a step of a quarter turn or more the count is lost: one step of (1, 1) and one of its quarter turn (-1, 1)
+   leave the same place, 1 and 1, with 0 and 1 quarter turns passed, and no place
+   read between to tell them apart
+
+3. At three parties no read of the directions tells it
+   2400 relations: the directions' turn of q and of -q is one: True
+   a half turn about a leg, twice : directions home True, relation -1 times a length
+   the same, four times           : directions home True, relation +1 times a length
+   the renaming, three times      : directions home True, relation -1 times a length
+   the renaming, six times        : directions home True, relation +1 times a length
+
+4. A record of the directions tells it, if each step turns them less than a half turn
+   1,000 records of up to 10 steps, each less than a half turn: the sign read back from the directions alone,
+   each step taken the near way, is the relation's: True
+   with half turns allowed it is lost: (0; 1, 0, 0) twice and (0; 1, 0, 0) then (0; -1, 0, 0) turn the directions
+   alike at every step (True) and end at (-1, 0, 0, 0) and (1, 0, 0, 0)
