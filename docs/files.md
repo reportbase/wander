@@ -1,4 +1,4 @@
-*What a record cannot tell (23 Dec 2026, Tom: "Gather the list").* `plans/untold.md`, `runs/untold/check.py` (under a second): seven numbers and a bit in space, four and a bit in the plane, are of the whole and told by no record; the rest is told by more reads or kept as the record's key. A passage in *Reads and Writes* §11; not ruled.
+*What a record cannot tell (23 Dec 2026, Tom: "Gather the list").* `plans/untold.md`, `runs/untold/check.py` (under a second): seven numbers and a bit in space, four and a bit in the plane, are of the whole and told by no record; the rest is told by more reads or kept as the record's key. A passage in *Reads and Writes* §11; ruled as R1784 (Tom: "Yes").
 
 *Why the orientation has nothing to hold at 2 (23 Dec 2026, Tom: "work on why the orientation has nothing to hold at 2"; "yes"; R1782).* `runs/prime-share/orientation-two.py` and `orientation-two.txt` (five parts, about 2 s, `python3 -I`): −1 = 1 only at 2; the exchange is a relating only at 2; every invertible table at 2 has det 1; a ring's reversal is a turn only for 1 or 2 places; a two-slot read still shows its orientation. In `papers/reads-and-writes.md` §6a.
 

@@ -523,3 +523,6 @@ and not ruled (`plans/place-across.md`).*
 seven numbers and a bit in space, four and a bit in the plane, and that count is complete; the rest is told by more
 reads or kept as the record's key. Offered and not ruled (`plans/untold.md`). Triggs et al. 2000 added to the
 references.*
+*23 December 2026: R1784 recorded (Tom: "Yes"). §11's "What no record tells" states it as ruled, with its limit, that
+more reads tell how things stand only as finely as their slots go and only of the same things; the open question says
+which of the seven numbers and a bit the dual vantage declares.*

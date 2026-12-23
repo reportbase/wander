@@ -10371,6 +10371,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   quarter roll every act gives the narrower way 0.491, the most of the fixed rolls tried (simulated). Not known:
   what sets the place across for a thing in the world. Classical pieces, the reading not searched
   (`plans/place-across.md`). Refines R1780, R1739, R1771. No new number (R1698).
+- **R1784** (23 Dec 2026; Tom: "Gather the list"; then, of the wording Claude offered, "Yes"). The wording: "What no
+  record can tell, however many reads are kept, is of the whole: where it stands, which way it is turned, how large
+  it is, and which of a mirror's two it is, seven numbers and a bit in space. How things stand to each other is told
+  by more reads. A record says neither without its key, which is kept with it: K, the rule for the place across, and
+  which thing is which." It gathers R1635, R1771, R1764 and R1783, which are of different kinds, and adds where the
+  whole stands and which way it is turned. The first kind is complete, for places: two vantages in space reading the
+  same five things or more leave exactly seven numbers free, and more of either leave the same seven; in the plane
+  three vantages leave four and a bit (counted by rank at places drawn at random; classical, Triggs et al. 2000).
+  The rest is not shown complete. Limits: more reads tell only as finely as their slots go, and only where they are
+  of the same things (R1771). What the thing is, how much there is, a strength by itself and how long the acts took
+  are no record's to tell (R1705, R1675, R1709, R1698). Not ruled: whether the dual vantage, which declares the
+  length (R1766), declares the bit, the place or the turn. The sorting not searched (`plans/untold.md`). Refines
+  R1771, R1783, R1764, R1635. No new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
