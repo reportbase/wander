@@ -13231,6 +13231,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1802 recorded** (23 Dec 2026): K's two routes check consistency and do not predict; where they agree the tie is physics' law, where their constants differ it is a criterion. CLAUDE.md, `plans/which-k.md`, *Reads and Writes* §4 "What K's routes give", `runs/which-k/criteria.py`, `docs/files.md`, the changes file.
 - **R1803 recorded** (23 Dec 2026): any K works and a relation has no size; the smallest a relation space has is a slot, a count, and a minimum size is physics' amount. CLAUDE.md, *Reads and Writes* §4 "Any K, and no size", `plans/which-k.md`, `docs/files.md`, the changes file.
 - **R1804 recorded** (23 Dec 2026): J, the read's distortion, 0 only in the limit and never noticed by the read; the edges exact at every K; two distortions, the read's by K and the count's by N; m·J in an aggregate and K growing at least as √n for aggregates to hold. CLAUDE.md, *Reads and Writes* §4 "J, the read's distortion" (three paragraphs) and five references (Bennett 1948, Farias and Brossier 2013, Gray and Neuhoff 1998, Schrödinger 1944, Widrow 1956), `plans/which-k.md`, `runs/which-k/aggregate.py`, `two-toolbars.html` (PR 1784), `docs/files.md`, the changes file.
+- **Stock-take 4** (23 Dec 2026; Tom: "Stock take"; `plans/stock-take-4-dec-2026.md`; no new rule). What R1699 to R1804
+  gained after R1698: nothing offered as evidence for the cycle; the premises fewer and named (R1719, R1761, R1742); the
+  read alone and its mechanism; the limits catalogued; candidate assemblies (R1716, R1775, R1756, R1804). Costs named:
+  the pace, the renames, Part I's weight, 20 references not opened, no page of assembly claims. Recommended: read Part I
+  through, then a page of the assembly claims.
 - **Sharing K** (23 Dec 2026; Tom: "yes, work on sharing K"): `plans/sharing-k.md`, `runs/sharing-k/`. One read's K
   slots, the third share free, are K even wedges round the axis and hold the whole. K₁ × K₁ slots for two reads in
   one act lose 0.0817 bits at 2 × 2, tending to (ln 8π − 3)/ln 2 = 0.3234. One read an act with the handover between

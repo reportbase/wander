@@ -944,6 +944,13 @@ before 2019 is read. Set `SWN_CACHE` for where the year files go.
 **SWN run 1** (19 Dec 2026; Tom: "yes"). `runs/swn/swn1.py` → `run1.txt` (`run1-first.txt` the first output, with an unstated
 check folded into P1); nothing killed; runs file §84, record in `plans/swn-plan.md`.
 
+**`plans/stock-take-4-dec-2026.md`** (23 Dec 2026; Tom: "Stock take", of two options Claude offered). The fourth
+stock-take: what the 106 rulings after R1698 (R1699 to R1804) gained, sorted as the third was. Nothing offered as
+evidence for the cycle, R1698 kept; the premises fewer and named; the limits catalogued; candidate assemblies not found
+in searches. Costs: the pace (corrections within hours), the renames, Part I's weight (§6a about 340 lines), 20
+references not opened, no single page of assembly claims. Next steps offered, Tom's choice: read Part I through, then
+one page of the assembly claims. No new rule.
+
 **`plans/stock-take-3-dec-2026.md`** (19 Dec 2026; Tom: "are we making progress on the read write hypothesis", then "yes").
 The third stock-take: every claim of the read–write hypothesis sorted by what could show it false (identities,
 reproductions, measured kills, claims the classical account does not make), from the runs file §73 to §84 and SPN. Its
