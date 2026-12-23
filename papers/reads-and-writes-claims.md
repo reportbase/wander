@@ -96,7 +96,7 @@ C16 by section, then CL for the Closing.
 | ID | Claim | Kind | Check or source | Searched | Rulings | Where |
 | --- | --- | --- | --- | --- | --- | --- |
 | C0.1 | The thesis is reproduction: known results, the dual vantage's, reached by the single vantage's route. | reading | | | R1598 | Opening "What is claimed" |
-| C0.2 | Part I commits to no number the classical account lacks, and predicts nothing of its own. It would predict once its tick is tied to something it names, or a thing's K is named before its data. | limit | | | R1698, R1802 | Opening "Where it stands" |
+| C0.2 | Part I commits to no number the classical account lacks, and predicts nothing of its own. It would predict once its tick is tied to something it names, or a thing's K is named before its data by two routes physics does not already tie. | limit | | | R1698, R1802, R1805 | Opening "Where it stands" |
 | C0.3 | The assembly (one definition from which one structure follows for every pair) and the derivation (the Cauchy from composition, beginning from the single vantage and no whole) were not found stated. | reading | `plans/assembly-claims.md` | thin | R1699, R1716 | Opening "What is claimed" |
 
 ### §1. Relation a and relation b
@@ -159,7 +159,7 @@ C16 by section, then CL for the Closing.
 | C4.4 | A write of K slots is log₂ K reads put together, by the pivot moved (parallax) or the paint moved (the handover), the same write bit for bit. | exact | BYS run 1 | | R1664 | §4 "Reads are synthesized into writes" |
 | C4.5 | Parallax compares pointers and follows none: a place in thumbs from two rings a link apart. | classical | triangulation | | R1708 | §4 "Parallax compares pointers" |
 | C4.6 | A strength is told only against another, by which way two tip; the record read back is B/(A + B). | classical | the lever | | R1709 | §4 "Strengths are told against each other" |
-| C4.7 | Nothing in the premises or the primes picks K: what the stage says of K runs one way; the slot is told by signs at every K (65,985 slots, none unlike the angle's). | exact | `runs/which-k/check.py` | | R1796 | §4 "Which K a read uses" |
+| C4.7 | Nothing in the premises or the primes picks K: what the stage says of K runs one way; the slot is told by signs at every K (65,985 slots, none unlike the angle's). A K named before its data predicts only where its two routes are not already tied by physics. | exact | `runs/which-k/check.py` | | R1796, R1805 | §4 "Which K a read uses" |
 | C4.8 | Relation space says nothing of whether K is small or large; where K falls for a thing is physics'. | reading | | | R1801 | §4 "Where physics steps in" |
 | C4.9 | K's routes check consistency and give no number: for n parts K is 2.0664√n by entropy, π√n a standard deviation apart, 1.6468√n by a 75% choice, the difference a criterion. | exact | `runs/which-k/criteria.py` | | R1802 | §4 "What K's routes give" |
 | C4.10 | Any whole K of 2 or more holds the whole; a relation has no size, so a minimum size means nothing there. | reading | | | R1803 | §4 "Any K, and no size" |
@@ -407,7 +407,7 @@ C16 by section, then CL for the Closing.
 | C16.6 | The read wins only where the carried route declares what it cannot check, the sample is contaminated, or the arithmetic is the question; elsewhere the carried route matched or won. | measured | SPX; GCP; HMD; KNV; CCV; DSV; EXM; OCB | | | §16 "Where the read wins, measured, and only there" |
 | C16.7 | What sets K for a thing stays a reading (shot noise and a cavity's finesse reproduced; the routes parted on the measured cavity); where two routes agree they check consistency and give no number. | reading | KMS; FPK | | R1659, R1695, R1802 | §16 "What stays a reading" |
 | C16.8 | The reproductions show consistency with known physics, not work the dual vantage does not do; what would persuade has not been found. | limit | | | R918 | §16 "How much the reproductions persuade" |
-| C16.9 | Every claim of the cycle tested is an identity, a reproduction or a simple model bettered; the cycle predicts nothing of its own, and ACT's K ≈ 4.807·N is the classical account's too. | limit | `plans/stock-take-3-dec-2026.md` | | R1698, R1788 | §16 "The cycle's own claims" |
+| C16.9 | Every claim of the cycle tested is an identity, a reproduction or a simple model bettered; the cycle predicts nothing of its own, and ACT's K ≈ 4.807·N, named ahead, is the classical account's too, so naming a K ahead is not enough. | limit | `plans/stock-take-3-dec-2026.md` | | R1698, R1788, R1805 | §16 "The cycle's own claims" |
 
 ### Closing
 
@@ -417,4 +417,4 @@ C16 by section, then CL for the Closing.
 | CL.2 | One physical prediction is registered, Ω_m = 1/π, its derivation not accepted: 0.4σ from Planck, 2.4σ below DESI DR2, to be killed if more than 3σ off on DESI's five-year data. | open | physics §12.2 | | | Closing "One prediction, and small results" |
 | CL.3 | Small results not found in print: ACT, PRX, GRS, ORB, each from one snippet-depth search, and the Cauchy as the only law unchanged by tangent addition of one fixed rational slope other than 0 and ±1 (four searches). | exact | ACT; PRX; GRS; ORB | one search | | Closing "One prediction, and small results" |
 | CL.4 | The assembly was not found stated for the π-free path, the thumb as a synthesis bridge, and K against the Cauchy. | reading | | not recorded | | Closing "Searched for" |
-| CL.5 | The open questions, of relation space, the read and the write first, then those the runs left. | open | | | R1659, R1698, R1713, R1783 | Closing "Open questions" |
+| CL.5 | The open questions, of relation space, the read and the write first, then those the runs left. | open | | | R1659, R1698, R1713, R1783, R1805 | Closing "Open questions" |

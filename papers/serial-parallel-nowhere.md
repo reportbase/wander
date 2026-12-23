@@ -10553,6 +10553,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   information under quantization, Farias and Brossier 2013; resolution growing as √m in aggregation, not found), say
   "the assembly was not found in repeated searches", never "new"; references not opened; no new number (R1698). Refines
   R1803, R1802, R1801, R1659, R1795. No new number (R1698).
+- **R1805** (23 Dec 2026; Tom: "Rule on the K-prediction wording", the second item left for Tom from the Part I
+  read-through; of the wording offered, "yes"). The wording: "A K named before its data is a prediction of the series'
+  own only when two routes meet it that physics does not already tie, and whose tie hangs on no criterion. Named by one
+  route, or by routes physics ties, it is physics' number, which the stage checks for consistency. ACT's K ≈ 4.807·N is
+  the case: worked out ahead, and the classical account's too. None is known, so R1698 stands." Five passages had said a
+  K named before its data was the prediction R1698 asks for, without R1802's condition: the Opening's "Where it stands",
+  §4's "Which K a read uses" (R1796) and "K is the connection to physics" (R1659), §16's "The cycle's own claims" and
+  the Closing's "What sets K for a thing". The check is the paper's own: §16 names ACT's K as worked out ahead from the
+  classical pull and not the cycle's, so naming ahead alone is not enough. A wording; no new check. Refines R1659, R1698
+  and R1796 by R1802. No new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -13231,6 +13241,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1802 recorded** (23 Dec 2026): K's two routes check consistency and do not predict; where they agree the tie is physics' law, where their constants differ it is a criterion. CLAUDE.md, `plans/which-k.md`, *Reads and Writes* §4 "What K's routes give", `runs/which-k/criteria.py`, `docs/files.md`, the changes file.
 - **R1803 recorded** (23 Dec 2026): any K works and a relation has no size; the smallest a relation space has is a slot, a count, and a minimum size is physics' amount. CLAUDE.md, *Reads and Writes* §4 "Any K, and no size", `plans/which-k.md`, `docs/files.md`, the changes file.
 - **R1804 recorded** (23 Dec 2026): J, the read's distortion, 0 only in the limit and never noticed by the read; the edges exact at every K; two distortions, the read's by K and the count's by N; m·J in an aggregate and K growing at least as √n for aggregates to hold. CLAUDE.md, *Reads and Writes* §4 "J, the read's distortion" (three paragraphs) and five references (Bennett 1948, Farias and Brossier 2013, Gray and Neuhoff 1998, Schrödinger 1944, Widrow 1956), `plans/which-k.md`, `runs/which-k/aggregate.py`, `two-toolbars.html` (PR 1784), `docs/files.md`, the changes file.
+- **R1805 recorded** (23 Dec 2026): a K named before its data predicts only by two routes physics does not already tie,
+  whose tie hangs on no criterion; ACT's K, named ahead and the classical account's too, is the case. CLAUDE.md (a new
+  rule, and the R1698 and R1796 lines), *Reads and Writes* Opening "Where it stands", §4 "Which K a read uses" and "K is
+  the connection to physics", §16 "The cycle's own claims", the Closing's "What sets K for a thing", claims C0.2, C4.7,
+  C16.9 and CL.5, the state page (item 2 of Left for Tom settled and removed, the rest renumbered), `docs/files.md`, the
+  changes file.
 - **Stock-take 4** (23 Dec 2026; Tom: "Stock take"; `plans/stock-take-4-dec-2026.md`; no new rule). What R1699 to R1804
   gained after R1698: nothing offered as evidence for the cycle; the premises fewer and named (R1719, R1761, R1742); the
   read alone and its mechanism; the limits catalogued; candidate assemblies (R1716, R1775, R1756, R1804). Costs named:

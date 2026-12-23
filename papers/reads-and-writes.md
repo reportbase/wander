@@ -98,11 +98,11 @@ in as well, partly true by definition, and it sets the thumb at 1 (§2; R1761). 
 was found stated, on a thin search. A result is called new only when its prediction was written first and a search did
 not find it; none is claimed in Part I.
 
-**Where it stands.** Where a claim was checked, the run is named; where it is a reading, it is called one (R1530).
-Every claim of the cycle checked so far is an identity of its construction, a reproduction, or a simple model that a
+**Where it stands.** Where a claim was checked, the run is named; where it is a reading, it is called one (R1530). Every
+claim of the cycle checked so far is an identity of its construction, a reproduction, or a simple model that a
 laboratory's own theory betters. So it stands as a complete π-free reformulation, adequate wherever it has been taken,
-that as stated predicts nothing of its own. It would predict something once its tick is tied to something it names, or
-a thing's K is named before its data (§4, §5, §16; R1698).
+that as stated predicts nothing of its own. It would predict something once its tick is tied to something it names, or a
+thing's K is named before its data by two routes physics does not already tie (§4, §5, §16; R1698, R1802, R1805).
 
 ---
 
@@ -932,9 +932,9 @@ share is in costs no root at any K: the slot is the crossings in K steps (§5, "
 relation with itself K times and read the quarter turns passed off the signs of its two parts, as the handover's signs
 tell it at K = 2ⁿ; the whole numbers only grow longer, to 195 digits at K = 120 for parts up to 30 (65,985 slots, K = 2
 to 120, none unlike the angle's). So which K is the thing's, told only where two routes agree ("K is the connection to
-physics", below; R1659), and a K named before its data is the prediction R1698 asks for. This is classical (Lehmer 1933;
-Niven 1956; a refined partition never loses entropy, Cover and Thomas 2006); the reading is the series'
-(`runs/which-k/check.py`).
+physics", below; R1659), and a K named before its data is the prediction R1698 asks for only where its two routes are
+not already tied by physics (below; R1802, R1805). This is classical (Lehmer 1933; Niven 1956; a refined partition never
+loses entropy, Cover and Thomas 2006); the reading is the series' (`runs/which-k/check.py`).
 
 **Where physics steps in** (R1801). K is where the relation space, continuous, meets a count, discrete, and it is that
 at every K. Relation space has no size and calculates nothing, so it says nothing of whether K is small or large: the
@@ -950,8 +950,9 @@ ones), its nexus step (π/K) or its reach ((2K/π)²), step and reach tied (rang
 disagreement shows where the stage stops. What they measure is the K set for that thing, not a fixed property, and what
 sets it, parts or mass, stays open (R1659). No thing's K has yet been named before its data: the two routes tried
 reproduced the play's own physics (shot noise, KMS) or parted on the apparatus (a wedge cavity, FPK), so K is inferred
-by logic for now. A K named in advance and met by two routes is one of the two ways the cycle could predict a number
-the classical account does not (R1698).
+by logic for now. A K named in advance and met by two routes that physics does not already tie, and whose tie hangs on
+no criterion, is one of the two ways the cycle could predict a number the classical account does not (R1698, R1802,
+R1805); none is known.
 
 **What K's routes give** (R1802). No number of the series' own. Geometry names no K (above, R1801), so each route takes
 it from physics, and where two routes agree on a thing the law tying them is physics' own: K from a bin's photons was
@@ -4047,7 +4048,8 @@ predicts nothing of its own. Two numbers named elsewhere are not the cycle's: AC
 ahead from the classical pull of a row of masses, so the classical account gives it too, and Ω_m = 1/π is a registered
 prediction whose derivation is not accepted (the closing).
 
-It becomes testable when the tick is tied to something it names or a thing's K is named before its data; until then no
+It becomes testable when the tick is tied to something it names, or a thing's K is named before its data by two routes
+physics does not already tie (R1802, R1805); ACT's K, named ahead, shows that naming ahead is not enough. Until then no
 run is planned on it.
 
 ---
@@ -4100,10 +4102,10 @@ Kant and Rovelli are echoes; Klein's programme is the form of the sort.
   to arrive; where a record is kept in part it is kept between the two that met (R1750). What does it in general is
   open (R1664, R1706), and so is how one answer comes to be left when a record is read (§15); what rests on it is
   provisional (R1713).
-- *What sets K for a thing* (R1659), *and what would set a tick* (§15; R1698). Until one of them is named, the cycle
-  predicts nothing of its own. The second is two questions (§11; R1788). What makes acts even is a part that comes
-  back, or many meetings counted, and nothing in a cycle; what would be that part is not known, nor how long each act
-  is.
+- *What sets K for a thing* (R1659), *and what would set a tick* (§15; R1698). Until one of them is named, by routes
+  physics does not already tie for K (R1802, R1805), the cycle predicts nothing of its own. The second is two questions
+  (§11; R1788). What makes acts even is a part that comes back, or many meetings counted, and nothing in a cycle; what
+  would be that part is not known, nor how long each act is.
 - *What sets which place lies across* from one act to the next, for a thing in the world. It is in neither the
   relation space nor the record (§10; R1739, R1783).
 - *Which laws of the world are not the same in a mirror.* Two reads are told how they face by a paint, or a law of
