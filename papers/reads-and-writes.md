@@ -523,8 +523,8 @@ are still facings inside a package, so *the members inside always count*: a agai
 middle at 1.73, each of the three is the greatest a third of the time, and joined whole they are the round sphere
 however they were packaged. Whole against whole narrows about the nexus as the packages grow, half of all shares from
 0.58 to 1.73 for two against two and from 0.92 to 1.09 for sixty-four against sixty-four; large things told so look
-settled against each other, which is averaging. Packaging adds, n − 1 relations of two for n members; reads taken one
-inside another multiply, and there the primes split them (§6a, R1795).
+settled against each other, which is averaging. So packaging adds; reads taken one inside another multiply, and there
+the primes split them (§6a, R1795).
 
 *A package that counts as one* is made so from outside relation space, and a read does it, all that lies across from its
 home standing as one. The thumb between packages is then 1, whole stands to whole as a stands to b, and the Cauchy is
@@ -910,12 +910,13 @@ K, the share of the whole held sinc²(π/2K) (§3, "What K slots hold of the who
 pick one: the bits it leaves in the kept slot never fall from K to a multiple of K (five paints, from the stage's own to
 a lognormal far from the nexus, K to 128); between K and K + 1, whose slots do not nest, they can dip. The primes price
 K, and the price is not the read's. Naming the edges as shares costs φ(K), free only at 2 (§6a). Telling which slot a
-share is in costs no root at any K: relate the relation with itself K times, and the quarter turns passed, read off the
-signs of its two parts, are the slot, as the handover's signs tell it at K = 2ⁿ (§5); the whole numbers only grow
-longer, to 195 digits at K = 120 for parts up to 30 (65,985 slots, K = 2 to 120, none unlike the angle's). So which K is
-the thing's, told only where two routes agree ("K is the connection to physics", below; R1659), and a K named before its
-data is the prediction R1698 asks for. This is classical (Lehmer 1933; Niven 1956; a refined partition never loses
-entropy, Cover and Thomas 2006); the reading is the series' (`runs/which-k/check.py`).
+share is in costs no root at any K: the slot is the crossings in K steps (§5, "What crosses the join"): relate the
+relation with itself K times and read the quarter turns passed off the signs of its two parts, as the handover's signs
+tell it at K = 2ⁿ; the whole numbers only grow longer, to 195 digits at K = 120 for parts up to 30 (65,985 slots, K = 2
+to 120, none unlike the angle's). So which K is the thing's, told only where two routes agree ("K is the connection to
+physics", below; R1659), and a K named before its data is the prediction R1698 asks for. This is classical (Lehmer 1933;
+Niven 1956; a refined partition never loses entropy, Cover and Thomas 2006); the reading is the series'
+(`runs/which-k/check.py`).
 
 **K is the connection to physics.** Because K is unitless and named by both sides, it is what can be measured across
 them: only when routes sharing no premise agree on one thing's K, from its parts (about √(πen/2) for n independent
@@ -1305,9 +1306,10 @@ and composing as they compose. So three alone has a nexus the premises give (abo
 from four on the turns are not relations (the directions of four compose, above, their turns do not), and at seven the
 renaming is no relation. As two alone keeps the stage under the handover (above), three alone has the nexus as a turn.
 Three renamings bring every leg home and the relation turned round (above), as a full round about a leg does: the sign
-by which (a, b) and (−a, −b) are one share on the line (§5), kept by a turn and not seen by a read. This says why three
-in the series, not why space has three dimensions. Classical: the turns of three as quadruples (Rodrigues 1840; Hamilton
-1843), the composing sizes (Hurwitz 1898); the reading is the series' (`runs/pair-three-parties/why-three.py`).
+by which (a, b) and (−a, −b) are one share on the line (§5), kept by a turn and not seen by a read (below, R1798). This
+says why three in the series, not why space has three dimensions. Classical: the turns of three as quadruples (Rodrigues
+1840; Hamilton 1843), the composing sizes (Hurwitz 1898); the reading is the series'
+(`runs/pair-three-parties/why-three.py`).
 
 **How a prime splits at three parties** (R1797). Every prime splits there. Up to a turn of length 1 taken after it, each
 odd prime p is a length in p + 1 ways (all below 50, out of its 24(p + 1) turns, above), and 2 in one way, which holds
@@ -1321,8 +1323,8 @@ is a turn of the three-party directions in whole numbers over p, keeping length 
 only at the primes 4k + 1. That a read tells such a turn apart is not shown. A length factors one way once the order of
 its primes is chosen, and the other order gives other factors: (1; 1, 1, 0)(1; 2, 0, 0) = (−1; 3, 1, −2) is (−3/2; −1/2,
 1/2, −1/2) then (1/2; −3/2, 1/2, 3/2) with 3 first, and (−2; 0, 0, 1) then (0; −1, −1, 1) with 5 first (seven orders
-checked, from 3·5 to 13·5, each one way). That is R1795's in order, at three parties; a whole number is not one way,
-every way of 3 dividing 3 itself. Classical: the primes of the three-party relations and their factoring in order
+checked, from 3·5 to 13·5, each one way). That is §6a's in order (R1795), at three parties; a whole number is not one
+way, every way of 3 dividing 3 itself. Classical: the primes of the three-party relations and their factoring in order
 (Hurwitz 1919; Conway and Smith 2003, cited from memory); the reading is the series'
 (`runs/pair-three-parties/primes.py`).
 
@@ -1832,18 +1834,19 @@ ring as the fruit would be.
 of two and a ring of three turned together, so which K split is the rings' own.
 
 *Packaging adds and the cycle multiplies* (R1795). Members packaged as one member of another add: m members in a package
-that is one of n make m + n − 1, and n − 1 relations of two however they are packaged, so the primes have nothing to say
-of it. Reads taken one inside another multiply. A read of K₁ slots whose kept slot is laid out as a whole, which is the
-relation related with itself K₁ times, then read in K₂ slots, is a read of K₁K₂ slots, for any factoring, and the order
-goes into the record as digits: (7, 5) is in slot 2 of 6, recorded (0, 2) read two then three and (1, 0) read three then
-two. The same read is had in no order exactly when the parts share no factor: K₁ slots of the relation related with
-itself K₂ times, and K₂ slots of it related K₁ times, each give the slot's remainder, and together the slot, one way.
-The finest split in no order is into K's prime powers, one way; a prime power can be had only in order, so a byte is
-eight reads of two, each of the next fold. The cost of laying the edges exactly splits the same way, φ(K) the product of
-its prime powers' costs. A read is still one act (R1780): in no order means across acts taken in any order, never at
-once. Checked exactly in pairs, the slot counted as the quarter turns passed while the relation is related with itself K
-times, with no angle: 400 relations, K = 2 to 60, every factoring (`runs/prime-share/packaging.py`). This is classical
-(the Chinese remainder theorem; Gauss 1801); the reading is the series'.
+that is one of n make m + n − 1, and n − 1 relations of two however they are packaged (§2), so the primes have nothing
+to say of it. Reads taken one inside another multiply. A read of K₁ slots whose kept slot is laid out as a whole, which
+is the relation related with itself K₁ times, then read in K₂ slots, is a read of K₁K₂ slots, for any factoring, and the
+order goes into the record as digits: (7, 5) is in slot 2 of 6, recorded (0, 2) read two then three and (1, 0) read
+three then two. The same read is had in no order exactly when the parts share no factor, as a browse of six is browses
+of two and three turned together (above): K₁ slots of the relation related with itself K₂ times, and K₂ slots of it
+related K₁ times, each give the slot's remainder, and together the slot, one way. The finest split in no order is into
+K's prime powers, one way; a prime power can be had only in order, so a byte is eight reads of two, each of the next
+fold. The cost of laying the edges exactly splits the same way, φ(K) the product of its prime powers' costs. A read is
+still one act (R1780): in no order means across acts taken in any order, never at once. Checked exactly in pairs, the
+slot counted as crossings (§5, "What crosses the join"), with no angle: 400 relations, K = 2 to 60, every factoring
+(`runs/prime-share/packaging.py`). This is classical (the Chinese remainder theorem; Gauss 1801); the reading is the
+series'.
 
 *A prime needs no number either.* On a row it is a place no shorter ring lands on (§5, "The tie"; R1715). By itself it
 is a ring of places on which every turning other than none takes one place through every place, so fruit of several

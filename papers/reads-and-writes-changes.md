@@ -596,3 +596,7 @@ directions over p; a length factors one way once the order of its primes is chos
 a relation is the record's, two crossings of the join on the line, told at three parties by a record of the directions
 in steps under a half turn, never by where a relation is. §5's "What crosses the join" points to it. No number is
 changed.*
+
+*23 December 2026: R1795 to R1798 read through (Tom: "Read it through"). The slot as crossings is pointed to in §5 from
+R1795 and R1796, not restated; R1795 is tied to "A browse of K" and to §2; Part I's pointer loses a repeat; R1794 points
+on to R1798; R1797 names §6a for R1795. No number is changed.*
