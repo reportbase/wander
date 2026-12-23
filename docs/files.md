@@ -944,6 +944,14 @@ before 2019 is read. Set `SWN_CACHE` for where the year files go.
 **SWN run 1** (19 Dec 2026; Tom: "yes"). `runs/swn/swn1.py` → `run1.txt` (`run1-first.txt` the first output, with an unstated
 check folded into P1); nothing killed; runs file §84, record in `plans/swn-plan.md`.
 
+**`plans/assembly-claims.md`** (23 Dec 2026; Tom: "1 than 2", stock-take 4's second recommendation). What the series
+claims as its own, on one page: six main assemblies (the frame, the K and N relation spaces, the chain from the single
+vantage, the mechanism, the prime share, J), twenty wordings and five small results, each with its classical pieces and
+the search behind it, in the paper's own words for depth (not searched, one search, a thin search, repeated searches).
+None is a result (R1698); only J has had repeated searches; seven wordings were not searched. Options offered, Tom's
+choice: search the chain and the mechanism more deeply, give the K and N separation a search, settle one set of words
+and keep new "not found" claims here. No new rule.
+
 **`plans/stock-take-4-dec-2026.md`** (23 Dec 2026; Tom: "Stock take", of two options Claude offered). The fourth
 stock-take: what the 106 rulings after R1698 (R1699 to R1804) gained, sorted as the third was. Nothing offered as
 evidence for the cycle, R1698 kept; the premises fewer and named; the limits catalogued; candidate assemblies not found
