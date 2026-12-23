@@ -1,3 +1,5 @@
+*Any K, and no size (23 Dec 2026, Tom: "any k would work"; "a relation has no size. so a miniminum size is meaningless"; "Add and record"; R1803).* *Reads and Writes* §4 "Any K, and no size" and `plans/which-k.md`: any K works, a relation has no size, the smallest a relation space has is a slot, a count; a minimum size is an amount physics inserts. A reading, no new check.
+
 *What K's routes give (23 Dec 2026, Tom: "Test K two routes"; "Add and record"; R1802).* `runs/which-k/criteria.py` and `criteria.txt`, exact, under a second: K for n parts under three criteria, 2.07√n by entropy, 3.14√n a standard deviation apart, 1.65√n by a 75% choice. *Reads and Writes* §4 "What K's routes give"; `plans/which-k.md`. K's routes check consistency and do not predict.
 
 *Where physics steps in (23 Dec 2026, Tom: "that's where physics steps in"; "Add and record"; R1801).* `papers/reads-and-writes.md` §4, after "Which K a read uses", and `plans/which-k.md`: relation space has no size and calculates nothing, so it says nothing of whether K is small or large; where K falls for a thing is physics', by how many parts it has. A reading, no check.

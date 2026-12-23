@@ -53,3 +53,18 @@ textbook optics, closed 17 Dec).
 The reading: geometry names no K (R1801), so both routes take K from physics, and their tie is physics' law; K's
 routes check consistency and do not predict. A number of the series' own needs a tie physics lacks and that hangs on
 no criterion. None is known; no K run is planned until one is named (R1698).
+
+## Any K, and no size (R1803)
+
+23 December 2026. Tom: "here's the thing, any k would work"; "this is a mechanism, the realtions must be inserted
+from physics, maybe something about the relations can be learned"; "here is the thing, a relation has no size. so a
+miniminum size is meaningless"; "Add and record".
+
+Any K works (R1796's run, R1630), so which K is the wrong question. A relation has no size, so nothing in it is small
+or large; the smallest a relation space has is a slot, a count. A minimum size is an amount physics inserts. What the
+mechanism can learn from a relation physics inserts is unit-free only: its share, its nexus, how it stands to another
+relation, and its orientation where the paint leans; the pairs that fit keep a² + b² and are all h and v (R1693).
+Kept out of the paper: ħ and the Planck length as physics' amounts. A reading, no new check.
+
+Open, if wanted: physics' own unit-free numbers are what the mechanism handles natively; any look at where they fall
+would need a rule written before any number is looked at, and a way for it to fail (R1698), or it is numerology.
