@@ -1,7 +1,7 @@
 # What sets the place across from one act to the next
 
 *Working note, 23 December 2026 (Tom: "yes, work on what sets the place across"). Exact mathematics and draws from the
-even weight, no data. The wording at the end is offered and not ruled. Script and output: `runs/place-across/`.*
+even weight, no data. The wording at the end is ruled, R1783. Script and output: `runs/place-across/`.*
 
 **The question.** One act is one read, with all of K, and a vantage's reads are taken in turn (R1780). The orientation
 gives home; what lies across is open, and the stage prefers none (R1739). So what sets it from one act to the next?
@@ -58,7 +58,7 @@ thumb or farther, and does not say on which side. The cut is the wedge's own.
 **What is put in.** The even weight, the handover, R1780. **Classical:** the pieces (measure kept by doubling; the
 narrowing shares are Lyapunov exponents, which add to the whole). The reading was not searched for.
 
-**The wording offered.** "Nothing in relation space sets which place lies across next, and no record can tell what set
-it: under any rule that does not look at the paint, every act gives the same log₂ K bits. A pair's cycle never brings
-in the third member; only a roll about home does. The rule is not in the record, and has to be kept with it for the
-record to place a direction."
+**The wording, ruled as R1783** (Tom: "Record the ruling"). "Nothing in relation space sets which place lies across
+next, and no record can tell what set it: under any rule that does not look at the paint, every act gives the same
+log₂ K bits. A pair's cycle never brings in the third member; only a roll about home does. The rule is not in the
+record, and has to be kept with it for the record to place a direction."
