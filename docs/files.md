@@ -1,3 +1,5 @@
+*The primes as a guidepost (23 Dec 2026, Tom: "Lay out the map").* `plans/prime-guidepost.md`: a map, not a ruling, of what the premises do with the primes' arithmetic (R1761, R1775 to R1794): forced, not reached, forbidden or open, what the primes say, and the ruling and run for each; the discipline of testing against the primes and not aiming at them; the open questions ranked. No paper change.
+
 *§3 three-party run reread (23 Dec 2026, Tom: "Read it through").* `papers/reads-and-writes.md` §3: R1791 to R1794 placed after the passage on n parties and the handover; R1793 split from R1792; two repeats cut; no number changed.
 
 *Why three (23 Dec 2026, Tom: "Why three"; "Add and record"; R1794).* `runs/pair-three-parties/why-three.py` and `why-three.txt` (four parts, under 1 s, `python3 -I`): the renaming of 2 to 9 parties, turn or mirror; where the turns are relations; both at once only at three; the renaming's cube −1. In `papers/reads-and-writes.md` §3.
