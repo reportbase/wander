@@ -111,3 +111,22 @@ to 8.
 Classical (the second supplement, Gauss 1801 art. 112–116; Gauss's lemma, 1808; √2 = ζ₈ + ζ₈⁻¹ and the Frobenius), not
 searched. The reading: the line's count of eight turns decides where 2 is a square. A first draft named the lemma's
 doubling "the handover"; it is plain doubling at p, and the series' handover was not checked against it.
+
+## Why 2 comes from the nexus (R1781)
+
+23 December 2026. Tom: "work on why 2 comes from the nexus"; "yes". `runs/prime-share/two-nexus.py`, exact, under a
+second.
+
+1. (a, b) and (a, −b) agree at 2 for every b from −500 to 500. On the line only the nexus is its own mirror up to a
+   turn; none of the relations of length 5, 10, 13, 25 is.
+2. Zeros of 1 + s² at p: 2, s = 1 twice; 5, 13, 17, two; 3, 7, 11, none. 1 + s² − (1 + s)² is even for every s from
+   −1,000 to 1,000.
+3. c + di ↦ c + d at 2 keeps products and sums (20,000 random pairs); nexus and mirror go to 0, horizon and home to 1.
+4. Relations in lowest terms with a, b below 300 (54,635): the nexus divides (a, b) exactly when a, b are both odd,
+   exactly when a² + b² is even; a² + b² never a multiple of 4.
+5. Of the 610 primes below 10⁴ with a relation, the mirror is a turn of the relation only at 2.
+6. At 2 the shares are 0, 1, ∞.
+
+Classical (2 ramifies in the Gaussian integers, 2 = −i(1 + i)²), not searched. The reading: 2 is where turning round is
+nothing, and the horizon's two senses meet on the nexus. A remark, not ruled and not checked further: at 2 the
+orientation bit of R1770 has nothing to hold.
