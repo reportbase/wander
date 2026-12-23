@@ -554,3 +554,5 @@ and run code kept. Homes: a read's orientation in §5 (§2, §7 and the closing 
 "From the single vantage", the tick's bounds in §15, the near field with n other parties in §1. The closing's open
 question on what lies across a read is now three: what sets the place across, which laws are not the same in a mirror,
 and why a shape has the members it has (Tom: "Trim the repeats").*
+*23 December 2026: R1789 recorded (Tom: "Three and twelfth turn"; "Add and record"). §6a has "Why 3 is not counted the
+way 2 is" after "Why 2 is a square at 8k ± 1", and the group's heading and closing note name it.*
