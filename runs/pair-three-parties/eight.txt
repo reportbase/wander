@@ -1,0 +1,28 @@
+1. Each doubling keeps less. Exact, on 2,000 random whole relations of each size (parts −3 … 3):
+   parts  length kept  commutes     brackets free     x(xy) = (xx)y
+       1  yes          yes          yes               yes
+       2  yes          yes          yes               yes
+       4  yes          no           yes               yes
+       8  yes          no           no                yes
+      16  no           no           no                no 
+   At 16 two relations of length 2 compose to nothing: (e1 + e10)(e4 − e15) = 0.
+   So length is kept at 1, 2, 4 and 8 parts and no further (Hurwitz 1898): 4 gives up commuting, 8 free
+   bracketing (keeping x(xy) = (xx)y), 16 length itself.
+
+2. Eight parts, with the seven parties e1 … e7 related in the Fano triads e_i e_(i+1) = e_(i+3): length kept True
+   whole octets have 16 turns of length 1; closing them with the half point on parts (0, 1, 2, 3) gives an
+   order with 240 (Dickson 1923; Coxeter 1946), the half points on 14 sets of four parts
+   it is the whole octets and 15 half-point classes besides
+   Euclid: the farthest point from whole octets, all eight parts ½, lies at length 2; of 5,000 random
+   divisions 184 fail in whole octets and 0 with the half points
+
+3. Every odd prime p below 50 is the length of 16(1 + p³) whole octets and 240(1 + p³) with the half points,
+   exceptions 0: the counts are the cube of p, where four parts gave p itself, 24(p + 1)
+
+4. The renaming. The turns of length 1 have orders [1, 2, 3, 4, 6] — only rational turns, as with
+   one, two and four parts (R1787).
+   Renaming the seven parties e_i → e_(i+1) keeps every composition: True; it has order 7.
+   Of the 240 turns of length 1, how many carry each e_i to e_(i+1) by u·e·ū, either bracketing: 0.
+   In four parts the renaming of three parties is the half point itself, u·e·ū (R1791); in eight the renaming
+   of seven is a symmetry of the composition and no relation in it: a renaming of order 7, and no turn of length 1
+   of order 7.

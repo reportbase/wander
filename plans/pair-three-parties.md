@@ -130,5 +130,23 @@ place."; "Three parties first"; "Add and record". `runs/pair-three-parties/half-
 5. x² + xy + y² = p ⇔ 3 | p − 1, primes 5 … 1,999; (3 | p) = 1 ⇔ (4 | p − 1) = (3 | p − 1), 9,590 primes.
 
 Classical (Lipschitz 1886; Hurwitz 1896, 1919; Jacobi 1828), not searched. The reading: renaming the parties is a turn
-from three parties on, and "no party preferred" gives it length 1, so the half point is the premises'. Not checked:
-whether four or more parties have a nexus the same way (the octonions lose associativity).
+from three parties on, and "no party preferred" gives it length 1, so the half point is the premises'. Whether more parties have a nexus the same way: checked in R1792, below; they do not.
+
+## Composition stops at eight (R1792)
+
+23 December 2026. Tom: "What's next"; "Where composition stops"; "Add and record". `runs/pair-three-parties/eight.py`,
+exact, about 10 s.
+
+1. Cayley–Dickson, 2,000 random relations per size, parts −3 … 3: N(xy) = N(x)N(y), xy = yx, (xy)z = x(yz),
+   x(xy) = (xx)y hold at 1, 2; commuting fails at 4; associativity at 8 (alternativity holds); all four at 16, with
+   the zero divisor (e1 + e10)(e4 − e15) = 0.
+2. Octonions by the Fano triads e_i e_(i+1) = e_(i+3). Z⁸ closed under multiplication with ½(1 + e1 + e2 + e3):
+   an order with 240 units (16 whole, 224 half on 14 quadruples), 16 classes mod Z⁸. Euclid with nearest-point
+   quotients: Z⁸ fails 184 of 5,000, the order 0 of 5,000; deep hole of Z⁸ at N = 2.
+3. Odd p < 50: 16(1 + p³) whole, 240(1 + p³) in the order, no exception.
+4. Unit orders {1, 2, 3, 4, 6}. σ: e_i → e_(i+1) keeps the product (300 random pairs), order 7; none of the 240 units
+   gives σ by u·e·ū in either bracketing.
+
+Classical (Hurwitz 1898; Dickson 1923; Coxeter 1946), not searched. The reading: renaming is a mirror at two, a turn of
+length 1 at three (R1791), no relation at seven; so the premises give the half point at three alone. At eight the half
+points are a gap: asked for by the primes, not given by renaming. Not checked: any other premise that might give them.

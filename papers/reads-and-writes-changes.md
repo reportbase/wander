@@ -566,3 +566,6 @@ heading and closing note name it.*
 *23 December 2026: R1791 recorded (Tom: "Three parties first"; "Add and record"). §3 has "Three parties have a nexus of
 their own" after "With three parties the cycle is still a pair's"; §6a's "In three parties a direction and a turn part"
 and "Why 3 is not counted the way 2 is" point to it. Hurwitz 1896 and 1919 and Lipschitz 1886 added to the references.*
+*23 December 2026: R1792 recorded (Tom: "Where composition stops"; "Add and record"). §3 has "Composition stops at
+eight" after "Three parties have a nexus of their own". Hurwitz 1898, Dickson 1923 and Coxeter 1946 added to the
+references.*

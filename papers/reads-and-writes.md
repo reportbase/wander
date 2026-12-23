@@ -1254,6 +1254,20 @@ the primes ask for is the one the premises give. Classical: the Lipschitz and Hu
 Hurwitz 1896, 1919) and Jacobi's count (Jacobi 1828); the reading, the renaming as a turn of length 1 because it prefers
 no party, is the series' (`runs/pair-three-parties/half-point.py`).
 
+**Composition stops at eight** (R1792). Relations that compose keeping length have 1, 2, 4 or 8 parts and no other, and
+each doubling gives something up: on 2,000 random whole relations of each size, 4 parts no longer commute, 8 no longer
+bracket freely though x(xy) = (xx)y still holds, and at 16 length itself is lost, two relations of length 2 composing to
+nothing. At eight the primes ask for half points again: whole octets have 16 turns of length 1, and closed with one half
+point they have 240, the half points on 14 sets of four parts; whole octets fail to divide with a shorter remainder (184
+of 5,000 random divisions) and with the half points none fails; every odd prime p is the length of 240(1 + p³) turns
+(all below 50), where four parts gave 24(p + 1). But there the renaming of the seven parties, e_i to e_(i+1) in the
+triads e_i e_(i+1) = e_(i+3), keeps every composition and is no relation in it: it has order 7, and the 240 turns have
+orders 1, 2, 3, 4 and 6 only (R1787), none of them carrying each e_i to e_(i+1). So the renaming gives the half point at
+three parties alone: with two it is a mirror, with three a turn of length 1, with seven no relation. At eight the half
+points are asked for and not given by the premises, a gap recorded and not closed. Classical: Hurwitz 1898 for the four
+sizes, the integral octaves (Dickson 1923; Coxeter 1946); the reading is the series'
+(`runs/pair-three-parties/eight.py`).
+
 For n parties the two that land together carry weights as t^(n − 2) to 1, and only at two is that 1 to 1. Of two,
 three and four parties, two alone have both a composition and a handover that leaves the stage as it was. Checked in
 whole numbers and by quadrature (`plans/pair-three-parties.md`); each piece is classical (that an evenly drawn turn
@@ -4038,6 +4052,7 @@ order, the map from the records and the checklist of what must survive are in `p
 - Coleman, R. F. and McGuinness, F. O. (1991). Rational formal group laws. *Pacific Journal of Mathematics* 147(1),
   25–27.
 - Cover, T. M. and Thomas, J. A. (2006). *Elements of Information Theory*, 2nd ed. Wiley.
+- Coxeter, H. S. M. (1946). Integral Cayley numbers. *Duke Mathematical Journal* 13, 561–578. (Not opened.)
 - Crofton, M. W. (1868). On the theory of local probability. *Philosophical Transactions of the Royal Society* 158,
   181–199.
 - Dampney, C. N. G. (1969). The equivalent source technique. *Geophysics* 34(1), 39–53.
@@ -4045,6 +4060,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Dedekind, R. (1871). Supplement X. In Dirichlet, P. G. L., *Vorlesungen über Zahlentheorie*, 2nd ed. Braunschweig:
   Vieweg. (Not opened.)
 - Dedekind, R. (1888). *Was sind und was sollen die Zahlen?* Braunschweig: Vieweg. (The publisher from memory.)
+- Dickson, L. E. (1923). A new simple theory of hypercomplex integers. *Journal de Mathématiques Pures et
+  Appliquées* (9) 2, 281–326. (Not opened.)
 - Dirichlet, P. G. L. (1837). Beweis des Satzes, dass jede unbegrenzte arithmetische Progression, deren erstes Glied
   und Differenz ganze Zahlen ohne gemeinschaftlichen Factor sind, unendlich viele Primzahlen enthält. *Abhandlungen der
   Königlichen Preußischen Akademie der Wissenschaften zu Berlin* 48, 45–71.
@@ -4100,6 +4117,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Hölder, O. (1889). Ueber einen Mittelwerthssatz. *Göttinger Nachrichten*, 38–47.
 - Hurwitz, A. (1896). Über die Zahlentheorie der Quaternionen. *Nachrichten von der Gesellschaft der
   Wissenschaften zu Göttingen, Math.-phys. Klasse*, 313–340. (Not opened.)
+- Hurwitz, A. (1898). Über die Composition der quadratischen Formen von beliebig vielen Variablen. *Nachrichten
+  von der Gesellschaft der Wissenschaften zu Göttingen, Math.-phys. Klasse*, 309–316. (Not opened.)
 - Hurwitz, A. (1919). *Vorlesungen über die Zahlentheorie der Quaternionen.* Berlin: Springer. (Not opened.)
 - Huxley, M. N. (2003). Exponential sums and lattice points III. *Proceedings of the London Mathematical Society* (3)
   87, 591–609.
