@@ -600,3 +600,8 @@ changed.*
 *23 December 2026: R1795 to R1798 read through (Tom: "Read it through"). The slot as crossings is pointed to in §5 from
 R1795 and R1796, not restated; R1795 is tied to "A browse of K" and to §2; Part I's pointer loses a repeat; R1794 points
 on to R1798; R1797 names §6a for R1795. No number is changed.*
+
+*23 December 2026: §6a gains "Past the quadratic" (R1799; Tom: "Laws past quadratic"; "Add and record"): the turns count
+every law that commutes, each told by a prime's remainder on one ring, and a law that does not commute, x³ − 2's, is
+told by no ring and asks whether p is a length a² + 27b². The R1790 passage points to it, the group's list gains it, and
+Chebotarev 1926, Cox 1989 and Langlands 1970 join the references.*

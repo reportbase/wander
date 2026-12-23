@@ -46,6 +46,7 @@ testing against, and it holds only as long as they are tested against and not ai
 | Which K | not reached: whole and 2 or more, and nothing in the stage or the paint picks one | they price naming the edges, φ(K), not telling the slot | R1796 | `runs/which-k/check.py` |
 | Primes at three parties | forced: every prime splits, odd p in p + 1 ways, 2 in one | agree: the ways are the shares at p; factoring one way in a chosen order | R1797 | `runs/pair-three-parties/primes.py` |
 | The relation's sign | not reached by a read: (a, b) and (−a, −b) are one place | — | R1798 | `runs/unseen-sign/check.py` |
+| Laws past the quadratic | reached where they commute: the turns, a prime's place on one ring | agree: Kronecker–Weber; the rest ask how a prime is a length, a² + 27b² for x³ − 2 | R1799 | `runs/prime-share/beyond.py` |
 
 ## The pattern
 
@@ -65,9 +66,9 @@ testing against, and it holds only as long as they are tested against and not ai
    multiply, and split in no order exactly over parts that share no factor, finest at K's prime powers, one way.
 2. **Which K a read uses.** Answered as a limit (R1796): nothing in the premises or the primes picks it; φ(K) prices
    naming the edges, and the slot is told by signs at every K. K is the thing's, told where two routes agree.
-3. **The laws beyond the quadratic.** Only the quadratic laws were checked (R1790). Kronecker–Weber says turns give
-   every commutative law, and that has not been checked in the series' terms. Past it lies Langlands, which is open in
-   general.
+3. **The laws beyond the quadratic.** Answered as a limit (R1799): the turns count every law that commutes, each
+   told by a prime's remainder on one ring; a law that does not commute, x³ − 2's, is told by no ring and asks how a
+   prime is a length, a² + 27b². Past that is the Langlands program, open classically.
 4. **The three-party primes.** Answered (R1797): every prime splits, each odd prime p in p + 1 ways, one for each
    share at p; a split prime is a turn of the directions over p; a length factors one way once the order of its
    primes is chosen. That a read tells such a turn apart is not shown.
