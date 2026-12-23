@@ -1700,6 +1700,19 @@ exactly when 2 is a square (Gauss's lemma; all 9,591 odd primes below 100,000). 
 1801, art. 112–116), Gauss's lemma (Gauss 1808), and √2 as the eighth turn and its reverse under the p-fold; the reading
 is the series' (`plans/prime-share.md`, `runs/prime-share/two.py`).
 
+*Why 2 comes from the nexus.* Because at 2 turning round is nothing (R1781). There −1 = 1, so every relation is its own
+mirror, and the quarter turn's two senses meet. Where the horizon lands at a prime is a zero of 1 + s² (above): two at
+5, 13, 17, none at 3, 7, 11, and at 2 one, counted twice, s = 1, the nexus, since 1 + s² is (1 + s)² there. So both
+senses land together, on the nexus, and 2 reads the same from either end where 5 does not. Counted as nothing at 2, c +
+di goes to c + d, keeping every product and sum: the nexus and its mirror go to 0, and the horizon to 1, home, the
+quarter turn no turn since the half turn is none. On the line the nexus is the one relation that is its own mirror up to
+a turn, (1, −1) being (1, 1) turned back a quarter, so 2 is one relation twice: of the 610 primes below 10,000 that come
+from a relation, 2 alone has its mirror a turn of itself. And 2 enters a length in lowest terms once at most: the nexus
+divides (a, b) exactly when a and b are both odd, exactly when a² + b² is even, and a² + b² is never a multiple of 4
+(all 54,635 such relations with a, b below 300). At 2 the four exact points are three, 0, 1 and ∞, the nexus mirrored
+the nexus itself. Classical: 2 is the one prime that ramifies, 2 = −i(1 + i)²; the reading is the series'
+(`plans/prime-share.md`, `runs/prime-share/two-nexus.py`).
+
 *Euler's product for φ is the price list of passes.* The first pass at a prime p costs p − 1, each later pass at p
 costs p, a root of that degree, and passes at different primes multiply: at 2 the first pass is free and each later
 one a square root, which is the handover (found so for sixteen K to 30).

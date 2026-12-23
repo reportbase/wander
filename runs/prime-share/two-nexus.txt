@@ -1,0 +1,31 @@
+1. At 2 turning round is nothing: −1 = 1 there. So every relation is its own mirror at 2:
+   (a, b) and (a, −b) agree at 2 for every b from −500 to 500: True
+   On the line, one relation is its own mirror up to a turn, the nexus: (1, 1) turned back a quarter is (1, -1) ; among the relations of length 5, 10, 13, 25:
+      5: [(1, 2), (2, 1)], its own mirror up to a turn: none
+     10: [(1, 3), (3, 1)], its own mirror up to a turn: none
+     13: [(2, 3), (3, 2)], its own mirror up to a turn: none
+     25: [(3, 4), (4, 3)], its own mirror up to a turn: none
+
+2. Where the horizon lands at each prime: the zeros of 1 + s² on the ring of p places, with how often each counts:
+   p =  2: s = 1 twice
+   p =  3: none
+   p =  5: s = 2, s = 3
+   p =  7: none
+   p = 11: none
+   p = 13: s = 5, s = 8
+   p = 17: s = 4, s = 13
+   at 2, 1 + s² = (1 + s)²: the quarter turn's two senses meet, and they meet on s = 1, the nexus
+   (1 + s²) − (1 + s)² is a multiple of 2 for every s from −1,000 to 1,000: True
+
+3. Counted as nothing at 2: c + di goes to c + d at 2, keeping products and sums. It sends the nexus and its
+   mirror to 0, and the horizon to 1, home: at 2 the quarter turn is no turn, since the half turn is none:
+   products and sums kept (20,000 random pairs): True; nexus -> 0, mirror -> 0, horizon -> 1, home -> 1
+
+4. So 2 enters a relation's length through the nexus, and once only. Relations in lowest terms, a, b below 300:
+   the nexus divides (a, b) exactly when a and b are both odd, exactly when a² + b² is even: 54635 of 54635; a² + b² a multiple of 4: 0 times
+
+5. 2 is the nexus and its mirror, and they are one relation turned: (1, 1)(1, −1) = (2, 0) . Every other prime with a share is a relation and its mirror that are two, no turn of each other:
+   of the 610 primes below 10^4 with a relation, the mirror is a turn of the relation only at: [2]
+
+6. On shares at 2 there are three, 0, 1 and ∞: home, the nexus and the horizon, with the nexus mirrored
+   the nexus itself, −1 = 1. The four exact points are three there.

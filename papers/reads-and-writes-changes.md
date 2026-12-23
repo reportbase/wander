@@ -509,3 +509,5 @@ offered and not ruled (`plans/sharing-k.md`).*
 *23 December 2026: R1780 recorded (Tom: "yes, record the ruling"). §10's "One K, and a ring of reads" states it as
 ruled, the Opening says a vantage's reads are taken one an act, and the open question on sharing K is gone; which
 place lies across from act to act stays open.*
+*23 December 2026: R1781 recorded (Tom: "work on why 2 comes from the nexus"; "yes"). §6a has "Why 2 comes from the
+nexus" after "Why 2 is a square at 8k ± 1".*
