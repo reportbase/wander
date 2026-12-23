@@ -10388,6 +10388,20 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   "Add and record"). The wording: "There are four exact points because an exact point is a share that relating by itself brings home, and a share comes home only if its relation is its own mirror up to a turn, which only the nexus is: so the shares that come home are made of the nexus and turns alone, home, the nexus, the horizon and the nexus mirrored, the eighth turns. The count is the thumb's: the facings fix the thumb at 1, and with it four; a thumb of √3 would give six, the sixth and twelfth turns. This is classical (Niven 1956; Gaussian factoring); the reading is the series'." Of 4,408 shares with a, |b| up to 60, only 0, ∞, ±1 come home under
   relating by themselves; that is a² + b² ∈ {1, 2}; with t² = 2 two exact points, with t² = 3 six. Classical (Niven
   1956), not searched. Refines R1781, R1778, R1761. No new number (R1698).
+- **R1786** (23 Dec 2026; Tom: "Work it out"; then, of the wording Claude offered, "Record the ruling"). The
+  wording: "Of the seven numbers and the bit that no record tells, the dual vantage declares one, the length. The
+  place, the turn and the bit it only names, from a vantage already in the record, and a name cannot be wrong. A
+  declared length can be, because the world has lengths of its own to set against it." It settles what R1784 and
+  R1771 left open. One sphere held whole is a centre and a radius, unmoved by the turns about its centre and by the
+  mirror through it, so it has no turn and no bit to declare; mean distances, areas and volumes change with the
+  length and nothing else, and only a sense asks for the bit. The centre is a vantage in the record, and that
+  vantage's home, across, axis and orientation name the turn and the bit. A length is told by a law with a length of
+  its own: three unequal bodies balanced at rest stay so, the same three made three times larger (the same stuff,
+  mass as the cube) do not, their share moving by 0.43, and with the law's length made larger too they balance
+  again; so a length is told only against another length. The bit is told by a law not the same in a mirror (R1773).
+  Put in: that the world's laws are the same everywhere and every way round, physics' and not shown here. Classical
+  pieces (Galileo's square and cube; a frame chosen from inside the data), the reading not searched
+  (`plans/eight.md`, `runs/eight/check.py`). Refines R1784, R1771, R1766, R1613. No new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no

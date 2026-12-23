@@ -49,7 +49,8 @@ Tom: "work on where the orientation was given"; "yes". `runs/orientation/given.p
    something in common, and their counts would tell; the check does not cover that case.
 
 Reading: a read's orientation by itself is no fact (Leibniz's side; Kant 1768 the other). What is fixed is how
-orientations stand to each other. The dual vantage declaring a handedness, as it declares a size (R1766), is not ruled.
+orientations stand to each other. The dual vantage declares a size (R1766) and no handedness, which it only names
+(R1786).
 
 Pointers only, not searched and kept out of the paper: the Ozma problem (Gardner 1964), how to tell a distant listener
 which hand is left with nothing in common but physics; the weak interaction (Lee and Yang 1956; Wu et al. 1957), and
