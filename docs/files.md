@@ -1,3 +1,5 @@
+*Why 3 is not counted the way 2 is (23 Dec 2026, Tom: "Three and twelfth turn"; "Add and record"; R1789).* `runs/prime-share/three.py` and `three.txt` (four parts, under 1 s, `python3 -I`): 3 a square at p ⇔ quarter turn and sixth turn both or neither ⇔ p = 12k ± 1; no relation a sixth or twelfth turn; the twelfth turn's p-fold at a prime; the line's eighth turns count −1, 2, −2. In `papers/reads-and-writes.md` §6a.
+
 *What makes acts even (23 Dec 2026, Tom: "Work on even acts").* `plans/even-acts.md`, `runs/even-acts/check.py` and `check.txt` (about 40 s; needs scipy, `pip install scipy`): nothing in a cycle makes its acts even; a part that comes back does, its writes kept elsewhere, and stays so while it shrinks only where the round is the same at every size; many meetings counted do if their gaps have a mean. By order alone two things can both be even exactly when the word is balanced (every order of 2 to 13 acts); three can be even two by two and not together from ten acts on. *Reads and Writes* §11 "What makes acts even" and the closing's question on the tick. Offered, not ruled.
 
 *The repeats trimmed again (23 Dec 2026, Tom: "Trim the repeats").* `papers/reads-and-writes.md`: about 470 words of what had been added since the trims of 22 December, each point argued once and pointed to elsewhere, no claim changed, every ruling tag and run code kept. Homes: a read's orientation in §5, what no record tells in §11, what the chain from the single vantage puts in in §5, the tick's bounds in §15, the near field with n other parties in §1; a new passage points to these. The closing's open question on what lies across a read is now three. The Opening, §3 and §6a were left as they stood.
@@ -685,8 +687,6 @@ A reproduction (Robbins–Monro, the frugal streaming median, Jayant's step, the
 
 *ZNO planned (18 Dec 2026, Tom: "explore the read write hypothesis", then "yes, write the ZNO plan and run it").* `plans/zno-plan.md`: the cycle's tick on a write that keeps a slot, asked of a decay (the central hypothesis's open case): Z1 to Z5 exact (a turning pair kept each tick, an amount added, the Cauchy map in energy, a threshold and a cutoff, the least tick), D1 and D2 on published measurements (a ¹⁷¹Yb⁺ pair's coherence; the 2001 Zeno and anti-Zeno experiment from its own uninterrupted curve). Predictions and kills merged before any script. SPN "ZNO plan written".
 
-
-
 *The read–write cycle, running (18 Dec 2026, Tom: "let's create a proof of concept the shows the read write hypothesis in action").* `read-write.html`, a demo. A stream with no end goes through the cycle one value at a time:
 - **The read.** The value's share against the pivot, r = x/p, is read log₂ K times, with the handover between reads (BYS: r ↦ 2r/(1 − r²) below the corner, ½(r − 1/r) above it, arithmetic only).
 - **The write.** The bits are synthesized into a write, one slot of K (R1664). The write is the record: the last 2,048 are counted.
@@ -855,7 +855,6 @@ Edited: the physics paper (§9 retitled "Two detectors, one ratio", plus §2, th
 
 - **KSC run 4** (19 Dec 2026, Tom: "yes, run ksc run 4"): `runs/ksc/ksc4.py`, output `runs/ksc/run4.txt`, nothing
   killed; 9 s. Plan's run 4 record, runs file §78, *Reads and Writes* (Three loops), SPN "KSC run 4".
-
 
 **KSC errors as slopes** (19 Dec 2026; Tom: "yes, correct the records and restate the errors as slopes"; R1697).
 `runs/ksc/slopes.py` restates every KSC error as whole turns and a leftover slope, the whole's pair against the kept frame's,

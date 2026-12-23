@@ -1744,9 +1744,9 @@ edges are remainders, and K = 2 is free on the line and at every odd prime.
 (R1692); what is shown is the density's form where size is a prime's.
 
 **Why the prime shares are as they are.** The same arithmetic, one relation at a time: what a prime share is, which
-primes have one, the horizon and the nexus at a prime, the prime 2, why there are four exact points, and which thumbs
-give any. Each piece is classical and named where it is used; what the series adds is the reading (R1775 to R1779,
-R1781, R1782, R1785, R1787).
+primes have one, the horizon and the nexus at a prime, the primes 2 and 3, why there are four exact points, and which
+thumbs give any. Each piece is classical and named where it is used; what the series adds is the reading (R1775 to
+R1779, R1781, R1782, R1785, R1787, R1789).
 
 *A prime share is one relation.* A relation in lowest terms is two others composed, neither an exact point, exactly when
 a² + b², its 2s taken out, is not a prime (8,706 relations below 120, every divisor tried). So a prime share is one
@@ -1835,6 +1835,19 @@ x)²/x, a square exactly when the quarter turn halves into an eighth turn, p = 8
 exactly when 2 is a square (Gauss's lemma; all 9,591 odd primes below 100,000). Classical: the second supplement (Gauss
 1801, art. 112–116), Gauss's lemma (Gauss 1808), and √2 as the eighth turn and its reverse under the p-fold.
 
+*Why 3 is not counted the way 2 is.* Because the line has no twelfth turn (R1789). Whether 3 is a square at p is two
+questions, whether p has the quarter turn and whether it has the sixth turn, a turning y with y·y − y + 1 = 0; 3 is a
+square exactly when the two answers are the same, both or neither, p = 12k ± 1 (all 9,590 primes from 5 below 100,000:
+12k + 1 both, 12k + 11 neither, 12k + 5 and 12k + 7 one each). The line answers the first, since the quarter turn is the
+horizon (above), and not the second: no relation is a sixth or a twelfth turn at any length, every relation with |a|,
+|b| up to 60 whose 12-fold lands on home or home turned round doing so already at the 4-fold, an eighth turn (all 480).
+At a prime both are there: the ring of p² places holds a twelfth turn z, z + 1/z squares to 3, and the p-fold keeps it
+exactly when p = 12k ± 1 (all 1,227 primes from 5 below 10,000), the step that for 2 had a form on the line, the nexus
+turned p times, and for 3 has none. So 2 is counted by the line alone and 3 at the prime: the line's eighth turns count
+−1, 2 and −2 (8k + 1, 8k + 3 for −2; all 9,590), and of what 3 needs they share only −1, the horizon. Reciprocity says
+it the same way: 3 at p is p at 3, turned round by the horizon at p. 3 has no share itself (above), and nothing here
+makes it one. Classical: the first supplement and the law for 3 (Gauss 1801), √3 as the twelfth turn and its reverse.
+
 *Why there are four exact points.* Because only the nexus is its own mirror up to a turn (R1785). An exact point is a
 share that relating by itself brings home. Of every share b/a in lowest terms with a and |b| up to 60, the horizon
 included (4,408), related by itself up to 60 times, four come home: home at once, the horizon after 2, the nexus either
@@ -1858,8 +1871,8 @@ that the naming leaves alone. Classical: only the Gaussian and the Eisenstein fi
 a rational turn has order 1, 2, 3, 4 or 6 (Niven 1956; the crystallographic restriction).
 
 The checks are in `runs/prime-share/` (`check.py`, `no-share.py`, `horizon.py`, `nexus.py`, `two-nexus.py`,
-`orientation-two.py`, `two.py`, `exact-points.py`, `thumbs.py`), and the searches and counts in `plans/prime-share.md`.
-Only the first reading was searched for; the rest are readings of results the books have.
+`orientation-two.py`, `two.py`, `three.py`, `exact-points.py`, `thumbs.py`), and the searches and counts in
+`plans/prime-share.md`. Only the first reading was searched for; the rest are readings of results the books have.
 
 ---
 
