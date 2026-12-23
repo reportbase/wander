@@ -86,3 +86,11 @@ where the wall stands and the sorting of what gets round it.
   of the space it is made in).
 - Search measurement theory for an observable's blindness to the dimension, and Kant's and Leibniz's arguments on
   wholes and parts, which the series already touches (R1771).
+
+## R1808: J and the count
+
+Ruled the same day (Tom: "J and aggregates"; "Add and record"; `runs/facings-write/aggregate.py`). A record of reads
+from one home fixes a further read with its reads only a few times finer, whatever n, since a further read is a mix of
+them with weights whose squares sum to 1: no J piles up. What costs is telling the count: one facing among n is 1/n of a
+read, so K must grow as √n, n·J level, the level the comparer's criterion. Not searched; the pieces are classical. A
+deeper search would look for quantization in subspace detection and model-order selection with quantized data.

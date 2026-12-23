@@ -10592,6 +10592,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   round it known (rank with more sensors than sources; delay embedding; non-Gaussianity); the wall placed in the read,
   with the count sorted to the record and the parts to the paint, not found, so new as a framing on a thin search
   (R1806). Refines R1764, R1762, R1763, R1784, R1804. No new number (R1698).
+- **R1808** (23 Dec 2026; Tom, of three offered after R1807, "J and aggregates"; of the wording offered, "Add and
+  record"). The wording: J does not pile up in a record of reads from one home, and the count of facings costs √n. A
+  record of the n − 1 reads from one home fixes every further read with its reads only a few times finer than the read
+  they fix, whatever n: a further read is a mix of them whose weights' squares sum to 1, so their lumping averages, and
+  a record is not an aggregate in R1804's sense, where composed parts carry m·J. What grows with n is telling the count.
+  One facing among n is 1/n of a read, so it shows against the reads' J only while n·J stays below a level, and K must
+  grow as √n: the same √n as an aggregate that holds (R1804) and as counting by parts (R1659). The level is the
+  comparer's criterion; the √n is not. Checked in `runs/facings-write/aggregate.py`: 3.4 and 8.25 times finer for a
+  fifth and a tenth missed, levelling off from 2 to 128 facings across; K telling the count growing as (n − 1)^0.52 to
+  0.54, n·J level. Classical pieces, the assembly not searched. Refines R1807, R1804, R1659. No new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -13288,6 +13298,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **R1808 recorded** (23 Dec 2026): a record of reads is no aggregate, and the count of facings costs √n. *Reads and
+  Writes* §4 "J and the count of facings" (a new paragraph), §2 "One relation" (a clause); claim C4.15; the state page
+  (the R1807 limit; Part I's rows 105); `plans/facings-search.md` (a section); CLAUDE.md (a new rule); `docs/files.md`,
+  the changes file; the check `runs/facings-write/aggregate.py`.
 - **Any assembly of facings is one relation to a read: checks and a search** (23 Dec 2026; Tom: "why facings are a write
   concern, any assembly of facings resolves to a single relation space"; of the first check, "a very new idea, let's sit
   with that. much human effort has been spent trying to disentangle that"; "Search it"; `plans/facings-search.md`,

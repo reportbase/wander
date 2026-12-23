@@ -669,3 +669,7 @@ assembly of facings is one relation to a read, its J the same at every K; the co
 reads and as finely as J allows; the packaging is in the record's key; one read is the t with one degree of freedom, the
 total the t with n − 1. Sentences in "More facings", "Packaging is a way of writing", §4's J and §11's "What no record
 tells". Cacoullos 2014, Comon 1994 and Locatello et al. 2019 added, not opened.*
+
+*23 December 2026: R1808, J and the count of facings (Tom: "J and aggregates"; "Add and record"). §4 gains "J and the
+count of facings": a record of reads from one home averages its lumping and is no aggregate; telling the count of n
+facings needs K growing as √n, n·J level. A clause in §2 "One relation"; claim C4.15.*

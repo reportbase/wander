@@ -266,17 +266,18 @@ to a read: from a member or a package as home, toward any place across, its K sl
 every K, for two facings or twenty (`runs/facings-write/check.py`). The parts and their count are not hard to see in a
 read; they are not in it. A record tells the count: m reads have min(m + 1, n) free directions, so n facings are told by
 the first read the record already fixes, after at least n reads, and only as finely as the reads' J allows, the gap that
-marks n closing as K falls and as n grows. How they are packaged no record tells, since packaging changes only which
-directions are named, and that is the record's key (§11, "What no record tells"). In a classical word, one read is
-Student's t with one degree of freedom, the Cauchy, whatever the number of facings, and home against every place across,
-totalled and taken √(n − 1) times, is the t with n − 1: the count is the total's degrees of freedom and no read's. A
-paint carries a trace of it only where its parts are not Gaussian, and the trace fades as parts are added; a Gaussian
-paint with its members unequal moves only the thumb. The arithmetic is classical (a ratio of two components under
-spherical symmetry is the Cauchy in any dimension; Cacoullos 2014), and so is the wall, met from outside as an
-indeterminacy of methods that try to get the parts back from a mix: factor analysis's rotation, ICA's Gaussian sources
-(Comon 1994), and the theorem that disentangling needs assumptions put in (Locatello et al. 2019). Placing the wall in
-the read itself, with the count sorted to the record and the parts to the paint, was not found on a thin search of its
-own (`plans/facings-search.md`): new as a framing on that search (R1806). It gives no number (R1698).
+marks n closing as K falls and as n grows, so that K must grow as √n to tell it (§4, "J and the count of facings";
+R1808). How they are packaged no record tells, since packaging changes only which directions are named, and that is the
+record's key (§11, "What no record tells"). In a classical word, one read is Student's t with one degree of freedom, the
+Cauchy, whatever the number of facings, and home against every place across, totalled and taken √(n − 1) times, is the t
+with n − 1: the count is the total's degrees of freedom and no read's. A paint carries a trace of it only where its
+parts are not Gaussian, and the trace fades as parts are added; a Gaussian paint with its members unequal moves only the
+thumb. The arithmetic is classical (a ratio of two components under spherical symmetry is the Cauchy in any dimension;
+Cacoullos 2014), and so is the wall, met from outside as an indeterminacy of methods that try to get the parts back from
+a mix: factor analysis's rotation, ICA's Gaussian sources (Comon 1994), and the theorem that disentangling needs
+assumptions put in (Locatello et al. 2019). Placing the wall in the read itself, with the count sorted to the record and
+the parts to the paint, was not found on a thin search of its own (`plans/facings-search.md`): new as a framing on that
+search (R1806). It gives no number (R1698).
 
 **Its thumb is 1.** One of a counts as one of b, because nothing in the relation could say otherwise (R1761). A member
 is a facing, full or empty and no more, so it has no unit in which one of a could count as two of b. And none is
@@ -1035,6 +1036,18 @@ said of a read. It assumes the parts are composed as lumped values with their er
 question; reads taken one inside another lose nothing (R1795). That 0.193 lies near J(2) = 0.189 is not taken as
 anything. The pieces are classical (Schrödinger 1944; Bennett 1948; Widrow 1956; Gray and Neuhoff 1998); the assembly is
 new, not found in repeated searches (R1806); the reading is the series', and there is no new number (R1698).
+
+*J and the count of facings* (R1808). A record of reads from one home is not an aggregate in this sense. A further read
+is a mix of the recorded reads whose weights' squares sum to 1, so their lumping averages and does not pile up: a
+complete record of the n − 1 reads from one home puts the next read in its own slot all but a fifth of the time with its
+reads 3.4 times finer than the next read, and all but a tenth with them 8.25 times finer, for 2 to 128 facings across
+alike, the factor growing only as about (n − 1)^0.13 (`runs/facings-write/aggregate.py`). What grows with n is telling
+the count (§2, "One relation"; R1807). One facing among n is 1/n of a read, so it shows against the reads' J only while
+n·J stays below a level: to tell a complete record from one a facing short, by the short one missing the next read 0.3
+more often, K grows as √(n − 1) (exponents 0.52 to 0.54 over three levels), with n·J level at about 0.10 (0.29 to 0.39
+at a difference of 0.2, 0.034 to 0.043 at 0.4). It is the same √n as an aggregate that holds and as counting by parts
+(R1659); the level is the comparer's criterion, the √n is not. The pieces are classical (the variance of a mix with unit
+weights; a 1/n share found against quantization noise); the assembly is not searched; there is no new number (R1698).
 
 **Things aggregate; how is not known.** Writes put together are larger things: their faces may cancel, as in a pull
 whose parts sum to no single direction (Part III), or give one collective face. How they aggregate is physics and

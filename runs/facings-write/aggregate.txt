@@ -1,0 +1,23 @@
+1. fixing the next read from a complete record
+Kr needed for the record to put the next read (K=8) in its own slot all but 20% of the time
+   n-1=  2  Kr=   16  Kr/K=  2.00  Kr/(K sqrt(n-1))=1.41
+   n-1=  4  Kr=   19  Kr/K=  2.38  Kr/(K sqrt(n-1))=1.19
+   n-1=  8  Kr=   23  Kr/K=  2.88  Kr/(K sqrt(n-1))=1.02
+   n-1= 16  Kr=   24  Kr/K=  3.00  Kr/(K sqrt(n-1))=0.75
+   n-1= 32  Kr=   26  Kr/K=  3.25  Kr/(K sqrt(n-1))=0.57
+   n-1= 64  Kr=   26  Kr/K=  3.25  Kr/(K sqrt(n-1))=0.41
+   n-1=128  Kr=   27  Kr/K=  3.38  Kr/(K sqrt(n-1))=0.30
+   Kr grows as (n-1)^0.12
+Kr needed for the record to put the next read (K=8) in its own slot all but 10% of the time
+   n-1=  2  Kr=   37  Kr/K=  4.62  Kr/(K sqrt(n-1))=3.27
+   n-1=  4  Kr=   48  Kr/K=  6.00  Kr/(K sqrt(n-1))=3.00
+   n-1=  8  Kr=   57  Kr/K=  7.12  Kr/(K sqrt(n-1))=2.52
+   n-1= 16  Kr=   61  Kr/K=  7.62  Kr/(K sqrt(n-1))=1.91
+   n-1= 32  Kr=   65  Kr/K=  8.12  Kr/(K sqrt(n-1))=1.44
+   n-1= 64  Kr=   66  Kr/K=  8.25  Kr/(K sqrt(n-1))=1.03
+   n-1=128  Kr=   66  Kr/K=  8.25  Kr/(K sqrt(n-1))=0.73
+   Kr grows as (n-1)^0.13
+2. telling the count: a complete record against one a facing short
+level 0.2: K needed {4: 3, 8: 4, 16: 6, 32: 9, 64: 13, 128: 19, 256: 27}  grows as (n-1)^0.54 (from 16 on)
+level 0.3: K needed {4: 4, 8: 7, 16: 11, 32: 16, 64: 23, 128: 33, 256: 47}  grows as (n-1)^0.52 (from 16 on)
+level 0.4: K needed {4: 6, 8: 11, 16: 18, 32: 26, 64: 39, 128: 56, 256: 79}  grows as (n-1)^0.54 (from 16 on)
