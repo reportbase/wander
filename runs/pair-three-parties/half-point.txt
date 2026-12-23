@@ -1,0 +1,30 @@
+1. The turn that renames the parties a → b → c, with no length changed, is the quadruple (½; ½, ½, ½):
+   it carries a's leg (1, 0, 0) to (0, 1, 0) , b's to (0, 0, 1) , c's to (1, 0, 0)
+   its length 1 ; composed with itself 3 times (-1, 0, 0, 0) (home turned round), 6 times (1, 0, 0, 0) (home)
+   In whole parts the nearest is (1; 1, 1, 1), all four alike, the three-party nexus: it renames the same way,
+   a's leg to (0, 1, 0) , but at length 4 = 2·2. The two-party nexus (1, 1) is at length 2,
+   but there the renaming a ↔ b is a mirror, not a turn (§5), so nothing asks it to have length 1.
+
+2. Euclid. A relation divides another leaving a shorter remainder when every point lies within length < 1
+   of a whole one. The farthest point from the whole relations:
+   two parties (½, ½): length 1/2 < 1;  four parts (½, ½, ½, ½): length 1 , not < 1
+   20000 random divisions each: two parties fail 0; whole quadruples fail 2; with the half points 0
+   (whole quadruples fail only where the quotient falls exactly on a half point, so rarely at random, but never
+   with the half points)
+   the plainest failure: (1; 1, 1, 1) by 2 is the half point, at length 1 from every whole quadruple: True
+
+3. The turns about the renaming axis, a + b·u with u = (0; 1, 1, 1), u·u = (-3, 0, 0, 0)
+   In whole parts 4 = 2·2 = (1 + u)(1 − u): (4, 0, 0, 0) ; 2 and 1 ± u have length 4 and nothing
+   of length 2 divides them (a² + 3b² = 2 has 0 solutions), and the only lengths-1 turns are ±1: two factorings.
+   With the half points, (1 + u)/2 is the renaming turn itself, length 1, so 1 + u = 2 · (½; ½, ½, ½): one factoring: True
+   and these turns, with the half points, hold the sixth turn: (½; ½, ½, ½) composed with itself 6 times is home.
+
+4. Every prime is a length here, and splits into p + 1 turns up to the turns of length 1:
+   turns of length 1: 8 whole, 24 with the half points
+   all 45 odd primes below 200: 8(p + 1) whole and 24(p + 1) with the half points (Jacobi), exceptions 0
+   so 3, 7, 11, which on the line came from no relation, are lengths of turns here: 3 = (1; 1, 1, 0) and its kin.
+
+5. So three parties answer both of 3's questions (R1789): the quarter turn about a leg, the sixth turn about the
+   renaming axis. p is a length of a turn about the axis (x² + xy + y² = p) exactly when 3 divides p − 1 or p = 3,
+   checked for every prime 5 … 1,999 by search: exceptions 0; 3 is a square at p exactly when the two turns
+   are both at p or neither (all 9590 primes 5 … 99,991, exceptions 0)
