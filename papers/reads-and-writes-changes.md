@@ -582,3 +582,8 @@ the directions of four compose and their turns do not. No number is changed.*
 after "A browse of K": reads one inside another multiply, had in order for any factoring and in no order exactly over
 parts that share no factor, finest at K's prime powers; members packaged add, and the primes say nothing of them. Part
 I's "Packaging is a way of writing" points to it. No number is changed.*
+
+*23 December 2026: which K a read uses (Tom: "Which K a read uses"; "Add and record"; R1796). §4, after "K's settings
+and its trade-off": nothing in the premises or the primes picks K; the stage and the paint run one way in K; φ(K) prices
+naming the edges, and the slot is told by signs at every K. §6a's "What the composition forces of K" points to it. No
+number is changed.*
