@@ -494,3 +494,5 @@ share" after "A prime share is one relation"; Brillhart 1972, Hermite 1848 and S
 expression whose zeros at p are the quarter turns (Tom: "yes, add the sentence"). No ruling.*
 *23 December 2026: R1777 recorded (Tom: "work on why the quarter turn is the horizon"; "yes"). §6a has "Why the
 quarter turn is the horizon" after "Why 3, 7, 11 have no share"; Dedekind 1871 added to the references.*
+*23 December 2026: R1778 recorded (Tom: "work on why the nexus is the eighth turn"; "yes"). §6a has "Why the nexus is
+the eighth turn" after "Why the quarter turn is the horizon".*

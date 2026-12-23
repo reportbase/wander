@@ -10332,6 +10332,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   c + di ↦ c + d·x at p keeps products and sums and sends the horizon to the prime share (609 primes 4k + 1 below
   10⁴); the ring of p² places whole at 4k + 3, broken at 4k + 1 (primes below 200). Classical, not searched. Refines
   R1776, R1775, R1770. No new number (R1698).
+- **R1778** (23 Dec 2026; Tom: "work on why the nexus is the eighth turn"; then, of the wording Claude offered,
+  "yes"). The wording: "The nexus is the eighth turn because it halves the quarter turn from home to the horizon: related with itself it gives the horizon, and it is the stage's middle, half the weight each side. Its price is a length: no relation in whole numbers is an eighth turn of length 1, and the nexus's length is 2, so 2 is the nexus twice turned back a quarter, read the same from either end. At a prime the nexus's length comes out exactly when 2 is a square there, p = 8k ± 1, as the horizon's quarter turn is there exactly when p = 4k + 1. This is classical (Euler; Gauss 1801); the reading is the series'." The nexus's round on shares is the four exact points; half the stage's weight lies
+  below it; 2 is (1, 1)² turned back a quarter; (1 + x)² = 2x at primes 4k + 1; 2 a square ⇔ p = 8k ± 1, an eighth
+  turn ⇔ 8 | p − 1. Classical, not searched. Refines R1777, R1775, R1753. No new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -12981,6 +12985,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1775 recorded** (23 Dec 2026): a prime share is one relation, its prime that relation against its mirror. In *Reads and Writes* §6a, `CLAUDE.md`, `plans/prime-share.md` and `runs/prime-share/check.py`.
 - **R1776 recorded** (23 Dec 2026): 3, 7, 11 have no share because their ring holds no quarter turn. In *Reads and Writes* §6a, `CLAUDE.md`, `plans/prime-share.md` and `runs/prime-share/no-share.py`.
 - **R1777 recorded** (23 Dec 2026): the quarter turn at a prime is the horizon. In *Reads and Writes* §6a, `CLAUDE.md`, `plans/prime-share.md` and `runs/prime-share/horizon.py`.
+- **R1778 recorded** (23 Dec 2026): the nexus is the eighth turn, its length the prime 2. In *Reads and Writes* §6a, `CLAUDE.md`, `plans/prime-share.md` and `runs/prime-share/nexus.py`.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
