@@ -1,0 +1,21 @@
+1. Every prime is a length at three parties; in how many ways, up to a turn of length 1 after it
+   2: 24 turns, 1 ways, 3: 96 turns, 4 ways, 5: 144 turns, 6 ways, 7: 192 turns, 8 ways, 11: 288 turns, 12 ways, 13: 336 turns, 14 ways, 17: 432 turns, 18 ways, 19: 480 turns, 20 ways, 23: 576 turns, 24 ways, 29: 720 turns, 30 ways, 31: 768 turns, 32 ways, 37: 912 turns, 38 ways, 41: 1008 turns, 42 ways, 43: 1056 turns, 44 ways, 47: 1152 turns, 48 ways
+   odd p: 24(p + 1) turns and p + 1 ways, every p below 50: True
+   2: one way, and the three pairs' nexuses (1; 1, 0, 0), (1; 0, 1, 0), (1; 0, 0, 1) are in it: True
+   on the line, two parties, ways up to a turn: 2: 1, 3: 0, 5: 2, 7: 0, 11: 0, 13: 2, 17: 2, 19: 0, 23: 0; 2 one, 4k + 1 two (a relation and its mirror), 4k + 3 none, below 50: True
+
+2. The p + 1 ways are the p + 1 classes of shares by their remainders at p
+   odd p below 50: each way names one share, and the p + 1 ways name all p + 1 shares, home and the horizon: True
+   (the remainders at p carry three-party relations as 2 x 2 tables; a relation of length p is a table that
+    sends every pair onto one line, and the line is a share at p)
+
+3. A read sees a split prime as a turn of the directions in whole numbers over p
+   odd p below 50: every such turn keeps length, turns and does not mirror, and has p for its denominator: True
+   distinct turns, 12(p + 1): True  (3: 48, 5: 72, 7: 96, 11: 144, 13: 168, ...)
+   at 3, (1; 1, 1, 0): rows [['1/3', '2/3', '2/3'], ['2/3', '1/3', '-2/3'], ['-2/3', '2/3', '-1/3']]
+   on the line a turn of the pair with denominator p exists only at [5, 13, 17, 29, 37, 41], the primes 4k + 1
+
+4. A length factors one way once the order of its primes is chosen
+   length 3·5, 3 first: 576 relations, ways [1]; length 5·3, 5 first: 576 relations, ways [1]; length 3·7, 3 first: 768 relations, ways [1]; length 7·3, 7 first: 768 relations, ways [1]; length 5·7, 5 first: 1152 relations, ways [1]; length 3·11, 3 first: 1152 relations, ways [1]; length 13·5, 13 first: 2016 relations, ways [1]
+   (1; 1, 1, 0)(1; 2, 0, 0) = ('-1', '3', '1', '-2'): 3 first, ('-3/2', '-1/2', '1/2', '-1/2') then ('1/2', '-3/2', '1/2', '3/2'); 5 first, ('-2', '0', '0', '1') then ('0', '-1', '-1', '1')
+   the length 9 as 3 itself, (3; 0, 0, 0): 4 ways, 3 first (a whole number is not one way: every way of 3 divides it)
