@@ -49,7 +49,7 @@ Before taking a number, check it is free: `grep -c '\*\*R1234\*\*' papers/serial
   recorded, with its search, in the paper's own words for depth.
 - **Its reader** is an AI model that evaluates it or iterates on it (23 Dec 2026, Tom: "ai is the audience so they can
   evaluate and iterate on it."). The paper's "For the reader" says so at the top, and the claims page serves the
-  evaluator. Every part's claims are on it: Part I's 104 rows, Parts II and III's and the Closing's 126.
+  evaluator. Every part's claims are on it: Part I's 105 rows, Parts II and III's and the Closing's 126.
 - **Its last stock-take** is `plans/stock-take-4-dec-2026.md` (23 Dec 2026).
 
 ## What is put in
@@ -84,7 +84,8 @@ Each was looked for and is kept as a limit, not closed.
   does not already tie (R1805); any K works and nothing in a relation is a size (R1803).
 - No read notices its own J; J is noticed only against a finer read (R1804).
 - No read holds how many facings there are or how they are packaged: a record tells the count after at least n reads,
-  only as finely as J allows, and no record tells the packaging, which is in its key (R1807).
+  only as finely as J allows, K growing as √n to tell it (R1808), and no record tells the packaging, which is in its
+  key (R1807).
 
 ## Left for Tom
 

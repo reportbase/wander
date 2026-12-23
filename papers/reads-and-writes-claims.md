@@ -176,6 +176,7 @@ C16 by section, then CL for the Closing.
 | C4.12 | An array toolbar's distortion is the count's, its edge stretch (πK/2N)²; a relation space, having no N, has none. | exact | `two-toolbars.html` | repeated | R1804 | §4 "Two distortions" |
 | C4.13 | m lumped parts carry m·J, so an aggregate holds its slot only if K grows at least as √n; assumes independent errors. The assembly is new, on repeated searches. | exact | `runs/which-k/aggregate.py` | repeated | R1804, R1806 | §4 "J in an aggregate" |
 | C4.14 | Things aggregate; how is not known. | open | | | R1671 | §4 "Things aggregate; how is not known" |
+| C4.15 | A record of reads from one home is no aggregate: it fixes a further read with its reads a few times finer whatever n (3.4 times for a fifth missed, 8.25 for a tenth). Telling the count of n facings needs K growing as √(n − 1), n·J level, the level the criterion's. | exact | `runs/facings-write/aggregate.py` | none | R1808, R1807, R1804 | §4 "J and the count of facings" |
 
 ### §5. The cycle
 
