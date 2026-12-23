@@ -14,6 +14,13 @@ Merging to `main` publishes.
 | a page, a run, a plan or a paper: what it is, its params and hook, and the dated rulings behind it (R-entries) | `docs/files.md` |
 | what the smoke test checks, part by part | `docs/tests.md` |
 | the rulings in full, with Tom's words | `papers/serial-parallel-nowhere.md` (SPN), Appendix A and the R-list |
+| *Reads and Writes*: where it stands, what it rests on, what is left, how to record a ruling in it; then its map | `papers/reads-and-writes-state.md`, then `papers/reads-and-writes-map.md` |
+
+**Reads and Writes is for AI iteration** (23 Dec 2026, Tom: "this paper is for ai iteration. arrange so it's useful for
+that purpose."): a pull request that changes `papers/reads-and-writes.md` also brings `papers/reads-and-writes-state.md`
+up to date where it moves a premise, a limit or an item left for Tom, regenerates the map (`python3 -I
+runs/rw-map/build.py`), and, where it touches a check, runs `runs/rw-map/checks.sh`. Read the paper by section from the
+map, never whole.
 
 When a change adds something a later session needs, put its account in `docs/files.md` under its file, dated, in the voice
 those have, and the ruling in SPN; a new standing rule also goes in this file in a line.

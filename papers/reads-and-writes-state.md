@@ -1,0 +1,110 @@
+# Reads and Writes: the state, for a session iterating on it
+
+*Kept by hand, by the session that changes the paper, in the same pull request. It says where the paper stands, what
+it rests on and what is left, so that a session can begin from here and not from a read of all 4,600 lines. Where it
+and the paper differ, the paper stands and this page is out of date: put it right. Begun 23 December 2026 (Tom: "this
+paper is for ai iteration. arrange so it's useful for that purpose.").*
+
+## How to begin a session on the paper
+
+1. `CLAUDE.md` is already loaded: its standing rules are the wording the paper must keep, newest first in each group.
+2. Read this page.
+3. Read `papers/reads-and-writes-map.md` for the section and paragraph that the work touches, and read those lines of
+   the paper by offset, never the whole paper. The map gives every place a ruling is used.
+4. For a ruling's own words, search SPN (`papers/serial-parallel-nowhere.md`) for `**R1234**`.
+5. Before and after changing anything a check stands behind, run `runs/rw-map/checks.sh` (about two minutes).
+
+## Recording a ruling in the paper
+
+Each ruling Tom approves ("Add and record", "yes") goes into every one of these in one pull request, then the pull
+request is merged without asking (CLAUDE.md):
+
+1. **The paper**: the passage, tagged (R1234), in the section the map shows for its topic; new references in the
+   main list, alphabetical, marked "(Not opened.)" unless opened.
+2. **`CLAUDE.md`**: one line at the top of its group of standing rules, with Tom's words, what was checked, what to
+   say and never say, and the rulings it refines.
+3. **SPN**: the ruling's entry after the last one, and a "R1234 recorded" bullet after the last such bullet.
+4. **`papers/reads-and-writes-changes.md`**: a dated italic line at the end.
+5. **`docs/files.md`**: an entry for each new file, before the newest entry.
+6. **The plan** in `plans/` the work came from: a section for the ruling.
+7. **This page**, where the ruling moves a premise, a limit or an open item; then
+   `python3 -I runs/rw-map/build.py` to regenerate the map.
+8. **Checks**: a new check's script in `runs/<topic>/` with its output beside it as `.txt`, reproduced by
+   `python3 -I script | diff - script.txt`.
+
+Before taking a number, check it is free: `grep -c '\*\*R1234\*\*' papers/serial-parallel-nowhere.md`.
+
+## Where the paper stands
+
+- **What it claims.** Reproduction: known results reached by the read's route, and assemblies of classical pieces read
+  in the series' terms. It has no number of its own and predicts nothing the classical account does not (R1698,
+  confirmed by R1802). One physical prediction is registered, Ω_m = 1/π, its derivation not accepted (Closing).
+- **What it is.** Part I (§1 to §6a) is relation space and the core ideas (R1683); Part II is geometry, a and b
+  completed; Part III is a and b in other stuff, with the runs on measured data. The world-of-cycles hypothesis is a
+  separate one (R1745), stated in §15.
+- **Its claims and their searches** are on one page, `plans/assembly-claims.md`. Add a new "not found" there when it is
+  recorded, with its search, in the paper's own words for depth.
+- **Its last stock-take** is `plans/stock-take-4-dec-2026.md` (23 Dec 2026).
+
+## What is put in
+
+Named wherever a chain is stated; never "from nothing" (R1716).
+
+| Premise | Ruling | Where |
+| --- | --- | --- |
+| A finite capacity, K places, no size and no N; K a whole number of 2 or more | R1702, R1703, R1796, R1803 | §3, §4 |
+| The linear rule: comes out for three members from two conditions; for a pair rests on the pair being the same with or without a third | R1741, R1742 | §2 |
+| No facing is preferred, which sets the thumb at 1, partly true by definition | R1739, R1761 | §2 |
+| The weight, the even turn's; follows from the linear rule, the join and a peak, and is still a premise as far as data go | R1686, R1695, R1751 | §2, §3 |
+| A record keeps its order; the laws are the same at all times and places | R1786, R1788 | §6, Part II §11 |
+| For the dual vantage, that the 1 is a length (B = A) | R1766 | §6 |
+| For J in an aggregate, that parts are composed as lumped values with independent errors | R1804 | §4 |
+| For the arithmetic, a row of discrete things, same or different, and a mark | R1716 | §5 |
+
+What is no longer put in: that what is read is a relation space (the single vantage has one, R1719).
+
+## Limits recorded
+
+Each was looked for and is kept as a limit, not closed.
+
+- No record tells the whole's place, turn, size or handedness, seven numbers and a bit (R1784); the dual vantage
+  declares only the length (R1786).
+- A record tells time's order and nothing of its spacing (R1788).
+- A read's orientation is no fact by itself, only same or opposite against another (R1771).
+- What sets which place lies across is in neither the relation space nor the record (R1783).
+- The primes: 3 on the line, the half points at eight, which K a read uses, a read telling a three-party turn apart,
+  the laws that do not commute (R1800).
+- K's routes check consistency and give no number (R1802); any K works and nothing in a relation is a size (R1803).
+- No read notices its own J; J is noticed only against a finer read (R1804).
+
+## Left for Tom
+
+Seams and choices a session must not settle by itself. Remove an item when Tom rules on it.
+
+From the Part I read-through (23 Dec 2026):
+1. §3 keeps "the thumb" as R1701's metaphor, where R1757 and R1761 make it the read's unit, 1 as a ratio.
+2. §4's R1659 and R1796 paragraphs call a K named in advance and met by two routes a prediction, without R1802's
+   condition that physics not already tie the routes.
+3. §3 gives "a slot" to the play (R1596), where R1769 gives the slots to the read.
+4. §1 says the structure "follows from two relations alone", where R1716 and R1719 name what is put in.
+5. §6 calls the K and N separation "new as an assembly" (R1666), and §5 and the Closing call the chain "a candidate for
+   new" (R1716), against R1804's wording, "not found in repeated searches", never "new".
+6. §5 carries about ninety lines of three-party primes (R1791 to R1794, R1797, R1798) that may belong with §6a.
+
+Marked "not ruled" in the paper:
+7. §3, "A look and the turn": the pages put the whole relation space in two looks where §3 puts it in one read of K
+   slots; which is the read's is Tom's to say.
+8. §6, "One look, and once round": whether the dual vantage is the full turn and its record, or the declared circle
+   the record approaches.
+9. §1, "Laid straight": the chord through the pivot as the place the read is taken from, the working note's reading.
+
+Smaller:
+10. Sheppard's correction, cited for the variance only: its year, 1897 or 1898, is to be checked (R1804).
+11. The Closing's open questions still say "corner" in one item ("Is the thing read put on the corner?"); Part II and
+    Part III have not been read through since R1804.
+
+## Open questions
+
+The paper's own list is the Closing's "Open questions" (the map gives its line); the first are of relation space,
+the read and the write, and the later ones were left by the runs. The handles for a number of the series' own are two
+(R1698): tie the tick to something the hypothesis names, or name a thing's K before its data.
