@@ -27,7 +27,7 @@ These are what the Closing calls "what is ours".
 | Claim | Ruling, where | Classical pieces | Search | Nearest found |
 | --- | --- | --- | --- | --- |
 | Relation space prior to geometry; read and write as the two acts on it; the Cauchy as the stage, held as a read where classical takes it as the law of a record | R1672, R1682, R1699; §1, §2, Closing | Leibniz, Kant, Rovelli (echoes); Jaynes's transformation groups (method); the Möbius characterization (Knight 1976; Letac 1977; McCullagh 1996) | A thin search, in parts: OFS (12 Oct), RWF (28 Oct), FCL (24 Nov) and the Closing's list (the π-free path, the thumb as a synthesis bridge, K against the Cauchy) | The Möbius characterization, which needs no angle but names no read and no pair |
-| The K relation space against the N relation space | R1658, R1666; §6 | Quantization; meaningfulness (RWF) | "Resting on searches already made" (§6), none of its own | — |
+| The K relation space against the N relation space | R1658, R1666; §6 | Quantization; meaningfulness (RWF) | Thin: thirteen web searches of its own, no paper opened (`plans/kn-search.md`, 23 Dec 2026) | Cayley–Klein (the declared absolute); Stevens 1946 (permitted statistics); Barbour and Bertotti 1982 (ratios) |
 | The chain from the single vantage: a finite capacity closes into a ring; the ring rolled along a row gives the whole numbers; K equal shares, repeated, give the Cauchy; the ring before the whole numbers | R1716, R1717, R1719; §5, Closing | A cyclic order as a one-cycle permutation (Huntington); the universal cover; Dedekind's finite; division with remainder; the winding number | A thin search: some thirty web searches, two papers read, no book | McCullagh 1996 beside Series 1985; Poincaré 1895; Isaksen 2002 (the carry); circles built from the whole numbers already had (Z-torsors, Bezem et al. 2021; Prüfer) |
 | The mechanism: a thumb driven to level by which way a and b tip, with no size known, the read counted in it; the nexus where relation space and the world meet | R1756 to R1758, R1765; §5a, Closing | The lever's law; the rocking plank; the ideal gas law | A thin search: twenty web searches, few papers opened (`plans/mechanism-literature.md`) | The tracking resolver converter, the same balance put to the other use; proportion balances (Ward 1988) |
 | A prime share is one relation, its prime the relation held against its own mirror | R1775; §6a | The norm and the Gaussian primes (Gauss 1832); Fermat | Four searches (`plans/prime-share.md`) | The shares' free group with a generator per prime 4k + 1 (Eckert 1984; Tan 1996) |
@@ -82,8 +82,8 @@ Apart from these, one physical prediction is registered, Ω_m = 1/π, its deriva
 - **The searches are thin.** Only J (R1804) has had repeated searches. The chain and the mechanism, which the Closing
   puts first, rest on one thin search each. Seven of the twenty wordings were not searched at all, and two record no
   depth.
-- **The nearest neighbour is named for every main assembly but one**, the K and N relation spaces, which has had no
-  search of its own.
+- **The nearest neighbour is named for every main assembly.** The K and N relation spaces, the last without one, had a
+  thin search of their own on 23 December (`plans/kn-search.md`): Cayley–Klein, Stevens and Barbour, each with one side.
 - **The words are not yet one set.** The paper says "a candidate for new" of the chain (§5, Closing; R1716) and calls
   the K and N separation "what is new in the series as an assembly" (§6; R1666), where R1804's wording is "not found in
   repeated searches", never "new". That is a wording for Tom to settle (left for Tom with the Part I read-through).
@@ -95,7 +95,8 @@ The choice is Tom's.
 1. **Search the two the Closing leads with**, the chain and the mechanism, more deeply: a fresh agent, more than thirty
    searches, the nearest papers opened and read, and one book each (on cyclic orders and covers; on servo and
    ratio-measuring instruments).
-2. **Give the K and N separation a search of its own.**
+2. **Give the K and N separation a search of its own.** Done thinly, 23 December (`plans/kn-search.md`); its last section
+   says what would make it repeated.
 3. **Settle one set of words** for these claims across the paper, and use this page as the place they are kept: a new
    "not found" goes here when it is recorded, with its search.
 4. **Leave the wordings as they are.** Most are readings that claim little; a search would cost more than it could

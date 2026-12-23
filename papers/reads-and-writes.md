@@ -1695,8 +1695,13 @@ facings there are is its too (§2; R1764, R1769). The read is the K relation spa
 
 The two names are for what each vantage has. The relation space itself is one and the same under both, totalling π/2, an
 equal-weight slot holding π/2K of it (R1728). The contrast is "fixed from K alone, no total" against "needs the whole",
-never small against large. The separation is new as an assembly and a framing, on the searches made for neighbouring
-claims and none of its own; it gives no number (R1666, R1806).
+never small against large. The separation is new as an assembly and a framing, on a thin search of its own (thirteen web
+searches, no paper opened; `plans/kn-search.md`). Its pieces are found, and its nearest neighbours each have one side of
+it: Cayley–Klein's metric, added to a geometry with none by declaring an absolute (Cayley 1859; Klein 1871), as the dual
+vantage declares B = A; Stevens's permitted statistics, the median kept by every map that keeps order and the mean only
+by linear ones (Stevens 1946); and Barbour's shape space, where only ratios are objective and scale needs something
+outside the shapes (Barbour and Bertotti 1982). None was found holding one space two complete ways, one from K alone and
+one from the whole. It gives no number (R1666, R1806).
 
 **B = A and B*.** B = A is declared in every case where amounts are wanted; what is inferred is B*, b's true size. How
 far the true sizes stand from the declared one, B*/A, is the amounts', the paint's, as amounts are what move a thumb
@@ -4230,6 +4235,8 @@ order, the map from the records and the checklist of what must survive are in `p
   *American Journal of Physics* 84, 671.
 - Baird, E., Boeddeker, N., Ibbotson, M. R. and Srinivasan, M. V. (2013). A universal strategy for visually guided
   landing. *Proceedings of the National Academy of Sciences* 110(46), 18686–18691.
+- Barbour, J. B. and Bertotti, B. (1982). Mach's principle and the structure of dynamical theories. *Proceedings of the
+  Royal Society of London A* 382, 295–306. (Not opened.)
 - Bennett, W. R. (1948). Spectra of quantized signals. *Bell System Technical Journal* 27, 446–472. (Not opened.)
 - Bernoulli, J. (1690). *Quæstiones nonnullæ de usuris.* Acta Eruditorum.
 - Bernstein, A. J. (1966). Analysis of programs for parallel processing. *IEEE Transactions on Electronic Computers*
@@ -4439,6 +4446,7 @@ order, the map from the records and the checklist of what must survive are in `p
 - Srinivasan, M. V., Zhang, S. W., Chahl, J. S., Barth, E. and Venkatesh, S. (2000). How honeybees make grazing
   landings on flat surfaces. *Biological Cybernetics* 83(3), 171–183.
 - Staudt, K. G. C. von (1847). *Geometrie der Lage.* Nürnberg: Bauer und Raspe.
+- Stevens, S. S. (1946). On the theory of scales of measurement. *Science* 103(2684), 677–680. (Not opened.)
 - Stolfi, J. (1991). *Oriented Projective Geometry: A Framework for Geometric Computations.* Academic Press.
 - Størmer, C. (1897). Sur l'application de la théorie des nombres entiers complexes à la solution en nombres rationnels
   de l'équation c₁ arctg x₁ + … + cₙ arctg xₙ = kπ/4. *Archiv for Mathematik og Naturvidenskab* 19(3), 1–95.

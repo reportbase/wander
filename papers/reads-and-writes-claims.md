@@ -218,7 +218,7 @@ C16 by section, then CL for the Closing.
 | ID | Claim | Kind | Check or source | Searched | Rulings | Where |
 | --- | --- | --- | --- | --- | --- | --- |
 | C6.1 | The single vantage gives a and b no size; the dual vantage declares the 1 a length (B = A) and so has amounts, a total, a mean, the circle and π. | def | | | R1694, R1766 | §6 "Sizes or none" |
-| C6.2 | K and N are two relation spaces, the read's and the whole's. New as an assembly and a framing, on the searches made for neighbouring claims; it has had no search of its own. | reading |  | none | R1666, R1806 | §6 "K and N relation spaces" |
+| C6.2 | K and N are two relation spaces, the read's and the whole's. New as an assembly and a framing, on a thin search of its own; its nearest neighbours each have one side of it (Cayley–Klein's declared absolute, Stevens's permitted statistics, Barbour's ratios). | reading | `plans/kn-search.md` | thin | R1666, R1806 | §6 "K and N relation spaces" |
 | C6.3 | No record tells the whole's place, turn, size or handedness, seven numbers and a bit in space; the dual vantage declares only the length and names the rest. | limit | `runs/eight/check.py` | none | R1784, R1786 | §6 "Declared and named" |
 | C6.4 | The median is the read's, the mean the dual vantage's. | reading | | | R1580, R1605 | §6 "The median is the read's, the mean the dual vantage's" |
 | C6.5 | The two vantages are different and need not agree. | reading | | | R1615, R1710 | §6 "The two are different, and need not agree" |

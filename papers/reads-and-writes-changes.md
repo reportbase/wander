@@ -659,3 +659,7 @@ enough.*
 evaluate and iterate."; "Add and record"). "New" is said with its kind and its search: the Opening, §4 ("J in an
 aggregate"), §5, §6 and the Closing reworded; "For the reader" gains "To push it". A number is new only when predicted
 first and met.*
+
+*23 December 2026: the K and N separation searched (Tom: "Search the separation"; `plans/kn-search.md`). §6 "K and N
+relation spaces" now says it is new on a thin search of its own and names its nearest neighbours: Cayley–Klein, Stevens
+1946, Barbour and Bertotti 1982 (both added to the references, not opened).*

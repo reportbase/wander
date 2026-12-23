@@ -13265,6 +13265,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   aggregate", §5, §6 "K and N relation spaces", the Closing's "What is ours"; claims page (the "Searched" note, "Push
   what is new", rows C0.3, C4.13, C5.19, C6.2, CL.1); the state page (Left for Tom item 4 settled and removed, the rest
   renumbered); `docs/files.md`, the changes file.
+- **The K and N separation searched** (23 Dec 2026; Tom: "Search the separation"; `plans/kn-search.md`; no new rule).
+  The first search of its own for R1666's separation, after R1806 asked that each claim called new be searched deeper:
+  thirteen web searches at snippet depth, no paper opened, so thin. Every piece found; nothing found holds one space two
+  complete ways, one from K alone with no total and one from the whole, counted or declared. Nearest neighbours, each
+  with one side: Cayley–Klein (a metric added by declaring an absolute, as the dual vantage declares B = A; Cayley 1859,
+  Klein 1871), Stevens 1946 (the median permitted under order-preserving maps, the mean only under linear ones), Barbour
+  and Bertotti 1982 (only ratios objective, scale from outside). Notably the streaming literature has the sides the
+  other way round (the mean cheap, quantiles dear), because it keeps values, not shares. *Reads and Writes* §6 "K and N
+  relation spaces" names the three and the search; claims C6.2 (searched: thin); `plans/assembly-claims.md` (its row and
+  its second proposal); CLAUDE.md's R1806 line; two references added, not opened (Barbour and Bertotti 1982; Stevens
+  1946).
 - **Stock-take 4** (23 Dec 2026; Tom: "Stock take"; `plans/stock-take-4-dec-2026.md`; no new rule). What R1699 to R1804
   gained after R1698: nothing offered as evidence for the cycle; the premises fewer and named (R1719, R1761, R1742); the
   read alone and its mechanism; the limits catalogued; candidate assemblies (R1716, R1775, R1756, R1804). Costs named:
