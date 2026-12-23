@@ -13248,6 +13248,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   "follows from two relations alone", where R1716 and R1719 name what is put in; §6 calls the separation "new" as an
   assembly (R1666), where R1804's wording is "not found in repeated searches"; and §5 carries about ninety lines of
   three-party primes (R1791 to R1794, R1797, R1798) that may belong with §6a.
+- **Assembly claims gathered** (23 Dec 2026; Tom: "1 than 2"; `plans/assembly-claims.md`; no new rule). Every place
+  *Reads and Writes* says a thing was not found in print, or not searched for, on one page: six main assemblies, twenty
+  wordings, five small results, each with its pieces and its search. Only J (R1804) has had repeated searches; the chain
+  (R1716) and the mechanism (R1756) one thin search each; the K and N separation (R1666) none of its own. The paper's
+  "candidate for new" (R1716) and "new as an assembly" (R1666) are left for Tom against R1804's wording.
 - **Sharing K** (23 Dec 2026; Tom: "yes, work on sharing K"): `plans/sharing-k.md`, `runs/sharing-k/`. One read's K
   slots, the third share free, are K even wedges round the axis and hold the whole. K₁ × K₁ slots for two reads in
   one act lose 0.0817 bits at 2 × 2, tending to (ln 8π − 3)/ln 2 = 0.3234. One read an act with the handover between
