@@ -548,3 +548,9 @@ is two declarations, that the acts are even and how long each is. The open quest
 and not ruled (`plans/untold-time.md`).*
 *23 December 2026: R1788 recorded (Tom: "Record the ruling"). §11's "What no record tells about time" states it as
 ruled, and the open question on the tick cites it.*
+*23 December 2026: the repeats added since 22 December trimmed, about 470 words, no claim changed and every ruling tag
+and run code kept. Homes: a read's orientation in §5 (§2, §7 and the closing point to it), what no record tells in
+§11, what the dual vantage declares and the bridge of the mechanism in §6 and §5a, what the chain puts in in §5's
+"From the single vantage", the tick's bounds in §15, the near field with n other parties in §1. The closing's open
+question on what lies across a read is now three: what sets the place across, which laws are not the same in a mirror,
+and why a shape has the members it has (Tom: "Trim the repeats").*
