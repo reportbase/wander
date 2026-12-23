@@ -506,3 +506,6 @@ the eighth turn" after "Why the quarter turn is the horizon".*
 *23 December 2026: §10 has "One K, and a ring of reads" (Tom: "yes, work on sharing K"): one read uses all of K;
 divided between two reads it loses up to 0.3234 bits; taken in turn, with the handover between, none. The reading is
 offered and not ruled (`plans/sharing-k.md`).*
+*23 December 2026: R1780 recorded (Tom: "yes, record the ruling"). §10's "One K, and a ring of reads" states it as
+ruled, the Opening says a vantage's reads are taken one an act, and the open question on sharing K is gone; which
+place lies across from act to act stays open.*

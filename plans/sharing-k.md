@@ -1,7 +1,7 @@
 # How one K stands to a vantage's reads in space
 
 *Working note, 23 December 2026 (Tom: "yes, work on sharing K"). Exact mathematics, no data. The reading at the end is
-offered and not ruled. Script and output: `runs/sharing-k/`.*
+ruled, R1780 (the same day). Script and output: `runs/sharing-k/`.*
 
 **The question.** From one home a whole ring of places lies across, and home with each is a read (R1772). A single
 vantage has one finite capacity, K (R1703). If every read of the ring held K slots at once, the vantage would hold
@@ -53,5 +53,6 @@ that is what removes the overlap. Which place lies across in a given act is not 
 **Classical.** The even weight kept by doubling (Ulam and von Neumann 1947, in the squares); that a turn has an axis
 (Euler); the mutual information of a two-dimensional Cauchy. The reading was not searched for.
 
-**The wording offered.** "One act is one read, and that read has all of K. K is not divided among a vantage's reads:
-they are taken in turn, an act each, and with the kept slot laid over the whole between acts nothing is lost."
+**The wording, ruled as R1780** (Tom: "yes, record the ruling"). "One act is one read, and that read has all of K. K
+is not divided among a vantage's reads: they are taken in turn, an act each, and with the kept slot laid over the
+whole between acts nothing is lost."

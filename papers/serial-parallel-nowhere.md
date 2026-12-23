@@ -10340,6 +10340,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   The wording: "2 is a square at p = 8k ± 1 because the nexus's length is the eighth turn and the eighth turn back added together, and at a prime the p-fold keeps exactly the values of the ring of p places: it keeps the nexus's length exactly when it carries the eighth turn to itself or back, p = 8k ± 1, the same count as on the line, where p turns of the nexus and p of its mirror keep the length then and turn it round at 8k ± 3. Where the horizon is at p, 2 is the nexus twice over the horizon, a square exactly when the quarter turn halves. This is classical (Gauss 1801, 1808); the reading is the series'." On the line (1, 1)^p + (1, −1)^p = ±2^((p+1)/2), + exactly at 8k ± 1; at p the p-fold
   keeps z + 1/z, z an eighth turn on p² places, exactly then; 2 = (1 + x)²/x where the horizon is at p; Gauss's lemma
   by doubling. Classical, not searched. Refines R1778, R1777. No new number (R1698).
+- **R1780** (23 Dec 2026; Tom: "yes, work on sharing K"; then, of the wording Claude offered, "yes, record the
+  ruling"). The wording: "One act is one read, and that read has all of K. K is not divided among a vantage's reads:
+  they are taken in turn, an act each, and with the kept slot laid over the whole between acts nothing is lost." One
+  read's K slots, the third share left free, are K even wedges round the axis and hold the whole; a ring of K goes
+  round one axis, so it is one read's. K₁ × K₁ slots for two reads in one act fall short by 0.0817 bits at 2 × 2,
+  tending to (ln 8π − 3)/ln 2 = 0.3234. In turn, the handover between, each act gives log₂ K bits and none shared
+  (two million draws agree). Settles what R1772 left open. Put in: that K is what one act holds. Not settled: which
+  place lies across in a given act (R1739). Classical pieces, the reading not searched (`plans/sharing-k.md`).
+  Refines R1772, R1703, R1706. No new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
