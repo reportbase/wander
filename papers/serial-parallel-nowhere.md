@@ -13037,6 +13037,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   only a roll about home does. Eight rules give records no test here tells apart (chi-squared 938 to 1,079 on
   1,023); one that looks at the paint leans at once. The rule sets only how the narrowing divides, most evenly of
   the fixed rolls tried at a quarter roll (0.491 at K = 2). No ruling; the wording offered is in the note.
+- **What a record cannot tell** (23 Dec 2026; Tom: "Gather the list"): `plans/untold.md`, `runs/untold/`. The four
+  untold things of R1635, R1771, R1764 and R1783 are of different kinds. Never told: where the whole stands, which
+  way it is turned, how large it is, and which of a mirror's two (seven numbers and a bit in space, four and a bit
+  in the plane; the count shows no more, classical, bundle adjustment's). Told by more reads: distances, how
+  vantages stand to each other, the number of facings. Kept as the key: K, the rule for the place across, which
+  thing is which. No ruling; the wording offered is in the note.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

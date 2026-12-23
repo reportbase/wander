@@ -519,3 +519,7 @@ pair's cycle brings in the third member, the kept slot could set the roll, and n
 and not ruled (`plans/place-across.md`).*
 *23 December 2026: R1783 recorded (Tom: "Record the ruling"). §10's "What sets the place across" states it as ruled,
 §5's "The pair" points to it, and the open question keeps only what sets the place across for a thing in the world.*
+*23 December 2026: §11 has "What no record tells" (Tom: "Gather the list"): what no record tells is of the whole,
+seven numbers and a bit in space, four and a bit in the plane, and that count is complete; the rest is told by more
+reads or kept as the record's key. Offered and not ruled (`plans/untold.md`). Triggs et al. 2000 added to the
+references.*
