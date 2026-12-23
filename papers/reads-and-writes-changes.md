@@ -644,3 +644,8 @@ section "For the reader" at the top; the claims of Part I gathered with their ki
 *23 December 2026: the claims of Parts II and III and the Closing added to `papers/reads-and-writes-claims.md` (Tom:
 "Claims for Parts II and III"), 228 claims in all; "For the reader" and "How this paper is kept" now say every claim. No
 passage changed.*
+
+*23 December 2026: Parts II and III read through (Tom: "Read Parts II and III"). §16 "What counts": the single vantage
+"reads the π-free part of geometry", not "is" it (R1642, R1694). §10: "inside the octant" for "inside one facing"
+(R1744). §16 "What stays a reading": two routes agreeing check consistency (R1802). Seams left for Tom on the state
+page.*

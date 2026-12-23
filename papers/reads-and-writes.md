@@ -2648,10 +2648,10 @@ rim (Euler 1777; Gauss 1828); the plane's chart keeps both because a line times 
 in a curve. With three parties read in slopes, the turn's compositions keep one metric up to scale, the one whose area
 is the 2D Cauchy, with curvature +1 at every point. Other laws give other curvatures but are not relation spaces: the
 boost's compositions keep Beltrami's, −1; adding and scaling, the compositions of independent amounts, keep only flat
-ones. The curve is in every piece: a small triangle deep inside one facing, corners at rational slopes, has excess
-equal to its weighted area at every size, so no circle and no total are needed to have it; the octant's excess is a
-quarter turn as a count (each corner's half-slope 1), and only its area names π/2. The plain area in slopes misses by
-exactly the weight there: the curve is carried in the weight.
+ones. The curve is in every piece: a small triangle deep inside the octant, corners at rational slopes, has excess equal
+to its weighted area at every size, so no circle and no total are needed to have it; the octant's excess is a quarter
+turn as a count (each corner's half-slope 1), and only its area names π/2. The plain area in slopes misses by exactly
+the weight there: the curve is carried in the weight.
 
 The single vantage finds it without B: each corner's turn kept as a slope, the three composed by tangent addition,
 miss closing by a leftover slope equal, as the triangle shrinks, to its weight times its area; positive for the turn,
@@ -3930,12 +3930,12 @@ Cauchy, since the chord's fold has a whole bit too (R1686).
 This section takes stock: what counts, what was reached without π, where the two vantages part and why, where the read
 wins, what stays a reading, and how far it all persuades.
 
-**What counts.** The thesis is reproduction (R1598; Tom: "Reproducing known dhv results with shv math is the thesis.
-The stretch goal is new results, and that now seems more and more likely"): known results of the dual vantage got
-again by the single vantage's math. New results are not hunted (R1599). The single vantage is the π-free geometry
-carried into physics by the Cauchy reimagined as the stage (R1600; Tom: "It's not a small reformulation, it's the pi
-free version of geometry."), beside Wildberger's rational trigonometry (2005), π-free but with no even weight on
-directions; π-free proofs show it exists as a structure of its own (R1602).
+**What counts.** The thesis is reproduction (R1598; Tom: "Reproducing known dhv results with shv math is the thesis. The
+stretch goal is new results, and that now seems more and more likely"): known results of the dual vantage got again by
+the single vantage's math. New results are not hunted (R1599). The single vantage reads the π-free part of geometry, a
+vantage and never the thing it holds (R1642, R1694), carried into physics by the Cauchy reimagined as the stage (R1600;
+Tom: "It's not a small reformulation, it's the pi free version of geometry."), beside Wildberger's rational trigonometry
+(2005), π-free but with no even weight on directions; π-free proofs show it exists as a structure of its own (R1602).
 
 The two vantages are fundamentally different and need not agree; that they typically do is found case by case, never
 owed (R1710). Drawn, they are one turn in two charts with one weight, which is why the numbers that ask no chart and
@@ -4020,8 +4020,9 @@ relation space.
 
 **What stays a reading.** What sets K for a thing (R1659): shot noise was reproduced (KMS, Fermi GBM, entropy within
 0.014 bits of the binomial's, K_eff = √(πen/2) to 0.71%), and a Fabry–Pérot cavity's finesse is K, transmission the
-density in tan(δ/2) and the reach 1 + (2𝓕/π)² exactly, though on the measured wedge cavity the routes parted (FPK);
-Tom: "inferring k through logic is fine for now". Energy not at a point (R1607), how much of B is counted (R1608) and
+density in tan(δ/2) and the reach 1 + (2𝓕/π)² exactly, though on the measured wedge cavity the routes parted (FPK); Tom:
+"inferring k through logic is fine for now". Where two routes agree, they check consistency and give no number of the
+series' own (§4, "What K's routes give"; R1802). Energy not at a point (R1607), how much of B is counted (R1608) and
 facts relative to an observer have no data test that would not be the play's physics reproduced. The weight on the
 relation space is the stage, a premise; no data settle it (R1695), and the runs once cited for it (FWD, ISO) show how
 their plays paint.
