@@ -183,3 +183,25 @@ under a second.
 Classical (Rodrigues 1840; Hamilton 1843; Hurwitz 1898), not searched. The reading: three is where the premises' symmetry
 is a relation. Not a claim about why space has three dimensions; the spin sign is classical physics, mentioned in
 conversation and not in the paper.
+
+## How a prime splits at three parties (R1797)
+
+23 December 2026. Tom: "Three-party primes", the fourth open question of `plans/prime-guidepost.md`; "Add and record".
+`runs/pair-three-parties/primes.py`, exact, about 2 minutes.
+
+1. Relations of length p, odd p below 50: 24(p + 1), in p + 1 classes under a turn of length 1 taken after. At 2: 24,
+   one class, holding (1; 1, 0, 0), (1; 0, 1, 0), (1; 0, 0, 1). The line, up to its four turns: 2 one, 4k + 1 two,
+   4k + 3 none.
+2. Over the remainders at p, i ↦ [[0, −1], [1, 0]], j ↦ [[x, y], [y, −x]] with x² + y² = −1: a relation of length p
+   is a table of rank 1, its image a share at p. Each class names one share, the p + 1 classes all p + 1 (odd p < 50).
+3. q ↦ (v ↦ q v q̄ / p): rational, orthogonal, det 1, denominator exactly p; 12(p + 1) distinct (odd p < 50). At 3,
+   (1; 1, 1, 0) gives rows (1/3, 2/3, 2/3), (2/3, 1/3, −2/3), (−2/3, 2/3, −1/3). Pythagorean turns over p only at
+   4k + 1.
+4. For 3·5, 5·3, 3·7, 7·3, 5·7, 3·11, 13·5: every relation of that length (576 to 2,016) has exactly one class of left
+   factor of the first prime's length. (1; 1, 1, 0)(1; 2, 0, 0) = (−1; 3, 1, −2), factored both ways. 3 itself has
+   four.
+
+Classical (Hurwitz 1919: the Hurwitz order, H/pH ≅ M₂(F_p) for odd p, right ideals of norm p as P¹(F_p); Conway and
+Smith 2003: factoring unique up to unit migration once the order of the norms is fixed), cited from memory, not
+searched. The reading: the shares at p are how p splits at three parties; factoring in order is R1795's in order.
+Not shown: that a read tells a turn over p apart from others.
