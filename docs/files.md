@@ -1,4 +1,4 @@
-*What no record tells about time (23 Dec 2026, Tom: "Work on time").* `plans/untold-time.md`, `runs/untold-time/check.py` (about 7 s): a record tells the order of its acts and not their spacing; a law put in leaves a start and a pace; a tick is two declarations, that the acts are even and how long each is. A passage in *Reads and Writes* §11; not ruled.
+*What no record tells about time (23 Dec 2026, Tom: "Work on time").* `plans/untold-time.md`, `runs/untold-time/check.py` (about 7 s): a record tells the order of its acts and not their spacing; a law put in leaves a start and a pace; a tick is two declarations, that the acts are even and how long each is. A passage in *Reads and Writes* §11; ruled as R1788 (Tom: "Record the ruling").
 
 *Which thumbs give exact points (23 Dec 2026, Tom: "Thumbs and exact points"; "Add and record"; R1787).* `runs/prime-share/thumbs.py` and `thumbs.txt` (three parts, about 40 s, `python3 -I`): four exact points for a thumb in the square class of 1, six for 3, two otherwise, over 225 thumbs; steps home only 1, 2, 3, 4, 6; the naming t ↦ 1/t keeps the count and leaves only t = 1. In `papers/reads-and-writes.md` §6a.
 

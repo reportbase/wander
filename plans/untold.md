@@ -41,7 +41,7 @@ adjustment (Triggs et al. 2000) and of a map made from directions alone.
 
 **4. Not a record's at all, being the paint's or an amount.** What the thing is (R1705); how much there is, N (R1675);
 a strength by itself (R1709); how long the acts took, since a record has an order and counts acts, and the tick is not
-named (R1698).
+named (R1698; R1788).
 
 **Is the list complete?** The first kind is, for places: that is what the count shows. The others are what the paper's
 own acts and rulings give, and nothing here shows there are no more.
