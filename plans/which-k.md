@@ -23,3 +23,19 @@ The reading: φ(K) prices naming the edges, not the read; nothing picks K but th
 
 Not checked: whether relatings counted as work, rather than roots, single out a K. They would be the writer's cost,
 not the read's, which is one act given whole (R1780), and the numbers grow with K whichever route is taken.
+
+## Where physics steps in (R1801)
+
+23 December 2026. Tom: "as far as k, it literally is the bridge between discrete and continuos, a small k is
+unlikely"; "geometry would have no idea about what vs large, it has no logic calculates nothing"; "that's where physics
+steps in"; "Add and record".
+
+Relation space has no size and calculates nothing, so it says nothing of whether K is small or large; the same
+geometry is free at every K. Where K falls for a thing is physics': how many parts it has, how it aggregates. That most
+things have a large K is the world's, never the stage's. A reading; no check.
+
+Next, offered: K from physics by two routes that share no premise (R1659). One pair to look at first: R1659's parts
+route, K ≈ √(πen/2) ≈ 2.07√n for n independent parts, against the standard quantum limit, a phase resolved to about
+1/√n, which set against the nexus step π/K gives K ≈ π√n ≈ 3.14√n. Same scaling, coefficients apart by about half;
+not checked whether the two count the same thing. R1659's notes say an earlier route reproduced shot noise, so read
+that first.

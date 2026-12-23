@@ -918,6 +918,14 @@ physics", below; R1659), and a K named before its data is the prediction R1698 a
 Niven 1956; a refined partition never loses entropy, Cover and Thomas 2006); the reading is the series'
 (`runs/which-k/check.py`).
 
+**Where physics steps in** (R1801). K is where the relation space, continuous, meets a count, discrete, and it is that
+at every K. Relation space has no size and calculates nothing, so it says nothing of whether K is small or large: the
+same geometry is free at every K (R1669), and the stage's quantities running one way as K grows describe the Ks side by
+side, never a lean toward large ones. Where K falls for a thing is where physics steps in: how many parts it has, how it
+aggregates. That most things have a large K, so that what is seen reads as continuous, is the world's if it is so, never
+the stage's; a thing of few parts, two outcomes and no more, has a small one. So a test of K takes it from physics
+twice, by routes that share no premise (below; R1659).
+
 **K is the connection to physics.** Because K is unitless and named by both sides, it is what can be measured across
 them: only when routes sharing no premise agree on one thing's K, from its parts (about √(πen/2) for n independent
 ones), its nexus step (π/K) or its reach ((2K/π)²), step and reach tied (range about 4/w²). One route is a reading;
