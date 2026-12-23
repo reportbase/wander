@@ -1141,14 +1141,14 @@ the Cauchy in its slope at every height; the axis's is even in its component (Ar
 j/K. What is faced is the pair's home, inside the read, and the axis is outside it; so the axis is not depth, a name a
 writer gives to whichever member it means.
 
-**The pair** is a home and what lies across it (R1739), and the stage prefers neither. Written as home, across and axis,
-three members give six reads; one renaming carries any to any other, and the weight is the same under every renaming.
-The orientation, the direction faced, gives the home (R1744). With two members only one is left to lie across, and the
-pair is settled. With three, what lies across is a place in the relation space of the other two: the horizon of a is
-every way b and c stand to each other, and a read runs from home toward any place in it with the same Cauchy, b and c
-its two ends. A turn that only carries the three members into one another changes which is home and never which way
-round they run; a quarter roll about home puts the third member across. What lies across is not known, and the
-orientation is carried and never made (below).
+**The pair** is a home and what lies across it (R1739), and the stage prefers neither. Written as home, across and
+axis, three members give six reads; one renaming carries any to any other, and the weight is the same under every
+renaming. The orientation, the direction faced, gives the home (R1744). With two members only one is left to lie
+across, and the pair is settled. With three, what lies across is a place in the relation space of the other two: the
+horizon of a is every way b and c stand to each other, and a read runs from home toward any place in it with the same
+Cauchy, b and c its two ends. A turn that only carries the three members into one another changes which is home and
+never which way round they run; a quarter roll about home puts the third member across. What sets the place across is
+in neither the relation space nor the record (§10; R1783), and the orientation is carried and never made (below).
 
 **The orientation is carried, never made** (R1770). The orientation is one bit, which way the read's ring runs from home
 through the nexus to the horizon: on the ring home and the horizon are the join's two sides (R1736), so to say which is
@@ -2251,21 +2251,21 @@ So the ring of reads is all there at once in the relation space, and a vantage h
 what one act holds is put in, and which place lies across in a given act is taken up next. The pieces are classical;
 the reading was not searched for. **Checked** (`runs/sharing-k/check.py`; `plans/sharing-k.md`).
 
-*What sets the place across.* Nothing in a pair's cycle does. Relating, the exchange, the handover and reading back
-past the horizon all leave the third member's share as it was, so only a roll about home can bring another place
-across. The kept slot could set the roll: slot j can point at the place across j/K of the way round. But nothing says
-it must, and no record can tell. After an act the next place is even over the whole, so any rule that does not look at
-the paint gives the same log₂ K bits and the same records; eight rules, ten acts each on a million places, could not
-be told apart. A rule that turns the place across to where the thing lies shows at once, near being kept for 0.293 of
-the weight and not half.
+*What sets the place across.* Nothing in relation space does, and no record can tell what did (R1783). Relating, the
+exchange, the handover and reading back past the horizon all leave the third member's share as it was, so only a roll
+about home can bring another place across. The kept slot could set the roll: slot j can point at the place across j/K
+of the way round. But nothing says it must. After an act the next place is even over the whole, so any rule that does
+not look at the paint gives the same log₂ K bits and the same records; eight rules, ten acts each on a million places,
+could not be told apart. A rule that turns the place across to where the thing lies shows at once, near being kept for
+0.293 of the weight and not half.
 
 So what set the place across is not in the record, and has to be kept with it if the record is to place a direction:
 the same record under two rules is two places. In this it is like the orientation (§5; R1771). What a rule does change
 is how the narrowing divides between a direction's two ways. Never rolled, one way gets none of it. At K = 2 a quarter
 roll every act, which puts the axis across, gives the narrower way 0.491 of it, nearly the even half and the most of
-the fixed rolls tried; rolled at random from outside it gets 0.376. That makes the quarter roll the best for placing a
-direction, the two thumbs crossed taken in turn, and not a thing the read asks for. The reading is offered and not
-ruled. **Checked** (`runs/place-across/check.py`; `plans/place-across.md`).
+the fixed rolls tried; rolled at random from outside it gets 0.376. That makes the quarter roll the best of those
+tried for placing a direction, the two thumbs crossed taken in turn, and not a thing the read asks for. The pieces are
+classical; the reading was not searched for. **Checked** (`runs/place-across/check.py`; `plans/place-across.md`).
 
 A screen of half-width slope 1.2 on a 16:9 window takes about 1.78 of the 2π in front, some 28% of directions and
 weight; no flat screen reaches the horizon (`sky-city.html`). An equal-area disc reads as a ball and gives the read a
@@ -3746,9 +3746,9 @@ Kant and Rovelli are echoes; Klein's programme is the form of the sort.
   R1771, R1773). A read's orientation is made and changed by nothing in a cycle, and by itself is no fact; a pair's is
   given by the members outside it, and two reads' by a paint, or a law of paint, that is not the same in a mirror.
   Which laws of the world are so is physics' question, and is not worked. What sets which place lies across from one
-  act to the next is in neither the stage nor the record (§10; R1780), which is offered and not ruled. Whether the
-  dual vantage declares a handedness as it declares a length is not ruled (R1771). Why a shape held whole has the
-  members it has is open; a read cannot tell how many there are (§2; R1732, R1764).
+  act to the next is in neither the relation space nor the record (§10; R1783); what does set it, for a thing in the
+  world, is not known. Whether the dual vantage declares a handedness as it declares a length is not ruled (R1771).
+  Why a shape held whole has the members it has is open; a read cannot tell how many there are (§2; R1732, R1764).
 - *Why a pair is the same pair with or without a third* (§2; R1742). For a pair by itself linear recombination, and so
   the Cauchy, follows from it or is put in. With three, it comes out of two conditions, and why a read should be every
   mixture of its home and what lies across is open too (R1741).

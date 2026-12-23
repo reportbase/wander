@@ -10358,6 +10358,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   tables at 2 all have det 1; a ring's reversal is a turn only for 1 or 2 places; a two-slot read still shows its
   orientation. Classical, not searched. Rules the remark left open under R1781. Refines R1781, R1770, R1771. No new
   number (R1698).
+- **R1783** (23 Dec 2026; Tom: "yes, work on what sets the place across"; then, of the wording Claude offered,
+  "Record the ruling"). The wording: "Nothing in relation space sets which place lies across next, and no record can
+  tell what set it: under any rule that does not look at the paint, every act gives the same log₂ K bits. A pair's
+  cycle never brings in the third member; only a roll about home does. The rule is not in the record, and has to be
+  kept with it for the record to place a direction." Relating, the exchange, the handover and reading back past the
+  horizon leave the third member's share as it was (symbols). After an act the next place is even over the whole
+  whatever was kept (R1780), so a rule made from the record, fixed, or set from outside gives the same records:
+  eight rules, ten acts each on a million places, chi-squared 938 to 1,079 on 1,023. A rule that turns the place
+  across to where the thing lies leans at once, near kept for 0.293 of the weight. The kept slot can set the roll
+  and nothing says it must. A rule changes only how the narrowing divides between a direction's two ways: at K = 2 a
+  quarter roll every act gives the narrower way 0.491, the most of the fixed rolls tried (simulated). Not known:
+  what sets the place across for a thing in the world. Classical pieces, the reading not searched
+  (`plans/place-across.md`). Refines R1780, R1739, R1771. No new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no

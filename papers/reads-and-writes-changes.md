@@ -517,3 +517,5 @@ made" points to it.*
 *23 December 2026: §10 has "What sets the place across" (Tom: "yes, work on what sets the place across"): nothing in a
 pair's cycle brings in the third member, the kept slot could set the roll, and no record can tell what did. Offered
 and not ruled (`plans/place-across.md`).*
+*23 December 2026: R1783 recorded (Tom: "Record the ruling"). §10's "What sets the place across" states it as ruled,
+§5's "The pair" points to it, and the open question keeps only what sets the place across for a thing in the world.*
