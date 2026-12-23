@@ -472,6 +472,14 @@ orientation by itself is no fact and that what is given is how orientations stan
 hemisphere's density is the reads toward every place across, taken together. §10's "How this stands to §2" says so in
 place of "not ruled", with what "together" means; §2, §5, §7 and "What the read alone holds" follow. Where §10 said
 one read gives a direction in space, it is one pivot, a direction taking two reads.*
+*23 December 2026: Part III (§12 to §16) read through against the rulings to R1772 (Tom: "yes, read Part III"). The
+part's opening no longer lists buckets and streams among a and b in other stuff (R1692). §13's light names its two
+relations, and a pull is marked as not settled between one read and the reads of two vantages taken together (R1632,
+R1772). §14's contact is in a and b (R1724), and its balls are no longer A and B. §15 says which of its writes are
+kept in the world and which are bookkeeping about data (R1746), and points from the beam's step rule to §5a (R1755).
+§16 gives the totals to the shape held whole (R1769) and B = A as a declared length (R1766). Things no longer read
+(R1679). Each section opens by naming what it holds, and the longest passages are opened into paragraphs. No number is
+changed.*
 *23 December 2026: R1773 recorded (Tom: "work on what of the world two reads share"; "yes"). §5 has "What the world
 gives two reads" after "Where it was given"; the Closing's open question now asks which laws of the world are not the
 same in a mirror.*

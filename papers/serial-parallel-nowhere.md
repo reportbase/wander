@@ -12944,6 +12944,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   and marks as not ruled whether it is one read. No new claim.
 - **R1772 recorded** (22 Dec 2026): a read in space is one relation, the hemisphere every read across taken
   together. In *Reads and Writes* §2, §5, §7, §10 and `CLAUDE.md`, with `runs/space-read/`.
+- **Part III of *Reads and Writes* reread** (23 Dec 2026; Tom: "yes, read Part III"): §12 to §16 against the rulings
+  to R1772; what was stale put right, no number changed. Open, found by the reading: whether a pull at a place is
+  one read (R1632) or the reads of two vantages taken together (R1772).
 - **R1773 recorded** (23 Dec 2026): what the world gives two reads is a paint not the same in a mirror. In *Reads and Writes* §5 and the Closing, `CLAUDE.md`, `plans/orientation.md` and `runs/orientation/shared.py`.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
