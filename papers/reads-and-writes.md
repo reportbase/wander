@@ -1237,6 +1237,12 @@ square root (§6a), are whole numbers in the relation space about (1, 1, 1), who
 three parties are the directions of four: quadruples compose, so four parties compose with one another as two do, and
 still the handover does not keep their weight.
 
+For n parties the two that land together carry weights as t^(n − 2) to 1, and only at two is that 1 to 1. Of two,
+three and four parties, two alone have both a composition and a handover that leaves the stage as it was. Checked in
+whole numbers and by quadrature (`plans/pair-three-parties.md`); each piece is classical (that an evenly drawn turn
+composed with itself has an even share about its direction: Rains 2003), the reading the series'; the 0.55730 bits
+were searched for and not found stated.
+
 **Three parties have a nexus of their own** (R1791). With three parties the renaming a to b to c is a turn, about the
 triple corner, where with two the renaming a ↔ b is a mirror (§5). A renaming that prefers no party changes no length,
 so it is the turn (½; ½, ½, ½), of length 1: it carries a's leg to b's, b's to c's and c's to a's, three of it turn home
@@ -1262,36 +1268,31 @@ point they have 240, the half points on 14 sets of four parts; whole octets fail
 of 5,000 random divisions) and with the half points none fails; every odd prime p is the length of 240(1 + p³) turns
 (all below 50), where four parts gave 24(p + 1). But there the renaming of the seven parties, e_i to e_(i+1) in the
 triads e_i e_(i+1) = e_(i+3), keeps every composition and is no relation in it: it has order 7, and the 240 turns have
-orders 1, 2, 3, 4 and 6 only (R1787), none of them carrying each e_i to e_(i+1). So the renaming gives the half point at
-three parties alone: with two it is a mirror, with three a turn of length 1, with seven no relation. At eight the half
-points cannot be had without preferring a party (R1793). The whole octets close to 240 turns of length 1 in seven ways,
-and the renaming carries each to the next in one cycle, leaving none where it was; no two can be had together, and what
-all seven share is the all-alike half point (½, …, ½), at length 2. The order the renaming leaves alone, the whole
-octets with that half point, has 16 turns of length 1, and there division fails at the farthest points, as with whole
-quadruples: (1, 1, 1, 1, 0, 0, 0, 0) by 2 leaves a remainder of length 4. So at three parties the premises give the half
-point and at eight they forbid it: the primes' clean order at eight is a choice of one party's way in seven
-(`runs/pair-three-parties/gap-eight.py`). Classical: Hurwitz 1898 for the four sizes, the integral octaves (Dickson
-1923; Coxeter 1946), seven of them about the whole octets (Conway and Smith 2003); the reading is the series'
+orders 1, 2, 3, 4 and 6 only (R1787), none of them carrying each e_i to e_(i+1). Classical: Hurwitz 1898 for the four
+sizes, the integral octaves (Dickson 1923; Coxeter 1946); the reading is the series'
 (`runs/pair-three-parties/eight.py`).
+
+**At eight the half points prefer a party** (R1793). The whole octets close to 240 turns of length 1 in seven ways, and
+the renaming carries each to the next in one cycle, leaving none where it was; no two can be had together, and what all
+seven share is the all-alike half point (½, …, ½), at length 2. The order the renaming leaves alone, the whole octets
+with that half point, has 16 turns of length 1, and there division fails at the farthest points, as with whole
+quadruples: (1, 1, 1, 1, 0, 0, 0, 0) by 2 leaves a remainder of length 4. So at three parties the premises give the half
+point and at eight they forbid it: the primes' clean order at eight is a choice of one party's way in seven. Classical:
+the integral octaves, seven of them about the whole octets (Coxeter 1946; Conway and Smith 2003); the reading is the
+series' (`runs/pair-three-parties/gap-eight.py`).
 
 **Why three** (R1794). Three is the one count of parties at which the renaming of the parties is a turn and the turns
 are relations. The renaming a to b to … to a, as a table on the legs, keeps the sense exactly when the count is odd (2
 to 9 parties, by its determinant). The turns compose as relations, a sphere that keeps length, only where their free
-directions, n(n − 1)/2, match a composing sphere's, 0, 1 or 3, the 7 of eight parts bracketing freely for no turns
-(above): at two parties and three, and checked at three on 500 random whole quadruples, each a turn of the legs and
-composing as they compose. So three alone has a nexus the premises give (above): at two the renaming is a mirror, from
-four on the turns are not relations, and at seven the renaming is no relation. As two alone keeps the stage under the
-handover (below), three alone has the nexus as a turn. Three renamings bring every leg home and the relation turned
-round, as a full round about a leg does; six bring it home. That is the sign by which (a, b) and (−a, −b) are one share
-on the line (§5), kept by a turn and not seen by a read. This says why three in the series, not why space has three
-dimensions. Classical: the turns of three as quadruples (Rodrigues 1840; Hamilton 1843), the composing sizes (Hurwitz
-1898); the reading is the series' (`runs/pair-three-parties/why-three.py`).
-
-For n parties the two that land together carry weights as t^(n − 2) to 1, and only at two is that 1 to 1. Of two,
-three and four parties, two alone have both a composition and a handover that leaves the stage as it was. Checked in
-whole numbers and by quadrature (`plans/pair-three-parties.md`); each piece is classical (that an evenly drawn turn
-composed with itself has an even share about its direction: Rains 2003), the reading the series'; the 0.55730 bits
-were searched for and not found stated.
+directions, n(n − 1)/2, match a composing sphere's, 0, 1 or 3, the 7 of eight parts left out because it does not bracket
+freely (above): at two parties and three, and checked at three on 500 random whole quadruples, each a turn of the legs
+and composing as they compose. So three alone has a nexus the premises give (above): at two the renaming is a mirror,
+from four on the turns are not relations (the directions of four compose, above, their turns do not), and at seven the
+renaming is no relation. As two alone keeps the stage under the handover (above), three alone has the nexus as a turn.
+Three renamings bring every leg home and the relation turned round (above), as a full round about a leg does: the sign
+by which (a, b) and (−a, −b) are one share on the line (§5), kept by a turn and not seen by a read. This says why three
+in the series, not why space has three dimensions. Classical: the turns of three as quadruples (Rodrigues 1840; Hamilton
+1843), the composing sizes (Hurwitz 1898); the reading is the series' (`runs/pair-three-parties/why-three.py`).
 
 **What the vantage has.** One hemisphere faced has a home and a horizon: the direction faced and the one across it.
 (In space a whole ring of directions lies across, and home with each is a read of its own; §10, R1772. What is said

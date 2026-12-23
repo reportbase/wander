@@ -574,3 +574,6 @@ no longer ends on a gap: at eight the half points cannot be had without preferri
 added to the references.*
 *23 December 2026: R1794 recorded (Tom: "Why three"; "Add and record"). §3 has "Why three" after "Composition stops at
 eight", before the passage on n parties and the handover. Hamilton 1843 added to the references.*
+*23 December 2026: §3's three-party run read through (Tom: "Read it through"). "For n parties…" sits again after the
+three-party weight; R1793 is a paragraph of its own; one repeated conclusion and one repeated count cut; R1794 says
+the directions of four compose and their turns do not. No number is changed.*

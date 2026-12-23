@@ -1,3 +1,5 @@
+*§3 three-party run reread (23 Dec 2026, Tom: "Read it through").* `papers/reads-and-writes.md` §3: R1791 to R1794 placed after the passage on n parties and the handover; R1793 split from R1792; two repeats cut; no number changed.
+
 *Why three (23 Dec 2026, Tom: "Why three"; "Add and record"; R1794).* `runs/pair-three-parties/why-three.py` and `why-three.txt` (four parts, under 1 s, `python3 -I`): the renaming of 2 to 9 parties, turn or mirror; where the turns are relations; both at once only at three; the renaming's cube −1. In `papers/reads-and-writes.md` §3.
 
 *At eight the half points prefer a party (23 Dec 2026, Tom: "Test the gap at eight"; "Add and record"; R1793).* `runs/pair-three-parties/gap-eight.py` and `gap-eight.txt` (four parts, about 4 s, `python3 -I`): the 14 orders closing the whole octets, 7 with 240 turns, cycled by the renaming; no two together; the order the renaming leaves alone, 16 turns, a division that fails. In `papers/reads-and-writes.md` §3.
