@@ -1,5 +1,7 @@
 *Why the nexus is the eighth turn (23 Dec 2026, Tom: "work on why the nexus is the eighth turn"; "yes"; R1778).* `runs/prime-share/nexus.py` and `nexus.txt` (four parts, under a second, `python3 -I`): the nexus's powers, its round on shares, half the stage's weight each side, 2 as the nexus twice turned back, and 2 a square at p = 8k ± 1. In `papers/reads-and-writes.md` §6a.
 
+*The Opening and the Closing reread (23 Dec 2026, Tom: "yes").* `papers/reads-and-writes.md`: the Opening defines facing, home and the thumb at first use, gives a write its present wording and states the premises once; the Closing's open questions are brought up to R1777. No number changed.
+
 *Why the quarter turn is the horizon (23 Dec 2026, Tom: "work on why the quarter turn is the horizon"; "yes"; R1777).* `runs/prime-share/horizon.py` and `horizon.txt` (four parts, under a second, `python3 -I`): the horizon is relating's only quarter turn; at a prime 4k + 1 it is carried onto the prime share; at 4k + 3 it lands only on the whole ring of p² places; on shares it is a half turn. In `papers/reads-and-writes.md` §6a.
 
 *Why 3, 7, 11 have no share (23 Dec 2026, Tom: "work on why 3, 7, 11 have no share"; "yes"; R1776).* `runs/prime-share/no-share.py` and `no-share.txt` (five parts, about a second, `python3 -I`): a share exactly when the ring of p holds a quarter turn, when 4 | p − 1; the prime share at its prime is the quarter turn; Euclid gives it back; relating fixes two shares or none; a thumb splits the same primes. In `papers/reads-and-writes.md` §6a.

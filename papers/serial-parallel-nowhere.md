@@ -12985,6 +12985,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1775 recorded** (23 Dec 2026): a prime share is one relation, its prime that relation against its mirror. In *Reads and Writes* §6a, `CLAUDE.md`, `plans/prime-share.md` and `runs/prime-share/check.py`.
 - **R1776 recorded** (23 Dec 2026): 3, 7, 11 have no share because their ring holds no quarter turn. In *Reads and Writes* §6a, `CLAUDE.md`, `plans/prime-share.md` and `runs/prime-share/no-share.py`.
 - **R1777 recorded** (23 Dec 2026): the quarter turn at a prime is the horizon. In *Reads and Writes* §6a, `CLAUDE.md`, `plans/prime-share.md` and `runs/prime-share/horizon.py`.
+- **The Opening and the Closing of *Reads and Writes* reread** (23 Dec 2026; Tom: "yes"): against the rulings to
+  R1777, which ends the rereading of the whole paper begun with §4 and §5. What was stale put right, the open
+  questions brought up to date, no ruling and no number changed.
 - **R1778 recorded** (23 Dec 2026): the nexus is the eighth turn, its length the prime 2. In *Reads and Writes* §6a, `CLAUDE.md`, `plans/prime-share.md` and `runs/prime-share/nexus.py`.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
