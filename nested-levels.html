@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Levels written: K handed down</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as two-toolbars.html. A demo carries no text (CLAUDE.md, 21 Dec 2026): title, controls, figures,
+   numbers, and the link to Reads and Writes, where the account is (§4, J in an aggregate). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3;
+  --chip: #eef0f3; --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --a: #2a5cff; --b: #ff3228;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a;
+  --chip: #232831; --line: #6b7280; --on: #e9ebef; --on-fg: #111317; color-scheme: dark } }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 1100px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: flex-end; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl > span { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+@media (max-width: 760px) { .pair { grid-template-columns: 1fr; } }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; display: flex;
+  flex-direction: column; gap: 10px; min-width: 0; }
+.figure h2 { font: 600 15px/1.2 var(--display); margin: 0; color: var(--muted); letter-spacing: 0.02em; }
+canvas { display: block; width: 100%; }
+.stats { display: flex; gap: 22px; flex-wrap: wrap; font-variant-numeric: tabular-nums; }
+.stat { display: flex; flex-direction: column; gap: 2px; }
+.stat b { font: 600 26px/1 var(--display); }
+.stat span { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.stat b.over { color: var(--b); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Levels written: K handed down</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="ctl"><span id="ln">Parts, N</span><div class="seg" id="segN" role="group" aria-labelledby="ln"></div></div>
+    <div class="ctl"><span id="lp">Written levels</span><div class="seg" id="segP" role="group" aria-labelledby="lp"></div></div>
+    <div class="ctl"><span id="lk">The whole's K</span><div class="seg" id="segK" role="group" aria-labelledby="lk"></div></div>
+    <div class="ctl"><span id="lq">Misses allowed</span><div class="seg" id="segQ" role="group" aria-labelledby="lq"></div></div>
+    <div class="ctl"><span id="lm">Throttled</span><div class="seg" id="segM" role="group" aria-labelledby="lm"></div></div>
+  </div>
+
+  <div class="pair">
+    <div class="figure">
+      <h2>One level</h2>
+      <canvas id="cvF" aria-label="The parts written once, read into the whole"></canvas>
+      <div class="stats">
+        <div class="stat"><b id="missF">–</b><span>the whole missed</span></div>
+        <div class="stat"><b id="botF">–</b><span>K at the parts</span></div>
+        <div class="stat"><b id="nF">0</b><span>wholes</span></div>
+      </div>
+    </div>
+    <div class="figure">
+      <h2 id="titleN">Nested</h2>
+      <canvas id="cvN" aria-label="The same parts written in levels, each read into the level above"></canvas>
+      <div class="stats">
+        <div class="stat"><b id="missN">–</b><span>the whole missed</span></div>
+        <div class="stat"><b id="botN">–</b><span>K at the parts</span></div>
+        <div class="stat"><b id="nN">0</b><span>wholes</span></div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // ── The model: R1804's (runs/which-k/aggregate.py), carried to written levels; not ruled (R1809 proposed, held). A relation is a turn in (−π/2, π/2); relations compose
+  // by tangent addition, which adds turns, wrapped to a half turn. Writing a relation at K keeps its slot: it is taken
+  // at the slot's middle, the lumping whose variance is J's leading term (R1804). A thing of N parts written in levels
+  // (m₁ parts make an item of level 2, m₂ of those an item of level 3, ...) has each level's items written at that
+  // level's K before they are composed into the level above; the whole is read at the whole's K. The whole "holds" when
+  // its written composite lies in the same slot as its true one; how often it may miss is the comparer's criterion. ──
+  var PI = Math.PI;
+  var wrap = function (t) { t = (t + PI / 2) % PI; if (t < 0) t += PI; return t - PI / 2; };
+  var slot = function (t, K) { return Math.min(K - 1, Math.floor((wrap(t) + PI / 2) / (PI / K))); };
+  var lump = function (t, K) { return -PI / 2 + (slot(t, K) + 0.5) * PI / K; };
+  function rng(seed) { var a = seed >>> 0; return function () {                 // mulberry32, seeded
+    a = (a + 0x6D2B79F5) >>> 0; var t = a; t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+
+  // One whole: parts drawn, written level by level; returns the miss and, for the drawing, the first item of each level.
+  function whole(shape, Ks, Ktop, R, keep) {
+    var tr = [], ap = [], i, j, n = 1;
+    for (i = 0; i < shape.length; i++) n *= shape[i];
+    for (i = 0; i < n; i++) { var u = (R() - 0.5) * PI; tr.push(u); ap.push(u); }
+    var levels = keep ? [] : null;
+    for (var L = 0; L < shape.length; L++) {
+      var m = shape[L], K = Ks[L], t2 = [], a2 = [];
+      if (keep) levels.push({ t: tr[0], a: ap[0], w: lump(ap[0], K), K: K });
+      for (i = 0; i < tr.length; i += m) {
+        var st = 0, sa = 0;
+        for (j = 0; j < m; j++) { st += tr[i + j]; sa += lump(ap[i + j], K); }
+        t2.push(wrap(st)); a2.push(wrap(sa));
+      }
+      tr = t2; ap = a2;
+    }
+    return { miss: slot(tr[0], Ktop) !== slot(ap[0], Ktop), t: tr[0], a: ap[0], levels: levels };
+  }
+  var T = 3000, SEED = 1809;
+  function missRate(shape, Ks, Ktop) {                // the same draws for every K tried, so the rate falls as K grows
+    var R = rng(SEED), w = 0;
+    for (var i = 0; i < T; i++) if (whole(shape, Ks, Ktop, R, false).miss) w++;
+    return w / T;
+  }
+  function least(f, q, lo, hi) { while (lo < hi) { var mid = (lo + hi) >> 1; if (f(mid) <= q) hi = mid; else lo = mid + 1; } return lo; }
+  var memo = {};
+  function levelK(m, Kabove, q) {                      // the least K at which m written parts hold in a slot of Kabove
+    var key = m + ':' + Kabove + ':' + q;
+    if (!(key in memo)) memo[key] = least(function (K) { return missRate([m], [K], Kabove); }, q, 2, 16384);
+    return memo[key];
+  }
+  function throttle(shape, Ktop, q, mode) {
+    var Ks = new Array(shape.length), Kabove = Ktop;
+    for (var L = shape.length - 1; L >= 0; L--) { Ks[L] = levelK(shape[L], Kabove, q); Kabove = Ks[L]; }
+    if (mode === 'whole') {                             // every level made finer by one factor until the whole holds
+      var sc = function (c) { return Ks.map(function (k) { return Math.max(2, Math.round(k * c / 100)); }); };
+      var c = least(function (c) { return missRate(shape, sc(c), Ktop); }, q, 100, 4000);
+      Ks = sc(c);
+    }
+    return Ks;
+  }
+
+  // ── State and controls ──
+  var PACKS = {
+    16: [[16], [4, 4], [2, 2, 2, 2]],
+    64: [[64], [8, 8], [4, 4, 4], [2, 2, 2, 2, 2, 2]],
+    256: [[256], [16, 16], [4, 4, 4, 4], [2, 2, 2, 2, 2, 2, 2, 2]]
+  };
+  var sup = '⁰¹²³⁴⁵⁶⁷⁸⁹';
+  function packName(p) {
+    if (p.length > 2 && p.every(function (m) { return m === p[0]; })) return p[0] + String(p.length).split('').map(function (d) { return sup[+d]; }).join('');
+    return p.join(' · ');
+  }
+  var Q = new URLSearchParams(location.search);
+  var st = { N: 64, pack: 2, K: 8, q: 0.2, mode: 'level' };
+  if (PACKS[+Q.get('N')]) st.N = +Q.get('N');
+  if (Q.get('pack') !== null) st.pack = Math.max(1, Math.min(PACKS[st.N].length - 1, +Q.get('pack') || 1));
+  if ([4, 8, 16].indexOf(+Q.get('K')) >= 0) st.K = +Q.get('K');
+  if ([0.1, 0.2, 0.3].indexOf(+Q.get('q')) >= 0) st.q = +Q.get('q');
+  if (Q.get('mode') === 'whole') st.mode = 'whole';
+
+  function seg(id, items, get, set) {
+    var el = document.getElementById(id); el.innerHTML = '';
+    items.forEach(function (it) {
+      var b = document.createElement('button'); b.textContent = it[1];
+      b.setAttribute('aria-pressed', String(get() === it[0]));
+      b.onclick = function () { set(it[0]); build(); };
+      el.appendChild(b);
+    });
+  }
+  function build() {
+    seg('segN', [[16, '16'], [64, '64'], [256, '256']], function () { return st.N; },
+      function (v) { st.N = v; st.pack = Math.min(st.pack, PACKS[v].length - 1); });
+    seg('segP', PACKS[st.N].slice(1).map(function (p, i) { return [i + 1, packName(p)]; }), function () { return st.pack; },
+      function (v) { st.pack = v; });
+    seg('segK', [[4, '4'], [8, '8'], [16, '16']], function () { return st.K; }, function (v) { st.K = v; });
+    seg('segQ', [[0.1, '0.1'], [0.2, '0.2'], [0.3, '0.3']], function () { return st.q; }, function (v) { st.q = v; });
+    seg('segM', [['level', 'each level to its own limit'], ['whole', 'the whole held']], function () { return st.mode; },
+      function (v) { st.mode = v; });
+    document.getElementById('titleN').textContent = 'Nested, ' + packName(PACKS[st.N][st.pack]);
+    recompute();
+  }
+
+  // ── Figures ──
+  var css = function (n) { return getComputedStyle(document.documentElement).getPropertyValue(n).trim(); };
+  var F = { shape: null, Ks: null, n: 0, w: 0, last: null, cv: document.getElementById('cvF'), id: 'F' };
+  var N = { shape: null, Ks: null, n: 0, w: 0, last: null, cv: document.getElementById('cvN'), id: 'N' };
+  var ROW = 46, TOP = 12;
+  function draw(S) {
+    var cv = S.cv, rows = S.shape ? S.shape.length + 1 : 1, d = window.devicePixelRatio || 1;
+    var Wd = cv.getBoundingClientRect().width, Hh = TOP + rows * ROW;
+    cv.style.height = Hh + 'px'; cv.width = Math.round(Wd * d); cv.height = Math.round(Hh * d);
+    var g = cv.getContext('2d'); g.setTransform(d, 0, 0, d, 0, 0); g.clearRect(0, 0, Wd, Hh);
+    if (!S.Ks) return;
+    var x0 = 92, bw = Wd - x0 - 8, fg = css('--fg'), muted = css('--muted'), hair = css('--hair');
+    var X = function (t) { return x0 + (wrap(t) + PI / 2) / PI * bw; };
+    // rows from the top: the whole, then each written level down to the parts
+    var list = [{ K: st.K, m: null, lv: S.last ? { t: S.last.t, a: S.last.a, w: S.last.a, K: st.K } : null }];
+    for (var L = S.shape.length - 1; L >= 0; L--) list.push({ K: S.Ks[L], m: S.shape[L], lv: S.last ? S.last.levels[L] : null });
+    list.forEach(function (r, i) {
+      var y = TOP + i * ROW, h = 20;
+      g.fillStyle = fg; g.font = '600 15px ' + css('--display'); g.textAlign = 'left'; g.textBaseline = 'middle';
+      g.fillText('K ' + r.K, 0, y + h / 2);
+      if (r.m) { g.fillStyle = muted; g.font = '500 12px ' + css('--body'); g.fillText('×' + r.m, 58, y + h / 2); }
+      g.fillStyle = css('--chip'); g.fillRect(x0, y, bw, h);
+      // the K slot edges; where they crowd closer than two pixels they are drawn faint, so a finer read reads darker
+      var gap = bw / r.K; g.strokeStyle = fg; g.globalAlpha = Math.max(0.12, Math.min(0.55, gap / 8)); g.lineWidth = 1;
+      g.beginPath(); for (var k = 0; k <= r.K; k++) { var x = Math.round(x0 + k * gap) + 0.5; g.moveTo(x, y); g.lineTo(x, y + h); }
+      g.stroke(); g.globalAlpha = 1;
+      g.strokeStyle = hair; g.strokeRect(x0 + 0.5, y + 0.5, bw - 1, h - 1);
+      if (!r.lv) return;
+      // the true relation (a line), and the written one (a dot): blue in the true one's slot, red in another
+      var same = slot(r.lv.t, r.lv.K) === slot(r.lv.a, r.lv.K);
+      g.strokeStyle = fg; g.lineWidth = 2; g.beginPath(); g.moveTo(X(r.lv.t), y - 4); g.lineTo(X(r.lv.t), y + h + 4); g.stroke();
+      g.fillStyle = same ? css('--a') : css('--b'); g.beginPath(); g.arc(X(r.lv.a), y + h / 2, 5, 0, 2 * PI); g.fill();
+      if (i < list.length - 1) { g.strokeStyle = hair; g.lineWidth = 1; g.beginPath();
+        g.moveTo(x0 + bw / 2, y + h + 4); g.lineTo(x0 + bw / 2, y + ROW - 4); g.stroke(); }
+    });
+  }
+  function stats(S) {
+    var r = S.n ? S.w / S.n : NaN, el = document.getElementById('miss' + S.id);
+    el.textContent = S.n ? r.toFixed(3) : '–'; el.classList.toggle('over', S.n > 400 && r > st.q + 0.02);
+    document.getElementById('bot' + S.id).textContent = S.Ks ? S.Ks[0] : '–';
+    document.getElementById('n' + S.id).textContent = S.n.toLocaleString();
+  }
+
+  var job = 0, live = rng(7);
+  function recompute() {
+    var my = ++job; F.Ks = N.Ks = null; F.n = F.w = N.n = N.w = 0; F.last = N.last = null;
+    F.shape = PACKS[st.N][0]; N.shape = PACKS[st.N][st.pack];
+    stats(F); stats(N); draw(F); draw(N);
+    history.replaceState(null, '', '?N=' + st.N + '&pack=' + st.pack + '&K=' + st.K + '&q=' + st.q + (st.mode === 'whole' ? '&mode=whole' : ''));
+    setTimeout(function () {                            // let the controls paint before the search
+      if (my !== job) return;
+      F.Ks = throttle(F.shape, st.K, st.q, st.mode);
+      N.Ks = throttle(N.shape, st.K, st.q, st.mode);
+      stats(F); stats(N); draw(F); draw(N);
+    }, 30);
+  }
+  var lastDraw = 0;
+  function tick(now) {
+    [F, N].forEach(function (S) {
+      if (!S.Ks) return;
+      for (var i = 0; i < 40; i++) { var r = whole(S.shape, S.Ks, st.K, live, i === 39); S.n++; if (r.miss) S.w++; if (i === 39) S.last = r; }
+    });
+    if (now - lastDraw > 350) { lastDraw = now; draw(F); draw(N); stats(F); stats(N); }
+    requestAnimationFrame(tick);
+  }
+  window.addEventListener('resize', function () { draw(F); draw(N); });
+  window.__nest = { st: st, flat: F, nested: N, throttle: throttle, missRate: missRate, PACKS: PACKS,
+    ready: function () { return !!(F.Ks && N.Ks); } };
+  build();
+  requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>
