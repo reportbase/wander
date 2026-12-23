@@ -569,3 +569,6 @@ and "Why 3 is not counted the way 2 is" point to it. Hurwitz 1896 and 1919 and L
 *23 December 2026: R1792 recorded (Tom: "Where composition stops"; "Add and record"). §3 has "Composition stops at
 eight" after "Three parties have a nexus of their own". Hurwitz 1898, Dickson 1923 and Coxeter 1946 added to the
 references.*
+*23 December 2026: R1793 recorded (Tom: "Test the gap at eight"; "Add and record"). §3's "Composition stops at eight"
+no longer ends on a gap: at eight the half points cannot be had without preferring a party. Conway and Smith 2003
+added to the references.*
