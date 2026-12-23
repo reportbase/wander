@@ -49,7 +49,7 @@ Before taking a number, check it is free: `grep -c '\*\*R1234\*\*' papers/serial
   recorded, with its search, in the paper's own words for depth.
 - **Its reader** is an AI model that evaluates it or iterates on it (23 Dec 2026, Tom: "ai is the audience so they can
   evaluate and iterate on it."). The paper's "For the reader" says so at the top, and the claims page serves the
-  evaluator. Part I's claims are on it (102 rows); Parts II and III are not yet.
+  evaluator. Every part's claims are on it: Part I's 102 rows, Parts II and III's and the Closing's 126.
 - **Its last stock-take** is `plans/stock-take-4-dec-2026.md` (23 Dec 2026).
 
 ## What is put in
@@ -108,8 +108,8 @@ Smaller:
 10. Sheppard's correction, cited for the variance only: its year, 1897 or 1898, is to be checked (R1804).
 11. The Closing's open questions still say "corner" in one item ("Is the thing read put on the corner?"); Part II and
     Part III have not been read through since R1804.
-12. The claims page covers Part I only. Whether to add Parts II and III, and whether to rewrite the prose itself in a
-    terser form for an AI reader (the change that addressed the paper to an AI reader kept the prose), are Tom's.
+12. Whether to rewrite the prose itself in a terser form for an AI reader is Tom's; the change that addressed the paper
+    to an AI reader kept the prose, and the claims page now covers every part.
 
 ## Open questions
 

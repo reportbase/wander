@@ -13253,6 +13253,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   wordings, five small results, each with its pieces and its search. Only J (R1804) has had repeated searches; the chain
   (R1716) and the mechanism (R1756) one thin search each; the K and N separation (R1666) none of its own. The paper's
   "candidate for new" (R1716) and "new as an assembly" (R1666) are left for Tom against R1804's wording.
+- **Reads and Writes claims for Parts II and III** (23 Dec 2026; Tom: "Claims for Parts II and III"; no new R-number).
+  `papers/reads-and-writes-claims.md` now covers the whole paper: 126 rows added, §7 to §16 and the Closing (C7.1 to
+  C16.9, CL.1 to CL.5), 228 in all, each placed on a head the builder found. Part III's rows give each run's result in
+  brief, its kills left to the paper and the runs file. Noted while gathering, not settled: the world-of-cycles
+  hypothesis's neighbours are cited from memory (§15); two "not found" give no depth ("The π-free core, exact", the
+  Closing's "Searched for"); `runs/two/two_thumbs.py` has no saved output, so no recheck covers §9's worked example.
 - **Reads and Writes addressed to an AI reader** (23 Dec 2026; Tom, asked whether to keep the prose or rewrite it in a
   terser form for AI: "ai is the audience so they can evaluate and iterate on it."; no new R-number). The prose kept. A
   section "For the reader" at the top of the paper says what it is, the four questions an evaluation asks, and where to

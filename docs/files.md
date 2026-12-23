@@ -948,11 +948,12 @@ check folded into P1); nothing killed; runs file §84, record in `plans/swn-plan
 it."). The claims of *Reads and Writes* for an evaluator, kept by hand: how to evaluate the paper (four questions: do
 the checks reproduce, is each classical claim the classical result, is each claim of its kind, was a "not found" said
 before), how to iterate on it, the eight kinds and how each is evaluated, a table of the paper's terms in standard words
-(the page's translation; the paper's words stand), and Part I's claims, C0.1 to C6a.16, each a row of seven cells: ID,
-claim, kind, check or source, searched, rulings, and place as §N "head". `python3 -I runs/rw-map/build.py --check` fails
-on a row whose ID repeats, whose kind is not one of the eight, whose head is not in that section, whose ruling has no
-SPN entry, or whose file or saved output is missing. Parts II and III not yet in it. A change to a claim changes its row
-in the same pull request.
+(the page's translation; the paper's words stand), and the claims, each a row of seven cells: ID, claim, kind, check or
+source, searched, rulings, and place as §N "head". `python3 -I runs/rw-map/build.py --check` fails on a row whose ID
+repeats, whose kind is not one of the eight, whose head is not in that section, whose ruling has no SPN entry, or whose
+file or saved output is missing. Part I's 102 rows (C0.1 to C6a.16) first; Parts II and III and the Closing added the
+same day (Tom: "Claims for Parts II and III"), 126 rows, C7.1 to C16.9 and CL.1 to CL.5, 228 in all; the builder's row
+split then learned to keep an escaped \| inside a cell. A change to a claim changes its row in the same pull request.
 
 **`papers/reads-and-writes-state.md`** (23 Dec 2026; Tom: "this paper is for ai iteration. arrange so it's useful for
 that purpose."). The paper's state for a session iterating on it, kept by hand: how to begin (CLAUDE.md, this page, the
