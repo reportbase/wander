@@ -577,3 +577,8 @@ eight", before the passage on n parties and the handover. Hamilton 1843 added to
 *23 December 2026: §3's three-party run read through (Tom: "Read it through"). "For n parties…" sits again after the
 three-party weight; R1793 is a paragraph of its own; one repeated conclusion and one repeated count cut; R1794 says
 the directions of four compose and their turns do not. No number is changed.*
+
+*23 December 2026: packaging adds and the cycle multiplies (Tom: "Packaging and the CRT"; "Add and record"; R1795). §6a,
+after "A browse of K": reads one inside another multiply, had in order for any factoring and in no order exactly over
+parts that share no factor, finest at K's prime powers; members packaged add, and the primes say nothing of them. Part
+I's "Packaging is a way of writing" points to it. No number is changed.*

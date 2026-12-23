@@ -41,6 +41,8 @@ testing against, and it holds only as long as they are tested against and not ai
 | The half points at eight | forbidden: seven ways, cycled by renaming, so choosing one prefers a party | they ask for them: 240 turns, one way to factor | R1793 | `gap-eight.py` |
 | Why three | forced: the one count where renaming is a turn and the turns are relations | — | R1794 | `why-three.py` |
 | Two | forced: of two, three and four parties, the one count with a handover that keeps the stage | — | §3, "For n parties" | `plans/pair-three-parties.md` |
+| Members packaged | forced: they add, n − 1 relations of two | nothing to say | R1795 | `runs/prime-share/packaging.py` |
+| Reads one inside another | forced: they multiply; in order for any factoring, in no order only over parts that share no factor | agree: the Chinese remainder theorem, finest at prime powers | R1795 | `packaging.py` |
 
 ## The pattern
 
@@ -56,9 +58,8 @@ testing against, and it holds only as long as they are tested against and not ai
 
 ## Open, roughly in order of promise
 
-1. **Packaging.** Does packaging relation spaces into one relation split uniquely into prime parts, the way a ring of
-   six places is the rings of two and three turned together (§6a, "A browse of K")? The prime model is the Chinese
-   remainder theorem.
+1. **Packaging.** Answered (R1795): members packaged add, and the primes say nothing of them; reads one inside another
+   multiply, and split in no order exactly over parts that share no factor, finest at K's prime powers, one way.
 2. **Which K a read uses.** §3 leaves it open. At the primes each K has a price, φ(K), and that is how rare the primes
    are at which its edges exist (§6a). Of the open questions, this is the one most likely to slide into fitting.
 3. **The laws beyond the quadratic.** Only the quadratic laws were checked (R1790). Kronecker–Weber says turns give
