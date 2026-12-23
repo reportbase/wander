@@ -13298,6 +13298,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **Levels written, a demo for a proposal held** (23 Dec 2026; Tom: "what if every relation space needs a reader that
+  writes it.  every read is throttled to a k so that j is not distorted more than allowed by the aggregation."; "let's
+  sit on this and try to get clear on the logic chain.  lots of moving parts.   would a demo help?"; "yes, build the
+  demo"): R1809 offered (every level of a thing read and written, each read throttled to the least K that holds the
+  level above; K handed down, about 1.16√m a level at a fifth missed; each written level adding its J, the allowance the
+  whole's and shared) and held, not ruled. The logic chain set out in nine steps, the moving parts named: which way K
+  flows (the whole setting its parts' K, or the parts' K limiting the whole, one inequality read two ways), what makes a
+  level (what counts as one, R1763, R1671), where the top K comes from (physics', R1801), "least" an economy put in
+  (R1803), and the parts' errors independent (R1804). `nested-levels.html` shows it: one level against the same parts in
+  levels, each to its own limit or the whole held. No paper text changed.
 - **R1808 recorded** (23 Dec 2026): a record of reads is no aggregate, and the count of facings costs √n. *Reads and
   Writes* §4 "J and the count of facings" (a new paragraph), §2 "One relation" (a clause); claim C4.15; the state page
   (the R1807 limit; Part I's rows 105); `plans/facings-search.md` (a section); CLAUDE.md (a new rule); `docs/files.md`,
