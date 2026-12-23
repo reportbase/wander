@@ -609,3 +609,7 @@ Chebotarev 1926, Cox 1989 and Langlands 1970 join the references.*
 *23 December 2026: §6a gains "What the primes changed" (R1800; Tom: "What the primes changed"; "Add and record"): no
 premise; what the premises were seen to hold, five limits kept, and that agreement with the classical results is about
 the mathematics. The group's heading lists it. All twenty checks of the arc reproduce.*
+
+*23 December 2026: §4 gains "Where physics steps in" (R1801; Tom: "that's where physics steps in"; "Add and record"),
+after "Which K a read uses": relation space calculates nothing and says nothing of whether K is small or large; where K
+falls for a thing is physics', by its parts.*
