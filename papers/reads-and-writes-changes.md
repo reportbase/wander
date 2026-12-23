@@ -554,3 +554,7 @@ and run code kept. Homes: a read's orientation in §5 (§2, §7 and the closing 
 "From the single vantage", the tick's bounds in §15, the near field with n other parties in §1. The closing's open
 question on what lies across a read is now three: what sets the place across, which laws are not the same in a mirror,
 and why a shape has the members it has (Tom: "Trim the repeats").*
+*23 December 2026: §11 has "What makes acts even" (Tom: "Work on even acts"): nothing in a cycle; a part that comes
+back, its writes kept elsewhere, exactly so where the round is the same at every size; or many meetings counted, if
+their gaps have a mean; and order alone tells whether things are even against each other. The open question on the
+tick points to it. Offered and not ruled (`plans/even-acts.md`).*

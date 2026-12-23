@@ -1,0 +1,47 @@
+1. TWO THINGS, THE ORDER ALONE: is the word balanced, and can both be even (exact, every word)
+    2 acts:     4 orders,    4 balanced (formula    4),    4 can both be even, disagree 0
+    3 acts:     8 orders,    8 balanced (formula    8),    8 can both be even, disagree 0
+    4 acts:    16 orders,   14 balanced (formula   14),   14 can both be even, disagree 0
+    5 acts:    32 orders,   24 balanced (formula   24),   24 can both be even, disagree 0
+    6 acts:    64 orders,   36 balanced (formula   36),   36 can both be even, disagree 0
+    7 acts:   128 orders,   54 balanced (formula   54),   54 can both be even, disagree 0
+    8 acts:   256 orders,   76 balanced (formula   76),   76 can both be even, disagree 0
+    9 acts:   512 orders,  104 balanced (formula  104),  104 can both be even, disagree 0
+   10 acts:  1024 orders,  136 balanced (formula  136),  136 can both be even, disagree 0
+   11 acts:  2048 orders,  178 balanced (formula  178),  178 can both be even, disagree 0
+   12 acts:  4096 orders,  224 balanced (formula  224),  224 can both be even, disagree 0
+   13 acts:  8192 orders,  282 balanced (formula  282),  282 can both be even, disagree 0
+2. THREE THINGS: every pair even against each other, and all three at once
+    6 acts: every pair balanced    6, every pair even within the record    6, of these not all three at once   0 
+    7 acts: every pair balanced   34, every pair even within the record   34, of these not all three at once   0 
+    8 acts: every pair balanced  101, every pair even within the record  101, of these not all three at once   0 
+    9 acts: every pair balanced  255, every pair even within the record  255, of these not all three at once   0 
+   10 acts: every pair balanced  557, every pair even within the record  557, of these not all three at once   4 aababcaabc ababbcabbc
+   11 acts: every pair balanced 1088, every pair even within the record 1088, of these not all three at once   8 aababcaabca ababbcabbca
+   12 acts: every pair balanced 1965, every pair even within the record 1965, of these not all three at once  22 aabaabcaaabc aababcaabcaa
+3. HOW FAR OFF, BY ORDER ALONE: the most two stretches of L acts differ in how many are b's (100,000 acts)
+   two that come back                 L=10:    1  L=100:    1  L=1000:    1  L=10000:    1
+   two, each act off, not carried     L=10:    2  L=100:    2  L=1000:    2  L=10000:    2
+   two, rounds off and carried        L=10:    2  L=100:    7  L=1000:   18  L=10000:   27
+   one comes back, one by meetings    L=10:    8  L=100:   34  L=1000:   82  L=10000:  148
+   two by meetings                    L=10:   10  L=100:   39  L=1000:   93  L=10000:  190
+4. MANY MEETINGS COUNTED: how widely the time of the n-th act is spread, half its middle spread over its middle (400 runs)
+   gaps memoryless              n=100: 0.0722 (0.0674)  n=1000: 0.0206 (0.0213)  n=10000: 0.0062 (0.0067)  n=100000: 0.0023 (0.0021)
+   gaps even in 0 to 2          n=100: 0.0372 (0.0389)  n=1000: 0.0127 (0.0123)  n=10000: 0.0042 (0.0039)  n=100000: 0.0012 (0.0012)
+   gaps by the stage's own law  n=100: 0.3956 (x ln n = 1.82; time/(n ln n) 0.824)  n=1000: 0.2752 (x ln n = 1.90; time/(n ln n) 0.761)  n=10000: 0.2545 (x ln n = 2.34; time/(n ln n) 0.715)  n=100000: 0.1803 (x ln n = 2.08; time/(n ln n) 0.706)
+   2/pi = 0.637
+5. COMING BACK SMALLER: the pull grows as the n-th power of the distance; the round against the size, and when the nexus is met
+   n = 0  : round at size 1/2 over round at size 1 = 0.707107 (2^((n-1)/2) = 0.707107); the nexus falls at 0.618034 of the quarter from the far end
+   n = 0.5: round at size 1/2 over round at size 1 = 0.840896 (2^((n-1)/2) = 0.840896); the nexus falls at 0.551067 of the quarter from the far end
+   n = 1  : round at size 1/2 over round at size 1 = 1.000000 (2^((n-1)/2) = 1.000000); the nexus falls at 0.500000 of the quarter from the far end
+   n = 2  : round at size 1/2 over round at size 1 = 1.414214 (2^((n-1)/2) = 1.414214); the nexus falls at 0.425446 of the quarter from the far end
+   n = 3  : round at size 1/2 over round at size 1 = 2.000000 (2^((n-1)/2) = 2.000000); the nexus falls at 0.372716 of the quarter from the far end
+   a swing with drag, x'' = -x - 2g x': home is crossed at even times, to the last digit held, while the size falls
+   g = 0.01: gaps between crossings 3.141749745004 to 3.141749745004; size after 8 crossings 0.777758
+   g = 0.1 : gaps between crossings 3.157419416998 to 3.157419416998; size after 8 crossings 0.079983
+   g = 0.5 : gaps between crossings 3.627598728468 to 3.627598728468; size after 8 crossings 0.000000
+   by order alone, two of them, each losing 1 part in 200 of its size a round (rounds at rates 1 and 0.618): the most two stretches of L acts differ
+   n =  0: against each other [4, 37]  against one that comes back whole [5, 49]
+   n =  1: against each other [1, 1]  against one that comes back whole [0, 0]
+   n =  3: against each other [2, 11]  against one that comes back whole [5, 39]
+   n = -2: against each other [4, 36]  against one that comes back whole [5, 45]

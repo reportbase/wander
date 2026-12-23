@@ -13114,6 +13114,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   22 December: about 470 words, each point argued once and pointed to elsewhere (the orientation in §5, what no
   record tells in §11, what the chain puts in in §5, the tick's bounds in §15). The closing's question on what lies
   across a read is three. No ruling, no claim changed.
+- **What makes acts even** (23 Dec 2026; Tom: "Work on even acts"). `plans/even-acts.md`, `runs/even-acts/check.py`;
+  *Reads and Writes* §11. Nothing in a cycle does. A thing that comes back to its state does, the laws being the
+  same at all times (Weyl 1918), and since a write kept is a way the world has not come back (R1746) it is a part,
+  its writes kept elsewhere; paying for them in size, it stays even where the round is the same at every size, the
+  linear rule said of time. Many meetings counted come out even to 1/√n if the gaps have a mean, and never by the
+  stage's own law. Order alone tells evenness against another, exactly (balanced words, 16,380 orders); three things
+  can be even two by two and not together, from ten acts on. The first run let things begin or stop inside the
+  record and was put right. Offered, not ruled. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
