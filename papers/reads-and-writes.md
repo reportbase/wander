@@ -935,6 +935,16 @@ reproduced the play's own physics (shot noise, KMS) or parted on the apparatus (
 by logic for now. A K named in advance and met by two routes is one of the two ways the cycle could predict a number
 the classical account does not (R1698).
 
+**What K's routes give** (R1802). No number of the series' own. Geometry names no K (above, R1801), so each route takes
+it from physics, and where two routes agree on a thing the law tying them is physics' own: K from a bin's photons was
+√(πen/2) to under 1%, the counting limit, and a Fabry–Pérot cavity's transmission is exactly the stage's heat with its
+finesse as K, the Airy function. Where two routes' constants differ, the difference is the criterion for telling two
+counts apart and not the world: for n parts K is about 2.07√n by entropy, 3.14√n with neighbours a standard deviation
+apart, and 1.65√n by a two-way choice right three times in four, the same √n each way (`runs/which-k/criteria.py`). So
+K's two routes check that the stage and a thing are consistent, and do not predict. A number of the series' own would
+need two routes to one thing's K that physics does not already tie and whose tie hangs on no criterion; none is known,
+and the series still predicts nothing of its own (R1698).
+
 **Things aggregate; how is not known.** Writes put together are larger things: their faces may cancel, as in a pull
 whose parts sum to no single direction (Part III), or give one collective face. How they aggregate is physics and
 open; no mechanism is proposed (R1671).

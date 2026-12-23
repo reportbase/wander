@@ -39,3 +39,17 @@ route, K ≈ √(πen/2) ≈ 2.07√n for n independent parts, against the stand
 1/√n, which set against the nexus step π/K gives K ≈ π√n ≈ 3.14√n. Same scaling, coefficients apart by about half;
 not checked whether the two count the same thing. R1659's notes say an earlier route reproduced shot noise, so read
 that first.
+
+## What K's routes give (R1802)
+
+23 December 2026. Tom: "Test K two routes"; "Add and record". `runs/which-k/criteria.py`, exact, under a second.
+
+The pair offered under R1801 (2.07√n against 3.14√n) is two criteria, not two routes: for n parts, K/√n is
+√(πe/2) = 2.0664 by entropy, π with neighbours a standard deviation apart, π/(2√2 z₀.₇₅) = 1.6468 by a 75% two-way
+choice, n = 16 to 16,384. The SiPM note (SPN, 16 Dec) already said the constant is the criterion's. Reread: KMS run 1
+(the counting limit, to 0.71%) and FPK (the Airy function exactly the stage's heat, finesse as K; the clean cavity
+textbook optics, closed 17 Dec).
+
+The reading: geometry names no K (R1801), so both routes take K from physics, and their tie is physics' law; K's
+routes check consistency and do not predict. A number of the series' own needs a tie physics lacks and that hangs on
+no criterion. None is known; no K run is planned until one is named (R1698).

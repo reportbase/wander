@@ -613,3 +613,7 @@ the mathematics. The group's heading lists it. All twenty checks of the arc repr
 *23 December 2026: §4 gains "Where physics steps in" (R1801; Tom: "that's where physics steps in"; "Add and record"),
 after "Which K a read uses": relation space calculates nothing and says nothing of whether K is small or large; where K
 falls for a thing is physics', by its parts.*
+
+*23 December 2026: §4 gains "What K's routes give" (R1802; Tom: "Test K two routes"; "Add and record"), after "K is the
+connection to physics": K's two routes check consistency and give no number of the series' own; differing constants are
+criteria for telling counts apart.*
