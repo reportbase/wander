@@ -605,3 +605,7 @@ on to R1798; R1797 names §6a for R1795. No number is changed.*
 every law that commutes, each told by a prime's remainder on one ring, and a law that does not commute, x³ − 2's, is
 told by no ring and asks whether p is a length a² + 27b². The R1790 passage points to it, the group's list gains it, and
 Chebotarev 1926, Cox 1989 and Langlands 1970 join the references.*
+
+*23 December 2026: §6a gains "What the primes changed" (R1800; Tom: "What the primes changed"; "Add and record"): no
+premise; what the premises were seen to hold, five limits kept, and that agreement with the classical results is about
+the mathematics. The group's heading lists it. All twenty checks of the arc reproduce.*

@@ -1,0 +1,21 @@
+SAME runs/pair-three-parties/eight.py
+SAME runs/pair-three-parties/gap-eight.py
+SAME runs/pair-three-parties/half-point.py
+SAME runs/pair-three-parties/primes.py
+SAME runs/pair-three-parties/why-three.py
+SAME runs/prime-share/beyond.py
+SAME runs/prime-share/check.py
+SAME runs/prime-share/exact-points.py
+SAME runs/prime-share/horizon.py
+SAME runs/prime-share/nexus.py
+SAME runs/prime-share/no-share.py
+SAME runs/prime-share/orientation-two.py
+SAME runs/prime-share/packaging.py
+SAME runs/prime-share/three.py
+SAME runs/prime-share/thumbs.py
+SAME runs/prime-share/turns.py
+SAME runs/prime-share/two-nexus.py
+SAME runs/prime-share/two.py
+SAME runs/unseen-sign/check.py
+SAME runs/which-k/check.py
+20 of 20 reproduce
