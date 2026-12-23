@@ -1,0 +1,40 @@
+1. NOTHING IN THE PAIR REACHES THE THIRD MEMBER (symbols; c is the third)
+   relate by t: whole kept True, c untouched True
+   the exchange: whole kept True, c untouched True
+   the handover: whole kept True, c untouched True
+   read back a quarter: whole kept True, c untouched True
+2. THE RECORD CANNOT TELL THE RULE. Ten acts, a million places, chi2 on 1023 (sd 45): every record alike
+   never rolled                          1079
+   an eighth roll every act               938
+   a quarter roll every act               983
+   a third of a half roll every act       945
+   one radian every act                  1014
+   a quarter roll when far is kept        989
+   a quarter roll when near is kept      1049
+   rolled at random, from outside        1005
+3. WHAT THE RULE DOES CHANGE. Each act halves what is left. Its share across the narrower way (0 never placed, 1/2 evenly)
+   never rolled                       0.0000 +- 0.0000
+   an eighth roll every act           0.4655 +- 0.0001
+   a quarter roll every act           0.4914 +- 0.0001
+   a third of a half roll every act   0.4750 +- 0.0001
+   one radian every act               0.4743 +- 0.0001
+   a quarter roll when far is kept    0.4123 +- 0.0002
+   a quarter roll when near is kept   0.2846 +- 0.0003
+   rolled at random, from outside     0.3757 +- 0.0003
+4. THE KEPT SLOT AS A POINTER: slot j of K points at the place across j/K of the way round (a half turn in all)
+   K =  2: records chi2 1039 on 1023; narrower way 0.4121; a quarter roll every act 0.4914; from outside 0.3751
+   K =  3: records chi2 765 on 728; narrower way 0.3154; a quarter roll every act 0.4197; from outside 0.3107
+   K =  4: records chi2 981 on 1023; narrower way 0.3230; a quarter roll every act 0.4194; from outside 0.2778
+   K =  5: records chi2 630 on 624; narrower way 0.2719; a quarter roll every act 0.3915; from outside 0.2553
+   K =  8: records chi2 507 on 511; narrower way 0.2359; a quarter roll every act 0.3690; from outside 0.2149
+   K = 16: records chi2 242 on 255; narrower way 0.1793; a quarter roll every act 0.3311; from outside 0.1725
+5. PAST THE HORIZON, three ways to bring (-p, b, c) back into the wedge by a turn
+   about c (the axis): a turn True, (-p, b, c) -> (b, p, c)
+   about b (the across): a turn True, (-p, b, c) -> (c, b, p)
+   about a (home): the half turn about b = c: a turn True, (-p, b, c) -> (p, c, b)
+   brought back about home, so b and c change over each time far is kept: chi2 931 on 1023; narrower way 0.4126
+6. FIXED ROLLS, every act, K = 2 (degrees: share across the narrower way; the same at 180 less the roll)
+   5: 0.0249, 15: 0.1694, 30: 0.4283, 45: 0.4654, 60: 0.4748, 70: 0.4797, 80: 0.4860, 85: 0.4893, 90: 0.4916, 95: 0.4893, 120: 0.4745
+7. A RULE THAT LOOKS AT THE PLACE ITSELF: the place across always turned to where the thing lies
+   the first act keeps near 0.2925 of the time, not half
+   ten acts: chi2 234605 on 1023, the record leans

@@ -1,3 +1,5 @@
+*What sets the place across (23 Dec 2026, Tom: "yes, work on what sets the place across").* `plans/place-across.md`, `runs/place-across/check.py` (about 35 s): nothing in a pair's cycle brings in the third member; the kept slot could set the roll about home, and no record can tell what did. A passage in *Reads and Writes* §10; not ruled.
+
 *Why 2 comes from the nexus (23 Dec 2026, Tom: "work on why 2 comes from the nexus"; "yes"; R1781).* `runs/prime-share/two-nexus.py` and `two-nexus.txt` (six parts, under a second, `python3 -I`): at 2 every relation is its own mirror; 1 + s² = (1 + s)² at 2; the nexus counted as nothing at 2; 2 enters a length once at most; only 2 has its mirror a turn of itself. In `papers/reads-and-writes.md` §6a.
 
 *Sharing K (23 Dec 2026, Tom: "yes, work on sharing K").* `plans/sharing-k.md`, `runs/sharing-k/check.py` (about 17 s): how one K stands to a vantage's ring of reads. All of K in one read holds the whole; divided between two it loses up to 0.3234 bits; taken in turn, none. A passage in *Reads and Writes* §10; ruled as R1780 (Tom: "yes, record the ruling").

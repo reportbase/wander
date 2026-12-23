@@ -511,3 +511,6 @@ ruled, the Opening says a vantage's reads are taken one an act, and the open que
 place lies across from act to act stays open.*
 *23 December 2026: R1781 recorded (Tom: "work on why 2 comes from the nexus"; "yes"). §6a has "Why 2 comes from the
 nexus" after "Why 2 is a square at 8k ± 1".*
+*23 December 2026: §10 has "What sets the place across" (Tom: "yes, work on what sets the place across"): nothing in a
+pair's cycle brings in the third member, the kept slot could set the roll, and no record can tell what did. Offered
+and not ruled (`plans/place-across.md`).*

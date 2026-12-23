@@ -2237,8 +2237,24 @@ bits every act. Read always toward b, the acts never place a direction. Read tow
 4° after 16 acts at K = 2 and 0.12° after 32, with no root needed, the parts held as squares.
 
 So the ring of reads is all there at once in the relation space, and a vantage holds one of them an act. That K is
-what one act holds is put in, and which place lies across in a given act is not settled (R1739). The pieces are
-classical; the reading was not searched for. **Checked** (`runs/sharing-k/check.py`; `plans/sharing-k.md`).
+what one act holds is put in, and which place lies across in a given act is taken up next. The pieces are classical;
+the reading was not searched for. **Checked** (`runs/sharing-k/check.py`; `plans/sharing-k.md`).
+
+*What sets the place across.* Nothing in a pair's cycle does. Relating, the exchange, the handover and reading back
+past the horizon all leave the third member's share as it was, so only a roll about home can bring another place
+across. The kept slot could set the roll: slot j can point at the place across j/K of the way round. But nothing says
+it must, and no record can tell. After an act the next place is even over the whole, so any rule that does not look at
+the paint gives the same log₂ K bits and the same records; eight rules, ten acts each on a million places, could not
+be told apart. A rule that turns the place across to where the thing lies shows at once, near being kept for 0.293 of
+the weight and not half.
+
+So what set the place across is not in the record, and has to be kept with it if the record is to place a direction:
+the same record under two rules is two places. In this it is like the orientation (§5; R1771). What a rule does change
+is how the narrowing divides between a direction's two ways. Never rolled, one way gets none of it. At K = 2 a quarter
+roll every act, which puts the axis across, gives the narrower way 0.491 of it, nearly the even half and the most of
+the fixed rolls tried; rolled at random from outside it gets 0.376. That makes the quarter roll the best for placing a
+direction, the two thumbs crossed taken in turn, and not a thing the read asks for. The reading is offered and not
+ruled. **Checked** (`runs/place-across/check.py`; `plans/place-across.md`).
 
 A screen of half-width slope 1.2 on a 16:9 window takes about 1.78 of the 2π in front, some 28% of directions and
 weight; no flat screen reaches the horizon (`sky-city.html`). An equal-area disc reads as a ball and gives the read a
@@ -3718,10 +3734,10 @@ Kant and Rovelli are echoes; Klein's programme is the form of the sort.
 - *What lies across a read*, and which laws of the world are not the same in a mirror (§5, §7; R1739, R1744, R1770,
   R1771, R1773). A read's orientation is made and changed by nothing in a cycle, and by itself is no fact; a pair's is
   given by the members outside it, and two reads' by a paint, or a law of paint, that is not the same in a mirror.
-  Which laws of the world are so is physics' question, and is not worked. Nor is it known what sets which place lies
-  across from one act to the next, when a vantage's reads are taken in turn (§10; R1780). Whether the dual vantage
-  declares a handedness as it declares a length is not ruled (R1771). Why a shape held whole has the members it has is
-  open; a read cannot tell how many there are (§2; R1732, R1764).
+  Which laws of the world are so is physics' question, and is not worked. What sets which place lies across from one
+  act to the next is in neither the stage nor the record (§10; R1780), which is offered and not ruled. Whether the
+  dual vantage declares a handedness as it declares a length is not ruled (R1771). Why a shape held whole has the
+  members it has is open; a read cannot tell how many there are (§2; R1732, R1764).
 - *Why a pair is the same pair with or without a third* (§2; R1742). For a pair by itself linear recombination, and so
   the Cauchy, follows from it or is put in. With three, it comes out of two conditions, and why a read should be every
   mixture of its home and what lies across is open too (R1741).
