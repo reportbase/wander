@@ -20,62 +20,71 @@ relation space has been identified (R1692), and whatever two things are so relat
 different stuff: a swing's height and rate, a direction's two components, a spin's two amplitudes (R1693, R1724). The
 place where the two are equal is the **nexus**.
 
-**One relation.** A read is always one relation, home and what lies across, however many facings there are (§2; R1764).
-One of a counts as one of b, since a facing has no unit and none is preferred (R1761). How many facings there are makes
-the shape held whole, and no read can tell it.
+**One relation.** The paper calls a and b *facings*, and there may be more than two. A read is always one relation,
+home and what lies across, however many facings there are (§2; R1764). Home is the end a read is taken from. Which end
+that is, its orientation, is carried from read to read and by itself is no fact (§5; R1770, R1771). One of a counts as
+one of b, since a facing has no unit and none is preferred (R1761); that 1 is the read's unit, the **thumb**. How many
+facings there are makes the shape held whole, and no read can tell it. In space one home has a whole ring of reads,
+one toward each place across (§10; R1772).
 
-**The read.** What is read is a relation space, and a **read** holds it whole: every way a and b can stand, at once, in
-K slots of equal weight (§3). K is the capacity to read. It is finite and the same whatever is out there. One read
-leaves one bit, which side of the nexus.
+**The read.** What is read is a relation space, and a **read** holds it whole: every way a and b can stand, at once,
+in K slots of equal weight (§3). K is the capacity to read. It is finite and the same whatever is out there, and its K
+places are joined, the last to the first, into a ring. One read leaves one bit, which side of the nexus.
 
 **The stage and the paint.** The weight a read lays on a relation space is always the same law, the Cauchy, and it is
 called the **stage** (§2). Whatever shows up there is the **paint**: where the swing is found, and how often, is the
-swing's affair and tells nothing of the stage. The weight is a premise, and is named as one. It rests on a and b
-recombining linearly (§2; R1741, R1742), and no data settle it (R1695).
+swing's affair and tells nothing of the stage. The weight is a premise, and is named as one (below); no data settle it
+(R1695).
 
-**The write, and the cycle.** What a read leaves is discrete: a slot kept, a bit, and the record those build. Kept in
-the world, that is what the paper calls a **write**, and a thing is a write (§4; R1746). What does the keeping is not
-known, and what is said of it is provisional (R1713). No thing reads. A bit picked names two ends, and two ends are a
-relation space, the next read; so reads and writes go in a cycle (§5).
+**The write, and the cycle.** A **write** is what the reads do not hold, kept in the world whether or not anyone knows
+it: which one of the K slots, or a size (§4; R1746). A thing is a write; a stone is one. It may be kept in part
+(R1750). Making one passes something on and makes nothing new (R1748). What does the keeping in general is not known,
+and what rests on it is provisional (R1713). No thing reads. A bit picked names two ends, and two ends are a relation
+space, the next read; so reads and writes go in a cycle (§5). That the world is made of such cycles is a separate
+hypothesis, and nothing here rests on it (§15; R1745).
 
 **A mechanism.** Take any two continuous things that something acts on alike, as gravity does on two weights, and tie
-them so that a + b = 1. Which way they tip drives a point, the **thumb**, to where the two are level, with neither
-size known, and the read is counted in it (§5a; R1755 to R1757). By itself it says nothing of a and b. It sets the
-unit, and is for reading other things against them (R1758). Its parts are old; put together so, they were not found,
-on a thin search.
+them so that a + b = 1. Which way they tip drives the thumb to where the two are level, with neither size known, and
+the read is counted in it (§5a; R1755 to R1757). By itself it says nothing of a and b. It sets the unit, and is for
+reading other things against them (R1758). Its parts are old; put together so, they were not found, on a thin search.
+So the nexus is where relation space and the physical world meet: the exchange of a and b leaves it in place, and a
+balance finds it (R1765).
 
-**Two vantages** (§6). The **single vantage** (the SHV, single hemispherical vantage) faces one hemisphere, gives a and
-b no size, and reads how they stand. The **dual vantage** (the DHV, dual hemispherical vantage) holds both
-hemispheres, gives the 1 between a and b a length, a size A, written B = A (R1766); so it has amounts, a total, a mean,
-the circle and π. They are fundamentally different. They have shared every number that does not depend on the sizes,
-though they need not (R1710), and they part where a total, a mean or a record is needed.
+**Two vantages** (§6). The **single vantage** (the SHV, single hemispherical vantage) faces one hemisphere, gives a
+and b no size, and reads how they stand. The **dual vantage** (the DHV, dual hemispherical vantage) holds both
+hemispheres and gives the 1 between a and b a length, a size A, written B = A (R1766); so it has amounts, a total, a
+mean, the circle and π. They are fundamentally different. They have shared every number that asks no completed whole,
+though they need not (R1615, R1710), and they part where a total, a mean or a record is needed.
 
-**The order.** Relation space comes before geometry (R1682). Part I is relation space, with no point, plane or length in
-it, and what follows from the single vantage: its finite capacity closes into a ring, and from there, with a few things
-put in and named (the premise above, and for the arithmetic a row of discrete things, same or different, and a mark),
-come both the Cauchy and the arithmetic of whole numbers (§5, §6a; R1716). Part II is geometry, which is a and b
-completed: directions from a point, the 1 between them given a length (R1694, R1766). Part III is physics, a and b met
-in other stuff, with their runs in the physics paper.
+**The order.** Relation space comes before geometry (R1682). Part I is relation space, with no point, plane or length
+in it, and what follows from the single vantage: its finite capacity closes into a ring, and from there, with a few
+things put in and named (the premises below, and for the arithmetic a row of discrete things, same or different, and a
+mark), come both the Cauchy and the arithmetic of whole numbers (§5, §6a; R1716). Part II is geometry, which is a and
+b completed: directions from a point, the 1 between them given a length (R1694, R1766). Part III is physics, a and b
+met in other stuff, with their runs in the physics paper.
 
 **What is claimed.** The thesis is reproduction: reaching known results, the dual vantage's, by the single vantage's
 route, and saying so (R1598). Part I commits to no number the classical account lacks (R1698), and that is said here
 once for every passage of it. Every piece used is classical and is named where it comes from, and no Cauchy fact is
 presented as the series' own (R1650).
 
-What the series adds is a reading and a derivation. The reading is the assembly: one definition, relation a and relation
-b, from which one structure follows for every pair, read whole and sized by no one, with things kept apart as the writes
-it leaves. The derivation begins from the single vantage and from no whole, by relations composed, where classical takes
-the Cauchy as the law of a record (§2; R1699). Its two premises are that relations compose by recombining a and b
-linearly, and that the composition reaches every way of standing, the two ends included; the Cauchy is the weight that
-composition leaves unchanged (§2; R1686). That no facing is preferred is put in as well, partly true by definition, and
-it sets the thumb at 1 (§2; R1761). Neither the assembly nor the derivation was found stated, on a thin search. A result
-is called new only when its prediction was written first and a search did not find it; none is claimed in Part I.
+What the series adds is a reading and a derivation. The reading is the assembly: one definition, relation a and
+relation b, from which one structure follows for every pair, read whole and sized by no one, with things kept apart as
+the writes it leaves. The derivation begins from the single vantage and from no whole, by relations composed, where
+classical takes the Cauchy as the law of a record (§2; R1699).
+
+The derivation has two premises. One is that relations compose by recombining a and b linearly, or the conditions from
+which that follows (§2; R1741, R1742). The other is that the composition reaches every way of standing, the two ends
+included. The Cauchy is the weight that composition leaves unchanged (§2; R1686). That no facing is preferred is put
+in as well, partly true by definition, and it sets the thumb at 1 (§2; R1761). Neither the assembly nor the derivation
+was found stated, on a thin search. A result is called new only when its prediction was written first and a search did
+not find it; none is claimed in Part I.
 
 **Where it stands.** Where a claim was checked, the run is named; where it is a reading, it is called one (R1530).
-Every claim of the cycle checked so far is an identity of its construction or a reproduction. So it stands as a
-complete π-free reformulation, adequate wherever it has been taken, that as stated predicts nothing of its own. It
-would predict something once its tick is tied to something it names, or a thing's K is named before its data (§4, §5,
-§16; R1698).
+Every claim of the cycle checked so far is an identity of its construction, a reproduction, or a simple model that a
+laboratory's own theory betters. So it stands as a complete π-free reformulation, adequate wherever it has been taken,
+that as stated predicts nothing of its own. It would predict something once its tick is tied to something it names, or
+a thing's K is named before its data (§4, §5, §16; R1698).
 
 ---
 
@@ -3604,29 +3613,34 @@ relation with its thumb at 1, however many facings there are (§2; R1761, R1764)
 the Cauchy as the stage, derived from the single vantage and held as a read where classical takes it as the law of a
 record (§2; R1699), and the K relation space against the N relation space (R1658, R1666). The stage is configured, by
 the shape held whole in how many facings there are and by the read in K, and the paint is the same under every
-configuration (§2; R1732, R1769). Then a chain from one premise (§5; R1716, R1719). A single vantage, forced, has one
-hemisphere, no size and a finite capacity. The capacity closes into a ring by the join, from inside, with no total and
-no N (§5; R1704, R1711). The ring rolled along a row gives the arithmetic of whole numbers (§6a), and K equal shares
-of it, repeated, give the Cauchy. The order is the reverse of the classical one, which takes the circle as given or
-builds it from the whole numbers already had (R1717). The chain is not from nothing: it puts in that no facing is
-preferred, that a and b recombine linearly, or the conditions from which that follows (§2; R1741, R1742), and for the
-arithmetic a row of discrete things, same or different, and a mark. Every piece is classical; as an assembly and a
-derivation it is a candidate for new, on a thin search, and it gives no new number (R1698).
+configuration (§2; R1732, R1769).
+
+Then comes a chain from one premise (§5; R1716, R1719). A single vantage, forced, has one hemisphere, no size and a
+finite capacity. The capacity closes into a ring by the join, from inside, with no total and no N (§5; R1704, R1711).
+The ring rolled along a row gives the arithmetic of whole numbers (§6a), and K equal shares of it, repeated, give the
+Cauchy. The order is the reverse of the classical one, which takes the circle as given or builds it from the whole
+numbers already had (R1717). The chain is not from nothing: it puts in that no facing is preferred, that a and b
+recombine linearly, or the conditions from which that follows (§2; R1741, R1742), and for the arithmetic a row of
+discrete things, same or different, and a mark. Every piece is classical; as an assembly and a derivation it is a
+candidate for new, on a thin search, and it gives no new number (R1698).
 
 The read has a mechanism besides (§5a; R1756): any a and b that something acts on alike, tied so that a + b = 1, a
 thumb driven by which way they tip to where they are level, and the ring of K counted in it. No size is known and no
-unit is agreed beforehand; the level sets the unit, for reading other things against a and b (R1758). Driving to level
-is not ours: weighing by proportion is an old trade, and the tracking resolver converter is the same balance put to
-another use. The assembly was not found, on a thin search, and it gives no new number (R1698).
+unit is agreed beforehand; the level sets the unit, for reading other things against a and b (R1758). The nexus is
+where relation space and the physical world meet, singled out by the exchange on the one side and found by a balance
+on the other, and what is carried across is a ratio, never a length (R1765). Driving to level is not ours: weighing by
+proportion is an old trade, and the tracking resolver converter is the same balance put to another use. The assembly
+was not found, on a thin search, and it gives no new number (R1698).
 
 **One prediction, and small results.** One physical prediction is registered, Ω_m = 1/π, its derivation not accepted:
 0.3183 against Planck's 0.3153 ± 0.0073 (0.4σ) and DESI DR2's 0.2975 ± 0.0086 (2.4σ below), to be killed if more than
-3σ off on DESI's five-year data with Euclid and Roman (physics §12.2). Small results not found in print, each from one
-snippet-depth search and so unconfirmed: K ≈ 4.807·N where a row of masses parts from its smear (ACT); the law of ln ρ
-symmetric about ln c (PRX); the linear term ln(1 + 1/√2)·k in the Grassmannian corner probability (GRS); the orbit as a
-wrapped-Cauchy stage times the payload r/a (ORB); the Cauchy as the only law on slopes unchanged by tangent addition of
-one fixed rational slope other than 0 and ±1 (Niven; Weyl and Kronecker's unique ergodicity; the Cayley map; four
-searches, 17 December).
+3σ off on DESI's five-year data with Euclid and Roman (physics §12.2).
+
+Small results not found in print, each from one snippet-depth search and so unconfirmed: K ≈ 4.807·N where a row of
+masses parts from its smear (ACT); the law of ln ρ symmetric about ln c (PRX); the linear term ln(1 + 1/√2)·k in the
+Grassmannian corner probability (GRS); the orbit as a wrapped-Cauchy stage times the payload r/a (ORB); the Cauchy as
+the only law on slopes unchanged by tangent addition of one fixed rational slope other than 0 and ±1 (Niven; Weyl and
+Kronecker's unique ergodicity; the Cayley map; four searches, 17 December).
 
 **Searched for.** The assembly was not found stated for: the π-free path (Wildberger, quaternions, Penrose–Terrell,
 Kato–McCullagh, egocentric frames, Kalman filters); the thumb as a synthesis bridge (Weyl 1918, Helmholtz, Reichenbach,
@@ -3634,30 +3648,37 @@ SLAM's Sim(3)); K against the Cauchy (posits; Schwartz's map). Jaynes's transfor
 method; Poincaré's universe made a thousand times larger overnight is the first test; Leibniz's order of coexistences,
 Kant and Rovelli are echoes; Klein's programme is the form of the sort.
 
-**Open questions.**
+**Open questions.** The first are of relation space, the read and the write; the later ones were left by the runs.
 - *What keeps a write.* What a write is has its wording: what the reads do not hold, kept in the world whether or not
   anyone knows it (§4; R1746). Making one passes something on and makes nothing new, worked for a contact (R1748) and
   a pull (R1749), and for a record kept in part (R1750), where the keeping is between the two that met. In a contact
   the other party does the keeping, and in a pull too, apart from the time it takes to arrive; what does it in general
-  is open (R1664, R1706), and what rests on it is provisional (R1713).
-- *What sets K for a thing* (R1659).
+  is open (R1664, R1706), and so is how one answer comes to be left when a record is read (§15; R1750); what rests on
+  it is provisional (R1713).
+- *What sets K for a thing* (R1659), *and what would set a tick* (§15; R1698). Until one of them is named, the cycle
+  predicts nothing of its own.
+- *How one K is shared among a vantage's reads* (§10; R1772). In space one home has a ring of reads and one capacity.
 - *What lies across a read*, and which laws of the world are not the same in a mirror (§5, §7; R1739, R1744, R1770,
   R1771, R1773). A read's orientation is made and changed by nothing in a cycle, and by itself is no fact; a pair's is
-  given by the members outside it, and two reads' by a paint, or a law of paint, that is not the same in a mirror. Which
-  laws of the world are so is physics' question, and is not worked. Why a shape held whole has the members it has is
-  open; a read cannot tell how many there are (§2; R1732, R1764).
+  given by the members outside it, and two reads' by a paint, or a law of paint, that is not the same in a mirror.
+  Which laws of the world are so is physics' question, and is not worked. Whether the dual vantage declares a
+  handedness as it declares a length is not ruled (R1771). Why a shape held whole has the members it has is open; a
+  read cannot tell how many there are (§2; R1732, R1764).
 - *Why a pair is the same pair with or without a third* (§2; R1742). For a pair by itself linear recombination, and so
-  the Cauchy, follows from it or is put in.
+  the Cauchy, follows from it or is put in. With three, it comes out of two conditions, and why a read should be every
+  mixture of its home and what lies across is open too (R1741).
 - *Whether the join is what connects.* Two conjectures: that it connects reads and writes, and that it connects the
   discrete and the continuous (§5; R1704, R1714). The first holds for slots, counts and contacts and not for a size
   left uncounted or a part kept (R1746, R1748, R1750); half of the second is shown.
-- *How things aggregate*, faces cancelling or giving a collective face: physics, no mechanism proposed (R1671).
+- *How things aggregate*, faces cancelling or giving a collective face: physics, no mechanism proposed (R1671). With
+  it goes what makes some things count as one where no read has set a home (§2; R1763, R1764).
 - *A test of the first kind*: a different number for the same question, the data choosing. None yet.
 - *Joinings with no gap.* Orders (R792) and maps between reads (R825, R826) are different structures: an order has no
   cycle, a map has an inverse and can cycle, and two quarter turns of space joined in the two orders land 120° apart.
-  That the maps are the Möbius maps is conditional on O8's premises (ORD illustrates it, nine maps and six slopes, and
-  proves nothing); a cross ratio is an invariant of maps, not a fourth joining (R1243). Open: whether orders and maps
-  exhaust the joinings with no gap, and whether extents, orders and maps exhaust the relations between reads.
+  That the maps are the Möbius maps is conditional on the four premises of the next item (ORD illustrates it, nine
+  maps and six slopes, and proves nothing); a cross ratio is an invariant of maps, not a fourth joining (R1243). Open:
+  whether orders and maps exhaust the joinings with no gap, and whether extents, orders and maps exhaust the relations
+  between reads.
 - *Why the sky is conformal.* Four premises (a change of standpoint acts on directions alone, is fixed by finitely
   many numbers, includes the turns, and carries directions from the back toward the front) with Lie's classification
   (1880) leave the Möbius maps: so(3, 1), six numbers, in space; PSL(2, ℝ), three, in the plane (SRB runs 1 and 2).
@@ -3669,25 +3690,25 @@ Kant and Rovelli are echoes; Klein's programme is the form of the sort.
   extent, and read as ticks still to come it is bookkeeping (R1243). Found by a blind classification (BCL run 2).
   Open: whether relations between standpoints need a name of their own, and whether the rapidity is always recoverable
   from one sky.
-- *Do observers put the thing read on the corner?* The best thumb puts it there; that is a "should", not a claim about
-  instruments.
+- *Is the thing read put on the corner?* The best thumb puts it there; that is a "should", not a claim about any
+  instrument.
 - *The cycle without a shared tick* (RWC runs 3 and 4): whether a read carrying more closes the budget.
-- *Why the counts by light give 1.2*, a ratio against an angle in looming (θ/θ̇ overstating by π/2 at the corner), a
-  calibration as one shift (a parallax zero-point), and a scale test generalised as a test for convention (physics
-  §12.2).
-- *Posits and Schwartz's map* against the slots; the gravitational energy reading; why cluster edges are not
-  reproduced (BLC); where the primes' switch to chance lies (GPD); a clean single-mode cavity for FPK; a carried
-  interval widened to match the read's (CCV).
+- *Small ones in physics* (physics §12.2): why the counts by light give 1.2; a ratio against an angle in looming (θ/θ̇
+  overstating by π/2 at the corner); a calibration as one shift (a parallax zero-point); and a scale test generalised
+  as a test for convention.
+- *Left by single runs:* posits and Schwartz's map against the slots; the gravitational energy reading; why cluster
+  edges are not reproduced (BLC); where the primes' switch to chance lies (GPD); a clean single-mode cavity for FPK; a
+  carried interval widened to match the read's (CCV).
 - *Why the cycle should yield the most*, a whole bit a pass (§15).
 
-**Code and data.** Every check cited is in this repository (reportbase/wander), each with its plan written before it
-was run: a code XXX names `plans/xxx-plan.md` and `runs/xxx/`, and the run-by-run record is in
-`papers/reads-and-writes-runs.md`. The known physics sorted by the same tests is *Reads and Writes in Physics*
-(`papers/reads-and-writes-physics.md`). Pages, beside those the front of the paper names: `read.html`,
-`crosshairs.html`, `heat-cube.html`, `euler.html`, `approach.html`, `slide-rule.html`, `byte-synthesis.html`,
-`ttc.html`, `ring.html`, `dial-bridge.html`, `thumb-sphere.html`, `sky-city.html`. The read as a control:
-reportbase/calendar (`dial.js`). The engines: `pool-engine.js` and `swarm-engine.js`. The rewrite's map and checklist:
-`plans/rw-relation-space-outline.md`; the records it was written from: `papers/archive/rw/`.
+**Code and data.** Every check cited is in this repository (reportbase/wander). A code XXX names a run, its plan
+written before it was run, `plans/xxx-plan.md`, and its scripts, `runs/xxx/`; the short exact checks have no code and
+are cited by their script; the run-by-run record is in `papers/reads-and-writes-runs.md`. The known physics sorted by
+the same tests is *Reads and Writes in Physics* (`papers/reads-and-writes-physics.md`). Pages, beside those named
+below: `read.html`, `crosshairs.html`, `heat-cube.html`, `euler.html`, `approach.html`, `slide-rule.html`,
+`byte-synthesis.html`, `ttc.html`, `ring.html`, `dial-bridge.html`, `thumb-sphere.html`, `sky-city.html`. The read as
+a control: reportbase/calendar (`dial.js`). The engines: `pool-engine.js` and `swarm-engine.js`. The rewrite's map and
+checklist: `plans/rw-relation-space-outline.md`; the records it was written from: `papers/archive/rw/`.
 
 ## How this paper is kept
 
