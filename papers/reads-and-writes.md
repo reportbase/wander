@@ -296,7 +296,7 @@ nexus and the composition of shares (§5), stay rational. The total has two rout
 chord, each point a fraction, float64 rounding is reached at 20 Gauss–Legendre points (12 when split at the nexus),
 exact Simpson error falling as m⁻⁶; by the round trip through a hemisphere's arc it is still 0.014 off at 40 points,
 about 1/n (SWD run 1). The result does not change, only the route. Whole, a relation space totals this one number,
-whatever the two things are and whatever it points at (R1727, R1728).
+whatever the two things are and whatever it points at (R1728).
 
 **Charts.** The same weight in other coordinates: per unit of s it is 1/(1 + s²), steepest descent at s = 1/√3; per
 unit of ln s it is flat at the nexus; in log-odds it is the hyperbolic secant, Jeffreys's prior, 1/√(x(1 − x)) on a
@@ -348,15 +348,15 @@ included*, and leaves no share where it was, negative ones counted: only relatin
 and scaling never moves either end; relating carries home to t and the horizon to −1/t, and s ⊕ ∞ = −1/s is the exchange
 with the share's sign turned. So the density is the weight of relations composed. It comes with no constant, and its one
 free number is a scale, where the nexus sits: the thumb, which nothing in the two premises sets. Facings set it at 1,
-and amounts move it ("Its thumb is 1", above; §3). The handover of §5 is a relation composed with itself, s ⊕ s. The
+and amounts move it ("Its thumb is 1", above; §5a). The handover of §5 is a relation composed with itself, s ⊕ s. The
 angle, the circle and π are a drawing of this composition at B = A (§6). The three kinds and their weights are
 classical; the derivation in a and b, begun from the thumb, is the series' (`plans/cauchy-own-terms.md`).
 
-**What a negative share is.** Relating two shares can go past the horizon. With 2 and 1 the pairs compose to (1,
-2)(1, 1) = (−1, 3), a share of −3, though a and b are never negative (§1). The −3 is not a way a and b can stand. It
-says that the turn went past all b, and by how much. On the ring, where past the horizon is home again (§5), the place is
-read back by taking one quarter turn off: (−1, 3) becomes (3, 1), the share 1/3. The rule is t ↦ −1/t. So 2 ⊕ 1 is the
-place 1/3 and one crossing of the join, and the crossing happens exactly when the two shares multiply to 1 or more. The
+**What a negative share is.** Relating two shares can go past the horizon. With 2 and 1 the pairs compose to (1, 2)(1,
+1) = (−1, 3), a share of −3, though a and b are never negative (§1). The −3 is not a way a and b can stand. It says that
+the turn went past all b, and by how much. On the ring, where past the horizon is home again (§5), the place is read
+back by taking one quarter turn off: (−1, 3) becomes (3, 1), the share 1/3. The rule is t ↦ −1/t. So 2 ⊕ 1 is the place
+1/3 and one crossing of the join, and the crossing happens exactly when the two shares multiply to 1 or more. The
 density is the same after reading back, and it makes no difference whether shares are read back at each step or at the
 end (exact on 7,056 pairs of shares; `runs/linear-premise/negative.py`).
 
@@ -673,7 +673,7 @@ log₂ K reads, a bit each (§4). One read never writes a word.
 unknowable to one. The slots, their edges and their reach follow from K alone, and a read costs the same whatever N
 (R1658, R1675). So K is not based on N: it is simply the capacity to read, not a part of N and not sized by it, the
 same K over a paint of any size (R1730). Nor does pointing need N. The relation space is always the same and is not N;
-N is what it points at (R1727, R1728). Neither relation is sized, the proportion b/a is the same when both are scaled
+N is what it points at (R1728). Neither relation is sized, the proportion b/a is the same when both are scaled
 alike, and a proportion points into N whatever N is, as a quantile does. N enters only where a proportion is turned
 into a count, and that step is never the read's (R1729): N is counted, as the record of many writes, or declared, B =
 A, the dual vantage's (§4, §6). This is the **cull**: the Cauchy holds K, not N (R1575). **Checked**: a ring of 23
@@ -937,8 +937,8 @@ the classical account does not (R1698).
 
 **What K's routes give** (R1802). No number of the series' own. Geometry names no K (above, R1801), so each route takes
 it from physics, and where two routes agree on a thing the law tying them is physics' own: K from a bin's photons was
-√(πen/2) to under 1%, the counting limit, and a Fabry–Pérot cavity's transmission is exactly the stage's heat with its
-finesse as K, the Airy function. Where two routes' constants differ, the difference is the criterion for telling two
+√(πen/2) to under 1%, the counting limit, and a Fabry–Pérot cavity's transmission is exactly the stage's density with
+its finesse as K, the Airy function. Where two routes' constants differ, the difference is the criterion for telling two
 counts apart and not the world: for n parts K is about 2.07√n by entropy, 3.14√n with neighbours a standard deviation
 apart, and 1.65√n by a two-way choice right three times in four, the same √n each way (`runs/which-k/criteria.py`). So
 K's two routes check that the stage and a thing are consistent, and do not predict. A number of the series' own would
@@ -1127,9 +1127,10 @@ home, and the relation space meets itself.
 to either side, before any paint is on it. A paint laid in order, however long, has its first and last items in the two
 slots adjoining the horizon once it runs past the last edge, and an endless paint has both there, with no count of what
 lies between. From inside, then, a paint's end is one more pair of neighbours, and a ring of N items seen K at a time
-shows what an endless row repeating every N shows. N is had from inside in one way only, by marking an item and
-counting until it comes round again, which takes a record: the size of the paint is never read, it is counted, and what
-is counted is crossings of the join (R1607). The games page's toolbar ring is the example, K the buttons shown (R1574).
+shows what an endless row repeating every N shows. N is had from inside in one way only, by marking an item and counting
+until it comes round again, which takes a record: the size of the paint is never read, it is counted, and what is
+counted is crossings of the join (R1607). The games page's toolbar ring is the example, K the buttons shown (R1574);
+`two-toolbars.html` sets one beside a bar over a relation space, which never asks N (§4, "Two distortions").
 
 **What crosses the join.** The join is where going round is registered. A step across it is one whole turn, the whole
 numbers that count turns are the ring's own, and anything wrapped K at a time is n = qK + r, r the place and q the
@@ -1138,7 +1139,7 @@ whether its handover crossed the join, since the handover of a share passes the 
 the nexus, and a slot among K is the number of crossings in K steps (K = 2 to 16, exact in whole numbers;
 `plans/stage-at-a-prime.md` §8). So the place is what a read holds, the crossings are what writes count, and N is the
 two together, had by neither alone (R1675, R1607). The relation's sign, (a, b) against (−a, −b), is two crossings, so it
-too is the record's and never a read's (§3, R1798).
+too is the record's and never a read's (below, R1798).
 
 **Two conjectures about the join.** The first is that the join is how reads and writes are connected (R1704). What is
 shown is the bit and the slot as crossings, and that neither can be named without a break at a join, nor can a count
@@ -1323,7 +1324,7 @@ composed with itself has an even share about its direction: Rains 2003), the rea
 were searched for and not found stated.
 
 **Three parties have a nexus of their own** (R1791). With three parties the renaming a to b to c is a turn, about the
-triple corner, where with two the renaming a ↔ b is a mirror (§5). A renaming that prefers no party changes no length,
+triple nexus, where with two the renaming a ↔ b is a mirror (§5). A renaming that prefers no party changes no length,
 so it is the turn (½; ½, ½, ½), of length 1: it carries a's leg to b's, b's to c's and c's to a's, three of it turn home
 round and six bring it home. In whole parts the nearest is (1; 1, 1, 1), all four parts alike as a = b in the pair's
 nexus, renaming the same way at length 4 = 2·2. The primes ask for the half point too. In two parties the farthest point
@@ -1541,13 +1542,13 @@ is level, its place divides the beam's fixed length between them, and that lengt
 compares them must act on both alike, as gravity does on weight; two streams of different kinds need something else
 that acts on both. The lever's law is classical, and the reading is the series' (`tipping.html`).
 
-**Where relation space and the world meet** (R1765). Relation space makes no choices, so it can meet the world only at a place
-that both can find without being told (Tom: "that's why the Nexus is so remarkable, it's the hook into physical
+**Where relation space and the world meet** (R1765). Relation space makes no choices, so it can meet the world only at a
+place that both can find without being told (Tom: "that's why the Nexus is so remarkable, it's the hook into physical
 space"). The nexus is that place. Relation space singles it out: exchange a and b and it stays where it is, with no
 size, unit or direction. And a balance finds it, by which way the two tip, with no size known. Any other place takes
 more than that: to say that a is three of b takes something to count in, and to say that they are level takes nothing.
-The exchange leaves the join unmoved as well (§5), but there one of the two is empty and there is nothing to set
-against the other; so of the two places the nexus is the one a balance can settle on.
+The exchange leaves the join unmoved as well (§5), but there one of the two is empty and there is nothing to set against
+the other; so of the two places the nexus is the one a balance can settle on.
 
 It carries a ratio and never a length: where the pivot stands when the two are level is how a stands to b, and a size
 takes something carried from place to place (§9). Something has to act on both alike, which relation space cannot
@@ -1841,7 +1842,7 @@ of odd primes below 60).
 arithmetic of pairs. With three, a direction of whole parts is a triple and a turn a quadruple: every whole number is
 the size of a turn (Lagrange 1770; Jacobi 1828 for how many), those of the form 4^a(8b + 7) are the size of no direction
 (Legendre 1798), and turns do not commute. With the renaming of the parties as a turn of length 1, the half point, turns
-factor one way and hold the sixth turn (§3, R1791).
+factor one way and hold the sixth turn (§5, R1791).
 
 *Farey neighbours are a unit share apart.* Two fractions p/q and p′/q′ differ under relating by (p′q − pq′)/(qq′ +
 pp′), and neighbours among the fractions to a height N by 1/(qq′ + pp′), whose weight is the slot between them. So
@@ -2020,7 +2021,7 @@ exactly when 2 is a square (Gauss's lemma; all 9,591 odd primes below 100,000). 
 1801, art. 112–116), Gauss's lemma (Gauss 1808), and √2 as the eighth turn and its reverse under the p-fold.
 
 *Why 3 is not counted the way 2 is.* Because the line has no twelfth turn (R1789); three parties hold the sixth turn it
-lacks (§3, R1791). Whether 3 is a square at p is two questions, whether p has the quarter turn and whether it has the
+lacks (§5, R1791). Whether 3 is a square at p is two questions, whether p has the quarter turn and whether it has the
 sixth turn, a turning y with y·y − y + 1 = 0; 3 is a square exactly when the two answers are the same, both or neither,
 p = 12k ± 1 (all 9,590 primes from 5 below 100,000: 12k + 1 both, 12k + 11 neither, 12k + 5 and 12k + 7 one each). The
 line answers the first, since the quarter turn is the horizon (above), and not the second: no relation is a sixth or a
@@ -2032,6 +2033,28 @@ alone and 3 at the prime: the line's eighth turns count −1, 2 and −2 (8k + 1
 needs they share only −1, the horizon. Reciprocity says it the same way: 3 at p is p at 3, turned round by the horizon
 at p. 3 has no share itself (above), and nothing here makes it one. Classical: the first supplement and the law for 3
 (Gauss 1801), √3 as the twelfth turn and its reverse.
+
+*Why there are four exact points.* Because only the nexus is its own mirror up to a turn (R1785). An exact point is a
+share that relating by itself brings home. Of every share b/a in lowest terms with a and |b| up to 60, the horizon
+included (4,408), related by itself up to 60 times, four come home: home at once, the horizon after 2, the nexus either
+way round after 4. A share comes home exactly when its length a² + b² is 1 or 2. Every other share has a prime 4k + 1 in
+its length, a relation whose mirror is another relation and no turn of it (above), so its powers never line up with its
+mirror's: for 1/2, 2/3, 1/3, 3/4 and 5/12, none of the first 60 does. So the shares that come home are made of the nexus
+and turns alone, the eighth turns. The count is the thumb's. With a thumb t, relating is (s + u)/(1 − t²su) (above): at
+t² = 2 only home and the horizon come home; at t² = 3 six do, ±1 and ±1/3 with them, the share 1 a sixth turn of a
+relation after 3 steps. The facings fix the thumb at 1 (§2, "Its thumb is 1"), and with it four. Classical: the only
+rational tangents of rational parts of a turn are 0 and ±1 (Niven 1956), here by Gaussian factoring.
+
+*Which thumbs give exact points.* The thumb's square class decides (R1787). With every share b/a with a and |b| up to 40
+related by itself up to 30 times: a thumb that is a fraction gives four exact points, at its own nexus, t·s = ±1 (t² =
+1, 4, 1/4, 9/4), the stage of thumb 1 told in other units; a thumb of √3 times a fraction gives six, the sixth and
+twelfth turns (t² = 3, 12, 27, 1/3, 4/3, 3/4, 1/12); every other thumb gives two, home and the horizon (t² = 2, 5, 6, 7,
+2/3). Over 225 thumbs t² = p/q, p to 30 and q to 12, there is no exception, and the only steps home are 1, 2, 3, 4 and
+6, so no thumb gives a turn of any other order. Naming a as b turns t into 1/t (§2, "Its thumb is 1") and keeps the
+count, since t² and 1/t² share a square class: the six-point stages come in pairs the naming swaps, √3 and 1/√3, and the
+one thumb it leaves where it is is 1. So the series' four exact points are those of the one stage that has no unit and
+that the naming leaves alone. Classical: only the Gaussian and the Eisenstein fields have roots of unity beyond ±1, and
+a rational turn has order 1, 2, 3, 4 or 6 (Niven 1956; the crystallographic restriction).
 
 *What a relation space needs to count each prime.* That prime's turns (R1790). With z a q-th turn, add the turns z^a
 with + where a is a square at q and − where it is not: in whole numbers the sum squares to ±q, + for q = 4k + 1 (q = 3,
@@ -2062,43 +2085,21 @@ law exactly at Euler's idoneal n, 11 the first that is not (n to 100, on the rin
 + n is a ring's law at every n (R1776), and the thumb's square class does not decide it, 3 and 12 told and 27 not
 (R1787). So what a relation space needs to count the laws that commute is the turns, as for the quadratic (above); the
 rest ask how a prime is a length, counted, and that is the Langlands program, open classically. That the three-party
-relations do not commute (§3, R1792) is another matter and not this one. Classical: the periods (Gauss 1801),
+relations do not commute (§5, R1792) is another matter and not this one. Classical: the periods (Gauss 1801),
 Kronecker–Weber (Kronecker 1853; Weber 1886), the density of each law (Chebotarev 1926), the idoneal numbers and x³ − 2
 (Euler; Gauss; both in Cox 1989), the program (Langlands 1970); the reading is the series'
 (`runs/prime-share/beyond.py`).
 
 *What the primes changed* (R1800). No premise. Tested against the primes over R1775 to R1799, no premise was added,
 withdrawn or moved. What changed is what the premises were seen to hold: three parties have the nexus as a turn, the
-renaming at length 1 (§3, R1791, R1794); the slot is told with no angle at every K, not only at 2ⁿ (above, R1795; §4,
-R1796); and the sign is the record's (§3, R1798). Five limits are recorded and kept, none closed: 3 on the line (above,
-R1789), the half points at eight (§3, R1793), which K a read uses (§4, R1796), a read telling a three-party turn apart
-(§3, R1797), and the laws that do not commute (above, R1799). The stage, the linear rule, the thumb at 1, the handover
+renaming at length 1 (§5, R1791, R1794); the slot is told with no angle at every K, not only at 2ⁿ (above, R1795; §4,
+R1796); and the sign is the record's (§5, R1798). Five limits are recorded and kept, none closed: 3 on the line (above,
+R1789), the half points at eight (§5, R1793), which K a read uses (§4, R1796), a read telling a three-party turn apart
+(§5, R1797), and the laws that do not commute (above, R1799). The stage, the linear rule, the thumb at 1, the handover
 and the pair were left as they were. Where the premises reach the primes they agree with the classical results, and that
 agreement is about the mathematics, not the world (R1652). The primes are counted, not made (R1790), so they give the
 series no origin of its own and no new number (R1698). Every check of the arc, twenty, reproduces
 (`runs/prime-guidepost/reproduce.sh`; the map, `plans/prime-guidepost.md`).
-
-*Why there are four exact points.* Because only the nexus is its own mirror up to a turn (R1785). An exact point is a
-share that relating by itself brings home. Of every share b/a in lowest terms with a and |b| up to 60, the horizon
-included (4,408), related by itself up to 60 times, four come home: home at once, the horizon after 2, the nexus either
-way round after 4. A share comes home exactly when its length a² + b² is 1 or 2. Every other share has a prime 4k + 1 in
-its length, a relation whose mirror is another relation and no turn of it (above), so its powers never line up with its
-mirror's: for 1/2, 2/3, 1/3, 3/4 and 5/12, none of the first 60 does. So the shares that come home are made of the nexus
-and turns alone, the eighth turns. The count is the thumb's. With a thumb t, relating is (s + u)/(1 − t²su) (above): at
-t² = 2 only home and the horizon come home; at t² = 3 six do, ±1 and ±1/3 with them, the share 1 a sixth turn of a
-relation after 3 steps. The facings fix the thumb at 1 (§2, "Its thumb is 1"), and with it four. Classical: the only
-rational tangents of rational parts of a turn are 0 and ±1 (Niven 1956), here by Gaussian factoring.
-
-*Which thumbs give exact points.* The thumb's square class decides (R1787). With every share b/a with a and |b| up to 40
-related by itself up to 30 times: a thumb that is a fraction gives four exact points, at its own nexus, t·s = ±1 (t² =
-1, 4, 1/4, 9/4), the stage of thumb 1 told in other units; a thumb of √3 times a fraction gives six, the sixth and
-twelfth turns (t² = 3, 12, 27, 1/3, 4/3, 3/4, 1/12); every other thumb gives two, home and the horizon (t² = 2, 5, 6, 7,
-2/3). Over 225 thumbs t² = p/q, p to 30 and q to 12, there is no exception, and the only steps home are 1, 2, 3, 4 and
-6, so no thumb gives a turn of any other order. Naming a as b turns t into 1/t (§2, "Its thumb is 1") and keeps the
-count, since t² and 1/t² share a square class: the six-point stages come in pairs the naming swaps, √3 and 1/√3, and the
-one thumb it leaves where it is is 1. So the series' four exact points are those of the one stage that has no unit and
-that the naming leaves alone. Classical: only the Gaussian and the Eisenstein fields have roots of unity beyond ±1, and
-a rational turn has order 1, 2, 3, 4 or 6 (Niven 1956; the crystallographic restriction).
 
 The checks are in `runs/prime-share/` (`check.py`, `no-share.py`, `horizon.py`, `nexus.py`, `two-nexus.py`,
 `orientation-two.py`, `two.py`, `three.py`, `turns.py`, `exact-points.py`, `thumbs.py`), and the searches and counts in
