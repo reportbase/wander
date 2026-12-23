@@ -13236,6 +13236,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   read alone and its mechanism; the limits catalogued; candidate assemblies (R1716, R1775, R1756, R1804). Costs named:
   the pace, the renames, Part I's weight, 20 references not opened, no page of assembly claims. Recommended: read Part I
   through, then a page of the assembly claims.
+- **Part I read through** (23 Dec 2026; Tom: "1 than 2", the first of stock-take 4's two recommendations). *Reads and
+  Writes* §1 to §6a read whole against the rulings to R1804. Put right: the stage's "heat" in §4 and the "triple corner"
+  in §5 (R1726, R1722); eight references to the three-party rulings R1791 to R1798 that pointed to §3, which are in §5;
+  §2's "amounts move it" pointed to §5a; R1727 no longer cited beside R1728, which corrected it; §5's toolbar example
+  points to `two-toolbars.html`; §6a's prime paragraphs put in the order its opening gives, the four exact points and
+  the thumbs before the turns, and what the primes changed last. No number changed and no new claim. Left for Tom: §3
+  keeps "the thumb" as R1701's metaphor where R1757 and R1761 make it the read's unit, 1 as a ratio; §4's R1659 and
+  R1796 call a K named in advance and met by two routes a prediction, without R1802's condition that physics not already
+  tie the routes; §3 gives "a slot" to the play (R1596) where R1769 gives the slots to the read; §1 says the structure
+  "follows from two relations alone", where R1716 and R1719 name what is put in; §6 calls the separation "new" as an
+  assembly (R1666), where R1804's wording is "not found in repeated searches"; and §5 carries about ninety lines of
+  three-party primes (R1791 to R1794, R1797, R1798) that may belong with §6a.
 - **Sharing K** (23 Dec 2026; Tom: "yes, work on sharing K"): `plans/sharing-k.md`, `runs/sharing-k/`. One read's K
   slots, the third share free, are K even wedges round the axis and hold the whole. K₁ × K₁ slots for two reads in
   one act lose 0.0817 bits at 2 × 2, tending to (ln 8π − 3)/ln 2 = 0.3234. One read an act with the handover between

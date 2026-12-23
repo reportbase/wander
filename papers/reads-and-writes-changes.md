@@ -627,3 +627,8 @@ call J distortion"; "J is unoticable well before that"; "small N would have its 
 discover a J that is small enough"; "yes"), after "Any K, and no size", with `two-toolbars.html` and
 `runs/which-k/aggregate.py`; the references gain Bennett 1948, Farias and Brossier 2013, Gray and Neuhoff 1998,
 Schrödinger 1944 and Widrow 1956.*
+
+*23 December 2026: Part I read through (Tom: "1 than 2"). "Heat" and "triple corner" brought to density and nexus; the
+three-party references (R1791 to R1798) pointed to §5, where they are, not §3; §2's "amounts move it" to §5a; R1727
+dropped beside R1728; §5's toolbar example given `two-toolbars.html`; §6a's prime paragraphs in the order its opening
+lists, what the primes changed last. No number changed; six seams left for Tom, listed in SPN.*
