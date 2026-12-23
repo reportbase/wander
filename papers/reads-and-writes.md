@@ -253,8 +253,9 @@ c and a a thumb each and go round from a to b to c to a: a comes back as the pro
 that is 1 it comes back different every time and the turns never close. So two of the thumbs fix the third, which is
 §1's rule for shares said of thumbs; and if the three are one thumb, t³ = 1 and so t = 1, and the three pairs' nexuses
 meet at a = b = c. Thumbs of 1.01 each do not close. Closing alone does not make it 1, since 2, 3 and 1/6 close too, the
-same relation space with each member told in a unit of its own: it is facings that have no unit. Checked in fractions
-(`plans/closing-thumb.md`, `runs/closing-thumb/check.py`).
+same relation space with each member told in a unit of its own: it is facings that have no unit. Which thumbs give exact
+points, and why thumb 1 gives four, is in §6a (R1787). Checked in fractions (`plans/closing-thumb.md`,
+`runs/closing-thumb/check.py`).
 
 **The weight.** A read weights the ways a and b can stand by one law. In the share s = b/a it is
 
@@ -1749,8 +1750,9 @@ edges are remainders, and K = 2 is free on the line and at every odd prime.
 (R1692); what is shown is the density's form where size is a prime's.
 
 **Why the prime shares are as they are.** The same arithmetic, one relation at a time: what a prime share is, which
-primes have one, the horizon and the nexus at a prime, the prime 2, and why there are four exact points. Each piece is
-classical and named where it is used; what the series adds is the reading (R1775 to R1779, R1781, R1782, R1785).
+primes have one, the horizon and the nexus at a prime, the prime 2, why there are four exact points, and which thumbs
+give any. Each piece is classical and named where it is used; what the series adds is the reading (R1775 to R1779,
+R1781, R1782, R1785, R1787).
 
 *A prime share is one relation.* A relation in lowest terms is two others composed, neither an exact point, exactly when
 a² + b², its 2s taken out, is not a prime (8,706 relations below 120, every divisor tried). So a prime share is one
@@ -1850,9 +1852,20 @@ t² = 2 only home and the horizon come home; at t² = 3 six do, ±1 and ±1/3 wi
 relation after 3 steps. The facings fix the thumb at 1 (§2, "Its thumb is 1"), and with it four. Classical: the only
 rational tangents of rational parts of a turn are 0 and ±1 (Niven 1956), here by Gaussian factoring.
 
+*Which thumbs give exact points.* The thumb's square class decides (R1787). With every share b/a with a and |b| up to 40
+related by itself up to 30 times: a thumb that is a fraction gives four exact points, at its own nexus, t·s = ±1 (t² =
+1, 4, 1/4, 9/4), the stage of thumb 1 told in other units; a thumb of √3 times a fraction gives six, the sixth and
+twelfth turns (t² = 3, 12, 27, 1/3, 4/3, 3/4, 1/12); every other thumb gives two, home and the horizon (t² = 2, 5, 6, 7,
+2/3). Over 225 thumbs t² = p/q, p to 30 and q to 12, there is no exception, and the only steps home are 1, 2, 3, 4 and
+6, so no thumb gives a turn of any other order. Naming a as b turns t into 1/t (§2, "Its thumb is 1") and keeps the
+count, since t² and 1/t² share a square class: the six-point stages come in pairs the naming swaps, √3 and 1/√3, and the
+one thumb it leaves where it is is 1. So the series' four exact points are those of the one stage that has no unit and
+that the naming leaves alone. Classical: only the Gaussian and the Eisenstein fields have roots of unity beyond ±1, and
+a rational turn has order 1, 2, 3, 4 or 6 (Niven 1956; the crystallographic restriction).
+
 The checks are in `runs/prime-share/` (`check.py`, `no-share.py`, `horizon.py`, `nexus.py`, `two-nexus.py`,
-`orientation-two.py`, `two.py`, `exact-points.py`), and the searches and counts in `plans/prime-share.md`. Only the
-first reading was searched for; the rest are readings of results the books have.
+`orientation-two.py`, `two.py`, `exact-points.py`, `thumbs.py`), and the searches and counts in `plans/prime-share.md`.
+Only the first reading was searched for; the rest are readings of results the books have.
 
 ---
 

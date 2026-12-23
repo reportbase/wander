@@ -160,3 +160,20 @@ second.
 
 Classical (Niven 1956, the rational tangents of rational parts of a turn; proved here through Gaussian factoring),
 not searched. Steps on shares are half the turns of a relation: 4 steps the eighth turn, 3 the sixth.
+
+## Which thumbs give exact points (R1787)
+
+23 December 2026. Tom: "What's next"; "Thumbs and exact points"; "Add and record". `runs/prime-share/thumbs.py`, exact,
+about 40 s.
+
+1. Shares b/a with a, |b| ≤ 40 (1,960 with the horizon), related by themselves under (s + u)/(1 − t²su) up to 30
+   times: t² = 1, 4, 1/4, 9/4 four exact points (0, ∞, ±1/t); t² = 3, 12, 27, 1/3, 4/3, 3/4, 1/12 six; t² = 2, 5,
+   6, 7, 2/3 two.
+2. 225 thumbs t² = p/q (p ≤ 30, q ≤ 12), shares to 24: count 4, 6 or 2 by square class 1, 3 or other, no exception;
+   steps home only 1, 2, 3, 4, 6. A first draft mislabelled the turn sizes; k steps on shares is 1/(2k) of a turn of
+   a relation.
+3. t² and 1/t² share a square class, so the naming a ↔ b keeps the count; t = 1/t only at 1.
+
+Classical (roots of unity in quadratic fields: only Q(i) and Q(√−3) beyond ±1; the crystallographic restriction; Niven
+1956), not searched. The reading: four exact points because the thumb is the one the naming leaves alone; six would
+need a and b that cannot be named the other way round.
