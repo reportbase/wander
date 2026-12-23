@@ -13056,6 +13056,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   in the plane; the count shows no more, classical, bundle adjustment's). Told by more reads: distances, how
   vantages stand to each other, the number of facings. Kept as the key: K, the rule for the place across, which
   thing is which. No ruling; the wording offered is in the note.
+- **What the dual vantage declares** (23 Dec 2026; Tom: "Work it out"): `plans/eight.md`, `runs/eight/`. Of R1784's
+  seven numbers and a bit, one, the length. A sphere held whole is a place and a length, with no turn and no bit;
+  its amounts change with the length alone; place, turn and bit are named from a vantage in the record. A declared
+  length can be wrong because a law with a length of its own tells it (three bodies balanced at rest, resized ×3, no
+  longer balance, until the law's length is resized too); a place and a turn have nothing to be wrong against. No
+  ruling; the wording offered is in the note.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

@@ -526,3 +526,7 @@ references.*
 *23 December 2026: R1784 recorded (Tom: "Yes"). §11's "What no record tells" states it as ruled, with its limit, that
 more reads tell how things stand only as finely as their slots go and only of the same things; the open question says
 which of the seven numbers and a bit the dual vantage declares.*
+*23 December 2026: §6 has "Declared and named" (Tom: "Work it out"): of the seven numbers and the bit no record tells,
+the dual vantage declares one, the length, and names the rest from a vantage in the record; a declared length can be
+wrong because the world has lengths of its own. The open question points to it. Offered and not ruled
+(`plans/eight.md`).*
