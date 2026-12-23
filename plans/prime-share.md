@@ -60,3 +60,20 @@ second.
 Classical throughout (Euler's criterion; Gauss 1801, primitive roots; Serret 1848, Hermite 1848, Brillhart 1972), so
 not searched. The reading: a share is a quarter turn, the horizon is the line's, and a share's two ends are the turn's
 two senses (R1770).
+
+## Why the quarter turn is the horizon (R1777)
+
+23 December 2026. Tom: "work on why the quarter turn is the horizon"; "yes". `runs/prime-share/horizon.py`, exact,
+under a second.
+
+1. Home related to the horizon again and again: (1, 0), (0, 1), (−1, 0), (0, −1), (1, 0). The nexus with itself is
+   (0, 2). Relating multiplies a² + b² (20,000 random pairs). Of the four relations with a² + b² = 1, only (0, ±1)
+   square to (−1, 0).
+2. On shares the horizon is s ↦ −1/s, its own inverse (1,000 shares): a half turn, the sense forgotten.
+3. For each prime 4k + 1 below 10⁴ (609), c + di ↦ c + d·x at p with x = b/a keeps products and sums (30 random pairs
+   each), sends (a, b) to 0 and the horizon to x; with −x it sends (a, −b) to 0 and the horizon to −x.
+4. The ring of p² places (c + di, c and d taken at p): every nonzero relation invertible at each of the 24 primes
+   4k + 3 below 200; exactly 2(p − 1) non-invertible at each of the 21 primes 4k + 1.
+
+Classical (Gauss 1832; Dedekind 1871: the residue rings of Gaussian primes), not searched. The reading: the prime share
+is the horizon seen from its prime, its two ends the horizon's two senses (R1770), and the quarter turn a relation's.

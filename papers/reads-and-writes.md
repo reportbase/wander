@@ -1649,6 +1649,20 @@ result). A thumb t changes none of it: some a² + t² is a multiple of p for the
 criterion, Gauss's primitive roots (1801), the share from √−1 (Serret 1848; Hermite 1848; Brillhart 1972); the reading
 is the series' (`plans/prime-share.md`, `runs/prime-share/no-share.py`).
 
+*Why the quarter turn is the horizon.* Because relating has no other (R1777). Relating home with the horizon again and
+again gives (1, 0), (0, 1), (−1, 0), (0, −1) and home; the nexus is the eighth turn, the nexus with itself the horizon
+at length 2. Relating multiplies a² + b², so a turn that changes no length has a² + b² = 1, and of the four such
+relations only the horizon, either way round, squares to home turned round. It keeps the sense; the exchange is the
+horizon with b turned round, and reverses it (§5). A prime's ring is relating with that prime's relation counted as
+nothing: c + di goes to c + d·x at p, x = b/a, keeping every product and sum, and the horizon is carried along and lands
+on the prime share, the quarter turn there (3 at 5, 5 at 13, 13 at 17; all 609 primes 4k + 1 below 10,000). Counted at
+the mirror (a, −b), it lands on −x, the quarter turn the other way round. At 3, 7, 11 no relation short of p counts as
+nothing, so there is no such ring of p places and the horizon lands only on the ring of p² places, which stays whole,
+every relation but nothing having an inverse; at 4k + 1 that ring breaks, the relation and its mirror both nothing (all
+primes below 200). On shares, which forget the sense, the horizon is only a half turn, s to −1/s; the quarter turn is a
+relation's. Classical: a Gaussian prime counted as nothing gives the ring of p places, an inert prime a whole ring of p²
+(Gauss 1832; Dedekind 1871); the reading is the series' (`plans/prime-share.md`, `runs/prime-share/horizon.py`).
+
 *Euler's product for φ is the price list of passes.* The first pass at a prime p costs p − 1, each later pass at p
 costs p, a root of that degree, and passes at different primes multiply: at 2 the first pass is free and each later
 one a square root, which is the handover (found so for sixteen K to 30).
@@ -3772,6 +3786,8 @@ order, the map from the records and the checklist of what must survive are in `p
   181–199.
 - Dampney, C. N. G. (1969). The equivalent source technique. *Geophysics* 34(1), 39–53.
 - de Moivre, A. (1733). *Approximatio ad summam terminorum binomii (a + b)ⁿ in seriem expansi.* London.
+- Dedekind, R. (1871). Supplement X. In Dirichlet, P. G. L., *Vorlesungen über Zahlentheorie*, 2nd ed. Braunschweig:
+  Vieweg. (Not opened.)
 - Dedekind, R. (1888). *Was sind und was sollen die Zahlen?* Braunschweig: Vieweg. (The publisher from memory.)
 - Dirichlet, P. G. L. (1837). Beweis des Satzes, dass jede unbegrenzte arithmetische Progression, deren erstes Glied
   und Differenz ganze Zahlen ohne gemeinschaftlichen Factor sind, unendlich viele Primzahlen enthält. *Abhandlungen der
