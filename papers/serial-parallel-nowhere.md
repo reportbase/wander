@@ -13298,6 +13298,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **Written levels, held with R1809** (23 Dec 2026; Tom: "so discreteness is maximum a 1 and minimum at the limit.
+  that is a continuous transition right there."; "yes, 1 would logically be the whole."; "could this be reframed as a
+  relation space itself"; "only a write would know the distortion of it's read."; "so k is the level of discreteness.";
+  "yes, keep it beside R1809"; "don't use word judge"): kept beside the held R1809, not ruled, in
+  `plans/written-levels.md`: the whole is the one and the most discrete, J falling down a graded ladder with no jump,
+  the count times J about level; the descent is not itself a relation space (held against missed is a made one, buckets
+  by R1689, and the levels compose by scaling) but a ladder of them, one read at each step; J is the write's, a read
+  holding the whole and its miss becoming a distortion only when a slot is kept, so K is the level of discreteness, and
+  whether a write held is told only against something finer. The word "judge" is not used in this work (Tom). The state
+  page lists it as held.
 - **Levels written, a demo for a proposal held** (23 Dec 2026; Tom: "what if every relation space needs a reader that
   writes it.  every read is throttled to a k so that j is not distorted more than allowed by the aggregation."; "let's
   sit on this and try to get clear on the logic chain.  lots of moving parts.   would a demo help?"; "yes, build the
