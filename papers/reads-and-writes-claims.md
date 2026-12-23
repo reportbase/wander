@@ -1,7 +1,8 @@
 # Reads and Writes: the claims, for evaluating it
 
 *Kept by hand, in the same pull request as any change to a claim in `papers/reads-and-writes.md`. Begun 23 December
-2026 for Part I (Tom: "ai is the audience so they can evaluate and iterate on it."). Parts II and III are not yet in it.
+2026 (Tom: "ai is the audience so they can evaluate and iterate on it."): Part I first, then Parts II and III and the
+Closing (Tom: "Claims for Parts II and III").
 Where this page and the paper differ, the paper stands and this page is wrong: put it right. Each row's place and
 references are checked by `python3 -I runs/rw-map/build.py --check`, and its runs by `bash runs/rw-map/checks.sh`.*
 
@@ -18,7 +19,7 @@ cost:
    terms below gives each in standard words. If a claim marked `classical` or `exact` is false once translated, that is a
    finding.
 3. **Is each claim of the kind it says?** A `reading` stated as a result or as evidence about the world, a `premise` used
-   in a chain where it is not named (R1716), or a number in Part I that the classical account lacks (against C0.2) are
+   in a chain where it is not named (R1716), or a number the classical account lacks (against C0.2 and C16.9) are
    findings. A number the classical account lacks would be either an error or the first claim of the series' own. Say
    which.
 4. **Was it said before?** Each "not found" says how hard it was looked for (the column "Searched"). A prior statement
@@ -46,10 +47,11 @@ here in the same pull request.
 | `measured` | Compared with measured data. | Rerun the run named; is the comparison fair? |
 | `reading` | The series' interpretation of what precedes it. Neither true nor false. | Is it marked as a reading? Is it consistent with the rest? Is anything claimed from it? |
 | `limit` | Something looked for and shown not to follow, or not told. Kept, not closed. | Is the argument sound? Does the paper later use what it said it lacks? |
-| `open` | Marked "not ruled" in the paper, or a conjecture. | Nothing to check yet: it is Tom's to rule. |
+| `open` | Marked "not ruled" in the paper, a conjecture, or a prediction registered and not yet met by its data. | Nothing to check yet: it is Tom's to rule, or the data's to settle. |
 
 "Searched" uses the depth words of `plans/assembly-claims.md`: none (not searched), one search, thin, repeated. A
-blank means a classical result, whose source is cited and which no search is needed for.
+blank means a classical result, whose source is cited and which no search is needed for; "not recorded" means the paper
+says a search was made and not how deep.
 
 ## Terms, in standard words
 
@@ -83,8 +85,11 @@ here that disagrees with the paper is this page's error.
 
 ## Claims
 
-Part I only. Each row: the claim in brief, its kind, its check or source, how hard a "not found" was looked for, its
-rulings, and where it is (§, and the paragraph's head as the map gives it).
+Each row: the claim in brief, its kind, its check or source, how hard a "not found" was looked for, its rulings, and
+where it is (§, and the paragraph's head as the map gives it). Three-letter codes are runs: the plan is
+`plans/xxx-plan.md`, the scripts `runs/xxx/`, and the record `papers/reads-and-writes-runs.md`; a G-number is a check
+of GEN. Part III's rows give a run's result in brief, and its kills are in the paper and the runs file. IDs run C0 to
+C16 by section, then CL for the Closing.
 
 ### Opening
 
@@ -232,3 +237,184 @@ rulings, and where it is (§, and the paragraph's head as the map gives it).
 | C6a.14 | What a relation space needs to count each prime is that prime's turns; the quadratic laws come from the turns. | exact | `runs/prime-share/turns.py` | | R1790 | §6a "What a relation space needs to count each prime" |
 | C6a.15 | Past the quadratic the turns count every law that commutes; a law that does not commute is told by no ring. | limit | `runs/prime-share/beyond.py` | | R1799 | §6a "Past the quadratic" |
 | C6a.16 | The primes changed no premise: what changed is what the premises were seen to hold; they give no number (R1698). | limit | `runs/prime-guidepost/reproduce.sh` | | R1800 | §6a "What the primes changed" |
+
+### §7. Two points
+
+| ID | Claim | Kind | Check or source | Searched | Rulings | Where |
+| --- | --- | --- | --- | --- | --- | --- |
+| C7.1 | "Take any point; from it pick another" describes the outcome, never an act. The pivot alone has every direction alike, and what is picked is the whole relation space, centred on the pick. | reading | | | R1156, R1590, R1701, R1703 | §7 "Take any point; from it pick another" |
+| C7.2 | The thumb is the gap from the pivot to the pick, the one length given. As a ratio it is 1; as a length it is A, a writer's name. It is a reference, not a write. | def | | | R1154, R1633, R1761 | §7 "The thumb" |
+| C7.3 | The orientation gives home. In the plane that settles the pair; in space a whole ring of directions lies across. | def | | | R1744, R1772 | §7 "The orientation gives home" |
+| C7.4 | The arc's shares, a² + b² = 1, are the dual vantage's drawing of a direction (B = A); the read's frame is the chord. Scaling every length moves no reading. | def | GEN G1, G13 | | R1617, R1618, R1766 | §7 "a and b as directions" |
+| C7.5 | The turn keeps the hypotenuse only under a premise, a rigid motion that returns; that is §2's linear rule drawn, moved and not removed. Only the round measure gives the Cauchy. | premise | OFS Proposition 3(g); FRM | | R263, R1686, R1741, R1766 | §7 "The turn, and the premise it carries" |
+| C7.6 | The weight per unit of slope, ds/(1 + s²) = a²·ds, is the cost of laying readings on a line; on a screen of n readings it is a^(n+1). That the lighthouse, the flat screen's cos³ and central projection's Jacobian are one cost is a reading. | classical | G5; GEN run 3 | | R1163, R1170 | §7 "The weight per unit of slope" |
+| C7.7 | The exchange halves the weight at s = 1 with no total; there is a median and no mean; the quartiles are √2 ∓ 1. | classical | G6, G7 | | | §7 "The exchange, the corner, the horizon" |
+| C7.8 | Dividing by the total is the only place a constant enters. Of all rational half-slopes only 0 and 1 come back home. | classical | G8; Niven 1956 | | R1591, R1633, R1639 | §7 "The total and the one constant" |
+| C7.9 | Turns compose by tangent addition, exactly in fractions, and w(s)·w(1/s) = −1 for every s, the read's form of Euler's identity. | exact | G4, G5, G12 | | | §7 "Turns compose" |
+| C7.10 | Tangent addition leaves the centred map in place, the standpoint i fixed for every t: a turn moves the paint, not the stage. | exact | exact, and two million draws | | R243, R1595 | §7 "Two rotations" |
+| C7.11 | The circle and the Cauchy are one equation in two denominators; trigonometry needs B = A and is the dual vantage's. | classical | | | R1577, R1579, R1614 | §7 "Trigonometry is the dual vantage's" |
+| C7.12 | The Cauchy family sorted by what is held: the thumb (scale 1), two axes (B/A), a line in the world (d, m). The sorting is a reading. | reading | | | R1761 | §7 "The Cauchy family, by what is held" |
+| C7.13 | Every Cauchy is the Poisson kernel of the half-plane seen from z = m + iγ; its routes agree on a flat boundary and part on a curved one; one sample never tells them apart. | classical | CRT; FRG | | | §7 "The routes to a Cauchy" |
+| C7.14 | A read has rates exactly; per slope the gradient is steepest at s = 1/√3; a potential needs a total. | classical | | | R1597 | §7 "Gradients" |
+| C7.15 | Euler's plane, ln(z/A): up is the read, across is distance; the thumb's lay of distance is Mercator's Gudermannian. Checked to thirty digits. | exact | `euler.html` | | R1421 | §7 "The plane" |
+| C7.16 | π goes with direction and e with distance, both the dual vantage's. | reading | | | | §7 "π with direction, e with distance" |
+| C7.17 | Read geometry has no length, and no neighbour (projective, Cayley–Klein, oriented projective) holds one hemisphere from one place with the Cauchy as its stage. On M87\* the standpoint's part came off exactly and was negligible. | reading | EHO | none | R1636 | §7 "Read geometry and write geometry" |
+
+### §8. Near and far, and the paint
+
+| ID | Claim | Kind | Check or source | Searched | Rulings | Where |
+| --- | --- | --- | --- | --- | --- | --- |
+| C8.1 | Near and far split at one thumb, the density in distance (1/π)·sech(ln(d/A)); the split is an overlay the thumb lays, its law a chart chosen. | classical | | | R703, R1116, R1117 | §8 "Near and far" |
+| C8.2 | In the 2D Cauchy the share within one thumb of the centre is 1 − 1/√2 = 0.293. | exact | `crosshairs.html`; THM | | | §8 "The crosshairs" |
+| C8.3 | The cull's span is (2K/π)²; slots spent near the corner carry 1 + ½·log₂(K − 1) bits, and slots by the square root of the density place best. One prediction killed by 0.012 bits. | measured | KAL runs 1 and 2 | | R1628, R1661 | §8 "A is a zoom" |
+| C8.4 | A read finds something at every doubling; the walk measured about 4.5 doublings a factor against π/ln 2 ≈ 4.53. | measured | TWK runs 4 and 5 | | R1289 | §8 "Something to read in every doubling" |
+| C8.5 | The density is the read's and the paint what arrives; the payload is recoverable four ways. | classical | EPI | | R1560 | §8 "Density and paint" |
+| C8.6 | Aberration is a Möbius map, the stage unmoved and the paint slid; the rapidity is no read. | classical | | | R827 | §8 "A moving sky" |
+
+### §9. Extents and amounts
+
+| ID | Claim | Kind | Check or source | Searched | Rulings | Where |
+| --- | --- | --- | --- | --- | --- | --- |
+| C9.1 | Three grades: a read (directions), an extent (two reads held together, unitless), an amount (a unit carried in). | def | | | R896, R1038 | §9 "The room, without a ruler" |
+| C9.2 | Parallax: d/ℓ = s₁s₂/(s₁ + s₂), least error at the link's corner, (k + 1/k)/2 off it; the depth has a 1/d³ tail. | exact | PXS; WLK | | R1426, R1595 | §9 "Parallax: the pivot moved" |
+| C9.3 | An extent read a factor k off the corner carries the step's error times cosh(ln k). | exact | TXT; `slide-rule.html` | | | §9 "Extents by degrees" |
+| C9.4 | A shape is a chain of pivots: n pivots are 2n − 4 fractions, unmoved by place, turn and size, and the outline is rebuilt exactly. Several checks are identities by construction. | exact | CHN | | R1387, R1390, R1703 | §9 "A chain of pivots" |
+| C9.5 | The read gives the stage and the writes give the shape: two pivots place what one cannot. | exact | PTB | | R1431, R1520, R1610 | §9 "Irregular shapes are the split's worked example" |
+| C9.6 | An amount needs a unit carried in, by one of physics' bridges; the dual vantage's amounts are off by B\*/A until a bridge corrects them. | classical | TWK runs 15 to 17 | | R230, R1613, R1768 | §9 "The zero: a unit carried in" |
+| C9.7 | Read from a query, word similarity ranks as cosine does (0.265 and 0.503) and is unmoved by scaling each vector; the prediction that cosine beats Euclidean on both lists was killed. | measured | SHD | | | §9 "Similarity, from one standpoint and from none" |
+| C9.8 | One thumb walked gives distance and extent exactly: the range 20 thumbs, the tower 12 thumbs off. | exact | runs/two/two_thumbs.py (no saved output); `approach.html` | | R1592 | §9 "A worked example: the mountain and the thumb" |
+
+### §10. In space
+
+| ID | Claim | Kind | Check or source | Searched | Rulings | Where |
+| --- | --- | --- | --- | --- | --- | --- |
+| C10.1 | The wedge's even measure is even in azimuth and height (the hat-box) and in slopes the 2D Cauchy; each pair keeps its corner; each order of the legs is a sixth. | classical | G9; THM | | R220, R221 | §10 "Three parties" |
+| C10.2 | The wedge is laid once over the sphere by turns in exactly three ways, each about one leg, the axis. | exact | over the cube's 24 turns (R1737) | | R1737, R1738, R1739 | §10 "The axis, and how three close" |
+| C10.3 | Thumbs swept one after another by angle pile directions up (b < a for 0.343, not ½); swept together the fill is even. | exact | SWP | | R1633, R1766 | §10 "Two thumbs crossed" |
+| C10.4 | The hemisphere's density is one vantage's reads taken together, not averaged: along any line across it is the Cauchy, and its middle is at √3. | exact | `runs/space-read/check.py`; Cramér and Wold 1936 | none | R1772 | §10 "How this stands to §2" |
+| C10.5 | K is not divided among a vantage's reads: divided, it loses 0.0817 bits at 2 × 2, tending to 0.3234; taken in turn it loses nothing. | exact | `runs/sharing-k/check.py` | none | R1780 | §10 "One K, and a ring of reads" |
+| C10.6 | Nothing in relation space sets the place across and no record tells what did; the quarter roll is the best of the fixed rolls tried (0.491). | limit | `runs/place-across/check.py` | none | R1783 | §10 "What sets the place across" |
+| C10.7 | With B unknown one vantage's shape is the cone: the sign and the closing go. | reading | | | | §10 "The sphere without B, and the cone of one vantage" |
+| C10.8 | Projection from the pivot carries measure to the 2D Cauchy with no π; every total takes π. | classical | SCI; `thumb-sphere.html` | | | §10 "One pick, three surfaces, and where π enters" |
+| C10.9 | A sphere held whole needs a mechanism, and a regular sphere is the record of one mechanism repeated. | reading | BRL; CLK | | R1516, R1521, R1522 | §10 "A sphere needs a mechanism; the Cauchy does not" |
+| C10.10 | Turns of space compose by their half-slopes, exactly in fractions; the two orders differ by 2(g₂ × g₁)/(1 − g₁·g₂). | classical | RGC; EUL | | R1486 | §10 "Turns of space by their half-slopes" |
+| C10.11 | Two turns close, bounded; a turn and an unequal stretch close only at c = 1; Thomas's step is exact in slopes. | exact | BRL; TWG; THP | | | §10 "Three loops" |
+| C10.12 | In the plane three standpoints' turns multiply to exactly 1; on the sphere they split into own turns and loop leftovers. | exact | TLP; MNY | | | §10 "Gauss–Bonnet, from no standpoint and from one" |
+| C10.13 | The turn's compositions keep curvature +1, the boost's −1, adding and scaling none; a small triangle's excess equals its weighted area. That the curve is the relation's is a reading. | exact | CRV runs 1 to 4 | | R1690, R1692 | §10 "The relation creates the curve" |
+
+### §11. Which numbers belong to whom
+
+| ID | Claim | Kind | Check or source | Searched | Rulings | Where |
+| --- | --- | --- | --- | --- | --- | --- |
+| C11.1 | Rates, not angles: tangent addition is the read's; tan and arctan are the dual vantage's. | reading | | | R1043, R1584 | §11 "Rates, not angles" |
+| C11.2 | Run with rational turns: 0 trig calls in 300 steps, 100 of 100 walks retraced exactly. | exact | TWK; PWL; ALG; `thumbs-walk.html`; `sky-city.html` | | | §11 "Run as code" |
+| C11.3 | No record tells the whole's place, turn, size or handedness: seven numbers and a bit in space, and no more of that kind. That the key is complete is not shown. | limit | `runs/untold/check.py` | none | R1784 | §11 "What no record tells" |
+| C11.4 | A record tells time's order and nothing of its spacing; a tick is two declarations. | limit | `runs/untold-time/check.py` | none | R1788 | §11 "What no record tells about time" |
+| C11.5 | Nothing in a cycle makes acts even: in the world a part that comes back does, or many meetings counted, nearly; order alone tells which. | exact | `runs/even-acts/check.py`; `plans/even-acts.md` | none | R1746, R1788 | §11 "What makes acts even" |
+| C11.6 | In the slope chart the Tangent Bridge's places are N evenly spaced Cauchy quantiles; with no trig the round trip held to 10⁻¹⁶ at N up to 64. | exact | TBH; FAB; DBR; `dial-bridge.html` | | | §11 "The Tangent Bridge: proved from no standpoint, run from one" |
+| C11.7 | Of the 84 monomials to degree 6, the 50 of even degree are rational in the slopes and held by the read alone; the odd ones need both hemispheres. | exact | RAH; MSR | | R1772 | §11 "What the read alone holds: what is rational in its slopes" |
+| C11.8 | One length counted makes the rationals, two make square roots, a limit the transcendentals. | classical | Wantzel 1837; Niven 1956 | | | §11 "One length counted makes the rationals; two lengths make square roots; a limit makes the transcendentals" |
+| C11.9 | n reads composed by ⊕ give (1 + iθ/n)ⁿ, exact at every n; e^(iπ) = −1 is the limit, the dual vantage's. | exact | ELM | | | §11 "Euler's formula as a count of reads" |
+| C11.10 | The kernel is the turning rate per unit of reading; its pole's Fourier transform is 1 at t = 0, unique among familiar kernels. That the pole is the standpoint is a reading. | exact | OPL | | | §11 "The Cauchy's constant, from the same turn" |
+| C11.11 | 1 + (s ⊕ t)² = (1 + s²)(1 + t²)/(1 − st)², and with κ the same for boosts and Galilean motion; only the turn has a total. | classical | PYT; PYK | | | §11 "Pythagoras, from no standpoint and from one" |
+| C11.12 | Four identities are each the dual vantage's completion of a rational fact about s ↔ 1/s. | reading | | | R1633, R1639 | §11 "Four identities, one exchange" |
+| C11.13 | Completions sort by the degree under the root; eleven runs found no closed form past degree two. | exact | RLY; WOS; STT; CHS | | R1105, R1114 | §11 "What the one pole carried, and the rest of the count" |
+
+### §12. Directions in data
+
+| ID | Claim | Kind | Check or source | Searched | Rulings | Where |
+| --- | --- | --- | --- | --- | --- | --- |
+| C12.1 | No measured stream can confirm the stage; the runs of Part III are reproductions about their plays. | limit | `plans/stage-audit.md` | | R1695 | §12 "What these runs test" |
+| C12.2 | LIGO's \|L1/H1\| has the turn's quartiles, tan(π/8) and tan(3π/8), within 0.6%, predicted first; a split of totals carries the sum share's. The two detectors are buckets. | measured | FWD | | R1692, R1695 | §12 "A direction from two parts carries the turn's weight" |
+| C12.3 | On KiDS shapes the doubled angle is uniform to 0.0031 and the direction carries the turn; on SDSS the premise failed and nothing was counted. | measured | ISO | | | §12 "The turn goes with isotropy, not normality" |
+| C12.4 | A tide's height and rate, and the pole's x and y, fill the stage's slots evenly: quartiles within 0.003 of the edges on six coasts. | measured | KDT | | R1687, R1693 | §12 "a and b in an oscillation and in the pole" |
+| C12.5 | Two constituents at one station are buckets and show the paint's law, not the map; one constituent at two stations sits in the map through z. | measured | BKT | | R1692, R1693 | §12 "Buckets, and one turn seen twice" |
+| C12.6 | One law in three roles (directions, line widths, gravity's upward continuation); several agree by construction, so they show consistency only. | measured | GSC; VGT; GRH | | | §12 "The same law in other roles" |
+| C12.7 | The Cauchy is repeatedly misread as a law of amounts; of 30 cases classed blind, 17 were a turn or a pole off the line. | measured | CCA; FLR; ORB; CMU | | | §12 "The Cauchy is repeatedly misread as a law of amounts" |
+| C12.8 | "Find the z" sorted plays where it was tried, with the turn named first; a fat tail alone is no evidence of a turn. | measured | SMN; KDT; BKT; WND; GMF | | R719, R1695 | §12 "Find the z: a sort of plays" |
+
+### §13. Spin, light and a pull
+
+| ID | Claim | Kind | Check or source | Searched | Rulings | Where |
+| --- | --- | --- | --- | --- | --- | --- |
+| C13.1 | An even emitter on a flat receiver is the (D − 1)-dimensional Cauchy, the inverse square only at D = 3; a Lambertian disc on its axis gives 1/(1 + s²). | exact | ISX; ISD; PRX; BLS | | R1343, R1344, R1345 | §13 "Light: the inverse square as density and paint" |
+| C13.2 | A spin's two amplitudes are a relation space and Born's weight is the stage's density at one slope; CHSH is exactly 2√2 at √2 − 1 with no trig. The reading as pivot, corner and horizon is the series'. | exact | SML; QRC; PFL; QSL | | R1557, R1558, R1626 | §13 "Spin: the stage and the play" |
+| C13.3 | On data: the duality relation as 2ab and \|a² − b²\|; in a Bell test the linear share a total would give is killed at 30σ; Berry's phase held on one set, killed on another. | measured | WVP; DUO; BNT; ENH; BWL; FRD | | | §13 "Spin in data" |
+| C13.4 | A pull at a place is two vantages' reads back to back, with a payload whose orientations cancel: a way to think about gravity, not new physics. | reading | | | R1173, R1184, R1632, R1774 | §13 "A pull" |
+| C13.5 | By the read's route: γ = 1 (0.9σ from Cassini), β = 1 and Mercury's 42.98″, the double pulsar's advance 0.49σ off, Peters and Mathews' f(e) exactly; it stops short of strong fields. | measured | GEQ; PRH; TWB; PSL; TWP; GWR | | R1651 | §13 "A pull" |
+| C13.6 | A smear and a row of N masses part at K ≈ 4.807·N, worked out ahead from the classical pull. | exact | ACT | one search | | §13 "A pull" |
+| C13.7 | Two opposite vantages each get half a ball's pull, adding to M/D²; that is not yet the dual vantage. | exact | SHF | | R1766 | §13 "Two vantages, checked" |
+| C13.8 | Faces cancel exactly on a spherical design; a spin face carrying the pull is excluded by 19 to 21 orders. The face-sum is consistent with gravity and not shown to be its make-up. | classical | QFC; RAD; FRS | thin | R1624, R1671 | §13 "When faces cancel" |
+| C13.9 | A pull puts nothing in: bends add by tangent addition, the half-bend's slope GM/(bv²), and an orbit changes only the times round. No new number. | classical | `runs/pull/check.py`; `plans/pull.md` | | R1698, R1749 | §13 "What a pull does" |
+| C13.10 | Rutherford by the half-slope, flybys within 0.13%, a drone's attitude with no trig, the rapidity plateau on the boost's law. | measured | RUT; DRN; RAP | | | §13 "Neighbouring cases" |
+
+### §14. The engines
+
+| ID | Claim | Kind | Check or source | Searched | Rulings | Where |
+| --- | --- | --- | --- | --- | --- | --- |
+| C14.1 | The pool engine's contact, push direction and mass ratio are reads, unmoved by scaling; every contact sits on a + b = 1 to 2·10⁻¹⁶; when is the dual vantage's. | exact | POL runs 1 and 9 | | R1325, R1326, R1604 | §14 "The pool engine is the single vantage in code" |
+| C14.2 | In a contact the share goes once round, and the kick changes only the closing rate's sign. | exact | `runs/kick/check.py` | thin | R1715, R1748 | §14 "Inside the contact" |
+| C14.3 | In the pair's own frame each ball leaves on m ⊕ m, the handover; the other ball's gain holds the side. | exact | `plans/kick-keeper.md` | | R1698 | §14 "What the other ball holds" |
+| C14.4 | A cut shot shares the energy as a and b on the chord, equally at a 45° cut. | classical | | | R1604, R1689 | §14 "The cut shot on the chord" |
+| C14.5 | The engine's contact, push and mass ratio use no trig, and since PSV no trig at all; the dual vantage sat in the integrator, the stop and the order of pairs. | exact | ENG; PSV | | | §14 "Audited" |
+| C14.6 | On half-slopes every shot plays as on angles to 10⁻¹²; a fixed tick was the dual vantage's clock. | exact | PEB runs 1 to 5 | | | §14 "On slopes, and the bridge across its aims" |
+| C14.7 | Every constant is a ratio to one top; scaled by 4 the game plays the same bit for bit (35 of 35), and with the tick in seconds none. | exact | PEX; PTA; MJA | | R1449 | §14 "One top" |
+| C14.8 | Against a dual-vantage referee the bound held on 2.04 million collisions; it does not show the single vantage the better engine. | measured | TTC; `ttc.html` | | | §14 "Two engines, one push" |
+| C14.9 | In a vacuum every shape number is a fraction of the launch slope; with air one β flies one shape. | exact | CNB runs 1 and 2 | | | §14 "A flight, many writes" |
+| C14.10 | Vicsek's flock in pairs and tangent addition: one step to 3.3·10⁻¹⁶ and no trig; the critical exponents were reproduced on neither route. | exact | `runs/vsk/engine-check.mjs`; VSK | | | §14 "The swarm engine" |
+| C14.11 | Of 125 laws the series states, 23 are chains and 10 shared sums (three quarters predicted, killed); π or e is content only at a limit, a chart or total stated, or a period. | measured | LWS; PIE; NTN; DVB to DVJ | | R1332 | §14 "Laws and memory" |
+
+### §15. The cycle, measured
+
+| ID | Claim | Kind | Check or source | Searched | Rulings | Where |
+| --- | --- | --- | --- | --- | --- | --- |
+| C15.1 | That the world is made of read–write cycles is a separate hypothesis, not a result; it fails where a write has no read behind it. | open | | | R1319, R1320, R1435, R1745 | §15 "The world-of-cycles hypothesis" |
+| C15.2 | A finite tick turns the periapsis back: Mercury puts any tick under 2.4 s, the double pulsar under 0.05 s; only the present read passes. | measured | TCK; RWC runs 3 and 4 | | R1503, R1506 | §15 "The tick's bound" |
+| C15.3 | The hypothesis's neighbours, cited from memory and to be checked; the nearest is Whitehead. | reading | | none | R1229 | §15 "The hypothesis's neighbours" |
+| C15.4 | A write that adds goes to a continuous law as the tick shrinks; a write that keeps goes to nothing happening (Zeno), and its rate is set by the tick except for an exponential. Two predictions killed. | exact | ZNO | none | R1664, R1695 | §15 "The tick on a write that keeps" |
+| C15.5 | An ion that kept its contrast excludes one tick for both kinds of write; on the tick turned by hand the 5 μs series was killed. | measured | ZNO | | | §15 "An ion that kept its contrast" |
+| C15.6 | A write lands at a meeting, on no tick, its size 1 − a; contrast is lost by the count of meetings and starts level. Three predictions were killed, on the apparatus. | measured | DCH | none | R1319, R1558, R1693 | §15 "When a write lands, and how much of one" |
+| C15.7 | A write in part (a² + b² = 1) and whole writes by chance (a + b ≤ 1) are told apart on the pair and the third party: measured points pass 1 at six settings of seven. | measured | `runs/record-in-part/check.py`; ERA | thin | R1618, R1750 | §15 "In part, or now and then" |
+| C15.8 | A write of one slot in eight synthesized from 110 reads of 0.176 bits each, as the arithmetic says with nothing fitted. Nothing killed. | measured | QND | none | R1665 | §15 "One write by many reads" |
+| C15.9 | A later read sorts the pair into halves on the arc and moves nothing. Two predictions killed. | measured | ERA | none | | §15 "What a later read sorts" |
+| C15.10 | On the handover's route the chance of a slot is the product of the densities along its orbit; one read a digit has the limit's median and not its mean. Nothing killed. | measured | HND | none | R1668, R1697 | §15 "The handover's route, measured" |
+| C15.11 | With the paint a third of a slot off an edge the four outputs measured are within 0.011 of the product's shares. Nothing killed. | measured | SFT | | R1668 | §15 "The kept slot off an edge, measured" |
+| C15.12 | Under the Cauchy the handover's mean stretch is ln 2 exactly, one bit a pass; any other law leans by its relative entropy, which never rises. This moves the premise, not removes it. | exact | OBP; CNS | | | §15 "One bit a pass" |
+| C15.13 | Only dropping the record is two to one, and under the Cauchy n passes hold exactly n bits. | reading | | | R1607, R1620, R1713 | §15 "Where letting go costs" |
+| C15.14 | No kept law yields more than ln 2 a pass, and a whole bit a pass needs the Cauchy alone. | classical | Parry 1964; Zdunik 1990 | | | §15 "The most a pass can yield" |
+| C15.15 | Kept through the cycle in K slots, a turn is held to log₂ K digits; a thumb geared by the one-bit read stops the drift; the slots need no call to K = 2²⁰. | exact | KSC runs 1 to 9 | | R1449, R1697 | §15 "A turn kept through the cycle" |
+| C15.16 | On the solar wind the one-bit write keeps the thumb at the median, where a mean carried has 43% above it. | measured | SWN | | R1605 | §15 "The same write, against a mean carried" |
+| C15.17 | The lean read from how a reading is taken: on LIGO one segment held and the other missed by 7% to 10%; on burst directions every prediction held. | measured | FDD; FDC; GRC | | | §15 "The lean read from how a reading is taken" |
+| C15.18 | A shift and a stretch are one write; every address is exact, and 67 million LIGO slopes fill 65,536 slots as evenly as chance. | measured | PBY; PIW; ENS | | R1665, R1670 | §15 "A shift and a stretch, one write" |
+| C15.19 | A catalogue cross-match as a k-d tree; a word carries log₂ K less the paint's contrast with the stage. | measured | XMT; WRI; DGT | | | §15 "A catalogue matched, and a word weighed" |
+| C15.20 | Clusters read as pairs: members reproduced on 28 of 31 blind clusters, their edges not; the Hyades' convergent point from bearings alone. | measured | PLM; BLC; HYC; CPV | | | §15 "Clusters, read as pairs" |
+| C15.21 | Correlation from comparison bits and the Z's peak by votes, one bit an event. | measured | OBC; ZBW | | | §15 "One bit an event" |
+| C15.22 | Cosmic rays read by votes: the dipole, the spectral index and Λ reproduced. | measured | AUG; CRS; XTL | | | §15 "Air showers" |
+| C15.23 | The beam with a chosen step rule locks but follows no jump; a hold band and a gear follow; six running sums give the tail index. | measured | RTD; TOB; BGR; TIX; HLR; BTL | | R1654, R1755 | §15 "The beam, measured" |
+| C15.24 | The Cauchy is the circle's Haar measure through the Cayley map and dx/x the ray's; every byte of 664,360 Gaussian primes equals the 50-digit angle. | exact | GPD; EIS; CLS; RQF; CUB; TRC | | | §15 "The two laws as Haar measures" |
+| C15.25 | Counted up to four sizes, fractions fall as four paints on one map, while the cull at K = 2 is exact under all four. The four read as one fact was not found. | exact | HTS; HTT | thin | R1618, R1687 | §15 "The cutoff paints, the Cauchy culls" |
+| C15.26 | Euclid's fold ends on every fraction but keeps ds/s, with no total; only the doubling has a density, a total and a whole bit a pass together. | exact | EUC | | R1607, R1630, R1686 | §15 "The fold that ends on a fraction" |
+
+### §16. The thesis met
+
+| ID | Claim | Kind | Check or source | Searched | Rulings | Where |
+| --- | --- | --- | --- | --- | --- | --- |
+| C16.1 | The thesis is reproduction; the two vantages need not agree, and their agreement is about the mathematics, not the universe. | reading | MEM | | R1598, R1599, R1652, R1710 | §16 "What counts" |
+| C16.2 | Tangent addition leaves C/(1 + s²) with C free, and only the total fixes C; the equal-weight cuts come from Re(1 + it)^q with no π. | exact | RCP; SHX; SHR; SHS | not recorded | | §16 "The π-free core, exact" |
+| C16.3 | Of 49 passages classed blind, 39 are the textbook's formula by construction and 1 a different number, killed: the framing is a reformulation. | measured | PIT; DRV; DIF | | | §16 "The π-free core, exact" |
+| C16.4 | Where the vantages part is mapped by what each needs; "a different number for the same question" is empty. | limit | | | R1606, R1612 | §16 "The seams, by kind" |
+| C16.5 | No number the dual vantage gives for a question the read also answers has come out wrong; its flaws cost steps and declarations. | reading | | | R1625, R1766 | §16 "The dual vantage's flaws" |
+| C16.6 | The read wins only where the carried route declares what it cannot check, the sample is contaminated, or the arithmetic is the question; elsewhere the carried route matched or won. | measured | SPX; GCP; HMD; KNV; CCV; DSV; EXM; OCB | | | §16 "Where the read wins, measured, and only there" |
+| C16.7 | What sets K for a thing stays a reading (shot noise and a cavity's finesse reproduced; the routes parted on the measured cavity). | reading | KMS; FPK | | R1659, R1695 | §16 "What stays a reading" |
+| C16.8 | The reproductions show consistency with known physics, not work the dual vantage does not do; what would persuade has not been found. | limit | | | R918 | §16 "How much the reproductions persuade" |
+| C16.9 | Every claim of the cycle tested is an identity, a reproduction or a simple model bettered; the cycle predicts nothing of its own, and ACT's K ≈ 4.807·N is the classical account's too. | limit | `plans/stock-take-3-dec-2026.md` | | R1698, R1788 | §16 "The cycle's own claims" |
+
+### Closing
+
+| ID | Claim | Kind | Check or source | Searched | Rulings | Where |
+| --- | --- | --- | --- | --- | --- | --- |
+| CL.1 | What is the series' own is the framing and the assembly; the chain and the mechanism were not found, each on a thin search; neither gives a new number. | reading | `plans/assembly-claims.md` | thin | R1698, R1716, R1756 | Closing "What is ours" |
+| CL.2 | One physical prediction is registered, Ω_m = 1/π, its derivation not accepted: 0.4σ from Planck, 2.4σ below DESI DR2, to be killed if more than 3σ off on DESI's five-year data. | open | physics §12.2 | | | Closing "One prediction, and small results" |
+| CL.3 | Small results not found in print: ACT, PRX, GRS, ORB, each from one snippet-depth search, and the Cauchy as the only law unchanged by tangent addition of one fixed rational slope other than 0 and ±1 (four searches). | exact | ACT; PRX; GRS; ORB | one search | | Closing "One prediction, and small results" |
+| CL.4 | The assembly was not found stated for the π-free path, the thumb as a synthesis bridge, and K against the Cauchy. | reading | | not recorded | | Closing "Searched for" |
+| CL.5 | The open questions, of relation space, the read and the write first, then those the runs left. | open | | | R1659, R1698, R1713, R1783 | Closing "Open questions" |

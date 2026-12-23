@@ -280,154 +280,154 @@ Each bold head, and each italic head under it, with what it cites and, in bracke
 
 ### 7. Two points (line 2138)
 
-- 2144: Take any point; from it pick another — R1156, R1157, R1286, R1590, R1631, R1701, R1703
-- 2150: The thumb — R1154, R1633, R1639, R1701, R1703, R1713, R1746, R1761
-- 2159: The orientation gives home — R1624, R1733, R1744, R1770, R1771, R1772
-- 2166: a and b as directions — R1159, R1170, R1617, R1618, R1766
+- 2144: Take any point; from it pick another — R1156, R1157, R1286, R1590, R1631, R1701, R1703 — [C7.1]
+- 2150: The thumb — R1154, R1633, R1639, R1701, R1703, R1713, R1746, R1761 — [C7.2]
+- 2159: The orientation gives home — R1624, R1733, R1744, R1770, R1771, R1772 — [C7.3]
+- 2166: a and b as directions — R1159, R1170, R1617, R1618, R1766 — [C7.4]
 - 2174: One derivation — R1110
-- 2179: The turn, and the premise it carries — R263, R547, R1540, R1541, R1546, R1686, R1741, R1742, R1766
-- 2192: The weight per unit of slope — R1163, R1170
-- 2200: The exchange, the corner, the horizon
-- 2206: The total and the one constant — R1389, R1591, R1592, R1633, R1639
-- 2213: Turns compose
-- 2219: Two rotations — R243, R1595
-- 2227: Trigonometry is the dual vantage's — R1577, R1579, R1614
-- 2246: The Cauchy family, by what is held — R1761
-- 2262: The routes to a Cauchy
+- 2179: The turn, and the premise it carries — R263, R547, R1540, R1541, R1546, R1686, R1741, R1742, R1766 — [C7.5]
+- 2192: The weight per unit of slope — R1163, R1170 — [C7.6]
+- 2200: The exchange, the corner, the horizon — [C7.7]
+- 2206: The total and the one constant — R1389, R1591, R1592, R1633, R1639 — [C7.8]
+- 2213: Turns compose — [C7.9]
+- 2219: Two rotations — R243, R1595 — [C7.10]
+- 2227: Trigonometry is the dual vantage's — R1577, R1579, R1614 — [C7.11]
+- 2246: The Cauchy family, by what is held — R1761 — [C7.12]
+- 2262: The routes to a Cauchy — [C7.13]
 - 2273: What the density is counted per
-- 2284: Gradients — R1597
+- 2284: Gradients — R1597 — [C7.14]
 - 2291: Calculus — R1113, R1593
-- 2296: The plane — R1421 — `euler.html`
-- 2311: π with direction, e with distance
-- 2318: Read geometry and write geometry — R1636
+- 2296: The plane — R1421 — `euler.html` — [C7.15]
+- 2311: π with direction, e with distance — [C7.16]
+- 2318: Read geometry and write geometry — R1636 — [C7.17]
 
 ### 8. Near and far, and the paint (line 2335)
 
-- 2340: Near and far — R500, R701, R703, R1107, R1116, R1117
-- 2352: The crosshairs — `crosshairs.html`
-- 2358: A is a zoom — R1628, R1661, R1702
-- 2366: Something to read in every doubling — R1289
-- 2372: Density and paint — R1560
+- 2340: Near and far — R500, R701, R703, R1107, R1116, R1117 — [C8.1]
+- 2352: The crosshairs — `crosshairs.html` — [C8.2]
+- 2358: A is a zoom — R1628, R1661, R1702 — [C8.3]
+- 2366: Something to read in every doubling — R1289 — [C8.4]
+- 2372: Density and paint — R1560 — [C8.5]
 - 2380: The lighthouse and Mercator — R1614
-- 2384: A moving sky — R827
+- 2384: A moving sky — R827 — [C8.6]
 
 ### 9. Extents and amounts (line 2389)
 
-- 2395: The room, without a ruler — R896, R1038
-- 2402: Parallax: the pivot moved — R1048, R1426, R1595
-- 2412: Extents by degrees — `slide-rule.html`
-- 2417: A chain of pivots — R1107, R1168, R1328, R1387, R1390, R1398, R1484, R1703, R1745
+- 2395: The room, without a ruler — R896, R1038 — [C9.1]
+- 2402: Parallax: the pivot moved — R1048, R1426, R1595 — [C9.2]
+- 2412: Extents by degrees — `slide-rule.html` — [C9.3]
+- 2417: A chain of pivots — R1107, R1168, R1328, R1387, R1390, R1398, R1484, R1703, R1745 — [C9.4]
 - 2430: Checked
-- 2435: Irregular shapes are the split's worked example — R1331, R1427, R1428, R1431, R1458, R1520, R1610
-- 2443: The zero: a unit carried in — R230, R231, R1613, R1768
-- 2450: Similarity, from one standpoint and from none
-- 2464: A worked example: the mountain and the thumb — R1592 — `runs/two/two_thumbs.py`; `approach.html`
+- 2435: Irregular shapes are the split's worked example — R1331, R1427, R1428, R1431, R1458, R1520, R1610 — [C9.5]
+- 2443: The zero: a unit carried in — R230, R231, R1613, R1768 — [C9.6]
+- 2450: Similarity, from one standpoint and from none — [C9.7]
+- 2464: A worked example: the mountain and the thumb — R1592 — `runs/two/two_thumbs.py`; `approach.html` — [C9.8]
 
 ### 10. In space (line 2483)
 
-- 2488: Three parties — R220, R221
-- 2497: The axis, and how three close — R1737, R1738, R1739
-- 2507: Two thumbs crossed — R1633, R1766
+- 2488: Three parties — R220, R221 — [C10.1]
+- 2497: The axis, and how three close — R1737, R1738, R1739 — [C10.2]
+- 2507: Two thumbs crossed — R1633, R1766 — [C10.3]
 - 2514: The wedge is the dual vantage's; one vantage has the hemisphere's density
-  - 2518: How this stands to §2 — R1624, R1764, R1772 — `runs/space-read/check.py`
-  - 2532: One K, and a ring of reads — R1780 — `runs/sharing-k/check.py`; `plans/sharing-k.md`
-  - 2550: What sets the place across — R1771, R1783 — `runs/place-across/check.py`; `plans/place-across.md`; `heat-cube.html`; `sky-city.html`
-- 2571: The sphere without B, and the cone of one vantage
-- 2580: One pick, three surfaces, and where π enters — `thumb-sphere.html`
-- 2595: A sphere needs a mechanism; the Cauchy does not — R1516, R1517, R1521, R1522, R1637
-- 2609: Turns of space by their half-slopes — R1486
-- 2616: Three loops
-- 2631: Gauss–Bonnet, from no standpoint and from one
-- 2647: The relation creates the curve — R1690, R1692
+  - 2518: How this stands to §2 — R1624, R1764, R1772 — `runs/space-read/check.py` — [C10.4]
+  - 2532: One K, and a ring of reads — R1780 — `runs/sharing-k/check.py`; `plans/sharing-k.md` — [C10.5]
+  - 2550: What sets the place across — R1771, R1783 — `runs/place-across/check.py`; `plans/place-across.md`; `heat-cube.html`; `sky-city.html` — [C10.6]
+- 2571: The sphere without B, and the cone of one vantage — [C10.7]
+- 2580: One pick, three surfaces, and where π enters — `thumb-sphere.html` — [C10.8]
+- 2595: A sphere needs a mechanism; the Cauchy does not — R1516, R1517, R1521, R1522, R1637 — [C10.9]
+- 2609: Turns of space by their half-slopes — R1486 — [C10.10]
+- 2616: Three loops — [C10.11]
+- 2631: Gauss–Bonnet, from no standpoint and from one — [C10.12]
+- 2647: The relation creates the curve — R1690, R1692 — [C10.13]
 
 ### 11. Which numbers belong to whom (line 2667)
 
-- 2672: Rates, not angles — R1043
+- 2672: Rates, not angles — R1043 — [C11.1]
 - 2677: Tangent addition is the read's; tan and arctan the dual vantage's — R1584
-- 2682: Run as code — `sky-city.html`; `thumbs-walk.html`
-- 2693: What no record tells — R1635, R1675, R1705, R1708, R1709, R1764, R1771, R1783, R1784 — `runs/untold/check.py`; `plans/untold.md`
-- 2714: What no record tells about time — R1709, R1786, R1788 — `runs/untold-time/check.py`; `plans/untold-time.md`
-- 2734: What makes acts even — `plans/even-acts.md`
+- 2682: Run as code — `sky-city.html`; `thumbs-walk.html` — [C11.2]
+- 2693: What no record tells — R1635, R1675, R1705, R1708, R1709, R1764, R1771, R1783, R1784 — `runs/untold/check.py`; `plans/untold.md` — [C11.3]
+- 2714: What no record tells about time — R1709, R1786, R1788 — `runs/untold-time/check.py`; `plans/untold-time.md` — [C11.4]
+- 2734: What makes acts even — `plans/even-acts.md` — [C11.5]
   - 2737: A thing comes back — R1746, R1748
   - 2746: Many meetings are counted
   - 2751: Order alone tells which — R1788 — `runs/even-acts/check.py`
-- 2762: The Tangent Bridge: proved from no standpoint, run from one — `dial-bridge.html`
-- 2790: What the read alone holds: what is rational in its slopes — R1772
-- 2801: One length counted makes the rationals; two lengths make square roots; a limit makes the transcendentals
-- 2814: Euler's formula as a count of reads
-- 2820: The Cauchy's constant, from the same turn
-- 2831: Pythagoras, from no standpoint and from one
-- 2840: Four identities, one exchange — R1633, R1639
-- 2846: What the one pole carried, and the rest of the count — R1105, R1114
+- 2762: The Tangent Bridge: proved from no standpoint, run from one — `dial-bridge.html` — [C11.6]
+- 2790: What the read alone holds: what is rational in its slopes — R1772 — [C11.7]
+- 2801: One length counted makes the rationals; two lengths make square roots; a limit makes the transcendentals — [C11.8]
+- 2814: Euler's formula as a count of reads — [C11.9]
+- 2820: The Cauchy's constant, from the same turn — [C11.10]
+- 2831: Pythagoras, from no standpoint and from one — [C11.11]
+- 2840: Four identities, one exchange — R1633, R1639 — [C11.12]
+- 2846: What the one pole carried, and the rest of the count — R1105, R1114 — [C11.13]
 
 ### Part III. a and b in other stuff (line 2871)
 
 
 ### 12. Directions in data (line 2886)
 
-- 2888: What these runs test — R1695 — `plans/stage-audit.md`
-- 2896: A direction from two parts carries the turn's weight — R1692, R1695
-- 2911: The turn goes with isotropy, not normality
-- 2920: a and b in an oscillation and in the pole — R1687, R1693
-- 2943: Buckets, and one turn seen twice — R1692, R1693
-- 2963: The same law in other roles
-- 2982: The Cauchy is repeatedly misread as a law of amounts
-- 3002: Find the z: a sort of plays — R719, R923, R924, R929, R1233, R1243, R1692, R1695
+- 2888: What these runs test — R1695 — `plans/stage-audit.md` — [C12.1]
+- 2896: A direction from two parts carries the turn's weight — R1692, R1695 — [C12.2]
+- 2911: The turn goes with isotropy, not normality — [C12.3]
+- 2920: a and b in an oscillation and in the pole — R1687, R1693 — [C12.4]
+- 2943: Buckets, and one turn seen twice — R1692, R1693 — [C12.5]
+- 2963: The same law in other roles — [C12.6]
+- 2982: The Cauchy is repeatedly misread as a law of amounts — [C12.7]
+- 3002: Find the z: a sort of plays — R719, R923, R924, R929, R1233, R1243, R1692, R1695 — [C12.8]
 
 ### 13. Spin, light and a pull (line 3022)
 
-- 3029: Light: the inverse square as density and paint — R1343, R1344, R1345, R1632, R1689
-- 3052: Spin: the stage and the play — R1557, R1558, R1564, R1626, R1643, R1746
-- 3073: Spin in data
-- 3091: A pull — R1173, R1184, R1229, R1234, R1240, R1343, R1485, R1576, R1632, R1651, R1772, R1774
-  - 3148: Two vantages, checked — R1766
-- 3153: When faces cancel — R1624, R1671, R1679
-- 3172: What a pull does — R1698, R1749 — `runs/pull/check.py`; `plans/pull.md`
-- 3189: Neighbouring cases
+- 3029: Light: the inverse square as density and paint — R1343, R1344, R1345, R1632, R1689 — [C13.1]
+- 3052: Spin: the stage and the play — R1557, R1558, R1564, R1626, R1643, R1746 — [C13.2]
+- 3073: Spin in data — [C13.3]
+- 3091: A pull — R1173, R1184, R1229, R1234, R1240, R1343, R1485, R1576, R1632, R1651, R1772, R1774 — [C13.4, C13.5, C13.6]
+  - 3148: Two vantages, checked — R1766 — [C13.7]
+- 3153: When faces cancel — R1624, R1671, R1679 — [C13.8]
+- 3172: What a pull does — R1698, R1749 — `runs/pull/check.py`; `plans/pull.md` — [C13.9]
+- 3189: Neighbouring cases — [C13.10]
 
 ### 14. The engines (line 3196)
 
-- 3201: The pool engine is the single vantage in code — R1325, R1326, R1421, R1604
-- 3218: Inside the contact — R1692, R1715, R1748 — `runs/kick/check.py`
-- 3237: What the other ball holds — R1698 — `plans/kick-keeper.md`
-- 3260: The cut shot on the chord — R1604, R1689, R1698 — `k-capacity.html`; `k-chord.html`; `relation-space.html`
-- 3275: Audited
-- 3284: On slopes, and the bridge across its aims
-- 3296: One top — R1449
-- 3311: Two engines, one push — `ttc.html`
-- 3317: A flight, many writes
-- 3328: The swarm engine — `runs/vsk/engine-check.mjs`
-- 3337: Laws and memory — R1332
+- 3201: The pool engine is the single vantage in code — R1325, R1326, R1421, R1604 — [C14.1]
+- 3218: Inside the contact — R1692, R1715, R1748 — `runs/kick/check.py` — [C14.2]
+- 3237: What the other ball holds — R1698 — `plans/kick-keeper.md` — [C14.3]
+- 3260: The cut shot on the chord — R1604, R1689, R1698 — `k-capacity.html`; `k-chord.html`; `relation-space.html` — [C14.4]
+- 3275: Audited — [C14.5]
+- 3284: On slopes, and the bridge across its aims — [C14.6]
+- 3296: One top — R1449 — [C14.7]
+- 3311: Two engines, one push — `ttc.html` — [C14.8]
+- 3317: A flight, many writes — [C14.9]
+- 3328: The swarm engine — `runs/vsk/engine-check.mjs` — [C14.10]
+- 3337: Laws and memory — R1332 — [C14.11]
 
 ### 15. The cycle, measured (line 3356)
 
-- 3371: The world-of-cycles hypothesis — R807, R1239, R1319, R1320, R1435, R1745
-- 3378: The tick's bound — R1503, R1506
-- 3387: The hypothesis's neighbours — R1229, R1679
-- 3394: The tick on a write that keeps — R1664
+- 3371: The world-of-cycles hypothesis — R807, R1239, R1319, R1320, R1435, R1745 — [C15.1]
+- 3378: The tick's bound — R1503, R1506 — [C15.2]
+- 3387: The hypothesis's neighbours — R1229, R1679 — [C15.3]
+- 3394: The tick on a write that keeps — R1664 — [C15.4]
 - 3401: The smallest cases,
 - 3407: A decay — R1695
 - 3413: Three regimes
 - 3422: The least tick for a bit
-- 3425: An ion that kept its contrast
+- 3425: An ion that kept its contrast — [C15.5]
 - 3430: The tick turned by hand
 - 3438: What follows — R1435, R1598
-- 3444: When a write lands, and how much of one — R1319, R1558, R1693
+- 3444: When a write lands, and how much of one — R1319, R1558, R1693 — [C15.6]
 - 3457: The arithmetic
 - 3463: A photon's kick
 - 3470: Atoms scattering photons
 - 3478: Molecules in a gas
 - 3482: What was killed
-- 3490: In part, or now and then — R1618, R1750 — `runs/record-in-part/check.py`
+- 3490: In part, or now and then — R1618, R1750 — `runs/record-in-part/check.py` — [C15.7]
 - 3503: What follows — R1598, R1746
-- 3511: One write by many reads
+- 3511: One write by many reads — [C15.8]
 - 3519: The arithmetic — R1665
 - 3527: What a read holds
 - 3532: The field measured
 - 3540: What the write cost
 - 3545: The route not taken
 - 3548: What is known — R1598
-- 3552: What a later read sorts
+- 3552: What a later read sorts — [C15.9]
 - 3562: The arithmetic
 - 3568: What one read tells and gives back
 - 3573: A mixed third party, and a fourth
@@ -436,43 +436,43 @@ Each bold head, and each italic head under it, with what it cites and, in bracke
 - 3591: What was killed
 - 3597: What is known — R1598
 - 3602: What follows — R1746
-- 3606: The handover's route, measured
+- 3606: The handover's route, measured — [C15.10]
 - 3616: Both ways in one scheme
 - 3625: The chance of a slot — R1697
 - 3632: Median and mean
 - 3641: What the record holds
 - 3644: The deviations measured — R1668
 - 3654: What is known — R1598
-- 3661: The kept slot off an edge, measured
+- 3661: The kept slot off an edge, measured — [C15.11]
 - 3669: The smallest case
 - 3676: The shares
 - 3681: The pivot set wrong
 - 3686: The outputs measured — R1668
 - 3693: What the figure does not show
 - 3701: What is known — R1598
-- 3707: One bit a pass
-- 3716: Where letting go costs — R1607, R1620, R1713
-- 3724: The most a pass can yield
-- 3730: A turn kept through the cycle
+- 3707: One bit a pass — [C15.12]
+- 3716: Where letting go costs — R1607, R1620, R1713 — [C15.13]
+- 3724: The most a pass can yield — [C15.14]
+- 3730: A turn kept through the cycle — [C15.15]
 - 3739: Memory in the gear
 - 3743: No call in the read — R1697
 - 3751: A step at random, a zoom, a period — R1449, R1635
-- 3759: The same write, against a mean carried — R1605
-- 3763: The lean read from how a reading is taken
-- 3771: A shift and a stretch, one write — R1665, R1670
+- 3759: The same write, against a mean carried — R1605 — [C15.16]
+- 3763: The lean read from how a reading is taken — [C15.17]
+- 3771: A shift and a stretch, one write — R1665, R1670 — [C15.18]
 - 3777: Streams joined and streams at length
-- 3785: A catalogue matched, and a word weighed
-- 3791: Clusters, read as pairs
-- 3800: One bit an event
-- 3805: Air showers
-- 3809: The beam, measured — R1654, R1699, R1700, R1755
-- 3824: The two laws as Haar measures
-- 3840: The cutoff paints, the Cauchy culls — R1687, R1692, R1693
+- 3785: A catalogue matched, and a word weighed — [C15.19]
+- 3791: Clusters, read as pairs — [C15.20]
+- 3800: One bit an event — [C15.21]
+- 3805: Air showers — [C15.22]
+- 3809: The beam, measured — R1654, R1699, R1700, R1755 — [C15.23]
+- 3824: The two laws as Haar measures — [C15.24]
+- 3840: The cutoff paints, the Cauchy culls — R1687, R1692, R1693 — [C15.25]
 - 3849: Three sizes, three paints
 - 3855: A size that is no norm
 - 3862: What the size does not touch — R1618
 - 3868: Triples
-- 3878: The fold that ends on a fraction
+- 3878: The fold that ends on a fraction — [C15.26]
 - 3887: On fractions
 - 3894: What it keeps
 - 3903: What its record costs
@@ -483,16 +483,16 @@ Each bold head, and each italic head under it, with what it cites and, in bracke
 
 ### 16. The thesis met (line 3928)
 
-- 3933: What counts — R1598, R1599, R1600, R1602, R1615, R1651, R1652, R1710, R1769
-- 3950: The π-free core, exact
-- 3970: The seams, by kind — R1606, R1612
+- 3933: What counts — R1598, R1599, R1600, R1602, R1615, R1651, R1652, R1710, R1769 — [C16.1]
+- 3950: The π-free core, exact — [C16.2, C16.3]
+- 3970: The seams, by kind — R1606, R1612 — [C16.4]
   - 3977: Questions — R1597, R1608, R1609
   - 3981: Readings — R1658, R1666
-- 3986: The dual vantage's flaws — R1625, R1626, R1640, R1641, R1766
-- 3996: Where the read wins, measured, and only there — `plans/stock-take-2-dec-2026.md`; `plans/stock-take-dec-2026.md`
-- 4021: What stays a reading — R1607, R1608, R1659, R1695
-- 4029: How much the reproductions persuade — R918
-- 4036: The cycle's own claims — R1698, R1788 — `plans/stock-take-3-dec-2026.md`
+- 3986: The dual vantage's flaws — R1625, R1626, R1640, R1641, R1766 — [C16.5]
+- 3996: Where the read wins, measured, and only there — `plans/stock-take-2-dec-2026.md`; `plans/stock-take-dec-2026.md` — [C16.6]
+- 4021: What stays a reading — R1607, R1608, R1659, R1695 — [C16.7]
+- 4029: How much the reproductions persuade — R918 — [C16.8]
+- 4036: The cycle's own claims — R1698, R1788 — `plans/stock-take-3-dec-2026.md` — [C16.9]
 
 ### Closing (line 4054)
 

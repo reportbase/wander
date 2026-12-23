@@ -640,3 +640,7 @@ map and the recheck of its checks. No passage changed.*
 *23 December 2026: addressed to an AI reader (Tom: "ai is the audience so they can evaluate and iterate on it."). A
 section "For the reader" at the top; the claims of Part I gathered with their kinds and checks in
 `papers/reads-and-writes-claims.md`; "How this paper is kept" names it. No passage changed.*
+
+*23 December 2026: the claims of Parts II and III and the Closing added to `papers/reads-and-writes-claims.md` (Tom:
+"Claims for Parts II and III"), 228 claims in all; "For the reader" and "How this paper is kept" now say every claim. No
+passage changed.*

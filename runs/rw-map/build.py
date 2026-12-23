@@ -27,7 +27,7 @@ PAGE = re.compile(r"`([a-z0-9-]+\.html)`")
 CLAIMS = "papers/reads-and-writes-claims.md"
 SPN = "papers/serial-parallel-nowhere.md"
 KINDS = {"def", "premise", "exact", "classical", "measured", "reading", "limit", "open"}
-WHERE = re.compile(r'^(?:§(\w+)|(Opening)) "([^"]+)"$')
+WHERE = re.compile(r'^(?:§(\w+)|(Opening|Closing)) "([^"]+)"$')
 
 
 def read_claims(heads_by_sec):
@@ -37,11 +37,13 @@ def read_claims(heads_by_sec):
         return rows, [f"{CLAIMS} missing"]
     spn = open(SPN).read()
     for l in open(CLAIMS).read().split("\n"):
-        cells = [c.strip() for c in l.strip().strip("|").split("|")]
+        if not l.startswith("|"):
+            continue
+        cells = [c.strip() for c in re.split(r"(?<!\\)\|", l.strip().strip("|"))]
         if not re.match(r"^C\d", cells[0]):
             continue
-        if len(cells) != 7 or not re.match(r"^C\d+a?\.\d+$", cells[0]):
-            problems.append(f"{cells[0]}: not a row of seven cells with an ID like C2.3 or C5a.1")
+        if len(cells) != 7 or not re.match(r"^C(\d+a?|L)\.\d+$", cells[0]):
+            problems.append(f"{cells[0]}: not a row of seven cells with an ID like C2.3, C5a.1 or CL.1")
             continue
         cid, _claim, kind, source, _searched, rulings, where = cells
         if cid in seen:
