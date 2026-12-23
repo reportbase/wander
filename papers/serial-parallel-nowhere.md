@@ -10406,6 +10406,22 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   wording Claude offered, "Add and record"). The wording: "Which thumbs give exact points is set by the thumb's square class: a thumb that is a fraction gives four, the stage of the thumb 1 told in other units; a thumb of √3 times a fraction gives six, the sixth and twelfth turns; every other thumb gives two, home and the horizon; and no thumb gives a turn of any other order. Naming a as b turns t into 1/t and keeps the count, and the one thumb it leaves where it is is 1: so the series' four exact points are those of the one stage that has no unit and that the naming leaves alone. This is classical (Niven 1956; the crystallographic restriction); the reading is the series'." Square class 1 gives four, 3 gives six, any other
   two, over 225 thumbs with no exception; steps home only 1, 2, 3, 4, 6; t and 1/t share a count, and t = 1/t only at
   1. Classical, not searched. Refines R1785, R1761. No new number (R1698).
+- **R1788** (23 Dec 2026; Tom: "Work on time"; then, of the wording Claude offered, "Record the ruling"). The
+  wording: "A record tells of time the order of its acts, and nothing of how they are spaced. What spaces them is
+  something else that repeats, or a law put in, and even then a start and a pace are left. The start can only be
+  named. A pace can be declared, and can be wrong, because the world has rates of its own. So a tick is two
+  declarations: that the acts are even, and how long each one is." Each act opens on the slot the last one kept, so
+  the order is told; any other spacing of the same acts gives the same record. Two things that repeat, their rounds
+  ending in one record, tell the ratio of their rates by order alone, with no clock and no law. With the acts' times
+  unknown beside places, motions and masses, the count left free from two or three vantages: things moving anyhow,
+  seven an act and the whole spacing (so R1784's seven is of things that hold still from act to act); things going
+  evenly, 13, three of them time's, start, pace and t to t/(1 + ct) with every distance divided by 1 + ct; two of
+  them keeping their distance, or a pull, 12 and two, start and pace; a push with a rate of its own beside the pull,
+  11 and one, the start. Put in: that a record keeps its order, and the laws, the same at all times. It finds no
+  tick and names none; what would set one is two questions, what makes the acts even and how long each is, and DCH's
+  writes, landing at meetings and on no tick, are where the first fails. Classical pieces (Neumann 1870, Lange 1885,
+  Niederer 1972), the reading not searched (`plans/untold-time.md`, `runs/untold-time/check.py`). Refines R1784,
+  R1786, R1698, R1709, R1620. No new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no

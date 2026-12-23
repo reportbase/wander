@@ -546,3 +546,5 @@ points" after "Why there are four exact points", and the group's heading and clo
 their spacing is not; one rate is told against another by order alone; a law put in leaves a start and a pace; a tick
 is two declarations, that the acts are even and how long each is. The open question on the tick points to it. Offered
 and not ruled (`plans/untold-time.md`).*
+*23 December 2026: R1788 recorded (Tom: "Record the ruling"). §11's "What no record tells about time" states it as
+ruled, and the open question on the tick cites it.*

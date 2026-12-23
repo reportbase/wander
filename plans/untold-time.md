@@ -1,7 +1,7 @@
 # What no record tells about time
 
 *Working note, 23 December 2026 (Tom: "Work on time"). Exact mathematics and scenes made by hand, no data. The wording
-at the end is offered and not ruled. Script and output: `runs/untold-time/`.*
+at the end is ruled, R1788. Script and output: `runs/untold-time/`.*
 
 **The question.** No record tells seven numbers and a bit about places (R1784). What does no record tell about time?
 
@@ -63,7 +63,7 @@ places drawn at random.
 1885); the third number, the expansions of the Schrödinger group (Niederer 1972; Lie 1882 for diffusion). Two quick
 searches, for those attributions only. The reading was not searched for.
 
-**The wording, offered.** "A record tells of time the order of its acts, and nothing of how they are spaced. What
-spaces them is something else that repeats, or a law put in, and even then a start and a pace are left. The start can
-only be named. A pace can be declared, and can be wrong, because the world has rates of its own. So a tick is two
-declarations: that the acts are even, and how long each one is."
+**The wording, ruled as R1788** (Tom: "Record the ruling"). "A record tells of time the order of its acts, and nothing
+of how they are spaced. What spaces them is something else that repeats, or a law put in, and even then a start and a
+pace are left. The start can only be named. A pace can be declared, and can be wrong, because the world has rates of
+its own. So a tick is two declarations: that the acts are even, and how long each one is."

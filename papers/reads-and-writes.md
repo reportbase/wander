@@ -2457,10 +2457,10 @@ itself and how long the acts took are no record's to tell, being the paint's or 
 the first kind is complete is shown; that the key is complete is not. The sorting is a reading, not searched for.
 **Checked** (`runs/untold/check.py`; `plans/untold.md`).
 
-**What no record tells about time.** A record has an order. Each act opens on the slot the last one kept, so which
-came first is told. How far apart the acts were is not: space them any other way and the record is the same. So what
-is untold is the whole spacing, one number for every act. Order alone does tell one rate against another. Where two
-things repeat and the ends of their rounds are in one record, how many of each there are gives the ratio of their
+**What no record tells about time** (R1788). A record has an order. Each act opens on the slot the last one kept, so
+which came first is told. How far apart the acts were is not: space them any other way and the record is the same. So
+what is untold is the whole spacing, one number for every act. Order alone does tell one rate against another. Where
+two things repeat and the ends of their rounds are in one record, how many of each there are gives the ratio of their
 rates, finer as the record grows, with no clock and no law. Whether both ran faster together is not told. So a rate,
 like a strength (R1709) and a length (§6; R1786), is told only against another.
 
@@ -2474,8 +2474,8 @@ The start can only be named, from an act in the record, for under a law that is 
 to be wrong against. The pace is like the length: said to be an amount, it can be wrong, because the world has rates
 of its own. So a tick is two declarations and not one: that the acts are evenly spaced, and how long each spacing is
 (§15). Equal times as those in which a thing left to itself goes equal distances is classical (Neumann 1870; Lange
-1885), and so is the third number (Niederer 1972). The reading was not searched for, and is offered and not ruled.
-**Checked** (`runs/untold-time/check.py`; `plans/untold-time.md`).
+1885), and so is the third number (Niederer 1972). The reading was not searched for. **Checked**
+(`runs/untold-time/check.py`; `plans/untold-time.md`).
 
 **The Tangent Bridge: proved from no standpoint, run from one.** Draw's *Tangent Bridge* proves, in the angle chart,
 the Dirichlet kernel K_N(φ) = sin(Nφ/2)/(N·tan(φ/2)) exact at its places, its error within the Lebesgue constant, ≈
@@ -3756,9 +3756,9 @@ tested so far is an identity of the construction (no call, cost from K alone, th
 curvatures), a reproduction (QND to SWN on measured plays, and all above), or a simple model of the cycle meeting a
 laboratory whose own theory does better (DCH, ZNO).
 
-The claims the classical account does not make are a tick and a physical K, both free numbers: measured orbits bound
-the tick below 3·10⁻⁷ of Mercury's period and a twentieth of a second in the double pulsar (TCK), and nothing names
-its size.
+The claims the classical account does not make are a tick, its acts taken to be even (R1788), and a physical K, both
+free numbers: measured orbits bound the tick below 3·10⁻⁷ of Mercury's period and a twentieth of a second in the
+double pulsar (TCK), and nothing names its size.
 
 So the read–write cycle stands as a complete π-free reformulation, adequate wherever it has been taken, that as stated
 predicts nothing of its own. Two numbers named elsewhere are not the cycle's: ACT's K ≈ 4.807·N (§13) was worked out
@@ -3825,7 +3825,7 @@ Kant and Rovelli are echoes; Klein's programme is the form of the sort.
   it is provisional (R1713).
 - *What sets K for a thing* (R1659), *and what would set a tick* (§15; R1698). Until one of them is named, the cycle
   predicts nothing of its own. The second is two questions, what makes the acts even and how long each one is (§11;
-  offered and not ruled).
+  R1788).
 - *What lies across a read*, and which laws of the world are not the same in a mirror (§5, §7; R1739, R1744, R1770,
   R1771, R1773). A read's orientation is made and changed by nothing in a cycle, and by itself is no fact; a pair's is
   given by the members outside it, and two reads' by a paint, or a law of paint, that is not the same in a mirror.
