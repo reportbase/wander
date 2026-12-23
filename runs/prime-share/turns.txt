@@ -1,0 +1,40 @@
+1. Each prime's square root is a sum of its own turns. With z a q-th turn, g = Σ (a | q)·z^a, the turns
+   counted + where a is a square at q and − where not (Gauss 1805–1811); in whole numbers g·g = ±q, + for 4k + 1:
+   q =  3: g·g = -3: True
+   q =  5: g·g = +5: True
+   q =  7: g·g = -7: True
+   q = 11: g·g = -11: True
+   q = 13: g·g = +13: True
+   and for 2 the same with the eighth turn: z + 1/z squares to 2 (R1779), the nexus's length.
+
+2. At a prime p the p-fold sends z to z^p. It keeps g exactly when ±q is a square at p, exactly when p is a
+   square at q, which is reciprocity: q is counted at p by q's turns, and by nothing else in this account.
+   q =  3: all 1227 odd primes p ≠ q below 10,000, exceptions 0
+   q =  5: all 1227 odd primes p ≠ q below 10,000, exceptions 0
+   q =  7: all 1227 odd primes p ≠ q below 10,000, exceptions 0
+   q = 11: all 1227 odd primes p ≠ q below 10,000, exceptions 0
+   q = 13: all 1227 odd primes p ≠ q below 10,000, exceptions 0
+
+3. Which turns the line holds. A relation (a, b) holds a q-th turn if some multiple of its angle is a q-th of a
+   turn, so its 4q-fold is real. Of every relation with |a|, |b| ≤ 40, those with a real 4q-fold:
+   q =  2: 320 with a real 8-fold, 320 of them real at the 4-fold already
+   q =  3: 320 with a real 12-fold, 320 of them real at the 4-fold already
+   q =  5: 320 with a real 20-fold, 320 of them real at the 4-fold already
+   q =  7: 320 with a real 28-fold, 320 of them real at the 4-fold already
+   q = 11: 320 with a real 44-fold, 320 of them real at the 4-fold already
+   q = 13: 320 with a real 52-fold, 320 of them real at the 4-fold already
+   So the line's whole relations hold the eighth turns and no others: it counts 2 (and −1, the horizon) alone.
+
+4. Where q's turns are held. The ring of p places holds a q-th turn exactly when q divides p − 1; the least:
+   q =  3: the ring of 7 places, z = 2, z^3 = 1 there
+   q =  5: the ring of 11 places, z = 3, z^5 = 1 there
+   q =  7: the ring of 29 places, z = 7, z^7 = 1 there
+   q = 11: the ring of 23 places, z = 2, z^11 = 1 there
+   q = 13: the ring of 53 places, z = 10, z^13 = 1 there
+   and the stage lays them as the edges of q slots, the shares tan(kπ/q), at the cost φ(q) = q − 1 that §6a gives;
+   the edges of q slots are the shares the q-fold sends home. In whole numbers, the polynomial they solve:
+   q =  3: degree 2 = (3)t^0 + (-1)t^2
+   q =  5: degree 4 = (5)t^0 + (-10)t^2 + (1)t^4
+   q =  7: degree 6 = (7)t^0 + (-35)t^2 + (21)t^4 + (-1)t^6
+   q = 11: degree 10 = (11)t^0 + (-165)t^2 + (462)t^4 + (-330)t^6 + (55)t^8 + (-1)t^10
+   q = 13: degree 12 = (13)t^0 + (-286)t^2 + (1287)t^4 + (-1716)t^6 + (715)t^8 + (-78)t^10 + (1)t^12
