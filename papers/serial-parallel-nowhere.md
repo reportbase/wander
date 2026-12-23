@@ -13110,6 +13110,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   and t to t/(1 + ct) with every distance shrunk; two keeping their distance, or a pull, 12 and two; a law with a
   rate of its own 11 and one, the start. So a tick is two declarations, evenness and length. No ruling; the wording
   offered is in the note.
+- **The repeats trimmed again** (23 Dec 2026; Tom: "Trim the repeats"). *Reads and Writes*, the passages added since
+  22 December: about 470 words, each point argued once and pointed to elsewhere (the orientation in §5, what no
+  record tells in §11, what the chain puts in in §5, the tick's bounds in §15). The closing's question on what lies
+  across a read is three. No ruling, no claim changed.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
