@@ -501,3 +501,5 @@ the premises once. The Closing gains the open questions the later rulings left (
 R1772), and says which checks have plans and which do not. No number is changed.*
 *23 December 2026: R1778 recorded (Tom: "work on why the nexus is the eighth turn"; "yes"). §6a has "Why the nexus is
 the eighth turn" after "Why the quarter turn is the horizon".*
+*23 December 2026: R1779 recorded (Tom: "work on why 2 is a square at 8k ± 1"; "yes"). §6a has "Why 2 is a square at
+8k ± 1" after "Why the nexus is the eighth turn"; Gauss 1808 added to the references.*

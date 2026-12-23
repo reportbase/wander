@@ -1687,6 +1687,19 @@ only, 5 and 13 neither. So the horizon answers to 4 and the nexus to 8. Classica
 Gauss 1801), 2 = −i(1 + i)², the one prime that ramifies, and the stage's weight is even in angle; the reading is the
 series' (`plans/prime-share.md`, `runs/prime-share/nexus.py`).
 
+*Why 2 is a square at 8k ± 1.* Because the line counts eight turns (R1779). The nexus's length, √2, is the eighth turn
+and the eighth turn back added together. Turn the nexus p times and add its mirror turned p times: in whole numbers the
+result is +2^((p+1)/2), the length kept, when p = 8k ± 1, and −2^((p+1)/2), the length turned round, when p = 8k ± 3
+(every odd p below 2,000, prime or not). At a prime the p-fold keeps exactly the values of the ring of p places (Fermat,
+above). The ring of p² places always holds an eighth turn z, and z + 1/z squares to 2; the p-fold keeps z + 1/z exactly
+when it carries z to itself or back, p = 8k ± 1, the line's own count. So 2 is a square at p exactly then (all 1,228 odd
+primes below 10,000). Where the horizon is at p, it is one step shorter: 2 is the nexus twice over the horizon, (1 +
+x)²/x, a square exactly when the quarter turn halves into an eighth turn, p = 8k + 1 (all 4,783 primes 4k + 1 below
+100,000). Doubling counts it too: double each of 1 … (p − 1)/2 at p, and the number carried past the middle is even
+exactly when 2 is a square (Gauss's lemma; all 9,591 odd primes below 100,000). Classical: the second supplement (Gauss
+1801, art. 112–116), Gauss's lemma (Gauss 1808), and √2 as the eighth turn and its reverse under the p-fold; the reading
+is the series' (`plans/prime-share.md`, `runs/prime-share/two.py`).
+
 *Euler's product for φ is the price list of passes.* The first pass at a prime p costs p − 1, each later pass at p
 costs p, a root of that degree, and passes at different primes multiply: at 2 the first pass is free and each later
 one a square root, which is the handover (found so for sixteen K to 30).
@@ -3845,6 +3858,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Euler, L. (1778). De repraesentatione superficiei sphaericae super plano. *Acta Academiae Scientiarum Imperialis
   Petropolitanae* 1777, I, 107–132.
 - Gauss, C. F. (1801). *Disquisitiones Arithmeticae*, Section VII. Leipzig: Fleischer.
+- Gauss, C. F. (1808). Theorematis arithmetici demonstratio nova. *Commentationes Societatis Regiae Scientiarum
+  Gottingensis* 16. (Not opened.)
 - Gauss, C. F. (1828). Disquisitiones generales circa superficies curvas. *Commentationes Societatis Regiae Scientiarum
   Gottingensis Recentiores* 6, 99–146.
 - Gauss, C. F. (1832). Theoria residuorum biquadraticorum, commentatio secunda. *Commentationes Societatis Regiae

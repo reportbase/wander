@@ -1,3 +1,5 @@
+*Why 2 is a square at 8k ± 1 (23 Dec 2026, Tom: "work on why 2 is a square at 8k ± 1"; "yes"; R1779).* `runs/prime-share/two.py` and `two.txt` (four parts, about 3 s, `python3 -I`): the nexus turned p times and its mirror added, in whole numbers; the eighth turn under the p-fold on p² places; 2 as the nexus twice over the horizon; Gauss's lemma by doubling. In `papers/reads-and-writes.md` §6a.
+
 *Why the nexus is the eighth turn (23 Dec 2026, Tom: "work on why the nexus is the eighth turn"; "yes"; R1778).* `runs/prime-share/nexus.py` and `nexus.txt` (four parts, under a second, `python3 -I`): the nexus's powers, its round on shares, half the stage's weight each side, 2 as the nexus twice turned back, and 2 a square at p = 8k ± 1. In `papers/reads-and-writes.md` §6a.
 
 *The Opening and the Closing reread (23 Dec 2026, Tom: "yes").* `papers/reads-and-writes.md`: the Opening defines facing, home and the thumb at first use, gives a write its present wording and states the premises once; the Closing's open questions are brought up to R1777. No number changed.
