@@ -486,3 +486,5 @@ same in a mirror.*
 *23 December 2026: R1774 recorded (Tom: "yes"). §13 says a pull is the reads of two vantages at the place, back to
 back, taken together, and not one read, with SHF's check; the note that left it open is gone. A phrase in §13's light
 passage that seemed to say the slope was flat near by now says it of the light.*
+*23 December 2026: R1775 recorded (Tom: "the prime shares might come from the one relation"; "yes"). §6a has "A prime
+share is one relation" after "Fractions factor one way under relating"; Eckert 1984 added to the references.*

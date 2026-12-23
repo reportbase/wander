@@ -10315,6 +10315,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   *Reads and Writes* §13, the physics paper, `demos.html` and CLAUDE.md; the essays and the plans keep "a read of a
   payload", noted in `papers/essays/corrections.md`. Classical in its parts, the reading not searched; no new
   number.
+- **R1775** (23 Dec 2026; Tom: "the prime shares might come from the one relation"; asked "is this known, we provide
+  context where primes are made"; then "yes, search for it" and, of the wording Claude offered after the search,
+  "yes"). The wording: "A prime share is one relation that is not two composed, and its prime is that relation held against its own mirror, a² + b²: 2 from the nexus, 5, 13, 17, … from one relation each, read the same from either end; 3, 7, 11, … from none, lengths with no share. This is classical (Fermat; Gauss 1832; Eckert 1984); the reading is the series'." A relation splits into two, neither exact, exactly when the odd part of a² + b² is
+  not prime (8,706 below 120); (a, b) with (b, a) gives (0, a² + b²); every prime 4k + 1 below 10⁵ from one relation,
+  every 4k + 3 from none. Claude's answer to "where primes are made": the reading says what a split prime is, and
+  which primes split is the arithmetic's. Closest prior statement Eckert 1984; Tan 1996; Rudnick and Waxman's angles.
+  Refines R1764, R1770, R1761. No new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -12961,6 +12968,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   to R1772; what was stale put right, no number changed. Open, found by the reading: whether a pull at a place is
   one read (R1632) or the reads of two vantages taken together (R1772).
 - **R1773 recorded** (23 Dec 2026): what the world gives two reads is a paint not the same in a mirror. In *Reads and Writes* §5 and the Closing, `CLAUDE.md`, `plans/orientation.md` and `runs/orientation/shared.py`.
+- **R1775 recorded** (23 Dec 2026): a prime share is one relation, its prime that relation against its mirror. In *Reads and Writes* §6a, `CLAUDE.md`, `plans/prime-share.md` and `runs/prime-share/check.py`.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

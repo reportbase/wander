@@ -1,0 +1,21 @@
+1. A relation composed with its own mirror (a and b exchanged) leaves the horizon, carrying a^2 + b^2:
+   (a, b)(b, a) = (0, a^2 + b^2) for 39601 of 39601 pairs
+
+2. Which primes are left so, by a relation in lowest terms, and by how many:
+   2: [(1, 1)]  (the nexus, its own mirror)
+   primes 4k+1 below 10^5: 4783, each left by exactly one relation (b < a): True
+   primes 4k+3 below 10^5: 4808, left by none: True
+
+3. The two prime shares of such a prime are one relation read from its two ends, b/a and a/b,
+   and they differ by an exact point: composing one with the other's mirror gives the horizon.
+     5 = 2^2 + 1^2: shares 1/2 and 2; 1/2 composed with 1/2 mirrored lands on the horizon
+    13 = 3^2 + 2^2: shares 2/3 and 3/2; 2/3 composed with 2/3 mirrored lands on the horizon
+    17 = 4^2 + 1^2: shares 1/4 and 4; 1/4 composed with 1/4 mirrored lands on the horizon
+    29 = 5^2 + 2^2: shares 2/5 and 5/2; 2/5 composed with 2/5 mirrored lands on the horizon
+    37 = 6^2 + 1^2: shares 1/6 and 6; 1/6 composed with 1/6 mirrored lands on the horizon
+    41 = 5^2 + 4^2: shares 4/5 and 5/4; 4/5 composed with 4/5 mirrored lands on the horizon
+
+4. A relation (a, b) in lowest terms is two others composed, neither an exact point, exactly when
+   a^2 + b^2 with its 2s taken out is not a prime. Every divisor tried: (c, d) divides (a, b) under relating
+   when (a, b) composed with (c, -d) is a whole multiple of c^2 + d^2.
+   8706 agree, 0 disagree (a, b below 120)
