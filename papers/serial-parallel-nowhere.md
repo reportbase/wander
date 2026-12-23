@@ -12994,6 +12994,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   questions brought up to date, no ruling and no number changed.
 - **R1778 recorded** (23 Dec 2026): the nexus is the eighth turn, its length the prime 2. In *Reads and Writes* §6a, `CLAUDE.md`, `plans/prime-share.md` and `runs/prime-share/nexus.py`.
 - **R1779 recorded** (23 Dec 2026): 2 is a square at 8k ± 1 because the line counts eight turns. In *Reads and Writes* §6a, `CLAUDE.md`, `plans/prime-share.md` and `runs/prime-share/two.py`.
+- **Sharing K** (23 Dec 2026; Tom: "yes, work on sharing K"): `plans/sharing-k.md`, `runs/sharing-k/`. One read's K
+  slots, the third share free, are K even wedges round the axis and hold the whole. K₁ × K₁ slots for two reads in
+  one act lose 0.0817 bits at 2 × 2, tending to (ln 8π − 3)/ln 2 = 0.3234. One read an act with the handover between
+  loses none in any order of the places across, and b and c in turn place a direction. No ruling; the wording
+  offered is in the note.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
