@@ -13253,6 +13253,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   wordings, five small results, each with its pieces and its search. Only J (R1804) has had repeated searches; the chain
   (R1716) and the mechanism (R1756) one thin search each; the K and N separation (R1666) none of its own. The paper's
   "candidate for new" (R1716) and "new as an assembly" (R1666) are left for Tom against R1804's wording.
+- **Reads and Writes arranged for AI iteration** (23 Dec 2026; Tom: "this paper is for ai iteration. arrange so it's
+  useful for that purpose."; no new R-number, a standing rule in `CLAUDE.md`). The prose left as it is; beside it a
+  state page kept by hand (`papers/reads-and-writes-state.md`), a generated map (`papers/reads-and-writes-map.md`,
+  `runs/rw-map/build.py`) and a recheck of every cited check (`runs/rw-map/checks.sh`, 31 of 31 reproduce). The paper's
+  byline and "How this paper is kept" point to them.
 - **Sharing K** (23 Dec 2026; Tom: "yes, work on sharing K"): `plans/sharing-k.md`, `runs/sharing-k/`. One read's K
   slots, the third share free, are K even wedges round the axis and hold the whole. K₁ × K₁ slots for two reads in
   one act lose 0.0817 bits at 2 × 2, tending to (ln 8π − 3)/ln 2 = 0.3234. One read an act with the handover between

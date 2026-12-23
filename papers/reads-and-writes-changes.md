@@ -632,3 +632,7 @@ Schrödinger 1944 and Widrow 1956.*
 three-party references (R1791 to R1798) pointed to §5, where they are, not §3; §2's "amounts move it" to §5a; R1727
 dropped beside R1728; §5's toolbar example given `two-toolbars.html`; §6a's prime paragraphs in the order its opening
 lists, what the primes changed last. No number changed; six seams left for Tom, listed in SPN.*
+
+*23 December 2026: arranged for AI iteration (Tom: "this paper is for ai iteration. arrange so it's useful for that
+purpose."). A line under the byline and a paragraph in "How this paper is kept" point to the state page, the generated
+map and the recheck of its checks. No passage changed.*
