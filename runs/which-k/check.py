@@ -1,5 +1,5 @@
 # Which K a read uses: what the premises and the primes say of K, and what they leave.
-# Run: python3 -I runs/which-k/check.py  (a few seconds)
+# Run: python3 -I runs/which-k/check.py  (about 4 s; R1796)
 # Relations (a, b) are whole numbers; the slot is told by signs only, with no angle and no root.
 from math import gcd, atan2, pi, sin, log2, log, erf, sqrt, atan
 

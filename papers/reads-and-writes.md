@@ -904,6 +904,19 @@ times the parts a bit; as K grows without bound the slots become the continuous 
 large-K read still leaves one bit: the trade-off is in what a read holds, not what it leaves. K is not special; it is
 as large as it needs to be (R1661), and comes with the thumb and the map (§3; R1702).
 
+**Which K a read uses** (R1796). Nothing in the premises or the primes picks it. The premises force K to be a whole
+number, 2 or more (§6a), and all the stage says of K runs one way as K grows: each slot 1/K of the weight, the bits log₂
+K, the share of the whole held sinc²(π/2K) (§3, "What K slots hold of the whole"), rising at every K. Nor does the paint
+pick one: the bits it leaves in the kept slot never fall from K to a multiple of K (five paints, from the stage's own to
+a lognormal far from the nexus, K to 128); between K and K + 1, whose slots do not nest, they can dip. The primes price
+K, and the price is not the read's. Naming the edges as shares costs φ(K), free only at 2 (§6a). Telling which slot a
+share is in costs no root at any K: relate the relation with itself K times, and the quarter turns passed, read off the
+signs of its two parts, are the slot, as the handover's signs tell it at K = 2ⁿ (§5); the whole numbers only grow
+longer, to 195 digits at K = 120 for parts up to 30 (65,985 slots, K = 2 to 120, none unlike the angle's). So which K is
+the thing's, told only where two routes agree ("K is the connection to physics", below; R1659), and a K named before its
+data is the prediction R1698 asks for. This is classical (Lehmer 1933; Niven 1956; a refined partition never loses
+entropy, Cover and Thomas 2006); the reading is the series' (`runs/which-k/check.py`).
+
 **K is the connection to physics.** Because K is unitless and named by both sides, it is what can be measured across
 them: only when routes sharing no premise agree on one thing's K, from its parts (about √(πen/2) for n independent
 ones), its nexus step (π/K) or its reach ((2K/π)²), step and reach tied (range about 4/w²). One route is a reading;
@@ -1659,13 +1672,13 @@ the join, and a reader can pass over it to Part II. How a ring rolled along a ro
 what the composition forces of K, ten classical results said in these terms, the density where size is taken at a prime,
 and why the prime shares are as they are.
 
-**What the composition forces of K.** Which K a read is laid in is not forced (§3). That a throttle is a whole number
-is forced, and by the same two premises as the density and the pair (§2). A map of the relation space to itself that
-respects the composition is a relation composed with itself K times, K a whole number (classical: the circle's
-endomorphisms); under adding and under scaling any factor will do, and no count is singled out. So a discrete count
-comes out of a continuous composition, whether or not anything flows. The K-fold composed with the L-fold is the (K +
-L)-fold, and one after the other is the KL-fold: the whole numbers, with their sum and their product, are the
-throttles of a relation space (exact in pairs on 33,744 cases).
+**What the composition forces of K.** Which K a read is laid in is not forced (§3), and the primes do not pick it (§4,
+R1796). That a throttle is a whole number is forced, and by the same two premises as the density and the pair (§2). A
+map of the relation space to itself that respects the composition is a relation composed with itself K times, K a whole
+number (classical: the circle's endomorphisms); under adding and under scaling any factor will do, and no count is
+singled out. So a discrete count comes out of a continuous composition, whether or not anything flows. The K-fold
+composed with the L-fold is the (K + L)-fold, and one after the other is the KL-fold: the whole numbers, with their sum
+and their product, are the throttles of a relation space (exact in pairs on 33,744 cases).
 
 The 1-fold holds nothing back and leaves nothing; the least that throttles is 2, the pair. The shares that the K-fold
 sends to the join, home or the horizon, are the edges of K slots, and laying them exactly costs Euler's φ(K), the

@@ -1,0 +1,25 @@
+# Which K a read uses (R1796)
+
+23 December 2026. Tom: "maybe primes are a guidepost and we adapt to what it tells us"; of the open questions on
+`plans/prime-guidepost.md`, "Which K a read uses"; "Add and record". `runs/which-k/check.py`, about 4 s.
+
+The question the map flagged as most likely to slide into fitting. The result is a limit, recorded and not closed.
+
+1. The slot of any K told by signs: relate (a, b) with itself K times; each step turns less than a quarter, so the
+   quarter turns passed, read off the signs of the two parts, are the slot. 556 relations (a, b ≤ 30), K = 2 … 120,
+   65,985 slots, none unlike the angle's (floats as a check only). No root; the whole numbers grow, to 4, 20, 98 and
+   195 digits at K = 2, 12, 60 and 120. R1700's slots by the handover's signs, at K = 2ⁿ, hold so at every K.
+2. The stage: each slot 1/K, bits log₂ K, the share of the whole held sinc²(π/2K), 0.8106 at 2 to 1.0000 at 256,
+   rising at every step. No K inside is singled out.
+3. The paint: the kept slot's bits H_K = log₂ K − D_K for the even paint, Bayes–Laplace (D 0.0213 at 4, 0.0315 at 16,
+   as §3 has), 2/(1 + s)³ and two lognormals. H never falls from K to a multiple of K (K to 128); from K to K + 1,
+   slots that do not nest, it dips at 7 steps for the lognormal of median e³ and sd 0.3, and nowhere for the others.
+4. The primes: every K is reads of its primes in order (R1795); naming the edges costs φ(K), 1 only at 2 (K ≤ 1,000);
+   the most slots for a cost of 1, 2, 4, 8, 16, 32 are 2, 6, 12, 30, 60, 120, as §6a has.
+
+Classical (Lehmer 1933; Niven 1956; a refined partition never loses entropy, Cover and Thomas 2006), not searched.
+The reading: φ(K) prices naming the edges, not the read; nothing picks K but the thing, told where two routes agree
+(R1659), and a K named before its data is R1698's prediction.
+
+Not checked: whether relatings counted as work, rather than roots, single out a K. They would be the writer's cost,
+not the read's, which is one act given whole (R1780), and the numbers grow with K whichever route is taken.

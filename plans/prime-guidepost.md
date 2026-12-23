@@ -43,6 +43,7 @@ testing against, and it holds only as long as they are tested against and not ai
 | Two | forced: of two, three and four parties, the one count with a handover that keeps the stage | — | §3, "For n parties" | `plans/pair-three-parties.md` |
 | Members packaged | forced: they add, n − 1 relations of two | nothing to say | R1795 | `runs/prime-share/packaging.py` |
 | Reads one inside another | forced: they multiply; in order for any factoring, in no order only over parts that share no factor | agree: the Chinese remainder theorem, finest at prime powers | R1795 | `packaging.py` |
+| Which K | not reached: whole and 2 or more, and nothing in the stage or the paint picks one | they price naming the edges, φ(K), not telling the slot | R1796 | `runs/which-k/check.py` |
 
 ## The pattern
 
@@ -60,8 +61,8 @@ testing against, and it holds only as long as they are tested against and not ai
 
 1. **Packaging.** Answered (R1795): members packaged add, and the primes say nothing of them; reads one inside another
    multiply, and split in no order exactly over parts that share no factor, finest at K's prime powers, one way.
-2. **Which K a read uses.** §3 leaves it open. At the primes each K has a price, φ(K), and that is how rare the primes
-   are at which its edges exist (§6a). Of the open questions, this is the one most likely to slide into fitting.
+2. **Which K a read uses.** Answered as a limit (R1796): nothing in the premises or the primes picks it; φ(K) prices
+   naming the edges, and the slot is told by signs at every K. K is the thing's, told where two routes agree.
 3. **The laws beyond the quadratic.** Only the quadratic laws were checked (R1790). Kronecker–Weber says turns give
    every commutative law, and that has not been checked in the series' terms. Past it lies Langlands, which is open in
    general.
