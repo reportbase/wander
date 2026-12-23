@@ -13298,6 +13298,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **A floor and no ceiling, held with R1809** (23 Dec 2026; Tom: "can something be to discrete or to continuous, is
+  there a natural sweet spot"; "add it to the held notes"): added to `plans/written-levels.md`, not ruled: each bit cuts
+  J to a quarter of itself at every K (0.266 at 2, 0.250 from 16), so relation space has no sweet spot; too discrete is
+  a floor, the aggregate's (the whole stops holding); too continuous costs nothing but what physics puts on K; the sweet
+  spot is the thing's, the least K that holds, given a criterion and a cost; and written levels never save anything in
+  the model, so what pays for levels is left open.
 - **Written levels, held with R1809** (23 Dec 2026; Tom: "so discreteness is maximum a 1 and minimum at the limit.
   that is a continuous transition right there."; "yes, 1 would logically be the whole."; "could this be reframed as a
   relation space itself"; "only a write would know the distortion of it's read."; "so k is the level of discreteness.";
