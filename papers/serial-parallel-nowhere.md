@@ -10294,6 +10294,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   together show it already, and the shape held whole stays the dual vantage's (R1769). Not ruled: how one K is
   shared among a vantage's reads. Checked in symbols, and with two million draws (`runs/space-read/check.py`).
   Classical pieces; the reading not searched. No new number (R1698). Refines R1764, R1769, R1624, R1739.
+- **R1773** (23 Dec 2026; Tom: "work on what of the world two reads share"; then, of the wording Claude offered, "yes").
+  The wording: "What the world gives two reads is a paint that is not the same in a mirror. One paint read by both tells
+  same or opposite at once. Paints known only to follow one law tell it after enough draws, how many set by how far the
+  law stands from its mirror. A law the same as its mirror, the stage's among them, tells nothing however long the
+  record." Laws with s as likely as 1/s read the same reversed to rounding; D ≈ 1.9μ² for a lognormal with median e^μ;
+  wrong guesses depend on n·D alone (0.198, 0.199 at 4.8) and stay a coin toss at the nexus. Refines R1771, R1770,
+  R1718, R1753. Chernoff 1952 classical; the reading not searched. Pointer only: the weak interaction (Wu et al. 1957),
+  the Ozma problem (Gardner 1964). No new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -12936,6 +12944,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   and marks as not ruled whether it is one read. No new claim.
 - **R1772 recorded** (22 Dec 2026): a read in space is one relation, the hemisphere every read across taken
   together. In *Reads and Writes* §2, §5, §7, §10 and `CLAUDE.md`, with `runs/space-read/`.
+- **R1773 recorded** (23 Dec 2026): what the world gives two reads is a paint not the same in a mirror. In *Reads and Writes* §5 and the Closing, `CLAUDE.md`, `plans/orientation.md` and `runs/orientation/shared.py`.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

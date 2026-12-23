@@ -472,3 +472,6 @@ orientation by itself is no fact and that what is given is how orientations stan
 hemisphere's density is the reads toward every place across, taken together. §10's "How this stands to §2" says so in
 place of "not ruled", with what "together" means; §2, §5, §7 and "What the read alone holds" follow. Where §10 said
 one read gives a direction in space, it is one pivot, a direction taking two reads.*
+*23 December 2026: R1773 recorded (Tom: "work on what of the world two reads share"; "yes"). §5 has "What the world
+gives two reads" after "Where it was given"; the Closing's open question now asks which laws of the world are not the
+same in a mirror.*
