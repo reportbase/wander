@@ -1,7 +1,7 @@
 # What a record cannot tell
 
-*Working note, 23 December 2026 (Tom: "Gather the list"). Exact mathematics, no data. The wording at the end is
-offered and not ruled. Script and output: `runs/untold/`.*
+*Working note, 23 December 2026 (Tom: "Gather the list"). Exact mathematics, no data. The wording at the end is ruled,
+R1784. Script and output: `runs/untold/`.*
 
 **The question.** Rulings name four things a read or its record cannot tell by itself: how long the thumb is (R1635,
 R1761), the read's orientation (R1771), how many facings there are (R1764) and what set the place across (R1783). Are
@@ -46,10 +46,10 @@ named (R1698).
 **Is the list complete?** The first kind is, for places: that is what the count shows. The others are what the paper's
 own acts and rulings give, and nothing here shows there are no more.
 
-**What it comes to.** Everything a record never tells is of the whole. How things stand to each other, all of it, more
-reads tell. This is Leibniz's side (R1771), now with a count. It also says what a declaration has to supply: seven
-numbers and a bit. The dual vantage declares one, the length (R1766). Whether it declares the bit is not ruled
-(R1771), nor is the place or the turn.
+**What it comes to.** Everything a record never tells is of the whole. How things stand to each other, more reads
+tell, as finely as their slots go, so long as they are reads of the same things (R1771). This is Leibniz's side
+(R1771), now with a count. It also says what a declaration has to supply: seven numbers and a bit. The dual vantage
+declares one, the length (R1766). Whether it declares the bit is not ruled (R1771), nor is the place or the turn.
 
 **A caution on the script.** Its acts run on the line through home both ways and keep near or far, not the side, so
 turning only the axis over changes none of its records (part 2). In the wedge, where no share is negative, there is no
@@ -58,7 +58,7 @@ side to miss.
 **Classical.** The seven and the four, and that whatever keeps every such share is a similarity. The sorting of the
 paper's own list was not searched for.
 
-**The wording offered.** "What no record can tell, however many reads are kept, is of the whole: where it stands,
-which way it is turned, how large it is, and which of a mirror's two it is, seven numbers and a bit in space. How
-things stand to each other is told by more reads. A record says neither without its key, which is kept with it: K, the
-rule for the place across, and which thing is which."
+**The wording, ruled as R1784** (Tom: "Yes"). "What no record can tell, however many reads are kept, is of the whole:
+where it stands, which way it is turned, how large it is, and which of a mirror's two it is, seven numbers and a bit
+in space. How things stand to each other is told by more reads. A record says neither without its key, which is kept
+with it: K, the rule for the place across, and which thing is which."

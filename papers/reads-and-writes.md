@@ -2394,24 +2394,25 @@ Pair-keeping algorithms (Bresenham, atan2, rational turns, the median, inverse d
 where their angle forms misrounded, drifted, lost the side or overflowed; CORDIC's gain, the DFT's roots of unity and
 the mean are completions (ALG, 15 of 16, the sixteenth's successor not killed).
 
-**What no record tells.** Some numbers belong to no read and to no record of reads. Move everything, vantages and all,
-turn it, make it a thousand times larger or see it in a mirror, and every read is the same. So no record tells where
-the whole stands, which way it is turned, how large it is, which is the thumb's length (R1635), or which of a mirror's
-two it is, which is the orientation's bit (R1771). In space that is three numbers, three, one and a bit; in the plane
-two, one, one and a bit.
+**What no record tells** (R1784). Some numbers belong to no read and to no record of reads. Move everything, vantages
+and all, turn it, make it a thousand times larger or see it in a mirror, and every read is the same. So no record
+tells where the whole stands, which way it is turned, how large it is, which is the thumb's length (R1635), or which
+of a mirror's two it is, which is the orientation's bit (R1771). In space that is three numbers, three, one and a bit;
+in the plane two, one, one and a bit.
 
 There is no more of this kind. Two vantages in space, anywhere and turned anyhow, reading the same five things or
 more, leave exactly seven numbers free, and more vantages or more things leave the same seven. In the plane it takes
 three vantages to come down to four. The count is classical, bundle adjustment's (Triggs et al. 2000). So everything a
-record never tells is of the whole, and how things stand to each other, all of it, more reads tell. One vantage leaves
-each thing's distance free, and a second gives them, in thumbs (§9). Reads from many homes tell how many facings there
-are, which no one read can (§2; R1764).
+record never tells is of the whole, and how things stand to each other is told by more reads, as finely as their slots
+go, so long as they are reads of the same things (§5; R1771). One vantage leaves each thing's distance free, and a
+second gives them, in thumbs (§9). Reads from many homes tell how many facings there are, which no one read can (§2;
+R1764).
 
 A record needs its key as well. One record under two keys is two places, so the key is kept with it: K, since one act
 at K = 4 keeps the very slot that two acts at K = 2 toward the same place keep; the rule for the place across (§10;
 R1783); and which thing in one record is which in another (R1708). What the thing is, how much there is, a strength by
 itself and how long the acts took are no record's to tell, being the paint's or an amount (R1705, R1675, R1709). That
-the first kind is complete is shown; that the key is complete is not. The sorting is a reading, offered and not ruled.
+the first kind is complete is shown; that the key is complete is not. The sorting is a reading, not searched for.
 **Checked** (`runs/untold/check.py`; `plans/untold.md`).
 
 **The Tangent Bridge: proved from no standpoint, run from one.** Draw's *Tangent Bridge* proves, in the angle chart,
@@ -3767,8 +3768,10 @@ Kant and Rovelli are echoes; Klein's programme is the form of the sort.
   given by the members outside it, and two reads' by a paint, or a law of paint, that is not the same in a mirror.
   Which laws of the world are so is physics' question, and is not worked. What sets which place lies across from one
   act to the next is in neither the relation space nor the record (§10; R1783); what does set it, for a thing in the
-  world, is not known. Whether the dual vantage declares a handedness as it declares a length is not ruled (R1771).
-  Why a shape held whole has the members it has is open; a read cannot tell how many there are (§2; R1732, R1764).
+  world, is not known. Of the seven numbers and a bit that no record tells (§11; R1784) the dual vantage declares one,
+  the length; whether it declares the bit, a handedness, is not ruled (R1771), nor where the whole stands or which way
+  it is turned. Why a shape held whole has the members it has is open; a read cannot tell how many there are (§2;
+  R1732, R1764).
 - *Why a pair is the same pair with or without a third* (§2; R1742). For a pair by itself linear recombination, and so
   the Cauchy, follows from it or is put in. With three, it comes out of two conditions, and why a read should be every
   mixture of its home and what lies across is open too (R1741).
