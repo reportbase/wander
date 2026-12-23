@@ -210,3 +210,26 @@ a bit hand wavey, prime are well understood but lack and origin. maybe this is i
 Classical (Gauss sums, Gauss 1811; Eisenstein 1845; Kronecker–Weber), not searched. The reading: the primes' quadratic
 laws come from the turns and the turns from relating; counted, not made. Only quadratic laws checked. "Origin" is
 Tom's word; the paper says "come from".
+
+## Packaging adds and the cycle multiplies (R1795)
+
+23 December 2026. Tom: "Packaging and the CRT", the first open question of `plans/prime-guidepost.md`; "Add and
+record". `runs/prime-share/packaging.py`, exact, about 13 s.
+
+1. The slot of K a share (a, b) is in, counted as the quarter turns passed while (a, b) is related with itself K times
+   (each step turns less than a quarter): no disagreement with the angle's slot, 400 relations, K = 2 … 60.
+2. In order: read K₁, lay the kept slot out (the K₁-fold, the quarter turns passed turned back), read K₂. Every
+   factoring of K = 4 … 60 in both orders, 56,800 reads, none wrong. (7, 5) at 6 is slot 2, recorded (0, 2) read 2 then
+   3 and (1, 0) read 3 then 2.
+3. In no order: K₁ slots of the K₂-fold and K₂ slots of the K₁-fold give the slot's remainders always (74 factorings),
+   and the slot itself exactly when gcd(K₁, K₂) = 1 (4 = 2 × 2, 8 = 2 × 4, 12 = 2 × 6 not; 6, 12 = 3 × 4, 30 yes).
+4. Each prime-power part of K = 2 … 60, read of the rest's fold, gives the slot back one way; 4, 8, 9, 16, 25, 27, 32,
+   49 have no split in no order; (11, 3) at 256, eight reads of 2 each of the next fold, 00101011 = 43. φ(K) is the
+   product over prime powers, K ≤ 1,000.
+5. Every packaging of n ≤ 7 members (1, 2, 5, 14, 42, 132 ways) has n − 1 relations of two; a package of m as one of n
+   members makes m + n − 1.
+
+Classical (the Chinese remainder theorem, Gauss 1801; φ multiplicative), not searched. The reading: members packaged
+add, so the primes say nothing of them; reads one inside another multiply, and the primes split them, in no order only
+over parts that share no factor. "In no order" is across acts (R1780). The in-order route is the cycle's own (§5).
+Not checked: whether a read's prime-power parts mean anything a record could use, beyond telling the slot.

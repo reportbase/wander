@@ -1,0 +1,30 @@
+400 relations, a in 1..25, b in 0..25, lowest terms
+
+1. The slot by quarter turns passed, against the angle (floats as a check only)
+   K = 2..60: 0 disagreements
+
+2. In order: read K1, lay the kept slot out (the K1-fold), read K2
+   every factoring K1 x K2 of K = 4..60, both orders: 56800 reads, 0 wrong
+   (7, 5) at K = 6: slot 2; 2 then 3 records (0, 2), 3 then 2 records (1, 0)
+
+3. In no order: read K1 of the K2-fold and K2 of the K1-fold
+   each part gives the slot's remainder: True (74 factorings)
+   the two parts give the slot exactly when they share no factor: True
+     K =  4 = 2 x 2: share no factor False, slot told False
+     K =  6 = 2 x 3: share no factor True , slot told True
+     K =  8 = 2 x 4: share no factor False, slot told False
+     K = 12 = 2 x 6: share no factor False, slot told False
+     K = 12 = 3 x 4: share no factor True , slot told True
+     K = 30 = 2 x 15: share no factor True , slot told True
+     K = 30 = 3 x 10: share no factor True , slot told True
+     K = 30 = 5 x 6: share no factor True , slot told True
+
+4. The finest split in no order is into prime powers, one way
+   K = 2..60, each prime-power part read of the rest's fold, the slot back one way: True
+   prime powers below 61 with no split in no order: [4, 8, 9, 16, 25, 27, 32, 49]
+   (11, 3) at 256: slot 43; eight reads of 2 in order give 00101011, read as binary 43
+   the cost of laying edges exactly splits the same way, phi(K) = product over prime powers, K <= 1000: True
+
+5. Members packaged add; slots in order multiply
+   n = 2: 1 packagings, relations [1], n = 3: 2 packagings, relations [2], n = 4: 5 packagings, relations [3], n = 5: 14 packagings, relations [4], n = 6: 42 packagings, relations [5], n = 7: 132 packagings, relations [6]
+   a package of m as one member of n: m + n - 1 members, (m - 1) + (n - 1) relations, for m, n <= 8: True

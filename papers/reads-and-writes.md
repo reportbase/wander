@@ -523,7 +523,8 @@ are still facings inside a package, so *the members inside always count*: a agai
 middle at 1.73, each of the three is the greatest a third of the time, and joined whole they are the round sphere
 however they were packaged. Whole against whole narrows about the nexus as the packages grow, half of all shares from
 0.58 to 1.73 for two against two and from 0.92 to 1.09 for sixty-four against sixty-four; large things told so look
-settled against each other, which is averaging.
+settled against each other, which is averaging. Packaging adds, n − 1 relations of two for n members; reads taken one
+inside another multiply, and there the primes split them (§6a, R1795).
 
 *A package that counts as one* is made so from outside relation space, and a read does it, all that lies across from its
 home standing as one. The thumb between packages is then 1, whole stands to whole as a stands to b, and the Cauchy is
@@ -1779,6 +1780,20 @@ ring as the fruit would be.
 
 *A browse of K* is its primes' browses, side by side and one after another, in one way: a ring of six places is a ring
 of two and a ring of three turned together, so which K split is the rings' own.
+
+*Packaging adds and the cycle multiplies* (R1795). Members packaged as one member of another add: m members in a package
+that is one of n make m + n − 1, and n − 1 relations of two however they are packaged, so the primes have nothing to say
+of it. Reads taken one inside another multiply. A read of K₁ slots whose kept slot is laid out as a whole, which is the
+relation related with itself K₁ times, then read in K₂ slots, is a read of K₁K₂ slots, for any factoring, and the order
+goes into the record as digits: (7, 5) is in slot 2 of 6, recorded (0, 2) read two then three and (1, 0) read three then
+two. The same read is had in no order exactly when the parts share no factor: K₁ slots of the relation related with
+itself K₂ times, and K₂ slots of it related K₁ times, each give the slot's remainder, and together the slot, one way.
+The finest split in no order is into K's prime powers, one way; a prime power can be had only in order, so a byte is
+eight reads of two, each of the next fold. The cost of laying the edges exactly splits the same way, φ(K) the product of
+its prime powers' costs. A read is still one act (R1780): in no order means across acts taken in any order, never at
+once. Checked exactly in pairs, the slot counted as the quarter turns passed while the relation is related with itself K
+times, with no angle: 400 relations, K = 2 to 60, every factoring (`runs/prime-share/packaging.py`). This is classical
+(the Chinese remainder theorem; Gauss 1801); the reading is the series'.
 
 *A prime needs no number either.* On a row it is a place no shorter ring lands on (§5, "The tie"; R1715). By itself it
 is a ring of places on which every turning other than none takes one place through every place, so fruit of several
