@@ -954,6 +954,42 @@ has one, is an amount physics inserts, as the parts that set K are (above, R1801
 names no K and no smallest size: what it says, it says at every K and every scale, and where it has content of its own
 it is there.
 
+**J, the read's distortion** (R1804). What a read of K even slots misses of the whole is J = 1 − sinc²(π/2K) (§3, "What
+K slots hold of the whole"): greatest at K = 2, 1 − 8/π² = 0.189, falling as π²/(12K²), each bit taking three quarters
+of what is left, and 0 only in the limit. Its leading term is the variance of a relation lumped into its slot: on the
+stage the turn is even, so the lumping is an error even over one slot of the turn, and its variance is (π/K)²/12
+(Bennett 1948; Widrow 1956; that the loss falls exponentially in bits, Farias and Brossier 2013). Before the limit the
+discrete and the continuous are nonetheless exactly the same, at the slot edges: each edge is exactly the quantile j/K
+of the map at every K, the nexus first, at K = 2, and only between the edges does J lie. And no read notices its own J:
+it stays below one of the read's slots at every K, 38% of a slot at K = 2 and 4% at K = 21, falling as 0.82/K (a share
+of information set against a share of weight, so a reading). J is noticed only against a finer read, one whose slots
+fall inside the coarser read's; how much finer counts as noticing is a criterion, the comparer's, never the read's or
+the relation space's.
+
+*Two distortions.* A toolbar over an array of N does what the read does, very differently (`two-toolbars.html`). There K
+is the bar's width over a button's, each item stands at its own turn, exact, and what lies past the bar's ends is not
+shown: the array cuts, and its J is 0. Its distortion is the count's: the spacing bends toward the ends by about
+(πK/2N)², 3.4 times at N = 22 with K about 21, past seeing by N = 1,000, so the bar is smooth because N is large beside
+K. A bar of K even slots over a relation space never asks N: it holds every item, the end slots out to the horizon, and
+lumps, so its J is above 0 at every K and only K brings it down. A thing of few parts is distorted by its parts, never
+by the relation space, which has no N. So there are two distortions, J, the read's, by K, and the count's, by N, and
+only J is a relation space's. The array lays an index to a pixel by one tangent and back by one arctangent; the relation
+space finds a pixel's slot by division and needs one tangent a layout, and no arctangent.
+
+*J in an aggregate.* Composed, lumped parts carry their errors with them, and the errors add: m lumped parts composed
+carry m·J (to 1% at K = 16 and 64, m to 64; `runs/which-k/aggregate.py`). So an aggregate read at the parts' own K falls
+in another slot half the time from two parts on, whatever K, and holds its slot only if its parts are read about √m
+finer than it is (wrong a steady 0.22 of the time with the parts at 8√m against 8, m = 1 … 256, and 0.87, nothing told,
+with the parts held at 8). With K growing as √n the aggregate's whole distortion n·J stays level at every size, at
+π/(6e) = 0.193 by entropy or 1/12 with neighbours a standard deviation apart (the level the criterion's, R1802, the √n
+not); K growing as n^0.4 or log n lets it pile up without bound (13 and 2,154 at n = 10⁶). So aggregates that hold are
+those whose K grows at least as √n, the √n of counting by parts (R1659), and nothing has to judge it: one whose K grows
+more slowly does not hold. This is Schrödinger's √n law (1944), the laws of n cooperating parts true only to about 1/√n,
+said of a read. It assumes the parts are composed as lumped values with their errors independent, which is physics'
+question; reads taken one inside another lose nothing (R1795). That 0.193 lies near J(2) = 0.189 is not taken as
+anything. The pieces are classical (Schrödinger 1944; Bennett 1948; Widrow 1956; Gray and Neuhoff 1998); the assembly
+was not found in repeated searches; the reading is the series', and there is no new number (R1698).
+
 **Things aggregate; how is not known.** Writes put together are larger things: their faces may cancel, as in a pull
 whose parts sum to no single direction (Part III), or give one collective face. How they aggregate is physics and
 open; no mechanism is proposed (R1671).
@@ -4155,6 +4191,7 @@ order, the map from the records and the checklist of what must survive are in `p
   *American Journal of Physics* 84, 671.
 - Baird, E., Boeddeker, N., Ibbotson, M. R. and Srinivasan, M. V. (2013). A universal strategy for visually guided
   landing. *Proceedings of the National Academy of Sciences* 110(46), 18686–18691.
+- Bennett, W. R. (1948). Spectra of quantized signals. *Bell System Technical Journal* 27, 446–472. (Not opened.)
 - Bernoulli, J. (1690). *Quæstiones nonnullæ de usuris.* Acta Eruditorum.
 - Bernstein, A. J. (1966). Analysis of programs for parallel processing. *IEEE Transactions on Electronic Computers*
   EC-15(5), 757–763.
@@ -4232,6 +4269,8 @@ order, the map from the records and the checklist of what must survive are in `p
   Scientiarum Petropolitanae* 20, 189–207.
 - Euler, L. (1778). De repraesentatione superficiei sphaericae super plano. *Acta Academiae Scientiarum Imperialis
   Petropolitanae* 1777, I, 107–132.
+- Farias, R. C. and Brossier, J.-M. (2013). Optimal scalar quantization for parameter estimation. arXiv:1310.6945. (Not
+  opened.)
 - Gauss, C. F. (1801). *Disquisitiones Arithmeticae*, Section VII. Leipzig: Fleischer.
 - Gauss, C. F. (1808). Theorematis arithmetici demonstratio nova. *Commentationes Societatis Regiae Scientiarum
   Gottingensis* 16. (Not opened.)
@@ -4249,6 +4288,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Girard, A. (1629). *Invention nouvelle en l'algèbre.* Blaeuw, Amsterdam.
 - Golomb, S. W. (1956). Combinatorial proof of Fermat's "little" theorem. *American Mathematical Monthly* 63(10), 718.
 - Gosset, W. S. ("Student") (1908). The probable error of a mean. *Biometrika* 6(1), 1–25.
+- Gray, R. M. and Neuhoff, D. L. (1998). Quantization. *IEEE Transactions on Information Theory* 44(6), 2325–2383. (Not
+  opened.)
 - Greenberger, D. M. and Yasin, A. (1988). Simultaneous wave and particle knowledge in a neutron interferometer.
   *Physics Letters A* 128, 391–394.
 - Haar, A. (1933). Der Massbegriff in der Theorie der kontinuierlichen Gruppen. *Annals of Mathematics* 34, 147–169.
@@ -4345,6 +4386,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Roy, W. (1785). An account of the measurement of a base on Hounslow-Heath. *Philosophical Transactions* 75, 385–480.
 - Sanov, I. N. (1957). On the probability of large deviations of random variables. *Matematicheskii Sbornik* 42(84),
   11–44.
+- Schrödinger, E. (1944). *What Is Life? The Physical Aspect of the Living Cell.* Cambridge: Cambridge University Press.
+  (Not opened.)
 - Secrest, N. J. et al. (2021). A test of the cosmological principle with quasars. *Astrophysical Journal Letters* 908,
   L51.
 - Serret, J.-A. (1848). Sur un théorème relatif aux nombres entiers. *Journal de Mathématiques Pures et Appliquées* 13,
@@ -4392,6 +4435,8 @@ order, the map from the records and the checklist of what must survive are in `p
   strict Einstein locality conditions. *Physical Review Letters* 81, 5039–5043.
 - Weyl, H. (1918). *Raum, Zeit, Materie*. Springer, Berlin. English translation by H. L. Brose, *Space–Time–Matter*,
   Methuen, London, 1922.
+- Widrow, B. (1956). A study of rough amplitude quantization by means of Nyquist sampling theory. *IRE Transactions on
+  Circuit Theory* 3(4), 266–276. (Not opened.)
 - Wigner, E. (1939). On unitary representations of the inhomogeneous Lorentz group. *Annals of Mathematics* 40(1),
   149–204.
 - Wilbraham, H. (1848). On a certain periodic function. *Cambridge and Dublin Mathematical Journal* 3, 198–201.
