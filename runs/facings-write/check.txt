@@ -34,4 +34,3 @@
    n= 3  one read 1.001 (t1 1.000)   totalled 0.820 (t2 0.816)
    n= 5  one read 0.998 (t1 1.000)   totalled 0.740 (t4 0.741)
    n=20  one read 1.001 (t1 1.000)   totalled 0.689 (t19 0.688)
-exit 0

@@ -3,8 +3,8 @@
 *Written 23 December 2026 (Claude), on Tom's "why facings are a write concern, any assembly of facings resolves to a
 single relation space", then, of the first of three checks, "a very new idea, let's sit with that. much human effort
 has been spent trying to disentangle that", and "Search it". An internal working document (R1203). It records the
-checks and one search. Nothing in it is ruled: the claim is not yet in *Reads and Writes*, and where this differs from
-the paper, the paper stands.*
+checks and one search. Ruled the same day as R1807 (Tom: "Add and record"), and written into *Reads and Writes* §2, §4
+and §11; where this differs from the paper, the paper stands.*
 
 ## The claim
 

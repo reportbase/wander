@@ -36,10 +36,10 @@ proposes a change with its check and its wording, and records it when Tom approv
 "Left for Tom" by itself. A finding from an evaluation goes to Tom the same way. When a claim changes, change its row
 here in the same pull request.
 
-Push what is new (R1806). For each claim the paper calls new (C0.3, C4.13, C5.19, C6.2, CL.1, and the small results of
-CL.3): search deeper for a prior statement, and a prior statement found is a finding, with its citation; ask what
-follows from the claim that the paper has not drawn; and ask where it could give a number of the series' own, which is
-what R1698 and R1805 ask for and none has yet given. Bring what is found to Tom as a proposed change.
+Push what is new (R1806). For each claim the paper calls new (C0.3, C2.17, C4.13, C5.19, C6.2, CL.1, and the small
+results of CL.3): search deeper for a prior statement, and a prior statement found is a finding, with its citation; ask
+what follows from the claim that the paper has not drawn; and ask where it could give a number of the series' own, which
+is what R1698 and R1805 ask for and none has yet given. Bring what is found to Tom as a proposed change.
 
 ## Kinds
 
@@ -140,6 +140,8 @@ C16 by section, then CL for the Closing.
 | C2.14 | With many facings totalled over every place across, the count shows (the middle at √3 for three): the shape held whole, which no read can tell. | exact | `runs/space-read/check.py` | none | R1764, R1772 | §2 "More facings: the shape held whole" |
 | C2.15 | n members packaged as relations of two, nested, make n − 1 relations however packaged, and nothing is lost. A package counted as one makes its members unalike, which nothing in relation space could say. | exact | `plans/closing-thumb.md` | none | R1762, R1763 | §2 "Packaging is a way of writing" |
 | C2.16 | A pair's median and K slots do not change with the number of members, n = 2 to 8, in directions; they do change with the others held as shares. | measured | MEM runs 1 and 2, `plans/mem-plan.md` | | R1732 | §2 "Measured (MEM)" |
+| C2.17 | Facings are the writes' concern: any assembly of facings, however many and however packaged, is one relation to a read, its K slots even and its J the same at every K. The count is a record's, told after at least n reads and only as finely as J allows; the packaging is in the record's key; a paint carries a trace only where its parts are not Gaussian. New as a framing on a thin search of its own; the arithmetic and the wall (factor rotation, ICA, Locatello et al. 2019) classical. | reading | `runs/facings-write/check.py`; `plans/facings-search.md` | thin | R1807, R1806 | §2 "One relation" |
+| C2.18 | One read is Student's t with one degree of freedom, the Cauchy, whatever the number of facings; home against every place across, totalled and taken √(n − 1) times, is the t with n − 1. | classical | `runs/facings-write/check.py` | | R1807 | §2 "One relation" |
 
 ### §3. The read
 
