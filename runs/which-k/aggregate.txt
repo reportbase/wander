@@ -1,0 +1,49 @@
+1. J against the lumping variance (pi/K)^2/12
+   series: J = pi^2/(12 K^2) - pi^4/(360 K^4) + ...   (sinc^2 x = 1 - x^2/3 + 2x^4/45 - ..., x = pi/2K)
+   K =     2   J = 1.894305e-01   (pi/K)^2/12 = 2.056168e-01   ratio 0.921280
+   K =     3   J = 8.810935e-02   (pi/K)^2/12 = 9.138523e-02   ratio 0.964153
+   K =     4   J = 5.035880e-02   (pi/K)^2/12 = 5.140419e-02   ratio 0.979663
+   K =     8   J = 1.278517e-02   (pi/K)^2/12 = 1.285105e-02   ratio 0.994874
+   K =    16   J = 3.208636e-03   (pi/K)^2/12 = 3.212762e-03   ratio 0.998716
+   K =    64   J = 2.007815e-04   (pi/K)^2/12 = 2.007976e-04   ratio 0.999920
+   K =   256   J = 1.254979e-05   (pi/K)^2/12 = 1.254985e-05   ratio 0.999995
+   K =  4096   J = 4.902285e-08   (pi/K)^2/12 = 4.902286e-08   ratio 1.000000
+
+2. m lumped parts composed: the aggregate's error variance against m (pi/K)^2/12
+   K =   4  m =   1   var / (m (pi/K)^2/12) = 1.001   as pairs 1.001
+   K =   4  m =   4   var / (m (pi/K)^2/12) = 1.003   as pairs 1.003
+   K =   4  m =  16   var / (m (pi/K)^2/12) = 0.766
+   K =   4  m =  64   var / (m (pi/K)^2/12) = 0.252
+   K =  16  m =   1   var / (m (pi/K)^2/12) = 1.010   as pairs 1.010
+   K =  16  m =   4   var / (m (pi/K)^2/12) = 1.003   as pairs 1.003
+   K =  16  m =  16   var / (m (pi/K)^2/12) = 1.007
+   K =  16  m =  64   var / (m (pi/K)^2/12) = 1.007
+   K =  64  m =   1   var / (m (pi/K)^2/12) = 0.998   as pairs 0.998
+   K =  64  m =   4   var / (m (pi/K)^2/12) = 1.006   as pairs 1.006
+   K =  64  m =  16   var / (m (pi/K)^2/12) = 0.999
+   K =  64  m =  64   var / (m (pi/K)^2/12) = 0.992
+   (K = 4 at m = 16 and 64: the error has spread over the whole half turn, its variance pi^2/12 at most)
+
+3. the aggregate in another slot than the true one (the aggregate read at the parts' K)
+   K =   8: m=1: 0.000  m=2: 0.490  m=4: 0.542  m=16: 0.693  m=64: 0.830
+   K =  64: m=1: 0.000  m=2: 0.497  m=4: 0.544  m=16: 0.695  m=64: 0.830
+   the aggregate read at K_agg = 8, its parts at K = 8 sqrt(m) (odd):
+     m =    1  parts' K =    9   wrong slot 0.223   m J0(parts) = 0.01015
+     m =    4  parts' K =   17   wrong slot 0.217   m J0(parts) = 0.01138
+     m =   16  parts' K =   33   wrong slot 0.221   m J0(parts) = 0.01208
+     m =   64  parts' K =   65   wrong slot 0.229   m J0(parts) = 0.01246
+     m =  256  parts' K =  129   wrong slot 0.216   m J0(parts) = 0.01265
+   the same with the parts' K held at 8 (not grown):
+     m =    1  parts' K =    8   wrong slot 0.000   m J0(parts) = 0.01285
+     m =    4  parts' K =    8   wrong slot 0.538   m J0(parts) = 0.05140
+     m =   16  parts' K =    8   wrong slot 0.694   m J0(parts) = 0.20562
+     m =   64  parts' K =    8   wrong slot 0.829   m J0(parts) = 0.82247
+     m =  256  parts' K =    8   wrong slot 0.870   m J0(parts) = 3.28987
+
+4. n J(K) as K grows with n
+   K = sqrt(pi e n / 2)  (entropy, R1659)      0.2046     0.1933     0.1933     0.1926     0.1926
+   K = pi sqrt(n)        (one sd apart)        0.0777     0.0842     0.0834     0.0834     0.0833
+   K = n^0.4                                   1.4097     2.5889     4.2952     7.6387    13.1594
+   K = log2 n                                  0.8057     3.2730    23.3412   210.2812  2154.2755
+   K = n                                       0.0513     0.0032     0.0002     0.0000     0.0000
+   columns n = (16, 256, 4096, 65536, 1048576); limits: pi/(6e) = 0.19262, 1/12 = 0.08333; J(2) = 1 - 8/pi^2 = 0.18943 (not the same number)
