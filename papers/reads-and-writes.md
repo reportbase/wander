@@ -1622,6 +1622,17 @@ of a counted as t of b, relating would be (s + u)/(1 − t²su), the share that 
 1/t and not a = b, and the sums a² + t²b² (checked in fractions). So 1/3 is the nexus less 1/2, 1/5 the nexus less
 2/3, and Machin's identity (§11) is the one prime share 2/3 cancelling (Størmer 1897).
 
+*A prime share is one relation.* A relation in lowest terms is two others composed, neither an exact point, exactly when
+a² + b², its 2s taken out, is not a prime (8,706 relations below 120, every divisor tried). So a prime share is one
+relation that is not two composed, and its prime is that relation held against its own mirror: (a, b) related to (b, a),
+the exchange (§5), lands on the horizon carrying a² + b² (R1775). 2 is the nexus, its own mirror. Each of 5, 13, 17, …
+comes from one relation, read the same from either end, 1/2 and 2 for 5, 2/3 and 3/2 for 13 (all 4,783 below 100,000).
+Each of 3, 7, 11, … comes from none (all 4,808), and is a length on home with no share. Which primes split is not the
+relation's but the arithmetic's, whether −1 is a square at p (below). All of it is classical: the norm, the Gaussian
+primes (Gauss 1832), and the shares' free group with one generator for each prime 4k + 1 (Eckert 1984, with the doubled
+angle; Tan 1996). The reading is the series', and was not found in four searches (`plans/prime-share.md`,
+`runs/prime-share/check.py`).
+
 *Euler's product for φ is the price list of passes.* The first pass at a prime p costs p − 1, each later pass at p
 costs p, a root of that degree, and passes at different primes multiply: at 2 the first pass is free and each later
 one a square root, which is the handover (found so for sixteen K to 30).
@@ -3749,6 +3760,8 @@ order, the map from the records and the checklist of what must survive are in `p
   Königlichen Preußischen Akademie der Wissenschaften zu Berlin* 48, 45–71.
 - Dirichlet, P. G. L. (1839). Recherches sur diverses applications de l'analyse infinitésimale à la théorie des
   nombres. *Journal für die reine und angewandte Mathematik* 19, 324–369.
+- Eckert, E. J. (1984). The group of primitive Pythagorean triangles. *Mathematics Magazine* 57(1), 22–27. (From
+  secondary descriptions; the paper not opened.)
 - Eisenstein, G. (1845). Applications de l'algèbre à l'arithmétique transcendante. *Journal für die reine und
   angewandte Mathematik* 29, 177–184.
 - Ellis, G. F. R. and Baldwin, J. E. (1984). On the expected anisotropy of radio source counts. *Monthly Notices of the
