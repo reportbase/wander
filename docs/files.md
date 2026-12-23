@@ -1,3 +1,5 @@
+*Sharing K (23 Dec 2026, Tom: "yes, work on sharing K").* `plans/sharing-k.md`, `runs/sharing-k/check.py` (about 17 s): how one K stands to a vantage's ring of reads. All of K in one read holds the whole; divided between two it loses up to 0.3234 bits; taken in turn, none. A passage in *Reads and Writes* §10; not ruled.
+
 *Why 2 is a square at 8k ± 1 (23 Dec 2026, Tom: "work on why 2 is a square at 8k ± 1"; "yes"; R1779).* `runs/prime-share/two.py` and `two.txt` (four parts, about 3 s, `python3 -I`): the nexus turned p times and its mirror added, in whole numbers; the eighth turn under the p-fold on p² places; 2 as the nexus twice over the horizon; Gauss's lemma by doubling. In `papers/reads-and-writes.md` §6a.
 
 *Why the nexus is the eighth turn (23 Dec 2026, Tom: "work on why the nexus is the eighth turn"; "yes"; R1778).* `runs/prime-share/nexus.py` and `nexus.txt` (four parts, under a second, `python3 -I`): the nexus's powers, its round on shares, half the stage's weight each side, 2 as the nexus twice turned back, and 2 a square at p = 8k ± 1. In `papers/reads-and-writes.md` §6a.

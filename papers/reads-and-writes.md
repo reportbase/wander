@@ -2206,9 +2206,24 @@ Together does not mean averaged. Averaged evenly round the ring the reads keep t
 up at home without end. Taken together they are the one density that gives every one of them. Two of them place a
 direction, the two thumbs crossed, above; it takes them all to give the weight.
 
-One vantage, then, has many reads at once in space, and in the plane it has two, one to each side of home (R1624). How
-one capacity K is shared among them is not ruled. **Checked** in symbols and with two million draws
-(`runs/space-read/check.py`).
+One vantage, then, has many reads at once in space, and in the plane it has two, one to each side of home (R1624).
+**Checked** in symbols and with two million draws (`runs/space-read/check.py`).
+
+*One K, and a ring of reads.* A vantage has one capacity, and K slots for each of endlessly many reads would be no
+finite capacity. One read uses all of K and has nothing over: its K slots, with the third share left free, are K
+wedges round the axis, each 1/K of the weight, and together they are every direction the wedge holds. K joined places,
+each the last one turned, go round one axis, so a ring of K is always one read's.
+
+K can be divided, K₁ slots toward b and K₁ toward c in one act, but then it is two rings, and they overlap, having
+home in common. Both shares are nearer than a thumb for a third of the weight, not a quarter, and what is held falls
+short of what is paid for by 0.0817 bits at 2 × 2, rising to (ln 8π − 3)/ln 2 = 0.3234. Taken in turn, a read an act
+with all of K, they lose nothing. The handover (§5) about one axis leaves the third share where it was and lays the
+kept slot evenly over the whole, so the next read, toward any place across, says nothing the last one said: log₂ K
+bits every act. Read always toward b, the acts never place a direction. Read toward b and c in turn they do, to about
+4° after 16 acts at K = 2 and 0.12° after 32, with no root needed, the parts held as squares.
+
+That one act is one read, and that a vantage's reads are taken in turn, is a reading and is not ruled. **Checked**
+(`runs/sharing-k/check.py`; `plans/sharing-k.md`).
 
 A screen of half-width slope 1.2 on a 16:9 window takes about 1.78 of the 2π in front, some 28% of directions and
 weight; no flat screen reaches the horizon (`sky-city.html`). An equal-area disc reads as a ball and gives the read a
@@ -3686,6 +3701,7 @@ Kant and Rovelli are echoes; Klein's programme is the form of the sort.
 - *What sets K for a thing* (R1659), *and what would set a tick* (§15; R1698). Until one of them is named, the cycle
   predicts nothing of its own.
 - *How one K is shared among a vantage's reads* (§10; R1772). In space one home has a ring of reads and one capacity.
+  Divided among them K loses up to 0.3234 bits, and taken in turn it loses none; that an act is one read is not ruled.
 - *What lies across a read*, and which laws of the world are not the same in a mirror (§5, §7; R1739, R1744, R1770,
   R1771, R1773). A read's orientation is made and changed by nothing in a cycle, and by itself is no fact; a pair's is
   given by the members outside it, and two reads' by a paint, or a law of paint, that is not the same in a mirror.
