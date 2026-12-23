@@ -4096,10 +4096,10 @@ order, the map from the records and the checklist of what must survive are in `p
   (Tokyo)* 20(10), 706–714.
 - Kargaev, P. and Zhigljavsky, A. (1997). Asymptotic distribution of the distance function to the Farey points.
   *Journal of Number Theory* 65, 130–149. (The title from memory.)
-- Kronecker, L. (1853). Über die algebraisch auflösbaren Gleichungen. *Monatsberichte der Königlich Preussischen
-  Akademie der Wissenschaften zu Berlin*, 365–374. (Not opened.)
 - Klein, F. (1871). Über die sogenannte Nicht-Euklidische Geometrie. *Mathematische Annalen* 4, 573–625.
 - Klein, F. (1872). *Vergleichende Betrachtungen über neuere geometrische Forschungen.* Erlangen.
+- Kronecker, L. (1853). Über die algebraisch auflösbaren Gleichungen. *Monatsberichte der Königlich Preussischen
+  Akademie der Wissenschaften zu Berlin*, 365–374. (Not opened.)
 - Lambert, J. H. (1772). *Anmerkungen und Zusätze zur Entwerfung der Land- und Himmelscharten.* In *Beyträge zum
   Gebrauche der Mathematik*, Theil III. Berlin.
 - Lagrange, J. L. (1770). Démonstration d'un théorème d'arithmétique. *Nouveaux Mémoires de l'Académie Royale des
