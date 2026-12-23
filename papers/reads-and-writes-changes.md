@@ -499,3 +499,5 @@ defines facing, home and the thumb where they are first used, gives a write its 
 keeps the world-of-cycles hypothesis apart (R1745), says the nexus is where the two worlds meet (R1765), and states
 the premises once. The Closing gains the open questions the later rulings left (R1698, R1741, R1750, R1764, R1771,
 R1772), and says which checks have plans and which do not. No number is changed.*
+*23 December 2026: R1778 recorded (Tom: "work on why the nexus is the eighth turn"; "yes"). §6a has "Why the nexus is
+the eighth turn" after "Why the quarter turn is the horizon".*

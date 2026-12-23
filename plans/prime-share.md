@@ -77,3 +77,20 @@ under a second.
 
 Classical (Gauss 1832; Dedekind 1871: the residue rings of Gaussian primes), not searched. The reading: the prime share
 is the horizon seen from its prime, its two ends the horizon's two senses (R1770), and the quarter turn a relation's.
+
+## Why the nexus is the eighth turn (R1778)
+
+23 December 2026. Tom: "work on why the nexus is the eighth turn"; "yes". `runs/prime-share/nexus.py`, under a second;
+exact but for part 3.
+
+1. Home related to the nexus: (1, 0), (1, 1), (0, 2), (−2, 2), (−4, 0), (−4, −4), (0, −8), (8, −8), (16, 0). No whole
+   relation squares to (0, 1). (1, 1)² related with (0, −1) is (2, 0); (1, 1) with (0, −1) is (1, −1).
+2. On shares s ↦ (s + 1)/(1 − s) runs 0, 1, ∞, −1, 0: the exact points are the nexus's round.
+3. The stage's weight below the nexus is 0.5; relating a share below the nexus by the nexus moves it on by 0.5 of the
+   weight, largest miss 2.2e-16 over 10,000 shares (floats).
+4. (1 + x)² = 2x at every prime 4k + 1 below 10⁵. 2 a square ⇔ p = 8k ± 1: 9,591 of 9,591 odd primes below 10⁵. A
+   turning of order 8 ⇔ 8 | p − 1: 2,261 of 2,261 below 20,000.
+
+Classical (the second supplement, Euler and Gauss 1801; 2 = −i(1 + i)²), not searched. The reading: the nexus as the
+stage's middle and as the eighth turn are one fact, and its length is the prime 2; the horizon answers to 4, the nexus
+to 8.

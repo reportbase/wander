@@ -1672,6 +1672,21 @@ primes below 200). On shares, which forget the sense, the horizon is only a half
 relation's. Classical: a Gaussian prime counted as nothing gives the ring of p places, an inert prime a whole ring of p²
 (Gauss 1832; Dedekind 1871); the reading is the series' (`plans/prime-share.md`, `runs/prime-share/horizon.py`).
 
+*Why the nexus is the eighth turn.* Because it halves the quarter turn from home to the horizon (R1778). Relating home
+with the nexus again and again gives (1, 0), (1, 1), (0, 2), (−2, 2), (−4, 0), … and (16, 0) at the eighth: twice it is
+the horizon. On shares, which forget the sense, it is a quarter of the round, 0, 1, ∞, −1 and home again, so the four
+exact points are its round. And it is the stage's middle: the stage runs the quarter turn from home to the horizon, half
+its weight lies below the nexus, and relating any share below the nexus by the nexus moves it on by half the weight
+exactly (10,000 shares, to rounding). Its price is a length. No relation in whole numbers is an eighth turn of length 1,
+which would need a = b = 1/√2, and the nexus's length is 2. So 2 is the nexus twice, turned back a quarter, and the
+nexus mirrored is the nexus turned back a quarter: that is why 2 comes from the nexus and reads the same from either end
+(above). At a prime 4k + 1 the nexus is 1 + x, and (1 + x)(1 + x) = 2x, the eighth turn at length 2 still (every such
+prime below 100,000). Its length comes out at p exactly when 2 is a square there, p = 8k ± 1 (all 9,591 odd primes below
+100,000), and a true eighth turn is there exactly when 8 divides p − 1 (all below 20,000): 17 has both, 7 the square
+only, 5 and 13 neither. So the horizon answers to 4 and the nexus to 8. Classical: 2 is a square at p = 8k ± 1 (Euler;
+Gauss 1801), 2 = −i(1 + i)², the one prime that ramifies, and the stage's weight is even in angle; the reading is the
+series' (`plans/prime-share.md`, `runs/prime-share/nexus.py`).
+
 *Euler's product for φ is the price list of passes.* The first pass at a prime p costs p − 1, each later pass at p
 costs p, a root of that degree, and passes at different primes multiply: at 2 the first pass is free and each later
 one a square root, which is the handover (found so for sixteen K to 30).

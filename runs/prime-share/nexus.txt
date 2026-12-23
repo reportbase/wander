@@ -1,0 +1,25 @@
+1. On the line the nexus is the eighth turn, at the price of a length:
+   home related to the nexus again and again: [(1, 0), (1, 1), (0, 2), (-2, 2), (-4, 0), (-4, -4), (0, -8), (8, -8), (16, 0)]
+   twice is the horizon at length 2, four times home turned round at 4, eight times home at 16
+   a whole-number relation that squares to the horizon at length 1: none (it would need a = b = 1/√2)
+   so the nexus is the eighth turn with length 2 (a² + b² = 2), and every relation of length 2, [(0, -2), (0, 2)] squares to the horizon either way round at 2
+   2 is the nexus twice, turned back a quarter: (2, 0) ; and the nexus mirrored is the nexus turned back a quarter: (1, -1) = (1, −1)
+
+2. On shares the sense is forgotten, so the nexus is a quarter of the shares' round, s -> (s + 1)/(1 − s):
+   from home: 0 -> 1 -> ∞ -> -1 -> 0 : the four exact points are its round, home, the nexus, the horizon, the
+   nexus mirrored
+
+3. The stage is the quarter turn from home to the horizon, and the nexus is its middle:
+   weight below the nexus: 0.500000000000000
+   relating any share below the nexus by the nexus moves it on by half the stage's weight: largest miss 2.2e-16
+
+4. At a prime the nexus is 1 + x, x the quarter turn, and (1 + x)·(1 + x) = 2x: the eighth turn at length 2.
+   Its length comes out at p exactly when 2 is a square there; a true eighth turn needs 8 | p − 1:
+   (1 + x)² = 2x at every prime 4k + 1 below 10^5: True
+   2 a square at p  ⇔  p = 8k ± 1: 9591 of 9591 odd primes below 10^5
+   a turning of order 8 at p  ⇔  p = 8k + 1: 2261 of 2261 odd primes below 20,000
+      7 = 8k − 1: 2 a square True, an eighth turn False
+     17 = 8k + 1: 2 a square True, an eighth turn True
+     41 = 8k + 1: 2 a square True, an eighth turn True
+      5 = 8k − 3: 2 a square False, an eighth turn False
+     13 = 8k − 3: 2 a square False, an eighth turn False
