@@ -177,3 +177,18 @@ about 40 s.
 Classical (roots of unity in quadratic fields: only Q(i) and Q(√−3) beyond ±1; the crystallographic restriction; Niven
 1956), not searched. The reading: four exact points because the thumb is the one the naming leaves alone; six would
 need a and b that cannot be named the other way round.
+
+## Why 3 is not counted the way 2 is (R1789)
+
+23 December 2026. Tom: "What next"; "Three and twelfth turn"; "Add and record". `runs/prime-share/three.py`, exact,
+under a second.
+
+1. 3 a square at p ⇔ (4 | p − 1) = (3 | p − 1) ⇔ p = 12k ± 1, all 9,590 primes 5 … 99,991: 12k + 1 (2,374) both
+   turns, 12k + 5 (2,409) quarter only, 12k + 7 (2,410) sixth only, 12k + 11 (2,397) neither.
+2. Relations (a, b), |a|, |b| ≤ 60: 480 have a real 12-fold, and all 480 a real 4-fold (axes and diagonals).
+3. In the ring of p² places a twelfth turn z, (z + 1/z)² = 3, kept by the p-fold ⇔ z^p ∈ {z, 1/z} ⇔ p = 12k ± 1,
+   all 1,227 primes 5 … 9,973. Reciprocity form (3/p) = (p/3)(−1)^((p−1)/2), no exception.
+4. The eighth turns count −1, 2 (8k ± 1) and −2 (8k + 1, 8k + 3), no exception; 3 and −3 need 12.
+
+Classical (Gauss 1801; Q(ζ₁₂) = Q(i, √−3) ∋ √3, not inside any Q(ζ_{2^k})), not searched. The reading: a limit of the
+line, which counts the horizon's half of 3 and not the sixth turn's.

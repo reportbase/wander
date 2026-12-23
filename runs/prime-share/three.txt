@@ -1,0 +1,26 @@
+1. 3 is a square at p exactly when p = 12k ± 1, and that is the horizon at p held against the sixth turn at p:
+   all 9590 primes 5 … 99,991: exceptions 0
+   p = 12k +  1:  2374 primes; quarter turn yes, sixth turn yes, 3 a square yes
+   p = 12k +  5:  2409 primes; quarter turn yes, sixth turn no , 3 a square no
+   p = 12k +  7:  2410 primes; quarter turn no , sixth turn yes, 3 a square no
+   p = 12k + 11:  2397 primes; quarter turn no , sixth turn no , 3 a square yes
+   So whether 3 is a square is two questions, and the line answers one: the quarter turn is the horizon (R1777);
+   the sixth turn is no relation's.
+
+2. On the line no relation is a sixth or a twelfth turn at any length: every relation (a, b) with |a|, |b| ≤ 60
+   whose 12-fold is real (lands on home or home turned round) is already real at the 4-fold, an eighth turn:
+   480 relations real at the 12-fold, 480 of them real at the 4-fold
+   (the 2-fold is real only for home and the horizon, the 4-fold also for the nexus: the eighth turns)
+
+3. At a prime both turns are there: the ring of p² places holds a twelfth turn z, and z + 1/z squares to 3;
+   the p-fold keeps z + 1/z exactly when it carries z to itself or back, p = 12k ± 1:
+   all 1227 primes 5 … 9,973: exceptions 0
+   For 2 the same step has a form on the line, the nexus turned p times (R1779); for 3 it has none, since no
+   relation is the twelfth turn. Reciprocity says the same: 3 at p is p at 3, turned by the horizon at p,
+   (3/p) = (p/3)·(−1)^((p−1)/2):
+   all 9590 primes 5 … 99,991: exceptions 0
+
+4. What the line counts. The line's exact turns are the eighth turns, and the squares they count at p are
+   −1, 2 and −2 (8 divides the count). For 2 and −2:
+   2 a square exactly at 8k ± 1, −2 exactly at 8k + 1, 8k + 3: exceptions 0 of 9590
+   3 and −3 need 12; of these only −1, the horizon, is in both counts.
