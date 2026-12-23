@@ -192,3 +192,21 @@ under a second.
 
 Classical (Gauss 1801; Q(ζ₁₂) = Q(i, √−3) ∋ √3, not inside any Q(ζ_{2^k})), not searched. The reading: a limit of the
 line, which counts the horizon's half of 3 and not the sixth turn's.
+
+## What a relation space needs to count each prime (R1790)
+
+23 December 2026. Tom: "could be the reverse, what relation space is needed to create the primes"; "relation space is
+a bit hand wavey, prime are well understood but lack and origin. maybe this is it."; "Add and record".
+`runs/prime-share/turns.py`, exact, about a second.
+
+1. g = Σ (a | q) z^a in Z[z]/(1 + z + … + z^(q−1)): g² = ±q (q* = (−1)^((q−1)/2) q) for q = 3, 5, 7, 11, 13.
+2. In F_p[z]/(z^q − 1), modulo the all-ones element: g^p = g ⇔ (q* | p) = 1 ⇔ (p | q) = 1, all 1,227 odd primes
+   p ≠ q below 10,000, for each q.
+3. Relations |a|, |b| ≤ 40: 320 with a real 4q-fold for q = 2, 3, 5, 7, 11, 13, the same 320 each time, all real at
+   the 4-fold (axes and diagonals).
+4. Least ring of p places holding a q-th turn (7, 11, 29, 23, 53); the edges' polynomial Im((1 + it)^q)/t has constant
+   term q and leading term ±1, so Π tan²(kπ/q) = q over k = 1 … (q − 1)/2.
+
+Classical (Gauss sums, Gauss 1811; Eisenstein 1845; Kronecker–Weber), not searched. The reading: the primes' quadratic
+laws come from the turns and the turns from relating; counted, not made. Only quadratic laws checked. "Origin" is
+Tom's word; the paper says "come from".

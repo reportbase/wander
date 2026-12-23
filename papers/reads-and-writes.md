@@ -1744,9 +1744,9 @@ edges are remainders, and K = 2 is free on the line and at every odd prime.
 (R1692); what is shown is the density's form where size is a prime's.
 
 **Why the prime shares are as they are.** The same arithmetic, one relation at a time: what a prime share is, which
-primes have one, the horizon and the nexus at a prime, the primes 2 and 3, why there are four exact points, and which
-thumbs give any. Each piece is classical and named where it is used; what the series adds is the reading (R1775 to
-R1779, R1781, R1782, R1785, R1787, R1789).
+primes have one, the horizon and the nexus at a prime, the primes 2 and 3, why there are four exact points, which thumbs
+give any, and what turns count each prime. Each piece is classical and named where it is used; what the series adds is
+the reading (R1775 to R1779, R1781, R1782, R1785, R1787, R1789, R1790).
 
 *A prime share is one relation.* A relation in lowest terms is two others composed, neither an exact point, exactly when
 a² + b², its 2s taken out, is not a prime (8,706 relations below 120, every divisor tried). So a prime share is one
@@ -1848,6 +1848,22 @@ turned p times, and for 3 has none. So 2 is counted by the line alone and 3 at t
 it the same way: 3 at p is p at 3, turned round by the horizon at p. 3 has no share itself (above), and nothing here
 makes it one. Classical: the first supplement and the law for 3 (Gauss 1801), √3 as the twelfth turn and its reverse.
 
+*What a relation space needs to count each prime.* That prime's turns (R1790). With z a q-th turn, add the turns z^a
+with + where a is a square at q and − where it is not: in whole numbers the sum squares to ±q, + for q = 4k + 1 (q = 3,
+5, 7, 11, 13), as z + 1/z for the eighth turn squares to 2 (above). At a prime p the p-fold sends z to z^p, and keeps
+the sum exactly when ±q is a square at p, exactly when p is a square at q, which is reciprocity (each of the five, all
+1,227 odd primes below 10,000). The line's whole relations hold the eighth turns only: of every relation with |a|, |b|
+up to 40, the 320 whose 8-, 12-, 20-, 28-, 44- or 52-fold is real are the same 320, already real at the 4-fold. So the
+line counts 2 and the horizon alone. The stage holds every prime's turns, as the edges of its slots, the shares the
+q-fold sends home, laid at the cost q − 1 (above); the polynomial they solve has q for its constant term, so q's
+positive edges multiply to √q, as in reciprocity read on the edges ("Five more", above). So the stage counts every
+prime, each at the price of laying its slots, and 2 alone is counted free, by a whole relation. The chain is relating,
+the K-folds, the edges of K slots, each prime's root as its turns summed or its edges multiplied, and reciprocity as the
+p-fold keeping it: the primes' quadratic laws come from the turns, and the turns from relating. It is how primes are
+counted, not made; a prime itself is a K-fold that does not factor. Only the quadratic laws were checked; that turns
+give every law of this commutative kind is Kronecker–Weber. Classical: Gauss's sums (Gauss 1811), Eisenstein's edges
+(Eisenstein 1845), Kronecker–Weber (Kronecker 1853; Weber 1886).
+
 *Why there are four exact points.* Because only the nexus is its own mirror up to a turn (R1785). An exact point is a
 share that relating by itself brings home. Of every share b/a in lowest terms with a and |b| up to 60, the horizon
 included (4,408), related by itself up to 60 times, four come home: home at once, the horizon after 2, the nexus either
@@ -1871,7 +1887,7 @@ that the naming leaves alone. Classical: only the Gaussian and the Eisenstein fi
 a rational turn has order 1, 2, 3, 4 or 6 (Niven 1956; the crystallographic restriction).
 
 The checks are in `runs/prime-share/` (`check.py`, `no-share.py`, `horizon.py`, `nexus.py`, `two-nexus.py`,
-`orientation-two.py`, `two.py`, `three.py`, `exact-points.py`, `thumbs.py`), and the searches and counts in
+`orientation-two.py`, `two.py`, `three.py`, `turns.py`, `exact-points.py`, `thumbs.py`), and the searches and counts in
 `plans/prime-share.md`. Only the first reading was searched for; the rest are readings of results the books have.
 
 ---
@@ -4032,6 +4048,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Gauss, C. F. (1801). *Disquisitiones Arithmeticae*, Section VII. Leipzig: Fleischer.
 - Gauss, C. F. (1808). Theorematis arithmetici demonstratio nova. *Commentationes Societatis Regiae Scientiarum
   Gottingensis* 16. (Not opened.)
+- Gauss, C. F. (1811). Summatio quarumdam serierum singularium. *Commentationes Societatis Regiae Scientiarum
+  Gottingensis Recentiores* 1. (Not opened.)
 - Gauss, C. F. (1828). Disquisitiones generales circa superficies curvas. *Commentationes Societatis Regiae Scientiarum
   Gottingensis Recentiores* 6, 99–146.
 - Gauss, C. F. (1832). Theoria residuorum biquadraticorum, commentatio secunda. *Commentationes Societatis Regiae
@@ -4078,6 +4096,8 @@ order, the map from the records and the checklist of what must survive are in `p
   (Tokyo)* 20(10), 706–714.
 - Kargaev, P. and Zhigljavsky, A. (1997). Asymptotic distribution of the distance function to the Farey points.
   *Journal of Number Theory* 65, 130–149. (The title from memory.)
+- Kronecker, L. (1853). Über die algebraisch auflösbaren Gleichungen. *Monatsberichte der Königlich Preussischen
+  Akademie der Wissenschaften zu Berlin*, 365–374. (Not opened.)
 - Klein, F. (1871). Über die sogenannte Nicht-Euklidische Geometrie. *Mathematische Annalen* 4, 573–625.
 - Klein, F. (1872). *Vergleichende Betrachtungen über neuere geometrische Forschungen.* Erlangen.
 - Lambert, J. H. (1772). *Anmerkungen und Zusätze zur Entwerfung der Land- und Himmelscharten.* In *Beyträge zum
@@ -4170,6 +4190,7 @@ order, the map from the records and the checklist of what must survive are in `p
 - Wallis, J. (1656). *Arithmetica infinitorum.* Oxford.
 - Wantzel, P. L. (1837). Recherches sur les moyens de reconnaître si un problème de géométrie peut se résoudre avec la
   règle et le compas. *Journal de Mathématiques Pures et Appliquées* 2, 366–372.
+- Weber, H. (1886). Theorie der Abel'schen Zahlkörper. *Acta Mathematica* 8, 193–263. (Not opened.)
 - Weihs, G., Jennewein, T., Simon, C., Weinfurter, H. and Zeilinger, A. (1998). Violation of Bell's inequality under
   strict Einstein locality conditions. *Physical Review Letters* 81, 5039–5043.
 - Weyl, H. (1918). *Raum, Zeit, Materie*. Springer, Berlin. English translation by H. L. Brose, *Space–Time–Matter*,

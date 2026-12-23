@@ -560,3 +560,6 @@ way 2 is" after "Why 2 is a square at 8k ± 1", and the group's heading and clos
 back, its writes kept elsewhere, exactly so where the round is the same at every size; or many meetings counted, if
 their gaps have a mean; and order alone tells whether things are even against each other. The open question on the
 tick points to it. Offered and not ruled (`plans/even-acts.md`).*
+*23 December 2026: R1790 recorded (Tom: "what relation space is needed to create the primes"; "Add and record"). §6a
+has "What a relation space needs to count each prime" after "Why 3 is not counted the way 2 is", and the group's
+heading and closing note name it.*
