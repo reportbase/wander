@@ -405,7 +405,7 @@ C16 by section, then CL for the Closing.
 | C16.4 | Where the vantages part is mapped by what each needs; "a different number for the same question" is empty. | limit | | | R1606, R1612 | §16 "The seams, by kind" |
 | C16.5 | No number the dual vantage gives for a question the read also answers has come out wrong; its flaws cost steps and declarations. | reading | | | R1625, R1766 | §16 "The dual vantage's flaws" |
 | C16.6 | The read wins only where the carried route declares what it cannot check, the sample is contaminated, or the arithmetic is the question; elsewhere the carried route matched or won. | measured | SPX; GCP; HMD; KNV; CCV; DSV; EXM; OCB | | | §16 "Where the read wins, measured, and only there" |
-| C16.7 | What sets K for a thing stays a reading (shot noise and a cavity's finesse reproduced; the routes parted on the measured cavity). | reading | KMS; FPK | | R1659, R1695 | §16 "What stays a reading" |
+| C16.7 | What sets K for a thing stays a reading (shot noise and a cavity's finesse reproduced; the routes parted on the measured cavity); where two routes agree they check consistency and give no number. | reading | KMS; FPK | | R1659, R1695, R1802 | §16 "What stays a reading" |
 | C16.8 | The reproductions show consistency with known physics, not work the dual vantage does not do; what would persuade has not been found. | limit | | | R918 | §16 "How much the reproductions persuade" |
 | C16.9 | Every claim of the cycle tested is an identity, a reproduction or a simple model bettered; the cycle predicts nothing of its own, and ACT's K ≈ 4.807·N is the classical account's too. | limit | `plans/stock-take-3-dec-2026.md` | | R1698, R1788 | §16 "The cycle's own claims" |
 

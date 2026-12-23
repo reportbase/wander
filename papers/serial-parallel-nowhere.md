@@ -13253,6 +13253,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   wordings, five small results, each with its pieces and its search. Only J (R1804) has had repeated searches; the chain
   (R1716) and the mechanism (R1756) one thin search each; the K and N separation (R1666) none of its own. The paper's
   "candidate for new" (R1716) and "new as an assembly" (R1666) are left for Tom against R1804's wording.
+- **Parts II and III read through** (23 Dec 2026; Tom: "Read Parts II and III"; no new rule). §7 to the Closing read
+  against the standing rules since R1804. Every quoted cross-reference resolves and every cited ruling has an SPN entry
+  but R1233. Three wordings brought to rulings already made: §16 "What counts" said the single vantage "is the π-free
+  geometry", now "reads the π-free part of geometry, a vantage and never the thing it holds" (R1642, R1694); §10 "The
+  relation creates the curve" put a triangle "inside one facing", now "inside the octant" (R1744); §16 "What stays a
+  reading" now adds that two routes agreeing check consistency and give no number (R1802). Left for Tom on the state
+  page: items 1 and 2 widened (§7's thumb; the Opening, §16 and the Closing on a K named before its data), and five new,
+  13 to 17 (§8's "the thumb places the read" against R1757; Tom's "stretch goal is new results" quoted in §16 against
+  R1698; the hypothesis's neighbours from memory and two "not found" with no depth; R1233 missing from SPN;
+  `runs/two/two_thumbs.py` with no saved output).
 - **Reads and Writes claims for Parts II and III** (23 Dec 2026; Tom: "Claims for Parts II and III"; no new R-number).
   `papers/reads-and-writes-claims.md` now covers the whole paper: 126 rows added, §7 to §16 and the Closing (C7.1 to
   C16.9, CL.1 to CL.5), 228 in all, each placed on a head the builder found. Part III's rows give each run's result in
