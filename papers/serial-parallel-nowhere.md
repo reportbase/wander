@@ -10384,6 +10384,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   are no record's to tell (R1705, R1675, R1709, R1698). Not ruled: whether the dual vantage, which declares the
   length (R1766), declares the bit, the place or the turn. The sorting not searched (`plans/untold.md`). Refines
   R1771, R1783, R1764, R1635. No new number (R1698).
+- **R1785** (23 Dec 2026; Tom: "What's next"; of the three Claude offered, "1"; then, of the wording Claude offered,
+  "Add and record"). The wording: "There are four exact points because an exact point is a share that relating by itself brings home, and a share comes home only if its relation is its own mirror up to a turn, which only the nexus is: so the shares that come home are made of the nexus and turns alone, home, the nexus, the horizon and the nexus mirrored, the eighth turns. The count is the thumb's: the facings fix the thumb at 1, and with it four; a thumb of √3 would give six, the sixth and twelfth turns. This is classical (Niven 1956; Gaussian factoring); the reading is the series'." Of 4,408 shares with a, |b| up to 60, only 0, ∞, ±1 come home under
+  relating by themselves; that is a² + b² ∈ {1, 2}; with t² = 2 two exact points, with t² = 3 six. Classical (Niven
+  1956), not searched. Refines R1781, R1778, R1761. No new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -13040,6 +13044,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1779 recorded** (23 Dec 2026): 2 is a square at 8k ± 1 because the line counts eight turns. In *Reads and Writes* §6a, `CLAUDE.md`, `plans/prime-share.md` and `runs/prime-share/two.py`.
 - **R1781 recorded** (23 Dec 2026): 2 comes from the nexus because at 2 turning round is nothing. In *Reads and Writes* §6a, `CLAUDE.md`, `plans/prime-share.md` and `runs/prime-share/two-nexus.py`.
 - **R1782 recorded** (23 Dec 2026): at 2 the orientation has nothing to hold. In *Reads and Writes* §5 and §6a, `CLAUDE.md`, `plans/prime-share.md` and `runs/prime-share/orientation-two.py`.
+- **R1785 recorded** (23 Dec 2026): there are four exact points because only the nexus is its own mirror up to a turn. In *Reads and Writes* §6a, `CLAUDE.md`, `plans/prime-share.md` and `runs/prime-share/exact-points.py`.
 - **Sharing K** (23 Dec 2026; Tom: "yes, work on sharing K"): `plans/sharing-k.md`, `runs/sharing-k/`. One read's K
   slots, the third share free, are K even wedges round the axis and hold the whole. K₁ × K₁ slots for two reads in
   one act lose 0.0817 bits at 2 × 2, tending to (ln 8π − 3)/ln 2 = 0.3234. One read an act with the handover between

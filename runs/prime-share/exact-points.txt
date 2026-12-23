@@ -1,0 +1,25 @@
+1. An exact point is a share that relating by itself brings home. Every share b/a in lowest terms with a, |b| up
+   to 60 (4408 of them, the horizon included), related by itself up to 60 times:
+   the shares that come home: {'∞': 2, '-1': 4, '0': 1, '1': 4}
+   (the count is the steps to home: home at once, the horizon after 2, the nexus either way round after 4)
+
+2. Why: a share comes home only if its relation and its mirror are the same up to a turn, and the nexus is the
+   one relation whose mirror is a turn of itself (R1781). So a share that comes home is built of the nexus and turns
+   alone, and its length a² + b² is 1 or 2. Over the same shares:
+   comes home  ⇔  a² + b² is 1 or 2: True
+   every other share has a prime 4k + 1 in its length, a relation whose mirror is no turn of it: True
+
+3. Relating by a non-exact share never comes home: its powers and its mirror's differ by more than a turn.
+   For 1/2, 2/3, 1/3, 3/4, 5/12: the first 60 powers of (a, b), each against ± its mirror's and the two turns:
+     1/2: equal up to a turn 0 times
+     2/3: equal up to a turn 0 times
+     1/3: equal up to a turn 0 times
+     3/4: equal up to a turn 0 times
+     5/12: equal up to a turn 0 times
+
+4. The count is the thumb's. With a thumb t, relating is (s + u)/(1 − t²su); the facings fix t at 1 (R1761) and
+   with it four exact points. With t² = 3 the shares that come home are six, and the share 1 is a sixth turn:
+   t² = 1:  {'∞': 2, '-1': 4, '0': 1, '1': 4}
+   t² = 2:  {'∞': 2, '0': 1}
+   t² = 3:  {'∞': 2, '-1': 3, '0': 1, '1': 3, '-1/3': 6, '1/3': 6}
+   on shares the steps are halved turns: 4 steps is the eighth turn of a relation, 3 steps the sixth
