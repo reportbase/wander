@@ -49,7 +49,7 @@ own acts and rulings give, and nothing here shows there are no more.
 **What it comes to.** Everything a record never tells is of the whole. How things stand to each other, more reads
 tell, as finely as their slots go, so long as they are reads of the same things (R1771). This is Leibniz's side
 (R1771), now with a count. It also says what a declaration has to supply: seven numbers and a bit. The dual vantage
-declares one, the length (R1766). Whether it declares the bit is not ruled (R1771), nor is the place or the turn.
+declares one, the length (R1766). The bit, the place and the turn it only names (R1786).
 
 **A caution on the script.** Its acts run on the line through home both ways and keep near or far, not the side, so
 turning only the axis over changes none of its records (part 2). In the wedge, where no share is negative, there is no

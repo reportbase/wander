@@ -1,7 +1,7 @@
 # What the dual vantage declares
 
 *Working note, 23 December 2026 (Tom: "Work it out"). Exact mathematics and scenes made by hand, no data. The wording
-at the end is offered and not ruled. Script and output: `runs/eight/`.*
+at the end is ruled, R1786. Script and output: `runs/eight/`.*
 
 **The question.** No record tells seven numbers and a bit: where the whole stands, which way it is turned, how large
 it is, and which of a mirror's two it is (R1784). The dual vantage declares the length (R1766). Does it declare the
@@ -49,6 +49,7 @@ shown here; the three laws, chosen to have a length, a hand or neither.
 **Classical.** The symmetries of the laws; Galileo 1638 for size; choosing a frame from inside the data (fixing the
 gauge, Triggs et al. 2000). The reading was not searched for.
 
-**The wording offered.** "Of the seven numbers and the bit that no record tells, the dual vantage declares one, the
-length. The place, the turn and the bit it only names, from a vantage already in the record, and a name cannot be
-wrong. A declared length can be, because the world has lengths of its own to set against it."
+**The wording, ruled as R1786** (Tom: "Record the ruling"). "Of the seven numbers and the bit that no record tells,
+the dual vantage declares one, the length. The place, the turn and the bit it only names, from a vantage already in
+the record, and a name cannot be wrong. A declared length can be, because the world has lengths of its own to set
+against it."

@@ -537,3 +537,5 @@ their own, "Why the prime shares are as they are", after "The same density at a 
 are five again and the passages' pointers run upward. R1777 no longer repeats that the nexus is the eighth turn, and
 R1778 no longer repeats R1781 on the nexus's mirror. Each passage keeps its classical sources; the run files and
 searches are named once, at the group's end. No number is changed.*
+*23 December 2026: R1786 recorded (Tom: "Record the ruling"). §6's "Declared and named" states it as ruled, and the
+open question no longer asks what the dual vantage declares.*
