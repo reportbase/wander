@@ -19,8 +19,12 @@ evaluate and iterate on it."; 23 December 2026).
 - **To iterate on it**, begin with `papers/reads-and-writes-state.md`, then `papers/reads-and-writes-map.md`, and read
   the paper by section, never whole. Tom rules on wording. A change is proposed with its check and recorded once Tom
   approves it.
+- **To push it**, take each claim called new (the claims page gives its kind and its search): search deeper for a prior
+  statement, which is a finding if found; ask what follows from it; and ask where it could give a number of the series'
+  own (R1806).
 - **Its words.** Its terms are its own, defined where they first appear (§1 to §3). "Classical" marks what is not the
-  series'. "The reading is the series'" marks what is. "Not found" always says how hard it was looked for.
+  series'. "The reading is the series'" marks what is. "Not found" always says how hard it was looked for, and "new"
+  says what kind of new and on what search (R1806).
 
 ---
 
@@ -93,10 +97,12 @@ classical takes the Cauchy as the law of a record (§2; R1699).
 
 The derivation has two premises. One is that relations compose by recombining a and b linearly, or the conditions from
 which that follows (§2; R1741, R1742). The other is that the composition reaches every way of standing, the two ends
-included. The Cauchy is the weight that composition leaves unchanged (§2; R1686). That no facing is preferred is put
-in as well, partly true by definition, and it sets the thumb at 1 (§2; R1761). Neither the assembly nor the derivation
-was found stated, on a thin search. A result is called new only when its prediction was written first and a search did
-not find it; none is claimed in Part I.
+included. The Cauchy is the weight that composition leaves unchanged (§2; R1686). That no facing is preferred is put in
+as well, partly true by definition, and it sets the thumb at 1 (§2; R1761). Neither the assembly nor the derivation was
+found stated, on a thin search, so both are new as such, on that search. Something is called new with its kind and its
+search named: a framing, an assembly, a derivation or a small result is new when it was not found on the search named; a
+number is new only when its prediction was written first and met, and none is claimed. Each "new" is a claim to test and
+to push further (R1806).
 
 **Where it stands.** Where a claim was checked, the run is named; where it is a reading, it is called one (R1530). Every
 claim of the cycle checked so far is an identity of its construction, a reproduction, or a simple model that a
@@ -1006,8 +1012,8 @@ those whose K grows at least as √n, the √n of counting by parts (R1659), and
 more slowly does not hold. This is Schrödinger's √n law (1944), the laws of n cooperating parts true only to about 1/√n,
 said of a read. It assumes the parts are composed as lumped values with their errors independent, which is physics'
 question; reads taken one inside another lose nothing (R1795). That 0.193 lies near J(2) = 0.189 is not taken as
-anything. The pieces are classical (Schrödinger 1944; Bennett 1948; Widrow 1956; Gray and Neuhoff 1998); the assembly
-was not found in repeated searches; the reading is the series', and there is no new number (R1698).
+anything. The pieces are classical (Schrödinger 1944; Bennett 1948; Widrow 1956; Gray and Neuhoff 1998); the assembly is
+new, not found in repeated searches (R1806); the reading is the series', and there is no new number (R1698).
 
 **Things aggregate; how is not known.** Writes put together are larger things: their faces may cancel, as in a pull
 whose parts sum to no single direction (Part III), or give one collective face. How they aggregate is physics and
@@ -1470,9 +1476,9 @@ from the half-plane, its parameter the point it began at (McCullagh 1996), besid
 fractions in the same plane (Series 1985); the circle's loops as the whole numbers (Poincaré 1895); and the carry, the
 classical name for the crossing written (Isaksen 2002). Each of these takes the circle, or the plane it lies in, as
 given; the chain builds the ring up from the capacity. Where classical does build a circle, it builds it from the whole
-numbers already had (as the Z-torsors, Bezem, Buchholtz, Grayson and Shulman 2021; as the completion of the finite
-rings at a prime, Prüfer's group); it was not found building it before them (R1717). It is a candidate for new as an
-assembly and a derivation, and not as a number (R1698).
+numbers already had (as the Z-torsors, Bezem, Buchholtz, Grayson and Shulman 2021; as the completion of the finite rings
+at a prime, Prüfer's group); it was not found building it before them (R1717). It is new as an assembly and a
+derivation, on a thin search, and not as a number (R1698, R1806).
 
 **The cycle closed, with no ledger.** Run on a page (`browse-cycle.html`), the cycle needs nothing beside the read and
 the write:
@@ -1687,10 +1693,10 @@ dual vantage is the **N relation space**: the whole, counted or declared (B = A,
 the mean, scale, places and mass, at a cost that grows with N or is paid once as a declaration (R1658). How many
 facings there are is its too (§2; R1764, R1769). The read is the K relation space, the record of writes N.
 
-The two names are for what each vantage has. The relation space itself is one and the same under both, totalling π/2,
-an equal-weight slot holding π/2K of it (R1728). The contrast is "fixed from K alone, no total" against "needs the
-whole", never small against large. The separation is what is new in the series as an assembly, resting on searches
-already made, and it is a framing, not a new number (R1666).
+The two names are for what each vantage has. The relation space itself is one and the same under both, totalling π/2, an
+equal-weight slot holding π/2K of it (R1728). The contrast is "fixed from K alone, no total" against "needs the whole",
+never small against large. The separation is new as an assembly and a framing, on the searches made for neighbouring
+claims and none of its own; it gives no number (R1666, R1806).
 
 **B = A and B*.** B = A is declared in every case where amounts are wanted; what is inferred is B*, b's true size. How
 far the true sizes stand from the declared one, B*/A, is the amounts', the paint's, as amounts are what move a thumb
@@ -4068,11 +4074,11 @@ the shape held whole in how many facings there are and by the read in K, and the
 configuration (§2; R1732, R1769).
 
 Then comes a chain from one premise, the single vantage (§5; R1716, R1719). Its finite capacity closes into a ring by
-the join, from inside, with no total and no N (R1704, R1711). The ring rolled along a row gives the arithmetic of
-whole numbers (§6a), and K equal shares of it, repeated, give the Cauchy. The order is the reverse of the classical
-one, which takes the circle as given or builds it from the whole numbers already had (R1717). The chain is not from
-nothing, and §5 names what it puts in (R1741, R1742). Every piece is classical; as an assembly and a derivation it is
-a candidate for new, on a thin search.
+the join, from inside, with no total and no N (R1704, R1711). The ring rolled along a row gives the arithmetic of whole
+numbers (§6a), and K equal shares of it, repeated, give the Cauchy. The order is the reverse of the classical one, which
+takes the circle as given or builds it from the whole numbers already had (R1717). The chain is not from nothing, and §5
+names what it puts in (R1741, R1742). Every piece is classical; as an assembly and a derivation it is new, on a thin
+search (R1806).
 
 The read has a mechanism besides (§5a; R1756): any a and b that something acts on alike, tied so that a + b = 1, a
 thumb driven by which way they tip to where they are level, and the ring of K counted in it, with no size known. The
