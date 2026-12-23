@@ -1,0 +1,79 @@
+# Written levels: a proposal held (R1809, not ruled)
+
+*Written 23 December 2026 (Claude), on Tom's "what if every relation space needs a reader that writes it.  every read is
+throttled to a k so that j is not distorted more than allowed by the aggregation."; "let's sit on this and try to get
+clear on the logic chain.  lots of moving parts."; and, of the wording below, "yes, keep it beside R1809". An internal
+working document (R1203). Nothing here is ruled, and the paper does not carry it; where it differs from *Reads and
+Writes*, the paper stands. Tom asked that the word "judge" not be used (23 Dec 2026), so it is not used here.*
+
+## R1809 as offered and held
+
+> "Every relation space is a read's, and every read leaves a write: so every level of a thing is read and written, and
+> each read is throttled to a K that keeps the level above it holding. K is then handed down from the whole to its
+> smallest parts: each level needs about 1.16√m times the K above it, and the bottom about √N times the top. Each
+> written level adds its own J, so a thing written in more levels needs finer reads at the bottom than the same parts
+> written as one, and the J the whole allows is shared among its levels, not given to each. That reads sit at the least
+> K that holds is a premise of economy, physics' and not the stage's; how small J must be is the comparer's criterion."
+
+## The logic chain
+
+| # | Step | Rests on |
+|---|---|---|
+| 1 | A read holds the relation space in K even slots and misses J(K) of the whole. | ruled, exact (R1804) |
+| 2 | A read leaves a write, the slot kept; a relation taken at its slot's middle is that write. | ruled (R1645, R1664) |
+| 3 | Written parts composed carry m·J. | exact, with the parts' errors independent (physics') |
+| 4 | So a whole holds its slot only if its parts are read about √m finer. | measured; "holds" by a criterion |
+| 5 | Every level of a thing is read and written: a thing is a nest of written levels. | put in (Tom's) |
+| 6 | Each read is throttled to the least K that keeps the level above holding. | put in: an economy |
+| 7 | K is handed down: about 1.16√m times the K above, a level. | measured |
+| 8 | The bottom needs about √N times the top's K, and more for each written level. | measured |
+| 9 | Each level throttled to its own limit, the whole holds less often (0.20 to 0.32). | measured |
+
+The moving parts, not settled: which way K flows (the whole setting its parts' K, or the parts' K limiting the whole,
+one inequality read two ways); what makes a level (what counts as one, R1763, R1671); where the top K comes from
+(physics', R1801); "least", an economy put in (no K is preferred, R1803); and the parts' errors independent (R1804).
+
+The scratch run (seed 11, 20,000 wholes, a whole at K = 8, a fifth missed allowed), K at the parts for the whole to
+hold: 64 parts written once 75; as 8 · 8, 114; as 4³, 156; as 2⁶, 332. With 256 parts: 150, 232, 430. Each level to
+its own limit, from the bottom: 4³ gives 104, 44, 19, and the whole misses 0.30. `nested-levels.html` shows it (its
+own draws: 107, 45, 19 and 0.29).
+
+## Refinements since, held with it
+
+**The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous
+transition right there."; "yes, 1 would logically be the whole."). J falls from the whole's K toward 0 in the limit
+with no jump: every step is smaller than the last, about π²/(6K³), so the transition is graded, a ladder whose rungs
+close up only at the limit. The whole, one thing, is the most discrete level; read into its parts level by level, the
+count grows from 1 and J falls. The 1 is a count, not a K: the whole is still read with K of 2 or more (R1803), its K
+physics' (R1801). The whole's J is shared among its parts: the count at a level times its J is 0.0128, 0.0091, 0.0065,
+0.0046 down the 4³ chain (K 8, 19, 45, 107), falling about 1.4 a level, 1.16² the written level's cost; written once,
+64 × J(73) = 0.0099. There is no absolute top: every part is a whole to its own read (R1764).
+
+**A ladder of relation spaces** (Tom: "could this be reframed as a relation space itself"). Not itself one. Held
+against missed, sinc²(π/2K) + J = 1, makes a chord: held equals missed at K = 1.129, between the one and the first read,
+so every read of K 2 or more holds more than it misses, and held over missed, about 12K²/π², grows with the count at a
+level (77, 110, 154, 218 a part down the 4³ chain). But the two are pools of one conserved weight, buckets by R1689, at
+most a made relation space, the read the third thing (R1752); and the levels compose by multiplying, scaling, flat in a
+logarithm (R1688), not by the turn (R1686), so not a relation space by R1692. One against its parts is: each step down
+is a read, a whole as home and its parts across, counted as one (R1764). So the descent is a ladder of relation spaces
+joined by multiplying, the chain of them the record's (R1607). It is not R1795's nested reads, which zoom into one
+thing and lose nothing; this puts many written things together, and that adds J at each level.
+
+**J is the write's, and K the level of discreteness** (Tom: "only a write would know the distortion of it's read.";
+"so k is the level of discreteness."; of the wording offered, "yes, keep it beside R1809"; "don't use word judge"):
+
+> "J is the write's: a read holds the whole in K slots, and what it misses inside them becomes a distortion only when a
+> slot is kept, at the write. So K is the level of discreteness, each level of a thing its own K. Whether a write at K
+> held is told only against something finer, and what shows it is the whole going on holding."
+
+In every run so far (R1804's, R1808's, the demo's) the error enters at the write and nowhere else. A write has only
+what it kept, the true relation being what it lost, so whether it held is told against something finer (R1804); in the
+demo only the exact values tell it. If ruled, §4's "J, the read's distortion" would be said as the distortion a write
+at K carries, the read setting how large it can be.
+
+## If ruled
+
+§4 beside "J in an aggregate" and "J and the count of facings"; the scratch run saved as a check in
+`runs/facings-write/`; a claim row or two; the state page's limits. The pieces are classical (quantization noise adds
+through a chain, as in word-length choice for fixed-point filters; Widrow 1956); the assembly not searched; no new
+number (R1698).

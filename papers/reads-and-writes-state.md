@@ -108,6 +108,11 @@ Marked "not ruled" in the paper:
 Smaller:
 8. Sheppard's correction, cited for the variance only: its year, 1897 or 1898, is to be checked (R1804).
 9. The Closing's open questions still say "corner" in one item ("Is the thing read put on the corner?").
+
+Held, not ruled:
+10. R1809, written levels: every level of a thing read and written, each read throttled to the least K that holds the
+   level above, K handed down; with it, the whole as the one and the most discrete, the descent a ladder of relation
+   spaces, and "J is the write's, K the level of discreteness" (`plans/written-levels.md`, `nested-levels.html`).
 10. Whether to rewrite the prose itself in a terser form for an AI reader is Tom's; the change that addressed the paper
     to an AI reader kept the prose, and the claims page now covers every part.
 
