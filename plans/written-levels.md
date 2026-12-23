@@ -71,6 +71,20 @@ what it kept, the true relation being what it lost, so whether it held is told a
 demo only the exact values tell it. If ruled, §4's "J, the read's distortion" would be said as the distortion a write
 at K carries, the read setting how large it can be.
 
+**A floor and no ceiling; the sweet spot the thing's** (Tom: "can something be to discrete or to continuous, is there a
+natural sweet spot"; "add it to the held notes"). Relation space has none. Each doubling of K, one bit, cuts J to the
+same share of itself: J(2K)/J(K) is 0.266 at 2, 0.254 at 4, 0.251 at 8, 0.250 from 16 on to 4096, so every bit takes
+three quarters of what is left (R1804) and a trade-off with one ratio at every scale has no knee (R1803: any K works,
+none preferred). Too discrete is real and is a floor: below it the whole's written parts carry m·J and land in another
+slot of the level above, the bound about √n finer than the whole (R1804) and more for each written level, the
+aggregate's and not the stage's. Too continuous costs nothing in relation space: above the floor a finer read holds more
+than the whole needs, too much only where K costs something (bits an act, R1780; a record that grows; time), and that
+cost is physics'. So the sweet spot is the thing's, the least K that keeps the whole holding, and there is one only
+where a whole that must hold (a criterion) and a cost of K (an economy) are both put in, step 6 of the chain, which is
+why which K stays the thing's (R1796). The model adds a question: written levels never save anything in it, each making
+the bottom need more K, so if things are built in levels, something else pays for the levels (each level holding as one
+thing by itself, parts used again); the chain raises this and does not answer it.
+
 ## If ruled
 
 §4 beside "J in an aggregate" and "J and the count of facings"; the scratch run saved as a check in
