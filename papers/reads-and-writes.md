@@ -1607,11 +1607,11 @@ swapped is the paint: the relation space is the same in each (R1728).
 
 ## 6a. Whole numbers in the same terms
 
-What a whole number, a fraction and a prime are in the terms of §2, §3 and §5. It stands last in Part I because it
-uses the join, and a reader can pass over it to Part II. How a ring rolled along a row gives divisibility and the
-primes is §5's ("What the rings write", "The tie"); here the whole numbers come from the composition of shares. The
-section takes what the composition forces of K, ten classical results said in these terms, and the density where size
-is taken at a prime.
+What a whole number, a fraction and a prime are in the terms of §2, §3 and §5. It stands last in Part I because it uses
+the join, and a reader can pass over it to Part II. How a ring rolled along a row gives divisibility and the primes is
+§5's ("What the rings write", "The tie"); here the whole numbers come from the composition of shares. The section takes
+what the composition forces of K, ten classical results said in these terms, the density where size is taken at a prime,
+and why the prime shares are as they are.
 
 **What the composition forces of K.** Which K a read is laid in is not forced (§3). That a throttle is a whole number
 is forced, and by the same two premises as the density and the pair (§2). A map of the relation space to itself that
@@ -1647,111 +1647,6 @@ for each prime that is a sum of two squares: 1/2 for 5, 2/3 for 13, 1/4 for 17, 
 1"): with one of a counted as t of b, relating would be (s + u)/(1 − t²su), the share that composes with itself to the
 horizon s = 1/t and not a = b, and the sums a² + t²b² (checked in fractions). So 1/3 is the nexus less 1/2, 1/5 the
 nexus less 2/3, and Machin's identity (§11) is the one prime share 2/3 cancelling (Størmer 1897).
-
-*A prime share is one relation.* A relation in lowest terms is two others composed, neither an exact point, exactly when
-a² + b², its 2s taken out, is not a prime (8,706 relations below 120, every divisor tried). So a prime share is one
-relation that is not two composed, and its prime is that relation held against its own mirror: (a, b) related to (b, a),
-the exchange (§5), lands on the horizon carrying a² + b² (R1775). 2 is the nexus, its own mirror. Each of 5, 13, 17, …
-comes from one relation, read the same from either end, 1/2 and 2 for 5, 2/3 and 3/2 for 13 (all 4,783 below 100,000).
-Each of 3, 7, 11, … comes from none (all 4,808), and is a length on home with no share. Which primes split is not the
-relation's but the arithmetic's, whether −1 is a square at p (below). All of it is classical: the norm, the Gaussian
-primes (Gauss 1832), and the shares' free group with one generator for each prime 4k + 1 (Eckert 1984, with the doubled
-angle; Tan 1996). The reading is the series', and was not found in four searches (`plans/prime-share.md`,
-`runs/prime-share/check.py`).
-
-*Why 3, 7, 11 have no share.* Their ring of turnings holds no quarter turn (R1776). On the line, relating by the horizon
-is a quarter turn: twice, it turns home round. At p a quarter turn is a turning x with x·x = −1, and the p − 1 turnings
-run in one cycle ("A prime is a K", below). Every odd prime has the half turn, −1, but a cycle of p − 1 steps quarters
-only when 4 divides p − 1; for 3, 7, 11, 19, 23, p − 1 is twice an odd number, and the cycle halves but does not
-quarter. A prime has a share exactly when it has a quarter turn (all 9,591 odd primes below 100,000). Where it does, the
-prime share taken at its own prime is the quarter turn: 1/2 is 3 at 5, and 3·3 = −1 there; 2/3 is 5 at 13, and 5·5 = −1
-there. Read from the other end it is the quarter turn the other way round, so the two shares of a prime are the two
-senses of one turn (R1770). Back again, the quarter turn alone gives the share, by Euclid on (p, x) stopped below √p
-(all 4,783 primes 4k + 1 below 100,000). Relating at p leaves two shares in place at 4k + 1, the quarter turns, and none
-at 4k + 3, which is why the total there is proper (below). One expression does both jobs: 1 + s² is the denominator of
-the stage's weight (§2), and its zeros at p are the quarter turns, so where p splits the weight has two places it is not
-finite, and where p does not split it is finite everywhere (classical: the norm a² + b² is a²(1 + s²); a reading, not a
-result). A thumb t changes none of it: some a² + t² is a multiple of p for the same primes. Classical: Euler's
-criterion, Gauss's primitive roots (1801), the share from √−1 (Serret 1848; Hermite 1848; Brillhart 1972); the reading
-is the series' (`plans/prime-share.md`, `runs/prime-share/no-share.py`).
-
-*Why the quarter turn is the horizon.* Because relating has no other (R1777). Relating home with the horizon again and
-again gives (1, 0), (0, 1), (−1, 0), (0, −1) and home; the nexus is the eighth turn, the nexus with itself the horizon
-at length 2. Relating multiplies a² + b², so a turn that changes no length has a² + b² = 1, and of the four such
-relations only the horizon, either way round, squares to home turned round. It keeps the sense; the exchange is the
-horizon with b turned round, and reverses it (§5). A prime's ring is relating with that prime's relation counted as
-nothing: c + di goes to c + d·x at p, x = b/a, keeping every product and sum, and the horizon is carried along and lands
-on the prime share, the quarter turn there (3 at 5, 5 at 13, 13 at 17; all 609 primes 4k + 1 below 10,000). Counted at
-the mirror (a, −b), it lands on −x, the quarter turn the other way round. At 3, 7, 11 no relation short of p counts as
-nothing, so there is no such ring of p places and the horizon lands only on the ring of p² places, which stays whole,
-every relation but nothing having an inverse; at 4k + 1 that ring breaks, the relation and its mirror both nothing (all
-primes below 200). On shares, which forget the sense, the horizon is only a half turn, s to −1/s; the quarter turn is a
-relation's. Classical: a Gaussian prime counted as nothing gives the ring of p places, an inert prime a whole ring of p²
-(Gauss 1832; Dedekind 1871); the reading is the series' (`plans/prime-share.md`, `runs/prime-share/horizon.py`).
-
-*Why the nexus is the eighth turn.* Because it halves the quarter turn from home to the horizon (R1778). Relating home
-with the nexus again and again gives (1, 0), (1, 1), (0, 2), (−2, 2), (−4, 0), … and (16, 0) at the eighth: twice it is
-the horizon. On shares, which forget the sense, it is a quarter of the round, 0, 1, ∞, −1 and home again, so the four
-exact points are its round. And it is the stage's middle: the stage runs the quarter turn from home to the horizon, half
-its weight lies below the nexus, and relating any share below the nexus by the nexus moves it on by half the weight
-exactly (10,000 shares, to rounding). Its price is a length. No relation in whole numbers is an eighth turn of length 1,
-which would need a = b = 1/√2, and the nexus's length is 2. So 2 is the nexus twice, turned back a quarter, and the
-nexus mirrored is the nexus turned back a quarter: that is why 2 comes from the nexus and reads the same from either end
-(above). At a prime 4k + 1 the nexus is 1 + x, and (1 + x)(1 + x) = 2x, the eighth turn at length 2 still (every such
-prime below 100,000). Its length comes out at p exactly when 2 is a square there, p = 8k ± 1 (all 9,591 odd primes below
-100,000), and a true eighth turn is there exactly when 8 divides p − 1 (all below 20,000): 17 has both, 7 the square
-only, 5 and 13 neither. So the horizon answers to 4 and the nexus to 8. Classical: 2 is a square at p = 8k ± 1 (Euler;
-Gauss 1801), 2 = −i(1 + i)², the one prime that ramifies, and the stage's weight is even in angle; the reading is the
-series' (`plans/prime-share.md`, `runs/prime-share/nexus.py`).
-
-*Why 2 is a square at 8k ± 1.* Because the line counts eight turns (R1779). The nexus's length, √2, is the eighth turn
-and the eighth turn back added together. Turn the nexus p times and add its mirror turned p times: in whole numbers the
-result is +2^((p+1)/2), the length kept, when p = 8k ± 1, and −2^((p+1)/2), the length turned round, when p = 8k ± 3
-(every odd p below 2,000, prime or not). At a prime the p-fold keeps exactly the values of the ring of p places (Fermat,
-above). The ring of p² places always holds an eighth turn z, and z + 1/z squares to 2; the p-fold keeps z + 1/z exactly
-when it carries z to itself or back, p = 8k ± 1, the line's own count. So 2 is a square at p exactly then (all 1,228 odd
-primes below 10,000). Where the horizon is at p, it is one step shorter: 2 is the nexus twice over the horizon, (1 +
-x)²/x, a square exactly when the quarter turn halves into an eighth turn, p = 8k + 1 (all 4,783 primes 4k + 1 below
-100,000). Doubling counts it too: double each of 1 … (p − 1)/2 at p, and the number carried past the middle is even
-exactly when 2 is a square (Gauss's lemma; all 9,591 odd primes below 100,000). Classical: the second supplement (Gauss
-1801, art. 112–116), Gauss's lemma (Gauss 1808), and √2 as the eighth turn and its reverse under the p-fold; the reading
-is the series' (`plans/prime-share.md`, `runs/prime-share/two.py`).
-
-*Why 2 comes from the nexus.* Because at 2 turning round is nothing (R1781). There −1 = 1, so every relation is its own
-mirror, and the quarter turn's two senses meet. Where the horizon lands at a prime is a zero of 1 + s² (above): two at
-5, 13, 17, none at 3, 7, 11, and at 2 one, counted twice, s = 1, the nexus, since 1 + s² is (1 + s)² there. So both
-senses land together, on the nexus, and 2 reads the same from either end where 5 does not. Counted as nothing at 2, c +
-di goes to c + d, keeping every product and sum: the nexus and its mirror go to 0, and the horizon to 1, home, the
-quarter turn no turn since the half turn is none. On the line the nexus is the one relation that is its own mirror up to
-a turn, (1, −1) being (1, 1) turned back a quarter, so 2 is one relation twice: of the 610 primes below 10,000 that come
-from a relation, 2 alone has its mirror a turn of itself. And 2 enters a length in lowest terms once at most: the nexus
-divides (a, b) exactly when a and b are both odd, exactly when a² + b² is even, and a² + b² is never a multiple of 4
-(all 54,635 such relations with a, b below 300). At 2 the four exact points are three, 0, 1 and ∞, the nexus mirrored
-the nexus itself. Classical: 2 is the one prime that ramifies, 2 = −i(1 + i)²; the reading is the series'
-(`plans/prime-share.md`, `runs/prime-share/two-nexus.py`).
-
-*Why the orientation has nothing to hold at 2.* Because it is a sign, same or opposite, and at 2 the two signs are one,
-−1 = 1 (R1782). The exchange turns the sense round and relating keeps it (§5). At every odd prime below 200 the exchange
-is no relating, so turn and mirror stay two classes and the orientation survives as turn against mirror, positivity
-meaning nothing at a prime. At 2 the exchange is the horizon's quarter turn, (0, 1): every mirror is a turn, all six
-invertible 2 × 2 tables there have determinant 1, and on the shares at 2, 0, 1 and ∞, the exchange s to 1/s and the
-horizon s to −1/s are one map. A ring of places has a reversal that is a turn only when it has 1 or 2 places (every ring
-up to 200), so a ring of 2 places run backward is the same ring run on. This is the prime 2, not K = 2: a read with two
-slots has home marked, below the nexus or above, and the reverse read moves every share but the nexus to the other slot,
-so it still holds its orientation. Classical: in characteristic 2 a determinant's sign is trivial and a reflection is a
-rotation; the reading is the series' (`plans/prime-share.md`, `runs/prime-share/orientation-two.py`).
-
-*Why there are four exact points.* Because only the nexus is its own mirror up to a turn (R1785). An exact point is a
-share that relating by itself brings home. Of every share b/a in lowest terms with a and |b| up to 60, the horizon
-included (4,408), related by itself up to 60 times, four come home: home at once, the horizon after 2, the nexus either
-way round after 4. A share comes home exactly when its length a² + b² is 1 or 2. Every other share has a prime 4k + 1 in
-its length, a relation whose mirror is another relation and no turn of it (above), so its powers never line up with its
-mirror's: for 1/2, 2/3, 1/3, 3/4 and 5/12, none of the first 60 does. So the shares that come home are made of the nexus
-and turns alone, the eighth turns. The count is the thumb's. With a thumb t, relating is (s + u)/(1 − t²su) (above): at
-t² = 2 only home and the horizon come home; at t² = 3 six do, ±1 and ±1/3 with them, the share 1 a sixth turn of a
-relation after 3 steps. The facings fix the thumb at 1 (§2, "Its thumb is 1"), and with it four. Classical: the only
-rational tangents of rational parts of a turn are 0 and ±1 (Niven 1956), here by Gaussian factoring; the reading is the
-series' (`plans/prime-share.md`, `runs/prime-share/exact-points.py`).
 
 *Euler's product for φ is the price list of passes.* The first pass at a prime p costs p − 1, each later pass at p
 costs p, a root of that degree, and passes at different primes multiply: at 2 the first pass is free and each later
@@ -1853,6 +1748,112 @@ edges are remainders, and K = 2 is free on the line and at every odd prime.
 *What it stands on.* The account at a prime was checked for the odd primes below 200, by exact count
 (`plans/stage-at-a-prime.md`). Every piece is classical. No relation space and nothing read is shown at a prime
 (R1692); what is shown is the density's form where size is a prime's.
+
+**Why the prime shares are as they are.** The same arithmetic, one relation at a time: what a prime share is, which
+primes have one, the horizon and the nexus at a prime, the prime 2, and why there are four exact points. Each piece is
+classical and named where it is used; what the series adds is the reading (R1775 to R1779, R1781, R1782, R1785).
+
+*A prime share is one relation.* A relation in lowest terms is two others composed, neither an exact point, exactly when
+a² + b², its 2s taken out, is not a prime (8,706 relations below 120, every divisor tried). So a prime share is one
+relation that is not two composed, and its prime is that relation held against its own mirror: (a, b) related to (b, a),
+the exchange (§5), lands on the horizon carrying a² + b² (R1775). 2 is the nexus, its own mirror. Each of 5, 13, 17, …
+comes from one relation, read the same from either end, 1/2 and 2 for 5, 2/3 and 3/2 for 13 (all 4,783 below 100,000).
+Each of 3, 7, 11, … comes from none (all 4,808), and is a length on home with no share. Which primes split is not the
+relation's but the arithmetic's, whether −1 is a square at p (above). All of it is classical: the norm, the Gaussian
+primes (Gauss 1832), and the shares' free group with one generator for each prime 4k + 1 (Eckert 1984, with the doubled
+angle; Tan 1996). The reading was not found in four searches.
+
+*Why 3, 7, 11 have no share.* Their ring of turnings holds no quarter turn (R1776). On the line, relating by the horizon
+is a quarter turn: twice, it turns home round. At p a quarter turn is a turning x with x·x = −1, and the p − 1 turnings
+run in one cycle ("A prime is a K", above). Every odd prime has the half turn, −1, but a cycle of p − 1 steps quarters
+only when 4 divides p − 1; for 3, 7, 11, 19, 23, p − 1 is twice an odd number, and the cycle halves but does not
+quarter. A prime has a share exactly when it has a quarter turn (all 9,591 odd primes below 100,000). Where it does, the
+prime share taken at its own prime is the quarter turn: 1/2 is 3 at 5, and 3·3 = −1 there; 2/3 is 5 at 13, and 5·5 = −1
+there. Read from the other end it is the quarter turn the other way round, so the two shares of a prime are the two
+senses of one turn (R1770). Back again, the quarter turn alone gives the share, by Euclid on (p, x) stopped below √p
+(all 4,783 primes 4k + 1 below 100,000). The two shares relating leaves in place at 4k + 1 ("Where it is", above) are
+the quarter turns; at 4k + 3 there are none, and the total is proper. One expression does both jobs: 1 + s² is the
+denominator of the stage's weight (§2, and at a prime, above), and its zeros at p are the quarter turns, so where p
+splits the weight has two places it is not finite, and where p does not split it is finite everywhere (classical: the
+norm a² + b² is a²(1 + s²); a reading, not a result). A thumb t changes none of it: some a² + t² is a multiple of p for
+the same primes. Classical: Euler's criterion, Gauss's primitive roots (1801), the share from √−1 (Serret 1848; Hermite
+1848; Brillhart 1972).
+
+*Why the quarter turn is the horizon.* Because relating has no other (R1777). Relating home with the horizon again and
+again gives (1, 0), (0, 1), (−1, 0), (0, −1) and home. Relating multiplies a² + b², so a turn that changes no length has
+a² + b² = 1, and of the four such relations only the horizon, either way round, squares to home turned round. It keeps
+the sense; the exchange is the horizon with b turned round, and reverses it (§5). A prime's ring is relating with that
+prime's relation counted as nothing: c + di goes to c + d·x at p, x = b/a, keeping every product and sum, and the
+horizon is carried along and lands on the prime share, the quarter turn there (3 at 5, 5 at 13, 13 at 17; all 609 primes
+4k + 1 below 10,000). Counted at the mirror (a, −b), it lands on −x, the quarter turn the other way round. At 3, 7, 11
+no relation short of p counts as nothing, so there is no such ring of p places and the horizon lands only on the ring of
+p² places, which stays whole, every relation but nothing having an inverse; at 4k + 1 that ring breaks, the relation and
+its mirror both nothing (all primes below 200). On shares, which forget the sense, the horizon is only a half turn, s to
+−1/s; the quarter turn is a relation's. Classical: a Gaussian prime counted as nothing gives the ring of p places, an
+inert prime a whole ring of p² (Gauss 1832; Dedekind 1871).
+
+*Why the nexus is the eighth turn.* Because it halves the quarter turn from home to the horizon (R1778). Relating home
+with the nexus again and again gives (1, 0), (1, 1), (0, 2), (−2, 2), (−4, 0), … and (16, 0) at the eighth: twice it is
+the horizon. On shares, which forget the sense, it is a quarter of the round, 0, 1, ∞, −1 and home again, so the four
+exact points are its round. And it is the stage's middle: the stage runs the quarter turn from home to the horizon, half
+its weight lies below the nexus, and relating any share below the nexus by the nexus moves it on by half the weight
+exactly (10,000 shares, to rounding). Its price is a length. No relation in whole numbers is an eighth turn of length 1,
+which would need a = b = 1/√2, and the nexus's length is 2. So 2 is the nexus twice, turned back a quarter ("Why 2 comes
+from the nexus", below). At a prime 4k + 1 the nexus is 1 + x, and (1 + x)(1 + x) = 2x, the eighth turn at length 2
+still (every such prime below 100,000). Its length comes out at p exactly when 2 is a square there, p = 8k ± 1 (all
+9,591 odd primes below 100,000), and a true eighth turn is there exactly when 8 divides p − 1 (all below 20,000): 17 has
+both, 7 the square only, 5 and 13 neither. So the horizon answers to 4 and the nexus to 8. Classical: 2 is a square at p
+= 8k ± 1 (Euler; Gauss 1801), 2 = −i(1 + i)², the one prime that ramifies, and the stage's weight is even in angle.
+
+*Why 2 comes from the nexus.* Because at 2 turning round is nothing (R1781). There −1 = 1, so every relation is its own
+mirror, and the quarter turn's two senses meet. Where the horizon lands at a prime is a zero of 1 + s² (above): two at
+5, 13, 17, none at 3, 7, 11, and at 2 one, counted twice, s = 1, the nexus, since 1 + s² is (1 + s)² there. So both
+senses land together, on the nexus, and 2 reads the same from either end where 5 does not. Counted as nothing at 2, c +
+di goes to c + d, keeping every product and sum: the nexus and its mirror go to 0, and the horizon to 1, home, the
+quarter turn no turn since the half turn is none. On the line the nexus is the one relation that is its own mirror up to
+a turn, (1, −1) being (1, 1) turned back a quarter, so 2 is one relation twice: of the 610 primes below 10,000 that come
+from a relation, 2 alone has its mirror a turn of itself. And 2 enters a length in lowest terms once at most: the nexus
+divides (a, b) exactly when a and b are both odd, exactly when a² + b² is even, and a² + b² is never a multiple of 4
+(all 54,635 such relations with a, b below 300). At 2 the four exact points are three, 0, 1 and ∞, the nexus mirrored
+the nexus itself. Classical: 2 is the one prime that ramifies, 2 = −i(1 + i)².
+
+*Why the orientation has nothing to hold at 2.* Because it is a sign, same or opposite, and at 2 the two signs are one,
+−1 = 1 (R1782). The exchange turns the sense round and relating keeps it (§5). At every odd prime below 200 the exchange
+is no relating, so turn and mirror stay two classes and the orientation survives as turn against mirror, positivity
+meaning nothing at a prime. At 2 the exchange is the horizon's quarter turn, (0, 1): every mirror is a turn, all six
+invertible 2 × 2 tables there have determinant 1, and on the shares at 2, 0, 1 and ∞, the exchange s to 1/s and the
+horizon s to −1/s are one map. A ring of places has a reversal that is a turn only when it has 1 or 2 places (every ring
+up to 200), so a ring of 2 places run backward is the same ring run on. This is the prime 2, not K = 2: a read with two
+slots has home marked, below the nexus or above, and the reverse read moves every share but the nexus to the other slot,
+so it still holds its orientation. Classical: in characteristic 2 a determinant's sign is trivial and a reflection is a
+rotation.
+
+*Why 2 is a square at 8k ± 1.* Because the line counts eight turns (R1779). The nexus's length, √2, is the eighth turn
+and the eighth turn back added together. Turn the nexus p times and add its mirror turned p times: in whole numbers the
+result is +2^((p+1)/2), the length kept, when p = 8k ± 1, and −2^((p+1)/2), the length turned round, when p = 8k ± 3
+(every odd p below 2,000, prime or not). At a prime the p-fold keeps exactly the values of the ring of p places (Fermat,
+above). The ring of p² places always holds an eighth turn z, and z + 1/z squares to 2; the p-fold keeps z + 1/z exactly
+when it carries z to itself or back, p = 8k ± 1, the line's own count. So 2 is a square at p exactly then (all 1,228 odd
+primes below 10,000). Where the horizon is at p, it is one step shorter: 2 is the nexus twice over the horizon, (1 +
+x)²/x, a square exactly when the quarter turn halves into an eighth turn, p = 8k + 1 (all 4,783 primes 4k + 1 below
+100,000). Doubling counts it too: double each of 1 … (p − 1)/2 at p, and the number carried past the middle is even
+exactly when 2 is a square (Gauss's lemma; all 9,591 odd primes below 100,000). Classical: the second supplement (Gauss
+1801, art. 112–116), Gauss's lemma (Gauss 1808), and √2 as the eighth turn and its reverse under the p-fold.
+
+*Why there are four exact points.* Because only the nexus is its own mirror up to a turn (R1785). An exact point is a
+share that relating by itself brings home. Of every share b/a in lowest terms with a and |b| up to 60, the horizon
+included (4,408), related by itself up to 60 times, four come home: home at once, the horizon after 2, the nexus either
+way round after 4. A share comes home exactly when its length a² + b² is 1 or 2. Every other share has a prime 4k + 1 in
+its length, a relation whose mirror is another relation and no turn of it (above), so its powers never line up with its
+mirror's: for 1/2, 2/3, 1/3, 3/4 and 5/12, none of the first 60 does. So the shares that come home are made of the nexus
+and turns alone, the eighth turns. The count is the thumb's. With a thumb t, relating is (s + u)/(1 − t²su) (above): at
+t² = 2 only home and the horizon come home; at t² = 3 six do, ±1 and ±1/3 with them, the share 1 a sixth turn of a
+relation after 3 steps. The facings fix the thumb at 1 (§2, "Its thumb is 1"), and with it four. Classical: the only
+rational tangents of rational parts of a turn are 0 and ±1 (Niven 1956), here by Gaussian factoring.
+
+The checks are in `runs/prime-share/` (`check.py`, `no-share.py`, `horizon.py`, `nexus.py`, `two-nexus.py`,
+`orientation-two.py`, `two.py`, `exact-points.py`), and the searches and counts in `plans/prime-share.md`. Only the
+first reading was searched for; the rest are readings of results the books have.
 
 ---
 
