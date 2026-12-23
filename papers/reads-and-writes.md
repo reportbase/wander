@@ -1865,8 +1865,8 @@ edges are remainders, and K = 2 is free on the line and at every odd prime.
 
 **Why the prime shares are as they are.** The same arithmetic, one relation at a time: what a prime share is, which
 primes have one, the horizon and the nexus at a prime, the primes 2 and 3, why there are four exact points, which thumbs
-give any, and what turns count each prime. Each piece is classical and named where it is used; what the series adds is
-the reading (R1775 to R1779, R1781, R1782, R1785, R1787, R1789, R1790).
+give any, what turns count each prime, and which laws past the quadratic a ring tells. Each piece is classical and named
+where it is used; what the series adds is the reading (R1775 to R1779, R1781, R1782, R1785, R1787, R1789, R1790, R1799).
 
 *A prime share is one relation.* A relation in lowest terms is two others composed, neither an exact point, exactly when
 a² + b², its 2s taken out, is not a prime (8,706 relations below 120, every divisor tried). So a prime share is one
@@ -1981,9 +1981,27 @@ positive edges multiply to √q, as in reciprocity read on the edges ("Five more
 prime, each at the price of laying its slots, and 2 alone is counted free, by a whole relation. The chain is relating,
 the K-folds, the edges of K slots, each prime's root as its turns summed or its edges multiplied, and reciprocity as the
 p-fold keeping it: the primes' quadratic laws come from the turns, and the turns from relating. It is how primes are
-counted, not made; a prime itself is a K-fold that does not factor. Only the quadratic laws were checked; that turns
-give every law of this commutative kind is Kronecker–Weber. Classical: Gauss's sums (Gauss 1811), Eisenstein's edges
-(Eisenstein 1845), Kronecker–Weber (Kronecker 1853; Weber 1886).
+counted, not made; a prime itself is a K-fold that does not factor. Past the quadratic the turns still count every law
+that commutes, and no more (below, R1799). Classical: Gauss's sums (Gauss 1811), Eisenstein's edges (Eisenstein 1845),
+Kronecker–Weber (Kronecker 1853; Weber 1886).
+
+*Past the quadratic* (R1799). The turns still count every law that commutes. Sum a prime q's turns in k groups rather
+than two, by which k-th powers at q the exponents are (Gauss's periods): the sums solve a polynomial in whole numbers,
+and at p the p-fold keeps each sum exactly when p is a k-th power at q, so the polynomial splits there exactly then
+(cubes at 7 to 43, fourth powers at 5 to 41, fifth powers at 11 to 41, every prime below 20,000 but one or two at which
+a root repeats). Such a law is told by a prime's place on one ring, its remainder, and every law a ring tells is one of
+these, which is Kronecker–Weber: a cubic whose discriminant is a square splits by the remainder at 7, 9, 13 or 19, and
+one whose discriminant is not by none of the rings up to 400. A law that does not commute is told by no ring. x³ − 2
+splits at p exactly when p is a length a² + 27b² (all 4,784 primes 3k + 1 below 100,000; at 3k + 2 never), and 7, 13 and
+31 stand at one place on the ring of three, only 31 = 2² + 27 a length. A thumb's lengths, p = a² + nb², are a ring's
+law exactly at Euler's idoneal n, 11 the first that is not (n to 100, on the ring of 4n places); that p divides some a²
++ n is a ring's law at every n (R1776), and the thumb's square class does not decide it, 3 and 12 told and 27 not
+(R1787). So what a relation space needs to count the laws that commute is the turns, as for the quadratic (above); the
+rest ask how a prime is a length, counted, and that is the Langlands program, open classically. That the three-party
+relations do not commute (§3, R1792) is another matter and not this one. Classical: the periods (Gauss 1801),
+Kronecker–Weber (Kronecker 1853; Weber 1886), the density of each law (Chebotarev 1926), the idoneal numbers and x³ − 2
+(Euler; Gauss; both in Cox 1989), the program (Langlands 1970); the reading is the series'
+(`runs/prime-share/beyond.py`).
 
 *Why there are four exact points.* Because only the nexus is its own mirror up to a turn (R1785). An exact point is a
 share that relating by itself brings home. Of every share b/a in lowest terms with a and |b| up to 60, the horizon
@@ -4128,6 +4146,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Carter, F. W., Khaire, T., Novosad, V. and Chang, C. L. (2016). scraps: an open-source Python-based analysis package
   for analyzing and plotting superconducting resonator data. *IEEE Transactions on Applied Superconductivity*. Data:
   Zenodo 10.5281/zenodo.61575.
+- Chebotarev, N. (1926). Die Bestimmung der Dichtigkeit einer Menge von Primzahlen, welche zu einer gegebenen
+  Substitutionsklasse gehören. *Mathematische Annalen* 95, 191–228. (Not opened.)
 - Chyzak, F. and Nielsen, F. (2019). A closed-form formula for the Kullback–Leibler divergence between Cauchy
   distributions. arXiv:1905.10965.
 - Clark, J. S., Silman, M., Kern, R., Macklin, E. and HilleRisLambers, J. (1999). Seed dispersal near and far:
@@ -4142,6 +4162,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Conway, J. H. and Smith, D. A. (2003). *On Quaternions and Octonions.* Natick, MA: A K Peters. (Not opened; the
   count of seven orders from memory, confirmed by the check.)
 - Cover, T. M. and Thomas, J. A. (2006). *Elements of Information Theory*, 2nd ed. Wiley.
+- Cox, D. A. (1989). *Primes of the Form x² + ny²: Fermat, Class Field Theory, and Complex Multiplication.* New York:
+  Wiley. (Not opened; cited for Euler's idoneal numbers and Gauss's law for x³ − 2.)
 - Coxeter, H. S. M. (1946). Integral Cayley numbers. *Duke Mathematical Journal* 13, 561–578. (Not opened.)
 - Crofton, M. W. (1868). On the theory of local probability. *Philosophical Transactions of the Royal Society* 158,
   181–199.
@@ -4238,6 +4260,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Lagrange, J. L. (1770). Démonstration d'un théorème d'arithmétique. *Nouveaux Mémoires de l'Académie Royale des
   Sciences et Belles-Lettres de Berlin*, année 1770 (printed 1772), 123–133.
 - Laguerre, E. (1853). Note sur la théorie des foyers. *Nouvelles annales de mathématiques* 12, 57–66.
+- Langlands, R. P. (1970). Problems in the theory of automorphic forms. In *Lectures in Modern Analysis and Applications
+  III*, Lecture Notes in Mathematics 170, 18–61. Berlin: Springer. (Not opened.)
 - Lee, D. N. (1976). A theory of visual control of braking based on information about time-to-collision. *Perception*
   5, 437–459.
 - Legendre, A.-M. (1798). *Essai sur la théorie des nombres.* Paris: Duprat, an VI (1797–98).

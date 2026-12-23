@@ -10469,6 +10469,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   and slots alike for a relation and its negative; the crossings giving the relation back; the directions alike for q
   and −q; the sign lifted from the directions in steps under a half turn. Classical, not searched. Refines R1794,
   R1704, R1735, R1797. No new number (R1698).
+- **R1799** (23 Dec 2026; Tom: "Laws past quadratic", of the open questions on the map; then, of the wording Claude
+  offered, "Add and record"). The wording: "Past the quadratic the turns still count every law that commutes: a prime
+  q's turns summed in k groups rather than two, the p-fold keeping each sum exactly when p is a k-th power at q. Such a
+  law is told by a prime's place on one ring, its remainder, and every law a ring tells is one of these
+  (Kronecker–Weber). A law that does not commute is told by no ring: x³ − 2 splits at p exactly when p is a length a² +
+  27b², and primes at one place on every ring part on it. A thumb's lengths are a ring's law exactly at Euler's idoneal
+  numbers; that p divides some a² + n is a ring's law always. So what a relation space needs to count the commuting laws
+  is the turns; the rest ask how a prime is a length, and that is the Langlands program, open classically. This is
+  classical (Gauss 1801, 1811; Euler; Kronecker 1853; Weber 1886; Chebotarev 1926; Cox 1989); the reading is the
+  series'." Exact (`runs/prime-share/beyond.py`, about 4 s): Gauss's periods splitting by k-th powers; cubics told by a
+  ring exactly where the discriminant is a square; a thumb's lengths a ring's law exactly at Euler's idoneal numbers to
+  100; x³ − 2 split exactly at a² + 27b² below 100,000. Classical, not searched. Refines R1790, R1776, R1787. No new
+  number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -13141,6 +13154,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1797 recorded** (23 Dec 2026): at three parties every prime splits, each odd prime p in p + 1 ways, one for each share at p; a split prime is a turn of the directions over p; a length factors one way once the order of its primes is chosen. In *Reads and Writes* §3, `CLAUDE.md`, `plans/pair-three-parties.md`, `plans/prime-guidepost.md` and `runs/pair-three-parties/primes.py`.
 - **R1798 recorded** (23 Dec 2026): the sign no read sees is the record's: on the line two crossings of the join, at three parties told by a record of the directions in steps under a half turn, and never by where a relation is. In *Reads and Writes* §3 and §5, `CLAUDE.md`, `plans/unseen-sign.md`, `plans/prime-guidepost.md` and `runs/unseen-sign/check.py`.
 - **R1795 to R1798 reread** (23 Dec 2026; Tom: "Read it through"): the four new passages and their pointers read in place. R1795 and R1796 point to §5's "What crosses the join" for the slot as crossings instead of restating it; R1795 ties its order-free split to "A browse of K" above it and its member count to §2; Part I's pointer drops a repeated n − 1; R1794 points on to R1798 for the sign; R1797 names §6a for R1795. No number changed; no new rule.
+- **R1799 recorded** (23 Dec 2026): past the quadratic the turns count every law that commutes, each told by a prime's remainder on one ring; a law that does not commute, x³ − 2's, is told by no ring and asks how a prime is a length, a² + 27b²; a thumb's lengths are a ring's law exactly at Euler's idoneal numbers. CLAUDE.md, `plans/prime-share.md`, `plans/prime-guidepost.md` (open question 3 answered), *Reads and Writes* §6a, `docs/files.md`, the changes file.
 - **Sharing K** (23 Dec 2026; Tom: "yes, work on sharing K"): `plans/sharing-k.md`, `runs/sharing-k/`. One read's K
   slots, the third share free, are K even wedges round the axis and hold the whole. K₁ × K₁ slots for two reads in
   one act lose 0.0817 bits at 2 × 2, tending to (ln 8π − 3)/ln 2 = 0.3234. One read an act with the handover between

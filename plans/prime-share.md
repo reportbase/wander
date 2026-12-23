@@ -233,3 +233,23 @@ Classical (the Chinese remainder theorem, Gauss 1801; φ multiplicative), not se
 add, so the primes say nothing of them; reads one inside another multiply, and the primes split them, in no order only
 over parts that share no factor. "In no order" is across acts (R1780). The in-order route is the cycle's own (§5).
 Not checked: whether a read's prime-power parts mean anything a record could use, beyond telling the slot.
+
+## Past the quadratic (R1799)
+
+23 December 2026. Tom: "Laws past quadratic" (open question 3 on `plans/prime-guidepost.md`); "Add and record".
+`runs/prime-share/beyond.py`, exact, about 4 seconds.
+
+1. Gauss's periods, the q-th turns summed over the k cosets of the k-th powers, multiplied out exactly in Z[z]: the
+   polynomial splits at p exactly when p is a k-th power at q, k = 3 (q = 7 … 43), 4 (5 … 41), 5 (11 … 41), every
+   prime below 20,000 except the one or two where the polynomial repeats a root (set aside and named).
+2. The least ring on which p's place decides a cubic's split: 7, 9, 13, 19 for the four with square discriminant;
+   none up to 400 for x³ − 2, x³ − x − 1, x³ − 3, x³ + x + 1.
+3. p = a² + nb² told on the ring of 4n places exactly for Euler's idoneal n (to 100); 11 the first not. The square
+   classes of 1 and 3 hold both kinds. p | a² + n is a ring's law for every n.
+4. x³ − 2 splits at p ⇔ p = a² + 27b², all 4,784 primes 3k + 1 below 100,000; never at 3k + 2.
+
+Classical (Gauss; Kronecker–Weber; Chebotarev 1926; Euler's idoneal numbers and Gauss's law for x³ − 2, both through
+Cox 1989), not searched. The reading: the turns count the laws that commute, each a prime's place on one ring; the
+rest ask how a prime is a length, the Langlands program, open classically. Kept out: the three-party relations' not
+commuting (R1792), another sense; 27's square class (R1787), which decides nothing here. Not checked: any law past
+the cubic that does not commute, or the counted lengths' generating series.
