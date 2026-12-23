@@ -13265,6 +13265,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   aggregate", §5, §6 "K and N relation spaces", the Closing's "What is ours"; claims page (the "Searched" note, "Push
   what is new", rows C0.3, C4.13, C5.19, C6.2, CL.1); the state page (Left for Tom item 4 settled and removed, the rest
   renumbered); `docs/files.md`, the changes file.
+- **Any assembly of facings is one relation to a read: checks and a search** (23 Dec 2026; Tom: "why facings are a write
+  concern, any assembly of facings resolves to a single relation space"; of the first check, "a very new idea, let's sit
+  with that. much human effort has been spent trying to disentangle that"; "Search it"; `plans/facings-search.md`,
+  `runs/facings-write/check.py`; not ruled, the paper unchanged). Five checks: one relation from any home toward any
+  place across with 2 to 20 facings (K = 8 slots even to 0.0015); J the same for every assembly (sinc²(π/2K) for 2, 5,
+  20 facings); the count the record's (n free directions, at least n reads, the gap closing as K falls); a Gaussian
+  paint moving only the thumb and a non-Gaussian one leaning, less with more parts; one read the t with 1 degree of
+  freedom whatever n, the totalled read the t with n − 1. Nine web searches at snippet depth (thin): the arithmetic
+  classical (ratios under spherical symmetry Cauchy in any dimension; Cacoullos 2014), the wall known from outside as a
+  method's indeterminacy (factor rotation; Comon 1994; Locatello et al. 2019), the ways round it known (rank with more
+  sensors than sources; delay embedding; non-Gaussianity); not found: the wall placed in the read, with the count sorted
+  to the record and the parts to the paint. A proposed R1807 wording waits for Tom.
 - **The K and N separation searched** (23 Dec 2026; Tom: "Search the separation"; `plans/kn-search.md`; no new rule).
   The first search of its own for R1666's separation, after R1806 asked that each claim called new be searched deeper:
   thirteen web searches at snippet depth, no paper opened, so thin. Every piece found; nothing found holds one space two
