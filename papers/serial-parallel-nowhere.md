@@ -13045,6 +13045,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1781 recorded** (23 Dec 2026): 2 comes from the nexus because at 2 turning round is nothing. In *Reads and Writes* §6a, `CLAUDE.md`, `plans/prime-share.md` and `runs/prime-share/two-nexus.py`.
 - **R1782 recorded** (23 Dec 2026): at 2 the orientation has nothing to hold. In *Reads and Writes* §5 and §6a, `CLAUDE.md`, `plans/prime-share.md` and `runs/prime-share/orientation-two.py`.
 - **R1785 recorded** (23 Dec 2026): there are four exact points because only the nexus is its own mirror up to a turn. In *Reads and Writes* §6a, `CLAUDE.md`, `plans/prime-share.md` and `runs/prime-share/exact-points.py`.
+- **§6a of *Reads and Writes* reread** (23 Dec 2026; Tom: "What's next"; "Read 6a through"): the eight prime passages (R1775 to R1779, R1781, R1782, R1785) moved out of the "Five classical results" into a group of their own, "Why the prime shares are as they are", after "The same density at a prime", so their pointers to "A prime is a K", Fermat and "Where it is" now run upward; two repeated sentences cut; the file pointers gathered into one closing note. No number changed, no ruling.
 - **Sharing K** (23 Dec 2026; Tom: "yes, work on sharing K"): `plans/sharing-k.md`, `runs/sharing-k/`. One read's K
   slots, the third share free, are K even wedges round the axis and hold the whole. K₁ × K₁ slots for two reads in
   one act lose 0.0817 bits at 2 × 2, tending to (ln 8π − 3)/ln 2 = 0.3234. One read an act with the handover between

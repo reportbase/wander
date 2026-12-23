@@ -532,3 +532,8 @@ which of the seven numbers and a bit the dual vantage declares.*
 the dual vantage declares one, the length, and names the rest from a vantage in the record; a declared length can be
 wrong because the world has lengths of its own. The open question points to it. Offered and not ruled
 (`plans/eight.md`).*
+*23 December 2026: §6a read through (Tom: "Read 6a through"). The eight prime passages, R1775 to R1785, are a group of
+their own, "Why the prime shares are as they are", after "The same density at a prime", so the "Five classical results"
+are five again and the passages' pointers run upward. R1777 no longer repeats that the nexus is the eighth turn, and
+R1778 no longer repeats R1781 on the nexus's mirror. Each passage keeps its classical sources; the run files and
+searches are named once, at the group's end. No number is changed.*
