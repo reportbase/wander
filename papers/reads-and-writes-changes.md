@@ -490,3 +490,5 @@ passage that seemed to say the slope was flat near by now says it of the light.*
 share is one relation" after "Fractions factor one way under relating"; Eckert 1984 added to the references.*
 *23 December 2026: R1776 recorded (Tom: "work on why 3, 7, 11 have no share"; "yes"). §6a has "Why 3, 7, 11 have no
 share" after "A prime share is one relation"; Brillhart 1972, Hermite 1848 and Serret 1848 added to the references.*
+*23 December 2026: §6a's "Why 3, 7, 11 have no share" says that 1 + s² is both the stage weight's denominator and the
+expression whose zeros at p are the quarter turns (Tom: "yes, add the sentence"). No ruling.*

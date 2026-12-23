@@ -1642,9 +1642,12 @@ prime share taken at its own prime is the quarter turn: 1/2 is 3 at 5, and 3·3 
 there. Read from the other end it is the quarter turn the other way round, so the two shares of a prime are the two
 senses of one turn (R1770). Back again, the quarter turn alone gives the share, by Euclid on (p, x) stopped below √p
 (all 4,783 primes 4k + 1 below 100,000). Relating at p leaves two shares in place at 4k + 1, the quarter turns, and none
-at 4k + 3, which is why the total there is proper (below). A thumb t changes none of it: some a² + t² is a multiple of p
-for the same primes. Classical: Euler's criterion, Gauss's primitive roots (1801), the share from √−1 (Serret 1848;
-Hermite 1848; Brillhart 1972); the reading is the series' (`plans/prime-share.md`, `runs/prime-share/no-share.py`).
+at 4k + 3, which is why the total there is proper (below). One expression does both jobs: 1 + s² is the denominator of
+the stage's weight (§2), and its zeros at p are the quarter turns, so where p splits the weight has two places it is not
+finite, and where p does not split it is finite everywhere (classical: the norm a² + b² is a²(1 + s²); a reading, not a
+result). A thumb t changes none of it: some a² + t² is a multiple of p for the same primes. Classical: Euler's
+criterion, Gauss's primitive roots (1801), the share from √−1 (Serret 1848; Hermite 1848; Brillhart 1972); the reading
+is the series' (`plans/prime-share.md`, `runs/prime-share/no-share.py`).
 
 *Euler's product for φ is the price list of passes.* The first pass at a prime p costs p − 1, each later pass at p
 costs p, a root of that degree, and passes at different primes multiply: at 2 the first pass is free and each later
