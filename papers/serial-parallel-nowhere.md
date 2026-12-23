@@ -10322,6 +10322,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   every 4k + 3 from none. Claude's answer to "where primes are made": the reading says what a split prime is, and
   which primes split is the arithmetic's. Closest prior statement Eckert 1984; Tan 1996; Rudnick and Waxman's angles.
   Refines R1764, R1770, R1761. No new number (R1698).
+- **R1776** (23 Dec 2026; Tom: "work on why 3, 7, 11 have no share"; then, of the wording Claude offered, "yes"). The
+  wording: "3, 7, 11, … have no share because their ring of turnings holds no quarter turn: its p − 1 turnings run in one cycle, which halves but does not quarter when p − 1 is twice an odd number. Where there is a quarter turn, the prime share is it, taken at its own prime, and read from the other end it is the quarter turn the other way round. This is classical (Euler; Gauss; Hermite and Serret 1848); the reading is the series'." Share ⇔ quarter turn ⇔ 4 | p − 1 for all 9,591 odd primes below 10⁵; the prime share at its
+  prime squares to −1, the other end is −x; Euclid on (p, x) gives the share back; relating leaves two shares in place
+  at 4k + 1, none at 4k + 3; a thumb splits the same primes. Classical, not searched. Refines R1775, R1770, R1761. No
+  new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -12969,6 +12974,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   one read (R1632) or the reads of two vantages taken together (R1772).
 - **R1773 recorded** (23 Dec 2026): what the world gives two reads is a paint not the same in a mirror. In *Reads and Writes* §5 and the Closing, `CLAUDE.md`, `plans/orientation.md` and `runs/orientation/shared.py`.
 - **R1775 recorded** (23 Dec 2026): a prime share is one relation, its prime that relation against its mirror. In *Reads and Writes* §6a, `CLAUDE.md`, `plans/prime-share.md` and `runs/prime-share/check.py`.
+- **R1776 recorded** (23 Dec 2026): 3, 7, 11 have no share because their ring holds no quarter turn. In *Reads and Writes* §6a, `CLAUDE.md`, `plans/prime-share.md` and `runs/prime-share/no-share.py`.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
