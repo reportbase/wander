@@ -1,3 +1,5 @@
+*Part III reread (23 Dec 2026, Tom: "yes, read Part III").* `papers/reads-and-writes.md` §12 to §16 against the rulings to R1772: the part's opening, the disc's two relations (§13), the balls' letters (§14), which writes are kept and which are bookkeeping (§15), whose the totals are (§16); long passages split; no number changed.
+
 *A read in space (22 Dec 2026, Tom: "yes"; R1772).* `runs/space-read/check.py` and `check.txt` (four parts, about a second, `python3 -I`; needs sympy and numpy): the hemisphere's density is the Cauchy along every line across with the rest left free, its own middle at √3; the reads averaged round the ring are not it. In `papers/reads-and-writes.md` §10, "How this stands to §2".
 
 *Where the orientation was given (22 Dec 2026, Tom: "work on where the orientation was given"; "yes"; R1771).* `runs/orientation/given.py` and `given.txt` (two parts, about a second, `python3 -I`): a pair's sense times the outside members' is the whole's handedness over every turn and mirror of 3, 4 and 5 members; two reads tell same or opposite only through paint in common. In `papers/reads-and-writes.md` §5, "Where it was given".
