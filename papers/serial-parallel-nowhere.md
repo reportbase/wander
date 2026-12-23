@@ -10509,6 +10509,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   and whose tie hangs on no criterion; none is known. R1698 stands." Checked: the √n coefficient by three criteria,
   exact (`runs/which-k/criteria.py`); KMS run 1 and FPK reread. Refines R1659, R1801, R1698, R1796. No new number
   (R1698).
+- **R1803** (23 Dec 2026; Tom: "here's the thing, any k would work"; "this is a mechanism, the realtions must be
+  inserted from physics, maybe something about the relations can be learned"; "here is the thing, a relation has no
+  size. so a miniminum size is meaningless"; of the wording offered, "Add and record"). The wording: "Any K works, and a
+  relation has no size. Every whole K of 2 or more holds the whole relation space in K even slots, the slot told by
+  signs at each; nothing breaks at any K and nothing prefers one. Scaling a and b alike leaves a relation where it was,
+  so nothing in it is small or large, and a minimum size means nothing there: the smallest a relation space has is a
+  slot, 1/K of the weight, a count and never a size. A minimum size, where the world has one, is an amount physics
+  inserts, never the relation's. So the series names no K and no smallest size; what it says, it says at every K and
+  every scale." A reading; no new check (every K from R1796's run). Kept out of the paper, a pointer only: ħ and the
+  Planck length are amounts, physics' inserts on this reading. Refines R1796, R1801, R1802, R1630, R1681. No new number
+  (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -13185,6 +13196,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1800 recorded** (23 Dec 2026): the primes changed no premise; they showed what the premises hold (the nexus as a turn at three parties, the slot with no angle at every K, the sign the record's) and five limits, kept. CLAUDE.md, `plans/prime-guidepost.md` ("What the primes changed"), *Reads and Writes* §6a, `runs/prime-guidepost/`, `docs/files.md`, the changes file.
 - **R1801 recorded** (23 Dec 2026): relation space says nothing of whether K is small or large; where K falls for a thing is where physics steps in, by its parts. CLAUDE.md, `plans/which-k.md`, *Reads and Writes* §4 "Where physics steps in", `docs/files.md`, the changes file.
 - **R1802 recorded** (23 Dec 2026): K's two routes check consistency and do not predict; where they agree the tie is physics' law, where their constants differ it is a criterion. CLAUDE.md, `plans/which-k.md`, *Reads and Writes* §4 "What K's routes give", `runs/which-k/criteria.py`, `docs/files.md`, the changes file.
+- **R1803 recorded** (23 Dec 2026): any K works and a relation has no size; the smallest a relation space has is a slot, a count, and a minimum size is physics' amount. CLAUDE.md, *Reads and Writes* §4 "Any K, and no size", `plans/which-k.md`, `docs/files.md`, the changes file.
 - **Sharing K** (23 Dec 2026; Tom: "yes, work on sharing K"): `plans/sharing-k.md`, `runs/sharing-k/`. One read's K
   slots, the third share free, are K even wedges round the axis and hold the whole. K₁ × K₁ slots for two reads in
   one act lose 0.0817 bits at 2 × 2, tending to (ln 8π − 3)/ln 2 = 0.3234. One read an act with the handover between

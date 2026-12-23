@@ -945,6 +945,15 @@ K's two routes check that the stage and a thing are consistent, and do not predi
 need two routes to one thing's K that physics does not already tie and whose tie hangs on no criterion; none is known,
 and the series still predicts nothing of its own (R1698).
 
+**Any K, and no size** (R1803). Any K works: every whole K of 2 or more holds the whole relation space in K even slots,
+and the slot is told by signs at each (above, R1796); nothing breaks at any K and nothing prefers one. And a relation
+has no size: scaling a and b alike leaves it where it was (§2, R1681), so nothing in it is small or large, and a minimum
+size means nothing there. The smallest a relation space has is a slot, 1/K of the weight, a count and never a size; the
+near end is near home, not small, and is held with the same weight as any other slot. A minimum size, where the world
+has one, is an amount physics inserts, as the parts that set K are (above, R1801), never the relation's. So the series
+names no K and no smallest size: what it says, it says at every K and every scale, and where it has content of its own
+it is there.
+
 **Things aggregate; how is not known.** Writes put together are larger things: their faces may cancel, as in a pull
 whose parts sum to no single direction (Part III), or give one collective face. How they aggregate is physics and
 open; no mechanism is proposed (R1671).

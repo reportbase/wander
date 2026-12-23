@@ -617,3 +617,7 @@ falls for a thing is physics', by its parts.*
 *23 December 2026: §4 gains "What K's routes give" (R1802; Tom: "Test K two routes"; "Add and record"), after "K is the
 connection to physics": K's two routes check consistency and give no number of the series' own; differing constants are
 criteria for telling counts apart.*
+
+*23 December 2026: §4 gains "Any K, and no size" (R1803; Tom: "any k would work"; "a relation has no size. so a
+miniminum size is meaningless"; "Add and record"), after "What K's routes give": every K holds the whole, nothing in a
+relation is small or large, the smallest it has is a slot, and a minimum size is physics' amount.*
