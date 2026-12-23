@@ -649,3 +649,8 @@ passage changed.*
 "reads the π-free part of geometry", not "is" it (R1642, R1694). §10: "inside the octant" for "inside one facing"
 (R1744). §16 "What stays a reading": two routes agreeing check consistency (R1802). Seams left for Tom on the state
 page.*
+
+*23 December 2026: R1805 (Tom: "Rule on the K-prediction wording"; "yes"). The Opening, §4 ("Which K a read uses", "K is
+the connection to physics"), §16 ("The cycle's own claims") and the Closing now say a K named before its data predicts
+only by two routes physics does not already tie (R1802); §16 adds that ACT's K, named ahead, shows naming ahead is not
+enough.*

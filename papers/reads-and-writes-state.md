@@ -80,7 +80,8 @@ Each was looked for and is kept as a limit, not closed.
 - What sets which place lies across is in neither the relation space nor the record (R1783).
 - The primes: 3 on the line, the half points at eight, which K a read uses, a read telling a three-party turn apart,
   the laws that do not commute (R1800).
-- K's routes check consistency and give no number (R1802); any K works and nothing in a relation is a size (R1803).
+- K's routes check consistency and give no number (R1802); a K named before its data predicts only by two routes physics
+  does not already tie (R1805); any K works and nothing in a relation is a size (R1803).
 - No read notices its own J; J is noticed only against a finer read (R1804).
 
 ## Left for Tom
@@ -90,37 +91,34 @@ Seams and choices a session must not settle by itself. Remove an item when Tom r
 From the Part I read-through (23 Dec 2026):
 1. §3 keeps "the thumb" as R1701's metaphor, where R1757 and R1761 make it the read's unit, 1 as a ratio. §7, "The
    thumb", says the same of the thumb as a length.
-2. §4's R1659 and R1796 paragraphs call a K named in advance and met by two routes a prediction, without R1802's
-   condition that physics not already tie the routes. So do the Opening ("Where it stands"), §16 ("The cycle's own
-   claims") and the Closing's open question "What sets K for a thing".
-3. §3 gives "a slot" to the play (R1596), where R1769 gives the slots to the read.
-4. §1 says the structure "follows from two relations alone", where R1716 and R1719 name what is put in.
-5. §6 calls the K and N separation "new as an assembly" (R1666), and §5 and the Closing call the chain "a candidate for
+2. §3 gives "a slot" to the play (R1596), where R1769 gives the slots to the read.
+3. §1 says the structure "follows from two relations alone", where R1716 and R1719 name what is put in.
+4. §6 calls the K and N separation "new as an assembly" (R1666), and §5 and the Closing call the chain "a candidate for
    new" (R1716), against R1804's wording, "not found in repeated searches", never "new".
-6. §5 carries about ninety lines of three-party primes (R1791 to R1794, R1797, R1798) that may belong with §6a.
+5. §5 carries about ninety lines of three-party primes (R1791 to R1794, R1797, R1798) that may belong with §6a.
 
 Marked "not ruled" in the paper:
-7. §3, "A look and the turn": the pages put the whole relation space in two looks where §3 puts it in one read of K
+6. §3, "A look and the turn": the pages put the whole relation space in two looks where §3 puts it in one read of K
    slots; which is the read's is Tom's to say.
-8. §6, "One look, and once round": whether the dual vantage is the full turn and its record, or the declared circle
+7. §6, "One look, and once round": whether the dual vantage is the full turn and its record, or the declared circle
    the record approaches.
-9. §1, "Laid straight": the chord through the pivot as the place the read is taken from, the working note's reading.
+8. §1, "Laid straight": the chord through the pivot as the place the read is taken from, the working note's reading.
 
 Smaller:
-10. Sheppard's correction, cited for the variance only: its year, 1897 or 1898, is to be checked (R1804).
-11. The Closing's open questions still say "corner" in one item ("Is the thing read put on the corner?").
-12. Whether to rewrite the prose itself in a terser form for an AI reader is Tom's; the change that addressed the paper
+9. Sheppard's correction, cited for the variance only: its year, 1897 or 1898, is to be checked (R1804).
+10. The Closing's open questions still say "corner" in one item ("Is the thing read put on the corner?").
+11. Whether to rewrite the prose itself in a terser form for an AI reader is Tom's; the change that addressed the paper
     to an AI reader kept the prose, and the claims page now covers every part.
 
 From the Parts II and III read-through (23 Dec 2026):
-13. §8, "A is a zoom", says "the thumb places the read", where R1757 has the read counted in the thumb and never
+12. §8, "A is a zoom", says "the thumb places the read", where R1757 has the read counted in the thumb and never
     standing about it, and the orientation giving where.
-14. §16, "What counts", quotes Tom's "The stretch goal is new results, and that now seems more and more likely", which
+13. §16, "What counts", quotes Tom's "The stretch goal is new results, and that now seems more and more likely", which
     stands against R1698 and R1802; whether to keep it as dated history or say so beside it.
-15. §15, "The hypothesis's neighbours", is "cited from memory, to be checked"; and two "not found" give no depth ("The
+14. §15, "The hypothesis's neighbours", is "cited from memory, to be checked"; and two "not found" give no depth ("The
     π-free core, exact" in §16, the Closing's "Searched for").
-16. R1233 is cited in §12 ("Find the z") and by `plans/gmf-plan.md`, but SPN has no entry for it.
-17. §9's worked example rests on `runs/two/two_thumbs.py`, which has no saved output, so `checks.sh` does not cover it.
+15. R1233 is cited in §12 ("Find the z") and by `plans/gmf-plan.md`, but SPN has no entry for it.
+16. §9's worked example rests on `runs/two/two_thumbs.py`, which has no saved output, so `checks.sh` does not cover it.
 
 ## Open questions
 
