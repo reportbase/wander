@@ -10441,6 +10441,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   relations per size; the 240 turns and 16 classes of the half-point order at eight; Euclid; 240(1 + p³) for odd p
   below 50; the renaming of order 7 conjugated by none of the 240. Classical, not searched. Refines R1791, R1787. No new
   number (R1698).
+- **R1793** (23 Dec 2026; Tom: "What's next"; of the three Claude offered, "Test the gap at eight"; then, of the
+  wording Claude offered, "Add and record"). The wording: "At eight the half points cannot be had without preferring a party: the whole octets can be closed to 240 turns of length 1 in seven ways, and the renaming of the seven parties carries each to the next, leaving none where it was; no two can be had together. What the renaming leaves alone is the all-alike half point, at length 2, with 16 turns of length 1, and there division fails at the farthest points, as with whole quadruples. So at three parties the premises give the half point and at eight they forbid it: the primes' clean order at eight is a choice of one party's way in seven. This is classical (Coxeter 1946; Conway and Smith 2003); the reading is the series'." Exact: 14 orders from the 70 half points, 7 with
+  240 turns, cycled by the renaming; two do not close together; the all-alike half point shared by all and left alone
+  by the renaming, 16 turns, a division that fails. Classical, not searched; the count of seven cited from memory.
+  Refines R1792, R1791. No new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -13104,6 +13109,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1790 recorded** (23 Dec 2026): a relation space counts each prime by that prime's turns; the line holds the eighth turns only, the stage every prime's, at the price of laying its slots. In *Reads and Writes* §6a, `CLAUDE.md`, `plans/prime-share.md` and `runs/prime-share/turns.py`.
 - **R1791 recorded** (23 Dec 2026): three parties have a nexus of their own, the renaming turn (½; ½, ½, ½), the half point the primes ask for. In *Reads and Writes* §3 and §6a, `CLAUDE.md`, `plans/pair-three-parties.md` and `runs/pair-three-parties/half-point.py`.
 - **R1792 recorded** (23 Dec 2026): composition stops at eight; the renaming gives the half point at three parties alone, and at eight the half points are a gap. In *Reads and Writes* §3, `CLAUDE.md`, `plans/pair-three-parties.md` and `runs/pair-three-parties/eight.py`.
+- **R1793 recorded** (23 Dec 2026): at eight the half points cannot be had without preferring a party; the premises give the half point at three parties and forbid it at eight. In *Reads and Writes* §3, `CLAUDE.md`, `plans/pair-three-parties.md` and `runs/pair-three-parties/gap-eight.py`.
 - **Sharing K** (23 Dec 2026; Tom: "yes, work on sharing K"): `plans/sharing-k.md`, `runs/sharing-k/`. One read's K
   slots, the third share free, are K even wedges round the axis and hold the whole. K₁ × K₁ slots for two reads in
   one act lose 0.0817 bits at 2 × 2, tending to (ln 8π − 3)/ln 2 = 0.3234. One read an act with the handover between

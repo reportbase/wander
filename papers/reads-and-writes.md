@@ -1264,8 +1264,14 @@ of 5,000 random divisions) and with the half points none fails; every odd prime 
 triads e_i e_(i+1) = e_(i+3), keeps every composition and is no relation in it: it has order 7, and the 240 turns have
 orders 1, 2, 3, 4 and 6 only (R1787), none of them carrying each e_i to e_(i+1). So the renaming gives the half point at
 three parties alone: with two it is a mirror, with three a turn of length 1, with seven no relation. At eight the half
-points are asked for and not given by the premises, a gap recorded and not closed. Classical: Hurwitz 1898 for the four
-sizes, the integral octaves (Dickson 1923; Coxeter 1946); the reading is the series'
+points cannot be had without preferring a party (R1793). The whole octets close to 240 turns of length 1 in seven ways,
+and the renaming carries each to the next in one cycle, leaving none where it was; no two can be had together, and what
+all seven share is the all-alike half point (½, …, ½), at length 2. The order the renaming leaves alone, the whole
+octets with that half point, has 16 turns of length 1, and there division fails at the farthest points, as with whole
+quadruples: (1, 1, 1, 1, 0, 0, 0, 0) by 2 leaves a remainder of length 4. So at three parties the premises give the half
+point and at eight they forbid it: the primes' clean order at eight is a choice of one party's way in seven
+(`runs/pair-three-parties/gap-eight.py`). Classical: Hurwitz 1898 for the four sizes, the integral octaves (Dickson
+1923; Coxeter 1946), seven of them about the whole octets (Conway and Smith 2003); the reading is the series'
 (`runs/pair-three-parties/eight.py`).
 
 For n parties the two that land together carry weights as t^(n − 2) to 1, and only at two is that 1 to 1. Of two,
@@ -4051,6 +4057,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Cayley, A. (1859). A sixth memoir upon quantics. *Philosophical Transactions of the Royal Society* 149, 61–90.
 - Coleman, R. F. and McGuinness, F. O. (1991). Rational formal group laws. *Pacific Journal of Mathematics* 147(1),
   25–27.
+- Conway, J. H. and Smith, D. A. (2003). *On Quaternions and Octonions.* Natick, MA: A K Peters. (Not opened; the
+  count of seven orders from memory, confirmed by the check.)
 - Cover, T. M. and Thomas, J. A. (2006). *Elements of Information Theory*, 2nd ed. Wiley.
 - Coxeter, H. S. M. (1946). Integral Cayley numbers. *Duke Mathematical Journal* 13, 561–578. (Not opened.)
 - Crofton, M. W. (1868). On the theory of local probability. *Philosophical Transactions of the Royal Society* 158,

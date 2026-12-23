@@ -149,4 +149,20 @@ exact, about 10 s.
 
 Classical (Hurwitz 1898; Dickson 1923; Coxeter 1946), not searched. The reading: renaming is a mirror at two, a turn of
 length 1 at three (R1791), no relation at seven; so the premises give the half point at three alone. At eight the half
-points are a gap: asked for by the primes, not given by renaming. Not checked: any other premise that might give them.
+points are a gap: asked for by the primes, not given by renaming. Whether any premise gives them: answered in R1793, below; renaming forbids them.
+
+## At eight the half points prefer a party (R1793)
+
+23 December 2026. Tom: "What's next"; "Test the gap at eight"; "Add and record". `runs/pair-three-parties/gap-eight.py`,
+exact, about 4 s.
+
+1. Z⁸ closed with ½(sum of four of e0 … e7), all 70 choices, keeping only closures in ½Z⁸ with whole norms: 14
+   distinct orders, 7 with 240 units, 7 with 48.
+2. σ: e_i → e_(i+1) permutes the 240-orders in one 7-cycle.
+3. The closure of two of them is not an order; all 7 share only Z⁸ and the class ½(1, …, 1). None of the 14 is σ-fixed.
+4. Z⁸ + Z·½(1, …, 1) is σ-fixed, 16 units, 2 classes; (1, 1, 1, 1, 0, 0, 0, 0) by 2 leaves N = 4 = N(2) (0 in a
+   240-order); random divisions miss it (0 of 3,000), as failures need the quotient exactly at a deep hole.
+
+Classical (Coxeter 1946; Conway and Smith 2003, from memory: seven octavian orders contain the Gravesian integers), not
+searched. The reading: "no party preferred" forbids choosing one of the seven, so at eight the premises forbid the
+half points the primes' clean order needs; at three they give it (R1791).

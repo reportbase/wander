@@ -1,0 +1,17 @@
+1. Every way to close the whole octets with half points: one half point on four parts at a time, all 70 choices,
+   closed under composing, kept if every length stays whole.
+   14 distinct orders; 7 of them with 240 turns of length 1; the others with [48]
+
+2. Renaming the seven parties, e_i → e_(i+1), carries the 240-orders to one another as [1, 6, 4, 0, 3, 2, 5]
+   one cycle through 7 of them: no 240-order is left where it was, so choosing any one prefers a party
+
+3. Can two of them be had together? The order closed from two of them at once:
+    none: composing leaves the half points or a length stops being whole
+   what all 7 share: the whole octets and 1 half-point class besides, ['(½, ½, ½, ½, ½, ½, ½, ½)']
+
+4. What renaming leaves alone. The orders among the 14 that renaming carries to themselves:
+    none
+   the all-alike half point (½, …, ½), length 2, the octet of no preferred party, closes to an order with 16 turns of length 1, 2 classes
+   but its farthest point is at length 1, as with whole quadruples (R1791): (1, 1, 1, 1, 0, 0, 0, 0) by 2 leaves
+   a remainder of length 4, not shorter than 2's 4; in a 240-order the same division leaves 0
+   (at random such failures are rare, 0 of 3,000, since only points exactly at length 1 fail)
