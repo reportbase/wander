@@ -556,3 +556,7 @@ question on what lies across a read is now three: what sets the place across, wh
 and why a shape has the members it has (Tom: "Trim the repeats").*
 *23 December 2026: R1789 recorded (Tom: "Three and twelfth turn"; "Add and record"). §6a has "Why 3 is not counted the
 way 2 is" after "Why 2 is a square at 8k ± 1", and the group's heading and closing note name it.*
+*23 December 2026: §11 has "What makes acts even" (Tom: "Work on even acts"): nothing in a cycle; a part that comes
+back, its writes kept elsewhere, exactly so where the round is the same at every size; or many meetings counted, if
+their gaps have a mean; and order alone tells whether things are even against each other. The open question on the
+tick points to it. Offered and not ruled (`plans/even-acts.md`).*

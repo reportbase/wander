@@ -2482,6 +2482,34 @@ of its own. So a tick is two declarations and not one: that the acts are evenly 
 1885), and so is the third number (Niederer 1972). The reading was not searched for. **Checked**
 (`runs/untold-time/check.py`; `plans/untold-time.md`).
 
+**What makes acts even** (`plans/even-acts.md`). Nothing in a cycle does. Its acts are alike in what they keep, log₂ K
+bits on the same stage, and that says nothing of how far apart they come. In the world there are two ways.
+
+*A thing comes back.* If it is again in the state it was in, and the laws are the same at all times, the next round
+runs as the last one did and takes as long (Weyl 1918). But a write kept is a way the world has not come back (§4;
+R1746). So what comes back is a part, with its writes kept elsewhere. Making them passes something on (R1748), so
+unless it is fed the part comes back smaller: its shares return and its size does not. Under most pulls a smaller
+round takes another time. Where the pull grows in step with the distance, as for a weight on a spring, the round is
+the same at every size, and a thing that loses the same share of its size each round stays exactly even. Among pulls
+that grow as a power of the distance it is the only one. This is the linear rule of §2 said of time: a state twice as
+large runs the same course twice as large.
+
+*Many meetings are counted.* Writes land at meetings, each as it comes (§15, DCH), and one gap is not like the next.
+But the time that n of them take is even to a share that falls as 1/√n, if the gaps have a mean and a spread. Gaps
+that fall by the stage's own law have no mean, and they never come to a rate: their time grows as n ln n, and its
+spread closes only as 1/ln n.
+
+*Order alone tells which.* Take the acts of two things in one record, both having gone on before it began and after it
+ends. A spacing that makes both even exists exactly when, in any two stretches with the same number of acts, the
+number that are the one's differs by at most one. Two things that come back keep to that however long the stretch;
+with meetings the difference goes on growing. A third thing says more. From ten acts on there are orders in which each
+two of three things can be even and not all three at once, a a b a b c a a b c for one. But what is told is always
+evenness against another, and never whether all are uneven alike (R1788).
+
+So the first of a tick's two declarations holds of a part that comes back, and nearly of a great many meetings, and
+not of a cycle's acts as such. The pieces are classical (the orders are the balanced words, Morse and Hedlund 1940);
+the reading was not searched for. **Checked** (`runs/even-acts/check.py`).
+
 **The Tangent Bridge: proved from no standpoint, run from one.** Draw's *Tangent Bridge* proves, in the angle chart,
 the Dirichlet kernel K_N(φ) = sin(Nφ/2)/(N·tan(φ/2)) exact at its places, its error within the Lebesgue constant, ≈
 (2/π)·ln N times the change over one spacing, convergent when the modulus of continuity beats the log. In the slope
@@ -3823,8 +3851,9 @@ Kant and Rovelli are echoes; Klein's programme is the form of the sort.
   open (R1664, R1706), and so is how one answer comes to be left when a record is read (§15); what rests on it is
   provisional (R1713).
 - *What sets K for a thing* (R1659), *and what would set a tick* (§15; R1698). Until one of them is named, the cycle
-  predicts nothing of its own. The second is two questions, what makes the acts even and how long each one is (§11;
-  R1788).
+  predicts nothing of its own. The second is two questions (§11; R1788). What makes acts even is a part that comes
+  back, or many meetings counted, and nothing in a cycle; what would be that part is not known, nor how long each act
+  is.
 - *What sets which place lies across* from one act to the next, for a thing in the world. It is in neither the
   relation space nor the record (§10; R1739, R1783).
 - *Which laws of the world are not the same in a mirror.* Two reads are told how they face by a paint, or a law of
@@ -3911,6 +3940,8 @@ order, the map from the records and the checklist of what must survive are in `p
   277–286.
 - Lindstrom, P. (2019). Universal coding of the reals using bisection. *CoNGA '19*, ACM.
 - McCullagh, P. (1996). Möbius transformation and Cauchy parameter estimation. *Annals of Statistics* 24(2), 787–808.
+- Morse, M., and Hedlund, G. A. (1940). Symbolic dynamics II: Sturmian trajectories. *American Journal of Mathematics*
+  62, 1–42.
 - Series, C. (1985). The modular surface and continued fractions. *Journal of the London Mathematical Society* (2) 31,
   69–80. (Volume and pages from memory; the paper not opened, its result as two later accounts give it.)
 - The pool engine audited (§1, "The engine, audited"): `plans/eng-plan.md`, `runs/eng/eng.mjs`, `runs/eng/eng2.mjs`.
@@ -4141,6 +4172,8 @@ order, the map from the records and the checklist of what must survive are in `p
   règle et le compas. *Journal de Mathématiques Pures et Appliquées* 2, 366–372.
 - Weihs, G., Jennewein, T., Simon, C., Weinfurter, H. and Zeilinger, A. (1998). Violation of Bell's inequality under
   strict Einstein locality conditions. *Physical Review Letters* 81, 5039–5043.
+- Weyl, H. (1918). *Raum, Zeit, Materie*. Springer, Berlin. English translation by H. L. Brose, *Space–Time–Matter*,
+  Methuen, London, 1922.
 - Wigner, E. (1939). On unitary representations of the inhomogeneous Lorentz group. *Annals of Mathematics* 40(1),
   149–204.
 - Wilbraham, H. (1848). On a certain periodic function. *Cambridge and Dublin Mathematical Journal* 3, 198–201.
