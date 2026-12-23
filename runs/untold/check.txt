@@ -1,0 +1,20 @@
+1. WHAT IS LEFT FREE (count of numbers), things m, vantages v
+   in space, v = 1: m = 4: 10, m = 5: 11, m = 6: 12, m = 8: 14, m = 12: 18, m = 20: 26   (1 vantage: 7 + (m - 1))
+   in space, v = 2: m = 4: 8, m = 5: 7, m = 6: 7, m = 8: 7, m = 12: 7, m = 20: 7
+   in space, v = 3: m = 4: 7, m = 5: 7, m = 6: 7, m = 8: 7, m = 12: 7, m = 20: 7
+   in space, v = 4: m = 4: 7, m = 5: 7, m = 6: 7, m = 8: 7, m = 12: 7, m = 20: 7
+   in the plane, v = 1: m = 4: 7, m = 5: 8, m = 6: 9, m = 8: 11, m = 12: 15, m = 20: 23   (1 vantage: 4 + (m - 1))
+   in the plane, v = 2: m = 4: 6, m = 5: 6, m = 6: 6, m = 8: 6, m = 12: 6, m = 20: 6
+   in the plane, v = 3: m = 4: 5, m = 5: 4, m = 6: 4, m = 8: 4, m = 12: 4, m = 20: 4
+   in the plane, v = 4: m = 4: 4, m = 5: 4, m = 6: 4, m = 8: 4, m = 12: 4, m = 20: 4
+   smallest gap between the last rate kept and the first lost: 3.4e+12
+2. THE SAME RECORD: the whole scene moved, turned, resized, or seen in a mirror with its frames
+   moved: records changed 0.0000
+   turned: records changed 0.0000
+   resized, 1000 times: records changed 0.0000
+   in a mirror, frames and all: records changed 0.0000
+   only the frames turned: records changed 1.0000
+   only the frames mirrored: records changed 0.0000
+   one vantage moved, the rest not: records changed 0.3333
+3. HOW THE BITS ARE GROUPED: K = 4 once against K = 2 twice toward one place
+   the same slot every time: True
