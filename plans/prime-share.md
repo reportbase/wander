@@ -128,5 +128,20 @@ second.
 6. At 2 the shares are 0, 1, ∞.
 
 Classical (2 ramifies in the Gaussian integers, 2 = −i(1 + i)²), not searched. The reading: 2 is where turning round is
-nothing, and the horizon's two senses meet on the nexus. A remark, not ruled and not checked further: at 2 the
-orientation bit of R1770 has nothing to hold.
+nothing, and the horizon's two senses meet on the nexus. A remark at the time, ruled since as R1782: at 2 the orientation bit of R1770 has nothing to hold.
+
+## Why the orientation has nothing to hold at 2 (R1782)
+
+23 December 2026. Tom: "work on why the orientation has nothing to hold at 2"; "yes".
+`runs/prime-share/orientation-two.py`, about 2 s; exact but for part 5.
+
+1. −1 = +1 at 2 only, among primes below 200.
+2. The exchange's table [[0, 1], [1, 0]] equals a relating table [[c, −d], [d, c]] at 2 only, with (c, d) = (0, 1).
+3. The six invertible 2 × 2 tables at 2 all have det 1. A ring of n places has a reversal j ↦ −j equal to a turn
+   j ↦ j + c only for n = 1, 2 (n up to 200).
+4. On the shares at p, s ↦ 1/s and s ↦ −1/s agree at 2 and not at 3, 5, 7.
+5. A read with two slots (below or above the nexus): the reverse read moves the share to the other slot for 100,000
+   of 100,000 random shares (floats).
+
+Classical (characteristic 2), not searched. At an odd prime the orientation is turn against mirror, positivity meaning
+nothing there. The prime 2 and K = 2 are kept apart: the two-slot read keeps its orientation, home being marked.

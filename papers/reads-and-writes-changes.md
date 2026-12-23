@@ -511,3 +511,6 @@ ruled, the Opening says a vantage's reads are taken one an act, and the open que
 place lies across from act to act stays open.*
 *23 December 2026: R1781 recorded (Tom: "work on why 2 comes from the nexus"; "yes"). §6a has "Why 2 comes from the
 nexus" after "Why 2 is a square at 8k ± 1".*
+*23 December 2026: R1782 recorded (Tom: "work on why the orientation has nothing to hold at 2"; "yes"). §6a has "Why
+the orientation has nothing to hold at 2" after "Why 2 comes from the nexus"; §5's "The orientation is carried, never
+made" points to it.*

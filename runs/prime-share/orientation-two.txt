@@ -1,0 +1,23 @@
+1. The orientation is a sign, same or opposite, +1 or −1. At every odd prime the two are two; at 2 they are one:
+   primes below 200 where −1 = +1: [2]
+
+2. The exchange (a, b) -> (b, a) turns the sense round (det −1); relating by (c, d) keeps it (det c² + d²).
+   Is the exchange a relating at p, a turn after all? Its matrix [[0, 1], [1, 0]] against [[c, −d], [d, c]]:
+   primes where it is: {2: [(0, 1)]} — at 2 the exchange is the horizon, (0, 1)
+   det of the exchange at p is −1, the same as +1 only at: [2]
+
+3. So at 2 every mirror is a turn. Over the ring of 2 places all six invertible 2×2 tables have det 1, and
+   the turns of a ring with the reversals among them, the dihedral group, have a reversal equal to a turn only
+   for rings of 1 or 2 places:
+   invertible tables at 2: 6, their dets: [1]
+   rings of n places, n = 1 … 200, where running backward is running on by some step: [1, 2]
+
+4. On shares at 2 (0, 1, ∞), the exchange s -> 1/s and the horizon s -> −1/s are one map:
+   p = 2: exchange and horizon agree on every share: True
+   p = 3: exchange and horizon agree on every share: False
+   p = 5: exchange and horizon agree on every share: False
+   p = 7: exchange and horizon agree on every share: False
+
+5. This is the prime 2, not K = 2. A read with two slots has home marked, below the nexus or above, and the
+   reverse read puts a share in the other slot, so its orientation still shows (the line, floats):
+   shares whose slot changes under the reverse read: 100000 of 100000
