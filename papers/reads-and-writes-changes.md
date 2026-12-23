@@ -488,3 +488,5 @@ back, taken together, and not one read, with SHF's check; the note that left it 
 passage that seemed to say the slope was flat near by now says it of the light.*
 *23 December 2026: R1775 recorded (Tom: "the prime shares might come from the one relation"; "yes"). §6a has "A prime
 share is one relation" after "Fractions factor one way under relating"; Eckert 1984 added to the references.*
+*23 December 2026: R1776 recorded (Tom: "work on why 3, 7, 11 have no share"; "yes"). §6a has "Why 3, 7, 11 have no
+share" after "A prime share is one relation"; Brillhart 1972, Hermite 1848 and Serret 1848 added to the references.*

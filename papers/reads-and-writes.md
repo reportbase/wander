@@ -1633,6 +1633,19 @@ primes (Gauss 1832), and the shares' free group with one generator for each prim
 angle; Tan 1996). The reading is the series', and was not found in four searches (`plans/prime-share.md`,
 `runs/prime-share/check.py`).
 
+*Why 3, 7, 11 have no share.* Their ring of turnings holds no quarter turn (R1776). On the line, relating by the horizon
+is a quarter turn: twice, it turns home round. At p a quarter turn is a turning x with x·x = −1, and the p − 1 turnings
+run in one cycle ("A prime is a K", below). Every odd prime has the half turn, −1, but a cycle of p − 1 steps quarters
+only when 4 divides p − 1; for 3, 7, 11, 19, 23, p − 1 is twice an odd number, and the cycle halves but does not
+quarter. A prime has a share exactly when it has a quarter turn (all 9,591 odd primes below 100,000). Where it does, the
+prime share taken at its own prime is the quarter turn: 1/2 is 3 at 5, and 3·3 = −1 there; 2/3 is 5 at 13, and 5·5 = −1
+there. Read from the other end it is the quarter turn the other way round, so the two shares of a prime are the two
+senses of one turn (R1770). Back again, the quarter turn alone gives the share, by Euclid on (p, x) stopped below √p
+(all 4,783 primes 4k + 1 below 100,000). Relating at p leaves two shares in place at 4k + 1, the quarter turns, and none
+at 4k + 3, which is why the total there is proper (below). A thumb t changes none of it: some a² + t² is a multiple of p
+for the same primes. Classical: Euler's criterion, Gauss's primitive roots (1801), the share from √−1 (Serret 1848;
+Hermite 1848; Brillhart 1972); the reading is the series' (`plans/prime-share.md`, `runs/prime-share/no-share.py`).
+
 *Euler's product for φ is the price list of passes.* The first pass at a prime p costs p − 1, each later pass at p
 costs p, a root of that degree, and passes at different primes multiply: at 2 the first pass is free and each later
 one a square root, which is the handover (found so for sixteen K to 30).
@@ -3725,6 +3738,8 @@ order, the map from the records and the checklist of what must survive are in `p
   integrals. *Philosophical Transactions of the Royal Society of London* 147, 745–803.
 - Borel, É. (1914). *Introduction géométrique à quelques théories physiques.* Gauthier-Villars, Paris.
 - Bridgman, P. W. (1922). *Dimensional Analysis.* Yale University Press.
+- Brillhart, J. (1972). Note on representing a prime as a sum of two squares. *Mathematics of Computation* 26(120),
+  1011–1013. (Not opened.)
 - Brinkman, T. (2026). *Observation from Somewhere: addresses given, payloads met.* Working paper, archived.
 - Bullock, J. M., Mallada González, L., Tamme, R., Götzenberger, L., White, S. M., Pärtel, M. and Hooftman, D. A. P.
   (2017). A synthesis of empirical plant dispersal kernels. *Journal of Ecology* 105(1), 6–19.
@@ -3798,6 +3813,8 @@ order, the map from the records and the checklist of what must survive are in `p
   *Mathematische Zeitschrift* 1, 357–376; 6, 11–51.
 - Hensel, K. (1897). Über eine neue Begründung der Theorie der algebraischen Zahlen. *Jahresbericht der Deutschen
   Mathematiker-Vereinigung* 6, 83–88. (The volume is for 1897; some sources date it 1899.)
+- Hermite, C. (1848). Note au sujet de l'article précédent. *Journal de Mathématiques Pures et Appliquées* 13, 15.
+  (Not opened.)
 - Hooley, C. (1967). On Artin's conjecture. *Journal für die reine und angewandte Mathematik* 225, 209–220.
 - Hopf, H. (1935). Über die Drehung der Tangenten und Sehnen ebener Kurven. *Compositio Mathematica* 2, 50–62. (From
   memory, unchecked.)
@@ -3868,6 +3885,8 @@ order, the map from the records and the checklist of what must survive are in `p
   11–44.
 - Secrest, N. J. et al. (2021). A test of the cosmological principle with quasars. *Astrophysical Journal Letters* 908,
   L51.
+- Serret, J.-A. (1848). Sur un théorème relatif aux nombres entiers. *Journal de Mathématiques Pures et Appliquées* 13,
+  12–14. (Not opened.)
 - Shepard, R. N. (1964). Circularity in judgments of relative pitch. *Journal of the Acoustical Society of America*
   36(12), 2346–2353.
 - Sinai, Ya. G. (1970). Dynamical systems with elastic reflections. *Russian Mathematical Surveys* 25(2), 137–189.

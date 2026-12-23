@@ -42,3 +42,21 @@ with no share; any tie to reads or orientation. Four searches, so an absence of 
 Tom's "where primes are made" was answered: the reading says what a split prime is in the series' terms; which primes
 split is decided by whether −1 is a square at p, the arithmetic's and not the relation's. With the thumb at t the same
 primes split, as a² + t²b² (R1761).
+
+## Why 3, 7, 11 have no share (R1776)
+
+23 December 2026. Tom: "work on why 3, 7, 11 have no share"; "yes". `runs/prime-share/no-share.py`, exact, about a
+second.
+
+1. Share ⇔ quarter turn (x·x = −1 at p) ⇔ 4 | p − 1: 9,591 of 9,591 odd primes below 10⁵ (brute force below 3,000,
+   Euler's criterion above). For 3, 7, 11, 19, 23, p − 1 = 2, 6, 10, 18, 22.
+2. The prime share b/a taken at p squares to −1, and a/b is the other quarter turn, −x: 4,783 of 4,783.
+3. Euclid on (p, x), stopped at the first remainder below √p, gives a, and b follows: 4,783 of 4,783.
+4. Relating at p, s ↦ (s + u)/(1 − us) over every u: two shares in place at each of the 29 primes 4k + 1 below 300,
+   none at each of the 32 primes 4k + 3.
+5. Thumbs t = 2, 3, 5: some a² + t² is a multiple of p exactly when 4 | p − 1, every prime below 2,000 not dividing t.
+   This is splitting at p; p = a² + t²b² exactly is another question (17 is not a² + 9b²).
+
+Classical throughout (Euler's criterion; Gauss 1801, primitive roots; Serret 1848, Hermite 1848, Brillhart 1972), so
+not searched. The reading: a share is a quarter turn, the horizon is the line's, and a share's two ends are the turn's
+two senses (R1770).
