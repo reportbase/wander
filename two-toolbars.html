@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Two toolbars: an array and a relation space</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as k-capacity.html. A demo carries no text (CLAUDE.md, 21 Dec 2026): title, controls, figures, and
+   the link to Reads and Writes, where the account is (§4, J). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3;
+  --chip: #eef0f3; --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --a: #2a5cff; --b: #ff3228;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a;
+  --chip: #232831; --line: #6b7280; --on: #e9ebef; --on-fg: #111317; color-scheme: dark } }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 1100px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: flex-end; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl > span { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:focus-visible, canvas:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; display: flex;
+  flex-direction: column; gap: 12px; }
+canvas { display: block; width: 100%; height: 64px; touch-action: pan-y; cursor: grab; user-select: none; }
+canvas.held { cursor: grabbing; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Two toolbars: an array and a relation space</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="ctl"><span id="lk">K, the bar's width over a button's</span><div class="seg" id="segK" role="group" aria-labelledby="lk"></div></div>
+  </div>
+
+  <div class="figure">
+    <div class="controls">
+      <div class="ctl"><span id="ln">An array of N, N known</span><div class="seg" id="segN" role="group" aria-labelledby="ln"></div></div>
+    </div>
+    <canvas id="arr" tabindex="0" aria-label="The toolbar ring over an array of N"></canvas>
+  </div>
+
+  <div class="figure">
+    <div class="controls">
+      <div class="ctl"><span id="le">A relation space, N never asked: the list ends at</span><div class="seg" id="segE" role="group" aria-labelledby="le"></div></div>
+    </div>
+    <canvas id="rel" tabindex="0" aria-label="The toolbar over a relation space, with no N"></canvas>
+  </div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  var clamp = function (v, a, b) { return Math.max(a, Math.min(b, v)); };
+  var css = function (n) { return getComputedStyle(document.documentElement).getPropertyValue(n).trim(); };
+  var KS = [3, 5, 9, 15, 21, 0];                       // 0: as many as fit, a button 64 px
+  var NS = [8, 22, 50, 100, 1000, 1e6];
+  var ENDS = [7, 1000, 1e6, 1e15, Infinity];
+  var st = { K: 0, N: 22, end: Infinity, f: 0, c: 500 };
+  var short = function (i) { return String(i); };
+
+  // ── The canvases ───────────────────────────────────────────────────────────────────────────────
+  function fit(cv) { var r = cv.getBoundingClientRect(), d = window.devicePixelRatio || 1;
+    cv.width = Math.round(r.width * d); cv.height = Math.round(r.height * d);
+    var g = cv.getContext('2d'); g.setTransform(d, 0, 0, d, 0, 0); return { g: g, W: r.width, Hh: r.height }; }
+  function Kof(W) { if (st.K) return st.K; var k = Math.max(3, Math.floor(W / 64)); return k % 2 ? k : k - 1; }
+  function chip(g, x, y, w, h, text, focus, depth, empty) {
+    var r = Math.min(8, w / 5);
+    for (var s = depth; s >= 0; s--) {                 // a chip that holds more than one: stacked, one card per order of ten
+      var o = 3 * s - 1.5 * depth; g.beginPath(); g.roundRect(x - w / 2 + o, y - h / 2 - o - 1.5 * depth, w, h, r);
+      if (empty) { g.setLineDash([4, 3]); g.strokeStyle = css('--hair'); g.stroke(); g.setLineDash([]); continue; }
+      g.fillStyle = focus && !s ? css('--a') : css('--chip'); g.fill();
+      g.strokeStyle = s ? css('--line') : focus ? css('--a') : css('--hair'); g.lineWidth = 1; g.stroke();
+    }
+    if (empty || !text) return;
+    g.fillStyle = focus ? '#fff' : css('--fg');
+    var px = 15; g.font = '500 15px ' + css('--body');           // the whole number, the type made to fit the chip
+    var tw = g.measureText(text).width; if (tw > w - 8) px = Math.max(6, Math.floor(15 * (w - 8) / tw));
+    g.font = '500 ' + px + 'px ' + css('--body');
+    g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(text, x - 1.5 * depth, y - 1.5 * depth);
+  }
+
+  // ── The array: the games ring (makeRing, R1574). N items, N known. Item k stands at the turn (k − f)·π/N from the
+  // focus and is laid by its slope, x = P·tan; P = ITEM / tan(π/N), one tangent a layout. A pixel goes back to an item by
+  // one arctangent. While the N fit side by side they stand as a row. What lies past the bar's ends is not shown. ──
+  var arr = document.getElementById('arr');
+  function drawArr() {
+    var F = fit(arr), g = F.g, W = F.W, K = Kof(W), ITEM = W / K, w = ITEM - 6, h = F.Hh - 14, mid = W / 2, n = st.N;
+    g.clearRect(0, 0, W, F.Hh);
+    arr._geo = null;
+    if (n * ITEM <= W) { var x0 = mid - (n - 1) * ITEM / 2;
+      for (var k = 0; k < n; k++) chip(g, x0 + k * ITEM, F.Hh / 2 + 3, w, h, '#' + short(k), k === Math.round(st.f), 0);
+      arr._geo = { row: true, x0: x0, ITEM: ITEM }; return; }
+    var P = ITEM / Math.tan(Math.PI / n), list = [], f = st.f, k0 = Math.round(f);
+    for (var j = -Math.floor(n / 2); j <= Math.floor(n / 2); j++) {
+      var t = (k0 + j - f) * Math.PI / n; if (Math.abs(t) >= Math.PI / 2) continue;
+      var x = mid + P * Math.tan(t); if (x < -w || x > W + w) continue;
+      list.push([Math.abs(x - mid), x, ((k0 + j) % n + n) % n]);
+    }
+    list.sort(function (a, b) { return b[0] - a[0]; });      // far first, the focus last, on top
+    list.forEach(function (c) { chip(g, c[1], F.Hh / 2 + 3, w, h, '#' + short(c[2]), c[2] === ((k0 % n) + n) % n, 0); });
+    arr._geo = { mid: mid, P: P, n: n };
+  }
+  function arrAt(px) { var G = arr._geo; return G.row ? (px - G.x0) / G.ITEM : Math.atan((px - G.mid) / G.P) * G.n / Math.PI; }
+
+  // ── The relation space: no N. The bar is K even slots, each 1/K of the weight, laid evenly across it; a pixel is a
+  // slot by division, no arctangent. Slot m (from −(K−1)/2 to (K−1)/2) holds the items at c + H·s for s over the slopes
+  // from tan((m − ½)π/K) to tan((m + ½)π/K); one tangent a layout, tan(π/2K), and tangent addition out to the horizon,
+  // where the end slots hold everything beyond. H = 1/tan(π/K): the middle slot holds the focus alone. The list is asked
+  // only whether an item is there; how many there are is never asked. ──
+  var rel = document.getElementById('rel');
+  function has(i) { return i >= 0 && i < st.end && i <= 1e15; }
+  function edges(K) {                                   // the slot edges' slopes from the focus, centre outward, ×H
+    var h = Math.tan(Math.PI / (2 * K)), t1 = 2 * h / (1 - h * h), H = 1 / t1, half = (K - 1) / 2, cen = [0], ed = [];
+    for (var m = 1; m <= half; m++) { var p = cen[m - 1]; cen.push((p + t1) / (1 - p * t1)); }
+    for (m = 0; m <= half; m++) { var q = cen[m], d = 1 - q * h; ed.push(d <= 1e-12 ? Infinity : H * (q + h) / d); }
+    return { H: H, cen: cen.map(function (v) { return H * v; }), ed: ed };
+  }
+  function lastFrom(lo, cap) {                          // the last item there from lo, up to cap: by doubling, then halving
+    if (!has(lo)) return -1; var step = 1, hi = lo;
+    while (hi + step <= cap && has(hi + step)) { hi += step; step *= 2; if (hi > 1e15) return Infinity; }
+    while (step > 1) { step /= 2; if (hi + step <= cap && has(hi + step)) hi += step; }
+    return hi;
+  }
+  function slots(K) {
+    var E = edges(K), half = (K - 1) / 2, c = st.c, out = [];
+    for (var m = -half; m <= half; m++) {
+      var a = Math.abs(m), inner = a ? E.ed[a - 1] : -E.ed[0], outer = E.ed[a];
+      var lo = m >= 0 ? c + inner : c - outer, hi = m >= 0 ? c + outer : c - inner;
+      var iLo = Math.ceil(lo - 1e-9), iHi = isFinite(hi) ? Math.ceil(hi - 1e-9) - 1 : Infinity;
+      if (m === 0) { iLo = Math.round(c); iHi = iLo; }
+      iLo = Math.max(iLo, 0);
+      var top = iHi < iLo ? -1 : lastFrom(iLo, iHi), rep = Math.round(c + (m < 0 ? -1 : 1) * E.cen[a]);
+      if (top >= 0) rep = clamp(rep, iLo, top === Infinity ? 1e15 : top);
+      if (top >= 1e15) top = Infinity;                   // as far as a double holds: the horizon
+      var count = top < 0 ? 0 : top === Infinity ? Infinity : top - iLo + 1;
+      out.push({ m: m, rep: rep, count: count });
+    }
+    return out;
+  }
+  function drawRel() {
+    var F = fit(rel), g = F.g, W = F.W, K = Kof(W), ITEM = W / K, w = ITEM - 6, h = F.Hh - 14;
+    g.clearRect(0, 0, W, F.Hh);
+    slots(K).forEach(function (s, j) {
+      var depth = s.count <= 1 ? 0 : s.count === Infinity ? 3 : Math.min(3, Math.ceil(Math.log10(s.count)));
+      chip(g, (j + 0.5) * ITEM, F.Hh / 2 + 3, w - 9, h - 9, s.count ? '#' + short(s.rep) : '', s.m === 0 && s.count > 0, depth, !s.count);
+    });
+    rel._geo = { ITEM: ITEM, K: K };
+  }
+
+  // ── Hands. The array turns by the item under the pointer; the relation space moves its focus by the slot. A tap goes
+  // to what was tapped. ──
+  function hands(cv, start, move, tap) {
+    var x0 = 0, moved = false, on = false;
+    cv.addEventListener('pointerdown', function (e) { on = true; moved = false; x0 = e.offsetX; start(x0); cv.setPointerCapture(e.pointerId); cv.classList.add('held'); });
+    cv.addEventListener('pointermove', function (e) { if (!on) return; if (Math.abs(e.offsetX - x0) > 5) moved = true; if (moved) move(x0, e.offsetX); });
+    cv.addEventListener('pointerup', function (e) { if (!on) return; on = false; cv.classList.remove('held'); if (!moved) tap(e.offsetX); else move(x0, e.offsetX, true); });
+    cv.addEventListener('keydown', function (e) { if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); tap(null, e.key === 'ArrowLeft' ? -1 : 1); } });
+  }
+  var f0 = 0, c0 = 0;
+  hands(arr, function () { f0 = st.f; }, function (x0, x, end) {
+    var G = arr._geo; if (!G || G.row) return;
+    st.f = f0 + arrAt(x0) - arrAt(x); if (end) st.f = ((Math.round(st.f) % st.N) + st.N) % st.N; drawArr();
+  }, function (x, step) {
+    var G = arr._geo; if (!G) return;
+    st.f = step ? ((Math.round(st.f) + step) % st.N + st.N) % st.N
+      : G.row ? clamp(Math.round(arrAt(x)), 0, st.N - 1) : ((Math.round(st.f + arrAt(x)) % st.N) + st.N) % st.N;
+    drawArr();
+  });
+  hands(rel, function () { c0 = st.c; }, function (x0, x, end) {
+    var G = rel._geo, E = edges(G.K), half = (G.K - 1) / 2, u = clamp((x0 - x) / G.ITEM, -half, half), a = Math.abs(u),
+        i = Math.floor(a), s = i >= half ? E.cen[half] : E.cen[i] + (E.cen[i + 1] - E.cen[i]) * (a - i);
+    var c = c0 + (u < 0 ? -s : s); c = Math.max(0, c); if (!has(Math.round(c))) c = Math.max(0, lastFrom(0, Math.round(c)));
+    st.c = end ? Math.round(c) : c; drawRel();
+  }, function (x, step) {
+    var G = rel._geo, S = slots(G.K), j = step ? (G.K - 1) / 2 + step : clamp(Math.floor(x / G.ITEM), 0, G.K - 1);
+    if (S[j] && S[j].count) st.c = S[j].rep; drawRel();
+  });
+
+  // ── Controls ──
+  function seg(id, vals, key, label, after) {
+    var el = document.getElementById(id);
+    vals.forEach(function (v) { var b = document.createElement('button'); b.type = 'button'; b.textContent = label(v);
+      b.setAttribute('aria-pressed', String(st[key] === v));
+      b.onclick = function () { st[key] = v; after(); Array.prototype.forEach.call(el.children, function (x, i) { x.setAttribute('aria-pressed', String(vals[i] === v)); }); draw(); };
+      el.appendChild(b); });
+  }
+  var big = function (v) { return v === Infinity ? 'never' : v >= 1e15 ? '10¹⁵' : v >= 1e6 ? '10⁶' : v.toLocaleString('en-US'); };
+  var q = new URLSearchParams(location.search);
+  if (q.has('K')) st.K = +q.get('K'); if (q.has('N')) st.N = +q.get('N');
+  if (q.has('end')) st.end = q.get('end') === 'never' ? Infinity : +q.get('end'); if (q.has('c')) st.c = +q.get('c');
+  if (has(0) && !has(Math.round(st.c))) st.c = lastFrom(0, Math.round(st.c));
+  seg('segK', KS, 'K', function (v) { return v ? String(v) : 'fit'; }, function () {});
+  seg('segN', NS, 'N', big, function () { st.f = 0; });
+  seg('segE', ENDS, 'end', big, function () { st.c = Math.min(st.c, st.end === Infinity ? st.c : st.end - 1); });
+  function draw() { drawArr(); drawRel(); }
+  window.addEventListener('resize', draw);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(draw);
+  draw();
+  window.__toolbars = { st: st, slots: slots, edges: edges, draw: draw };
+})();
+</script>
+</body>
+</html>
