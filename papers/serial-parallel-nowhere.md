@@ -10500,6 +10500,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   nothing, so it says nothing of whether K is small or large; the same geometry is free at every K. Where K falls for a
   thing is where physics steps in: how many parts it has, how it aggregates. That most things have a large K is the
   world's, never the stage's." A reading; no check. Refines R1796, R1669, R1659, R1687. No new number (R1698).
+- **R1802** (23 Dec 2026; Tom: "Test K two routes"; of the wording offered, "Add and record"). The wording: "K's two
+  routes give no number of the series' own. Geometry names no K (R1801), so each route takes it from physics, and where
+  two routes agree the law tying them is physics' own: the counting limit (KMS), the Airy function (FPK). Where their
+  constants differ, the difference is the criterion for telling two counts apart, not the world: for n parts K is about
+  2.07√n by entropy, 3.14√n a standard deviation apart, and 1.65√n by a 75% choice. So K's routes check consistency and
+  do not predict. A number of the series' own would need two routes to one thing's K that physics does not already tie
+  and whose tie hangs on no criterion; none is known. R1698 stands." Checked: the √n coefficient by three criteria,
+  exact (`runs/which-k/criteria.py`); KMS run 1 and FPK reread. Refines R1659, R1801, R1698, R1796. No new number
+  (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -13175,6 +13184,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1799 recorded** (23 Dec 2026): past the quadratic the turns count every law that commutes, each told by a prime's remainder on one ring; a law that does not commute, x³ − 2's, is told by no ring and asks how a prime is a length, a² + 27b²; a thumb's lengths are a ring's law exactly at Euler's idoneal numbers. CLAUDE.md, `plans/prime-share.md`, `plans/prime-guidepost.md` (open question 3 answered), *Reads and Writes* §6a, `docs/files.md`, the changes file.
 - **R1800 recorded** (23 Dec 2026): the primes changed no premise; they showed what the premises hold (the nexus as a turn at three parties, the slot with no angle at every K, the sign the record's) and five limits, kept. CLAUDE.md, `plans/prime-guidepost.md` ("What the primes changed"), *Reads and Writes* §6a, `runs/prime-guidepost/`, `docs/files.md`, the changes file.
 - **R1801 recorded** (23 Dec 2026): relation space says nothing of whether K is small or large; where K falls for a thing is where physics steps in, by its parts. CLAUDE.md, `plans/which-k.md`, *Reads and Writes* §4 "Where physics steps in", `docs/files.md`, the changes file.
+- **R1802 recorded** (23 Dec 2026): K's two routes check consistency and do not predict; where they agree the tie is physics' law, where their constants differ it is a criterion. CLAUDE.md, `plans/which-k.md`, *Reads and Writes* §4 "What K's routes give", `runs/which-k/criteria.py`, `docs/files.md`, the changes file.
 - **Sharing K** (23 Dec 2026; Tom: "yes, work on sharing K"): `plans/sharing-k.md`, `runs/sharing-k/`. One read's K
   slots, the third share free, are K even wedges round the axis and hold the whole. K₁ × K₁ slots for two reads in
   one act lose 0.0817 bits at 2 × 2, tending to (ln 8π − 3)/ln 2 = 0.3234. One read an act with the handover between

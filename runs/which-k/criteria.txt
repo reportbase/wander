@@ -1,0 +1,10 @@
+K / sqrt(n) for n parts, by criterion
+      n  entropy 2^H  one sd apart  75% choice
+     16       2.0656        3.1416      1.6468
+     64       2.0663        3.1416      1.6468
+    256       2.0664        3.1416      1.6468
+   1024       2.0664        3.1416      1.6468
+   4096       2.0664        3.1416      1.6468
+  16384       2.0664        3.1416      1.6468
+limits: sqrt(pi e / 2) = 2.0664, pi = 3.1416, pi / (2 sqrt 2 z_0.75) = 1.6468
+the 75% step constant 2 sqrt(2) z_0.75 = 1.9077 (kms-plan.md: 1.908)
