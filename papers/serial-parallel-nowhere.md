@@ -13087,6 +13087,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   length can be wrong because a law with a length of its own tells it (three bodies balanced at rest, resized ×3, no
   longer balance, until the law's length is resized too); a place and a turn have nothing to be wrong against. No
   ruling; the wording offered is in the note.
+- **What no record tells about time** (23 Dec 2026; Tom: "Work on time"): `plans/untold-time.md`,
+  `runs/untold-time/`. Expected, a start and a pace; found, the whole spacing, since a record has only an order. One
+  rate against another is told by order alone. With the acts' times unknown, the count left free: things moving
+  anyhow 7 an act (R1784's seven is of things that hold still); going evenly 13, three of them time's, start, pace
+  and t to t/(1 + ct) with every distance shrunk; two keeping their distance, or a pull, 12 and two; a law with a
+  rate of its own 11 and one, the start. So a tick is two declarations, evenness and length. No ruling; the wording
+  offered is in the note.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

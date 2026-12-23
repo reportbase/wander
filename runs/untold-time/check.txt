@@ -1,0 +1,19 @@
+1. THE ORDER ALONE. two things that repeat, a at rate 1 and b at rate 0.6180339887; the record: whose round ends next
+   spaced as t^3      places where the order differs: 0
+   as log(1 + t)      places where the order differs: 0
+   as t + 0.9 sin t   places where the order differs: 0
+   first    100 ends: b/a = 0.612903, off by 5.1e-03
+   first   1000 ends: b/a = 0.618123, off by 8.9e-05
+   first  10000 ends: b/a = 0.618123, off by 8.9e-05
+   first 100000 ends: b/a = 0.618018, off by 1.6e-05
+2. WHAT IS LEFT FREE when the acts' times are unknown (small changes; two or three vantages among the things)
+                                                        left free  of them time's   which
+   things that move anyhow, eight acts                   7 an act       all eight   (the times enter nowhere; gap 1e+15)
+   things left to themselves, going evenly                     13               3   start, pace, t^2; gap 1e+13
+   the same, seen from three vantages                          13               3   start, pace, t^2; gap 3e+13
+   the same, two of them keeping their distance                12               2   start, pace; gap 8e+13
+   things that pull on each other                              12               2   start, pace; gap 4e+11
+   the same, and a push outward with a rate of its own         11               1   start; gap 1e+12
+3. THE THIRD NUMBER. things going evenly, and the same with t -> t/(1 + ct), every distance divided by 1 + ct
+   largest change in any share, all six vantages, eight acts: 6.7e-16
+   the first gaps between acts [0.024 0.117 0.026 0.678], the second [0.019 0.083 0.017 0.317]: ratios [0.775 0.713 0.656 0.468]

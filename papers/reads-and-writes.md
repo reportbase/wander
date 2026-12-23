@@ -2457,6 +2457,26 @@ itself and how long the acts took are no record's to tell, being the paint's or 
 the first kind is complete is shown; that the key is complete is not. The sorting is a reading, not searched for.
 **Checked** (`runs/untold/check.py`; `plans/untold.md`).
 
+**What no record tells about time.** A record has an order. Each act opens on the slot the last one kept, so which
+came first is told. How far apart the acts were is not: space them any other way and the record is the same. So what
+is untold is the whole spacing, one number for every act. Order alone does tell one rate against another. Where two
+things repeat and the ends of their rounds are in one record, how many of each there are gives the ratio of their
+rates, finer as the record grows, with no clock and no law. Whether both ran faster together is not told. So a rate,
+like a strength (R1709) and a length (§6; R1786), is told only against another.
+
+A law put in tells more. Read things that move anyhow, and the seven numbers above are free again at every act: that
+count was of things that hold still. Put in that things left to themselves go evenly, and three of time's numbers are
+left: a start, a pace and one more, since a pace that slows cannot be told from a whole that shrinks (t to t/(1 + ct),
+every distance divided by 1 + ct, no share changed). Let two of them keep their distance, or let them pull on each
+other, and a start and a pace are left. Add a push with a rate of its own and only the start is.
+
+The start can only be named, from an act in the record, for under a law that is the same at all times it has nothing
+to be wrong against. The pace is like the length: said to be an amount, it can be wrong, because the world has rates
+of its own. So a tick is two declarations and not one: that the acts are evenly spaced, and how long each spacing is
+(§15). Equal times as those in which a thing left to itself goes equal distances is classical (Neumann 1870; Lange
+1885), and so is the third number (Niederer 1972). The reading was not searched for, and is offered and not ruled.
+**Checked** (`runs/untold-time/check.py`; `plans/untold-time.md`).
+
 **The Tangent Bridge: proved from no standpoint, run from one.** Draw's *Tangent Bridge* proves, in the angle chart,
 the Dirichlet kernel K_N(φ) = sin(Nφ/2)/(N·tan(φ/2)) exact at its places, its error within the Lebesgue constant, ≈
 (2/π)·ln N times the change over one spacing, convergent when the modulus of continuity beats the log. In the slope
@@ -3804,7 +3824,8 @@ Kant and Rovelli are echoes; Klein's programme is the form of the sort.
   is open (R1664, R1706), and so is how one answer comes to be left when a record is read (§15; R1750); what rests on
   it is provisional (R1713).
 - *What sets K for a thing* (R1659), *and what would set a tick* (§15; R1698). Until one of them is named, the cycle
-  predicts nothing of its own.
+  predicts nothing of its own. The second is two questions, what makes the acts even and how long each one is (§11;
+  offered and not ruled).
 - *What lies across a read*, and which laws of the world are not the same in a mirror (§5, §7; R1739, R1744, R1770,
   R1771, R1773). A read's orientation is made and changed by nothing in a cycle, and by itself is no fact; a pair's is
   given by the members outside it, and two reads' by a paint, or a law of paint, that is not the same in a mirror.
@@ -3887,6 +3908,8 @@ order, the map from the records and the checklist of what must survive are in `p
   (arXiv:1908.04006).
 - Isaksen, D. C. (2002). A cohomological viewpoint on elementary school arithmetic. *American Mathematical Monthly*
   109(9), 796–805. (As an encyclopedia page cites it; the paper not opened.)
+- Lange, L. (1885). Ueber das Beharrungsgesetz. *Berichte der Königlich Sächsischen Gesellschaft der Wissenschaften,
+  Math.-phys. Classe* 37, 333–351.
 - Letac, G. (1977). Which functions preserve Cauchy laws? *Proceedings of the American Mathematical Society* 67(2),
   277–286.
 - Lindstrom, P. (2019). Universal coding of the reals using bisection. *CoNGA '19*, ACM.
@@ -4053,7 +4076,10 @@ order, the map from the records and the checklist of what must survive are in `p
 - Mercator, G. (1569). *Nova et aucta orbis terrae descriptio ad usum navigantium emendate accommodata.* Duisburg.
 - Mikkola, S. and Tanikawa, K. (1999). Explicit symplectic algorithms for time-transformed Hamiltonians. *Celestial
   Mechanics and Dynamical Astronomy* 74, 287–295.
+- Neumann, C. (1870). *Ueber die Principien der Galilei-Newton'schen Theorie.* Teubner, Leipzig.
 - Newton, I. (1687). *Philosophiæ Naturalis Principia Mathematica.* London.
+- Niederer, U. (1972). The maximal kinematical invariance group of the free Schrödinger equation. *Helvetica Physica
+  Acta* 45, 802–810.
 - Niven, I. (1956). *Irrational Numbers.* Carus Mathematical Monographs 11. Mathematical Association of America.
 - Peano, G. (1889). *Arithmetices principia, nova methodo exposita.* Turin: Bocca. (The publisher from memory.)
 - Poincaré, H. (1895). Analysis situs. *Journal de l'École Polytechnique* (2) 1, 1–121. (The journal and pages from

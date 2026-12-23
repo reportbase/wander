@@ -1,3 +1,5 @@
+*What no record tells about time (23 Dec 2026, Tom: "Work on time").* `plans/untold-time.md`, `runs/untold-time/check.py` (about 7 s): a record tells the order of its acts and not their spacing; a law put in leaves a start and a pace; a tick is two declarations, that the acts are even and how long each is. A passage in *Reads and Writes* §11; not ruled.
+
 *Which thumbs give exact points (23 Dec 2026, Tom: "Thumbs and exact points"; "Add and record"; R1787).* `runs/prime-share/thumbs.py` and `thumbs.txt` (three parts, about 40 s, `python3 -I`): four exact points for a thumb in the square class of 1, six for 3, two otherwise, over 225 thumbs; steps home only 1, 2, 3, 4, 6; the naming t ↦ 1/t keeps the count and leaves only t = 1. In `papers/reads-and-writes.md` §6a.
 
 *§6a reread (23 Dec 2026, Tom: "Read 6a through").* `papers/reads-and-writes.md` §6a: the prime passages R1775 to R1785 gathered as "Why the prime shares are as they are", after "The same density at a prime"; pointers turned upward; two repeats cut; no number changed.

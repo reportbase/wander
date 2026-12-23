@@ -542,3 +542,7 @@ open question no longer asks what the dual vantage declares.*
 *23 December 2026: R1787 recorded (Tom: "Thumbs and exact points"; "Add and record"). §6a has "Which thumbs give exact
 points" after "Why there are four exact points", and the group's heading and closing note name it; §2's "Its thumb is
 1" points to it.*
+*23 December 2026: §11 has "What no record tells about time" (Tom: "Work on time"): the order of the acts is told and
+their spacing is not; one rate is told against another by order alone; a law put in leaves a start and a pace; a tick
+is two declarations, that the acts are even and how long each is. The open question on the tick points to it. Offered
+and not ruled (`plans/untold-time.md`).*
