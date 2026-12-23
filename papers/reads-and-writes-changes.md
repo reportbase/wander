@@ -572,3 +572,5 @@ references.*
 *23 December 2026: R1793 recorded (Tom: "Test the gap at eight"; "Add and record"). §3's "Composition stops at eight"
 no longer ends on a gap: at eight the half points cannot be had without preferring a party. Conway and Smith 2003
 added to the references.*
+*23 December 2026: R1794 recorded (Tom: "Why three"; "Add and record"). §3 has "Why three" after "Composition stops at
+eight", before the passage on n parties and the handover. Hamilton 1843 added to the references.*

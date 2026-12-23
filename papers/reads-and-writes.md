@@ -1274,6 +1274,19 @@ point and at eight they forbid it: the primes' clean order at eight is a choice 
 1923; Coxeter 1946), seven of them about the whole octets (Conway and Smith 2003); the reading is the series'
 (`runs/pair-three-parties/eight.py`).
 
+**Why three** (R1794). Three is the one count of parties at which the renaming of the parties is a turn and the turns
+are relations. The renaming a to b to … to a, as a table on the legs, keeps the sense exactly when the count is odd (2
+to 9 parties, by its determinant). The turns compose as relations, a sphere that keeps length, only where their free
+directions, n(n − 1)/2, match a composing sphere's, 0, 1 or 3, the 7 of eight parts bracketing freely for no turns
+(above): at two parties and three, and checked at three on 500 random whole quadruples, each a turn of the legs and
+composing as they compose. So three alone has a nexus the premises give (above): at two the renaming is a mirror, from
+four on the turns are not relations, and at seven the renaming is no relation. As two alone keeps the stage under the
+handover (below), three alone has the nexus as a turn. Three renamings bring every leg home and the relation turned
+round, as a full round about a leg does; six bring it home. That is the sign by which (a, b) and (−a, −b) are one share
+on the line (§5), kept by a turn and not seen by a read. This says why three in the series, not why space has three
+dimensions. Classical: the turns of three as quadruples (Rodrigues 1840; Hamilton 1843), the composing sizes (Hurwitz
+1898); the reading is the series' (`runs/pair-three-parties/why-three.py`).
+
 For n parties the two that land together carry weights as t^(n − 2) to 1, and only at two is that 1 to 1. Of two,
 three and four parties, two alone have both a composition and a handover that leaves the stage as it was. Checked in
 whole numbers and by quadrature (`plans/pair-three-parties.md`); each piece is classical (that an evenly drawn turn
@@ -4110,6 +4123,8 @@ order, the map from the records and the checklist of what must survive are in `p
   *Physics Letters A* 128, 391–394.
 - Haar, A. (1933). Der Massbegriff in der Theorie der kontinuierlichen Gruppen. *Annals of Mathematics* 34, 147–169.
 - Hall, R. R. (1970). A note on Farey series. *Journal of the London Mathematical Society* (2) 2, 139–148.
+- Hamilton, W. R. (1843). On a new species of imaginary quantities connected with a theory of quaternions.
+  *Proceedings of the Royal Irish Academy* 2, 424–434. (Not opened.)
 - Hammer, S. (1945). Estimating ore masses in gravity prospecting. *Geophysics* 10(1), 50–62.
 - Hardy, G. H. (1915). On the expression of a number as the sum of two squares. *Quarterly Journal of Mathematics* 46,
   263–283.
