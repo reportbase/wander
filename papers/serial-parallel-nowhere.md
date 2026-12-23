@@ -10482,6 +10482,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   ring exactly where the discriminant is a square; a thumb's lengths a ring's law exactly at Euler's idoneal numbers to
   100; x³ − 2 split exactly at a² + 27b² below 100,000. Classical, not searched. Refines R1790, R1776, R1787. No new
   number (R1698).
+- **R1800** (23 Dec 2026; Tom: "What's next"; of the three Claude offered, "What the primes changed"; then, of the
+  wording Claude offered, "Add and record"). The wording: "The primes changed no premise. Tested against them over R1775
+  to R1799, no premise was added, withdrawn or moved. What changed is what the premises were seen to hold: three parties
+  have the nexus as a turn, the renaming at length 1 (R1791, R1794); the slot is told with no angle at every K, not only
+  at 2ⁿ (R1795, R1796); and the sign is the record's (R1798). Five limits are recorded and kept, none closed: 3 on the
+  line (R1789), the half points at eight (R1793), which K (R1796), a read telling a three-party turn apart (R1797), and
+  the laws that do not commute (R1799). The stage, the linear rule, the thumb at 1, the handover and the pair were left
+  as they were. Where the premises reach the primes they agree with the classical results, and that agreement is about
+  the mathematics, not the world (R1652). The primes are counted, not made (R1790), so they give the series no origin of
+  its own and no new number (R1698)." All twenty checks of the arc rerun and the same
+  (`runs/prime-guidepost/reproduce.sh`, about 2.5 minutes). A synthesis; no new result. Refines R1775 to R1799, R1652,
+  R1698. No new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -13155,6 +13167,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1798 recorded** (23 Dec 2026): the sign no read sees is the record's: on the line two crossings of the join, at three parties told by a record of the directions in steps under a half turn, and never by where a relation is. In *Reads and Writes* §3 and §5, `CLAUDE.md`, `plans/unseen-sign.md`, `plans/prime-guidepost.md` and `runs/unseen-sign/check.py`.
 - **R1795 to R1798 reread** (23 Dec 2026; Tom: "Read it through"): the four new passages and their pointers read in place. R1795 and R1796 point to §5's "What crosses the join" for the slot as crossings instead of restating it; R1795 ties its order-free split to "A browse of K" above it and its member count to §2; Part I's pointer drops a repeated n − 1; R1794 points on to R1798 for the sign; R1797 names §6a for R1795. No number changed; no new rule.
 - **R1799 recorded** (23 Dec 2026): past the quadratic the turns count every law that commutes, each told by a prime's remainder on one ring; a law that does not commute, x³ − 2's, is told by no ring and asks how a prime is a length, a² + 27b²; a thumb's lengths are a ring's law exactly at Euler's idoneal numbers. CLAUDE.md, `plans/prime-share.md`, `plans/prime-guidepost.md` (open question 3 answered), *Reads and Writes* §6a, `docs/files.md`, the changes file.
+- **R1800 recorded** (23 Dec 2026): the primes changed no premise; they showed what the premises hold (the nexus as a turn at three parties, the slot with no angle at every K, the sign the record's) and five limits, kept. CLAUDE.md, `plans/prime-guidepost.md` ("What the primes changed"), *Reads and Writes* §6a, `runs/prime-guidepost/`, `docs/files.md`, the changes file.
 - **Sharing K** (23 Dec 2026; Tom: "yes, work on sharing K"): `plans/sharing-k.md`, `runs/sharing-k/`. One read's K
   slots, the third share free, are K even wedges round the axis and hold the whole. K₁ × K₁ slots for two reads in
   one act lose 0.0817 bits at 2 × 2, tending to (ln 8π − 3)/ln 2 = 0.3234. One read an act with the handover between

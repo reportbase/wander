@@ -1865,8 +1865,9 @@ edges are remainders, and K = 2 is free on the line and at every odd prime.
 
 **Why the prime shares are as they are.** The same arithmetic, one relation at a time: what a prime share is, which
 primes have one, the horizon and the nexus at a prime, the primes 2 and 3, why there are four exact points, which thumbs
-give any, what turns count each prime, and which laws past the quadratic a ring tells. Each piece is classical and named
-where it is used; what the series adds is the reading (R1775 to R1779, R1781, R1782, R1785, R1787, R1789, R1790, R1799).
+give any, what turns count each prime, which laws past the quadratic a ring tells, and what the primes changed. Each
+piece is classical and named where it is used; what the series adds is the reading (R1775 to R1779, R1781, R1782, R1785,
+R1787, R1789, R1790, R1799, R1800).
 
 *A prime share is one relation.* A relation in lowest terms is two others composed, neither an exact point, exactly when
 a² + b², its 2s taken out, is not a prime (8,706 relations below 120, every divisor tried). So a prime share is one
@@ -2002,6 +2003,17 @@ relations do not commute (§3, R1792) is another matter and not this one. Classi
 Kronecker–Weber (Kronecker 1853; Weber 1886), the density of each law (Chebotarev 1926), the idoneal numbers and x³ − 2
 (Euler; Gauss; both in Cox 1989), the program (Langlands 1970); the reading is the series'
 (`runs/prime-share/beyond.py`).
+
+*What the primes changed* (R1800). No premise. Tested against the primes over R1775 to R1799, no premise was added,
+withdrawn or moved. What changed is what the premises were seen to hold: three parties have the nexus as a turn, the
+renaming at length 1 (§3, R1791, R1794); the slot is told with no angle at every K, not only at 2ⁿ (above, R1795; §4,
+R1796); and the sign is the record's (§3, R1798). Five limits are recorded and kept, none closed: 3 on the line (above,
+R1789), the half points at eight (§3, R1793), which K a read uses (§4, R1796), a read telling a three-party turn apart
+(§3, R1797), and the laws that do not commute (above, R1799). The stage, the linear rule, the thumb at 1, the handover
+and the pair were left as they were. Where the premises reach the primes they agree with the classical results, and that
+agreement is about the mathematics, not the world (R1652). The primes are counted, not made (R1790), so they give the
+series no origin of its own and no new number (R1698). Every check of the arc, twenty, reproduces
+(`runs/prime-guidepost/reproduce.sh`; the map, `plans/prime-guidepost.md`).
 
 *Why there are four exact points.* Because only the nexus is its own mirror up to a turn (R1785). An exact point is a
 share that relating by itself brings home. Of every share b/a in lowest terms with a and |b| up to 60, the horizon

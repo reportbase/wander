@@ -4,7 +4,7 @@
 relation space is needed to create the primes"; "maybe primrs can be used to help model the relation space for every
 thing to click into place"; "Lay out the map".
 
-A map of what the series' premises do with the arithmetic of the primes, from R1775 to R1794. It is a plan, not a
+A map of what the series' premises do with the arithmetic of the primes, from R1775 to R1799. It is a plan, not a
 ruling: it records no new result and changes nothing in the paper. Each row names the ruling that holds it and the
 check that runs it.
 
@@ -60,6 +60,23 @@ testing against, and it holds only as long as they are tested against and not ai
 - **Where the premises stop, the primes still have something to say.** That is where the limits are: 3 on the line,
   the half points at eight.
 
+## What the primes changed (R1800)
+
+23 December 2026. Tom: "What the primes changed"; "Add and record".
+
+No premise. Over R1775 to R1799 no premise was added, withdrawn or moved; each result came out of something already put
+in (the half point from no party preferred, the four exact points from the thumb at 1, the turns from relating).
+
+- **Seen to hold:** three parties have the nexus as a turn, the renaming at length 1 (R1791, R1794); the slot is told
+  with no angle at every K, not only at 2ⁿ (R1795, R1796); the sign is the record's (R1798).
+- **Limits, kept:** 3 on the line (R1789); the half points at eight (R1793); which K (R1796); a read telling a
+  three-party turn apart (R1797); the laws that do not commute (R1799).
+- **Left as they were:** the stage, the linear rule, the thumb at 1, the handover, the pair.
+- **What the agreement is:** about the mathematics, not the world (R1652). The primes are counted, not made (R1790),
+  and give the series no origin of its own and no new number (R1698).
+
+All twenty checks rerun and the same (`runs/prime-guidepost/reproduce.sh`, about 2.5 minutes).
+
 ## Open, roughly in order of promise
 
 1. **Packaging.** Answered (R1795): members packaged add, and the primes say nothing of them; reads one inside another
@@ -82,3 +99,4 @@ testing against, and it holds only as long as they are tested against and not ai
 - Do not say this explains why space has three dimensions (R1794).
 - The six-point stage and the sixth turn on the line are not the series' own (R1787, R1789).
 - At eight, say "forbid", from "no party preferred" (R1793).
+- Say the primes showed what the premises hold, never that they added, forced or moved one (R1800).
