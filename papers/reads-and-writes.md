@@ -1308,6 +1308,23 @@ by which (a, b) and (−a, −b) are one share on the line (§5), kept by a turn
 in the series, not why space has three dimensions. Classical: the turns of three as quadruples (Rodrigues 1840; Hamilton
 1843), the composing sizes (Hurwitz 1898); the reading is the series' (`runs/pair-three-parties/why-three.py`).
 
+**How a prime splits at three parties** (R1797). Every prime splits there. Up to a turn of length 1 taken after it, each
+odd prime p is a length in p + 1 ways (all below 50, out of its 24(p + 1) turns, above), and 2 in one way, which holds
+the three pairs' nexuses, (1; 1, 0, 0), (1; 0, 1, 0) and (1; 0, 0, 1): 2 comes from the nexus here as on the line (§6a).
+On the line 2 splits once, a prime 4k + 1 twice, a relation and its mirror, and a prime 4k + 3 not at all. The p + 1
+ways are the p + 1 classes of shares by their remainders at p (§6a, "The same density at a prime"): taken at p, a
+three-party relation is a table of two rows and two columns, one of length p sends every pair onto one line, and that
+line is a share at p, home and the horizon included; each way names one share and the ways name them all. A split prime
+is a turn of the three-party directions in whole numbers over p, keeping length and not mirroring, 12(p + 1) of them;
+(1; 1, 1, 0) turns the legs to (1/3, 2/3, 2/3), (2/3, 1/3, −2/3) and (−2/3, 2/3, −1/3). On the line a turn over p comes
+only at the primes 4k + 1. That a read tells such a turn apart is not shown. A length factors one way once the order of
+its primes is chosen, and the other order gives other factors: (1; 1, 1, 0)(1; 2, 0, 0) = (−1; 3, 1, −2) is (−3/2; −1/2,
+1/2, −1/2) then (1/2; −3/2, 1/2, 3/2) with 3 first, and (−2; 0, 0, 1) then (0; −1, −1, 1) with 5 first (seven orders
+checked, from 3·5 to 13·5, each one way). That is R1795's in order, at three parties; a whole number is not one way,
+every way of 3 dividing 3 itself. Classical: the primes of the three-party relations and their factoring in order
+(Hurwitz 1919; Conway and Smith 2003, cited from memory); the reading is the series'
+(`runs/pair-three-parties/primes.py`).
+
 **What the vantage has.** One hemisphere faced has a home and a horizon: the direction faced and the one across it.
 (In space a whole ring of directions lies across, and home with each is a read of its own; §10, R1772. What is said
 here is said of each.) They are anchored, neither had without the other, and different (R1689); and with no size there

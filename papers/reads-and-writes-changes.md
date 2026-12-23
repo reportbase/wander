@@ -587,3 +587,7 @@ I's "Packaging is a way of writing" points to it. No number is changed.*
 and its trade-off": nothing in the premises or the primes picks K; the stage and the paint run one way in K; φ(K) prices
 naming the edges, and the slot is told by signs at every K. §6a's "What the composition forces of K" points to it. No
 number is changed.*
+
+*23 December 2026: how a prime splits at three parties (Tom: "Three-party primes"; "Add and record"; R1797). §3, after
+"Why three": every prime splits, each odd prime p in p + 1 ways, one for each share at p; a split prime is a turn of the
+directions over p; a length factors one way once the order of its primes is chosen. No number is changed.*

@@ -44,6 +44,7 @@ testing against, and it holds only as long as they are tested against and not ai
 | Members packaged | forced: they add, n − 1 relations of two | nothing to say | R1795 | `runs/prime-share/packaging.py` |
 | Reads one inside another | forced: they multiply; in order for any factoring, in no order only over parts that share no factor | agree: the Chinese remainder theorem, finest at prime powers | R1795 | `packaging.py` |
 | Which K | not reached: whole and 2 or more, and nothing in the stage or the paint picks one | they price naming the edges, φ(K), not telling the slot | R1796 | `runs/which-k/check.py` |
+| Primes at three parties | forced: every prime splits, odd p in p + 1 ways, 2 in one | agree: the ways are the shares at p; factoring one way in a chosen order | R1797 | `runs/pair-three-parties/primes.py` |
 
 ## The pattern
 
@@ -66,8 +67,9 @@ testing against, and it holds only as long as they are tested against and not ai
 3. **The laws beyond the quadratic.** Only the quadratic laws were checked (R1790). Kronecker–Weber says turns give
    every commutative law, and that has not been checked in the series' terms. Past it lies Langlands, which is open in
    general.
-4. **The three-party primes.** At three parties every prime is a length, in 24(p + 1) turns (R1791). How a prime
-   splits there, and whether the reads see it, is unasked.
+4. **The three-party primes.** Answered (R1797): every prime splits, each odd prime p in p + 1 ways, one for each
+   share at p; a split prime is a turn of the directions over p; a length factors one way once the order of its
+   primes is chosen. That a read tells such a turn apart is not shown.
 5. **A sign the reads don't see.** On the line, (a, b) and (−a, −b) are one share, so a share comes round when its
    relation has turned only half way; at three parties a full round about a leg is −1 (R1794). What, if anything, a
    read could tell from that sign is unasked. Spin stays out of the paper (R1794).
