@@ -10402,6 +10402,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   Put in: that the world's laws are the same everywhere and every way round, physics' and not shown here. Classical
   pieces (Galileo's square and cube; a frame chosen from inside the data), the reading not searched
   (`plans/eight.md`, `runs/eight/check.py`). Refines R1784, R1771, R1766, R1613. No new number (R1698).
+- **R1787** (23 Dec 2026; Tom: "What's next"; of the three Claude offered, "Thumbs and exact points"; then, of the
+  wording Claude offered, "Add and record"). The wording: "Which thumbs give exact points is set by the thumb's square class: a thumb that is a fraction gives four, the stage of the thumb 1 told in other units; a thumb of √3 times a fraction gives six, the sixth and twelfth turns; every other thumb gives two, home and the horizon; and no thumb gives a turn of any other order. Naming a as b turns t into 1/t and keeps the count, and the one thumb it leaves where it is is 1: so the series' four exact points are those of the one stage that has no unit and that the naming leaves alone. This is classical (Niven 1956; the crystallographic restriction); the reading is the series'." Square class 1 gives four, 3 gives six, any other
+  two, over 225 thumbs with no exception; steps home only 1, 2, 3, 4, 6; t and 1/t share a count, and t = 1/t only at
+  1. Classical, not searched. Refines R1785, R1761. No new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -13060,6 +13064,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1782 recorded** (23 Dec 2026): at 2 the orientation has nothing to hold. In *Reads and Writes* §5 and §6a, `CLAUDE.md`, `plans/prime-share.md` and `runs/prime-share/orientation-two.py`.
 - **R1785 recorded** (23 Dec 2026): there are four exact points because only the nexus is its own mirror up to a turn. In *Reads and Writes* §6a, `CLAUDE.md`, `plans/prime-share.md` and `runs/prime-share/exact-points.py`.
 - **§6a of *Reads and Writes* reread** (23 Dec 2026; Tom: "What's next"; "Read 6a through"): the eight prime passages (R1775 to R1779, R1781, R1782, R1785) moved out of the "Five classical results" into a group of their own, "Why the prime shares are as they are", after "The same density at a prime", so their pointers to "A prime is a K", Fermat and "Where it is" now run upward; two repeated sentences cut; the file pointers gathered into one closing note. No number changed, no ruling.
+- **R1787 recorded** (23 Dec 2026): which thumbs give exact points is the thumb's square class, and thumb 1 is the one the naming leaves alone. In *Reads and Writes* §2 and §6a, `CLAUDE.md`, `plans/prime-share.md` and `runs/prime-share/thumbs.py`.
 - **Sharing K** (23 Dec 2026; Tom: "yes, work on sharing K"): `plans/sharing-k.md`, `runs/sharing-k/`. One read's K
   slots, the third share free, are K even wedges round the axis and hold the whole. K₁ × K₁ slots for two reads in
   one act lose 0.0817 bits at 2 × 2, tending to (ln 8π − 3)/ln 2 = 0.3234. One read an act with the handover between
