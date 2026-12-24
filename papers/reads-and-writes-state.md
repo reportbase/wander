@@ -123,10 +123,6 @@ Held, not ruled:
    timing found is long enough to tell, and the words found ("irregular", "non-periodic") lean against a clock
    (`plans/baf-plan.md`).
 
-From the Parts II and III read-through (23 Dec 2026):
-4. §16, "What counts", quotes Tom's "The stretch goal is new results, and that now seems more and more likely", which
-    stands against R1698 and R1802; whether to keep it as dated history or say so beside it.
-
 ## Open questions
 
 The paper's own list is the Closing's "Open questions" (the map gives its line); the first are of relation space,

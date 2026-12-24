@@ -852,3 +852,8 @@ and "The turn" with it, and C3.11. C0.5 added. No ruling changed.*
 small is physics' to say" adds the moving byte: built bit by bit against a moving stream the cycle's K goes as OWJ's; on
 the Jena wind it is set by the wind's own times to leave a slot, written over its spells, the cycle's K and not the
 wind's. C4.25 added. The state page is unchanged: no premise, limit or item for Tom moved. No new number (R1698).*
+
+*24 December 2026: §16 "What counts" keeps Tom's words on the stretch goal and says beside them, in "Where the stretch
+goal stands", that no number of the series' own has been found, that the goal is open to an AI reader, and what would
+count (Tom, asked about a line beside the quote: "this is for ai exploration and iteration."). Its item left the state
+page. No claim or ruling changed. No new number (R1698).*
