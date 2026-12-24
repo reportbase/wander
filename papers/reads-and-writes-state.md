@@ -131,8 +131,7 @@ From the Parts II and III read-through (23 Dec 2026):
     standing about it, and the orientation giving where.
 10. §16, "What counts", quotes Tom's "The stretch goal is new results, and that now seems more and more likely", which
     stands against R1698 and R1802; whether to keep it as dated history or say so beside it.
-11. §15, "The hypothesis's neighbours", is "cited from memory, to be checked"; and two "not found" give no depth ("The
-    π-free core, exact" in §16, the Closing's "Searched for").
+11. Two "not found" give no depth ("The π-free core, exact" in §16, the Closing's "Searched for").
 12. R1233 is cited in §12 ("Find the z") and by `plans/gmf-plan.md`, but SPN has no entry for it.
 13. §9's worked example rests on `runs/two/two_thumbs.py`, which has no saved output, so `checks.sh` does not cover it.
 

@@ -780,6 +780,12 @@ Scully and Drühl 1982 ends at 2213; Zurek's many holders of one record is Zurek
 on the waves in a turning ring of fluid, a K: a quiet ring's band does not wear with the wait. Claim C4.23; no ruling
 changed.*
 
+*24 December 2026: §15, "The hypothesis's neighbours", checked (Tom: "yes, check the neighbours passage";
+`plans/references-check.md`, its last section). Each neighbour now has a reference and what is near in it: Peirce and
+Heraclitus had nothing said of them, Leibniz's monads have no windows, Wheeler gives his sentence as Bohr's point, and
+"geometry = order + number" is quoted from Sorkin 2003, not laid on the letter of 1987. Zuse and Fredkin were not opened.
+Claim C15.3 and the state page with it; no claim changed.*
+
 *24 December 2026: PBC (Tom: "yes, test the point between two counts"). §4, "Point and band are one thing", gains a
 passage: with the band's ends close together the count rests only if a whole count stands between them. Claim C4.24;
 no ruling changed.*

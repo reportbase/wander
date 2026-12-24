@@ -3613,12 +3613,17 @@ momentum by 4π(μ/M)(v_rel/c) an orbit, aimed reads lose only third order (RWC 
 relativity aberration is cancelled by velocity terms, Carlip 2000); a clock per pair keeps momentum exactly. Open: a
 first read, what sets a tick, whether the limit is reached.
 
-**The hypothesis's neighbours** (cited from memory, to be checked): Heraclitus; Leibniz's monads (1714); Whitehead's
-*Process and Reality* (1929), the nearest ("the many become one, and are increased by one"); Peirce; Zuse (1969),
-Fredkin and Wolfram (2002, 2020); Wheeler ("no elementary phenomenon is a phenomenon until it is a registered
-phenomenon"); Rovelli (1996); causal sets (Bombelli, Lee, Meyer and Sorkin 1987, "order plus number equals geometry").
-What the series adds is the sort by a test, and the classical result wherever the cycle can be computed (R1229); unlike
-Rovelli's, no thing here reads (R1679).
+**The hypothesis's neighbours** (checked on 24 December 2026, `plans/references-check.md`). The nearest is Whitehead's
+*Process and Reality* (1929): "The many become one, and are increased by one" (p. 32), each new thing the togetherness
+of the many it finds and one more among the many it leaves. Older: Heraclitus's fire, "with measures of it kindling, and
+measures going out"; Leibniz's monads (1714), each state a consequence of the one before and each a mirror of the whole,
+but with no windows, so nothing one does is left for another to meet, as a write is; Peirce (1891), the laws of nature
+as habits that grew. The world as a computation: Zuse (1969), Fredkin (1990), Wolfram (2002, 2020). In physics: Wheeler,
+putting Bohr's point in a sentence, "No elementary phenomenon is a phenomenon until it is a registered (observed)
+phenomenon" (1983); Rovelli (1996), a thing's state only relative to another, any thing able to be the observer; causal
+sets (Bombelli, Lee, Meyer and Sorkin 1987), "geometry = order + number" in Sorkin's later words (2003). What the series
+adds is the sort by a test, and the classical result wherever the cycle can be computed (R1229); unlike Rovelli's, no
+thing here reads (R1679).
 
 **The tick on a write that keeps** (ZNO). Two kinds of write have two limits. A write that adds an amount goes to a
 continuous law as the tick shrinks. A write that keeps a slot goes to nothing happening at all, and at any tick what it
@@ -4770,7 +4775,7 @@ usually cited.
 - Parry, W. (1964). Intrinsic Markov chains. *Transactions of the American Mathematical Society* 112, 55–66.
 - Vicsek, T., Czirók, A., Ben-Jacob, E., Cohen, I. and Shochet, O. (1995). Novel type of phase transition in a system of
   self-driven particles. *Physical Review Letters* 75(6), 1226–1229.
-- Whitehead, A. N. (1929). *Process and Reality*. Macmillan.
+- Whitehead, A. N. (1929). *Process and Reality: An Essay in Cosmology*. Macmillan. (Opened at p. 32.)
 - Triggs, B., McLauchlan, P. F., Hartley, R. I. and Fitzgibbon, A. W. (2000). Bundle adjustment: a modern synthesis.
   In *Vision Algorithms: Theory and Practice*, LNCS 1883, 298–372. Springer.
 - Wildberger, N. J. (2005). *Divine Proportions: Rational Trigonometry to Universal Geometry*. Wild Egg.
@@ -4915,3 +4920,24 @@ checked on 24 December 2026 (`plans/references-check.md`).*
 - Ward, W. (1988). Proportionate rocker balance. US Patent 4,792,002.
 
 *Added with the mechanism's search, 22 December 2026; its front page and first two columns were read.*
+
+- Bombelli, L., Lee, J., Meyer, D. and Sorkin, R. D. (1987). Space-time as a causal set. *Physical Review Letters* 59(5),
+  521–524. (Abstract only.)
+- Burnet, J. (1920). *Early Greek Philosophy*, 3rd ed. A. & C. Black. (Heraclitus, Burnet's fragment 20, Diels's 30.)
+- Fredkin, E. (1990). An informational process based on reversible universal cellular automata. *Physica D* 45(1–3),
+  254–270. (Not opened; its title and pages only.)
+- Leibniz, G. W. (1714). *Monadology*. In R. Latta (trans.), *The Monadology and Other Philosophical Writings*, Oxford,
+  1898. (§§7, 22 and 56.)
+- Peirce, C. S. (1891). The architecture of theories. *The Monist* 1(2), 161–176.
+- Rovelli, C. (1996). Relational quantum mechanics. *International Journal of Theoretical Physics* 35(8), 1637–1678.
+- Sorkin, R. D. (2003). Causal sets: discrete gravity. arXiv:gr-qc/0309009.
+- Wheeler, J. A. (1983). Law without law. In J. A. Wheeler and W. H. Zurek (eds.), *Quantum Theory and Measurement*,
+  182–213. Princeton University Press.
+- Wolfram, S. (2002). *A New Kind of Science*. Wolfram Media. (Opened at p. 486.)
+- Wolfram, S. (2020). A class of models with the potential to represent fundamental physics. *Complex Systems* 29(2),
+  107–536.
+- Zuse, K. (1969). *Rechnender Raum*. Vieweg. (Not opened; as catalogues and Wolfram 2020, which lists its article of
+  1967, give it.)
+
+*Added with §15's neighbours, 24 December 2026; each read at the passage used except where marked
+(`plans/references-check.md`).*
