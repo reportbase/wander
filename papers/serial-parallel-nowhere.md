@@ -13912,6 +13912,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   not follow from the page alone; its exponents are 1, 3, 5, 11, 21, 43. No new number (R1698).
 - **The model at the front** (24 Dec 2026; Tom: "yes, put it at the front of the paper"). *Reads and Writes* opens with
   "The model on one page"; §3 has the join in place of the peak (refining how R1751's α = 0 is had). No ruling changed.
+- **Drop one thing** (24 Dec 2026; Tom: "this document is for ai iteration and exploration."; "yes, add the table
+  under the first page"). A table under the first page: what is left when each of the five things is dropped or
+  changed, and what is open. Working it out found a fault in the two entries above: the join alone does not set α to
+  0, since every α above −2 closes into a ring, two buckets at α = 2 (`runs/one-page/drop.py`). What does is that
+  going past the last place changes only the names. Put right in the paper, the claims and the plan. No ruling
+  changed, no new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

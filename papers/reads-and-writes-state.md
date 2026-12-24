@@ -55,7 +55,8 @@ Before taking a number, check it is free: `grep -c '\*\*R1234\*\*' papers/serial
 ## What is put in
 
 The paper's first page, "The model on one page", has it as five things, three of them the read's (24 Dec 2026). Where
-each of the eight below went is in `plans/one-page-model.md`. A change to a premise changes that page too.
+each of the eight below went is in `plans/one-page-model.md`. Under it is a table of what is left when each is
+dropped, with what is open. A change to a premise changes that page too.
 
 Named wherever a chain is stated; never "from nothing" (R1716).
 

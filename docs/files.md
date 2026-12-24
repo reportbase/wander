@@ -62,9 +62,10 @@ C4.18.
 
 *`plans/one-page-model.md` (24 Dec 2026, Tom: "yes, write the one page model").* The whole model on one page, since
 the same day the paper's first section: three things put in for the read (mixture, none preferred, K places joined),
-one for the write, one for size. The join gives α = 0, so the density's peak need not be put in. The levels law does
-not follow from the page alone; with what it puts in, its exponents are 1, 3, 5, 11, 21, 43, each level down tending
-to twice the bits. Check: `runs/one-page/check.py`, its output beside it.
+one for the write, one for size. Closing by a change of names alone gives α = 0, in place of the density's peak. The
+levels law does not follow from the page alone; with what it puts in, its exponents are 1, 3, 5, 11, 21, 43, each
+level down tending to twice the bits. Check: `runs/one-page/check.py`, and `runs/one-page/drop.py`, what is left when
+each thing is dropped, their outputs beside them.
 
 *`plans/kinds-of-count.md` (24 Dec 2026, Tom: "yes, look at the kinds of count").* Whether handed, found and drawn are
 all: they say what tells a count and are not kinds of it, and asked in order (the law, the amounts, the past, chance)

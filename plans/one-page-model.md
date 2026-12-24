@@ -5,6 +5,12 @@ modeling and decreased complexity of the conceptualization"; "yes, write the one
 paper's first page (Tom: "yes, put it at the front of the paper"), where it carries its section numbers; the paper's
 copy is the one to change. No ruling has its number. Checked by `runs/one-page/check.py`.
 
+**Corrected the same day**, while the table of what is left when a thing is dropped was worked out
+(`runs/one-page/drop.py`). The page said that the join alone sets α to 0. It does not: every α above −2 closes into a
+ring of K like places, two buckets at α = 2 among them. What sets α to 0, and γ to 1, is that going on past the last
+place changes nothing but the names. So the peak is exchanged for that and not saved. Lines 3, *The turn* and "What is
+gained" are put right below.
+
 ---
 
 **Put in for the read: three things.**
@@ -12,14 +18,14 @@ copy is the one to change. No ruling has its number. Checked by `runs/one-page/c
 1. **Mixture.** There is relation a and relation b, and a read is every mixture of the two, all a to all b.
 2. **None preferred.** Neither has a size, and naming a as b changes nothing.
 3. **K places, joined.** A read has a finite number K of places, all alike. One step, itself a mixture, carries each
-   place to the next and the last to the first.
+   place to the next. After the last comes the first again, with nothing changed but which of the two is called a.
 
 **What follows.**
 
 - *The share.* With no size, all that is left is how b stands to a, s = b/a. Swapping the names turns s into 1/s and
   leaves one place where it was, a = b, the **nexus**. One of a counts as one of b.
-- *The turn.* K steps go from all a to all b. On the ring those two ends are one place, so K more steps come home. The
-  only mixtures that do so and prefer neither name are turns: the K places are the K equal parts of a quarter turn.
+- *The turn.* K steps go from all a to all b and change nothing but the names. The only mixtures that do so are turns:
+  the K places are the K equal parts of a quarter turn.
 - *The density.* Let K be any number, and one density gives every K its equal places: 1/(1 + s²), the Cauchy. Half of
   it lies each side of the nexus, and it has no mean.
 - *The bit.* At K = 2 the one edge is the nexus. One read leaves one bit.
@@ -55,12 +61,12 @@ is not yet placed.
 
 ## What is gained
 
-**The peak need not be put in.** §3 of the paper has the densities alike from every centre as 1/(1 + αs + γs²), and
-sets α to 0 by asking for a peak at home (R1751). The join gives it. With α not 0, going from home to the horizon and
-going on from the horizon to home are different parts of the ring (a third and two thirds at α = 1), so K more steps do
-not come home. In symbols: a mixture that takes home to the horizon in K steps takes the horizon to (−γ, α) in K more,
-which is home only at α = 0. Exchanging the names turns γ into 1/γ, so γ is 1. That a turn is what has a finite order
-is classical; this use of the join was not searched for. It is in §3 now, "The join in place of the peak".
+**The peak can be had from the ring.** §3 of the paper has the densities alike from every centre as 1/(1 + αs + γs²),
+and sets α to 0 by asking for a peak at home (R1751). K like steps from home to the horizon take (a, b) to (−γb, a +
+αb). That is a change of names and nothing else only at α = 0 and γ = 1. Closing into a ring is not enough by itself,
+since every α closes if what lies past the horizon is put back by undoing the K steps. So one condition is exchanged
+for another, and the new one is part of what a ring with none preferred is. The laws are classical, and this use of
+the renaming was not searched for. It is in §3 now, "A renaming in place of the peak".
 
 ## Does the levels law follow from the page?
 
