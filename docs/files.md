@@ -1,3 +1,8 @@
+*`docs/keep-the-case.md` (24 Dec 2026, Tom: "yes, shorten the keep the case section").* The October text of `CLAUDE.md`'s
+"keep the case" section, moved word for word, with a list of what later rulings changed in it. `CLAUDE.md` keeps the
+rule in today's letters: a and b are relations with no size, A and B sizes, and a conclusion that crosses names its
+bridge. No ruling changed.
+
 *`papers/k-note.tex`, `papers/k-note.pdf` (24 Dec 2026, Tom: "yes, write the note for a specialist").* R1830's
 argument in standard terms: a natural pairing without fixed points on every line, induced by a collineation, gives the
 real projective plane and SO(3). Three pages, facts used, eight steps, three questions. The one to send

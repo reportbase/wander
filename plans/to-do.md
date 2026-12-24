@@ -17,9 +17,11 @@ commit a paper or a book scan; give the file to a session instead.
   (`papers/crossing-note.pdf`, R1829) can go with it, but nothing on the first page waits on it now.
 - [ ] **Get *Compact Projective Planes*** (Salzmann, Betten, Grundhöfer, Hähl, Löwen, Stroppel; de Gruyter 1995), by
   a library loan. The parts wanted are the chapter on planes of dimension two and the pages around 63.8. *What it
-  settles:* the five facts the note takes as known are cited there or in the next paper, and neither was opened.
+  settles:* the facts the note takes as known are cited there
+  or in the next paper, and neither was opened.
 - [ ] **Get Salzmann 1962**, "Kompakte zweidimensionale projektive Ebenen", *Mathematische Annalen* 145, 401–428,
-  doi:10.1007/BF01471086 (28 pages, in German, which is no trouble). The theorem R1829 rests on is proved there.
+  doi:10.1007/BF01471086 (28 pages, in German, which is no trouble). The theorem R1829
+  and R1830 rest on is proved there.
 
 ## People to ask
 
