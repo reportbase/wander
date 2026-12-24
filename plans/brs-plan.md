@@ -237,3 +237,32 @@ the floor until the act back at it:
 
 **Kills.** E1 or E3 killed: the half does not leave by a smaller step. E2 killed: its excursions are not shallower. E4
 killed: how long an excursion lasts is not how high it goes.
+
+### Run 4 (24 Dec 2026)
+
+`node runs/brs/brs4.mjs > runs/brs/run4.txt` (54 s; per excursion `run4.json`; no page errors; the floor counts run 3's
+to the act). Excursions are pooled over the five streams, so the mean lengths here are not run 3's medians of per-stream
+means. One of four held, and the argument is wrong.
+
+- **E1 killed.** The half leaves the floor by a larger step, not a smaller: median log₁₀ |mid| 0.446, 0.481, 0.463 at K
+  = 32, 64, 128 against the quarter's 0.325, 0.298, 0.312 (at 16 both 0.272).
+- **E2 killed.** The half's excursions go as high or higher: median height 0.358, 0.829, 0.846, 0.955 decades at K = 16
+  to 128 against 0.272, 0.829, 0.779, 0.835.
+- **E3 killed.** At K = 16 to 128 the half leaves by the first slot past the corner 0.10 to 0.22 of the time, the
+  quarter 0.10 to 0.35; the half's median first slot lies further out (5, 10, 19 at 32, 64, 128 against 4, 7, 14). Only
+  at K = 8, where the first slot past the corner is the only one short of the horizon's, do both leave by it (0.98,
+  1.00).
+- **E4 held.** Length rises with height: Spearman 0.984, 0.816, 0.814, 0.788, 0.837 at K = 8 to 128.
+
+**Seen after, not predicted.** Most excursions of either share are short, a median of 1 to 4 acts at every K. What the
+quarter has is a tail of long ones: from K = 16 to 128 its excursions longer than 20 acts hold 0.57, 0.81, 0.79, 0.66 of
+its time above the floor against the half's 0.41, 0.53, 0.68, 0.57, and its longest run 255, 491, 797, 616 acts against
+54, 106, 735, 386. The half leaves more often (649 to 978 excursions against 312 to 916) and further, and comes back.
+
+**What it shows.** The half's excursions are not short because they are shallow: they leave by a larger step and reach
+as high. Their difference from the quarter's is in the tail, the rare excursion that goes on for hundreds of acts, which
+the quarter has more of. Why is not tested. A candidate, to be predicted before a run: a long excursion needs each next
+read to find the outer pans heavier, and the half, darkening every read out to its corners, also darkens the paint that
+a browse coming down would land on, so it falls back to bright paint by home less, but it also leaves less of the far
+bright paint that would carry it further out.
+
