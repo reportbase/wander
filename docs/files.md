@@ -19,6 +19,10 @@ their own K: five looked at, two do, one of them within a band. `count.py` (unde
 the finest K a sheet of magnets holds against heat and the count of a crystal's faces. *Reads and Writes* §4, claim
 C4.18.
 
+*`plans/pbc-plan.md` and `runs/pbc/` (24 Dec 2026, Tom: "yes, test the point between two counts").* Whether a count
+can have none to rest at: `law.py` (the exact chances), `pbc.py` (the reads drawn; `bands` for its bands), `check.py`.
+All five held; R1812's last sentence needs a whole count between the ends.
+
 *`plans/rof-plan.md` and `runs/rof/` (24 Dec 2026, Tom: "yes, try it on the ring of fluid").* Point and band on a real
 K, the waves in a turning ring of fluid: `law.py` (what heat can pay), `rings.py` (each published ring worked first),
 `inputs.md`, `answers.md`, `score.py`. None of five killed, three not told.

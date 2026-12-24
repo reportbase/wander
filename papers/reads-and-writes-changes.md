@@ -779,3 +779,7 @@ Scully and Drühl 1982 ends at 2213; Zurek's many holders of one record is Zurek
 *24 December 2026: ROF (Tom: "yes, try it on the ring of fluid"). §4, "Point and band are one thing", gains a passage
 on the waves in a turning ring of fluid, a K: a quiet ring's band does not wear with the wait. Claim C4.23; no ruling
 changed.*
+
+*24 December 2026: PBC (Tom: "yes, test the point between two counts"). §4, "Point and band are one thing", gains a
+passage: with the band's ends close together the count rests only if a whole count stands between them. Claim C4.24;
+no ruling changed.*

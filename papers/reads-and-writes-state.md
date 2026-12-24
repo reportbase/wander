@@ -122,8 +122,9 @@ Held, not ruled:
    handed and found mixed (`plans/hof-plan.md`): all as sorted, and a sorter without the rule did as well. A third
    kind, a count drawn by chance, is now in R1811, on one case. Open: whether the three are all there are. Tried on
    the turning ring of fluid, a K (C4.23; `plans/rof-plan.md`), a quiet ring's band does not wear with the wait, as
-   the law has it. Open: some quiet rings go back and forth between two counts, perhaps a point standing between two
-   whole ones.
+   the law has it. Some quiet rings go back and forth between two counts. On parts made by us (C4.24;
+   `plans/pbc-plan.md`) a band with no whole count between its close ends does so and never rests, so R1812's last
+   sentence needs a whole count between them. Open: whether to add it; and which the fluid's rings are.
 
 From the Parts II and III read-through (23 Dec 2026):
 9. §8, "A is a zoom", says "the thumb places the read", where R1757 has the read counted in the thumb and never

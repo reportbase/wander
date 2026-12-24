@@ -1,0 +1,19 @@
+second half: share at 5; at 6; how far the two pasts stand apart | mean stay at 5; at 6 | whole stays at 5, spread over mean
+one count between the ends, 400 acts, 600 blocks
+  drawn 0.688 0.159 0.00313 2.35 1.1 0.76
+one count between the ends, 2500 acts, 600 blocks
+  drawn 0.842 0.0746 0.0121 5.29 1 0.895
+one count between the ends, 10000 acts, 600 blocks
+  drawn 0.987 0.00531 0.000729 69.8 1 1.03
+none, 400 acts, 200 blocks
+  drawn 0.475 0.492 0.00937 1.64 1.67 0.635
+none, 2500 acts, 200 blocks
+  drawn 0.499 0.501 0.000312 1.15 1.18 0.359
+none, 10000 acts, 200 blocks
+  drawn 0.499 0.501 0.000312 1.01 1.02 0.112
+two, 400 acts, 400 blocks
+  drawn 0.576 0.419 0.00297 6.29 4.52 0.903
+two, 1600 acts, 800 blocks
+  drawn 0.748 0.252 0.00742 54.3 17.1 0.989
+two, 3600 acts, 1600 blocks
+  drawn 0.884 0.116 0.0507 1.2e+03 121 0.716
