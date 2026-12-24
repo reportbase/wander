@@ -294,6 +294,39 @@ Tom's to rule; until then the paper stands as ruled.
 
 **Added** (24 Dec 2026, Tom: "Add and record"): the sentence is in §4, recorded under R1664, with C4.26.
 
+## The chain brought up to date a sixth time (24 Dec 2026, after RTM runs 3 and 4)
+
+*Tom: "update the chain". What moved since the fifth update, from what each write tells of the place
+(`plans/rtm-plan.md`, runs 3 and 4): the distance from each route's write to the stream, on the model and on the Jena
+wind, and why the record of moves gains more than its depth gives. Held, not ruled; no paper text changed.*
+
+| # | Step | What moved |
+| --- | --- | --- |
+| 2 | A read leaves a write, the slot kept. | On a moving stream the place is in the record of moves, not the address: the moved pivot, the stage's address in only about 0.8 of its holds, puts its write nearer the stream at every drift and cadence, by 1.5 to 4.4 times on the model and 1.03 to 1.11 on the wind (RTM W1, W3). Inside its held slot the stream lies between the settled first-passage shape and an even spread, 0.2205 to 0.2459 of the width against [0.2176, 0.2887], as worked (W2). |
+| 6 | Each read is throttled to the least K that keeps the level above holding. | How steadily a cycle holds its depth counts as well as how deep: a burst of k misses leaves a cycle shallow for about 1.2k·4ⁿ acts, near a slot's own life, so the moved paint, which has bursts, spends 4% to 15% of its acts two bits or more below the law, in spells up to 82,965 acts long; the moved pivot almost never (RTM T1, T4). |
+
+**The moving parts, now.**
+- **Why the address places worse.** Two reasons, split exactly: its coarse spells after each burst (0.50 to 0.71 of the
+  excess over depth, in bits) and the stream lying off-centre in the coarse slots it falls back to (the rest). The
+  record of moves avoids both. The prediction that the spells carry at least half was killed at σ = 10⁻², at 0.4963 (RTM
+  T2).
+- **On the wind neither matters much.** Both routes have bursts there, the swing ratio is 1.06 to 1.08 against the
+  model's 1.16 or more (T3), and the gain is about what depth gives.
+- **Still open.** Whether R1708's "the value is the record the moves leave" is to be said of a moving stream too; why
+  the stream sits off-centre in the moved paint's coarse slots, seen and not worked; why the depth drifts above the
+  settled law at a bit or two; whether any measured stream holds a byte.
+- **Thresholds worked first.** W2's band came from the first-passage shape and an even spread, both worked, and held.
+  T2's half was the reading's own criterion, not an allowance, and was killed by 0.004 at the coarsest drift: run 3's
+  reading, drawn by elimination, was half right.
+
+**What the ruled text would need, if this were ruled** (offered, held; not ruled). *Reads and Writes* §4 "Parallax
+compares pointers" ends: "The value is the record the moves leave; it is not fetched from the thing (R1708)." After it
+could come: "Against a moving stream the record of the pivot's moves places the stream nearer than a slot kept on the
+stage's fixed grid, though it is that grid's address only about four times in five: on the series' model by 1.5 to 4.4
+times, more than its depth gives, since the fixed slots, left in bursts, fall back to coarse ones for long spells; on
+the wind at Jena by about what its depth gives (`runs/rtm/rtm3.py`, `rtm4.py`)." It would be recorded under R1708. That
+is Tom's to rule; until then the paper stands as ruled.
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous
