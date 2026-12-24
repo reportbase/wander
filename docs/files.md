@@ -19,6 +19,9 @@ their own K: five looked at, two do, one of them within a band. `count.py` (unde
 the finest K a sheet of magnets holds against heat and the count of a crystal's faces. *Reads and Writes* §4, claim
 C4.18.
 
+*R1812 recorded (24 Dec 2026, Tom: "yes, record the ruling").* Point and band are one thing, the part R1811 left open.
+*Reads and Writes* §4, C4.21.
+
 *`plans/pob-plan.md` and `runs/pob/` (24 Dec 2026, Tom: "yes, work on point or band").* Two pasts begun at the two
 ends of TEK's band and run on: point and band are one thing, told by the wait against how many failures must come
 together. Five predictions, all held. *Reads and Writes* §4, C4.21.

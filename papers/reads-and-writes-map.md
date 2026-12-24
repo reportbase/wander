@@ -15,7 +15,7 @@ is used is in `papers/reads-and-writes-state.md`; the claims, by kind and check,
 | 117–250 | 1. Relation a and relation b | 15 | 37 |
 | 251–620 | 2. The weight on a relation space | 30 | 43 |
 | 621–830 | 3. The read | 17 | 41 |
-| 831–1149 | 4. Things are writes | 28 | 42 |
+| 831–1149 | 4. Things are writes | 28 | 43 |
 | 1150–1599 | 5. The cycle | 36 | 62 |
 | 1600–1730 | 5a. A mechanism | 10 | 18 |
 | 1731–1866 | 6. The two vantages | 12 | 41 |
@@ -160,7 +160,7 @@ Each bold head, and each italic head under it, with what it cites and, in bracke
   - 1018: Whether K is too small is physics' to say — R1810 — `plans/owj-plan.md`; `plans/own-k.md` — [C4.17, C4.18]
   - 1035: What makes a K found and not handed — R1811 — `plans/hof-plan.md`; `plans/sixth-system.md` — [C4.19]
   - 1055: The coarse end can be J's — R1698, R1810 — `runs/tek/tek.py` — [C4.20]
-  - 1071: Point and band are one thing — R1698, R1811 — `runs/pob/pob.py` — [C4.21]
+  - 1071: Point and band are one thing — R1698, R1812 — `runs/pob/pob.py` — [C4.21]
   - 1089: Two distortions — `two-toolbars.html` — [C4.12]
   - 1099: J in an aggregate — R1659, R1698, R1795, R1802, R1806 — `runs/which-k/aggregate.py` — [C4.13]
   - 1113: J and the count of facings — R1659, R1698, R1807, R1808 — `runs/facings-write/aggregate.py` — [C4.15]
@@ -823,7 +823,8 @@ read again.
 - R1808: 258 (2, One relation); 1113 (4, J and the count of facings)
 - R1809: 1125 (4, If a thing is written in levels); 1695 (5a, It calibrates itself)
 - R1810: 1018 (4, Whether K is too small is physics' to say); 1055 (4, The coarse end can be J's); 1704 (5a, What is left to choose)
-- R1811: 1035 (4, What makes a K found and not handed); 1071 (4, Point and band are one thing)
+- R1811: 1035 (4, What makes a K found and not handed)
+- R1812: 1071 (4, Point and band are one thing)
 
 ## Runs the paper cites
 

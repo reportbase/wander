@@ -741,3 +741,6 @@ the whole's own J, so that no number is chosen, the parts' K a whole needs then 
 
 *24 December 2026: §4 gains "Point and band are one thing", on the part R1811 left open (POB; Tom: "yes, work on point
 or band"). Claim C4.21 added, C4.20 and the state page with it, two references. A reading, not ruled.*
+
+*24 December 2026: R1812, point and band are one thing (Tom: "yes, record the ruling"). §4's passage of that name
+opens with the ruling and is tagged. Claim C4.21 and the state page with it.*
