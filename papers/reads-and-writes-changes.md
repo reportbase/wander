@@ -1002,3 +1002,8 @@ reads on Salzmann 1969, Lemma 1.9, names what it needs, and gives his three kind
 band with a half twist. The first page's first thing says that reads join and cross without a jump, as R1829 was
 ruled. The table's row, C2.23 and the state page's premises follow. References: Bass 1980, Salzmann 1969. The things
 put in are still five. No new number (R1698).*
+
+*24 December 2026: "The read on the twisted band" added to §2 (Tom: "yes, work out the read on the twisted band").
+"One premise in place of two" now says that its three kinds of stage take nearness, and that the band is a fourth
+without it. The table's row on more than one place across follows. C2.26 added, C2.19 changed. The state page is
+unchanged: no premise, limit or item for Tom moved. No new number (R1698).*

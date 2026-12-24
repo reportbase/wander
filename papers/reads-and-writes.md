@@ -102,7 +102,7 @@ push.
 | **No mixture**, for a pair | Any increasing rule that keeps the exchange, with a density for each, the lemniscate's among them. With three members, the powers s^k alone, one stage under other names. | §2, "What the first premise comes out of"; exact, classical | Things that move by another rule: a swing whose pull is not in proportion does (§2, "Which pairs a third could join"). That is their play and not the read's. What else does is not looked for. |
 | **One name preferred** | A thumb of t: the nexus's edge moves to s = t, and swapping the names no longer keeps the law. The exact points are four, six or two, by t² (R1787). | §2, "Its thumb is 1"; §6a; exact | Nothing by itself: what moves a thumb is amounts, the paint's (§5a). |
 | **Some member preferred**, c standing apart from a and b | How c stands to the other two follows any law at all. With the read about c still having its K places, for every K, the pair a, b keeps its Cauchy, the same at every share of c. With no read having them and only the names alike, the pair keeps its nexus as median and nothing else. | §2, "If some place were preferred"; exact | None seen: no read of the pair could tell that c stands apart. |
-| **More than one place across from a home on a read**, or, for a pair alone, a ring closed by more than a renaming | 1/(1 + αs + s²), α above −2. Each has K like places and its median at the nexus. α = 2 is two buckets, flat on the chord; above 2 is a boost. | §2, "One premise in place of two"; §3, "A renaming in place of the peak"; exact | With three members alike, α is their reach ℓ apart: 2 cos ℓ on a stage bent like a ball, 2 on a flat one, 2 cosh ℓ on one bent like a saddle (§2, "One premise in place of two"). α is also twice how far a and b are the same stuff (§3, "What α is"). That one place across gives the rest for the whole relation space rests on two theorems of Salzmann's and an argument between them that no mathematician has read (§2, "One place across", "Crossing names the ratios"). With a place across on some reads and not on others there is one more kind of relation space, a band with a half twist, not explored. Open: what a thing between 0 and 2 would be. Between −2 and 2 it is the positive side of the ratio of two correlated normals, α = −2ρ (classical, from memory), so a paint can have it. |
+| **More than one place across from a home on a read**, or, for a pair alone, a ring closed by more than a renaming | 1/(1 + αs + s²), α above −2. Each has K like places and its median at the nexus. α = 2 is two buckets, flat on the chord; above 2 is a boost. | §2, "One premise in place of two"; §3, "A renaming in place of the peak"; exact | With three members alike, α is their reach ℓ apart: 2 cos ℓ on a stage bent like a ball, 2 on a flat one, 2 cosh ℓ on one bent like a saddle (§2, "One premise in place of two"). α is also twice how far a and b are the same stuff (§3, "What α is"). That one place across gives the rest for the whole relation space rests on two theorems of Salzmann's and an argument between them that no mathematician has read (§2, "One place across", "Crossing names the ratios"). With a place across on some reads and not on others there is one more kind, a band with a half twist: three members alike are on it for α between −2 and −1, its closed reads keep the Cauchy, and its open ones have no K places that hold them (§2, "The read on the twisted band"). Open: what a thing between 0 and 2 would be. Between −2 and 2 it is the positive side of the ratio of two correlated normals, α = −2ρ (classical, from memory), so a paint can have it. |
 | **Moves that keep the weight alone**, and need not take reads to reads | Each read between members still has its K places, the K steps still change only the names, and the even weight can still be kept everywhere. Nearness goes: near places fly apart. | §2, "What a move has to keep"; computed at K = 2 | Whether steps that do take reads to reads could do so on some other plane of reads, if nothing were said of what lies across. With it said, none can (§2, "Crossing names the ratios"). |
 | **No side counted**, with three members | The triangle of a, b and c with none negative. It has no K places alike, and two reads need not cross in it. Each pair can still be read by itself, by mixture and the change of names, and keeps its Cauchy; that no place is preferred, nearness and mixture no longer come out. | §2, "Which side each stands on"; exact | None seen. |
 | **Places not all alike** | Any density the exchange keeps. The nexus is still its median. | §2 (R1686); exact | What sets one, if a thing has it. |
@@ -594,13 +594,14 @@ last place changes nothing but the names. Where a third is possible one premise 
 being said of every place and not of the two names alone: *any place can be home and any place across, every read like
 every other with its K places* (which need only be put in of the members, R1824; "If some place were preferred",
 below), and *what lies across from a home is itself a relation space* (§5, "The pair"; R1739), which need only be put
-in as one place across on each read (R1828; "One place across", below). The first half leaves three kinds of stage,
-bent evenly like a ball, flat, or like a saddle (classical: Helmholtz 1868, Lie 1890). On each, reads crossing name
-the ratios, and every read is every mixture of its ends. Three members alike, a reach ℓ apart, then have the law
-1/(1 + αs + s²), α being 2 cos ℓ on the ball, 2 on the flat (two buckets) and 2 cosh ℓ on the saddle. The second half
-picks one of them. What lies across from a home, at one reach every way round, turns aside from straight by cot r, 1/r
-or coth r, and so is a read only on the ball at a quarter turn. There α is 0, the quarter turn takes (a, b) to (−b,
-a), and the law is the Cauchy.
+in as one place across on each read (R1828; "One place across", below). The first half, with nearness kept, leaves
+three kinds of stage, bent evenly like a ball, flat, or like a saddle (classical: Helmholtz 1868, Lie 1890); without
+it there is a fourth, the twisted band, which the second half also rules out ("The read on the twisted band", below).
+On each, reads crossing name the ratios, and every read is every mixture of its ends. Three members alike, a reach ℓ
+apart, then have the law 1/(1 + αs + s²), α being 2 cos ℓ on the ball, 2 on the flat (two buckets) and 2 cosh ℓ on the
+saddle. The second half picks one of them. What lies across from a home, at one reach every way round, turns aside
+from straight by cot r, 1/r or coth r, and so is a read only on the ball at a quarter turn. There α is 0, the quarter
+turn takes (a, b) to (−b, a), and the law is the Cauchy.
 
 One K is enough here, where a pair by itself needs any K or the cycle repeating: at K = 2 the nexuses are places of
 their own, and with a, b and c they leave no move but staying put. Two buckets fall out with nothing said of
@@ -708,6 +709,30 @@ c stand a quarter turn apart, and what lies across from a home comes out as a re
 for what is used here; putting them to this use was not found stated, and was not searched for. All of this is said
 with the sides counted (R1827): in the triangle alone a place where a, b and c are all present has none across from it
 (`plans/one-across.md`, `runs/one-across/check.py`, `runs/one-across/kinds.py`).
+
+*The read on the twisted band.* The third kind can be worked out where crossing reads names the ratios, in the case
+above, and there every place is like every other. From one home there are reads of three sorts. On a closed read the
+law is the Cauchy, 1/(1 + s²), with its K places at every K: nothing on it says that it is on a band and not on the
+ball. On an open read the law is 1/(1 − s²), and on the two reads that part the closed from the open it is 1, the same
+everywhere. Both have weight without end, so no K places hold such a read whole, and going on by one step never comes
+home and never comes to what would lie across. So on this family of stages three things go together, on each read:
+that it closes, that a place on it has one across, and that K places can hold it whole. These are the turn, the shift
+and the boost (§3), here on one stage and out of one home.
+
+What is lost is not in any one read. What lies across from a home, over all its closed reads, is a single open read,
+so it is not a relation space read as any other is. Three members cannot each lie across from the others. And two
+closed reads taken in turn do not get on. Go 2K steps along one, which bring each of its places home, and then 2K
+along the other: some read is stretched, whatever K is, and its places run off toward an edge that is not there. On
+the ball the same steps only turn it.
+
+The band also has the laws nothing else had. Three members alike have the law 1/(1 + αs + s²), and on the ball α is
+above −1, since they stand less than a third of the way round from each other. At −1 all three are on one read.
+Between −2 and −1 they are on the band, every read between them closed. At α = −7/4 and K = 2 (exact), any two places
+have one read between them, no member is preferred, and the K places are alike by a move that takes reads to reads.
+Only the place across is wanting: the K steps take b on to αb − a, and other reads have none at all. So one place
+across on each read does more than set α. It keeps the relation space off the band. The pieces are classical (in
+standard words the surface is de Sitter's in two dimensions, opposite places one), and this use of them was not
+searched for (`plans/twisted-band.md`, `runs/twisted-band/check.py`).
 
 *Crossing names the ratios* (R1829). The arguments above are made where reads crossing name the ratios. That need not
 be put in. Not every continuous plane of reads is of that kind, but by a theorem of Salzmann's (1975, p. 217) one is,

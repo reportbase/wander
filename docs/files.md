@@ -1,3 +1,8 @@
+*`plans/twisted-band.md` (24 Dec 2026, Tom: "yes, work out the read on the twisted band").* Salzmann's third kind of
+surface of reads: its closed reads are the ball's, its open ones have no K places that hold them whole, and three
+members alike are on it for α between −2 and −1. *Reads and Writes* §2 "The read on the twisted band"; C2.26. Check:
+`runs/twisted-band/check.py`, its output beside it.
+
 *`runs/one-across/kinds.py` (24 Dec 2026, Tom: "yes").* The theorems behind R1828 looked up: Salzmann 1969 for closed
 reads crossing, Bass 1980 for moves that stretch nothing. The script shows his three kinds of surface of reads in one
 plane cut three ways, and that only the ball has a place across on every read. *Reads and Writes* "The model on one

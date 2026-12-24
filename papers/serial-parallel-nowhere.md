@@ -14257,6 +14257,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   every read closed, the one R1828 picks; and a band with a half twist, new to these papers, where only the closed
   reads have a place across (exact example, `runs/one-across/kinds.py`). Moves that stretch nothing keep one sum of
   squares: Bass 1980, Corollary 1.8. No ruling, no premise added. No new number (R1698).
+- **The read on the twisted band** (24 Dec 2026; Tom: "yes, work out the read on the twisted band";
+  `plans/twisted-band.md`, `runs/twisted-band/check.py`): its closed reads have the Cauchy and K places, as the
+  ball's do; its open reads have 1/(1 − s²), of weight without end, with no K places that hold them whole and no
+  place across. Three members alike are on it for α between −2 and −1, which no other stage has. Two closed reads in
+  turn stretch a read, whatever K is. R1819's three kinds of stage take nearness; without it this is a fourth, and
+  one place across rules it out (R1828). No ruling. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
