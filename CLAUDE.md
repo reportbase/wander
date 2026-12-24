@@ -384,6 +384,7 @@ in full. The short lines use the current words; a line kept from before 20 Dec 2
 - New gravity passages go in one of the four homes; quote no ruling inline, tag it. (R1485)
 
 ### Writes, counts and amounts
+- What keeps a place and what puts the next home there can be one thing: a home that yields to a push toward the thing, a choice, named. A hold limits it to what one read leaves, and it gets there without a jump. Never give §5a's plank as a case (it drives the thumb), nor say every write is kept so; what keeps one place of the K at each act stays open. (R1833)
 - No move stretches a place, but a turn gone through K times from a known start is the handover of that turn; there the start, goes alike (declared) and the waits are put in, not a stretch. For a place only held the handover stays put in. A kept place that sets the next home saves reads and goes. Never take fair bits as showing what is read. (R1832)
 - The next read is taken from the place kept: by a move, the next home at its middle, one bit a read; or by the handover, log₂ K bits, a stretch and no move, so name it as put in. At K = 2 the two leave the same record of a thing that holds still. Never say a kept place's two ends are the next read: they do not lie across from each other. (R1831)
 - A write can be kept in part: how much is a share, kept between the two that met, and a part kept is not a whole one kept now and then. Never say one photon wrote a whole write, nor how one answer comes to be left. (R1750)

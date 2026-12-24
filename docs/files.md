@@ -1,4 +1,4 @@
-*`plans/next-home.md` (24 Dec 2026, Tom: "yes, look into the next home"; not ruled, the paper unchanged).* What could
+*`plans/next-home.md` (24 Dec 2026, Tom: "yes, look into the next home"; ruled the same day, R1833, in §5).* What could
 put the next home at the kept place. Something that yields to a push toward the thing and stays, as a needle does: where
 it rests is both the place kept and the next home. A hold limits it to what one read of as many places leaves, and it
 gets there without a jump, so what keeps one place of the K at each act stays open. `runs/next-home/check.py`.
