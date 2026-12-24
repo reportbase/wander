@@ -1,7 +1,7 @@
 # Do the whole numbers need a row and a mark of their own?
 
 *Working note, 24 December 2026 (Tom: "yes, work out whether they come from the record"). Exact mathematics, no data.
-Not ruled, and the paper is unchanged. Script and output: `runs/row-and-mark/`. A second Claude, briefed to break the
+Ruled the same day, R1834. Script and output: `runs/row-and-mark/`. A second Claude, briefed to break the
 first draft, found faults in it; "Put right", at the end.*
 
 **The question.** The first page of *Reads and Writes* puts in four things, and then says: "**Not placed.** The
@@ -130,14 +130,16 @@ handover's narrowing as if the move had the same, and the check now runs both. I
 primes, where one K gives only its own. And it called the whole numbers a thing that follows from the four, where they
 are used in saying them.
 
-## If it is ruled
+## Ruled, 24 December 2026 (R1834)
 
-The wording offered: *The arithmetic of whole numbers uses nothing that the four things on the first page do not use
-already. The mark is a ring's home, and same or different is the read's, its K places being different places. One
-ring's places all lie among another's exactly where the first count divides the second, so divisibility needs no row.
-A row is a step taken again and again that never comes back. The relation space has such steps, 1/2 related with
-itself for one. Again is used in saying "a finite number K" and "the next read", and is not derived. A record can be a
-row in the world, where it keeps what all its places leave together; that only a record can is not shown.*
+Tom, of the wording offered: "yes, record the ruling and replace "Not placed"".
 
-It would refine R1716 and R1719 and leave R1704 a conjecture. On the first page "Not placed" would become a line of
-its own, outside what follows: *Used in saying the four, and not derived from them: a step taken again.*
+*The arithmetic of whole numbers uses nothing that the four things on the first page do not use already. The mark is a
+ring's home, and same or different is the read's, its K places being different places. One ring's places all lie among
+another's exactly where the first count divides the second, so divisibility needs no row. A row is a step taken again
+and again that never comes back. The relation space has such steps, 1/2 related with itself for one. Again is used in
+saying "a finite number K" and "the next read", and is not derived. A record can be a row in the world, where it keeps
+what all its places leave together; that only a record can is not shown.*
+
+It refines R1716 and R1719 and leaves R1704 a conjecture. On the first page "Not placed" is now "Used in saying the
+four, and not derived from them", and its table has a row for *again*. The account is §5, "What a row takes".

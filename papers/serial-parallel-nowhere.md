@@ -10636,6 +10636,22 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1834** (24 Dec 2026; Tom, of the wording offered: "yes, record the ruling and replace "Not placed""). **The
+  arithmetic of whole numbers uses nothing that the four things on the first page do not use already. The mark is a
+  ring's home, and same or different is the read's, its K places being different places. One ring's places all lie
+  among another's exactly where the first count divides the second, so divisibility needs no row. A row is a step
+  taken again and again that never comes back. The relation space has such steps, 1/2 related with itself for one.
+  Again is used in saying "a finite number K" and "the next read", and is not derived. A record can be a row in the
+  world, where it keeps what all its places leave together; that only a record can is not shown.** Worked out from
+  "yes, work out whether they come from the record" (`plans/row-and-mark.md`, `runs/row-and-mark/check.py`). The
+  question was whether the row and the mark R1716 puts in are the record's; they need not be. Checked in pairs, with
+  no angle and no root: k's places all among n's exactly where k divides n, 2,304 pairs to 48; 1/2 related with
+  itself 2,000 times, no place twice; what a record's kept places leave together smaller at every act, by the
+  handover (355 things) and by a move (400). Classical: the circle's finite subgroups, Dedekind 1888, Niven 1956,
+  Tarski 1951. A second Claude found the first draft wrong in giving the record too much (that only a record can be
+  a row), in taking every ratio but four as never coming home, in giving the move the handover's narrowing, and in
+  calling the whole numbers a thing that follows; all put right, and the corrected note not read again. Refines
+  R1716 and R1719, and leaves R1704 a conjecture. No new number (R1698).
 - **R1833** (24 Dec 2026; Tom, of the wording offered: "yes, record the ruling and add it to §5"). **Say home is where
   something stands that yields to a push toward the thing, a choice, named. Then where it comes to rest can be both
   the place kept and the next home. It takes a push, the motion passed on, and, against knocks, a hold. The hold
@@ -14376,6 +14392,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1833 recorded** (24 Dec 2026; Tom: "yes, record the ruling and add it to §5"): *Reads and Writes* §5 "A home that
   is drawn", new, and a line of "A turn gone through again"; a line in the Closing's open questions; C5.25 and C5.26;
   the state page's premise for the write. The first page is as it was.
+- **R1834 recorded** (24 Dec 2026; Tom: "yes, record the ruling and replace "Not placed""): *Reads and Writes*'
+  first page, "Used in saying the four, and not derived from them" in place of "Not placed", and a row of its table;
+  §5 "What a row takes", new, and lines of "The join" and "From the single vantage"; one reference; C0.4, C5.19,
+  C5.27 and C5.28; the state page's premises, one fewer.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

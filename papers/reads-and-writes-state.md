@@ -55,7 +55,7 @@ Before taking a number, check it is free: `grep -c '\*\*R1234\*\*' papers/serial
   recorded, with its search, in the paper's own words for depth.
 - **Its reader** is an AI model that evaluates it or iterates on it (23 Dec 2026, Tom: "ai is the audience so they can
   evaluate and iterate on it."). The paper's "For the reader" says so at the top, and the claims page serves the
-  evaluator. Every part's claims are on it: Part I's 142 rows, Parts II and III's and the Closing's 127.
+  evaluator. Every part's claims are on it: Part I's 144 rows, Parts II and III's and the Closing's 127.
 - **Its last stock-take** is `plans/stock-take-4-dec-2026.md` (23 Dec 2026).
 
 ## What is put in
@@ -78,7 +78,9 @@ Named wherever a chain is stated; never "from nothing" (R1716).
 | A record keeps its order; the laws are the same at all times and places | R1786, R1788 | §6, Part II §11 |
 | For the dual vantage, that the 1 is a length (B = A) | R1766 | §6 |
 | For J in an aggregate, that parts are composed as lumped values with independent errors | R1804 | §4 |
-| For the arithmetic, a row of discrete things, same or different, and a mark | R1716 | §5 |
+
+Used in saying these, and not derived: a step taken *again*, as often as you like. With it the arithmetic of whole
+numbers needs no premise of its own, the mark being home and same or different the read's (R1834, §5).
 
 What is not put in, and comes out:
 
