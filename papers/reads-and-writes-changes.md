@@ -861,3 +861,8 @@ page. No claim or ruling changed. No new number (R1698).*
 *24 December 2026: the laws between the Cauchy and two buckets (Tom: "yes, explore those laws"). §3 gains "What α is"
 and "A fine read misses least at the Cauchy"; the table's row on α, C3.12, C3.13 and the state page with them. No
 ruling changed.*
+
+*24 December 2026: what the paper is for (Tom: "we could find new numbers, no problem, but we are laying the ground work
+for a new theory"). "For the reader" says it is groundwork and what work on it helps most. §16's passage of the same
+day, "Where the stretch goal stands", put finding a number first; it is rewritten as "Numbers and the groundwork". No
+claim or ruling changed. No new number (R1698).*
