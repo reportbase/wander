@@ -9268,6 +9268,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - **What it does not change.** R1705 stands: nothing of the stage or of a place on it turns on what is pointed at.
     R1665 and R1670 stand as they are. That the record is the write is not ruled: what a write is stays not understood
     (R1706). No new number (R1698).
+  Extended 24 Dec 2026 (Tom, of the sentence offered in the chain's sixth update, "Add and record"): against a moving
+  stream the record of the pivot's moves places the stream nearer than a slot kept on the stage's fixed grid, though it
+  is that grid's address only about four times in five: on the series' model by 1.5 to 4.4 times, more than its depth
+  gives, the fixed slots falling back to coarse ones for long spells after bursts; on the Jena wind by 1.03 to 1.11,
+  about what its depth gives (RTM runs 3 and 4, `plans/rtm-plan.md`). In *Reads and Writes* §4 "Parallax compares
+  pointers" a sentence added, C4.27; CLAUDE.md's R1708 line extended. That the record is the write stays not ruled. No
+  new number (R1698).
 - **R1709** (20 Dec 2026; Tom: "yes. but how do we distinguish between strengths of the values."; asked whether to
   record "a strength is told only against another, by which way two tip", "yes"). A strength is told only against
   another, by which way two tip.
@@ -13579,6 +13586,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **R1708 extended: the record places nearer on a moving stream** (24 Dec 2026; Tom, of the sentence offered in the
+  chain's sixth update, "Add and record"): §4 "Parallax compares pointers" adds that against a moving stream the record
+  of the pivot's moves places the stream nearer than the fixed grid's slot; C4.27; recorded under R1708, no new number.
 - **The chain brought up to date a sixth time** (24 Dec 2026; Tom: "update the chain"; `plans/written-levels.md`): steps
   2 and 6 moved by RTM runs 3 and 4: on a moving stream the place is in the record of moves, nearer than the address by
   1.5 to 4.4 times on the model and 1.03 to 1.11 on the wind; how steadily a cycle holds its depth counts, a burst
