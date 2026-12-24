@@ -11,7 +11,8 @@ follows and where it stops come first; a new number is welcome and not the measu
 
 ## How to begin a session on the paper
 
-1. `CLAUDE.md` is already loaded: its standing rules are the wording the paper must keep, newest first in each group.
+1. `CLAUDE.md` is already loaded: its standing rules are the wording the paper must keep, newest first in each group, a
+   line or two each. Read the full text of the ones the work touches in `docs/rules.md` (`grep -n R1234 docs/rules.md`).
 2. Read this page. To evaluate the paper rather than change it, read `papers/reads-and-writes-claims.md` next: the
    claims by kind and check, the four questions an evaluation asks, and the paper's terms in standard words.
 3. Read `papers/reads-and-writes-map.md` for the section and paragraph that the work touches, and read those lines of
@@ -26,8 +27,9 @@ request is merged without asking (CLAUDE.md):
 
 1. **The paper**: the passage, tagged (R1234), in the section the map shows for its topic; new references in the
    main list, alphabetical, marked "(Not opened.)" or "(Abstract only.)" unless opened.
-2. **`CLAUDE.md`**: one line at the top of its group of standing rules, with Tom's words, what was checked, what to
-   say and never say, and the rulings it refines.
+2. **The standing rules**, at the top of the rule's group in two files: `docs/rules.md` in full, with Tom's words, what
+   was checked, what to say and never say, and the rulings it refines; `CLAUDE.md` in a line or two (about 350
+   characters), what holds and what to say and never say. An older rule it changes is marked in both.
 3. **SPN**: the ruling's entry after the last one, and a "R1234 recorded" bullet after the last such bullet.
 4. **`papers/reads-and-writes-changes.md`**: a dated italic line at the end.
 5. **`docs/files.md`**: an entry for each new file, before the newest entry.
