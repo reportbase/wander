@@ -166,6 +166,7 @@ C16 by section, then CL for the Closing.
 | C3.11 | Among the laws 1/(1 + αs + γs²), K like steps from home to the horizon are a change of names and nothing else only at α = 0, γ = 1, the Cauchy; so that can be put in for the peak. Closing into a ring is not enough: every α above −2 does, two buckets at α = 2. | exact | `runs/one-page/check.py`, `runs/one-page/drop.py` | none | R1751 | §3 "A renaming in place of the peak" |
 | C3.12 | In 1/(1 + αs + s²), α is twice the overlap of a and b, from wholly different (0, the Cauchy) to one stuff (2, two buckets). Every α keeps K like places, the nexus as median and a cycle; with three members alike, a read has the same law toward every place across only at 0 or 2, and the same reach only at 0 (C2.19). | exact | `runs/between-laws/check.py`, `plans/between-laws.md` | none | R1689, R1764 | §3 "What α is" |
 | C3.13 | Of every smooth law, a fine read of K equal-weight places misses least of the Cauchy: K²J tends to at least π²/12, with equality only there, up to a thumb and a power. Not so for few places. | exact | `runs/between-laws/check.py`, `plans/between-laws.md` | thin | R1806, R1810, R1818 | §3 "A fine read misses least at the Cauchy" |
+| C3.14 | One read of K slots leaves which of its K places was kept, log₂ K bits, one bit at K = 2; that is the length of the record, and what it tells of the paint is less where the paint leans. | def | | | R1780, R1821 (changing R1660) | §3 "One read leaves log₂ K bits" |
 
 ### §4. Things are writes
 
@@ -174,7 +175,7 @@ C16 by section, then CL for the Closing.
 | C4.1 | A thing is a write: what the reads do not hold, which of K slots or a size, kept in the world. Provisional. | def | | | R1679, R1713, R1746 | §4 "A thing is a write" |
 | C4.2 | Making a write passes something on and makes nothing new. | reading | `runs/kick/check.py` | none | R1748, R1749 | §4 "Making a write passes something on; it makes nothing new" |
 | C4.3 | A write can be kept in part. | reading | `runs/record-in-part/check.py` | none | R1750 | §4 "A write can be kept in part" |
-| C4.4 | A write of K slots is log₂ K reads put together, by the pivot moved (parallax) or the paint moved (the handover), the same write bit for bit. | exact | BYS run 1 | | R1664 | §4 "Reads are synthesized into writes" |
+| C4.4 | A write of K slots, K a power of two, can be had by one read of K slots or by log₂ K reads at K = 2 put together, by the pivot moved (parallax) or the paint moved (the handover), the same write bit for bit. | exact | BYS run 1; HOV run 1 | | R1664, R1821 | §4 "Reads are synthesized into writes" |
 | C4.5 | Parallax compares pointers and follows none: a place in thumbs from two rings a link apart. | classical | triangulation | | R1708 | §4 "Parallax compares pointers" |
 | C4.6 | A strength is told only against another, by which way two tip; the record read back is B/(A + B). | classical | the lever | | R1709 | §4 "Strengths are told against each other" |
 | C4.7 | Nothing in the premises or the primes picks K: what the stage says of K runs one way; the slot is told by signs at every K (65,985 slots, none unlike the angle's). A K named before its data predicts only where its two routes are not already tied by physics. | exact | `runs/which-k/check.py` | | R1796, R1805 | §4 "Which K a read uses" |
@@ -201,12 +202,12 @@ C16 by section, then CL for the Closing.
 
 | ID | Claim | Kind | Check or source | Searched | Rulings | Where |
 | --- | --- | --- | --- | --- | --- | --- |
-| C5.1 | A bit picked implies its relation space, the next read, and the read leaves a bit. | reading | | | R1645 | §5 "A bit and its relation space imply each other" |
+| C5.1 | A bit picked implies its relation space, the next read, and the read leaves which place was kept, a bit at K = 2. | reading | | | R1645 | §5 "A bit and its relation space imply each other" |
 | C5.2 | The handover lays a kept half over the whole by a rational map, s ↦ 2s/(1 − s²) or ½(s − 1/s), the kept half's middle the new nexus. | classical | tangent doubling | | R1653 | §5 "The handover" |
 | C5.3 | Only the Cauchy is left unchanged by the handover, cycle after cycle. | classical | Chin, Jung and Markowsky 2019; CBU | | R1646, R1649 | §5 "Only the Cauchy" |
 | C5.4 | Read as a number system, eight cycles read a byte and tangent addition adds mod 1 with carries, exactly under every law; the Cauchy is the one law the arithmetic leaves unchanged. | exact | CBU runs 5 to 7 | | R1649 | §5 "The Cauchy as a number system" |
 | C5.5 | A finite capacity with no last place must close into a ring, before number. | classical | Dedekind 1888 | | R1704 | §5 "The join" |
-| C5.6 | The ring is the circle folded by the quarter turn; the half turn s ↦ (s + 1)/(1 − s) swaps the nexus and the join, so the stage cannot tell them apart at even K. | exact | in fractions (R1735) | | R1735 | §5 "Ring and circle" |
+| C5.6 | The ring is the circle folded by the quarter turn; the eighth turn s ↦ (s + 1)/(1 − s), half way round the ring, swaps the nexus and the join, so the stage cannot tell them apart at even K. | exact | in fractions (R1735) | | R1735 | §5 "Ring and circle" |
 | C5.7 | The join is home and the horizon at once; K slots have K edges. | def | | | R1736 | §5 "The join is the horizon and home at once" |
 | C5.8 | The times round, q, are had only as a record. | open | | | R1704, R1714 | §5 "Two conjectures about the join" |
 | C5.9 | With three members the relation space closes by turns only about one member, the axis. | exact | over the cube's 24 turns (R1737) | | R1737, R1738 | §5 "Three members close about one" |

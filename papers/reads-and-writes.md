@@ -62,7 +62,8 @@ third (§2, "Which pairs a third could join").
   comes the first again, so the places are a ring (§2, §3; R1704).
 - *The density.* One density gives every K its equal places: 1/(1 + s²), the Cauchy. Half of it lies each side of the
   nexus, and it has no mean (§2).
-- *The bit.* At K = 2 the one edge is the nexus. One read leaves one bit (§4).
+- *The bit.* At K = 2 the one edge is the nexus. One read leaves which of its K places was kept, log₂ K bits, and at K =
+  2 that is one bit (§3; R1821).
 - *The distortion.* A read of K places misses J of the whole, 0.189 at K = 2 and falling as 1/K² (§4; R1804).
 - *The rest is paint.* Whatever shows up in the K places says nothing of any line above (§2; R1695, R1705).
 
@@ -229,13 +230,13 @@ one end of the chord, and which end that is comes with the orientation (R1744, R
   direction faced is another thing, the **orientation**, and it is the orientation that gives home (R1624, R1744).
 
 **The relation space is what is read.** It is the set of all possible ways two relations stand relative to each other
-(R1684). A thing is a write (§4); a write leaves a bit, which of two ends; and two ends named are a relation space,
-every way they stand, which is the next read (R1645, R1679). What the series is about is this, in its plainest form:
-what a read holds is a relation space. It is not a separate premise: the single vantage, forced, has a relation space
-(§5; R1719). The classical echoes are Leibniz's space as relations, Kant's space given before experience and Rovelli's
-relational quantum mechanics (R1672). What the series adds is that one specific structure follows from two relations,
-with what is put in named (that they recombine linearly, that neither is preferred, and that a read has a finite
-capacity; §2, §3, §5; R1716, R1719, R1761), and is the same for every pair.
+(R1684). A thing is a write (§4); a write leaves which place was kept, at K = 2 a bit, which of two ends; and two ends
+named are a relation space, every way they stand, which is the next read (R1645, R1679). What the series is about is
+this, in its plainest form: what a read holds is a relation space. It is not a separate premise: the single vantage,
+forced, has a relation space (§5; R1719). The classical echoes are Leibniz's space as relations, Kant's space given
+before experience and Rovelli's relational quantum mechanics (R1672). What the series adds is that one specific
+structure follows from two relations, with what is put in named (that they recombine linearly, that neither is
+preferred, and that a read has a finite capacity; §2, §3, §5; R1716, R1719, R1761), and is the same for every pair.
 
 **One relation space, and prior to geometry.** Relation spaces are rare: one has been identified (R1692), and a and b
 are that one (R1724). Whatever two things are anchored to each other, different, and composed by the turn are a and b,
@@ -837,9 +838,12 @@ and half where it stands above, whatever N. The nexus has no unit, needs no B = 
 "below or above the thumb" is one bit, the K = 2 read, whose single edge is the nexus (R1644, R1677). Two equal
 amounts are the same nexus once sizes are given, a step toward the dual vantage.
 
-**One read, one bit.** The relation space given whole leaves which side of the nexus: one bit, the one exact
-compression a pair holds (R1660). A word of log₂ K bits, a byte at K = 256, does not fit one read: it is a synthesis of
-log₂ K reads, a bit each (§4). One read never writes a word.
+**One read leaves log₂ K bits.** A read is one act and has all of K (§10; R1780), so what it leaves is which of its K
+places was kept, log₂ K bits (R1821). At K = 2 that is one bit, which side of the nexus. The same slot can be had by
+log₂ K reads at K = 2, a bit each, where K is a power of two (§4, §5); for another K by reads of its factors, one inside
+the last (§6a). A byte is one read of 256 slots or eight reads of two. The two differ in how many acts they take and in
+what each act needs held, 256 slots or 2, and not in the slot. The bits are the length of the record. How much of them
+is news about the paint is less wherever the paint leans ("The capacity is spent two ways", below). (Changes R1660.)
 
 **N is never read, only K.** N, how much there is or how many things lie out there, never enters a read, and is
 unknowable to one. The slots, their edges and their reach follow from K alone, and a read costs the same whatever N
@@ -1022,16 +1026,17 @@ as you like, and so a stone, met more often than can be counted, is written whol
 made, with many things each holding part of the same record. Nothing jumps when a part is kept; the jump is where the
 photon is read and one of two answers is left, and how one comes to be left is not said here.
 
-**Reads are synthesized into writes.** A read leaves one bit; a write, where it is a slot kept, one of K, holds log₂ K
-bits, so it is a synthesis of log₂ K reads: a byte, a write of 256 slots, is eight reads (R1664). Two ways of
-synthesis give the same write bit for bit (BYS run 1): the **pivot moved**, each new read laid at the nexus of the
-half kept so far, as parallax moves a standpoint; and the **paint moved**, the handover laying the kept slot over the
-whole relation space again (§5). The way is named, and nothing is said about what does the synthesizing (R1332).
+**Reads are synthesized into writes.** A write, where it is a slot kept, one of K, holds log₂ K bits. One read of K
+slots can leave it, and so can log₂ K reads at K = 2 put together, a bit each: a byte, a write of 256 slots, is one read
+of 256 or a synthesis of eight (R1664, R1821). Two ways of synthesis give the same write bit for bit (BYS run 1): the
+**pivot moved**, each new read laid at the nexus of the half kept so far, as parallax moves a standpoint; and the
+**paint moved**, the handover laying the kept slot over the whole relation space again (§5). The way is named, and
+nothing is said about what does the synthesizing (R1332).
 
 **Three kinds of synthesis.** A write: one slot kept of K, a place among K slots, with no total. Parallax or a carried
-link: a scale, in thumbs. The dual vantage: every read joined into one figure with B = A declared, the whole, π at
-the declaration (§6). And apart from these, another way to the whole: the record of many writes, counted (R1667,
-R1814). One read is none of these.
+link: a scale, in thumbs. The dual vantage: every read joined into one figure with B = A declared, the whole, π at the
+declaration (§6). And apart from these, another way to the whole: the record of many writes, counted (R1667, R1814). One
+read is no synthesis, though at K slots it leaves the same write as the first kind (R1821).
 
 **Parallax compares pointers.** Two rings laid from pivots a link apart give a thing's place in thumbs from its two
 places on the rings and the link. The pointers are compared, this one with that one, and none is followed: nothing is
@@ -1086,8 +1091,9 @@ the nexus and carries fewer bits: K = 256 at half the nexus step holds 5.15 bits
 curve, a synthesis of reads exposures stacked. Small K stays near the bit (exact at K = 2, one part); large K reaches
 farther and steps finer at the nexus, pays a root at inner edges and, as faces summed, needs about 0.234 K² parts, four
 times the parts a bit; as K grows without bound the slots become the continuous angle, the dual vantage's (R1662). A
-large-K read still leaves one bit: the trade-off is in what a read holds, not what it leaves. K is not special; it is
-as large as it needs to be (R1661), and comes with the thumb and the map (§3; R1702).
+large-K read leaves more, log₂ K bits (R1821), and needs more, so the trade-off is what a read leaves against what it
+has to hold. K is not special; it is as large as it needs to be (R1661), and comes with the thumb and the map (§3;
+R1702).
 
 **Which K a read uses** (R1796). Nothing in the premises or the primes picks it. The premises force K to be a whole
 number, 2 or more (§6a), and all the stage says of K runs one way as K grows: each slot 1/K of the weight, the bits
@@ -1331,11 +1337,11 @@ The section goes in five parts: the cycle, a bit and the relation space it impli
 closes when there are three members; how the ring and the map follow from the single vantage; and the cycle run. How
 the next act is set is not shown; a mechanism that could set it has a section of its own (§5a).
 
-**A bit and its relation space imply each other.** A write leaves a bit and, by moving the pivot, fixes the next read's
-two ends; a bit picked implies its relation space, two ends and every way they relate, which is the next read (R1645).
-The bit implies the space, never its weight: the weight is the premise of §2. Nothing carries the discrete over to the
-continuous; the pick implies it. The classical pieces are superposition, the interval of chances and the convex hull;
-the reading is the series'.
+**A bit and its relation space imply each other.** A write leaves which place was kept, a bit at K = 2, and, by moving
+the pivot, fixes the next read's two ends; a bit picked implies its relation space, two ends and every way they relate,
+which is the next read (R1645). The bit implies the space, never its weight: the weight is the premise of §2. Nothing
+carries the discrete over to the continuous; the pick implies it. The classical pieces are superposition, the interval
+of chances and the convex hull; the reading is the series'.
 
 **One pair, two uses.** The pair {0, 1} is the same in both acts (R1647). Read, its ends bound the relation space
 between any two parties, the density over it, the nexus their equal share; written, the record keeps one end, and the
@@ -1467,12 +1473,12 @@ counted is crossings of the join (R1607). The games page's toolbar ring is the e
 
 **What crosses the join.** The join is where going round is registered. A step across it is one whole turn, the whole
 numbers that count turns are the ring's own, and anything wrapped K at a time is n = qK + r, r the place and q the
-crossings. The paint decides only where a thing lies, and so whether its next step crosses. The bit a cycle keeps is
-whether its handover crossed the join, since the handover of a ratio passes the horizon exactly when the ratio is past
-the nexus, and a slot among K is the number of crossings in K steps (K = 2 to 16, exact in whole numbers;
+crossings. The paint decides only where a thing lies, and so whether its next step crosses. The bit a cycle keeps at K =
+2 is whether its handover crossed the join, since the handover of a ratio passes the horizon exactly when the ratio is
+past the nexus, and a slot among K is the number of crossings in K steps (K = 2 to 16, exact in whole numbers;
 `plans/stage-at-a-prime.md` §8). So the place is what a read holds, the crossings are what writes count, and N is the
-two together, had by neither alone (R1675, R1607). The relation's sign, (a, b) against (−a, −b), is two crossings, so
-it too is the record's and never a read's (§6a, R1798).
+two together, had by neither alone (R1675, R1607). The relation's sign, (a, b) against (−a, −b), is two crossings, so it
+too is the record's and never a read's (§6a, R1798).
 
 **Two conjectures about the join.** The first is that the join is how reads and writes are connected (R1704). What is
 shown is the bit and the slot as crossings, and that neither can be named without a break at a join, nor can a count
