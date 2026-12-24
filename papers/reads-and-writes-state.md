@@ -54,6 +54,8 @@ Before taking a number, check it is free: `grep -c '\*\*R1234\*\*' papers/serial
 
 ## What is put in
 
+A shorter account, five things in place of the eight below, is `plans/one-page-model.md` (24 Dec 2026), not ruled.
+
 Named wherever a chain is stated; never "from nothing" (R1716).
 
 | Premise | Ruling | Where |
