@@ -795,3 +795,7 @@ references"; `plans/references-check.md`, "The two older groups"). §15, "The fo
 Minkowski's law has no density is Denjoy's as well as Salem's, the map Daniels's as well as Parry's, and Giampieri and
 Isola's family is this one exactly (`runs/euc/family.py`). §2: the doubling's fair digits are had under one law only.
 Haar 1933 was listed twice. No claim changed.*
+
+*24 December 2026: R1812's last sentence changed (Tom: "yes, change the last sentence of R1812"): a band whose ends
+stand less than one count apart is a point at any wait if a whole count stands between them, and if none does the
+count goes back and forth. §4, claim C4.21 and the state page with it.*
