@@ -1024,7 +1024,12 @@ widely from one physical system to another and that each finds its own (Tom: "it
 physical systems. each one finds that point itself, probably."). What is had so far is the series' own models, where
 it does both: a K found from its own writes goes as one over the streams' jitter in one (§5a) and about as one over
 the root of their drift in another (`plans/owj-plan.md`), so with the test and the disturbance changed the law K
-follows changes too. Which systems do so, by what test, is not known.
+follows changes too. Of five physical systems looked at, two find their own count of places, a turning ring of fluid
+and a crystal's faces, and by different laws (`plans/own-k.md`). A sheet of small magnets is told by heat how fine a K
+it can hold, one over the spread as in the first model, but is handed its K by the crystal; a magnetic grain is handed
+its own; and a flow trapped round a ring keeps the times round and not a K. So "each" is too strong. And the point may
+be a band: in the ring of fluid up to five counts of waves are steady at one setting, and which one it has depends on
+how it got there (von Larcher and Egbers 2005). All of it is known physics read in these terms.
 
 *Two distortions.* A toolbar over an array of N does what the read does, very differently (`two-toolbars.html`). There K
 is the bar's width over a button's, each item stands at its own turn, exact, and what lies past the bar's ends is not
@@ -4599,6 +4604,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Van Oosterom, A. and Strackee, J. (1983). The solid angle of a plane triangle. *IEEE Transactions on Biomedical
   Engineering* BME-30(2), 125–126.
 - Viète, F. (1593). *Variorum de rebus mathematicis responsorum liber VIII.* Tours.
+- von Larcher, Th. and Egbers, C. (2005). Experiments on transitions of baroclinic waves in a differentially heated
+  rotating annulus. *Nonlinear Processes in Geophysics* 12, 1033–1041. (The narrow-ring results opened.)
 - Wallis, J. (1656). *Arithmetica infinitorum.* Oxford.
 - Wantzel, P. L. (1837). Recherches sur les moyens de reconnaître si un problème de géométrie peut se résoudre avec la
   règle et le compas. *Journal de Mathématiques Pures et Appliquées* 2, 366–372.

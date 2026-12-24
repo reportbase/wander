@@ -8,6 +8,11 @@ against −1/3 (H2, H3 killed); the count agreed with the true slot in all 38,00
 half the misses are re-crossings within ten acts (`bursts.py`), which a cycle moving its K loses, its misses first
 passages, about σ²K². Scripts `owj.py`, `bursts.py`, outputs `run1.txt`, `bursts.txt`, reproduced by diff.
 
+*`plans/own-k.md` and `runs/own-k/` (24 Dec 2026, Tom: "yes, look for physical systems").* Which physical systems find
+their own K: five looked at, two do, one of them within a band. `count.py` (under a second, `python3 -I`) works out
+the finest K a sheet of magnets holds against heat and the count of a crystal's faces. *Reads and Writes* §4, claim
+C4.18.
+
 *R1810 recorded (24 Dec 2026, Tom: "yes.").* Geometry makes no test, so whether K is too small is physics' to say:
 *Reads and Writes* §4 and §5a, CLAUDE.md, SPN, `plans/scm-plan.md`.
 

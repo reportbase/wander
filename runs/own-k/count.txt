@@ -1,0 +1,14 @@
+1. A direction held in q even places against heat, on a sheet of turning stiffness J.
+   Two places apart by r, cos(q theta) falls as r^(-q^2 T/(2 pi J)); the places hold while q^2 T/(4 pi J) < 2, so q < sqrt(8 pi J/T).
+   T/J = 0.1: fall for q = 1, summed 0.01588, worked out T/(2 pi J) = 0.01592
+   T/J = 0.2: fall for q = 1, summed 0.03176, worked out T/(2 pi J) = 0.03183
+   times the spread sqrt(T/J), the finest q is sqrt(8 pi) = 5.013 ; where the order itself goes, J/T = 2/pi, q = 4.0
+2. Faces of a flat crystal on a square lattice, held while the row spacing squared, 1/(a^2 + b^2), is above T/C.
+   C/T =      2:      8 faces round, 4.000 C/T (6/pi = 1.910)
+   C/T =     10:     24 faces round, 2.400 C/T (6/pi = 1.910)
+   C/T =    100:    192 faces round, 1.920 C/T (6/pi = 1.910)
+   C/T =   1000:   1912 faces round, 1.912 C/T (6/pi = 1.910)
+   C/T =  10000:  19088 faces round, 1.909 C/T (6/pi = 1.910)
+3. Helium-3's body-centred lattice: face types by spacing, widest first, 1/d^2 in units of the cell; and heat by d^2 alone from (110) at 100 mK.
+   (110) 2: 100 mK, (100) 4: 50 mK, (211) 6: 33 mK, (310) 10: 20 mK, (111) 12: 17 mK, (321) 14: 14 mK, (411) 18: 11 mK, (210) 20: 10 mK
+   types that would hold at 0.55 mK by d^2 alone: 305 ; seen, 11
