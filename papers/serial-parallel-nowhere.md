@@ -10602,6 +10602,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   comparer's criterion; the √n is not. Checked in `runs/facings-write/aggregate.py`: 3.4 and 8.25 times finer for a
   fifth and a tenth missed, levelling off from 2 to 128 facings across; K telling the count growing as (n − 1)^0.52 to
   0.54, n·J level. Classical pieces, the assembly not searched. Refines R1807, R1804, R1659. No new number (R1698).
+- **R1821** (24 Dec 2026; Tom, of the wording offered: "yes, record the ruling"). **One read of K slots leaves log₂ K
+  bits, one bit at K = 2. The same slot can be had by log₂ K reads at K = 2.** Changes R1660, which was in Tom's words
+  of 16 December: "Restore the sweep results in a bit . I don't think bytes works for one sweep, maybe bytes are a
+  synthesis similar to dhv." R1780 has since ruled that one act is one read and has all of K, and the paper's §5 already
+  had one act hold K slots and keep one, so the paper said both. What stands of R1660: at K = 2 a read leaves which side
+  of the nexus, and a byte can be a synthesis of eight reads. What does not: that a word never comes of one read.
+  R1664's two ways of synthesis stay, beside the one read (HOV run 1, BYS run 1: the same slot). The second sentence is
+  for K a power of two; another K is had by reads of its factors, one inside the last (R1795). log₂ K is the length of
+  the record; what it tells of a paint that leans is less. A wording made consistent, nothing run. Refines R1664, R1662,
+  R1780. No new number (R1698).
 - **R1820** (24 Dec 2026; Tom: "yes, read the rest of Part I"; of the list of words used two ways that Claude brought,
   "yes, fix the faults and make the rewordings"). **In Part I the ratio is b/a and a share is a part of a whole; the
   norm is a² + b² and never a length; a turn is named by its part of the whole round; what makes no test is relation
@@ -14002,6 +14012,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   throughout, the words fixed in §1 "The exchange", §2 "What a negative ratio is", §5 "Ring and circle" and §6a "A prime
   ratio is one relation"; the claims page's terms and rows; the state page; CLAUDE.md, `docs/files.md`, the changes
   file.
+- **R1821 recorded** (24 Dec 2026; Tom: "yes, record the ruling"): *Reads and Writes* "The model on one page", §1 "The
+  relation space is what is read", §3 "One read leaves log₂ K bits", §4 "Reads are synthesized into writes", "Three
+  kinds of synthesis" and "K's settings and its trade-off", §5 "A bit and its relation space imply each other" and "What
+  crosses the join"; claims C3.14, C4.4, C5.1; the state page's item 4a; the essays' corrections; CLAUDE.md,
+  `docs/files.md`, the changes file.
 - **A possible third** (24 Dec 2026; Tom: "yes, work out if one premise replaces the two").
   `plans/possible-third.md`, `runs/possible-third/check.py`: mixture and the change of names both come out of one
   premise, that no place is preferred, as home or across, and that what lies across is itself a relation space. A

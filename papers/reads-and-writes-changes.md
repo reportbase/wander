@@ -905,3 +905,8 @@ three uses are named in §2. Two faults fixed: "Facings set it at 1" (§2), and 
 name, and "One premise in place of two" no longer says the premise is stronger than the two for a pair. The Opening's
 swing says where its size does not enter. Two rows of the first page's table, C2.19, C2.20 and the state page's item
 4b with them. No ruling changed; one sentence of R1819 is found at fault and another offered. No new number (R1698).*
+
+*24 December 2026: R1821 (Tom, of the wording offered: "yes, record the ruling"). One read of K slots leaves log₂ K
+bits, one bit at K = 2. §3 "One read, one bit" becomes "One read leaves log₂ K bits"; the first page's bit, §1, two
+passages of §5 and three of §4 agree with it. C3.14 is new, C4.4 and C5.1 changed. In C5.6 the half turn is now the
+eighth, missed under R1820. No new number (R1698).*

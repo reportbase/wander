@@ -1,3 +1,8 @@
+*R1821 recorded (24 Dec 2026, Tom, of the wording offered: "yes, record the ruling").* One read of K slots leaves log₂ K
+bits, one bit at K = 2, and the same slot can be had by log₂ K reads at K = 2. It changes R1660. *Reads and Writes*
+first page, §1, §3, §4, §5; C3.14, C4.4, C5.1. Essays 1, 16 and 42 still say one bit; listed in
+`papers/essays/corrections.md`.
+
 *R1820 recorded (24 Dec 2026, Tom, of a list of words used two ways in Part I: "yes, fix the faults and make the
 rewordings").* In *Reads and Writes* Part I the ratio is b/a, a share a part of a whole, the norm a² + b², the eighth
 turn relating by the nexus, and what makes no test relation space. Three items on the list are left for Tom: the bits a
