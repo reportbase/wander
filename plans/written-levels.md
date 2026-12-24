@@ -189,6 +189,15 @@ missed and 2.31 to 2.48 at a tenth (slope in m 0.48 to 0.51), and with the parts
 0.23 over the miss rate, set by the staircase's steps. So the finer read a write is told against can be the cycle's own
 next act, and with it the cycle finds the K its writes need; what it cannot find is the criterion.
 
+**The criterion handed down** (Tom, of handing the criterion down a nest of cycles: "yes"; `plans/cfk-plan.md` run 2,
+`runs/cfk/cfk2.py`, five predictions committed first, all held). In a nest of two cycles, each moved by its own count,
+the middles' criterion found from the whole's count settled within 0.5% to 10% of the composition law's, q₂ = c /
+√((q₃/A)² − c) with A = √(m₁m₂) · K₃/K₁ and c = 0.0529; two nests with one A handed down one criterion (within 2%); a
+finer top asked finer middles; and with the parts' K too coarse to hold the whole written flat (A = 2) the middles'
+criterion ran to its cap and the whole missed 0.48. So only the top's criterion is chosen, the whole, the one; every
+level below finds its own from the level above, within the bound the parts' K sets. Handing the criterion down is the
+whole setting the middles' K through them; the law is an error budget, classical.
+
 ## If ruled
 
 §4 beside "J in an aggregate" and "J and the count of facings"; the scratch run saved as a check in

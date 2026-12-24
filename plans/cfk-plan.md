@@ -125,3 +125,33 @@ and the handed-down criterion is q₂ = c / √((q₃/A)² − c). Three things 
 **Kills.** G1 killed: the nest does not hold its top. G2 or G3 killed: the criterion handed down is not the
 composition law's. G4 killed: a finer top does not ask finer middles. G5 killed: the bound K₁ > 1.15 √(m₁m₂) · K₃ is
 not the nest's.
+
+### Run 2 (24 Dec 2026)
+
+`python3 -I runs/cfk/cfk2.py | diff - runs/cfk/run2.txt` (44 s). All five held.
+
+- **G1 held.** The whole missed 0.200 at q₃ = 1/5 and 0.100 at 1/10 in nests a, b and c.
+- **G2 held.** The handed-down q₂ against the law's: 0.0717 against 0.0690 and 0.1777 against 0.1616 (a), 0.0703 and
+  0.1783 (b), 0.0336 against 0.0334 and 0.0731 against 0.0690 (c): 0.5% to 10% above it, more where q₂ is larger and the
+  linear law looser. The middles' K found: 20.5, 48.7 (a), 39.8, 97.8 (b), 19.6, 40.7 (c), against 19.2, 45.0, 38.4,
+  90.0, 18.6, 38.4.
+- **G3 held.** Nests a and b, one A with the parts split 16 by 4 and 4 by 16: q₂ 0.0717 and 0.0703 at 1/5, 0.1777 and
+  0.1783 at 1/10, within 2%; their K₂ differ by two, as the law has it.
+- **G4 held.** In every nest q₂ was higher at q₃ = 1/10 than at 1/5: a finer top asks finer middles, which miss more
+  against their own slots.
+- **G5 held.** Nest d, the parts' K too coarse to hold the whole flat (A = 2): q₂ climbed to its cap (0.490, 0.496) and
+  the whole missed 0.484 and 0.481 at both q₃.
+
+**What it shows.** In a nest of cycles, each moved by its own count, only the top's criterion is chosen: the middles'
+criterion is found from the whole's count, and settles where the composition law puts it, q₂ = c / √((q₃/A)² − c), which
+depends on the nest only through A = √(m₁m₂) · K₃/K₁, the number of the whole written flat. It rises as the top asks
+more. And it exists only when the parts' K could hold the whole written flat, K₁ > 1.15 √(m₁m₂) · K₃: below that no
+criterion handed down holds the whole, and the nest's middles climb without settling. That is K flows up seen from the
+top: the parts' K bounds what any nest above them can hold, and the top's criterion is handed down only within that
+bound.
+
+**What it is not.** Handing the middles' criterion down is, in effect, the whole setting the middles' K through them,
+the middles' own count turning the criterion into a K; the two are one free number seen two ways. The law is an error
+budget, the levels' lumpings adding in quadrature, classical; nested loops of this kind are cascade control. The top's
+criterion is still chosen: the nest moves the choice to the top and nowhere else.
+

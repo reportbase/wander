@@ -13298,6 +13298,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **CFK run 2, the criterion handed down a nest of cycles: all five held** (24 Dec 2026; Tom: "yes"; predictions
+  committed first, d6b1db3): two cycles, each moved by its own count, the middles' criterion found from the whole's
+  count, settling at the composition law's value (0.5% to 10% above), the same for two nests with one A = √(m₁m₂) ·
+  K₃/K₁, rising as the top asks more, and running to its cap when the parts' K cannot hold the whole flat (K₁ below 1.15
+  √(m₁m₂) · K₃); only the top's criterion chosen; one free number seen two ways, the criterion handed down being the
+  whole setting the middles' K; an error budget, classical; noted in `plans/written-levels.md`; held with R1809, not
+  ruled.
 - **CFK run 1, a cycle finding its own K: all five held** (24 Dec 2026; Tom: "back to the cycle"; "plan the cycle
   finding its own K"; `plans/cfk-plan.md`, `runs/cfk/`; predictions committed first, dcbf0c8): a cycle counting its own
   misses by the leftover read one bit finer (agreeing with the true slot in all 380,000 acts) and moving its K by a
