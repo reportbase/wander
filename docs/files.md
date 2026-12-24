@@ -1,3 +1,9 @@
+*`papers/cauchy-note.tex`, `papers/cauchy-note.pdf` (24 Dec 2026, Tom: "yes, write the note for a specialist").* The
+step from a finite K to the Cauchy in standard terms, two pages, for a probabilist to check, with three questions: is it
+right, is it known, and what could stand in for the step's being linear. Its sharpest line: X, −1/X and 2X/(1 − X²)
+alike in law give the Cauchy, with no density assumed. `plans/cauchy-note.md` has the account; `runs/cauchy-note/check.py`
+tries it on cases. Build: `pdflatex` twice, in `papers/`; change the two together.
+
 *`plans/clauses.md` (24 Dec 2026, Tom: "yes", to listing every separate claim inside the first page's four things; not
 ruled, the paper unchanged).* What fails without each. Two can come off, the side of home and "something keeps one
 place". One is used and not said, that one number tells how a and b stand; K of 2 or more gives it where reads are
