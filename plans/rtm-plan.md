@@ -226,3 +226,62 @@ an even spread, as worked.
 of which route a thing uses. A tracking loop re-centred on its estimate placing better than a fixed quantizer is
 classical; the assembly is not searched.
 
+
+### Run 4: predictions (24 Dec 2026, Tom, of testing why the model's gain exceeds what depth gives: "yes"; written and committed before the run)
+
+Run 3 found the moved pivot placing the stream 1.5 to 4.4 times nearer on the model where its depth gives 1.13 to 1.34,
+and read the excess, by elimination, as the moved pivot's steadier depth. This tests that reading directly. Over the
+held acts the square error is w² (e/w)², so with G the ratio of the two routes' error over all acts it splits exactly
+into four factors: the held slots' widths, R_w = √(E_P[4⁻ⁿ]/E_V[4⁻ⁿ]); where the stream sits in them, ρ_P/ρ_V (run 3's
+rms e/w); how far the two vary together, C; and the misses, M. The widths split again: R_w = 2^(V − P) · S_P/S_V, where
+S = √(E[4⁻ⁿ]) · 2^(E[n]) ≥ 1 (Jensen's inequality) is how much a cycle's depth swings, 1 for a depth that never moves.
+
+**Worked.** A miss drops a bit and the credit by 1; a burst of k misses drops k bits. Getting them back takes the credit
+rising k, at J(2ⁿ)/(1 − J(2ⁿ)) ≈ π²/(12·4ⁿ) a held act, so about 1.2k·4ⁿ acts, near the slot's own time to leave
+(1.5·4ⁿ, MBY). So each burst leaves a cycle shallow for about as long as a slot lasts, and the moved paint has bursts
+(run 1: 0.23 to 0.36 of its misses within 3 acts of the last) where the moved pivot has almost none. Its depth should
+swing more, and its coarse spells carry its mean square error. On the wind both have bursts (run 2: 0.44 to 0.54 against
+0.56 to 0.63), and run 3's numbers give G within 3% of 2^(V − P) · ρ_P/ρ_V at every cadence, against 1.29 or more on the
+model: there should be little to explain.
+
+- **T1 (the moved paint's depth swings more).** S_P > S_V at each of the six drifts on the model.
+- **T2 (the swings carry the excess).** On the model the swing ratio carries at least half of the excess over depth, in
+  bits: log₂(S_P/S_V) ≥ ½ (log₂ G − (V − P)) at each drift.
+- **T3 (not so on the wind).** S_P/S_V on the wind is below its least value on the model, at each of the four cadences.
+- **T4 (the moved paint spends longer shallow).** On the model the share of settled acts at two or more bits below
+  rint(n*) is greater for P than for V at each drift.
+
+Half is the reading's own criterion for "carries the excess", not an allowance. Reported, not predicted: C, M, the four
+factors' product against G (exact, a check of the script), the depth's spread in bits, and the longest shallow spell.
+Kills: T1 or T2, the excess is not in the depth's swings and run 3's reading is wrong; T3, the wind's depth swings as
+the model's and something else cancels it; T4, the swings are not shallow spells. Script `runs/rtm/rtm4.py`, output
+`run4.txt`.
+
+
+### Run 4 (24 Dec 2026)
+
+`python3 -I runs/rtm/rtm4.py <zip> | diff - runs/rtm/run4.txt` (5 min). **T1, T3 and T4 held; T2 killed at σ = 10⁻², by
+0.004 of the excess.** The four factors' product equals G to six places at every drift and cadence, as it must. The
+first run printed the verdict without T2's margins, which the rounded table could not settle; a line printing them was
+added and the run repeated, every number the same.
+
+- **T1 held.** The moved paint's depth swings more at every drift: S_P/S_V 1.162, 1.341, 1.518, 1.509, 2.302, 2.439; its
+  depth's spread 0.65 to 1.03 bits against the moved pivot's 0.45 to 0.52.
+- **T2 killed.** The swings' share of the excess over depth, in bits, is 0.4963, 0.5017, 0.6157, 0.7097, 0.6590, 0.7116:
+  under half at 10⁻², and at 10⁻³ over it by 0.002. The rest is where the stream sits in the slot (ρ_P/ρ_V 1.04 to
+  1.27), how that varies with the slot's width (C 1.05 to 1.35) and, at 10⁻² only, the misses (1.09).
+- **T3 held.** On the wind S_P/S_V is 1.076, 1.074, 1.064, 1.055, below the model's least, 1.162.
+- **T4 held.** The moved paint spends 0.036 to 0.153 of its settled acts two or more bits below rint(n*), the moved
+  pivot 0.000 to 0.003; its longest such spell grows from 15 acts at 10⁻² to 82,965 at 10⁻⁶, where the moved pivot has
+  none.
+
+Seen after, not predicted: C above 1 for the moved paint means its stream sits relatively farther from the middle in its
+coarse slots, those it falls back to after a burst. On the wind C runs the other way (0.88 to 0.92), and the misses, not
+the swings, are the second factor (1.05 to 1.08).
+
+**What it shows.** Run 3's reading was half right. The moved paint's depth does swing more, in long shallow spells after
+its bursts, and on the finer drifts that carries 0.62 to 0.71 of the excess. At the coarser drifts it carries about
+half, the rest in where the stream sits in the moved paint's slots. So the address places the stream worse for two
+reasons, its coarse spells and its off-centre stream after a drop, and the record of moves avoids both. On the wind
+neither matters much.
+

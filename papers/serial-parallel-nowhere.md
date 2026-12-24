@@ -13550,6 +13550,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **RTM run 4, why the moved pivot's gain exceeds depth: three held, one killed** (24 Dec 2026; Tom, of testing it:
+  "yes"; `plans/rtm-plan.md`, `runs/rtm/rtm4.py`, `run4.txt`; predictions committed first, 5dcaeee): the error ratio
+  split exactly into widths, depth swings, place in the slot, covariance and misses; the moved paint's depth swings more
+  (T1, 1.16 to 2.44), in long shallow spells (T4, up to 82,965 acts at 10⁻⁶); the swings carry 0.50 to 0.71 of the
+  excess over depth, under the predicted half at 10⁻² by 0.004 (T2 killed), the rest the stream sitting off-centre in
+  its coarse slots; the wind's swings smaller than the model's (T3); run 3's reading half right; held, not ruled.
 - **RTM run 3, what each write tells of the place: all four held** (24 Dec 2026; Tom: "plan what each write tells of the
   place"; `plans/rtm-plan.md`, `runs/rtm/rtm3.py`, `run3.txt`; predictions committed first, 1ce347b): the moved pivot
   places the stream nearer than the moved paint on the model at every drift (W1, by 1.5 to 4.4 times) and on the wind at

@@ -61,7 +61,11 @@ sha256), output `run2.txt`, reproduced by diff. Run 3 (Tom: "plan what each writ
 1ce347b): the error from each write's middle to the stream; all four held: the moved pivot nearer on the model (1.5 to
 4.4 times) and on the wind (1.03 to 1.11), its held stream between the first-passage shape and an even spread (0.2176 to
 0.2887 of the slot), the moved paint's error falling more on its misses; seen after, the model's gain is the moved
-pivot's steady depth, more than depth alone gives. Script `rtm3.py` (the zip optional), output `run3.txt`, reproduced by diff.
+pivot's steady depth, more than depth alone gives. Script `rtm3.py` (the zip optional), output `run3.txt`, reproduced by
+diff. Run 4 (Tom: "yes"; predictions 5dcaeee): the error ratio split exactly into four factors; the moved paint's depth
+swings more and spends long spells shallow, held; the swings carrying at least half the excess over depth, killed at σ =
+10⁻² (0.4963), the rest where the stream sits in its coarse slots; the wind's swings smaller, held. Script `rtm4.py`
+(the zip optional), output `run4.txt`.
 
 *R1822 recorded (24 Dec 2026, Tom, of the wording offered: "yes, record the thumb ruling").* The thumb is the gap
 between the pivot and the picked point, and the read's unit; laid from home, it ends at the nexus. It narrows R1677.
