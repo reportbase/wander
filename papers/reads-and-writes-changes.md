@@ -828,3 +828,7 @@ counted. §4, "Three kinds of synthesis", names the record so. C6.6 is no longer
 handed": two more counts drawn by chance, one of them a K, and one flow whose count is told by its amounts, its past
 or chance at different settings. Monaco and others 2009 and Zhilenko and others 2018 added. C4.19 and the state page
 with it; no ruling changed.*
+
+*24 December 2026: R1815 (Tom, of the ruling Claude proposed: "yes"). §1, "Laid straight", is ruled: a read is taken
+from home, one end of the chord, and the chord is what is read, not where it is read from. C1.9 is no longer open; the
+state page with it.*

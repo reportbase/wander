@@ -1,3 +1,7 @@
+*R1815 recorded (24 Dec 2026, Tom, of the ruling Claude proposed: "yes").* A read is taken from home; the chord
+`k-chord.html` draws through its pivot is what is read, not where it is read from. The page is unchanged. *Reads and
+Writes* §1, C1.9, `plans/stage-at-a-prime.md` §8.
+
 *R1814 recorded (24 Dec 2026, Tom, of the ruling Claude proposed: "yes").* The dual vantage holds the whole as the
 declared circle; the full turn and its record, which `k-chord.html` can make, are a separate way to the whole, counted.
 The page is unchanged. *Reads and Writes* §4 and §6, C6.6, essay 58, `plans/stage-at-a-prime.md` §8.

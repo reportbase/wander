@@ -1315,7 +1315,9 @@ found from inside by composing until home returns. Counted in scratch on the 348
   with the look through the join. So what crowds the edges is the slope, not the share: the doublings of b/a (1/8, 1/4,
   1/2, 2, 4, 8) still bunch toward the ends of the straight chord, because b/a = 2ⁿ stands at the share 2ⁿ/(1 + 2ⁿ),
   and the Cauchy laid on shares is mild. Not ruled: whether the relation space is better drawn straight in shares with
-  the Cauchy only in the look. Nothing run in the repo; no new number (R1698).
+  the Cauchy only in the look. Nothing run in the repo; no new number (R1698). *Ruled 24 December 2026 (R1815; Tom, of
+  the ruling Claude proposed: "yes"), of the paper's §1, which had called the chord through the pivot the place the
+  read is taken from: a read is taken from home, one end of the chord, and the chord is what is read.*
 - **The relation space is a + b = 1, for an anchored pair.** (21 Dec 2026; Tom: "yes. so a relation space is just
   a+b=1"; then "because we use that equation in the pool game engine nice how it all comes together.") As places, yes:
   every way relation a and relation b stand is one point of a + b = 1, neither negative, more of a less of b with
