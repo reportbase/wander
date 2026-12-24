@@ -133,3 +133,32 @@ Kills: X1, the steps do not jitter; X2, the misses do not re-cross less over lon
 the order of the steps (then in their sizes, or in the cycle). Script `runs/mbm/mbm2.py`, output `run2.txt`; the same
 zip.
 
+
+### Run 2 (24 Dec 2026)
+
+`python3 -I runs/mbm/mbm2.py <zip> | diff - runs/mbm/run2.txt` (28 s). **X1, X2 and X3 killed; X4 held.** The reading
+that the vane jitters about a heading is wrong; the excess is in the order of the steps all the same.
+
+- **X1 killed.** The one-act steps' lag-1 correlation is negative, −0.068, but at cadence 8 it is −0.138, larger, not
+  smaller.
+- **X2 killed.** The share of misses within 3 acts of the last rises with the cadence, 0.559, 0.587, 0.611, 0.631, not
+  falls.
+- **X3 killed.** On the shuffled steps the slope gap is +0.079 (+0.075 to +0.083 over five shuffles) against +0.110
+  recorded, not within 0.05; and the offsets, +0.24, +0.33, +0.41, +0.47, leave Z1's band above at cadences 2 to 8. The
+  shuffled stream is far shallower (n_m 1.34 to 0.63) and its slots as wide as its steps.
+- **X4 held.** On the shuffled steps the cycle misses 0.97, 0.89, 0.83, 0.82 times the law's rate, inside 0.8 to 1.6,
+  against 2.59 to 1.33 recorded. The excess is gone when the order is.
+
+Seen after (`spells.py`, `spells.txt`): the step sizes cluster. The correlation of |step| with the next is +0.43 at
+cadence 1 (+0.37 at 8), +0.22 six acts on, +0.09 thirty-six on: spells of jittery direction in light air and steady
+direction in wind, hours long, as Z4 showed from the speeds. What shuffling takes away is these spells, not a jitter
+about a heading. A reading, not tested: the law's T is a mean over starts, long in steady spells, so π²/(8T) is near the
+rate of the steady spells; the cycle misses at the average of the rates, which the jittery spells dominate. Why the
+excess fades as the act lengthens is not worked out, nor why on independent steps the depth lies above the law at a bit
+or less.
+
+**What it shows.** Z2's gap is the cycle missing 2.6 to 1.3 times the law's rate on the wind as recorded, and that
+excess is in the order of the steps: with the same steps shuffled it goes (X4). It is not a jitter about a heading (X1,
+X2). The steps come in spells of size, which a single mean time to leave a slot does not carry. Shuffling did not mend
+the slope (X3): at a bit or less, with slots as wide as the steps, the law runs off on independent steps too.
+

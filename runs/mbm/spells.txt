@@ -1,0 +1,5 @@
+cadence 1: corr of step sizes at lags 1, 6, 36 acts: +0.427 +0.224 +0.093
+cadence 2: corr of step sizes at lags 1, 6, 36 acts: +0.450 +0.209 +0.058
+cadence 4: corr of step sizes at lags 1, 6, 36 acts: +0.403 +0.157 +0.079
+cadence 8: corr of step sizes at lags 1, 6, 36 acts: +0.369 +0.102 +0.044
+shuffled, lag 1: -0.0007

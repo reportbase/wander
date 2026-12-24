@@ -13389,6 +13389,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **MBM run 2, why the depth moves less across cadences: X4 held, X1 to X3 killed** (24 Dec 2026; Tom, of working it
+  out: "yes"; `runs/mbm/mbm2.py`, `run2.txt`, seen after `spells.py`, `spells.txt`; predictions committed first,
+  714cc8d): Z2's gap is the cycle missing 2.59 to 1.33 times the law's rate from 10 to 80 minutes; on the same one-act
+  steps shuffled the excess goes (0.97 to 0.82, X4); the reading that the vane jitters about a heading is killed (lag-1
+  correlation larger at 80 minutes, re-crossings rising with the cadence, X1, X2); shuffling does not mend the slope
+  (X3, +0.079, offsets above the band at a bit or less); seen after, the step sizes cluster in spells (+0.43 at lag 1),
+  which a mean time to leave a slot does not carry; held, not ruled.
 - **MBM run 1, the moving byte on a measured stream: three held, Z2 killed** (24 Dec 2026; Tom: "plan a measured
   stream"; `plans/mbm-plan.md`, `runs/mbm/mbm.py`, `run1.txt`; predictions committed first, 9bcf517): MBY's cycle on the
   Jena wind direction (10-minute rows 2009–2016, u = wd/360 the equal-heat share of the slope north over east), the
