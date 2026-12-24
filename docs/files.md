@@ -2,6 +2,10 @@
 should contact").* What only Tom can get and who to ask: books, papers behind a login, people, each with what it would
 settle. A session that is blocked on such a thing adds a line there; rulings waiting on Tom stay on the state page.
 
+*R1830 (24 Dec 2026, Tom: "yes, record the ruling and change the first page").* The first page of *Reads and Writes*
+puts in two things for the read, a third possible and K places on every read; one place across and no member preferred
+are results. `plans/k-for-across.md` has the argument and the ruling.
+
 *`plans/k-for-across.md` (24 Dec 2026, Tom: "yes, work out whether K can replace that clause").* K places said of
 every read give what lies across, and that no member is preferred, so the read could rest on two things. An argument
 in eight steps, with a statement in standard terms; not ruled. *Reads and Writes* §2 "The K places in place of the

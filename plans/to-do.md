@@ -13,7 +13,10 @@ commit a paper or a book scan; give the file to a session instead.
 - [ ] **Send the crossing note to a specialist** (`papers/crossing-note.pdf`, three pages). The paper's first page
   rests on it (R1829), and no mathematician has read it. Ask **Rainer Löwen** first (Technische Universität
   Braunschweig): he wrote the survey of Salzmann's work that the note uses, and published on neighbouring planes in
-  April 2025. *What a reply settles:* whether a step is wrong, and whether the theorem is known.
+  April 2025. *What a reply settles:* whether a step is wrong, and whether the theorem is known. **Changed since by
+  R1830, the same day:** the first page now rests on the shorter argument in `plans/k-for-across.md`, that K places on
+  every read give the rest. It has a statement in standard terms and no note yet. That note is the one to send, once a
+  session has written it; the crossing note can go with it.
 - [ ] **Get *Compact Projective Planes*** (Salzmann, Betten, Grundhöfer, Hähl, Löwen, Stroppel; de Gruyter 1995), by
   a library loan. The parts wanted are the chapter on planes of dimension two and the pages around 63.8. *What it
   settles:* the five facts the note takes as known are cited there or in the next paper, and neither was opened.
