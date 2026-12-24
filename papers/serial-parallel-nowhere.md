@@ -13550,6 +13550,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **RTM run 3, what each write tells of the place: all four held** (24 Dec 2026; Tom: "plan what each write tells of the
+  place"; `plans/rtm-plan.md`, `runs/rtm/rtm3.py`, `run3.txt`; predictions committed first, 1ce347b): the moved pivot
+  places the stream nearer than the moved paint on the model at every drift (W1, by 1.5 to 4.4 times) and on the wind at
+  every cadence (W3, by 1.03 to 1.11); its held stream lies between the settled first-passage shape and an even spread
+  (W2, 0.2205 to 0.2459 of the slot against [0.2176, 0.2887]); the moved paint's error falls more on its misses (W4);
+  seen after, the model's gain exceeds what depth gives (1.13 to 1.34) because the moved pivot holds its depth steadily;
+  the place is in the record of moves (R1708), held, not ruled.
 - **R1664 extended: the two routes on a moving stream** (24 Dec 2026; Tom, of the sentence offered in the chain's fifth
   update, "Add and record"): §4 "Reads are synthesized into writes" adds that against a moving stream the pivot moved
   holds deeper and gives up the address; C4.26; recorded under R1664, no new number.

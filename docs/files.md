@@ -48,7 +48,11 @@ holds; MBY's shortfall is the fixed grid's flapping. P reproduces MBY run 1 to t
 `run1.txt`, reproduced by diff. Run 2 (Tom: "yes"; predictions 43a9454): the two routes on the Jena wind at four
 cadences; the moved pivot deeper by 0.04 to 0.08 bits and with fewer bursts, held; within the spell limits, killed at 80
 minutes; both counts exact once a script error in V's truth test was fixed. Script `rtm2.py` (takes the zip, checks its
-sha256), output `run2.txt`, reproduced by diff.
+sha256), output `run2.txt`, reproduced by diff. Run 3 (Tom: "plan what each write tells of the place"; predictions
+1ce347b): the error from each write's middle to the stream; all four held: the moved pivot nearer on the model (1.5 to
+4.4 times) and on the wind (1.03 to 1.11), its held stream between the first-passage shape and an even spread (0.2176 to
+0.2887 of the slot), the moved paint's error falling more on its misses; seen after, the model's gain is the moved
+pivot's steady depth, more than depth alone gives. Script `rtm3.py` (the zip optional), output `run3.txt`, reproduced by diff.
 
 *R1822 recorded (24 Dec 2026, Tom, of the wording offered: "yes, record the thumb ruling").* The thumb is the gap
 between the pivot and the picked point, and the read's unit; laid from home, it ends at the nexus. It narrows R1677.
