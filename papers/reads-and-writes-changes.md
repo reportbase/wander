@@ -888,6 +888,12 @@ place of two": mixture and the change of names come out if no place is preferred
 relation space. Three rows of the first page's table and §3 "What α is" point to it; C2.19 and the state page's item
 4a with them. The first page's premises are unchanged and nothing is ruled. No new number (R1698).*
 
+*24 December 2026: R1819 (Tom, of the wording offered: "yes, record the ruling and put it on the first page"). For the
+read the first page now puts in that a third is possible, that no place is preferred and a finite K. Mixture and the
+turn move to what follows, and stay put in for a pair that no third could join. The table has two rows more, thirteen
+in all. §2 "One premise in place of two" and "What is put in", §3, C0.4, C0.5, C2.12, C2.19 and the state page with
+them. No new number (R1698).*
+
 *24 December 2026: R1820 (Tom: "yes, read the rest of Part I"; of the list offered, "yes, fix the faults and make the
 rewordings"). In Part I "ratio" is b/a and "share" a part of a whole; "norm" is a² + b², where "length" had been said;
 relating by the nexus is always the eighth turn; "relation space makes no test" where geometry had been said; the sign's

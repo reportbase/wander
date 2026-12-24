@@ -58,18 +58,19 @@ Before taking a number, check it is free: `grep -c '\*\*R1234\*\*' papers/serial
 
 ## What is put in
 
-The paper's first page, "The model on one page", has it as five things, three of them the read's (24 Dec 2026). Where
-each of the eight below went is in `plans/one-page-model.md`. Under it is a table of what is left when each is
-dropped, with what is open. A change to a premise changes that page too.
+The paper's first page, "The model on one page", has it as five things, three of them the read's: a third possible, no
+place preferred, a finite K (R1819). Where each of the eight below went is in `plans/one-page-model.md`, and how
+mixture and the change of names came out in `plans/possible-third.md`. Under it is a table of what is left when each
+is dropped, with what is open. A change to a premise changes that page too.
 
 Named wherever a chain is stated; never "from nothing" (R1716).
 
 | Premise | Ruling | Where |
 | --- | --- | --- |
 | A finite capacity, K places, no size and no N; K a whole number of 2 or more | R1702, R1703, R1796, R1803 | §3, §4 |
-| The linear rule: comes out for three members from two conditions; for a pair rests on the pair being the same with or without a third, so it needs a third to be possible though no read holds one | R1741, R1742, R1817 | §2 |
-| Neither a nor b has a size and neither is preferred, which sets the thumb at 1, partly true by definition; it does not rest on facings | R1739, R1761, R1817 | §2 |
-| The weight, the even turn's; follows from the linear rule, the join and a peak, and is still a premise as far as data go | R1686, R1695, R1751 | §2, §3 |
+| The linear rule: comes out for three members from two conditions; for a pair rests on the pair being the same with or without a third, so it needs a third to be possible though no read holds one. Comes out, with the change of names, where no place is preferred and what lies across is itself a relation space; still put in for a pair no third could join | R1741, R1742, R1817, R1819 | §2 |
+| No place is preferred, as home or across (R1819); among the names, neither a nor b has a size and neither is preferred, which sets the thumb at 1, partly true by definition; it does not rest on facings | R1739, R1761, R1817 | §2 |
+| The weight, the even turn's; follows from no place preferred and a third possible, or for a pair from the linear rule, the join and a peak or a change of names, and is still a premise as far as data go | R1686, R1695, R1751, R1819 | §2, §3 |
 | A record keeps its order; the laws are the same at all times and places | R1786, R1788 | §6, Part II §11 |
 | For the dual vantage, that the 1 is a length (B = A) | R1766 | §6 |
 | For J in an aggregate, that parts are composed as lumped values with independent errors | R1804 | §4 |
@@ -126,11 +127,7 @@ Held, not ruled:
    its close ends does so and never rests, which R1812 now says too. Open: which the fluid's rings are; no published
    timing found is long enough to tell, and the words found ("irregular", "non-periodic") lean against a clock
    (`plans/baf-plan.md`).
-4a. Offered, not ruled: whether the first page's three things for the read become a possible third, no place preferred
-   and a finite K (§2 "One premise in place of two", C2.19; `plans/possible-third.md`). Mixture and the change of
-   names then come out. The premise is stronger than the two it stands for, and the present three stay as the road for
-   a pair that no third could join. That a fine read misses least at the Cauchy is ruled (R1818; §3, C3.13).
-4b. Offered, not ruled, from the reading of Part I for words used two ways (R1820 made the rest). *How many bits a read
+4a. Offered, not ruled, from the reading of Part I for words used two ways (R1820 made the rest). *How many bits a read
    leaves*: §3 and §4 say one read leaves one bit whatever K is (R1660), and §5 has one act hold K slots and keep one,
    log₂ K bits. *The thumb*: a point ("the nexus is the thumb", R1677), the gap between two pivots, and the read's unit
    (R1757). *Relation, member, party*: "relation" is one side and also how the two sides stand; and "record" is what

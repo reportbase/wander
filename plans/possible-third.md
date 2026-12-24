@@ -2,8 +2,8 @@
 
 24 December 2026 (Tom: "yes, work out if one premise replaces the two"). The paper's first page puts in three things
 for the read. Two parts of them are asked about here: *mixture*, and that going on past the last place changes nothing
-but the names. Exact mathematics, `runs/possible-third/check.py`, its output beside it. Nothing is ruled, and the
-first page's premises are as they were.
+but the names. Exact mathematics, `runs/possible-third/check.py`, its output beside it. Ruled since (R1819), and on
+the first page.
 
 ## The answer
 
@@ -80,11 +80,13 @@ by three numbers; von Staudt's sums and products; a triangle each of whose corne
 it, the self-polar triangle; Cayley and Klein for measures on it. The use made of them here was not searched for. No
 new number (R1698).
 
-## Offered, not ruled
+## Ruled, 24 December 2026 (R1819)
+
+Tom, of the wording offered: "yes, record the ruling and put it on the first page".
 
 > No place is preferred, as home or as what lies across from it, and what lies across is itself a relation space,
 > which takes a third to be possible. From these, mixture comes out, and the change of names, and the Cauchy. A finite
 > K is still put in. For a pair that no third could join, mixture and the change of names stay put in.
 
-If it is ruled, the first page would read: (1) a third is possible; (2) no place is preferred; (3) a finite number K
-of places. The present three would stay beside them as the road for a pair alone.
+The first page now has (1) a third is possible, (2) no place is preferred, (3) a finite number K of places. Mixture
+and the change of names stand beside them as the road for a pair that no third could join.
