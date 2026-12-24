@@ -56,6 +56,12 @@ their own K: five looked at, two do, one of them within a band. `count.py` (unde
 the finest K a sheet of magnets holds against heat and the count of a crystal's faces. *Reads and Writes* §4, claim
 C4.18.
 
+*`plans/one-page-model.md` (24 Dec 2026, Tom: "yes, write the one page model").* The whole model on one page, not ruled:
+three things put in for the read (mixture, none preferred, K places joined), one for the write, one for size. The join
+gives α = 0, so the density's peak need not be put in. The levels law does not follow from the page alone; with what it
+puts in, its exponents are 1, 3, 5, 11, 21, 43, each level down tending to twice the bits. Check:
+`runs/one-page/check.py`, its output beside it.
+
 *`plans/kinds-of-count.md` (24 Dec 2026, Tom: "yes, look at the kinds of count").* Whether handed, found and drawn are
 all: they say what tells a count and are not kinds of it, and asked in order (the law, the amounts, the past, chance)
 they are complete by how the question is put. A wording offered. *Reads and Writes* §4, claim C4.19.

@@ -1,0 +1,36 @@
+1. The read, from three premises
+   G keeps the form: G'Q + QG = True
+   home goes to the horizon; K steps more bring the horizon to (a, b) = (-gamma*y, alpha*y)
+   that is home only if alpha = [0]
+   the exchange turns gamma into 1/gamma, so gamma = [1] (a law with weight, gamma > 0)
+   K =  2: after K steps (0, 1), after 2K (-1, 0)
+   K =  3: after K steps (0, 1), after 2K (-1, 0)
+   K =  4: after K steps (0, 1), after 2K (-1, 0)
+   K =  6: after K steps (0, 1), after 2K (-1, 0)
+   K =  8: after K steps (0, 1), after 2K (-1, 0)
+   K = 12: after K steps (0, 1), after 2K (-1, 0)
+   the nexus is the first edge at K = 2: tan(pi/4) = 1
+   what a law with alpha not 0 does (gamma = 1):
+      alpha = -1.0: home to the horizon 0.6667 of the ring, the horizon to home 0.3333
+      alpha = -0.5: home to the horizon 0.5804 of the ring, the horizon to home 0.4196
+      alpha = +0.5: home to the horizon 0.4196 of the ring, the horizon to home 0.5804
+      alpha = +1.0: home to the horizon 0.3333 of the ring, the horizon to home 0.6667
+
+2. J, two ways of saying what a read misses
+   K =   2: 1 - R^2 = 0.189431, 1 - R = 0.099684, times K^2: 0.7577, 0.3987
+   K =   4: 1 - R^2 = 0.050359, 1 - R = 0.025505, times K^2: 0.8057, 0.4081
+   K =  16: 1 - R^2 = 0.003209, 1 - R = 0.001606, times K^2: 0.8214, 0.4110
+   K = 256: 1 - R^2 = 0.000013, 1 - R = 0.000006, times K^2: 0.8225, 0.4112
+
+3. The levels law (four parts a level), downward from the whole's K
+   against runs 6 and 7's own solutions:
+      2 levels, whole K = 11.54: 11.54, 863.2, 6.54e+04 (parts 2^16.00)
+      2 levels, whole K = 20.12: 20.12, 4566, 1.05e+06 (parts 2^20.00)
+      3 levels, whole K = 3.49: 3.49, 25.44, 178.3, 6.55e+04 (parts 2^16.00)
+      3 levels, whole K = 4.54: 4.54, 54.02, 633.7, 1.05e+06 (parts 2^20.00)
+      3 levels, whole K = 5.869: 5.869, 114.9, 2238, 1.678e+07 (parts 2^24.00)
+   how fast each level's K grows with the whole's (slope in logs, whole K near 1000):
+      J as 1 - R^2: 1.000, 3.000, 5.000, 11.000, 21.000, 43.000, 85.000
+      J as 1 - R^1: 1.000, 3.000, 5.000, 11.000, 21.000, 43.000, 85.000
+   the rule e' = e + 2 e'': [1, 3, 5, 11, 21, 43, 85, 171, 341] ratios ['3.000', '1.667', '2.200', '1.909', '2.048', '1.977', '2.012', '1.994']
+   bits a level holds, log2 K, for a whole of 8: 3.0, 8.2, 13.3, 28.9, 54.7, 111.6, 220.2

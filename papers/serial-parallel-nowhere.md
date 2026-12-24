@@ -13887,6 +13887,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   published work (`plans/kinds-of-count.md`): handed, found and drawn leave out a count its past tells, and one the
   amounts pick from a few in the law; one flow has its count told in three ways at three settings. A wording is
   offered, not ruled. No new number (R1698).
+- **The one-page model** (24 Dec 2026; Tom: "new numbers will come from increased clarity. the opportunity for new
+  insights is from better modeling and decreased complexity of the conceptualization"; "yes, write the one page
+  model"). `plans/one-page-model.md`, not ruled: three things put in for the read, one for the write, one for size.
+  The join sets α to 0 (`runs/one-page/check.py`), so the peak need not be put in (R1751). The levels law (R1809) does
+  not follow from the page alone; its exponents are 1, 3, 5, 11, 21, 43. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
