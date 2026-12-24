@@ -535,3 +535,24 @@ Ks. T3: the whole's K does not go as the eleventh root. T4: a level is not held 
 **What it cannot show.** The series' own model; each level taking the J of the level above is a premise with no number
 in it, and being determined says nothing of whether a thing does it; K₁ and the counts put in. That the whole of a
 nest of three written levels is so coarse (about 6 from parts at 2²⁴) is a result about this closure, not about things.
+
+### Run 7 (24 Dec 2026)
+
+`python3 -I runs/cfk/cfk7.py | diff - runs/cfk/run7.txt` (2 min). **All four held.**
+
+- **T1 held.** The whole's K 3.543 to 3.564 against 3.490, 4.586 to 4.628 against 4.540, 5.910 to 5.975 against 5.869
+  (0.7% to 2.1% high); level 3's 1.6% to 2.8% high; level 2's 0.7% to 2.2% high.
+- **T2 held.** The whole's two starts, K₄ = 2 and 64, overlap at every K₁.
+- **T3 held.** The slope of log K₄ against log K₁, 0.0926 against 0.0937; the eleventh root, against two levels' fifth.
+- **T4 held.** Level 2 missed 0.999 to 1.008 times J(K₃), level 3 1.003 to 1.011 times J(K₄), the whole 1.005 to 1.019
+  times its own J.
+
+**What it shows.** With each level taking the J of the level above as its criterion, a nest of three written levels is
+determined with nothing numeric chosen and no start in its answer, and the laws compound: every level's K within 3% of
+the three equations, the whole's K the eleventh root of the parts' as the two-level nest's was the fifth. Every level
+holds at the J of the level above. The closure makes the whole coarse, about 6 from parts at 2²⁴, and the lower levels
+slow to settle from below, their criteria small.
+
+**What it is not.** The series' own model; the closure a premise with no number in it; K₁ and the counts put in; the
+starts of the lower levels set high to settle in the run, as worked.
+
