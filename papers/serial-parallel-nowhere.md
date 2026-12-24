@@ -14286,6 +14286,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   model on one page" puts in two things for the read and not three, four in all, with one naming; its table's rows,
   §2 "One premise in place of two", "If some place were preferred" and "The K places in place of the clause" follow;
   C0.4, C0.5 and C2.27; the state page's premises.
+- **R1830's argument written for a specialist** (24 Dec 2026; Tom: "yes, write the note for a specialist";
+  `papers/k-note.pdf`, `plans/k-for-across.md`): its ending is shorter, a count of the lots small moves sort the
+  places into, in place of limits of reflections. A second Claude found no step wrong; no mathematician has read it.
+  No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

@@ -71,20 +71,31 @@ y*, which is where y* meets M, and that is ι(y). And p is on zp, so p* holds it
 a jump, and ι is one move's doing on the one read M, so this place changes without a jump with p. Two such reads M fix
 p*, the second chosen with its centre off the read zp, so that the two are not met in one place.
 
-**7. No place is preferred, and crossing names the ratios.** Take the moves with all they come near. These carry
-across along too, by 6. Let places p come near q; then p* comes near q*, and q is not on q*. By step 3 of
-`plans/crossing-source.md` the reflections at p come near a reflection at q, and it is the one there is: of two with
-one centre and one axis, one after the other keeps each arm of N, so by 3 it is nothing when done twice, and a move of
-an arm that is its own undoing keeps some place of it, so it is no move. In a Lie group two moves of order two near
-enough to each other are carried to one another by a move of the group (step 6 there), and that move takes q to p. So
-every place has room round it in what it can be carried to, and the places are in one piece: any place can be carried
-to any other. By Salzmann's theorem the plane is the ordinary one and crossing names the ratios. The polarity is then
-a sum of three squares, all of one sign as no place is on its own read, and the moves are turns. They are all the
-turns, exactly: there is a half turn about every place (3 and 5), and any turn is two half turns. What the K steps
-make of (a, b) is (−b, a), and the law is the Cauchy.
+**7. No place is preferred, and crossing names the ratios.** Take the moves with all they come near, and among those
+the small ones: the moves that can be built from moves as near as you like to no move at all. In a Lie group two moves
+of order two near enough to each other are carried to one another by a small move, and that move carries centre to
+centre. Every place is a centre (5). So the small moves sort the places into lots, a lot being all that one place is
+carried to, and there are no more lots than can be counted off one by one.
 
-Steps 4 and 5 of `plans/crossing-source.md`, that the orbit is endless and has room round it, are not needed: with K
-places on every read each place is a centre from the start.
+*No lot is a single place.* Say the small moves keep q. Each reflection takes kept places to kept places, since it
+carries small moves to small moves. On each read through q some reflection takes q to another place of that read. So
+there would be a kept place on every read through q, too many to be counted off.
+
+*No lot is a line of places.* Say q's lot is one, B. Take x and y on q*, each across from the other. The reflections
+at q and at x keep q and so act on B, and a move of a line of places that is its own undoing, keeps a place and does
+not turn the line round is nothing on it. The reflection at q is not nothing on B. So either the one at x is, or the
+two taken together are, and together they are the reflection at y. A reflection keeps its centre and its axis and no
+more, so B lies on the read qx or on the read qy. The same goes for another such pair x′, y′. So B is q alone, which
+it is not.
+
+So each lot has room round it, and as the places are in one piece there is one lot: any place can be carried to any
+other. By Salzmann's theorem the plane is the ordinary one and crossing names the ratios. The polarity is then a sum
+of three squares, all of one sign as no place is on its own read, and the moves are turns. They are all the turns,
+exactly: there is a half turn about every place (3 and 5), and any turn is two half turns. What the K steps make of
+(a, b) is (−b, a), and the law is the Cauchy.
+
+This ending uses nothing of `plans/crossing-source.md` (its limits of reflections, its lemma on four places, its
+finite groups), nor step 6. It replaced one that did, when the note was written (24 December 2026).
 
 **8. No member is preferred.** Name a, b and c so that each lies across from the others: a any home, b where the K
 steps from it end on some read, c across from both, which is the centre of their read. This is a naming and has to be
@@ -100,6 +111,12 @@ of its automorphisms. For every line M let there be K_M ≥ 2 and σ_M in G with
 orbit has exactly 2K_M points, and put ι_M for σ_M to the power K_M on M. Suppose g ι_M g⁻¹ = ι_{gM} for all g in G
 and all M. *Then P is the real projective plane, and G is a conjugate of SO(3).* Only ι_M is used, so K_M may differ
 from line to line.
+
+**The note.** `papers/k-note.tex` and `papers/k-note.pdf`, three pages, for a specialist to check (Tom: "yes, write
+the note for a specialist"): theorem, facts used, proof and three questions. It asks only for the pairing on each
+line, induced by a move. Another Claude, briefed to break it and not shown this plan, found no step wrong and no
+counterexample. It put right the reason given for one classical fact and a remark that claimed more than its example
+shows. No mathematician has read it.
 
 ## What each part does
 
