@@ -63,16 +63,17 @@ being possible and K places on every read (R1819, R1830), so this rests on the a
 A row has a first that nothing leads to, and always a next. A ring has a next for every place, and its home has one
 that leads to it. So a row is a step taken again and again that never comes to a place already had.
 
-*Never a place already had.* The relation space has such steps. Take any fraction but the four that relating brings
-home (R1785), 1/2 for one, and relate it with itself again and again: home, 1/2, 4/3, and on, never the same place
-twice (classical, Niven; 2,000 in the check). Not every ratio will do. √3 is home again after three, and √2 − 1 after
-eight.
+*Never a place already had.* The relation space has such steps. Take any fraction but 0, 1 and −1, which relating
+brings home as it does the horizon (R1785), 1/2 for one, and relate it with itself again and again: home, 1/2, 4/3,
+11/2, and on, never the same place twice (classical, Niven; 2,000 in the check). Not every ratio will do. √3 is home
+again after three, and √2 − 1 after eight.
 
 *Again.* What cannot be had from single statements about ratios is "as often as you like". Say anything that can be
-said of ratios by adding, multiplying and which is more: no one such statement picks out an endless row of separate
-places, the whole numbers among them (classical: Tarski's theorem on the real numbers, and the property now called
-o-minimality). To say more, one has to speak of every collection of places at once. Then the row above is the smallest
-collection that has home in it and the next of each of its own (Dedekind 1888).
+said of all ratios, and not of the fractions alone, by adding, multiplying and which is more: no one such statement
+picks out an endless row of separate places, the whole numbers among them (classical: Tarski's theorem on the real
+numbers, and the property now called o-minimality). Of the fractions alone one statement does it (J. Robinson 1949),
+but a relation space has no gap. One way to say more is to speak of every collection of places at once. Then the row
+above is the smallest collection that has home in it and the next of each of its own (Dedekind 1888).
 
 *The four things use it already.* "A finite number K of places", with K not named, means some step whose repeats come
 home. That a relation space has no gap, said in full, is said of every collection of its places. And "the next read is
@@ -88,7 +89,7 @@ Is a record a row?
 - **Keeping which of the K was last is not enough.** There are only K of them, so one must come up again within K + 1
   acts, and nothing tells the two acts apart.
 - **Keeping what all the kept places leave together is enough.** Of a thing that holds still, each act leaves a
-  smaller place inside the last: by the handover K times smaller (355 things of 355), by a move half as wide after the
+  smaller place inside the last: by the handover a Kth as wide (400 things of 400), by a move half as wide after the
   first (400 of 400). So none is ever the same as an earlier one. It need not be a list of the acts.
 - **It has a first act, if it is of a thing that holds still.** Going back, what is left is wider each time by 2 or
   more, and nothing is wider than the whole. So a place with any width has finitely many acts behind it. Of a stream
@@ -129,6 +130,13 @@ a record can be one. It took every ratio but four as never coming home, where th
 handover's narrowing as if the move had the same, and the check now runs both. It said the K places are enough for the
 primes, where one K gives only its own. And it called the whole numbers a thing that follows from the four, where they
 are used in saying them.
+
+A fresh Claude then read the paper's passage and first page cold. It found no false theorem. It found that Tarski's
+theorem had been given without saying that it is of all ratios and not the fractions alone; that "From the single
+vantage" still said both bodies come out of one premise, and the whole numbers as the record of times round, against
+this passage; that a move's one bit a read was not said to be a pair's; that the first page called the places a ring
+without saying that home and the horizon are then one place; and that its four things are said in several clauses. All
+put right. The check now has √3 and −1, and 400 different things where it had 355 with some twice.
 
 ## Ruled, 24 December 2026 (R1834)
 

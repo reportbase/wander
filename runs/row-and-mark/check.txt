@@ -5,11 +5,12 @@
    the largest ring inside both is the common measure's: 2304 of 2304
 2. A row inside the relation space: 1/2 related with itself, again and again, from home
    2000 places, all different: True
-   ratios b/a with parts to 40 that come home within 60 steps (and 1/0): [(0, 1), (1, 1)]  1/0: True
+   ratios b/a with parts to 40 that come home within 60 steps (and 1/0): [(-1, 1), (0, 1), (1, 1)]  1/0: True
+   not every ratio: root 3 is home first after 3
 3. The record: what is kept, act after act, of a thing that holds still (the handover, its place as a part of the whole)
-   355 things: which of the K was kept last, by itself, comes up again within K + 1 acts: 355
-   every place kept, each inside the one before and smaller, so none comes again: 355 of 355
-   and going back it stops at the whole after as many steps as there were acts: 355 of 355
+   400 things: which of the K was kept last, by itself, comes up again within K + 1 acts: 400
+   every place kept, each inside the one before and smaller, so none comes again: 400 of 400
+   and going back it stops at the whole after as many steps as there were acts: 400 of 400
 4. The same by the move: the next home at the middle of what the kept places leave together, the same K
    400 things, 40 acts: one edge falls inside each time: 400; what is left is inside the last and half as wide: 400
 5. The row a record gives, with rings laid along it: which acts bring a step of k home
