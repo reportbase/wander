@@ -38,6 +38,51 @@ hold: 64 parts written once 75; as 8 · 8, 114; as 4³, 156; as 2⁶, 332. With 
 its own limit, from the bottom: 4³ gives 104, 44, 19, and the whole misses 0.30. `nested-levels.html` shows it (its
 own draws: 107, 45, 19 and 0.29).
 
+## The chain brought up to date (24 Dec 2026)
+
+*Tom: "update the chain". The table above is the chain as first held (23 Dec). This is the same nine steps with what
+the runs since show; each is named by the note or run it rests on, all held with R1809 and none ruled.*
+
+| # | Step | Rests on now |
+| --- | --- | --- |
+| 1 | A read holds the relation space in K even slots and misses J(K) of the whole. | ruled, exact (R1804); unchanged |
+| 2 | A read leaves a write, the slot kept; a relation taken at its slot's middle is that write. | ruled (R1645, R1664); and a cycle tells whether its write held by reading the thing again one bit finer, exactly (`leftover.py`) |
+| 3 | Written parts composed carry m·J. | exact, with the writes' errors independent, not the parts: correlated parts keep it, parts alike to within a slot break it and K then grows as m (correlated parts); whether a thing's parts are alike is physics' |
+| 4 | So a whole holds its slot only if its parts are read about √m finer. | measured again on a paint it was not found on (`snap-path.html`: 0.189 to 0.209 missed at every m) and found by a cycle's own count (CFK run 1: m^0.48 to m^0.51); the constant the criterion's, about 0.23 over the miss rate |
+| 5 | Every level of a thing is read and written: a thing is a nest of written levels. | put in (Tom's); unchanged |
+| 6 | Each read is throttled to the least K that keeps the level above holding. | found by a cycle from its own count (CFK run 1), not put in as a choice; what is put in is the cycle's rule, coarser after a hold, so the economy is moved into the rule, not removed |
+| 7 | K is handed down: about 1.16√m times the K above, a level. | reread: K flows up and the criterion flows down. The parts' K bounds every level above them (K flows up; CFK run 1, the whole's K found from the parts' at 0.94 to 0.96 of Kp / 1.16√m); what the whole hands down is its criterion (CFK run 2) |
+| 8 | The bottom needs about √N times the top's K, and more for each written level. | measured (the scratch run); not rerun |
+| 9 | Each level throttled to its own limit, the whole holds less often (0.20 to 0.32). | answered: each level must not take the top's criterion; a criterion handed down from the whole's count holds the whole at its own (CFK run 2: 0.200 and 0.100), shared among the levels as an error budget, and exists only when K₁ > 1.15 √(m₁m₂) · K₃ |
+
+**The moving parts, now.**
+- **Which way K flows: settled, both ways, as two things.** K flows up as a bound, from the parts; the criterion flows
+  down, from the whole. They were one inequality read two ways (23 Dec); the nest shows them as two counts, each
+  cycle's own.
+- **"Least": moved, not removed.** A cycle that counts its own misses and goes coarser after a hold settles at the
+  coarsest K that holds at its criterion. The coarsening is its rule; the economy is put in there.
+- **The parts' errors independent: sharpened.** The writes' errors, not the parts, must be independent; parts alike to
+  within a slot write the same error. Physics' question, now a narrower one.
+- **What makes a level: open** (R1763, R1671). The runs build levels; none says what in the world makes one.
+- **Where the top's criterion comes from: open, and the one choice left.** Every level below the whole finds its own;
+  the whole's is chosen. The top K, the whole's, is physics' (R1801), at the floor of two where it is the one.
+
+**R1809, reworded to match** (offered, held; not ruled):
+
+> "Every relation space is a read's, and every read leaves a write: so every level of a thing is read and written. A
+> cycle that reads its thing again one bit finer tells whether its last write held, and from that count finds the K
+> its writes need. K flows up: the parts' K bounds every level above them, a level holding about (K below / 1.16 K)²
+> parts. The criterion flows down: only the whole's is chosen, and each level below finds its own from the level
+> above, the J the whole allows shared among the levels, not given to each. The √m needs the writes' errors
+> independent, which parts alike to within a slot break; whether a thing's parts are so is physics'. That a cycle
+> settles at the coarsest K that holds is its rule's, an economy put in; the whole's criterion is chosen."
+
+**Before a ruling.** What the chain still puts in: that every level of a thing is read and written (step 5), the
+cycle's coarsening rule (step 6), and the whole's criterion. Every check is on the series' own model, turns snapped and
+composed, and none on measured data. It names no number of its own: the √m is the composition's, classical (Sheppard,
+Widrow), the constants the criterion's, and the staircase and the error budget classical methods (Levitt 1971; cascade
+control). So if it is ruled, it is ruled as a mechanism with its premises named, and no new number (R1698).
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous
