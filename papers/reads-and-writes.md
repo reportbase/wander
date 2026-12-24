@@ -1032,12 +1032,12 @@ ring keeps the times round and not a K. The point is a band in the ring of fluid
 steady at one setting, and which one it has depends on how it got there (von Larcher and Egbers 2005). All of it is
 known physics read in these terms.
 
-*What makes a K found and not handed.* It is told by what K moves with. A handed K is a whole number already in the
-law, as a crystal favours six directions: change the heat or the size and it stays six, held or washed out. A found K
-is not in the law. It is what one amount is to another, made whole because the places are joined in a ring and must
-close, so it moves when the amounts do. And finding takes something against K on both sides. A jitter alone sets how
-fine K may be and leaves every coarser K as it was: a limit, which is all the sheet of magnets has. The other side is
-a push toward finer that never stops, as in the closed mechanism (§5a) and in a cooling crystal, which shows every
+*What makes a K found and not handed* (R1811). It is told by what K moves with. A handed K is a whole number already
+in the law, as a crystal favours six directions: change the heat or the size and it stays six, held or washed out. A
+found K is not in the law. It is what one amount is to another, made whole because the places are joined in a ring and
+must close, so it moves when the amounts do. And finding takes something against K on both sides. A jitter alone sets
+how fine K may be and leaves every coarser K as it was: a limit, which is all the sheet of magnets has. The other side
+is a push toward finer that never stops, as in the closed mechanism (§5a) and in a cooling crystal, which shows every
 face heat allows, or it is a failure at the coarse end, as in the ring of fluid, where waves too long give way as
 waves too short do. Two more rings were sorted by this before their counts were looked up, both as found
 (`plans/sixth-system.md`). A flame round a burner's rim breaks into one, two or several waves (Nie and Wang 2026): one
@@ -1055,13 +1055,13 @@ written first, all held). Point or band is then whether a K that holds is left a
 it rests at that one point and forgets its past. Where it moves only when failures pass a fifth, every K between the
 ends stays as it is, a band. How much a thing is shaken does not say which it will be: a strongly turbulent flow
 between turning cylinders keeps 6 rolls or 8 at one setting, by its past (Huisman and others 2014). What counts is
-whether the shaking is enough to change the count, and the reading has no way yet to say so beforehand. In the case
-run a jitter raised threefold and let down again leaves K at 26 where it had been 60. The ends meet as m grows, and
-past that no K holds, so a jitter gives an aggregate a largest size, 92 parts in the case run and a quarter of that at
-twice the jitter; the fifth is put in, and with it the 92. The band is known in patterns (Eckhaus 1965), and so is its
-closing to one point where one end of the pattern is let fade out (Kramer and others 1982). The streams here are made
-by us and are no evidence about the world; the reading is not ruled, the assembly not searched, and there is no new
-number (R1698).
+whether the shaking is enough to change the count, and nothing here says so beforehand: whether a found K is a point
+or a band is open (R1811). In the case run a jitter raised threefold and let down again leaves K at 26 where it had
+been 60. The ends meet as m grows, and past that no K holds, so a jitter gives an aggregate a largest size, 92 parts
+in the case run and a quarter of that at twice the jitter; the fifth is put in, and with it the 92. The band is known
+in patterns (Eckhaus 1965), and so is its closing to one point where one end of the pattern is let fade out (Kramer
+and others 1982). The streams here are made by us and are no evidence about the world; the assembly is not searched,
+and there is no new number (R1698).
 
 *Two distortions.* A toolbar over an array of N does what the read does, very differently (`two-toolbars.html`). There K
 is the bar's width over a button's, each item stands at its own turn, exact, and what lies past the bar's ends is not

@@ -96,3 +96,7 @@ round. A fair one would mix the two kinds.
 
 All of this is known physics read in these terms. Nothing in it is evidence for the stage, and there is no new number
 (R1698).
+
+**Ruled, R1811** (24 December 2026; Tom: "yes, record the ruling"). A K is handed where it is a whole number already
+in the law, and found where it is what one amount is to another, with something against it on both sides. Whether a
+found K is a point or a band is open.

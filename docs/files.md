@@ -19,6 +19,9 @@ their own K: five looked at, two do, one of them within a band. `count.py` (unde
 the finest K a sheet of magnets holds against heat and the count of a crystal's faces. *Reads and Writes* §4, claim
 C4.18.
 
+*R1811 recorded (24 Dec 2026, Tom: "yes, record the ruling").* What makes a K handed or found, point or band left
+open: *Reads and Writes* §4, CLAUDE.md, SPN, `plans/tek-plan.md`, `plans/sixth-system.md`.
+
 *`plans/sixth-system.md` (24 Dec 2026, Tom: "yes, test it on a sixth system").* TEK's reading of a found K tried on
 two systems sorted before the search, a flame in waves round a burner and the polygon of a water jump: none of ten
 predictions failed, four not told, and the point-or-band part found weak. *Reads and Writes* §4, C4.19.

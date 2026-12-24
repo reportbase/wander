@@ -10602,6 +10602,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   comparer's criterion; the √n is not. Checked in `runs/facings-write/aggregate.py`: 3.4 and 8.25 times finer for a
   fifth and a tenth missed, levelling off from 2 to 128 facings across; K telling the count growing as (n − 1)^0.52 to
   0.54, n·J level. Classical pieces, the assembly not searched. Refines R1807, R1804, R1659. No new number (R1698).
+- **R1811** (24 Dec 2026; Tom: "yes, work on what makes a system find its K"; "yes, test it on a sixth system"; of
+  the wording offered, "yes, record the ruling"). The wording: a K is handed where it is a whole number already in
+  the law, and found where it is what one amount is to another, with something against it on both sides; whether a
+  found K is a point or a band is open. A handed K stays when the amounts change; a found K moves with them. One end
+  alone is a limit. The other side is a push that never stops, or a failure at the coarse end, which in a thing of
+  parts can be J's. Rests on seven systems, five looked at first (`plans/own-k.md`) and two sorted before the search
+  (`plans/sixth-system.md`), none of the two handed, and on TEK's parts made by us (`runs/tek/`), which are no
+  evidence about the world. Known physics, read; the assembly not searched. Refines R1810, R1804, R1809. No new
+  number (R1698).
 - **R1810** (24 Dec 2026; Tom: "geometry can't do any tests or logic itself. as the cautchy stage and k slots are
   two fundamentaly different things. one is continuous and one is discrete. if k is too small, we get distortion.
   distortion is a subjective thing, that geometry can't evaluate alone."; of the ruling offered, "yes. it probably
@@ -13653,6 +13662,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   part), four not told. The flame's count is the supply over one wave's use, not the ring's size over a cell's
   length as sorted. Point or band is not told beforehand: turbulent flow between turning cylinders keeps 6 rolls or
   8 by its past. No handed system tried. Known physics, read; no ruling, no new number (R1698).
+- **R1811 recorded** (24 Dec 2026; Tom: "yes, record the ruling"): *Reads and Writes* §4 "What makes a K found and
+  not handed" and "The coarse end can be J's"; claims C4.19 and C4.20; the state page (item 8, point or band open);
+  CLAUDE.md, `docs/files.md`, the plans, the changes file.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

@@ -111,13 +111,11 @@ Held, not ruled:
    (`plans/written-levels.md`, `nested-levels.html`).
 7. Whether to rewrite the prose itself in a terser form for an AI reader is Tom's; the change that addressed the paper
     to an AI reader kept the prose, and the claims page now covers every part.
-8. R1810's expectation, held: that the K at which a thing holds differs widely between physical systems, that some
-   systems find their own K and others are handed it, and that the point may be a band that depends on the past. It
-   rests on five systems (`plans/own-k.md`): two find a count, one of them within a band; one is told only how fine it
-   may be; two do not find one. What makes a system the one kind or the other has a reading, not ruled (§4, "What
-   makes a K found and not handed", C4.19): found where K moves with the amounts and something works against it on
-   both sides. Two more systems, sorted first, bear it out (`plans/sixth-system.md`); none of them was a handed one,
-   and nothing yet says beforehand whether a found K will be a point or a band.
+8. R1810's expectation, held: that the K at which a thing holds differs widely between physical systems, and that the
+   point may be a band that depends on the past. What makes a K found or handed is ruled (R1811). Open: what says
+   beforehand whether a found K will be a point or a band. Turbulent flow between turning cylinders keeps 6 rolls or 8
+   by its past, so how much a thing is shaken does not say it (`plans/sixth-system.md`). Not tried: a handed system
+   sorted before its count is looked up.
 
 From the Parts II and III read-through (23 Dec 2026):
 9. §8, "A is a zoom", says "the thumb places the read", where R1757 has the read counted in the thumb and never

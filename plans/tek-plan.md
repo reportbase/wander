@@ -92,3 +92,7 @@ balance of two errors, one falling with K and one rising, is an everyday one. Th
 *Tried the same day on two more systems, sorted first* (`plans/sixth-system.md`). None of ten predictions failed and
 four were not told. The third part, point or band, was found weak: nothing in it says beforehand which a thing will
 be.
+
+**Ruled, R1811** (24 December 2026; Tom: "yes, record the ruling"). A K is handed where it is a whole number already
+in the law, and found where it is what one amount is to another, with something against it on both sides. Whether a
+found K is a point or a band is open.

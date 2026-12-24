@@ -15,7 +15,7 @@ is used is in `papers/reads-and-writes-state.md`; the claims, by kind and check,
 | 117–250 | 1. Relation a and relation b | 15 | 37 |
 | 251–620 | 2. The weight on a relation space | 30 | 43 |
 | 621–830 | 3. The read | 17 | 41 |
-| 831–1123 | 4. Things are writes | 27 | 41 |
+| 831–1123 | 4. Things are writes | 27 | 42 |
 | 1124–1573 | 5. The cycle | 36 | 62 |
 | 1574–1704 | 5a. A mechanism | 10 | 18 |
 | 1705–1840 | 6. The two vantages | 12 | 41 |
@@ -158,8 +158,8 @@ Each bold head, and each italic head under it, with what it cites and, in bracke
 - 995: Any K, and no size — R1681, R1796, R1801, R1803 — [C4.10]
 - 1004: J, the read's distortion — R1804, R1807 — [C4.11]
   - 1018: Whether K is too small is physics' to say — R1810 — `plans/owj-plan.md`; `plans/own-k.md` — [C4.17, C4.18]
-  - 1035: What makes a K found and not handed — `plans/sixth-system.md` — [C4.19]
-  - 1049: The coarse end can be J's — R1698, R1810 — `runs/tek/tek.py` — [C4.20]
+  - 1035: What makes a K found and not handed — R1811 — `plans/sixth-system.md` — [C4.19]
+  - 1049: The coarse end can be J's — R1698, R1810, R1811 — `runs/tek/tek.py` — [C4.20]
   - 1066: Two distortions — `two-toolbars.html` — [C4.12]
   - 1076: J in an aggregate — R1659, R1698, R1795, R1802, R1806 — `runs/which-k/aggregate.py` — [C4.13]
   - 1090: J and the count of facings — R1659, R1698, R1807, R1808 — `runs/facings-write/aggregate.py` — [C4.15]
@@ -822,6 +822,7 @@ read again.
 - R1808: 258 (2, One relation); 1090 (4, J and the count of facings)
 - R1809: 1102 (4, If a thing is written in levels); 1669 (5a, It calibrates itself)
 - R1810: 1018 (4, Whether K is too small is physics' to say); 1049 (4, The coarse end can be J's); 1678 (5a, What is left to choose)
+- R1811: 1035 (4, What makes a K found and not handed); 1049 (4, The coarse end can be J's)
 
 ## Runs the paper cites
 

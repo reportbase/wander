@@ -721,3 +721,6 @@ and C4.20, two references. A reading and a synthetic run; no ruling.*
 *24 December 2026: the reading of a found K tried on two more systems (Tom: "yes, test it on a sixth system"). §4,
 "What makes a K found and not handed", gains a flame in waves and the water jump's polygon; "The coarse end can be
 J's" now says that point or band is not told beforehand. Claims C4.19 and C4.20 with it, three references. No ruling.*
+
+*24 December 2026: R1811, a K handed or found (Tom: "yes, record the ruling"). §4, "What makes a K found and not
+handed", tagged; "The coarse end can be J's" says that point or band is open. Claims C4.19 and C4.20 with it.*
