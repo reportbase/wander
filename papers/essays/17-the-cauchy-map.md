@@ -459,7 +459,7 @@ corner), 13 (where the plane's one law parts), 14 (rates, the per), 16 (addresse
 selected point.", then "it's still unclear the order, it all seems to come to together as a package", then "update the
 papers and essays"): where this essay takes a point and picks another, read it as the outcome, never an act. Nothing
 picks: a thing faces, which gives the relation space its orientation, and the read's finite capacity forces a selected
-point, since K slots need edges and the first is the corner; which slot is kept is the play's. "The thumb" stays, as a
-metaphor for what the capacity forces. The capacity, the thumb and the density map come as one package, each implying
+point, since K slots need edges and the first is the corner; which slot is kept is the play's. The thumb is the
+gap from the pivot to that point, and the read's unit (R1757, R1822). The capacity, the thumb and the density map come as one package, each implying
 the others, none first; the cycle repeating makes the map the Cauchy, still a premise (R1686). No number changes
 (R1698); *Reads and Writes* §3 has the account.*

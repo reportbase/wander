@@ -18,8 +18,8 @@ a reproduction, so the cycle stands as a complete π-free reformulation that, as
 (`../../plans/stock-take-3-dec-2026.md`).
 
 **Nothing picks a point** (20 December 2026, R1701, R1702). Where an essay takes a point and picks another, read it as
-the outcome, never an act: a thing faces, and the read's finite capacity forces the selected point; "the thumb" is a
-metaphor for what it forces; the capacity, the thumb and the density map come as one package, none first, so K is no
+the outcome, never an act: a thing faces, and the read's finite capacity forces the selected point; the thumb is
+the gap from the pivot to that point, and the read's unit (R1757, R1822); the capacity, the thumb and the density map come as one package, none first, so K is no
 longer set after the thumb. Essays 2, 13, 17, 26, 31, 35, 37, 39, 41, 42, 43 and 54, where a pick is stated, each end
 with a dated note, and 33 says it in §19.
 
