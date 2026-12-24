@@ -77,11 +77,11 @@ what is left, where it is worked out, and what is open. The open cells are where
 
 | Dropped or changed | What is left | Where, and how sure | Open |
 | --- | --- | --- | --- |
-| **No mixture**, for a pair | Any increasing rule that keeps the exchange, with a density for each, the lemniscate's among them. With three members, the powers s^k alone, one stage under other names. | §2, "What the first premise comes out of"; exact, classical | Whether anything in the world composes by another rule. |
+| **No mixture**, for a pair | Any increasing rule that keeps the exchange, with a density for each, the lemniscate's among them. With three members, the powers s^k alone, one stage under other names. | §2, "What the first premise comes out of"; exact, classical | Whether anything in the world composes by another rule. Mixture comes out if no place is preferred and a third is possible (§2, "One premise in place of two"). |
 | **One name preferred** | A thumb of t: the nexus's edge moves to s = t, and swapping the names no longer keeps the law. The exact points are four, six or two, by t² (R1787). | §2, "Its thumb is 1"; §6a; exact | Nothing by itself: what moves a thumb is amounts, the paint's (§5a). |
-| **Closed, but by more than a renaming** | 1/(1 + αs + s²), α above −2. Each has K like places and its median at the nexus. α = 2 is two buckets, flat on the chord; above 2 is a boost. | §3, "A renaming in place of the peak"; exact | α is twice how far a and b are the same stuff, and a third member leaves only 0 and 2 (§3, "What α is"). What a thing between them would be. Between −2 and 2 it is the positive side of the ratio of two correlated normals, α = −2ρ (classical, from memory), so a paint can have it. |
+| **Closed, but by more than a renaming** | 1/(1 + αs + s²), α above −2. Each has K like places and its median at the nexus. α = 2 is two buckets, flat on the chord; above 2 is a boost. | §3, "A renaming in place of the peak"; exact | α is twice how far a and b are the same stuff, and a third member leaves only 0 and 2 (§3, "What α is"). With three members alike it is their reach apart, on a stage bent like a ball, flat or like a saddle, and only 0 is left if what lies across is itself a relation space (§2, "One premise in place of two"). What a thing between them would be. Between −2 and 2 it is the positive side of the ratio of two correlated normals, α = −2ρ (classical, from memory), so a paint can have it. |
 | **Places not all alike** | Any density the exchange keeps. The nexus is still its median. | §2 (R1686); exact | What sets one, if a thing has it. |
-| **One K only**, no other and no cycle | The K edges, and nothing between them. A density can agree with the Cauchy at K = 2, 4 and 8 and part from it at 3, 5 and 16. | `runs/one-page/drop.py`; exact | The cycle repeating closes it (§5). Whether a thing with one K and no cycle has any density is not worked. |
+| **One K only**, no other and no cycle | The K edges, and nothing between them. A density can agree with the Cauchy at K = 2, 4 and 8 and part from it at 3, 5 and 16. | `runs/one-page/drop.py`; exact | The cycle repeating closes it (§5). A thing with one K and no cycle has a density if a third could stand beside its two (§2, "One premise in place of two"); if none could, it is not worked. |
 | **No last place**, K without end | The relation space itself: no slot, no bit, J = 0. | §3, §4 (R1804, R1707); by definition | None seen. |
 | **Nothing keeps a place** | Reads, with no record, no order and no cycle. | §4, §5; by definition | What does the keeping in general (R1713). |
 | **A place kept in part** | A share of a write, held between the two that met. | §4 (R1750); quantum mechanics put in | How one answer comes to be left. |
@@ -550,6 +550,25 @@ premise is its sameness. K plays no part. Checked in symbols, in whole numbers a
 (`plans/linear-premise.md`). The pieces are classical (the theorem above, from the plane up; Ceva's theorem on the
 sphere and Cauchy's functional equation for the powers; the surface with free mobility; Salzmann 1975).
 
+*One premise in place of two.* On the first page mixture is put in, and so is that going on past the last place
+changes nothing but the names. One premise can stand for both, if "none preferred" is said of every place and not of
+the two names alone. Say that *any place can be home and any place across, every read like every other with its K
+places*, and that *what lies across from a home is itself a relation space*, which takes a third to be possible (§5,
+"The pair"; R1739). The first half leaves three kinds of stage, bent evenly like a ball, flat, or like a saddle
+(classical: Helmholtz 1868, Lie 1890). On each, reads crossing name the shares, and every read is every mixture of its
+ends. Three members alike, a reach ℓ apart, then have the law 1/(1 + αs + s²), α being 2 cos ℓ on the ball, 2 on the
+flat (two buckets) and 2 cosh ℓ on the saddle. The second half picks one of them. What lies across from a home, at one
+reach every way round, turns aside from straight by cot r, 1/r or coth r, and so is a read only on the ball at a
+quarter turn. There α is 0, the quarter turn takes (a, b) to (−b, a), and the law is the Cauchy.
+
+One K is enough on this road, where the first page needs any K or the cycle repeating: at K = 2 the nexuses are places
+of their own, and with a, b and c they leave no move but staying put. Two buckets fall out with nothing said of
+"different", since the reach from a to b is not the reach from a to the middle of b and c. What it costs is said
+plainly. A finite K is still put in, so the read still rests on three things. The premise is stronger than the two it
+stands for: it gives them for a pair, and they do not give it back. And a pair that no third could join has only the
+first page's road. Checked in symbols and fractions (`runs/possible-third/check.py`, `plans/possible-third.md`); the
+pieces are classical, and this use of them was not searched for. Offered and not ruled.
+
 **One function, two uses.** The classical Cauchy is the baseline: every fact and number here agrees with it, and a
 statement that did not would be a fault (R1699). Classical statistics takes the Cauchy as a write, the law of a record:
 where draws land, each an amount in a unit, counted against a declared total with π in it, the centre and the scale
@@ -739,7 +758,8 @@ like places, its nexus the median, and a cycle with fair bits and a handover of 
 is the one at α = 0). So the cycle does not pick the Cauchy among them. A third member does, nearly. Let three overlap
 alike and read from a toward the place (βb, γc): that read has α(β + γ)/√(β² + γ² + αβγ), which is α toward every
 place only at α = 0 or 2. So where a read is the same toward any place across (§2; R1764), a and b are wholly
-different or not at all, and nothing between. That gives the quarter turn between members too. Exact
+different or not at all, and nothing between. That gives the quarter turn between members too. At 2 it is the law that
+is the same every way and not the reach, which leaves 2 out as well (§2, "One premise in place of two"). Exact
 (`runs/between-laws/check.py`, `plans/between-laws.md`); not searched for.
 
 The capacity does the rest. K places with no last one close into a ring, the last slot turned into the first. The edges,

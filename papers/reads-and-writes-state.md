@@ -126,10 +126,10 @@ Held, not ruled:
    its close ends does so and never rests, which R1812 now says too. Open: which the fluid's rings are; no published
    timing found is long enough to tell, and the words found ("irregular", "non-periodic") lean against a clock
    (`plans/baf-plan.md`).
-4a. Offered, not ruled: that a read the same toward every place across leaves only the Cauchy and two buckets (C3.12;
-   `plans/between-laws.md`) could take the place of the third premise's change of names. It asks that a third be
-   possible, though no read holds one (R1817). That a fine read misses least at the Cauchy is ruled (R1818; §3,
-   C3.13).
+4a. Offered, not ruled: whether the first page's three things for the read become a possible third, no place preferred
+   and a finite K (§2 "One premise in place of two", C2.19; `plans/possible-third.md`). Mixture and the change of
+   names then come out. The premise is stronger than the two it stands for, and the present three stay as the road for
+   a pair that no third could join. That a fine read misses least at the Cauchy is ruled (R1818; §3, C3.13).
 
 ## Open questions
 
