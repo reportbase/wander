@@ -10655,6 +10655,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   grows as the cube of the whole's K, K₁ > 0.230 √(m₁m₂) K₃/J(K₃), below which the whole misses at its parts' lumping
   (CFK runs 3 and 4, `runs/cfk/cfk3.py`, `cfk4.py`). That a write may miss as often as its read misses of the whole is a
   premise with no number in it. No new R number; no new number (R1698).
+  Extended the same day (Tom: "update the chain"; of the further sentence offered, "Add and record"): one count cannot set
+  both the whole's K and its middles' criterion: handed by the count, the nest rests where its start leaves it (CFK runs
+  5, 6, `runs/cfk/cfk5.py`, `cfk6.py`). Taking at each level the J of the level above as its criterion determines the
+  nest with no number chosen, the whole's K the fifth root of the parts' over two written levels and the eleventh over
+  three (CFK runs 6, 7, `runs/cfk/cfk6.py`, `cfk7.py`). Which closure a thing uses is open. No new R number; no new
+  number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -13361,6 +13367,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **R1809 extended** (24 Dec 2026; Tom, of the further sentence offered, "Add and record"): §4 "If a thing is written in
+  levels" says one count cannot set both the whole's K and its middles' criterion, and that each level taking the J of
+  the level above as its criterion determines the nest, the whole's K the fifth root of the parts' over two written
+  levels and the eleventh over three; C4.16, the state page, the changes file and the CLAUDE.md rule with it; recorded
+  under R1809, no new R number.
 - **R1809's chain brought up to date a third time** (24 Dec 2026; Tom: "update the chain"; in
   `plans/written-levels.md`): from CFK runs 5 to 7; the count rule, a count fixes one number; closed as handed with the
   whole finding its own K the nest rests where its start and step ratio leave it; each level taking the J of the level

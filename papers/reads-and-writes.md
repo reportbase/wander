@@ -1134,25 +1134,28 @@ longer wait narrows the band. The physics is known and its authors fit these rin
 reading reaches and is no evidence for the stage.
 
 *If a thing is written in levels* (R1809). If a thing is written in levels, each level's kept values composed into the
-next, three things follow for a cycle, and none needs a comparer outside it. First, a cycle tells whether its last
-write held by reading the thing again about the kept slot's middle, one bit finer than it wrote: the leftover lies in
-a slot by home exactly when the write held (exact; `runs/written-levels/leftover.py`). At the write's own K it cannot
-tell, and a cycle that reads only changes never can. Second, moving its K by that count alone, a step finer after a
-miss and a fraction of a step coarser after a hold, it finds the K its writes need: the parts' K about 1.2√m times the
-whole's with a fifth missed, about 2.4√m with a tenth (`runs/cfk/cfk.py`). The √m is J in an aggregate's, and the
-constant is the criterion's. Third, nested, K flows up and the criterion flows down. The parts' K bounds every level
-above them: no criterion holds a whole that the parts could not hold written flat (K₁ below 1.15√(m₁m₂)·K₃). Only the
-whole's criterion is put in, and each level below finds its own from the count of the level above
-(`runs/cfk/cfk2.py`), the criterion handed down being the whole setting its middles' K. The whole's criterion can be
-the whole's own J, so that no number is chosen: the nest then holds its whole at J(K₃) (`runs/cfk/cfk3.py`), and the
-parts' K a whole needs grows as the cube of the whole's K, K₁ > 0.230 √(m₁m₂) K₃/J(K₃); below that the whole misses at
-its parts' own lumping, about 0.230 √(m₁m₂) K₃/K₁ (`runs/cfk/cfk4.py`). That a write may miss as often as its read
-misses of the whole is a premise with no number in it. The √m needs the writes' errors independent, not the parts:
-parts alike to within a slot write the same error, and K must then grow as m. Whether a thing's parts are so is
-physics'. That a cycle settles at the coarsest K that holds is its rule's, an economy put in. Whether things are
-written in levels at all is not said here; it is held, not ruled (R1809), and how things aggregate stays open (R1671).
-The pieces are classical: the lumping variance (Bennett 1948; Widrow 1956), the up-down staircase (Levitt 1971;
-Robbins and Monro 1951), and an error budget, the levels' lumpings adding in quadrature. The assembly is not searched.
+next, three things follow for a cycle, and none needs a comparer outside it. First, a cycle tells whether its last write
+held by reading the thing again about the kept slot's middle, one bit finer than it wrote: the leftover lies in a slot
+by home exactly when the write held (exact; `runs/written-levels/leftover.py`). At the write's own K it cannot tell, and
+a cycle that reads only changes never can. Second, moving its K by that count alone, a step finer after a miss and a
+fraction of a step coarser after a hold, it finds the K its writes need: the parts' K about 1.2√m times the whole's with
+a fifth missed, about 2.4√m with a tenth (`runs/cfk/cfk.py`). The √m is J in an aggregate's, and the constant is the
+criterion's. Third, nested, K flows up and the criterion flows down. The parts' K bounds every level above them: no
+criterion holds a whole that the parts could not hold written flat (K₁ below 1.15√(m₁m₂)·K₃). Only the whole's criterion
+is put in, and each level below finds its own from the count of the level above (`runs/cfk/cfk2.py`), the criterion
+handed down being the whole setting its middles' K. The whole's criterion can be the whole's own J, so that no number is
+chosen: the nest then holds its whole at J(K₃) (`runs/cfk/cfk3.py`), and the parts' K a whole needs grows as the cube of
+the whole's K, K₁ > 0.230 √(m₁m₂) K₃/J(K₃); below that the whole misses at its parts' own lumping, about 0.230 √(m₁m₂)
+K₃/K₁ (`runs/cfk/cfk4.py`). That a write may miss as often as its read misses of the whole is a premise with no number
+in it. One count cannot set both the whole's K and its middles' criterion: handed by the count, the nest rests where its
+start leaves it (`runs/cfk/cfk5.py`, `cfk6.py`). Taking at each level the J of the level above as its criterion
+determines the nest with no number chosen, the whole's K the fifth root of the parts' over two written levels and the
+eleventh over three (`runs/cfk/cfk6.py`, `cfk7.py`). The √m needs the writes' errors independent, not the parts: parts
+alike to within a slot write the same error, and K must then grow as m. Whether a thing's parts are so is physics'. That
+a cycle settles at the coarsest K that holds is its rule's, an economy put in. Whether things are written in levels at
+all is not said here; it is held, not ruled (R1809), and how things aggregate stays open (R1671). The pieces are
+classical: the lumping variance (Bennett 1948; Widrow 1956), the up-down staircase (Levitt 1971; Robbins and Monro
+1951), and an error budget, the levels' lumpings adding in quadrature. The assembly is not searched.
 
 **Things aggregate; how is not known.** Writes put together are larger things: their faces may cancel, as in a pull
 whose parts sum to no single direction (Part III), or give one collective face. How they aggregate is physics and

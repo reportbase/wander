@@ -88,7 +88,8 @@ Each was looked for and is kept as a limit, not closed.
   key (R1807).
 - If a thing is written in levels, a cycle finds the K its writes need from its own count, K flowing up as a bound and
   the criterion down, only the whole's put in, and taken as the whole's own J no number is chosen, the parts' K then
-  growing as the cube of the whole's; whether things are written in levels is held (R1809).
+  growing as the cube of the whole's; one count cannot set both the whole's K and its middles' criterion, and each level
+  taking the J of the level above determines the nest; whether things are written in levels is held (R1809).
 
 ## Left for Tom
 
