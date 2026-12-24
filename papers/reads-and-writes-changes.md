@@ -758,3 +758,9 @@ and J and the count of facings now stand together, before where a thing's K come
 routes said the same thing twice and are trimmed, "no new number" is said once for the second half, and the turning
 cylinders are told once. Put right: that a superconducting ring's count is times round and not a K (claim C4.22 with
 it), and that handed and found differ in what K is. No ruling changed.*
+
+*24 December 2026: the references not opened, opened where they could be (Tom: "yes, open and check the 33 references";
+`plans/references-check.md`). Put right: Cacoullos 2014 had the wrong title; the space of ratios alone is Barbour 2003
+and not Barbour and Bertotti 1982 (§6); Hermite 1848 is "Note de M. Hermite"; Dickson 1923 counts three systems of whole
+octets where there are seven; Hamilton 1843 gives the quadruples' product and turns no direction; the Farey gaps' law is
+Hall's, 1970. Each entry now says what was read of it. One reference added. No claim of the series changed.*

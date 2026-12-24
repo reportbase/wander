@@ -36,6 +36,11 @@ Thirteen web searches, each read at snippet depth. No paper was opened. By the d
 | 12 | Visual space as affine or perspective, not Euclidean | Koenderink and others: visual space has perspective or affine structure, and ratios rather than sizes. A neighbour for read geometry. |
 | 13 | Relational quantum mechanics against a view from nowhere | Rovelli: facts are relative to a system, and there is no system-independent ledger of all facts. A neighbour for "no total from one vantage". |
 
+*Corrected 24 December 2026, the papers opened (`plans/references-check.md`). Row 4 has the wrong paper: Barbour and
+Bertotti 1982 take out place and turn and not size. Size goes in Barbour 2003 (*Classical and Quantum Gravity* 20,
+1543), whose shape space counts arrangements that differ only in place, turn or size as one. Row 2 is right: Stevens's
+Table 1 gives the median to every map that keeps order and the mean to linear ones.*
+
 ## What was found
 
 Every piece is found. Its three nearest neighbours each have one side of the separation:
