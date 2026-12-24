@@ -13822,6 +13822,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   ends stand less than one count apart is a point at any wait if a whole count stands between them, and if none does
   the count goes back and forth. From PBC (`plans/pbc-plan.md`, C4.24), on parts made by us; no evidence about the
   world, no new number (R1698). *Reads and Writes* §4, C4.21, the state page and `CLAUDE.md` with it.
+- **BAF, the timings of rings that go back and forth** (24 Dec 2026; Tom: "yes, look for the published timings"):
+  what counts as even or by chance fixed first, then the search. No ring of fluid found with eight whole stays
+  published, so none of three predictions told. Früh and Read 1997 say "irregular intervals" and von Larcher and
+  Egbers 2005 "apparently non-periodic", which leans against a clock and settles nothing. P1's reason was wrong: a
+  flow can be irregular of itself with no heat at work. No ruling changed; no evidence about the stage, no new
+  number (R1698). `plans/baf-plan.md`, `runs/baf/`.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

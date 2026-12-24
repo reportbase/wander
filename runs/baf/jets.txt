@@ -1,0 +1,6 @@
+brief visits passed over
+  two jets: 6 stays, mean 200, spread over mean 0.50
+  three jets: 5 stays, mean 106, spread over mean 0.45
+brief visits counted
+  two jets: 9 stays, mean 134, spread over mean 0.91
+  three jets: 9 stays, mean 59, spread over mean 0.75

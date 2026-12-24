@@ -125,3 +125,6 @@ when no whole count is at it. This was seen after the look, in one paper, and wo
 Two of its quotations that bear on P1 were checked against the papers' text, and the rest by it.
 
 - Some counts and settings are read off figures.
+
+*Since, 24 December 2026:* the reading not scored above was tried on parts made by us (`plans/pbc-plan.md`), and
+published timings that could say it of the fluid were looked for and not found (`plans/baf-plan.md`).

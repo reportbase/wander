@@ -799,3 +799,7 @@ Haar 1933 was listed twice. No claim changed.*
 *24 December 2026: R1812's last sentence changed (Tom: "yes, change the last sentence of R1812"): a band whose ends
 stand less than one count apart is a point at any wait if a whole count stands between them, and if none does the
 count goes back and forth. §4, claim C4.21 and the state page with it.*
+
+*24 December 2026: BAF (Tom: "yes, look for the published timings"). §4, "Point and band are one thing": no published
+timing of a ring of fluid was found long enough to say whether it goes back and forth evenly or by chance. Früh and
+Read 1997 added. C4.23 and the state page with it; no ruling changed.*
