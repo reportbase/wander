@@ -10654,6 +10654,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   it is the change of names, as joining gives mixture. For the whole, reads close on themselves, so they cross; no
   chain of steps can stretch a read, so the steps are turns and what lies across is a read. That is an argument from
   classical pieces, partly from memory, where crossing names the ratios, computed on 104 cases and not looked up.
+  (Looked up the same day: Salzmann 1969 and Bass 1980, `plans/one-across.md`.)
   Said with the sides counted (R1827). A clause made smaller, not a premise saved. Refines R1819, whose second half
   it cuts, and R1826, whose crossing it makes a result. This use not searched for. No new number (R1698).
 - **R1826** (24 Dec 2026; Tom, of the wording offered: "yes, record the ruling and swap nearness for reads"). **The
@@ -14250,6 +14251,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   model on one page" (its third thing, a line in what follows, two rows of the table) and §2 "Crossing names the
   ratios", three references; C2.22 to C2.25; the state page's premises, its item 4b gone; `plans/crossing-source.md`;
   CLAUDE.md (and the lines of R1826 to R1828), `docs/files.md`, the changes file.
+- **R1828's theorems looked up** (24 Dec 2026; Tom: "yes"): that a closed read meets every read is Salzmann's (1969,
+  *Pacific J. Math.* 29(2), Lemma 1.9, read whole), with no use of the ratios. It needs that reads join and cross
+  without a jump, now on the first page in R1829's own words. His three kinds of surface of reads: every read open;
+  every read closed, the one R1828 picks; and a band with a half twist, new to these papers, where only the closed
+  reads have a place across (exact example, `runs/one-across/kinds.py`). Moves that stretch nothing keep one sum of
+  squares: Bass 1980, Corollary 1.8. No ruling, no premise added. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

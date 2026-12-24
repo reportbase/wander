@@ -41,9 +41,9 @@ is argued, is in the sections named.
 **Put in for the read.** Three things (R1819, R1824, R1826 to R1829).
 
 1. *A third is possible.* There is relation a and relation b, and every way they stand, without a gap. With a third,
-   the side of home each stands on counts too. Any two places have one read between them. On each read every place has
-   one other across from it, each across from the other, and this changes without a jump. No read holds a third; one
-   only has to be possible (§2; R1739, R1742, R1817, R1826, R1827, R1828).
+   the side of home each stands on counts too. Any two places have one read between them, and reads join and cross
+   without a jump. On each read every place has one other across from it, each across from the other, and this changes
+   without a jump. No read holds a third; one only has to be possible (§2; R1739, R1742, R1817, R1826, R1827, R1828).
 2. *No member is preferred.* Any of a, b and c can be home and any of the others across, and the reads between them
    are alike. So neither a nor b has a size, and naming a as b changes nothing (§2; R1739, R1761, R1824).
 3. *K places.* A read has a finite number K of places, 2 or more, its own and all alike: a move of the whole relation
@@ -102,7 +102,7 @@ push.
 | **No mixture**, for a pair | Any increasing rule that keeps the exchange, with a density for each, the lemniscate's among them. With three members, the powers s^k alone, one stage under other names. | §2, "What the first premise comes out of"; exact, classical | Things that move by another rule: a swing whose pull is not in proportion does (§2, "Which pairs a third could join"). That is their play and not the read's. What else does is not looked for. |
 | **One name preferred** | A thumb of t: the nexus's edge moves to s = t, and swapping the names no longer keeps the law. The exact points are four, six or two, by t² (R1787). | §2, "Its thumb is 1"; §6a; exact | Nothing by itself: what moves a thumb is amounts, the paint's (§5a). |
 | **Some member preferred**, c standing apart from a and b | How c stands to the other two follows any law at all. With the read about c still having its K places, for every K, the pair a, b keeps its Cauchy, the same at every share of c. With no read having them and only the names alike, the pair keeps its nexus as median and nothing else. | §2, "If some place were preferred"; exact | None seen: no read of the pair could tell that c stands apart. |
-| **More than one place across from a home on a read**, or, for a pair alone, a ring closed by more than a renaming | 1/(1 + αs + s²), α above −2. Each has K like places and its median at the nexus. α = 2 is two buckets, flat on the chord; above 2 is a boost. | §2, "One premise in place of two"; §3, "A renaming in place of the peak"; exact | With three members alike, α is their reach ℓ apart: 2 cos ℓ on a stage bent like a ball, 2 on a flat one, 2 cosh ℓ on one bent like a saddle (§2, "One premise in place of two"). α is also twice how far a and b are the same stuff (§3, "What α is"). That one place across gives the rest for the whole relation space is an argument from classical pieces (§2, "One place across", "Crossing names the ratios"). Open: what a thing between 0 and 2 would be. Between −2 and 2 it is the positive side of the ratio of two correlated normals, α = −2ρ (classical, from memory), so a paint can have it. |
+| **More than one place across from a home on a read**, or, for a pair alone, a ring closed by more than a renaming | 1/(1 + αs + s²), α above −2. Each has K like places and its median at the nexus. α = 2 is two buckets, flat on the chord; above 2 is a boost. | §2, "One premise in place of two"; §3, "A renaming in place of the peak"; exact | With three members alike, α is their reach ℓ apart: 2 cos ℓ on a stage bent like a ball, 2 on a flat one, 2 cosh ℓ on one bent like a saddle (§2, "One premise in place of two"). α is also twice how far a and b are the same stuff (§3, "What α is"). That one place across gives the rest for the whole relation space rests on two theorems of Salzmann's and an argument between them that no mathematician has read (§2, "One place across", "Crossing names the ratios"). With a place across on some reads and not on others there is one more kind of relation space, a band with a half twist, not explored. Open: what a thing between 0 and 2 would be. Between −2 and 2 it is the positive side of the ratio of two correlated normals, α = −2ρ (classical, from memory), so a paint can have it. |
 | **Moves that keep the weight alone**, and need not take reads to reads | Each read between members still has its K places, the K steps still change only the names, and the even weight can still be kept everywhere. Nearness goes: near places fly apart. | §2, "What a move has to keep"; computed at K = 2 | Whether steps that do take reads to reads could do so on some other plane of reads, if nothing were said of what lies across. With it said, none can (§2, "Crossing names the ratios"). |
 | **No side counted**, with three members | The triangle of a, b and c with none negative. It has no K places alike, and two reads need not cross in it. Each pair can still be read by itself, by mixture and the change of names, and keeps its Cauchy; that no place is preferred, nearness and mixture no longer come out. | §2, "Which side each stands on"; exact | None seen. |
 | **Places not all alike** | Any density the exchange keeps. The nexus is still its median. | §2 (R1686); exact | What sets one, if a thing has it. |
@@ -686,13 +686,28 @@ flat stage and on the saddle's, b has two places across from it, one each way. S
 the premise's halves do one job each: joining gives mixture, one place across gives the change of names.
 
 For the whole relation space, say too that what is across changes without a jump. Then every read closes on itself,
-since on an open one some place would be across from itself, and rings joined so must cross. No chain of steps can
-stretch a read, since the place its places are drawn to would need another such place across from it. So the steps are
-turns, a, b and c stand a quarter turn apart, and what lies across from a home comes out as a read, whole. This is an
-argument from classical pieces, put together here where crossing reads names the ratios; that they do is next. Of 104
-ways of setting the steps off the turn, every one was found to stretch some read (K = 2 and 3, computed). All of this
-is said with the sides counted (R1827): in the triangle alone a place where a, b and c are all present has none across
-from it (`plans/one-across.md`, `runs/one-across/check.py`).
+since on an open one some place would be across from itself. And a read that closes meets every other read. This is a
+lemma of Salzmann's (1969, 1.9), and it asks nothing of the ratios: the reads through any place make a ring, those of
+them that meet the closed read are all of that ring, and so none misses it. What it needs is that the relation space
+of three members is a surface, that each read is in one piece, and that reads join and cross without a jump: where two
+cross, they still cross when either is moved a little.
+
+His theorem says more: such surfaces are of three kinds and no more. In the first every read is open, as on the flat
+stage and the saddle's. In the second every read closes, and any two cross. The third is a band with a half twist,
+with closed reads and open ones through every place. There, in the case worked, a place has one across on each closed
+read and none on an open one. (It is what is left of a plane of reads outside the saddle's edge, classically the
+directions of space where there are two distances and a time; exact.) So one place across on *each* read picks out the
+second kind and no other, and one place across on *some* reads would not do.
+
+The steps are then turns, by the next passage. It can also be had where crossing reads names the ratios. No chain of
+steps can stretch a read, since the place its places are drawn to would need another such place across from it; and
+moves that stretch nothing, and leave no place and no read alone, keep one sum of squares (Bass 1980, Corollary 1.8,
+by Burnside's argument). Both halves of that are needed: the flat stage's moves stretch nothing and keep none. Of 104
+ways of setting the steps off the turn, every one was found to stretch some read (K = 2 and 3, computed). So a, b and
+c stand a quarter turn apart, and what lies across from a home comes out as a read, whole. The two papers were read
+for what is used here; putting them to this use was not found stated, and was not searched for. All of this is said
+with the sides counted (R1827): in the triangle alone a place where a, b and c are all present has none across from it
+(`plans/one-across.md`, `runs/one-across/check.py`, `runs/one-across/kinds.py`).
 
 *Crossing names the ratios* (R1829). The arguments above are made where reads crossing name the ratios. That need not
 be put in. Not every continuous plane of reads is of that kind, but by a theorem of Salzmann's (1975, p. 217) one is,
@@ -4774,6 +4789,7 @@ order, the map from the records and the checklist of what must survive are in `p
   (arXiv:gr-qc/0211021).
 - Barbour, J. B. and Bertotti, B. (1982). Mach's principle and the structure of dynamical theories. *Proceedings of the
   Royal Society of London A* 382, 295–306. (Abstract only, and as Barbour 2003 describes it.)
+- Bass, H. (1980). Groups of integral representation type. *Pacific Journal of Mathematics* 86(1), 15–51. (§1 read.)
 - Bennett, W. R. (1948). Spectra of quantized signals. *Bell System Technical Journal* 27, 446–472.
 - Bernoulli, J. (1690). *Quæstiones nonnullæ de usuris.* Acta Eruditorum.
 - Bernstein, A. J. (1966). Analysis of programs for parallel processing. *IEEE Transactions on Electronic Computers*
@@ -5003,6 +5019,7 @@ order, the map from the records and the checklist of what must survive are in `p
   Matematicheskaya* 25, 499–530. (Not opened; volume and pages checked; that the second number is the least and the only
   one, from memory.)
 - Roy, W. (1785). An account of the measurement of a base on Hounslow-Heath. *Philosophical Transactions* 75, 385–480.
+- Salzmann, H. R. (1969). Geometries on surfaces. *Pacific Journal of Mathematics* 29(2), 397–402. (Read whole.)
 - Salzmann, H. (1975). Homogene kompakte projektive Ebenen. *Pacific Journal of Mathematics* 60(2), 217–234. (Pages 217
   to 223 read. The case used here is stated on p. 217 as known.)
 - Sanov, I. N. (1957). On the probability of large deviations of random variables. *Matematicheskii Sbornik* 42(84),

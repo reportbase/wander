@@ -996,3 +996,9 @@ is new and takes the place of the sketch in "What a move has to keep"; "Which si
 across" lean on it. The first page's third thing says that a move carries what lies across along with its home, which
 the arguments had used unsaid; a line in what follows and two rows of the table changed. C2.25 added, C2.22 to C2.24
 reworded. References: Salzmann 1975, Kummetz 1999, Löwen 2023. The things put in are still five. No new number (R1698).*
+
+*24 December 2026: the theorems behind R1828 looked up (Tom: "yes"). §2 "One place across" now rests the crossing of
+reads on Salzmann 1969, Lemma 1.9, names what it needs, and gives his three kinds of surface of reads, the third a
+band with a half twist. The first page's first thing says that reads join and cross without a jump, as R1829 was
+ruled. The table's row, C2.23 and the state page's premises follow. References: Bass 1980, Salzmann 1969. The things
+put in are still five. No new number (R1698).*

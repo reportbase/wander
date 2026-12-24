@@ -60,7 +60,7 @@ that stretches some read was found for every one. With none of the three, 1,560 
 - That it is mutual. Of the members the page says so already: any can be home and any of the others across.
 - A relation space of three members, and no more, is what the crossing was argued for.
 - That a plane of reads with these steps is one where crossing names the ratios is argued since (R1829, `plans/crossing-source.md`).
-- The crossing's argument is put together here from classical pieces, from memory, and was not looked up.
+- The crossing's argument was put together here from memory. It has been looked up since: see the end.
 
 **Not searched for**: this use of it. The pieces are classical (the middle-value theorem; the projective plane, on
 which any two such rings meet; Burnside's theorem on groups of matrices). No new number (R1698).
@@ -77,3 +77,44 @@ The first page's first thing now says that any two places have one read between 
 has one other across from it, each across from the other, and that this changes without a jump. What lies across, and
 the crossing of reads, are in what follows. It is said with the side of home each member stands on counted (R1827,
 `plans/three-sides.md`): in the triangle alone a place where a, b and c are all present has none across from it.
+
+## The theorems looked up, 24 December 2026
+
+Tom: "yes", to looking them up and checking the argument against them. Three papers were opened. No step was found
+wrong. One thing was used and not said, and one thing is new to the plan.
+
+**Closed reads cross.** H. Salzmann, "Geometries on surfaces", *Pacific J. Math.* 29(2), 1969, 397–402, read whole.
+Lemma 1.9: a closed line meets every line. Corollary 1.10: a closed surface of this kind is a projective plane, and in
+kind the ordinary one. This is the step "so reads cross" above, with a shorter proof: the reads through a place off
+the closed read make a ring, each place of the closed read gives a different one of them, and one ring cannot lie in
+another without filling it.
+
+**What it asks.** That the places are a surface; that each read is in one piece; that the read between two places
+changes without a jump as they do; and that two reads that cross still cross when either is moved a little. The last
+was used here and not said. It is weaker than any two reads crossing, which is what comes out. The first page now has
+it, in the words R1829 was ruled in: reads join and cross without a jump. A textbook treatment (Polster and Steinke
+2001) may show that it holds by itself; that was not opened.
+
+**Why the pairing has to be mutual.** On an open read a pairing that is only without a jump can always go one way
+along it and miss itself. Going back again is what cannot be done. So "each across from the other" is needed.
+
+**Three kinds, and the clause picks one.** His theorem: such a surface is an open disc with every read open, or a
+closed surface with every read closed, or a band with a half twist with closed reads through every place and an open
+one too. R1819's three stages are the second (the ball) and two of the first (the flat, the saddle). The third was not
+in these papers. An example is what lies outside the edge of the saddle's plane: from a, the reads toward b and near
+it are closed and have a place across, and the reads toward c and near it are open and have none, since it would lie
+inside the edge (exact, `runs/one-across/kinds.py`). All 3,240 pairs of closed reads tried cross there, and an open
+one crosses all 81 closed ones, as the lemma says; the open reads a = 0 and b = 0 do not cross. So one place across on
+*some* reads is not enough. In standard words it is the directions of space where there are two distances and a time.
+
+**Moves that stretch nothing are turns.** H. Bass, "Groups of integral representation type", *Pacific J. Math.* 86(1),
+1980, §1 read. Corollary 1.8: a group of matrices whose stretches are bounded, and that comes apart into pieces that
+do not (one piece is the case here), keeps one sum of squares. The argument is Burnside's. Without the second
+condition it fails: the moves of the flat stage stretch nothing and keep none. R1829 now gives the same end by another
+way, so nothing rests on this alone.
+
+**Order.** Nothing goes round. This gives crossing with no use of the ratios; R1829 uses the crossing to get the
+ratios and the turns; what lies across is then a read.
+
+**Still not shown.** R1829's own argument, that the steps reach every place, has been read by no mathematician. This
+use of the theorems was not found, in seven web searches that were for the theorems and not for the use.
