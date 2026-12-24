@@ -251,3 +251,33 @@ edge.
 **What it is not.** The series' own model; the nexus marked by the cycle's halving from the join, a fact of the K = 2
 read and the pivot's first place, never of the two amounts; that a = b is a balance (R1753) is not what is seen here.
 
+
+### Run 4: predictions (24 Dec 2026, Tom: "yes", to testing whether moving the pivot's first place moves the mark; written and committed before the run)
+
+Run 3 read the nexus's mark as the cycle's: the pivot starts at ½, so the whole slot's edge is the join and the first
+halving's the nexus, and every later edge is ½ plus a fraction with a power of 2 below it. If so the mark is where the
+pivot starts, not where a = b. Here the same streams as run 3 (its step sizes, ten seeds, 4,000,000 acts, the first
+tenth burned; a new seed) are read by two cycles side by side, alike but for the pivot's first place: p₀ = ½, as before,
+and p₀ = u(L = 1) = (2/π) atan e = 0.775582985671415 as a float. Each cycle's edges are then p₀ plus a multiple of
+2^−(n+2) at depth n.
+
+**Worked first.** For the moved start, ½ − p₀ is an odd multiple of 2⁻⁵³ (checked: no trailing zero bits), so the nexus
+is never exactly an edge at any depth below 51; the cycle holds about 4 to 7. The moved start's coarse marks are p₀
+itself (L = 1), p₀ − ½ = 0.2756 and p₀ ± ¼ = 0.5256 and 0.0256, none of them the nexus or u(L = −1) = 0.2244. So L = −1
+is unmarked under both starts and is the control. The depth law does not depend on p₀ (it is the stream's), so run 3's
+worked offsets stand.
+
+- **Y1 (the mark at the start).** Under p₀ = ½ the nexus is exactly an edge of the kept slot in some acts with |L| <
+  0.25, and acts that cross it are missed more often than acts that cross L = −1, at each step (run 3, again). Under p₀
+  = u(1) the nexus is never exactly an edge (share 0), and L = 1 is exactly an edge in some acts with |L − 1| < 0.25.
+- **Y2 (the mark moves).** Under p₀ = u(1), acts that cross L = 1 are missed more often than acts that cross the nexus,
+  and more often than acts that cross L = −1, at each step; under p₀ = ½ acts that cross the nexus are missed more often
+  than acts that cross L = 1. The order swaps with the start.
+- **Y3 (the depth is the stream's).** Under both starts the cycle holds shallower at the nexus than at 1.5 < |L| < 2 by
+  the laws' gap to within 0.75 bits, as X2, at each step.
+- **Y4 (the count exact).** Both cycles' counts agree with the slot in every act; both pivots stay exact (asserted).
+
+Kills: Y1 or Y2, the mark is not where the pivot starts, and run 3's reading is wrong; Y3, where the pivot starts
+reaches the depth, which would make the depth the cycle's and not the stream's; Y4, a script error. Reported, not
+predicted: the miss shares at each crossing and their ratios to all acts. Script `runs/nts/nts4.py`, output `run4.txt`.
+
