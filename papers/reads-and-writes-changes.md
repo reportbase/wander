@@ -950,3 +950,9 @@ reads. A wording is offered and nothing is ruled. No new number (R1698).*
 first page the moves take reads to reads in place of keeping nearness, any two places have one read and any two reads
 cross in one place, nearness is in what follows, and the table has one row more. §2 "If some place were preferred" and
 "What a move has to keep", C2.21, C2.22 and the state page with them. No new number (R1698).*
+
+*24 December 2026: R1664 extended (Tom, of the sentence offered in the chain's fifth update, "Add and record"). §4
+"Reads are synthesized into writes" adds that against a moving stream the two ways of synthesis part: the pivot moved
+holds deeper, on the first-passage law, its misses not in bursts, and gives up the address, its write the record of its
+moves (RTM runs 1 and 2). C4.26 added. The state page is unchanged: no premise, limit or item for Tom moved. No new
+number (R1698).*
