@@ -1,3 +1,8 @@
+*R1825 recorded (24 Dec 2026, Tom, of the wording offered: "yes, record the relation ruling").* A relation is a and b
+together, how the two stand; "relation a" and "relation b" name its two members, and neither is a relation by itself.
+Written in numbers it has a norm and a sign, which the ratio has not. *Reads and Writes* §1 "What a relation is", C1.10;
+the claims are unchanged.
+
 *`plans/nearness.md` (24 Dec 2026, Tom: "yes, work out whether nearness can be left out").* It can, if a move takes
 reads to reads; not if it keeps the weight alone. Offered, not ruled. *Reads and Writes* §2, C2.22. Check:
 `runs/nearness/check.py`, its output beside it.
