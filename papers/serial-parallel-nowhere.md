@@ -10602,6 +10602,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   comparer's criterion; the √n is not. Checked in `runs/facings-write/aggregate.py`: 3.4 and 8.25 times finer for a
   fifth and a tenth missed, levelling off from 2 to 128 facings across; K telling the count growing as (n − 1)^0.52 to
   0.54, n·J level. Classical pieces, the assembly not searched. Refines R1807, R1804, R1659. No new number (R1698).
+- **R1812** (24 Dec 2026; Tom: "yes, work on point or band"; of the wording offered, "yes, record the ruling"). The
+  wording: point and band are one thing; a found K moves when enough failures come together, so it is a band to a
+  wait too short for that and a point to a longer one; how many must come together, and how likely each is, are the
+  thing's. Closes the part R1811 left open. What is left of a band turns on ln T over nD₀, T the wait in blocks, n
+  the acts taken together for a move, D₀ the rarity of a move where both failures are equally common. Rests on parts
+  made by us (`runs/pob/`, five predictions written first, all held), no evidence about the world. Put in: that K
+  moves only when a share of a block fails, and independent failures. Not shown: that the turning cylinders' rolls
+  are kept so. The law is classical (Cramér 1938; Chernoff 1952; Néel 1949 for magnet grains); the reading not
+  searched. Refines R1811, R1810. No new number (R1698).
 - **R1811** (24 Dec 2026; Tom: "yes, work on what makes a system find its K"; "yes, test it on a sixth system"; of
   the wording offered, "yes, record the ruling"). The wording: a K is handed where it is a whole number already in
   the law, and found where it is what one amount is to another, with something against it on both sides; whether a
@@ -13706,6 +13715,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   point and band are one thing, a band to a short wait and a point to a long one, and shaking tells only through the
   chance of one failure. The law is classical (Cramér 1938; Chernoff 1952; Néel 1949 for magnets). No new number
   (R1698).
+- **R1812 recorded** (24 Dec 2026; Tom: "yes, record the ruling"): *Reads and Writes* §4 "Point and band are one
+  thing"; claim C4.21; the state page (item 8); CLAUDE.md, `docs/files.md`, the plan, the changes file.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

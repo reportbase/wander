@@ -1059,22 +1059,22 @@ ring and the whole read in Kw slots, the two failures are equally common at K = 
 over the root of the jitter, where a push and one end give one over the jitter (`runs/tek/tek.py`; four predictions
 written first, all held). Point or band is then whether a K that holds is left alone. Where K moves at every failure
 it rests at that one point and forgets its past. Where it moves only when failures pass a fifth, every K between the
-ends stays as it is, a band. How much a thing is shaken does not say which it will be: a strongly turbulent flow
-between turning cylinders keeps 6 rolls or 8 at one setting, by its past (Huisman and others 2014). What counts is
-whether the shaking is enough to change the count, which the next passage takes up. In the case run a jitter raised
-threefold and let down again leaves K at 26 where it had been 60. The ends meet as m grows, and past that no K holds,
-so a jitter gives an aggregate a largest size, 92 parts in the case run and a quarter of that at twice the jitter; the
-fifth is put in, and with it the 92. The band is known in patterns (Eckhaus 1965), and so is its closing to one point
-where one end of the pattern is let fade out (Kramer and others 1982). The streams here are made by us and are no
-evidence about the world; the assembly is not searched, and there is no new number (R1698).
+ends stays as it is for a long while, a band. How much a thing is shaken does not say which it will be: a strongly
+turbulent flow between turning cylinders keeps 6 rolls or 8 at one setting, by its past (Huisman and others 2014).
+What counts is whether the shaking is enough to change the count, which the next passage takes up. In the case run a
+jitter raised threefold and let down again leaves K at 26 where it had been 60. The ends meet as m grows, and past
+that no K holds, so a jitter gives an aggregate a largest size, 92 parts in the case run and a quarter of that at
+twice the jitter; the fifth is put in, and with it the 92. The band is known in patterns (Eckhaus 1965), and so is its
+closing to one point where one end of the pattern is let fade out (Kramer and others 1982). The streams here are made
+by us and are no evidence about the world; the assembly is not searched, and there is no new number (R1698).
 
-*Point and band are one thing.* R1811 leaves open whether a found K is a point or a band; what follows is a reading
-and is not ruled. A K in a band is not held for good. It moves when enough failures come together, and that is only
-rare: with n acts taken together for a move and a share q of them needed, the chance is about e^(−nD), D = q ln(q/p) +
-(1 − q) ln((1 − q)/(1 − p)), p the chance of one failure (Cramér 1938; Chernoff 1952). So a wait of T blocks wears the
-band in from both ends, and what is left of it turns on ln T over nD₀, D₀ being D at the K where both failures are
-equally common, TEK's point. Well under 1 it is a band that keeps its past, well over 1 a point. The same thing can be
-a band to a short wait and a point to a long one.
+*Point and band are one thing* (R1812). A found K moves when enough failures come together, so it is a band to a wait
+too short for that and a point to a longer one. How many must come together, and how likely each is, are the thing's.
+A K in a band is not held for good. Its moves are only rare: with n acts taken together for a move and a share q of
+them needed, the chance is about e^(−nD), D = q ln(q/p) + (1 − q) ln((1 − q)/(1 − p)), p the chance of one failure
+(Cramér 1938; Chernoff 1952). So a wait of T blocks wears the band in from both ends, and what is left of it turns on
+ln T over nD₀, D₀ being D at the K where both failures are equally common, TEK's point. Well under 1 it is a band that
+keeps its past, well over 1 a point.
 
 On parts made by us two pasts were begun at the two ends and run on (`runs/pob/pob.py`; five predictions written
 first, all held). At one shaking and one wait, 25 acts together left 1% of the band and 400 left 58%. Shaken four

@@ -1,7 +1,7 @@
 # POB: is a found K a point or a band?
 
 *24 December 2026 (Tom: "yes, work on point or band"). The part of R1811 left open. An internal document (R1203).
-Nothing here is a ruling. The streams are made by us and are no evidence about the world.*
+Ruled since as R1812 (at the end). The streams are made by us and are no evidence about the world.*
 
 ## What is asked
 
@@ -99,3 +99,7 @@ likelier, fewer than n are at work.
 shorter time (Kumar and others 2017, arXiv 1608.02894, searched and not read whole), as the reading would have it, but
 its makers say that simple models of heat over a barrier do not fit their rates. It is no support beyond the
 direction.
+
+**Ruled, 24 December 2026** (R1812; Tom: "yes, record the ruling"): point and band are one thing. A found K moves when
+enough failures come together, so it is a band to a wait too short for that and a point to a longer one. How many must
+come together, and how likely each is, are the thing's.
