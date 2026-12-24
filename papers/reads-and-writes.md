@@ -13,10 +13,10 @@ evaluate and iterate on it."; 23 December 2026).
   (R1698). So it is evaluated by four questions: do its checks reproduce; is each classical claim the classical result;
   is each claim of the kind it says; and was what it calls "not found" said before.
 - **What it is for.** Groundwork for a new theory (Tom: "we could find new numbers, no problem, but we are laying the
-  ground work for a new theory"; 24 December 2026). It sets out the terms, what is put in, what follows from each and
-  where it stops. The theory itself is not claimed: as stated the paper predicts nothing of its own (Opening, "Where it
-  stands"). What helps most is work on that ground: a premise shown to be unneeded, or not to give what is said of it; a
-  step that does not follow; a term used two ways; a limit closed, or shown to be one.
+  ground work for a new theory"; 24 December 2026, R1816). It sets out the terms, what is put in, what follows from each
+  and where it stops. The theory itself is not claimed: as stated the paper predicts nothing of its own (Opening, "Where
+  it stands"). What helps most is work on that ground: a premise shown to be unneeded, or not to give what is said of
+  it; a step that does not follow; a term used two ways; a limit closed, or shown to be one.
 - **To evaluate it**, begin with `papers/reads-and-writes-claims.md`. It lists every claim with its kind
   (definition, premise, exact, classical, measured, reading, limit, open), its check or source, and how hard it was
   searched, and gives the paper's terms in standard words. `bash runs/rw-map/checks.sh` reruns the checks, all of them
@@ -125,10 +125,11 @@ in it. Part II is geometry, which is a and b completed: directions from a point,
 (R1694, R1766). Part III is physics, a and b met in other stuff, with their runs in the physics paper. That the world
 is made of reads and writes in cycles is a separate hypothesis, and nothing here rests on it (§15; R1745).
 
-**What is claimed.** The thesis is reproduction: reaching known results, the dual vantage's, by the single vantage's
-route, and saying so (R1598). Part I commits to no number the classical account lacks (R1698), and that is said here
-once for every passage of it. Every piece used is classical and is named where it comes from, and no Cauchy fact is
-presented as the series' own (R1650).
+**What is claimed.** The work lays the ground for a new theory. Reproducing known results, the dual vantage's, by the
+single vantage's route is how the ground is checked, and is not the aim. A new number is welcome and is not the measure
+(R1816, R1598). Part I commits to no number the classical account lacks (R1698), and that is said here once for every
+passage of it. Every piece used is classical and is named where it comes from, and no Cauchy fact is presented as the
+series' own (R1650).
 
 What the series adds is a reading and a derivation. The reading is the assembly: one definition, relation a and
 relation b, from which one structure follows for every pair, with things kept apart as the writes it leaves. The
@@ -4236,24 +4237,24 @@ where Euclid's is set by N.
 Thaler 1983): a reproduction, nothing killed, the reading ours. It places Euclid's fold beside the handover and does not
 force the Cauchy, since the chord's fold has a whole bit too (R1686).
 
-## 16. The thesis met
+## 16. The ground checked
 
 This section takes stock: what counts, what was reached without π, where the two vantages part and why, where the read
 wins, what stays a reading, and how far it all persuades.
 
-**What counts.** The thesis is reproduction (R1598; Tom: "Reproducing known dhv results with shv math is the thesis. The
-stretch goal is new results, and that now seems more and more likely"): known results of the dual vantage got again by
-the single vantage's math. New results are not hunted (R1599). The single vantage reads the π-free part of geometry, a
-vantage and never the thing it holds (R1642, R1694), carried into physics by the Cauchy reimagined as the stage (R1600;
-Tom: "It's not a small reformulation, it's the pi free version of geometry."), beside Wildberger's rational trigonometry
-(2005), π-free but with no even weight on directions; π-free proofs show it exists as a structure of its own (R1602).
+**What counts.** The ground is checked by reproduction: known results of the dual vantage got again by the single
+vantage's math (R1598, R1816). A result that comes out right shows that the terms and the premises carry it, and shows
+nothing more. New results are not hunted (R1599). The single vantage reads the π-free part of geometry, a vantage and
+never the thing it holds (R1642, R1694), carried into physics by the Cauchy reimagined as the stage (R1600; Tom: "It's
+not a small reformulation, it's the pi free version of geometry."), beside Wildberger's rational trigonometry (2005),
+π-free but with no even weight on directions; π-free proofs show it exists as a structure of its own (R1602).
 
-**Numbers and the groundwork.** Tom's words above are of 8 December 2026. On 24 December: "we could find new numbers, no
-problem, but we are laying the ground work for a new theory". So a new number is welcome and is not what the work waits
-on or is measured by. None of the series' own has been found so far and no route to one is known (R1698, R1802). Should
-one turn up, it counts when its prediction was written first and met; a K counts only when two routes meet it that
-physics does not already tie and whose tie hangs on no criterion (R1805). No run goes looking for one until a route is
-named (R1698).
+**Numbers and the groundwork.** On 8 December 2026 reproduction was called the thesis and new results the stretch goal
+(R1598). Since 24 December the aim is the groundwork (R1816; Tom: "we could find new numbers, no problem, but we are
+laying the ground work for a new theory"). So a new number is welcome and is not what the work waits on or is measured
+by. None of the series' own has been found so far and no route to one is known (R1698, R1802). Should one turn up, it
+counts when its prediction was written first and met; a K counts only when two routes meet it that physics does not
+already tie and whose tie hangs on no criterion (R1805). No run goes looking for one until a route is named (R1698).
 
 The two vantages are fundamentally different and need not agree; that they typically do is found case by case, never
 owed (R1710). Drawn, they are one turn in two charts with one weight, which is why the numbers that ask no chart and

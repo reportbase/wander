@@ -10602,6 +10602,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   comparer's criterion; the √n is not. Checked in `runs/facings-write/aggregate.py`: 3.4 and 8.25 times finer for a
   fifth and a tenth missed, levelling off from 2 to 128 facings across; K telling the count growing as (n − 1)^0.52 to
   0.54, n·J level. Classical pieces, the assembly not searched. Refines R1807, R1804, R1659. No new number (R1698).
+- **R1816** (24 Dec 2026; Tom: "this is for ai exploration and iteration.", then "we could find new numbers, no
+  problem, but we are laying the ground work for a new theory"; of the wording offered, "yes, record the ruling").
+  **The work lays the ground for a new theory. Reproducing known results is how the ground is checked, and is not the
+  aim. A new number is welcome and is not the measure.** Refines R1598, by which reproduction was the thesis and new
+  results the stretch goal: what a reproduction is stands, and so does the test for a new result; what changes is what
+  the work is for. The theory is not claimed: as stated the paper predicts nothing of its own (R1698), and a
+  reproduction shows that the terms and premises carry a known result, never that a theory is right (R1652). R1599,
+  R1698, R1802, R1805 and R1806 stand. A statement of aim, nothing run. No new number (R1698).
 - **R1815** (24 Dec 2026; Tom: "yes", of the ruling Claude proposed, that a read is taken from home and that the chord
   is what is read, not where it is read from). Settles what *Reads and Writes* §1, "Laid straight", left open since the
   pages of 21 December, where the chord through the pivot was called the place the read is taken from, the working
@@ -13909,6 +13917,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1815 recorded** (24 Dec 2026; Tom: "yes"): *Reads and Writes* §1 "Laid straight"; claim C1.9, no longer open; the
   state page (nothing in the paper is now marked "not ruled" but what is held); CLAUDE.md, `docs/files.md`,
   `plans/stage-at-a-prime.md` §8, the changes file.
+- **R1816 recorded** (24 Dec 2026; Tom: "yes, record the ruling"): *Reads and Writes* "For the reader", the Opening's
+  "What is claimed", §16, renamed "The ground checked", its "What counts" and "Numbers and the groundwork"; claims C0.1
+  and C16.1 and the claims page's "How to evaluate the paper"; the state page; the physics paper §12.3; CLAUDE.md,
+  `docs/files.md`, the changes file.
 - **The kinds of count** (24 Dec 2026; Tom: "yes, look at the kinds of count"). R1811's open question, read from
   published work (`plans/kinds-of-count.md`): handed, found and drawn leave out a count its past tells, and one the
   amounts pick from a few in the law; one flow has its count told in three ways at three settings. A wording is

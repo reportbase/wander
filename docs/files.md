@@ -1,3 +1,8 @@
+*R1816 recorded (24 Dec 2026, Tom: "we could find new numbers, no problem, but we are laying the ground work for a new
+theory", then "yes, record the ruling").* The work lays the ground for a new theory; reproduction, the thesis since
+R1598, is how the ground is checked. *Reads and Writes* Opening and §16 (now "The ground checked"), C0.1, C16.1, the
+state page, the physics paper §12.3.
+
 *R1815 recorded (24 Dec 2026, Tom, of the ruling Claude proposed: "yes").* A read is taken from home; the chord
 `k-chord.html` draws through its pivot is what is read, not where it is read from. The page is unchanged. *Reads and
 Writes* §1, C1.9, `plans/stage-at-a-prime.md` §8.
