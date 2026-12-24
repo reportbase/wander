@@ -1,3 +1,8 @@
+*`papers/crossing-note.tex`, `papers/crossing-note.pdf` (24 Dec 2026, Tom: "yes").* R1829's argument in standard
+mathematical terms, three pages, for a specialist to check: a theorem on compact two-dimensional projective planes, its
+proof from Salzmann 1975, and three questions. It uses none of the series' words. Build with `pdflatex` in `papers/`;
+change the two together. The account is in `plans/crossing-source.md`.
+
 *`runs/one-across/kinds.py` (24 Dec 2026, Tom: "yes").* The theorems behind R1828 looked up: Salzmann 1969 for closed
 reads crossing, Bass 1980 for moves that stretch nothing. The script shows his three kinds of surface of reads in one
 plane cut three ways, and that only the ball has a place across on every read. *Reads and Writes* "The model on one
