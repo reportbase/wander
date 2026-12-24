@@ -9274,55 +9274,63 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   gives, the fixed slots falling back to coarse ones for long spells after bursts; on the Jena wind by 1.03 to 1.11,
   about what its depth gives (RTM runs 3 and 4, `plans/rtm-plan.md`). In *Reads and Writes* §4 "Parallax compares
   pointers" a sentence added, C4.27; CLAUDE.md's R1708 line extended. That the record is the write stays not ruled. No
-  new number (R1698). - **R1709** (20 Dec 2026; Tom: "yes. but how do we distinguish between strengths of the values.";
-  asked whether to record "a strength is told only against another, by which way two tip", "yes"). A strength is told
-  only against another, by which way two tip. - **The ruling.** Pointers compared give places and nothing of strength;
-  strength is the paint's (R1705). A strength is told against another: two things on a link, the pivot between them
-  moved, each move asked only which side is down. The answer is a bit, and the record read back is the share B/(A + B).
-  A strength alone has no value; one taken as the thumb, the rest are in thumbs. Where a strength is how many, lots
-  paired off give the ratio with same or different alone. - **Three questions**, by what they ask of what is pointed at.
-  Same or different, of two: places (R1708). Which is more, of two: shares of strength. How much, of one: an amount,
-  which is not read (R1675, R1613). - **Checked** (scratch, not committed). The same pairs of places with the strengths
-  of five things redrawn over twelve decades: 500 scenes, bad 0. The pivot moved by halving, sixteen tips: the record
-  read back is B/(A + B) exactly, 4,000 pairs, bad 0; the same record when both strengths are scaled alike, bad 0. Two
-  lots of sealed things paired off in turn, the tallies read back as the ratio: 2,000 pairs of lots up to 200, bad 0.
-  The lever's law and Euclid's taking away in turn, classical; the second from memory, not looked up. - **Wording.** Say
-  a strength is "told against another" and comes out as a "share of strength"; never a strength's own value, a strength
-  read or measured, or two strengths a relation space (R1692). The tip is asked of the paint, of two together; what tips
-  them is the play's (R1655). - **What it does not change.** The balance stays a candidate picture of how the next act
-  is set (R1654). It gives no strength in a unit and no reason a thing has its strength. What a write is stays not
-  understood (R1706). No new number (R1698). - **R1710** (20 Dec 2026; Tom: "shv and dhv are not the same. they are
-  fundamentally different, that typically give identical resukts but need not."; asked whether to record it, "Record the
-  ruling"). The two vantages are not the same. - **The ruling.** The single vantage and the double vantage are
-  fundamentally different. They typically give identical results, and need not. - **Wording.** Never write their
-  agreement as owed, guaranteed, or the same thing said twice. "Two routes, one answer" reports an agreement found, case
-  by case. Where they agree, say so as found; where they part, say what each asks (a share fixed from K alone against a
-  count or total over the whole, R1658) and the size of the gap, measured. - **An instance, checked** (scratch, not
-  committed; both numbers classical). On the rings of 2, 3, 5, 7, 11 and 13 the share of places on no ring's join is
-  192/1001. A row's count of such places equals the share to the unit over whole turns of the six rings geared (30,030
-  places a turn: 5,760, 40,320, 172,800 at 1, 7, 30 turns) and is off by under two places over rows that are no whole
-  number of turns. With every ring up to the root of the row in play, the share times the row against the primes counted
-  between the root and x stands at 0.974, 0.999, 1.013, 1.034, 1.048 and 1.057 for x = 10³ to 10⁸, and tends to 2e^(−γ)
-  = 1.1229 (Mertens' theorem; from memory, not looked up). A seam of the kind where the questions differ (R1612). -
-  **What it rewords.** R1652's standing line in CLAUDE.md: "are expected to share its results" becomes "typically share
-  its results, though they need not". Its entry here stays as the record. - **What it does not change.** R1615 (they
-  part where a quantity depends on the chart or a completed whole), R1651 (an agreement reached by the read's route
-  counts) and R1606 (map where they part) stand. A difference between two classical numbers is not a new number (R1698);
-  a new one still takes R1598's test. - **R1711** (20 Dec 2026; Tom: "if it's using circles, that is the dhv"; asked
-  whether to reword "circle" to "ring" for joined places in R1704, the note and the paper, "Yes proceed"). A ring is
-  joined; a circle is the double vantage's. - **The ruling.** Places joined last to first are a ring: closed from inside
-  by the join, with no total. A circle is closed from outside by a total, a circumference, π or N, and is the double
-  vantage's word (R1032). - **Wording.** In our own prose say "ring" for the K places of a read, the shares at a prime
-  and the line joined at the horizon. "Circle" stays where classical or the double vantage speaks (the unit circle at V
-  = H, the circle's group, the winding number, "the line closed by one point is a circle", Pritchard's wheel) and in
-  quoted words. - **What it rewords.** R1704's standing line in CLAUDE.md ("K places are a circle by one join", "a
-  circle of any size", "the join, the circle and the wrapping", "the circle's own") and R1707's ("the line's circle");
-  *Reads and Writes* §3 "The same heat at a prime" and §5 "The join" and "What crosses the join"; the prime-stage note's
-  §8 and §9. The entries of R1704 and R1707 here, and the paper's dated status lines, stay as the record. - **What it
-  does not change.** No statement: a rewording. The join is the stage's (R1704), and the continuity a read has is the
-  join's (R1707). No new number (R1698). The same day (Tom: "yes") the clause "fall back to coarse ones for long spells"
-  gained "with the stream off-centre in them": run 4 found the spells carry 0.50 to 0.71 of the gain over depth and the
-  off-centre stream the rest.
+  new number (R1698). The same day (Tom: "yes") the clause "fall back to coarse ones for long spells" gained "with the
+  stream off-centre in them": run 4 found the spells carry 0.50 to 0.71 of the gain over depth and the off-centre stream
+  the rest.
+- **R1709** (20 Dec 2026; Tom: "yes. but how do we distinguish between strengths of the values."; asked whether to
+  record "a strength is told only against another, by which way two tip", "yes"). A strength is told only against
+  another, by which way two tip.
+  - **The ruling.** Pointers compared give places and nothing of strength; strength is the paint's (R1705). A strength
+    is told against another: two things on a link, the pivot between them moved, each move asked only which side is
+    down. The answer is a bit, and the record read back is the share B/(A + B). A strength alone has no value; one
+    taken as the thumb, the rest are in thumbs. Where a strength is how many, lots paired off give the ratio with same
+    or different alone.
+  - **Three questions**, by what they ask of what is pointed at. Same or different, of two: places (R1708). Which is
+    more, of two: shares of strength. How much, of one: an amount, which is not read (R1675, R1613).
+  - **Checked** (scratch, not committed). The same pairs of places with the strengths of five things redrawn over
+    twelve decades: 500 scenes, bad 0. The pivot moved by halving, sixteen tips: the record read back is B/(A + B)
+    exactly, 4,000 pairs, bad 0; the same record when both strengths are scaled alike, bad 0. Two lots of sealed things
+    paired off in turn, the tallies read back as the ratio: 2,000 pairs of lots up to 200, bad 0. The lever's law and
+    Euclid's taking away in turn, classical; the second from memory, not looked up.
+  - **Wording.** Say a strength is "told against another" and comes out as a "share of strength"; never a strength's
+    own value, a strength read or measured, or two strengths a relation space (R1692). The tip is asked of the paint,
+    of two together; what tips them is the play's (R1655).
+  - **What it does not change.** The balance stays a candidate picture of how the next act is set (R1654). It gives no
+    strength in a unit and no reason a thing has its strength. What a write is stays not understood (R1706). No new
+    number (R1698).
+- **R1710** (20 Dec 2026; Tom: "shv and dhv are not the same. they are fundamentally different, that typically give
+  identical resukts but need not."; asked whether to record it, "Record the ruling"). The two vantages are not the
+  same.
+  - **The ruling.** The single vantage and the double vantage are fundamentally different. They typically give
+    identical results, and need not.
+  - **Wording.** Never write their agreement as owed, guaranteed, or the same thing said twice. "Two routes, one
+    answer" reports an agreement found, case by case. Where they agree, say so as found; where they part, say what each
+    asks (a share fixed from K alone against a count or total over the whole, R1658) and the size of the gap, measured.
+  - **An instance, checked** (scratch, not committed; both numbers classical). On the rings of 2, 3, 5, 7, 11 and 13
+    the share of places on no ring's join is 192/1001. A row's count of such places equals the share to the unit over
+    whole turns of the six rings geared (30,030 places a turn: 5,760, 40,320, 172,800 at 1, 7, 30 turns) and is off by
+    under two places over rows that are no whole number of turns. With every ring up to the root of the row in play,
+    the share times the row against the primes counted between the root and x stands at 0.974, 0.999, 1.013, 1.034,
+    1.048 and 1.057 for x = 10³ to 10⁸, and tends to 2e^(−γ) = 1.1229 (Mertens' theorem; from memory, not looked up). A
+    seam of the kind where the questions differ (R1612).
+  - **What it rewords.** R1652's standing line in CLAUDE.md: "are expected to share its results" becomes "typically
+    share its results, though they need not". Its entry here stays as the record.
+  - **What it does not change.** R1615 (they part where a quantity depends on the chart or a completed whole), R1651
+    (an agreement reached by the read's route counts) and R1606 (map where they part) stand. A difference between two
+    classical numbers is not a new number (R1698); a new one still takes R1598's test.
+- **R1711** (20 Dec 2026; Tom: "if it's using circles, that is the dhv"; asked whether to reword "circle" to "ring" for
+  joined places in R1704, the note and the paper, "Yes proceed"). A ring is joined; a circle is the double vantage's.
+  - **The ruling.** Places joined last to first are a ring: closed from inside by the join, with no total. A circle is
+    closed from outside by a total, a circumference, π or N, and is the double vantage's word (R1032).
+  - **Wording.** In our own prose say "ring" for the K places of a read, the shares at a prime and the line joined at
+    the horizon. "Circle" stays where classical or the double vantage speaks (the unit circle at V = H, the circle's
+    group, the winding number, "the line closed by one point is a circle", Pritchard's wheel) and in quoted words.
+  - **What it rewords.** R1704's standing line in CLAUDE.md ("K places are a circle by one join", "a circle of any
+    size", "the join, the circle and the wrapping", "the circle's own") and R1707's ("the line's circle"); *Reads and
+    Writes* §3 "The same heat at a prime" and §5 "The join" and "What crosses the join"; the prime-stage note's §8 and
+    §9. The entries of R1704 and R1707 here, and the paper's dated status lines, stay as the record.
+  - **What it does not change.** No statement: a rewording. The join is the stage's (R1704), and the continuity a read
+    has is the join's (R1707). No new number (R1698).
 - **R1712** (20 Dec 2026; the wording offered after the sieve's check, "a number is what the rings write at a place; a
   prime is a place no ring wrote on"; Tom: "Yes proceed"). The sieve's record.
   - **The ruling.** In the sieve a number is what the rings write at a place, and a prime is a place no ring wrote on,
