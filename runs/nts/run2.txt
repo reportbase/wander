@@ -1,0 +1,11 @@
+NTS run 2: the measured pair at Jena; the humidity VPact/VPmax against each pressure read against its median
+cadence | n_m: humidity  VPact  VPmax | depth: humidity  VPact  VPmax | depth - n_m: humidity  VPact  VPmax | hum - VPmax (law) | VPact - hum (law)
+      1 |     3.100  3.251  2.944 |        2.961  3.255  2.897 |              -0.139  +0.004  -0.048 | +0.065 (+0.156) | +0.293 (+0.151)
+      2 |     2.875  2.989  2.677 |        2.679  2.995  2.611 |              -0.196  +0.006  -0.065 | +0.068 (+0.199) | +0.315 (+0.114)
+      4 |     2.682  2.740  2.425 |        2.458  2.750  2.395 |              -0.224  +0.010  -0.030 | +0.063 (+0.257) | +0.292 (+0.058)
+      8 |     2.504  2.498  2.204 |        2.217  2.512  2.137 |              -0.287  +0.015  -0.067 | +0.080 (+0.301) | +0.295 (-0.007)
+cadence 1: count agrees humidity 420551 of 420551, VPact 420551 of 420551, VPmax 420551 of 420551; humidity at saturation 1790 settled acts, the kept slot holding the nexus in 1778
+cadence 2: count agrees humidity 210276 of 210276, VPact 210276 of 210276, VPmax 210276 of 210276; humidity at saturation 897 settled acts, the kept slot holding the nexus in 893
+cadence 4: count agrees humidity 105138 of 105138, VPact 105138 of 105138, VPmax 105138 of 105138; humidity at saturation 449 settled acts, the kept slot holding the nexus in 440
+cadence 8: count agrees humidity 52569 of 52569, VPact 52569 of 52569, VPmax 52569 of 52569; humidity at saturation 225 settled acts, the kept slot holding the nexus in 225
+verdict: M1 held, M2 held, M3 held, M4 held

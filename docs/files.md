@@ -9,7 +9,12 @@ and their own parts in L; RTM's moved-pivot cycle reads the relation u = (2/π) 
 a fixed unit. The law's depth is taken act by act from the step in u, sech(X)/π times the step in the logarithm, from
 the streams alone. Four predictions committed first (5a8dfe5), all held: both cycles on the act-by-act law; with a
 shared part ten times the own parts the relation 1.0 to 1.7 bits deeper, as the laws give; the held stream in the
-first-passage shape. The stream never crossed its nexus. Script `nts.py`, output `run1.txt`, reproduced by diff.
+first-passage shape. The stream never crossed its nexus. Script `nts.py`, output `run1.txt`, reproduced by diff. Run 2
+(Tom: "plan the measured pair"; predictions e4803cd): the relative humidity at Jena, VPact/VPmax, against each pressure
+read against its median, with MBM's law from each stream's own first passages; all four held: each cycle within its
+law's band, the humidity deeper than VPmax and shallower than VPact as the laws order them, counts exact in rational
+arithmetic; seen after, the humidity below its law by 0.14 to 0.29 bits. Script `nts2.py` (takes the zip, checks its
+sha256), output `run2.txt`, reproduced by diff.
 
 *`docs/keep-the-case.md` (24 Dec 2026, Tom: "yes, shorten the keep the case section").* The October text of `CLAUDE.md`'s
 "keep the case" section, moved word for word, with a list of what later rulings changed in it. `CLAUDE.md` keeps the
