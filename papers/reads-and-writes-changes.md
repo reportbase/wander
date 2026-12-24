@@ -729,3 +729,7 @@ handed", tagged; "The coarse end can be J's" says that point or band is open. Cl
 handed and found"). §4, "What makes a K found and not handed", says that the rule did no better than a sorter without
 it, that staying does not show a K is handed, and that a count can be drawn by chance. Claim C4.19 and the state page
 with it, one reference.*
+
+*24 December 2026: R1811 names a third kind, a count drawn by chance, and says that staying does not show a K is
+handed (Tom: "yes, add the third kind to the ruling"). §4, "What makes a K found and not handed", and claim C4.19 with
+it.*
