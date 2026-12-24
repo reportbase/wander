@@ -181,6 +181,14 @@ next act, at K = 2 inside each slot the handover's bit, so the next bit is also 
 where the cycle reads the thing again. The browse of `browse-cycle.html` is of that kind, the stream read again each act
 about the kept middle (§5), so its J does not build.
 
+**A cycle finding its own K** (Tom: "back to the cycle"; "plan the cycle finding its own K"; `plans/cfk-plan.md`,
+`runs/cfk/cfk.py`, five predictions committed first, all held). Counting its own misses by the leftover read one bit
+finer and moving its K by a staircase, the cycle found the parts' K at 1.16 to 1.26 √m times the whole's at a fifth
+missed and 2.31 to 2.48 at a tenth (slope in m 0.48 to 0.51), and with the parts' K fixed at 64 the whole's K at 0.94 to
+0.96 of 64 / (1.16 √m): K flows up, found by the cycle. The √m is the composition's; the constant the criterion's, about
+0.23 over the miss rate, set by the staircase's steps. So the finer read a write is told against can be the cycle's own
+next act, and with it the cycle finds the K its writes need; what it cannot find is the criterion.
+
 ## If ruled
 
 §4 beside "J in an aggregate" and "J and the count of facings"; the scratch run saved as a check in

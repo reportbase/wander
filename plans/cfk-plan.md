@@ -53,3 +53,26 @@ F1 or F2 killed: the cycle does not find the held rule's K from its own count. F
 0.23 over the miss rate (the linear law fails). F4 killed: K does not flow up when the whole's K is the one found.
 
 ## Runs
+
+### Run 1 (24 Dec 2026)
+
+`python3 -I runs/cfk/cfk.py | diff - runs/cfk/run1.txt` (a few seconds). All five held.
+
+- **F1 held.** At a fifth the K found over √m · Kw was 1.245, 1.200, 1.216, 1.234 at Kw = 8 and 1.263, 1.230, 1.205,
+  1.163 at Kw = 16 (m = 4, 16, 64, 256), within 9% of 1.16, every one above it.
+- **F2 held.** The slope of log K against log m: 0.499 and 0.481 at a fifth, 0.510 and 0.491 at a tenth.
+- **F3 held.** At a tenth the constant was 2.305 to 2.479, within 8% of 2.3: halving the miss rate doubled it, the √m
+  unchanged.
+- **F4 held.** The parts' K fixed at 64, the whole's K found was 26.1, 13.2, 6.5 for m = 4, 16, 64, against 27.6, 13.8,
+  6.9: 0.94 to 0.96 of 64 / (1.16 √m).
+- **F5 held.** The cycle's own count agreed with the true slot in all 380,000 acts.
+
+**What it shows.** A cycle that reads the thing again one bit finer finds the K its writes need from its own count, with
+nothing outside comparing: the parts' K about 1.2 √m times the whole's at a fifth missed, about 2.4 √m at a tenth, and,
+with the parts' K fixed, the whole's K at about Kp / (1.2 √m), K flowing up. The √m is the composition's (R1804) and
+comes out of every setting; the constant is the criterion's, set by the staircase's steps, going as about 0.23 over the
+miss rate. The found constants run 4% to 9% above the linear law's 1.15 and 2.3, as a staircase settling on the K it
+uses rather than the K that gives the rate exactly would (not checked). Classical as a method (Levitt 1971; Robbins and
+Monro 1951); what is the series' is the count: the cycle's own next read is the comparer, so a cycle needs no comparer
+outside it to find its K, but it needs a criterion, and the criterion is still chosen.
+
