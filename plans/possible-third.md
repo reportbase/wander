@@ -68,8 +68,8 @@ result too, for a pair a third could join.
 - **It is the ball's turns said without the word**, as R1741 says of its first condition. What is new against R1741 is
   that its second condition, mixture in a small form, is not put in: "what lies across is itself a read" stands there,
   which is R1739's.
-- **It needs a third to be possible, though no read holds one** (R1817). A pair that no third could join does not get
-  the rule this way, and has only the first page's.
+- **It needs a third to be possible, though no read holds one** (R1817). A pair that no third could join lacks mixture
+  or the change of names (`plans/swing-third.md`).
 - **A share is what crossings name.** Shares had some other way, as lots, can carry another name, s^k, one stage under
   other names (R1741).
 - The stage's being continuous is put in on both roads.
@@ -87,7 +87,12 @@ Tom, of the wording offered: "yes, record the ruling and put it on the first pag
 
 > No place is preferred, as home or as what lies across from it, and what lies across is itself a relation space,
 > which takes a third to be possible. From these, mixture comes out, and the change of names, and the Cauchy. A finite
-> K is still put in. For a pair that no third could join, mixture and the change of names stay put in.
+> K is still put in. Said of a pair alone, mixture and the change of names come to the same premise, since a pair that
+> has both leaves room for a third. A pair that no third could join lacks one of them, as a swing does whose pull is
+> not in proportion to its height, and that is how the thing moves and not how it is read.
 
-The first page now has (1) a third is possible, (2) no place is preferred, (3) a finite number K of places. Mixture
-and the change of names stand beside them as the road for a pair that no third could join.
+(The last two sentences since later the same day, `plans/swing-third.md`; first "For a pair that no third could join,
+mixture and the change of names stay put in.")
+
+The first page now has (1) a third is possible, (2) no place is preferred, (3) a finite number K of places, and a line
+saying that for a pair alone the first comes to the same as mixture with the change of names.

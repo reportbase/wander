@@ -68,7 +68,7 @@ Named wherever a chain is stated; never "from nothing" (R1716).
 | Premise | Ruling | Where |
 | --- | --- | --- |
 | A finite capacity, K places, no size and no N; K a whole number of 2 or more | R1702, R1703, R1796, R1803 | §3, §4 |
-| The linear rule: comes out for three members from two conditions; for a pair rests on the pair being the same with or without a third, so it needs a third to be possible though no read holds one. Comes out, with the change of names, where no place is preferred and what lies across is itself a relation space; still put in for a pair no third could join | R1741, R1742, R1817, R1819 | §2 |
+| The linear rule: comes out for three members from two conditions; for a pair rests on the pair being the same with or without a third, so it needs a third to be possible though no read holds one. Comes out, with the change of names, where no place is preferred and what lies across is itself a relation space; said of a pair alone the two come to the same premise | R1741, R1742, R1817, R1819 | §2 |
 | No place is preferred, as home or across (R1819); among the names, neither a nor b has a size and neither is preferred, which sets the thumb at 1, partly true by definition; it does not rest on facings | R1739, R1761, R1817 | §2 |
 | The weight, the even turn's; follows from no place preferred and a third possible, or for a pair from the linear rule, the join and a peak or a change of names, and is still a premise as far as data go | R1686, R1695, R1751, R1819 | §2, §3 |
 | A record keeps its order; the laws are the same at all times and places | R1786, R1788 | §6, Part II §11 |
@@ -132,10 +132,6 @@ Held, not ruled:
    log₂ K bits. *The thumb*: a point ("the nexus is the thumb", R1677), the gap between two pivots, and the read's unit
    (R1757). *Relation, member, party*: "relation" is one side and also how the two sides stand; and "record" is what
    the world keeps (R1607) and also a set of reads kept (R1807, R1817).
-4b. Offered, not ruled: R1819's last sentence, that for a pair no third could join mixture and the change of names
-   stay put in. No pair is of that kind, since one with both leaves room for a third (§2 "Which pairs a third could
-   join", C2.20; `plans/swing-third.md`, which has the wording). If it is ruled, the first page's paragraph on such a
-   pair becomes a line, and C0.4 with it.
 
 ## Open questions
 
