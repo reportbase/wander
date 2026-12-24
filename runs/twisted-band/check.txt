@@ -1,0 +1,43 @@
+1. The three reads from one home, a = (1, 0, 0). d is the read's direction
+   closed: law 1/(t**2 + 1), places up to t = oo, two moves compose as (-s - t)/(s*t - 1), law unchanged: True, weight from home to the end: pi/2
+   edge  : law 1, places up to t = oo, two moves compose as s + t, law unchanged: True, weight from home to the end: oo
+   open  : law 1/(1 - t**2), places up to t = 1, two moves compose as (s + t)/(s*t + 1), law unchanged: True, weight from home to the end: oo
+   closed: K = 4 edges ['0.41421', '1.0000', '2.4142'] : the Cauchy's, at every K, as on the ball
+   going on by the same step from home, n times (step 1/2):
+      closed: 1/2, 4/3, 11/2, -24/7, -41/38, -44/117, 29/278
+      edge  : 1/2, 1, 3/2, 2, 5/2, 3, 7/2
+      open  : 1/2, 4/5, 13/14, 40/41, 121/122, 364/365, 1093/1094
+   the closed one passes the place across and comes round; the edge one goes on without end; the open one nears 1 and never comes to it
+
+2. Which of a home's reads are which. Directions d = b + k c have d.d = 1 - k^2
+   closed for |k| < 1, one read each at k = 1 and -1, open for |k| > 1.
+   a move that keeps home takes the closed read k = 0 to k = ['3/5', '15/17', '63/65', '255/257', '1023/1025'] : never past 1
+   weight over the closed reads, dk/(1 - k^2): oo each way: no K holds them together either
+
+3. What lies across from a: the places with a = 0. They are (0, 1, k), |k| < 1: one open read, and no more
+   three members each across from each other have the form [1, 0, 0, 0, 1, 0, 0, 0, 1] , which is the ball's: none on the band
+
+4. Three members alike, overlap g each two (alpha = 2g). Which surface, by the signs of 1 - g, 1 - g, 1 + 2g
+   det = (g - 1)**2*(2*g + 1)
+   alpha = 6    : saddle               reads between members open
+   alpha = 2    : flat                 reads between members open
+   alpha = 1    : ball                 reads between members closed
+   alpha = 0    : ball                 reads between members closed
+   alpha = -1/2 : ball                 reads between members closed
+   alpha = -1   : one read, no third   reads between members closed
+   alpha = -3/2 : band                 reads between members closed
+   alpha = -7/4 : band                 reads between members closed
+   alpha = -2   : band                 reads between members edge
+   alpha = -4   : band                 reads between members open
+
+5. An example, alpha = -7/4, K = 2: everything but the place across holds, and the law is not the Cauchy
+   step about the read of a and b keeps the form: True ; a to the middle to b: True
+   the middle place is on the band: 1 ; b goes on to [-1, -7/4, 0] = alpha b - a, not a
+   the renaming a, b, c to b, c, a keeps the form: True
+   that read closes: its own form 15/64 > 0; the read's pole has form -4/45 < 0: inside the edge, not a place
+
+6. Two closed reads in turn. A half round about one, then about the other, stretches a read, whatever K is
+   band: 990 pairs of closed reads, trace above 3 (a stretch) in 990, least 3.2667
+   ball: the same 990 pairs, trace above 3 in 0, greatest 2.8851
+   both reads out of a (k = 0 and 1/2): a to [1, 0, 0] ; b to [0, 5/3, 4/3] and on, toward the edge
+   b's c over b: [0.80000000, 0.97560976, 0.99726027, 0.99969521]
