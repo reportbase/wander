@@ -1,3 +1,7 @@
+*R1818 recorded (24 Dec 2026, Tom, of the wording offered: "yes, record the ruling").* For a fine read the least that
+can be missed is J = π²/(12K²), and the Cauchy is the law that has it, alone but for a thumb and a power; a property
+of the stage, never a reason for it. *Reads and Writes* §3, C3.13, the state page, `plans/between-laws.md`.
+
 *R1817 recorded (24 Dec 2026, Tom: "seems to me facing is just book keeping of the write", then "yes, record the ruling
 and reword the paper").* A facing is bookkeeping, kept in the record and never in a read; the thumb is 1 because a and b
 have no size and neither is preferred. *Reads and Writes* §1 and §2, C2.2, C2.12, C2.17, the state page, the essays'
@@ -72,7 +76,7 @@ C4.18.
 
 *`plans/between-laws.md` (24 Dec 2026, Tom: "yes, explore those laws").* The laws 1/(1 + αs + s²) from the Cauchy (α =
 0) to two buckets (α = 2): α is twice how far a and b are the same stuff; a third member leaves only 0 and 2; and of
-every smooth law a fine read misses least of the Cauchy, K²J at least π²/12. A wording is offered and not ruled.
+every smooth law a fine read misses least of the Cauchy, K²J at least π²/12. Since ruled (R1818).
 Check: `runs/between-laws/check.py`, its output beside it.
 
 *`plans/one-page-model.md` (24 Dec 2026, Tom: "yes, write the one page model").* The whole model on one page, since

@@ -15,7 +15,7 @@ is used is in `papers/reads-and-writes-state.md`; the claims, by kind and check,
 | 155–156 | **Part I. Relation space** | 0 | 0 |
 | 157–291 | 1. Relation a and relation b | 15 | 39 |
 | 292–673 | 2. The weight on a relation space | 30 | 44 |
-| 674–916 | 3. The read | 20 | 47 |
+| 674–916 | 3. The read | 20 | 48 |
 | 917–1275 | 4. Things are writes | 28 | 44 |
 | 1276–1725 | 5. The cycle | 36 | 62 |
 | 1726–1855 | 5a. A mechanism | 10 | 18 |
@@ -142,7 +142,7 @@ Each bold head, and each italic head under it, with what it cites and, in bracke
 - 815: Where the slots fall — R1629
 - 820: Equal slots carry the most — R1644 — [C3.7]
 - 828: What K slots hold of the whole — `plans/information-theory.md` — [C3.8]
-- 836: A fine read misses least at the Cauchy — R1698, R1806, R1810 — `plans/between-laws.md` — [C3.13]
+- 836: A fine read misses least at the Cauchy — R1698, R1806, R1810, R1818 — `plans/between-laws.md` — [C3.13]
 - 847: Calibrated against the map — R1659, R1700 — `plans/calibrated-capacity.md` — [C3.9]
 - 901: A look and the turn — R1704, R1813 — [C3.10]
 
@@ -841,6 +841,7 @@ read again.
 - R1815: 198 (1, Laid straight)
 - R1816: 129 (Opening, What is claimed); 4256 (16, What counts); 4263 (16, Numbers and the groundwork)
 - R1817: 101 (Opening, In the paper's words); 206 (1, What it is not); 299 (2, One relation); 328 (2, Its thumb is 1); 525 (2, And so for a pair); 660 (2, What is put in, what is not known, and what is o); 2461 (7, The orientation gives home); 4429 (Closing, Open questions)
+- R1818: 836 (3, A fine read misses least at the Cauchy)
 
 ## Runs the paper cites
 

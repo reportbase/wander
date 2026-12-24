@@ -10602,6 +10602,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   comparer's criterion; the √n is not. Checked in `runs/facings-write/aggregate.py`: 3.4 and 8.25 times finer for a
   fifth and a tenth missed, levelling off from 2 to 128 facings across; K telling the count growing as (n − 1)^0.52 to
   0.54, n·J level. Classical pieces, the assembly not searched. Refines R1807, R1804, R1659. No new number (R1698).
+- **R1818** (24 Dec 2026; Tom, of the wording offered: "yes, record the ruling"). **A read of K equal places misses
+  something of every law. For a fine read the least that can be missed is J = π²/(12K²), and the Cauchy is the law
+  that has it, alone but for a thumb and a power. This is a property of the stage, and nothing tests it or brings it
+  about.** Worked out from "yes, explore those laws" (`plans/between-laws.md`). J is R1804's, the share missed of
+  what the whole holds about where the nexus sits. For equal-weight places on any smooth law K²J tends to
+  (1/12)∫h″²/∫h′², h the density per unit of ln s at the place with a share x of the weight below it, which is never
+  below π²/12 and is that only for h = c sin πx, that is s = t·tan(πx/2)^k. The thumb t is 1 where neither a nor b
+  is preferred, and the power k is the one R1741 leaves over. Two buckets have 1 in place of 0.822. It asks nothing
+  of mixture or of a ring. Limits: a fine read only (at K = 2 and 4 other laws of the family miss less), places of
+  equal weight, a smooth law, and J taken as this information. Never to be offered as the reason for the Cauchy:
+  geometry makes no test (R1810), and whether anything in the world is worn down to what misses least is physics'
+  and not shown. The inequality is classical; that it singles out this law was not found in three searches, so it is
+  new as a small result on a thin search (R1806). Refines R1804, R1700, R1810. No new number (R1698).
 - **R1817** (24 Dec 2026; Tom: "seems to me facing is just book keeping of the write"; of the wording offered, "yes,
   record the ruling and reword the paper"). **A facing is bookkeeping. A read has home and what lies across, and nothing
   else. How many facings there are, how they are packaged and what they total are kept in the record, never in a read.
@@ -13958,6 +13971,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   buckets with α twice the overlap of a and b. A third member leaves only α = 0 and 2. Of every smooth law a fine
   read misses least of the Cauchy, K²J at least π²/12 (`plans/between-laws.md`, `runs/between-laws/check.py`); not
   found in three searches. A wording is offered, not ruled. No new number (R1698).
+- **R1818 recorded** (24 Dec 2026; Tom: "yes, record the ruling"): *Reads and Writes* §3 "A fine read misses least
+  at the Cauchy"; claim C3.13; the state page's item 4a, which keeps the third-member offer;
+  `plans/between-laws.md`; CLAUDE.md, `docs/files.md`, the changes file.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
