@@ -717,3 +717,7 @@ that depends on the past, where it said each finds its own. Claim C4.18 with it.
 *24 December 2026: what makes a K found (Tom: "yes, work on what makes a system find its K"). §4 gains "What makes a K
 found and not handed" and "The coarse end can be J's", after "Whether K is too small is physics' to say". Claims C4.19
 and C4.20, two references. A reading and a synthetic run; no ruling.*
+
+*24 December 2026: the reading of a found K tried on two more systems (Tom: "yes, test it on a sixth system"). §4,
+"What makes a K found and not handed", gains a flame in waves and the water jump's polygon; "The coarse end can be
+J's" now says that point or band is not told beforehand. Claims C4.19 and C4.20 with it, three references. No ruling.*

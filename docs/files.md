@@ -19,6 +19,10 @@ their own K: five looked at, two do, one of them within a band. `count.py` (unde
 the finest K a sheet of magnets holds against heat and the count of a crystal's faces. *Reads and Writes* §4, claim
 C4.18.
 
+*`plans/sixth-system.md` (24 Dec 2026, Tom: "yes, test it on a sixth system").* TEK's reading of a found K tried on
+two systems sorted before the search, a flame in waves round a burner and the polygon of a water jump: none of ten
+predictions failed, four not told, and the point-or-band part found weak. *Reads and Writes* §4, C4.19.
+
 *`plans/tek-plan.md` and `runs/tek/` (24 Dec 2026, Tom: "yes, work on what makes a system find its K").* TEK, a K with
 two ways to fail, too coarse by J and too fine by jitter, on synthetic parts: `predict.py` (under a second) and
 `tek.py` (15 s, four processes), run as `python3 -I`. Four of four held. *Reads and Writes* §4, claims C4.19 and

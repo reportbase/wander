@@ -1039,7 +1039,12 @@ close, so it moves when the amounts do. And finding takes something against K on
 fine K may be and leaves every coarser K as it was: a limit, which is all the sheet of magnets has. The other side is
 a push toward finer that never stops, as in the closed mechanism (§5a) and in a cooling crystal, which shows every
 face heat allows, or it is a failure at the coarse end, as in the ring of fluid, where waves too long give way as
-waves too short do.
+waves too short do. Two more rings were sorted by this before their counts were looked up, both as found
+(`plans/sixth-system.md`). A flame round a burner's rim breaks into one, two or several waves (Nie and Wang 2026): one
+wave can use only so much gas, so when more comes it splits, and each wave needs a least flow to live, so K is what
+the supply is to one wave's use. The round jump of water falling on a plate becomes a polygon of 1 to 13 corners
+(Martens and others 2012). In both the count moves with the amounts, and keeps its past within a band. Of ten
+predictions none failed and four were not told; no handed system was among them.
 
 *The coarse end can be J's.* A thing of m parts holds as a whole only if its parts are read finely enough (below, "J
 in an aggregate"), so J presses the parts' K from below while the jitter presses it from above. How large J is, is
@@ -1048,12 +1053,15 @@ ring and the whole read in Kw slots, the two failures are equally common at K = 
 over the root of the jitter, where a push and one end give one over the jitter (`runs/tek/tek.py`; four predictions
 written first, all held). Point or band is then whether a K that holds is left alone. Where K moves at every failure
 it rests at that one point and forgets its past. Where it moves only when failures pass a fifth, every K between the
-ends stays as it is, a band; and a jitter raised threefold and let down again leaves K at 26 where it had been 60. The
-ends meet as m grows, and past that no K holds, so a jitter gives an aggregate a largest size, 92 parts in the case
-run and a quarter of that at twice the jitter; the fifth is put in, and with it the 92. The band is known in patterns
-(Eckhaus 1965), and so is its closing to one point where one end of the pattern is let fade out (Kramer and others
-1982). The streams here are made by us and are no evidence about the world; the reading is not ruled, the assembly not
-searched, and there is no new number (R1698).
+ends stays as it is, a band. How much a thing is shaken does not say which it will be: a strongly turbulent flow
+between turning cylinders keeps 6 rolls or 8 at one setting, by its past (Huisman and others 2014). What counts is
+whether the shaking is enough to change the count, and the reading has no way yet to say so beforehand. In the case
+run a jitter raised threefold and let down again leaves K at 26 where it had been 60. The ends meet as m grows, and
+past that no K holds, so a jitter gives an aggregate a largest size, 92 parts in the case run and a quarter of that at
+twice the jitter; the fifth is put in, and with it the 92. The band is known in patterns (Eckhaus 1965), and so is its
+closing to one point where one end of the pattern is let fade out (Kramer and others 1982). The streams here are made
+by us and are no evidence about the world; the reading is not ruled, the assembly not searched, and there is no new
+number (R1698).
 
 *Two distortions.* A toolbar over an array of N does what the read does, very differently (`two-toolbars.html`). There K
 is the bar's width over a button's, each item stands at its own turn, exact, and what lies past the bar's ends is not
@@ -4355,6 +4363,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Letac, G. (1977). Which functions preserve Cauchy laws? *Proceedings of the American Mathematical Society* 67(2),
   277–286.
 - Lindstrom, P. (2019). Universal coding of the reals using bisection. *CoNGA '19*, ACM.
+- Martens, E. A., Watanabe, S. and Bohr, T. (2012). Model for polygonal hydraulic jumps. *Physical Review E* 85,
+  036316. (Opened as arXiv 1111.4599.)
 - McCullagh, P. (1996). Möbius transformation and Cauchy parameter estimation. *Annals of Statistics* 24(2), 787–808.
 - Morse, M., and Hedlund, G. A. (1940). Symbolic dynamics II: Sturmian trajectories. *American Journal of Mathematics*
   62, 1–42.
@@ -4503,6 +4513,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Hopf, H. (1935). Über die Drehung der Tangenten und Sehnen ebener Kurven. *Compositio Mathematica* 2, 50–62. (From
   memory, unchecked.)
 - Hölder, O. (1889). Ueber einen Mittelwerthssatz. *Göttinger Nachrichten*, 38–47.
+- Huisman, S. G., van der Veen, R. C. A., Sun, C. and Lohse, D. (2014). Multiple states in highly turbulent
+  Taylor–Couette flow. *Nature Communications* 5, 3820. (Opened as arXiv 1604.04410.)
 - Hurwitz, A. (1896). Über die Zahlentheorie der Quaternionen. *Nachrichten von der Gesellschaft der
   Wissenschaften zu Göttingen, Math.-phys. Klasse*, 313–340. (Not opened.)
 - Hurwitz, A. (1898). Über die Composition der quadratischen Formen von beliebig vielen Variablen. *Nachrichten
@@ -4565,6 +4577,8 @@ order, the map from the records and the checklist of what must survive are in `p
   Mechanics and Dynamical Astronomy* 74, 287–295.
 - Neumann, C. (1870). *Ueber die Principien der Galilei-Newton'schen Theorie.* Teubner, Leipzig.
 - Newton, I. (1687). *Philosophiæ Naturalis Principia Mathematica.* London.
+- Nie, X. and Wang, S. (2026). Edge-stabilized rotating flames in a circular Hele-Shaw cell. arXiv 2603.22116; and
+  Cavity-stabilized rotating flames in a circular Hele-Shaw burner. arXiv 2604.08035.
 - Niederer, U. (1972). The maximal kinematical invariance group of the free Schrödinger equation. *Helvetica Physica
   Acta* 45, 802–810.
 - Niven, I. (1956). *Irrational Numbers.* Carus Mathematical Monographs 11. Mathematical Association of America.
