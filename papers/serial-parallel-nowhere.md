@@ -13563,6 +13563,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   is put in beside the two relations (R1716, R1719, R1761); the passages of R1791 to R1794, R1797 and R1798 moved
   from §5 to §6a, their claims now C6a.17 to C6a.22. The four items left the state page. No ruling, no claim
   changed.
+- **SCM run 1** (24 Dec 2026; Tom: "what is interesting to me is that with k and j dynamically optimized by physics,
+  there is no free parameter, it's a closed mechanism, with clean separation of tools. just pass in streams of
+  unknown sizes and it calibrates itself."; "yes, write up the run"). `plans/scm-plan.md`, `runs/scm/`; *Reads and
+  Writes* §5a. Four synthetic streams, sizes over 24 powers of ten: the thumb where a and b are level, c and d read
+  in it in K slots, K one more after a write that holds on being read again and one fewer after a miss. Sizes drop
+  out exactly; K rests at about 1.08 over the jitter near the nexus, from any start; J comes with K. All eight
+  predictions held. The one thing left to choose is how a hold is weighed against a miss: counted the same, no
+  number is put in and half the writes miss; a miss counted nine times takes K to a fifth. K is balanced, not best
+  by bits (0.22 short). With K also setting the thumb's step, 101 of 200 sets ran far past. No evidence about the
+  world, no ruling, no new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

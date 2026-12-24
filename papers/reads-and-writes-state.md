@@ -111,16 +111,18 @@ Held, not ruled:
    (`plans/written-levels.md`, `nested-levels.html`).
 7. Whether to rewrite the prose itself in a terser form for an AI reader is Tom's; the change that addressed the paper
     to an AI reader kept the prose, and the claims page now covers every part.
+8. §5a, "What is left to choose": whether a hold and a miss count the same. If they do, the mechanism has no number
+   left to set, and R1809's criterion for the whole is not chosen but half (SCM, `plans/scm-plan.md`).
 
 From the Parts II and III read-through (23 Dec 2026):
-8. §8, "A is a zoom", says "the thumb places the read", where R1757 has the read counted in the thumb and never
+9. §8, "A is a zoom", says "the thumb places the read", where R1757 has the read counted in the thumb and never
     standing about it, and the orientation giving where.
-9. §16, "What counts", quotes Tom's "The stretch goal is new results, and that now seems more and more likely", which
+10. §16, "What counts", quotes Tom's "The stretch goal is new results, and that now seems more and more likely", which
     stands against R1698 and R1802; whether to keep it as dated history or say so beside it.
-10. §15, "The hypothesis's neighbours", is "cited from memory, to be checked"; and two "not found" give no depth ("The
+11. §15, "The hypothesis's neighbours", is "cited from memory, to be checked"; and two "not found" give no depth ("The
     π-free core, exact" in §16, the Closing's "Searched for").
-11. R1233 is cited in §12 ("Find the z") and by `plans/gmf-plan.md`, but SPN has no entry for it.
-12. §9's worked example rests on `runs/two/two_thumbs.py`, which has no saved output, so `checks.sh` does not cover it.
+12. R1233 is cited in §12 ("Find the z") and by `plans/gmf-plan.md`, but SPN has no entry for it.
+13. §9's worked example rests on `runs/two/two_thumbs.py`, which has no saved output, so `checks.sh` does not cover it.
 
 ## Open questions
 

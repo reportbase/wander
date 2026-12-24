@@ -1,3 +1,8 @@
+*`plans/scm-plan.md` and `runs/scm/` (24 Dec 2026, Tom: "just pass in streams of unknown sizes and it calibrates
+itself."; "yes, write up the run").* SCM, the mechanism closed on synthetic streams: `predict.py` (what was worked out
+first, 23 s) and `scm.py` (17 s), run as `python3 -I`. Eight of eight held; the weighing of a hold against a miss is
+what is left to choose. *Reads and Writes* §5a, claims C5a.8 and C5a.9.
+
 *Four fixes in Part I (24 Dec 2026, Tom: "yes, make the four fixes").* `papers/reads-and-writes.md`: the thumb the
 read's unit (§3, §7), the slots the read's (§3), what is put in named (§1), and the passages on three parties and more
 moved from §5 to §6a. State page items removed and the rest renumbered; claims C5.13 to C5.18 now C6a.17 to C6a.22;
