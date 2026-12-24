@@ -749,6 +749,16 @@ opens with the ruling and is tagged. Claim C4.21 and the state page with it.*
 "Point and band are one thing", gains a passage: held in large thin rings, and small ones close another way. Claim
 C4.22, the state page, five references. One of four predictions killed.*
 
+*24 December 2026: R1812 gains a sentence, that a band whose ends stand less than one count apart is a point at any
+wait (of the sentence offered, Tom: "yes"). §4, "Point and band are one thing", claim C4.21 and the state page with
+it.*
+
+*24 December 2026: §4 reread as one piece (Tom: "yes, reread section 4"). J, the two distortions, J in an aggregate
+and J and the count of facings now stand together, before where a thing's K comes from. The three passages on K's
+routes said the same thing twice and are trimmed, "no new number" is said once for the second half, and the turning
+cylinders are told once. Put right: that a superconducting ring's count is times round and not a K (claim C4.22 with
+it), and that handed and found differ in what K is. No ruling changed.*
+
 *24 December 2026: the references not opened, opened where they could be (Tom: "yes, open and check the 33 references";
 `plans/references-check.md`). Put right: Cacoullos 2014 had the wrong title; the space of ratios alone is Barbour 2003
 and not Barbour and Bertotti 1982 (§6); Hermite 1848 is "Note de M. Hermite"; Dickson 1923 counts three systems of whole

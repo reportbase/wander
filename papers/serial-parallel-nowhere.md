@@ -10605,12 +10605,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1812** (24 Dec 2026; Tom: "yes, work on point or band"; of the wording offered, "yes, record the ruling"). The
   wording: point and band are one thing; a found K moves when enough failures come together, so it is a band to a
   wait too short for that and a point to a longer one; how many must come together, and how likely each is, are the
-  thing's. Closes the part R1811 left open. What is left of a band turns on ln T over nD₀, T the wait in blocks, n
-  the acts taken together for a move, D₀ the rarity of a move where both failures are equally common. Rests on parts
-  made by us (`runs/pob/`, five predictions written first, all held), no evidence about the world. Put in: that K
-  moves only when a share of a block fails, and independent failures. Not shown: that the turning cylinders' rolls
-  are kept so. The law is classical (Cramér 1938; Chernoff 1952; Néel 1949 for magnet grains); the reading not
-  searched. Refines R1811, R1810. No new number (R1698).
+  thing's. Added the same day after the rings (SCR; of the sentence offered, Tom: "yes"): a band whose ends stand
+  less than one count apart is a point at any wait. Seen in small superconducting rings, where the wait takes little
+  off; in large thin ones the wait closes the band (`plans/scr-plan.md`). Closes the part R1811 left open. What is
+  left of a band turns on ln T over nD₀, T the wait in blocks, n the acts taken together for a move, D₀ the rarity
+  of a move where both failures are equally common. Rests on parts made by us (`runs/pob/`, five predictions written
+  first, all held), no evidence about the world. Put in: that K moves only when a share of a block fails, and
+  independent failures. Not shown: that the turning cylinders' rolls are kept so. The law is classical (Cramér 1938;
+  Chernoff 1952; Néel 1949 for magnet grains); the reading not searched. Refines R1811, R1810. No new number
+  (R1698).
 - **R1811** (24 Dec 2026; Tom: "yes, work on what makes a system find its K"; "yes, test it on a sixth system"; of
   the wording offered, "yes, record the ruling"). The wording: a K is handed where it is a whole number already in
   the law, and found where it is what one amount is to another, with something against it on both sides; whether a
@@ -13358,6 +13361,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **CFK run 7, the J flowing down over a third level: all four held** (24 Dec 2026; Tom: "plan the third level";
+  predictions committed first, fd2b440): parts at K₁, each written level's criterion the J of the level above, the
+  whole's its own; determined from either start; every level's K within 3% of the laws compounded (K₄ 3.55, 4.61, 5.94
+  against 3.49, 4.54, 5.87 at K₁ = 2¹⁶, 2²⁰, 2²⁴); the whole's K the eleventh root of the parts' (slope 0.0926 against
+  0.0937); each level held at its criterion (0.999 to 1.019); settling from below slow, worked first; noted in
+  `plans/written-levels.md`; held, not ruled.
 - **CFK run 6, what picks the point: four held, W1 killed** (24 Dec 2026; Tom: "plan what picks the point"; predictions
   committed first, d59523f): closed as handed, the nest keeps log₂ q₂ + 0.4 log₂ K₃ act by act, set by the start and the
   step ratio, and rests where that line meets the ridge (8, 16, 24, 32 met within 4%; the same start with the step
@@ -13750,6 +13759,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   6); P3 and P4 not told. The wait closes the band in three large thin rings, ends still 1.4 to 3.2 turns off. In
   small rings the ends themselves come within one count, a point at any wait, which R1812 does not say; whether to
   add it is left to Tom. Known physics; no ruling, no new number (R1698).
+- **R1812 added to** (24 Dec 2026; Tom: "yes", to the sentence offered): a band whose ends stand less than one count
+  apart is a point at any wait. *Reads and Writes* §4, claim C4.21, the state page, CLAUDE.md, `docs/files.md`, the
+  plan, the changes file.
+- **§4 reread** (24 Dec 2026; Tom: "yes, reread section 4"): no ruling changed. J's four passages now stand together
+  before where a thing's K comes from; what repeated is trimmed. Put right: the superconducting rings' count (SCR)
+  is times round, q, and not a K (`plans/own-k.md`), so SCR tries how a found count gives way and shows nothing of a
+  K; handed and found are told by what K is, not by whether it moved (R1811).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

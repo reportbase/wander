@@ -366,6 +366,12 @@ whole's own J down as the middles' criterion leaves nothing to pick: determined 
 fifth root of the parts' (within 3%). So the closure with no number and no start in it is each level taking the J of the
 level above as its criterion. A count fixes one number. Held, not ruled.
 
+**The J flowing down over three levels** (Tom: "plan the third level"; `plans/cfk-plan.md` run 7, `runs/cfk/cfk7.py`,
+four predictions committed first, all held). Each level taking the J of the level above as its criterion, a nest of
+three written levels is determined from either start, every level's K within 3% of the laws compounded and every level
+held at the J of the level above (0.999 to 1.019); the whole's K the eleventh root of the parts' (slope 0.0926 against
+0.0937), as two levels gave the fifth. A premise with no number in it; held, not ruled.
+
 ## If ruled
 
 §4 beside "J in an aggregate" and "J and the count of facings"; the scratch run saved as a check in
