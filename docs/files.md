@@ -65,7 +65,7 @@ pivot's steady depth, more than depth alone gives. Script `rtm3.py` (the zip opt
 diff. Run 4 (Tom: "yes"; predictions 5dcaeee): the error ratio split exactly into four factors; the moved paint's depth
 swings more and spends long spells shallow, held; the swings carrying at least half the excess over depth, killed at σ =
 10⁻² (0.4963), the rest where the stream sits in its coarse slots; the wind's swings smaller, held. Script `rtm4.py`
-(the zip optional), output `run4.txt`.
+(the zip optional), output `run4.txt`, reproduced by diff.
 
 *R1822 recorded (24 Dec 2026, Tom, of the wording offered: "yes, record the thumb ruling").* The thumb is the gap
 between the pivot and the picked point, and the read's unit; laid from home, it ends at the nexus. It narrows R1677.
