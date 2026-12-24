@@ -1044,7 +1044,13 @@ waves too short do. Two more rings were sorted by this before their counts were 
 wave can use only so much gas, so when more comes it splits, and each wave needs a least flow to live, so K is what
 the supply is to one wave's use. The round jump of water falling on a plate becomes a polygon of 1 to 13 corners
 (Martens and others 2012). In both the count moves with the amounts, and keeps its past within a band. Of ten
-predictions none failed and four were not told; no handed system was among them.
+predictions none failed and four were not told. Then twelve counts were picked by another hand, handed and found
+mixed, and sorted before the answers were opened (`plans/hof-plan.md`). All twelve did as sorted, but so they did for
+a sorter who was not told the rule, so the rule puts in order what physics already knows and has not been shown to
+foretell anything. Two things came of it. That a count stays does not show it is handed: it stays too when what was
+changed is not one of the two amounts. And a count can be neither. Gas cooled in a ring holds a whole number of turns
+of its phase, none, one or two, one way round or the other, and which it is falls by chance each time; how fast it
+cools sets only how large they run (Corman and others 2014).
 
 *The coarse end can be J's.* A thing of m parts holds as a whole only if its parts are read finely enough (below, "J
 in an aggregate"), so J presses the parts' K from below while the jitter presses it from above. How large J is, is
@@ -4441,6 +4447,9 @@ order, the map from the records and the checklist of what must survive are in `p
 - Conway, J. H. and Smith, D. A. (2003). *On Quaternions and Octonions.* Natick, MA: A K Peters. (Not opened; the
   count of seven orders from memory, confirmed by the check.)
 - Cover, T. M. and Thomas, J. A. (2006). *Elements of Information Theory*, 2nd ed. Wiley.
+- Corman, L., Chomaz, L., Bienaimé, T., Desbuquois, R., Weitenberg, C., Nascimbène, S., Dalibard, J. and Beugnon, J.
+  (2014). Quench-induced supercurrents in an annular Bose gas. *Physical Review Letters* 113, 135302. (Opened as arXiv
+  1406.4073; searched, not read whole.)
 - Cox, D. A. (1989). *Primes of the Form x² + ny²: Fermat, Class Field Theory, and Complex Multiplication.* New York:
   Wiley. (Not opened; cited for Euler's idoneal numbers and Gauss's law for x³ − 2.)
 - Coxeter, H. S. M. (1946). Integral Cayley numbers. *Duke Mathematical Journal* 13, 561–578. (Not opened.)

@@ -13672,6 +13672,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1811 recorded** (24 Dec 2026; Tom: "yes, record the ruling"): *Reads and Writes* §4 "What makes a K found and
   not handed" and "The coarse end can be J's"; claims C4.19 and C4.20; the state page (item 8, point or band open);
   CLAUDE.md, `docs/files.md`, the plans, the changes file.
+- **HOF, handed or found, sorted blind** (24 Dec 2026; Tom: "yes, test it on a mix of handed and found";
+  `plans/hof-plan.md`, `runs/hof/key.md`). Twelve counts picked by an agent not told of R1811, sorted from a neutral
+  account and committed (ccb8639) before the answers were opened. Stay or move right for all twelve (H1 held), the
+  two amounts for six of seven (H2 held), and H3, that two kinds are enough, killed: the turns of phase round a ring
+  of cooled gas are drawn by chance. A control not told of the rule also got twelve, so the rule describes and is
+  not shown to foretell. Staying does not show a K is handed. R1811 stands as worded; whether to add to it is left
+  for Tom. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

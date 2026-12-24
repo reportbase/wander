@@ -724,3 +724,8 @@ J's" now says that point or band is not told beforehand. Claims C4.19 and C4.20 
 
 *24 December 2026: R1811, a K handed or found (Tom: "yes, record the ruling"). §4, "What makes a K found and not
 handed", tagged; "The coarse end can be J's" says that point or band is open. Claims C4.19 and C4.20 with it.*
+
+*24 December 2026: R1811 tried blind on twelve counts, handed and found mixed (HOF; Tom: "yes, test it on a mix of
+handed and found"). §4, "What makes a K found and not handed", says that the rule did no better than a sorter without
+it, that staying does not show a K is handed, and that a count can be drawn by chance. Claim C4.19 and the state page
+with it, one reference.*

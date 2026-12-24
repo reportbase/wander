@@ -73,3 +73,53 @@ Three things to be held to, said now so that they cannot be found afterwards:
 - **4 may be neither.** Which whole number one ring gets is chance, and only its spread goes with the rate.
 
 H1 is scored on stay or move, H2 on 3, 4, 5, 7, 9, 10 and 11, H3 on all twelve.
+
+## What was found, 24 December 2026
+
+The sort was committed (ccb8639), then the control answered, then the answers were opened (`runs/hof/key.md`, as the
+agent wrote it). Claude opened four of the sources again, for 3, 4, 5 and 11, and searched them; they say what the key
+says. The rest is on the agent's word, and it saw 2 and 9 only as search results and 8 mostly in an encyclopedia.
+
+| | The count | What it did | The sort | The control |
+| --- | --- | --- | --- | --- |
+| 1 | 6 | stayed | right | right |
+| 2 | 6 | stayed | right | right |
+| 3 | 2 to 13 | moved, with the drop's size | right | right |
+| 4 | 0, 1 or 2, either way round | by chance; the average moved with the cooling | right, of the average | right, of the average |
+| 5 | about 16 down to 6 | moved, as one over the speed, in steps | right | right |
+| 6 | 13 | stayed | right | right |
+| 7 | 1 and up | moved, up and down differing | right | right |
+| 8 | 5 | stayed | right | right |
+| 9 | 1 to about 40 | moved, once past a stress | right | right |
+| 10 | 2 to 10 | moved, one for each 1,750 atoms | right | right |
+| 11 | about 60 to 0 | moved, up and down differing | right | right |
+| 12 | 4 | stayed, over a threefold doping | right | right |
+
+- **H1 held, and tells little.** Twelve of twelve on stay or move, eleven if 4 is given a kind of its own. But the
+control, never told of the rule, got the same twelve. As said beforehand: the rule describes, and does not help to
+foretell. The likely reason is that both sorters had read the physics.
+
+- **H2 held.** Six of seven. For the balloon the source names the stress and a crack that can run no faster, not the
+energy stored over what a crack uses.
+
+- **H3 was killed.** The phase round one ring of gas is a whole number because the ring closes. But which one is
+chance: the same cooling gives 0 one time and 1 the next, one way round or the other. The amounts set only how large
+they run. So a count can be handed, found, or drawn. Once drawn it lasts about as long as the gas.
+
+## What the rule should not be made to say
+
+- **Staying does not show a K is handed.** Saturn's six and the zinc ion's six stayed because what was changed was not
+one of the two amounts. Anyone sorting by whether the count moved would have called both handed. It has to be sorted
+by what the count is, and then the amounts named.
+
+- **Handed may be found one level down.** The six round a zinc ion is the ion's size to a water molecule's, settled
+once by what zinc is. Change the ion and it can change. So handed is said of a law at the level looked at.
+
+- **The law can offer several.** A crystal allows only certain whole numbers, and which one is taken may still turn on
+an amount. For 12 the source says the four is locked by the crystal and does not follow the carriers. The rule by
+itself did not say so; memory did.
+
+- **"Something against it on both sides" was not tested.** The answers show gains and losses for 7 and 11, and say
+little of it for the others.
+
+Known physics, read. No evidence for the stage, no new number (R1698).
