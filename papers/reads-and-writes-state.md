@@ -132,6 +132,10 @@ Held, not ruled:
    log₂ K bits. *The thumb*: a point ("the nexus is the thumb", R1677), the gap between two pivots, and the read's unit
    (R1757). *Relation, member, party*: "relation" is one side and also how the two sides stand; and "record" is what
    the world keeps (R1607) and also a set of reads kept (R1807, R1817).
+4b. Offered, not ruled: R1819's last sentence, that for a pair no third could join mixture and the change of names
+   stay put in. No pair is of that kind, since one with both leaves room for a third (§2 "Which pairs a third could
+   join", C2.20; `plans/swing-third.md`, which has the wording). If it is ruled, the first page's paragraph on such a
+   pair becomes a line, and C0.4 with it.
 
 ## Open questions
 

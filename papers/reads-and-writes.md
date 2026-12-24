@@ -85,8 +85,8 @@ are where to push.
 
 | Dropped or changed | What is left | Where, and how sure | Open |
 | --- | --- | --- | --- |
-| **No third possible** | A pair with mixture and the change of names put in by hand: the same ratio, turn and Cauchy. Without them, the rows below marked for such a pair. | §2, "And so for a pair", "One premise in place of two"; exact | Whether anything in the world is a pair that no third could join. |
-| **No mixture**, for a pair no third could join | Any increasing rule that keeps the exchange, with a density for each, the lemniscate's among them. With three members, the powers s^k alone, one stage under other names. | §2, "What the first premise comes out of"; exact, classical | Whether anything in the world composes by another rule. |
+| **No third possible** | A pair that lacks mixture or the change of names, since one with both leaves room for a third. A swing whose pull grows as the cube of its height lacks mixture alone. | §2, "Which pairs a third could join"; exact | R1819's last sentence, which has the two put in for such a pair; a wording is offered. |
+| **No mixture**, for a pair | Any increasing rule that keeps the exchange, with a density for each, the lemniscate's among them. With three members, the powers s^k alone, one stage under other names. | §2, "What the first premise comes out of"; exact, classical | Things that move by another rule: a swing whose pull is not in proportion does (§2, "Which pairs a third could join"). That is their play and not the read's. What else does is not looked for. |
 | **One name preferred** | A thumb of t: the nexus's edge moves to s = t, and swapping the names no longer keeps the law. The exact points are four, six or two, by t² (R1787). | §2, "Its thumb is 1"; §6a; exact | Nothing by itself: what moves a thumb is amounts, the paint's (§5a). |
 | **Some place preferred**, as home or across | Reads that differ with where home is. The names a and b can still be swapped, and a pair still has its nexus. | §2, "One premise in place of two"; a reading | Not worked: which laws are then left, and whether they name any place. |
 | **What lies across not a relation space**, or, for a pair alone, a ring closed by more than a renaming | 1/(1 + αs + s²), α above −2. Each has K like places and its median at the nexus. α = 2 is two buckets, flat on the chord; above 2 is a boost. | §2, "One premise in place of two"; §3, "A renaming in place of the peak"; exact | With three members alike, α is their reach ℓ apart: 2 cos ℓ on a stage bent like a ball, 2 on a flat one, 2 cosh ℓ on one bent like a saddle (§2, "One premise in place of two"). α is also twice how far a and b are the same stuff (§3, "What α is"). Open: what a thing between 0 and 2 would be. Between −2 and 2 it is the positive side of the ratio of two correlated normals, α = −2ρ (classical, from memory), so a paint can have it. |
@@ -104,9 +104,10 @@ are where to push.
 ## Opening
 
 Think of a swing. At the top it is all height and no rate; through the middle it is all rate and no height; in between
-it is some of each. Neither can be had without the other, since the rate is the rate at which that same height changes,
-and they are not two lots of one stuff. Every way the two can stand, from all height to all rate, is what this paper
-calls a relation space. How large the swing is does not enter.
+it is some of each. Neither can be had without the other, since the rate is the rate at which that same height
+changes, and they are not two lots of one stuff. Every way the two can stand, from all height to all rate, is what
+this paper calls a relation space. How large the swing is does not enter, where its pull grows in proportion to its
+height, as it nearly does in a small one (§2).
 
 **In the paper's words.** The first page says what is put in and what follows. Here are the words it leaves out. a and b
 are the two parts of the one relation a read has, home and what lies across. How many parties there are is kept in the
@@ -577,10 +578,27 @@ is 0, the quarter turn takes (a, b) to (−b, a), and the law is the Cauchy.
 One K is enough here, where a pair by itself needs any K or the cycle repeating: at K = 2 the nexuses are places of
 their own, and with a, b and c they leave no move but staying put. Two buckets fall out with nothing said of
 "different", since the reach from a to b is not the reach from a to the middle of b and c. What it costs is said
-plainly. A finite K is still put in, so the read rests on three things (the first page). The premise is stronger than
-the two it stands for: it gives them for a pair, and they do not give it back. For a pair that no third could join,
-mixture and the change of names stay put in. Checked in symbols and fractions (`runs/possible-third/check.py`,
-`plans/possible-third.md`); the pieces are classical, and this use of them was not searched for.
+plainly. A finite K is still put in, so the read rests on three things (the first page). For a pair alone it comes to
+the same as the two it stands for ("Which pairs a third could join", next). Checked in symbols and fractions
+(`runs/possible-third/check.py`, `plans/possible-third.md`); the pieces are classical, and this use of them was not
+searched for.
+
+*Which pairs a third could join.* Say a pair has mixture, and that K steps change nothing but the names. Then the step
+is a turn by one K-th of a quarter round, and a turn of two can always stand beside a third whose part it leaves alone
+(exact). So such a pair leaves room for a third, whether or not the thing has one, and a pair that no third could join
+lacks mixture or the change of names. R1819's last sentence says of that pair that the two stay put in, and needs
+putting right; a wording is offered (`plans/swing-third.md`).
+
+The swing shows both kinds. Where its pull grows in proportion to its height, height and rate turn evenly into each
+other. A third could join them, though the swing has none: a magnet's pointing, turned about one direction, has this
+very pair across it, each part the other's rate, with the third part beside them. Where the pull grows as the cube of
+the height, take the height now and the height a quarter round on. Neither is preferred, K places are alike in time,
+the nexus is the median, and a quarter round changes nothing but the names. But the heights add by the lemniscate's
+rule ("What each premise gives", above), with its edges at 0.168, 0.365 and 0.624, and no third could join. A real
+pendulum lies between, by how wide it swings. How a thing moves is its play and not the stage (R1636, R1695): a read
+lays K equal places over the cubic swing too, and its time falls in them unevenly, as paint may. So the swings say
+nothing for or against mixture in the read. They show that the other premises do not bring it with them. The mechanics
+is classical (`runs/swing-third/check.py`); this use of it was not searched for.
 
 **One function, two uses.** The classical Cauchy is the baseline: every fact and number here agrees with it, and a
 statement that did not would be a fault (R1699). Classical statistics takes the Cauchy as a write, the law of a record:

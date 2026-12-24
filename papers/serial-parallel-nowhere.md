@@ -14012,6 +14012,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   "The model on one page", its three things for the read, what follows and its table; §2 "One premise in place of
   two" and "What is put in"; §3; claims C0.4, C0.5, C2.12, C2.19; the state page's premises, its item 4a gone;
   `plans/possible-third.md`, `plans/one-page-model.md`; CLAUDE.md, `docs/files.md`, the changes file.
+- **Which pairs a third could join** (24 Dec 2026; Tom: "yes, start with the swing"). `plans/swing-third.md`,
+  `runs/swing-third/check.py`. A pair with mixture and the change of names always leaves room for a third, so
+  R1819's last sentence describes no pair, and its "they do not give it back" is wrong of a pair. A swing's height
+  and rate leave room where the pull is in proportion, and a turned magnet has that pair with a third. Where the
+  pull grows as the cube the heights add by the lemniscate's rule and no third could join: its play, not the read's.
+  A wording is offered, not ruled. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

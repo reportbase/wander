@@ -62,8 +62,9 @@ result too, for a pair a third could join.
 
 ## What it costs
 
-- **It is a stronger thing to put in.** It gives everything the two gave, for the pair. They do not give it back: a
-  pair that keeps the first page's rules need have no third. Fewer clauses, and more said.
+- **It is not stronger, said of a pair** (put right the same day, `plans/swing-third.md`; it was first said here that
+  it is). A pair with mixture and the change of names always leaves room for a third, so the old two and the new
+  premise come to the same. What the new one adds is said of three.
 - **It is the ball's turns said without the word**, as R1741 says of its first condition. What is new against R1741 is
   that its second condition, mixture in a small form, is not put in: "what lies across is itself a read" stands there,
   which is R1739's.
