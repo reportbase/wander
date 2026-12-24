@@ -13381,6 +13381,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **MBY run 1, the moving byte: three held, Y4 killed** (24 Dec 2026; Tom: "let's explore how bytes are built up with
+  read and write cycle"; "plan the moving byte"; `plans/mby-plan.md`, `runs/mby/mby.py`, `run1.txt`; predictions
+  committed first, 2be2639): a cycle builds bits against a stream moving σ of the equal-heat share an act, adding a bit
+  after a hold and dropping its finest after a miss, its depth by its own count at its own J; the depth found within
+  half a bit of K = (6σ²)^(−1/4) (0.09 to 0.42 below), slope −0.480 against −0.5, the count the stream's address in all
+  120,000,000 acts; a whole byte needs σ below about 6 × 10⁻⁶ (7.7 bits found there); Y4 killed: coarse bits outlast
+  fine ones by about two a level, not four, a bit lost at its slot's edge and rewritten there, its life going as its
+  width (seen after); held, not ruled.
 - **R1809 extended** (24 Dec 2026; Tom, of the further sentence offered, "Add and record"): §4 "If a thing is written in
   levels" says one count cannot set both the whole's K and its middles' criterion, and that each level taking the J of
   the level above as its criterion determines the nest, the whole's K the fifth root of the parts' over two written
