@@ -121,3 +121,7 @@ and Petković and others 2020 need a factor of 1.2 to 6.
 
 **Added to R1812, 24 December 2026** (of the sentence offered, Tom: "yes"): a band whose ends stand less than one
 count apart is a point at any wait. Where this page says R1812 has nothing of it, that was so when it was scored.
+
+**Correction, 24 December 2026** (found rereading §4). "Why rings" takes the count of turns as a found K. It is a
+times round, q, and not K places, as `plans/own-k.md` has it for a flow trapped round a ring. So the run tries how a
+found count gives way, which is R1812's subject, and shows nothing of a K. The scores stand.

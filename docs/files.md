@@ -19,6 +19,9 @@ their own K: five looked at, two do, one of them within a band. `count.py` (unde
 the finest K a sheet of magnets holds against heat and the count of a crystal's faces. *Reads and Writes* §4, claim
 C4.18.
 
+*`papers/reads-and-writes.md` §4 reread (24 Dec 2026, Tom: "yes, reread section 4").* J's passages brought together,
+repeats trimmed, and the superconducting rings' count put right: times round, not a K.
+
 *R1812 added to (24 Dec 2026, Tom: "yes").* A band whose ends stand less than one count apart is a point at any wait.
 *Reads and Writes* §4, C4.21.
 
