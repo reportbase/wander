@@ -1015,6 +1015,17 @@ the relation space's. J is the same for every assembly of facings, each being on
 relation"; R1807), and what an assembly costs is paid in the record, which tells the count of facings only as finely as
 J allows.
 
+*Whether K is too small is physics' to say* (R1810). Geometry makes no test (Tom: "geometry can't do any tests or
+logic itself."). The stage is continuous and the K slots are discrete, and nothing in geometry holds one against the
+other. It fixes how much a read of K slots misses, J, the same for everything read at that K; it cannot say that J is
+too much, or enough. Saying so takes a test, whether a write holds or an aggregate does, and a test is something that
+happens in the world. So the K at which a thing holds is that thing's. It is expected, and not shown, that it differs
+widely from one physical system to another and that each finds its own (Tom: "it probably very different for different
+physical systems. each one finds that point itself, probably."). What is had so far is the series' own models, where
+it does both: a K found from its own writes goes as one over the streams' jitter in one (§5a) and about as one over
+the root of their drift in another (`plans/owj-plan.md`), so with the test and the disturbance changed the law K
+follows changes too. Which systems do so, by what test, is not known.
+
 *Two distortions.* A toolbar over an array of N does what the read does, very differently (`two-toolbars.html`). There K
 is the bar's width over a button's, each item stands at its own turn, exact, and what lies past the bar's ends is not
 shown: the array cuts, and its J is 0. Its distortion is the count's: the spacing bends toward the ends by about
@@ -1630,9 +1641,9 @@ over the three laws tried, and the thumb's own jitter not at all where both read
 *What is left to choose.* How a hold is weighed against a miss, and geometry cannot say. The stage is continuous and
 the K slots are discrete, two different things, and geometry makes no test of one against the other (Tom: "geometry
 can't do any tests or logic itself."). How much a read of K slots misses is fixed by K; whether that is too much is
-nothing geometry can tell (§4; R1801, R1804). A hold or a miss is a test, so it is physics' to make, and in the run
-the script makes it in physics' place. Counted the same, no number is put in, and K rests where half the writes miss.
-A miss counted nine times a hold takes K down to a fifth. The thumb's 1 is no support for counting them the same: that
+nothing geometry can tell (§4; R1810). A hold or a miss is a test, so it is physics' to make, and in the run the
+script makes it in physics' place. Counted the same, no number is put in, and K rests where half the writes miss. A
+miss counted nine times a hold takes K down to a fifth. The thumb's 1 is no support for counting them the same: that
 is geometry's, which prefers no facing (§2), and this is not. So the mechanism closes only with physics in it. K is
 then found and not made best: a finer one would keep up to 0.22 bits more. And the tools must be kept apart. Let K
 also set the size of the thumb's steps, and in half the sets K ran far past where it should rest, since a thumb still

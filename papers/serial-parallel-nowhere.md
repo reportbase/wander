@@ -10602,6 +10602,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   comparer's criterion; the √n is not. Checked in `runs/facings-write/aggregate.py`: 3.4 and 8.25 times finer for a
   fifth and a tenth missed, levelling off from 2 to 128 facings across; K telling the count growing as (n − 1)^0.52 to
   0.54, n·J level. Classical pieces, the assembly not searched. Refines R1807, R1804, R1659. No new number (R1698).
+- **R1810** (24 Dec 2026; Tom: "geometry can't do any tests or logic itself. as the cautchy stage and k slots are
+  two fundamentaly different things. one is continuous and one is discrete. if k is too small, we get distortion.
+  distortion is a subjective thing, that geometry can't evaluate alone."; of the ruling offered, "yes. it probably
+  very different for different physical systems. each one finds that point itself, probably."). Geometry makes no
+  test, so whether K is too small is physics' to say. Geometry fixes J at every K and cannot say that it is too
+  much; that takes a test, whether a write or an aggregate holds, which happens in the world, so the K at which a
+  thing holds is that thing's. Expected and held, not shown: that it differs widely between physical systems, and
+  that each finds its own. In the series' own models it does (SCM, OWJ), which is no evidence about the world. The
+  equal count of holds and misses is not supported by the thumb's 1. Refines R1801, R1804, R1803, R1809. No new
+  number (R1698).
 - **R1809** (24 Dec 2026; Tom: "what if every relation space needs a reader that writes it.  every read is throttled to
   a k so that j is not distorted more than allowed by the aggregation.", offered 23 Dec and held; of the split offered
   after the chain was brought up to date, "split it"; of the wording offered, "Add and record"). Ruled as a conditional.
@@ -13590,6 +13600,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   a hold or a miss is a test, and geometry makes none (R1801, R1804). So the test and its weighing are physics', and
   the mechanism closes only with physics in it. *Reads and Writes* §5a, C5a.9, the state page and the plan
   corrected. The ruling offered on the likeness is not recorded.
+- **R1810 recorded** (24 Dec 2026; Tom: "yes."): *Reads and Writes* §4 "Whether K is too small is physics' to say"
+  (a new paragraph) and §5a; claims C4.17 and C4.18; the state page (item 8, the expectation held);
+  `plans/scm-plan.md`; CLAUDE.md, `docs/files.md`, the changes file.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

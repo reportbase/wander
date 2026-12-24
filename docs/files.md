@@ -8,6 +8,9 @@ against −1/3 (H2, H3 killed); the count agreed with the true slot in all 38,00
 half the misses are re-crossings within ten acts (`bursts.py`), which a cycle moving its K loses, its misses first
 passages, about σ²K². Scripts `owj.py`, `bursts.py`, outputs `run1.txt`, `bursts.txt`, reproduced by diff.
 
+*R1810 recorded (24 Dec 2026, Tom: "yes.").* Geometry makes no test, so whether K is too small is physics' to say:
+*Reads and Writes* §4 and §5a, CLAUDE.md, SPN, `plans/scm-plan.md`.
+
 *`plans/scm-plan.md` and `runs/scm/` (24 Dec 2026, Tom: "just pass in streams of unknown sizes and it calibrates
 itself."; "yes, write up the run").* SCM, the mechanism closed on synthetic streams: `predict.py` (what was worked out
 first, 23 s) and `scm.py` (17 s), run as `python3 -I`. Eight of eight held; the weighing of a hold against a miss is

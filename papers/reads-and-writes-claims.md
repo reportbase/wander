@@ -178,6 +178,8 @@ C16 by section, then CL for the Closing.
 | C4.14 | Things aggregate; how is not known. | open | | | R1671 | §4 "Things aggregate; how is not known" |
 | C4.15 | A record of reads from one home is no aggregate: it fixes a further read with its reads a few times finer whatever n (3.4 times for a fifth missed, 8.25 for a tenth). Telling the count of n facings needs K growing as √(n − 1), n·J level, the level the criterion's. | exact | `runs/facings-write/aggregate.py` | none | R1808, R1807, R1804 | §4 "J and the count of facings" |
 | C4.16 | If a thing is written in levels, a cycle tells whether its write held by reading again one bit finer (exact), finds from that count the K its writes need (the parts' about 1.2√m times the whole's at a fifth missed), and, nested, K flows up as a bound and the criterion down, only the whole's chosen. Whether things are written in levels is held. | measured | `runs/written-levels/leftover.py`; `plans/cfk-plan.md` | none | R1809, R1804, R1671 | §4 "If a thing is written in levels" |
+| C4.17 | Geometry fixes J at every K and makes no test, so whether a K is too small is physics' to say. | reading | | none | R1810, R1801, R1804 | §4 "Whether K is too small is physics' to say" |
+| C4.18 | The K at which a thing holds differs widely between physical systems, and each finds its own: expected, not shown. | open | `runs/scm/scm.py`; `runs/owj/owj.py` | none | R1810 | §4 "Whether K is too small is physics' to say" |
 
 ### §5. The cycle
 
@@ -211,7 +213,7 @@ C16 by section, then CL for the Closing.
 | C5a.6 | The nearest prior is the tracking resolver converter, the same balance put to the other use; the assembly was not found. | reading | `runs/read-alone/resolver.py`; `plans/mechanism-literature.md` | thin | R1756, R1758 | §5a "What was found of it" |
 | C5a.7 | The nexus is where relation space and the world meet: the exchange leaves it in place and a balance finds it, with no size known. | reading | | | R1765 | §5a "Where relation space and the world meet" |
 | C5a.8 | Given streams of unknown size, the thumb at level, a read of K slots and a K found by reading writes again calibrate themselves: sizes drop out, K rests at about 1.08 over the streams' jitter near the nexus, and J comes with K; the tools must be kept apart. | exact | `runs/scm/scm.py`; `plans/scm-plan.md` | none | R1755, R1759, R1804, R1809 | §5a "It calibrates itself" |
-| C5a.9 | Geometry makes no test, so whether a write holds, and how a miss is weighed, is physics'; counted the same no number is put in, which is the run's choice and not geometry's, and K so found is not the K that keeps the most bits. | open | `runs/scm/scm.py` | none | R1801, R1804, R1809 | §5a "What is left to choose" |
+| C5a.9 | Geometry makes no test, so whether a write holds, and how a miss is weighed, is physics'; counted the same no number is put in, which is the run's choice and not geometry's, and K so found is not the K that keeps the most bits. | open | `runs/scm/scm.py` | none | R1810, R1804, R1809 | §5a "What is left to choose" |
 
 ### §6. The two vantages
 

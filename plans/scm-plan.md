@@ -107,3 +107,9 @@ preferred". That was wrong. The thumb's 1 is geometry's, and a hold or a miss is
 things. one is continuous and one is discrete. if k is too small, we get distortion. distortion is a subjective thing,
 that geometry can't evaluate alone."). In the run the script makes the test, in physics' place. The numbers stand; the
 likeness does not.
+
+**Ruled, R1810** (24 December 2026; Tom: "yes. it probably very different for different physical systems. each one
+finds that point itself, probably."). Geometry makes no test, so whether K is too small is physics' to say. Held, not
+ruled: that the K at which a thing holds differs widely between systems and each finds its own. OWJ, run the same day
+by another session, puts another test on another disturbance and finds another law (K about as one over the root of
+the drift, where here it goes as one over the jitter).
