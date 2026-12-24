@@ -4,8 +4,8 @@ reads comes out too. It cannot go with nothing in its place. A wording is offere
 §2, C2.23. Check: `runs/one-across/check.py`, its output beside it.
 
 *Essays 1, 16 and 42 put right for R1821 and R1822 (24 Dec 2026, Tom: "yes, fix essays 1, 16 and 42").* One read of K
-slots leaves log₂ K bits, one bit at K = 2; the thumb ends at the corner and is not the corner. Essay 43 still says "its
-thumb is the corner"; listed in `papers/essays/corrections.md`.
+slots leaves log₂ K bits, one bit at K = 2; the thumb ends at the corner and is not the corner. Essay 43's
+"its thumb is the corner" put right the same day ("yes, fix that line in essay 43").
 
 *R1820's words carried to Parts II and III (24 Dec 2026, Tom: "yes, reword Parts II and III").* *Reads and Writes* says
 ratio for b/a throughout; the shares left are parts of a whole; §15 says where "norm" has its wider classical meaning.
