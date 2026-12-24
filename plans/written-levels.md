@@ -157,6 +157,30 @@ coherent error, which engineering meets with dither or by carrying each error in
 diffusion). This sharpens R1804's "independent errors", physics' question, to whether a thing's parts are alike to
 within a slot. Scratch run, not saved as a check.
 
+**A cycle's own leftover** (Tom: "I'm interested in the read write cycle.   what can it do now with our framing."; "its
+own leftover"; "record the leftover"):
+
+> "A cycle tells whether its last write held by reading the thing again: about the kept slot's middle and one bit finer
+> than it wrote, the leftover lies in a slot by home exactly when the write held, and the slot it lies in tells by how
+> many slots it missed. At the write's own K the next read cannot tell, its edges falling at the old slots' middles. A
+> cycle that reads only changes never reads the thing again, so nothing it reads holds its drift. The finer read a write
+> is told against can be the cycle's own next act."
+
+`runs/written-levels/leftover.py` (output `leftover.txt`, exact: turns in whole parts of a turn divisible by every K, so
+no tie at an edge; 200,000 paths a setting). Snapped headings, the whole kept at the heading's K and its slot's middle
+the next pivot, the whole read again about it with the pivot an edge. For m = 16, 64, 64, 256 and heading K 8, 8, 8, 16,
+with the parts at 37, 74, 24, 64 (and 16 for m = 16): the write held 0.803, 0.802, 0.456, 0.324 (0.546); at the
+heading's own K the leftover lay by home 0.996, 0.996, 0.776, 0.595 (0.868) of the time, and of those held only 0.806,
+0.806, 0.587, 0.545 (0.629), so the next read at the same K tells nothing of whether the write held; one bit finer, the
+leftover lay by home exactly when the write held, and the slot it lay in gave the slots missed, every path (a miss of
+half the ring, +4 or −4 at K = 8, one place either way). A carried cycle reading only the parts: the largest correlation
+of a part's read with the whole's drift 0.032, the drift's variance 0.98 of m(slot)²/12, as R1804. Near definitional: a
+partition refined by one bit holds the old edges, as a successive-approximation converter compares at them. What it
+adds: the held "told only against something finer" sharpened to one bit finer, exact; the finer read the cycle's own
+next act, at K = 2 inside each slot the handover's bit, so the next bit is also the check on the last write; and only
+where the cycle reads the thing again. The browse of `browse-cycle.html` is of that kind, the stream read again each act
+about the kept middle (§5), so its J does not build.
+
 ## If ruled
 
 §4 beside "J in an aggregate" and "J and the count of facings"; the scratch run saved as a check in

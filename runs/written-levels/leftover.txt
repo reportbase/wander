@@ -1,0 +1,7 @@
+m    Kw  Kp  | held    | next read at Kw: by home, held among those | at 2Kw: by home <=> held, slots missed told
+16   8   37  | 0.8030  | 0.9964, 0.8059                       | 1.000000, 1.000000
+16   8   16  | 0.5456  | 0.8680, 0.6286                       | 1.000000, 1.000000
+64   8   74  | 0.8023  | 0.9959, 0.8056                       | 1.000000, 1.000000
+64   8   24  | 0.4556  | 0.7756, 0.5873                       | 1.000000, 1.000000
+256  16  64  | 0.3241  | 0.5951, 0.5446                       | 1.000000, 1.000000
+carried, m 64, Kp 24: largest |corr| of a part's read with the whole's drift 0.032; drift variance / (m u^2/12) = 0.982
