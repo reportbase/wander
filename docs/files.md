@@ -19,6 +19,9 @@ their own K: five looked at, two do, one of them within a band. `count.py` (unde
 the finest K a sheet of magnets holds against heat and the count of a crystal's faces. *Reads and Writes* §4, claim
 C4.18.
 
+*R1812 added to (24 Dec 2026, Tom: "yes").* A band whose ends stand less than one count apart is a point at any wait.
+*Reads and Writes* §4, C4.21.
+
 *`plans/scr-plan.md` and `runs/scr/` (24 Dec 2026, Tom: "yes, test it on superconducting rings").* Nine published
 rings worked out before their answers were opened. One prediction killed, one held, two not told. The wait closes the
 band in large thin rings; in small ones the ends come within one count. `inputs.md` and `answers.md` were gathered by

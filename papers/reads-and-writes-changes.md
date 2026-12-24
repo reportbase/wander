@@ -748,3 +748,7 @@ opens with the ruling and is tagged. Claim C4.21 and the state page with it.*
 *24 December 2026: R1812 tried on superconducting rings (SCR; Tom: "yes, test it on superconducting rings"). §4,
 "Point and band are one thing", gains a passage: held in large thin rings, and small ones close another way. Claim
 C4.22, the state page, five references. One of four predictions killed.*
+
+*24 December 2026: R1812 gains a sentence, that a band whose ends stand less than one count apart is a point at any
+wait (of the sentence offered, Tom: "yes"). §4, "Point and band are one thing", claim C4.21 and the state page with
+it.*
