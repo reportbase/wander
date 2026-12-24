@@ -179,3 +179,75 @@ steadier than a part by what that part shares with the other.
 each amount's unit, the baseline's best case. That relative humidity is steadier than saturation pressure is
 meteorology's, known.
 
+
+### Run 3: predictions (24 Dec 2026, Tom: "plan the crossing"; written and committed before the run)
+
+Runs 1 and 2 never crossed the nexus: on the model b stayed above a in every act, and at Jena the humidity touched
+saturation and did not cross. Here the share wanders across it. ln a = −L/2 and ln b = L/2, L held about 0, the nexus a
+= b, by a walk pulled back to 0 (an Ornstein–Uhlenbeck walk): step σ_L each act, settled spread 1, so L is drawn at the
+start from its settled law and the share u = (2/π) atan(e^L) spends a fifth of its acts within |L| < 0.25 of the nexus
+and crosses it again and again. RTM's moved-pivot cycle, unchanged; σ_L = 10⁻², 3 × 10⁻³, 10⁻³; ten seeds; 4,000,000
+acts, the first tenth burned. Nothing in the cycle marks the nexus: it is a place on the stage like any other.
+
+**Worked first.** The step in the share is σ_L sech(L)/π, largest at the nexus, sech 0 = 1. So the law's depth, n* = −¼
+log₂ 6 − ½ log₂(σ_L sech(L)/π) = n₀ + ½ log₂ cosh L, is least where a = b: n₀ = 3.501, 4.370, 5.162 at the three steps.
+Averaged over the settled law of L in bins of |L|, the law lies above n₀ by 0.007 (|L| < 0.25), 0.051 (0.25 to 0.5),
+0.184 (0.5 to 1), 0.445 (1 to 1.5), 0.761 (1.5 to 2) and 1.179 (2 to 3): the cycle should hold 0.75 bits shallower at
+the nexus than at 1.5 < |L| < 2. The walk relaxes in about 2/σ_L² acts (2 × 10⁴, 2.2 × 10⁵, 2 × 10⁶), against a depth
+settling in about 4ⁿ acts (128, 428, 1,283), so the depth has time to follow the law as the share moves; at 10⁻³ each
+seed has about two settled relaxations, ten seeds twenty. The law's depth is taken act by act in the script, from the
+stream alone, and averaged in each bin beside the cycle's.
+
+- **X1 (the law at every distance from the nexus).** In each of the six bins of |L|, on each side of the nexus, the
+  cycle's mean depth over the bin's settled acts (ten seeds pooled) lies in [n̄* − 0.5, n̄* + 0.25], n̄* the act-by-act
+  law averaged over the same acts, at each σ_L.
+- **X2 (shallowest at the nexus).** At each σ_L the cycle holds shallower within |L| < 0.25 than within 1.5 < |L| < 2,
+  the two sides pooled, by the laws' gap (about 0.75) to within 0.75 bits (the two bands' widths together).
+- **X3 (the record holds the stream as before).** In the nexus bin and in the 1.5 to 2 bin the root mean square of e/w
+  over the held settled acts lies in [0.2176, 0.2887] (RTM W2's band) at each σ_L.
+- **X4 (the count exact).** The count agrees with whether the stream is in the kept slot in every act, tested in exact
+  rational arithmetic on the values the cycle reads (as run 2).
+
+Kills: X1, a cycle on a relation is not held to its law across the nexus, the nexus marking the read where the law has
+nothing; X2, the depth does not dip where the share moves fastest; X3, the record leaves the first-passage shape near
+the nexus; X4, a script error. Reported, not predicted: the number of crossings; the depth by side of the nexus; the
+share of misses in acts that cross it. Script `runs/nts/nts3.py`, output `run3.txt`.
+
+
+### Run 3 (24 Dec 2026)
+
+`python3 -I runs/nts/nts3.py | diff - runs/nts/run3.txt` (5 min), reproduced by diff. **All four held.** A control (acts
+that cross L = ±1) and a line on the nexus as an edge of the kept slot were added to the script after the first run, for
+what is seen after below; the first run's lines are unchanged.
+
+- **X1 held.** In every bin of |L| to 3, on each side of the nexus, at each step, the depth lies within −0.244 to +0.050
+  of the act-by-act law, inside [−0.5, +0.25]; most within 0.05.
+- **X2 held.** The cycle holds shallower at the nexus than at 1.5 < |L| < 2 by 0.717, 0.765, 0.786 bits, against the
+  laws' 0.754, 0.753, 0.758.
+- **X3 held.** The held stream's root mean square e/w is 0.2263 to 0.2401 at the nexus and 0.2270 to 0.2321 at 1.5 to 2,
+  inside [0.2176, 0.2887].
+- **X4 held.** The count agreed with the slot in all 120,000,000 acts.
+
+**Seen after, not predicted: the cycle marks the nexus.** The plan said nothing in the cycle marks it, and that was
+wrong. The share crossed the nexus 11,436, 3,279 and 1,337 times a seed. An act that crosses it is missed in 0.0256,
+0.0226 and 0.0223 of cases, against 0.0059, 0.0018 and 0.0006 of all settled acts. That is not because a crossing is a
+large step: acts that cross L = ±1, a point with no part in the stage, are missed at 0.0057, 0.0000 and 0.0000, as any
+act. Near the nexus, |L| < 0.25, the nexus is exactly an edge of the kept slot in 0.082 to 0.090 of acts, and it is that
+edge in 98% to 100% of the misses at a crossing. A point such as L = ±1 is never exactly an edge.
+
+Why, from the script: the pivot starts at the stage's middle, so the whole slot, at depth 0, has its edge at the join,
+home and the horizon at once; each add moves the pivot by a quarter of the slot, so every edge after is a fraction with
+a power of 2 below it, and the first halving's edges are the join and the nexus. The nexus is the K = 2 read's edge
+(R1677), and the cycle, built from halvings, meets it as an edge again and again. So the dip in depth at the nexus is
+the slope's, as the law has it (X2), and the extra misses at a crossing are the stage's: the nexus marked as the edge of
+the read at K = 2, not as the place where two amounts balance. Not tested: a cycle whose whole slot has its edge
+elsewhere than at the join, which would mark another point.
+
+**What it shows.** Across the nexus a cycle on a relation holds the law at every distance from it, shallowest at a = b,
+where the share moves fastest, by what the slope gives. The nexus is also where the cycle's own halvings put an edge:
+one in eleven acts near it, the kept slot ends exactly there, and nearly every miss on crossing it is a crossing of that
+edge.
+
+**What it is not.** The series' own model; the nexus marked by the cycle's halving from the join, a fact of the K = 2
+read and the pivot's first place, never of the two amounts; that a = b is a balance (R1753) is not what is seen here.
+

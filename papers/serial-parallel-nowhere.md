@@ -13684,6 +13684,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **NTS run 3, the crossing: all four held** (24 Dec 2026; Tom: "plan the crossing"; `plans/nts-plan.md`,
+  `runs/nts/nts3.py`, `run3.txt`; predictions committed first, feb5b0a): a share wandering across its nexus; the depth
+  on the act-by-act law at every distance from it, each side (X1), shallowest at a = b by 0.72 to 0.79 bits as the laws
+  give (X2), the held stream in the first-passage shape (X3), the count exact (X4); seen after, the plan's "nothing in
+  the cycle marks the nexus" wrong: crossings of it are missed 4 to 40 times as often as acts in general, crossings of L
+  = ±1 not, because the nexus is the K = 2 read's edge (R1677) and the cycle's halvings from the join put an edge there
+  in about one act in eleven near it; held, not ruled.
 - **R1754 extended: a cycle on two streams' share** (24 Dec 2026; Tom, of the sentence offered in the chain's seventh
   update, "Add and record"): §1 "A new nexus" adds that a cycle reading the share of two streams holds it deeper than
   either against a fixed unit as far as the two move together; C1.11; recorded under R1754, no new number.
