@@ -13381,6 +13381,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **MBM run 1, the moving byte on a measured stream: three held, Z2 killed** (24 Dec 2026; Tom: "plan a measured
+  stream"; `plans/mbm-plan.md`, `runs/mbm/mbm.py`, `run1.txt`; predictions committed first, 9bcf517): MBY's cycle on the
+  Jena wind direction (10-minute rows 2009–2016, u = wd/360 the equal-heat share of the slope north over east), the
+  depth predicted before the cycle ran from the stream's own first passages, where the mean time to leave a slot from
+  its middle is π²/(8J(2ⁿ)) ≈ 1.5·4ⁿ acts; found within the band at cadences 1, 2, 4, 8 (1.87, 1.74, 1.62, 1.52 against
+  2.12, 1.87, 1.65, 1.43; Z1); Z2 killed, slope −0.118 against −0.227 across cadences; the count the address in every
+  act (Z3); deeper in a steadier wind, 1.48, 1.86, 2.28 bits by thirds of speed (Z4); the direction jumps rather than
+  diffuses (seen after); two bits, a quadrant, never a byte; held, not ruled.
 - **MBY run 1, the moving byte: three held, Y4 killed** (24 Dec 2026; Tom: "let's explore how bytes are built up with
   read and write cycle"; "plan the moving byte"; `plans/mby-plan.md`, `runs/mby/mby.py`, `run1.txt`; predictions
   committed first, 2be2639): a cycle builds bits against a stream moving σ of the equal-heat share an act, adding a bit

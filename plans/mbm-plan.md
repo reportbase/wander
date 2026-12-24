@@ -70,3 +70,34 @@ cycle's mechanism on a real movement, not a prediction of the wind. Eight bits a
 direction's recorded resolution (reported) bounds the depth from above.
 
 ## Runs
+
+### Run 1 (24 Dec 2026)
+
+`python3 -I runs/mbm/mbm.py <zip> | diff - runs/mbm/run1.txt` (9 s). The record: 420,551 rows, 7 clock steps not 10
+minutes (2 backwards, 5 gaps), taken as they stand; 18 bad speeds; the direction recorded to 0.01°, 15.1 bits of the
+turn. Z1, Z3 and Z4 held; **Z2 killed**.
+
+- **Z1 held.** n_m 2.115, 1.873, 1.647, 1.433 at cadences 1, 2, 4, 8; depth found 1.871, 1.735, 1.619, 1.518, offsets
+  −0.24, −0.14, −0.03, +0.09, all inside [n_m − 0.5, n_m + 0.25].
+- **Z2 killed.** Slope against log₂ cadence: depth found −0.118, n_m −0.227, a difference of 0.110 against 0.05 allowed.
+  The offset rose steadily with the cadence; the plan allowed a jumping stream 0.08 bit of lift in all, and this is 0.33
+  across the four.
+- **Z3 held.** The count was the address in every act at every cadence (788,534 acts).
+- **Z4 held.** Mean depth 1.48, 1.86, 2.28 bits in the calmest, middle and windiest thirds (cuts 1.23 and 2.43 m/s).
+
+Seen after, not predicted: the stream does not diffuse. The time to leave a slot from its middle falls by about 2^1.3
+for each halving of the slot, not 4 (from n = 2 to 2.25 at cadence 1: 31.8 to 25.3 acts), at every cadence: the
+direction jumps, as a vane does in light air. The cycle missed 1.50 to 1.57 times its own J, against MBY's 1.00 to 1.21:
+the misses come in bursts. Coarse bits outlast fine ones by less than MBY found (bit 1 lived 15 acts, bit 2 9, at
+cadence 1). Why the offset rises with the cadence is not worked out here.
+
+**What it shows.** On a measured stream the cycle builds its bits to the depth the stream's own first passages set,
+through MBY's law, at each of four cadences, deeper in a steadier wind, the count exactly the address; how that depth
+moves across cadences is not what the law gave. The wind's direction at Jena, read every 10 minutes, holds about two
+bits, a quadrant: never more than five, never a byte. A byte would need the direction to take about 1.5·4⁸ ≈ 98,000
+acts, near two years, to leave a 1/256 slot from its middle.
+
+**What it is not.** One stream from one station, read in its share alone; the threshold set from the stream's own first
+passages, so the run tests the cycle's mechanism on a real movement, not a prediction of the wind; the closure on J a
+premise.
+
