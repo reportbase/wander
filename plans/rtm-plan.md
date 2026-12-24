@@ -104,3 +104,26 @@ had within half a slot and not as a slot of the stage's grid.
 uses. Classical pieces (a tracking loop re-centred on its estimate against a fixed quantizer; hysteresis at quantizer
 edges), the assembly not searched.
 
+
+### Run 2: predictions (24 Dec 2026, Tom, of trying the moved pivot on the Jena wind: "yes"; written and committed before the run)
+
+Both routes of run 1 on MBM's stream, the Jena wind's direction (u = wd/360, the same zip, sha256 checked), at cadences
+of 1, 2, 4 and 8 rows, one run each. P is MBM run 1's cycle and should give its depths again (1.871, 1.735, 1.619,
+1.518). The stream's own limits are MBM run 3's, measured from its first passages over the speed's thirds before any
+cycle: the fast-spell n_s 1.891, 1.696, 1.515, 1.350 and the slow-spell n̄ 2.022, 1.804, 1.600, 1.405.
+
+**Worked.** On the model V sat on the settled law within 0.09 bits, with no shortfall from bursts (run 1). So on the
+wind V is expected between the two spell limits with that tolerance, [n_s − 0.09, n̄ + 0.09]: [1.801, 2.112], [1.606,
+1.894], [1.425, 1.690], [1.260, 1.495]. Least sure at the longer cadences: there P already lay above n̄ (MBM S2, killed
+at 80 minutes) and the law drifted above itself on independent steps at a bit or less (MBM X3). The wind jumps as well
+as drifts, so a doubled slot can miss again at once; V's bursts are expected fewer than P's, not none.
+
+- **Q1 (the moved pivot holds deeper on the wind).** V's mean depth above P's at each cadence.
+- **Q2 (fewer bursts).** V's share of misses within 3 acts of its last below P's at each cadence.
+- **Q3 (between the spell limits).** V's mean depth in [n_s − 0.09, n̄ + 0.09] at each cadence.
+- **Q4 (both counts exact).** Each cycle's count agrees with the truth in every act.
+
+Kills: Q1 or Q2, on a measured stream that jumps the frame does not help after a miss, or helps the moved paint; Q3, the
+moved pivot on the wind is not held between the stream's own spell limits; Q4, a script error. Script
+`runs/rtm/rtm2.py`, output `run2.txt`.
+
