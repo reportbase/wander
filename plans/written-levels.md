@@ -349,6 +349,15 @@ its parts' floor (1.01 to 1.03 times 0.230 A), above J; the bound grew 7.97 time
 So with nothing numeric chosen a whole is limited by its parts alone, K flowing up as R1809's conditional has it. M3's
 threshold on the middles' criterion was guessed, not worked from the staircase. Held, not ruled.
 
+**The closed nest** (Tom: "plan the closed nest"; `plans/cfk-plan.md` run 5, `runs/cfk/cfk5.py`, six predictions
+committed first, five held, N1 killed on a run too short to settle). With the whole finding its K by its own J, closed
+as handed (the middles' criterion from the whole's count) it holds its whole at its own J (0.98 to 1.03) but rests on a
+ridge: one count fixes one number, and its two starts did not overlap, each held by the bound on the middles' criterion
+it began by. Closed level by level (every level its own J) it is determined, K by the cube root at each level, and
+coarse: parts at 2²⁰ give a whole of about 6. Either way the whole's K stays under what its parts, its jitter and its
+middles' finest allow. So R1809's whole can find its own K or set its middles', not both from one count; held, not
+ruled.
+
 ## If ruled
 
 §4 beside "J in an aggregate" and "J and the count of facings"; the scratch run saved as a check in

@@ -1,0 +1,12 @@
+A, condition 3 (K1 = 2^20), 400,000 acts, last half settled; law K2 123.25, K3 6.02
+start 1  K2  119.71  K3  6.02  misses/J 1.005
+start 1  K2  140.96  K3  6.35  misses/J 1.004
+start 1  K2  118.57  K3  6.04  misses/J 1.005
+start 1  K2  126.26  K3  6.17  misses/J 1.005
+start 1  K2  123.55  K3  6.11  misses/J 1.005
+start 2  K2  128.67  K3  6.22  misses/J 1.005
+start 2  K2  116.08  K3  5.96  misses/J 1.005
+start 2  K2  124.22  K3  6.13  misses/J 1.005
+start 2  K2  129.48  K3  6.27  misses/J 1.005
+start 2  K2  134.45  K3  6.28  misses/J 1.005
+means: K2 126.19 (1.024 of the law), K3 6.16 (1.023)

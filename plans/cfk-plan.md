@@ -366,3 +366,37 @@ say what. N6: holding the middles to their own J does not coarsen the whole.
 **What it cannot show.** Every check on the series' own model; the closure q = J a premise with no number in it; the
 jitter a fresh error each act, not a carried stream (OWJ's first passage is not in it); K₁, σ and the counts put in. The
 ridge is argued from the two cycles' resting conditions, classical in form (an underdetermined pair of integrators).
+
+### Run 5 (24 Dec 2026)
+
+`python3 -I runs/cfk/cfk5.py | diff - runs/cfk/run5.txt` (9 s, the sixty runs side by side). N2 to N6 held; **N1
+killed**: in condition 3 the middles of A had not settled.
+
+- **N1 killed.** A's K₃ came within 10% everywhere (4.35 to 4.57 against 4.41; 5.80 to 6.11 against 6.02), and its K₂ in
+  conditions 1 and 2 (47.7 to 49.6 against 48.9), but in condition 3 K₂ settled at 110.6 and 113.1 against 123.3, 0.90
+  to 0.92. The step rule climbs slowly where J is small: from K₂ = 16 to 123 takes about 52,000 acts, and the settled
+  half began at 50,000. The threshold was worked out; the settling time was not. Seen after (`runs/cfk/cfk5-settle.py`,
+  `cfk5-settle.txt`, 400,000 acts, not a prediction): K₂ 1.024 of the law and K₃ 1.023, seeds 116 to 141.
+- **N2 held.** A's two starts overlap in every condition: K₃ 4.35 to 4.57, 4.36 to 4.49, 5.80 to 6.11.
+- **N3 held.** B held its whole at 0.98 to 1.03 times its own J, every condition and start; A at 1.00 to 1.01.
+- **N4 held.** B's K₃ at most 35.8, 10.35 and 53.4 against ceilings of 38.8, 10.1 and 97.8. In condition 2 the jitter
+  bound it: 9.4 to 10.4 where the parts allowed 38.8. In condition 3 the bound reached was not the parts': the script
+  caps the middles' K at 2¹⁶ (run 4's cap, kept), and with the middles at that cap the law gives a ceiling of 48.8,
+  against 43.3 to 53.4 found from the second start (seen after).
+- **N5 held.** B's two starts do not overlap, every condition: K₃ 11.3 to 11.5 against 32.2 to 35.8; 9.4 to 9.6 against
+  10.1 to 10.4; 26.9 to 29.8 against 43.3 to 53.4. Each start stayed near the bound of the middles' criterion it began
+  by, 0.006 by the floor of 0.005 and 0.73 to 0.81 by the cap of 0.95, so where the handed closure rests is set by its
+  start and the script's bounds, not by the count. Where the jitter binds the ridge is short (9.5 against 10.3).
+- **N6 held.** B's K₃ above A's everywhere, 9.4 to 53.4 against 4.4 to 6.1.
+
+**What it shows.** A whole that finds its own K by its own J can be closed two ways, and only one is determined. Closed
+level by level, every level its own J, it is determined, K by the cube root at each level (A, within 3% given time to
+settle), and the whole is coarse: parts at 2²⁰ give a whole of 6. Closed as handed, the middles' criterion from the
+whole's count, the whole holds at its own J but rests on a ridge: one count fixes one number, and where on the ridge it
+rests is set by where it started and by the bounds the script puts on the middles' criterion. What is determined either
+way is the ceiling: the whole's K stays under what its parts, its jitter and its middles' finest allow.
+
+**What it is not.** The series' own model; the closure q = J a premise; the jitter fresh each act, not OWJ's carried
+stream; K₁, σ, the counts and the cycles' bounds put in. That a pair of integrators driven by one error is
+underdetermined is classical; the reading of it as one count fixing one number is the series'.
+

@@ -13348,6 +13348,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **CFK run 5, the closed nest: five held, N1 killed** (24 Dec 2026; Tom: "plan the closed nest"; predictions committed
+  first, 9b83404): the whole finding its K by its own J; closed as handed it held at its own J (0.98 to 1.03) on a
+  ridge, its two starts apart in every condition, each held by the bound on the middles' criterion it began by: one
+  count fixes one number; closed level by level it is determined, K by the cube root at each level, the whole coarse
+  (about 6 from parts at 2²⁰); the ceiling held (the jitter binding at 10.1; at K₁ = 2²⁰ the script's cap on the
+  middles' K binding, 48.8, seen after); N1 killed: A's middles at K₁ = 2²⁰ took about 52,000 acts to climb and the
+  settled half began at 50,000 (0.90 to 0.92; at 400,000 acts 1.024, seen after); noted in `plans/written-levels.md`;
+  held, not ruled.
 - **R1809 reworded** (24 Dec 2026; Tom, of the reworded sentence offered, "Add and record"): §4 "If a thing is written
   in levels" says the whole's criterion is put in and can be the whole's own J, no number chosen, the parts' K then
   growing as the cube of the whole's; "one free number seen two ways" taken out; C4.16, the state page, the changes file
