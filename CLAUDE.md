@@ -142,7 +142,6 @@ In brief (each in full in `docs/files.md`):
 - `swarm-engine.js`: **the swarm engine, shared with the games page** (Shepherd; VSK's flock held as pairs)
 - `demos.html`: **the list of pages**
 - `essays.html`: **the essays' own page**
-- `explainers.html`: **the explainers' page**
 - `papers/`: **the master copies of the owner's papers**
 - `runs/`: **every test's scripts and outputs, one folder a code**
 - `plans/`
