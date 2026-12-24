@@ -74,3 +74,33 @@ loop re-centred on its last estimate; first passage out of an interval; hysteres
 searched.
 
 ## Runs
+
+### Run 1 (24 Dec 2026)
+
+`python3 -I runs/rtm/rtm.py | diff - runs/rtm/run1.txt` (6 min 27 s). **All four held.** P is MBY run 1's cycle on MBY
+run 1's draws, and its depths came out the same to the last digit.
+
+- **R1 held.** P 2.591, 4.054, 5.669, 7.240, 7.694, 8.930; V 2.766, 4.328, 5.999, 7.656, 8.023, 9.270; n* 2.68, 4.34,
+  6.00, 7.66, 8.00, 9.32. Both inside [n* − 0.5, n* + 0.25].
+- **R2 held.** V deeper than P by 0.175, 0.273, 0.330, 0.417, 0.329, 0.340 bits.
+- **R3 held.** Misses within 3 acts of the last: P 0.226 to 0.363, V 0.013 at σ = 10⁻² and 0.000 at every other drift. V
+  missed about half as often as P at 10⁻², a third to a tenth as often below.
+- **R4 held.** Both counts agreed with the truth in all 120,000,000 acts each.
+
+Seen after, not predicted: V lies on the settled law itself, within 0.09 of n* at every drift (+0.086, −0.012, −0.001,
+−0.004, +0.023, −0.050), its seeds within 0.13 of each other at 10⁻⁶ where P's spread over 1.1 bits. MBY's shortfall
+below n*, put down then to bursts after a miss, is P's alone: the flapping at the fixed grid's coarse edges. The moved
+pivot holds a whole byte at σ = 6.23 × 10⁻⁶ (8.02 bits), where the paint moved held 7.69. Read on the grid, V's record
+of moves gives the stream's address in 0.78 to 0.81 of its held acts: the place is in the record, within half a slot,
+but not as the grid's address, its slots off the grid after a drop.
+
+**What it shows.** For a value held still the two routes are one write (BYS). Against a moving stream they part: with
+the same reads, the same count and the same rule for depth, the moved pivot builds about a third of a bit deeper than
+the moved paint, on the first-passage law with no shortfall, and its misses never come in bursts; the moved paint's
+fixed slots flap at their edges. What the moved pivot gives up is the address: its write is a record of moves, the place
+had within half a slot and not as a slot of the stage's grid.
+
+**What it is not.** The series' own model, Gaussian steps, the closure on J a premise; nothing of which route a thing
+uses. Classical pieces (a tracking loop re-centred on its estimate against a fixed quantizer; hysteresis at quantizer
+edges), the assembly not searched.
+

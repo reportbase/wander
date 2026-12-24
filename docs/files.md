@@ -1,3 +1,13 @@
+*`plans/rtm-plan.md` and `runs/rtm/` (24 Dec 2026, Tom: "what's next"; "plan the two routes"; held, not ruled).* RTM run
+1: the byte's two routes (R1664, R1665, BYS) against a moving stream. MBY's cycle run twice on the same streams with the
+same reads, count and depth rule: P, the paint moved, slots on the stage's fixed grid, an address, a dropped bit keeping
+the parent; V, the pivot moved, the kept slot centred on a pivot moved to the kept half's middle, a dropped bit doubling
+the slot about it, a record of moves. Four predictions committed first (60cc5d8), all held: both within the
+first-passage band; V deeper at every drift (by 0.18 to 0.42 bits); V's misses never in bursts; both counts exact. Seen
+after: V on the law within 0.09 bits, a whole byte at σ = 6.23 × 10⁻⁶; its record the grid's address in about 0.8 of its
+holds; MBY's shortfall is the fixed grid's flapping. P reproduces MBY run 1 to the digit. Script `rtm.py`, output
+`run1.txt`, reproduced by diff.
+
 *R1819 recorded (24 Dec 2026, Tom, of the wording offered: "yes, record the ruling and put it on the first page").*
 The first page puts in for the read a third possible, no place preferred and a finite K; mixture, the change of names
 and the Cauchy come out. A pair no third could join keeps the two put in. *Reads and Writes* "The model on one page"
