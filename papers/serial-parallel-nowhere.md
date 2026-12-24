@@ -10602,6 +10602,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   comparer's criterion; the √n is not. Checked in `runs/facings-write/aggregate.py`: 3.4 and 8.25 times finer for a
   fifth and a tenth missed, levelling off from 2 to 128 facings across; K telling the count growing as (n − 1)^0.52 to
   0.54, n·J level. Classical pieces, the assembly not searched. Refines R1807, R1804, R1659. No new number (R1698).
+- **R1819** (24 Dec 2026; Tom, of the wording offered: "yes, record the ruling and put it on the first page"). **No
+  place is preferred, as home or as what lies across from it, and what lies across is itself a relation space, which
+  takes a third to be possible. From these, mixture comes out, and the change of names, and the Cauchy. A finite K
+  is still put in. For a pair that no third could join, mixture and the change of names stay put in.** Worked out
+  from "yes, work out if one premise replaces the two" (`plans/possible-third.md`, `runs/possible-third/check.py`).
+  No place preferred leaves a stage bent evenly like a ball, flat or like a saddle (Helmholtz, Lie); on each, reads
+  crossing name the shares and every read is every mixture of its ends; three members alike, a reach ℓ apart, have
+  1/(1 + αs + s²) with α = 2 cos ℓ, 2 or 2 cosh ℓ. What lies across is a read only on the ball at a quarter turn,
+  where α = 0 and the quarter turn takes (a, b) to (−b, a). One K is enough. Widens "neither a nor b is preferred"
+  (R1739, R1761) from the two names to every place, and stands in place of R1741's second condition, which was
+  mixture in a small form. The premise is stronger than the two it stands for: they do not give it back. A third has
+  to be possible and no read holds one (R1817). Classical pieces, from memory; this use not searched for. Refines
+  R1741, R1742, R1739, R1751. No new number (R1698).
 - **R1818** (24 Dec 2026; Tom, of the wording offered: "yes, record the ruling"). **A read of K equal places misses
   something of every law. For a fine read the least that can be missed is J = π²/(12K²), and the Cauchy is the law
   that has it, alone but for a thumb and a power. This is a property of the stage, and nothing tests it or brings it
@@ -13980,6 +13993,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   finite K is still put in, so the read still rests on three things, and the premise is stronger than the two. The
   laws between the Cauchy and two buckets are the members' reach apart, on a stage bent like a ball, flat or like a
   saddle. One K fixes the density. A wording is offered, not ruled. No new number (R1698).
+- **R1819 recorded** (24 Dec 2026; Tom: "yes, record the ruling and put it on the first page"): *Reads and Writes*
+  "The model on one page", its three things for the read, what follows and its table; §2 "One premise in place of
+  two" and "What is put in"; §3; claims C0.4, C0.5, C2.12, C2.19; the state page's premises, its item 4a gone;
+  `plans/possible-third.md`, `plans/one-page-model.md`; CLAUDE.md, `docs/files.md`, the changes file.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
