@@ -813,3 +813,9 @@ Read 1997 added. C4.23 and the state page with it; no ruling changed.*
 *24 December 2026: R1813 (Tom: "yes, record the ruling that one read holds all"). §3, "A look and the turn": one read
 of K slots holds the whole relation space, and the pages' look, which holds half, is the drawing's, half of a read of
 2K. §6, "One look, and once round", says the look is half of a read. C3.10 is no longer open; the state page with it.*
+
+*24 December 2026: section 4 trimmed on point and band (Tom, asked whether to: "yes"). The passages after the ruling's
+own paragraph, which is unchanged (R1812), go from 1047 words to 822. The two runs on parts made by us stand together
+and first, then the superconducting rings, then the rings of fluid, told once. Taken out, and kept in the plans: some
+of POB's cases, the ring that keeps one count of seven, SCR's prediction on the band's width, and the stirring by
+hand. No limit, reference or claim changed, and no ruling.*
