@@ -1054,6 +1054,12 @@ goes alike and the waits are put in and not a stretch; what does the stretch in 
 what is read; and what a kept place saves. A line in §15's HND, two references, C5.23 and C5.24. The first page is
 unchanged. No new number (R1698).*
 
+*24 December 2026: R1833 (Tom, of the wording offered: "yes, record the ruling and add it to §5"). §5 has "A home that
+is drawn": something that yields to a push toward the thing can be both the place kept and the next home, by laws of
+motion put in; a hold limits it to what one read leaves; it gets there without a jump, so what keeps one place of the
+K at each act stays open. A line in the Closing's open questions, C5.25 and C5.26. The first page is unchanged. No new
+number (R1698).*
+
 *24 December 2026: R1834 (Tom, of the wording offered: "yes, record the ruling and replace "Not placed""). The first
 page's "Not placed", a row of discrete things and a mark still put in for the whole numbers, is replaced by "Used in
 saying the four, and not derived from them": a step taken again; its table has a row for *again*. §5 has "What a row

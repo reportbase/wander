@@ -1627,9 +1627,37 @@ from a fresh start, tell at most as many parts as 2K times all their goes togeth
 goes or more. With each kept place setting the next home, n − 1 reads of one go do it: 15 for sixteen bits, against
 16,384 goes with homes spread beforehand, and 15 reads and 32,767 goes with the waits doubled. So waiting saves reads,
 and only a kept place that sets the next home saves both. The home has then to be placed as finely as the thing is to
-be told, and what in the world would place it is not said. Checked in fractions, the knocks by simulation
+be told, and what could place it, though no finer than one read, is below (R1833). Checked in fractions, the knocks by simulation
 (`plans/stretch.md`, `runs/stretch/check.py`). The pieces are classical, finding a period by waiting longer among
 them; the sort, a place stretched against a turn gone through again, was not searched for.
+
+**A home that is drawn** (R1833). What keeps a place and what puts the next home there can be one thing. Say home is
+where something stands that yields to a push toward the thing, as a needle does to a field. That home is such a thing
+is a choice, and is named. Then where it comes to rest is the place kept, and the next home as well.
+
+Take a push that goes as ab/(a² + b²), a and b being how the thing stands from home, and a pace that goes with the push.
+The leftover slope then falls by the same factor in each equal wait, u = u₀e^(−ct), exactly, from any start but one
+just across. So nothing has to place home finely: the push fades as home comes near, and n bits take a wait in
+proportion to n. (For a needle it is the slope of half its turn that falls so.) It is home that is drawn here, and not
+the thumb, which §5a's plank drives.
+
+*What it takes.* A push, and the motion passed on, for with nothing passed on home swings through and out again for
+ever. Against knocks it takes a hold as well: friction, a dent, water turned to mud.
+
+*What a hold costs.* Home stops where the push falls to the hold, a little short of the thing, and a thing nearer than
+that does not move it. By the push above the places a hold cannot tell apart are alike wherever home stands, 2K of them
+right round, with K about π/2 times the greatest push over the hold: 3, 8 and 78 at holds of a quarter, a tenth and a
+hundredth, the greatest push being a half. This K is a limit on how fine, with one end only, and not a K found (R1811).
+Once home has stopped, waiting tells no more. So all the drawing in leaves log₂ 2K bits, what one read of K places
+leaves right round (R1821): it takes the place of one fine read, and not of a cycle that goes on. A thing just across
+gives no push either, and home cannot tell it from a thing at home.
+
+*What is kept so.* Home gets there without a jump, and where it stands is one of K only when told against another ring.
+So this is not the cycle above, which keeps one place of the K at each read, and what does that stays open (R1713).
+Grains that turn to the earth's field in still water and are then held in mud are a case nobody built, a bed of them
+keeping the direction better than one grain; but once held there is no next read. All of it is laws of motion put in,
+and it is one way and not a showing that every write is kept so. Checked in symbols and by simulation
+(`plans/next-home.md`, `runs/next-home/check.py`). The mechanics is classical; the reading was not searched for.
 
 **One pair, two uses.** The pair {0, 1} is the same in both acts (R1647). Read, its ends bound the relation space
 between any two members, the density over it, the nexus their equal share; written, the record keeps one end, and,
@@ -4833,7 +4861,8 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
   open (R1664, R1706), and so is how one answer comes to be left when a record is read (§15); what rests on it is
   provisional (R1713).
 - *What makes the next read start from the place kept* (§5; R1831), by a move or by the handover, which is a stretch.
-  A cycle needs it as much as the keeping.
+  A cycle needs it as much as the keeping. One thing can do both, a home that is drawn to the thing (§5; R1833), but
+  only as deep as one read, and with no place of the K kept at each act.
 - *What sets K for a thing* (R1659), *and what would set a tick* (§15; R1698). Until one of them is named, by routes
   physics does not already tie for K (R1802, R1805), the cycle predicts nothing of its own. The second is two questions
   (§11; R1788). What makes acts even is a part that comes back, or many meetings counted, and nothing in a cycle; what

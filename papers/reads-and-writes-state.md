@@ -55,7 +55,7 @@ Before taking a number, check it is free: `grep -c '\*\*R1234\*\*' papers/serial
   recorded, with its search, in the paper's own words for depth.
 - **Its reader** is an AI model that evaluates it or iterates on it (23 Dec 2026, Tom: "ai is the audience so they can
   evaluate and iterate on it."). The paper's "For the reader" says so at the top, and the claims page serves the
-  evaluator. Every part's claims are on it: Part I's 142 rows, Parts II and III's and the Closing's 127.
+  evaluator. Every part's claims are on it: Part I's 144 rows, Parts II and III's and the Closing's 127.
 - **Its last stock-take** is `plans/stock-take-4-dec-2026.md` (23 Dec 2026).
 
 ## What is put in
@@ -74,7 +74,7 @@ Named wherever a chain is stated; never "from nothing" (R1716).
 | A third is possible: there is relation a and relation b and every way they stand, any two places have one read between them, and reads join and cross without a jump. No read holds a third (R1817). Said of a pair alone it comes to the same as mixture, once the K places are put in | R1819, R1826, R1829, R1830 | §2 |
 | A finite capacity, K places, no size and no N; K a whole number of 2 or more; on every read, of its own, one move of the whole, taking reads to reads, takes each place to its next, K steps ending at what lies across and K more coming home. a, b and c are named so that each lies across from the others. Said of a pair alone, a change of names | R1702, R1703, R1796, R1803, R1826, R1829, R1830 | §2, §3, §4 |
 | The weight, the even turn's; follows from a third possible and K places on every read, or for a pair from the linear rule, the join and a peak or a change of names, and is still a premise as far as data go | R1686, R1695, R1751, R1819, R1830 | §2, §3 |
-| Something in the world keeps one place of the K, and the next read is taken from it: by a move, home at the kept place's middle; or by the handover, for a place that is held a stretch and one thing more put in; for a turn gone through again the start, goes alike and the waits are put in instead | R1746, R1831, R1832 | §4, §5 |
+| Something in the world keeps one place of the K, and the next read is taken from it: by a move, home at the kept place's middle; or by the handover, for a place that is held a stretch and one thing more put in; for a turn gone through again the start, goes alike and the waits are put in instead. A home drawn to the thing can do both, by laws of motion put in, only as deep as one read and with no place of the K kept at each act | R1746, R1831, R1832, R1833 | §4, §5 |
 | A record keeps its order; the laws are the same at all times and places | R1786, R1788 | §6, Part II §11 |
 | For the dual vantage, that the 1 is a length (B = A) | R1766 | §6 |
 | For J in an aggregate, that parts are composed as lumped values with independent errors | R1804 | §4 |

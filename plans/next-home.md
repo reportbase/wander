@@ -1,7 +1,7 @@
 # What in the world could put the next home at the kept place
 
 *Working note, 24 December 2026 (Tom: "yes, look into the next home"). Exact mathematics where it says so, and simple
-laws of motion put in; no run on data. Not ruled, and the paper is unchanged. Script and output: `runs/next-home/`. A
+laws of motion put in; no run on data. Ruled the same day, R1833. Script and output: `runs/next-home/`. A
 second Claude, briefed to break the first draft, found much wrong with it; "Put right", at the end.*
 
 **The question.** A cycle goes deep when each kept place sets the next home (R1831, R1832). Two things were left open:
@@ -119,12 +119,14 @@ where the hollow is the thing and nothing follows. It said a hold was always nee
 K found; set a full width against a spread, and so made keeping look dearer; and let the drawing go as deep as you
 like with a hold in it.
 
-## If it is ruled
+## Ruled, 24 December 2026 (R1833)
 
-The wording offered: *Say home is where something stands that yields to a push toward the thing, a choice, named. Then
-where it comes to rest can be both the place kept and the next home. It takes a push, the motion passed on, and,
-against knocks, a hold. The hold limits how finely home is placed, so that all the drawing in leaves what one read of
-as many places leaves. It gets there without a jump, and is one of K only when told against another ring. These are
-laws of motion put in, and it is one way and not every way. What keeps one place of the K at each act stays open.*
+Tom, of the wording offered: "yes, record the ruling and add it to §5".
 
-It would refine R1713, R1831 and R1832.
+> Say home is where something stands that yields to a push toward the thing, a choice, named. Then where it comes to
+> rest can be both the place kept and the next home. It takes a push, the motion passed on, and, against knocks, a
+> hold. The hold limits how finely home is placed, so that all the drawing in leaves what one read of as many places
+> leaves. It gets there without a jump, and is one of K only when told against another ring. These are laws of motion
+> put in, and it is one way and not every way. What keeps one place of the K at each act stays open.
+
+It refines R1713, R1831 and R1832. The paper has it in §5, "A home that is drawn".
