@@ -209,8 +209,6 @@ level the J of the level above as its criterion determines the nest with no numb
 of the parts' over two written levels and the eleventh over three (`runs/cfk/cfk6.py`, `cfk7.py`)." That is Tom's to
 rule; until then the paper stands as ruled.
 
-**Added** (24 Dec 2026, Tom: "yes"): the sentence is in §4, recorded under R1810, with C4.25.
-
 **Added** (24 Dec 2026, Tom: "Add and record"): the sentence is in §4, recorded under R1809.
 
 ## The chain brought up to date a fourth time (24 Dec 2026, after MBY and MBM runs 1 to 3)
@@ -253,6 +251,8 @@ it could add: "Built bit by bit against a moving stream the K the cycle holds go
 a measured one, the wind's direction at Jena, it is set by the stream's own times to leave a slot, written over its
 spells (`runs/mbm/mbm.py`, `mbm3.py`): the cycle's K on the wind, not the wind's." That is Tom's to rule; until then the
 paper stands as ruled.
+
+**Added** (24 Dec 2026, Tom: "yes"): the sentence is in §4, recorded under R1810, with C4.25.
 
 ## Refinements since, held with it
 
