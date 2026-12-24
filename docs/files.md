@@ -1,3 +1,8 @@
+*`plans/preferred-place.md` (24 Dec 2026, Tom: "yes", to working out the row on some place preferred).* With no member
+preferred and K places alike on every read between them, no place can be; a preferred place needs a read without its K
+places, and is then the third member. Offered, not ruled: "no member" in place of "no place". *Reads and Writes* §2,
+C2.21. Check: `runs/preferred-place/check.py`, its output beside it.
+
 *`plans/rtm-plan.md` and `runs/rtm/` (24 Dec 2026, Tom: "what's next"; "plan the two routes"; held, not ruled).* RTM run
 1: the byte's two routes (R1664, R1665, BYS) against a moving stream. MBY's cycle run twice on the same streams with the
 same reads, count and depth rule: P, the paint moved, slots on the stage's fixed grid, an address, a dropped bit keeping

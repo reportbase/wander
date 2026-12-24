@@ -14068,6 +14068,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   Writes* "The model on one page", its paragraph on a pair and three rows of its table, §2 "Which pairs a third
   could join" and "What is put in"; claim C0.4; the state page, its item 4b gone; `plans/swing-third.md`,
   `plans/possible-third.md`; CLAUDE.md, `docs/files.md`, the changes file.
+- **If some place were preferred** (24 Dec 2026; Tom: "yes", to working out the first page's row).
+  `plans/preferred-place.md`, `runs/preferred-place/check.py`. With none of a, b and c preferred and K places alike
+  on each read between them, K of 2 or more, the steps leave no place preferred: two of them make a turn that never
+  comes home. With K places about c alone, c can stand apart by any law and the pair keeps its Cauchy. So R1819 puts
+  in more than it needs; a wording is offered, not ruled. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

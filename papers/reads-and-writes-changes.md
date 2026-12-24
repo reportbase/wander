@@ -920,3 +920,7 @@ eighth, missed under R1820. No new number (R1698).*
 pivot and the picked point, and the read's unit; laid from home it ends at the nexus. §3 "The nexus is the thumb"
 becomes "The thumb ends at the nexus"; §2, §3 "Nothing picks a point" and two passages of §5a agree with it, and the
 physics paper's paragraph. C3.15 is new, C5a.4 reworded. No new number (R1698).*
+
+*24 December 2026: if some place were preferred (Tom: "yes", to working out that row of the first page's table). §2
+gains the passage of that name, the row is filled, and C2.21 and the state page's item 4b go with it. That no member
+is preferred turns out to be enough; a wording is offered and nothing is ruled. No new number (R1698).*
