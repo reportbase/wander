@@ -623,7 +623,7 @@ searched.
 
 The section goes in five parts: what a read is, held in K slots that close into a ring; the read by itself, with
 nothing said of what is read; what the single vantage forces, a point, a capacity and a map together; N, which is
-never read; and what K slots hold, and what they are calibrated against. It ends with a drawing of a look, not ruled.
+never read; and what K slots hold, and what they are calibrated against. It ends with a drawing of a look.
 
 **What a read is.** A read holds a relation space whole: every way a and b stand, from home to the horizon, with the
 density over it, at once (R1540, R1584). It is one act, discrete, with no duration; what is continuous is the map it
@@ -814,20 +814,21 @@ classical theorem, and each has had a first working, in exact fractions or to 30
   it. To place a thing N thumbs out to within a thumb takes K = (π/2)(1 + N²) slots, about 2 log₂ N bits. This lands on
   the step and the reach as they are already tied (R1659) and adds only where the unit comes from.
 
-**A look and the turn** (the pages' reading, not ruled). *K, the capacity to read* lays the relation space as a fixed
-hemisphere about a pivot and a look as one hemisphere from it. The turn at the pivot, a unit pair (p, q), moves only
-the look's centre, and once round it carries the centre over the whole relation space, equal turn equal weight: from
-the turn, t = q/(1 + p) and u = t/(1 + √(1 + t²)) give b's share (1 − u)/2; back, all in fractions, u = 1 − 2x, t =
-2u/(1 − u²) and the pair ((1 − t²), 2t)/(1 + t²). Facing behind, (−1, 0), there is no centre: halving the turn has two
-answers, and the centre goes from all a to all b there, the join (R1704). The look holds half the relation space about
-its centre, laid as K equal arcs, so a slot is 1/K of the look and 1/2K of the whole, once round the turn is 2K slots,
-and one slot among K is log₂ K bits. A turn of one slot is the quarter turn (0, 1) halved, (1 + p, q) made a unit, once
-for each doubling of K: a root a halving, no angle. Near an edge the look's slots run through the join. Laid flat on
-the line ahead, slot j meets it at the slope of its turn from straight ahead, which is the games toolbar's layout: on a
-strip 2.4 radii either way 2 of 2, 2 of 4, 6 of 8, 12 of 16, 24 of 32 and 48 of 64 slots fall. This stands against
-"Throttled to K", above, which puts the whole relation space in K slots (R1630, R1675): on the pages the whole takes
-two looks. The factor of two is the drawing's choice, the inner hemisphere holding the whole in a half turn and the
-turn needing a whole one, and which is the read's is Tom's to say.
+**A look and the turn.** One read of K slots holds the whole relation space, home to the horizon, as "Throttled to K",
+above, has it; a look that holds half of it is a drawing's, not the read's (R1813). *K, the capacity to read* lays the
+relation space as a fixed hemisphere about a pivot and a look as one hemisphere from it. The turn at the pivot, a unit
+pair (p, q), moves only the look's centre, and once round it carries the centre over the whole relation space, equal
+turn equal weight: from the turn, t = q/(1 + p) and u = t/(1 + √(1 + t²)) give b's share (1 − u)/2; back, all in
+fractions, u = 1 − 2x, t = 2u/(1 − u²) and the pair ((1 − t²), 2t)/(1 + t²). Facing behind, (−1, 0), there is no centre:
+halving the turn has two answers, and the centre goes from all a to all b there, the join (R1704). The look holds half
+the relation space about its centre, laid as K equal arcs, so a slot is 1/K of the look and 1/2K of the whole, once
+round the turn is 2K slots, and one slot among K is log₂ K bits. A turn of one slot is the quarter turn (0, 1) halved,
+(1 + p, q) made a unit, once for each doubling of K: a root a halving, no angle. Near an edge the look's slots run
+through the join. Laid flat on the line ahead, slot j meets it at the slope of its turn from straight ahead, which is
+the games toolbar's layout: on a strip 2.4 radii either way 2 of 2, 2 of 4, 6 of 8, 12 of 16, 24 of 32 and 48 of 64
+slots fall. So on the page the whole takes two looks. The factor of two is the drawing's choice, the inner hemisphere
+holding the whole in a half turn and the turn needing a whole one. Two looks back to back lay 2K equal slots over the
+whole, as many as one read of 2K slots, so a look drawn at K is half of a read of 2K and as fine as that read is.
 
 ## 4. Things are writes
 
@@ -1889,11 +1890,11 @@ off it otherwise, by a ratio that tends to 2e^(−γ) = 1.1229 where every ring 
 (classical; Mertens). A known number reached by the read's route still counts by that agreement, never by the single
 vantage beating the dual (R1651).
 
-**One look, and once round** (the pages' reading, not ruled). One look from the pivot is the single vantage: K
-pointers, each pointing at whatever is there, nothing kept from one look to the next. *K on a straight relation space*
-can also turn the pivot once round, a slot at a time, and store what the centre found at each step: 2K finds, evenly
-in weight (at K = 8, from 50 : 50 toward all a, through one join, and back from all b), the turn ending where it
-began.
+**One look, and once round** (the pages' reading, not ruled). One look from the pivot is the single vantage's as the
+page draws it, half of a read (§3; R1813): K pointers, each pointing at whatever is there, nothing kept from one look to
+the next. *K on a straight relation space* can also turn the pivot once round, a slot at a time, and store what the
+centre found at each step: 2K finds, evenly in weight (at K = 8, from 50 : 50 toward all a, through one join, and back
+from all b), the turn ending where it began.
 
 That is a record of the whole at the slots' resolution, counted find by find, with no π and nothing declared (R1607).
 R1667 names the record of many writes, counted, a third way to the whole beside the dual vantage, which joins every

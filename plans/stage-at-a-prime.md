@@ -1301,7 +1301,9 @@ found from inside by composing until home returns. Counted in scratch on the 348
   turn (k − f)·π/n, set down by its slope): on a strip 2.4 radii either way 2 of 2, 2 of 4, 6 of 8, 12 of 16, 24 of 32
   and 48 of 64 slots fall. Doubling K halves the slot and adds a bit and leaves the look's half unchanged. Not ruled,
   and set against R1630 and R1675, which put the whole relation space, home to the horizon, in K slots: here the whole
-  takes two looks, once round the turn. Nothing run in the repo; no new number (R1698).
+  takes two looks, once round the turn. Nothing run in the repo; no new number (R1698). *Ruled 24 December 2026
+  (R1813; Tom: "yes, record the ruling that one read holds all"): one read of K slots holds the whole, and the two
+  looks are the drawing's; a look drawn at K is half of a read of 2K.*
 - **The relation space laid straight, the Cauchy in the look.** (21 Dec 2026; Tom: "I'm wondering if the inner
   hemisphere should be uniform and cauchy used only in the outer circle."; then "yes, try in a new demo.") A third
   page, "K on a straight relation space", built from the second, lays the relation space as the chord a + b = 1, even

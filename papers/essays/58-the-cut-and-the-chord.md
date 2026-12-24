@@ -88,10 +88,10 @@ and no angle. Laid flat on the line ahead, each slot lands at the slope of its t
 the edge ones without end, which is the games toolbar: on a strip 2.4 radii either way, 6 of 8 slots fall, 12 of 16, 48
 of 64.
 
-Here the pages part from a ruling, and the essay says so rather than smoothing it. *Reads and Writes* puts the whole
-relation space, home to the horizon, in K slots (R1630, R1675). On the pages the whole takes two looks. The factor of
-two is a choice in the drawing, the inner hemisphere holding the whole in a half turn and the turn needing a whole one.
-Which is the read's has not been ruled.
+The look is the drawing's and not the read's (R1813). One read holds the whole relation space, home to the horizon, in
+K slots (R1630, R1675). On the pages the whole takes two looks, because the inner hemisphere holds the whole in a half
+turn and the turn needs a whole one. Two looks back to back lay 2K equal slots over the whole, so a look drawn at K is
+half of a read of 2K.
 
 ## Both vantages on one page
 
@@ -135,8 +135,8 @@ not the double vantage's declared circle but usually agrees with it. And the sam
 million. The cut shot puts all of it on a pool table: a direction's two parts on the chord, the nexus at 45°, and two
 balls' shared total beside it as the buckets it is.
 
-Open: whether a look holds half the relation space or all of it; whether the point behind is the join; whether the
-double vantage is the turn and its record. Those are Tom's to rule.
+Open: whether the point behind is the join; whether the double vantage is the turn and its record. Those are Tom's to
+rule.
 
 ---
 
@@ -145,7 +145,7 @@ round, the current look, K as the look's capacity, the relation space laid strai
 the cut shot, one demo and both vantages); *Reads and Writes* §1, "Laid straight", §2, "On shares the density is mild",
 §3, "A look and the turn", §6, "One look, and once round" and "Swap what is pointed at", and §14, "The cut shot on the
 chord" and "The pool engine is the single vantage in code"; the rulings R1604, R1607, R1667, R1686, R1689, R1704,
-R1710, R1711 and R1728 to R1731 in `papers/serial-parallel-nowhere.md`; `pool-engine.js`. Classical: the ninety-degree
+R1710, R1711, R1728 to R1731 and R1813 in `papers/serial-parallel-nowhere.md`; `pool-engine.js`. Classical: the ninety-degree
 rule of pool (equal elastic spheres); the circle's rational parametrisation; the simplex and the projective line.
 Pages: https://claude.ai/artifact/29PMqCQ5p7QusswrCNgUw4, https://claude.ai/artifact/Egc2ZchykWHw7B16XmCN3B,
 https://claude.ai/artifact/S62PxwtRZb7jTYZHNFXazg.*

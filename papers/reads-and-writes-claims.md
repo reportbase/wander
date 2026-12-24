@@ -156,7 +156,7 @@ C16 by section, then CL for the Closing.
 | C3.7 | Equal-weight slots carry the most bits. On LIGO strain and KiDS shapes, K = 2 to 64, the Cauchy's slots came within 3·10⁻⁵ to 2.6·10⁻⁴ bits of log₂ K; the chord's equal steps fell short by up to 0.0310378 = (4G/π − ln π)/ln 2. | measured | BIT run 1; EUC | | R1644 | §3 "Equal slots carry the most" |
 | C3.8 | K equal slots hold sinc²(π/2K) of the Fisher information about the nexus: 8/π² at K = 2, rising as 1 − π²/(12K²). | exact | KAL; `plans/information-theory.md` | | | §3 "What K slots hold of the whole" |
 | C3.9 | The slots' edges are laid from the map and K alone, by the handover's signs, with no total and no π. | exact | `plans/calibrated-capacity.md` | | R1700 | §3 "Calibrated against the map" |
-| C3.10 | Whether the whole relation space is in two looks (the pages) or in one read of K slots. | open | | | R1630, R1704 | §3 "A look and the turn" |
+| C3.10 | One read of K slots holds the whole relation space; the pages' look, which holds half of it in K slots, is the drawing's, half of a read of 2K. | reading | `k-capacity.html` | | R1630, R1675, R1704, R1813 | §3 "A look and the turn" |
 
 ### §4. Things are writes
 

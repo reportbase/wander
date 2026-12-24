@@ -1,3 +1,7 @@
+*R1813 recorded (24 Dec 2026, Tom: "yes, record the ruling that one read holds all").* One read of K slots holds the
+whole relation space; the two looks of `k-capacity.html` and `k-chord.html`, each holding half, are the drawing's. The
+pages are unchanged. *Reads and Writes* §3 and §6, C3.10, essay 58, `plans/stage-at-a-prime.md` §8.
+
 *`plans/mbm-plan.md` and `runs/mbm/` (24 Dec 2026, Tom: "plan a measured stream"; held, not ruled).* MBM run 1: MBY's
 moving byte on a measured stream, the wind's direction at the Max Planck Institute for Biogeochemistry's Jena station,
 10-minute rows 2009–2016 (the TensorFlow tutorials' copy, storage.googleapis.com, sha256 63d75750…8ba5b, not committed;
