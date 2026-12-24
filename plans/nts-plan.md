@@ -104,3 +104,45 @@ free parameter.
 nothing of which streams in the world share a part. That a ratio cancels a common factor is classical (common-mode
 rejection); the assembly with the cycle is not searched.
 
+
+### Run 2: predictions (24 Dec 2026, Tom: "plan the measured pair"; written and committed before the run)
+
+A measured pair from the same Jena file (MBM's zip, sha256 checked): the actual vapour pressure VPact and the saturation
+vapour pressure VPmax, 420,551 rows at 10 minutes, none zero. Their share VPact/VPmax is the relative humidity (the
+file's own rh agrees to 0.0074). Both rise and fall with the temperature, VPmax by it alone, VPact as far as the air's
+water follows it. The relation's place is u = (2/π) atan(VPact/VPmax); its nexus, VPact = VPmax, is saturation, which
+the stream touches (0.44% of rows at a share of 1) and does not cross. Each pressure alone is read against a fixed unit,
+its own median over the record (8.86 and 11.82 mbar), where its slope on the stage is steepest: the baseline's best
+case. RTM's moved-pivot cycle, unchanged, at cadences of 1, 2, 4 and 8 rows.
+
+**Worked first, from the streams alone** (no cycle run): MBM's law written without σ, the depth n_m where a stream's
+mean time to leave a slot of width 2⁻ⁿ from its middle equals π²/(8J(2ⁿ)) acts, measured on each stream's own first
+passages from about 4,000 evenly spaced starts and interpolated in half bits (a scratch run, its code carried into the
+script):
+
+| cadence | n_m humidity | n_m VPact | n_m VPmax |
+| --- | --- | --- | --- |
+| 1 | 3.100 | 3.251 | 2.944 |
+| 2 | 2.875 | 2.989 | 2.677 |
+| 4 | 2.682 | 2.740 | 2.425 |
+| 8 | 2.504 | 2.498 | 2.204 |
+
+So the law already says what the relation gains here. It is steadier than VPmax, by 0.16 to 0.30 bits: the temperature
+that moves VPmax moves VPact partly with it, and that part leaves the share. It is not steadier than VPact by itself, by
+0.15 bits at 10 minutes and nothing at 80: the air's water moves slowly, and the share carries the temperature's daily
+swing that VPact does not. A shared part cancels only as far as it is shared.
+
+- **M1 (each held to its stream's law).** Each of the three cycles' mean depth, over the settled acts (the first tenth
+  burned, as in MBM), lies in [n_m − 0.5, n_m + 0.25] at each cadence (MBY's band, held on the wind in MBM Z1).
+- **M2 (the relation deeper than VPmax).** The humidity cycle holds deeper than the VPmax cycle at each cadence, as the
+  laws' gaps (+0.16 to +0.30) give.
+- **M3 (VPact deeper than the relation).** The VPact cycle holds deeper than the humidity cycle at cadences 1 and 2,
+  where the laws' gaps are 0.15 and 0.11 bits; none is predicted at 4 and 8 (0.06, −0.01).
+- **M4 (the count exact).** Each cycle's count agrees with whether the stream is in its kept slot in every act, tested
+  in whole numbers (the pressures are read to 0.01 mbar; RTM run 2's lesson).
+
+Kills: M1, the law met on one measured direction is not carried to a measured relation or to an amount read against a
+unit; M2 or M3, the cycle's depth does not follow what the two streams share, as the law has it; M4, a script error.
+Reported, not predicted: the gaps at 4 and 8, and the acts at saturation, whether the humidity cycle's kept slot then
+holds the nexus. Script `runs/nts/nts2.py`, output `run2.txt`.
+
