@@ -3698,8 +3698,8 @@ and square). The points of Schwindt, Kwiat and Englert (1999), as ERA read them 
 a read of the third party that is never wrong, and sometimes gives no answer, answers with chance 1 − a exactly
 (Ivanovic 1987; Dieks and Peres 1988), so a record can be read all or nothing and is not kept so. After the meeting
 the two are left equally mixed, each alone short of the same amount, and together short of nothing (741 slopes,
-exact). A thousand meetings at a = 99/101 leave 2·10⁻⁹ of the contrast, never nought (Zurek's many holders of one
-record). Quantum mechanics is put in, the seven points are one experiment's, and the chord against the arc as the
+exact). A thousand meetings at a = 99/101 leave 2·10⁻⁹ of the contrast, never nought (Zurek's many holders
+of one record, 2003). Quantum mechanics is put in, the seven points are one experiment's, and the chord against the arc as the
 test was looked for in two searches and not found, which is thin.
 
 **What follows.** So on these measurements a write lands at a meeting, by the count of meetings and on no tick; its
@@ -3723,7 +3723,7 @@ slot, and is read at K = 2 with the density 1/(1 + s²) as its chance.
 slope's size from its pivot and not its side: a slot and its mirror image in the pivot are not told apart, and with one
 pivot the eight slots are five classes however many reads (2.25 of log₂ 5 = 2.32 bits at 64 reads). The play moves the
 pivot (R1665); four pivots an eighth of a turn apart tell every two slots apart, neighbours at the pair's own overlap.
-No read tells two slots apart at less than their own overlap (Fuchs and Caves 1994): the loss DCH measured and the
+No read tells two slots apart at less than their own overlap (Fuchs and Caves 1995): the loss DCH measured and the
 record's gain are two sides of one meeting, and the gain is never the faster.
 
 **What a read holds.** One read holds 0.45 bits at full contrast and c²/(4 ln 2) at small contrast c, the level start
@@ -4763,107 +4763,117 @@ search that day, the rest are not checked against the originals.*
 - Fischer, M. C., Gutiérrez-Medina, B. and Raizen, M. G. (2001). Observation of the quantum Zeno and anti-Zeno effects
   in an unstable system. *Physical Review Letters* 87, 040402.
 - Fock, V. and Krylov, N. (1947). On the uncertainty relation between time and energy. *Journal of Physics (USSR)* 11,
-  112–120.
+  112–120. (Not opened; as Khalfin gives it.)
 - Itano, W. M., Heinzen, D. J., Bollinger, J. J. and Wineland, D. J. (1990). Quantum Zeno effect. *Physical Review A*
   41, 2295–2300.
 - Khalfin, L. A. (1958). Contribution to the decay theory of a quasi-stationary state. *Soviet Physics JETP* 6,
-  1053–1063.
+  1053–1063. (In Russian, December 1957: 33, 1371–1382.)
 - Kofman, A. G. and Kurizki, G. (2000). Acceleration of quantum decay processes by frequent observations. *Nature* 405,
-  546–550.
+  546–550. (Read in their longer account, arXiv:quant-ph/0102002.)
 - Mandelstam, L. and Tamm, I. (1945). The uncertainty relation between energy and time in non-relativistic quantum
-  mechanics. *Journal of Physics (USSR)* 9, 249–254.
+  mechanics. *Journal of Physics (USSR)* 9, 249–254. (Not opened; as Margolus and Levitin give it.)
 - Margolus, N. and Levitin, L. B. (1998). The maximum speed of dynamical evolution. *Physica D* 120, 188–195.
+  arXiv:quant-ph/9710043.
 - Misra, B. and Sudarshan, E. C. G. (1977). The Zeno's paradox in quantum theory. *Journal of Mathematical Physics* 18,
-  756–763.
+  756–763. (Abstract only.)
 - Paley, R. E. A. C. and Wiener, N. (1934). *Fourier Transforms in the Complex Domain*. American Mathematical Society.
+  (Not opened; the theorem as Khalfin gives it.)
 - Wang, P., Luan, C.-Y., Qiao, M., Um, M., Zhang, J., Wang, Y., Yuan, X., Gu, M., Zhang, J. and Kim, K. (2021). Single
   ion qubit with estimated coherence time exceeding one hour. *Nature Communications* 12, 233.
 
-*Added with ZNO, 18 December 2026, as they are usually cited. Fischer et al. and Wang et al. were read in their arXiv
-e-prints (quant-ph/0104035, 2008.00251); the rest are from memory and not checked against the originals.*
+*Added with ZNO, 18 December 2026. Fischer et al. and Wang et al. were read in their arXiv e-prints (quant-ph/0104035,
+2008.00251); the rest checked on 24 December 2026 (`plans/references-check.md`).*
 
 - Chapman, M. S., Hammond, T. D., Lenef, A., Schmiedmayer, J., Rubenstein, R. A., Smith, E. and Pritchard, D. E.
   (1995). Photon scattering from atoms in an atom interferometer: coherence lost and regained. *Physical Review
-  Letters* 75, 3783–3787.
-- Gallis, M. R. and Fleming, G. N. (1990). Environmental and thermal decoherence. *Physical Review A* 42, 38–48.
-- Helstrom, C. W. (1976). *Quantum Detection and Estimation Theory*. Academic Press.
+  Letters* 75, 3783–3787. (Abstract only.)
+- Gallis, M. R. and Fleming, G. N. (1990). Environmental and spontaneous localization. *Physical Review A* 42, 38–48.
+  (Not opened; as Tegmark gives it.)
+- Helstrom, C. W. (1976). *Quantum Detection and Estimation Theory*. Academic Press. (Not opened; the best read
+  of two states as Fuchs's thesis, arXiv:quant-ph/9601020, gives it.)
 - Hornberger, K., Uttenthaler, S., Brezger, B., Hackermüller, L., Arndt, M. and Zeilinger, A. (2003). Collisional
   decoherence observed in matter wave interferometry. *Physical Review Letters* 90, 160401.
 - Joos, E. and Zeh, H. D. (1985). The emergence of classical properties through interaction with the environment.
-  *Zeitschrift für Physik B* 59, 223–243.
+  *Zeitschrift für Physik B* 59, 223–243. (Not opened; as Joos's later review, arXiv:quant-ph/9803052, gives it.)
 - Kokorowski, D. A., Cronin, A. D., Roberts, T. D. and Pritchard, D. E. (2001). From single- to multiple-photon
   decoherence in an atom interferometer. *Physical Review Letters* 86, 2191–2195.
 - Pfau, T., Spälter, S., Kurtsiefer, C., Ekstrom, C. R. and Mlynek, J. (1994). Loss of spatial coherence by a single
-  spontaneous emission. *Physical Review Letters* 73, 1223–1226.
+  spontaneous emission. *Physical Review Letters* 73, 1223–1226. (Abstract only.)
 - Stern, A., Aharonov, Y. and Imry, Y. (1990). Phase uncertainty and loss of interference: a general picture. *Physical
-  Review A* 41, 3436–3448.
+  Review A* 41, 3436–3448. (Abstract only.)
 - Tegmark, M. (1993). Apparent wave function collapse caused by scattering. *Foundations of Physics Letters* 6,
-  571–590.
+  571–590. arXiv:gr-qc/9310032.
 - Zurek, W. H. (1991). Decoherence and the transition from quantum to classical. *Physics Today* 44(10), 36–44.
+  (Read in his revision of 2002, arXiv:quant-ph/0306072.)
+- Zurek, W. H. (2003). Decoherence, einselection, and the quantum origins of the classical. *Reviews of Modern Physics*
+  75, 715–775. arXiv:quant-ph/0105127.
 
-*Added with DCH, 19 December 2026, as they are usually cited. Kokorowski et al. and Hornberger et al. were read in
-their arXiv e-prints (quant-ph/0009044, quant-ph/0303093); the rest are from memory and not checked against the
-originals.*
+*Added with DCH, 19 December 2026, and Zurek 2003 with the check. Kokorowski et al. and Hornberger et al. were read in
+their arXiv e-prints (quant-ph/0009044, quant-ph/0303093); the rest checked on 24 December 2026
+(`plans/references-check.md`).*
 
 - Bauer, M. and Bernard, D. (2011). Convergence of repeated quantum nondemolition measurements and wave-function
-  collapse. *Physical Review A* 84, 044103.
+  collapse. *Physical Review A* 84, 044103. arXiv:1106.4953.
 - Brune, M., Haroche, S., Lefevre, V., Raimond, J.-M. and Zagury, N. (1990). Quantum nondemolition measurement of small
   photon numbers by Rydberg-atom phase-sensitive detection. *Physical Review Letters* 65, 976–979.
+  (Abstract only.)
 - Chernoff, H. (1952). A measure of asymptotic efficiency for tests of a hypothesis based on the sum of observations.
-  *Annals of Mathematical Statistics* 23, 493–507.
+  *Annals of Mathematical Statistics* 23, 493–507. (Abstract only.)
 - Cramér, H. (1938). Sur un nouveau théorème-limite de la théorie des probabilités. *Actualités Scientifiques et
   Industrielles* 736, 5–23. (Read in Touchette's translation, arXiv:1802.05988, which gives the pages as 2–23.)
-- Fuchs, C. A. and Caves, C. M. (1994). Ensemble-dependent bounds for accessible information in quantum mechanics.
-  *Physical Review Letters* 73, 3047–3050.
+- Fuchs, C. A. and Caves, C. M. (1995). Mathematical techniques for quantum communication theory. *Open Systems and
+  Information Dynamics* 3, 345–356. arXiv:quant-ph/9604001.
 - Guerlin, C., Bernu, J., Deléglise, S., Sayrin, C., Gleyzes, S., Kuhr, S., Brune, M., Raimond, J.-M. and Haroche, S.
   (2007). Progressive field-state collapse and quantum non-demolition photon counting. *Nature* 448, 889–893.
   arXiv:0707.3880.
 
-*Added with QND, 19 December 2026, as they are usually cited. Guerlin et al. was read in its arXiv e-print (0707.3880);
-the rest are from memory and not checked against the originals.*
+*Added with QND, 19 December 2026. Guerlin et al. was read in its arXiv e-print (0707.3880); the rest checked on
+24 December 2026 (`plans/references-check.md`).*
 
 - Björk, G. and Karlsson, A. (1998). Complementarity and quantum erasure in welcher Weg experiments. *Physical Review
-  A* 58, 3477–3483.
-- Englert, B.-G. and Bergou, J. A. (2000). Quantitative quantum erasure. *Optics Communications* 179, 337–355.
+  A* 58, 3477–3483. (Abstract only.)
+- Englert, B.-G. and Bergou, J. A. (2000). Quantitative quantum erasure. *Optics Communications* 179, 337–355. (Not
+  opened; what it says not checked.)
 - Ma, X.-S., Kofler, J., Qarry, A., Tetik, N., Scheidl, T., Ursin, R., Ramelow, S., Herbst, T., Ratschbacher, L.,
   Fedrizzi, A., Jennewein, T. and Zeilinger, A. (2013). Quantum erasure with causally disconnected choice. *Proceedings
   of the National Academy of Sciences* 110, 1221–1226. arXiv:1206.6578.
 - Schwindt, P. D. D., Kwiat, P. G. and Englert, B.-G. (1999). Quantitative wave-particle duality and nonerasing quantum
   erasure. *Physical Review A* 60, 4285–4290. arXiv:quant-ph/9908072.
 - Scully, M. O. and Drühl, K. (1982). Quantum eraser: a proposed photon correlation experiment concerning observation
-  and "delayed choice" in quantum mechanics. *Physical Review A* 25, 2208–2216.
+  and "delayed choice" in quantum mechanics. *Physical Review A* 25, 2208–2213. (Abstract only.)
 
-*Added with ERA, 19 December 2026, as they are usually cited. Schwindt et al. and Ma et al. were read in their arXiv
-e-prints (quant-ph/9908072 and 1206.6578); the rest are from memory and not checked against the originals.*
+*Added with ERA, 19 December 2026. Schwindt et al. and Ma et al. were read in their arXiv e-prints (quant-ph/9908072 and
+1206.6578); the rest checked on 24 December 2026 (`plans/references-check.md`).*
 
 - Berry, D. W. and Wiseman, H. M. (2000). Optimal states and almost optimal adaptive measurements for quantum
-  interferometry. *Physical Review Letters* 85, 5098–5101.
+  interferometry. *Physical Review Letters* 85, 5098–5101. arXiv:quant-ph/0009117.
 - Cleve, R., Ekert, A., Macchiavello, C. and Mosca, M. (1998). Quantum algorithms revisited. *Proceedings of the Royal
-  Society of London A* 454, 339–354.
+  Society of London A* 454, 339–354. arXiv:quant-ph/9708016.
 - Fejér, L. (1904). Untersuchungen über Fouriersche Reihen. *Mathematische Annalen* 58, 51–69.
 - Higgins, B. L., Berry, D. W., Bartlett, S. D., Wiseman, H. M. and Pryde, G. J. (2007). Entanglement-free
   Heisenberg-limited phase estimation. *Nature* 450, 393–396. arXiv:0709.2996.
 - Holevo, A. S. (1984). Covariant measurements and imprimitivity systems. *Lecture Notes in Mathematics* 1055, 153–172.
+  (Not opened; the variance as Berry and Wiseman give it.)
 - Kitaev, A. Yu. (1995). Quantum measurements and the Abelian stabilizer problem. arXiv:quant-ph/9511026.
 
-*Added with HND, 19 December 2026, as they are usually cited. Higgins et al. was read in its arXiv e-print (0709.2996);
-the rest are from memory and not checked against the originals.*
+*Added with HND, 19 December 2026. Higgins et al. was read in its arXiv e-print (0709.2996); the rest checked on
+24 December 2026 (`plans/references-check.md`).*
 
 - Griffiths, R. B. and Niu, C.-S. (1996). Semiclassical Fourier transform for quantum computation. *Physical Review
-  Letters* 76, 3228–3231.
+  Letters* 76, 3228–3231. arXiv:quant-ph/9511007.
 - Martín-López, E., Laing, A., Lawson, T., Alvarez, R., Zhou, X.-Q. and O'Brien, J. L. (2012). Experimental realization
   of Shor's quantum factoring algorithm using qubit recycling. *Nature Photonics* 6, 773–776. arXiv:1111.4147.
 - Monz, T., Nigg, D., Martinez, E. A., Brandl, M. F., Schindler, P., Rines, R., Wang, S. X., Chuang, I. L. and Blatt,
   R. (2016). Realization of a scalable Shor algorithm. *Science* 351, 1068–1070. arXiv:1507.08852.
 - Mosca, M. and Ekert, A. (1999). The hidden subgroup problem and eigenvalue estimation on a quantum computer. *Lecture
-  Notes in Computer Science* 1509, 174–188.
+  Notes in Computer Science* 1509, 174–188. arXiv:quant-ph/9903071.
 - Parker, S. and Plenio, M. B. (2000). Efficient factorization with a single pure qubit and log N mixed qubits.
-  *Physical Review Letters* 85, 3049–3052.
+  *Physical Review Letters* 85, 3049–3052. arXiv:quant-ph/0001066.
 - Shor, P. W. (1997). Polynomial-time algorithms for prime factorization and discrete logarithms on a quantum computer.
-  *SIAM Journal on Computing* 26, 1484–1509.
+  *SIAM Journal on Computing* 26, 1484–1509. arXiv:quant-ph/9508027.
 
-*Added with SFT, 19 December 2026, as they are usually cited. Martín-López et al. and Monz et al. were read in their
-arXiv e-prints; the rest are from memory and not checked against the originals.*
+*Added with SFT, 19 December 2026. Martín-López et al. and Monz et al. were read in their arXiv e-prints; the rest
+checked on 24 December 2026 (`plans/references-check.md`).*
 
 - Ward, W. (1988). Proportionate rocker balance. US Patent 4,792,002.
 

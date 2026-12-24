@@ -764,3 +764,8 @@ it), and that handed and found differ in what K is. No ruling changed.*
 and not Barbour and Bertotti 1982 (§6); Hermite 1848 is "Note de M. Hermite"; Dickson 1923 counts three systems of whole
 octets where there are seven; Hamilton 1843 gives the quadruples' product and turns no direction; the Farey gaps' law is
 Hall's, 1970. Each entry now says what was read of it. One reference added. No claim of the series changed.*
+
+*24 December 2026: the physics references marked as from memory, checked (Tom: "yes, check the physics references";
+`plans/references-check.md`, "The physics groups"). Put right: that no read tells two slots apart at less than their own
+overlap is Fuchs and Caves 1995, not 1994; Gallis and Fleming 1990 is "Environmental and spontaneous localization";
+Scully and Drühl 1982 ends at 2213; Zurek's many holders of one record is Zurek 2003, added. No claim changed.*

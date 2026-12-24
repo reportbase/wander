@@ -334,6 +334,11 @@ ruled" on the state page. The word "judge" is not used in it (Tom).
 
 *What a write is, one candidate (22 Dec 2026, Tom: "Work on the write").* `plans/what-is-a-write.md`, checked by `runs/what-is-a-write/check.py`: a write is what the reads do not hold, kept where a later read can meet it. Two kinds are dropped, which one of K and the size. The first has to jump because the read's places are joined into a ring; the second does not until it is counted in a unit. Nine uses of the word are tried on it, six fit and three fit in part. Nothing is ruled and the paper is unchanged; the question left for Tom is whether a bare size, with no unit, is a write.
 
+*The physics references checked (24 Dec 2026, Tom: "yes, check the physics references").* The 32 in *Reads and Writes*
+marked as from memory, in `plans/references-check.md`, "The physics groups": fourteen opened, one in a longer account,
+eight by abstract, eight through later papers, one not checked (Englert and Bergou 2000). Put right: Fuchs and Caves
+1995 for the overlap, one title, one page number, and Zurek 2003 named; no claim changed.
+
 *`plans/references-check.md` (24 Dec 2026, Tom: "yes, open and check the 33 references").* The 39 references *Reads and
 Writes* marked as not opened, and 7 from memory, looked for on the open web and held against the paper: nineteen opened
 at the passage used, one in part, eight by abstract, eleven through later papers. Five put right (two titles, Barbour
