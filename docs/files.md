@@ -1,7 +1,7 @@
-*`plans/next-read.md` (24 Dec 2026, Tom: "yes, go back to the write").* What the next read is once a place is kept. A
+*`plans/next-read.md` (24 Dec 2026, Tom: "yes, go back to the write"; ruled the same day, R1831).* What the next read is once a place is kept. A
 kept place's two ends are not across from each other, so not a relation space by themselves. On from there by a move,
 the next home at its middle, a bit a read; or by the handover, a stretch and no move, log₂ K. The same record at K = 2.
-Not ruled; the paper is unchanged. `runs/next-read/check.py`.
+In the paper, the first page and §5. `runs/next-read/check.py`.
 
 *`plans/nts-plan.md` and `runs/nts/` (24 Dec 2026, Tom: "what's next"; "plan the nexus between two streams"; held, not
 ruled).* NTS run 1: the nexus between two streams. Two amounts, ln a = c − L/2 and ln b = c + L/2, with a shared walk c

@@ -109,8 +109,8 @@ C16 by section, then CL for the Closing.
 | C0.1 | The work lays the ground for a new theory, not claimed yet. Reproducing known results, the dual vantage's, by the single vantage's route is how the ground is checked, not the aim. | reading | | | R1598, R1816 | Opening "What is claimed" |
 | C0.2 | Part I commits to no number the classical account lacks, and predicts nothing of its own. It would predict once its tick is tied to something it names, or a thing's K is named before its data by two routes physics does not already tie. | limit | | | R1698, R1802, R1805 | Opening "Where it stands" |
 | C0.3 | The assembly (one definition from which one structure follows for every pair) and the derivation (the Cauchy from composition, beginning from the single vantage and no whole) were not found stated. Both are new as such, on that thin search. | reading | `plans/assembly-claims.md` | thin | R1699, R1716, R1806 | Opening "What is claimed" |
-| C0.4 | Part I comes from four things put in: a third possible and K places on every read, for the read, from which no place and no member is preferred (C2.21, C2.27); one place kept, for the write; the 1 a length, for size. Said of a pair alone, the first comes to the same as mixture with a change of names (C2.20). The arithmetic takes a row and a mark besides. | reading | `plans/one-page-model.md`, `runs/one-page/check.py`, `runs/possible-third/check.py` | none | R1716, R1741, R1746, R1761, R1766, R1819, R1824, R1828 | The model on one page "Put in for the read" |
-| C0.5 | What is left when one of the four things, or something that follows from them, is dropped or changed, thirteen cases, each with what is open. | reading | `runs/one-page/drop.py` | none | R1613, R1686, R1713, R1750, R1764, R1787 | The model on one page "To explore it, drop one thing" |
+| C0.4 | Part I comes from four things put in: a third possible and K places on every read, for the read, from which no place and no member is preferred (C2.21, C2.27); one place kept and the next read taken from it, for the write (C5.22); the 1 a length, for size. Said of a pair alone, the first comes to the same as mixture with a change of names (C2.20). The arithmetic takes a row and a mark besides. | reading | `plans/one-page-model.md`, `runs/one-page/check.py`, `runs/possible-third/check.py` | none | R1716, R1741, R1746, R1761, R1766, R1819, R1824, R1828, R1831 | The model on one page "Put in for the read" |
+| C0.5 | What is left when one of the four things, or something that follows from them, is dropped or changed, sixteen cases, each with what is open. | reading | `runs/one-page/drop.py` | none | R1613, R1686, R1713, R1750, R1764, R1787 | The model on one page "To explore it, drop one thing" |
 
 ### §1. Relation a and relation b
 
@@ -216,7 +216,7 @@ C16 by section, then CL for the Closing.
 
 | ID | Claim | Kind | Check or source | Searched | Rulings | Where |
 | --- | --- | --- | --- | --- | --- | --- |
-| C5.1 | A bit picked implies its relation space, the next read, and the read leaves which place was kept, a bit at K = 2. | reading | | | R1645 | §5 "A bit and its relation space imply each other" |
+| C5.1 | A bit's two values, named, are two ends, and every way they relate is a relation space; a read leaves which place was kept, a bit at K = 2, and the next read is taken from it. | reading | | | R1645, R1831 | §5 "A bit and its relation space imply each other" |
 | C5.2 | The handover lays a kept half over the whole by a rational map, s ↦ 2s/(1 − s²) or ½(s − 1/s), the kept half's middle the new nexus. | classical | tangent doubling | | R1653 | §5 "The handover" |
 | C5.3 | Only the Cauchy is left unchanged by the handover, cycle after cycle. | classical | Chin, Jung and Markowsky 2019; CBU | | R1646, R1649 | §5 "Only the Cauchy" |
 | C5.4 | Read as a number system, eight cycles read a byte and tangent addition adds mod 1 with carries, exactly under every law; the Cauchy is the one law the arithmetic leaves unchanged. | exact | CBU runs 5 to 7 | | R1649 | §5 "The Cauchy as a number system" |
@@ -231,6 +231,7 @@ C16 by section, then CL for the Closing.
 | C5.19 | From the single vantage, with named premises, come the ring, the whole numbers as times round, divisibility and the Cauchy, in that order, the reverse of the classical one. New as an assembly and a derivation, on a thin search. | reading | `plans/assembly-claims.md` | thin | R1716, R1717, R1719, R1806 | §5 "From the single vantage" |
 | C5.20 | The cycle closes with no ledger: each write takes the paint over part of the next read, which holds a stream carrying the writes, never a record. | reading | `browse-cycle.html` | none | R1699 | §5 "The cycle closed, with no ledger" |
 | C5.21 | One cycle is described; that the world is made of cycles is a separate hypothesis, and nothing here rests on it. | limit | | | R1745 | §5 "One cycle, not a world of cycles" |
+| C5.22 | A kept place's two ends do not lie across from each other, so they are not the next relation space by themselves. The kept place sets the next read by a move, home at its middle, one bit a further read at any K; or by the handover, log₂ K bits, a stretch and no move, put in. At K = 2 the two leave the same record of a thing that holds still. | exact | `runs/next-read/check.py`; BYS run 1 | none | R1831, R1830, R1826, R1645 | §5 "What the next read is" |
 
 ### §5a. A mechanism
 

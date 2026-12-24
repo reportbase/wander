@@ -287,7 +287,7 @@ in full. The short lines use the current words; a line kept from before 20 Dec 2
 - The two ends are not alike in the slope chart, and which is home is the chart's choice. Never "rotation" of a read; K is slots, log₂ K bits; the horizon is reached, never resolved. (R1648)
 - Bits are read over a continuum and written as a choice, one pair with two uses. Never "read continuously", never call the read a continuous bit; an even fill is the play's; name the classical pieces. (R1647)
 - A bit is two poles and the relation space between them, on the chord, with no plane, right angle or arc; the semicircle on them is the dual vantage's drawing. The weight stays a premise. (R1646)
-- The cycle alternates between a bit and the relation space over it, each implying the other. Never "collapses"; the bit implies the space, never its weight; nothing carries the discrete over to the continuous, the pick implies it. (R1645)
+- The cycle alternates between a bit and the relation space over it, each implying the other. Never "collapses"; the bit implies the space, never its weight; nothing carries the discrete over to the continuous, the pick implies it. (R1645; the next read is R1831's)
 - Say a read is "one act", never that it processes or takes time; it "leaves" a write, never "results in" one; the bit counts a write and is not one. Counting data in slots, allow for exact ties at edges a symmetry fixes. (R1644)
 - The relation space is given whole and at once, never iterated, indexed or a running total. No part of the open one is itself one (between two picked points is a second kind, R1670); a part laid on it is an address or a slot, the play's. Scale and mass do not follow from it. (R1643)
 - The total has two routes and one number, directly on the chord or by the round trip halved. Say only the route changes, and that it is a completion on both. (SWD run 1)
@@ -385,6 +385,7 @@ in full. The short lines use the current words; a line kept from before 20 Dec 2
 - New gravity passages go in one of the four homes; quote no ruling inline, tag it. (R1485)
 
 ### Writes, counts and amounts
+- The next read is taken from the place kept: by a move, the next home at its middle, one bit a read; or by the handover, log₂ K bits, a stretch and no move, so name it as put in. At K = 2 the two leave the same record of a thing that holds still. Never say a kept place's two ends are the next read: they do not lie across from each other. (R1831)
 - A write can be kept in part: how much is a share, kept between the two that met, and a part kept is not a whole one kept now and then. Never say one photon wrote a whole write, nor how one answer comes to be left. (R1750)
 - A pull passes motion on and makes nothing new, a little at a time; only head on does anything jump. Never say a pull has no crossing, nor that the jump is contact's; why there is a pull is not said. (R1749)
 - Making a write passes something on; it makes nothing new. That totals are kept is a law of motion put in, never relation space's. (R1748)

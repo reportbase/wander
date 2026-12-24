@@ -1032,3 +1032,9 @@ new nexus" adds that a cycle reading the share of two streams holds it at the de
 deeper than either stream read against a fixed unit as far as the two move together: on the model by 1.0 to 1.7 bits, at
 Jena by less than a tenth of a bit over the saturation pressure, and not over the actual vapour pressure (NTS runs 1 and
 2). C1.11 added. The state page is unchanged: no premise, limit or item for Tom moved. No new number (R1698).*
+
+*24 December 2026: R1831 (Tom, of the wording offered: "yes, record the ruling and change the first page"). The first
+page's one thing for the write is now that something keeps one place of the K and the next read is taken from it; its
+old step, that the kept place's two ends are the next read, is gone, since they do not lie across from each other. §5
+has "What the next read is": by a move, a bit a read; by the handover, a stretch, put in. The table gains a row. C0.4,
+C0.5 and C5.1 changed, C5.22 added; the state page's premises too. No new number (R1698).*

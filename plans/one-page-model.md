@@ -44,7 +44,8 @@ named so that each lies across from the others (`plans/k-for-across.md`).
 
 **Put in for the write: one thing.** 4. **Something in the world keeps one place of the K.** The place kept has two
 ends, two ends are a relation space, and that is the next read. So there is a cycle, log₂ K bits a write, and a record
-that has an order.
+that has an order. (Changed by R1831: the two ends of a kept place do not lie across from each other, and the next read
+is taken from the place kept; `plans/next-read.md`.)
 
 **Put in for size: one thing.** 5. **The 1 is a length.** Then there are amounts, a total, the circle, π: geometry.
 
