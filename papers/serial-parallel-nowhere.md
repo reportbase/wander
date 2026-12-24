@@ -10638,6 +10638,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   The √m needs the writes' errors independent (physics'); the coarsest K that holds is the cycle's rule's; the criterion
   handed down is the whole setting its middles' K. Classical pieces (Bennett 1948; Widrow 1956; Levitt 1971; Robbins and
   Monro 1951; an error budget); the assembly not searched. Refines R1804, R1808, R1671, R1803. No new number (R1698).
+  Reworded the same day (Tom: "update the chain"; of the reworded sentence offered, "Add and record"): only the whole's
+  criterion is put in, and it can be the whole's own J, so that no number is chosen; then the parts' K a whole needs
+  grows as the cube of the whole's K, K₁ > 0.230 √(m₁m₂) K₃/J(K₃), below which the whole misses at its parts' lumping
+  (CFK runs 3 and 4, `runs/cfk/cfk3.py`, `cfk4.py`). That a write may miss as often as its read misses of the whole is a
+  premise with no number in it. No new R number; no new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -13334,6 +13339,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **R1809 reworded** (24 Dec 2026; Tom, of the reworded sentence offered, "Add and record"): §4 "If a thing is written
+  in levels" says the whole's criterion is put in and can be the whole's own J, no number chosen, the parts' K then
+  growing as the cube of the whole's; "one free number seen two ways" taken out; C4.16, the state page, the changes file
+  and the CLAUDE.md rule with it; recorded under R1809, no new R number.
 - **R1809's chain brought up to date again** (24 Dec 2026; Tom: "update the chain"; in `plans/written-levels.md`): what
   moved since the split, from OWJ runs 1 and 2 and CFK runs 3 and 4; the top's criterion no longer a chosen number, it
   can be the whole's own J, a premise with no number in it; what is left is the thing's (the drift, the parts' and

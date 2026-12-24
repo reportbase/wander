@@ -87,7 +87,8 @@ Each was looked for and is kept as a limit, not closed.
   only as finely as J allows, K growing as √n to tell it (R1808), and no record tells the packaging, which is in its
   key (R1807).
 - If a thing is written in levels, a cycle finds the K its writes need from its own count, K flowing up as a bound and
-  the criterion down, only the whole's chosen; whether things are written in levels is held (R1809).
+  the criterion down, only the whole's put in, and taken as the whole's own J no number is chosen, the parts' K then
+  growing as the cube of the whole's; whether things are written in levels is held (R1809).
 
 ## Left for Tom
 
