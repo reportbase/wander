@@ -1070,3 +1070,9 @@ and C5.28 added, one reference. No new number (R1698).*
 Tarski's theorem is said of all ratios; "From the single vantage" and "The join" agree with R1834; the first page says
 that its four things have clauses, that the K places are a ring with home and the horizon one place, and that a move's
 one bit is a pair's. No ruling changed. One reference. No new number (R1698).*
+
+*24 December 2026: R1835 (Tom, of the wording offered: "yes, record the ruling and add it to §5"). §5 has "A ridge":
+something set just on a ridge and pushed toward the thing keeps one place of the K, once and with a jump; what another
+act would take; an ideal forking stream as a picture of the cycle, on another law. What keeps one of K, act after act,
+stays open. A line in the Closing's open questions, C5.29 and C5.30. The first page is unchanged. No new number
+(R1698).*

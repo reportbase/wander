@@ -1,8 +1,8 @@
 # Could a ridge between hollows keep one place of the K
 
 *Working note, 24 December 2026 (Tom: "yes", of "Shall I look next at whether a ridge between hollows could keep one
-place of the K?"). Exact mathematics where it says so, and simple laws of motion put in; no run on data. Not ruled, and
-the paper is unchanged. Script and output: `runs/ridge/`. A second Claude, briefed to break the first draft, found much
+place of the K?"). Exact mathematics where it says so, and simple laws of motion put in; no run on data. Ruled the same day,
+R1835. Script and output: `runs/ridge/`. A second Claude, briefed to break the first draft, found much
 wrong with it; "Put right", at the end.*
 
 **The question.** R1833 found something that can both keep a place and set the next home, but it moves there without a
@@ -140,13 +140,15 @@ said a stream does this and nobody built it, of an ideal stream; had the branch'
 gave the stream a jump of its own; counted its bits fork by fork, which is too few; and leaned on R1649 for more than it
 says.
 
-## If it is ruled
+## Ruled, 24 December 2026 (R1835)
 
-The wording offered: *Something set just on a ridge, with a push toward the thing greater than the knocks and enough of
-its motion passed on, falls into the thing's own slot, with a jump. That keeps one place of the K once. It has to be set
-there more finely than the push is strong. For another act a ridge must stand where it came to rest, and the push there
-is less each time. An ideal stream that forks evenly doubles a floating thing's share of the flow at each fork, its
-branch being the new whole. That is the handover's doubling on another law: it is not a read, and it says nothing for the
-Cauchy. What keeps one place of the K, act after act, stays open.*
+Tom, of the wording offered: "yes, record the ruling and add it to §5".
 
-It would refine R1713, R1831, R1832 and R1833.
+> Something set just on a ridge, with a push toward the thing greater than the knocks and enough of its motion passed
+> on, falls into the thing's own slot, with a jump. That keeps one place of the K once. It has to be set there more
+> finely than the push is strong. For another act a ridge must stand where it came to rest, and the push there is
+> less each time. An ideal stream that forks evenly doubles a floating thing's share of the flow at each fork, its
+> branch being the new whole. That is the handover's doubling on another law: it is not a read, and it says nothing
+> for the Cauchy. What keeps one place of the K, act after act, stays open.
+
+It refines R1713, R1831, R1832 and R1833. The paper has it in §5, "A ridge".

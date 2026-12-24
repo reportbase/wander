@@ -4,8 +4,8 @@ place". One is used and not said, that one number tells how a and b stand; K of 
 closed up. And R1831's move is worded wrongly: the next home is at the middle of what all the kept places leave
 together, not of the last one. `runs/clauses/check.py`.
 
-*`plans/ridge.md` (24 Dec 2026, Tom: "yes", to look at whether a ridge could keep one place of the K; not ruled, the
-paper unchanged).* Something set just on a ridge and pushed toward the thing keeps one place of the K, once and with a
+*`plans/ridge.md` (24 Dec 2026, Tom: "yes", to look at whether a ridge could keep one place of the K; ruled the same
+day, R1835, in §5).* Something set just on a ridge and pushed toward the thing keeps one place of the K, once and with a
 jump. For another act a ridge must stand where it came to rest, with less push each time. An ideal stream that forks
 evenly doubles a floating thing's share at each fork, on another law than the stage's. What keeps one of K, act after
 act, stays open. `runs/ridge/check.py`.
@@ -57,7 +57,10 @@ wanders across its nexus, ln(b/a) a walk held about 0; all four held: the depth 
 from the nexus, shallowest at a = b by 0.72 to 0.79 bits as the laws give; seen after, crossings of the nexus missed 4
 to 40 times as often as other acts, because the cycle's halvings from the join put an edge of the kept slot at the
 nexus, the K = 2 read's edge (R1677); a control crossing (L = ±1) and that line were added after the first run. Script
-`nts3.py`, output `run3.txt`, reproduced by diff.
+`nts3.py`, output `run3.txt`, reproduced by diff. Run 4 (Tom: "yes", to testing whether moving the pivot's first place
+moves the mark; predictions 3421359): run 3's streams read by two cycles, the pivot starting at ½ and at u(L = 1); all
+four held: the mark follows the start (the nexus under the first, L = 1 under the second, L = −1 under neither) and the
+depth does not. Script `nts4.py`, output `run4.txt`, reproduced by diff.
 
 *`docs/keep-the-case.md` (24 Dec 2026, Tom: "yes, shorten the keep the case section").* The October text of `CLAUDE.md`'s
 "keep the case" section, moved word for word, with a list of what later rulings changed in it. `CLAUDE.md` keeps the
