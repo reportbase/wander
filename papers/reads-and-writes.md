@@ -47,10 +47,9 @@ is argued, is in the sections named.
    a nor b has a size, and naming a as b changes nothing (§2; R1739, R1761).
 3. *K places.* A read has a finite number K of places, its own and all alike (§3; R1702).
 
-**For a pair that no third could join,** two things more are put in, in place of the first: *mixture*, that a read is
-every mixture of a and b; and *a change of names*, that one step, itself a mixture, carries each place to the next,
-and after the last comes the first again with nothing changed but which of the two is called a. With these the lines
-below follow for the pair alone, the density once K may be any number or the cycle repeats (§2, §3; R1741, R1704).
+**Said of a pair alone,** the first comes to the same as *mixture*, that a read is every mixture of a and b, with *a
+change of names*, that K steps change nothing but which of the two is called a: a pair that has both leaves room for a
+third (§2, "Which pairs a third could join").
 
 **What follows for the read.**
 
@@ -79,19 +78,19 @@ which are geometry's (Part II).
 **Not placed.** The arithmetic of whole numbers also takes a row of discrete things and a mark (§6a; R1716). They may
 be the record's. That is not shown, so they are still put in.
 
-**To explore it, drop one thing.** Each row drops or changes one of the five things and keeps the others; some are of
-the pair that no third could join. A row says what is left, where it is worked out, and what is open. The open cells
-are where to push.
+**To explore it, drop one thing.** Each row drops or changes one of the five things and keeps the others; some are
+said of a pair alone. A row says what is left, where it is worked out, and what is open. The open cells are where to
+push.
 
 | Dropped or changed | What is left | Where, and how sure | Open |
 | --- | --- | --- | --- |
-| **No third possible** | A pair that lacks mixture or the change of names, since one with both leaves room for a third. A swing whose pull grows as the cube of its height lacks mixture alone. | §2, "Which pairs a third could join"; exact | R1819's last sentence, which has the two put in for such a pair; a wording is offered. |
+| **No third possible** | A pair that lacks mixture or the change of names, since one with both leaves room for a third. A swing whose pull grows as the cube of its height lacks mixture alone. | §2, "Which pairs a third could join"; exact | What else in the world moves so: its play and not the read's. |
 | **No mixture**, for a pair | Any increasing rule that keeps the exchange, with a density for each, the lemniscate's among them. With three members, the powers s^k alone, one stage under other names. | §2, "What the first premise comes out of"; exact, classical | Things that move by another rule: a swing whose pull is not in proportion does (§2, "Which pairs a third could join"). That is their play and not the read's. What else does is not looked for. |
 | **One name preferred** | A thumb of t: the nexus's edge moves to s = t, and swapping the names no longer keeps the law. The exact points are four, six or two, by t² (R1787). | §2, "Its thumb is 1"; §6a; exact | Nothing by itself: what moves a thumb is amounts, the paint's (§5a). |
 | **Some place preferred**, as home or across | Reads that differ with where home is. The names a and b can still be swapped, and a pair still has its nexus. | §2, "One premise in place of two"; a reading | Not worked: which laws are then left, and whether they name any place. |
 | **What lies across not a relation space**, or, for a pair alone, a ring closed by more than a renaming | 1/(1 + αs + s²), α above −2. Each has K like places and its median at the nexus. α = 2 is two buckets, flat on the chord; above 2 is a boost. | §2, "One premise in place of two"; §3, "A renaming in place of the peak"; exact | With three members alike, α is their reach ℓ apart: 2 cos ℓ on a stage bent like a ball, 2 on a flat one, 2 cosh ℓ on one bent like a saddle (§2, "One premise in place of two"). α is also twice how far a and b are the same stuff (§3, "What α is"). Open: what a thing between 0 and 2 would be. Between −2 and 2 it is the positive side of the ratio of two correlated normals, α = −2ρ (classical, from memory), so a paint can have it. |
 | **Places not all alike** | Any density the exchange keeps. The nexus is still its median. | §2 (R1686); exact | What sets one, if a thing has it. |
-| **One K only**, no other and no cycle, for a pair no third could join | The K edges, and nothing between them. A density can agree with the Cauchy at K = 2, 4 and 8 and part from it at 3, 5 and 16. | `runs/one-page/drop.py`; exact | The cycle repeating closes it (§5). Whether such a pair, with one K and no cycle, has any density is not worked. Where a third is possible one K is enough. |
+| **One K only**, no other and no cycle, of a pair alone | The K edges, and nothing between them. A density can agree with the Cauchy at K = 2, 4 and 8 and part from it at 3, 5 and 16. | `runs/one-page/drop.py`; exact | None seen: that a third is possible closes it (§2, "One premise in place of two"), and so does the cycle repeating (§5). |
 | **No last place**, K without end | The relation space itself: no slot, no bit, J = 0. | §3, §4 (R1804, R1707); by definition | None seen. |
 | **Nothing keeps a place** | Reads, with no record, no order and no cycle. | §4, §5; by definition | What does the keeping in general (R1713). |
 | **A place kept in part** | A share of a write, held between the two that met. | §4 (R1750); quantum mechanics put in | How one answer comes to be left. |
@@ -586,8 +585,8 @@ searched for.
 *Which pairs a third could join.* Say a pair has mixture, and that K steps change nothing but the names. Then the step
 is a turn by one K-th of a quarter round, and a turn of two can always stand beside a third whose part it leaves alone
 (exact). So such a pair leaves room for a third, whether or not the thing has one, and a pair that no third could join
-lacks mixture or the change of names. R1819's last sentence says of that pair that the two stay put in, and needs
-putting right; a wording is offered (`plans/swing-third.md`).
+lacks mixture or the change of names. Said of a pair alone, then, the two come to the same premise as a possible third
+(R1819; `plans/swing-third.md`).
 
 The swing shows both kinds. Where its pull grows in proportion to its height, height and rate turn evenly into each
 other. A third could join them, though the swing has none: a magnet's pointing, turned about one direction, has this
@@ -709,10 +708,10 @@ whole, the dual vantage's, has been put in (essay 60).
 
 **What is put in, what is not known, and what is ours.** Two things are put in, premises and not choices: that no
 place is preferred, no member among them, and that a third is possible, what lies across being itself a relation space
-(R1819). For a pair that no third could join the second is that a and b recombine by the turn (R1741, R1742). One
-thing is not known: why a shape held whole has the members it has. A read's orientation is not a second (§5; R1770,
-R1771). Why a shape has its members is no question a read can put (R1764), and its reason is not in the paint, which
-is the same under every count, nor in the total, which follows from the count.
+(R1819). Said of a pair alone the second is that a and b recombine by the turn (R1741, R1742). One thing is not known:
+why a shape held whole has the members it has. A read's orientation is not a second (§5; R1770, R1771). Why a shape
+has its members is no question a read can put (R1764), and its reason is not in the paint, which is the same under
+every count, nor in the total, which follows from the count.
 
 Three relations a, b and c are three members standing relative to each other, the triangle's π/2 that configuration's
 total. Counted as facings, π/2 each and laid side by side, they are another configuration (R1733), and which count is

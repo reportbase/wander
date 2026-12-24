@@ -905,3 +905,8 @@ three uses are named in §2. Two faults fixed: "Facings set it at 1" (§2), and 
 name, and "One premise in place of two" no longer says the premise is stronger than the two for a pair. The Opening's
 swing says where its size does not enter. Two rows of the first page's table, C2.19, C2.20 and the state page's item
 4b with them. No ruling changed; one sentence of R1819 is found at fault and another offered. No new number (R1698).*
+
+*24 December 2026: R1819's last sentence replaced (Tom: "yes, replace the last sentence of R1819"). For a pair alone,
+mixture and the change of names come to the same premise as a possible third. The first page's paragraph on such a
+pair is one line, and three rows of its table, §2 "Which pairs a third could join" and "What is put in", C0.4 and the
+state page go with it. No new number (R1698).*
