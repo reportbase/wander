@@ -211,6 +211,47 @@ rule; until then the paper stands as ruled.
 
 **Added** (24 Dec 2026, Tom: "Add and record"): the sentence is in §4, recorded under R1809.
 
+## The chain brought up to date a fourth time (24 Dec 2026, after MBY and MBM runs 1 to 3)
+
+*Tom: "update the chain". What moved since the third update, from the moving byte (`plans/mby-plan.md`,
+`plans/mbm-plan.md`): one cycle building its bits against a stream that moves, on the series' own model and on one
+measured stream, the wind's direction at Jena. Held, not ruled; no paper text changed.*
+
+| # | Step | What moved |
+| --- | --- | --- |
+| 2 | A read leaves a write, the slot kept. | On a moving stream the write is an address, kept until the stream leaves it, and the cycle's own count, one bit finer about the kept middle, tells exactly when: in all 120,000,000 acts of the model (MBY Y3) and all 788,534 of the wind at four cadences (MBM Z3). Exact, as `leftover.py` had it for a still one. |
+| 5 | Every level of a thing is read and written. | Not moved, and kept apart: a byte's bits are reads one inside another, K = 2 each, which multiply and lose nothing (R1795), not written levels of composed parts carrying m·J (step 3). The moving byte is one cycle's K read in order, log₂ K bits, not a nest. |
+| 6 | Each read is throttled to the least K that keeps the level above holding. | With the criterion its own J, against a moving stream the cycle's depth comes out of the movement: settled first passage out of a slot meets J where K = (6σ²)^(−1/4), half a bit deeper a halving of the movement (MBY: within half a bit at six drifts, slope −0.480). Written without σ, where the mean time to leave a slot from its middle is π²/(8J(K)) ≈ 1.5K² acts, it holds on the wind through the wind's own first passages (MBM Z1), about two bits, never a byte. |
+
+**The moving parts, now.**
+- **Where the K comes from, for a cycle on a moving stream: the stream's movement.** Not chosen, not 8: the depth a
+  cycle can hold is set by how fast the stream leaves a slot, through the first-passage law, on the model (MBY) and on a
+  measured stream (MBM). It is the cycle's K on that stream, never the stream's own (R1810): the wind finds no K; the
+  cycle reading it does.
+- **A stream whose movement comes in spells is held spell by spell.** On the wind, one mean time to leave a slot set the
+  depth too deep: the cycle missed 2.6 to 1.3 times the law (MBM run 2), an excess in the order of the steps, gone when
+  they are shuffled (X4). Written over spells classed by the wind's speed, each with its own time to leave, the excess
+  came within the law's range at every cadence (S1), each spell held near its own depth (S3), and the depth lay between
+  the fast-spell and slow-spell limits at three cadences of four (S2 killed at 80 minutes by 0.033). By Jensen's
+  inequality the fast limit ≤ the slow ≤ one mean, held at every cadence.
+- **Coarse bits outlast fine ones, by less than the widths squared.** A bit is lost at its slot's edge and rewritten
+  there, so near the top its life goes as its width, about two a level on the model (MBY Y4 killed, seen after), less on
+  the wind. Built from the coarse end, worn from the fine.
+- **Still open.** Why the depth drifts above the law at a bit or less on independent steps (MBM X3, a residual slope of
+  about +0.06 to +0.08 a doubling of the act); why the excess fades as the act lengthens; whether any measured stream
+  holds a byte, which needs it to take about 1.5·4⁸ ≈ 98,000 acts to leave a 1/256 slot from its middle.
+- **Thresholds worked first, and readings that failed.** MBY Y4 rested on an assumed scaling, MBM Z2 on an allowance for
+  jumps; both killed. MBM run 2's reading, a vane jittering about a heading, was killed three ways out of four before
+  the spells were seen. The runs that held were those whose numbers came from a law written out.
+
+**What the ruled text would need, if this were ruled** (offered, held; not ruled). R1809 is untouched: the moving byte
+is not a nest of written levels. R1810's paragraph in §4 ("Whether K is too small is physics' to say") says that in the
+series' own models K is found, "about as one over the root of their drift in another (`plans/owj-plan.md`)". After that
+it could add: "Built bit by bit against a moving stream the K the cycle holds goes the same way (`runs/mby/mby.py`); on
+a measured one, the wind's direction at Jena, it is set by the stream's own times to leave a slot, written over its
+spells (`runs/mbm/mbm.py`, `mbm3.py`): the cycle's K on the wind, not the wind's." That is Tom's to rule; until then the
+paper stands as ruled.
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous
