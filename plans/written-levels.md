@@ -306,6 +306,13 @@ number, the whole's criterion, can be its own J: nothing numeric is then chosen 
 thing's, its parts' and whole's K and its part counts. The bound past which no criterion holds was not cleanly tested
 (the kill thresholds mis-set). A premise with no number in it; held, not ruled.
 
+**The bound, tested** (Tom: "plan run 4"; `plans/cfk-plan.md` run 4, `runs/cfk/cfk4.py`, five predictions committed
+first, four held, M3 killed as written). Under its own J a nest holds its whole exactly when its parts could hold it
+written flat at that J, K₁ > 0.230 √(m₁m₂) K₃/J(K₃): above, the whole missed 1.00 to 1.01 times J; below, it missed at
+its parts' floor (1.01 to 1.03 times 0.230 A), above J; the bound grew 7.97 times for the whole's K doubled, the cube.
+So with nothing numeric chosen a whole is limited by its parts alone, K flowing up as R1809's conditional has it. M3's
+threshold on the middles' criterion was guessed, not worked from the staircase. Held, not ruled.
+
 ## If ruled
 
 §4 beside "J in an aggregate" and "J and the count of facings"; the scratch run saved as a check in

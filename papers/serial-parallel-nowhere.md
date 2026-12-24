@@ -13322,6 +13322,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **CFK run 4, the bound tested: four held, M3 killed as written** (24 Dec 2026; Tom: "plan run 4"; predictions
+  committed first, fe07e24): the parts' K swept across K₁ > 0.230 √(m₁m₂) K₃/J(K₃) at K₃ = 8 and 16; above it the whole
+  missed 1.00 to 1.01 times its own J, below it at its parts' floor (1.01 to 1.03 times 0.230 A), the bound 7.97 times
+  for the whole's K doubled; run 2's law above it 1.02 to 1.18; M3 killed as written: below the bound the middles'
+  criterion settled at 0.76 to 0.87, above every value on the other side but not above the 0.85 guessed, a capped random
+  walk with weak drift sitting 0.16 to 0.43 bits under its cap (seen after); twice now a threshold guessed, recorded so;
+  noted in `plans/written-levels.md`; held, not ruled.
 - **CFK run 3, a nest with no chosen number: four held, L5 killed as written** (24 Dec 2026; Tom: "plan the nest run";
   predictions committed first, 88275d3): run 2's nest with the whole's criterion its own J and the middles' handed down;
   the whole held at its own J (0.99 to 1.00), the handed-down criterion 1.05 to 1.08 times run 2's law with q₃ = J(K₃),

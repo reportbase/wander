@@ -277,3 +277,33 @@ does not grow as the cube of the whole's K.
 **What it cannot show.** As run 3: every check on the series' own model, the closure a premise with no number in it, the
 thing's Ks and counts put in. The floor is run 1's composition law, and its constant is good to about 5% at these rates,
 so the bound is known to about that.
+
+### Run 4 (24 Dec 2026)
+
+`python3 -I runs/cfk/cfk4.py | diff - runs/cfk/run4.txt` (3 min 8 s). M1, M2, M4 and M5 held; **M3 killed as written**.
+
+- **M1 held.** Above the bound the whole missed 1.01, 1.00, 1.00 times J(8) at K₁ = 640, 720, 1024, and 1.00 times J(16)
+  at 5,300.
+- **M2 held.** Below it the whole missed at its parts' floor: 1.01, 1.01, 1.02 times 0.230 A at K₁ = 400, 480, 520, and
+  1.03 at 4,000 (K₃ = 16), each above J (1.13 to 1.45 times).
+- **M3 killed as written.** Above the bound q₂ settled at 0.18 to 0.48, below 0.75 as written. Below it q₂ settled at
+  0.87, 0.81, 0.76 and 0.81, above every value on the other side, but not above the 0.85 written. Again the threshold
+  was not worked out. Past the bound the middles' criterion is a random walk pushed up only by the whole's excess over J
+  and held under its cap, so it sits below the cap by about the walk's variance over twice its drift, 0.16 to 0.43 bits
+  here, putting its settled value at about 0.85, 0.78, 0.70, 0.76 (seen after; found 0.87, 0.81, 0.76, 0.81).
+- **M4 held.** Above the bound q₂ against run 2's law: 0.361 against 0.306 at K₁ = 720, 0.175 against 0.156 at 1024
+  (1.12 to 1.18), and 0.485 against 0.473 at 640.
+- **M5 held.** At K₃ = 16 the nest held at 5,300 and failed at 4,000, as at K₃ = 8 it held at 640 and failed at 520. The
+  bound at K₃ = 16 is 7.97 times that at 8.
+
+**What it shows.** The bound stands, worked from the law first and tested on both sides: a nest whose whole's criterion
+is its own J holds its whole there exactly when its parts could hold it flat at that J, K₁ > 0.230 √(m₁m₂) K₃/J(K₃);
+past it the middles are driven as fine as they go and the whole misses at its parts' floor, 1.01 to 1.03 times 0.230 A;
+and the bound grows as the cube of the whole's K (7.97 for a doubling). So under its own J a whole is limited by its
+parts alone, and how finely it can be held falls as the cube root of how finely its parts are kept: K₃ about (K₁
+J-stretch)^(1/3), K flowing up.
+
+**Twice now a threshold was guessed** (run 3's L5, run 4's M3), each time on a number the law does not give directly:
+the whole at the cap, the staircase near its cap. Both were killed as written and are recorded so. A prediction's every
+threshold is to be worked from the law or the staircase before it is written.
+
