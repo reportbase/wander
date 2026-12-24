@@ -13348,6 +13348,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **CFK run 6, what picks the point: four held, W1 killed** (24 Dec 2026; Tom: "plan what picks the point"; predictions
+  committed first, d59523f): closed as handed, the nest keeps log₂ q₂ + 0.4 log₂ K₃ act by act, set by the start and the
+  step ratio, and rests where that line meets the ridge (8, 16, 24, 32 met within 4%; the same start with the step
+  doubled at 14.79 to 15.25 against 14.88); the middles' criterion the whole's own J: determined, the whole's K the
+  fifth root of the parts' (11.54, 20.12, 9.75 within 3%); W1 killed: in three runs of two starts the whole's K hit its
+  floor in the first 360 acts, shifting the line by up to 0.075 bits, a transient not worked out; the first execution
+  built start 5 wrongly and was rerun with the plan's start, recorded so; noted in `plans/written-levels.md`; held, not
+  ruled.
 - **CFK run 5, the closed nest: five held, N1 killed** (24 Dec 2026; Tom: "plan the closed nest"; predictions committed
   first, 9b83404): the whole finding its K by its own J; closed as handed it held at its own J (0.98 to 1.03) on a
   ridge, its two starts apart in every condition, each held by the bound on the middles' criterion it began by: one

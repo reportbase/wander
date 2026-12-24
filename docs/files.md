@@ -73,24 +73,27 @@ Predictions committed first (cafba6a); five of six held, U4 killed (a clock's er
 Script `uts.py` (numpy only, 27 s), output `uts.txt`, reproduced by diff. *Reads and Writes* §11 and claim C11.14.
 
 *`plans/cfk-plan.md` and `runs/cfk/` (24 Dec 2026, Tom: "back to the cycle"; "plan the cycle finding its own K"; of the
-criterion handed down a nest, "yes"; "plan the nest run"; "plan run 4"; "plan the closed nest"; held with R1809, not
-ruled).* CFK run 1: a cycle writing composed wholes counts its own misses by reading the whole again one bit finer about
-the kept middle, and moves its K by a staircase (a step finer after a miss, a quarter or a ninth of a step coarser after
-a hold). Five predictions committed first (dcbf0c8), all held: the parts' K found at 1.16 to 1.26 √m · Kw at a fifth,
-2.31 to 2.48 at a tenth, slope in m 0.48 to 0.51; the whole's K found from the parts' at 0.94 to 0.96 of Kp / (1.16 √m);
-the own count agreeing with the true slot in all 380,000 acts. Script `cfk.py`, output `run1.txt`, reproduced by diff.
-CFK run 2 (`cfk2.py`, `run2.txt`; predictions d6b1db3): all five held; in a nest of two cycles the middles' criterion,
-found from the whole's count, settles at the composition law's value, depends only on A = √(m₁m₂) · K₃/K₁, rises as the
-top asks more, and does not exist when K₁ < 1.15 √(m₁m₂) · K₃; only the top's criterion is chosen. CFK run 3 (`cfk3.py`,
-`run3.txt`; predictions 88275d3): four held, one killed as written; the whole's criterion its own J, the middles' handed
-down, nothing numeric chosen: the whole held at its own J, the handed-down criterion by J(K₃)/A, the parts' K needed
-growing as the cube of the whole's; the bound's kill thresholds mis-set, the bound not counted as tested. CFK run 4
-(`cfk4.py`, `run4.txt`; predictions fe07e24): four held, M3 killed as written; the bound K₁ > 0.230 √(m₁m₂) K₃/J(K₃)
-tested on both sides at K₃ = 8 and 16, the whole at its own J above it and at its parts' floor below, the bound growing
-as the cube of the whole's K; M3's threshold guessed. CFK run 5 (`cfk5.py`, `run5.txt`; `cfk5-settle.py`,
-`cfk5-settle.txt` seen after; predictions 9b83404): five held, N1 killed on settling time; the closed nest: closed as
-handed it rests on a ridge, one count fixing one number; closed level by level it is determined, K by the cube root at
-each level; the ceiling held.
+criterion handed down a nest, "yes"; "plan the nest run"; "plan run 4"; "plan the closed nest"; "plan what picks the
+point"; held with R1809, not ruled).* CFK run 1: a cycle writing composed wholes counts its own misses by reading the
+whole again one bit finer about the kept middle, and moves its K by a staircase (a step finer after a miss, a quarter or
+a ninth of a step coarser after a hold). Five predictions committed first (dcbf0c8), all held: the parts' K found at
+1.16 to 1.26 √m · Kw at a fifth, 2.31 to 2.48 at a tenth, slope in m 0.48 to 0.51; the whole's K found from the parts'
+at 0.94 to 0.96 of Kp / (1.16 √m); the own count agreeing with the true slot in all 380,000 acts. Script `cfk.py`,
+output `run1.txt`, reproduced by diff. CFK run 2 (`cfk2.py`, `run2.txt`; predictions d6b1db3): all five held; in a nest
+of two cycles the middles' criterion, found from the whole's count, settles at the composition law's value, depends only
+on A = √(m₁m₂) · K₃/K₁, rises as the top asks more, and does not exist when K₁ < 1.15 √(m₁m₂) · K₃; only the top's
+criterion is chosen. CFK run 3 (`cfk3.py`, `run3.txt`; predictions 88275d3): four held, one killed as written; the
+whole's criterion its own J, the middles' handed down, nothing numeric chosen: the whole held at its own J, the
+handed-down criterion by J(K₃)/A, the parts' K needed growing as the cube of the whole's; the bound's kill thresholds
+mis-set, the bound not counted as tested. CFK run 4 (`cfk4.py`, `run4.txt`; predictions fe07e24): four held, M3 killed
+as written; the bound K₁ > 0.230 √(m₁m₂) K₃/J(K₃) tested on both sides at K₃ = 8 and 16, the whole at its own J above it
+and at its parts' floor below, the bound growing as the cube of the whole's K; M3's threshold guessed. CFK run 5
+(`cfk5.py`, `run5.txt`; `cfk5-settle.py`, `cfk5-settle.txt` seen after; predictions 9b83404): five held, N1 killed on
+settling time; the closed nest: closed as handed it rests on a ridge, one count fixing one number; closed level by level
+it is determined, K by the cube root at each level; the ceiling held. CFK run 6 (`cfk6.py`, `run6.txt`; predictions
+d59523f): four held, W1 killed on a start transient; the handed closure keeps a line set by start and step ratio,
+resting where it meets the ridge; the middles' criterion the whole's own J determines the nest, the whole's K the fifth
+root of the parts'; start 5 built wrongly at first and rerun, recorded.
 
 *`plans/brs-plan.md` and `runs/brs/` (24 Dec 2026, Tom: "record the leftover, then test why the browse rests"; "plan BRS
 run 2, which way the kept slots lean"; "plan BRS run 3, how much a write dims the pans"; "plan BRS run 4, why the half's
