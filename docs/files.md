@@ -1,3 +1,8 @@
+*R1817 recorded (24 Dec 2026, Tom: "seems to me facing is just book keeping of the write", then "yes, record the ruling
+and reword the paper").* A facing is bookkeeping, kept in the record and never in a read; the thumb is 1 because a and b
+have no size and neither is preferred. *Reads and Writes* §1 and §2, C2.2, C2.12, C2.17, the state page, the essays'
+corrections.
+
 *R1816 recorded (24 Dec 2026, Tom: "we could find new numbers, no problem, but we are laying the ground work for a new
 theory", then "yes, record the ruling").* The work lays the ground for a new theory; reproduction, the thesis since
 R1598, is how the ground is checked. *Reads and Writes* Opening and §16 (now "The ground checked"), C0.1, C16.1, the

@@ -4,7 +4,8 @@
 single relation space", then, of the first of three checks, "a very new idea, let's sit with that. much human effort
 has been spent trying to disentangle that", and "Search it". An internal working document (R1203). It records the
 checks and one search. Ruled the same day as R1807 (Tom: "Add and record"), and written into *Reads and Writes* §2, §4
-and §11; where this differs from the paper, the paper stands.*
+and §11; where this differs from the paper, the paper stands. Taken a step further on 24 December: a facing is
+bookkeeping, the record's and never a read's (R1817).*
 
 ## The claim
 

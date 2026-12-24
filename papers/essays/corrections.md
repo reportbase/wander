@@ -24,8 +24,9 @@ put right; if one turns up again, the paper's side stands):
 - *The two vantages must agree* (16, 22, 27, 28, 37, 40). They have agreed, case by case, and need not (R1710).
 - *Data can support the Cauchy as the stage* (1, 3, 33, 38, 40, 42). The weight is a premise; no data settle it, and
   what a stream does is paint (R1695).
-- *A facing is the relation space* (31, 42, 43). A facing is a member; the relation space is every way the facings
-  stand (R1733).
+- *A facing is the relation space* (31, 42, 43). A facing is a member as the record counts it; the relation space is
+  every way relation a and relation b stand (R1733, R1817). An essay that says facings force the thumb to be 1 has the
+  reason wrong: a and b have no size and neither is preferred.
 - *The read sets how many members there are* (59, 60). The number belongs to the shape held whole, and no read can
   tell it; K is the read's (R1769). The heading both cite, "Configured by the read", is now "The shape, member by
   member" in the paper's §2.
