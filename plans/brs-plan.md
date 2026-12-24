@@ -57,3 +57,36 @@ killed, the quarter does not free the browse by making the reads unlike. If B6 i
 by leaving the reads alike.
 
 ## Runs
+
+### Run 1 (24 Dec 2026)
+
+`node runs/brs/brs.mjs > runs/brs/run1.txt` (34 s; per-run numbers in `run1.json`; no page errors). Every prediction was
+killed; three of them only narrowly.
+
+- **B1 killed.** Not written, the acts at rest kept the slot kept one or two acts before at least 90% of the time in 11
+  of 25 runs. At K = 8 every run hopped between two slots in turn (period 2 in 0.998 to 0.999 of the acts at rest,
+  period 1 in none); at K = 16, three of five did, and two kept no slot of one or two acts before (0.001). From K = 32
+  the repeats were mixed, period 1 and period 2 each 0.25 to 0.81, and one run at 64 none.
+- **B2 killed.** Period 2 led period 1 in 11 of 25 unwritten runs: every one at K = 8, few at 64 and 128.
+- **B3 killed, by one run.** The unwritten reads at rest were alike, the mean correlation with the last read 0.92 to
+  0.999 in 24 of 25 runs (median 0.990), and 0.802 in the 25th (K = 64, stream 2).
+- **B4 killed, by one run.** Quarter, K = 16 to 128: of the acts not at rest the reads were unlike, the mean correlation
+  0.17 to 0.44, and at most 0.32 repeated, against 0.3 predicted (K = 16, stream 4).
+- **B5 killed.** Spearman 0.481 over the 75 runs, against 0.8.
+- **B6 killed, clearly.** The slot write at K = 32 to 128 rested in 8 runs (927 to 1,981 acts at the floor, all at 64
+  and 128), with the reads unlike (median correlation 0.36) and 4% to 9% of the acts at rest repeating. It is not alike,
+  and the plan's account of why it fails is wrong.
+
+**What it shows.** "At rest", the thumb at the floor, is two things. The unwritten browse is still: its reads are alike
+act after act, and at K = 8 it keeps the two slots by home in turn, the leftover hopping across home as the held note
+has it. That half of the reading stands, though not as the numbers predicted beyond K = 8. The slot-written browse at K
+= 64 and 128 sits at the floor with its reads unlike and its slots varied: it is held at the finest scale while it
+wanders, not repeating itself. So what holds the thumb down there is not the coherent case, and the reading does not say
+what it is. A count of acts at the floor does not tell a still browse from one pinned in scale; a test of rest needs
+both.
+
+**Not tested.** Why the slot-written browse is pinned in scale. A candidate, to be predicted before a run: the thumb
+walks in its logarithm, each kept slot by home zooming in by what its mirror out toward the horizon zooms out (the
+middles pair to 1), so whether the browse falls to the floor is which way the kept slots lean, inward or outward, and
+the floor is a wall it is held at.
+
