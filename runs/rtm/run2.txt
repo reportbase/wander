@@ -1,0 +1,10 @@
+RTM run 2: the two routes on the Jena wind's direction (P the paint moved, V the pivot moved)
+cadence | P depth  bursts  misses  misses/J | V depth  bursts  misses  misses/J | V - P  | V band [n_s - 0.09, n-bar + 0.09]
+      1 | 1.871   0.559    61194  1.499    | 1.953   0.443    46193  1.369    | +0.082 | [1.801, 2.112] in
+      2 | 1.735   0.587    35662  1.522    | 1.805   0.468    27510  1.394    | +0.070 | [1.606, 1.894] in
+      4 | 1.619   0.611    20364  1.547    | 1.682   0.503    16233  1.433    | +0.063 | [1.425, 1.690] in
+      8 | 1.518   0.631    11456  1.572    | 1.562   0.538     9564  1.476    | +0.044 | [1.260, 1.495] out
+count against the truth, P: 420551 of 420551, 210276 of 210276, 105138 of 105138, 52569 of 52569
+count against the truth, V: 420551 of 420551, 210276 of 210276, 105138 of 105138, 52569 of 52569
+V's acts with the stream exactly on its slot's lower edge (kept, by the read's half-open slot): 175, 40, 60, 39
+verdict: Q1 held, Q2 held, Q3 killed, Q4 held

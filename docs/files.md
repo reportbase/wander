@@ -11,7 +11,10 @@ the slot about it, a record of moves. Four predictions committed first (60cc5d8)
 first-passage band; V deeper at every drift (by 0.18 to 0.42 bits); V's misses never in bursts; both counts exact. Seen
 after: V on the law within 0.09 bits, a whole byte at σ = 6.23 × 10⁻⁶; its record the grid's address in about 0.8 of its
 holds; MBY's shortfall is the fixed grid's flapping. P reproduces MBY run 1 to the digit. Script `rtm.py`, output
-`run1.txt`, reproduced by diff.
+`run1.txt`, reproduced by diff. Run 2 (Tom: "yes"; predictions 43a9454): the two routes on the Jena wind at four
+cadences; the moved pivot deeper by 0.04 to 0.08 bits and with fewer bursts, held; within the spell limits, killed at 80
+minutes; both counts exact once a script error in V's truth test was fixed. Script `rtm2.py` (takes the zip, checks its
+sha256), output `run2.txt`, reproduced by diff.
 
 *R1822 recorded (24 Dec 2026, Tom, of the wording offered: "yes, record the thumb ruling").* The thumb is the gap
 between the pivot and the picked point, and the read's unit; laid from home, it ends at the nexus. It narrows R1677.
