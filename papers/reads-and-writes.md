@@ -179,6 +179,11 @@ frame, the chord, they add to one,
 
 Nothing else is in the definition. What follows from it is taken a point at a time.
 
+*What a relation is* (R1825). A relation is a and b together: how the two stand. "Relation a" and "relation b" name its
+two members, and neither is a relation by itself; "unit relations" is another name for the two. Written in numbers a
+relation is (a, b), and that has a norm, a² + b², and a sign (§6a); the ratio b/a has neither. So "a relation has no
+size" (§4) is said of how the two stand, which (3, 4) and (6, 8) share, and the norm is the written pair's.
+
 *More of a is less of b, by what they are.* a and b are not two of anything. They are the two sides of one relation, so
 a place with more of a is a place with less of b, with no total fixed from outside. Nothing is added or taken away: the
 relation space is every such place at once, and "more" and "less" compare two of them (R1721). This is the test that
@@ -233,14 +238,14 @@ one end of the chord, and which end that is comes with the orientation (R1744, R
   R1733). Counted alone it measures a quarter turn, π/2, the dual vantage's name for it (R1637, R1679; §6). The
   direction faced is another thing, the **orientation**, and it is the orientation that gives home (R1624, R1744).
 
-**The relation space is what is read.** It is the set of all possible ways two relations stand relative to each other
-(R1684). A thing is a write (§4); a write leaves which place was kept, at K = 2 a bit, which of two ends; and two ends
-named are a relation space, every way they stand, which is the next read (R1645, R1679). What the series is about is
-this, in its plainest form: what a read holds is a relation space. It is not a separate premise: the single vantage,
-forced, has a relation space (§5; R1719). The classical echoes are Leibniz's space as relations, Kant's space given
-before experience and Rovelli's relational quantum mechanics (R1672). What the series adds is that one specific
-structure follows from two relations, with what is put in named (that they recombine linearly, that neither is
-preferred, and that a read has a finite capacity; §2, §3, §5; R1716, R1719, R1761), and is the same for every pair.
+**The relation space is what is read.** It is the set of all possible ways relation a and relation b stand relative to
+each other (R1684). A thing is a write (§4); a write leaves which place was kept, at K = 2 a bit, which of two ends; and
+two ends named are a relation space, every way they stand, which is the next read (R1645, R1679). What the series is
+about is this, in its plainest form: what a read holds is a relation space. It is not a separate premise: the single
+vantage, forced, has a relation space (§5; R1719). The classical echoes are Leibniz's space as relations, Kant's space
+given before experience and Rovelli's relational quantum mechanics (R1672). What the series adds is that one specific
+structure follows from two members, with what is put in named (that they recombine linearly, that neither is preferred,
+and that a read has a finite capacity; §2, §3, §5; R1716, R1719, R1761), and is the same for every pair.
 
 **One relation space, and prior to geometry.** Relation spaces are rare: one has been identified (R1692), and a and b
 are that one (R1724). Whatever two things are anchored to each other, different, and composed by the turn are a and b,
@@ -735,13 +740,13 @@ why a shape held whole has the members it has. A read's orientation is not a sec
 has its members is no question a read can put (R1764), and its reason is not in the paint, which is the same under
 every count, nor in the total, which follows from the count.
 
-Three relations a, b and c are three members standing relative to each other, the triangle's π/2 that configuration's
-total. Counted as facings, π/2 each and laid side by side, they are another configuration (R1733), and which count is
-meant is for the key of the kept reads to say (R1817). That the paint is the same under every configuration is partly
-true by definition, the paint being what is pointed at, and bears on data only where data are shown to fall on one side.
-The pieces are classical (loops that must multiply to 1, as exchange rates do; the cube's turns; the spheres' areas and
-the orthants'; nested spherical coordinates; the F law; a chart chosen freely and what is described indifferent to it;
-parametricity, Reynolds 1983). The assembly is the series', not searched.
+a, b and c are three members standing relative to each other, the triangle's π/2 that configuration's total. Counted as
+facings, π/2 each and laid side by side, they are another configuration (R1733), and which count is meant is for the key
+of the kept reads to say (R1817). That the paint is the same under every configuration is partly true by definition, the
+paint being what is pointed at, and bears on data only where data are shown to fall on one side. The pieces are
+classical (loops that must multiply to 1, as exchange rates do; the cube's turns; the spheres' areas and the orthants';
+nested spherical coordinates; the F law; a chart chosen freely and what is described indifferent to it; parametricity,
+Reynolds 1983). The assembly is the series', not searched.
 
 ## 3. The read
 
@@ -854,7 +859,7 @@ repeating does, the kept slot laid over the whole again, and the Cauchy is the o
 Chin, Jung and Markowsky 2019). That is §2's premise stated as the cycle's. The package is the reading of classical
 quantization.
 
-**The thumb ends at the nexus.** The single vantage gives neither relation a size (§6), and its one reference is the
+**The thumb ends at the nexus.** The single vantage gives neither member a size (§6), and its one reference is the
 thumb. Laid from home it ends at the nexus, a = b, s = 1, which is the stage's median (R1580, R1822): half the weight
 falls where b stands below a and half where it stands above, whatever N. So the thumb is a gap and the nexus a place,
 the one at the other's end. The nexus has no unit, needs no B = A, and is unmoved by the exchange; and "nearer than a
@@ -871,13 +876,13 @@ is news about the paint is less wherever the paint leans ("The capacity is spent
 
 **N is never read, only K.** N, how much there is or how many things lie out there, never enters a read, and is
 unknowable to one. The slots, their edges and their reach follow from K alone, and a read costs the same whatever N
-(R1658, R1675). So K is not based on N: it is simply the capacity to read, not a part of N and not sized by it, the
-same K over a paint of any size (R1730). Nor does pointing need N. The relation space is always the same and is not N;
-N is what it points at (R1728). Neither relation is sized, the ratio b/a is the same when both are scaled
-alike, and a proportion points into N whatever N is, as a quantile does. N enters only where a proportion is turned
-into a count, and that step is never the read's (R1729): N is counted, as the record of many writes, or declared, B =
-A, the dual vantage's (§4, §6). This is the **cull**: the Cauchy holds K, not N (R1575). **Checked**: a ring of 23
-tools held the same at every N from 100 to 10¹⁵ and without end (`ring.html`).
+(R1658, R1675). So K is not based on N: it is simply the capacity to read, not a part of N and not sized by it, the same
+K over a paint of any size (R1730). Nor does pointing need N. The relation space is always the same and is not N; N is
+what it points at (R1728). Neither member is sized, the ratio b/a is the same when both are scaled alike, and a
+proportion points into N whatever N is, as a quantile does. N enters only where a proportion is turned into a count, and
+that step is never the read's (R1729): N is counted, as the record of many writes, or declared, B = A, the dual
+vantage's (§4, §6). This is the **cull**: the Cauchy holds K, not N (R1575). **Checked**: a ring of 23 tools held the
+same at every N from 100 to 10¹⁵ and without end (`ring.html`).
 
 **The river and the reservoir.** A picture for the throttle (R1678): N is a river, flowing continuously, the play's; K
 is a reservoir, the relation space laid in K slots of equal weight, the whole river held at every K. The reservoir is
@@ -3429,11 +3434,11 @@ coloured light, mass or the arriving state, is the play, different for each, and
 own geometry, understood in its own terms (R1636). The section takes light, then spin and its measurements, then a
 pull: what it is, how its faces cancel, what it does, and its neighbours.
 
-**Light: the inverse square as density and paint** (physics §6.1–6.3). The two relations are the distance d along the
-axis of a lit disc and the disc's reach a across it, an axis and the one across it (R1689); a is a radius in this
-passage. The slope is s = d/a, and the light on the axis is flat in the near field and falls as 1/s² in the far, the
-exchange making the two complements and the corner d = a. The paint per direction does not carry the law (the radiance
-theorem); the law is in the count of directions.
+**Light: the inverse square as density and paint** (physics §6.1–6.3). The two members are the distance d along the axis
+of a lit disc and the disc's reach a across it, an axis and the one across it (R1689); a is a radius in this passage.
+The slope is s = d/a, and the light on the axis is flat in the near field and falls as 1/s² in the far, the exchange
+making the two complements and the corner d = a. The paint per direction does not carry the law (the radiance theorem);
+the law is in the count of directions.
 
 An even emitter on a flat receiver is the (D − 1)-dimensional Cauchy of scale d, ½·c_D·d/(d² + r²)^(D/2), c_D =
 Γ(D/2)/π^(D/2); its height is the inverse square only at D = 3, the receiver catching exactly half: the cos³ law, a

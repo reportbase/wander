@@ -10613,6 +10613,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1825** (24 Dec 2026; Tom, of the wording offered: "yes, record the relation ruling"). **A relation is a and b
+  together: how the two stand. "Relation a" and "relation b" name its two members, and neither is a relation by itself.
+  Written in numbers a relation is (a, b), and that has a norm and a sign; the ratio b/a has neither.** Of the 118 uses
+  of the word in *Reads and Writes* Part I outside "relation space", 13 were the names, 98 already meant the two
+  together, and 7 meant one side; those say "member" now, but for two that say "unit relations", which stays as a name
+  (R204, R1673). It fits Tom's "the relation space is always packaged up as one relation" and "a relation has no size",
+  keeps "replace buckets with just relation a and relation b" as names, and narrows "each relation is of unknown size"
+  and "add new relations does not change the paint", where one side was meant; the quotes stay. It also settles how a
+  relation can have no size (R1803) and a norm (R1820): the norm is the written pair's. A rewording, nothing run.
+  Refines R1681, R1729, R1803, R1820, R1823. No new number (R1698).
 - **R1823** (24 Dec 2026; Tom, of the wording offered: "yes, record the members and records ruling"). **a, b and c are
   members, never parties. A record is what the world keeps. Reads kept together are kept reads.** *Reads and Writes* had
   used "party" and "member" for the same thing, and "record" for two: what the world keeps of its writes (R1607), and a
@@ -14078,6 +14088,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   and the count of facings", §5 "With three members the cycle is still a pair's", §6a "With three members and more" and
   what follows it, and the few lines of Parts II and III that said "party" of a, b or c; claims C2.17, C4.15, C6a.17 to
   C6a.21, C10.1 and the terms; the state page's item 4a; CLAUDE.md, `docs/files.md`, the changes file.
+- **R1825 recorded** (24 Dec 2026; Tom: "yes, record the relation ruling"): *Reads and Writes* §1 "What a relation is"
+  (new) and "The relation space is what is read", §2 on three members' total, §3 "The thumb ends at the nexus" and "N is
+  never read, only K", §13 "Light"; claims C1.8 and C1.10 and the terms; the state page's item 4a; CLAUDE.md,
+  `docs/files.md`, the changes file.
 - **A possible third** (24 Dec 2026; Tom: "yes, work out if one premise replaces the two").
   `plans/possible-third.md`, `runs/possible-third/check.py`: mixture and the change of names both come out of one
   premise, that no place is preferred, as home or across, and that what lies across is itself a relation space. A
