@@ -307,3 +307,62 @@ J-stretch)^(1/3), K flowing up.
 the whole at the cap, the staircase near its cap. Both were killed as written and are recorded so. A prediction's every
 threshold is to be worked from the law or the staircase before it is written.
 
+
+### Run 5: predictions (24 Dec 2026, Tom: "plan the closed nest"; written and committed before the run)
+
+**The question.** Runs 3 and 4 held the whole at its own J with its K put in (K₃ = 8 or 16). Closing the nest means
+the whole finds its K too, so that only the parts' K, the part counts and how the stream moves are put in, the thing's
+and the world's. Two ways to close it, and the argument says only one is determined.
+
+**Closed as handed (B).** The whole's K moves by its own count with its own J as the criterion (OWJ), and the middles'
+criterion is handed down from the same count (runs 2 to 4). Each cycle settles where the whole's miss rate is J(K₃):
+the K cycle by its rule, the handing-down cycle because its criterion is J(K₃). That is one condition on two numbers,
+the whole's K and the middles' criterion. So the argument predicts a ridge, not a point: every (K₃, q₂) whose whole
+misses J(K₃) is a resting place, and where the nest rests is left to where it started. **One count fixes one number**:
+a level cannot both find its own K and set its middles' from one count.
+
+**Closed level by level (A).** Every level moves its K by its own count with its own J as the criterion, the middles
+included; nothing is handed down. Determined, and the laws give its K: a level of m parts read at K misses K·E|e|, e
+the composed error (runs 1 and 4: 0.230√m K/K₁ is K·E|e| for m lumped parts, E|e| = √(2/π) times the spread), so own
+J at each level gives K³ ≈ (π²/12)/(√(2/π) s), the cube root, and over two levels the whole's K grows only as the ninth
+root of the parts'.
+
+**Measured.** Run 4's nest (m₁ = m₂ = 4, fresh turns each act, the cap on q₂ 0.95), and between the write and the check
+the stream moves by a Gaussian jitter of spread σ turns, fresh each act. Not OWJ's carried stream: each act stands
+alone as in runs 1 to 4, so the whole has one law, miss = K₃·E|e| with e the nest's error and the jitter together
+(spreads in quadrature). The whole's K cycle is OWJ's (step 0.25 in log₂ K, coarser after a miss, finer after a hold by
+J/(1 − J)). Three conditions: K₁ = 2¹⁶ with no jitter; K₁ = 2¹⁶ with σ = 10⁻³; K₁ = 2²⁰ with no jitter. Two starts: K₃ = 2
+with q₂ = 0.005, and K₃ = 64 with q₂ = 0.9 (A takes the same K₃). 100,000 acts, five seeds a start, the last half
+settled (K geometric; the whole's misses against the mean of J at the K it read with).
+
+**The numbers, from the laws.** The whole's ceiling is the K at which its floor, K·√(2/π)·√(s_p² + σ²), meets J(K),
+s_p = √(m₁m₂/12)/K₁ the parts' spread (run 4's bound): the parts' ceiling, the jitter's, and where both act, below
+both. For A: the middles' K₂ where K₂·√(2/π)·√(m₁/12)/K₁ = J(K₂), then the whole's K₃ with the middles' lumping added.
+
+| condition | K₁ | σ | ceiling (parts, jitter) | A: K₂ | A: K₃ |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 65,536 | 0 | 38.8 (38.8, –) | 48.9 | 4.41 |
+| 2 | 65,536 | 10⁻³ | 10.1 (38.8, 10.1) | 48.9 | 4.41 |
+| 3 | 1,048,576 | 0 | 97.8 (97.8, –) | 123.3 | 6.02 |
+
+**Predictions.** Thresholds worked from the laws: the cube root takes a tenth of a linear law's error to about a
+thirtieth, and A's K₃ near 4.4 sits between two whole Ks, so 10% for A; runs 3 and 4 held the whole at 0.99 to 1.01
+times J and OWJ at 1.08 to 1.11, so 15% for the miss ratio; the ceiling is reached only with the middles' criterion at
+its cap, so the whole's settled K at most 10% over it. The ridge and the levels are tested by comparison, no threshold.
+- **N1 (A, its K from the laws).** Settled K₂ within 10% of 48.9, 48.9, 123.3 and K₃ within 10% of 4.41, 4.41, 6.02, both
+  starts.
+- **N2 (A, determined).** The two starts' five settled K₃ overlap in range, every condition.
+- **N3 (B holds its whole at its own J).** The whole's misses within 15% of the mean J at its K, every condition and start.
+- **N4 (B, the ceiling).** Settled K₃ at most 1.10 times the ceiling, every condition and start: at most 42.7, 11.1, 107.6;
+  in condition 2 the jitter binds, the parts allowing 38.8.
+- **N5 (B, one count fixes one number).** The two starts' five settled K₃ do not overlap in range, every condition.
+- **N6 (a level held to its own J coarsens the whole).** B's settled K₃ above A's, every condition and start.
+
+**Kills.** N1: own J level by level does not give K by the cube root at each level. N2: A is not determined. N3: closed
+as handed, the whole is not held at its own J. N4: the whole's K is not bounded by its parts and its jitter. N5: the
+handed closure rests at one point after all, something besides the count fixing it (the cycles' steps or bounds); then
+say what. N6: holding the middles to their own J does not coarsen the whole.
+
+**What it cannot show.** Every check on the series' own model; the closure q = J a premise with no number in it; the
+jitter a fresh error each act, not a carried stream (OWJ's first passage is not in it); K₁, σ and the counts put in. The
+ridge is argued from the two cycles' resting conditions, classical in form (an underdetermined pair of integrators).
