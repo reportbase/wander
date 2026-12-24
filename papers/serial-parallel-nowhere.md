@@ -14163,7 +14163,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   `docs/files.md`, the changes file.
 - **Essays 1, 16 and 42 put right** (24 Dec 2026; Tom: "yes, fix essays 1, 16 and 42"; no new rule): R1821 and R1822
   in their bodies, essay 42's §2 and §7 most of all, and its README row; Tom's quoted words stand. Their two items in
-  `papers/essays/corrections.md` stay as ideas put right; essay 43's "its thumb is the corner" is named there.
+  `papers/essays/corrections.md` stay as ideas put right; essay 43's "its thumb is the corner"
+  put right after them (Tom: "yes, fix that line in essay 43").
 - **What lies across, cut to one place** (24 Dec 2026; Tom: "yes, work out whether it can lose that clause";
   `plans/one-across.md`, `runs/one-across/check.py`): R1819's second half does not follow from joining, crossing, no
   member preferred and K places alike (three members 60 degrees apart on the ball, 1/(1 + s + s²)); one place across
