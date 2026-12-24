@@ -102,18 +102,14 @@ Marked "not ruled" in the paper:
    the record approaches.
 3. §1, "Laid straight": the chord through the pivot as the place the read is taken from, the working note's reading.
 
-Smaller:
-4. Sheppard's correction, cited for the variance only: its year, 1897 or 1898, is to be checked (R1804).
-5. The Closing's open questions still say "corner" in one item ("Is the thing read put on the corner?").
-
 Held, not ruled:
-6. R1809's premise, held: that every level of a thing is read and written. The mechanism, if a thing is written in
+4. R1809's premise, held: that every level of a thing is read and written. The mechanism, if a thing is written in
    levels, was ruled on 24 Dec 2026 (§4 "If a thing is written in levels"); the premise waits on something outside the
    series' own model, a thing measured at nested levels whose ratio of K between levels follows √m
    (`plans/written-levels.md`, `nested-levels.html`).
-7. Whether to rewrite the prose itself in a terser form for an AI reader is Tom's; the change that addressed the paper
+5. Whether to rewrite the prose itself in a terser form for an AI reader is Tom's; the change that addressed the paper
     to an AI reader kept the prose, and the claims page now covers every part.
-8. R1810's expectation, held: that the K at which a thing holds differs widely between physical systems, and that the
+6. R1810's expectation, held: that the K at which a thing holds differs widely between physical systems, and that the
    point may be a band that depends on the past. What makes a K found or handed is ruled (R1811). That point and band
    are one thing, told by the wait against how many failures must come together, is ruled (R1812; §4, C4.21;
    `plans/pob-plan.md`). Tried on superconducting rings, whose count is times round and not a K (C4.22;
@@ -127,13 +123,8 @@ Held, not ruled:
    sentence needs a whole count between them. Open: whether to add it; and which the fluid's rings are.
 
 From the Parts II and III read-through (23 Dec 2026):
-9. §8, "A is a zoom", says "the thumb places the read", where R1757 has the read counted in the thumb and never
-    standing about it, and the orientation giving where.
-10. §16, "What counts", quotes Tom's "The stretch goal is new results, and that now seems more and more likely", which
+7. §16, "What counts", quotes Tom's "The stretch goal is new results, and that now seems more and more likely", which
     stands against R1698 and R1802; whether to keep it as dated history or say so beside it.
-11. Two "not found" give no depth ("The π-free core, exact" in §16, the Closing's "Searched for").
-12. R1233 is cited in §12 ("Find the z") and by `plans/gmf-plan.md`, but SPN has no entry for it.
-13. §9's worked example rests on `runs/two/two_thumbs.py`, which has no saved output, so `checks.sh` does not cover it.
 
 ## Open questions
 

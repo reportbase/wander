@@ -2569,13 +2569,13 @@ dense spot. Laid flat on Lambert's equal-area map about the centre, a reading r 
 so equal rings hold equal shares; its radial scale is off by 0.9%, 3.4% and 7.6% at what the dual vantage calls 15°,
 30° and 45° (`crosshairs.html`). Three thumbs at the crosshair: THM.
 
-**A is a zoom.** The thumb places the read and K sets how finely it is laid (R1661), the two coming together with the
-map (§3; R1702): a small thumb is fine near, a large one fine far, and re-sizing is not zooming. The cull's span is
-(2K/π)², about 0.4·K², 8.80 in ln at K = 128. A ring of 23 tools at A = 8 across 1,200 pixels is the toolbar's case,
-where the line chart tells about 27 apart. **Where K goes** (KAL, runs 1 and 2; R1628): slots spent all near the corner
-carry 1 + ½·log₂(K − 1) bits with an error in ln r of at least 0.375; laid by the square root of the density they place
-best, error about (ln K)/K, twice the best at K = 512; the prediction was killed by 0.012 bits. Lambert's rings fall at
-√(j/(K − j)), within 0.05% at K = 512.
+**A is a zoom.** The read is counted in the thumb, from where the orientation gives (R1757), and K sets how finely it is
+laid (R1661), the thumb and K coming together with the map (§3; R1702): a small thumb is fine near, a large one fine
+far, and re-sizing is not zooming. The cull's span is (2K/π)², about 0.4·K², 8.80 in ln at K = 128. A ring of 23 tools
+at A = 8 across 1,200 pixels is the toolbar's case, where the line chart tells about 27 apart. **Where K goes** (KAL,
+runs 1 and 2; R1628): slots spent all near the corner carry 1 + ½·log₂(K − 1) bits with an error in ln r of at least
+0.375; laid by the square root of the density they place best, error about (ln K)/K, twice the best at K = 512; the
+prediction was killed by 0.012 bits. Lambert's rings fall at √(j/(K − j)), within 0.05% at K = 512.
 
 **Something to read in every doubling.** The density at 2^k thumbs is sech(k ln 2): a read finds something at every
 scale, a decimal digit per 3⅓ doublings; measured on the walk at about 4.5 doublings a factor against π/ln 2 ≈ 4.53
@@ -4182,13 +4182,13 @@ The split between stage and paint is itself reproduced (MEM): a pair's nexus and
 same for 2 to 8 members, within bands sized first, while the numbers of the shape held whole (1/n, the totals) change
 (R1769), the classical fact the turn-invariance of the even weight on directions (§2).
 
-**The π-free core, exact.** Tangent addition leaves 1/(1 + s²) unchanged and the small turn leaves only C/(1 + s²)
-with C free; on the plane C(1 + s₁² + s₂²)^(−3/2); only the total fixes C, the one step with π (RCP; "searched for and
-not found": the free constant as π's one door). On the line (SHX): the quarter point √2 − 1, the equal-weight test
-rational, the near field ⅓ by an order-three rational map, the mean angle π/4 the slope-1 median, floats exact on
-integer turns below 2⁵³ and 2 to 4 times as accurate as angles on random chains. The q equal-weight cuts from Re(1 +
-it)^q with no π, exact to q = 64, and every rational slope but the corner with an irrational share (SHR, 2,203 slopes;
-Niven).
+**The π-free core, exact.** Tangent addition leaves 1/(1 + s²) unchanged and the small turn leaves only C/(1 + s²) with
+C free; on the plane C(1 + s₁² + s₂²)^(−3/2); only the total fixes C, the one step with π (RCP; the free constant as π's
+one door was not found stated in two searches, read as snippets). On the line (SHX): the quarter point √2 − 1, the
+equal-weight test rational, the near field ⅓ by an order-three rational map, the mean angle π/4 the slope-1 median,
+floats exact on integer turns below 2⁵³ and 2 to 4 times as accurate as angles on random chains. The q equal-weight cuts
+from Re(1 + it)^q with no π, exact to q = 64, and every rational slope but the corner with an irrational share (SHR,
+2,203 slopes; Niven).
 
 On the sphere (SHS): the Gibbs vector, the median cap slope √3 (the hat-box), about twice the float accuracy of angles
 or Rodrigues matrices; the mean polar angle 1 radian, slope 1.557, 10% off √3.
@@ -4324,11 +4324,12 @@ Grassmannian corner probability (GRS); the orbit as a wrapped-Cauchy stage times
 the only law on slopes unchanged by tangent addition of one fixed rational slope other than 0 and ±1 (Niven; Weyl and
 Kronecker's unique ergodicity; the Cayley map; four searches, 17 December).
 
-**Searched for.** The assembly was not found stated for: the π-free path (Wildberger, quaternions, Penrose–Terrell,
-Kato–McCullagh, egocentric frames, Kalman filters); the thumb as a synthesis bridge (Weyl 1918, Helmholtz, Reichenbach,
-SLAM's Sim(3)); K against the Cauchy (posits; Schwartz's map). Jaynes's transformation groups (1968, 1973) give the
-method; Poincaré's universe made a thousand times larger overnight is the first test; Leibniz's order of coexistences,
-Kant and Rovelli are echoes; Klein's programme is the form of the sort.
+**Searched for.** On 10 and 11 December 2026, on the web, read as the searches' summaries and no paper read whole
+(physics §13.4), so thin. The assembly was not found stated for: the π-free path, in eleven searches (Wildberger,
+quaternions, Penrose–Terrell, Kato–McCullagh, egocentric frames, Kalman filters); the thumb as a synthesis bridge, in
+six (Weyl 1918, Helmholtz, Reichenbach, SLAM's Sim(3)); K against the Cauchy, in four (posits; Schwartz's map). Jaynes's
+transformation groups (1968, 1973) give the method; Poincaré's universe made a thousand times larger overnight is the
+first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein's programme is the form of the sort.
 
 **Open questions.** The first are of relation space, the read and the write; the later ones were left by the runs.
 - *What keeps a write.* What a write is has its wording, and making one passes something on and makes nothing new (§4;
@@ -4372,7 +4373,7 @@ Kant and Rovelli are echoes; Klein's programme is the form of the sort.
   extent, and read as ticks still to come it is bookkeeping (R1243). Found by a blind classification (BCL run 2).
   Open: whether relations between standpoints need a name of their own, and whether the rapidity is always recoverable
   from one sky.
-- *Is the thing read put on the corner?* The best thumb puts it there; that is a "should", not a claim about any
+- *Is the thing read put on the nexus?* The best thumb puts it there; that is a "should", not a claim about any
   instrument.
 - *The cycle without a shared tick* (RWC runs 3 and 4): whether a read carrying more closes the budget.
 - *Small ones in physics* (physics §12.2): why the counts by light give 1.2; a ratio against an angle in looming (θ/θ̇

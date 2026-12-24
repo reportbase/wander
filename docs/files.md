@@ -353,6 +353,11 @@ ruled" on the state page. The word "judge" is not used in it (Tom).
 
 *What a write is, one candidate (22 Dec 2026, Tom: "Work on the write").* `plans/what-is-a-write.md`, checked by `runs/what-is-a-write/check.py`: a write is what the reads do not hold, kept where a later read can meet it. Two kinds are dropped, which one of K and the size. The first has to jump because the read's places are joined into a ring; the second does not until it is counted in a unit. Nine uses of the word are tried on it, six fit and three fit in part. Nothing is ruled and the paper is unchanged; the question left for Tom is whether a bare size, with no unit, is a write.
 
+*Six small faults of *Reads and Writes* put right (24 Dec 2026, Tom: "yes, fix the six small faults").* From the state
+page's "Left for Tom", which is renumbered: Sheppard's year (1898), a "corner" in the Closing, §8's thumb, the depth of
+two "not found", SPN's missing R1233, and `runs/two/two_thumbs.txt`, the saved output `checks.sh` compares with. No claim
+changed.
+
 *The two older groups of mathematics references checked (24 Dec 2026, Tom: "yes, check the older mathematics
 references").* Fourteen, in `plans/references-check.md`, "The two older groups": six opened, three by abstract, five
 through later papers. Denjoy goes beside Salem and Daniels beside Parry 1962; that a compact group has one even measure
