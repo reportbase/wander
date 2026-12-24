@@ -990,3 +990,9 @@ page's first thing puts in one place across from each on each read, in place of 
 relation space and of reads crossing; both are now in what follows. The table's row is renamed, and §2 says the same
 in four passages. C0.4, C2.19 and C2.23 carry the ruling; the state page's premises are changed and its item 4b is
 gone. The things put in are still five. No new number (R1698).*
+
+*24 December 2026: R1829 recorded (Tom: "yes, record the ruling and replace the sketch"). §2 "Crossing names the ratios"
+is new and takes the place of the sketch in "What a move has to keep"; "Which side each stands on" and "One place
+across" lean on it. The first page's third thing says that a move carries what lies across along with its home, which
+the arguments had used unsaid; a line in what follows and two rows of the table changed. C2.25 added, C2.22 to C2.24
+reworded. References: Salzmann 1975, Kummetz 1999, Löwen 2023. The things put in are still five. No new number (R1698).*

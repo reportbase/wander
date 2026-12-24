@@ -116,7 +116,7 @@ along the read, so they settle on all of it, and on a second read likewise.
 1 had used that α keeps c before it was had, and steps 3, 5, 6 and 7 and the lemma needed the details now in them.
 That is not a mathematician's review.
 
-## What it changes, if it stands
+## What it changes
 
 - The sketch in §2 "What a move has to keep" becomes an argument resting on a named theorem. R1826, R1827, R1828 and
   `plans/one-across.md` stop leaning on a guess about which planes there are.
@@ -135,12 +135,14 @@ theorem (63.8). Six web searches found no statement of steps 1 to 6 as put here,
 **Not shown.** Whether other planes would be possible without what lies across. In the ordinary plane two steps are
 turns without it. Nothing was found that settles it for others.
 
-## Offered, not ruled
+## Ruled, 24 December 2026 (R1829)
+
+Tom, of the wording offered: "yes, record the ruling and replace the sketch".
 
 > That crossing names the ratios need not be put in. It is enough that reads join and cross without a jump, that on each
 > read every place has another across from it, never itself, and that the moves carry it along. The steps of two reads,
 > with what they come near, then take any place to any other. By a theorem of Salzmann's the relation space is then the
 > ordinary one, where crossing names the ratios.
 
-If ruled, §2 "What a move has to keep" says so in place of the sketch, the sentences in "Which side each stands on"
-and "One place across" that lean on it are put right, and Salzmann 1975 and Kummetz 1999 go in the references.
+*Reads and Writes* §2 "Crossing names the ratios" gives the argument in short, in place of the sketch. The first page's
+third thing now names what had been used unsaid, that a move carries what lies across along with its home.

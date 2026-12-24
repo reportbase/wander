@@ -10627,6 +10627,22 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1829** (24 Dec 2026; Tom, of the wording offered: "yes, record the ruling and replace the sketch"). **That
+  crossing names the ratios need not be put in. It is enough that reads join and cross without a jump, that on each
+  read every place has another across from it, never itself, and that the moves carry it along. The steps of two
+  reads, with what they come near, then take any place to any other. By a theorem of Salzmann's the relation space is
+  then the ordinary one, where crossing names the ratios.** Worked out from "yes, look for the source"
+  (`plans/crossing-source.md`). Salzmann 1975 (*Pacific J. Math.* 60(2), read pp. 217–223) states on p. 217, for
+  planes whose reads are rings, that a group of moves reaching every place from every place gives Desargues. The
+  argument from the steps: 2K steps about c are a reflection at c; what lies across from c is on its axis; since no
+  place is across from itself, no centre runs into its axis, so centres that pile up give moves as small as one likes;
+  the orbit of c is then open and holds all it comes near, so it is every place. The moves are the turns, and one of a
+  counts as one of b without naming a as b. Two reads and one K are enough. It replaces the sketch under R1826, which
+  had a hole: centres piling up do not by themselves give small moves (a plane bent like a saddle). Names as put in
+  that a move carries what lies across along with its home, used unsaid in R1828. An argument on paper, no script; a
+  second Claude looked for a break and found none; no mathematician has read it. Not shown: whether other planes would
+  be possible with nothing said of what lies across. Pieces classical; the steps not found stated on six web searches.
+  Refines R1824, R1826, R1827, R1828. No new number (R1698).
 - **R1828** (24 Dec 2026; Tom, asked whether to record the wording offered and shorten the first page to match:
   "yes"). **What lies across from a home need not be said to be a relation space. It is enough that on each read
   every place has one other across from it, each across from the other, and that this changes without a jump. That
@@ -14230,6 +14246,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1828 recorded** (24 Dec 2026; Tom: "yes"): *Reads and Writes* "The model on one page" (its first thing, a line
   in what follows, a row of the table) and §2; C0.4, C2.19, C2.23; the state page's premises, its item 4b gone;
   `plans/one-across.md`; CLAUDE.md, `docs/files.md`, the changes file.
+- **R1829 recorded** (24 Dec 2026; Tom: "yes, record the ruling and replace the sketch"): *Reads and Writes* "The
+  model on one page" (its third thing, a line in what follows, two rows of the table) and §2 "Crossing names the
+  ratios", three references; C2.22 to C2.25; the state page's premises, its item 4b gone; `plans/crossing-source.md`;
+  CLAUDE.md (and the lines of R1826 to R1828), `docs/files.md`, the changes file.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

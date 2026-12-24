@@ -99,7 +99,7 @@ done one after another. That gives up what R1819, R1824 and R1826 gained. It is 
   a and b, so it is a way to close what one pair reads. It is not the relation space the first page speaks of.
 
 **Not shown.** That a move taking reads to reads is of the kind checked here rests on crossing naming the ratios, and
-that is still the sketch it was for any continuous plane (R1826). **Not searched for**: this use of it. The pieces are
+that is argued since for any continuous plane (R1829). **Not searched for**: this use of it. The pieces are
 classical: the projective plane is four triangles, and the turns of space have no way of grouping places but one place,
 two opposite ones, or all. No new number (R1698).
 

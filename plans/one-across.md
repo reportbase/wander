@@ -59,7 +59,7 @@ that stretches some read was found for every one. With none of the three, 1,560 
   the pairing, and has to be named.
 - That it is mutual. Of the members the page says so already: any can be home and any of the others across.
 - A relation space of three members, and no more, is what the crossing was argued for.
-- That a plane of reads with these steps is one where crossing names the ratios is still the sketch it was (R1826).
+- That a plane of reads with these steps is one where crossing names the ratios is argued since (R1829, `plans/crossing-source.md`).
 - The crossing's argument is put together here from classical pieces, from memory, and was not looked up.
 
 **Not searched for**: this use of it. The pieces are classical (the middle-value theorem; the projective plane, on
