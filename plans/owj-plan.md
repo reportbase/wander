@@ -99,3 +99,42 @@ sets is not the one argued; on the reading after, it is the cycle's own re-layin
 parameter" holds in this model as a premise with no number in it (the criterion is its own J), and the law K follows is
 the cycle's, not only the drift's. All on the series' own model, a drift put in.
 
+
+### Run 2: predictions (24 Dec 2026, Tom: "plan run 2"; written and committed before the run)
+
+**The question.** Run 1's reading after the data: a cycle that moves its K after a miss re-lays its slots, so the
+relation is no longer at an edge, the re-crossings that make half the misses at a fixed K are lost, and its misses are
+first passages, the time a drift takes to cross a slot. Run 2 writes that law down first and tests it where run 1 did
+not look.
+
+**The first-passage law.** For a drift whose steps follow a symmetric stable law of index α and scale σ (α = 2 the
+Gaussian, α = 1 the Cauchy), the mean time to leave an interval of width w goes as (w/σ)^α, so a cycle that is re-laid
+fresh after each miss misses at a rate proportional to (σK)^α. With its criterion its own J ≈ π²/(12K²):
+
+  (σK)^α ∝ K⁻², so **K ∝ σ^(−α/(α+2))**: −1/2 for the Gaussian, −3/7 = −0.429 for α = 3/2, −1/3 for the Cauchy.
+
+Run 1's −1/3 came from the crossing law, which is what a Cauchy drift would give either way; the Gaussian's −1/2 is the
+first-passage law's alone. For the Gaussian the constant is set from run 1: c σ²K² = J(K) with c = 28.0, 35.0, 32.0 at
+the three drifts, taken as 32, gives K = 23.11 at σ = 3 × 10⁻⁴ and 73.10 at 3 × 10⁻⁵, drifts run 1 did not use.
+
+**Measured.** As run 1 (the same cycle, the criterion its own J; 2,000,000 acts, five seeds side by side, the last half
+settled), with three drift laws: the Gaussian (σ its spread) at σ = 10⁻³, 3 × 10⁻⁴, 10⁻⁴, 3 × 10⁻⁵, 10⁻⁵; the stable
+law of index 3/2 and the Cauchy (σ their scale; Chambers, Mallows and Stuck 1976) at 10⁻³, 10⁻⁴, 10⁻⁵. Misses within
+ten acts of the relation's previous miss are counted.
+
+**Predictions.**
+- **I1.** The slope of log K against log σ over 10⁻³ to 10⁻⁵: Gaussian within [−0.56, −0.465]; index 3/2 within
+  [−0.465, −0.385]; Cauchy within [−0.385, −0.28]. The three in that order, steepest the Gaussian.
+- **I2.** Gaussian at σ = 3 × 10⁻⁴ and 3 × 10⁻⁵: K within 10% of 23.11 and 73.10.
+- **I3.** Gaussian: the share of misses within ten acts of the relation's previous miss below 0.05 at every σ (at a fixed
+  K it is 0.48 to 0.49, `bursts.txt`).
+- **I4.** Every law and σ: the settled miss rate within 25% of J at the K found.
+- **I5.** The 2K count agrees with the relation still in the kept slot in every act.
+
+**Kills.** I1 killed: the exponent is not the drift law's α/(α + 2), and the first-passage reading is wrong. I2 killed:
+the constant does not carry to drifts it was not set on. I3 killed: the re-crossings are not what the cycle loses, and
+the reading's cause is wrong even if its slope holds. I4 killed: the cycle does not settle at its own J under every law.
+
+**What it cannot show.** The drift laws are put in, and every check is on the series' own model. The first-passage
+exponents are classical (mean exit times of stable processes; Getoor 1961); what is tested is that a cycle setting its
+criterion by its own J inherits them.
