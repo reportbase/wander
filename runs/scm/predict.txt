@@ -1,0 +1,9 @@
+where holds and misses are equal, K times the jitter: {'normal': 1.076, 'even': 1.046, 'peaked': 1.148}
+S1 mean K by jitter: {0.1: 11.14, 0.03: 36.265, 0.01: 108.059, 0.003: 359.426}
+S2 mean K at 0.02 by the jitter's law: {'normal': 54.212, 'even': 52.719, 'peaked': 57.84}
+S3 mean K at 0.02, the thumb taken anew for the second reading: 38.44
+S4 mean K at 0.02, d/c over b/a at 1, 2, 5, 20: {1: 54.212, 2: 67.493, 5: 139.485, 20: 536.431}
+S5 mean K at 0.02, r fewer after a miss: {1: 54.212, 2: 33.471, 4: 19.848, 9: 11.095}
+S6 acts to within a tenth, jitter 0.005: from 2, 577 ; from ten times too fine, 3155
+S7 bits short of the most any K holds, jitter 0.005: r {1: 0.222, 2: 0.471, 4: 0.867, 9: 1.512}  at 2 and 4 times the K of r = 1: {2: 0.064, 4: 0.019}
+the slot's own spread over one reading's jitter at the settled K: 0.596
