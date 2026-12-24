@@ -10602,6 +10602,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   comparer's criterion; the √n is not. Checked in `runs/facings-write/aggregate.py`: 3.4 and 8.25 times finer for a
   fifth and a tenth missed, levelling off from 2 to 128 facings across; K telling the count growing as (n − 1)^0.52 to
   0.54, n·J level. Classical pieces, the assembly not searched. Refines R1807, R1804, R1659. No new number (R1698).
+- **R1822** (24 Dec 2026; Tom, of the wording offered: "yes, record the thumb ruling"). **The thumb is the gap between
+  the pivot and the picked point, and it is the read's unit. Laid from home, it ends at the nexus.** *Reads and Writes*
+  Part I had used the word three ways: a point ("the nexus is the thumb", R1677), a gap (R1633) and a unit (R1757). The
+  gap and the unit are one thing, the gap being what the read is counted in, and the point is where the gap ends.
+  Narrows R1677, which came from Tom's words "but in shv there is no second bucket, only the thumb, which is the
+  median.": the median is now the nexus, a place, and the thumb what reaches it from home. What R1677 said of the corner
+  stands of the nexus: no unit, no V = H, unmoved by the exchange, the K = 2 read's edge. Keeps R1633 (Tom: "the read
+  has a pivot and a selected point, that's it."), R1755 and R1761. A wording made consistent, nothing run. Refines
+  R1633, R1757, R1580. No new number (R1698).
 - **R1821** (24 Dec 2026; Tom, of the wording offered: "yes, record the ruling"). **One read of K slots leaves log₂ K
   bits, one bit at K = 2. The same slot can be had by log₂ K reads at K = 2.** Changes R1660, which was in Tom's words
   of 16 December: "Restore the sweep results in a bit . I don't think bytes works for one sweep, maybe bytes are a
@@ -14022,6 +14031,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   kinds of synthesis" and "K's settings and its trade-off", §5 "A bit and its relation space imply each other" and "What
   crosses the join"; claims C3.14, C4.4, C5.1; the state page's item 4a; the essays' corrections; CLAUDE.md,
   `docs/files.md`, the changes file.
+- **R1822 recorded** (24 Dec 2026; Tom: "yes, record the thumb ruling"): *Reads and Writes* §2 where the
+  free scale is named, §3 "Nothing picks a point" and "The thumb ends at the nexus" (was "The nexus is the thumb"), §5a
+  "A plank on a log" and "The thumb is the unit"; the physics paper's §13 paragraph; claims C3.15 and C5a.4; the state
+  page's item 4a; the essays' corrections; CLAUDE.md, `docs/files.md`, the changes file.
 - **A possible third** (24 Dec 2026; Tom: "yes, work out if one premise replaces the two").
   `plans/possible-third.md`, `runs/possible-third/check.py`: mixture and the change of names both come out of one
   premise, that no place is preferred, as home or across, and that what lies across is itself a relation space. A

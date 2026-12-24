@@ -77,7 +77,7 @@ here that disagrees with the paper is this page's error.
 | relating, composing | (a, b)(c, d) = (ac − bd, ad + bc), that is, complex multiplication; on ratios, tangent addition s ⊕ t = (s + t)/(1 − st) |
 | a turn, the quarter turn, the eighth turn | a rotation; multiplication by i; multiplication by 1 + i, up to scale. A turn is named by its part of the whole round, four quarter turns |
 | the weight, the density, the stage | the Cauchy law on s: 1/(1 + s²) per unit of s, unnormalized (total π/2); even in the angle θ = arctan s |
-| the thumb | the Cauchy's scale, fixed at 1 as a ratio; in §5a, the point a balance comes to rest at |
+| the thumb | the Cauchy's scale, the gap between the pivot (its centre) and the picked point, fixed at 1 as a ratio; laid from home it ends at the median, s = 1; in §5a, its end is the point a balance comes to rest at |
 | K slots, a read | K cells of equal weight, edges s_j = tan(jπ/2K): equal-probability quantization of s, even quantization of the angle |
 | one bit | which side of s = 1, the K = 2 cell |
 | the handover | the rational maps that lay a kept half over the whole: s ↦ 2s/(1 − s²), tangent doubling, on the near half, and s ↦ ½(s − 1/s) on the far half; a baker's map |
@@ -167,6 +167,7 @@ C16 by section, then CL for the Closing.
 | C3.12 | In 1/(1 + αs + s²), α is twice the overlap of a and b, from wholly different (0, the Cauchy) to one stuff (2, two buckets). Every α keeps K like places, the nexus as median and a cycle; with three members alike, a read has the same law toward every place across only at 0 or 2, and the same reach only at 0 (C2.19). | exact | `runs/between-laws/check.py`, `plans/between-laws.md` | none | R1689, R1764 | §3 "What α is" |
 | C3.13 | Of every smooth law, a fine read of K equal-weight places misses least of the Cauchy: K²J tends to at least π²/12, with equality only there, up to a thumb and a power. Not so for few places. | exact | `runs/between-laws/check.py`, `plans/between-laws.md` | thin | R1806, R1810, R1818 | §3 "A fine read misses least at the Cauchy" |
 | C3.14 | One read of K slots leaves which of its K places was kept, log₂ K bits, one bit at K = 2; that is the length of the record, and what it tells of the paint is less where the paint leans. | def | | | R1780, R1821 (changing R1660) | §3 "One read leaves log₂ K bits" |
+| C3.15 | The thumb is the gap between the pivot and the picked point, and the read's unit; laid from home it ends at the nexus, the stage's median, so the nexus is a place and not the thumb itself. | def | | | R1633, R1757, R1822 (changing R1677) | §3 "The thumb ends at the nexus" |
 
 ### §4. Things are writes
 
@@ -225,7 +226,7 @@ C16 by section, then CL for the Closing.
 | C5a.1 | Two streams of unknown size on a beam are level only where a = b, and which way they tip says which is greater. | classical | the lever | | R1753 | §5a "The nexus is a balance" |
 | C5a.2 | A plank rolling on a round log rests at b/(a + b) from a's end, exactly and stably, at any size. | exact | `runs/read-alone/plank.py` | | R1755 | §5a "A plank on a log" |
 | C5a.3 | Any two continuous things that something acts on alike, tied so that a + b = 1, drive the thumb to where they are level; a wall between two gases in a sealed tube is a second driver. | exact | `runs/read-alone/tube.py` | thin | R1756 | §5a "One mechanism" |
-| C5a.4 | The thumb is the read's unit, not its centre: half the read lies on each side of it at every share. | exact | `runs/read-alone/centre-unit.py` | | R1757 | §5a "The thumb is the unit" |
+| C5a.4 | The thumb is the read's unit, not its centre: half the read lies on each side of its end at every share. | exact | `runs/read-alone/centre-unit.py` | | R1757 | §5a "The thumb is the unit" |
 | C5a.5 | Only the ratio is carried across: two pairs can be read against each other with no size, unit or driver in common. | reading | `plank.html` | | R1758, R1759 | §5a "What it is for" |
 | C5a.6 | The nearest prior is the tracking resolver converter, the same balance put to the other use; the assembly was not found. | reading | `runs/read-alone/resolver.py`; `plans/mechanism-literature.md` | thin | R1756, R1758 | §5a "What was found of it" |
 | C5a.7 | The nexus is where relation space and the world meet: the exchange leaves it in place and a balance finds it, with no size known. | reading | | | R1765 | §5a "Where relation space and the world meet" |

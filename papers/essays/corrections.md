@@ -32,6 +32,8 @@ put right; if one turns up again, the paper's side stands):
   member" in the paper's §2.
 - *One read leaves one bit, whatever K is* (1, 16, 42). One read of K slots leaves which place was kept, log₂ K bits,
   one bit at K = 2; log₂ K reads at K = 2 leave the same slot (R1821, changing R1660). Not yet put right in the bodies.
+- *The corner is the thumb itself* (42). The thumb is the gap from the pivot to the picked point, and the read's unit;
+  the corner, or nexus, is where it ends (R1822, narrowing R1677). Not yet put right in the body.
 - *What a write is, said as settled*, or as needing a mass (1, 6, 16, 42). The wording is provisional, and no mass is
   needed (R1713, R1463).
 
