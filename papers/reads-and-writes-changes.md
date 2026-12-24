@@ -1016,3 +1016,9 @@ unchanged: no premise, limit or item for Tom moved. No new number (R1698).*
 *24 December 2026: "The K places in place of the clause" added to §2 (Tom: "yes, work out whether K can replace that
 clause"). It argues that K places on every read give one place across, and that no member is preferred. Not ruled, so
 the first page is unchanged; the state page has it as an item for Tom. C2.27 added. No new number (R1698).*
+
+*24 December 2026: R1830 recorded (Tom: "yes, record the ruling and change the first page"). "The model on one page"
+puts in four things and not five, two for the read: a third possible, and K places on every read. One place across and
+no member preferred moved to what follows, and a line names a, b and c as each across from the others. The table's
+rows, "One premise in place of two", "If some place were preferred" and "The K places in place of the clause" follow.
+C0.4, C0.5 and C2.27 changed; the state page's premises too, and its item for Tom is gone. No new number (R1698).*

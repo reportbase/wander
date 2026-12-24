@@ -130,12 +130,15 @@ are not the ordinary one do have one (Stroppel, "Unitals over composition algebr
 across is a read for every home does not by itself make the plane ordinary. That a plane where every line is the axis
 of a reflection made so must be the ordinary one was not found stated; a specialist may know it.
 
-## Offered, not ruled
+## Ruled, 24 December 2026 (R1830)
+
+Tom, of the wording offered: "yes, record the ruling and change the first page".
 
 > On each read, from any home, K places of its own hold it whole: K steps end at what lies across, and K more come
 > home. With that, one place across need not be put in, nor that no member is preferred. Both come out, a, b and c
 > being named so that each lies across from the others. So the read rests on two things, that a third is possible and
 > the K places, and the K places are then asked of every read and not only of those between a, b and c.
 
-If it is ruled, the first page puts in two things for the read and not three, *one place across* and *no member is
-preferred* move to what follows, and the table's rows for them say which part of the K places is dropped.
+The first page now puts in two things for the read and not three, with the naming of a, b and c. *One place across*
+and *no member is preferred* moved to what follows, and the table's rows for them say which part of the K places is
+dropped.

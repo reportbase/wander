@@ -10629,6 +10629,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1830** (24 Dec 2026; Tom, of the wording offered: "yes, record the ruling and change the first page"). **On
+  each read, from any home, K places of its own hold it whole: K steps end at what lies across, and K more come
+  home. With that, one place across need not be put in, nor that no member is preferred. Both come out, a, b and c
+  being named so that each lies across from the others. So the read rests on two things, that a third is possible
+  and the K places, and the K places are then asked of every read and not only of those between a, b and c.** Worked
+  out from "yes, work out whether K can replace that clause" (`plans/k-for-across.md`). Every read closes, since a
+  pairing without a jump leaves a place of an open read where it is; once round a read is a reflection with that
+  read as axis and one centre off it; every place is such a centre, so what lies across from it over all reads is
+  one read, changing without a jump; then R1829's end applies and the moves are the turns, all of them. Refines
+  R1819, R1824, R1828 and R1829: what they put in is now a result, bar that the K steps end at a place whose own K
+  steps lead home, which is put in. An argument on paper; a second Claude briefed to break it found no false step,
+  and found that the naming of a, b and c had been left unsaid; no mathematician has read it. Pieces classical; not
+  found stated on two web searches. No new number (R1698).
 - **R1829** (24 Dec 2026; Tom, of the wording offered: "yes, record the ruling and replace the sketch"). **That
   crossing names the ratios need not be put in. It is enough that reads join and cross without a jump, that on each
   read every place has another across from it, never itself, and that the moves carry it along. The steps of two
@@ -14269,6 +14282,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   `plans/k-for-across.md`): if K places, ending at what lies across and coming home after K more, are said of every
   read, then one place across (R1828) and no member preferred (R1824) both come out. An argument on paper, read for
   a break by a second Claude and by no mathematician. Not ruled; the first page is as it was. No new number (R1698).
+- **R1830 recorded** (24 Dec 2026; Tom: "yes, record the ruling and change the first page"): *Reads and Writes* "The
+  model on one page" puts in two things for the read and not three, four in all, with one naming; its table's rows,
+  §2 "One premise in place of two", "If some place were preferred" and "The K places in place of the clause" follow;
+  C0.4, C0.5 and C2.27; the state page's premises.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
