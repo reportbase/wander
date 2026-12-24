@@ -14152,6 +14152,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   "The model on one page" (its first and third things, a line in what follows, a row of the table) and §2; C2.21,
   C2.22; the state page's premises, its item 4b gone; `plans/nearness.md`; CLAUDE.md (and R1824's line),
   `docs/files.md`, the changes file.
+- **Essays 1, 16 and 42 put right** (24 Dec 2026; Tom: "yes, fix essays 1, 16 and 42"; no new rule): R1821 and R1822
+  in their bodies, essay 42's §2 and §7 most of all, and its README row; Tom's quoted words stand. Their two items in
+  `papers/essays/corrections.md` stay as ideas put right; essay 43's "its thumb is the corner" is named there.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

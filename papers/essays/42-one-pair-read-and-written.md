@@ -4,7 +4,7 @@
 turn out attention to the read write hypothesis and how the read and write differ in how they manage the bit, and the
 cycle that that creates."; "much of this is also been explored classically.   however, we have some new ideas that may
 finally explain how that are connected into a cycle."; "do the search first"; "this deserves a new essay."). It gathers
-R1643–R1649 and R1652 (and, since 15 December, R1657–R1658 and, since 16 December, R1660–R1667 and the BYS, PBY, PIW, XMT, ENS, PLM, BLC, HYC, CPV, OBC, KNV, ZBW and GPD runs in §7), the runs behind them, CBU, CNS and BIT (`plans/cbu-plan.md` to `plans/cbu7-plan.md`,
+R1643–R1649 and R1652 (and, since 15 December, R1657–R1658 and, since 16 December, R1660–R1667, with R1821 and R1822, and the BYS, PBY, PIW, XMT, ENS, PLM, BLC, HYC, CPV, OBC, KNV, ZBW and GPD runs in §7), the runs behind them, CBU, CNS and BIT (`plans/cbu-plan.md` to `plans/cbu7-plan.md`,
 `plans/cns-plan.md`, `plans/bit-plan.md`), and a search of the literature made the same day. It can be read alone.
 Every piece below is classical, and the essay names where each comes from. What is the series' own is the hinge that
 joins them into a cycle, and that is a reading, searched for and not found stated.*
@@ -44,8 +44,8 @@ space's and its map's, and the read on it is a ring of K places (R1707).
 ## 2. How the write uses it
 
 The write does the opposite. It keeps one end. Its record is one bit, which of two named ends; log₂ K bits, which of the
-K equal slots a reader of capacity K lays on the space, is a write too, the slot kept, and it takes log₂ K reads (R1644,
-R1660, R1664). The bit counts the write: it is one read's share of it. A write is the slot a cycle keeps or the change a
+K equal slots laid on the space, is a write too, the slot kept, and one read of K slots can leave it, or log₂ K reads at
+K = 2 (R1644, R1664, R1821). The bit counts the write: at K = 2 it is the whole of it. A write is the slot a cycle keeps or the change a
 thing undergoes, with a size.
 
 Keeping an end breaks the exchange. The read was even between home and the horizon; the record is not. And keeping an
@@ -170,12 +170,14 @@ reading offers is a way to see why the read and the write are two and how they m
 Back to the baker. Each fold leaves one answer, which half, and the essay has spoken as if a write were that answer,
 one bit. On 15 December Tom asked whether it need be: "maybe a write is bytes not bits. a sweep is over a range of
 values which are written as bytes" (R1656). A day later he took it back: "Restore the sweep results in a bit .   I
-don't think bytes works for one sweep, maybe bytes are a synthesis similar to dhv." (R1660). So it stands as the baker
-has it. One fold, one sweep, leaves one bit: the read holds every density from home to the horizon at once, and what
-it leaves is which side of the corner, the one compression the pair holds exactly. A word of log₂ K bits, which of K
-equal-heat slots, a byte at K = 256, is not one fold's. It is many folds kept together, the raisin's list of halves: a
-synthesis of log₂ K sweeps, a bit each, the first the corner and each later one a finer stretch, held by whoever keeps
-the list, perhaps as the DHV holds a whole. That last is Tom's "maybe", and it stays open.
+don't think bytes works for one sweep, maybe bytes are a synthesis similar to dhv." (R1660). What stands has something of both
+(R1821). The read holds every density from home to the horizon at once, in K slots, and what it leaves is which of them
+was kept: log₂ K bits. The baker's fold is a read at K = 2, and it leaves one bit, which side of the corner, the one
+compression the pair holds exactly. A word, which of K equal-heat slots, a byte at K = 256, can be had two ways. One
+read of K slots leaves it in one act, the slab marked off into K even strips and the raisin's strip named. Or many folds
+kept together leave it, the raisin's list of halves: a synthesis of log₂ K reads at K = 2, a bit each, the first the
+corner and each later one a finer stretch, held by whoever keeps the list, perhaps as the DHV holds a whole. That last
+is Tom's "maybe". The slot is the same either way; the two differ in how many acts they take and in what each act holds.
 
 What such a word carries was measured (WRI run 1, LIGO and KiDS, K = 3 to 256): log₂ K bits less the contrast between
 the paint's heat and the stage's, 47 of 47 numbers as the laws give. Paint laid as the stage lays it fills a byte,
@@ -190,22 +192,22 @@ selecting the thumb"; and "Small k is a focus, large k is diffused" (R1661). Wha
 focus, not an order: the capacity, the thumb and the map come as one package, each implying the others and none first
 (R1702). The pivot and the picked point stand as before, the picked point the one a finite capacity forces, since K
 slots need edges and the first is the corner (R1701). K is as large as it needs to be. The thumb places the read, where
-the corner sits; K sets how focused or diffuse it is. At K = 2 there is one edge, at the thumb: the baker's one fold,
+the corner sits; K sets how focused or diffuse it is. At K = 2 there is one edge, where the thumb ends: the baker's one fold,
 nearer or farther. At K = 256 the edges run from about a hundred-and-sixtieth of the thumb to about a hundred and sixty
 thumbs, the heat spread evenly over all of it. The bit is the smallest K and the one compression the pair holds
 exactly: its edges are home, the corner and the horizon, rational, no π. Every finer compression pays π or a root at
-its inner edges (Niven), which is why a diffuse read is a synthesis of bits, not one fold.
+its inner edges (Niven) when it is one read, or takes log₂ K folds, which pay neither.
 
 K is a trade-off, and it has settings. Small K is exact and cheap and holds little per sweep; large K holds a wider
 span and a finer step at the corner, paid in roots at its inner edges and in about 0.234 K² parts, four times the
-parts for each bit of resolution; K without bound is the continuous angle, the DHV's (R1662). Whatever K, the fold is
-one fold: a sweep writes one bit, and the word comes of many. Tom: "Point is k has options and they mirror the normal
+parts for each bit of resolution; K without bound is the continuous angle, the DHV's (R1662). A large-K read
+leaves more, log₂ K bits, and has more to hold (R1821). Tom: "Point is k has options and they mirror the normal
 settings that people are familiar with,"; then "Yes, k is the readers to adjust" (R1663). The thumb is the zoom, no
 one's choice; K is the resolution; how tightly the K slots are packed about the corner is the aperture; the equal-heat
 layout is the default curve, as a log or gamma curve is; and a synthesis of sweeps is exposures stacked. The Cauchy's
 equal slots are already packed most tightly at the corner, and packing them tighter still sharpens the corner and
 carries fewer bits: at K = 256, 8 bits at equal heat, 6.94 laid evenly in ln s at the same corner step, 5.15 at half
-the step. The baker can fold finer near the middle of the slab, but each fold still says one thing, which half.
+the step. The baker can mark finer strips near the middle of the slab, but each read still says one thing, which strip.
 
 A later word sharpened "the reader's". Tom: "geometry does not care about who, geometry is what is free for
 everything" (R1669). The settings are not anyone's to own: every way of laying the slots, tight about the corner or
@@ -250,8 +252,8 @@ only at how they stand, from all a to all b; half of what it can hold falls wher
 more, and the line between is the corner; none of that cares how much there is. The double vantage wants the whole, so
 it gives a a size, the thumb, and declares b the same size. Now there is a total, a middle, a circle, a mean, and π; and
 if b was really more than a thumb's worth, every amount it gives is off by the same factor, until something from outside
-tells it the true size. Neither is free of a guess: one guesses its thumb is the middle, the other that the two sizes
-match (R1674).
+tells it the true size. Neither is free of a guess: one lets the middle, where its thumb ends, stand for where the thing
+read lies (R1743), the other says that its thumb is a length (R1766).
 
 Then Tom put the point in one line: "the geometry that creates is a cauchy destiny heat map.  which allows the read to
 be throttled to readers capacity, named K"; and, "yes.   point is N is never read, only  k." However much water there
@@ -260,24 +262,25 @@ first at home and the last reaching the horizon. Nothing is cut off; the picture
 there is never comes into the read at all. It comes in only by counting what was written, or by the double vantage
 declaring it (R1675).
 
-And the corner needs no sizes. The single vantage has only how a stands to b, so its middle is the thumb itself, a equal
-to b: half of what a read holds falls below it, half above, and "below or above" is the one question a fold answers. Two
+And the corner needs no sizes. The single vantage has only how a stands to b, so its middle is where a equals b. The
+thumb is the gap from the pivot to the picked point, the read's unit, and laid from home it ends there (R1822).
+Half of what a read holds falls below that middle, half above, and "below or above" is the one question a fold answers. Two
 equal amounts is that middle once someone gives the two sizes, which is already a step toward the double vantage; the
 single vantage never needs it (R1677).
 
 Then Tom changed the water into a river: "think of n as continuously flowing water, k as the resivour" The river never
 stops, and nobody can say how much has flowed. The reservoir is the relation space, marked off into K bands
 that each hold the same share of what a read can hold, so the whole river always has a band to stand in. It is not a
-tank that fills up: each read is one look at where the water stands, and what piles up is the list of bits the reads
+tank that fills up: each read is one look at where the water stands, and what piles up is the list of bands the reads
 leave. And what keeps the water throttled? "what is the device to keep water throttled" A spillway holds a reservoir's
-level by letting the extra pour away; the single vantage keeps every drop, folding the far water in toward the thumb so
+level by letting the extra pour away; the single vantage keeps every drop, folding the far water in toward the corner so
 that half of an endless river always stands on each side of it. No dam does that; the geometry does it for nothing
 (R1678).
 
 Then the smallest thing came apart into two kinds. Tom: "that not correct, the geometry does not come from things, it
 comes from relation spaces"; and "a things a  is discrete write  and we were using that  in continuous reads, that is
 why we're confused" A relation space is the two points and every way they relate, read whole, nothing in it; a thing is
-what a write leaves, a bit, and bigger things are bits put together. The baker's fold is the relation space; the half
+what a write leaves, a bit at the smallest, and bigger things are bits put together. The baker's fold is the relation space; the half
 kept is the thing. "a facing is the relation space itself, it the two points" So the word "facing" can go. The relation space
 is what is read, every way two relations can stand relative to each other, and every bit kept names two ends, and two
 ends are the next fold (R1679, R1684).
@@ -299,8 +302,9 @@ root. Or the baker can keep the knife at the middle and move the dough: the hand
 whole slab again, 2s/(1 − s²) below the corner and ½(s − 1/s) above it, with nothing but arithmetic. On every one of
 LIGO's two million slopes and KiDS's six hundred thousand the two ways gave the same byte and the same eight bits (BYS
 run 1, `byte-synthesis.html`). Tom: "Wow, this seems a clean insight, reads synthesis into bytes or writes as we call
-them"; then "Yes. This fits our entire thesis" (R1664). The read is one fold and leaves one bit; the write is the half
-finally kept, one of K, and it takes log₂ K folds. Reads are synthesized into writes. At K = 2 a single fold is the
+them"; then "Yes. This fits our entire thesis" (R1664). Each fold is a read at K = 2 and leaves one bit; the write is the
+half finally kept, one of K, after log₂ K folds. Reads are synthesized into writes, and one read of K slots leaves the
+same write (R1821). At K = 2 a single fold is the
 whole write; a byte is a write eight folds deep. Who keeps the write is still open.
 
 Tom then: "So writes are paralax" (R1665). In the series' own terms they are. Moving the knife is a shift, the slab
@@ -320,7 +324,7 @@ Then the two vantages fall into place. Tom: "so it's really k geometry vs n geom
 everything from the capacity alone, the same whether ten things lie out there or no end of them; it has the median,
 the corner, ratios and the bit, and no total, mean, scale or place. The DHV is the N relation space: it needs the whole,
 counted, or declared with π where the count has no end, and has the mean, scale, places and mass. The world's record
-of writes, a bit each, counted, is the N relation space. The two reach one number where it needs neither a chart nor the whole,
+of writes, a slot kept each, counted, is the N relation space. The two reach one number where it needs neither a chart nor the whole,
 and part where it needs the whole. The contrast is not small against large: Hill's estimator of a tail keeps a fixed
 top k too, and raced against six running sums a writer carries over the beam's pivots it matched them with about 256
 values stored and beat them with more (HLR). It is fixed from K alone, with no total, against needing the whole. And
@@ -649,7 +653,7 @@ K named before its data.*
 selected point.", then "it's still unclear the order, it all seems to come to together as a package", then "update the
 papers and essays"): where this essay takes a point and picks another, read it as the outcome, never an act. Nothing
 picks: a thing faces, which gives the relation space its orientation, and the read's finite capacity forces a selected
-point, since K slots need edges and the first is the corner; which slot is kept is the play's. "The thumb" stays, as a
-metaphor for what the capacity forces. The capacity, the thumb and the density map come as one package, each implying
+point, since K slots need edges and the first is the corner; which slot is kept is the play's. The thumb is the
+gap from the pivot to that point, and the read's unit (R1757, R1822). The capacity, the thumb and the density map come as one package, each implying
 the others, none first; the cycle repeating makes the map the Cauchy, still a premise (R1686). No number changes
 (R1698); *Reads and Writes* §3 has the account.*

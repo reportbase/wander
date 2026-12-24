@@ -1,3 +1,7 @@
+*Essays 1, 16 and 42 put right for R1821 and R1822 (24 Dec 2026, Tom: "yes, fix essays 1, 16 and 42").* One read of K
+slots leaves log₂ K bits, one bit at K = 2; the thumb ends at the corner and is not the corner. Essay 43 still says "its
+thumb is the corner"; listed in `papers/essays/corrections.md`.
+
 *R1820's words carried to Parts II and III (24 Dec 2026, Tom: "yes, reword Parts II and III").* *Reads and Writes* says
 ratio for b/a throughout; the shares left are parts of a whole; §15 says where "norm" has its wider classical meaning.
 Claims unchanged.
@@ -43,13 +47,11 @@ sha256), output `run2.txt`, reproduced by diff.
 
 *R1822 recorded (24 Dec 2026, Tom, of the wording offered: "yes, record the thumb ruling").* The thumb is the gap
 between the pivot and the picked point, and the read's unit; laid from home, it ends at the nexus. It narrows R1677.
-*Reads and Writes* §2, §3, §5a; C3.15, C5a.4; the physics paper §13. Essay 42 still calls the middle the thumb itself;
-listed in `papers/essays/corrections.md`.
+*Reads and Writes* §2, §3, §5a; C3.15, C5a.4; the physics paper §13. Essay 42 put right the same day.
 
 *R1821 recorded (24 Dec 2026, Tom, of the wording offered: "yes, record the ruling").* One read of K slots leaves log₂ K
 bits, one bit at K = 2, and the same slot can be had by log₂ K reads at K = 2. It changes R1660. *Reads and Writes*
-first page, §1, §3, §4, §5; C3.14, C4.4, C5.1. Essays 1, 16 and 42 still say one bit; listed in
-`papers/essays/corrections.md`.
+first page, §1, §3, §4, §5; C3.14, C4.4, C5.1. Essays 1, 16 and 42 put right the same day.
 
 *R1820 recorded (24 Dec 2026, Tom, of a list of words used two ways in Part I: "yes, fix the faults and make the
 rewordings").* In *Reads and Writes* Part I the ratio is b/a, a share a part of a whole, the norm a² + b², the eighth
