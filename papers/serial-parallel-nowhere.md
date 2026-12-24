@@ -13298,6 +13298,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **CFK run 1, a cycle finding its own K: all five held** (24 Dec 2026; Tom: "back to the cycle"; "plan the cycle
+  finding its own K"; `plans/cfk-plan.md`, `runs/cfk/`; predictions committed first, dcbf0c8): a cycle counting its own
+  misses by the leftover read one bit finer (agreeing with the true slot in all 380,000 acts) and moving its K by a
+  staircase finds the parts' K at 1.16 to 1.26 √m · Kw at a fifth and 2.31 to 2.48 at a tenth (slope in m 0.48 to 0.51),
+  and with the parts' K fixed the whole's K at 0.94 to 0.96 of Kp / (1.16 √m), K flowing up; the √m the composition's,
+  the constant the criterion's (about 0.23 over the miss rate), set by the staircase; classical as a method (Levitt
+  1971); noted in `plans/written-levels.md`; held with R1809, not ruled.
 - **BRS run 4, why the half's excursions are short: one of four held** (24 Dec 2026; Tom: "plan BRS run 4, why the
   half's excursions are short"; four predictions committed first, e68b2f9): the argument, that the half leaves by the
   first slot past the corner and so goes shallow, is wrong: the half leaves by a larger step (median log₁₀ |mid| 0.45 to
