@@ -1,6 +1,11 @@
 *R1823 recorded (24 Dec 2026, Tom, of the wording offered: "yes, record the members and records ruling").* a, b and c
 are members, never parties; a record is what the world keeps; reads kept together are kept reads. *Reads and Writes* is
-reworded so, five headings with it; the claims are unchanged. The plans, the scripts and the essays keep the old words.
+reworded so, six headings with it; the claims are unchanged. The plans, the scripts and the essays keep the old words.
+
+*`plans/preferred-place.md` (24 Dec 2026, Tom: "yes", to working out the row on some place preferred).* With no member
+preferred and K places alike on every read between them, no place can be; a preferred place needs a read without its K
+places, and is then the third member. Offered, not ruled: "no member" in place of "no place". *Reads and Writes* §2,
+C2.21. Check: `runs/preferred-place/check.py`, its output beside it.
 
 *`plans/rtm-plan.md` and `runs/rtm/` (24 Dec 2026, Tom: "what's next"; "plan the two routes"; held, not ruled).* RTM run
 1: the byte's two routes (R1664, R1665, BYS) against a moving stream. MBY's cycle run twice on the same streams with the
@@ -10,7 +15,10 @@ the slot about it, a record of moves. Four predictions committed first (60cc5d8)
 first-passage band; V deeper at every drift (by 0.18 to 0.42 bits); V's misses never in bursts; both counts exact. Seen
 after: V on the law within 0.09 bits, a whole byte at σ = 6.23 × 10⁻⁶; its record the grid's address in about 0.8 of its
 holds; MBY's shortfall is the fixed grid's flapping. P reproduces MBY run 1 to the digit. Script `rtm.py`, output
-`run1.txt`, reproduced by diff.
+`run1.txt`, reproduced by diff. Run 2 (Tom: "yes"; predictions 43a9454): the two routes on the Jena wind at four
+cadences; the moved pivot deeper by 0.04 to 0.08 bits and with fewer bursts, held; within the spell limits, killed at 80
+minutes; both counts exact once a script error in V's truth test was fixed. Script `rtm2.py` (takes the zip, checks its
+sha256), output `run2.txt`, reproduced by diff.
 
 *R1822 recorded (24 Dec 2026, Tom, of the wording offered: "yes, record the thumb ruling").* The thumb is the gap
 between the pivot and the picked point, and the read's unit; laid from home, it ends at the nexus. It narrows R1677.

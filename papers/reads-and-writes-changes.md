@@ -921,6 +921,10 @@ pivot and the picked point, and the read's unit; laid from home it ends at the n
 becomes "The thumb ends at the nexus"; §2, §3 "Nothing picks a point" and two passages of §5a agree with it, and the
 physics paper's paragraph. C3.15 is new, C5a.4 reworded. No new number (R1698).*
 
+*24 December 2026: if some place were preferred (Tom: "yes", to working out that row of the first page's table). §2
+gains the passage of that name, the row is filled, and C2.21 and the state page's item 4b go with it. That no member
+is preferred turns out to be enough; a wording is offered and nothing is ruled. No new number (R1698).*
+
 *24 December 2026: R1823 (Tom, of the wording offered: "yes, record the members and records ruling"). a, b and c are
 members, never parties; a record is what the world keeps; reads kept together are kept reads. "Party" becomes "member"
 wherever it meant a, b or c, headings among them ("With three members the cycle is still a pair's", "With three members

@@ -88,7 +88,7 @@ push.
 | **No third possible** | A pair that lacks mixture or the change of names, since one with both leaves room for a third. A swing whose pull grows as the cube of its height lacks mixture alone. | §2, "Which pairs a third could join"; exact | What else in the world moves so: its play and not the read's. |
 | **No mixture**, for a pair | Any increasing rule that keeps the exchange, with a density for each, the lemniscate's among them. With three members, the powers s^k alone, one stage under other names. | §2, "What the first premise comes out of"; exact, classical | Things that move by another rule: a swing whose pull is not in proportion does (§2, "Which pairs a third could join"). That is their play and not the read's. What else does is not looked for. |
 | **One name preferred** | A thumb of t: the nexus's edge moves to s = t, and swapping the names no longer keeps the law. The exact points are four, six or two, by t² (R1787). | §2, "Its thumb is 1"; §6a; exact | Nothing by itself: what moves a thumb is amounts, the paint's (§5a). |
-| **Some place preferred**, as home or across | Reads that differ with where home is. The names a and b can still be swapped, and a pair still has its nexus. | §2, "One premise in place of two"; a reading | Not worked: which laws are then left, and whether they name any place. |
+| **Some place preferred**, the members still alike | Nothing, while every read between the members has its K places: their steps leave no place preferred. With K places on the read about c alone, c can stand apart by any law, and the pair keeps its Cauchy. With none, the pair keeps its nexus alone. | §2, "If some place were preferred"; exact | Whether "no member is preferred" should stand on this page in place of "no place is preferred"; a wording is offered. |
 | **What lies across not a relation space**, or, for a pair alone, a ring closed by more than a renaming | 1/(1 + αs + s²), α above −2. Each has K like places and its median at the nexus. α = 2 is two buckets, flat on the chord; above 2 is a boost. | §2, "One premise in place of two"; §3, "A renaming in place of the peak"; exact | With three members alike, α is their reach ℓ apart: 2 cos ℓ on a stage bent like a ball, 2 on a flat one, 2 cosh ℓ on one bent like a saddle (§2, "One premise in place of two"). α is also twice how far a and b are the same stuff (§3, "What α is"). Open: what a thing between 0 and 2 would be. Between −2 and 2 it is the positive side of the ratio of two correlated normals, α = −2ρ (classical, from memory), so a paint can have it. |
 | **Places not all alike** | Any density the exchange keeps. The nexus is still its median. | §2 (R1686); exact | What sets one, if a thing has it. |
 | **One K only**, no other and no cycle, of a pair alone | The K edges, and nothing between them. A density can agree with the Cauchy at K = 2, 4 and 8 and part from it at 3, 5 and 16. | `runs/one-page/drop.py`; exact | None seen: that a third is possible closes it (§2, "One premise in place of two"), and so does the cycle repeating (§5). |
@@ -600,6 +600,21 @@ pendulum lies between, by how wide it swings. How a thing moves is its play and 
 lays K equal places over the cubic swing too, and its time falls in them unevenly, as paint may. So the swings say
 nothing for or against mixture in the read. They show that the other premises do not bring it with them. The mechanics
 is classical (`runs/swing-third/check.py`); this use of it was not searched for.
+
+*If some place were preferred.* Say only that none of the members a, b and c is preferred, and nothing of the other
+places. Keep that each read between them has K places alike, 2 or more, each reached from the last by a move of the
+whole relation space. Then no place can be preferred. A step about c is a turn by one K-th of a quarter round, and so
+is a step about a. The two together make a turn whose half has the cosine (1 + cos(π/2K))/2, and that never comes home
+for any K of 2 or more (exact). So the steps carry any place as near as you like to any other. "No place is preferred"
+is then a result, and less need be put in; a wording is offered and not ruled (`plans/preferred-place.md`).
+
+A place can be preferred only where a read is without its K places. If only the read about c has them, c can stand
+apart, and how it stands to the other two follows any law at all. The pair about it keeps its Cauchy, the same at
+every share of c, and does not notice. If no read has them and only the names are alike, the pair keeps its nexus as
+median and nothing else, and its other places move with how much of c there is. This rests on "alike" being said by a
+move, one that keeps mixture or keeps how near two places are, as R1819 does too. K places by the lemniscate's rule on
+all three reads keep neither (computed, not proved). The pieces are classical (the finite families of turns in space);
+this use of them was not searched for (`runs/preferred-place/check.py`).
 
 **One function, two uses.** The classical Cauchy is the baseline: every fact and number here agrees with it, and a
 statement that did not would be a fault (R1699). Classical statistics takes the Cauchy as a write, the law of a record:

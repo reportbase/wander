@@ -130,6 +130,10 @@ Held, not ruled:
 4a. From the reading of Part I for words used two ways, all ruled but one (R1820 to R1823). Offered, not ruled:
    "relation" is one side and also how the two sides stand. "Relation a and relation b" are Tom's words (R1681) and
    stay.
+4b. Offered, not ruled: that R1819's second thing need only be said of the members. That none of a, b and c is
+   preferred, with K places alike on each read between them, already leaves no place preferred (§2 "If some place were
+   preferred", C2.21; `plans/preferred-place.md`, which has the wording). If it is ruled, the first page's second
+   thing and C0.4 change.
 
 ## Open questions
 
