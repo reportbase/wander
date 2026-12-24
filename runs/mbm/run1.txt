@@ -1,0 +1,43 @@
+MBM: the moving byte on the Jena wind direction
+rows 420551; clock steps of 10 min 420543, other 7 (repeats 0, backwards 2, gaps over 10 min 5); bad speeds 18
+direction: 9893 distinct values, finest spacing 0.01 deg = 2^-15.14 of the turn
+
+cadence 1 (10 min), 420551 acts
+  mean acts to leave a slot from its middle, against pi^2/(8 J(2^n)):
+  n 0.25: 138.5/2.7  n 0.50: 101.9/3.5  n 0.75: 82.3/4.8  n 1.00: 68.6/6.5  n 1.25: 57.5/9.0  n 1.50: 48.2/12.5  n 1.75: 39.3/17.5  n 2.00: 31.8/24.5  n 2.25: 25.3/34.4
+  n_m (the law on the stream's first passages) 2.115; band [1.615, 2.365]
+  mean depth held (after the first tenth) 1.871, found - n_m -0.244; misses / J 1.499
+  depth reached: max 5, acts at 8 bits or more 0.0000
+  count against address: 420551 of 420551 acts agree
+  mean life of bits (drops): bit 1: 15 (24317)  bit 2: 9 (29223)  bit 3: 11 (7414)  bit 4: 10 (238)
+
+cadence 2 (20 min), 210276 acts
+  mean acts to leave a slot from its middle, against pi^2/(8 J(2^n)):
+  n 0.25: 86.7/2.7  n 0.50: 61.7/3.5  n 0.75: 49.6/4.8  n 1.00: 40.7/6.5  n 1.25: 33.6/9.0  n 1.50: 27.8/12.5  n 1.75: 22.9/17.5  n 2.00: 18.5/24.5
+  n_m (the law on the stream's first passages) 1.873; band [1.373, 2.123]
+  mean depth held (after the first tenth) 1.735, found - n_m -0.137; misses / J 1.522
+  depth reached: max 5, acts at 8 bits or more 0.0000
+  count against address: 210276 of 210276 acts agree
+  mean life of bits (drops): bit 1: 12 (14865)  bit 2: 7 (16960)  bit 3: 8 (3736)  bit 4: 3 (93)
+
+cadence 4 (40 min), 105138 acts
+  mean acts to leave a slot from its middle, against pi^2/(8 J(2^n)):
+  n 0.25: 56.8/2.7  n 0.50: 39.4/3.5  n 0.75: 30.7/4.8  n 1.00: 25.0/6.5  n 1.25: 20.7/9.0  n 1.50: 17.0/12.5  n 1.75: 14.1/17.5
+  n_m (the law on the stream's first passages) 1.647; band [1.147, 1.897]
+  mean depth held (after the first tenth) 1.619, found - n_m -0.028; misses / J 1.547
+  depth reached: max 5, acts at 8 bits or more 0.0000
+  count against address: 105138 of 105138 acts agree
+  mean life of bits (drops): bit 1: 10 (8879)  bit 2: 6 (9702)  bit 3: 6 (1725)  bit 4: 2 (54)
+
+cadence 8 (80 min), 52569 acts
+  mean acts to leave a slot from its middle, against pi^2/(8 J(2^n)):
+  n 0.25: 38.8/2.7  n 0.50: 25.9/3.5  n 0.75: 19.9/4.8  n 1.00: 16.4/6.5  n 1.25: 13.3/9.0  n 1.50: 10.8/12.5
+  n_m (the law on the stream's first passages) 1.433; band [0.933, 1.683]
+  mean depth held (after the first tenth) 1.518, found - n_m +0.085; misses / J 1.572
+  depth reached: max 5, acts at 8 bits or more 0.0000
+  count against address: 52569 of 52569 acts agree
+  mean life of bits (drops): bit 1: 8 (5193)  bit 2: 5 (5411)  bit 3: 4 (822)  bit 4: 2 (27)
+
+slope against log2 cadence: depth found -0.1176, n_m -0.2271, difference +0.1095
+wind speed thirds (cut at 1.23, 2.43 m/s): mean depth 1.483, 1.855, 2.277
+verdict: Z1 held, Z2 killed, Z3 held, Z4 held
