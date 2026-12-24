@@ -13550,6 +13550,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The chain brought up to date a sixth time** (24 Dec 2026; Tom: "update the chain"; `plans/written-levels.md`): steps
+  2 and 6 moved by RTM runs 3 and 4: on a moving stream the place is in the record of moves, nearer than the address by
+  1.5 to 4.4 times on the model and 1.03 to 1.11 on the wind; how steadily a cycle holds its depth counts, a burst
+  leaving it shallow about a slot's life; the address places worse by its coarse spells and an off-centre stream; a
+  sentence offered for *Reads and Writes* §4 "Parallax compares pointers", under R1708, held, not ruled.
 - **RTM run 4, why the moved pivot's gain exceeds depth: three held, one killed** (24 Dec 2026; Tom, of testing it:
   "yes"; `plans/rtm-plan.md`, `runs/rtm/rtm4.py`, `run4.txt`; predictions committed first, 5dcaeee): the error ratio
   split exactly into widths, depth swings, place in the slot, covariance and misses; the moved paint's depth swings more
