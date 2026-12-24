@@ -1032,6 +1032,29 @@ ring keeps the times round and not a K. The point is a band in the ring of fluid
 steady at one setting, and which one it has depends on how it got there (von Larcher and Egbers 2005). All of it is
 known physics read in these terms.
 
+*What makes a K found and not handed.* It is told by what K moves with. A handed K is a whole number already in the
+law, as a crystal favours six directions: change the heat or the size and it stays six, held or washed out. A found K
+is not in the law. It is what one amount is to another, made whole because the places are joined in a ring and must
+close, so it moves when the amounts do. And finding takes something against K on both sides. A jitter alone sets how
+fine K may be and leaves every coarser K as it was: a limit, which is all the sheet of magnets has. The other side is
+a push toward finer that never stops, as in the closed mechanism (§5a) and in a cooling crystal, which shows every
+face heat allows, or it is a failure at the coarse end, as in the ring of fluid, where waves too long give way as
+waves too short do.
+
+*The coarse end can be J's.* A thing of m parts holds as a whole only if its parts are read finely enough (below, "J
+in an aggregate"), so J presses the parts' K from below while the jitter presses it from above. How large J is, is
+geometry's; that the whole then fails is the world's (R1810). On parts made for it, with s the jitter in turns of the
+ring and the whole read in Kw slots, the two failures are equally common at K = √(A Kw/1.128 s), A about 0.23 √m: one
+over the root of the jitter, where a push and one end give one over the jitter (`runs/tek/tek.py`; four predictions
+written first, all held). Point or band is then whether a K that holds is left alone. Where K moves at every failure
+it rests at that one point and forgets its past. Where it moves only when failures pass a fifth, every K between the
+ends stays as it is, a band; and a jitter raised threefold and let down again leaves K at 26 where it had been 60. The
+ends meet as m grows, and past that no K holds, so a jitter gives an aggregate a largest size, 92 parts in the case
+run and a quarter of that at twice the jitter; the fifth is put in, and with it the 92. The band is known in patterns
+(Eckhaus 1965), and so is its closing to one point where one end of the pattern is let fade out (Kramer and others
+1982). The streams here are made by us and are no evidence about the world; the reading is not ruled, the assembly not
+searched, and there is no new number (R1698).
+
 *Two distortions.* A toolbar over an array of N does what the read does, very differently (`two-toolbars.html`). There K
 is the bar's width over a button's, each item stands at its own turn, exact, and what lies past the bar's ends is not
 shown: the array cuts, and its J is 0. Its distortion is the count's: the spacing bends toward the ends by about
@@ -4427,6 +4450,7 @@ order, the map from the records and the checklist of what must survive are in `p
   nombres. *Journal für die reine und angewandte Mathematik* 19, 324–369.
 - Eckert, E. J. (1984). The group of primitive Pythagorean triangles. *Mathematics Magazine* 57(1), 22–27. (From
   secondary descriptions; the paper not opened.)
+- Eckhaus, W. (1965). *Studies in Non-Linear Stability Theory.* New York: Springer. (Not opened.)
 - Eisenstein, G. (1845). Applications de l'algèbre à l'arithmétique transcendante. *Journal für die reine und
   angewandte Mathematik* 29, 177–184.
 - Ellis, G. F. R. and Baldwin, J. E. (1984). On the expected anisotropy of radio source counts. *Monthly Notices of the
@@ -4503,6 +4527,8 @@ order, the map from the records and the checklist of what must survive are in `p
   *Journal of Number Theory* 65, 130–149. (The title from memory.)
 - Klein, F. (1871). Über die sogenannte Nicht-Euklidische Geometrie. *Mathematische Annalen* 4, 573–625.
 - Klein, F. (1872). *Vergleichende Betrachtungen über neuere geometrische Forschungen.* Erlangen.
+- Kramer, L., Ben-Jacob, E., Brand, H. and Cross, M. C. (1982). Wavelength selection in systems far from equilibrium.
+  *Physical Review Letters* 49, 1891. (The abstract only.)
 - Kronecker, L. (1853). Über die algebraisch auflösbaren Gleichungen. *Monatsberichte der Königlich Preussischen
   Akademie der Wissenschaften zu Berlin*, 365–374. (Not opened.)
 - Lambert, J. H. (1772). *Anmerkungen und Zusätze zur Entwerfung der Land- und Himmelscharten.* In *Beyträge zum

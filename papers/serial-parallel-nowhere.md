@@ -13632,6 +13632,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   It now says that some systems find their own K and others are handed it, and that the point may be a band that
   depends on the past. Geometry making no test stands as it was. *Reads and Writes* §4, claim C4.18, the state page
   (item 8), CLAUDE.md and the plans follow.
+- **TEK run 1, what makes a K found** (24 Dec 2026; Tom: "yes, work on what makes a system find its K";
+  `plans/tek-plan.md`, `runs/tek/`). A reading: a handed K is a whole number in the law and stays when the amounts
+  change; a found K is what one amount is to another, made whole by the ring's closing, and needs something against
+  it on both sides, a limit and a push or two failures. The coarse failure can be J's in an aggregate. Synthetic
+  parts, four predictions written first (1c0b252), all held: K at the root of the product of the two ends, 20.5,
+  40.9, 81.6 at jitters 0.008, 0.002, 0.0005; a band that keeps its past where K moves only when failures pass a
+  fifth (60, 26.2, 26.2 as the jitter goes up and comes back); a largest whole, 92 parts at 0.002. No evidence about
+  the world, no ruling, no new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

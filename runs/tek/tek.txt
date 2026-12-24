@@ -1,0 +1,7 @@
+T1 'each': [(4, 0.008, 20.51), (4, 0.002, 40.85), (4, 0.0005, 81.57), (1, 0.002, 30.01), (16, 0.002, 57.36), (64, 0.002, 81.14)]
+T2 'often' from 6, 12, 30, 45, 60, 80, 120: [21.7, 21.4, 30.0, 45.0, 60.0, 78.2, 78.7]
+T3 'often': [60.0, 26.2, 26.2]  'each': [40.9, 23.7, 40.9]
+T4 46 parts where they meet: whole 0.1688, part 0.1643
+T4 184 parts where they meet: whole 0.2385, part 0.2362
+   46 parts, K 40 to 160 by 8, both under a fifth at: [64, 72, 80]
+   184 parts, K 40 to 160 by 8, both under a fifth at: []

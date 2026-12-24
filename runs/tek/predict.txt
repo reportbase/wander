@@ -1,0 +1,13 @@
+A(m): {1: 0.25, 4: 0.4667, 16: 0.9242, 64: 1.8441}
+m 4, jitter .002: ends 18.7 and 88.6, meeting 40.7, root of the ends' product 40.7
+T1 'each', rests at (mean K; where the two chances are equal):
+  m   4 jitter 0.008: 20.54; 20.34
+  m   4 jitter 0.002: 40.90; 40.67
+  m   4 jitter 0.0005: 81.59; 81.35
+  m   1 jitter 0.002: 30.01; 29.77
+  m  16 jitter 0.002: 57.46; 57.24
+  m  64 jitter 0.002: 81.06; 80.85
+T2 'often', 300 blocks from {6: 21.7, 12: 21.7, 30: 30.0, 45: 45.0, 60: 60.0, 80: 78.2, 120: 78.9}
+T3 jitter .002, .006, .002: 'often' from 60 [60.0, 26.2, 26.2]  'each' rests [40.9, 23.7, 40.9]
+T4 the least the worse of the two chances can be, jitter .002: {16: 0.1292, 46: 0.168, 92: 0.1998, 184: 0.2375}
+   largest m that holds: 92 at .002; 23 at .004
