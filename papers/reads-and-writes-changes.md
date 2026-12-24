@@ -700,3 +700,8 @@ Claims C5a.8 and C5a.9. That a hold and a miss count the same is put in and left
 *24 December 2026: §5a, "What is left to choose", corrected (Tom: "geometry can't do any tests or logic itself."). A
 hold or a miss is a test and so physics', and the thumb's 1 gives no support for counting them the same. Claim C5a.9
 with it.*
+
+*24 December 2026: R1810, geometry makes no test (Tom: "yes. it probably very different for different physical
+systems. each one finds that point itself, probably."). §4 gains "Whether K is too small is physics' to say", after
+"J, the read's distortion"; §5a points to it. Claims C4.17 and C4.18. That each system finds its own K is expected,
+not shown.*
