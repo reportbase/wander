@@ -16,10 +16,12 @@ every read give what lies across, and that no member is preferred, so the read c
 in eight steps, with a statement in standard terms; not ruled. *Reads and Writes* §2 "The K places in place of the
 clause"; C2.27. `runs/k-for-across/check.py` works what fails when a part is dropped.
 
-*`papers/crossing-note.tex`, `papers/crossing-note.pdf` (24 Dec 2026, Tom: "yes").* R1829's argument in standard
-mathematical terms, three pages, for a specialist to check: a theorem on compact two-dimensional projective planes, its
-proof from Salzmann 1975, and three questions. It uses none of the series' words. Build with `pdflatex` in `papers/`;
-change the two together. The account is in `plans/crossing-source.md`.
+*`papers/crossing-note.tex`, `papers/crossing-note.pdf` (24 Dec 2026, Tom: "yes"; R1830's argument put in the same day,
+"yes, add it to the note").* The two arguments the first page's premises rest on, in standard mathematical terms, four
+pages, for a specialist to check. Theorem A is R1830's (K places on every read give the rest), Theorem B R1829's; both
+are on compact two-dimensional projective planes and rest on Salzmann 1975. It uses none of the series' words. Build
+with `pdflatex` in `papers/`; change the two together. The accounts are in `plans/k-for-across.md` and
+`plans/crossing-source.md`.
 
 *`plans/twisted-band.md` (24 Dec 2026, Tom: "yes, work out the read on the twisted band").* Salzmann's third kind of
 surface of reads: its closed reads are the ball's, its open ones have no K places that hold them whole, and three

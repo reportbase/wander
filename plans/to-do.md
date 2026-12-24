@@ -10,13 +10,11 @@ commit a paper or a book scan; give the file to a session instead.
 
 ## First
 
-- [ ] **Send the crossing note to a specialist** (`papers/crossing-note.pdf`, three pages). The paper's first page
-  rests on it (R1829), and no mathematician has read it. Ask **Rainer Löwen** first (Technische Universität
-  Braunschweig): he wrote the survey of Salzmann's work that the note uses, and published on neighbouring planes in
-  April 2025. *What a reply settles:* whether a step is wrong, and whether the theorem is known. **Changed since by
-  R1830, the same day:** the first page now rests on the shorter argument in `plans/k-for-across.md`, that K places on
-  every read give the rest. It has a statement in standard terms and no note yet. That note is the one to send, once a
-  session has written it; the crossing note can go with it.
+- [ ] **Send the crossing note to a specialist** (`papers/crossing-note.pdf`, four pages). The paper's first page rests
+  on its Theorem A (R1830), and no mathematician has read it. Theorem B is the argument before it (R1829). Ask
+  **Rainer Löwen** first (Technische Universität Braunschweig): he wrote the survey of Salzmann's work that the note
+  uses, and published on neighbouring planes in April 2025. *What a reply settles:* whether a step is wrong, and
+  whether either theorem is known.
 - [ ] **Get *Compact Projective Planes*** (Salzmann, Betten, Grundhöfer, Hähl, Löwen, Stroppel; de Gruyter 1995), by
   a library loan. The parts wanted are the chapter on planes of dimension two and the pages around 63.8. *What it
   settles:* the five facts the note takes as known are cited there or in the next paper, and neither was opened.
@@ -26,9 +24,7 @@ commit a paper or a book scan; give the file to a session instead.
 ## People to ask
 
 - [ ] **Markus Stroppel** (Universität Stuttgart), if Löwen does not answer, or for the note's third question. He has
-  worked on planes with a pairing like our "across" (elliptic polarities). `plans/k-for-across.md` has a second
-  argument that would be his to ask about too, that K places on every read give what lies across; it needs a note in
-  standard terms first, and that is for a session to write.
+  worked on planes with a pairing like our "across" (elliptic polarities).
 - [ ] **The Cottbus group on turning rings of fluid** (Miklós Vincze, Uwe Harlander, Christoph Egbers; BTU
   Cottbus-Senftenberg). Ask for a record of one ring at one setting that goes back and forth between two and three
   waves, long enough for eight stays, about 160 revolutions, or just the times of the changes. *What it settles:*

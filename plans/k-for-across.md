@@ -121,6 +121,14 @@ c to be each across from the others, which had not been said among the things pu
 keep both premises, and then no move carries one to another. The cited theorems were not opened again. That is not a
 mathematician's review.
 
+**In the note.** 24 December 2026 (Tom: "yes, add it to the note and update the message"). The argument is Theorem A of
+`papers/crossing-note.tex` (and `.pdf`), in standard terms. It asks less than the above: only the half way, K steps
+taken as one move, is used, and nothing of the step's own. Another Claude, briefed to break the note, found no wrong
+step in either theorem. It found that one sentence could be read as claiming the K places come out carried along by
+the moves, where that is put in: all the moves of the ordinary plane give every read K places and do not carry them
+along. It also found that where the plane is not said to be closed its being so has to be shown (three pencils do it),
+and a source cited for planes of this size that speaks of larger ones. All are put right. Still no mathematician.
+
 ## What is known
 
 Two web searches, 24 December 2026. The pieces are classical. A pairing of places and reads in which no place is on
