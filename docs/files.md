@@ -1,3 +1,8 @@
+*`plans/one-across.md` (24 Dec 2026, Tom: "yes, work out whether it can lose that clause").* What lies across from a
+home need not be put in as a relation space: one place across from each, on each read, is enough, and the crossing of
+reads comes out too. It cannot go with nothing in its place. A wording is offered and not ruled. *Reads and Writes*
+§2, C2.23. Check: `runs/one-across/check.py`, its output beside it.
+
 *Essays 1, 16 and 42 put right for R1821 and R1822 (24 Dec 2026, Tom: "yes, fix essays 1, 16 and 42").* One read of K
 slots leaves log₂ K bits, one bit at K = 2; the thumb ends at the corner and is not the corner. Essay 43 still says "its
 thumb is the corner"; listed in `papers/essays/corrections.md`.

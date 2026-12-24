@@ -1,0 +1,18 @@
+1. The clause dropped, everything else kept: three members alike, a reach of 60 degrees apart on the ball, places opposite being one place
+   how a and b, b and c, c and a stand, as cosines: 1/2 1/2 1/2 : alike under every renaming
+   K = 2: the step takes reads to reads and keeps the even weight: True ; K steps take a to b: True; K more take b to a: False , but to b - a: True
+   K = 4: the step takes reads to reads and keeps the even weight: True ; K steps take a to b: True; K more take b to a: False , but to b - a: True
+   its edges for K = 4: 0.3660, 1.0000, 2.7321 ; the Cauchy's: 0.4142, 1.0000, 2.4142
+   so every other clause holds and the law is 1/(1 + s + s^2): the clause cannot simply go
+
+2. In its place: on each read a home has one place across from it
+   K steps that take a to b and keep a^2 + alpha a b + b^2: True ; they take b to alpha b - a
+   b is across from a, so a is across from b, and what the K steps carry b to is across from b: one place only if alpha = 0
+   the flat law (alpha = 2) and the saddle's (above 2) go with the rest: b then has two places across, one each way
+
+3. The whole of it, where crossing reads names the ratios. The step about c is let turn about another place, c + r(a + b), to stretch c's part by m, and to count one of a as t of b
+   K = 2, turning about c, no stretch, one of a as one of b: the most any of 1560 chains of steps stretches a read: 1.000000
+   104 others, off by as little as .05, .02 and .1: chains that stretch some read were found for 104 of them; the least, 1.19 times, at r, m, t = (0, 1.02, 1)
+   K = 3, turning about c, no stretch, one of a as one of b: the most any of 1560 chains of steps stretches a read: 1.000000
+   104 others, off by as little as .05, .02 and .1: chains that stretch some read were found for 104 of them; the least, 1.19 times, at r, m, t = (0, 1.02, 1)
+   a chain that stretches a read draws its places to one end and from the other. A place's one across would have to be drawn with it, and cannot be, so none of these is left

@@ -128,6 +128,9 @@ Held, not ruled:
    timing found is long enough to tell, and the words found ("irregular", "non-periodic") lean against a clock
    (`plans/baf-plan.md`).
 4a. The words used two ways in Part I are all ruled (R1820 to R1823, R1825), and Parts II and III use them so.
+4b. The first page's first thing can say less (C2.23; `plans/one-across.md`): in place of "what lies across from a
+    home is itself a relation space" and of reads crossing in one place, that on each read every place has one other
+    across from it. Both then come out. A wording is offered and not ruled.
 
 ## Open questions
 
