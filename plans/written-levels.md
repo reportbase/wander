@@ -254,6 +254,44 @@ paper stands as ruled.
 
 **Added** (24 Dec 2026, Tom: "yes"): the sentence is in §4, recorded under R1810, with C4.25.
 
+## The chain brought up to date a fifth time (24 Dec 2026, after RTM runs 1 and 2)
+
+*Tom: "update the chain". What moved since the fourth update, from the two routes on a moving stream
+(`plans/rtm-plan.md`): MBY's cycle run by the moved paint and by the moved pivot, the same reads, count and depth rule,
+on the series' own model and on the Jena wind. Held, not ruled; no paper text changed.*
+
+| # | Step | What moved |
+| --- | --- | --- |
+| 2 | A read leaves a write, the slot kept. | For a value held still the two routes leave one write (BYS). Against a moving stream they part: the moved paint keeps a slot of the stage's fixed grid, an address; the moved pivot keeps a slot about a pivot moved to the kept half's middle, a record of moves, which gives the grid's address in only about 0.8 of its holds (RTM run 1). Both counts exact in every act, on the model (R4) and on the wind (Q4). |
+| 6 | Each read is throttled to the least K that keeps the level above holding. | The depth the law gives is the moved pivot's: on the model within 0.09 bits of n* at six drifts, a whole byte at σ = 6.23 × 10⁻⁶, where the moved paint fell 0.18 to 0.42 bits short (RTM R1, R2). MBY's shortfall was the fixed grid's, not the law's. On the wind the moved pivot is deeper by 0.04 to 0.08 bits, the gain shrinking as the steps grow (Q1). |
+
+**The moving parts, now.**
+- **Which write a cycle keeps matters once the stream moves.** Kept as an address, the slot is left and re-entered at
+  its edges: after a miss the moved paint keeps the parent, and half the time the stream lies just outside it, so misses
+  come in bursts, 0.23 to 0.36 of them within 3 acts of the last on the model (RTM R3). Kept as a record of moves, the
+  slot doubles about the pivot and holds the stream, and on the model its misses never come in bursts.
+- **The stream sets the size of the gain.** On smooth steps the moved pivot holds a third of a bit more; on the wind,
+  which jumps, a tenth, and its bursts are four fifths of the moved paint's rather than none (RTM Q2). The order held on
+  both streams.
+- **The spell limits fall short at a bit or two.** At 80 minutes both routes lie above the slow-spell limit (MBM S2; RTM
+  Q3 killed, 1.562 against 1.495), and the moved pivot lies above it at cadences 2 and 4 as well. The limits come from
+  the settled law, which already fell below itself on independent steps at that depth (MBM X3).
+- **Still open.** Whether a write is the slot kept or the record of how the pivot moved (R1708 left it open): on a
+  moving stream the record of moves goes deeper, and gives up the address. Why the depth drifts above the settled law at
+  a bit or two. Whether any measured stream holds a byte.
+- **Thresholds worked first.** RTM run 1's four predictions came from the first-passage law and the geometry after a
+  miss, and all held. Run 2's band borrowed run 1's 0.09 as a tolerance, and was killed where it was guessed rather than
+  worked. A script error in run 2's truth test (a slot open at both ends against the read's half-open one) killed Q4 at
+  first; it was found, fixed and recorded.
+
+**What the ruled text would need, if this were ruled** (offered, held; not ruled). R1809 and R1810 are untouched. *Reads
+and Writes* §15 "Reads are synthesized into writes" says the two ways of synthesis "give the same write bit for bit (BYS
+run 1)". After its sentence on the paint moved it could add: "Against a moving stream they part. With the same reads and
+the same count the pivot moved holds deeper, on the first-passage law, and its misses do not come in bursts, while the
+fixed slots of the paint moved are left and entered again at their edges; what the pivot moved gives up is the address,
+its write the record of its moves (`runs/rtm/rtm.py`; on the wind at Jena by a tenth of a bit, `rtm2.py`)." That is
+Tom's to rule; until then the paper stands as ruled.
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous

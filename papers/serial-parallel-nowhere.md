@@ -13512,6 +13512,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The chain brought up to date a fifth time** (24 Dec 2026; Tom: "update the chain"; `plans/written-levels.md`): steps
+  2 and 6 moved by RTM runs 1 and 2: on a moving stream the two routes part, the moved paint keeping an address that
+  flaps at its edges, the moved pivot a record of moves that holds the law's depth; MBY's shortfall the fixed grid's;
+  the gain set by the stream, a third of a bit on the model and a tenth on the wind; a sentence offered for *Reads and
+  Writes* "Reads are synthesized into writes", held, not ruled.
 - **RTM run 2, the two routes on the Jena wind: three held, one killed** (24 Dec 2026; Tom, of trying the moved pivot on
   the wind: "yes"; `plans/rtm-plan.md`, `runs/rtm/rtm2.py`, `run2.txt`; predictions committed first, 43a9454): the moved
   pivot deeper than the moved paint at every cadence (Q1, by 0.04 to 0.08 bits), fewer misses in bursts (Q2, 0.44 to
