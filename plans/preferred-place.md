@@ -3,7 +3,7 @@
 24 December 2026 (Tom: "yes", to working out the first page's row on some place preferred). The first page puts in for
 the read that a third is possible, that no place is preferred, and that a read has K places all alike. This drops the
 second and asks which laws are left. Exact mathematics but for the last part, which is computed;
-`runs/preferred-place/check.py`, its output beside it. Nothing here is evidence about the world, and nothing is ruled.
+`runs/preferred-place/check.py`, its output beside it. Nothing here is evidence about the world, and the wording at the end is ruled since (R1824).
 
 ## The answer
 
@@ -55,12 +55,14 @@ In the last row a and b beside c are not the same pair as a and b without it, wh
 **Not searched for**: this use of it. The pieces are classical (the finite families of turns; the cosine argument is
 the kind Niven 1956 uses). No new number (R1698).
 
-## Offered, not ruled
+## Ruled, 24 December 2026 (R1824)
+
+Tom, of the wording offered: "yes, record the ruling and change the first page".
 
 > That no member is preferred is enough. Where every read between the members has its K places alike, no place can be
 > preferred either, since the steps carry any place as near as you like to any other. A place can be preferred only
 > where a read is without its K places. Then it is the third member that stands apart, and the pair read about it
 > keeps its law and does not notice.
 
-If it is ruled, the first page's second thing becomes "no member is preferred", which is said of a, b and c, and "no
-place is preferred" moves to what follows.
+The first page's second thing is now "no member is preferred", said of a, b and c, and "no place is preferred" is the
+first line of what follows. Its third thing says what makes the K places alike.

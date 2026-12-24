@@ -1,11 +1,15 @@
+*R1824 recorded (24 Dec 2026, Tom, of the wording offered: "yes, record the ruling and change the first page").* That
+no member is preferred is enough, and that no place is comes out of it with K places alike on every read. *Reads and
+Writes* "The model on one page" and §2; C0.4, C2.21; `plans/preferred-place.md`.
+
 *R1823 recorded (24 Dec 2026, Tom, of the wording offered: "yes, record the members and records ruling").* a, b and c
 are members, never parties; a record is what the world keeps; reads kept together are kept reads. *Reads and Writes* is
 reworded so, six headings with it; the claims are unchanged. The plans, the scripts and the essays keep the old words.
 
 *`plans/preferred-place.md` (24 Dec 2026, Tom: "yes", to working out the row on some place preferred).* With no member
 preferred and K places alike on every read between them, no place can be; a preferred place needs a read without its K
-places, and is then the third member. Offered, not ruled: "no member" in place of "no place". *Reads and Writes* §2,
-C2.21. Check: `runs/preferred-place/check.py`, its output beside it.
+places, and is then the third member. Ruled since (R1824). *Reads and Writes* §2, C2.21. Check:
+`runs/preferred-place/check.py`, its output beside it.
 
 *`plans/rtm-plan.md` and `runs/rtm/` (24 Dec 2026, Tom: "what's next"; "plan the two routes"; held, not ruled).* RTM run
 1: the byte's two routes (R1664, R1665, BYS) against a moving stream. MBY's cycle run twice on the same streams with the
