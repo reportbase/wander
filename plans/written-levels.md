@@ -89,6 +89,9 @@ biological or engineered chain where each link's own resolution is measured (a s
 proprioception, a robot arm's encoders set by its own learning). Whether such a case belongs in wander, which is for
 physics, is Tom's.
 
+**Decided** (24 Dec 2026, Tom, of whether wander takes biological chains as tests of the premise: "leave it held"). No
+biological or engineered chain is taken up as a test; the premise stays held, and wander stays with physics.
+
 ## The chain brought up to date (24 Dec 2026)
 
 *Tom: "update the chain". The table above is the chain as first held (23 Dec). This is the same nine steps with what

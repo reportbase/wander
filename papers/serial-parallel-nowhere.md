@@ -13310,6 +13310,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **R1809's premise left held** (24 Dec 2026; Tom, of whether wander takes biological chains as tests of it: "leave it
+  held"): no chain taken up; the premise stays held, wander with physics; noted in `plans/written-levels.md`.
 - **A search for a test of R1809's premise: none found** (24 Dec 2026; Tom: "search for a test"; six searches, thin; in
   `plans/written-levels.md`): the √m everywhere it was looked for (root-sum-square tolerancing, calibration chains, the
   standard quantum limit, with the Heisenberg limit as the correlated twin) tests only the ruled conditional; the two
