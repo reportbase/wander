@@ -1,0 +1,22 @@
+MBY: the moving byte; bits held by the cycle's own count at its own J (five seeds a drift)
+sigma     n* (law)  | mean bits held by seed                 mean   found - n* | misses / J
+1.00e-02    2.68    |  2.588  2.591  2.593  2.590  2.592   2.591  -0.085    | 1.209
+1.00e-03    4.34    |  4.058  4.069  4.057  4.056  4.031   4.054  -0.282    | 1.122
+1.00e-04    6.00    |  5.669  5.690  5.616  5.654  5.717   5.669  -0.328    | 1.060
+1.00e-05    7.66    |  7.362  7.242  7.003  7.311  7.281   7.240  -0.419    | 1.002
+6.23e-06    8.00    |  7.357  7.859  7.725  7.721  7.810   7.694  -0.305    | 1.008
+1.00e-06    9.32    |  8.573  9.444  9.184  9.131  8.318   8.930  -0.390    | 1.032
+
+slope of mean bits held against log2 sigma: -0.4799 (law -0.5)
+
+mean lifetime of each bit, from its writing to its dropping (settled half; drops counted)
+1.00e-02  bit 1:       127 (77843)  bit 2:        59 (160891)  bit 3:        34 (186491)  bit 4:        11 (24515)
+1.00e-03  bit 1:      1292 (8041)  bit 2:       622 (16046)  bit 3:       554 (17442)  bit 4:       435 (18854)  bit 5:       187 (14788)  bit 6:        54 (33)
+1.00e-04  bit 1:      2165 (682)  bit 2:      4121 (1142)  bit 3:      7526 (1284)  bit 4:      5098 (1900)  bit 5:      4559 (2027)  bit 6:      3678 (1873)
+1.00e-05  bit 4:     37500 (35)  bit 5:     24933 (354)  bit 6:     37801 (254)  bit 7:     37576 (210)  bit 8:     22000 (197)
+6.23e-06  bit 2:      8867 (415)  bit 3:     18284 (201)  bit 4:     48600 (225)  bit 5:    130619 (81)  bit 6:    121848 (83)  bit 7:     63970 (145)
+1.00e-06  bit 5:     15258 (131)  bit 6:     58544 (33)  bit 7:     93100 (40)  bit 8:    250674 (31)
+
+at sigma 1e-3: bit 1 / bit 2 2.078, bit 2 / bit 3 1.122 (four predicted)
+the cycle's own count against the stream's address: 120000000 of 120000000 acts agree
+verdict: Y1 held, Y2 held, Y3 held, Y4 killed

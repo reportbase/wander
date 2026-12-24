@@ -80,3 +80,33 @@ movement. The pieces are classical (binary search on a quantile grid, BYS; first
 interval; successive approximation under drift in converters), the assembly not searched.
 
 ## Runs
+
+### Run 1 (24 Dec 2026)
+
+`python3 -I runs/mby/mby.py | diff - runs/mby/run1.txt` (2 min 36 s). Y1, Y2 and Y3 held; **Y4 killed**.
+
+- **Y1 held.** Mean bits held 2.59, 4.05, 5.67, 7.24, 7.69, 8.93 against 2.68, 4.34, 6.00, 7.66, 8.00, 9.32: 0.09 to
+  0.42 of a bit below the law, inside the half bit allowed, on the side the bursts after a miss push it. The cycle
+  missed 1.00 to 1.21 times its own J. At σ = 6.23 × 10⁻⁶ it held 7.69 bits, not quite a byte; seeds at the smallest
+  drifts spread by up to a bit (8.32 to 9.44 at 10⁻⁶), their depth slow to settle.
+- **Y2 held.** The slope of mean depth against log₂ σ, −0.480 against −0.5 (OWJ's Gaussian slope was −0.479).
+- **Y3 held.** The cycle's own count agreed with the stream's address in all 120,000,000 acts.
+- **Y4 killed.** At σ = 10⁻³ bit 1 lived 1,292 acts on average and bit 2 622, a ratio of 2.08, and bit 2 over bit 3
+  1.12; the 41,700 acts for bit 1 from a uniform start were thirty times too long. At σ = 10⁻² the coarse ratio is 2.15.
+  Seen after: a bit is dropped when the stream crosses its slot's edge, and rewritten at once on the far side, with the
+  stream one step from the edge it just crossed. From a step σ inside a slot of width w the mean time out is about σw/σ²
+  = w/σ, in proportion to the width, not its square: so near the top each bit lives about twice as long as the next
+  finer, and most of a coarse bit's drops are the stream flapping across one edge. The plan took the stream's place at
+  writing as uniform or the same at every scale; the step σ is a fixed scale, and the place is at the edge. Near the
+  settled depth (bit 3 at σ = 10⁻³) the credit rule, not the edge, sets when bits go.
+
+**What it shows.** A byte built against a moving stream is built to the depth the movement allows, found by the cycle's
+own count at its own J with nothing chosen: K = (6σ²)^(−1/4) to within half a bit, half a bit deeper for each halving of
+the movement, the count exactly the stream's address. A whole byte needs the stream to move less than about 6 × 10⁻⁶ of
+the share an act (7.7 bits found there). Coarse bits do outlast fine ones, but by two a level, not four: a bit is lost
+at its slot's edge and rewritten there, so its life goes as its width.
+
+**What it is not.** The series' own model, a Gaussian movement in the share's coordinate; no measured stream; the
+closure on J a premise. Eight bits a byte is a machine's convention. Classical pieces (binary search on quantiles; first
+passage out of an interval; successive approximation under drift), the assembly not searched.
+

@@ -1,3 +1,14 @@
+*`plans/mby-plan.md` and `runs/mby/` (24 Dec 2026, Tom: "let's explore how bytes are built up with read and write
+cycle"; "plan the moving byte"; held, not ruled).* MBY run 1: a byte built against a moving stream. The cycle holds n
+bits, a kept slot of the equal-heat share; the stream moves by a Gaussian step each act; the cycle reads one bit finer
+about the kept middle, adds a bit (a read at K = 2 inside the kept slot) after a hold and drops its finest after a miss,
+its depth moved by its own count at its own J, nothing chosen. Four predictions committed first (2be2639): the depth
+within half a bit of K = (6σ²)^(−1/4), the settled first-passage law (Y1 held, 0.09 to 0.42 below); half a bit a halving
+(Y2, −0.480); the count the address in all 120,000,000 acts (Y3); coarse bits outlasting fine ones by four a level (Y4
+killed: by about two, a bit lost and rewritten at its slot's edge, its life as its width, seen after). A whole byte
+needs the stream to move less than about 6 × 10⁻⁶ of the share an act. Script `mby.py`, output `run1.txt`, reproduced by
+diff. Builds on BYS and PBY (a byte from eight reads of a value held still) and OWJ.
+
 *`plans/owj-plan.md` and `runs/owj/` (24 Dec 2026, Tom: "a dynamically discovered j seems an interesting way to
 synchronize the discreet and continuous. with no free parameters, and relation space than naturally could find the Nexus
 between two continuous streams."; "plan the run"; "plan run 2"; of searching it, "yes"; held, not ruled).* OWJ run 1: a
