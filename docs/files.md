@@ -1,3 +1,8 @@
+*R1825 recorded (24 Dec 2026, Tom, of the wording offered: "yes, record the relation ruling").* A relation is a and b
+together, how the two stand; "relation a" and "relation b" name its two members, and neither is a relation by itself.
+Written in numbers it has a norm and a sign, which the ratio has not. *Reads and Writes* §1 "What a relation is", C1.10;
+the claims are unchanged.
+
 *R1824 recorded (24 Dec 2026, Tom, of the wording offered: "yes, record the ruling and change the first page").* That
 no member is preferred is enough, and that no place is comes out of it with K places alike on every read. *Reads and
 Writes* "The model on one page" and §2; C0.4, C2.21; `plans/preferred-place.md`.

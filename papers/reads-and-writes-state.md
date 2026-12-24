@@ -127,9 +127,8 @@ Held, not ruled:
    its close ends does so and never rests, which R1812 now says too. Open: which the fluid's rings are; no published
    timing found is long enough to tell, and the words found ("irregular", "non-periodic") lean against a clock
    (`plans/baf-plan.md`).
-4a. From the reading of Part I for words used two ways, all ruled but one (R1820 to R1823). Offered, not ruled:
-   "relation" is one side and also how the two sides stand. "Relation a and relation b" are Tom's words (R1681) and
-   stay.
+4a. The words used two ways in Part I are all ruled (R1820 to R1823, R1825). Parts II and III still say share for the
+   ratio and length for the norm.
 
 ## Open questions
 

@@ -67,7 +67,8 @@ here that disagrees with the paper is this page's error.
 
 | The paper says | In standard terms |
 | --- | --- |
-| relation a and relation b | two non-negative quantities of which only the ratio matters: homogeneous coordinates (a : b) |
+| relation a and relation b | the two members of a relation: two non-negative quantities of which only the ratio matters: homogeneous coordinates (a : b) |
+| a relation | the pair (a : b), how the two stand; written in numbers, (a, b), a complex number with a norm and a sign (R1825) |
 | a relation space | the set of all ratios a : b with a, b ≥ 0; in the chart a + b = 1 (the chord), the interval [0, 1] |
 | the ratio s | s = b/a in [0, ∞]; Parts II and III, and earlier rulings, call it the share (R1820) |
 | a share | in Part I, a part of a whole, in [0, 1]: b/(a + b), or a part of the weight |
@@ -122,8 +123,9 @@ C16 by section, then CL for the Closing.
 | C1.5 | Only one relation space is identified, h and v (anchored, different, composed by the turn); anything so related is h and v in other stuff. Buckets with a conserved total are not one. | reading | `plans/relation-spaces.md` | none | R1681, R1692, R1693 | §1 "One relation space, and prior to geometry" |
 | C1.6 | A relation space may be made (a third thing forcing a + b = 1) or natural; ends, nexus, density and slots are the same either way. | reading | | | R1752 | §1 "Natural or made" |
 | C1.7 | Two streams brought together have a nexus, a = b, that neither stream's median gives: medians 1 and 4 laid together have a median of 3.57, 2.00 or 1.12 by how much there is of each. | exact | `runs/read-alone/two.py` | none | R1754 | §1 "A new nexus" |
-| C1.8 | Three relations are one relation space, the triangle a + b + c = 1, with weight db dc/(a² + b² + c²)^(3/2), the two-dimensional Cauchy carried there. | classical | `plans/pair-three-parties.md` | | R1721 | §1 "More than two" |
+| C1.8 | Three members make one relation space, the triangle a + b + c = 1, with weight db dc/(a² + b² + c²)^(3/2), the two-dimensional Cauchy carried there. | classical | `plans/pair-three-parties.md` | | R1721 | §1 "More than two" |
 | C1.9 | A read is taken from home, one end of the chord; the chord is what is read, not where it is read from. | reading | | | R1684, R1744, R1815 | §1 "Laid straight" |
+| C1.10 | A relation is a and b together, how the two stand; relation a and relation b name its members and neither is a relation by itself. Written in numbers it has a norm and a sign, which the ratio has not. | def | | | R1681, R1825 | §1 "What a relation is" |
 
 ### §2. The weight on a relation space
 

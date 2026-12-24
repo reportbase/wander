@@ -936,3 +936,8 @@ three members", §10's "Three members"), and "record" becomes "kept reads" where
 page's second thing is "no member is preferred" in place of "no place is preferred", which moves to what follows; its
 third thing says what makes the K places alike; one row of its table is reworded. §2 "One premise in place of two" and
 "If some place were preferred", C0.4, C2.21 and the state page with them. No new number (R1698).*
+
+*24 December 2026: R1825 (Tom, of the wording offered: "yes, record the relation ruling"). A relation is a and b
+together, how the two stand; relation a and relation b name its two members. §1 gains "What a relation is"; five lines
+of Part I and one of §13 that said "relation" for one side say "member" or name the two. "Unit relations" stays as a
+name. C1.10 is new, C1.8 reworded. No claim changed. No new number (R1698).*
