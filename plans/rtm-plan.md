@@ -226,3 +226,34 @@ an even spread, as worked.
 of which route a thing uses. A tracking loop re-centred on its estimate placing better than a fixed quantizer is
 classical; the assembly is not searched.
 
+
+### Run 4: predictions (24 Dec 2026, Tom, of testing why the model's gain exceeds what depth gives: "yes"; written and committed before the run)
+
+Run 3 found the moved pivot placing the stream 1.5 to 4.4 times nearer on the model where its depth gives 1.13 to 1.34,
+and read the excess, by elimination, as the moved pivot's steadier depth. This tests that reading directly. Over the
+held acts the square error is w² (e/w)², so with G the ratio of the two routes' error over all acts it splits exactly
+into four factors: the held slots' widths, R_w = √(E_P[4⁻ⁿ]/E_V[4⁻ⁿ]); where the stream sits in them, ρ_P/ρ_V (run 3's
+rms e/w); how far the two vary together, C; and the misses, M. The widths split again: R_w = 2^(V − P) · S_P/S_V, where
+S = √(E[4⁻ⁿ]) · 2^(E[n]) ≥ 1 (Jensen's inequality) is how much a cycle's depth swings, 1 for a depth that never moves.
+
+**Worked.** A miss drops a bit and the credit by 1; a burst of k misses drops k bits. Getting them back takes the credit
+rising k, at J(2ⁿ)/(1 − J(2ⁿ)) ≈ π²/(12·4ⁿ) a held act, so about 1.2k·4ⁿ acts, near the slot's own time to leave
+(1.5·4ⁿ, MBY). So each burst leaves a cycle shallow for about as long as a slot lasts, and the moved paint has bursts
+(run 1: 0.23 to 0.36 of its misses within 3 acts of the last) where the moved pivot has almost none. Its depth should
+swing more, and its coarse spells carry its mean square error. On the wind both have bursts (run 2: 0.44 to 0.54 against
+0.56 to 0.63), and run 3's numbers give G within 3% of 2^(V − P) · ρ_P/ρ_V at every cadence, against 1.29 or more on the
+model: there should be little to explain.
+
+- **T1 (the moved paint's depth swings more).** S_P > S_V at each of the six drifts on the model.
+- **T2 (the swings carry the excess).** On the model the swing ratio carries at least half of the excess over depth, in
+  bits: log₂(S_P/S_V) ≥ ½ (log₂ G − (V − P)) at each drift.
+- **T3 (not so on the wind).** S_P/S_V on the wind is below its least value on the model, at each of the four cadences.
+- **T4 (the moved paint spends longer shallow).** On the model the share of settled acts at two or more bits below
+  rint(n*) is greater for P than for V at each drift.
+
+Half is the reading's own criterion for "carries the excess", not an allowance. Reported, not predicted: C, M, the four
+factors' product against G (exact, a check of the script), the depth's spread in bits, and the longest shallow spell.
+Kills: T1 or T2, the excess is not in the depth's swings and run 3's reading is wrong; T3, the wind's depth swings as
+the model's and something else cancels it; T4, the swings are not shallow spells. Script `runs/rtm/rtm4.py`, output
+`run4.txt`.
+
