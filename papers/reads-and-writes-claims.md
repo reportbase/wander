@@ -394,7 +394,7 @@ used again.
 | --- | --- | --- | --- | --- | --- | --- |
 | C15.1 | That the world is made of read–write cycles is a separate hypothesis, not a result; it fails where a write has no read behind it. | open | | | R1319, R1320, R1435, R1745 | §15 "The world-of-cycles hypothesis" |
 | C15.2 | A finite tick turns the periapsis back: Mercury puts any tick under 2.4 s, the double pulsar under 0.05 s; only the present read passes. | measured | TCK; RWC runs 3 and 4 | | R1503, R1506 | §15 "The tick's bound" |
-| C15.3 | The hypothesis's neighbours, cited from memory and to be checked; the nearest is Whitehead. | reading | | none | R1229 | §15 "The hypothesis's neighbours" |
+| C15.3 | The hypothesis's neighbours, the nearest Whitehead; Fredkin and Zuse not opened. | reading | `plans/references-check.md` | none | R1229 | §15 "The hypothesis's neighbours" |
 | C15.4 | A write that adds goes to a continuous law as the tick shrinks; a write that keeps goes to nothing happening (Zeno), and its rate is set by the tick except for an exponential. Two predictions killed. | exact | ZNO | none | R1664, R1695 | §15 "The tick on a write that keeps" |
 | C15.5 | An ion that kept its contrast excludes one tick for both kinds of write; on the tick turned by hand the 5 μs series was killed. | measured | ZNO | | | §15 "An ion that kept its contrast" |
 | C15.6 | A write lands at a meeting, on no tick, its size 1 − a; contrast is lost by the count of meetings and starts level. Three predictions were killed, on the apparatus. | measured | DCH | none | R1319, R1558, R1693 | §15 "When a write lands, and how much of one" |

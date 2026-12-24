@@ -129,3 +129,26 @@ is counted among the opened, by the paper of 1995.
 
 Still marked as usually cited and not taken up: the group added with EUC (Brocot, Minkowski 1904, Parry 1962, Salem,
 Stern, Thaler) and the one added with the rewrite of 18 December.
+
+## The neighbours of the world-of-cycles hypothesis
+
+24 December 2026 (Tom: "yes, check the neighbours passage"). *Reads and Writes* §15 named ten neighbours "from
+memory, to be checked", most with no reference. Each was looked for on the open web and held against what the passage
+takes from it.
+
+| Neighbour | Read | Found |
+| --- | --- | --- |
+| Whitehead 1929 | p. 32, a scan of the first edition | the line is his, word for word; its paragraph has each new thing the togetherness of the many "which it finds" and one of the many "which it leaves" |
+| Heraclitus | Burnet's translation, at the fragments on fire and rivers | named with nothing said; the nearest fragment is the fire that kindles and goes out in measures (Burnet 20, Diels 30), now quoted |
+| Leibniz 1714 | Latta's translation, §§5 to 8, 14, 22, 56 and 83 | as cited (§§22, 56), and one thing against it: monads have no windows (§7), so nothing passes between them; now said |
+| Peirce | 1891, "The architecture of theories", at the passages on law and habit | named with no work and nothing said; what is near is the laws of nature as results of evolution, by a "tendency to take habits" |
+| Wheeler | "Law without law", at the sentence | his sentence, with "(observed)" after "registered" on p. 184 and without it under a figure later; he gives it as Bohr's point in today's words |
+| Rovelli 1996 | arXiv | as cited; any system may be the observer, a table lamp among his examples |
+| Bombelli and others 1987 | abstract | causal sets as cited; **the slogan was not found there**, only the abstract being open. Sorkin 2003 has "geometry = order + number", now quoted from him |
+| Wolfram 2020 | arXiv, in part | as cited, a world of updating events |
+| Wolfram 2002 | p. 486 | as cited: the universe might work as a mobile automaton, one cell updated a step |
+| Zuse 1969 | nothing | year, title and publisher from catalogues; an article of the same title came first, in 1967 |
+| Fredkin | nothing | no work was named; his paper of 1990 is, by title and pages |
+
+That Whitehead is the nearest is a reading, and it was not tested by a search for others. No claim changed. Essay 42 and
+the physics paper name some of the same neighbours and were not checked here.

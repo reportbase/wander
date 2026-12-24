@@ -13357,6 +13357,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **The neighbours of the world-of-cycles hypothesis checked** (24 Dec 2026; Tom: "yes, check the neighbours passage"; no
+  ruling). *Reads and Writes* §15's ten, named from memory (`plans/references-check.md`, its last section): eight read, of
+  them Bombelli and others by abstract; Zuse and Fredkin not opened. Put right: "geometry = order + number" is quoted from
+  Sorkin 2003, not found in the letter of 1987; Leibniz's monads have no windows; Peirce and Heraclitus get what is near
+  in them. That Whitehead is the nearest stays a reading. No claim changed; no new number.
 - **The physics references checked** (24 Dec 2026; Tom: "yes, check the physics references"; no ruling). The 32 of the
   groups added with ZNO, DCH, QND, ERA, HND and SFT (`plans/references-check.md`, "The physics groups"). Put right: the
   overlap no read goes under is Fuchs and Caves 1995; Gallis and Fleming's title; Scully and Drühl's last page; Zurek
