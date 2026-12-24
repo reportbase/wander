@@ -107,8 +107,9 @@ One look is the single vantage: K pointers, nothing kept. The record is a count 
 with no π and nothing declared (R1607). The rulings already name it, as a third way to the whole beside the double
 vantage (R1667), which does not visit the places at all: it declares the whole at once, every point, with π in the
 total. On the page that is the turn's dotted circle, closed behind by a total where the turn crosses the join. The two
-typically agree, and they need not (R1710): sixteen finds against every point. Whether the double vantage is the full
-turn and its record, or the declared circle the record approaches, is not ruled.
+typically agree, and they need not (R1710): sixteen finds against every point. So the double vantage holds the whole as
+the declared circle, and the full turn and its record are a separate way there (R1814). More slots make the record
+finer and never make it the circle, since no find declares a length.
 
 ## Swap the paint
 
@@ -135,8 +136,7 @@ not the double vantage's declared circle but usually agrees with it. And the sam
 million. The cut shot puts all of it on a pool table: a direction's two parts on the chord, the nexus at 45°, and two
 balls' shared total beside it as the buckets it is.
 
-Open: whether the point behind is the join; whether the double vantage is the turn and its record. Those are Tom's to
-rule.
+Open: whether the point behind is the join. That is Tom's to rule.
 
 ---
 
@@ -145,7 +145,7 @@ round, the current look, K as the look's capacity, the relation space laid strai
 the cut shot, one demo and both vantages); *Reads and Writes* §1, "Laid straight", §2, "On shares the density is mild",
 §3, "A look and the turn", §6, "One look, and once round" and "Swap what is pointed at", and §14, "The cut shot on the
 chord" and "The pool engine is the single vantage in code"; the rulings R1604, R1607, R1667, R1686, R1689, R1704,
-R1710, R1711, R1728 to R1731 and R1813 in `papers/serial-parallel-nowhere.md`; `pool-engine.js`. Classical: the ninety-degree
+R1710, R1711, R1728 to R1731, R1813 and R1814 in `papers/serial-parallel-nowhere.md`; `pool-engine.js`. Classical: the ninety-degree
 rule of pool (equal elastic spheres); the circle's rational parametrisation; the simplex and the projective line.
 Pages: https://claude.ai/artifact/29PMqCQ5p7QusswrCNgUw4, https://claude.ai/artifact/Egc2ZchykWHw7B16XmCN3B,
 https://claude.ai/artifact/S62PxwtRZb7jTYZHNFXazg.*
