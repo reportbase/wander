@@ -13298,6 +13298,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **R1809's chain brought up to date** (24 Dec 2026; Tom: "update the chain"): in `plans/written-levels.md`, the nine
+  steps with what the runs since show; which way K flows settled as two things, K up as a bound from the parts and the
+  criterion down from the whole; "least" moved into the cycle's rule; the independence sharpened to the writes' errors;
+  what makes a level and the whole's criterion left open; a reworded R1809 offered and held; before a ruling, three
+  things still put in, every check on the series' own model, no new number (R1698); not ruled.
 - **CFK run 2, the criterion handed down a nest of cycles: all five held** (24 Dec 2026; Tom: "yes"; predictions
   committed first, d6b1db3): two cycles, each moved by its own count, the middles' criterion found from the whole's
   count, settling at the composition law's value (0.5% to 10% above), the same for two nests with one A = √(m₁m₂) ·

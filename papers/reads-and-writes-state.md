@@ -113,6 +113,9 @@ Held, not ruled:
 10. R1809, written levels: every level of a thing read and written, each read throttled to the least K that holds the
    level above, K handed down; with it, the whole as the one and the most discrete, the descent a ladder of relation
    spaces, and "J is the write's, K the level of discreteness" (`plans/written-levels.md`, `nested-levels.html`).
+   The chain brought up to date on 24 Dec 2026, with a reworded R1809 offered: K flows up as a bound from the parts, the
+   criterion flows down from the whole, only the whole's chosen; found by a cycle's own count (`plans/cfk-plan.md`,
+   `runs/cfk/`); still held.
 10. Whether to rewrite the prose itself in a terser form for an AI reader is Tom's; the change that addressed the paper
     to an AI reader kept the prose, and the claims page now covers every part.
 
