@@ -1,0 +1,16 @@
+1. One ring's places among another's, told in pairs alone
+   2304 pairs of rings to 48 places: k's places all among n's exactly where k divides n; wrong 0
+   rings with no shorter ring but home inside them: [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47]
+   the same as the primes: True
+   the largest ring inside both is the common measure's: 2304 of 2304
+2. A row inside the relation space: 1/2 related with itself, again and again, from home
+   2000 places, all different: True
+   ratios b/a with parts to 40 that come home within 60 steps (and 1/0): [(0, 1), (1, 1)]  1/0: True
+3. The record: what is kept, act after act, of a thing that holds still (the handover, its place as a part of the whole)
+   355 things: which of the K was kept last, by itself, comes up again within K + 1 acts: 355
+   every place kept, each inside the one before and smaller, so none comes again: 355 of 355
+   and going back it stops at the whole after as many steps as there were acts: 355 of 355
+4. The same by the move: the next home at the middle of what the kept places leave together, the same K
+   400 things, 40 acts: one edge falls inside each time: 400; what is left is inside the last and half as wide: 400
+5. The row a record gives, with rings laid along it: which acts bring a step of k home
+   acts to 400 no shorter ring lands on: 78, the primes: True
