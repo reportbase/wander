@@ -840,9 +840,9 @@ nπx, that is (π²/12)Σn⁴cₙ²/Σn²cₙ². So it is never below π²/12, a
 t·tan(πx/2)^k: the Cauchy, up to a thumb t, 1 where neither is preferred, and the power k that §2 also leaves over.
 Two buckets have 1 in place of 0.822. This asks nothing of mixture or of a ring. It holds for a fine read and not for
 few places, where a law with its corners at the edges can lose nothing. It is a property of the stage, not a reason
-for it, since nothing in geometry tests how much is missed (R1810). The inequality is classical; that it singles out
-this law was not found in three searches, so it is new as a small result on that thin search (R1806;
-`plans/between-laws.md`). It gives no number (R1698).
+for it, since nothing in geometry tests how much is missed or brings the least about (R1810, R1818). The inequality is
+classical; that it singles out this law was not found in three searches, so it is new as a small result on that thin
+search (R1806; `plans/between-laws.md`). It gives no number (R1698).
 
 **Calibrated against the map.** The Cauchy is a density map, and what it gives a read is something to calibrate a
 capacity against (R1700): K slots, each 1/K of the weight, their edges laid from the map and K alone, by the handover's

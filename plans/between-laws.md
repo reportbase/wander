@@ -77,7 +77,9 @@ found in three searches (24 December 2026: loss of information under equal-proba
 least; the secant law by an inequality). So it is new as a small result on a thin search (R1806). The overlap reading
 and the third member were not searched. No new number (R1698).
 
-## Offered, not ruled
+## Ruled, 24 December 2026 (R1818)
+
+Tom, of the wording offered: "yes, record the ruling".
 
 > A read of K equal places misses something of every law. For a fine read the least that can be missed is J =
 > π²/(12K²), and the Cauchy is the law that has it, alone but for a thumb and a power. This is a property of the

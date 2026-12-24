@@ -877,3 +877,8 @@ record the ruling and reword the paper"). A facing is bookkeeping, the record's 
 relation a and relation b where they said facings, the thumb is 1 because a and b have no size and neither is preferred,
 and "And so for a pair" says what the linear rule costs: a third has to be possible though no read holds one. C2.2,
 C2.12 and C2.17 with them. No new number (R1698).*
+
+*24 December 2026: R1818 (Tom, of the wording offered: "yes, record the ruling"). For a fine read the least that can
+be missed is J = π²/(12K²), and the Cauchy is the law that has it, alone but for a thumb and a power. §3 "A fine read
+misses least at the Cauchy" is tagged and says that nothing in geometry brings the least about; C3.13 with it. The
+state page's item 4a keeps only the third-member offer. No new number (R1698).*
