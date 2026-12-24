@@ -1,0 +1,200 @@
+% The argument behind R1829 (plans/crossing-source.md) in standard terms, for a specialist to check.
+% Build: pdflatex -interaction=nonstopmode crossing-note.tex   (twice), in this folder.
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype}
+\usepackage[margin=24mm,top=20mm,bottom=20mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem*{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Pl}{\mathcal{P}}
+\newcommand{\Lines}{\mathcal{L}}
+\newcommand{\Fix}{\operatorname{Fix}}
+\newcommand{\step}[1]{\par\smallskip\noindent\textbf{#1}\ }
+\setlength{\parskip}{2pt}
+\title{\vspace{-10mm}\Large\bfseries Two rotations and a fixed-point-free pairing on lines\\ force the real projective plane}
+\author{\normalsize A note for checking. Written by Claude, an AI model, for the project \texttt{reportbase/wander}.}
+\date{\normalsize 24 December 2026}
+\begin{document}
+\maketitle
+\vspace{-6mm}
+
+\noindent\textbf{Status.} The argument below has been read for errors by other instances of the same AI model, whose
+corrections are in it, and by no mathematician. It rests on a theorem of Salzmann. I did not find the transitivity statement in a short search and
+would be glad to know whether it is known. The questions I would like answered are at the end.
+
+\section*{Statement}
+
+$\Pl=(P,\Lines)$ is a topological projective plane with $P$ compact, connected and two-dimensional. So joining and
+intersecting are continuous, lines are circles, and $P$ is homeomorphic to $P_2(\R)$. $\Gamma$ is its group of
+continuous collineations with the compact-open topology.
+
+A \emph{pairing} is a map that gives each flag $(p,L)$ a point $\lambda_L(p)\in L$, continuous on the space of flags,
+with $\lambda_L(p)\neq p$ always. A collineation $g$ \emph{respects} $\lambda$ if
+$g(\lambda_L(p))=\lambda_{gL}(gp)$ for all flags. In $P_2(\R)$ an elliptic polarity gives one,
+$\lambda_L(p)=L\cap p^{\perp}$.
+
+\begin{theorem}
+Let $\lambda$ be a pairing on $\Pl$, let $a,b,c$ be a triangle, and let $K,M\ge 2$. Let $\alpha,\beta\in\Gamma$
+respect $\lambda$, with
+\begin{itemize}\itemsep0pt
+\item $\alpha$ fixes the line $ab$; the points $a,\alpha a,\dots,\alpha^{K}a$ are distinct; $\alpha^{K}$ takes
+$a\mapsto b\mapsto a$ and $c\mapsto c$; $\alpha^{4K}=1$;
+\item $\beta$ fixes the line $bc$; the points $b,\beta b,\dots,\beta^{M}b$ are distinct; $\beta^{M}$ takes
+$b\mapsto c\mapsto b$ and $a\mapsto a$; $\beta^{4M}=1$.
+\end{itemize}
+Then the closure $\Sigma$ of $\langle\alpha,\beta\rangle$ in $\Gamma$ is transitive on $P$. Hence $\Pl$ is isomorphic
+to $P_2(\R)$, $\Sigma$ is the group $SO(3)$ of an elliptic polarity $\perp$, the triangle $a,b,c$ is self-polar, and
+$\lambda_L(p)=L\cap p^{\perp}$.
+\end{theorem}
+
+\section*{Facts used}
+
+\begin{itemize}\itemsep1pt
+\item[(F1)] $\Gamma$ is a Lie group (Salzmann; see [S75, p.~217]).
+\item[(F2)] A continuous collineation fixing a quadrangle is the identity: its fixed points form a closed subplane,
+closed subplanes are connected [S75, p.~217], and a connected one fills a two-dimensional plane.
+\item[(F3)] An involution in $\Gamma$ is a reflection. It fixes exactly the points of an axis and one centre off the
+axis. (By [S75, p.~220--221] the fixed points otherwise form a Baer subplane, which (F2) excludes; the centre is off
+the axis by [S75, (8)].)
+\item[(F4)] A finite group acting effectively on $P_2(\R)$ by homeomorphisms is conjugate to a subgroup of $SO(3)$ in
+its usual action (lift to $S^2$ and use the same statement for $O(3)$; Ker\'ekj\'art\'o, Eilenberg; see [K]).
+\item[(F5)] If a separable group of collineations of $\Pl$ is transitive on $P$, it contains a compact simple
+flag-transitive subgroup, and $\Pl$ is Desarguesian [S75, p.~217, stated there as known; proved in S62].
+\end{itemize}
+
+\begin{lemma}\label{quad}
+Let $g_n\in\Gamma$ and let $e_n\to e$, $g_ne_n\to f$, where $e_n$, $e$, $f$ are quadrangles (ordered, non-degenerate).
+Then a subsequence of $(g_n)$ converges in $\Gamma$.
+\end{lemma}
+\begin{proof}
+Salzmann's proofs that $\Gamma$ is locally compact embed it in the space of quadrangles in this way; here is a direct
+proof. A quadrangle $e$ gives a coordinate line $K_e\cong\R$ with $0$, $1$ and a loop addition, all continuous in
+$e$. Translations are increasing, so $t\mapsto t+t$ is an increasing homeomorphism fixing $0$. Let $h_0=1$ and
+$h_k+h_k=h_{k-1}$. The $h_k$ decrease to a point $h$ with $h+h=h$, so to $0$. The repeated sums
+$(\cdots(h_k+h_k)+\cdots)+h_k$ are unbounded, since a limit $s$ would have $s+h_k=s$; and their gaps become small on
+compact sets as $k\to\infty$. So these points, with the corresponding ones below $0$, form a dense set $D(e)$, each
+member continuous in $e$. $g_n$ maps the points of $D(e_n)$ to the corresponding points of $D(f_n)$, $f_n=g_ne_n\to
+f$, and is monotone on the coordinate line. If two members of $D(e)$ differ, two consecutive repeated sums lie between
+them for large $k$, and these stay distinct in $K_f$; so the correspondence $D(e)\to D(f)$ is strictly increasing. Both
+sets are dense, so it extends to an increasing homeomorphism $\varphi:K_e\to K_f$, and $g_n(x_n)\to\varphi(x)$ whenever
+$x_n\to x$ in $K_e$. The same holds on a second coordinate line, so on every point off the
+line at infinity. No point lies on all six sides of $e$, so permuting the vertices covers all of $P$. Hence $(g_n)$
+converges uniformly, and so do the inverses; the limit is in $\Gamma$.
+\end{proof}
+
+\section*{Proof of transitivity}
+
+Every element of $\Sigma$ respects $\lambda$, since that is a closed condition.
+
+\step{Step 1. $\alpha^{2K}$ is the reflection with centre $c$ and axis $ab$, and $\Fix(\alpha^j)=\{c\}$ if $2K\nmid
+j$.} On the circle $ab$, $\alpha$ has finite order. If it reversed orientation, $\alpha^2$ would be trivial there and
+$a,\alpha a,\alpha^2a$ not distinct. So $\alpha$ is conjugate to a rotation on $ab$. The orbit of $a$ has a length
+that divides $2K$ and exceeds $K$, so it is $2K$, and $\alpha^j$ has no fixed point on $ab$ if $2K\nmid j$. If
+$\alpha^{2K}=1$, then $\alpha^K$ would be an involution, and its axis would meet $ab$ in a fixed point of $\alpha^K$,
+which is impossible. So $\alpha^{2K}$ is an involution. It fixes $ab$ pointwise and fixes $c$, so its axis is $ab$ and
+its centre $c$. $\alpha$ commutes with it and so fixes $c$. A further fixed point $x$ of $\alpha^j$ would give the
+fixed point $cx\cap ab$ on $ab$. Likewise $\beta^{2M}$ is the reflection with centre $a$ and axis $bc$, and
+$\Fix(\beta)=\{a\}$.
+
+\step{Step 2. The pairing at the orbit of $c$.} Let $O=\Sigma c$. For $p=gc$ with $g\in\Sigma$, the reflection
+$\sigma_p=g\alpha^{2K}g^{-1}\in\Sigma$ has centre $p$ and axis $A_p=g(ab)$. If $L\ni p$, then $\sigma_p$ fixes $L$ and
+$p$, so it fixes $\lambda_L(p)\ne p$, and so $\lambda_L(p)=L\cap A_p$. The argument applies to
+any reflection in $\Sigma$ with centre $p$, so all of them have the same axis $A_p$. (Choose one $\sigma_p$ for each
+$p$.)
+
+\step{Step 3. Limits of these reflections.} \emph{Let $p_n\in O$ and $p_n\to q$. Then along a subsequence $\sigma_{p_n}$
+converges in $\Sigma$ to a reflection with centre $q$.} Pass to a subsequence with $A_{p_n}\to L$.
+
+First, $q\notin L$. If $q\in L$, take a line $N\ne L$ through $q$ and lines $N_n\ni p_n$ with $N_n\to N$. Then
+$\lambda_{N_n}(p_n)=N_n\cap A_{p_n}\to N\cap L=q$, while by continuity it tends to $\lambda_N(q)\neq q$.
+
+Next, let $D$ be an open disc about $q$ with $\overline D$ a closed disc missing $L$, and let $J=\partial D$. Write
+$\sigma_n=\sigma_{p_n}$. I claim that along a subsequence there are $x_n\in J$ with $x_n\to x$, $\sigma_nx_n\to y$ and
+$y\notin\{q\}\cup L$. If not, then for any disjoint neighbourhoods $U$ of $q$ and $V$ of $L$ the connected set
+$\sigma_nJ$ lies in $U$ or in $V$ for all large $n$. Take $U$ an open disc with $\overline U\subset D$, and $V$ such
+that $P\setminus V$ is a closed disc containing $\overline D$.
+\begin{itemize}\itemsep1pt
+\item If $\sigma_nJ\subset U$, then $\sigma_nD$ is the component of $P\setminus\sigma_nJ$ that is a disc, not the
+M\"obius band, so $\sigma_n\overline D\subset U\subset D$. Applying $\sigma_n$ again,
+$\overline D\subset\sigma_nD\subset D$, which is false.
+\item If $\sigma_nJ\subset V$, then $P\setminus V$ is connected, misses $\sigma_nJ$ and contains $p_n=\sigma_np_n$ for
+large $n$. So $\overline D\subset P\setminus V\subset\sigma_nD$. Applying $\sigma_n$,
+$\sigma_n\overline D\subset D$, so $\overline D\subset\sigma_n D\subset D$, which is false.
+\end{itemize}
+This proves the claim. The points $x$ and $y$ lie on one line $N$ through $q$, since $x_n$, $\sigma_nx_n$ and $p_n$ are
+collinear. Choose distinct $u,v\in L\setminus N$ and $u_n,v_n\in A_{p_n}$ tending to them. The quadrangles
+$(p_n,u_n,v_n,x_n)$ and their images $(p_n,u_n,v_n,\sigma_nx_n)$ tend to the quadrangles $(q,u,v,x)$ and $(q,u,v,y)$. By
+Lemma~\ref{quad} a subsequence of $\sigma_n$ converges to some $\sigma\in\Sigma$. Here $\sigma^2=1$, and $\sigma\ne1$
+because a Lie group has no small subgroups. $\sigma$ fixes $q$ and every point of $L$, so it is the reflection with
+centre $q$ and axis $L$.
+
+\step{Step 4. $\Sigma$ is infinite and not discrete.} $O$ contains $b=\beta^{M}c$ and $a=\alpha^Kb$, and so $\alpha a$
+and $\beta b$. Since $K,M\ge2$, the points $a,c,\alpha a,\beta b$ form a quadrangle. If $O$ were finite, a subgroup of
+finite index in $\Sigma$ would fix it pointwise and be trivial by (F2), so $\Sigma$ would be finite. By (F4) it would be
+a finite subgroup of $SO(3)$ with elements $\alpha,\beta$ of orders $4K,4M\geq 8$. Such a subgroup is cyclic or
+dihedral, and all its elements of order at least 3 have the same axis. So $\alpha$ and $\beta$ would have the same fixed
+point, but $\Fix(\alpha)=\{c\}$ and $\Fix(\beta)=\{a\}$. So $O$ is infinite. Take distinct $p_n\in O$ converging in
+$P$. By Step 3 a subsequence of the $\sigma_{p_n}$ converges; its members are distinct, having different centres. So
+$\Sigma$ is not discrete. It is closed in $\Gamma$, hence a Lie group, with identity component $\Sigma^\circ\neq1$.
+
+\step{Step 5. $O$ is open.} $\Sigma^\circ$ is normal in $\Sigma$. If it fixed $c$, it would fix $O$ pointwise and be
+trivial. So $B=\Sigma^\circ c$, with its topology as a homogeneous space, is a connected manifold
+mapped injectively and continuously into $P$. Its dimension is 1 or 2: not 0, as $\Sigma^\circ$ moves $c$, and not more
+than 2 by invariance of domain. Suppose the dimension is 1. $\alpha$ fixes $c$ and normalises
+$\Sigma^\circ$, so it acts on the line or circle $B$ by a homeomorphism of finite order fixing $c$, and $\alpha^2$ is
+then the identity on $B$. But $2K\nmid 2$, so $\Fix(\alpha^2)=\{c\}$ by Step 1, a contradiction. So the dimension is 2,
+and $B$ is open in $P$, again by invariance of domain. $O$ is a union of translates of $B$.
+
+\step{Step 6. $O$ is closed.} Let $p_n\in O$, $p_n\to q$. By Step 3 pass to a subsequence with $\sigma_{p_n}\to s$ in
+$\Sigma$, where $s$ is a reflection with centre $q$. For large $n$ write $\sigma_{p_n}=s\exp X$ with $X$ small in the Lie algebra of
+$\Sigma$. From $(s\exp X)^2=1$ we get $s\exp(X)s^{-1}=\exp(-X)$, so $\operatorname{Ad}(s)X=-X$, and with
+$h=\exp(-X/2)\in\Sigma$ we get $hsh^{-1}=s\exp X=\sigma_{p_n}$. Comparing centres, $hq=p_n$, so $q\in O$. As $P$ is
+connected, $O=P$. \hfill$\square$
+
+\section*{The remaining claims}
+
+By (F5), $\Pl$ is Desarguesian, so it is $P_2(\R)$, and $\Sigma\le PGL_3(\R)$ contains a conjugate of $SO(3)$. That
+group is maximal among the closed subgroups of $PGL_3(\R)$, since $\mathfrak{sl}_3$ is $\mathfrak{so}_3$ plus an
+irreducible complement and $SO(3)$ is its own normaliser. $\Sigma$ is not all of $PGL_3(\R)$, because the stabiliser
+of $c$ in $\Sigma$ fixes $A_c$ (Step 2). So $\Sigma\cong SO(3)$. The only line fixed by the stabiliser of $p$ is
+$p^\perp$, so $A_p=p^\perp$ and $\lambda_L(p)=L\cap p^\perp$. By Steps 1 and 2, $A_c=ab$ and $A_a=bc$, so $a,b,c$ is self-polar.
+Any collineation that respects $\lambda$ preserves $\perp$, and so lies in $\Sigma$.
+
+\begin{remark}
+It is not assumed that $\lambda_L$ is an involution, or that $a,b,c$ are paired with one another; both come out. What is used is that $\alpha,\beta$ respect $\lambda$ and that $\lambda_L(p)\ne p$ (Step 2), and the continuity of
+$\lambda$ (Step 3). Something of the kind is needed in Step 3, since reflections whose centres accumulate need not
+converge: in a cocompact discrete subgroup of $SO(2,1)\subset PGL_3(\R)$ containing half-turns, the centres of the half-turns accumulate on the conic, where a point lies on its own polar.
+\end{remark}
+
+\section*{Questions}
+
+\begin{enumerate}\itemsep0pt
+\item Is any step wrong or incomplete? The ones put together here, and not taken from a source, are Steps 2, 3, 5
+and 6, and the proof of Lemma~\ref{quad}.
+\item Is the theorem known, or an easy case of something known?
+\item Can the pairing be left out? If $\alpha$ and $\beta$ are as stated but no $\lambda$ is given, must $\Pl$ still be
+$P_2(\R)$? In $P_2(\R)$ itself $\lambda$ is not needed. There $\alpha=A\oplus1$ on $\langle a,b\rangle\oplus\langle c\rangle$ with
+$A^{2K}=-1$, and $J=A^K$ exchanges the lines of $a$ and $b$ with $J^2=-1$. $A$ commutes with $J$, so $A=x+yJ$ with
+$x^2+y^2=1$, and $\alpha$ preserves a form $x_a^2+tx_b^2$, $t>0$, plus any multiple of $x_c^2$. $\beta$ likewise fixes
+only the ratio of the $b$ and $c$ terms. So both preserve one positive definite form, and the closure is an infinite
+closed subgroup of its $SO(3)$ with elements of order at least 8 about two axes, which is all of it.
+\end{enumerate}
+
+\section*{References}
+{\small\begin{itemize}\itemsep0pt
+\item[{[K]}] B.~Kolev, Sous-groupes compacts d'hom\'eomorphismes de la sph\`ere, \emph{Enseign. Math.} (2) 52 (2006),
+193--214; arXiv:math/0304106. (Abstract read.)
+\item[{[S62]}] H.~Salzmann, Kompakte zweidimensionale projektive Ebenen, \emph{Math. Ann.} 145 (1962), 401--428. (Not
+opened; cited through [S75] and the survey below.)
+\item[{[S75]}] H.~Salzmann, Homogene kompakte projektive Ebenen, \emph{Pacific J. Math.} 60 (1975), no.~2, 217--234.
+(Pages 217--223 read.)
+\item[{[L]}] R.~L\"owen, Helmut Salzmann and his legacy, arXiv:2310.09209 (2023), \S3. (Read.)
+\item[{[SB]}] H.~Salzmann, D.~Betten, T.~Grundh\"ofer, H.~H\"ahl, R.~L\"owen, M.~Stroppel, \emph{Compact Projective
+Planes}, de Gruyter, 1995. (Not opened; the standard reference.)
+\end{itemize}}
+\end{document}

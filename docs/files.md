@@ -1,3 +1,8 @@
+*`papers/crossing-note.tex`, `papers/crossing-note.pdf` (24 Dec 2026, Tom: "yes").* R1829's argument in standard
+mathematical terms, three pages, for a specialist to check: a theorem on compact two-dimensional projective planes, its
+proof from Salzmann 1975, and three questions. It uses none of the series' words. Build with `pdflatex` in `papers/`;
+change the two together. The account is in `plans/crossing-source.md`.
+
 *`plans/twisted-band.md` (24 Dec 2026, Tom: "yes, work out the read on the twisted band").* Salzmann's third kind of
 surface of reads: its closed reads are the ball's, its open ones have no K places that hold them whole, and three
 members alike are on it for α between −2 and −1. *Reads and Writes* §2 "The read on the twisted band"; C2.26. Check:

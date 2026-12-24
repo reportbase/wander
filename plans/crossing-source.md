@@ -116,6 +116,13 @@ along the read, so they settle on all of it, and on a second read likewise.
 1 had used that α keeps c before it was had, and steps 3, 5, 6 and 7 and the lemma needed the details now in them.
 That is not a mathematician's review.
 
+**In standard terms.** `papers/crossing-note.tex` (and `.pdf`), 24 December 2026 (Tom: "yes", to writing it out for a
+specialist to check): three pages, theorem, proof and three questions. It asks less than the above: what lies across
+need not be mutual, nor a, b and c across from each other, since both come out. Another Claude, briefed to break the
+note and not shown this plan, found no step wrong. It found one source cited for more than it proves (finite groups; now
+Kolev 2006), one careless remark and four small gaps, all put right. It worked out that in the ordinary plane two steps
+are turns with nothing said of what lies across. Still no mathematician.
+
 ## What it changes
 
 - The sketch in §2 "What a move has to keep" becomes an argument resting on a named theorem. R1826, R1827, R1828 and
