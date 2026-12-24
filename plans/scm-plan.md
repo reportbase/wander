@@ -100,3 +100,10 @@ thing written in levels it would give the whole's criterion (R1809) with no numb
 writes would then miss, and whether a thing holds together so is not known. That levels case was not run. The rule is
 classical, a staircase (Dixon and Mood 1948; Levitt 1971), cited from memory; whether the closed assembly has been put
 together before was not searched. No new number (R1698), and no ruling.
+
+*Corrected the same day.* The plan likens counting a hold and a miss the same to the thumb's 1, "neither is
+preferred". That was wrong. The thumb's 1 is geometry's, and a hold or a miss is a test, which geometry does not make
+(Tom: "geometry can't do any tests or logic itself. as the cautchy stage and k slots are two fundamentaly different
+things. one is continuous and one is discrete. if k is too small, we get distortion. distortion is a subjective thing,
+that geometry can't evaluate alone."). In the run the script makes the test, in physics' place. The numbers stand; the
+likeness does not.

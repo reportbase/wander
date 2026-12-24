@@ -13573,6 +13573,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   number is put in and half the writes miss; a miss counted nine times takes K to a fifth. K is balanced, not best
   by bits (0.22 short). With K also setting the thumb's step, 101 of 200 sets ran far past. No evidence about the
   world, no ruling, no new number (R1698).
+- **SCM, a likeness withdrawn** (24 Dec 2026; Tom: "geometry can't do any tests or logic itself. as the cautchy
+  stage and k slots are two fundamentaly different things. one is continuous and one is discrete. if k is too small,
+  we get distortion. distortion is a subjective thing, that geometry can't evaluate alone."). SCM's write-up had a
+  hold and a miss counted the same because neither is preferred, as with the thumb's 1. The thumb's 1 is geometry's;
+  a hold or a miss is a test, and geometry makes none (R1801, R1804). So the test and its weighing are physics', and
+  the mechanism closes only with physics in it. *Reads and Writes* §5a, C5a.9, the state page and the plan
+  corrected. The ruling offered on the likeness is not recorded.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
