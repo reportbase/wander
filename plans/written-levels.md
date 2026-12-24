@@ -358,6 +358,14 @@ coarse: parts at 2²⁰ give a whole of about 6. Either way the whole's K stays 
 middles' finest allow. So R1809's whole can find its own K or set its middles', not both from one count; held, not
 ruled.
 
+**What picks the point** (Tom: "plan what picks the point"; `plans/cfk-plan.md` run 6, `runs/cfk/cfk6.py`, five
+predictions committed first, four held, W1 killed on a start transient). Closed as handed, the nest's two cycles keep a
+line, log₂ q₂ + 0.4 log₂ K₃, set by the start and the ratio of their steps, both the script's; the nest rests where it
+meets the ridge (five lines, within 4%; the same start with the step ratio doubled rests at 14.9 not 16). Handing the
+whole's own J down as the middles' criterion leaves nothing to pick: determined from either start, the whole's K the
+fifth root of the parts' (within 3%). So the closure with no number and no start in it is each level taking the J of the
+level above as its criterion. A count fixes one number. Held, not ruled.
+
 ## If ruled
 
 §4 beside "J in an aggregate" and "J and the count of facings"; the scratch run saved as a check in

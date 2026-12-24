@@ -455,3 +455,35 @@ wrong.
 in it, like the whole's own; C is determined, which says nothing of whether a thing hands its J down. The step ratio and
 the start are the script's, and W2 is about the script, which is the point: in the handed closure the point is not the
 thing's. A pair of integrators driven by one error keeping a line is classical.
+
+### Run 6 (24 Dec 2026)
+
+`python3 -I runs/cfk/cfk6.py | diff - runs/cfk/run6.txt` (24 s). W2 to W5 held; **W1 killed**. The first execution built
+start 5 wrongly: it gave it the start whose doubled-step line meets the ridge at 16, not the plan's start (that of 16
+with the step doubled), and it landed at 15.6 to 16.2, where its own line put it. The start was put right to the plan's
+and the script run again; only start 5's rows changed, and the results below are that run.
+
+- **W1 killed.** Starts 3, 4 and 5 kept their line to 10⁻¹¹ and reached no bound. Starts 1 and 2 did not: in three of
+  their ten runs, within the first 360 acts, the whole's K was driven to its floor of 2 while the middles were still at
+  their starting K of 16 to 23, and the clip moved the line by up to 0.075 and 0.030 bits. The start's transient was not
+  worked out. Those shifts move the ridge points to 7.87 to 8.12 and 15.90 to 16.10 (seen after), inside W2's 10%.
+- **W2 held.** Each start settled where its line meets the ridge: 7.89 to 8.15 against 8; 15.67 to 16.32 against 16;
+  23.22 to 24.50 against 24; 30.62 to 32.56 against 32. Start 5, the same start as 2 with the step on the criterion
+  doubled, settled at 14.79 to 15.25 against 14.88, with q₂ 0.0131 against start 2's 0.0165. So the same nest from the
+  same start rests at a different point when only the ratio of the two steps changes.
+- **W3 held.** The whole missed 0.998 to 1.016 times its own J in B and 1.000 to 1.003 in C.
+- **W4 held.** C's two starts overlap in every condition: 11.45 to 11.84, 19.83 to 20.95, 9.81 to 10.03.
+- **W5 held.** C's K₃ within 3% of 11.54, 20.12 and 9.75 (C3's 1.6% to 2.9% high), its K₂ within 4% of 864, 4,563 and
+  1,210.
+
+**What it shows.** In the nest closed as handed nothing of the thing's picks the point: its two cycles, moved by one
+count, keep a line set by the start and the ratio of their steps, and the nest rests where that line meets the ridge, as
+the laws place it to within 4% for five lines. Handing the whole's own J down as the middles' criterion leaves nothing
+to pick: two counts for two Ks, determined from either start, the whole's K the fifth root of the parts' as the laws
+give it (within 3%). So of the closures run, the one with no chosen number and no start in its answer is each level
+taking the J of the level above as its criterion; level by level (A) is determined too but coarse, the ninth root.
+
+**What it is not.** The series' own model. That the middles take the whole's J is a premise with no number in it, as the
+whole's own is; that it determines the nest says nothing of whether a thing does it. The line is classical arithmetic of
+two integrators on one error.
+
