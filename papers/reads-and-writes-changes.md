@@ -1065,3 +1065,8 @@ page's "Not placed", a row of discrete things and a mark still put in for the wh
 saying the four, and not derived from them": a step taken again; its table has a row for *again*. §5 has "What a row
 takes", new, after "The tie", and "The join" and "From the single vantage" follow it. C0.4 and C5.19 changed, C5.27
 and C5.28 added, one reference. No new number (R1698).*
+
+*24 December 2026: §5 "What a row takes" and the first page read cold by a fresh Claude (Tom: "yes"), and put right.
+Tarski's theorem is said of all ratios; "From the single vantage" and "The join" agree with R1834; the first page says
+that its four things have clauses, that the K places are a ring with home and the horizon one place, and that a move's
+one bit is a pair's. No ruling changed. One reference. No new number (R1698).*
