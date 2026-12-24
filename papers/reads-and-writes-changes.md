@@ -770,3 +770,8 @@ offered, "Add and record"). §4, "If a thing is written in levels", now says one
 its middles' criterion, and that taking at each level the J of the level above as its criterion determines the nest, the
 whole's K the fifth root of the parts' over two written levels and the eleventh over three (CFK runs 5 to 7). Claim
 C4.16 and the state page with it.*
+
+*24 December 2026: the physics references marked as from memory, checked (Tom: "yes, check the physics references";
+`plans/references-check.md`, "The physics groups"). Put right: that no read tells two slots apart at less than their own
+overlap is Fuchs and Caves 1995, not 1994; Gallis and Fleming 1990 is "Environmental and spontaneous localization";
+Scully and Drühl 1982 ends at 2213; Zurek's many holders of one record is Zurek 2003, added. No claim changed.*

@@ -79,6 +79,53 @@ None of these changes a claim of the series.
 ## Left
 
 Not read at all beyond title and pages: Chebotarev 1926 and Dedekind 1871. Resting on memory: Rokhlin 1961's least and
-only extension. The eleven not opened need a library. The notes in the paper's list that whole groups of physics
-references (ZNO, DCH, QND, ERA, HND, SFT) are "from memory and not checked against the originals" were not taken up
-here.
+only extension. The eleven not opened need a library.
+
+## The physics groups
+
+24 December 2026, Tom: "yes, check the physics references". The 32 references of the six groups added with ZNO, DCH, QND,
+ERA, HND and SFT that the paper's list called "from memory and not checked against the originals", held against what the
+paper takes from each. Fourteen were opened, one was read in its authors' longer account, eight by abstract, and nine
+were not opened: seven are checked through later papers, one through its author's own revision, and one not at all.
+
+| Reference | Read | Taken from it | Found |
+| --- | --- | --- | --- |
+| Fuchs and Caves 1994 | abstract | No read tells two states apart at less than their own overlap | **wrong paper**: it bounds the information a channel gives. The overlap is Fuchs and Caves 1995, their equation 7, opened and now cited |
+| Gallis and Fleming 1990 | Tegmark 1993 | Decoherence by scattering | as cited; **the title was wrong**, it is "Environmental and spontaneous localization" |
+| Scully and Drühl 1982 | abstract | The eraser experiments' question | as cited; **the last page was wrong**, 2213 |
+| Zurek, "many holders of one record" | Zurek 2003, arXiv | One record held in many places | no paper was named; it is Zurek 2003, added, and not the paper of 1991 |
+| Khalfin 1958 | whole | No exponential decay with a least energy | as cited; in Russian December 1957, which is the year the paper's text gives |
+| Margolus and Levitin 1998 | arXiv | The least time h/4E, which is (π/2)ħ/E | as cited |
+| Itano and others 1990 | first two pages, NIST | The Zeno effect measured | as cited |
+| Tegmark 1993 | arXiv | Decoherence by scattering | as cited |
+| Bauer and Bernard 2011 | arXiv | Repeated reads settle on one slot | as cited |
+| Berry and Wiseman 2000 | arXiv | The least variance, tan²(π/(N + 2)) | as cited, their equation 9 |
+| Cleve and others 1998 | arXiv | Phase estimation | as cited |
+| Fejér 1904 | pages 51 to 53 and the kernel | (sin n·/sin ·)² | as cited |
+| Kitaev 1995 | arXiv | A phase read at doubled powers | as cited, §3 and its Lemma 10 |
+| Griffiths and Niu 1996 | arXiv | The transform one place at a time | as cited |
+| Mosca and Ekert 1999 | arXiv | Order finding with one control | as cited, its §5.2 |
+| Parker and Plenio 2000 | arXiv | The same, one control used again | as cited |
+| Shor 1997 | arXiv | Order finding | as cited |
+| Kofman and Kurizki 2000 | their longer account, arXiv | The anti-Zeno effect | as cited |
+| Misra and Sudarshan 1977 | abstract | Watched without a break, nothing decays | as cited |
+| Chapman and others 1995 | abstract | Contrast regained by choosing on the photon | as cited |
+| Pfau and others 1994 | abstract | Coherence lost to one photon | as cited |
+| Stern, Aharonov and Imry 1990 | abstract | The mark left and the spread of phase are one account | as cited |
+| Brune and others 1990 | abstract | Counting photons by atoms' phase | as cited |
+| Chernoff 1952 | abstract | The rate at which a test errs | as cited |
+| Björk and Karlsson 1998 | abstract | What can be told and what can be given back | as cited |
+| Fock and Krylov 1947 | Khalfin 1958 | A decay's law from its spread of energy | as cited |
+| Paley and Wiener 1934 | Khalfin 1958 | The theorem behind Khalfin's | as cited |
+| Mandelstam and Tamm 1945 | Margolus and Levitin | The older bound on time | as cited |
+| Helstrom 1976 | Fuchs's thesis, arXiv | The best read of two states | as cited |
+| Joos and Zeh 1985 | Joos's review, arXiv | Decoherence by scattering | as cited |
+| Zurek 1991 | his revision of 2002, arXiv | Decoherence | as cited |
+| Holevo 1984 | Berry and Wiseman | The variance of a turn | as cited |
+| Englert and Bergou 2000 | nothing | How much an eraser gives back | not checked; only its title, volume and pages |
+
+The table has 33 rows, "many holders" being a name with no reference and not one of the 32. Fuchs and Caves
+is counted among the opened, by the paper of 1995.
+
+Still marked as usually cited and not taken up: the group added with EUC (Brocot, Minkowski 1904, Parry 1962, Salem,
+Stern, Thaler) and the one added with the rewrite of 18 December.

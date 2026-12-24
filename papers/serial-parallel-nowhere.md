@@ -13357,6 +13357,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **The physics references checked** (24 Dec 2026; Tom: "yes, check the physics references"; no ruling). The 32 of the
+  groups added with ZNO, DCH, QND, ERA, HND and SFT (`plans/references-check.md`, "The physics groups"). Put right: the
+  overlap no read goes under is Fuchs and Caves 1995; Gallis and Fleming's title; Scully and Drühl's last page; Zurek
+  2003 for the many holders of one record. Englert and Bergou 2000 not checked. No claim changed; no new number.
 - **The references not opened, checked** (24 Dec 2026; Tom: "yes, open and check the 33 references"; no ruling). The 39
   that *Reads and Writes* marked as not opened and 7 from memory (`plans/references-check.md`): nineteen opened at the
   passage used, one in part, eight by abstract, eleven through later papers. Put right: the titles of Cacoullos 2014 and

@@ -71,7 +71,7 @@ Three things are in it.
 
 Two slots on one side of the pivot are told apart at their own overlap, the h of the atom's two states. A slot and its
 mirror image in the pivot are not told apart at all: their overlap is 1. And no read tells two slots apart at less than
-their own h. That last is classical (Fuchs and Caves 1994), and it is where DCH comes back in.
+their own h. That last is classical (Fuchs and Caves 1995), and it is where DCH comes back in.
 
 In DCH's terms the field is the pair and the atom is the third party. If the field stands across two slots, each atom
 that passes multiplies what is left of their relation by h, whether or not the atom is ever read. That is the loss. The
@@ -230,7 +230,7 @@ by many reads", with the world-of-cycles hypothesis above it, and §5, "One writ
 with no
 ledger"; the rulings R1319, R1320, R1435, R1558, R1598, R1626, R1664, R1665, R1668, R1687 and R1695 in
 `papers/serial-parallel-nowhere.md`; essays 49 (the tick), 50 and 52 (the K-slot cycle) and 51 (the meetings).
-Classical: Chernoff 1952; Brune, Haroche, Lefevre, Raimond and Zagury 1990; Fuchs and Caves 1994; Bauer and Bernard
+Classical: Chernoff 1952; Brune, Haroche, Lefevre, Raimond and Zagury 1990; Fuchs and Caves 1995; Bauer and Bernard
 2011. The measurement: Guerlin, Bernu, Deléglise, Sayrin, Gleyzes, Kuhr, Brune, Raimond and Haroche 2007 (arXiv
 0707.3880). Demos: `browse-cycle.html` (the write by two routes), `byte-synthesis.html` (a byte from eight reads),
 `read-write.html` (the read–write cycle, running).
