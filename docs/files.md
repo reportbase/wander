@@ -1,3 +1,10 @@
+*`plans/brs-plan.md` and `runs/brs/` (24 Dec 2026, Tom: "record the leftover, then test why the browse rests"; held with
+R1809, not ruled).* BRS run 1 ran `browse-cycle.html`'s own code headless (K 8 to 128, KSW's five streams, not written,
+own slot, quarter; 2,000 acts) against six predictions committed first (55d2f4a): every one killed, three by one run.
+Unwritten, the reads at rest are alike and at K = 8 the two slots by home are kept in turn; the slot write at K = 64 and
+128 sits at the floor with its reads unlike, so "at rest", the thumb at the floor, counts a still browse and one held at
+the finest scale. Driver `brs.mjs`, output `run1.txt`, per run `run1.json`.
+
 *`runs/written-levels/leftover.py` (24 Dec 2026, Tom: "its own leftover"; "record the leftover"; held with R1809, not
 ruled).* A cycle's next act reads the whole again about the kept slot's middle: one bit finer than it wrote, the
 leftover lies by home exactly when the write held and its slot gives the slots missed (every path, 200,000 a setting,

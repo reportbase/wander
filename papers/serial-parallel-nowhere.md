@@ -13298,6 +13298,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **BRS run 1, why the browse rests: every prediction killed** (24 Dec 2026; Tom: "record the leftover, then test why
+  the browse rests"; `plans/brs-plan.md`, `runs/brs/`; six predictions committed first): the reading, rest as the browse
+  repeating itself, the coherent case, half stands: unwritten, the reads at rest are alike (median correlation 0.990, 24
+  of 25 runs at least 0.92) and at K = 8 the two slots by home are kept in turn, the leftover hopping across home; but
+  the repeats past K = 8 missed (B1, B2), and the slot write at K = 64 and 128 sits at the floor with its reads unlike
+  (median 0.36) and few repeats (B6), so "at rest" counts two things, a still browse and one held at the finest scale
+  while it wanders; B3 and B4 missed by one run each, B5 0.48 against 0.8; held with R1809, not ruled.
 - **A cycle's own leftover, held with R1809** (24 Dec 2026; Tom: "I'm interested in the read write cycle.   what can it
   do now with our framing."; "its own leftover"; "record the leftover"): added to `plans/written-levels.md`, not ruled,
   with `runs/written-levels/leftover.py`: read again about the kept slot's middle and one bit finer, the leftover lies
