@@ -1061,13 +1061,30 @@ written first, all held). Point or band is then whether a K that holds is left a
 it rests at that one point and forgets its past. Where it moves only when failures pass a fifth, every K between the
 ends stays as it is, a band. How much a thing is shaken does not say which it will be: a strongly turbulent flow
 between turning cylinders keeps 6 rolls or 8 at one setting, by its past (Huisman and others 2014). What counts is
-whether the shaking is enough to change the count, and nothing here says so beforehand: whether a found K is a point
-or a band is open (R1811). In the case run a jitter raised threefold and let down again leaves K at 26 where it had
-been 60. The ends meet as m grows, and past that no K holds, so a jitter gives an aggregate a largest size, 92 parts
-in the case run and a quarter of that at twice the jitter; the fifth is put in, and with it the 92. The band is known
-in patterns (Eckhaus 1965), and so is its closing to one point where one end of the pattern is let fade out (Kramer
-and others 1982). The streams here are made by us and are no evidence about the world; the assembly is not searched,
-and there is no new number (R1698).
+whether the shaking is enough to change the count, which the next passage takes up. In the case run a jitter raised
+threefold and let down again leaves K at 26 where it had been 60. The ends meet as m grows, and past that no K holds,
+so a jitter gives an aggregate a largest size, 92 parts in the case run and a quarter of that at twice the jitter; the
+fifth is put in, and with it the 92. The band is known in patterns (Eckhaus 1965), and so is its closing to one point
+where one end of the pattern is let fade out (Kramer and others 1982). The streams here are made by us and are no
+evidence about the world; the assembly is not searched, and there is no new number (R1698).
+
+*Point and band are one thing.* R1811 leaves open whether a found K is a point or a band; what follows is a reading
+and is not ruled. A K in a band is not held for good. It moves when enough failures come together, and that is only
+rare: with n acts taken together for a move and a share q of them needed, the chance is about e^(−nD), D = q ln(q/p) +
+(1 − q) ln((1 − q)/(1 − p)), p the chance of one failure (Cramér 1938; Chernoff 1952). So a wait of T blocks wears the
+band in from both ends, and what is left of it turns on ln T over nD₀, D₀ being D at the K where both failures are
+equally common, TEK's point. Well under 1 it is a band that keeps its past, well over 1 a point. The same thing can be
+a band to a short wait and a point to a long one.
+
+On parts made by us two pasts were begun at the two ends and run on (`runs/pob/pob.py`; five predictions written
+first, all held). At one shaking and one wait, 25 acts together left 1% of the band and 400 left 58%. Shaken four
+times as much but with 1,000 acts together, half the band was left; shaken least, with 10 together, a tenth. Waits of
+100, 1,000 and 10,000 blocks left 59%, 25% and 4%. So shaking tells only through p, and how much must go wrong
+together can outdo it. That would let a strongly shaken flow keep its rolls, if many failures must come together to
+lose one; for the flow this is not shown. Magnets are the known case: a grain keeps the way it was magnetised for a
+time that grows exponentially with its volume, so a large one keeps it and a small one, at the same warmth, does not
+(Néel 1949). The law is classical and the reading the series'; n, q and the wait are the thing's and not geometry's,
+the failures are put in as independent, and there is no new number (R1698).
 
 *Two distortions.* A toolbar over an array of N does what the read does, very differently (`two-toolbars.html`). There K
 is the bar's width over a button's, each item stands at its own turn, exact, and what lies past the bar's ends is not
@@ -4587,6 +4604,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Mercator, G. (1569). *Nova et aucta orbis terrae descriptio ad usum navigantium emendate accommodata.* Duisburg.
 - Mikkola, S. and Tanikawa, K. (1999). Explicit symplectic algorithms for time-transformed Hamiltonians. *Celestial
   Mechanics and Dynamical Astronomy* 74, 287–295.
+- Néel, L. (1949). Théorie du traînage magnétique des ferromagnétiques en grains fins avec application aux terres
+  cuites. *Annales de Géophysique* 5, 99–136. (Not opened.)
 - Neumann, C. (1870). *Ueber die Principien der Galilei-Newton'schen Theorie.* Teubner, Leipzig.
 - Newton, I. (1687). *Philosophiæ Naturalis Principia Mathematica.* London.
 - Nie, X. and Wang, S. (2026). Edge-stabilized rotating flames in a circular Hele-Shaw cell. arXiv 2603.22116; and
@@ -4765,6 +4784,8 @@ originals.*
   photon numbers by Rydberg-atom phase-sensitive detection. *Physical Review Letters* 65, 976–979.
 - Chernoff, H. (1952). A measure of asymptotic efficiency for tests of a hypothesis based on the sum of observations.
   *Annals of Mathematical Statistics* 23, 493–507.
+- Cramér, H. (1938). Sur un nouveau théorème-limite de la théorie des probabilités. *Actualités Scientifiques et
+  Industrielles* 736, 5–23. (Not opened.)
 - Fuchs, C. A. and Caves, C. M. (1994). Ensemble-dependent bounds for accessible information in quantum mechanics.
   *Physical Review Letters* 73, 3047–3050.
 - Guerlin, C., Bernu, J., Deléglise, S., Sayrin, C., Gleyzes, S., Kuhr, S., Brune, M., Raimond, J.-M. and Haroche, S.

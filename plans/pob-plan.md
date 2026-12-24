@@ -55,3 +55,47 @@ This is a known law of physics in another dress. A small grain of a magnet keeps
 volume is large and loses it if small, the time growing as e^(KV/kT) (Néel 1949), and whether it "keeps" depends on how
 long one looks. No new number can come of it (R1698). What would be the series' is only the reading: that R1811's open
 part is closed by the same kind of answer as the rest of it.
+
+## Run 1, 24 December 2026
+
+| Jitter | Acts together | Blocks | Band left, worked out | Band left, drawn | ln T/(n D₀) |
+| --- | --- | --- | --- | --- | --- |
+| .002 | 25 | 1,000 | 0.00 | 0.01 | 5.09 |
+| .002 | 50 | 1,000 | 0.06 | 0.05 | 2.55 |
+| .002 | 100 | 1,000 | 0.25 | 0.25 | 1.27 |
+| .002 | 200 | 1,000 | 0.43 | 0.44 | 0.64 |
+| .002 | 400 | 1,000 | 0.57 | 0.58 | 0.32 |
+| .002 | 100 | 100 | 0.59 | 0.59 | 0.85 |
+| .002 | 100 | 10,000 | 0.03 | 0.04 | 1.70 |
+| .001 | 10 | 1,000 | 0.10 | 0.10 | 6.89 |
+| .001 | 100 | 1,000 | 0.49 | 0.50 | 0.69 |
+| .003 | 100 | 1,000 | 0.03 | 0.02 | 2.15 |
+| .004 | 100 | 1,000 | 0.00 | 0.00 | 3.60 |
+| .004 | 1,000 | 1,000 | 0.50 | 0.50 | 0.36 |
+| .002, 16 parts | 30 | 1,000 | 0.00 | −0.02 | 11.77 |
+| .002, 16 parts | 600 | 1,000 | 0.42 | 0.41 | 0.59 |
+
+**All five held.** The two pasts stand within 1.6% of the walk's places in all fourteen settings (P1). The rest is in
+the table (P2 to P5).
+
+What the run could have shown wrong is that blocks of drawn failures behave as the worked chances say. It could not
+show wrong the choice of the rule, a fifth of a block, which is put in.
+
+## What it says, and what it does not
+
+- **Point and band are one thing**, told apart by ln T over n D₀. Neither is a kind of K.
+
+- **Around 1 it is neither.** Between about a half and 2 the band is part worn in, and it wears by the logarithm of
+the wait: ten times the wait takes about the same bite again.
+
+- **For a thing in the world it is not yet told beforehand.** It would take n, p and the wait for that thing, found
+without looking at whether it keeps its past. That a turbulent flow keeps its rolls because many failures must come
+together is a guess. Nothing was measured.
+
+- **Failures that come in runs count for less.** They were drawn independent of each other. Where one makes the next
+likelier, fewer than n are at work.
+
+- **A ring of cold atoms** was looked at for a case of one count and more or less shaking. Warmer, its current lives a
+shorter time (Kumar and others 2017, arXiv 1608.02894, searched and not read whole), as the reading would have it, but
+its makers say that simple models of heat over a barrier do not fit their rates. It is no support beyond the
+direction.
