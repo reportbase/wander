@@ -8681,6 +8681,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   classical (binary search on a quantile grid, the doubling map's digits, Rényi 1957). In *Reads and Writes*, "Reads are
   synthesized into writes" after "A sweep leaves a bit", D4 widened, a status row and the thesis paragraph; in CLAUDE.md
   a new rule and R896's and R1644's lines revised.
+  Extended 24 Dec 2026 (Tom, of the sentence offered in the chain's fifth update, "Add and record"): the same write bit
+  for bit holds for a value held still; against a moving stream the two ways part, the pivot moved holding deeper, on
+  the first-passage law, with fewer misses in bursts, and the paint moved keeping the address, the pivot moved a record
+  of its moves (RTM runs 1 and 2, `plans/rtm-plan.md`). In *Reads and Writes* §4 "Reads are synthesized into writes" a
+  sentence added, C4.26; CLAUDE.md's R1664 line extended. No new number (R1698).
 - **R1665** (16 Dec 2026; Tom: "So writes are paralax"; then "Yes and update the papers and essays"; refining R1664,
   R1640, R1595): writes are parallax. A write is reads put together from moved pivots, by a shift or by a stretch, one
   write either way. The shift is parallax in the series' own sense (R1595: a shift of the SHV's map by tangent addition
@@ -10613,6 +10618,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1826** (24 Dec 2026; Tom, of the wording offered: "yes, record the ruling and swap nearness for reads"). **The
+  moves need not be said to keep nearness. It is enough that they take reads to reads, any two places having one
+  read between them and any two reads crossing in one place. With no member preferred, nearness then comes out.
+  Moves that keep only the weight are not enough.** Worked out from "yes, work out whether nearness can be left out"
+  (`plans/nearness.md`, `runs/nearness/check.py`). The steps are turns of a and b, of b and c, and of c and a, which
+  could still count one of each member as t of the next; once round multiplies a by t³. Naming a as b, with nothing
+  changed, forces t = 1, and a² + b² + c² is kept (exact, where crossing reads names the ratios). That any
+  continuous plane of reads with such steps is one where crossing names the ratios is a sketch from Salzmann's
+  theorems. Steps that keep the even weight and lose nearness are computed at K = 2. A swap and not a saving.
+  Refines R1824, whose moves kept nearness, R1819 and R1741. This use not searched for. No new number (R1698).
 - **R1825** (24 Dec 2026; Tom, of the wording offered: "yes, record the relation ruling"). **A relation is a and b
   together: how the two stand. "Relation a" and "relation b" name its two members, and neither is a relation by itself.
   Written in numbers a relation is (a, b), and that has a norm and a sign; the ratio b/a has neither.** Of the 118 uses
@@ -13533,6 +13548,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **R1664 extended: the two routes on a moving stream** (24 Dec 2026; Tom, of the sentence offered in the chain's fifth
+  update, "Add and record"): §4 "Reads are synthesized into writes" adds that against a moving stream the pivot moved
+  holds deeper and gives up the address; C4.26; recorded under R1664, no new number.
 - **The chain brought up to date a fifth time** (24 Dec 2026; Tom: "update the chain"; `plans/written-levels.md`): steps
   2 and 6 moved by RTM runs 1 and 2: on a moving stream the two routes part, the moved paint keeping an address that
   flaps at its edges, the moved pivot a record of moves that holds the law's depth; MBY's shortfall the fixed grid's;
@@ -14130,6 +14148,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   alike the steps then keep a² + b² + c² (exact where crossing reads names the ratios; a sketch for any plane of
   reads). Keeping the even weight alone is not enough (computed). A swap and not a saving. A wording is offered, not
   ruled. No new number (R1698).
+- **R1826 recorded** (24 Dec 2026; Tom: "yes, record the ruling and swap nearness for reads"): *Reads and Writes*
+  "The model on one page" (its first and third things, a line in what follows, a row of the table) and §2; C2.21,
+  C2.22; the state page's premises, its item 4b gone; `plans/nearness.md`; CLAUDE.md (and R1824's line),
+  `docs/files.md`, the changes file.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

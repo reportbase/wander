@@ -946,6 +946,17 @@ name. C1.10 is new, C1.8 reworded. No claim changed. No new number (R1698).*
 passage of that name; C2.22 and the state page's item 4b go with it. Nearness comes out where moves take reads to
 reads. A wording is offered and nothing is ruled. No new number (R1698).*
 
+*24 December 2026: R1826 (Tom, of the wording offered: "yes, record the ruling and swap nearness for reads"). On the
+first page the moves take reads to reads in place of keeping nearness, any two places have one read and any two reads
+cross in one place, nearness is in what follows, and the table has one row more. §2 "If some place were preferred" and
+"What a move has to keep", C2.21, C2.22 and the state page with them. No new number (R1698).*
+
+*24 December 2026: R1664 extended (Tom, of the sentence offered in the chain's fifth update, "Add and record"). §4
+"Reads are synthesized into writes" adds that against a moving stream the two ways of synthesis part: the pivot moved
+holds deeper, on the first-passage law, its misses not in bursts, and gives up the address, its write the record of its
+moves (RTM runs 1 and 2). C4.26 added. The state page is unchanged: no premise, limit or item for Tom moved. No new
+number (R1698).*
+
 *24 December 2026: R1820's words carried to Parts II and III (Tom: "yes, reword Parts II and III"). "Share" becomes
 "ratio" where it meant b/a, in eleven paragraphs; the shares left are parts of a whole. In §15, "Three sizes, three paints"
 sizes by the length, the root of Part I's norm, and "A size that is no norm" says that "norm" there has its wider

@@ -38,15 +38,16 @@ evaluate and iterate on it."; 23 December 2026).
 Part I rests on five things put in: three for the read, one for the write and one for size. What each is, and where it
 is argued, is in the sections named.
 
-**Put in for the read.** Three things (R1819, R1824).
+**Put in for the read.** Three things (R1819, R1824, R1826).
 
 1. *A third is possible.* There is relation a and relation b, and every way they stand, without a gap. What lies
-   across from a home is itself a relation space, read as any other is. No read holds a third; one only has to be
-   possible (§2; R1739, R1742, R1817).
+   across from a home is itself a relation space, read as any other is. Any two places have one read between them, and
+   any two reads cross in one place. No read holds a third; one only has to be possible (§2; R1739, R1742, R1817,
+   R1826).
 2. *No member is preferred.* Any of a, b and c can be home and any of the others across, and the reads between them
    are alike. So neither a nor b has a size, and naming a as b changes nothing (§2; R1739, R1761, R1824).
 3. *K places.* A read has a finite number K of places, 2 or more, its own and all alike: a move of the whole relation
-   space, which keeps how near two places are, takes each to the next (§3; R1702).
+   space, which takes reads to reads, takes each to the next (§3; R1702, R1826).
 
 **Said of a pair alone,** the first comes to the same as *mixture*, that a read is every mixture of a and b, with *a
 change of names*, that K steps change nothing but which of the two is called a: a pair that has both leaves room for a
@@ -57,6 +58,8 @@ third (§2, "Which pairs a third could join").
 - *No place is preferred.* The steps of the reads between a, b and c carry any place as near as you like to any other.
   So any place can be home and any place across, and every read is like every other (§2, "If some place were
   preferred"; R1824).
+- *Nearness.* The steps keep how near two places are, though nothing was said of it (§2, "What a move has to keep";
+  R1826).
 - *The ratio.* With no size, all that is left is how b stands to a, s = b/a. Swapping the names turns s into 1/s and
   leaves one place where it was, a = b, the **nexus**. One of a counts as one of b (§2).
 - *Mixture.* Reads crossing name the ratios, and a read is every mixture of its home and what lies across, all a to
@@ -94,6 +97,7 @@ push.
 | **One name preferred** | A thumb of t: the nexus's edge moves to s = t, and swapping the names no longer keeps the law. The exact points are four, six or two, by t² (R1787). | §2, "Its thumb is 1"; §6a; exact | Nothing by itself: what moves a thumb is amounts, the paint's (§5a). |
 | **Some member preferred**, c standing apart from a and b | How c stands to the other two follows any law at all. With the read about c still having its K places, for every K, the pair a, b keeps its Cauchy, the same at every share of c. With no read having them and only the names alike, the pair keeps its nexus as median and nothing else. | §2, "If some place were preferred"; exact | None seen: no read of the pair could tell that c stands apart. |
 | **What lies across not a relation space**, or, for a pair alone, a ring closed by more than a renaming | 1/(1 + αs + s²), α above −2. Each has K like places and its median at the nexus. α = 2 is two buckets, flat on the chord; above 2 is a boost. | §2, "One premise in place of two"; §3, "A renaming in place of the peak"; exact | With three members alike, α is their reach ℓ apart: 2 cos ℓ on a stage bent like a ball, 2 on a flat one, 2 cosh ℓ on one bent like a saddle (§2, "One premise in place of two"). α is also twice how far a and b are the same stuff (§3, "What α is"). Open: what a thing between 0 and 2 would be. Between −2 and 2 it is the positive side of the ratio of two correlated normals, α = −2ρ (classical, from memory), so a paint can have it. |
+| **Moves that keep the weight alone**, and need not take reads to reads | Each read between members still has its K places, the K steps still change only the names, and the even weight can still be kept everywhere. Nearness goes: near places fly apart. | §2, "What a move has to keep"; computed at K = 2 | That any continuous plane of reads with such steps is one where crossing names the ratios is a sketch and not a proof. |
 | **Places not all alike** | Any density the exchange keeps. The nexus is still its median. | §2 (R1686); exact | What sets one, if a thing has it. |
 | **One K only**, no other and no cycle, of a pair alone | The K edges, and nothing between them. A density can agree with the Cauchy at K = 2, 4 and 8 and part from it at 3, 5 and 16. | `runs/one-page/drop.py`; exact | None seen: that a third is possible closes it (§2, "One premise in place of two"), and so does the cycle repeating (§5). |
 | **No last place**, K without end | The relation space itself: no slot, no bit, J = 0. | §3, §4 (R1804, R1707); by definition | None seen. |
@@ -622,19 +626,19 @@ A place can be preferred only where a read is without its K places. If only the 
 apart, and how it stands to the other two follows any law at all. The pair about it keeps its Cauchy, the same at
 every share of c, and does not notice. If no read has them and only the names are alike, the pair keeps its nexus as
 median and nothing else, and its other places move with how much of c there is. This rests on "alike" being said by a
-move, one that keeps mixture or keeps how near two places are, as R1819 does too. K places by the lemniscate's rule on
-all three reads keep neither (computed, not proved). The pieces are classical (the finite families of turns in space);
-this use of them was not searched for (`runs/preferred-place/check.py`).
+move, one that takes reads to reads (R1826, next). K places by the lemniscate's rule on all three reads do not keep
+nearness, so such steps do not take reads to reads (computed, not proved). The pieces are classical (the finite
+families of turns in space); this use of them was not searched for (`runs/preferred-place/check.py`).
 
-*What a move has to keep.* Nearness need not be put in, if a move is said to take reads to reads, any two places
-having one read between them and any two reads crossing in one place. The steps are then turns of a and b, of b and c,
-and of c and a. They could still count one of each member as t of the next, but naming a as b, with nothing changed,
+*What a move has to keep.* A move takes reads to reads, any two places having one read between them and any two reads
+crossing in one place, and nearness need not be put in (R1826). The steps are then turns of a and b, of b and c, and
+of c and a. They could still count one of each member as t of the next, but naming a as b, with nothing changed,
 forces t = 1 (exact). So they keep a² + b² + c², and nearness with it. That is where crossing reads names the ratios;
 that a continuous plane of reads with these steps must be such a plane is a sketch from classical theorems (Salzmann
 1975) and not a proof. Keeping the weight alone is not enough. There are steps, computed at K = 2, that keep the even
 weight everywhere and give each read between members its places, with a, b and c alike, and near places fly apart
-under them. So "alike in weight" is not "alike". A wording is offered and not ruled (`plans/nearness.md`,
-`runs/nearness/check.py`).
+under them. So "alike in weight" is not "alike". This is a swap and not a saving; but reads are the relation space's
+own, and nearness brings in a distance it has not got (`plans/nearness.md`, `runs/nearness/check.py`).
 
 **One function, two uses.** The classical Cauchy is the baseline: every fact and number here agrees with it, and a
 statement that did not would be a fault (R1699). Classical statistics takes the Cauchy as a write, the law of a record:
@@ -1069,8 +1073,11 @@ photon is read and one of two answers is left, and how one comes to be left is n
 slots can leave it, and so can log₂ K reads at K = 2 put together, a bit each: a byte, a write of 256 slots, is one read
 of 256 or a synthesis of eight (R1664, R1821). Two ways of synthesis give the same write bit for bit (BYS run 1): the
 **pivot moved**, each new read laid at the nexus of the half kept so far, as parallax moves a standpoint; and the
-**paint moved**, the handover laying the kept slot over the whole relation space again (§5). The way is named, and
-nothing is said about what does the synthesizing (R1332).
+**paint moved**, the handover laying the kept slot over the whole relation space again (§5). Against a moving stream
+they part. With the same reads and the same count the pivot moved holds deeper, on the first-passage law, and its misses
+do not come in bursts, while the fixed slots of the paint moved are left and entered again at their edges; what the
+pivot moved gives up is the address, its write the record of its moves (`runs/rtm/rtm.py`; on the wind at Jena by a
+tenth of a bit, `rtm2.py`). The way is named, and nothing is said about what does the synthesizing (R1332).
 
 **Three kinds of synthesis.** A write: one slot kept of K, a place among K slots, with no total. Parallax or a carried
 link: a scale, in thumbs. The dual vantage: every read joined into one figure with B = A declared, the whole, π at the

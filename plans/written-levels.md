@@ -292,6 +292,8 @@ fixed slots of the paint moved are left and entered again at their edges; what t
 its write the record of its moves (`runs/rtm/rtm.py`; on the wind at Jena by a tenth of a bit, `rtm2.py`)." That is
 Tom's to rule; until then the paper stands as ruled.
 
+**Added** (24 Dec 2026, Tom: "Add and record"): the sentence is in §4, recorded under R1664, with C4.26.
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous
