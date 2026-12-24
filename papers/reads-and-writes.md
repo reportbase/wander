@@ -1144,8 +1144,19 @@ leaves the band as it is, and that stronger shaking wears it. What the law did n
 back and forth between two counts by themselves, the flow being unsteady of itself (Vincze and others, arXiv
 1309.0321; Rodda and others 2021). In one ring that is where the past tells nothing, between 2 and 3 waves, and not
 where it does, between 3 and 4 (von Larcher and Egbers 2005). It may be a point that stands between two whole counts
-and so has none to rest at; that was thought of after the look and is not tested. Known physics again, and no evidence
-for the stage.
+and so has none to rest at, which was thought of after the look and is tried next. Known physics again, and no
+evidence for the stage.
+
+A point can stand between two counts (`plans/pbc-plan.md`; `runs/pbc/pbc.py`, five predictions written first, all
+held). On parts made by us, with the band's ends half a count apart, the count rests where a whole one stands between
+them, 0.987 of the time in the case run. Move both ends by half a count, so that none does, and it never rests: it
+goes from the one below to the one above and back at nearly every block, and the more must fail together the more
+exactly. So that last sentence of R1812 needs a whole count between the ends. With two counts between them, which both
+hold, the ring goes back and forth as well, but by chance and more seldom the more must fail together. The two are
+told apart by the stays, even as a clock's in the first and spread as much as their mean in the second. Which the
+rings of fluid are, if either, is not known, since none of the papers opened gives it. That steps larger than the gap
+make a thing hunt back and forth is known of controls, and going by chance between two states that hold is Kramers's
+(1940); the reading is not searched. The rule that K moves by one a block is put in.
 
 *If a thing is written in levels* (R1809). If a thing is written in levels, each level's kept values composed into the
 next, three things follow for a cycle, and none needs a comparer outside it. First, a cycle tells whether its last write
@@ -4628,6 +4639,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Klein, F. (1872). *Vergleichende Betrachtungen über neuere geometrische Forschungen.* Erlangen.
 - Kramer, L., Ben-Jacob, E., Brand, H. and Cross, M. C. (1982). Wavelength selection in systems far from equilibrium.
   *Physical Review Letters* 49, 1891. (The abstract only.)
+- Kramers, H. A. (1940). Brownian motion in a field of force and the diffusion model of chemical reactions. *Physica*
+  7, 284–304. (From memory, not opened.)
 - Kronecker, L. (1853). Über die algebraisch auflösbaren Gleichungen. *Monatsberichte der Königlich Preussischen
   Akademie der Wissenschaften zu Berlin*, 365–374. (Not opened; as Weber 1886 reports it, the powers of 2 left
   unproved.)

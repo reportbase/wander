@@ -786,6 +786,10 @@ Heraclitus had nothing said of them, Leibniz's monads have no windows, Wheeler g
 "geometry = order + number" is quoted from Sorkin 2003, not laid on the letter of 1987. Zuse and Fredkin were not opened.
 Claim C15.3 and the state page with it; no claim changed.*
 
+*24 December 2026: PBC (Tom: "yes, test the point between two counts"). §4, "Point and band are one thing", gains a
+passage: with the band's ends close together the count rests only if a whole count stands between them. Claim C4.24;
+no ruling changed.*
+
 *24 December 2026: the two older groups of mathematics references checked (Tom: "yes, check the older mathematics
 references"; `plans/references-check.md`, "The two older groups"). §15, "The fold that ends on a fraction": that
 Minkowski's law has no density is Denjoy's as well as Salem's, the map Daniels's as well as Parry's, and Giampieri and

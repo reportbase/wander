@@ -1,0 +1,3 @@
+K: too coarse, drawn and by the law; too fine, drawn and by the law; how the two go together (0 is not at all); error of a chance 0.00009
+  5: 0.18659 0.18667; 0.15455 0.15459; 0.02607
+  6: 0.15569 0.15556; 0.18551 0.18551; 0.02173
