@@ -15,26 +15,26 @@ is used is in `papers/reads-and-writes-state.md`; the claims, by kind and check,
 | 117–249 | 1. Relation a and relation b | 15 | 35 |
 | 250–619 | 2. The weight on a relation space | 30 | 43 |
 | 620–828 | 3. The read | 17 | 38 |
-| 829–1055 | 4. Things are writes | 23 | 39 |
-| 1056–1589 | 5. The cycle | 42 | 68 |
-| 1590–1697 | 5a. A mechanism | 8 | 16 |
-| 1698–1833 | 6. The two vantages | 12 | 41 |
-| 1834–2173 | 6a. Whole numbers in the same terms | 40 | 30 |
-| 2174–2183 | **Part II. Geometry, a and b completed** | 0 | 5 |
-| 2184–2380 | 7. Two points | 20 | 47 |
-| 2381–2434 | 8. Near and far, and the paint | 7 | 13 |
-| 2435–2528 | 9. Extents and amounts | 9 | 26 |
-| 2529–2712 | 10. In space | 14 | 21 |
-| 2713–2916 | 11. Which numbers belong to whom | 17 | 21 |
-| 2917–2931 | **Part III. a and b in other stuff** | 0 | 5 |
-| 2932–3067 | 12. Directions in data | 8 | 10 |
-| 3068–3241 | 13. Spin, light and a pull | 8 | 29 |
-| 3242–3401 | 14. The engines | 11 | 11 |
-| 3402–3973 | 15. The cycle, measured | 79 | 36 |
-| 3974–4101 | 16. The thesis met | 10 | 31 |
-| 4102–4205 | Closing | 6 | 49 |
-| 4206–4233 | How this paper is kept | 0 | 3 |
-| 4234–4680 | References | 0 | 0 |
+| 829–1073 | 4. Things are writes | 24 | 40 |
+| 1074–1607 | 5. The cycle | 42 | 68 |
+| 1608–1715 | 5a. A mechanism | 8 | 16 |
+| 1716–1851 | 6. The two vantages | 12 | 41 |
+| 1852–2191 | 6a. Whole numbers in the same terms | 40 | 30 |
+| 2192–2201 | **Part II. Geometry, a and b completed** | 0 | 5 |
+| 2202–2398 | 7. Two points | 20 | 47 |
+| 2399–2452 | 8. Near and far, and the paint | 7 | 13 |
+| 2453–2546 | 9. Extents and amounts | 9 | 26 |
+| 2547–2730 | 10. In space | 14 | 21 |
+| 2731–2934 | 11. Which numbers belong to whom | 17 | 21 |
+| 2935–2949 | **Part III. a and b in other stuff** | 0 | 5 |
+| 2950–3085 | 12. Directions in data | 8 | 10 |
+| 3086–3259 | 13. Spin, light and a pull | 8 | 29 |
+| 3260–3419 | 14. The engines | 11 | 11 |
+| 3420–3991 | 15. The cycle, measured | 79 | 36 |
+| 3992–4119 | 16. The thesis met | 10 | 31 |
+| 4120–4223 | Closing | 6 | 49 |
+| 4224–4251 | How this paper is kept | 0 | 3 |
+| 4252–4702 | References | 0 | 0 |
 
 ## Paragraphs
 
@@ -160,351 +160,352 @@ Each bold head, and each italic head under it, with what it cites and, in bracke
   - 1016: Two distortions — `two-toolbars.html` — [C4.12]
   - 1026: J in an aggregate — R1659, R1698, R1795, R1802, R1806 — `runs/which-k/aggregate.py` — [C4.13]
   - 1040: J and the count of facings — R1659, R1698, R1807, R1808 — `runs/facings-write/aggregate.py` — [C4.15]
-- 1052: Things aggregate; how is not known — R1671 — [C4.14]
+  - 1052: If a thing is written in levels — R1671, R1698, R1809 — `runs/cfk/cfk.py`; `runs/cfk/cfk2.py`; `runs/written-levels/leftover.py` — [C4.16]
+- 1070: Things aggregate; how is not known — R1671 — [C4.14]
 
-### 5. The cycle (line 1056)
+### 5. The cycle (line 1074)
 
-- 1062: A bit and its relation space imply each other — R1645 — [C5.1]
-- 1068: One pair, two uses — R1644, R1647, R1707
-- 1074: The read's frame needs no angle — R1646
-- 1081: The ends and infinity — R1648
-- 1087: The handover — R1653 — [C5.2]
-- 1094: The same on both sides of home
-- 1100: One write, two routes: a guarantee
-- 1114: Checked
-- 1119: Only the Cauchy — [C5.3]
-- 1137: The Cauchy as a number system — R1649 — [C5.4]
-- 1143: Checked
-- 1152: The cycle as a system
-- 1156: The join — R1630, R1702, R1704 — [C5.5]
-- 1166: Ring and circle — R1703, R1711, R1731, R1735, R1744 — [C5.6]
-- 1178: The join is the horizon and home at once — R1736 — [C5.7]
-- 1185: A paint on the stage — R1574, R1607 — `two-toolbars.html`
-- 1194: What crosses the join — R1607, R1675, R1798 — `plans/stage-at-a-prime.md`
-- 1203: Two conjectures about the join — R1630, R1700, R1702, R1704, R1714, R1746, R1748, R1749 — [C5.8]
-- 1215: A second share, to hold the crossing — `plans/keeper.md`
-- 1236: What the rings write — R1712, R1746 — `plans/stage-at-a-prime.md`
-- 1248: The tie — R1646, R1706, R1715 — `plans/stage-at-a-prime.md`
-- 1259: What is classical in the ring
-- 1264: Three members close about one — R1737 — [C5.9]
-- 1273: The axis — R1738
-- 1281: The pair — R1739, R1744, R1783
-- 1290: The orientation is carried, never made — R1709, R1736, R1738, R1739, R1758, R1759, R1770, R1782 — `runs/orientation/check.py`; `plans/orientation.md` — [C5.10]
-- 1308: Where it was given — R1738, R1771 — `runs/orientation/given.py`; `plans/orientation.md` — [C5.11]
-- 1327: What the world gives two reads — R1773 — `runs/orientation/shared.py`; `plans/orientation.md` — [C5.12]
-- 1340: The sky word, read by the closure — R1738
-- 1358: With three parties the cycle is still a pair's — R1564 — `plans/pair-three-parties.md`
-- 1385: Three parties have a nexus of their own — R1789, R1791 — `runs/pair-three-parties/half-point.py` — [C5.13]
-- 1402: Composition stops at eight — R1787, R1792 — `runs/pair-three-parties/eight.py` — [C5.14]
-- 1414: At eight the half points prefer a party — R1793 — `runs/pair-three-parties/gap-eight.py` — [C5.15]
-- 1423: Why three — R1794, R1798 — `runs/pair-three-parties/why-three.py` — [C5.16]
-- 1437: How a prime splits at three parties — R1795, R1797 — `runs/pair-three-parties/primes.py` — [C5.17]
-- 1454: The sign no read sees — R240, R1704, R1735, R1798 — `runs/unseen-sign/check.py` — [C5.18]
-- 1473: What the vantage has — R1631, R1642, R1689, R1719, R1766, R1772
-- 1487: From the single vantage — R1686, R1698, R1702, R1703, R1716, R1717, R1719, R1741, R1742, R1761, R1763, R1806 — [C5.19]
-- 1517: The cycle closed, with no ledger — R1607, R1699 — `browse-cycle.html` — [C5.20]
-- 1541: How much a write takes
-- 1557: Where the browse goes is the stream's
-- 1583: One cycle, not a world of cycles — R1620, R1698, R1745 — [C5.21]
+- 1080: A bit and its relation space imply each other — R1645 — [C5.1]
+- 1086: One pair, two uses — R1644, R1647, R1707
+- 1092: The read's frame needs no angle — R1646
+- 1099: The ends and infinity — R1648
+- 1105: The handover — R1653 — [C5.2]
+- 1112: The same on both sides of home
+- 1118: One write, two routes: a guarantee
+- 1132: Checked
+- 1137: Only the Cauchy — [C5.3]
+- 1155: The Cauchy as a number system — R1649 — [C5.4]
+- 1161: Checked
+- 1170: The cycle as a system
+- 1174: The join — R1630, R1702, R1704 — [C5.5]
+- 1184: Ring and circle — R1703, R1711, R1731, R1735, R1744 — [C5.6]
+- 1196: The join is the horizon and home at once — R1736 — [C5.7]
+- 1203: A paint on the stage — R1574, R1607 — `two-toolbars.html`
+- 1212: What crosses the join — R1607, R1675, R1798 — `plans/stage-at-a-prime.md`
+- 1221: Two conjectures about the join — R1630, R1700, R1702, R1704, R1714, R1746, R1748, R1749 — [C5.8]
+- 1233: A second share, to hold the crossing — `plans/keeper.md`
+- 1254: What the rings write — R1712, R1746 — `plans/stage-at-a-prime.md`
+- 1266: The tie — R1646, R1706, R1715 — `plans/stage-at-a-prime.md`
+- 1277: What is classical in the ring
+- 1282: Three members close about one — R1737 — [C5.9]
+- 1291: The axis — R1738
+- 1299: The pair — R1739, R1744, R1783
+- 1308: The orientation is carried, never made — R1709, R1736, R1738, R1739, R1758, R1759, R1770, R1782 — `runs/orientation/check.py`; `plans/orientation.md` — [C5.10]
+- 1326: Where it was given — R1738, R1771 — `runs/orientation/given.py`; `plans/orientation.md` — [C5.11]
+- 1345: What the world gives two reads — R1773 — `runs/orientation/shared.py`; `plans/orientation.md` — [C5.12]
+- 1358: The sky word, read by the closure — R1738
+- 1376: With three parties the cycle is still a pair's — R1564 — `plans/pair-three-parties.md`
+- 1403: Three parties have a nexus of their own — R1789, R1791 — `runs/pair-three-parties/half-point.py` — [C5.13]
+- 1420: Composition stops at eight — R1787, R1792 — `runs/pair-three-parties/eight.py` — [C5.14]
+- 1432: At eight the half points prefer a party — R1793 — `runs/pair-three-parties/gap-eight.py` — [C5.15]
+- 1441: Why three — R1794, R1798 — `runs/pair-three-parties/why-three.py` — [C5.16]
+- 1455: How a prime splits at three parties — R1795, R1797 — `runs/pair-three-parties/primes.py` — [C5.17]
+- 1472: The sign no read sees — R240, R1704, R1735, R1798 — `runs/unseen-sign/check.py` — [C5.18]
+- 1491: What the vantage has — R1631, R1642, R1689, R1719, R1766, R1772
+- 1505: From the single vantage — R1686, R1698, R1702, R1703, R1716, R1717, R1719, R1741, R1742, R1761, R1763, R1806 — [C5.19]
+- 1535: The cycle closed, with no ledger — R1607, R1699 — `browse-cycle.html` — [C5.20]
+- 1559: How much a write takes
+- 1575: Where the browse goes is the stream's
+- 1601: One cycle, not a world of cycles — R1620, R1698, R1745 — [C5.21]
 
-### 5a. A mechanism (line 1590)
+### 5a. A mechanism (line 1608)
 
-- 1596: The nexus is a balance — R1753 — `tipping.html` — [C5a.1]
-- 1604: Where relation space and the world meet — R1765 — [C5a.7]
-- 1618: The balance beam — R1654, R1655
-- 1624: A plank on a log — R1755, R1757 — `runs/read-alone/plank.py`; `plank.html` — [C5a.2]
-- 1640: One mechanism — R1752, R1756 — `runs/read-alone/tube.py`; `plank.html` — [C5a.3]
-- 1654: The thumb is the unit — R1633, R1744, R1757, R1761 — `runs/read-alone/centre-unit.py`; `plans/centre-or-unit.md` — [C5a.4]
-- 1665: What it is for — R1721, R1758, R1759, R1768 — `plank.html` — [C5a.5]
-- 1685: What was found of it — `runs/read-alone/resolver.py`; `plans/mechanism-literature.md`; `plans/resolver-and-thumb.md` — [C5a.6]
+- 1614: The nexus is a balance — R1753 — `tipping.html` — [C5a.1]
+- 1622: Where relation space and the world meet — R1765 — [C5a.7]
+- 1636: The balance beam — R1654, R1655
+- 1642: A plank on a log — R1755, R1757 — `runs/read-alone/plank.py`; `plank.html` — [C5a.2]
+- 1658: One mechanism — R1752, R1756 — `runs/read-alone/tube.py`; `plank.html` — [C5a.3]
+- 1672: The thumb is the unit — R1633, R1744, R1757, R1761 — `runs/read-alone/centre-unit.py`; `plans/centre-or-unit.md` — [C5a.4]
+- 1683: What it is for — R1721, R1758, R1759, R1768 — `plank.html` — [C5a.5]
+- 1703: What was found of it — `runs/read-alone/resolver.py`; `plans/mechanism-literature.md`; `plans/resolver-and-thumb.md` — [C5a.6]
 
-### 6. The two vantages (line 1698)
+### 6. The two vantages (line 1716)
 
-- 1704: Sizes or none — R1578, R1580, R1600, R1613, R1633, R1642, R1674, R1681, R1694, R1743, R1761, R1766 — [C6.1]
-- 1724: K and N relation spaces — R215, R1613, R1633, R1658, R1666, R1728, R1764, R1766, R1768, R1769, R1806 — `plans/kn-search.md` — [C6.2]
-- 1750: Declared and named — R1709, R1773, R1784, R1786 — `runs/eight/check.py`; `plans/eight.md` — [C6.3]
-- 1766: What the dual vantage reconciles, and what it costs — R1625, R1634, R1636, R1641
-- 1774: Where each is the route — R1627
-  - 1781: After a jump — R1699, R1700
-  - 1789: On the sky
-  - 1793: The dual vantage's
-- 1797: The median is the read's, the mean the dual vantage's — R1580, R1605 — [C6.4]
-- 1801: The two are different, and need not agree — R1615, R1651, R1652, R1710 — [C6.5]
-- 1813: One look, and once round — R1607, R1667, R1711, R1731 — [C6.6]
-- 1826: Swap what is pointed at — R1728, R1730
+- 1722: Sizes or none — R1578, R1580, R1600, R1613, R1633, R1642, R1674, R1681, R1694, R1743, R1761, R1766 — [C6.1]
+- 1742: K and N relation spaces — R215, R1613, R1633, R1658, R1666, R1728, R1764, R1766, R1768, R1769, R1806 — `plans/kn-search.md` — [C6.2]
+- 1768: Declared and named — R1709, R1773, R1784, R1786 — `runs/eight/check.py`; `plans/eight.md` — [C6.3]
+- 1784: What the dual vantage reconciles, and what it costs — R1625, R1634, R1636, R1641
+- 1792: Where each is the route — R1627
+  - 1799: After a jump — R1699, R1700
+  - 1807: On the sky
+  - 1811: The dual vantage's
+- 1815: The median is the read's, the mean the dual vantage's — R1580, R1605 — [C6.4]
+- 1819: The two are different, and need not agree — R1615, R1651, R1652, R1710 — [C6.5]
+- 1831: One look, and once round — R1607, R1667, R1711, R1731 — [C6.6]
+- 1844: Swap what is pointed at — R1728, R1730
 
-### 6a. Whole numbers in the same terms (line 1834)
+### 6a. Whole numbers in the same terms (line 1852)
 
-- 1842: What the composition forces of K — R1796 — `plans/calibrated-capacity.md` — [C6a.1]
-- 1866: Five classical results in these terms — `plans/calibrated-capacity.md` — [C6a.2]
-  - 1869: Fractions factor one way under relating — R1785
-  - 1877: Euler's product for φ is the price list of passes
-  - 1881: Fermat's little theorem is how soon an edge comes back
-  - 1886: Archimedes' polygons are the calibration
-  - 1890: The total knows the primes
-- 1894: Five more, the same way — `plans/calibrated-capacity.md`
-  - 1897: Quadratic reciprocity is two throttles on each other's edges
-  - 1905: In three parties a direction and a turn part — R1791
-  - 1911: Farey neighbours are a unit share apart
-  - 1918: The total can be counted
-  - 1922: The lemniscate reaches its end and has no fractions
-- 1926: The same density at a prime
-  - 1931: Where −1 is not a square
-  - 1935: Where it is
-  - 1940: Every share is an edge
-  - 1944: The total over the primes
-  - 1948: What is painted at a prime — R1699
-  - 1952: A prime is a K — R1697, R1700
-  - 1958: None of this needs numbers
-  - 1961: A browse of K
-  - 1964: Packaging adds and the cycle multiplies — R1780, R1795 — `runs/prime-share/packaging.py` — [C6a.3]
-  - 1979: A prime needs no number either — R1715
-  - 1984: What a capacity costs, at the primes
-  - 1990: What it stands on — R1692 — `plans/stage-at-a-prime.md`
-- 1994: Why the prime shares are as they are — R1775, R1779, R1781, R1782, R1785, R1787, R1789, R1790, R1799, R1800
-  - 2000: A prime share is one relation — R1775 — [C6a.4]
-  - 2010: Why 3, 7, 11 have no share — R1770, R1776 — [C6a.5]
-  - 2026: Why the quarter turn is the horizon — R1777 — [C6a.6]
-  - 2039: Why the nexus is the eighth turn — R1778 — [C6a.7]
-  - 2052: Why 2 comes from the nexus — R1781 — [C6a.8]
-  - 2064: Why the orientation has nothing to hold at 2 — R1782 — [C6a.9]
-  - 2075: Why 2 is a square at 8k ± 1 — R1779 — [C6a.10]
-  - 2087: Why 3 is not counted the way 2 is — R1789, R1791 — [C6a.11]
-  - 2101: Why there are four exact points — R1785 — [C6a.12]
-  - 2112: Which thumbs give exact points — R1787 — [C6a.13]
-  - 2123: What a relation space needs to count each prime — R1790, R1799 — [C6a.14]
-  - 2139: Past the quadratic — R1776, R1787, R1792, R1799 — `runs/prime-share/beyond.py` — [C6a.15]
-  - 2157: What the primes changed — R1652, R1698, R1775, R1789, R1790, R1791, R1793, R1794, R1795, R1796, R1797, R1798, R1799, R1800 — `runs/prime-guidepost/reproduce.sh`; `runs/prime-share/`; `plans/prime-guidepost.md`; `plans/prime-share.md` — [C6a.16]
+- 1860: What the composition forces of K — R1796 — `plans/calibrated-capacity.md` — [C6a.1]
+- 1884: Five classical results in these terms — `plans/calibrated-capacity.md` — [C6a.2]
+  - 1887: Fractions factor one way under relating — R1785
+  - 1895: Euler's product for φ is the price list of passes
+  - 1899: Fermat's little theorem is how soon an edge comes back
+  - 1904: Archimedes' polygons are the calibration
+  - 1908: The total knows the primes
+- 1912: Five more, the same way — `plans/calibrated-capacity.md`
+  - 1915: Quadratic reciprocity is two throttles on each other's edges
+  - 1923: In three parties a direction and a turn part — R1791
+  - 1929: Farey neighbours are a unit share apart
+  - 1936: The total can be counted
+  - 1940: The lemniscate reaches its end and has no fractions
+- 1944: The same density at a prime
+  - 1949: Where −1 is not a square
+  - 1953: Where it is
+  - 1958: Every share is an edge
+  - 1962: The total over the primes
+  - 1966: What is painted at a prime — R1699
+  - 1970: A prime is a K — R1697, R1700
+  - 1976: None of this needs numbers
+  - 1979: A browse of K
+  - 1982: Packaging adds and the cycle multiplies — R1780, R1795 — `runs/prime-share/packaging.py` — [C6a.3]
+  - 1997: A prime needs no number either — R1715
+  - 2002: What a capacity costs, at the primes
+  - 2008: What it stands on — R1692 — `plans/stage-at-a-prime.md`
+- 2012: Why the prime shares are as they are — R1775, R1779, R1781, R1782, R1785, R1787, R1789, R1790, R1799, R1800
+  - 2018: A prime share is one relation — R1775 — [C6a.4]
+  - 2028: Why 3, 7, 11 have no share — R1770, R1776 — [C6a.5]
+  - 2044: Why the quarter turn is the horizon — R1777 — [C6a.6]
+  - 2057: Why the nexus is the eighth turn — R1778 — [C6a.7]
+  - 2070: Why 2 comes from the nexus — R1781 — [C6a.8]
+  - 2082: Why the orientation has nothing to hold at 2 — R1782 — [C6a.9]
+  - 2093: Why 2 is a square at 8k ± 1 — R1779 — [C6a.10]
+  - 2105: Why 3 is not counted the way 2 is — R1789, R1791 — [C6a.11]
+  - 2119: Why there are four exact points — R1785 — [C6a.12]
+  - 2130: Which thumbs give exact points — R1787 — [C6a.13]
+  - 2141: What a relation space needs to count each prime — R1790, R1799 — [C6a.14]
+  - 2157: Past the quadratic — R1776, R1787, R1792, R1799 — `runs/prime-share/beyond.py` — [C6a.15]
+  - 2175: What the primes changed — R1652, R1698, R1775, R1789, R1790, R1791, R1793, R1794, R1795, R1796, R1797, R1798, R1799, R1800 — `runs/prime-guidepost/reproduce.sh`; `runs/prime-share/`; `plans/prime-guidepost.md`; `plans/prime-share.md` — [C6a.16]
 
-### Part II. Geometry, a and b completed (line 2174)
-
-
-### 7. Two points (line 2184)
-
-- 2190: Take any point; from it pick another — R1156, R1157, R1286, R1590, R1631, R1701, R1703 — [C7.1]
-- 2196: The thumb — R1154, R1633, R1639, R1701, R1703, R1713, R1746, R1761 — [C7.2]
-- 2205: The orientation gives home — R1624, R1733, R1744, R1770, R1771, R1772 — [C7.3]
-- 2212: a and b as directions — R1159, R1170, R1617, R1618, R1766 — [C7.4]
-- 2220: One derivation — R1110
-- 2225: The turn, and the premise it carries — R263, R547, R1540, R1541, R1546, R1686, R1741, R1742, R1766 — [C7.5]
-- 2238: The weight per unit of slope — R1163, R1170 — [C7.6]
-- 2246: The exchange, the corner, the horizon — [C7.7]
-- 2252: The total and the one constant — R1389, R1591, R1592, R1633, R1639 — [C7.8]
-- 2259: Turns compose — [C7.9]
-- 2265: Two rotations — R243, R1595 — [C7.10]
-- 2273: Trigonometry is the dual vantage's — R1577, R1579, R1614 — [C7.11]
-- 2292: The Cauchy family, by what is held — R1761 — [C7.12]
-- 2308: The routes to a Cauchy — [C7.13]
-- 2319: What the density is counted per
-- 2330: Gradients — R1597 — [C7.14]
-- 2337: Calculus — R1113, R1593
-- 2342: The plane — R1421 — `euler.html` — [C7.15]
-- 2357: π with direction, e with distance — [C7.16]
-- 2364: Read geometry and write geometry — R1636 — [C7.17]
-
-### 8. Near and far, and the paint (line 2381)
-
-- 2386: Near and far — R500, R701, R703, R1107, R1116, R1117 — [C8.1]
-- 2398: The crosshairs — `crosshairs.html` — [C8.2]
-- 2404: A is a zoom — R1628, R1661, R1702 — [C8.3]
-- 2412: Something to read in every doubling — R1289 — [C8.4]
-- 2418: Density and paint — R1560 — [C8.5]
-- 2426: The lighthouse and Mercator — R1614
-- 2430: A moving sky — R827 — [C8.6]
-
-### 9. Extents and amounts (line 2435)
-
-- 2441: The room, without a ruler — R896, R1038 — [C9.1]
-- 2448: Parallax: the pivot moved — R1048, R1426, R1595 — [C9.2]
-- 2458: Extents by degrees — `slide-rule.html` — [C9.3]
-- 2463: A chain of pivots — R1107, R1168, R1328, R1387, R1390, R1398, R1484, R1703, R1745 — [C9.4]
-- 2476: Checked
-- 2481: Irregular shapes are the split's worked example — R1331, R1427, R1428, R1431, R1458, R1520, R1610 — [C9.5]
-- 2489: The zero: a unit carried in — R230, R231, R1613, R1768 — [C9.6]
-- 2496: Similarity, from one standpoint and from none — [C9.7]
-- 2510: A worked example: the mountain and the thumb — R1592 — `runs/two/two_thumbs.py`; `approach.html` — [C9.8]
-
-### 10. In space (line 2529)
-
-- 2534: Three parties — R220, R221 — [C10.1]
-- 2543: The axis, and how three close — R1737, R1738, R1739 — [C10.2]
-- 2553: Two thumbs crossed — R1633, R1766 — [C10.3]
-- 2560: The wedge is the dual vantage's; one vantage has the hemisphere's density
-  - 2564: How this stands to §2 — R1624, R1764, R1772 — `runs/space-read/check.py` — [C10.4]
-  - 2578: One K, and a ring of reads — R1780 — `runs/sharing-k/check.py`; `plans/sharing-k.md` — [C10.5]
-  - 2596: What sets the place across — R1771, R1783 — `runs/place-across/check.py`; `plans/place-across.md`; `heat-cube.html`; `sky-city.html` — [C10.6]
-- 2617: The sphere without B, and the cone of one vantage — [C10.7]
-- 2626: One pick, three surfaces, and where π enters — `thumb-sphere.html` — [C10.8]
-- 2641: A sphere needs a mechanism; the Cauchy does not — R1516, R1517, R1521, R1522, R1637 — [C10.9]
-- 2655: Turns of space by their half-slopes — R1486 — [C10.10]
-- 2662: Three loops — [C10.11]
-- 2677: Gauss–Bonnet, from no standpoint and from one — [C10.12]
-- 2693: The relation creates the curve — R1690, R1692 — [C10.13]
-
-### 11. Which numbers belong to whom (line 2713)
-
-- 2718: Rates, not angles — R1043 — [C11.1]
-- 2723: Tangent addition is the read's; tan and arctan the dual vantage's — R1584
-- 2728: Run as code — `sky-city.html`; `thumbs-walk.html` — [C11.2]
-- 2739: What no record tells — R1635, R1675, R1705, R1708, R1709, R1764, R1771, R1783, R1784, R1807 — `runs/untold/check.py`; `plans/untold.md` — [C11.3]
-- 2760: What no record tells about time — R1709, R1786, R1788 — `runs/untold-time/check.py`; `plans/untold-time.md` — [C11.4]
-- 2780: What makes acts even — `plans/even-acts.md` — [C11.5]
-  - 2783: A thing comes back — R1746, R1748
-  - 2792: Many meetings are counted
-  - 2797: Order alone tells which — R1788 — `runs/even-acts/check.py`
-- 2808: The Tangent Bridge: proved from no standpoint, run from one — `dial-bridge.html` — [C11.6]
-- 2836: What the read alone holds: what is rational in its slopes — R1772 — [C11.7]
-- 2847: One length counted makes the rationals; two lengths make square roots; a limit makes the transcendentals — [C11.8]
-- 2860: Euler's formula as a count of reads — [C11.9]
-- 2866: The Cauchy's constant, from the same turn — [C11.10]
-- 2877: Pythagoras, from no standpoint and from one — [C11.11]
-- 2886: Four identities, one exchange — R1633, R1639 — [C11.12]
-- 2892: What the one pole carried, and the rest of the count — R1105, R1114 — [C11.13]
-
-### Part III. a and b in other stuff (line 2917)
+### Part II. Geometry, a and b completed (line 2192)
 
 
-### 12. Directions in data (line 2932)
+### 7. Two points (line 2202)
 
-- 2934: What these runs test — R1695 — `plans/stage-audit.md` — [C12.1]
-- 2942: A direction from two parts carries the turn's weight — R1692, R1695 — [C12.2]
-- 2957: The turn goes with isotropy, not normality — [C12.3]
-- 2966: a and b in an oscillation and in the pole — R1687, R1693 — [C12.4]
-- 2989: Buckets, and one turn seen twice — R1692, R1693 — [C12.5]
-- 3009: The same law in other roles — [C12.6]
-- 3028: The Cauchy is repeatedly misread as a law of amounts — [C12.7]
-- 3048: Find the z: a sort of plays — R719, R923, R924, R929, R1233, R1243, R1692, R1695 — [C12.8]
+- 2208: Take any point; from it pick another — R1156, R1157, R1286, R1590, R1631, R1701, R1703 — [C7.1]
+- 2214: The thumb — R1154, R1633, R1639, R1701, R1703, R1713, R1746, R1761 — [C7.2]
+- 2223: The orientation gives home — R1624, R1733, R1744, R1770, R1771, R1772 — [C7.3]
+- 2230: a and b as directions — R1159, R1170, R1617, R1618, R1766 — [C7.4]
+- 2238: One derivation — R1110
+- 2243: The turn, and the premise it carries — R263, R547, R1540, R1541, R1546, R1686, R1741, R1742, R1766 — [C7.5]
+- 2256: The weight per unit of slope — R1163, R1170 — [C7.6]
+- 2264: The exchange, the corner, the horizon — [C7.7]
+- 2270: The total and the one constant — R1389, R1591, R1592, R1633, R1639 — [C7.8]
+- 2277: Turns compose — [C7.9]
+- 2283: Two rotations — R243, R1595 — [C7.10]
+- 2291: Trigonometry is the dual vantage's — R1577, R1579, R1614 — [C7.11]
+- 2310: The Cauchy family, by what is held — R1761 — [C7.12]
+- 2326: The routes to a Cauchy — [C7.13]
+- 2337: What the density is counted per
+- 2348: Gradients — R1597 — [C7.14]
+- 2355: Calculus — R1113, R1593
+- 2360: The plane — R1421 — `euler.html` — [C7.15]
+- 2375: π with direction, e with distance — [C7.16]
+- 2382: Read geometry and write geometry — R1636 — [C7.17]
 
-### 13. Spin, light and a pull (line 3068)
+### 8. Near and far, and the paint (line 2399)
 
-- 3075: Light: the inverse square as density and paint — R1343, R1344, R1345, R1632, R1689 — [C13.1]
-- 3098: Spin: the stage and the play — R1557, R1558, R1564, R1626, R1643, R1746 — [C13.2]
-- 3119: Spin in data — [C13.3]
-- 3137: A pull — R1173, R1184, R1229, R1234, R1240, R1343, R1485, R1576, R1632, R1651, R1772, R1774 — [C13.4, C13.5, C13.6]
-  - 3194: Two vantages, checked — R1766 — [C13.7]
-- 3199: When faces cancel — R1624, R1671, R1679 — [C13.8]
-- 3218: What a pull does — R1698, R1749 — `runs/pull/check.py`; `plans/pull.md` — [C13.9]
-- 3235: Neighbouring cases — [C13.10]
+- 2404: Near and far — R500, R701, R703, R1107, R1116, R1117 — [C8.1]
+- 2416: The crosshairs — `crosshairs.html` — [C8.2]
+- 2422: A is a zoom — R1628, R1661, R1702 — [C8.3]
+- 2430: Something to read in every doubling — R1289 — [C8.4]
+- 2436: Density and paint — R1560 — [C8.5]
+- 2444: The lighthouse and Mercator — R1614
+- 2448: A moving sky — R827 — [C8.6]
 
-### 14. The engines (line 3242)
+### 9. Extents and amounts (line 2453)
 
-- 3247: The pool engine is the single vantage in code — R1325, R1326, R1421, R1604 — [C14.1]
-- 3264: Inside the contact — R1692, R1715, R1748 — `runs/kick/check.py` — [C14.2]
-- 3283: What the other ball holds — R1698 — `plans/kick-keeper.md` — [C14.3]
-- 3306: The cut shot on the chord — R1604, R1689, R1698 — `k-capacity.html`; `k-chord.html`; `relation-space.html` — [C14.4]
-- 3321: Audited — [C14.5]
-- 3330: On slopes, and the bridge across its aims — [C14.6]
-- 3342: One top — R1449 — [C14.7]
-- 3357: Two engines, one push — `ttc.html` — [C14.8]
-- 3363: A flight, many writes — [C14.9]
-- 3374: The swarm engine — `runs/vsk/engine-check.mjs` — [C14.10]
-- 3383: Laws and memory — R1332 — [C14.11]
+- 2459: The room, without a ruler — R896, R1038 — [C9.1]
+- 2466: Parallax: the pivot moved — R1048, R1426, R1595 — [C9.2]
+- 2476: Extents by degrees — `slide-rule.html` — [C9.3]
+- 2481: A chain of pivots — R1107, R1168, R1328, R1387, R1390, R1398, R1484, R1703, R1745 — [C9.4]
+- 2494: Checked
+- 2499: Irregular shapes are the split's worked example — R1331, R1427, R1428, R1431, R1458, R1520, R1610 — [C9.5]
+- 2507: The zero: a unit carried in — R230, R231, R1613, R1768 — [C9.6]
+- 2514: Similarity, from one standpoint and from none — [C9.7]
+- 2528: A worked example: the mountain and the thumb — R1592 — `runs/two/two_thumbs.py`; `approach.html` — [C9.8]
 
-### 15. The cycle, measured (line 3402)
+### 10. In space (line 2547)
 
-- 3417: The world-of-cycles hypothesis — R807, R1239, R1319, R1320, R1435, R1745 — [C15.1]
-- 3424: The tick's bound — R1503, R1506 — [C15.2]
-- 3433: The hypothesis's neighbours — R1229, R1679 — [C15.3]
-- 3440: The tick on a write that keeps — R1664 — [C15.4]
-- 3447: The smallest cases,
-- 3453: A decay — R1695
-- 3459: Three regimes
-- 3468: The least tick for a bit
-- 3471: An ion that kept its contrast — [C15.5]
-- 3476: The tick turned by hand
-- 3484: What follows — R1435, R1598
-- 3490: When a write lands, and how much of one — R1319, R1558, R1693 — [C15.6]
-- 3503: The arithmetic
-- 3509: A photon's kick
-- 3516: Atoms scattering photons
-- 3524: Molecules in a gas
-- 3528: What was killed
-- 3536: In part, or now and then — R1618, R1750 — `runs/record-in-part/check.py` — [C15.7]
-- 3549: What follows — R1598, R1746
-- 3557: One write by many reads — [C15.8]
-- 3565: The arithmetic — R1665
-- 3573: What a read holds
-- 3578: The field measured
-- 3586: What the write cost
-- 3591: The route not taken
-- 3594: What is known — R1598
-- 3598: What a later read sorts — [C15.9]
-- 3608: The arithmetic
-- 3614: What one read tells and gives back
-- 3619: A mixed third party, and a fourth
-- 3625: One photon and its polarization
-- 3634: A third party read far away
-- 3637: What was killed
-- 3643: What is known — R1598
-- 3648: What follows — R1746
-- 3652: The handover's route, measured — [C15.10]
-- 3662: Both ways in one scheme
-- 3671: The chance of a slot — R1697
-- 3678: Median and mean
-- 3687: What the record holds
-- 3690: The deviations measured — R1668
-- 3700: What is known — R1598
-- 3707: The kept slot off an edge, measured — [C15.11]
-- 3715: The smallest case
-- 3722: The shares
-- 3727: The pivot set wrong
-- 3732: The outputs measured — R1668
-- 3739: What the figure does not show
-- 3747: What is known — R1598
-- 3753: One bit a pass — [C15.12]
-- 3762: Where letting go costs — R1607, R1620, R1713 — [C15.13]
-- 3770: The most a pass can yield — [C15.14]
-- 3776: A turn kept through the cycle — [C15.15]
-- 3785: Memory in the gear
-- 3789: No call in the read — R1697
-- 3797: A step at random, a zoom, a period — R1449, R1635
-- 3805: The same write, against a mean carried — R1605 — [C15.16]
-- 3809: The lean read from how a reading is taken — [C15.17]
-- 3817: A shift and a stretch, one write — R1665, R1670 — [C15.18]
-- 3823: Streams joined and streams at length
-- 3831: A catalogue matched, and a word weighed — [C15.19]
-- 3837: Clusters, read as pairs — [C15.20]
-- 3846: One bit an event — [C15.21]
-- 3851: Air showers — [C15.22]
-- 3855: The beam, measured — R1654, R1699, R1700, R1755 — [C15.23]
-- 3870: The two laws as Haar measures — [C15.24]
-- 3886: The cutoff paints, the Cauchy culls — R1687, R1692, R1693 — [C15.25]
-- 3895: Three sizes, three paints
-- 3901: A size that is no norm
-- 3908: What the size does not touch — R1618
-- 3914: Triples
-- 3924: The fold that ends on a fraction — [C15.26]
-- 3933: On fractions
-- 3940: What it keeps
-- 3949: What its record costs
-- 3952: One family of folds
-- 3959: Two folds, two jobs — R1607
-- 3964: Against the map — R1630, R1687
-- 3970: What is known — R1686
+- 2552: Three parties — R220, R221 — [C10.1]
+- 2561: The axis, and how three close — R1737, R1738, R1739 — [C10.2]
+- 2571: Two thumbs crossed — R1633, R1766 — [C10.3]
+- 2578: The wedge is the dual vantage's; one vantage has the hemisphere's density
+  - 2582: How this stands to §2 — R1624, R1764, R1772 — `runs/space-read/check.py` — [C10.4]
+  - 2596: One K, and a ring of reads — R1780 — `runs/sharing-k/check.py`; `plans/sharing-k.md` — [C10.5]
+  - 2614: What sets the place across — R1771, R1783 — `runs/place-across/check.py`; `plans/place-across.md`; `heat-cube.html`; `sky-city.html` — [C10.6]
+- 2635: The sphere without B, and the cone of one vantage — [C10.7]
+- 2644: One pick, three surfaces, and where π enters — `thumb-sphere.html` — [C10.8]
+- 2659: A sphere needs a mechanism; the Cauchy does not — R1516, R1517, R1521, R1522, R1637 — [C10.9]
+- 2673: Turns of space by their half-slopes — R1486 — [C10.10]
+- 2680: Three loops — [C10.11]
+- 2695: Gauss–Bonnet, from no standpoint and from one — [C10.12]
+- 2711: The relation creates the curve — R1690, R1692 — [C10.13]
 
-### 16. The thesis met (line 3974)
+### 11. Which numbers belong to whom (line 2731)
 
-- 3979: What counts — R1598, R1599, R1600, R1602, R1615, R1642, R1651, R1652, R1694, R1710, R1769 — [C16.1]
-- 3996: The π-free core, exact — [C16.2, C16.3]
-- 4016: The seams, by kind — R1606, R1612 — [C16.4]
-  - 4023: Questions — R1597, R1608, R1609
-  - 4027: Readings — R1658, R1666
-- 4032: The dual vantage's flaws — R1625, R1626, R1640, R1641, R1766 — [C16.5]
-- 4042: Where the read wins, measured, and only there — `plans/stock-take-2-dec-2026.md`; `plans/stock-take-dec-2026.md` — [C16.6]
-- 4067: What stays a reading — R1607, R1608, R1659, R1695, R1802 — [C16.7]
-- 4076: How much the reproductions persuade — R918 — [C16.8]
-- 4083: The cycle's own claims — R1698, R1788, R1802, R1805 — `plans/stock-take-3-dec-2026.md` — [C16.9]
+- 2736: Rates, not angles — R1043 — [C11.1]
+- 2741: Tangent addition is the read's; tan and arctan the dual vantage's — R1584
+- 2746: Run as code — `sky-city.html`; `thumbs-walk.html` — [C11.2]
+- 2757: What no record tells — R1635, R1675, R1705, R1708, R1709, R1764, R1771, R1783, R1784, R1807 — `runs/untold/check.py`; `plans/untold.md` — [C11.3]
+- 2778: What no record tells about time — R1709, R1786, R1788 — `runs/untold-time/check.py`; `plans/untold-time.md` — [C11.4]
+- 2798: What makes acts even — `plans/even-acts.md` — [C11.5]
+  - 2801: A thing comes back — R1746, R1748
+  - 2810: Many meetings are counted
+  - 2815: Order alone tells which — R1788 — `runs/even-acts/check.py`
+- 2826: The Tangent Bridge: proved from no standpoint, run from one — `dial-bridge.html` — [C11.6]
+- 2854: What the read alone holds: what is rational in its slopes — R1772 — [C11.7]
+- 2865: One length counted makes the rationals; two lengths make square roots; a limit makes the transcendentals — [C11.8]
+- 2878: Euler's formula as a count of reads — [C11.9]
+- 2884: The Cauchy's constant, from the same turn — [C11.10]
+- 2895: Pythagoras, from no standpoint and from one — [C11.11]
+- 2904: Four identities, one exchange — R1633, R1639 — [C11.12]
+- 2910: What the one pole carried, and the rest of the count — R1105, R1114 — [C11.13]
 
-### Closing (line 4102)
+### Part III. a and b in other stuff (line 2935)
 
-- 4104: Classical, and ours — R1530, R1650
-- 4108: What is ours — R1658, R1666, R1682, R1698, R1699, R1704, R1711, R1716, R1717, R1719, R1732, R1741, R1742, R1756, R1758, R1761, R1764, R1765, R1769, R1806
-- 4128: One prediction, and small results
-- 4138: Searched for
-- 4144: Open questions — R792, R824, R825, R826, R827, R1243, R1244, R1659, R1664, R1671, R1698, R1704, R1706, R1713, R1714, R1732, R1739, R1741, R1742, R1744, R1746, R1748, R1749, R1750, R1763, R1764, R1770, R1771, R1773, R1783, R1788, R1802, R1805
-- 4197: Code and data — `runs/xxx/`; `plans/rw-relation-space-outline.md`; `plans/xxx-plan.md`; `approach.html`; `byte-synthesis.html`; `crosshairs.html`; `dial-bridge.html`; `euler.html`; `heat-cube.html`; `read.html`; `ring.html`; `sky-city.html`; `slide-rule.html`; `thumb-sphere.html`; `ttc.html`
 
-### How this paper is kept (line 4206)
+### 12. Directions in data (line 2950)
+
+- 2952: What these runs test — R1695 — `plans/stage-audit.md` — [C12.1]
+- 2960: A direction from two parts carries the turn's weight — R1692, R1695 — [C12.2]
+- 2975: The turn goes with isotropy, not normality — [C12.3]
+- 2984: a and b in an oscillation and in the pole — R1687, R1693 — [C12.4]
+- 3007: Buckets, and one turn seen twice — R1692, R1693 — [C12.5]
+- 3027: The same law in other roles — [C12.6]
+- 3046: The Cauchy is repeatedly misread as a law of amounts — [C12.7]
+- 3066: Find the z: a sort of plays — R719, R923, R924, R929, R1233, R1243, R1692, R1695 — [C12.8]
+
+### 13. Spin, light and a pull (line 3086)
+
+- 3093: Light: the inverse square as density and paint — R1343, R1344, R1345, R1632, R1689 — [C13.1]
+- 3116: Spin: the stage and the play — R1557, R1558, R1564, R1626, R1643, R1746 — [C13.2]
+- 3137: Spin in data — [C13.3]
+- 3155: A pull — R1173, R1184, R1229, R1234, R1240, R1343, R1485, R1576, R1632, R1651, R1772, R1774 — [C13.4, C13.5, C13.6]
+  - 3212: Two vantages, checked — R1766 — [C13.7]
+- 3217: When faces cancel — R1624, R1671, R1679 — [C13.8]
+- 3236: What a pull does — R1698, R1749 — `runs/pull/check.py`; `plans/pull.md` — [C13.9]
+- 3253: Neighbouring cases — [C13.10]
+
+### 14. The engines (line 3260)
+
+- 3265: The pool engine is the single vantage in code — R1325, R1326, R1421, R1604 — [C14.1]
+- 3282: Inside the contact — R1692, R1715, R1748 — `runs/kick/check.py` — [C14.2]
+- 3301: What the other ball holds — R1698 — `plans/kick-keeper.md` — [C14.3]
+- 3324: The cut shot on the chord — R1604, R1689, R1698 — `k-capacity.html`; `k-chord.html`; `relation-space.html` — [C14.4]
+- 3339: Audited — [C14.5]
+- 3348: On slopes, and the bridge across its aims — [C14.6]
+- 3360: One top — R1449 — [C14.7]
+- 3375: Two engines, one push — `ttc.html` — [C14.8]
+- 3381: A flight, many writes — [C14.9]
+- 3392: The swarm engine — `runs/vsk/engine-check.mjs` — [C14.10]
+- 3401: Laws and memory — R1332 — [C14.11]
+
+### 15. The cycle, measured (line 3420)
+
+- 3435: The world-of-cycles hypothesis — R807, R1239, R1319, R1320, R1435, R1745 — [C15.1]
+- 3442: The tick's bound — R1503, R1506 — [C15.2]
+- 3451: The hypothesis's neighbours — R1229, R1679 — [C15.3]
+- 3458: The tick on a write that keeps — R1664 — [C15.4]
+- 3465: The smallest cases,
+- 3471: A decay — R1695
+- 3477: Three regimes
+- 3486: The least tick for a bit
+- 3489: An ion that kept its contrast — [C15.5]
+- 3494: The tick turned by hand
+- 3502: What follows — R1435, R1598
+- 3508: When a write lands, and how much of one — R1319, R1558, R1693 — [C15.6]
+- 3521: The arithmetic
+- 3527: A photon's kick
+- 3534: Atoms scattering photons
+- 3542: Molecules in a gas
+- 3546: What was killed
+- 3554: In part, or now and then — R1618, R1750 — `runs/record-in-part/check.py` — [C15.7]
+- 3567: What follows — R1598, R1746
+- 3575: One write by many reads — [C15.8]
+- 3583: The arithmetic — R1665
+- 3591: What a read holds
+- 3596: The field measured
+- 3604: What the write cost
+- 3609: The route not taken
+- 3612: What is known — R1598
+- 3616: What a later read sorts — [C15.9]
+- 3626: The arithmetic
+- 3632: What one read tells and gives back
+- 3637: A mixed third party, and a fourth
+- 3643: One photon and its polarization
+- 3652: A third party read far away
+- 3655: What was killed
+- 3661: What is known — R1598
+- 3666: What follows — R1746
+- 3670: The handover's route, measured — [C15.10]
+- 3680: Both ways in one scheme
+- 3689: The chance of a slot — R1697
+- 3696: Median and mean
+- 3705: What the record holds
+- 3708: The deviations measured — R1668
+- 3718: What is known — R1598
+- 3725: The kept slot off an edge, measured — [C15.11]
+- 3733: The smallest case
+- 3740: The shares
+- 3745: The pivot set wrong
+- 3750: The outputs measured — R1668
+- 3757: What the figure does not show
+- 3765: What is known — R1598
+- 3771: One bit a pass — [C15.12]
+- 3780: Where letting go costs — R1607, R1620, R1713 — [C15.13]
+- 3788: The most a pass can yield — [C15.14]
+- 3794: A turn kept through the cycle — [C15.15]
+- 3803: Memory in the gear
+- 3807: No call in the read — R1697
+- 3815: A step at random, a zoom, a period — R1449, R1635
+- 3823: The same write, against a mean carried — R1605 — [C15.16]
+- 3827: The lean read from how a reading is taken — [C15.17]
+- 3835: A shift and a stretch, one write — R1665, R1670 — [C15.18]
+- 3841: Streams joined and streams at length
+- 3849: A catalogue matched, and a word weighed — [C15.19]
+- 3855: Clusters, read as pairs — [C15.20]
+- 3864: One bit an event — [C15.21]
+- 3869: Air showers — [C15.22]
+- 3873: The beam, measured — R1654, R1699, R1700, R1755 — [C15.23]
+- 3888: The two laws as Haar measures — [C15.24]
+- 3904: The cutoff paints, the Cauchy culls — R1687, R1692, R1693 — [C15.25]
+- 3913: Three sizes, three paints
+- 3919: A size that is no norm
+- 3926: What the size does not touch — R1618
+- 3932: Triples
+- 3942: The fold that ends on a fraction — [C15.26]
+- 3951: On fractions
+- 3958: What it keeps
+- 3967: What its record costs
+- 3970: One family of folds
+- 3977: Two folds, two jobs — R1607
+- 3982: Against the map — R1630, R1687
+- 3988: What is known — R1686
+
+### 16. The thesis met (line 3992)
+
+- 3997: What counts — R1598, R1599, R1600, R1602, R1615, R1642, R1651, R1652, R1694, R1710, R1769 — [C16.1]
+- 4014: The π-free core, exact — [C16.2, C16.3]
+- 4034: The seams, by kind — R1606, R1612 — [C16.4]
+  - 4041: Questions — R1597, R1608, R1609
+  - 4045: Readings — R1658, R1666
+- 4050: The dual vantage's flaws — R1625, R1626, R1640, R1641, R1766 — [C16.5]
+- 4060: Where the read wins, measured, and only there — `plans/stock-take-2-dec-2026.md`; `plans/stock-take-dec-2026.md` — [C16.6]
+- 4085: What stays a reading — R1607, R1608, R1659, R1695, R1802 — [C16.7]
+- 4094: How much the reproductions persuade — R918 — [C16.8]
+- 4101: The cycle's own claims — R1698, R1788, R1802, R1805 — `plans/stock-take-3-dec-2026.md` — [C16.9]
+
+### Closing (line 4120)
+
+- 4122: Classical, and ours — R1530, R1650
+- 4126: What is ours — R1658, R1666, R1682, R1698, R1699, R1704, R1711, R1716, R1717, R1719, R1732, R1741, R1742, R1756, R1758, R1761, R1764, R1765, R1769, R1806
+- 4146: One prediction, and small results
+- 4156: Searched for
+- 4162: Open questions — R792, R824, R825, R826, R827, R1243, R1244, R1659, R1664, R1671, R1698, R1704, R1706, R1713, R1714, R1732, R1739, R1741, R1742, R1744, R1746, R1748, R1749, R1750, R1763, R1764, R1770, R1771, R1773, R1783, R1788, R1802, R1805
+- 4215: Code and data — `runs/xxx/`; `plans/rw-relation-space-outline.md`; `plans/xxx-plan.md`; `approach.html`; `byte-synthesis.html`; `crosshairs.html`; `dial-bridge.html`; `euler.html`; `heat-cube.html`; `read.html`; `ring.html`; `sky-city.html`; `slide-rule.html`; `thumb-sphere.html`; `ttc.html`
+
+### How this paper is kept (line 4224)
 
 
 ## Rulings, and where the paper uses them
@@ -513,348 +514,352 @@ Every place a ruling is cited, by line and head. When a ruling is refined or wit
 read again.
 
 - R204: 119 (1, The definition)
-- R215: 1724 (6, K and N relation spaces)
-- R220: 233 (1, More than two); 2534 (10, Three parties)
-- R221: 233 (1, More than two); 2534 (10, Three parties)
+- R215: 1742 (6, K and N relation spaces)
+- R220: 233 (1, More than two); 2552 (10, Three parties)
+- R221: 233 (1, More than two); 2552 (10, Three parties)
 - R225: 233 (1, More than two)
-- R230: 2489 (9, The zero: a unit carried in)
-- R231: 2489 (9, The zero: a unit carried in)
-- R240: 155 (1, No size); 1454 (5, The sign no read sees)
-- R243: 2265 (7, Two rotations)
-- R263: 2225 (7, The turn, and the premise it carries)
-- R500: 2386 (8, Near and far)
-- R547: 2225 (7, The turn, and the premise it carries)
-- R701: 2386 (8, Near and far)
-- R703: 2386 (8, Near and far)
-- R719: 3048 (12, Find the z: a sort of plays)
-- R792: 4144 (Closing, Open questions)
-- R807: 3417 (15, The world-of-cycles hypothesis)
-- R824: 4144 (Closing, Open questions)
-- R825: 4144 (Closing, Open questions)
-- R826: 4144 (Closing, Open questions)
-- R827: 2430 (8, A moving sky); 4144 (Closing, Open questions)
-- R896: 839 (4, What counts as a write); 2441 (9, The room, without a ruler)
-- R918: 4076 (16, How much the reproductions persuade)
-- R923: 3048 (12, Find the z: a sort of plays)
-- R924: 3048 (12, Find the z: a sort of plays)
-- R929: 3048 (12, Find the z: a sort of plays)
-- R1038: 2441 (9, The room, without a ruler)
-- R1043: 2718 (11, Rates, not angles)
-- R1048: 2448 (9, Parallax: the pivot moved)
-- R1105: 2892 (11, What the one pole carried, and the rest of the c)
-- R1107: 2386 (8, Near and far); 2463 (9, A chain of pivots)
-- R1110: 2220 (7, One derivation)
-- R1113: 2337 (7, Calculus)
-- R1114: 2892 (11, What the one pole carried, and the rest of the c)
-- R1116: 2386 (8, Near and far)
-- R1117: 2386 (8, Near and far)
+- R230: 2507 (9, The zero: a unit carried in)
+- R231: 2507 (9, The zero: a unit carried in)
+- R240: 155 (1, No size); 1472 (5, The sign no read sees)
+- R243: 2283 (7, Two rotations)
+- R263: 2243 (7, The turn, and the premise it carries)
+- R500: 2404 (8, Near and far)
+- R547: 2243 (7, The turn, and the premise it carries)
+- R701: 2404 (8, Near and far)
+- R703: 2404 (8, Near and far)
+- R719: 3066 (12, Find the z: a sort of plays)
+- R792: 4162 (Closing, Open questions)
+- R807: 3435 (15, The world-of-cycles hypothesis)
+- R824: 4162 (Closing, Open questions)
+- R825: 4162 (Closing, Open questions)
+- R826: 4162 (Closing, Open questions)
+- R827: 2448 (8, A moving sky); 4162 (Closing, Open questions)
+- R896: 839 (4, What counts as a write); 2459 (9, The room, without a ruler)
+- R918: 4094 (16, How much the reproductions persuade)
+- R923: 3066 (12, Find the z: a sort of plays)
+- R924: 3066 (12, Find the z: a sort of plays)
+- R929: 3066 (12, Find the z: a sort of plays)
+- R1038: 2459 (9, The room, without a ruler)
+- R1043: 2736 (11, Rates, not angles)
+- R1048: 2466 (9, Parallax: the pivot moved)
+- R1105: 2910 (11, What the one pole carried, and the rest of the c)
+- R1107: 2404 (8, Near and far); 2481 (9, A chain of pivots)
+- R1110: 2238 (7, One derivation)
+- R1113: 2355 (7, Calculus)
+- R1114: 2910 (11, What the one pole carried, and the rest of the c)
+- R1116: 2404 (8, Near and far)
+- R1117: 2404 (8, Near and far)
 - R1128: 839 (4, What counts as a write)
-- R1154: 2196 (7, The thumb)
-- R1156: 2190 (7, Take any point; from it pick another)
-- R1157: 2190 (7, Take any point; from it pick another)
-- R1159: 2212 (7, a and b as directions)
-- R1163: 2238 (7, The weight per unit of slope)
-- R1168: 2463 (9, A chain of pivots)
-- R1170: 2212 (7, a and b as directions); 2238 (7, The weight per unit of slope)
-- R1173: 3137 (13, A pull)
+- R1154: 2214 (7, The thumb)
+- R1156: 2208 (7, Take any point; from it pick another)
+- R1157: 2208 (7, Take any point; from it pick another)
+- R1159: 2230 (7, a and b as directions)
+- R1163: 2256 (7, The weight per unit of slope)
+- R1168: 2481 (9, A chain of pivots)
+- R1170: 2230 (7, a and b as directions); 2256 (7, The weight per unit of slope)
+- R1173: 3155 (13, A pull)
 - R1175: 839 (4, What counts as a write)
 - R1176: 839 (4, What counts as a write)
-- R1184: 3137 (13, A pull)
-- R1229: 3137 (13, A pull); 3433 (15, The hypothesis's neighbours)
-- R1233: 3048 (12, Find the z: a sort of plays)
-- R1234: 3137 (13, A pull)
-- R1239: 3417 (15, The world-of-cycles hypothesis)
-- R1240: 3137 (13, A pull)
-- R1243: 3048 (12, Find the z: a sort of plays); 4144 (Closing, Open questions)
-- R1244: 4144 (Closing, Open questions)
-- R1286: 2190 (7, Take any point; from it pick another)
-- R1289: 2412 (8, Something to read in every doubling)
-- R1319: 3417 (15, The world-of-cycles hypothesis); 3490 (15, When a write lands, and how much of one)
-- R1320: 3417 (15, The world-of-cycles hypothesis)
-- R1325: 3247 (14, The pool engine is the single vantage in code)
-- R1326: 3247 (14, The pool engine is the single vantage in code)
-- R1328: 2463 (9, A chain of pivots)
-- R1331: 2481 (9, Irregular shapes are the split's worked example)
-- R1332: 884 (4, Reads are synthesized into writes); 3383 (14, Laws and memory)
-- R1343: 3075 (13, Light: the inverse square as density and paint); 3137 (13, A pull)
-- R1344: 3075 (13, Light: the inverse square as density and paint)
-- R1345: 3075 (13, Light: the inverse square as density and paint)
-- R1387: 2463 (9, A chain of pivots)
-- R1389: 2252 (7, The total and the one constant)
-- R1390: 2463 (9, A chain of pivots)
-- R1398: 2463 (9, A chain of pivots)
-- R1421: 839 (4, What counts as a write); 2342 (7, The plane); 3247 (14, The pool engine is the single vantage in code)
-- R1426: 2448 (9, Parallax: the pivot moved)
-- R1427: 2481 (9, Irregular shapes are the split's worked example)
-- R1428: 2481 (9, Irregular shapes are the split's worked example)
-- R1431: 2481 (9, Irregular shapes are the split's worked example)
-- R1435: 3417 (15, The world-of-cycles hypothesis); 3484 (15, What follows)
-- R1449: 3342 (14, One top); 3797 (15, A step at random, a zoom, a period)
-- R1458: 2481 (9, Irregular shapes are the split's worked example)
+- R1184: 3155 (13, A pull)
+- R1229: 3155 (13, A pull); 3451 (15, The hypothesis's neighbours)
+- R1233: 3066 (12, Find the z: a sort of plays)
+- R1234: 3155 (13, A pull)
+- R1239: 3435 (15, The world-of-cycles hypothesis)
+- R1240: 3155 (13, A pull)
+- R1243: 3066 (12, Find the z: a sort of plays); 4162 (Closing, Open questions)
+- R1244: 4162 (Closing, Open questions)
+- R1286: 2208 (7, Take any point; from it pick another)
+- R1289: 2430 (8, Something to read in every doubling)
+- R1319: 3435 (15, The world-of-cycles hypothesis); 3508 (15, When a write lands, and how much of one)
+- R1320: 3435 (15, The world-of-cycles hypothesis)
+- R1325: 3265 (14, The pool engine is the single vantage in code)
+- R1326: 3265 (14, The pool engine is the single vantage in code)
+- R1328: 2481 (9, A chain of pivots)
+- R1331: 2499 (9, Irregular shapes are the split's worked example)
+- R1332: 884 (4, Reads are synthesized into writes); 3401 (14, Laws and memory)
+- R1343: 3093 (13, Light: the inverse square as density and paint); 3155 (13, A pull)
+- R1344: 3093 (13, Light: the inverse square as density and paint)
+- R1345: 3093 (13, Light: the inverse square as density and paint)
+- R1387: 2481 (9, A chain of pivots)
+- R1389: 2270 (7, The total and the one constant)
+- R1390: 2481 (9, A chain of pivots)
+- R1398: 2481 (9, A chain of pivots)
+- R1421: 839 (4, What counts as a write); 2360 (7, The plane); 3265 (14, The pool engine is the single vantage in code)
+- R1426: 2466 (9, Parallax: the pivot moved)
+- R1427: 2499 (9, Irregular shapes are the split's worked example)
+- R1428: 2499 (9, Irregular shapes are the split's worked example)
+- R1431: 2499 (9, Irregular shapes are the split's worked example)
+- R1435: 3435 (15, The world-of-cycles hypothesis); 3502 (15, What follows)
+- R1449: 3360 (14, One top); 3815 (15, A step at random, a zoom, a period)
+- R1458: 2499 (9, Irregular shapes are the split's worked example)
 - R1463: 839 (4, What counts as a write)
-- R1484: 2463 (9, A chain of pivots)
-- R1485: 3137 (13, A pull)
-- R1486: 2655 (10, Turns of space by their half-slopes)
-- R1503: 3424 (15, The tick's bound)
-- R1506: 3424 (15, The tick's bound)
-- R1516: 2641 (10, A sphere needs a mechanism; the Cauchy does not)
-- R1517: 2641 (10, A sphere needs a mechanism; the Cauchy does not)
-- R1520: 2481 (9, Irregular shapes are the split's worked example)
-- R1521: 2641 (10, A sphere needs a mechanism; the Cauchy does not)
-- R1522: 2641 (10, A sphere needs a mechanism; the Cauchy does not)
-- R1530: 107 (Opening, Where it stands); 4104 (Closing, Classical, and ours)
-- R1540: 626 (3, What a read is); 2225 (7, The turn, and the premise it carries)
-- R1541: 626 (3, What a read is); 2225 (7, The turn, and the premise it carries)
-- R1546: 626 (3, What a read is); 2225 (7, The turn, and the premise it carries)
-- R1557: 3098 (13, Spin: the stage and the play)
-- R1558: 3098 (13, Spin: the stage and the play); 3490 (15, When a write lands, and how much of one)
-- R1560: 300 (2, The weight); 2418 (8, Density and paint)
-- R1564: 1358 (5, With three parties the cycle is still a pair's); 3098 (13, Spin: the stage and the play)
-- R1574: 1185 (5, A paint on the stage)
+- R1484: 2481 (9, A chain of pivots)
+- R1485: 3155 (13, A pull)
+- R1486: 2673 (10, Turns of space by their half-slopes)
+- R1503: 3442 (15, The tick's bound)
+- R1506: 3442 (15, The tick's bound)
+- R1516: 2659 (10, A sphere needs a mechanism; the Cauchy does not)
+- R1517: 2659 (10, A sphere needs a mechanism; the Cauchy does not)
+- R1520: 2499 (9, Irregular shapes are the split's worked example)
+- R1521: 2659 (10, A sphere needs a mechanism; the Cauchy does not)
+- R1522: 2659 (10, A sphere needs a mechanism; the Cauchy does not)
+- R1530: 107 (Opening, Where it stands); 4122 (Closing, Classical, and ours)
+- R1540: 626 (3, What a read is); 2243 (7, The turn, and the premise it carries)
+- R1541: 626 (3, What a read is); 2243 (7, The turn, and the premise it carries)
+- R1546: 626 (3, What a read is); 2243 (7, The turn, and the premise it carries)
+- R1557: 3116 (13, Spin: the stage and the play)
+- R1558: 3116 (13, Spin: the stage and the play); 3508 (15, When a write lands, and how much of one)
+- R1560: 300 (2, The weight); 2436 (8, Density and paint)
+- R1564: 1376 (5, With three parties the cycle is still a pair's); 3116 (13, Spin: the stage and the play)
+- R1574: 1203 (5, A paint on the stage)
 - R1575: 716 (3, N is never read, only K)
-- R1576: 3137 (13, A pull)
-- R1577: 2273 (7, Trigonometry is the dual vantage's)
-- R1578: 1704 (6, Sizes or none)
-- R1579: 2273 (7, Trigonometry is the dual vantage's)
-- R1580: 313 (2, The nexus is the stage's median); 706 (3, The nexus is the thumb); 1704 (6, Sizes or none); 1797 (6, The median is the read's, the mean the dual vant)
-- R1584: 626 (3, What a read is); 2723 (11, Tangent addition is the read's; tan and arctan t)
-- R1590: 2190 (7, Take any point; from it pick another)
-- R1591: 2252 (7, The total and the one constant)
-- R1592: 2252 (7, The total and the one constant); 2510 (9, A worked example: the mountain and the thumb)
-- R1593: 2337 (7, Calculus)
-- R1595: 2265 (7, Two rotations); 2448 (9, Parallax: the pivot moved)
+- R1576: 3155 (13, A pull)
+- R1577: 2291 (7, Trigonometry is the dual vantage's)
+- R1578: 1722 (6, Sizes or none)
+- R1579: 2291 (7, Trigonometry is the dual vantage's)
+- R1580: 313 (2, The nexus is the stage's median); 706 (3, The nexus is the thumb); 1722 (6, Sizes or none); 1815 (6, The median is the read's, the mean the dual vant)
+- R1584: 626 (3, What a read is); 2741 (11, Tangent addition is the read's; tan and arctan t)
+- R1590: 2208 (7, Take any point; from it pick another)
+- R1591: 2270 (7, The total and the one constant)
+- R1592: 2270 (7, The total and the one constant); 2528 (9, A worked example: the mountain and the thumb)
+- R1593: 2355 (7, Calculus)
+- R1595: 2283 (7, Two rotations); 2466 (9, Parallax: the pivot moved)
 - R1596: 633 (3, The relation space is the unit)
-- R1597: 2330 (7, Gradients); 4023 (16, Questions)
-- R1598: 88 (Opening, What is claimed); 3484 (15, What follows); 3549 (15, What follows); 3594 (15, What is known); 3643 (15, What is known); 3700 (15, What is known); 3747 (15, What is known); 3979 (16, What counts)
-- R1599: 3979 (16, What counts)
-- R1600: 1704 (6, Sizes or none); 3979 (16, What counts)
-- R1602: 3979 (16, What counts)
-- R1604: 3247 (14, The pool engine is the single vantage in code); 3306 (14, The cut shot on the chord)
-- R1605: 1797 (6, The median is the read's, the mean the dual vant); 3805 (15, The same write, against a mean carried)
-- R1606: 4016 (16, The seams, by kind)
-- R1607: 909 (4, The record); 1185 (5, A paint on the stage); 1194 (5, What crosses the join); 1517 (5, The cycle closed, with no ledger); 1813 (6, One look, and once round); 3762 (15, Where letting go costs); 3959 (15, Two folds, two jobs); 4067 (16, What stays a reading)
-- R1608: 733 (3, A far field never outruns the read); 4023 (16, Questions); 4067 (16, What stays a reading)
-- R1609: 733 (3, A far field never outruns the read); 4023 (16, Questions)
-- R1610: 2481 (9, Irregular shapes are the split's worked example)
-- R1612: 4016 (16, The seams, by kind)
-- R1613: 1704 (6, Sizes or none); 1724 (6, K and N relation spaces); 2489 (9, The zero: a unit carried in)
-- R1614: 2273 (7, Trigonometry is the dual vantage's); 2426 (8, The lighthouse and Mercator)
-- R1615: 75 (Opening, Two vantages); 1801 (6, The two are different, and need not agree); 3979 (16, What counts)
-- R1617: 361 (2, Four ways two parts fill a whole); 2212 (7, a and b as directions)
-- R1618: 361 (2, Four ways two parts fill a whole); 2212 (7, a and b as directions); 3536 (15, In part, or now and then); 3908 (15, What the size does not touch)
+- R1597: 2348 (7, Gradients); 4041 (16, Questions)
+- R1598: 88 (Opening, What is claimed); 3502 (15, What follows); 3567 (15, What follows); 3612 (15, What is known); 3661 (15, What is known); 3718 (15, What is known); 3765 (15, What is known); 3997 (16, What counts)
+- R1599: 3997 (16, What counts)
+- R1600: 1722 (6, Sizes or none); 3997 (16, What counts)
+- R1602: 3997 (16, What counts)
+- R1604: 3265 (14, The pool engine is the single vantage in code); 3324 (14, The cut shot on the chord)
+- R1605: 1815 (6, The median is the read's, the mean the dual vant); 3823 (15, The same write, against a mean carried)
+- R1606: 4034 (16, The seams, by kind)
+- R1607: 909 (4, The record); 1203 (5, A paint on the stage); 1212 (5, What crosses the join); 1535 (5, The cycle closed, with no ledger); 1831 (6, One look, and once round); 3780 (15, Where letting go costs); 3977 (15, Two folds, two jobs); 4085 (16, What stays a reading)
+- R1608: 733 (3, A far field never outruns the read); 4041 (16, Questions); 4085 (16, What stays a reading)
+- R1609: 733 (3, A far field never outruns the read); 4041 (16, Questions)
+- R1610: 2499 (9, Irregular shapes are the split's worked example)
+- R1612: 4034 (16, The seams, by kind)
+- R1613: 1722 (6, Sizes or none); 1742 (6, K and N relation spaces); 2507 (9, The zero: a unit carried in)
+- R1614: 2291 (7, Trigonometry is the dual vantage's); 2444 (8, The lighthouse and Mercator)
+- R1615: 75 (Opening, Two vantages); 1819 (6, The two are different, and need not agree); 3997 (16, What counts)
+- R1617: 361 (2, Four ways two parts fill a whole); 2230 (7, a and b as directions)
+- R1618: 361 (2, Four ways two parts fill a whole); 2230 (7, a and b as directions); 3554 (15, In part, or now and then); 3926 (15, What the size does not touch)
 - R1619: 300 (2, The weight); 343 (2, Charts)
-- R1620: 626 (3, What a read is); 1583 (5, One cycle, not a world of cycles); 3762 (15, Where letting go costs)
-- R1624: 165 (1, What it is not); 2205 (7, The orientation gives home); 2564 (10, How this stands to §2); 3199 (13, When faces cancel)
-- R1625: 1766 (6, What the dual vantage reconciles, and what it co); 4032 (16, The dual vantage's flaws)
-- R1626: 196 (1, a and b in different stuff); 3098 (13, Spin: the stage and the play); 4032 (16, The dual vantage's flaws)
-- R1627: 1774 (6, Where each is the route)
-- R1628: 2404 (8, A is a zoom)
+- R1620: 626 (3, What a read is); 1601 (5, One cycle, not a world of cycles); 3780 (15, Where letting go costs)
+- R1624: 165 (1, What it is not); 2223 (7, The orientation gives home); 2582 (10, How this stands to §2); 3217 (13, When faces cancel)
+- R1625: 1784 (6, What the dual vantage reconciles, and what it co); 4050 (16, The dual vantage's flaws)
+- R1626: 196 (1, a and b in different stuff); 3116 (13, Spin: the stage and the play); 4050 (16, The dual vantage's flaws)
+- R1627: 1792 (6, Where each is the route)
+- R1628: 2422 (8, A is a zoom)
 - R1629: 739 (3, Where the slots fall)
-- R1630: 638 (3, Throttled to K, not truncated); 814 (3, A look and the turn); 1156 (5, The join); 1203 (5, Two conjectures about the join); 3964 (15, Against the map)
-- R1631: 1473 (5, What the vantage has); 2190 (7, Take any point; from it pick another)
-- R1632: 3075 (13, Light: the inverse square as density and paint); 3137 (13, A pull)
-- R1633: 329 (2, The total is a completion); 1654 (5a, The thumb is the unit); 1704 (6, Sizes or none); 1724 (6, K and N relation spaces); 2196 (7, The thumb); 2252 (7, The total and the one constant); 2553 (10, Two thumbs crossed); 2886 (11, Four identities, one exchange)
-- R1634: 1766 (6, What the dual vantage reconciles, and what it co)
-- R1635: 2739 (11, What no record tells); 3797 (15, A step at random, a zoom, a period)
-- R1636: 186 (1, One relation space, and prior to geometry); 300 (2, The weight); 1766 (6, What the dual vantage reconciles, and what it co); 2364 (7, Read geometry and write geometry)
-- R1637: 165 (1, What it is not); 2641 (10, A sphere needs a mechanism; the Cauchy does not)
-- R1639: 329 (2, The total is a completion); 582 (2, The stage is what is configured); 2196 (7, The thumb); 2252 (7, The total and the one constant); 2886 (11, Four identities, one exchange)
-- R1640: 4032 (16, The dual vantage's flaws)
-- R1641: 1766 (6, What the dual vantage reconciles, and what it co); 4032 (16, The dual vantage's flaws)
-- R1642: 1473 (5, What the vantage has); 1704 (6, Sizes or none); 3979 (16, What counts)
-- R1643: 343 (2, Charts); 633 (3, The relation space is the unit); 3098 (13, Spin: the stage and the play)
-- R1644: 706 (3, The nexus is the thumb); 744 (3, Equal slots carry the most); 1068 (5, One pair, two uses)
-- R1645: 178 (1, The relation space is what is read); 367 (2, What it rests on); 695 (3, Capacity, thumb and map, one package); 1062 (5, A bit and its relation space imply each other)
-- R1646: 367 (2, What it rests on); 1074 (5, The read's frame needs no angle); 1248 (5, The tie)
-- R1647: 1068 (5, One pair, two uses)
-- R1648: 1081 (5, The ends and infinity)
-- R1649: 1137 (5, The Cauchy as a number system)
-- R1650: 88 (Opening, What is claimed); 4104 (Closing, Classical, and ours)
-- R1651: 1801 (6, The two are different, and need not agree); 3137 (13, A pull); 3979 (16, What counts)
-- R1652: 1801 (6, The two are different, and need not agree); 2157 (6a, What the primes changed); 3979 (16, What counts)
-- R1653: 1087 (5, The handover)
-- R1654: 208 (1, Not relation spaces); 901 (4, Strengths are told against each other); 1618 (5a, The balance beam); 3855 (15, The beam, measured)
-- R1655: 1618 (5a, The balance beam)
-- R1658: 716 (3, N is never read, only K); 1724 (6, K and N relation spaces); 4027 (16, Readings); 4108 (Closing, What is ours)
-- R1659: 760 (3, Calibrated against the map); 951 (4, Which K a read uses); 965 (4, Where physics steps in); 973 (4, K is the connection to physics); 1026 (4, J in an aggregate); 1040 (4, J and the count of facings); 4067 (16, What stays a reading); 4144 (Closing, Open questions)
+- R1630: 638 (3, Throttled to K, not truncated); 814 (3, A look and the turn); 1174 (5, The join); 1221 (5, Two conjectures about the join); 3982 (15, Against the map)
+- R1631: 1491 (5, What the vantage has); 2208 (7, Take any point; from it pick another)
+- R1632: 3093 (13, Light: the inverse square as density and paint); 3155 (13, A pull)
+- R1633: 329 (2, The total is a completion); 1672 (5a, The thumb is the unit); 1722 (6, Sizes or none); 1742 (6, K and N relation spaces); 2214 (7, The thumb); 2270 (7, The total and the one constant); 2571 (10, Two thumbs crossed); 2904 (11, Four identities, one exchange)
+- R1634: 1784 (6, What the dual vantage reconciles, and what it co)
+- R1635: 2757 (11, What no record tells); 3815 (15, A step at random, a zoom, a period)
+- R1636: 186 (1, One relation space, and prior to geometry); 300 (2, The weight); 1784 (6, What the dual vantage reconciles, and what it co); 2382 (7, Read geometry and write geometry)
+- R1637: 165 (1, What it is not); 2659 (10, A sphere needs a mechanism; the Cauchy does not)
+- R1639: 329 (2, The total is a completion); 582 (2, The stage is what is configured); 2214 (7, The thumb); 2270 (7, The total and the one constant); 2904 (11, Four identities, one exchange)
+- R1640: 4050 (16, The dual vantage's flaws)
+- R1641: 1784 (6, What the dual vantage reconciles, and what it co); 4050 (16, The dual vantage's flaws)
+- R1642: 1491 (5, What the vantage has); 1722 (6, Sizes or none); 3997 (16, What counts)
+- R1643: 343 (2, Charts); 633 (3, The relation space is the unit); 3116 (13, Spin: the stage and the play)
+- R1644: 706 (3, The nexus is the thumb); 744 (3, Equal slots carry the most); 1086 (5, One pair, two uses)
+- R1645: 178 (1, The relation space is what is read); 367 (2, What it rests on); 695 (3, Capacity, thumb and map, one package); 1080 (5, A bit and its relation space imply each other)
+- R1646: 367 (2, What it rests on); 1092 (5, The read's frame needs no angle); 1266 (5, The tie)
+- R1647: 1086 (5, One pair, two uses)
+- R1648: 1099 (5, The ends and infinity)
+- R1649: 1155 (5, The Cauchy as a number system)
+- R1650: 88 (Opening, What is claimed); 4122 (Closing, Classical, and ours)
+- R1651: 1819 (6, The two are different, and need not agree); 3155 (13, A pull); 3997 (16, What counts)
+- R1652: 1819 (6, The two are different, and need not agree); 2175 (6a, What the primes changed); 3997 (16, What counts)
+- R1653: 1105 (5, The handover)
+- R1654: 208 (1, Not relation spaces); 901 (4, Strengths are told against each other); 1636 (5a, The balance beam); 3873 (15, The beam, measured)
+- R1655: 1636 (5a, The balance beam)
+- R1658: 716 (3, N is never read, only K); 1742 (6, K and N relation spaces); 4045 (16, Readings); 4126 (Closing, What is ours)
+- R1659: 760 (3, Calibrated against the map); 951 (4, Which K a read uses); 965 (4, Where physics steps in); 973 (4, K is the connection to physics); 1026 (4, J in an aggregate); 1040 (4, J and the count of facings); 4085 (16, What stays a reading); 4162 (Closing, Open questions)
 - R1660: 712 (3, One read, one bit)
-- R1661: 942 (4, K's settings and its trade-off); 2404 (8, A is a zoom)
+- R1661: 942 (4, K's settings and its trade-off); 2422 (8, A is a zoom)
 - R1662: 942 (4, K's settings and its trade-off)
 - R1663: 942 (4, K's settings and its trade-off)
-- R1664: 839 (4, What counts as a write); 884 (4, Reads are synthesized into writes); 3440 (15, The tick on a write that keeps); 4144 (Closing, Open questions)
-- R1665: 3565 (15, The arithmetic); 3817 (15, A shift and a stretch, one write)
-- R1666: 1724 (6, K and N relation spaces); 4027 (16, Readings); 4108 (Closing, What is ours)
-- R1667: 890 (4, Three kinds of synthesis); 1813 (6, One look, and once round)
-- R1668: 3690 (15, The deviations measured); 3732 (15, The outputs measured)
+- R1664: 839 (4, What counts as a write); 884 (4, Reads are synthesized into writes); 3458 (15, The tick on a write that keeps); 4162 (Closing, Open questions)
+- R1665: 3583 (15, The arithmetic); 3835 (15, A shift and a stretch, one write)
+- R1666: 1742 (6, K and N relation spaces); 4045 (16, Readings); 4126 (Closing, What is ours)
+- R1667: 890 (4, Three kinds of synthesis); 1831 (6, One look, and once round)
+- R1668: 3708 (15, The deviations measured); 3750 (15, The outputs measured)
 - R1669: 678 (3, Nothing picks a point); 937 (4, K, where read and write meet); 965 (4, Where physics steps in)
-- R1670: 3817 (15, A shift and a stretch, one write)
-- R1671: 573 (2, A package that counts as one); 1052 (4, Things aggregate; how is not known); 3199 (13, When faces cancel); 4144 (Closing, Open questions)
+- R1670: 3835 (15, A shift and a stretch, one write)
+- R1671: 573 (2, A package that counts as one); 1052 (4, If a thing is written in levels); 1070 (4, Things aggregate; how is not known); 3217 (13, When faces cancel); 4162 (Closing, Open questions)
 - R1672: 178 (1, The relation space is what is read)
 - R1673: 119 (1, The definition); 165 (1, What it is not)
-- R1674: 1704 (6, Sizes or none)
-- R1675: 638 (3, Throttled to K, not truncated); 716 (3, N is never read, only K); 814 (3, A look and the turn); 1194 (5, What crosses the join); 2739 (11, What no record tells)
+- R1674: 1722 (6, Sizes or none)
+- R1675: 638 (3, Throttled to K, not truncated); 716 (3, N is never read, only K); 814 (3, A look and the turn); 1212 (5, What crosses the join); 2757 (11, What no record tells)
 - R1677: 706 (3, The nexus is the thumb)
 - R1678: 726 (3, The river and the reservoir)
-- R1679: 165 (1, What it is not); 178 (1, The relation space is what is read); 834 (4, A thing is a write); 937 (4, K, where read and write meet); 3199 (13, When faces cancel); 3433 (15, The hypothesis's neighbours)
-- R1681: 119 (1, The definition); 165 (1, What it is not); 208 (1, Not relation spaces); 216 (1, Natural or made); 651 (3, The read by itself); 993 (4, Any K, and no size); 1704 (6, Sizes or none)
-- R1682: 81 (Opening, The order); 186 (1, One relation space, and prior to geometry); 4108 (Closing, What is ours)
+- R1679: 165 (1, What it is not); 178 (1, The relation space is what is read); 834 (4, A thing is a write); 937 (4, K, where read and write meet); 3217 (13, When faces cancel); 3451 (15, The hypothesis's neighbours)
+- R1681: 119 (1, The definition); 165 (1, What it is not); 208 (1, Not relation spaces); 216 (1, Natural or made); 651 (3, The read by itself); 993 (4, Any K, and no size); 1722 (6, Sizes or none)
+- R1682: 81 (Opening, The order); 186 (1, One relation space, and prior to geometry); 4126 (Closing, What is ours)
 - R1684: 178 (1, The relation space is what is read)
-- R1686: 88 (Opening, What is claimed); 367 (2, What it rests on); 384 (2, Where the weight comes from); 1487 (5, From the single vantage); 2225 (7, The turn, and the premise it carries); 3970 (15, What is known)
-- R1687: 2966 (12, a and b in an oscillation and in the pole); 3886 (15, The cutoff paints, the Cauchy culls); 3964 (15, Against the map)
-- R1689: 38 (Opening, Relation space); 127 (1, More of a is less of b, by what they are); 158 (1, Laid straight); 216 (1, Natural or made); 1473 (5, What the vantage has); 3075 (13, Light: the inverse square as density and paint); 3306 (14, The cut shot on the chord)
-- R1690: 2693 (10, The relation creates the curve)
-- R1692: 38 (Opening, Relation space); 127 (1, More of a is less of b, by what they are); 186 (1, One relation space, and prior to geometry); 208 (1, Not relation spaces); 477 (2, And so for a pair); 1990 (6a, What it stands on); 2693 (10, The relation creates the curve); 2942 (12, A direction from two parts carries the turn's we); 2989 (12, Buckets, and one turn seen twice); 3048 (12, Find the z: a sort of plays); 3264 (14, Inside the contact); 3886 (15, The cutoff paints, the Cauchy culls)
-- R1693: 38 (Opening, Relation space); 186 (1, One relation space, and prior to geometry); 196 (1, a and b in different stuff); 300 (2, The weight); 477 (2, And so for a pair); 2966 (12, a and b in an oscillation and in the pole); 2989 (12, Buckets, and one turn seen twice); 3490 (15, When a write lands, and how much of one); 3886 (15, The cutoff paints, the Cauchy culls)
-- R1694: 81 (Opening, The order); 186 (1, One relation space, and prior to geometry); 1704 (6, Sizes or none); 3979 (16, What counts)
-- R1695: 56 (Opening, The stage and the paint); 499 (2, One function, two uses); 582 (2, The stage is what is configured); 651 (3, The read by itself); 2934 (12, What these runs test); 2942 (12, A direction from two parts carries the turn's we); 3048 (12, Find the z: a sort of plays); 3453 (15, A decay); 4067 (16, What stays a reading)
-- R1697: 1952 (6a, A prime is a K); 3671 (15, The chance of a slot); 3789 (15, No call in the read)
-- R1698: 88 (Opening, What is claimed); 107 (Opening, Where it stands); 257 (2, One relation); 951 (4, Which K a read uses); 973 (4, K is the connection to physics); 983 (4, What K's routes give); 1026 (4, J in an aggregate); 1040 (4, J and the count of facings); 1487 (5, From the single vantage); 1583 (5, One cycle, not a world of cycles); 2157 (6a, What the primes changed); 3218 (13, What a pull does); 3283 (14, What the other ball holds); 3306 (14, The cut shot on the chord); 4083 (16, The cycle's own claims); 4108 (Closing, What is ours); 4144 (Closing, Open questions)
-- R1699: 88 (Opening, What is claimed); 499 (2, One function, two uses); 1517 (5, The cycle closed, with no ledger); 1781 (6, After a jump); 1948 (6a, What is painted at a prime); 3855 (15, The beam, measured); 4108 (Closing, What is ours)
-- R1700: 499 (2, One function, two uses); 760 (3, Calibrated against the map); 1203 (5, Two conjectures about the join); 1781 (6, After a jump); 1952 (6a, A prime is a K); 3855 (15, The beam, measured)
-- R1701: 678 (3, Nothing picks a point); 2190 (7, Take any point; from it pick another); 2196 (7, The thumb)
-- R1702: 695 (3, Capacity, thumb and map, one package); 942 (4, K's settings and its trade-off); 1156 (5, The join); 1203 (5, Two conjectures about the join); 1487 (5, From the single vantage); 2404 (8, A is a zoom)
-- R1703: 645 (3, The read is a ring of K pointers); 678 (3, Nothing picks a point); 695 (3, Capacity, thumb and map, one package); 1166 (5, Ring and circle); 1487 (5, From the single vantage); 2190 (7, Take any point; from it pick another); 2196 (7, The thumb); 2463 (9, A chain of pivots)
-- R1704: 814 (3, A look and the turn); 1156 (5, The join); 1203 (5, Two conjectures about the join); 1454 (5, The sign no read sees); 4108 (Closing, What is ours); 4144 (Closing, Open questions)
-- R1705: 499 (2, One function, two uses); 2739 (11, What no record tells)
-- R1706: 645 (3, The read is a ring of K pointers); 1248 (5, The tie); 4144 (Closing, Open questions)
-- R1707: 645 (3, The read is a ring of K pointers); 1068 (5, One pair, two uses)
-- R1708: 895 (4, Parallax compares pointers); 2739 (11, What no record tells)
-- R1709: 901 (4, Strengths are told against each other); 1290 (5, The orientation is carried, never made); 1750 (6, Declared and named); 2739 (11, What no record tells); 2760 (11, What no record tells about time)
-- R1710: 75 (Opening, Two vantages); 1801 (6, The two are different, and need not agree); 3979 (16, What counts)
-- R1711: 1166 (5, Ring and circle); 1813 (6, One look, and once round); 4108 (Closing, What is ours)
-- R1712: 1236 (5, What the rings write)
-- R1713: 61 (Opening, The write, and the cycle); 839 (4, What counts as a write); 909 (4, The record); 2196 (7, The thumb); 3762 (15, Where letting go costs); 4144 (Closing, Open questions)
-- R1714: 1203 (5, Two conjectures about the join); 4144 (Closing, Open questions)
-- R1715: 1248 (5, The tie); 1979 (6a, A prime needs no number either); 3264 (14, Inside the contact)
-- R1716: 81 (Opening, The order); 1487 (5, From the single vantage); 4108 (Closing, What is ours)
-- R1717: 1487 (5, From the single vantage); 4108 (Closing, What is ours)
+- R1686: 88 (Opening, What is claimed); 367 (2, What it rests on); 384 (2, Where the weight comes from); 1505 (5, From the single vantage); 2243 (7, The turn, and the premise it carries); 3988 (15, What is known)
+- R1687: 2984 (12, a and b in an oscillation and in the pole); 3904 (15, The cutoff paints, the Cauchy culls); 3982 (15, Against the map)
+- R1689: 38 (Opening, Relation space); 127 (1, More of a is less of b, by what they are); 158 (1, Laid straight); 216 (1, Natural or made); 1491 (5, What the vantage has); 3093 (13, Light: the inverse square as density and paint); 3324 (14, The cut shot on the chord)
+- R1690: 2711 (10, The relation creates the curve)
+- R1692: 38 (Opening, Relation space); 127 (1, More of a is less of b, by what they are); 186 (1, One relation space, and prior to geometry); 208 (1, Not relation spaces); 477 (2, And so for a pair); 2008 (6a, What it stands on); 2711 (10, The relation creates the curve); 2960 (12, A direction from two parts carries the turn's we); 3007 (12, Buckets, and one turn seen twice); 3066 (12, Find the z: a sort of plays); 3282 (14, Inside the contact); 3904 (15, The cutoff paints, the Cauchy culls)
+- R1693: 38 (Opening, Relation space); 186 (1, One relation space, and prior to geometry); 196 (1, a and b in different stuff); 300 (2, The weight); 477 (2, And so for a pair); 2984 (12, a and b in an oscillation and in the pole); 3007 (12, Buckets, and one turn seen twice); 3508 (15, When a write lands, and how much of one); 3904 (15, The cutoff paints, the Cauchy culls)
+- R1694: 81 (Opening, The order); 186 (1, One relation space, and prior to geometry); 1722 (6, Sizes or none); 3997 (16, What counts)
+- R1695: 56 (Opening, The stage and the paint); 499 (2, One function, two uses); 582 (2, The stage is what is configured); 651 (3, The read by itself); 2952 (12, What these runs test); 2960 (12, A direction from two parts carries the turn's we); 3066 (12, Find the z: a sort of plays); 3471 (15, A decay); 4085 (16, What stays a reading)
+- R1697: 1970 (6a, A prime is a K); 3689 (15, The chance of a slot); 3807 (15, No call in the read)
+- R1698: 88 (Opening, What is claimed); 107 (Opening, Where it stands); 257 (2, One relation); 951 (4, Which K a read uses); 973 (4, K is the connection to physics); 983 (4, What K's routes give); 1026 (4, J in an aggregate); 1040 (4, J and the count of facings); 1052 (4, If a thing is written in levels); 1505 (5, From the single vantage); 1601 (5, One cycle, not a world of cycles); 2175 (6a, What the primes changed); 3236 (13, What a pull does); 3301 (14, What the other ball holds); 3324 (14, The cut shot on the chord); 4101 (16, The cycle's own claims); 4126 (Closing, What is ours); 4162 (Closing, Open questions)
+- R1699: 88 (Opening, What is claimed); 499 (2, One function, two uses); 1535 (5, The cycle closed, with no ledger); 1799 (6, After a jump); 1966 (6a, What is painted at a prime); 3873 (15, The beam, measured); 4126 (Closing, What is ours)
+- R1700: 499 (2, One function, two uses); 760 (3, Calibrated against the map); 1221 (5, Two conjectures about the join); 1799 (6, After a jump); 1970 (6a, A prime is a K); 3873 (15, The beam, measured)
+- R1701: 678 (3, Nothing picks a point); 2208 (7, Take any point; from it pick another); 2214 (7, The thumb)
+- R1702: 695 (3, Capacity, thumb and map, one package); 942 (4, K's settings and its trade-off); 1174 (5, The join); 1221 (5, Two conjectures about the join); 1505 (5, From the single vantage); 2422 (8, A is a zoom)
+- R1703: 645 (3, The read is a ring of K pointers); 678 (3, Nothing picks a point); 695 (3, Capacity, thumb and map, one package); 1184 (5, Ring and circle); 1505 (5, From the single vantage); 2208 (7, Take any point; from it pick another); 2214 (7, The thumb); 2481 (9, A chain of pivots)
+- R1704: 814 (3, A look and the turn); 1174 (5, The join); 1221 (5, Two conjectures about the join); 1472 (5, The sign no read sees); 4126 (Closing, What is ours); 4162 (Closing, Open questions)
+- R1705: 499 (2, One function, two uses); 2757 (11, What no record tells)
+- R1706: 645 (3, The read is a ring of K pointers); 1266 (5, The tie); 4162 (Closing, Open questions)
+- R1707: 645 (3, The read is a ring of K pointers); 1086 (5, One pair, two uses)
+- R1708: 895 (4, Parallax compares pointers); 2757 (11, What no record tells)
+- R1709: 901 (4, Strengths are told against each other); 1308 (5, The orientation is carried, never made); 1768 (6, Declared and named); 2757 (11, What no record tells); 2778 (11, What no record tells about time)
+- R1710: 75 (Opening, Two vantages); 1819 (6, The two are different, and need not agree); 3997 (16, What counts)
+- R1711: 1184 (5, Ring and circle); 1831 (6, One look, and once round); 4126 (Closing, What is ours)
+- R1712: 1254 (5, What the rings write)
+- R1713: 61 (Opening, The write, and the cycle); 839 (4, What counts as a write); 909 (4, The record); 2214 (7, The thumb); 3780 (15, Where letting go costs); 4162 (Closing, Open questions)
+- R1714: 1221 (5, Two conjectures about the join); 4162 (Closing, Open questions)
+- R1715: 1266 (5, The tie); 1997 (6a, A prime needs no number either); 3282 (14, Inside the contact)
+- R1716: 81 (Opening, The order); 1505 (5, From the single vantage); 4126 (Closing, What is ours)
+- R1717: 1505 (5, From the single vantage); 4126 (Closing, What is ours)
 - R1718: 313 (2, The nexus is the stage's median)
-- R1719: 178 (1, The relation space is what is read); 1473 (5, What the vantage has); 1487 (5, From the single vantage); 4108 (Closing, What is ours)
+- R1719: 178 (1, The relation space is what is read); 1491 (5, What the vantage has); 1505 (5, From the single vantage); 4126 (Closing, What is ours)
 - R1720: 135 (1, Two ends and a middle)
-- R1721: 127 (1, More of a is less of b, by what they are); 233 (1, More than two); 1665 (5a, What it is for)
+- R1721: 127 (1, More of a is less of b, by what they are); 233 (1, More than two); 1683 (5a, What it is for)
 - R1722: 135 (1, Two ends and a middle)
 - R1724: 38 (Opening, Relation space); 135 (1, Two ends and a middle); 186 (1, One relation space, and prior to geometry)
-- R1728: 329 (2, The total is a completion); 716 (3, N is never read, only K); 1724 (6, K and N relation spaces); 1826 (6, Swap what is pointed at)
+- R1728: 329 (2, The total is a completion); 716 (3, N is never read, only K); 1742 (6, K and N relation spaces); 1844 (6, Swap what is pointed at)
 - R1729: 716 (3, N is never read, only K)
-- R1730: 716 (3, N is never read, only K); 1826 (6, Swap what is pointed at)
-- R1731: 148 (1, No circle); 1166 (5, Ring and circle); 1813 (6, One look, and once round)
-- R1732: 233 (1, More than two); 582 (2, The stage is what is configured); 595 (2, Measured (MEM)); 4108 (Closing, What is ours); 4144 (Closing, Open questions)
-- R1733: 165 (1, What it is not); 606 (2, What is put in, what is not known, and what is o); 2205 (7, The orientation gives home)
-- R1735: 141 (1, The exchange); 1166 (5, Ring and circle); 1454 (5, The sign no read sees)
-- R1736: 1178 (5, The join is the horizon and home at once); 1290 (5, The orientation is carried, never made)
-- R1737: 1264 (5, Three members close about one); 2543 (10, The axis, and how three close)
-- R1738: 1273 (5, The axis); 1290 (5, The orientation is carried, never made); 1308 (5, Where it was given); 1340 (5, The sky word, read by the closure); 2543 (10, The axis, and how three close)
-- R1739: 1281 (5, The pair); 1290 (5, The orientation is carried, never made); 2543 (10, The axis, and how three close); 4144 (Closing, Open questions)
-- R1741: 88 (Opening, What is claimed); 460 (2, What the first premise comes out of); 606 (2, What is put in, what is not known, and what is o); 1487 (5, From the single vantage); 2225 (7, The turn, and the premise it carries); 4108 (Closing, What is ours); 4144 (Closing, Open questions)
-- R1742: 88 (Opening, What is claimed); 477 (2, And so for a pair); 606 (2, What is put in, what is not known, and what is o); 1487 (5, From the single vantage); 2225 (7, The turn, and the premise it carries); 4108 (Closing, What is ours); 4144 (Closing, Open questions)
-- R1743: 678 (3, Nothing picks a point); 1704 (6, Sizes or none)
-- R1744: 141 (1, The exchange); 165 (1, What it is not); 257 (2, One relation); 678 (3, Nothing picks a point); 1166 (5, Ring and circle); 1281 (5, The pair); 1654 (5a, The thumb is the unit); 2205 (7, The orientation gives home); 4144 (Closing, Open questions)
-- R1745: 61 (Opening, The write, and the cycle); 1583 (5, One cycle, not a world of cycles); 2463 (9, A chain of pivots); 3417 (15, The world-of-cycles hypothesis)
-- R1746: 61 (Opening, The write, and the cycle); 839 (4, What counts as a write); 1203 (5, Two conjectures about the join); 1236 (5, What the rings write); 2196 (7, The thumb); 2783 (11, A thing comes back); 3098 (13, Spin: the stage and the play); 3549 (15, What follows); 3648 (15, What follows); 4144 (Closing, Open questions)
+- R1730: 716 (3, N is never read, only K); 1844 (6, Swap what is pointed at)
+- R1731: 148 (1, No circle); 1184 (5, Ring and circle); 1831 (6, One look, and once round)
+- R1732: 233 (1, More than two); 582 (2, The stage is what is configured); 595 (2, Measured (MEM)); 4126 (Closing, What is ours); 4162 (Closing, Open questions)
+- R1733: 165 (1, What it is not); 606 (2, What is put in, what is not known, and what is o); 2223 (7, The orientation gives home)
+- R1735: 141 (1, The exchange); 1184 (5, Ring and circle); 1472 (5, The sign no read sees)
+- R1736: 1196 (5, The join is the horizon and home at once); 1308 (5, The orientation is carried, never made)
+- R1737: 1282 (5, Three members close about one); 2561 (10, The axis, and how three close)
+- R1738: 1291 (5, The axis); 1308 (5, The orientation is carried, never made); 1326 (5, Where it was given); 1358 (5, The sky word, read by the closure); 2561 (10, The axis, and how three close)
+- R1739: 1299 (5, The pair); 1308 (5, The orientation is carried, never made); 2561 (10, The axis, and how three close); 4162 (Closing, Open questions)
+- R1741: 88 (Opening, What is claimed); 460 (2, What the first premise comes out of); 606 (2, What is put in, what is not known, and what is o); 1505 (5, From the single vantage); 2243 (7, The turn, and the premise it carries); 4126 (Closing, What is ours); 4162 (Closing, Open questions)
+- R1742: 88 (Opening, What is claimed); 477 (2, And so for a pair); 606 (2, What is put in, what is not known, and what is o); 1505 (5, From the single vantage); 2243 (7, The turn, and the premise it carries); 4126 (Closing, What is ours); 4162 (Closing, Open questions)
+- R1743: 678 (3, Nothing picks a point); 1722 (6, Sizes or none)
+- R1744: 141 (1, The exchange); 165 (1, What it is not); 257 (2, One relation); 678 (3, Nothing picks a point); 1184 (5, Ring and circle); 1299 (5, The pair); 1672 (5a, The thumb is the unit); 2223 (7, The orientation gives home); 4162 (Closing, Open questions)
+- R1745: 61 (Opening, The write, and the cycle); 1601 (5, One cycle, not a world of cycles); 2481 (9, A chain of pivots); 3435 (15, The world-of-cycles hypothesis)
+- R1746: 61 (Opening, The write, and the cycle); 839 (4, What counts as a write); 1221 (5, Two conjectures about the join); 1254 (5, What the rings write); 2214 (7, The thumb); 2801 (11, A thing comes back); 3116 (13, Spin: the stage and the play); 3567 (15, What follows); 3666 (15, What follows); 4162 (Closing, Open questions)
 - R1747: 839 (4, What counts as a write)
-- R1748: 61 (Opening, The write, and the cycle); 839 (4, What counts as a write); 863 (4, Making a write passes something on; it makes not); 1203 (5, Two conjectures about the join); 2783 (11, A thing comes back); 3264 (14, Inside the contact); 4144 (Closing, Open questions)
-- R1749: 863 (4, Making a write passes something on; it makes not); 1203 (5, Two conjectures about the join); 3218 (13, What a pull does); 4144 (Closing, Open questions)
-- R1750: 61 (Opening, The write, and the cycle); 875 (4, A write can be kept in part); 3536 (15, In part, or now and then); 4144 (Closing, Open questions)
+- R1748: 61 (Opening, The write, and the cycle); 839 (4, What counts as a write); 863 (4, Making a write passes something on; it makes not); 1221 (5, Two conjectures about the join); 2801 (11, A thing comes back); 3282 (14, Inside the contact); 4162 (Closing, Open questions)
+- R1749: 863 (4, Making a write passes something on; it makes not); 1221 (5, Two conjectures about the join); 3236 (13, What a pull does); 4162 (Closing, Open questions)
+- R1750: 61 (Opening, The write, and the cycle); 875 (4, A write can be kept in part); 3554 (15, In part, or now and then); 4162 (Closing, Open questions)
 - R1751: 651 (3, The read by itself)
-- R1752: 216 (1, Natural or made); 313 (2, The nexus is the stage's median); 1640 (5a, One mechanism)
-- R1753: 1596 (5a, The nexus is a balance)
+- R1752: 216 (1, Natural or made); 313 (2, The nexus is the stage's median); 1658 (5a, One mechanism)
+- R1753: 1614 (5a, The nexus is a balance)
 - R1754: 225 (1, A new nexus)
-- R1755: 68 (Opening, A mechanism); 1624 (5a, A plank on a log); 3855 (15, The beam, measured)
-- R1756: 1640 (5a, One mechanism); 4108 (Closing, What is ours)
-- R1757: 68 (Opening, A mechanism); 1624 (5a, A plank on a log); 1654 (5a, The thumb is the unit)
-- R1758: 68 (Opening, A mechanism); 1290 (5, The orientation is carried, never made); 1665 (5a, What it is for); 4108 (Closing, What is ours)
-- R1759: 1290 (5, The orientation is carried, never made); 1665 (5a, What it is for)
+- R1755: 68 (Opening, A mechanism); 1642 (5a, A plank on a log); 3873 (15, The beam, measured)
+- R1756: 1658 (5a, One mechanism); 4126 (Closing, What is ours)
+- R1757: 68 (Opening, A mechanism); 1642 (5a, A plank on a log); 1672 (5a, The thumb is the unit)
+- R1758: 68 (Opening, A mechanism); 1308 (5, The orientation is carried, never made); 1683 (5a, What it is for); 4126 (Closing, What is ours)
+- R1759: 1308 (5, The orientation is carried, never made); 1683 (5a, What it is for)
 - R1760: 290 (2, Closing agrees)
-- R1761: 45 (Opening, One relation); 88 (Opening, What is claimed); 282 (2, Its thumb is 1); 1487 (5, From the single vantage); 1654 (5a, The thumb is the unit); 1704 (6, Sizes or none); 2196 (7, The thumb); 2292 (7, The Cauchy family, by what is held); 4108 (Closing, What is ours)
+- R1761: 45 (Opening, One relation); 88 (Opening, What is claimed); 282 (2, Its thumb is 1); 1505 (5, From the single vantage); 1672 (5a, The thumb is the unit); 1722 (6, Sizes or none); 2214 (7, The thumb); 2310 (7, The Cauchy family, by what is held); 4126 (Closing, What is ours)
 - R1762: 559 (2, Packaging is a way of writing)
-- R1763: 559 (2, Packaging is a way of writing); 1487 (5, From the single vantage); 4144 (Closing, Open questions)
-- R1764: 45 (Opening, One relation); 257 (2, One relation); 582 (2, The stage is what is configured); 606 (2, What is put in, what is not known, and what is o); 1724 (6, K and N relation spaces); 2564 (10, How this stands to §2); 2739 (11, What no record tells); 4108 (Closing, What is ours); 4144 (Closing, Open questions)
-- R1765: 68 (Opening, A mechanism); 1604 (5a, Where relation space and the world meet); 4108 (Closing, What is ours)
-- R1766: 75 (Opening, Two vantages); 81 (Opening, The order); 186 (1, One relation space, and prior to geometry); 678 (3, Nothing picks a point); 1473 (5, What the vantage has); 1704 (6, Sizes or none); 1724 (6, K and N relation spaces); 2212 (7, a and b as directions); 2225 (7, The turn, and the premise it carries); 2553 (10, Two thumbs crossed); 3194 (13, Two vantages, checked); 4032 (16, The dual vantage's flaws)
-- R1768: 1665 (5a, What it is for); 1724 (6, K and N relation spaces); 2489 (9, The zero: a unit carried in)
-- R1769: 233 (1, More than two); 582 (2, The stage is what is configured); 1724 (6, K and N relation spaces); 3979 (16, What counts); 4108 (Closing, What is ours)
-- R1770: 45 (Opening, One relation); 257 (2, One relation); 606 (2, What is put in, what is not known, and what is o); 1290 (5, The orientation is carried, never made); 2010 (6a, Why 3, 7, 11 have no share); 2205 (7, The orientation gives home); 4144 (Closing, Open questions)
-- R1771: 45 (Opening, One relation); 257 (2, One relation); 606 (2, What is put in, what is not known, and what is o); 1308 (5, Where it was given); 2205 (7, The orientation gives home); 2596 (10, What sets the place across); 2739 (11, What no record tells); 4144 (Closing, Open questions)
-- R1772: 45 (Opening, One relation); 533 (2, More facings: the shape held whole); 1473 (5, What the vantage has); 2205 (7, The orientation gives home); 2564 (10, How this stands to §2); 2836 (11, What the read alone holds: what is rational in i); 3137 (13, A pull)
-- R1773: 1327 (5, What the world gives two reads); 1750 (6, Declared and named); 4144 (Closing, Open questions)
-- R1774: 3137 (13, A pull)
-- R1775: 1994 (6a, Why the prime shares are as they are); 2000 (6a, A prime share is one relation); 2157 (6a, What the primes changed)
-- R1776: 2010 (6a, Why 3, 7, 11 have no share); 2139 (6a, Past the quadratic)
-- R1777: 2026 (6a, Why the quarter turn is the horizon)
-- R1778: 2039 (6a, Why the nexus is the eighth turn)
-- R1779: 1994 (6a, Why the prime shares are as they are); 2075 (6a, Why 2 is a square at 8k ± 1)
-- R1780: 45 (Opening, One relation); 1964 (6a, Packaging adds and the cycle multiplies); 2578 (10, One K, and a ring of reads)
-- R1781: 1994 (6a, Why the prime shares are as they are); 2052 (6a, Why 2 comes from the nexus)
-- R1782: 1290 (5, The orientation is carried, never made); 1994 (6a, Why the prime shares are as they are); 2064 (6a, Why the orientation has nothing to hold at 2)
-- R1783: 1281 (5, The pair); 2596 (10, What sets the place across); 2739 (11, What no record tells); 4144 (Closing, Open questions)
-- R1784: 559 (2, Packaging is a way of writing); 1750 (6, Declared and named); 2739 (11, What no record tells)
-- R1785: 1869 (6a, Fractions factor one way under relating); 1994 (6a, Why the prime shares are as they are); 2101 (6a, Why there are four exact points)
-- R1786: 1750 (6, Declared and named); 2760 (11, What no record tells about time)
-- R1787: 290 (2, Closing agrees); 1402 (5, Composition stops at eight); 1994 (6a, Why the prime shares are as they are); 2112 (6a, Which thumbs give exact points); 2139 (6a, Past the quadratic)
-- R1788: 2760 (11, What no record tells about time); 2797 (11, Order alone tells which); 4083 (16, The cycle's own claims); 4144 (Closing, Open questions)
-- R1789: 1385 (5, Three parties have a nexus of their own); 1994 (6a, Why the prime shares are as they are); 2087 (6a, Why 3 is not counted the way 2 is); 2157 (6a, What the primes changed)
-- R1790: 1994 (6a, Why the prime shares are as they are); 2123 (6a, What a relation space needs to count each prime); 2157 (6a, What the primes changed)
-- R1791: 1385 (5, Three parties have a nexus of their own); 1905 (6a, In three parties a direction and a turn part); 2087 (6a, Why 3 is not counted the way 2 is); 2157 (6a, What the primes changed)
-- R1792: 1402 (5, Composition stops at eight); 2139 (6a, Past the quadratic)
-- R1793: 1414 (5, At eight the half points prefer a party); 2157 (6a, What the primes changed)
-- R1794: 1423 (5, Why three); 2157 (6a, What the primes changed)
-- R1795: 559 (2, Packaging is a way of writing); 1026 (4, J in an aggregate); 1437 (5, How a prime splits at three parties); 1964 (6a, Packaging adds and the cycle multiplies); 2157 (6a, What the primes changed)
-- R1796: 951 (4, Which K a read uses); 993 (4, Any K, and no size); 1842 (6a, What the composition forces of K); 2157 (6a, What the primes changed)
-- R1797: 1437 (5, How a prime splits at three parties); 2157 (6a, What the primes changed)
-- R1798: 1194 (5, What crosses the join); 1423 (5, Why three); 1454 (5, The sign no read sees); 2157 (6a, What the primes changed)
-- R1799: 1994 (6a, Why the prime shares are as they are); 2123 (6a, What a relation space needs to count each prime); 2139 (6a, Past the quadratic); 2157 (6a, What the primes changed)
-- R1800: 1994 (6a, Why the prime shares are as they are); 2157 (6a, What the primes changed)
+- R1763: 559 (2, Packaging is a way of writing); 1505 (5, From the single vantage); 4162 (Closing, Open questions)
+- R1764: 45 (Opening, One relation); 257 (2, One relation); 582 (2, The stage is what is configured); 606 (2, What is put in, what is not known, and what is o); 1742 (6, K and N relation spaces); 2582 (10, How this stands to §2); 2757 (11, What no record tells); 4126 (Closing, What is ours); 4162 (Closing, Open questions)
+- R1765: 68 (Opening, A mechanism); 1622 (5a, Where relation space and the world meet); 4126 (Closing, What is ours)
+- R1766: 75 (Opening, Two vantages); 81 (Opening, The order); 186 (1, One relation space, and prior to geometry); 678 (3, Nothing picks a point); 1491 (5, What the vantage has); 1722 (6, Sizes or none); 1742 (6, K and N relation spaces); 2230 (7, a and b as directions); 2243 (7, The turn, and the premise it carries); 2571 (10, Two thumbs crossed); 3212 (13, Two vantages, checked); 4050 (16, The dual vantage's flaws)
+- R1768: 1683 (5a, What it is for); 1742 (6, K and N relation spaces); 2507 (9, The zero: a unit carried in)
+- R1769: 233 (1, More than two); 582 (2, The stage is what is configured); 1742 (6, K and N relation spaces); 3997 (16, What counts); 4126 (Closing, What is ours)
+- R1770: 45 (Opening, One relation); 257 (2, One relation); 606 (2, What is put in, what is not known, and what is o); 1308 (5, The orientation is carried, never made); 2028 (6a, Why 3, 7, 11 have no share); 2223 (7, The orientation gives home); 4162 (Closing, Open questions)
+- R1771: 45 (Opening, One relation); 257 (2, One relation); 606 (2, What is put in, what is not known, and what is o); 1326 (5, Where it was given); 2223 (7, The orientation gives home); 2614 (10, What sets the place across); 2757 (11, What no record tells); 4162 (Closing, Open questions)
+- R1772: 45 (Opening, One relation); 533 (2, More facings: the shape held whole); 1491 (5, What the vantage has); 2223 (7, The orientation gives home); 2582 (10, How this stands to §2); 2854 (11, What the read alone holds: what is rational in i); 3155 (13, A pull)
+- R1773: 1345 (5, What the world gives two reads); 1768 (6, Declared and named); 4162 (Closing, Open questions)
+- R1774: 3155 (13, A pull)
+- R1775: 2012 (6a, Why the prime shares are as they are); 2018 (6a, A prime share is one relation); 2175 (6a, What the primes changed)
+- R1776: 2028 (6a, Why 3, 7, 11 have no share); 2157 (6a, Past the quadratic)
+- R1777: 2044 (6a, Why the quarter turn is the horizon)
+- R1778: 2057 (6a, Why the nexus is the eighth turn)
+- R1779: 2012 (6a, Why the prime shares are as they are); 2093 (6a, Why 2 is a square at 8k ± 1)
+- R1780: 45 (Opening, One relation); 1982 (6a, Packaging adds and the cycle multiplies); 2596 (10, One K, and a ring of reads)
+- R1781: 2012 (6a, Why the prime shares are as they are); 2070 (6a, Why 2 comes from the nexus)
+- R1782: 1308 (5, The orientation is carried, never made); 2012 (6a, Why the prime shares are as they are); 2082 (6a, Why the orientation has nothing to hold at 2)
+- R1783: 1299 (5, The pair); 2614 (10, What sets the place across); 2757 (11, What no record tells); 4162 (Closing, Open questions)
+- R1784: 559 (2, Packaging is a way of writing); 1768 (6, Declared and named); 2757 (11, What no record tells)
+- R1785: 1887 (6a, Fractions factor one way under relating); 2012 (6a, Why the prime shares are as they are); 2119 (6a, Why there are four exact points)
+- R1786: 1768 (6, Declared and named); 2778 (11, What no record tells about time)
+- R1787: 290 (2, Closing agrees); 1420 (5, Composition stops at eight); 2012 (6a, Why the prime shares are as they are); 2130 (6a, Which thumbs give exact points); 2157 (6a, Past the quadratic)
+- R1788: 2778 (11, What no record tells about time); 2815 (11, Order alone tells which); 4101 (16, The cycle's own claims); 4162 (Closing, Open questions)
+- R1789: 1403 (5, Three parties have a nexus of their own); 2012 (6a, Why the prime shares are as they are); 2105 (6a, Why 3 is not counted the way 2 is); 2175 (6a, What the primes changed)
+- R1790: 2012 (6a, Why the prime shares are as they are); 2141 (6a, What a relation space needs to count each prime); 2175 (6a, What the primes changed)
+- R1791: 1403 (5, Three parties have a nexus of their own); 1923 (6a, In three parties a direction and a turn part); 2105 (6a, Why 3 is not counted the way 2 is); 2175 (6a, What the primes changed)
+- R1792: 1420 (5, Composition stops at eight); 2157 (6a, Past the quadratic)
+- R1793: 1432 (5, At eight the half points prefer a party); 2175 (6a, What the primes changed)
+- R1794: 1441 (5, Why three); 2175 (6a, What the primes changed)
+- R1795: 559 (2, Packaging is a way of writing); 1026 (4, J in an aggregate); 1455 (5, How a prime splits at three parties); 1982 (6a, Packaging adds and the cycle multiplies); 2175 (6a, What the primes changed)
+- R1796: 951 (4, Which K a read uses); 993 (4, Any K, and no size); 1860 (6a, What the composition forces of K); 2175 (6a, What the primes changed)
+- R1797: 1455 (5, How a prime splits at three parties); 2175 (6a, What the primes changed)
+- R1798: 1212 (5, What crosses the join); 1441 (5, Why three); 1472 (5, The sign no read sees); 2175 (6a, What the primes changed)
+- R1799: 2012 (6a, Why the prime shares are as they are); 2141 (6a, What a relation space needs to count each prime); 2157 (6a, Past the quadratic); 2175 (6a, What the primes changed)
+- R1800: 2012 (6a, Why the prime shares are as they are); 2175 (6a, What the primes changed)
 - R1801: 965 (4, Where physics steps in); 983 (4, What K's routes give); 993 (4, Any K, and no size)
-- R1802: 107 (Opening, Where it stands); 951 (4, Which K a read uses); 973 (4, K is the connection to physics); 983 (4, What K's routes give); 1026 (4, J in an aggregate); 4067 (16, What stays a reading); 4083 (16, The cycle's own claims); 4144 (Closing, Open questions)
+- R1802: 107 (Opening, Where it stands); 951 (4, Which K a read uses); 973 (4, K is the connection to physics); 983 (4, What K's routes give); 1026 (4, J in an aggregate); 4085 (16, What stays a reading); 4101 (16, The cycle's own claims); 4162 (Closing, Open questions)
 - R1803: 993 (4, Any K, and no size)
 - R1804: 1002 (4, J, the read's distortion)
-- R1805: 107 (Opening, Where it stands); 951 (4, Which K a read uses); 973 (4, K is the connection to physics); 4083 (16, The cycle's own claims); 4144 (Closing, Open questions)
-- R1806: 88 (Opening, What is claimed); 257 (2, One relation); 1026 (4, J in an aggregate); 1487 (5, From the single vantage); 1724 (6, K and N relation spaces); 4108 (Closing, What is ours)
-- R1807: 257 (2, One relation); 533 (2, More facings: the shape held whole); 559 (2, Packaging is a way of writing); 1002 (4, J, the read's distortion); 1040 (4, J and the count of facings); 2739 (11, What no record tells)
+- R1805: 107 (Opening, Where it stands); 951 (4, Which K a read uses); 973 (4, K is the connection to physics); 4101 (16, The cycle's own claims); 4162 (Closing, Open questions)
+- R1806: 88 (Opening, What is claimed); 257 (2, One relation); 1026 (4, J in an aggregate); 1505 (5, From the single vantage); 1742 (6, K and N relation spaces); 4126 (Closing, What is ours)
+- R1807: 257 (2, One relation); 533 (2, More facings: the shape held whole); 559 (2, Packaging is a way of writing); 1002 (4, J, the read's distortion); 1040 (4, J and the count of facings); 2757 (11, What no record tells)
 - R1808: 257 (2, One relation); 1040 (4, J and the count of facings)
+- R1809: 1052 (4, If a thing is written in levels)
 
 ## Runs the paper cites
 
 `runs/rw-map/checks.sh` reruns those with a saved output and compares.
 
+- `runs/cfk/cfk.py`: lines 1052
+- `runs/cfk/cfk2.py`: lines 1052
 - `runs/closing-thumb/check.py`: lines 257, 290
-- `runs/eight/check.py`: lines 1750
-- `runs/even-acts/check.py`: lines 2797
+- `runs/eight/check.py`: lines 1768
+- `runs/even-acts/check.py`: lines 2815
 - `runs/facings-write/aggregate.py`: lines 1040
 - `runs/facings-write/check.py`: lines 257
-- `runs/kick/check.py`: lines 3264
+- `runs/kick/check.py`: lines 3282
 - `runs/linear-premise/negative.py`: lines 397
-- `runs/orientation/check.py`: lines 1290
-- `runs/orientation/given.py`: lines 1308
-- `runs/orientation/shared.py`: lines 1327
-- `runs/pair-three-parties/eight.py`: lines 1402
-- `runs/pair-three-parties/gap-eight.py`: lines 1414
-- `runs/pair-three-parties/half-point.py`: lines 1385
-- `runs/pair-three-parties/primes.py`: lines 1437
-- `runs/pair-three-parties/why-three.py`: lines 1423
-- `runs/place-across/check.py`: lines 2596
-- `runs/prime-guidepost/reproduce.sh`: lines 2157
-- `runs/prime-share/`: lines 2157
-- `runs/prime-share/beyond.py`: lines 2139
-- `runs/prime-share/packaging.py`: lines 1964
-- `runs/pull/check.py`: lines 3218
-- `runs/read-alone/centre-unit.py`: lines 1654
-- `runs/read-alone/plank.py`: lines 1624
-- `runs/read-alone/resolver.py`: lines 1685
-- `runs/read-alone/tube.py`: lines 1640
+- `runs/orientation/check.py`: lines 1308
+- `runs/orientation/given.py`: lines 1326
+- `runs/orientation/shared.py`: lines 1345
+- `runs/pair-three-parties/eight.py`: lines 1420
+- `runs/pair-three-parties/gap-eight.py`: lines 1432
+- `runs/pair-three-parties/half-point.py`: lines 1403
+- `runs/pair-three-parties/primes.py`: lines 1455
+- `runs/pair-three-parties/why-three.py`: lines 1441
+- `runs/place-across/check.py`: lines 2614
+- `runs/prime-guidepost/reproduce.sh`: lines 2175
+- `runs/prime-share/`: lines 2175
+- `runs/prime-share/beyond.py`: lines 2157
+- `runs/prime-share/packaging.py`: lines 1982
+- `runs/pull/check.py`: lines 3236
+- `runs/read-alone/centre-unit.py`: lines 1672
+- `runs/read-alone/plank.py`: lines 1642
+- `runs/read-alone/resolver.py`: lines 1703
+- `runs/read-alone/tube.py`: lines 1658
 - `runs/read-alone/two.py`: lines 225
-- `runs/record-in-part/check.py`: lines 3536
-- `runs/sharing-k/check.py`: lines 2578
-- `runs/space-read/check.py`: lines 2564
-- `runs/two/two_thumbs.py`: lines 2510
-- `runs/unseen-sign/check.py`: lines 1454
-- `runs/untold-time/check.py`: lines 2760
-- `runs/untold/check.py`: lines 2739
-- `runs/vsk/engine-check.mjs`: lines 3374
+- `runs/record-in-part/check.py`: lines 3554
+- `runs/sharing-k/check.py`: lines 2596
+- `runs/space-read/check.py`: lines 2582
+- `runs/two/two_thumbs.py`: lines 2528
+- `runs/unseen-sign/check.py`: lines 1472
+- `runs/untold-time/check.py`: lines 2778
+- `runs/untold/check.py`: lines 2757
+- `runs/vsk/engine-check.mjs`: lines 3392
 - `runs/which-k/aggregate.py`: lines 1026
 - `runs/which-k/check.py`: lines 951
 - `runs/which-k/criteria.py`: lines 983
-- `runs/xxx/`: lines 4197
+- `runs/written-levels/leftover.py`: lines 1052
+- `runs/xxx/`: lines 4215
 
 ## References not opened
 
@@ -884,8 +889,10 @@ read again.
 - Hurwitz, A. (1919). *Vorlesungen über die Zahlentheorie der Quaternionen.* Berlin: Springer. (Not …
 - Kronecker, L. (1853). Über die algebraisch auflösbaren Gleichungen. *Monatsberichte der Königlich Preussischen Akademie der Wissenschaften zu …
 - Langlands, R. P. (1970). Problems in the theory of automorphic forms. In *Lectures in Modern Analysis and Applications III*, Lecture Notes in …
+- Levitt, H. (1971). Transformed up-down methods in psychoacoustics. *Journal of the Acoustical Society of America* 49(2B), 467–477. (Not …
 - Lipschitz, R. (1886). *Untersuchungen über die Summen von Quadraten.* Bonn: Max Cohen. (Not …
 - Locatello, F., Bauer, S., Lucic, M., Rätsch, G., Gelly, S., Schölkopf, B. and Bachem, O. (2019). Challenging common assumptions in the unsupervised …
+- Robbins, H. and Monro, S. (1951). A stochastic approximation method. *Annals of Mathematical Statistics* 22(3), 400–407. (Not …
 - Schrödinger, E. (1944). *What Is Life? The Physical Aspect of the Living Cell.* Cambridge: Cambridge University Press. (Not …
 - Serret, J.-A. (1848). Sur un théorème relatif aux nombres entiers. *Journal de Mathématiques Pures et Appliquées* 13, 12–14. (Not …
 - Stevens, S. S. (1946). On the theory of scales of measurement. *Science* 103(2684), 677–680. (Not …

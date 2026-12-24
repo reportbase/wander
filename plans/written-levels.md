@@ -1,10 +1,18 @@
-# Written levels: a proposal held (R1809, not ruled)
+# Written levels: R1809, ruled as a conditional, its premise held
 
 *Written 23 December 2026 (Claude), on Tom's "what if every relation space needs a reader that writes it.  every read is
 throttled to a k so that j is not distorted more than allowed by the aggregation."; "let's sit on this and try to get
 clear on the logic chain.  lots of moving parts."; and, of the wording below, "yes, keep it beside R1809". An internal
 working document (R1203). Nothing here is ruled, and the paper does not carry it; where it differs from *Reads and
 Writes*, the paper stands. Tom asked that the word "judge" not be used (23 Dec 2026), so it is not used here.*
+
+## Ruled (24 Dec 2026)
+
+Tom: "split it"; of the wording offered, "Add and record". The mechanism is ruled as a conditional, in *Reads and
+Writes* §4 "If a thing is written in levels" (claim C4.16): if a thing is written in levels, a cycle finds the K its
+writes need from its own count, K flowing up as a bound and the criterion down, only the whole's chosen. The premise,
+that every level of a thing is read and written (step 5 of the chain), is held, not ruled: it waits on something outside
+the series' own model. The text below is the record of how it got there.
 
 ## R1809 as offered and held
 

@@ -51,13 +51,14 @@ held notes", a floor and no ceiling, and on 24 Dec what pays for levels, the lim
 flows up, the parts' K setting how many levels and how large, and correlated parts, the errors' independence and not the
 parts' what the √m needs, and a cycle's own leftover, whether its last write held told by reading the thing again one
 bit finer, and a cycle finding its own K from that count, and the criterion handed down a nest of cycles, only the top's
-chosen; and "update the chain", the nine steps brought up to date with a reworded R1809 offered).* The proposal held as
-R1809 (written levels, K handed down), its nine-step logic chain with what each step rests on, the moving parts, the
-scratch run's numbers, and three refinements held with it: the whole as the one, the most discrete, the count times J
-about level down the chain; the descent a ladder of relation spaces, not one itself (held against missed a made one, the
-levels composing by scaling); and "J is the write's, K the level of discreteness", whether a write held told only
-against something finer. Not ruled; the paper does not carry it. Listed under "Held, not ruled" on the state page. The
-word "judge" is not used in it (Tom).
+chosen; and "update the chain", the nine steps brought up to date with a reworded R1809 offered; "split it", "Add and
+record": R1809 ruled as a conditional on 24 Dec 2026, its premise held).* The proposal held as R1809 (written levels, K
+handed down), its nine-step logic chain with what each step rests on, the moving parts, the scratch run's numbers, and
+three refinements held with it: the whole as the one, the most discrete, the count times J about level down the chain;
+the descent a ladder of relation spaces, not one itself (held against missed a made one, the levels composing by
+scaling); and "J is the write's, K the level of discreteness", whether a write held told only against something finer.
+Not ruled; the paper does not carry it. Listed under "Held, not ruled" on the state page. The word "judge" is not used
+in it (Tom).
 
 *`nested-levels.html` (23 Dec 2026, Tom: "what if every relation space needs a reader that writes it.  every read is throttled to a k so that j is not distorted more than allowed by the aggregation."; "let's sit on this and try to get clear on the logic chain.  lots of moving parts.   would a demo help?"; "yes, build the demo").* A working figure for a proposal held (R1809 offered, not ruled). The model is R1804's: a relation a turn in a half turn, composed by adding turns, written at K by taking its slot's middle. N parts (16, 64, 256) read into one whole at the whole's K (4, 8, 16), written once (left) and in levels (right: 8 · 8, 4³, 2⁶ and the like), each level's items written at that level's K before they are composed into the level above. "Each level to its own limit": from the top down, each level's K the least at which its m written parts land in the slot of the level above all but the misses allowed (0.1, 0.2, 0.3), searched by binary search over 3,000 seeded draws (seed 1809, the same draws for every K tried). "The whole held": every level's K scaled by one factor until the whole misses no more than allowed. Then wholes are drawn live, 40 a frame, the whole's miss rate counted; each row a bar of its K slots with the first item's true relation (a line) and written one (a dot, blue in the true one's slot, red in another). At N = 64, K = 8, misses 0.2: one level K 73 at the parts, the whole missing 0.20; 4³ each to its own limit K 107, 45, 19 and the whole missing 0.29; 2⁶ with the whole held K 312 at the parts (the scratch run gave 332, the draws differ). Params `N`, `pack` (an index into the packagings), `K`, `q`, `mode` (`whole`). Hook `window.__nest` (`ready()`, `flat`, `nested`, `throttle`, `missRate`). No text on it (21 Dec rule).
 

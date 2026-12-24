@@ -10602,6 +10602,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   comparer's criterion; the √n is not. Checked in `runs/facings-write/aggregate.py`: 3.4 and 8.25 times finer for a
   fifth and a tenth missed, levelling off from 2 to 128 facings across; K telling the count growing as (n − 1)^0.52 to
   0.54, n·J level. Classical pieces, the assembly not searched. Refines R1807, R1804, R1659. No new number (R1698).
+- **R1809** (24 Dec 2026; Tom: "what if every relation space needs a reader that writes it.  every read is throttled to
+  a k so that j is not distorted more than allowed by the aggregation.", offered 23 Dec and held; of the split offered
+  after the chain was brought up to date, "split it"; of the wording offered, "Add and record"). Ruled as a conditional.
+  The wording: if a thing is written in levels, each level's kept values composed into the next, a cycle tells whether
+  its last write held by reading the thing again one bit finer, finds from that count alone the K its writes need (the
+  parts' about 1.2√m times the whole's at a fifth missed, 2.4√m at a tenth), and, nested, K flows up and the criterion
+  down: the parts' K bounds every level above, and only the whole's criterion is chosen, each level below finding its
+  own from the level above. Held, not ruled: that every level of a thing is read and written. Checks:
+  `runs/written-levels/leftover.py` (exact), CFK runs 1 and 2 (`runs/cfk/`, ten predictions written first, all held).
+  The √m needs the writes' errors independent (physics'); the coarsest K that holds is the cycle's rule's; the criterion
+  handed down is the whole setting its middles' K. Classical pieces (Bennett 1948; Widrow 1956; Levitt 1971; Robbins and
+  Monro 1951; an error budget); the assembly not searched. Refines R1804, R1808, R1671, R1803. No new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -13298,6 +13310,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **R1809 recorded, ruled as a conditional** (24 Dec 2026; Tom: "split it"; "Add and record"): *Reads and Writes* §4 "If
+  a thing is written in levels" (a new paragraph); claim C4.16; two references (Levitt 1971, Robbins and Monro 1951),
+  not opened; the state page (a limit; item 10 now the premise held); `plans/written-levels.md` (ruled, the premise
+  held); CLAUDE.md (a new rule, two file-list lines); `docs/files.md`, the changes file. The premise, every level of a
+  thing read and written, held, not ruled.
 - **R1809's chain brought up to date** (24 Dec 2026; Tom: "update the chain"): in `plans/written-levels.md`, the nine
   steps with what the runs since show; which way K flows settled as two things, K up as a bound from the parts and the
   criterion down from the whole; "least" moved into the cycle's rule; the independence sharpened to the writes' errors;

@@ -1049,6 +1049,24 @@ at a difference of 0.2, 0.034 to 0.043 at 0.4). It is the same √n as an aggreg
 (R1659); the level is the comparer's criterion, the √n is not. The pieces are classical (the variance of a mix with unit
 weights; a 1/n share found against quantization noise); the assembly is not searched; there is no new number (R1698).
 
+*If a thing is written in levels* (R1809). If a thing is written in levels, each level's kept values composed into the
+next, three things follow for a cycle, and none needs a comparer outside it. First, a cycle tells whether its last write
+held by reading the thing again about the kept slot's middle, one bit finer than it wrote: the leftover lies in a slot
+by home exactly when the write held (exact; `runs/written-levels/leftover.py`). At the write's own K it cannot tell, and
+a cycle that reads only changes never can. Second, moving its K by that count alone, a step finer after a miss and a
+fraction of a step coarser after a hold, it finds the K its writes need: the parts' K about 1.2√m times the whole's with
+a fifth missed, about 2.4√m with a tenth (`runs/cfk/cfk.py`). The √m is J in an aggregate's, and the constant is the
+criterion's. Third, nested, K flows up and the criterion flows down. The parts' K bounds every level above them: no
+criterion holds a whole that the parts could not hold written flat (K₁ below 1.15√(m₁m₂)·K₃). Only the whole's criterion
+is chosen, and each level below finds its own from the count of the level above (`runs/cfk/cfk2.py`). These are one free
+number seen two ways, the criterion handed down being the whole setting its middles' K. The √m needs the writes' errors
+independent, not the parts: parts alike to within a slot write the same error, and K must then grow as m. Whether a
+thing's parts are so is physics'. That a cycle settles at the coarsest K that holds is its rule's, an economy put in.
+Whether things are written in levels at all is not said here; it is held, not ruled (R1809), and how things aggregate
+stays open (R1671). The pieces are classical: the lumping variance (Bennett 1948; Widrow 1956), the up-down staircase
+(Levitt 1971; Robbins and Monro 1951), and an error budget, the levels' lumpings adding in quadrature. The assembly is
+not searched, and there is no new number (R1698).
+
 **Things aggregate; how is not known.** Writes put together are larger things: their faces may cancel, as in a pull
 whose parts sum to no single direction (Part III), or give one collective face. How they aggregate is physics and
 open; no mechanism is proposed (R1671).
@@ -4433,6 +4451,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Lehmer, D. H. (1933). A note on trigonometric algebraic numbers. *American Mathematical Monthly* 40(3), 165–166.
 - Leibniz, G. W., and Clarke, S. (1717). *A Collection of Papers … Relating to the Principles of Natural Philosophy and
   Religion.* London.
+- Levitt, H. (1971). Transformed up-down methods in psychoacoustics. *Journal of the Acoustical Society of America*
+  49(2B), 467–477. (Not opened.)
 - Lie, S. (1880). Theorie der Transformationsgruppen I. *Mathematische Annalen* 16, 441–528.
 - Lindemann, F. (1882). Ueber die Zahl π. *Mathematische Annalen* 20, 213–225.
 - Liouville, J. (1850). Extension au cas des trois dimensions de la question du tracé géographique. Note VI in
@@ -4467,6 +4487,8 @@ order, the map from the records and the checklist of what must survive are in `p
   125, 522–538.
 - Rieger, D., Günzler, S. et al. (2023). Fano interference in microwave resonator measurements. Data: Zenodo
   10.5281/zenodo.7767046.
+- Robbins, H. and Monro, S. (1951). A stochastic approximation method. *Annals of Mathematical Statistics* 22(3),
+  400–407. (Not opened.)
 - Rodrigues, O. (1840). Des lois géométriques qui régissent les déplacements d'un système solide dans l'espace. *Journal
   de Mathématiques Pures et Appliquées* 5, 380–440.
 - Rokhlin, V. A. (1961). Exact endomorphisms of a Lebesgue space. *Izvestiya Akademii Nauk SSSR, Seriya
