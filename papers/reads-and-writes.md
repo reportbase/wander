@@ -1022,8 +1022,8 @@ too much, or enough. Saying so takes a test, whether a write holds or an aggrega
 happens in the world. So the K at which a thing holds is that thing's. It is expected, and not shown, that it differs
 widely from one physical system to another (Tom: "it probably very different for different physical systems. each one
 finds that point itself, probably."), that some systems find their own K and others are handed it, and that the point
-may be a band that depends on the past. The series' own models do both: a K is found from its own writes and goes as
-one over the streams' jitter in one (§5a) and about as one over the root of their drift in another
+may be a band that depends on the past. In the series' own models K is found, from the count of its own writes, and
+goes as one over the streams' jitter in one (§5a) and about as one over the root of their drift in another
 (`plans/owj-plan.md`), so with the test and the disturbance changed the law K follows changes too. Of five physical
 systems looked at, two find their own count of places, a turning ring of fluid and a crystal's faces, and by different
 laws (`plans/own-k.md`). A sheet of small magnets is told by heat how fine a K it can hold, one over the spread as in
