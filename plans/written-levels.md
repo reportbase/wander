@@ -209,6 +209,8 @@ level the J of the level above as its criterion determines the nest with no numb
 of the parts' over two written levels and the eleventh over three (`runs/cfk/cfk6.py`, `cfk7.py`)." That is Tom's to
 rule; until then the paper stands as ruled.
 
+**Added** (24 Dec 2026, Tom: "yes"): the sentence is in §4, recorded under R1810, with C4.25.
+
 **Added** (24 Dec 2026, Tom: "Add and record"): the sentence is in §4, recorded under R1809.
 
 ## The chain brought up to date a fourth time (24 Dec 2026, after MBY and MBM runs 1 to 3)

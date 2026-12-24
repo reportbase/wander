@@ -847,3 +847,8 @@ vantages, the mechanism, the order, what is claimed and where it stands. No clai
 add the table under the first page"). Working it out found a fault in the day's earlier passage: the joined ring alone
 does not set α to 0. §3's passage is rewritten as "A renaming in place of the peak", the first page's third premise
 and "The turn" with it, and C3.11. C0.5 added. No ruling changed.*
+
+*24 December 2026: R1810 extended (Tom, of the sentence offered after the moving byte, "yes"). §4 "Whether K is too
+small is physics' to say" adds the moving byte: built bit by bit against a moving stream the cycle's K goes as OWJ's; on
+the Jena wind it is set by the wind's own times to leave a slot, written over its spells, the cycle's K and not the
+wind's. C4.25 added. The state page is unchanged: no premise, limit or item for Tom moved. No new number (R1698).*
