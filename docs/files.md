@@ -113,11 +113,12 @@ flows up, the parts' K setting how many levels and how large, and correlated par
 parts' what the √m needs, and a cycle's own leftover, whether its last write held told by reading the thing again one
 bit finer, and a cycle finding its own K from that count, and the criterion handed down a nest of cycles, only the top's
 chosen; and "update the chain", the nine steps brought up to date with a reworded R1809 offered; "split it", "Add and
-record": R1809 ruled as a conditional on 24 Dec 2026, its premise held; "search for a test", a thin search, none
-found).* The proposal held as R1809 (written levels, K handed down), its nine-step logic chain with what each step rests
-on, the moving parts, the scratch run's numbers, and three refinements held with it: the whole as the one, the most
-discrete, the count times J about level down the chain; the descent a ladder of relation spaces, not one itself (held
-against missed a made one, the levels composing by scaling); and "J is the write's, K the level of discreteness",
+record": R1809 ruled as a conditional on 24 Dec 2026, its premise held; "search for a test", a thin search, none found;
+"update the chain" again, after OWJ and CFK runs 3 and 4, the top's criterion its own J and a reworded C4.16 sentence
+offered).* The proposal held as R1809 (written levels, K handed down), its nine-step logic chain with what each step
+rests on, the moving parts, the scratch run's numbers, and three refinements held with it: the whole as the one, the
+most discrete, the count times J about level down the chain; the descent a ladder of relation spaces, not one itself
+(held against missed a made one, the levels composing by scaling); and "J is the write's, K the level of discreteness",
 whether a write held told only against something finer. Not ruled; the paper does not carry it. Listed under "Held, not
 ruled" on the state page. The word "judge" is not used in it (Tom).
 

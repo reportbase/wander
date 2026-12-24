@@ -137,6 +137,40 @@ composed, and none on measured data. It names no number of its own: the √m is 
 Widrow), the constants the criterion's, and the staircase and the error budget classical methods (Levitt 1971; cascade
 control). So if it is ruled, it is ruled as a mechanism with its premises named, and no new number (R1698).
 
+## The chain brought up to date again (24 Dec 2026, after OWJ and CFK runs 3 and 4)
+
+*Tom: "update the chain", a second time. The section above is the chain as of the split; this gives only what moved
+since, from OWJ runs 1 and 2 (`plans/owj-plan.md`) and CFK runs 3 and 4 (`plans/cfk-plan.md`). Held, not ruled; no paper
+text changed.*
+
+| # | Step | What moved |
+| --- | --- | --- |
+| 4 | So a whole holds its slot only if its parts are read about √m finer. | unchanged in the √m; the constant is no longer only a chosen criterion's: with the criterion its own J the constant comes out of J (CFK run 3) |
+| 6 | Each read is throttled to the least K that keeps the level above holding. | the criterion the throttle aims at can be the cycle's own J, settled at 1.06 to 1.11 times J under every drift law tried (OWJ runs 1 and 2) and 0.99 to 1.01 in a nest (CFK runs 3 and 4); the coarsening rule is still put in, and with it the economy |
+| 7 | K is handed down. | K flows up, now with no criterion chosen: a whole held at its own J needs parts finer as the cube of its K, K₁ > 0.230 √(m₁m₂) K₃/J(K₃), tested on both sides (CFK run 4: above it the whole at J, below it at the parts' floor 0.230 A; 7.97 times for a doubling) |
+| 9 | Each level throttled to its own limit, the whole holds less often. | answered further: with the whole's criterion its own J and the middles' handed down, the whole holds at J exactly where its parts allow (CFK runs 3 and 4) |
+
+**The moving parts, now.**
+- **Where the top's criterion comes from: no longer a chosen number.** It can be the whole's own J, q₃ = J(K₃), and the
+  nest then holds its whole there with nothing numeric chosen (CFK run 3). What replaces the choice is a premise with no
+  number in it: that a write may miss as often as its read already misses of the whole. A miss rate and J are not the
+  same kind of quantity, and equating them is the premise; equality is a balance between the two, not the least total
+  error (OWJ's search).
+- **What is left is the thing's.** With the criterion its own J, the K a cycle finds is set by what it holds: for a
+  drifting stream, by the drift, as σ^(−α/(α+2)) for a drift of stable index α (OWJ run 2); in a nest, by the parts' K,
+  the whole's K and the part counts (CFK runs 3 and 4). And partly by the cycle itself: the exponent is the first
+  passage's because the cycle re-lays its slots after a miss (OWJ run 1, seen after; run 2, predicted and met).
+- **Still put in:** that every level of a thing is read and written (step 5, held); that the criterion is the cycle's
+  own J (a premise, no number); the cycle's coarsening rule; and the thing's Ks and counts (physics'). What makes a
+  level stays open (R1763, R1671).
+- **Twice a threshold was guessed** (CFK run 3's L5, run 4's M3): both killed as written, the results they guessed at
+  seen after. Every threshold is now to be worked from the law or the staircase first.
+
+**What the ruled text would need, if this were ruled** (offered, held; not ruled). §4 "If a thing is written in levels"
+(C4.16, R1809) says "Only the whole's criterion is chosen". On these runs it would read: "Only the whole's criterion is
+put in, and it can be the whole's own J, so that no number is chosen; then the parts' K a whole needs grows as the cube
+of the whole's K, K₁ > 0.230 √(m₁m₂) K₃/J(K₃)." That is Tom's to rule; until then the paper stands as ruled.
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous

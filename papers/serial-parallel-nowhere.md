@@ -13331,6 +13331,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **R1809's chain brought up to date again** (24 Dec 2026; Tom: "update the chain"; in `plans/written-levels.md`): what
+  moved since the split, from OWJ runs 1 and 2 and CFK runs 3 and 4; the top's criterion no longer a chosen number, it
+  can be the whole's own J, a premise with no number in it; what is left is the thing's (the drift, the parts' and
+  whole's K, the counts) and partly the cycle's own re-laying; the bound K₁ > 0.230 √(m₁m₂) K₃/J(K₃), the cube, tested;
+  still put in: step 5, the closure, the coarsening rule, the thing's Ks; a reworded sentence for C4.16 offered and
+  held; not ruled.
 - **CFK run 4, the bound tested: four held, M3 killed as written** (24 Dec 2026; Tom: "plan run 4"; predictions
   committed first, fe07e24): the parts' K swept across K₁ > 0.230 √(m₁m₂) K₃/J(K₃) at K₃ = 8 and 16; above it the whole
   missed 1.00 to 1.01 times its own J, below it at its parts' floor (1.01 to 1.03 times 0.230 A), the bound 7.97 times
