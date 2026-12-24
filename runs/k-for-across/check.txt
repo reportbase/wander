@@ -1,0 +1,18 @@
+1. The ordinary case: a read's centre is its pole. Steps 4 to 6 of the argument, place by place
+   the centre of the read of two centres is where their reads cross: 1968 tried, 0 wrong
+   where p's axis meets a read, by one step along that read alone: 1968 tried, 0 wrong
+
+2. Not its own: each read given a pairing of its own by some move of the whole, chosen read by read
+   what lies across from one home on three reads: on one read in 56 choices of 500
+
+3. Not of every read: the band, a^2 + b^2 - c^2 above 0. K places that hold a read whole
+   of 23220 reads tried by two of their places, 11116 have them and 12104 have none
+
+4. How many places there can be. Pairings a place never keeps, on remainders at p (places up to a multiple)
+   p =  3: a pair, 4 places, across from themselves 0; with a third, 13 places, at the least 4
+   p =  5: a pair, 6 places, across from themselves 2; with a third, 31 places, at the least 6
+   p =  7: a pair, 8 places, across from themselves 0; with a third, 57 places, at the least 8
+   p = 11: a pair, 12 places, across from themselves 0; with a third, 133 places, at the least 12
+   p = 13: a pair, 14 places, across from themselves 2; with a third, 183 places, at the least 14
+   p = 19: a pair, 20 places, across from themselves 0; with a third, 381 places, at the least 20
+   p = 23: a pair, 24 places, across from themselves 0; with a third, 553 places, at the least 24

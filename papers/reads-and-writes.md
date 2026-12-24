@@ -757,6 +757,35 @@ mathematician has read it. Its pieces are classical, and the steps from the plac
 stated, on a thin search (six web searches). Not shown: whether other planes would be possible with nothing said of
 what lies across.
 
+*The K places in place of the clause.* On every read looked at so far, that each place has one across and that K
+places hold the read whole came to the same. So the clause can be folded into the K places, if they are said of every
+read: *on each read, one move takes every place to the next; from any home K steps come to another place, and K more
+come home; and moves carry a read's places along.* What lies across is then where the K places end. That it is one
+place, never the home itself, and that each is across from the other are said in that. That it changes without a jump
+from read to read comes out.
+
+The argument, in short. A read with such steps closes, so any two reads cross. Going once round a read, K steps and K
+more, leaves each of its places and is still a move of the whole. It is a reflection, with that read as its axis and a
+centre off it: were it to draw the other places toward the centre or toward the axis, it would do so on both sides
+alike, and on a read through the centre the K steps change the two ends over, so it would have to do both. So each
+read has one centre, and what lies across from that centre is that read. Take two reads through any place. The read
+through their two centres has a centre of its own, and it has to lie on both, so it is the place begun with. So every
+place is a centre, and what lies across from it, over all reads, is one read. From there the last passage's end does
+the rest, in fewer steps: every place can be carried to every other, crossing names the ratios, the moves are the
+turns, and the law is the Cauchy.
+
+*That no member is preferred comes out too.* Every home is like every other. Name a, b and c so that each lies across
+from the others, as a home and where its K steps end are. Three such always exist, any three such are alike, and turns
+carry them to one another in any order. Members set at other angles would not be alike, so the naming has to be said.
+So the read would rest on two things, that a third is possible and the K places. The cost is said plainly. The K
+places are asked of every read and not only of those between members, which the band shows is needed. That they end at
+a place which has the home as its own end is put in and no longer comes out. And the choice of K stays the thing's.
+For a pair alone this gives only the change of names, and mixture is the third's ("Which pairs a third could join",
+above). An argument on paper, read for a break by a second Claude and by no mathematician; not ruled, and the first
+page is as it was. Two web searches did not find it stated; planes other than the ordinary one can have what lies
+across be a read for every home, so that by itself would not do (`plans/k-for-across.md`,
+`runs/k-for-across/check.py`).
+
 **One function, two uses.** The classical Cauchy is the baseline: every fact and number here agrees with it, and a
 statement that did not would be a fault (R1699). Classical statistics takes the Cauchy as a write, the law of a record:
 where draws land, each an amount in a unit, counted against a declared total with π in it, the centre and the scale

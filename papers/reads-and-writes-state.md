@@ -128,6 +128,9 @@ Held, not ruled:
    timing found is long enough to tell, and the words found ("irregular", "non-periodic") lean against a clock
    (`plans/baf-plan.md`).
 4a. The words used two ways in Part I are all ruled (R1820 to R1823, R1825), and Parts II and III use them so.
+5. Whether the first page puts in two things for the read and not three: a third possible, and K places on every read,
+   from which one place across and no member preferred come out (§2 "The K places in place of the clause"; C2.27; the
+   wording is in `plans/k-for-across.md`).
 
 ## Open questions
 

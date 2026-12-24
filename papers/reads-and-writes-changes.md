@@ -1012,3 +1012,7 @@ C4.27 already named both and is unchanged. No new number (R1698).*
 "One premise in place of two" now says that its three kinds of stage take nearness, and that the band is a fourth
 without it. The table's row on more than one place across follows. C2.26 added, C2.19 changed. The state page is
 unchanged: no premise, limit or item for Tom moved. No new number (R1698).*
+
+*24 December 2026: "The K places in place of the clause" added to §2 (Tom: "yes, work out whether K can replace that
+clause"). It argues that K places on every read give one place across, and that no member is preferred. Not ruled, so
+the first page is unchanged; the state page has it as an item for Tom. C2.27 added. No new number (R1698).*
