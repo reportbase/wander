@@ -171,6 +171,8 @@ text changed.*
 put in, and it can be the whole's own J, so that no number is chosen; then the parts' K a whole needs grows as the cube
 of the whole's K, K₁ > 0.230 √(m₁m₂) K₃/J(K₃)." That is Tom's to rule; until then the paper stands as ruled.
 
+**Added** (24 Dec 2026, Tom: "Add and record"): the sentence is in §4, recorded under R1809.
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous
