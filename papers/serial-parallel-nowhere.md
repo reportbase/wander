@@ -13322,6 +13322,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **CFK run 3, a nest with no chosen number: four held, L5 killed as written** (24 Dec 2026; Tom: "plan the nest run";
+  predictions committed first, 88275d3): run 2's nest with the whole's criterion its own J and the middles' handed down;
+  the whole held at its own J (0.99 to 1.00), the handed-down criterion 1.05 to 1.08 times run 2's law with q₃ = J(K₃),
+  the same for one A (2%) and for one J(K₃)/A (3%), the parts' K needed growing as the cube of the whole's; L5 killed as
+  written: nest c, twice past the bound, ran its criterion to the cap (0.448) and missed 1.31 times its J, where 3 times
+  was written without working it from the law (the law at the cap gives 1.26); the bound not counted as tested; noted in
+  `plans/written-levels.md`; held, not ruled.
 - **OWJ searched: a criterion taken from J, not found on a thin search** (24 Dec 2026; Tom: "yes"; four searches, in
   `plans/owj-plan.md`): the balance of two errors is classical (a finite difference's step where truncation meets
   rounding, ε^(1/(k+2)), the same form as OWJ's α/(α + 2); a delta modulator's step between granular noise and slope

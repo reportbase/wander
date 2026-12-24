@@ -155,3 +155,79 @@ the middles' own count turning the criterion into a K; the two are one free numb
 budget, the levels' lumpings adding in quadrature, classical; nested loops of this kind are cascade control. The top's
 criterion is still chosen: the nest moves the choice to the top and nowhere else.
 
+
+### Run 3: predictions (24 Dec 2026, Tom: "plan the nest run"; written and committed before the run)
+
+**The question.** Run 2 left one number chosen in the nest: the whole's criterion q₃. OWJ showed a cycle can take its
+criterion from its own J and settle there (`plans/owj-plan.md`). Run 3 puts the two together: the whole's criterion is
+J at the whole's own K, q₃ = J(K₃) = 1 − sinc²(π/2K₃), and the middles' criterion is handed down from the whole's count
+as in run 2. Then nothing numeric is chosen in the nest; what is left is the thing's: its parts' K₁, its whole's K₃
+(physics', R1801), and how many parts each level composes.
+
+**The nest.** Run 2's, unchanged but for q₃: parts m₁ turns kept at K₁; middles kept at K₂, moved by the middles' own
+counts at q₂; the whole composes m₂ middles and is kept at K₃; the whole's cycle moves q₂ by the whole's own count, at
+q₃ = J(K₃). Every count is the cycle's own leftover read one bit finer.
+
+**The argument.** Run 2's law with q₃ = J(K₃): q₂ = c / √((J(K₃)/A)² − c), A = √(m₁m₂) · K₃/K₁, c = 0.0529, and
+K₂ = q₂ K₁/(0.230 √m₁). Three things follow:
+- the handed-down criterion depends on the nest only through J(K₃)/A, about π²K₁/(12 √(m₁m₂) K₃³);
+- it exists only when J(K₃) > 0.230 A, that is K₁ > 0.230 √(m₁m₂) K₃ / J(K₃), about 0.28 √(m₁m₂) K₃³: a whole read
+  finer needs its parts finer as the cube of its K, where a chosen criterion needed them finer as its K;
+- below that no criterion handed down holds the whole at its own J.
+
+| nest | K₁ | m₁ | m₂ | K₃ | A | J(K₃) | J(K₃)/A | q₂ | K₂ | bound on K₁ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| a | 1024 | 4 | 4 | 8 | 0.0313 | 0.01279 | 0.409 | 0.156 | 348 | 576 |
+| b | 2048 | 16 | 4 | 8 | 0.0313 | 0.01279 | 0.409 | 0.156 | 348 | 1151 |
+| c | 512 | 4 | 4 | 8 | 0.0625 | 0.01279 | 0.205 | none | – | 576 |
+| d | 8192 | 4 | 4 | 16 | 0.0078 | 0.00321 | 0.411 | 0.156 | 2769 | 4588 |
+
+**Measured.** Run 2's script with q₃ = J(K₃); 100,000 acts a nest (the whole misses about one act in eighty at K₃ = 8,
+one in three hundred at 16), five seeds, settled over the last half (q₂ and K₂ geometric), then the mean of the five.
+
+**Predictions.**
+- **L1.** Nests a, b, d: the whole's miss rate within 15% of J(K₃) (0.01279 at K₃ = 8, 0.00321 at 16).
+- **L2.** Nests a, b, d: the handed-down q₂ within 25% of the table's (0.156).
+- **L3.** Nests a and b, one A with the parts split differently: q₂ within 15% of each other.
+- **L4.** Nest d, a whole read twice as finely with parts eight times finer: q₂ within 15% of nest a's.
+- **L5.** Nest c, the parts too coarse for the whole's own J: q₂ runs to its cap (settled above 0.45) and the whole
+  misses at least three times J(K₃).
+
+**Kills.** L1 killed: the nest does not hold its whole at the whole's own J. L2 or L3 killed: the handed-down criterion
+is not run 2's law with q₃ = J(K₃). L4 killed: the criterion does not go by J(K₃)/A, and the cube bound does not stand.
+L5 killed: the bound is not the nest's.
+
+**What it cannot show.** Every check is on the series' own model. That q₃ = J(K₃) is a premise with no number in it,
+as in OWJ. K₁, K₃ and the part counts are the thing's and put in. The pieces are classical (the staircase; an error
+budget); with OWJ's search, a criterion read from J was not found, new only as an assembly, thin (R1806).
+
+### Run 3 (24 Dec 2026)
+
+`python3 -I runs/cfk/cfk3.py | diff - runs/cfk/run3.txt` (90 s). L1 to L4 held; **L5 killed as written**.
+
+- **L1 held.** The whole missed 0.01280, 0.01282 and 0.00319 in nests a, b and d, against its own J of 0.01279, 0.01279
+  and 0.00321 (0.99 to 1.00).
+- **L2 held.** The handed-down q₂: 0.1683, 0.1655 and 0.1633 against 0.1563, 0.1563 and 0.1555 (1.05 to 1.08 above, as
+  in run 2, where the linear law runs loose at a q₂ this large). The middles' K: 364.6, 362.5, 2,828.6 against 348.0,
+  348.0, 2,768.7.
+- **L3 held.** Nests a and b, one A with the parts split 4 by 4 and 16 by 4: q₂ 0.1683 and 0.1655, within 2%.
+- **L4 held.** Nest d, a whole read twice as finely with parts eight times finer: q₂ 0.1633 against nest a's 0.1683,
+  within 3%. The criterion goes by J(K₃)/A, and the parts' K needed grows as the cube of the whole's.
+- **L5 killed as written.** Nest c: q₂ settled at 0.448 (the threshold 0.45), and the whole missed 0.01671, 1.31 times
+  its J, not the three times written. The thresholds were not worked out from the law. At its cap the middles' K comes
+  to the parts' (511.7 against 512), and the law then gives the whole 0.23 √m₂ K₃ √(1/K₂² + m₁/K₁²) = 0.0161, 1.26 times
+  J(8), against 0.0167 found. So the nest did what the bound says, the criterion ran to its cap and the whole could not
+  come down to its own J, but nest c stands only twice past the bound, not far past it as run 2's nest d did, and the
+  kill as written was mis-set. Seen after; the bound is not counted as tested here.
+
+**What it shows.** With the whole's criterion its own J and the middles' handed down from the whole's count, the nest
+held its whole at its own J (0.99 to 1.00) with nothing numeric chosen: what is left is the thing's, its parts' K, its
+whole's K and its part counts. The handed-down criterion settled where run 2's law puts it with q₃ = J(K₃), the same for
+one J(K₃)/A, and a whole read twice as finely needed parts eight times finer to hand down the same criterion: under its
+own J the parts' K a whole needs grows as the cube of the whole's K, about 0.28 √(m₁m₂) K₃³, where under a chosen
+criterion it grew as K₃. The bound was not cleanly tested (L5).
+
+**What it is not.** Every check is on the series' own model; q₃ = J(K₃) is a premise with no number in it; K₁, K₃ and
+the counts are put in. The cube is the error budget with J's 1/K² put in for the criterion, classical arithmetic; the
+closure is new only as an assembly, thin (R1806).
+

@@ -1,0 +1,8 @@
+CFK run 3: the whole's criterion its own J(K3), the middles' handed down; means over five seeds
+nest  K1    m1  m2  K3  | J(K3)    whole misses ratio | q2 found  predicted  ratio | K2 found  predicted
+a     1024  4   4   8   | 0.01279  0.01280   1.00 |   0.1683     0.1563  1.077 |    364.6      348.0
+b     2048  16  4   8   | 0.01279  0.01282   1.00 |   0.1655     0.1563  1.058 |    362.5      348.0
+c     512   4   4   8   | 0.01279  0.01671   1.31 |   0.4481       none      – |    511.7          –
+d     8192  4   4   16  | 0.00321  0.00319   0.99 |   0.1633     0.1555  1.050 |   2828.6     2768.7
+
+verdict: L1 held, L2 held, L3 held, L4 held, L5 killed
