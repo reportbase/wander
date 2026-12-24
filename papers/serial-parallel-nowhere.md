@@ -13357,6 +13357,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **The two older groups of references checked** (24 Dec 2026; Tom: "yes, check the older mathematics references"; no
+  ruling). The fourteen of the rewrite and of EUC (`plans/references-check.md`, "The two older groups"): six opened,
+  three by abstract, five through later papers. Put right: Denjoy 1932 and 1938 beside Salem; Daniels 1962 beside Parry;
+  the one even measure of a compact group von Neumann's, not Haar's (essay 05). Giampieri and Isola's family is EUC's,
+  r = 2 − λ, checked in fractions (`runs/euc/family.py`). No claim changed; no new number.
 - **The neighbours of the world-of-cycles hypothesis checked** (24 Dec 2026; Tom: "yes, check the neighbours passage"; no
   ruling). *Reads and Writes* §15's ten, named from memory (`plans/references-check.md`, its last section): eight read, of
   them Bombelli and others by abstract; Zuse and Fredkin not opened. Put right: "geometry = order + number" is quoted from

@@ -348,9 +348,9 @@ for the slots, mpmath at 40 digits. Predictions E0 to E9 written first and merge
   a + b ≤ 10⁴ and 3·10⁴ (predicted 58.51 and 72.60), against 24.9 and 28.0 to name one. Along the family the total is
   2 ln(1/c)/(1 − c²) and a pass's entropy times ln(1/c) tends to π²/6 (within 1.6·10⁻¹¹ at c = 2⁻⁴⁰).
 - E0: BIT's limit 0.0310378 bits is (4G/π − ln π)/ln 2, G Catalan's constant, to 10⁻⁴⁰.
-- A reproduction (Euclid; Stern 1858; Brocot 1861; Minkowski 1904; Salem 1943; Parry 1962; Thaler 1983; Yao and
-  Knuth 1975; Giampieri and Isola 2005). The reading: Euclid's fold works on the counts and ends at their common
-  unit; a heat, a total and a whole bit a pass come together only for the doubling of the two.
+- A reproduction (Euclid; Stern 1858; Brocot 1861; Minkowski 1904; Denjoy 1938; Salem 1943; Daniels and Parry 1962;
+  Thaler 1983; Yao and Knuth 1975; Giampieri and Isola 2005). The reading: Euclid's fold works on the counts and ends at
+  their common unit; a heat, a total and a whole bit a pass come together only for the doubling of the two.
 
 ## 74. The curve found without V (CRV runs 2 to 4)
 

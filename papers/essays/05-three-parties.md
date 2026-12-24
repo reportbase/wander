@@ -177,8 +177,9 @@ With one other party the near and far fields were halves. With two, near in ever
 
 The observer's ignorance, as the essays have set it out, is that it cannot tell which way it happens to be turned. In
 three dimensions the turns are all the rotations of the sphere, and only one way of spreading probability over the
-sphere is unchanged by every rotation: equal weight by area. This is a classical uniqueness result, Haar's of 1933. The
-exchanges of the three parties alone would not fix it: they are a finite group, and many laws are unchanged by them.
+sphere is unchanged by every rotation: equal weight by area. This is classical: Haar showed in 1933 that such a weight
+exists for groups of this kind, and von Neumann in 1935 that a compact one has only the one. The exchanges of the three
+parties alone would not fix it: they are a finite group, and many laws are unchanged by them.
 
 It is tempting to sweep the two angles of section 4 evenly instead, so much azimuth and so much altitude. That gives a
 different law, and the difference is instructive. Each sweep keeps its own corner, but the pair that neither sweep
@@ -192,17 +193,16 @@ That is Johann Lambert's equal-area map of 1772. Swept that way, every pair keep
 third.
 
 Put another way: the even sweep is not two sweeps, one per thumb. It is the three thumbs swept together, every pair
-through its sweep from its home to its horizon, which down the thumbs' diagonal is the wedge, one part of the
-hemisphere a read takes in (section 10).
-The two angle sweeps reach the same directions; what they get wrong is the weight. Swept one after the other, round and
-then up, the directions pile toward the up thumb, where a turn round it shrinks to nothing; swept up and then round, they
-pile toward another thumb, and the pair that leaves its corner changes with the order. Swept together there is no order,
-since no pair is taken past its horizon. The dual hemispherical vantage (DHV), holding every turn of space, has the same law from outside, the one
-Haar's theorem of 1933 leaves alone, with any turns of a rigid shape adding up to one turn about one axis, Euler's theorem
-of 1776; that is the DHV's account from the whole sphere, and the half of it behind the observer is what a head turned
-all the way round would see, other facings joined. The thumbs ride the shape as marks, landing at the same places
-on the screen however it is pointed. With one thumb, in the plane, the two ways are one, which is why the difference waits
-for the third.
+through its sweep from its home to its horizon, which down the thumbs' diagonal is the wedge, one part of the hemisphere
+a read takes in (section 10). The two angle sweeps reach the same directions; what they get wrong is the weight. Swept
+one after the other, round and then up, the directions pile toward the up thumb, where a turn round it shrinks to
+nothing; swept up and then round, they pile toward another thumb, and the pair that leaves its corner changes with the
+order. Swept together there is no order, since no pair is taken past its horizon. The dual hemispherical vantage (DHV),
+holding every turn of space, has the same law from outside, the one every turn leaves alone (Haar 1933; von Neumann
+1935), with any turns of a rigid shape adding up to one turn about one axis, Euler's theorem of 1776; that is the DHV's
+account from the whole sphere, and the half of it behind the observer is what a head turned all the way round would see,
+other facings joined. The thumbs ride the shape as marks, landing at the same places on the screen however it is
+pointed. With one thumb, in the plane, the two ways are one, which is why the difference waits for the third.
 
 This even-in-height sweep is special to three parties. With two, the even sweep is the turn itself. With four, the
 height's density on the even sweep is (4/π)·√(1 − t²), not flat.
@@ -528,6 +528,7 @@ third of where you can look.
 - Euler, L. (1776). Formulae generales pro translatione quacunque corporum rigidorum. *Novi Commentarii Academiae
   Scientiarum Petropolitanae* 20, 189–207.
 - Haar, A. (1933). Der Massbegriff in der Theorie der kontinuierlichen Gruppen. *Annals of Mathematics* 34, 147–169.
+- von Neumann, J. (1935). Zum Haarschen Maß in topologischen Gruppen. *Compositio Mathematica* 1, 106–114.
 - Smart, W. M. (1977). *Textbook on Spherical Astronomy*, 6th ed., revised by R. M. Green. Cambridge University Press.
   (Horizon coordinates.)
 - Cacoullos, T. (2014). Polar angle tangent vectors follow Cauchy distributions under spherical symmetry. *Journal of

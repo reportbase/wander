@@ -785,3 +785,9 @@ changed.*
 Heraclitus had nothing said of them, Leibniz's monads have no windows, Wheeler gives his sentence as Bohr's point, and
 "geometry = order + number" is quoted from Sorkin 2003, not laid on the letter of 1987. Zuse and Fredkin were not opened.
 Claim C15.3 and the state page with it; no claim changed.*
+
+*24 December 2026: the two older groups of mathematics references checked (Tom: "yes, check the older mathematics
+references"; `plans/references-check.md`, "The two older groups"). §15, "The fold that ends on a fraction": that
+Minkowski's law has no density is Denjoy's as well as Salem's, the map Daniels's as well as Parry's, and Giampieri and
+Isola's family is this one exactly (`runs/euc/family.py`). §2: the doubling's fair digits are had under one law only.
+Haar 1933 was listed twice. No claim changed.*

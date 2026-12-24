@@ -240,3 +240,7 @@ run checked three powers), and that Minkowski's law has no density (cited, Salem
 
 Account: *Reads and Writes* §15 ("The fold that ends on a fraction"), a clause in §11 and E0's closed form in §3; the
 runs file §75; SPN "EUC run 1".
+
+*24 December 2026, the references checked (`plans/references-check.md`).* That Minkowski's law has no density is
+Denjoy's (1932, 1938) before it is Salem's; the map is Daniels's as well as Parry's, both of 1962. Giampieri and Isola's
+family is this one exactly, their r being 2 − λ (`runs/euc/family.py`, 4,000 cases in fractions, none unlike).
