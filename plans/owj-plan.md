@@ -70,6 +70,35 @@ is to be searched before anything is called new (R1806).
 
 ## Runs
 
+## Searched: has a criterion taken from J been written before? (24 Dec 2026)
+
+*Tom: "yes", to searching it. Four web searches, thin, one each; references not opened, snippets only.*
+
+- **The balance of two errors is classical, and so is the form of the exponent.** A finite difference takes the step
+  where truncation error, falling with the step, meets rounding error, rising as it shrinks: the step goes as ε^(1/2)
+  for a forward difference, ε^(1/3) for a central one, ε^(1/(k+2)) in general. A delta modulator's step lies between
+  granular noise, growing with the step, and slope overload, growing as it shrinks, the best just short of overload.
+  OWJ's balance is one of these: the misses, growing with K, against J, falling as K⁻². Its exponent, α/(α + 2), has the
+  same form as ε^(1/(k+2)): any power balanced against K⁻² gives it.
+- **Adaptive schemes reach a balance from their own bits.** Continuously variable slope delta modulation widens its step
+  after runs of like bits and narrows it otherwise; zooming quantizers for networked control widen and narrow their bins
+  to follow the state (Keeler, Linder and Yüksel); a single-bit tracker of a Wiener process trades bits against delay
+  (Cosandal, Liyanaarachchi and Ulukus 2025). Each has its own rule and constants; none found sets its allowed miss rate
+  to its own read's distortion.
+- **Classically the balance is computed, or its constants are chosen.** A finite difference needs the function's higher
+  derivatives, so a practical method aims at a chosen ratio of the two errors rather than equality (Curtis and Reid, as
+  the R package `pnd` describes it). And the classical best is where the sum of the two errors is least, which for power
+  laws is not where they are equal: equality is within a constant factor of the best.
+
+**The verdict.** Not found on a thin search: a cycle that reaches the balance from its own count alone, its criterion
+read from its own J, so that no constant is chosen. The balance itself, and the form of its exponent, are classical. So
+what OWJ shows can be called new only as an assembly, on a thin search (R1806), and a deeper search in adaptive
+quantization (Jayant and Noll 1984, not opened) is the likeliest place to find it written. Two cautions go with it. A
+miss rate and J are not the same kind of quantity: one is how often a write fails, the other how much of the whole a
+read misses, and setting them equal is the premise. And equality is not the least total error; it is a balance, not an
+optimum.
+
+
 ### Run 1 (24 Dec 2026)
 
 `python3 -I runs/owj/owj.py | diff - runs/owj/run1.txt` (80 s). H1, H4 and H5 held; **H2 and H3 killed**.
