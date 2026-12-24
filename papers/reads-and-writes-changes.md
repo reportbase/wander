@@ -819,3 +819,7 @@ own paragraph, which is unchanged (R1812), go from 1047 words to 822. The two ru
 and first, then the superconducting rings, then the rings of fluid, told once. Taken out, and kept in the plans: some
 of POB's cases, the ring that keeps one count of seven, SCR's prediction on the band's width, and the stirring by
 hand. No limit, reference or claim changed, and no ruling.*
+
+*24 December 2026: R1814 (Tom, of the ruling Claude proposed: "yes"). §6, "One look, and once round", is ruled: the dual
+vantage holds the whole as the declared circle, and the full turn and its record are a separate way to the whole,
+counted. §4, "Three kinds of synthesis", names the record so. C6.6 is no longer open; the state page with it.*

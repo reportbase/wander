@@ -1,3 +1,7 @@
+*R1814 recorded (24 Dec 2026, Tom, of the ruling Claude proposed: "yes").* The dual vantage holds the whole as the
+declared circle; the full turn and its record, which `k-chord.html` can make, are a separate way to the whole, counted.
+The page is unchanged. *Reads and Writes* §4 and §6, C6.6, essay 58, `plans/stage-at-a-prime.md` §8.
+
 *R1813 recorded (24 Dec 2026, Tom: "yes, record the ruling that one read holds all").* One read of K slots holds the
 whole relation space; the two looks of `k-capacity.html` and `k-chord.html`, each holding half, are the drawing's. The
 pages are unchanged. *Reads and Writes* §3 and §6, C3.10, essay 58, `plans/stage-at-a-prime.md` §8.
