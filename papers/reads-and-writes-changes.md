@@ -842,3 +842,8 @@ changed.*
 and what a section says at length: the read, the ring, the orientation and the reads in space, a write in part and
 what making one does, the cycle, and the premises told a second time. Kept: the swing, the paper's words, the two
 vantages, the mechanism, the order, what is claimed and where it stands. No claim or ruling changed.*
+
+*24 December 2026: a table under the first page, what is left when one thing put in is dropped or changed (Tom: "yes,
+add the table under the first page"). Working it out found a fault in the day's earlier passage: the joined ring alone
+does not set α to 0. §3's passage is rewritten as "A renaming in place of the peak", the first page's third premise
+and "The turn" with it, and C3.11. C0.5 added. No ruling changed.*

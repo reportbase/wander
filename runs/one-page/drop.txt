@@ -1,0 +1,28 @@
+1. Places alike, and closed, but not by a renaming alone: 1/(1 + alpha s + s^2), alpha above -2
+   alpha = -1: a turn; edges at K = 4: 0.5000, 1.0000, 2.0000; K steps take (a, b) to (0 a -1 b, 1 a -1 b); per unit of the chord, 1 at home and 4 at the nexus
+   alpha = +0: a turn; edges at K = 4: 0.4142, 1.0000, 2.4142; K steps take (a, b) to (0 a -1 b, 1 a +0 b): a renaming; per unit of the chord, 1 at home and 2 at the nexus
+   alpha = +1: a turn; edges at K = 4: 0.3660, 1.0000, 2.7321; K steps take (a, b) to (0 a -1 b, 1 a +1 b); per unit of the chord, 1 at home and 4/3 at the nexus
+   alpha = +2: adding: one place kept, at a = -b; edges at K = 4: 0.3333, 1.0000, 3.0000; K steps take (a, b) to (0 a -1 b, 1 a +2 b); per unit of the chord, 1 at home and 1 at the nexus
+   alpha = +3: a boost: two places kept, outside; edges at K = 4: 0.3090, 1.0000, 3.2361; K steps take (a, b) to (0 a -1 b, 1 a +3 b); per unit of the chord, 1 at home and 4/5 at the nexus
+   alpha = 2 on the chord, per unit of b with a + b = 1: 1 (flat: two buckets, one filled from the other)
+   each closes into a ring of K even places if what lies past the horizon is put back at home by undoing the K steps;
+   only at alpha = 0 is that putting back a change of names, (a, b) to (b, -a), and no mixing of a with b
+
+2. One K only: a density that agrees with the Cauchy at some K and not at others
+   in the turn's own share, 1 + cos(16 x)/2 for x from 0 to pi/2; the exchange keeps it
+   K =  2: the Cauchy's slots hold 1/K each to within 0.000000  same
+   K =  3: the Cauchy's slots hold 1/K each to within 0.034458  parted
+   K =  4: the Cauchy's slots hold 1/K each to within 0.000000  same
+   K =  5: the Cauchy's slots hold 1/K each to within 0.023387  parted
+   K =  8: the Cauchy's slots hold 1/K each to within 0.000000  same
+   K = 16: the Cauchy's slots hold 1/K each to within 0.019894  parted
+
+3. One name preferred: a thumb of t, the edges t times the Cauchy's, and the exchange lost
+   t = 1: the middle edge at K = 2 is s = 1; with the names swapped it is 1
+   t = 2: the middle edge at K = 2 is s = 2; with the names swapped it is 1/2
+   t = 1/3: the middle edge at K = 2 is s = 1/3; with the names swapped it is 3
+
+4. Mixture dropped: s^k in place of s, for a pair; joined, alike by its own rule, and kept by the exchange
+   k = 1/2: edges at K = 4: 0.1716, 1.0000, 5.8284; density at home oo
+   k = 1: edges at K = 4: 0.4142, 1.0000, 2.4142; density at home 1
+   k = 2: edges at K = 4: 0.6436, 1.0000, 1.5538; density at home 0

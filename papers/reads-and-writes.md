@@ -39,15 +39,16 @@ is argued, is in the sections named.
    R1741, R1742).
 2. *None preferred.* Neither has a size, and naming a as b changes nothing (§2; R1739, R1761).
 3. *K places, joined.* A read has a finite number K of places, all alike. One step, itself a mixture, carries each
-   place to the next and the last to the first (§3, §5; R1702, R1704).
+   place to the next. After the last comes the first again, with nothing changed but which of the two is called a (§3,
+   §5; R1702, R1704).
 
 **What follows for the read.**
 
 - *The share.* With no size, all that is left is how b stands to a, s = b/a. Swapping the names turns s into 1/s and
   leaves one place where it was, a = b, the **nexus**. One of a counts as one of b (§2).
-- *The turn.* K steps go from all a to all b. On the ring those two ends are one place, so K more steps come home. The
-  only mixtures that do so and prefer neither name are turns, and the K places are the K equal parts of a quarter turn
-  (§3).
+- *The turn.* K steps go from all a to all b and change nothing but the names: (a, b) becomes (−b, a), the sign saying
+  only which way round. The only mixtures that do so in K steps are turns, and the K places are the K equal parts of a
+  quarter turn (§3).
 - *The density.* K may be any number, and one density gives every K its equal places: 1/(1 + s²), the Cauchy. Half of
   it lies each side of the nexus, and it has no mean (§2).
 - *The bit.* At K = 2 the one edge is the nexus. One read leaves one bit (§4).
@@ -65,6 +66,23 @@ which are geometry's (Part II).
 
 **Not placed.** The arithmetic of whole numbers also takes a row of discrete things and a mark (§6a; R1716). They may
 be the record's. That is not shown, so they are still put in.
+
+**To explore it, drop one thing.** Each row drops or changes one of the five things and keeps the others. A row says
+what is left, where it is worked out, and what is open. The open cells are where to push.
+
+| Dropped or changed | What is left | Where, and how sure | Open |
+| --- | --- | --- | --- |
+| **No mixture**, for a pair | Any increasing rule that keeps the exchange, with a density for each, the lemniscate's among them. With three members, the powers s^k alone, one stage under other names. | §2, "What the first premise comes out of"; exact, classical | Whether anything in the world composes by another rule. |
+| **One name preferred** | A thumb of t: the nexus's edge moves to s = t, and swapping the names no longer keeps the law. The exact points are four, six or two, by t² (R1787). | §2, "Its thumb is 1"; §6a; exact | Nothing by itself: what moves a thumb is amounts, the paint's (§5a). |
+| **Closed, but by more than a renaming** | 1/(1 + αs + s²), α above −2. Each has K like places and its median at the nexus. α = 2 is two buckets, flat on the chord; above 2 is a boost. | §3, "A renaming in place of the peak"; exact | What a thing with another α is. Between −2 and 2 it is the positive side of the ratio of two correlated normals, α = −2ρ (classical, from memory), so a paint can have it. |
+| **Places not all alike** | Any density the exchange keeps. The nexus is still its median. | §2 (R1686); exact | What sets one, if a thing has it. |
+| **One K only**, no other and no cycle | The K edges, and nothing between them. A density can agree with the Cauchy at K = 2, 4 and 8 and part from it at 3, 5 and 16. | `runs/one-page/drop.py`; exact | The cycle repeating closes it (§5). Whether a thing with one K and no cycle has any density is not worked. |
+| **No last place**, K without end | The relation space itself: no slot, no bit, J = 0. | §3, §4 (R1804, R1707); by definition | None seen. |
+| **Nothing keeps a place** | Reads, with no record, no order and no cycle. | §4, §5; by definition | What does the keeping in general (R1713). |
+| **A place kept in part** | A share of a write, held between the two that met. | §4 (R1750); quantum mechanics put in | How one answer comes to be left. |
+| **The 1 not a length** | How a and b stand, and no amount, total, circle or π. | §6 (R1766); by definition | None seen. |
+| **The 1 a wrong length** | Every amount off by the one factor B*/A. | §6, §9 (R1613); exact | None seen. |
+| **More than two facings** | The same read. The shape held whole, its total and its mean change. | §2 (R1764, R1807); exact | Why a shape has the facings it has (R1732). |
 
 ---
 
@@ -685,12 +703,16 @@ is flat, a boost is least at its centre, and only the turn has the peak. The pea
 buckets. Let b gain what a loses, the total kept: that is linear too, moves both ends and closes into K even slots, but
 its density is the same all along the chord and has no centre (§1; R1681).
 
-*The join in place of the peak.* The peak need not be asked for: the ring gives it. Let K steps, each the same
-recombination, take home to the horizon. On the ring those two are one place, the join (§5), so K steps more come to
-the join again, and this time to home. Leave α and γ free. K steps that take all a to all b then take all b to the
-pair (−γ, α), and that is all a only at α = 0. With α = 1, home to the horizon is a third of the ring and the rest of
-the way is two thirds. The exchange then makes γ 1, as above. Checked in symbols (`runs/one-page/check.py`). That what
-has a finite order is a turn is classical, and this use of the join was not searched for.
+*A renaming in place of the peak.* The peak can be had from the ring instead. Leave α and γ free, and let K steps,
+each the same recombination, take home to the horizon. Together they take (a, b) to (−γb, a + αb). Only at α = 0 and γ
+= 1 is that a change of names and nothing else, b for a and a for b, the sign saying which way round. So if going on
+past the last place changes nothing but the names, the law is the Cauchy and no peak is asked for. That a ring closes
+is not enough. Every α closes if what lies past the horizon is put back at home by undoing the K steps, but elsewhere
+the putting back mixes a with b. At α = 2 it takes away a whole, which is the two buckets, and above 2 it is a boost.
+All of them have K like places and their median at the nexus. The renaming and the peak are two ways of saying one
+condition, and one of them is put in. Checked in symbols and to rounding (`runs/one-page/check.py`,
+`runs/one-page/drop.py`). The laws and their three kinds are classical (Coleman and McGuinness 1991), and this use of
+the renaming was not searched for.
 
 The capacity does the rest. K places with no last one close into a ring, the last slot turned into the first. The edges,
 the nexus with its exchange, the far end reached in K steps, the bit and the want of a mean all follow, and none of them
