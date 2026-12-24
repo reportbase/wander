@@ -1111,59 +1111,50 @@ q)/(1 − p)), p the chance of one failure (Cramér 1938; Chernoff 1952). So a w
 both ends, and what is left of it turns on ln T over nD₀, D₀ being D at the K where both failures are equally common,
 the one point above. Well under 1 it is a band that keeps its past, well over 1 a point.
 
-On parts made by us two pasts were begun at the two ends and run on (`runs/pob/pob.py`; five predictions written
-first, all held). At one shaking and one wait, 25 acts together left 1% of the band and 400 left 58%. Shaken four
-times as much but with 1,000 acts together, half the band was left; shaken least, with 10 together, a tenth. Waits of
-100, 1,000 and 10,000 blocks left 59%, 25% and 4%. So how much a thing is shaken does not say by itself which it will
-be: shaking tells only through p, and how much must go wrong together can outdo it. A strongly turbulent flow between
-turning cylinders keeps 6 rolls or 8 at one setting, by its past (Huisman and others 2014), as it would if many
-failures must come together to lose a roll; for the flow this is not shown. Magnets are the known case: a grain keeps
-the way it was magnetised for a time that grows exponentially with its volume, so a large one keeps it and a small
-one, at the same warmth, does not (Néel 1949). The law is classical and the reading the series'; n, q and the wait are
-the thing's and not geometry's, and the failures are put in as independent.
-
-Tried on a count in the world (`plans/scr-plan.md`, `runs/scr/`), both ways to a point are seen. The count here is
-times round and not a K, as with the trapped flow above, so what is tried is how a found count gives way. A
-superconducting ring holds a whole number of turns of phase and loses one only where a stretch of its wire fails all
-at once, so what must fail together is told by the wire and its warmth (Langer and Ambegaokar 1967). Nine published
-rings were worked out before what was seen in them was opened. In large thin rings near the warmth where the wire
-stops superconducting, the band wears to a point while its ends stand well apart: in one, a ring that could hold its
-count three turns to either side of the flux keeps only the count the flux names (Bert and others 2011; so too Bluhm
-and others 2006 and Polshyn and others 2018). In small rings it closes another way. Failure is dear there, the wait
-takes little off, and the band is gone when its ends come within one count of each other (Petković and others 2016).
-Of four predictions one was killed, that the warmth where the band closes would come within 1.5 times for two thirds
-of the rings (four of seven); one held, how wide it stands when cold; and two could not be told, one of them that a
-longer wait narrows the band. The physics is known and its authors fit these rings with it, so this shows how far the
-reading reaches and is no evidence for the stage.
-
-Then on a count that is a K, the waves in the turning ring of fluid (`plans/rof-plan.md`, `runs/rof/`). There a wave
-costs some million million times the heat of a molecule, taking a thousandth of its motion as the cost, and the
-longest wait pays about 40, so the law has the wait do nothing, and the band stand open until its own ends or some
-larger shaking close it. In a quiet, steady ring it does: counts stayed for 6 to 12 hours, where two of them could be
-had at one setting by the past (Vincze and others 2014), and stirring the top of the water by hand did not move them.
-Of five predictions none was killed, but three could not be told in the laboratory, among them that a slower sweep
-leaves the band as it is, and that stronger shaking wears it. What the law did not foresee is that some quiet rings go
-back and forth between two counts by themselves, the flow being unsteady of itself (Vincze and others, arXiv
-1309.0321; Rodda and others 2021). In one ring that is where the past tells nothing, between 2 and 3 waves, and not
-where it does, between 3 and 4 (von Larcher and Egbers 2005). It may be a point that stands between two whole counts
-and so has none to rest at, which was thought of after the look and is tried next. Known physics again, and no
-evidence for the stage.
+On parts made by us, begun from two pasts at the band's two ends (`runs/pob/pob.py`; five predictions written first,
+all held), one shaking and one wait left 1% of the band with 25 acts together and 58% with 400, and longer waits left
+less. Shaken four times as much, but with 1,000 acts together, half of it was left. So shaking alone does not say
+which it will be: it tells only through p, and how much must fail together can outdo it. Magnets are the known case: a
+large grain keeps the way it was magnetised and a small one, at the same warmth, does not, the time growing
+exponentially with the volume (Néel 1949). A strongly turbulent flow between turning cylinders keeps 6 rolls or 8 at
+one setting, by its past (Huisman and others 2014), as it would if many failures must come together to lose a roll,
+which for the flow is not shown. The law is classical and the reading the series'; n, q and the wait are the thing's
+and not geometry's, and that the failures are independent is put in.
 
 A point can stand between two counts (`plans/pbc-plan.md`; `runs/pbc/pbc.py`, five predictions written first, all
-held). On parts made by us, with the band's ends half a count apart, the count rests where a whole one stands between
-them, 0.987 of the time in the case run. Move both ends by half a count, so that none does, and it never rests: it
-goes from the one below to the one above and back at nearly every block, and the more must fail together the more
-exactly. That is why R1812's last sentence asks for a whole count between the ends. With two counts between them,
-which both hold, the ring goes back and forth as well, but by chance and more seldom the more must fail together. The
-two are told apart by the stays, even as a clock's in the first and spread as much as their mean in the second. Which
-the rings of fluid are, if either, is not known. A search for their timings (`plans/baf-plan.md`) found none long
-enough to sort, and none of its three predictions could be told. The words found lean against a clock: in one heated
-ring the count "switched at irregular intervals between two possible wave numbers" (Früh and Read 1997, the abstract),
-and in another the breakdown was "apparently non-periodic" (von Larcher and Egbers 2005). But a word is not a spread,
-since a ring with no whole count between its ends is uneven too where few act together, and a flow can be irregular of
-itself with nothing shaking it. That steps larger than the gap make a thing hunt back and forth is known of controls,
-and going by chance between two states that hold is Kramers's (1940); the reading is not searched. The rule that K
-moves by one a block is put in.
+held). On parts made by us, K put to move by one a block and the band's ends half a count apart, the count rests where
+a whole one stands between them, 0.987 of the time in the case run. Where none does it never rests, going from the one
+below to the one above and back at nearly every block, the more exactly the more must fail together. With two counts
+between them, which both hold, it goes back and forth as well, but by chance, and the more seldom the more must fail
+together. The stays tell the two apart, even as a clock's in the first and spread as much as their mean in the second.
+That steps larger than the gap make a thing hunt is known of controls, and going by chance between two states that
+hold is Kramers's (1940); the reading is not searched.
+
+Superconducting rings show both ways to a point (`plans/scr-plan.md`, `runs/scr/`). Their count is times round and not
+a K, as with the trapped flow above, so what is tried is how a found count gives way; what must fail together is told
+by the wire and its warmth (Langer and Ambegaokar 1967). Nine published rings were worked out before what was seen in
+them was opened. In large thin rings near the warmth where the wire stops superconducting, the wait closes the band
+while its ends stand well apart (Bert and others 2011; Bluhm and others 2006; Polshyn and others 2018). In small rings
+failure is dear, the wait takes little off, and the band is gone when its ends come within one count of each other
+(Petković and others 2016). Of four predictions one held; one was killed, the warmth where the band closes, right for
+four rings of seven; and two could not be told, one of them that a longer wait narrows it. The authors fit these rings
+with the same known physics, so this shows how far the reading reaches and is no evidence for the stage.
+
+In a turning ring of fluid the count, of waves, is a K (`plans/rof-plan.md`, `runs/rof/`). A wave there costs some
+million million times the heat of a molecule, taking a thousandth of its motion as the cost, and the longest wait pays
+about 40 times that heat, so by the law the band stands open until its own ends or some larger shaking close it. In a
+quiet, steady ring it does: counts stayed for 6 to 12 hours where two of them could be had by the past (Vincze and
+others 2014). Of five predictions none was killed, but three could not be told, among them that a slower sweep leaves
+the band as it is and that stronger shaking wears it.
+
+What the law did not foresee is that some quiet rings go back and forth between two counts by themselves, the flow
+being unsteady of itself (Vincze and others, arXiv 1309.0321; Rodda and others 2021); in one, where the past tells
+nothing, and not where it does (von Larcher and Egbers 2005). Such a ring may have no whole count between its ends, a
+thought had after the look, or two that both hold; which, if either, is not known. No published timing found is long
+enough to sort (`plans/baf-plan.md`; three predictions, none told). The words lean against a clock: "switched at
+irregular intervals" (Früh and Read 1997, the abstract), "apparently non-periodic" (von Larcher and Egbers 2005). But
+a word is not a spread, since a ring with no whole count is uneven too where few act together, and a flow can be
+irregular with nothing shaking it. Known physics again, and no evidence for the stage.
 
 *If a thing is written in levels* (R1809). If a thing is written in levels, each level's kept values composed into the
 next, three things follow for a cycle, and none needs a comparer outside it. First, a cycle tells whether its last write
