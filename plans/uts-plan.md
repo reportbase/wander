@@ -58,3 +58,33 @@ Write g for a gap in rounds of the second thing and f for the part of gK past a 
   is told to a share √(2(1 + c²)/100), c the spread of those gaps over their mean: 0.141 for even acts. Kill: more
   than 12% off that for even, jittered or quickening. For bursts it is reported and not predicted, the long gaps
   being too few in a hundred for the root to hold. One gap alone is told to 141%, which is hardly told.
+
+## Run 1, 24 December 2026
+
+`runs/uts/uts.py`, output `runs/uts/uts.txt`, 27 s, reproduced by diff. The plan was committed first (cafba6a). **U1,
+U2, U3, U5 and U6 held. U4 was killed.**
+
+- *The record alone.* Four spacings, one record. The moves against the gaps show no more than chance (0.017 against
+  about 0.018).
+- *U1 held.* The slot told by signs was the true slot at all 1,600,000 acts, with nothing drifting.
+- *U2 held.* All 16 settings within 0.3% of what was worked out, for a gap and for an act's time, the last tenth of
+  the acts as good as the first (0.988 to 1.003). In rounds of the second thing an act's time is told to 0.144 at K =
+  2, 0.036 at 8, 0.0045 at 64 and 0.0011 at 256.
+- *U3 held.* With the rounds not counted the share of gaps lost was as worked out to 0.0006: for the jittered acts
+  0.289, 0.140, 0.115 and 0.113 as K grows, and a tenth of the bursts, the long gaps, at every K.
+- *U4 killed.* The clock's errors were to be within 3% of the second thing's. For jittered and quickening acts they
+  were (within 0.9%). For even acts and bursts they were not at four of eight settings: 0.956, 1.174, 1.136 and 0.964.
+  The half about the amount held: the clock's whole time was off by 0.991 to 1.007 parts in 1,000. *Why, seen after:*
+  where gaps come in one or two sizes the error hangs on where that size falls among the slots, √(f(1 − f)), and a
+  pace wrong by one in 1,000 moves it (gK by up to 1.4 slots here). U2's own rule, given the clock's pace, gives each
+  ratio to within 0.9%, so the prediction was wrong and the rule was not. Neither route is the better by it: it goes
+  either way.
+- *U5 held.* Even acts were told as gaps closing to 0.502 beside the thing that slows. Beside a steady third the two
+  paces' ratio went from 0.998 to 0.501 to 0.503. The record is the same whichever of the two is the uneven one.
+- *U6 held.* The time 100 acts took was told to 0.146 (worked out 0.141), 0.161 (0.160) and 0.146 (0.141); for the
+  bursts, not predicted, 0.420 (0.407). One gap alone, 1.44 of itself.
+
+**What it says.** The first of a tick's two declarations can be bought with a second thing, or with a law, and each is
+itself taken on trust: nothing in the record says that the second thing is even or that the law holds. A clock is a
+second thing on which that trust has been declared, with a pace beside it. All of it is worked out from the premises
+and none of it is evidence about the world. No new number (R1698), and no ruling.

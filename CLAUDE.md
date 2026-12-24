@@ -527,6 +527,9 @@ interesting. we should do the correct physics testing, UI is secondary or even n
 - **Real data or exact mathematics, never wander's world, as evidence.** The flying page and its bodies (`res/`) were made
   for looks; they illustrate, they do not test. A correspondence is tested on published measurements, or on arithmetic
   checked to the last digit (`plans/ref-plan.md`, run 1, is the example of what not to count).
+- **Synthetic data may be made as needed** (24 Dec 2026, Tom: "this is still theoretical. we can create synthetic data as
+  needed."): a stream made with its truth known measures what the read, the write or a record keeps and loses. It shows
+  what follows from the premises and is never evidence about the world: say so where it is written up (UTS).
 - **Prediction first, from the theory alone**, with the bridge from unit relations to amounts named (see "keep the case").
 - **No page needed.** A test is a plan, a script and an entry in the papers; a demo only where it helps to see.
 - **A band on a statistic of draws is sized from simulated whole samples** (17 Dec 2026, R1668; Tom: "write the

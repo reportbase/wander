@@ -13548,6 +13548,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   stage's own law. Order alone tells evenness against another, exactly (balanced words, 16,380 orders); three things
   can be even two by two and not together, from ten acts on. The first run let things begin or stop inside the
   record and was put right. Offered, not ruled. No new number (R1698).
+- **UTS run 1** (24 Dec 2026; Tom: "no need. this is still theoretical. we can create synthetic data as needed.";
+  "yes, run the synthetic stream"). `plans/uts-plan.md`, `runs/uts/`; *Reads and Writes* §11. Acts spaced unevenly
+  in ways we chose, the true times known. The record alone gives none of the spacing. A second thing turning
+  steadily, read in K slots with its rounds counted, gives each act's time to 1/(K√12) of its round, with no drift
+  over 20,000 acts; with the rounds not counted, gaps of a round or more are lost; a wandering thing with its law
+  put in tells the time of 100 acts to 14%. A second thing that slows misleads with no sign, and a third shows a
+  disagreement and not whose. Five of six held; U4 killed: a clock's errors were not within 3% of the second thing's
+  where gaps come in one or two sizes (0.96 to 1.17). It shows what follows from the premises and is no evidence
+  about the world. No ruling; what makes acts even stays theory, not ruled. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

@@ -1,7 +1,8 @@
 # What makes acts even
 
 *Working note, 23 December 2026 (Tom: "Work on even acts"). Exact mathematics and scenes made by hand, no data. The
-wording at the end is offered, not ruled. Script and output: `runs/even-acts/` (about 40 s; needs scipy).*
+wording at the end is theory and is not ruled (Tom, 24 December: "no need. this is still theoretical."). Script and
+output: `runs/even-acts/` (about 40 s; needs scipy).*
 
 **The question.** R1788 leaves a tick as two declarations: that the acts are even, and how long each one is. What
 makes acts even, and against what?
