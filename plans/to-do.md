@@ -1,0 +1,72 @@
+# To do: what only Tom can get, and who to ask
+
+*24 December 2026 (Tom: "first create a project to do list for things you need me to obtain or people we should
+contact"). Things a session cannot do for itself: a book, a paper behind a login, a person. Rulings waiting on Tom are
+not here; they are in `papers/reads-and-writes-state.md`, "Left for Tom".*
+
+**How to use it.** Tick a line when it is done, with the date and what came of it. A session adds a line only when
+something is blocked on it, and says what. This page is public: put no addresses, letters or replies here, and do not
+commit a paper or a book scan; give the file to a session instead.
+
+## First
+
+- [ ] **Send the crossing note to a specialist** (`papers/crossing-note.pdf`, three pages). The paper's first page
+  rests on it (R1829), and no mathematician has read it. Ask **Rainer Löwen** first (Technische Universität
+  Braunschweig): he wrote the survey of Salzmann's work that the note uses, and published on neighbouring planes in
+  April 2025. *What a reply settles:* whether a step is wrong, and whether the theorem is known. **Changed since by
+  R1830, the same day:** the first page now rests on the shorter argument in `plans/k-for-across.md`, that K places on
+  every read give the rest. It has a statement in standard terms and no note yet. That note is the one to send, once a
+  session has written it; the crossing note can go with it.
+- [ ] **Get *Compact Projective Planes*** (Salzmann, Betten, Grundhöfer, Hähl, Löwen, Stroppel; de Gruyter 1995), by
+  a library loan. The parts wanted are the chapter on planes of dimension two and the pages around 63.8. *What it
+  settles:* the five facts the note takes as known are cited there or in the next paper, and neither was opened.
+- [ ] **Get Salzmann 1962**, "Kompakte zweidimensionale projektive Ebenen", *Mathematische Annalen* 145, 401–428,
+  doi:10.1007/BF01471086 (28 pages, in German, which is no trouble). The theorem R1829 rests on is proved there.
+
+## People to ask
+
+- [ ] **Markus Stroppel** (Universität Stuttgart), if Löwen does not answer, or for the note's third question. He has
+  worked on planes with a pairing like our "across" (elliptic polarities). `plans/k-for-across.md` has a second
+  argument that would be his to ask about too, that K places on every read give what lies across; it needs a note in
+  standard terms first, and that is for a session to write.
+- [ ] **The Cottbus group on turning rings of fluid** (Miklós Vincze, Uwe Harlander, Christoph Egbers; BTU
+  Cottbus-Senftenberg). Ask for a record of one ring at one setting that goes back and forth between two and three
+  waves, long enough for eight stays, about 160 revolutions, or just the times of the changes. *What it settles:*
+  whether the stays are even or by chance, which no published paper found says (`plans/baf-plan.md`; R1812). It tests
+  known physics and is no evidence for the read.
+- [ ] **Wolf-Gerrit Früh** (Heriot-Watt University) **or Peter Read** (University of Oxford), for the same timings and
+  for the paper below. They call the switching irregular and give no numbers in the abstract. Whether they are still
+  at these places was not checked.
+- [ ] **Someone who works on the Cauchy law and what leaves it unchanged** (a probabilist or statistician; not picked
+  yet). *What it settles:* whether the chain from a finite K to the Cauchy is known. "New" rests on a thin search
+  (`plans/assembly-claims.md`). Not ready to send: it needs a two-page note in standard terms first, which is for a
+  session to write when Tom asks.
+
+## Papers and pages to get
+
+- [ ] **Früh and Read 1997**, "Wave interactions and the transition to chaos of baroclinic waves in a thermally driven
+  rotating annulus", *Phil. Trans. R. Soc. A* 355, 101–153. It has a ring that switches by itself
+  between two counts (`plans/baf-plan.md`).
+- [ ] **Buzyna, Pfeffer and Kung 1978**, *Journal of the Atmospheric Sciences* 35, 859–881. The one ring found that was
+  swept at several rates, so the one published test of whether a longer wait narrows the band (`plans/rof-plan.md`, P2;
+  R1812). The American Meteorological Society's older papers are often free in a browser; try that first.
+- [ ] **Two free pages that refuse a session but should open in a browser**: Analog Devices' tutorial MT-030 and the
+  AD2S80A data sheet, on resolver converters. *What they settle:* how close the nearest known device comes to the
+  mechanism of §5a (`plans/mechanism-literature.md`).
+- [ ] **Dampney 1969**, "The equivalent source technique", *Geophysics* 34(1), 39–53. Wanted before ACT's parting point
+  is called unpublished (`plans/act-literature.md`, its end). Two papers of 2026 are wanted there as well; their titles
+  were not kept, so a session has to find them again first.
+
+## When there is a library to hand
+
+Each is cited and checked only through later papers, or by title and pages; no claim is known to be in doubt
+(`plans/references-check.md`).
+
+- [ ] The three least checked: Englert and Bergou 2000 (nothing read), Rokhlin 1961 (one statement from memory, that
+  the second number is the least and the only one), Chebotarev 1926 (title and pages only).
+- [ ] Dedekind 1871, Supplement X; Kronecker 1853; Coxeter 1946; Conway and Smith 2003; Eckert 1984; Series 1985;
+  Isaksen 2002; Comon 1994; Eckhaus 1965; Néel 1949.
+
+## Done
+
+Nothing yet.

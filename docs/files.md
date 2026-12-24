@@ -1,3 +1,7 @@
+*`plans/to-do.md` (24 Dec 2026, Tom: "first create a project to do list for things you need me to obtain or people we
+should contact").* What only Tom can get and who to ask: books, papers behind a login, people, each with what it would
+settle. A session that is blocked on such a thing adds a line there; rulings waiting on Tom stay on the state page.
+
 *R1830 (24 Dec 2026, Tom: "yes, record the ruling and change the first page").* The first page of *Reads and Writes*
 puts in two things for the read, a third possible and K places on every read; one place across and no member preferred
 are results. `plans/k-for-across.md` has the argument and the ruling.
