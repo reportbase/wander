@@ -1,3 +1,8 @@
+*`plans/crossing-source.md` (24 Dec 2026, Tom: "yes, look for the source").* The source for crossing naming the ratios:
+Salzmann 1975, for planes whose every place can be carried to every other. The steps, with what lies across from each
+place, are argued to do that, in place of `plans/nearness.md`'s sketch, which had a hole. An argument on paper, no
+script. A wording is offered and not ruled, and the paper is not changed.
+
 *R1828 recorded (24 Dec 2026, Tom: "yes").* On each read every place has one other across from it; that what lies
 across from a home is itself a relation space, and that reads cross, then come out. *Reads and Writes* "The model on
 one page" and §2; C2.23; `plans/one-across.md`.

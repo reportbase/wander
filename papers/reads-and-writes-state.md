@@ -128,6 +128,9 @@ Held, not ruled:
    timing found is long enough to tell, and the words found ("irregular", "non-periodic") lean against a clock
    (`plans/baf-plan.md`).
 4a. The words used two ways in Part I are all ruled (R1820 to R1823, R1825), and Parts II and III use them so.
+4b. That crossing reads names the ratios, a sketch in §2 ("What a move has to keep"), can rest on Salzmann's theorem of
+    1975, the steps and what lies across giving what it asks (`plans/crossing-source.md`). The old sketch had a hole. A
+    wording is offered and not ruled, and the paper still says "a sketch".
 
 ## Open questions
 
