@@ -705,3 +705,7 @@ with it.*
 systems. each one finds that point itself, probably."). §4 gains "Whether K is too small is physics' to say", after
 "J, the read's distortion"; §5a points to it. Claims C4.17 and C4.18. That each system finds its own K is expected,
 not shown.*
+
+*24 December 2026: physical systems that find their own K (Tom: "yes, look for physical systems"). §4, "Whether K is
+too small is physics' to say", now says what five systems do: a turning ring of fluid and a crystal's faces find a
+count, the first within a band. Claim C4.18 with it, and one reference. A reading; no ruling.*

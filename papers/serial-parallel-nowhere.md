@@ -13603,6 +13603,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1810 recorded** (24 Dec 2026; Tom: "yes."): *Reads and Writes* §4 "Whether K is too small is physics' to say"
   (a new paragraph) and §5a; claims C4.17 and C4.18; the state page (item 8, the expectation held);
   `plans/scm-plan.md`; CLAUDE.md, `docs/files.md`, the changes file.
+- **Physical systems that find their own K** (24 Dec 2026; Tom: "yes, look for physical systems"). `plans/own-k.md`,
+  `runs/own-k/count.py`. Five looked at, none living. A turning ring of fluid holds a whole number of waves, 5 up to
+  13 as it is driven harder, up to five counts steady at one setting and its past saying which. A crystal's faces
+  hold or roughen by heat, in the order of their spacing, which on a square lattice is the length a² + b²; the count
+  seen on helium-3 is the camera's limit, not the crystal's. A sheet of small magnets holds q even directions only
+  for q below √(8πJ/T), SCM's one over the jitter, but the crystal gives it its q. A magnetic grain is handed its K.
+  A flow trapped round a ring keeps the times round, not K. So R1810's "each" is too strong and its "point" may be a
+  band. Known physics, read; no ruling, no new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
