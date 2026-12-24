@@ -13409,6 +13409,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **R1809's chain brought up to date a fourth time** (24 Dec 2026; Tom: "update the chain"; in
+  `plans/written-levels.md`): what moved from the moving byte (MBY, MBM runs 1 to 3): on a moving stream the write is an
+  address and the count tells exactly when it is lost (step 2); a byte's bits are nested reads (R1795), not written
+  levels, so step 5 is untouched; the cycle's depth comes out of the stream's movement through the first-passage law, on
+  the model and on the Jena wind, held spell by spell where the movement comes in spells (step 6); the cycle's K on a
+  stream, never the stream's (R1810); a sentence for R1810's paragraph in §4 offered, not ruled.
 - **MBM run 3, the law written over spells: S1, S3 held, S2 killed at cadence 8** (24 Dec 2026; Tom: "plan the spells
   test"; `runs/mbm/mbm3.py`, `run3.txt`; predictions committed first, 2cff9fe): spells classed by thirds of the wind's
   speed, each with its own time to leave a slot; the cycle's miss rate over the spell-written law 1.58 to 1.07 against
