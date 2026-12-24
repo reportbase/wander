@@ -1,3 +1,9 @@
+*`plans/stretch.md` (24 Dec 2026, Tom: "yes, look into the stretch"; not ruled, the paper unchanged).* What in the
+world does the handover from one read to the next. A turn gone through K times from a known start is the handover with
+no place stretched; machines that meet their own like do the stretch each cycle (Kuznetsov 2005); unbuilt, only the
+Mixmaster step, uneven and unobserved. A kept place that sets the next home saves both reads and goes.
+`runs/stretch/check.py`.
+
 *The scrolling explainers retired (24 Dec 2026, Tom: "retire them.").* The nineteen explainers written in draw from the
 essays (29 Oct to 25 Nov) had fallen behind the corrected essays, which are working notes for AI now. `explainers.html` is
 gone, with its links on `essays.html` and `demos.html` and its part of the smoke test; draw takes the scenes down in its own
