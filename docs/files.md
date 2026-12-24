@@ -1,3 +1,7 @@
+*R1820's words carried to Parts II and III (24 Dec 2026, Tom: "yes, reword Parts II and III").* *Reads and Writes* says
+ratio for b/a throughout; the shares left are parts of a whole; §15 says where "norm" has its wider classical meaning.
+Claims unchanged.
+
 *R1826 recorded (24 Dec 2026, Tom, of the wording offered: "yes, record the ruling and swap nearness for reads").* The
 moves between a read's K places take reads to reads, and nearness comes out. *Reads and Writes* "The model on one
 page" and §2; C2.21, C2.22; `plans/nearness.md`.

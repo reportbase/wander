@@ -207,9 +207,9 @@ is. Written as the **ratio** s = b/a, which runs from 0 at home without end towa
 and of all the ratios only the nexus, s = 1, is its own inverse. (Joined into a ring, the relation space has a second
 place the exchange leaves where it is, the join, where all b meets all a; one of the two is empty there; §5, R1735.)
 Because the exchange is a symmetry of the definition, neither end is preferred: nothing in the relation space says which
-end is home. The orientation does, the direction a read faces (R1744). (In this part a *ratio* is b/a, and a *share* is
-a part of a whole, from 0 to 1: b/(a + b), or a part of the weight. Earlier rulings, the plans, the pages and Parts II
-and III say "share" for the ratio as well; R1820.)
+end is home. The orientation does, the direction a read faces (R1744). (In this paper a *ratio* is b/a, and a *share* is
+a part of a whole, from 0 to 1: b/(a + b), or a part of the weight. Earlier rulings, the plans and the pages say "share"
+for the ratio as well; R1820.)
 
 *No circle.* The relation space cannot be put on a circle: a circle requires two apexes (R1731). The exchange leaves
 unmoved exactly the ratios with s² = 1, s = 1 and s = −1; with a and b never negative only a = b is here, the one
@@ -2746,17 +2746,16 @@ emission model by up to a quarter), to be parted by the photon subrings the pres
 Two things are kept apart here: the split of distance at one thumb, which the thumb lays on the directions, and the
 paint, which is whatever arrives.
 
-**Near and far.** In Part I the near field and the far field are the two sides of the nexus in a share, b below a and
-b above it (§2). Here the pair is another one, an object's size against its distance (§1's table), with x = d/A in
-place of s and the thumb where the two are equal. The split is at one thumb on every direction. In the near field a
-thing reads as d/A, in proportion; in the far field as A/d, in ratios: one in two, one in four, one in eight (R1116,
-R1117). The density in distance, (1/π)·sech(ln(d/A)), splits half and half at the thumb: sech is 0.8 at two thumbs,
-0.47 at four, 0.25 at eight, and the share beyond is 0.295, 0.156, 0.079. Laid by address count the far field runs 1 +
-ln(d/A); laid in place, 2 − A/d. The Cauchy of directions has no length in it, and so no near and far of this kind:
-the split in distance is an overlay the thumb lays on it, and its law is a chart chosen (R703). Counted per doubling
-of distance, the read is finest at the point picked, the focus at the corner (R500, R701); another selected point
-moves the split, no law moving with it (R1107). Per ln s the density is ab = ½·sech(ln s), a and b the arc's shares,
-the same at s and 1/s.
+**Near and far.** In Part I the near field and the far field are the two sides of the nexus in a ratio, b below a and b
+above it (§2). Here the pair is another one, an object's size against its distance (§1's table), with x = d/A in place
+of s and the thumb where the two are equal. The split is at one thumb on every direction. In the near field a thing
+reads as d/A, in proportion; in the far field as A/d, in ratios: one in two, one in four, one in eight (R1116, R1117).
+The density in distance, (1/π)·sech(ln(d/A)), splits half and half at the thumb: sech is 0.8 at two thumbs, 0.47 at
+four, 0.25 at eight, and the share beyond is 0.295, 0.156, 0.079. Laid by address count the far field runs 1 + ln(d/A);
+laid in place, 2 − A/d. The Cauchy of directions has no length in it, and so no near and far of this kind: the split in
+distance is an overlay the thumb lays on it, and its law is a chart chosen (R703). Counted per doubling of distance, the
+read is finest at the point picked, the focus at the corner (R500, R701); another selected point moves the split, no law
+moving with it (R1107). Per ln s the density is ab = ½·sech(ln s), a and b the arc's shares, the same at s and 1/s.
 
 **The crosshairs.** The pivot's two legs crossed at one thumb are the crosshairs: the corner is their diagonal, √2
 thumbs in the plane and √3 in space. In the 2D Cauchy the share within one thumb of the centre is 1 − 1/√2 = 0.293, the
@@ -2944,13 +2943,13 @@ many reads would be no finite capacity. One read uses all of K and has nothing o
 left free, are K wedges round the axis, each 1/K of the weight, and together they are every direction the wedge holds.
 K joined places, each the last one turned, go round one axis, so a ring of K is always one read's.
 
-Were K divided, K₁ slots toward b and K₁ toward c in one act, it would be two rings, and they would overlap, having
-home in common. Both shares are nearer than a thumb for a third of the weight, not a quarter, and what is held falls
-short of what is paid for by 0.0817 bits at 2 × 2, rising to (ln 8π − 3)/ln 2 = 0.3234. Taken in turn, a read an act
-with all of K, they lose nothing. The handover (§5) about one axis leaves the third share where it was and lays the
-kept slot evenly over the whole, so the next read, toward any place across, says nothing the last one said: log₂ K
-bits every act. Read always toward b, the acts never place a direction. Read toward b and c in turn they do, to about
-4° after 16 acts at K = 2 and 0.12° after 32, with no root needed, the parts held as squares.
+Were K divided, K₁ slots toward b and K₁ toward c in one act, it would be two rings, and they would overlap, having home
+in common. Both ratios are nearer than a thumb for a third of the weight, not a quarter, and what is held falls short of
+what is paid for by 0.0817 bits at 2 × 2, rising to (ln 8π − 3)/ln 2 = 0.3234. Taken in turn, a read an act with all of
+K, they lose nothing. The handover (§5) about one axis leaves the third share where it was and lays the kept slot evenly
+over the whole, so the next read, toward any place across, says nothing the last one said: log₂ K bits every act. Read
+always toward b, the acts never place a direction. Read toward b and c in turn they do, to about 4° after 16 acts at K =
+2 and 0.12° after 32, with no root needed, the parts held as squares.
 
 So the ring of reads is all there at once in the relation space, and a vantage holds one of them an act. That K is
 what one act holds is put in, and which place lies across in a given act is taken up next. The pieces are classical;
@@ -3130,7 +3129,7 @@ like a strength (R1709) and a length (§6; R1786), is told only against another.
 A law put in tells more. Read things that move anyhow, and the seven numbers above are free again at every act: that
 count was of things that hold still. Put in that things left to themselves go evenly, and three of time's numbers are
 left: a start, a pace and one more, since a pace that slows cannot be told from a whole that shrinks (t to t/(1 + ct),
-every distance divided by 1 + ct, no share changed). Let two of them keep their distance, or let them pull on each
+every distance divided by 1 + ct, no ratio changed). Let two of them keep their distance, or let them pull on each
 other, and a start and a pace are left. Add a push with a rate of its own and only the start is.
 
 The start can only be named, from an act in the record, for under a law that is the same at all times it has nothing
@@ -3143,14 +3142,14 @@ of its own. So a tick is two declarations and not one: that the acts are evenly 
 **What makes acts even** (`plans/even-acts.md`). Nothing in a cycle does. Its acts are alike in what they keep, log₂ K
 bits on the same stage, and that says nothing of how far apart they come. In the world there are two ways.
 
-*A thing comes back.* If it is again in the state it was in, and the laws are the same at all times, the next round
-runs as the last one did and takes as long (Weyl 1918). But a write kept is a way the world has not come back (§4;
-R1746). So what comes back is a part, with its writes kept elsewhere. Making them passes something on (R1748), so
-unless it is fed the part comes back smaller: its shares return and its size does not. Under most pulls a smaller
-round takes another time. Where the pull grows in step with the distance, as for a weight on a spring, the round is
-the same at every size, and a thing that loses the same share of its size each round stays exactly even. Among pulls
-that grow as a power of the distance it is the only one. This is the linear rule of §2 said of time: a state twice as
-large runs the same course twice as large.
+*A thing comes back.* If it is again in the state it was in, and the laws are the same at all times, the next round runs
+as the last one did and takes as long (Weyl 1918). But a write kept is a way the world has not come back (§4; R1746). So
+what comes back is a part, with its writes kept elsewhere. Making them passes something on (R1748), so unless it is fed
+the part comes back smaller: its ratios return and its size does not. Under most pulls a smaller round takes another
+time. Where the pull grows in step with the distance, as for a weight on a spring, the round is the same at every size,
+and a thing that loses the same share of its size each round stays exactly even. Among pulls that grow as a power of the
+distance it is the only one. This is the linear rule of §2 said of time: a state twice as large runs the same course
+twice as large.
 
 *Many meetings are counted.* Writes land at meetings, each as it comes (§15, DCH), and one gap is not like the next.
 But the time that n of them take is even to a share that falls as 1/√n, if the gaps have a mean and a spread. Gaps
@@ -3342,13 +3341,13 @@ the doubled angle is uniform to 0.0031 and the direction carries the turn: quart
 share. Reproduced: Arnold and Brockett (1992), any scale mixture of elliptically symmetric pairs has Cauchy ratios.
 Killed: e₁ far from normal (it is within 0.014).
 
-**a and b in an oscillation and in the pole** (KDT). Two more plays of a and b, each named from its equations before
-the data. In the tide, a is the M2 height η and b its rate η′/ω: an oscillation's two parts, which the forcing turns
-into each other, keeping η² + (η′/ω)² (KFM's definite class). The stage is the Cauchy density map over their relation
-space, the share s = η′/(ωη) from home (all height) to the horizon (all rate), the corner where the two shares are
-equal; it is fixed by the relation alone, with no size and nothing fitted, and it is the same at every coast. The
-paint is the tide: how high it runs at each place, whether the day's tide is semidiurnal or mixed, the weather on it,
-what the Moon and the basin put there. The hours are a count laid on the map (R1687).
+**a and b in an oscillation and in the pole** (KDT). Two more plays of a and b, each named from its equations before the
+data. In the tide, a is the M2 height η and b its rate η′/ω: an oscillation's two parts, which the forcing turns into
+each other, keeping η² + (η′/ω)² (KFM's definite class). The stage is the Cauchy density map over their relation space,
+the ratio s = η′/(ωη) from home (all height) to the horizon (all rate), the corner where the two parts are equal; it is
+fixed by the relation alone, with no size and nothing fitted, and it is the same at every coast. The paint is the tide:
+how high it runs at each place, whether the day's tide is semidiurnal or mixed, the weather on it, what the Moon and the
+basin put there. The hours are a count laid on the map (R1687).
 
 Because the turn goes evenly in time, the paint falls evenly over the map, so the count fills its equal-weight slots
 alike: four slots have their edges at −1, 0 and +1, and on six coasts in 2025 the hours' quartiles land within 0.003
@@ -3471,7 +3470,7 @@ go as S^(−1.23), not 1.5, a count by flux being a read and needing no distance
 gravity or light is one of need, and the last step, the inverse square carrying an amount, is a premise (R1343,
 R1344).
 
-The thin lens and Brewster's angle are the same share: x·x′ = f² is s · 1/s = 1, f/u + f/v = 1 is a + b = 1, r_p = 0
+The thin lens and Brewster's angle are the same ratio: x·x′ = f² is s · 1/s = 1, f/u + f/v = 1 is a + b = 1, r_p = 0
 where the slopes multiply to 1, and r_s = (1 − n²)/(1 + n²) = a² − b² of [1 : n] (BLS, RWX).
 
 **Spin: the stage and the play** (R1626; physics §8). The relation space is a spin's two amplitudes, |α|² = 1/(1 + t²)
@@ -3595,16 +3594,16 @@ cancelling dipole said of spin (Wen, Xiao and Yan 2026) but not the pull's lack 
 faced parts' orientations; four searches are not a survey.
 
 **What a pull does** (R1749; `plans/pull.md`, `runs/pull/check.py`). Two bodies pass and bend each other's paths. What
-one gains the other loses, motion and energy both, and seen moving along with the pair each has only been turned; so
-the pull puts in nothing. A stone thrown up slows, and what its speed no longer holds its height does. How far the
-path bends is a share, the slope of half the bend, GM/(b v²) (physics §6.6): straight on at home, a right angle at the
+one gains the other loses, motion and energy both, and seen moving along with the pair each has only been turned; so the
+pull puts in nothing. A stone thrown up slows, and what its speed no longer holds its height does. How far the path
+bends is a ratio, the slope of half the bend, GM/(b v²) (physics §6.6): straight on at home, a right angle at the
 corner, straight back, as a head-on kick is, at the horizon; and one bend after another adds by tangent addition.
 
 Along the line of its own push the motion is turned over, and across it kept, as in a glancing kick; that is so of any
 change that keeps the speed, whatever caused it. The amount turned over can be as small as you like, and so can a
-graze's, so the jump is not contact's. It is head on's: a stone thrown straight up comes back, with one crossing, or
-is gone, with none. The directions before and after hold the share and not the times round, which a pull steep enough
-close in can make several.
+graze's, so the jump is not contact's. It is head on's: a stone thrown straight up comes back, with one crossing, or is
+gone, with none. The directions before and after hold the ratio and not the times round, which a pull steep enough close
+in can make several.
 
 An orbit gives back all the motion it passed on, and what is left changed is the times round, by one. That motion and
 energy are kept is put in, and why there is a pull is not said. A pull takes time to arrive, so something between must
@@ -3646,8 +3645,8 @@ kick again undoes it. The kick's size is not made by it: each ball changes by tw
 *other's* share of the mass.
 
 While they touch, how far they are pressed and the rate of pressing are a thing and its rate, a and b (R1692). Their
-share starts at home, with nothing pressed; runs out to the join at the deepest press, where the rate is nought; and
-comes back in from the other side to home. A read of the share finds nothing changed, and what changed is the times
+ratio starts at home, with nothing pressed; runs out to the join at the deepest press, where the rate is nought; and
+comes back in from the other side to home. A read of the ratio finds nothing changed, and what changed is the times
 round, by one. It is one for any push that only pushes back and loses nothing, since the rate can only fall and so
 passes nought once. A ball rolled at a soft lump comes back, with one crossing, or goes over, with none; stopping
 exactly on top is the tie (R1715).
@@ -3672,10 +3671,10 @@ was at rest leaves along m itself.
 Contact is not needed: whatever keeps a thing's speed gives it a gain whose line, added to itself, is its new line, so
 a pull does the same (§13), and so does light off a mirror.
 
-The fit is not whole. The ball's own motion still has the bit, and only a read of its line as a share lacks it; the
+The fit is not whole. The ball's own motion still has the bit, and only a read of its line as a ratio lacks it; the
 other's gain holds all of m and not the side alone, and shows it only if how that ball stood before is known; and the
-leaving line is m ⊕ m in the pair's own frame only. Where the closing rate comes back at a part e of itself, back and
-on part at |m| = √e and not at the corner.
+leaving line is m ⊕ m in the pair's own frame only. Where the closing rate comes back at a part e of itself, back and on
+part at |m| = √e and not at the corner.
 
 Nor does a row of kicks repeat the step. A ball on the line s, pushed along n off something heavy, leaves on (n ⊕ n) ⊖
 s: the push is doubled and not what the last act left. The stretching known in such rows comes of the flights between
@@ -4277,17 +4276,19 @@ the relation space. The Cauchy is the density map over it, K slots of equal weig
 K alone, and its purpose is to cull N into K: it is how the discrete meets the continuous (R1687).
 
 **Three sizes, three paints.** Counting the points needs a declared size, and the size sets how the paint falls on the
-map, never the map. Sized by the Euclidean norm (the Gaussian integers) the paint falls on the map's own edges, its
-quartiles tan(π/8) and tan(3π/8); sized by the sum (fractions up to a denominator) it leans to the ends, the sum
-share's 1/3 and 3; by the larger it leans to the corner, the line's 1/2 and 2: FWD's three laws, in integers, as three
-paints on one map, within 1.4·10⁻⁴ at N = 10⁴, the lean settling as 1/N, lowest terms changing nothing.
+map, never the map. Sized by the length, √(a² + b²), the root of Part I's norm (the Gaussian integers), the paint falls
+on the map's own edges, its quartiles tan(π/8) and tan(3π/8); sized by the sum (fractions up to a denominator) it leans
+to the ends, the sum share's 1/3 and 3; by the larger it leans to the corner, the line's 1/2 and 2: FWD's three laws, in
+integers, as three paints on one map, within 1.4·10⁻⁴ at N = 10⁴, the lean settling as 1/N, lowest terms changing
+nothing.
 
-**A size that is no norm.** Sized by the product, no norm, the counts have no total (the cutoff only caps the
-logarithms' sum, independent amounts under a lid) and the paint never settles: ln s spreads as ln N, the ray's dx/x,
-more of the count landing in the end slots as N grows, while the map's K slots still hold all of it; the paint's
-quartiles at finite N are ±(½ + c/ln N), the lattice's rows giving c = γ − ½ and lowest terms c = γ − ½ − ζ′(2)/ζ(2)
-(Dirichlet's hyperbola method; a guess from the area alone, a smooth stand-in for the count, was killed, this one held
-blind at N = 10⁸ to 2·10⁻⁵).
+**A size that is no norm.** Here "norm" is the word's wider classical use, a size that grows in step with the pair and
+is never more for two put together than for the two added; the sum, the length and the larger are norms. Sized by the
+product, which is not one, the counts have no total (the cutoff only caps the logarithms' sum, independent amounts under
+a lid) and the paint never settles: ln s spreads as ln N, the ray's dx/x, more of the count landing in the end slots as
+N grows, while the map's K slots still hold all of it; the paint's quartiles at finite N are ±(½ + c/ln N), the
+lattice's rows giving c = γ − ½ and lowest terms c = γ − ½ − ζ′(2)/ζ(2) (Dirichlet's hyperbola method; a guess from the
+area alone, a smooth stand-in for the count, was killed, this one held blind at N = 10⁸ to 2·10⁻⁵).
 
 **What the size does not touch.** What is the map's alone held without exception: the cull at K = 2, half the points
 each side of the corner, exactly, under all four sizes at every N. The four sizes are R1618's four ways two parts stand
@@ -4301,16 +4302,16 @@ its two-member map as with two members, while statistics of all three tell the p
 (the cone a² ≥ b² + c² holds 1 − ln 2, 1 − 1/√2 and π/12 of the triples, within 2.7·10⁻⁴ at N = 400); under the product
 the counts have no total, the cutoff caps the three logarithms' sum at ln N (independent amounts under a lid, not a
 relation space), and read against that cap the pair's paint narrows, its scaled quartile from ½ to 1 − 1/√2, approached
-as 0.303 at N = 10⁹, its first-order term the count's (an even simplex of total ln N + 3γ − 1, held blind). Where a norm
-declares a total a pair's paint is the same read alone or in the whole; under the product the third member moves the
-pair's share of the cap; in every case the cull is the map's and the paint the count's.
+as 0.303 at N = 10⁹, its first-order term the count's (an even simplex of total ln N + 3γ − 1, held blind). Where one of
+those three norms declares a total a pair's paint is the same read alone or in the whole; under the product the third
+member moves the pair's share of the cap; in every case the cull is the map's and the paint the count's.
 
 **The fold that ends on a fraction** (EUC). Euclid's subtraction ends on every fraction, where the handover never does;
 but the law it keeps has no total, and no law with a density gives it fair bits at every pass. Of the two folds only
 the doubling has a density, a total and a whole bit a pass together. Nothing was killed.
 
 The handover never closes on a fraction (§11, CHS), and number theory has a fold that does: Euclid's subtraction, the
-smaller count taken from the larger, which on the share s = b/a is s/(1 − s) below the corner and s − 1 above it. Like
+smaller count taken from the larger, which on the ratio s = b/a is s/(1 − s) below the corner and s − 1 above it. Like
 the doubling it is rational, with no root and no π, commutes with the exchange, lays each side of the corner over the
 whole, and keeps which side: one bit a pass.
 

@@ -14092,6 +14092,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   throughout, the words fixed in §1 "The exchange", §2 "What a negative ratio is", §5 "Ring and circle" and §6a "A prime
   ratio is one relation"; the claims page's terms and rows; the state page; CLAUDE.md, `docs/files.md`, the changes
   file.
+- **R1820 carried to Parts II and III** (24 Dec 2026; Tom: "yes, reword Parts II and III"): "share" becomes "ratio"
+  where it meant b/a, in eleven paragraphs (§8, §10, §11, §12, §13, §14, §15); every other share there is a part of a whole
+  and stays, the arc's a/r and b/r among them. "Length" there was a length everywhere, not the norm; on the sizes of
+  fractions (§15) "norm" had its wider classical meaning, which is now said. Claims C14.2 and the terms. No new ruling.
 - **R1821 recorded** (24 Dec 2026; Tom: "yes, record the ruling"): *Reads and Writes* "The model on one page", §1 "The
   relation space is what is read", §3 "One read leaves log₂ K bits", §4 "Reads are synthesized into writes", "Three
   kinds of synthesis" and "K's settings and its trade-off", §5 "A bit and its relation space imply each other" and "What
