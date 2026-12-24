@@ -1,3 +1,14 @@
+*`plans/mbm-plan.md` and `runs/mbm/` (24 Dec 2026, Tom: "plan a measured stream"; held, not ruled).* MBM run 1: MBY's
+moving byte on a measured stream, the wind's direction at the Max Planck Institute for Biogeochemistry's Jena station,
+10-minute rows 2009–2016 (the TensorFlow tutorials' copy, storage.googleapis.com, sha256 63d75750…8ba5b, not committed;
+the script takes the zip's path). u = wd/360 is the equal-heat share of the slope north over east. The depth was
+predicted before the cycle ran from the stream's own first passages: where the mean time to leave a slot of width 2⁻ⁿ
+from its middle is π²/(8J(2ⁿ)) ≈ 1.5·4ⁿ acts. Four predictions committed first (9bcf517): the depth within MBY's band at
+cadences of 10, 20, 40 and 80 minutes (Z1 held, 1.87 to 1.52 bits); its slope across cadences (Z2 killed, −0.118 against
+−0.227); the count the address in every act (Z3); deeper in a steadier wind (Z4 held, 1.48, 1.86, 2.28 by thirds of
+speed). The direction jumps rather than diffuses (seen after); it holds about two bits, never a byte. Script `mbm.py`,
+output `run1.txt`, reproduced by diff.
+
 *`plans/mby-plan.md` and `runs/mby/` (24 Dec 2026, Tom: "let's explore how bytes are built up with read and write
 cycle"; "plan the moving byte"; held, not ruled).* MBY run 1: a byte built against a moving stream. The cycle holds n
 bits, a kept slot of the equal-heat share; the stream moves by a Gaussian step each act; the cycle reads one bit finer
@@ -360,6 +371,11 @@ ruled" on the state page. The word "judge" is not used in it (Tom).
 *What a write is, ruled (22 Dec 2026, Tom: "if humans only do it, and it's in our mind only, its probably not a write. for example, is ai output a write, not really. ideas are not writes."; "Record the ruling"; R1746).* A write is what the reads do not hold, kept in the world whether or not anyone knows it; an idea, a count, a number or an AI's output is not one, the thing that carries it is. In `papers/reads-and-writes.md` §4 (rewritten, with "What the reads do not hold" new), §5, §15, the opening and the open questions, two lines of the physics paper, CLAUDE.md, and `plans/what-is-a-write.md`, whose first wording let in an idea put on paper. What does the keeping stays open.
 
 *What a write is, one candidate (22 Dec 2026, Tom: "Work on the write").* `plans/what-is-a-write.md`, checked by `runs/what-is-a-write/check.py`: a write is what the reads do not hold, kept where a later read can meet it. Two kinds are dropped, which one of K and the size. The first has to jump because the read's places are joined into a ring; the second does not until it is counted in a unit. Nine uses of the word are tried on it, six fit and three fit in part. Nothing is ruled and the paper is unchanged; the question left for Tom is whether a bare size, with no unit, is a write.
+
+*Six small faults of *Reads and Writes* put right (24 Dec 2026, Tom: "yes, fix the six small faults").* From the state
+page's "Left for Tom", which is renumbered: Sheppard's year (1898), a "corner" in the Closing, §8's thumb, the depth of
+two "not found", SPN's missing R1233, and `runs/two/two_thumbs.txt`, the saved output `checks.sh` compares with. No claim
+changed.
 
 *The two older groups of mathematics references checked (24 Dec 2026, Tom: "yes, check the older mathematics
 references").* Fourteen, in `plans/references-check.md`, "The two older groups": six opened, three by abstract, five
