@@ -1,3 +1,9 @@
+*`plans/stretch.md` (24 Dec 2026, Tom: "yes, look into the stretch"; not ruled, the paper unchanged).* What in the
+world does the handover from one read to the next. A turn gone through K times from a known start is the handover with
+no place stretched; machines that meet their own like do the stretch each cycle (Kuznetsov 2005); unbuilt, only the
+Mixmaster step, uneven and unobserved. A kept place that sets the next home saves both reads and goes.
+`runs/stretch/check.py`.
+
 *`plans/next-read.md` (24 Dec 2026, Tom: "yes, go back to the write"; ruled the same day, R1831).* What the next read is once a place is kept. A
 kept place's two ends are not across from each other, so not a relation space by themselves. On from there by a move,
 the next home at its middle, a bit a read; or by the handover, a stretch and no move, log₂ K. The same record at K = 2.
