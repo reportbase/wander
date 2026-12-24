@@ -10602,6 +10602,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   comparer's criterion; the √n is not. Checked in `runs/facings-write/aggregate.py`: 3.4 and 8.25 times finer for a
   fifth and a tenth missed, levelling off from 2 to 128 facings across; K telling the count growing as (n − 1)^0.52 to
   0.54, n·J level. Classical pieces, the assembly not searched. Refines R1807, R1804, R1659. No new number (R1698).
+- **R1820** (24 Dec 2026; Tom: "yes, read the rest of Part I"; of the list of words used two ways that Claude brought,
+  "yes, fix the faults and make the rewordings"). **In Part I the ratio is b/a and a share is a part of a whole; the
+  norm is a² + b² and never a length; a turn is named by its part of the whole round; what makes no test is relation
+  space; and the sign's three uses are named.** "Share" had meant b/a, b/(a + b) and a part of the weight, "length" both
+  an amount and a² + b², and relating by the nexus had been an eighth turn, a half turn and a quarter of the round.
+  "Prime share" is now the prime ratio. "Geometry makes no test" (R1810, in Tom's words) is said of relation space,
+  geometry being Part II's (R1694, R1765). Two faults went with it: "Facings set it at 1", missed under R1817, and the
+  nexus's length given as 2 in one place and √2 in another: its norm is 2 and √2 is that norm's root. Parts II and III,
+  the rulings, the plans, the pages and the scripts keep the old words. Three items on the list would change a ruling
+  and are not ruled: how many bits a read of K slots leaves (R1660), what the thumb is (R1677), and relation, member,
+  party and record (R1817). A rewording, nothing run. No new number (R1698).
 - **R1818** (24 Dec 2026; Tom, of the wording offered: "yes, record the ruling"). **A read of K equal places misses
   something of every law. For a fine read the least that can be missed is J = π²/(12K²), and the Cauchy is the law
   that has it, alone but for a thumb and a power. This is a property of the stage, and nothing tests it or brings it
@@ -13974,6 +13985,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1818 recorded** (24 Dec 2026; Tom: "yes, record the ruling"): *Reads and Writes* §3 "A fine read misses least
   at the Cauchy"; claim C3.13; the state page's item 4a, which keeps the third-member offer;
   `plans/between-laws.md`; CLAUDE.md, `docs/files.md`, the changes file.
+- **R1820 recorded** (24 Dec 2026; Tom: "yes, fix the faults and make the rewordings"): *Reads and Writes* Part I
+  throughout, the words fixed in §1 "The exchange", §2 "What a negative ratio is", §5 "Ring and circle" and §6a "A prime
+  ratio is one relation"; the claims page's terms and rows; the state page; CLAUDE.md, `docs/files.md`, the changes
+  file.
 - **A possible third** (24 Dec 2026; Tom: "yes, work out if one premise replaces the two").
   `plans/possible-third.md`, `runs/possible-third/check.py`: mixture and the change of names both come out of one
   premise, that no place is preferred, as home or across, and that what lies across is itself a relation space. A

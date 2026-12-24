@@ -130,6 +130,11 @@ Held, not ruled:
    and a finite K (§2 "One premise in place of two", C2.19; `plans/possible-third.md`). Mixture and the change of
    names then come out. The premise is stronger than the two it stands for, and the present three stay as the road for
    a pair that no third could join. That a fine read misses least at the Cauchy is ruled (R1818; §3, C3.13).
+4b. Offered, not ruled, from the reading of Part I for words used two ways (R1820 made the rest). *How many bits a read
+   leaves*: §3 and §4 say one read leaves one bit whatever K is (R1660), and §5 has one act hold K slots and keep one,
+   log₂ K bits. *The thumb*: a point ("the nexus is the thumb", R1677), the gap between two pivots, and the read's unit
+   (R1757). *Relation, member, party*: "relation" is one side and also how the two sides stand; and "record" is what
+   the world keeps (R1607) and also a set of reads kept (R1807, R1817).
 
 ## Open questions
 

@@ -887,3 +887,10 @@ state page's item 4a keeps only the third-member offer. No new number (R1698).*
 place of two": mixture and the change of names come out if no place is preferred and what lies across is itself a
 relation space. Three rows of the first page's table and §3 "What α is" point to it; C2.19 and the state page's item
 4a with them. The first page's premises are unchanged and nothing is ruled. No new number (R1698).*
+
+*24 December 2026: R1820 (Tom: "yes, read the rest of Part I"; of the list offered, "yes, fix the faults and make the
+rewordings"). In Part I "ratio" is b/a and "share" a part of a whole; "norm" is a² + b², where "length" had been said;
+relating by the nexus is always the eighth turn; "relation space makes no test" where geometry had been said; the sign's
+three uses are named in §2. Two faults fixed: "Facings set it at 1" (§2), and the nexus's length given as both 2 and √2
+(§6a). Three paragraph heads changed: §2 "What a negative ratio is", §6a "A prime ratio is one relation" and
+"Why 3, 7, 11 have no prime ratio". Parts II and III keep "share" for the ratio. No claim changes. No new number (R1698).*

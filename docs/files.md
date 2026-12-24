@@ -1,3 +1,8 @@
+*R1820 recorded (24 Dec 2026, Tom, of a list of words used two ways in Part I: "yes, fix the faults and make the
+rewordings").* In *Reads and Writes* Part I the ratio is b/a, a share a part of a whole, the norm a² + b², the eighth
+turn relating by the nexus, and what makes no test relation space. Three items on the list are left for Tom: the bits a
+read leaves, the thumb, and relation, member, party and record.
+
 *`plans/possible-third.md` (24 Dec 2026, Tom: "yes, work out if one premise replaces the two").* Mixture and the
 change of names come out of one premise: no place preferred, as home or across, and what lies across itself a relation
 space, which takes a third to be possible. A finite K is still put in. A wording is offered and not ruled. *Reads and
