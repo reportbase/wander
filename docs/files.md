@@ -8,10 +8,31 @@ after: V on the law within 0.09 bits, a whole byte at σ = 6.23 × 10⁻⁶; its
 holds; MBY's shortfall is the fixed grid's flapping. P reproduces MBY run 1 to the digit. Script `rtm.py`, output
 `run1.txt`, reproduced by diff.
 
+*R1822 recorded (24 Dec 2026, Tom, of the wording offered: "yes, record the thumb ruling").* The thumb is the gap
+between the pivot and the picked point, and the read's unit; laid from home, it ends at the nexus. It narrows R1677.
+*Reads and Writes* §2, §3, §5a; C3.15, C5a.4; the physics paper §13. Essay 42 still calls the middle the thumb itself;
+listed in `papers/essays/corrections.md`.
+
+*R1821 recorded (24 Dec 2026, Tom, of the wording offered: "yes, record the ruling").* One read of K slots leaves log₂ K
+bits, one bit at K = 2, and the same slot can be had by log₂ K reads at K = 2. It changes R1660. *Reads and Writes*
+first page, §1, §3, §4, §5; C3.14, C4.4, C5.1. Essays 1, 16 and 42 still say one bit; listed in
+`papers/essays/corrections.md`.
+
+*R1820 recorded (24 Dec 2026, Tom, of a list of words used two ways in Part I: "yes, fix the faults and make the
+rewordings").* In *Reads and Writes* Part I the ratio is b/a, a share a part of a whole, the norm a² + b², the eighth
+turn relating by the nexus, and what makes no test relation space. Three items on the list are left for Tom: the bits a
+read leaves, the thumb, and relation, member, party and record.
+
+*`plans/swing-third.md` (24 Dec 2026, Tom: "yes, start with the swing").* Which pairs a third could join: any with
+mixture and the change of names, a swing in proportion among them; not a swing whose pull grows as the cube, which
+adds by the lemniscate's rule. So R1819's last sentence described no pair, and was replaced. *Reads and Writes* §2,
+C2.20. Check: `runs/swing-third/check.py`, its output beside it.
+
 *R1819 recorded (24 Dec 2026, Tom, of the wording offered: "yes, record the ruling and put it on the first page").*
 The first page puts in for the read a third possible, no place preferred and a finite K; mixture, the change of names
-and the Cauchy come out. A pair no third could join keeps the two put in. *Reads and Writes* "The model on one page"
-and §2, C0.4, C0.5, C2.12, C2.19, the state page.
+and the Cauchy come out. Said of a pair alone, mixture and the change of names come to the same premise (its last
+sentence, replaced the same day). *Reads and Writes* "The model on one page" and §2, C0.4, C0.5, C2.12, C2.19, the
+state page.
 
 *`plans/possible-third.md` (24 Dec 2026, Tom: "yes, work out if one premise replaces the two").* Mixture and the
 change of names come out of one premise: no place preferred, as home or across, and what lies across itself a relation

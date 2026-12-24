@@ -10602,19 +10602,54 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   comparer's criterion; the √n is not. Checked in `runs/facings-write/aggregate.py`: 3.4 and 8.25 times finer for a
   fifth and a tenth missed, levelling off from 2 to 128 facings across; K telling the count growing as (n − 1)^0.52 to
   0.54, n·J level. Classical pieces, the assembly not searched. Refines R1807, R1804, R1659. No new number (R1698).
+- **R1822** (24 Dec 2026; Tom, of the wording offered: "yes, record the thumb ruling"). **The thumb is the gap between
+  the pivot and the picked point, and it is the read's unit. Laid from home, it ends at the nexus.** *Reads and Writes*
+  Part I had used the word three ways: a point ("the nexus is the thumb", R1677), a gap (R1633) and a unit (R1757). The
+  gap and the unit are one thing, the gap being what the read is counted in, and the point is where the gap ends.
+  Narrows R1677, which came from Tom's words "but in shv there is no second bucket, only the thumb, which is the
+  median.": the median is now the nexus, a place, and the thumb what reaches it from home. What R1677 said of the corner
+  stands of the nexus: no unit, no V = H, unmoved by the exchange, the K = 2 read's edge. Keeps R1633 (Tom: "the read
+  has a pivot and a selected point, that's it."), R1755 and R1761. A wording made consistent, nothing run. Refines
+  R1633, R1757, R1580. No new number (R1698).
+- **R1821** (24 Dec 2026; Tom, of the wording offered: "yes, record the ruling"). **One read of K slots leaves log₂ K
+  bits, one bit at K = 2. The same slot can be had by log₂ K reads at K = 2.** Changes R1660, which was in Tom's words
+  of 16 December: "Restore the sweep results in a bit . I don't think bytes works for one sweep, maybe bytes are a
+  synthesis similar to dhv." R1780 has since ruled that one act is one read and has all of K, and the paper's §5 already
+  had one act hold K slots and keep one, so the paper said both. What stands of R1660: at K = 2 a read leaves which side
+  of the nexus, and a byte can be a synthesis of eight reads. What does not: that a word never comes of one read.
+  R1664's two ways of synthesis stay, beside the one read (HOV run 1, BYS run 1: the same slot). The second sentence is
+  for K a power of two; another K is had by reads of its factors, one inside the last (R1795). log₂ K is the length of
+  the record; what it tells of a paint that leans is less. A wording made consistent, nothing run. Refines R1664, R1662,
+  R1780. No new number (R1698).
+- **R1820** (24 Dec 2026; Tom: "yes, read the rest of Part I"; of the list of words used two ways that Claude brought,
+  "yes, fix the faults and make the rewordings"). **In Part I the ratio is b/a and a share is a part of a whole; the
+  norm is a² + b² and never a length; a turn is named by its part of the whole round; what makes no test is relation
+  space; and the sign's three uses are named.** "Share" had meant b/a, b/(a + b) and a part of the weight, "length" both
+  an amount and a² + b², and relating by the nexus had been an eighth turn, a half turn and a quarter of the round.
+  "Prime share" is now the prime ratio. "Geometry makes no test" (R1810, in Tom's words) is said of relation space,
+  geometry being Part II's (R1694, R1765). Two faults went with it: "Facings set it at 1", missed under R1817, and the
+  nexus's length given as 2 in one place and √2 in another: its norm is 2 and √2 is that norm's root. Parts II and III,
+  the rulings, the plans, the pages and the scripts keep the old words. Three items on the list would change a ruling
+  and are not ruled: how many bits a read of K slots leaves (R1660), what the thumb is (R1677), and relation, member,
+  party and record (R1817). A rewording, nothing run. No new number (R1698).
 - **R1819** (24 Dec 2026; Tom, of the wording offered: "yes, record the ruling and put it on the first page"). **No
   place is preferred, as home or as what lies across from it, and what lies across is itself a relation space, which
   takes a third to be possible. From these, mixture comes out, and the change of names, and the Cauchy. A finite K
-  is still put in. For a pair that no third could join, mixture and the change of names stay put in.** Worked out
-  from "yes, work out if one premise replaces the two" (`plans/possible-third.md`, `runs/possible-third/check.py`).
-  No place preferred leaves a stage bent evenly like a ball, flat or like a saddle (Helmholtz, Lie); on each, reads
-  crossing name the shares and every read is every mixture of its ends; three members alike, a reach ℓ apart, have
-  1/(1 + αs + s²) with α = 2 cos ℓ, 2 or 2 cosh ℓ. What lies across is a read only on the ball at a quarter turn,
-  where α = 0 and the quarter turn takes (a, b) to (−b, a). One K is enough. Widens "neither a nor b is preferred"
-  (R1739, R1761) from the two names to every place, and stands in place of R1741's second condition, which was
-  mixture in a small form. The premise is stronger than the two it stands for: they do not give it back. A third has
-  to be possible and no read holds one (R1817). Classical pieces, from memory; this use not searched for. Refines
-  R1741, R1742, R1739, R1751. No new number (R1698).
+  is still put in. Said of a pair alone, mixture and the change of names come to the same premise, since a pair that
+  has both leaves room for a third. A pair that no third could join lacks one of them, as a swing does whose pull is
+  not in proportion to its height, and that is how the thing moves and not how it is read.** Worked out from "yes,
+  work out if one premise replaces the two" (`plans/possible-third.md`, `runs/possible-third/check.py`). No place
+  preferred leaves a stage bent evenly like a ball, flat or like a saddle (Helmholtz, Lie); on each, reads crossing
+  name the shares and every read is every mixture of its ends; three members alike, a reach ℓ apart, have 1/(1 + αs
+  + s²) with α = 2 cos ℓ, 2 or 2 cosh ℓ. What lies across is a read only on the ball at a quarter turn, where α = 0
+  and the quarter turn takes (a, b) to (−b, a). One K is enough. Widens "neither a nor b is preferred" (R1739,
+  R1761) from the two names to every place, and stands in place of R1741's second condition, which was mixture in a
+  small form. A third has to be possible and no read holds one (R1817). Last sentence replaced the same day (Tom:
+  "yes, replace the last sentence of R1819"). It first read "For a pair that no third could join, mixture and the
+  change of names stay put in." No pair is of that kind: K steps that are mixtures and change only the names are a
+  turn, and a third can always stand beside a turn of two (`plans/swing-third.md`, `runs/swing-third/check.py`).
+  Classical pieces, from memory; this use not searched for. Refines R1741, R1742, R1739, R1751. No new number
+  (R1698).
 - **R1818** (24 Dec 2026; Tom, of the wording offered: "yes, record the ruling"). **A read of K equal places misses
   something of every law. For a fine read the least that can be missed is J = π²/(12K²), and the Cauchy is the law
   that has it, alone but for a thumb and a power. This is a property of the stage, and nothing tests it or brings it
@@ -13994,6 +14029,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1818 recorded** (24 Dec 2026; Tom: "yes, record the ruling"): *Reads and Writes* §3 "A fine read misses least
   at the Cauchy"; claim C3.13; the state page's item 4a, which keeps the third-member offer;
   `plans/between-laws.md`; CLAUDE.md, `docs/files.md`, the changes file.
+- **R1820 recorded** (24 Dec 2026; Tom: "yes, fix the faults and make the rewordings"): *Reads and Writes* Part I
+  throughout, the words fixed in §1 "The exchange", §2 "What a negative ratio is", §5 "Ring and circle" and §6a "A prime
+  ratio is one relation"; the claims page's terms and rows; the state page; CLAUDE.md, `docs/files.md`, the changes
+  file.
+- **R1821 recorded** (24 Dec 2026; Tom: "yes, record the ruling"): *Reads and Writes* "The model on one page", §1 "The
+  relation space is what is read", §3 "One read leaves log₂ K bits", §4 "Reads are synthesized into writes", "Three
+  kinds of synthesis" and "K's settings and its trade-off", §5 "A bit and its relation space imply each other" and "What
+  crosses the join"; claims C3.14, C4.4, C5.1; the state page's item 4a; the essays' corrections; CLAUDE.md,
+  `docs/files.md`, the changes file.
+- **R1822 recorded** (24 Dec 2026; Tom: "yes, record the thumb ruling"): *Reads and Writes* §2 where the
+  free scale is named, §3 "Nothing picks a point" and "The thumb ends at the nexus" (was "The nexus is the thumb"), §5a
+  "A plank on a log" and "The thumb is the unit"; the physics paper's §13 paragraph; claims C3.15 and C5a.4; the state
+  page's item 4a; the essays' corrections; CLAUDE.md, `docs/files.md`, the changes file.
 - **A possible third** (24 Dec 2026; Tom: "yes, work out if one premise replaces the two").
   `plans/possible-third.md`, `runs/possible-third/check.py`: mixture and the change of names both come out of one
   premise, that no place is preferred, as home or across, and that what lies across is itself a relation space. A
@@ -14004,6 +14052,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   "The model on one page", its three things for the read, what follows and its table; §2 "One premise in place of
   two" and "What is put in"; §3; claims C0.4, C0.5, C2.12, C2.19; the state page's premises, its item 4a gone;
   `plans/possible-third.md`, `plans/one-page-model.md`; CLAUDE.md, `docs/files.md`, the changes file.
+- **Which pairs a third could join** (24 Dec 2026; Tom: "yes, start with the swing"). `plans/swing-third.md`,
+  `runs/swing-third/check.py`. A pair with mixture and the change of names always leaves room for a third, so
+  R1819's last sentence describes no pair, and its "they do not give it back" is wrong of a pair. A swing's height
+  and rate leave room where the pull is in proportion, and a turned magnet has that pair with a third. Where the
+  pull grows as the cube the heights add by the lemniscate's rule and no third could join: its play, not the read's.
+  A wording is offered, not ruled. No new number (R1698).
+- **R1819, its last sentence replaced** (24 Dec 2026; Tom: "yes, replace the last sentence of R1819"): *Reads and
+  Writes* "The model on one page", its paragraph on a pair and three rows of its table, §2 "Which pairs a third
+  could join" and "What is put in"; claim C0.4; the state page, its item 4b gone; `plans/swing-third.md`,
+  `plans/possible-third.md`; CLAUDE.md, `docs/files.md`, the changes file.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

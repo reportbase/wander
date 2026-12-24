@@ -68,7 +68,7 @@ Named wherever a chain is stated; never "from nothing" (R1716).
 | Premise | Ruling | Where |
 | --- | --- | --- |
 | A finite capacity, K places, no size and no N; K a whole number of 2 or more | R1702, R1703, R1796, R1803 | §3, §4 |
-| The linear rule: comes out for three members from two conditions; for a pair rests on the pair being the same with or without a third, so it needs a third to be possible though no read holds one. Comes out, with the change of names, where no place is preferred and what lies across is itself a relation space; still put in for a pair no third could join | R1741, R1742, R1817, R1819 | §2 |
+| The linear rule: comes out for three members from two conditions; for a pair rests on the pair being the same with or without a third, so it needs a third to be possible though no read holds one. Comes out, with the change of names, where no place is preferred and what lies across is itself a relation space; said of a pair alone the two come to the same premise | R1741, R1742, R1817, R1819 | §2 |
 | No place is preferred, as home or across (R1819); among the names, neither a nor b has a size and neither is preferred, which sets the thumb at 1, partly true by definition; it does not rest on facings | R1739, R1761, R1817 | §2 |
 | The weight, the even turn's; follows from no place preferred and a third possible, or for a pair from the linear rule, the join and a peak or a change of names, and is still a premise as far as data go | R1686, R1695, R1751, R1819 | §2, §3 |
 | A record keeps its order; the laws are the same at all times and places | R1786, R1788 | §6, Part II §11 |
@@ -127,6 +127,9 @@ Held, not ruled:
    its close ends does so and never rests, which R1812 now says too. Open: which the fluid's rings are; no published
    timing found is long enough to tell, and the words found ("irregular", "non-periodic") lean against a clock
    (`plans/baf-plan.md`).
+4a. Offered, not ruled, from the reading of Part I for words used two ways (R1820 made the rest; the bits a read leaves
+   and the thumb are ruled, R1821, R1822). *Relation, member, party*: "relation" is one side and also how the two sides
+   stand; and "record" is what the world keeps (R1607) and also a set of reads kept (R1807, R1817).
 
 ## Open questions
 

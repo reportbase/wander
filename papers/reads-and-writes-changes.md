@@ -893,3 +893,30 @@ read the first page now puts in that a third is possible, that no place is prefe
 turn move to what follows, and stay put in for a pair that no third could join. The table has two rows more, thirteen
 in all. §2 "One premise in place of two" and "What is put in", §3, C0.4, C0.5, C2.12, C2.19 and the state page with
 them. No new number (R1698).*
+
+*24 December 2026: R1820 (Tom: "yes, read the rest of Part I"; of the list offered, "yes, fix the faults and make the
+rewordings"). In Part I "ratio" is b/a and "share" a part of a whole; "norm" is a² + b², where "length" had been said;
+relating by the nexus is always the eighth turn; "relation space makes no test" where geometry had been said; the sign's
+three uses are named in §2. Two faults fixed: "Facings set it at 1" (§2), and the nexus's length given as both 2 and √2
+(§6a). Three paragraph heads changed: §2 "What a negative ratio is", §6a "A prime ratio is one relation" and
+"Why 3, 7, 11 have no prime ratio". Parts II and III keep "share" for the ratio. No claim changes. No new number (R1698).*
+
+*24 December 2026: which pairs a third could join (Tom: "yes, start with the swing"). §2 gains the passage of that
+name, and "One premise in place of two" no longer says the premise is stronger than the two for a pair. The Opening's
+swing says where its size does not enter. Two rows of the first page's table, C2.19, C2.20 and the state page's item
+4b with them. No ruling changed; one sentence of R1819 is found at fault and another offered. No new number (R1698).*
+
+*24 December 2026: R1819's last sentence replaced (Tom: "yes, replace the last sentence of R1819"). For a pair alone,
+mixture and the change of names come to the same premise as a possible third. The first page's paragraph on such a
+pair is one line, and three rows of its table, §2 "Which pairs a third could join" and "What is put in", C0.4 and the
+state page go with it. No new number (R1698).*
+
+*24 December 2026: R1821 (Tom, of the wording offered: "yes, record the ruling"). One read of K slots leaves log₂ K
+bits, one bit at K = 2. §3 "One read, one bit" becomes "One read leaves log₂ K bits"; the first page's bit, §1, two
+passages of §5 and three of §4 agree with it. C3.14 is new, C4.4 and C5.1 changed. In C5.6 the half turn is now the
+eighth, missed under R1820. No new number (R1698).*
+
+*24 December 2026: R1822 (Tom, of the wording offered: "yes, record the thumb ruling"). The thumb is the gap between the
+pivot and the picked point, and the read's unit; laid from home it ends at the nexus. §3 "The nexus is the thumb"
+becomes "The thumb ends at the nexus"; §2, §3 "Nothing picks a point" and two passages of §5a agree with it, and the
+physics paper's paragraph. C3.15 is new, C5a.4 reworded. No new number (R1698).*

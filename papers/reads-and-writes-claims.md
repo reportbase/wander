@@ -69,13 +69,15 @@ here that disagrees with the paper is this page's error.
 | --- | --- |
 | relation a and relation b | two non-negative quantities of which only the ratio matters: homogeneous coordinates (a : b) |
 | a relation space | the set of all ratios a : b with a, b ≥ 0; in the chart a + b = 1 (the chord), the interval [0, 1] |
-| the share s | s = b/a in [0, ∞] |
+| the ratio s | s = b/a in [0, ∞]; Parts II and III, and earlier rulings, call it the share (R1820) |
+| a share | in Part I, a part of a whole, in [0, 1]: b/(a + b), or a part of the weight |
+| the norm | a² + b², the sum of the squares of the parts; earlier rulings call it a length |
 | home, the horizon, the nexus | s = 0 (all a), s = ∞ (all b), s = 1 (a = b) |
 | the exchange | s ↦ 1/s, swapping a and b |
-| relating, composing | (a, b)(c, d) = (ac − bd, ad + bc), that is, complex multiplication; on shares, tangent addition s ⊕ t = (s + t)/(1 − st) |
-| a turn, the quarter turn | a rotation; multiplication by i |
+| relating, composing | (a, b)(c, d) = (ac − bd, ad + bc), that is, complex multiplication; on ratios, tangent addition s ⊕ t = (s + t)/(1 − st) |
+| a turn, the quarter turn, the eighth turn | a rotation; multiplication by i; multiplication by 1 + i, up to scale. A turn is named by its part of the whole round, four quarter turns |
 | the weight, the density, the stage | the Cauchy law on s: 1/(1 + s²) per unit of s, unnormalized (total π/2); even in the angle θ = arctan s |
-| the thumb | the Cauchy's scale, fixed at 1 as a ratio; in §5a, the point a balance comes to rest at |
+| the thumb | the Cauchy's scale, the gap between the pivot (its centre) and the picked point, fixed at 1 as a ratio; laid from home it ends at the median, s = 1; in §5a, its end is the point a balance comes to rest at |
 | K slots, a read | K cells of equal weight, edges s_j = tan(jπ/2K): equal-probability quantization of s, even quantization of the angle |
 | one bit | which side of s = 1, the K = 2 cell |
 | the handover | the rational maps that lay a kept half over the whole: s ↦ 2s/(1 − s²), tangent doubling, on the near half, and s ↦ ½(s − 1/s) on the far half; a baker's map |
@@ -88,7 +90,7 @@ here that disagrees with the paper is this page's error.
 | the single vantage (SHV) | ratios only, no lengths |
 | the dual vantage (DHV) | lengths given, the 1 between a and b declared a length (B = A): the circle, totals, means, π |
 | three parties, eight | the quaternions (Lipschitz and Hurwitz orders), the octonions |
-| a prime share at p | a square root of −1 mod p, b/a with a² + b² = p |
+| a prime ratio at p (a prime share, in earlier rulings) | a square root of −1 mod p, b/a with a² + b² = p |
 
 ## Claims
 
@@ -105,7 +107,7 @@ C16 by section, then CL for the Closing.
 | C0.1 | The work lays the ground for a new theory, not claimed yet. Reproducing known results, the dual vantage's, by the single vantage's route is how the ground is checked, not the aim. | reading | | | R1598, R1816 | Opening "What is claimed" |
 | C0.2 | Part I commits to no number the classical account lacks, and predicts nothing of its own. It would predict once its tick is tied to something it names, or a thing's K is named before its data by two routes physics does not already tie. | limit | | | R1698, R1802, R1805 | Opening "Where it stands" |
 | C0.3 | The assembly (one definition from which one structure follows for every pair) and the derivation (the Cauchy from composition, beginning from the single vantage and no whole) were not found stated. Both are new as such, on that thin search. | reading | `plans/assembly-claims.md` | thin | R1699, R1716, R1806 | Opening "What is claimed" |
-| C0.4 | Part I comes from five things put in: a third possible, no place preferred and a finite K for the read; one place kept, for the write; the 1 a length, for size. For a pair no third could join, mixture and a change of names stand in place of the first. The arithmetic takes a row and a mark besides. | reading | `plans/one-page-model.md`, `runs/one-page/check.py`, `runs/possible-third/check.py` | none | R1716, R1741, R1746, R1761, R1766, R1819 | The model on one page "Put in for the read" |
+| C0.4 | Part I comes from five things put in: a third possible, no place preferred and a finite K for the read; one place kept, for the write; the 1 a length, for size. Said of a pair alone, the first comes to the same as mixture with a change of names (C2.20). The arithmetic takes a row and a mark besides. | reading | `plans/one-page-model.md`, `runs/one-page/check.py`, `runs/possible-third/check.py` | none | R1716, R1741, R1746, R1761, R1766, R1819 | The model on one page "Put in for the read" |
 | C0.5 | What is left when one of the five things is dropped or changed, thirteen cases, each with what is open. | reading | `runs/one-page/drop.py` | none | R1613, R1686, R1713, R1750, R1764, R1787 | The model on one page "To explore it, drop one thing" |
 
 ### §1. Relation a and relation b
@@ -114,7 +116,7 @@ C16 by section, then CL for the Closing.
 | --- | --- | --- | --- | --- | --- | --- |
 | C1.1 | A relation space is relation a and relation b and every way they stand, from all a to all b, given whole; a + b = 1; the two anchored and different. | def | | | R1673, R1681, R1689 | §1 "The definition" |
 | C1.2 | Home, the horizon and the nexus are the two ends and the middle; the exchange leaves only the nexus in place among a, b ≥ 0. | classical | | | R1722, R1735 | §1 "Two ends and a middle" |
-| C1.3 | The relation space cannot be put on a circle: a closed loop of shares runs past the horizon to a = −b, a second fixed place of the exchange. | classical | an involution of the projective line with a fixed point has two | | R1731 | §1 "No circle" |
+| C1.3 | The relation space cannot be put on a circle: a closed loop of ratios runs past the horizon to a = −b, a second fixed place of the exchange. | classical | an involution of the projective line with a fixed point has two | | R1731 | §1 "No circle" |
 | C1.4 | Scaling a and b alike leaves the relation where it was; nothing in it has a size. | classical | homogeneous coordinates | | R240, R1681 | §1 "No size" |
 | C1.5 | Only one relation space is identified, h and v (anchored, different, composed by the turn); anything so related is h and v in other stuff. Buckets with a conserved total are not one. | reading | `plans/relation-spaces.md` | none | R1681, R1692, R1693 | §1 "One relation space, and prior to geometry" |
 | C1.6 | A relation space may be made (a third thing forcing a + b = 1) or natural; ends, nexus, density and slots are the same either way. | reading | | | R1752 | §1 "Natural or made" |
@@ -131,10 +133,10 @@ C16 by section, then CL for the Closing.
 | C2.3 | Three pairs close only where their thumbs multiply to 1; one thumb shared gives t³ = 1, so t = 1; closing alone does not make it 1 (2, 3 and 1/6 close). | exact | `runs/closing-thumb/check.py` | none | R1760 | §2 "Closing agrees" |
 | C2.4 | The weight is 1/(1 + s²) per unit of s, and da/(a² + b²) on the chord, one weight in two charts. | premise | | | R1619, R1686 | §2 "The weight" |
 | C2.5 | The nexus is the median of every weight the exchange keeps, with no total taken. It is not the peak, whose place depends on the chart. | classical | | | R1580, R1718, R1752 | §2 "The nexus is the stage's median" |
-| C2.6 | The share has no mean; the sample median estimates the centre with efficiency 8/π². | classical | Poisson 1824 | | | §2 "There is no mean" |
+| C2.6 | The ratio has no mean; the sample median estimates the centre with efficiency 8/π². | classical | Poisson 1824 | | | §2 "There is no mean" |
 | C2.7 | The total, ∫₀¹ da/(a² + b²), is a proper integral whose value 1.5707963… the angle's chart names π/2; evaluating it is where π enters, and the read's own operations stay rational. | classical | SWD run 1 | | R1633, R1639 | §2 "The total is a completion" |
 | C2.8 | The Cauchy is the weight that composing by the turn leaves unchanged; adding leaves the even law and scaling dx/x. | classical | Haar measure through the Cayley map; `plans/cauchy-own-terms.md` | thin | R1686 | §2 "Where the weight comes from" |
-| C2.9 | A negative share records a crossing of the join: read back by t ↦ −1/t, the density is the same, read back at each step or at the end. | exact | `runs/linear-premise/negative.py` | none | | §2 "What a negative share is" |
+| C2.9 | A negative ratio records a crossing of the join: read back by t ↦ −1/t, the density is the same, read back at each step or at the end. | exact | `runs/linear-premise/negative.py` | none | | §2 "What a negative ratio is" |
 | C2.10 | Any composition that reaches its two ends leaves a pair the handover cannot tell apart; the lemniscate's does too, so the pair is the second premise's. The fractions are the first premise's. | classical | `plans/calibrated-capacity.md` | one search | | §2 "What each premise gives" |
 | C2.11 | With three members the linear rule comes out of two conditions (any place can be home and any across; a read is every mixture of its home and what lies across). | classical | fundamental theorem of projective geometry; `plans/linear-premise.md` | thin | R1741 | §2 "What the first premise comes out of" |
 | C2.12 | For a pair the linear rule rests on the pair being the same with or without a third. The argument needs a third to be possible, though no read holds one. | premise | `plans/linear-premise.md` | thin | R1742, R1817, R1819 | §2 "And so for a pair" |
@@ -144,7 +146,8 @@ C16 by section, then CL for the Closing.
 | C2.16 | A pair's median and K slots do not change with the number of members, n = 2 to 8, in directions; they do change with the others held as shares. | measured | MEM runs 1 and 2, `plans/mem-plan.md` | | R1732 | §2 "Measured (MEM)" |
 | C2.17 | A facing is bookkeeping, kept in the record and never in a read: any assembly of facings, however many and however packaged, is one relation to a read, its K slots even and its J the same at every K. The count is a record's, told after at least n reads and only as finely as J allows; the packaging is in the record's key; a paint carries a trace only where its parts are not Gaussian. New as a framing on a thin search of its own; the arithmetic and the wall (factor rotation, ICA, Locatello et al. 2019) classical. | reading | `runs/facings-write/check.py`; `plans/facings-search.md` | thin | R1807, R1806, R1817 | §2 "One relation" |
 | C2.18 | One read is Student's t with one degree of freedom, the Cauchy, whatever the number of facings; home against every place across, totalled and taken √(n − 1) times, is the t with n − 1. | classical | `runs/facings-write/check.py` | | R1807 | §2 "One relation" |
-| C2.19 | If no place is preferred, as home or across, and what lies across from a home is itself a relation space (a third possible), then mixture, the change of names past the last place and the Cauchy all come out, for any one K. Without the second half, three members alike a reach ℓ apart have 1/(1 + αs + s²), α = 2 cos ℓ, 2 or 2 cosh ℓ. A finite K is still put in, and a pair no third could join needs mixture and the change of names put in. | exact | `runs/possible-third/check.py`, `plans/possible-third.md` | none | R1739, R1741, R1742, R1819 | §2 "One premise in place of two" |
+| C2.19 | If no place is preferred, as home or across, and what lies across from a home is itself a relation space (a third possible), then mixture, the change of names past the last place and the Cauchy all come out, for any one K. Without the second half, three members alike a reach ℓ apart have 1/(1 + αs + s²), α = 2 cos ℓ, 2 or 2 cosh ℓ. A finite K is still put in. For a pair alone it comes to the same as mixture and the change of names (C2.20). | exact | `runs/possible-third/check.py`, `plans/possible-third.md` | none | R1739, R1741, R1742, R1819 | §2 "One premise in place of two" |
+| C2.20 | A pair with mixture and the change of names always leaves room for a third, so a pair no third could join lacks one of them. A swing's height and rate leave room where the pull is in proportion; where it grows as the cube the pair keeps everything but mixture, by the lemniscate's rule, and no third could join. | exact | `runs/swing-third/check.py`, `plans/swing-third.md` | none | R1742, R1819 | §2 "Which pairs a third could join" |
 
 ### §3. The read
 
@@ -163,6 +166,8 @@ C16 by section, then CL for the Closing.
 | C3.11 | Among the laws 1/(1 + αs + γs²), K like steps from home to the horizon are a change of names and nothing else only at α = 0, γ = 1, the Cauchy; so that can be put in for the peak. Closing into a ring is not enough: every α above −2 does, two buckets at α = 2. | exact | `runs/one-page/check.py`, `runs/one-page/drop.py` | none | R1751 | §3 "A renaming in place of the peak" |
 | C3.12 | In 1/(1 + αs + s²), α is twice the overlap of a and b, from wholly different (0, the Cauchy) to one stuff (2, two buckets). Every α keeps K like places, the nexus as median and a cycle; with three members alike, a read has the same law toward every place across only at 0 or 2, and the same reach only at 0 (C2.19). | exact | `runs/between-laws/check.py`, `plans/between-laws.md` | none | R1689, R1764 | §3 "What α is" |
 | C3.13 | Of every smooth law, a fine read of K equal-weight places misses least of the Cauchy: K²J tends to at least π²/12, with equality only there, up to a thumb and a power. Not so for few places. | exact | `runs/between-laws/check.py`, `plans/between-laws.md` | thin | R1806, R1810, R1818 | §3 "A fine read misses least at the Cauchy" |
+| C3.14 | One read of K slots leaves which of its K places was kept, log₂ K bits, one bit at K = 2; that is the length of the record, and what it tells of the paint is less where the paint leans. | def | | | R1780, R1821 (changing R1660) | §3 "One read leaves log₂ K bits" |
+| C3.15 | The thumb is the gap between the pivot and the picked point, and the read's unit; laid from home it ends at the nexus, the stage's median, so the nexus is a place and not the thumb itself. | def | | | R1633, R1757, R1822 (changing R1677) | §3 "The thumb ends at the nexus" |
 
 ### §4. Things are writes
 
@@ -171,7 +176,7 @@ C16 by section, then CL for the Closing.
 | C4.1 | A thing is a write: what the reads do not hold, which of K slots or a size, kept in the world. Provisional. | def | | | R1679, R1713, R1746 | §4 "A thing is a write" |
 | C4.2 | Making a write passes something on and makes nothing new. | reading | `runs/kick/check.py` | none | R1748, R1749 | §4 "Making a write passes something on; it makes nothing new" |
 | C4.3 | A write can be kept in part. | reading | `runs/record-in-part/check.py` | none | R1750 | §4 "A write can be kept in part" |
-| C4.4 | A write of K slots is log₂ K reads put together, by the pivot moved (parallax) or the paint moved (the handover), the same write bit for bit. | exact | BYS run 1 | | R1664 | §4 "Reads are synthesized into writes" |
+| C4.4 | A write of K slots, K a power of two, can be had by one read of K slots or by log₂ K reads at K = 2 put together, by the pivot moved (parallax) or the paint moved (the handover), the same write bit for bit. | exact | BYS run 1; HOV run 1 | | R1664, R1821 | §4 "Reads are synthesized into writes" |
 | C4.5 | Parallax compares pointers and follows none: a place in thumbs from two rings a link apart. | classical | triangulation | | R1708 | §4 "Parallax compares pointers" |
 | C4.6 | A strength is told only against another, by which way two tip; the record read back is B/(A + B). | classical | the lever | | R1709 | §4 "Strengths are told against each other" |
 | C4.7 | Nothing in the premises or the primes picks K: what the stage says of K runs one way; the slot is told by signs at every K (65,985 slots, none unlike the angle's). A K named before its data predicts only where its two routes are not already tied by physics. | exact | `runs/which-k/check.py` | | R1796, R1805 | §4 "Which K a read uses" |
@@ -184,7 +189,7 @@ C16 by section, then CL for the Closing.
 | C4.14 | Things aggregate; how is not known. | open | | | R1671 | §4 "Things aggregate; how is not known" |
 | C4.15 | A record of reads from one home is no aggregate: it fixes a further read with its reads a few times finer whatever n (3.4 times for a fifth missed, 8.25 for a tenth). Telling the count of n facings needs K growing as √(n − 1), n·J level, the level the criterion's. | exact | `runs/facings-write/aggregate.py` | none | R1808, R1807, R1804 | §4 "J and the count of facings" |
 | C4.16 | If a thing is written in levels, a cycle tells whether its write held by reading again one bit finer (exact), finds from that count the K its writes need (the parts' about 1.2√m times the whole's at a fifth missed), and, nested, K flows up as a bound and the criterion down, only the whole's put in; taken as the whole's own J, no number is chosen and the parts' K needed grows as the cube of the whole's (K₁ > 0.230 √(m₁m₂) K₃/J(K₃)); one count cannot set both the whole's K and its middles' criterion, and each level taking the J of the level above determines the nest, the whole's K the fifth root of the parts' over two levels and the eleventh over three. Whether things are written in levels is held, and the whole's criterion as its own J is a premise. | measured | `runs/written-levels/leftover.py`; `plans/cfk-plan.md` (runs 1 to 7) | none | R1809, R1804, R1671 | §4 "If a thing is written in levels" |
-| C4.17 | Geometry fixes J at every K and makes no test, so whether a K is too small is physics' to say. | reading | | none | R1810, R1801, R1804 | §4 "Whether K is too small is physics' to say" |
+| C4.17 | Relation space fixes J at every K and makes no test, so whether a K is too small is physics' to say. | reading | | none | R1810, R1801, R1804 | §4 "Whether K is too small is physics' to say" |
 | C4.18 | The K at which a thing holds differs widely between physical systems; some find their own and others are handed it, and the point may be a band that depends on the past: expected, not shown. Of five systems looked at two find a count, one of them a band and not a point. | open | `runs/own-k/count.py`; `plans/own-k.md` | thin | R1810 | §4 "Whether K is too small is physics' to say" |
 | C4.19 | A K is found where it moves with the amounts and something works against it on both sides (a limit and a push, or two failures); it is handed where it is a whole number already in the law; one end alone is only a limit. A count can also be drawn by chance, the amounts setting only how large it runs (three cases, one of them a K). One flow has its count told by its amounts, its past or chance at different settings. Staying does not show a K is handed. Twelve sorted blind came out as sorted, and as well for a sorter without the rule. | reading | `plans/tek-plan.md`; `plans/sixth-system.md`; `plans/hof-plan.md`; `plans/own-k.md`; `plans/kinds-of-count.md` | none | R1811, R1810 | §4 "What makes a K found and not handed" |
 | C4.20 | With J failing the whole at the coarse end and jitter failing the parts at the fine end, K rests at the root of the product of the two ends if it moves at every failure, is a band that keeps its past if it moves only when failures are common, and no K holds past a largest m. Shaking alone does not say which. | measured | `runs/tek/tek.py`; `plans/tek-plan.md` | none | R1811, R1804, R1810 | §4 "The coarse end can be J's" |
@@ -198,12 +203,12 @@ C16 by section, then CL for the Closing.
 
 | ID | Claim | Kind | Check or source | Searched | Rulings | Where |
 | --- | --- | --- | --- | --- | --- | --- |
-| C5.1 | A bit picked implies its relation space, the next read, and the read leaves a bit. | reading | | | R1645 | §5 "A bit and its relation space imply each other" |
+| C5.1 | A bit picked implies its relation space, the next read, and the read leaves which place was kept, a bit at K = 2. | reading | | | R1645 | §5 "A bit and its relation space imply each other" |
 | C5.2 | The handover lays a kept half over the whole by a rational map, s ↦ 2s/(1 − s²) or ½(s − 1/s), the kept half's middle the new nexus. | classical | tangent doubling | | R1653 | §5 "The handover" |
 | C5.3 | Only the Cauchy is left unchanged by the handover, cycle after cycle. | classical | Chin, Jung and Markowsky 2019; CBU | | R1646, R1649 | §5 "Only the Cauchy" |
 | C5.4 | Read as a number system, eight cycles read a byte and tangent addition adds mod 1 with carries, exactly under every law; the Cauchy is the one law the arithmetic leaves unchanged. | exact | CBU runs 5 to 7 | | R1649 | §5 "The Cauchy as a number system" |
 | C5.5 | A finite capacity with no last place must close into a ring, before number. | classical | Dedekind 1888 | | R1704 | §5 "The join" |
-| C5.6 | The ring is the circle folded by the quarter turn; the half turn s ↦ (s + 1)/(1 − s) swaps the nexus and the join, so the stage cannot tell them apart at even K. | exact | in fractions (R1735) | | R1735 | §5 "Ring and circle" |
+| C5.6 | The ring is the circle folded by the quarter turn; the eighth turn s ↦ (s + 1)/(1 − s), half way round the ring, swaps the nexus and the join, so the stage cannot tell them apart at even K. | exact | in fractions (R1735) | | R1735 | §5 "Ring and circle" |
 | C5.7 | The join is home and the horizon at once; K slots have K edges. | def | | | R1736 | §5 "The join is the horizon and home at once" |
 | C5.8 | The times round, q, are had only as a record. | open | | | R1704, R1714 | §5 "Two conjectures about the join" |
 | C5.9 | With three members the relation space closes by turns only about one member, the axis. | exact | over the cube's 24 turns (R1737) | | R1737, R1738 | §5 "Three members close about one" |
@@ -221,12 +226,12 @@ C16 by section, then CL for the Closing.
 | C5a.1 | Two streams of unknown size on a beam are level only where a = b, and which way they tip says which is greater. | classical | the lever | | R1753 | §5a "The nexus is a balance" |
 | C5a.2 | A plank rolling on a round log rests at b/(a + b) from a's end, exactly and stably, at any size. | exact | `runs/read-alone/plank.py` | | R1755 | §5a "A plank on a log" |
 | C5a.3 | Any two continuous things that something acts on alike, tied so that a + b = 1, drive the thumb to where they are level; a wall between two gases in a sealed tube is a second driver. | exact | `runs/read-alone/tube.py` | thin | R1756 | §5a "One mechanism" |
-| C5a.4 | The thumb is the read's unit, not its centre: half the read lies on each side of it at every share. | exact | `runs/read-alone/centre-unit.py` | | R1757 | §5a "The thumb is the unit" |
-| C5a.5 | Only the share is carried across: two pairs can be read against each other with no size, unit or driver in common. | reading | `plank.html` | | R1758, R1759 | §5a "What it is for" |
+| C5a.4 | The thumb is the read's unit, not its centre: half the read lies on each side of its end at every share. | exact | `runs/read-alone/centre-unit.py` | | R1757 | §5a "The thumb is the unit" |
+| C5a.5 | Only the ratio is carried across: two pairs can be read against each other with no size, unit or driver in common. | reading | `plank.html` | | R1758, R1759 | §5a "What it is for" |
 | C5a.6 | The nearest prior is the tracking resolver converter, the same balance put to the other use; the assembly was not found. | reading | `runs/read-alone/resolver.py`; `plans/mechanism-literature.md` | thin | R1756, R1758 | §5a "What was found of it" |
 | C5a.7 | The nexus is where relation space and the world meet: the exchange leaves it in place and a balance finds it, with no size known. | reading | | | R1765 | §5a "Where relation space and the world meet" |
 | C5a.8 | Given streams of unknown size, the thumb at level, a read of K slots and a K found by reading writes again calibrate themselves: sizes drop out, K rests at about 1.08 over the streams' jitter near the nexus, and J comes with K; the tools must be kept apart. | exact | `runs/scm/scm.py`; `plans/scm-plan.md` | none | R1755, R1759, R1804, R1809 | §5a "It calibrates itself" |
-| C5a.9 | Geometry makes no test, so whether a write holds, and how a miss is weighed, is physics'; counted the same no number is put in, which is the run's choice and not geometry's, and K so found is not the K that keeps the most bits. | open | `runs/scm/scm.py` | none | R1810, R1804, R1809 | §5a "What is left to choose" |
+| C5a.9 | Relation space makes no test, so whether a write holds, and how a miss is weighed, is physics'; counted the same no number is put in, which is the run's choice and not relation space's, and K so found is not the K that keeps the most bits. | open | `runs/scm/scm.py` | none | R1810, R1804, R1809 | §5a "What is left to choose" |
 
 ### §6. The two vantages
 
@@ -249,21 +254,21 @@ used again.
 | C6a.1 | The composition forces K to be a whole number of 2 or more: a map of the relation space to itself that respects the composition is a K-fold, and the K-fold after the L-fold is the KL-fold. | classical | the circle's endomorphisms; exact in pairs on 33,744 cases | | R1796 | §6a "What the composition forces of K" |
 | C6a.2 | Ten classical results restated in the read's terms (factoring under relating, Euler's φ, Fermat's little theorem, Archimedes' polygons, reciprocity, Farey neighbours and others). | classical | `plans/calibrated-capacity.md` | | | §6a "Five classical results in these terms" |
 | C6a.3 | Packaging adds and the cycle multiplies: reads one inside another are a read of K₁K₂; in no order exactly when the parts share no factor. | exact | `runs/prime-share/packaging.py` | | R1795 | §6a "Packaging adds and the cycle multiplies" |
-| C6a.4 | A prime share is one relation that is not two composed, and its prime is a² + b². | exact | `runs/prime-share/check.py` | thin | R1775 | §6a "A prime share is one relation" |
-| C6a.5 | 3, 7, 11, … have no share because their ring of turnings holds no quarter turn. | exact | `runs/prime-share/no-share.py` | | R1776 | §6a "Why 3, 7, 11 have no share" |
+| C6a.4 | A prime ratio is one relation that is not two composed, and its prime is a² + b². | exact | `runs/prime-share/check.py` | thin | R1775 | §6a "A prime ratio is one relation" |
+| C6a.5 | 3, 7, 11, … have no prime ratio because their ring of turnings holds no quarter turn. | exact | `runs/prime-share/no-share.py` | | R1776 | §6a "Why 3, 7, 11 have no prime ratio" |
 | C6a.6 | The quarter turn at a prime is the horizon. | exact | `runs/prime-share/horizon.py` | | R1777 | §6a "Why the quarter turn is the horizon" |
-| C6a.7 | The nexus is the eighth turn, and its length is 2. | exact | `runs/prime-share/nexus.py` | | R1778 | §6a "Why the nexus is the eighth turn" |
+| C6a.7 | The nexus is the eighth turn, and its norm is 2. | exact | `runs/prime-share/nexus.py` | | R1778 | §6a "Why the nexus is the eighth turn" |
 | C6a.8 | 2 comes from the nexus: at 2, −1 = 1 and every relation is its own mirror. | exact | `runs/prime-share/two-nexus.py` | | R1781 | §6a "Why 2 comes from the nexus" |
 | C6a.9 | At the prime 2 the orientation has nothing to hold (not at K = 2). | exact | `runs/prime-share/orientation-two.py` | | R1782 | §6a "Why the orientation has nothing to hold at 2" |
-| C6a.10 | 2 is a square at p = 8k ± 1 because the nexus's length is the eighth turn and its inverse added. | exact | `runs/prime-share/two.py` | | R1779 | §6a "Why 2 is a square at 8k ± 1" |
+| C6a.10 | 2 is a square at p = 8k ± 1 because the root of the nexus's norm is the eighth turn and its inverse added. | exact | `runs/prime-share/two.py` | | R1779 | §6a "Why 2 is a square at 8k ± 1" |
 | C6a.11 | 3 is not counted the way 2 is: it needs the sixth turn, which the line does not have. | limit | `runs/prime-share/three.py` | | R1789 | §6a "Why 3 is not counted the way 2 is" |
 | C6a.12 | There are four exact points because only the nexus is its own mirror up to a turn. | exact | `runs/prime-share/exact-points.py` | | R1785 | §6a "Why there are four exact points" |
 | C6a.13 | Which thumbs give exact points is set by the thumb's square class: four, six or two. | exact | `runs/prime-share/thumbs.py` | | R1787 | §6a "Which thumbs give exact points" |
 | C6a.14 | What a relation space needs to count each prime is that prime's turns; the quadratic laws come from the turns. | exact | `runs/prime-share/turns.py` | | R1790 | §6a "What a relation space needs to count each prime" |
 | C6a.15 | Past the quadratic the turns count every law that commutes; a law that does not commute is told by no ring. | limit | `runs/prime-share/beyond.py` | | R1799 | §6a "Past the quadratic" |
 | C6a.16 | The primes changed no premise: what changed is what the premises were seen to hold; they give no number (R1698). | limit | `runs/prime-guidepost/reproduce.sh` | | R1800 | §6a "What the primes changed" |
-| C6a.17 | At three parties the renaming a → b → c is the turn (½; ½, ½, ½), a nexus at length 1; with it division leaves a shorter remainder and turns factor one way. | exact | `runs/pair-three-parties/half-point.py` | | R1791 | §6a "Three parties have a nexus of their own" |
-| C6a.18 | Composition keeping length stops at 1, 2, 4, 8 parts. | exact | `runs/pair-three-parties/eight.py` | | R1792 | §6a "Composition stops at eight" |
+| C6a.17 | At three parties the renaming a → b → c is the turn (½; ½, ½, ½), a nexus at norm 1; with it division leaves a shorter remainder and turns factor one way. | exact | `runs/pair-three-parties/half-point.py` | | R1791 | §6a "Three parties have a nexus of their own" |
+| C6a.18 | Composition keeping the norm stops at 1, 2, 4, 8 parts. | exact | `runs/pair-three-parties/eight.py` | | R1792 | §6a "Composition stops at eight" |
 | C6a.19 | At eight the half points cannot be had without preferring a party: seven ways, carried each to the next by the renaming. | limit | `runs/pair-three-parties/gap-eight.py` | | R1793 | §6a "At eight the half points prefer a party" |
 | C6a.20 | Three is the one count of parties at which the renaming is a turn and the turns are relations. Not why space has three dimensions. | exact | `runs/pair-three-parties/why-three.py` | | R1794 | §6a "Why three" |
 | C6a.21 | At three parties each odd prime p splits p + 1 ways, 2 one way. | exact | `runs/pair-three-parties/primes.py` | | R1797 | §6a "How a prime splits at three parties" |

@@ -12,8 +12,8 @@ place changes nothing but the names. So the peak is exchanged for that and not s
 gained" are put right below.
 
 **Changed the same day by R1819**: the paper's first page now puts in, for the read, that a third is possible, that no
-place is preferred and a finite K (`plans/possible-third.md`). The three below stay as the road for a pair that no
-third could join.
+place is preferred and a finite K (`plans/possible-third.md`). For a pair alone the three below come to the same
+(`plans/swing-third.md`).
 
 ---
 
