@@ -13699,6 +13699,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **NTS run 4, the moved mark: all four held** (24 Dec 2026; Tom: "yes", to testing whether moving the pivot's first
+  place moves the mark; `plans/nts-plan.md`, `runs/nts/nts4.py`, `run4.txt`; predictions committed first, 3421359): run
+  3's streams read by two cycles, the pivot starting at ½ and at u(L = 1); the nexus an edge of the kept slot and its
+  crossings missed more under the first, never an edge under the second, where L = 1 is marked instead (Y1, Y2); the
+  depth the same under both (Y3); counts exact (Y4); the cycle marks where its pivot starts, and from the stage's middle
+  that is the nexus, the K = 2 read's edge (R1677); held, not ruled.
 - **NTS run 3, the crossing: all four held** (24 Dec 2026; Tom: "plan the crossing"; `plans/nts-plan.md`,
   `runs/nts/nts3.py`, `run3.txt`; predictions committed first, feb5b0a): a share wandering across its nexus; the depth
   on the act-by-act law at every distance from it, each side (X1), shallowest at a = b by 0.72 to 0.79 bits as the laws

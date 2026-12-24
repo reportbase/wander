@@ -51,7 +51,10 @@ wanders across its nexus, ln(b/a) a walk held about 0; all four held: the depth 
 from the nexus, shallowest at a = b by 0.72 to 0.79 bits as the laws give; seen after, crossings of the nexus missed 4
 to 40 times as often as other acts, because the cycle's halvings from the join put an edge of the kept slot at the
 nexus, the K = 2 read's edge (R1677); a control crossing (L = ±1) and that line were added after the first run. Script
-`nts3.py`, output `run3.txt`, reproduced by diff.
+`nts3.py`, output `run3.txt`, reproduced by diff. Run 4 (Tom: "yes", to testing whether moving the pivot's first place
+moves the mark; predictions 3421359): run 3's streams read by two cycles, the pivot starting at ½ and at u(L = 1); all
+four held: the mark follows the start (the nexus under the first, L = 1 under the second, L = −1 under neither) and the
+depth does not. Script `nts4.py`, output `run4.txt`, reproduced by diff.
 
 *`docs/keep-the-case.md` (24 Dec 2026, Tom: "yes, shorten the keep the case section").* The October text of `CLAUDE.md`'s
 "keep the case" section, moved word for word, with a list of what later rulings changed in it. `CLAUDE.md` keeps the
