@@ -1053,3 +1053,9 @@ through again": from a known start, a turn made K times is the handover with no 
 goes alike and the waits are put in and not a stretch; what does the stretch in the world; that fair bits do not show
 what is read; and what a kept place saves. A line in §15's HND, two references, C5.23 and C5.24. The first page is
 unchanged. No new number (R1698).*
+
+*24 December 2026: R1833 (Tom, of the wording offered: "yes, record the ruling and replace "Not placed""). The first
+page's "Not placed", a row of discrete things and a mark still put in for the whole numbers, is replaced by "Used in
+saying the four, and not derived from them": a step taken again; its table has a row for *again*. §5 has "What a row
+takes", new, after "The tie", and "The join" and "From the single vantage" follow it. C0.4 and C5.19 changed, C5.25
+and C5.26 added, one reference. No new number (R1698).*
