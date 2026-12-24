@@ -931,3 +931,8 @@ wherever it meant a, b or c, headings among them ("With three members the cycle 
 and more", "Three members have a nexus of their own", "At eight the half points prefer a member", "How a prime splits at
 three members", §10's "Three members"), and "record" becomes "kept reads" where the count of facings is told (§1, §2,
 §4, §7). No claim changed. No new number (R1698).*
+
+*24 December 2026: R1824 (Tom, of the wording offered: "yes, record the ruling and change the first page"). The first
+page's second thing is "no member is preferred" in place of "no place is preferred", which moves to what follows; its
+third thing says what makes the K places alike; one row of its table is reworded. §2 "One premise in place of two" and
+"If some place were preferred", C0.4, C2.21 and the state page with them. No new number (R1698).*

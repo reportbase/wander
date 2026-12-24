@@ -15,6 +15,9 @@ gained" are put right below.
 place is preferred and a finite K (`plans/possible-third.md`). For a pair alone the three below come to the same
 (`plans/swing-third.md`).
 
+**And by R1824**: the second of those is now that no member is preferred, a, b or c; that no place is comes out
+(`plans/preferred-place.md`).
+
 ---
 
 **Put in for the read: three things.**

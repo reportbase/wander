@@ -10602,6 +10602,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   comparer's criterion; the √n is not. Checked in `runs/facings-write/aggregate.py`: 3.4 and 8.25 times finer for a
   fifth and a tenth missed, levelling off from 2 to 128 facings across; K telling the count growing as (n − 1)^0.52 to
   0.54, n·J level. Classical pieces, the assembly not searched. Refines R1807, R1804, R1659. No new number (R1698).
+- **R1824** (24 Dec 2026; Tom, of the wording offered: "yes, record the ruling and change the first page"). **That
+  no member is preferred is enough. Where every read between the members has its K places alike, no place can be
+  preferred either, since the steps carry any place as near as you like to any other. A place can be preferred only
+  where a read is without its K places. Then it is the third member that stands apart, and the pair read about it
+  keeps its law and does not notice.** Worked out from the first page's row on some place preferred
+  (`plans/preferred-place.md`, `runs/preferred-place/check.py`). A step about c is a turn by one K-th of a quarter
+  round, and so is one about a; the two together make a turn whose half has the cosine (1 + cos(π/2K))/2, which
+  comes home only if cos(π/2K) is 0, so for no K of 2 or more. "Alike" is said by a move of the whole relation space
+  that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
+  every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
+  R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
 - **R1823** (24 Dec 2026; Tom, of the wording offered: "yes, record the members and records ruling"). **a, b and c are
   members, never parties. A record is what the world keeps. Reads kept together are kept reads.** *Reads and Writes* had
   used "party" and "member" for the same thing, and "record" for two: what the world keeps of its writes (R1607), and a
@@ -14092,6 +14103,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   on each read between them, K of 2 or more, the steps leave no place preferred: two of them make a turn that never
   comes home. With K places about c alone, c can stand apart by any law and the pair keeps its Cauchy. So R1819 puts
   in more than it needs; a wording is offered, not ruled. No new number (R1698).
+- **R1824 recorded** (24 Dec 2026; Tom: "yes, record the ruling and change the first page"): *Reads and Writes* "The
+  model on one page" (its second and third things, a line in what follows, a row of the table) and §2; C0.4, C2.21;
+  the state page's premises, its item 4b gone; `plans/preferred-place.md`; CLAUDE.md, `docs/files.md`, the changes
+  file.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
