@@ -871,3 +871,9 @@ claim or ruling changed. No new number (R1698).*
 theory; reproduction is how the ground is checked and not the aim; a new number is welcome and not the measure. The
 Opening's "What is claimed" and §16's "What counts" are reworded, §16 is renamed from "The thesis met" to "The ground
 checked", and C0.1 and C16.1 with them. No new number (R1698).*
+
+*24 December 2026: R1817 (Tom: "seems to me facing is just book keeping of the write"; of the wording offered, "yes,
+record the ruling and reword the paper"). A facing is bookkeeping, the record's and never a read's. §1 and §2 say
+relation a and relation b where they said facings, the thumb is 1 because a and b have no size and neither is preferred,
+and "And so for a pair" says what the linear rule costs: a third has to be possible though no read holds one. C2.2,
+C2.12 and C2.17 with them. No new number (R1698).*

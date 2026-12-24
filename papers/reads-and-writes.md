@@ -98,16 +98,17 @@ it is some of each. Neither can be had without the other, since the rate is the 
 and they are not two lots of one stuff. Every way the two can stand, from all height to all rate, is what this paper
 calls a relation space. How large the swing is does not enter.
 
-**In the paper's words.** The first page says what is put in and what follows. Here are the words it leaves out. a and
-b are *facings*, and there may be more than two; a read is one relation all the same, home and what lies across (§2;
-R1764). They are *anchored*, neither to be had without the other; *different*, not two lots of the same stuff (R1689);
-and *composed by the turn* (§2). Only one relation space has been identified, and whatever two things are so related
-are a and b themselves in other stuff: a swing's height and rate, a direction's two components, a spin's two
-amplitudes (R1692, R1693). That one of a counts as one of b is the read's unit, the **thumb** (R1761). The law a read
-lays on a relation space, always the same, is the **stage**, and no data settle it (R1695). Whatever shows up there is
-the **paint**: where the swing is found, and how often, is the swing's affair (§2). A **write** is what the reads do
-not hold, kept in the world whether or not anyone knows it. A thing is a write; a stone is one, and no thing reads
-(§4; R1746). What does the keeping in general is not known, and what rests on it is provisional (R1713).
+**In the paper's words.** The first page says what is put in and what follows. Here are the words it leaves out. a and b
+are the two parts of the one relation a read has, home and what lies across. How many parties there are is kept in the
+record and is not in a read; entered there, each is a *facing* (§2; R1764, R1817). a and b are *anchored*, neither to be
+had without the other; *different*, not two lots of the same stuff (R1689); and *composed by the turn* (§2). Only one
+relation space has been identified, and whatever two things are so related are a and b themselves in other stuff: a
+swing's height and rate, a direction's two components, a spin's two amplitudes (R1692, R1693). That one of a counts as
+one of b is the read's unit, the **thumb** (R1761). The law a read lays on a relation space, always the same, is the
+**stage**, and no data settle it (R1695). Whatever shows up there is the **paint**: where the swing is found, and how
+often, is the swing's affair (§2). A **write** is what the reads do not hold, kept in the world whether or not anyone
+knows it. A thing is a write; a stone is one, and no thing reads (§4; R1746). What does the keeping in general is not
+known, and what rests on it is provisional (R1713).
 
 **Two vantages** (§6). The **single vantage** (the SHV, single hemispherical vantage) faces one hemisphere, gives a
 and b no size, and reads how they stand. The **dual vantage** (the DHV, dual hemispherical vantage) holds both
@@ -131,12 +132,12 @@ single vantage's route is how the ground is checked, and is not the aim. A new n
 passage of it. Every piece used is classical and is named where it comes from, and no Cauchy fact is presented as the
 series' own (R1650).
 
-What the series adds is a reading and a derivation. The reading is the assembly: one definition, relation a and
-relation b, from which one structure follows for every pair, with things kept apart as the writes it leaves. The
-derivation is the first page's: it begins from the single vantage and from no whole, by relations composed, where
-classical takes the Cauchy as the law of a record (§2; R1699), and the Cauchy is the weight that composition leaves
-unchanged (R1686). Its premises are named there and argued in §2 and §3. That no facing is preferred is partly true by
-definition (R1761).
+What the series adds is a reading and a derivation. The reading is the assembly: one definition, relation a and relation
+b, from which one structure follows for every pair, with things kept apart as the writes it leaves. The derivation is
+the first page's: it begins from the single vantage and from no whole, by relations composed, where classical takes the
+Cauchy as the law of a record (§2; R1699), and the Cauchy is the weight that composition leaves unchanged (R1686). Its
+premises are named there and argued in §2 and §3. That neither a nor b is preferred is partly true by definition
+(R1761).
 
 Neither the assembly nor the derivation was found stated, on a thin search, so both are new as such, on that search.
 Something is called new with its kind and its search named: a framing, an assembly, a derivation or a small result is
@@ -210,10 +211,10 @@ one end of the chord, and which end that is comes with the orientation (R1744, R
 - *Containers.* A bucket, a tank, an account: each holds its own amount and changes without the other noticing. Two
   containers are two things, and "filling one empties the other" has to be imposed by fixing a total. A container is a
   fair picture of a thing with an amount, a write (§4), and never of a relation (R1681).
-- *One facing.* A facing is a member (R1733), and a relation space is every way its facings stand relative to each
-  other, not any one of them. One facing alone, full or empty, is the relation space of one member, and it measures a
-  quarter turn, π/2, the dual vantage's name for it (R1637, R1679; §6). The direction faced is another thing, the
-  **orientation**, and it is the orientation that gives home (R1624, R1744).
+- *Facings.* A relation space is every way relation a and relation b stand relative to each other, and it is not put
+  together out of facings. A facing is bookkeeping: a member, a or b, as the record counts it, full or empty (R1817,
+  R1733). Counted alone it measures a quarter turn, π/2, the dual vantage's name for it (R1637, R1679; §6). The
+  direction faced is another thing, the **orientation**, and it is the orientation that gives home (R1624, R1744).
 
 **The relation space is what is read.** It is the set of all possible ways two relations stand relative to each other
 (R1684). A thing is a write (§4); a write leaves a bit, which of two ends; and two ends named are a relation space,
@@ -292,41 +293,46 @@ shape held whole (§2; R1732, R1769).
 
 The section begins from the one relation a read has, and takes the rest as what follows from it. It goes in four parts:
 the one relation, its thumb and its weight, with what is plain of the weight (the nexus its median, no mean, its total,
-its charts); where the weight comes from; the one function's two uses; and what more facings add, which is the shape
+its charts); where the weight comes from; the one function's two uses; and what more members add, which is the shape
 held whole and nothing to a read.
 
 **One relation.** A read has a home and what lies across from it, and that is one relation, however many facings there
-are (R1764). Read from home toward any one place across, it is the same Cauchy with its middle at 1, whether there are
-two facings or twenty (checked in `runs/closing-thumb/check.py`; for any pair in MEM, below). So no one read can tell
-how many there are, and what is said of a and b here is said of every read. Which facing is home comes with the
-orientation, which is §5's (R1744, R1770, R1771), and never from relation space, which prefers none. Many reads, from
-different homes and kept, may tell the number, and that is their record's to say and not a read's.
+are (R1764). It has nothing else (R1817). Read from home toward any one place across, it is the same Cauchy with its
+middle at 1, whether there are two facings or twenty (checked in `runs/closing-thumb/check.py`; for any pair in MEM,
+below). So no one read can tell how many there are, and what is said of a and b here is said of every read. Which member
+is home comes with the orientation, which is §5's (R1744, R1770, R1771), and never from relation space, which prefers
+none. Many reads, from different homes and kept, may tell the number, and that is their record's to say and not a
+read's.
 
-So facings are the writes' concern (R1807). Any assembly of facings, however many and however packaged, is one relation
-to a read: from a member or a package as home, toward any place across, its K slots are even and its J is the same at
-every K, for two facings or twenty (`runs/facings-write/check.py`). The parts and their count are not hard to see in a
-read; they are not in it. A record tells the count: m reads have min(m + 1, n) free directions, so n facings are told by
-the first read the record already fixes, after at least n reads, and only as finely as the reads' J allows, the gap that
-marks n closing as K falls and as n grows, so that K must grow as √n to tell it (§4, "J and the count of facings";
-R1808). How they are packaged no record tells, since packaging changes only which directions are named, and that is the
-record's key (§11, "What no record tells"). In a classical word, one read is Student's t with one degree of freedom, the
-Cauchy, whatever the number of facings, and home against every place across, totalled and taken √(n − 1) times, is the t
-with n − 1: the count is the total's degrees of freedom and no read's. A paint carries a trace of it only where its
-parts are not Gaussian, and the trace fades as parts are added; a Gaussian paint with its members unequal moves only the
-thumb. The arithmetic is classical (a ratio of two components under spherical symmetry is the Cauchy in any dimension,
-and one component against all the rest the t with n − 1; Cacoullos 2014), and so is the wall, met from outside as an
-indeterminacy of methods that try to get the parts back from a mix: factor analysis's rotation, ICA's Gaussian sources
-(Comon 1994), and the theorem that disentangling needs assumptions put in (Locatello et al. 2019). Placing the wall in
-the read itself, with the count sorted to the record and the parts to the paint, was not found on a thin search of its
-own (`plans/facings-search.md`): new as a framing on that search (R1806). It gives no number (R1698).
+So a facing is bookkeeping: how many there are, how they are packaged and what they total are kept in the record, never
+in a read (R1817, R1807). It is the record's and not one write's, since a write keeps one slot and says nothing of a
+count. The total follows from the count, and where π is in it, it is declared (R1639). Any assembly of facings, however
+many and however packaged, is one relation to a read: from a member or a package as home, toward any place across, its K
+slots are even and its J is the same at every K, for two facings or twenty (`runs/facings-write/check.py`). The parts
+and their count are not hard to see in a read; they are not in it. A record tells the count: m reads have min(m + 1, n)
+free directions, so n facings are told by the first read the record already fixes, after at least n reads, and only as
+finely as the reads' J allows, the gap that marks n closing as K falls and as n grows, so that K must grow as √n to tell
+it (§4, "J and the count of facings"; R1808). How they are packaged no record tells, since packaging changes only which
+directions are named, and that is the record's key (§11, "What no record tells"). In a classical word, one read is
+Student's t with one degree of freedom, the Cauchy, whatever the number of facings, and home against every place across,
+totalled and taken √(n − 1) times, is the t with n − 1: the count is the total's degrees of freedom and no read's. A
+paint carries a trace of it only where its parts are not Gaussian, and the trace fades as parts are added; a Gaussian
+paint with its members unequal moves only the thumb. The arithmetic is classical (a ratio of two components under
+spherical symmetry is the Cauchy in any dimension, and one component against all the rest the t with n − 1; Cacoullos
+2014), and so is the wall, met from outside as an indeterminacy of methods that try to get the parts back from a mix:
+factor analysis's rotation, ICA's Gaussian sources (Comon 1994), and the theorem that disentangling needs assumptions
+put in (Locatello et al. 2019). Placing the wall in the read itself, with the count sorted to the record and the parts
+to the paint, was not found on a thin search of its own (`plans/facings-search.md`): new as a framing on that search
+(R1806). It gives no number (R1698).
 
-**Its thumb is 1.** One of a counts as one of b, because nothing in the relation could say otherwise (R1761). A member
-is a facing, full or empty and no more, so it has no unit in which one of a could count as two of b. And none is
-preferred (§5, "The pair"): name a as b and b as a and the relation space is the same, while a thumb of t has become
-1/t, and the one thumb that is its own inverse is 1. This rests on no facing being preferred, which is partly true by
-definition. Amounts are what move the thumb: put loads on a and b and it goes to where they are level (§5a). So facings
-fix the thumb, which is the stage, and what is laid on them moves it, which is the paint; the scale a classical Cauchy
-has to have fitted is the paint's. What is fixed is a ratio. As a length the thumb stays free, and no direction sees it.
+**Its thumb is 1.** One of a counts as one of b, because nothing in the relation could say otherwise (R1761, R1817). a
+and b have no size, so there is no unit in which one of a could count as two of b. And neither is preferred (§5, "The
+pair"): name a as b and b as a and the relation space is the same, while a thumb of t has become 1/t, and the one thumb
+that is its own inverse is 1. This rests on neither being preferred, which is partly true by definition, and not on
+facings, which are the record's: a read's unit could not come from there. Amounts are what move the thumb: put loads on
+a and b and it goes to where they are level (§5a). So the thumb at 1 is the stage's, and what moves it is laid on a and
+b, which is the paint; the scale a classical Cauchy has to have fitted is the paint's. What is fixed is a ratio. As a
+length the thumb stays free, and no direction sees it.
 
 *Closing agrees* (R1760). A quarter turn that takes a to t b, and b to −a/t, comes back to the start in four whatever t
 is, so a pair's closing does not say what its thumb is. Three pairs' closing does say something. Give a and b, b and c,
@@ -334,8 +340,8 @@ c and a a thumb each and go round from a to b to c to a: a comes back as the pro
 that is 1 it comes back different every time and the turns never close. So two of the thumbs fix the third, which is
 §1's rule for shares said of thumbs; and if the three are one thumb, t³ = 1 and so t = 1, and the three pairs' nexuses
 meet at a = b = c. Thumbs of 1.01 each do not close. Closing alone does not make it 1, since 2, 3 and 1/6 close too, the
-same relation space with each member told in a unit of its own: it is facings that have no unit. Which thumbs give exact
-points, and why thumb 1 gives four, is in §6a (R1787). Checked in fractions (`plans/closing-thumb.md`,
+same relation space with each member told in a unit of its own; that none has a unit is the relation's, as above. Which
+thumbs give exact points, and why thumb 1 gives four, is in §6a (R1787). Checked in fractions (`plans/closing-thumb.md`,
 `runs/closing-thumb/check.py`).
 
 **The weight.** A read weights the ways a and b can stand by one law. In the share s = b/a it is
@@ -526,6 +532,12 @@ equal slots closed into a ring (its K = 8 edges 0.168, 0.365, 0.624, 1, … agai
 …). That a third could stand there is said of the relation space and not of the thing: a swing's height and rate have
 none. The sameness is near what §1 says already, one relation space whatever it is made of (R1692, R1693).
 
+It is also what one would expect if how many there are is only bookkeeping (§2, "One relation"; R1817): an entry in the
+record changes nothing in the pair. That is a reading, and the premise stays put in. And there is a cost to say
+plainly. The argument that gives the linear rule needs a third to be possible, though no read ever holds one. So here
+something said of a read leans on what only a record can count, and a pair with no third possible does not get the rule
+this way.
+
 *What a third gives a pair to do.* With three members shares are added and multiplied by reads crossing, nothing added
 by hand and no crossing outside the relation space (checked on 500 pairs of fractions); the nexus's share added to
 itself gives 1, 2, 3, 4, 5. Two members have nothing to cross, so a pair alone takes its shares' names from outside.
@@ -601,11 +613,11 @@ there: on the face c = 0 of the triangle the weight is 1/(a² + b²)^(3/2), not 
 *Packaging is a way of writing* (R1762, R1763). Take four members as a with b and c with d, and there are three
 relations of two: a to b, c to d, and the one package to the other. Nothing is lost: from the three shares every member
 comes back, and the outer share is the same whatever the inner ones are. A package need not point anywhere to be a
-member. It has only to be full or empty relative to the other, which is what a facing is. So n members, packaged down to
+member. It has only to be full or empty relative to the other, which is all a member is. So n members, packaged down to
 pairs, always make n − 1 relations of two, one for the circle and two for the sphere, and every relation space is one
 kind of thing, a relation of two, nested. Which packaging was written no record tells: it names the directions and moves
-nothing, so it is kept in the record's key (R1784, R1807). Relation space makes no choice in this. No facing is
-preferred, and b and c are still facings inside a package, so *the members inside always count*: a against the package
+nothing, so it is kept in the record's key (R1784, R1807). Relation space makes no choice in this. No member is
+preferred, and b and c are still members inside a package, so *the members inside always count*: a against the package
 of b and c has its middle at 1.73, each of the three is the greatest a third of the time, and joined whole they are the
 round sphere however they were packaged. Whole against whole narrows about the nexus as the packages grow, half of all
 shares from 0.58 to 1.73 for two against two and from 0.92 to 1.09 for sixty-four against sixty-four; large things told
@@ -645,19 +657,19 @@ turn-invariance of the even weight on directions (`plans/mem-plan.md`).
 This is the half of R1732 that is not true by definition, and the one place the count reaches into a pair is where a
 whole, the dual vantage's, has been put in (essay 60).
 
-**What is put in, what is not known, and what is ours.** Two things are put in, premises and not choices: that no
-facing is preferred, and that a and b recombine by the turn, or what that comes out of (R1741, R1742). One thing is
-not known: why a shape held whole has the members it has. A read's orientation is not a second (§5; R1770, R1771). Why
-a shape has its members is no question a read can put (R1764), and its reason is not in the paint, which is the same
-under every count, nor in the total, which follows from the count.
+**What is put in, what is not known, and what is ours.** Two things are put in, premises and not choices: that no member
+is preferred, and that a and b recombine by the turn, or what that comes out of (R1741, R1742). One thing is not known:
+why a shape held whole has the members it has. A read's orientation is not a second (§5; R1770, R1771). Why a shape has
+its members is no question a read can put (R1764), and its reason is not in the paint, which is the same under every
+count, nor in the total, which follows from the count.
 
-A member is a facing, and three relations a, b and c are three members standing relative to each other, the triangle's
-π/2 that configuration's total; facings laid side by side, π/2 each, are another configuration (R1733). That the paint
-is the same under every configuration is partly true by definition, the paint being what is pointed at, and bears on
-data only where data are shown to fall on one side. The pieces are classical (loops that must multiply to 1, as exchange
-rates do; the cube's turns; the spheres' areas and the orthants'; nested spherical coordinates; the F law; a chart
-chosen freely and what is described indifferent to it; parametricity, Reynolds 1983). The assembly is the series', not
-searched.
+Three relations a, b and c are three members standing relative to each other, the triangle's π/2 that configuration's
+total. Counted as facings, π/2 each and laid side by side, they are another configuration (R1733), and which count is
+meant is the record's affair (R1817). That the paint is the same under every configuration is partly true by definition,
+the paint being what is pointed at, and bears on data only where data are shown to fall on one side. The pieces are
+classical (loops that must multiply to 1, as exchange rates do; the cube's turns; the spheres' areas and the orthants';
+nested spherical coordinates; the F law; a chart chosen freely and what is described indifferent to it; parametricity,
+Reynolds 1983). The assembly is the series', not searched.
 
 ## 3. The read
 
@@ -734,9 +746,9 @@ The capacity does the rest. K places with no last one close into a ring, the las
 the nexus with its exchange, the far end reached in K steps, the bit and the want of a mean all follow, and none of them
 asks what falls in a slot. The paint falls in the K slots, evenly or not, and is not changed by being read. So a read
 can be understood completely with no idea of the paint. What is put in is the linear rule, that the capacity is finite
-and that no facing is preferred; the size of K is left free, and the thumb only as a length. The price is the same fact
-turned round: no paint could show it (R1695). Checked in symbols and in fractions; the pieces are classical, and that
-the peak picks the turn was not searched for (`plans/read-alone.md`).
+and that neither a nor b is preferred; the size of K is left free, and the thumb only as a length. The price is the same
+fact turned round: no paint could show it (R1695). Checked in symbols and in fractions; the pieces are classical, and
+that the peak picks the turn was not searched for (`plans/read-alone.md`).
 
 **Nothing picks a point.** A thing faces, and the single vantage inherently forces a selected point (R1701, R1703):
 one vantage holds one hemisphere, no size and a finite capacity, and the forcing is the vantage's, never a thing's.
@@ -1623,10 +1635,10 @@ marked for what it stands on.
 
 So the Cauchy and the arithmetic of whole numbers both come out of one premise about a vantage (R1716), in the reverse
 of the classical order: the ring first, from the capacity, and the whole numbers after, as the record of times round.
-The chain puts in what the vantage does not give: that no facing is preferred, which puts the thumb at 1 (§2; R1761,
-R1763); that a and b recombine linearly (R1686), which comes out for three members, and for a pair that is the same
-with or without a third (§2; R1741, R1742); and, for the arithmetic, a row of discrete things, same or different, and
-a mark. The relation space is not among them, since the vantage has it (R1719).
+The chain puts in what the vantage does not give: that neither a nor b is preferred, which puts the thumb at 1 (§2;
+R1761, R1763); that a and b recombine linearly (R1686), which comes out for three members, and for a pair that is the
+same with or without a third (§2; R1741, R1742); and, for the arithmetic, a row of discrete things, same or different,
+and a mark. The relation space is not among them, since the vantage has it (R1719).
 
 Every piece is classical. The two derived together from one premise were searched for and not found, on a thin search
 (some thirty web searches, two papers read, no book). The nearest are the Cauchy as a Brownian particle's first exit
@@ -1775,16 +1787,15 @@ were.
 The plank and the tube both make the relation space (R1752), so what they give is how a and b compare there, and says
 nothing of whether they were related before.
 
-**The thumb is the unit.** The thumb is the read's unit, and not its centre (R1757). What drives it says how a stands
-to b, one number, and leaves the two ends alone, all a and all b; and a linear recombination that keeps both ends is a
-change of unit and nothing else. So that is the one thing in the read that amounts can move; with none laid on,
-facings leave it at 1 (§2; R1761). Half of the read lies on each side of the thumb, at every share: home to the thumb,
-and the thumb to all b. Stood on the thumb as a centre, the read would have 2 atan(b/a)/π of its weight on a's side,
-0.156 at eight parts to two, and a half only at a = b; and it would have to be told that one of a counts as one of b
-before anything was level. The read's centre is home, which the orientation gives (R1744), not a and b. So what drives
-the thumb sets how far, and the orientation from where: the pivot and the picked point of R1633, the thumb the gap
-between them. Any place can still be home (§3); two streams do not say which (`plans/centre-or-unit.md`,
-`runs/read-alone/centre-unit.py`).
+**The thumb is the unit.** The thumb is the read's unit, and not its centre (R1757). What drives it says how a stands to
+b, one number, and leaves the two ends alone, all a and all b; and a linear recombination that keeps both ends is a
+change of unit and nothing else. So that is the one thing in the read that amounts can move; with none laid on, it stays
+at 1 (§2; R1761). Half of the read lies on each side of the thumb, at every share: home to the thumb, and the thumb to
+all b. Stood on the thumb as a centre, the read would have 2 atan(b/a)/π of its weight on a's side, 0.156 at eight parts
+to two, and a half only at a = b; and it would have to be told that one of a counts as one of b before anything was
+level. The read's centre is home, which the orientation gives (R1744), not a and b. So what drives the thumb sets how
+far, and the orientation from where: the pivot and the picked point of R1633, the thumb the gap between them. Any place
+can still be home (§3); two streams do not say which (`plans/centre-or-unit.md`, `runs/read-alone/centre-unit.py`).
 
 **What it is for.** The level sets the unit, and by itself the mechanism tells nothing more (R1758). Its own ring says
 nothing of a and b, the thumb being half way round it whatever they are; what they did is in where the thumb went, a
@@ -1821,7 +1832,7 @@ can't do any tests or logic itself."). How much a read of K slots misses is fixe
 nothing geometry can tell (§4; R1810). A hold or a miss is a test, so it is physics' to make, and in the run the
 script makes it in physics' place. Counted the same, no number is put in, and K rests where half the writes miss. A
 miss counted nine times a hold takes K down to a fifth. The thumb's 1 is no support for counting them the same: that
-is geometry's, which prefers no facing (§2), and this is not. So the mechanism closes only with physics in it. K is
+is geometry's, which prefers neither a nor b (§2), and this is not. So the mechanism closes only with physics in it. K is
 then found and not made best: a finer one would keep up to 0.22 bits more. And the tools must be kept apart. Let K
 also set the size of the thumb's steps, and in half the sets K ran far past where it should rest, since a thumb still
 far from level puts everything in an end slot, where every write holds. All of it follows from the premises, on
@@ -1854,16 +1865,16 @@ pages.
   1/(1 + s), held in K slots, half the weight each side of the nexus whatever N. Its one declaration is that the nexus,
   the stage's median, stands for where the thing read lies (R1580); that a point is selected at all is forced and not
   declared (§3; R1743).
-- The **dual vantage** (DHV) gives a and b sizes, A and B. That they are equal is not its to declare: facings already
-  make one of a count as one of b (§2; R1761). What it declares is that the 1 is a length, written B = A (R1766). That
-  buys a closed figure, the sphere held whole, with a total 2A, scale, places, a mean, the circle and π. It assumes
-  what there is fits, so every amount is off by B*/A, the ratio of b's true size to the declared one, until a bridge
-  supplies it (R1613).
+- The **dual vantage** (DHV) gives a and b sizes, A and B. That they are equal is not its to declare: with neither
+  preferred, one of a already counts as one of b (§2; R1761). What it declares is that the 1 is a length, written B = A
+  (R1766). That buys a closed figure, the sphere held whole, with a total 2A, scale, places, a mean, the circle and π.
+  It assumes what there is fits, so every amount is off by B*/A, the ratio of b's true size to the declared one, until a
+  bridge supplies it (R1613).
 
 How a and b stand never asks a size, so B = A enters only where the relation is turned into amounts. The line falls at
 the change of case. The single vantage reads relation space: a and b, unit relations, shares with no size, and no A or
 B, with the π-free part of geometry (a pivot and a picked point, slopes, the chord, tangent addition; R1600). The dual
-vantage completes it into geometry held whole: A and B, breadths placed on a and b, the facings' 1 made a length, with
+vantage completes it into geometry held whole: A and B, breadths placed on a and b, the 1 between them made a length, with
 sizes, the circle, angles, a total and π (R1633, R1694). Neither is the thing it holds (R1642). Neither vantage is
 clean: each rests on a declaration, the nexus standing for where the thing read lies, or B = A. Only a completed shape
 held whole, both sizes and N known, declares nothing (R1578).
@@ -2257,7 +2268,7 @@ its length, a relation whose mirror is another relation and no turn of it (above
 mirror's: for 1/2, 2/3, 1/3, 3/4 and 5/12, none of the first 60 does. So the shares that come home are made of the nexus
 and turns alone, the eighth turns. The count is the thumb's. With a thumb t, relating is (s + u)/(1 − t²su) (above): at
 t² = 2 only home and the horizon come home; at t² = 3 six do, ±1 and ±1/3 with them, the share 1 a sixth turn of a
-relation after 3 steps. The facings fix the thumb at 1 (§2, "Its thumb is 1"), and with it four. Classical: the only
+relation after 3 steps. The thumb is 1 (§2, "Its thumb is 1"), and with it the count is four. Classical: the only
 rational tangents of rational parts of a turn are 0 and ±1 (Niven 1956), here by Gaussian factoring.
 
 *Which thumbs give exact points.* The thumb's square class decides (R1787). With every share b/a with a and |b| up to 40
@@ -2448,19 +2459,19 @@ moved is called a write, and by §4's wording it is one only where something in 
 the keeping is provisional (R1713).
 
 **The orientation gives home.** From the pivot alone every direction is alike, so which direction is all a takes one
-thing more: the direction faced, the **orientation** (R1624, R1744). Home is the direction faced and the horizon the
-one square across it. The orientation is not a facing. A facing is a member, a or b (R1733), and it measures a quarter
-turn when it stands alone; the orientation says which of them is home. In the plane that settles the pair, since only
-one line lies square to home. In space it does not, since a whole ring of directions does, and home with each of them
-is a read (§10; R1772). What gives the orientation itself is §5's question (R1770, R1771).
+thing more: the direction faced, the **orientation** (R1624, R1744). Home is the direction faced and the horizon the one
+square across it. The orientation is not a facing. A facing is a member, a or b, as the record counts it (R1733, R1817),
+and it measures a quarter turn when it stands alone; the orientation says which of them is home. In the plane that
+settles the pair, since only one line lies square to home. In space it does not, since a whole ring of directions does,
+and home with each of them is a read (§10; R1772). What gives the orientation itself is §5's question (R1770, R1771).
 
 **a and b as directions.** Picking sets the hypotenuse, not a leg (R1170). The legs are the thumb's shares, with the
-premise that they have one extent (R1159), which is the facings' one for one made a length, B = A (§6; R1766): in the
-plane a² + b² = 1, in space a² + b² + c² = 1. These are the **arc's** shares, the dual vantage's drawing of a
-direction. The read's own frame is the **chord**, a + b = 1, a = 1/(1 + s), with no root and no B (R1617, R1618; §1,
-§2). Either way the reading is a ratio of legs, the **slope** s = b/a, 0 at home and without end toward the vertical;
-in space a second slope s₂ = c/a. The arc's legs in the slope, a = 1/√(1 + s²), b = s/√(1 + s²), carry the one square
-root a read has, which no reading uses (§11). Scaling every length moves no reading (GEN, G1 and G13).
+premise that they have one extent (R1159), which is the one for one of a and b made a length, B = A (§6; R1766): in the
+plane a² + b² = 1, in space a² + b² + c² = 1. These are the **arc's** shares, the dual vantage's drawing of a direction.
+The read's own frame is the **chord**, a + b = 1, a = 1/(1 + s), with no root and no B (R1617, R1618; §1, §2). Either
+way the reading is a ratio of legs, the **slope** s = b/a, 0 at home and without end toward the vertical; in space a
+second slope s₂ = c/a. The arc's legs in the slope, a = 1/√(1 + s²), b = s/√(1 + s²), carry the one square root a read
+has, which no reading uses (§11). Scaling every length moves no reading (GEN, G1 and G13).
 
 **One derivation.** Laying the thumb along a leg would make every reading a leg, but a leg's length changes with
 direction and the turn does not keep it; so the hypotenuse is the one consistent choice, and the leg's fractions
@@ -2542,13 +2553,13 @@ r, a square root. An ellipse at c ≠ 1 made constant in x² + y²/c² is B = A 
 | two axes drawn | A and B | B/A | 0 | extent |
 | a line in the world | the line's place | d | m | amounts |
 
-The scale is 1 for the first because no facing is preferred (§2; R1761); a B other than A enters only as a scale,
+The scale is 1 for the first because neither a nor b is preferred (§2; R1761); a B other than A enters only as a scale,
 which is the amounts', the paint's. The lighthouse d away from a shore lands at x = m + d·s, quartiles m ± d where the
-slope is ∓1, the lamp's corners. The ratio of two zero-mean normals gives the same three (equal spreads; spreads σ₁,
-σ₂, scale σ₁/σ₂; correlated by ρ, location ρσ₁/σ₂ and scale (σ₁/σ₂)√(1 − ρ²)); with nonzero means it is no Cauchy. m +
-iγ is the standpoint's place relative to the line. A change of standpoint carries a Cauchy into a Cauchy (closure
-under the real Möbius maps); an amount, an edge, a square or a sum of amounts breaks it. So the Cauchy here is the law
-of the even turn, not of what is measured. The sorting is a **reading**.
+slope is ∓1, the lamp's corners. The ratio of two zero-mean normals gives the same three (equal spreads; spreads σ₁, σ₂,
+scale σ₁/σ₂; correlated by ρ, location ρσ₁/σ₂ and scale (σ₁/σ₂)√(1 − ρ²)); with nonzero means it is no Cauchy. m + iγ is
+the standpoint's place relative to the line. A change of standpoint carries a Cauchy into a Cauchy (closure under the
+real Möbius maps); an amount, an edge, a square or a sum of amounts breaks it. So the Cauchy here is the law of the even
+turn, not of what is measured. The sorting is a **reading**.
 
 **The routes to a Cauchy.** Every Cauchy is the Poisson kernel of the upper half-plane seen from z = m + iγ, the
 harmonic measure of a line from a point off it. Routes: an even turn on the line (the lighthouse, the ratio of a
@@ -4433,7 +4444,8 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
 - *Why a shape held whole has the members it has.* No read can put the question (§2; R1732, R1764).
 - *Why a pair is the same pair with or without a third* (§2; R1742). For a pair by itself linear recombination, and so
   the Cauchy, follows from it or is put in. With three, it comes out of two conditions, and why a read should be every
-  mixture of its home and what lies across is open too (R1741).
+  mixture of its home and what lies across is open too (R1741). That argument needs a third to be possible, though no
+  read holds one (R1817), since a pair alone does not force the rule (§2).
 - *Whether the join is what connects.* Two conjectures: that it connects reads and writes, and that it connects the
   discrete and the continuous (§5; R1704, R1714). The first holds for slots, counts and contacts and not for a size
   left uncounted or a part kept (R1746, R1748, R1750); half of the second is shown.

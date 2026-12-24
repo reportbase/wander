@@ -10602,6 +10602,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   comparer's criterion; the √n is not. Checked in `runs/facings-write/aggregate.py`: 3.4 and 8.25 times finer for a
   fifth and a tenth missed, levelling off from 2 to 128 facings across; K telling the count growing as (n − 1)^0.52 to
   0.54, n·J level. Classical pieces, the assembly not searched. Refines R1807, R1804, R1659. No new number (R1698).
+- **R1817** (24 Dec 2026; Tom: "seems to me facing is just book keeping of the write"; of the wording offered, "yes,
+  record the ruling and reword the paper"). **A facing is bookkeeping. A read has home and what lies across, and nothing
+  else. How many facings there are, how they are packaged and what they total are kept in the record, never in a read.
+  The thumb is 1 because a and b have no size and neither is preferred.** Takes R1807 (facings are the writes' concern)
+  one step further and puts it on the record rather than on one write, since a write keeps one slot and it takes at
+  least n reads, kept, to tell n facings. The packaging is in the record's key (R1784); the total follows from the
+  count, its π declared (R1639). R1761's result stands and its reason is restated without the word: swapping the names
+  turns a thumb of t into 1/t. R1733's "every way the facings stand" goes back to every way relation a and relation b
+  stand (R1684), a facing being a member as the record counts it. What it costs: the linear rule comes out of an
+  argument that needs a third member to be possible (R1741, R1742), though no read ever holds one, so there something
+  said of a read leans on what only a record can count; the paper says so, and a pair alone does not force the rule. A
+  wording, nothing run. No new number (R1698).
 - **R1816** (24 Dec 2026; Tom: "this is for ai exploration and iteration.", then "we could find new numbers, no
   problem, but we are laying the ground work for a new theory"; of the wording offered, "yes, record the ruling").
   **The work lays the ground for a new theory. Reproducing known results is how the ground is checked, and is not the
@@ -13921,6 +13933,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   "What is claimed", §16, renamed "The ground checked", its "What counts" and "Numbers and the groundwork"; claims C0.1
   and C16.1 and the claims page's "How to evaluate the paper"; the state page; the physics paper §12.3; CLAUDE.md,
   `docs/files.md`, the changes file.
+- **R1817 recorded** (24 Dec 2026; Tom: "yes, record the ruling and reword the paper"): *Reads and Writes* the Opening,
+  §1 "Facings", §2 "One relation", "Its thumb is 1", "And so for a pair", "Packaging is a way of writing" and "What is
+  put in", the lines that leaned on facings in §3, §5, §5a, §6, §6a and §8 to §10, and the Closing's open question;
+  claims C2.2, C2.12, C2.17; the state page; the essays' corrections; CLAUDE.md, `docs/files.md`, the changes file.
 - **The kinds of count** (24 Dec 2026; Tom: "yes, look at the kinds of count"). R1811's open question, read from
   published work (`plans/kinds-of-count.md`): handed, found and drawn leave out a count its past tells, and one the
   amounts pick from a few in the law; one flow has its count told in three ways at three settings. A wording is

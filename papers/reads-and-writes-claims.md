@@ -84,7 +84,7 @@ here that disagrees with the paper is this page's error.
 | the paint, the play | whatever data fall on the stage, and their distribution |
 | K, N | the number of cells, and the number of items; no read has N |
 | J | 1 − sinc²(π/2K), the share of the Fisher information about the location that K cells lose |
-| facings, members | the coordinates; n facings joined whole are the sphere |
+| members, facings | the coordinates; a facing is a coordinate as counted in a record of reads, never part of one read (R1817); n joined whole are the sphere |
 | the single vantage (SHV) | ratios only, no lengths |
 | the dual vantage (DHV) | lengths given, the 1 between a and b declared a length (B = A): the circle, totals, means, π |
 | three parties, eight | the quaternions (Lipschitz and Hurwitz orders), the octonions |
@@ -127,7 +127,7 @@ C16 by section, then CL for the Closing.
 | ID | Claim | Kind | Check or source | Searched | Rulings | Where |
 | --- | --- | --- | --- | --- | --- | --- |
 | C2.1 | A read is one relation, home and what lies across, however many facings: toward any one place across it is the same Cauchy with its middle at 1, for 2 to 20 facings. | exact | `runs/closing-thumb/check.py` | none | R1764 | §2 "One relation" |
-| C2.2 | The thumb is 1, because no facing is preferred: renaming a and b turns a thumb t into 1/t. Partly true by definition. | premise | | | R1739, R1761 | §2 "Its thumb is 1" |
+| C2.2 | The thumb is 1, because a and b have no size and neither is preferred: renaming a and b turns a thumb t into 1/t. Partly true by definition. It does not rest on facings. | premise | | | R1739, R1761, R1817 | §2 "Its thumb is 1" |
 | C2.3 | Three pairs close only where their thumbs multiply to 1; one thumb shared gives t³ = 1, so t = 1; closing alone does not make it 1 (2, 3 and 1/6 close). | exact | `runs/closing-thumb/check.py` | none | R1760 | §2 "Closing agrees" |
 | C2.4 | The weight is 1/(1 + s²) per unit of s, and da/(a² + b²) on the chord, one weight in two charts. | premise | | | R1619, R1686 | §2 "The weight" |
 | C2.5 | The nexus is the median of every weight the exchange keeps, with no total taken. It is not the peak, whose place depends on the chart. | classical | | | R1580, R1718, R1752 | §2 "The nexus is the stage's median" |
@@ -137,12 +137,12 @@ C16 by section, then CL for the Closing.
 | C2.9 | A negative share records a crossing of the join: read back by t ↦ −1/t, the density is the same, read back at each step or at the end. | exact | `runs/linear-premise/negative.py` | none | | §2 "What a negative share is" |
 | C2.10 | Any composition that reaches its two ends leaves a pair the handover cannot tell apart; the lemniscate's does too, so the pair is the second premise's. The fractions are the first premise's. | classical | `plans/calibrated-capacity.md` | one search | | §2 "What each premise gives" |
 | C2.11 | With three members the linear rule comes out of two conditions (any place can be home and any across; a read is every mixture of its home and what lies across). | classical | fundamental theorem of projective geometry; `plans/linear-premise.md` | thin | R1741 | §2 "What the first premise comes out of" |
-| C2.12 | For a pair the linear rule rests on the pair being the same with or without a third. | premise | `plans/linear-premise.md` | thin | R1742 | §2 "And so for a pair" |
+| C2.12 | For a pair the linear rule rests on the pair being the same with or without a third. The argument needs a third to be possible, though no read holds one. | premise | `plans/linear-premise.md` | thin | R1742, R1817 | §2 "And so for a pair" |
 | C2.13 | Every fact and number of the classical Cauchy agrees with the read's; a statement that did not would be a fault. | limit | | | R1699 | §2 "One function, two uses" |
 | C2.14 | With many facings totalled over every place across, the count shows (the middle at √3 for three): the shape held whole, which no read can tell. | exact | `runs/space-read/check.py` | none | R1764, R1772 | §2 "More facings: the shape held whole" |
 | C2.15 | n members packaged as relations of two, nested, make n − 1 relations however packaged, and nothing is lost. A package counted as one makes its members unalike, which nothing in relation space could say. | exact | `plans/closing-thumb.md` | none | R1762, R1763 | §2 "Packaging is a way of writing" |
 | C2.16 | A pair's median and K slots do not change with the number of members, n = 2 to 8, in directions; they do change with the others held as shares. | measured | MEM runs 1 and 2, `plans/mem-plan.md` | | R1732 | §2 "Measured (MEM)" |
-| C2.17 | Facings are the writes' concern: any assembly of facings, however many and however packaged, is one relation to a read, its K slots even and its J the same at every K. The count is a record's, told after at least n reads and only as finely as J allows; the packaging is in the record's key; a paint carries a trace only where its parts are not Gaussian. New as a framing on a thin search of its own; the arithmetic and the wall (factor rotation, ICA, Locatello et al. 2019) classical. | reading | `runs/facings-write/check.py`; `plans/facings-search.md` | thin | R1807, R1806 | §2 "One relation" |
+| C2.17 | A facing is bookkeeping, kept in the record and never in a read: any assembly of facings, however many and however packaged, is one relation to a read, its K slots even and its J the same at every K. The count is a record's, told after at least n reads and only as finely as J allows; the packaging is in the record's key; a paint carries a trace only where its parts are not Gaussian. New as a framing on a thin search of its own; the arithmetic and the wall (factor rotation, ICA, Locatello et al. 2019) classical. | reading | `runs/facings-write/check.py`; `plans/facings-search.md` | thin | R1807, R1806, R1817 | §2 "One relation" |
 | C2.18 | One read is Student's t with one degree of freedom, the Cauchy, whatever the number of facings; home against every place across, totalled and taken √(n − 1) times, is the t with n − 1. | classical | `runs/facings-write/check.py` | | R1807 | §2 "One relation" |
 
 ### §3. The read

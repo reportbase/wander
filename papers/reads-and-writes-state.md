@@ -67,8 +67,8 @@ Named wherever a chain is stated; never "from nothing" (R1716).
 | Premise | Ruling | Where |
 | --- | --- | --- |
 | A finite capacity, K places, no size and no N; K a whole number of 2 or more | R1702, R1703, R1796, R1803 | §3, §4 |
-| The linear rule: comes out for three members from two conditions; for a pair rests on the pair being the same with or without a third | R1741, R1742 | §2 |
-| No facing is preferred, which sets the thumb at 1, partly true by definition | R1739, R1761 | §2 |
+| The linear rule: comes out for three members from two conditions; for a pair rests on the pair being the same with or without a third, so it needs a third to be possible though no read holds one | R1741, R1742, R1817 | §2 |
+| Neither a nor b has a size and neither is preferred, which sets the thumb at 1, partly true by definition; it does not rest on facings | R1739, R1761, R1817 | §2 |
 | The weight, the even turn's; follows from the linear rule, the join and a peak, and is still a premise as far as data go | R1686, R1695, R1751 | §2, §3 |
 | A record keeps its order; the laws are the same at all times and places | R1786, R1788 | §6, Part II §11 |
 | For the dual vantage, that the 1 is a length (B = A) | R1766 | §6 |
@@ -91,9 +91,9 @@ Each was looked for and is kept as a limit, not closed.
 - K's routes check consistency and give no number (R1802); a K named before its data predicts only by two routes physics
   does not already tie (R1805); any K works and nothing in a relation is a size (R1803).
 - No read notices its own J; J is noticed only against a finer read (R1804).
-- No read holds how many facings there are or how they are packaged: a record tells the count after at least n reads,
-  only as finely as J allows, K growing as √n to tell it (R1808), and no record tells the packaging, which is in its
-  key (R1807).
+- A facing is bookkeeping (R1817). No read holds how many facings there are or how they are packaged: a record tells the
+  count after at least n reads, only as finely as J allows, K growing as √n to tell it (R1808), and no record tells the
+  packaging, which is in its key (R1807).
 - If a thing is written in levels, a cycle finds the K its writes need from its own count, K flowing up as a bound and
   the criterion down, only the whole's put in, and taken as the whole's own J no number is chosen, the parts' K then
   growing as the cube of the whole's; one count cannot set both the whole's K and its middles' criterion, and each level
