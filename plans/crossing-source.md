@@ -121,8 +121,7 @@ specialist to check): three pages, theorem, proof and three questions. It asks l
 need not be mutual, nor a, b and c across from each other, since both come out. Another Claude, briefed to break the
 note and not shown this plan, found no step wrong. It found one source cited for more than it proves (finite groups; now
 Kolev 2006), one careless remark and four small gaps, all put right. It worked out that in the ordinary plane two steps
-are turns with nothing said of what lies across. Still no mathematician. The same day the note was made four pages, this
-its Theorem B and R1830's argument its Theorem A (`plans/k-for-across.md`).
+are turns with nothing said of what lies across. Still no mathematician.
 
 ## What it changes
 

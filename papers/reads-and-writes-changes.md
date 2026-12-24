@@ -1022,3 +1022,7 @@ puts in four things and not five, two for the read: a third possible, and K plac
 no member preferred moved to what follows, and a line names a, b and c as each across from the others. The table's
 rows, "One premise in place of two", "If some place were preferred" and "The K places in place of the clause" follow.
 C0.4, C0.5 and C2.27 changed; the state page's premises too, and its item for Tom is gone. No new number (R1698).*
+
+*24 December 2026: "The K places in place of the clause" (§2) has a shorter ending, found while its argument was
+written out for a specialist (`papers/k-note.pdf`; Tom: "yes, write the note for a specialist"). It no longer leans on
+"Crossing names the ratios" but for Salzmann's theorem. No premise and no result changed. C2.27 names the note.*

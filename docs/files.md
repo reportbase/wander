@@ -1,3 +1,13 @@
+*`docs/keep-the-case.md` (24 Dec 2026, Tom: "yes, shorten the keep the case section").* The October text of `CLAUDE.md`'s
+"keep the case" section, moved word for word, with a list of what later rulings changed in it. `CLAUDE.md` keeps the
+rule in today's letters: a and b are relations with no size, A and B sizes, and a conclusion that crosses names its
+bridge. No ruling changed.
+
+*`papers/k-note.tex`, `papers/k-note.pdf` (24 Dec 2026, Tom: "yes, write the note for a specialist").* R1830's
+argument in standard terms: a natural pairing without fixed points on every line, induced by a collineation, gives the
+real projective plane and SO(3). Three pages, facts used, eight steps, three questions. The one to send
+(`plans/to-do.md`); `papers/crossing-note.pdf` is the older one. Build: `pdflatex` twice, in `papers/`.
+
 *`docs/rules.md` (24 Dec 2026, Tom: "yes, shorten the rules file").* The standing rules for new writing in full, moved
 word for word from `CLAUDE.md`, which every session loads and which had grown from 39 KB to 272 KB in two weeks.
 `CLAUDE.md` keeps a line or two for each rule, in the same groups and order, about 90 KB in all; the full text stands
@@ -16,12 +26,10 @@ every read give what lies across, and that no member is preferred, so the read c
 in eight steps, with a statement in standard terms; not ruled. *Reads and Writes* §2 "The K places in place of the
 clause"; C2.27. `runs/k-for-across/check.py` works what fails when a part is dropped.
 
-*`papers/crossing-note.tex`, `papers/crossing-note.pdf` (24 Dec 2026, Tom: "yes"; R1830's argument put in the same day,
-"yes, add it to the note").* The two arguments the first page's premises rest on, in standard mathematical terms, four
-pages, for a specialist to check. Theorem A is R1830's (K places on every read give the rest), Theorem B R1829's; both
-are on compact two-dimensional projective planes and rest on Salzmann 1975. It uses none of the series' words. Build
-with `pdflatex` in `papers/`; change the two together. The accounts are in `plans/k-for-across.md` and
-`plans/crossing-source.md`.
+*`papers/crossing-note.tex`, `papers/crossing-note.pdf` (24 Dec 2026, Tom: "yes").* R1829's argument in standard
+mathematical terms, three pages, for a specialist to check: a theorem on compact two-dimensional projective planes, its
+proof from Salzmann 1975, and three questions. It uses none of the series' words. Build with `pdflatex` in `papers/`;
+change the two together. The account is in `plans/crossing-source.md`.
 
 *`plans/twisted-band.md` (24 Dec 2026, Tom: "yes, work out the read on the twisted band").* Salzmann's third kind of
 surface of reads: its closed reads are the ball's, its open ones have no K places that hold them whole, and three

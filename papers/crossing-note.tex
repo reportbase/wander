@@ -1,5 +1,4 @@
-% The arguments behind R1830 (plans/k-for-across.md, Theorem A) and R1829 (plans/crossing-source.md, Theorem B)
-% in standard terms, for a specialist to check.
+% The argument behind R1829 (plans/crossing-source.md) in standard terms, for a specialist to check.
 % Build: pdflatex -interaction=nonstopmode crossing-note.tex   (twice), in this folder.
 \documentclass[10pt,a4paper]{article}
 \usepackage[T1]{fontenc}
@@ -7,8 +6,7 @@
 \usepackage{lmodern,amsmath,amssymb,amsthm,microtype}
 \usepackage[margin=24mm,top=20mm,bottom=20mm]{geometry}
 \usepackage[hidelinks]{hyperref}
-\newtheorem{theorem}{Theorem}
-\renewcommand{\thetheorem}{\Alph{theorem}}
+\newtheorem*{theorem}{Theorem}
 \newtheorem{lemma}{Lemma}
 \theoremstyle{remark}
 \newtheorem*{remark}{Remark}
@@ -18,43 +16,27 @@
 \newcommand{\Fix}{\operatorname{Fix}}
 \newcommand{\step}[1]{\par\smallskip\noindent\textbf{#1}\ }
 \setlength{\parskip}{2pt}
-\title{\vspace{-10mm}\Large\bfseries Fixed-point-free pairings on lines\\ and the real projective plane}
+\title{\vspace{-10mm}\Large\bfseries Two rotations and a fixed-point-free pairing on lines\\ force the real projective plane}
 \author{\normalsize A note for checking. Written by Claude, an AI model, for the project \texttt{reportbase/wander}.}
 \date{\normalsize 24 December 2026}
 \begin{document}
 \maketitle
 \vspace{-6mm}
 
-\noindent\textbf{Status.} The arguments below have been read for errors by other instances of the same AI model, whose
-corrections are in them, and by no mathematician. They rest on a theorem of Salzmann. I did not find Theorems A and B
-stated in a short search and would be glad to know whether they are known. The questions I would like answered are at
-the end.
+\noindent\textbf{Status.} The argument below has been read for errors by other instances of the same AI model, whose
+corrections are in it, and by no mathematician. It rests on a theorem of Salzmann. I did not find the transitivity statement in a short search and
+would be glad to know whether it is known. The questions I would like answered are at the end.
 
-\section*{Statements}
+\section*{Statement}
 
 $\Pl=(P,\Lines)$ is a topological projective plane with $P$ compact, connected and two-dimensional. So joining and
 intersecting are continuous, lines are circles, and $P$ is homeomorphic to $P_2(\R)$. $\Gamma$ is its group of
-continuous collineations with the compact-open topology. An \emph{elliptic polarity} is one with no point on its own
-polar.
-
-\begin{theorem}
-Let $G\le\Gamma$. For every line $M$ let $\iota_M$ be an involution of $M$ without fixed points, and suppose
-\begin{itemize}\itemsep0pt
-\item[(i)] $g\,\iota_M\,g^{-1}=\iota_{gM}$ for all $g\in G$ and all $M$;
-\item[(ii)] for every $M$ some $\tau_M\in G$ fixes $M$ and acts on it as $\iota_M$.
-\end{itemize}
-Then $\Pl$ is isomorphic to $P_2(\R)$, $G$ is the group $SO(3)$ of an elliptic polarity $\perp$, and
-$\iota_M(p)=M\cap p^{\perp}$.
-\end{theorem}
-
-No continuity of $\iota_M$ in $M$ is assumed; it comes out in Step A4. The case the project needs is this: every line
-$M$ has a $K_M\ge2$ and a $\sigma_M\in G$ that fixes $M$ and all of whose orbits on $M$ have exactly $2K_M$ points, and it
-is assumed that $\iota_M:=\sigma_M^{K_M}|_M$ satisfies (i). Then $\iota_M$ is an involution without fixed points, and (ii)
-holds with $\tau_M=\sigma_M^{K_M}$.
+continuous collineations with the compact-open topology.
 
 A \emph{pairing} is a map that gives each flag $(p,L)$ a point $\lambda_L(p)\in L$, continuous on the space of flags,
-with $\lambda_L(p)\neq p$ always. It is not assumed that $\lambda_L$ is an involution. A collineation $g$ \emph{respects}
-$\lambda$ if $g(\lambda_L(p))=\lambda_{gL}(gp)$ for all flags.
+with $\lambda_L(p)\neq p$ always. A collineation $g$ \emph{respects} $\lambda$ if
+$g(\lambda_L(p))=\lambda_{gL}(gp)$ for all flags. In $P_2(\R)$ an elliptic polarity gives one,
+$\lambda_L(p)=L\cap p^{\perp}$.
 
 \begin{theorem}
 Let $\lambda$ be a pairing on $\Pl$, let $a,b,c$ be a triangle, and let $K,M\ge 2$. Let $\alpha,\beta\in\Gamma$
@@ -65,25 +47,22 @@ $a\mapsto b\mapsto a$ and $c\mapsto c$; $\alpha^{4K}=1$;
 \item $\beta$ fixes the line $bc$; the points $b,\beta b,\dots,\beta^{M}b$ are distinct; $\beta^{M}$ takes
 $b\mapsto c\mapsto b$ and $a\mapsto a$; $\beta^{4M}=1$.
 \end{itemize}
-Then $\Pl$ is isomorphic to $P_2(\R)$, the closure of $\langle\alpha,\beta\rangle$ in $\Gamma$ is the group $SO(3)$ of an
-elliptic polarity $\perp$, the triangle $a,b,c$ is self-polar, and $\lambda_L(p)=L\cap p^{\perp}$.
+Then the closure $\Sigma$ of $\langle\alpha,\beta\rangle$ in $\Gamma$ is transitive on $P$. Hence $\Pl$ is isomorphic
+to $P_2(\R)$, $\Sigma$ is the group $SO(3)$ of an elliptic polarity $\perp$, the triangle $a,b,c$ is self-polar, and
+$\lambda_L(p)=L\cap p^{\perp}$.
 \end{theorem}
-
-Theorem A asks for collineations on every line and for no continuity. Theorem B asks for collineations on two lines
-only, but takes a continuous pairing on all lines as given.
 
 \section*{Facts used}
 
 \begin{itemize}\itemsep1pt
 \item[(F1)] $\Gamma$ is a Lie group (Salzmann; see [S75, p.~217]).
 \item[(F2)] A continuous collineation fixing a quadrangle is the identity: its fixed points form a closed subplane,
-closed subplanes are connected [S75, p.~217], and a connected one fills a two-dimensional plane. (The proof of Lemma~\ref{quad}, which
-uses none of (F1) to (F5), gives this too: the collineation fixes $D(e)$ pointwise.)
-\item[(F3)] An involution in $\Gamma$ is a reflection. It fixes exactly the points of an axis and one centre off the axis. (By
-Baer, an involution has an axis or its fixed points form a Baer subplane, which (F2) excludes. If the centre $z$ were on
-the axis, the involution would act on $N\setminus\{z\}\cong\R$ without fixed points, for a line $N\ni z$ other than the
-axis.) More generally a collineation $\ne1$ fixing a line pointwise has a unique centre, and fixes no
-point but these.
+closed subplanes are connected [S75, p.~217], and a connected one fills a two-dimensional plane. (The proof of Lemma~\ref{quad} gives
+this too, and uses none of (F1) to (F5): the collineation fixes $D(e)$ pointwise.)
+\item[(F3)] An involution in $\Gamma$ is a reflection. It fixes exactly the points of an axis and one centre off the
+axis. (By Baer an involution has an axis or its fixed points form a Baer subplane, which (F2) excludes. If the
+centre $z$ were on the axis, take another line $N\ni z$; the involution would have no fixed point on
+$N\setminus\{z\}\cong\R$, which is impossible.)
 \item[(F4)] A finite group acting effectively on $P_2(\R)$ by homeomorphisms is conjugate to a subgroup of $SO(3)$ in
 its usual action (lift to $S^2$ and use the same statement for $O(3)$; Ker\'ekj\'art\'o, Eilenberg; see [K]).
 \item[(F5)] If a separable group of collineations of $\Pl$ is transitive on $P$, it contains a compact simple
@@ -101,7 +80,7 @@ $e$. Translations are increasing, so $t\mapsto t+t$ is an increasing homeomorphi
 $h_k+h_k=h_{k-1}$. The $h_k$ decrease to a point $h$ with $h+h=h$, so to $0$. The repeated sums
 $(\cdots(h_k+h_k)+\cdots)+h_k$ are unbounded, since a limit $s$ would have $s+h_k=s$; and their gaps become small on
 compact sets as $k\to\infty$. So these points, with the corresponding ones below $0$, form a dense set $D(e)$, each
-member continuous in $e$ ($h_k$ is the only zero of an increasing function that depends continuously on $e$). $g_n$ maps the points of $D(e_n)$ to the corresponding points of $D(f_n)$, $f_n=g_ne_n\to
+member continuous in $e$. $g_n$ maps the points of $D(e_n)$ to the corresponding points of $D(f_n)$, $f_n=g_ne_n\to
 f$, and is monotone on the coordinate line. If two members of $D(e)$ differ, two consecutive repeated sums lie between
 them for large $k$, and these stay distinct in $K_f$; so the correspondence $D(e)\to D(f)$ is strictly increasing. Both
 sets are dense, so it extends to an increasing homeomorphism $\varphi:K_e\to K_f$, and $g_n(x_n)\to\varphi(x)$ whenever
@@ -110,24 +89,34 @@ line at infinity. No point lies on all six sides of $e$, so permuting the vertic
 converges uniformly, and so do the inverses; the limit is in $\Gamma$.
 \end{proof}
 
-\begin{lemma}\label{lim}
-Let $\lambda$ be a pairing, and let $\Sigma$ be a closed subgroup of $\Gamma$ that respects $\lambda$.
-\begin{itemize}\itemsep0pt
-\item[(a)] If $\sigma\in\Sigma$ is a reflection with centre $p$ and axis $A$, then $\lambda_L(p)=L\cap A$ for all
-$L\ni p$. So $A$ depends only on $p$.
-\item[(b)] Let $\sigma_n\in\Sigma$ be reflections with centres $p_n\to q$. Then a subsequence of $(\sigma_n)$ converges in
-$\Sigma$ to a reflection with centre $q$.
-\item[(c)] In (b), infinitely many of the $p_n$ lie in the orbit $\Sigma q$.
-\end{itemize}
-\end{lemma}
-\begin{proof}
-(a) $\sigma$ fixes $L$ and $p$, so it fixes $\lambda_L(p)\neq p$. Its fixed points on $L$ are $p$ and $L\cap A$.
+\section*{Proof of transitivity}
 
-(b) Let $A_n$ be the axis of $\sigma_n$, and pass to a subsequence with $A_n\to L$. First, $q\notin L$. If $q\in L$, take
-a line $N\ne L$ through $q$ and lines $N_n\ni p_n$ with $N_n\to N$. Then $\lambda_{N_n}(p_n)=N_n\cap A_n\to N\cap L=q$,
-while by continuity it tends to $\lambda_N(q)\neq q$.
+Every element of $\Sigma$ respects $\lambda$, since that is a closed condition.
 
-Next, let $D$ be an open disc about $q$ with $\overline D$ a closed disc missing $L$, and let $J=\partial D$. I claim that along a subsequence there are $x_n\in J$ with $x_n\to x$, $\sigma_nx_n\to y$ and
+\step{Step 1. $\alpha^{2K}$ is the reflection with centre $c$ and axis $ab$, and $\Fix(\alpha^j)=\{c\}$ if $2K\nmid
+j$.} On the circle $ab$, $\alpha$ has finite order. If it reversed orientation, $\alpha^2$ would be trivial there and
+$a,\alpha a,\alpha^2a$ not distinct. So $\alpha$ is conjugate to a rotation on $ab$. The orbit of $a$ has a length
+that divides $2K$ and exceeds $K$, so it is $2K$, and $\alpha^j$ has no fixed point on $ab$ if $2K\nmid j$. If
+$\alpha^{2K}=1$, then $\alpha^K$ would be an involution, and its axis would meet $ab$ in a fixed point of $\alpha^K$,
+which is impossible. So $\alpha^{2K}$ is an involution. It fixes $ab$ pointwise and fixes $c$, so its axis is $ab$ and
+its centre $c$. $\alpha$ commutes with it and so fixes $c$. A further fixed point $x$ of $\alpha^j$ would give the
+fixed point $cx\cap ab$ on $ab$. Likewise $\beta^{2M}$ is the reflection with centre $a$ and axis $bc$, and
+$\Fix(\beta)=\{a\}$.
+
+\step{Step 2. The pairing at the orbit of $c$.} Let $O=\Sigma c$. For $p=gc$ with $g\in\Sigma$, the reflection
+$\sigma_p=g\alpha^{2K}g^{-1}\in\Sigma$ has centre $p$ and axis $A_p=g(ab)$. If $L\ni p$, then $\sigma_p$ fixes $L$ and
+$p$, so it fixes $\lambda_L(p)\ne p$, and so $\lambda_L(p)=L\cap A_p$. The argument applies to
+any reflection in $\Sigma$ with centre $p$, so all of them have the same axis $A_p$. (Choose one $\sigma_p$ for each
+$p$.)
+
+\step{Step 3. Limits of these reflections.} \emph{Let $p_n\in O$ and $p_n\to q$. Then along a subsequence $\sigma_{p_n}$
+converges in $\Sigma$ to a reflection with centre $q$.} Pass to a subsequence with $A_{p_n}\to L$.
+
+First, $q\notin L$. If $q\in L$, take a line $N\ne L$ through $q$ and lines $N_n\ni p_n$ with $N_n\to N$. Then
+$\lambda_{N_n}(p_n)=N_n\cap A_{p_n}\to N\cap L=q$, while by continuity it tends to $\lambda_N(q)\neq q$.
+
+Next, let $D$ be an open disc about $q$ with $\overline D$ a closed disc missing $L$, and let $J=\partial D$. Write
+$\sigma_n=\sigma_{p_n}$. I claim that along a subsequence there are $x_n\in J$ with $x_n\to x$, $\sigma_nx_n\to y$ and
 $y\notin\{q\}\cup L$. If not, then for any disjoint neighbourhoods $U$ of $q$ and $V$ of $L$ the connected set
 $\sigma_nJ$ lies in $U$ or in $V$ for all large $n$. Take $U$ an open disc with $\overline U\subset D$, and $V$ such
 that $P\setminus V$ is a closed disc containing $\overline D$.
@@ -140,135 +129,57 @@ large $n$. So $\overline D\subset P\setminus V\subset\sigma_nD$. Applying $\sigm
 $\sigma_n\overline D\subset D$, so $\overline D\subset\sigma_n D\subset D$, which is false.
 \end{itemize}
 This proves the claim. The points $x$ and $y$ lie on one line $N$ through $q$, since $x_n$, $\sigma_nx_n$ and $p_n$ are
-collinear. Choose distinct $u,v\in L\setminus N$ and $u_n,v_n\in A_n$ tending to them. The quadrangles
+collinear. Choose distinct $u,v\in L\setminus N$ and $u_n,v_n\in A_{p_n}$ tending to them. The quadrangles
 $(p_n,u_n,v_n,x_n)$ and their images $(p_n,u_n,v_n,\sigma_nx_n)$ tend to the quadrangles $(q,u,v,x)$ and $(q,u,v,y)$. By
 Lemma~\ref{quad} a subsequence of $\sigma_n$ converges to some $\sigma\in\Sigma$. Here $\sigma^2=1$, and $\sigma\ne1$
 because a Lie group has no small subgroups. $\sigma$ fixes $q$ and every point of $L$, so it is the reflection with
 centre $q$ and axis $L$.
 
-(c) Pass to a subsequence with $\sigma_n\to s$, where $s\in\Sigma$ is a reflection with centre $q$. For large $n$ write
-$\sigma_n=s\exp X$ with $X$ small in the Lie algebra of $\Sigma$. From $(s\exp X)^2=1$ we get
-$s\exp(X)s^{-1}=\exp(-X)$, so $\operatorname{Ad}(s)X=-X$, and with $h=\exp(-X/2)\in\Sigma$ we get
-$hsh^{-1}=s\exp X=\sigma_n$. Comparing centres, $hq=p_n$.
-\end{proof}
-
-\begin{lemma}\label{end}
-Let $\Sigma\le\Gamma$ be closed, transitive on $P$, and respect a pairing $\lambda$, and suppose $\Sigma$ contains a
-reflection. Then $\Pl$ is $P_2(\R)$, $\Sigma$ is the group $SO(3)$ of an elliptic polarity $\perp$, and
-$\lambda_L(p)=L\cap p^\perp$. Any collineation that respects $\lambda$ lies in $\Sigma$.
-\end{lemma}
-\begin{proof}
-By (F5), $\Pl$ is Desarguesian, so it is $P_2(\R)$, and $\Sigma\le PGL_3(\R)$ contains a conjugate of $SO(3)$. That
-group is maximal among the closed subgroups of $PGL_3(\R)$, since $\mathfrak{sl}_3$ is $\mathfrak{so}_3$ plus an
-irreducible complement and $SO(3)$ is its own normaliser. By transitivity every point $p$ is the centre of a reflection
-in $\Sigma$; let $A_p$ be its axis. By Lemma~\ref{lim}(a) the stabiliser of $p$ in $\Sigma$ fixes $A_p$. So
-$\Sigma\ne PGL_3(\R)$, and $\Sigma\cong SO(3)$. The only line fixed by the stabiliser of $p$ is $p^\perp$, so
-$A_p=p^\perp$ and $\lambda_L(p)=L\cap p^\perp$. A collineation that respects $\lambda$ preserves $\perp$.
-\end{proof}
-
-\section*{Proof of Theorem A}
-
-\step{Step A1. Every line $M$ is the axis of a reflection in $G$.} Let $\tau=\tau_M$ and $h=\tau^2$. Then $h$ is the
-identity on $M$. If $h=1$, then $\tau$ would be a reflection, and its axis would meet $M$ in a fixed point of $\tau$,
-which $\iota_M$ does not have. So $h\neq1$ has axis $M$ and a centre $z$. $\tau$ commutes with $h$, so $\tau z=z$, and so
-$z\notin M$.
-
-I claim $h^2=1$. Let $N$ be a line through $z$ and $q=N\cap M$. $h$ fixes $N$, so by (i) it commutes with $\iota_N$. Its
-only fixed points on $N$ are $z$ and $q$, so $\iota_N$ exchanges them. Suppose $h^2\ne1$. Then $h^2$ also has only these
-fixed points on $N$, and it maps each of the two arcs of $N\setminus\{z,q\}$ to itself. So on each arc it moves all
-points towards $q$ or all towards $z$. Which of the two is locally constant on $P\setminus(\{z\}\cup M)$, which is an open
-annulus and so connected; so it is the same on both arcs of $N$. But $\iota_N$ commutes with $h^2$ and exchanges $z$ and
-$q$, so it takes an arc moved towards one to an arc moved towards the other. This is a contradiction. So $h$ is a
-reflection.
-
-\step{Step A2. Centres and axes determine each other.} Let $r\in G$ be any reflection, with centre $z$ and axis $M$.
-As in Step A1, $\iota_N(z)=N\cap M$ for every line $N\ni z$. So $z$ determines $M$. If $z'$ is the centre of another
-reflection in $G$ with axis $M$ and $z'\neq z$, then for $N=zz'$ we get $\iota_N(z)=N\cap M=\iota_N(z')$, which is false.
-So $M$ determines $z$; write $z=z_M$.
-
-\step{Step A3. Every point is a centre.} Let $p\in P$, and let $M_1\ne M_2$ be lines through $p$. Their centres $z_1,z_2$
-differ, by A2. Let $N=z_1z_2$ and $w=z_N$. The reflection in $G$ with centre $z_1$ and axis $M_1$ fixes $N$, so by A2 it
-fixes $w$. As $w\notin N$, $w\neq z_1$, and so $w\in M_1$. In the same way $w\in M_2$. So $w=p$.
-
-So each point $p$ has an axis $p^*$, and $p\mapsto p^*$ is a bijection from $P$ to $\Lines$. By A2,
-$x\in p^*$ holds exactly when $x\ne p$ and $x=\iota_{px}(p)$, which is symmetric in $x$ and $p$. So $*$ is a polarity,
-$p\notin p^*$, and $\iota_M(p)=M\cap p^*$ for $p\in M$. By (i), $g(p^*)=(gp)^*$ for $g\in G$.
-
-\step{Step A4. $*$ is continuous.} Fix a line $M$ with centre $z=z_M$, so $z^*=M$. Let $p\neq z$ and $y=zp\cap M$. The pole
-of the line $zp$ is $z^*\cap y^*=M\cap y^*=\iota_M(y)$, and it lies on $p^*$ because $p\in zp$. So $p^*\cap M=\iota_M(zp\cap
-M)$, which is continuous in $p\neq z$, since $\iota_M$ is the restriction of $\tau_M$. Given $p_0$, choose $z,z'$ with
-$p_0\notin zz'$ and let $M=z^*$, $M'=z'^*$. Then $M\cap M'\notin p_0^*$, so $p^*\cap M$ and $p^*\cap M'$ are distinct for
-$p$ near $p_0$, and $p^*$ is the line joining them.
-
-\step{Step A5. End.} By A3 and A4, $\lambda_L(p)=L\cap p^*$ is a pairing, and $G$ respects it, so the closure
-$\Sigma$ of $G$ does too. Let $q\in P$. If $\Sigma q$ were not a neighbourhood of $q$, there would be points $p_n\to q$
-outside $\Sigma q$. Each $p_n$ is the centre of a reflection in $G$, so this contradicts Lemma~\ref{lim}(c). So all orbits
-of $\Sigma$ are open, and as $P$ is connected, $\Sigma$ is transitive. By Lemma~\ref{end}, $\Pl$ is $P_2(\R)$ and $\Sigma$ is
-$SO(3)$. $G$ contains the half-turn about every axis, and every rotation is a product of two half-turns, so $G=\Sigma$.
-\hfill$\square$
-
-\section*{Proof of Theorem B}
-
-Let $\Sigma$ be the closure of $\langle\alpha,\beta\rangle$ in $\Gamma$. It respects $\lambda$, since that is a closed
-condition. Let $O=\Sigma c$.
-
-\step{Step B1. $\alpha^{2K}$ is the reflection with centre $c$ and axis $ab$, and $\Fix(\alpha^j)=\{c\}$ if $2K\nmid
-j$.} On the circle $ab$, $\alpha$ has finite order. If it reversed orientation, $\alpha^2$ would be trivial there and
-$a,\alpha a,\alpha^2a$ not distinct. So $\alpha$ is conjugate to a rotation on $ab$. The orbit of $a$ has a length
-that divides $2K$ and exceeds $K$, so it is $2K$, and $\alpha^j$ has no fixed point on $ab$ if $2K\nmid j$. If
-$\alpha^{2K}=1$, then $\alpha^K$ would be an involution, and its axis would meet $ab$ in a fixed point of $\alpha^K$,
-which is impossible. So $\alpha^{2K}$ is an involution. It fixes $ab$ pointwise and fixes $c$, so its axis is $ab$ and
-its centre $c$. $\alpha$ commutes with it and so fixes $c$. A further fixed point $x$ of $\alpha^j$ would give the
-fixed point $cx\cap ab$ on $ab$. Likewise $\beta^{2M}$ is the reflection with centre $a$ and axis $bc$, and
-$\Fix(\beta)=\{a\}$.
-
-\step{Step B2. $\Sigma$ is infinite and not discrete.} $O$ contains $b=\beta^{M}c$ and $a=\alpha^Kb$, and so $\alpha a$
+\step{Step 4. $\Sigma$ is infinite and not discrete.} $O$ contains $b=\beta^{M}c$ and $a=\alpha^Kb$, and so $\alpha a$
 and $\beta b$. Since $K,M\ge2$, the points $a,c,\alpha a,\beta b$ form a quadrangle. If $O$ were finite, a subgroup of
 finite index in $\Sigma$ would fix it pointwise and be trivial by (F2), so $\Sigma$ would be finite. By (F4) it would be
 a finite subgroup of $SO(3)$ with elements $\alpha,\beta$ of orders $4K,4M\geq 8$. Such a subgroup is cyclic or
 dihedral, and all its elements of order at least 3 have the same axis. So $\alpha$ and $\beta$ would have the same fixed
-point, but $\Fix(\alpha)=\{c\}$ and $\Fix(\beta)=\{a\}$. So $O$ is infinite. Take distinct $p_n=g_nc\in O$,
-$g_n\in\Sigma$, converging in $P$, and let $\sigma_n=g_n\alpha^{2K}g_n^{-1}$, the reflection with centre $p_n$. By
-Lemma~\ref{lim}(b) a subsequence of the $\sigma_n$ converges; its members are distinct, having different centres. So
+point, but $\Fix(\alpha)=\{c\}$ and $\Fix(\beta)=\{a\}$. So $O$ is infinite. Take distinct $p_n\in O$ converging in
+$P$. By Step 3 a subsequence of the $\sigma_{p_n}$ converges; its members are distinct, having different centres. So
 $\Sigma$ is not discrete. It is closed in $\Gamma$, hence a Lie group, with identity component $\Sigma^\circ\neq1$.
 
-\step{Step B3. $O$ is open.} $\Sigma^\circ$ is normal in $\Sigma$. If it fixed $c$, it would fix $O$ pointwise and be
+\step{Step 5. $O$ is open.} $\Sigma^\circ$ is normal in $\Sigma$. If it fixed $c$, it would fix $O$ pointwise and be
 trivial. So $B=\Sigma^\circ c$, with its topology as a homogeneous space, is a connected manifold
 mapped injectively and continuously into $P$. Its dimension is 1 or 2: not 0, as $\Sigma^\circ$ moves $c$, and not more
 than 2 by invariance of domain. Suppose the dimension is 1. $\alpha$ fixes $c$ and normalises
 $\Sigma^\circ$, so it acts on the line or circle $B$ by a homeomorphism of finite order fixing $c$, and $\alpha^2$ is
-then the identity on $B$. But $2K\nmid 2$, so $\Fix(\alpha^2)=\{c\}$ by Step B1, a contradiction. So the dimension is 2,
+then the identity on $B$. But $2K\nmid 2$, so $\Fix(\alpha^2)=\{c\}$ by Step 1, a contradiction. So the dimension is 2,
 and $B$ is open in $P$, again by invariance of domain. $O$ is a union of translates of $B$.
 
-\step{Step B4. End.} Let $p_n\in O$, $p_n\to q$. Each $p_n$ is the centre of a reflection in $\Sigma$, as in Step B2. By Lemma~\ref{lim}(c) some $p_n$ lies in $\Sigma q$, so $q\in O$. So $O$
-is open and closed, and $O=P$. Lemma~\ref{end} applies. The reflections $\alpha^{2K}$ and $\beta^{2M}$ show that
-$c^\perp=ab$ and $a^\perp=bc$, so $a,b,c$ is self-polar. \hfill$\square$
+\step{Step 6. $O$ is closed.} Let $p_n\in O$, $p_n\to q$. By Step 3 pass to a subsequence with $\sigma_{p_n}\to s$ in
+$\Sigma$, where $s$ is a reflection with centre $q$. For large $n$ write $\sigma_{p_n}=s\exp X$ with $X$ small in the Lie algebra of
+$\Sigma$. From $(s\exp X)^2=1$ we get $s\exp(X)s^{-1}=\exp(-X)$, so $\operatorname{Ad}(s)X=-X$, and with
+$h=\exp(-X/2)\in\Sigma$ we get $hsh^{-1}=s\exp X=\sigma_{p_n}$. Comparing centres, $hq=p_n$, so $q\in O$. As $P$ is
+connected, $O=P$. \hfill$\square$
+
+\section*{The remaining claims}
+
+By (F5), $\Pl$ is Desarguesian, so it is $P_2(\R)$, and $\Sigma\le PGL_3(\R)$ contains a conjugate of $SO(3)$. That
+group is maximal among the closed subgroups of $PGL_3(\R)$, since $\mathfrak{sl}_3$ is $\mathfrak{so}_3$ plus an
+irreducible complement and $SO(3)$ is its own normaliser. $\Sigma$ is not all of $PGL_3(\R)$, because the stabiliser
+of $c$ in $\Sigma$ fixes $A_c$ (Step 2). So $\Sigma\cong SO(3)$. The only line fixed by the stabiliser of $p$ is
+$p^\perp$, so $A_p=p^\perp$ and $\lambda_L(p)=L\cap p^\perp$. By Steps 1 and 2, $A_c=ab$ and $A_a=bc$, so $a,b,c$ is self-polar.
+Any collineation that respects $\lambda$ preserves $\perp$, and so lies in $\Sigma$.
 
 \begin{remark}
-In Theorem B it is not assumed that $a,b,c$ are paired with one another; that comes out, as does that $\lambda_L$ is an
-involution. Something like the pairing is needed in Lemma~\ref{lim}(b), since reflections whose centres accumulate need not
-converge: in a cocompact discrete subgroup of $SO(2,1)\subset PGL_3(\R)$ containing half-turns, the centres of the
-half-turns accumulate on the conic, where a point lies on its own polar.
-\end{remark}
-
-\begin{remark}
-In Theorem A the plane need not be assumed projective. Let $P$ be a connected surface whose lines are closed connected
-subsets, two points lying on exactly one line, with joining and intersecting continuous and intersection stable. By (ii)
-$\iota_M$ is continuous, and a continuous involution of $\R$ has a fixed point, so every line is a circle. Then any two
-lines meet [S69, Lemma 1.9]. $P$ is compact: let $a,b,c$ not be collinear and let $x_n\in P$. The pencils of $a,b,c$ are
-circles [S69, 1.4], so if no $x_n$ is $a$, $b$ or $c$, a subsequence has $ax_n\to A$, $bx_n\to B$ and $cx_n\to C$. These
-are not all equal, so two are distinct, and $x_n$ tends to their intersection. By [S69, Corollary 1.10] $\Pl$ is then a
-topological projective plane.
+It is not assumed that $\lambda_L$ is an involution, or that $a,b,c$ are paired with one another; both come out. What is used is that $\alpha,\beta$ respect $\lambda$ and that $\lambda_L(p)\ne p$ (Step 2), and the continuity of
+$\lambda$ (Step 3). Something of the kind is needed in Step 3, since reflections whose centres accumulate need not
+converge: in a cocompact discrete subgroup of $SO(2,1)\subset PGL_3(\R)$ containing half-turns, the centres of the half-turns accumulate on the conic, where a point lies on its own polar.
 \end{remark}
 
 \section*{Questions}
 
 \begin{enumerate}\itemsep0pt
-\item Is any step wrong or incomplete? The ones put together here, and not taken from a source, are Lemmas
-\ref{quad} to \ref{end}, Steps A1 to A5 and B1 to B4, and the last remark.
-\item Is either theorem known, or an easy case of something known? Steps A1 to A3 may be close to the geometry of
-reflections (Bachmann), which I have not searched.
-\item In Theorem B, can the pairing be left out? If $\alpha$ and $\beta$ are as stated but no $\lambda$ is given, must $\Pl$ still be
+\item Is any step wrong or incomplete? The ones put together here, and not taken from a source, are Steps 2, 3, 5
+and 6, and the proof of Lemma~\ref{quad}.
+\item Is the theorem known, or an easy case of something known?
+\item Can the pairing be left out? If $\alpha$ and $\beta$ are as stated but no $\lambda$ is given, must $\Pl$ still be
 $P_2(\R)$? In $P_2(\R)$ itself $\lambda$ is not needed. There $\alpha=A\oplus1$ on $\langle a,b\rangle\oplus\langle c\rangle$ with
 $A^{2K}=-1$, and $J=A^K$ exchanges the lines of $a$ and $b$ with $J^2=-1$. $A$ commutes with $J$, so $A=x+yJ$ with
 $x^2+y^2=1$, and $\alpha$ preserves a form $x_a^2+tx_b^2$, $t>0$, plus any multiple of $x_c^2$. $\beta$ likewise fixes
@@ -282,7 +193,6 @@ closed subgroup of its $SO(3)$ with elements of order at least 8 about two axes,
 193--214; arXiv:math/0304106. (Abstract read.)
 \item[{[S62]}] H.~Salzmann, Kompakte zweidimensionale projektive Ebenen, \emph{Math. Ann.} 145 (1962), 401--428. (Not
 opened; cited through [S75] and the survey below.)
-\item[{[S69]}] H.~Salzmann, Geometries on surfaces, \emph{Pacific J. Math.} 29 (1969), no.~2, 397--402. (Read.)
 \item[{[S75]}] H.~Salzmann, Homogene kompakte projektive Ebenen, \emph{Pacific J. Math.} 60 (1975), no.~2, 217--234.
 (Pages 217--223 read.)
 \item[{[L]}] R.~L\"owen, Helmut Salzmann and his legacy, arXiv:2310.09209 (2023), \S3. (Read.)

@@ -4,7 +4,8 @@ Moved word for word from `CLAUDE.md` on 24 December 2026 (Tom: "yes, shorten the
 for each, in the same groups and order. The full text here stands where the two differ. A new rule goes at the top of its
 group in both: here with Tom's words, what was checked, what to say and never say, and the rulings it refines; there in
 a line or two. The rulings themselves are in SPN (`papers/serial-parallel-nowhere.md`), found by `**R1234**`. "This file",
-in a rule, is `CLAUDE.md`. "Keep the case of h, v, H, V" is still there.
+in a rule, is `CLAUDE.md`. The rule on the case of a, b, A and B is still there, and
+its October text is in `docs/keep-the-case.md`.
 
 ## Standing rules for new writing
 Collected from the rulings (each tagged with the nearest ruling; the ruling and its words in `docs/files.md` and SPN).
