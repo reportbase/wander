@@ -70,9 +70,9 @@ here that disagrees with the paper is this page's error.
 | relation a and relation b | the two members of a relation: two non-negative quantities of which only the ratio matters: homogeneous coordinates (a : b) |
 | a relation | the pair (a : b), how the two stand; written in numbers, (a, b), a complex number with a norm and a sign (R1825) |
 | a relation space | the set of all ratios a : b with a, b ≥ 0; in the chart a + b = 1 (the chord), the interval [0, 1] |
-| the ratio s | s = b/a in [0, ∞]; Parts II and III, and earlier rulings, call it the share (R1820) |
-| a share | in Part I, a part of a whole, in [0, 1]: b/(a + b), or a part of the weight |
-| the norm | a² + b², the sum of the squares of the parts; earlier rulings call it a length |
+| the ratio s | s = b/a in [0, ∞]; earlier rulings, the plans and the pages call it the share (R1820) |
+| a share | a part of a whole, in [0, 1]: b/(a + b), or a part of the weight; the arc's shares, a/r and b/r, are each leg as a part of the hypotenuse, their squares adding to 1 |
+| the norm | a² + b², the sum of the squares of the parts; earlier rulings call it a length. In §15 on sizes of fractions "a norm" has its wider classical meaning |
 | home, the horizon, the nexus | s = 0 (all a), s = ∞ (all b), s = 1 (a = b) |
 | the exchange | s ↦ 1/s, swapping a and b |
 | relating, composing | (a, b)(c, d) = (ac − bd, ad + bc), that is, complex multiplication; on ratios, tangent addition s ⊕ t = (s + t)/(1 − st) |
@@ -395,7 +395,7 @@ used again.
 | ID | Claim | Kind | Check or source | Searched | Rulings | Where |
 | --- | --- | --- | --- | --- | --- | --- |
 | C14.1 | The pool engine's contact, push direction and mass ratio are reads, unmoved by scaling; every contact sits on a + b = 1 to 2·10⁻¹⁶; when is the dual vantage's. | exact | POL runs 1 and 9 | | R1325, R1326, R1604 | §14 "The pool engine is the single vantage in code" |
-| C14.2 | In a contact the share goes once round, and the kick changes only the closing rate's sign. | exact | `runs/kick/check.py` | thin | R1715, R1748 | §14 "Inside the contact" |
+| C14.2 | In a contact the ratio goes once round, and the kick changes only the closing rate's sign. | exact | `runs/kick/check.py` | thin | R1715, R1748 | §14 "Inside the contact" |
 | C14.3 | In the pair's own frame each ball leaves on m ⊕ m, the handover; the other ball's gain holds the side. | exact | `plans/kick-keeper.md` | | R1698 | §14 "What the other ball holds" |
 | C14.4 | A cut shot shares the energy as a and b on the chord, equally at a 45° cut. | classical | | | R1604, R1689 | §14 "The cut shot on the chord" |
 | C14.5 | The engine's contact, push and mass ratio use no trig, and since PSV no trig at all; the dual vantage sat in the integrator, the stop and the order of pairs. | exact | ENG; PSV | | | §14 "Audited" |

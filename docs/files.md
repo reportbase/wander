@@ -1,3 +1,7 @@
+*R1820's words carried to Parts II and III (24 Dec 2026, Tom: "yes, reword Parts II and III").* *Reads and Writes* says
+ratio for b/a throughout; the shares left are parts of a whole; §15 says where "norm" has its wider classical meaning.
+Claims unchanged.
+
 *R1825 recorded (24 Dec 2026, Tom, of the wording offered: "yes, record the relation ruling").* A relation is a and b
 together, how the two stand; "relation a" and "relation b" name its two members, and neither is a relation by itself.
 Written in numbers it has a norm and a sign, which the ratio has not. *Reads and Writes* §1 "What a relation is", C1.10;

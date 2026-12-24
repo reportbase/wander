@@ -945,3 +945,8 @@ name. C1.10 is new, C1.8 reworded. No claim changed. No new number (R1698).*
 *24 December 2026: what a move has to keep (Tom: "yes, work out whether nearness can be left out"). §2 gains the
 passage of that name; C2.22 and the state page's item 4b go with it. Nearness comes out where moves take reads to
 reads. A wording is offered and nothing is ruled. No new number (R1698).*
+
+*24 December 2026: R1820's words carried to Parts II and III (Tom: "yes, reword Parts II and III"). "Share" becomes
+"ratio" where it meant b/a, in eleven paragraphs; the shares left are parts of a whole. In §15, "Three sizes, three paints"
+sizes by the length, the root of Part I's norm, and "A size that is no norm" says that "norm" there has its wider
+classical meaning. No claim changed. No new number (R1698).*
