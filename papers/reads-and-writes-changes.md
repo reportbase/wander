@@ -775,3 +775,7 @@ C4.16 and the state page with it.*
 `plans/references-check.md`, "The physics groups"). Put right: that no read tells two slots apart at less than their own
 overlap is Fuchs and Caves 1995, not 1994; Gallis and Fleming 1990 is "Environmental and spontaneous localization";
 Scully and Drühl 1982 ends at 2213; Zurek's many holders of one record is Zurek 2003, added. No claim changed.*
+
+*24 December 2026: ROF (Tom: "yes, try it on the ring of fluid"). §4, "Point and band are one thing", gains a passage
+on the waves in a turning ring of fluid, a K: a quiet ring's band does not wear with the wait. Claim C4.23; no ruling
+changed.*

@@ -13787,6 +13787,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before where a thing's K comes from; what repeated is trimmed. Put right: the superconducting rings' count (SCR)
   is times round, q, and not a K (`plans/own-k.md`), so SCR tries how a found count gives way and shows nothing of a
   K; handed and found are told by what K is, not by whether it moved (R1811).
+- **ROF, point or band in a turning ring of fluid** (24 Dec 2026; Tom: "yes, try it on the ring of fluid"): R1812
+  tried on a count that is a K. Five predictions written before what was seen was opened: none killed, P1 held
+  thinly (a quiet steady ring keeps its count 6 to 12 h; heat cannot pay for a wave), P5 held over all kinds of ring
+  and not told for heated ones, P2, P3 and P4 not told. Not foreseen: quiet rings that go back and forth between two
+  counts, perhaps a point between two whole ones, untested. Known physics, no new number (R1698).
+  `plans/rof-plan.md`, `runs/rof/`, claim C4.23.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

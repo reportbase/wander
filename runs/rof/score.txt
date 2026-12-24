@@ -1,0 +1,5 @@
+P5, the ring with the larger (b+a)/(b-a) named first
+  as said: 6   J > I, 0.56; J > I, 0.47; J > A and C; B > I, 0.56; B > I, 0.47; B > A and C
+  tie: 3   I, 0.56 > I, 0.47; I, 0.56 > A and C; I, 0.47 > A and C
+  other way: 1   J > B
+F: three whole spans, mean 1183 rotations, spread over mean 0.14; by chance without memory as even as this 0.017

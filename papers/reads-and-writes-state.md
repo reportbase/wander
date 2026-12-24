@@ -120,7 +120,10 @@ Held, not ruled:
    `plans/scr-plan.md`) the wait closes the band in large thin ones, and in small ones the ends come within one count,
    which R1812 now says too. Not shown: that the turning cylinders' rolls are kept so. Tried blind on twelve counts,
    handed and found mixed (`plans/hof-plan.md`): all as sorted, and a sorter without the rule did as well. A third
-   kind, a count drawn by chance, is now in R1811, on one case. Open: whether the three are all there are.
+   kind, a count drawn by chance, is now in R1811, on one case. Open: whether the three are all there are. Tried on
+   the turning ring of fluid, a K (C4.23; `plans/rof-plan.md`), a quiet ring's band does not wear with the wait, as
+   the law has it. Open: some quiet rings go back and forth between two counts, perhaps a point standing between two
+   whole ones.
 
 From the Parts II and III read-through (23 Dec 2026):
 9. §8, "A is a zoom", says "the thumb places the read", where R1757 has the read counted in the thumb and never
