@@ -121,3 +121,31 @@ home, stands in for the inner pan.
 
 **Kills.** C1 killed: the lean does not set the rest. C2 killed: the lean is not set by the paint about the pivot
 against the far field. C3 or C4 killed: the browse is not held at the floor by a bright moment.
+
+### Run 2 (24 Dec 2026)
+
+`node runs/brs/brs2.mjs > runs/brs/run2.txt` (36 s; per run `run2.json`; no page errors). Three of four held.
+
+- **C1 held.** Over the 75 runs, acts at the floor rise with the share of kept slots leaning inward: Spearman 0.980.
+  Unwritten, inward 0.997 to 1.000; the slot write pinned at 64 and 128, 0.67 to 0.997; the quarter where it moves, 0.47
+  to 0.64.
+- **C2 killed, by its second half.** Inward acts came with the paint about the pivot above zero 0.745 to 1.000 of the
+  time (0.86 and up from K = 16, every unwritten run 0.998 and up). Outward acts did not come with it below zero: in the
+  written runs 0.000 to 0.308 of them, the quarter at K = 8 nearly none (0.000 to 0.004). The browse zooms out while the
+  paint by home is still bright.
+- **C3 held.** Not written, the paint about the pivot is above zero at the floor in every act of every run (1.000).
+- **C4 held.** The slot write pinned at 64 and 128 (8 runs, 927 to 1,981 acts at the floor): above zero at the floor
+  0.996 to 1.000.
+
+**What it shows.** Why the browse rests: it keeps the slots inside the corners, and the floor holds a browse whose kept
+slots lean that way (C1). It keeps them where the paint by home is bright, and every browse held at the floor, the still
+one and the one that wanders, is held there on bright paint (C3, C4). The still browse never leaves because nothing
+changes: once on a bright moment the inner pans stay the heavier. What frees a written browse is not the paint by home
+going dark (C2's second half): it stays bright, and the outer pan outweighs it. So the argument's far field, the sines
+averaging toward nothing out to the horizon, was wrong short of the horizon: the outer slots hold the stream at larger
+scales, which has paint of its own, and only the last slot, out to the horizon, holds nothing. The write dims the pans
+by home without darkening them, and a dimmed near pan loses to the far one.
+
+**Not tested.** How much a write dims the pans by home against the far pan, by K and by the share it takes, and whether
+that is what sets the quarter as best (KSW run 4). To be predicted before a run.
+
