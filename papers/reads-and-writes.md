@@ -54,9 +54,9 @@ below follow for the pair alone, the density once K may be any number or the cyc
 
 **What follows for the read.**
 
-- *The share.* With no size, all that is left is how b stands to a, s = b/a. Swapping the names turns s into 1/s and
+- *The ratio.* With no size, all that is left is how b stands to a, s = b/a. Swapping the names turns s into 1/s and
   leaves one place where it was, a = b, the **nexus**. One of a counts as one of b (§2).
-- *Mixture.* Reads crossing name the shares, and a read is every mixture of its home and what lies across, all a to
+- *Mixture.* Reads crossing name the ratios, and a read is every mixture of its home and what lies across, all a to
   all b (§2, "One premise in place of two").
 - *The turn.* K steps go from all a to all b and change nothing but the names: (a, b) becomes (−b, a), the sign saying
   only which way round. The steps are turns, and the K places are the K equal parts of a quarter turn. After the last
@@ -85,7 +85,7 @@ are where to push.
 
 | Dropped or changed | What is left | Where, and how sure | Open |
 | --- | --- | --- | --- |
-| **No third possible** | A pair with mixture and the change of names put in by hand: the same share, turn and Cauchy. Without them, the rows below marked for such a pair. | §2, "And so for a pair", "One premise in place of two"; exact | Whether anything in the world is a pair that no third could join. |
+| **No third possible** | A pair with mixture and the change of names put in by hand: the same ratio, turn and Cauchy. Without them, the rows below marked for such a pair. | §2, "And so for a pair", "One premise in place of two"; exact | Whether anything in the world is a pair that no third could join. |
 | **No mixture**, for a pair no third could join | Any increasing rule that keeps the exchange, with a density for each, the lemniscate's among them. With three members, the powers s^k alone, one stage under other names. | §2, "What the first premise comes out of"; exact, classical | Whether anything in the world composes by another rule. |
 | **One name preferred** | A thumb of t: the nexus's edge moves to s = t, and swapping the names no longer keeps the law. The exact points are four, six or two, by t² (R1787). | §2, "Its thumb is 1"; §6a; exact | Nothing by itself: what moves a thumb is amounts, the paint's (§5a). |
 | **Some place preferred**, as home or across | Reads that differ with where home is. The names a and b can still be swapped, and a pair still has its nexus. | §2, "One premise in place of two"; a reading | Not worked: which laws are then left, and whether they name any place. |
@@ -189,15 +189,17 @@ rulings call the relation space the sweep and the nexus the corner, and write a,
 the same things (R1720, R1722, R1724).
 
 *The exchange.* Swapping a and b turns home into the horizon and the horizon into home, and leaves the nexus where it
-is. Written as the share s = b/a, which runs from 0 at home without end toward the horizon, the exchange is s ↔ 1/s,
-and of all the shares only the nexus, s = 1, is its own inverse. (Joined into a ring, the relation space has a second
+is. Written as the **ratio** s = b/a, which runs from 0 at home without end toward the horizon, the exchange is s ↔ 1/s,
+and of all the ratios only the nexus, s = 1, is its own inverse. (Joined into a ring, the relation space has a second
 place the exchange leaves where it is, the join, where all b meets all a; one of the two is empty there; §5, R1735.)
-Because the exchange is a symmetry of the definition, neither end is preferred: nothing in the relation space says
-which end is home. The orientation does, the direction a read faces (R1744).
+Because the exchange is a symmetry of the definition, neither end is preferred: nothing in the relation space says which
+end is home. The orientation does, the direction a read faces (R1744). (In this part a *ratio* is b/a, and a *share* is
+a part of a whole, from 0 to 1: b/(a + b), or a part of the weight. Earlier rulings, the plans, the pages and Parts II
+and III say "share" for the ratio as well; R1820.)
 
 *No circle.* The relation space cannot be put on a circle: a circle requires two apexes (R1731). The exchange leaves
-unmoved exactly the shares with s² = 1, s = 1 and s = −1; with a and b never negative only a = b is here, the one
-nexus. A closed loop of shares runs past the horizon into the negative ones and meets a = −b, a second place the
+unmoved exactly the ratios with s² = 1, s = 1 and s = −1; with a and b never negative only a = b is here, the one
+nexus. A closed loop of ratios runs past the horizon into the negative ones and meets a = −b, a second place the
 exchange fixes (classically, an involution of the projective line with a fixed point has two). A circle drawn on the
 relation space as a diameter meets a = b again on its way back past all b, and its round counts the relation space
 twice.
@@ -288,12 +290,12 @@ the three can stand, given at once (R1721). In its own frame it is the triangle,
   a + b + c = 1,
 
 as two are the chord. A place with more of a is a place with less of b and c together; nothing is added or taken away.
-A place in it takes two shares to say: of the three pairs' shares one is the product of the other two, (b/a)(c/b) =
+A place in it takes two ratios to say: of the three pairs' ratios one is the product of the other two, (b/a)(c/b) =
 c/a. Each two of the three are a pair with its own nexus, the lines a = b, b = c and a = c, which meet at a = b = c.
 The even measure is the two-dimensional Cauchy, on the triangle db dc/(a² + b² + c²)^(3/2): each pair's nexus halves
 it, and the near field, where a is the greatest, is a third (R220, R221). One against the other two is not a pair of
 that kind: no place is both its nexus and its median (a greater than b + c holds 0.21635 of the weight). The
-composition of shares (§2) and the handover, the step that lays the half a write keeps over the whole again (§5),
+composition of ratios (§2) and the handover, the step that lays the half a write keeps over the whole again (§5),
 leave the stage, the read's weight (§2), as it was only when there are two members, so the cycle is still a pair's
 (§5). With n other parties the same, once per party, the near field 1/(n + 1) (R225). Drawn as directions they are the
 same three (§10). How many members a relation space has, and so its freedoms, its weight and its total, belongs to the
@@ -348,13 +350,13 @@ length the thumb stays free, and no direction sees it.
 is, so a pair's closing does not say what its thumb is. Three pairs' closing does say something. Give a and b, b and c,
 c and a a thumb each and go round from a to b to c to a: a comes back as the product of the three thumbs, and unless
 that is 1 it comes back different every time and the turns never close. So two of the thumbs fix the third, which is
-§1's rule for shares said of thumbs; and if the three are one thumb, t³ = 1 and so t = 1, and the three pairs' nexuses
+§1's rule for ratios said of thumbs; and if the three are one thumb, t³ = 1 and so t = 1, and the three pairs' nexuses
 meet at a = b = c. Thumbs of 1.01 each do not close. Closing alone does not make it 1, since 2, 3 and 1/6 close too, the
 same relation space with each member told in a unit of its own; that none has a unit is the relation's, as above. Which
 thumbs give exact points, and why thumb 1 gives four, is in §6a (R1787). Checked in fractions (`plans/closing-thumb.md`,
 `runs/closing-thumb/check.py`).
 
-**The weight.** A read weights the ways a and b can stand by one law. In the share s = b/a it is
+**The weight.** A read weights the ways a and b can stand by one law. In the ratio s = b/a it is
 
   1/(1 + s²) per unit of s,
 
@@ -375,10 +377,10 @@ stuff a and b are, and the nexus is found by every read (R1580). "Median" with n
 of what arrives falls on each side, the play's, which need not be the nexus (R1718).
 
 The nexus is not the place of greatest density (R1752). That a and b are equal is known with no density laid and with no
-idea of what the paint is. Where the density is greatest depends on the chart: at home per unit of the share, at the
+idea of what the paint is. Where the density is greatest depends on the chart: at home per unit of the ratio, at the
 nexus per unit of the chord, nowhere in the angle's chart, where it is flat.
 
-**There is no mean.** The density falls off as 1/s² toward the horizon, too slowly for the share to have an average:
+**There is no mean.** The density falls off as 1/s² toward the horizon, too slowly for the ratio to have an average:
 the integral of s against the density grows without bound. A mean needs a finite first moment, and the Cauchy has none
 (Poisson 1824). The median is the read's statistic; the mean, where one is wanted, is carried, and needs a total (§6).
 The sample median estimates the Cauchy's centre with asymptotic efficiency 8/π² (classical).
@@ -391,7 +393,7 @@ is a proper integral: both ends are reached, a = 0 is an ordinary end of the cho
 value is the one number that does not depend on the chart, 1.5707963…, which the angle's chart names π/2. Writing the
 decimals does not remove π: evaluating the total is a completion, by a limit or a transcendental call, and that is where
 π enters a relation space, and the only place (R1633, R1639). The read's own operations, the density, its ratios, the
-nexus and the composition of shares (§5), stay rational. The total has two routes and one number: integrated on the
+nexus and the composition of ratios (§5), stay rational. The total has two routes and one number: integrated on the
 chord, each point a fraction, float64 rounding is reached at 20 Gauss–Legendre points (12 when split at the nexus),
 exact Simpson error falling as m⁻⁶; by the round trip through a hemisphere's arc it is still 0.014 off at 40 points,
 about 1/n (SWD run 1). The result does not change, only the route. Whole, a relation space totals this one number,
@@ -400,7 +402,7 @@ whatever the two things are and whatever it points at (R1728).
 **Charts.** The same weight in other coordinates: per unit of s it is 1/(1 + s²), steepest descent at s = 1/√3; per
 unit of ln s it is flat at the nexus; in log-odds it is the hyperbolic secant, Jeffreys's prior, 1/√(x(1 − x)) on a
 share x, at twice the scale (R1643); in the angle's chart, which the dual vantage uses, it is flat, and every
-coordinate is then an inverse-trigonometric function of the share, every nonzero rational share's coordinate
+coordinate is then an inverse-trigonometric function of the ratio, every nonzero fraction's coordinate
 transcendental (Lindemann–Weierstrass; home the one exception), a rational multiple of π only at s = 0 and s = 1
 (Niven). The rational charts pay π once, at a declared total; the angle's chart pays a transcendental in the coordinate
 at every point but home (R1619). Geometry's charts are Part II's.
@@ -439,31 +441,32 @@ Each moves the premise; none removes it. What is the relation space's own, needi
 the nexus and the exchange (§1); the weight is laid on them.
 
 **Where the weight comes from.** The premise can be stated in a and b with no angle, as two (R1686). *Relations compose
-by recombining their two parts*: a′ = pa + qb, b′ = ra + ub, which moves the share by a fractional-linear map. A way of
+by recombining their two parts*: a′ = pa + qb, b′ = ra + ub, which moves the ratio by a fractional-linear map. A way of
 composing that can be repeated and run backwards is one of three kinds (classical: the one-parameter subgroups of PSL(2,
 ℝ)): adding, s ↦ s + t, which leaves unchanged the weight even in s; scaling, s ↦ ts, whose weight is 1/s; and relating,
 s ⊕ t = (s + t)/(1 − st), whose weight is 1/(1 + s²). *The composition reaches every way of standing, the ends
-included*, and leaves no share where it was, negative ones counted: only relating does. Adding never moves the horizon
+included*, and leaves no ratio where it was, negative ones counted: only relating does. Adding never moves the horizon
 and scaling never moves either end; relating carries home to t and the horizon to −1/t, and s ⊕ ∞ = −1/s is the exchange
-with the share's sign turned. So the density is the weight of relations composed. It comes with no constant, and its one
-free number is a scale, where the nexus sits: the thumb, which nothing in the two premises sets. Facings set it at 1,
-and amounts move it ("Its thumb is 1", above; §5a). The handover of §5 is a relation composed with itself, s ⊕ s. The
-angle, the circle and π are a drawing of this composition at B = A (§6). The three kinds and their weights are
-classical; the derivation in a and b, begun from the thumb, is the series' (`plans/cauchy-own-terms.md`).
+with the ratio's sign turned. So the density is the weight of relations composed. It comes with no constant, and its one
+free number is a scale, where the nexus sits: the thumb, which nothing in the two premises sets. It is 1 because neither
+a nor b is preferred, and amounts move it ("Its thumb is 1", above; §5a). The handover of §5 is a relation composed with
+itself, s ⊕ s. The angle, the circle and π are a drawing of this composition at B = A (§6). The three kinds and their
+weights are classical; the derivation in a and b, begun from the thumb, is the series' (`plans/cauchy-own-terms.md`).
 
-**What a negative share is.** Relating two shares can go past the horizon. With 2 and 1 the pairs compose to (1, 2)(1,
-1) = (−1, 3), a share of −3, though a and b are never negative (§1). The −3 is not a way a and b can stand. It says that
+**What a negative ratio is.** Relating two ratios can go past the horizon. With 2 and 1 the pairs compose to (1, 2)(1,
+1) = (−1, 3), a ratio of −3, though a and b are never negative (§1). The −3 is not a way a and b can stand. It says that
 the turn went past all b, and by how much. On the ring, where past the horizon is home again (§5), the place is read
-back by taking one quarter turn off: (−1, 3) becomes (3, 1), the share 1/3. The rule is t ↦ −1/t. So 2 ⊕ 1 is the place
-1/3 and one crossing of the join, and the crossing happens exactly when the two shares multiply to 1 or more. The
-density is the same after reading back, and it makes no difference whether shares are read back at each step or at the
-end (exact on 7,056 pairs of shares; `runs/linear-premise/negative.py`).
+back by taking one quarter turn off: (−1, 3) becomes (3, 1), the ratio 1/3. The rule is t ↦ −1/t. So 2 ⊕ 1 is the place
+1/3 and one crossing of the join, and the crossing happens exactly when the two ratios multiply to 1 or more. The
+density is the same after reading back, and it makes no difference whether ratios are read back at each step or at the
+end (exact on 7,056 pairs of ratios; `runs/linear-premise/negative.py`).
 
-The sign is used in one other way. Where slots are laid on both sides of home (§5), a negative share is a place on the
-other side and is not read back. Each passage says which it means; the next keeps the sign as composing gives it, and
-then reads it back.
+The sign is used in two other ways. Where slots are laid on both sides of home (§5), a negative ratio is a place on the
+other side and is not read back. And in §6a the sign is the relation's, (a, b) against (−a, −b): both have one ratio, so
+no ratio shows it, and it is the record's (R1798). Each passage says which it means; the next keeps the sign as
+composing gives it, and then reads it back.
 
-**What the composition leaves: a pair.** Hold a share as the pair (a, b); composing is (a, b)(c, d) = (ac − bd, ad +
+**What the composition leaves: a pair.** Hold a ratio as the pair (a, b); composing is (a, b)(c, d) = (ac − bd, ad +
 bc), with no division, so the ends compose like any other way of standing. Then the horizon composed with itself is
 home: (0, 1)(0, 1) = (−1, 0), ∞ ⊕ ∞ = 0. So a relation composed with itself cannot tell s from s ⊕ ∞: both land on s ⊕
 s. No third does, since s ⊕ s = t ⊕ t only when s ⊖ t is home or the horizon. What the handover cannot tell apart is a
@@ -475,20 +478,20 @@ Read back on the ring, where the two ends are one place, the two are s and s ⊕
 on 4/3. It is the same pair and the same bit, which side of the nexus. With the which kept, nothing is lost: s ↦
 (which, s ⊕ s) is one to one. No weight, total or π is used in any of this.
 
-Adding and scaling leave nothing: 2s and, on shares, s² are one to one, and neither has a far end that composes with
+Adding and scaling leave nothing: 2s and, on ratios, s² are one to one, and neither has a far end that composes with
 itself to home. For a composition that can be repeated and run backwards these are one fact said four ways (classical:
 such a composition is a line or a circle): it reaches both ends; its weight's integral is proper; some way of standing
 other than home, composed with itself, is home; composed with itself it is two to one. So a pair is left exactly where
 the weight's total is proper, and the two premises that give the density give the pair.
 
-The weight says what becomes of the pair. Under the density f, with T the handover, each of the two shares that land on
+The weight says what becomes of the pair. Under the density f, with T the handover, each of the two ratios that land on
 T(s) carries exactly half of what stands there, f(s)/|T′(s)| = f(T(s))/2, a rational identity: the stage is the same
 after, and which of the two is fair and independent of what remains (§5, §15). Under another weight the exchange keeps,
 the first which is fair and the stage is changed; under one it does not keep, the which leans. So the stage carries no
 mark of which and cannot give it back: it is kept apart from the stage or it is gone, and kept, it is the slot a cycle
 keeps (§4). Which of the two is kept, and that anything keeps it, are not the composition's. The weight forces no write;
 the composition whose weight it is leaves the pair a write keeps one of. The identities were checked in exact fractions
-on 1,960 shares held as pairs (`plans/far-end-twice.md`). Each fact is classical: the circle's members of finite order,
+on 1,960 ratios held as pairs (`plans/far-end-twice.md`). Each fact is classical: the circle's members of finite order,
 the squaring map's degree, the doubling's fair digits, had under one law only (Parry 1964). The statement in a and b,
 the bit's two values as the relation space's two ends, from the density's own premises, is the series', and was not
 searched for.
@@ -502,10 +505,10 @@ recombination of two parts; it has roots in it. A fraction composed with itself 
 edge of two equal slots, is √(√2 − 1), of degree 4, where relating's is the fraction 1.
 
 What the first premise gives is what a count can name: fractions that compose to fractions, the nexus at a fraction,
-the K = 2 read exact (§3) and the prime shares (§6a). A law that is a ratio of polynomials is (s + t + αst)/(1 + βst),
+the K = 2 read exact (§3) and the prime ratios (§6a). A law that is a ratio of polynomials is (s + t + αst)/(1 + βst),
 a recombination of the two parts, and it is adding, scaling or relating as α² + 4β is zero, above zero or below it;
-only when it is below is there no share that composing leaves where it was. Negative shares have to be counted here.
-With α = 2 and β = −1, b gains what a loses: that law reaches both ends and leaves only the share −1 where it was,
+only when it is below is there no ratio that composing leaves where it was. Negative ratios have to be counted here.
+With α = 2 and β = −1, b gains what a loses: that law reaches both ends and leaves only the ratio −1 where it was,
 which is no way a and b can stand. What rules it out among a and b themselves is that its density has no peak (§3,
 "The read by itself").
 
@@ -526,10 +529,10 @@ geometry); and with the members alike and a quarter turn apart (§5) the pair's 
 
 Asked of the three members' homes alone, the second condition leaves a number open. Reads from three homes must meet in
 the same places, and that rules out the lemniscate and Bayes–Laplace (they miss by up to 0.111 and 0.139) but holds for
-every power s^k of a share. One home off the members, the nexus for instance, leaves k = 1. The powers are names for
+every power s^k of a ratio. One home off the members, the nexus for instance, leaves k = 1. The powers are names for
 one stage and not rival weights: the places, the turns, the weight on the places and the K slots are the same under
-each, and the Cauchy in s is Jeffreys's weight in s². What differs is what adding shares does. At k = 1 two places
-added lie on the read between them. At k = ½ shares add as lots pooled, and the pooled lot lies off that read; a and b
+each, and the Cauchy in s is Jeffreys's weight in s². What differs is what adding ratios does. At k = 1 two places
+added lie on the read between them. At k = ½ ratios add as lots pooled, and the pooled lot lies off that read; a and b
 are not two lots of the same stuff (§1).
 
 *And so for a pair* (R1742). A pair is the same pair whether or not a third member stands beside it: what composes b/a
@@ -548,9 +551,9 @@ plainly. The argument that gives the linear rule needs a third to be possible, t
 something said of a read leans on what only a record can count, and a pair with no third possible does not get the rule
 this way.
 
-*What a third gives a pair to do.* With three members shares are added and multiplied by reads crossing, nothing added
-by hand and no crossing outside the relation space (checked on 500 pairs of fractions); the nexus's share added to
-itself gives 1, 2, 3, 4, 5. Two members have nothing to cross, so a pair alone takes its shares' names from outside.
+*What a third gives a pair to do.* With three members ratios are added and multiplied by reads crossing, nothing added
+by hand and no crossing outside the relation space (checked on 500 pairs of fractions); the nexus's ratio added to
+itself gives 1, 2, 3, 4, 5. Two members have nothing to cross, so a pair alone takes its ratios' names from outside.
 Classically this is von Staudt's algebra of throws (1857), and the pattern is Desargues's theorem's: a plane need not
 have it, and a plane that lies in a space does.
 
@@ -565,7 +568,7 @@ last place changes nothing but the names. Where a third is possible one premise 
 being said of every place and not of the two names alone: *any place can be home and any place across, every read like
 every other with its K places*, and *what lies across from a home is itself a relation space* (§5, "The pair"; R1739).
 The first half leaves three kinds of stage, bent evenly like a ball, flat, or like a saddle (classical: Helmholtz
-1868, Lie 1890). On each, reads crossing name the shares, and every read is every mixture of its ends. Three members
+1868, Lie 1890). On each, reads crossing name the ratios, and every read is every mixture of its ends. Three members
 alike, a reach ℓ apart, then have the law 1/(1 + αs + s²), α being 2 cos ℓ on the ball, 2 on the flat (two buckets)
 and 2 cosh ℓ on the saddle. The second half picks one of them. What lies across from a home, at one reach every way
 round, turns aside from straight by cot r, 1/r or coth r, and so is a read only on the ball at a quarter turn. There α
@@ -624,10 +627,10 @@ freedom, a share from 0 to 1, the quarter turn, π/2 in the share's angle. A sec
 chord, still one share. A third adds one, the triangle (§1). With n members the relation space is every way n shares
 stand that total 1, n − 1 freedoms (classically the simplex).
 
-*The weight and the total.* The weight on that relation space is 1/|x|ⁿ per unit, |x| the length of the shares taken as
-a vector: 1 where one member is full and the rest empty, greatest at the nexus where all are equal, 2 for two and 3√3
-for three. Its total is the all-positive share of the sphere of n directions, 2π^(n/2)/Γ(n/2)/2ⁿ: π/2 for two, π/2
-again for three (an octant, 4π/8), π²/8 for four, π²/12 for five.
+*The weight and the total.* The weight on that relation space is 1/|x|ⁿ per unit, |x| the root of the sum of their
+squares: 1 where one member is full and the rest empty, greatest at the nexus where all are equal, 2 for two and 3√3 for
+three. Its total is the all-positive share of the sphere of n directions, 2π^(n/2)/Γ(n/2)/2ⁿ: π/2 for two, π/2 again for
+three (an octant, 4π/8), π²/8 for four, π²/12 for five.
 
 *Counted by facings.* At π/2 each, one is π/2, two π, four 2π, eight 4π, the sphere held whole, and the count stops
 there because the next orthant is π²/8.
@@ -640,8 +643,8 @@ eight; four are the sphere one dimension up, sixteen. These are the round shapes
 there: on the face c = 0 of the triangle the weight is 1/(a² + b²)^(3/2), not the chord's 1/(a² + b²) (MEM run 1).
 
 *Packaging is a way of writing* (R1762, R1763). Take four members as a with b and c with d, and there are three
-relations of two: a to b, c to d, and the one package to the other. Nothing is lost: from the three shares every member
-comes back, and the outer share is the same whatever the inner ones are. A package need not point anywhere to be a
+relations of two: a to b, c to d, and the one package to the other. Nothing is lost: from the three ratios every member
+comes back, and the outer ratio is the same whatever the inner ones are. A package need not point anywhere to be a
 member. It has only to be full or empty relative to the other, which is all a member is. So n members, packaged down to
 pairs, always make n − 1 relations of two, one for the circle and two for the sphere, and every relation space is one
 kind of thing, a relation of two, nested. Which packaging was written no record tells: it names the directions and moves
@@ -649,7 +652,7 @@ nothing, so it is kept in the record's key (R1784, R1807). Relation space makes 
 preferred, and b and c are still members inside a package, so *the members inside always count*: a against the package
 of b and c has its middle at 1.73, each of the three is the greatest a third of the time, and joined whole they are the
 round sphere however they were packaged. Whole against whole narrows about the nexus as the packages grow, half of all
-shares from 0.58 to 1.73 for two against two and from 0.92 to 1.09 for sixty-four against sixty-four; large things told
+ratios from 0.58 to 1.73 for two against two and from 0.92 to 1.09 for sixty-four against sixty-four; large things told
 so look settled against each other, which is averaging. So packaging adds; reads taken one inside another multiply, and
 there the primes split them (§6a, R1795).
 
@@ -711,7 +714,7 @@ never read; and what K slots hold, and what they are calibrated against. It ends
 density over it, at once (R1540, R1584). It is one act, discrete, with no duration; what is continuous is the map it
 holds, never the act (R1620). It is synchronous: whatever arrives lands in every slot of the layout in one frame, not
 in a sequence or a lookup (R1541). It is the density map itself, never a value or a point in the relation space: the
-arctangent, which turns a share into an angle, conflates the two (R1540). The relation space is not walked, run,
+arctangent, which turns a ratio into an angle, conflates the two (R1540). The relation space is not walked, run,
 covered or indexed; nothing in a read goes some way toward the horizon (R1584, R1546).
 
 **The relation space is the unit.** It is given whole and is indivisible: no part of it is that relation space, for a
@@ -785,7 +788,7 @@ symbols and in fractions; the pieces are classical, and that the peak picks the 
 **Nothing picks a point.** A thing faces, and the single vantage inherently forces a selected point (R1701, R1703):
 one vantage holds one hemisphere, no size and a finite capacity, and the forcing is the vantage's, never a thing's.
 The direction faced is the orientation, and it sets which end is home, all a, and which the horizon, all b (R1744). In
-shares the read needs nothing more: the nexus, s = 1, and the density carry no scale and no point; the weight stays a
+ratios the read needs nothing more: the nexus, s = 1, and the density carry no scale and no point; the weight stays a
 premise (§2). The single vantage forces *that* a point is selected: K slots must have edges, the first of them, at K =
 2, the nexus, and they cannot leave a continuous paint unheld, so a slot is kept each act, and a capacity is never
 done with it, moved or still. Which slot is kept is the play's: the write's tip comes from outside (R1669).
@@ -825,7 +828,7 @@ log₂ K reads, a bit each (§4). One read never writes a word.
 unknowable to one. The slots, their edges and their reach follow from K alone, and a read costs the same whatever N
 (R1658, R1675). So K is not based on N: it is simply the capacity to read, not a part of N and not sized by it, the
 same K over a paint of any size (R1730). Nor does pointing need N. The relation space is always the same and is not N;
-N is what it points at (R1728). Neither relation is sized, the proportion b/a is the same when both are scaled
+N is what it points at (R1728). Neither relation is sized, the ratio b/a is the same when both are scaled
 alike, and a proportion points into N whatever N is, as a quantile does. N enters only where a proportion is turned
 into a count, and that step is never the read's (R1729): N is counted, as the record of many writes, or declared, B =
 A, the dual vantage's (§4, §6). This is the **cull**: the Cauchy holds K, not N (R1575). **Checked**: a ring of 23
@@ -844,7 +847,7 @@ exchange), the read holds the far field at once in ratios, and heavy tails make 
 logarithm, the count per unit falling as 1/s (R1608), a law of its own, kept apart from the holographic bound's area
 law and ordinary matter's volume.
 
-**Where the slots fall.** The edges lie where the weight's share reaches j/K. Their positions in shares are written, by
+**Where the slots fall.** The edges lie where the weight's share reaches j/K. Their positions in ratios are written, by
 the dual vantage, s_j = tan(jπ/2K), and only home and the nexus are rational (Niven; CBU run 6). Scaled by the thumb
 they run from about π/(2K) to 2K/π thumbs, centred on the nexus on a logarithmic scale (R1629): the reach spans a
 factor (2K/π)², and the step at the nexus is about π/K. At K = 256 the edges run from about thumb/163 to 163 × thumb.
@@ -854,7 +857,7 @@ result. **Measured** (BIT run 1, on LIGO's strain and KiDS's galaxy shapes, K = 
 from K alone, came within 3·10⁻⁵ to 2.6·10⁻⁴ bits of log₂ K; the chord's equal steps, rational and π-free, fell short
 by up to 0.03 bits (exact limit 0.0310378, which is (4G/π − ln π)/ln 2 with G Catalan's constant; EUC); and the
 doublings about one bit lost a doubling of K past 16 (R1644). When data are counted in slots, exact ties at an edge a
-symmetry fixes must be allowed for: 553 KiDS float32 shares sit exactly on the nexus, and numpy's tan(π/4) is one unit
+symmetry fixes must be allowed for: 553 KiDS float32 ratios sit exactly on the nexus, and numpy's tan(π/4) is one unit
 in the last place below 1, where the π-free nexus is exact.
 
 **What K slots hold of the whole.** A read of K equal-weight slots holds the share sinc²(π/2K) of what the whole
@@ -867,12 +870,12 @@ depends on its window (`plans/information-theory.md` Part D).
 
 **A fine read misses least at the Cauchy.** Lay K places of equal weight on any law, and let J be the share missed of
 what the whole holds about where the nexus sits, as above. As K grows, K²J tends to (1/12)∫h″²/∫h′², where h(x) is the
-density per unit of ln s at the place with a share x of the weight below it, 0 at both ends. In sines, h = Σ cₙ sin
-nπx, that is (π²/12)Σn⁴cₙ²/Σn²cₙ². So it is never below π²/12, and is π²/12 only for h = c sin πx, which is s =
-t·tan(πx/2)^k: the Cauchy, up to a thumb t, 1 where neither is preferred, and the power k that §2 also leaves over.
-Two buckets have 1 in place of 0.822. This asks nothing of mixture or of a ring. It holds for a fine read and not for
-few places, where a law with its corners at the edges can lose nothing. It is a property of the stage, not a reason
-for it, since nothing in geometry tests how much is missed or brings the least about (R1810, R1818). The inequality is
+density per unit of ln s at the place with a share x of the weight below it, 0 at both ends. In sines, h = Σ cₙ sin nπx,
+that is (π²/12)Σn⁴cₙ²/Σn²cₙ². So it is never below π²/12, and is π²/12 only for h = c sin πx, which is s =
+t·tan(πx/2)^k: the Cauchy, up to a thumb t, 1 where neither is preferred, and the power k that §2 also leaves over. Two
+buckets have 1 in place of 0.822. This asks nothing of mixture or of a ring. It holds for a fine read and not for few
+places, where a law with its corners at the edges can lose nothing. It is a property of the stage, not a reason for it,
+since nothing in relation space tests how much is missed or brings the least about (R1810, R1818). The inequality is
 classical; that it singles out this law was not found in three searches, so it is new as a small result on that thin
 search (R1806; `plans/between-laws.md`). It gives no number (R1698).
 
@@ -897,9 +900,9 @@ classical theorem, and each has had a first working, in exact fractions or to 30
   The shortfalls from log₂ K measured above are D_K for those paints; a test that asks whether a stream falls as the
   Cauchy measures D, the play's lean, and never the stage.
 
-- **Recalibrating is a Möbius map.** A calibration is a pivot m and a thumb c, and the share against it is w = (x −
+- **Recalibrating is a Möbius map.** A calibration is a pivot m and a thumb c, and the ratio against it is w = (x −
   m)/c. Recombine the two parts by any real Möbius map g that keeps the order: the pivot and the thumb go to g(m + ic)
-  (McCullagh 1992), the density's form c dx/((x − m)² + c²) is unchanged, and the new share is the old with one
+  (McCullagh 1992), the density's form c dx/((x − m)² + c²) is unchanged, and the new ratio is the old with one
   relation composed, w′ = w ⊕ τ, τ the same for every x.
 
   So two calibrations differ by three numbers and no more: a pivot moved, a thumb changed, the slots slid. These are
@@ -912,7 +915,7 @@ classical theorem, and each has had a first working, in exact fractions or to 30
   leaves the same slot, and a change registers only when an edge is crossed.
 
   Under the handover it is otherwise: a paint that has not moved leaves another bit at every pass, the next digit of
-  its address, and the digits do not end. Of 294 rational shares none came to home, the nexus or the horizon in 11
+  its address, and the digits do not end. Of 294 fractions none came to home, the nexus or the horizon in 11
   passes, and each one's bits were the binary digits of its weight fraction (classical: Niven; the doubling map); the
   exact remainder is a fraction twice as long at each pass. So the cycle's writes do not need the paint to move.
 
@@ -969,15 +972,15 @@ read–write (R1128). What making a write does is below (R1748); what does the k
 party can be named, and what rests on it stands provisionally (R1713).
 
 **What the reads do not hold** is of two kinds (`plans/what-is-a-write.md`). One is *which one of K*. The handover
-lands s and s ⊕ 1 on one share (§5), so the next read holds that share and not which of the two it came from. The
-other is *the size*. A share is the same for two amounts, A and B, and for every multiple of the two together, so a
-read holds the share and no size.
+lands s and s ⊕ 1 on one ratio (§5), so the next read holds that ratio and not which of the two it came from. The
+other is *the size*. A ratio is the same for two amounts, A and B, and for every multiple of the two together, so a
+read holds the ratio and no size.
 
-The first has to jump. Go once round the ring of shares handed on, and the share before has gone one K-th of the way
+The first has to jump. Go once round the ring of ratios handed on, and the ratio before has gone one K-th of the way
 round; so no rule names the slot without a break, and the breaks always come to one slot in all. Open the ring and
 there are K unbroken rules; join it and there is none, so it is the join that does this, with no total and no weight.
 The size need not jump: the sum A + B names it, unbroken from home to the horizon. It jumps once it is counted in a
-unit, the count the times round and the share left over the next read. So a slot is discrete by itself, and a stone's
+unit, the count the times round and the ratio left over the next read. So a slot is discrete by itself, and a stone's
 size is not made of steps until someone counts it. The mathematics is classical (coverings of a ring; a quotient and a
 choice of representative; the unit as such a choice); the one wording for both was not found, on a thin search.
 
@@ -1044,7 +1047,7 @@ one of two answers comes to be left when a photon is read is not one of them, an
 read: each act writes its quotient and hands its remainder on, and in pairing off the remainder is the next ring, so
 Euclid's taking away in turn has the cycle's form in whole numbers. A record ends only at a landing: counted things
 paired against each other always land, with same or different alone and no number, and a continuous paint almost never
-does. A record is relative to a ring: the same share gives different records on different rings, and only the first
+does. A record is relative to a ring: the same ratio gives different records on different rings, and only the first
 bit, which of two is more, is the same on all. And times round are not the whole record: the order they came in, and
 in the sieve the pointer left at each, are kept too.
 
@@ -1074,8 +1077,8 @@ number, 2 or more (§6a), and all the stage says of K runs one way as K grows: e
 log₂ K, the share of the whole held sinc²(π/2K) (§3, "What K slots hold of the whole"), rising at every K. Nor does
 the paint pick one: the bits it leaves in the kept slot never fall from K to a multiple of K (five paints, from the
 stage's own to a lognormal far from the nexus, K to 128); between K and K + 1, whose slots do not nest, they can dip.
-The primes price K, and the price is not the read's. Naming the edges as shares costs φ(K), free only at 2 (§6a).
-Telling which slot a share is in costs no root at any K: the slot is the crossings in K steps (§5, "What crosses the
+The primes price K, and the price is not the read's. Naming the edges as ratios costs φ(K), free only at 2 (§6a).
+Telling which slot a ratio is in costs no root at any K: the slot is the crossings in K steps (§5, "What crosses the
 join"): relate the relation with itself K times and read the quarter turns passed off the signs of its two parts, as
 the handover's signs tell it at K = 2ⁿ; the whole numbers only grow longer, to 195 digits at K = 120 for parts up to
 30 (65,985 slots, K = 2 to 120, none unlike the angle's). So which K is the thing's, told only where two routes agree
@@ -1084,10 +1087,10 @@ Thomas 2006); the reading is the series' (`runs/which-k/check.py`).
 
 **Where physics steps in** (R1801). K is where the relation space, continuous, meets a count, discrete, and it is that
 at every K. Relation space has no size and calculates nothing, so it says nothing of whether K is small or large: the
-same geometry is free at every K (R1669), and the stage's quantities running one way as K grows describe the Ks side
-by side, never a lean toward large ones. Where K falls for a thing is where physics steps in: how many parts it has,
-how it aggregates. That most things have a large K, so that what is seen reads as continuous, is the world's if it is
-so, never the stage's; a thing of few parts, two outcomes and no more, has a small one.
+same structure is free at every K (R1669), and the stage's quantities running one way as K grows describe the Ks side by
+side, never a lean toward large ones. Where K falls for a thing is where physics steps in: how many parts it has, how it
+aggregates. That most things have a large K, so that what is seen reads as continuous, is the world's if it is so, never
+the stage's; a thing of few parts, two outcomes and no more, has a small one.
 
 **K is the connection to physics.** Because K is unitless and named by both sides, it is what can be measured across
 them: only when routes sharing no premise agree on one thing's K, from its parts (about √(πen/2) for n independent
@@ -1095,7 +1098,7 @@ ones), its nexus step (π/K) or its reach ((2K/π)²), step and reach tied (rang
 disagreement shows where the stage stops. What they measure is the K set for that thing, not a fixed property, and
 what sets it, parts or mass, stays open (R1659).
 
-**What K's routes give** (R1802). No number of the series' own. Geometry names no K (above, R1801), so each route
+**What K's routes give** (R1802). No number of the series' own. Relation space names no K (above, R1801), so each route
 takes it from physics, and where two routes agree on a thing the law tying them is physics' own. K from a bin's
 photons was √(πen/2) to under 1%, the counting limit (KMS). A Fabry–Pérot cavity's transmission is exactly the stage's
 density with its finesse as K, the Airy function, and in a wedge cavity the two routes parted on the apparatus (FPK).
@@ -1166,24 +1169,25 @@ next read 0.3 more often, K grows as √(n − 1) (exponents 0.52 to 0.54 over t
 counting by parts (R1659); the level is the comparer's criterion, the √n is not. The pieces are classical (the
 variance of a mix with unit weights; a 1/n share found against quantization noise); the assembly is not searched.
 
-**Whether K is too small is physics' to say** (R1810). Geometry makes no test (Tom: "geometry can't do any tests or
-logic itself."). The stage is continuous and the K slots are discrete, and nothing in geometry holds one against the
-other. It fixes how much a read of K slots misses, J, the same for everything read at that K; it cannot say that J is
-too much, or enough. Saying so takes a test, whether a write holds or an aggregate does, and a test is something that
-happens in the world. So the K at which a thing holds is that thing's. It is expected, and not shown, that it differs
-widely from one physical system to another (Tom: "it probably very different for different physical systems. each one
-finds that point itself, probably."), that some systems find their own K and others are handed it, and that the point
-may be a band that depends on the past. In the series' own models K is found, from the count of its own writes, and goes
-as one over the streams' jitter in one (§5a) and about as one over the root of their drift in another
-(`plans/owj-plan.md`), so with the test and the disturbance changed the law K follows changes too. Built bit by bit
-against a moving stream the K the cycle holds goes the same way (`runs/mby/mby.py`); on a measured one, the wind's
-direction at Jena, it is set by the stream's own times to leave a slot, written over its spells (`runs/mbm/mbm.py`,
-`mbm3.py`): the cycle's K on the wind, not the wind's. Of five physical systems looked at, two find their own count of
-places, a turning ring of fluid and a crystal's faces, and by different laws (`plans/own-k.md`). A sheet of small
-magnets is told by heat how fine a K it can hold, one over the spread as in the first model, but is handed its K by the
-crystal; a magnetic grain is handed its own; and a flow trapped round a ring keeps the times round and not a K. The
-point is a band in the ring of fluid: up to five counts of waves are steady at one setting, and which one it has depends
-on how it got there (von Larcher and Egbers 2005). All of it is known physics read in these terms.
+**Whether K is too small is physics' to say** (R1810). Relation space makes no test (Tom: "geometry can't do any tests
+or logic itself.", geometry there being relation space's own and not Part II's). The stage is continuous and the K slots
+are discrete, and nothing in relation space holds one against the other. It fixes how much a read of K slots misses, J,
+the same for everything read at that K; it cannot say that J is too much, or enough. Saying so takes a test, whether a
+write holds or an aggregate does, and a test is something that happens in the world. So the K at which a thing holds is
+that thing's. It is expected, and not shown, that it differs widely from one physical system to another (Tom: "it
+probably very different for different physical systems. each one finds that point itself, probably."), that some systems
+find their own K and others are handed it, and that the point may be a band that depends on the past. In the series' own
+models K is found, from the count of its own writes, and goes as one over the streams' jitter in one (§5a) and about as
+one over the root of their drift in another (`plans/owj-plan.md`), so with the test and the disturbance changed the law
+K follows changes too. Built bit by bit against a moving stream the K the cycle holds goes the same way
+(`runs/mby/mby.py`); on a measured one, the wind's direction at Jena, it is set by the stream's own times to leave a
+slot, written over its spells (`runs/mbm/mbm.py`, `mbm3.py`): the cycle's K on the wind, not the wind's. Of five
+physical systems looked at, two find their own count of places, a turning ring of fluid and a crystal's faces, and by
+different laws (`plans/own-k.md`). A sheet of small magnets is told by heat how fine a K it can hold, one over the
+spread as in the first model, but is handed its K by the crystal; a magnetic grain is handed its own; and a flow trapped
+round a ring keeps the times round and not a K. The point is a band in the ring of fluid: up to five counts of waves are
+steady at one setting, and which one it has depends on how it got there (von Larcher and Egbers 2005). All of it is
+known physics read in these terms.
 
 *What makes a K found and not handed* (R1811). The two differ in what K is. A handed K is a whole number already in
 the law, as a crystal favours six directions: change the heat or the size and it stays six, held or washed out. A
@@ -1209,19 +1213,18 @@ drawn too: the waves round the axis of a flow between two spheres, 3 or 4, which
 up slowly, its past when quicker, and, it seems, chance when quicker still (Zhilenko and others 2018). So one thing's
 count can be told in more than one way (`plans/kinds-of-count.md`).
 
-*The coarse end can be J's.* A thing of m parts holds as a whole only if its parts are read finely enough (above, "J
-in an aggregate"), so J presses the parts' K from below while the jitter presses it from above. How large J is, is
-geometry's; that the whole then fails is the world's (R1810). On parts made for it, with s the jitter in turns of the
-ring and the whole read in Kw slots, the two failures are equally common at K = √(A Kw/1.128 s), A about 0.23 √m: one
-over the root of the jitter, where a push and one end give one over the jitter (`runs/tek/tek.py`; four predictions
-written first, all held). What K does between them turns on what it takes to move it. Where K moves at every failure
-it rests at that one point and forgets its past. Where it moves only when failures pass a fifth, every K between the
-ends stays as it is for a long while, a band. In the case run a jitter raised threefold and let down again leaves K at
-26 where it had been 60. The ends meet as m grows, and past that no K holds, so a jitter gives an aggregate a largest
-size, 92 parts in the case run and a quarter of that at twice the jitter; the fifth is put in, and with it the 92. The
-band is known in patterns (Eckhaus 1965), and so is its closing to one point where one end of the pattern is let fade
-out (Kramer and others 1982). The streams here are made by us and are no evidence about the world; the assembly is not
-searched.
+*The coarse end can be J's.* A thing of m parts holds as a whole only if its parts are read finely enough (above, "J in
+an aggregate"), so J presses the parts' K from below while the jitter presses it from above. How large J is, is relation
+space's; that the whole then fails is the world's (R1810). On parts made for it, with s the jitter in turns of the ring
+and the whole read in Kw slots, the two failures are equally common at K = √(A Kw/1.128 s), A about 0.23 √m: one over
+the root of the jitter, where a push and one end give one over the jitter (`runs/tek/tek.py`; four predictions written
+first, all held). What K does between them turns on what it takes to move it. Where K moves at every failure it rests at
+that one point and forgets its past. Where it moves only when failures pass a fifth, every K between the ends stays as
+it is for a long while, a band. In the case run a jitter raised threefold and let down again leaves K at 26 where it had
+been 60. The ends meet as m grows, and past that no K holds, so a jitter gives an aggregate a largest size, 92 parts in
+the case run and a quarter of that at twice the jitter; the fifth is put in, and with it the 92. The band is known in
+patterns (Eckhaus 1965), and so is its closing to one point where one end of the pattern is let fade out (Kramer and
+others 1982). The streams here are made by us and are no evidence about the world; the assembly is not searched.
 
 *Point and band are one thing* (R1812). A found K moves when enough failures come together, so it is a band to a wait
 too short for that and a point to a longer one. How many must come together, and how likely each is, are the thing's.
@@ -1232,15 +1235,15 @@ q)/(1 − p)), p the chance of one failure (Cramér 1938; Chernoff 1952). So a w
 both ends, and what is left of it turns on ln T over nD₀, D₀ being D at the K where both failures are equally common,
 the one point above. Well under 1 it is a band that keeps its past, well over 1 a point.
 
-On parts made by us, begun from two pasts at the band's two ends (`runs/pob/pob.py`; five predictions written first,
-all held), one shaking and one wait left 1% of the band with 25 acts together and 58% with 400, and longer waits left
-less. Shaken four times as much, but with 1,000 acts together, half of it was left. So shaking alone does not say
-which it will be: it tells only through p, and how much must fail together can outdo it. Magnets are the known case: a
-large grain keeps the way it was magnetised and a small one, at the same warmth, does not, the time growing
-exponentially with the volume (Néel 1949). A strongly turbulent flow between turning cylinders keeps 6 rolls or 8 at
-one setting, by its past (Huisman and others 2014), as it would if many failures must come together to lose a roll,
-which for the flow is not shown. The law is classical and the reading the series'; n, q and the wait are the thing's
-and not geometry's, and that the failures are independent is put in.
+On parts made by us, begun from two pasts at the band's two ends (`runs/pob/pob.py`; five predictions written first, all
+held), one shaking and one wait left 1% of the band with 25 acts together and 58% with 400, and longer waits left less.
+Shaken four times as much, but with 1,000 acts together, half of it was left. So shaking alone does not say which it
+will be: it tells only through p, and how much must fail together can outdo it. Magnets are the known case: a large
+grain keeps the way it was magnetised and a small one, at the same warmth, does not, the time growing exponentially with
+the volume (Néel 1949). A strongly turbulent flow between turning cylinders keeps 6 rolls or 8 at one setting, by its
+past (Huisman and others 2014), as it would if many failures must come together to lose a roll, which for the flow is
+not shown. The law is classical and the reading the series'; n, q and the wait are the thing's and not relation space's,
+and that the failures are independent is put in.
 
 A point can stand between two counts (`plans/pbc-plan.md`; `runs/pbc/pbc.py`, five predictions written first, all
 held). On parts made by us, K put to move by one a block and the band's ends half a count apart, the count rests where
@@ -1330,7 +1333,7 @@ transcendental call, the tie at an edge named (a value on an edge goes up), matc
 4 bits deeper in float64 than the arctangent, its depth the first steps' rounding carried (CBU run 3). The nexus's turn
 carries Bayes–Laplace's uniform prior to the posit's Pareto, and only the Cauchy survives the carry.
 
-**The ends and infinity.** In the share's chart home has the greatest density and the horizon none, and a write's old
+**The ends and infinity.** In the ratio's chart home has the greatest density and the horizon none, and a write's old
 nexus lands on one of the two, on the horizon when the half next to home is kept and on home when the other is; the
 exchange swaps the two ends, so which is home is the chart's choice (on the chord both ends weigh 1 and the nexus 2).
 Through the pair a read of capacity K meets infinity, the last slot's far edge, reached in K equal steps and met again
@@ -1344,7 +1347,7 @@ first s ⊕ s and the second (s ⊕ s) ⊕ ∞. This is the baker's fold: stretc
 ready for the next (essay 42). The kept half's bit is recorded; the relation space is renewed.
 
 **The same on both sides of home.** From here to the end of "Only the Cauchy" the slots are laid on both sides of home,
-from one horizon through home to the other, and a share has a sign that says which side. The one edge of a K = 2 read
+from one horizon through home to the other, and a ratio has a sign that says which side. The one edge of a K = 2 read
 is then home and not the nexus, and s ↦ ½(s − 1/s) lays either half over the whole, its middle becoming home. It is the
 same arithmetic: in each laying the handover doubles a place's weight fraction and drops the whole, so the bits are the
 fraction's binary digits in both (on 2,000 places at K = 128 both gave the same slot).
@@ -1357,15 +1360,15 @@ fraction's binary digits in both (on 2,000 places at K = 128 both gave the same 
 
 The two routes keep the same slot for every paint and every K = 2ⁿ. The relation space's own arithmetic guarantees it,
 with no angle:
-- the middle of two shares, built as the slots are built, is half their sum under tangent addition (m ⊕ m = a ⊕ b);
-- the handover is a share added to itself and turned to the horizon, h(s) = (s ⊕ s) ⊕ ∞;
-- so h carries the middle of two shares to the middle of their images, a rational identity once each square root is
-  held to its square;
+- the middle of two ratios, built as the slots are built, is half their sum under tangent addition (m ⊕ m = a ⊕ b);
+- the handover is a ratio added to itself and turned to the horizon, h(s) = (s ⊕ s) ⊕ ∞;
+- so h carries the middle of two ratios to the middle of their images, a rational identity once each square root is held
+  to its square;
 - so, by induction, h lays each half of the K slots, edge onto edge, over the K/2 slots.
 
 **Checked** (HOV run 1): the identities are exact, and the slots' own construction, run in exact algebraic numbers, is
 exact to K = 256 and within 10⁻³⁰⁰ to K = 1024. In the dual vantage's chart this is angle doubling read as binary
-digits, which is classical, so it is a reproduction. The statement in shares, as the two routes of one write, is the
+digits, which is classical, so it is a reproduction. The statement in ratios, as the two routes of one write, is the
 series'.
 
 **Only the Cauchy.** The converse holds too.
@@ -1386,23 +1389,23 @@ Cauchy is the one law the handover leaves unchanged (Chin, Jung and Markowsky 20
 run put the criterion at K, not K/2, and was killed where a middle strayed into its sibling's slot without parting the
 routes.
 
-**The Cauchy as a number system.** On shares the cycle is arithmetic (R1649). Writing a share as w = (1 + is)/(1 −
-is), eight cycles read a byte, w ↦ ±w²⁵⁶; adding two shares by tangent addition adds their positions mod 1 with
+**The Cauchy as a number system.** On ratios the cycle is arithmetic (R1649). Writing a ratio as w = (1 + is)/(1 −
+is), eight cycles read a byte, w ↦ ±w²⁵⁶; adding two ratios by tangent addition adds their positions mod 1 with
 carries; w ↦ ±wᵏ multiplies by k; radices mix. The arithmetic is exact under every law; the Cauchy is the one law it
 leaves unchanged, Haar measure through the Cayley map, and the same fact makes the bits fair and independent. So the
 premise moves, to the law that adding and doubling leave unchanged; it is not removed.
 
 **Checked** (CBU run 5): the arithmetic exact in fractions under every law; the half-Cauchy unchanged by adding a
-share to 5·10⁻³⁸, rival laws moved 0.13 to 0.46; rivals' bytes 7.50 to 7.97 bits, all leaning; every LIGO and KiDS
+ratio to 5·10⁻³⁸, rival laws moved 0.13 to 0.46; rivals' bytes 7.50 to 7.97 bits, all leaning; every LIGO and KiDS
 byte exact, with no root or transcendental call.
 
 Its shape (CBU run 6): home is zero, the exchange is negation, the nexus has order 2, the K slots are Z/K, and the
 only rational edges are home and the nexus; halving and division by k need a root of degree k and a k-way choice, a
 write; a product of two numbers is no continuous map; floating-point chains lose half a bit per doubling. On a plane
-(CBU run 7): two shares as two bytes lean (0.0817 bits); a word of face, ring and bearing is equal-area with no root.
+(CBU run 7): two ratios as two bytes lean (0.0817 bits); a word of face, ring and bearing is equal-area with no root.
 
 **The cycle as a system.** (CNS runs 1 and 2.) The kept bit undoes the doubling in fractions: 1 + double(a)² is a
-rational square, and 4,000 shares were read and written back exactly. The read's sum tends to the Cauchy as |c₁|ⁿ
+rational square, and 4,000 ratios were read and written back exactly. The read's sum tends to the Cauchy as |c₁|ⁿ
 (Lévy; Kawada–Itô); a writer's sum tends to the Gaussian as 1/√n; the thumb sets the pace, fastest at the median.
 
 **The join.** K places are a ring when a step on from the last is the first. That one step is all that closes it, the
@@ -1411,7 +1414,7 @@ anything is in the places and before number. A finite capacity with no last plac
 its next and go on, and with finitely many places, each with a next, the steps come back to a place already had; where
 no two places share a next, they come back to the one begun from. Finite, here, takes no number: a collection is finite
 when it cannot be matched one to one with a part of itself (Dedekind 1888). Both halves are in hand: the capacity is
-finite (R1702), and the horizon is a place and no edge, relating two shares always giving a share (R1630). So the join
+finite (R1702), and the horizon is a place and no edge, relating two ratios always giving a ratio (R1630). So the join
 is the stage's, all of it, and no paint enters it (R1704). Number comes after, and takes a mark: the counting numbers
 begin at a first that nothing leads to (Peano 1889), which is a ring cut at a marked place.
 
@@ -1419,13 +1422,15 @@ begin at a first that nothing leads to (Peano 1889), which is a ring cut at a ma
 total, π or N, and is the dual vantage's (R1711). Closed by the join, a step from all b to all a through no place
 between, the relation space is the read's ring. Carried on past all b instead, the turn makes the circle, by way of a =
 −b, outside the relation space, and four steps of the nexus come home, in whole numbers. The exchange leaves two places
-unmoved on either, as a reflection of any ring does (R1735): the nexus and the join on the ring, the nexus and a = −b
-on the circle. The ring is the circle folded by the quarter turn: the circle's two apexes fall together into the one
-nexus, and its two ends into the one join. Under the stage's even weight the two unmoved places are alike. On the ring
-the half turn s ↦ (s + 1)/(1 − s) carries each to the other, commutes with the exchange and keeps the K equal-weight
-edges for even K; so the nexus is told from the join only by the orientation the ring was closed from, home all a
-(R1703, R1744). (On the chord the nexus stands at density 2 and the join at 1; that is the chord's, not the stage's.)
-The relation space is never put on a circle (R1731).
+unmoved on either, as a reflection of any ring does (R1735): the nexus and the join on the ring, the nexus and a = −b on
+the circle. (A turn is named by its part of the relation's whole round, which is four quarter turns: the horizon is the
+quarter turn and the nexus the eighth, on the ring as on the circle.) The ring is the circle folded by the quarter turn:
+the circle's two apexes fall together into the one nexus, and its two ends into the one join. Under the stage's even
+weight the two unmoved places are alike. On the ring the eighth turn s ↦ (s + 1)/(1 − s), which is half way round it,
+carries each to the other, commutes with the exchange and keeps the K equal-weight edges for even K; so the nexus is
+told from the join only by the orientation the ring was closed from, home all a (R1703, R1744). (On the chord the nexus
+stands at density 2 and the join at 1; that is the chord's, not the stage's.) The relation space is never put on a
+circle (R1731).
 
 **The join is the horizon and home at once** (R1736). On the ring all a and all b are one place, so K slots have K
 edges, not K + 1; "home" and "the horizon" name the join's two sides, the first slot's and the last's, as the
@@ -1446,7 +1451,7 @@ counted is crossings of the join (R1607). The games page's toolbar ring is the e
 **What crosses the join.** The join is where going round is registered. A step across it is one whole turn, the whole
 numbers that count turns are the ring's own, and anything wrapped K at a time is n = qK + r, r the place and q the
 crossings. The paint decides only where a thing lies, and so whether its next step crosses. The bit a cycle keeps is
-whether its handover crossed the join, since the handover of a share passes the horizon exactly when the share is past
+whether its handover crossed the join, since the handover of a ratio passes the horizon exactly when the ratio is past
 the nexus, and a slot among K is the number of crossings in K steps (K = 2 to 16, exact in whole numbers;
 `plans/stage-at-a-prime.md` §8). So the place is what a read holds, the crossings are what writes count, and N is the
 two together, had by neither alone (R1675, R1607). The relation's sign, (a, b) against (−a, −b), is two crossings, so
@@ -1464,11 +1469,11 @@ out (R1630; classically the line with one point added is covered by finitely man
 with ends). So the join is why K places can hold the whole; how the whole is shared among them is the map's (R1700,
 R1702), and that the join alone is the connection is not shown.
 
-**A second share, to hold the crossing** (`plans/keeper.md`). The first conjecture has a plain form in shares. What
-one relation space drops by crossing its join, a second can hold as a side of its nexus. The handover adds a share s
+**A second ratio, to hold the crossing** (`plans/keeper.md`). The first conjecture has a plain form in ratios. What
+one relation space drops by crossing its join, a second can hold as a side of its nexus. The handover adds a ratio s
 to itself, and s and s ⊕ 1, one on each side of the nexus, land together; which side it was is dropped. Let a second
-share t take it. Every share has two halves, one on each side of the nexus, and t is halved to the side s stood on.
-Then nothing is dropped from the two together, and the step undoes itself: exchange the two shares and take the same
+ratio t take it. Every ratio has two halves, one on each side of the nexus, and t is halved to the side s stood on.
+Then nothing is dropped from the two together, and the step undoes itself: exchange the two ratios and take the same
 step, and each is back (69,458 pairs in fractions, none wrong). So the bit goes out of the one by the handover and
 into the other by the handover run backward, and one act is a crossing on one ring and a place on another: times
 round, which the first cannot hold, and a side, which is what a read holds.
@@ -1525,7 +1530,7 @@ members. The triple nexus a = b = c is an ordinary place on the closed stage.
 **The axis** is the member outside the read's pair (R1738). Closed about c, the stage is the a–b ring at every share of
 c, shrinking to a point at all c and folded by the pair's exchange at c = 0. The share of c is the one thing every turn
 keeps, and it stays open: by turns exactly one pair closes, and the third is a share across. Every turn that runs the
-pair the other way round turns the axis over, so the axis carries which way the pair's ring runs. The pair's share is
+pair the other way round turns the axis over, so the axis carries which way the pair's ring runs. The pair's ratio is
 the Cauchy in its slope at every height; the axis's is even in its component (Archimedes), its K equal-weight edges
 j/K. What is faced is the pair's home, inside the read, and the axis is outside it; so the axis is not depth, a name a
 writer gives to whichever member it means.
@@ -1553,7 +1558,7 @@ none of them can make one.
 A read alone cannot tell its orientation. Read with home all b, the same paint falls in slot K − 1 − j where it fell in
 j, and a paint mirrored and read the other way round leaves the very same record. Two reads of one paint tell whether
 their orientations are the same or opposite, and not which: it is told only against another, as a strength (R1709) and a
-share (R1758) are, and it is what R1759 has to match between two pairs. At the prime 2 it has nothing to hold, since
+ratio (R1758) are, and it is what R1759 has to match between two pairs. At the prime 2 it has nothing to hold, since
 there −1 = 1 and the exchange is a turn (§6a; R1782). Checked in fractions, the mirrored record in floats
 (`plans/orientation.md`, `runs/orientation/check.py`); the pieces are classical, and the reading was not searched for.
 
@@ -1578,7 +1583,7 @@ plane). Checked exactly over the signed permutations, the reads in floats (`plan
 
 **What the world gives two reads** (R1773). A paint that is not the same in a mirror. One paint read by both tells same
 or opposite at once (above). Paints known only to follow one law tell it after enough draws, and neither read need know
-the law. A law the same as its mirror, the share s as likely as 1/s, gives slot weights that read the same reversed, and
+the law. A law the same as its mirror, the ratio s as likely as 1/s, gives slot weights that read the same reversed, and
 tells nothing however long the record: the stage's own weight is one (§2), and so is any paint balanced about the nexus,
 as a beam is at rest (§5a). A law that is not tells at a pace set by how far it stands from its mirror, D, the
 divergence of its slot weights from their reverse. For a lognormal paint with its median at e^μ, D is about 1.9μ² near
@@ -1591,9 +1596,9 @@ the reads by simulation (`plans/orientation.md`, `runs/orientation/shared.py`); 
 
 **The sky word, read by the closure.** CBU run 7's word for a direction is an example of the axis and the pair. It is
 a face by the sign of c, a ring by q = (a² + b²)/c² against rational edges, and a bearing by the quadrant and the bit
-cycle on b/a; within an octant it reads two shares and no more. The ring is the axis's share, open and even in its
+cycle on b/a; within an octant it reads two numbers and no more. The ring is the axis's share, open and even in its
 component, so its equal-area edges are rational: Archimedes' hat-box theorem in slope form, named in CBU run 7. The
-bearing is the pair's share, read by the line's own bit cycle. The two are independent under a round law: the a–b ring
+bearing is the pair's ratio, read by the line's own bit cycle. The two are independent under a round law: the a–b ring
 at every share of c. The four quadrants are laid by quarter turns about the axis, as the closure's are, each one's
 home the last one's horizon.
 
@@ -1607,7 +1612,7 @@ The word was built before R1738, and any grid of latitude and longitude parts a 
 evidence. The pieces are classical (Archimedes; the igloo grids, Crittenden and Turok 1998; HEALPix, Górski et al.
 2005).
 
-**With three parties the cycle is still a pair's.** A share composes with a share; a direction of three parties does
+**With three parties the cycle is still a pair's.** A ratio composes with a ratio; a direction of three parties does
 not compose with a direction. What composes there is a turn, a quadruple (a; v), and in slope vectors the law is the
 pair's with one term more, w ⊕ w′ = (w + w′ + w × w′)/(1 − w·w′) (Rodrigues 1840). A turn composed with itself keeps
 its direction v, and the turns about one direction are a relation space of their own, home to a far end, composing as
@@ -1615,7 +1620,7 @@ pairs: in it two land together and no third, so the bit is a bit in every one. O
 each direction: a direction is a turn that composed with itself is home, and the which at home is which relation
 space.
 
-The weight is not kept. Composing leaves unchanged d³w/(1 + |w|²)², under which a turn's share t about its direction
+The weight is not kept. Composing leaves unchanged d³w/(1 + |w|²)², under which a turn's ratio t about its direction
 has weight t²/(1 + t²)², its nexus not its median (0.18169 inside it); the two that land together carry weights as t²
 to 1, and added they give exactly 1/(1 + t²). So one handover takes the three-party weight to the pair's density, its
 which telling 2 − 1/ln 2 = 0.55730 bits, and every later one is a whole bit on an unchanged stage. On directions, with
@@ -1624,33 +1629,33 @@ pass (the which 0.79825, 0.99335, 0.99963 bits).
 
 So three parties are held as a direction and a relation space about it; that relation space carries the cycle, and the
 direction is not had by a handover (§1, "More than two"; R1564). The edges of three equal slots, which cost a pair a
-square root (§6a), are whole numbers in the relation space about (1, 1, 1), whose size is that root. The turns of
-three parties are the directions of four: quadruples compose, so four parties compose with one another as two do, and
-still the handover does not keep their weight.
+square root (§6a), are whole numbers in the relation space about (1, 1, 1), whose norm, the sum of its squares, is 3,
+with that root. The turns of three parties are the directions of four: quadruples compose, so four parties compose with
+one another as two do, and still the handover does not keep their weight.
 
 For n parties the two that land together carry weights as t^(n − 2) to 1, and only at two is that 1 to 1. Of two,
 three and four parties, two alone have both a composition and a handover that leaves the stage as it was. Checked in
 whole numbers and by quadrature (`plans/pair-three-parties.md`); each piece is classical (that an evenly drawn turn
-composed with itself has an even share about its direction: Rains 2003), the reading the series'; the 0.55730 bits
+composed with itself falls evenly about its direction: Rains 2003), the reading the series'; the 0.55730 bits
 were searched for and not found stated.
 
 What the primes ask of three parties and more is in §6a ("With three parties and more"): the renaming of the parties
 as a turn, where composition stops, and how a prime splits (R1791 to R1794, R1797). With it is the sign of a relation,
 which no read sees (R1798).
 
-**What the vantage has.** One hemisphere faced has a home and a horizon: the direction faced and the one across it.
-(In space a whole ring of directions lies across, and home with each is a read of its own; §10, R1772. What is said
-here is said of each.) They are anchored, neither had without the other, and different (R1689); and with no size there
-is nothing of them but how they stand, from all a to all b. That is a relation space, the one identified, a and b. So
-the single vantage, forced, has everything a relation space needs: it has one, and is not one (R1642). With no size
-the exchange leaves the nexus unmoved (§2). The capacity gives the rest: K places closed into a ring by the join, and
-the need of a map for K equal shares. The ring is joined through the horizon, so neither end is kept fixed; and of the
-ways a and b recombine linearly only the turn does that and is densest at its centre (adding fixes one end, scaling
-two, and moving a share from one bucket to the other fixes neither but has no peak; §3), so the map the ring lies
-evenly on is the Cauchy. The capacity to read and the single vantage are then all the read's geometry needs, with two
-premises put in, named below (R1719). Geometry held whole, with sizes, the circle and π, takes one thing more, the
-declaration B = A (§6). That is the thumb once more, carried from read to read, and what is declared of it is that its
-1 is a length (R1631, R1766).
+**What the vantage has.** One hemisphere faced has a home and a horizon: the direction faced and the one across it. (In
+space a whole ring of directions lies across, and home with each is a read of its own; §10, R1772. What is said here is
+said of each.) They are anchored, neither had without the other, and different (R1689); and with no size there is
+nothing of them but how they stand, from all a to all b. That is a relation space, the one identified, a and b. So the
+single vantage, forced, has everything a relation space needs: it has one, and is not one (R1642). With no size the
+exchange leaves the nexus unmoved (§2). The capacity gives the rest: K places closed into a ring by the join, and the
+need of a map for K equal shares. The ring is joined through the horizon, so neither end is kept fixed; and of the ways
+a and b recombine linearly only the turn does that and is densest at its centre (adding fixes one end, scaling two, and
+moving a share from one bucket to the other fixes neither but has no peak; §3), so the map the ring lies evenly on is
+the Cauchy. The capacity to read and the single vantage are then all that the read's structure needs, with two premises
+put in, named below (R1719). Geometry held whole, with sizes, the circle and π, takes one thing more, the declaration B
+= A (§6). That is the thumb once more, carried from read to read, and what is declared of it is that its 1 is a length
+(R1631, R1766).
 
 **From the single vantage.** The ring, the remainder held, the ties and the map can be set in one chain, each step
 marked for what it stands on.
@@ -1831,7 +1836,7 @@ can still be home (§3); two streams do not say which (`plans/centre-or-unit.md`
 
 **What it is for.** The level sets the unit, and by itself the mechanism tells nothing more (R1758). Its own ring says
 nothing of a and b, the thumb being half way round it whatever they are; what they did is in where the thumb went, a
-size and not one of K. The ring is for reading other things against them. A share, like a strength, is told in slots
+size and not one of K. The ring is for reading other things against them. A ratio, like a strength, is told in slots
 only against another. Where the thumb went is still worth having: where a's size is known and both amounts can be set on
 one beam, the place it rests at gives b's size against it, B*/A, so the mechanism is one of the bridges of §6 and §9
 (R1768). That is a place on the beam, an amount, and never one of K.
@@ -1841,36 +1846,36 @@ where c and d are level, and its place falls in one of the K slots of the first 
 in b/a, which is (d/c)/(b/a). Now any of the four, changed by itself, moves it. So c and d can go to another slot when
 b changes, though neither of them has changed. Either pair made ten times as large, with the other left alone, leaves
 it where it was, so the two pairs need no size and no unit in common. Nor need the same thing act on both pairs:
-gravity can drive the one thumb and two gases the other. Only the share is carried across (R1759). What must be
+gravity can drive the one thumb and two gases the other. Only the ratio is carried across (R1759). What must be
 matched is which of each pair is home, since c and d named the other way round put c/d in place of d/c, and that is
-another slot. The slot says how the two shares stand to each other, and that is all there is to tell.
+another slot. The slot says how the two ratios stand to each other, and that is all there is to tell.
 
 One stream more, and not two, is told against b alone. Set c against a, with a on both planks, and its slot is that of
-(c/a)/(b/a) = c/b: a moves both thumbs and, once they are at rest, drops out. It is the third pair's share, got from
+(c/a)/(b/a) = c/b: a moves both thumbs and, once they are at rest, drops out. It is the third pair's ratio, got from
 the other two (§1; R1721). `plank.html` shows two pairs, each on a plank or in a tube.
 
-**It calibrates itself.** Pass in streams of unknown size and nothing need be set by hand (Tom: "just pass in streams
-of unknown sizes and it calibrates itself."). Three tools do it, each with one job, and the last is not geometry's.
-The thumb goes to where a and b are level. The read counts another pair's share in that thumb, in K slots. And K is
+**It calibrates itself.** Pass in streams of unknown size and nothing need be set by hand (Tom: "just pass in streams of
+unknown sizes and it calibrates itself."). Three tools do it, each with one job, and the last is not relation space's.
+The thumb goes to where a and b are level. The read counts another pair's ratio in that thumb, in K slots. And K is
 found by the write: read again, a write that lands in the same slot holds and K goes up by one, and one that does not
 misses and K goes down by one (§4, R1809). J comes with K. On synthetic streams with sizes over 24 powers of ten, each
-stream jittering by a share s of itself, K comes to rest at about 1.08/s for a share near the nexus, wherever it
-starts, and follows when the jitter changes. Sizes drop out exactly. The jitter's law moves K by less than a tenth
-over the three laws tried, and the thumb's own jitter not at all where both readings share it.
+stream jittering by a share s of itself, K comes to rest at about 1.08/s for a ratio near the nexus, wherever it starts,
+and follows when the jitter changes. Sizes drop out exactly. The jitter's law moves K by less than a tenth over the
+three laws tried, and the thumb's own jitter not at all where both readings share it.
 
-*What is left to choose.* How a hold is weighed against a miss, and geometry cannot say. The stage is continuous and
-the K slots are discrete, two different things, and geometry makes no test of one against the other (Tom: "geometry
-can't do any tests or logic itself."). How much a read of K slots misses is fixed by K; whether that is too much is
-nothing geometry can tell (§4; R1810). A hold or a miss is a test, so it is physics' to make, and in the run the
-script makes it in physics' place. Counted the same, no number is put in, and K rests where half the writes miss. A
-miss counted nine times a hold takes K down to a fifth. The thumb's 1 is no support for counting them the same: that
-is geometry's, which prefers neither a nor b (§2), and this is not. So the mechanism closes only with physics in it. K is
-then found and not made best: a finer one would keep up to 0.22 bits more. And the tools must be kept apart. Let K
-also set the size of the thumb's steps, and in half the sets K ran far past where it should rest, since a thumb still
-far from level puts everything in an end slot, where every write holds. All of it follows from the premises, on
-streams made for it, and is no evidence about the world. The rule for K is classical, a staircase (Dixon and Mood
-1948; Levitt 1971); the closed assembly was not searched (`runs/scm/scm.py`, eight predictions written first, all
-held; `plans/scm-plan.md`).
+*What is left to choose.* How a hold is weighed against a miss, and relation space cannot say. The stage is continuous
+and the K slots are discrete, two different things, and relation space makes no test of one against the other (Tom:
+"geometry can't do any tests or logic itself."). How much a read of K slots misses is fixed by K; whether that is too
+much is nothing relation space can tell (§4; R1810). A hold or a miss is a test, so it is physics' to make, and in the
+run the script makes it in physics' place. Counted the same, no number is put in, and K rests where half the writes
+miss. A miss counted nine times a hold takes K down to a fifth. The thumb's 1 is no support for counting them the same:
+that is relation space's, which prefers neither a nor b (§2), and this is not. So the mechanism closes only with physics
+in it. K is then found and not made best: a finer one would keep up to 0.22 bits more. And the tools must be kept apart.
+Let K also set the size of the thumb's steps, and in half the sets K ran far past where it should rest, since a thumb
+still far from level puts everything in an end slot, where every write holds. All of it follows from the premises, on
+streams made for it, and is no evidence about the world. The rule for K is classical, a staircase (Dixon and Mood 1948;
+Levitt 1971); the closed assembly was not searched (`runs/scm/scm.py`, eight predictions written first, all held;
+`plans/scm-plan.md`).
 
 **What was found of it.** The parts are old, and a thin search (twenty web searches, few of the papers opened;
 `plans/mechanism-literature.md`) found no one who had put them together so. Balances that give a proportion with
@@ -1879,9 +1884,9 @@ tracking resolver converter: two signals go in, a loop is driven by which way th
 only their ratio counts, and the answer is one of K equal steps of a turn.
 
 It is the same balance. Each holds a pair (p, q) and is moved by the sign of b p − a q, the converter on the arc and
-the plank on the chord, and they are level at the same share. They part in what the share is for. The converter asks
-which slot of a ring already there the share falls in, and so must be told the unit beforehand; its ring is the whole
-turn, closed from outside, a read's slots one quarter of it. The driven thumb makes the share the unit, and need not
+the plank on the chord, and they are level at the same ratio. They part in what the ratio is for. The converter asks
+which slot of a ring already there the ratio falls in, and so must be told the unit beforehand; its ring is the whole
+turn, closed from outside, a read's slots one quarter of it. The driven thumb makes the ratio the unit, and need not
 be told. A change of unit carries the one to the other, and the converter's answer is where one driven thumb falls on
 another's ring (`plans/resolver-and-thumb.md`, `runs/read-alone/resolver.py`, in fractions).
 
@@ -1893,9 +1898,9 @@ pages.
 
 **Sizes or none.** The two vantages differ on one question: does the relation get sizes? (R1674, R1681)
 
-- The **single vantage** (SHV) gives a and b no size. It reads how they stand, the share s = b/a or the chord's a =
-  1/(1 + s), held in K slots, half the weight each side of the nexus whatever N. Its one declaration is that the nexus,
-  the stage's median, stands for where the thing read lies (R1580); that a point is selected at all is forced and not
+- The **single vantage** (SHV) gives a and b no size. It reads how they stand, the ratio s = b/a or the chord's a = 1/(1
+  + s), held in K slots, half the weight each side of the nexus whatever N. Its one declaration is that the nexus, the
+  stage's median, stands for where the thing read lies (R1580); that a point is selected at all is forced and not
   declared (§3; R1743).
 - The **dual vantage** (DHV) gives a and b sizes, A and B. That they are equal is not its to declare: with neither
   preferred, one of a already counts as one of b (§2; R1761). What it declares is that the 1 is a length, written B = A
@@ -1904,10 +1909,10 @@ pages.
   bridge supplies it (R1613).
 
 How a and b stand never asks a size, so B = A enters only where the relation is turned into amounts. The line falls at
-the change of case. The single vantage reads relation space: a and b, unit relations, shares with no size, and no A or
+the change of case. The single vantage reads relation space: a and b, unit relations, ratios with no size, and no A or
 B, with the π-free part of geometry (a pivot and a picked point, slopes, the chord, tangent addition; R1600). The dual
-vantage completes it into geometry held whole: A and B, breadths placed on a and b, the 1 between them made a length, with
-sizes, the circle, angles, a total and π (R1633, R1694). Neither is the thing it holds (R1642). Neither vantage is
+vantage completes it into geometry held whole: A and B, breadths placed on a and b, the 1 between them made a length,
+with sizes, the circle, angles, a total and π (R1633, R1694). Neither is the thing it holds (R1642). Neither vantage is
 clean: each rests on a declaration, the nexus standing for where the thing read lies, or B = A. Only a completed shape
 held whole, both sizes and N known, declares nothing (R1578).
 
@@ -1990,7 +1995,7 @@ carried, needs B and a total, and is the dual vantage's. Real time against histo
 declarations (R1580, R1605); it is not a primary axis of its own. Averaging a read's steps does not make it Gaussian.
 
 **The two are different, and need not agree.** The single vantage and the dual vantage are fundamentally different:
-the sphere held whole with angles and π built in, against shares, one side at a time, rational weights and π at
+the sphere held whole with angles and π built in, against ratios, one side at a time, rational weights and π at
 declared totals. They share the physics and typically give identical results, but need not (R1710). Where they agree,
 the agreement is found, case by case. It is the expected baseline, their premises being shared (R1615), and a
 statement about the mathematics that carries the physics, not a second confirmation of it (R1652). Where they part,
@@ -2028,9 +2033,9 @@ swapped is the paint: the relation space is the same in each (R1728).
 
 What a whole number, a fraction and a prime are in the terms of §2, §3 and §5. It stands last in Part I because it
 uses the join, and a reader can pass over it to Part II. How a ring rolled along a row gives divisibility and the
-primes is §5's ("What the rings write", "The tie"); here the whole numbers come from the composition of shares. The
+primes is §5's ("What the rings write", "The tie"); here the whole numbers come from the composition of ratios. The
 section takes what the composition forces of K, ten classical results said in these terms, the density where size is
-taken at a prime, why the prime shares are as they are, and what changes with three parties and more.
+taken at a prime, why the prime ratios are as they are, and what changes with three parties and more.
 
 **What the composition forces of K.** Which K a read is laid in is not forced (§3), and the primes do not pick it (§4,
 R1796). That a throttle is a whole number is forced, and by the same two premises as the density and the pair (§2). A
@@ -2040,14 +2045,14 @@ singled out. So a discrete count comes out of a continuous composition, whether 
 composed with the L-fold is the (K + L)-fold, and one after the other is the KL-fold: the whole numbers, with their sum
 and their product, are the throttles of a relation space (exact in pairs on 33,744 cases).
 
-The 1-fold holds nothing back and leaves nothing; the least that throttles is 2, the pair. The shares that the K-fold
+The 1-fold holds nothing back and leaves nothing; the least that throttles is 2, the pair. The ratios that the K-fold
 sends to the join, home or the horizon, are the edges of K slots, and laying them exactly costs Euler's φ(K), the
 degree of the edges as algebraic numbers (Lehmer 1933; Niven 1956; found so for K = 2 to 13): 1 at K = 2, the one
 capacity laid in fractions; 2 at K = 3, 4 and 6, one square root, √2 laying four slots and √3 six; and at K = 7, 9, 11
 and 13 no power of 2, so no chain of square roots lays them (Gauss 1801; Wantzel 1837). The most slots for a cost of
 1, 2, 4, 8, 16, 32 are 2, 6, 12, 30, 60, 120.
 
-No whole K finishes a fraction: a rational share other than home and the nexus has an endless address at every K
+No whole K finishes a fraction: a fraction other than home and the nexus has an endless address at every K
 (Niven), so what a count names exactly and what a capacity lays exactly meet only at home, the nexus and the horizon.
 The address of 1/2, taken to 100,000 digits, is not told from an even paint: 49,957 ones, a longest run of 15, a lean
 below an even paint's own sampling bias at K = 2, 4, 16 and 256. Whether it is even without end is a classical open
@@ -2059,13 +2064,13 @@ series' and was not searched for (`plans/calibrated-capacity.md`).
 **Five classical results in these terms.** Each was worked once, and none is a result of the series; what the reading
 adds is the roles (`plans/calibrated-capacity.md`).
 
-*Fractions factor one way under relating.* Every rational share is, in one way only, one of the four exact points (home,
-the nexus, the horizon, the nexus mirrored; why four, below, R1785) composed with whole multiples of prime shares, one
+*Fractions factor one way under relating.* Every fraction is, in one way only, one of the four exact points (home,
+the nexus, the horizon, the nexus mirrored; why four, below, R1785) composed with whole multiples of prime ratios, one
 for each prime that is a sum of two squares: 1/2 for 5, 2/3 for 13, 1/4 for 17, 2/5 for 29 (Fermat; Gauss 1832; Tan
-1996; exact on 1,960 shares). The sums of two squares weigh a and b alike, which is the thumb at 1 (§2, "Its thumb is
-1"): with one of a counted as t of b, relating would be (s + u)/(1 − t²su), the share that composes with itself to the
+1996; exact on 1,960 ratios). The sums of two squares weigh a and b alike, which is the thumb at 1 (§2, "Its thumb is
+1"): with one of a counted as t of b, relating would be (s + u)/(1 − t²su), the ratio that composes with itself to the
 horizon s = 1/t and not a = b, and the sums a² + t²b² (checked in fractions). So 1/3 is the nexus less 1/2, 1/5 the
-nexus less 2/3, and Machin's identity (§11) is the one prime share 2/3 cancelling (Størmer 1897).
+nexus less 2/3, and Machin's identity (§11) is the one prime ratio 2/3 cancelling (Størmer 1897).
 
 *Euler's product for φ is the price list of passes.* The first pass at a prime p costs p − 1, each later pass at p
 costs p, a root of that degree, and passes at different primes multiply: at 2 the first pass is free and each later
@@ -2081,14 +2086,14 @@ round the circle; by the handover's square roots alone it closes on the total by
 at no K (Archimedes; Viète 1593).
 
 *The total knows the primes.* Half the total is a product over the odd primes, p/(p − 1) for each that gives a prime
-share and p/(p + 1) for each that gives none; that its value is π/4 is the same fact as the factoring being of one
+ratio and p/(p + 1) for each that gives none; that its value is π/4 is the same fact as the factoring being of one
 kind (Dirichlet 1839), so the one number a read lacks is fixed by the arithmetic of what counts can name.
 
 **Five more, the same way** (`plans/calibrated-capacity.md` §7). These are classical too, and none is a result of the
 series.
 
-*Quadratic reciprocity is two throttles on each other's edges.* For an odd q, call the shares the q-fold sends home
-q's edges. The q-fold is the share composed with each of them and multiplied out, [q](s) = s · Π (f ⊕ s)(f ⊖ s) over
+*Quadratic reciprocity is two throttles on each other's edges.* For an odd q, call the ratios the q-fold sends home
+q's edges. The q-fold is the ratio composed with each of them and multiplied out, [q](s) = s · Π (f ⊕ s)(f ⊖ s) over
 q's positive edges f, which themselves multiply to √q. Whether q is a square among the remainders of a prime p is the
 sign of the q-fold on p's positive edges (Gauss's lemma), so it is a product over every pair of an edge of p and an
 edge of q. With the two changed about, relating keeps its value and taking back changes its sign, one sign a pair, and
@@ -2097,24 +2102,24 @@ of odd primes below 60).
 
 *In three parties a direction and a turn part.* With two parties a pair is both, and the arithmetic above is the
 arithmetic of pairs. With three, a direction of whole parts is a triple and a turn a quadruple: every whole number is
-the size of a turn (Lagrange 1770; Jacobi 1828 for how many), those of the form 4^a(8b + 7) are the size of no
-direction (Legendre 1798), and turns do not commute. With the renaming of the parties as a turn of length 1, the half
-point, turns factor one way and hold the sixth turn (below, R1791).
+the norm, the sum of the squares, of a turn (Lagrange 1770; Jacobi 1828 for how many), those of the form 4^a(8b + 7) are
+the norm of no direction (Legendre 1798), and turns do not commute. With the renaming of the parties as a turn of norm
+1, the half point, turns factor one way and hold the sixth turn (below, R1791).
 
-*Farey neighbours are a unit share apart.* Two fractions p/q and p′/q′ differ under relating by (p′q − pq′)/(qq′ + pp′),
-and neighbours among the fractions to a height N by 1/(qq′ + pp′), whose weight is the slot between them. So counting
-lays slots too, about 3N²/π² in the near field, with no root and not from the map. Held against the map they fall short
-of equal slots by a lean that tends to 0.42154 bits whatever N: 0.39051 the count's own, (ln(3/π²) + 12ζ(3)/π²)/ln 2
-(from the even spread of neighbours' heights, whose law of gaps is Hall's, 1970, found again by Kargaev and Zhigljavsky
-1997; the constant was searched for and not found stated), and the chord's 0.03104 (§3), the chord being the slope taken
-from the nexus.
+*Farey neighbours are a unit fraction apart.* Two fractions p/q and p′/q′ differ under relating by (p′q − pq′)/(qq′ +
+pp′), and neighbours among the fractions to a height N by 1/(qq′ + pp′), whose weight is the slot between them. So
+counting lays slots too, about 3N²/π² in the near field, with no root and not from the map. Held against the map they
+fall short of equal slots by a lean that tends to 0.42154 bits whatever N: 0.39051 the count's own, (ln(3/π²) +
+12ζ(3)/π²)/ln 2 (from the even spread of neighbours' heights, whose law of gaps is Hall's, 1970, found again by Kargaev
+and Zhigljavsky 1997; the constant was searched for and not found stated), and the chord's 0.03104 (§3), the chord being
+the slope taken from the nexus.
 
 *The total can be counted.* The pairs of whole parts to height R, over R², close on half the total (0.78539814 at R =
 10⁵), a third route beside declaring it and laying it; how fast is Gauss's circle problem, open (Hardy 1915; Huxley
 2003).
 
 *The lemniscate reaches its end and has no fractions.* It is worked in §2, "What each premise gives". So the pair and
-the whole-number throttle are any composition's that reaches its end, and the fractions, with the prime shares and the
+the whole-number throttle are any composition's that reaches its end, and the fractions, with the prime ratios and the
 nexus at a fraction, are relating's.
 
 **The same density at a prime.** The identity that makes the density the weight relating leaves unchanged is algebra,
@@ -2122,17 +2127,17 @@ so it holds however size is taken, so long as size respects multiplying. Take si
 divides it more often (Hensel 1897): the weight relating leaves unchanged is ds/|1 + s²| again, with that size. What it
 is like turns on whether −1 is a square at p.
 
-*Where −1 is not a square* (3, 7, 11, …), relating leaves no share where it was, the total is proper, (p + 1)/p, and
-the p + 1 classes of shares by their remainders are equal slots, with p more in each at every further pass: slots named
+*Where −1 is not a square* (3, 7, 11, …), relating leaves no ratio where it was, the total is proper, (p + 1)/p, and
+the p + 1 classes of ratios by their remainders are equal slots, with p more in each at every further pass: slots named
 by fractions at no cost, where on the line only K = 2 is (above).
 
-*Where it is* (5, 13, 17, …), two shares are left where they were, the w = (1 + is)/(1 − is) of §5 is a number there
-and turns relating into scaling, and there is no total: every shell about a fixed share holds (p − 1)/p. Those are the
-primes with a prime share, and the prime share is the fraction whose composing is one step of that scaling at its own
-prime and moves no shell at any other, so a fraction's factoring into prime shares is its shell at each.
+*Where it is* (5, 13, 17, …), two ratios are left where they were, the w = (1 + is)/(1 − is) of §5 is a number there
+and turns relating into scaling, and there is no total: every shell about a fixed ratio holds (p − 1)/p. Those are the
+primes with a prime ratio, and the prime ratio is the fraction whose composing is one step of that scaling at its own
+prime and moves no shell at any other, so a fraction's factoring into prime ratios is its shell at each.
 
-*Every share is an edge.* At p the (p + 1)-fold, or the (p − 1)-fold, sends every share home. The handover there is
-two-to-one and lands on half the shares only, and after as many passes as 2 divides p ± 1 it loses nothing more, so the
+*Every ratio is an edge.* At p the (p + 1)-fold, or the (p − 1)-fold, sends every ratio home. The handover there is
+two-to-one and lands on half the ratios only, and after as many passes as 2 divides p ± 1 it loses nothing more, so the
 cycle of §5, a fair which on every pass, is had with size taken on the line and not at a prime.
 
 *The total over the primes.* The product for half the total is the weights multiplied: π for all slopes, 2 at the prime
@@ -2140,7 +2145,7 @@ cycle of §5, a fair which on every pass, is had with size taken on the line and
 fractions factoring one way).
 
 *What is painted at a prime* is numbers by their remainders, and the primes are an even paint there, as their prime
-shares are on the line (Dirichlet 1837; Hecke 1918, 1920; GPD): how fast that paint's lean falls away is the open
+ratios are on the line (Dirichlet 1837; Hecke 1918, 1920; GPD): how fast that paint's lean falls away is the open
 question about the primes, and it is the paint's, never the stage's (R1699).
 
 *A prime is a K.* The whole numbers are browsed K at a time by their remainders: K equal slots, fixed from K alone
@@ -2175,7 +2180,7 @@ is a ring of places on which every turning other than none takes one place throu
 kinds, unless all one kind, looks different under every turning, which counted is Fermat's theorem (Golomb 1956). The
 stage at p is the browse p at a time carried on without end, where no whole number is far.
 
-*What a capacity costs, at the primes.* The shares at p are a ring too, of p + 1 or p − 1, its size found from inside
+*What a capacity costs, at the primes.* The ratios at p are a ring too, of p + 1 or p − 1, its size found from inside
 by composing until home returns. The edges of K slots, which cost φ(K) on the line, are remainders at p exactly when 2K
 divides that count, and that is so at 1/φ(K) of the primes (K = 2 to 16, the primes below five million), the primes
 falling evenly in φ(K) of a browse's K slots: what a capacity costs on the line is how rare the primes are at which its
@@ -2185,63 +2190,65 @@ edges are remainders, and K = 2 is free on the line and at every odd prime.
 (`plans/stage-at-a-prime.md`). Every piece is classical. No relation space and nothing read is shown at a prime
 (R1692); what is shown is the density's form where size is a prime's.
 
-**Why the prime shares are as they are.** The same arithmetic, one relation at a time: what a prime share is, which
+**Why the prime ratios are as they are.** The same arithmetic, one relation at a time: what a prime ratio is, which
 primes have one, the horizon and the nexus at a prime, the primes 2 and 3, why there are four exact points, which thumbs
 give any, what turns count each prime, which laws past the quadratic a ring tells, and what the primes changed. Each
 piece is classical and named where it is used; what the series adds is the reading (R1775 to R1779, R1781, R1782, R1785,
 R1787, R1789, R1790, R1799, R1800).
 
-*A prime share is one relation.* A relation in lowest terms is two others composed, neither an exact point, exactly when
-a² + b², its 2s taken out, is not a prime (8,706 relations below 120, every divisor tried). So a prime share is one
-relation that is not two composed, and its prime is that relation held against its own mirror: (a, b) related to (b, a),
-the exchange (§5), lands on the horizon carrying a² + b² (R1775). 2 is the nexus, its own mirror. Each of 5, 13, 17, …
-comes from one relation, read the same from either end, 1/2 and 2 for 5, 2/3 and 3/2 for 13 (all 4,783 below 100,000).
-Each of 3, 7, 11, … comes from none (all 4,808), and is a length on home with no share. Which primes split is not the
-relation's but the arithmetic's, whether −1 is a square at p (above). All of it is classical: the norm, the Gaussian
-primes (Gauss 1832), and the shares' free group with one generator for each prime 4k + 1 (Eckert 1984, with the doubled
-angle; Tan 1996). The reading was not found in four searches.
+*A prime ratio is one relation.* A relation in lowest terms is two others composed, neither an exact point, exactly when
+its **norm**, a² + b², with its 2s taken out, is not a prime (8,706 relations below 120, every divisor tried). (Earlier
+rulings and the scripts call the norm a length. A length proper is an amount, and relation space has none; §1.) So a
+prime ratio is one relation that is not two composed, and its prime is that relation held against its own mirror: (a, b)
+related to (b, a), the exchange (§5), lands on the horizon carrying a² + b² (R1775). 2 is the nexus, its own mirror.
+Each of 5, 13, 17, … comes from one relation, read the same from either end, 1/2 and 2 for 5, 2/3 and 3/2 for 13 (all
+4,783 below 100,000). Each of 3, 7, 11, … comes from none (all 4,808), and is a whole number on home with no prime
+ratio. Which primes split is not the relation's but the arithmetic's, whether −1 is a square at p (above). All of it is
+classical: the norm, the Gaussian primes (Gauss 1832), and the ratios' free group with one generator for each prime 4k +
+1 (Eckert 1984, with the doubled angle; Tan 1996). The reading was not found in four searches.
 
-*Why 3, 7, 11 have no share.* Their ring of turnings holds no quarter turn (R1776). On the line, relating by the horizon
-is a quarter turn: twice, it turns home round. At p a quarter turn is a turning x with x·x = −1, and the p − 1 turnings
-run in one cycle ("A prime is a K", above). Every odd prime has the half turn, −1, but a cycle of p − 1 steps quarters
-only when 4 divides p − 1; for 3, 7, 11, 19, 23, p − 1 is twice an odd number, and the cycle halves but does not
-quarter. A prime has a share exactly when it has a quarter turn (all 9,591 odd primes below 100,000). Where it does, the
-prime share taken at its own prime is the quarter turn: 1/2 is 3 at 5, and 3·3 = −1 there; 2/3 is 5 at 13, and 5·5 = −1
-there. Read from the other end it is the quarter turn the other way round, so the two shares of a prime are the two
-senses of one turn (R1770). Back again, the quarter turn alone gives the share, by Euclid on (p, x) stopped below √p
-(all 4,783 primes 4k + 1 below 100,000). The two shares relating leaves in place at 4k + 1 ("Where it is", above) are
-the quarter turns; at 4k + 3 there are none, and the total is proper. One expression does both jobs: 1 + s² is the
-denominator of the stage's weight (§2, and at a prime, above), and its zeros at p are the quarter turns, so where p
-splits the weight has two places it is not finite, and where p does not split it is finite everywhere (classical: the
+*Why 3, 7, 11 have no prime ratio.* Their ring of turnings holds no quarter turn (R1776). On the line, relating by the
+horizon is a quarter turn: twice, it turns home round. At p a quarter turn is a turning x with x·x = −1, and the p − 1
+turnings run in one cycle ("A prime is a K", above). Every odd prime has the half turn, −1, but a cycle of p − 1 steps
+quarters only when 4 divides p − 1; for 3, 7, 11, 19, 23, p − 1 is twice an odd number, and the cycle halves but does
+not quarter. A prime has a prime ratio exactly when it has a quarter turn (all 9,591 odd primes below 100,000). Where it
+does, the prime ratio taken at its own prime is the quarter turn: 1/2 is 3 at 5, and 3·3 = −1 there; 2/3 is 5 at 13, and
+5·5 = −1 there. Read from the other end it is the quarter turn the other way round, so the two prime ratios of a prime
+are the two senses of one turn (R1770). Back again, the quarter turn alone gives the ratio, by Euclid on (p, x) stopped
+below √p (all 4,783 primes 4k + 1 below 100,000). The two ratios relating leaves in place at 4k + 1 ("Where it is",
+above) are the quarter turns; at 4k + 3 there are none, and the total is proper. One expression does both jobs: 1 + s²
+is the denominator of the stage's weight (§2, and at a prime, above), and its zeros at p are the quarter turns, so where
+p splits the weight has two places it is not finite, and where p does not split it is finite everywhere (classical: the
 norm a² + b² is a²(1 + s²); a reading, not a result). A thumb t changes none of it: some a² + t² is a multiple of p for
-the same primes. Classical: Euler's criterion, Gauss's primitive roots (1801), the share from √−1 (Serret 1848; Hermite
+the same primes. Classical: Euler's criterion, Gauss's primitive roots (1801), the ratio from √−1 (Serret 1848; Hermite
 1848; Brillhart 1972).
 
 *Why the quarter turn is the horizon.* Because relating has no other (R1777). Relating home with the horizon again and
-again gives (1, 0), (0, 1), (−1, 0), (0, −1) and home. Relating multiplies a² + b², so a turn that changes no length has
+again gives (1, 0), (0, 1), (−1, 0), (0, −1) and home. Relating multiplies the norm, so a turn that changes no norm has
 a² + b² = 1, and of the four such relations only the horizon, either way round, squares to home turned round. It keeps
 the sense; the exchange is the horizon with b turned round, and reverses it (§5). A prime's ring is relating with that
 prime's relation counted as nothing: c + di goes to c + d·x at p, x = b/a, keeping every product and sum, and the
-horizon is carried along and lands on the prime share, the quarter turn there (3 at 5, 5 at 13, 13 at 17; all 609 primes
+horizon is carried along and lands on the prime ratio, the quarter turn there (3 at 5, 5 at 13, 13 at 17; all 609 primes
 4k + 1 below 10,000). Counted at the mirror (a, −b), it lands on −x, the quarter turn the other way round. At 3, 7, 11
 no relation short of p counts as nothing, so there is no such ring of p places and the horizon lands only on the ring of
 p² places, which stays whole, every relation but nothing having an inverse; at 4k + 1 that ring breaks, the relation and
-its mirror both nothing (all primes below 200). On shares, which forget the sense, the horizon is only a half turn, s to
-−1/s; the quarter turn is a relation's. Classical: a Gaussian prime counted as nothing gives the ring of p places, an
-inert prime a whole ring of p² (Gauss 1832; Dedekind 1871).
+its mirror both nothing (all primes below 200). On ratios, which forget the sense, the horizon goes half way round, s to
+−1/s, and twice brings a ratio home; the quarter turn is a relation's. Classical: a Gaussian prime counted as nothing
+gives the ring of p places, an inert prime a whole ring of p² (Gauss 1832; Dedekind 1871).
 
 *Why the nexus is the eighth turn.* Because it halves the quarter turn from home to the horizon (R1778). Relating home
 with the nexus again and again gives (1, 0), (1, 1), (0, 2), (−2, 2), (−4, 0), … and (16, 0) at the eighth: twice it is
-the horizon. On shares, which forget the sense, it is a quarter of the round, 0, 1, ∞, −1 and home again, so the four
-exact points are its round. And it is the stage's middle: the stage runs the quarter turn from home to the horizon, half
-its weight lies below the nexus, and relating any share below the nexus by the nexus moves it on by half the weight
-exactly (10,000 shares, to rounding). Its price is a length. No relation in whole numbers is an eighth turn of length 1,
-which would need a = b = 1/√2, and the nexus's length is 2. So 2 is the nexus twice, turned back a quarter ("Why 2 comes
-from the nexus", below). At a prime 4k + 1 the nexus is 1 + x, and (1 + x)(1 + x) = 2x, the eighth turn at length 2
-still (every such prime below 100,000). Its length comes out at p exactly when 2 is a square there, p = 8k ± 1 (all
-9,591 odd primes below 100,000), and a true eighth turn is there exactly when 8 divides p − 1 (all below 20,000): 17 has
-both, 7 the square only, 5 and 13 neither. So the horizon answers to 4 and the nexus to 8. Classical: 2 is a square at p
-= 8k ± 1 (Euler; Gauss 1801), 2 = −i(1 + i)², the one prime that ramifies, and the stage's weight is even in angle.
+the horizon. On ratios, which forget the sense, the same step goes a quarter of the way round, 0, 1, ∞, −1 and home
+again, so the four exact points are its round. And it is the stage's middle: the stage runs the quarter turn from home
+to the horizon, half its weight lies below the nexus, and relating any ratio below the nexus by the nexus moves it on by
+half the weight exactly (10,000 ratios, to rounding). Its price is a norm. No relation in whole numbers is an eighth
+turn of norm 1, which would need a = b = 1/√2, and the nexus's norm is 2. So 2 is the nexus twice, turned back a quarter
+("Why 2 comes from the nexus", below). At a prime 4k + 1 the nexus is 1 + x, and (1 + x)(1 + x) = 2x, the eighth turn at
+norm 2 still (every such prime below 100,000). The root of its norm, √2, is there at p exactly when 2 is a square there,
+p = 8k ± 1 (all 9,591 odd primes below 100,000), and a true eighth turn is there exactly when 8 divides p − 1 (all below
+20,000): 17 has both, 7 the square only, 5 and 13 neither. So the horizon answers to 4 and the nexus to 8. Classical: 2
+is a square at p = 8k ± 1 (Euler; Gauss 1801), 2 = −i(1 + i)², the one prime that ramifies, and the stage's weight is
+even in angle.
 
 *Why 2 comes from the nexus.* Because at 2 turning round is nothing (R1781). There −1 = 1, so every relation is its own
 mirror, and the quarter turn's two senses meet. Where the horizon lands at a prime is a zero of 1 + s² (above): two at
@@ -2250,7 +2257,7 @@ senses land together, on the nexus, and 2 reads the same from either end where 5
 di goes to c + d, keeping every product and sum: the nexus and its mirror go to 0, and the horizon to 1, home, the
 quarter turn no turn since the half turn is none. On the line the nexus is the one relation that is its own mirror up to
 a turn, (1, −1) being (1, 1) turned back a quarter, so 2 is one relation twice: of the 610 primes below 10,000 that come
-from a relation, 2 alone has its mirror a turn of itself. And 2 enters a length in lowest terms once at most: the nexus
+from a relation, 2 alone has its mirror a turn of itself. And 2 enters a norm in lowest terms once at most: the nexus
 divides (a, b) exactly when a and b are both odd, exactly when a² + b² is even, and a² + b² is never a multiple of 4
 (all 54,635 such relations with a, b below 300). At 2 the four exact points are three, 0, 1 and ∞, the nexus mirrored
 the nexus itself. Classical: 2 is the one prime that ramifies, 2 = −i(1 + i)².
@@ -2259,51 +2266,51 @@ the nexus itself. Classical: 2 is the one prime that ramifies, 2 = −i(1 + i)²
 −1 = 1 (R1782). The exchange turns the sense round and relating keeps it (§5). At every odd prime below 200 the exchange
 is no relating, so turn and mirror stay two classes and the orientation survives as turn against mirror, positivity
 meaning nothing at a prime. At 2 the exchange is the horizon's quarter turn, (0, 1): every mirror is a turn, all six
-invertible 2 × 2 tables there have determinant 1, and on the shares at 2, 0, 1 and ∞, the exchange s to 1/s and the
+invertible 2 × 2 tables there have determinant 1, and on the ratios at 2, 0, 1 and ∞, the exchange s to 1/s and the
 horizon s to −1/s are one map. A ring of places has a reversal that is a turn only when it has 1 or 2 places (every ring
 up to 200), so a ring of 2 places run backward is the same ring run on. This is the prime 2, not K = 2: a read with two
-slots has home marked, below the nexus or above, and the reverse read moves every share but the nexus to the other slot,
+slots has home marked, below the nexus or above, and the reverse read moves every ratio but the nexus to the other slot,
 so it still holds its orientation. Classical: in characteristic 2 a determinant's sign is trivial and a reflection is a
 rotation.
 
-*Why 2 is a square at 8k ± 1.* Because the line counts eight turns (R1779). The nexus's length, √2, is the eighth turn
-and the eighth turn back added together. Turn the nexus p times and add its mirror turned p times: in whole numbers the
-result is +2^((p+1)/2), the length kept, when p = 8k ± 1, and −2^((p+1)/2), the length turned round, when p = 8k ± 3
-(every odd p below 2,000, prime or not). At a prime the p-fold keeps exactly the values of the ring of p places (Fermat,
-above). The ring of p² places always holds an eighth turn z, and z + 1/z squares to 2; the p-fold keeps z + 1/z exactly
-when it carries z to itself or back, p = 8k ± 1, the line's own count. So 2 is a square at p exactly then (all 1,228 odd
-primes below 10,000). Where the horizon is at p, it is one step shorter: 2 is the nexus twice over the horizon, (1 +
-x)²/x, a square exactly when the quarter turn halves into an eighth turn, p = 8k + 1 (all 4,783 primes 4k + 1 below
-100,000). Doubling counts it too: double each of 1 … (p − 1)/2 at p, and the number carried past the middle is even
-exactly when 2 is a square (Gauss's lemma; all 9,591 odd primes below 100,000). Classical: the second supplement (Gauss
-1801, art. 112–116), Gauss's lemma (Gauss 1808), and √2 as the eighth turn and its reverse under the p-fold.
+*Why 2 is a square at 8k ± 1.* Because the line counts eight turns (R1779). The root of the nexus's norm, √2, is the
+eighth turn and the eighth turn back added together. Turn the nexus p times and add its mirror turned p times: in whole
+numbers the result is +2^((p+1)/2), the root kept, when p = 8k ± 1, and −2^((p+1)/2), the root turned round, when p = 8k
+± 3 (every odd p below 2,000, prime or not). At a prime the p-fold keeps exactly the values of the ring of p places
+(Fermat, above). The ring of p² places always holds an eighth turn z, and z + 1/z squares to 2; the p-fold keeps z + 1/z
+exactly when it carries z to itself or back, p = 8k ± 1, the line's own count. So 2 is a square at p exactly then (all
+1,228 odd primes below 10,000). Where the horizon is at p, it is one step shorter: 2 is the nexus twice over the
+horizon, (1 + x)²/x, a square exactly when the quarter turn halves into an eighth turn, p = 8k + 1 (all 4,783 primes 4k
++ 1 below 100,000). Doubling counts it too: double each of 1 … (p − 1)/2 at p, and the number carried past the middle is
+even exactly when 2 is a square (Gauss's lemma; all 9,591 odd primes below 100,000). Classical: the second supplement
+(Gauss 1801, art. 112–116), Gauss's lemma (Gauss 1808), and √2 as the eighth turn and its reverse under the p-fold.
 
 *Why 3 is not counted the way 2 is.* Because the line has no twelfth turn (R1789); three parties hold the sixth turn
 it lacks (below, R1791). Whether 3 is a square at p is two questions, whether p has the quarter turn and whether it
 has the sixth turn, a turning y with y·y − y + 1 = 0; 3 is a square exactly when the two answers are the same, both or
 neither, p = 12k ± 1 (all 9,590 primes from 5 below 100,000: 12k + 1 both, 12k + 11 neither, 12k + 5 and 12k + 7 one
 each). The line answers the first, since the quarter turn is the horizon (above), and not the second: no relation is a
-sixth or a twelfth turn at any length, every relation with |a|, |b| up to 60 whose 12-fold lands on home or home
+sixth or a twelfth turn at any norm, every relation with |a|, |b| up to 60 whose 12-fold lands on home or home
 turned round doing so already at the 4-fold, an eighth turn (all 480). At a prime both are there: the ring of p²
 places holds a twelfth turn z, z + 1/z squares to 3, and the p-fold keeps it exactly when p = 12k ± 1 (all 1,227
 primes from 5 below 10,000), the step that for 2 had a form on the line, the nexus turned p times, and for 3 has none.
 So 2 is counted by the line alone and 3 at the prime: the line's eighth turns count −1, 2 and −2 (8k + 1, 8k + 3 for
 −2; all 9,590), and of what 3 needs they share only −1, the horizon. Reciprocity says it the same way: 3 at p is p at
-3, turned round by the horizon at p. 3 has no share itself (above), and nothing here makes it one. Classical: the
+3, turned round by the horizon at p. 3 has no prime ratio itself (above), and nothing here makes it one. Classical: the
 first supplement and the law for 3 (Gauss 1801), √3 as the twelfth turn and its reverse.
 
 *Why there are four exact points.* Because only the nexus is its own mirror up to a turn (R1785). An exact point is a
-share that relating by itself brings home. Of every share b/a in lowest terms with a and |b| up to 60, the horizon
+ratio that relating by itself brings home. Of every ratio b/a in lowest terms with a and |b| up to 60, the horizon
 included (4,408), related by itself up to 60 times, four come home: home at once, the horizon after 2, the nexus either
-way round after 4. A share comes home exactly when its length a² + b² is 1 or 2. Every other share has a prime 4k + 1 in
-its length, a relation whose mirror is another relation and no turn of it (above), so its powers never line up with its
-mirror's: for 1/2, 2/3, 1/3, 3/4 and 5/12, none of the first 60 does. So the shares that come home are made of the nexus
+way round after 4. A ratio comes home exactly when its norm a² + b² is 1 or 2. Every other ratio has a prime 4k + 1 in
+its norm, a relation whose mirror is another relation and no turn of it (above), so its powers never line up with its
+mirror's: for 1/2, 2/3, 1/3, 3/4 and 5/12, none of the first 60 does. So the ratios that come home are made of the nexus
 and turns alone, the eighth turns. The count is the thumb's. With a thumb t, relating is (s + u)/(1 − t²su) (above): at
-t² = 2 only home and the horizon come home; at t² = 3 six do, ±1 and ±1/3 with them, the share 1 a sixth turn of a
+t² = 2 only home and the horizon come home; at t² = 3 six do, ±1 and ±1/3 with them, the ratio 1 a sixth turn of a
 relation after 3 steps. The thumb is 1 (§2, "Its thumb is 1"), and with it the count is four. Classical: the only
 rational tangents of rational parts of a turn are 0 and ±1 (Niven 1956), here by Gaussian factoring.
 
-*Which thumbs give exact points.* The thumb's square class decides (R1787). With every share b/a with a and |b| up to 40
+*Which thumbs give exact points.* The thumb's square class decides (R1787). With every ratio b/a with a and |b| up to 40
 related by itself up to 30 times: a thumb that is a fraction gives four exact points, at its own nexus, t·s = ±1 (t² =
 1, 4, 1/4, 9/4), the stage of thumb 1 told in other units; a thumb of √3 times a fraction gives six, the sixth and
 twelfth turns (t² = 3, 12, 27, 1/3, 4/3, 3/4, 1/12); every other thumb gives two, home and the horizon (t² = 2, 5, 6, 7,
@@ -2320,7 +2327,7 @@ with + where a is a square at q and − where it is not: in whole numbers the su
 the sum exactly when ±q is a square at p, exactly when p is a square at q, which is reciprocity (each of the five, all
 1,227 odd primes below 10,000). The line's whole relations hold the eighth turns only: of every relation with |a|, |b|
 up to 40, the 320 whose 8-, 12-, 20-, 28-, 44- or 52-fold is real are the same 320, already real at the 4-fold. So the
-line counts 2 and the horizon alone. The stage holds every prime's turns, as the edges of its slots, the shares the
+line counts 2 and the horizon alone. The stage holds every prime's turns, as the edges of its slots, the ratios the
 q-fold sends home, laid at the cost q − 1 (above); the polynomial they solve has q for its constant term, so q's
 positive edges multiply to √q, as in reciprocity read on the edges ("Five more", above). So the stage counts every
 prime, each at the price of laying its slots, and 2 alone is counted free, by a whole relation. The chain is relating,
@@ -2337,12 +2344,12 @@ and at p the p-fold keeps each sum exactly when p is a k-th power at q, so the p
 which a root repeats). Such a law is told by a prime's place on one ring, its remainder, and every law a ring tells is
 one of these, which is Kronecker–Weber: a cubic whose discriminant is a square splits by the remainder at 7, 9, 13 or
 19, and one whose discriminant is not by none of the rings up to 400. A law that does not commute is told by no ring.
-x³ − 2 splits at p exactly when p is a length a² + 27b² (all 4,784 primes 3k + 1 below 100,000; at 3k + 2 never), and
-7, 13 and 31 stand at one place on the ring of three, only 31 = 2² + 27 a length. A thumb's lengths, p = a² + nb², are
+x³ − 2 splits at p exactly when p is a norm a² + 27b² (all 4,784 primes 3k + 1 below 100,000; at 3k + 2 never), and
+7, 13 and 31 stand at one place on the ring of three, only 31 = 2² + 27 a norm. A thumb's norms, p = a² + nb², are
 a ring's law exactly at Euler's idoneal n, 11 the first that is not (n to 100, on the ring of 4n places); that p
 divides some a² + n is a ring's law at every n (R1776), and the thumb's square class does not decide it, 3 and 12 told
 and 27 not (R1787). So what a relation space needs to count the laws that commute is the turns, as for the quadratic
-(above); the rest ask how a prime is a length, counted, and that is the Langlands program, open classically. That the
+(above); the rest ask how a prime is a norm, counted, and that is the Langlands program, open classically. That the
 three-party relations do not commute (below, R1792) is another matter and not this one. Classical: the periods (Gauss
 1801), Kronecker–Weber (Kronecker 1853; Weber 1886), the density of each law (Chebotarev 1926), the idoneal numbers
 and x³ − 2 (Euler; Gauss; both in Cox 1989), the program (Langlands 1970); the reading is the series'
@@ -2357,68 +2364,67 @@ parties as a turn, how far composition goes, how a prime splits at three, and wh
 stays a pair's there, and why, is §5's ("With three parties the cycle is still a pair's").
 
 *Three parties have a nexus of their own* (R1791). With three parties the renaming a to b to c is a turn, about the
-triple nexus, where with two the renaming a ↔ b is a mirror (§5). A renaming that prefers no party changes no length,
-so it is the turn (½; ½, ½, ½), of length 1: it carries a's leg to b's, b's to c's and c's to a's, three of it turn
-home round and six bring it home. In whole parts the nearest is (1; 1, 1, 1), all four parts alike as a = b in the
-pair's nexus, renaming the same way at length 4 = 2·2. The primes ask for the half point too. In two parties the
-farthest point from a whole relation, (½, ½), lies at length ½, so a relation divided by another always leaves a
-shorter remainder; in four parts the farthest, (½, ½, ½, ½), lies at length 1, and (1; 1, 1, 1) divided by 2 leaves
-none shorter (of 20,000 random divisions, 2 fail in whole parts and none with the half points). About the renaming
-axis, a + b·u with u·u = −3, whole parts factor 4 two ways, 2·2 and (1 + u)(1 − u); with the half point, 1 + u is 2
-times the renaming turn, and there is one way. With it the turns of length 1 are 24, not 8, and every odd prime p is
-the length of 24(p + 1) turns (all below 200), 3, 7 and 11 among them, which on the line come from no relation
-(above). And the renaming is a sixth turn, the turn the line lacks: three parties hold both of the turns 3 needs, the
-quarter turn about a leg and the sixth about the renaming axis, where the line holds one (above, R1789; all 9,590
-primes from 5 below 100,000). So the half point the primes ask for is the one the premises give. Classical: the
-Lipschitz and Hurwitz quaternions (Lipschitz 1886; Hurwitz 1896, 1919) and Jacobi's count (Jacobi 1828); the reading,
-the renaming as a turn of length 1 because it prefers no party, is the series'
-(`runs/pair-three-parties/half-point.py`).
+triple nexus, where with two the renaming a ↔ b is a mirror (§5). A renaming that prefers no party changes no norm, so
+it is the turn (½; ½, ½, ½), of norm 1: it carries a's leg to b's, b's to c's and c's to a's, three of it turn home
+round and six bring it home. In whole parts the nearest is (1; 1, 1, 1), all four parts alike as a = b in the pair's
+nexus, renaming the same way at norm 4 = 2·2. The primes ask for the half point too. In two parties the farthest point
+from a whole relation, (½, ½), lies at norm ½, so a relation divided by another always leaves a shorter remainder; in
+four parts the farthest, (½, ½, ½, ½), lies at norm 1, and (1; 1, 1, 1) divided by 2 leaves none shorter (of 20,000
+random divisions, 2 fail in whole parts and none with the half points). About the renaming axis, a + b·u with u·u = −3,
+whole parts factor 4 two ways, 2·2 and (1 + u)(1 − u); with the half point, 1 + u is 2 times the renaming turn, and
+there is one way. With it the turns of norm 1 are 24, not 8, and every odd prime p is the norm of 24(p + 1) turns (all
+below 200), 3, 7 and 11 among them, which on the line come from no relation (above). And the renaming is a sixth turn,
+the turn the line lacks: three parties hold both of the turns 3 needs, the quarter turn about a leg and the sixth about
+the renaming axis, where the line holds one (above, R1789; all 9,590 primes from 5 below 100,000). So the half point the
+primes ask for is the one the premises give. Classical: the Lipschitz and Hurwitz quaternions (Lipschitz 1886; Hurwitz
+1896, 1919) and Jacobi's count (Jacobi 1828); the reading, the renaming as a turn of norm 1 because it prefers no party,
+is the series' (`runs/pair-three-parties/half-point.py`).
 
-*Composition stops at eight* (R1792). Relations that compose keeping length have 1, 2, 4 or 8 parts and no other, and
+*Composition stops at eight* (R1792). Relations that compose keeping the norm have 1, 2, 4 or 8 parts and no other, and
 each doubling gives something up: on 2,000 random whole relations of each size, 4 parts no longer commute, 8 no longer
-bracket freely though x(xy) = (xx)y still holds, and at 16 length itself is lost, two relations of length 2 composing to
-nothing. At eight the primes ask for half points again: whole octets have 16 turns of length 1, and closed with one half
+bracket freely though x(xy) = (xx)y still holds, and at 16 the norm itself is lost, two relations of norm 2 composing to
+nothing. At eight the primes ask for half points again: whole octets have 16 turns of norm 1, and closed with one half
 point they have 240, the half points on 14 sets of four parts; whole octets fail to divide with a shorter remainder (184
-of 5,000 random divisions) and with the half points none fails; every odd prime p is the length of 240(1 + p³) turns
+of 5,000 random divisions) and with the half points none fails; every odd prime p is the norm of 240(1 + p³) turns
 (all below 50), where four parts gave 24(p + 1). But there the renaming of the seven parties, e_i to e_(i+1) in the
 triads e_i e_(i+1) = e_(i+3), keeps every composition and is no relation in it: it has order 7, and the 240 turns have
 orders 1, 2, 3, 4 and 6 only (R1787), none of them carrying each e_i to e_(i+1). Classical: Hurwitz 1898 for the four
 sizes, the integral octaves (Dickson 1923, who counts three systems of them where there are seven, below; Coxeter 1946);
 the reading is the series' (`runs/pair-three-parties/eight.py`).
 
-*At eight the half points prefer a party* (R1793). The whole octets close to 240 turns of length 1 in seven ways, and
+*At eight the half points prefer a party* (R1793). The whole octets close to 240 turns of norm 1 in seven ways, and
 the renaming carries each to the next in one cycle, leaving none where it was; no two can be had together, and what
-all seven share is the all-alike half point (½, …, ½), at length 2. The order the renaming leaves alone, the whole
-octets with that half point, has 16 turns of length 1, and there division fails at the farthest points, as with whole
-quadruples: (1, 1, 1, 1, 0, 0, 0, 0) by 2 leaves a remainder of length 4. So at three parties the premises give the
+all seven share is the all-alike half point (½, …, ½), at norm 2. The order the renaming leaves alone, the whole
+octets with that half point, has 16 turns of norm 1, and there division fails at the farthest points, as with whole
+quadruples: (1, 1, 1, 1, 0, 0, 0, 0) by 2 leaves a remainder of norm 4. So at three parties the premises give the
 half point and at eight they forbid it: the primes' clean order at eight is a choice of one party's way in seven.
 Classical: the integral octaves, seven of them about the whole octets (Coxeter 1946; Conway and Smith 2003); the
 reading is the series' (`runs/pair-three-parties/gap-eight.py`).
 
 *Why three* (R1794). Three is the one count of parties at which the renaming of the parties is a turn and the turns are
 relations. The renaming a to b to … to a, as a table on the legs, keeps the sense exactly when the count is odd (2 to 9
-parties, by its determinant). The turns compose as relations, a sphere that keeps length, only where their free
+parties, by its determinant). The turns compose as relations, a sphere that keeps the norm, only where their free
 directions, n(n − 1)/2, match a composing sphere's, 0, 1 or 3, the 7 of eight parts left out because it does not bracket
 freely (above): at two parties and three, and checked at three on 500 random whole quadruples, each a turn of the legs
 and composing as they compose. So three alone has a nexus the premises give (above): at two the renaming is a mirror,
 from four on the turns are not relations (the directions of four compose, §5, their turns do not), and at seven the
 renaming is no relation. As two alone keeps the stage under the handover (§5), three alone has the nexus as a turn.
 Three renamings bring every leg home and the relation turned round (above), as a full round about a leg does: the sign
-by which (a, b) and (−a, −b) are one share on the line (§5), kept by a turn and not seen by a read (below, R1798). This
+by which (a, b) and (−a, −b) are one ratio on the line (§5), kept by a turn and not seen by a read (below, R1798). This
 says why three in the series, not why space has three dimensions. Classical: the turns of three by their half angles
 (Rodrigues 1840), the quadruples and their product (Hamilton 1843), the composing sizes (Hurwitz 1898); the reading is
 the series' (`runs/pair-three-parties/why-three.py`).
 
-*How a prime splits at three parties* (R1797). Every prime splits there. Up to a turn of length 1 taken after it, each
-odd prime p is a length in p + 1 ways (all below 50, out of its 24(p + 1) turns, above), and 2 in one way, which holds
+*How a prime splits at three parties* (R1797). Every prime splits there. Up to a turn of norm 1 taken after it, each
+odd prime p is a norm in p + 1 ways (all below 50, out of its 24(p + 1) turns, above), and 2 in one way, which holds
 the three pairs' nexuses, (1; 1, 0, 0), (1; 0, 1, 0) and (1; 0, 0, 1): 2 comes from the nexus here as on the line
 (above). On the line 2 splits once, a prime 4k + 1 twice, a relation and its mirror, and a prime 4k + 3 not at all. The
-p + 1 ways are the p + 1 classes of shares by their remainders at p (above, "The same density at a prime"): taken at p,
-a three-party relation is a table of two rows and two columns, one of length p sends every pair onto one line, and that
-line is a share at p, home and the horizon included; each way names one share and the ways name them all. A split prime
-is a turn of the three-party directions in whole numbers over p, keeping length and not mirroring, 12(p + 1) of them;
+p + 1 ways are the p + 1 classes of ratios by their remainders at p (above, "The same density at a prime"): taken at p,
+a three-party relation is a table of two rows and two columns, one of norm p sends every pair onto one line, and that
+line is a ratio at p, home and the horizon included; each way names one ratio and the ways name them all. A split prime
+is a turn of the three-party directions in whole numbers over p, keeping the norm and not mirroring, 12(p + 1) of them;
 (1; 1, 1, 0) turns the legs to (1/3, 2/3, 2/3), (2/3, 1/3, −2/3) and (−2/3, 2/3, −1/3). On the line a turn over p comes
-only at the primes 4k + 1. That a read tells such a turn apart is not shown. A length factors one way once the order of
+only at the primes 4k + 1. That a read tells such a turn apart is not shown. A norm factors one way once the order of
 its primes is chosen, and the other order gives other factors: (1; 1, 1, 0)(1; 2, 0, 0) = (−1; 3, 1, −2) is (−3/2; −1/2,
 1/2, −1/2) then (1/2; −3/2, 1/2, 3/2) with 3 first, and (−2; 0, 0, 1) then (0; −1, −1, 1) with 5 first (seven orders
 checked, from 3·5 to 13·5, each one way). That is reading in order (above, R1795), at three parties; a whole number is
@@ -2448,11 +2454,11 @@ who does not yet turn a direction with one), and a path of small steps lifts one
 
 **What the primes changed** (R1800). No premise. Tested against the primes over R1775 to R1799, no premise was added,
 withdrawn or moved. What changed is what the premises were seen to hold: three parties have the nexus as a turn, the
-renaming at length 1 (above, R1791, R1794); the slot is told with no angle at every K, not only at 2ⁿ (above, R1795;
-§4, R1796); and the sign is the record's (above, R1798). Five limits are recorded and kept, none closed: 3 on the line
+renaming at norm 1 (above, R1791, R1794); the slot is told with no angle at every K, not only at 2ⁿ (above, R1795; §4,
+R1796); and the sign is the record's (above, R1798). Five limits are recorded and kept, none closed: 3 on the line
 (above, R1789), the half points at eight (above, R1793), which K a read uses (§4, R1796), a read telling a three-party
-turn apart (above, R1797), and the laws that do not commute (above, R1799). The stage, the linear rule, the thumb at
-1, the handover and the pair were left as they were. Where the premises reach the primes they agree with the classical
+turn apart (above, R1797), and the laws that do not commute (above, R1799). The stage, the linear rule, the thumb at 1,
+the handover and the pair were left as they were. Where the premises reach the primes they agree with the classical
 results, and that agreement is about the mathematics, not the world (R1652). The primes are counted, not made (R1790),
 so they give the series no origin of its own and no new number (R1698). Every check of the arc, twenty, reproduces
 (`runs/prime-guidepost/reproduce.sh`; the map, `plans/prime-guidepost.md`).
