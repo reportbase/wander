@@ -13298,6 +13298,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **What pays for levels, held with R1809** (24 Dec 2026; Tom: "yes, what pays for levels"; "add it to the held notes"):
+  added to `plans/written-levels.md`, not ruled: the limit on what can be held between writes; an unwritten composite of
+  m relations grows with m, relations multiplying (R1697), and a write bounds it at log₂ K; for 64 parts at K = 8
+  written once holds 800 bits at once and writes 400, as 2⁶ holds 33 and writes 964; with both costed the number of
+  levels has a sweet spot, its place physics'; reuse pays where parts repeat; holding as one thing names a benefit, not
+  a payer.
 - **A floor and no ceiling, held with R1809** (23 Dec 2026; Tom: "can something be to discrete or to continuous, is
   there a natural sweet spot"; "add it to the held notes"): added to `plans/written-levels.md`, not ruled: each bit cuts
   J to a quarter of itself at every K (0.266 at 2, 0.250 from 16), so relation space has no sweet spot; too discrete is

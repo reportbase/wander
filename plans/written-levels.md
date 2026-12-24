@@ -85,6 +85,27 @@ why which K stays the thing's (R1796). The model adds a question: written levels
 the bottom need more K, so if things are built in levels, something else pays for the levels (each level holding as one
 thing by itself, parts used again); the chain raises this and does not answer it.
 
+**What pays for levels** (Tom: "yes, what pays for levels"; of the wording offered, "add it to the held notes"):
+
+> "What pays for levels is the limit on what can be held between writes: an unwritten composite of m relations grows
+> with m, since relations multiply, and a write bounds it at log₂ K. Written once holds most and writes least; written
+> in levels holds least and writes most, so with both costed there is a sweet spot in the number of levels, its place
+> physics'. Reuse pays where parts repeat."
+
+The model had held each composite exactly and for nothing until it was written. In the series relations compose by
+multiplying whole numbers, no angle added (R1697), so the exact composite grows with every part: about 6, 24, 72, 350
+bits for 1, 4, 16, 64 relations each about 8 across, and 12, 46, 174, 720 at about 64 across (seeded). A write at K
+replaces it with log₂ K bits. For 64 parts, the whole held at K = 8 with a fifth missed, the most held unwritten at once
+(m written relations composed, about 2 log₂ K bits each) against all that is written: written once (K 76), 800 bits held
+and 400 written; 8 · 8 (K 114, 35), 109 and 478; 4³ (K 169, 72, 31), 59 and 592; 2⁶ (K 319 down to 25), 33 and 964. So
+with nothing bounding what is held, written once always wins; with it bounded, levels are forced once N log₂ K passes
+the bound; with both costed, the number of levels has a sweet spot, where it falls physics' (R1801, R1803). The growth
+is the series' own: held as angles that add, a composite would grow only as log m and the cost would all but go.
+Classical: a product's word length grows with every factor, a sum's with the logarithm of the count. Two weaker payers:
+reuse, an item written once serving many wholes, its parts' reads paid once (classical modularity), only where parts
+repeat; and holding as one thing, a level pointed at and compared by itself, which names a benefit and not a payer, what
+counts as one being the world's (R1671, R1763). Scratch run, not saved as a check.
+
 ## If ruled
 
 §4 beside "J in an aggregate" and "J and the count of facings"; the scratch run saved as a check in
