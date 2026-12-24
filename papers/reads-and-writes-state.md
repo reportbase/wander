@@ -96,20 +96,18 @@ Each was looked for and is kept as a limit, not closed.
 Seams and choices a session must not settle by itself. Remove an item when Tom rules on it.
 
 Marked "not ruled" in the paper:
-1. §3, "A look and the turn": the pages put the whole relation space in two looks where §3 puts it in one read of K
-   slots; which is the read's is Tom's to say.
-2. §6, "One look, and once round": whether the dual vantage is the full turn and its record, or the declared circle
+1. §6, "One look, and once round": whether the dual vantage is the full turn and its record, or the declared circle
    the record approaches.
-3. §1, "Laid straight": the chord through the pivot as the place the read is taken from, the working note's reading.
+2. §1, "Laid straight": the chord through the pivot as the place the read is taken from, the working note's reading.
 
 Held, not ruled:
-4. R1809's premise, held: that every level of a thing is read and written. The mechanism, if a thing is written in
+3. R1809's premise, held: that every level of a thing is read and written. The mechanism, if a thing is written in
    levels, was ruled on 24 Dec 2026 (§4 "If a thing is written in levels"); the premise waits on something outside the
    series' own model, a thing measured at nested levels whose ratio of K between levels follows √m
    (`plans/written-levels.md`, `nested-levels.html`).
-5. Whether to rewrite the prose itself in a terser form for an AI reader is Tom's; the change that addressed the paper
+4. Whether to rewrite the prose itself in a terser form for an AI reader is Tom's; the change that addressed the paper
     to an AI reader kept the prose, and the claims page now covers every part.
-6. R1810's expectation, held: that the K at which a thing holds differs widely between physical systems, and that the
+5. R1810's expectation, held: that the K at which a thing holds differs widely between physical systems, and that the
    point may be a band that depends on the past. What makes a K found or handed is ruled (R1811). That point and band
    are one thing, told by the wait against how many failures must come together, is ruled (R1812; §4, C4.21;
    `plans/pob-plan.md`). Tried on superconducting rings, whose count is times round and not a K (C4.22;
@@ -124,7 +122,7 @@ Held, not ruled:
    ("irregular", "non-periodic") lean against a clock (`plans/baf-plan.md`).
 
 From the Parts II and III read-through (23 Dec 2026):
-7. §16, "What counts", quotes Tom's "The stretch goal is new results, and that now seems more and more likely", which
+6. §16, "What counts", quotes Tom's "The stretch goal is new results, and that now seems more and more likely", which
     stands against R1698 and R1802; whether to keep it as dated history or say so beside it.
 
 ## Open questions

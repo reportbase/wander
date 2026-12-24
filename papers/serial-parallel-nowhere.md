@@ -10602,6 +10602,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   comparer's criterion; the √n is not. Checked in `runs/facings-write/aggregate.py`: 3.4 and 8.25 times finer for a
   fifth and a tenth missed, levelling off from 2 to 128 facings across; K telling the count growing as (n − 1)^0.52 to
   0.54, n·J level. Classical pieces, the assembly not searched. Refines R1807, R1804, R1659. No new number (R1698).
+- **R1813** (24 Dec 2026; Tom: "yes, record the ruling that one read holds all", of the ruling Claude proposed). The
+  wording: one read of K slots holds the whole relation space, home to the horizon. The two looks on the pages, each
+  holding half of it, are the drawing's and not the read's. Settles what *Reads and Writes* §3, "A look and the turn",
+  left open since the pages of 21 December, where Tom had said of the drawing "the look can see 1 hemisphere". R1630
+  and R1675 already put the whole in K slots at every K, and the paper called the factor of two the drawing's choice.
+  Two looks back to back lay 2K equal slots over the whole, as many as one read of 2K, so a look drawn at K is half of
+  a read of 2K. The pages are not changed. Still not ruled: whether the dual vantage is the full turn and its record
+  (§6), and whether the chord through the pivot is where the read is taken from (§1). A reading, nothing run. Refines
+  R1630, R1675, R1780. No new number (R1698).
 - **R1812** (24 Dec 2026; Tom: "yes, work on point or band"; of the wording offered, "yes, record the ruling"). The
   wording: point and band are one thing; a found K moves when enough failures come together, so it is a band to a
   wait too short for that and a point to a longer one; how many must come together, and how likely each is, are the
@@ -13843,6 +13852,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   Egbers 2005 "apparently non-periodic", which leans against a clock and settles nothing. P1's reason was wrong: a
   flow can be irregular of itself with no heat at work. No ruling changed; no evidence about the stage, no new
   number (R1698). `plans/baf-plan.md`, `runs/baf/`.
+- **R1813 recorded** (24 Dec 2026; Tom: "yes, record the ruling that one read holds all"): *Reads and Writes* §3 "A
+  look and the turn" and §6 "One look, and once round"; claim C3.10, no longer open; the state page (item 1 struck,
+  the rest renumbered); CLAUDE.md, `docs/files.md`, `plans/stage-at-a-prime.md` §8, essay 58, the changes file.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

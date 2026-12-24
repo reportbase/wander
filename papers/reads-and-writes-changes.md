@@ -809,3 +809,7 @@ correction is 1898. No claim changed.*
 *24 December 2026: BAF (Tom: "yes, look for the published timings"). §4, "Point and band are one thing": no published
 timing of a ring of fluid was found long enough to say whether it goes back and forth evenly or by chance. Früh and
 Read 1997 added. C4.23 and the state page with it; no ruling changed.*
+
+*24 December 2026: R1813 (Tom: "yes, record the ruling that one read holds all"). §3, "A look and the turn": one read
+of K slots holds the whole relation space, and the pages' look, which holds half, is the drawing's, half of a read of
+2K. §6, "One look, and once round", says the look is half of a read. C3.10 is no longer open; the state page with it.*
