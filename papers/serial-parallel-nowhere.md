@@ -13310,6 +13310,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **A search for a test of R1809's premise: none found** (24 Dec 2026; Tom: "search for a test"; six searches, thin; in
+  `plans/written-levels.md`): the √m everywhere it was looked for (root-sum-square tolerancing, calibration chains, the
+  standard quantum limit, with the Heisenberg limit as the correlated twin) tests only the ruled conditional; the two
+  systems found that set their own resolution at nested levels are biological, the arm (Hall and McCloskey 1983: finer
+  angles proximally, a lever, not √m) and the grid map (Stensola et al. 2012: modules stepping by 1.42, no m); nothing
+  in physics proper carries a measured K at a thing's own levels; the premise stays held; references not opened.
 - **R1809 recorded, ruled as a conditional** (24 Dec 2026; Tom: "split it"; "Add and record"): *Reads and Writes* §4 "If
   a thing is written in levels" (a new paragraph); claim C4.16; two references (Levitt 1971, Robbins and Monro 1951),
   not opened; the state page (a limit; item 10 now the premise held); `plans/written-levels.md` (ruled, the premise

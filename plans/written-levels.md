@@ -46,6 +46,49 @@ hold: 64 parts written once 75; as 8 · 8, 114; as 4³, 156; as 2⁶, 332. With 
 its own limit, from the bottom: 4³ gives 104, 44, 19, and the whole misses 0.30. `nested-levels.html` shows it (its
 own draws: 107, 45, 19 and 0.29).
 
+## A search for a test of the premise (24 Dec 2026)
+
+*Tom: "search for a test". Six web searches, thin, one each; references not opened, snippets only. Held, not ruled.*
+
+**What a test needs.** The premise is that every level of a thing is read and written. The √m is not what is in
+question: it is ruled, as a conditional, and classical. A test of the premise needs a thing that sets its own K at each
+of its levels, with each level's K measurable and its part count known, so that the ratio of K between adjacent levels
+can be set against √m across levels or things with different m. The constant is the criterion's, so only the scaling in
+m can be tested, not the 1.16.
+
+**What was found.**
+
+- **The √m everywhere, testing only the ruled conditional.** Root-sum-square tolerance stack-up sets part tolerances so
+  that an assembly holds, assuming independent deviations and failing when they are not (Scholz 1995, Boeing; the
+  textbook rule): the conditional exactly, as a design rule, and set by an engineer, not by the thing. Calibration
+  chains combine levels' errors in quadrature. Path integration in desert ants accumulates error with distance, mostly
+  systematic (Müller and Wehner 1988; Merkle, Knaden and Wehner 2006); no √n law for the ant was found.
+- **The correlated case has a physical twin, as a pointer only.** Phase estimation with m independent probes reaches
+  1/√m, the standard quantum limit, and with entangled probes 1/m, the Heisenberg limit (Giovannetti, Lloyd and Maccone
+  2004). That is the same arithmetic as the correlated-parts note: independent errors give √m, errors alike give m. It
+  is averaging, not composition, and it is physics' own; it tests nothing of the premise.
+- **A chain that sets its own K at each joint: the arm.** Angular acuity is finer at the shoulder and elbow than at the
+  finger, while in fingertip displacement the distal joints do better (Hall and McCloskey 1983). That is the shape of a
+  criterion handed down from the whole: each joint read as finely as the endpoint needs. But the scaling is the lever
+  arm, a joint's distance from the tip, not √m of parts composed, and the arm has four or so joints, too few to set a
+  scaling against.
+- **Nested resolutions measured: grid cells.** The entorhinal grid map comes in discrete modules whose spacings step by
+  about 1.42 from one to the next, the same in every animal (Stensola et al. 2012), and efficient-coding theories
+  predict √2 or √e (Wei, Prentice and Balasubramanian 2015). A K ratio between nested levels, measured. But the modules
+  are not composed of one another, so no m is there to set it against.
+
+**The verdict.** No test found. Where the √m is measured it tests the conditional, already ruled and classical. The two
+places where a system sets its own resolution at nested levels, the arm and the grid map, are biological, and neither
+has a part count that the ratio could follow: the arm's follows the lever, the grid map's is fixed. Nothing in physics
+proper was found where a thing's own levels carry a measured K; there, K is an instrument's or a model's. So the premise
+stays held, and on this search it may not be testable inside physics as wander takes it: what a test needs is a thing
+that reads and writes itself, which is what the premise says and what physics does not measure.
+
+**What would come closest.** A chain whose joints are many and alike, so that m is large and the lever the same: a
+biological or engineered chain where each link's own resolution is measured (a snake's or an octopus arm's
+proprioception, a robot arm's encoders set by its own learning). Whether such a case belongs in wander, which is for
+physics, is Tom's.
+
 ## The chain brought up to date (24 Dec 2026)
 
 *Tom: "update the chain". The table above is the chain as first held (23 Dec). This is the same nine steps with what
