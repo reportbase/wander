@@ -230,7 +230,7 @@ C16 by section, then CL for the Closing.
 | C6.3 | No record tells the whole's place, turn, size or handedness, seven numbers and a bit in space; the dual vantage declares only the length and names the rest. | limit | `runs/eight/check.py` | none | R1784, R1786 | §6 "Declared and named" |
 | C6.4 | The median is the read's, the mean the dual vantage's. | reading | | | R1580, R1605 | §6 "The median is the read's, the mean the dual vantage's" |
 | C6.5 | The two vantages are different and need not agree. | reading | | | R1615, R1710 | §6 "The two are different, and need not agree" |
-| C6.6 | Whether the dual vantage is the full turn and its record, or the declared circle the record approaches. | open | | | R1711 | §6 "One look, and once round" |
+| C6.6 | The dual vantage holds the whole as the declared circle; the full turn and its record are a separate way to the whole, counted, with nothing declared. | reading | | | R1607, R1667, R1711, R1766, R1814 | §6 "One look, and once round" |
 
 ### §6a. Whole numbers in the same terms
 

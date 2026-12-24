@@ -10602,6 +10602,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   comparer's criterion; the √n is not. Checked in `runs/facings-write/aggregate.py`: 3.4 and 8.25 times finer for a
   fifth and a tenth missed, levelling off from 2 to 128 facings across; K telling the count growing as (n − 1)^0.52 to
   0.54, n·J level. Classical pieces, the assembly not searched. Refines R1807, R1804, R1659. No new number (R1698).
+- **R1814** (24 Dec 2026; Tom: "yes", of the ruling Claude proposed, that the dual vantage is the declared circle and
+  that the full turn and its record are a separate way to the whole). The wording: the dual vantage holds the whole as
+  the declared circle. Turning once round and keeping what is found is not the dual vantage; it is a record, a separate
+  way to the whole, counted and with nothing declared. Settles what *Reads and Writes* §6, "One look, and once round",
+  left open since 21 December, when Tom had said of the page "the dhv would be the full rotation and storing what we
+  found at each point". R1667 already named the record of many writes, counted, a way to the whole beside the dual
+  vantage, and R1766 has the dual vantage rest on declaring that the 1 is a length. The page's record has 2K finds and
+  no π; more slots make it finer and never make it the circle, since no find declares a length. "Holds the whole as",
+  not "is", because a vantage is never the thing it holds (R1642). The two typically agree and need not (R1710). Still
+  not ruled: whether the chord through the pivot is where the read is taken from (§1). A reading, nothing run. Refines
+  R1667, R1766, R1607, R1642. No new number (R1698).
 - **R1813** (24 Dec 2026; Tom: "yes, record the ruling that one read holds all", of the ruling Claude proposed). The
   wording: one read of K slots holds the whole relation space, home to the horizon. The two looks on the pages, each
   holding half of it, are the drawing's and not the read's. Settles what *Reads and Writes* §3, "A look and the turn",
@@ -13398,6 +13409,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **MBM run 3, the law written over spells: S1, S3 held, S2 killed at cadence 8** (24 Dec 2026; Tom: "plan the spells
+  test"; `runs/mbm/mbm3.py`, `run3.txt`; predictions committed first, 2cff9fe): spells classed by thirds of the wind's
+  speed, each with its own time to leave a slot; the cycle's miss rate over the spell-written law 1.58 to 1.07 against
+  2.59 to 1.31 from one mean T (S1); each third near its own depth, 1.48, 1.86, 2.28 against 1.62, 2.05, 2.40 (S3); the
+  depth between the fast-spell and slow-spell limits at cadences 1, 2, 4, 0.033 above at 8 (S2 killed); the residual
+  slope from the fast limit +0.063 a doubling, about run 2's +0.079 on shuffled steps (seen after); run 2's cadence-8
+  ratio corrected to 1.31; held, not ruled.
 - **MBM run 2, why the depth moves less across cadences: X4 held, X1 to X3 killed** (24 Dec 2026; Tom, of working it
   out: "yes"; `runs/mbm/mbm2.py`, `run2.txt`, seen after `spells.py`, `spells.txt`; predictions committed first,
   714cc8d): Z2's gap is the cycle missing 2.59 to 1.33 times the law's rate from 10 to 80 minutes; on the same one-act
@@ -13862,6 +13880,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1813 recorded** (24 Dec 2026; Tom: "yes, record the ruling that one read holds all"): *Reads and Writes* §3 "A
   look and the turn" and §6 "One look, and once round"; claim C3.10, no longer open; the state page (item 1 struck,
   the rest renumbered); CLAUDE.md, `docs/files.md`, `plans/stage-at-a-prime.md` §8, essay 58, the changes file.
+- **R1814 recorded** (24 Dec 2026; Tom: "yes"): *Reads and Writes* §6 "One look, and once round" and §4 "Three kinds of
+  synthesis"; claim C6.6, no longer open; the state page (item 1 struck, the rest renumbered); CLAUDE.md,
+  `docs/files.md`, `plans/stage-at-a-prime.md` §8, essay 58, the changes file.
 - **The kinds of count** (24 Dec 2026; Tom: "yes, look at the kinds of count"). R1811's open question, read from
   published work (`plans/kinds-of-count.md`): handed, found and drawn leave out a count its past tells, and one the
   amounts pick from a few in the law; one flow has its count told in three ways at three settings. A wording is

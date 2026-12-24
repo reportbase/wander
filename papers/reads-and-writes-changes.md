@@ -820,6 +820,10 @@ and first, then the superconducting rings, then the rings of fluid, told once. T
 of POB's cases, the ring that keeps one count of seven, SCR's prediction on the band's width, and the stirring by
 hand. No limit, reference or claim changed, and no ruling.*
 
+*24 December 2026: R1814 (Tom, of the ruling Claude proposed: "yes"). §6, "One look, and once round", is ruled: the dual
+vantage holds the whole as the declared circle, and the full turn and its record are a separate way to the whole,
+counted. §4, "Three kinds of synthesis", names the record so. C6.6 is no longer open; the state page with it.*
+
 *24 December 2026: the kinds of count (Tom: "yes, look at the kinds of count"). §4, "What makes a K found and not
 handed": two more counts drawn by chance, one of them a K, and one flow whose count is told by its amounts, its past
 or chance at different settings. Monaco and others 2009 and Zhilenko and others 2018 added. C4.19 and the state page

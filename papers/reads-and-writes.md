@@ -894,8 +894,8 @@ whole relation space again (§5). The way is named, and nothing is said about wh
 
 **Three kinds of synthesis.** A write: one slot kept of K, a place among K slots, with no total. Parallax or a carried
 link: a scale, in thumbs. The dual vantage: every read joined into one figure with B = A declared, the whole, π at
-the declaration (§6). And a fourth way to the whole: the record of many writes, counted (R1667). One read is none of
-these.
+the declaration (§6). And apart from these, another way to the whole: the record of many writes, counted (R1667,
+R1814). One read is none of these.
 
 **Parallax compares pointers.** Two rings laid from pivots a link apart give a thing's place in thumbs from its two
 places on the rings and the link. The pointers are compared, this one with that one, and none is followed: nothing is
@@ -1884,18 +1884,20 @@ off it otherwise, by a ratio that tends to 2e^(−γ) = 1.1229 where every ring 
 (classical; Mertens). A known number reached by the read's route still counts by that agreement, never by the single
 vantage beating the dual (R1651).
 
-**One look, and once round** (the pages' reading, not ruled). One look from the pivot is the single vantage's as the
+**One look, and once round.** One look from the pivot is the single vantage's as the
 page draws it, half of a read (§3; R1813): K pointers, each pointing at whatever is there, nothing kept from one look to
 the next. *K on a straight relation space* can also turn the pivot once round, a slot at a time, and store what the
 centre found at each step: 2K finds, evenly in weight (at K = 8, from 50 : 50 toward all a, through one join, and back
 from all b), the turn ending where it began.
 
 That is a record of the whole at the slots' resolution, counted find by find, with no π and nothing declared (R1607).
-R1667 names the record of many writes, counted, a third way to the whole beside the dual vantage, which joins every
-read into one sphere by declaring the whole at once, every point and π at the total; on the page it is the turn's
-dotted circle, closed behind where the turn crosses the join (R1711, R1731). Whether the dual vantage is the full turn
-and its record (Tom: "the dhv would be the full rotation and storing what we found at each point") or the declared
-circle the record approaches is not ruled.
+It is not the dual vantage, which holds the whole as the declared circle (R1814): every read joined into one sphere by
+declaring that the 1 is a length (B = A, R1766), the whole at once, every point, and π at the total. On the page that
+is the turn's dotted circle, closed behind where the turn crosses the join (R1711, R1731). The full turn and its record
+are a separate way to the whole, the counted one (R1667). More slots make the record finer and never make it the
+circle, since however many finds are kept, none declares a length. The two typically agree and need not (R1710). Of the
+page Tom had first said "the dhv would be the full rotation and storing what we found at each point"; that is the
+counted way.
 
 **Swap what is pointed at.** On the same page the paint can be swapped: the colours, a continuum with no count; ten
 fruit laid along the chord; or a million things numbered. The pointers, the slots, the turn, the join and the record do

@@ -1348,6 +1348,8 @@ found from inside by composing until home returns. Counted in scratch on the 348
   record is the counted route to the double vantage's whole, and the two typically agree and need not (R1710): the
   record has 2K finds and no π, the declared circle every point and π. Not ruled: whether the double vantage is the
   full rotation and its record, or the declared circle the record approaches. Nothing run; no new number (R1698).
+  *Ruled 24 December 2026 (R1814; Tom, of the ruling Claude proposed: "yes"): it holds the whole as the declared
+  circle, and the full rotation and its record are a separate way to the whole, the counted one.*
 - **Empty to full is a description, not a relation.** (21 Dec 2026; Tom: "this is a good question. a single relation
   can be empty to full. the more full it is, the less empty it is. but that is not a relation, it just a description of
   the situation,", of whether the whole relation space takes a quarter turn or a full one) One relation, filled from
