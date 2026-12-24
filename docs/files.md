@@ -3,6 +3,11 @@ rewordings").* In *Reads and Writes* Part I the ratio is b/a, a share a part of 
 turn relating by the nexus, and what makes no test relation space. Three items on the list are left for Tom: the bits a
 read leaves, the thumb, and relation, member, party and record.
 
+*`plans/swing-third.md` (24 Dec 2026, Tom: "yes, start with the swing").* Which pairs a third could join: any with
+mixture and the change of names, a swing in proportion among them; not a swing whose pull grows as the cube, which
+adds by the lemniscate's rule. So R1819's last sentence describes no pair; another is offered and not ruled. *Reads
+and Writes* §2, C2.20. Check: `runs/swing-third/check.py`, its output beside it.
+
 *R1819 recorded (24 Dec 2026, Tom, of the wording offered: "yes, record the ruling and put it on the first page").*
 The first page puts in for the read a third possible, no place preferred and a finite K; mixture, the change of names
 and the Cauchy come out. A pair no third could join keeps the two put in. *Reads and Writes* "The model on one page"

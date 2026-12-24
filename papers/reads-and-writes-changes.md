@@ -900,3 +900,8 @@ relating by the nexus is always the eighth turn; "relation space makes no test" 
 three uses are named in §2. Two faults fixed: "Facings set it at 1" (§2), and the nexus's length given as both 2 and √2
 (§6a). Three paragraph heads changed: §2 "What a negative ratio is", §6a "A prime ratio is one relation" and
 "Why 3, 7, 11 have no prime ratio". Parts II and III keep "share" for the ratio. No claim changes. No new number (R1698).*
+
+*24 December 2026: which pairs a third could join (Tom: "yes, start with the swing"). §2 gains the passage of that
+name, and "One premise in place of two" no longer says the premise is stronger than the two for a pair. The Opening's
+swing says where its size does not enter. Two rows of the first page's table, C2.19, C2.20 and the state page's item
+4b with them. No ruling changed; one sentence of R1819 is found at fault and another offered. No new number (R1698).*
