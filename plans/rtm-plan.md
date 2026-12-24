@@ -257,3 +257,31 @@ Kills: T1 or T2, the excess is not in the depth's swings and run 3's reading is 
 the model's and something else cancels it; T4, the swings are not shallow spells. Script `runs/rtm/rtm4.py`, output
 `run4.txt`.
 
+
+### Run 4 (24 Dec 2026)
+
+`python3 -I runs/rtm/rtm4.py <zip> | diff - runs/rtm/run4.txt` (5 min). **T1, T3 and T4 held; T2 killed at σ = 10⁻², by
+0.004 of the excess.** The four factors' product equals G to six places at every drift and cadence, as it must. The
+first run printed the verdict without T2's margins, which the rounded table could not settle; a line printing them was
+added and the run repeated, every number the same.
+
+- **T1 held.** The moved paint's depth swings more at every drift: S_P/S_V 1.162, 1.341, 1.518, 1.509, 2.302, 2.439; its
+  depth's spread 0.65 to 1.03 bits against the moved pivot's 0.45 to 0.52.
+- **T2 killed.** The swings' share of the excess over depth, in bits, is 0.4963, 0.5017, 0.6157, 0.7097, 0.6590, 0.7116:
+  under half at 10⁻², and at 10⁻³ over it by 0.002. The rest is where the stream sits in the slot (ρ_P/ρ_V 1.04 to
+  1.27), how that varies with the slot's width (C 1.05 to 1.35) and, at 10⁻² only, the misses (1.09).
+- **T3 held.** On the wind S_P/S_V is 1.076, 1.074, 1.064, 1.055, below the model's least, 1.162.
+- **T4 held.** The moved paint spends 0.036 to 0.153 of its settled acts two or more bits below rint(n*), the moved
+  pivot 0.000 to 0.003; its longest such spell grows from 15 acts at 10⁻² to 82,965 at 10⁻⁶, where the moved pivot has
+  none.
+
+Seen after, not predicted: C above 1 for the moved paint means its stream sits relatively farther from the middle in its
+coarse slots, those it falls back to after a burst. On the wind C runs the other way (0.88 to 0.92), and the misses, not
+the swings, are the second factor (1.05 to 1.08).
+
+**What it shows.** Run 3's reading was half right. The moved paint's depth does swing more, in long shallow spells after
+its bursts, and on the finer drifts that carries 0.62 to 0.71 of the excess. At the coarser drifts it carries about
+half, the rest in where the stream sits in the moved paint's slots. So the address places the stream worse for two
+reasons, its coarse spells and its off-centre stream after a drop, and the record of moves avoids both. On the wind
+neither matters much.
+
