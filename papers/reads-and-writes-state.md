@@ -111,8 +111,8 @@ Held, not ruled:
    (`plans/written-levels.md`, `nested-levels.html`).
 7. Whether to rewrite the prose itself in a terser form for an AI reader is Tom's; the change that addressed the paper
     to an AI reader kept the prose, and the claims page now covers every part.
-8. §5a, "What is left to choose": whether a hold and a miss count the same. If they do, the mechanism has no number
-   left to set, and R1809's criterion for the whole is not chosen but half (SCM, `plans/scm-plan.md`).
+8. §5a, "What is left to choose": how a hold is weighed against a miss is physics', since geometry makes no test (Tom,
+   24 Dec 2026). What in the world makes the test, and how it weighs a miss, is not known (SCM, `plans/scm-plan.md`).
 
 From the Parts II and III read-through (23 Dec 2026):
 9. §8, "A is a zoom", says "the thumb places the read", where R1757 has the read counted in the thumb and never

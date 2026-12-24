@@ -696,3 +696,7 @@ again.*
 parameter, it's a closed mechanism, with clean separation of tools."; "yes, write up the run"). §5a gains "It
 calibrates itself" and "What is left to choose", after "What it is for". Eight predictions written first, all held.
 Claims C5a.8 and C5a.9. That a hold and a miss count the same is put in and left for Tom.*
+
+*24 December 2026: §5a, "What is left to choose", corrected (Tom: "geometry can't do any tests or logic itself."). A
+hold or a miss is a test and so physics', and the thumb's 1 gives no support for counting them the same. Claim C5a.9
+with it.*
