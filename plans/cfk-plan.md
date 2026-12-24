@@ -400,3 +400,58 @@ way is the ceiling: the whole's K stays under what its parts, its jitter and its
 stream; K₁, σ, the counts and the cycles' bounds put in. That a pair of integrators driven by one error is
 underdetermined is classical; the reading of it as one count fixing one number is the series'.
 
+
+### Run 6: predictions (24 Dec 2026, Tom: "plan what picks the point"; written and committed before the run)
+
+**What picked it in run 5, by algebra.** The closed-as-handed nest moves two numbers by the whole's one count. After a
+hold the whole's K goes finer by 0.25·J/(1 − J) and the middles' criterion down by 0.1·J/(1 − J); after a miss the K
+goes coarser by 0.25 and the criterion up by 0.1. So every act moves log₂ q₂ by −0.4 times what it moves log₂ K₃:
+**log₂ q₂ + 0.4 log₂ K₃ is kept exactly**, act by act, until a bound clips it. The nest settles where that line, fixed
+at the start, meets the ridge. What picked the point was the start and the ratio of the two steps, 0.1 to 0.25, both
+the script's; in run 5 each start's line met the ridge outside the criterion's bounds (0.005, 0.95), so the bound held
+it. Nothing of the thing's picked it.
+
+**The count rule.** A count fixes one number. Run 3's nest (the whole's K put in) has two counts, the whole's and the
+middles', for two numbers, the middles' criterion and K: determined. Run 5's A (every level its own J) has two counts for
+two Ks: determined. Run 5's B has two counts for three numbers (K₃, q₂, K₂): one short, and the kept line fills the gap.
+
+**A closure with nothing to pick (C).** Let the whole hand down its J itself: the middles' criterion is J(K₃), the whole's
+own J, with no cycle of its own. Two counts, two Ks, determined, no step ratio in it. The laws give its K: the middles
+settle at K₂ = J(K₃)/E|e₁|, e₁ the middles' composed parts' error (E|e₁| = 0.4668/K₁ for four parts, the mean size of
+four uniform errors), and the whole where K₃·E|e| = J(K₃) with the middles' lumping added. With J ≈ π²/(12K²) that is
+K₃⁵ in proportion to K₁: over two levels the whole's K grows as the fifth root of the parts', between level by level's
+ninth root (A) and the parts' ceiling's cube root.
+
+**Measured.** Run 5's script, no jitter but in condition C3, 200,000 acts, the last half settled (the slowest climb,
+C's middles at K₁ = 2²⁰ from K₂ = 16 to about 4,600 at a criterion near 0.002, takes about 20,000 acts; worked this time).
+- **The kept line (B).** K₁ = 2¹⁶; the bounds on q₂ widened to 10⁻⁴ and 0.95; four starts at K₃ = 8 with q₂ chosen so
+  that each line meets the ridge at K₃ = 8, 16, 24, 32 (q₂ there 0.00205, 0.0164, 0.0568, 0.158, from the ridge law
+  K₃·√(2/π)·s = J(K₃), s the whole's spread, and the middles' q₂ = K₂·E|e₁|); and one start, that of 16, with the step on
+  q₂ doubled (0.2), its line log₂ q₂ + 0.8 log₂ K₃, meeting the ridge at 14.88.
+- **C.** K₁ = 2¹⁶ and 2²⁰ with no jitter, and 2¹⁶ with σ = 10⁻³; starts K₃ = 2 and 64; five seeds.
+
+| C condition | K₁ | σ | K₃ | K₂ |
+| --- | --- | --- | --- | --- |
+| C1 | 65,536 | 0 | 11.54 | 864 |
+| C2 | 1,048,576 | 0 | 20.12 | 4,563 |
+| C3 | 65,536 | 10⁻³ | 9.75 | 1,210 |
+
+**Predictions.** Thresholds from the laws: the kept line meets the ridge at a slope of about 3.2 in logs against 0.4, so
+a tenth off in the ridge's q₂ moves K₃ about 3%: 10%. C's K₃ is a fifth root, so 10%; its K₂ goes as J(K₃), twice K₃'s
+error in logs, so 15%. The miss ratio as runs 3 to 5: 15%.
+- **W1 (the line is kept).** In every B run log₂ q₂ + r log₂ K₃ (r = 0.4, or 0.8 with the step doubled) is the same at
+  every act to within 10⁻⁹, and no bound is reached.
+- **W2 (the start and the step ratio pick the point).** Settled K₃ within 10% of 8, 16, 24, 32 for the four starts, and
+  of 14.88 for the start with the step doubled.
+- **W3.** The whole's misses within 15% of the mean J at its K, every B and C run.
+- **W4 (C determined).** C's two starts overlap in range, every condition.
+- **W5 (C's K from the laws).** Settled K₃ within 10% of 11.54, 20.12, 9.75 and K₂ within 15% of 864, 4,563, 1,210.
+
+**Kills.** W1: the cycles are not as written (a script error). W2: the kept line does not set the point, and something
+else does. W3: as before. W4: handing down the whole's own J does not determine the nest. W5: the fifth-root law is
+wrong.
+
+**What it cannot show.** The series' own model. That the middles' criterion is the whole's J is a premise with no number
+in it, like the whole's own; C is determined, which says nothing of whether a thing hands its J down. The step ratio and
+the start are the script's, and W2 is about the script, which is the point: in the handed closure the point is not the
+thing's. A pair of integrators driven by one error keeping a line is classical.
