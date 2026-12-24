@@ -1,3 +1,10 @@
+*The scrolling explainers retired (24 Dec 2026, Tom: "retire them.").* The nineteen explainers written in draw from the
+essays (29 Oct to 25 Nov) had fallen behind the corrected essays, which are working notes for AI now. `explainers.html` is
+gone, with its links on `essays.html` and `demos.html` and its part of the smoke test; draw takes the scenes down in its own
+repository. Essay 10's card keeps its link to the Tangent Bridge explainer, which is about draw's format and stays. The
+page as it stood is in the history at 9bb6edf2; SPN's entries that name it (R610, R611, R746 to R750 among them) are the
+record.
+
 *`plans/next-read.md` (24 Dec 2026, Tom: "yes, go back to the write"; ruled the same day, R1831).* What the next read is once a place is kept. A
 kept place's two ends are not across from each other, so not a relation space by themselves. On from there by a move,
 the next home at its middle, a bit a read; or by the handover, a stretch and no move, log₂ K. The same record at K = 2.
