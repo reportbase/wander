@@ -14328,6 +14328,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   model on one page" puts in two things for the read and not three, four in all, with one naming; its table's rows,
   §2 "One premise in place of two", "If some place were preferred" and "The K places in place of the clause" follow;
   C0.4, C0.5 and C2.27; the state page's premises.
+- **The later passages brought to R1830** (24 Dec 2026; Tom: "yes, correct the later passages to match R1830"): *Reads
+  and Writes*' Opening, §1, §2, §3, §5, §7 and Closing now put in, for the read, a third possible and K places on every
+  read, and say that no place or member preferred, one place across and the linear rule come out; where a pair alone is
+  meant, what a pair needs is kept. C0.4, C2.2 and C5.19, and the state page's list of premises. No ruling changed and
+  no new number (R1698).
 - **R1830's argument written for a specialist** (24 Dec 2026; Tom: "yes, write the note for a specialist";
   `papers/k-note.pdf`, `plans/k-for-across.md`): its ending is shorter, a count of the lots small moves sort the
   places into, in place of limits of reflections. A second Claude found no step wrong; no mathematician has read it.

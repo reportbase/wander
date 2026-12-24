@@ -1038,3 +1038,12 @@ page's one thing for the write is now that something keeps one place of the K an
 old step, that the kept place's two ends are the next read, is gone, since they do not lie across from each other. §5
 has "What the next read is": by a move, a bit a read; by the handover, a stretch, put in. The table gains a row. C0.4,
 C0.5 and C5.1 changed, C5.22 added; the state page's premises too. No new number (R1698).*
+
+*24 December 2026: the later passages that say what is put in brought to R1830 (Tom: "yes, correct the later passages to
+match R1830"). They still put in that neither a nor b is preferred, or that no place is, or the linear rule, which now
+come out of a third possible and K places on every read. Changed: the Opening, §1 "The relation space is what is read",
+§2 "Its thumb is 1" and "What is put in, what is not known, and what is ours", §3 "The read by itself", §5 "What the
+vantage has" and "From the single vantage", §7 "The turn, and the premise it carries", the Closing's account of the
+chain and its open question on a pair. Passages about a pair alone keep what a pair needs. C0.4, C2.2 (now `exact` and
+not `premise`) and C5.19 changed; the state page's list has the two premises and, apart, what comes out. No ruling
+changed and no new number (R1698).*
