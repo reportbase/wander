@@ -13298,6 +13298,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **BRS run 4, why the half's excursions are short: one of four held** (24 Dec 2026; Tom: "plan BRS run 4, why the
+  half's excursions are short"; four predictions committed first, e68b2f9): the argument, that the half leaves by the
+  first slot past the corner and so goes shallow, is wrong: the half leaves by a larger step (median log₁₀ |mid| 0.45 to
+  0.48 against 0.30 to 0.33 at K = 32 to 128) and reaches as high (E1 to E3 killed); length rises with height (E4,
+  Spearman 0.79 to 0.98); seen after, most excursions of either are 1 to 4 acts, and the quarter's advantage is a tail
+  of long ones (those over 20 acts hold 0.57 to 0.81 of its time above the floor against the half's 0.41 to 0.68), why
+  not tested; held with R1809, not ruled.
 - **BRS run 3, how much a write dims the pans: three of four held** (24 Dec 2026; Tom: "plan BRS run 3, how much a write
   dims the pans"; four predictions committed first, d1a1a1f; KSW run 4 reproduced to the act): a write frees the browse
   by flipping the next act, dimming the next read's inner pans and never the outer (Spearman −0.927, acts at the floor

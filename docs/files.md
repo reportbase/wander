@@ -1,16 +1,19 @@
 *`plans/brs-plan.md` and `runs/brs/` (24 Dec 2026, Tom: "record the leftover, then test why the browse rests"; "plan BRS
-run 2, which way the kept slots lean"; "plan BRS run 3, how much a write dims the pans"; held with R1809, not ruled).*
-BRS run 1 ran `browse-cycle.html`'s own code headless (K 8 to 128, KSW's five streams, not written, own slot, quarter;
-2,000 acts) against six predictions committed first (55d2f4a): every one killed, three by one run. Unwritten, the reads
-at rest are alike and at K = 8 the two slots by home are kept in turn; the slot write at K = 64 and 128 sits at the
-floor with its reads unlike, so "at rest", the thumb at the floor, counts a still browse and one held at the finest
-scale. Driver `brs.mjs`, output `run1.txt`, per run `run1.json`. BRS run 2 (`brs2.mjs`, `run2.txt`, `run2.json`;
-predictions 84b97a8): three of four held; the floor holds a browse whose kept slots lean inside the corners (Spearman
-0.980), kept where the paint by home is bright, still or wandering; outward acts come with it still bright, the near pan
-dimmed by the write and outweighed by the outer slots, which hold the stream at larger scales. BRS run 3 (`brs3.mjs`,
-`run3.txt`, `run3.json`; predictions d1a1a1f; KSW run 4 reproduced to the act): three of four held; a write frees the
-browse by dimming the next read's inner pans until the outer win (Spearman −0.927); a mark takes its span's mean, so a
-wider one can dim less; the quarter is best because its excursions last, not because it flips most.
+run 2, which way the kept slots lean"; "plan BRS run 3, how much a write dims the pans"; "plan BRS run 4, why the half's
+excursions are short"; held with R1809, not ruled).* BRS run 1 ran `browse-cycle.html`'s own code headless (K 8 to 128,
+KSW's five streams, not written, own slot, quarter; 2,000 acts) against six predictions committed first (55d2f4a): every
+one killed, three by one run. Unwritten, the reads at rest are alike and at K = 8 the two slots by home are kept in
+turn; the slot write at K = 64 and 128 sits at the floor with its reads unlike, so "at rest", the thumb at the floor,
+counts a still browse and one held at the finest scale. Driver `brs.mjs`, output `run1.txt`, per run `run1.json`. BRS
+run 2 (`brs2.mjs`, `run2.txt`, `run2.json`; predictions 84b97a8): three of four held; the floor holds a browse whose
+kept slots lean inside the corners (Spearman 0.980), kept where the paint by home is bright, still or wandering; outward
+acts come with it still bright, the near pan dimmed by the write and outweighed by the outer slots, which hold the
+stream at larger scales. BRS run 3 (`brs3.mjs`, `run3.txt`, `run3.json`; predictions d1a1a1f; KSW run 4 reproduced to
+the act): three of four held; a write frees the browse by dimming the next read's inner pans until the outer win
+(Spearman −0.927); a mark takes its span's mean, so a wider one can dim less; the quarter is best because its excursions
+last, not because it flips most. BRS run 4 (`brs4.mjs`, `run4.txt`, `run4.json`; predictions e68b2f9): one of four held;
+the half's excursions are not shallow (a larger first step, as high), length rising with height; the quarter's advantage
+is a tail of long excursions, why not tested.
 
 *`runs/written-levels/leftover.py` (24 Dec 2026, Tom: "its own leftover"; "record the leftover"; held with R1809, not
 ruled).* A cycle's next act reads the whole again about the kept slot's middle: one bit finer than it wrote, the
