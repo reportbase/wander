@@ -162,3 +162,33 @@ excess is in the order of the steps: with the same steps shuffled it goes (X4). 
 X2). The steps come in spells of size, which a single mean time to leave a slot does not carry. Shuffling did not mend
 the slope (X3): at a bit or less, with slots as wide as the steps, the law runs off on independent steps too.
 
+
+### Run 3: predictions (24 Dec 2026, Tom: "plan the spells test"; written and committed before the run)
+
+**The law written over spells.** Run 2 found the wind's step sizes coming in spells, hours long, and the excess of
+misses over the law going when the steps are shuffled. The law took one mean time to leave a slot, T, over all starts.
+Written over spells, each spell k (a share p_k of the acts) has its own T_k(w) and rate r_k = π²/(8T_k). The spells are
+classed by the wind's speed at the act, the variable Z4 used: thirds of the speeds over the record (bad speeds left
+out), measured, not taken from the direction. At each cadence the script measures T_k(2⁻ⁿ) from the starts (every 10th
+act) whose speed lies in class k, the stream followed on across class changes, on run 1's grid.
+
+**Two limits, worked.** If the spells change faster than the cycle settles, it misses at the average of the rates, R(n)
+= Σ p_k r_k(n), and settles where R meets J: **n_s**. If they are slow, it settles in each at its own **n_k**, where r_k
+meets J, and its mean depth is **n̄ = Σ p_k n_k**. Near a depth the found n goes as −log₂(rate)/(2 + a), so by Jensen's
+inequality n_s ≤ n̄ ≤ n_m: averaging the rates sits below averaging their logs, which sits below run 1's rate from the
+mean T. The cycle settles to depth 2 in 25 to 100 acts and the spells last tens of acts (|step| correlation +0.22 six
+acts on, +0.09 at thirty-six), so it is between the limits. With MBY's bursts lowering the depth by up to a quarter bit
+and jumps lifting it by up to 0.08, the band is **[n_s − 0.25, n̄ + 0.08]**.
+
+- **S1 (the spells carry the excess).** At each cadence the cycle's miss rate, (misses/J)·J(2ᵐ) at the depth found m,
+  over the spell-written rate R(m), lies in [0.8, 1.6], X4's range (memoryless jumps 8/π² times bursts of at least 1, up
+  to MBY's 1.53); run 1's ratio was 2.59 to 1.33.
+- **S2 (the depth lies between the limits).** At each cadence the depth found lies in [n_s − 0.25, n̄ + 0.08].
+- **S3 (each spell its own depth).** At cadence 1 the cycle's mean depth over the acts in each speed third lies in [n_k
+  − 0.5, n_k + 0.25] (MBY's band about the slow limit for that third).
+
+Kills: S1, the speed's spells do not carry the excess (the spells are in something the speed does not class, or the
+reading is wrong); S2, the depth does not lie between the two limits; S3, a spell's depth is not set by its own first
+passages. Run 2 left the law running off at a bit or less on independent steps (X3); at cadence 8, n_m was 1.43 and the
+found depth above it, so S2 is least sure there. Script `runs/mbm/mbm3.py`, output `run3.txt`; the same zip.
+
