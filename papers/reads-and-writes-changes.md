@@ -837,3 +837,8 @@ state page with it.*
 the Opening: five things put in and what follows from each. §3 gains "The join in place of the peak", and the Opening
 says the joined ring gives the second of its two premises. C0.4 and C3.11 added, the state page with them; no ruling
 changed.*
+
+*24 December 2026: the Opening trimmed (Tom: "yes, trim the Opening"). What the first page now says is cut from it,
+and what a section says at length: the read, the ring, the orientation and the reads in space, a write in part and
+what making one does, the cycle, and the premises told a second time. Kept: the swing, the paper's words, the two
+vantages, the mechanism, the order, what is claimed and where it stands. No claim or ruling changed.*
