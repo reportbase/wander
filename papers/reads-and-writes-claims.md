@@ -179,7 +179,7 @@ C16 by section, then CL for the Closing.
 | C4.15 | A record of reads from one home is no aggregate: it fixes a further read with its reads a few times finer whatever n (3.4 times for a fifth missed, 8.25 for a tenth). Telling the count of n facings needs K growing as √(n − 1), n·J level, the level the criterion's. | exact | `runs/facings-write/aggregate.py` | none | R1808, R1807, R1804 | §4 "J and the count of facings" |
 | C4.16 | If a thing is written in levels, a cycle tells whether its write held by reading again one bit finer (exact), finds from that count the K its writes need (the parts' about 1.2√m times the whole's at a fifth missed), and, nested, K flows up as a bound and the criterion down, only the whole's chosen. Whether things are written in levels is held. | measured | `runs/written-levels/leftover.py`; `plans/cfk-plan.md` | none | R1809, R1804, R1671 | §4 "If a thing is written in levels" |
 | C4.17 | Geometry fixes J at every K and makes no test, so whether a K is too small is physics' to say. | reading | | none | R1810, R1801, R1804 | §4 "Whether K is too small is physics' to say" |
-| C4.18 | The K at which a thing holds differs widely between physical systems, and each finds its own: expected, not shown. | open | `runs/scm/scm.py`; `runs/owj/owj.py` | none | R1810 | §4 "Whether K is too small is physics' to say" |
+| C4.18 | The K at which a thing holds differs widely between physical systems, and each finds its own: expected, not shown. | open | `runs/scm/scm.py`; `plans/owj-plan.md` | none | R1810 | §4 "Whether K is too small is physics' to say" |
 
 ### §5. The cycle
 
