@@ -10606,14 +10606,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   wording: point and band are one thing; a found K moves when enough failures come together, so it is a band to a
   wait too short for that and a point to a longer one; how many must come together, and how likely each is, are the
   thing's. Added the same day after the rings (SCR; of the sentence offered, Tom: "yes"): a band whose ends stand
-  less than one count apart is a point at any wait. Seen in small superconducting rings, where the wait takes little
-  off; in large thin ones the wait closes the band (`plans/scr-plan.md`). Closes the part R1811 left open. What is
-  left of a band turns on ln T over nD₀, T the wait in blocks, n the acts taken together for a move, D₀ the rarity
-  of a move where both failures are equally common. Rests on parts made by us (`runs/pob/`, five predictions written
-  first, all held), no evidence about the world. Put in: that K moves only when a share of a block fails, and
-  independent failures. Not shown: that the turning cylinders' rolls are kept so. The law is classical (Cramér 1938;
-  Chernoff 1952; Néel 1949 for magnet grains); the reading not searched. Refines R1811, R1810. No new number
-  (R1698).
+  less than one count apart is a point at any wait. Changed the same day after PBC (Tom: "yes, change the last
+  sentence of R1812"), that sentence now ends: if a whole count stands between them, and if none does the count goes
+  back and forth. Seen in small superconducting rings, where the wait takes little off; in large thin ones the wait
+  closes the band (`plans/scr-plan.md`). Closes the part R1811 left open. What is left of a band turns on ln T over
+  nD₀, T the wait in blocks, n the acts taken together for a move, D₀ the rarity of a move where both failures are
+  equally common. Rests on parts made by us (`runs/pob/`, five predictions written first, all held), no evidence
+  about the world. Put in: that K moves only when a share of a block fails, and independent failures. Not shown:
+  that the turning cylinders' rolls are kept so. The law is classical (Cramér 1938; Chernoff 1952; Néel 1949 for
+  magnet grains); the reading not searched. Refines R1811, R1810. No new number (R1698).
 - **R1811** (24 Dec 2026; Tom: "yes, work on what makes a system find its K"; "yes, test it on a sixth system"; of
   the wording offered, "yes, record the ruling"). The wording: a K is handed where it is a whole number already in
   the law, and found where it is what one amount is to another, with something against it on both sides; whether a
@@ -13824,6 +13825,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   evenness of the stays tells the two apart. R1812's last sentence needs a whole count between the ends; whether to
   add it is left to Tom. No evidence about the world, no new number (R1698). `plans/pbc-plan.md`, `runs/pbc/`, claim
   C4.24.
+- **R1812, its last sentence changed** (24 Dec 2026; Tom: "yes, change the last sentence of R1812"): a band whose
+  ends stand less than one count apart is a point at any wait if a whole count stands between them, and if none does
+  the count goes back and forth. From PBC (`plans/pbc-plan.md`, C4.24), on parts made by us; no evidence about the
+  world, no new number (R1698). *Reads and Writes* §4, C4.21, the state page and `CLAUDE.md` with it.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

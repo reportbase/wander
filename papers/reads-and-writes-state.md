@@ -119,8 +119,8 @@ Held, not ruled:
    kind, a count drawn by chance, is now in R1811, on one case. Open: whether the three are all there are. Tried on
    the turning ring of fluid, a K (C4.23; `plans/rof-plan.md`), a quiet ring's band does not wear with the wait, as
    the law has it. Some quiet rings go back and forth between two counts. On parts made by us (C4.24;
-   `plans/pbc-plan.md`) a band with no whole count between its close ends does so and never rests, so R1812's last
-   sentence needs a whole count between them. Open: whether to add it; and which the fluid's rings are.
+   `plans/pbc-plan.md`) a band with no whole count between its close ends does so and never rests, which R1812 now
+   says too. Open: which the fluid's rings are.
 
 From the Parts II and III read-through (23 Dec 2026):
 7. §16, "What counts", quotes Tom's "The stretch goal is new results, and that now seems more and more likely", which

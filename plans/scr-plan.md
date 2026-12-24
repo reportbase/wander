@@ -125,3 +125,7 @@ count apart is a point at any wait. Where this page says R1812 has nothing of it
 **Correction, 24 December 2026** (found rereading §4). "Why rings" takes the count of turns as a found K. It is a
 times round, q, and not K places, as `plans/own-k.md` has it for a flow trapped round a ring. So the run tries how a
 found count gives way, which is R1812's subject, and shows nothing of a K. The scores stand.
+
+**Changed, 24 December 2026** (R1812; Tom: "yes, change the last sentence of R1812"): the sentence added after this
+run now ends, *if a whole count stands between them, and if none does the count goes back and forth*
+(`plans/pbc-plan.md`). The scores stand.

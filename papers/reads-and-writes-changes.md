@@ -796,6 +796,10 @@ Minkowski's law has no density is Denjoy's as well as Salem's, the map Daniels's
 Isola's family is this one exactly (`runs/euc/family.py`). §2: the doubling's fair digits are had under one law only.
 Haar 1933 was listed twice. No claim changed.*
 
+*24 December 2026: R1812's last sentence changed (Tom: "yes, change the last sentence of R1812"): a band whose ends
+stand less than one count apart is a point at any wait if a whole count stands between them, and if none does the
+count goes back and forth. §4, claim C4.21 and the state page with it.*
+
 *24 December 2026: six small faults put right (Tom: "yes, fix the six small faults"). §8, "A is a zoom": the read is
 counted in the thumb, from where the orientation gives (R1757), where it said the thumb places the read. The Closing's
 "Is the thing read put on the nexus?" said "corner". The Closing's "Searched for" and §16's "The π-free core, exact" say

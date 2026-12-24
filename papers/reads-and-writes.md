@@ -1103,11 +1103,12 @@ searched.
 
 *Point and band are one thing* (R1812). A found K moves when enough failures come together, so it is a band to a wait
 too short for that and a point to a longer one. How many must come together, and how likely each is, are the thing's.
-A band whose ends stand less than one count apart is a point at any wait. A K in a band is not held for good. Its
-moves are only rare: with n acts taken together for a move and a share q of them needed, the chance is about e^(−nD),
-D = q ln(q/p) + (1 − q) ln((1 − q)/(1 − p)), p the chance of one failure (Cramér 1938; Chernoff 1952). So a wait of T
-blocks wears the band in from both ends, and what is left of it turns on ln T over nD₀, D₀ being D at the K where both
-failures are equally common, the one point above. Well under 1 it is a band that keeps its past, well over 1 a point.
+A band whose ends stand less than one count apart is a point at any wait if a whole count stands between them, and if
+none does the count goes back and forth. A K in a band is not held for good. Its moves are only rare: with n acts
+taken together for a move and a share q of them needed, the chance is about e^(−nD), D = q ln(q/p) + (1 − q) ln((1 −
+q)/(1 − p)), p the chance of one failure (Cramér 1938; Chernoff 1952). So a wait of T blocks wears the band in from
+both ends, and what is left of it turns on ln T over nD₀, D₀ being D at the K where both failures are equally common,
+the one point above. Well under 1 it is a band that keeps its past, well over 1 a point.
 
 On parts made by us two pasts were begun at the two ends and run on (`runs/pob/pob.py`; five predictions written
 first, all held). At one shaking and one wait, 25 acts together left 1% of the band and 400 left 58%. Shaken four
@@ -1151,12 +1152,12 @@ A point can stand between two counts (`plans/pbc-plan.md`; `runs/pbc/pbc.py`, fi
 held). On parts made by us, with the band's ends half a count apart, the count rests where a whole one stands between
 them, 0.987 of the time in the case run. Move both ends by half a count, so that none does, and it never rests: it
 goes from the one below to the one above and back at nearly every block, and the more must fail together the more
-exactly. So that last sentence of R1812 needs a whole count between the ends. With two counts between them, which both
-hold, the ring goes back and forth as well, but by chance and more seldom the more must fail together. The two are
-told apart by the stays, even as a clock's in the first and spread as much as their mean in the second. Which the
-rings of fluid are, if either, is not known, since none of the papers opened gives it. That steps larger than the gap
-make a thing hunt back and forth is known of controls, and going by chance between two states that hold is Kramers's
-(1940); the reading is not searched. The rule that K moves by one a block is put in.
+exactly. That is why R1812's last sentence asks for a whole count between the ends. With two counts between them,
+which both hold, the ring goes back and forth as well, but by chance and more seldom the more must fail together. The
+two are told apart by the stays, even as a clock's in the first and spread as much as their mean in the second. Which
+the rings of fluid are, if either, is not known, since none of the papers opened gives it. That steps larger than the
+gap make a thing hunt back and forth is known of controls, and going by chance between two states that hold is
+Kramers's (1940); the reading is not searched. The rule that K moves by one a block is put in.
 
 *If a thing is written in levels* (R1809). If a thing is written in levels, each level's kept values composed into the
 next, three things follow for a cycle, and none needs a comparer outside it. First, a cycle tells whether its last write

@@ -30,6 +30,10 @@ their own K: five looked at, two do, one of them within a band. `count.py` (unde
 the finest K a sheet of magnets holds against heat and the count of a crystal's faces. *Reads and Writes* §4, claim
 C4.18.
 
+*R1812's last sentence changed (24 Dec 2026, Tom: "yes, change the last sentence of R1812").* A band whose ends stand
+less than one count apart is a point at any wait if a whole count stands between them, and if none does the count goes
+back and forth. From PBC, below.
+
 *`plans/pbc-plan.md` and `runs/pbc/` (24 Dec 2026, Tom: "yes, test the point between two counts").* Whether a count
 can have none to rest at: `law.py` (the exact chances), `pbc.py` (the reads drawn; `bands` for its bands), `check.py`.
 All five held; R1812's last sentence needs a whole count between the ends.
