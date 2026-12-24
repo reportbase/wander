@@ -1,7 +1,7 @@
 # What the next read is, once a place is kept
 
-*Working note, 24 December 2026 (Tom: "yes, go back to the write"). Exact mathematics, no data. Not ruled, and the
-paper is unchanged. Script and output: `runs/next-read/`. A second Claude, briefed to break the first draft, found it
+*Working note, 24 December 2026 (Tom: "yes, go back to the write"). Exact mathematics, no data. Ruled the
+same day, R1831. Script and output: `runs/next-read/`. A second Claude, briefed to break the first draft, found it
 wrong in two places; "Put right", at the end.*
 
 **The question.** The paper's first page puts in one thing for the write, that something in the world keeps one place
@@ -117,12 +117,14 @@ to be near; a home near gives a bit. It also said a pair alone cannot go on with
 by the pivot moved, which the paper had. And its table set the near axis against a 2K-fold step alone, and not the
 paper's K-fold one.
 
-## If it is ruled
+## Ruled, 24 December 2026 (R1831)
 
-The wording offered: *The two ends of a kept place do not lie across from each other, so they are not by themselves the
-next relation space. What makes a cycle is that a kept place sets the next read. It can do so by a move, the next home
-at the kept place's middle, which leaves one bit a read. Or the kept place is laid over the whole by the handover,
-which leaves log₂ K bits and is a stretch, no move, and is put in. At K = 2 the two leave the same record.*
+Tom, of the wording offered: "yes, record the ruling and change the first page".
 
-It would refine R1645, and change the first page's paragraph on the write to say: *something in the world keeps one
-place of the K, and the next read is taken from it.*
+> The two ends of a kept place do not lie across from each other, so they are not by themselves the next relation
+> space. What makes a cycle is that a kept place sets the next read. It can do so by a move, the next home at the
+> kept place's middle, which leaves one bit a read. Or the kept place is laid over the whole by the handover, which
+> leaves log₂ K bits and is a stretch, no move, and is put in. At K = 2 the two leave the same record.
+
+It refines R1645. The paper's first page now says: *something in the world keeps one place of the K, and the next read
+is taken from it.*

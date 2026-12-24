@@ -85,9 +85,17 @@ both leaves room for a third (§2, "Which pairs a third could join").
 - *The distortion.* A read of K places misses J of the whole, 0.189 at K = 2 and falling as 1/K² (§4; R1804).
 - *The rest is paint.* Whatever shows up in the K places says nothing of any line above (§2; R1695, R1705).
 
-**Put in for the write.** One thing: something in the world keeps one place of the K (§4; R1746). The place kept has
-two ends, two ends are a relation space, and that is the next read. So there is a cycle, log₂ K bits a write, and a
-record that has an order (§5).
+**Put in for the write.** One thing: something in the world keeps one place of the K, and the next read is taken from
+it (§4, §5; R1746, R1831). So there is a cycle, and a record that has an order (§5). The next read is not the kept
+place's own two ends, since they do not lie across from each other. There are two ways on (§5, "What the next read
+is").
+
+- *By a move.* The next home stands at the kept place's middle, and the stage is as it was. Each further read then
+  leaves one bit, whatever K is.
+- *By the handover.* The kept place is laid over the whole again, and each read leaves log₂ K bits. That is a stretch,
+  which no move is, so where it is used it is one thing more put in.
+
+At K = 2 the two leave the same record of a thing that holds still.
 
 **Put in for size.** One thing: the 1 is a length (§6; R1766). Then there are amounts, a total, the circle and π,
 which are geometry's (Part II).
@@ -107,13 +115,14 @@ is open. The open cells are where to push.
 | **No mixture**, for a pair | Any increasing rule that keeps the exchange, with a density for each, the lemniscate's among them. With three members, the powers s^k alone, one stage under other names. | §2, "What the first premise comes out of"; exact, classical | Things that move by another rule: a swing whose pull is not in proportion does (§2, "Which pairs a third could join"). That is their play and not the read's. What else does is not looked for. |
 | **One name preferred** | A thumb of t: the nexus's edge moves to s = t, and swapping the names no longer keeps the law. The exact points are four, six or two, by t² (R1787). | §2, "Its thumb is 1"; §6a; exact | Nothing by itself: what moves a thumb is amounts, the paint's (§5a). |
 | **K places on some reads between members and not on others**, so that c can stand apart from a and b | How c stands to the other two follows any law at all. With the read about c still having its K places, for every K, the pair a, b keeps its Cauchy, the same at every share of c. With no read having them and only the names alike, the pair keeps its nexus as median and nothing else. | §2, "If some place were preferred"; exact | None seen: no read of the pair could tell that c stands apart. |
-| **K places that do not end at what lies across**, so that a home has more than one place across on a read, or, for a pair alone, a ring closed by more than a renaming | 1/(1 + αs + s²), α above −2. Each has K like places and its median at the nexus. α = 2 is two buckets, flat on the chord; above 2 is a boost. | §2, "One premise in place of two"; §3, "A renaming in place of the peak"; exact | With three members alike, α is their reach ℓ apart: 2 cos ℓ on a stage bent like a ball, 2 on a flat one, 2 cosh ℓ on one bent like a saddle (§2, "One premise in place of two"). α is also twice how far a and b are the same stuff (§3, "What α is"). That K places on every read give the rest for the whole relation space rests on two theorems of Salzmann's and an argument between them that no mathematician has read (§2, "The K places in place of the clause", "Crossing names the ratios"). With K places that hold them on some reads and not on others there is one more kind, a band with a half twist: three members alike are on it for α between −2 and −1, its closed reads keep the Cauchy, and its open ones have no K places that hold them (§2, "The read on the twisted band"). Open: what a thing between 0 and 2 would be. Between −2 and 2 it is the positive side of the ratio of two correlated normals, α = −2ρ (classical, from memory), so a paint can have it. |
+| **K places that do not end at what lies across**, so that a home has more than one place across on a read, or, for a pair alone, a ring closed by more than a renaming | 1/(1 + αs + s²), α above −2. Each has K like places and its median at the nexus. α = 2 is two buckets, flat on the chord; above 2 is a boost. | §2, "One premise in place of two"; §3, "A renaming in place of the peak"; exact | With three members alike, α is their reach ℓ apart: 2 cos ℓ on a stage bent like a ball, 2 on a flat one, 2 cosh ℓ on one bent like a saddle (§2, "One premise in place of two"). α is also twice how far a and b are the same stuff (§3, "What α is"). That K places on every read give the rest for the whole relation space rests on two theorems of Salzmann's and an argument between them that no mathematician has read (§2, "The K places in place of the clause", "Crossing names the ratios"). With K places that hold them on some reads and not on others there is one more kind, a band with a half twist: three members alike are on it for α between −2 and −1, its closed reads keep the Cauchy, and its open ones have no K places that hold them (§2, "The read on the twisted band"). A kept place's own two ends, read as a pair, are such: α is √2 at K = 2 and nears 2 as K grows (§5, "What the next read is"). Open: what else between 0 and 2 would be. Between −2 and 2 it is the positive side of the ratio of two correlated normals, α = −2ρ (classical, from memory), so a paint can have it. |
 | **Moves that keep the weight alone**, and need not take reads to reads | Each read between members still has its K places, the K steps still change only the names, and the even weight can still be kept everywhere. Nearness goes: near places fly apart. | §2, "What a move has to keep"; computed at K = 2 | Whether steps that do take reads to reads could do so on some other plane of reads, if nothing were said of what lies across. With it said, none can (§2, "Crossing names the ratios"). |
 | **No side counted**, with three members | The triangle of a, b and c with none negative. It has no K places alike, and two reads need not cross in it. Each pair can still be read by itself, by mixture and the change of names, and keeps its Cauchy; that no place is preferred, nearness and mixture no longer come out. | §2, "Which side each stands on"; exact | None seen. |
 | **Places not all alike** | Any density the exchange keeps. The nexus is still its median. | §2 (R1686); exact | What sets one, if a thing has it. |
-| **One K only**, no other and no cycle, of a pair alone | The K edges, and nothing between them. A density can agree with the Cauchy at K = 2, 4 and 8 and part from it at 3, 5 and 16. | `runs/one-page/drop.py`; exact | None seen: that a third is possible closes it (§2, "One premise in place of two"), and so does the cycle repeating (§5). |
+| **One K only**, no other and no cycle, of a pair alone | The K edges, and nothing between them. A density can agree with the Cauchy at K = 2, 4 and 8 and part from it at 3, 5 and 16. | `runs/one-page/drop.py`; exact | None seen: that a third is possible closes it (§2, "One premise in place of two"), and so does the cycle repeating by the handover (§5). |
 | **No last place**, K without end | The relation space itself: no slot, no bit, J = 0. | §3, §4 (R1804, R1707); by definition | None seen. |
 | **Nothing keeps a place** | Reads, with no record, no order and no cycle. | §4, §5; by definition | What does the keeping in general (R1713). |
+| **A place kept, and the next read not taken from it** | A row of reads that stand alone. With their homes set beforehand, n of them tell a thing that holds still on a pair's ring to log₂ 2nK bits at most, where a kept place setting each next read gives a bit a read or more, without end. | §5, "What the next read is" (R1831); exact | What in the world makes a next read start from what was kept. |
 | **A place kept in part** | A share of a write, held between the two that met. | §4 (R1750); quantum mechanics put in | How one answer comes to be left. |
 | **The 1 not a length** | How a and b stand, and no amount, total, circle or π. | §6 (R1766); by definition | None seen. |
 | **The 1 a wrong length** | Every amount off by the one factor B*/A. | §6, §9 (R1613); exact | None seen. |
@@ -258,7 +267,8 @@ one end of the chord, and which end that is comes with the orientation (R1744, R
 
 **The relation space is what is read.** It is the set of all possible ways relation a and relation b stand relative to
 each other (R1684). A thing is a write (§4); a write leaves which place was kept, at K = 2 a bit, which of two ends; and
-two ends named are a relation space, every way they stand, which is the next read (R1645, R1679). What the series is
+two ends named are a relation space, every way they stand (R1645, R1679). The next read is taken from the place kept
+(§5; R1831). What the series is
 about is this, in its plainest form: what a read holds is a relation space. It is not a separate premise: the single
 vantage, forced, has a relation space (§5; R1719). The classical echoes are Leibniz's space as relations, Kant's space
 given before experience and Rovelli's relational quantum mechanics (R1672). What the series adds is that one specific
@@ -1028,7 +1038,7 @@ The three are what a single vantage is, which is why they come together (R1703).
 equal shares of the whole are laid about a unit, so many of them, and without the map the slots have no equal shares
 and the nexus no exchange to fix it. The pattern is §5's, a bit and its relation space each implying the other
 (R1645). Capacity alone does not make the map the Cauchy, since any density can be cut into K equal shares; the cycle
-repeating does, the kept slot laid over the whole again, and the Cauchy is the one map the same after it (§5; CBU;
+repeating by the handover does, the kept slot laid over the whole again, and the Cauchy is the one map the same after it (§5; CBU;
 Chin, Jung and Markowsky 2019). That is §2's premise stated as the cycle's. The package is the reading of classical
 quantization.
 
@@ -1232,7 +1242,8 @@ photon is read and one of two answers is left, and how one comes to be left is n
 slots can leave it, and so can log₂ K reads at K = 2 put together, a bit each: a byte, a write of 256 slots, is one read
 of 256 or a synthesis of eight (R1664, R1821). Two ways of synthesis give the same write bit for bit (BYS run 1): the
 **pivot moved**, each new read laid at the nexus of the half kept so far, as parallax moves a standpoint; and the
-**paint moved**, the handover laying the kept slot over the whole relation space again (§5). Against a moving stream
+**paint moved**, the handover laying the kept slot over the whole relation space again (§5). The first is a move and
+the second a stretch, put in where it is used (R1831). Against a moving stream
 they part. With the same reads and the same count the pivot moved holds deeper, on the first-passage law, and its misses
 come less in bursts, while the fixed slots of the paint moved are left and entered again at their edges; what the pivot
 moved gives up is the address, its write the record of its moves (`runs/rtm/rtm.py`; on the wind at Jena by a tenth of a
@@ -1547,15 +1558,45 @@ The section goes in five parts: the cycle, a bit and the relation space it impli
 closes when there are three members; how the ring and the map follow from the single vantage; and the cycle run. How
 the next act is set is not shown; a mechanism that could set it has a section of its own (§5a).
 
-**A bit and its relation space imply each other.** A write leaves which place was kept, a bit at K = 2, and, by moving
-the pivot, fixes the next read's two ends; a bit picked implies its relation space, two ends and every way they relate,
-which is the next read (R1645). The bit implies the space, never its weight: the weight is the premise of §2. Nothing
+**A bit and its relation space imply each other.** A write leaves which place was kept, a bit at K = 2, and the next
+read is taken from it (R1831). A bit's two values, named, are two ends, and every way those relate is a relation space
+(R1645). The two ends of the place kept are another thing, and are not one by themselves (below). The bit implies the space, never its weight: the weight is the premise of §2. Nothing
 carries the discrete over to the continuous; the pick implies it. The classical pieces are superposition, the interval
 of chances and the convex hull; the reading is the series'.
 
+**What the next read is** (R1831). A relation space's two ends lie across from each other, K steps apart (§2; R1830).
+A kept place's two ends are one step apart. Take them by themselves as a and b, and every mixture of them has the
+weight 1/(1 + αs + s²), with α √2 at K = 2, √3 at K = 3, and nearing 2, two buckets, as K grows (α is 2 cos ℓ, as in
+§2, their reach ℓ one step). So they are not the next relation space, and the smaller the place kept, the nearer they
+are to two lots of one stuff. It is the second kind of R1670, a stretch between two picked points, which has no
+horizon. What makes a cycle is that the kept place *sets* the next read, and it can do so in two ways.
+
+*By a move.* The next home stands at the kept place's middle, with the same K. This is the pivot moved (§4). One edge
+falls in the place, at home, and the thing is on one side of it or the other: one bit, and the same again without end.
+It is never more than one, for a pair, since the next edges are as far apart as the first kept place is wide. So for a
+pair a K above 2 leaves log₂ K bits at the first read and one at each after it.
+
+*By the handover* (below). The kept place is laid over the whole again, and every read leaves log₂ K bits. Moves keep
+how near two places are (R1826), and this takes two ends one step apart to two that lie across, so it is no move. It
+keeps the even weight and not mixture; a mixture of the ends would keep mixture and not the weight; nothing keeps
+both. It is a gear, as a minute hand lays each hour over the whole dial by going twelve times as fast. So where a
+passage uses it as the cycle, it is put in, and that the world does it from one read to the next is not shown.
+
+At K = 2 the two ways leave the same record of a thing that holds still, bit for bit (BYS run 1). With a third there
+is a way to use a larger K by moves alone, for a thing on the pair's own ring: not home but the axis, the member
+outside the pair, stands near the kept place, about a quarter of the place's width off the ring, and all the edges
+right round pass close by. At K = 2 that cuts the place in four alike, exactly.
+
+Keeping adds little by itself. Sixteen reads at K = 2 with their homes set beforehand tell a thing on the pair's ring
+to 6 bits at most. By the move the kept place is needed, since without it there is no next home; by the handover one
+rule can serve whatever was kept, and runs on with the record dropped. Which rule was used is in no record, and is kept
+with its key (§10; R1783, R1784). None of this picks a K for a thing (R1796). Checked in fractions, the axis's table by
+search (`plans/next-read.md`, `runs/next-read/check.py`); questions set by the last answer going deeper than questions
+set beforehand is a commonplace of searching, and the reading was not searched for.
+
 **One pair, two uses.** The pair {0, 1} is the same in both acts (R1647). Read, its ends bound the relation space
-between any two members, the density over it, the nexus their equal share; written, the record keeps one end, and the
-old nexus becomes an end of the next read. Bits are read over a continuum and written as a choice, the continuum being
+between any two members, the density over it, the nexus their equal share; written, the record keeps one end, and,
+by the handover, the old nexus becomes an end of the next read. Bits are read over a continuum and written as a choice, the continuum being
 the relation space's and its map's and the read a ring of K places (R1707); the read is not "a continuous bit", since
 "bit" is the record (R1644). Only under the Cauchy is the next read's structure the same again (CBU).
 
@@ -1572,7 +1613,8 @@ exchange swaps the two ends, so which is home is the chart's choice (on the chor
 Through the pair a read of capacity K meets infinity, the last slot's far edge, reached in K equal steps and met again
 every cycle (R1648).
 
-**The handover.** After a write keeps a half, that half is laid over the whole relation space again. The focused half,
+**The handover.** After a write keeps a half, that half is laid over the whole relation space again, a stretch and one
+of the two ways on (R1831). The focused half,
 from home to the nexus, is laid by s ↦ 2s/(1 − s²): home stays home and the old nexus goes to the horizon. The diffuse
 half, from the nexus to the horizon, is laid by s ↦ ½(s − 1/s): the old nexus becomes home and the horizon stays the
 horizon. Either way the kept half's own middle, √2 − 1 or √2 + 1, is the new nexus. Each is a rational map (R1653), the
@@ -4707,6 +4749,8 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
   to arrive; where a record is kept in part it is kept between the two that met (R1750). What does it in general is
   open (R1664, R1706), and so is how one answer comes to be left when a record is read (§15); what rests on it is
   provisional (R1713).
+- *What makes the next read start from the place kept* (§5; R1831), by a move or by the handover, which is a stretch.
+  A cycle needs it as much as the keeping.
 - *What sets K for a thing* (R1659), *and what would set a tick* (§15; R1698). Until one of them is named, by routes
   physics does not already tie for K (R1802, R1805), the cycle predicts nothing of its own. The second is two questions
   (§11; R1788). What makes acts even is a part that comes back, or many meetings counted, and nothing in a cycle; what

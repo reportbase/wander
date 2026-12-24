@@ -10636,6 +10636,20 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1831** (24 Dec 2026; Tom, of the wording offered: "yes, record the ruling and change the first page"). **The two
+  ends of a kept place do not lie across from each other, so they are not by themselves the next relation space. What
+  makes a cycle is that a kept place sets the next read. It can do so by a move, the next home at the kept place's
+  middle, which leaves one bit a read. Or the kept place is laid over the whole by the handover, which leaves log₂ K
+  bits and is a stretch, no move, and is put in. At K = 2 the two leave the same record.** Worked out from "yes, go
+  back to the write" (`plans/next-read.md`, `runs/next-read/check.py`). R1830 has a read's K places end at what lies
+  across, and a kept place's ends are one step apart: read as a pair they have the weight 1/(1 + αs + s²), α √2 at K =
+  2 and nearing 2 (exact). Moves keep nearness (R1826), so none lays the place over the whole; nothing keeps both
+  mixture and the even weight. By a move a pair's further read is one bit at any K. With a third, the read's axis near
+  the kept place parts it by all 2K edges, for a thing on the pair's ring only, at K = 2 exactly in four. Reads with
+  homes set beforehand tell at most log₂ 2nK bits. The first draft had home for the axis, and a pair unable to go on
+  without the handover; a second Claude briefed to break it found both. Open: what keeps a place, and what makes the
+  next read start from it (R1713). Refines R1645, whose two ends are the bit's two values, and follows from R1830.
+  Pieces classical; the reading not searched for. No new number (R1698).
 - **R1830** (24 Dec 2026; Tom, of the wording offered: "yes, record the ruling and change the first page"). **On
   each read, from any home, K places of its own hold it whole: K steps end at what lies across, and K more come
   home. With that, one place across need not be put in, nor that no member is preferred. Both come out, a, b and c
@@ -14318,6 +14332,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   `papers/k-note.pdf`, `plans/k-for-across.md`): its ending is shorter, a count of the lots small moves sort the
   places into, in place of limits of reflections. A second Claude found no step wrong; no mathematician has read it.
   No new number (R1698).
+- **R1831 recorded** (24 Dec 2026; Tom: "yes, record the ruling and change the first page"): *Reads and Writes* "The
+  model on one page", the write's paragraph and three rows of its table, one new; §1 and §4 a line each; §5 "What the
+  next read is", new, and "A bit and its relation space imply each other"; the Closing's open questions; C0.4, C0.5,
+  C5.1 and C5.22; the state page's premises.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
