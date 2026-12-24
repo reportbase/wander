@@ -3,6 +3,11 @@
 rule in today's letters: a and b are relations with no size, A and B sizes, and a conclusion that crosses names its
 bridge. No ruling changed.
 
+*`papers/k-note.tex`, `papers/k-note.pdf` (24 Dec 2026, Tom: "yes, write the note for a specialist").* R1830's
+argument in standard terms: a natural pairing without fixed points on every line, induced by a collineation, gives the
+real projective plane and SO(3). Three pages, facts used, eight steps, three questions. The one to send
+(`plans/to-do.md`); `papers/crossing-note.pdf` is the older one. Build: `pdflatex` twice, in `papers/`.
+
 *`docs/rules.md` (24 Dec 2026, Tom: "yes, shorten the rules file").* The standing rules for new writing in full, moved
 word for word from `CLAUDE.md`, which every session loads and which had grown from 39 KB to 272 KB in two weeks.
 `CLAUDE.md` keeps a line or two for each rule, in the same groups and order, about 90 KB in all; the full text stands
