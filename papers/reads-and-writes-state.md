@@ -5,6 +5,10 @@ it rests on and what is left, so that a session can begin from here and not from
 and the paper differ, the paper stands and this page is out of date: put it right. Begun 23 December 2026 (Tom: "this
 paper is for ai iteration. arrange so it's useful for that purpose.").*
 
+The work is groundwork for a new theory (Tom, 24 December 2026: "we could find new numbers, no problem, but we are
+laying the ground work for a new theory"): what is put in, what follows and where it stops come first, and a new number
+is welcome and not the measure (§16 "Numbers and the groundwork").
+
 ## How to begin a session on the paper
 
 1. `CLAUDE.md` is already loaded: its standing rules are the wording the paper must keep, newest first in each group.

@@ -12,6 +12,11 @@ evaluate and iterate on it."; 23 December 2026).
 - **What it is.** An assembly of classical pieces, read in the paper's own terms. It claims no number of its own
   (R1698). So it is evaluated by four questions: do its checks reproduce; is each classical claim the classical result;
   is each claim of the kind it says; and was what it calls "not found" said before.
+- **What it is for.** Groundwork for a new theory (Tom: "we could find new numbers, no problem, but we are laying the
+  ground work for a new theory"; 24 December 2026). It sets out the terms, what is put in, what follows from each and
+  where it stops. The theory itself is not claimed: as stated the paper predicts nothing of its own (Opening, "Where it
+  stands"). What helps most is work on that ground: a premise shown to be unneeded, or not to give what is said of it; a
+  step that does not follow; a term used two ways; a limit closed, or shown to be one.
 - **To evaluate it**, begin with `papers/reads-and-writes-claims.md`. It lists every claim with its kind
   (definition, premise, exact, classical, measured, reading, limit, open), its check or source, and how hard it was
   searched, and gives the paper's terms in standard words. `bash runs/rw-map/checks.sh` reruns the checks, all of them
@@ -4243,12 +4248,12 @@ vantage and never the thing it holds (R1642, R1694), carried into physics by the
 Tom: "It's not a small reformulation, it's the pi free version of geometry."), beside Wildberger's rational trigonometry
 (2005), π-free but with no even weight on directions; π-free proofs show it exists as a structure of its own (R1602).
 
-**Where the stretch goal stands.** Tom's words above are of 8 December 2026. As of 24 December no number of the series'
-own has been found and no route to one is known (R1698, R1802). The goal is open, and an AI reader is asked to look for
-a route (R1806). Two handles are known: tie the tick to something the cycle names, or name a thing's K before its data.
-A K counts only when two routes meet it that physics does not already tie and whose tie hangs on no criterion (R1805);
-any number counts only when its prediction was written first and met. A proposed route, or a reason there can be none,
-is a finding; a run waits until a route is named (R1698).
+**Numbers and the groundwork.** Tom's words above are of 8 December 2026. On 24 December: "we could find new numbers, no
+problem, but we are laying the ground work for a new theory". So a new number is welcome and is not what the work waits
+on or is measured by. None of the series' own has been found so far and no route to one is known (R1698, R1802). Should
+one turn up, it counts when its prediction was written first and met; a K counts only when two routes meet it that
+physics does not already tie and whose tie hangs on no criterion (R1805). No run goes looking for one until a route is
+named (R1698).
 
 The two vantages are fundamentally different and need not agree; that they typically do is found case by case, never
 owed (R1710). Drawn, they are one turn in two charts with one weight, which is why the numbers that ask no chart and
