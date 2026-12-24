@@ -74,7 +74,7 @@ what is left, where it is worked out, and what is open. The open cells are where
 | --- | --- | --- | --- |
 | **No mixture**, for a pair | Any increasing rule that keeps the exchange, with a density for each, the lemniscate's among them. With three members, the powers s^k alone, one stage under other names. | §2, "What the first premise comes out of"; exact, classical | Whether anything in the world composes by another rule. |
 | **One name preferred** | A thumb of t: the nexus's edge moves to s = t, and swapping the names no longer keeps the law. The exact points are four, six or two, by t² (R1787). | §2, "Its thumb is 1"; §6a; exact | Nothing by itself: what moves a thumb is amounts, the paint's (§5a). |
-| **Closed, but by more than a renaming** | 1/(1 + αs + s²), α above −2. Each has K like places and its median at the nexus. α = 2 is two buckets, flat on the chord; above 2 is a boost. | §3, "A renaming in place of the peak"; exact | What a thing with another α is. Between −2 and 2 it is the positive side of the ratio of two correlated normals, α = −2ρ (classical, from memory), so a paint can have it. |
+| **Closed, but by more than a renaming** | 1/(1 + αs + s²), α above −2. Each has K like places and its median at the nexus. α = 2 is two buckets, flat on the chord; above 2 is a boost. | §3, "A renaming in place of the peak"; exact | α is twice how far a and b are the same stuff, and a third member leaves only 0 and 2 (§3, "What α is"). What a thing between them would be. Between −2 and 2 it is the positive side of the ratio of two correlated normals, α = −2ρ (classical, from memory), so a paint can have it. |
 | **Places not all alike** | Any density the exchange keeps. The nexus is still its median. | §2 (R1686); exact | What sets one, if a thing has it. |
 | **One K only**, no other and no cycle | The K edges, and nothing between them. A density can agree with the Cauchy at K = 2, 4 and 8 and part from it at 3, 5 and 16. | `runs/one-page/drop.py`; exact | The cycle repeating closes it (§5). Whether a thing with one K and no cycle has any density is not worked. |
 | **No last place**, K without end | The relation space itself: no slot, no bit, J = 0. | §3, §4 (R1804, R1707); by definition | None seen. |
@@ -714,6 +714,16 @@ condition, and one of them is put in. Checked in symbols and to rounding (`runs/
 `runs/one-page/drop.py`). The laws and their three kinds are classical (Coleman and McGuinness 1991), and this use of
 the renaming was not searched for.
 
+*What α is.* Take two unit parts that overlap by c. The square of a of the one with b of the other is a² + 2c·ab + b²,
+so α = 2c, twice how far a and b are the same stuff. At 0 they share nothing; at 2 they are one stuff in two lots, the
+two buckets. So *different* (§1; R1689) is α = 0, and the laws between run from the one to the other. Each keeps its K
+like places, its nexus the median, and a cycle with fair bits and a handover of its own that leaves it unchanged (§5's
+is the one at α = 0). So the cycle does not pick the Cauchy among them. A third member does, nearly. Let three overlap
+alike and read from a toward the place (βb, γc): that read has α(β + γ)/√(β² + γ² + αβγ), which is α toward every
+place only at α = 0 or 2. So where a read is the same toward any place across (§2; R1764), a and b are wholly
+different or not at all, and nothing between. That gives the quarter turn between members too. Exact
+(`runs/between-laws/check.py`, `plans/between-laws.md`); not searched for.
+
 The capacity does the rest. K places with no last one close into a ring, the last slot turned into the first. The edges,
 the nexus with its exchange, the far end reached in K steps, the bit and the want of a mean all follow, and none of them
 asks what falls in a slot. The paint falls in the K slots, evenly or not, and is not changed by being read. So a read
@@ -804,6 +814,17 @@ need no total; the share does, since it is stated against the whole, and as a ra
 in every chart. The median's 8/π² (§2) is its K = 2 case, and so are the price of a bit met in AUG's dipole and BTL's
 loops; XTL's and CRS's are the same computation on other paints, an exponential tail's (ln 2)² and a power law's, which
 depends on its window (`plans/information-theory.md` Part D).
+
+**A fine read misses least at the Cauchy.** Lay K places of equal weight on any law, and let J be the share missed of
+what the whole holds about where the nexus sits, as above. As K grows, K²J tends to (1/12)∫h″²/∫h′², where h(x) is the
+density per unit of ln s at the place with a share x of the weight below it, 0 at both ends. In sines, h = Σ cₙ sin
+nπx, that is (π²/12)Σn⁴cₙ²/Σn²cₙ². So it is never below π²/12, and is π²/12 only for h = c sin πx, which is s =
+t·tan(πx/2)^k: the Cauchy, up to a thumb t, 1 where neither is preferred, and the power k that §2 also leaves over.
+Two buckets have 1 in place of 0.822. This asks nothing of mixture or of a ring. It holds for a fine read and not for
+few places, where a law with its corners at the edges can lose nothing. It is a property of the stage, not a reason
+for it, since nothing in geometry tests how much is missed (R1810). The inequality is classical; that it singles out
+this law was not found in three searches, so it is new as a small result on that thin search (R1806;
+`plans/between-laws.md`). It gives no number (R1698).
 
 **Calibrated against the map.** The Cauchy is a density map, and what it gives a read is something to calibrate a
 capacity against (R1700): K slots, each 1/K of the weight, their edges laid from the map and K alone, by the handover's

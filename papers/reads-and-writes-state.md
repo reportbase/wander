@@ -122,6 +122,9 @@ Held, not ruled:
    its close ends does so and never rests, which R1812 now says too. Open: which the fluid's rings are; no published
    timing found is long enough to tell, and the words found ("irregular", "non-periodic") lean against a clock
    (`plans/baf-plan.md`).
+4a. Offered: that a fine read misses least at the Cauchy (§3, C3.13; `plans/between-laws.md`), found 24 Dec 2026, not
+   ruled. With it, that a read the same toward every place across leaves only the Cauchy and two buckets (C3.12),
+   which could take the place of the third premise's change of names.
 
 ## Open questions
 

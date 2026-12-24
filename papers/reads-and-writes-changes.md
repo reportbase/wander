@@ -857,3 +857,7 @@ wind's. C4.25 added. The state page is unchanged: no premise, limit or item for 
 goal stands", that no number of the series' own has been found, that the goal is open to an AI reader, and what would
 count (Tom, asked about a line beside the quote: "this is for ai exploration and iteration."). Its item left the state
 page. No claim or ruling changed. No new number (R1698).*
+
+*24 December 2026: the laws between the Cauchy and two buckets (Tom: "yes, explore those laws"). §3 gains "What α is"
+and "A fine read misses least at the Cauchy"; the table's row on α, C3.12, C3.13 and the state page with them. No
+ruling changed.*
