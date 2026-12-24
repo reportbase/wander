@@ -8685,7 +8685,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   for bit holds for a value held still; against a moving stream the two ways part, the pivot moved holding deeper, on
   the first-passage law, with fewer misses in bursts, and the paint moved keeping the address, the pivot moved a record
   of its moves (RTM runs 1 and 2, `plans/rtm-plan.md`). In *Reads and Writes* §4 "Reads are synthesized into writes" a
-  sentence added, C4.26; CLAUDE.md's R1664 line extended. No new number (R1698).
+  sentence added, C4.26; CLAUDE.md's R1664 line extended. No new number (R1698). The same day (Tom: "yes, fix the
+  clause") "its misses do not come in bursts" became "its misses come less in bursts": true on the model, where almost
+  none came within 3 acts of the last, it overstated the wind, where 0.44 to 0.54 still did.
 - **R1665** (16 Dec 2026; Tom: "So writes are paralax"; then "Yes and update the papers and essays"; refining R1664,
   R1640, R1595): writes are parallax. A write is reads put together from moved pivots, by a shift or by a stretch, one
   write either way. The shift is parallax in the series' own sense (R1595: a shift of the SHV's map by tangent addition

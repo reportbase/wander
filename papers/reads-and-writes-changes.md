@@ -961,3 +961,8 @@ number (R1698).*
 "ratio" where it meant b/a, in eleven paragraphs; the shares left are parts of a whole. In §15, "Three sizes, three paints"
 sizes by the length, the root of Part I's norm, and "A size that is no norm" says that "norm" there has its wider
 classical meaning. No claim changed. No new number (R1698).*
+
+*24 December 2026: R1664's sentence corrected (Tom: "yes, fix the clause"). §4 "Reads are synthesized into writes": "its
+misses do not come in bursts" becomes "its misses come less in bursts", since on the Jena wind 0.44 to 0.54 of the pivot
+moved's misses still came within 3 acts of the last, against 0.56 to 0.63 for the paint moved. C4.26 already said "less
+in bursts" and is unchanged. No new number (R1698).*
