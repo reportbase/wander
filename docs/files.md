@@ -1,3 +1,8 @@
+*`docs/keep-the-case.md` (24 Dec 2026, Tom: "yes, shorten the keep the case section").* The October text of `CLAUDE.md`'s
+"keep the case" section, moved word for word, with a list of what later rulings changed in it. `CLAUDE.md` keeps the
+rule in today's letters: a and b are relations with no size, A and B sizes, and a conclusion that crosses names its
+bridge. No ruling changed.
+
 *`docs/rules.md` (24 Dec 2026, Tom: "yes, shorten the rules file").* The standing rules for new writing in full, moved
 word for word from `CLAUDE.md`, which every session loads and which had grown from 39 KB to 272 KB in two weeks.
 `CLAUDE.md` keeps a line or two for each rule, in the same groups and order, about 90 KB in all; the full text stands
