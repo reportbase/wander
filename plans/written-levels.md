@@ -297,6 +297,15 @@ criterion ran to its cap and the whole missed 0.48. So only the top's criterion 
 level below finds its own from the level above, within the bound the parts' K sets. Handing the criterion down is the
 whole setting the middles' K through them; the law is an error budget, classical.
 
+**A nest with no chosen number** (Tom: "plan the nest run"; `plans/cfk-plan.md` run 3, `runs/cfk/cfk3.py`, five
+predictions committed first, four held, one killed as written). With the whole's criterion its own J, q₃ = J(K₃), and
+the middles' handed down from the whole's count, the nest held its whole at its own J (0.99 to 1.00), the handed-down
+criterion within 5% to 8% of run 2's law, the same for one J(K₃)/A; a whole read twice as finely needed parts eight
+times finer, the parts' K needed growing as the cube of the whole's, about 0.28 √(m₁m₂) K₃³. So R1809's one chosen
+number, the whole's criterion, can be its own J: nothing numeric is then chosen in the nest, and what is left is the
+thing's, its parts' and whole's K and its part counts. The bound past which no criterion holds was not cleanly tested
+(the kill thresholds mis-set). A premise with no number in it; held, not ruled.
+
 ## If ruled
 
 §4 beside "J in an aggregate" and "J and the count of facings"; the scratch run saved as a check in
