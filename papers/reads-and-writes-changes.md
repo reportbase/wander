@@ -765,6 +765,12 @@ and not Barbour and Bertotti 1982 (§6); Hermite 1848 is "Note de M. Hermite"; D
 octets where there are seven; Hamilton 1843 gives the quadruples' product and turns no direction; the Farey gaps' law is
 Hall's, 1970. Each entry now says what was read of it. One reference added. No claim of the series changed.*
 
+*24 December 2026: R1809 gains the count rule and the J flowing down (Tom: "update the chain"; of the further sentence
+offered, "Add and record"). §4, "If a thing is written in levels", now says one count cannot set both the whole's K and
+its middles' criterion, and that taking at each level the J of the level above as its criterion determines the nest, the
+whole's K the fifth root of the parts' over two written levels and the eleventh over three (CFK runs 5 to 7). Claim
+C4.16 and the state page with it.*
+
 *24 December 2026: the physics references marked as from memory, checked (Tom: "yes, check the physics references";
 `plans/references-check.md`, "The physics groups"). Put right: that no read tells two slots apart at less than their own
 overlap is Fuchs and Caves 1995, not 1994; Gallis and Fleming 1990 is "Environmental and spontaneous localization";
