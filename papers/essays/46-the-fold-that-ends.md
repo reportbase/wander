@@ -103,10 +103,10 @@ every doubling of the share, level after level, with no first level and no last.
 fall when they are sized by the product. And it has no total. Its heat piles up without limit toward home and toward
 the horizon.
 
-That is the first thing EUC taught about the density map: this one cannot cull. The Cauchy reaches home and the
-horizon in K slots of equal heat, whatever K (R1630). Lay slots of equal heat on ds/s, from the corner outward, and
-they reach neither end in any number: beyond the last edge on each side there is still heat without limit. It holds
-nothing K at a time. The fact itself is classical (the Farey map's kept measure; Parry 1962), and Thaler (1983) says
+That is the first thing EUC taught about the density map: this one cannot cull. The Cauchy reaches home and the horizon
+in K slots of equal heat, whatever K (R1630). Lay slots of equal heat on ds/s, from the corner outward, and they reach
+neither end in any number: beyond the last edge on each side there is still heat without limit. It holds nothing K at a
+time. The fact itself is classical (the Farey map's kept measure; Daniels and Parry, both 1962), and Thaler (1983) says
 what follows from it: a weight that does have a total, passed through such a fold, drains toward the ends.
 
 The run measured the draining. Start with Bayes–Laplace's weight, even on the chord. A third of its heat lies between
@@ -121,8 +121,8 @@ hundred-millionth of the Cauchy's 0.409666 by the twelfth pass, and stays.
 A fold with two full sides can always write fair bits under some weight: the one that gives each of its 2ⁿ slots, the
 pieces the corner's preimages cut, the same share. For the doubling that is the Cauchy density map, a heat at every
 share. For Euclid's fold it is Minkowski's law, and Minkowski's law is no density map. It has no heat anywhere: it sits
-entirely on a set that any map with a heat gives nothing to (Salem 1943). The run cannot show a statement like that,
-only what it looks like from finitely many passes, and it looks like this.
+entirely on a set that any map with a heat gives nothing to (Denjoy 1938; Salem 1943). The run cannot show a statement
+like that, only what it looks like from finitely many passes, and it looks like this.
 
 Under each of the two maps with a heat that the run tried, the n-th bit of Euclid's fold holds less at every pass. Under Bayes–Laplace the first holds a
 whole bit (the exchange alone makes it fair), the second 0.918, the third 0.865, and the twenty-fourth 0.596. Under
@@ -221,9 +221,9 @@ Catalan's constant, to forty digits.
 ---
 
 *Sources.* `plans/euc-plan.md` (predictions E0 to E9, what was seen beforehand, the run); `runs/euc/` (`euc.py`,
-`run1.txt`); `papers/reads-and-writes-runs.md` §75; *Reads and Writes* §15, "The fold that ends on a fraction", with
-§2, §3 and §11; `plans/information-theory.md`; the rulings R1598, R1607, R1618, R1630, R1658, R1686 and R1687 in
+`run1.txt`); `papers/reads-and-writes-runs.md` §75; *Reads and Writes* §15, "The fold that ends on a fraction", with §2,
+§3 and §11; `plans/information-theory.md`; the rulings R1598, R1607, R1618, R1630, R1658, R1686 and R1687 in
 `papers/serial-parallel-nowhere.md`; essays 42 (the handover) and 44 (the four paints). Classical: Euclid, *Elements*
-VII.1–2; Stern 1858; Brocot 1861; Minkowski 1904; Salem 1943; Parry 1962; Thaler 1983; Yao and Knuth 1975; Giampieri
-and Isola 2005; Niven 1956. Demos: `ring.html` (a ring of slopes), `cauchy-map.html` (the Cauchy map),
-`byte-synthesis.html` (a byte from eight reads, the handover at work).
+VII.1–2; Stern 1858; Brocot 1861; Minkowski 1904; Denjoy 1938; Salem 1943; Daniels 1962; Parry 1962; Thaler 1983; Yao
+and Knuth 1975; Giampieri and Isola 2005; Niven 1956. Demos: `ring.html` (a ring of slopes), `cauchy-map.html` (the
+Cauchy map), `byte-synthesis.html` (a byte from eight reads, the handover at work).

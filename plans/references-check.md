@@ -127,8 +127,8 @@ were not opened: seven are checked through later papers, one through its author'
 The table has 33 rows, "many holders" being a name with no reference and not one of the 32. Fuchs and Caves
 is counted among the opened, by the paper of 1995.
 
-Still marked as usually cited and not taken up: the group added with EUC (Brocot, Minkowski 1904, Parry 1962, Salem,
-Stern, Thaler) and the one added with the rewrite of 18 December.
+The group added with EUC and the one added with the rewrite of 18 December were taken up after it, the last section
+here.
 
 ## The neighbours of the world-of-cycles hypothesis
 
@@ -152,3 +152,28 @@ takes from it.
 
 That Whitehead is the nearest is a reading, and it was not tested by a search for others. No claim changed. Essay 42 and
 the physics paper name some of the same neighbours and were not checked here.
+
+## The two older groups
+
+24 December 2026 (Tom: "yes, check the older mathematics references"). The fourteen of *Reads and Writes* still "as they
+are usually cited", from the rewrite of 18 December and from EUC. Six were opened, three read by abstract, five checked
+through later papers.
+
+| Reference | Read | Taken from it | Found |
+| --- | --- | --- | --- |
+| Triggs and others 2000 | §9 | Seven numbers no record of vantages tells | as cited: "3 + 3 + 1 = 7", place, turn and size |
+| Vicsek and others 1995 | arXiv | The flock's rule | as cited: the mean direction within r, noise even on [−η/2, η/2] |
+| Wildberger 2005 | chapter 1 | A trigonometry with no π, and no even weight on directions | the first as cited; no weight in chapter 1, the rest of the book not read |
+| Minkowski 1904 | pp. 171–172, a scan | The function ?(x) | as cited: halving on one side, mediants on the other; a fraction goes to a dyadic one, a quadratic irrational to a fraction |
+| Stern 1858 | the opening and p. 208, a scan | The tree of fractions | as cited: any two numbers with no common factor stand side by side, once only |
+| Giampieri and Isola 2005 | arXiv | The family from the chord's fold to Euclid's | as cited, and nearer than was said: it is the same family, r = 2 − λ (`runs/euc/family.py`). OpenAlex gives volume 13; Isola's own later list gives 12, kept |
+| Arnold and Brockett 1992 | abstract | Scale mixtures have Cauchy ratios | as cited |
+| Parry 1964 | abstract | One law only with a whole bit a pass | as cited: one stationary law has the greatest entropy |
+| Yao and Knuth 1975 | abstract | The mean word, (6/π²)·ln²N | as cited |
+| Salem 1943 | Beaver and Garrity, arXiv | Minkowski's law has no density | as cited, but **not first**: Denjoy had it in 1932 and 1938; both now cited |
+| Haar 1933 | von Neumann 1935, Numdam | The even measure of a group | that it exists; **that it is the only one was open after him**, and is von Neumann's for a compact group. Essay 05 gave it to Haar, put right. The entry was in the list twice |
+| Parry 1962 | Schweiger 2007; a search's account | Euclid's subtraction keeps ds/s | the map is his and Daniels's, both of 1962. The account gives the kept density to Daniels and the proof for pairs to Parry; neither paper opened, so both are cited |
+| Brocot 1861 | Backhouse and Ferreira, arXiv | The tree of fractions | as cited: clock wheels by adding tops and bottoms |
+| Thaler 1983 | Lenci, arXiv | What such a fold does to a law with a total | as cited: maps like Euclid's fold are exact, so a law with a total drains to the ends |
+
+No claim changed.

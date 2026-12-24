@@ -430,11 +430,12 @@ T(s) carries exactly half of what stands there, f(s)/|T′(s)| = f(T(s))/2, a ra
 after, and which of the two is fair and independent of what remains (§5, §15). Under another weight the exchange keeps,
 the first which is fair and the stage is changed; under one it does not keep, the which leans. So the stage carries no
 mark of which and cannot give it back: it is kept apart from the stage or it is gone, and kept, it is the slot a cycle
-keeps (§4). Which of the two is kept, and that anything keeps it, are not the composition's. The weight forces no
-write; the composition whose weight it is leaves the pair a write keeps one of. The identities were checked in exact
-fractions on 1,960 shares held as pairs (`plans/far-end-twice.md`). Each fact is classical: the circle's members of
-finite order, the squaring map's degree, the doubling's fair digits (Parry 1964). The statement in a and b, the bit's
-two values as the relation space's two ends, from the density's own premises, is the series', and was not searched for.
+keeps (§4). Which of the two is kept, and that anything keeps it, are not the composition's. The weight forces no write;
+the composition whose weight it is leaves the pair a write keeps one of. The identities were checked in exact fractions
+on 1,960 shares held as pairs (`plans/far-end-twice.md`). Each fact is classical: the circle's members of finite order,
+the squaring map's degree, the doubling's fair digits, had under one law only (Parry 1964). The statement in a and b,
+the bit's two values as the relation space's two ends, from the density's own premises, is the series', and was not
+searched for.
 
 **What each premise gives.** The two premises do separate work, and a composition that keeps the second without the
 first shows which gives what. The lemniscate's weight, dr/√(1 − r⁴) on r from 0 to 1, composes: r ⊕ t = (r√(1 − t⁴) +
@@ -4128,21 +4129,21 @@ at home and the corner (Niven).
 **What it keeps.** What Euclid's fold keeps is ds/s, the product's paint above, which has no total; a law with a total
 passed through it drains to the ends, the weight between ½ and 2 falling from 1/3 to 0.185 in twenty passes from
 Bayes–Laplace and from 0.410 to 0.187 from the Cauchy, where the doubling brings Bayes–Laplace within 10⁻⁸ of the
-Cauchy's 0.409666 in twelve. Its bits are fair only under Minkowski's law, which has no density (Salem 1943). Under a
-law with a density the n-th bit holds less each pass, 0.918, 0.865, … 0.596 at n = 24 under Bayes–Laplace and 0.976,
-0.919, … 0.602 under the Cauchy, the shortfall 7.03 bits of 24 and rising where the doubling's stops at the lean,
-0.0323; and its 2ⁿ slots hold weights from (2/π)·arctan(1/n) at the ends to (2/π)·arctan(1/F₂ₙ) at the alternating
-word, 2·10⁸ to 1 at n = 24.
+Cauchy's 0.409666 in twelve. Its bits are fair only under Minkowski's law, which has no density (Denjoy 1932, 1938;
+Salem 1943). Under a law with a density the n-th bit holds less each pass, 0.918, 0.865, … 0.596 at n = 24 under
+Bayes–Laplace and 0.976, 0.919, … 0.602 under the Cauchy, the shortfall 7.03 bits of 24 and rising where the doubling's
+stops at the lean, 0.0323; and its 2ⁿ slots hold weights from (2/π)·arctan(1/n) at the ends to (2/π)·arctan(1/F₂ₙ) at
+the alternating word, 2·10⁸ to 1 at n = 24.
 
 **What its record costs.** The record is long: over the fractions with a + b ≤ 3·10⁴ the mean word is 72.6 bits,
 (6/π²)·ln²N to leading order (Yao and Knuth 1975), against the 28.0 that naming one of them needs.
 
 **One family of folds.** And Euclid's fold is the chord's fold (§2) with its factor 2 taken out: λs/(1 − s) below the
-corner and (s − 1)/λ above keeps ds/((s + c)(1 + cs)), c = λ − 1, the sum's paint and a whole bit at λ = 2; its total
-is 2 ln(1/c)/(1 − c²) and a pass's entropy goes as π²/(6 ln(1/c)) when λ → 1, the bit a pass going to nothing as the
-total goes without bound (Giampieri and Isola 2005, in another form). So each of the four paints is the kept law of a
-fold with the exchange: the length's of the composition, the sum's of the chord's fold, the larger's of the doubling
-carried through its own share (four pieces), the product's of Euclid's.
+corner and (s − 1)/λ above keeps ds/((s + c)(1 + cs)), c = λ − 1, the sum's paint and a whole bit at λ = 2; its total is
+2 ln(1/c)/(1 − c²) and a pass's entropy goes as π²/(6 ln(1/c)) when λ → 1, the bit a pass going to nothing as the total
+goes without bound (Giampieri and Isola 2005, their r being 2 − λ; `runs/euc/family.py`). So each of the four paints is
+the kept law of a fold with the exchange: the length's of the composition, the sum's of the chord's fold, the larger's
+of the doubling carried through its own share (four pieces), the product's of Euclid's.
 
 **Two folds, two jobs.** The reading: Euclid's fold works on the counts and ends at their common unit, a counted total
 reached in finitely many steps (R1607), a writer's arithmetic; the doubling works on the relation and asks no count. A
@@ -4155,9 +4156,9 @@ cut at fractions, hold on the Cauchy density map what about 172,000 slots of equ
 short), the map's own edges being fractions only at home and the corner (Niven); and the cull's cost is fixed from K
 where Euclid's is set by N.
 
-**What is known.** Every piece is classical (Euclid; Stern 1858; Brocot 1861; Minkowski 1904; Parry 1962; Thaler 1983):
-a reproduction, nothing killed, the reading ours. It places Euclid's fold beside the handover and does not force the
-Cauchy, since the chord's fold has a whole bit too (R1686).
+**What is known.** Every piece is classical (Euclid; Stern 1858; Brocot 1861; Minkowski 1904; Daniels and Parry 1962;
+Thaler 1983): a reproduction, nothing killed, the reading ours. It places Euclid's fold beside the handover and does not
+force the Cauchy, since the chord's fold has a whole bit too (R1686).
 
 ## 16. The thesis met
 
@@ -4593,6 +4594,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Greenberger, D. M. and Yasin, A. (1988). Simultaneous wave and particle knowledge in a neutron interferometer.
   *Physics Letters A* 128, 391–394.
 - Haar, A. (1933). Der Massbegriff in der Theorie der kontinuierlichen Gruppen. *Annals of Mathematics* 34, 147–169.
+  (Not opened; as von Neumann, *Compositio Mathematica* 1, 1935, 106–114, gives it: that such a measure exists. That a
+  compact group has only one is von Neumann's there.)
 - Hall, R. R. (1970). A note on Farey series. *Journal of the London Mathematical Society* (2) 2, 139–148.
 - Hamilton, W. R. (1843). On a new species of imaginary quantities connected with a theory of quaternions. *Proceedings
   of the Royal Irish Academy* 2, 424–434. (Read 13 November 1843, printed 1844.)
@@ -4769,38 +4772,43 @@ Buffon to the volume only; Niven (1956), de Moivre (1733), Wallis (1656) and the
 usually cited.
 
 - Arnold, B. C. and Brockett, P. L. (1992). On distributions whose component ratios are Cauchy. *The American
-  Statistician*
-  46(1), 25–26.
-- Haar, A. (1933). Der Massbegriff in der Theorie der kontinuierlichen Gruppen. *Annals of Mathematics* 34(1), 147–169.
-- Parry, W. (1964). Intrinsic Markov chains. *Transactions of the American Mathematical Society* 112, 55–66.
+  Statistician* 46(1), 25–26. (Abstract only.)
+- Parry, W. (1964). Intrinsic Markov chains. *Transactions of the American Mathematical Society* 112, 55–66. (Abstract
+  only.)
 - Vicsek, T., Czirók, A., Ben-Jacob, E., Cohen, I. and Shochet, O. (1995). Novel type of phase transition in a system of
-  self-driven particles. *Physical Review Letters* 75(6), 1226–1229.
+  self-driven particles. *Physical Review Letters* 75(6), 1226–1229. (Opened as arXiv:cond-mat/0611743.)
 - Whitehead, A. N. (1929). *Process and Reality: An Essay in Cosmology*. Macmillan. (Opened at p. 32.)
 - Triggs, B., McLauchlan, P. F., Hartley, R. I. and Fitzgibbon, A. W. (2000). Bundle adjustment: a modern synthesis.
-  In *Vision Algorithms: Theory and Practice*, LNCS 1883, 298–372. Springer.
-- Wildberger, N. J. (2005). *Divine Proportions: Rational Trigonometry to Universal Geometry*. Wild Egg.
+  In *Vision Algorithms: Theory and Practice*, LNCS 1883, 298–372. Springer. (Opened at §9.)
+- Wildberger, N. J. (2005). *Divine Proportions: Rational Trigonometry to Universal Geometry*. Wild Egg. (Its first
+  chapter opened, not the book.)
 
-*Added with the rewrite, 18 December 2026, as they are usually cited; the sources of the runs are in the physics paper
-and
-the plans.*
+*Added with the rewrite, 18 December 2026, and checked on 24 December 2026 (`plans/references-check.md`); the sources of
+the runs are in the physics paper and the plans.*
 
-- Brocot, A. (1861). Calcul des rouages par approximation, nouvelle méthode. *Revue Chronométrique* 3, 186–194.
+- Brocot, A. (1861). Calcul des rouages par approximation, nouvelle méthode. *Revue Chronométrique* 3, 186–194. (Not
+  opened; as Backhouse and Ferreira, arXiv:1506.05981, give it.)
+- Daniels, H. E. (1962). Processes generating permutation expansions. *Biometrika* 49, 139–149. (Abstract only.)
+- Denjoy, A. (1932). Sur une fonction de Minkowski. *Comptes rendus de l'Académie des Sciences* 194, 44–46; and (1938).
+  Sur une fonction réelle de Minkowski. *Journal de Mathématiques Pures et Appliquées* (9) 17, 105–151. (Not opened; as
+  Beaver and Garrity, arXiv:math/0210480, give them.)
 - Giampieri, M. and Isola, S. (2005). A one-parameter family of analytic Markov maps with an intermittency transition.
-  *Discrete and Continuous Dynamical Systems* 12(1), 115–136.
+  *Discrete and Continuous Dynamical Systems* 12(1), 115–136. (Opened as arXiv:math/0308020.)
 - Minkowski, H. (1904). Zur Geometrie der Zahlen. *Verhandlungen des III. Internationalen Mathematiker-Kongresses in
-  Heidelberg*, 164–173.
-- Parry, W. (1962). Ergodic properties of some permutation processes. *Biometrika* 49, 151–154.
+  Heidelberg*, 164–173. (Opened at pp. 171–172.)
+- Parry, W. (1962). Ergodic properties of some permutation processes. *Biometrika* 49, 151–154. (Not opened; what it
+  proves of pairs is from a search's account.)
 - Salem, R. (1943). On some singular monotonic functions which are strictly increasing. *Transactions of the American
-  Mathematical Society* 53, 427–439.
+  Mathematical Society* 53, 427–439. (Not opened; as Beaver and Garrity give it.)
 - Stern, M. A. (1858). Ueber eine zahlentheoretische Funktion. *Journal für die reine und angewandte Mathematik* 55,
-  193–220.
+  193–220. (Opened at the opening and p. 208.)
 - Thaler, M. (1983). Transformations on [0, 1] with infinite invariant measures. *Israel Journal of Mathematics* 46,
-  67–96.
+  67–96. (Not opened; as Lenci, arXiv:1511.05906, gives it.)
 - Yao, A. C. and Knuth, D. E. (1975). Analysis of the subtractive algorithm for greatest common divisors. *Proceedings
-  of the National Academy of Sciences* 72(12), 4720–4722.
+  of the National Academy of Sciences* 72(12), 4720–4722. (Abstract only.)
 
-*Added with EUC, 18 December 2026, as they are usually cited; Giampieri and Isola and Yao and Knuth were found by a
-search that day, the rest are not checked against the originals.*
+*Added with EUC, 18 December 2026, Daniels and Denjoy with the check; all checked on 24 December 2026
+(`plans/references-check.md`).*
 
 - Fischer, M. C., Gutiérrez-Medina, B. and Raizen, M. G. (2001). Observation of the quantum Zeno and anti-Zeno effects
   in an unstable system. *Physical Review Letters* 87, 040402.

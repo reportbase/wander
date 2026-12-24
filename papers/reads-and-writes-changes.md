@@ -789,3 +789,9 @@ Claim C15.3 and the state page with it; no claim changed.*
 *24 December 2026: PBC (Tom: "yes, test the point between two counts"). §4, "Point and band are one thing", gains a
 passage: with the band's ends close together the count rests only if a whole count stands between them. Claim C4.24;
 no ruling changed.*
+
+*24 December 2026: the two older groups of mathematics references checked (Tom: "yes, check the older mathematics
+references"; `plans/references-check.md`, "The two older groups"). §15, "The fold that ends on a fraction": that
+Minkowski's law has no density is Denjoy's as well as Salem's, the map Daniels's as well as Parry's, and Giampieri and
+Isola's family is this one exactly (`runs/euc/family.py`). §2: the doubling's fair digits are had under one law only.
+Haar 1933 was listed twice. No claim changed.*
