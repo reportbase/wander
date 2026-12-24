@@ -10,25 +10,23 @@ commit a paper or a book scan; give the file to a session instead.
 
 ## First
 
-- [ ] **Send the crossing note to a specialist** (`papers/crossing-note.pdf`, three pages). The paper's first page
-  rests on it (R1829), and no mathematician has read it. Ask **Rainer Löwen** first (Technische Universität
-  Braunschweig): he wrote the survey of Salzmann's work that the note uses, and published on neighbouring planes in
-  April 2025. *What a reply settles:* whether a step is wrong, and whether the theorem is known. **Changed since by
-  R1830, the same day:** the first page now rests on the shorter argument in `plans/k-for-across.md`, that K places on
-  every read give the rest. It has a statement in standard terms and no note yet. That note is the one to send, once a
-  session has written it; the crossing note can go with it.
+- [ ] **Send the K note to a specialist** (`papers/k-note.pdf`, three pages). The paper's first page rests on it
+  (R1830), and no mathematician has read it. Ask **Rainer Löwen** first (Technische Universität Braunschweig): he
+  wrote a survey of Salzmann's work, on which the note's facts rest, and published on neighbouring planes in April
+  2025. *What a reply settles:* whether a step is wrong, and whether the theorem is known. The older crossing note
+  (`papers/crossing-note.pdf`, R1829) can go with it, but nothing on the first page waits on it now.
 - [ ] **Get *Compact Projective Planes*** (Salzmann, Betten, Grundhöfer, Hähl, Löwen, Stroppel; de Gruyter 1995), by
   a library loan. The parts wanted are the chapter on planes of dimension two and the pages around 63.8. *What it
-  settles:* the five facts the note takes as known are cited there or in the next paper, and neither was opened.
+  settles:* the facts the note takes as known are cited there
+  or in the next paper, and neither was opened.
 - [ ] **Get Salzmann 1962**, "Kompakte zweidimensionale projektive Ebenen", *Mathematische Annalen* 145, 401–428,
-  doi:10.1007/BF01471086 (28 pages, in German, which is no trouble). The theorem R1829 rests on is proved there.
+  doi:10.1007/BF01471086 (28 pages, in German, which is no trouble). The theorem R1829
+  and R1830 rest on is proved there.
 
 ## People to ask
 
-- [ ] **Markus Stroppel** (Universität Stuttgart), if Löwen does not answer, or for the note's third question. He has
-  worked on planes with a pairing like our "across" (elliptic polarities). `plans/k-for-across.md` has a second
-  argument that would be his to ask about too, that K places on every read give what lies across; it needs a note in
-  standard terms first, and that is for a session to write.
+- [ ] **Markus Stroppel** (Universität Stuttgart), if Löwen does not answer. He has worked on planes with a pairing
+  like our "across" (elliptic polarities), so the K note's second and third questions are close to his work.
 - [ ] **The Cottbus group on turning rings of fluid** (Miklós Vincze, Uwe Harlander, Christoph Egbers; BTU
   Cottbus-Senftenberg). Ask for a record of one ring at one setting that goes back and forth between two and three
   waves, long enough for eight stays, about 160 revolutions, or just the times of the changes. *What it settles:*

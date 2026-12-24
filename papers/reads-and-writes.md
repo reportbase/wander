@@ -777,9 +777,12 @@ centre off it: were it to draw the other places toward the centre or toward the 
 alike, and on a read through the centre the K steps change the two ends over, so it would have to do both. So each
 read has one centre, and what lies across from that centre is that read. Take two reads through any place. The read
 through their two centres has a centre of its own, and it has to lie on both, so it is the place begun with. So every
-place is a centre, and what lies across from it, over all reads, is one read. From there the last passage's end does
-the rest, in fewer steps: every place can be carried to every other, crossing names the ratios, the moves are the
-turns, and the law is the Cauchy.
+place is a centre, and what lies across from it, over all reads, is one read. From there a count does the rest. Two
+reflections near each other are carried to one another by a small move, so small moves sort the places into lots that
+can be counted off. A lot cannot be one place, since there would then be one on every read through it, too many to
+count. Nor can it be a line of places, since it would have to lie on two reads at once. So each lot has room round it,
+and there is only one: every place can be carried to every other. By Salzmann's theorem crossing then names the
+ratios, the moves are the turns, and the law is the Cauchy.
 
 *That no member is preferred comes out too.* Every home is like every other. Name a, b and c so that each lies across
 from the others, as a home and where its K steps end are. Three such always exist, any three such are alike, and turns
@@ -790,7 +793,7 @@ which has the home as its own end is put in and no longer comes out. And the cho
 alone this gives only the change of names, and mixture is the third's ("Which pairs a third could join", above). An
 argument on paper, read for a break by a second Claude and by no mathematician. Two web searches did not find it
 stated; planes other than the ordinary one can have what lies across be a read for every home, so that by itself would
-not do (`plans/k-for-across.md`, `runs/k-for-across/check.py`).
+not do (`plans/k-for-across.md`, `papers/k-note.pdf` in standard terms, `runs/k-for-across/check.py`).
 
 **One function, two uses.** The classical Cauchy is the baseline: every fact and number here agrees with it, and a
 statement that did not would be a fault (R1699). Classical statistics takes the Cauchy as a write, the law of a record:

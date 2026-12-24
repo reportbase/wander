@@ -6,6 +6,21 @@ the streams alone. Four predictions committed first (5a8dfe5), all held: both cy
 shared part ten times the own parts the relation 1.0 to 1.7 bits deeper, as the laws give; the held stream in the
 first-passage shape. The stream never crossed its nexus. Script `nts.py`, output `run1.txt`, reproduced by diff.
 
+*`docs/keep-the-case.md` (24 Dec 2026, Tom: "yes, shorten the keep the case section").* The October text of `CLAUDE.md`'s
+"keep the case" section, moved word for word, with a list of what later rulings changed in it. `CLAUDE.md` keeps the
+rule in today's letters: a and b are relations with no size, A and B sizes, and a conclusion that crosses names its
+bridge. No ruling changed.
+
+*`papers/k-note.tex`, `papers/k-note.pdf` (24 Dec 2026, Tom: "yes, write the note for a specialist").* R1830's
+argument in standard terms: a natural pairing without fixed points on every line, induced by a collineation, gives the
+real projective plane and SO(3). Three pages, facts used, eight steps, three questions. The one to send
+(`plans/to-do.md`); `papers/crossing-note.pdf` is the older one. Build: `pdflatex` twice, in `papers/`.
+
+*`docs/rules.md` (24 Dec 2026, Tom: "yes, shorten the rules file").* The standing rules for new writing in full, moved
+word for word from `CLAUDE.md`, which every session loads and which had grown from 39 KB to 272 KB in two weeks.
+`CLAUDE.md` keeps a line or two for each rule, in the same groups and order, about 90 KB in all; the full text stands
+where the two differ. A new rule goes in both. No ruling changed.
+
 *`plans/to-do.md` (24 Dec 2026, Tom: "first create a project to do list for things you need me to obtain or people we
 should contact").* What only Tom can get and who to ask: books, papers behind a login, people, each with what it would
 settle. A session that is blocked on such a thing adds a line there; rulings waiting on Tom stay on the state page.
