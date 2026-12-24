@@ -14,7 +14,12 @@ first-passage shape. The stream never crossed its nexus. Script `nts.py`, output
 read against its median, with MBM's law from each stream's own first passages; all four held: each cycle within its
 law's band, the humidity deeper than VPmax and shallower than VPact as the laws order them, counts exact in rational
 arithmetic; seen after, the humidity below its law by 0.14 to 0.29 bits. Script `nts2.py` (takes the zip, checks its
-sha256), output `run2.txt`, reproduced by diff.
+sha256), output `run2.txt`, reproduced by diff. Run 3 (Tom: "plan the crossing"; predictions feb5b0a): a share that
+wanders across its nexus, ln(b/a) a walk held about 0; all four held: the depth on the act-by-act law at every distance
+from the nexus, shallowest at a = b by 0.72 to 0.79 bits as the laws give; seen after, crossings of the nexus missed 4
+to 40 times as often as other acts, because the cycle's halvings from the join put an edge of the kept slot at the
+nexus, the K = 2 read's edge (R1677); a control crossing (L = ±1) and that line were added after the first run. Script
+`nts3.py`, output `run3.txt`, reproduced by diff.
 
 *`docs/keep-the-case.md` (24 Dec 2026, Tom: "yes, shorten the keep the case section").* The October text of `CLAUDE.md`'s
 "keep the case" section, moved word for word, with a list of what later rulings changed in it. `CLAUDE.md` keeps the

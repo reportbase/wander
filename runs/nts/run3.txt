@@ -1,0 +1,16 @@
+NTS run 3: the crossing; RTM's moved-pivot cycle on the share u = (2/pi) atan(b/a), ln(b/a) a walk held about the nexus
+depth - law by |ln(b/a)|, below the nexus (a > b) / above it (b > a); in brackets the law's mean depth, both sides pooled
+step 0.01: 0-0.25 +0.038/+0.034 (3.509)  0.25-0.5 +0.042/+0.037 (3.552)  0.5-1 +0.050/+0.046 (3.685)  1-1.5 +0.031/+0.032 (3.945)  1.5-2 +0.001/-0.002 (4.263)  2-3 +0.015/+0.004 (4.682)  3-inf -0.231/-0.138 (5.370)
+  depth at 1.5-2 less at the nexus +0.717 (law +0.754); rms e/w held: nexus 0.2401, 1.5-2 0.2321; settled acts by bin 0.197, 0.189, 0.303, 0.181, 0.082, 0.044, 0.003
+  crossings per seed 11436; misses in acts that cross 0.0256 against 0.0059 in all settled acts; control, acts that cross ln(b/a) = 1 or -1: 0.0057
+  the nexus an edge of the kept slot in 0.082 of settled acts with |L| < 0.25; of the misses in acts that cross it, 0.983
+step 0.003: 0-0.25 -0.005/-0.014 (4.377)  0.25-0.5 -0.003/-0.003 (4.421)  0.5-1 +0.010/+0.008 (4.554)  1-1.5 +0.031/+0.027 (4.818)  1.5-2 -0.001/+0.007 (5.130)  2-3 -0.012/+0.016 (5.534)  3-inf -0.290/-0.298 (6.125)
+  depth at 1.5-2 less at the nexus +0.765 (law +0.753); rms e/w held: nexus 0.2334, 1.5-2 0.2270; settled acts by bin 0.191, 0.177, 0.293, 0.191, 0.101, 0.046, 0.000
+  crossings per seed 3279; misses in acts that cross 0.0226 against 0.0018 in all settled acts; control, acts that cross ln(b/a) = 1 or -1: 0.0000
+  the nexus an edge of the kept slot in 0.083 of settled acts with |L| < 0.25; of the misses in acts that cross it, 1.000
+step 0.001: 0-0.25 -0.013/-0.008 (5.169)  0.25-0.5 -0.016/-0.010 (5.212)  0.5-1 -0.024/-0.020 (5.352)  1-1.5 -0.008/+0.012 (5.608)  1.5-2 -0.015/+0.025 (5.928)  2-3 -0.244/-0.012 (6.263)
+  depth at 1.5-2 less at the nexus +0.786 (law +0.758); rms e/w held: nexus 0.2263, 1.5-2 0.2294; settled acts by bin 0.228, 0.162, 0.237, 0.218, 0.109, 0.047, 0.000
+  crossings per seed 1337; misses in acts that cross 0.0223 against 0.0006 in all settled acts; control, acts that cross ln(b/a) = 1 or -1: 0.0000
+  the nexus an edge of the kept slot in 0.090 of settled acts with |L| < 0.25; of the misses in acts that cross it, 1.000
+count agrees with the slot in 120000000 of 120000000 acts; the bin past |L| = 3 is reported, not tested
+verdict: X1 held, X2 held, X3 held, X4 held
