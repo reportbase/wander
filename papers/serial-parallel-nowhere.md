@@ -14165,6 +14165,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   in their bodies, essay 42's §2 and §7 most of all, and its README row; Tom's quoted words stand. Their two items in
   `papers/essays/corrections.md` stay as ideas put right; essay 43's "its thumb is the corner"
   put right after them (Tom: "yes, fix that line in essay 43").
+- **The thumb in eleven essays' notes** (24 Dec 2026; Tom: "yes, correct the note in the eleven essays"; no new rule):
+  the note of 20 December (R1701, R1702) in essays 2, 13, 17, 26, 31, 35, 37, 39, 41, 43 and 54, and the README, said
+  the thumb "stays, as a metaphor"; it now says R1757's and R1822's gap and unit, as essay 42's does.
 - **What lies across, cut to one place** (24 Dec 2026; Tom: "yes, work out whether it can lose that clause";
   `plans/one-across.md`, `runs/one-across/check.py`): R1819's second half does not follow from joining, crossing, no
   member preferred and K places alike (three members 60 degrees apart on the ball, 1/(1 + s + s²)); one place across

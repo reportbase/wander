@@ -3,6 +3,10 @@ home need not be put in as a relation space: one place across from each, on each
 reads comes out too. It cannot go with nothing in its place. A wording is offered and not ruled. *Reads and Writes*
 §2, C2.23. Check: `runs/one-across/check.py`, its output beside it.
 
+*The thumb in eleven essays' notes (24 Dec 2026, Tom: "yes, correct the note in the eleven essays").* The note of 20
+December in essays 2, 13, 17, 26, 31, 35, 37, 39, 41, 43 and 54, and the README, called the thumb a metaphor; it is the
+gap from the pivot to the picked point, and the read's unit (R1757, R1822).
+
 *Essays 1, 16 and 42 put right for R1821 and R1822 (24 Dec 2026, Tom: "yes, fix essays 1, 16 and 42").* One read of K
 slots leaves log₂ K bits, one bit at K = 2; the thumb ends at the corner and is not the corner. Essay 43's
 "its thumb is the corner" put right the same day ("yes, fix that line in essay 43").
