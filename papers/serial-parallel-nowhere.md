@@ -10548,7 +10548,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   every K, 0.379 at 2, falling as 0.82/K, a reading (information against weight); say J is noticed only against a finer
   read, never that a read or anything else judges or decides it; the aggregate condition assumes lumped values composed
   with independent errors, physics' question, and nested reads lose nothing (R1795); 0.193 is not J(2) = 0.189, never
-  offer the closeness; Sheppard's correction (1897 or 1898, the year to check) cited only for the variance, if at all,
+  offer the closeness; Sheppard's correction (1898; the year checked 24 Dec 2026) cited only for the variance, if at all,
   Vardeman 2005 parting it from the noise model; searched (Schrödinger's √n law; Sheppard, Bennett, Widrow; Fisher
   information under quantization, Farias and Brossier 2013; resolution growing as √m in aggregation, not found), say
   "the assembly was not found in repeated searches", never "new"; references not opened; no new number (R1698). Refines
@@ -13358,6 +13358,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **Six small faults of *Reads and Writes* put right** (24 Dec 2026; Tom: "yes, fix the six small faults"; no ruling).
+  From the state page's list. Sheppard's correction is 1898: the paper was read on 10 March 1898 and revised in May; its
+  volume, 29, began in November 1897, the date catalogues give. The Closing's "put on the corner" is "on the nexus"
+  (R1722). §8's "the thumb places the read" is "the read is counted in the thumb, from where the orientation gives"
+  (R1757). The two "not found" give their depth: two searches for RCP's free constant; eleven, six and four for the
+  Closing's three, read as summaries (physics §13.4). R1233 has its entry. `runs/two/two_thumbs.py` has its output saved,
+  so `checks.sh` covers §9's worked example. No claim changed; no new number.
 - **The two older groups of references checked** (24 Dec 2026; Tom: "yes, check the older mathematics references"; no
   ruling). The fourteen of the rewrite and of EUC (`plans/references-check.md`, "The two older groups"): six opened,
   three by abstract, five through later papers. Put right: Denjoy 1932 and 1938 beside Salem; Daniels 1962 beside Parry;
@@ -16369,6 +16376,12 @@ and PTB as one essay. No new claim beyond PTB.
   stage); exact only where the premise holds (absorption breaks light's half). The hard parts of gravity (shape,
   non-uniqueness, curvature) all on the write side. *Reads and Writes* §7, "Two geometries, kept apart", in the one
   account. A way to organize known gravity, not new physics (R1229).
+- **R1233** (25 Nov 2026; Tom: "1,2,3,4", the third, "back to the read"; *put in on 24 December 2026: the number was
+  given in `plans/gmf-plan.md` and the commit of GMF run 1, and the entry never written*): GMF, "find the z" tried in a
+  third domain, the geomagnetic field's horizontal changes (`plans/gmf-plan.md`, `runs/gmf/`), predictions first. G1 to
+  G3 killed, G4 not: the direction of change is not a turn there, 0.075 to 0.132 from uniform, so no Cauchy is claimed
+  and none is found, while the amounts fall within 0.014 to 0.041 of one in shape with no turn anywhere (R719). The open
+  question on a second test that can fail brought up to date with SMN, WND and GMF. A run's record, no new rule.
 - **R1232** (25 Nov 2026; Tom: "1,2,3,4"): CLM, LGS and LNS carried into `papers/physics.md` §2.2 ("One premise for
   light and gravity") and *Reads and Writes in Physics* §6.4 (a paragraph, [exact: CLM, LGS, LNS]) and its Code and
   data. No new claim.

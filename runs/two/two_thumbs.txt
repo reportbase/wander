@@ -1,0 +1,21 @@
+top from A (up, across): (Fraction(1, 4), Fraction(1, 3))
+foot from A (up, across): (Fraction(0, 1), Fraction(1, 3))
+
+step across (Fraction(0, 1), Fraction(1, 1), Fraction(0, 1))
+  top: B reads (Fraction(1, 4), Fraction(1, 4)); distance from each thumb that moved [Fraction(12, 1)]; check [Fraction(0, 1), Fraction(0, 1)]; place (Fraction(12, 1), Fraction(4, 1), Fraction(3, 1)); == truth True
+  foot: B reads (Fraction(0, 1), Fraction(1, 4)); distance from each thumb that moved [Fraction(12, 1)]; check [Fraction(0, 1), Fraction(0, 1)]; place (Fraction(12, 1), Fraction(4, 1), Fraction(0, 1)); == truth True
+
+step up (Fraction(0, 1), Fraction(0, 1), Fraction(1, 1))
+  top: B reads (Fraction(1, 6), Fraction(1, 3)); distance from each thumb that moved [Fraction(12, 1)]; check [Fraction(0, 1), Fraction(0, 1)]; place (Fraction(12, 1), Fraction(4, 1), Fraction(3, 1)); == truth True
+  foot: B reads (Fraction(-1, 12), Fraction(1, 3)); distance from each thumb that moved [Fraction(12, 1)]; check [Fraction(0, 1), Fraction(0, 1)]; place (Fraction(12, 1), Fraction(4, 1), Fraction(0, 1)); == truth True
+
+step forward (Fraction(1, 1), Fraction(0, 1), Fraction(0, 1))
+  top: B reads (Fraction(3, 11), Fraction(4, 11)); distance from each thumb that moved [Fraction(12, 1), Fraction(12, 1)]; check [Fraction(0, 1), Fraction(0, 1)]; place (Fraction(12, 1), Fraction(4, 1), Fraction(3, 1)); == truth True
+  foot: B reads (Fraction(0, 1), Fraction(4, 11)); distance from each thumb that moved [Fraction(12, 1)]; check [Fraction(0, 1), Fraction(0, 1)]; place (Fraction(12, 1), Fraction(4, 1), Fraction(0, 1)); == truth True
+
+step diagonal (Fraction(0, 1), Fraction(1, 1), Fraction(1, 1))
+  top: B reads (Fraction(1, 6), Fraction(1, 4)); distance from each thumb that moved [Fraction(12, 1), Fraction(12, 1)]; check [Fraction(0, 1), Fraction(0, 1)]; place (Fraction(12, 1), Fraction(4, 1), Fraction(3, 1)); == truth True
+  foot: B reads (Fraction(-1, 12), Fraction(1, 4)); distance from each thumb that moved [Fraction(12, 1), Fraction(12, 1)]; check [Fraction(0, 1), Fraction(0, 1)]; place (Fraction(12, 1), Fraction(4, 1), Fraction(0, 1)); == truth True
+
+scaled by 7 (the step too): every reading the same
+step across taken for diagonal: distance [Fraction(12, 1)] check [Fraction(0, 1), Fraction(-1, 1)] (the unmoved up thumb says no: caught)

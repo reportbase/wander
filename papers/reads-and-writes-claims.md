@@ -306,7 +306,7 @@ used again.
 | C9.5 | The read gives the stage and the writes give the shape: two pivots place what one cannot. | exact | PTB | | R1431, R1520, R1610 | §9 "Irregular shapes are the split's worked example" |
 | C9.6 | An amount needs a unit carried in, by one of physics' bridges; the dual vantage's amounts are off by B\*/A until a bridge corrects them. | classical | TWK runs 15 to 17 | | R230, R1613, R1768 | §9 "The zero: a unit carried in" |
 | C9.7 | Read from a query, word similarity ranks as cosine does (0.265 and 0.503) and is unmoved by scaling each vector; the prediction that cosine beats Euclidean on both lists was killed. | measured | SHD | | | §9 "Similarity, from one standpoint and from none" |
-| C9.8 | One thumb walked gives distance and extent exactly: the range 20 thumbs, the tower 12 thumbs off. | exact | runs/two/two_thumbs.py (no saved output); `approach.html` | | R1592 | §9 "A worked example: the mountain and the thumb" |
+| C9.8 | One thumb walked gives distance and extent exactly: the range 20 thumbs, the tower 12 thumbs off. | exact | `runs/two/two_thumbs.py`; `approach.html` | | R1592 | §9 "A worked example: the mountain and the thumb" |
 
 ### §10. In space
 
@@ -425,7 +425,7 @@ used again.
 | ID | Claim | Kind | Check or source | Searched | Rulings | Where |
 | --- | --- | --- | --- | --- | --- | --- |
 | C16.1 | The thesis is reproduction; the two vantages need not agree, and their agreement is about the mathematics, not the universe. | reading | MEM | | R1598, R1599, R1652, R1710 | §16 "What counts" |
-| C16.2 | Tangent addition leaves C/(1 + s²) with C free, and only the total fixes C; the equal-weight cuts come from Re(1 + it)^q with no π. | exact | RCP; SHX; SHR; SHS | not recorded | | §16 "The π-free core, exact" |
+| C16.2 | Tangent addition leaves C/(1 + s²) with C free, and only the total fixes C; the equal-weight cuts come from Re(1 + it)^q with no π. | exact | RCP; SHX; SHR; SHS | thin | | §16 "The π-free core, exact" |
 | C16.3 | Of 49 passages classed blind, 39 are the textbook's formula by construction and 1 a different number, killed: the framing is a reformulation. | measured | PIT; DRV; DIF | | | §16 "The π-free core, exact" |
 | C16.4 | Where the vantages part is mapped by what each needs; "a different number for the same question" is empty. | limit | | | R1606, R1612 | §16 "The seams, by kind" |
 | C16.5 | No number the dual vantage gives for a question the read also answers has come out wrong; its flaws cost steps and declarations. | reading | | | R1625, R1766 | §16 "The dual vantage's flaws" |
@@ -441,5 +441,5 @@ used again.
 | CL.1 | What is the series' own is the framing and the assembly; the chain and the mechanism were not found, each on a thin search, and are new as assemblies on it; neither gives a new number. | reading | `plans/assembly-claims.md` | thin | R1698, R1716, R1756, R1806 | Closing "What is ours" |
 | CL.2 | One physical prediction is registered, Ω_m = 1/π, its derivation not accepted: 0.4σ from Planck, 2.4σ below DESI DR2, to be killed if more than 3σ off on DESI's five-year data. | open | physics §12.2 | | | Closing "One prediction, and small results" |
 | CL.3 | Small results not found in print: ACT, PRX, GRS, ORB, each from one snippet-depth search, and the Cauchy as the only law unchanged by tangent addition of one fixed rational slope other than 0 and ±1 (four searches). | exact | ACT; PRX; GRS; ORB | one search | | Closing "One prediction, and small results" |
-| CL.4 | The assembly was not found stated for the π-free path, the thumb as a synthesis bridge, and K against the Cauchy. | reading | | not recorded | | Closing "Searched for" |
+| CL.4 | The assembly was not found stated for the π-free path, the thumb as a synthesis bridge, and K against the Cauchy. | reading | physics §13.4 | thin | | Closing "Searched for" |
 | CL.5 | The open questions, of relation space, the read and the write first, then those the runs left. | open | | | R1659, R1698, R1713, R1783, R1805 | Closing "Open questions" |

@@ -81,7 +81,7 @@ every K; J below one slot at every K (a reading); noticed only against a finer r
 the count's by N, `two-toolbars.html`); m·J in an aggregate; the parts read about √m finer than the aggregate; K
 growing at least as √n keeps n·J level (0.193 by entropy, 1/12 one sd apart). Run: `runs/which-k/aggregate.py`.
 
-Searched: Schrödinger's √n law (1944), Bennett 1948 and Widrow 1956 for the noise model, Sheppard (1897 or 1898) for the
+Searched: Schrödinger's √n law (1944), Bennett 1948 and Widrow 1956 for the noise model, Sheppard (1898) for the
 variance only, Vardeman 2005 parting the two, Farias and Brossier 2013 for Fisher information under quantization (the
 loss exponential in bits), Gray and Neuhoff 1998; the √m resolution rule for aggregation not found. The assembly was
 not found in repeated searches.

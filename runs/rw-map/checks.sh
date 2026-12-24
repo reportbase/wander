@@ -7,7 +7,7 @@
 # Prints SAME, DIFF or FAIL (exit status other than 0) for each, then the count; exits 1 if any is not SAME.
 # Needs Python 3 with numpy, scipy and sympy. About 90 seconds in parallel, the longest
 # runs/pair-three-parties/primes.py. Not run here: runs/vsk/engine-check.mjs (three steps, node; see its header), and
-# cited scripts with no saved output (runs/cnb, runs/eng, runs/two/two_thumbs.py).
+# cited scripts with no saved output (runs/cnb, runs/eng).
 cd "$(dirname "$0")/../.."
 if [ $# -gt 0 ]; then
   src=$(for id in "$@"; do grep -E "^\| $id \|" papers/reads-and-writes-claims.md ||
