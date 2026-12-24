@@ -978,3 +978,9 @@ members a place also says which side of home each stands on; a, b and c never ne
 page's first thing says so, with a line in what follows and a row in the table; §1 "No size" and "More than two"; §2
 "Which side each stands on" is new, with a sentence in "What a negative ratio is" and in "One place across"; §5 and §10 a
 sentence each. C2.24 added, C1.8 reworded. The five things put in are unchanged. No new number (R1698).*
+
+*24 December 2026: R1828 recorded (Tom: "yes", to recording the wording and shortening the first page). The first
+page's first thing puts in one place across from each on each read, in place of what lies across being itself a
+relation space and of reads crossing; both are now in what follows. The table's row is renamed, and §2 says the same
+in four passages. C0.4, C2.19 and C2.23 carry the ruling; the state page's premises are changed and its item 4b is
+gone. The things put in are still five. No new number (R1698).*

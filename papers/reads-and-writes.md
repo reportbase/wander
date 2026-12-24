@@ -38,12 +38,12 @@ evaluate and iterate on it."; 23 December 2026).
 Part I rests on five things put in: three for the read, one for the write and one for size. What each is, and where it
 is argued, is in the sections named.
 
-**Put in for the read.** Three things (R1819, R1824, R1826, R1827).
+**Put in for the read.** Three things (R1819, R1824, R1826 to R1828).
 
 1. *A third is possible.* There is relation a and relation b, and every way they stand, without a gap. With a third,
-   the side of home each stands on counts too. What lies across from a home is itself a relation space, read as any
-   other is. Any two places have one read between them, and any two reads, each carried on until it comes home, cross
-   in one place. No read holds a third; one only has to be possible (§2; R1739, R1742, R1817, R1826, R1827).
+   the side of home each stands on counts too. Any two places have one read between them. On each read every place has
+   one other across from it, each across from the other, and this changes without a jump. No read holds a third; one
+   only has to be possible (§2; R1739, R1742, R1817, R1826, R1827, R1828).
 2. *No member is preferred.* Any of a, b and c can be home and any of the others across, and the reads between them
    are alike. So neither a nor b has a size, and naming a as b changes nothing (§2; R1739, R1761, R1824).
 3. *K places.* A read has a finite number K of places, 2 or more, its own and all alike: a move of the whole relation
@@ -63,6 +63,8 @@ third (§2, "Which pairs a third could join").
 - *The sides.* That a side counts, with a third, is not one more thing put in: the K places alike give it. The ways a,
   b and c stand with none negative have no K places alike by themselves. The steps carry them onto four triangles like
   the first, which are together the hemisphere one vantage faces (§2, "Which side each stands on"; R1827).
+- *What lies across.* Everything across from a home is itself a relation space, read as any other is. And any two
+  reads, each carried on until it comes home, cross in one place (§2, "One place across"; R1828).
 - *The ratio.* With no size, all that is left is how b stands to a, s = b/a. Swapping the names turns s into 1/s and
   leaves one place where it was, a = b, the **nexus**. One of a counts as one of b (§2).
 - *Mixture.* Reads crossing name the ratios, and a read is every mixture of its home and what lies across, all a to
@@ -99,7 +101,7 @@ push.
 | **No mixture**, for a pair | Any increasing rule that keeps the exchange, with a density for each, the lemniscate's among them. With three members, the powers s^k alone, one stage under other names. | §2, "What the first premise comes out of"; exact, classical | Things that move by another rule: a swing whose pull is not in proportion does (§2, "Which pairs a third could join"). That is their play and not the read's. What else does is not looked for. |
 | **One name preferred** | A thumb of t: the nexus's edge moves to s = t, and swapping the names no longer keeps the law. The exact points are four, six or two, by t² (R1787). | §2, "Its thumb is 1"; §6a; exact | Nothing by itself: what moves a thumb is amounts, the paint's (§5a). |
 | **Some member preferred**, c standing apart from a and b | How c stands to the other two follows any law at all. With the read about c still having its K places, for every K, the pair a, b keeps its Cauchy, the same at every share of c. With no read having them and only the names alike, the pair keeps its nexus as median and nothing else. | §2, "If some place were preferred"; exact | None seen: no read of the pair could tell that c stands apart. |
-| **What lies across not a relation space**, or, for a pair alone, a ring closed by more than a renaming | 1/(1 + αs + s²), α above −2. Each has K like places and its median at the nexus. α = 2 is two buckets, flat on the chord; above 2 is a boost. | §2, "One premise in place of two"; §3, "A renaming in place of the peak"; exact | With three members alike, α is their reach ℓ apart: 2 cos ℓ on a stage bent like a ball, 2 on a flat one, 2 cosh ℓ on one bent like a saddle (§2, "One premise in place of two"). α is also twice how far a and b are the same stuff (§3, "What α is"). Less than this clause does the same work: one place across from each, on each read (§2, "One place across"). Open: what a thing between 0 and 2 would be. Between −2 and 2 it is the positive side of the ratio of two correlated normals, α = −2ρ (classical, from memory), so a paint can have it. |
+| **More than one place across from a home on a read**, or, for a pair alone, a ring closed by more than a renaming | 1/(1 + αs + s²), α above −2. Each has K like places and its median at the nexus. α = 2 is two buckets, flat on the chord; above 2 is a boost. | §2, "One premise in place of two"; §3, "A renaming in place of the peak"; exact | With three members alike, α is their reach ℓ apart: 2 cos ℓ on a stage bent like a ball, 2 on a flat one, 2 cosh ℓ on one bent like a saddle (§2, "One premise in place of two"). α is also twice how far a and b are the same stuff (§3, "What α is"). That one place across gives the rest for the whole relation space is an argument from classical pieces, not looked up (§2, "One place across"). Open: what a thing between 0 and 2 would be. Between −2 and 2 it is the positive side of the ratio of two correlated normals, α = −2ρ (classical, from memory), so a paint can have it. |
 | **Moves that keep the weight alone**, and need not take reads to reads | Each read between members still has its K places, the K steps still change only the names, and the even weight can still be kept everywhere. Nearness goes: near places fly apart. | §2, "What a move has to keep"; computed at K = 2 | That any continuous plane of reads with such steps is one where crossing names the ratios is a sketch and not a proof. |
 | **No side counted**, with three members | The triangle of a, b and c with none negative. It has no K places alike, and two reads need not cross in it. Each pair can still be read by itself, by mixture and the change of names, and keeps its Cauchy; that no place is preferred, nearness and mixture no longer come out. | §2, "Which side each stands on"; exact | None seen. |
 | **Places not all alike** | Any density the exchange keeps. The nexus is still its median. | §2 (R1686); exact | What sets one, if a thing has it. |
@@ -590,13 +592,14 @@ sphere and Cauchy's functional equation for the powers; the surface with free mo
 last place changes nothing but the names. Where a third is possible one premise stands for both, "none preferred"
 being said of every place and not of the two names alone: *any place can be home and any place across, every read like
 every other with its K places* (which need only be put in of the members, R1824; "If some place were preferred",
-below), and *what lies across from a home is itself a relation space* (§5, "The pair"; R1739). The first half leaves
-three kinds of stage, bent evenly like a ball, flat, or like a saddle (classical: Helmholtz 1868, Lie 1890). On each,
-reads crossing name the ratios, and every read is every mixture of its ends. Three members alike, a reach ℓ apart,
-then have the law 1/(1 + αs + s²), α being 2 cos ℓ on the ball, 2 on the flat (two buckets) and 2 cosh ℓ on the
-saddle. The second half picks one of them. What lies across from a home, at one reach every way round, turns aside
-from straight by cot r, 1/r or coth r, and so is a read only on the ball at a quarter turn. There α is 0, the quarter
-turn takes (a, b) to (−b, a), and the law is the Cauchy.
+below), and *what lies across from a home is itself a relation space* (§5, "The pair"; R1739), which need only be put
+in as one place across on each read (R1828; "One place across", below). The first half leaves three kinds of stage,
+bent evenly like a ball, flat, or like a saddle (classical: Helmholtz 1868, Lie 1890). On each, reads crossing name
+the ratios, and every read is every mixture of its ends. Three members alike, a reach ℓ apart, then have the law
+1/(1 + αs + s²), α being 2 cos ℓ on the ball, 2 on the flat (two buckets) and 2 cosh ℓ on the saddle. The second half
+picks one of them. What lies across from a home, at one reach every way round, turns aside from straight by cot r, 1/r
+or coth r, and so is a read only on the ball at a quarter turn. There α is 0, the quarter turn takes (a, b) to (−b,
+a), and the law is the Cauchy.
 
 One K is enough here, where a pair by itself needs any K or the cycle repeating: at K = 2 the nexuses are places of
 their own, and with a, b and c they leave no move but staying put. Two buckets fall out with nothing said of
@@ -639,14 +642,15 @@ nearness, so such steps do not take reads to reads (computed, not proved). The p
 families of turns in space); this use of them was not searched for (`runs/preferred-place/check.py`).
 
 *What a move has to keep.* A move takes reads to reads, any two places having one read between them and any two reads
-crossing in one place, and nearness need not be put in (R1826). The steps are then turns of a and b, of b and c, and
-of c and a. They could still count one of each member as t of the next, but naming a as b, with nothing changed,
-forces t = 1 (exact). So they keep a² + b² + c², and nearness with it. That is where crossing reads names the ratios;
-that a continuous plane of reads with these steps must be such a plane is a sketch from classical theorems (Salzmann
-1975) and not a proof. Keeping the weight alone is not enough. There are steps, computed at K = 2, that keep the even
-weight everywhere and give each read between members its places, with a, b and c alike, and near places fly apart
-under them. So "alike in weight" is not "alike". This is a swap and not a saving; but reads are the relation space's
-own, and nearness brings in a distance it has not got (`plans/nearness.md`, `runs/nearness/check.py`).
+crossing in one place (which itself comes out, R1828; "One place across", below), and nearness need not be put in
+(R1826). The steps are then turns of a and b, of b and c, and of c and a. They could still count one of each member as
+t of the next, but naming a as b, with nothing changed, forces t = 1 (exact). So they keep a² + b² + c², and nearness
+with it. That is where crossing reads names the ratios; that a continuous plane of reads with these steps must be such
+a plane is a sketch from classical theorems (Salzmann 1975) and not a proof. Keeping the weight alone is not enough.
+There are steps, computed at K = 2, that keep the even weight everywhere and give each read between members its
+places, with a, b and c alike, and near places fly apart under them. So "alike in weight" is not "alike". This is a
+swap and not a saving; but reads are the relation space's own, and nearness brings in a distance it has not got
+(`plans/nearness.md`, `runs/nearness/check.py`).
 
 *Which side each stands on.* With a, b and c never negative (§1), the premises above fail. On one read a is twice b and
 c together, and on another b is twice a and c together: no amounts do both, and the two cross at (−2, −2, 1). Across
@@ -671,15 +675,15 @@ argument is made where crossing reads names the ratios, as the one before it is;
 projective plane as four triangles), and this use of them was not searched for (`runs/three-sides/check.py`,
 `plans/three-sides.md`).
 
-*One place across.* Can the premise lose its second half, that what lies across from a home is itself a relation
-space? Not with nothing in its place. Three members 60 degrees apart on the ball, places opposite being one place,
-have everything else: one read between any two places, any two reads crossing in one place, a, b and c alike, and K
-places alike by a move that takes reads to reads. Their law is 1/(1 + s + s²) and not the Cauchy (exact). But it can
-be cut to one place: *on each read every place has one other across from it, and each is across from the other.* For a
-pair that is enough. The K steps take a to b, so they take b, which has a across from it, to what b has across, and
-that is a. In the family above, the K steps take b to αb − a, so α is 0 (exact). At 60 degrees, on the flat stage and
-on the saddle's, b has two places across from it, one each way. So it is the change of names again, and the premise's
-halves do one job each: joining gives mixture, one place across gives the change of names.
+*One place across* (R1828). The premise's second half, that what lies across from a home is itself a relation space,
+can be cut down. It cannot go with nothing in its place. Three members 60 degrees apart on the ball, places opposite
+being one place, have everything else: one read between any two places, any two reads crossing in one place, a, b and
+c alike, and K places alike by a move that takes reads to reads. Their law is 1/(1 + s + s²) and not the Cauchy
+(exact). One place is enough: *on each read every place has one other across from it, and each is across from the
+other.* For a pair that is enough. The K steps take a to b, so they take b, which has a across from it, to what b has
+across, and that is a. In the family above, the K steps take b to αb − a, so α is 0 (exact). At 60 degrees, on the
+flat stage and on the saddle's, b has two places across from it, one each way. So it is the change of names again, and
+the premise's halves do one job each: joining gives mixture, one place across gives the change of names.
 
 For the whole relation space, say too that what is across changes without a jump. Then every read closes on itself,
 since on an open one some place would be across from itself, and rings joined so must cross. No chain of steps can
@@ -688,8 +692,8 @@ turns, a, b and c stand a quarter turn apart, and what lies across from a home c
 argument from classical pieces, put together here where crossing reads names the ratios, and not looked up; the same
 sketch as before stands between it and any continuous plane. Of 104 ways of setting the steps off the turn, every one
 was found to stretch some read (K = 2 and 3, computed). All of this is said with the sides counted (R1827): in the
-triangle alone a place where a, b and c are all present has none across from it. Nothing on the first page is changed by
-it yet (`plans/one-across.md`, `runs/one-across/check.py`).
+triangle alone a place where a, b and c are all present has none across from it (`plans/one-across.md`,
+`runs/one-across/check.py`).
 
 **One function, two uses.** The classical Cauchy is the baseline: every fact and number here agrees with it, and a
 statement that did not would be a fault (R1699). Classical statistics takes the Cauchy as a write, the law of a record:
@@ -799,11 +803,11 @@ This is the half of R1732 that is not true by definition, and the one place the 
 whole, the dual vantage's, has been put in (essay 60).
 
 **What is put in, what is not known, and what is ours.** Two things are put in, premises and not choices: that no
-place is preferred, no member among them, and that a third is possible, what lies across being itself a relation space
-(R1819). Said of a pair alone the second is that a and b recombine by the turn (R1741, R1742). One thing is not known:
-why a shape held whole has the members it has. A read's orientation is not a second (§5; R1770, R1771). Why a shape
-has its members is no question a read can put (R1764), and its reason is not in the paint, which is the same under
-every count, nor in the total, which follows from the count.
+place is preferred, no member among them, and that a third is possible, each place on a read having one other across
+from it (R1819, R1828). Said of a pair alone the second is that a and b recombine by the turn (R1741, R1742). One
+thing is not known: why a shape held whole has the members it has. A read's orientation is not a second (§5; R1770,
+R1771). Why a shape has its members is no question a read can put (R1764), and its reason is not in the paint, which
+is the same under every count, nor in the total, which follows from the count.
 
 a, b and c are three members standing relative to each other, the triangle's π/2 that configuration's total. Counted as
 facings, π/2 each and laid side by side, they are another configuration (R1733), and which count is meant is for the key

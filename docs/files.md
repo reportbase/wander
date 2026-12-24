@@ -1,3 +1,7 @@
+*R1828 recorded (24 Dec 2026, Tom: "yes").* On each read every place has one other across from it; that what lies
+across from a home is itself a relation space, and that reads cross, then come out. *Reads and Writes* "The model on
+one page" and §2; C2.23; `plans/one-across.md`.
+
 *`plans/three-sides.md` (24 Dec 2026, Tom: "yes, work out the gap").* The first page's premises fail on the triangle of
 places with no part negative (§1, R240): reads need not cross in it and a step leaves it. The steps force the side of
 home each member stands on to count, which makes four triangles, one vantage's hemisphere; no number changes. Ruled
@@ -6,8 +10,8 @@ output beside it.
 
 *`plans/one-across.md` (24 Dec 2026, Tom: "yes, work out whether it can lose that clause").* What lies across from a
 home need not be put in as a relation space: one place across from each, on each read, is enough, and the crossing of
-reads comes out too. It cannot go with nothing in its place. A wording is offered and not ruled. *Reads and Writes*
-§2, C2.23. Check: `runs/one-across/check.py`, its output beside it.
+reads comes out too. It cannot go with nothing in its place. Ruled since (R1828). *Reads and Writes* §2, C2.23. Check:
+`runs/one-across/check.py`, its output beside it.
 
 *The thumb in eleven essays' notes (24 Dec 2026, Tom: "yes, correct the note in the eleven essays").* The note of 20
 December in essays 2, 13, 17, 26, 31, 35, 37, 39, 41, 43 and 54, and the README, called the thumb a metaphor; it is the
