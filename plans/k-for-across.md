@@ -118,6 +118,12 @@ line, induced by a move. Another Claude, briefed to break it and not shown this 
 counterexample. It put right the reason given for one classical fact and a remark that claimed more than its example
 shows. No mathematician has read it.
 
+**A second proof.** The same day another session, not knowing of the note, proved the same theorem in standard terms
+for the crossing note. Steps 1 to 4 came out alike; the ending went by limits of reflections, as R1829's does, and a
+Claude briefed to break it found no step wrong. The note's own ending is shorter and asks for fewer facts, so it is the
+one kept. That reader found that the pages of Salzmann 1975 cited for an involution being a reflection speak only of
+planes of more than four dimensions (checked: "d = dim P > 4"). The fact holds, and both notes now prove it instead.
+
 ## What each part does
 
 - *Of every read.* On the twisted band closed reads have their K places, of their own, and others have none that hold
