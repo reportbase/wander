@@ -1,0 +1,5 @@
+fixed K, 200 relations side by side, 50,000 acts: the miss rate against 0.798 sigma K, and the share of misses
+within ten acts of the relation's last miss (independent misses would give about 10 x the rate)
+  sigma 1e-03  K 13   missed 0.01034  0.798 sigma K 0.01037  within ten acts 0.483
+  sigma 1e-04  K 39   missed 0.00294  0.798 sigma K 0.00311  within ten acts 0.484
+  sigma 1e-05  K 127  missed 0.00117  0.798 sigma K 0.00101  within ten acts 0.494
