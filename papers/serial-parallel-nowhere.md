@@ -10647,7 +10647,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   question was whether the row and the mark R1716 puts in are the record's; they need not be. Checked in pairs, with
   no angle and no root: k's places all among n's exactly where k divides n, 2,304 pairs to 48; 1/2 related with
   itself 2,000 times, no place twice; what a record's kept places leave together smaller at every act, by the
-  handover (355 things) and by a move (400). Classical: the circle's finite subgroups, Dedekind 1888, Niven 1956,
+  handover (400 things) and by a move (400). Classical: the circle's finite subgroups, Dedekind 1888, Niven 1956,
   Tarski 1951. A second Claude found the first draft wrong in giving the record too much (that only a record can be
   a row), in taking every ratio but four as never coming home, in giving the move the handover's narrowing, and in
   calling the whole numbers a thing that follows; all put right, and the corrected note not read again. Refines

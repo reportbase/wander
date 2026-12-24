@@ -57,8 +57,15 @@ def repeats(p, m):
     return seen
 r = repeats((2, 1), 2000)
 print("   2000 places, all different:", len(set(r)) == 2000)
-back = [(b, a) for a in range(1, 41) for b in range(0, 41) if gcd(a, b) == 1 and (1, 0) in repeats((a, b), 60)[1:]]
+back = [(b, a) for a in range(1, 41) for b in range(-40, 41) if gcd(a, b) == 1 and (1, 0) in repeats((a, b), 60)[1:]]
 print("   ratios b/a with parts to 40 that come home within 60 steps (and 1/0):", back, " 1/0:", (1, 0) in repeats((0, 1), 60)[1:])
+def root3(n):                              # (1, root 3) related with itself n times; numbers p + q root 3 held as (p, q)
+    mul = lambda x, y: (x[0] * y[0] + 3 * x[1] * y[1], x[0] * y[1] + x[1] * y[0])
+    A, B, a, b = (1, 0), (0, 0), (1, 0), (0, 1)
+    for _ in range(n):
+        A, B = tuple(u - v for u, v in zip(mul(A, a), mul(B, b))), tuple(u + v for u, v in zip(mul(A, b), mul(B, a)))
+    return B == (0, 0)
+print("   not every ratio: root 3 is home first after", next(n for n in range(1, 50) if root3(n)))
 
 print("3. The record: what is kept, act after act, of a thing that holds still (the handover, its place as a part of the whole)")
 random.seed(1)
@@ -70,9 +77,11 @@ def run(x, K, n):
         out.append((d, x, (lo, width)))
     return out
 things = came = nested = first = 0
-for _ in range(400):
-    K = random.randint(2, 6); q = random.randint(2, 40); x = F(random.randrange(q), q)
-    if x.denominator == 1: continue
+had = set()
+while len(had) < 400:
+    K = random.randint(2, 6); q = random.randint(2, 97); x = F(random.randrange(q), q)
+    if x.denominator == 1 or (K, x) in had: continue
+    had.add((K, x))
     o = run(x, K, 60); things += 1
     last = [d for d, _, _ in o]                     # the last place kept, by itself: one of K, so it must come again
     came += all(len(set(last[i:i + K + 1])) <= K for i in range(60 - K))

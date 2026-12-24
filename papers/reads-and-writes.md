@@ -35,8 +35,9 @@ evaluate and iterate on it."; 23 December 2026).
 
 ## The model on one page
 
-Part I rests on four things put in: two for the read, one for the write and one for size. What each is, and where it
-is argued, is in the sections named.
+Part I rests on four things put in: two for the read, one for the write and one for size. Some are said in several
+clauses, and the table under this page drops some of the clauses one at a time. What each is, and where it is argued,
+is in the sections named.
 
 **Put in for the read.** Two things (R1819, R1826 to R1830).
 
@@ -76,8 +77,9 @@ both leaves room for a third (§2, "Which pairs a third could join").
 - *Mixture.* Reads crossing name the ratios, which need not be put in (§2, "Crossing names the ratios"; R1829). A read
   is every mixture of its home and what lies across, all a to all b (§2, "One premise in place of two").
 - *The turn.* K steps go from all a to all b and change nothing but the names: (a, b) becomes (−b, a), the sign saying
-  only which way round. The steps are turns, and the K places are the K equal parts of a quarter turn. After the last
-  comes the first again, so the places are a ring (§2, §3; R1704).
+  only which way round. The steps are turns, and the K places are the K equal parts of a quarter turn. With all a and
+  all b taken as one place, the join, the first comes again after the last, so the K places are a ring. Told apart,
+  there are 2K right round (§2, §3, §5; R1704, R1736).
 - *The density.* One density gives every K its equal places: 1/(1 + s²), the Cauchy. Half of it lies each side of the
   nexus, and it has no mean (§2).
 - *The bit.* At K = 2 the one edge is the nexus. One read leaves which of its K places was kept, log₂ K bits, and at K =
@@ -90,8 +92,8 @@ it (§4, §5; R1746, R1831). So there is a cycle, and a record that has an order
 place's own two ends, since they do not lie across from each other. There are two ways on (§5, "What the next read
 is").
 
-- *By a move.* The next home stands at the kept place's middle, and the stage is as it was. Each further read then
-  leaves one bit, whatever K is.
+- *By a move.* The next home stands at the kept place's middle, and the stage is as it was. For a pair, each further
+  read then leaves one bit, whatever K is.
 - *By the handover.* The kept place is laid over the whole again, and each read leaves log₂ K bits. That is a stretch,
   which no move is, so where it is used it is one thing more put in.
 
@@ -103,8 +105,8 @@ which are geometry's (Part II).
 **Left to physics.** What a and b are, which K holds, which place is kept, and what keeps it (§4, Part III).
 
 **Used in saying the four, and not derived from them.** A step taken *again*, as often as you like. "A finite number
-K" says it of places and "the next read" says it of acts. With it the whole numbers need nothing more put in (§5,
-"What a row takes"; R1834).
+K" says it of places and "the next read" says it of acts. "Without a gap", said in full, speaks of every collection of
+places. With *again* the whole numbers need nothing more put in (§5, "What a row takes"; R1834).
 
 **To explore it, drop one thing.** Each row drops or changes one of the four things, or something that follows from
 them or is used in saying them, and keeps the others; some are said of a pair alone. A row says what is left, where it
@@ -128,7 +130,7 @@ is worked out, and what is open. The open cells are where to push.
 | **The 1 not a length** | How a and b stand, and no amount, total, circle or π. | §6 (R1766); by definition | None seen. |
 | **The 1 a wrong length** | Every amount off by the one factor B*/A. | §6, §9 (R1613); exact | None seen. |
 | **More than two facings** | The same read. The shape held whole, its total and its mean change. | §2 (R1764, R1807); exact | Why a shape has the facings it has (R1732). |
-| ***Again* not said**, each statement one about ratios, with K named | Each K by itself: its places, and which rings lie inside its ring. No one such statement picks out an endless row, so none is of every count at once. | §5, "What a row takes" (R1834); classical (Tarski 1951) | None seen. |
+| ***Again* not said**, each statement one about ratios, with K named | Each K by itself: its places, and which rings lie inside its ring. No one such statement, of all ratios and not of the fractions alone, picks out an endless row, so none is of every count at once. | §5, "What a row takes" (R1834); classical (Tarski 1951) | None seen. |
 
 ---
 
@@ -1752,12 +1754,12 @@ rational square, and 4,000 ratios were read and written back exactly. The read's
 same whether the ring has two places, the p + 1 of a prime (§6a) or the line's continuum, and it is there before
 anything is in the places and before number. A finite capacity with no last place must close: step from any place to
 its next and go on, and with finitely many places, each with a next, the steps come back to a place already had; where
-no two places share a next, they come back to the one begun from. Finite, here, takes no number: a collection is finite
-when it cannot be matched one to one with a part of itself (Dedekind 1888). Both halves are in hand: the capacity is
-finite (R1702), and the horizon is a place and no edge, relating two ratios always giving a ratio (R1630). So the join
-is the stage's, all of it, and no paint enters it (R1704). Number comes after, and takes a mark: the counting numbers
-begin at a first that nothing leads to (Peano 1889), which is a ring cut at a marked place, its home ("What a row
-takes", below).
+no two places share a next, they come back to the one begun from. Finite, here, takes no number: a collection is
+finite when it cannot be matched one to one with a part of itself (Dedekind 1888). Both halves are in hand: the
+capacity is finite (R1702), and the horizon is a place and no edge, relating two ratios always giving a ratio (R1630).
+So the join is the stage's, all of it, and no paint enters it (R1704). Number comes after, and takes a mark: the
+counting numbers begin at a first that nothing leads to (Peano 1889), and a ring has a first once it is cut at a
+marked place, its home, but it has a last as well ("What a row takes", below).
 
 **Ring and circle.** A ring is closed from inside, by the join, with no total. A circle is closed from outside, by a
 total, π or N, and is the dual vantage's (R1711). Closed by the join, a step from all b to all a through no place
@@ -1870,30 +1872,33 @@ are laid on each other. A sum and a product are had from throttles (§6a). One r
 so only the primes that divide its count. A ring of every count comes with the Cauchy, whose turns are every part of
 the round.
 
-*A row is a step taken again and again that never comes back.* It has a first that nothing leads to, and always a
-next. The relation space has steps that never come back: any fraction but the four that relating brings home (R1785;
-classical, Niven 1956), 1/2 for one, which goes home, 1/2, 4/3, and on. Not every ratio is one: √3 is home again after
-three. That leaves *again*. No single statement about ratios, made by adding, multiplying and which is more, picks out
-an endless row (classical: Tarski 1951). To have one, every collection of places has to be spoken of at once, and the
-row is then the smallest that has home in it and the next of each of its own (Dedekind 1888).
+*A row is a step taken again and again that never comes back.* It has a first that nothing in the row leads to, and
+always a next. The relation space has steps that never come back: any fraction but the three, 0, 1 and −1, that
+relating brings home, the horizon being the fourth such place (R1785; classical, Niven 1956). Take 1/2: begun at home,
+its places are home, 1/2, 4/3, 11/2, and on, and never home again. Not every ratio is one: √3 is home again after
+three. That leaves *again*. No single statement about all ratios, made by adding, multiplying and which is
+more, picks out an endless row (classical: Tarski 1951). Of the fractions alone one does (J. Robinson 1949), but a
+relation space has no gap. One way to have a row is to speak of every collection of places at once: it is then the
+smallest that has home in it and the next of each of its own (Dedekind 1888).
 
-*The four things use* again *already* (the first page). A finite number K, not named, is a step whose repeats come
-home; that a relation space has no gap, said in full, is said of every collection of its places; and the next read
-says it of acts. So the whole numbers ask for nothing the four do not use. But they do not follow from the four as the
-density does, being already in the saying of them.
+*The four things use* again *already* (the first page). A finite number K, not named, can be said as a step whose
+repeats come home; that a relation space has no gap, said in full, is said of every collection of its places; and the
+next read says it of acts. So the whole numbers ask for nothing the four do not use. But they do not follow from the
+four as the density does, being already in the saying of them.
 
-*A record can be a row in the world.* Its acts have a next (R1831). Which of the K was kept last is not enough to
-keep: there are only K, so one comes up again within K + 1 acts. What all the kept places leave together is enough. Of
-a thing that holds still it is smaller at every act, by the handover K times and by a move half after the first, so it
-is never the same twice. Going back it widens by 2 or more each time and nothing is wider than the whole, so such a
-record has a first act; of a stream that moves, a first can only be named. A record is a row only as far as places are
-kept. That *only* a record can hold the times round is the first conjecture above, and is not shown.
+*A record can be a row in the world, as far as places are kept.* Its acts have a next (R1831). Which of the K was kept
+last is not enough to keep: there are only K, so one comes up again within K + 1 acts. What all the kept places leave
+together is enough. Of a thing that holds still it is smaller at every act, by the handover a Kth as wide and by a
+move half as wide after the first, so it is never the same twice. Going back it widens by 2 or more each time and
+nothing is wider than the whole, so such a record has a first act; of a stream that moves, a first can only be named.
+That *only* a record can hold the times round is the first conjecture above, and is not shown.
 
 Checked exactly (`runs/row-and-mark/check.py`): rings inside rings in pairs, with no angle and no root, 2,304 pairs to
-48 places; 1/2 for 2,000 steps; records by both ways on, 355 things and 400. It is argued in `plans/row-and-mark.md`,
-whose first draft a second Claude found wrong in places since put right. Every piece is classical; the use, which of
-the first page's things supplies what the arithmetic needs, was looked for in one web search and not found (R1806). No
-new number (R1698).
+48 places; 1/2 for 2,000 steps; √3 home at three; records by both ways on, 400 things each. It is argued in
+`plans/row-and-mark.md`, whose first draft a second Claude found wrong in places since put right; another read this
+passage and the first page and its corrections are in. Every piece is classical; the use, which of the first page's
+things supplies what the arithmetic needs, was looked for in one web search and not found (R1806). No new number
+(R1698).
 
 **What is classical in the ring.** Every piece of it: the pigeonhole argument and Dedekind's finite; division with
 remainder; the winding number (Poincaré 1895); the doubling map and its digits; the line closed by one point and the
@@ -2053,14 +2058,14 @@ marked for what it stands on.
   divisibility, the primes, the common measure and a number's digits.
 - **The map.** K equal shares need a map, and the cycle repeating makes it the Cauchy (R1702, R1686).
 
-So the Cauchy and the arithmetic of whole numbers both come out of one premise about a vantage (R1716), in the reverse
-of the classical order: the ring first, from the capacity, and the whole numbers after, as the record of times round.
-The chain puts in what the vantage does not give: that a third is possible, and that the K places of every read are
-alike, one move taking each to its next, K steps ending at what lies across and K more coming home (§2; R1819, R1830).
-From these come that neither a nor b is preferred, which puts the thumb at 1 (§2; R1761, R1763), and that a and b
-recombine linearly (R1686, R1741, R1742). The arithmetic takes nothing
-besides but a step taken again, which the two use already ("What a row takes", above; R1834). The relation space is
-not put in, since the vantage has it (R1719).
+So the Cauchy comes out of a premise about a vantage with the two things named next, and the arithmetic of whole
+numbers uses nothing more, *again* being already in the saying of them (R1716, R1834). The order is the reverse of the
+classical one: the ring first, from the capacity, and the whole numbers after. That they are had as the record of
+times round is the first conjecture above. The chain puts in what the vantage does not give: that a third is possible,
+and that the K places of every read are alike, one move taking each to its next, K steps ending at what lies across
+and K more coming home (§2; R1819, R1830). From these come that neither a nor b is preferred, which puts the thumb at
+1 (§2; R1761, R1763), and that a and b recombine linearly (R1686, R1741, R1742). The relation space is not put in,
+since the vantage has it (R1719).
 
 Every piece is classical. The two derived together from one premise were searched for and not found, on a thin search
 (some thirty web searches, two papers read, no book). The nearest are the Cauchy as a Brownian particle's first exit
@@ -4981,6 +4986,8 @@ order, the map from the records and the checklist of what must survive are in `p
   superconducting rings. *Nature Communications* 7, 13551. (Opened as arXiv 1601.02643.)
 - Polshyn, H., Naibert, T. R. and Budakian, R. (2018). Imaging phase slip dynamics in micron-size superconducting
   rings. *Physical Review B* 97, 184501. (Opened as arXiv 1703.08184.)
+- Robinson, J. (1949). Definability and decision problems in arithmetic. *Journal of Symbolic Logic* 14(2), 98–114.
+  (Not opened.)
 - Rodda, C., Harlander, U. and Vincze, M. (2021). Extreme events in a polar warming scenario: a laboratory
   perspective. arXiv:2108.11865. (Read in part, sections 2 and 3.)
 - Vincze, M., Borchert, S., Achatz, U. and others (2014). Benchmarking in a rotating annulus: a comparative
