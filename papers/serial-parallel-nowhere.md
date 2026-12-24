@@ -13322,6 +13322,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **OWJ searched: a criterion taken from J, not found on a thin search** (24 Dec 2026; Tom: "yes"; four searches, in
+  `plans/owj-plan.md`): the balance of two errors is classical (a finite difference's step where truncation meets
+  rounding, ε^(1/(k+2)), the same form as OWJ's α/(α + 2); a delta modulator's step between granular noise and slope
+  overload), and adaptive schemes reach a balance from their own bits with rules and constants of their own (CVSD;
+  zooming quantizers; single-bit Wiener tracking); a cycle reaching it from its own count with its criterion read from
+  its own J, no constant chosen, not found; new only as an assembly, thin (R1806); a miss rate and J are not the same
+  kind of quantity, and equality is a balance, not the least total error; references not opened.
 - **OWJ run 2, the first-passage law written first: all five held** (24 Dec 2026; Tom: "plan run 2";
   `plans/owj-plan.md`, `runs/owj/owj2.py`; predictions committed first, a02efaf): a cycle with its criterion its own J,
   re-laid after each miss, misses as first passages, and the K it settles at goes as σ^(−α/(α+2)) for a drift of stable
