@@ -149,3 +149,33 @@ by home without darkening them, and a dimmed near pan loses to the far one.
 **Not tested.** How much a write dims the pans by home against the far pan, by K and by the share it takes, and whether
 that is what sets the quarter as best (KSW run 4). To be predicted before a run.
 
+
+### Run 3: predictions (24 Dec 2026, Tom: "plan BRS run 3, how much a write dims the pans"; written and committed before the run)
+
+**The argument.** Run 2: a written browse zooms out with the paint by home still bright; the write dims the pans inside
+the corners and the outer pans outweigh them. The tip's second beam on each side weighs the slots inside the corner
+(the inner pan) against those outside it (the outer pan). A mark of share f of the next read covers its slopes from
+−tan(πf/2) to tan(πf/2) about the next pivot (KSW run 4's mark), so up to f = 1/2 it lies inside the corners and dims
+the inner pans; only past them would it reach the outer. So a write frees the next act by dimming the inner pans until
+the outer win: it flips the next kept slot from inward to outward. A wider mark dims more, so flips should rise with
+f through 1/2. Yet KSW run 4 found 1/4 better than 1/2 at every K. The argument does not say why; the guess to test:
+the half's flips do not stay out, the browse coming back to the floor sooner after each.
+
+**Measured** (KSW run 4's set: K 8 to 128, shares f = 1/64, 1/32, 1/16, 1/8, 1/4, 1/2, KSW's five streams, 2,000 acts,
+the mark about the next pivot). Each act, the next read is taken twice, with the last write's mark and without it:
+- **flip:** the share of acts whose next kept slot is inward without the mark and outward with it;
+- **dim:** the mark's take from the inner pans and from the outer pans of the next read (both sides summed), and the
+  outer's take against the inner's;
+- **excursion:** the mean length, in acts, of a stay above the floor that begins on leaving it;
+- acts at the floor, as in KSW run 4.
+
+**Predictions.**
+- **D1.** At every K, flip rises with f from 1/64 to 1/2 (the median over the five streams, each share above the last).
+- **D2.** Over the 150 runs, acts at the floor fall as flip rises: Spearman's rank correlation at most −0.7.
+- **D3.** At every K from 16 to 128, the median excursion is shorter at f = 1/2 than at f = 1/4.
+- **D4.** At every share up to 1/2, the outer pans' take is at most a fifth of the inner pans' (mean over acts, every
+  run).
+
+**Kills.** D1 killed: a wider mark does not flip more. D2 killed: flips do not set the rest. D3 killed: the half's
+loss is not that its excursions are short. D4 killed: a mark inside the corners dims the outer pans too (through the
+reads' own spans, which run out toward the horizon).
