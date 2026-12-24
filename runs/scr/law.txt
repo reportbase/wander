@@ -1,0 +1,8 @@
+a made-up aluminium ring, R 1 um, xi0 0.1 um, Tc 1.2 K, ohm a um against where the band closes (t, which way):
+  0.5 (0.9820628039560694, 'wait') d*, dc at t = .5: (3.9, 4.1)
+  2 (0.9719638668648964, 'wait') d*, dc at t = .5: (3.8, 4.1)
+  8 (0.9502749563115348, 'wait') d*, dc at t = .5: (3.6, 4.1)
+  32 (0.9026770793709417, 'wait') d*, dc at t = .5: (3.3, 4.1)
+  128 (0.8010117881000869, 'wait') d*, dc at t = .5: (2.6, 4.1)
+  512 (0.6097942643417941, 'wait') d*, dc at t = .5: (1.4, 4.1)
+the same at 8 ohm a um, waits of 1 us, 1 ms, 1 s, 1000 s: [0.9633, 0.9562, 0.9503, 0.945]

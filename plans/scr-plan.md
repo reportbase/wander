@@ -47,3 +47,15 @@ numbers and commit them before I open that file.
 
 A prediction with fewer than three rings behind it is not told, not held. P2 is scored against d_c too: if d_c does as
 well as d\*, the wait has not been shown to matter there.
+
+## The rings, worked before the answers were opened
+
+Eleven rings from seven papers (`runs/scr/inputs.md`). Nine are worked (`runs/scr/rings.py`, `rings.txt`). Left out: E, a
+single jump in a field strong enough to matter inside the wire, and K, a wide ring of another kind. No ring's resistance
+was measured, so the cost of a failure is taken from the penetration depth and the coherence length, which is the same
+law before it is put in resistances. The two forms are not equal: near T_c the resistance form comes out about three
+times smaller for ring A, since it runs its cost down from the cold and not from T_c. Waits not given are put in, 1,000 s
+for a slow sweep and 0.1 s for one of a few turns a second; ten thousand times longer moves the closing by about 0.01 K.
+
+Rings A to D are small, and there the ends meet at nearly the warmth where the wait closes the band. They try the wait
+least. F, G, H and I are large, and try it most.
