@@ -105,6 +105,7 @@ C16 by section, then CL for the Closing.
 | C0.1 | The thesis is reproduction: known results, the dual vantage's, reached by the single vantage's route. | reading | | | R1598 | Opening "What is claimed" |
 | C0.2 | Part I commits to no number the classical account lacks, and predicts nothing of its own. It would predict once its tick is tied to something it names, or a thing's K is named before its data by two routes physics does not already tie. | limit | | | R1698, R1802, R1805 | Opening "Where it stands" |
 | C0.3 | The assembly (one definition from which one structure follows for every pair) and the derivation (the Cauchy from composition, beginning from the single vantage and no whole) were not found stated. Both are new as such, on that thin search. | reading | `plans/assembly-claims.md` | thin | R1699, R1716, R1806 | Opening "What is claimed" |
+| C0.4 | Part I comes from five things put in: mixture, neither relation preferred and K places joined for the read; one place kept, for the write; the 1 a length, for size. The arithmetic takes a row and a mark besides. | reading | `plans/one-page-model.md`, `runs/one-page/check.py` | none | R1716, R1741, R1746, R1761, R1766 | The model on one page "Put in for the read" |
 
 ### §1. Relation a and relation b
 
@@ -157,6 +158,7 @@ C16 by section, then CL for the Closing.
 | C3.8 | K equal slots hold sinc²(π/2K) of the Fisher information about the nexus: 8/π² at K = 2, rising as 1 − π²/(12K²). | exact | KAL; `plans/information-theory.md` | | | §3 "What K slots hold of the whole" |
 | C3.9 | The slots' edges are laid from the map and K alone, by the handover's signs, with no total and no π. | exact | `plans/calibrated-capacity.md` | | R1700 | §3 "Calibrated against the map" |
 | C3.10 | One read of K slots holds the whole relation space; the pages' look, which holds half of it in K slots, is the drawing's, half of a read of 2K. | reading | `k-capacity.html` | | R1630, R1675, R1704, R1813 | §3 "A look and the turn" |
+| C3.11 | The join gives α = 0, so the peak need not be asked for: K like steps from home to the horizon and K more come home only then. | exact | `runs/one-page/check.py` | none | R1751 | §3 "The join in place of the peak" |
 
 ### §4. Things are writes
 

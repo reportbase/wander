@@ -28,6 +28,46 @@ evaluate and iterate on it."; 23 December 2026).
 
 ---
 
+## The model on one page
+
+Part I rests on five things put in: three for the read, one for the write and one for size. What each is, and where it
+is argued, is in the sections named.
+
+**Put in for the read.** Three things.
+
+1. *Mixture.* There is relation a and relation b, and a read is every mixture of the two, all a to all b (§1, §2;
+   R1741, R1742).
+2. *None preferred.* Neither has a size, and naming a as b changes nothing (§2; R1739, R1761).
+3. *K places, joined.* A read has a finite number K of places, all alike. One step, itself a mixture, carries each
+   place to the next and the last to the first (§3, §5; R1702, R1704).
+
+**What follows for the read.**
+
+- *The share.* With no size, all that is left is how b stands to a, s = b/a. Swapping the names turns s into 1/s and
+  leaves one place where it was, a = b, the **nexus**. One of a counts as one of b (§2).
+- *The turn.* K steps go from all a to all b. On the ring those two ends are one place, so K more steps come home. The
+  only mixtures that do so and prefer neither name are turns, and the K places are the K equal parts of a quarter turn
+  (§3).
+- *The density.* K may be any number, and one density gives every K its equal places: 1/(1 + s²), the Cauchy. Half of
+  it lies each side of the nexus, and it has no mean (§2).
+- *The bit.* At K = 2 the one edge is the nexus. One read leaves one bit (§4).
+- *The distortion.* A read of K places misses J of the whole, 0.189 at K = 2 and falling as 1/K² (§4; R1804).
+- *The rest is paint.* Whatever shows up in the K places says nothing of any line above (§2; R1695, R1705).
+
+**Put in for the write.** One thing: something in the world keeps one place of the K (§4; R1746). The place kept has
+two ends, two ends are a relation space, and that is the next read. So there is a cycle, log₂ K bits a write, and a
+record that has an order (§5).
+
+**Put in for size.** One thing: the 1 is a length (§6; R1766). Then there are amounts, a total, the circle and π,
+which are geometry's (Part II).
+
+**Left to physics.** What a and b are, which K holds, which place is kept, and what keeps it (§4, Part III).
+
+**Not placed.** The arithmetic of whole numbers also takes a row of discrete things and a mark (§6a; R1716). They may
+be the record's. That is not shown, so they are still put in.
+
+---
+
 ## Opening
 
 Think of a swing. At the top it is all height and no rate; through the middle it is all rate and no height; in between
@@ -97,12 +137,12 @@ classical takes the Cauchy as the law of a record (§2; R1699).
 
 The derivation has two premises. One is that relations compose by recombining a and b linearly, or the conditions from
 which that follows (§2; R1741, R1742). The other is that the composition reaches every way of standing, the two ends
-included. The Cauchy is the weight that composition leaves unchanged (§2; R1686). That no facing is preferred is put in
-as well, partly true by definition, and it sets the thumb at 1 (§2; R1761). Neither the assembly nor the derivation was
-found stated, on a thin search, so both are new as such, on that search. Something is called new with its kind and its
-search named: a framing, an assembly, a derivation or a small result is new when it was not found on the search named; a
-number is new only when its prediction was written first and met, and none is claimed. Each "new" is a claim to test and
-to push further (R1806).
+included, which the joined ring gives (§3). The Cauchy is the weight that composition leaves unchanged (§2; R1686).
+That no facing is preferred is put in as well, partly true by definition, and it sets the thumb at 1 (§2; R1761).
+Neither the assembly nor the derivation was found stated, on a thin search, so both are new as such, on that search.
+Something is called new with its kind and its search named: a framing, an assembly, a derivation or a small result is
+new when it was not found on the search named; a number is new only when its prediction was written first and met, and
+none is claimed. Each "new" is a claim to test and to push further (R1806).
 
 **Where it stands.** Where a claim was checked, the run is named; where it is a reading, it is called one (R1530). Every
 claim of the cycle checked so far is an identity of its construction, a reproduction, or a simple model that a
@@ -669,6 +709,13 @@ it into 1/(s² + γ), the same only at γ = 1, which is the thumb at 1 (§2, "It
 is flat, a boost is least at its centre, and only the turn has the peak. The peak also tells a relation from two
 buckets. Let b gain what a loses, the total kept: that is linear too, moves both ends and closes into K even slots, but
 its density is the same all along the chord and has no centre (§1; R1681).
+
+*The join in place of the peak.* The peak need not be asked for: the ring gives it. Let K steps, each the same
+recombination, take home to the horizon. On the ring those two are one place, the join (§5), so K steps more come to
+the join again, and this time to home. Leave α and γ free. K steps that take all a to all b then take all b to the
+pair (−γ, α), and that is all a only at α = 0. With α = 1, home to the horizon is a third of the ring and the rest of
+the way is two thirds. The exchange then makes γ 1, as above. Checked in symbols (`runs/one-page/check.py`). That what
+has a finite order is a turn is classical, and this use of the join was not searched for.
 
 The capacity does the rest. K places with no last one close into a ring, the last slot turned into the first. The edges,
 the nexus with its exchange, the far end reached in K steps, the bit and the want of a mean all follow, and none of them
