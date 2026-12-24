@@ -238,6 +238,8 @@ C16 by section, then CL for the Closing.
 | C5.26 | Something that yields to a push toward the thing, and stays, can be both the place kept and the next home, only as deep as one read. What keeps one place of the K at each act stays open. | reading | `plans/next-home.md` | none | R1833, R1713, R1821 | §5 "A home that is drawn" |
 | C5.27 | The whole numbers use nothing the four things do not: the mark is a ring's home, same or different is the read's, and one ring's places lie among another's exactly where the first count divides the second, with no row. A row is a step taken again that never comes back; the relation space has such steps, and *again* is used in saying the four and not derived. | exact | `runs/row-and-mark/check.py`; classical: Dedekind 1888, Niven 1956, Tarski 1951 | thin | R1834 | §5 "What a row takes" |
 | C5.28 | A record can be a row in the world where it keeps what all its kept places leave together, and not where it keeps only which of the K was last. That only a record can is not shown. | exact | `runs/row-and-mark/check.py` | none | R1704, R1834 | §5 "What a row takes" |
+| C5.29 | Set just on top of a hill with hollows evenly about it and pushed toward the thing, with no knocks, a ball ends in the hollow of the thing's own slot. Set off by as much as the push would move it, it goes right 70 times in 100 with two hollows, 24 with eight (by simulation). | exact | `runs/ridge/check.py` | none | R1835, R1713, R1748 | §5 "A ridge" |
+| C5.30 | In an ideal stream that forks evenly a floating thing's share of the flow is doubled at each fork, less one past the tip: the handover's doubling on another law, and not a read. | exact | `runs/ridge/check.py` | none | R1835, R1688, R1831 | §5 "A ridge" |
 
 ### §5a. A mechanism
 

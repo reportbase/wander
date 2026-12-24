@@ -10636,6 +10636,21 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1835** (24 Dec 2026; Tom, of the wording offered: "yes, record the ruling and add it to §5"). **Something set
+  just on a ridge, with a push toward the thing greater than the knocks and enough of its motion passed on, falls into
+  the thing's own slot, with a jump. That keeps one place of the K once. It has to be set there more finely than the
+  push is strong. For another act a ridge must stand where it came to rest, and the push there is less each time. An
+  ideal stream that forks evenly doubles a floating thing's share of the flow at each fork, its branch being the new
+  whole. That is the handover's doubling on another law: it is not a read, and it says nothing for the Cauchy. What
+  keeps one place of the K, act after act, stays open.** Worked out from "yes", to looking at whether a ridge between
+  hollows could keep one place of the K (`plans/ridge.md`, `runs/ridge/check.py`). The ball keeps to its slot by the
+  land's mirrors, given a start just on top; off by as much as the push would move it, right 70, 48 and 24 times in
+  100 at 2, 4 and 8 hollows. With a ridge under each place kept, the push goes as what is left over, so against knocks
+  four times the wait an act. The fork takes r = b/a to (r − 1)/2 or 2r/(1 − r), the handover to (r − 1/r)/2 or 2r/(1
+  − r²). A second Claude found the first draft wrong in leaving out the start, in the grain (it is caught as it
+  flips), in calling the stream's doubling the handover exactly and a third way, and in counting its bits fork by
+  fork; all put right. Open: what keeps one place of the K, act after act (R1713). Refines R1713, R1831, R1832 and
+  R1833. Mechanics classical; the stream read so not found in one search. No new number (R1698).
 - **R1834** (24 Dec 2026; Tom, of the wording offered: "yes, record the ruling and replace "Not placed""). **The
   arithmetic of whole numbers uses nothing that the four things on the first page do not use already. The mark is a
   ring's home, and same or different is the read's, its K places being different places. One ring's places all lie
@@ -14403,6 +14418,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   first page, "Used in saying the four, and not derived from them" in place of "Not placed", and a row of its table;
   §5 "What a row takes", new, and lines of "The join" and "From the single vantage"; one reference; C0.4, C5.19,
   C5.27 and C5.28; the state page's premises, one fewer.
+- **R1835 recorded** (24 Dec 2026; Tom: "yes, record the ruling and add it to §5"): *Reads and Writes* §5 "A ridge",
+  new; a line in the Closing's open questions; C5.29 and C5.30; the state page's premise for the write. The first page
+  is as it was.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

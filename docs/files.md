@@ -1,5 +1,5 @@
-*`plans/ridge.md` (24 Dec 2026, Tom: "yes", to look at whether a ridge could keep one place of the K; not ruled, the
-paper unchanged).* Something set just on a ridge and pushed toward the thing keeps one place of the K, once and with a
+*`plans/ridge.md` (24 Dec 2026, Tom: "yes", to look at whether a ridge could keep one place of the K; ruled the same
+day, R1835, in §5).* Something set just on a ridge and pushed toward the thing keeps one place of the K, once and with a
 jump. For another act a ridge must stand where it came to rest, with less push each time. An ideal stream that forks
 evenly doubles a floating thing's share at each fork, on another law than the stage's. What keeps one of K, act after
 act, stays open. `runs/ridge/check.py`.

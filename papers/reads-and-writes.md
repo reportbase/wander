@@ -1661,6 +1661,27 @@ keeping the direction better than one grain; but once held there is no next read
 and it is one way and not a showing that every write is kept so. Checked in symbols and by simulation
 (`plans/next-home.md`, `runs/next-home/check.py`). The mechanics is classical; the reading was not searched for.
 
+**A ridge** (R1835). One place of the K can be kept with a jump, once. Set a ball just on top of a round hill with
+hollows evenly about it, one to a slot, and push it toward the thing. It falls into the hollow of the thing's own slot,
+however weak the push, where nothing knocks it, its motion is passed on at once, the push is the same all over the hill
+and the land is alike on both sides of every edge: on an edge only the push acts across, and it acts toward the thing.
+§5a's beam made top-heavy is the case of two, the nexus its edge.
+
+But it has to be set on the ridge more finely than the push is strong. Set off by as much as the push would move it, it
+goes right 70 times in 100 with two hollows and 24 with eight. And the push has to be more than the knocks: it always
+falls some way, so a whole bit is always kept, and it need not be the thing's.
+
+For another act a ridge must stand where it came to rest, as where a valley's floor forks. Lifted back to the first
+ridge it has lost the place. And the push goes as what is left over, so against knocks each act takes four times the wait
+of the one before.
+
+*A picture of the whole cycle* is an ideal stream, forking evenly with nothing mixing. What floats goes one way of two at
+each fork, and its branch is the next stream, so its share of the flow is doubled, the kept half taken as the whole. That
+is the handover's doubling on another law: past the nexus its edges are not the read's, and two flows are two lots of one
+stuff (R1688). It is not a read, and it says nothing for the Cauchy. What keeps one place of the K, act after act, stays
+open (R1713). Checked in fractions and by simulation (`plans/ridge.md`, `runs/ridge/check.py`). The mechanics is
+classical; the stream read so was not found in one search.
+
 **One pair, two uses.** The pair {0, 1} is the same in both acts (R1647). Read, its ends bound the relation space
 between any two members, the density over it, the nexus their equal share; written, the record keeps one end, and,
 by the handover, the old nexus becomes an end of the next read. Bits are read over a continuum and written as a choice, the continuum being
@@ -4867,7 +4888,8 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
   provisional (R1713).
 - *What makes the next read start from the place kept* (§5; R1831), by a move or by the handover, which is a stretch.
   A cycle needs it as much as the keeping. One thing can do both, a home that is drawn to the thing (§5; R1833), but
-  only as deep as one read, and with no place of the K kept at each act.
+  only as deep as one read, and with no place of the K kept at each act. Something falling from a ridge keeps one of
+  the K, but once, and it has to be set there finely (§5; R1835).
 - *What sets K for a thing* (R1659), *and what would set a tick* (§15; R1698). Until one of them is named, by routes
   physics does not already tie for K (R1802, R1805), the cycle predicts nothing of its own. The second is two questions
   (§11; R1788). What makes acts even is a part that comes back, or many meetings counted, and nothing in a cycle; what
