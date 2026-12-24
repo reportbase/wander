@@ -19,6 +19,9 @@ their own K: five looked at, two do, one of them within a band. `count.py` (unde
 the finest K a sheet of magnets holds against heat and the count of a crystal's faces. *Reads and Writes* §4, claim
 C4.18.
 
+*R1811 added to (24 Dec 2026, Tom: "yes, add the third kind to the ruling").* A count drawn by chance, and staying no
+sign of a handed K: *Reads and Writes* §4, CLAUDE.md, SPN.
+
 *`plans/hof-plan.md` and `runs/hof/key.md` (24 Dec 2026, Tom: "yes, test it on a mix of handed and found").* R1811
 sorted blind on twelve counts another agent picked: twelve of twelve, as good without the rule, and a third kind of
 count found, drawn by chance. *Reads and Writes* §4, C4.19.
