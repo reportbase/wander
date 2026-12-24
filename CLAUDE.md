@@ -16,6 +16,7 @@ Merging to `main` publishes.
 | the rulings in full, with Tom's words | `papers/serial-parallel-nowhere.md` (SPN), Appendix A and the R-list |
 | *Reads and Writes*: where it stands, what it rests on, what is left, how to record a ruling in it; then its map | `papers/reads-and-writes-state.md`, then `papers/reads-and-writes-map.md` |
 | *Reads and Writes* to evaluate: its claims by kind and check, its terms in standard words | `papers/reads-and-writes-claims.md` |
+| what only Tom can get or ask for (books, papers behind a login, people to write to); add a line when blocked on one | `plans/to-do.md` |
 
 **Reads and Writes is for AI iteration** (23 Dec 2026, Tom: "this paper is for ai iteration. arrange so it's useful for
 that purpose."; "ai is the audience so they can evaluate and iterate on it."): its reader is an AI model that evaluates
