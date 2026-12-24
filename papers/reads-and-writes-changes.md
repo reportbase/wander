@@ -945,3 +945,9 @@ name. C1.10 is new, C1.8 reworded. No claim changed. No new number (R1698).*
 *24 December 2026: what a move has to keep (Tom: "yes, work out whether nearness can be left out"). §2 gains the
 passage of that name; C2.22 and the state page's item 4b go with it. Nearness comes out where moves take reads to
 reads. A wording is offered and nothing is ruled. No new number (R1698).*
+
+*24 December 2026: R1664 extended (Tom, of the sentence offered in the chain's fifth update, "Add and record"). §4
+"Reads are synthesized into writes" adds that against a moving stream the two ways of synthesis part: the pivot moved
+holds deeper, on the first-passage law, its misses not in bursts, and gives up the address, its write the record of its
+moves (RTM runs 1 and 2). C4.26 added. The state page is unchanged: no premise, limit or item for Tom moved. No new
+number (R1698).*
