@@ -13348,6 +13348,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **The physics paper's small items put right** (24 Dec 2026; Tom: "yes, work through the physics paper corrections"; no
+  ruling). The 77 items of `plans/physics-paper-check.md`, each checked against its run, plan or *Reads and Writes*
+  before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
+  (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
+  made and no run's record changed.
 - **CFK run 6, what picks the point: four held, W1 killed** (24 Dec 2026; Tom: "plan what picks the point"; predictions
   committed first, d59523f): closed as handed, the nest keeps log₂ q₂ + 0.4 log₂ K₃ act by act, set by the start and the
   step ratio, and rests where that line meets the ridge (8, 16, 24, 32 met within 4%; the same start with the step
