@@ -972,3 +972,9 @@ thing's clause that what lies across is itself a relation space does not follow 
 place across from each on each read; the crossing of reads then comes out as well. C2.23 added, a sentence in the
 first page's table, the state page's item 4b with a wording offered. The five things put in are unchanged. No new
 number (R1698).*
+
+*24 December 2026: R1827 recorded (Tom: "yes", to recording the wording and changing the first page and §1). With three
+members a place also says which side of home each stands on; a, b and c never negative is said of amounts. The first
+page's first thing says so, with a line in what follows and a row in the table; §1 "No size" and "More than two"; §2
+"Which side each stands on" is new, with a sentence in "What a negative ratio is" and in "One place across"; §5 and §10 a
+sentence each. C2.24 added, C1.8 reworded. The five things put in are unchanged. No new number (R1698).*

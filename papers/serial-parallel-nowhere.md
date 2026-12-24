@@ -10630,6 +10630,22 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   continuous plane of reads with such steps is one where crossing names the ratios is a sketch from Salzmann's
   theorems. Steps that keep the even weight and lose nearness are computed at K = 2. A swap and not a saving.
   Refines R1824, whose moves kept nearness, R1819 and R1741. This use not searched for. No new number (R1698).
+- **R1827** (24 Dec 2026; Tom, asked whether to record the wording offered and change the first page and §1 to match:
+  "yes"). **How much there is of a, b or c is never negative, and for two members the ways they stand with neither
+  negative are enough. With three, a place also says which side of home each stands on, against the others. A negative
+  part says that and nothing more. This is not put in: the steps between a read's K places give it. The first page is
+  said of all these places, which are four triangles like the one with none negative, and are together the hemisphere
+  one vantage faces.** Worked out from "yes, work out the gap" (`plans/three-sides.md`, `runs/three-sides/check.py`):
+  §1's "a relation is never negative" (R240) leaves three members a triangle, and there the first page's premises
+  fail. Two reads need not cross (0.745 of random pairs do), a place where all three are present has none across from
+  it, and a step takes 1/K of the places out. A move that takes the triangle onto itself and reads to reads only
+  renames and scales, so it has no K places alike by itself. The quarter turns about a, b and c take it onto four, by
+  sign, a quarter of the even weight each. A pair's reading back, t to −1/t, does not agree with a step about another
+  member, and no other reading back would but counting opposite places as one. No law, edge or share changes. "Any two
+  reads cross" is said of reads carried on until they come home, after 2K steps. Rests on crossing naming the ratios,
+  the sketch it was (R1826). Narrows R240, whose "same wedge faced another way" it keeps, and R1721, whose triangle is
+  every way the three stand as amounts. Refines R1772, R1819, R1824, R1826. Classical pieces; this use not searched
+  for. No new number (R1698).
 - **R1825** (24 Dec 2026; Tom, of the wording offered: "yes, record the relation ruling"). **A relation is a and b
   together: how the two stand. "Relation a" and "relation b" name its two members, and neither is a relation by itself.
   Written in numbers a relation is (a, b), and that has a norm and a sign; the ratio b/a has neither.** Of the 118 uses
@@ -14184,6 +14200,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   member preferred and K places alike (three members 60 degrees apart on the ball, 1/(1 + s + s²)); one place across
   from each on each read does its work, and R1826's crossing comes out with it. *Reads and Writes* §2 "One place
   across", C2.23. A wording offered, not ruled. No new number (R1698).
+- **R1827 recorded** (24 Dec 2026; Tom: "yes"): *Reads and Writes* "The model on one page" (its first thing, a line in
+  what follows, a row of the table), §1 "No size" and "More than two", §2 "Which side each stands on", §5 and §10 a
+  sentence each; C2.24, C1.8; the state page's premises, its item 4c gone; `plans/three-sides.md`; CLAUDE.md,
+  `docs/files.md`, the changes file.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

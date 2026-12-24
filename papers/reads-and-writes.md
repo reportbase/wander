@@ -38,12 +38,12 @@ evaluate and iterate on it."; 23 December 2026).
 Part I rests on five things put in: three for the read, one for the write and one for size. What each is, and where it
 is argued, is in the sections named.
 
-**Put in for the read.** Three things (R1819, R1824, R1826).
+**Put in for the read.** Three things (R1819, R1824, R1826, R1827).
 
-1. *A third is possible.* There is relation a and relation b, and every way they stand, without a gap. What lies
-   across from a home is itself a relation space, read as any other is. Any two places have one read between them, and
-   any two reads cross in one place. No read holds a third; one only has to be possible (§2; R1739, R1742, R1817,
-   R1826).
+1. *A third is possible.* There is relation a and relation b, and every way they stand, without a gap. With a third,
+   the side of home each stands on counts too. What lies across from a home is itself a relation space, read as any
+   other is. Any two places have one read between them, and any two reads, each carried on until it comes home, cross
+   in one place. No read holds a third; one only has to be possible (§2; R1739, R1742, R1817, R1826, R1827).
 2. *No member is preferred.* Any of a, b and c can be home and any of the others across, and the reads between them
    are alike. So neither a nor b has a size, and naming a as b changes nothing (§2; R1739, R1761, R1824).
 3. *K places.* A read has a finite number K of places, 2 or more, its own and all alike: a move of the whole relation
@@ -60,6 +60,9 @@ third (§2, "Which pairs a third could join").
   preferred"; R1824).
 - *Nearness.* The steps keep how near two places are, though nothing was said of it (§2, "What a move has to keep";
   R1826).
+- *The sides.* That a side counts, with a third, is not one more thing put in: the K places alike give it. The ways a,
+  b and c stand with none negative have no K places alike by themselves. The steps carry them onto four triangles like
+  the first, which are together the hemisphere one vantage faces (§2, "Which side each stands on"; R1827).
 - *The ratio.* With no size, all that is left is how b stands to a, s = b/a. Swapping the names turns s into 1/s and
   leaves one place where it was, a = b, the **nexus**. One of a counts as one of b (§2).
 - *Mixture.* Reads crossing name the ratios, and a read is every mixture of its home and what lies across, all a to
@@ -98,6 +101,7 @@ push.
 | **Some member preferred**, c standing apart from a and b | How c stands to the other two follows any law at all. With the read about c still having its K places, for every K, the pair a, b keeps its Cauchy, the same at every share of c. With no read having them and only the names alike, the pair keeps its nexus as median and nothing else. | §2, "If some place were preferred"; exact | None seen: no read of the pair could tell that c stands apart. |
 | **What lies across not a relation space**, or, for a pair alone, a ring closed by more than a renaming | 1/(1 + αs + s²), α above −2. Each has K like places and its median at the nexus. α = 2 is two buckets, flat on the chord; above 2 is a boost. | §2, "One premise in place of two"; §3, "A renaming in place of the peak"; exact | With three members alike, α is their reach ℓ apart: 2 cos ℓ on a stage bent like a ball, 2 on a flat one, 2 cosh ℓ on one bent like a saddle (§2, "One premise in place of two"). α is also twice how far a and b are the same stuff (§3, "What α is"). Less than this clause does the same work: one place across from each, on each read (§2, "One place across"). Open: what a thing between 0 and 2 would be. Between −2 and 2 it is the positive side of the ratio of two correlated normals, α = −2ρ (classical, from memory), so a paint can have it. |
 | **Moves that keep the weight alone**, and need not take reads to reads | Each read between members still has its K places, the K steps still change only the names, and the even weight can still be kept everywhere. Nearness goes: near places fly apart. | §2, "What a move has to keep"; computed at K = 2 | That any continuous plane of reads with such steps is one where crossing names the ratios is a sketch and not a proof. |
+| **No side counted**, with three members | The triangle of a, b and c with none negative. It has no K places alike, and two reads need not cross in it. Each pair can still be read by itself, by mixture and the change of names, and keeps its Cauchy; that no place is preferred, nearness and mixture no longer come out. | §2, "Which side each stands on"; exact | None seen. |
 | **Places not all alike** | Any density the exchange keeps. The nexus is still its median. | §2 (R1686); exact | What sets one, if a thing has it. |
 | **One K only**, no other and no cycle, of a pair alone | The K edges, and nothing between them. A density can agree with the Cauchy at K = 2, 4 and 8 and part from it at 3, 5 and 16. | `runs/one-page/drop.py`; exact | None seen: that a third is possible closes it (§2, "One premise in place of two"), and so does the cycle repeating (§5). |
 | **No last place**, K without end | The relation space itself: no slot, no bit, J = 0. | §3, §4 (R1804, R1707); by definition | None seen. |
@@ -219,7 +223,9 @@ relation space as a diameter meets a = b again on its way back past all b, and i
 twice.
 
 *No size.* Nothing in a relation space is a length, a volume or an amount. How much there is of either member never
-enters; only how a stands to b. A relation is never negative, and its two parts are its only coordinates (R240).
+enters; only how a stands to b. How much there is of a or b is never negative, and a pair's two parts are its only
+coordinates (R240). With three members a place says one thing more, which side of home each stands on, and a negative
+part says that and never an amount (R1827; §2, "Which side each stands on").
 
 *Laid straight.* Drawn as its own frame, the chord a + b = 1 with b's share standing that far from all a, the relation
 space is even: no place is favoured, which is the definition's symmetry and nothing more. Two things are not in the
@@ -303,17 +309,18 @@ how the two stand to each other is a third fact, in neither. The pieces are clas
 
   a + b + c = 1,
 
-as two are the chord. A place with more of a is a place with less of b and c together; nothing is added or taken away. A
-place in it takes two ratios to say: of the three pairs' ratios one is the product of the other two, (b/a)(c/b) = c/a.
-Each two of the three are a pair with its own nexus, the lines a = b, b = c and a = c, which meet at a = b = c. The even
-measure is the two-dimensional Cauchy, on the triangle db dc/(a² + b² + c²)^(3/2): each pair's nexus halves it, and the
-near field, where a is the greatest, is a third (R220, R221). One against the other two is not a pair of that kind: no
-place is both its nexus and its median (a greater than b + c holds 0.21635 of the weight). The composition of ratios
-(§2) and the handover, the step that lays the half a write keeps over the whole again (§5), leave the stage, the read's
-weight (§2), as it was only when there are two members, so the cycle is still a pair's (§5). With n other members the
-same, once per member, the near field 1/(n + 1) (R225). Drawn as directions they are the same three (§10). How many
-members a relation space has, and so its freedoms, its weight and its total, belongs to the shape held whole (§2; R1732,
-R1769).
+as two are the chord. A place with more of a is a place with less of b and c together; nothing is added or taken away.
+(That is every way the three stand as amounts, none negative. Counting the side of home each stands on there are four
+such triangles, and it takes all four for K places alike; §2, "Which side each stands on", R1827.) A place in it takes
+two ratios to say: of the three pairs' ratios one is the product of the other two, (b/a)(c/b) = c/a. Each two of the
+three are a pair with its own nexus, the lines a = b, b = c and a = c, which meet at a = b = c. The even measure is the
+two-dimensional Cauchy, on the triangle db dc/(a² + b² + c²)^(3/2): each pair's nexus halves it, and the near field,
+where a is the greatest, is a third (R220, R221). One against the other two is not a pair of that kind: no place is both
+its nexus and its median (a greater than b + c holds 0.21635 of the weight). The composition of ratios (§2) and the
+handover, the step that lays the half a write keeps over the whole again (§5), leave the stage, the read's weight (§2),
+as it was only when there are two members, so the cycle is still a pair's (§5). With n other members the same, once per
+member, the near field 1/(n + 1) (R225). Drawn as directions they are the same three (§10). How many members a relation
+space has, and so its freedoms, its weight and its total, belongs to the shape held whole (§2; R1732, R1769).
 
 ## 2. The weight on a relation space
 
@@ -477,9 +484,10 @@ density is the same after reading back, and it makes no difference whether ratio
 end (exact on 7,056 pairs of ratios; `runs/linear-premise/negative.py`).
 
 The sign is used in two other ways. Where slots are laid on both sides of home (§5), a negative ratio is a place on the
-other side and is not read back. And in §6a the sign is the relation's, (a, b) against (−a, −b): both have one ratio, so
-no ratio shows it, and it is the record's (R1798). Each passage says which it means; the next keeps the sign as
-composing gives it, and then reads it back.
+other side and is not read back. With three members a negative part is that too, and there it cannot be read back
+("Which side each stands on", below; R1827). And in §6a the sign is the relation's, (a, b) against (−a, −b): both have
+one ratio, so no ratio shows it, and it is the record's (R1798). Each passage says which it means; the next keeps the
+sign as composing gives it, and then reads it back.
 
 **What the composition leaves: a pair.** Hold a ratio as the pair (a, b); composing is (a, b)(c, d) = (ac − bd, ad +
 bc), with no division, so the ends compose like any other way of standing. Then the horizon composed with itself is
@@ -640,6 +648,29 @@ weight everywhere and give each read between members its places, with a, b and c
 under them. So "alike in weight" is not "alike". This is a swap and not a saving; but reads are the relation space's
 own, and nearness brings in a distance it has not got (`plans/nearness.md`, `runs/nearness/check.py`).
 
+*Which side each stands on.* With a, b and c never negative (§1), the premises above fail. On one read a is twice b and
+c together, and on another b is twice a and c together: no amounts do both, and the two cross at (−2, −2, 1). Across
+from a = b = c is a + b + c = 0, which no amounts meet. And one step about c takes 1/K of the triangle's places out of
+it. Nor can the triangle be given steps of its own: a move that takes it onto itself, and reads to reads, only renames
+the members and scales them (classical), and a step has to take a to a place between a and b.
+
+The steps say what is missing. The quarter turns about a, b and c carry the triangle onto four, by sign: none negative,
+or one member with its sign against the other two. The four hold every place, a quarter of the even weight each. So with
+three members a place says how much there is of each, never negative, and also which side of home each stands on,
+against the others. A negative part says that and nothing more (R1827). All three signs turned round is the same place,
+the sign no read sees (§6a). This is not put in, since the K places alike give it. The four are together the hemisphere
+one vantage faces, whose places across lie on both sides of home (§10; R1772). A read here is carried on past the place
+across: it is across after K steps and home again after 2K, and it is reads so carried on that always cross.
+
+For a pair a negative ratio is read back ("What a negative ratio is", above), because the quarter turn and a step about
+the same member may come in either order. With three that fails. Read back about c, (3, 1, 2) and (−1, 3, 2) are one
+place; one step about a, at K = 2, takes them to (1, 3√2, 3) and (1, √2, 5), which are two. No other way will do: if
+two places not opposite each other were one, and the steps agreed, every place would be one place. No number changes. In
+each of the four triangles b against a has the Cauchy's edges, and each member is the greatest a third of the time. The
+argument is made where crossing reads names the ratios, as the one before it is; the pieces are classical (the
+projective plane as four triangles), and this use of them was not searched for (`runs/three-sides/check.py`,
+`plans/three-sides.md`).
+
 *One place across.* Can the premise lose its second half, that what lies across from a home is itself a relation
 space? Not with nothing in its place. Three members 60 degrees apart on the ball, places opposite being one place,
 have everything else: one read between any two places, any two reads crossing in one place, a, b and c alike, and K
@@ -656,8 +687,9 @@ stretch a read, since the place its places are drawn to would need another such 
 turns, a, b and c stand a quarter turn apart, and what lies across from a home comes out as a read, whole. This is an
 argument from classical pieces, put together here where crossing reads names the ratios, and not looked up; the same
 sketch as before stands between it and any continuous plane. Of 104 ways of setting the steps off the turn, every one
-was found to stretch some read (K = 2 and 3, computed). Nothing on the first page is changed by it yet
-(`plans/one-across.md`, `runs/one-across/check.py`).
+was found to stretch some read (K = 2 and 3, computed). All of this is said with the sides counted (R1827): in the
+triangle alone a place where a, b and c are all present has none across from it. Nothing on the first page is changed by
+it yet (`plans/one-across.md`, `runs/one-across/check.py`).
 
 **One function, two uses.** The classical Cauchy is the baseline: every fact and number here agrees with it, and a
 statement that did not would be a fault (R1699). Classical statistics takes the Cauchy as a write, the law of a record:
@@ -1614,7 +1646,9 @@ the ring's does. Closed about c, the quarter turn joins all a to all b and the a
 pair's ring made as for two, and a half turn folds the a–b edge at the pair's nexus. Three places stay unmoved: all c
 by four turns, the pair's join and the pair's nexus by two each. The eighth turn about c, s ⊕ 1 on the pair, swaps the
 pair's join and nexus and keeps the closure, so the stage tells all c from them and not the two apart, as for two
-members. The triple nexus a = b = c is an ordinary place on the closed stage.
+members. The triple nexus a = b = c is an ordinary place on the closed stage. Closing so keeps the quarter turns about c
+and loses the steps about a and b, so it closes what one pair reads. The relation space of three keeps all the steps
+and is four such octants, not one (§2, "Which side each stands on"; R1827).
 
 **The axis** is the member outside the read's pair (R1738). Closed about c, the stage is the a–b ring at every share of
 c, shrinking to a point at all c and folded by the pair's exchange at c = 0. The share of c is the one thing every turn
@@ -2938,9 +2972,11 @@ says that the 1 is one length every way (R1766); the right angle is unmoved by s
 0.343 of readings, not ½; near field 0.233, not ⅓); swept together the fill is even, Haar's measure (SWP). A linear
 map gives an elliptical Cauchy, the standpoint 5 numbers in space against the plane's m + iγ.
 
-**The wedge is the dual vantage's; one vantage has the hemisphere's density.** The wedge with its faces and edges is
-drawn whole from outside. One vantage has, in its reads taken together, the density over every direction in front out
-to the horizon, densest where it points; pointed down the diagonal [1 : 1 : 1], every pair is at its corner.
+**The wedge is the dual vantage's; one vantage has the hemisphere's density.** The hemisphere is four wedges, one with
+no leg turned round and one for each leg turned against the other two, and with three members it takes the four for a
+read's K places to be alike (§2, "Which side each stands on"; R1827). The wedge with its faces and edges is drawn whole
+from outside. One vantage has, in its reads taken together, the density over every direction in front out to the
+horizon, densest where it points; pointed down the diagonal [1 : 1 : 1], every pair is at its corner.
 
 *How this stands to §2* (R1772). From home toward any one place across, a read is one relation with its middle at 1,
 however many facings there are (R1764). In space a whole ring of places lies across from one home, so one vantage has

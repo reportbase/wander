@@ -1,7 +1,8 @@
 *`plans/three-sides.md` (24 Dec 2026, Tom: "yes, work out the gap").* The first page's premises fail on the triangle of
 places with no part negative (§1, R240): reads need not cross in it and a step leaves it. The steps force the side of
-home each member stands on to count, which makes four triangles, one vantage's hemisphere; no number changes. A wording
-is offered and not ruled, and the paper is not changed. Check: `runs/three-sides/check.py`, its output beside it.
+home each member stands on to count, which makes four triangles, one vantage's hemisphere; no number changes. Ruled
+since (R1827). *Reads and Writes* "The model on one page", §1, §2; C2.24. Check: `runs/three-sides/check.py`, its
+output beside it.
 
 *`plans/one-across.md` (24 Dec 2026, Tom: "yes, work out whether it can lose that clause").* What lies across from a
 home need not be put in as a relation space: one place across from each, on each read, is enough, and the crossing of
