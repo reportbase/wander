@@ -10627,6 +10627,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1828** (24 Dec 2026; Tom, asked whether to record the wording offered and shorten the first page to match:
+  "yes"). **What lies across from a home need not be said to be a relation space. It is enough that on each read
+  every place has one other across from it, each across from the other, and that this changes without a jump. That
+  what lies across is itself a relation space then comes out, and so does the crossing of any two reads in one
+  place.** Worked out from "yes, work out whether it can lose that clause" (`plans/one-across.md`,
+  `runs/one-across/check.py`). The clause does not follow from the rest: three members 60 degrees apart on the ball,
+  opposite places being one, have joining, crossing, no member preferred and K places alike, and the law 1/(1 + s +
+  s²) (exact). With one place across, the K steps take b back to a, so α = 0 in 1/(1 + αs + s²) (exact); for a pair
+  it is the change of names, as joining gives mixture. For the whole, reads close on themselves, so they cross; no
+  chain of steps can stretch a read, so the steps are turns and what lies across is a read. That is an argument from
+  classical pieces, partly from memory, where crossing names the ratios, computed on 104 cases and not looked up.
+  Said with the sides counted (R1827). A clause made smaller, not a premise saved. Refines R1819, whose second half
+  it cuts, and R1826, whose crossing it makes a result. This use not searched for. No new number (R1698).
 - **R1826** (24 Dec 2026; Tom, of the wording offered: "yes, record the ruling and swap nearness for reads"). **The
   moves need not be said to keep nearness. It is enough that they take reads to reads, any two places having one
   read between them and any two reads crossing in one place. With no member preferred, nearness then comes out.
@@ -14214,6 +14227,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   what follows, a row of the table), §1 "No size" and "More than two", §2 "Which side each stands on", §5 and §10 a
   sentence each; C2.24, C1.8; the state page's premises, its item 4c gone; `plans/three-sides.md`; CLAUDE.md,
   `docs/files.md`, the changes file.
+- **R1828 recorded** (24 Dec 2026; Tom: "yes"): *Reads and Writes* "The model on one page" (its first thing, a line
+  in what follows, a row of the table) and §2; C0.4, C2.19, C2.23; the state page's premises, its item 4b gone;
+  `plans/one-across.md`; CLAUDE.md, `docs/files.md`, the changes file.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
