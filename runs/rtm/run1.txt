@@ -1,0 +1,22 @@
+RTM: the two routes on a moving stream; P the paint moved (an address), V the pivot moved (a record of moves)
+sigma     n*     | P mean depth (seeds)                   mean  | V mean depth (seeds)                   mean  | V - P
+1.00e-02   2.68  | 2.588 2.591 2.593 2.590 2.592  2.591 | 2.767 2.767 2.767 2.765 2.763  2.766 | +0.175
+1.00e-03   4.34  | 4.058 4.069 4.057 4.056 4.031  4.054 | 4.318 4.327 4.336 4.331 4.325  4.328 | +0.273
+1.00e-04   6.00  | 5.669 5.690 5.616 5.654 5.717  5.669 | 6.002 6.000 5.995 5.989 6.009  5.999 | +0.330
+1.00e-05   7.66  | 7.362 7.242 7.003 7.311 7.281  7.240 | 7.644 7.648 7.655 7.677 7.658  7.656 | +0.417
+6.23e-06   8.00  | 7.357 7.859 7.725 7.721 7.810  7.694 | 7.977 8.050 7.968 8.026 8.096  8.023 | +0.329
+1.00e-06   9.32  | 8.573 9.444 9.184 9.131 8.318  8.930 | 9.288 9.244 9.341 9.215 9.264  9.270 | +0.340
+
+share of misses within 3 acts of the last miss (settled half; misses counted)
+1.00e-02  P 0.363 (449740)   V 0.013 (233698)
+1.00e-03  P 0.348 (75204)   V 0.000 (26069)
+1.00e-04  P 0.311 (9623)   V 0.000 (2472)
+1.00e-05  P 0.226 (1059)   V 0.000 (260)
+6.23e-06  P 0.346 (1299)   V 0.000 (153)
+1.00e-06  P 0.269 (264)   V 0.000 (27)
+
+V's record of moves read on the grid, floor(p 2^n), the stream's address there, share of V's held acts:
+  1.00e-02: 0.779  1.00e-03: 0.796  1.00e-04: 0.796  1.00e-05: 0.793  6.23e-06: 0.807  1.00e-06: 0.792
+count against the truth, P: 120000000 of 120000000 acts agree
+count against the truth, V: 120000000 of 120000000 acts agree
+verdict: R1 held, R2 held, R3 held, R4 held

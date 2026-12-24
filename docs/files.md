@@ -1,3 +1,13 @@
+*`plans/rtm-plan.md` and `runs/rtm/` (24 Dec 2026, Tom: "what's next"; "plan the two routes"; held, not ruled).* RTM run
+1: the byte's two routes (R1664, R1665, BYS) against a moving stream. MBY's cycle run twice on the same streams with the
+same reads, count and depth rule: P, the paint moved, slots on the stage's fixed grid, an address, a dropped bit keeping
+the parent; V, the pivot moved, the kept slot centred on a pivot moved to the kept half's middle, a dropped bit doubling
+the slot about it, a record of moves. Four predictions committed first (60cc5d8), all held: both within the
+first-passage band; V deeper at every drift (by 0.18 to 0.42 bits); V's misses never in bursts; both counts exact. Seen
+after: V on the law within 0.09 bits, a whole byte at σ = 6.23 × 10⁻⁶; its record the grid's address in about 0.8 of its
+holds; MBY's shortfall is the fixed grid's flapping. P reproduces MBY run 1 to the digit. Script `rtm.py`, output
+`run1.txt`, reproduced by diff.
+
 *R1822 recorded (24 Dec 2026, Tom, of the wording offered: "yes, record the thumb ruling").* The thumb is the gap
 between the pivot and the picked point, and the read's unit; laid from home, it ends at the nexus. It narrows R1677.
 *Reads and Writes* §2, §3, §5a; C3.15, C5a.4; the physics paper §13. Essay 42 still calls the middle the thumb itself;

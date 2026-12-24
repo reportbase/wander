@@ -13503,6 +13503,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **RTM run 1, the two routes on a moving stream: all four held** (24 Dec 2026; Tom: "plan the two routes";
+  `plans/rtm-plan.md`, `runs/rtm/rtm.py`, `run1.txt`; predictions committed first, 60cc5d8): MBY's cycle by the moved
+  paint (fixed slots, an address) and by the moved pivot (slots about a pivot moved to the kept half's middle, a record
+  of moves), the same reads and depth rule on the same streams; both within the first-passage band (R1), the moved pivot
+  deeper by 0.18 to 0.42 bits (R2), its misses never in bursts (R3, 0.000 to 0.013 against 0.23 to 0.36), both counts
+  exact (R4); seen after, the moved pivot on n* within 0.09 at every drift, a whole byte at σ = 6.23 × 10⁻⁶, its record
+  the grid's address in about 0.8 of its holds; MBY's shortfall the fixed grid's flapping; held, not ruled.
 - **R1810 extended: the moving byte** (24 Dec 2026; Tom, of the sentence offered in the chain's fourth update, "yes"):
   §4 "Whether K is too small is physics' to say" adds that a cycle building bits against a moving stream holds K as
   OWJ's did, and on the Jena wind the depth the wind's own times to leave a slot give, written over its spells, the
