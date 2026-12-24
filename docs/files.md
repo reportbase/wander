@@ -1,3 +1,8 @@
+*`plans/possible-third.md` (24 Dec 2026, Tom: "yes, work out if one premise replaces the two").* Mixture and the
+change of names come out of one premise: no place preferred, as home or across, and what lies across itself a relation
+space, which takes a third to be possible. A finite K is still put in. A wording is offered and not ruled. *Reads and
+Writes* §2, C2.19. Check: `runs/possible-third/check.py`, its output beside it.
+
 *R1818 recorded (24 Dec 2026, Tom, of the wording offered: "yes, record the ruling").* For a fine read the least that
 can be missed is J = π²/(12K²), and the Cauchy is the law that has it, alone but for a thumb and a power; a property
 of the stage, never a reason for it. *Reads and Writes* §3, C3.13, the state page, `plans/between-laws.md`.

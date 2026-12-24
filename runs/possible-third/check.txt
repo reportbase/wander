@@ -1,0 +1,35 @@
+1. No place preferred leaves three kinds of stage (classical, Helmholtz and Lie): bent like a ball, flat, bent like a saddle.
+   What lies across from a home, at one reach r every way round, is a ring. Is that ring itself a read (straight)?
+      ball  : it turns aside by (cos(r))/(sin(r)); straight at r = [pi/2]
+      flat  : it turns aside by (1)/(r); straight at r = none
+      saddle: it turns aside by (cosh(r))/(sinh(r)); straight at r = none
+   Only on the ball, and only at a quarter turn: what lies across is then a read.
+
+2. Without that clause: three members alike, a reach ell apart. The law even along the read a to b, in shares
+      ball  : (law)^2 - (sin(ell)/(1 + 2 s cos(ell) + s^2))^2 = 0
+      saddle: (law)^2 - (sinh(ell)/(1 + 2 s cosh(ell) + s^2))^2 = 0
+      flat  : the place at a share s/(1+s) of the way, law (s + 1)**(-2)
+   So alpha = 2 cos ell on the ball, 2 on the flat (two buckets), 2 cosh ell on the saddle: the whole family, by reach.
+   Three alike on the ball stand less than a third of a turn apart, so with a third alpha is above -1
+
+3. The reach from a to the place beta b + gamma c on the b-c read: cosine C(beta + gamma)/sqrt(beta^2 + gamma^2 + 2 C beta gamma)
+   its square less C^2 is -2*C**2*beta*gamma*(C - 1)/(2*C*beta*gamma + beta**2 + gamma**2) : the same every way only at C = 0 (or C = 1, all in one place)
+   flat: from a to b is ell, to the middle of b and c sqrt(3)/2 ell: not the same, so two buckets are out
+
+4. Mixture: shares named by reads crossing, from a, b, c and the place where the three are equal, no formula used
+   sums right 400, wrong 0; products right 389, wrong 0
+   the nexus's share added to itself: 1, 2, 3, 4, 5, 6
+
+5. The change of names: a quarter turn about c, in K equal steps
+      K = 2: K steps take (a, b, c) to (-b, a, c)
+      K = 3: K steps take (a, b, c) to (-b, a, c)
+      K = 4: K steps take (a, b, c) to (-b, a, c)
+      K = 5: K steps take (a, b, c) to (-b, a, c)
+      K = 6: K steps take (a, b, c) to (-b, a, c)
+
+6. What definite places are for: the moves that keep every read straight but not its places
+   (a, b, c) to (a, t b, c) keeps a, b and c and every read straight, and takes the nexus of a and b to the share t :
+   with it allowed no law is kept. A read's K places are its own, so only t = 1 is a move.
+
+7. One K is enough: at K = 2 the nexuses are definite places, and with a, b and c they fix every place in fractions
+   maps keeping reads straight, and a, b, c and two nexuses where they are: {m1: m9, m2: 0, m3: 0, m4: 0, m5: m9, m6: 0, m7: 0, m8: 0} with the rest 0: no move but staying

@@ -13974,6 +13974,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1818 recorded** (24 Dec 2026; Tom: "yes, record the ruling"): *Reads and Writes* §3 "A fine read misses least
   at the Cauchy"; claim C3.13; the state page's item 4a, which keeps the third-member offer;
   `plans/between-laws.md`; CLAUDE.md, `docs/files.md`, the changes file.
+- **A possible third** (24 Dec 2026; Tom: "yes, work out if one premise replaces the two").
+  `plans/possible-third.md`, `runs/possible-third/check.py`: mixture and the change of names both come out of one
+  premise, that no place is preferred, as home or across, and that what lies across is itself a relation space. A
+  finite K is still put in, so the read still rests on three things, and the premise is stronger than the two. The
+  laws between the Cauchy and two buckets are the members' reach apart, on a stage bent like a ball, flat or like a
+  saddle. One K fixes the density. A wording is offered, not ruled. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

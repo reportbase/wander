@@ -882,3 +882,8 @@ C2.12 and C2.17 with them. No new number (R1698).*
 be missed is J = π²/(12K²), and the Cauchy is the law that has it, alone but for a thumb and a power. §3 "A fine read
 misses least at the Cauchy" is tagged and says that nothing in geometry brings the least about; C3.13 with it. The
 state page's item 4a keeps only the third-member offer. No new number (R1698).*
+
+*24 December 2026: a possible third (Tom: "yes, work out if one premise replaces the two"). §2 gains "One premise in
+place of two": mixture and the change of names come out if no place is preferred and what lies across is itself a
+relation space. Three rows of the first page's table and §3 "What α is" point to it; C2.19 and the state page's item
+4a with them. The first page's premises are unchanged and nothing is ruled. No new number (R1698).*
