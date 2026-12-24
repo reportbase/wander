@@ -13298,6 +13298,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **K flows up, held with R1809** (24 Dec 2026; Tom: "yes, which way K flows"; "ok"): added to
+  `plans/written-levels.md`, not ruled: parts are written first, so the parts' K bounds every level above, a level of m
+  holding only at K up to about K_below / 1.16√m; read downward the inequality is a condition, nothing handing K down;
+  going up the finest K that holds falls about 2.3 a level (four parts a level) until it reaches 2, so the parts' K sets
+  how many levels and how large (from 1,024: seven levels, 16,384 parts), and the whole is where K runs down to the bit;
+  R1809's "handed down" said as bounded from below, the economy not needed for the top.
 - **What pays for levels, held with R1809** (24 Dec 2026; Tom: "yes, what pays for levels"; "add it to the held notes"):
   added to `plans/written-levels.md`, not ruled: the limit on what can be held between writes; an unwritten composite of
   m relations grows with m, relations multiplying (R1697), and a write bounds it at log₂ K; for 64 parts at K = 8
