@@ -138,3 +138,30 @@ the reading's cause is wrong even if its slope holds. I4 killed: the cycle does 
 **What it cannot show.** The drift laws are put in, and every check is on the series' own model. The first-passage
 exponents are classical (mean exit times of stable processes; Getoor 1961); what is tested is that a cycle setting its
 criterion by its own J inherits them.
+
+### Run 2 (24 Dec 2026)
+
+`python3 -I runs/owj/owj2.py | diff - runs/owj/run2.txt` (3 min 42 s). All five held.
+
+- **I1 held.** Slopes of log K against log σ: Gaussian −0.479 (−1/2 predicted), index 3/2 −0.410 (−0.429), Cauchy −0.320
+  (−1/3), in the order predicted. Each runs 0.01 to 0.02 shallower than the law, the same way at every index (not
+  explained).
+- **I2 held.** The Gaussian constant set on run 1 carried to drifts it was not set on: K 23.10 against 23.11 at σ = 3 ×
+  10⁻⁴, 72.80 against 73.10 at 3 × 10⁻⁵ (0.996 to 0.999).
+- **I3 held.** Gaussian: misses within ten acts of the previous miss 0.038 at σ = 10⁻³ and 0.000 at the four smaller
+  drifts, against 0.48 to 0.49 at a fixed K. (The heavier drifts keep some at their largest σ, 0.141 at index 3/2 and
+  0.227 Cauchy, where the K found is 6 to 9.)
+- **I4 held.** The cycle missed 1.08 to 1.11 times J at the K found, under every law and drift.
+- **I5 held.** The 2K count agreed with the relation still in the kept slot in all 110,000,000 acts.
+
+**What it shows.** Run 1's reading after the data, written down first, held: a cycle whose criterion is its own J is
+re-laid after each miss, so its misses are first passages, and the K it settles at goes as σ^(−α/(α+2)) for a drift of
+stable index α, the exponent the drift's law sets (−1/2, −3/7, −1/3), the constant carried to drifts it was not set on.
+So with nothing numeric chosen the K a cycle finds is fixed by two things: the drift of the streams it holds, physics',
+and its own way of moving its K, the cycle's. The Gaussian at σ = 10⁻⁵ found 118.7 here and 126.7 in run 1 on other
+seeds: five seeds give K to about 6%.
+
+**What it is not.** The drift laws are put in, and every check is on the series' own model. The exit-time exponents are
+classical (Getoor 1961) and the staircase is classical (Levitt 1971); what is the series' here is the criterion taken
+from J, and with it no number chosen. Whether a criterion taken from J has been written before is not searched (R1806).
+

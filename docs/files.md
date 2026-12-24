@@ -1,12 +1,16 @@
 *`plans/owj-plan.md` and `runs/owj/` (24 Dec 2026, Tom: "a dynamically discovered j seems an interesting way to
 synchronize the discreet and continuous. with no free parameters, and relation space than naturally could find the Nexus
-between two continuous streams."; "plan the run"; held, not ruled).* OWJ run 1: a cycle holds two drifting streams level
-about its read (the relation's slot kept, the pivot its middle), counts its own misses at 2K and moves K by them, the
-criterion chosen or its own J(K). Five predictions committed first (309f8c6): the chosen criterion gave the classical
-law (H1 held); with q = J(K) the cycle settled at its own J (H4 held) but at K 1.3 to 2.7 times the argued, slope −0.49
-against −1/3 (H2, H3 killed); the count agreed with the true slot in all 38,000,000 acts (H5). Seen after: at a fixed K
-half the misses are re-crossings within ten acts (`bursts.py`), which a cycle moving its K loses, its misses first
-passages, about σ²K². Scripts `owj.py`, `bursts.py`, outputs `run1.txt`, `bursts.txt`, reproduced by diff.
+between two continuous streams."; "plan the run"; "plan run 2"; held, not ruled).* OWJ run 1: a cycle holds two drifting
+streams level about its read (the relation's slot kept, the pivot its middle), counts its own misses at 2K and moves K
+by them, the criterion chosen or its own J(K). Five predictions committed first (309f8c6): the chosen criterion gave the
+classical law (H1 held); with q = J(K) the cycle settled at its own J (H4 held) but at K 1.3 to 2.7 times the argued,
+slope −0.49 against −1/3 (H2, H3 killed); the count agreed with the true slot in all 38,000,000 acts (H5). Seen after:
+at a fixed K half the misses are re-crossings within ten acts (`bursts.py`), which a cycle moving its K loses, its
+misses first passages, about σ²K². Scripts `owj.py`, `bursts.py`, outputs `run1.txt`, `bursts.txt`, reproduced by diff.
+OWJ run 2 (`owj2.py`, `run2.txt`; predictions a02efaf): all five held; the first-passage law written first, K going as
+σ^(−α/(α+2)) for a drift of stable index α (−0.479, −0.410, −0.320 against −1/2, −3/7, −1/3), the Gaussian constant
+carried to new drifts within 0.4%, the re-crossings gone, the cycle missing 1.08 to 1.11 times its own J under every
+law.
 
 *R1810 recorded (24 Dec 2026, Tom: "yes.").* Geometry makes no test, so whether K is too small is physics' to say:
 *Reads and Writes* §4 and §5a, CLAUDE.md, SPN, `plans/scm-plan.md`.

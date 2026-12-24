@@ -1,0 +1,26 @@
+OWJ run 2: the criterion the cycle's own J, three drift laws (means over five seeds)
+
+Gaussian: predicted slope -0.500
+  sigma 1e-03  K    13.10  missed 0.005218  J(K) 0.004781  ratio 1.091  misses within ten acts of the last 0.038
+  sigma 3e-04  K    23.10  missed 0.001687  J(K) 0.001541  ratio 1.095  misses within ten acts of the last 0.000
+  sigma 1e-04  K    38.74  missed 0.000602  J(K) 0.000548  ratio 1.099  misses within ten acts of the last 0.000
+  sigma 3e-05  K    72.80  missed 0.000172  J(K) 0.000155  ratio 1.107  misses within ten acts of the last 0.000
+  sigma 1e-05  K   118.73  missed 0.000064  J(K) 0.000058  ratio 1.094  misses within ten acts of the last 0.000
+  slope of log K against log sigma (1e-3 to 1e-5) -0.479
+
+index 3/2: predicted slope -0.429
+  sigma 1e-03  K     8.86  missed 0.011306  J(K) 0.010429  ratio 1.084  misses within ten acts of the last 0.141
+  sigma 1e-04  K    22.29  missed 0.001806  J(K) 0.001655  ratio 1.092  misses within ten acts of the last 0.018
+  sigma 1e-05  K    58.67  missed 0.000260  J(K) 0.000239  ratio 1.088  misses within ten acts of the last 0.003
+  slope of log K against log sigma (1e-3 to 1e-5) -0.410
+
+Cauchy: predicted slope -0.333
+  sigma 1e-03  K     6.20  missed 0.022893  J(K) 0.021181  ratio 1.081  misses within ten acts of the last 0.227
+  sigma 1e-04  K    12.83  missed 0.005377  J(K) 0.004983  ratio 1.079  misses within ten acts of the last 0.059
+  sigma 1e-05  K    27.11  missed 0.001208  J(K) 0.001119  ratio 1.080  misses within ten acts of the last 0.014
+  slope of log K against log sigma (1e-3 to 1e-5) -0.320
+
+Gaussian, drifts not used in run 1: K 23.10 against 23.11 (ratio 0.999), 72.80 against 73.10 (ratio 0.996)
+
+the cycle's own count against the relation still in the kept slot: 110000000 of 110000000 acts agree
+verdict: I1 held, I2 held, I3 held, I4 held, I5 held
