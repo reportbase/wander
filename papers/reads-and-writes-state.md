@@ -53,7 +53,7 @@ Before taking a number, check it is free: `grep -c '\*\*R1234\*\*' papers/serial
   recorded, with its search, in the paper's own words for depth.
 - **Its reader** is an AI model that evaluates it or iterates on it (23 Dec 2026, Tom: "ai is the audience so they can
   evaluate and iterate on it."). The paper's "For the reader" says so at the top, and the claims page serves the
-  evaluator. Every part's claims are on it: Part I's 105 rows, Parts II and III's and the Closing's 126.
+  evaluator. Every part's claims are on it: Part I's 127 rows, Parts II and III's and the Closing's 127.
 - **Its last stock-take** is `plans/stock-take-4-dec-2026.md` (23 Dec 2026).
 
 ## What is put in
@@ -69,7 +69,7 @@ Named wherever a chain is stated; never "from nothing" (R1716).
 | --- | --- | --- |
 | A finite capacity, K places, no size and no N; K a whole number of 2 or more | R1702, R1703, R1796, R1803 | §3, §4 |
 | The linear rule: comes out for three members from two conditions; for a pair rests on the pair being the same with or without a third, so it needs a third to be possible though no read holds one. Comes out, with the change of names, where no place is preferred and what lies across is itself a relation space; said of a pair alone the two come to the same premise | R1741, R1742, R1817, R1819 | §2 |
-| No member is preferred, a, b or c (R1824); that no place is, as home or across (R1819), then comes out, each read between members having K places alike by a move that takes reads to reads, any two places having one read between them and any two reads crossing in one place, from which nearness comes out too (R1826); neither a nor b has a size, which sets the thumb at 1, partly true by definition; it does not rest on facings | R1739, R1761, R1817, R1819, R1824, R1826 | §2 |
+| No member is preferred, a, b or c (R1824); that no place is, as home or across (R1819), then comes out, each read between members having K places alike by a move that takes reads to reads, any two places having one read between them and any two reads crossing in one place, from which nearness comes out too (R1826); with three members the side of home each stands on counts, which the K places alike give and is not put in (R1827); neither a nor b has a size, which sets the thumb at 1, partly true by definition; it does not rest on facings | R1739, R1761, R1817, R1819, R1824, R1826, R1827 | §2 |
 | The weight, the even turn's; follows from no place preferred and a third possible, or for a pair from the linear rule, the join and a peak or a change of names, and is still a premise as far as data go | R1686, R1695, R1751, R1819 | §2, §3 |
 | A record keeps its order; the laws are the same at all times and places | R1786, R1788 | §6, Part II §11 |
 | For the dual vantage, that the 1 is a length (B = A) | R1766 | §6 |
@@ -130,11 +130,7 @@ Held, not ruled:
 4a. The words used two ways in Part I are all ruled (R1820 to R1823, R1825), and Parts II and III use them so.
 4b. The first page's first thing can say less (C2.23; `plans/one-across.md`): in place of "what lies across from a
     home is itself a relation space" and of reads crossing in one place, that on each read every place has one other
-    across from it. Both then come out. A wording is offered and not ruled.
-4c. The first page's premises do not hold on §1's triangle, a, b and c never negative (`plans/three-sides.md`): two reads
-    need not cross in it, and a step leaves it. The steps give the rest: a place of three also says which side of home
-    each stands on. Four triangles, one vantage's hemisphere, and no number changed. 4b's wording needs it too. A
-    wording is offered and not ruled, and the paper does not say it yet.
+    across from it. Both then come out, with the sides counted (R1827). A wording is offered and not ruled.
 
 ## Open questions
 

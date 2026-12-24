@@ -5,7 +5,7 @@ do not fit. §1 says a relation is never negative (R240), so three members make 
 part negative. The first page says that any place can be home, that any two reads cross in one place, and that a step
 moves the whole relation space, taking reads to reads. This asks whether both can stand.
 `runs/three-sides/check.py`, its output beside it. Nothing here is evidence about the world, and the wording at the
-end is offered and not ruled.
+end is ruled since (R1827).
 
 ## The answer
 
@@ -103,7 +103,9 @@ that is still the sketch it was for any continuous plane (R1826). **Not searched
 classical: the projective plane is four triangles, and the turns of space have no way of grouping places but one place,
 two opposite ones, or all. No new number (R1698).
 
-## Offered, not ruled
+## Ruled, 24 December 2026 (R1827)
+
+Tom, of the wording offered: "yes".
 
 > How much there is of a, b or c is never negative, and for two members the ways they stand with neither negative are
 > enough. With three, a place also says which side of home each stands on, against the others. A negative part says
@@ -111,6 +113,6 @@ two opposite ones, or all. No new number (R1698).
 > all these places, which are four triangles like the one with none negative, and are together the hemisphere one
 > vantage faces.
 
-If ruled, the first page's first thing would say "every way they stand, and with a third the side of home each stands
-on", and "any two reads, each carried on until it comes home, cross in one place". §1's "A relation is never negative"
-would gain a line saying it is said of amounts, and where the sign comes in.
+The first page's first thing now says "with a third, the side of home each stands on counts too", and that any two reads,
+"each carried on until it comes home, cross in one place". §1 says "never negative" of how much there is, and §2 has the
+argument, "Which side each stands on".
