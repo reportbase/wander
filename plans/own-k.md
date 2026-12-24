@@ -82,6 +82,8 @@ record of crossings. It is set by how fast the cooling was, and that is given fr
 
 These are readings of known physics in the series' terms. Physics gives each of them already, so none is evidence for
 the stage and there is no new number (R1698).
+R1810 was reworded to say so the same day (Tom: "yes, reword the ruling"): some systems find their own K, others are
+handed it, and the point may be a band that depends on the past. Still expected, not shown.
 
 ## Not looked at
 
