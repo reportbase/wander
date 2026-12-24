@@ -1,0 +1,7 @@
+made-up rings of water (a, b, depth in cm; dT; rad/s; waves): speed mm/s, cost of a wave in kT, settling s, the count bounded by
+  2.5 8 14; 4; 1; 3: 10.5, 1.2e+13, 2189, 1.5 to 4.5
+  4.5 12 13; 8; 1; 4: 14.3, 3.2e+13, 4071, 1.7 to 5.2
+  9.5 12 13; 8; 1; 9: 42.9, 5.5e+13, 452, 6.8 to 20.3
+  4.5 12 4; 0.5; 3; 5: 0.1, 3.2e+08, 4071, 1.7 to 5.2
+a wait only takes off what costs under ln(attempts x wait): one try a second for the age of the world, 40.6 kT
+the width between the shape's bounds is (pi/2)(b+a)/(b-a) counts, never under 1.57
