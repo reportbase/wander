@@ -14427,6 +14427,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1835 recorded** (24 Dec 2026; Tom: "yes, record the ruling and add it to §5"): *Reads and Writes* §5 "A ridge",
   new; a line in the Closing's open questions; C5.29 and C5.30; the state page's premise for the write. The first page
   is as it was.
+- **The step from a finite K to the Cauchy written for a specialist** (24 Dec 2026; Tom: "yes, write the note for a
+  specialist"; `papers/cauchy-note.pdf`, `plans/cauchy-note.md`): two pages in standard terms on one ratio. The K
+  places at infinitely many K, or one K with the handover, or one K with a third member, each leave only the Cauchy;
+  for a pair the change of names and the handover at K = 2 are enough, with no density. A second Claude found no step
+  wrong; no mathematician has read it. Williams 1969 and Arnold 1979, nearer than anything cited so far, were not
+  opened. No ruling, the paper unchanged, no new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

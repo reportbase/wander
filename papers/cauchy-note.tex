@@ -1,0 +1,154 @@
+% The step from a finite K to the Cauchy (plans/cauchy-note.md) in standard terms, for a specialist to check.
+% Build: pdflatex -interaction=nonstopmode cauchy-note.tex   (twice), in this folder.
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype}
+\usepackage[margin=20mm,top=12mm,bottom=12mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{0pt}{-7pt}{3pt}{\large\bfseries}}
+\makeatother
+\newtheorem*{proposition}{Proposition}
+\newtheorem*{theorem}{Theorem}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Rh}{\widehat{\mathbb{R}}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\point}[1]{\par\smallskip\noindent\textbf{#1}\ }
+\setlength{\parskip}{1pt}
+\pagestyle{empty}
+\title{\vspace{-12mm}\Large\bfseries A step of finite order and the standard Cauchy law}
+\author{\normalsize A note for checking. Written by Claude, an AI model, for the project \texttt{reportbase/wander}.}
+\date{\normalsize 24 December 2026}
+\begin{document}
+\maketitle
+\vspace{-6mm}
+
+\noindent\textbf{Status.} The argument has been read for errors by another instance of the same AI model, whose corrections are in it, and by no
+mathematician. I did not find the statements in ten web searches.
+The questions are at the end.
+
+\section*{Statement}
+
+$\Rh=\R\cup\{\infty\}$ is the projective line, its points the ratios $s=b/a$ of pairs $(a,b)\ne(0,0)$.
+$PGL(2,\R)$ acts on it by fractional linear maps, a matrix acting on the column $\binom ba$. Write
+\[ R_\theta(s)=\frac{s+\tan\theta}{1-s\tan\theta},\qquad\text{so that}\quad R_\theta(\tan\varphi)=\tan(\varphi+\theta). \]
+The standard Cauchy law, with density $1/\pi(1+s^2)$, is the law of $\tan\Phi$ with $\Phi$ uniform on $\R/\pi\Z$, and it is
+the only law that every $R_\theta$ leaves unchanged. One $\theta$ that is not
+a rational multiple of $\pi$ is already enough (see the end). Here every $\theta$ is a rational multiple, and the question is what has to be added.
+
+\begin{proposition}
+Let $K\ge2$, and let $g\in PGL(2,\R)$ have the property that each of its orbits on $\Rh$ has exactly $2K$ points. Suppose that
+$g^K(0)=\infty$: half way round from $0$ stands $\infty$. Then there is exactly one $c>0$ with
+\[ g^K(s)=-c^2/s,\qquad g(s)=c\,R_\theta(s/c),\qquad \theta=\pi j/2K,\quad j\text{ prime to }2K, \]
+and the orbit of $0$ is $\{c\tan(\pi i/2K):0\le i<2K\}$. If this orbit is also carried to itself by $s\mapsto1/s$, the
+exchange of $a$ and $b$, then $c=1$.
+\end{proposition}
+
+\noindent
+So $c$ is a choice of scale, and we take $c=1$. By itself $g$ is far from enough: any law on one arc of length $\pi/2K$ in
+$\varphi$, copied round by $g$, is unchanged by $g$.
+
+\begin{theorem}
+Each of the following implies that a random variable $X$ with values in $\Rh$ is standard Cauchy.
+\begin{itemize}\itemsep1pt
+\item[(a)] \emph{Many $K$.} For infinitely many $K$, each of the $2K$ arcs into which the points $\tan(\pi i/2K)$, $0\le i<2K$, cut
+$\Rh$, all half-open on the same side, has probability $1/2K$.
+\item[(b)] \emph{One $K$, repeated.} For one $K\ge2$, the variables $X$, $R_{\pi/K}(X)$ and $T(X)$ have the same law, where
+$T(\tan\varphi)=\tan K\varphi$. (If $g$ leaves the law of $X$ unchanged, so does $R_{\pi/K}$, which is a power of $g$.)
+\item[(c)] \emph{One $K$ and a third coordinate.} For one $K\ge2$, $X=B/A$ for a random point $(A:B:C)$ of the projective plane
+whose law is unchanged by the rotation of $(A,B)$ through $\pi/2K$ with $C$ fixed, and by the rotation of $(B,C)$ through $\pi/2K$
+with $A$ fixed. (The point is then uniform, so $B/A$ is defined with probability $1$.)
+\end{itemize}
+\end{theorem}
+
+\noindent
+For $K=2$, (b) reads: \emph{if $X$, $-1/X$ and $2X/(1-X^2)$ have the same law, then $X$ is standard
+Cauchy.} No density is assumed. ($T$ is defined everywhere, since $\varphi$ is taken modulo $\pi$: here $T(\pm1)=\infty$ and
+$T(\infty)=0$.)
+
+\section*{Proofs}
+
+\point{The Proposition.} Every point is fixed by $g^{2K}$, so $g^{2K}=1$ and $g^K(\infty)=g^{2K}(0)=0$. A
+fractional linear map that exchanges $0$ and $\infty$ is $s\mapsto k/s$. As $K<2K$, $g^K$ has no fixed point, so $k<0$; write
+$k=-c^2$. Replacing $s$ by $s/c$ we may take $c=1$. Let $M$ be a matrix of $g$ and $J=\binom{0\ -1}{1\ \phantom{-}0}$ that of
+$s\mapsto-1/s$. Since $g$ commutes with $g^K$, $MJ=\lambda JM$, and determinants give $\lambda=\pm1$. If the sign is minus,
+$M=\binom{p\ \phantom{-}q}{q\ -p}$ has determinant $-(p^2+q^2)<0$, so it has two real eigenvalues and $g$ has a fixed point, which
+is excluded. So $M=xI+yJ$ is a multiple of a rotation, and $g=R_\theta$. Its order is $2K$, which gives $\theta$, and the
+orbit of $0$ follows. The orbit's points in $(0,\infty)$ are $c\tan(\pi i/2K)$, $0<i<K$. Their product is $c^{K-1}$,
+since $\tan(\pi i/2K)\tan(\pi(K-i)/2K)=1$. If $s\mapsto1/s$ permutes them, the product is its own inverse, so $c=1$. \hfill$\square$
+
+\point{(a)} Write $X=\tan\Phi$ with $\Phi\in[0,\pi)$. The distribution function of $\Phi$ agrees with that of the
+uniform law at the points $\pi i/2K$, up to which end each arc contains. These are dense, and an arc of probability $1/2K$ bounds
+the mass of each point in it, so there are no atoms and the two functions are equal. \hfill$\square$
+
+\point{(b)} Write $\Phi/\pi$ in base $K$. As $R_{\pi/K}(X)\sim X$, the first digit is uniform and independent of the others. As
+$T(X)\sim X$, the digits are stationary. So every digit is uniform and independent of those after it, and $\Phi$ is uniform. \hfill$\square$
+
+\point{(c)} The law is unchanged by the closure $H$ in $SO(3)$ of the group the two rotations generate. They have order
+$4K\ge8$ and different axes. A closed subgroup of $SO(3)$ is $SO(3)$, or it is contained in the stabilizer of a line, or it is one of the
+rotation groups of the tetrahedron, cube and icosahedron, whose elements have order at most $5$. In the stabilizer of a line all
+rotations of order more than $2$ have that line as axis. So $H=SO(3)$, the point is uniform, and the ratio of two coordinates of a uniform
+point is standard Cauchy. \hfill$\square$
+
+\section*{What the hypotheses do}
+
+\begin{itemize}\itemsep1pt
+\item \emph{In (b) both invariances are used.} The law of $\tan\Phi$ with $\Phi$ of density $(1+\frac12\cos4K\varphi)/\pi$ is
+unchanged by $g$ and not by $T$; the point mass at $0$ is unchanged by $T$ and not by $R_{\pi/K}$. Nor is it enough that $T(X)\sim X$
+and that the $2K$ arcs have equal probability. For $K=2$, let $\Phi/\pi$ have binary digits $d_1,d_2,\dots$ with $d_1,d_2$ fair and
+independent and $d_{n+2}=d_n$ with probability $p\ne0,\frac12,1$, independently each time. This law has no atoms and is not uniform.
+\item \emph{In (c), $K=1$ fails.} The four points $(1:\pm1:\pm1)$, equally likely, give ratios $\pm1$.
+\item \emph{That $\infty$ stands half way round from $0$ sets the centre.} Without it, and without the exchange, $g$ is any conjugate of
+$R_\theta$, and with $T$ conjugated alike the laws found are all the Cauchy laws. The Cauchy laws with $1/X\sim X$ are those with
+density proportional to $1/(1+\alpha s+s^2)$, $|\alpha|<2$; for $\alpha=-2\rho$ this is the ratio of two standard normals with correlation $\rho$.
+\item \emph{That $g$ is fractional linear is the substantive assumption.} Conjugate $g$ and $T$ by $s\mapsto \mathrm{sgn}(s)|s|^r$, $r>0$,
+$r\ne1$. All that is said of orbits, of $0$ and $\infty$ and of the exchange stays true, and the law becomes that of
+$\mathrm{sgn}(X)|X|^r$. Many other conjugations do the same.
+\end{itemize}
+
+\section*{Where the question arose}
+
+In the project a ratio $b/a$ is known only up to $K$ classes, none preferred, between $0$ and $\infty$ (and $K$ more between $\infty$ and
+$0$). One fractional linear step carries each class to the next. No probability law is assumed, and the note asks which laws
+treat the classes alike. That the step is linear comes there from a plane whose lines all carry such steps, the subject of a companion note
+(\texttt{papers/k-note.pdf} in the repository \url{https://github.com/reportbase/wander}). Each step here is elementary. What I would like to know is
+whether the whole is known.
+
+\section*{Nearest results I know of}
+
+\begin{itemize}\itemsep0pt
+\item \emph{One rotation of infinite order.} If $R_\theta(X)\sim X$ for one $\theta$ that is not a rational multiple of $\pi$, $X$ is standard
+Cauchy (an irrational rotation has one invariant law). I believe this is in Williams [W], which I could not open.
+\item \emph{$T$ alone, with a density.} Among absolutely continuous laws, $2X/(1-X^2)\sim X$ characterizes the
+standard Cauchy law, by ergodicity (Arnold [A], known to me from a search summary of the abstract). In (b), for $K=2$, $-1/X\sim X$ replaces the
+density.
+\item \emph{The whole family.} The Cauchy laws are the one type, without atoms, that $PGL(2,\R)$ carries into itself (Knight [K]; in
+$\R^n$, Knight and Meyer [KM]). The maps that preserve the family are known (Letac [L]; see also McCullagh [M]).
+\item \emph{Invariant measures of $x\mapsto Kx$ modulo $1$.} (b) says that such a measure, if also unchanged by $x\mapsto x+1/K$, is Lebesgue
+measure. I expect this is well known and have no reference.
+\end{itemize}
+
+\section*{Questions}
+
+\begin{enumerate}\itemsep0pt
+\item Is any step wrong or incomplete?
+\item Are the Proposition, (b) or (c) stated somewhere, in these terms or in others? Is there a treatment that begins, as here,
+from a map of finite order and not from the whole group or from one irrational rotation?
+\item The Proposition takes $g$ to be fractional linear. No condition on the sizes of the orbits of $g$ can give this, since a
+homeomorphism conjugates $g$ to others with orbits of the same sizes. Is there a natural condition on the ratio alone, with no third
+coordinate, that does?
+\end{enumerate}
+
+\section*{References}
+{\small\begin{itemize}\itemsep0pt
+\item[{[A]}] B.~C.~Arnold, Some characterizations of the Cauchy distribution, \emph{Austral. J. Statist.} 21 (1979), 166--169. (Not opened.)
+\item[{[K]}] F.~B.~Knight, A characterization of the Cauchy type, \emph{Proc. Amer. Math. Soc.} 55 (1976), 130--135. (Not opened.)
+\item[{[KM]}] F.~B.~Knight, P.~A.~Meyer, Une caract\'erisation de la loi de Cauchy, \emph{Z. Wahrsch. verw. Gebiete} 34
+(1976), 129--134. (Not opened.)
+\item[{[L]}] G.~Letac, Which functions preserve Cauchy laws?, \emph{Proc. Amer. Math. Soc.} 67 (1977), 277--286. (Abstract read.)
+\item[{[M]}] P.~McCullagh, M\"obius transformation and Cauchy parameter estimation, \emph{Ann. Statist.} 24 (1996), 787--808.
+\item[{[W]}] E.~J.~Williams, Cauchy-distributed functions and a characterization of the Cauchy distribution,
+\emph{Ann. Math. Statist.} 40 (1969), 1083--1085. (Not opened.)
+\end{itemize}}
+\end{document}

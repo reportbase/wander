@@ -35,10 +35,11 @@ commit a paper or a book scan; give the file to a session instead.
 - [ ] **Wolf-Gerrit Früh** (Heriot-Watt University) **or Peter Read** (University of Oxford), for the same timings and
   for the paper below. They call the switching irregular and give no numbers in the abstract. Whether they are still
   at these places was not checked.
-- [ ] **Someone who works on the Cauchy law and what leaves it unchanged** (a probabilist or statistician; not picked
-  yet). *What it settles:* whether the chain from a finite K to the Cauchy is known. "New" rests on a thin search
-  (`plans/assembly-claims.md`). Not ready to send: it needs a two-page note in standard terms first, which is for a
-  session to write when Tom asks.
+- [ ] **Send the Cauchy note to someone who works on the Cauchy law** (`papers/cauchy-note.pdf`, two pages). Ask
+  **Kazuki Okamura** first (Shizuoka University), who wrote on what characterizes the Cauchy law by the same maps in
+  2020 and whose page was brought up to date in December 2025. If there is no answer, **Shogo Kato** (Institute of
+  Statistical Mathematics, Tokyo), who wrote with McCullagh on Cauchy families and those maps. *What it settles:*
+  whether the step from a finite K to the Cauchy is known. "New" rests on a thin search (`plans/assembly-claims.md`).
 
 ## Papers and pages to get
 
@@ -54,6 +55,13 @@ commit a paper or a book scan; give the file to a session instead.
 - [ ] **Dampney 1969**, "The equivalent source technique", *Geophysics* 34(1), 39–53. Wanted before ACT's parting point
   is called unpublished (`plans/act-literature.md`, its end). Two papers of 2026 are wanted there as well; their titles
   were not kept, so a session has to find them again first.
+
+- [ ] **Williams 1969**, "Cauchy-distributed functions and a characterization of the Cauchy distribution", *Annals of
+  Mathematical Statistics* 40, 1083–1085, doi:10.1214/aoms/1177697613. Free at Project Euclid, but the page came to a
+  session empty; it should open in a browser. *What it settles:* whether a small result listed as not found, the Cauchy as
+  the only law unchanged by one fixed rational slope, is a case of his.
+- [ ] **Arnold 1979**, "Some characterizations of the Cauchy distribution", *Australian Journal of Statistics* 21,
+  166–169. The nearest paper to the Cauchy note's (b), known only from a search's summary.
 
 ## When there is a library to hand
 

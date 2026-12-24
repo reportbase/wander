@@ -1,0 +1,26 @@
+1. The Proposition (K = 1 run too)
+   1260 steps of order 2K, K = 1 to 12: g^K(0) = infinity in 638, just those with centre 0, and there g^K(s) = -c^2/s; exceptions 0
+   product of the places tan(pi i/2K), 0 < i < K, K = 2 to 12, less 1, at most: 0e+00
+
+2. Theorem (b): X, R(X) and T(X) alike, one K, R the turn by pi/K (the step twice)
+   measures on finitely many points kept by both: {(2, 4): 0, (2, 8): 0, (2, 12): 0, (3, 6): 0, (3, 12): 0, (3, 18): 0, (4, 8): 0, (4, 16): 0, (4, 24): 0, (5, 10): 0, (5, 20): 0, (5, 30): 0}
+   so no law on such points is; kept by one map alone:
+      the step only: density 1 + cos(4K theta)/2 in theta; T only: all the mass at s = 0
+      K = 2: the first moves by 1e-15 under the step and by 1.000 under T
+      K = 3: the first moves by 4e-15 under the step and by 0.770 under T
+      K = 5: the first moves by 4e-15 under the step and by 0.908 under T
+   digits that lean on the last but one, chance 1/5: unchanged by T on words up to 10: True ; the four arcs {'1/4'} ; 000 has 1/20 and not 1/8
+
+3. Theorem (c): one K and a third coordinate
+   K = 1: the two turns generate 24 turns (the cube's 24)
+   K = 2: the two turns generate more than 2999 turns
+   K = 3: the two turns generate more than 3000 turns
+   K = 4: the two turns generate more than 2999 turns
+   K = 7: the two turns generate more than 3000 turns
+   K = 1 keeps the four directions (1 : +-1 : +-1), each a quarter: the ratios are then +-1 and not Cauchy
+
+4. What the hypotheses do
+   1/(1 + alpha s + s^2) is the Cauchy's shape at centre -alpha/2, scale sqrt(1 - alpha^2/4): True
+   ratio of normals with correlation 0.6 (synthetic) against alpha = -1.2, largest gap in the distribution function at 5 points: 0.0007
+   s^3 in place of s: places keep their weights and the exchange, the step is no longer fractional linear;
+      its K = 4 places: 0.0711, 1.0000, 14.0711 against 0.4142, 1.0000, 2.4142
