@@ -14157,6 +14157,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **Essays 1, 16 and 42 put right** (24 Dec 2026; Tom: "yes, fix essays 1, 16 and 42"; no new rule): R1821 and R1822
   in their bodies, essay 42's §2 and §7 most of all, and its README row; Tom's quoted words stand. Their two items in
   `papers/essays/corrections.md` stay as ideas put right; essay 43's "its thumb is the corner" is named there.
+- **What lies across, cut to one place** (24 Dec 2026; Tom: "yes, work out whether it can lose that clause";
+  `plans/one-across.md`, `runs/one-across/check.py`): R1819's second half does not follow from joining, crossing, no
+  member preferred and K places alike (three members 60 degrees apart on the ball, 1/(1 + s + s²)); one place across
+  from each on each read does its work, and R1826's crossing comes out with it. *Reads and Writes* §2 "One place
+  across", C2.23. A wording offered, not ruled. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

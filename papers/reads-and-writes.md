@@ -96,7 +96,7 @@ push.
 | **No mixture**, for a pair | Any increasing rule that keeps the exchange, with a density for each, the lemniscate's among them. With three members, the powers s^k alone, one stage under other names. | §2, "What the first premise comes out of"; exact, classical | Things that move by another rule: a swing whose pull is not in proportion does (§2, "Which pairs a third could join"). That is their play and not the read's. What else does is not looked for. |
 | **One name preferred** | A thumb of t: the nexus's edge moves to s = t, and swapping the names no longer keeps the law. The exact points are four, six or two, by t² (R1787). | §2, "Its thumb is 1"; §6a; exact | Nothing by itself: what moves a thumb is amounts, the paint's (§5a). |
 | **Some member preferred**, c standing apart from a and b | How c stands to the other two follows any law at all. With the read about c still having its K places, for every K, the pair a, b keeps its Cauchy, the same at every share of c. With no read having them and only the names alike, the pair keeps its nexus as median and nothing else. | §2, "If some place were preferred"; exact | None seen: no read of the pair could tell that c stands apart. |
-| **What lies across not a relation space**, or, for a pair alone, a ring closed by more than a renaming | 1/(1 + αs + s²), α above −2. Each has K like places and its median at the nexus. α = 2 is two buckets, flat on the chord; above 2 is a boost. | §2, "One premise in place of two"; §3, "A renaming in place of the peak"; exact | With three members alike, α is their reach ℓ apart: 2 cos ℓ on a stage bent like a ball, 2 on a flat one, 2 cosh ℓ on one bent like a saddle (§2, "One premise in place of two"). α is also twice how far a and b are the same stuff (§3, "What α is"). Open: what a thing between 0 and 2 would be. Between −2 and 2 it is the positive side of the ratio of two correlated normals, α = −2ρ (classical, from memory), so a paint can have it. |
+| **What lies across not a relation space**, or, for a pair alone, a ring closed by more than a renaming | 1/(1 + αs + s²), α above −2. Each has K like places and its median at the nexus. α = 2 is two buckets, flat on the chord; above 2 is a boost. | §2, "One premise in place of two"; §3, "A renaming in place of the peak"; exact | With three members alike, α is their reach ℓ apart: 2 cos ℓ on a stage bent like a ball, 2 on a flat one, 2 cosh ℓ on one bent like a saddle (§2, "One premise in place of two"). α is also twice how far a and b are the same stuff (§3, "What α is"). Less than this clause does the same work: one place across from each, on each read (§2, "One place across"). Open: what a thing between 0 and 2 would be. Between −2 and 2 it is the positive side of the ratio of two correlated normals, α = −2ρ (classical, from memory), so a paint can have it. |
 | **Moves that keep the weight alone**, and need not take reads to reads | Each read between members still has its K places, the K steps still change only the names, and the even weight can still be kept everywhere. Nearness goes: near places fly apart. | §2, "What a move has to keep"; computed at K = 2 | That any continuous plane of reads with such steps is one where crossing names the ratios is a sketch and not a proof. |
 | **Places not all alike** | Any density the exchange keeps. The nexus is still its median. | §2 (R1686); exact | What sets one, if a thing has it. |
 | **One K only**, no other and no cycle, of a pair alone | The K edges, and nothing between them. A density can agree with the Cauchy at K = 2, 4 and 8 and part from it at 3, 5 and 16. | `runs/one-page/drop.py`; exact | None seen: that a third is possible closes it (§2, "One premise in place of two"), and so does the cycle repeating (§5). |
@@ -639,6 +639,25 @@ that a continuous plane of reads with these steps must be such a plane is a sket
 weight everywhere and give each read between members its places, with a, b and c alike, and near places fly apart
 under them. So "alike in weight" is not "alike". This is a swap and not a saving; but reads are the relation space's
 own, and nearness brings in a distance it has not got (`plans/nearness.md`, `runs/nearness/check.py`).
+
+*One place across.* Can the premise lose its second half, that what lies across from a home is itself a relation
+space? Not with nothing in its place. Three members 60 degrees apart on the ball, places opposite being one place,
+have everything else: one read between any two places, any two reads crossing in one place, a, b and c alike, and K
+places alike by a move that takes reads to reads. Their law is 1/(1 + s + s²) and not the Cauchy (exact). But it can
+be cut to one place: *on each read every place has one other across from it, and each is across from the other.* For a
+pair that is enough. The K steps take a to b, so they take b, which has a across from it, to what b has across, and
+that is a. In the family above, the K steps take b to αb − a, so α is 0 (exact). At 60 degrees, on the flat stage and
+on the saddle's, b has two places across from it, one each way. So it is the change of names again, and the premise's
+halves do one job each: joining gives mixture, one place across gives the change of names.
+
+For the whole relation space, say too that what is across changes without a jump. Then every read closes on itself,
+since on an open one some place would be across from itself, and rings joined so must cross. No chain of steps can
+stretch a read, since the place its places are drawn to would need another such place across from it. So the steps are
+turns, a, b and c stand a quarter turn apart, and what lies across from a home comes out as a read, whole. This is an
+argument from classical pieces, put together here where crossing reads names the ratios, and not looked up; the same
+sketch as before stands between it and any continuous plane. Of 104 ways of setting the steps off the turn, every one
+was found to stretch some read (K = 2 and 3, computed). Nothing on the first page is changed by it yet
+(`plans/one-across.md`, `runs/one-across/check.py`).
 
 **One function, two uses.** The classical Cauchy is the baseline: every fact and number here agrees with it, and a
 statement that did not would be a fault (R1699). Classical statistics takes the Cauchy as a write, the law of a record:

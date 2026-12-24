@@ -966,3 +966,9 @@ classical meaning. No claim changed. No new number (R1698).*
 misses do not come in bursts" becomes "its misses come less in bursts", since on the Jena wind 0.44 to 0.54 of the pivot
 moved's misses still came within 3 acts of the last, against 0.56 to 0.63 for the paint moved. C4.26 already said "less
 in bursts" and is unchanged. No new number (R1698).*
+
+*24 December 2026: "One place across" added to §2 (Tom: "yes, work out whether it can lose that clause"). The first
+thing's clause that what lies across is itself a relation space does not follow from the others, and can be cut to one
+place across from each on each read; the crossing of reads then comes out as well. C2.23 added, a sentence in the
+first page's table, the state page's item 4b with a wording offered. The five things put in are unchanged. No new
+number (R1698).*
