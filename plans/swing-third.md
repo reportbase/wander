@@ -3,7 +3,7 @@
 24 December 2026 (Tom: "yes, start with the swing"). R1819 puts in for the read that a third is possible, and says
 that a pair no third could join keeps mixture and the change of names put in. This asks which pairs of the world those
 are. Known mechanics worked again, `runs/swing-third/check.py`, its output beside it. Nothing here is evidence for the
-stage, and nothing is ruled.
+stage, and the wording at the end is ruled since.
 
 ## A fault in R1819's last sentence
 
@@ -66,7 +66,9 @@ its size does enter, and it is a and b only as the swing gets small.
 turning, and that adding heights by a rule of proportion belongs to the harmonic motion alone, all from memory. Not
 searched for: this use of them. No new number (R1698).
 
-## Offered, not ruled
+## Ruled, 24 December 2026 (R1819, its last sentence replaced)
+
+Tom, of the wording offered: "yes, replace the last sentence of R1819".
 
 In place of R1819's last sentence, "For a pair that no third could join, mixture and the change of names stay put in":
 
@@ -74,4 +76,4 @@ In place of R1819's last sentence, "For a pair that no third could join, mixture
 > room for a third. A pair that no third could join lacks one of them, as a swing does whose pull is not in proportion
 > to its height, and that is how the thing moves and not how it is read.
 
-If it is ruled, the first page's paragraph on such a pair goes, and one line takes its place.
+The first page's paragraph on such a pair is now one line.

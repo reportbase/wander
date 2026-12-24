@@ -906,6 +906,11 @@ name, and "One premise in place of two" no longer says the premise is stronger t
 swing says where its size does not enter. Two rows of the first page's table, C2.19, C2.20 and the state page's item
 4b with them. No ruling changed; one sentence of R1819 is found at fault and another offered. No new number (R1698).*
 
+*24 December 2026: R1819's last sentence replaced (Tom: "yes, replace the last sentence of R1819"). For a pair alone,
+mixture and the change of names come to the same premise as a possible third. The first page's paragraph on such a
+pair is one line, and three rows of its table, §2 "Which pairs a third could join" and "What is put in", C0.4 and the
+state page go with it. No new number (R1698).*
+
 *24 December 2026: R1821 (Tom, of the wording offered: "yes, record the ruling"). One read of K slots leaves log₂ K
 bits, one bit at K = 2. §3 "One read, one bit" becomes "One read leaves log₂ K bits"; the first page's bit, §1, two
 passages of §5 and three of §4 agree with it. C3.14 is new, C4.4 and C5.1 changed. In C5.6 the half turn is now the

@@ -10,13 +10,14 @@ read leaves, the thumb, and relation, member, party and record.
 
 *`plans/swing-third.md` (24 Dec 2026, Tom: "yes, start with the swing").* Which pairs a third could join: any with
 mixture and the change of names, a swing in proportion among them; not a swing whose pull grows as the cube, which
-adds by the lemniscate's rule. So R1819's last sentence describes no pair; another is offered and not ruled. *Reads
-and Writes* §2, C2.20. Check: `runs/swing-third/check.py`, its output beside it.
+adds by the lemniscate's rule. So R1819's last sentence described no pair, and was replaced. *Reads and Writes* §2,
+C2.20. Check: `runs/swing-third/check.py`, its output beside it.
 
 *R1819 recorded (24 Dec 2026, Tom, of the wording offered: "yes, record the ruling and put it on the first page").*
 The first page puts in for the read a third possible, no place preferred and a finite K; mixture, the change of names
-and the Cauchy come out. A pair no third could join keeps the two put in. *Reads and Writes* "The model on one page"
-and §2, C0.4, C0.5, C2.12, C2.19, the state page.
+and the Cauchy come out. Said of a pair alone, mixture and the change of names come to the same premise (its last
+sentence, replaced the same day). *Reads and Writes* "The model on one page" and §2, C0.4, C0.5, C2.12, C2.19, the
+state page.
 
 *`plans/possible-third.md` (24 Dec 2026, Tom: "yes, work out if one premise replaces the two").* Mixture and the
 change of names come out of one premise: no place preferred, as home or across, and what lies across itself a relation
