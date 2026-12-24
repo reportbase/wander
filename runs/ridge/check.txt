@@ -1,0 +1,48 @@
+1. A hilltop with M hollows evenly round it, a ball let go on top, pushed ever so little toward the thing (no knocks)
+   M = 2: ends in the hollow of the slot the thing stands in: 1.0000 of 2000 (lean 1/10,000)
+   M = 3: ends in the hollow of the slot the thing stands in: 1.0000 of 2000 (lean 1/10,000)
+   M = 4: ends in the hollow of the slot the thing stands in: 1.0000 of 2000 (lean 1/10,000)
+   M = 8: ends in the hollow of the slot the thing stands in: 1.0000 of 2000 (lean 1/10,000)
+   M = 2, set off the top by a tenth of the lean, the lean, ten of it: right in 0.97, 0.70, 0.54
+   M = 4, set off the top by a tenth of the lean, the lean, ten of it: right in 0.96, 0.48, 0.27
+   M = 8, set off the top by a tenth of the lean, the lean, ten of it: right in 0.93, 0.24, 0.12
+2. How long: a hill that steepens at pace 1, till it is one unit off
+   lean 0.01: 4.62
+   lean 0.0001: 9.21
+   lean 1e-08: 18.42
+3. Does it stay when the thing is gone? A ball with a mass, hollows at -1 and 1, lean .05 taken away at a time picked at random
+   loss 0.0: seen on the other side afterwards in 1.000
+   loss 0.01: seen on the other side afterwards in 0.262
+   loss 0.03: seen on the other side afterwards in 0.000
+   loss 0.3: seen on the other side afterwards in 0.000
+4. Knocks: the share that fall the way of the thing is Phi(lean/spread), spread = root(D x the hill's pace)
+   lean 0.1 spreads: 0.540 run, 0.540 worked out
+   lean 0.3 spreads: 0.616 run, 0.618 worked out
+   lean 1.0 spreads: 0.844 run, 0.841 worked out
+   lean 2.0 spreads: 0.978 run, 0.977 worked out
+   lean 3.0 spreads: 0.999 run, 0.999 worked out
+   two hollows, thing anywhere round, greatest lean 10: one bit kept, of the thing 0.9166 of it
+   two hollows, thing anywhere round, greatest lean 3: one bit kept, of the thing 0.6990 of it
+   two hollows, thing anywhere round, greatest lean 1: one bit kept, of the thing 0.1949 of it
+   two hollows, thing anywhere round, greatest lean 0.3: one bit kept, of the thing 0.0204 of it
+   two hollows, thing anywhere round, greatest lean 0.1: one bit kept, of the thing 0.0023 of it
+   4 hollows: nine in ten in the thing's own takes a lean of 5.3 spreads
+   8 hollows: nine in ten in the thing's own takes a lean of 10.3 spreads
+   16 hollows: nine in ten in the thing's own takes a lean of 20.2 spreads
+   32 hollows: nine in ten in the thing's own takes a lean of 41.0 spreads
+5. Flat first, then a ridge: lean over spread after a wait T on the flat = lean root(T/2D): each halving of the lean takes four times the wait
+6. A stream that forks evenly, nothing mixing: q the flow between the stick and the left bank, of a whole Q
+   share of the branch's flow = 2 x (share of the whole) less a whole, and the branches taken are the digits: wrong in 0 of 42000
+   forks of 1/2: bits a fork, counted 1.0000, worked out 1.0000
+   forks of 1/3: bits a fork, counted 0.9183, worked out 0.9183
+   forks of 1/10: bits a fork, counted 0.4685, worked out 0.4690
+   its edges against the read's own, even in the turn (as b/a): four places
+   the stream's: ['1/3', '1', '3']  the read's: [0.4142, 1.0, 2.4142]
+   mixing: a knock of e of the branch's width before each fork; how much the branches taken tell of the stick's first place
+   e = 0.1: digit right at forks 1..14: 0.92 0.74 0.55 0.51 0.50 0.50 0.50 0.50 0.50 0.50 0.50 0.50 0.50 0.50; the branches as one number miss the stick's place by 1.10e-01 (worked out 1.15e-01), so together tell 1.1 bits; every fork still halves them: 0.503
+   e = 0.01: digit right at forks 1..14: 0.99 0.97 0.94 0.86 0.72 0.53 0.50 0.50 0.50 0.50 0.50 0.50 0.50 0.50; the branches as one number miss the stick's place by 1.15e-02 (worked out 1.15e-02), so together tell 4.4 bits; every fork still halves them: 0.500
+   e = 0.001: digit right at forks 1..14: 1.00 1.00 0.99 0.99 0.97 0.94 0.89 0.77 0.57 0.50 0.50 0.50 0.50 0.50; the branches as one number miss the stick's place by 1.16e-03 (worked out 1.15e-03), so together tell 7.7 bits; every fork still halves them: 0.496
+   In ratios r = b/a the even fork gives (r - 1)/2 or 2r/(1 - r); the handover gives (r - 1/r)/2 or 2r/(1 - r^2), the half past the nexus and the half by home
+8. Ridge under ridge: the lean goes as what is left over, so on flat ground first the wait goes up fourfold an act; n acts take [1, 5, 85, 21845] of the first wait
+7. A magnet's grain cooling in the earth's field, a rough size only: cube 50 nm, 1.5e5 A/m at the blocking heat of 800 K, 50 microtesla
+   lean over warmth 0.085: 54 in 100 fall the field's way, axis along the field; 52 with axes every way
