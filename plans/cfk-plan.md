@@ -76,3 +76,52 @@ uses rather than the K that gives the rate exactly would (not checked). Classica
 Monro 1951); what is the series' is the count: the cycle's own next read is the comparer, so a cycle needs no comparer
 outside it to find its K, but it needs a criterion, and the criterion is still chosen.
 
+
+### Run 2: predictions (24 Dec 2026, Tom, of handing the criterion down a nest of cycles: "yes"; written and committed before the run)
+
+**The question.** Run 1 found each K from the cycle's own count, at a criterion chosen. In a nest, can a level's
+criterion be found from the level above, so that only the top's is chosen?
+
+**The nest.** Three levels. The parts: m₁ turns, each kept at the parts' K₁, fixed (the thing's). The middles: each of
+m₁ parts composed, kept at the middles' K₂. The whole: m₂ middles' kept values composed, kept at K₃ = 8, fixed, with
+its criterion q₃ chosen (a fifth or a tenth): the top, the one. Two cycles, each moved by its own count only (the
+leftover read one bit finer about the kept middle):
+- **the middles' cycle** moves K₂ by the middles' own counts, finer after a hold and coarser after a miss (K flowing up
+  from the parts' K₁), at its criterion q₂: a step coarser after a miss, q₂/(1 − q₂) of a step finer after a hold;
+- **the whole's cycle** moves q₂ by the whole's own count: q₂ up after the whole misses, down after it holds, at q₃.
+
+So q₂, the middles' criterion, is handed down: nothing sets it but the whole's count.
+
+**The argument.** Run 1's law: a write of m parts at K_p kept at K_w misses with chance about 0.230 √m · K_w/K_p. The
+middles' cycle settles where q₂ = 0.230 √m₁ · K₂/K₁. The whole composes m₂ middles each off by its own lumping at K₂
+(width 1/K₂, spread 1/√12) and its parts' composed lumping (√m₁ at width 1/K₁), so
+
+  q₃ = 0.230 √m₂ · K₃ · √(1/K₂² + m₁/K₁²) = A · √(c²/q₂² + c),  A = √(m₁m₂) · K₃/K₁,  c = 0.230² = 0.0529,
+
+and the handed-down criterion is q₂ = c / √((q₃/A)² − c). Three things follow before any run:
+- it depends on the nest only through A, the flat write's number: two nests with one A hand down one criterion;
+- it rises as the top asks more: a finer whole needs finer middles, and finer middles miss more against their own
+  slots (a = 0.069 at q₃ = 1/5, 0.162 at 1/10);
+- it exists only when q₃ > A · 0.230, that is K₁ > 1.15 √(m₁m₂) · K₃: when the parts' K cannot hold the whole written
+  flat, no criterion handed down can, and the middles' criterion climbs without settling.
+
+| nest | K₁ | m₁ | m₂ | A | q₂ at q₃ = 1/5 | K₂ | q₂ at q₃ = 1/10 | K₂ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| a | 256 | 16 | 4 | 0.25 | 0.069 | 19.2 | 0.162 | 45.0 |
+| b | 256 | 4 | 16 | 0.25 | 0.069 | 38.4 | 0.162 | 90.0 |
+| c | 256 | 4 | 4 | 0.125 | 0.033 | 18.6 | 0.069 | 38.4 |
+| d | 64 | 16 | 16 | 2.0 | none | – | none | – |
+
+**Measured.** Python, numpy, floats. 20,000 acts a setting, five seeds; settled values the means over the last
+10,000 acts (q₂ and K₂ geometric), then over the seeds; q₂ held between 0.005 and 0.5.
+
+**Predictions.**
+- **G1.** Nests a, b, c at q₃ = 1/5 and 1/10: the whole's miss rate settles within 0.02 of q₃.
+- **G2.** Nests a, b, c: the handed-down q₂ within 25% of the table's.
+- **G3.** Nests a and b (one A, the parts split differently): their q₂ within 15% of each other, at each q₃.
+- **G4.** Nests a, b, c: q₂ higher at q₃ = 1/10 than at 1/5.
+- **G5.** Nest d: q₂ climbs to its cap (settled above 0.45) and the whole misses at least 0.3 of the time, at both q₃.
+
+**Kills.** G1 killed: the nest does not hold its top. G2 or G3 killed: the criterion handed down is not the
+composition law's. G4 killed: a finer top does not ask finer middles. G5 killed: the bound K₁ > 1.15 √(m₁m₂) · K₃ is
+not the nest's.
