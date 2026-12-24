@@ -90,3 +90,34 @@ walks in its logarithm, each kept slot by home zooming in by what its mirror out
 middles pair to 1), so whether the browse falls to the floor is which way the kept slots lean, inward or outward, and
 the floor is a wall it is held at.
 
+
+### Run 2: predictions (24 Dec 2026, Tom: "plan BRS run 2, which way the kept slots lean"; written and committed before the run)
+
+**The argument.** The thumb walks in its logarithm: keeping slot j multiplies it by |mid_j|, the slot's middle in heat,
+and the middles pair to 1 under the exchange (mid_i · mid_(K/2−1−i) = 1), so a slot inside the corners zooms in by
+exactly what its mirror outside them zooms out. A kept slot leans inward when |mid| < 1. The floor (a millionth of a
+thumb) is a wall: an inward slot kept there moves the pivot and not the thumb. So a browse is held at the floor when
+its kept slots lean inward, whether it is still (run 1, unwritten) or wandering (run 1, the slot write at 64 and 128).
+Why they lean inward, the candidate: the tip's second beam on each side weighs the paint inside the corner against the
+paint outside it, out to the horizon, where the stream's sines average toward nothing; so a moment brighter than that
+keeps the inner slots and zooms in, and a darker one zooms out. The paint about the pivot, the mean of the two slots by
+home, stands in for the inner pan.
+
+**Measured, per run** (run 1's 75: K 8 to 128, KSW's five streams, not written, own slot, quarter; 2,000 acts):
+- acts at the floor, and run 1's stillness (the read's correlation with the last) kept beside it;
+- **inward:** the share of all acts keeping a slot with |mid| < 1;
+- **sign rule:** of the acts keeping an inward slot, the share with the paint about the pivot above zero; of those
+  keeping an outward slot, the share with it below zero;
+- **bright at the floor:** of the acts at the floor, the share with the paint about the pivot above zero.
+
+**Predictions.**
+- **C1.** Over the 75 runs, acts at the floor rise with inward: Spearman's rank correlation at least 0.8.
+- **C2.** Every run: the sign rule holds in at least 80% of the inward acts and at least 80% of the outward acts.
+- **C3.** Not written, every run: at the floor the paint about the pivot is above zero in at least 90% of the acts (it
+  rests on a bright moment).
+- **C4.** The slot write at K = 64 and 128, the runs with at least 1,000 acts at the floor: the paint about the pivot is
+  above zero in at least 70% of the acts at the floor (pinned because it keeps finding bright paint by home that the
+  slot's mark does not cover).
+
+**Kills.** C1 killed: the lean does not set the rest. C2 killed: the lean is not set by the paint about the pivot
+against the far field. C3 or C4 killed: the browse is not held at the floor by a bright moment.
