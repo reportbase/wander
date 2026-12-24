@@ -13320,6 +13320,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **OWJ run 2, the first-passage law written first: all five held** (24 Dec 2026; Tom: "plan run 2";
+  `plans/owj-plan.md`, `runs/owj/owj2.py`; predictions committed first, a02efaf): a cycle with its criterion its own J,
+  re-laid after each miss, misses as first passages, and the K it settles at goes as σ^(−α/(α+2)) for a drift of stable
+  index α: −0.479, −0.410, −0.320 against −1/2, −3/7, −1/3, each 0.01 to 0.02 shallower; the Gaussian constant set on
+  run 1 carried to new drifts (0.996 to 0.999); the re-crossings gone (0.000 to 0.038 within ten acts, against 0.48 at a
+  fixed K); missing 1.08 to 1.11 times J under every law; so with nothing numeric chosen, K is fixed by the streams'
+  drift and the cycle's own way of moving K; exit times and the staircase classical (Getoor 1961; Levitt 1971), the
+  criterion from J not searched; held, not ruled.
 - **OWJ run 1, two streams, the criterion the cycle's own J: H2 and H3 killed, H1, H4, H5 held** (24 Dec 2026; Tom: "a
   dynamically discovered j seems an interesting way to synchronize the discreet and continuous. with no free parameters,
   and relation space than naturally could find the Nexus between two continuous streams."; "plan the run";
