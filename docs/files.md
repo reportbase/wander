@@ -48,6 +48,10 @@ their own K: five looked at, two do, one of them within a band. `count.py` (unde
 the finest K a sheet of magnets holds against heat and the count of a crystal's faces. *Reads and Writes* §4, claim
 C4.18.
 
+*`plans/kinds-of-count.md` (24 Dec 2026, Tom: "yes, look at the kinds of count").* Whether handed, found and drawn are
+all: they say what tells a count and are not kinds of it, and asked in order (the law, the amounts, the past, chance)
+they are complete by how the question is put. A wording offered. *Reads and Writes* §4, claim C4.19.
+
 *`plans/baf-plan.md` and `runs/baf/` (24 Dec 2026, Tom: "yes, look for the published timings").* Whether rings of
 fluid go back and forth evenly or by chance: `law.py` (how many stays it takes to tell), `jets.py` (stays read off one
 picture). None of three told: no ring's timings found long enough.

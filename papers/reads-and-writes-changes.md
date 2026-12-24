@@ -819,3 +819,8 @@ own paragraph, which is unchanged (R1812), go from 1047 words to 822. The two ru
 and first, then the superconducting rings, then the rings of fluid, told once. Taken out, and kept in the plans: some
 of POB's cases, the ring that keeps one count of seven, SCR's prediction on the band's width, and the stirring by
 hand. No limit, reference or claim changed, and no ruling.*
+
+*24 December 2026: the kinds of count (Tom: "yes, look at the kinds of count"). §4, "What makes a K found and not
+handed": two more counts drawn by chance, one of them a K, and one flow whose count is told by its amounts, its past
+or chance at different settings. Monaco and others 2009 and Zhilenko and others 2018 added. C4.19 and the state page
+with it; no ruling changed.*

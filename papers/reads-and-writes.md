@@ -1086,7 +1086,10 @@ foretell anything. Two things came of it. That a count stays does not show it is
 changed is not one of the two amounts. And a count can also be drawn by chance, the amounts setting only how large it
 runs. Gas cooled in a ring holds a whole number of turns of its phase (times round, and not places), none, one or two,
 one way round or the other, and which it is falls by chance each time; how fast it cools sets only how large they run
-(Corman and others 2014).
+(Corman and others 2014). A superconducting ring cooled quickly does the same (Monaco and others 2009), and a K can be
+drawn too: the waves round the axis of a flow between two spheres, 3 or 4, which its amounts tell when it is speeded
+up slowly, its past when quicker, and, it seems, chance when quicker still (Zhilenko and others 2018). So one thing's
+count can be told in more than one way (`plans/kinds-of-count.md`).
 
 *The coarse end can be J's.* A thing of m parts holds as a whole only if its parts are read finely enough (above, "J
 in an aggregate"), so J presses the parts' K from below while the jitter presses it from above. How large J is, is
@@ -4444,6 +4447,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Martens, E. A., Watanabe, S. and Bohr, T. (2012). Model for polygonal hydraulic jumps. *Physical Review E* 85,
   036316. (Opened as arXiv 1111.4599.)
 - McCullagh, P. (1996). Möbius transformation and Cauchy parameter estimation. *Annals of Statistics* 24(2), 787–808.
+- Monaco, R., Mygind, J., Rivers, R. J. and Koshelets, V. P. (2009). Spontaneous fluxoid formation in superconducting
+  loops. *Physical Review B* 80, 180501. arXiv 0907.2505. The measurements read.
 - Morse, M., and Hedlund, G. A. (1940). Symbolic dynamics II: Sturmian trajectories. *American Journal of Mathematics*
   62, 1–42.
 - Petković, I., Lollo, A., Glazman, L. I. and Harris, J. G. E. (2016). Deterministic phase slips in mesoscopic
@@ -4765,6 +4770,9 @@ order, the map from the records and the checklist of what must survive are in `p
 - Wigner, E. (1939). On unitary representations of the inhomogeneous Lorentz group. *Annals of Mathematics* 40(1),
   149–204.
 - Wilbraham, H. (1848). On a certain periodic function. *Cambridge and Dublin Mathematical Journal* 3, 198–201.
+- Zhilenko, D., Krivonosova, O., Gritsevich, M. and Read, P. (2018). Wave number selection in the presence of noise:
+  experimental results. *Chaos* 28, 053110. The introduction and results read; the randomness is quoted there from
+  their earlier work, not opened.
 
 The entries were checked against Crossref and library catalogues on 3 November 2026; Malmquist (1926) is given as it is
 usually cited, Lie (1880), added 10 November, as `plans/srb-plan.md` cites it, and Buffon (1777), Cauchy (1841) and
