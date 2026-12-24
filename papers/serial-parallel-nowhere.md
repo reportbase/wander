@@ -10636,6 +10636,20 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1833** (24 Dec 2026; Tom, of the wording offered: "yes, record the ruling and add it to §5"). **Say home is where
+  something stands that yields to a push toward the thing, a choice, named. Then where it comes to rest can be both
+  the place kept and the next home. It takes a push, the motion passed on, and, against knocks, a hold. The hold
+  limits how finely home is placed, so that all the drawing in leaves what one read of as many places leaves. It gets
+  there without a jump, and is one of K only when told against another ring. These are laws of motion put in, and it
+  is one way and not every way. What keeps one place of the K at each act stays open.** Worked out from "yes, look
+  into the next home" (`plans/next-home.md`, `runs/next-home/check.py`). Under a push that goes as ab/(a² + b²) and a
+  pace that goes with it the leftover slope is u₀e^(−ct), exact; with a hold f home stops short and tells one part in
+  2K, K about π/2 times ½ over f, which is a limit with one end and not a K found (R1811). From an even start and a
+  hold of a tenth, 0.87 come to an edge of the hold, 0.06 near home never move, and 0.06 near what lies across never
+  move. A second Claude found the first draft wrong in giving the plank and the wall as cases (they drive the thumb,
+  R1757), in a stone in a hollow, in a hold always needed, in K counted twice over and called found, and in the cost
+  of keeping; all put right. Open: what keeps one place of the K at each act (R1713). Refines R1713, R1831 and R1832.
+  Mechanics classical; the reading not searched for. No new number (R1698).
 - **R1832** (24 Dec 2026; Tom, of the wording offered: "yes, record the ruling and add it to §5"). **No move stretches
   a place. But a turn that can be gone through again is, after K goes from a known start, the handover of that turn.
   There no stretch is put in. What is put in is the start, that the goes are alike, which is declared, and the waits;
@@ -14358,6 +14372,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   C5.1 and C5.22; the state page's premises.
 - **R1832 recorded** (24 Dec 2026; Tom: "yes, record the ruling and add it to §5"): *Reads and Writes* §5 "A turn gone
   through again", new, and a line of "What the next read is"; a line in §15's HND; two references; C5.23 and C5.24;
+  the state page's premise for the write. The first page is as it was.
+- **R1833 recorded** (24 Dec 2026; Tom: "yes, record the ruling and add it to §5"): *Reads and Writes* §5 "A home that
+  is drawn", new, and a line of "A turn gone through again"; a line in the Closing's open questions; C5.25 and C5.26;
   the state page's premise for the write. The first page is as it was.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two

@@ -49,6 +49,7 @@ Smaller claims, in the order of the paper.
 | The finite-K criterion for the two routes and its band | §5, UNQ | Not searched |
 | A second share to hold the crossing, in the join and the nexus | §5, `plans/keeper.md` | One search; the baker's map's second number cited from memory (Rokhlin 1961) |
 | The two ways on from a kept place, one a move and one a stretch | §5, R1831 | Not searched |
+| One thing that both keeps a place and sets the next home, its hold making it worth one read | §5, R1833 | Not searched |
 | A place stretched against a turn gone through again | §5, R1832 | Not searched; what in the world does the step, a thin search (`plans/stretch.md`) |
 | The orientation carried, where it was given, what the world gives two reads | §5, R1770, R1771, R1773 | Not searched |
 | 2 − 1/ln 2 = 0.55730 bits, the first handover's which at three parties | §5 | Searched for and not found stated |
