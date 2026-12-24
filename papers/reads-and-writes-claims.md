@@ -160,6 +160,8 @@ C16 by section, then CL for the Closing.
 | C3.9 | The slots' edges are laid from the map and K alone, by the handover's signs, with no total and no π. | exact | `plans/calibrated-capacity.md` | | R1700 | §3 "Calibrated against the map" |
 | C3.10 | One read of K slots holds the whole relation space; the pages' look, which holds half of it in K slots, is the drawing's, half of a read of 2K. | reading | `k-capacity.html` | | R1630, R1675, R1704, R1813 | §3 "A look and the turn" |
 | C3.11 | Among the laws 1/(1 + αs + γs²), K like steps from home to the horizon are a change of names and nothing else only at α = 0, γ = 1, the Cauchy; so that can be put in for the peak. Closing into a ring is not enough: every α above −2 does, two buckets at α = 2. | exact | `runs/one-page/check.py`, `runs/one-page/drop.py` | none | R1751 | §3 "A renaming in place of the peak" |
+| C3.12 | In 1/(1 + αs + s²), α is twice the overlap of a and b, from wholly different (0, the Cauchy) to one stuff (2, two buckets). Every α keeps K like places, the nexus as median and a cycle; with three members alike, a read is the same toward every place across only at 0 or 2. | exact | `runs/between-laws/check.py`, `plans/between-laws.md` | none | R1689, R1764 | §3 "What α is" |
+| C3.13 | Of every smooth law, a fine read of K equal-weight places misses least of the Cauchy: K²J tends to at least π²/12, with equality only there, up to a thumb and a power. Not so for few places. | exact | `runs/between-laws/check.py`, `plans/between-laws.md` | thin | R1806, R1810 | §3 "A fine read misses least at the Cauchy" |
 
 ### §4. Things are writes
 

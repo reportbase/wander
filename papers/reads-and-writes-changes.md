@@ -847,3 +847,7 @@ vantages, the mechanism, the order, what is claimed and where it stands. No clai
 add the table under the first page"). Working it out found a fault in the day's earlier passage: the joined ring alone
 does not set α to 0. §3's passage is rewritten as "A renaming in place of the peak", the first page's third premise
 and "The turn" with it, and C3.11. C0.5 added. No ruling changed.*
+
+*24 December 2026: the laws between the Cauchy and two buckets (Tom: "yes, explore those laws"). §3 gains "What α is"
+and "A fine read misses least at the Cauchy"; the table's row on α, C3.12, C3.13 and the state page with them. No
+ruling changed.*

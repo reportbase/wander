@@ -60,6 +60,11 @@ their own K: five looked at, two do, one of them within a band. `count.py` (unde
 the finest K a sheet of magnets holds against heat and the count of a crystal's faces. *Reads and Writes* §4, claim
 C4.18.
 
+*`plans/between-laws.md` (24 Dec 2026, Tom: "yes, explore those laws").* The laws 1/(1 + αs + s²) from the Cauchy (α =
+0) to two buckets (α = 2): α is twice how far a and b are the same stuff; a third member leaves only 0 and 2; and of
+every smooth law a fine read misses least of the Cauchy, K²J at least π²/12. A wording is offered and not ruled.
+Check: `runs/between-laws/check.py`, its output beside it.
+
 *`plans/one-page-model.md` (24 Dec 2026, Tom: "yes, write the one page model").* The whole model on one page, since
 the same day the paper's first section: three things put in for the read (mixture, none preferred, K places joined),
 one for the write, one for size. Closing by a change of names alone gives α = 0, in place of the density's peak. The
