@@ -285,7 +285,7 @@ on the series' own model and on the Jena wind. Held, not ruled; no paper text ch
   first; it was found, fixed and recorded.
 
 **What the ruled text would need, if this were ruled** (offered, held; not ruled). R1809 and R1810 are untouched. *Reads
-and Writes* §15 "Reads are synthesized into writes" says the two ways of synthesis "give the same write bit for bit (BYS
+and Writes* §4 "Reads are synthesized into writes" says the two ways of synthesis "give the same write bit for bit (BYS
 run 1)". After its sentence on the paint moved it could add: "Against a moving stream they part. With the same reads and
 the same count the pivot moved holds deeper, on the first-passage law, and its misses do not come in bursts, while the
 fixed slots of the paint moved are left and entered again at their edges; what the pivot moved gives up is the address,
