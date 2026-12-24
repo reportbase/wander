@@ -231,3 +231,49 @@ criterion it grew as K₃. The bound was not cleanly tested (L5).
 the counts are put in. The cube is the error budget with J's 1/K² put in for the criterion, classical arithmetic; the
 closure is new only as an assembly, thin (R1806).
 
+
+### Run 4: predictions (24 Dec 2026, Tom: "plan run 4"; written and committed before the run)
+
+**The question.** Run 3 did not test the bound: its kill thresholds were not worked from the law, and its nest past the
+bound ran into run 2's cap on the middles' criterion (0.5), a number of the script's, not the nest's. Run 4 tests the
+bound with its thresholds worked from the law first, the cap raised out of the way.
+
+**The bound, from the law.** However finely the middles are kept, the whole still carries its parts' composed lumping:
+m₁m₂ parts at K₁ read at K₃ miss about 0.230 √(m₁m₂) K₃/K₁ = 0.230 A of the time (run 1's law), the **floor**. Finer
+middles bring the whole down toward the floor and never below it. So the whole can be held at its own J exactly when the
+floor lies below J(K₃): **K₁ > 0.230 √(m₁m₂) K₃ / J(K₃)**, 575.7 for m₁ = m₂ = 4 at K₃ = 8, and 4,587.6 at K₃ = 16,
+eight times as much for a whole twice as fine. Past it the whole's cycle raises the middles' criterion until the middles
+are as fine as they go, and the whole misses at the floor.
+
+**Measured.** Run 3's nest (m₁ = m₂ = 4, the whole's criterion its own J, the middles' handed down), the cap on q₂ raised
+from 0.5 to 0.95 and on K₂ left at 2¹⁶; 100,000 acts a nest, five seeds, the last half settled. Parts' K swept across the
+bound: at K₃ = 8, K₁ = 400, 480, 520 (below) and 640, 720, 1024 (above); at K₃ = 16, K₁ = 4,000 (below) and 5,300 (above).
+
+| K₃ | K₁ | side | J(K₃) | floor 0.230 A | floor / J | q₂ by run 2's law |
+| --- | --- | --- | --- | --- | --- | --- |
+| 8 | 400 | below | 0.01279 | 0.01840 | 1.44 | none |
+| 8 | 480 | below | 0.01279 | 0.01533 | 1.20 | none |
+| 8 | 520 | below | 0.01279 | 0.01415 | 1.11 | none |
+| 8 | 640 | above | 0.01279 | 0.01150 | 0.90 | 0.47 |
+| 8 | 720 | above | 0.01279 | 0.01022 | 0.80 | 0.31 |
+| 8 | 1024 | above | 0.01279 | 0.00719 | 0.56 | 0.156 |
+| 16 | 4000 | below | 0.00321 | 0.00368 | 1.15 | none |
+| 16 | 5300 | above | 0.00321 | 0.00278 | 0.87 | 0.40 |
+
+**Predictions.**
+- **M1.** Above the bound (K₁ = 640, 720, 1024 at K₃ = 8; 5,300 at 16): the whole misses within 10% of J(K₃).
+- **M2.** Below the bound (400, 480, 520 at K₃ = 8; 4,000 at 16): the whole misses within 15% of the floor, 0.230 A, and
+  more than J(K₃).
+- **M3.** Below the bound: q₂ settles above 0.85 (run to its cap of 0.95). Above it, below 0.75.
+- **M4.** Above the bound at K₁ = 720 and 1024: q₂ within 25% of run 2's law (0.31, 0.156).
+- **M5.** The bound goes as the cube of the whole's K: at K₃ = 16 the nest holds at K₁ = 5,300 and fails at 4,000, both
+  within 16% of the bound, as at K₃ = 8 it holds at 640 and fails at 520, within 11%.
+
+**Kills.** M1 killed: the nest does not hold its whole at its own J where the floor allows it. M2 killed: past the bound
+the whole does not miss at its parts' floor. M3 killed: the middles' criterion does not run to its cap past the bound,
+and the bound is not where the nest turns. M4 killed: run 2's law does not carry above the bound. M5 killed: the bound
+does not grow as the cube of the whole's K.
+
+**What it cannot show.** As run 3: every check on the series' own model, the closure a premise with no number in it, the
+thing's Ks and counts put in. The floor is run 1's composition law, and its constant is good to about 5% at these rates,
+so the bound is known to about that.
