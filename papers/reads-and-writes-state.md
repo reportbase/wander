@@ -120,7 +120,8 @@ Held, not ruled:
    the turning ring of fluid, a K (C4.23; `plans/rof-plan.md`), a quiet ring's band does not wear with the wait, as
    the law has it. Some quiet rings go back and forth between two counts. On parts made by us (C4.24;
    `plans/pbc-plan.md`) a band with no whole count between its close ends does so and never rests, which R1812 now
-   says too. Open: which the fluid's rings are.
+   says too. Open: which the fluid's rings are; no published timing found is long enough to tell, and the words found
+   ("irregular", "non-periodic") lean against a clock (`plans/baf-plan.md`).
 
 From the Parts II and III read-through (23 Dec 2026):
 7. §16, "What counts", quotes Tom's "The stretch goal is new results, and that now seems more and more likely", which

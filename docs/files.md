@@ -41,6 +41,10 @@ their own K: five looked at, two do, one of them within a band. `count.py` (unde
 the finest K a sheet of magnets holds against heat and the count of a crystal's faces. *Reads and Writes* §4, claim
 C4.18.
 
+*`plans/baf-plan.md` and `runs/baf/` (24 Dec 2026, Tom: "yes, look for the published timings").* Whether rings of
+fluid go back and forth evenly or by chance: `law.py` (how many stays it takes to tell), `jets.py` (stays read off one
+picture). None of three told: no ring's timings found long enough.
+
 *R1812's last sentence changed (24 Dec 2026, Tom: "yes, change the last sentence of R1812").* A band whose ends stand
 less than one count apart is a point at any wait if a whole count stands between them, and if none does the count goes
 back and forth. From PBC, below.

@@ -1155,9 +1155,14 @@ goes from the one below to the one above and back at nearly every block, and the
 exactly. That is why R1812's last sentence asks for a whole count between the ends. With two counts between them,
 which both hold, the ring goes back and forth as well, but by chance and more seldom the more must fail together. The
 two are told apart by the stays, even as a clock's in the first and spread as much as their mean in the second. Which
-the rings of fluid are, if either, is not known, since none of the papers opened gives it. That steps larger than the
-gap make a thing hunt back and forth is known of controls, and going by chance between two states that hold is
-Kramers's (1940); the reading is not searched. The rule that K moves by one a block is put in.
+the rings of fluid are, if either, is not known. A search for their timings (`plans/baf-plan.md`) found none long
+enough to sort, and none of its three predictions could be told. The words found lean against a clock: in one heated
+ring the count "switched at irregular intervals between two possible wave numbers" (Früh and Read 1997, the abstract),
+and in another the breakdown was "apparently non-periodic" (von Larcher and Egbers 2005). But a word is not a spread,
+since a ring with no whole count between its ends is uneven too where few act together, and a flow can be irregular of
+itself with nothing shaking it. That steps larger than the gap make a thing hunt back and forth is known of controls,
+and going by chance between two states that hold is Kramers's (1940); the reading is not searched. The rule that K
+moves by one a block is put in.
 
 *If a thing is written in levels* (R1809). If a thing is written in levels, each level's kept values composed into the
 next, three things follow for a cycle, and none needs a comparer outside it. First, a cycle tells whether its last write
@@ -4643,6 +4648,9 @@ order, the map from the records and the checklist of what must survive are in `p
   *Physical Review Letters* 49, 1891. (The abstract only.)
 - Kramers, H. A. (1940). Brownian motion in a field of force and the diffusion model of chemical reactions. *Physica*
   7, 284–304. (From memory, not opened.)
+- Früh, W.-G. and Read, P. L. (1997). Wave interactions and the transition to chaos of baroclinic waves in a thermally
+  driven rotating annulus. *Philosophical Transactions of the Royal Society A* 355(1722), 101–153. (The abstract read,
+  in a catalogue; the paper not opened.)
 - Kronecker, L. (1853). Über die algebraisch auflösbaren Gleichungen. *Monatsberichte der Königlich Preussischen
   Akademie der Wissenschaften zu Berlin*, 365–374. (Not opened; as Weber 1886 reports it, the powers of 2 left
   unproved.)

@@ -805,3 +805,7 @@ counted in the thumb, from where the orientation gives (R1757), where it said th
 "Is the thing read put on the nexus?" said "corner". The Closing's "Searched for" and §16's "The π-free core, exact" say
 how deep the searches went. `runs/two/two_thumbs.py` has a saved output; R1233 has its entry in SPN; Sheppard's
 correction is 1898. No claim changed.*
+
+*24 December 2026: BAF (Tom: "yes, look for the published timings"). §4, "Point and band are one thing": no published
+timing of a ring of fluid was found long enough to say whether it goes back and forth evenly or by chance. Früh and
+Read 1997 added. C4.23 and the state page with it; no ruling changed.*
