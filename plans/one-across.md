@@ -118,3 +118,5 @@ ratios and the turns; what lies across is then a read.
 
 **Still not shown.** R1829's own argument, that the steps reach every place, has been read by no mathematician. This
 use of the theorems was not found, in seven web searches that were for the theorems and not for the use.
+
+The band is worked out since: `plans/twisted-band.md`.

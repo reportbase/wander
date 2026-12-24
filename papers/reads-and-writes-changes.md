@@ -1007,3 +1007,8 @@ put in are still five. No new number (R1698).*
 for long spells" becomes "fall back to coarse ones for long spells, with the stream off-centre in them", since run 4
 found the spells carry 0.50 to 0.71 of the gain over depth and the stream sitting off-centre in those slots the rest.
 C4.27 already named both and is unchanged. No new number (R1698).*
+
+*24 December 2026: "The read on the twisted band" added to §2 (Tom: "yes, work out the read on the twisted band").
+"One premise in place of two" now says that its three kinds of stage take nearness, and that the band is a fourth
+without it. The table's row on more than one place across follows. C2.26 added, C2.19 changed. The state page is
+unchanged: no premise, limit or item for Tom moved. No new number (R1698).*
