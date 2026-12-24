@@ -13348,6 +13348,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **The references not opened, checked** (24 Dec 2026; Tom: "yes, open and check the 33 references"; no ruling). The 39
+  that *Reads and Writes* marked as not opened and 7 from memory (`plans/references-check.md`): nineteen opened at the
+  passage used, one in part, eight by abstract, eleven through later papers. Put right: the titles of Cacoullos 2014 and
+  Hermite 1848; Barbour 2003, not Barbour and Bertotti 1982, for the space of ratios alone; Dickson 1923's three systems
+  where there are seven; Hamilton 1843 the product only. No claim of the series changed; no new number.
 - **The physics paper's small items put right** (24 Dec 2026; Tom: "yes, work through the physics paper corrections"; no
   ruling). The 77 items of `plans/physics-paper-check.md`, each checked against its run, plan or *Reads and Writes*
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings

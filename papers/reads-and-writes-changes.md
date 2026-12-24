@@ -748,3 +748,9 @@ opens with the ruling and is tagged. Claim C4.21 and the state page with it.*
 *24 December 2026: R1812 tried on superconducting rings (SCR; Tom: "yes, test it on superconducting rings"). §4,
 "Point and band are one thing", gains a passage: held in large thin rings, and small ones close another way. Claim
 C4.22, the state page, five references. One of four predictions killed.*
+
+*24 December 2026: the references not opened, opened where they could be (Tom: "yes, open and check the 33 references";
+`plans/references-check.md`). Put right: Cacoullos 2014 had the wrong title; the space of ratios alone is Barbour 2003
+and not Barbour and Bertotti 1982 (§6); Hermite 1848 is "Note de M. Hermite"; Dickson 1923 counts three systems of whole
+octets where there are seven; Hamilton 1843 gives the quadruples' product and turns no direction; the Farey gaps' law is
+Hall's, 1970. Each entry now says what was read of it. One reference added. No claim of the series changed.*

@@ -21,7 +21,7 @@ Each ruling Tom approves ("Add and record", "yes") goes into every one of these 
 request is merged without asking (CLAUDE.md):
 
 1. **The paper**: the passage, tagged (R1234), in the section the map shows for its topic; new references in the
-   main list, alphabetical, marked "(Not opened.)" unless opened.
+   main list, alphabetical, marked "(Not opened.)" or "(Abstract only.)" unless opened.
 2. **`CLAUDE.md`**: one line at the top of its group of standing rules, with Tom's words, what was checked, what to
    say and never say, and the rulings it refines.
 3. **SPN**: the ruling's entry after the last one, and a "R1234 recorded" bullet after the last such bullet.

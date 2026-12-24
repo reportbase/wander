@@ -80,7 +80,10 @@ where the wall stands and the sorting of what gets round it.
 
 ## For a deeper search
 
-- Open Comon 1994, Locatello et al. 2019 and Cacoullos 2014; check the t statement against Cacoullos.
+- Open Comon 1994, Locatello et al. 2019 and Cacoullos 2014; check the t statement against Cacoullos. (Done in part, 24
+  December 2026, `plans/references-check.md`: Locatello et al. opened, its Theorem 1 as cited. Of Cacoullos 2014 the
+  abstract only, which has the Cauchy and the t with n − 1 both; its title was wrong in the paper. Comon not opened, its
+  Theorem 11 as later papers give it.)
 - Search the philosophy of mind's combination problem and the unity of the observer (how many parts make one
   experience), and the physics of subsystems and observables (what one two-outcome measurement says of the dimension
   of the space it is made in).

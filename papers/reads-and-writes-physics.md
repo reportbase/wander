@@ -221,7 +221,7 @@ traverse: a station is oriented by a backsight to the previous station and the t
 and the angular closure condition (the turns summing to a whole number of rounds) is checked against a count the
 surveyor keeps, never read off any one station. In the field it closes only if every station is read right; plotted,
 as positions in one frame, it closes exactly. (The pivot's read is then a moving frame's step, and the rounds are
-Hopf's turning number, R1409; from memory, unchecked.) A shape rolling without slipping is the chain made physical
+Hopf's turning number, R1409; Hopf 1935, *Compositio Mathematica* 2, 50–62.) A shape rolling without slipping is the chain made physical
 (R1410–R1412) [exact: RLL stage 1]: it pivots only on its convex hull's corners, in order, so in a roll the ground
 picks the next pivot, and the distance rolled is the sum of the hull's link lengths, the write (classical rolling
 contact; measured rolling untested, no data found). A room swept from where one stands is the other case (R1413): one
