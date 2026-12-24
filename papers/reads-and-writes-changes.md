@@ -978,3 +978,9 @@ members a place also says which side of home each stands on; a, b and c never ne
 page's first thing says so, with a line in what follows and a row in the table; §1 "No size" and "More than two"; §2
 "Which side each stands on" is new, with a sentence in "What a negative ratio is" and in "One place across"; §5 and §10 a
 sentence each. C2.24 added, C1.8 reworded. The five things put in are unchanged. No new number (R1698).*
+
+*24 December 2026: R1708 extended (Tom, of the sentence offered in the chain's sixth update, "Add and record"). §4
+"Parallax compares pointers" adds that against a moving stream the record of the pivot's moves places the stream nearer
+than a slot on the stage's fixed grid, though it is that grid's address only about four times in five: on the model more
+than its depth gives, on the wind about what it gives (RTM runs 3 and 4). C4.27 added. The state page is unchanged: no
+premise, limit or item for Tom moved; that the record is the write stays not ruled. No new number (R1698).*

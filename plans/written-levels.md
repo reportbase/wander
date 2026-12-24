@@ -327,6 +327,8 @@ times, more than its depth gives, since the fixed slots, left in bursts, fall ba
 the wind at Jena by about what its depth gives (`runs/rtm/rtm3.py`, `rtm4.py`)." It would be recorded under R1708. That
 is Tom's to rule; until then the paper stands as ruled.
 
+**Added** (24 Dec 2026, Tom: "Add and record"): the sentence is in §4, recorded under R1708, with C4.27.
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous

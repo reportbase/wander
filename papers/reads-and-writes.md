@@ -1139,7 +1139,11 @@ read is no synthesis, though at K slots it leaves the same write as the first ki
 places on the rings and the link. The pointers are compared, this one with that one, and none is followed: nothing is
 asked of the thing but that it is the same thing in both rings, so the place comes out the same whatever the thing is.
 With the pivot moved by halving, each move leaves a bit and the record of the bits, read back, is the place. The value
-is the record the moves leave; it is not fetched from the thing (R1708).
+is the record the moves leave; it is not fetched from the thing (R1708). Against a moving stream the record of the
+pivot's moves places the stream nearer than a slot kept on the stage's fixed grid, though it is that grid's address only
+about four times in five: on the series' model by 1.5 to 4.4 times, more than its depth gives, since the fixed slots,
+left in bursts, fall back to coarse ones for long spells; on the wind at Jena by about what its depth gives
+(`runs/rtm/rtm3.py`, `rtm4.py`).
 
 **Strengths are told against each other.** Pointers compared give places and nothing of how strong a thing is: the
 places are the same whatever the strengths. A strength is told against another. Two things on a link, the pivot between
