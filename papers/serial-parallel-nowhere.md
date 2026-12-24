@@ -10668,6 +10668,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (`plans/own-k.md`): two find a count, one of them within a band; one is told only how fine it may be; two do not
   find one. In the series' own models K is found (SCM, OWJ), which is no evidence about the world. The equal count
   of holds and misses is not supported by the thumb's 1. Refines R1801, R1804, R1803, R1809. No new number (R1698).
+  Extended the same day (Tom, of the sentence offered after the moving byte, "yes"): built bit by bit against a moving
+  stream the K the cycle holds goes as OWJ's, K = (6σ²)^(−1/4) by first passage (MBY); on the Jena wind's direction it
+  is set by the stream's own times to leave a slot, written over its spells (MBM runs 1 and 3), the cycle's K on the
+  wind, not the wind's. §4, C4.25. No new number (R1698).
 - **R1809** (24 Dec 2026; Tom: "what if every relation space needs a reader that writes it.  every read is throttled to
   a k so that j is not distorted more than allowed by the aggregation.", offered 23 Dec and held; of the split offered
   after the chain was brought up to date, "split it"; of the wording offered, "Add and record"). Ruled as a conditional.
@@ -13418,6 +13422,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **R1810 extended: the moving byte** (24 Dec 2026; Tom, of the sentence offered in the chain's fourth update, "yes"):
+  §4 "Whether K is too small is physics' to say" adds that a cycle building bits against a moving stream holds K as
+  OWJ's did, and on the Jena wind the depth the wind's own times to leave a slot give, written over its spells, the
+  cycle's K and not the wind's; C4.25 added; no new number.
 - **R1809's chain brought up to date a fourth time** (24 Dec 2026; Tom: "update the chain"; in
   `plans/written-levels.md`): what moved from the moving byte (MBY, MBM runs 1 to 3): on a moving stream the write is an
   address and the count tells exactly when it is lost (step 2); a byte's bits are nested reads (R1795), not written
