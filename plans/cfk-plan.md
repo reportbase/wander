@@ -487,3 +487,72 @@ taking the J of the level above as its criterion; level by level (A) is determin
 whole's own is; that it determines the nest says nothing of whether a thing does it. The line is classical arithmetic of
 two integrators on one error.
 
+
+### Run 7: predictions (24 Dec 2026, Tom: "plan the third level"; written and committed before the run)
+
+**The question.** Run 6's closure C, each level taking the J of the level above as its criterion, was determined over
+two written levels, the whole's K the fifth root of the parts'. Run 7 adds a level: parts kept at K₁ (put in); level 2
+of four parts at K₂, its criterion J(K₃); level 3 of four level-2 units at K₃, its criterion J(K₄); the whole of four
+level-3 units at K₄, its criterion its own J(K₄). Each level's K moves by its own count. Three counts, three Ks: the
+count rule says determined, and nothing numeric is chosen.
+
+**The laws, compounded.** Each level misses K·E|e|, e its composed error: level 2's e the four parts' (E|e| = 0.4668/K₁);
+level 3's the four level-2 lumps and their parts (spread s₃² = 4/(12K₂²) + 4·s₂²); the whole's the four level-3 lumps
+and theirs (s₄² = 4/(12K₃²) + 4·s₃²), E|e| = √(2/π)·s above the bottom. Setting each miss to its criterion gives three
+equations in K₂, K₃, K₄. With J ≈ π²/(12K²): the whole's gives K₃ ∝ K₄³, level 3's K₃³/K₁ ∝ K₄⁻², so **K₄¹¹ ∝ K₁**: over
+three levels the whole's K grows as the eleventh root of the parts', against the fifth over two. Solved exactly:
+
+| K₁ | K₂ | K₃ | K₄ | J(K₃), level 2's criterion | J(K₄), level 3's |
+| --- | --- | --- | --- | --- | --- |
+| 2¹⁶ | 178.3 | 25.44 | 3.490 | 1.27 × 10⁻³ | 0.0657 |
+| 2²⁰ | 633.4 | 54.01 | 4.540 | 2.82 × 10⁻⁴ | 0.0393 |
+| 2²⁴ | 2,238 | 114.9 | 5.869 | 6.23 × 10⁻⁵ | 0.0237 |
+
+The slope of log K₄ against log K₁ from 2¹⁶ to 2²⁴ is 0.0937 (exactly 1/11 = 0.0909 only as J's leading term).
+
+**Settling, worked this time.** The J flowing down makes the lower criteria small, and a cycle climbs by its criterion
+times a quarter bit a hold: level 2 at 2²⁴ climbs at about 1.6 × 10⁻⁵ bits an act. So the lower levels start high,
+the same for every condition (K₂ = 1,024, K₃ = 64), and come down by misses, fast, except level 2 at 2²⁴, which climbs
+1.1 bits, about 72,000 acts; 600,000 acts, the last 300,000 settled. A level started far below its K at 2²⁴ would take
+millions of acts: a deep nest under the J flowing down settles slowly from below, a cost of the closure.
+
+**Measured.** Run 6's script with a third level: m = 4 at every level, no jitter; K₁ = 2¹⁶, 2²⁰, 2²⁴; the whole started
+at K₄ = 2 and at 64; five seeds; caps on every K raised to 2⁴⁰.
+
+**Predictions.** Thresholds from the laws: run 6 met C's K₃ within 3% and K₂ within 4%; the whole's K here is an
+eleventh root, K₃ goes as its cube and K₂ as K₁ over K₃², so a few per cent in a constant becomes about 1% in K₄, 3% in
+K₃, 6% in K₂; and K₄ near 3.5 sits between two whole Ks. So 10% for K₄ and K₃, 15% for K₂; the slope within 0.02 (three
+points 8 bits apart, each to about 3%); each level's misses within 15% of its criterion, as runs 3 to 6.
+- **T1 (the laws compound).** Settled K₄, K₃, K₂ within 10%, 10%, 15% of the table, every condition and start.
+- **T2 (determined).** The whole's two starts overlap in range of settled K₄, every condition.
+- **T3 (the eleventh root).** The slope of log K₄ against log K₁ (means of the ten runs at each K₁) within 0.02 of 0.0937.
+- **T4 (each level holds at its criterion).** The whole misses within 15% of its own J; level 3 within 15% of J(K₄);
+  level 2 within 15% of J(K₃), every run (each against the mean of its criterion over the settled acts).
+
+**Kills.** T1: the J flowing down does not compound by the laws over three levels. T2: three counts do not fix three
+Ks. T3: the whole's K does not go as the eleventh root. T4: a level is not held at the J of the level above.
+
+**What it cannot show.** The series' own model; each level taking the J of the level above is a premise with no number
+in it, and being determined says nothing of whether a thing does it; K₁ and the counts put in. That the whole of a
+nest of three written levels is so coarse (about 6 from parts at 2²⁴) is a result about this closure, not about things.
+
+### Run 7 (24 Dec 2026)
+
+`python3 -I runs/cfk/cfk7.py | diff - runs/cfk/run7.txt` (2 min). **All four held.**
+
+- **T1 held.** The whole's K 3.543 to 3.564 against 3.490, 4.586 to 4.628 against 4.540, 5.910 to 5.975 against 5.869
+  (0.7% to 2.1% high); level 3's 1.6% to 2.8% high; level 2's 0.7% to 2.2% high.
+- **T2 held.** The whole's two starts, K₄ = 2 and 64, overlap at every K₁.
+- **T3 held.** The slope of log K₄ against log K₁, 0.0926 against 0.0937; the eleventh root, against two levels' fifth.
+- **T4 held.** Level 2 missed 0.999 to 1.008 times J(K₃), level 3 1.003 to 1.011 times J(K₄), the whole 1.005 to 1.019
+  times its own J.
+
+**What it shows.** With each level taking the J of the level above as its criterion, a nest of three written levels is
+determined with nothing numeric chosen and no start in its answer, and the laws compound: every level's K within 3% of
+the three equations, the whole's K the eleventh root of the parts' as the two-level nest's was the fifth. Every level
+holds at the J of the level above. The closure makes the whole coarse, about 6 from parts at 2²⁴, and the lower levels
+slow to settle from below, their criteria small.
+
+**What it is not.** The series' own model; the closure a premise with no number in it; K₁ and the counts put in; the
+starts of the lower levels set high to settle in the run, as worked.
+

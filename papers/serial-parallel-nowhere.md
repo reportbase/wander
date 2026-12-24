@@ -13356,6 +13356,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **CFK run 7, the J flowing down over a third level: all four held** (24 Dec 2026; Tom: "plan the third level";
+  predictions committed first, fd2b440): parts at K₁, each written level's criterion the J of the level above, the
+  whole's its own; determined from either start; every level's K within 3% of the laws compounded (K₄ 3.55, 4.61, 5.94
+  against 3.49, 4.54, 5.87 at K₁ = 2¹⁶, 2²⁰, 2²⁴); the whole's K the eleventh root of the parts' (slope 0.0926 against
+  0.0937); each level held at its criterion (0.999 to 1.019); settling from below slow, worked first; noted in
+  `plans/written-levels.md`; held, not ruled.
 - **CFK run 6, what picks the point: four held, W1 killed** (24 Dec 2026; Tom: "plan what picks the point"; predictions
   committed first, d59523f): closed as handed, the nest keeps log₂ q₂ + 0.4 log₂ K₃ act by act, set by the start and the
   step ratio, and rests where that line meets the ridge (8, 16, 24, 32 met within 4%; the same start with the step
