@@ -143,7 +143,7 @@ are how both hemispheres at once, completeness and a view from no standpoint are
 whether the universe itself is continuous or discrete depends on the way the whole is held: the page at the limit holds
 a continuum, a read–write cycle holds discrete writes and discrete reads on a continuous map, and no read can tell the
 two apart (R1334; essay 26 §7). And the two interlock: what is read is a relation space, which is continuous, and what
-the read leaves is discrete, a bit; the bit names two ends, and two ends are the next relation space (R1645), so they
+the read leaves is discrete, which of its K places was kept, a bit at K = 2; the bit names two ends, and two ends are the next relation space (R1645), so they
 change places at every step of the cycle (R1587). A sweep is synthesized into larger shapes in various ways (facings
 joined, new pivots, silhouettes, a count of steps), each adding one thing the sweep lacks; a read takes none of them
 (R1346; essay 35 §8). The read–write cycle is among them, perhaps the form of most: it adds keeping, and closes a shape
@@ -728,8 +728,8 @@ someone keeps the steps and lays them end to end.
 
 **The sweep and the bit** (R1643, 13 December 2026; Tom: "what I'm driving at is the idea that sweep is one synchronous and complete, its its not iterated or indexed, like the arctangent implies.    That the sweep is the bit of observation and can't be sub-divided."). The read's smallest unit is the sweep: one map, home to the horizon, given whole, and not to be cut, since any piece of it loses an end and with it the corner. The write's smallest unit is the bit, one mark, what a write leaves for the next read to meet. That is the cycle at its smallest: a whole, read in one act, and a mark, left between acts. The sweep does not turn into the bit. A write does not shrink the sweep or choose one of its ends; it closes the cycle, and the next thumb gives a whole sweep again. Only where a play names the two ends, as a spin names its two poles, does a measurement record one end, and there the sweep is met as a bit; that is the play's physics, not the stage's. And the bit is a count, not itself a write: the write is the change, with its size, and the bit the fewest marks that can record it.
 
-**One cycle in bits** (R1644, BIT run 1). Put a number on it. A read leaves one bit, near or far, the corner (R1660); a
-write, which of K slots, log₂ K bits, is a synthesis of log₂ K reads (R1664). On LIGO's strain ratios (two detectors,
+**One cycle in bits** (R1644, BIT run 1). Put a number on it. One read of K slots leaves which slot was kept, log₂ K bits: at
+K = 2 one bit, near or far of the corner. The same slot can be had by log₂ K reads at K = 2, a bit each (R1821, R1664). On LIGO's strain ratios (two detectors,
 two buckets, so a ratio and no direction; R1692) and on KiDS's galaxy shapes, which are directions, slots that each
 hold 1/K of the turn, fixed from K alone, carry log₂ K to within a few ten-thousandths of a bit, the count resting on
 the slots' equality and on no total; slots even on the chord keep all but 0.03 bits. That is one cycle stated so it can
@@ -744,8 +744,8 @@ bit afterwards; it is what makes 0 and 1 the two ends of one thing rather than t
 is the space, not how it is weighted: the even weight, with its corner, comes from the turn being even, which is a
 premise, not from the bit. Two outcomes give the interval of chances but no prior on it. So the cycle turns without
 anything carrying it over. A write leaves a bit, and by moving the pivot it sets where the next sweep's 0 and 1 are;
-the bit implies its sweep, and that sweep is the next read; the read, one act, whole on its continuous map, leaves a
-bit in turn. The discrete implies the continuous, and the read of the continuous leaves the discrete. Physics knows the
+the bit implies its sweep, and that sweep is the next read; the read, one act, whole on its continuous map, leaves at
+K = 2 a bit in turn. The discrete implies the continuous, and the read of the continuous leaves the discrete. Physics knows the
 shape: two distinguishable states imply every superposition between them, and probability's two outcomes imply the
 interval of chances; a clocked latch holds a bit between ticks. What is the series' own is the reading: the space a bit
 implies is the sweep, and that is how a write becomes the next read.
