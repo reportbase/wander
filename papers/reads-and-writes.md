@@ -110,16 +110,16 @@ this paper calls a relation space. How large the swing is does not enter, where 
 height, as it nearly does in a small one (§2).
 
 **In the paper's words.** The first page says what is put in and what follows. Here are the words it leaves out. a and b
-are the two parts of the one relation a read has, home and what lies across. How many parties there are is kept in the
-record and is not in a read; entered there, each is a *facing* (§2; R1764, R1817). a and b are *anchored*, neither to be
-had without the other; *different*, not two lots of the same stuff (R1689); and *composed by the turn* (§2). Only one
-relation space has been identified, and whatever two things are so related are a and b themselves in other stuff: a
-swing's height and rate, a direction's two components, a spin's two amplitudes (R1692, R1693). That one of a counts as
-one of b is the read's unit, the **thumb** (R1761). The law a read lays on a relation space, always the same, is the
-**stage**, and no data settle it (R1695). Whatever shows up there is the **paint**: where the swing is found, and how
-often, is the swing's affair (§2). A **write** is what the reads do not hold, kept in the world whether or not anyone
-knows it. A thing is a write; a stone is one, and no thing reads (§4; R1746). What does the keeping in general is not
-known, and what rests on it is provisional (R1713).
+are the two parts of the one relation a read has, home and what lies across. a and b are its *members*. How many members
+there are is told by kept reads and is not in a read; as those reads count it, a member is a *facing* (§2; R1764,
+R1817). a and b are *anchored*, neither to be had without the other; *different*, not two lots of the same stuff
+(R1689); and *composed by the turn* (§2). Only one relation space has been identified, and whatever two things are so
+related are a and b themselves in other stuff: a swing's height and rate, a direction's two components, a spin's two
+amplitudes (R1692, R1693). That one of a counts as one of b is the read's unit, the **thumb** (R1761). The law a read
+lays on a relation space, always the same, is the **stage**, and no data settle it (R1695). Whatever shows up there is
+the **paint**: where the swing is found, and how often, is the swing's affair (§2). A **write** is what the reads do not
+hold, kept in the world whether or not anyone knows it. A thing is a write; a stone is one, and no thing reads (§4;
+R1746). What does the keeping in general is not known, and what rests on it is provisional (R1713).
 
 **Two vantages** (§6). The **single vantage** (the SHV, single hemispherical vantage) faces one hemisphere, gives a
 and b no size, and reads how they stand. The **dual vantage** (the DHV, dual hemispherical vantage) holds both
@@ -205,7 +205,7 @@ exchange fixes (classically, an involution of the projective line with a fixed p
 relation space as a diameter meets a = b again on its way back past all b, and its round counts the relation space
 twice.
 
-*No size.* Nothing in a relation space is a length, a volume or an amount. How much there is of either party never
+*No size.* Nothing in a relation space is a length, a volume or an amount. How much there is of either member never
 enters; only how a stands to b. A relation is never negative, and its two parts are its only coordinates (R240).
 
 *Laid straight.* Drawn as its own frame, the chord a + b = 1 with b's share standing that far from all a, the relation
@@ -218,14 +218,14 @@ one end of the chord, and which end that is comes with the orientation (R1744, R
 
 **What it is not.** Three pictures have been tried and each fails in a way that teaches.
 
-- *Lengths.* A and B, a breadth for each party, are amounts placed on the relation space by a writer. Taken for it,
-  they bring in scale, a second size and an error B*/A, B* being b's true size, that only a bridge, an amount known
-  from outside, removes (§6). The relation is the same whatever lengths are placed on it (R1673).
+- *Lengths.* A and B, a breadth for each member, are amounts placed on the relation space by a writer. Taken for it,
+  they bring in scale, a second size and an error B*/A, B* being b's true size, that only a bridge, an amount known from
+  outside, removes (§6). The relation is the same whatever lengths are placed on it (R1673).
 - *Containers.* A bucket, a tank, an account: each holds its own amount and changes without the other noticing. Two
   containers are two things, and "filling one empties the other" has to be imposed by fixing a total. A container is a
   fair picture of a thing with an amount, a write (§4), and never of a relation (R1681).
 - *Facings.* A relation space is every way relation a and relation b stand relative to each other, and it is not put
-  together out of facings. A facing is bookkeeping: a member, a or b, as the record counts it, full or empty (R1817,
+  together out of facings. A facing is bookkeeping: a member, a or b, as kept reads count it, full or empty (R1817,
   R1733). Counted alone it measures a quarter turn, π/2, the dual vantage's name for it (R1637, R1679; §6). The
   direction faced is another thing, the **orientation**, and it is the orientation that gives home (R1624, R1744).
 
@@ -285,22 +285,22 @@ and laid together, have a median of 3.57, 2.00 or 1.12 as the first is a tenth, 
 how the two stand to each other is a third fact, in neither. The pieces are classical (`runs/read-alone/two.py`; essay
 62).
 
-**More than two.** Three points give a relation space of three: relation a, relation b and relation c, and every way
-the three can stand, given at once (R1721). In its own frame it is the triangle,
+**More than two.** Three points give a relation space of three: relation a, relation b and relation c, its three
+**members** (R1823), and every way the three can stand, given at once (R1721). In its own frame it is the triangle,
 
   a + b + c = 1,
 
-as two are the chord. A place with more of a is a place with less of b and c together; nothing is added or taken away.
-A place in it takes two ratios to say: of the three pairs' ratios one is the product of the other two, (b/a)(c/b) =
-c/a. Each two of the three are a pair with its own nexus, the lines a = b, b = c and a = c, which meet at a = b = c.
-The even measure is the two-dimensional Cauchy, on the triangle db dc/(a² + b² + c²)^(3/2): each pair's nexus halves
-it, and the near field, where a is the greatest, is a third (R220, R221). One against the other two is not a pair of
-that kind: no place is both its nexus and its median (a greater than b + c holds 0.21635 of the weight). The
-composition of ratios (§2) and the handover, the step that lays the half a write keeps over the whole again (§5),
-leave the stage, the read's weight (§2), as it was only when there are two members, so the cycle is still a pair's
-(§5). With n other parties the same, once per party, the near field 1/(n + 1) (R225). Drawn as directions they are the
-same three (§10). How many members a relation space has, and so its freedoms, its weight and its total, belongs to the
-shape held whole (§2; R1732, R1769).
+as two are the chord. A place with more of a is a place with less of b and c together; nothing is added or taken away. A
+place in it takes two ratios to say: of the three pairs' ratios one is the product of the other two, (b/a)(c/b) = c/a.
+Each two of the three are a pair with its own nexus, the lines a = b, b = c and a = c, which meet at a = b = c. The even
+measure is the two-dimensional Cauchy, on the triangle db dc/(a² + b² + c²)^(3/2): each pair's nexus halves it, and the
+near field, where a is the greatest, is a third (R220, R221). One against the other two is not a pair of that kind: no
+place is both its nexus and its median (a greater than b + c holds 0.21635 of the weight). The composition of ratios
+(§2) and the handover, the step that lays the half a write keeps over the whole again (§5), leave the stage, the read's
+weight (§2), as it was only when there are two members, so the cycle is still a pair's (§5). With n other members the
+same, once per member, the near field 1/(n + 1) (R225). Drawn as directions they are the same three (§10). How many
+members a relation space has, and so its freedoms, its weight and its total, belongs to the shape held whole (§2; R1732,
+R1769).
 
 ## 2. The weight on a relation space
 
@@ -314,38 +314,38 @@ are (R1764). It has nothing else (R1817). Read from home toward any one place ac
 middle at 1, whether there are two facings or twenty (checked in `runs/closing-thumb/check.py`; for any pair in MEM,
 below). So no one read can tell how many there are, and what is said of a and b here is said of every read. Which member
 is home comes with the orientation, which is §5's (R1744, R1770, R1771), and never from relation space, which prefers
-none. Many reads, from different homes and kept, may tell the number, and that is their record's to say and not a
-read's.
+none. Many reads, from different homes, may tell the number when they are kept together. Those are **kept reads**, and
+the number is theirs to say and not a read's (R1823).
 
-So a facing is bookkeeping: how many there are, how they are packaged and what they total are kept in the record, never
-in a read (R1817, R1807). It is the record's and not one write's, since a write keeps one slot and says nothing of a
-count. The total follows from the count, and where π is in it, it is declared (R1639). Any assembly of facings, however
-many and however packaged, is one relation to a read: from a member or a package as home, toward any place across, its K
-slots are even and its J is the same at every K, for two facings or twenty (`runs/facings-write/check.py`). The parts
-and their count are not hard to see in a read; they are not in it. A record tells the count: m reads have min(m + 1, n)
-free directions, so n facings are told by the first read the record already fixes, after at least n reads, and only as
+So a facing is bookkeeping: how many there are, how they are packaged and what they total belong to kept reads, never to
+a read (R1817, R1807). Nor is it one write's, since a write keeps one slot and says nothing of a count. The total
+follows from the count, and where π is in it, it is declared (R1639). Any assembly of facings, however many and however
+packaged, is one relation to a read: from a member or a package as home, toward any place across, its K slots are even
+and its J is the same at every K, for two facings or twenty (`runs/facings-write/check.py`). The parts and their count
+are not hard to see in a read; they are not in it. Kept reads tell the count: m of them have min(m + 1, n) free
+directions, so n facings are told by the first read that those already kept fix, after at least n reads, and only as
 finely as the reads' J allows, the gap that marks n closing as K falls and as n grows, so that K must grow as √n to tell
-it (§4, "J and the count of facings"; R1808). How they are packaged no record tells, since packaging changes only which
-directions are named, and that is the record's key (§11, "What no record tells"). In a classical word, one read is
-Student's t with one degree of freedom, the Cauchy, whatever the number of facings, and home against every place across,
-totalled and taken √(n − 1) times, is the t with n − 1: the count is the total's degrees of freedom and no read's. A
-paint carries a trace of it only where its parts are not Gaussian, and the trace fades as parts are added; a Gaussian
-paint with its members unequal moves only the thumb. The arithmetic is classical (a ratio of two components under
-spherical symmetry is the Cauchy in any dimension, and one component against all the rest the t with n − 1; Cacoullos
-2014), and so is the wall, met from outside as an indeterminacy of methods that try to get the parts back from a mix:
-factor analysis's rotation, ICA's Gaussian sources (Comon 1994), and the theorem that disentangling needs assumptions
-put in (Locatello et al. 2019). Placing the wall in the read itself, with the count sorted to the record and the parts
-to the paint, was not found on a thin search of its own (`plans/facings-search.md`): new as a framing on that search
-(R1806). It gives no number (R1698).
+it (§4, "J and the count of facings"; R1808). How they are packaged no kept reads tell, since packaging changes only
+which directions are named, and that is in the key kept with them (§11, "What no record tells"). In a classical word,
+one read is Student's t with one degree of freedom, the Cauchy, whatever the number of facings, and home against every
+place across, totalled and taken √(n − 1) times, is the t with n − 1: the count is the total's degrees of freedom and no
+read's. A paint carries a trace of it only where its parts are not Gaussian, and the trace fades as parts are added; a
+Gaussian paint with its members unequal moves only the thumb. The arithmetic is classical (a ratio of two components
+under spherical symmetry is the Cauchy in any dimension, and one component against all the rest the t with n − 1;
+Cacoullos 2014), and so is the wall, met from outside as an indeterminacy of methods that try to get the parts back from
+a mix: factor analysis's rotation, ICA's Gaussian sources (Comon 1994), and the theorem that disentangling needs
+assumptions put in (Locatello et al. 2019). Placing the wall in the read itself, with the count sorted to kept reads and
+the parts to the paint, was not found on a thin search of its own (`plans/facings-search.md`): new as a framing on that
+search (R1806). It gives no number (R1698).
 
 **Its thumb is 1.** One of a counts as one of b, because nothing in the relation could say otherwise (R1761, R1817). a
 and b have no size, so there is no unit in which one of a could count as two of b. And neither is preferred (§5, "The
 pair"): name a as b and b as a and the relation space is the same, while a thumb of t has become 1/t, and the one thumb
 that is its own inverse is 1. This rests on neither being preferred, which is partly true by definition, and not on
-facings, which are the record's: a read's unit could not come from there. Amounts are what move the thumb: put loads on
-a and b and it goes to where they are level (§5a). So the thumb at 1 is the stage's, and what moves it is laid on a and
-b, which is the paint; the scale a classical Cauchy has to have fitted is the paint's. What is fixed is a ratio. As a
-length the thumb stays free, and no direction sees it.
+facings, which belong to kept reads: a read's unit could not come from there. Amounts are what move the thumb: put loads
+on a and b and it goes to where they are level (§5a). So the thumb at 1 is the stage's, and what moves it is laid on a
+and b, which is the paint; the scale a classical Cauchy has to have fitted is the paint's. What is fixed is a ratio. As
+a length the thumb stays free, and no direction sees it.
 
 *Closing agrees* (R1760). A quarter turn that takes a to t b, and b to −a/t, comes back to the start in four whatever t
 is, so a pair's closing does not say what its thumb is. Three pairs' closing does say something. Give a and b, b and c,
@@ -547,11 +547,11 @@ equal slots closed into a ring (its K = 8 edges 0.168, 0.365, 0.624, 1, … agai
 …). That a third could stand there is said of the relation space and not of the thing: a swing's height and rate have
 none. The sameness is near what §1 says already, one relation space whatever it is made of (R1692, R1693).
 
-It is also what one would expect if how many there are is only bookkeeping (§2, "One relation"; R1817): an entry in the
-record changes nothing in the pair. That is a reading, and the premise stays put in. And there is a cost to say
+It is also what one would expect if how many there are is only bookkeeping (§2, "One relation"; R1817): a count got from
+kept reads changes nothing in the pair. That is a reading, and the premise stays put in. And there is a cost to say
 plainly. The argument that gives the linear rule needs a third to be possible, though no read ever holds one. So here
-something said of a read leans on what only a record can count, and a pair with no third possible does not get the rule
-this way.
+something said of a read leans on what only kept reads can count, and a pair with no third possible does not get the
+rule this way.
 
 *What a third gives a pair to do.* With three members ratios are added and multiplied by reads crossing, nothing added
 by hand and no crossing outside the relation space (checked on 500 pairs of fractions); the nexus's ratio added to
@@ -681,8 +681,8 @@ relations of two: a to b, c to d, and the one package to the other. Nothing is l
 comes back, and the outer ratio is the same whatever the inner ones are. A package need not point anywhere to be a
 member. It has only to be full or empty relative to the other, which is all a member is. So n members, packaged down to
 pairs, always make n − 1 relations of two, one for the circle and two for the sphere, and every relation space is one
-kind of thing, a relation of two, nested. Which packaging was written no record tells: it names the directions and moves
-nothing, so it is kept in the record's key (R1784, R1807). Relation space makes no choice in this. No member is
+kind of thing, a relation of two, nested. Which packaging was written no kept reads tell: it names the directions and
+moves nothing, so it is in the key kept with them (R1784, R1807). Relation space makes no choice in this. No member is
 preferred, and b and c are still members inside a package, so *the members inside always count*: a against the package
 of b and c has its middle at 1.73, each of the three is the greatest a third of the time, and joined whole they are the
 round sphere however they were packaged. Whole against whole narrows about the nexus as the packages grow, half of all
@@ -732,11 +732,11 @@ every count, nor in the total, which follows from the count.
 
 Three relations a, b and c are three members standing relative to each other, the triangle's π/2 that configuration's
 total. Counted as facings, π/2 each and laid side by side, they are another configuration (R1733), and which count is
-meant is the record's affair (R1817). That the paint is the same under every configuration is partly true by definition,
-the paint being what is pointed at, and bears on data only where data are shown to fall on one side. The pieces are
-classical (loops that must multiply to 1, as exchange rates do; the cube's turns; the spheres' areas and the orthants';
-nested spherical coordinates; the F law; a chart chosen freely and what is described indifferent to it; parametricity,
-Reynolds 1983). The assembly is the series', not searched.
+meant is for the key of the kept reads to say (R1817). That the paint is the same under every configuration is partly
+true by definition, the paint being what is pointed at, and bears on data only where data are shown to fall on one side.
+The pieces are classical (loops that must multiply to 1, as exchange rates do; the cube's turns; the spheres' areas and
+the orthants'; nested spherical coordinates; the F law; a chart chosen freely and what is described indifferent to it;
+parametricity, Reynolds 1983). The assembly is the series', not searched.
 
 ## 3. The read
 
@@ -1072,9 +1072,10 @@ two, gives places; which is more, of two, gives shares of strength; how much, of
 (R1709). The balance is the lever's, classical, and here a picture (§5a; R1654).
 
 **The record.** The world's state is the record of its writes, kept nowhere else (R1607), which is provisional as what
-does the keeping is (R1713). A total is either declared (B = A, with π) or counted (finitely many writes, no
-declaration; a count gives a size); a relation space open to the horizon has neither, so a read is never given a
-total. The counted total is never called the true one.
+does the keeping is (R1713). So a record is what the world keeps. Reads kept together are another thing, kept reads:
+they tell how many facings there are (§2). What no record tells (§11) no kept reads tell either. A total is either
+declared (B = A, with π) or counted (finitely many writes, no declaration; a count gives a size); a relation space open
+to the horizon has neither, so a read is never given a total. The counted total is never called the true one.
 
 **What the mathematics says of a write.** In every record the series has, what is written is the quotient of a
 division and what a read holds is its remainder: n = qK + r, r the place among K and q the times round (§5). That is
@@ -1161,19 +1162,19 @@ has one, is an amount physics inserts, as the parts that set K are (above, R1801
 names no K and no smallest size: what it says, it says at every K and every scale, and where it has content of its own
 it is there.
 
-**J, the read's distortion** (R1804). What a read of K even slots misses of the whole is J = 1 − sinc²(π/2K) (§3,
-"What K slots hold of the whole"): greatest at K = 2, 1 − 8/π² = 0.189, falling as π²/(12K²), each bit taking three
-quarters of what is left, and 0 only in the limit. Its leading term is the variance of a relation lumped into its
-slot: on the stage the turn is even, so the lumping is an error even over one slot of the turn, and its variance is
-(π/K)²/12 (Bennett 1948; Widrow 1956; that the loss falls exponentially in bits, Farias and Brossier 2013). Before the
-limit the discrete and the continuous are nonetheless exactly the same, at the slot edges: each edge is exactly the
-quantile j/K of the map at every K, the nexus first, at K = 2, and only between the edges does J lie. And no read
-notices its own J: it stays below one of the read's slots at every K, 38% of a slot at K = 2 and 4% at K = 21, falling
-as 0.82/K (a share of information set against a share of weight, so a reading). J is noticed only against a finer
-read, one whose slots fall inside the coarser read's; how much finer counts as noticing is a criterion, the
-comparer's, never the read's or the relation space's. J is the same for every assembly of facings, each being one
-relation to a read (§2, "One relation"; R1807), and what an assembly costs is paid in the record, which tells the
-count of facings only as finely as J allows. From here to the end of the section there is no new number (R1698).
+**J, the read's distortion** (R1804). What a read of K even slots misses of the whole is J = 1 − sinc²(π/2K) (§3, "What
+K slots hold of the whole"): greatest at K = 2, 1 − 8/π² = 0.189, falling as π²/(12K²), each bit taking three quarters
+of what is left, and 0 only in the limit. Its leading term is the variance of a relation lumped into its slot: on the
+stage the turn is even, so the lumping is an error even over one slot of the turn, and its variance is (π/K)²/12
+(Bennett 1948; Widrow 1956; that the loss falls exponentially in bits, Farias and Brossier 2013). Before the limit the
+discrete and the continuous are nonetheless exactly the same, at the slot edges: each edge is exactly the quantile j/K
+of the map at every K, the nexus first, at K = 2, and only between the edges does J lie. And no read notices its own J:
+it stays below one of the read's slots at every K, 38% of a slot at K = 2 and 4% at K = 21, falling as 0.82/K (a share
+of information set against a share of weight, so a reading). J is noticed only against a finer read, one whose slots
+fall inside the coarser read's; how much finer counts as noticing is a criterion, the comparer's, never the read's or
+the relation space's. J is the same for every assembly of facings, each being one relation to a read (§2, "One
+relation"; R1807), and what an assembly costs is paid in kept reads, which tell the count of facings only as finely as J
+allows. From here to the end of the section there is no new number (R1698).
 
 *Two distortions.* A toolbar over an array of N does what the read does, very differently (`two-toolbars.html`). There K
 is the bar's width over a button's, each item stands at its own turn, exact, and what lies past the bar's ends is not
@@ -1199,17 +1200,17 @@ physics' question; reads taken one inside another lose nothing (R1795). That 0.1
 as anything. The pieces are classical (Schrödinger 1944; Bennett 1948; Widrow 1956; Gray and Neuhoff 1998); the
 assembly is new, not found in repeated searches (R1806); the reading is the series'.
 
-*J and the count of facings* (R1808). A record of reads from one home is not an aggregate in this sense. A further
-read is a mix of the recorded reads whose weights' squares sum to 1, so their lumping averages and does not pile up: a
-complete record of the n − 1 reads from one home puts the next read in its own slot all but a fifth of the time with
-its reads 3.4 times finer than the next read, and all but a tenth with them 8.25 times finer, for 2 to 128 facings
-across alike, the factor growing only as about (n − 1)^0.13 (`runs/facings-write/aggregate.py`). What grows with n is
-telling the count (§2, "One relation"; R1807). One facing among n is 1/n of a read, so it shows against the reads' J
-only while n·J stays below a level: to tell a complete record from one a facing short, by the short one missing the
-next read 0.3 more often, K grows as √(n − 1) (exponents 0.52 to 0.54 over three levels), with n·J level at about 0.10
-(0.29 to 0.39 at a difference of 0.2, 0.034 to 0.043 at 0.4). It is the same √n as an aggregate that holds and as
-counting by parts (R1659); the level is the comparer's criterion, the √n is not. The pieces are classical (the
-variance of a mix with unit weights; a 1/n share found against quantization noise); the assembly is not searched.
+*J and the count of facings* (R1808). Kept reads from one home are not an aggregate in this sense. A further read is a
+mix of the kept reads whose weights' squares sum to 1, so their lumping averages and does not pile up: a complete set of
+them, the n − 1 reads from one home, puts the next read in its own slot all but a fifth of the time with its reads 3.4
+times finer than the next read, and all but a tenth with them 8.25 times finer, for 2 to 128 facings across alike, the
+factor growing only as about (n − 1)^0.13 (`runs/facings-write/aggregate.py`). What grows with n is telling the count
+(§2, "One relation"; R1807). One facing among n is 1/n of a read, so it shows against the reads' J only while n·J stays
+below a level: to tell a complete set from one a facing short, by the short one missing the next read 0.3 more often, K
+grows as √(n − 1) (exponents 0.52 to 0.54 over three levels), with n·J level at about 0.10 (0.29 to 0.39 at a difference
+of 0.2, 0.034 to 0.043 at 0.4). It is the same √n as an aggregate that holds and as counting by parts (R1659); the level
+is the comparer's criterion, the √n is not. The pieces are classical (the variance of a mix with unit weights; a 1/n
+share found against quantization noise); the assembly is not searched.
 
 **Whether K is too small is physics' to say** (R1810). Relation space makes no test (Tom: "geometry can't do any tests
 or logic itself.", geometry there being relation space's own and not Part II's). The stage is continuous and the K slots
@@ -1363,7 +1364,7 @@ carries the discrete over to the continuous; the pick implies it. The classical 
 of chances and the convex hull; the reading is the series'.
 
 **One pair, two uses.** The pair {0, 1} is the same in both acts (R1647). Read, its ends bound the relation space
-between any two parties, the density over it, the nexus their equal share; written, the record keeps one end, and the
+between any two members, the density over it, the nexus their equal share; written, the record keeps one end, and the
 old nexus becomes an end of the next read. Bits are read over a continuum and written as a choice, the continuum being
 the relation space's and its map's and the read a ring of K places (R1707); the read is not "a continuous bit", since
 "bit" is the record (R1644). Only under the Cauchy is the next read's structure the same again (CBU).
@@ -1654,35 +1655,34 @@ The word was built before R1738, and any grid of latitude and longitude parts a 
 evidence. The pieces are classical (Archimedes; the igloo grids, Crittenden and Turok 1998; HEALPix, Górski et al.
 2005).
 
-**With three parties the cycle is still a pair's.** A ratio composes with a ratio; a direction of three parties does
-not compose with a direction. What composes there is a turn, a quadruple (a; v), and in slope vectors the law is the
-pair's with one term more, w ⊕ w′ = (w + w′ + w × w′)/(1 − w·w′) (Rodrigues 1840). A turn composed with itself keeps
-its direction v, and the turns about one direction are a relation space of their own, home to a far end, composing as
-pairs: in it two land together and no third, so the bit is a bit in every one. Over home lands every far end, one for
-each direction: a direction is a turn that composed with itself is home, and the which at home is which relation
-space.
+**With three members the cycle is still a pair's.** A ratio composes with a ratio; a direction of three members does not
+compose with a direction. What composes there is a turn, a quadruple (a; v), and in slope vectors the law is the pair's
+with one term more, w ⊕ w′ = (w + w′ + w × w′)/(1 − w·w′) (Rodrigues 1840). A turn composed with itself keeps its
+direction v, and the turns about one direction are a relation space of their own, home to a far end, composing as pairs:
+in it two land together and no third, so the bit is a bit in every one. Over home lands every far end, one for each
+direction: a direction is a turn that composed with itself is home, and the which at home is which relation space.
 
-The weight is not kept. Composing leaves unchanged d³w/(1 + |w|²)², under which a turn's ratio t about its direction
-has weight t²/(1 + t²)², its nexus not its median (0.18169 inside it); the two that land together carry weights as t²
-to 1, and added they give exactly 1/(1 + t²). So one handover takes the three-party weight to the pair's density, its
-which telling 2 − 1/ln 2 = 0.55730 bits, and every later one is a whole bit on an unchanged stage. On directions, with
-a home named, the two carry weights as t to 1, and the even weight closes on the pair's density by a factor of 4 a
-pass (the which 0.79825, 0.99335, 0.99963 bits).
+The weight is not kept. Composing leaves unchanged d³w/(1 + |w|²)², under which a turn's ratio t about its direction has
+weight t²/(1 + t²)², its nexus not its median (0.18169 inside it); the two that land together carry weights as t² to 1,
+and added they give exactly 1/(1 + t²). So one handover takes the three-member weight to the pair's density, its which
+telling 2 − 1/ln 2 = 0.55730 bits, and every later one is a whole bit on an unchanged stage. On directions, with a home
+named, the two carry weights as t to 1, and the even weight closes on the pair's density by a factor of 4 a pass (the
+which 0.79825, 0.99335, 0.99963 bits).
 
-So three parties are held as a direction and a relation space about it; that relation space carries the cycle, and the
+So three members are held as a direction and a relation space about it; that relation space carries the cycle, and the
 direction is not had by a handover (§1, "More than two"; R1564). The edges of three equal slots, which cost a pair a
 square root (§6a), are whole numbers in the relation space about (1, 1, 1), whose norm, the sum of its squares, is 3,
-with that root. The turns of three parties are the directions of four: quadruples compose, so four parties compose with
+with that root. The turns of three members are the directions of four: quadruples compose, so four members compose with
 one another as two do, and still the handover does not keep their weight.
 
-For n parties the two that land together carry weights as t^(n − 2) to 1, and only at two is that 1 to 1. Of two,
-three and four parties, two alone have both a composition and a handover that leaves the stage as it was. Checked in
-whole numbers and by quadrature (`plans/pair-three-parties.md`); each piece is classical (that an evenly drawn turn
-composed with itself falls evenly about its direction: Rains 2003), the reading the series'; the 0.55730 bits
-were searched for and not found stated.
+For n members the two that land together carry weights as t^(n − 2) to 1, and only at two is that 1 to 1. Of two, three
+and four members, two alone have both a composition and a handover that leaves the stage as it was. Checked in whole
+numbers and by quadrature (`plans/pair-three-parties.md`); each piece is classical (that an evenly drawn turn composed
+with itself falls evenly about its direction: Rains 2003), the reading the series'; the 0.55730 bits were searched for
+and not found stated.
 
-What the primes ask of three parties and more is in §6a ("With three parties and more"): the renaming of the parties
-as a turn, where composition stops, and how a prime splits (R1791 to R1794, R1797). With it is the sign of a relation,
+What the primes ask of three members and more is in §6a ("With three members and more"): the renaming of the members as
+a turn, where composition stops, and how a prime splits (R1791 to R1794, R1797). With it is the sign of a relation,
 which no read sees (R1798).
 
 **What the vantage has.** One hemisphere faced has a home and a horizon: the direction faced and the one across it. (In
@@ -1834,7 +1834,7 @@ The lever's law and the exchange are classical, and the reading is the series'.
 B)/(A + B), is a − b on the chord, level at the nexus, and its tilt is the bit of a K = 2 read; the write moves the
 pivot toward level by that bit, as a steelyard is levelled, with no quotient formed. Its one choice is the step rule
 (halve, fixed, a gear), measured in BTL. What tips it need not be gravity: the tilt is the sign of a − b for any two
-parties. *The Balance* is a retired bench, to be re-run before it is cited.
+members. *The Balance* is a retired bench, to be re-run before it is cited.
 
 **A plank on a log.** The step rule need not be chosen (Tom: "without knowing anything about the size of a and b, we
 know their combined Nexus with the help of gravity. with that we drive the thumb"; R1755). Lay a thin plank across a
@@ -2078,7 +2078,7 @@ What a whole number, a fraction and a prime are in the terms of §2, §3 and §5
 uses the join, and a reader can pass over it to Part II. How a ring rolled along a row gives divisibility and the
 primes is §5's ("What the rings write", "The tie"); here the whole numbers come from the composition of ratios. The
 section takes what the composition forces of K, ten classical results said in these terms, the density where size is
-taken at a prime, why the prime ratios are as they are, and what changes with three parties and more.
+taken at a prime, why the prime ratios are as they are, and what changes with three members and more.
 
 **What the composition forces of K.** Which K a read is laid in is not forced (§3), and the primes do not pick it (§4,
 R1796). That a throttle is a whole number is forced, and by the same two premises as the density and the pair (§2). A
@@ -2143,10 +2143,10 @@ edge of q. With the two changed about, relating keeps its value and taking back 
 that is the law (Eisenstein 1845, who has it in sines and remarks that tangents spare a constant; so for the 240 pairs
 of odd primes below 60).
 
-*In three parties a direction and a turn part.* With two parties a pair is both, and the arithmetic above is the
+*In three members a direction and a turn part.* With two members a pair is both, and the arithmetic above is the
 arithmetic of pairs. With three, a direction of whole parts is a triple and a turn a quadruple: every whole number is
 the norm, the sum of the squares, of a turn (Lagrange 1770; Jacobi 1828 for how many), those of the form 4^a(8b + 7) are
-the norm of no direction (Legendre 1798), and turns do not commute. With the renaming of the parties as a turn of norm
+the norm of no direction (Legendre 1798), and turns do not commute. With the renaming of the members as a turn of norm
 1, the half point, turns factor one way and hold the sixth turn (below, R1791).
 
 *Farey neighbours are a unit fraction apart.* Two fractions p/q and p′/q′ differ under relating by (p′q − pq′)/(qq′ +
@@ -2328,19 +2328,19 @@ horizon, (1 + x)²/x, a square exactly when the quarter turn halves into an eigh
 even exactly when 2 is a square (Gauss's lemma; all 9,591 odd primes below 100,000). Classical: the second supplement
 (Gauss 1801, art. 112–116), Gauss's lemma (Gauss 1808), and √2 as the eighth turn and its reverse under the p-fold.
 
-*Why 3 is not counted the way 2 is.* Because the line has no twelfth turn (R1789); three parties hold the sixth turn
-it lacks (below, R1791). Whether 3 is a square at p is two questions, whether p has the quarter turn and whether it
-has the sixth turn, a turning y with y·y − y + 1 = 0; 3 is a square exactly when the two answers are the same, both or
-neither, p = 12k ± 1 (all 9,590 primes from 5 below 100,000: 12k + 1 both, 12k + 11 neither, 12k + 5 and 12k + 7 one
-each). The line answers the first, since the quarter turn is the horizon (above), and not the second: no relation is a
-sixth or a twelfth turn at any norm, every relation with |a|, |b| up to 60 whose 12-fold lands on home or home
-turned round doing so already at the 4-fold, an eighth turn (all 480). At a prime both are there: the ring of p²
-places holds a twelfth turn z, z + 1/z squares to 3, and the p-fold keeps it exactly when p = 12k ± 1 (all 1,227
-primes from 5 below 10,000), the step that for 2 had a form on the line, the nexus turned p times, and for 3 has none.
-So 2 is counted by the line alone and 3 at the prime: the line's eighth turns count −1, 2 and −2 (8k + 1, 8k + 3 for
-−2; all 9,590), and of what 3 needs they share only −1, the horizon. Reciprocity says it the same way: 3 at p is p at
-3, turned round by the horizon at p. 3 has no prime ratio itself (above), and nothing here makes it one. Classical: the
-first supplement and the law for 3 (Gauss 1801), √3 as the twelfth turn and its reverse.
+*Why 3 is not counted the way 2 is.* Because the line has no twelfth turn (R1789); three members hold the sixth turn it
+lacks (below, R1791). Whether 3 is a square at p is two questions, whether p has the quarter turn and whether it has the
+sixth turn, a turning y with y·y − y + 1 = 0; 3 is a square exactly when the two answers are the same, both or neither,
+p = 12k ± 1 (all 9,590 primes from 5 below 100,000: 12k + 1 both, 12k + 11 neither, 12k + 5 and 12k + 7 one each). The
+line answers the first, since the quarter turn is the horizon (above), and not the second: no relation is a sixth or a
+twelfth turn at any norm, every relation with |a|, |b| up to 60 whose 12-fold lands on home or home turned round doing
+so already at the 4-fold, an eighth turn (all 480). At a prime both are there: the ring of p² places holds a twelfth
+turn z, z + 1/z squares to 3, and the p-fold keeps it exactly when p = 12k ± 1 (all 1,227 primes from 5 below 10,000),
+the step that for 2 had a form on the line, the nexus turned p times, and for 3 has none. So 2 is counted by the line
+alone and 3 at the prime: the line's eighth turns count −1, 2 and −2 (8k + 1, 8k + 3 for −2; all 9,590), and of what 3
+needs they share only −1, the horizon. Reciprocity says it the same way: 3 at p is p at 3, turned round by the horizon
+at p. 3 has no prime ratio itself (above), and nothing here makes it one. Classical: the first supplement and the law
+for 3 (Gauss 1801), √3 as the twelfth turn and its reverse.
 
 *Why there are four exact points.* Because only the nexus is its own mirror up to a turn (R1785). An exact point is a
 ratio that relating by itself brings home. Of every ratio b/a in lowest terms with a and |b| up to 60, the horizon
@@ -2383,72 +2383,71 @@ Kronecker–Weber (Kronecker 1853; Weber 1886).
 *Past the quadratic* (R1799). The turns still count every law that commutes. Sum a prime q's turns in k groups rather
 than two, by which k-th powers at q the exponents are (Gauss's periods): the sums solve a polynomial in whole numbers,
 and at p the p-fold keeps each sum exactly when p is a k-th power at q, so the polynomial splits there exactly then
-(cubes at 7 to 43, fourth powers at 5 to 41, fifth powers at 11 to 41, every prime below 20,000 but one or two at
-which a root repeats). Such a law is told by a prime's place on one ring, its remainder, and every law a ring tells is
-one of these, which is Kronecker–Weber: a cubic whose discriminant is a square splits by the remainder at 7, 9, 13 or
-19, and one whose discriminant is not by none of the rings up to 400. A law that does not commute is told by no ring.
-x³ − 2 splits at p exactly when p is a norm a² + 27b² (all 4,784 primes 3k + 1 below 100,000; at 3k + 2 never), and
-7, 13 and 31 stand at one place on the ring of three, only 31 = 2² + 27 a norm. A thumb's norms, p = a² + nb², are
-a ring's law exactly at Euler's idoneal n, 11 the first that is not (n to 100, on the ring of 4n places); that p
-divides some a² + n is a ring's law at every n (R1776), and the thumb's square class does not decide it, 3 and 12 told
-and 27 not (R1787). So what a relation space needs to count the laws that commute is the turns, as for the quadratic
-(above); the rest ask how a prime is a norm, counted, and that is the Langlands program, open classically. That the
-three-party relations do not commute (below, R1792) is another matter and not this one. Classical: the periods (Gauss
-1801), Kronecker–Weber (Kronecker 1853; Weber 1886), the density of each law (Chebotarev 1926), the idoneal numbers
-and x³ − 2 (Euler; Gauss; both in Cox 1989), the program (Langlands 1970); the reading is the series'
-(`runs/prime-share/beyond.py`).
+(cubes at 7 to 43, fourth powers at 5 to 41, fifth powers at 11 to 41, every prime below 20,000 but one or two at which
+a root repeats). Such a law is told by a prime's place on one ring, its remainder, and every law a ring tells is one of
+these, which is Kronecker–Weber: a cubic whose discriminant is a square splits by the remainder at 7, 9, 13 or 19, and
+one whose discriminant is not by none of the rings up to 400. A law that does not commute is told by no ring. x³ − 2
+splits at p exactly when p is a norm a² + 27b² (all 4,784 primes 3k + 1 below 100,000; at 3k + 2 never), and 7, 13 and
+31 stand at one place on the ring of three, only 31 = 2² + 27 a norm. A thumb's norms, p = a² + nb², are a ring's law
+exactly at Euler's idoneal n, 11 the first that is not (n to 100, on the ring of 4n places); that p divides some a² + n
+is a ring's law at every n (R1776), and the thumb's square class does not decide it, 3 and 12 told and 27 not (R1787).
+So what a relation space needs to count the laws that commute is the turns, as for the quadratic (above); the rest ask
+how a prime is a norm, counted, and that is the Langlands program, open classically. That the three-member relations do
+not commute (below, R1792) is another matter and not this one. Classical: the periods (Gauss 1801), Kronecker–Weber
+(Kronecker 1853; Weber 1886), the density of each law (Chebotarev 1926), the idoneal numbers and x³ − 2 (Euler; Gauss;
+both in Cox 1989), the program (Langlands 1970); the reading is the series' (`runs/prime-share/beyond.py`).
 
 The checks are in `runs/prime-share/` (`check.py`, `no-share.py`, `horizon.py`, `nexus.py`, `two-nexus.py`,
 `orientation-two.py`, `two.py`, `three.py`, `turns.py`, `exact-points.py`, `thumbs.py`), and the searches and counts in
 `plans/prime-share.md`. Only the first reading was searched for; the rest are readings of results the books have.
 
-**With three parties and more.** What the primes ask for once there are more parties than two: the renaming of the
-parties as a turn, how far composition goes, how a prime splits at three, and what of it no read sees. That the cycle
-stays a pair's there, and why, is §5's ("With three parties the cycle is still a pair's").
+**With three members and more.** What the primes ask for once there are more members than two: the renaming of the
+members as a turn, how far composition goes, how a prime splits at three, and what of it no read sees. That the cycle
+stays a pair's there, and why, is §5's ("With three members the cycle is still a pair's").
 
-*Three parties have a nexus of their own* (R1791). With three parties the renaming a to b to c is a turn, about the
-triple nexus, where with two the renaming a ↔ b is a mirror (§5). A renaming that prefers no party changes no norm, so
+*Three members have a nexus of their own* (R1791). With three members the renaming a to b to c is a turn, about the
+triple nexus, where with two the renaming a ↔ b is a mirror (§5). A renaming that prefers no member changes no norm, so
 it is the turn (½; ½, ½, ½), of norm 1: it carries a's leg to b's, b's to c's and c's to a's, three of it turn home
 round and six bring it home. In whole parts the nearest is (1; 1, 1, 1), all four parts alike as a = b in the pair's
-nexus, renaming the same way at norm 4 = 2·2. The primes ask for the half point too. In two parties the farthest point
+nexus, renaming the same way at norm 4 = 2·2. The primes ask for the half point too. In two members the farthest point
 from a whole relation, (½, ½), lies at norm ½, so a relation divided by another always leaves a shorter remainder; in
 four parts the farthest, (½, ½, ½, ½), lies at norm 1, and (1; 1, 1, 1) divided by 2 leaves none shorter (of 20,000
 random divisions, 2 fail in whole parts and none with the half points). About the renaming axis, a + b·u with u·u = −3,
 whole parts factor 4 two ways, 2·2 and (1 + u)(1 − u); with the half point, 1 + u is 2 times the renaming turn, and
 there is one way. With it the turns of norm 1 are 24, not 8, and every odd prime p is the norm of 24(p + 1) turns (all
 below 200), 3, 7 and 11 among them, which on the line come from no relation (above). And the renaming is a sixth turn,
-the turn the line lacks: three parties hold both of the turns 3 needs, the quarter turn about a leg and the sixth about
+the turn the line lacks: three members hold both of the turns 3 needs, the quarter turn about a leg and the sixth about
 the renaming axis, where the line holds one (above, R1789; all 9,590 primes from 5 below 100,000). So the half point the
 primes ask for is the one the premises give. Classical: the Lipschitz and Hurwitz quaternions (Lipschitz 1886; Hurwitz
-1896, 1919) and Jacobi's count (Jacobi 1828); the reading, the renaming as a turn of norm 1 because it prefers no party,
-is the series' (`runs/pair-three-parties/half-point.py`).
+1896, 1919) and Jacobi's count (Jacobi 1828); the reading, the renaming as a turn of norm 1 because it prefers no
+member, is the series' (`runs/pair-three-parties/half-point.py`).
 
 *Composition stops at eight* (R1792). Relations that compose keeping the norm have 1, 2, 4 or 8 parts and no other, and
 each doubling gives something up: on 2,000 random whole relations of each size, 4 parts no longer commute, 8 no longer
 bracket freely though x(xy) = (xx)y still holds, and at 16 the norm itself is lost, two relations of norm 2 composing to
 nothing. At eight the primes ask for half points again: whole octets have 16 turns of norm 1, and closed with one half
 point they have 240, the half points on 14 sets of four parts; whole octets fail to divide with a shorter remainder (184
-of 5,000 random divisions) and with the half points none fails; every odd prime p is the norm of 240(1 + p³) turns
-(all below 50), where four parts gave 24(p + 1). But there the renaming of the seven parties, e_i to e_(i+1) in the
-triads e_i e_(i+1) = e_(i+3), keeps every composition and is no relation in it: it has order 7, and the 240 turns have
-orders 1, 2, 3, 4 and 6 only (R1787), none of them carrying each e_i to e_(i+1). Classical: Hurwitz 1898 for the four
-sizes, the integral octaves (Dickson 1923, who counts three systems of them where there are seven, below; Coxeter 1946);
-the reading is the series' (`runs/pair-three-parties/eight.py`).
+of 5,000 random divisions) and with the half points none fails; every odd prime p is the norm of 240(1 + p³) turns (all
+below 50), where four parts gave 24(p + 1). But there the renaming of the seven members, e_i to e_(i+1) in the triads
+e_i e_(i+1) = e_(i+3), keeps every composition and is no relation in it: it has order 7, and the 240 turns have orders
+1, 2, 3, 4 and 6 only (R1787), none of them carrying each e_i to e_(i+1). Classical: Hurwitz 1898 for the four sizes,
+the integral octaves (Dickson 1923, who counts three systems of them where there are seven, below; Coxeter 1946); the
+reading is the series' (`runs/pair-three-parties/eight.py`).
 
-*At eight the half points prefer a party* (R1793). The whole octets close to 240 turns of norm 1 in seven ways, and
-the renaming carries each to the next in one cycle, leaving none where it was; no two can be had together, and what
-all seven share is the all-alike half point (½, …, ½), at norm 2. The order the renaming leaves alone, the whole
-octets with that half point, has 16 turns of norm 1, and there division fails at the farthest points, as with whole
-quadruples: (1, 1, 1, 1, 0, 0, 0, 0) by 2 leaves a remainder of norm 4. So at three parties the premises give the
-half point and at eight they forbid it: the primes' clean order at eight is a choice of one party's way in seven.
-Classical: the integral octaves, seven of them about the whole octets (Coxeter 1946; Conway and Smith 2003); the
-reading is the series' (`runs/pair-three-parties/gap-eight.py`).
+*At eight the half points prefer a member* (R1793). The whole octets close to 240 turns of norm 1 in seven ways, and the
+renaming carries each to the next in one cycle, leaving none where it was; no two can be had together, and what all
+seven share is the all-alike half point (½, …, ½), at norm 2. The order the renaming leaves alone, the whole octets with
+that half point, has 16 turns of norm 1, and there division fails at the farthest points, as with whole quadruples: (1,
+1, 1, 1, 0, 0, 0, 0) by 2 leaves a remainder of norm 4. So at three members the premises give the half point and at
+eight they forbid it: the primes' clean order at eight is a choice of one member's way in seven. Classical: the integral
+octaves, seven of them about the whole octets (Coxeter 1946; Conway and Smith 2003); the reading is the series'
+(`runs/pair-three-parties/gap-eight.py`).
 
-*Why three* (R1794). Three is the one count of parties at which the renaming of the parties is a turn and the turns are
+*Why three* (R1794). Three is the one count of members at which the renaming of the members is a turn and the turns are
 relations. The renaming a to b to … to a, as a table on the legs, keeps the sense exactly when the count is odd (2 to 9
-parties, by its determinant). The turns compose as relations, a sphere that keeps the norm, only where their free
+members, by its determinant). The turns compose as relations, a sphere that keeps the norm, only where their free
 directions, n(n − 1)/2, match a composing sphere's, 0, 1 or 3, the 7 of eight parts left out because it does not bracket
-freely (above): at two parties and three, and checked at three on 500 random whole quadruples, each a turn of the legs
+freely (above): at two members and three, and checked at three on 500 random whole quadruples, each a turn of the legs
 and composing as they compose. So three alone has a nexus the premises give (above): at two the renaming is a mirror,
 from four on the turns are not relations (the directions of four compose, §5, their turns do not), and at seven the
 renaming is no relation. As two alone keeps the stage under the handover (§5), three alone has the nexus as a turn.
@@ -2458,21 +2457,21 @@ says why three in the series, not why space has three dimensions. Classical: the
 (Rodrigues 1840), the quadruples and their product (Hamilton 1843), the composing sizes (Hurwitz 1898); the reading is
 the series' (`runs/pair-three-parties/why-three.py`).
 
-*How a prime splits at three parties* (R1797). Every prime splits there. Up to a turn of norm 1 taken after it, each
-odd prime p is a norm in p + 1 ways (all below 50, out of its 24(p + 1) turns, above), and 2 in one way, which holds
-the three pairs' nexuses, (1; 1, 0, 0), (1; 0, 1, 0) and (1; 0, 0, 1): 2 comes from the nexus here as on the line
-(above). On the line 2 splits once, a prime 4k + 1 twice, a relation and its mirror, and a prime 4k + 3 not at all. The
-p + 1 ways are the p + 1 classes of ratios by their remainders at p (above, "The same density at a prime"): taken at p,
-a three-party relation is a table of two rows and two columns, one of norm p sends every pair onto one line, and that
+*How a prime splits at three members* (R1797). Every prime splits there. Up to a turn of norm 1 taken after it, each odd
+prime p is a norm in p + 1 ways (all below 50, out of its 24(p + 1) turns, above), and 2 in one way, which holds the
+three pairs' nexuses, (1; 1, 0, 0), (1; 0, 1, 0) and (1; 0, 0, 1): 2 comes from the nexus here as on the line (above).
+On the line 2 splits once, a prime 4k + 1 twice, a relation and its mirror, and a prime 4k + 3 not at all. The p + 1
+ways are the p + 1 classes of ratios by their remainders at p (above, "The same density at a prime"): taken at p, a
+three-member relation is a table of two rows and two columns, one of norm p sends every pair onto one line, and that
 line is a ratio at p, home and the horizon included; each way names one ratio and the ways name them all. A split prime
-is a turn of the three-party directions in whole numbers over p, keeping the norm and not mirroring, 12(p + 1) of them;
+is a turn of the three-member directions in whole numbers over p, keeping the norm and not mirroring, 12(p + 1) of them;
 (1; 1, 1, 0) turns the legs to (1/3, 2/3, 2/3), (2/3, 1/3, −2/3) and (−2/3, 2/3, −1/3). On the line a turn over p comes
 only at the primes 4k + 1. That a read tells such a turn apart is not shown. A norm factors one way once the order of
 its primes is chosen, and the other order gives other factors: (1; 1, 1, 0)(1; 2, 0, 0) = (−1; 3, 1, −2) is (−3/2; −1/2,
 1/2, −1/2) then (1/2; −3/2, 1/2, 3/2) with 3 first, and (−2; 0, 0, 1) then (0; −1, −1, 1) with 5 first (seven orders
-checked, from 3·5 to 13·5, each one way). That is reading in order (above, R1795), at three parties; a whole number is
-not one way, every way of 3 dividing 3 itself. Classical: the primes of the three-party relations and their factoring in
-order (Hurwitz 1919: p + 1 for an odd p, one for 2, and one factoring for each order of the primes; Conway and Smith
+checked, from 3·5 to 13·5, each one way). That is reading in order (above, R1795), at three members; a whole number is
+not one way, every way of 3 dividing 3 itself. Classical: the primes of the three-member relations and their factoring
+in order (Hurwitz 1919: p + 1 for an odd p, one for 2, and one factoring for each order of the primes; Conway and Smith
 2003, not opened); the reading is the series' (`runs/pair-three-parties/primes.py`).
 
 *The sign no read sees* (R1798). It is the record's. On the line a read holds a place on the ring, and the ring is the
@@ -2483,7 +2482,7 @@ is the same whichever sign each part has, and eight relatings with each step's s
 crossings of the join tell it (§5, "What crosses the join"), counted while each step turns less than a quarter: the
 relation is its place turned on by the crossings, and it is the negative exactly when they come to 2 or 3 past a
 multiple of 4 (2,000 records, none wrong); (3, 4) related with itself four times is (−527, −336), after two crossings. A
-step of a quarter turn or more loses the count, (1, 1) and its quarter turn leaving one place. At three parties the
+step of a quarter turn or more loses the count, (1, 1) and its quarter turn leaving one place. At three members the
 directions' turn is the same for a relation and its negative (2,400 relations), so no read of the directions tells them
 apart: a half turn about a leg twice, or the renaming three times (above), brings the directions home and the relation
 turned round, and twice as many bring it back. A record of the directions tells it, if each step turns them less than a
@@ -2496,10 +2495,10 @@ who does not yet turn a direction with one), and a path of small steps lifts one
 (`runs/unseen-sign/check.py`).
 
 **What the primes changed** (R1800). No premise. Tested against the primes over R1775 to R1799, no premise was added,
-withdrawn or moved. What changed is what the premises were seen to hold: three parties have the nexus as a turn, the
+withdrawn or moved. What changed is what the premises were seen to hold: three members have the nexus as a turn, the
 renaming at norm 1 (above, R1791, R1794); the slot is told with no angle at every K, not only at 2ⁿ (above, R1795; §4,
 R1796); and the sign is the record's (above, R1798). Five limits are recorded and kept, none closed: 3 on the line
-(above, R1789), the half points at eight (above, R1793), which K a read uses (§4, R1796), a read telling a three-party
+(above, R1789), the half points at eight (above, R1793), which K a read uses (§4, R1796), a read telling a three-member
 turn apart (above, R1797), and the laws that do not commute (above, R1799). The stage, the linear rule, the thumb at 1,
 the handover and the pair were left as they were. Where the premises reach the primes they agree with the classical
 results, and that agreement is about the mathematics, not the world (R1652). The primes are counted, not made (R1790),
@@ -2541,7 +2540,7 @@ the keeping is provisional (R1713).
 
 **The orientation gives home.** From the pivot alone every direction is alike, so which direction is all a takes one
 thing more: the direction faced, the **orientation** (R1624, R1744). Home is the direction faced and the horizon the one
-square across it. The orientation is not a facing. A facing is a member, a or b, as the record counts it (R1733, R1817),
+square across it. The orientation is not a facing. A facing is a member, a or b, as kept reads count it (R1733, R1817),
 and it measures a quarter turn when it stands alone; the orientation says which of them is home. In the plane that
 settles the pair, since only one line lies square to home. In space it does not, since a whole ring of directions does,
 and home with each of them is a read (§10; R1772). What gives the orientation itself is §5's question (R1770, R1771).
@@ -2868,14 +2867,14 @@ miles wide and ten miles off.
 Three members drawn as directions, and what drawing them needs: the wedge, the axis and the ways it closes; what one
 vantage has of it; the sphere and what makes one; turns, loops and curvature.
 
-**Three parties.** With a third party the relation space is [a : b : c], the relation space of three (§1) drawn as
+**Three members.** With a third member the relation space is [a : b : c], the relation space of three (§1) drawn as
 directions, two slopes a direction, and the directions fill one octant, **the wedge**. Its even measure is even in
 azimuth and in height (Archimedes' hat-box; Lambert), and in the slopes it is the 2D Cauchy, 1/(Ω(1 + s² + s₂²)^(3/2))
 over the octant, 1/(2π(1 + r²)^(3/2)) over the whole screen. Every pair keeps its corner with half its readings each
-side; the near field in both is a third; each of the six orders of the legs is a sixth (G9; R220, R221). Unequal
-extents move the corner off 1 (G10). The triple corner, a = b = c, lies at what the dual vantage calls azimuth 45° and
-altitude 35.26°, 54.74° off a leg, each leg 1/√3 of the thumb; the three pairs' corners are three planes meeting in
-one line. **Checked** (THM).
+side; the near field in both is a third; each of the six orders of the legs is a sixth (G9; R220, R221). Unequal extents
+move the corner off 1 (G10). The triple corner, a = b = c, lies at what the dual vantage calls azimuth 45° and altitude
+35.26°, 54.74° off a leg, each leg 1/√3 of the thumb; the three pairs' corners are three planes meeting in one line.
+**Checked** (THM).
 
 **The axis, and how three close.** Part I's closing (§5) can be seen in the drawing. The wedge is laid once over the
 sphere by turns in exactly three ways, each built on the quarter turns about one leg (R1737). Closed about c, a quarter
@@ -3028,7 +3027,7 @@ and up to 2 at a quarter turn, and the stereographic chart keeps angles and lose
 rim (Euler 1777; Gauss 1828); the plane's chart keeps both because a line times a circle is flat (FLC).
 
 **The relation creates the curve** (CRV, R1690 to R1692). The one relation space, a and b composed by the turn, stands
-in a curve. With three parties read in slopes, the turn's compositions keep one metric up to scale, the one whose area
+in a curve. With three members read in slopes, the turn's compositions keep one metric up to scale, the one whose area
 is the 2D Cauchy, with curvature +1 at every point. Other laws give other curvatures but are not relation spaces: the
 boost's compositions keep Beltrami's, −1; adding and scaling, the compositions of independent amounts, keep only flat
 ones. The curve is in every piece: a small triangle deep inside the octant, corners at rational slopes, has excess equal
@@ -4269,15 +4268,15 @@ against a whole, now as four paints on one map. A reproduction (Peyre 1995; Fran
 one fact was not found in two searches. On the map's own 256 slots the Gaussian lattice is some 600 times more even
 than chance, where the Gaussian primes sit near chance (GPD): that evenness is the primes'.
 
-**Triples.** In three parties (HTT) the map is the 2D Cauchy on the octant and the cull at K = 2 holds again: the six
+**Triples.** In three members (HTT) the map is the 2D Cauchy on the octant and the cull at K = 2 holds again: the six
 orderings of (a, b, c) equal in count at every N. Under the sum, the length and the larger each pair's paint falls on
-its two-party map as with two parties, while statistics of all three tell the paints apart at values fixed beforehand
+its two-member map as with two members, while statistics of all three tell the paints apart at values fixed beforehand
 (the cone a² ≥ b² + c² holds 1 − ln 2, 1 − 1/√2 and π/12 of the triples, within 2.7·10⁻⁴ at N = 400); under the product
 the counts have no total, the cutoff caps the three logarithms' sum at ln N (independent amounts under a lid, not a
 relation space), and read against that cap the pair's paint narrows, its scaled quartile from ½ to 1 − 1/√2, approached
-as 0.303 at N = 10⁹, its first-order term the count's (an even simplex of total ln N + 3γ − 1, held blind). Where a
-norm declares a total a pair's paint is the same read alone or in the whole; under the product the third party moves
-the pair's share of the cap; in every case the cull is the map's and the paint the count's.
+as 0.303 at N = 10⁹, its first-order term the count's (an even simplex of total ln N + 3γ − 1, held blind). Where a norm
+declares a total a pair's paint is the same read alone or in the whole; under the product the third member moves the
+pair's share of the cap; in every case the cull is the map's and the paint the count's.
 
 **The fold that ends on a fraction** (EUC). Euclid's subtraction ends on every fraction, where the handover never does;
 but the law it keeps has no total, and no law with a density gives it fair bits at every pass. Of the two folds only

@@ -87,14 +87,14 @@ Each was looked for and is kept as a limit, not closed.
 - A record tells time's order and nothing of its spacing (R1788).
 - A read's orientation is no fact by itself, only same or opposite against another (R1771).
 - What sets which place lies across is in neither the relation space nor the record (R1783).
-- The primes: 3 on the line, the half points at eight, which K a read uses, a read telling a three-party turn apart,
+- The primes: 3 on the line, the half points at eight, which K a read uses, a read telling a three-member turn apart,
   the laws that do not commute (R1800).
 - K's routes check consistency and give no number (R1802); a K named before its data predicts only by two routes physics
   does not already tie (R1805); any K works and nothing in a relation is a size (R1803).
 - No read notices its own J; J is noticed only against a finer read (R1804).
-- A facing is bookkeeping (R1817). No read holds how many facings there are or how they are packaged: a record tells the
-  count after at least n reads, only as finely as J allows, K growing as √n to tell it (R1808), and no record tells the
-  packaging, which is in its key (R1807).
+- A facing is bookkeeping (R1817). No read holds how many facings there are or how they are packaged: kept reads tell
+  the count, at least n of them, only as finely as J allows, K growing as √n to tell it (R1808), and none tell the
+  packaging, which is in the key kept with them (R1807, R1823).
 - If a thing is written in levels, a cycle finds the K its writes need from its own count, K flowing up as a bound and
   the criterion down, only the whole's put in, and taken as the whole's own J no number is chosen, the parts' K then
   growing as the cube of the whole's; one count cannot set both the whole's K and its middles' criterion, and each level
@@ -127,9 +127,9 @@ Held, not ruled:
    its close ends does so and never rests, which R1812 now says too. Open: which the fluid's rings are; no published
    timing found is long enough to tell, and the words found ("irregular", "non-periodic") lean against a clock
    (`plans/baf-plan.md`).
-4a. Offered, not ruled, from the reading of Part I for words used two ways (R1820 made the rest; the bits a read leaves
-   and the thumb are ruled, R1821, R1822). *Relation, member, party*: "relation" is one side and also how the two sides
-   stand; and "record" is what the world keeps (R1607) and also a set of reads kept (R1807, R1817).
+4a. From the reading of Part I for words used two ways, all ruled but one (R1820 to R1823). Offered, not ruled:
+   "relation" is one side and also how the two sides stand. "Relation a and relation b" are Tom's words (R1681) and
+   stay.
 4b. Offered, not ruled: that R1819's second thing need only be said of the members. That none of a, b and c is
    preferred, with K places alike on each read between them, already leaves no place preferred (§2 "If some place were
    preferred", C2.21; `plans/preferred-place.md`, which has the wording). If it is ruled, the first page's second

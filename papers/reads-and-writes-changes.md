@@ -924,3 +924,10 @@ physics paper's paragraph. C3.15 is new, C5a.4 reworded. No new number (R1698).*
 *24 December 2026: if some place were preferred (Tom: "yes", to working out that row of the first page's table). §2
 gains the passage of that name, the row is filled, and C2.21 and the state page's item 4b go with it. That no member
 is preferred turns out to be enough; a wording is offered and nothing is ruled. No new number (R1698).*
+
+*24 December 2026: R1823 (Tom, of the wording offered: "yes, record the members and records ruling"). a, b and c are
+members, never parties; a record is what the world keeps; reads kept together are kept reads. "Party" becomes "member"
+wherever it meant a, b or c, headings among them ("With three members the cycle is still a pair's", "With three members
+and more", "Three members have a nexus of their own", "At eight the half points prefer a member", "How a prime splits at
+three members", §10's "Three members"), and "record" becomes "kept reads" where the count of facings is told (§1, §2,
+§4, §7). No claim changed. No new number (R1698).*

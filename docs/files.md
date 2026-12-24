@@ -1,3 +1,7 @@
+*R1823 recorded (24 Dec 2026, Tom, of the wording offered: "yes, record the members and records ruling").* a, b and c
+are members, never parties; a record is what the world keeps; reads kept together are kept reads. *Reads and Writes* is
+reworded so, six headings with it; the claims are unchanged. The plans, the scripts and the essays keep the old words.
+
 *`plans/preferred-place.md` (24 Dec 2026, Tom: "yes", to working out the row on some place preferred).* With no member
 preferred and K places alike on every read between them, no place can be; a preferred place needs a read without its K
 places, and is then the third member. Offered, not ruled: "no member" in place of "no place". *Reads and Writes* §2,
