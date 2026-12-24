@@ -65,10 +65,10 @@ is taken from the place kept; `plans/next-read.md`.)
 | The laws are the same everywhere and always | physics', used only with 5 |
 | B = A, the 1 a length | 5 |
 | Parts composed with independent errors | physics', used only for things made of parts |
-| A row of discrete things and a mark, for the arithmetic | (placed since, R1833: nothing more is put in; *again* is used in saying the four) |
+| A row of discrete things and a mark, for the arithmetic | (placed since, R1834: nothing more is put in; *again* is used in saying the four) |
 
 So the model is five things, three of them the read's. Two of the old ones are physics', and the row of discrete things
-is not yet placed. (Placed since, R1833, `plans/row-and-mark.md`.)
+is not yet placed. (Placed since, R1834, `plans/row-and-mark.md`.)
 
 ## What is gained
 

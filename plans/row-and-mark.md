@@ -1,7 +1,7 @@
 # Do the whole numbers need a row and a mark of their own?
 
 *Working note, 24 December 2026 (Tom: "yes, work out whether they come from the record"). Exact mathematics, no data.
-Ruled the same day, R1833. Script and output: `runs/row-and-mark/`. A second Claude, briefed to break the
+Ruled the same day, R1834. Script and output: `runs/row-and-mark/`. A second Claude, briefed to break the
 first draft, found faults in it; "Put right", at the end.*
 
 **The question.** The first page of *Reads and Writes* puts in four things, and then says: "**Not placed.** The
@@ -130,7 +130,7 @@ handover's narrowing as if the move had the same, and the check now runs both. I
 primes, where one K gives only its own. And it called the whole numbers a thing that follows from the four, where they
 are used in saying them.
 
-## Ruled, 24 December 2026 (R1833)
+## Ruled, 24 December 2026 (R1834)
 
 Tom, of the wording offered: "yes, record the ruling and replace "Not placed"".
 

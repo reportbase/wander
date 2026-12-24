@@ -52,7 +52,7 @@ The chain never starts from nothing (R1716). Its premises:
   comes out of two conditions, on homes and on reads (R1741); a pair takes it from the three, if it is the same pair
   with or without a third (R1742).
 - **A row of discrete things, same or different, a mark.** What the arithmetic arm needs beyond the ring (R1716); the
-  things can be fruit, no label looked at (R1705). (Changed by R1833: no longer put in. The mark is home, same or
+  things can be fruit, no label looked at (R1705). (Changed by R1834: no longer put in. The mark is home, same or
   different is the read's, and a row is a step taken again.)
 
 ## Shown, each piece classical

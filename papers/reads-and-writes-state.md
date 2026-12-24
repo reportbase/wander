@@ -80,7 +80,7 @@ Named wherever a chain is stated; never "from nothing" (R1716).
 | For J in an aggregate, that parts are composed as lumped values with independent errors | R1804 | §4 |
 
 Used in saying these, and not derived: a step taken *again*, as often as you like. With it the arithmetic of whole
-numbers needs no premise of its own, the mark being home and same or different the read's (R1833, §5).
+numbers needs no premise of its own, the mark being home and same or different the read's (R1834, §5).
 
 What is not put in, and comes out:
 

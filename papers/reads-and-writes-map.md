@@ -58,8 +58,8 @@ Each bold head, and each italic head under it, with what it cites and, in bracke
 - 88: Put in for the write — R1746, R1831
 - 100: Put in for size — R1766
 - 103: Left to physics
-- 105: Used in saying the four, and not derived from them — R1833
-- 109: To explore it, drop one thing — R1613, R1686, R1707, R1713, R1732, R1750, R1764, R1766, R1787, R1804, R1807, R1831, R1833 — `runs/one-page/drop.py` — [C0.5]
+- 105: Used in saying the four, and not derived from them — R1834
+- 109: To explore it, drop one thing — R1613, R1686, R1707, R1713, R1732, R1750, R1764, R1766, R1787, R1804, R1807, R1831, R1834 — `runs/one-page/drop.py` — [C0.5]
 
 ### Opening (line 135)
 
@@ -219,7 +219,7 @@ Each bold head, and each italic head under it, with what it cites and, in bracke
 - 1785: A second ratio, to hold the crossing — `plans/keeper.md`
 - 1806: What the rings write — R1712, R1746 — `plans/stage-at-a-prime.md`
 - 1818: The tie — R1646, R1706, R1715 — `plans/stage-at-a-prime.md`
-- 1829: What a row takes — R1833 — [C5.25, C5.26]
+- 1829: What a row takes — R1834 — [C5.27, C5.28]
   - 1832: The mark is home — R1786, R1824
   - 1835: Same or different is the read's — R1705
   - 1838: Divisibility needs no row
@@ -236,7 +236,7 @@ Each bold head, and each italic head under it, with what it cites and, in bracke
 - 1953: The sky word, read by the closure — R1738
 - 1971: With three members the cycle is still a pair's — R1564, R1791, R1794, R1797, R1798 — `plans/pair-three-parties.md`
 - 2001: What the vantage has — R1631, R1642, R1689, R1719, R1766, R1772, R1830
-- 2015: From the single vantage — R1686, R1698, R1702, R1703, R1716, R1717, R1719, R1741, R1742, R1761, R1763, R1806, R1819, R1830, R1833 — [C5.19]
+- 2015: From the single vantage — R1686, R1698, R1702, R1703, R1716, R1717, R1719, R1741, R1742, R1761, R1763, R1806, R1819, R1830, R1834 — [C5.19]
 - 2047: The cycle closed, with no ledger — R1607, R1699 — `browse-cycle.html` — [C5.20]
 - 2071: How much a write takes
 - 2087: Where the browse goes is the stream's
@@ -882,7 +882,7 @@ read again.
 - R1830: 41 (The model on one page, Put in for the read); 58 (The model on one page, What follows for the read); 171 (Opening, What is claimed); 270 (1, The relation space is what is read); 385 (2, Its thumb is 1); 613 (2, One premise in place of two); 653 (2, If some place were preferred); 783 (2, The K places in place of the clause); 921 (2, What is put in, what is not known, and what is o); 1000 (3, What α is); 1574 (5, What the next read is); 2001 (5, What the vantage has); 2015 (5, From the single vantage); 2876 (7, The turn, and the premise it carries); 4792 (Closing, What is ours); 4829 (Closing, Open questions)
 - R1831: 88 (The model on one page, Put in for the write); 109 (The model on one page, To explore it, drop one thing); 270 (1, The relation space is what is read); 1248 (4, Reads are synthesized into writes); 1568 (5, A bit and its relation space imply each other); 1574 (5, What the next read is); 1653 (5, The handover); 1857 (5, A record can be a row in the world); 4829 (Closing, Open questions)
 - R1832: 1586 (5, By the handover); 1604 (5, A turn gone through again); 4336 (15, Both ways in one scheme)
-- R1833: 105 (The model on one page, Used in saying the four, and not derived from th); 109 (The model on one page, To explore it, drop one thing); 1829 (5, What a row takes); 2015 (5, From the single vantage)
+- R1834: 105 (The model on one page, Used in saying the four, and not derived from th); 109 (The model on one page, To explore it, drop one thing); 1829 (5, What a row takes); 2015 (5, From the single vantage)
 
 ## Runs the paper cites
 

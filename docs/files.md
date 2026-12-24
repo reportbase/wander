@@ -10,7 +10,7 @@ Mixmaster step, uneven and unobserved. A kept place that sets the next home save
 `runs/stretch/check.py`.
 
 *`plans/row-and-mark.md` (24 Dec 2026, Tom: "yes, work out whether they come from the record"; ruled the same day,
-R1833).* Whether the row, the mark and *same or different* that R1716 puts in for the whole numbers are the record's.
+R1834).* Whether the row, the mark and *same or different* that R1716 puts in for the whole numbers are the record's.
 They need not be: the mark is a ring's home, same or different is the read's, and one ring's places lie among
 another's exactly where the first count divides the second. What a row takes is a step taken again that never comes
 back; the four things on the first page use *again* already, and it is not derived. A record can be a row where it

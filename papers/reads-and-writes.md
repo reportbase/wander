@@ -104,7 +104,7 @@ which are geometry's (Part II).
 
 **Used in saying the four, and not derived from them.** A step taken *again*, as often as you like. "A finite number
 K" says it of places and "the next read" says it of acts. With it the whole numbers need nothing more put in (§5,
-"What a row takes"; R1833).
+"What a row takes"; R1834).
 
 **To explore it, drop one thing.** Each row drops or changes one of the four things, or something that follows from
 them or is used in saying them, and keeps the others; some are said of a pair alone. A row says what is left, where it
@@ -128,7 +128,7 @@ is worked out, and what is open. The open cells are where to push.
 | **The 1 not a length** | How a and b stand, and no amount, total, circle or π. | §6 (R1766); by definition | None seen. |
 | **The 1 a wrong length** | Every amount off by the one factor B*/A. | §6, §9 (R1613); exact | None seen. |
 | **More than two facings** | The same read. The shape held whole, its total and its mean change. | §2 (R1764, R1807); exact | Why a shape has the facings it has (R1732). |
-| ***Again* not said**, each statement one about ratios, with K named | Each K by itself: its places, and which rings lie inside its ring. No one such statement picks out an endless row, so none is of every count at once. | §5, "What a row takes" (R1833); classical (Tarski 1951) | None seen. |
+| ***Again* not said**, each statement one about ratios, with K named | Each K by itself: its places, and which rings lie inside its ring. No one such statement picks out an endless row, so none is of every count at once. | §5, "What a row takes" (R1834); classical (Tarski 1951) | None seen. |
 
 ---
 
@@ -1826,7 +1826,7 @@ with a continuous paint a tie almost never happens. Halving the link and halving
 the nexus, which is why a balance's tips and the cycle's bits agree in the first bit and no further
 (`plans/stage-at-a-prime.md` §8). That a write is a landing is not shown (R1706).
 
-**What a row takes** (R1833). The whole numbers are said of a mark, of things the same or different, and of a row.
+**What a row takes** (R1834). The whole numbers are said of a mark, of things the same or different, and of a row.
 None of the three is one more thing put in.
 
 *The mark is home.* Every read has one, and any place can be home (R1824), which place being only a naming (R1786).
@@ -2031,7 +2031,7 @@ The chain puts in what the vantage does not give: that a third is possible, and 
 alike, one move taking each to its next, K steps ending at what lies across and K more coming home (§2; R1819, R1830).
 From these come that neither a nor b is preferred, which puts the thumb at 1 (§2; R1761, R1763), and that a and b
 recombine linearly (R1686, R1741, R1742). The arithmetic takes nothing
-besides but a step taken again, which the two use already ("What a row takes", above; R1833). The relation space is
+besides but a step taken again, which the two use already ("What a row takes", above; R1834). The relation space is
 not put in, since the vantage has it (R1719).
 
 Every piece is classical. The two derived together from one premise were searched for and not found, on a thin search
