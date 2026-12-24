@@ -210,6 +210,8 @@ C16 by section, then CL for the Closing.
 | C5a.5 | Only the share is carried across: two pairs can be read against each other with no size, unit or driver in common. | reading | `plank.html` | | R1758, R1759 | §5a "What it is for" |
 | C5a.6 | The nearest prior is the tracking resolver converter, the same balance put to the other use; the assembly was not found. | reading | `runs/read-alone/resolver.py`; `plans/mechanism-literature.md` | thin | R1756, R1758 | §5a "What was found of it" |
 | C5a.7 | The nexus is where relation space and the world meet: the exchange leaves it in place and a balance finds it, with no size known. | reading | | | R1765 | §5a "Where relation space and the world meet" |
+| C5a.8 | Given streams of unknown size, the thumb at level, a read of K slots and a K found by reading writes again calibrate themselves: sizes drop out, K rests at about 1.08 over the streams' jitter near the nexus, and J comes with K; the tools must be kept apart. | exact | `runs/scm/scm.py`; `plans/scm-plan.md` | none | R1755, R1759, R1804, R1809 | §5a "It calibrates itself" |
+| C5a.9 | No number is left to set if a hold and a miss count the same; whether they do is put in, not ruled, and K so found is not the K that keeps the most bits. | open | `runs/scm/scm.py` | none | R1761, R1809 | §5a "What is left to choose" |
 
 ### §6. The two vantages
 

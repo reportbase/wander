@@ -691,3 +691,8 @@ and which is kept the play's (R1769, R1669). §1 names what is put in beside the
 The six passages on three parties and more (R1791 to R1794, R1797, R1798) moved from §5 to §6a, "With three parties
 and more", with a pointer left in §5; claims C5.13 to C5.18 are now C6a.17 to C6a.22, and the old numbers are not used
 again.*
+
+*24 December 2026: SCM, the mechanism closed (Tom: "with k and j dynamically optimized by physics, there is no free
+parameter, it's a closed mechanism, with clean separation of tools."; "yes, write up the run"). §5a gains "It
+calibrates itself" and "What is left to choose", after "What it is for". Eight predictions written first, all held.
+Claims C5a.8 and C5a.9. That a hold and a miss count the same is put in and left for Tom.*

@@ -1,0 +1,42 @@
+S1 K at four jitters
+  jitter 0.1, missed 0.500              11.291  worked out   11.140  off +1.35%  held
+  jitter 0.03, missed 0.500             36.244  worked out   36.265  off -0.06%  held
+  jitter 0.01, missed 0.500            107.954  worked out  108.059  off -0.10%  held
+  jitter 0.003, missed 0.500           358.058  worked out  359.426  off -0.38%  held
+S2 the jitter's law
+  normal                                54.184  worked out   54.212  off -0.05%  held
+  even                                  52.672  worked out   52.719  off -0.09%  held
+  peaked                                57.760  worked out   57.840  off -0.14%  held
+S3 the thumb's own jitter
+  a and b five times noisier, held      54.684  worked out   54.212  off +0.87%  held
+  taken anew for the second reading     38.380  worked out   38.440  off -0.16%  held
+S4 a share far from level
+  d/c 1 times b/a                       54.184  worked out   54.212  off -0.05%  held
+  d/c 2 times b/a                       67.493  worked out   67.493  off -0.00%  held
+  d/c 5 times b/a                      139.855  worked out  139.485  off +0.27%  held
+  d/c 20 times b/a                     532.529  worked out  536.431  off -0.73%  held
+S5 a miss counted r times a hold
+  r = 1, missed 0.500, 1/(1 + r) 0.500    54.184  worked out   54.212  off -0.05%  held
+  r = 2, missed 0.333, 1/(1 + r) 0.333    33.528  worked out   33.471  off +0.17%  held
+  r = 4, missed 0.200, 1/(1 + r) 0.200    19.916  worked out   19.848  off +0.34%  held
+  r = 9, missed 0.113, 1/(1 + r) 0.100    11.073  worked out   11.095  off -0.20%  held
+S6 acts to within a tenth of rest
+  from 2                               587.000  worked out  577.000  off +1.73%  held
+  from ten times too fine             3150.000  worked out 3155.000  off -0.16%  held
+S7 bits short of the most any K holds
+  r = 1                    K  215  0.214  worked out 0.222  held
+  r = 2                    K  133  0.466  worked out 0.471  held
+  r = 4                    K   79  0.866  worked out 0.867  held
+  r = 9                    K   40  1.494  worked out 1.512  held
+  twice the K of r = 1     K  430  0.053  worked out 0.064  held
+  four times               K  861  0.006  worked out 0.019  held
+S8 a change halfway
+  jitter 0.03, before                   36.276  worked out   36.265  off +0.03%  held
+  then 0.003                           356.139  worked out  359.426  off -0.91%  held
+  b and d jump a thousandfold           54.222  worked out   54.154  off +0.13%  held
+Controls
+  C1 a and b 100,000 times larger: the same K at 100.0000% of acts
+  C1 c and d 100,000 times larger: the same K at 100.0000% of acts
+  C2 mean K at 0.02 from 2 and from 540: 54.18, 54.19
+  C3 K setting the thumb's step: 101 of 200 sets past three times where K should rest, the furthest at 4802; the median set 245.4
+  C4 no jitter, after 1,000 acts: K 1002 to 1002

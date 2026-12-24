@@ -1618,6 +1618,25 @@ One stream more, and not two, is told against b alone. Set c against a, with a o
 (c/a)/(b/a) = c/b: a moves both thumbs and, once they are at rest, drops out. It is the third pair's share, got from
 the other two (§1; R1721). `plank.html` shows two pairs, each on a plank or in a tube.
 
+**It calibrates itself.** Pass in streams of unknown size and nothing need be set by hand (Tom: "just pass in streams
+of unknown sizes and it calibrates itself."). Three tools do it, each with one job. The thumb goes to where a and b
+are level. The read counts another pair's share in that thumb, in K slots. And K is found by the write: read again, a
+write that lands in the same slot holds and K goes up by one, and one that does not misses and K goes down by one (§4,
+R1809). J comes with K. On synthetic streams with sizes over 24 powers of ten, each stream jittering by a share s of
+itself, K comes to rest at about 1.08/s for a share near the nexus, wherever it starts, and follows when the jitter
+changes. Sizes drop out exactly. The jitter's law moves K by less than a tenth over the three laws tried, and the
+thumb's own jitter not at all where both readings share it.
+
+*What is left to choose.* How a hold is weighed against a miss. Counted the same, there is no number in it, as with
+the thumb's 1, where neither facing is preferred (§2); K then rests where half the writes miss. A miss counted nine
+times a hold takes K down to a fifth. So the mechanism is closed if neither is preferred there too, which is put in
+and is not ruled. K is then found and not made best: a finer one would keep up to 0.22 bits more. And the tools must
+be kept apart. Let K also set the size of the thumb's steps, and in half the sets K ran far past where it should rest,
+since a thumb still far from level puts everything in an end slot, where every write holds. All of it follows from the
+premises, on streams made for it, and is no evidence about the world. The rule for K is classical, a staircase (Dixon
+and Mood 1948; Levitt 1971); the closed assembly was not searched (`runs/scm/scm.py`, eight predictions written first,
+all held; `plans/scm-plan.md`).
+
 **What was found of it.** The parts are old, and a thin search (twenty web searches, few of the papers opened;
 `plans/mechanism-literature.md`) found no one who had put them together so. Balances that give a proportion with
 neither weight known are an old trade (Ward 1988 names several). The nearest thing found is an electrical one, the

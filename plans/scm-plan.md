@@ -65,3 +65,38 @@ the count rests at. Each stream's jitter is a spread in its logarithm; the sizes
   3%, and a thousandfold jump in b and d leaves the mean K within 2%. Kill: either fails.
 
 S7 bears on Tom's word "optimized". If it holds, K at rest is a balance of holds and misses and not a best K by bits.
+
+## Run 1, 24 December 2026
+
+`runs/scm/scm.py`, output `runs/scm/scm.txt`, 17 s, 200 sets of streams a setting. The plan was committed first
+(9ca9131). **All eight held**, each measured against its number in `predict.txt`.
+
+- *S1.* K came to 11.29, 36.24, 107.95 and 358.1; the last three within 0.4%, the first 1.4% high.
+- *S2.* 54.18, 52.67 and 57.76, within 0.2%.
+- *S3.* With a and b five times noisier, 54.68 (0.9% high); with the thumb taken anew, 38.38.
+- *S4.* 54.2, 67.5, 139.9 and 532.5, within 0.8%.
+- *S5.* 54.2, 33.5, 19.9 and 11.1, within 0.4%. The misses were 0.500, 0.333, 0.200 and 0.113, the last above the 1/(1
+  + r) the plan gave, 0.100. A guess at why, not checked: K cannot go below 2, so some falls are cut short.
+- *S6.* 587 acts from 2 and 3,150 from ten times too fine.
+- *S7.* 0.214, 0.466, 0.866 and 1.494 bits short; at twice and four times the K, 0.053 and 0.006. All within 0.02.
+- *S8.* 36.28 before and 356.1 after, 0.9% low, near the end of a climb one at a time; the jump in b and d left K at
+  54.2.
+- *Controls.* C1: the same K at every act. C2: 54.18 and 54.19. C3: with K also setting the thumb's step, 101 of 200
+  sets were past three times where K should rest, one at 4,802. C4: up by one at every act.
+
+**What it says.** Tom's reading stands on these streams, with its one condition named. Sizes drop out exactly; the
+jitter sets K, and K sets J; and nothing given to the mechanism is a number, so long as a hold and a miss count the
+same. Put a weight there and K moves by up to five times, so that is where a free number would sit. The tools have to
+be kept apart: the thumb set by the streams alone, K by the write alone. While a thumb is far from level c and d sit
+in the same end slot, every write holds, and K grows; and where K also sets the thumb's step, a finer K makes the
+thumb slower still.
+
+**"Optimized" is not quite the word.** K comes to rest where holds and misses balance, and a finer K would keep a
+little more, up to 0.22 bits. So K is found and not made best. Where it rests, the slot's own spread is 0.60 of one
+reading's jitter: the read is about as fine as the streams are steady.
+
+**What is not shown.** That anything in the world counts a hold and a miss the same, or reads a write again. For a
+thing written in levels it would give the whole's criterion (R1809) with no number chosen, but half of the whole's
+writes would then miss, and whether a thing holds together so is not known. That levels case was not run. The rule is
+classical, a staircase (Dixon and Mood 1948; Levitt 1971), cited from memory; whether the closed assembly has been put
+together before was not searched. No new number (R1698), and no ruling.
