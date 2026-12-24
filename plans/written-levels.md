@@ -106,6 +106,25 @@ reuse, an item written once serving many wholes, its parts' reads paid once (cla
 repeat; and holding as one thing, a level pointed at and compared by itself, which names a benefit and not a payer, what
 counts as one being the world's (R1671, R1763). Scratch run, not saved as a check.
 
+**K flows up** (Tom: "yes, which way K flows"; of the wording offered, "ok"):
+
+> "K flows up. Parts are written first, so the parts' K bounds every level above them: a level of m read finer than
+> about K_below / 1.16√m does not hold. Read downward, the same inequality says what the parts need for a given whole;
+> nothing hands K down, since no whole is there before its parts are written. Going up, the finest K that holds falls by
+> about 1.16√m a level until it reaches 2, the coarsest read, so the parts' K sets how many levels a thing can have and
+> how large it can be, about (K_parts / 1.16 K_whole)² parts at one level, and the whole, the one, is where K runs down
+> to the bit."
+
+The largest whole that holds with a fifth missed, parts written at K_p and the whole read at K_w, against (K_p / 1.16
+K_w)²: at K_w = 2, 43 (48), 757 (761), 3,137 (3,044) for K_p = 16, 64, 128; at 4, 9 (12), 187 (190), 801 (761); at 8, 1
+(3), 47 (48), 200 (190). Going up from the parts four at a time, each level read at the finest K that still holds: from
+64, K 27, 11, 4 (three levels, 64 parts); from 256, 111, 47, 21, 9, 3 (five, 1,024); from 1,024, 449, 189, 77, 33, 14,
+5, 2 (seven, 16,384), each level about 2.3 coarser (1.16 × √4), the chain ending where the next level would need fewer
+than 2 slots (R1803). So R1809's "K is handed down" is said as K bounded from below, upward; step 6, the economy, is not
+needed for the top, which the parts' K sets; a level can always be read coarser than its finest, which only ends the
+chain sooner, and where a cost is put in the economy still sets the sweet spot. On a criterion (a fifth missed),
+independent errors and parts four at a time; scratch run (3,000 draws), not saved as a check.
+
 ## If ruled
 
 §4 beside "J in an aggregate" and "J and the count of facings"; the scratch run saved as a check in
