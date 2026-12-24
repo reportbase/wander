@@ -123,3 +123,6 @@ itself did not say so; memory did.
 little of it for the others.
 
 Known physics, read. No evidence for the stage, no new number (R1698).
+
+**Added to R1811** (24 December 2026; Tom: "yes, add the third kind to the ruling"). A count can also be drawn by
+chance, the amounts setting only how large it runs. That a K stays does not show it is handed.

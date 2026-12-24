@@ -116,8 +116,8 @@ Held, not ruled:
    point may be a band that depends on the past. What makes a K found or handed is ruled (R1811). Open: what says
    beforehand whether a found K will be a point or a band. Turbulent flow between turning cylinders keeps 6 rolls or 8
    by its past, so how much a thing is shaken does not say it (`plans/sixth-system.md`). Tried blind on twelve counts,
-   handed and found mixed (`plans/hof-plan.md`): all as sorted, and a sorter without the rule did as well. Left for
-   Tom: R1811 does not name a third kind, a count drawn by chance, nor say that staying does not show a K is handed.
+   handed and found mixed (`plans/hof-plan.md`): all as sorted, and a sorter without the rule did as well. A third
+   kind, a count drawn by chance, is now in R1811, on one case. Open: whether the three are all there are.
 
 From the Parts II and III read-through (23 Dec 2026):
 9. §8, "A is a zoom", says "the thumb places the read", where R1757 has the read counted in the thumb and never

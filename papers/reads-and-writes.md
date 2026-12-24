@@ -1048,9 +1048,9 @@ predictions none failed and four were not told. Then twelve counts were picked b
 mixed, and sorted before the answers were opened (`plans/hof-plan.md`). All twelve did as sorted, but so they did for
 a sorter who was not told the rule, so the rule puts in order what physics already knows and has not been shown to
 foretell anything. Two things came of it. That a count stays does not show it is handed: it stays too when what was
-changed is not one of the two amounts. And a count can be neither. Gas cooled in a ring holds a whole number of turns
-of its phase, none, one or two, one way round or the other, and which it is falls by chance each time; how fast it
-cools sets only how large they run (Corman and others 2014).
+changed is not one of the two amounts. And a count can also be drawn by chance, the amounts setting only how large it
+runs. Gas cooled in a ring holds a whole number of turns of its phase, none, one or two, one way round or the other,
+and which it is falls by chance each time; how fast it cools sets only how large they run (Corman and others 2014).
 
 *The coarse end can be J's.* A thing of m parts holds as a whole only if its parts are read finely enough (below, "J
 in an aggregate"), so J presses the parts' K from below while the jitter presses it from above. How large J is, is

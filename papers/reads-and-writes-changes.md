@@ -730,6 +730,10 @@ handed and found"). §4, "What makes a K found and not handed", says that the ru
 it, that staying does not show a K is handed, and that a count can be drawn by chance. Claim C4.19 and the state page
 with it, one reference.*
 
+*24 December 2026: R1811 names a third kind, a count drawn by chance, and says that staying does not show a K is
+handed (Tom: "yes, add the third kind to the ruling"). §4, "What makes a K found and not handed", and claim C4.19 with
+it.*
+
 *24 December 2026: R1809's sentence on the whole's criterion reworded (Tom: "update the chain"; of the reworded sentence
 offered, "Add and record"). §4, "If a thing is written in levels", now says the whole's criterion is put in and can be
 the whole's own J, so that no number is chosen, the parts' K a whole needs then growing as the cube of the whole's K

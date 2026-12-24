@@ -10605,12 +10605,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1811** (24 Dec 2026; Tom: "yes, work on what makes a system find its K"; "yes, test it on a sixth system"; of
   the wording offered, "yes, record the ruling"). The wording: a K is handed where it is a whole number already in
   the law, and found where it is what one amount is to another, with something against it on both sides; whether a
-  found K is a point or a band is open. A handed K stays when the amounts change; a found K moves with them. One end
-  alone is a limit. The other side is a push that never stops, or a failure at the coarse end, which in a thing of
-  parts can be J's. Rests on seven systems, five looked at first (`plans/own-k.md`) and two sorted before the search
-  (`plans/sixth-system.md`), none of the two handed, and on TEK's parts made by us (`runs/tek/`), which are no
-  evidence about the world. Known physics, read; the assembly not searched. Refines R1810, R1804, R1809. No new
-  number (R1698).
+  found K is a point or a band is open. Added the same day (Tom: "yes, add the third kind to the ruling"): a count
+  can also be drawn by chance, the amounts setting only how large it runs; that a K stays does not show it is
+  handed. The drawn kind rests on one case, the turns of phase round a ring of cooled gas (`plans/hof-plan.md`), and
+  the three are not shown to be all there are. A handed K stays when the amounts change; a found K moves with them.
+  One end alone is a limit. The other side is a push that never stops, or a failure at the coarse end, which in a
+  thing of parts can be J's. Rests on seven systems, five looked at first (`plans/own-k.md`) and two sorted before
+  the search (`plans/sixth-system.md`), none of the two handed, and on TEK's parts made by us (`runs/tek/`), which
+  are no evidence about the world. Known physics, read; the assembly not searched. Refines R1810, R1804, R1809. No
+  new number (R1698).
 - **R1810** (24 Dec 2026; Tom: "geometry can't do any tests or logic itself. as the cautchy stage and k slots are
   two fundamentaly different things. one is continuous and one is discrete. if k is too small, we get distortion.
   distortion is a subjective thing, that geometry can't evaluate alone."; of the ruling offered, "yes. it probably
@@ -13694,6 +13697,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   of cooled gas are drawn by chance. A control not told of the rule also got twelve, so the rule describes and is
   not shown to foretell. Staying does not show a K is handed. R1811 stands as worded; whether to add to it is left
   for Tom. No new number (R1698).
+- **R1811 added to** (24 Dec 2026; Tom: "yes, add the third kind to the ruling"): a count drawn by chance, and
+  staying no sign of a handed K. *Reads and Writes* §4, claim C4.19, the state page, CLAUDE.md.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
