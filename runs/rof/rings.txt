@@ -1,0 +1,11 @@
+ring: cost of a wave in kT; settling, and five of them (h); (b+a)/(b-a); the count bounded by (heated rings)
+  A: 2e+14; 4071 s, 5.7 h; 2.20; 1.7 to 5.2
+  B: 8e+12; 452 s, 0.6 h; 8.60; 6.8 to 20.3
+  C: 5e+13; 4071 s, 5.7 h; 2.20; 1.7 to 5.2
+  E: 2e+13; 4071 s, 5.7 h; 2.20; 1.7 to 5.2
+  L: 1e+12; 4071 s, 5.7 h; 2.20; 1.7 to 5.2
+  M: 8e+12; 2189 s, 3.0 h; 1.91; 1.5 to 4.5
+  F: 6e+16; 30 s; 1.67; speed put in
+  G: 2e+14; 88 s; 3.00; speed put in
+  I: 5e+02; not worked; 3.57; speed put in
+  J: 1e+14; not worked; 14.89; speed put in

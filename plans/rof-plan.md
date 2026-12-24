@@ -53,3 +53,20 @@ calls disturbed or irregular is not used for P1 or P2.
 Agreement would be known physics read in these terms and no evidence for the stage. The share of a wave's motion, a
 thousandth, is put in; the cost would have to be some million times smaller still to matter. That failures come
 together independently is R1812's premise and is not tried here.
+
+## The rings, worked before what was seen was opened
+
+Fourteen cases (`runs/rof/inputs.md`), ten of them given a cost and a shape (`runs/rof/rings.py`, `rings.txt`). In
+every one a wave costs far more than heat's 40, the least being the film I, about a tenth of a micrometre thick, whose
+speed is put in. So R1812 has heat move none of them. Which case may try which prediction is fixed here, from how each
+was run:
+
+| | Used | Why, and what is left out |
+| --- | --- | --- |
+| P1 | C2 (6 to 12 h), L's regular runs (2 h, then 7 h) | Only these are held past five settling times, 5.7 h in the wide ring. A's 3 h, C1's 4 h 40 min and E's hour are too short to count for it and will be told beside it; J gives no time |
+| P2 | none that can be leaned on | Only N had one ring swept at several rates, and its paper could not be opened. So P2 is not told unless some other case turns out to give two rates |
+| P3 | Rings: G1 against G2 (small waves of the flow's own), C1 stirred against not, F by its setting. Model: H1, H2 | H is a model with noise put in, so it is counted apart. E2's and M's uneven bottoms are the same at all times and shake nothing |
+| P4 | F (laboratory), H1 (model) | the only two that could give waits |
+| P5 | Heated rings by (b + a)/(b − a): B 8.6, then A, C, E and L 2.2, then M 1.9. All rings: J 14.9, B 8.6, I 3.5 and 2.8, G 3.0 | the heated ones first; rings of other kinds are counted apart, since other things differ too |
+
+K's ring has no walls, so it has no shape number. D is a computation of C's ring and is told beside C.
