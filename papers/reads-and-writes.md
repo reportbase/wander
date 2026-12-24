@@ -75,55 +75,32 @@ it is some of each. Neither can be had without the other, since the rate is the 
 and they are not two lots of one stuff. Every way the two can stand, from all height to all rate, is what this paper
 calls a relation space. How large the swing is does not enter.
 
-**Relation space.** Relation a and relation b and every way they can stand, from all a to all b, given at once (§1).
-The two are *anchored*, neither to be had without the other; *different*, not two lots of the same stuff (R1689); and
-*composed by the turn*, so that relating one way of standing to another leaves neither end where it was (§2). Only one
-relation space has been identified (R1692), and whatever two things are so related are a and b themselves, made of
-different stuff: a swing's height and rate, a direction's two components, a spin's two amplitudes (R1693, R1724). The
-place where the two are equal is the **nexus**.
-
-**One relation.** The paper calls a and b *facings*, and there may be more than two. A read is always one relation,
-home and what lies across, however many facings there are (§2; R1764). Home is the end a read is taken from. Which end
-that is, its orientation, is carried from read to read and by itself is no fact (§5; R1770, R1771). One of a counts as
-one of b, since a facing has no unit and none is preferred (R1761); that 1 is the read's unit, the **thumb**. How many
-facings there are makes the shape held whole, and no read can tell it. In space one home has a whole ring of reads,
-one toward each place across (§10; R1772), and they are taken one an act, each with all of K (R1780).
-
-**The read.** What is read is a relation space, and a **read** holds it whole: every way a and b can stand, at once,
-in K slots of equal weight (§3). K is the capacity to read. It is finite and the same whatever is out there, and its K
-places are joined, the last to the first, into a ring. One read leaves one bit, which side of the nexus.
-
-**The stage and the paint.** The weight a read lays on a relation space is always the same law, the Cauchy, and it is
-called the **stage** (§2). Whatever shows up there is the **paint**: where the swing is found, and how often, is the
-swing's affair and tells nothing of the stage. The weight is a premise, and is named as one (below); no data settle it
-(R1695).
-
-**The write, and the cycle.** A **write** is what the reads do not hold, kept in the world whether or not anyone knows
-it: which one of the K slots, or a size (§4; R1746). A thing is a write; a stone is one. It may be kept in part
-(R1750). Making one passes something on and makes nothing new (R1748). What does the keeping in general is not known,
-and what rests on it is provisional (R1713). No thing reads. A bit picked names two ends, and two ends are a relation
-space, the next read; so reads and writes go in a cycle (§5). That the world is made of such cycles is a separate
-hypothesis, and nothing here rests on it (§15; R1745).
-
-**A mechanism.** Take any two continuous things that something acts on alike, as gravity does on two weights, and tie
-them so that a + b = 1. Which way they tip drives the thumb to where the two are level, with neither size known, and
-the read is counted in it (§5a; R1755 to R1757). By itself it says nothing of a and b. It sets the unit, and is for
-reading other things against them (R1758). Its parts are old; put together so, they were not found, on a thin search.
-So the nexus is where relation space and the physical world meet: the exchange of a and b leaves it in place, and a
-balance finds it (R1765).
+**In the paper's words.** The first page says what is put in and what follows. Here are the words it leaves out. a and
+b are *facings*, and there may be more than two; a read is one relation all the same, home and what lies across (§2;
+R1764). They are *anchored*, neither to be had without the other; *different*, not two lots of the same stuff (R1689);
+and *composed by the turn* (§2). Only one relation space has been identified, and whatever two things are so related
+are a and b themselves in other stuff: a swing's height and rate, a direction's two components, a spin's two
+amplitudes (R1692, R1693). That one of a counts as one of b is the read's unit, the **thumb** (R1761). The law a read
+lays on a relation space, always the same, is the **stage**, and no data settle it (R1695). Whatever shows up there is
+the **paint**: where the swing is found, and how often, is the swing's affair (§2). A **write** is what the reads do
+not hold, kept in the world whether or not anyone knows it. A thing is a write; a stone is one, and no thing reads
+(§4; R1746). What does the keeping in general is not known, and what rests on it is provisional (R1713).
 
 **Two vantages** (§6). The **single vantage** (the SHV, single hemispherical vantage) faces one hemisphere, gives a
 and b no size, and reads how they stand. The **dual vantage** (the DHV, dual hemispherical vantage) holds both
-hemispheres and gives the 1 between a and b a length, a size A, written B = A (R1766); so it has amounts, a total, a
-mean, the circle and π. They are fundamentally different. They have shared every number that asks no completed whole,
-though they need not (R1615, R1710), and they part where a total, a mean or a record is needed.
+hemispheres and gives the 1 between a and b a length, a size A, written B = A (R1766). They are fundamentally
+different. They have shared every number that asks no completed whole, though they need not (R1615, R1710), and they
+part where a total, a mean or a record is needed.
+
+**A mechanism.** Take any two continuous things that something acts on alike, as gravity does on two weights, and tie
+them so that a + b = 1. Which way they tip drives the thumb to where the two are level, with neither size known (§5a;
+R1755 to R1758). So the nexus is where relation space and the physical world meet: the exchange of a and b leaves it
+in place, and a balance finds it (R1765).
 
 **The order.** Relation space comes before geometry (R1682). Part I is relation space, with no point, plane or length
-in it, and what follows from the single vantage: its finite capacity closes into a ring, and from there, with a few
-things put in and named (the premises below, and for the arithmetic a row of discrete things, same or different, and a
-mark), come both the Cauchy and the arithmetic of whole numbers (§5, §6a; R1716). Part II is geometry, which is a and
-b completed: directions from a point, the 1 between them given a length (R1694, R1766). Part III is physics, a and b
-met in other stuff, with their runs in the physics paper.
+in it. Part II is geometry, which is a and b completed: directions from a point, the 1 between them given a length
+(R1694, R1766). Part III is physics, a and b met in other stuff, with their runs in the physics paper. That the world
+is made of reads and writes in cycles is a separate hypothesis, and nothing here rests on it (§15; R1745).
 
 **What is claimed.** The thesis is reproduction: reaching known results, the dual vantage's, by the single vantage's
 route, and saying so (R1598). Part I commits to no number the classical account lacks (R1698), and that is said here
@@ -131,14 +108,12 @@ once for every passage of it. Every piece used is classical and is named where i
 presented as the series' own (R1650).
 
 What the series adds is a reading and a derivation. The reading is the assembly: one definition, relation a and
-relation b, from which one structure follows for every pair, read whole and sized by no one, with things kept apart as
-the writes it leaves. The derivation begins from the single vantage and from no whole, by relations composed, where
-classical takes the Cauchy as the law of a record (§2; R1699).
+relation b, from which one structure follows for every pair, with things kept apart as the writes it leaves. The
+derivation is the first page's: it begins from the single vantage and from no whole, by relations composed, where
+classical takes the Cauchy as the law of a record (§2; R1699), and the Cauchy is the weight that composition leaves
+unchanged (R1686). Its premises are named there and argued in §2 and §3. That no facing is preferred is partly true by
+definition (R1761).
 
-The derivation has two premises. One is that relations compose by recombining a and b linearly, or the conditions from
-which that follows (§2; R1741, R1742). The other is that the composition reaches every way of standing, the two ends
-included, which the joined ring gives (§3). The Cauchy is the weight that composition leaves unchanged (§2; R1686).
-That no facing is preferred is put in as well, partly true by definition, and it sets the thumb at 1 (§2; R1761).
 Neither the assembly nor the derivation was found stated, on a thin search, so both are new as such, on that search.
 Something is called new with its kind and its search named: a framing, an assembly, a derivation or a small result is
 new when it was not found on the search named; a number is new only when its prediction was written first and met, and
