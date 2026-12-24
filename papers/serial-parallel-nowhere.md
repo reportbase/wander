@@ -13298,6 +13298,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **Snapped headings, the held chain put to a task** (24 Dec 2026; Tom: "are we at the point we're we can put this
+  mechanism to do real work"; "try it in a clean demo"): `snap-path.html`; for engineering the chain is a working rule,
+  for physics not yet (R1698, R1802); a path of m turns snapped by the rule, 1.16√m times the heading's K, ends facing
+  another slot about a fifth of the time at every length (0.189 to 0.209, m 4 to 256, heading K 4 to 16) on a paint the
+  1.16 was not found on, where a fixed snap of 16 drifts from 0.12 to 0.92; noted in `plans/written-levels.md`; held
+  with R1809, not ruled.
 - **K flows up, held with R1809** (24 Dec 2026; Tom: "yes, which way K flows"; "ok"): added to
   `plans/written-levels.md`, not ruled: parts are written first, so the parts' K bounds every level above, a level of m
   holding only at K up to about K_below / 1.16√m; read downward the inequality is a condition, nothing handing K down;

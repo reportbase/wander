@@ -125,6 +125,17 @@ needed for the top, which the parts' K sets; a level can always be read coarser 
 chain sooner, and where a cost is put in the economy still sets the sweet spot. On a criterion (a fifth missed),
 independent errors and parts four at a time; scratch run (3,000 draws), not saved as a check.
 
+**Put to a task: snapped headings** (Tom: "are we at the point we're we can put this mechanism to do real work"; "try it
+in a clean demo"). For engineering the held chain is a working rule; for physics not yet, the 1.16 being the criterion's
+(R1802), the errors' independence put in, and no number of the series' own (R1698). `snap-path.html` puts it to drawing
+with snapped headings: a path of m turns, each snapped to K directions, its last heading read at the heading's K.
+Snapped by the rule, round(1.16√m × the heading's K), the path ends facing another slot 0.189 to 0.209 of the time for
+every m from 4 to 256 and every heading K of 4, 8 and 16 (20,000 paths each), with turns spread within a third of a half
+turn either way, not over the whole half turn the 1.16 was found on; snapped at a fixed 16 it runs from 0.12 to 0.92. So
+the rule carries to a paint it was not found on, as it should, the lumping error being even over a slot whatever the
+paint once the slots are finer than its spread. Classical as a rule (word-length choice; half a bit more per doubling of
+terms, Widrow 1956). A browser that zooms into a list is not this: reads one inside another lose nothing (R1795).
+
 ## If ruled
 
 §4 beside "J in an aggregate" and "J and the count of facings"; the scratch run saved as a check in

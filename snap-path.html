@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Snapped headings: how fine the parts</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as two-toolbars.html. A demo carries no text (CLAUDE.md, 21 Dec 2026): title, controls, figures,
+   numbers, and the link to Reads and Writes. The account is plans/written-levels.md, held (R1809, not ruled). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3;
+  --chip: #eef0f3; --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --a: #2a5cff; --b: #ff3228;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a;
+  --chip: #232831; --line: #6b7280; --on: #e9ebef; --on-fg: #111317; color-scheme: dark } }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 1100px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: flex-end; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl > span { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.pair { display: grid; grid-template-columns: 2fr 1fr; gap: 18px; }
+@media (max-width: 760px) { .pair { grid-template-columns: 1fr; } }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; display: flex;
+  flex-direction: column; gap: 10px; min-width: 0; }
+canvas { display: block; width: 100%; }
+#path { aspect-ratio: 16 / 10; }
+#dial { aspect-ratio: 1; }
+.stats { display: flex; gap: 22px; flex-wrap: wrap; font-variant-numeric: tabular-nums; }
+.stat { display: flex; flex-direction: column; gap: 2px; }
+.stat b { font: 600 26px/1 var(--display); }
+.stat span { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.stat b.over { color: var(--b); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Snapped headings: how fine the parts</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/plans/written-levels.md" target="_blank" rel="noopener">Written levels</a>
+  </header>
+
+  <div class="controls">
+    <div class="ctl"><span id="lm">Segments, m</span><div class="seg" id="segM" role="group" aria-labelledby="lm"></div></div>
+    <div class="ctl"><span id="lw">The heading's K</span><div class="seg" id="segW" role="group" aria-labelledby="lw"></div></div>
+    <div class="ctl"><span id="lp">Each turn snapped to K</span><div class="seg" id="segP" role="group" aria-labelledby="lp"></div></div>
+  </div>
+
+  <div class="pair">
+    <div class="figure"><canvas id="path" aria-label="A path of m segments: each turn as drawn, and each turn snapped"></canvas></div>
+    <div class="figure"><canvas id="dial" aria-label="The path's last heading on a ring of K slots: as drawn, and as snapped"></canvas></div>
+  </div>
+  <div class="stats">
+    <div class="stat"><b id="miss">–</b><span>ends facing another slot</span></div>
+    <div class="stat"><b id="kp">–</b><span>K at the turns</span></div>
+    <div class="stat"><b id="mmax">–</b><span>longest path that holds</span></div>
+    <div class="stat"><b id="n">0</b><span>paths</span></div>
+  </div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // ── The model, as nested-levels.html's and R1804's, at one level. A path of m segments; each segment turns by a
+  // relation drawn freely (a turn within a third of a half turn either way). Turns compose by adding. Snapping a turn
+  // to K keeps its slot: K directions round the whole turn, the turn taken at its slot's middle, the write. The path's
+  // last heading is read at the heading's K; the path "holds" when the snapped last heading lies in the same slot as
+  // the drawn one. "By the rule": the turns snapped at about 1.16√m times the heading's K, the held chain's 1.16 for a
+  // fifth missed (plans/written-levels.md); a criterion, the comparer's. ──
+  var TAU = 2 * Math.PI, SPREAD = Math.PI / 3;
+  var wrap = function (h) { h %= TAU; return h < 0 ? h + TAU : h; };
+  var slot = function (h, K) { return Math.min(K - 1, Math.floor(wrap(h) / (TAU / K))); };
+  var snap = function (t, K) { var w = TAU / K; return Math.round(t / w) * w; };    // to the nearest of K directions
+  function rng(seed) { var a = seed >>> 0; return function () {
+    a = (a + 0x6D2B79F5) >>> 0; var t = a; t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+
+  var Q = new URLSearchParams(location.search);
+  var MS = [4, 16, 64, 256], WS = [4, 8, 16], PS = [8, 16, 32, 64, 128, 256, 0];       // 0: by the rule
+  var st = { m: 16, Kw: 8, Kp: 0 };
+  if (MS.indexOf(+Q.get('m')) >= 0) st.m = +Q.get('m');
+  if (WS.indexOf(+Q.get('K')) >= 0) st.Kw = +Q.get('K');
+  if (PS.indexOf(+Q.get('snap')) >= 0) st.Kp = +Q.get('snap');
+  var rule = function () { return Math.max(2, Math.round(1.16 * Math.sqrt(st.m) * st.Kw)); };
+  var Kp = function () { return st.Kp || rule(); };
+
+  function path(R) {
+    var h0 = R() * TAU, t = [], s = [], ht = h0, hs = h0;
+    for (var i = 0; i < st.m; i++) { var u = (R() * 2 - 1) * SPREAD; t.push(u); s.push(snap(u, Kp())); ht += u; hs += s[i]; }
+    return { h0: h0, t: t, s: s, ht: ht, hs: hs, miss: slot(ht, st.Kw) !== slot(hs, st.Kw) };
+  }
+
+  function seg(id, items, get, set) {
+    var el = document.getElementById(id); el.innerHTML = '';
+    items.forEach(function (it) {
+      var b = document.createElement('button'); b.textContent = it[1];
+      b.setAttribute('aria-pressed', String(get() === it[0]));
+      b.onclick = function () { set(it[0]); build(); };
+      el.appendChild(b);
+    });
+  }
+  var count = { n: 0, w: 0 }, live = rng(1809), shown = null, shownAt = 0;
+  function build() {
+    seg('segM', MS.map(function (m) { return [m, String(m)]; }), function () { return st.m; }, function (v) { st.m = v; });
+    seg('segW', WS.map(function (k) { return [k, String(k)]; }), function () { return st.Kw; }, function (v) { st.Kw = v; });
+    seg('segP', PS.map(function (k) { return [k, k ? String(k) : 'by the rule, ' + rule()]; }), function () { return st.Kp; },
+      function (v) { st.Kp = v; });
+    count.n = count.w = 0; shown = path(live); shownAt = performance.now();
+    history.replaceState(null, '', '?m=' + st.m + '&K=' + st.Kw + (st.Kp ? '&snap=' + st.Kp : ''));
+    draw();
+  }
+
+  var css = function (n) { return getComputedStyle(document.documentElement).getPropertyValue(n).trim(); };
+  function fit(cv) { var r = cv.getBoundingClientRect(), d = window.devicePixelRatio || 1;
+    cv.width = Math.round(r.width * d); cv.height = Math.round(r.height * d);
+    var g = cv.getContext('2d'); g.setTransform(d, 0, 0, d, 0, 0); return { g: g, W: r.width, H: r.height }; }
+  function trace(turns, h0) { var x = 0, y = 0, h = h0, pts = [[0, 0]];
+    for (var i = 0; i < turns.length; i++) { h += turns[i]; x += Math.cos(h); y += Math.sin(h); pts.push([x, y]); } return pts; }
+  function draw() {
+    if (!shown) return;
+    var P = fit(document.getElementById('path')), g = P.g, a = trace(shown.t, shown.h0), b = trace(shown.s, shown.h0);
+    var all = a.concat(b), x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
+    all.forEach(function (p) { x0 = Math.min(x0, p[0]); x1 = Math.max(x1, p[0]); y0 = Math.min(y0, p[1]); y1 = Math.max(y1, p[1]); });
+    var sc = Math.min((P.W - 40) / Math.max(1, x1 - x0), (P.H - 40) / Math.max(1, y1 - y0));
+    var X = function (p) { return [P.W / 2 + (p[0] - (x0 + x1) / 2) * sc, P.H / 2 - (p[1] - (y0 + y1) / 2) * sc]; };
+    g.clearRect(0, 0, P.W, P.H); g.lineJoin = 'round'; g.lineCap = 'round';
+    [[a, css('--line'), 3], [b, shown.miss ? css('--b') : css('--a'), 2]].forEach(function (L) {
+      g.strokeStyle = L[1]; g.lineWidth = L[2]; g.beginPath();
+      L[0].forEach(function (p, i) { var q = X(p); if (i) g.lineTo(q[0], q[1]); else g.moveTo(q[0], q[1]); }); g.stroke();
+    });
+    var s0 = X([0, 0]); g.fillStyle = css('--fg'); g.beginPath(); g.arc(s0[0], s0[1], 4, 0, TAU); g.fill();
+
+    var D = fit(document.getElementById('dial')), d = D.g, cx = D.W / 2, cy = D.H / 2, r = Math.min(cx, cy) - 14;
+    d.clearRect(0, 0, D.W, D.H);
+    var K = st.Kw, ka = slot(shown.ht, K);
+    for (var j = 0; j < K; j++) {                              // the heading's K slots round the whole turn
+      d.beginPath(); d.arc(cx, cy, r, -(j + 1) * TAU / K, -j * TAU / K); d.arc(cx, cy, r * 0.72, -j * TAU / K, -(j + 1) * TAU / K, true);
+      d.closePath(); d.fillStyle = j === ka ? css('--chip') : css('--panel'); d.fill(); d.strokeStyle = css('--hair'); d.lineWidth = 1; d.stroke();
+    }
+    var tip = function (h, rr) { return [cx + rr * Math.cos(h), cy - rr * Math.sin(h)]; };
+    var e = tip(shown.ht, r + 6); d.strokeStyle = css('--fg'); d.lineWidth = 2; d.beginPath(); d.moveTo(cx, cy); d.lineTo(e[0], e[1]); d.stroke();
+    var f = tip(shown.hs, r * 0.86); d.fillStyle = shown.miss ? css('--b') : css('--a'); d.beginPath(); d.arc(f[0], f[1], 6, 0, TAU); d.fill();
+  }
+  function stats() {
+    var r = count.n ? count.w / count.n : NaN, el = document.getElementById('miss');
+    el.textContent = count.n ? r.toFixed(3) : '–'; el.classList.toggle('over', count.n > 500 && r > 0.22);
+    document.getElementById('kp').textContent = Kp();
+    var mm = Math.floor(Math.pow(Kp() / (1.16 * st.Kw), 2));       // K flows up: the longest path the turns' K holds
+    document.getElementById('mmax').textContent = mm < 1 ? '0' : mm.toLocaleString();
+    document.getElementById('n').textContent = count.n.toLocaleString();
+  }
+  var last = 0;
+  function tick(now) {
+    for (var i = 0; i < Math.max(4, Math.round(4000 / st.m)); i++) { var p = path(live); count.n++; if (p.miss) count.w++; }
+    if (now - shownAt > 1400) { shown = path(live); shownAt = now; draw(); }
+    if (now - last > 300) { last = now; stats(); }
+    requestAnimationFrame(tick);
+  }
+  window.addEventListener('resize', draw);
+  window.__snap = { st: st, count: count, rule: rule, path: path, rng: rng,
+    rate: function (m, Kw, Kp2, T) { var o = [st.m, st.Kw, st.Kp]; st.m = m; st.Kw = Kw; st.Kp = Kp2; var R = rng(7), w = 0;
+      for (var i = 0; i < T; i++) if (path(R).miss) w++; st.m = o[0]; st.Kw = o[1]; st.Kp = o[2]; return w / T; } };
+  build();
+  requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>
