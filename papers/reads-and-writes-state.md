@@ -114,7 +114,9 @@ Held, not ruled:
 8. R1810's expectation, held: that the K at which a thing holds differs widely between physical systems, that some
    systems find their own K and others are handed it, and that the point may be a band that depends on the past. It
    rests on five systems (`plans/own-k.md`): two find a count, one of them within a band; one is told only how fine it
-   may be; two do not find one. What makes a system the one kind or the other is not known.
+   may be; two do not find one. What makes a system the one kind or the other has a reading, not ruled (§4, "What
+   makes a K found and not handed", C4.19): found where K moves with the amounts and something works against it on
+   both sides.
 
 From the Parts II and III read-through (23 Dec 2026):
 9. §8, "A is a zoom", says "the thumb places the read", where R1757 has the read counted in the thumb and never

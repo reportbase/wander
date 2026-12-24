@@ -84,6 +84,8 @@ These are readings of known physics in the series' terms. Physics gives each of 
 the stage and there is no new number (R1698).
 R1810 was reworded to say so the same day (Tom: "yes, reword the ruling"): some systems find their own K, others are
 handed it, and the point may be a band that depends on the past. Still expected, not shown.
+What sorts them was worked on next (`plans/tek-plan.md`): a K is found where it moves with the amounts and something
+works against it on both sides.
 
 ## Not looked at
 

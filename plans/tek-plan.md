@@ -58,3 +58,33 @@ Predictions, from `runs/tek/predict.py` (output beside it), which works each wal
   largest is 92. At the K where they meet both chances are 0.168 and 0.238. Kill: either more than 0.01 off, or a K for 184.
 
 T1 differs from SCM, where a push and one end gave K as one over the jitter. Here two ends give one over its root.
+
+## Run 1, 24 December 2026
+
+`runs/tek/tek.py`, output `tek.txt`, 15 s. The plan and its numbers were committed first (1c0b252). **All four held.**
+
+- *T1.* *Each* rested at 20.51, 40.85 and 81.57, and at 30.01, 57.36 and 81.14 for 1, 16 and 64 parts; all within
+  0.3%.
+- *T2.* *Often* came to 21.7 and 21.4 from below, 78.2 and 78.7 from above, and 30, 45 and 60 did not move.
+- *T3.* *Often* 60, 26.2, 26.2. *Each* 40.9, 23.7, 40.9.
+- *T4.* 46 parts: 0.1688 and 0.1643 where the two meet, and K from 64 to 80 held (steps of 8). 184 parts: 0.2385 and
+  0.2362, and no K from 40 to 160 held.
+
+## What it says
+
+The two chances were worked out by hand and the run drew the parts, so what was tested is the working and not the
+world. What is the reading's own is the sorting: what K moves with, one side or two, left alone or not. Held against
+the five systems (`plans/own-k.md`) it sorts them as the survey did: the grain and the sheet of magnets handed, the
+crystal's faces and the ring of fluid found, the fluid a band. It was made with the five in view, so that is no test.
+A test would be a sixth system, sorted before its count is looked up; ratios that lock (a planet's turning to its
+orbit) are one not yet looked at.
+
+The largest size hangs on the fifth. With the criterion q it is m near (q²/(0.26 Kw s))², so it goes as one over the
+square of the jitter whatever q is, and its number is the criterion's (R1802). Writing the thing in levels does not
+get round it, since the parts' K bounds every level above (R1809). It takes the parts' errors as independent, which is
+physics' to say.
+
+*Known before.* A pattern that repeats has a band of lengths that hold (Eckhaus 1965, not opened). Let one end of the
+pattern fade out slowly, so that waves can come and go there, and at most one length holds (Kramer, Ben-Jacob, Brand
+and Cross 1982, the abstract). That is the band closing to a point when a K that holds is no longer left alone. The
+balance of two errors, one falling with K and one rising, is an everyday one. The assembly was not searched.

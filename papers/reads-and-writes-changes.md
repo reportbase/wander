@@ -713,3 +713,7 @@ count, the first within a band. Claim C4.18 with it, and one reference. A readin
 *24 December 2026: R1810 reworded (Tom: "yes, reword the ruling"). §4, "Whether K is too small is physics' to say":
 what is expected is now that some systems find their own K and others are handed it, and that the point may be a band
 that depends on the past, where it said each finds its own. Claim C4.18 with it.*
+
+*24 December 2026: what makes a K found (Tom: "yes, work on what makes a system find its K"). §4 gains "What makes a K
+found and not handed" and "The coarse end can be J's", after "Whether K is too small is physics' to say". Claims C4.19
+and C4.20, two references. A reading and a synthetic run; no ruling.*
