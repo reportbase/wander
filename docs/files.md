@@ -1,3 +1,10 @@
+*`plans/row-and-mark.md` (24 Dec 2026, Tom: "yes, work out whether they come from the record"; not ruled).* Whether
+the row, the mark and *same or different* that R1716 puts in for the whole numbers are the record's. They need not be:
+the mark is a ring's home, same or different is the read's, and one ring's places lie among another's exactly where
+the first count divides the second. What a row takes is a step taken again that never comes back; the four things on
+the first page use *again* already, and it is not derived. A record can be a row where it keeps what its places leave
+together; that only a record can (R1704) is not shown. The paper is unchanged. `runs/row-and-mark/check.py`.
+
 *The scrolling explainers retired (24 Dec 2026, Tom: "retire them.").* The nineteen explainers written in draw from the
 essays (29 Oct to 25 Nov) had fallen behind the corrected essays, which are working notes for AI now. `explainers.html` is
 gone, with its links on `essays.html` and `demos.html` and its part of the smoke test; draw takes the scenes down in its own
