@@ -89,3 +89,6 @@ wait if a whole count stands between them, and if none does the count goes back 
 
 The rule that K moves by one a block is put in, and with it the clock's beat of one block. The streams are made by us
 and are no evidence about the world. No new number (R1698).
+
+**Ruled, 24 December 2026** (R1812; Tom: "yes, change the last sentence of R1812"): the wording above. Where this page
+says R1812 lacks it, that was so when it was scored.
