@@ -10602,11 +10602,6 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   comparer's criterion; the √n is not. Checked in `runs/facings-write/aggregate.py`: 3.4 and 8.25 times finer for a
   fifth and a tenth missed, levelling off from 2 to 128 facings across; K telling the count growing as (n − 1)^0.52 to
   0.54, n·J level. Classical pieces, the assembly not searched. Refines R1807, R1804, R1659. No new number (R1698).
-- **The physics paper's small items put right** (24 Dec 2026; Tom: "yes, work through the physics paper corrections"; no
-  ruling). The 77 items of `plans/physics-paper-check.md`, each checked against its run, plan or *Reads and Writes*
-  before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
-  (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
-  made and no run's record changed.
 - **R1812** (24 Dec 2026; Tom: "yes, work on point or band"; of the wording offered, "yes, record the ruling"). The
   wording: point and band are one thing; a found K moves when enough failures come together, so it is a band to a
   wait too short for that and a point to a longer one; how many must come together, and how likely each is, are the
@@ -13353,6 +13348,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **The physics paper's small items put right** (24 Dec 2026; Tom: "yes, work through the physics paper corrections"; no
+  ruling). The 77 items of `plans/physics-paper-check.md`, each checked against its run, plan or *Reads and Writes*
+  before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
+  (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
+  made and no run's record changed.
 - **CFK run 6, what picks the point: four held, W1 killed** (24 Dec 2026; Tom: "plan what picks the point"; predictions
   committed first, d59523f): closed as handed, the nest keeps log₂ q₂ + 0.4 log₂ K₃ act by act, set by the start and the
   step ratio, and rests where that line meets the ridge (8, 16, 24, 32 met within 4%; the same start with the step
