@@ -1,0 +1,12 @@
+NTS run 4: the moved mark; run 3's streams read by two moved-pivot cycles, the pivot starting at 1/2 and at u(L = 1)
+step 0.01:
+  start 0.500000: crossings missed, nexus 0.0249, L=1 0.0061, L=-1 0.0058, all acts 0.0059; crossings per seed 11106, 7141, 7056; an exact edge near the nexus 0.0782, near L=1 0.0000; depth at 1.5-2 less at the nexus +0.710 (law +0.750)
+  start 0.775583: crossings missed, nexus 0.0140, L=1 0.0214, L=-1 0.0032, all acts 0.0059; crossings per seed 11106, 7141, 7056; an exact edge near the nexus 0.0000, near L=1 0.0745; depth at 1.5-2 less at the nexus +0.713 (law +0.750)
+step 0.003:
+  start 0.500000: crossings missed, nexus 0.0158, L=1 0.0003, L=-1 0.0007, all acts 0.0017; crossings per seed 3253, 2368, 1828; an exact edge near the nexus 0.0631, near L=1 0.0000; depth at 1.5-2 less at the nexus +0.746 (law +0.754)
+  start 0.775583: crossings missed, nexus 0.0009, L=1 0.0123, L=-1 0.0046, all acts 0.0017; crossings per seed 3253, 2368, 1828; an exact edge near the nexus 0.0000, near L=1 0.0307; depth at 1.5-2 less at the nexus +0.755 (law +0.754)
+step 0.001:
+  start 0.500000: crossings missed, nexus 0.0174, L=1 0.0000, L=-1 0.0000, all acts 0.0006; crossings per seed 743, 830, 692; an exact edge near the nexus 0.0649, near L=1 0.0000; depth at 1.5-2 less at the nexus +0.767 (law +0.757)
+  start 0.775583: crossings missed, nexus 0.0000, L=1 0.0154, L=-1 0.0003, all acts 0.0006; crossings per seed 743, 830, 692; an exact edge near the nexus 0.0000, near L=1 0.0754; depth at 1.5-2 less at the nexus +0.782 (law +0.757)
+counts agree with the slot in 240000000 of 240000000 acts
+verdict: Y1 held, Y2 held, Y3 held, Y4 held
