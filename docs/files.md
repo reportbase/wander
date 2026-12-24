@@ -1,3 +1,11 @@
+*`plans/nts-plan.md` and `runs/nts/` (24 Dec 2026, Tom: "what's next"; "plan the nexus between two streams"; held, not
+ruled).* NTS run 1: the nexus between two streams. Two amounts, ln a = c − L/2 and ln b = c + L/2, with a shared walk c
+and their own parts in L; RTM's moved-pivot cycle reads the relation u = (2/π) atan(b/a), and as the baseline a against
+a fixed unit. The law's depth is taken act by act from the step in u, sech(X)/π times the step in the logarithm, from
+the streams alone. Four predictions committed first (5a8dfe5), all held: both cycles on the act-by-act law; with a
+shared part ten times the own parts the relation 1.0 to 1.7 bits deeper, as the laws give; the held stream in the
+first-passage shape. The stream never crossed its nexus. Script `nts.py`, output `run1.txt`, reproduced by diff.
+
 *`plans/to-do.md` (24 Dec 2026, Tom: "first create a project to do list for things you need me to obtain or people we
 should contact").* What only Tom can get and who to ask: books, papers behind a login, people, each with what it would
 settle. A session that is blocked on such a thing adds a line there; rulings waiting on Tom stay on the state page.

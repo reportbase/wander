@@ -13618,6 +13618,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **NTS run 1, the nexus between two streams: all four held** (24 Dec 2026; Tom: "plan the nexus between two streams";
+  `plans/nts-plan.md`, `runs/nts/nts.py`, `run1.txt`; predictions committed first, 5a8dfe5): RTM's moved-pivot cycle on
+  the share of two amounts, against the same cycle on one amount read against a fixed unit; both held to the act-by-act
+  first-passage law (N1, N2, within 0.16 and 0.43 bits); with a shared part ten times the own parts the relation held
+  1.0 to 1.7 bits deeper, as the laws give (N3); the held stream in the first-passage shape on the relation (N4); with
+  nothing shared the relation about a quarter bit shallower; the stream never crossed its nexus; held, not ruled.
 - **R1708 extended: the record places nearer on a moving stream** (24 Dec 2026; Tom, of the sentence offered in the
   chain's sixth update, "Add and record"): §4 "Parallax compares pointers" adds that against a moving stream the record
   of the pivot's moves places the stream nearer than the fixed grid's slot; C4.27; recorded under R1708, no new number.

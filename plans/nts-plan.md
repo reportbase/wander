@@ -71,3 +71,36 @@ unchanged; common-mode rejection); what is tested is whether the cycle's depth f
 which streams in the world share a part.
 
 ## Runs
+
+### Run 1 (24 Dec 2026)
+
+`python3 -I runs/nts/nts.py | diff - runs/nts/run1.txt` (5 min), reproduced by diff. **All four held.**
+
+- **N1 held.** The relation cycle's depth against the act-by-act law: 7.047 against 7.065 and 7.060 against 7.023 at σ_i
+  = 10⁻⁴ (shared part ten times, none), 8.660 against 8.607 and 8.605 against 8.600 at 10⁻⁵, 10.108 against 10.263 and
+  10.197 against 10.264 at 10⁻⁶. Within 0.16 bits everywhere, within 0.07 above 10⁻⁶.
+- **N2 held.** The baseline's: 6.000 against 6.007 and 7.172 against 7.205; 6.940 against 6.949 and 8.836 against 8.837;
+  8.686 against 8.582 and 10.070 against 10.499, the last 0.43 below, inside the band.
+- **N3 held.** With the shared part, the relation deeper than the baseline by 1.047, 1.720, 1.421 bits against the laws'
+  1.058, 1.658, 1.681.
+- **N4 held.** On the relation the held stream's root mean square e/w is 0.2201 to 0.2393, inside [0.2176, 0.2887].
+
+Seen after, not predicted: the law's gap at 10⁻⁴ is 1.06, not the 1.68 worked at the start: the shared walk carried a
+far from 1/√3 over the run, and the act-by-act law followed it. With no shared part the relation is shallower than the
+baseline by 0.11 and 0.23 at 10⁻⁴ and 10⁻⁵, as the law has it (0.18, 0.24); at 10⁻⁶ it is deeper by 0.13 against the
+law's −0.24, the slowest drift's seeds spreading by half a bit. The relation never crossed its nexus (b stayed greater
+than a in every act): the cycle placed the share on one side of the nexus throughout, a test of the relation's depth and
+not of crossing. The record's error in u, with the shared part, is 2.0 × 10⁻³ on the relation against 4.9 × 10⁻³ on the
+baseline at 10⁻⁴.
+
+**What it shows.** A cycle reading the share of two amounts, told nothing of either, holds the depth the share's own
+movement gives, by the same first-passage law as on one direction. What the two streams share leaves the share, and so
+leaves the cycle's depth: with a shared part ten times their own, the relation is held 1.0 to 1.7 bits deeper than
+either amount read against a fixed unit. With nothing shared it is held about a quarter of a bit shallower, since the
+relation carries both own parts. The cycle finds what is steady between two streams by reading their relation, with no
+free parameter.
+
+**What it is not.** The series' own model, the shared part put in by construction, Gaussian steps in the logarithms;
+nothing of which streams in the world share a part. That a ratio cancels a common factor is classical (common-mode
+rejection); the assembly with the cycle is not searched.
+
