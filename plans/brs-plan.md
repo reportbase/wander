@@ -208,3 +208,32 @@ home, and the floor holds it (run 2). Unwritten it is still, its reads alike, at
 takes, and the quarter is best because its excursions last. Nothing here is the stage's: the far pans' paint, the mark's
 mean and the excursions are the stream's and the play's (R1699), and the browse is not a search (§5).
 
+
+### Run 4: predictions (24 Dec 2026, Tom: "plan BRS run 4, why the half's excursions are short"; written and committed before the run)
+
+**The argument.** An excursion begins when a write flips the next act and the browse keeps a slot outside the corners,
+multiplying the thumb by its middle, |mid| > 1. Which outer slot it keeps sets how far up it goes: just past the corner
+the thumb grows by little, near the horizon by much. The half's mark covers the next read out to its corners, so what
+is left bright by home lies just across them; the deeper beams then keep a slot just past the corner, the step out is
+small, and a browse a small step above the floor is back on bright paint soon. The quarter's mark leaves the band from
+√2 − 1 thumbs out to the corners bright; a flip under it happens only when the outer pans outweigh that band too, and
+the slot kept can lie further out. So: the half's excursions are short because they are shallow.
+
+**Measured** (run 3's set: K 8 to 128, the six shares, KSW's five streams, 2,000 acts). Per excursion, an act leaving
+the floor until the act back at it:
+- **first step:** the slot kept on leaving, counted outward from the corner (1 the first slot past it), and the
+  thumb's growth on that act, log₁₀ |mid|;
+- **height:** the highest the thumb reaches above the floor, in decades;
+- **length:** acts above the floor, as in run 3.
+
+**Predictions.**
+- **E1.** At every K from 16 to 128, the median first step is smaller at f = 1/2 than at f = 1/4 (log₁₀ |mid|, the median
+  over all of a share's excursions in the five streams).
+- **E2.** At every K from 16 to 128, the median height is lower at f = 1/2 than at f = 1/4.
+- **E3.** At every K from 16 to 128, at f = 1/2, at least half of the excursions leave by the first slot past the corner;
+  at f = 1/4, fewer than a third.
+- **E4.** At every K from 16 to 128, over the excursions of all six shares, length rises with height: Spearman's rank
+  correlation at least 0.6.
+
+**Kills.** E1 or E3 killed: the half does not leave by a smaller step. E2 killed: its excursions are not shallower. E4
+killed: how long an excursion lasts is not how high it goes.
