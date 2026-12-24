@@ -112,12 +112,15 @@ Held, not ruled:
    `plans/scr-plan.md`) the wait closes the band in large thin ones, and in small ones the ends come within one count,
    which R1812 now says too. Not shown: that the turning cylinders' rolls are kept so. Tried blind on twelve counts,
    handed and found mixed (`plans/hof-plan.md`): all as sorted, and a sorter without the rule did as well. A third
-   kind, a count drawn by chance, is now in R1811, on one case. Open: whether the three are all there are. Tried on
-   the turning ring of fluid, a K (C4.23; `plans/rof-plan.md`), a quiet ring's band does not wear with the wait, as
-   the law has it. Some quiet rings go back and forth between two counts. On parts made by us (C4.24;
-   `plans/pbc-plan.md`) a band with no whole count between its close ends does so and never rests, which R1812 now
-   says too. Open: which the fluid's rings are; no published timing found is long enough to tell, and the words found
-   ("irregular", "non-periodic") lean against a clock (`plans/baf-plan.md`).
+   kind, a count drawn by chance, is now in R1811, on three cases, one of them a K. Whether the three are all there
+   are was looked at (`plans/kinds-of-count.md`): a count its past tells and one the amounts pick from a few in the
+   law are missing, and one flow has its count told in three ways at three settings, so they say what tells a count
+   and are not kinds of it. A wording is offered and not ruled. Tried on the turning ring of fluid, a K (C4.23;
+   `plans/rof-plan.md`), a quiet ring's band does not wear with the wait, as the law has it. Some quiet rings go back
+   and forth between two counts. On parts made by us (C4.24; `plans/pbc-plan.md`) a band with no whole count between
+   its close ends does so and never rests, which R1812 now says too. Open: which the fluid's rings are; no published
+   timing found is long enough to tell, and the words found ("irregular", "non-periodic") lean against a clock
+   (`plans/baf-plan.md`).
 
 From the Parts II and III read-through (23 Dec 2026):
 5. §16, "What counts", quotes Tom's "The stretch goal is new results, and that now seems more and more likely", which
