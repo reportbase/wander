@@ -11,7 +11,10 @@ from its middle is π²/(8J(2ⁿ)) ≈ 1.5·4ⁿ acts. Four predictions committe
 cadences of 10, 20, 40 and 80 minutes (Z1 held, 1.87 to 1.52 bits); its slope across cadences (Z2 killed, −0.118 against
 −0.227); the count the address in every act (Z3); deeper in a steadier wind (Z4 held, 1.48, 1.86, 2.28 by thirds of
 speed). The direction jumps rather than diffuses (seen after); it holds about two bits, never a byte. Script `mbm.py`,
-output `run1.txt`, reproduced by diff.
+output `run1.txt`, reproduced by diff. MBM run 2 (`mbm2.py`, `run2.txt`; predictions 714cc8d): why the depth moved less
+across cadences than the law gave. The cycle missed 2.59 to 1.33 times the law's rate from 10 to 80 minutes; on the same
+steps shuffled the excess went (X4 held); the vane jittering about a heading was killed (X1, X2), and shuffling did not
+mend the slope (X3 killed). Seen after (`spells.py`, `spells.txt`): the step sizes cluster in spells, +0.43 at lag 1.
 
 *`plans/mby-plan.md` and `runs/mby/` (24 Dec 2026, Tom: "let's explore how bytes are built up with read and write
 cycle"; "plan the moving byte"; held, not ruled).* MBY run 1: a byte built against a moving stream. The cycle holds n

@@ -101,3 +101,64 @@ acts, near two years, to leave a 1/256 slot from its middle.
 passages, so the run tests the cycle's mechanism on a real movement, not a prediction of the wind; the closure on J a
 premise.
 
+
+### Run 2: predictions (24 Dec 2026, Tom, of working out why the depth moves less across cadences than the law gave: "yes"; written and committed before the run)
+
+**Worked from run 1's output alone** (no new reading of the stream): at the depth found, the cycle's miss rate,
+(misses/J)·J(2ᵐ), over the law's rate there, π²/(8T(2⁻ᵐ)), is 2.59, 2.06, 1.64, 1.33 at cadences 1, 2, 4, 8. MBY's
+Gaussian cycle at a like depth (σ = 10⁻², 2.59 bits) gave 1.53. With T going as w^1.2 here, the depth moves by
+−log₂(ratio)/(2 + 1.2) for a ratio, so a ratio halving from cadence 1 to 8 lifts the depth found against n_m by about
+0.3 bit: the 0.33 seen. So Z2's gap is the cycle missing more than the law at short cadences, the excess fading as the
+act lengthens.
+
+**The reading to test.** A vane's direction jitters about a heading: a step one way is followed by one back. When the
+cycle's slot edge lies near the stream, the jitter carries it across and back, act after act, misses the law's first
+passage from the middle does not count. Over a longer act the jitter is averaged into the heading's own wander and the
+steps lose their memory. If so, the excess is in the order of the steps, not in their sizes: rebuilt from the same
+one-act steps in shuffled order, the stream should lose the excess, and the law should follow it across cadences.
+
+- **X1 (the steps jitter).** The lag-1 correlation of the one-act steps (round the circle) is negative, and at cadence 8
+  (steps of 8 rows) smaller in size than at cadence 1.
+- **X2 (the misses re-cross).** The share of the cycle's misses (after the first tenth) that come within 3 acts of its
+  previous miss falls from cadence 1 to 2 to 4 to 8.
+- **X3 (the order is the cause).** On the stream rebuilt from its own one-act steps in shuffled order (five shuffles,
+  the first direction kept; the same steps, their order lost), with n_m from the surrogate's own first passages by run
+  1's rule: the slope of the depth found against log₂ cadence within 0.05 of n_m's (Z2's test, mean over the shuffles),
+  and every cadence and shuffle in Z1's band.
+- **X4 (the excess is gone).** On the shuffled stream the cycle's miss rate over the law's rate at the depth found lies
+  between 0.8 and 1.6 at every cadence (mean over shuffles): 8/π² for memoryless jumps times bursts of at least 1, up to
+  MBY's 1.53 for Gaussian steps.
+
+Kills: X1, the steps do not jitter; X2, the misses do not re-cross less over longer acts; X3 or X4, the excess is not in
+the order of the steps (then in their sizes, or in the cycle). Script `runs/mbm/mbm2.py`, output `run2.txt`; the same
+zip.
+
+
+### Run 2 (24 Dec 2026)
+
+`python3 -I runs/mbm/mbm2.py <zip> | diff - runs/mbm/run2.txt` (28 s). **X1, X2 and X3 killed; X4 held.** The reading
+that the vane jitters about a heading is wrong; the excess is in the order of the steps all the same.
+
+- **X1 killed.** The one-act steps' lag-1 correlation is negative, −0.068, but at cadence 8 it is −0.138, larger, not
+  smaller.
+- **X2 killed.** The share of misses within 3 acts of the last rises with the cadence, 0.559, 0.587, 0.611, 0.631, not
+  falls.
+- **X3 killed.** On the shuffled steps the slope gap is +0.079 (+0.075 to +0.083 over five shuffles) against +0.110
+  recorded, not within 0.05; and the offsets, +0.24, +0.33, +0.41, +0.47, leave Z1's band above at cadences 2 to 8. The
+  shuffled stream is far shallower (n_m 1.34 to 0.63) and its slots as wide as its steps.
+- **X4 held.** On the shuffled steps the cycle misses 0.97, 0.89, 0.83, 0.82 times the law's rate, inside 0.8 to 1.6,
+  against 2.59 to 1.33 recorded. The excess is gone when the order is.
+
+Seen after (`spells.py`, `spells.txt`): the step sizes cluster. The correlation of |step| with the next is +0.43 at
+cadence 1 (+0.37 at 8), +0.22 six acts on, +0.09 thirty-six on: spells of jittery direction in light air and steady
+direction in wind, hours long, as Z4 showed from the speeds. What shuffling takes away is these spells, not a jitter
+about a heading. A reading, not tested: the law's T is a mean over starts, long in steady spells, so π²/(8T) is near the
+rate of the steady spells; the cycle misses at the average of the rates, which the jittery spells dominate. Why the
+excess fades as the act lengthens is not worked out, nor why on independent steps the depth lies above the law at a bit
+or less.
+
+**What it shows.** Z2's gap is the cycle missing 2.6 to 1.3 times the law's rate on the wind as recorded, and that
+excess is in the order of the steps: with the same steps shuffled it goes (X4). It is not a jitter about a heading (X1,
+X2). The steps come in spells of size, which a single mean time to leave a slot does not carry. Shuffling did not mend
+the slope (X3): at a bit or less, with slots as wide as the steps, the law runs off on independent steps too.
+
