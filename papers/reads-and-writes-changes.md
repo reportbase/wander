@@ -936,3 +936,7 @@ three members", §10's "Three members"), and "record" becomes "kept reads" where
 page's second thing is "no member is preferred" in place of "no place is preferred", which moves to what follows; its
 third thing says what makes the K places alike; one row of its table is reworded. §2 "One premise in place of two" and
 "If some place were preferred", C0.4, C2.21 and the state page with them. No new number (R1698).*
+
+*24 December 2026: what a move has to keep (Tom: "yes, work out whether nearness can be left out"). §2 gains the
+passage of that name; C2.22 and the state page's item 4b go with it. Nearness comes out where moves take reads to
+reads. A wording is offered and nothing is ruled. No new number (R1698).*

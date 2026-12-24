@@ -130,6 +130,9 @@ Held, not ruled:
 4a. From the reading of Part I for words used two ways, all ruled but one (R1820 to R1823). Offered, not ruled:
    "relation" is one side and also how the two sides stand. "Relation a and relation b" are Tom's words (R1681) and
    stay.
+4b. Offered, not ruled: that the moves between a read's K places be said to take reads to reads, in place of keeping
+   nearness, which then comes out (§2 "What a move has to keep", C2.22; `plans/nearness.md`, which has the wording).
+   If it is ruled, the first page's first and third things change.
 
 ## Open questions
 

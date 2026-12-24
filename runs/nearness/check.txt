@@ -1,0 +1,15 @@
+1. Moves that take reads to reads, on a plane where reads crossing name the ratios (every read is every mixture)
+   the three quarter turns, alike under a -> b -> c -> a, may still count one of a as t of b, one of b as t of c, one of c as t of a
+   once round, a comes back as (t**3, 0, 0) : with t not 1 no nearness and no weight is kept
+   put in that naming a as b, and b as a, changes nothing: t, u/w, v/w = [{t: 1, u: 1, v: 1}] : so t = 1
+   K = 2: the steps then keep a^2 + b^2 + c^2: True ; so nearness is kept, and was not put in
+   K = 3: the steps then keep a^2 + b^2 + c^2: True ; so nearness is kept, and was not put in
+   K = 8: the steps then keep a^2 + b^2 + c^2: True ; so nearness is kept, and was not put in
+
+2. Steps that keep the even weight and nothing else. K = 2, all three members alike, a as b too, each read between members carried to itself
+   K steps are the quarter turn about c: off by 1.1e-08
+   how a small patch's weight changes under a step, at 200 places: between 0.999999 and 1.000001
+   the K places from a: (1.000, 0.000, 0.000), (0.707, 0.707, 0.000), (0.000, 1.000, 0.000) : home, the nexus, all b
+   but a place of the pair at b/a = 0.3093 goes to 6.9216, where the turn takes it to 1.8958
+   two near places, 6,000 steps, four runs: their distance is multiplied by e to the 714.1, 741.3, 708.3, 727.4 ; under the turn 0.0, 0.0
+   so a weight kept is not enough: every read has its K places, the even weight is kept, and nearness is not (computed)
