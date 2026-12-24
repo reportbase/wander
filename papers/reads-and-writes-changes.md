@@ -984,3 +984,9 @@ sentence each. C2.24 added, C1.8 reworded. The five things put in are unchanged.
 than a slot on the stage's fixed grid, though it is that grid's address only about four times in five: on the model more
 than its depth gives, on the wind about what it gives (RTM runs 3 and 4). C4.27 added. The state page is unchanged: no
 premise, limit or item for Tom moved; that the record is the write stays not ruled. No new number (R1698).*
+
+*24 December 2026: R1828 recorded (Tom: "yes", to recording the wording and shortening the first page). The first
+page's first thing puts in one place across from each on each read, in place of what lies across being itself a
+relation space and of reads crossing; both are now in what follows. The table's row is renamed, and §2 says the same
+in four passages. C0.4, C2.19 and C2.23 carry the ruling; the state page's premises are changed and its item 4b is
+gone. The things put in are still five. No new number (R1698).*

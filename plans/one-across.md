@@ -4,7 +4,7 @@
 clauses. One was that what lies across from a home is itself a relation space, read as any other is (R1819). R1826
 added that any two places have one read between them, and that any two reads cross in one place. This asks whether the
 first clause then follows from the others. `runs/one-across/check.py`, its output beside it. Nothing here is evidence
-about the world, and the wording at the end is offered and not ruled.
+about the world, and the wording at the end is ruled since (R1828).
 
 ## The answer
 
@@ -65,12 +65,15 @@ that stretches some read was found for every one. With none of the three, 1,560 
 **Not searched for**: this use of it. The pieces are classical (the middle-value theorem; the projective plane, on
 which any two such rings meet; Burnside's theorem on groups of matrices). No new number (R1698).
 
-## Offered, not ruled
+## Ruled, 24 December 2026 (R1828)
+
+Tom, asked whether to record the wording offered and shorten the first page to match: "yes".
 
 > What lies across from a home need not be said to be a relation space. It is enough that on each read every place has
 > one other across from it, each across from the other, and that this changes without a jump. That what lies across is
 > itself a relation space then comes out, and so does the crossing of any two reads in one place.
 
-The first page's first thing would then read: there is relation a and relation b, and every way they stand, without a
-gap. Any two places have one read between them, and on each read every place has one other across from it. No read
-holds a third; one only has to be possible.
+The first page's first thing now says that any two places have one read between them, that on each read every place
+has one other across from it, each across from the other, and that this changes without a jump. What lies across, and
+the crossing of reads, are in what follows. It is said with the side of home each member stands on counted (R1827,
+`plans/three-sides.md`): in the triangle alone a place where a, b and c are all present has none across from it.

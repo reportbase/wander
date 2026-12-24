@@ -1,6 +1,6 @@
 # Does crossing have to name the ratios? The source, and the step it needed
 
-24 December 2026 (Tom: "yes, look for the source"). R1826 and R1827, and the wording offered in `plans/one-across.md`,
+24 December 2026 (Tom: "yes, look for the source"). R1826 and R1827, and R1828 (`plans/one-across.md`),
 argue where reads crossing name the ratios. That any continuous relation space with the first page's steps is of that
 kind was a sketch (`plans/nearness.md`), partly from memory. This looks for the theorem, and works out what has to be
 shown before it can be used. An argument on paper, with no script. Nothing here is evidence about the world.
@@ -28,8 +28,9 @@ is what "nothing lies across from itself" says.
 - **The places and reads.** Any two places have one read, any two reads cross in one place, both changing without a
   jump, and a read carried on until it comes home is a ring. (The sides count, R1827.)
 - **What lies across.** On each read every place has another across from it, never itself; this changes without a jump;
-  a move carries it along; and a, b and c are across from each other. This is the offered wording of
-  `plans/one-across.md`, which is less than the first page puts in.
+  a move carries it along; and a, b and c are across from each other. This is what the first page puts in
+  (R1828). That any two reads cross comes out of it too, by an argument that does not use the ratios
+  (`plans/one-across.md`).
 - **Two steps.** A move α takes the read of a and b to itself, and its first K goes, K ≥ 2, take a through K separate
   places and then to b. A move β does the same for b and c. K goes change only the names and sides, so K goes of α
   take a to b, b to a and c to c, and four times K goes change nothing. The same of β, with a left where it is.
@@ -117,7 +118,7 @@ That is not a mathematician's review.
 
 ## What it changes, if it stands
 
-- The sketch in §2 "What a move has to keep" becomes an argument resting on a named theorem. R1826, R1827 and
+- The sketch in §2 "What a move has to keep" becomes an argument resting on a named theorem. R1826, R1827, R1828 and
   `plans/one-across.md` stop leaning on a guess about which planes there are.
 - *Naming a as b changes nothing* is not needed to set t = 1 (§2, R1826). What lies across does it.
 - One K is enough, and the steps of two of the three reads. The two need not have the same K.
