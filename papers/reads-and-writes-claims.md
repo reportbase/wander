@@ -195,12 +195,6 @@ C16 by section, then CL for the Closing.
 | C5.10 | The orientation is carried, never made: every composition keeps it, only a mirror turns it, and one read's record fits either orientation. | exact | `runs/orientation/check.py` | none | R1770 | §5 "The orientation is carried, never made" |
 | C5.11 | A read's orientation by itself is no fact; only how orientations stand to each other is. | limit | `runs/orientation/given.py` | none | R1771 | §5 "Where it was given" |
 | C5.12 | What tells two reads how they face is a paint that is not the same in a mirror; a paint balanced about the nexus tells nothing however long the record. | exact | `runs/orientation/shared.py` | none | R1773 | §5 "What the world gives two reads" |
-| C5.13 | At three parties the renaming a → b → c is the turn (½; ½, ½, ½), a nexus at length 1; with it division leaves a shorter remainder and turns factor one way. | exact | `runs/pair-three-parties/half-point.py` | | R1791 | §5 "Three parties have a nexus of their own" |
-| C5.14 | Composition keeping length stops at 1, 2, 4, 8 parts. | exact | `runs/pair-three-parties/eight.py` | | R1792 | §5 "Composition stops at eight" |
-| C5.15 | At eight the half points cannot be had without preferring a party: seven ways, carried each to the next by the renaming. | limit | `runs/pair-three-parties/gap-eight.py` | | R1793 | §5 "At eight the half points prefer a party" |
-| C5.16 | Three is the one count of parties at which the renaming is a turn and the turns are relations. Not why space has three dimensions. | exact | `runs/pair-three-parties/why-three.py` | | R1794 | §5 "Why three" |
-| C5.17 | At three parties each odd prime p splits p + 1 ways, 2 one way. | exact | `runs/pair-three-parties/primes.py` | | R1797 | §5 "How a prime splits at three parties" |
-| C5.18 | The sign is no read's; it is the record's, two crossings of the join. | exact | `runs/unseen-sign/check.py` | | R1798 | §5 "The sign no read sees" |
 | C5.19 | From the single vantage, with named premises, come the ring, the whole numbers as times round, divisibility and the Cauchy, in that order, the reverse of the classical one. New as an assembly and a derivation, on a thin search. | reading | `plans/assembly-claims.md` | thin | R1716, R1717, R1719, R1806 | §5 "From the single vantage" |
 | C5.20 | The cycle closes with no ledger: each write takes the paint over part of the next read, which holds a stream carrying the writes, never a record. | reading | `browse-cycle.html` | none | R1699 | §5 "The cycle closed, with no ledger" |
 | C5.21 | One cycle is described; that the world is made of cycles is a separate hypothesis, and nothing here rests on it. | limit | | | R1745 | §5 "One cycle, not a world of cycles" |
@@ -230,6 +224,9 @@ C16 by section, then CL for the Closing.
 
 ### §6a. Whole numbers in the same terms
 
+C6a.17 to C6a.22 were C5.13 to C5.18 until 24 December 2026, when their passages moved from §5; the old numbers are not
+used again.
+
 | ID | Claim | Kind | Check or source | Searched | Rulings | Where |
 | --- | --- | --- | --- | --- | --- | --- |
 | C6a.1 | The composition forces K to be a whole number of 2 or more: a map of the relation space to itself that respects the composition is a K-fold, and the K-fold after the L-fold is the KL-fold. | classical | the circle's endomorphisms; exact in pairs on 33,744 cases | | R1796 | §6a "What the composition forces of K" |
@@ -248,6 +245,12 @@ C16 by section, then CL for the Closing.
 | C6a.14 | What a relation space needs to count each prime is that prime's turns; the quadratic laws come from the turns. | exact | `runs/prime-share/turns.py` | | R1790 | §6a "What a relation space needs to count each prime" |
 | C6a.15 | Past the quadratic the turns count every law that commutes; a law that does not commute is told by no ring. | limit | `runs/prime-share/beyond.py` | | R1799 | §6a "Past the quadratic" |
 | C6a.16 | The primes changed no premise: what changed is what the premises were seen to hold; they give no number (R1698). | limit | `runs/prime-guidepost/reproduce.sh` | | R1800 | §6a "What the primes changed" |
+| C6a.17 | At three parties the renaming a → b → c is the turn (½; ½, ½, ½), a nexus at length 1; with it division leaves a shorter remainder and turns factor one way. | exact | `runs/pair-three-parties/half-point.py` | | R1791 | §6a "Three parties have a nexus of their own" |
+| C6a.18 | Composition keeping length stops at 1, 2, 4, 8 parts. | exact | `runs/pair-three-parties/eight.py` | | R1792 | §6a "Composition stops at eight" |
+| C6a.19 | At eight the half points cannot be had without preferring a party: seven ways, carried each to the next by the renaming. | limit | `runs/pair-three-parties/gap-eight.py` | | R1793 | §6a "At eight the half points prefer a party" |
+| C6a.20 | Three is the one count of parties at which the renaming is a turn and the turns are relations. Not why space has three dimensions. | exact | `runs/pair-three-parties/why-three.py` | | R1794 | §6a "Why three" |
+| C6a.21 | At three parties each odd prime p splits p + 1 ways, 2 one way. | exact | `runs/pair-three-parties/primes.py` | | R1797 | §6a "How a prime splits at three parties" |
+| C6a.22 | The sign is no read's; it is the record's, two crossings of the join. | exact | `runs/unseen-sign/check.py` | | R1798 | §6a "The sign no read sees" |
 
 ### §7. Two points
 

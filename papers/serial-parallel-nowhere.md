@@ -13557,6 +13557,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   disagreement and not whose. Five of six held; U4 killed: a clock's errors were not within 3% of the second thing's
   where gaps come in one or two sizes (0.96 to 1.17). It shows what follows from the premises and is no evidence
   about the world. No ruling; what makes acts even stays theory, not ruled. No new number (R1698).
+- **Part I brought to later rulings** (24 Dec 2026; Tom: "yes, make the four fixes"). *Reads and Writes*: §3 and §7
+  have the thumb as the read's unit and not a metaphor (R1757, R1761, over R1701's word); §3 gives the K slots to
+  the read and which is kept to the play (R1769, R1669, with R1596 kept for an address or an index); §1 names what
+  is put in beside the two relations (R1716, R1719, R1761); the passages of R1791 to R1794, R1797 and R1798 moved
+  from §5 to §6a, their claims now C6a.17 to C6a.22. The four items left the state page. No ruling, no claim
+  changed.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

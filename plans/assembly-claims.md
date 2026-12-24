@@ -52,7 +52,7 @@ Smaller claims, in the order of the paper.
 | 2 − 1/ln 2 = 0.55730 bits, the first handover's which at three parties | §5 | Searched for and not found stated |
 | The whole numbers as throttles, φ(K) as what a calibration costs | §6a | Not searched |
 | The Farey lean's constant, (ln(3/π²) + 12ζ(3)/π²)/ln 2 = 0.39051 bits | §6a | Searched for and not found stated |
-| The rest of the prime readings (R1776 to R1799) | §5, §6a | Only the first reading (R1775) was searched for |
+| The rest of the prime readings (R1776 to R1799) | §6a | Only the first reading (R1775) was searched for |
 | Declared and named: the dual vantage declares the length alone | §6, R1786 | Not searched |
 | Contact as one time round | Part III | A thin search |
 | The chord against the arc as the test of a record kept in part | Part III | Two searches |
