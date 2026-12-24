@@ -127,3 +127,31 @@ Kills: Q1 or Q2, on a measured stream that jumps the frame does not help after a
 moved pivot on the wind is not held between the stream's own spell limits; Q4, a script error. Script
 `runs/rtm/rtm2.py`, output `run2.txt`.
 
+
+### Run 2 (24 Dec 2026)
+
+`python3 -I runs/rtm/rtm2.py <zip> | diff - runs/rtm/run2.txt` (7 s). **Q1, Q2 and Q4 held; Q3 killed at 80 minutes.** P
+gave MBM run 1's depths again, to the digit.
+
+- **Q1 held.** V deeper than P at every cadence: 1.953, 1.805, 1.682, 1.562 against 1.871, 1.735, 1.619, 1.518, by
+  0.082, 0.070, 0.063, 0.044 bits, the gap shrinking as the steps grow.
+- **Q2 held.** Misses within 3 acts of the last: V 0.443, 0.468, 0.503, 0.538; P 0.559, 0.587, 0.611, 0.631. V missed
+  0.75 to 0.83 as often as P. On the wind V's misses do come in bursts, about four fifths of P's share, where on the
+  model they did not.
+- **Q3 killed.** V within [n_s − 0.09, n̄ + 0.09] at cadences 1, 2 and 4 (at 4 by 0.008), above it at 8: 1.562 against
+  1.495. P was already above n̄ there (MBM S2).
+- **Q4 held, after a script error.** The script's first run tested V's truth in floating point with the slot open at
+  both ends, while the read keeps the lower edge; 175, 40, 60 and 39 acts with the stream exactly on V's lower edge (the
+  wind is read to 0.01°) were counted as disagreements, and Q4 came out killed. The truth was then tested in whole
+  numbers, the slot half-open as the read's, and both counts agreed in every act. The depths, bursts and misses did not
+  change.
+
+Seen after, not predicted: V lies above the slow-spell limit n̄ at cadences 2, 4 and 8 (by 0.001, 0.082, 0.157), as P
+lies above it at 8. At a bit or two the spell limits, built from the settled law, fall below what either cycle holds, as
+the law fell below itself on independent steps at that depth (MBM X3).
+
+**What it shows.** On the measured wind the moved pivot still holds deeper than the moved paint and misses less in
+bursts, but by less than on the model: a tenth of a bit, not a third. The wind jumps, so a slot doubled about the pivot
+can be left at once, and the moved pivot's gain shrinks as the steps grow. The order holds on both streams; the size is
+set by the stream.
+
