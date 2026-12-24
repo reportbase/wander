@@ -88,3 +88,7 @@ physics' to say.
 pattern fade out slowly, so that waves can come and go there, and at most one length holds (Kramer, Ben-Jacob, Brand
 and Cross 1982, the abstract). That is the band closing to a point when a K that holds is no longer left alone. The
 balance of two errors, one falling with K and one rising, is an everyday one. The assembly was not searched.
+
+*Tried the same day on two more systems, sorted first* (`plans/sixth-system.md`). None of ten predictions failed and
+four were not told. The third part, point or band, was found weak: nothing in it says beforehand which a thing will
+be.

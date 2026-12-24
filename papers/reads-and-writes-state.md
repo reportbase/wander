@@ -116,7 +116,8 @@ Held, not ruled:
    rests on five systems (`plans/own-k.md`): two find a count, one of them within a band; one is told only how fine it
    may be; two do not find one. What makes a system the one kind or the other has a reading, not ruled (§4, "What
    makes a K found and not handed", C4.19): found where K moves with the amounts and something works against it on
-   both sides.
+   both sides. Two more systems, sorted first, bear it out (`plans/sixth-system.md`); none of them was a handed one,
+   and nothing yet says beforehand whether a found K will be a point or a band.
 
 From the Parts II and III read-through (23 Dec 2026):
 9. §8, "A is a zoom", says "the thumb places the read", where R1757 has the read counted in the thumb and never

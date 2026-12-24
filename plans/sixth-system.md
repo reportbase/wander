@@ -47,3 +47,52 @@ alone" can be told without looking at whether the past is kept, that says the sa
 beforehand by their being quiet. A system that is much shaken, and keeps its past all the same, would count against it. I
 remember one, not looked up: strongly turbulent flow between two turning cylinders, said to keep more than one count of
 its rolls. It will be looked up with the others.
+
+## What was found, 24 December 2026
+
+The sort above was committed first (793b37f). Read: Nie and Wang's two papers on flames (arXiv 2603.22116 and
+2604.08035, 2026), Martens, Watanabe and Bohr on the water jump (arXiv 1111.4599), Huisman and others on the turning
+cylinders (arXiv 1604.04410), each searched for what it says of the count and not read whole. Two later papers on the
+water jump would not open.
+
+*The flame is not quite the one set out.* The search found little on a ring of standing cells. What it found is a
+flame that lives round the rim of a round burner and breaks into waves running round it. It is a ring with a whole
+count, so it was taken; that choice was made after the search.
+
+| Prediction | The flame | The water |
+| --- | --- | --- |
+| 1. K moves with the amounts | **Held.** One wave, then two, then several as the flow rises | **Held.** 1 to 8 corners in one map, up to 13 seen, moving with flow and depth |
+| 2. K goes as the ring's size | Not told: one ring size each | Not told: count and radius fall together as the water deepens, no lengths given |
+| 3. Both ends are seen | **Held, half by argument.** Waves are seen to split; that each needs a least flow is the authors' working | **Held in part.** A corner can be put in with a needle or pushed out; by itself, not described |
+| 4. A band that keeps its past | **Held.** Changes "depend on the history of condition variations" | **Held**, and weak, since I half knew it: "a whole series of bordering polygon shapes can be stable at the same flow rates" |
+| 5. The band wider for a larger K | Not told | Not told by measurement. In the authors' model each count holds over the same share, π/3 to 1, whatever K, which is this prediction; but the model has bands overlap only from 22 corners, and they do for far fewer |
+
+**None of the ten failed.** Six held, one of them half known before and two in part; four were not told.
+
+## What it says of the reading
+
+- **The first two parts stand.** Both systems have a count that moves with the amounts, and both have something
+against it on either side. The flame shows it best, and in its makers' own terms. One wave can burn about 3 standard
+litres a minute at most in one burner, and past that the gas left over makes it split. In the other each wave needs
+about 3.4 to live. So the count lies between the supply over the most one wave can use and the supply over the least
+it needs.
+
+- **One thing in the sort was wrong.** The flame's count was sorted as the ring's size over the length of a cell. It
+is the supply over one wave's use. Still one amount to another, and still made whole by the ring; but which amounts,
+the reading did not say and I guessed wrong.
+
+- **The third part is weak, as feared.** The turning cylinders were looked up. At a driving a million million strong
+by its own number (Ta near 10¹²), shaken through and through, the flow keeps 6 rolls or 8 at one setting, by its past.
+In another flow, heated from below and less strongly driven, the rolls are said to switch back and forth. So being
+shaken does not tell the point from the band. What tells is whether the shaking is enough to change the count, and
+that is not known beforehand from the reading. It says in what two ways a found K can stand. It does not say which way
+a given thing will.
+
+- **What keeps the past need not be the count.** In one of the flames it is laid to the warmth of the walls, which
+stay as the earlier flame left them. That is a write in the paper's sense, kept in something else (R1746).
+
+- **No handed system was tried**, so the test could not catch the reading calling a found K handed, or the other way
+round. A fair one would mix the two kinds.
+
+All of this is known physics read in these terms. Nothing in it is evidence for the stage, and there is no new number
+(R1698).

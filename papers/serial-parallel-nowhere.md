@@ -13640,6 +13640,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   40.9, 81.6 at jitters 0.008, 0.002, 0.0005; a band that keeps its past where K moves only when failures pass a
   fifth (60, 26.2, 26.2 as the jitter goes up and comes back); a largest whole, 92 parts at 0.002. No evidence about
   the world, no ruling, no new number (R1698).
+- **A sixth system, sorted first** (24 Dec 2026; Tom: "yes, test it on a sixth system"; `plans/sixth-system.md`).
+  TEK's reading tried on two rings, both sorted as found before the search (793b37f): a flame in waves round a
+  burner's rim and the polygon of a water jump. Of ten predictions none failed, six held (one half known, two in
+  part), four not told. The flame's count is the supply over one wave's use, not the ring's size over a cell's
+  length as sorted. Point or band is not told beforehand: turbulent flow between turning cylinders keeps 6 rolls or
+  8 by its past. No handed system tried. Known physics, read; no ruling, no new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
