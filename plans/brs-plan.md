@@ -179,3 +179,32 @@ the mark about the next pivot). Each act, the next read is taken twice, with the
 **Kills.** D1 killed: a wider mark does not flip more. D2 killed: flips do not set the rest. D3 killed: the half's
 loss is not that its excursions are short. D4 killed: a mark inside the corners dims the outer pans too (through the
 reads' own spans, which run out toward the horizon).
+
+### Run 3 (24 Dec 2026)
+
+`node runs/brs/brs3.mjs > runs/brs/run3.txt` (92 s; per run `run3.json`; no page errors). The acts at the floor
+reproduce KSW run 4 to the act (K = 16, f = 1/4: 520, 477, 753, 469, 282). Three of four held.
+
+- **D1 killed, at K = 8 and 16.** Flips rose with the share from K = 32 up (at 128: 0.115, 0.210, 0.260, 0.303, 0.356,
+  0.511). At K = 8 the half flipped less than the quarter (0.181 against 0.283), and at 16 the quarter a hair less than
+  an eighth (0.296 against 0.303).
+- **D2 held.** Acts at the floor fall as flips rise: Spearman −0.927 over 150 runs.
+- **D3 held.** From K = 16 the half's excursions above the floor are shorter than the quarter's: 5.7 against 7.9 acts at
+  16, 8.4 against 31.6 at 32, 17.9 against 67.5 at 64, 11.9 against 34.4 at 128. At 32 to 128 the half leaves the floor
+  more often (95 to 164 excursions against 21 to 54) and comes back sooner.
+- **D4 held, by construction.** The mark took nothing from the outer pans in any run (0.000): up to f = 1/2 it lies
+  inside the corners, and the outer slots begin at them. So it was no test.
+
+**What it shows.** A write frees the browse by flipping the next act: it dims the inner pans of the next read, never the
+outer, until the outer outweigh them and the kept slot leans outward (D2, D4). How much it dims is not how wide it is: a
+mark takes its span's mean, and a wider span's mean is smaller, the stream's bright and dark parts cancelling in it, so
+at K = 8 the half takes 0.33 from the inner pans against the quarter's 1.59, and flips less (D1's kill). And the quarter
+is best not because it flips most (from K = 32 the half flips more) but because its flips stay out: a browse freed by a
+quarter stays above the floor four times as long (D3). Why the half's excursions are short is not tested.
+
+**The answer so far, runs 1 to 3.** The browse rests because it keeps the slots inside the corners on bright paint by
+home, and the floor holds it (run 2). Unwritten it is still, its reads alike, at K = 8 the two slots by home in turn
+(run 1). A write frees it by dimming the next read's inner pans until the outer win (run 3), by the mean of the span it
+takes, and the quarter is best because its excursions last. Nothing here is the stage's: the far pans' paint, the mark's
+mean and the excursions are the stream's and the play's (R1699), and the browse is not a search (§5).
+

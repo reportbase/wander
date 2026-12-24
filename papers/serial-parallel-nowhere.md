@@ -13298,6 +13298,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **BRS run 3, how much a write dims the pans: three of four held** (24 Dec 2026; Tom: "plan BRS run 3, how much a write
+  dims the pans"; four predictions committed first, d1a1a1f; KSW run 4 reproduced to the act): a write frees the browse
+  by flipping the next act, dimming the next read's inner pans and never the outer (Spearman −0.927, acts at the floor
+  against flips); a mark takes its span's mean, so a wider one can dim less (K = 8: the half takes 0.33, the quarter
+  1.59), and flips rose with the share only from K = 32 (D1 killed at 8 and 16); the quarter is best because its
+  excursions last (31.6 to 67.5 acts at 32 to 64 against the half's 8.4 to 17.9), not because it flips most; the outer
+  pans' zero take was by construction; held with R1809, not ruled.
 - **BRS run 2, which way the kept slots lean: three of four held** (24 Dec 2026; Tom: "plan BRS run 2, which way the
   kept slots lean"; four predictions committed first, 84b97a8): the floor holds a browse whose kept slots lean inside
   the corners (Spearman 0.980 over 75 runs); inward acts come with the paint by home bright (0.745 to 1.000) and every
