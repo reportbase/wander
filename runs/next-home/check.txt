@@ -1,0 +1,46 @@
+1. A home that yields to a push ab/(a^2 + b^2), a and b how the thing stands from it: the leftover slope
+   u = u0 e^(-ct) solves it exactly: True
+   an even start becomes the Cauchy of width k = e^(-ct): True
+   half of all starts within 2^-1 of level after ct = 0.693
+   half of all starts within 2^-8 of level after ct = 5.545
+   half of all starts within 2^-16 of level after ct = 11.090
+2. Told only the side, home steps by a fixed row of steps, each r times the last (fractions; places on a line from 0 to 1)
+   r = 0.50: left over at most 2.98e-08 (r^24 = 5.96e-08); farther off than r^n in 0 of 3000
+   r = 0.60: left over at most 1.58e-06 (r^24 = 4.74e-06); farther off than r^n in 0 of 3000
+   r = 0.75: left over at most 4.18e-04 (r^24 = 1.00e-03); farther off than r^n in 0 of 3000
+   r = 0.45: left over at most 4.99e-02 (r^24 = 4.75e-09); farther off than r^n in 2624 of 3000
+   r = 0.40: left over at most 9.99e-02 (r^24 = 2.81e-10); farther off than r^n in 2975 of 3000
+3. With nothing lost it does not stay: a home with a mass, pushed to level
+   loss 0.0: after about ten swings still goes out to 1.0000 of its start
+   loss 0.2: after about ten swings still goes out to 0.0034 of its start
+   loss 2.0: after about ten swings still goes out to 0.0000 of its start
+4. A home that stays when the push is gone has a hold: it stops where the push is no more than the hold
+   hold 0.1: leftovers from -0.1000 to +0.1000; 0.800 stop at the edge, on the side they came from
+   hold 0.01: leftovers from -0.0100 to +0.0100; 0.984 stop at the edge, on the side they came from
+   hold 0.001: leftovers from -0.0010 to +0.0010; 0.998 stop at the edge, on the side they came from
+5. A row of dents as the hold: depth E, w apart, the push k d. Where it can rest, and the least coarse w
+   E = 0.0001, w = 0.01: farthest rest 0.0282; pi E/(k w) = 0.0314
+   E = 0.0001, w = 0.02: farthest rest 0.0155; pi E/(k w) = 0.0157
+   E = 0.0001, w = 0.05: farthest rest 0.0000; pi E/(k w) = 0.0063
+   E = 0.001, w = 0.01: farthest rest 0.3078; pi E/(k w) = 0.3142
+   E = 0.001, w = 0.02: farthest rest 0.1555; pi E/(k w) = 0.1571
+   E = 0.001, w = 0.05: farthest rest 0.0439; pi E/(k w) = 0.0628
+   coarseness max(w, 2 pi E/(k w)) is least at w = root(2 pi E/k). Kept a wait T0 against knocks takes E = kT ln(wait/tau); spread against spread:
+   wait 10^3 knocks' beats: 0.93 bits coarser than the knocks' own spread
+   wait 10^10 knocks' beats: 1.80 bits coarser than the knocks' own spread
+   wait 10^20 knocks' beats: 2.30 bits coarser than the knocks' own spread
+   wait 10^40 knocks' beats: 2.80 bits coarser than the knocks' own spread
+6. The thing yields too: loosenesses p (home) and q (thing). Where they meet, from home h to thing x
+   p : q = 1 : 0: level at 0.9817; the thing was moved 0.0000 = q/(p + q) = 0.0000
+   p : q = 9 : 1: level at 0.9000; the thing was moved 0.1000 = q/(p + q) = 0.1000
+   p : q = 1 : 1: level at 0.4998; the thing was moved 0.4998 = q/(p + q) = 0.5000
+7. The push of 1 with a hold f: home stays while a b/(a^2 + b^2) <= f. By even weight, the share of things that leave it still
+   f = 0.25: edges at slopes 0.2679 and 3.7321; 0.1667 near home, 0.1667 near what lies across; 6.00 such right round, so K about 3.00; pi/2 x (greatest push, a half, over the hold) = 3.14
+   f = 0.1: edges at slopes 0.1010 and 9.8990; 0.0641 near home, 0.0641 near what lies across; 15.60 such right round, so K about 7.80; pi/2 x (greatest push, a half, over the hold) = 7.85
+   f = 0.01: edges at slopes 0.0100 and 99.9900; 0.0064 near home, 0.0064 near what lies across; 156.99 such right round, so K about 78.49; pi/2 x (greatest push, a half, over the hold) = 78.54
+8. The same push and hold, started evenly: where home ends
+   f = 0.1: 0.872 drawn to an edge of the hold, 0.064 near home never moved, 0.064 near across never moved
+   f = 0.01: 0.987 drawn to an edge of the hold, 0.006 near home never moved, 0.006 near across never moved
+9. A needle: push sin(angle), the slope of half the angle falls evenly: True
+10. A plank or a wall with a hold of 0.1 in the share: the weight of its band about a level share m
+   m = 0.1: 0.156;   m = 0.3: 0.218;   m = 0.5: 0.251;   m = 0.7: 0.218;   m = 0.9: 0.156
