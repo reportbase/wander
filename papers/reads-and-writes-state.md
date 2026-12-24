@@ -86,6 +86,8 @@ Each was looked for and is kept as a limit, not closed.
 - No read holds how many facings there are or how they are packaged: a record tells the count after at least n reads,
   only as finely as J allows, K growing as √n to tell it (R1808), and no record tells the packaging, which is in its
   key (R1807).
+- If a thing is written in levels, a cycle finds the K its writes need from its own count, K flowing up as a bound and
+  the criterion down, only the whole's chosen; whether things are written in levels is held (R1809).
 
 ## Left for Tom
 
@@ -110,12 +112,10 @@ Smaller:
 9. The Closing's open questions still say "corner" in one item ("Is the thing read put on the corner?").
 
 Held, not ruled:
-10. R1809, written levels: every level of a thing read and written, each read throttled to the least K that holds the
-   level above, K handed down; with it, the whole as the one and the most discrete, the descent a ladder of relation
-   spaces, and "J is the write's, K the level of discreteness" (`plans/written-levels.md`, `nested-levels.html`).
-   The chain brought up to date on 24 Dec 2026, with a reworded R1809 offered: K flows up as a bound from the parts, the
-   criterion flows down from the whole, only the whole's chosen; found by a cycle's own count (`plans/cfk-plan.md`,
-   `runs/cfk/`); still held.
+10. R1809's premise, held: that every level of a thing is read and written. The mechanism, if a thing is written in
+   levels, was ruled on 24 Dec 2026 (§4 "If a thing is written in levels"); the premise waits on something outside the
+   series' own model, a thing measured at nested levels whose ratio of K between levels follows √m
+   (`plans/written-levels.md`, `nested-levels.html`).
 10. Whether to rewrite the prose itself in a terser form for an AI reader is Tom's; the change that addressed the paper
     to an AI reader kept the prose, and the claims page now covers every part.
 

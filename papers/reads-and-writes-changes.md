@@ -673,3 +673,8 @@ tells". Cacoullos 2014, Comon 1994 and Locatello et al. 2019 added, not opened.*
 *23 December 2026: R1808, J and the count of facings (Tom: "J and aggregates"; "Add and record"). §4 gains "J and the
 count of facings": a record of reads from one home averages its lumping and is no aggregate; telling the count of n
 facings needs K growing as √n, n·J level. A clause in §2 "One relation"; claim C4.15.*
+
+*24 December 2026: R1809, written levels, ruled as a conditional (Tom: "split it"; "Add and record"). §4 gains "If a
+thing is written in levels": a cycle tells whether its write held by reading again one bit finer, finds the K its writes
+need from that count, and, nested, K flows up as a bound and the criterion down, only the whole's chosen. Whether things
+are written in levels is held, not ruled. Claim C4.16; Levitt 1971 and Robbins and Monro 1951 added, not opened.*

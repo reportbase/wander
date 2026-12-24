@@ -177,6 +177,7 @@ C16 by section, then CL for the Closing.
 | C4.13 | m lumped parts carry m·J, so an aggregate holds its slot only if K grows at least as √n; assumes independent errors. The assembly is new, on repeated searches. | exact | `runs/which-k/aggregate.py` | repeated | R1804, R1806 | §4 "J in an aggregate" |
 | C4.14 | Things aggregate; how is not known. | open | | | R1671 | §4 "Things aggregate; how is not known" |
 | C4.15 | A record of reads from one home is no aggregate: it fixes a further read with its reads a few times finer whatever n (3.4 times for a fifth missed, 8.25 for a tenth). Telling the count of n facings needs K growing as √(n − 1), n·J level, the level the criterion's. | exact | `runs/facings-write/aggregate.py` | none | R1808, R1807, R1804 | §4 "J and the count of facings" |
+| C4.16 | If a thing is written in levels, a cycle tells whether its write held by reading again one bit finer (exact), finds from that count the K its writes need (the parts' about 1.2√m times the whole's at a fifth missed), and, nested, K flows up as a bound and the criterion down, only the whole's chosen. Whether things are written in levels is held. | measured | `runs/written-levels/leftover.py`; `plans/cfk-plan.md` | none | R1809, R1804, R1671 | §4 "If a thing is written in levels" |
 
 ### §5. The cycle
 
