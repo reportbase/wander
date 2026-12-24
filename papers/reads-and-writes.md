@@ -160,7 +160,8 @@ space is even: no place is favoured, which is the definition's symmetry and noth
 equation. The weight a read lays on it is §2's, the turn's premise. And the anchoring is the test above: two pools with
 a fixed total satisfy a + b = 1 as well, and are buckets (R1689). So a relation space is a + b = 1 for an anchored
 pair, and the nexus follows from the exchange once a and b are named alike. *K on a straight relation space* draws it
-so, the chord through the pivot, the place the read is taken from (the working note's reading, not ruled).
+so, with the chord through the pivot. The chord is what is read, not where it is read from: a read is taken from home,
+one end of the chord, and which end that is comes with the orientation (R1744, R1815).
 
 **What it is not.** Three pictures have been tried and each fails in a way that teaches.
 

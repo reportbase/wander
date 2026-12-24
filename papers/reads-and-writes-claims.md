@@ -118,7 +118,7 @@ C16 by section, then CL for the Closing.
 | C1.6 | A relation space may be made (a third thing forcing a + b = 1) or natural; ends, nexus, density and slots are the same either way. | reading | | | R1752 | §1 "Natural or made" |
 | C1.7 | Two streams brought together have a nexus, a = b, that neither stream's median gives: medians 1 and 4 laid together have a median of 3.57, 2.00 or 1.12 by how much there is of each. | exact | `runs/read-alone/two.py` | none | R1754 | §1 "A new nexus" |
 | C1.8 | Three relations are one relation space, the triangle a + b + c = 1, with weight db dc/(a² + b² + c²)^(3/2), the two-dimensional Cauchy carried there. | classical | `plans/pair-three-parties.md` | | R1721 | §1 "More than two" |
-| C1.9 | The chord through the pivot as the place the read is taken from. | open | | | R1689 | §1 "Laid straight" |
+| C1.9 | A read is taken from home, one end of the chord; the chord is what is read, not where it is read from. | reading | | | R1684, R1744, R1815 | §1 "Laid straight" |
 
 ### §2. The weight on a relation space
 

@@ -10602,6 +10602,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   comparer's criterion; the √n is not. Checked in `runs/facings-write/aggregate.py`: 3.4 and 8.25 times finer for a
   fifth and a tenth missed, levelling off from 2 to 128 facings across; K telling the count growing as (n − 1)^0.52 to
   0.54, n·J level. Classical pieces, the assembly not searched. Refines R1807, R1804, R1659. No new number (R1698).
+- **R1815** (24 Dec 2026; Tom: "yes", of the ruling Claude proposed, that a read is taken from home and that the chord
+  is what is read, not where it is read from). Settles what *Reads and Writes* §1, "Laid straight", left open since the
+  pages of 21 December, where the chord through the pivot was called the place the read is taken from, the working
+  note's reading and not Tom's words. The Opening already said "Home is the end a read is taken from", and by R1684 the
+  relation space is what is read. The chord a + b = 1 is the relation space drawn straight, so home is one end of it,
+  and which end is the orientation's (R1744). Any place can be made home (R1751), and it is then the end the read is
+  taken from. The page draws the chord through its pivot, a choice of the drawing, and is not changed. Still not ruled:
+  whether the relation space is better drawn straight in shares, a drawing's question (`plans/stage-at-a-prime.md` §8).
+  A reading, nothing run. Refines R1684, R1744, R1751. No new number (R1698).
 - **R1814** (24 Dec 2026; Tom: "yes", of the ruling Claude proposed, that the dual vantage is the declared circle and
   that the full turn and its record are a separate way to the whole). The wording: the dual vantage holds the whole as
   the declared circle. Turning once round and keeping what is found is not the dual vantage; it is a record, a separate
@@ -13883,6 +13892,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1814 recorded** (24 Dec 2026; Tom: "yes"): *Reads and Writes* §6 "One look, and once round" and §4 "Three kinds of
   synthesis"; claim C6.6, no longer open; the state page (item 1 struck, the rest renumbered); CLAUDE.md,
   `docs/files.md`, `plans/stage-at-a-prime.md` §8, essay 58, the changes file.
+- **R1815 recorded** (24 Dec 2026; Tom: "yes"): *Reads and Writes* §1 "Laid straight"; claim C1.9, no longer open; the
+  state page (nothing in the paper is now marked "not ruled" but what is held); CLAUDE.md, `docs/files.md`,
+  `plans/stage-at-a-prime.md` §8, the changes file.
 - **The kinds of count** (24 Dec 2026; Tom: "yes, look at the kinds of count"). R1811's open question, read from
   published work (`plans/kinds-of-count.md`): handed, found and drawn leave out a count its past tells, and one the
   amounts pick from a few in the law; one flow has its count told in three ways at three settings. A wording is
