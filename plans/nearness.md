@@ -1,9 +1,9 @@
 # Can nearness be left out?
 
-24 December 2026 (Tom: "yes, work out whether nearness can be left out"). Since R1824 the first page says what makes a
+24 December 2026 (Tom: "yes, work out whether nearness can be left out"). Under R1824 the first page said what makes a
 read's K places alike: a move of the whole relation space, which keeps how near two places are, takes each to the
 next. This asks whether the words about nearness are needed. `runs/nearness/check.py`, its output beside it. Nothing
-here is evidence about the world, and nothing is ruled.
+here is evidence about the world, and the wording at the end is ruled since (R1826).
 
 ## The answer
 
@@ -62,12 +62,14 @@ road, and with them nearness is not.
 
 **Not searched for**: this use of it. The pieces are classical. No new number (R1698).
 
-## Offered, not ruled
+## Ruled, 24 December 2026 (R1826)
+
+Tom, of the wording offered: "yes, record the ruling and swap nearness for reads".
 
 > The moves need not be said to keep nearness. It is enough that they take reads to reads, any two places having one
 > read between them and any two reads crossing in one place. With no member preferred, nearness then comes out. Moves
 > that keep only the weight are not enough.
 
-If it is ruled, the first page's third thing says "a move of the whole relation space, which takes reads to reads,
-takes each to the next", its first thing gains that any two places have one read and any two reads cross, and nearness
-goes to what follows.
+The first page's third thing now says "a move of the whole relation space, which takes reads to reads, takes each to
+the next", its first thing that any two places have one read and any two reads cross in one place, and nearness is in
+what follows.

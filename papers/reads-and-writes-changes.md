@@ -945,3 +945,8 @@ name. C1.10 is new, C1.8 reworded. No claim changed. No new number (R1698).*
 *24 December 2026: what a move has to keep (Tom: "yes, work out whether nearness can be left out"). §2 gains the
 passage of that name; C2.22 and the state page's item 4b go with it. Nearness comes out where moves take reads to
 reads. A wording is offered and nothing is ruled. No new number (R1698).*
+
+*24 December 2026: R1826 (Tom, of the wording offered: "yes, record the ruling and swap nearness for reads"). On the
+first page the moves take reads to reads in place of keeping nearness, any two places have one read and any two reads
+cross in one place, nearness is in what follows, and the table has one row more. §2 "If some place were preferred" and
+"What a move has to keep", C2.21, C2.22 and the state page with them. No new number (R1698).*

@@ -66,3 +66,6 @@ Tom, of the wording offered: "yes, record the ruling and change the first page".
 
 The first page's second thing is now "no member is preferred", said of a, b and c, and "no place is preferred" is the
 first line of what follows. Its third thing says what makes the K places alike.
+
+**Since R1826** (`plans/nearness.md`) the moves are said to take reads to reads, and that they keep nearness comes
+out.
