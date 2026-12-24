@@ -1,8 +1,9 @@
 # The model on one page
 
 24 December 2026 (Tom: "new numbers will come from increased clarity. the opportunity for new insights is from better
-modeling and decreased complexity of the conceptualization"; "yes, write the one page model"). A working page, not
-ruled. Checked by `runs/one-page/check.py`.
+modeling and decreased complexity of the conceptualization"; "yes, write the one page model"). Now the
+paper's first page (Tom: "yes, put it at the front of the paper"), where it carries its section numbers; the paper's
+copy is the one to change. No ruling has its number. Checked by `runs/one-page/check.py`.
 
 ---
 
@@ -59,7 +60,7 @@ sets α to 0 by asking for a peak at home (R1751). The join gives it. With α no
 going on from the horizon to home are different parts of the ring (a third and two thirds at α = 1), so K more steps do
 not come home. In symbols: a mixture that takes home to the horizon in K steps takes the horizon to (−γ, α) in K more,
 which is home only at α = 0. Exchanging the names turns γ into 1/γ, so γ is 1. That a turn is what has a finite order
-is classical; this use of the join was not in the paper, and was not searched for.
+is classical; this use of the join was not searched for. It is in §3 now, "The join in place of the peak".
 
 ## Does the levels law follow from the page?
 

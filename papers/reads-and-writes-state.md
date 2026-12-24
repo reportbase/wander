@@ -54,7 +54,8 @@ Before taking a number, check it is free: `grep -c '\*\*R1234\*\*' papers/serial
 
 ## What is put in
 
-A shorter account, five things in place of the eight below, is `plans/one-page-model.md` (24 Dec 2026), not ruled.
+The paper's first page, "The model on one page", has it as five things, three of them the read's (24 Dec 2026). Where
+each of the eight below went is in `plans/one-page-model.md`. A change to a premise changes that page too.
 
 Named wherever a chain is stated; never "from nothing" (R1716).
 

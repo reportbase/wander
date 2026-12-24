@@ -832,3 +832,8 @@ with it; no ruling changed.*
 *24 December 2026: R1815 (Tom, of the ruling Claude proposed: "yes"). §1, "Laid straight", is ruled: a read is taken
 from home, one end of the chord, and the chord is what is read, not where it is read from. C1.9 is no longer open; the
 state page with it.*
+
+*24 December 2026: the model on one page (Tom: "yes, put it at the front of the paper"). A new first section, before
+the Opening: five things put in and what follows from each. §3 gains "The join in place of the peak", and the Opening
+says the joined ring gives the second of its two premises. C0.4 and C3.11 added, the state page with them; no ruling
+changed.*
