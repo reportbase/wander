@@ -13699,6 +13699,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   for Tom. No new number (R1698).
 - **R1811 added to** (24 Dec 2026; Tom: "yes, add the third kind to the ruling"): a count drawn by chance, and
   staying no sign of a handed K. *Reads and Writes* §4, claim C4.19, the state page, CLAUDE.md.
+- **POB, point or band** (24 Dec 2026; Tom: "yes, work on point or band"; `plans/pob-plan.md`, `runs/pob/`). The
+  part R1811 left open. TEK's parts, two pasts begun at the two ends of the band and run on: what is left of the
+  band turns on ln T over nD₀, T the wait in blocks, n the acts taken together for a move, D₀ the rarity of a move
+  where both failures are equally common. Five predictions written first (075e465), all held. A reading, not ruled:
+  point and band are one thing, a band to a short wait and a point to a long one, and shaking tells only through the
+  chance of one failure. The law is classical (Cramér 1938; Chernoff 1952; Néel 1949 for magnets). No new number
+  (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

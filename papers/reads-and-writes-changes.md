@@ -738,3 +738,6 @@ it.*
 offered, "Add and record"). §4, "If a thing is written in levels", now says the whole's criterion is put in and can be
 the whole's own J, so that no number is chosen, the parts' K a whole needs then growing as the cube of the whole's K
 (CFK runs 3 and 4); "one free number seen two ways" taken out. Claim C4.16 and the state page with it.*
+
+*24 December 2026: §4 gains "Point and band are one thing", on the part R1811 left open (POB; Tom: "yes, work on point
+or band"). Claim C4.21 added, C4.20 and the state page with it, two references. A reading, not ruled.*
