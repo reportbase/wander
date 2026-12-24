@@ -1,3 +1,8 @@
+*`runs/one-across/kinds.py` (24 Dec 2026, Tom: "yes").* The theorems behind R1828 looked up: Salzmann 1969 for closed
+reads crossing, Bass 1980 for moves that stretch nothing. The script shows his three kinds of surface of reads in one
+plane cut three ways, and that only the ball has a place across on every read. *Reads and Writes* "The model on one
+page" and §2; C2.23; the end of `plans/one-across.md`.
+
 *`plans/crossing-source.md` (24 Dec 2026, Tom: "yes, look for the source").* The source for crossing naming the ratios:
 Salzmann 1975, for planes whose every place can be carried to every other. The steps, with what lies across from each
 place, are argued to do that, in place of `plans/nearness.md`'s sketch, which had a hole. An argument on paper, no
