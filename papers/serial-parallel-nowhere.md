@@ -13298,6 +13298,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **A cycle's own leftover, held with R1809** (24 Dec 2026; Tom: "I'm interested in the read write cycle.   what can it
+  do now with our framing."; "its own leftover"; "record the leftover"): added to `plans/written-levels.md`, not ruled,
+  with `runs/written-levels/leftover.py`: read again about the kept slot's middle and one bit finer, the leftover lies
+  by home exactly when the last write held and tells by how many slots it missed (every path of 200,000, five settings);
+  at the write's own K it cannot tell (by home 0.60 to 1.00 of the time, held among those 0.55 to 0.81); a cycle reading
+  only changes never holds its drift (correlation 0.03 at most); near definitional, a partition refined by one bit; the
+  finer read the cycle's own next act, the handover's bit.
 - **Correlated parts, held with R1809** (24 Dec 2026; Tom: "test correlated turns"; "add it to the held notes"): added
   to `plans/written-levels.md`, not ruled: the √m needs the writes' errors independent, not the parts; snapped headings
   with turns correlated up to ρ = 0.99 keep the rule (a fifth missed, K as m^0.47 to 0.50), the errors' correlation
