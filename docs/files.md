@@ -1,3 +1,9 @@
+*`plans/clauses.md` (24 Dec 2026, Tom: "yes", to listing every separate claim inside the first page's four things; not
+ruled, the paper unchanged).* What fails without each. Two can come off, the side of home and "something keeps one
+place". One is used and not said, that one number tells how a and b stand; K of 2 or more gives it where reads are
+closed up. And R1831's move is worded wrongly: the next home is at the middle of what all the kept places leave
+together, not of the last one. `runs/clauses/check.py`.
+
 *`plans/ridge.md` (24 Dec 2026, Tom: "yes", to look at whether a ridge could keep one place of the K; not ruled, the
 paper unchanged).* Something set just on a ridge and pushed toward the thing keeps one place of the K, once and with a
 jump. For another act a ridge must stand where it came to rest, with less push each time. An ideal stream that forks

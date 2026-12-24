@@ -110,6 +110,14 @@ halving a list. Reading digits by a K-fold step is classical, and so is the righ
 two ways on are the paper's own already. Set against R1830, one is a move and the other is not: that is what is added,
 and it was not searched for. No new number (R1698).
 
+## Found since
+
+24 December 2026: "the kept place's middle", in point 2 and in §3 and in the ruled words, is not what the script does.
+A read's kept place is always one step wide, so taken from the last one alone the reads stop telling anything new
+after the second. The script puts home at the middle of what *all* the kept places leave together, and it is that
+which leaves a bit a read for ever. So by a move the record has to be kept, and not the last place only
+(`plans/clauses.md`, "The write"; a correction to the ruling is offered there).
+
 ## Put right
 
 The first draft said a *home* near the kept place, with a third, does what the handover does. It is the axis that has

@@ -1,0 +1,22 @@
+1. K = 1 allowed: how a and b stand may take two numbers (three members with complex parts)
+   of 300: one step comes to what lies across, not home 300; two come home 300; two are the reflection 300; reads go to reads 300; carried along 300
+   K of 2 or more on such a read (a ball's surface): goes till home, by place, for every way to turn a ball
+   K = 2: 4 are wanted from every home; from an end of the axis, the most any gives is 2
+   K = 3: 6 are wanted from every home; from an end of the axis, the most any gives is 2
+   K = 4: 8 are wanted from every home; from an end of the axis, the most any gives is 2
+   K = 5: 10 are wanted from every home; from an end of the axis, the most any gives is 2
+   K = 6: 12 are wanted from every home; from an end of the axis, the most any gives is 2
+2. A relation space with gaps: places got by square roots alone.  Which K have their step (cos of 1/K of a quarter turn)
+   K to 20 with their places: [2, 3, 4, 5, 6, 8, 10, 12, 15, 16, 17, 20]   without: [7, 9, 11, 13, 14, 18, 19]
+3. An odd count right round: three places 60 degrees apart on a read, the ring being 180 degrees
+   1.5 goes would come across; places at sixths of the ring that a place at 0 reaches: [0, 2, 4] across is 3
+4. By a move, from a known start, a thing that holds still on the pair's ring: 300 things, 12 acts
+   K = 2: at the middle of the last kept place alone, homes ever reached 8, what is left 1/2 of a place; at the middle of what all the kept places leave, 1/2048
+   K = 3: at the middle of the last kept place alone, homes ever reached 12, what is left 1/2 of a place; at the middle of what all the kept places leave, 1/2048
+   K = 5: at the middle of the last kept place alone, homes ever reached 20, what is left 1/2 of a place; at the middle of what all the kept places leave, 1/2048
+   and then, does the last home hold all the picks?
+   K = 2: 1022 runs of picks to 9 acts, each with a last home of its own; shared: 0
+   K = 3: 1533 runs of picks to 9 acts, each with a last home of its own; shared: 0
+   K = 4: 2044 runs of picks to 9 acts, each with a last home of its own; shared: 0
+   K = 5: 2555 runs of picks to 9 acts, each with a last home of its own; shared: 0
+   K = 8: 4088 runs of picks to 9 acts, each with a last home of its own; shared: 0
