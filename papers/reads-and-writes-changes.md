@@ -785,3 +785,7 @@ changed.*
 Heraclitus had nothing said of them, Leibniz's monads have no windows, Wheeler gives his sentence as Bohr's point, and
 "geometry = order + number" is quoted from Sorkin 2003, not laid on the letter of 1987. Zuse and Fredkin were not opened.
 Claim C15.3 and the state page with it; no claim changed.*
+
+*24 December 2026: PBC (Tom: "yes, test the point between two counts"). §4, "Point and band are one thing", gains a
+passage: with the band's ends close together the count rests only if a whole count stands between them. Claim C4.24;
+no ruling changed.*

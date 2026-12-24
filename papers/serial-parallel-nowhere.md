@@ -13798,6 +13798,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   and not told for heated ones, P2, P3 and P4 not told. Not foreseen: quiet rings that go back and forth between two
   counts, perhaps a point between two whole ones, untested. Known physics, no new number (R1698).
   `plans/rof-plan.md`, `runs/rof/`, claim C4.23.
+- **PBC, a point between two counts** (24 Dec 2026; Tom: "yes, test the point between two counts"): on parts made by
+  us, five predictions written first, all held. Ends half a count apart: the count rests if a whole one stands
+  between them, and goes back and forth at nearly every block if none does; with two between, it goes by chance. The
+  evenness of the stays tells the two apart. R1812's last sentence needs a whole count between the ends; whether to
+  add it is left to Tom. No evidence about the world, no new number (R1698). `plans/pbc-plan.md`, `runs/pbc/`, claim
+  C4.24.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
