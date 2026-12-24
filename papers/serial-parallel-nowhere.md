@@ -13751,6 +13751,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1812 added to** (24 Dec 2026; Tom: "yes", to the sentence offered): a band whose ends stand less than one count
   apart is a point at any wait. *Reads and Writes* §4, claim C4.21, the state page, CLAUDE.md, `docs/files.md`, the
   plan, the changes file.
+- **§4 reread** (24 Dec 2026; Tom: "yes, reread section 4"): no ruling changed. J's four passages now stand together
+  before where a thing's K comes from; what repeated is trimmed. Put right: the superconducting rings' count (SCR)
+  is times round, q, and not a K (`plans/own-k.md`), so SCR tries how a found count gives way and shows nothing of a
+  K; handed and found are told by what K is, not by whether it moved (R1811).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
