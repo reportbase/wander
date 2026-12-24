@@ -10602,6 +10602,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   comparer's criterion; the √n is not. Checked in `runs/facings-write/aggregate.py`: 3.4 and 8.25 times finer for a
   fifth and a tenth missed, levelling off from 2 to 128 facings across; K telling the count growing as (n − 1)^0.52 to
   0.54, n·J level. Classical pieces, the assembly not searched. Refines R1807, R1804, R1659. No new number (R1698).
+- **R1823** (24 Dec 2026; Tom, of the wording offered: "yes, record the members and records ruling"). **a, b and c are
+  members, never parties. A record is what the world keeps. Reads kept together are kept reads.** *Reads and Writes* had
+  used "party" and "member" for the same thing, and "record" for two: what the world keeps of its writes (R1607), and a
+  set of reads someone keeps (R1807, R1808, R1817). The second is now "kept reads": they tell how many facings there
+  are, the packaging is in the key kept with them, and a facing is a member as they count it. The claims of those three
+  rulings are unchanged. R1784, R1788, R1783 and R1798 keep "record": what no record tells no kept reads tell either,
+  and the sign is told by crossings, which writes count. "Relation a and relation b" stays (Tom's words, R1681). "Party"
+  is left for a thing in the world that meets another. Not ruled: "relation" for one side and for how the two sides
+  stand. A rewording, nothing run. Refines R1807, R1808, R1817, R1607, R1721. No new number (R1698).
 - **R1822** (24 Dec 2026; Tom, of the wording offered: "yes, record the thumb ruling"). **The thumb is the gap between
   the pivot and the picked point, and it is the read's unit. Laid from home, it ends at the nexus.** *Reads and Writes*
   Part I had used the word three ways: a point ("the nexus is the thumb", R1677), a gap (R1633) and a unit (R1757). The
@@ -14042,6 +14051,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   free scale is named, §3 "Nothing picks a point" and "The thumb ends at the nexus" (was "The nexus is the thumb"), §5a
   "A plank on a log" and "The thumb is the unit"; the physics paper's §13 paragraph; claims C3.15 and C5a.4; the state
   page's item 4a; the essays' corrections; CLAUDE.md, `docs/files.md`, the changes file.
+- **R1823 recorded** (24 Dec 2026; Tom: "yes, record the members and records ruling"): *Reads and Writes* "In the
+  paper's words", §1, §2 "One relation", "Its thumb is 1" and "Packaging is a way of writing", §4 "The record" and "J
+  and the count of facings", §5 "With three members the cycle is still a pair's", §6a "With three members and more" and
+  what follows it, and the few lines of Parts II and III that said "party" of a, b or c; claims C2.17, C4.15, C6a.17 to
+  C6a.21, C10.1 and the terms; the state page's item 4a; CLAUDE.md, `docs/files.md`, the changes file.
 - **A possible third** (24 Dec 2026; Tom: "yes, work out if one premise replaces the two").
   `plans/possible-third.md`, `runs/possible-third/check.py`: mixture and the change of names both come out of one
   premise, that no place is preferred, as home or across, and that what lies across is itself a relation space. A

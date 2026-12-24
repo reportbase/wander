@@ -1,3 +1,7 @@
+*R1823 recorded (24 Dec 2026, Tom, of the wording offered: "yes, record the members and records ruling").* a, b and c
+are members, never parties; a record is what the world keeps; reads kept together are kept reads. *Reads and Writes* is
+reworded so, five headings with it; the claims are unchanged. The plans, the scripts and the essays keep the old words.
+
 *`plans/rtm-plan.md` and `runs/rtm/` (24 Dec 2026, Tom: "what's next"; "plan the two routes"; held, not ruled).* RTM run
 1: the byte's two routes (R1664, R1665, BYS) against a moving stream. MBY's cycle run twice on the same streams with the
 same reads, count and depth rule: P, the paint moved, slots on the stage's fixed grid, an address, a dropped bit keeping
