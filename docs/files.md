@@ -338,6 +338,10 @@ ruled" on the state page. The word "judge" is not used in it (Tom).
 
 *What a write is, one candidate (22 Dec 2026, Tom: "Work on the write").* `plans/what-is-a-write.md`, checked by `runs/what-is-a-write/check.py`: a write is what the reads do not hold, kept where a later read can meet it. Two kinds are dropped, which one of K and the size. The first has to jump because the read's places are joined into a ring; the second does not until it is counted in a unit. Nine uses of the word are tried on it, six fit and three fit in part. Nothing is ruled and the paper is unchanged; the question left for Tom is whether a bare size, with no unit, is a write.
 
+*The neighbours of the world-of-cycles hypothesis checked (24 Dec 2026, Tom: "yes, check the neighbours passage").*
+*Reads and Writes* §15's ten, in `plans/references-check.md`, its last section: eight read (one by abstract), Zuse and
+Fredkin not opened. The causal-set slogan is Sorkin's of 2003 as far as found; eleven references added; no claim changed.
+
 *The physics references checked (24 Dec 2026, Tom: "yes, check the physics references").* The 32 in *Reads and Writes*
 marked as from memory, in `plans/references-check.md`, "The physics groups": fourteen opened, one in a longer account,
 eight by abstract, eight through later papers, one not checked (Englert and Bergou 2000). Put right: Fuchs and Caves
