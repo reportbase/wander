@@ -368,6 +368,8 @@ and shallower than the actual vapour pressure, which moves less by itself than t
 (`runs/nts/nts.py`, `nts2.py`)." It would be recorded under R1754. That is Tom's to rule; until then the paper stands as
 ruled.
 
+**Added** (24 Dec 2026, Tom: "Add and record"): the sentence is in §1, recorded under R1754, with C1.11.
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous

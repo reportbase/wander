@@ -1026,3 +1026,9 @@ C0.4, C0.5 and C2.27 changed; the state page's premises too, and its item for To
 *24 December 2026: "The K places in place of the clause" (§2) has a shorter ending, found while its argument was
 written out for a specialist (`papers/k-note.pdf`; Tom: "yes, write the note for a specialist"). It no longer leans on
 "Crossing names the ratios" but for Salzmann's theorem. No premise and no result changed. C2.27 names the note.*
+
+*24 December 2026: R1754 extended (Tom, of the sentence offered in the chain's seventh update, "Add and record"). §1 "A
+new nexus" adds that a cycle reading the share of two streams holds it at the depth the share's own movement gives, and
+deeper than either stream read against a fixed unit as far as the two move together: on the model by 1.0 to 1.7 bits, at
+Jena by less than a tenth of a bit over the saturation pressure, and not over the actual vapour pressure (NTS runs 1 and
+2). C1.11 added. The state page is unchanged: no premise, limit or item for Tom moved. No new number (R1698).*

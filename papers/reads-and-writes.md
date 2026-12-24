@@ -304,13 +304,17 @@ density and K slots either way. What differs is what they tell. In a natural one
 in a made one it is where the third thing puts half. Natural ones are rare, and only they say something about the
 things related.
 
-**A new nexus.** A stream's own median is the nexus of the two parts a cut makes of it: what lies below the cut and
-what lies above are one whole, a made relation space, equal where the cut stands at the median (R1754). Bringing two
-streams together into a relation space creates a new nexus, a = b, which neither had, since one alone has nothing to
-be equal to; and their own medians do not give it. Two streams with medians 1 and 4, each falling as the half-Cauchy
-and laid together, have a median of 3.57, 2.00 or 1.12 as the first is a tenth, a half or nine tenths of the whole:
-how the two stand to each other is a third fact, in neither. The pieces are classical (`runs/read-alone/two.py`; essay
-62).
+**A new nexus.** A stream's own median is the nexus of the two parts a cut makes of it: what lies below the cut and what
+lies above are one whole, a made relation space, equal where the cut stands at the median (R1754). Bringing two streams
+together into a relation space creates a new nexus, a = b, which neither had, since one alone has nothing to be equal
+to; and their own medians do not give it. Two streams with medians 1 and 4, each falling as the half-Cauchy and laid
+together, have a median of 3.57, 2.00 or 1.12 as the first is a tenth, a half or nine tenths of the whole: how the two
+stand to each other is a third fact, in neither. The pieces are classical (`runs/read-alone/two.py`; essay 62). A cycle
+reading that third fact, the share of the two, holds it at the depth the share's own movement gives, as on one stream,
+and so holds it deeper than either stream read against a fixed unit as far as the two move together: on the series'
+model, with a part shared ten times their own, by 1.0 to 1.7 bits; at Jena, the relative humidity deeper than the
+saturation pressure by less than a tenth of a bit, and shallower than the actual vapour pressure, which moves less by
+itself than the temperature the share carries (`runs/nts/nts.py`, `nts2.py`).
 
 **More than two.** Three points give a relation space of three: relation a, relation b and relation c, its three
 **members** (R1823), and every way the three can stand, given at once (R1721). In its own frame it is the triangle,
