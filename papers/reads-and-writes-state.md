@@ -131,6 +131,9 @@ Held, not ruled:
 4b. The first page's first thing can say less (C2.23; `plans/one-across.md`): in place of "what lies across from a
     home is itself a relation space" and of reads crossing in one place, that on each read every place has one other
     across from it. Both then come out, with the sides counted (R1827). A wording is offered and not ruled.
+4c. That crossing reads names the ratios, a sketch in §2 ("What a move has to keep"), can rest on Salzmann's theorem of
+    1975, the steps and what lies across giving what it asks (`plans/crossing-source.md`). The old sketch had a hole. A
+    wording is offered and not ruled, and the paper still says "a sketch".
 
 ## Open questions
 

@@ -37,6 +37,9 @@ them names the ratios. But one that has these steps about a, b and c is. The arg
   about a do not. A group like that belongs to the ordinary plane, or to one other kind, the skew-hyperbolic. In that
   one no three reflections stand as those about a, b and c do.
 
+*(Later the same day: the sketch had a hole. Centres that pile up do not by themselves give small moves; the turns of a
+saddle-shaped plane show it. `plans/crossing-source.md` has the argument that does it, with what lies across.)*
+
 The last step is from memory and was put together here, so this part is a sketch and not a proof. The planes with a
 group of three dimensions or more are all known (Salzmann 1975, p. 217, read there).
 

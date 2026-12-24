@@ -1,3 +1,8 @@
+*`plans/crossing-source.md` (24 Dec 2026, Tom: "yes, look for the source").* The source for crossing naming the ratios:
+Salzmann 1975, for planes whose every place can be carried to every other. The steps, with what lies across from each
+place, are argued to do that, in place of `plans/nearness.md`'s sketch, which had a hole. An argument on paper, no
+script. A wording is offered and not ruled, and the paper is not changed.
+
 *`plans/three-sides.md` (24 Dec 2026, Tom: "yes, work out the gap").* The first page's premises fail on the triangle of
 places with no part negative (§1, R240): reads need not cross in it and a step leaves it. The steps force the side of
 home each member stands on to count, which makes four triangles, one vantage's hemisphere; no number changes. Ruled
