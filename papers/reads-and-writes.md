@@ -1086,6 +1086,20 @@ time that grows exponentially with its volume, so a large one keeps it and a sma
 (Néel 1949). The law is classical and the reading the series'; n, q and the wait are the thing's and not geometry's,
 the failures are put in as independent, and there is no new number (R1698).
 
+Tried on a count in the world (`plans/scr-plan.md`, `runs/scr/`), the reading holds in part. A superconducting ring
+holds a whole number of turns of phase and loses one only where a stretch of its wire fails all at once, so what must
+fail together is told by the wire and its warmth (Langer and Ambegaokar 1967). Nine published rings were worked out
+before what was seen in them was opened. In large thin rings near the warmth where the wire stops superconducting, the
+band wears to a point while its ends stand well apart: in one, a ring that could hold its count three turns to either
+side of the flux keeps only the count the flux names (Bert and others 2011; so too Bluhm and others 2006 and Polshyn
+and others 2018). In small rings it closes another way. Failure is dear there, the wait takes little off, and the band
+is gone when its ends come within one count of each other (Petković and others 2016). So a band whose ends stand less
+than one count apart is a point at any wait, which R1812 does not say. Of four predictions one was killed, that the
+warmth where the band closes would come within 1.5 times for two thirds of the rings (four of seven); one held, how
+wide it stands when cold; and two could not be told, one of them that a longer wait narrows the band. The physics is
+known and its authors fit these rings with it, so this shows how far the reading reaches and is no evidence for the
+stage. No new number (R1698).
+
 *Two distortions.* A toolbar over an array of N does what the read does, very differently (`two-toolbars.html`). There K
 is the bar's width over a button's, each item stands at its own turn, exact, and what lies past the bar's ends is not
 shown: the array cuts, and its J is 0. Its distortion is the count's: the spacing bends toward the ends by about
@@ -4378,14 +4392,20 @@ order, the map from the records and the checklist of what must survive are in `p
 - Aaronson, J. (1978). Ergodic theory for inner functions of the upper half plane. *Annales de l'Institut Henri Poincaré
   B*
   14(3), 233–253.
+- Bert, J. A., Koshnick, N. C., Bluhm, H. and Moler, K. A. (2011). Fluxoid fluctuations in mesoscopic superconducting
+  rings. *Physical Review B* 84, 134523. (Opened as arXiv 1008.4821.)
 - Bezem, M., Buchholtz, U., Grayson, D. R. and Shulman, M. (2021). Construction of the circle in UniMath. *Journal of
   Pure and Applied Algebra* 225(10), 106687 (arXiv:1910.01856). (From a summary; the paper not opened.)
+- Bluhm, H., Koshnick, N. C., Huber, M. E. and Moler, K. A. (2006). Magnetic response of mesoscopic superconducting
+  rings with two order parameters. *Physical Review Letters* 97, 237002. (Opened as arXiv cond-mat/0608287.)
 - Chin, W., Jung, P. and Markowsky, G. (2019). A note on invariance of the Cauchy and related distributions
   (arXiv:1908.04006).
 - Isaksen, D. C. (2002). A cohomological viewpoint on elementary school arithmetic. *American Mathematical Monthly*
   109(9), 796–805. (As an encyclopedia page cites it; the paper not opened.)
 - Lange, L. (1885). Ueber das Beharrungsgesetz. *Berichte der Königlich Sächsischen Gesellschaft der Wissenschaften,
   Math.-phys. Classe* 37, 333–351.
+- Langer, J. S. and Ambegaokar, V. (1967). Intrinsic resistive transition in narrow superconducting channels.
+  *Physical Review* 164, 498–510. (Not opened.)
 - Letac, G. (1977). Which functions preserve Cauchy laws? *Proceedings of the American Mathematical Society* 67(2),
   277–286.
 - Lindstrom, P. (2019). Universal coding of the reals using bisection. *CoNGA '19*, ACM.
@@ -4394,6 +4414,10 @@ order, the map from the records and the checklist of what must survive are in `p
 - McCullagh, P. (1996). Möbius transformation and Cauchy parameter estimation. *Annals of Statistics* 24(2), 787–808.
 - Morse, M., and Hedlund, G. A. (1940). Symbolic dynamics II: Sturmian trajectories. *American Journal of Mathematics*
   62, 1–42.
+- Petković, I., Lollo, A., Glazman, L. I. and Harris, J. G. E. (2016). Deterministic phase slips in mesoscopic
+  superconducting rings. *Nature Communications* 7, 13551. (Opened as arXiv 1601.02643.)
+- Polshyn, H., Naibert, T. R. and Budakian, R. (2018). Imaging phase slip dynamics in micron-size superconducting
+  rings. *Physical Review B* 97, 184501. (Opened as arXiv 1703.08184.)
 - Series, C. (1985). The modular surface and continued fractions. *Journal of the London Mathematical Society* (2) 31,
   69–80. (Volume and pages from memory; the paper not opened, its result as two later accounts give it.)
 - The pool engine audited (§1, "The engine, audited"): `plans/eng-plan.md`, `runs/eng/eng.mjs`, `runs/eng/eng2.mjs`.

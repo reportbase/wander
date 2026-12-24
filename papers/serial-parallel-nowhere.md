@@ -13717,6 +13717,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (R1698).
 - **R1812 recorded** (24 Dec 2026; Tom: "yes, record the ruling"): *Reads and Writes* §4 "Point and band are one
   thing"; claim C4.21; the state page (item 8); CLAUDE.md, `docs/files.md`, the plan, the changes file.
+- **SCR, point or band in superconducting rings** (24 Dec 2026; Tom: "yes, test it on superconducting rings";
+  `plans/scr-plan.md`, `runs/scr/`). Nine published rings worked out (0848101, f53f3a3) before what was seen in them
+  was opened, the two kept apart by an agent told of neither R1812 nor the law. P1, where the band closes, killed (4
+  of 7 rings within 1.5 times, two thirds needed); P2, how wide it stands when cold, held (7 of 9; the ends alone
+  6); P3 and P4 not told. The wait closes the band in three large thin rings, ends still 1.4 to 3.2 turns off. In
+  small rings the ends themselves come within one count, a point at any wait, which R1812 does not say; whether to
+  add it is left to Tom. Known physics; no ruling, no new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

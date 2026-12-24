@@ -59,3 +59,62 @@ for a slow sweep and 0.1 s for one of a few turns a second; ten thousand times l
 
 Rings A to D are small, and there the ends meet at nearly the warmth where the wait closes the band. They try the wait
 least. F, G, H and I are large, and try it most.
+
+## Scored, 24 December 2026
+
+`runs/scr/answers.md`, `score.py`, `score.txt`. The working was committed first (0848101 the law, f53f3a3 the rings).
+
+| | Outcome | |
+| --- | --- | --- |
+| P1 | **Killed** | 4 of 7 rings (B, D, G, I) within 1.5 times; two thirds was needed. A is 1.55 off, C 2.0, H 1.5 |
+| P2 | Held | 7 of 9 rings within 30% at the coldest reading (not H, not I); d_c by itself does 6 of 9 |
+| P3 | Not told | only two pairs can be put in order by what was seen, and both fall as worked |
+| P4 | Not told | no ring has its band given at two waits (below) |
+
+### Where the wait shows
+
+In three large thin rings, G, H and I. How far the count stands from the flux when it first moves, in turns; a half
+means the flux alone tells the count:
+
+| Ring, T | Ends, no wait | Worked, with the wait | Seen |
+| --- | --- | --- | --- |
+| G, 1.40 K | 2.95 | 1.56 | 1.68 |
+| G, 1.47 K | 1.98 | 0.45 | 0.76 |
+| G, 1.50 K | 1.39 | 0 | 0.50, a point |
+| H, 1.35 K | 5.33 | 1.29 | 3.3 |
+| H, 1.45 K | 3.76 | 0 | 1.17 |
+| H, 1.48 K | 3.16 | 0 | 0.51, a point |
+| I, 0.92 K | 3.42 | 2.85 | 2.14 |
+| I, 1.12 K | 1.44 | 0.70 | 0.68 |
+
+At 1.48 K ring H's ends still stand three turns off on each side, six or so counts any of which the ring could hold,
+and the flux alone tells the count. That is a band worn to a point, as R1812 has it. The law puts it too early in H,
+whose wire is the least known.
+
+### Where it does not
+
+In the small rings, A to D. There failure is so dear that the wait takes little off, and the band closes because its
+ends come within one count of each other. With the known correction for a short ring, given in brackets before the
+answers were opened and not scored, the ends alone come within 5% of six of the seven readings of A, B and C and of
+F's warmest (`score.txt`; D's readings lean on its authors' own formula, so they are no check), and the closing is
+within 1.5 times for six rings of seven, all but H. P1 stays killed: the correction was known to me and I left it out
+of what was scored.
+
+So a band has two ways to a point. It can wear in while it is waited on, which is R1812's. Or its ends can stand less
+than one count apart, and then it is a point at any wait. R1812 says nothing of the second.
+
+### The waits
+
+Bluhm and others 2006 say that ring G moves a little later when swept faster, and give no number. Bluhm and others
+2007 saw no change in ring F from 0.6 to 9.6 Hz; the law makes it 0.01 of a turn, too small to see. In ring K, not
+worked, one more decade of rate takes about 0.2 of a turn. None goes against P4, and none is a band read at two waits.
+
+### What it does not show
+
+- The physics was known, and the papers' own authors fit most of these rings with it. Agreement here is agreement with
+them.
+
+- The cost of a failure is known only to a factor of two or so. Polshyn and others found 14 kT where the law gives 24,
+and Petković and others 2020 need a factor of 1.2 to 6.
+
+- The agent that gathered the rings read both sides, and chose them. It was told of neither R1812 nor the law.

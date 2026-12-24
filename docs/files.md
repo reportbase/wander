@@ -19,6 +19,11 @@ their own K: five looked at, two do, one of them within a band. `count.py` (unde
 the finest K a sheet of magnets holds against heat and the count of a crystal's faces. *Reads and Writes* §4, claim
 C4.18.
 
+*`plans/scr-plan.md` and `runs/scr/` (24 Dec 2026, Tom: "yes, test it on superconducting rings").* Nine published
+rings worked out before their answers were opened. One prediction killed, one held, two not told. The wait closes the
+band in large thin rings; in small ones the ends come within one count. `inputs.md` and `answers.md` were gathered by
+an agent. *Reads and Writes* §4, C4.22.
+
 *R1812 recorded (24 Dec 2026, Tom: "yes, record the ruling").* Point and band are one thing, the part R1811 left open.
 *Reads and Writes* §4, C4.21.
 
