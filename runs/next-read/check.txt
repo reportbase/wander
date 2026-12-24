@@ -1,0 +1,46 @@
+1. The two ends of a kept slot, read as a pair by mixture
+   even weight per dt is sin(theta)/(1 + 2cos(theta) t + t^2): True
+   K =   1: alpha = 0.000000   2 - alpha = 2.000000   (2 - alpha)/J = 3.3630
+   K =   2: alpha = 1.414214   2 - alpha = 0.585786   (2 - alpha)/J = 3.0924
+   K =   3: alpha = 1.732051   2 - alpha = 0.267949   (2 - alpha)/J = 3.0411
+   K =   4: alpha = 1.847759   2 - alpha = 0.152241   (2 - alpha)/J = 3.0231
+   K =   8: alpha = 1.961571   2 - alpha = 0.038429   (2 - alpha)/J = 3.0058
+   K =  64: alpha = 1.999398   2 - alpha = 0.000602   (2 - alpha)/J = 3.0001
+2. The handover on a slot against mixture of its ends, K = 2 (exact)
+   t = 1/2: handed on as -1/2 + 3*sqrt(2)/4 = 0.5607
+   t = 1: handed on as 1 = 1.0000
+   t = 2: handed on as 4/7 + 6*sqrt(2)/7 = 1.7836
+3. A pair alone, home moved anywhere on its ring, K kept: how many parts can a kept slot be cut in?
+   K =  2: at most 2 parts, at most 1.0000 bit; the handover's 1
+   K =  3: at most 2 parts, at most 1.0000 bit; the handover's 1.5850
+   K =  4: at most 2 parts, at most 1.0000 bit; the handover's 2
+   K =  8: at most 2 parts, at most 1.0000 bit; the handover's 3
+   K = 32: at most 2 parts, at most 1.0000 bit; the handover's 5
+4. With a third: the read's axis near the kept place, e off the pair's ring; m wedges about it, a small slot of width 1
+   K =   1, m =    2: 1.0000 bits (the handover by K 0.0000, by 2K 1.0000), short of the last by 0.0000  (e = 3.000)
+   K =   2, m =    4: 2.0000 bits (the handover by K 1.0000, by 2K 2.0000), short of the last by 0.0000  (e = 0.250)
+   K =   3, m =    6: 2.5310 bits (the handover by K 1.5850, by 2K 2.5850), short of the last by 0.0540  (e = 0.189)
+   K =   4, m =    8: 2.8520 bits (the handover by K 2.0000, by 2K 3.0000), short of the last by 0.1480  (e = 0.149)
+   K =   8, m =   16: 3.6023 bits (the handover by K 3.0000, by 2K 4.0000), short of the last by 0.3977  (e = 0.173)
+   K =  32, m =   64: 5.3970 bits (the handover by K 5.0000, by 2K 6.0000), short of the last by 0.6030  (e = 0.197)
+   K = 128, m =  256: 7.3443 bits (the handover by K 7.0000, by 2K 8.0000), short of the last by 0.6557  (e = 0.212)
+   K = 512, m = 1024: 9.3309 bits (the handover by K 9.0000, by 2K 10.0000), short of the last by 0.6691  (e = 0.215)
+   K without end: short by 0.6735 at e = 0.2145
+5. The same with real turns, cycle after cycle, the thing anywhere on the pair's ring; any axis allowed
+   K = 2: 2.000 bits an act over 6 acts, m = 4, log2 m = 2; a pair alone has at most 1
+   K = 4: 2.523 bits an act over 6 acts, m = 8, log2 m = 3; a pair alone has at most 1
+   K = 8: 3.486 bits an act over 6 acts, m = 16, log2 m = 4; a pair alone has at most 1
+6. Only the K steps about two members: do they bring a home near any place?
+   K = 2: 3 steps: 53 turns, no place farther than 42.27 deg from an axis; 6 steps: 921 turns, no place farther than 10.01 deg from an axis; 9 steps: 7952 turns, no place farther than 5.11 deg from an axis; 12 steps: 64304 turns, no place farther than 2.32 deg from an axis
+   K = 3: 3 steps: 53 turns, no place farther than 60.77 deg from an axis; 6 steps: 1455 turns, no place farther than 11.04 deg from an axis; 9 steps: 35307 turns, no place farther than 2.52 deg from an axis
+   K = 4: 3 steps: 53 turns, no place farther than 70.83 deg from an axis; 6 steps: 1457 turns, no place farther than 30.58 deg from an axis; 9 steps: 39225 turns, no place farther than 1.81 deg from an axis
+7. K = 2 loses nothing, at any slot (exact): the lines at the eighth turn meet the ring where tan x = sin d
+   500 slots, four parts alike to 1e-12: 500
+8. The pair alone, K = 2, each next home at the kept place's middle, by moves alone
+   2000 things, 30 reads each, one edge in the kept place every time and 30 bits (fractions): 2000
+9. What keeping is worth: parts of the pair's ring told by n reads of m = 4 places, each place even
+   n =  1: homes set beforehand, spaced best on the ring 2.000 bits (log2 nm = 2.000); axis set by the kept place 2, home set by it on the pair's ring 2
+   n =  2: homes set beforehand, spaced best on the ring 3.000 bits (log2 nm = 3.000); axis set by the kept place 4, home set by it on the pair's ring 3
+   n =  4: homes set beforehand, spaced best on the ring 4.000 bits (log2 nm = 4.000); axis set by the kept place 8, home set by it on the pair's ring 5
+   n =  8: homes set beforehand, spaced best on the ring 5.000 bits (log2 nm = 5.000); axis set by the kept place 16, home set by it on the pair's ring 9
+   n = 16: homes set beforehand, spaced best on the ring 6.000 bits (log2 nm = 6.000); axis set by the kept place 32, home set by it on the pair's ring 17
