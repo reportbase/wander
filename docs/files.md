@@ -17,6 +17,9 @@ their own K: five looked at, two do, one of them within a band. `count.py` (unde
 the finest K a sheet of magnets holds against heat and the count of a crystal's faces. *Reads and Writes* §4, claim
 C4.18.
 
+*R1810 reworded (24 Dec 2026, Tom: "yes, reword the ruling").* Some systems find their own K, others are handed it, and the
+point may be a band that depends on the past: *Reads and Writes* §4, CLAUDE.md, SPN, `plans/own-k.md`.
+
 *R1810 recorded (24 Dec 2026, Tom: "yes.").* Geometry makes no test, so whether K is too small is physics' to say:
 *Reads and Writes* §4 and §5a, CLAUDE.md, SPN, `plans/scm-plan.md`.
 

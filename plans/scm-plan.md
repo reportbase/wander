@@ -113,3 +113,7 @@ finds that point itself, probably."). Geometry makes no test, so whether K is to
 ruled: that the K at which a thing holds differs widely between systems and each finds its own. OWJ, run the same day
 by another session, puts another test on another disturbance and finds another law (K about as one over the root of
 the drift, where here it goes as one over the jitter).
+
+*Reworded the same day* (Tom: "yes, reword the ruling"). What R1810 holds is now that the K at which a thing holds
+differs widely between systems, that some systems find their own K and others are handed it, and that the point may be
+a band that depends on the past (`plans/own-k.md`).

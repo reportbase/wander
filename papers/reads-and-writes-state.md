@@ -111,9 +111,10 @@ Held, not ruled:
    (`plans/written-levels.md`, `nested-levels.html`).
 7. Whether to rewrite the prose itself in a terser form for an AI reader is Tom's; the change that addressed the paper
     to an AI reader kept the prose, and the claims page now covers every part.
-8. R1810's expectation, held: that the K at which a thing holds differs widely between physical systems and that each
-   finds its own. Of five looked at (`plans/own-k.md`), two find a count, one is told only how fine it may be, two do
-   not find one; and in one the point is a band, its past saying which. Whether to reword "each" and "point" is Tom's.
+8. R1810's expectation, held: that the K at which a thing holds differs widely between physical systems, that some
+   systems find their own K and others are handed it, and that the point may be a band that depends on the past. It
+   rests on five systems (`plans/own-k.md`): two find a count, one of them within a band; one is told only how fine it
+   may be; two do not find one. What makes a system the one kind or the other is not known.
 
 From the Parts II and III read-through (23 Dec 2026):
 9. §8, "A is a zoom", says "the thumb places the read", where R1757 has the read counted in the thumb and never

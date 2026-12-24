@@ -709,3 +709,7 @@ not shown.*
 *24 December 2026: physical systems that find their own K (Tom: "yes, look for physical systems"). §4, "Whether K is
 too small is physics' to say", now says what five systems do: a turning ring of fluid and a crystal's faces find a
 count, the first within a band. Claim C4.18 with it, and one reference. A reading; no ruling.*
+
+*24 December 2026: R1810 reworded (Tom: "yes, reword the ruling"). §4, "Whether K is too small is physics' to say":
+what is expected is now that some systems find their own K and others are handed it, and that the point may be a band
+that depends on the past, where it said each finds its own. Claim C4.18 with it.*
