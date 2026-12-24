@@ -131,6 +131,10 @@ Held, not ruled:
 4b. The first page's first thing can say less (C2.23; `plans/one-across.md`): in place of "what lies across from a
     home is itself a relation space" and of reads crossing in one place, that on each read every place has one other
     across from it. Both then come out. A wording is offered and not ruled.
+4c. The first page's premises do not hold on §1's triangle, a, b and c never negative (`plans/three-sides.md`): two reads
+    need not cross in it, and a step leaves it. The steps give the rest: a place of three also says which side of home
+    each stands on. Four triangles, one vantage's hemisphere, and no number changed. 4b's wording needs it too. A
+    wording is offered and not ruled, and the paper does not say it yet.
 
 ## Open questions
 
