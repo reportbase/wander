@@ -4222,6 +4222,13 @@ vantage and never the thing it holds (R1642, R1694), carried into physics by the
 Tom: "It's not a small reformulation, it's the pi free version of geometry."), beside Wildberger's rational trigonometry
 (2005), π-free but with no even weight on directions; π-free proofs show it exists as a structure of its own (R1602).
 
+**Where the stretch goal stands.** Tom's words above are of 8 December 2026. As of 24 December no number of the series'
+own has been found and no route to one is known (R1698, R1802). The goal is open, and an AI reader is asked to look for
+a route (R1806). Two handles are known: tie the tick to something the cycle names, or name a thing's K before its data.
+A K counts only when two routes meet it that physics does not already tie and whose tie hangs on no criterion (R1805);
+any number counts only when its prediction was written first and met. A proposed route, or a reason there can be none,
+is a finding; a run waits until a route is named (R1698).
+
 The two vantages are fundamentally different and need not agree; that they typically do is found case by case, never
 owed (R1710). Drawn, they are one turn in two charts with one weight, which is why the numbers that ask no chart and
 no completed whole have come out shared, and where they have parted a quantity asked for one or the other (R1615);
