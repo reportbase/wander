@@ -90,3 +90,62 @@ walks in its logarithm, each kept slot by home zooming in by what its mirror out
 middles pair to 1), so whether the browse falls to the floor is which way the kept slots lean, inward or outward, and
 the floor is a wall it is held at.
 
+
+### Run 2: predictions (24 Dec 2026, Tom: "plan BRS run 2, which way the kept slots lean"; written and committed before the run)
+
+**The argument.** The thumb walks in its logarithm: keeping slot j multiplies it by |mid_j|, the slot's middle in heat,
+and the middles pair to 1 under the exchange (mid_i · mid_(K/2−1−i) = 1), so a slot inside the corners zooms in by
+exactly what its mirror outside them zooms out. A kept slot leans inward when |mid| < 1. The floor (a millionth of a
+thumb) is a wall: an inward slot kept there moves the pivot and not the thumb. So a browse is held at the floor when
+its kept slots lean inward, whether it is still (run 1, unwritten) or wandering (run 1, the slot write at 64 and 128).
+Why they lean inward, the candidate: the tip's second beam on each side weighs the paint inside the corner against the
+paint outside it, out to the horizon, where the stream's sines average toward nothing; so a moment brighter than that
+keeps the inner slots and zooms in, and a darker one zooms out. The paint about the pivot, the mean of the two slots by
+home, stands in for the inner pan.
+
+**Measured, per run** (run 1's 75: K 8 to 128, KSW's five streams, not written, own slot, quarter; 2,000 acts):
+- acts at the floor, and run 1's stillness (the read's correlation with the last) kept beside it;
+- **inward:** the share of all acts keeping a slot with |mid| < 1;
+- **sign rule:** of the acts keeping an inward slot, the share with the paint about the pivot above zero; of those
+  keeping an outward slot, the share with it below zero;
+- **bright at the floor:** of the acts at the floor, the share with the paint about the pivot above zero.
+
+**Predictions.**
+- **C1.** Over the 75 runs, acts at the floor rise with inward: Spearman's rank correlation at least 0.8.
+- **C2.** Every run: the sign rule holds in at least 80% of the inward acts and at least 80% of the outward acts.
+- **C3.** Not written, every run: at the floor the paint about the pivot is above zero in at least 90% of the acts (it
+  rests on a bright moment).
+- **C4.** The slot write at K = 64 and 128, the runs with at least 1,000 acts at the floor: the paint about the pivot is
+  above zero in at least 70% of the acts at the floor (pinned because it keeps finding bright paint by home that the
+  slot's mark does not cover).
+
+**Kills.** C1 killed: the lean does not set the rest. C2 killed: the lean is not set by the paint about the pivot
+against the far field. C3 or C4 killed: the browse is not held at the floor by a bright moment.
+
+### Run 2 (24 Dec 2026)
+
+`node runs/brs/brs2.mjs > runs/brs/run2.txt` (36 s; per run `run2.json`; no page errors). Three of four held.
+
+- **C1 held.** Over the 75 runs, acts at the floor rise with the share of kept slots leaning inward: Spearman 0.980.
+  Unwritten, inward 0.997 to 1.000; the slot write pinned at 64 and 128, 0.67 to 0.997; the quarter where it moves, 0.47
+  to 0.64.
+- **C2 killed, by its second half.** Inward acts came with the paint about the pivot above zero 0.745 to 1.000 of the
+  time (0.86 and up from K = 16, every unwritten run 0.998 and up). Outward acts did not come with it below zero: in the
+  written runs 0.000 to 0.308 of them, the quarter at K = 8 nearly none (0.000 to 0.004). The browse zooms out while the
+  paint by home is still bright.
+- **C3 held.** Not written, the paint about the pivot is above zero at the floor in every act of every run (1.000).
+- **C4 held.** The slot write pinned at 64 and 128 (8 runs, 927 to 1,981 acts at the floor): above zero at the floor
+  0.996 to 1.000.
+
+**What it shows.** Why the browse rests: it keeps the slots inside the corners, and the floor holds a browse whose kept
+slots lean that way (C1). It keeps them where the paint by home is bright, and every browse held at the floor, the still
+one and the one that wanders, is held there on bright paint (C3, C4). The still browse never leaves because nothing
+changes: once on a bright moment the inner pans stay the heavier. What frees a written browse is not the paint by home
+going dark (C2's second half): it stays bright, and the outer pan outweighs it. So the argument's far field, the sines
+averaging toward nothing out to the horizon, was wrong short of the horizon: the outer slots hold the stream at larger
+scales, which has paint of its own, and only the last slot, out to the horizon, holds nothing. The write dims the pans
+by home without darkening them, and a dimmed near pan loses to the far one.
+
+**Not tested.** How much a write dims the pans by home against the far pan, by K and by the share it takes, and whether
+that is what sets the quarter as best (KSW run 4). To be predicted before a run.
+

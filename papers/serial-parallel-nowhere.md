@@ -13298,6 +13298,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **BRS run 2, which way the kept slots lean: three of four held** (24 Dec 2026; Tom: "plan BRS run 2, which way the
+  kept slots lean"; four predictions committed first, 84b97a8): the floor holds a browse whose kept slots lean inside
+  the corners (Spearman 0.980 over 75 runs); inward acts come with the paint by home bright (0.745 to 1.000) and every
+  browse held at the floor, still or wandering, is held on bright paint (1.000; 0.996 to 1.000); but outward acts do not
+  come with it dark (0.000 to 0.308 in the written runs): a written browse zooms out while the paint by home is still
+  bright, its near pan dimmed by the write and outweighed by the outer slots, which hold the stream at larger scales,
+  not nothing; held with R1809, not ruled.
 - **BRS run 1, why the browse rests: every prediction killed** (24 Dec 2026; Tom: "record the leftover, then test why
   the browse rests"; `plans/brs-plan.md`, `runs/brs/`; six predictions committed first): the reading, rest as the browse
   repeating itself, the coherent case, half stands: unwritten, the reads at rest are alike (median correlation 0.990, 24
