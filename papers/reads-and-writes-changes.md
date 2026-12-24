@@ -866,3 +866,8 @@ ruling changed.*
 for a new theory"). "For the reader" says it is groundwork and what work on it helps most. §16's passage of the same
 day, "Where the stretch goal stands", put finding a number first; it is rewritten as "Numbers and the groundwork". No
 claim or ruling changed. No new number (R1698).*
+
+*24 December 2026: R1816 (Tom, of the wording offered: "yes, record the ruling"). The work lays the ground for a new
+theory; reproduction is how the ground is checked and not the aim; a new number is welcome and not the measure. The
+Opening's "What is claimed" and §16's "What counts" are reworded, §16 is renamed from "The thesis met" to "The ground
+checked", and C0.1 and C16.1 with them. No new number (R1698).*

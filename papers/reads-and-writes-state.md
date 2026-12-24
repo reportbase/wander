@@ -6,8 +6,8 @@ and the paper differ, the paper stands and this page is out of date: put it righ
 paper is for ai iteration. arrange so it's useful for that purpose.").*
 
 The work is groundwork for a new theory (Tom, 24 December 2026: "we could find new numbers, no problem, but we are
-laying the ground work for a new theory"): what is put in, what follows and where it stops come first, and a new number
-is welcome and not the measure (§16 "Numbers and the groundwork").
+laying the ground work for a new theory"; R1816). Reproduction is how the ground is checked. What is put in, what
+follows and where it stops come first; a new number is welcome and not the measure (§16 "Numbers and the groundwork").
 
 ## How to begin a session on the paper
 

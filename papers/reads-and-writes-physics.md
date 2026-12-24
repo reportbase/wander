@@ -2689,11 +2689,11 @@ It changes no physics. It sorts, and the sort gives four working rules.
 
 ### 12.3 Five reproductions, read together [data]
 
-R1598 states the thesis: results known beforehand from the dual hemispherical vantage (DHV) got again by the single
-hemispherical vantage's (SHV's) math, from one standpoint, slopes and the even turn, with no V; new results are the
-stretch goal. Five tests run in the first two weeks of December do this on measured data, each with its predictions
-committed before the data were opened and nothing fitted. For each: the result the DHV already has, the SHV's route to
-it, what was checked, and what was killed.
+R1598 states what a reproduction is (called the thesis then; since R1816 the way the ground is checked): results known
+beforehand from the dual hemispherical vantage (DHV) got again by the single hemispherical vantage's (SHV's) math, from
+one standpoint, slopes and the even turn, with no V; new results are the stretch goal. Five tests run in the first two
+weeks of December do this on measured data, each with its predictions committed before the data were opened and nothing
+fitted. For each: the result the DHV already has, the SHV's route to it, what was checked, and what was killed.
 
 | test | the DHV's result, known beforehand | the SHV's route | checked on data | killed |
 | --- | --- | --- | --- | --- |

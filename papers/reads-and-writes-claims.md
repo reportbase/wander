@@ -9,8 +9,8 @@ references are checked by `python3 -I runs/rw-map/build.py --check`, and its run
 ## How to evaluate the paper
 
 The paper is an assembly of classical pieces read in its own terms (relation space, the read, the write). It claims no
-number of its own (C0.2). So an evaluation is not a test of a new theory against data. It asks four things, in order of
-cost:
+number of its own (C0.2). It lays the ground for a new theory and does not claim one (C0.1, R1816). So an evaluation is
+not a test of a new theory against data: it tests the ground. It asks four things, in order of cost:
 
 1. **Do the checks reproduce?** `bash runs/rw-map/checks.sh` reruns every cited script with a saved output and prints
    SAME, DIFF or FAIL (about two minutes; numpy, scipy and sympy). `bash runs/rw-map/checks.sh C4.7 C6a.3` reruns only
@@ -25,8 +25,8 @@ cost:
 4. **Was it said before?** Each "not found" says how hard it was looked for (the column "Searched"). A prior statement
    of an assembly marked "not found" is a finding: give the citation.
 
-What would count for the paper is set out in C0.2: a number of the series' own, written down before its data, which the
-classical account does not give (R1698).
+What a prediction of the series' own would take is set out in C0.2 (R1698, R1805). It is welcome and is not the measure
+(R1816). A premise shown to be unneeded, or not to give what is said of it, is as much a finding as any of the four.
 
 ## How to iterate on it
 
@@ -102,7 +102,7 @@ C16 by section, then CL for the Closing.
 
 | ID | Claim | Kind | Check or source | Searched | Rulings | Where |
 | --- | --- | --- | --- | --- | --- | --- |
-| C0.1 | The thesis is reproduction: known results, the dual vantage's, reached by the single vantage's route. | reading | | | R1598 | Opening "What is claimed" |
+| C0.1 | The work lays the ground for a new theory, not claimed yet. Reproducing known results, the dual vantage's, by the single vantage's route is how the ground is checked, not the aim. | reading | | | R1598, R1816 | Opening "What is claimed" |
 | C0.2 | Part I commits to no number the classical account lacks, and predicts nothing of its own. It would predict once its tick is tied to something it names, or a thing's K is named before its data by two routes physics does not already tie. | limit | | | R1698, R1802, R1805 | Opening "Where it stands" |
 | C0.3 | The assembly (one definition from which one structure follows for every pair) and the derivation (the Cauchy from composition, beginning from the single vantage and no whole) were not found stated. Both are new as such, on that thin search. | reading | `plans/assembly-claims.md` | thin | R1699, R1716, R1806 | Opening "What is claimed" |
 | C0.4 | Part I comes from five things put in: mixture, neither relation preferred and K places joined for the read; one place kept, for the write; the 1 a length, for size. The arithmetic takes a row and a mark besides. | reading | `plans/one-page-model.md`, `runs/one-page/check.py` | none | R1716, R1741, R1746, R1761, R1766 | The model on one page "Put in for the read" |
@@ -426,11 +426,11 @@ used again.
 | C15.25 | Counted up to four sizes, fractions fall as four paints on one map, while the cull at K = 2 is exact under all four. The four read as one fact was not found. | exact | HTS; HTT | thin | R1618, R1687 | §15 "The cutoff paints, the Cauchy culls" |
 | C15.26 | Euclid's fold ends on every fraction but keeps ds/s, with no total; only the doubling has a density, a total and a whole bit a pass together. | exact | EUC | | R1607, R1630, R1686 | §15 "The fold that ends on a fraction" |
 
-### §16. The thesis met
+### §16. The ground checked
 
 | ID | Claim | Kind | Check or source | Searched | Rulings | Where |
 | --- | --- | --- | --- | --- | --- | --- |
-| C16.1 | The thesis is reproduction; the two vantages need not agree, and their agreement is about the mathematics, not the universe. | reading | MEM | | R1598, R1599, R1652, R1710 | §16 "What counts" |
+| C16.1 | The ground is checked by reproduction; the two vantages need not agree, and their agreement is about the mathematics, not the universe. | reading | MEM | | R1598, R1599, R1652, R1710, R1816 | §16 "What counts" |
 | C16.2 | Tangent addition leaves C/(1 + s²) with C free, and only the total fixes C; the equal-weight cuts come from Re(1 + it)^q with no π. | exact | RCP; SHX; SHR; SHS | thin | | §16 "The π-free core, exact" |
 | C16.3 | Of 49 passages classed blind, 39 are the textbook's formula by construction and 1 a different number, killed: the framing is a reformulation. | measured | PIT; DRV; DIF | | | §16 "The π-free core, exact" |
 | C16.4 | Where the vantages part is mapped by what each needs; "a different number for the same question" is empty. | limit | | | R1606, R1612 | §16 "The seams, by kind" |
