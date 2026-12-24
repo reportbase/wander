@@ -1585,7 +1585,7 @@ pair a K above 2 leaves log₂ K bits at the first read and one at each after it
 how near two places are (R1826), and this takes two ends one step apart to two that lie across, so it is no move. It
 keeps the even weight and not mixture; a mixture of the ends would keep mixture and not the weight; nothing keeps
 both. It is a gear, as a minute hand lays each hour over the whole dial by going twelve times as fast. So where a
-passage uses it as the cycle, it is put in, and that the world does it from one read to the next is not shown.
+passage uses it as the cycle of a place that is held, it is put in. What does it in the world is below (R1832).
 
 At K = 2 the two ways leave the same record of a thing that holds still, bit for bit (BYS run 1). With a third there
 is a way to use a larger K by moves alone, for a thing on the pair's own ring: not home but the axis, the member
@@ -1598,6 +1598,36 @@ rule can serve whatever was kept, and runs on with the record dropped. Which rul
 with its key (§10; R1783, R1784). None of this picks a K for a thing (R1796). Checked in fractions, the axis's table by
 search (`plans/next-read.md`, `runs/next-read/check.py`); questions set by the last answer going deeper than questions
 set beforehand is a commonplace of searching, and the reading was not searched for.
+
+**A turn gone through again** (R1832). No move stretches a place. But say something turns by t at each go, alike every
+time, and begins at a known home. After K goes it stands at t ⊕ t ⊕ … ⊕ t, K of them, and that is the handover of the
+turn, with no place stretched. Read from that one home after 1, K, K², … goes, each time from a fresh start, the places
+kept are the digits of the turn: log₂ 2K bits at the first read, right round, and log₂ K more at each after it. What
+is put in there is the start, that the goes are alike, which no record tells and which is declared (R1788), and the
+waits. With sharp reads the kept place tells which of K and sets nothing, so these are reads that stand alone, and go
+deep since each waits longer than the last. The photon sent again and again through one plate is the case measured
+(§15, HND): its goes are halved from read to read, and the digits kept do move its homes, its one answer not being a
+sharp read. A place that is only held has nothing that goes through a turn again, and for it the handover stays put in.
+
+*The stretch in the world.* A thing that meets its like is related with itself, (a, b) going to (a² − b², 2ab).
+Machines have been built on that: of two oscillators woken in turn, each drives the other, and how far on the first
+stands is doubled every cycle, near enough (Kuznetsov 2005, by computing; Kuznetsov and Seleznev 2006, a circuit).
+They run on whatever is kept. Of things nobody built, one case is known, the turns by which space of one simple kind is
+thought to shrink toward a beginning: its three shares lie on a ring, and each turn takes the ring twice round itself.
+But its stretch runs from 1 to 3, so the even weight is not kept, and it has not been observed. Bounces off round
+things spread by lengths, which are the play's (§14; Sinai 1970). The search was thin.
+
+*Fair bits do not show what is read.* Let each act of such a machine be knocked by about e. Its first place is told to
+a little short of log₂ 1/e bits. Every later act still leaves a fair bit, but of the knocks and not of the thing.
+
+*What a kept place saves.* After g goes a read has 2Kg edges right round, so reads with homes set beforehand, each
+from a fresh start, tell at most as many parts as 2K times all their goes together. At K = 2, n bits then need 2ⁿ/4
+goes or more. With each kept place setting the next home, n − 1 reads of one go do it: 15 for sixteen bits, against
+16,384 goes with homes spread beforehand, and 15 reads and 32,767 goes with the waits doubled. So waiting saves reads,
+and only a kept place that sets the next home saves both. The home has then to be placed as finely as the thing is to
+be told, and what in the world would place it is not said. Checked in fractions, the knocks by simulation
+(`plans/stretch.md`, `runs/stretch/check.py`). The pieces are classical, finding a period by waiting longer among
+them; the sort, a place stretched against a turn gone through again, was not searched for.
 
 **One pair, two uses.** The pair {0, 1} is the same in both acts (R1647). Read, its ends bound the relation space
 between any two members, the density over it, the nexus their equal share; written, the record keeps one end, and,
@@ -4265,7 +4295,8 @@ the pivot moved. Both ways stand in one scheme, each with its part. A slope read
 paint on an edge of L = 2^n slots even in the writer's turn, the most stretched read stands at home or at the horizon
 and holds the last digit; with the pivot moved by the digits kept, so does every later read: n reads, n bits, exactly,
 on every edge to L = 1024. With no pivot moved the same reads hold 1.5 bits of 2 and 3.28 of 6, and first digit first
-holds no more with the best pivot at each read.
+holds no more with the best pivot at each read. The goes doubled stretch no place: they are one turn gone through again
+(§5; R1832).
 
 **The chance of a slot.** Off an edge, with the paint a leftover half-slope u from it, the chance that the edge's slot
 is kept is the product of the densities along the handover's orbit, Π 1/(1 + u_j²) with u_(j+1) = u_j ⊕ u_j, equal in
@@ -5077,6 +5108,10 @@ order, the map from the records and the checklist of what must survive are in `p
   136–143. (Abstract only.)
 - Lambert, J. H. (1772). *Anmerkungen und Zusätze zur Entwerfung der Land- und Himmelscharten.* In *Beyträge zum
   Gebrauche der Mathematik*, Theil III. Berlin.
+- Kuznetsov, S. P. (2005). Example of a physical system with a hyperbolic attractor of the Smale–Williams type.
+  *Physical Review Letters* 95, 144101. arXiv:nlin/0503041. (Read as its e-print.)
+- Kuznetsov, S. P. and Seleznev, E. P. (2006). A strange attractor of the Smale–Williams type in the chaotic dynamics
+  of a physical system. *Journal of Experimental and Theoretical Physics* 102, 355–364. (Abstract only.)
 - Lagrange, J. L. (1770). Démonstration d'un théorème d'arithmétique. *Nouveaux Mémoires de l'Académie Royale des
   Sciences et Belles-Lettres de Berlin*, année 1770 (printed 1772), 123–133.
 - Laguerre, E. (1853). Note sur la théorie des foyers. *Nouvelles annales de mathématiques* 12, 57–66.

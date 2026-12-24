@@ -1047,3 +1047,9 @@ vantage has" and "From the single vantage", §7 "The turn, and the premise it ca
 chain and its open question on a pair. Passages about a pair alone keep what a pair needs. C0.4, C2.2 (now `exact` and
 not `premise`) and C5.19 changed; the state page's list has the two premises and, apart, what comes out. No ruling
 changed and no new number (R1698).*
+
+*24 December 2026: R1832 (Tom, of the wording offered: "yes, record the ruling and add it to §5"). §5 has "A turn gone
+through again": from a known start, a turn made K times is the handover with no place stretched, so there the start,
+goes alike and the waits are put in and not a stretch; what does the stretch in the world; that fair bits do not show
+what is read; and what a kept place saves. A line in §15's HND, two references, C5.23 and C5.24. The first page is
+unchanged. No new number (R1698).*

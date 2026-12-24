@@ -1,0 +1,31 @@
+1. The same turn gone through K times is the handover of the turn (exact in ratios)
+   8000 of 8000
+2. Read j after K^j goes, each from one known start, 2K places right round: the digits of the turn (fractions)
+   K = 2: 12 reads, log2 2K at the first and log2 K at each after, one place left, 500 of 500; goes in all 4095
+   K = 3: 12 reads, log2 2K at the first and log2 K at each after, one place left, 500 of 500; goes in all 265720
+   K = 8: 12 reads, log2 2K at the first and log2 K at each after, one place left, 500 of 500; goes in all 9817068105
+4. Steadiness, K = 2, whole numbers of 2^-160: depth to which the digits are the thing's own (median of 400)
+   e = 0.001, log2 1/e = 10.0: goes all slipping alike 9; each go its own slip 15
+   e = 1e-06, log2 1/e = 19.9: goes all slipping alike 19; each go its own slip 34
+   e = 1e-09, log2 1/e = 29.9: goes all slipping alike 29; each go its own slip 55
+5. Two alike met: (a, b) with (c, d) goes to (ac - bd, ad + bc). Alike it is the handover, unlike it is s with t; exact
+   4000 of 4000
+6. A row of doublers, each act knocked by about e (K = 2): whose bits are they?
+   e = 0.01: the thing's own first place is told to about 5 bits (log2 1/e = 6.6); at act 40 agree 0.500, ones 0.500
+   e = 0.0001: the thing's own first place is told to about 12 bits (log2 1/e = 13.3); at act 40 agree 0.484, ones 0.494
+   e = 1e-06: the thing's own first place is told to about 18 bits (log2 1/e = 19.9); at act 40 agree 0.492, ones 0.496
+7. Bounces. One bounce of rays from a point L off: 1 + 2L/r. To and fro between two round things L apart, act after act
+   L/r = 0.25: one bounce 1.5000; act after act 2.000000, by 1 + u + root(u(u + 2)) 2.000000
+   L/r = 0.5: one bounce 2.0000; act after act 2.618034, by 1 + u + root(u(u + 2)) 2.618034
+   L/r = 1.0: one bounce 3.0000; act after act 3.732051, by 1 + u + root(u(u + 2)) 3.732051
+   L/r = 2.0: one bounce 5.0000; act after act 5.828427, by 1 + u + root(u(u + 2)) 5.828427
+8. A clock of hands. Hand j goes K^j times as fast; one glance at n hands is n reads at once
+   five hands of twelve: 500 of 500
+9. What a kept place saves. Homes set beforehand: parts of the ring told, never more than 2K times all the goes
+   3000 lots of reads: parts over 2K x goes at most 1.0000
+   At K = 2, what n bits take (reads, goes), 2^n parts alike:
+   8 bits: one start, waits doubled (7, 127); one go each, homes spread beforehand (64, 64); each kept place sets the next home (7, 7)
+   16 bits: one start, waits doubled (15, 32767); one go each, homes spread beforehand (16384, 16384); each kept place sets the next home (15, 15)
+   32 bits: one start, waits doubled (31, 2147483647); one go each, homes spread beforehand (1073741824, 1073741824); each kept place sets the next home (31, 31)
+10. The Mixmaster step on the ring of Kasner's three shares (p1 + p2 + p3 = 1 = sum of squares): how it winds
+   once round the ring goes -2.0000 times round; stretch from 1.0000 to 3.0000; the ring's chart agrees to 5.6e-16

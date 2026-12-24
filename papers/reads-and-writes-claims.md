@@ -232,6 +232,8 @@ C16 by section, then CL for the Closing.
 | C5.20 | The cycle closes with no ledger: each write takes the paint over part of the next read, which holds a stream carrying the writes, never a record. | reading | `browse-cycle.html` | none | R1699 | §5 "The cycle closed, with no ledger" |
 | C5.21 | One cycle is described; that the world is made of cycles is a separate hypothesis, and nothing here rests on it. | limit | | | R1745 | §5 "One cycle, not a world of cycles" |
 | C5.22 | A kept place's two ends do not lie across from each other, so they are not the next relation space by themselves. The kept place sets the next read by a move, home at its middle, one bit a further read at any K; or by the handover, log₂ K bits, a stretch and no move, put in. At K = 2 the two leave the same record of a thing that holds still. | exact | `runs/next-read/check.py`; BYS run 1 | none | R1831, R1830, R1826, R1645 | §5 "What the next read is" |
+| C5.23 | A turn alike at every go, gone through K times from a known start, is the handover of that turn with no place stretched; read after 1, K, K², … goes it gives its digits. For a place only held the handover stays put in. | exact | `runs/stretch/check.py`; HND | none | R1832, R1788, R1831 | §5 "A turn gone through again" |
+| C5.24 | At K = 2, reads with homes set beforehand need at least 2ⁿ/4 goes for n bits, each read from a fresh start; with each kept place setting the next home, n − 1 reads of one go do. | exact | `runs/stretch/check.py` | none | R1832 | §5 "A turn gone through again" |
 
 ### §5a. A mechanism
 

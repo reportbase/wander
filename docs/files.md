@@ -1,3 +1,9 @@
+*`plans/stretch.md` (24 Dec 2026, Tom: "yes, look into the stretch"; ruled the same day, R1832, in the paper's
+§5).* What in the world does the handover from one read to the next. A turn gone through K times from a known start is the handover with
+no place stretched; machines that meet their own like do the stretch each cycle (Kuznetsov 2005); unbuilt, only the
+Mixmaster step, uneven and unobserved. A kept place that sets the next home saves both reads and goes.
+`runs/stretch/check.py`.
+
 *`plans/row-and-mark.md` (24 Dec 2026, Tom: "yes, work out whether they come from the record"; not ruled).* Whether
 the row, the mark and *same or different* that R1716 puts in for the whole numbers are the record's. They need not be:
 the mark is a ring's home, same or different is the read's, and one ring's places lie among another's exactly where
