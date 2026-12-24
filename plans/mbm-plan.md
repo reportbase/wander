@@ -192,3 +192,30 @@ reading is wrong); S2, the depth does not lie between the two limits; S3, a spel
 passages. Run 2 left the law running off at a bit or less on independent steps (X3); at cadence 8, n_m was 1.43 and the
 found depth above it, so S2 is least sure there. Script `runs/mbm/mbm3.py`, output `run3.txt`; the same zip.
 
+
+### Run 3 (24 Dec 2026)
+
+`python3 -I runs/mbm/mbm3.py <zip> | diff - runs/mbm/run3.txt` (8 s). Speed thirds cut at 1.23 and 2.43 m/s, as Z4. **S1
+and S3 held; S2 killed at cadence 8.**
+
+- **S1 held.** Written over the speed's spells, the cycle's miss rate over the law's is 1.58, 1.39, 1.22, 1.07 at
+  cadences 1, 2, 4, 8, inside [0.8, 1.6] (the first by 0.02), against 2.59, 2.06, 1.64, 1.31 from the mean T. The spells
+  take up most of the excess.
+- **S2 killed at cadence 8.** n_s 1.891, 1.696, 1.515, 1.350; n̄ 2.022, 1.804, 1.600, 1.405; depth found 1.871, 1.735,
+  1.619, 1.518. Cadences 1, 2 and 4 lie in [n_s − 0.25, n̄ + 0.08]; cadence 8 lies 0.033 above, where the plan said S2
+  was least sure. The ordering n_s ≤ n̄ ≤ n_m held at every cadence.
+- **S3 held.** At cadence 1 the depth held by third, 1.483, 1.855, 2.277, lies within each third's band about its own
+  n_k, 1.622, 2.045, 2.402 (0.12 to 0.19 below, the side the bursts push).
+
+Seen after: measured from n_s, the depth found is −0.020, +0.039, +0.104, +0.168, a slope of +0.063 per doubling of the
+act, against Z2's +0.110 from n_m. The shuffled steps of run 2, with no spells, gave +0.079 (X3). So the spells take up
+about the part of Z2's gap that the order of the steps carried, and what is left is about the drift the law shows at a
+bit or less on independent steps, not worked out. A correction: run 2's cadence-8 ratio, 1.33, read T at the grid's last
+point, 1.50, below the depth 1.518; read from the next point it is 1.31, as here.
+
+**What it shows.** The wind's spells, classed by its speed, carry the excess of misses: with the law written over them,
+each third's time to leave a slot its own, the cycle misses within the range the law allows at every cadence (S1), each
+third holds near its own depth (S3), and the depth found lies between the fast-spell and slow-spell limits at three
+cadences of four (S2). A moving byte's depth follows the stream's movement spell by spell; one mean movement for a whole
+stream sets it too deep, by the spread of the spells.
+

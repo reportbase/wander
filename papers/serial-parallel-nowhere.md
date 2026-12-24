@@ -13398,6 +13398,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **MBM run 3, the law written over spells: S1, S3 held, S2 killed at cadence 8** (24 Dec 2026; Tom: "plan the spells
+  test"; `runs/mbm/mbm3.py`, `run3.txt`; predictions committed first, 2cff9fe): spells classed by thirds of the wind's
+  speed, each with its own time to leave a slot; the cycle's miss rate over the spell-written law 1.58 to 1.07 against
+  2.59 to 1.31 from one mean T (S1); each third near its own depth, 1.48, 1.86, 2.28 against 1.62, 2.05, 2.40 (S3); the
+  depth between the fast-spell and slow-spell limits at cadences 1, 2, 4, 0.033 above at 8 (S2 killed); the residual
+  slope from the fast limit +0.063 a doubling, about run 2's +0.079 on shuffled steps (seen after); run 2's cadence-8
+  ratio corrected to 1.31; held, not ruled.
 - **MBM run 2, why the depth moves less across cadences: X4 held, X1 to X3 killed** (24 Dec 2026; Tom, of working it
   out: "yes"; `runs/mbm/mbm2.py`, `run2.txt`, seen after `spells.py`, `spells.txt`; predictions committed first,
   714cc8d): Z2's gap is the cycle missing 2.59 to 1.33 times the law's rate from 10 to 80 minutes; on the same one-act
