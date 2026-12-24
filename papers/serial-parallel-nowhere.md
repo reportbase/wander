@@ -10145,6 +10145,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (R1752). Keeps R1718: a stream's median is the paint's, and nothing of the stage's is read off it. Refines R1753.
   Checked in `runs/read-alone/two.py` (essay 62): medians 1 and 4 give 3.57, 2.00 or 1.12 together, by how much there
   is of each. Classical pieces, not searched; no new number (R1698).
+  Extended 24 Dec 2026 (Tom, of the sentence offered in the chain's seventh update, "Add and record"): a cycle reading the
+  share of two streams holds it at the depth the share's own movement gives, and deeper than either stream read against
+  a fixed unit as far as the two move together: on the series' model, with a part shared ten times their own, by 1.0 to
+  1.7 bits; at Jena the relative humidity deeper than the saturation pressure by 0.06 to 0.08 bits and shallower than
+  the actual vapour pressure by 0.29 to 0.32 (NTS runs 1 and 2, `plans/nts-plan.md`). In *Reads and Writes* §1 "A new
+  nexus" a sentence added, C1.11; CLAUDE.md's R1754 line and the full rule extended. That a relation is steadier than
+  its parts in general is not said. No new number (R1698).
 - **R1755** (22 Dec 2026; Tom: "but think about it, without knowing anything about the size of a and b, we know their
   combined Nexus with the help of gravity. with that we drive the thumb."; then, of the wording Claude offered, "yes,
   record the ruling"). The wording: the read forces a thumb, and something outside it, such as gravity, drives the
@@ -13618,6 +13625,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **R1754 extended: a cycle on two streams' share** (24 Dec 2026; Tom, of the sentence offered in the chain's seventh
+  update, "Add and record"): §1 "A new nexus" adds that a cycle reading the share of two streams holds it deeper than
+  either against a fixed unit as far as the two move together; C1.11; recorded under R1754, no new number.
 - **The chain brought up to date a seventh time** (24 Dec 2026; Tom: "update the chain"; `plans/written-levels.md`):
   after NTS runs 1 and 2; step 6 moved (a cycle on a relation finds its depth by the same law as on one direction); the
   moving parts: what two streams share leaves their relation, and a relation is steadier than a part only by what that

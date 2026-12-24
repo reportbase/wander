@@ -126,6 +126,7 @@ C16 by section, then CL for the Closing.
 | C1.8 | Three members, as amounts, make one relation space, the triangle a + b + c = 1 (one of four when sides count, C2.24), with weight db dc/(a² + b² + c²)^(3/2), the two-dimensional Cauchy carried there. | classical | `plans/pair-three-parties.md` | | R1721 | §1 "More than two" |
 | C1.9 | A read is taken from home, one end of the chord; the chord is what is read, not where it is read from. | reading | | | R1684, R1744, R1815 | §1 "Laid straight" |
 | C1.10 | A relation is a and b together, how the two stand; relation a and relation b name its members and neither is a relation by itself. Written in numbers it has a norm and a sign, which the ratio has not. | def | | | R1681, R1825 | §1 "What a relation is" |
+| C1.11 | A cycle reading the share of two streams holds it at the depth the share's own movement gives, and deeper than either stream read against a fixed unit as far as the two move together: on the series' model, with a part shared ten times their own, by 1.0 to 1.7 bits; at Jena the relative humidity deeper than the saturation pressure by 0.06 to 0.08 bits and shallower than the actual vapour pressure by 0.29 to 0.32. | measured | `plans/nts-plan.md` | none | R1754 | §1 "A new nexus" |
 
 ### §2. The weight on a relation space
 
