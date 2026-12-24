@@ -14265,6 +14265,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   place across. Three members alike are on it for α between −2 and −1, which no other stage has. Two closed reads in
   turn stretch a read, whatever K is. R1819's three kinds of stage take nearness; without it this is a fourth, and
   one place across rules it out (R1828). No ruling. No new number (R1698).
+- **The K places in place of the clause** (24 Dec 2026; Tom: "yes, work out whether K can replace that clause";
+  `plans/k-for-across.md`): if K places, ending at what lies across and coming home after K more, are said of every
+  read, then one place across (R1828) and no member preferred (R1824) both come out. An argument on paper, read for
+  a break by a second Claude and by no mathematician. Not ruled; the first page is as it was. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

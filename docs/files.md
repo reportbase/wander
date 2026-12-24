@@ -1,3 +1,8 @@
+*`plans/k-for-across.md` (24 Dec 2026, Tom: "yes, work out whether K can replace that clause").* K places said of
+every read give what lies across, and that no member is preferred, so the read could rest on two things. An argument
+in eight steps, with a statement in standard terms; not ruled. *Reads and Writes* §2 "The K places in place of the
+clause"; C2.27. `runs/k-for-across/check.py` works what fails when a part is dropped.
+
 *`papers/crossing-note.tex`, `papers/crossing-note.pdf` (24 Dec 2026, Tom: "yes").* R1829's argument in standard
 mathematical terms, three pages, for a specialist to check: a theorem on compact two-dimensional projective planes, its
 proof from Salzmann 1975, and three questions. It uses none of the series' words. Build with `pdflatex` in `papers/`;
