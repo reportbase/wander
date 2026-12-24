@@ -174,7 +174,7 @@ from simulated whole samples at the paper's numbers before the picture was opene
 - The paper names the handover's route itself (a photon's turn halved from read to read, "each atom providing a bit") and did not take it.
 - The picture's reader failed three times before it gave a reading; its rule was settled with the simulated peaks in view. `npm test` not
   run.
-- A reproduction (R1598): repeated measurement (Brune et al. 1990), the overlaps (Fuchs and Caves 1994), the rate (Chernoff 1952). The
+- A reproduction (R1598): repeated measurement (Brune et al. 1990), the overlaps (Fuchs and Caves 1995), the rate (Chernoff 1952). The
   reading, the experiment as one route of a write by two and DCH's loss beside the record's gain, is ours and was not searched for.
 
 ## 79. When a write lands, and how much of one (DCH run 1)

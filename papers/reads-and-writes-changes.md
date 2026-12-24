@@ -759,6 +759,23 @@ routes said the same thing twice and are trimmed, "no new number" is said once f
 cylinders are told once. Put right: that a superconducting ring's count is times round and not a K (claim C4.22 with
 it), and that handed and found differ in what K is. No ruling changed.*
 
+*24 December 2026: the references not opened, opened where they could be (Tom: "yes, open and check the 33 references";
+`plans/references-check.md`). Put right: Cacoullos 2014 had the wrong title; the space of ratios alone is Barbour 2003
+and not Barbour and Bertotti 1982 (§6); Hermite 1848 is "Note de M. Hermite"; Dickson 1923 counts three systems of whole
+octets where there are seven; Hamilton 1843 gives the quadruples' product and turns no direction; the Farey gaps' law is
+Hall's, 1970. Each entry now says what was read of it. One reference added. No claim of the series changed.*
+
+*24 December 2026: R1809 gains the count rule and the J flowing down (Tom: "update the chain"; of the further sentence
+offered, "Add and record"). §4, "If a thing is written in levels", now says one count cannot set both the whole's K and
+its middles' criterion, and that taking at each level the J of the level above as its criterion determines the nest, the
+whole's K the fifth root of the parts' over two written levels and the eleventh over three (CFK runs 5 to 7). Claim
+C4.16 and the state page with it.*
+
+*24 December 2026: the physics references marked as from memory, checked (Tom: "yes, check the physics references";
+`plans/references-check.md`, "The physics groups"). Put right: that no read tells two slots apart at less than their own
+overlap is Fuchs and Caves 1995, not 1994; Gallis and Fleming 1990 is "Environmental and spontaneous localization";
+Scully and Drühl 1982 ends at 2213; Zurek's many holders of one record is Zurek 2003, added. No claim changed.*
+
 *24 December 2026: ROF (Tom: "yes, try it on the ring of fluid"). §4, "Point and band are one thing", gains a passage
 on the waves in a turning ring of fluid, a K: a quiet ring's band does not wear with the wait. Claim C4.23; no ruling
 changed.*

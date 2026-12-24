@@ -10655,6 +10655,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   grows as the cube of the whole's K, K₁ > 0.230 √(m₁m₂) K₃/J(K₃), below which the whole misses at its parts' lumping
   (CFK runs 3 and 4, `runs/cfk/cfk3.py`, `cfk4.py`). That a write may miss as often as its read misses of the whole is a
   premise with no number in it. No new R number; no new number (R1698).
+  Extended the same day (Tom: "update the chain"; of the further sentence offered, "Add and record"): one count cannot set
+  both the whole's K and its middles' criterion: handed by the count, the nest rests where its start leaves it (CFK runs
+  5, 6, `runs/cfk/cfk5.py`, `cfk6.py`). Taking at each level the J of the level above as its criterion determines the
+  nest with no number chosen, the whole's K the fifth root of the parts' over two written levels and the eleventh over
+  three (CFK runs 6, 7, `runs/cfk/cfk6.py`, `cfk7.py`). Which closure a thing uses is open. No new R number; no new
+  number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -13351,11 +13357,37 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **The physics references checked** (24 Dec 2026; Tom: "yes, check the physics references"; no ruling). The 32 of the
+  groups added with ZNO, DCH, QND, ERA, HND and SFT (`plans/references-check.md`, "The physics groups"). Put right: the
+  overlap no read goes under is Fuchs and Caves 1995; Gallis and Fleming's title; Scully and Drühl's last page; Zurek
+  2003 for the many holders of one record. Englert and Bergou 2000 not checked. No claim changed; no new number.
+- **The references not opened, checked** (24 Dec 2026; Tom: "yes, open and check the 33 references"; no ruling). The 39
+  that *Reads and Writes* marked as not opened and 7 from memory (`plans/references-check.md`): nineteen opened at the
+  passage used, one in part, eight by abstract, eleven through later papers. Put right: the titles of Cacoullos 2014 and
+  Hermite 1848; Barbour 2003, not Barbour and Bertotti 1982, for the space of ratios alone; Dickson 1923's three systems
+  where there are seven; Hamilton 1843 the product only. No claim of the series changed; no new number.
 - **The physics paper's small items put right** (24 Dec 2026; Tom: "yes, work through the physics paper corrections"; no
   ruling). The 77 items of `plans/physics-paper-check.md`, each checked against its run, plan or *Reads and Writes*
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **R1809 extended** (24 Dec 2026; Tom, of the further sentence offered, "Add and record"): §4 "If a thing is written in
+  levels" says one count cannot set both the whole's K and its middles' criterion, and that each level taking the J of
+  the level above as its criterion determines the nest, the whole's K the fifth root of the parts' over two written
+  levels and the eleventh over three; C4.16, the state page, the changes file and the CLAUDE.md rule with it; recorded
+  under R1809, no new R number.
+- **R1809's chain brought up to date a third time** (24 Dec 2026; Tom: "update the chain"; in
+  `plans/written-levels.md`): from CFK runs 5 to 7; the count rule, a count fixes one number; closed as handed with the
+  whole finding its own K the nest rests where its start and step ratio leave it; each level taking the J of the level
+  above as its criterion is the closure with no number and no start in it, determined at two and three levels, the
+  whole's K the fifth then the eleventh root of the parts'; coarse and slow from below; which closure a thing uses open;
+  a sentence for C4.16 offered and held; not ruled.
+- **CFK run 7, the J flowing down over a third level: all four held** (24 Dec 2026; Tom: "plan the third level";
+  predictions committed first, fd2b440): parts at K₁, each written level's criterion the J of the level above, the
+  whole's its own; determined from either start; every level's K within 3% of the laws compounded (K₄ 3.55, 4.61, 5.94
+  against 3.49, 4.54, 5.87 at K₁ = 2¹⁶, 2²⁰, 2²⁴); the whole's K the eleventh root of the parts' (slope 0.0926 against
+  0.0937); each level held at its criterion (0.999 to 1.019); settling from below slow, worked first; noted in
+  `plans/written-levels.md`; held, not ruled.
 - **CFK run 6, what picks the point: four held, W1 killed** (24 Dec 2026; Tom: "plan what picks the point"; predictions
   committed first, d59523f): closed as handed, the nest keeps log₂ q₂ + 0.4 log₂ K₃ act by act, set by the start and the
   step ratio, and rests where that line meets the ridge (8, 16, 24, 32 met within 4%; the same start with the step

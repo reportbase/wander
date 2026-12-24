@@ -21,7 +21,7 @@ Each ruling Tom approves ("Add and record", "yes") goes into every one of these 
 request is merged without asking (CLAUDE.md):
 
 1. **The paper**: the passage, tagged (R1234), in the section the map shows for its topic; new references in the
-   main list, alphabetical, marked "(Not opened.)" unless opened.
+   main list, alphabetical, marked "(Not opened.)" or "(Abstract only.)" unless opened.
 2. **`CLAUDE.md`**: one line at the top of its group of standing rules, with Tom's words, what was checked, what to
    say and never say, and the rulings it refines.
 3. **SPN**: the ruling's entry after the last one, and a "R1234 recorded" bullet after the last such bullet.
@@ -88,7 +88,8 @@ Each was looked for and is kept as a limit, not closed.
   key (R1807).
 - If a thing is written in levels, a cycle finds the K its writes need from its own count, K flowing up as a bound and
   the criterion down, only the whole's put in, and taken as the whole's own J no number is chosen, the parts' K then
-  growing as the cube of the whole's; whether things are written in levels is held (R1809).
+  growing as the cube of the whole's; one count cannot set both the whole's K and its middles' criterion, and each level
+  taking the J of the level above determines the nest; whether things are written in levels is held (R1809).
 
 ## Left for Tom
 

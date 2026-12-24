@@ -273,12 +273,12 @@ record's key (§11, "What no record tells"). In a classical word, one read is St
 Cauchy, whatever the number of facings, and home against every place across, totalled and taken √(n − 1) times, is the t
 with n − 1: the count is the total's degrees of freedom and no read's. A paint carries a trace of it only where its
 parts are not Gaussian, and the trace fades as parts are added; a Gaussian paint with its members unequal moves only the
-thumb. The arithmetic is classical (a ratio of two components under spherical symmetry is the Cauchy in any dimension;
-Cacoullos 2014), and so is the wall, met from outside as an indeterminacy of methods that try to get the parts back from
-a mix: factor analysis's rotation, ICA's Gaussian sources (Comon 1994), and the theorem that disentangling needs
-assumptions put in (Locatello et al. 2019). Placing the wall in the read itself, with the count sorted to the record and
-the parts to the paint, was not found on a thin search of its own (`plans/facings-search.md`): new as a framing on that
-search (R1806). It gives no number (R1698).
+thumb. The arithmetic is classical (a ratio of two components under spherical symmetry is the Cauchy in any dimension,
+and one component against all the rest the t with n − 1; Cacoullos 2014), and so is the wall, met from outside as an
+indeterminacy of methods that try to get the parts back from a mix: factor analysis's rotation, ICA's Gaussian sources
+(Comon 1994), and the theorem that disentangling needs assumptions put in (Locatello et al. 2019). Placing the wall in
+the read itself, with the count sorted to the record and the parts to the paint, was not found on a thin search of its
+own (`plans/facings-search.md`): new as a framing on that search (R1806). It gives no number (R1698).
 
 **Its thumb is 1.** One of a counts as one of b, because nothing in the relation could say otherwise (R1761). A member
 is a facing, full or empty and no more, so it has no unit in which one of a could count as two of b. And none is
@@ -1147,25 +1147,28 @@ and so has none to rest at; that was thought of after the look and is not tested
 for the stage.
 
 *If a thing is written in levels* (R1809). If a thing is written in levels, each level's kept values composed into the
-next, three things follow for a cycle, and none needs a comparer outside it. First, a cycle tells whether its last
-write held by reading the thing again about the kept slot's middle, one bit finer than it wrote: the leftover lies in
-a slot by home exactly when the write held (exact; `runs/written-levels/leftover.py`). At the write's own K it cannot
-tell, and a cycle that reads only changes never can. Second, moving its K by that count alone, a step finer after a
-miss and a fraction of a step coarser after a hold, it finds the K its writes need: the parts' K about 1.2√m times the
-whole's with a fifth missed, about 2.4√m with a tenth (`runs/cfk/cfk.py`). The √m is J in an aggregate's, and the
-constant is the criterion's. Third, nested, K flows up and the criterion flows down. The parts' K bounds every level
-above them: no criterion holds a whole that the parts could not hold written flat (K₁ below 1.15√(m₁m₂)·K₃). Only the
-whole's criterion is put in, and each level below finds its own from the count of the level above
-(`runs/cfk/cfk2.py`), the criterion handed down being the whole setting its middles' K. The whole's criterion can be
-the whole's own J, so that no number is chosen: the nest then holds its whole at J(K₃) (`runs/cfk/cfk3.py`), and the
-parts' K a whole needs grows as the cube of the whole's K, K₁ > 0.230 √(m₁m₂) K₃/J(K₃); below that the whole misses at
-its parts' own lumping, about 0.230 √(m₁m₂) K₃/K₁ (`runs/cfk/cfk4.py`). That a write may miss as often as its read
-misses of the whole is a premise with no number in it. The √m needs the writes' errors independent, not the parts:
-parts alike to within a slot write the same error, and K must then grow as m. Whether a thing's parts are so is
-physics'. That a cycle settles at the coarsest K that holds is its rule's, an economy put in. Whether things are
-written in levels at all is not said here; it is held, not ruled (R1809), and how things aggregate stays open (R1671).
-The pieces are classical: the lumping variance (Bennett 1948; Widrow 1956), the up-down staircase (Levitt 1971;
-Robbins and Monro 1951), and an error budget, the levels' lumpings adding in quadrature. The assembly is not searched.
+next, three things follow for a cycle, and none needs a comparer outside it. First, a cycle tells whether its last write
+held by reading the thing again about the kept slot's middle, one bit finer than it wrote: the leftover lies in a slot
+by home exactly when the write held (exact; `runs/written-levels/leftover.py`). At the write's own K it cannot tell, and
+a cycle that reads only changes never can. Second, moving its K by that count alone, a step finer after a miss and a
+fraction of a step coarser after a hold, it finds the K its writes need: the parts' K about 1.2√m times the whole's with
+a fifth missed, about 2.4√m with a tenth (`runs/cfk/cfk.py`). The √m is J in an aggregate's, and the constant is the
+criterion's. Third, nested, K flows up and the criterion flows down. The parts' K bounds every level above them: no
+criterion holds a whole that the parts could not hold written flat (K₁ below 1.15√(m₁m₂)·K₃). Only the whole's criterion
+is put in, and each level below finds its own from the count of the level above (`runs/cfk/cfk2.py`), the criterion
+handed down being the whole setting its middles' K. The whole's criterion can be the whole's own J, so that no number is
+chosen: the nest then holds its whole at J(K₃) (`runs/cfk/cfk3.py`), and the parts' K a whole needs grows as the cube of
+the whole's K, K₁ > 0.230 √(m₁m₂) K₃/J(K₃); below that the whole misses at its parts' own lumping, about 0.230 √(m₁m₂)
+K₃/K₁ (`runs/cfk/cfk4.py`). That a write may miss as often as its read misses of the whole is a premise with no number
+in it. One count cannot set both the whole's K and its middles' criterion: handed by the count, the nest rests where its
+start leaves it (`runs/cfk/cfk5.py`, `cfk6.py`). Taking at each level the J of the level above as its criterion
+determines the nest with no number chosen, the whole's K the fifth root of the parts' over two written levels and the
+eleventh over three (`runs/cfk/cfk6.py`, `cfk7.py`). The √m needs the writes' errors independent, not the parts: parts
+alike to within a slot write the same error, and K must then grow as m. Whether a thing's parts are so is physics'. That
+a cycle settles at the coarsest K that holds is its rule's, an economy put in. Whether things are written in levels at
+all is not said here; it is held, not ruled (R1809), and how things aggregate stays open (R1671). The pieces are
+classical: the lumping variance (Bennett 1948; Widrow 1956), the up-down staircase (Levitt 1971; Robbins and Monro
+1951), and an error budget, the levels' lumpings adding in quadrature. The assembly is not searched.
 
 **Things aggregate; how is not known.** Writes put together are larger things: their faces may cancel, as in a pull
 whose parts sum to no single direction (Part III), or give one collective face. How they aggregate is physics and
@@ -1790,9 +1793,10 @@ never small against large. The separation is new as an assembly and a framing, o
 searches, no paper opened; `plans/kn-search.md`). Its pieces are found, and its nearest neighbours each have one side of
 it: Cayley–Klein's metric, added to a geometry with none by declaring an absolute (Cayley 1859; Klein 1871), as the dual
 vantage declares B = A; Stevens's permitted statistics, the median kept by every map that keeps order and the mean only
-by linear ones (Stevens 1946); and Barbour's shape space, where only ratios are objective and scale needs something
-outside the shapes (Barbour and Bertotti 1982). None was found holding one space two complete ways, one from K alone and
-one from the whole. It gives no number (R1666, R1806).
+by linear ones (Stevens 1946); and Barbour's shape space, where arrangements that differ only in place, turn or size are
+one, so that only ratios are left (Barbour 2003; Barbour and Bertotti 1982 had taken out place and turn and not size).
+None was found holding one space two complete ways, one from K alone and one from the whole. It gives no number (R1666,
+R1806).
 
 **B = A and B*.** B = A is declared in every case where amounts are wanted; what is inferred is B*, b's true size. How
 far the true sizes stand from the declared one, B*/A, is the amounts', the paint's, as amounts are what move a thumb
@@ -1965,12 +1969,13 @@ the size of a turn (Lagrange 1770; Jacobi 1828 for how many), those of the form 
 direction (Legendre 1798), and turns do not commute. With the renaming of the parties as a turn of length 1, the half
 point, turns factor one way and hold the sixth turn (below, R1791).
 
-*Farey neighbours are a unit share apart.* Two fractions p/q and p′/q′ differ under relating by (p′q − pq′)/(qq′ +
-pp′), and neighbours among the fractions to a height N by 1/(qq′ + pp′), whose weight is the slot between them. So
-counting lays slots too, about 3N²/π² in the near field, with no root and not from the map. Held against the map they
-fall short of equal slots by a lean that tends to 0.42154 bits whatever N: 0.39051 the count's own, (ln(3/π²) +
-12ζ(3)/π²)/ln 2 (from the even spread of neighbours' heights, Kargaev and Zhigljavsky 1997; the constant was searched
-for and not found stated), and the chord's 0.03104 (§3), the chord being the slope taken from the nexus.
+*Farey neighbours are a unit share apart.* Two fractions p/q and p′/q′ differ under relating by (p′q − pq′)/(qq′ + pp′),
+and neighbours among the fractions to a height N by 1/(qq′ + pp′), whose weight is the slot between them. So counting
+lays slots too, about 3N²/π² in the near field, with no root and not from the map. Held against the map they fall short
+of equal slots by a lean that tends to 0.42154 bits whatever N: 0.39051 the count's own, (ln(3/π²) + 12ζ(3)/π²)/ln 2
+(from the even spread of neighbours' heights, whose law of gaps is Hall's, 1970, found again by Kargaev and Zhigljavsky
+1997; the constant was searched for and not found stated), and the chord's 0.03104 (§3), the chord being the slope taken
+from the nexus.
 
 *The total can be counted.* The pairs of whole parts to height R, over R², close on half the total (0.78539814 at R =
 10⁵), a third route beside declaring it and laying it; how fast is Gauss's circle problem, open (Hardy 1915; Huxley
@@ -2239,15 +2244,15 @@ the renaming as a turn of length 1 because it prefers no party, is the series'
 
 *Composition stops at eight* (R1792). Relations that compose keeping length have 1, 2, 4 or 8 parts and no other, and
 each doubling gives something up: on 2,000 random whole relations of each size, 4 parts no longer commute, 8 no longer
-bracket freely though x(xy) = (xx)y still holds, and at 16 length itself is lost, two relations of length 2 composing
-to nothing. At eight the primes ask for half points again: whole octets have 16 turns of length 1, and closed with one
-half point they have 240, the half points on 14 sets of four parts; whole octets fail to divide with a shorter
-remainder (184 of 5,000 random divisions) and with the half points none fails; every odd prime p is the length of
-240(1 + p³) turns (all below 50), where four parts gave 24(p + 1). But there the renaming of the seven parties, e_i to
-e_(i+1) in the triads e_i e_(i+1) = e_(i+3), keeps every composition and is no relation in it: it has order 7, and the
-240 turns have orders 1, 2, 3, 4 and 6 only (R1787), none of them carrying each e_i to e_(i+1). Classical: Hurwitz
-1898 for the four sizes, the integral octaves (Dickson 1923; Coxeter 1946); the reading is the series'
-(`runs/pair-three-parties/eight.py`).
+bracket freely though x(xy) = (xx)y still holds, and at 16 length itself is lost, two relations of length 2 composing to
+nothing. At eight the primes ask for half points again: whole octets have 16 turns of length 1, and closed with one half
+point they have 240, the half points on 14 sets of four parts; whole octets fail to divide with a shorter remainder (184
+of 5,000 random divisions) and with the half points none fails; every odd prime p is the length of 240(1 + p³) turns
+(all below 50), where four parts gave 24(p + 1). But there the renaming of the seven parties, e_i to e_(i+1) in the
+triads e_i e_(i+1) = e_(i+3), keeps every composition and is no relation in it: it has order 7, and the 240 turns have
+orders 1, 2, 3, 4 and 6 only (R1787), none of them carrying each e_i to e_(i+1). Classical: Hurwitz 1898 for the four
+sizes, the integral octaves (Dickson 1923, who counts three systems of them where there are seven, below; Coxeter 1946);
+the reading is the series' (`runs/pair-three-parties/eight.py`).
 
 *At eight the half points prefer a party* (R1793). The whole octets close to 240 turns of length 1 in seven ways, and
 the renaming carries each to the next in one cycle, leaving none where it was; no two can be had together, and what
@@ -2258,55 +2263,56 @@ half point and at eight they forbid it: the primes' clean order at eight is a ch
 Classical: the integral octaves, seven of them about the whole octets (Coxeter 1946; Conway and Smith 2003); the
 reading is the series' (`runs/pair-three-parties/gap-eight.py`).
 
-*Why three* (R1794). Three is the one count of parties at which the renaming of the parties is a turn and the turns
-are relations. The renaming a to b to … to a, as a table on the legs, keeps the sense exactly when the count is odd (2
-to 9 parties, by its determinant). The turns compose as relations, a sphere that keeps length, only where their free
-directions, n(n − 1)/2, match a composing sphere's, 0, 1 or 3, the 7 of eight parts left out because it does not
-bracket freely (above): at two parties and three, and checked at three on 500 random whole quadruples, each a turn of
-the legs and composing as they compose. So three alone has a nexus the premises give (above): at two the renaming is a
-mirror, from four on the turns are not relations (the directions of four compose, §5, their turns do not), and at
-seven the renaming is no relation. As two alone keeps the stage under the handover (§5), three alone has the nexus as
-a turn. Three renamings bring every leg home and the relation turned round (above), as a full round about a leg does:
-the sign by which (a, b) and (−a, −b) are one share on the line (§5), kept by a turn and not seen by a read (below,
-R1798). This says why three in the series, not why space has three dimensions. Classical: the turns of three as
-quadruples (Rodrigues 1840; Hamilton 1843), the composing sizes (Hurwitz 1898); the reading is the series'
-(`runs/pair-three-parties/why-three.py`).
+*Why three* (R1794). Three is the one count of parties at which the renaming of the parties is a turn and the turns are
+relations. The renaming a to b to … to a, as a table on the legs, keeps the sense exactly when the count is odd (2 to 9
+parties, by its determinant). The turns compose as relations, a sphere that keeps length, only where their free
+directions, n(n − 1)/2, match a composing sphere's, 0, 1 or 3, the 7 of eight parts left out because it does not bracket
+freely (above): at two parties and three, and checked at three on 500 random whole quadruples, each a turn of the legs
+and composing as they compose. So three alone has a nexus the premises give (above): at two the renaming is a mirror,
+from four on the turns are not relations (the directions of four compose, §5, their turns do not), and at seven the
+renaming is no relation. As two alone keeps the stage under the handover (§5), three alone has the nexus as a turn.
+Three renamings bring every leg home and the relation turned round (above), as a full round about a leg does: the sign
+by which (a, b) and (−a, −b) are one share on the line (§5), kept by a turn and not seen by a read (below, R1798). This
+says why three in the series, not why space has three dimensions. Classical: the turns of three by their half angles
+(Rodrigues 1840), the quadruples and their product (Hamilton 1843), the composing sizes (Hurwitz 1898); the reading is
+the series' (`runs/pair-three-parties/why-three.py`).
 
 *How a prime splits at three parties* (R1797). Every prime splits there. Up to a turn of length 1 taken after it, each
 odd prime p is a length in p + 1 ways (all below 50, out of its 24(p + 1) turns, above), and 2 in one way, which holds
 the three pairs' nexuses, (1; 1, 0, 0), (1; 0, 1, 0) and (1; 0, 0, 1): 2 comes from the nexus here as on the line
-(above). On the line 2 splits once, a prime 4k + 1 twice, a relation and its mirror, and a prime 4k + 3 not at all.
-The p + 1 ways are the p + 1 classes of shares by their remainders at p (above, "The same density at a prime"): taken
-at p, a three-party relation is a table of two rows and two columns, one of length p sends every pair onto one line,
-and that line is a share at p, home and the horizon included; each way names one share and the ways name them all. A
-split prime is a turn of the three-party directions in whole numbers over p, keeping length and not mirroring, 12(p +
-1) of them; (1; 1, 1, 0) turns the legs to (1/3, 2/3, 2/3), (2/3, 1/3, −2/3) and (−2/3, 2/3, −1/3). On the line a turn
-over p comes only at the primes 4k + 1. That a read tells such a turn apart is not shown. A length factors one way
-once the order of its primes is chosen, and the other order gives other factors: (1; 1, 1, 0)(1; 2, 0, 0) = (−1; 3, 1,
-−2) is (−3/2; −1/2, 1/2, −1/2) then (1/2; −3/2, 1/2, 3/2) with 3 first, and (−2; 0, 0, 1) then (0; −1, −1, 1) with 5
-first (seven orders checked, from 3·5 to 13·5, each one way). That is reading in order (above, R1795), at three
-parties; a whole number is not one way, every way of 3 dividing 3 itself. Classical: the primes of the three-party
-relations and their factoring in order (Hurwitz 1919; Conway and Smith 2003, cited from memory); the reading is the
-series' (`runs/pair-three-parties/primes.py`).
+(above). On the line 2 splits once, a prime 4k + 1 twice, a relation and its mirror, and a prime 4k + 3 not at all. The
+p + 1 ways are the p + 1 classes of shares by their remainders at p (above, "The same density at a prime"): taken at p,
+a three-party relation is a table of two rows and two columns, one of length p sends every pair onto one line, and that
+line is a share at p, home and the horizon included; each way names one share and the ways name them all. A split prime
+is a turn of the three-party directions in whole numbers over p, keeping length and not mirroring, 12(p + 1) of them;
+(1; 1, 1, 0) turns the legs to (1/3, 2/3, 2/3), (2/3, 1/3, −2/3) and (−2/3, 2/3, −1/3). On the line a turn over p comes
+only at the primes 4k + 1. That a read tells such a turn apart is not shown. A length factors one way once the order of
+its primes is chosen, and the other order gives other factors: (1; 1, 1, 0)(1; 2, 0, 0) = (−1; 3, 1, −2) is (−3/2; −1/2,
+1/2, −1/2) then (1/2; −3/2, 1/2, 3/2) with 3 first, and (−2; 0, 0, 1) then (0; −1, −1, 1) with 5 first (seven orders
+checked, from 3·5 to 13·5, each one way). That is reading in order (above, R1795), at three parties; a whole number is
+not one way, every way of 3 dividing 3 itself. Classical: the primes of the three-party relations and their factoring in
+order (Hurwitz 1919: p + 1 for an odd p, one for 2, and one factoring for each order of the primes; Conway and Smith
+2003, not opened); the reading is the series' (`runs/pair-three-parties/primes.py`).
 
 *The sign no read sees* (R1798). It is the record's. On the line a read holds a place on the ring, and the ring is the
-circle folded by the quarter turn (§5, R1735), so a relation shares its place with itself turned by any whole number
-of quarter turns: (a, b) and (−a, −b), two quarter turns apart, are one place. No read tells them apart, nor does
-relating, nor a record of places: over 368 relations the place and the slot of every K to 16 are the same, the place
-of a product is the same whichever sign each part has, and eight relatings with each step's sign at random read the
-same places. The crossings of the join tell it (§5, "What crosses the join"), counted while each step turns less than
-a quarter: the relation is its place turned on by the crossings, and it is the negative exactly when they come to 2 or
-3 past a multiple of 4 (2,000 records, none wrong); (3, 4) related with itself four times is (−527, −336), after two
-crossings. A step of a quarter turn or more loses the count, (1, 1) and its quarter turn leaving one place. At three
-parties the directions' turn is the same for a relation and its negative (2,400 relations), so no read of the
-directions tells them apart: a half turn about a leg twice, or the renaming three times (above), brings the directions
-home and the relation turned round, and twice as many bring it back. A record of the directions tells it, if each step
-turns them less than a half turn and is taken the near way: the sign read back from the directions alone, with no
-root, is the relation's in 1,000 records; with half turns allowed, (0; 1, 0, 0) twice and (0; 1, 0, 0) then (0; −1, 0,
-0) turn the directions alike and end at −1 and +1. The stage never has the sign, its parts never being negative
-(R240). So the sign is kept where the whole turns are, in the record of how a relation got where it is (R1704), and
-never in where it is. Classical: the turns of three as quadruples cover the directions' turns twice (Rodrigues 1840;
-Hamilton 1843), and a path of small steps lifts one way; the reading is the series' (`runs/unseen-sign/check.py`).
+circle folded by the quarter turn (§5, R1735), so a relation shares its place with itself turned by any whole number of
+quarter turns: (a, b) and (−a, −b), two quarter turns apart, are one place. No read tells them apart, nor does relating,
+nor a record of places: over 368 relations the place and the slot of every K to 16 are the same, the place of a product
+is the same whichever sign each part has, and eight relatings with each step's sign at random read the same places. The
+crossings of the join tell it (§5, "What crosses the join"), counted while each step turns less than a quarter: the
+relation is its place turned on by the crossings, and it is the negative exactly when they come to 2 or 3 past a
+multiple of 4 (2,000 records, none wrong); (3, 4) related with itself four times is (−527, −336), after two crossings. A
+step of a quarter turn or more loses the count, (1, 1) and its quarter turn leaving one place. At three parties the
+directions' turn is the same for a relation and its negative (2,400 relations), so no read of the directions tells them
+apart: a half turn about a leg twice, or the renaming three times (above), brings the directions home and the relation
+turned round, and twice as many bring it back. A record of the directions tells it, if each step turns them less than a
+half turn and is taken the near way: the sign read back from the directions alone, with no root, is the relation's in
+1,000 records; with half turns allowed, (0; 1, 0, 0) twice and (0; 1, 0, 0) then (0; −1, 0, 0) turn the directions alike
+and end at −1 and +1. The stage never has the sign, its parts never being negative (R240). So the sign is kept where the
+whole turns are, in the record of how a relation got where it is (R1704), and never in where it is. Classical: the turns
+of three as quadruples cover the directions' turns twice (the half angle, Rodrigues 1840; the quadruples, Hamilton 1843,
+who does not yet turn a direction with one), and a path of small steps lifts one way; the reading is the series'
+(`runs/unseen-sign/check.py`).
 
 **What the primes changed** (R1800). No premise. Tested against the primes over R1775 to R1799, no premise was added,
 withdrawn or moved. What changed is what the premises were seen to hold: three parties have the nexus as a turn, the
@@ -3708,8 +3714,8 @@ and square). The points of Schwindt, Kwiat and Englert (1999), as ERA read them 
 a read of the third party that is never wrong, and sometimes gives no answer, answers with chance 1 − a exactly
 (Ivanovic 1987; Dieks and Peres 1988), so a record can be read all or nothing and is not kept so. After the meeting
 the two are left equally mixed, each alone short of the same amount, and together short of nothing (741 slopes,
-exact). A thousand meetings at a = 99/101 leave 2·10⁻⁹ of the contrast, never nought (Zurek's many holders of one
-record). Quantum mechanics is put in, the seven points are one experiment's, and the chord against the arc as the
+exact). A thousand meetings at a = 99/101 leave 2·10⁻⁹ of the contrast, never nought (Zurek's many holders
+of one record, 2003). Quantum mechanics is put in, the seven points are one experiment's, and the chord against the arc as the
 test was looked for in two searches and not found, which is thin.
 
 **What follows.** So on these measurements a write lands at a meeting, by the count of meetings and on no tick; its
@@ -3733,7 +3739,7 @@ slot, and is read at K = 2 with the density 1/(1 + s²) as its chance.
 slope's size from its pivot and not its side: a slot and its mirror image in the pivot are not told apart, and with one
 pivot the eight slots are five classes however many reads (2.25 of log₂ 5 = 2.32 bits at 64 reads). The play moves the
 pivot (R1665); four pivots an eighth of a turn apart tell every two slots apart, neighbours at the pair's own overlap.
-No read tells two slots apart at less than their own overlap (Fuchs and Caves 1994): the loss DCH measured and the
+No read tells two slots apart at less than their own overlap (Fuchs and Caves 1995): the loss DCH measured and the
 record's gain are two sides of one meeting, and the gain is never the faster.
 
 **What a read holds.** One read holds 0.45 bits at full contrast and c²/(4 ln 2) at small contrast c, the level start
@@ -4405,17 +4411,17 @@ order, the map from the records and the checklist of what must survive are in `p
 - Bert, J. A., Koshnick, N. C., Bluhm, H. and Moler, K. A. (2011). Fluxoid fluctuations in mesoscopic superconducting
   rings. *Physical Review B* 84, 134523. (Opened as arXiv 1008.4821.)
 - Bezem, M., Buchholtz, U., Grayson, D. R. and Shulman, M. (2021). Construction of the circle in UniMath. *Journal of
-  Pure and Applied Algebra* 225(10), 106687 (arXiv:1910.01856). (From a summary; the paper not opened.)
+  Pure and Applied Algebra* 225(10), 106687 (arXiv:1910.01856).
 - Bluhm, H., Koshnick, N. C., Huber, M. E. and Moler, K. A. (2006). Magnetic response of mesoscopic superconducting
   rings with two order parameters. *Physical Review Letters* 97, 237002. (Opened as arXiv cond-mat/0608287.)
 - Chin, W., Jung, P. and Markowsky, G. (2019). A note on invariance of the Cauchy and related distributions
   (arXiv:1908.04006).
 - Isaksen, D. C. (2002). A cohomological viewpoint on elementary school arithmetic. *American Mathematical Monthly*
-  109(9), 796–805. (As an encyclopedia page cites it; the paper not opened.)
+  109(9), 796–805. (The paper not opened; volume and pages checked, its result as later papers give it.)
 - Lange, L. (1885). Ueber das Beharrungsgesetz. *Berichte der Königlich Sächsischen Gesellschaft der Wissenschaften,
   Math.-phys. Classe* 37, 333–351.
-- Langer, J. S. and Ambegaokar, V. (1967). Intrinsic resistive transition in narrow superconducting channels.
-  *Physical Review* 164, 498–510. (Not opened.)
+- Langer, J. S. and Ambegaokar, V. (1967). Intrinsic resistive transition in narrow superconducting channels. *Physical
+  Review* 164, 498–510. (Abstract only.)
 - Letac, G. (1977). Which functions preserve Cauchy laws? *Proceedings of the American Mathematical Society* 67(2),
   277–286.
 - Lindstrom, P. (2019). Universal coding of the reals using bisection. *CoNGA '19*, ACM.
@@ -4429,13 +4435,15 @@ order, the map from the records and the checklist of what must survive are in `p
 - Polshyn, H., Naibert, T. R. and Budakian, R. (2018). Imaging phase slip dynamics in micron-size superconducting
   rings. *Physical Review B* 97, 184501. (Opened as arXiv 1703.08184.)
 - Rodda, C., Harlander, U. and Vincze, M. (2021). Extreme events in a polar warming scenario: a laboratory
-  perspective. arXiv:2108.11865.
+  perspective. arXiv:2108.11865. (Read in part, sections 2 and 3.)
 - Vincze, M., Borchert, S., Achatz, U. and others (2014). Benchmarking in a rotating annulus: a comparative
-  experimental and numerical study of baroclinic wave dynamics. *Meteorologische Zeitschrift*; arXiv:1403.2715.
+  experimental and numerical study of baroclinic wave dynamics. *Meteorologische Zeitschrift*; arXiv:1403.2715. (Read
+  as the arXiv text.)
 - Vincze, M., Harlander, U., von Larcher, Th. and Egbers, C. (2013). An experimental study of regime transitions in a
-  differentially heated baroclinic annulus with flat and sloping bottom topographies. arXiv:1309.0321.
+  differentially heated baroclinic annulus with flat and sloping bottom topographies. arXiv:1309.0321. (Read as the
+  arXiv text.)
 - Series, C. (1985). The modular surface and continued fractions. *Journal of the London Mathematical Society* (2) 31,
-  69–80. (Volume and pages from memory; the paper not opened, its result as two later accounts give it.)
+  69–80. (The paper not opened; volume and pages checked, its result as Arnoux and Schmidt, arXiv:2605.09230, give it.)
 - The pool engine audited (§1, "The engine, audited"): `plans/eng-plan.md`, `runs/eng/eng.mjs`, `runs/eng/eng2.mjs`.
 - The pool engine as SHV in code (shots held as pairs): `plans/psv-plan.md`, `runs/psv/`.
 - The engine on slopes and the bridge across its aims (§1): `plans/peb-plan.md`, `runs/peb/` (the event-driven copy
@@ -4453,9 +4461,11 @@ order, the map from the records and the checklist of what must survive are in `p
   *American Journal of Physics* 84, 671.
 - Baird, E., Boeddeker, N., Ibbotson, M. R. and Srinivasan, M. V. (2013). A universal strategy for visually guided
   landing. *Proceedings of the National Academy of Sciences* 110(46), 18686–18691.
+- Barbour, J. (2003). Scale-invariant gravity: particle dynamics. *Classical and Quantum Gravity* 20, 1543–1570
+  (arXiv:gr-qc/0211021).
 - Barbour, J. B. and Bertotti, B. (1982). Mach's principle and the structure of dynamical theories. *Proceedings of the
-  Royal Society of London A* 382, 295–306. (Not opened.)
-- Bennett, W. R. (1948). Spectra of quantized signals. *Bell System Technical Journal* 27, 446–472. (Not opened.)
+  Royal Society of London A* 382, 295–306. (Abstract only, and as Barbour 2003 describes it.)
+- Bennett, W. R. (1948). Spectra of quantized signals. *Bell System Technical Journal* 27, 446–472.
 - Bernoulli, J. (1690). *Quæstiones nonnullæ de usuris.* Acta Eruditorum.
 - Bernstein, A. J. (1966). Analysis of programs for parallel processing. *IEEE Transactions on Electronic Computers*
   EC-15(5), 757–763.
@@ -4472,7 +4482,7 @@ order, the map from the records and the checklist of what must survive are in `p
 - Borel, É. (1914). *Introduction géométrique à quelques théories physiques.* Gauthier-Villars, Paris.
 - Bridgman, P. W. (1922). *Dimensional Analysis.* Yale University Press.
 - Brillhart, J. (1972). Note on representing a prime as a sum of two squares. *Mathematics of Computation* 26(120),
-  1011–1013. (Not opened.)
+  1011–1013. (Abstract only.)
 - Brinkman, T. (2026). *Observation from Somewhere: addresses given, payloads met.* Working paper, archived.
 - Bullock, J. M., Mallada González, L., Tamme, R., Götzenberger, L., White, S. M., Pärtel, M. and Hooftman, D. A. P.
   (2017). A synthesis of empirical plant dispersal kernels. *Journal of Ecology* 105(1), 6–19.
@@ -4487,14 +4497,13 @@ order, the map from the records and the checklist of what must survive are in `p
   for analyzing and plotting superconducting resonator data. *IEEE Transactions on Applied Superconductivity*. Data:
   Zenodo 10.5281/zenodo.61575.
 - Chebotarev, N. (1926). Die Bestimmung der Dichtigkeit einer Menge von Primzahlen, welche zu einer gegebenen
-  Substitutionsklasse gehören. *Mathematische Annalen* 95, 191–228. (Not opened.)
+  Substitutionsklasse gehören. *Mathematische Annalen* 95, 191–228. (Not opened; volume and pages checked.)
 - Chyzak, F. and Nielsen, F. (2019). A closed-form formula for the Kullback–Leibler divergence between Cauchy
   distributions. arXiv:1905.10965.
 - Clark, J. S., Silman, M., Kern, R., Macklin, E. and HilleRisLambers, J. (1999). Seed dispersal near and far:
   patterns across temperate and tropical forests. *Ecology* 80(5), 1475–1494.
-- Cacoullos, T. (2014). On ratios of components of spherically and elliptically symmetric random vectors. *Journal of
-  Multivariate Analysis* 128, 147–153. (Not opened; the title as the search described the paper, unchecked; the volume
-  and pages from the search.)
+- Cacoullos, T. (2014). Polar angle tangent vectors follow Cauchy distributions under spherical symmetry. *Journal of
+  Multivariate Analysis* 128, 147–153. (Abstract only.)
 - Cauchy, A.-L. (1841). Note sur divers théorèmes relatifs à la rectification des courbes et à la quadrature des
   surfaces. *Comptes rendus de l'Académie des Sciences* 13, 1060–1063.
 - Cayley, A. (1846). Sur quelques propriétés des déterminants gauches. *Journal für die reine und angewandte
@@ -4503,33 +4512,36 @@ order, the map from the records and the checklist of what must survive are in `p
 - Coleman, R. F. and McGuinness, F. O. (1991). Rational formal group laws. *Pacific Journal of Mathematics* 147(1),
   25–27.
 - Comon, P. (1994). Independent component analysis, a new concept? *Signal Processing* 36(3), 287–314. (Not opened;
-  found through papers citing it, the volume and pages from memory.)
-- Conway, J. H. and Smith, D. A. (2003). *On Quaternions and Octonions.* Natick, MA: A K Peters. (Not opened; the
-  count of seven orders from memory, confirmed by the check.)
+  volume and pages checked, its Theorem 11, at most one Gaussian source, as later papers give it.)
+- Conway, J. H. and Smith, D. A. (2003). *On Quaternions and Octonions.* Natick, MA: A K Peters. (Not opened; the count
+  of seven orders as a later paper cites it, and confirmed by the check.)
 - Cover, T. M. and Thomas, J. A. (2006). *Elements of Information Theory*, 2nd ed. Wiley.
 - Corman, L., Chomaz, L., Bienaimé, T., Desbuquois, R., Weitenberg, C., Nascimbène, S., Dalibard, J. and Beugnon, J.
   (2014). Quench-induced supercurrents in an annular Bose gas. *Physical Review Letters* 113, 135302. (Opened as arXiv
   1406.4073; searched, not read whole.)
 - Cox, D. A. (1989). *Primes of the Form x² + ny²: Fermat, Class Field Theory, and Complex Multiplication.* New York:
-  Wiley. (Not opened; cited for Euler's idoneal numbers and Gauss's law for x³ − 2.)
-- Coxeter, H. S. M. (1946). Integral Cayley numbers. *Duke Mathematical Journal* 13, 561–578. (Not opened.)
+  Wiley. (Contents and introduction read, in the second edition: Euler's idoneal numbers, §3C; Gauss's law for x³ − 2,
+  §4.)
+- Coxeter, H. S. M. (1946). Integral Cayley numbers. *Duke Mathematical Journal* 13, 561–578. (Not opened; volume and
+  pages checked, its seven orders as later papers give them.)
 - Crofton, M. W. (1868). On the theory of local probability. *Philosophical Transactions of the Royal Society* 158,
   181–199.
 - Dampney, C. N. G. (1969). The equivalent source technique. *Geophysics* 34(1), 39–53.
 - de Moivre, A. (1733). *Approximatio ad summam terminorum binomii (a + b)ⁿ in seriem expansi.* London.
 - Dedekind, R. (1871). Supplement X. In Dirichlet, P. G. L., *Vorlesungen über Zahlentheorie*, 2nd ed. Braunschweig:
-  Vieweg. (Not opened.)
-- Dedekind, R. (1888). *Was sind und was sollen die Zahlen?* Braunschweig: Vieweg. (The publisher from memory.)
-- Dickson, L. E. (1923). A new simple theory of hypercomplex integers. *Journal de Mathématiques Pures et
-  Appliquées* (9) 2, 281–326. (Not opened.)
+  Vieweg. (Not opened; Dedekind's 4th edition, 1894, cites its §§159 to 170.)
+- Dedekind, R. (1888). *Was sind und was sollen die Zahlen?* Braunschweig: Vieweg.
+- Dickson, L. E. (1923). A new simple theory of hypercomplex integers. *Journal de Mathématiques Pures et Appliquées*
+  (9) 2, 281–326. (Theorem XV gives three maximal systems; there are seven.)
 - Dirichlet, P. G. L. (1837). Beweis des Satzes, dass jede unbegrenzte arithmetische Progression, deren erstes Glied
   und Differenz ganze Zahlen ohne gemeinschaftlichen Factor sind, unendlich viele Primzahlen enthält. *Abhandlungen der
   Königlichen Preußischen Akademie der Wissenschaften zu Berlin* 48, 45–71.
 - Dirichlet, P. G. L. (1839). Recherches sur diverses applications de l'analyse infinitésimale à la théorie des
   nombres. *Journal für die reine und angewandte Mathematik* 19, 324–369.
-- Eckert, E. J. (1984). The group of primitive Pythagorean triangles. *Mathematics Magazine* 57(1), 22–27. (From
-  secondary descriptions; the paper not opened.)
-- Eckhaus, W. (1965). *Studies in Non-Linear Stability Theory.* New York: Springer. (Not opened.)
+- Eckert, E. J. (1984). The group of primitive Pythagorean triangles. *Mathematics Magazine* 57(1), 22–27. (The paper
+  not opened; volume and pages checked, its result as Krylov and Kulzer, arXiv:1107.2860, give it.)
+- Eckhaus, W. (1965). *Studies in Non-Linear Stability Theory.* New York: Springer. (Not opened; the band as later
+  papers give it.)
 - Eisenstein, G. (1845). Applications de l'algèbre à l'arithmétique transcendante. *Journal für die reine und
   angewandte Mathematik* 29, 177–184.
 - Ellis, G. F. R. and Baldwin, J. E. (1984). On the expected anisotropy of radio source counts. *Monthly Notices of the
@@ -4542,13 +4554,12 @@ order, the map from the records and the checklist of what must survive are in `p
   Scientiarum Petropolitanae* 20, 189–207.
 - Euler, L. (1778). De repraesentatione superficiei sphaericae super plano. *Acta Academiae Scientiarum Imperialis
   Petropolitanae* 1777, I, 107–132.
-- Farias, R. C. and Brossier, J.-M. (2013). Optimal scalar quantization for parameter estimation. arXiv:1310.6945. (Not
-  opened.)
+- Farias, R. C. and Brossier, J.-M. (2013). Optimal scalar quantization for parameter estimation. arXiv:1310.6945.
 - Gauss, C. F. (1801). *Disquisitiones Arithmeticae*, Section VII. Leipzig: Fleischer.
 - Gauss, C. F. (1808). Theorematis arithmetici demonstratio nova. *Commentationes Societatis Regiae Scientiarum
-  Gottingensis* 16. (Not opened.)
+  Gottingensis* 16. (Read in his *Werke* II.)
 - Gauss, C. F. (1811). Summatio quarumdam serierum singularium. *Commentationes Societatis Regiae Scientiarum
-  Gottingensis Recentiores* 1. (Not opened.)
+  Gottingensis Recentiores* 1. (Read in his *Werke* II.)
 - Gauss, C. F. (1828). Disquisitiones generales circa superficies curvas. *Commentationes Societatis Regiae Scientiarum
   Gottingensis Recentiores* 6, 99–146.
 - Gauss, C. F. (1832). Theoria residuorum biquadraticorum, commentatio secunda. *Commentationes Societatis Regiae
@@ -4561,14 +4572,14 @@ order, the map from the records and the checklist of what must survive are in `p
 - Girard, A. (1629). *Invention nouvelle en l'algèbre.* Blaeuw, Amsterdam.
 - Golomb, S. W. (1956). Combinatorial proof of Fermat's "little" theorem. *American Mathematical Monthly* 63(10), 718.
 - Gosset, W. S. ("Student") (1908). The probable error of a mean. *Biometrika* 6(1), 1–25.
-- Gray, R. M. and Neuhoff, D. L. (1998). Quantization. *IEEE Transactions on Information Theory* 44(6), 2325–2383. (Not
-  opened.)
+- Gray, R. M. and Neuhoff, D. L. (1998). Quantization. *IEEE Transactions on Information Theory* 44(6), 2325–2383.
+  (Abstract only.)
 - Greenberger, D. M. and Yasin, A. (1988). Simultaneous wave and particle knowledge in a neutron interferometer.
   *Physics Letters A* 128, 391–394.
 - Haar, A. (1933). Der Massbegriff in der Theorie der kontinuierlichen Gruppen. *Annals of Mathematics* 34, 147–169.
 - Hall, R. R. (1970). A note on Farey series. *Journal of the London Mathematical Society* (2) 2, 139–148.
-- Hamilton, W. R. (1843). On a new species of imaginary quantities connected with a theory of quaternions.
-  *Proceedings of the Royal Irish Academy* 2, 424–434. (Not opened.)
+- Hamilton, W. R. (1843). On a new species of imaginary quantities connected with a theory of quaternions. *Proceedings
+  of the Royal Irish Academy* 2, 424–434. (Read 13 November 1843, printed 1844.)
 - Hammer, S. (1945). Estimating ore masses in gravity prospecting. *Geophysics* 10(1), 50–62.
 - Hardy, G. H. (1915). On the expression of a number as the sum of two squares. *Quarterly Journal of Mathematics* 46,
   263–283.
@@ -4576,19 +4587,17 @@ order, the map from the records and the checklist of what must survive are in `p
   *Mathematische Zeitschrift* 1, 357–376; 6, 11–51.
 - Hensel, K. (1897). Über eine neue Begründung der Theorie der algebraischen Zahlen. *Jahresbericht der Deutschen
   Mathematiker-Vereinigung* 6, 83–88. (The volume is for 1897; some sources date it 1899.)
-- Hermite, C. (1848). Note au sujet de l'article précédent. *Journal de Mathématiques Pures et Appliquées* 13, 15.
-  (Not opened.)
+- Hermite, C. (1848). Note de M. Hermite. *Journal de Mathématiques Pures et Appliquées* 13, 15.
 - Hooley, C. (1967). On Artin's conjecture. *Journal für die reine und angewandte Mathematik* 225, 209–220.
-- Hopf, H. (1935). Über die Drehung der Tangenten und Sehnen ebener Kurven. *Compositio Mathematica* 2, 50–62. (From
-  memory, unchecked.)
+- Hopf, H. (1935). Über die Drehung der Tangenten und Sehnen ebener Kurven. *Compositio Mathematica* 2, 50–62.
 - Hölder, O. (1889). Ueber einen Mittelwerthssatz. *Göttinger Nachrichten*, 38–47.
 - Huisman, S. G., van der Veen, R. C. A., Sun, C. and Lohse, D. (2014). Multiple states in highly turbulent
   Taylor–Couette flow. *Nature Communications* 5, 3820. (Opened as arXiv 1604.04410.)
-- Hurwitz, A. (1896). Über die Zahlentheorie der Quaternionen. *Nachrichten von der Gesellschaft der
-  Wissenschaften zu Göttingen, Math.-phys. Klasse*, 313–340. (Not opened.)
-- Hurwitz, A. (1898). Über die Composition der quadratischen Formen von beliebig vielen Variablen. *Nachrichten
-  von der Gesellschaft der Wissenschaften zu Göttingen, Math.-phys. Klasse*, 309–316. (Not opened.)
-- Hurwitz, A. (1919). *Vorlesungen über die Zahlentheorie der Quaternionen.* Berlin: Springer. (Not opened.)
+- Hurwitz, A. (1896). Über die Zahlentheorie der Quaternionen. *Nachrichten von der Gesellschaft der Wissenschaften zu
+  Göttingen, Math.-phys. Klasse*, 313–340.
+- Hurwitz, A. (1898). Über die Composition der quadratischen Formen von beliebig vielen Variablen. *Nachrichten von der
+  Gesellschaft der Wissenschaften zu Göttingen, Math.-phys. Klasse*, 309–316.
+- Hurwitz, A. (1919). *Vorlesungen über die Zahlentheorie der Quaternionen.* Berlin: Springer.
 - Huxley, M. N. (2003). Exponential sums and lattice points III. *Proceedings of the London Mathematical Society* (3)
   87, 591–609.
 - IAU (2015). Resolution B2, on recommended zero points for the absolute and apparent bolometric magnitude scales
@@ -4604,21 +4613,23 @@ order, the map from the records and the checklist of what must survive are in `p
 - Jaynes, E. T. (1973). The well-posed problem. *Foundations of Physics* 3, 477–492.
 - Kakutani, S. (1944). Two-dimensional Brownian motion and harmonic functions. *Proceedings of the Imperial Academy
   (Tokyo)* 20(10), 706–714.
-- Kargaev, P. and Zhigljavsky, A. (1997). Asymptotic distribution of the distance function to the Farey points.
-  *Journal of Number Theory* 65, 130–149. (The title from memory.)
+- Kargaev, P. and Zhigljavsky, A. (1997). Asymptotic distribution of the distance function to the Farey points. *Journal
+  of Number Theory* 65, 130–149. (The paper not opened; title, volume and pages checked, its result as Marklof,
+  arXiv:2310.11251, gives it.)
 - Klein, F. (1871). Über die sogenannte Nicht-Euklidische Geometrie. *Mathematische Annalen* 4, 573–625.
 - Klein, F. (1872). *Vergleichende Betrachtungen über neuere geometrische Forschungen.* Erlangen.
 - Kramer, L., Ben-Jacob, E., Brand, H. and Cross, M. C. (1982). Wavelength selection in systems far from equilibrium.
   *Physical Review Letters* 49, 1891. (The abstract only.)
 - Kronecker, L. (1853). Über die algebraisch auflösbaren Gleichungen. *Monatsberichte der Königlich Preussischen
-  Akademie der Wissenschaften zu Berlin*, 365–374. (Not opened.)
+  Akademie der Wissenschaften zu Berlin*, 365–374. (Not opened; as Weber 1886 reports it, the powers of 2 left
+  unproved.)
 - Lambert, J. H. (1772). *Anmerkungen und Zusätze zur Entwerfung der Land- und Himmelscharten.* In *Beyträge zum
   Gebrauche der Mathematik*, Theil III. Berlin.
 - Lagrange, J. L. (1770). Démonstration d'un théorème d'arithmétique. *Nouveaux Mémoires de l'Académie Royale des
   Sciences et Belles-Lettres de Berlin*, année 1770 (printed 1772), 123–133.
 - Laguerre, E. (1853). Note sur la théorie des foyers. *Nouvelles annales de mathématiques* 12, 57–66.
 - Langlands, R. P. (1970). Problems in the theory of automorphic forms. In *Lectures in Modern Analysis and Applications
-  III*, Lecture Notes in Mathematics 170, 18–61. Berlin: Springer. (Not opened.)
+  III*, Lecture Notes in Mathematics 170, 18–61. Berlin: Springer.
 - Lee, D. N. (1976). A theory of visual control of braking based on information about time-to-collision. *Perception*
   5, 437–459.
 - Legendre, A.-M. (1798). *Essai sur la théorie des nombres.* Paris: Duprat, an VI (1797–98).
@@ -4626,15 +4637,16 @@ order, the map from the records and the checklist of what must survive are in `p
 - Leibniz, G. W., and Clarke, S. (1717). *A Collection of Papers … Relating to the Principles of Natural Philosophy and
   Religion.* London.
 - Levitt, H. (1971). Transformed up-down methods in psychoacoustics. *Journal of the Acoustical Society of America*
-  49(2B), 467–477. (Not opened.)
+  49(2B), 467–477.
 - Lie, S. (1880). Theorie der Transformationsgruppen I. *Mathematische Annalen* 16, 441–528.
 - Lindemann, F. (1882). Ueber die Zahl π. *Mathematische Annalen* 20, 213–225.
 - Liouville, J. (1850). Extension au cas des trois dimensions de la question du tracé géographique. Note VI in
   G. Monge, *Application de l'analyse à la géométrie*, 5th ed., Paris, 609–616.
-- Lipschitz, R. (1886). *Untersuchungen über die Summen von Quadraten.* Bonn: Max Cohen. (Not opened.)
+- Lipschitz, R. (1886). *Untersuchungen über die Summen von Quadraten.* Bonn: Max Cohen & Sohn. (Foreword read, and as
+  Hurwitz 1896 describes it.)
 - Locatello, F., Bauer, S., Lucic, M., Rätsch, G., Gelly, S., Schölkopf, B. and Bachem, O. (2019). Challenging common
   assumptions in the unsupervised learning of disentangled representations. *Proceedings of the 36th International
-  Conference on Machine Learning*, PMLR 97, 4114–4124. (Not opened.)
+  Conference on Machine Learning*, PMLR 97, 4114–4124.
 - Lopez et al. (2025). Performance study of the vibrating wire technique to determine longitudinal magnetic field
   profile using scans to high wire harmonic. Data: Zenodo 10.5281/zenodo.15485044.
 - Machin, J. (1706), in W. Jones, *Synopsis palmariorum matheseos.* London.
@@ -4645,7 +4657,7 @@ order, the map from the records and the checklist of what must survive are in `p
 - Mikkola, S. and Tanikawa, K. (1999). Explicit symplectic algorithms for time-transformed Hamiltonians. *Celestial
   Mechanics and Dynamical Astronomy* 74, 287–295.
 - Néel, L. (1949). Théorie du traînage magnétique des ferromagnétiques en grains fins avec application aux terres
-  cuites. *Annales de Géophysique* 5, 99–136. (Not opened.)
+  cuites. *Annales de Géophysique* 5, 99–136. (Not opened; pages checked, its law as later accounts give it.)
 - Neumann, C. (1870). *Ueber die Principien der Galilei-Newton'schen Theorie.* Teubner, Leipzig.
 - Newton, I. (1687). *Philosophiæ Naturalis Principia Mathematica.* London.
 - Nie, X. and Wang, S. (2026). Edge-stabilized rotating flames in a circular Hele-Shaw cell. arXiv 2603.22116; and
@@ -4653,9 +4665,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Niederer, U. (1972). The maximal kinematical invariance group of the free Schrödinger equation. *Helvetica Physica
   Acta* 45, 802–810.
 - Niven, I. (1956). *Irrational Numbers.* Carus Mathematical Monographs 11. Mathematical Association of America.
-- Peano, G. (1889). *Arithmetices principia, nova methodo exposita.* Turin: Bocca. (The publisher from memory.)
-- Poincaré, H. (1895). Analysis situs. *Journal de l'École Polytechnique* (2) 1, 1–121. (The journal and pages from
-  memory.)
+- Peano, G. (1889). *Arithmetices principia, nova methodo exposita.* Turin: Bocca.
+- Poincaré, H. (1895). Analysis situs. *Journal de l'École Polytechnique* (2) 1, 1–121.
 - Poincaré, H. (1902). *La Science et l'hypothèse.* Paris. (1908). *Science et méthode.* Paris.
 - Preto, M. and Tremaine, S. (1999). A class of symplectic integrators with adaptive time step for separable Hamiltonian
   systems. *The Astronomical Journal* 118, 2532–2541.
@@ -4666,29 +4677,29 @@ order, the map from the records and the checklist of what must survive are in `p
 - Rieger, D., Günzler, S. et al. (2023). Fano interference in microwave resonator measurements. Data: Zenodo
   10.5281/zenodo.7767046.
 - Robbins, H. and Monro, S. (1951). A stochastic approximation method. *Annals of Mathematical Statistics* 22(3),
-  400–407. (Not opened.)
+  400–407. (Abstract only.)
 - Rodrigues, O. (1840). Des lois géométriques qui régissent les déplacements d'un système solide dans l'espace. *Journal
   de Mathématiques Pures et Appliquées* 5, 380–440.
 - Rokhlin, V. A. (1961). Exact endomorphisms of a Lebesgue space. *Izvestiya Akademii Nauk SSSR, Seriya
-  Matematicheskaya* 25, 499–530. (From memory, unchecked.)
+  Matematicheskaya* 25, 499–530. (Not opened; volume and pages checked; that the second number is the least and the only
+  one, from memory.)
 - Roy, W. (1785). An account of the measurement of a base on Hounslow-Heath. *Philosophical Transactions* 75, 385–480.
 - Sanov, I. N. (1957). On the probability of large deviations of random variables. *Matematicheskii Sbornik* 42(84),
   11–44.
 - Schrödinger, E. (1944). *What Is Life? The Physical Aspect of the Living Cell.* Cambridge: Cambridge University Press.
-  (Not opened.)
 - Secrest, N. J. et al. (2021). A test of the cosmological principle with quasars. *Astrophysical Journal Letters* 908,
   L51.
 - Serret, J.-A. (1848). Sur un théorème relatif aux nombres entiers. *Journal de Mathématiques Pures et Appliquées* 13,
-  12–14. (Not opened.)
+  12–14.
 - Shepard, R. N. (1964). Circularity in judgments of relative pitch. *Journal of the Acoustical Society of America*
   36(12), 2346–2353.
 - Sinai, Ya. G. (1970). Dynamical systems with elastic reflections. *Russian Mathematical Surveys* 25(2), 137–189.
-  (From memory, unchecked.)
+  (Abstract only.)
 - Snellius, W. (1617). *Eratosthenes Batavus.* Leiden.
 - Srinivasan, M. V., Zhang, S. W., Chahl, J. S., Barth, E. and Venkatesh, S. (2000). How honeybees make grazing
   landings on flat surfaces. *Biological Cybernetics* 83(3), 171–183.
 - Staudt, K. G. C. von (1847). *Geometrie der Lage.* Nürnberg: Bauer und Raspe.
-- Stevens, S. S. (1946). On the theory of scales of measurement. *Science* 103(2684), 677–680. (Not opened.)
+- Stevens, S. S. (1946). On the theory of scales of measurement. *Science* 103(2684), 677–680.
 - Stolfi, J. (1991). *Oriented Projective Geometry: A Framework for Geometric Computations.* Academic Press.
 - Størmer, C. (1897). Sur l'application de la théorie des nombres entiers complexes à la solution en nombres rationnels
   de l'équation c₁ arctg x₁ + … + cₙ arctg xₙ = kπ/4. *Archiv for Mathematik og Naturvidenskab* 19(3), 1–95.
@@ -4721,13 +4732,13 @@ order, the map from the records and the checklist of what must survive are in `p
 - Wallis, J. (1656). *Arithmetica infinitorum.* Oxford.
 - Wantzel, P. L. (1837). Recherches sur les moyens de reconnaître si un problème de géométrie peut se résoudre avec la
   règle et le compas. *Journal de Mathématiques Pures et Appliquées* 2, 366–372.
-- Weber, H. (1886). Theorie der Abel'schen Zahlkörper. *Acta Mathematica* 8, 193–263. (Not opened.)
+- Weber, H. (1886). Theorie der Abel'schen Zahlkörper. *Acta Mathematica* 8, 193–263. (First page read.)
 - Weihs, G., Jennewein, T., Simon, C., Weinfurter, H. and Zeilinger, A. (1998). Violation of Bell's inequality under
   strict Einstein locality conditions. *Physical Review Letters* 81, 5039–5043.
 - Weyl, H. (1918). *Raum, Zeit, Materie*. Springer, Berlin. English translation by H. L. Brose, *Space–Time–Matter*,
   Methuen, London, 1922.
 - Widrow, B. (1956). A study of rough amplitude quantization by means of Nyquist sampling theory. *IRE Transactions on
-  Circuit Theory* 3(4), 266–276. (Not opened.)
+  Circuit Theory* 3(4), 266–276. (Abstract only.)
 - Wigner, E. (1939). On unitary representations of the inhomogeneous Lorentz group. *Annals of Mathematics* 40(1),
   149–204.
 - Wilbraham, H. (1848). On a certain periodic function. *Cambridge and Dublin Mathematical Journal* 3, 198–201.
@@ -4776,107 +4787,117 @@ search that day, the rest are not checked against the originals.*
 - Fischer, M. C., Gutiérrez-Medina, B. and Raizen, M. G. (2001). Observation of the quantum Zeno and anti-Zeno effects
   in an unstable system. *Physical Review Letters* 87, 040402.
 - Fock, V. and Krylov, N. (1947). On the uncertainty relation between time and energy. *Journal of Physics (USSR)* 11,
-  112–120.
+  112–120. (Not opened; as Khalfin gives it.)
 - Itano, W. M., Heinzen, D. J., Bollinger, J. J. and Wineland, D. J. (1990). Quantum Zeno effect. *Physical Review A*
   41, 2295–2300.
 - Khalfin, L. A. (1958). Contribution to the decay theory of a quasi-stationary state. *Soviet Physics JETP* 6,
-  1053–1063.
+  1053–1063. (In Russian, December 1957: 33, 1371–1382.)
 - Kofman, A. G. and Kurizki, G. (2000). Acceleration of quantum decay processes by frequent observations. *Nature* 405,
-  546–550.
+  546–550. (Read in their longer account, arXiv:quant-ph/0102002.)
 - Mandelstam, L. and Tamm, I. (1945). The uncertainty relation between energy and time in non-relativistic quantum
-  mechanics. *Journal of Physics (USSR)* 9, 249–254.
+  mechanics. *Journal of Physics (USSR)* 9, 249–254. (Not opened; as Margolus and Levitin give it.)
 - Margolus, N. and Levitin, L. B. (1998). The maximum speed of dynamical evolution. *Physica D* 120, 188–195.
+  arXiv:quant-ph/9710043.
 - Misra, B. and Sudarshan, E. C. G. (1977). The Zeno's paradox in quantum theory. *Journal of Mathematical Physics* 18,
-  756–763.
+  756–763. (Abstract only.)
 - Paley, R. E. A. C. and Wiener, N. (1934). *Fourier Transforms in the Complex Domain*. American Mathematical Society.
+  (Not opened; the theorem as Khalfin gives it.)
 - Wang, P., Luan, C.-Y., Qiao, M., Um, M., Zhang, J., Wang, Y., Yuan, X., Gu, M., Zhang, J. and Kim, K. (2021). Single
   ion qubit with estimated coherence time exceeding one hour. *Nature Communications* 12, 233.
 
-*Added with ZNO, 18 December 2026, as they are usually cited. Fischer et al. and Wang et al. were read in their arXiv
-e-prints (quant-ph/0104035, 2008.00251); the rest are from memory and not checked against the originals.*
+*Added with ZNO, 18 December 2026. Fischer et al. and Wang et al. were read in their arXiv e-prints (quant-ph/0104035,
+2008.00251); the rest checked on 24 December 2026 (`plans/references-check.md`).*
 
 - Chapman, M. S., Hammond, T. D., Lenef, A., Schmiedmayer, J., Rubenstein, R. A., Smith, E. and Pritchard, D. E.
   (1995). Photon scattering from atoms in an atom interferometer: coherence lost and regained. *Physical Review
-  Letters* 75, 3783–3787.
-- Gallis, M. R. and Fleming, G. N. (1990). Environmental and thermal decoherence. *Physical Review A* 42, 38–48.
-- Helstrom, C. W. (1976). *Quantum Detection and Estimation Theory*. Academic Press.
+  Letters* 75, 3783–3787. (Abstract only.)
+- Gallis, M. R. and Fleming, G. N. (1990). Environmental and spontaneous localization. *Physical Review A* 42, 38–48.
+  (Not opened; as Tegmark gives it.)
+- Helstrom, C. W. (1976). *Quantum Detection and Estimation Theory*. Academic Press. (Not opened; the best read
+  of two states as Fuchs's thesis, arXiv:quant-ph/9601020, gives it.)
 - Hornberger, K., Uttenthaler, S., Brezger, B., Hackermüller, L., Arndt, M. and Zeilinger, A. (2003). Collisional
   decoherence observed in matter wave interferometry. *Physical Review Letters* 90, 160401.
 - Joos, E. and Zeh, H. D. (1985). The emergence of classical properties through interaction with the environment.
-  *Zeitschrift für Physik B* 59, 223–243.
+  *Zeitschrift für Physik B* 59, 223–243. (Not opened; as Joos's later review, arXiv:quant-ph/9803052, gives it.)
 - Kokorowski, D. A., Cronin, A. D., Roberts, T. D. and Pritchard, D. E. (2001). From single- to multiple-photon
   decoherence in an atom interferometer. *Physical Review Letters* 86, 2191–2195.
 - Pfau, T., Spälter, S., Kurtsiefer, C., Ekstrom, C. R. and Mlynek, J. (1994). Loss of spatial coherence by a single
-  spontaneous emission. *Physical Review Letters* 73, 1223–1226.
+  spontaneous emission. *Physical Review Letters* 73, 1223–1226. (Abstract only.)
 - Stern, A., Aharonov, Y. and Imry, Y. (1990). Phase uncertainty and loss of interference: a general picture. *Physical
-  Review A* 41, 3436–3448.
+  Review A* 41, 3436–3448. (Abstract only.)
 - Tegmark, M. (1993). Apparent wave function collapse caused by scattering. *Foundations of Physics Letters* 6,
-  571–590.
+  571–590. arXiv:gr-qc/9310032.
 - Zurek, W. H. (1991). Decoherence and the transition from quantum to classical. *Physics Today* 44(10), 36–44.
+  (Read in his revision of 2002, arXiv:quant-ph/0306072.)
+- Zurek, W. H. (2003). Decoherence, einselection, and the quantum origins of the classical. *Reviews of Modern Physics*
+  75, 715–775. arXiv:quant-ph/0105127.
 
-*Added with DCH, 19 December 2026, as they are usually cited. Kokorowski et al. and Hornberger et al. were read in
-their arXiv e-prints (quant-ph/0009044, quant-ph/0303093); the rest are from memory and not checked against the
-originals.*
+*Added with DCH, 19 December 2026, and Zurek 2003 with the check. Kokorowski et al. and Hornberger et al. were read in
+their arXiv e-prints (quant-ph/0009044, quant-ph/0303093); the rest checked on 24 December 2026
+(`plans/references-check.md`).*
 
 - Bauer, M. and Bernard, D. (2011). Convergence of repeated quantum nondemolition measurements and wave-function
-  collapse. *Physical Review A* 84, 044103.
+  collapse. *Physical Review A* 84, 044103. arXiv:1106.4953.
 - Brune, M., Haroche, S., Lefevre, V., Raimond, J.-M. and Zagury, N. (1990). Quantum nondemolition measurement of small
   photon numbers by Rydberg-atom phase-sensitive detection. *Physical Review Letters* 65, 976–979.
+  (Abstract only.)
 - Chernoff, H. (1952). A measure of asymptotic efficiency for tests of a hypothesis based on the sum of observations.
-  *Annals of Mathematical Statistics* 23, 493–507.
+  *Annals of Mathematical Statistics* 23, 493–507. (Abstract only.)
 - Cramér, H. (1938). Sur un nouveau théorème-limite de la théorie des probabilités. *Actualités Scientifiques et
-  Industrielles* 736, 5–23. (Not opened.)
-- Fuchs, C. A. and Caves, C. M. (1994). Ensemble-dependent bounds for accessible information in quantum mechanics.
-  *Physical Review Letters* 73, 3047–3050.
+  Industrielles* 736, 5–23. (Read in Touchette's translation, arXiv:1802.05988, which gives the pages as 2–23.)
+- Fuchs, C. A. and Caves, C. M. (1995). Mathematical techniques for quantum communication theory. *Open Systems and
+  Information Dynamics* 3, 345–356. arXiv:quant-ph/9604001.
 - Guerlin, C., Bernu, J., Deléglise, S., Sayrin, C., Gleyzes, S., Kuhr, S., Brune, M., Raimond, J.-M. and Haroche, S.
   (2007). Progressive field-state collapse and quantum non-demolition photon counting. *Nature* 448, 889–893.
   arXiv:0707.3880.
 
-*Added with QND, 19 December 2026, as they are usually cited. Guerlin et al. was read in its arXiv e-print (0707.3880);
-the rest are from memory and not checked against the originals.*
+*Added with QND, 19 December 2026. Guerlin et al. was read in its arXiv e-print (0707.3880); the rest checked on
+24 December 2026 (`plans/references-check.md`).*
 
 - Björk, G. and Karlsson, A. (1998). Complementarity and quantum erasure in welcher Weg experiments. *Physical Review
-  A* 58, 3477–3483.
-- Englert, B.-G. and Bergou, J. A. (2000). Quantitative quantum erasure. *Optics Communications* 179, 337–355.
+  A* 58, 3477–3483. (Abstract only.)
+- Englert, B.-G. and Bergou, J. A. (2000). Quantitative quantum erasure. *Optics Communications* 179, 337–355. (Not
+  opened; what it says not checked.)
 - Ma, X.-S., Kofler, J., Qarry, A., Tetik, N., Scheidl, T., Ursin, R., Ramelow, S., Herbst, T., Ratschbacher, L.,
   Fedrizzi, A., Jennewein, T. and Zeilinger, A. (2013). Quantum erasure with causally disconnected choice. *Proceedings
   of the National Academy of Sciences* 110, 1221–1226. arXiv:1206.6578.
 - Schwindt, P. D. D., Kwiat, P. G. and Englert, B.-G. (1999). Quantitative wave-particle duality and nonerasing quantum
   erasure. *Physical Review A* 60, 4285–4290. arXiv:quant-ph/9908072.
 - Scully, M. O. and Drühl, K. (1982). Quantum eraser: a proposed photon correlation experiment concerning observation
-  and "delayed choice" in quantum mechanics. *Physical Review A* 25, 2208–2216.
+  and "delayed choice" in quantum mechanics. *Physical Review A* 25, 2208–2213. (Abstract only.)
 
-*Added with ERA, 19 December 2026, as they are usually cited. Schwindt et al. and Ma et al. were read in their arXiv
-e-prints (quant-ph/9908072 and 1206.6578); the rest are from memory and not checked against the originals.*
+*Added with ERA, 19 December 2026. Schwindt et al. and Ma et al. were read in their arXiv e-prints (quant-ph/9908072 and
+1206.6578); the rest checked on 24 December 2026 (`plans/references-check.md`).*
 
 - Berry, D. W. and Wiseman, H. M. (2000). Optimal states and almost optimal adaptive measurements for quantum
-  interferometry. *Physical Review Letters* 85, 5098–5101.
+  interferometry. *Physical Review Letters* 85, 5098–5101. arXiv:quant-ph/0009117.
 - Cleve, R., Ekert, A., Macchiavello, C. and Mosca, M. (1998). Quantum algorithms revisited. *Proceedings of the Royal
-  Society of London A* 454, 339–354.
+  Society of London A* 454, 339–354. arXiv:quant-ph/9708016.
 - Fejér, L. (1904). Untersuchungen über Fouriersche Reihen. *Mathematische Annalen* 58, 51–69.
 - Higgins, B. L., Berry, D. W., Bartlett, S. D., Wiseman, H. M. and Pryde, G. J. (2007). Entanglement-free
   Heisenberg-limited phase estimation. *Nature* 450, 393–396. arXiv:0709.2996.
 - Holevo, A. S. (1984). Covariant measurements and imprimitivity systems. *Lecture Notes in Mathematics* 1055, 153–172.
+  (Not opened; the variance as Berry and Wiseman give it.)
 - Kitaev, A. Yu. (1995). Quantum measurements and the Abelian stabilizer problem. arXiv:quant-ph/9511026.
 
-*Added with HND, 19 December 2026, as they are usually cited. Higgins et al. was read in its arXiv e-print (0709.2996);
-the rest are from memory and not checked against the originals.*
+*Added with HND, 19 December 2026. Higgins et al. was read in its arXiv e-print (0709.2996); the rest checked on
+24 December 2026 (`plans/references-check.md`).*
 
 - Griffiths, R. B. and Niu, C.-S. (1996). Semiclassical Fourier transform for quantum computation. *Physical Review
-  Letters* 76, 3228–3231.
+  Letters* 76, 3228–3231. arXiv:quant-ph/9511007.
 - Martín-López, E., Laing, A., Lawson, T., Alvarez, R., Zhou, X.-Q. and O'Brien, J. L. (2012). Experimental realization
   of Shor's quantum factoring algorithm using qubit recycling. *Nature Photonics* 6, 773–776. arXiv:1111.4147.
 - Monz, T., Nigg, D., Martinez, E. A., Brandl, M. F., Schindler, P., Rines, R., Wang, S. X., Chuang, I. L. and Blatt,
   R. (2016). Realization of a scalable Shor algorithm. *Science* 351, 1068–1070. arXiv:1507.08852.
 - Mosca, M. and Ekert, A. (1999). The hidden subgroup problem and eigenvalue estimation on a quantum computer. *Lecture
-  Notes in Computer Science* 1509, 174–188.
+  Notes in Computer Science* 1509, 174–188. arXiv:quant-ph/9903071.
 - Parker, S. and Plenio, M. B. (2000). Efficient factorization with a single pure qubit and log N mixed qubits.
-  *Physical Review Letters* 85, 3049–3052.
+  *Physical Review Letters* 85, 3049–3052. arXiv:quant-ph/0001066.
 - Shor, P. W. (1997). Polynomial-time algorithms for prime factorization and discrete logarithms on a quantum computer.
-  *SIAM Journal on Computing* 26, 1484–1509.
+  *SIAM Journal on Computing* 26, 1484–1509. arXiv:quant-ph/9508027.
 
-*Added with SFT, 19 December 2026, as they are usually cited. Martín-López et al. and Monz et al. were read in their
-arXiv e-prints; the rest are from memory and not checked against the originals.*
+*Added with SFT, 19 December 2026. Martín-López et al. and Monz et al. were read in their arXiv e-prints; the rest
+checked on 24 December 2026 (`plans/references-check.md`).*
 
 - Ward, W. (1988). Proportionate rocker balance. US Patent 4,792,002.
 

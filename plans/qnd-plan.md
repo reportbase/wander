@@ -301,3 +301,7 @@ apart exactly, so a row is 0.00083; 0.002 was added to each band. A reading by a
 - A tick, a record never read (ERA), or a decay beyond the cavity's own (R1435).
 - The points of Fig. 3 are read from a small bitmap by a rule settled in view of the answer. The references are from
   memory but for the paper. `npm test` was not run.
+
+*Note, 24 December 2026: where this plan cites Fuchs and Caves 1994 for the overlaps, the result is in Fuchs and Caves
+1995 (arXiv:quant-ph/9604001, equation 7); the 1994 paper bounds the information (`plans/references-check.md`). No
+prediction or number changes.*
