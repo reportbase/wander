@@ -146,3 +146,36 @@ unit; M2 or M3, the cycle's depth does not follow what the two streams share, as
 Reported, not predicted: the gaps at 4 and 8, and the acts at saturation, whether the humidity cycle's kept slot then
 holds the nexus. Script `runs/nts/nts2.py`, output `run2.txt`.
 
+
+### Run 2 (24 Dec 2026)
+
+`python3 -I runs/nts/nts2.py <zip> | diff - runs/nts/run2.txt` (33 s), reproduced by diff. **All four held.** The
+script's n_m came out as the plan's, to the third place.
+
+- **M1 held.** Depth against n_m: the humidity 2.961, 2.679, 2.458, 2.217 (−0.14 to −0.29); VPact 3.255, 2.995, 2.750,
+  2.512 (+0.004 to +0.015); VPmax 2.897, 2.611, 2.395, 2.137 (−0.03 to −0.07). All inside [n_m − 0.5, n_m + 0.25].
+- **M2 held.** The humidity deeper than VPmax at every cadence, by 0.065, 0.068, 0.063, 0.080, against the laws' 0.156,
+  0.199, 0.257, 0.301.
+- **M3 held.** VPact deeper than the humidity at 10 and 20 minutes, by 0.293 and 0.315 against the laws' 0.151 and
+  0.114. At 40 and 80, not predicted, by 0.292 and 0.295 against 0.058 and −0.007.
+- **M4 held.** Each count agreed with the truth, in exact rational arithmetic, in every act of every cadence. The plan
+  said whole numbers; the places are arctangents and have none, so the test was made in exact rational arithmetic on the
+  floating values the cycle reads, the nearest exact test there is.
+
+Seen after, not predicted: the two pressures sit on their laws (within 0.07 bits), and the humidity falls below its own
+by more as the act lengthens (0.14 to 0.29). So the relation gains less over VPmax than the law gives and loses more to
+VPact. One reading, not tested here: the humidity moves in spells, quick through the morning and evening as the
+temperature turns and still through the night, and a law from one mean time to leave a slot sets such a stream too deep,
+as the wind's spells did (MBM run 2). At saturation, where the stream touches its nexus, the humidity cycle's kept slot
+held the nexus in 1,778 of 1,790 settled acts at 10 minutes, and 225 of 225 at 80.
+
+**What it shows.** On a measured pair the cycle on the relation holds the depth the relation's own movement gives, as
+each amount's cycle does, and it gains over an amount only as far as the two share their movement: over VPmax, which the
+temperature moves and which VPact partly follows, a little; over VPact, whose water moves slowly by itself, nothing, the
+relation carrying the temperature's swing instead. The relation is not steadier than its parts in general; it is
+steadier than a part by what that part shares with the other.
+
+**What it is not.** One measured pair, at one place; the cycle's K on these streams, never theirs (R1810); a median as
+each amount's unit, the baseline's best case. That relative humidity is steadier than saturation pressure is
+meteorology's, known.
+

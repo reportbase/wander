@@ -13618,6 +13618,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **NTS run 2, the measured pair: all four held** (24 Dec 2026; Tom: "plan the measured pair"; `plans/nts-plan.md`,
+  `runs/nts/nts2.py`, `run2.txt`; predictions committed first, e4803cd): the relative humidity at Jena, VPact/VPmax,
+  against each pressure read against its median; laws from each stream's own first passages before any cycle; each cycle
+  within its law's band (M1), the humidity deeper than VPmax (M2, by 0.06 to 0.08) and VPact deeper than the humidity
+  (M3, by 0.29 to 0.32), counts exact (M4); seen after, the humidity below its law by 0.14 to 0.29, the pressures on
+  theirs; at saturation the kept slot held the nexus in 99% to 100% of acts; the relation steadier than a part by what
+  that part shares with the other; held, not ruled.
 - **NTS run 1, the nexus between two streams: all four held** (24 Dec 2026; Tom: "plan the nexus between two streams";
   `plans/nts-plan.md`, `runs/nts/nts.py`, `run1.txt`; predictions committed first, 5a8dfe5): RTM's moved-pivot cycle on
   the share of two amounts, against the same cycle on one amount read against a fixed unit; both held to the act-by-act
