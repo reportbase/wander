@@ -1070,11 +1070,11 @@ by us and are no evidence about the world; the assembly is not searched, and the
 
 *Point and band are one thing* (R1812). A found K moves when enough failures come together, so it is a band to a wait
 too short for that and a point to a longer one. How many must come together, and how likely each is, are the thing's.
-A K in a band is not held for good. Its moves are only rare: with n acts taken together for a move and a share q of
-them needed, the chance is about e^(−nD), D = q ln(q/p) + (1 − q) ln((1 − q)/(1 − p)), p the chance of one failure
-(Cramér 1938; Chernoff 1952). So a wait of T blocks wears the band in from both ends, and what is left of it turns on
-ln T over nD₀, D₀ being D at the K where both failures are equally common, TEK's point. Well under 1 it is a band that
-keeps its past, well over 1 a point.
+A band whose ends stand less than one count apart is a point at any wait. A K in a band is not held for good. Its
+moves are only rare: with n acts taken together for a move and a share q of them needed, the chance is about e^(−nD),
+D = q ln(q/p) + (1 − q) ln((1 − q)/(1 − p)), p the chance of one failure (Cramér 1938; Chernoff 1952). So a wait of T
+blocks wears the band in from both ends, and what is left of it turns on ln T over nD₀, D₀ being D at the K where both
+failures are equally common, TEK's point. Well under 1 it is a band that keeps its past, well over 1 a point.
 
 On parts made by us two pasts were begun at the two ends and run on (`runs/pob/pob.py`; five predictions written
 first, all held). At one shaking and one wait, 25 acts together left 1% of the band and 400 left 58%. Shaken four
@@ -1086,19 +1086,18 @@ time that grows exponentially with its volume, so a large one keeps it and a sma
 (Néel 1949). The law is classical and the reading the series'; n, q and the wait are the thing's and not geometry's,
 the failures are put in as independent, and there is no new number (R1698).
 
-Tried on a count in the world (`plans/scr-plan.md`, `runs/scr/`), the reading holds in part. A superconducting ring
-holds a whole number of turns of phase and loses one only where a stretch of its wire fails all at once, so what must
-fail together is told by the wire and its warmth (Langer and Ambegaokar 1967). Nine published rings were worked out
-before what was seen in them was opened. In large thin rings near the warmth where the wire stops superconducting, the
-band wears to a point while its ends stand well apart: in one, a ring that could hold its count three turns to either
-side of the flux keeps only the count the flux names (Bert and others 2011; so too Bluhm and others 2006 and Polshyn
-and others 2018). In small rings it closes another way. Failure is dear there, the wait takes little off, and the band
-is gone when its ends come within one count of each other (Petković and others 2016). So a band whose ends stand less
-than one count apart is a point at any wait, which R1812 does not say. Of four predictions one was killed, that the
-warmth where the band closes would come within 1.5 times for two thirds of the rings (four of seven); one held, how
-wide it stands when cold; and two could not be told, one of them that a longer wait narrows the band. The physics is
-known and its authors fit these rings with it, so this shows how far the reading reaches and is no evidence for the
-stage. No new number (R1698).
+Tried on a count in the world (`plans/scr-plan.md`, `runs/scr/`), both ways to a point are seen. A superconducting
+ring holds a whole number of turns of phase and loses one only where a stretch of its wire fails all at once, so what
+must fail together is told by the wire and its warmth (Langer and Ambegaokar 1967). Nine published rings were worked
+out before what was seen in them was opened. In large thin rings near the warmth where the wire stops superconducting,
+the band wears to a point while its ends stand well apart: in one, a ring that could hold its count three turns to
+either side of the flux keeps only the count the flux names (Bert and others 2011; so too Bluhm and others 2006 and
+Polshyn and others 2018). In small rings it closes another way. Failure is dear there, the wait takes little off, and
+the band is gone when its ends come within one count of each other (Petković and others 2016). Of four predictions one
+was killed, that the warmth where the band closes would come within 1.5 times for two thirds of the rings (four of
+seven); one held, how wide it stands when cold; and two could not be told, one of them that a longer wait narrows the
+band. The physics is known and its authors fit these rings with it, so this shows how far the reading reaches and is
+no evidence for the stage. No new number (R1698).
 
 *Two distortions.* A toolbar over an array of N does what the read does, very differently (`two-toolbars.html`). There K
 is the bar's width over a button's, each item stands at its own turn, exact, and what lies past the bar's ends is not
