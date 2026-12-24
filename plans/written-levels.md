@@ -329,6 +329,45 @@ is Tom's to rule; until then the paper stands as ruled.
 
 **Added** (24 Dec 2026, Tom: "Add and record"): the sentence is in §4, recorded under R1708, with C4.27.
 
+## The chain brought up to date a seventh time (24 Dec 2026, after NTS runs 1 and 2)
+
+*Tom: "update the chain". What moved since the sixth update, from the nexus between two streams (`plans/nts-plan.md`,
+runs 1 and 2): RTM's moved-pivot cycle on the share of two amounts, against the same cycle on one amount read against a
+fixed unit, on the series' own model and on the vapour pressures at Jena. Held, not ruled; no paper text changed.*
+
+| # | Step | What moved |
+| --- | --- | --- |
+| 6 | Each read is throttled to the least K that keeps the level above holding. | A cycle reading a relation, the share of two amounts, finds its depth as a cycle on one direction does: from its own count, at the first-passage law for the step its share moves, taken act by act (NTS N1, within 0.16 bits on the model; M1, within its band on the measured pair). Nothing in the cycle changed to read a relation rather than a direction. |
+
+**The moving parts, now.**
+- **What two streams share leaves their relation, and the cycle's depth follows.** On the model, with a part shared ten
+  times their own, the relation was held 1.0 to 1.7 bits deeper than either amount against a fixed unit, as the laws
+  give (N3); with nothing shared, about a quarter of a bit shallower, since the relation carries both own parts.
+- **A relation is steadier than a part only by what that part shares with the other.** At Jena the humidity,
+  VPact/VPmax, was held deeper than VPmax, which the temperature moves and VPact partly follows (by 0.06 to 0.08 bits,
+  M2), and shallower than VPact, whose water moves slowly by itself (by 0.29 to 0.32, M3). The order was the laws',
+  measured from the streams' own first passages before any cycle ran.
+- **The measured relation sits below its law.** The humidity's depth fell 0.14 to 0.29 bits below its law, more as the
+  act lengthened, while the two pressures sat on theirs, within 0.07. A reading, not tested: the humidity moves in
+  spells, as the wind did (MBM run 2).
+- **Still open.** How a cycle meets a nexus crossed: on the model the share never crossed a = b; at Jena it touched
+  saturation and did not cross, and there the kept slot held the nexus in 99% to 100% of acts. Why the measured relation
+  sits below its law. Whether any measured stream holds a byte.
+- **Thresholds worked first.** Every NTS threshold came from the law and the streams alone: on the model from the step
+  in the share, sech(X)/π of the step in its logarithm, taken act by act; at Jena from first passages measured before
+  any cycle. All eight held. The gap worked from the start, 1.68 bits, would have been wrong at σ_i = 10⁻⁴, where the
+  shared walk carried a far over the run; the act-by-act law caught it.
+
+**What the ruled text would need, if this were ruled** (offered, held; not ruled). R1809 and R1810 are untouched. *Reads
+and Writes* §1 "A new nexus" ends: "how the two stand to each other is a third fact, in neither. The pieces are
+classical (`runs/read-alone/two.py`; essay 62)." After it could come: "A cycle reading that third fact, the share of the
+two, holds it at the depth the share's own movement gives, as on one stream, and so holds it deeper than either stream
+read against a fixed unit as far as the two move together: on the series' model, with a part shared ten times their own,
+by 1.0 to 1.7 bits; at Jena, the relative humidity deeper than the saturation pressure by less than a tenth of a bit,
+and shallower than the actual vapour pressure, which moves less by itself than the temperature the share carries
+(`runs/nts/nts.py`, `nts2.py`)." It would be recorded under R1754. That is Tom's to rule; until then the paper stands as
+ruled.
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous
