@@ -176,8 +176,8 @@ What the series adds is a reading and a derivation. The reading is the assembly:
 b, from which one structure follows for every pair, with things kept apart as the writes it leaves. The derivation is
 the first page's: it begins from the single vantage and from no whole, by relations composed, where classical takes the
 Cauchy as the law of a record (§2; R1699), and the Cauchy is the weight that composition leaves unchanged (R1686). Its
-premises are named there and argued in §2 and §3. That neither a nor b is preferred is partly true by definition
-(R1761).
+premises are named there and argued in §2 and §3. That neither a nor b is preferred comes out of them, and is partly
+true by definition (R1761, R1830).
 
 Neither the assembly nor the derivation was found stated, on a thin search, so both are new as such, on that search.
 Something is called new with its kind and its search named: a framing, an assembly, a derivation or a small result is
@@ -268,12 +268,12 @@ one end of the chord, and which end that is comes with the orientation (R1744, R
 **The relation space is what is read.** It is the set of all possible ways relation a and relation b stand relative to
 each other (R1684). A thing is a write (§4); a write leaves which place was kept, at K = 2 a bit, which of two ends; and
 two ends named are a relation space, every way they stand (R1645, R1679). The next read is taken from the place kept
-(§5; R1831). What the series is
-about is this, in its plainest form: what a read holds is a relation space. It is not a separate premise: the single
-vantage, forced, has a relation space (§5; R1719). The classical echoes are Leibniz's space as relations, Kant's space
-given before experience and Rovelli's relational quantum mechanics (R1672). What the series adds is that one specific
-structure follows from two members, with what is put in named (that they recombine linearly, that neither is preferred,
-and that a read has a finite capacity; §2, §3, §5; R1716, R1719, R1761), and is the same for every pair.
+(§5; R1831). What the series is about is this, in its plainest form: what a read holds is a relation space. It is not a
+separate premise: the single vantage, forced, has a relation space (§5; R1719). The classical echoes are Leibniz's space
+as relations, Kant's space given before experience and Rovelli's relational quantum mechanics (R1672). What the series
+adds is that one specific structure follows from two members, with what is put in named, that a third is possible and
+that every read has K places of its own, from which it comes that the two recombine linearly and that neither is
+preferred (§2, §3, §5; R1716, R1719, R1761, R1830). It is the same for every pair.
 
 **One relation space, and prior to geometry.** Relation spaces are rare: one has been identified (R1692), and a and b
 are that one (R1724). Whatever two things are anchored to each other, different, and composed by the turn are a and b,
@@ -383,11 +383,11 @@ search (R1806). It gives no number (R1698).
 **Its thumb is 1.** One of a counts as one of b, because nothing in the relation could say otherwise (R1761, R1817). a
 and b have no size, so there is no unit in which one of a could count as two of b. And neither is preferred (§5, "The
 pair"): name a as b and b as a and the relation space is the same, while a thumb of t has become 1/t, and the one thumb
-that is its own inverse is 1. This rests on neither being preferred, which is partly true by definition, and not on
-facings, which belong to kept reads: a read's unit could not come from there. Amounts are what move the thumb: put loads
-on a and b and it goes to where they are level (§5a). So the thumb at 1 is the stage's, and what moves it is laid on a
-and b, which is the paint; the scale a classical Cauchy has to have fitted is the paint's. What is fixed is a ratio. As
-a length the thumb stays free, and no direction sees it.
+that is its own inverse is 1. This rests on neither being preferred, which is partly true by definition and comes out
+where every read has its K places (R1830), and not on facings, which belong to kept reads: a read's unit could not come
+from there. Amounts are what move the thumb: put loads on a and b and it goes to where they are level (§5a). So the
+thumb at 1 is the stage's, and what moves it is laid on a and b, which is the paint; the scale a classical Cauchy has to
+have fitted is the paint's. What is fixed is a ratio. As a length the thumb stays free, and no direction sees it.
 
 *Closing agrees* (R1760). A quarter turn that takes a to t b, and b to −a/t, comes back to the start in four whatever t
 is, so a pair's closing does not say what its thumb is. Three pairs' closing does say something. Give a and b, b and c,
@@ -916,12 +916,15 @@ turn-invariance of the even weight on directions (`plans/mem-plan.md`).
 This is the half of R1732 that is not true by definition, and the one place the count reaches into a pair is where a
 whole, the dual vantage's, has been put in (essay 60).
 
-**What is put in, what is not known, and what is ours.** Two things are put in, premises and not choices: that no
-place is preferred, no member among them, and that a third is possible, each place on a read having one other across
-from it (R1819, R1828). Said of a pair alone the second is that a and b recombine by the turn (R1741, R1742). One
-thing is not known: why a shape held whole has the members it has. A read's orientation is not a second (§5; R1770,
-R1771). Why a shape has its members is no question a read can put (R1764), and its reason is not in the paint, which
-is the same under every count, nor in the total, which follows from the count.
+**What is put in, what is not known, and what is ours.** Two things are put in, premises and not choices: that a third
+is possible, and that every read has K places of its own that hold it whole, K steps ending at what lies across and K
+more coming home (R1819, R1830). That each place on a read has one other across from it, and that no place is preferred,
+no member among them, come out, with a, b and c named so that each lies across from the others. Said of a pair alone,
+the second is that the K steps change nothing but the names, and the first then comes to the same as mixture, that a
+read is every mixture of a and b; together they say that a and b recombine by the turn (R1741, R1742, R1819). One thing
+is not known: why a shape held whole has the members it has. A read's orientation is not a second (§5; R1770, R1771).
+Why a shape has its members is no question a read can put (R1764), and its reason is not in the paint, which is the same
+under every count, nor in the total, which follows from the count.
 
 a, b and c are three members standing relative to each other, the triangle's π/2 that configuration's total. Counted as
 facings, π/2 each and laid side by side, they are another configuration (R1733), and which count is meant is for the key
@@ -1003,14 +1006,16 @@ different or not at all, and nothing between. That gives the quarter turn betwee
 is the same every way and not the reach, which leaves 2 out as well (§2, "One premise in place of two"). Exact
 (`runs/between-laws/check.py`, `plans/between-laws.md`); not searched for.
 
-The capacity does the rest. K places with no last one close into a ring, the last slot turned into the first. The
-edges, the nexus with its exchange, the far end reached in K steps, the bit and the want of a mean all follow, and
-none of them asks what falls in a slot. The paint falls in the K slots, evenly or not, and is not changed by being
-read. So a read can be understood completely with no idea of the paint. What is put in is the linear rule or what it
-comes out of (R1819), that the capacity is finite and that neither a nor b is preferred; the size of K is left free,
-and the thumb only as a length. The price is the same fact turned round: no paint could show it (R1695). Checked in
-symbols and in fractions; the pieces are classical, and that the peak picks the turn was not searched for
-(`plans/read-alone.md`).
+The capacity does the rest. K places with no last one close into a ring, the last slot turned into the first. The edges,
+the nexus with its exchange, the far end reached in K steps, the bit and the want of a mean all follow, and none of them
+asks what falls in a slot. The paint falls in the K slots, evenly or not, and is not changed by being read. So a read
+can be understood completely with no idea of the paint. What is put in here, where one pair is read, is the linear rule
+or what it comes out of (R1819), that the capacity is finite, and either that going on past the last place changes
+nothing but the names, or a peak with neither a nor b preferred ("A renaming in place of the peak", above). For the
+whole relation space it is a third possible and the K places of every read, and that neither is preferred comes out
+(R1830). The size of K is left free, and the thumb only as a length. The price is the same fact turned round: no paint
+could show it (R1695). Checked in symbols and in fractions; the pieces are classical, and that the peak picks the turn
+was not searched for (`plans/read-alone.md`).
 
 **Nothing picks a point.** A thing faces, and the single vantage inherently forces a selected point (R1701, R1703):
 one vantage holds one hemisphere, no size and a finite capacity, and the forcing is the vantage's, never a thing's.
@@ -1929,9 +1934,9 @@ need of a map for K equal shares. The ring is joined through the horizon, so nei
 a and b recombine linearly only the turn does that and is densest at its centre (adding fixes one end, scaling two, and
 moving a share from one bucket to the other fixes neither but has no peak; §3), so the map the ring lies evenly on is
 the Cauchy. The capacity to read and the single vantage are then all that the read's structure needs, with two premises
-put in, named below (R1719). Geometry held whole, with sizes, the circle and π, takes one thing more, the declaration B
-= A (§6). That is the thumb once more, carried from read to read, and what is declared of it is that its 1 is a length
-(R1631, R1766).
+put in, named below (R1719, R1830). Geometry held whole, with sizes, the circle and π, takes one thing more, the
+declaration B = A (§6). That is the thumb once more, carried from read to read, and what is declared of it is that its 1
+is a length (R1631, R1766).
 
 **From the single vantage.** The ring, the remainder held, the ties and the map can be set in one chain, each step
 marked for what it stands on.
@@ -1948,10 +1953,11 @@ marked for what it stands on.
 
 So the Cauchy and the arithmetic of whole numbers both come out of one premise about a vantage (R1716), in the reverse
 of the classical order: the ring first, from the capacity, and the whole numbers after, as the record of times round.
-The chain puts in what the vantage does not give: that neither a nor b is preferred, which puts the thumb at 1 (§2;
-R1761, R1763); that a and b recombine linearly (R1686), which comes out for three members, and for a pair that is the
-same with or without a third (§2; R1741, R1742); and, for the arithmetic, a row of discrete things, same or different,
-and a mark. The relation space is not among them, since the vantage has it (R1719).
+The chain puts in what the vantage does not give: that a third is possible, and that the K places of every read are
+alike, one move taking each to its next, K steps ending at what lies across and K more coming home (§2; R1819, R1830).
+From these come that neither a nor b is preferred, which puts the thumb at 1 (§2; R1761, R1763), and that a and b
+recombine linearly (R1686, R1741, R1742). The arithmetic takes besides a row of discrete things, same or different, and
+a mark. The relation space is not put in, since the vantage has it (R1719).
 
 Every piece is classical. The two derived together from one premise were searched for and not found, on a thin search
 (some thirty web searches, two papers read, no book). The nearest are the Cauchy as a Brownian particle's first exit
@@ -2792,14 +2798,15 @@ direction and the turn does not keep it; so the hypotenuse is the one consistent
 survive as the readings. Dividing x² + y² + z² = r² by x² gives 1 + s² + s₂² = (r/x)², done to the readings, never to
 the thumb. "Radius" is the dual vantage's word for the hypotenuse (R1110).
 
-**The turn, and the premise it carries.** For the read the relation space is the density map, given at every reading
-at once (R1540, R1541, R1546); the **turn** is how the dual vantage draws it. The turn keeps the hypotenuse, so a² +
-b² = 1 in every direction. That is not free: a drawing that is one motion repeated, continuous, and returns after a
-whole turn keeps exactly one inner product, and in it the legs are square (OFS Proposition 3(g); R263, R547). So the
-premise is a rigid motion that returns. It is §2's premise drawn: there, with no length kept, it is that a and b
-recombine linearly (R1686), or the conditions from which that comes out (R1741, R1742). The rigid motion is the first
-of those, that any place can be home and any across, said of directions, and drawing it as one length turned declares
-that the 1 is a length, B = A (R1766). The premise is moved here as it is there, and not removed.
+**The turn, and the premise it carries.** For the read the relation space is the density map, given at every reading at
+once (R1540, R1541, R1546); the **turn** is how the dual vantage draws it. The turn keeps the hypotenuse, so a² + b² = 1
+in every direction. That is not free: a drawing that is one motion repeated, continuous, and returns after a whole turn
+keeps exactly one inner product, and in it the legs are square (OFS Proposition 3(g); R263, R547). So the premise is a
+rigid motion that returns. It is §2's premise drawn: there, with no length kept, it is that a and b recombine linearly
+(R1686), or the conditions from which that comes out (R1741, R1742). The rigid motion is the first of those, that any
+place can be home and any across, which the K places of every read give (R1830), said of directions, and drawing it as
+one length turned declares that the 1 is a length, B = A (R1766). The premise is moved here as it is there, and not
+removed.
 
 Other measures taken as the length kept (the sum, a + b = 1, a pick on a straight edge; the largest component, on a
 square) give other densities; only the round one gives the Cauchy (§2's four fills, FRM). Every rational direction
@@ -4717,8 +4724,8 @@ Then comes a chain from one premise, the single vantage (§5; R1716, R1719). Its
 the join, from inside, with no total and no N (R1704, R1711). The ring rolled along a row gives the arithmetic of whole
 numbers (§6a), and K equal shares of it, repeated, give the Cauchy. The order is the reverse of the classical one, which
 takes the circle as given or builds it from the whole numbers already had (R1717). The chain is not from nothing, and §5
-names what it puts in (R1741, R1742). Every piece is classical; as an assembly and a derivation it is new, on a thin
-search (R1806).
+names what it puts in, a third possible and K places on every read (R1819, R1830). Every piece is classical; as an
+assembly and a derivation it is new, on a thin search (R1806).
 
 The read has a mechanism besides (§5a; R1756): any a and b that something acts on alike, tied so that a + b = 1, a
 thumb driven by which way they tip to where they are level, and the ring of K counted in it, with no size known. The
@@ -4762,9 +4769,9 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
   so is physics' question, and is not worked.
 - *Why a shape held whole has the members it has.* No read can put the question (§2; R1732, R1764).
 - *Why a pair is the same pair with or without a third* (§2; R1742). For a pair by itself linear recombination, and so
-  the Cauchy, follows from it or is put in. With three, it comes out of two conditions, and why a read should be every
-  mixture of its home and what lies across is open too (R1741). That argument needs a third to be possible, though no
-  read holds one (R1817), since a pair alone does not force the rule (§2).
+  the Cauchy, follows from it or is put in. Where a third is possible and every read has its K places, it comes out
+  (R1819, R1829, R1830), and why every read should have them is open too. That argument needs a third to be possible,
+  though no read holds one (R1817), since a pair alone does not force the rule (§2).
 - *Whether the join is what connects.* Two conjectures: that it connects reads and writes, and that it connects the
   discrete and the continuous (§5; R1704, R1714). The first holds for slots, counts and contacts and not for a size
   left uncounted or a part kept (R1746, R1748, R1750); half of the second is shown.

@@ -62,8 +62,8 @@ Before taking a number, check it is free: `grep -c '\*\*R1234\*\*' papers/serial
 
 The paper's first page, "The model on one page", has it as four things, two of them the read's: a third possible, and
 K places on every read (R1819, R1830), a, b and c being named so that each lies across from the others; the write's is
-that something keeps one place of the K and the next read is taken from it (R1831). Where each of
-the eight below went is in `plans/one-page-model.md`, and how mixture and the change of names came out in
+that something keeps one place of the K and the next read is taken from it (R1831). Where each of the eight premises
+listed before that page went is in `plans/one-page-model.md`, and how mixture and the change of names came out in
 `plans/possible-third.md`. Under it is a table of what is left when each is dropped, with what is open. A change to a
 premise changes that page too.
 
@@ -71,17 +71,27 @@ Named wherever a chain is stated; never "from nothing" (R1716).
 
 | Premise | Ruling | Where |
 | --- | --- | --- |
-| A finite capacity, K places, no size and no N; K a whole number of 2 or more; on every read, of its own, one move taking each place to its next, K steps ending at what lies across and K more coming home (R1830) | R1702, R1703, R1796, R1803, R1830 | §2, §3, §4 |
-| The linear rule: comes out for three members from two conditions; for a pair rests on the pair being the same with or without a third, so it needs a third to be possible though no read holds one. Comes out, with the change of names, where no place is preferred and what lies across is itself a relation space, which need only be put in as one place across from each on each read, changing without a jump (R1828); said of a pair alone the two come to the same premise | R1741, R1742, R1817, R1819, R1828 | §2 |
-| (A result since R1830, with one place across, where every read has its K places and a, b and c are each across from the others.) No member is preferred, a, b or c (R1824); that no place is, as home or across (R1819), then comes out, each read between members having K places alike by a move that takes reads to reads, any two places having one read between them, reads joining and crossing without a jump, and any two reads crossing in one place (itself a result, R1828), from which nearness comes out too (R1826), and that crossing names the ratios, by Salzmann's theorem, the moves carrying what lies across along (R1829); with three members the side of home each stands on counts, which the K places alike give and is not put in (R1827); neither a nor b has a size, which sets the thumb at 1, partly true by definition; it does not rest on facings | R1739, R1761, R1817, R1819, R1824, R1826, R1827, R1829 | §2 |
-| The weight, the even turn's; follows from no place preferred and a third possible, or for a pair from the linear rule, the join and a peak or a change of names, and is still a premise as far as data go | R1686, R1695, R1751, R1819 | §2, §3 |
+| A third is possible: there is relation a and relation b and every way they stand, any two places have one read between them, and reads join and cross without a jump. No read holds a third (R1817). Said of a pair alone it comes to the same as mixture, once the K places are put in | R1819, R1826, R1829, R1830 | §2 |
+| A finite capacity, K places, no size and no N; K a whole number of 2 or more; on every read, of its own, one move of the whole, taking reads to reads, takes each place to its next, K steps ending at what lies across and K more coming home. a, b and c are named so that each lies across from the others. Said of a pair alone, a change of names | R1702, R1703, R1796, R1803, R1826, R1829, R1830 | §2, §3, §4 |
+| The weight, the even turn's; follows from a third possible and K places on every read, or for a pair from the linear rule, the join and a peak or a change of names, and is still a premise as far as data go | R1686, R1695, R1751, R1819, R1830 | §2, §3 |
 | Something in the world keeps one place of the K, and the next read is taken from it: by a move, home at the kept place's middle; or by the handover, a stretch and one thing more put in where it is used | R1746, R1831 | §4, §5 |
 | A record keeps its order; the laws are the same at all times and places | R1786, R1788 | §6, Part II §11 |
 | For the dual vantage, that the 1 is a length (B = A) | R1766 | §6 |
 | For J in an aggregate, that parts are composed as lumped values with independent errors | R1804 | §4 |
 | For the arithmetic, a row of discrete things, same or different, and a mark | R1716 | §5 |
 
-What is no longer put in: that what is read is a relation space (the single vantage has one, R1719).
+What is not put in, and comes out:
+
+- That what is read is a relation space: the single vantage has one (R1719).
+- That each place on a read has one place across from it, changing without a jump, that what lies across is itself a
+  relation space, and that any two reads cross in one place (R1828, R1830).
+- That no member is preferred, a, b or c, and no place, as home or across (R1824, R1830). With neither a nor b having a
+  size, one of a counts as one of b, the thumb at 1 (R1761), partly true by definition and not resting on facings
+  (R1817).
+- Nearness (R1826), and the side of home each member stands on, with three (R1827).
+- That crossing names the ratios, by Salzmann's theorem, and with it the linear rule (R1819, R1829). Two earlier ways to
+  that rule stand by themselves: for three members, from two conditions (R1741); for a pair, from its being the same
+  pair with or without a third (R1742).
 
 ## Limits recorded
 
