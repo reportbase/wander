@@ -2823,6 +2823,22 @@ So the first of a tick's two declarations holds of a part that comes back, and n
 not of a cycle's acts as such. The pieces are classical (the orders are the balanced words, Morse and Hedlund 1940);
 the reading was not searched for. **Checked** (`runs/even-acts/check.py`).
 
+**The spacing given back, on a synthetic stream** (UTS, `plans/uts-plan.md`). Take acts spaced unevenly in a way we
+choose, so that the true times are known, and look for the spacing in the record. This shows what follows from the
+premises and nothing of whether the world does so. The record alone gives none of it: four different spacings leave
+one record. Put a second thing in the record, turning steadily and read in K even slots, and with its rounds counted
+the spacing comes back to a slot: each act's time to 1/(K√12) of the second thing's round, the last of 20,000 as well
+as the first. With the rounds not counted, a gap of a round or more is lost. A law put in gives it back slowly: from a
+thing that wanders, the time 100 even acts took is told to about 14%, and one gap hardly at all.
+
+The dual vantage's clock is itself a second thing, declared even and given a pace. At the same fineness neither route
+was the better: the clock's errors on single gaps ran from 0.96 to 1.17 of the second thing's, by where the gaps
+happened to fall among the slots. (That they would agree within 3% was predicted, and failed where the gaps come in
+only one or two sizes.) What the clock adds is an amount, and with its pace wrong by one part in 1,000 that amount was
+wrong by the same, where the shares of the whole time were not. If the second thing slows to half, even acts are told
+as quickening, with no sign of it in the record. A third thing shows that the two disagree, and not which of them is
+uneven. The pieces are classical (an even lumping's error; the random walk). **Checked** (`runs/uts/uts.py`).
+
 **The Tangent Bridge: proved from no standpoint, run from one.** Draw's *Tangent Bridge* proves, in the angle chart,
 the Dirichlet kernel K_N(φ) = sin(Nφ/2)/(N·tan(φ/2)) exact at its places, its error within the Lebesgue constant, ≈
 (2/π)·ln N times the change over one spacing, convergent when the modulus of continuity beats the log. In the slope

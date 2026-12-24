@@ -678,3 +678,9 @@ facings needs K growing as √n, n·J level. A clause in §2 "One relation"; cla
 thing is written in levels": a cycle tells whether its write held by reading again one bit finer, finds the K its writes
 need from that count, and, nested, K flows up as a bound and the criterion down, only the whole's chosen. Whether things
 are written in levels is held, not ruled. Claim C4.16; Levitt 1971 and Robbins and Monro 1951 added, not opened.*
+
+*24 December 2026: UTS, the acts' spacing on a synthetic stream (Tom: "we can create synthetic data as needed."; "yes,
+run the synthetic stream"). §11 gains "The spacing given back, on a synthetic stream", after "What makes acts even":
+none of it from the record alone, to a slot beside a second steady thing, slowly by a law put in; one of six
+predictions killed, that a clock's errors would match the second thing's within 3%. Claim C11.14. What makes acts even
+stays theory, not ruled (Tom: "no need.").*

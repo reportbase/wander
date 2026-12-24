@@ -330,6 +330,7 @@ C16 by section, then CL for the Closing.
 | C11.11 | 1 + (s ⊕ t)² = (1 + s²)(1 + t²)/(1 − st)², and with κ the same for boosts and Galilean motion; only the turn has a total. | classical | PYT; PYK | | | §11 "Pythagoras, from no standpoint and from one" |
 | C11.12 | Four identities are each the dual vantage's completion of a rational fact about s ↔ 1/s. | reading | | | R1633, R1639 | §11 "Four identities, one exchange" |
 | C11.13 | Completions sort by the degree under the root; eleven runs found no closed form past degree two. | exact | RLY; WOS; STT; CHS | | R1105, R1114 | §11 "What the one pole carried, and the rest of the count" |
+| C11.14 | On a synthetic stream the record alone gives none of the acts' spacing; a second steady thing in K slots, its rounds counted, gives each act's time to 1/(K√12) of its round; a clock is a second thing declared even, no finer for it, with a pace that can be wrong. | exact | `runs/uts/uts.py`; `plans/uts-plan.md` | none | R1788 | §11 "The spacing given back, on a synthetic stream" |
 
 ### §12. Directions in data
 

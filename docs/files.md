@@ -1,3 +1,9 @@
+*`plans/uts-plan.md` and `runs/uts/` (24 Dec 2026, Tom: "we can create synthetic data as needed."; "yes, run the
+synthetic stream"; not a ruling).* UTS run 1: how much of the acts' spacing a record gives back, on synthetic streams
+spaced four ways (even, jittered, quickening, bursts; 20,000 acts, five seeds, K 2 to 256), the true times known.
+Predictions committed first (cafba6a); five of six held, U4 killed (a clock's errors within 3% of a second thing's).
+Script `uts.py` (numpy only, 27 s), output `uts.txt`, reproduced by diff. *Reads and Writes* §11 and claim C11.14.
+
 *`plans/cfk-plan.md` and `runs/cfk/` (24 Dec 2026, Tom: "back to the cycle"; "plan the cycle finding its own K"; of the
 criterion handed down a nest, "yes"; held with R1809, not ruled).* CFK run 1: a cycle writing composed wholes counts its
 own misses by reading the whole again one bit finer about the kept middle, and moves its K by a staircase (a step finer
