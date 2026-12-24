@@ -129,6 +129,9 @@ Held, not ruled:
    (`plans/baf-plan.md`).
 4a. The words used two ways in Part I are all ruled (R1820 to R1823, R1825). Parts II and III still say share for the
    ratio and length for the norm.
+4b. Offered, not ruled: that the moves between a read's K places be said to take reads to reads, in place of keeping
+   nearness, which then comes out (§2 "What a move has to keep", C2.22; `plans/nearness.md`, which has the wording).
+   If it is ruled, the first page's first and third things change.
 
 ## Open questions
 

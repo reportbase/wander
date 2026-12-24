@@ -626,6 +626,16 @@ move, one that keeps mixture or keeps how near two places are, as R1819 does too
 all three reads keep neither (computed, not proved). The pieces are classical (the finite families of turns in space);
 this use of them was not searched for (`runs/preferred-place/check.py`).
 
+*What a move has to keep.* Nearness need not be put in, if a move is said to take reads to reads, any two places
+having one read between them and any two reads crossing in one place. The steps are then turns of a and b, of b and c,
+and of c and a. They could still count one of each member as t of the next, but naming a as b, with nothing changed,
+forces t = 1 (exact). So they keep a² + b² + c², and nearness with it. That is where crossing reads names the ratios;
+that a continuous plane of reads with these steps must be such a plane is a sketch from classical theorems (Salzmann
+1975) and not a proof. Keeping the weight alone is not enough. There are steps, computed at K = 2, that keep the even
+weight everywhere and give each read between members its places, with a, b and c alike, and near places fly apart
+under them. So "alike in weight" is not "alike". A wording is offered and not ruled (`plans/nearness.md`,
+`runs/nearness/check.py`).
+
 **One function, two uses.** The classical Cauchy is the baseline: every fact and number here agrees with it, and a
 statement that did not would be a fault (R1699). Classical statistics takes the Cauchy as a write, the law of a record:
 where draws land, each an amount in a unit, counted against a declared total with π in it, the centre and the scale
