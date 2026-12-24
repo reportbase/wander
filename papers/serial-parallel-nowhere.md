@@ -13503,6 +13503,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **RTM run 2, the two routes on the Jena wind: three held, one killed** (24 Dec 2026; Tom, of trying the moved pivot on
+  the wind: "yes"; `plans/rtm-plan.md`, `runs/rtm/rtm2.py`, `run2.txt`; predictions committed first, 43a9454): the moved
+  pivot deeper than the moved paint at every cadence (Q1, by 0.04 to 0.08 bits), fewer misses in bursts (Q2, 0.44 to
+  0.54 against 0.56 to 0.63), not held within the spell limits at 80 minutes (Q3 killed, 1.562 against 1.495), both
+  counts exact (Q4, held after a script error in the truth test at the slot's lower edge was fixed); the gain a tenth of
+  a bit on the wind against a third on the model; held, not ruled.
 - **RTM run 1, the two routes on a moving stream: all four held** (24 Dec 2026; Tom: "plan the two routes";
   `plans/rtm-plan.md`, `runs/rtm/rtm.py`, `run1.txt`; predictions committed first, 60cc5d8): MBY's cycle by the moved
   paint (fixed slots, an address) and by the moved pivot (slots about a pivot moved to the kept half's middle, a record
