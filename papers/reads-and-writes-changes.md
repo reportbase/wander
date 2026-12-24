@@ -758,3 +758,7 @@ and J and the count of facings now stand together, before where a thing's K come
 routes said the same thing twice and are trimmed, "no new number" is said once for the second half, and the turning
 cylinders are told once. Put right: that a superconducting ring's count is times round and not a K (claim C4.22 with
 it), and that handed and found differ in what K is. No ruling changed.*
+
+*24 December 2026: ROF (Tom: "yes, try it on the ring of fluid"). §4, "Point and band are one thing", gains a passage
+on the waves in a turning ring of fluid, a K: a quiet ring's band does not wear with the wait. Claim C4.23; no ruling
+changed.*

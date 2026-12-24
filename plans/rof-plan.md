@@ -70,3 +70,58 @@ was run:
 | P5 | Heated rings by (b + a)/(b − a): B 8.6, then A, C, E and L 2.2, then M 1.9. All rings: J 14.9, B 8.6, I 3.5 and 2.8, G 3.0 | the heated ones first; rings of other kinds are counted apart, since other things differ too |
 
 K's ring has no walls, so it has no shape number. D is a computation of C's ring and is told beside C.
+
+## Scored, 24 December 2026
+
+`runs/rof/answers.md`, `score.py`, `score.txt`. The predictions were committed first (d79286f), then the rings and
+which case tries what (f64dfb6).
+
+| | Outcome | |
+| --- | --- | --- |
+| P1 | Held, thinly | C's patterns stayed 6 to 12 h (Vincze and others 2014); the shallow ring's one regular run kept 5 waves over 7 h by its text (Rodda and others 2021), though its table lists 5 and 4. Both in one tank |
+| P2 | Not told | no paper opened sweeps one ring at two rates; the one that did (N) could not be had |
+| P3 | Not told | two pairs, one each way: with small waves of its own the count went at 2.7 rad/s and not 3.4 (G, one pair, the liquids aged between); stirred by hand, the same count came back in about 10 minutes (C). In the model with noise it holds (below) |
+| P4 | Not told | no paper gives the spread of the waits |
+| P5 | Not told for heated rings; held over all kinds | the heated rings give two pairs, both as said, and three were asked. Over all kinds six pairs as said, three ties, one the other way |
+
+None killed, and that says little: three of the five could not be told, and what held I expected.
+
+### What was seen
+
+- **The wait does nothing in a quiet ring.** This is the one clear difference from the superconducting rings, and the
+law gives it before the look: there a count is lost at a cost heat can pay, and here not by a factor of ten billion or
+more in the heated rings. The band stands open for hours, two counts wide in the wide ring and five in the narrow one.
+
+- **Stirring by hand did not move it either.** Only the top centimetre of thirteen was stirred. In R1812's terms not
+enough failed together, but no one measured how much would be enough.
+
+- **In the model with noise put in** (H, no laboratory), a count near its band's end went at a noise of 1.1 and never
+without noise, and did not come back. Well inside, noise of 2.0 moved nothing. So shaking tells near the ends first,
+as R1812 has it.
+
+- **Counts do go back and forth by themselves in quiet tanks**, and the plan did not see this coming. In E two counts,
+2 and 3, take turns about every ten revolutions. In A 3 breaks down into 2 and 3 and comes back. In the shallow ring's
+irregular runs 3 and 4 come and go for hours. Nothing outside shakes them: the flow is unsteady of itself. P1 was
+written for steady flows, and E's and A's holds were ruled out beforehand as too short, so it is not killed by them. A
+reader who counts E's two waves as steady would say it is.
+
+- **F's spans are more even than chance would have them.** Three whole spans of 1,070 to 1,380 rotations; without
+memory so even a set comes about once in sixty. That leans against P4, but it is three spans in one published picture,
+and what goes back and forth there is a pattern over two ridges and not cleanly a count.
+
+### A reading, not scored
+
+Where the two counts take turns there is no band. A's authors say so of 2 and 3: no dependence on the past, and that
+the taking of turns "appears to preclude the possibility of hysteresis"; between 3 and 4, where the past does tell, no
+turns are taken. That fits a point that stands between two whole counts. K must be whole, so a ring whose point is at
+two and a half has nowhere to rest and goes from one to the other. R1812 says a point and does not say what happens
+when no whole count is at it. This was seen after the look, in one paper, and would need its own test.
+
+### What it does not show
+
+- The physics is known, and nothing here is evidence for the stage. No new number (R1698).
+
+- Every account comes through one agent's reading, which chose the papers. It was told of neither R1812 nor the law.
+Two of its quotations that bear on P1 were checked against the papers' text, and the rest by it.
+
+- Some counts and settings are read off figures.

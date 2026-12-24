@@ -19,6 +19,10 @@ their own K: five looked at, two do, one of them within a band. `count.py` (unde
 the finest K a sheet of magnets holds against heat and the count of a crystal's faces. *Reads and Writes* §4, claim
 C4.18.
 
+*`plans/rof-plan.md` and `runs/rof/` (24 Dec 2026, Tom: "yes, try it on the ring of fluid").* Point and band on a real
+K, the waves in a turning ring of fluid: `law.py` (what heat can pay), `rings.py` (each published ring worked first),
+`inputs.md`, `answers.md`, `score.py`. None of five killed, three not told.
+
 *`papers/reads-and-writes.md` §4 reread (24 Dec 2026, Tom: "yes, reread section 4").* J's passages brought together,
 repeats trimmed, and the superconducting rings' count put right: times round, not a K.
 

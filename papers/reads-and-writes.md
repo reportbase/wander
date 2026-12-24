@@ -1133,6 +1133,19 @@ of the rings (four of seven); one held, how wide it stands when cold; and two co
 longer wait narrows the band. The physics is known and its authors fit these rings with it, so this shows how far the
 reading reaches and is no evidence for the stage.
 
+Then on a count that is a K, the waves in the turning ring of fluid (`plans/rof-plan.md`, `runs/rof/`). There a wave
+costs some million million times the heat of a molecule, taking a thousandth of its motion as the cost, and the
+longest wait pays about 40, so the law has the wait do nothing, and the band stand open until its own ends or some
+larger shaking close it. In a quiet, steady ring it does: counts stayed for 6 to 12 hours, where two of them could be
+had at one setting by the past (Vincze and others 2014), and stirring the top of the water by hand did not move them.
+Of five predictions none was killed, but three could not be told in the laboratory, among them that a slower sweep
+leaves the band as it is, and that stronger shaking wears it. What the law did not foresee is that some quiet rings go
+back and forth between two counts by themselves, the flow being unsteady of itself (Vincze and others, arXiv
+1309.0321; Rodda and others 2021). In one ring that is where the past tells nothing, between 2 and 3 waves, and not
+where it does, between 3 and 4 (von Larcher and Egbers 2005). It may be a point that stands between two whole counts
+and so has none to rest at; that was thought of after the look and is not tested. Known physics again, and no evidence
+for the stage.
+
 *If a thing is written in levels* (R1809). If a thing is written in levels, each level's kept values composed into the
 next, three things follow for a cycle, and none needs a comparer outside it. First, a cycle tells whether its last
 write held by reading the thing again about the kept slot's middle, one bit finer than it wrote: the leftover lies in
@@ -4415,6 +4428,12 @@ order, the map from the records and the checklist of what must survive are in `p
   superconducting rings. *Nature Communications* 7, 13551. (Opened as arXiv 1601.02643.)
 - Polshyn, H., Naibert, T. R. and Budakian, R. (2018). Imaging phase slip dynamics in micron-size superconducting
   rings. *Physical Review B* 97, 184501. (Opened as arXiv 1703.08184.)
+- Rodda, C., Harlander, U. and Vincze, M. (2021). Extreme events in a polar warming scenario: a laboratory
+  perspective. arXiv:2108.11865.
+- Vincze, M., Borchert, S., Achatz, U. and others (2014). Benchmarking in a rotating annulus: a comparative
+  experimental and numerical study of baroclinic wave dynamics. *Meteorologische Zeitschrift*; arXiv:1403.2715.
+- Vincze, M., Harlander, U., von Larcher, Th. and Egbers, C. (2013). An experimental study of regime transitions in a
+  differentially heated baroclinic annulus with flat and sloping bottom topographies. arXiv:1309.0321.
 - Series, C. (1985). The modular surface and continued fractions. *Journal of the London Mathematical Society* (2) 31,
   69–80. (Volume and pages from memory; the paper not opened, its result as two later accounts give it.)
 - The pool engine audited (§1, "The engine, audited"): `plans/eng-plan.md`, `runs/eng/eng.mjs`, `runs/eng/eng2.mjs`.
