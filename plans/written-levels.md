@@ -173,6 +173,42 @@ of the whole's K, K₁ > 0.230 √(m₁m₂) K₃/J(K₃)." That is Tom's to rul
 
 **Added** (24 Dec 2026, Tom: "Add and record"): the sentence is in §4, recorded under R1809.
 
+## The chain brought up to date a third time (24 Dec 2026, after CFK runs 5 to 7)
+
+*Tom: "update the chain". What moved since the second update, from CFK runs 5, 6 and 7 (`plans/cfk-plan.md`): the whole
+finding its own K too, what picks the point when it does, and the J flowing down over three levels. Held, not ruled; no
+paper text changed.*
+
+| # | Step | What moved |
+| --- | --- | --- |
+| 7 | K flows up; the criterion flows down. | K flows up as a ceiling: with the whole finding its K by its own J, its K stays under what its parts, its jitter and its middles' finest allow (run 5). "The criterion flows down" is now two different things: a criterion moved by the whole's count (runs 2 to 4), or the whole's J itself taken as the criterion below (runs 6, 7). Only the second survives the whole finding its own K. |
+| 9 | Each level throttled to its own limit, the whole holds less often. | three closures sorted by the count rule (below): handed by the count, determined only with the whole's K put in; level by level, each its own J, determined and coarse (the cube root a level, run 5); each level the J of the level above, determined from either start, the whole's K the fifth root of the parts' over two levels and the eleventh over three, every K within 3% of the laws (runs 6, 7) |
+
+**The moving parts, now.**
+- **A count fixes one number** (the count rule). A nest is determined when it has as many counts as free numbers. Closed
+  as handed with the whole finding its own K it has two counts for three numbers; its two cycles, moved by one count,
+  keep log₂ q₂ + 0.4 log₂ K₃ act by act, so it rests where a line set by its start and the ratio of its steps meets the
+  ridge (five lines met within 4%; the same start with the step doubled at 14.9 not 16). Nothing of the thing's picks
+  that point (runs 5, 6).
+- **The closure with no number and no start in it: each level takes the J of the level above as its criterion.** The
+  whole takes its own; each level below the J of the one above. Determined at two and three levels, the laws compounding
+  (runs 6, 7). It is a premise, like the whole's own J, and being determined says nothing of whether a thing does it.
+- **Its price: coarseness and slowness.** Each added level shrinks the root: the whole's K goes as the cube root of the
+  parts' read directly, the fifth over two written levels, the eleventh over three (about 6 from parts at 2²⁴). The
+  lower levels' criteria become small and their cycles slow to climb from below (run 7 started them high, worked first).
+- **Which closure, if any, a thing uses: open.** Level by level is determined too, and coarser (the ninth root over two
+  levels). Nothing in the runs picks between the closures; all are on the series' own model.
+- **Thresholds and settling worked first** after run 3's L5, run 4's M3 and run 5's N1: run 7 was the first of the
+  series with every threshold and the settling time worked from the laws, and all four held.
+
+**What the ruled text would need, if this were ruled** (offered, held; not ruled). §4 "If a thing is written in levels"
+(C4.16) says each level below finds its criterion "from the count of the level above". That stands with the whole's K
+put in. If the whole finds its own K too, it would add: "One count cannot set both the whole's K and its middles'
+criterion: handed by the count, the nest rests where its start leaves it (`runs/cfk/cfk5.py`, `cfk6.py`). Taking at each
+level the J of the level above as its criterion determines the nest with no number chosen, the whole's K the fifth root
+of the parts' over two written levels and the eleventh over three (`runs/cfk/cfk6.py`, `cfk7.py`)." That is Tom's to
+rule; until then the paper stands as ruled.
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous
