@@ -136,6 +136,27 @@ the rule carries to a paint it was not found on, as it should, the lumping error
 paint once the slots are finer than its spread. Classical as a rule (word-length choice; half a bit more per doubling of
 terms, Widrow 1956). A browser that zooms into a list is not this: reads one inside another lose nothing (R1795).
 
+**Correlated parts** (Tom: "test correlated turns"; of the wording offered, "add it to the held notes"):
+
+> "The √m needs the writes' errors independent, not the parts: parts that differ from one to the next by about a slot or
+> more give independent errors however correlated they are, and a finer K makes them so. Parts alike to within a slot
+> write the same error each time, and then K must grow as m, not √m. Whether a thing's parts are alike to within a slot
+> is physics'."
+
+Snapped headings as in `snap-path.html` (the heading read at K = 8, a fifth missed, 4,000 paths a setting, seed 3), each
+turn correlated with the one before by ρ (Gaussian, the demo's spread), ρ = 1 the same turn all along, an arc. By the
+rule, the miss for m = 16, 64, 256: 0.205, 0.186, 0.198 at ρ = 0; 0.201, 0.202, 0.200 at 0.5; 0.192, 0.215, 0.200 at
+0.9; 0.203, 0.204, 0.195 at 0.99; 0.336, 0.215, 0.201 at 0.999; 0.700, 0.851, 0.932 for an arc. The K needed for a
+fifth: 38, 71, 142 at ρ = 0 (m^0.48); 40, 73, 147 at 0.5; 37, 78, 148 at 0.9; 38, 75, 145 at 0.99; 52, 78, 145 at 0.999
+(m^0.37); 158, 643, 2,520 for an arc (m^1.00). The next snaps' errors correlate −0.003 to +0.084 up to ρ = 0.999, +1.000
+for an arc; at ρ = 0.99 by the snap's K, +0.55 at 8, +0.24 at 16, +0.01 at 32, none from 64 on. So a snap's error
+depends on where the turn falls in its slot, and neighbours a slot or more apart fall at unrelated places; near-arcs
+fail on short paths and come back on long ones as the turns wander. Classical: quantization error is noise independent
+of the input only when the input moves by more than a step between samples (Widrow 1956); a constant input gives a
+coherent error, which engineering meets with dither or by carrying each error into the next step (noise shaping, error
+diffusion). This sharpens R1804's "independent errors", physics' question, to whether a thing's parts are alike to
+within a slot. Scratch run, not saved as a check.
+
 ## If ruled
 
 §4 beside "J in an aggregate" and "J and the count of facings"; the scratch run saved as a check in

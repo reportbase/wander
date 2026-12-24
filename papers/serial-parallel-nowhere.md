@@ -13298,6 +13298,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **Correlated parts, held with R1809** (24 Dec 2026; Tom: "test correlated turns"; "add it to the held notes"): added
+  to `plans/written-levels.md`, not ruled: the √m needs the writes' errors independent, not the parts; snapped headings
+  with turns correlated up to ρ = 0.99 keep the rule (a fifth missed, K as m^0.47 to 0.50), the errors' correlation
+  falling with a finer snap (+0.55 at 8 to none from 64 at ρ = 0.99); only parts alike to within a slot, an arc, write
+  the same error each time, and K then grows as m (158, 643, 2,520 for m = 16, 64, 256); classical (Widrow 1956; dither,
+  noise shaping); whether a thing's parts are alike to within a slot is physics'.
 - **Snapped headings, the held chain put to a task** (24 Dec 2026; Tom: "are we at the point we're we can put this
   mechanism to do real work"; "try it in a clean demo"): `snap-path.html`; for engineering the chain is a working rule,
   for physics not yet (R1698, R1802); a path of m turns snapped by the rule, 1.16√m times the heading's K, ends facing
