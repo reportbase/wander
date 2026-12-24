@@ -10636,6 +10636,21 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1832** (24 Dec 2026; Tom, of the wording offered: "yes, record the ruling and add it to §5"). **No move stretches
+  a place. But a turn that can be gone through again is, after K goes from a known start, the handover of that turn.
+  There no stretch is put in. What is put in is the start, that the goes are alike, which is declared, and the waits;
+  and with sharp reads the kept place tells which of K and sets nothing. For a place only held, the handover stays put
+  in. A kept place that sets the next home saves both reads and goes: at K = 2, n bits take about n reads of one go,
+  where homes set beforehand need at least 2ⁿ/4 goes.** Worked out from "yes, look into the stretch"
+  (`plans/stretch.md`, `runs/stretch/check.py`). t ⊕ … ⊕ t, K of them, is the K-fold step (exact); read after 1, K,
+  K², … goes the places kept are the turn's digits. HND is the case measured, its goes halved and its homes moved by
+  the digits, since a photon's one answer is not sharp. The stretch itself is done each cycle by built oscillators
+  (Kuznetsov 2005); unbuilt, only the Mixmaster step was found, twice round a ring with a stretch from 1 to 3, in
+  theory and unobserved. Reads with homes set beforehand tell at most 2K times all their goes in parts. A knocked
+  machine goes on leaving fair bits, of its knocks. A second Claude found the first draft wrong in its sort (still
+  against turning), its counts and its silence on the start; all put right. Open as before: what keeps a place and
+  what makes the next read start from it (R1713, R1831). Refines R1831. Pieces classical; the sort not searched for.
+  No new number (R1698).
 - **R1831** (24 Dec 2026; Tom, of the wording offered: "yes, record the ruling and change the first page"). **The two
   ends of a kept place do not lie across from each other, so they are not by themselves the next relation space. What
   makes a cycle is that a kept place sets the next read. It can do so by a move, the next home at the kept place's
@@ -14341,6 +14356,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   model on one page", the write's paragraph and three rows of its table, one new; §1 and §4 a line each; §5 "What the
   next read is", new, and "A bit and its relation space imply each other"; the Closing's open questions; C0.4, C0.5,
   C5.1 and C5.22; the state page's premises.
+- **R1832 recorded** (24 Dec 2026; Tom: "yes, record the ruling and add it to §5"): *Reads and Writes* §5 "A turn gone
+  through again", new, and a line of "What the next read is"; a line in §15's HND; two references; C5.23 and C5.24;
+  the state page's premise for the write. The first page is as it was.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

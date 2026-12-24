@@ -1,5 +1,5 @@
-*`plans/stretch.md` (24 Dec 2026, Tom: "yes, look into the stretch"; not ruled, the paper unchanged).* What in the
-world does the handover from one read to the next. A turn gone through K times from a known start is the handover with
+*`plans/stretch.md` (24 Dec 2026, Tom: "yes, look into the stretch"; ruled the same day, R1832, in the paper's
+§5).* What in the world does the handover from one read to the next. A turn gone through K times from a known start is the handover with
 no place stretched; machines that meet their own like do the stretch each cycle (Kuznetsov 2005); unbuilt, only the
 Mixmaster step, uneven and unobserved. A kept place that sets the next home saves both reads and goes.
 `runs/stretch/check.py`.

@@ -1,7 +1,7 @@
 # Does anything in the world do the handover's stretch?
 
 *Working note, 24 December 2026 (Tom: "yes, look into the stretch"). Exact mathematics, a simulation, and papers read;
-no run on data. Not ruled, and the paper is unchanged. Script and output: `runs/stretch/`. A second Claude, briefed to
+no run on data. Ruled the same day, R1832. Script and output: `runs/stretch/`. A second Claude, briefed to
 break the first draft, found several faults; "Put right", at the end.*
 
 **The question.** The handover lays a kept place over the whole again by relating a ratio with itself, K times. No
@@ -135,12 +135,14 @@ is whether anything can go through the turn again. It left out that the start mu
 doubled and not halved; counted the places once round for the goes and twice for the bound, which put its table out;
 gave the bounce for one act as if it were for each; and said nothing unbuilt was known.
 
-## If it is ruled
+## Ruled, 24 December 2026 (R1832)
 
-The wording offered: *No move stretches a place. But a turn that can be gone through again is, after K goes from a
-known start, the handover of that turn. There no stretch is put in. What is put in is the start, that the goes are
-alike, which is declared, and the waits; and with sharp reads the kept place tells which of K and sets nothing. For a
-place only held, the handover stays put in. A kept place that sets the next home saves both reads and goes: at K = 2, n
-bits take about n reads of one go, where homes set beforehand need at least 2ⁿ/4 goes.*
+Tom, of the wording offered: "yes, record the ruling and add it to §5".
 
-It would refine R1831.
+> No move stretches a place. But a turn that can be gone through again is, after K goes from a known start, the
+> handover of that turn. There no stretch is put in. What is put in is the start, that the goes are alike, which is
+> declared, and the waits; and with sharp reads the kept place tells which of K and sets nothing. For a place only
+> held, the handover stays put in. A kept place that sets the next home saves both reads and goes: at K = 2, n bits
+> take about n reads of one go, where homes set beforehand need at least 2ⁿ/4 goes.
+
+It refines R1831. The paper has it in §5, "A turn gone through again".
