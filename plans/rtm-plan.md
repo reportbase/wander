@@ -155,3 +155,42 @@ bursts, but by less than on the model: a tenth of a bit, not a third. The wind j
 can be left at once, and the moved pivot's gain shrinks as the steps grow. The order holds on both streams; the size is
 set by the stream.
 
+
+### Run 3: predictions (24 Dec 2026, Tom: "what's next", then "plan what each write tells of the place"; written and committed before the run)
+
+Runs 1 and 2 asked how deep each route holds. This asks how near each write puts the stream: the error e, the circular
+distance from the write's middle (P's (b + ½)/2ⁿ, V's pivot p) to the stream, at every act, before the act's update.
+R1708 left open whether the write is the slot kept or the record of moves. If the record of moves, which is the stage's
+address in only about 0.8 of its holds, still places the stream nearer, the place is in the record and not in the
+address. The same streams, steps and cycles as runs 1 and 2: `runs/rtm/rtm3.py`, on the model and, given the zip, on the
+Jena wind.
+
+**Worked.** A stream held in a fixed slot of width w and conditioned on not having left it settles to the first-passage
+shape, the density (π/2w) cos(πx/w) on |x| < w/2, whose root mean square distance from the middle is w √(1/4 − 2/π²) =
+0.2176 w. A stream spread evenly over the slot has w/√12 = 0.2887 w. V's slot, at each of its writes, starts no tighter
+than the settled shape: a bit added keeps the half the stream is in, so the stream lies evenly over the new slot as far
+as the cycle knows (0.2887 w); a bit dropped doubles the slot about the pivot with the stream half way from the middle
+to the old edge, a quarter of the new width (0.25 w). From either start the stream settles toward 0.2176 w, about three
+times faster than it leaves (the next mode's rate is four times the first). So over V's held acts the root mean square
+of e/w lies in [0.2176, 0.2887]. P has no such floor: after a miss across the inner edge the stream lies at the parent's
+middle, e near 0. On the wind the settled shape is not worked (the steps jump), so no band is given there.
+
+Over all acts V's slots are narrower than P's by about 2^(V − P) (run 1: 0.18 to 0.42 bits on the model; run 2: 0.04 to
+0.08 on the wind), and its misses, where e passes w/2, are fewer. So V should place the stream nearer at every drift, on
+the model by about 2^(V − P), 1.13 to 1.34 times; how near on the wind, where the gap is a tenth of a bit, is less sure.
+
+- **W1 (the record of moves places nearer, on the model).** V's root mean square error over all settled acts below P's
+  at each of the six drifts.
+- **W2 (the settled shape bounds V).** On the model V's root mean square of e/w over its held settled acts lies in
+  [0.2176, 0.2887] at each drift.
+- **W3 (on the wind too).** V's root mean square error over all settled acts below P's at each of the four cadences.
+- **W4 (P's error comes from its misses).** On the model the share of P's summed square error that falls on its miss
+  acts is greater than V's at each drift.
+
+Reported, not predicted: each route's error against 2^(−mean depth), its error on held and on miss acts, P's e/w over
+its held acts, and the error ratio P/V beside 2^(V − P).
+
+Kills: W1 or W3, the deeper record does not place the stream nearer, and the address carries the place better than the
+depth suggests; W2, V's stream is not held in the first-passage shape, the law V met in depth not the law of where the
+stream lies; W4, P's larger error is not from its bursts. Script `runs/rtm/rtm3.py`, output `run3.txt`.
+
