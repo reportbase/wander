@@ -1208,8 +1208,8 @@ With the pivot moved by halving, each move leaves a bit and the record of the bi
 is the record the moves leave; it is not fetched from the thing (R1708). Against a moving stream the record of the
 pivot's moves places the stream nearer than a slot kept on the stage's fixed grid, though it is that grid's address only
 about four times in five: on the series' model by 1.5 to 4.4 times, more than its depth gives, since the fixed slots,
-left in bursts, fall back to coarse ones for long spells; on the wind at Jena by about what its depth gives
-(`runs/rtm/rtm3.py`, `rtm4.py`).
+left in bursts, fall back to coarse ones for long spells, with the stream off-centre in them; on the wind at Jena by
+about what its depth gives (`runs/rtm/rtm3.py`, `rtm4.py`).
 
 **Strengths are told against each other.** Pointers compared give places and nothing of how strong a thing is: the
 places are the same whatever the strengths. A strength is told against another. Two things on a link, the pivot between

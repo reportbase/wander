@@ -9274,7 +9274,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   gives, the fixed slots falling back to coarse ones for long spells after bursts; on the Jena wind by 1.03 to 1.11,
   about what its depth gives (RTM runs 3 and 4, `plans/rtm-plan.md`). In *Reads and Writes* §4 "Parallax compares
   pointers" a sentence added, C4.27; CLAUDE.md's R1708 line extended. That the record is the write stays not ruled. No
-  new number (R1698).
+  new number (R1698). The same day (Tom: "yes") the clause "fall back to coarse ones for long spells" gained "with the
+  stream off-centre in them": run 4 found the spells carry 0.50 to 0.71 of the gain over depth and the off-centre stream
+  the rest.
 - **R1709** (20 Dec 2026; Tom: "yes. but how do we distinguish between strengths of the values."; asked whether to
   record "a strength is told only against another, by which way two tip", "yes"). A strength is told only against
   another, by which way two tip.
