@@ -1,3 +1,8 @@
+*Four fixes in Part I (24 Dec 2026, Tom: "yes, make the four fixes").* `papers/reads-and-writes.md`: the thumb the
+read's unit (§3, §7), the slots the read's (§3), what is put in named (§1), and the passages on three parties and more
+moved from §5 to §6a. State page items removed and the rest renumbered; claims C5.13 to C5.18 now C6a.17 to C6a.22;
+the map regenerated. No claim changed.
+
 *`plans/uts-plan.md` and `runs/uts/` (24 Dec 2026, Tom: "we can create synthetic data as needed."; "yes, run the
 synthetic stream"; not a ruling).* UTS run 1: how much of the acts' spacing a record gives back, on synthetic streams
 spaced four ways (even, jittered, quickening, bursts; 20,000 acts, five seeds, K 2 to 256), the true times known.

@@ -684,3 +684,10 @@ run the synthetic stream"). §11 gains "The spacing given back, on a synthetic s
 none of it from the record alone, to a slot beside a second steady thing, slowly by a law put in; one of six
 predictions killed, that a clock's errors would match the second thing's within 3%. Claim C11.14. What makes acts even
 stays theory, not ruled (Tom: "no need.").*
+
+*24 December 2026: four places in Part I brought to later rulings, no claim changed (Tom: "yes, make the four fixes").
+The thumb is the read's unit in §3 and §7, and no longer a metaphor (R1757, R1761). In §3 the K slots are the read's
+and which is kept the play's (R1769, R1669). §1 names what is put in beside the two relations (R1716, R1719, R1761).
+The six passages on three parties and more (R1791 to R1794, R1797, R1798) moved from §5 to §6a, "With three parties
+and more", with a pointer left in §5; claims C5.13 to C5.18 are now C6a.17 to C6a.22, and the old numbers are not used
+again.*
