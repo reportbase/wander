@@ -1075,9 +1075,9 @@ of 256 or a synthesis of eight (R1664, R1821). Two ways of synthesis give the sa
 **pivot moved**, each new read laid at the nexus of the half kept so far, as parallax moves a standpoint; and the
 **paint moved**, the handover laying the kept slot over the whole relation space again (§5). Against a moving stream
 they part. With the same reads and the same count the pivot moved holds deeper, on the first-passage law, and its misses
-do not come in bursts, while the fixed slots of the paint moved are left and entered again at their edges; what the
-pivot moved gives up is the address, its write the record of its moves (`runs/rtm/rtm.py`; on the wind at Jena by a
-tenth of a bit, `rtm2.py`). The way is named, and nothing is said about what does the synthesizing (R1332).
+come less in bursts, while the fixed slots of the paint moved are left and entered again at their edges; what the pivot
+moved gives up is the address, its write the record of its moves (`runs/rtm/rtm.py`; on the wind at Jena by a tenth of a
+bit, `rtm2.py`). The way is named, and nothing is said about what does the synthesizing (R1332).
 
 **Three kinds of synthesis.** A write: one slot kept of K, a place among K slots, with no total. Parallax or a carried
 link: a scale, in thumbs. The dual vantage: every read joined into one figure with B = A declared, the whole, π at the
