@@ -915,3 +915,8 @@ state page go with it. No new number (R1698).*
 bits, one bit at K = 2. §3 "One read, one bit" becomes "One read leaves log₂ K bits"; the first page's bit, §1, two
 passages of §5 and three of §4 agree with it. C3.14 is new, C4.4 and C5.1 changed. In C5.6 the half turn is now the
 eighth, missed under R1820. No new number (R1698).*
+
+*24 December 2026: R1822 (Tom, of the wording offered: "yes, record the thumb ruling"). The thumb is the gap between the
+pivot and the picked point, and the read's unit; laid from home it ends at the nexus. §3 "The nexus is the thumb"
+becomes "The thumb ends at the nexus"; §2, §3 "Nothing picks a point" and two passages of §5a agree with it, and the
+physics paper's paragraph. C3.15 is new, C5a.4 reworded. No new number (R1698).*

@@ -449,10 +449,11 @@ s ⊕ t = (s + t)/(1 − st), whose weight is 1/(1 + s²). *The composition reac
 included*, and leaves no ratio where it was, negative ones counted: only relating does. Adding never moves the horizon
 and scaling never moves either end; relating carries home to t and the horizon to −1/t, and s ⊕ ∞ = −1/s is the exchange
 with the ratio's sign turned. So the density is the weight of relations composed. It comes with no constant, and its one
-free number is a scale, where the nexus sits: the thumb, which nothing in the two premises sets. It is 1 because neither
-a nor b is preferred, and amounts move it ("Its thumb is 1", above; §5a). The handover of §5 is a relation composed with
-itself, s ⊕ s. The angle, the circle and π are a drawing of this composition at B = A (§6). The three kinds and their
-weights are classical; the derivation in a and b, begun from the thumb, is the series' (`plans/cauchy-own-terms.md`).
+free number is a scale, the thumb, at whose end the nexus sits, and nothing in the two premises sets it. It is 1 because
+neither a nor b is preferred, and amounts move it ("Its thumb is 1", above; §5a). The handover of §5 is a relation
+composed with itself, s ⊕ s. The angle, the circle and π are a drawing of this composition at B = A (§6). The three
+kinds and their weights are classical; the derivation in a and b, begun from the thumb, is the series'
+(`plans/cauchy-own-terms.md`).
 
 **What a negative ratio is.** Relating two ratios can go past the horizon. With 2 and 1 the pairs compose to (1, 2)(1,
 1) = (−1, 3), a ratio of −3, though a and b are never negative (§1). The −3 is not a way a and b can stand. It says that
@@ -811,12 +812,13 @@ premise (§2). The single vantage forces *that* a point is selected: K slots mus
 2, the nexus, and they cannot leave a continuous paint unheld, so a slot is kept each act, and a capacity is never
 done with it, moved or still. Which slot is kept is the play's: the write's tip comes from outside (R1669).
 
-The thumb is the read's unit, what the read is counted in (§5a; R1757). As a ratio it is 1, one of a counting as one
-of b (§2; R1761), so with no amounts laid on, it falls at the nexus, the selected point; and it is the gap a write
-leaves between the old pivot, where the last read was taken from, and the new. Nothing picks it. The single vantage
-forces it (R1701, R1703), so it is never a choice, and never a length the read holds; it is the Cauchy's scale
-parameter only where amounts are laid on. "Take any point; from it pick another" (§7) describes the outcome, never an
-act. Classical: a finite-state system on a continuous input must quantize, and which cell is kept is the input's.
+The thumb is the gap between the pivot, where a read is taken from, and the picked point, and it is the read's unit,
+what the read is counted in (§5a, §7; R1822, R1757). As a ratio it is 1, one of a counting as one of b (§2; R1761), so
+laid from home it ends at the nexus, the selected point. When a write moves the pivot to the picked point, the thumb is
+the gap it leaves between the old pivot and the new. Nothing picks it. The single vantage forces it (R1701, R1703), so
+it is never a choice, and never a length the read holds; it is the Cauchy's scale parameter only where amounts are laid
+on. "Take any point; from it pick another" (§7) describes the outcome, never an act. Classical: a finite-state system on
+a continuous input must quantize, and which cell is kept is the input's.
 
 What the single vantage declares is another thing: that this point, the nexus, stands for where the thing read lies
 (§6; R1743). The dual vantage declares that the thumb is a length, B = A, and draws it as a radius (§6, §7; R1766).
@@ -832,11 +834,13 @@ repeating does, the kept slot laid over the whole again, and the Cauchy is the o
 Chin, Jung and Markowsky 2019). That is §2's premise stated as the cycle's. The package is the reading of classical
 quantization.
 
-**The nexus is the thumb.** The single vantage gives neither relation a size (§6), and its one reference is the thumb,
-the stage's median (R1580): the nexus, a = b, s = 1, is the thumb itself. Half the weight falls where b stands below a
-and half where it stands above, whatever N. The nexus has no unit, needs no B = A, and is unmoved by the exchange; and
-"below or above the thumb" is one bit, the K = 2 read, whose single edge is the nexus (R1644, R1677). Two equal
-amounts are the same nexus once sizes are given, a step toward the dual vantage.
+**The thumb ends at the nexus.** The single vantage gives neither relation a size (§6), and its one reference is the
+thumb. Laid from home it ends at the nexus, a = b, s = 1, which is the stage's median (R1580, R1822): half the weight
+falls where b stands below a and half where it stands above, whatever N. So the thumb is a gap and the nexus a place,
+the one at the other's end. The nexus has no unit, needs no B = A, and is unmoved by the exchange; and "nearer than a
+thumb, or farther" is one bit, the K = 2 read, whose single edge is the nexus (R1644, R1677). Two equal amounts are the
+same nexus once sizes are given, a step toward the dual vantage. Where a passage speaks of where the thumb is, or of
+what lies on each side of it, the place meant is the thumb's end.
 
 **One read leaves log₂ K bits.** A read is one act and has all of K (§10; R1780), so what it leaves is which of its K
 places was kept, log₂ K bits (R1821). At K = 2 that is one bit, which side of the nexus. The same slot can be had by
@@ -1819,12 +1823,12 @@ parties. *The Balance* is a retired bench, to be re-run before it is cited.
 
 **A plank on a log.** The step rule need not be chosen (Tom: "without knowing anything about the size of a and b, we
 know their combined Nexus with the help of gravity. with that we drive the thumb"; R1755). Lay a thin plank across a
-round log and let a and b pull on its ends. It touches the log in one place, which is the thumb. The heavier side goes
-down, the plank rolls, and the place it touches at moves toward the heavier side until the two pulls about it are
-equal. Rolling without slipping, it rests at the share b/(a + b) from a's end, exactly, and the rest is stable at any
-tilt under a right angle; both loads k times as large make the same motion (in symbols, `runs/read-alone/plank.py`;
-`plank.html` shows it). So the read forces a thumb, and something outside it, here gravity, drives the thumb to the
-nexus, by which way the two tip and without either size.
+round log and let a and b pull on its ends. It touches the log in one place, and the thumb, laid from a's end, ends
+there. The heavier side goes down, the plank rolls, and the place it touches at moves toward the heavier side until the
+two pulls about it are equal. Rolling without slipping, it rests at the share b/(a + b) from a's end, exactly, and the
+rest is stable at any tilt under a right angle; both loads k times as large make the same motion (in symbols,
+`runs/read-alone/plank.py`; `plank.html` shows it). So the read forces a thumb, and something outside it, here gravity,
+drives the thumb's end to the nexus, by which way the two tip and without either size.
 
 The place on the plank is their share; the nexus is that they are equal about it. The read is counted in the thumb
 (R1757, below): beside the plank the page draws its ring of K, which stands still, the thumb half way round at every
@@ -1850,12 +1854,13 @@ nothing of whether they were related before.
 **The thumb is the unit.** The thumb is the read's unit, and not its centre (R1757). What drives it says how a stands to
 b, one number, and leaves the two ends alone, all a and all b; and a linear recombination that keeps both ends is a
 change of unit and nothing else. So that is the one thing in the read that amounts can move; with none laid on, it stays
-at 1 (§2; R1761). Half of the read lies on each side of the thumb, at every share: home to the thumb, and the thumb to
-all b. Stood on the thumb as a centre, the read would have 2 atan(b/a)/π of its weight on a's side, 0.156 at eight parts
-to two, and a half only at a = b; and it would have to be told that one of a counts as one of b before anything was
-level. The read's centre is home, which the orientation gives (R1744), not a and b. So what drives the thumb sets how
-far, and the orientation from where: the pivot and the picked point of R1633, the thumb the gap between them. Any place
-can still be home (§3); two streams do not say which (`plans/centre-or-unit.md`, `runs/read-alone/centre-unit.py`).
+at 1 (§2; R1761). Half of the read lies on each side of where the thumb ends, at every share: from home to there, and
+from there to all b. Stood on that place as a centre, the read would have 2 atan(b/a)/π of its weight on a's side, 0.156
+at eight parts to two, and a half only at a = b; and it would have to be told that one of a counts as one of b before
+anything was level. The read's centre is home, which the orientation gives (R1744), not a and b. So what drives the
+thumb sets how far, and the orientation from where: the pivot and the picked point of R1633, the thumb the gap between
+them. Any place can still be home (§3); two streams do not say which (`plans/centre-or-unit.md`,
+`runs/read-alone/centre-unit.py`).
 
 **What it is for.** The level sets the unit, and by itself the mechanism tells nothing more (R1758). Its own ring says
 nothing of a and b, the thumb being half way round it whatever they are; what they did is in where the thumb went, a

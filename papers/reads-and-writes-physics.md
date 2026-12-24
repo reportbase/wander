@@ -2998,10 +2998,11 @@ a and b sizes and declares them equal, V = H, to get a whole: a total, scale, a 
 until a bridge. That is the K and N relation spaces of §13.1 in one picture, and it says where V = H enters: only
 where the relation is turned into amounts, which is where this paper's bridges are needed.
 
-The corner is the thumb (R1677). In the SHV neither relation has a size, and the thumb is the median: the corner a =
-b, s = 1, is the thumb itself, no unit, no V = H, no bridge; two equal amounts are that corner once sizes are given, a
-step toward the DHV. Every corner in this paper (a pair's equal share, the stage's median of a ratio, the K = 2 read's
-edge) is a thumb for some named pair of parties, and none of them carries an amount until a bridge is named.
+The thumb ends at the corner (R1677, R1822). In the SHV neither relation has a size, and the thumb is the gap from the
+pivot to the picked point, the read's unit. Laid from home it ends at the corner a = b, s = 1, the stage's median: no
+unit, no V = H, no bridge; two equal amounts are that corner once sizes are given, a step toward the DHV. Every corner
+in this paper (a pair's equal share, the stage's median of a ratio, the K = 2 read's edge) is where a thumb ends for
+some named pair of parties, and none of them carries an amount until a bridge is named.
 
 Throttled to K (R1675). The heat map holds the whole sweep in K slots of equal heat, home to the horizon, so the read
 is throttled to K, not truncated; N is never read, only K. Every number in this paper that needs N, a total, a mean, a

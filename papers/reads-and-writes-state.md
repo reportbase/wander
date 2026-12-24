@@ -128,9 +128,8 @@ Held, not ruled:
    timing found is long enough to tell, and the words found ("irregular", "non-periodic") lean against a clock
    (`plans/baf-plan.md`).
 4a. Offered, not ruled, from the reading of Part I for words used two ways (R1820 made the rest; the bits a read leaves
-   are ruled, R1821). *The thumb*: a point ("the nexus is the thumb", R1677), the gap between two pivots, and the read's
-   unit (R1757). *Relation, member, party*: "relation" is one side and also how the two sides stand; and "record" is
-   what the world keeps (R1607) and also a set of reads kept (R1807, R1817).
+   and the thumb are ruled, R1821, R1822). *Relation, member, party*: "relation" is one side and also how the two sides
+   stand; and "record" is what the world keeps (R1607) and also a set of reads kept (R1807, R1817).
 
 ## Open questions
 

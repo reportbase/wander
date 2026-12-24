@@ -1,3 +1,8 @@
+*R1822 recorded (24 Dec 2026, Tom, of the wording offered: "yes, record the thumb ruling").* The thumb is the gap
+between the pivot and the picked point, and the read's unit; laid from home, it ends at the nexus. It narrows R1677.
+*Reads and Writes* §2, §3, §5a; C3.15, C5a.4; the physics paper §13. Essay 42 still calls the middle the thumb itself;
+listed in `papers/essays/corrections.md`.
+
 *R1821 recorded (24 Dec 2026, Tom, of the wording offered: "yes, record the ruling").* One read of K slots leaves log₂ K
 bits, one bit at K = 2, and the same slot can be had by log₂ K reads at K = 2. It changes R1660. *Reads and Writes*
 first page, §1, §3, §4, §5; C3.14, C4.4, C5.1. Essays 1, 16 and 42 still say one bit; listed in
