@@ -887,3 +887,9 @@ state page's item 4a keeps only the third-member offer. No new number (R1698).*
 place of two": mixture and the change of names come out if no place is preferred and what lies across is itself a
 relation space. Three rows of the first page's table and §3 "What α is" point to it; C2.19 and the state page's item
 4a with them. The first page's premises are unchanged and nothing is ruled. No new number (R1698).*
+
+*24 December 2026: R1819 (Tom, of the wording offered: "yes, record the ruling and put it on the first page"). For the
+read the first page now puts in that a third is possible, that no place is preferred and a finite K. Mixture and the
+turn move to what follows, and stay put in for a pair that no third could join. The table has two rows more, thirteen
+in all. §2 "One premise in place of two" and "What is put in", §3, C0.4, C0.5, C2.12, C2.19 and the state page with
+them. No new number (R1698).*

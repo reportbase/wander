@@ -1,6 +1,11 @@
+*R1819 recorded (24 Dec 2026, Tom, of the wording offered: "yes, record the ruling and put it on the first page").*
+The first page puts in for the read a third possible, no place preferred and a finite K; mixture, the change of names
+and the Cauchy come out. A pair no third could join keeps the two put in. *Reads and Writes* "The model on one page"
+and §2, C0.4, C0.5, C2.12, C2.19, the state page.
+
 *`plans/possible-third.md` (24 Dec 2026, Tom: "yes, work out if one premise replaces the two").* Mixture and the
 change of names come out of one premise: no place preferred, as home or across, and what lies across itself a relation
-space, which takes a third to be possible. A finite K is still put in. A wording is offered and not ruled. *Reads and
+space, which takes a third to be possible. A finite K is still put in. Since ruled (R1819). *Reads and
 Writes* §2, C2.19. Check: `runs/possible-third/check.py`, its output beside it.
 
 *R1818 recorded (24 Dec 2026, Tom, of the wording offered: "yes, record the ruling").* For a fine read the least that
