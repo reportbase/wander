@@ -194,3 +194,35 @@ Kills: W1 or W3, the deeper record does not place the stream nearer, and the add
 depth suggests; W2, V's stream is not held in the first-passage shape, the law V met in depth not the law of where the
 stream lies; W4, P's larger error is not from its bursts. Script `runs/rtm/rtm3.py`, output `run3.txt`.
 
+
+### Run 3 (24 Dec 2026)
+
+`python3 -I runs/rtm/rtm3.py <zip> | diff - runs/rtm/run3.txt` (4 min). **All four held.**
+
+- **W1 held.** On the model V's root mean square error is below P's at every drift, by 1.51, 2.16, 2.47, 2.38, 4.45 and
+  4.43 times.
+- **W2 held.** V's root mean square of e/w over its held acts is 0.2459, 0.2327, 0.2248, 0.2301, 0.2232 and 0.2205,
+  inside [0.2176, 0.2887] and nearing the settled shape as the drift slows.
+- **W3 held.** On the wind V's error is below P's at every cadence, by 1.109, 1.102, 1.073 and 1.034 times: 46.7°
+  against 51.8° at 10 minutes, 64.1° against 66.3° at 80.
+- **W4 held.** The share of P's square error falling on its miss acts is 0.205 to 0.001 on the model, V's 0.062 to
+  0.000.
+
+Seen after, not predicted: on the model V places the stream 1.5 to 4.4 times nearer, where its depth alone gives only
+1.13 to 1.34 (2^(V − P)). Error times 2^(mean depth) is 0.25 to 0.30 for V at every drift and 0.40 to 0.92 for P. The
+gap is not in the misses, which carry little of P's error at the finer drifts (0.001 at 10⁻⁶), nor in the held slots,
+where P's e/w is 0.25 to 0.28 against V's 0.22 to 0.25. By elimination it lies in the depth's steadiness, a reading not
+measured directly here: a mean square error is ruled by the acts at the coarsest slots, and P's depth swings (its seeds
+spread over 1.1 bits at 10⁻⁶, run 1) where V's holds. On the wind the gain is about what depth gives (1.03 to 1.11
+against 1.03 to 1.06), and both cycles' misses carry half the error or more.
+
+**What it shows.** The record of moves, the stage's address in only about 0.8 of its holds, places the stream nearer
+than the address does, on the model by more than its depth gives, because it holds its depth steadily; on the wind by
+about what its depth gives. Between the slot kept and the record of how the pivot moved, the place is in the record
+(R1708, held, not ruled). Where the stream lies inside V's held slot is set by the first-passage shape, between it and
+an even spread, as worked.
+
+**What it is not.** The series' own model and one measured stream, Gaussian steps, the closure on J a premise; nothing
+of which route a thing uses. A tracking loop re-centred on its estimate placing better than a fixed quantizer is
+classical; the assembly is not searched.
+

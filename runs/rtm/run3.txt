@@ -1,0 +1,19 @@
+RTM run 3: what each write tells of the place (e, the write's middle to the stream; settled half)
+in-slot bounds for V's held acts, rms e/w: settled shape 0.2176, even spread 0.2887
+
+the model
+sigma     | P rms e    V rms e    P/V    2^(V-P) | P rms e/w held  V rms e/w held | share of sq. error on misses P  V | rms e * 2^depth P  V
+1.00e-02  | 6.660e-02  4.415e-02  1.509  1.129  | 0.2549          0.2459         | 0.205  0.062                    | 0.401  0.300
+1.00e-03  | 2.876e-02  1.333e-02  2.158  1.209  | 0.2546          0.2327         | 0.103  0.007                    | 0.478  0.268
+1.00e-04  | 1.003e-02  4.054e-03  2.474  1.257  | 0.2507          0.2248         | 0.068  0.001                    | 0.510  0.259
+1.00e-05  | 3.216e-03  1.350e-03  2.382  1.335  | 0.2589          0.2301         | 0.001  0.000                    | 0.486  0.272
+6.23e-06  | 4.433e-03  9.965e-04  4.449  1.256  | 0.2496          0.2232         | 0.038  0.000                    | 0.918  0.259
+1.00e-06  | 1.817e-03  4.101e-04  4.431  1.266  | 0.2790          0.2205         | 0.001  0.000                    | 0.886  0.253
+
+the Jena wind's direction
+cadence | P rms e    V rms e    P/V    2^(V-P) | P rms e/w held  V rms e/w held | share of sq. error on misses P  V | rms e in degrees P  V
+      1 | 1.439e-01  1.298e-01  1.109  1.059  | 0.2557          0.2458         | 0.572  0.522                    | 51.8  46.7
+      2 | 1.580e-01  1.433e-01  1.102  1.050  | 0.2589          0.2484         | 0.597  0.554                    | 56.9  51.6
+      4 | 1.712e-01  1.596e-01  1.073  1.045  | 0.2621          0.2532         | 0.619  0.568                    | 61.6  57.4
+      8 | 1.842e-01  1.782e-01  1.034  1.031  | 0.2657          0.2592         | 0.640  0.582                    | 66.3  64.1
+verdict: W1 held, W2 held, W3 held, W4 held
