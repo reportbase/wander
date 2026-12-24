@@ -1,0 +1,18 @@
+OWJ run 1: a cycle holding two drifting streams, K moved by its own count (means over five seeds)
+
+the criterion chosen; K found against q / (0.798 sigma)
+  q 0.2  sigma 1e-03  K    250.4  predicted    250.7  ratio 0.999  missed 0.2000
+  q 0.2  sigma 1e-04  K   2499.1  predicted   2506.6  ratio 0.997  missed 0.2000
+  q 0.2: slope in sigma -0.999
+  q 0.1  sigma 1e-03  K    112.6  predicted    125.3  ratio 0.898  missed 0.1000
+  q 0.1  sigma 1e-04  K   1126.7  predicted   1253.3  ratio 0.899  missed 0.1000
+  q 0.1: slope in sigma -1.000
+
+the criterion the cycle's own J(K); K found against the root of 0.798 sigma K = J(K)
+  sigma 1e-03  K   13.09  predicted  10.09  ratio 1.298  missed 0.00523  J(K found) 0.00479  ratio 1.091
+  sigma 1e-04  K   39.15  predicted  21.76  ratio 1.799  missed 0.00059  J(K found) 0.00054  ratio 1.094
+  sigma 1e-05  K  126.65  predicted  46.89  ratio 2.701  missed 0.00005  J(K found) 0.00005  ratio 1.061
+  slope of log K against log sigma -0.493
+
+the cycle's own count against the relation still in the kept slot: 38000000 of 38000000 acts agree
+verdict: H1 held, H2 killed, H3 killed, H4 held, H5 held

@@ -13310,6 +13310,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2014, Comon 1994, Locatello et al. 2019), not opened; claims C2.17 and C2.18 and "Push what is new"; the state page (a
   limit; Part I's rows 104); `plans/assembly-claims.md` (a row); `plans/facings-search.md` (ruled); CLAUDE.md (a new
   rule); `docs/files.md`, the changes file.
+- **OWJ run 1, two streams, the criterion the cycle's own J: H2 and H3 killed, H1, H4, H5 held** (24 Dec 2026; Tom: "a
+  dynamically discovered j seems an interesting way to synchronize the discreet and continuous. with no free parameters,
+  and relation space than naturally could find the Nexus between two continuous streams."; "plan the run";
+  `plans/owj-plan.md`, `runs/owj/`; predictions committed first, 309f8c6): a cycle holding two drifting streams level
+  about its read, its K moved by its own count, settles at its own J when that is its criterion (missing 1.06 to 1.09
+  times J at the K found), nothing numeric chosen, K set by the drift alone; but the K found was 1.3 to 2.7 times the
+  argued and went as σ^(−0.49), not σ^(−1/3): seen after, a cycle that moves its K re-lays its slots after a miss and
+  loses the re-crossings that make half the misses at a fixed K (0.48 to 0.49 within ten acts), its misses then first
+  passages, about σ²K², giving −1/2; a reading after the data, for a run 2 to predict; a chosen criterion gave the
+  classical law (0.90 to 1.00, slope −1.00); held, not ruled.
 - **R1809's premise left held** (24 Dec 2026; Tom, of whether wander takes biological chains as tests of it: "leave it
   held"): no chain taken up; the premise stays held, wander with physics; noted in `plans/written-levels.md`.
 - **A search for a test of R1809's premise: none found** (24 Dec 2026; Tom: "search for a test"; six searches, thin; in
