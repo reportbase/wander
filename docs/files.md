@@ -19,6 +19,10 @@ output `run1.txt`, reproduced by diff. MBM run 2 (`mbm2.py`, `run2.txt`; predict
 across cadences than the law gave. The cycle missed 2.59 to 1.33 times the law's rate from 10 to 80 minutes; on the same
 steps shuffled the excess went (X4 held); the vane jittering about a heading was killed (X1, X2), and shuffling did not
 mend the slope (X3 killed). Seen after (`spells.py`, `spells.txt`): the step sizes cluster in spells, +0.43 at lag 1.
+MBM run 3 (`mbm3.py`, `run3.txt`; predictions 2cff9fe): the law written over spells classed by thirds of the wind's
+speed. The excess of misses falls to 1.58 to 1.07 of the law (S1 held), each third holds near its own depth (S3 held),
+and the depth lies between the fast-spell and slow-spell limits at three cadences of four (S2 killed at 80 minutes, by
+0.033).
 
 *`plans/mby-plan.md` and `runs/mby/` (24 Dec 2026, Tom: "let's explore how bytes are built up with read and write
 cycle"; "plan the moving byte"; held, not ruled).* MBY run 1: a byte built against a moving stream. The cycle holds n
