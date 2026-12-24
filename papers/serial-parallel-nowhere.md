@@ -13356,6 +13356,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **R1809's chain brought up to date a third time** (24 Dec 2026; Tom: "update the chain"; in
+  `plans/written-levels.md`): from CFK runs 5 to 7; the count rule, a count fixes one number; closed as handed with the
+  whole finding its own K the nest rests where its start and step ratio leave it; each level taking the J of the level
+  above as its criterion is the closure with no number and no start in it, determined at two and three levels, the
+  whole's K the fifth then the eleventh root of the parts'; coarse and slow from below; which closure a thing uses open;
+  a sentence for C4.16 offered and held; not ruled.
 - **CFK run 7, the J flowing down over a third level: all four held** (24 Dec 2026; Tom: "plan the third level";
   predictions committed first, fd2b440): parts at K₁, each written level's criterion the J of the level above, the
   whole's its own; determined from either start; every level's K within 3% of the laws compounded (K₄ 3.55, 4.61, 5.94
