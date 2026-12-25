@@ -1445,3 +1445,8 @@ answer only leans and the next places are no wider than its last step. Not if th
 goes with the places it can, and narrower places mend that. The first page's table and the state page say so, C5.52 is
 added, and the state page's "for small moves" is taken out of the bound, as R1862 did on the first page. The first
 page's clauses are unchanged, and a sentence for them is offered in `plans/leaning-clause.md`. No new number (R1698).*
+
+*25 December 2026: two sentences on the first page, in its paragraph on an answer that leans (Tom: "Add the
+sentences"). Home still cannot run away if the lean has a width of its own; if the lean goes with the places it can,
+and the places have then to be narrower than the step. The three clauses are unchanged. R1862 carries it in both rules
+files. No new number (R1698).*

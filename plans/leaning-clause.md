@@ -1,8 +1,8 @@
 # Can home run away when an answer only leans?
 
 *25 December 2026 (Claude; Tom, asked whether to work out whether home can still run away when an answer only leans:
-"Work out the lean"). Exact mathematics and streams made for it, so no predictions were written. Not ruled.
-`runs/leaning-clause/check.py`, twelve seconds.*
+"Work out the lean"). Exact mathematics and streams made for it, so no predictions were written. The sentences offered
+are on the first page since the same day (Tom: "Add the sentences"). `runs/leaning-clause/check.py`, twelve seconds.*
 
 **The answer.** Not if the lean has a width of its own, the same however narrow the places are. It can if the lean
 goes with the places, the place next door being kept as often at every width, and the places are as wide as home's
@@ -48,7 +48,7 @@ they were 17 and 28 in two runs, and by a bell one place wide about 300. By the 
 answer in ten anywhere on the ring gives about 800 at every part. A lean that falls as the inverse square, counted in
 places, gives about 90, 16 and 6 to 10 at the whole step, the half and a quarter.
 
-## What this offers the first page (Tom's to rule on)
+## What this offers the first page (added)
 
 The first clause says a place is kept "for certain or only more often than another". With the third clause that is not
 enough to keep home from running away. A sentence for the paragraph on answers that lean:
