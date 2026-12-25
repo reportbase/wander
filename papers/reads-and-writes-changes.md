@@ -1224,3 +1224,9 @@ moved and no new number (R1698).*
 theorem on moves that carry any place to any other, in place of the later paper that says it is known, and gives it the
 last step of R1830's argument, which had been called not found stated. C2.25 and C2.27 follow; a reference added.
 `plans/salzmann-1962.md`. No premise, ruling or number changed (R1698).*
+
+*25 December 2026: R1847 (Tom: "yes, record the ruling and put it on the first page"). The first page's "Put in for the
+write" is one statement in three clauses, in place of two cases: a thing stands at a place on the read, home steps
+toward the place kept, and each step is half way between the last and the most the thing can move. It is said to stand
+beside the read. §5 "One rule for the step", new; "What each needs", the table's row on the last place alone and the
+open question follow. C5.38 added. What was put in unsaid is now said; no new number (R1698).*

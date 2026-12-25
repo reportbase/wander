@@ -10643,6 +10643,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1847** (25 Dec 2026; Tom, of the wording offered: "yes, record the ruling and put it on the first page").
+  **Beside the read, and not from it: something in the world stands at a place on the read, and at each read the place
+  of the K it is in is kept. Home goes a step toward that place for the next read. Each step is half way between the
+  last step and the most the thing can move between reads. For a thing that holds still, then, the steps halve; for one
+  that moves they settle at its own move. Home and its last step tell the thing as closely as the whole record would,
+  and nothing else need be kept.** From the first page read cold, whose weakest link was the write's "one thing". Exact,
+  for a thing whose move has a most, m up to half a slot. Refines R1836 (home's last step stands in for the record) and
+  R1845 (the fixed step is where it settles). What in the world takes such steps is open. `plans/one-step.md`,
+  `runs/one-step/check.py`. No new number (R1698).
 - **R1846** (25 Dec 2026; Tom, of the wording offered: "yes, record the ruling and add the grain to section 5").
   **Something in the world makes such a step: a thing that gains and loses in equal parts, where what it has gained
   makes the next of its kind less likely. A grain of dust in space is one, met by electrons and ions. It keeps one
@@ -14734,6 +14743,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **The first page read cold** (25 Dec 2026; Tom: "yes, run the stock-take of the first page"): the read's chain holds;
   the write needs more put in than its "one thing". One rule for home's step, half way from the last step to the most
   the thing can move, serves the still and the moving (exact). `plans/one-step.md`; a wording waits on Tom.
+- **R1847 recorded** (25 Dec 2026; Tom: "yes, record the ruling and put it on the first page"): *Reads and Writes*'s
+  first page, "Put in for the write", now one statement in three clauses in place of two cases; §5 "One rule for the
+  step", new; the table's row on the last place alone; the open question; C5.38 new, C0.4; the state page; both rules
+  files.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
