@@ -83,3 +83,49 @@ and by how much, and the cycles agreed.
 in the world; a stream sampled more finely against its own movement, or steadier, could hold a byte, and none was looked
 for. That a ratio cancels a common factor is classical.
 
+
+## Run 2 plan: a stream finer against its own movement (25 Dec 2026, before the run)
+
+*Tom: "yes", to planning a search for a stream sampled finely enough to hold a byte. Written before the four stations'
+data were fetched. Boulder's week was fetched and looked at first, as a scratch run, and is reported as seen, not
+predicted.*
+
+**The stream.** The Earth's field at the ground, its total intensity F, one value a second, from the USGS observatories
+(`geomag.usgs.gov`, IAGA-2002, adjusted data, 1–7 January 2025, a week chosen by date, before its activity was looked
+at; it holds the storm of 1 January). Each station's F is read as a share against its week's median, as in run 1; values
+flagged 99999 take the one before (113 of 604,800 at Boulder). The files are not committed; the script asserts each
+one's sha256, recorded with the run.
+
+**Worked first.** A share u = (2/π) atan(F/m) moves 1/(π m) per nT, so the cycle at depth n holds while F stays within
+±π m 2^−(n+1) nT of its pivot: at a byte about ±308 nT at Fredericksburg (m about 50,200 nT), ±211 at Honolulu (34,300),
+±337 at Sitka (54,900), ±345 at College (56,200). The daily swing at middle and low latitudes is tens of nT and a storm
+moves F by up to a few hundred. So the field's own depth lies far below a byte, and in a week of acts the cycle's depth
+is set by how long it has written, not by the stream. With no miss, the credit rule reaches depth n at 0.405 × 4^n acts
+for n ≥ 7, worked exactly: depth 8 at act 26,538 (7.4 hours), 9 at 106,218 (29.5 hours), 10 at 424,947 (118 hours); a
+miss only delays it, so at the week's 604,800 acts the cycle can be at most at 10.
+
+**Seen in the scratch run, at Boulder (m 51,223 nT, ±314 nT at a byte).** F ranged over 183 nT in the week, the storm
+included. The cycle reached 8 at act 32,348 (1.22 times the no-miss act), 9 at 132,838, 10 at 557,141; at 8 or more in
+every act of the second half; 9 at the end. From 2,000 evenly spaced starts, none left a slot of depth 8 within the
+record: the law from first passages cannot place a depth here. X, Y and Z were looked at too: Y, the smallest, leaves a
+byte's slot in about 9,000 acts and is not used.
+
+**Predictions** (Fredericksburg FRD, Honolulu HON, Sitka SIT, College CMO; data not yet fetched):
+
+- **Y4 (a byte within a day).** At each of the four the cycle on F first reaches depth 8 by act 53,076, twice the
+  no-miss act. The factor 2 is a choice, not worked: Boulder, seen, took 1.22.
+- **Y5 (a byte held).** Over the week's second half the depth is 8 or more in at least 99% of acts at FRD, HON and SIT.
+  CMO, under the auroral zone, where F can move by more than ±345 nT within hours, is not predicted.
+- **Y6 (the record sets the depth).** At the week's end the depth is 9 or 10 at FRD, HON and SIT: within one of the
+  no-miss depth, the cycle as deep as its writing has had time for.
+- **Y7 (the law cannot place it).** At FRD, HON and SIT more than half of 2,000 evenly spaced starts do not leave a slot
+  of depth 8 within the record.
+
+**Kills.** Y4: at a station the field moves too much for a byte within a day. Y5: a mid- or low-latitude stream leaves
+the byte once held. Y6: the depth at the week's end is set by the stream, below what the writing allows. Y7: the stream
+leaves the byte's slot often enough for its law to set the depth within the week.
+
+**What it cannot show.** One week; four stations and one seen; the share against a week's median puts the stage at the
+field's whole size, as run 1 put it at the pressure's, and a stage chosen otherwise gives other depths. That the main
+field is steady against its daily swing is classical.
+
