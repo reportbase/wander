@@ -20,15 +20,16 @@ root mean square, no way preferred. Then, once settled,
 
 The proof is two lines. Home at the mean of all that is known never steps back on its own account: no step can be told
 from the ones before, or home would have been put elsewhere. So the squares of its steps add up, as those of the
-thing's moves do. And home keeps within some distance of the thing for good, so over many reads the two go equally far.
+thing's moves do. And home keeps within some distance of the thing for good, so over many reads the two go equally
+far.
 
-At K = 2 one of two is kept, and a step is one size to either side. So that size is m, which is R1848's rule, and R1845's
-and R1846's under it. The rule did not need the lean, and it did not need K.
+At K = 2 one of two is kept, and with home alone kept a step is one size to either side. So that size is m, which is
+R1848's rule, and R1845's and R1846's under it. The rule did not need the lean, and it did not need K.
 
 Computed at one sharp and sixteen leaning reads, m a tenth of the lean's width: 1.000 m each time, to a thousandth.
 
-**For any steps at all,** a size for each place, the best or not, d how far off the thing is before the read: the mean of
-d times the step is half the sum of the mean square step and m². It is R1848's rule said for every K (exact).
+**For any steps at all,** a size for each place, the best or not, d how far off the thing is before the read: the mean
+of d times the step is half the sum of the mean square step and m². It is R1848's rule said for every K (exact).
 
 ## What a larger K brings to a thing that moves
 
@@ -47,9 +48,9 @@ since a place kept far out says for certain that the thing is on that side.
 
 Slots much narrower than the lean bring nothing more. At a bell, slots as wide as the lean give 1.10 of the 1.12.
 
-**Home still holds enough.** With home alone kept, and a step for each place, the size being the mean of how far off the
-thing is when that place is kept, home stands as near as by the whole record, within a hundredth at all sixteen. The
-one size of m, by the side alone, still tells the thing at any K, and loses what the table says.
+**Home still holds enough.** With home alone kept, and a step for each place, the size being the mean of how far off
+the thing is when that place is kept, home stands as near as by the whole record, within a hundredth at all sixteen.
+The one size of m, by the side alone, still tells the thing at any K, and loses what the table says.
 
 ## What it does to R1848
 
@@ -62,21 +63,20 @@ two slots next to home are ever kept, and what is asked for is the widest home c
 
 ## Limits
 
-- The wander is put in: no way preferred, each move not told by the last. The proof needs both, and that things settle.
-- "Alike at every place" is put in, as in R1848. Home always stands at an edge between two slots.
-- The table is computed, on streams made for it, at one size of move. It is no evidence about the world, and how an
-  answer leans is paint (R1695).
-- Moves are taken small against the whole ring, so its closing was not worked. Nor were three members, though nothing
-  in the proof counts them.
-- Nothing in the world was looked for that steps by how far out the kept place is.
-- Known beforehand: that a best estimate's steps cannot be told from the ones before is the innovations' property
-  (Kalman 1960; Kailath 1968), and what the side alone loses at a bell, 2/π, is a standard number of one-bit
-  estimation. Both from memory and not looked up. The rule itself was not searched for. No new number (R1698).
+- The wander is put in: no way preferred, each move not told by the last. The proof needs both, and that things
+settle. - "Alike at every place" is put in, as in R1848. Home always stands at an edge between two slots. - The table
+is computed, on streams made for it, at one size of move. It is no evidence about the world, and how an answer leans
+is paint (R1695). - Moves are taken small against the whole ring, so its closing was not worked. Nor were three
+members, though nothing in the proof counts them. - Nothing in the world was looked for that steps by how far out the
+kept place is. - Known beforehand: that a best estimate's steps cannot be told from the ones before is the
+innovations' property (Kalman 1960; Kailath 1968), and what the side alone loses at a bell, 2/π, is a standard number
+of one-bit estimation. Both from memory and not looked up. The rule itself was not searched for. No new number
+(R1698).
 
 ## A wording offered, not ruled
 
-> Home goes as far as the thing, and wastes nothing. With home at the mean of all that is known, of a thing that wanders
-> with no way preferred, the mean square of home's step is the mean square of the thing's own move, at every K, sharp or
-> leaning. At K = 2 there is only one size of step, so it is the thing's own move. A larger K lets the step be longer
-> where the kept place is farther out. For an answer that leans widely that brings little, unless the lean has hard
-> ends.
+> Home goes as far as the thing, and wastes nothing. With home at the mean of all that is known, of a thing that
+> wanders with no way preferred, the mean square of home's step is the mean square of the thing's own move, at every
+> K, sharp or leaning. At K = 2, with home alone kept, there is only one size of step, so it is the thing's own move.
+> A larger K lets the step be longer where the kept place is farther out. For an answer that leans widely that brings
+> little, unless the lean has hard ends.
