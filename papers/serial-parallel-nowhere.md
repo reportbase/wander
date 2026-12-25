@@ -15220,6 +15220,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   beats waits set beforehand while home is within about a twentieth of the width (2.8 against 4.4) and loses past it (8.3
   against 7.4). A perfect swing gives the same limit, worked out: 4 to 5 hundredths at eight reads (`home_off.py`). The usual
   account gives all of it. No ruling, nothing in the paper, no new number.
+- **The swings in the paper** (25 Dec 2026; Tom: "yes, add the passage to section 5"): *Reads and Writes* §5 "A swing read so" new,
+  after "A turn gone through again", from SWB runs 1, 3 and 5 and `swing-byte.md`. It says what keeping gains on a measured swing, that
+  the pace is to be taken there and back, and that home has to be within about a twentieth of how wide it swings to a side. C5.58, C5.59; the state
+  page's limits. No ruling, and no evidence for the series over the usual account.
 - **R1865 recorded** (25 Dec 2026; Tom: "yes"): *Reads and Writes* §5 "A fall toward a sheet" new, after "Home as a
   wall"; the opening of §5, "A step that grows" (the third root) and "Home as a wall" follow it, and so does the open
   question on what starts the next read; C5.54 new, C5.48 and C5.51 put right; the state page; both rules files.
