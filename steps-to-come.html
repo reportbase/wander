@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The steps still to come</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 5, "The loss is the
+   steps still to come", and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#ring { touch-action: none; cursor: grab; user-select: none; -webkit-user-select: none; } #cuts { cursor: pointer; touch-action: pan-y; }
+/* on a narrow screen the ring comes first, then the controls */
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 10px; } .duo { display: contents; }
+  #ring { max-height: 300px; } .controls { order: 1; } .late { order: 2; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>The steps still to come</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="ctl"><span id="ln">K</span><div class="seg" id="segN" role="group" aria-labelledby="ln"><button type="button" data-v="0">1</button><button type="button" data-v="1">2</button><button type="button" data-v="2">4</button><button type="button" data-v="3">8</button><button type="button" data-v="4">16</button><button type="button" data-v="5">32</button><button type="button" data-v="6">64</button></div></div>
+    <div class="ctl"><span id="lc">Each place cut</span><div class="seg" id="segC" role="group" aria-labelledby="lc"><button type="button" data-v="0.5">In the middle</button><button type="button" data-v="0.3333">At a third</button><button type="button" data-v="0.1">At a tenth</button></div></div>
+    <div class="ctl"><span id="lg">Play</span><div class="seg" role="group" aria-labelledby="lg"><button type="button" id="bPlay">Stop</button></div></div>
+  </div>
+
+  <div class="duo">
+    <div class="figure"><svg id="ring" viewBox="0 0 400 400" role="img" aria-label="A ring cut into places, with a straight line across each: what the places have against what the ring has. A thing stands on the ring, the full dot, which can be dragged. Home points to the middle of the place the thing is in, and is as long as what is told of it"></svg></div>
+    <div class="figure late"><svg id="left" viewBox="0 0 440 400" role="img" aria-label="The top bar is all there is to tell, dark as far as it is told. What is left of it is drawn out below at full width, dark as far as the next read brings it, and so on down. Pale is still to come"></svg></div>
+  </div>
+  <div class="figure late"><svg id="cuts" tabindex="0" role="slider" aria-valuemin="0" aria-valuemax="1000" aria-valuenow="0" aria-label="The half of the ring the thing is in, laid straight, a row for each read. The place kept is dark and home stands at its middle. The steps home has still to take are pale. Press to put the thing somewhere, in a row to take that many reads"></svg></div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // THE STEPS STILL TO COME (25 Dec 2026, Tom: "continue making demos for the harder to understand claims and concepts of the papers.";
+  // plans/claim-demos.md, "To make", 4).  R1853, on R1804: what a read of K places misses, its quantization loss, is just what further reads would bring.
+  // A thing stands on a ring.  A read of K has 2K places right round, and home goes to the middle of the one the thing is in.  Read again and that place is cut
+  // in the middle, home steps to the middle of one half or the other, and K has doubled.
+  //   The ring: a straight line is laid across each place.  All of them together, against the ring, squared, is what is held: how wide the gap is between the discrete and the
+  //     continuous.  By K = 8 it can hardly be seen.  Home is as long as the mean of every needle there could be in its place, sinc(π/2K) of the way to the ring.
+  //   The bars: the whole, and what is left of it drawn out to full width, again and again.  Each read brings a little under three quarters of what was left, nearer to it each time, and so about a quarter of what
+  //     the last one brought.  However far down, the same picture, and never the end.
+  //   The rows: home's steps, each half the last, those still to come pale.  What is held is the product of cos² of all of them (Viète 1593; the bits say nothing of each other, Kac 1959).
+  // Taken away: that the cut is in the middle.  At a third or a tenth a read is less than a whole bit, more is left each time, a third and nearly three quarters, and the steps
+  // are no longer halves.
+  // K = 1 is here for the start, the half the thing is in, which no count of bits has in it; a read has 2 places or more.  It is said of a sharp read and a thing that holds still, and these halvings are not the
+  // steps of the first page's write, whose places are narrower (R1857).  Shown and not shown are worked from the widths alone; runs/halvings/check.py has the product.
+  var $ = function (id) { return document.getElementById(id); }, css = function (v) { return 'var(' + v + ')'; }, f1 = function (x) { return x.toFixed(1); }, TAU = 2 * Math.PI;
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches, q = new URLSearchParams(location.search);
+  var MOST = 6, ROWS = 7, st = { n: 1, cut: 0.5, at: 0.137, u: 1, from: 0, on: false, wait: 0 };       // at: a part of once round, from the top
+
+  // ── THE PLACES: two halves, each cut n times, all of them alike in how ──
+  function edges(n) { var E = [-0.25, 0.25, 0.75], c = st.cut; for (var k = 0; k < n; k++) { var o = []; for (var i = 0; i + 1 < E.length; i++) o.push(E[i], E[i] + (E[i + 1] - E[i]) * c); o.push(E[E.length - 1]); E = o; } return E; }
+  function kept(n, x) { x = x == null ? st.at : x; var lo = x < 0.25 ? -0.25 : 0.25, hi = lo + 0.5; for (var k = 0; k < n; k++) { var m = lo + (hi - lo) * st.cut; if (x < m) hi = m; else lo = m; } return [lo, hi]; }
+  function sinc(x) { return x === 0 ? 1 : Math.sin(x) / x; }
+  // what is held after n cuts: over all the places, by how wide each is, the square of the mean needle in it
+  function held(n) { var s = 0, c = st.cut, w = 1; for (var k = 0; k <= n; k++) { s += w * Math.pow(c, k) * Math.pow(1 - c, n - k) * Math.pow(sinc(Math.PI / 2 * Math.pow(c, k) * Math.pow(1 - c, n - k)), 2); w = w * (n - k) / (k + 1); } return s; }
+
+  // ── THE RING ──
+  var G = $('ring'), CX = 200, CY = 200, RAD = 172;
+  function P(x, r) { return [CX + RAD * r * Math.sin(TAU * x), CY - RAD * r * Math.cos(TAU * x)]; }
+  function xy(p) { return f1(p[0]) + ' ' + f1(p[1]); }
+  function mix(a, b, t) { return a + (b - a) * t; }
+  function drawRing() { var n = st.n, up = st.from <= n, E = edges(Math.max(n, st.from)), e = up ? st.u : 1 - st.u, o = '', low = Math.min(n, st.from), step = Math.pow(2, Math.max(n, st.from) - low), pts = [];
+    if (step === 1) pts = E.map(function (x) { return P(x, 1); }); else for (var i = 0; i + 1 < E.length; i++) { var a = Math.floor(i / step) * step, A = P(E[a], 1), Z = P(E[a + step], 1); if (i === a) { pts.push(A); continue; } var t = (E[i] - E[a]) / (E[a + step] - E[a]), h = P(E[i], 1); pts.push([mix(mix(A[0], Z[0], t), h[0], e), mix(mix(A[1], Z[1], t), h[1], e)]); }
+    var k = kept(n), was = kept(st.from), s = st.u, lo = mix(was[0], k[0], s), hi = mix(was[1], k[1], s), mid = (lo + hi) / 2, len = mix(sinc(Math.PI * (was[1] - was[0])), sinc(Math.PI * (k[1] - k[0])), s), far = hi - lo > 0.5 ? 1 : 0;
+    o += '<circle cx="' + CX + '" cy="' + CY + '" r="' + RAD + '" fill="' + css('--fg') + '" opacity="0.8"/><path d="M' + pts.map(xy).join('L') + 'Z" fill="' + css('--panel') + '"/>';   // the gap between the ring and the lines is what shows dark
+    o += '<path d="M' + CX + ' ' + CY + 'L' + xy(P(lo, 1)) + 'A' + RAD + ' ' + RAD + ' 0 ' + far + ' 1 ' + xy(P(hi, 1)) + 'Z" fill="' + css('--line') + '" opacity="0.28"/>';
+    if (E.length <= 34) for (i = 0; i + 1 < E.length; i++) if (step === 1 || i % step === 0 || e > 0.5) o += '<path d="M' + xy(P(E[i], 1)) + 'L' + xy(P(E[i], 0.93)) + '" stroke="' + css('--line') + '" stroke-width="2"/>';
+    var tip = P(mid, len - 0.012), wing = function (d) { var a = TAU * mid, x = 0.075, y = d * 0.036; return [tip[0] - RAD * (x * Math.sin(a) - y * Math.cos(a)), tip[1] + RAD * (x * Math.cos(a) + y * Math.sin(a))]; };
+    o += '<path d="M' + CX + ' ' + CY + 'L' + xy(P(mid, len - 0.07)) + '" stroke="' + css('--fg') + '" stroke-width="5" stroke-linecap="round"/><path d="M' + xy(tip) + 'L' + xy(wing(1)) + 'L' + xy(wing(-1)) + 'Z" fill="' + css('--fg') + '"/><circle cx="' + CX + '" cy="' + CY + '" r="4.5" fill="' + css('--fg') + '"/>';
+    var T = P(st.at, 1); G.innerHTML = o + '<circle cx="' + f1(T[0]) + '" cy="' + f1(T[1]) + '" r="12" fill="' + css('--fg') + '" stroke="' + css('--panel') + '" stroke-width="4"/>'; }
+
+  // ── WHAT IS LEFT, drawn out again and again ──
+  function drawLeft() { var W = 440, H = 400, TALL = 32, GAP = (H - 8 - ROWS * TALL) / (ROWS - 1), o = ''; for (var j = 0; j < ROWS; j++) { var y = 4 + j * (TALL + GAP), was = j ? held(j - 1) : 0, part = (held(j) - was) / (1 - was), x = 4 + (W - 8) * part, t = j <= Math.min(st.n, st.from) ? 1 : j <= Math.max(st.n, st.from) ? (st.n >= st.from ? st.u : 1 - st.u) : 0;
+      o += '<rect x="4" y="' + f1(y) + '" width="' + (W - 8) + '" height="' + TALL + '" fill="' + css('--faint') + '"/><rect x="4" y="' + f1(y) + '" width="' + f1((x - 4) * t) + '" height="' + TALL + '" fill="' + css('--fg') + '"/><path d="M' + f1(x) + ' ' + f1(y) + 'v' + TALL + '" stroke="' + css(t > 0.99 ? '--panel' : '--line') + '" stroke-width="2"/>';
+      if (j + 1 < ROWS) o += '<path d="M' + f1(x) + ' ' + f1(y + TALL) + 'L4 ' + f1(y + TALL + GAP) + 'H' + (W - 4) + 'V' + f1(y + TALL) + 'Z" fill="' + css('--faint') + '" opacity="0.5"/><path d="M' + f1(x) + ' ' + f1(y + TALL) + 'L4 ' + f1(y + TALL + GAP) + '" stroke="' + css('--line') + '" stroke-width="1.2"/>'; }
+    $('left').innerHTML = o; }
+
+  // ── HOME'S STEPS: the half the thing is in, laid straight ──
+  var C = $('cuts'), W = 860, TALL = 26, GAP = 12, TOP = 26;
+  function X(x) { var lo = st.at < 0.25 ? -0.25 : 0.25; return 10 + (W - 20) * (x - lo) / 0.5; }
+  function drawCuts() { W = C.parentNode.clientWidth < 560 ? 420 : 860; var o = '', H = TOP + ROWS * (TALL + GAP), last = null, x = X(st.at); C.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+    for (var j = 0; j < ROWS; j++) { var y = TOP + j * (TALL + GAP), E = edges(j).filter(function (e) { var l = st.at < 0.25 ? -0.25 : 0.25; return e >= l - 1e-9 && e <= l + 0.5 + 1e-9; }), k = kept(j), done = j <= st.n; o += '<rect x="10" y="' + y + '" width="' + (W - 20) + '" height="' + TALL + '" fill="' + css('--faint') + '" opacity="' + (done ? 1 : 0.5) + '"/>';
+      if (done) o += '<rect x="' + f1(X(k[0])) + '" y="' + y + '" width="' + f1(Math.max(1.5, X(k[1]) - X(k[0]))) + '" height="' + TALL + '" fill="' + css('--line') + '"/>';
+      for (var i = 1; i + 1 < E.length; i++) if (X(E[i + 1]) - X(E[i]) > 3 || X(E[i]) - X(E[i - 1]) > 3) o += '<path d="M' + f1(X(E[i])) + ' ' + y + 'v' + TALL + '" stroke="' + css('--panel') + '" stroke-width="1.5" opacity="' + (done ? 1 : 0.7) + '"/>'; }
+    for (j = 0; j < ROWS; j++) { y = TOP + j * (TALL + GAP) + TALL / 2; k = kept(j); var h = X((k[0] + k[1]) / 2), show = j <= st.n ? 1 : 0.35; if (last) o += '<path d="M' + f1(last[0]) + ' ' + last[1] + 'V' + f1(y) + 'H' + f1(h) + '" fill="none" stroke="' + css('--fg') + '" stroke-width="3" stroke-linejoin="round" opacity="' + show + '"/>'; last = [h, y]; }
+    for (j = 0; j < ROWS; j++) { y = TOP + j * (TALL + GAP) + TALL / 2; k = kept(j); h = X((k[0] + k[1]) / 2); o += '<circle cx="' + f1(h) + '" cy="' + y + '" r="6.5" fill="' + css('--panel') + '" stroke="' + css(j <= st.n ? '--fg' : '--line') + '" stroke-width="3"/>'; }
+    C.innerHTML = o + '<path d="M' + f1(x) + ' 18V' + (H - GAP) + '" stroke="' + css('--fg') + '" stroke-width="1.2" stroke-dasharray="2 5"/><circle cx="' + f1(x) + '" cy="11" r="8" fill="' + css('--fg') + '"/>'; C.setAttribute('aria-valuenow', Math.round(1000 * (((st.at + 0.25) % 0.5) / 0.5))); }
+
+  // ── THE CONTROLS ──
+  function draw() { drawRing(); drawLeft(); drawCuts(); }
+  function press(id, v) { Array.prototype.forEach.call($(id).querySelectorAll('button'), function (b) { b.setAttribute('aria-pressed', String(Math.abs(b.dataset.v - v) < 0.01)); }); }
+  function read(n, now) { n = Math.max(0, Math.min(MOST, n)); st.from = now ? n : st.n; st.n = n; st.u = now || calm ? 1 : 0; press('segN', n); draw(); if (st.u < 1) begin(); }
+  function put(x) { x = ((x + 0.25) % 1 + 1) % 1 - 0.25; st.at = x; st.from = st.n; st.u = 1; draw(); }
+  function cut(c) { st.cut = c; press('segC', c); st.from = st.n; st.u = 1; draw(); }
+  var going = false, last = 0; function begin() { if (!going) { going = true; last = 0; requestAnimationFrame(tock); } }
+  function tock(t) { var d = last ? Math.min(60, t - last) : 0; last = t; if (st.u < 1) { st.u = Math.min(1, st.u + d / 700); drawRing(); drawLeft(); }
+    if (st.on && st.u >= 1) { st.wait += d; if (st.wait > (st.n === MOST ? 2600 : 1100)) { st.wait = 0; if (st.n === MOST) { put(st.at + 0.381966); read(0, true); } else read(st.n + 1); } }
+    if (st.on || st.u < 1) requestAnimationFrame(tock); else going = false; }
+  function run(yes) { st.on = yes; st.wait = 0; $('bPlay').textContent = yes ? 'Stop' : 'Play'; if (yes) begin(); }
+  $('segN').addEventListener('click', function (e) { var v = e.target.dataset.v; if (v != null) { run(false); read(+v); } });
+  $('segC').addEventListener('click', function (e) { var v = +e.target.dataset.v; if (v) cut(v === 0.3333 ? 1 / 3 : v); });
+  $('bPlay').addEventListener('click', function () { run(!st.on); });
+  (function () { var on = false, to = function (e) { var m = G.getScreenCTM(); put(Math.atan2((e.clientX - m.e) / m.a - CX, CY - (e.clientY - m.f) / m.d) / TAU); };
+    G.addEventListener('pointerdown', function (e) { on = true; run(false); try { G.setPointerCapture(e.pointerId); } catch (_) {} e.preventDefault(); to(e); }); G.addEventListener('pointermove', function (e) { if (on) to(e); }); ['pointerup', 'pointercancel'].forEach(function (k) { G.addEventListener(k, function () { on = false; }); }); })();
+  C.addEventListener('click', function (e) { var m = C.getScreenCTM(), x = (e.clientX - m.e) / m.a, r = Math.floor(((e.clientY - m.f) / m.d - TOP + GAP / 2) / (TALL + GAP)), lo = st.at < 0.25 ? -0.25 : 0.25; run(false); put(lo + 0.5 * Math.max(0.001, Math.min(0.999, (x - 10) / (W - 20)))); if (r >= 0 && r < ROWS && r !== st.n) read(r); });
+  C.addEventListener('keydown', function (e) { var d = { ArrowRight: 0.004, ArrowLeft: -0.004 }[e.key], r = { ArrowDown: 1, ArrowUp: -1 }[e.key]; if (d) { run(false); put(st.at + d); } else if (r) { run(false); read(st.n + r); } else return; e.preventDefault(); });
+  window.addEventListener('resize', drawCuts);
+
+  var c = q.get('cut'), a = parseFloat(q.get('at')), K = +q.get('K'); if (c === 'third') st.cut = 1 / 3; if (c === 'tenth') st.cut = 0.1; if (a >= 0 && a <= 1) st.at = a >= 0.75 ? a - 1 : a;
+  if (K && Math.log2(K) % 1 === 0 && K <= 64) st.n = Math.log2(K); press('segC', st.cut); read(st.n, true); run(!calm && q.get('go') !== '0');
+  window.__steps = { state: st, read: read, put: put, cut: cut, held: held, kept: kept, edges: edges, run: run };
+})();
+</script>
+</body>
+</html>
