@@ -1504,3 +1504,6 @@ bursts in, C4.36 added. The state page is unchanged: no premise, limit or item f
 *25 December 2026: what a beat is for (Tom: "yes, look for the rule"). §5 has a new passage of that name and C5.60 is
 added. The open question in the first page's row for no beat between reads is answered there; nothing else on that
 page is changed.*
+
+*25 December 2026: a beat is for rests alone (Tom: "yes"; R1866). The tag is added at §5's "What a beat is for" and
+the first page's row, and the open question on a tick has two sentences more. No claim changed.*

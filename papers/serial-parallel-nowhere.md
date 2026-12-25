@@ -10643,6 +10643,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1866** (25 Dec 2026; Tom, asked whether to record this wording as a ruling: "yes"). **A beat is for rests
+  alone. While a thing goes on without a jump, the order of the places it comes to is enough; with no beat, a rest
+  leaves nothing in the record. The beats need not be even, nor their length known.** That a rest leaves nothing is
+  exact. With a beat one rule tells a thing that moves and one that holds still: a read at a beat or when the thing
+  has gone one place from home, whichever is first, and the next places as wide as home has gone since the last
+  beat. It is no better write, and the first page keeps its own. The beat, and that a leaving brings a read, are put
+  in. On R1862 and R1788. `plans/one-write.md`, `runs/one-write/check.py`. No new number (R1698).
 - **R1865** (25 Dec 2026; Tom, asked whether to record the falling body and correct the fourth root in §5: "yes").
   **The three parts of R1861 are met together in one plain case. A body pulled by a wide flat sheet goes by 1, 3, 5,
   7, its speed keeps the pulls added up, and the pull turns when it has passed; if the sheet takes a share of its
@@ -15257,6 +15264,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   as a starting point"; `plans/cmt-plan.md`, `runs/cmt/`). A comet's kept energy sets its next wait: D1 to D5 stand on the
   thirty passages of Halley's comet, 25 of them dates worked back by mechanics, so the test by sightings alone is five waits.
   A reproduction, no ruling. It never closes in, nothing being lost.
+- **R1866 recorded** (25 Dec 2026; Tom: "yes"): *Reads and Writes* §5 "What a beat is for", the first page's row for
+  no beat between reads and the open question on a tick; C5.60; the state page; both rules files;
+  `plans/one-write.md`.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

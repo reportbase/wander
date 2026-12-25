@@ -1,7 +1,7 @@
 # One write for a thing that moves and one that holds still
 
 *25 December 2026 (Claude; Tom: "yes, look for the rule"). Exact mathematics and paths made for it, so no predictions
-were written. No measured data and no evidence about the world. Nothing ruled. `runs/one-write/check.py`, two
+were written. No measured data and no evidence about the world. Ruled the same day (R1866). `runs/one-write/check.py`, two
 seconds.*
 
 **The answer.** Yes, with a beat, and never without one. The rule is the first page's third clause with "the step home
@@ -49,3 +49,10 @@ The last column goes as one over the reads for a path by chance and one over the
 That it is the better write, or that the first page should change. That anything in the world does it. A jump inside a
 beat was not run: the places are all there, and home goes to the middle of the one it is in. Answers that lean, the
 ring and a whole K were not worked.
+
+## Ruled, 25 December 2026 (R1866)
+
+Tom, asked whether to record this wording: "yes".
+
+> A beat is for rests alone. While a thing goes on without a jump, the order of the places it comes to is enough; with
+> no beat, a rest leaves nothing in the record. The beats need not be even, nor their length known.
