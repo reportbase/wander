@@ -2300,7 +2300,11 @@ The pace asks for no middle. The reads do only if the reader takes both sides of
 middle one crossing is long and the next short, and the reader can keep how long each lasted the last time round and
 set its waits by that. On the same recordings, read again, keeping then does better on all twelve pendulums with room,
 and a home a twentieth out costs the crane's reads next to nothing (`runs/swb/own_home_seen.py`; a perfect swing,
-computed, `runs/swb/own_home.py`). So the reads ask for no middle, only for how long each side lasts.
+computed, `runs/swb/own_home.py`). That is whole only for a swing that loses nothing. As one dies down, its long side
+is longer still the next time round. Said beforehand of a bridge deck let go on springs, the second of two
+(Martínez-López and others 2026), it was killed in part. With home off by a fifth the miss is 0.30 of what it is with
+the two sides taken alike, but it is still 1.75 times the miss with home not off, and 1.7 at most was foretold. So the
+limit moves out, from a twentieth of the width to past a tenth, and does not go.
 
 *The dying down.* A wide swing's pace changes as it dies down. One read from 142 degrees down (Kaheman and others
 2022), by the pace of its last crossing, has the first 3 bits of 8 right at least half the time while it swings past
@@ -6340,6 +6344,9 @@ order, the map from the records and the checklist of what must survive are in `p
 - Lindstrom, P. (2019). Universal coding of the reals using bisection. *CoNGA '19*, ACM. (§3 read.)
 - Martens, E. A., Watanabe, S. and Bohr, T. (2012). Model for polygonal hydraulic jumps. *Physical Review E* 85,
   036316. (Opened as arXiv 1111.4599.)
+- Martínez-López, G., Aldereguía Sánchez, C., Roncallo, L., Piccardo, G., Wüchner, R., Repetto, M. P. and Lázaro, C.
+  (2026). *Free-vibration wind tunnel tests of a distortionable bridge deck cross-section (ERIES-DisDeck)*. Zenodo,
+  doi:10.5281/zenodo.20377039. (The data read.)
 - Martins, N. C. (2006). Finite gain l_p stabilization is impossible by bit-rate constrained feedback. *Hybrid
   Systems: Computation and Control*, Lecture Notes in Computer Science 3927, 451–459. (Not opened; its result as
   Liberzon and Nešić 2007 and Sharon and Liberzon 2012 give it.)

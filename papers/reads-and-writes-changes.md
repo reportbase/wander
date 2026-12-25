@@ -1542,3 +1542,9 @@ and "What it leaves out" is shorter. C5.64 is added. The first page is not chang
 R1869). In §5 "Two writes, two questions" the record is no longer said to ask for something that stays put: a start
 knocked less than home is enough. Three paragraphs say how much less, what could be it, and a case and a warning.
 C5.62 is reworded, C5.65 and three references are added. The first page is not changed.*
+
+*25 December 2026: how far the long and the short go (Tom: "yes, replace the sentence in section 5"). §5 "A swing read
+so" had said the reads ask for no middle, only for how long each side lasts. SWB run 6, said beforehand of a bridge
+deck nobody had opened, killed that in part, and the sentence is replaced: the limit moves out, from a twentieth of the
+width to past a tenth, and does not go. C5.59 and the state page follow, and one reference is added. The first page is
+not changed and nothing is ruled.*

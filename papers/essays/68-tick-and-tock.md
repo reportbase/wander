@@ -98,6 +98,10 @@ So let the reader keep the two apart, and take each side of home to last as long
 home can be anywhere the swing passes. Timed over five rounds, keeping beat waits set beforehand on all twelve of the
 string pendulums that had room for the reads. The paper was put right the same day.
 
+*(25 December 2026, later: "anywhere" holds only of a swing that loses nothing. Tried beforehand on a bridge deck let go
+on springs, home a fifth off still cost 1.75 times the miss of home not off, where 1.7 at most had been said. As a swing
+dies down its long side is longer still the next time round. The limit moves out past a tenth, and does not go.)*
+
 ## Four readers
 
 For this essay I went back to the swings where the trouble began, the thirty rods and the wide arm, and read them
@@ -156,7 +160,7 @@ That is a reading of these runs and not a ruling.
 - *A whole byte.* Seven bits of the eight is the nearest any measured swing has come.
 - *That the last two readers hold on swings nobody has opened.* The table above was made after the fact, on swings
   already read. Another session has said beforehand what the third should do on a bridge deck hung in a wind tunnel,
-  where the wind itself moves home off, and it has not been run as I write. The fourth is still to be foretold
+  where the wind itself moves home off. It has been run since, and was killed in part, as noted above. The fourth is still to be foretold
   somewhere. It wants a wide swing, and there is only the one from past 90 degrees, which has now been read many
   times.
 - *A write.* The places were kept by a program, afterward, on recordings. That is bookkeeping about a swing (R1746).
