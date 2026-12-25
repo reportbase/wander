@@ -1,0 +1,15 @@
+RUB. Six pushes one way: 1.00 3.00 5.00 7.00 9.00 11.00 | five back: -0.50 -1.50 -2.50 -3.50 -4.50 | on again: 0.50 1.50 2.50 3.50 4.50 13.00 15.00
+Off before a read, in spreads of the move. The best step, told, gives 1.26, and shares picked freely 1.44
+              0.25        1        4       16       64      256     1024
+one           2.52     1.26     2.98    12.16    27.08    33.12    34.82
+glide        96.09    49.51    32.38    29.63    26.51    29.22    30.27
+drag          2.92     1.46     1.89     5.97    20.65    30.98    34.24
+rub           4.88     2.44     1.85     2.07     2.95     4.48     7.08
+shares        1.44     1.44     1.44     1.44     1.44     1.44     1.45
+rub over the fourth root of sigma: 1.03 1.04 1.12 1.25
+rub, other ways of moving:
+  by a bell                      2.46     1.86     2.08     2.97     4.52
+  all of one size                2.32     1.76     2.00     2.85     4.46
+  evenly up to a most            2.45     1.84     2.05     2.95     4.56
+  resting nine reads in ten      2.08     1.87     2.29     3.15     4.60
+rub, only so many strengths, sigma 64: strongest 4: 6.08, 8: 3.56, 16: 2.97, 32: 2.96, 64: 2.97
