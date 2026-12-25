@@ -1,3 +1,19 @@
+*`swing-byte.html`, a made swing that is not perfect (25 Dec 2026, Tom: "return to the demo", then "yes, add all three to the byte
+demo").* What the measured swings taught (SWB runs 2 to 6), to be put in by hand on the made one. **Home can be dragged** along the path, a
+quarter of the width either way (arrow keys too; "Home in the middle" puts it back). The swing is then longer on one side of home than
+on the other, and the byte goes wrong. **The pace told by side**, already there for the measured swings (the third thing asked for, a wait by how
+long each side of home lasted the last time round), now goes for the made one too, and brings it back. **The swing can die down**, a
+hundredth of its width a crossing, drawn out again at half its width, and part of the byte goes again. The path is painted from home,
+as a measured swing's is, so the ring, the slider and the path agree. While the made swing is uneven the 256 squares are as full as a place comes
+back right, and no byte begins until the crossings its pace is told by are behind it. Home is fixed on the measured swings, whose
+crossings are all the page has. **Put right on the way:** since the slider went in the dark bars of the eight sweeps had been gone, the slider's name (`bar`)
+having taken their function's; it is `part` now. Checked in the page: 256 of 256 with home in the middle, still or dying down, and
+by side with home off to either side; 2 by the last crossing; 118 to 132 by side as it begins to die down with home off by 0.05, and 83 near half its
+width; `runs/swing-byte/uneven.py` finds the same by SWB's own reader (256, 2, 132, 78.5). The measured swings' reads are what they were, 39,024 bytes alike to
+the last place. Also dragging, keys, the slider with home off, a phone's width, and a run past the wrap at 4,096 crossings. A step of a drag
+takes about 9 ms. Params `home` (−0.25 to 0.25), `dies=1`, and `pace` for the made swing too; hook adds `home`, `dies`, `made`. A demonstration, never
+evidence; no text on it, no ruling, and nothing in the paper was changed. Account `plans/swing-byte.md`, "A made swing that is not perfect".
+
 *`swing-byte.html`, a slider for a + b = 1 (25 Dec 2026, Tom: "show a linear slider that shows a+b=1").* Under the swing is the shared bar and divider (`DIVIDER.scroll`): blue as long as a is, red as long as b is, the two the
 whole bar wherever the swing stands, all a at a top, all b at home, half and half over the gold mark at the nexus. The swing drives it over and back once a crossing. Taken hold of, or moved by the arrow keys, it puts the swing where the divider
 is, on the side it was on, and lets it go there; the eight reads then begin again. It works on the measured swings too. Its handle is the full dot, the swing's mark on this page. No text on it, no ruling.
