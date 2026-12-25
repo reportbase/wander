@@ -117,9 +117,10 @@ beforehand on all thirty rods, where by the last crossing it did so on 11.
 
 The last row surprised me most. I had been calling the dying down the thing that nothing could be done about, short of
 knowing how wide the swing was in degrees. It can be had from four crossings and no degrees. From 45 degrees to 20 the
-first 7 bits of the 8 are then right at least half the time, and the whole byte 44 times in a hundred. On the strings
-this reader does worse than the two above it, because the camera's times are rough, and a difference of rough times is
-rougher still.
+first 7 bits of the 8 are then right at least half the time, and the whole byte 44 times in a hundred. Past 90 it
+helps too, but waits set beforehand gain as much by it, so there it is not the keeping that does better. On the
+strings this reader does worse than the two above it, because the camera's times are rough, and a difference of rough
+times is rougher still.
 
 So there is no best row. Each is right for the swing that keeps the thing it takes to be the same.
 
