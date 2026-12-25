@@ -27,10 +27,10 @@ holds: title, controls and figures, no text.
 | **Put in 4.** The 1 is a length | `read-back.html` | yes: the length not given, or given wrong; the two moved without the drawing |
 | What lies across; any two reads cross in one place | `reads-cross.html` | yes: none negative, the triangle alone |
 | No place is preferred | `any-centre.html` | no. This said "yes: the two buckets' rule" until later the same day. Two buckets look the same from every centre too (§3), so they break the density and not this |
-| No member is preferred, and neither has a size | `tipping.html`, `plank.html`, both sides made ten times as large | no |
-| The nexus | `plank.html`: gravity finds it, or two gases do | no |
+| No member is preferred, and neither has a size | `tipping.html`, `plank.html`, both sides made ten times as large | yes, on `tipping.html`: one a counted as two b |
+| The nexus | `plank.html`: gravity finds it, or two gases do | yes: what acts on both acting twice as hard on a |
 | Mixture | `two-swings.html` | yes |
-| The turn, and the ring the K places make | `join.html` | no |
+| The turn, and the ring the K places make | `join.html` | yes, the ring: the join cut |
 | The density, and no other | `any-centre.html`, `swing.html` | yes: a and b as two buckets, whose density has no peak at its centre; a cut that is right at some K and at no others |
 | The bit | `swing-byte.html` | yes: the same wait every time; home off the middle |
 | The quantization loss | `steps-to-come.html` (`nested-levels.html` and `snap-path.html` use it) | yes: places not cut in the middle |
@@ -283,3 +283,22 @@ are counted from one horizon through home to the other, as in §5's "The same on
 
 **Checked.** At each K, 4,000 places of the hand at random: up to six reads handed over against one read of Kⁿ places, worked in whole numbers, the same place every time; the last place by a move, 40 reads, never under 1/2K and home back after every two; all the places, 1/K halved at each read, and at K = 2 the handover's own places. The minute hand against each of the 43,200 seconds of the half day.
 How long a place holds, by the page's own test, from 400 at random: 0.93 to 1.02 of half a place in the first five dials. `npm test` was not run.
+
+## 12. Three more parts to take away (`tipping.html`, `plank.html`, `join.html`)
+
+25 December (Tom, asked whether to add a button for each of three first-page claims that had a demo and nothing to take away: "yes"). With these, every claim on the first page's table has one, but two: that no place is preferred, which the two buckets turned out not to break, and the last, whose claim is that nothing breaks. The list at the top of `demos.html` opens each of the three both ways.
+
+**One name preferred** (`tipping.html`; the first page's row of that name; R1761, R1709). The lower beam can have its pair's names swapped, the same two piles staying where they are. While one a counts as one b, its record is the upper's, move for move. Count one a as two b and the two part: the same piles, and where they are level hangs on what they are called. Two equal piles
+then rest at 1/3 and at 2/3, and neither at the middle, where a = b. Making the pair ten times as large still changes nothing. So that test does not tell a preferred name, and only swapping them does. That neither has a size has nothing to take away here.
+
+**What acts on both, acting unlike** (`plank.html`; §5a; R1753, R1756, R1765). It can act twice as hard on a: something else pulls on a as well, or a's gas is kept twice as hot. The pulls come level as before, and the thumb rests at b/(2a + b) from a's end where it was b/(a + b), off the gold. Both ten times as large rests at the same wrong place, and nothing at rest tells it is wrong. The second pair has the same button.
+Arrows show how hard it acts on one of each, and stand there from the start.
+
+**The join cut** (`join.html`; §5, "The join"; R1704, R1736). The last place has no next. K things are laid and the next has nowhere to go, at the same thing under both paints, whatever the paint's length and at every K. Joined, a paint of any length is laid.
+
+**What is put in.** The two, which is only the pages' number. That a's gas stays hot, so the wall lets no warmth through. That a cut ring goes no further. It could also go on past all b, and is then a round of 2K places and not of K (R1735), which is not shown.
+
+**What they do not show.** Why no member is preferred, or why the K places close: those come out of what is put in for the read, by an argument (R1830), and of a finite K (§5). Nor what in the world acts on both alike, which is not said (§5a).
+
+**Checked.** `runs/read-alone/unequal.py`, in symbols and fractions: the plank's motion with unlike pulls, where it and the wall rest and that they come back there, and the 144 pairs of piles from 1 to 12. The pages against it: names swapped and one a as one b, 144 records of 144 alike; one a as two b, none alike, and each beam within 3 parts in 100,000 of its share. The plank and the tube, 32 settings, at rest within 10⁻¹⁴
+of theirs. The cut ring stops at K at each of 7 K and 4 paint lengths. With nothing taken away the beams and the rings are drawn as they were. `npm test` was not run.
