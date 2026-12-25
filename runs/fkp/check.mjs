@@ -3,7 +3,8 @@
 // throttle, both modes) and its searched panel's miss rate, then the found panel's settled K, q_h and whole's miss rate
 // (window.__nest.found, 40,000 acts, five seeds, means over the seeds; K and q_h geometric), and the composition law's
 // handed criterion. Run: node runs/fkp/check.mjs | diff - runs/fkp/run1.txt
-import { chromium } from 'playwright';
+import { createRequire } from 'module';
+const { chromium } = createRequire(import.meta.url)('playwright');   // the installed copy, found by require
 import { fileURLToPath, pathToFileURL } from 'url';
 import path from 'path';
 const here = path.dirname(fileURLToPath(import.meta.url));
