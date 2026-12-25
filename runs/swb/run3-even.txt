@@ -1,0 +1,16 @@
+the app's zero off by, degrees; the miss there and back, by five kept, by five beforehand, crossings begun in: from the app's zero | from the even line
+  dados-quarto-esfera-23.5cm       -1.46    17.4  17.7  15.9   47  |   7.6   4.9   6.3    9
+  dados-quarto-esfera-28.8cm       -1.23    12.0  11.7  10.1   83  |   5.3   2.9   4.4   92
+  dados-quarto-esfera-34.2cm       +0.10     3.6   2.1   4.2   62  |   3.7   2.0   4.1   62
+  dados-quarto-esfera-37.3cm       -0.40     4.0   3.4   4.3   15  |   2.6   1.5   4.1   15
+  dados-quarto-esfera-40.2cm       -0.28     7.6   6.9   3.9    2  |                   0   
+  dados-quarto-esfera-46.6cm       +0.59     7.1   6.1   5.6   69  |   5.3   3.7   4.7   69
+  dados-quarto-esfera-51.7cm       +1.28    11.4  11.3   9.3   64  |   3.8   2.3   4.1   64
+  dados-quarto-esfera-57.3cm       +0.63     4.8   3.6   5.2   59  |   5.3   5.1   5.6   59
+  dados-quarto-esfera-61.5cm       +0.44     4.5   3.3   4.7   59  |   4.7   3.1   4.4   59
+  dados-quarto-esfera-63.3_v1cm    -0.67     5.1   4.8   5.6   56  |   2.7   1.6   4.1   56
+  dados-quarto-esfera-63.3_v2cm    +0.03     3.1   2.7   4.3   57  |   3.0   2.5   4.3   57
+  dados-quarto-esfera-69cm         -1.00     6.8   7.1   6.1   72  |   2.3   1.6   4.1   72
+  L=45.8cm                         +0.34     2.6   2.5   4.1   83  |   1.8   0.8   3.9   83
+from the app's zero: kept, there and back 5.5 (bits 4), kept, by five there-and-backs 4.6 (bits 4), beforehand, by five there-and-backs 5.6 (bits 4); keeping misses less in 7 of 13
+from the even line: kept, there and back 3.5 (bits 5), kept, by five there-and-backs 2.3 (bits 5), beforehand, by five there-and-backs 4.3 (bits 4); keeping misses less in 12 of 12

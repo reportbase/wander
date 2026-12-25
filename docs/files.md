@@ -55,7 +55,8 @@ pendulums seen by a camera (de Souza, Maia and de Andrade 2025, Zenodo 15569631,
 nobody put right. Five predictions, S1 to S5: a there-and-back halves the miss, three crossings do worse than two, and keeping
 pays once the pace is right. All five stand, S4 by a hair: 5.5 of 512 there and back, 28.1 by one crossing, 12.8 by three. One by
 one, keeping wins on the seven swings whose home was within about a twentieth of the width and loses on most of the rest; `home_off.py` works
-the same limit out for a perfect swing, 4 to 5 hundredths at eight reads. Their md5s are in the script.
+the same limit out for a perfect swing, 4 to 5 hundredths at eight reads, and with home put right (`run3_even.py`) keeping wins on all twelve
+that have room. Their md5s are in the script.
 Runs 4 and 5 (the same day; Tom: "yes, run the crane test"; `run4.py`, `run5.py`, `run4_after.py`, `run5_after.py` and their
 outputs): a load under a gantry crane, left swinging when the trolley stops (AlSaibie, Alfares and Alhazza, Zenodo 23877854,
 CC BY 4.0). A poor clock alone favours a there-and-back, so the middle was put off on purpose. Run 4, the short pendulum, is

@@ -578,3 +578,13 @@ rig that is wrong by itself, which is what run 3 asks. The usual account of a cl
 (R1698).
 
 **What is left.** A free swing from past 90 degrees that nobody here has opened. (Run 3 was run after this, and is above.)
+
+### Run 3 with home put right (25 December 2026; after the fact, no verdict changes by it; `runs/swb/run3_even.py`, `runs/swb/run3-even.txt`)
+
+Two sessions ran run 3 at the same time from the merged script, and `run3.txt` came out the same to the last digit. The account above is the
+first one merged. This is the one thing the second had that it does not.
+
+*Is it home that sets the limit, on these very swings?* Read the thirteen again with home on the line where a crossing one way takes as long as one the
+other. Keeping then misses less than waits set beforehand in all twelve that have room, 2.3 against 4.3 places of 512. The five of them that
+had lost from the app's zero all win. So what cost them was home and not the camera, as the perfect swing had said. The even line is known only from the
+whole swing, so this is a floor and no way of reading.
