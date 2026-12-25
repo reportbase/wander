@@ -1313,3 +1313,10 @@ out of strong light, and a long layer's breaks are chosen by flaws. A like thing
 leans. The four passages that find the keeping done once are named, the table's row for a next read not taken from
 what is kept points to the grain and the layer, and numbers are marked before or after a read. C5.35, C5.37 to C5.41
 follow. No ruling's main claim changed; no new number (R1698).*
+
+*25 December 2026: R1854's account put right (Tom: "yes, have a second Claude check R1854 from scratch"). §5 "K from
+home's last step" called the loss exact, between a twelfth and a ninth of what the move takes, under any law. That
+asks more than the rule gives. It is now computed, 0.086 to 0.128 where no move is told by the ones before, and
+outside that for moves in a pattern. Also put right: that no rule can miss less than the move, that every read of a
+still thing leaves a bit, and the comparison with K = 2, which left out how many bits each has. The first page, its
+table, C5.43 and the state page follow. Goodman and Gersho 1974 is in the references. No premise moved.*

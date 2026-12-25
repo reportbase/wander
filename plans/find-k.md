@@ -1,5 +1,8 @@
 # The write can find K from home's last step
 
+*Read "What the second check found", at the end, first: the band of M/12 to M/9 below is not exact for this rule, and
+some other lines are too wide.*
+
 *25 December 2026. Tom: "the write could use this information to figure out k"; then "yes, work out the ruling that
 the write can find K". Ruled (R1854). Script: `runs/find-k/check.py` (five seconds). It takes the place of the rule in
 `plans/j-write.md`, which ran away for a thing that mostly rests.*
@@ -101,3 +104,29 @@ loss is held to one part of the move. The one part is the choice that is left.
 > is that a place is as wide as the step, which is a ratio, and that K may change from read to read with all its
 > places there. A narrower place makes the loss smaller, and how small is enough is not the loss's to say. That
 > anything in the world does this is not shown. The mathematics is known in signal coding.
+
+## What the second check found
+
+*25 December 2026. Tom: "yes, have a second Claude check R1854 from scratch". It worked the rule out before it read
+this note. What it found was run again here, `runs/find-k/second.py` (four seconds), and the paper is put right.*
+
+**What holds.** K doubling for a still thing, the figures in the table, that the mean is soon reached and is steady,
+the 5.4 M, the fifth of a lean, and that no other passage read contradicts the first page's new clause.
+
+- **M/12 to M/9 is not exact here.** It asks a thing as likely anywhere in one of the *next* read's places. After a
+  step of half a place those are half as wide, and the thing is spread over two. A move of half a place then gives a
+  step whose mean square is 0.75 of a place's and not 0.25. With no move told by the ones before, the loss ran from
+  0.086 to 0.128 of M; the largest found were 3 moves in 100 twenty times the rest, 0.122, and resting 99 in 100,
+  0.128. The 0.110 in the table above for that last is with K capped at 10¹², which the script did not say. No ceiling
+  is shown.
+- **Moves in a pattern go outside.** To and fro 0.069, one way by 1 and then 3 0.078, and + + − and three rests 0.163.
+- **"No rule can miss less than M"** is so only where no move can be foretold. For to and fro this rule misses 0.93 M.
+- **K runs up here too** while a thing rests, past 10²² at the median for 99 in 100. The first rule's fault was that K
+  did not come down again. By this one it does, at the next jump.
+- **The comparison with K = 2** left out the bits: three at most a read here for a bell, one there. A K held large
+  misses 1.00 M.
+- **A bit a read** has a few exceptions near the start. From K = 2 the reads leave, the side of home among them, 2, 1,
+  ½, 1, 1, … bits on the mean.
+- **f = 1.6 and more** keeps K at 2 only once it is there. Begun near the thing at K = 1,000 it stayed in the
+  hundreds.
+- **Known before:** Goodman and Gersho 1974 as well as Jayant 1973.
