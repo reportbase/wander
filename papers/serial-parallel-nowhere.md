@@ -15214,6 +15214,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   from 37 commands: U1 to U5 stand. Middle out by 1/50 of the width: 2.9 and 4.1 of 512 there and back, 18.4 and 16.9 by one
   crossing. Out by 1/20 both fail, so the pace needs no middle and the reads do. With the pace right keeping holds six and
   five bits of six, waits set beforehand four. The usual account gives all of it. No ruling, nothing in the paper, no new number.
+- **SWB run 3** (25 Dec 2026; Tom: "yes"; `plans/swb-plan.md`, `runs/swb/run3.txt`). The thirteen string pendulums, the script as
+  pushed: S1 to S5 stand. There and back 5.5 of 512, one crossing 28.1, three 12.8, so it is the cancelling and not the longer
+  timing. S4 by a hair (0.77 where 0.8 was the most) and a toss-up when the thirteen are drawn afresh. Swing by swing keeping
+  beats waits set beforehand while home is within about a twentieth of the width (2.8 against 4.4) and loses past it (8.3
+  against 7.4). A perfect swing gives the same limit, worked out: 4 to 5 hundredths at eight reads (`home_off.py`). The usual
+  account gives all of it. No ruling, nothing in the paper, no new number.
 - **R1865 recorded** (25 Dec 2026; Tom: "yes"): *Reads and Writes* §5 "A fall toward a sheet" new, after "Home as a
   wall"; the opening of §5, "A step that grows" (the third root) and "Home as a wall" follow it, and so does the open
   question on what starts the next read; C5.54 new, C5.48 and C5.51 put right; the state page; both rules files.
