@@ -536,7 +536,9 @@ three bad single seconds; the cycle not run. Script `byt9a.py`, output `run9a.tx
 run; checksums `obs9.sha256`. Run 10 (Tom: "Check the 2024 jumps"; predictions 2bbc7f4): Fredericksburg's
 2024 one-second changes over 20 nT, all 21 clusters local (set against Tucson, Newport and Bay St. Louis), taken out by
 a rule; C1 held, C2 to C5 killed: cleaned, Fredericksburg settles at 10.28 at one act a second and steps 1.22 a tenth of
-the rate, not 0.90; walks read so step 0.63 to 1.00. Script `byt10.py`, output `run10.txt`, reproduced by diff.
+the rate, not 0.90; walks read so step 0.63 to 1.00. Script `byt10.py`, output `run10.txt`, reproduced by diff. `bursts.py` (Tom: "Check run 4's data"): runs 2 to 4's data checked by run 10's line;
+none in runs 2 and 4, one burst at Honolulu in run 3 that leaves its day measure at 10; output `bursts.txt`, reproduced
+by diff.
 
 *`docs/keep-the-case.md` (24 Dec 2026, Tom: "yes, shorten the keep the case section").* The October text of `CLAUDE.md`'s
 "keep the case" section, moved word for word, with a list of what later rulings changed in it. `CLAUDE.md` keeps the
