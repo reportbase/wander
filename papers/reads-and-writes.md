@@ -2181,6 +2181,32 @@ about the world, nothing was found in the world that does it (R1855), and there 
 `runs/one-rule/check.py`; `runs/one-rule/rests.py`; `runs/one-rule/second.py`; `runs/one-rule/bound.py`;
 `runs/one-rule/samebits.py`; `plans/one-rule.md`).
 
+**A part that is not fixed.** The part need not be the same at every read. Let the next places be any part of home's
+last step, another each time, so long as none is over one line F, itself under 2. Then a thing that holds still is
+closed in on, and home cannot run away from one that moves.
+
+*Why* (exact). Let d be home's last step and x how far off the thing is. Take the largest of d, 1½ x and 1½ (d − x). A
+read of a thing that holds still never makes it larger. If home steps to the middle of the first place its step is at
+most F/2 of the last, and if to a later one, at most 1½ x, with the thing no more than a third of that step off. A
+read can leave the largest as it was only by a step near 1½ x or by one onto the thing, and the read after brings it
+down. So every two reads take it to F/2 of itself or less, or to a half where that is more. A move adds at most 1½
+times itself. So, by the mean of the squares, home's steps are never over 3/(1 − F/2) times the moves, F/2 being taken
+as a half where it is less, and never over 1/(1 − F) times where F is under 1. Nothing in this asks that the moves be
+small. The worst that moves and parts together can do is a mean square step of 3.7 M with no part over ½, 9.6 M with
+none over the step, and 51 M with none over one and a half of it (computed).
+
+*K a whole number is such a part.* Made the nearest whole number, K gives places at most 1¼ times as wide as was
+asked. So the bound holds with K whole for a ratio under 1.6, and that is why from 1.6 on K never leaves 2 once it is
+there. If K is the least whole number that is large enough, the places are never wider than asked. By the half the
+loss is then never over M/12, for moves of any size (exact).
+
+*What it takes and what it leaves.* It is not enough that each part is under 2. Parts that creep up to 2 can leave a
+still thing not closed in on, so there has to be one line under 2 that none passes. The plainest is the step itself:
+*places no wider than the step home has just taken*. That is a comparison and no ratio, and by it a thing that holds
+still is closed in on by at least a half every two reads. What is lost is a number for the loss, which hangs on how
+narrow the places are. The forty-fifth is by the half. That the places are kept within the step is still put in, and
+nothing was found in the world that does it (R1855; `runs/any-part/check.py`; `plans/any-part.md`).
+
 **Marks of its own making** (R1858). In the passages before, a place is kept in one thing and a width follows a step
 in another. Say home's own move makes the places. It goes from one place to the next and leaves a trough as long as
 the step, so the ground it came over has two ends, the old home and the new. At each read it is told which side the

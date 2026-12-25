@@ -15089,6 +15089,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   both. Counted as the paper counts bits the saving at one loss is 0.7 of a bit for a bell's moves, where the plan's
   one fixed code had 1.2. *Reads and Writes*, the first page's table and §5 "Half the last step"; C5.49; the state
   page; both rules files; `runs/one-rule/samebits.py`. No new ruling, no new number (R1698).
+- **Has the part to be fixed?** (25 Dec 2026; Tom: "Work it out"). No: any part of home's last step will do, another
+  at every read, if none is over one line under 2. *Reads and Writes* §5, "A part that is not fixed"; C5.50;
+  `plans/any-part.md`. The first page's clause is unchanged, and a wording without a ratio is offered in the plan.
+  No new ruling.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

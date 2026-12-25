@@ -1404,3 +1404,7 @@ R1857 and R1856, whose words stand). §5 "Half the last step" and the first page
 thing that moves where few places are kept. It is so with every place there, counted in bits: a third of the loss for
 much the same bits a read under all twelve laws, with a strict to and fro the exception. The reason is worked. C5.49
 new, C5.46 and the state page brought to it. No new number (R1698).*
+
+*25 December 2026: "A part that is not fixed" in §5 (Tom: "Work it out"), with C5.50. The next places may be any part
+of home's last step, another at every read, under one line that is itself under 2; it also explains why a ratio of 1.6
+is where K stays at 2. The first page is unchanged. No premise moved; no new number (R1698).*
