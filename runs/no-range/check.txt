@@ -1,0 +1,14 @@
+1. What is left after the reads, by either way, against log2(pi/(2ab f)), f the slot over the thing
+   the handover: 1025 things, K 2 to 64, largest difference 0.0013 bit
+   the move: 2645 things, K 2 to 40, one edge in what is left at every act, largest difference 0.0000 bit
+2. Least where the known thing is as large as the thing told
+   1/(2ab) = (A^2 + B^2)/(2AB) is 1 at A = B and above it elsewhere, the same at A and B^2/A: 2000 pairs, exact
+   there it is log2(pi/f); an even list from 0 to B takes log2(1/f): 1.65 bits more, whatever f
+   A out by a factor, either way, adds: 2: 0.32, 10: 2.34, 1000: 8.97
+3. Twice as far, the known thing the same (far out)
+   to the same part of itself: 1.0000 bit; to the same amount: 2.0000 bits
+4. Only which doubling it is in, from 2^m to 2^(m + 1), against Elias's gamma code of m + 1
+   m = 3: 4.66 bits; 5
+   m = 10: 11.65 bits; 7
+   m = 40: 41.65 bits; 11
+   m = 300: 301.65 bits; 17

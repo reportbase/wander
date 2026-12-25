@@ -14602,6 +14602,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1841 in the specialist's note** (25 Dec 2026; Tom: "yes, add the new argument to the note"):
   `papers/k-note.pdf`, Theorem 2, four pages. Another Claude refereed it as written: no false step, one citation put
   right. No ruling, no new number (R1698).
+- **What no range costs, in the paper** (25 Dec 2026; Tom: "yes, add it to section 5"): *Reads and Writes* §5 "What no
+  range costs", new, from essay 65; C5.33, C5.34; `runs/no-range/check.py`. By a move or the handover a thing at s
+  takes log₂(π/(2ab·f)) bits to a part f of itself, least at the nexus; a code that counts doublings says how large a
+  thing is in fewer (Elias). No ruling, no new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

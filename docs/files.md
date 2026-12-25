@@ -1,3 +1,8 @@
+*`runs/no-range/check.py` (25 Dec 2026, Tom: "yes, add it to section 5").* What it costs to tell a thing when no range
+is given, for *Reads and Writes* §5 "What no range costs": the bits left by the handover and by a move against the
+density's, the least at the nexus, a known size badly chosen, twice as far, and Elias's code for the doubling alone.
+About four seconds; its output is beside it.
+
 *Essay 65, The calendar with no last page (25 Dec 2026, Tom: "write an essay on what the calendar dial taught").*
 `papers/essays/65-the-calendar-with-no-last-page.md`, on `essays.html` and in the essays' README. What the calendar
 repository's `endless.html` taught: no end and keeping one's place go together; home has to be put in, since the dial's

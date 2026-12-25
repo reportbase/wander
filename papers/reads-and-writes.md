@@ -1777,6 +1777,27 @@ symbols and by simulation (`runs/next-read/check.py`, `runs/stretch/check.py`, `
 by halves, finding a period by waiting longer, the mechanics. The readings were not searched for, but for the stream,
 which was not found in one search.
 
+**What no range costs.** A read is never given how far off a thing may be (R1730). That has a price, and the price is in
+the density. Say b is told against a, s = b/a. Per ln s the density is ab, where a² + b² = 1 (§2 "Charts"): it is
+s/(1 + s²), greatest at the nexus, where it is ½, and the same at s and 1/s. So to tell b to within a small part f of
+itself takes log₂(π/(2ab·f)) bits, as many by a move as by the handover, which only takes fewer reads.
+
+Now give a and b their sizes, A and B. The bridge is that A is known, and it is put in. The fewest bits are needed when
+the known thing is as large as the one told, A = B, the nexus, and then it is log₂(π/f). An even list from nothing to B, whose
+range someone knew, takes log₂(1/f). So the price of no range is log₂ π, 1.65 bits, at the least. The π is the
+density's total, which we add up and no read does (R1639). An A out by a factor r adds log₂((r + 1/r)/2) more, too
+large and too small alike: 0.3 of a bit for 2, 2.3 for 10, 9 for 1,000. So how far off a thing is need only be guessed,
+and a bad guess costs little.
+
+Far out, with A left as it is, a thing twice as far costs one bit more told to the same part of itself, and two told to
+the same amount.
+
+*What this does not show.* The read is not the shortest way to say how large a thing is. For which doubling it lies in,
+the fortieth say, the read takes about 42 bits and a code that counts the doublings takes 11 (Elias 1975), being given
+the doubling to count by. Nor does any of it pick an A or a K. That a weight fixes a length in bits is classical
+(Shannon 1948), and there is no new number here (R1698). Checked by both ways of taking the next read
+(`runs/no-range/check.py`), and seen first on a calendar with no first or last year (essay 65). Not searched for.
+
 **One pair, two uses.** The pair {0, 1} is the same in both acts (R1647). Read, its ends bound the relation space
 between any two members, the density over it, the nexus their equal share; written, the record keeps one end, and,
 by the handover, the old nexus becomes an end of the next read. Bits are read over a continuum and written as a choice, the continuum being
@@ -5123,6 +5144,8 @@ order, the map from the records and the checklist of what must survive are in `p
   rings with two order parameters. *Physical Review Letters* 97, 237002. (Opened as arXiv cond-mat/0608287.)
 - Chin, W., Jung, P. and Markowsky, G. (2019). A note on invariance of the Cauchy and related distributions
   (arXiv:1908.04006).
+- Elias, P. (1975). Universal codeword sets and representations of the integers. *IEEE Transactions on Information
+  Theory* 21(2), 194–203. (Not opened.)
 - Isaksen, D. C. (2002). A cohomological viewpoint on elementary school arithmetic. *American Mathematical Monthly*
   109(9), 796–805. (The paper not opened; volume and pages checked, its result as later papers give it.)
 - Lange, L. (1885). Ueber das Beharrungsgesetz. *Berichte der Königlich Sächsischen Gesellschaft der Wissenschaften,
@@ -5147,6 +5170,8 @@ order, the map from the records and the checklist of what must survive are in `p
   (Not opened.)
 - Rodda, C., Harlander, U. and Vincze, M. (2021). Extreme events in a polar warming scenario: a laboratory
   perspective. arXiv:2108.11865. (Read in part, sections 2 and 3.)
+- Shannon, C. E. (1948). A mathematical theory of communication. *Bell System Technical Journal* 27, 379–423, 623–656.
+  (Not opened.)
 - Vincze, M., Borchert, S., Achatz, U. and others (2014). Benchmarking in a rotating annulus: a comparative
   experimental and numerical study of baroclinic wave dynamics. *Meteorologische Zeitschrift*; arXiv:1403.2715. (Read
   as the arXiv text.)
