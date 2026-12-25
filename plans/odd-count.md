@@ -101,6 +101,10 @@ One web search did not find it stated. The pieces are classical: Salzmann on pla
 moves carry any place to any other is the ordinary one, and Löwen's work on planes with reflections is near it (named
 by the second Claude from memory, not opened).
 
+**In standard terms.** Theorem 2 of `papers/k-note.pdf` (Tom: "yes, add the new argument to the note"). Another Claude
+refereed it as written there: no false step, and a citation put right. Not settled: whether the moves are all the turns
+where the counts on different reads have no common part, and a count of 2 on some reads with odd counts on others.
+
 ## Ruled, 25 December 2026 (R1841)
 
 Tom, "yes", asked "Shall I record this ruling and add the passage to section 2?".

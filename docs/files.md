@@ -136,7 +136,9 @@ bridge. No ruling changed.
 
 *`papers/k-note.tex`, `papers/k-note.pdf` (24 Dec 2026, Tom: "yes, write the note for a specialist").* R1830's
 argument in standard terms: a natural pairing without fixed points on every line, induced by a collineation, gives the
-real projective plane and SO(3). Three pages, facts used, eight steps, three questions. The one to send
+real projective plane and SO(3). Since 25 Dec 2026 (Tom: "yes, add the new
+argument to the note") a second theorem too, R1841's: any count of 3 or more on every line, odd or even. Four pages,
+four questions. The one to send
 (`plans/to-do.md`); `papers/crossing-note.pdf` is the older one. Build: `pdflatex` twice, in `papers/`.
 
 *`docs/rules.md` (24 Dec 2026, Tom: "yes, shorten the rules file").* The standing rules for new writing in full, moved

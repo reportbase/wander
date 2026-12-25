@@ -14599,6 +14599,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   without its key (R1784), and where home is now the key has that moment in it. No ruling, no new number (R1698).
 - **R1841 recorded** (25 Dec 2026; Tom: "yes"): *Reads and Writes* §2 "What the even count is for", new; C2.30; the
   rules files. The first page keeps its words.
+- **R1841 in the specialist's note** (25 Dec 2026; Tom: "yes, add the new argument to the note"):
+  `papers/k-note.pdf`, Theorem 2, four pages. Another Claude refereed it as written: no false step, one citation put
+  right. No ruling, no new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
