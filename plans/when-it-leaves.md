@@ -55,6 +55,8 @@ That anything in the world writes so. A block dragged by a spring lets go at a s
 worked. That this is the better write: it cannot close in on a thing that holds still, which the first page's does by
 a bit and a half a read. That it is new: see the passage's last paragraph.
 
+Since looked for: `plans/gives-way.md`.
+
 ## Open
 
 *Answered the same day: one rule does both, with a beat (`plans/one-write.md`).*
