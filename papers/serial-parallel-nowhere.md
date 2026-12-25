@@ -10643,6 +10643,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1869** (25 Dec 2026; Tom, of the wording offered: "yes, record the ruling and correct section 5"). **What a
+  record is told from need not stay put. It has only to be knocked less than home, and the record comes as close as
+  the root of how much less. A thing is knocked less by weight, by a hold, or by being one of many tied together in a
+  block, where nothing is at rest and none is preferred and still far parts keep step. The record by itself cannot say
+  whether its start has moved.** Corrects R1868's "something that stays put", which is the case of no knocks at all.
+  On R1867 and R1784. No reason for space having three dimensions (R1794). Classical, abstracts only.
+  `plans/what-stays.md`, `runs/what-stays/check.py`. No new number (R1698).
 - **R1868** (25 Dec 2026; Tom, of the wording offered: "yes, record the ruling and add it to section 5"). **Home and
   its last step tell where the thing is from here, and for that a record adds nothing: a knock to home and a move of
   the thing leave the same record. A record tells where the thing is from something that stays put, closer the more
@@ -15314,6 +15321,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **The four crossings in the paper** (25 Dec 2026; Tom: "yes, add the four-crossing result to section 5"): *Reads and Writes* §5
   "A swing read so" has a part on the dying down, from the look made for essay 68 (`runs/swb/both-sides.txt`), after the fact and no test.
   Past 90 degrees the gain is not the keeping's, waits set beforehand missing by no more. C5.64; the state page's limits. No ruling.
+- **R1869 recorded** (25 Dec 2026; Tom: "yes, record the ruling and correct section 5"): *Reads and Writes* §5 "Two
+  writes, two questions" corrected and three paragraphs longer; C5.62 reworded and C5.65 new; three references; the
+  state page; both rules files, R1868's line too; `plans/what-stays.md`.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

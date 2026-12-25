@@ -2644,19 +2644,41 @@ against that start at each act, one knock off. The first page's write is still o
 has. The record of a thing that holds still, at K = 2, is off by 0.63 after ten reads, 0.14 after a hundred and 0.04
 after a thousand, falling as one over the root of the reads (computed).
 
-*What the record asks for.* Something that stays put. Home cannot be it, since home is what goes, and no record tells
-where the whole stands (§10; R1784), so it is brought. It asks also how large the knocks are, for its places have to
-be weighed. Taken each as sure, one place kept wrongly is never put right, and the record stops at 0.69, where the
-first page's write mends such a place in a few reads. And it asks for a slow thing. Its old places go out of date
-("How much of the record is enough"), and once the thing moves about as far at each act as home is knocked, the gain
-is gone.
+*What the record asks for.* A start that is knocked less than home, which the next paragraphs take up. It asks also
+how large the knocks are, for its places have to be weighed. Taken each as sure, one place kept wrongly is never put
+right, and the record stops at 0.69, where the first page's write mends such a place in a few reads. And it asks for a
+slow thing. Its old places go out of date ("How much of the record is enough"), and once the thing moves about as far
+at each act as home is knocked, the gain is gone.
 
-So the first page's write brings in nothing from outside to follow a thing. What stays would itself have to be kept
-from knocks, and a kept place is one way (R1867); what in the world would be it is not said. This was worked on a
-line, with knocks by a bell, on streams made for it. Averaging coarse answers, and dead reckoning, which gathers its
-errors where a fixed mark does not, are well known, and no source was looked up. Only the reading of which write
-answers what is ours, not searched for, and there is no new number (R1698; `runs/two-writes/check.py`;
-`plans/two-writes.md`).
+*The start need not stay put* (R1869). Let it be knocked too, but by a share r of what home is. To the record a knock
+to the start is as a move of the thing's, so of a still thing the record closes in for a while and then stops, at
+about 1.12 √r of a knock for r up to a third: 0.35 at a tenth, 0.11 at a hundredth (computed, K = 2). So nothing has
+to be at rest. The start has only to be knocked less than home, and how much less sets how close the record can come.
+Home cannot be it, since home is what goes, and no record tells where the whole stands (§10; R1784), so it is brought.
+Nor can the record say whether its start has moved. It takes something else to tell that.
+
+*What could be it.* A heavy thing is moved less by the same knock, but it is an amount and gathers them, so that only
+puts off. A held thing falls back after each knock, as a magnetic grain in cooled lava does (Néel 1949), and that is a
+kept place (R1867). The best case found is to be one of many tied together. Tie each thing to its next ones by like
+springs and shake them all, and ask how far two that stand r apart are out of step, by mean square. In a row it goes
+as r, as an amount gathers knocks in time. In a sheet it grows slowly and without end. In a block it comes to a fixed
+amount, 0.50 against 0.33 for next ones, however far apart the two are (computed; Mermin 1968, and for the sheet see
+Illing and others 2017). No part of a block is at rest, and none is preferred, and still far parts tell the same
+place. Where the block itself stands nothing in it tells. The springs are put in, and relation space gives none of
+this.
+
+*A case and a warning.* A pile of lava flows is a case. Each flow's grains are caught along the earth's field as it
+was, and the rock is what every direction is told from. It is a record and no cycle, since no flow sets the next. The
+warning is the hot place under Hawaii. It was taken to stay, so that the sea floor's going could be told from the
+chain of volcanoes it made. The lavas' own magnetism then said that it had most likely gone south itself (Tarduno and
+others 2003; the abstract read, and some dispute how much). The chain alone could not say so.
+
+So the first page's write brings in nothing from outside to follow a thing. A record tells where the thing is from a
+start, as well as its start is steadier than home, and it brings that start in. What does the weighing of a record in
+the world was not found. This was worked on a line, with knocks by a bell, on streams made for it. Averaging coarse
+answers, and dead reckoning, which gathers its errors where a fixed mark does not, are well known, and no source was
+looked up for them. Only the reading of which write answers what is ours, not searched for, and there is no new number
+(R1698; `runs/two-writes/check.py`, `runs/what-stays/check.py`; `plans/two-writes.md`, `plans/what-stays.md`).
 
 **A lean and the next places.** If an answer only leans, can home run away with its places taken from its own step? It
 hangs on whether the lean has a width of its own or goes with the places.
@@ -6519,6 +6541,9 @@ order, the map from the records and the checklist of what must survive are in `p
   87, 591–609.
 - IAU (2015). Resolution B2, on recommended zero points for the absolute and apparent bolometric magnitude scales
   (the parsec as 648000/π au). XXIXth General Assembly, Honolulu.
+- Illing, B., Fritschi, S., Kaiser, H., Klix, C. L., Maret, G. and Keim, P. (2017). Mermin–Wagner fluctuations in 2D
+  amorphous solids. *Proceedings of the National Academy of Sciences* 114(8), 1856–1861.
+  https://arxiv.org/abs/1510.05804 (Read in summary.)
 - Iwasawa, K. (1949). On some types of topological groups. *Annals of Mathematics* 50(3), 507–558.
 - Jacobi, C. G. J. (1828). Note sur la décomposition d'un nombre donné en quatre quarrés. *Journal für die reine und
   angewandte Mathematik* 3, 191.
@@ -6593,6 +6618,7 @@ order, the map from the records and the checklist of what must survive are in `p
   donné de points. *Comptes Rendus du Sixième Congrès des Mathématiciens Scandinaves* (Copenhagen, 1925), 253–259.
 - McCullagh, P. (1992). Conditional inference and Cauchy models. *Biometrika* 79, 247–259.
 - Mercator, G. (1569). *Nova et aucta orbis terrae descriptio ad usum navigantium emendate accommodata.* Duisburg.
+- Mermin, N. D. (1968). Crystalline order in two dimensions. *Physical Review* 176, 250–254. (Not read.)
 - Mikkola, S. and Tanikawa, K. (1999). Explicit symplectic algorithms for time-transformed Hamiltonians. *Celestial
   Mechanics and Dynamical Astronomy* 74, 287–295.
 - Néel, L. (1949). Théorie du traînage magnétique des ferromagnétiques en grains fins avec application aux terres
@@ -6664,6 +6690,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Takenaka, S. (1925). On the orthogonal functions and a new formula of interpolation. *Japanese Journal of
   Mathematics* 2, 129–145.
 - Tan, L. (1996). The group of rational points on the unit circle. *Mathematics Magazine* 69(3), 163–171.
+- Tarduno, J. A. and others (2003). The Emperor Seamounts: southward motion of the Hawaiian hotspot plume in Earth's
+  mantle. *Science* 301, 1064–1069. (The abstract read.)
 - Tarski, A. (1951). *A Decision Method for Elementary Algebra and Geometry*, 2nd ed. Berkeley: University of
   California Press. (Not opened.)
 - Tate, J. T. (1950). *Fourier Analysis in Number Fields and Hecke's Zeta-Functions.* Thesis, Princeton. In Cassels,

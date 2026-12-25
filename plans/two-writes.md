@@ -60,8 +60,7 @@ enough, and the record adds nothing. The record says *where the thing is from a 
 reads.
 
 So the record is not a better write of the same kind. It needs one thing the first page does not put in: something that stays put, to tell
-the places from. Home cannot be it, since home is what goes. That is one with R1784, that no record tells where the whole stands. What
-stays has to be brought.
+the places from. Home cannot be it, since home is what goes. That is one with R1784, that no record tells where the whole stands. What stays has to be brought. (It need not stay put, only be knocked less than home: R1869, `plans/what-stays.md`.)
 
 It also says what a thing that stays would be. An amount left to itself gathers knocks, so a start that is only an amount wanders as home
 does. A start put back to a place at every act does not (R1867). So one way to have it is another kept place. That is a reading, and what in
