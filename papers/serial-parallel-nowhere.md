@@ -15036,6 +15036,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   *Reads and Writes* §5 "Half the last step" put right: the condition on the exact part, 18 M and not 13.8 M where
   few places are kept, worse moves than the patterns tried, the bits it pays; and new there, that it cannot run
   away. `runs/one-rule/second.py`.
+- **The write read cold** (25 Dec 2026; Tom: "Read the write cold"; then "Make the six repairs"): the first page's
+  clauses for the write, run as they are written. They stand, and no ruling's words change. Put right under R1853,
+  R1854 and R1857: what the move takes is its mean square; the forty-fifth is mostly the choice of a half; K is the
+  nearest whole number; the loss's halvings are not home's own steps; the stretch and the steps leave one record only
+  with K held at 2; and home can be off by more than the loss, by M/15 where a thing mostly rests. *Reads and Writes*
+  the first page and §5, C5.42, C5.46, the state page, `docs/rules.md`. `plans/write-cold.md`.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
