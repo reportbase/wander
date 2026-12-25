@@ -1,3 +1,12 @@
+*`two-swings.html`, two swings make a swing, and `plans/claim-demos.md` (25 Dec 2026, Tom, of `swing-byte.html`: "this is a really good demo.   we need show
+the claims of the paper with demos like this.").* The plan lists the paper's first page claim by claim, what page shows each, and whether that page can be made to
+break when a part of the claim is taken away; five to make are named, in order. The page is the first made, before those five, for the first thing put in, which nothing
+showed: mixture. Two swings alike a quarter of the way round apart, a share of each by the shared slider, the two parts laid end to end, and a third swing let go as their sum stood.
+In proportion the sum stays on the third for good; with a real swing's pull it leaves by how wide it goes; with the cube's at once, at any width. Under them the twelve crossings
+drawn out, and 17 shares by 12 crossings, each square as full as the sum is still on. A press on a row takes its share. The three are worked out once, by steps of a sixty-fourth of a crossing, and
+`runs/two-swings/check.py` has the same numbers from elliptic functions. How a swing moves is paint, so it shows what mixture is and is no evidence that a read has it. Params `pull` (even, real, cube), `wide` (5 to 90), `b`, `t`, `go=0`;
+hook `window.__two`. No text on it, no ruling, and nothing in the paper was changed.
+
 *`swing-byte.html`, the swing first on a phone (25 Dec 2026, Tom: "fix the phone layout so the swing shows first").* At 640 pixels across or less
 the swing and its slider come before the controls, which had filled the first screen; the number and Stop or Play share the controls' first row, so they
 are in view with the swing; then a measured swing's whole recording, the eight sweeps, and the rest as they were. On a screen 390 by 844 the swing is at 96 to 325,

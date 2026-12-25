@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Two swings make a swing</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages; gold marks the nexus alone. The page carries no text: the account is the
+   paper's, its first page and section 2, and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: 1.1fr 1.3fr; gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#over { cursor: pointer; touch-action: manipulation; }
+/* on a narrow screen the swings come first, with the slider under them, then the controls */
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 10px; } .duo { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .controls { order: 1; } #late { order: 2; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Two swings make a swing</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="ctl"><span id="lp">Its pull grows</span><div class="seg" id="segP" role="group" aria-labelledby="lp"><button type="button" data-v="even">In proportion</button><button type="button" data-v="real">As a real swing's</button><button type="button" data-v="cube">As the cube</button></div></div>
+    <div class="ctl"><span id="lw">How wide</span><div class="seg" id="segW" role="group" aria-labelledby="lw"><button type="button" data-v="10">10°</button><button type="button" data-v="30">30°</button><button type="button" data-v="60">60°</button><button type="button" data-v="90">90°</button></div></div>
+    <div class="ctl"><span id="lg">Play</span><div class="seg" role="group" aria-labelledby="lg"><button type="button" id="bPlay">Stop</button></div></div>
+  </div>
+
+  <div class="duo">
+    <div class="figure"><svg id="two" viewBox="0 0 560 196" role="img" aria-label="Two swings alike, a quarter of the way round apart: the blue one let go from its top, all height, the red one sent through the middle, all rate. The solid arc under each is the part of it that is taken"></svg></div>
+    <div class="figure"><svg id="one" viewBox="0 12 560 302" role="img" aria-label="The two parts laid end to end from the middle, blue and then red, and a third swing let go as they stood. While the two make a swing, the red one's end stays on it"></svg></div>
+  </div>
+  <div class="figure" id="bar"></div>
+  <div class="figure" id="late"><svg id="over" tabindex="0" role="slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-label="Above, the third swing over twelve crossings, a broad line, and the two parts added, a thin dark one. Below, a row for each share of the two and a column for each crossing: a square is full where the two added are still a swing, and empties as they part from it. Press a row to take its share"></svg></div>
+</main>
+
+<script src="divider.js"></script>
+<script>
+(function () {
+  'use strict';
+  // TWO SWINGS MAKE A SWING (25 Dec 2026, Tom: "this is a really good demo.   we need show the claims of the paper with demos like
+  // this.").  The first thing the paper puts in, said of a pair: mixture.  Every mixture of a and b is again a way the two stand.
+  // Two swings alike, the same width and pull, a quarter of the way round apart: the blue one let go from its top, all height, and the red
+  // one sent through the middle, all rate.  The slider takes a share of each, a + b = 1.  At every moment the two parts are laid end
+  // to end from the middle, blue and then red, and where the red one ends is their sum.  Beside the sum is a third swing, let go once with the height and the
+  // rate the sum had then, and left alone.
+  //   Its pull in proportion to its height: the sum stays on the third swing for good, whatever the shares and however wide.  So the two make a swing.
+  //   As a real swing's (the sine of its angle), or as the cube of its height: the sum leaves it.  With a real one that is slow while it is narrow and
+  //     quick when it is wide; with the cube the width changes nothing.  The two do not make a swing.
+  // All a or all b is a swing by itself under any pull, so the first row and the last are always full.
+  //
+  // How a thing moves is its own affair, the paint's, and a read lays its places over any of the three.  So this shows what mixture is, and what a pair
+  // without it is like, and is no evidence that a read has it (the paper's section 2, "Which pairs a third could join"; R1819; plans/swing-third.md).
+  // That swings in proportion add is classical.  runs/two-swings/check.py works the same numbers from the known formulas.
+  var $ = function (id) { return document.getElementById(id); }, css = function (v) { return 'var(' + v + ')'; }, f1 = function (x) { return x.toFixed(1); };
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches, q = new URLSearchParams(location.search);
+
+  // ── THE THREE SWINGS: worked out once, a height at every step, since nothing touches them after they are let go ──
+  // Time is told by the crossing of a narrow swing, and heights by the widest (1).  The cube's pull is set so that its crossing takes as long.
+  var CROSSES = 12, STEP = 64, N = CROSSES * STEP, DT = Math.PI / STEP, ROWS = 17, CUBE = Math.pow(1.8540746773 / (Math.PI / 2), 2), MS = 1500, REST = 1.2;
+  var PULL = { even: function (x) { return x; }, real: function (x, w) { return Math.sin(w * x) / w; }, cube: function (x) { return CUBE * x * x * x; } };
+  // the rate at the middle of a swing that just comes to its widest, 1
+  var RATE = { even: function () { return 1; }, real: function (w) { return 2 * Math.sin(w / 2) / w; }, cube: function () { return Math.sqrt(CUBE / 2); } };
+  function go(x, v) { var w = st.wide * Math.PI / 180, F = PULL[st.pull], o = [x], h = DT;
+    for (var i = 0; i < N; i++) { var a = -F(x, w), x2 = x + h / 2 * v, v2 = v + h / 2 * a, b = -F(x2, w), x3 = x + h / 2 * v2, v3 = v + h / 2 * b, c = -F(x3, w), x4 = x + h * v3, v4 = v + h * c, d = -F(x4, w);
+      x += h / 6 * (v + 2 * v2 + 2 * v3 + v4); v += h / 6 * (a + 2 * b + 2 * c + d); o.push(x); }
+    return o; }
+  var st = { pull: 'even', wide: 60, b: 0.5, t: 0, on: false }, A, B, S, map;
+  function third(b) { return go(1 - b, b * RATE[st.pull](st.wide * Math.PI / 180)); }
+  function added(b, i) { return (1 - b) * A[i] + b * B[i]; }
+  // how far the sum has left the third swing at most in each crossing, as a part of how wide that swing goes
+  function left(b) { var s = third(b), top = 0, o = []; for (var i = 0; i <= N; i++) top = Math.max(top, Math.abs(s[i]));
+    for (var k = 0; k < CROSSES; k++) { var g = 0; for (i = k * STEP; i <= (k + 1) * STEP; i++) g = Math.max(g, Math.abs(added(b, i) - s[i])); o.push(g / top); } return o; }
+  function lay() { var w = st.wide * Math.PI / 180; A = go(1, 0); B = go(0, RATE[st.pull](w)); map = []; for (var r = 0; r < ROWS; r++) map.push(left(r / (ROWS - 1))); share(st.b); }
+  function share(b) { st.b = b; S = third(b); $('over').setAttribute('aria-valuenow', Math.round(100 * b)); table(); draw(); }
+  function at(L) { var x = Math.min(CROSSES, Math.max(0, st.t)) * STEP, i = Math.min(N - 1, Math.floor(x)); return L[i] + (x - i) * (L[i + 1] - L[i]); }
+
+  // ── THE SWINGS: a height is an arc from the middle, to the left ──
+  function hung(cx, cy, x, r) { var t = -x * st.wide * Math.PI / 180; return [cx + r * Math.sin(t), cy + r * Math.cos(t)]; }
+  function arc(cx, cy, r, from, to, ink, w, show) { var n = Math.max(1, Math.ceil(Math.abs(to - from) * 40)), o = []; for (var i = 0; i <= n; i++) o.push(hung(cx, cy, from + (to - from) * i / n, r).map(f1).join(' '));
+    return '<path d="M' + o.join('L') + '" fill="none" stroke="' + css(ink) + '" stroke-width="' + w + '" stroke-linejoin="round" opacity="' + (show || 1) + '"/>'; }
+  function swing(cx, cy, L, x, ink, seat) { return '<g transform="rotate(' + f1(x * st.wide) + ' ' + cx + ' ' + cy + ')"><path d="M' + cx + ' ' + cy + 'v' + L + '" stroke="' + css(ink) + '" stroke-width="3"/><rect x="' + (cx - seat) + '" y="' + (cy + L - 5) + '" width="' + 2 * seat + '" height="10" rx="4" fill="' + css(ink) + '"/></g>' +
+    '<circle cx="' + cx + '" cy="' + cy + '" r="6" fill="' + css('--fg') + '"/>'; }
+  function beam(a, b, y) { return '<path d="M' + a + ' ' + y + 'H' + b + '" stroke="' + css('--line') + '" stroke-width="8" stroke-linecap="round"/>'; }
+  function tick(cx, cy, x, r1, r2, w) { var p = hung(cx, cy, x, r1), s = hung(cx, cy, x, r2); return '<path d="M' + p.map(f1).join(' ') + 'L' + s.map(f1).join(' ') + '" stroke="' + css('--fg') + '" stroke-width="' + w + '" stroke-linecap="round"/>'; }
+  var ONE = [280, 40, 196], TWO = [[142, 26, 110], [418, 26, 110]];
+  function draw() { var a = at(A), b = at(B), s = at(S), pa = (1 - st.b) * a, pb = st.b * b, o = '';
+    [[a, pa, '--a'], [b, pb, '--b']].forEach(function (v, i) { var c = TWO[i], r = c[2] + 22;
+      o += beam(c[0] - 34, c[0] + 34, c[1]) + arc(c[0], c[1], r, -1, 1, '--faint', 14) + arc(c[0], c[1], r, 0, v[0], v[2], 14, 0.3) + arc(c[0], c[1], r, 0, v[1], v[2], 14) + tick(c[0], c[1], 0, r - 9, r + 9, 2) + swing(c[0], c[1], c[2], v[0], v[2], 17); });
+    $('two').innerHTML = o;
+    var x = ONE[0], y = ONE[1], L = ONE[2], r1 = L + 24, r2 = L + 42;
+    $('one').innerHTML = beam(x - 56, x + 56, y) + arc(x, y, (r1 + r2) / 2, -1, 1, '--faint', 36) + arc(x, y, r1, 0, pa, '--a', 16) + arc(x, y, r2, pa, pa + pb, '--b', 16) +
+      tick(x, y, 0, r1 - 10, r2 + 10, 2) + '<path d="M' + hung(x, y, s, L).map(f1).join(' ') + 'L' + hung(x, y, s, r2 + 15).map(f1).join(' ') + '" stroke="' + css('--fg') + '" stroke-width="3"/>' + swing(x, y, L, s, '--fg', 28) + (function (p) { return '<circle cx="' + f1(p[0]) + '" cy="' + f1(p[1]) + '" r="10" fill="' + css('--panel') + '" stroke="' + css('--fg') + '" stroke-width="4"/>'; })(hung(x, y, pa + pb, r2 + 15));
+    bar(); now(); }
+
+  // ── THE SLIDER: a + b = 1 ──
+  var bar = DIVIDER.scroll($('bar'), function () { return st.b; }, function (b) { share(Math.abs(b - 0.5) < 0.008 ? 0.5 : b); });
+
+  // ── THE TWELVE CROSSINGS: the sum on the third swing, and under it every share ──
+  var O = $('over'), VW = 860, LEFT = 92, HIGH = 74, CELL = 13, GAP = 5, TOP = 2 * HIGH + 44; O.innerHTML = '<g></g><g></g>';
+  function fit() { var n = O.parentNode.clientWidth < 560; VW = n ? 420 : 860; LEFT = n ? 62 : 92; HIGH = n ? 58 : 74; CELL = n ? 11 : 13; GAP = n ? 4 : 5; TOP = 2 * HIGH + 44; O.setAttribute('viewBox', '0 0 ' + VW + ' ' + (TOP + ROWS * (CELL + GAP) + 8)); }
+  function X(t) { return LEFT + (VW - LEFT - 12) * t / CROSSES; }
+  function Y(x) { return HIGH + 14 - HIGH * x; }
+  function line(L, end, ink, w, show) { var o = [], every = VW > 500 ? 2 : 4; for (var i = 0; i <= end; i += every) o.push(f1(X(i / STEP)) + ' ' + f1(Y(L(i)))); return '<path d="M' + o.join('L') + '" fill="none" stroke="' + css(ink) + '" stroke-width="' + w + '" stroke-linejoin="round" stroke-linecap="round" opacity="' + show + '"/>'; }
+  function rowY(r) { return TOP + r * (CELL + GAP); }
+  function table() { var o = '<path d="M' + X(0) + ' ' + Y(0) + 'H' + X(CROSSES) + '" stroke="' + css('--hair') + '" stroke-width="2"/>', w = X(1) - X(0) - GAP, of = LEFT - 30;
+    o += line(function (i) { return (1 - st.b) * A[i]; }, N, '--a', 1.5, 0.75) + line(function (i) { return st.b * B[i]; }, N, '--b', 1.5, 0.75);
+    o += line(function (i) { return S[i]; }, N, '--line', VW > 500 ? 11 : 9, 0.45) + line(function (i) { return added(st.b, i); }, N, '--fg', 2, 0.3);
+    for (var r = 0; r < ROWS; r++) { var b = r / (ROWS - 1), y = rowY(r), cut = 12 + of * (1 - b);
+      o += '<rect x="12" y="' + y + '" width="' + of + '" height="' + CELL + '" fill="' + css('--b') + '"/><rect x="12" y="' + y + '" width="' + f1(cut - 12) + '" height="' + CELL + '" fill="' + css('--a') + '"/>';
+      for (var k = 0; k < CROSSES; k++) { var h = CELL * Math.max(0, 1 - map[r][k]), x = X(k) + GAP / 2; o += '<rect x="' + f1(x) + '" y="' + y + '" width="' + f1(w) + '" height="' + CELL + '" fill="' + css('--faint') + '"/><rect x="' + f1(x) + '" y="' + f1(y + CELL - h) + '" width="' + f1(w) + '" height="' + f1(h) + '" fill="' + css('--fg') + '"/>'; } }
+    o += DIVIDER.nexus(12 + of / 2, rowY((ROWS - 1) / 2) + CELL / 2, 7);
+    var m = rowY(st.b * (ROWS - 1)) + CELL / 2; o += '<path d="M' + (LEFT - 4) + ' ' + f1(m) + 'l-9 -6v12Z" fill="' + css('--fg') + '"/>'; O.firstChild.innerHTML = o; }
+  function now() { var i = Math.min(N, Math.max(0, Math.round(st.t * STEP))), x = X(i / STEP); O.lastChild.innerHTML = line(function (i) { return added(st.b, i); }, i, '--fg', 3, 1) + '<path d="M' + f1(x) + ' 8V' + (2 * HIGH + 20) + '" stroke="' + css('--line') + '" stroke-width="1.5"/><circle cx="' + f1(x) + '" cy="' + f1(Y(at(S))) + '" r="8" fill="' + css('--fg') + '" stroke="' + css('--panel') + '" stroke-width="2"/><circle cx="' + f1(x) + '" cy="' + f1(Y(added(st.b, i))) + '" r="6" fill="' + css('--panel') + '" stroke="' + css('--fg') + '" stroke-width="3"/>'; }
+
+  // ── THE CONTROLS ──
+  function press(id, v) { Array.prototype.forEach.call($(id).querySelectorAll('button'), function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === String(v))); }); }
+  function set(pull, wide) { if (PULL[pull]) st.pull = pull; if (wide >= 5 && wide <= 90) st.wide = wide; press('segP', st.pull); press('segW', st.wide); lay(); }
+  function on(d) { st.t += d; if (st.t > CROSSES + REST) st.t = 0; draw(); }
+  var last = 0; function tock(t) { if (!st.on) return; if (last) on(Math.min(60, t - last) / MS); last = t; requestAnimationFrame(tock); }
+  function run(yes) { st.on = yes; last = 0; $('bPlay').textContent = yes ? 'Stop' : 'Play'; if (yes) requestAnimationFrame(tock); }
+  $('segP').addEventListener('click', function (e) { var v = e.target.dataset.v; if (v) { st.t = 0; set(v, st.wide); if (!st.on) run(true); } });
+  $('segW').addEventListener('click', function (e) { var v = +e.target.dataset.v; if (v) { st.t = 0; set(st.pull, v); if (!st.on) run(true); } });
+  $('bPlay').addEventListener('click', function () { run(!st.on); });
+  O.addEventListener('click', function (e) { var m = this.getScreenCTM(), r = Math.round(((e.clientY - m.f) / m.d - TOP - CELL / 2) / (CELL + GAP)); if (r >= 0 && r < ROWS) share(r / (ROWS - 1)); });
+  O.addEventListener('keydown', function (e) { var d = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key]; if (d) { share(Math.max(0, Math.min(1, (Math.round(st.b * (ROWS - 1)) + d) / (ROWS - 1)))); e.preventDefault(); } });
+  window.addEventListener('resize', function () { fit(); table(); draw(); });
+
+  fit(); st.b = q.has('b') ? Math.max(0, Math.min(1, +q.get('b') || 0)) : 0.5; st.t = Math.max(0, Math.min(CROSSES, +q.get('t') || 0)); set(q.get('pull'), +q.get('wide'));
+  run(!calm && q.get('go') !== '0');
+  window.__two = { state: st, set: set, share: share, on: on, run: run, map: function () { return map; }, left: left };
+})();
+</script>
+</body>
+</html>
