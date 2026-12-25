@@ -547,6 +547,8 @@ ten times as often, the field brings the cycle to that depth ten times sooner, a
 settles there, not the quarter of log₂ 10 deeper that a walk would; it reaches one level deeper only for hours
 (`runs/byt/byt4.py`)." It would be recorded under R1810. That is Tom's to rule; until then the paper stands as ruled.
 
+**Added** (25 Dec 2026, Tom: "Add and record"): the sentence is in §4, recorded under R1810, with C4.31.
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous

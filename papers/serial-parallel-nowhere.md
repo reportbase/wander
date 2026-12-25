@@ -11105,6 +11105,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   each level as a swing's does; the cycle, writing once a second, reaches 11 at the two in about 25 days and is pushed
   back within hours, never holding deeper (BYT run 3, `plans/byt-plan.md`). §4, C4.30; CLAUDE.md's R1810 line and the
   full rule extended. No new number (R1698).
+  Extended 25 Dec 2026 (Tom, of the sentence offered in the chain's twelfth update, "Add and record"): read ten times a
+  second at Boulder and Fredericksburg, the Earth's field brings the cycle to its own depth, 11, in 2.5 days against 25,
+  at the same pace in acts, and the cycle settles there, its second-half mean 10.88 and 10.81 where a walk read so would
+  sit 0.83 bits deeper; it reaches 12 only for hours (BYT run 4, `plans/byt-plan.md`). §4, C4.31; CLAUDE.md's R1810 line
+  and the full rule extended. No new number (R1698).
 - **R1809** (24 Dec 2026; Tom: "what if every relation space needs a reader that writes it.  every read is throttled to
   a k so that j is not distorted more than allowed by the aggregation.", offered 23 Dec and held; of the split offered
   after the chain was brought up to date, "split it"; of the wording offered, "Add and record"). Ruled as a conditional.
@@ -13855,6 +13860,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **R1810 extended: reading the field more often** (25 Dec 2026; Tom, of the sentence offered in the chain's twelfth
+  update, "Add and record"): §4 "Whether K is too small is physics' to say" adds that the field read ten times as often
+  brings the cycle to its depth ten times sooner, at the same pace in acts, and the cycle settles there, not a walk's
+  quarter of log₂ 10 deeper, reaching one level deeper only for hours; C4.31; recorded under R1810, no new number.
 - **The chain brought up to date a twelfth time** (25 Dec 2026; Tom: "yes", to updating the chain;
   `plans/written-levels.md`): after BYT run 4; step 6 moved (the read rate moves only the writing's limit: read ten
   times as often, the cycle reaches the field's depth ten times sooner, at the same pace in acts, settles there and not

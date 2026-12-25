@@ -1631,12 +1631,14 @@ has written, 9 bits in the week; near the auroral zone the field moves more than
 cycle loses the byte for a day and more (`runs/byt/byt2.py`). How deep the field itself goes is set by its daily swing:
 the deepest slot that holds half the day's range, 11 bits at two middle-latitude stations and 10 at a low-latitude one;
 the cycle, writing once a second, reaches that depth in about 25 days and is pushed back from it within hours, never
-holding deeper (`runs/byt/byt3.py`). Of five physical systems looked at, two find their own count of places, a turning
-ring of fluid and a crystal's faces, and by different laws (`plans/own-k.md`). A sheet of small magnets is told by heat
-how fine a K it can hold, one over the spread as in the first model, but is handed its K by the crystal; a magnetic
-grain is handed its own; and a flow trapped round a ring keeps the times round and not a K. The point is a band in the
-ring of fluid: up to five counts of waves are steady at one setting, and which one it has depends on how it got there
-(von Larcher and Egbers 2005). All of it is known physics read in these terms.
+holding deeper (`runs/byt/byt3.py`). Read ten times as often, the field brings the cycle to that depth ten times sooner,
+at the same pace in acts, and the cycle settles there, not the quarter of log₂ 10 deeper that a walk would; it reaches
+one level deeper only for hours (`runs/byt/byt4.py`). Of five physical systems looked at, two find their own count of
+places, a turning ring of fluid and a crystal's faces, and by different laws (`plans/own-k.md`). A sheet of small
+magnets is told by heat how fine a K it can hold, one over the spread as in the first model, but is handed its K by the
+crystal; a magnetic grain is handed its own; and a flow trapped round a ring keeps the times round and not a K. The
+point is a band in the ring of fluid: up to five counts of waves are steady at one setting, and which one it has depends
+on how it got there (von Larcher and Egbers 2005). All of it is known physics read in these terms.
 
 *What makes a K found and not handed* (R1811). The two differ in what K is. A handed K is a whole number already in
 the law, as a crystal favours six directions: change the heat or the size and it stays six, held or washed out. A
