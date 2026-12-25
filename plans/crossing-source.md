@@ -134,8 +134,9 @@ are turns with nothing said of what lies across. Still no mathematician.
 ## What is known, and what was looked for
 
 Salzmann's paper was read in the introduction, the theorem and the proof that the moves are locally compact (pp.
-217–223); the survey in §3; Kummetz in abstract. Not opened: Salzmann 1958 and 1962 (*Math. Ann.* 145, 401–428), where
-the case of rings is proved, and the book *Compact Projective Planes* (1995), which others cite for the general
+217–223); the survey in §3; Kummetz in abstract. Salzmann 1962 (*Math. Ann.* 145, 401–428), where
+the case of rings is proved, was read whole on 25 December: it holds as used (`plans/salzmann-1962.md`). Not opened:
+Salzmann 1958, and the book *Compact Projective Planes* (1995), which others cite for the general
 theorem (63.8). Six web searches found no statement of steps 1 to 6 as put here, with a place's across in place of
 "every place is reached"; a specialist may know it. The pieces are classical. No new number (R1698).
 

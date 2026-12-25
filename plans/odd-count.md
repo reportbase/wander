@@ -122,6 +122,9 @@ paragraph had said that "no place is preferred" rests on the carrying.) A count 
 it. The argument further up does not use the list, and stands beside this one as a check on it.
 Both of the longer ones are in `papers/k-note-long.pdf`.
 
+**Without the list**, 25 December 2026. Salzmann's paper of 1962, read whole, gives enough to do without it. The
+argument is in `plans/salzmann-1962.md`, "Without the list"; a wording for R1842's last sentence is offered there.
+
 **Ruled**, 25 December 2026 (R1842; Tom, "yes, record the ruling and add it to section 2"):
 
 > Where a third is possible, that moves carry a read's places along is not needed for the relation space to be the

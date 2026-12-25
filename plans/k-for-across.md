@@ -155,6 +155,11 @@ are not the ordinary one do have one (Stroppel, "Unitals over composition algebr
 across is a read for every home does not by itself make the plane ordinary. That a plane where every line is the axis
 of a reflection made so must be the ordinary one was not found stated; a specialist may know it.
 
+**Put right, 25 December 2026.** It was stated in 1962. Salzmann's Satz 5.5, with places and reads swapped, says that a
+plane where every read is the axis of a move is the ordinary one. So step 2 above and that theorem give the ordinary
+plane at once, and his 5.6 to 5.9 with step 4 give the turns. Steps 3 and 5 to 7 are a longer way to the same end. And
+that a move which is its own undoing is a reflection is his Folgerung 2.4 (`plans/salzmann-1962.md`).
+
 ## Ruled, 24 December 2026 (R1830)
 
 Tom, of the wording offered: "yes, record the ruling and change the first page".

@@ -1219,3 +1219,8 @@ after "A ridge": what in the world makes a step always the same, its answer comi
 does as well as the whole record. The sentence that nothing in the world was shown to make such a step is taken out,
 and the open question on the next read narrowed to a sharp one of K. C5.37 added; the state page follows. No premise
 moved and no new number (R1698).*
+
+*25 December 2026: Salzmann 1962 read (Tom: "yes, read Salzmann 1962 and check our argument"). §2 cites it for the
+theorem on moves that carry any place to any other, in place of the later paper that says it is known, and gives it the
+last step of R1830's argument, which had been called not found stated. C2.25 and C2.27 follow; a reference added.
+`plans/salzmann-1962.md`. No premise, ruling or number changed (R1698).*
