@@ -110,3 +110,13 @@ print("4. Only which doubling it is in, from 2^m to 2^(m + 1), against Elias's g
 for m in (3, 10, 40, 300):
     share = atan2(2.0 ** m, 1 + 2.0 ** (2 * m + 1)) / (pi / 2)
     print(f"   m = {m}: {-log2(share):.2f} bits; {2 * (m + 1).bit_length() - 1}")
+
+print("5. Other laws, by Lindstrom's formula (2019, eq. 17): -log2(s p(s)), p the density on 0 to no end")
+laws = {"two buckets, 1/(1+s)^2": lambda s: 1 / (1 + s) ** 2,
+        "the Cauchy, 2/(pi(1+s^2))": lambda s: 2 / (pi * (1 + s * s)),
+        "a posit's, 1/2 then 1/(2s^2)": lambda s: 0.5 if s < 1 else 0.5 / (s * s)}
+far = 2.0 ** 40
+for name, p in laws.items():
+    N = 200000                                    # the whole weight is 1: summed over 0 to 1 and, by s -> 1/s, past it
+    whole = sum(p((i + 0.5) / N) + p(N / (i + 0.5)) * (N / (i + 0.5)) ** 2 for i in range(N)) / N
+    print(f"   {name}: whole {whole:.6f}; at the nexus {-log2(p(1.0)):.2f} bits; far out log2(s) + {-log2(far * p(far)) - 40:.2f}")
