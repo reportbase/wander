@@ -45,6 +45,7 @@ concepts of the papers."):
 | A spin's many rings (§13, R1839) | `many-rings.html` | yes: the phase let go |
 | Why some primes have a prime ratio and others none (§6a, R1776) | `prime-turn.html` | yes: a prime with no quarter turn. Turned half way, all come back |
 | What no read can tell of its facings (§2, R1807) | `count-facings.html` | yes: only the last read kept; a small K |
+| What the handover does, and what it costs (§5, R1831, R1832, R1836) | `handover.html` | yes: the place only carried, not stretched; the thing going on |
 
 ## To make, in the order proposed
 
@@ -245,3 +246,18 @@ classical, and so is the wall from outside. Which places a read *could* fall in 
 
 **Checked.** One read against 100,000 things at random, any of the six dials, for 2, 3, 6 and 20 facings: 16 places alike to within chance. Every told ring at every K against 60,000 tries worked another way: no place missed. For K = 4, things
 at random that fell in the kept places: the same places. `npm test` was not run for either page.
+
+## 10. A place laid over the whole (`handover.html`)
+
+**What it shows.** An hour hand, and the reads of where it stands. Each leaves which of K places round the dial the hand is in, and what sets the next read is chosen.
+
+- **The last place, laid over the whole:** it opens like a fan until it is the whole of the next dial, K times as wide, the hand going with it. At K = 12 the second dial's hand is the minute hand. Every read leaves log₂ K bits, and needs only the last place. Whatever was kept, the rule is one: below, every time round the dial is told as finely as every other.
+- **The last place, by a move** (the stretch taken away): it goes to the next read at its own size, with home at its middle. The second read tells one bit. From then on home goes half a place on and back, and nothing more is told (R1836). The clock has lost its minute hand: at K = 12 it tells half an hour and never less.
+- **All the places, by a move:** home stands at the middle of what they leave together. A bit a read, as long as they are all kept. At K = 2 this and the handover leave the same record (R1821, BYS run 1).
+- **The hour hand going,** at a clock's own pace: the stretch stretches the thing's moves too. At K = 12 each dial's hand goes twelve times as fast as the last's, and a place kept holds for 30 minutes on the mean, then 2½, then 12½ seconds, one second, a twelfth of one, and a hundred and fiftieth. One the hand has left is drawn empty, the finest first.
+
+**What is put in.** The handover itself. The clock is only a picture of it: in a clock the fast hand drives the slow one, and nothing lays a place over a dial. For a place only held the handover stays put in, since no move stretches (R1832). Sharp reads, too, and the clock's pace. The places are drawn even on the dial, as the weight has them, and
+are counted from one horizon through home to the other, as in §5's "The same on both sides of home"; counted from home to what lies across, a dial has twice as many right round. That only the one weight is left as it was by the handover, at every K, is not shown here; it is nearest to "To make, 3". The mathematics is a number's digits, and classical.
+
+**Checked.** At each K, 4,000 places of the hand at random: up to six reads handed over against one read of Kⁿ places, worked in whole numbers, the same place every time; the last place by a move, 40 reads, never under 1/2K and home back after every two; all the places, 1/K halved at each read, and at K = 2 the handover's own places. The minute hand against each of the 43,200 seconds of the half day.
+How long a place holds, by the page's own test, from 400 at random: 0.93 to 1.02 of half a place in the first five dials. `npm test` was not run.

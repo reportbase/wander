@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A place laid over the whole</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 5, "What the next read is",
+   and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.75fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#clock, #dials { touch-action: none; cursor: grab; user-select: none; -webkit-user-select: none; } #every { cursor: pointer; touch-action: pan-y; }
+/* on a narrow screen the clock and the dials come first, then the controls */
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 10px; } .duo { display: contents; }
+  .controls { order: 1; } .late { order: 2; } #clock { max-height: 230px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>A place laid over the whole</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="ctl"><span id="lw">Next read from</span><div class="seg" id="segW" role="group" aria-labelledby="lw"><button type="button" data-v="lay">The last place, laid over the whole</button><button type="button" data-v="last">The last place, by a move</button><button type="button" data-v="all">All the places, by a move</button></div></div>
+    <div class="ctl"><span id="lk">K</span><div class="seg" id="segK" role="group" aria-labelledby="lk"><button type="button" data-v="2">2</button><button type="button" data-v="4">4</button><button type="button" data-v="6">6</button><button type="button" data-v="10">10</button><button type="button" data-v="12">12</button></div></div>
+    <div class="ctl"><span id="lg">The hour hand</span><div class="seg" id="segG" role="group" aria-labelledby="lg"><button type="button" data-v="0">Stopped</button><button type="button" data-v="1">Going</button><button type="button" id="bNow">Set to now</button></div></div>
+    <div class="ctl"><span id="lr">Read</span><div class="seg" role="group" aria-labelledby="lr"><button type="button" id="bNext">Next</button><button type="button" id="bPlay">Play</button></div></div>
+  </div>
+
+  <div class="duo">
+    <div class="figure"><svg id="clock" viewBox="0 0 220 226" tabindex="0" role="group" aria-label="A dial of K places with an hour hand, home at the top. Each place laid over the whole gives it another hand; at K = 12 the second is the minute hand. Drag a hand to set it; left and right arrows move it a minute, up and down an hour, Enter takes the next read"></svg></div>
+    <div class="figure"><svg id="dials" viewBox="0 0 480 330" role="group" aria-label="The reads one by one, up to six. The place kept in each is laid over the whole of the next, or, by a move, carried to it at its own size. A place the hand has left since is drawn empty. Drag round any dial to turn its hand"></svg></div>
+  </div>
+  <div class="figure late"><svg id="every" role="img" aria-label="Every time round the dial, across, and how finely the reads so far tell it rightly, up; a line for each read's share by the handover. Press or drag to set the hour hand there"></svg></div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // A PLACE LAID OVER THE WHOLE (25 Dec 2026, Tom: "continue making demos for the harder to understand claims and concepts of the papers.", then "yes, make the
+  // handover demo"; plans/claim-demos.md, section 10).  The paper has the picture: "as a minute hand lays each hour over the whole dial" (section 5, R1831).
+  // The thing is where an hour hand stands.  A read has K places right round, home at the top and what lies across at the foot, and leaves which of them the hand is in.  What sets the next read:
+  //   the handover: the last place is laid over the whole again, K times as wide.  Every read leaves log2 K bits, only the last place is needed, and one rule serves whatever was kept.  At K = 12 the
+  //     second dial's hand is the minute hand: it has nothing in it that the hour hand has not.
+  //   by a move, from the last place: it is carried to the next read at its own size and home stands at its middle.  The second read tells one bit; from then on home goes half a place on and back, and nothing
+  //     more is told (R1836).  This is the handover with the stretch taken away.
+  //   by a move, from all the places: home stands at the middle of what they leave together, one bit a read, and they all have to be kept.
+  // What the stretch costs: it stretches the thing's own moves too.  Let the hour hand go on, at a clock's own pace, and each dial's hand goes K times as fast as the last's.  A place the hand has left since it
+  //   was kept is drawn empty, the deepest first.  Nothing puts it right.
+  // Every time at once: across, all the times round the dial; up, how finely the reads tell each rightly, the narrowest place they leave that still holds it, in bits.
+  // Put in: the handover itself, for a place only held, since no move stretches (R1832); sharp reads; the clock's pace.  The places are drawn even on the ring, as the weight has them.
+  // They are counted from one horizon through home to the other, as in section 5's "The same on both sides of home".  Classical throughout: a number's digits, and x to Kx.  A demonstration, never evidence.
+  var $ = function (id) { return document.getElementById(id); }, css = function (v) { return 'var(' + v + ')'; }, f1 = function (x) { return x.toFixed(1); }, SIX = 6, DAY = 43200;      // DAY: the seconds in which an hour hand goes once round
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches, q = new URLSearchParams(location.search);
+  function frac(x) { x -= Math.floor(x); return x >= 1 ? 0 : x; }
+  function near(d) { return d - Math.round(d); }                                       // the short way round
+  function clockNow() { var d = new Date(); return frac(((d.getHours() % 12) * 3600 + d.getMinutes() * 60 + d.getSeconds() + d.getMilliseconds() / 1000) / DAY); }
+  var st = { K: 12, way: 'lay', x: clockNow(), at: performance.now(), going: false, xs: [], play: false, wait: 0, go: null };      // xs: where the hand stood at each read taken
+  function hand() { return st.going ? frac(st.x + (performance.now() - st.at) / 1000 / DAY) : st.x; }
+  function put(x) { st.x = frac(x); st.at = performance.now(); }
+
+  // ── THE READS: what each way keeps, from where the hand stood at each ──
+  function reads(way, K, xs) { var o = [], h = 0, left = null, big = 1, lo = 0;
+    for (var j = 0; j < xs.length; j++) {
+      if (way === 'lay') { var d = Math.min(K - 1, Math.floor(K * frac(big * xs[j]))); big *= K; lo += d / big; o.push({ home: 0, lo: d / K, w: 1 / K, told: [lo, 1 / big], d: d }); continue; }
+      var i = Math.min(K - 1, Math.floor(K * frac(xs[j] - h))), p = [frac(h + i / K), 1 / K], was = way === 'all' ? left : j ? [o[j - 1].lo, 1 / K] : null, t = was ? both(was, p) || p : p;
+      o.push({ home: h, lo: p[0], w: p[1], told: t }); left = t; var s = way === 'all' ? t : p; h = frac(s[0] + s[1] / 2); }
+    return o; }
+  function both(p, r) { var d = near(r[0] + r[1] / 2 - p[0] - p[1] / 2), a = Math.max(-p[1] / 2, d - r[1] / 2), b = Math.min(p[1] / 2, d + r[1] / 2); return b - a > 1e-13 ? [frac(p[0] + p[1] / 2 + a), b - a] : null; }      // what two places leave together
+  function within(x, p) { return Math.abs(near(x - p[0] - p[1] / 2)) <= p[1] / 2 + 1e-13; }
+  // how finely a thing now at x is told rightly, in bits: the narrowest place the reads leave that still holds it
+  function right(way, K, xs, x) { var o = reads(way, K, xs), best = 0, j; if (way === 'lay') { var now = reads('lay', K, xs.map(function () { return x; })); for (j = 0; j < o.length && o[j].d === now[j].d; j++) best = (j + 1) * Math.log2(K); return best; }
+    o.forEach(function (r) { [r.told, way === 'last' ? [r.lo, r.w] : r.told].forEach(function (p) { if (within(x, p)) best = Math.max(best, -Math.log2(p[1])); }); }); return best; }
+
+  // ── DRAWING ──
+  function on(p, c, r) { var t = 2 * Math.PI * p; return [c[0] + r * Math.sin(t), c[1] - r * Math.cos(t)]; }      // home at the top, going round as a clock does
+  function xy(p) { return f1(p[0]) + ' ' + f1(p[1]); }
+  function wedge(lo, w, c, r, look) { if (w > 0.9995) return '<circle cx="' + f1(c[0]) + '" cy="' + f1(c[1]) + '" r="' + r + '" ' + look + '/>'; return '<path d="M' + xy(c) + 'L' + xy(on(lo, c, r)) + 'A' + r + ' ' + r + ' 0 ' + (w > 0.5 ? 1 : 0) + ' 1 ' + xy(on(lo + w, c, r)) + 'Z" ' + look + '/>'; }
+  var KEPT = 'fill="' + css('--line') + '" fill-opacity="0.5"', GONE = 'fill="none" stroke="' + css('--line') + '" stroke-width="1.6" stroke-dasharray="4 4" stroke-linejoin="round"', WHOLE = 'fill="' + css('--faint') + '"', BARE = 'fill="' + css('--panel') + '"', TOLD = 'fill="' + css('--fg') + '" fill-opacity="0.72"';
+  function ticks(h, K, c, r, long) { var s = ''; for (var i = 0; i < K; i++) s += 'M' + xy(on(h + i / K, c, r - long)) + 'L' + xy(on(h + i / K, c, r)); return '<path d="' + s + '" stroke="' + css('--join') + '" stroke-width="' + (long > 9 ? 2.4 : 1.7) + '" stroke-linecap="round"/>'; }
+  function rim(c, r) { return '<circle cx="' + f1(c[0]) + '" cy="' + f1(c[1]) + '" r="' + r + '" fill="none" stroke="' + css('--line') + '" stroke-width="1.5"/>'; }
+  function home(h, c, r) { var p = on(h, c, r); return '<circle cx="' + f1(p[0]) + '" cy="' + f1(p[1]) + '" r="4.5" fill="' + css('--panel') + '" stroke="' + css('--fg') + '" stroke-width="2.6"/>'; }
+  // a hand; one that goes round more than once a second is drawn as the blur it is
+  function pointer(p, c, r, w, pace, col) { col = css(col || '--fg'); if (pace > 1) return '<circle cx="' + f1(c[0]) + '" cy="' + f1(c[1]) + '" r="' + f1(r * 0.5) + '" fill="none" stroke="' + css('--fg') + '" stroke-opacity="0.13" stroke-width="' + f1(r) + '"/>'; var e = on(p, c, r); return '<path d="M' + xy(c) + 'L' + xy(e) + '" stroke="' + col + '" stroke-width="' + w + '" stroke-linecap="round"/><circle cx="' + f1(c[0]) + '" cy="' + f1(c[1]) + '" r="' + Math.max(2.5, w * 0.8) + '" fill="' + col + '"/>'; }
+  function pace(j) { return st.going && st.way === 'lay' ? Math.pow(st.K, j) / DAY : 0; }
+
+  var C = $('clock'), CC = [110, 117], CR = 92, LONG = [0.56, 0.84, 0.92, 0.92, 0.92, 0.92], WIDE = [9, 5.5, 2.4, 1.5, 1, 0.8];
+  function drawClock() { var K = st.K, x = hand(), o = reads(st.way, K, st.xs), n = o.length, r = n ? o[n - 1] : null, h = r ? r.home : 0, s = wedge(0, 1, CC, CR, BARE);
+    if (r) { var in0 = within(x, r.told) && right(st.way, K, st.xs, x) > -Math.log2(r.told[1]) - 1e-6; s += wedge(r.told[0], Math.max(r.told[1], 0.003), CC, CR, in0 ? KEPT : GONE); }
+    s += rim(CC, CR) + ticks(h, K, CC, CR, 10) + home(h, CC, CR + 13);
+    if (st.way === 'lay') for (var j = n - 1; j > 0; j--) if (pace(j) <= 1) s += pointer(frac(Math.pow(K, j) * x), CC, CR * LONG[j], WIDE[j], 0, j > 1 ? '--line' : '--fg');
+    C.innerHTML = s + pointer(x, CC, CR * LONG[0], WIDE[0], 0); }
+
+  var D = $('dials'), R = 55; function centre(j) { var i = j < 3 ? j : 5 - j; return [80 + 160 * i, 80 + 168 * (j < 3 ? 0 : 1)]; }       // the second row goes back under the first, so each dial stands next to the one before
+  function link(j, r, lay) { var a = centre(j), b = centre(j + 1), dx = Math.sign(b[0] - a[0]), dy = Math.sign(b[1] - a[1]), p = on(r.lo, a, R), z = on(r.lo + r.w, a, R), t, u;
+    if (lay) { t = [b[0] - dy * R, b[1] + dx * R]; u = [b[0] + dy * R, b[1] - dx * R]; var far = function (m, k) { return Math.sqrt((m[0] - k[0]) * (m[0] - k[0]) + (m[1] - k[1]) * (m[1] - k[1])); }; if (far(p, t) + far(z, u) > far(p, u) + far(z, t)) { var k = t; t = u; u = k; } }
+    else { t = on(r.lo, b, R); u = on(r.lo + r.w, b, R); }
+    return '<path d="M' + xy(p) + 'L' + xy(t) + 'L' + xy(u) + 'L' + xy(z) + 'Z" ' + WHOLE + ' stroke="' + css('--hair') + '" stroke-width="1" stroke-linejoin="round"/>'; }
+  function drawDials() { var K = st.K, x = hand(), lay = st.way === 'lay', o = reads(st.way, K, st.xs), n = o.length, s = '', j, c, r;
+    var carried = function (r) { return lay || st.way === 'last' ? r : { lo: r.told[0], w: Math.max(r.told[1], 0.004) }; };
+    for (j = 0; j + 1 < n; j++) s += link(j, carried(o[j]), lay);
+    for (j = 0; j < Math.max(1, n); j++) { c = centre(j); r = o[j]; var y = lay ? frac(Math.pow(K, j) * x) : x; s += wedge(0, 1, c, R, lay && j ? WHOLE : BARE);
+      if (r) { if (!lay && j) { var p = carried(o[j - 1]); s += wedge(p.lo, p.w, c, R, WHOLE); } s += wedge(r.lo, r.w, c, R, pace(j) <= 1 && within(y, [r.lo, r.w]) ? KEPT : GONE); if (!lay && j) s += wedge(r.told[0], Math.max(r.told[1], 0.004), c, R, TOLD); }
+      s += rim(c, R) + ticks(r ? r.home : 0, K, c, R, 7) + home(r ? r.home : 0, c, R + 11) + pointer(y, c, R * (j || !lay ? 0.74 : 0.62), j || !lay ? 3.6 : 5.5, pace(j)); }
+    if (st.go && n && n < SIX) { r = o[n - 1]; var g = st.go.t, e = g * g * (3 - 2 * g), a = centre(n - 1), b = centre(n), m = carried(r);      // the kept place on its way to the next dial
+      if (lay) { c = [a[0] + (b[0] - a[0]) * e, a[1] + (b[1] - a[1]) * e]; var w = m.w + (1 - m.w) * e, lo = m.lo + near(0 - m.lo) * e, y1 = frac(Math.pow(K, n) * x); s += wedge(lo, w, c, R, 'fill="' + css('--faint') + '" stroke="' + css('--line') + '" stroke-width="1.5" stroke-linejoin="round"'); var tk = ''; for (j = 0; j <= K; j++) tk += 'M' + xy(on(lo + w * j / K, c, R - 7)) + 'L' + xy(on(lo + w * j / K, c, R)); s += '<path d="' + tk + '" stroke="' + css('--join') + '" stroke-width="1.7" stroke-linecap="round"/>' + pointer(lo + w * y1, c, R * 0.74, 3.6, pace(n)); }
+      else { var f = Math.min(1, g / 0.6), k = Math.max(0, (g - 0.6) / 0.4), h1 = frac(m.lo + m.w / 2); f = f * f * (3 - 2 * f); c = [a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f]; s += wedge(m.lo, m.w, c, R, 'fill="' + css('--faint') + '" stroke="' + css('--line') + '" stroke-width="1.5" stroke-linejoin="round"') + pointer(x, c, R * 0.74, 3.6, 0); if (f === 1) s += rim(c, R) + home(r.home + near(h1 - r.home) * k, c, R + 11); } }
+    D.innerHTML = s; }
+
+  // every time round the dial at once, each read when the hand's own were; the times stand a little unevenly, so that none keeps step with the places
+  var E = $('every'), EW = 860, EH = 150, TOP = 8, FOOT = 128, MOST = SIX * Math.log2(12); function every(n) { var x = hand(), o = []; for (var i = 0; i < n; i++) { var d = (i + frac(0.618034 * (i + 1))) / n - x; o.push(right(st.way, st.K, st.xs.map(function (v) { return v + d; }), frac(x + d))); } return o; }
+  function drawEvery() { var small = E.parentNode.clientWidth < 560, n = small ? 360 : 720, L = 10; EW = small ? 420 : 860; E.setAttribute('viewBox', '0 0 ' + EW + ' ' + EH); var o = every(n), Y = function (b) { return f1(FOOT - (FOOT - TOP) * b / MOST); }, X = function (i) { return (L + (EW - 2 * L) * i).toFixed(2); }, s = '', p = 'M' + X(0) + ' ' + FOOT, j;
+    for (j = 1; j <= SIX; j++) s += '<path d="M' + L + ' ' + Y(j * Math.log2(st.K)) + 'H' + (EW - L) + '" stroke="' + css('--hair') + '" stroke-width="1.2"/>';
+    for (var i = 0; i < n; i++) p += 'V' + Y(o[i]) + 'H' + X((i + 1) / n);
+    s += '<path d="' + p + 'V' + FOOT + 'Z" fill="' + css('--line') + '"/><path d="M' + L + ' ' + FOOT + 'H' + (EW - L) + '" stroke="' + css('--join') + '" stroke-width="1.5"/>';
+    for (j = 0; j <= st.K; j++) s += '<path d="M' + X(j / st.K) + ' ' + FOOT + 'v6" stroke="' + css('--join') + '" stroke-width="1.5"/>';
+    E.innerHTML = s + '<circle cx="' + X(hand()) + '" cy="' + (FOOT + 13) + '" r="6.5" fill="' + css('--fg') + '"/>'; }
+  function live() { drawClock(); drawDials(); }
+  function show() { var set = function (id, v) { Array.prototype.forEach.call($(id).querySelectorAll('[data-v]'), function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === String(v))); }); }; set('segW', st.way); set('segK', st.K); set('segG', st.going ? 1 : 0); $('bPlay').textContent = st.play ? 'Stop' : 'Play'; live(); drawEvery(); }
+
+  // ── TAKING THE READS ──
+  function take() { st.go = null; st.xs.push(hand()); if (st.xs.length >= SIX) st.play = false; show(); }
+  function next() { if (st.go) { take(); return; } if (st.xs.length >= SIX) st.xs = []; if (!st.xs.length || calm) { take(); return; } st.go = { t: 0 }; begin(); }
+  function all(n) { var x = hand(); st.go = null; st.xs = []; for (var i = 0; i < n; i++) st.xs.push(x); }
+  var turning = false, last = 0, seen = 0; function begin() { if (!turning) { turning = true; last = 0; requestAnimationFrame(tock); } }
+  function tock(t) { var d = last ? Math.min(60, t - last) : 0; last = t; if (st.go) { st.go.t = Math.min(1, st.go.t + d / 1100); if (st.go.t === 1) take(); } else if (st.play) { st.wait += d; if (st.wait > 750) { st.wait = 0; next(); } }
+    if (!calm || t - seen > 1000) live(); if (st.going && t - seen > (calm ? 1000 : 250)) { seen = t; drawEvery(); }
+    if (st.go || st.play || st.going) requestAnimationFrame(tock); else { turning = false; show(); } }
+  function run(yes) { st.play = yes; st.wait = 0; if (yes) { if (st.xs.length >= SIX) st.xs = []; begin(); } show(); }
+  // the hand set somewhere: a thing there, and the reads taken of it afresh
+  function setTo(x) { put(x); all(st.xs.length); live(); drawEvery(); }
+
+  $('segW').addEventListener('click', function (e) { var v = e.target.dataset.v; if (v) { st.go = null; st.way = v; show(); } });
+  $('segK').addEventListener('click', function (e) { var v = +e.target.dataset.v; if (v) { st.go = null; st.K = v; show(); } });
+  $('segG').addEventListener('click', function (e) { var v = e.target.dataset.v; if (v !== undefined) { put(hand()); st.going = v === '1'; if (st.going) begin(); show(); } });
+  $('bNow').addEventListener('click', function () { setTo(clockNow()); });
+  $('bNext').addEventListener('click', function () { st.play = false; next(); show(); });
+  $('bPlay').addEventListener('click', function () { if (st.play) { st.go = null; run(false); } else run(true); });
+  function at(svg, e) { var m = svg.getScreenCTM(); return [(e.clientX - m.e) / m.a, (e.clientY - m.f) / m.d]; }
+  // any hand can be turned; the hour hand goes with it, 1/K as far for each time its place was laid over the whole, as a clock is set
+  function turn(P, c, j) { var dx = P[0] - c[0], dy = P[1] - c[1]; if (dx * dx + dy * dy < 25) return; var p = Math.atan2(dx, -dy) / (2 * Math.PI), big = st.way === 'lay' ? Math.pow(st.K, j) : 1, x = hand(); setTo(x + near(p - frac(big * x)) / big); }
+  function drags(svg, which) { var j = -1; svg.addEventListener('pointerdown', function (e) { var P = at(svg, e); j = which(P); if (j < 0) return; st.play = false; st.go = null; try { svg.setPointerCapture(e.pointerId); } catch (_) {} e.preventDefault(); svg.focus({ preventScroll: true }); turn(P, svg === C ? CC : centre(j), j); show(); });
+    svg.addEventListener('pointermove', function (e) { if (j >= 0) turn(at(svg, e), svg === C ? CC : centre(j), j); }); ['pointerup', 'pointercancel'].forEach(function (k) { svg.addEventListener(k, function () { j = -1; }); }); }
+  drags(D, function (P) { for (var j = 0; j < Math.max(1, st.xs.length); j++) { var c = centre(j); if (Math.abs(P[0] - c[0]) < 72 && Math.abs(P[1] - c[1]) < 74) return j; } return -1; });
+  drags(C, function (P) { var dx = P[0] - CC[0], dy = P[1] - CC[1], p = Math.atan2(dx, -dy) / (2 * Math.PI), x = hand(); if (st.way !== 'lay' || st.xs.length < 2 || Math.sqrt(dx * dx + dy * dy) < CR * LONG[0]) return 0; return Math.abs(near(p - frac(st.K * x))) < Math.abs(near(p - x)) ? 1 : 0; });
+  C.addEventListener('keydown', function (e) { var by = { ArrowRight: 1 / 720, ArrowLeft: -1 / 720, ArrowUp: 1 / 12, ArrowDown: -1 / 12 }[e.key]; if (by) { e.preventDefault(); st.play = false; setTo(hand() + by); show(); } else if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); st.play = false; next(); show(); } });
+  (function () { var held = false, go = function (e) { setTo(Math.max(0, Math.min(0.999999, (at(E, e)[0] - 10) / (EW - 20)))); }; E.addEventListener('pointerdown', function (e) { held = true; st.play = false; st.go = null; try { E.setPointerCapture(e.pointerId); } catch (_) {} go(e); show(); }); E.addEventListener('pointermove', function (e) { if (held) go(e); }); ['pointerup', 'pointercancel'].forEach(function (k) { E.addEventListener(k, function () { held = false; }); }); })();
+  window.addEventListener('resize', drawEvery);
+
+  var K = +q.get('K'), t = /^(\d+):(\d+)$/.exec(q.get('t') || ''), n = q.get('n') === null ? null : Math.max(0, Math.min(SIX, +q.get('n') || 0)); if ([2, 4, 6, 10, 12].indexOf(K) >= 0) st.K = K; if (['lay', 'last', 'all'].indexOf(q.get('way')) >= 0) st.way = q.get('way');
+  if (t) put((+t[1] % 12) / 12 + (+t[2] % 60) / 720); st.going = q.get('going') === '1'; var still = calm || q.get('go') === '0'; all(n !== null ? n : still ? SIX : 1); show(); if (!still && st.xs.length < SIX) run(true); if (st.going) begin();
+  window.__handover = { state: st, reads: reads, right: right, every: every, hand: hand, setTo: setTo, next: next, take: take, run: run, within: within, both: both };
+})();
+</script>
+</body>
+</html>
