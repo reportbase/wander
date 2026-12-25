@@ -1,3 +1,11 @@
+*`swing-byte.html`, two measured swings (25 Dec 2026, Tom: "return to the demo").* Beside the made swing, whose pace is known, are an arm
+let go from 142 degrees that dies down to 2 (Kaheman and others 2022, Zenodo 6633719) and a string of 57.3 cm seen by a camera (de Souza, Maia and de Andrade 2025, Zenodo 15569631), the one of
+SWB run 3's thirteen nearest their middle miss by every reader; both CC BY 4.0. The page carries only how long each crossing lasted and how far out it went, printed by
+`runs/swb/page.py`. The reader is told its pace by the last crossing, the last two by side, or the last four, each round changing as the last one did. The dark line goes at the pace
+told and the swing at its own, so a miss is seen as the two parting, and a wrong bit is struck through. A new figure is the whole recording, a column a crossing: how far out it went, and how many
+bits a byte begun there has right; a press on it starts there. `?swing=arm&pace=change&from=70`. `runs/swb/page-check.mjs` holds the page's reader to the run's: the middle miss is the same in all twelve
+settings. The made swing's 512 bytes and waits are as they were. Put right on the way: home's edge lit at a read had stayed lit. No text on it, no ruling; `plans/swing-byte.md`, "Two measured swings".
+
 *`swing-byte.html`, a number put in (25 Dec 2026, Tom: "it would be interesting to enter a number or byte and the animation
 shows how to sweep that number").* A box for a number, its bits beside it to press, and a drawing of the eight sweeps. A row is
 one crossing laid straight with home in its middle. The thin line is how far the swing goes on before that read, out at the
