@@ -382,6 +382,47 @@ time it.
 
 **To run it:** fetch the thirteen, then `python3 -W ignore -I runs/swb/run3.py run DIR`. A minute.
 
+**Run 3, run (the same day; Tom: "yes"; `runs/swb/run3.txt`; the script as it was pushed, the thirteen files by the archive's md5s). All five stand.**
+Twelve of the thirteen swings had room, and seven were wanted. They go from 8 to 19 degrees at their widest. The miss, in places of 512:
+
+| | The thirteen | Made, beforehand | Bits held |
+| --- | --- | --- | --- |
+| Kept, by one crossing | 28.1 | 15 to 31 | 3 |
+| Kept, there and back | **5.5** | 5.5 to 8.1 | 4 |
+| Kept, by three crossings | 12.8 | 7 to 15 | 3 |
+| Kept, by five there-and-backs | 4.6 | 3.2 to 6.0 | 4 |
+| Beforehand, by five there-and-backs | 5.6 | 4.8 to 6.3 | 4 |
+
+- **S1 stands:** there and back the miss is 0.19 of that by one crossing, and it is the less in all twelve.
+- **S2 stands:** by three crossings it is 2.3 times that by two. A longer timing does worse, so it is the cancelling that does it.
+- **S3 stands:** by five there-and-backs the kept place misses by 0.82 of what waits set beforehand do, and has its first five bits right 0.42
+  of the time against 0.33.
+- **S4 stands, by a hair:** with home put half way between the tops the miss by one crossing falls to 0.77, where 0.8 was the most, and there and back it
+  stays, at 0.81.
+- **S5 stands:** 5.5, between 3 and 11.
+
+**How firm** (`runs/swb/run3_after.py`, `runs/swb/run3-after.txt`; it changes no verdict). With the thirteen drawn afresh 300 times S1, S2 and S5 stand every
+time, S3 in 280 and S4 in 141. So S4 is a toss-up. Half way between the tops was meant to be the middle, and in five of the thirteen it was farther off than the app's guess.
+
+**What the total hides.** S3 is the thirteen together. One by one, keeping does better on seven swings and worse on six, and what sorts them is how far
+home was from the line the crossings go by, as a part of how wide it swings to a side:
+
+| Home was off by | Swings | Kept, miss (bits) | Beforehand, miss (bits) |
+| --- | --- | --- | --- |
+| up to a twentieth | 7 | 2.8 (5) | 4.4 (4) |
+| more, to a fifth | 6 | 8.3 (3) | 7.4 (4) |
+
+Two swings are on the wrong side of that line. One, off by 0.041, had only two crossings to begin in, and one, off by 0.052, still gained by keeping.
+*The limit is home's and not the camera's.* A swing made perfect, its pace known exactly, gives it too (`runs/swb/home_off.py`): with eight reads
+keeping stops paying when home is 4 to 5 hundredths of the width out. Run 5 below had found the same on the crane, at a twentieth.
+
+**What it says.** Run 2's account of its own failure is borne out on a swing where the middle is wrong by itself, by other people with another
+sensor. Timing by a there-and-back needs no middle. Keeping does: it beats waits set beforehand while home is within about a twentieth of the width, and loses
+past that.
+
+**What it does not say.** Anything of a wide swing, or of a whole byte. The usual account of a clock and an uneven beat gives all of it, as
+said beforehand, and there is no number of the series' own (R1698).
+
 ### Run 4, planned (25 December 2026; Tom: "yes, run the crane test"; written and pushed before any swing of it was opened)
 
 *Pushed as run 3 (commit 22c42f56) and, with the next, renumbered: another session's run 3, above, was merged while this one ran.*
@@ -536,4 +577,4 @@ It is the same crane as run 4, whose after-look told me what to expect, so it is
 rig that is wrong by itself, which is what run 3 asks. The usual account of a clock and an uneven beat gives all of it, and there is no number of the series' own
 (R1698).
 
-**What is left.** Run 3. A free swing from past 90 degrees that nobody here has opened.
+**What is left.** A free swing from past 90 degrees that nobody here has opened. (Run 3 was run after this, and is above.)
