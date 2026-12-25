@@ -991,3 +991,6 @@ fewer starts that leave. Its widest day is still 1,073 nT, inside the cleaned st
 **What it bears on, for Tom.** C4.32 gives Fredericksburg's mean as 9.69 and its share at 11 or more as 0.121, run 5b's
 with the bursts in, and is marked so; cleaned they are 10.05 and 0.210. Its sentence that the cycle settles near 10,
 the account's depth, holds at both stations.
+
+**Fixed** (25 Dec 2026, Tom: "Fix and record"): C4.32 gives the cleaned figures, 10.05 and 0.210, and run 5b's in a
+clause; the thirteenth chain update has a **Fixed** note. §4 gives no figures and is not changed.
