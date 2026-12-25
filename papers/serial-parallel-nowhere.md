@@ -15261,6 +15261,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   out falls from 6.7 and 7.3 to 1.8 and 3.6. Killed in part: home moved once, 8 of 12, the middle itself wandering by a degree
   or more; moved afresh before each byte, 12 of 12, after the fact. The one unopened swing is void by a hair (home off by 0.059,
   0.06 wanted). Clockmakers put a clock in beat so. No ruling, nothing in the paper, no new number.
+- **What the reads ask of home, corrected in the paper** (25 Dec 2026; Tom: "yes, make the correction to section 5"). *Reads and Writes*
+  §5 "A swing read so" ended on the pace asking for no middle and the reads needing one. That is so only of a reader that takes both
+  sides of home to last alike; it now says the reads ask only for how long each side lasts. C5.59 and the state page follow. No
+  ruling, no new number.
 - **The swings in the paper** (25 Dec 2026; Tom: "yes, add the passage to section 5"): *Reads and Writes* §5 "A swing read so" new,
   after "A turn gone through again", from SWB runs 1, 3 and 5 and `swing-byte.md`. It says what keeping gains on a measured swing, that
   the pace is to be taken there and back, and that home has to be within about a twentieth of how wide it swings to a side. C5.58, C5.59; the state

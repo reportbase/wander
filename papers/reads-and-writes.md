@@ -2293,7 +2293,13 @@ limit: at eight reads keeping stops doing better with home 4 to 5 hundredths off
 from there to a tenth (computed; `runs/swb/home_off.py`). And with home put right, by a line known only from the whole
 swing, keeping does better in all twelve of the pendulums that have room for the reads. So it is home that sets the
 limit, and not the camera. Each wait set by a kept place is reckoned from home, so a home that is off comes back at
-every read. The pace asks for no middle, and the reads do.
+every read.
+
+The pace asks for no middle. The reads do only if the reader takes both sides of home to last alike. With home off the
+middle one crossing is long and the next short, and the reader can keep how long each lasted the last time round and
+set its waits by that. On the same recordings, read again, keeping then does better on all twelve pendulums with room,
+and a home a twentieth out costs the crane's reads next to nothing (`runs/swb/own_home_seen.py`; a perfect swing,
+computed, `runs/swb/own_home.py`). So the reads ask for no middle, only for how long each side lasts.
 
 *What it leaves out.* No measured swing has given a whole byte. Its pace changes as it dies down: one read from 142
 degrees down (Kaheman and others 2022), by the pace of its last crossing, has the first 3 bits of 8 right at least

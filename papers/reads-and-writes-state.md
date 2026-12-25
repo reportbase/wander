@@ -119,9 +119,11 @@ Each was looked for and is kept as a limit, not closed.
   forty-fifth of the move's mean square (R1854, R1857), though home is then off by up to three times as much if the
   thing mostly rests, and the mean of many steps does it with fewer bits a read (C5.49). How small is enough is not
   told.
-- What is kept helps only while home is nearly right. On measured swings, home fixed and the pace timed there and back,
-  waits set by the places kept do better than waits set beforehand with home within about a twentieth of how wide it
-  swings to a side, and not past it (C5.59). No whole byte has been had from a measured swing.
+- What is kept helps only while home is nearly right, if both sides of home are taken to last alike. On measured
+  swings, home fixed and the pace timed there and back, waits set by the places kept do better than waits set beforehand
+  with home within about a twentieth of how wide it swings to a side, and not past it. With each wait set by how long
+  that side lasted the last time round the limit goes, on the same recordings, opened before (C5.59); that is not yet
+  tried on swings nobody has opened. No whole byte has been had from a measured swing.
 - A facing is bookkeeping (R1817). No read holds how many facings there are or how they are packaged: kept reads tell
   the count, at least n of them, only as finely as the loss allows, K growing as √n to tell it (R1808), and none tell
   the packaging, which is in the key kept with them (R1807, R1823).
