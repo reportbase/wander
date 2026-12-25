@@ -92,7 +92,9 @@ to put a number to it is something done afterwards by whoever has the record and
 
 - *What keeps the place.* This is the one that matters. On the page the place kept is the one that is tapped, or the one
   the typed number falls in. Either way the keeping is brought from outside. The first page of *Reads and Writes* says
-  that something in the world keeps one place of the K at each read, and what that is, act after act, is open (R1835).
+  that something in the world keeps one place of the K at each read, and what does that in general is open (R1835). For a
+  thing that holds still one case has been found since, a stiff layer of rock that breaks at its middle, and each piece at
+  its own middle after, by a law of its own (R1849). For a thing that moves none has been found.
   The page works because that part was done for it. It cannot help with it.
 - *That the world goes this way.* It shows that the rules can be followed and come out where they should. The 1,220
   amounts that came back right are a check of the page.
@@ -113,7 +115,7 @@ one.
 ---
 
 *Sources.* `no-end.html` (its account is in `docs/files.md`); *Reads and Writes*, "The model on one page" and §5 ("What
-the next read is"); essay 16 on keeping the pair; the rulings R1698, R1813, R1830, R1831 and R1835 to R1837 in
+the next read is"); essay 16 on keeping the pair; the rulings R1698, R1813, R1830, R1831, R1835 to R1837 and R1849 in
 `papers/serial-parallel-nowhere.md`. The counts are the page's own, at a known thing of 1: bits for 250, 10⁶, 10¹⁰⁰ and
 10⁻¹⁰⁰ at K = 8 are 12, 24, 336 and 333.
 Classical: search by halves; the tail of the Cauchy; Gustafson and Yonemoto (2017) on posits (known from summaries, not

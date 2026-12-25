@@ -72,6 +72,32 @@ nothing without its key, now included; the names are the paint.
 out, one bit a doubling; the handover goes on without the record but cannot say the amount; keep the pair; a read leaves
 a place and not a number; and the page says nothing of what keeps a place.
 
+*`follow.html` (25 Dec 2026, Tom: "what we can do in the mean time is show  it working in software", then "Build the
+page").* The write of *Reads and Writes*' first page, running, on a thing that need not hold still. The slider and the
+calendar have a hand to keep the place; here the rule goes on by itself, as it stands since R1854: the place of the K the
+thing is in is kept, home goes to the middle of it, and the next read's places are as wide as the step home has just
+taken. Home and its last step are all that is kept, and the rule is told nothing of how the thing moves. Beside it the
+same thing is met at the same reads with K held, 2 to 32, and home going to the middle of the place kept, which is the
+paper's row "The last place alone kept, and nothing stretched": a thing at rest is then told no finer than half a place.
+The thing holds still, moves a little or a lot (by a bell, 1/60 and 1/14 of the way round), or rests nine reads in ten
+and then jumps; it can be dragged on either ring at any time.
+- **What is drawn.** A pair's ring, all of a at the top and all of b at the foot, with the nexus in gold on both sides;
+  2K even places right round from home; outside it the place kept, inside it the step home took, which is how wide the
+  new places are. Below, a column a read: the ring cut open at all of a, the place kept in grey with the thing in it, and
+  under that K, a line for each doubling, on one scale for both. Edges thin out with the places until none can be drawn.
+- **The number format.** What is held is the gap from home to the thing, not the two places, so it stays as fine as the
+  places are; a still thing's finer digits are drawn at random as they are wanted. K goes to 2¹⁰⁰⁰, the format's end.
+- **Checked** in headless Chromium: the page's own read run 400,000 times for each of three ways of moving gives the
+  loss over the moves' mean square as 0.101, 0.086 and 0.112 (a bell, one size, resting nine in ten), to a thousandth or so as
+  `runs/find-k/check.txt`, and what is missed before the next read as 1.105, 1.086 and 1.265 (there 1.104, 1.088 and
+  1.287, a heavy tail); K doubles at every read of a still thing up to the format's end; with K held at 8 it goes to and
+  fro by half a place for ever; mouse, touch, keys, a phone's width with the page still scrolling from inside the ring,
+  and no motion where the reader asks for none (it opens stopped). `npm test` not run.
+- **What it is not.** A demonstration, never evidence about the world (R1698): the thing's moves are made up. K held is
+  not the best that can be done at that K, which has rules of its own (R1845, R1847). Nor does it say that anything in the
+  world makes its places so.
+Links: `?thing=still|small|large|rest&K=2|4|8|16|32&go=0`; hook `window.__follow`.
+
 *`no-end.html` (25 Dec 2026, Tom: "what we can do in the mean time is show  it working in software", then "yes, build
 the slider with no end").* The cycle put to a use: choosing an amount when nobody knows how large it may be. The four
 things of *Reads and Writes*' first page are at work. A read has K places from none of a to none of b; one is kept; the

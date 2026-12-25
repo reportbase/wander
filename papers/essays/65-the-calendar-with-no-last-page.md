@@ -121,7 +121,8 @@ the 21st. The dial has no opinion about it. It took me to the place I named, and
 ## What it does not show
 
 - *What keeps the place.* A hand does, here as on the slider. What keeps one place of the K, act after act, where there
-  is no hand is still open (R1835).
+  is no hand is open in general (R1835). For a thing that holds still one case is known, a stiff layer of rock that breaks
+  at its middle again and again (R1849); for a thing that moves none has been found.
 - *That time is this way.* The dial is a way to find a date. It says nothing of what time is. That now stands at the top
   was the page's choice, and any other moment would have served.
 - *That it is new.* Codes that spend their first bits on how large a thing is are old, and so are rulers that crowd what
@@ -140,7 +141,7 @@ or two more. The end is the one thing that would have had to be chosen well, and
 
 *Sources.* `endless.html` at https://reportbase.github.io/calendar/endless.html (the older dials are `horizon.html`,
 `dial.js` and `archive/dial-calendar.html` beside it); essay 64; *Reads and Writes*, "The model on one page" and §5
-("What the next read is"); the rulings R1698, R1784, R1788, R1831, R1835 and R1836 in
+("What the next read is"); the rulings R1698, R1784, R1788, R1831, R1835, R1836 and R1849 in
 `papers/serial-parallel-nowhere.md`. The counts were taken on the page on 25 December 2026, for noon (UTC) on 12 October
 1492 as it names it, d = 195,113 days off. To tell a thing at distance d to a fineness w against a known A takes
 log₂(π(A² + d²)/(Aw)) bits, least at A = d, where it is log₂(2πd/w); an even list of the same reach, both sides, takes

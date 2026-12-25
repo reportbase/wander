@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Home follows a thing</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages; gold marks the nexus alone. The page carries no text: the account is the
+   paper's, section 5, "K from home's last step" (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: flex-end; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl > span { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; } .duo.one { grid-template-columns: minmax(0, 480px); }
+@media (max-width: 640px) { .duo { grid-template-columns: 1fr; } h1 { font-size: 25px; } .figure { padding: 10px; } }
+.figure svg { display: block; width: 100%; height: auto; }
+.duo .figure { display: flex; flex-direction: column; gap: 14px; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+/* the drawing is made again at each frame, so a press belongs to the ring and never to a piece of it that is about to go */
+.ring { cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; } .ring.held { cursor: grabbing; } .ring * { pointer-events: none; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Home follows a thing</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="ctl"><span id="lt">The thing</span><div class="seg" id="segT" role="group" aria-labelledby="lt"></div></div>
+    <div class="ctl"><span id="lw">The next read's places</span><div class="seg" role="group" aria-labelledby="lw">
+      <button type="button" id="bStep" aria-pressed="true">As wide as home's last step</button><button type="button" id="bHeld" aria-pressed="true">K held</button></div></div>
+    <div class="ctl"><span id="lk">K held at</span><div class="seg" id="segK" role="group" aria-labelledby="lk"></div></div>
+    <div class="ctl"><span id="lr">Reads</span><div class="seg" role="group" aria-labelledby="lr">
+      <button type="button" id="bPlay">Go on</button><button type="button" id="bOne">One read</button><button type="button" id="bNew">Begin again</button></div></div>
+  </div>
+
+  <div class="duo">
+    <div class="figure"><svg class="ring" id="ring0" viewBox="28 28 344 344" tabindex="0" role="slider" aria-valuemin="0" aria-valuemax="100" aria-label="The thing on the ring, each next read's places as wide as home's last step. Arrow keys move the thing"></svg><svg id="past0" role="img" aria-label="The reads so far: above, the thing as a dot in the place that was kept; below, K, a line for each doubling"></svg></div>
+    <div class="figure"><svg class="ring" id="ring1" viewBox="28 28 344 344" tabindex="0" role="slider" aria-valuemin="0" aria-valuemax="100" aria-label="The same thing on the ring, K held. Arrow keys move the thing"></svg><svg id="past1" role="img" aria-label="The reads so far with K held: above, the thing as a dot in the place that was kept; below, K, a line for each doubling"></svg></div>
+  </div>
+</main>
+
+<script src="divider.js"></script>
+<script>
+(function () {
+  'use strict';
+  // HOME FOLLOWS A THING (25 Dec 2026, Tom: "what we can do in the mean time is show  it working in software", then "Build the
+  // page").  The slider with no end is for a thing that holds still.  Here the thing moves, and the write is the first page's as
+  // it stands since R1854, in three clauses: something stands at a place on the read and the place of the K it is in is kept;
+  // home goes to the middle of that place; and the next read's places are as wide as the step home has just taken.  Home and
+  // its last step are all that is kept, and nothing of the thing's is told to it: not how it moves, nor how far.
+  //
+  // Beside it the same thing, at the same reads, with K held: home goes to the middle of the place kept there too, and that is
+  // all, so it is told no finer than its places are (the paper's row "The last place alone kept, and nothing stretched").
+  //
+  // The ring is a pair's, 1 once right round: from home K places to what lies across and K more coming home, 2K even places
+  // with home an edge.  It is not evidence of anything: the thing and its moves are made up (R1698).
+  var N = 40, MOST = Math.pow(2, 1000), BEAT = 1100;   // reads shown; the number format's own end, the rule has none; a read's time
+  var THINGS = [['still', 'Holds still'], ['small', 'Small moves'], ['large', 'Large moves'], ['rest', 'Rests, then jumps']], KS = [2, 4, 8, 16, 32];
+  var $ = function (id) { return document.getElementById(id); }, css = function (v) { return 'var(' + v + ')'; }, f1 = function (x) { return x.toFixed(2); };
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var q = new URLSearchParams(location.search);
+  var wrap = function (x) { return x - Math.floor(x + 0.5); };          // to within half a round either way
+  var state = { thing: 'rest', T: 0.3, at: 0.3, held: 8, on: false, hand: false };   // T: where the thing is; at: where it was at the last read
+  var ways = [way(), way()];
+  // d: from home to the thing, held by itself so that it stays as fine as the places are; h: home, for the drawing; past: the reads
+  function way() { return { d: 0, h: 0, K: 2, past: [], was: null }; }
+
+  // ── ONE READ ──
+  // d is where the thing is from home. Only which place it is in is used: everything after that line is made from home's own step.
+  function read(w, moved, free) {
+    var s = 1 / (2 * w.K), d = wrap(w.d + moved), i = Math.max(-w.K, Math.min(w.K - 1, Math.floor(d / s)));
+    var step = (i + 0.5) * s;
+    w.was = { h: w.h, K: w.K, i: i, step: step };
+    // the thing's place has no last digit, and a number here has: finer ones are drawn as the places come to need them
+    w.d = d - step + (Math.random() - 0.5) * s * Math.pow(2, -30);
+    w.h = w.h + step;
+    if (free) w.K = Math.min(MOST, Math.max(2, Math.round(1 / (2 * Math.abs(step)))));
+    return i; }
+  function bell(m) { return m * Math.sqrt(-2 * Math.log(1 - Math.random())) * Math.cos(2 * Math.PI * Math.random()); }
+  function next() { return state.thing === 'small' ? bell(1 / 60) : state.thing === 'large' ? bell(1 / 14) : state.thing === 'rest' ? (Math.random() < 0.1 ? bell(1 / 6) : 0) : 0; }
+  function readAll() { var moved = wrap(state.T - state.at); if (Math.abs(moved) < 1e-13) moved = 0; state.at = state.T;
+    ways.forEach(function (w, n) { read(w, moved, n === 0); w.h = state.T - w.d; w.past.push({ T: state.T, lo: w.was.h + w.was.i / (2 * w.was.K), wide: 1 / (2 * w.was.K), K: w.was.K }); if (w.past.length > N) w.past.shift(); }); }
+
+  // ── THE DRAWING ──
+  var C = 200, R0 = 122, W = 52, RH = R0 - W / 2 - 15;
+  function pt(p, r) { var t = 2 * Math.PI * p - Math.PI / 2; return [C + r * Math.cos(t), C + r * Math.sin(t)]; }
+  function P(p, r) { var z = pt(p, r); return f1(z[0]) + ' ' + f1(z[1]); }
+  function arc(p, s, r) { var n = Math.max(2, Math.ceil(Math.abs(s - p) * 96)), o = []; for (var i = 0; i <= n; i++) o.push(P(p + (s - p) * i / n, r)); return 'M' + o.join('L'); }
+  // every way a and b can stand, once right round: from all a by the nexus to all b, and home by the other side
+  var BAND = (function () { var o = [], n = 192; for (var i = 0; i <= n; i++) { var a = Math.abs(Math.cos(Math.PI * i / n)), b = Math.abs(Math.sin(Math.PI * i / n)); o.push([i / n, b / (a + b)]); }
+    return DIVIDER.band(pt, o, R0, W); })();
+  var NEXUS = [0.25, 0.75].map(function (p) { var z = pt(p, R0); return DIVIDER.nexus(z[0], z[1], 9); }).join('');
+  // the edges get thinner with the places, and past a hair's breadth there is nothing left to draw: the ring looks whole again
+  function edges(h, K, show) { var room = 2 * Math.PI * R0 / (2 * K), wide = Math.min(4, 0.34 * room); if (wide < 0.3 || show <= 0) return '';
+    var o = ''; for (var i = 0; i < 2 * K; i++) o += 'M' + P(h + i / (2 * K), R0 - W / 2 - 2) + 'L' + P(h + i / (2 * K), R0 + W / 2 + 2);
+    return '<path d="' + o + '" stroke="' + css('--panel') + '" stroke-width="' + f1(wide) + '" opacity="' + f1(show) + '"/>'; }
+  // t is how far on the read is: 0 the thing has moved and nothing is kept; then the place is kept; then home goes, and the new places come
+  function drawRing(n, t) { var w = ways[n], v = w.was, o = [BAND], g = v ? Math.min(1, Math.max(0, (t - 0.3) / 0.45)) : 1, e = g * g * (3 - 2 * g);
+    var h1 = w.h, h0 = v ? w.h - v.step : h1, h = h0 + (h1 - h0) * e;
+    if (v && e < 1) o.push(edges(h0, v.K, 1 - e));
+    o.push(edges(h1, w.K, v ? e : 1), NEXUS);
+    if (v && t > 0) { var lo = h0 + v.i / (2 * v.K), hi = lo + 1 / (2 * v.K), c = (lo + hi) / 2, half = Math.max(0.0015, (hi - lo) / 2 - 0.006);
+      o.push('<path d="' + arc(c - half, c + half, R0 + W / 2 + 11) + '" fill="none" stroke="' + css('--fg') + '" stroke-width="7" stroke-linecap="round" opacity="' + f1(1 - 0.6 * e) + '"/>');
+      // the step home has taken, which is how wide the new places are
+      if (e > 0) o.push('<path d="' + arc(h0, h, RH) + '" fill="none" stroke="' + css('--line') + '" stroke-width="6"/>'); }
+    var z = pt(h, RH), x = pt(state.T, R0);
+    o.push('<path d="M200 200L' + P(h, RH) + '" stroke="' + css('--fg') + '" stroke-width="3" stroke-linecap="round"/><circle cx="200" cy="200" r="5" fill="' + css('--fg') + '"/><circle cx="' + f1(z[0]) + '" cy="' + f1(z[1]) + '" r="9" fill="' + css('--panel') + '" stroke="' + css('--fg') + '" stroke-width="3"/>');
+    o.push('<circle cx="' + f1(x[0]) + '" cy="' + f1(x[1]) + '" r="11" fill="' + css('--fg') + '" stroke="' + css('--panel') + '" stroke-width="3"/>');
+    var s = $('ring' + n); s.innerHTML = o.join(''); s.setAttribute('aria-valuenow', Math.round(100 * (state.T - Math.floor(state.T)))); s.setAttribute('aria-valuetext', 'K is ' + (w.K < 1e6 ? w.K : '2 to the ' + Math.round(Math.log2(w.K)))); }
+
+  // the ring cut open where all is a, a column a read: the place kept, and the thing in it. Under it K, a line a doubling
+  function drawPast(n) { var w = ways[n], D = 10, X = N * D, H = 190, Y = 214, L = 74, o = [], most = 8;
+    ways.forEach(function (v) { v.past.forEach(function (r) { most = Math.max(most, Math.log2(r.K)); }); });
+    var u = L / most, x0 = X - D * w.past.length, i;
+    o.push('<rect x="0" y="0" width="' + X + '" height="' + H + '" fill="' + css('--faint') + '"/>');
+    w.past.forEach(function (r, k) { var x = x0 + D * k, lo = r.lo - Math.floor(r.lo), tall = Math.max(3, r.wide * H), y = (lo + r.wide / 2) * H - tall / 2;
+      [0, -H].forEach(function (by) { var a = Math.max(0, y + by), b = Math.min(H, y + by + tall); if (b > a) o.push('<rect x="' + f1(x + 0.75) + '" y="' + f1(a) + '" width="' + (D - 1.5) + '" height="' + f1(b - a) + '" fill="' + css('--line') + '"/>'); });
+      o.push('<circle cx="' + f1(x + D / 2) + '" cy="' + f1((r.T - Math.floor(r.T)) * H) + '" r="3" fill="' + css('--fg') + '"/>');
+      o.push('<rect x="' + f1(x + 0.75) + '" y="' + f1(Y + L - u * Math.log2(r.K)) + '" width="' + (D - 1.5) + '" height="' + f1(u * Math.log2(r.K)) + '" fill="' + css('--fg') + '"/>'); });
+    if (u > 3) for (i = 1; i <= most; i++) o.push('<path d="M0 ' + f1(Y + L - u * i) + 'H' + X + '" stroke="' + css('--panel') + '" stroke-width="1.5"/>');
+    o.push('<path d="M0 ' + (Y + L) + 'H' + X + '" stroke="' + css('--line') + '" stroke-width="1.5"/>');
+    var s = $('past' + n); s.setAttribute('viewBox', '0 0 ' + X + ' ' + (Y + L + 2)); s.innerHTML = o.join(''); }
+  function draw(t) { drawRing(0, t); drawRing(1, t); }
+  function pasts() { drawPast(0); drawPast(1); }
+
+  // ── THE BEAT: the thing moves, a place is kept, home goes ──
+  var act = null, frame = 0;
+  function begin() { act = { t0: 0, from: state.T, by: state.hand ? 0 : next(), read: false }; if (!frame) frame = requestAnimationFrame(go); }
+  function finish() { if (!act) return; if (!act.read) { if (!state.hand) state.T = act.from + act.by; readAll(); pasts(); } act = null; }
+  function go(now) { frame = 0; if (!act) return; if (!act.t0) act.t0 = now;
+    var t = calm ? 1 : Math.min(1, (now - act.t0) / BEAT), m = Math.min(1, t / 0.28);
+    if (!act.read) { if (state.hand) act.by = 0; else if (act.by) state.T = act.from + act.by * m * m * (3 - 2 * m);
+      if (m >= 1) { readAll(); act.read = true; pasts(); } }
+    draw(act.read ? Math.max(0.01, (t - 0.28) / 0.72) : 1);
+    if (t < 1) frame = requestAnimationFrame(go); else { act = null; if (state.on) { if (calm) setTimeout(function () { if (state.on && !act) begin(); }, BEAT); else begin(); } } }
+  function run(on) { state.on = on; $('bPlay').textContent = on ? 'Stop' : 'Go on'; if (on && !act) begin(); }
+
+  // ── THE HAND: the thing is taken on either ring, and goes on by itself when it is let go ──
+  function put(T) { state.T = T; if (act && !act.read) { act.from = T; act.by = 0; } if (!act) draw(1); }
+  ['ring0', 'ring1'].forEach(function (id) { var s = $(id);
+    var where = function (x, y) { var r = s.getBoundingClientRect(); x = (x - r.left) / r.width * 344 - 172; y = (y - r.top) / r.height * 344 - 172; return { r: Math.hypot(x, y), p: Math.atan2(x, -y) / (2 * Math.PI) }; };
+    var onBand = function (z) { return z.r > 78 && z.r < 172; };
+    // a finger on the ring moves the thing, and one inside it or past it scrolls the page
+    s.addEventListener('touchstart', function (e) { var c = e.touches[0]; if (onBand(where(c.clientX, c.clientY))) e.preventDefault(); }, { passive: false });
+    s.addEventListener('pointerdown', function (e) { var z = where(e.clientX, e.clientY); if (!onBand(z)) return; state.hand = true; s.classList.add('held'); try { s.setPointerCapture(e.pointerId); } catch (_) {} put(state.T + wrap(z.p - state.T)); });
+    s.addEventListener('pointermove', function (e) { if (state.hand && s.classList.contains('held')) put(state.T + wrap(where(e.clientX, e.clientY).p - state.T)); });
+    ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(function (k) { s.addEventListener(k, function () { if (s.classList.contains('held')) { state.hand = false; s.classList.remove('held'); } }); });
+    s.addEventListener('keydown', function (e) { var d = e.key === 'ArrowRight' || e.key === 'ArrowUp' ? 1 : e.key === 'ArrowLeft' || e.key === 'ArrowDown' ? -1 : 0; if (d) { put(state.T + d / 48); e.preventDefault(); } }); });
+
+  function press(seg, v) { [].forEach.call(seg.children, function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === String(v))); }); }
+  function choice(seg, list, set) { list.forEach(function (c) { var b = document.createElement('button'); b.type = 'button'; b.dataset.v = c[0]; b.textContent = c[1]; b.addEventListener('click', function () { set(c[0]); }); seg.appendChild(b); }); }
+  function setThing(v) { state.thing = v; press($('segT'), v); }
+  function setHeld(K) { finish(); state.held = K; press($('segK'), K); ways[1].K = K; ways[1].was = null; if (state.on) begin(); draw(1); }
+  function again() { finish(); ways = [way(), way()]; ways[1].K = state.held; ways.forEach(function (w) { w.d = wrap(state.T); w.h = state.T - w.d; }); state.at = state.T; pasts(); draw(1); if (state.on) begin(); }
+  choice($('segT'), THINGS, setThing); choice($('segK'), KS.map(function (K) { return [K, K]; }), setHeld);
+  $('bPlay').addEventListener('click', function () { run(!state.on); });
+  $('bOne').addEventListener('click', function () { if (state.on) run(false); finish(); begin(); });
+  $('bNew').addEventListener('click', again);
+  // which of the two is shown; one always is
+  [['bStep', 'bHeld', 0], ['bHeld', 'bStep', 1]].forEach(function (w) { $(w[0]).addEventListener('click', function () { var on = this.getAttribute('aria-pressed') !== 'true', other = $(w[1]).getAttribute('aria-pressed') === 'true'; if (!on && !other) return;
+    this.setAttribute('aria-pressed', String(on)); var duo = document.querySelector('.duo'); duo.children[w[2]].style.display = on ? '' : 'none'; duo.classList.toggle('one', !(on && other)); }); });
+
+  setThing(THINGS.some(function (t) { return t[0] === q.get('thing'); }) ? q.get('thing') : 'rest');
+  state.held = KS.indexOf(+q.get('K')) >= 0 ? +q.get('K') : 8; press($('segK'), state.held); again();
+  // it opens part way through, so that the first look shows what has been going on
+  for (var i = 0; i < N; i++) { state.T += next(); readAll(); }
+  pasts(); draw(1); run(!calm && q.get('go') !== '0');
+  window.__follow = { state: state, ways: function () { return ways; }, read: read, way: way, wrap: wrap, bell: bell, put: put, run: run, one: function () { finish(); begin(); finish(); draw(1); }, again: again };
+})();
+</script>
+</body>
+</html>
