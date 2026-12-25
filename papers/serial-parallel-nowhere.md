@@ -14514,6 +14514,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   back of a mixed third party depends on the meeting; §15 had ERA's rule, a half-wave plate in one way, worded for
   all. *Reads and Writes* §15 "What a later read sorts", C15.28. No ruling, no measured point changed, no new number
   (R1698).
+- **Essay 64, The slider with no end** (25 Dec 2026; Tom: "write an essay on what the slider taught";
+  `papers/essays/64-the-slider-with-no-end.md`; the page `no-end.html`). Far out a doubling of the amount costs one bit,
+  so 10¹⁰⁰ takes 336 bits at K = 8, about its digits in twos (333); the handover goes on from the last place alone, but
+  the amount asks for the record by either way (R1836); held as a pair the record goes to 1,020 bits where a place held
+  as a part of the ring runs out at 54; a read leaves a place, and the number shown for it is the page's choice. What
+  keeps a place is brought from outside the page, so it says nothing of that question (R1835). No ruling, no new number
+  (R1698).
+- **R1839 in the essays** (25 Dec 2026; Tom: "yes, check the essays"). Every passage on a quantum state in the essays
+  read against it. After 1 and 33, put right by another session, four more: 2, 41 and 43, which gave a spin's a and b
+  with no word of the phase, and 55, which said of every later read what holds at the pivots on one ring. The others
+  compare two states at a time, keep to one ring, or name the phase, and stand. No result and no number changed.
 - **Whether any two places must have a read** (25 Dec 2026; Tom: "yes, work out whether that clause has to be put
   in"; `plans/near-places.md`, `runs/near-places/check.py`): they must. A torus with its reads in three directions
   has the rest of the first page's two things for the read, and no mixture. It is enough said of places near each

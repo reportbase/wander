@@ -63,6 +63,10 @@ At τ = 1, the corner pivot, it tells them apart as well as any read can.
 There is no angle in this. The experiments set their plates in degrees, a writer's angle, and it is turned to a slope
 once: tφ is the tangent of the plate's angle.
 
+The pivots a slope τ names all lie on one ring, the one through the third party's two states (R1839). For the photon
+of the experiment below they are the settings of a plain polarizer. The run asked about no others, and "at any pivot"
+in what follows means any on that ring. What a read off it does is said where it differs.
+
 ## Two piles
 
 The exact part of the run is in fractions. The pair and the third party are one state with rational entries, the read
@@ -102,8 +106,14 @@ At the corner pivot K = D, the most there is, and E = h. Nothing is given back b
 Between the two the read falls short. E² + K² is 1 − h²w² while |c| is at least h, and 1 − D²c² while it is at most h.
 It equals 1 only at the midline, at the corner pivot, or when h = 0. With h = 0.6 a read at τ = 1/2 tells 0.64 and
 gives back 0.60, and the squares add to 0.77. It holds 0.43 bits about the way, where the corner pivot holds 0.53 and
-the midline none. A pivot between does less of both than the arc allows (Englert 1996; Björk and Karlsson 1998; Englert
-and Bergou 2000).
+the midline none. A pivot between does less of both than the arc allows (Englert 1996; Björk and Karlsson 1998;
+Englert and Bergou 2000).
+
+Off the ring it need not fall short. For a pure third party there are reads, their two answers coming evenly, that
+stand on the arc at every share of telling, E² + K² = 1, from K = D to K = 0. At K = 0 the read is square to the ring,
+circular polarization for the photon, and each pile has full contrast, turned from the unsorted stack one each way by
+the phase whose cosine is h, not half a period apart (R1839; worked on 25 December 2026,
+`runs/spin-one-number/check.py`, and no part of the run).
 
 Here the box is too simple. A slide's notch can be read, and after it any other mark on the slide. The third party is
 read once, at one pivot. A read at the midline and a read at the corner pivot are not both had.
@@ -116,8 +126,12 @@ s·D·w. At s = 0 the third party tells nothing of the way, at any pivot.
 It sorts all the same. The halves are (s·h) ⊞ c and (s·h) ⊟ c, and at the midline both have full contrast for every s,
 s = 0 included. The run checked it on 400 triples.
 
-So the sorting does not need the record to hold anything of the way. In the box, the notch was cut by where the stripes
-fell, not by which machine ruled the slide. A notch can sort the stripes and say nothing of the machine.
+So the sorting does not need the record to hold anything of the way. In the box, the notch was cut by where the
+stripes fell, not by which machine ruled the slide. A notch can sort the stripes and say nothing of the machine.
+
+That is for this meeting, a plate in one of the two ways. Were each way to turn the third party, one on and the other
+back by as much, a mixed third party would be sorted in full by the read square to the ring, and not at the midline
+(*Reads and Writes* §15, "The meeting counts too").
 
 ## A record met again
 
@@ -126,13 +140,16 @@ multiplies the pivot's c. The halves are h ⊞ (G·c) and h ⊟ (G·c), the read
 
   E = max(G·|c|, h).
 
-Once G is no more than h, no read of the third party alone gives anything back, at any pivot. With n further meetings
-of overlap g each, G = gⁿ; the run built them as n separate parties, n = 1 to 6, and the products held as fractions. A
-pair left at h = 3/5 and a record met again at g = 4/5 takes three meetings. For DCH's photons (g about 0.90, 0.60 and
-0.43 at its three distances) a record of a pair at h = 0.71 is past sorting after four meetings, or after one.
+Once G is no more than h, no pivot on the ring gives anything back. With n further meetings of overlap g each, G = gⁿ;
+the run built them as n separate parties, n = 1 to 6, and the products held as fractions. A pair left at h = 3/5 and a
+record met again at g = 4/5 takes three meetings. For DCH's photons (g about 0.90, 0.60 and 0.43 at its three
+distances) a record of a pair at h = 0.71 is past sorting at any pivot on the ring after four meetings, or after one.
+The read square to the ring still gives something back, for a pure third party at any G above nothing: √(h² + G²D²),
+which for h = 3/5 after three meetings at 4/5 is 0.726 against 0.600 (R1839).
 
 In the box, the notches wear. This is as near as ERA comes to a record that is never read: a record that has been met
-often enough since cannot sort the pair by any read of it alone. It is arithmetic only. No measurement of it was found.
+often enough since gives nothing back at any pivot on the ring, and less and less off it. It is arithmetic only. No
+measurement of it was found.
 
 ## One photon, two plates
 
@@ -213,12 +230,15 @@ The halves stand at a product. Each is on the arc at t = tφ·τ, the meeting's 
 lesson I would keep, because it is the whole of the eraser in one multiplication. A pivot on the midline makes the
 product nothing, and both piles are full. No mark is rubbed out.
 
-A read cannot both tell and give back. It tells D·w and gives back max(|c|, h), and the two reach the arc together only
-at the two ends.
+A read cannot both tell and give back. It tells D·w and gives back max(|c|, h), and on the ring the two reach the arc
+together only at the two ends. Off it a pure third party can be read on the arc at every share, more told and less
+given back.
 
-The record need not know. A third party that tells nothing of the way sorts as well as one that tells everything.
+The record need not know. A third party that tells nothing of the way sorts as well as one that tells everything, by
+the meeting measured here.
 
-And a record can go past sorting. Met again at overlap G, it gives back less, and nothing once G is no more than h.
+And a record can go past sorting. Met again at overlap G, it gives back less, and nothing at any pivot on the ring
+once G is no more than h.
 
 The word "sorts" is not mine. Schwindt, Kwiat and Englert write that the essential feature of erasure "is not that it
 destroys the possibly available WW information, but that it sorts the photons into sub-ensembles", and they call the

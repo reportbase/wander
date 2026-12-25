@@ -1,3 +1,8 @@
+*Essay 64, The slider with no end (25 Dec 2026, Tom: "write an essay on what the slider taught").*
+`papers/essays/64-the-slider-with-no-end.md`, on `essays.html` and in the essays' README. What `no-end.html` taught: far
+out, one bit a doubling; the handover goes on without the record but cannot say the amount; keep the pair; a read leaves
+a place and not a number; and the page says nothing of what keeps a place.
+
 *`no-end.html` (25 Dec 2026, Tom: "what we can do in the mean time is show  it working in software", then "yes, build
 the slider with no end").* The cycle put to a use: choosing an amount when nobody knows how large it may be. The four
 things of *Reads and Writes*' first page are at work. A read has K places from none of a to none of b; one is kept; the
