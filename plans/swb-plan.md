@@ -768,3 +768,7 @@ helped there, but most from 45 to 20, and in still air it cost the narrow swings
 - *Each reader takes something to be the same next time,* every crossing, every round, each side, or how the round changes, and no place kept says which will be.
 
 **What is left.** Run 1's arm has been read many times here, so its last column is no finding. Said beforehand, it would go to a swing from past 90 degrees that nobody has opened.
+
+**In the paper** (the same day; Tom: "yes, add the four-crossing result to section 5"): *Reads and Writes* §5 "A swing read so", *The dying down*, C5.64, marked as after
+the fact. The paper gives one thing the table above leaves out. Waits set beforehand that allow for the change in the same way miss by 12.9, 4.4, 3.9, 4.1 and 4.0
+on the wide arm, widest first, where the kept miss by 13.8, 2.5, 0.6, 1.0 and 1.8. So past 90 degrees the change helps both alike, and it is below 90 that keeping pays.

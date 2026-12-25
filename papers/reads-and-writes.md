@@ -2302,13 +2302,35 @@ set its waits by that. On the same recordings, read again, keeping then does bet
 and a home a twentieth out costs the crane's reads next to nothing (`runs/swb/own_home_seen.py`; a perfect swing,
 computed, `runs/swb/own_home.py`). So the reads ask for no middle, only for how long each side lasts.
 
-*What it leaves out.* No measured swing has given a whole byte. Its pace changes as it dies down: one read from 142
-degrees down (Kaheman and others 2022), by the pace of its last crossing, has the first 3 bits of 8 right at least
-half the time while it swings past 90 degrees, and the first 6 from 20 degrees to 8. No other from past 90 has been
-read. The reads were made afterward on recordings and are bookkeeping about them, not writes (R1746), and what in the
-world would set a wait by the place kept is not said. The usual account of a clock and an uneven beat gives every
-figure here. So none of it speaks for the series over that account, and no number is the series' own (R1698;
-`plans/swb-plan.md`).
+*The dying down.* A wide swing's pace changes as it dies down. One read from 142 degrees down (Kaheman and others
+2022), by the pace of its last crossing, has the first 3 bits of 8 right at least half the time while it swings past
+90 degrees, and the first 6 from 20 degrees to 8. The long and the short kept apart are no help with that. But a
+reader can also take the next round to change as the last one changed from the one before. That asks for its last four
+crossings and for no width. The middle miss by each way, in places of 512, eight reads, and last by waits set
+beforehand that allow for the change in the same way:
+
+| The swing | By the last crossing | By the long and the short | And how the round changed | Set beforehand, by the same |
+| --- | --- | --- | --- | --- |
+| The wide one, past 90 degrees | 26.6 | 30.7 | 13.8 | 12.9 |
+| 90 to 45 | 11.4 | 12.7 | 2.5 | 4.4 |
+| 45 to 20 | 4.9 | 5.4 | 0.6 | 3.9 |
+| 20 to 8 | 1.8 | 2.4 | 1.0 | 4.1 |
+| 8 to 2 | 2.3 | 1.4 | 1.8 | 4.0 |
+| The string pendulums | 27.8 | 3.4 | 8.7 | 8.8 |
+
+So from 90 degrees down to 20 most of what the dying down costs can be had back from four crossings. From 45 to 20 the
+first 7 bits are then right at least half the time, and the whole byte 0.44 of the time. Past 90 it halves the miss,
+but waits set beforehand then miss by no more, so little of that is the keeping's. And where the times are rough
+beside the change, as the camera's are, it does worse than the long and the short alone. This was found after the
+fact, on swings all read before, so it is no test (`runs/swb/both-sides.txt`). Each of these ways takes something to
+be the same next time: every crossing, each side of home, or how the round changes. No place kept says which, so it is
+put in.
+
+*What it leaves out.* No measured swing has given a whole byte even half the time, and no other from past 90 degrees
+has been read. The reads were made afterward on recordings and are bookkeeping about them, not writes (R1746), and
+what in the world would set a wait by the place kept is not said. The usual account of a clock and an uneven beat
+gives every figure here. So none of it speaks for the series over that account, and no number is the series' own
+(R1698; `plans/swb-plan.md`).
 
 **A home that is drawn** (R1833). What keeps a place and what puts the next home there can be one thing, though only
 as finely as one read and with no jump. Say home is where something stands that yields to a push toward the thing, as

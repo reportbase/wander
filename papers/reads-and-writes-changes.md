@@ -1528,3 +1528,7 @@ head of §5 now names this one and the two before it. The first page is not chan
 "What gives way", and C5.63 is added. The open question in the first page's row for no beat between reads is answered
 there, and what is left open is the beat. "When the thing has gone a place" no longer gives the dragged block as its
 case, since that goes only part of the way. No new number (R1698).*
+
+*25 December 2026: a swing's dying down allowed for from its last four crossings, marked as found after the fact (Tom:
+"yes, add the four-crossing result to section 5"). §5 "A swing read so" has a new part, "The dying down", with a table,
+and "What it leaves out" is shorter. C5.64 is added. The first page is not changed and nothing is ruled.*
