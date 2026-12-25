@@ -311,3 +311,71 @@ edge, not the two amounts' balance.
 **What it is not.** The series' own model; one other start; the marks are the cycle's halvings, a fact of how the pivot
 moves (RTM's V), not of relation space.
 
+
+### Run 5: predictions (25 Dec 2026, Tom: "yes", to testing why the measured humidity sits below its law; written and committed before the run)
+
+Run 2 left the humidity's cycle 0.14 to 0.29 bits below its law n_m, more as the act lengthened, while the two pressures
+sat on theirs. The reading offered: the humidity moves in spells, quick while the temperature turns and still while it
+holds, and one mean time to leave a slot, taken over all starts, is long in the still spells and sets the law too deep.
+MBM run 3 tested the same reading on the wind and the spells carried the excess of misses there (S1, S3 held). Here it
+is carried over to the humidity, with RTM's moved-pivot cycle of run 2, unchanged, and MBM run 3's law written over
+spells, unchanged: its exits (starts every 10th act, slot widths on a grid of quarter bits), its two limits and its
+bands.
+
+**The spells are classed by the temperature, not the humidity:** by how far the air temperature moves across the hour
+about the act, |T(t + 3 rows) − T(t − 3 rows)|, cut in thirds over the record (the ends left out). Each third k, a share
+p_k of the settled acts, has its own mean time to leave a slot from its middle, T_k(2⁻ⁿ), and rate r_k = π²/(8T_k). If
+the spells change faster than the cycle settles, it misses at the average rate R(n) = Σ p_k r_k(n) and settles where R
+meets J: n_s. If slowly, it settles in each at its own n_k, and its mean depth is n̄ = Σ p_k n_k. By Jensen's inequality
+n_s ≤ n̄ ≤ n_m (MBM run 3). All are computed in the script from the streams alone; none was computed before this was
+written. The cycle's depths are run 2's and are known; the bands about them are the law's, not fitted.
+
+- **H1 (the spells carry the shortfall).** At each cadence the cycle's miss rate, (misses/ΣJ)·J(2ᵐ) at the depth found
+  m, over the spell-written rate R(m), lies in [0.8, 1.6] (MBM X4's range: memoryless jumps, 8/π², times bursts of at
+  least 1, up to MBY's 1.53).
+- **H2 (the depth lies between the limits).** At each cadence the depth found lies in [n_s − 0.25, n̄ + 0.08] (MBM S2's
+  band: bursts lower a depth by up to a quarter bit on the fixed grid, fewer on the moved pivot; jumps lift it by up to
+  0.08).
+- **H3 (each spell its own depth).** At 10 minutes the cycle's mean depth over the acts in each third lies in [n_k −
+  0.5, n_k + 0.25].
+- **H4 (the order carries it).** On the humidity rebuilt from its own 10-minute steps in shuffled order (five shuffles,
+  the first value kept, round the ring), with its law from its own first passages by the same rule, the miss rate over
+  the law's rate from the mean T lies in [0.8, 1.6] at each cadence (mean over the shuffles).
+
+Kills: H1, the temperature's spells do not carry the humidity's excess (it is in something they do not class, or the
+reading is wrong); H2, the depth does not lie between the limits; H3, a spell's depth is not set by its own first
+passages; H4, the excess is not in the order of the steps. Reported: the miss rate over the law's from the mean T on the
+recorded stream (the size of the excess), and n_m, n_s, n̄ beside the depth. Script `runs/nts/nts5.py`, output
+`run5.txt`; the same zip.
+
+
+### Run 5 (25 Dec 2026)
+
+`python3 -I runs/nts/nts5.py <zip> | diff - runs/nts/run5.txt` (5 min), reproduced by diff. Thirds of the temperature's
+move across the hour cut at 0.29 and 0.79 °C. The cycle's depths are run 2's, as they must be (2.961, 2.679, 2.458,
+2.217). **H2, H3 and H4 held; H1 killed at 20, 40 and 80 minutes.** The excess is in the order of the humidity's steps;
+the temperature's spells carry little of it.
+
+- **H1 killed.** The cycle's miss rate over the spell-written rate is 1.25, 1.67, 1.97, 2.91 at 10, 20, 40, 80 minutes,
+  against [0.8, 1.6]; from the mean T, 1.49, 1.94, 2.22, 3.13. Written over the temperature's spells the excess falls by
+  7% to 16%, not to the law's range, and it grows as the act lengthens, where the wind's fell (MBM run 2).
+- **H2 held.** n_s 3.026, 2.817, 2.631, 2.457; n̄ 3.072, 2.849, 2.655, 2.487; the depth found lies in [n_s − 0.25, n̄ +
+  0.08] at each cadence, at 80 minutes by 0.010 above the floor. The limits lie close together and close to n_m (within
+  0.07): the temperature's spells spread the humidity's law little.
+- **H3 held.** At 10 minutes the depth held by third, 3.175, 2.959, 2.744 (still, middle, turning), lies 0.07 to 0.14
+  below each third's own n_k, 3.245, 3.086, 2.880. Where the temperature turns, the humidity moves faster and the cycle
+  holds shallower, as its own law gives.
+- **H4 held.** On the humidity rebuilt from its own steps in shuffled order the cycle misses 1.00, 0.93, 0.93, 0.99
+  times the law's rate, and holds within +0.007 to +0.041 of its law. The shortfall goes with the order.
+
+**What it shows.** The humidity's shortfall below its law is in the order of its steps, as the wind's excess was (H4,
+MBM X4), and the law holds by spell where spells are classed (H3). But the temperature's spells, by how fast it moves,
+are not what carries it (H1): they spread the law by under a tenth of a bit, and the excess, which grows with the act,
+stays. A reading, not tested: at longer acts the humidity's steps follow the day's swing one way for hours, a drift with
+memory, so the stream sits off-centre in the slot it is held in and leaves it sooner than a first passage from the
+middle; the law, taken from the middle, then sets the depth too deep, more so the longer the act. That would be the
+order of the steps without a spell of size.
+
+**What it is not.** One measured stream, one class of spells; the shuffle removes every kind of order at once and does
+not say which kind carried the excess.
+
