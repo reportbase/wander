@@ -22,6 +22,13 @@ is told as a held one, K without end; 1% off that K is about 103, and read twice
 worst there is. So what holds still is a thing and a way of reading it. It says what the page demonstrates and what it does
 not, SWB's mixed answer among it. Nothing in the paper was changed.
 
+*`plans/loss.md`, `runs/loss/check.py`* (25 Dec 2026, Tom: "yes, look for the loss"): the comet of `cmt-plan.md` with a share lost at
+each act. Mercury's turning is one: the Sun straightens its long axis mostly at the closest passage (0.87 of it in a third of the
+time), the spin keeps what is left, and a little is lost inside each round, so it has closed in. It keeps one of its two alike
+ends, sharply, but the same one always, so it is no cycle. Close double stars on long paths are another, worked by Vick and Lai
+(2018) and not seen. The share lost is how much home stays: all of it is R1863's home that stays, none of it a home that goes
+on. What is still missing is a new place kept at each act for a thing that moves. A wording offered; the paper unchanged.
+
 *`plans/cmt-plan.md`, `runs/cmt/`* — CMT, a comet's next wait set by what it keeps (25 Dec 2026; Tom: "the horizon session is
 working on some interesting ideas. why dont you take that session as a starting point"). `swing-byte.md` lets what is kept set
 the next wait and leaves open what in the world would. Halley's comet does: Jupiter's place at a passage shifts its energy,
