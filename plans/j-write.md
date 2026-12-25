@@ -1,6 +1,7 @@
 # The write can find K by J
 
-*J here is the quantization loss (R1851).*
+*J here is the quantization loss (R1851). The rule below never sees it, and is replaced by the one in
+`plans/find-k.md`, by home's last step, which holds for any law of moving.*
 
 *25 December 2026. Tom: "the k slots have fish eye distortion J but it's negligible at large K. the idea is that K
 only needs to be as large as when J approaches 0. the write could use this information to figure out k." Not ruled.
