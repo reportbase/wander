@@ -16,8 +16,11 @@ has read it. Nothing here is evidence about the world, and no number is new (R16
    the read's places.
 3. So the even count is not needed for the stage. What it gives is that what lies across is *one of the read's own
    places*. That is what a bit takes, home or across, and what makes K, half the count, a whole number.
-4. The argument is shorter than R1830's (`papers/k-note.pdf`), and takes in every count but 2. For a count of 2 the
+4. The argument is shorter than R1830's (`papers/k-note-long.pdf`), and takes in every count but 2. For a count of 2 the
    note's own argument is the one there is.
+5. **Less still will do for the ordinary relation space** (offered, not ruled; "Shorter still", below): it is enough
+   that reads close, and that every read has a move of the whole which keeps it and leaves none of its places where it
+   was. Moves carrying a read's places along are for what comes after: the turns and the Cauchy.
 
 ## What is put in
 
@@ -88,6 +91,35 @@ With three places right round, a step takes a to b, b to b − a, and that home.
 do not lie across from each other: with t = (2s + 1)/√3 it is 1/(1 + t²). Across from a is s = −2, half way between b
 and b − a. The renaming a → b → c, and the renaming back with one sign turned, together are a half turn (exact).
 
+## Shorter still, from what is known of planes
+
+Added the same day (Tom: "yes", to rewriting the note for Rainer Löwen round the argument above). It is written in
+standard terms in `papers/k-note.pdf`, two pages. The Claude asked to break the first draft found that Salzmann's list
+of the planes with many moves answers a question the draft had left open. Another Claude read the result for a break
+and found no error, only wording to close; no mathematician has read it.
+
+**What comes out.** Say only that reads close into rings, and that every read has a move of the whole that keeps it and
+leaves none of its places where it was. A finite count gives the closing, as in (1) above; on an open read a slide
+would leave no place where it was, so without a count the closing has to be said. Nothing is said of how the moves on
+different reads go together. Then the relation space is the ordinary one, and crossing names the ratios.
+
+1. A read's move keeps that read and no other. So the moves are too many to be counted off, and there are small ones.
+2. The small moves together keep no place and no read. Were a place kept, each read through it would have another kept
+   place, by its own move, and so be kept. Then every read through either place is kept, and so every place.
+3. So there are at least three free numbers in the small moves: fewer would leave a place or a read kept.
+4. The planes with that many are all known (Salzmann). Beside the ordinary one, one family has no place and no read
+   kept by all its moves. Its reads bend at a ring, and inside the ring they are as in the ordinary one. A move keeps
+   the ring. So on a read that crosses the ring it takes the piece inside to itself, and leaves some place of that
+   piece where it was. So that family is out.
+
+**What the count and the carrying are for.** With them the moves are turns, by a short check of which lots of moves
+are left in the ordinary relation space. Without the carrying the moves could be every move there is. So the ratios
+do not rest on it, and the Cauchy and "no place is preferred" do. A count of 2 is taken in as well.
+
+**The cost.** This leans on Salzmann's list, which is long work by others and was read only as two later surveys give
+it. The argument further up does not use the list, and stands beside this one as a check on it.
+Both of the longer ones are in `papers/k-note-long.pdf`.
+
 ## For a pair alone
 
 Two members with no third have less. There an even count gives the change of names, and the third brings mixture
@@ -101,9 +133,10 @@ One web search did not find it stated. The pieces are classical: Salzmann on pla
 moves carry any place to any other is the ordinary one, and Löwen's work on planes with reflections is near it (named
 by the second Claude from memory, not opened).
 
-**In standard terms.** Theorem 2 of `papers/k-note.pdf` (Tom: "yes, add the new argument to the note"). Another Claude
+**In standard terms.** Theorem 2 of `papers/k-note-long.pdf` (Tom: "yes, add the new argument to the note"). Another Claude
 refereed it as written there: no false step, and a citation put right. Not settled: whether the moves are all the turns
-where the counts on different reads have no common part, and a count of 2 on some reads with odd counts on others.
+where the counts on different reads have no common part, and, by that argument, a count of 2 on some reads with
+odd counts on others ("Shorter still" takes it in).
 
 ## Ruled, 25 December 2026 (R1841)
 

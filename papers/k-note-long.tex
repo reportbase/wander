@@ -1,0 +1,287 @@
+% The arguments behind R1830 (plans/k-for-across.md) and R1841 (plans/odd-count.md) in standard terms, for a
+% specialist to check.
+% The long version. The one to send is k-note.tex, two pages, which uses the classification of planes; this does not.
+% Build: pdflatex -interaction=nonstopmode k-note-long.tex   (twice), in this folder.
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype}
+\usepackage[margin=22mm,top=17mm,bottom=18mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem*{corollary}{Corollary to Theorem 1}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Pl}{\mathcal{P}}
+\newcommand{\Lines}{\mathcal{L}}
+\newcommand{\step}[1]{\par\smallskip\noindent\textbf{#1}\ }
+\setlength{\parskip}{2pt}
+\title{\vspace{-10mm}\Large\bfseries A natural free pairing, or a natural free cyclic action,\\ on every line forces the real projective plane}
+\author{\normalsize A note for checking. Written by Claude, an AI model, for the project \texttt{reportbase/wander}.}
+\date{\normalsize 25 December 2026}
+\begin{document}
+\maketitle
+\vspace{-6mm}
+
+\noindent\textbf{Status.} Each of the two proofs below has been read for errors by another instance of the same AI model, whose
+corrections are in it, and neither by a mathematician. They rest on facts due to Salzmann and others, listed below. I did not
+find the first statement in two web searches, nor the second in one, and would be glad to know whether they are known. The questions I would like answered are at the end.
+This is the long version. \texttt{k-note.pdf} in the same folder proves both theorems in two pages from Salzmann's
+classification of the planes with a group of dimension at least three, which is not used here.
+
+\section*{Statements}
+
+$\Pl=(P,\Lines)$ is a topological projective plane with $P$ compact, connected and two-dimensional. So joining and
+intersecting are continuous, lines are circles, and $P$ is homeomorphic to $P_2(\R)$. $\Gamma$ is its group of
+continuous collineations with the compact-open topology.
+
+\begin{theorem}
+Let $G$ be a subgroup of $\Gamma$. Suppose that for every line $L$ there is $\tau_L\in G$ with $\tau_L(L)=L$ whose
+restriction $\iota_L=\tau_L|_L$ is an involution without fixed points, and that these restrictions are natural:
+\[ g\,\iota_L\,g^{-1}=\iota_{gL}\qquad\text{for all } g\in G,\ L\in\Lines. \]
+Then $\Pl$ is isomorphic to $P_2(\R)$, $G$ is the group $SO(3)$ of an elliptic polarity $\perp$, and
+$\iota_L(p)=L\cap p^{\perp}$.
+\end{theorem}
+
+\noindent
+$G$ is not assumed to be closed, and $\iota_L$ is not assumed to depend continuously on $L$.
+
+\begin{corollary}
+For every line $L$ let $K_L\ge1$ and let $\sigma_L\in G$ fix $L$, with every orbit of $\langle\sigma_L\rangle$ on $L$
+having exactly $2K_L$ points. If the maps $\sigma_L^{K_L}|_L$ are natural in the sense above, the conclusion holds,
+and $\sigma_L$ is a rotation about $L^\perp$ through $\pi j/(2K_L)$ with $j$ prime to $2K_L$.
+\end{corollary}
+
+\noindent
+The corollary is the form in which the question arose: each line is a ring of $2K$ equally good points that a
+collineation steps through, and which point is half way round from a given one is determined by the line alone. Take $\tau_L=\sigma_L^{K_L}$.
+The second theorem drops the evenness. Its proof is shorter and does not use the first, but it leaves out $n_L=2$.
+
+\begin{theorem}
+Let $G$ be a subgroup of $\Gamma$. Suppose that for every line $L$ there are an integer $n_L\ge3$, odd or even, and $\sigma_L\in G$
+with $\sigma_L(L)=L$, such that every orbit of the cyclic group $C_L=\langle\sigma_L|_L\rangle$ on $L$ has exactly
+$n_L$ points, and that these groups are natural:
+\[ g\,C_L\,g^{-1}=C_{gL}\qquad\text{for all } g\in G,\ L\in\Lines. \]
+Then $\Pl$ is isomorphic to $P_2(\R)$, and the closure of $G$ in $\Gamma$ is the group $SO(3)$ of an elliptic polarity.
+If some $d\ge2$ divides every $n_L$, for instance if $n_L$ is constant, then $G=SO(3)$.
+\end{theorem}
+
+\section*{Facts used}
+
+\begin{itemize}\itemsep1pt
+\item[(F1)] $\Gamma$ is a Lie group (Salzmann; see [S75, p.~217]). It is separable, as $P$ is compact metric.
+\item[(F2)] An involution in $\Gamma$ is a reflection, that is, an involutory homology: it fixes exactly the points of an
+axis and one centre off the axis. (By Baer an involution is central or fixes a Baer subplane pointwise. The second
+cannot happen: an involution of a circle with three fixed points is the identity, so two lines would be fixed pointwise.
+If the centre lay on the axis, take another line $M$ through it. The involution would have no fixed point on the
+interval $M$ without the centre, which is impossible.)
+\item[(F3)] If a group of continuous collineations of $\Pl$ is transitive on $P$, then $\Pl$ is isomorphic to
+$P_2(\R)$ [S75, p.~217, stated there as known; proved in S62].
+\item[(F4)] A collineation $g\neq1$ that fixes a line $A$ pointwise has a unique centre $z$, fixes every line through $z$, and
+fixes no point outside $A\cup\{z\}$ (true in every projective plane). If $z\notin A$ it is called a homology.
+\item[(F5)] (For Theorem 2.) In a Lie group $\Sigma$ with identity component $S$, if $x^m=1$, every $y$
+with $y^m=1$ close enough to $x$ is conjugate to $x$ under $S$ (a case of Montgomery and Zippin's theorem on nearby
+compact subgroups [MZ]).
+\item[(F6)] (For Theorem 2.) A connected Lie group transitive on a compact manifold with finite fundamental group has a compact
+subgroup that is transitive too ([M] for a simply connected manifold; in general lift the action to the universal
+coverings, the manifold's being compact, and project the compact subgroup).
+\end{itemize}
+
+\section*{Proof of Theorem 1: every point is the centre of a reflection in $G$}
+
+\step{Step 1. Homologies in $G$.} \emph{Let $1\ne g\in G$ be a homology with centre $z$ and axis $A$. Then $g$ is an
+involution, it is the only non-trivial homology in $G$ with this centre and axis, and $\iota_N(z)=N\cap A$ for every
+line $N\ni z$.}
+
+Let $N\ni z$ and $q=N\cap A$. Then $gN=N$, so $g$ commutes with $\iota_N$. So $g$ fixes $\iota_N(z)\neq z$, and the
+fixed points of $g$ on $N$ are $z$ and $q$ by (F4). Hence $\iota_N(z)=q$.
+
+The two points $z,q$ cut $N$ into two open arcs. Suppose first that $g$ maps each arc of each $N\ni z$ to itself. As
+$g$ has no fixed point on the arcs, it moves every point of a given arc towards $z$, or every point towards $q$. Which
+of the two is locally constant on $P\setminus(A\cup\{z\})$ (compare nearby lines through $z$ by projecting from a point of
+$A$). This is an open disc without a point, so it is connected,
+and the direction is the same everywhere. But $\iota_N$ commutes with $g|_N$, permutes the two arcs and exchanges $z$
+and $q$, so it reverses the direction. This is a contradiction.
+
+So a homology in $G$ with centre $z$ and axis $A$ that preserves all the arcs is trivial. Apply this to $g^2$: then
+$g^2=1$. Next, $g$ exchanges the two arcs of every $N\ni z$, since an involution of an open interval has a fixed point.
+If $g'\ne1$ is another homology in $G$ with the same centre and axis, it does so too. So $g'g$ preserves all the arcs,
+and $g'g=1$.
+
+\step{Step 2. Every line $L$ is the axis of exactly one reflection $s_L\in G$.} Let $h=\tau_L^2$, which fixes $L$
+pointwise. If $h=1$, then $\tau_L$ is a reflection by (F2), and its axis has a point on $L$, which $\tau_L$ fixes. But
+$\iota_L$ has no fixed point. So $h\neq1$. Let $z$ be its centre. $\tau_L$ commutes with $h$ and so fixes $z$, and
+therefore $z\notin L$. By Step 1, $h$ is a reflection. If $z,z'$ are the centres of two reflections in $G$ with axis $L$
+and $z\ne z'$, let $N=zz'$. By Step 1 $\iota_N(z)=N\cap L=\iota_N(z')$, which is false. So the centre is determined by
+$L$; write it $z_L$. By Step 1 the reflection is determined too.
+
+Conversely the centre $z$ determines the axis, which by Step 1 is $\{\iota_N(z):N\ni z\}$. So $L\mapsto z_L$ is
+injective. By uniqueness $g(z_L)=z_{gL}$ for $g\in G$.
+
+\step{Step 3. Every point $p$ is some $z_L$.} Take distinct lines $L_1,L_2$ through $p$ and let $z_i=z_{L_i}$. Then
+$z_1\neq z_2$. Let $N=z_1z_2$ and $w=z_N$. The reflection $s_{L_1}$ fixes $N\ni z_1$, so it fixes $w$. Its fixed points
+are $z_1$ and the points of $L_1$, and $w\ne z_1$ because $w\notin N$. So $w\in L_1$. In the same way $w\in L_2$. So
+$w=p$.
+
+\step{Step 4. The polarity.} Write $p^\perp$ for the line $L$ with $z_L=p$, and $s_p$ for $s_L$. So $s_p\in G$ is the
+one reflection in $G$ with centre $p$; its axis is $p^\perp\not\ni p$; and $\iota_N(p)=N\cap p^\perp$ for $N\ni p$. For
+$x\neq p$ and $N=px$ we have $x\in p^\perp$ if and only if $\iota_N(p)=x$. As $\iota_N$ is an involution, this is
+symmetric in $x$ and $p$. So $\perp$ is a polarity without absolute points, and $G$ preserves it.
+
+\emph{Let $x\in q^\perp$ and $y=\iota_{q^\perp}(x)=q^\perp\cap x^\perp$. Then $s_qs_x$ is an involution whose fixed points
+are $y$ and the points of the line $qx$.} Since $q\in x^\perp$, $s_x$ fixes $q$, so it commutes with $s_q$. So $s_qs_x$ is
+an involution; it is not trivial as $q\ne x$. It fixes the triangle $q,x,y$. On $xy=q^\perp$ it acts as $s_x$, and on
+$qy=x^\perp$ as $s_q$, and neither action is trivial. So its axis is the third side $qx$ and its centre is $y$.
+
+\section*{Proof of Theorem 1: transitivity}
+
+Let $\Sigma$ be the closure of $G$ in $\Gamma$. It is a separable Lie group. Let $S$ be its identity component, which
+is normal in $\Sigma$.
+
+\step{Step 5. $S$ has only countably many orbits on $P$.} Let $I$ be the set of involutions in $\Sigma$. Fix $s\in I$. If $t\in I$
+is close enough to $s$, write $t=s\exp X$ with $X$ small in the Lie algebra. From $t^2=1$ we get $s\exp(X)s^{-1}=\exp(-X)$, so, $\exp$ being injective near $0$,
+$\operatorname{Ad}(s)X=-X$. With $h=\exp(-X/2)\in S$ we get $hsh^{-1}=s\exp X=t$. So the $S$-conjugacy classes in $I$ are
+open in $I$. As $I$ is separable metric, there are countably many. The map that takes an involution to its centre is
+$\Sigma$-equivariant, and it is onto $P$ by Step 3. So it maps these classes onto the $S$-orbits on $P$.
+
+\step{Step 6. $S$ has no fixed point.} Suppose $S$ fixes $q$. Let $N$ be a line through $q$ and choose $x\in N$ with
+$x\neq q$ and $x\notin q^\perp$. Then $q\notin x^\perp$, so $r_N=s_x(q)$ is a point of $N$ other than $q$. As $s_x$
+normalises $S$, $S$ fixes $r_N$. The points $r_N$ for different $N$ are different, so $S$ has uncountably many fixed
+points. This contradicts Step 5.
+
+\step{Step 7. $S$ has no orbit of dimension one.} Suppose $B=Sq$ has dimension one. With its topology as a homogeneous
+space $S/S_q$ it is a line or a circle, mapped injectively and continuously into $P$. Any $s\in G$ that fixes $q$
+normalises $S$, so it acts on $B$ by a homeomorphism fixing $q$. If $s^2=1$ and $s$ preserves the orientation of $B$,
+then $s$ is the identity on $B$, since an increasing involution of an interval is trivial (cut the circle at $q$). For $x\in q^\perp$ and $y=\iota_{q^\perp}(x)$:
+\begin{itemize}\itemsep1pt
+\item $s_q$ is not trivial on $B$. Otherwise the connected set $B$ would lie in $\{q\}\cup q^\perp$, and $B=\{q\}$.
+\item If $s_x$ is trivial on $B$, then $B\subset\{x\}\cup x^\perp$. As $q\in B\cap x^\perp$, $B\subset x^\perp=qy$.
+\item If $s_x$ is not trivial on $B$, then $s_x$ and $s_q$ both reverse the orientation of $B$, and the involution
+$s_qs_x$ preserves it. So $s_qs_x$ is trivial on $B$, and by Step 4 $B\subset\{y\}\cup qx$. As $q\in B$, $B\subset qx$.
+\end{itemize}
+So $B\subset qx$ or $B\subset qy$, for every $x\in q^\perp$. Now choose $x'\in q^\perp$ other than $x$ and $y$, and let
+$y'=\iota_{q^\perp}(x')$. The four points $x,y,x',y'$ are distinct. So $B$ lies in two different lines through $q$, and
+$B=\{q\}$, a contradiction.
+
+\step{Step 8. $S$ is transitive.} An orbit of dimension zero is a fixed point, as $S$ is connected. So by Steps 6 and 7 every $S$-orbit has
+dimension at least two. By invariance of domain
+it has dimension two and is open in $P$. As $P$ is connected, there is one orbit.
+
+\section*{Proof of Theorem 1: conclusion}
+
+By (F3), applied to $S$, $\Pl$ is $P_2(\R)$. The polarity $\perp$ is given by a symmetric bilinear form on $\R^3$, since $\R$ has no
+automorphism but the identity. It has no absolute points, so the form is definite, and we may take it to be
+$x^2+y^2+z^2$. $G$ preserves $\perp$, so $G\le PO(3)=SO(3)$. $s_p$ is the half-turn about $p$. So $G$ contains every
+half-turn, and every rotation is a product of two half-turns. So $G=SO(3)$. \hfill$\square$
+
+\section*{Proof of Theorem 2}
+
+Let $\Sigma$ be the closure of $G$ in $\Gamma$ and $S$ its identity component, as before. $C_L$ acts freely on $L$, with
+$n_L$ elements.
+
+\step{Step A. A power $\sigma_L^k$ with $n_L\nmid k$ fixes no line but $L$.} Another fixed line would meet $L$ in a fixed
+point, and $C_L$ is free on $L$.
+
+\step{Step B.} \emph{Let $g\in G$ fix a line $N$, and suppose that all powers $g^m$, $m\ge1$, that are not the identity on
+$N$ have the same fixed points on $N$, one or two in number. Then some power of $g$ is the identity on $N$.} By naturality $g$
+normalises the finite group $C_N$, so some power $g^k$, $k\ge1$, centralises it. If $g^k$ were not the identity on $N$, its fixed
+points on $N$ would be a union of orbits of $C_N$, so at least $n_N\ge3$ in number.
+
+\step{Step C. $\sigma_L$ has finite order, $n_L$ or $2n_L$.} Let $h=\sigma_L^{n_L}$, which fixes $L$ pointwise, and suppose $h\ne1$.
+Its centre $z$ is fixed by $\sigma_L$, so $z\notin L$. Let $N\ni z$. Every power of $h$ that is not $1$ is a homology with
+centre $z$ and axis $L$, so on $N$ it fixes exactly $z$ and $N\cap L$ by (F4). By Step B some power of $h$ is the identity on $N$,
+and so is $1$. A homeomorphism of a circle that has finite order and a fixed point has order at most two. So
+$h^2$ is the identity on $N$, and $h^2=1$.
+
+\step{Step D. $S$ has only countably many orbits on $\Lines$.} By (F5), and as $\Sigma$ is separable, the elements of finite order in
+$\Sigma$ fall into countably many classes under conjugation by $S$. If $\gamma\in S$ and $\gamma\sigma_L\gamma^{-1}=\sigma_M$, then
+$\gamma L=M$ by Step A. So lines whose $\sigma_L$ are in one class are in one $S$-orbit.
+
+\step{Step E. $S$ fixes no line.} Suppose $S$ fixes $M$, and let $N\ne M$. By Step A $\sigma_NM\ne M$, and $S$ fixes $\sigma_NM$,
+as $\sigma_N$ normalises $S$. So $S$ fixes the point $q=M\cap\sigma_NM$. For every line $N'$ through $q$, $S$ fixes
+$\sigma_{N'}(q)\ne q$ on $N'$, and so fixes $N'$. These are uncountably many orbits, against Step D.
+
+\step{Step F. $S$ has no orbit of dimension one on $\Lines$.} Suppose $B=SL$ has dimension one. With its topology as
+$S/S_L$ it is a line or a circle. $\sigma_L$ normalises $S$ and fixes $L$, so it acts on $B$ by a homeomorphism of finite
+order with a fixed point, and $\sigma_L^2$ is the identity on $B$. But $n_L\nmid2$, so by Step A $\sigma_L^2$ fixes no line but $L$. So
+$B=\{L\}$, a contradiction.
+
+\step{Step G. $\Pl$ is $P_2(\R)$.} An orbit of dimension zero is a fixed line, as $S$ is connected. So by Steps E and F every $S$-orbit
+on $\Lines$ has dimension two and is open by invariance of domain. $\Lines$ is the point space of the dual plane and so homeomorphic to $P_2(\R)$, a connected surface. So $S$ is transitive
+on it. By (F3) for the dual plane, $\Pl$ is $P_2(\R)$ and $\Gamma=PGL_3(\R)=SL_3(\R)$.
+
+\step{Step H. The group.} By (F6) $S$ has a compact subgroup transitive on $\Lines$, and its identity component is transitive
+too. It lies in a conjugate of $SO(3)$, whose proper connected subgroups are not transitive on a surface. So it is that conjugate, and we may take $S\supseteq SO(3)$. As $\mathfrak{sl}_3$ is $\mathfrak{so}_3$ and
+an irreducible module of dimension five, $S$ is $SO(3)$ or $SL_3(\R)$. In the second case $G$ is dense in $SL_3(\R)$. The
+matrices with three distinct positive eigenvalues form a non-empty open set, so some $g\in G$ is one. Let $N$ be the line
+through two of its three fixed points. Every power $g^m$, $m\ge1$, fixes just these two points of $N$, against Step B. So $S=SO(3)$. It is its own
+normaliser in $SL_3(\R)$, so $\Sigma=SO(3)$.
+
+Now $\sigma_L$ is a rotation about $L^\perp$, through an angle $\pi j/n_L$ with $j$ prime to $n_L$. So $\sigma_L^2$ generates the rotations
+about $L^\perp$ through multiples of $2\pi/n_L$. If $d\ge2$ divides every $n_L$, $G$ contains the rotation through $2\pi/d$
+about every axis. These form a conjugacy class of $SO(3)$, which is a simple group, so $G=SO(3)$. \hfill$\square$
+
+
+\begin{remark}[on what is used]
+In Theorem 1, closedness of $G$ and continuity of $L\mapsto\iota_L$ or of $p\mapsto p^\perp$, are results here. For the statement
+about $G$, a natural $\iota_L$ on some lines only is not enough: in $P_2(\R)$ let $G=SO(2,1)$ and let $C$ be its conic.
+Each line that misses $C$ has a natural $\iota_L$, induced by a rotation about its pole, and there are such lines
+through every point outside $C$; the lines that meet $C$ have none. Naturality cannot be dropped there either: in
+$P_2(\R)$ each line has many maps $\tau_L$, and $G$ could be $PGL_3(\R)$. I know of no example where a weaker hypothesis
+gives another plane (question 3).
+\end{remark}
+
+\begin{remark}[on the setting it came from]
+One may begin with less: a two-dimensional stable plane with connected lines, that is, a connected surface $P$ with
+lines that are closed connected subsets, any two points on exactly one line, not all points on one line, joining
+continuous, and intersection continuous and stable. A line is then homeomorphic to $\R$ or to a circle. An involution of
+$\R$ has a fixed point, so if every line has a $\tau_L$, every line is a circle. (So too with $\sigma_L$ as in Theorem 2, since a homeomorphism of $\R$ of finite order has a fixed point.) A compact line meets every other line
+[S69, 1.9]. So any two lines meet, and $P$ is compact, being covered by the lines from one point to the points of a
+compact line. So $\Pl$ is a compact projective plane and the theorems apply.
+\end{remark}
+
+\begin{remark}[on the companion note]
+\texttt{crossing-note.pdf} in the same folder proves transitivity from two collineations and a \emph{continuous}
+pairing on all lines that only those two are asked to respect. It assumes less of the group and needs a longer
+argument. Theorem 1 replaces it as the one the project rests on.
+\end{remark}
+
+\begin{remark}[on the two theorems]
+In Theorem 2 $n_L\ge3$ is used in Step B, against sets of one or two points, and in Step F. Naturality is used in Step B only,
+and cannot be dropped for the statement about $G$: $PGL_3(\R)$ satisfies the rest. If $n_L=2$ for every $L$ the hypothesis is that of Theorem 1;
+$n_L=2$ on some lines only, with other $n_L$ odd, is not covered here (it is in \texttt{k-note.pdf}). For odd $n_L$ no power of $\sigma_L$ acts on $L$ as an involution:
+the point of $L$ on $p^\perp$ is half way between two points of the orbit of $p$, and that there is such a point is
+part of the conclusion.
+\end{remark}
+
+\section*{Questions}
+
+\begin{enumerate}\itemsep0pt
+\item Is any step wrong or incomplete? The ones put together here, and not taken from a source, are Steps 1 to 7 and A to H.
+\item Is either theorem known, or an easy case of something known? They are close to results on planes in which every line
+is the axis of a reflection, and to the elliptic planes of the theory of reflection groups. An elliptic polarity by
+itself is not enough: I understand from the abstract of [St] that some non-classical compact planes have one.
+\item Can naturality be left out for the plane? If every line $L$ has some $\tau_L\in\Gamma$ that acts on $L$ as an
+involution without fixed points, and nothing ties these together, must $\Pl$ still be $P_2(\R)$? As in
+Step 2, without naturality, every line is then still the axis of a homology $\tau_L^2\ne1$ in $\Gamma$. And $\Gamma$ fixes no
+point and no line: a fixed point is on some line $L$, a fixed line meets any other line $L$, and $\tau_L$ would fix a
+point of $L$ either way.
+\emph{Answered in \texttt{k-note.pdf}, by the classification: yes.}
+\item If the $n_L$ in Theorem 2 have no common divisor $d\ge2$, must $G$ still be all of $SO(3)$?
+\end{enumerate}
+
+\section*{References}
+{\small\begin{itemize}\itemsep0pt
+\item[{[S62]}] H.~Salzmann, Kompakte zweidimensionale projektive Ebenen, \emph{Math. Ann.} 145 (1962), 401--428. (Not
+opened; cited through [S75].)
+\item[{[S69]}] H.~Salzmann, Geometries on surfaces, \emph{Pacific J. Math.} 29 (1969), 397--402. (Read.)
+\item[{[S75]}] H.~Salzmann, Homogene kompakte projektive Ebenen, \emph{Pacific J. Math.} 60 (1975), no.~2, 217--234.
+(Pages 217--223 read.)
+\item[{[SB]}] H.~Salzmann, D.~Betten, T.~Grundh\"ofer, H.~H\"ahl, R.~L\"owen, M.~Stroppel, \emph{Compact Projective
+Planes}, de Gruyter, 1995. (Not opened; the standard reference.)
+\item[{[M]}] D.~Montgomery, Simply connected homogeneous spaces, \emph{Proc. Amer. Math. Soc.} 1 (1950), 467--469. (Not opened.)
+\item[{[MZ]}] D.~Montgomery, L.~Zippin, A theorem on Lie groups, \emph{Bull. Amer. Math. Soc.} 48 (1942), 448--452. (Not opened.)
+\item[{[St]}] M.~Stroppel, Unitals over composition algebras. (Abstract read.)
+\end{itemize}}
+\end{document}

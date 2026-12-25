@@ -819,7 +819,9 @@ which has the home as its own end is put in and no longer comes out. And the cho
 alone this gives only the change of names, and mixture is the third's ("Which pairs a third could join", above). An
 argument on paper, read for a break by a second Claude and by no mathematician. Two web searches did not find it
 stated; planes other than the ordinary one can have what lies across be a read for every home, so that by itself would
-not do (`plans/k-for-across.md`, `papers/k-note.pdf` in standard terms, `runs/k-for-across/check.py`).
+not do (`plans/k-for-across.md`, `papers/k-note-long.pdf` in standard terms, `runs/k-for-across/check.py`). A shorter
+argument, from Salzmann's list of the planes that have many moves, is written out for a specialist in
+`papers/k-note.pdf`.
 
 *What the even count is for* (R1841). K steps to what lies across and K more home make 2K places right round, an even
 count. Where a third is possible the stage does not need it to be even. Let every read have a count of places of its
