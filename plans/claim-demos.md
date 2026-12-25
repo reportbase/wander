@@ -2,7 +2,7 @@
 
 25 December 2026. Tom, of `swing-byte.html`: "this is a really good demo.   we need show the claims of the paper with demos like this."
 
-The pages were listed by page and never by claim. (Since the same day `demos.html` has them by claim too, in this order; Tom, asked whether to put them so: "yes, put the demos in order by claim".) This lists the claims of the paper's first page ("The model on one page") and
+The pages were listed by page and never by claim. (Since the same day `demos.html` has them by claim too, in this order; Tom, asked whether to put them so: "yes, put the demos in order by claim"; and, asked in another session whether to open each working and broken from a list at the top: "yes, list the claim demos in the paper's order". That list and the tables below are to be kept in step.) This lists the claims of the paper's first page ("The model on one page") and
 what shows each. A demo shows what a claim says and what goes when a part of it is taken away. It is never evidence, and no ruling.
 
 ## What that demo has that most do not
@@ -26,12 +26,12 @@ holds: title, controls and figures, no text.
 | **Put in 3.** The write: a place kept, home gone to its middle, the next places no wider than that step | `follow.html`; `no-end.html` for a slider | yes: the places twice as wide as the step; K held |
 | **Put in 4.** The 1 is a length | `read-back.html` | yes: the length not given, or given wrong; the two moved without the drawing |
 | What lies across; any two reads cross in one place | `reads-cross.html` | yes: none negative, the triangle alone |
-| No place is preferred | `any-centre.html` | yes: the two buckets' rule |
+| No place is preferred | `any-centre.html` | no. This said "yes: the two buckets' rule" until later the same day. Two buckets look the same from every centre too (§3), so they break the density and not this |
 | No member is preferred, and neither has a size | `tipping.html`, `plank.html`, both sides made ten times as large | yes, on `tipping.html`: one a counted as two b |
 | The nexus | `plank.html`: gravity finds it, or two gases do | yes: what acts on both acting twice as hard on a |
 | Mixture | `two-swings.html` | yes |
 | The turn, and the ring the K places make | `join.html` | yes, the ring: the join cut |
-| The density, and no other | `any-centre.html`, `swing.html` | yes: a cut that is right at some K and at no others |
+| The density, and no other | `any-centre.html`, `swing.html` | yes: a and b as two buckets, whose density has no peak at its centre; a cut that is right at some K and at no others |
 | The bit | `swing-byte.html` | yes: the same wait every time; home off the middle |
 | The quantization loss | `steps-to-come.html` (`nested-levels.html` and `snap-path.html` use it) | yes: places not cut in the middle |
 | The rest is paint | `join.html`, `k-chord.html`, `compare.html`: the paint swapped, the places the same | the claim is that nothing breaks |
@@ -286,7 +286,7 @@ How long a place holds, by the page's own test, from 400 at random: 0.93 to 1.02
 
 ## 12. Three more parts to take away (`tipping.html`, `plank.html`, `join.html`)
 
-25 December (Tom, asked whether to add a button for each of three first-page claims that had a demo and nothing to take away: "yes"). With these, every claim on the first page's table has one, but the last, whose claim is that nothing breaks.
+25 December (Tom, asked whether to add a button for each of three first-page claims that had a demo and nothing to take away: "yes"). With these, every claim on the first page's table has one, but two: that no place is preferred, which the two buckets turned out not to break, and the last, whose claim is that nothing breaks. The list at the top of `demos.html` opens each of the three both ways.
 
 **One name preferred** (`tipping.html`; the first page's row of that name; R1761, R1709). The lower beam can have its pair's names swapped, the same two piles staying where they are. While one a counts as one b, its record is the upper's, move for move. Count one a as two b and the two part: the same piles, and where they are level hangs on what they are called. Two equal piles
 then rest at 1/3 and at 2/3, and neither at the middle, where a = b. Making the pair ten times as large still changes nothing. So that test does not tell a preferred name, and only swapping them does. That neither has a size has nothing to take away here.
