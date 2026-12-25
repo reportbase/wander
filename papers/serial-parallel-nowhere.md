@@ -10643,6 +10643,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1843** (25 Dec 2026; Tom: "maybe its not so much not knowing N but that A and B are continuous streams"; of the
+  wording offered, "yes, record the wording and put it in section 4"). **A and B are continuous streams, so there is
+  no N in them to know: a count comes only where a stream is cut into parts, or where writes are kept and counted.
+  The one count in a read is K. Where a stream does come in parts, as light does, there is an N, and the read never
+  asks it. That the streams are continuous is the paint's, and is put in. That the relation space has no gap is its
+  own.** Refines R1730, whose "unknowable" read as if there were a number the read fails to get. Being continuous
+  takes away the count and not the amount. With n whole parts there are n + 1 ways to stand
+  (`runs/no-count/check.py`). The passage is in §3, named §4 by mistake in the offer. No new number (R1698).
 - **R1841** (25 Dec 2026; Tom: "yes", asked "Shall I record this ruling and add the passage to section 2?"). **That
   the count of places right round a read is even need not be put in, where a third is possible. Any count of 3 or
   more on every read, odd or even, gives the ordinary relation space, the turns, the Cauchy, and one place across
@@ -14633,6 +14641,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **§2's passages on the read tightened** (25 Dec 2026; Tom: "yes, read section 2 cold and tighten it"): thirteen passages
   given one head and one order, with four statements put right beside R1829, R1830, R1841 and R1842; the wordings ruled
   stand (`papers/reads-and-writes-changes.md`, its last note).
+- **R1843 recorded** (25 Dec 2026; Tom: "yes, record the wording and put it in section 4"): *Reads and Writes* §3 "N
+  is never read, only K" reworded, "Where a stream comes in parts" new; C3.6 reworded, C3.17 new; the state page's
+  second premise; the rules files.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
