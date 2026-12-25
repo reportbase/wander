@@ -405,3 +405,14 @@ cycle settles at the day's depth when read once a second for a year, and the cyc
 **What it cannot show.** One year, two stations, one rate over the year; the account was found after run 4, and its 70
 hours are February's, not 2024's; it leaves out misses at 10 and drops to 9, which storms bring. Whether the account holds
 for a walk is not asked.
+
+**Amendment before the run** (25 Dec 2026). Only the flags were looked at, never a value of the field. Fetching: a
+16-day half of a 31-day month is more than the service's 1,296,000 values, so those months are fetched as 1st to 15th,
+16th to 30th and the 31st (files `-a`, `-b`, `-c`). Both stations have flagged runs of more than a day: Boulder 7.29 days
+from day 189.76 (8 July) and two of 1.11 and 1.22 days in September and November; Fredericksburg 12.82 days from day 94.81
+(4 April). So each station is read over its longest stretch of 2024 with no flagged run longer than a day: Boulder from
+1 January to day 189.76 (189.8 days), Fredericksburg from day 107.62 (17 April) to the year's end (258.4 days). Shorter
+flagged runs are filled from the value before, as planned (Boulder 58,736 values in its stretch, Fredericksburg 175,884,
+the longest 0.73 days). The cycle runs over the stretch from its first act; T3 and T4 are taken from 60 days after the
+stretch's start, as 1 March is 60 days into the year, to its end; the 2,000 starts lie in the stretch, the last
+1,274,915 acts before its end. The predictions are unchanged.
