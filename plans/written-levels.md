@@ -513,6 +513,40 @@ R1810. That is Tom's to rule; until then the paper stands as ruled.
 
 **Added** (25 Dec 2026, Tom: "Add and record"): the sentence is in §4, recorded under R1810, with C4.30.
 
+## The chain brought up to date a twelfth time (25 Dec 2026, after BYT run 4)
+
+*Tom: "yes", to updating the chain. What moved since the eleventh update, from whether reading more often goes deeper
+(`plans/byt-plan.md`, run 4): February 2025 at Boulder and Fredericksburg, ten values a second, beside the same series
+taken one in ten. Held, not ruled; no paper text changed.*
+
+| # | Step | What moved |
+| --- | --- | --- |
+| 6 | Each read is throttled to the least K that keeps the level above holding. | The read rate moves only the writing's limit. Read ten times as often, the cycle reached the field's depth, 11, in 2.5 days against 25, at the same pace in acts (1.27 to 1.34 times the no-miss climb), and settled there: its mean over the month's second half was 10.88 and 10.81, where a walk read so would sit at 11.8. At ten a second it reached 12, the slot of ±19 nT, for 3.2 and 19.2 hours in all, and was pushed back. |
+
+**The moving parts, now.**
+- **The climb is counted in acts.** Both rates reach 11 at about the same multiple of the no-miss act, 1.27 to 1.34, and
+  10 at 1.26 to 1.50; a faster read brings the depth sooner in time only because there are more acts in the time.
+- **The stream's limit holds when the writing's is lifted.** At one a second the month ends just after the writing
+  reaches 11, so the two limits meet and cannot be told apart; at ten a second the writing has ten times the acts and
+  the cycle still settles near 11, the field's own depth from its daily swing.
+- **A swing does not follow the walk's law.** A walk read ten times as often holds a quarter of log₂ 10, 0.83 bits,
+  deeper; the field held no deeper on the mean. That is the eleventh update's swing, now tested by the read rate.
+- **Past the field's depth, for hours.** At ten a second the cycle reached one level past the field's depth and the
+  field pushed it back within hours; the day's measure of the field's depth (run 3) is a choice, and a slot the field
+  stays in for hours can be reached once the writing has acts to spare. Run 3's "never holding deeper" stands of once a
+  second only.
+- **Still open.** Whether the day is the right time to set the field's depth by; whether a third rate, finer still,
+  changes the share at 12; the stage was the field's whole size, and a stage set otherwise gives other depths.
+- **Thresholds.** The no-miss acts, the walk's 0.83 bits and the day's limit on R2 were worked; R1's factor 2 was a
+  choice and said so. The plan's no-miss act for 13 was written wrong (27,198,075 for 27,198,165) and no prediction
+  used it.
+
+**What the ruled text would need, if this were ruled** (offered, held; not ruled). *Reads and Writes* §4 "Whether K is
+too small is physics' to say" ends its measured streams with how deep the field itself goes. After it could come: "Read
+ten times as often, the field brings the cycle to that depth ten times sooner, at the same pace in acts, and the cycle
+settles there, not the quarter of log₂ 10 deeper that a walk would; it reaches one level deeper only for hours
+(`runs/byt/byt4.py`)." It would be recorded under R1810. That is Tom's to rule; until then the paper stands as ruled.
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous

@@ -13855,6 +13855,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The chain brought up to date a twelfth time** (25 Dec 2026; Tom: "yes", to updating the chain;
+  `plans/written-levels.md`): after BYT run 4; step 6 moved (the read rate moves only the writing's limit: read ten
+  times as often, the cycle reaches the field's depth ten times sooner, at the same pace in acts, settles there and not
+  the walk's 0.83 bits deeper, and reaches one level deeper only for hours); a sentence offered for *Reads and Writes* §4
+  "Whether K is too small is physics' to say", under R1810; held, not ruled; no paper text changed.
 - **BYT run 4: does reading more often go deeper** (25 Dec 2026; Tom: "yes", to checking whether ten-a-second data are
   to be had and planning the read-rate test; predictions 9be81db; `plans/byt-plan.md`): the field at Boulder and
   Fredericksburg, February 2025, ten values a second; R1 to R4 held. The cycle reached the field's depth, 11, in 2.5 and
