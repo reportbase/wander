@@ -678,3 +678,34 @@ alike. One that knows how long each lasts may stand anywhere the thing passes. I
 
 *The paper* (the same day; Tom: "yes, make the correction to section 5"). §5 "A swing read so" and C5.59, merged while this was worked out, said that the pace asks for no
 middle and the reads do. They now say that the reads ask only for how long each side of home lasts, and that the limit is of a reader that takes the two alike.
+
+### Four readers (25 December 2026; Tom: "write an essay on what the pendulum runs taught"; a look and no test, on swings all read before; `runs/swb/both_sides.py`, `runs/swb/both-sides.txt`)
+
+*What was asked.* Run 2's thirty rods and run 1's wide arm had never been read with the two sides of home kept apart. And can the dying down be allowed for from
+the crossings alone? The reader has its last few crossings and nothing else. The miss, in places of 512, and the bits held, eight reads:
+
+| Swings | By the last crossing | The last two, halved | The last two, apart | The last four: apart, each round to change as the last did | Waits set beforehand, by the two halved |
+| --- | --- | --- | --- | --- | --- |
+| The thirty, 20 to 45, still air | 7.0 (4) | 2.2 (6) | 2.4 (6) | 1.9 (6) | 4.1 (4) |
+| small baffle | 4.0 (5) | 3.8 (5) | 3.8 (5) | 2.9 (5) | 4.6 (4) |
+| large baffle | 5.3 (5) | 5.1 (5) | 5.1 (5) | 3.9 (5) | 5.1 (4) |
+| 8 to 20, still air | 5.7 (5) | 0.9 (7) | 0.8 (7) | 1.8 (6) | 4.0 (4) |
+| small baffle | 3.6 (5) | 1.6 (6) | 1.6 (6) | 2.6 (6) | 4.1 (4) |
+| large baffle | 4.8 (5) | 2.1 (6) | 2.1 (6) | 4.0 (5) | 4.1 (4) |
+| The wide arm, 90 to 150 | 26.6 (3) | 30.8 (3) | 30.7 (3) | **13.8 (4)** | 31.5 (2) |
+| 45 to 90 | 11.4 (4) | 12.6 (4) | 12.7 (4) | **2.5 (6)** | 10.7 (3) |
+| 20 to 45 | 4.9 (5) | 5.3 (5) | 5.4 (5) | **0.6 (7)** | 4.6 (4) |
+| 8 to 20 | 1.8 (6) | 2.4 (6) | 2.4 (6) | 1.0 (7) | 4.0 (4) |
+| 2 to 8 | 2.3 (6) | 1.4 (6) | 1.4 (6) | 1.8 (6) | 3.9 (4) |
+| The thirteen strings | 27.8 (3) | 5.5 (4) | 3.4 (5) | 8.7 (4) | 6.2 (4) |
+
+*Expected, written in the script before each part was run.* Of the two kept apart: best where home is off and little is lost. Half wrong, since on the thirty and at the wide arm's
+end it only matches the two halved. Of the change taken to go on: a help where the swing dies down fast, most past 45 degrees, and a small cost in still air. It
+helped there, but most from 45 to 20, and in still air it cost the narrow swings and helped the wider.
+
+- *Keeping pays on the thirty after all.* By the two halved it beats waits set beforehand on 30 of 30, and by the last crossing on 11.
+- *The dying down can mostly be had from four crossings,* with no width in degrees. It needs crossing times that are less rough than the change is large, so it is worse on the strings.
+- *No whole byte.* All eight bits are right 0.44 of the time at best, the wide arm from 45 to 20.
+- *Each reader takes something to be the same next time,* every crossing, every round, each side, or how the round changes, and no place kept says which will be.
+
+**What is left.** Run 1's arm has been read many times here, so its last column is no finding. Said beforehand, it would go to a swing from past 90 degrees that nobody has opened.

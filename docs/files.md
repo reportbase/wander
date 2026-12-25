@@ -13,6 +13,15 @@ Checked in the page: 256 of 256 right and swept as drawn, five larger numbers up
 even waits every time, and typing, pressing and picking. Param `number` (`byte` still works); hook adds `number`. No text on
 it, and nothing in the paper was changed.
 
+*Essay 68, Tick and tock (25 Dec 2026, Tom: "write an essay on what the pendulum runs taught").* `papers/essays/68-tick-and-tock.md`,
+on `essays.html` and in the essays' README. What SWB taught: the run that stood in every part hid the fault and the killed one showed
+it; the long and the short crossing give the pace added and home set against each other; "home within a twentieth" was the limit of a
+reader and not of the reads. New for it, `runs/swb/both_sides.py` (output `both-sides.txt`): four readers of the last few crossings,
+on swings already read. With the last two halved keeping beats waits set beforehand on all thirty rods, where by the last crossing it did
+on 11. With the change of the round taken to go on, four crossings and no degrees, the wide arm's miss falls from 26.6 places of 512 to
+13.8 past 90 degrees and from 4.9 to 0.6 from 45 to 20, and it is worse where the times are rough. The account is at the end of
+`plans/swb-plan.md`. No ruling, and nothing in the paper was changed.
+
 *Essay 67, Always one move behind (25 Dec 2026, Tom: "write an essay about what learned and what this demo demonstrates").*
 `papers/essays/67-always-one-move-behind.md`, on `essays.html` and in the essays' README. What `swing.html` taught: the
 two uneven drawings are uneven by different things, the swing's pace and the straight line; a button for the least fisheye
