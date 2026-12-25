@@ -123,7 +123,7 @@ is worked out, and what is open. The open cells are where to push.
 | **K places on some reads between members and not on others**, so that c can stand apart from a and b | How c stands to the other two follows any law at all. With the read about c still having its K places, for every K, the pair a, b keeps its Cauchy, the same at every share of c. With no read having them and only the names alike, the pair keeps its nexus as median and nothing else. | §2, "If some place were preferred"; exact | None seen: no read of the pair could tell that c stands apart. |
 | **K places that do not end at what lies across**, so that a home has more than one place across on a read, or, for a pair alone, a ring closed by more than a renaming | 1/(1 + αs + s²), α above −2. Each has K like places and its median at the nexus. α = 2 is two buckets, flat on the chord; above 2 is a boost. | §2, "One premise in place of two"; §3, "A renaming in place of the peak"; exact | With three members alike, α is their reach ℓ apart: 2 cos ℓ on a stage bent like a ball, 2 on a flat one, 2 cosh ℓ on one bent like a saddle (§2, "One premise in place of two"). α is also twice how far a and b are the same stuff (§3, "What α is"). That K places on every read give the rest for the whole relation space rests on two theorems of Salzmann's and an argument between them that no mathematician has read (§2, "The K places in place of the clause", "Crossing names the ratios"). With K places that hold them on some reads and not on others there is one more kind, a band with a half twist: three members alike are on it for α between −2 and −1, its closed reads keep the Cauchy, and its open ones have no K places that hold them (§2, "The read on the twisted band"). A kept place's own two ends, read as a pair, are such: α is √2 at K = 2 and nears 2 as K grows (§5, "What the next read is"). Open: what else between 0 and 2 would be. Between −2 and 2 it is the positive side of the ratio of two correlated normals, α = −2ρ (classical, from memory), so a paint can have it. |
 | **Moves that keep the weight alone**, and need not take reads to reads | Each read between members still has its K places, the K steps still change only the names, and the even weight can still be kept everywhere. Nearness goes: near places fly apart. | §2, "What a move has to keep"; computed at K = 2 | Whether steps that do take reads to reads could do so on some other plane of reads, if nothing were said of what lies across. With it said, none can (§2, "Crossing names the ratios"). |
-| **Two numbers to say how a and b stand**, and not one | A read like the surface of a ball: its places are no ring, and home does not cut it in two, so there is no side to count. One step can still come to what lies across, but there are no K places for K of 2 or more, since some place is always home after two goes. | §2, "One number" (R1837); exact, classical | Whether all that is said of spin (§13, physics) keeps to one ring of the ball. |
+| **Two numbers to say how a and b stand**, and not one | A read like the surface of a ball: its places are no ring, and home does not cut it in two, so there is no side to count. One step can still come to what lies across, but there are no K places for K of 2 or more, since some place is always home after two goes. | §2, "One number" (R1837); exact, classical | Nothing here. All the states of a spin take two numbers; with the phase held they are rings of one, and a and b stand on many (§13; R1839). |
 | **No side counted**, with three members | The triangle of a, b and c with none negative. It has no K places alike, and two reads need not cross in it. Each pair can still be read by itself, by mixture and the change of names, and keeps its Cauchy; that no place is preferred, nearness and mixture no longer come out. | §2, "Which side each stands on"; exact | None seen. |
 | **Places not all alike** | Any density the exchange keeps. The nexus is still its median. | §2 (R1686); exact | What sets one, if a thing has it. |
 | **One K only**, no other and no cycle, of a pair alone | The K edges, and nothing between them. A density can agree with the Cauchy at K = 2, 4 and 8 and part from it at 3, 5 and 16. | `runs/one-page/drop.py`; exact | None seen: that a third is possible closes it (§2, "One premise in place of two"), and so does the cycle repeating by the handover (§5). |
@@ -147,17 +147,18 @@ changes, and they are not two lots of one stuff. Every way the two can stand, fr
 this paper calls a relation space. How large the swing is does not enter, where its pull grows in proportion to its
 height, as it nearly does in a small one (§2).
 
-**In the paper's words.** The first page says what is put in and what follows. Here are the words it leaves out. a and b
-are the two parts of the one relation a read has, home and what lies across. a and b are its *members*. How many members
-there are is told by kept reads and is not in a read; as those reads count it, a member is a *facing* (§2; R1764,
-R1817). a and b are *anchored*, neither to be had without the other; *different*, not two lots of the same stuff
-(R1689); and *composed by the turn* (§2). Only one relation space has been identified, and whatever two things are so
-related are a and b themselves in other stuff: a swing's height and rate, a direction's two components, a spin's two
-amplitudes (R1692, R1693). That one of a counts as one of b is the read's unit, the **thumb** (R1761). The law a read
-lays on a relation space, always the same, is the **stage**, and no data settle it (R1695). Whatever shows up there is
-the **paint**: where the swing is found, and how often, is the swing's affair (§2). A **write** is what the reads do not
-hold, kept in the world whether or not anyone knows it. A thing is a write; a stone is one, and no thing reads (§4;
-R1746). What does the keeping in general is not known, and what rests on it is provisional (R1713).
+**In the paper's words.** The first page says what is put in and what follows. Here are the words it leaves out. a and
+b are the two parts of the one relation a read has, home and what lies across. a and b are its *members*. How many
+members there are is told by kept reads and is not in a read; as those reads count it, a member is a *facing* (§2;
+R1764, R1817). a and b are *anchored*, neither to be had without the other; *different*, not two lots of the same
+stuff (R1689); and *composed by the turn* (§2). Only one relation space has been identified, and whatever two things
+are so related are a and b themselves in other stuff: a swing's height and rate, a direction's two components, a
+spin's two amplitudes with the phase held (R1692, R1693, R1839). That one of a counts as one of b is the read's unit,
+the **thumb** (R1761). The law a read lays on a relation space, always the same, is the **stage**, and no data settle
+it (R1695). Whatever shows up there is the **paint**: where the swing is found, and how often, is the swing's affair
+(§2). A **write** is what the reads do not hold, kept in the world whether or not anyone knows it. A thing is a write;
+a stone is one, and no thing reads (§4; R1746). What does the keeping in general is not known, and what rests on it is
+provisional (R1713).
 
 **Two vantages** (§6). The **single vantage** (the SHV, single hemispherical vantage) faces one hemisphere, gives a
 and b no size, and reads how they stand. The **dual vantage** (the DHV, dual hemispherical vantage) holds both
@@ -302,9 +303,9 @@ Pictures of it, circles, a baker's dough, a beam, are aids to conceiving it, nev
 | an object's size against its distance | all size / all distance | the thumb |
 | a vector's two components (FWD, ISO) | along one axis / the other | equal components |
 | an oscillation's height and rate | at rest at the top / passing the middle | halfway in phase |
-| a spin's two amplitudes, \|α\| and \|β\| (R1626) | up / down | the equator |
-| polarization, Ex and Ey | along x / along y | the diagonal |
-| an interferometer's two outputs | all in one port / the other | balanced |
+| a spin's two amplitudes, the phase between them held (R1626, R1839) | up / down | equal, on the equator |
+| light polarized along a line, Ex and Ey | along x / along y | the diagonal |
+| an interferometer's two outputs, the phase between them held | all in one port / the other | balanced |
 
 **Not relation spaces.** Buckets: two separate amounts, each with its own size, that change alone (two ingredients, the
 loads on a balance beam, signal against noise, two detectors, heads against tails as counts), even where a conserved
@@ -839,8 +840,8 @@ already taken to close up and to need finitely many numbers. Something has to be
 is the plainest.
 
 The amplitudes of quantum mechanics are the known case of two numbers. The whole of how two of them stand has a phase
-in it besides their sizes, and is not a relation space of this kind. A spin's relation space (§13) is of the two
-sizes, |β/α|, which is one number. Whether everything said of spin keeps to that was not looked into. Checked on
+in it besides their sizes, and is not a relation space of this kind. Hold the phase and it is a ring, one number with
+its K places; so a spin's a and b stand on many rings, and the sizes alone do not say which (§13; R1839). Checked on
 random places (`plans/clauses.md`, `runs/clauses/check.py`). The pieces are classical; that K of 2 or more is what
 leaves the ratio one number was not searched for.
 
@@ -1605,8 +1606,9 @@ has a section of its own (§5a).
 **A bit and its relation space imply each other.** A write leaves which place was kept, a bit at K = 2, and the next
 read is taken from it (R1831). A bit's two values, named, are two ends, and every way those relate is a relation space
 (R1645). The bit implies the space, never its weight: the weight is the premise of §2. Nothing carries the discrete
-over to the continuous; the pick implies it. The classical pieces are superposition, the interval of chances and the
-convex hull; the reading is the series'.
+over to the continuous; the pick implies it. The classical pieces are superposition with the phase held (every
+superposition is many such spaces, §13; R1839), the interval of chances and the convex hull; the reading is the
+series'.
 
 The next four passages ask one thing: what in the world could keep one place of the K, and start the next read from
 what is kept? They find it done once, and not act after act (R1713).
@@ -3693,10 +3695,10 @@ none (R1105, R1114). tan 1 = 1.5574… is the dual vantage's account of where a 
 # Part III. a and b in other stuff
 
 Geometry is a and b as directions. Physics meets a and b in other stuff, read the same way (R1693): the two components
-of a measured direction, an oscillation's height and rate, a spin's two amplitudes, the distance along an axis and the
-reach across it. It meets buckets and boosts beside them, which are not relation spaces (R1692), and it puts through
-the read's machinery much that is not claimed to be one: two detectors' ratio, the slots of a stream, a cluster's
-members against its field.
+of a measured direction, an oscillation's height and rate, a spin's two amplitudes with the phase held, the distance
+along an axis and the reach across it. It meets buckets and boosts beside them, which are not relation spaces (R1692),
+and it puts through the read's machinery much that is not claimed to be one: two detectors' ratio, the slots of a
+stream, a cluster's members against its field.
 
 The part goes in five sections: directions in data (§12); spin, light and a pull (§13); the engines (§14); the cycle
 put to work (§15); and what it all comes to (§16). Each section names what plays a and b, what is the stage and what
@@ -3871,17 +3873,29 @@ R1344).
 The thin lens and Brewster's angle are the same ratio: x·x′ = f² is s · 1/s = 1, f/u + f/v = 1 is a + b = 1, r_p = 0
 where the slopes multiply to 1, and r_s = (1 − n²)/(1 + n²) = a² − b² of [1 : n] (BLS, RWX).
 
-**Spin: the stage and the play** (R1626; physics §8). The relation space is a spin's two amplitudes, |α|² = 1/(1 + t²)
-and |β|² = t²/(1 + t²), t = |β/α| = tan(θ/2): two parts of one whole in the arc's form, the corner equal amplitudes.
-The half-angle relation space about an orientation is the stage, density 1/(1 + t²): pivot along n (density 1), corner
-at the equator (½), horizon at the opposite pole. The spin is played on it: its orientation is where the play puts the
-pivot, never the pivot; precession and measurement are physics on the play; taking the state's orientation rather than
-the measurement's axis for the pivot is a choice, named. The paint is the arriving state, met only as ρ; a click, kept
-by the counter, is a write (§4; R1746), and it records one of the two ends the play names (R1643).
+**Spin: the stage and the play** (R1626, R1839; physics §8). Here a and b are a spin's two amplitudes with the phase
+between them held, |α|² = 1/(1 + t²) and |β|² = t²/(1 + t²), t = |β/α| = tan(θ/2): two parts of one whole in the arc's
+form, the corner equal amplitudes. The half-angle relation space about an orientation is the stage, density 1/(1 +
+t²): pivot along n (density 1), corner at the equator (½), horizon at the opposite pole. The spin is played on it: its
+orientation is where the play puts the pivot, never the pivot; precession and measurement are physics on the play;
+taking the state's orientation rather than the measurement's axis for the pivot is a choice, named. The paint is the
+arriving state, met only as ρ; a click, kept by the counter, is a write (§4; R1746), and it records one of the two
+ends the play names (R1643).
+
+**Many rings** (R1839). How one pure state of a spin stands to one other is one number, t, whatever the phases, and
+Born's weight is 1/(1 + t²) at it. All its states together take two numbers (§2, "One number"). From a home, a and b
+stand on many rings, one for each phase, a phase and its opposite being one ring, and all of them share the home and
+the one place across. The sizes |α| and |β| say how far along and not which ring, so a turn cannot compose them: if
+one state stands to a second at s and the second to a third at t, the first stands to the third at a ratio of size
+anywhere from |s ⊖ t| to |s ⊕ t|, and on one ring at one of those two. Every superposition is all the rings together,
+never one relation space. Nor is this space's arrangement, where one home has a whole ring of places across and one
+read to each (§10). The statements about spin here take two states at a time, or states on one ring, except where they
+name a phase or a loop. Quantum mechanics is put in. The mathematics is classical and checked
+(`runs/spin-one-number/check.py`, `plans/spin-one-number.md`); the reading was not searched for.
 
 Born's weight is the stage's density at one slope, a² = 1/(1 + |ζ|²); what is not Born's weight is that density
-totalled, the arctangent (R1557, R1558). The Bloch point (2ab, 0, a² − b²) is the doubled angle, in slopes (1 + is)/(1
-− is) (Majorana 1932; Bloch 1946); the reading as pivot, corner and horizon is ours.
+totalled, the arctangent (R1557, R1558). With the phase held the Bloch point is (2ab, 0, a² − b²), the doubled angle,
+in slopes (1 + is)/(1 − is) (Majorana 1932; Bloch 1946); the reading as pivot, corner and horizon is ours.
 
 Checked exactly: the spin-½ weight (1 + n·u)/2 = 1/(1 + t²), averaged over orientations I/2, cancelling exactly on any
 balanced set (SML). Real amplitudes spread evenly give ζ the standard Cauchy and the arcsine law for Born's weights;
@@ -3905,10 +3919,10 @@ that is Bell's.
 Concurrence is 2ab = sech(ln s), twice the density per ln s (§8; Wootters 1998), and the Bell maximum 2√(1 + (2ab)²)
 runs from 2 at home to 2√2 at the corner (ENH, exact on 2,000 rational slopes).
 
-Berry's phase per turn round a cone is a full turn × b² (BWL, HOL): held at 1% on Leek et al., killed on an NV centre
-whose field path bent (slope 1.204 ± 0.003), a line slope of 1.0065 ± 0.0025 on Ericsson et al. Faraday rotation from
-the angle alone gives the rotation measure on 14 of 15 sources, median 0.19σ from the full fit, dividing by intensity
-moving it 10⁻¹⁴ (FRD; Anderson et al. 2016).
+Berry's phase per turn round a cone is a full turn × b² (BWL, HOL), the loop crossing many rings: held at 1% on Leek
+et al., killed on an NV centre whose field path bent (slope 1.204 ± 0.003), a line slope of 1.0065 ± 0.0025 on
+Ericsson et al. Faraday rotation from the angle alone gives the rotation measure on 14 of 15 sources, median 0.19σ
+from the full fit, dividing by intensity moving it 10⁻¹⁴ (FRD; Anderson et al. 2016).
 
 **A pull** (R1632, R1774; physics §6.4). A pull at a place is the reads of two vantages there, back to back, taken
 together, with a payload whose parts' orientations cancel. It is reads and not one read: in space a read is home and
@@ -4392,16 +4406,26 @@ the second half is the first at the pivot −1/τ. The halves' contrasts are a �
 xy), in shares (1 ± c·a)/2, and their signed sum by share is a at every pivot: no later read moves the pair as DCH left
 it, wherever the pivot stands. The meeting is the loss; the later read sorts.
 
-**What one read tells and gives back.** One read tells I = D·w of the way (the papers' K, a letter kept here for the
-capacity) and gives back E = max(|c|, a) of the contrast, and E² + I² = 1 only at the midline (nothing told, everything
-given back, as two halves half a period apart), at the corner pivot (D told, nothing given back) or when a = 0; between
-them it falls short by a²w² or D²c² (Englert 1996; Björk and Karlsson 1998; Englert and Bergou 2000).
+**What one read tells and gives back.** These pivots all lie on one ring, the one through the third party's two states
+(§13). There one read tells I = D·w of the way (the papers' K, a letter kept here for the capacity) and gives back E =
+max(|c|, a) of the contrast, and E² + I² = 1 only at the midline (nothing told, everything given back, as two halves
+half a period apart), at the corner pivot (D told, nothing given back) or when a = 0; between them it falls short by
+a²w² or D²c² (Englert 1996; Björk and Karlsson 1998; Englert and Bergou 2000).
+
+**Off that ring** (R1839). A pure third party can be read with nothing lost at every share of telling, and not at the
+ends alone: E² + I² = 1 at every read whose two answers come evenly, on the ring or off it, from D told to nothing
+told and everything given back. At that last, the read square to the ring, the halves are not half a period apart:
+each is turned from the unsorted fringe, one each way, by the phase whose cosine is a. For a third party of purity p
+that read gives back p and not all. The unsorted pair is as the meeting left it, and each half of a pure one is on the
+arc, at every read (exact, `runs/spin-one-number/check.py`; likely in the papers just cited, which were not opened for
+it).
 
 **A mixed third party, and a fourth.** A third party of purity p is sorted as well as a pure one: the pair's contrast
 is V_u = p·a, I = p·D·w, the halves V_u ⊞ c and V_u ⊟ c, at full contrast at the midline for every p, p = 0 included,
 where the third party tells nothing of the way at any pivot. A record met again, by a fourth party at overlap G on the
-third's corner slots, gives back less: G multiplies the pivot's c, and once G ≤ a no read of the third party alone
-gives anything back.
+third's corner slots, gives back less: G multiplies the pivot's c, and once G ≤ a no pivot on that ring gives anything
+back. The read square to it still does, for a pure third party at any G above 0: it gives back √(a² + G²D²), 0.721 at
+a = 0.6 and G = 0.5.
 
 **One photon and its polarization.** On the measurements, the points taken from the e-prints' own figure files as
 coordinates, every predicted contrast times the empty interferometer's stated 0.98, and nothing fitted but the chart of

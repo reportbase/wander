@@ -5,7 +5,8 @@ and leaves this open, since the amplitudes of quantum mechanics take two. Every 
 amplitudes and two-way meetings in *Reads and Writes* and the physics paper was read against it, with a check,
 `runs/spin-one-number/check.py` (exact on random fractions, or float where it says so). Quantum mechanics is put in
 throughout. No run on data; nothing here is evidence about the world; no new number (R1698). A second Claude, briefed
-to break the first draft, found it wrong in five places; "Put right", at the end. Not ruled.
+to break the first draft, found it wrong in five places; "Put right", at the end. Ruled the same day, R1839; the papers are
+changed to match.
 
 A *state* here is a pure one unless said. A *ring* is a great circle of the ball a spin's states make: the states got
 from a home by turning always the same way.
@@ -100,7 +101,9 @@ opened for this. Kobayashi and others (2011) measured fringes moved in an eraser
   not a way back to one ring.
 - **The essays were not read for this.** Those written before R1837 may carry the same wording.
 
-## The wording offered
+## Ruled, 25 December 2026 (R1839)
+
+Tom, asked whether to record this and correct the passages: "yes, record the ruling and correct both papers".
 
 > How one pure state of a spin stands to one other is one number, t, whatever the phases, and Born's weight is
 > 1/(1 + t²) at it. All its states together take two. From a home, a and b stand on many rings, one for each phase,
@@ -109,7 +112,7 @@ opened for this. Kobayashi and others (2011) measured fringes moved in an eraser
 > is all the rings together, never one relation space. Quantum mechanics is put in.
 
 It refines R1626, R1645 and R1837 and keeps R1692: a and b are the one relation space, in other stuff, on each ring.
-With it go the changes in the second table: in *Reads and Writes* §1, §2, §5, §13 and §15 and the first page's table
+With it went the changes in the second table: in *Reads and Writes* §1, §2, §5, §13 and §15 and the first page's table
 row, and in the physics paper §8.1, §8.3, §8.5 and §13.3.
 
 ## Put right

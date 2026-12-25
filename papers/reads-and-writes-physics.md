@@ -45,8 +45,12 @@ not the acts; §2 opens with relation space and K, and says that the stage's wei
 (R1695); what a line, a pull, the bursts or the primes do is their own paint; no thing reads (R1679); energy with
 momentum, and two detectors, are not relation spaces (R1692); and the two vantages need not agree (R1710). Wrong facts
 put right: S2's mass, Galileo's law of fall, the Doppler factor squared of a p–Pb frame, the bias named for Lutz and
-Kelker, the depths at Březno. The small items were put right on 24 December (`plans/physics-paper-check.md`). The letters stay h, v, H and
-V, and the corner is* Reads and Writes*'s nexus (R1722, R1725).*
+Kelker, the depths at Březno. The small items were put right on 24 December (`plans/physics-paper-check.md`). The
+letters stay h, v, H and V, and the corner is* Reads and Writes*'s nexus (R1722, R1725).*
+
+*Since R1839 (25 December 2026): a qubit's h and v are its two amplitudes with the phase between them held, a ring for
+each phase; how one state stands to one other is one number, and all of them together take two (§8.1, §8.3, §8.5,
+§13.3). No number changes.*
 
 *Start here (R1440): the dual hemispherical vantage is the mean, what a history of writes can carry (a sum and a
 count); the single hemispherical vantage is the median, what one moment can compute (the read's heat, its median at
@@ -1847,14 +1851,17 @@ one amount carried in.
 
 ### 8.1 The qubit: a read and its doubled point [exact, classical]
 
-A qubit's state is a ray with real amplitudes h and v, a direction [h : v] (at θ in the dual hemispherical vantage's angle): a
-read. Its Bloch point is at 2θ, (2hv, 0, h² − v²): the point at twice the angle (Euclid III.20, the DHV's), in the
-read's slope s = v/h the doubled turn (1 + is)/(1 − is). Born's rule is the point's foot, h².
-Orthogonal states are antipodal on the sphere; a turn of the state by 2π gives −ψ, so 720° returns it; the complex ratio
-ψ₁/ψ₀ is the Bloch sphere's stereographic chart; a pure state lies on the sphere and a mixture inside. In one sweep the
-chart and the circle are §6.2's pick: the read's line point 1 + is and the circle's point (1 + is)/(1 + s²) are each
-other's 1/conj, the line's even turn the circle's even arc, and the corner s = 1 the circle's equator. All textbook; the
-reading is the sort's. Entanglement, Bell's theorem and measurement are not touched here; §8.4 sorts measurement.
+A qubit's state is a ray of two amplitudes. With the phase between them held it is a ray with real amplitudes h and v,
+a direction [h : v] (at θ in the dual hemispherical vantage's angle): a read. Its Bloch point is at 2θ, (2hv, 0, h² −
+v²), the 0 the phase held: the point at twice the angle (Euclid III.20, the DHV's), in the read's slope s = v/h the
+doubled turn (1 + is)/(1 − is). Born's rule is the point's foot, h². Orthogonal states are antipodal on the sphere; a
+turn of the state by 2π gives −ψ, so 720° returns it; the complex ratio ψ₁/ψ₀ is the Bloch sphere's stereographic
+chart; a pure state lies on the sphere and a mixture inside. How one pure state stands to one other is one number at
+any phases; all of them together take two. From a home, h and v stand on many rings, one for each phase, sharing the
+home and the one place across from it (R1839; *Reads and Writes* §13). In one sweep the chart and the circle are
+§6.2's pick: the read's line point 1 + is and the circle's point (1 + is)/(1 + s²) are each other's 1/conj, the line's
+even turn the circle's even arc, and the corner s = 1 the circle's equator. All textbook; the reading is the sort's.
+Entanglement, Bell's theorem and measurement are not touched here; §8.4 sorts measurement.
 
 **Real and complex amplitudes** (QRC, R1548; heat and paint, R1558). The heat is the stage's: Born's weight over the
 slope ζ = ψ₁/ψ₀ between the analyser and the state, 1/(1 + |ζ|²), the same for real-valued and complex amplitudes. The
@@ -1929,25 +1936,26 @@ faceless state is faced things summed, is R1621's. Whether such a face carries a
 it by 19 to 21 orders of magnitude, and what, if anything, supplies the faces a pull's sum cancels is open (§6.4.2,
 "What the faces are").
 
-**The half-angle sweep is the stage; the spin is played on it** (R1626). In the chart about n the whole sphere is one
-sweep: t = 0 along n, heat 1; t = 1 at the equator, heat ½, the corner; t → ∞ at the opposite pole, the horizon. The
-hemisphere about n is the near field (t ≤ 1), the opposite hemisphere the far field; that is the half angle's layout,
-and R1624's two facings count the same hemisphere in the full angle. The slope is a ratio of two parts: writing the state
-α|n⟩ + β|−n⟩ for the measurement along u, t = |β/α|, with |α|² = 1/(1 + t²) and |β|² = t²/(1 + t²), two parts of one whole
-in the arc's form, the corner equal amplitudes. That the stereographic coordinate of the Bloch sphere is the amplitude
-ratio tan(θ/2)e^{iφ} is classical (Majorana 1932; Bloch 1946); the reading of it as pivot, corner and horizon is ours.
-The layout is the stage, the same for every spin; the spin is the play. Its orientation is where the play puts the pivot,
-never the pivot itself; precession and measurement are physics acting on the play, not on the stage. Born's weight is
-symmetric in n and u, so taking the state's orientation for the pivot rather than the measurement's axis is a choice,
-named. Where classical physics keeps geometry and physics apart, it does so here too (kinematics against dynamics;
-Gleason 1957 derives Born's weight from the state space's geometry in three or more dimensions); where it merges them is
-general relativity, whose geometry is the gravitational field: the stage made part of the play (R1625, a flaw named), where
-the SHV keeps one fixed stage and puts gravity in the paint and its aggregation (§6.4.2), with the same numbers (TNS, SHF,
-QFC). [reading; the identities exact]
+**The half-angle sweep is the stage; the spin is played on it** (R1626, R1839). In the chart about n every state has
+one number, its slope: t = 0 along n, heat 1; t = 1 at the equator, heat ½, the corner; t → ∞ at the opposite pole,
+the horizon. With the phase held these are the places of one sweep. The whole sphere is many, and the slope does not
+say which. The hemisphere about n is the near field (t ≤ 1), the opposite hemisphere the far field; that is the half
+angle's layout, and R1624's two facings count the same hemisphere in the full angle. The slope is a ratio of two
+parts: writing the state α|n⟩ + β|−n⟩ for the measurement along u, t = |β/α|, with |α|² = 1/(1 + t²) and |β|² = t²/(1
++ t²), two parts of one whole in the arc's form, the corner equal amplitudes. That the stereographic coordinate of the
+Bloch sphere is the amplitude ratio tan(θ/2)e^{iφ} is classical (Majorana 1932; Bloch 1946); the reading of it as
+pivot, corner and horizon is ours. The layout is the stage, the same for every spin; the spin is the play. Its
+orientation is where the play puts the pivot, never the pivot itself; precession and measurement are physics acting on
+the play, not on the stage. Born's weight is symmetric in n and u, so taking the state's orientation for the pivot
+rather than the measurement's axis is a choice, named. Where classical physics keeps geometry and physics apart, it
+does so here too (kinematics against dynamics; Gleason 1957 derives Born's weight from the state space's geometry in
+three or more dimensions); where it merges them is general relativity, whose geometry is the gravitational field: the
+stage made part of the play (R1625, a flaw named), where the SHV keeps one fixed stage and puts gravity in the paint
+and its aggregation (§6.4.2), with the same numbers (TNS, SHF, QFC). [reading; the identities exact]
 
 **The qubit is a sweep with named ends; a measurement meets it as a bit** (R1643, R1626). The sweep is the read's unit, whole and not divisible (§2); the bit is the write's. On the spin's stage the play names the sweep's two ends, the poles along u, and a measurement records one of them: there, and only where a play names the ends, the sweep is met as a bit, the outcome the cycle's write (R1620). The stage is not cut down by it: the next read is a whole sweep again, about whatever pivot the play then puts. That is physics on the play, not the stage's (R1560). The factor of two between the sweep and Jeffreys's prior is this section's half angle. Over a probability p and its complement, the sweep's weight dp/(p² + (1 − p)²) is even in the angle of (p, 1 − p): in log-odds L = ln(p/(1 − p)) it is the hyperbolic secant 1/(π cosh L). Jeffreys's arcsine prior, which is Wootters's statistical distance made a measure (Wootters 1981), is even in the angle of the amplitudes (√p, √(1 − p)): 1/(2π cosh(L/2)), the same law at twice the scale. With p = |α|² = cos²(θ/2), the amplitudes' angle is θ/2, so Jeffreys's is the even turn in the polar angle θ itself, and the area on the Bloch sphere gives Bayes–Laplace's uniform p. The stage over amplitudes (t = |β/α|, this section) gives the half-angle sweep; the stage over the parts themselves gives the full one; Jeffreys pays a root where the sweep is rational in p. [reading; the changes of variable checked; the assembly searched for and not found, SPN R1643]
 
-**A bit implies its relation space; the superposition principle read as the cycle** (R1645). Picking a bit implies a relation space over it: its two values are two parties, and naming both gives every way they share the 1, the sweep, centred on the value picked. What the bit implies is the space, not its weight: the half-angle Cauchy on it comes from the even turn, a premise (§2), and two outcomes imply the interval of chances but no prior on it (Bayes–Laplace, Jeffreys's arcsine and the sweep are three weights on it, the paragraph above). On the spin's stage this is the superposition principle, two distinguishable states implying every superposition between them, the whole Bloch sphere, read as the cycle's turn: a measurement leaves a bit (the write), the bit implies its sweep (the next read's relation space, with the half-angle Cauchy and the corner at the equator), and the state moves continuously over it until the next measurement leaves a bit again. So nothing carries the discrete outcome over to the continuous state: the outcome picked implies the continuum, and the continuum's read leaves an outcome (R1587 at its smallest). Classically the same shape is the interval of chances [0, 1] two outcomes imply, and a clocked latch. The numbers are unchanged; the superposition principle, Born's weight and the evolution between measurements are classical; what is ours is the reading of the implied space as the sweep and of the implication as how a write becomes the next read. [reading]
+**A bit implies its relation space; the superposition principle read as the cycle** (R1645). Picking a bit implies a relation space over it: its two values are two parties, and naming both gives every way they share the 1, the sweep, centred on the value picked. What the bit implies is the space, not its weight: the half-angle Cauchy on it comes from the even turn, a premise (§2), and two outcomes imply the interval of chances but no prior on it (Bayes–Laplace, Jeffreys's arcsine and the sweep are three weights on it, the paragraph above). On the spin's stage this is the superposition principle with the phase held, two distinguishable states implying every superposition between them on one ring, read as the cycle's turn (every superposition at every phase, the whole Bloch sphere, is all the rings together and not one relation space; R1839): a measurement leaves a bit (the write), the bit implies its sweep (the next read's relation space, with the half-angle Cauchy and the corner at the equator), and the state moves continuously over it until the next measurement leaves a bit again. So nothing carries the discrete outcome over to the continuous state: the outcome picked implies the continuum, and the continuum's read leaves an outcome (R1587 at its smallest). Classically the same shape is the interval of chances [0, 1] two outcomes imply, and a clocked latch. The numbers are unchanged; the superposition principle, Born's weight and the evolution between measurements are classical; what is ours is the reading of the implied space as the sweep and of the implication as how a write becomes the next read. [reading]
 
 ### 8.2 The duality relation [exact, data]
 
@@ -1970,24 +1978,26 @@ amplitude is the square root of a share of the counts.
 
 ### 8.3 Weak values and a missing frame [exact]
 
-A state pre-selected at θ_i and post-selected at θ_f has the weak value of σz equal to ⟨σz⟩ − V·tan(θ_f − θ_i), with
-⟨σz⟩ = h² − v² and V = 2hv (Aharonov, Albert and Vaidman 1988); in the read's slopes the tangent is
-(s_f − s_i)/(1 + s_i·s_f). Under a uniform turn of the post-selection it follows
-the Cauchy at ⟨σz⟩ + iV: a read laid by the turn, its point the state's Bloch point. A party without a shared phase
-reference averages over what it cannot fix (Bartlett, Rudolph and Spekkens 2007): the twirl, an operation on the
-payload. It lowers the ensemble's visibility and changes no member's overlap: amounts are lost, readings kept. Two
-copies twirled together keep only their overlap, (1 + n₁·n₂)/2.
+On one ring through σz's two ends, a state pre-selected at θ_i and post-selected at θ_f has the weak value of σz equal to ⟨σz⟩ − V·tan(θ_f −
+θ_i), with ⟨σz⟩ = h² − v² and V = 2hv (Aharonov, Albert and Vaidman 1988); in the read's slopes the tangent is (s_f −
+s_i)/(1 + s_i·s_f). A phase between the two states gives the weak value a second part, an imaginary one, so there it
+takes two numbers (R1839). Under a uniform turn of the post-selection it follows the Cauchy at ⟨σz⟩ + iV: a read laid
+by the turn, its point the state's Bloch point. A party without a shared phase reference averages over what it cannot
+fix (Bartlett, Rudolph and Spekkens 2007): the twirl, an operation on the payload. It lowers the ensemble's visibility
+and changes no member's overlap: amounts are lost, readings kept. Two copies twirled together keep only their overlap,
+(1 + n₁·n₂)/2.
 
 ### 8.4 Born's weight as the read's share, and a Bell test [exact, data]
 
-The ray is the read: a direction with no length, unmoved by scaling the amplitudes. Its reading is ζ = ψ₁/ψ₀. Normalising
-(Σ|ψ|² = 1) puts the amplitudes in one unit: the one-length circle, a convention that moves no ray. Born's weights are
-the read's shares, 1/(1 + |ζ|²) and |ζ|²/(1 + |ζ|²), or with n outcomes |s_k|²/(1 + Σ|s_j|²) over one shared denominator:
-rational in the slopes, with no angle and no π. The two outcomes are the read's ends, home and the horizon; the exchange
-swaps them and the corner gives even odds. For spin-½ the amplitude slope is the half-slope tan(φ/2) of the Bloch angle,
-so the half angle is the read's own. Each click is a write, and a frequency is a count laid over clicks, tending to the
-share. That it does is Born's rule, the bridge (§8.1); it is not derived here. The Bloch sphere held whole is the DHV, and
-the state is fixed by counted writes over many copies, not read from one (no-cloning).
+The ray, with the phase held, is the read: a direction with no length, unmoved by scaling the amplitudes. Its reading
+is ζ = ψ₁/ψ₀. Normalising (Σ|ψ|² = 1) puts the amplitudes in one unit: the one-length circle, a convention that moves
+no ray. Born's weights are the read's shares, 1/(1 + |ζ|²) and |ζ|²/(1 + |ζ|²), or with n outcomes |s_k|²/(1 +
+Σ|s_j|²) over one shared denominator: rational in the slopes, with no angle and no π. The two outcomes are the read's
+ends, home and the horizon; the exchange swaps them and the corner gives even odds. For spin-½ the amplitude slope is
+the half-slope tan(φ/2) of the Bloch angle, so the half angle is the read's own. Each click is a write, and a
+frequency is a count laid over clicks, tending to the share. That it does is Born's rule, the bridge (§8.1); it is not
+derived here. The Bloch sphere held whole is the DHV, and the state is fixed by counted writes over many copies, not
+read from one (no-cloning).
 
 Born's weight is the Cauchy's heat at one slope, unnormalized: h² = 1/(1 + |ζ|²) is the SHV's heat per slope (R1557).
 What is not Born's weight is that heat totalled from home, the arctangent, which needs π (the conflation of R1540). In
@@ -2049,17 +2059,19 @@ photons in a coiled fibre (Tomita and Chiao 1986) and neutrons in a turning fiel
 sort it: scaling, and changing what is carried, each move only the dynamical phase. The half is the doubled angle
 (the DHV's account): the state at θ has its point at 2θ, so a loop counted on the sphere of states is counted twice.
 
-Round a cone, the leftover per full turn is a full turn times v² = s²/(1 + s²), s the half-slope of the field's tilt
-(BWL, R1567). That v² is the share of an even spread of complex states inside the loop's cap (Archimedes; PFL) and,
-for the state carried on the cone, measured along the cone's axis, the Born weight of the opposite outcome. The tilt
-is a ratio the experimenters set, a drive's strength over its detuning, so no amount enters. Tested as such, on Leek
-et al.'s qubit (§5) it holds at 1%. A mixture of purity r gives a fringe holding both states' phases, each weighted by
+A loop crosses many of a spin's rings, so it takes both of a state's numbers; on a cone its size is one (R1839). Round
+a cone, the leftover per full turn is a full turn times v² = s²/(1 + s²), s the half-slope of the field's tilt (BWL,
+R1567). That v² is the share of an even spread of complex states inside the loop's cap (Archimedes; PFL) and, for the
+state carried on the cone, measured along the cone's axis, the Born weight of the opposite outcome. The tilt is a
+ratio the experimenters set, a drive's strength over its detuning, so no amount enters. Tested as such, on Leek et
+al.'s qubit (§5) it holds at 1%. A mixture of purity r gives a fringe holding both states' phases, each weighted by
 its click share (Sjöqvist et al. 2000; the reading restates this and changes nothing), so at the hemisphere the phase
 is a quarter turn at every purity and the visibility, over its value with the loop empty, is r: the visibility was met
 on light in all 16 series within 3 errors (Ericsson et al. 2005), and both on nuclear spins from purity 0.13 to 1 (Du
-et al. 2003; Ghosh and Kumar 2005). Elsewhere it failed or was not decided: killed on an NV centre and, point by point, on light and on spins whose cone's tilt varied, and passed on a loop tomographed
-apart from its phase only on wide errors. That the loop's leftover and the click share are one number is not shown.
-The runs, the kills and their causes are in §11, "A loop's leftover". [data: BWL, HOL; the share a reading]
+et al. 2003; Ghosh and Kumar 2005). Elsewhere it failed or was not decided: killed on an NV centre and, point by
+point, on light and on spins whose cone's tilt varied, and passed on a loop tomographed apart from its phase only on
+wide errors. That the loop's leftover and the click share are one number is not shown. The runs, the kills and their
+causes are in §11, "A loop's leftover". [data: BWL, HOL; the share a reading]
 
 ### 8.6 Faraday rotation [data]
 
@@ -3265,7 +3277,7 @@ The kinds are §13.1's: N for what each route needs, Q for two questions, # for 
 | A power law's index (cosmic rays) | one bit an event, above the window's geometric middle; one logarithm a window; variance 1.28 to 1.46 times the likelihood's, as the formula says; both breaks seen | the truncated likelihood, ln E of every event, a mean (of ln E, which settles); efficient on a clean power law | N, meeting | CRS |
 | How much a word of K reads holds | K slots equal in the ratio, comparisons only; 0.69–0.78 at one read, 0.98–0.99 at three, 1.000 at six, the grouped information worked out first | the likelihood, a logarithm an event: the whole, 1 | N, meeting | CRS run 2 |
 | An exponential tail's slope (shower depth, Λ_η) | one bit an event at a pivot moved to the tail's median, Λ = median/ln 2; about half the information | the tail's mean, every event summed; efficient on a clean exponential | N, meeting | XTL |
-| What quantum mechanics calls weird | the stage read: Born's weight the heat at one slope, a state the whole sweep about its pick, no value without a total, the outcome the cycle's write, the pivot a choice, the ray's one free factor the carried thumb (R1631) | a held whole expected: a point with a value, a carried mean, a total; the stage met in that frame looks strange; Bell's correlations stand in both | reading | R1557, R1590, R1605, R1620, R1626, R1631; TSR, BNT |
+| What quantum mechanics calls weird | the stage read: Born's weight the heat at one slope, a state, with the phase held, the whole sweep about its pick, no value without a total, the outcome the cycle's write, the pivot a choice, the ray's one free factor the carried thumb (R1631) | a held whole expected: a point with a value, a carried mean, a total; the stage met in that frame looks strange; Bell's correlations stand in both | reading | R1557, R1590, R1605, R1620, R1626, R1631, R1839; TSR, BNT |
 
 ### 13.3 What each seam rests on
 
@@ -3339,19 +3351,20 @@ nominal rate at every f from 0.2 up in both clusters; the prior's finite interva
 weird", then "yes, record it"). A reading, not a result. Held against the rulings, much of what quantum mechanics
 calls weird is the read's Cauchy met by a vantage that expects a held whole. Born's rule, probability as amplitude
 squared, is the stage's heat at one slope, 1/(1 + t²) with t = |β/α| (R1557, R1626), the even turn's weight; the rule
-is moved to the stage's premise, not removed (R1686). Superposition, a state "in two places", is the pick giving the
-whole sweep, the density map about it, never a point (R1590), and two outcomes named imply every superposition between
-them as a bit implies its sweep (R1645); asking which point reads a sweep as a value (R1540). No definite value before
-measurement is the read having a median and no mean (R1605): a value is had by carrying a total, which needs a V.
-Collapse is the read–write cycle's write (the working wording, R1713): the read one discrete act, the outcome what is
-written after it (R1620). Where the play names the sweep's ends, the outcome is a bit: the write's unit, met on the
-read's, the sweep (R1643; §8.1). Complementarity is the pivot a choice (R1626): another axis, another stage.
-Contextuality proper (Kochen and Specker 1967), one outcome shared by several measurements in three dimensions or
-more, is not reached here. And the state's freedom, a ray fixed only up to one complex factor, is R1631's figure exact
-up to one factor: normalizing declares a total, the global phase is the unit's free choice, every measurable quantity
-a ratio; the factor carried along a path is Weyl's gauge become a phase (1929), and where the carrying depends on the
-path it is measured (Aharonov–Bohm; Berry's phase, BWL); with no frame carried, the join fails and the relational part
-is lost (Bartlett, Rudolph and Spekkens 2007). Where the reading stops: entanglement's correlations break every local
+is moved to the stage's premise, not removed (R1686). Superposition, a state "in two places", is, with the phase held,
+the pick giving the whole sweep, the density map about it, never a point (R1590), and two outcomes named imply every
+superposition between them as a bit implies its sweep (R1645), at every phase many sweeps and not one (R1839); asking
+which point reads a sweep as a value (R1540). No definite value before measurement is the read having a median and no
+mean (R1605): a value is had by carrying a total, which needs a V. Collapse is the read–write cycle's write (the
+working wording, R1713): the read one discrete act, the outcome what is written after it (R1620). Where the play names
+the sweep's ends, the outcome is a bit: the write's unit, met on the read's, the sweep (R1643; §8.1). Complementarity
+is the pivot a choice (R1626): another axis, another stage. Contextuality proper (Kochen and Specker 1967), one
+outcome shared by several measurements in three dimensions or more, is not reached here. And the state's freedom, a
+ray fixed only up to one complex factor, is R1631's figure exact up to one factor: normalizing declares a total, the
+global phase is the unit's free choice, every measurable quantity got from a ratio, a complex one and so two numbers;
+the factor carried along a path is Weyl's gauge become a phase (1929), and where the carrying depends on the path it
+is measured (Aharonov–Bohm; Berry's phase, BWL); with no frame carried, the join fails and the relational part is lost
+(Bartlett, Rudolph and Spekkens 2007). Where the reading stops: entanglement's correlations break every local
 hidden-variable model, and no framing moves those numbers; TSR and BNT reproduced them on the stage, which makes them
 plainer to state, not less so. R1615 holds (no chart-free number changes) and R1627 holds (the SHV is not called
 preferred in quantum mechanics until measured there). Checked on a fixed list (QCL, `plans/qcl-plan.md`): Wikipedia's
