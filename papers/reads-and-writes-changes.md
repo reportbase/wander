@@ -1439,3 +1439,9 @@ would, becomes BYT run 8's finding: at one station with no storm in the span, re
 the depth steps 0.90 for each tenth of the rate, as a walk made of the field's own steps does, though the field's time
 in a slot does not shrink as a walk's does. C4.35 added; C4.33's last clause points to it. The state page is unchanged:
 no premise, limit or item for Tom moved. No new number (R1698).*
+
+*25 December 2026: §5, "A lean and the next places" (Tom: "Work out the lean"). Whether home can run away when an
+answer only leans and the next places are no wider than its last step. Not if the lean has a width of its own; if it
+goes with the places it can, and narrower places mend that. The first page's table and the state page say so, C5.52 is
+added, and the state page's "for small moves" is taken out of the bound, as R1862 did on the first page. The first
+page's clauses are unchanged, and a sentence for them is offered in `plans/leaning-clause.md`. No new number (R1698).*

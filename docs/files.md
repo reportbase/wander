@@ -88,6 +88,11 @@ to be a fixed part of home's last step. They do not: any part, another at every 
 2, with the argument, the worst moves and parts together can do, and why K stays at 2 from a ratio of 1.6. It offers
 the first page "no wider than the step home has just taken", its clause since R1862. Six seconds.
 
+*`plans/leaning-clause.md`, `runs/leaning-clause/check.py` (25 Dec 2026, Tom: "Work out the lean").* Whether home can
+run away under R1862's clause when an answer only leans. A wrong answer is a right one about another point, so not if
+the lean has a width of its own. If the lean goes with the places it can, and narrower places mend it. Twelve seconds,
+four at a time.
+
 *`plans/one-rule.md`, `runs/one-rule/check.py`, `runs/one-rule/rests.py` (25 Dec 2026, Tom: "Work out one rule").* One
 rule for the write's places that suits a thing that holds still and one that moves: half as wide as home's last step,
 R1854 with its ratio ½ and not 1. About 1.5 bits a read for a still thing; a loss of 0.021 to 0.023 of M under twelve
