@@ -1087,3 +1087,10 @@ at the middle of what all the kept places leave together, and not of the last on
 tells more. So the move needs the record kept and the handover the stretch. The first page's "Put in for the write"
 and a row of its table, §5 "What the next read is" with "What each needs" new, a line in the Closing. C5.32; C0.4 and
 C5.22 changed. No number changed and none is new (R1698).*
+
+*25 December 2026: §5's four passages on the next read (R1831 with R1836, R1832, R1833, R1835) read cold by a second
+Claude and tightened (Tom: "yes", to having them read cold and tightened). The question they share is now said first;
+repeats are said once; the conditions each rests on are said where it is claimed (no knocks and no hold for a home
+drawn exactly; chance beside the ridge's two figures; the push alike for (a, b) and (−a, −b)); and side matter the
+plan notes have was taken out. "Where home stands, taken by itself" narrows what a hold leaves. The section's opening
+line names the question. The titles stand. No ruling and no new number (R1698).*
