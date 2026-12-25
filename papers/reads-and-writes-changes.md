@@ -1195,3 +1195,8 @@ No premise and no number changed (R1698).*
 
 *25 December 2026: R1844's last sentence is now "It is classical (Löwen 1983)" and no longer "Argued, not proved" (Tom:
 "yes, change the last sentence of R1844"). The paper's passages already say so and do not change.*
+
+*25 December 2026: what no range costs, searched for (Tom: "yes, search for whether it's already published"). The formula
+is known for any density (Lindstrom 2019, eq. 17) and is cited; the Cauchy's own case was not found. "The price of no
+range is log₂ π" is now said of this read only, since other laws pay less at the nexus. C5.33 changed, C5.35 added. No
+ruling and no new number (R1698).*

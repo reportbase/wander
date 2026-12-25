@@ -14654,7 +14654,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **What no range costs, in the paper** (25 Dec 2026; Tom: "yes, add it to section 5"): *Reads and Writes* §5 "What no
   range costs", new, from essay 65; C5.33, C5.34; `runs/no-range/check.py`. By a move or the handover a thing at s
   takes log₂(π/(2ab·f)) bits to a part f of itself, least at the nexus; a code that counts doublings says how large a
-  thing is in fewer (Elias). No ruling, no new number (R1698).
+  thing is in fewer (Elias). No ruling, no new number (R1698). Searched for the same day (Tom: "yes, search for whether
+  it's already published"): the formula is Lindstrom's for any density (2019, eq. 17); the Cauchy's case was not found; the
+  1.65 is this read's price and not the least there is (C5.35).
 - **The note for a specialist, two pages** (25 Dec 2026; Tom: "yes", to rewriting the note for Rainer Löwen round a
   shorter argument; `papers/k-note.pdf`, `plans/odd-count.md` "Shorter still"): if reads close, as a finite
   count makes them, and every read has a move of the whole that keeps it and leaves none of its places where it was, the
