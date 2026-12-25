@@ -1493,13 +1493,16 @@ models K is found, from the count of its own writes, and goes as one over the st
 one over the root of their drift in another (`plans/owj-plan.md`), so with the test and the disturbance changed the law
 K follows changes too. Built bit by bit against a moving stream the K the cycle holds goes the same way
 (`runs/mby/mby.py`); on a measured one, the wind's direction at Jena, it is set by the stream's own times to leave a
-slot, written over its spells (`runs/mbm/mbm.py`, `mbm3.py`): the cycle's K on the wind, not the wind's. Of five
-physical systems looked at, two find their own count of places, a turning ring of fluid and a crystal's faces, and by
-different laws (`plans/own-k.md`). A sheet of small magnets is told by heat how fine a K it can hold, one over the
-spread as in the first model, but is handed its K by the crystal; a magnetic grain is handed its own; and a flow trapped
-round a ring keeps the times round and not a K. The point is a band in the ring of fluid: up to five counts of waves are
-steady at one setting, and which one it has depends on how it got there (von Larcher and Egbers 2005). All of it is
-known physics read in these terms.
+slot, written over its spells (`runs/mbm/mbm.py`, `mbm3.py`): the cycle's K on the wind, not the wind's. On the relative
+humidity there the spells are of where the stream stands: dry air leaves a slot four to nine times sooner than humid,
+and the law written over thirds of the humidity's own share meets the cycle at acts of 10 to 40 minutes, where one mean
+time to leave over all starts, set long by the humid ones, puts it 0.14 to 0.29 bits too deep (`runs/nts/nts5.py` to
+`nts7.py`). Of five physical systems looked at, two find their own count of places, a turning ring of fluid and a
+crystal's faces, and by different laws (`plans/own-k.md`). A sheet of small magnets is told by heat how fine a K it can
+hold, one over the spread as in the first model, but is handed its K by the crystal; a magnetic grain is handed its own;
+and a flow trapped round a ring keeps the times round and not a K. The point is a band in the ring of fluid: up to five
+counts of waves are steady at one setting, and which one it has depends on how it got there (von Larcher and Egbers
+2005). All of it is known physics read in these terms.
 
 *What makes a K found and not handed* (R1811). The two differ in what K is. A handed K is a whole number already in
 the law, as a crystal favours six directions: change the heat or the size and it stays six, held or washed out. A

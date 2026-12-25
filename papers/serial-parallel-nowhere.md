@@ -11009,6 +11009,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   stream the K the cycle holds goes as OWJ's, K = (6σ²)^(−1/4) by first passage (MBY); on the Jena wind's direction it
   is set by the stream's own times to leave a slot, written over its spells (MBM runs 1 and 3), the cycle's K on the
   wind, not the wind's. §4, C4.25. No new number (R1698).
+  Extended 25 Dec 2026 (Tom, of the sentence offered in the chain's ninth update, "yes"): on the relative humidity at Jena
+  the cycle's depth is set over spells of where the stream stands, starts in dry air leaving a slot four to nine times
+  sooner than in humid air; the law written over thirds of the humidity's own share meets the cycle at acts of 10 to 40
+  minutes, where one mean time to leave over all starts puts it 0.14 to 0.29 bits too deep; the temperature's spells,
+  the bound and the order within a day were each tested and do not carry it (NTS runs 5 to 7, `plans/nts-plan.md`). §4,
+  C4.28; CLAUDE.md's R1810 line and the full rule extended. No new number (R1698).
 - **R1809** (24 Dec 2026; Tom: "what if every relation space needs a reader that writes it.  every read is throttled to
   a k so that j is not distorted more than allowed by the aggregation.", offered 23 Dec and held; of the split offered
   after the chain was brought up to date, "split it"; of the wording offered, "Add and record"). Ruled as a conditional.
@@ -13759,6 +13765,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **R1810 extended: the humidity's spells are of where it stands** (25 Dec 2026; Tom, of the sentence offered in the
+  chain's ninth update, "yes"): §4 "Whether K is too small is physics' to say" adds that on the relative humidity at
+  Jena the spells are of where the stream stands, the law so written meeting the cycle at 10 to 40 minutes; C4.28;
+  recorded under R1810, no new number.
 - **The chain brought up to date a ninth time** (25 Dec 2026; Tom: "yes", to updating the chain;
   `plans/written-levels.md`): after NTS runs 5 to 7; step 6 moved (on a measured relation the depth is set by its
   movement where it stands, the law written over the humidity's own level meeting the cycle at 10 to 40 minutes); what a

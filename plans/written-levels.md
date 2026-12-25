@@ -440,6 +440,8 @@ at acts of 10 to 40 minutes, where one mean time to leave over all starts, set l
 0.29 bits too deep (`runs/nts/nts5.py` to `nts7.py`)." It would be recorded under R1810. That is Tom's to rule; until
 then the paper stands as ruled.
 
+**Added** (25 Dec 2026, Tom: "yes"): the sentence is in §4, recorded under R1810, with C4.28.
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous
