@@ -659,7 +659,7 @@ a start offset uniformly within it, as the pivot rule leaves the field after a c
 | Fredericksburg | 0.25 d | 0.68 d | 4.7 d | 19.1 d | more than half never leave |
 | Boulder, starts outside the storm | 0.22 d | 0.58 d | 10.6 d | 24.5 d | 28.6 d |
 
-The ratio a level is 2.3 to 2.8 from 12 to 11, 7 to 18 from 11 to 10, and 4 to 2.3 from 10 to 9: the daily swing makes
+The ratio a level is 2.6 to 2.7 from 12 to 11, 7 to 18 from 11 to 10, and 4 to 2.3 from 10 to 9: the daily swing makes
 10 a step, not a walk's even 4. Set against the cycle's times W(n−1)/r at Fredericksburg: 10 holds at one a second (3.7
 days < 4.7) and not at one in two (7.4 > 4.7); 9 holds from one in two to one in twenty (0.9/r days: 18.4 at one in
 twenty < 19.1) and not at one in thirty (27.7 > 19.1); 8 then holds. So the account by time in a slot puts the field's
