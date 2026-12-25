@@ -11316,6 +11316,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   bursts in, mean 9.69 and at 11 or more 0.121, become the cleaned 10.05 and 0.210 (`runs/byt/byt5c.py`), with run 5b's
   kept in a clause; the cycle still settles near 10 at both stations. §4 gives no figures and is not changed; the
   thirteenth chain update has a Fixed note. No new number (R1698).
+  Extended 25 Dec 2026 (Tom: "yes", of the sentence offered in the chain's seventeenth update): after §4's "so no one
+  walk measures the step (`runs/byt/byt10.py`)." comes "Most of the 1.22 is where the cycle puts its pivot on a step
+  deeper: set on the value instead, the field steps 0.89, near what its times in a slot give (0.78), though at the other
+  station it still steps 1.07 against 0.81 (`runs/byt/byt11.py`)." (BYT run 11; C4.35 extended). Boulder's figure was
+  added to the sentence offered, so that it does not read as both stations'. The rule's lines are not changed. No new
+  number (R1698).
 - **R1809** (24 Dec 2026; Tom: "what if every relation space needs a reader that writes it.  every read is throttled to
   a k so that j is not distorted more than allowed by the aggregation.", offered 23 Dec and held; of the split offered
   after the chain was brought up to date, "split it"; of the wording offered, "Add and record"). Ruled as a conditional.
@@ -11339,6 +11345,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   nest with no number chosen, the whole's K the fifth root of the parts' over two written levels and the eleventh over
   three (CFK runs 6, 7, `runs/cfk/cfk6.py`, `cfk7.py`). Which closure a thing uses is open. No new R number; no new
   number (R1698).
+  Extended 25 Dec 2026 (Tom: "yes", of the sentence offered in the chain's seventeenth update): after "the criterion
+  handed down being the whole setting its middles' K." comes "In a nest of cycles of any depth, the whole's share put
+  in, one criterion moved by the whole's own count holds the whole at that share; it is the one the composition gives,
+  set by the share and the number of levels alone, and a nest so held needs its parts finer than scaling every level by
+  one factor (`nested-levels.html`, `runs/fkp/check.mjs`)." (FKP run 1; C4.16 extended; the state page's line says it).
+  "The whole's share put in" was added to the sentence offered, so that the nest is not read as giving its own share. No
+  new R number; no new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -14066,6 +14079,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The chain's seventeenth sentences added** (25 Dec 2026; Tom: "yes"; `plans/written-levels.md`): *Reads and Writes*
+  §4 has one sentence more in "If a thing is written in levels" (one criterion from the whole's own count holds a nest
+  of any depth at its share, set by the share and the depth alone; FKP run 1) and one in the field passage (most of the
+  field's 1.22 is where the cycle puts its pivot; BYT run 11); C4.16 and C4.35 extended, the state page's R1809 line,
+  the R1809 and R1810 notes; the rules' lines unchanged. No new number (R1698).
 - **The chain brought up to date a seventeenth time** (25 Dec 2026; Tom: "Yes", to updating the chain;
   `plans/written-levels.md`): after BYT runs 9 to 11 and 5c and FKP run 1; step 6 moved (the sixteenth's walk step was
   the local bursts'; cleaned the field steps 1.22, most of it where the cycle puts its pivot on a step deeper, 0.89 with

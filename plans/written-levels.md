@@ -746,6 +746,10 @@ pivot on a step deeper: set on the value instead, the field steps 0.89, near wha
 (`runs/byt/byt11.py`)." Each would take a claims row and be recorded under R1809 and R1810. That is Tom's to rule; until
 then the paper stands as ruled.
 
+**Added** (25 Dec 2026, Tom: "yes"): both sentences in §4, with "the whole's share put in" added to the first, so that
+the nest is not read as giving its own share, and Boulder's 1.07 against 0.81 to the second, so that it is not read as
+both stations'; C4.16 and C4.35 extended; recorded under R1809 and R1810.
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous

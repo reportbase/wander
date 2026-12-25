@@ -132,9 +132,10 @@ Each was looked for and is kept as a limit, not closed.
   the packaging, which is in the key kept with them (R1807, R1823).
 - If a thing is written in levels, a cycle finds the K its writes need from its own count, K flowing up as a bound and
   the criterion down, only the whole's put in, and taken as the whole's own quantization loss no number is chosen, the
-  parts' K then growing as the cube of the whole's; one count cannot set both the whole's K and its middles'
-  criterion, and each level taking the loss of the level above determines the nest; whether things are written in
-  levels is held (R1809).
+  parts' K then growing as the cube of the whole's; one count cannot set both the whole's K and its middles' criterion,
+  and each level taking the loss of the level above determines the nest; in a nest of any depth one criterion moved by
+  the whole's own count holds the whole at its share, set by the share and the depth alone; whether things are written
+  in levels is held (R1809).
 
 ## Left for Tom
 
