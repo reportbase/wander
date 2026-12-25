@@ -935,3 +935,33 @@ by diff.*
   it), and the 0.109 of starts that left a slot at 8 and 9 within a day left at it. Run 3's day measure at Honolulu is
   10 with it and without it (not within a day at 10: 0.835 with it, 0.901 without; at 11: 0.324 both). C4.30's "10 at
   Honolulu" stands; no recorded text gives the figures the burst made.
+
+
+## Run 5c plan: run 5b on the field cleaned of local bursts (25 Dec 2026, before the run)
+
+*Tom: "Rerun run 5b". C4.32 gives run 5b's figures with Fredericksburg's local bursts in (run 10, C4.36); this reruns
+run 5b's script with run 10's rule added to its treatment and nothing else changed: the same stretches, the same
+measures (the day measure, the account's depth d_c, the cycle at one act a second, its mean and shares from 60 days
+in).*
+
+**Worked first.** Run 10, on the same stretches: the rule takes out 1,512 seconds at Boulder and 16,349 at
+Fredericksburg; the cycle's second-half mean at one act a second was unchanged at Boulder to the third decimal and rose
+0.411 at Fredericksburg (9.869 to 10.280); Fredericksburg's leaves of a re-centred slot over the second half fell from
+50 to 13 at 10 and 191 to 90 at 11. Run 5b's mean is taken from 60 days in, which holds part of the first half too,
+where Fredericksburg's bursts of April to July fall.
+
+**Predictions:**
+
+- **U1 (Boulder as run 5b).** Boulder's mean from 60 days in and its shares at 11 or more, at 10 and at 9 or less are
+  within 0.005 of run 5b's (9.923; 0.0646, 0.8191, 0.1164).
+- **U2 (run 5's T1 and T2 again).** d_day is 11 and d_c is 10 at both stations.
+- **U3 (Fredericksburg deeper).** Fredericksburg's mean from 60 days in is at least 0.2 above run 5b's 9.689 (run 10's
+  second half rose 0.411; the line a choice).
+- **U4 (Fredericksburg less often low).** Fredericksburg's share at 9 or less is below half of run 5b's 0.4092 (a
+  choice).
+
+**Kills.** U1: the rule changes Boulder's cycle. U2: the day measure or the account's depth moves with the bursts out.
+U3 or U4: the bursts did not hold Fredericksburg's cycle down over run 5b's span.
+
+**What it bears on.** C4.32's figures for Fredericksburg (mean 9.69, at 11 or more 0.121); any change to it is put to
+Tom.
