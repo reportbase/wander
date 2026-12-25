@@ -1404,3 +1404,8 @@ R1857 and R1856, whose words stand). §5 "Half the last step" and the first page
 thing that moves where few places are kept. It is so with every place there, counted in bits: a third of the loss for
 much the same bits a read under all twelve laws, with a strict to and fro the exception. The reason is worked. C5.49
 new, C5.46 and the state page brought to it. No new number (R1698).*
+
+*25 December 2026: DESI's combined figure beside Ω_m = 1/π (Tom: "Add the DESI figure"). DESI DR2 with the CMB, in flat
+ΛCDM, gives 0.3027 ± 0.0036, 4.3σ below 1/π. It is in `papers/physics.md` §5.1 in full, and in a line in the Closing,
+the physics part's §12.2 and CL.2, which had 1/π below DESI's figure and not above it. The kill line, set for the
+surveys of 2027–2028, is unchanged, and the number is not marked killed. No new number (R1698).*

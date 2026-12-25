@@ -5671,8 +5671,9 @@ physical world meet (R1765). Driving to level is not ours, but the assembly was 
 the chain nor the mechanism gives a new number (R1698).
 
 **One prediction, and small results.** One physical prediction is registered, Ω_m = 1/π, its derivation not accepted:
-0.3183 against Planck's 0.3153 ± 0.0073 (0.4σ) and DESI DR2's 0.2975 ± 0.0086 (2.4σ below), to be killed if more than
-3σ off on DESI's five-year data with Euclid and Roman (physics §12.2).
+0.3183 against Planck's 0.3153 ± 0.0073 (0.4σ) and DESI DR2's 0.2975 ± 0.0086 (2.4σ below). Against DESI and the CMB
+together, 0.3027 ± 0.0036 in flat ΛCDM, it is 4.3σ off. It is to be killed if more than 3σ off on DESI's five-year data
+with Euclid and Roman, and today's best combination is already past that (physics §12.2).
 
 Small results not found in print, each from one snippet-depth search and so unconfirmed: K ≈ 4.807·N where a row of
 masses parts from its smear (ACT); the law of ln ρ symmetric about ln c (PRX); the linear term ln(1 + 1/√2)·k in the
