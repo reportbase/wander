@@ -1466,3 +1466,8 @@ kept and the answer that turns, together, and is no cycle, since no place of the
 home is off, far out, by the third root of σ and not the fourth, which had been read off runs too short. "Home as a
 wall", the opening of §5 and the open question on what starts the next read follow. C5.54 is added, C5.48 and C5.51
 are put right, and the state page follows. Three sources added. No new number (R1698).*
+
+*25 December 2026: what is known beforehand of the bound on home's steps (Tom: "ok", to looking it up). §5's "A part
+that is not fixed" and "A lean and the next places" cite it: signal coding since 1974, and control by coarse readings
+since 2007. The bound's kind is known; the first page's rule and its numbers were not found, on a thin search. Six
+references are added, C5.50 and C5.52 follow. No claim moved.*
