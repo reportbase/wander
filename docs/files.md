@@ -208,6 +208,11 @@ that moves and one that holds still: a read at a beat or a leaving, whichever is
 home has gone since the last beat. With no beat none can. It is no better read for read than the first page's; what it
 shows is that a beat is for rests alone. Two seconds.
 
+*`plans/gives-way.md`, `runs/gives-way/check.py` (25 Dec 2026, Tom: "yes, look for one").* What in the world gives way
+when a thing has gone one place: a home in a row of like hollows, a superconducting ring's count the case watched. The
+reach G is the thing's and one place at one setting; any G from a half to one does, and one place is where an act
+leaves a whole bit for a thing that goes by chance. Seven seconds.
+
 *`plans/one-rule.md`, `runs/one-rule/check.py`, `runs/one-rule/rests.py` (25 Dec 2026, Tom: "Work out one rule").* One
 rule for the write's places that suits a thing that holds still and one that moves: half as wide as home's last step,
 R1854 with its ratio ½ and not 1. About 1.5 bits a read for a still thing; a loss of 0.021 to 0.023 of M under twelve
