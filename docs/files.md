@@ -22,6 +22,15 @@ is told as a held one, K without end; 1% off that K is about 103, and read twice
 worst there is. So what holds still is a thing and a way of reading it. It says what the page demonstrates and what it does
 not, SWB's mixed answer among it. Nothing in the paper was changed.
 
+*`plans/cmt-plan.md`, `runs/cmt/`* — CMT, a comet's next wait set by what it keeps (25 Dec 2026; Tom: "the horizon session is
+working on some interesting ideas. why dont you take that session as a starting point"). `swing-byte.md` lets what is kept set
+the next wait and leaves open what in the world would. Halley's comet does: Jupiter's place at a passage shifts its energy,
+and its energy sets the time to the next. The kick worked from mechanics (`cmt.py`), predictions committed before any date,
+thirty passage times from JPL's Horizons (`run.py`, `run1.txt`): all five stand, the next wait missed by 0.23 years against
+1.27 to 1.60 with any part left out. 25 of the dates were worked back by mechanics; the five waits told from sightings alone
+are missed by 0.13. It never closes in, since nothing is lost, and would with a share lost each passage (`after.py`). A
+reproduction of Chirikov and Vecheslavov's map; nothing ruled, nothing in the paper changed.
+
 *`plans/swb-plan.md` and `runs/swb/`* — SWB, a byte from a measured swing (25 Dec 2026; Tom: "Plan the pendulum run").
 The eight reads of `swing-byte.html` on a real pendulum's arm, whose pace drifts as it dies down: how many of the eight
 bits outlast that. Run 1 (the same day; Tom: "stop the no run rule.  proceed."; `run1.txt`): the recording kept for the
@@ -150,6 +159,11 @@ four at a time.
 *`plans/known-bounds.md` (25 Dec 2026, Tom: "ok", to looking it up).* What signal coding and control already prove of
 a width that follows the last reading. Bounds of the kind are known; the first page's rule and its numbers were not
 found, on a thin search.
+
+*`plans/most-k.md`, `runs/most-k/check.py` (25 Dec 2026, Tom: "yes", to working out what the write loses when K has a
+most).* A most to K is a narrowest place. The loss stops at the quantization loss of the most K, little felt while the
+moves are four such places or more; a home that steps less than half a place goes under it, at a price. About fifteen
+seconds.
 
 *`plans/one-rule.md`, `runs/one-rule/check.py`, `runs/one-rule/rests.py` (25 Dec 2026, Tom: "Work out one rule").* One
 rule for the write's places that suits a thing that holds still and one that moves: half as wide as home's last step,
@@ -476,7 +490,10 @@ staircase predicted from its median time in a slot is not there. Script `byt8.py
 diff. Run 9 (Tom: "Plan that test"; predictions fdac427): the field-alone stage on 2023 only;
 Z1 and Z2 killed as planned, then Fredericksburg's 2023 found to hold unflagged values not the field's and Boulder's
 three bad single seconds; the cycle not run. Script `byt9a.py`, output `run9a.txt`, reproduced by diff; `byt9.py` not
-run; checksums `obs9.sha256`.
+run; checksums `obs9.sha256`. Run 10 (Tom: "Check the 2024 jumps"; predictions 2bbc7f4): Fredericksburg's
+2024 one-second changes over 20 nT, all 21 clusters local (set against Tucson, Newport and Bay St. Louis), taken out by
+a rule; C1 held, C2 to C5 killed: cleaned, Fredericksburg settles at 10.28 at one act a second and steps 1.22 a tenth of
+the rate, not 0.90; walks read so step 0.63 to 1.00. Script `byt10.py`, output `run10.txt`, reproduced by diff.
 
 *`docs/keep-the-case.md` (24 Dec 2026, Tom: "yes, shorten the keep the case section").* The October text of `CLAUDE.md`'s
 "keep the case" section, moved word for word, with a list of what later rulings changed in it. `CLAUDE.md` keeps the

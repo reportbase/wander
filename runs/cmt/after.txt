@@ -1,0 +1,9 @@
+all 30: both planets with the mean wait in place of the kept one, miss 1.27; all three over it 0.18
+   what is missed leans by -0.08 years; about that lean it is 0.22
+from 837: both planets with the mean wait in place of the kept one, miss 1.36; all three over it 0.10
+   what is missed leans by -0.09 years; about that lean it is 0.11
+Six of Jupiter's rounds make a wait of 71.17 years. At the slow end S = -0.54
+  lost each passage 0.00: what is off is multiplied by 1.0000 (root of 1 - l is 1.0000); degrees off, the middle of 2000, after passages 10: 2.146, 30: 30.912, 100: 19.410, 400: 20.672
+  lost each passage 0.03: what is off is multiplied by 0.9849 (root of 1 - l is 0.9849); degrees off, the middle of 2000, after passages 10: 1.767, 30: 16.208, 100: 6.358, 400: 1.070
+  lost each passage 0.10: what is off is multiplied by 0.9487 (root of 1 - l is 0.9487); degrees off, the middle of 2000, after passages 10: 2.333, 30: 2.816, 100: 1.133, 400: 1.093
+  lost each passage 0.30: what is off is multiplied by 0.8367 (root of 1 - l is 0.8367); degrees off, the middle of 2000, after passages 10: 2.877, 30: 0.992, 100: 1.093, 400: 1.093

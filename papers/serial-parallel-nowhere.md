@@ -14019,6 +14019,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **BYT run 10: runs 6 to 8 on the field cleaned of local bursts** (25 Dec 2026; Tom: "Check the 2024 jumps";
+  predictions 2bbc7f4; `plans/byt-plan.md`): Fredericksburg's 2024 one-second changes over 20 nT fall in 21 clusters,
+  each set against Tucson, Newport and Bay St. Louis at the same minutes: all local, none the field's; they made most
+  of its leaves at 9 and 10. Taken out by a rule set before the rerun: C1 held (Boulder as before), C2 to C5 killed.
+  Cleaned, Fredericksburg settles at 10.28 at one act a second and steps 1.22 a tenth of the rate over one to thirty
+  seconds, not run 8's 0.90; walks read by the cycle step 0.63 to 1.00 from one step set to the next, so run 8's "as
+  its own walk does" does not stand. §4's last field sentence, C4.32 to C4.35 and CLAUDE.md's R1810 walk clause rest on
+  the uncleaned data; put to Tom, not changed.
 - **BYT run 9, the field alone: why the field's step is a walk's** (25 Dec 2026; Tom: "Plan that test"; predictions
   fdac427; `plans/byt-plan.md`): the candidate, found on run 8's data, is the mean time between the field's leaves of a
   slot, shrinking about as a walk's does. On 2023, before any cycle ran, Z1 and Z2 were killed as planned; then
@@ -15202,6 +15210,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1865 recorded** (25 Dec 2026; Tom: "yes"): *Reads and Writes* §5 "A fall toward a sheet" new, after "Home as a
   wall"; the opening of §5, "A step that grows" (the third root) and "Home as a wall" follow it, and so does the open
   question on what starts the next read; C5.54 new, C5.48 and C5.51 put right; the state page; both rules files.
+- **CMT run 1** (25 Dec 2026; Tom: "the horizon session is working on some interesting ideas. why dont you take that session
+  as a starting point"; `plans/cmt-plan.md`, `runs/cmt/`). A comet's kept energy sets its next wait: D1 to D5 stand on the
+  thirty passages of Halley's comet, 25 of them dates worked back by mechanics, so the test by sightings alone is five waits.
+  A reproduction, no ruling. It never closes in, nothing being lost.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
