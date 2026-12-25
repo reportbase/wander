@@ -308,6 +308,80 @@ there is no number of the series' own.
 **What is left.** The there-and-back rule, said beforehand and put to another pendulum. And a free swing from past 90
 degrees that nobody here has opened, which was not found.
 
+
+### Run 3, planned (25 December 2026; Tom, asked whether to plan a test of the there-and-back timing, starting with finding the pendulum: "yes"; written and pushed before the thirteen swings were fetched. Not run.)
+
+**In short.** Run 2 failed since each wait was timed from one crossing, and a middle a little off makes the crossings long and
+short by turns. *Does timing by a there-and-back put that right on swings nobody here has seen?* The test is on
+swings seen by a camera, where the middle is set by an app's guess and is off by up to a degree.
+
+**The data.** Marco de Souza, Juciane Maia and Lilian de Andrade's Pendulum Tracker recordings (Universidade Federal de
+Rondônia; Zenodo 15569631, CC BY 4.0; arXiv 2506.07301). A weight on a string, 23.5 to 69 cm, watched by a camera about 29
+times a second. Thirteen swings of about a minute are the test: the twelve named *quarto*, and the one of 45.8 cm.
+None has been fetched. Their md5s are the archive's, in `runs/swb/run3.py`, which will not run on anything else.
+
+**Why this one.** The app takes its zero from the first three seconds, and nobody puts it right. That is the reader run 2 was
+about, one that does not know where the middle is. And a weight on a string hardly dies down in a minute, so there is
+almost no drift to hide the effect. **What it cannot do:** the camera's angle is rough, by about half a degree, so no byte
+here can be whole, and the swings are narrow, 22 degrees or so at the most. How a wide swing does is still not tested.
+
+**What has been opened.** The two named *sala*, 22 seconds each, for the clock, the noise and how fast a swing dies down. They
+have the pattern: long and short by 12 and by 6 places of 512, with the middle off by about 0.9 and 0.2 degrees. The paper was
+read too, and it prints the widths of the 45.8 cm swing (15 degrees) and of a 31.2 cm one (6 degrees). That last is left
+out, since nothing is said under 8 degrees.
+
+**Looked at and passed over.** An arm let go from about 80 degrees, with two sensors on it (Mendeley zn5mpn79v3, 21
+recordings): it would have given the wide swing. Its first recordings show samples dropped one at a time, 11 places of 512 each,
+and its pace changes by 3 places or so a crossing while it is wide. A reference pendulum (figshare 28271405) and Schmidt and
+Lipson's (2009) are too short for this: some 700 readings, by the file's size, and 555.
+
+**The reads** are run 1's, untouched, with home at the app's own zero. What differs is the pace: by the last crossing, by the
+last there-and-back (two crossings halved), by the last three crossings shared out, and by the last five there-and-backs.
+Waits set beforehand go by the last five there-and-backs too.
+
+**Sized** on 24 whole samples of thirteen made swings, with noise and clock cut from the two opened. The miss, in places of
+512, middle one and least and most:
+
+| | Made | The app's zero made right | The two opened |
+| --- | --- | --- | --- |
+| Kept, by one crossing | 22 (15 to 31) | 11 | 26 |
+| Kept, there and back | 7.0 (5.5 to 8.1) | 6.3 | 4.2 |
+| Kept, by three crossings | 10 (7 to 15) | 5.2 | 10.5 |
+| Kept, by five there-and-backs | 4.5 (3.2 to 6.0) | 3.1 | 3.2 |
+| Beforehand, by five there-and-backs | 5.5 (4.8 to 6.3) | 4.6 | 4.7 |
+
+The two opened helped to set the made ones, so their column is no evidence.
+
+**The predictions**, over the thirteen together:
+- **S1, there and back is better.** Its miss is at most half that by one crossing, and in five swings of six it is the
+  less. *Made: 0.26 to 0.42.*
+- **S2, and it is the cancelling that does it.** Three crossings are a longer timing than two, but odd, so the long and the
+  short do not cancel. Timed by three the miss is the greater. *Made: 1.05 to 1.79 times.*
+- **S3, keeping pays once the pace is right.** By five there-and-backs the kept byte misses less than waits set beforehand
+  by the same pace, and has its first five bits right more often. *Made: 0.67 to 0.96 of the miss.*
+- **S4, no middle has to be known.** Put home half way between the tops instead. The miss by one crossing falls to 0.8 of what it was
+  or less, and there and back it stays between 0.6 and 1.15. *Made: 0.36 to 0.67, and 0.78 to 0.99.*
+- **S5, the number.** There and back the miss is 3 to 11 places. *Made: 5.5 to 8.1, widened to take in the two opened.*
+
+*Killed, each by itself, if it is not so.* `run3.py` prints which.
+
+**They can fail.** With the app's zero made exactly right, S1, S2 and S4 are killed in all 24 samples, so they stand only if a
+middle that is off is there and is cancelled. With twice the noise each of the five is killed in 2 to 5 of the 24.
+
+**Void:** all five, if fewer than seven swings have six crossings or more over 8 degrees to begin a byte in. A swing the camera
+loses is read over its longest stretch without a hole.
+
+**What a kill would mean.** *S1 or S2:* the account given of run 2's failure is wrong, or is not what binds on another
+pendulum. *S3* is the one that matters to the mechanism: with the pace right, what was kept still did not make the byte.
+*S4:* the rule leans on the middle after all. *S5:* the camera is worse than the two opened show.
+
+**What kind of run it is (R1864).** A measure of what a record keeps and loses on a real thing. The usual account of a
+clock and an uneven beat gives every one of these numbers, so if all five stand it is no evidence for the series over that account,
+and there is no number of the series' own. What would then be known is that run 2's fault was in the timing, and how to
+time it.
+
+**To run it:** fetch the thirteen, then `python3 -W ignore -I runs/swb/run3.py run DIR`. A minute.
+
 ### Run 4, planned (25 December 2026; Tom: "yes, run the crane test"; written and pushed before any swing of it was opened)
 
 *Pushed as run 3 (commit 22c42f56) and, with the next, renumbered: another session's run 3, above, was merged while this one ran.*
@@ -422,3 +496,44 @@ swings in `runs/swb/run5-sim.txt`, half of them stopped with the middle just pas
 *Killed, each if what it says is not so; void with fewer than 12 swings in a width it needs.* The deciding one is U1, with U2.
 With a clock looser by 12 ms U1, U3 and U4 are killed every time.
 
+**Run 5, run (the same day; `runs/swb/run5.txt`). All five stand.** 106 of the 336 swings were 3 degrees wide or more, and 100 could be read. The
+miss, in places of 512, and the bits held of six:
+
+| Width, swings | The line | One crossing | There and back | Told afterward | Set beforehand |
+| --- | --- | --- | --- | --- | --- |
+| 8 to 20, 34 | the tops' | 4.2 (5) | **1.5 (6)** | 1.1 (6) | 5.5 (4) |
+| | off by 1/50 | 18.4 (3) | **2.9 (5)** | 2.5 (4) | 5.5 (4) |
+| | off by 1/20 | 33.3 (2) | **6.7 (3)** | 4.6 (4) | 6.2 (4) |
+| 3 to 8, 66 | the tops' | 8.3 (4) | **3.4 (5)** | 1.4 (6) | 5.9 (4) |
+| | off by 1/50 | 16.9 (3) | **4.1 (4)** | 2.8 (4) | 6.0 (4) |
+| | off by 1/20 | 30.8 (2) | **7.3 (3)** | 4.7 (4) | 7.0 (4) |
+
+- **U1 stands:** off by 1/50, the there-and-back's miss is 0.16 and 0.24 of the single crossing's. The line was 0.45.
+- **U2 stands:** that added 1.4 and 0.7 places to the there-and-back's miss, and 14.2 and 8.6 to the single crossing's.
+- **U3 stands, by little in the narrow swings:** 6.7 and 7.3, where 7.5 was the most.
+- **U4 stands:** with the tops' line 1.5 and 3.4, which are 0.35 and 0.41 of the single crossing's.
+- **U5 stands:** 0.63 of what waits set beforehand miss, on the 44 narrow swings with room for both. All 34 wider ones had room as it turned
+  out, and there it is 0.27, which was not foretold.
+
+**How many swings it is** (`runs/swb/run5_after.py`, `runs/swb/run5-after.txt`). The crane made each command three times or so, and the 100 come from 37
+commands, 12 and 25 to a width. With one take of each command, drawn 60 times, U1 and U2 are void in 33 draws, the wider width falling under 12.
+In the other 27 U1 stands every time and U2 in 26. With the commands drawn afresh 200 times, U1 and U4 are never killed, U2 and U5 once each, and U3
+51 times, so U3 is a near thing.
+
+**What it says.**
+- *The rule holds.* On swings nobody here had seen, a wait timed by a there-and-back stands a middle a fiftieth of the width out, and one timed
+  by a single crossing does not. Run 2's account of its own failure is borne out.
+- *Keeping pays when the pace is right.* With the tops' middle and a there-and-back the kept place holds six bits of six on the wider
+  swings and five on the narrow, and waits set beforehand hold four.
+- *Home has still to be nearly right.* A fiftieth of the width out costs a bit. A twentieth costs two or three, and then the keeping holds less than waits set
+  beforehand. So "needs no knowledge of the middle", as run 2 put it, is too much: *the pace* needs none, and the reads do.
+- *With the tops' line* the there-and-back does better than any made sample had it (0.56 to 0.88 of the single crossing with that clock). So the crane's crossings are more uneven
+  than its clock and sensor make them. A middle that is a little out would do that, and so might the creep of the trolley. Which it is
+  was not looked for.
+
+**What it does not say.** Anything of a whole byte: six reads, since the recordings are short. Anything of wide swings, with none here over 20 degrees.
+It is the same crane as run 4, whose after-look told me what to expect, so it is new swings and not a new rig. The line was put off by me and not by a
+rig that is wrong by itself, which is what run 3 asks. The usual account of a clock and an uneven beat gives all of it, and there is no number of the series' own
+(R1698).
+
+**What is left.** Run 3. A free swing from past 90 degrees that nobody here has opened.

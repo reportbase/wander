@@ -33,6 +33,12 @@ commit a paper or a book scan; give the file to a session instead.
   site turns away a script). Löwen 1976, "Vierdimensionale stabile Ebenen", *Geometriae Dedicata* 5, 239–294. *What they
   settle:* where it is proved that near a place the places are those of two reads side by side.
 
+- [ ] **A swing of our own**, if wanted; nothing waits on it, since SWB's run 3 has a set. Two searches found no open
+  recording of a free swing that is wide, slow to die down and finely timed. A phone hung flat on two strings, let go as wide as
+  is safe and left alone for three minutes, with an app that saves its raw gyroscope (phyphox does), would be better than any
+  found. Export the file and give it to a session. *What it settles:* how much of a byte outlasts a wide swing
+  (`plans/swb-plan.md`).
+
 ## People to ask
 
 - [ ] **Markus Stroppel** (Universität Stuttgart), if Löwen does not answer. He has worked on planes with a pairing

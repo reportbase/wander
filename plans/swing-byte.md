@@ -102,4 +102,7 @@ run the same day (`plans/swb-plan.md`): on that recording 3 bits while the swing
 nobody had opened was only the tail of a swing and decided nothing. Run 2, on thirty swings nobody here had opened, killed most
 of what was said: a middle off by a fifth of a degree makes the crossings long and short by turns, and a pace taken from
 one of them spoils every wait after. Timed by a there-and-back it is told far better, which is still to be put to a
-swing not yet seen.
+swing not yet seen. That is planned as run 3, on thirteen string pendulums, and
+not run. Runs 4 and 5 put it to a load under a crane the same day. Run 4 was void, too few of its swings having room. Run 5, on 100 swings
+nobody had opened and with six reads, stands: timed there and back the kept place holds six bits of six from 8 to 20 degrees and five from 3
+to 8, where waits set beforehand hold four, and it stands a middle a fiftieth of the width out, but not a twentieth.

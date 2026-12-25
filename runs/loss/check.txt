@@ -1,0 +1,13 @@
+1. The push back on an axis a little off, over one round: 0.87 of the whole in the third of the time about the closest passage, 1.10 in the half; its size 0.654 (7e/2 - 123e^3/16 = 0.653)
+   so a small swing about the place takes 48 rounds, 11.6 years
+2. Share lost 0.00: degrees off the nearer end after 900 rounds, the middle one 23.1514, the most 86.5187; small swings go down by 1.0000 a round
+2. Share lost 0.01: degrees off the nearer end after 900 rounds, the middle one 0.2715, the most 0.6707; small swings go down by 0.9950 a round
+   the end kept is the one that was nearer at the start: 699 of 699 starts over 3 degrees from half way
+2. Share lost 0.03: degrees off the nearer end after 900 rounds, the middle one 0.0000, the most 0.0001; small swings go down by 0.9851 a round
+   the end kept is the one that was nearer at the start: 699 of 699 starts over 3 degrees from half way
+   801 starts within a degree of half way, 0.01 lost: the end kept changes 1 time(s), at [-0.37] degrees from half way
+3. The kept going v becomes (1 - l)v - S x and the place x + v. How far off before a passage, in moves of the thing: moves by chance (root mean square), going on evenly (and l/S)
+   l 0: S 0.2: grows without end, and never settles; S 0.5: grows without end, and never settles; S 1.0: grows without end, and never settles
+   l 0.1: S 0.2: 2.29, 0.50 (0.50); S 0.5: 2.36, 0.20 (0.20); S 1.0: 2.55, 0.10 (0.10)
+   l 0.5: S 0.2: 1.43, 2.50 (2.50); S 0.5: 1.18, 1.00 (1.00); S 1.0: 1.17, 0.50 (0.50)
+   l 1.0: S 0.2: 1.67, 5.00 (5.00); S 0.5: 1.15, 2.00 (2.00); S 1.0: 1.00, 1.00 (1.00)

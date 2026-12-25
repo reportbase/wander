@@ -22,6 +22,13 @@ is told as a held one, K without end; 1% off that K is about 103, and read twice
 worst there is. So what holds still is a thing and a way of reading it. It says what the page demonstrates and what it does
 not, SWB's mixed answer among it. Nothing in the paper was changed.
 
+*`plans/loss.md`, `runs/loss/check.py`* (25 Dec 2026, Tom: "yes, look for the loss"): the comet of `cmt-plan.md` with a share lost at
+each act. Mercury's turning is one: the Sun straightens its long axis mostly at the closest passage (0.87 of it in a third of the
+time), the spin keeps what is left, and a little is lost inside each round, so it has closed in. It keeps one of its two alike
+ends, sharply, but the same one always, so it is no cycle. Close double stars on long paths are another, worked by Vick and Lai
+(2018) and not seen. The share lost is how much home stays: all of it is R1863's home that stays, none of it a home that goes
+on. What is still missing is a new place kept at each act for a thing that moves. A wording offered; the paper unchanged.
+
 *`plans/cmt-plan.md`, `runs/cmt/`* — CMT, a comet's next wait set by what it keeps (25 Dec 2026; Tom: "the horizon session is
 working on some interesting ideas. why dont you take that session as a starting point"). `swing-byte.md` lets what is kept set
 the next wait and leaves open what in the world would. Halley's comet does: Jupiter's place at a passage shifts its energy,
@@ -42,7 +49,17 @@ opened, Xu and others' Damped Pendulum Dataset (five lengths, three rates of dyi
 2.0). Predictions pushed first; Q2, Q3, Q5 and four of Q1's six killed. The byte was worst in still air, where it should
 have been best: the middle the crossings go by was off the half-way line between the tops by up to 0.4 degrees, and a pace taken
 from one crossing carries that into every wait. After the fact (`run2_after.py`), the pace timed by a there-and-back cancels it
-and most of the made swings' figures come back; that is an account of the failure and no prediction met. `swb.py sim 0` to `sim 3` sizes it on a made pendulum, twenty seconds each at most (`sim.txt` is the four): 3 bits held
+and most of the made swings' figures come back; that is an account of the failure and no prediction met.
+Run 3 is planned and not run (the same day; Tom: "yes", to a plan for testing that; `run3.py`, `run3-sim.txt`): thirteen string
+pendulums seen by a camera (de Souza, Maia and de Andrade 2025, Zenodo 15569631, CC BY 4.0), home at the app's own zero, which
+nobody put right. Five predictions, S1 to S5: a there-and-back halves the miss, three crossings do worse than two, and keeping
+pays once the pace is right. The thirteen have not been fetched; their md5s are in the script.
+Runs 4 and 5 (the same day; Tom: "yes, run the crane test"; `run4.py`, `run5.py`, `run4_after.py`, `run5_after.py` and their
+outputs): a load under a gantry crane, left swinging when the trolley stops (AlSaibie, Alfares and Alhazza, Zenodo 23877854,
+CC BY 4.0). A poor clock alone favours a there-and-back, so the middle was put off on purpose. Run 4, the short pendulum, is
+void: a swing keeps 10 crossings and the scoring wanted 11. Run 5, the long one, six reads, 100 swings nobody had opened: the mended
+predictions U1 to U5 all stand. With the middle a fiftieth of the width out a wait timed there and back misses by 2.9 and 4.1 of 512, by one
+crossing 18 and 17; a twentieth out it fails too. `swb.py sim 0` to `sim 3` sizes it on a made pendulum, twenty seconds each at most (`sim.txt` is the four): 3 bits held
 past 90 degrees, 4 to 45, 5 to 20, 6 to 8, 7 below, and all 8 at any width where the swing never dies down, so it is the
 drift that costs. `swb.py run X.csv` reads a recording and prints which of the five predictions stand; `extract.py` takes
 the angle out of the `.mat`.
@@ -486,7 +503,10 @@ staircase predicted from its median time in a slot is not there. Script `byt8.py
 diff. Run 9 (Tom: "Plan that test"; predictions fdac427): the field-alone stage on 2023 only;
 Z1 and Z2 killed as planned, then Fredericksburg's 2023 found to hold unflagged values not the field's and Boulder's
 three bad single seconds; the cycle not run. Script `byt9a.py`, output `run9a.txt`, reproduced by diff; `byt9.py` not
-run; checksums `obs9.sha256`.
+run; checksums `obs9.sha256`. Run 10 (Tom: "Check the 2024 jumps"; predictions 2bbc7f4): Fredericksburg's
+2024 one-second changes over 20 nT, all 21 clusters local (set against Tucson, Newport and Bay St. Louis), taken out by
+a rule; C1 held, C2 to C5 killed: cleaned, Fredericksburg settles at 10.28 at one act a second and steps 1.22 a tenth of
+the rate, not 0.90; walks read so step 0.63 to 1.00. Script `byt10.py`, output `run10.txt`, reproduced by diff.
 
 *`docs/keep-the-case.md` (24 Dec 2026, Tom: "yes, shorten the keep the case section").* The October text of `CLAUDE.md`'s
 "keep the case" section, moved word for word, with a list of what later rulings changed in it. `CLAUDE.md` keeps the

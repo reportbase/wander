@@ -14019,6 +14019,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **BYT run 10: runs 6 to 8 on the field cleaned of local bursts** (25 Dec 2026; Tom: "Check the 2024 jumps";
+  predictions 2bbc7f4; `plans/byt-plan.md`): Fredericksburg's 2024 one-second changes over 20 nT fall in 21 clusters,
+  each set against Tucson, Newport and Bay St. Louis at the same minutes: all local, none the field's; they made most
+  of its leaves at 9 and 10. Taken out by a rule set before the rerun: C1 held (Boulder as before), C2 to C5 killed.
+  Cleaned, Fredericksburg settles at 10.28 at one act a second and steps 1.22 a tenth of the rate over one to thirty
+  seconds, not run 8's 0.90; walks read by the cycle step 0.63 to 1.00 from one step set to the next, so run 8's "as
+  its own walk does" does not stand. §4's last field sentence, C4.32 to C4.35 and CLAUDE.md's R1810 walk clause rest on
+  the uncleaned data; put to Tom, not changed.
 - **BYT run 9, the field alone: why the field's step is a walk's** (25 Dec 2026; Tom: "Plan that test"; predictions
   fdac427; `plans/byt-plan.md`): the candidate, found on run 8's data, is the mean time between the field's leaves of a
   slot, shrinking about as a walk's does. On 2023, before any cycle ran, Z1 and Z2 were killed as planned; then
@@ -15193,6 +15201,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   0.18 degrees in still air and 0.40 at most, so crossings go long and short by turns, and a pace from the last one spoils
   every wait after. A there-and-back cancels it: 0.9 to 5.2 of 512, against 3.6 to 7.1 as planned. An account of the failure
   and no prediction met. No ruling, nothing in the paper, no new number.
+- **SWB run 3 planned** (25 Dec 2026; Tom: "yes"; `plans/swb-plan.md`, `runs/swb/run3.py`). The there-and-back rule, said
+  beforehand and put to thirteen string pendulums seen by a camera, not yet fetched (Zenodo 15569631). Home is at the app's own
+  zero, which on the two swings opened is off by 0.2 and 0.9 degrees. S1: there and back the miss is at most half that by one
+  crossing. S2: three crossings do worse than two, being odd. S3: by five there-and-backs keeping beats waits set
+  beforehand. S4: it needs no middle known. S5: 3 to 11 places of 512. With the zero made right S1, S2 and S4 fail in all 24
+  made samples. The usual account gives every number. Not run; no ruling.
+- **SWB runs 4 and 5** (25 Dec 2026; Tom: "yes, run the crane test"; `plans/swb-plan.md`, `runs/swb/run4.txt`, `runs/swb/run5.txt`). The
+  there-and-back rule on a load swinging under a crane (Zenodo 23877854), predictions pushed before any angle was read. Since a
+  poor clock alone favours two crossings over one, the test put the middle off on purpose. Run 4, 0.22 m, void: 31 swings had
+  room where 12 to a width were wanted; after the fact the rule holds on 315. Run 5, 0.32 m, unopened, six reads, 100 swings
+  from 37 commands: U1 to U5 stand. Middle out by 1/50 of the width: 2.9 and 4.1 of 512 there and back, 18.4 and 16.9 by one
+  crossing. Out by 1/20 both fail, so the pace needs no middle and the reads do. With the pace right keeping holds six and
+  five bits of six, waits set beforehand four. The usual account gives all of it. No ruling, nothing in the paper, no new number.
 - **R1865 recorded** (25 Dec 2026; Tom: "yes"): *Reads and Writes* §5 "A fall toward a sheet" new, after "Home as a
   wall"; the opening of §5, "A step that grows" (the third root) and "Home as a wall" follow it, and so does the open
   question on what starts the next read; C5.54 new, C5.48 and C5.51 put right; the state page; both rules files.
