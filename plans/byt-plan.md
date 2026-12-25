@@ -472,3 +472,85 @@ at 11 or more for 6 to 12 percent of the time, against 75 to 87 percent at ten a
 in 2024, and Fredericksburg's field in this stretch is busier than in February 2025, so how much of the difference is
 the rate and how much the field is not settled by this run. Two stations; each over its longest clean stretch, not the
 whole year; the bad-value threshold chosen after run 5 was seen. The account's 70 hours are February 2025's.
+
+
+## Run 6 plan: the read rate on one span (25 Dec 2026, before the run)
+
+*Tom: "Plan the rate test", to reading the 2024 seconds against every tenth second. Written before either cycle was run
+at one read in ten seconds; the data are run 5's, already fetched and checked, and run 5b's printed shares are used
+below.*
+
+**The question.** Runs 4 and 5 read the field at ten a second and at one a second in different months, so how much of
+the level between them is the rate was not settled. Here the same stretches of 2024 as run 5 (Boulder 1 January to 8
+July, Fredericksburg 17 April to the year's end, the bad values treated as flagged as in run 5b) are read at one act a
+second and at one act every ten seconds, the second taking every tenth second's value. If the read rate moves only the
+writing's limit, the two settle at the same depth once the writing does not bind; if the cycle's own time to win back a
+level sets the depth, the slower read settles lower; a walk read ten times less often would settle 0.83 bits lower.
+
+**Worked first.** Holds to win one unit: 79,682 at depth 8, 318,728 at 9, 1,274,915 at 10; at one read in ten seconds
+9.2, 36.9 and 147.6 days. With no miss the slower read reaches 9 in 12.3 days and 10 in 49.2; the stretches are 189.8
+and 258.4 days, so their second halves start on day 94.9 and 129.2. From run 5b, the field leaves a 10-slot in a median
+of 702 hours (29 days) at Boulder and 137 hours (5.7 days) at Fredericksburg, and a 9-slot in 813 and 301 hours (34 and
+12.5 days). The account: at Boulder the slower cycle wins 0.20 of a unit in 29 days at 10, waits 29.6 days at 9 after a
+miss, and is at 10 for about half the time; at Fredericksburg 0.14. So its mean should lie about 0.5 below the one-a-
+second mean at Boulder and 0.7 at Fredericksburg, before the drops below 9 the account leaves out. The cycle's measure,
+the deepest slot more than half of starts stay in for the time to win back the level below: at 9 against 9.2 days,
+which both fields' medians exceed (34 and 12.5 days); at 10 against 36.9 days, which both fall short of (29 and 5.7);
+so 9 at both, against 10 at one a second.
+
+**Measured.** `runs/byt/byt6.py`: run 5's files, checked against `runs/byt/obs5.sha256`, each station over its stretch
+with run 5b's treatment of flagged and bad values; run 2's cycle at one act a second and on every tenth value; the mean
+depth and the shares at each depth over the stretch's second half, the same days at both rates; for the slower read,
+from 2,000 evenly spaced starts (the last 3,187,280 seconds, 36.9 days, before the end), the share of starts that do not
+leave an n-slot within ten times W(n − 1) seconds, for n = 8, 9, 10, and d_c10, the deepest n at which it exceeds one
+half.
+
+**Predictions:**
+
+- **U1 (the rate moves the depth).** At each station the second-half mean depth at one read in ten seconds is lower
+  than at one a second by at least 0.25. Moving only the writing's limit gives 0, a walk 0.83, the account 0.5 and 0.7;
+  0.25 is a choice.
+- **U2 (the cycle's measure at the slower rate).** d_c10 is 9 at both stations. Both are near the line: Boulder's
+  field leaves a 10-slot in a median 29 days against 36.9, Fredericksburg's a 9-slot in 12.5 against 9.2.
+- **U3 (the writing does not bind).** At one read in ten seconds the cycle first reaches 10 before the second half
+  begins, at each station.
+
+**Kills.** U1: on one span the slower read settles where the faster does, and the read rate moves only the writing's
+limit after all. U2: the cycle's measure is not 9 at the slower rate. U3: the comparison is writing-bound and U1's
+verdict cannot be read as the rate's.
+
+**What it cannot show.** Two stations, one stretch each; the slower stream is every tenth value, not an average of ten;
+the account's times are medians of run 5b, its drops below the level are left out; a walk is not run beside it.
+
+### Run 6 (25 Dec 2026)
+
+`python3 -I runs/byt/byt6.py <dir> | diff - runs/byt/run6.txt`, reproduced by diff, on run 5's files. **U1, U2, U3 held.
+On one span, read ten times less often, the cycle settles lower: by 1.00 at Boulder and 0.71 at Fredericksburg, near 9
+where one a second holds it near 10; the read rate moves the depth, through the cycle's own time to win back a level.**
+
+| station | rate | first at 10 | 2nd half mean | at 11 or more | at 10 | at 9 | at 8 or less |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Boulder | 1/s | 4.9 days | 9.912 | 0.057 | 0.833 | 0.082 | 0.028 |
+| Boulder | 1/10 s | 67.7 days | 8.914 | 0 | 0.190 | 0.575 | 0.236 |
+| Fredericksburg | 1/s | 6.4 days | 9.869 | 0.172 | 0.540 | 0.274 | 0.015 |
+| Fredericksburg | 1/10 s | 71.9 days | 9.158 | 0 | 0.205 | 0.748 | 0.047 |
+
+- **U1 held.** The second-half mean is lower at one read in ten seconds by 0.998 and 0.711, against at least 0.25.
+- **U2 held.** At the slower rate more than half of starts stay in a 9-slot for 9.2 days (0.882 and 0.701), and fewer
+  than half in a 10-slot for 36.9 days (0.426 and 0.129): d_c10 is 9 at both, against 10 at one a second (run 5b).
+- **U3 held.** The slower read first reached 10 on day 67.7 and 71.9, before the second halves began (days 94.9 and
+  129.2); neither reached 11.
+
+**Against the plan's account.** It gave a drop of about 0.5 at Boulder and 0.7 at Fredericksburg. Fredericksburg's
+0.71 is as given; Boulder's 1.00 is twice it, and more than a walk's 0.83: at the slower rate Boulder's cycle was at 10
+for 0.19 of the time where the account gave about half, and at 8 or less for 0.24, which the account leaves out. The
+account's Boulder figure was wrong; why Boulder dropped further than its field's medians gave is not looked at.
+
+**What it shows.** Read on one span, the rate moves the depth, by 0.7 to 1.0 of a level for a tenth of the rate, as the
+cycle's measure says: the slower read needs ten times as long to win back a level, and from most starts the field does
+not stay in a 10-slot that long. The day's measure, 11, names no rate and cannot say this; where the cycle settles on
+the field is told by the field's time in a slot against the cycle's own time at the rate it reads.
+
+**What it is not.** Two stations, one stretch each; the slower stream is every tenth value, not an average of ten; one
+ratio of rates; a walk is not run beside it, so whether a swing and a walk part in how the depth moves with rate is not
+asked.

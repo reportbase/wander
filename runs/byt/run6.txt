@@ -1,0 +1,19 @@
+BOU: stretch day 0.00 to 189.76, 16395568 seconds, second half from day 94.88
+   1/s  : acts 16395568; first at 9, 10, 11: 106218, 424947, 2460853 (days 1.2, 4.9, 28.5); max 11; end 10
+          2nd half: mean 9.912; at 11 or more 0.0569; at 10 0.8329; at 9 0.0821; at 8 or less 0.0281
+   1/10s: acts 1639557; first at 9, 10, 11: 182334, 585050, -1 (days 21.1, 67.7, -); max 10; end 9
+          2nd half: mean 8.914; at 11 or more 0.0000; at 10 0.1899; at 9 0.5745; at 8 or less 0.2356
+   slower read, depth  8: +- 314.9 nT  not left within 10 W(7) =    2.3 days: 0.981
+   slower read, depth  9: +- 157.4 nT  not left within 10 W(8) =    9.2 days: 0.882
+   slower read, depth 10: +-  78.7 nT  not left within 10 W(9) =   36.9 days: 0.426
+   d_c10 9; mean at 1/s minus mean at 1/10s: 0.998
+FRD: stretch day 107.62 to 366.00, 22323600 seconds, second half from day 236.81
+   1/s  : acts 22323600; first at 9, 10, 11: 106218, 552364, 5278195 (days 1.2, 6.4, 61.1); max 11; end 10
+          2nd half: mean 9.869; at 11 or more 0.1718; at 10 0.5400; at 9 0.2736; at 8 or less 0.0146
+   1/10s: acts 2232360; first at 9, 10, 11: 118975, 620983, -1 (days 13.8, 71.9, -); max 10; end 10
+          2nd half: mean 9.158; at 11 or more 0.0000; at 10 0.2049; at 9 0.7478; at 8 or less 0.0473
+   slower read, depth  8: +- 308.6 nT  not left within 10 W(7) =    2.3 days: 0.978
+   slower read, depth  9: +- 154.3 nT  not left within 10 W(8) =    9.2 days: 0.701
+   slower read, depth 10: +-  77.1 nT  not left within 10 W(9) =   36.9 days: 0.129
+   d_c10 9; mean at 1/s minus mean at 1/10s: 0.711
+U1 held U2 held U3 held

@@ -13923,6 +13923,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **BYT run 6: the read rate on one span** (25 Dec 2026; Tom: "Plan the rate test"; predictions 3d479b2;
+  `plans/byt-plan.md`): run 5's 2024 stretches at Boulder and Fredericksburg read at one act a second and at one in ten
+  seconds; U1 to U3 held. The slower read settles lower by 1.00 and 0.71 (second-half means 8.91 and 9.16 against 9.91
+  and 9.87), its cycle's measure 9 against 10: on one span the read rate moves the depth. The plan's account gave 0.5
+  at Boulder and was wrong there; Boulder's drop is more than a walk's 0.83.
 - **R1810 extended: the cycle's own time, not the day** (25 Dec 2026; Tom, of the sentence offered in the chain's
   thirteenth update, "Add and record"): §4 "Whether K is too small is physics' to say" adds that which depth the cycle
   settles at is told by its own time to win back the level below, not by the day, the field read once a second holding

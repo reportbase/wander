@@ -249,7 +249,9 @@ predictions 6d3b839, amended before the run d0d3150 for flagged runs over a day,
 values): 2024 at Boulder (1 January to 8 July) and Fredericksburg (17 April to the year's end), one second, not
 committed, checked against `obs5.sha256`; T1 to T4 held: read once a second for long enough, the cycle settles near 10,
 set by its own time to win back a level, not at the day's 11. Scripts `byt5.py` (as planned, `run5.txt`) and `byt5b.py`
-(corrected, `run5b.txt`), both reproduced by diff.
+(corrected, `run5b.txt`), both reproduced by diff. Run 6 (Tom: "Plan the rate test"; predictions 3d479b2): run 5's stretches read at one act a second
+and at one in ten seconds; U1 to U3 held: on one span the slower read settles lower, by 1.00 and 0.71, near 9, its
+cycle's measure. Script `byt6.py`, output `run6.txt`, reproduced by diff.
 
 *`docs/keep-the-case.md` (24 Dec 2026, Tom: "yes, shorten the keep the case section").* The October text of `CLAUDE.md`'s
 "keep the case" section, moved word for word, with a list of what later rulings changed in it. `CLAUDE.md` keeps the
