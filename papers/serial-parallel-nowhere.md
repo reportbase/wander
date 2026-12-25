@@ -15008,6 +15008,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   half the step it is ¼, 1/16, …, 1/15 in all. Were home the middle of a place, a still thing would give a step of
   nothing and the rule no width. K held at 32 keeps nearer than the K found, by the root mean square, for all three ways
   the page's thing moves. No ruling, no new number (R1698).
+- **WSC plan** (25 Dec 2026; Tom: "I have an idea that it will be empirically persuasive."; then "Write the test plan", to
+  an exception to R1698 for this one test; `plans/wsc-plan.md`, `runs/wsc/size.py`). R1857's rule for the write against
+  the standard coder of signal engineering (IMA ADPCM) on six recorded streams at the same counted bits. The two are one
+  machine with two tables of multipliers, ½(i + ½) and 1.1 to a power. Sized on made-up streams before any data were
+  opened: R1857's rule keeps farther than the standard by 0.2 to 0.8 bits a read for most things that move, nearer where
+  a thing jumps far, and farther than the mean of ten steps for every one, by 1.2 for a bell's moves. The price of a
+  width that follows one step is worked: half the log₂ of the steps' mean square less their mean log₂, 0.92 for a bell.
+  The claim on trial, that it is the better coder, is expected to fail. Left for Tom: R1857's account says the mean of
+  steps is the better *only* where few places are kept, and by bits it is the better for a moving thing whatever places
+  there are. Not run; no ruling, no new number (R1698).
 - **R1857 recorded** (25 Dec 2026; Tom: "Work out one rule", then "Record the ruling"): *Reads and Writes*' first
   page, the write's third clause, half as wide as home's last step; two rows of its table; §5 "Half the last step",
   new, after "The width by many steps"; C5.46; the state page; both rules files; `follow.html` runs it.
