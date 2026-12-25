@@ -355,3 +355,53 @@ and is pushed back within hours.
 **What it is not.** One month, two stations; |B| of the variation vector, not the adjusted F; the walk is the law's, not
 run beside it. That a faster read of a swing finds the same range is close to obvious; what was tested is that the cycle
 does not settle past it.
+
+
+## Run 5 plan: is the day the right time to set the field's depth by? (25 Dec 2026, before the run)
+
+*Tom: "yes", to planning a test of whether the day is the right time to set the field's depth by. Written before 2024's
+data were fetched; one hour of 1 June 2024 at Boulder and Fredericksburg was fetched to see that one-second F is served
+for the year, and was not looked at further. The account below was worked after run 4, on run 4's data; there it is a
+check, not a prediction.*
+
+**The question.** Run 3 set the field's own depth by a day: the deepest slot that more than half of starts do not leave
+within 86,400 seconds. The day was a choice. The cycle has a time of its own: at depth n it wins one unit of credit in
+(1 − J)/J holds, J = J(2^n), and a miss costs a level and a unit. So after a miss from n + 1 it waits at n until it has
+won that unit back, less what it won while at n + 1. If that is the time that matters, the depth the cycle settles at is
+the deepest n at which the field stays in an n-slot for longer than the cycle needs to win back the level below, and it
+depends on how often the field is read, where the day does not.
+
+**Worked first.** Holds to win one unit: 318,728 at depth 9, 1,274,915 at 10, 5,099,662 at 11; at one act a second 88.5
+hours, 354 hours (14.8 days) and 59 days; at ten a second a tenth of that. On run 4's data at ten a second the field
+stays in an 11-slot about 70 hours (run 3's median time to leave from the middle, 74.7 and 68.6 hours; the cycle's own
+stays at 11 there, 72.2 and 70.6 hours). In 70 hours at ten a second the cycle wins 0.49 of a unit at 11, so after the
+miss it waits 0.51 × 35.4 = 17.9 hours at 10: at 11 or more a share of 70/(70 + 17.9) = 0.80, against 0.866 and 0.754
+measured; its stays at 10 were 22.6 and 25.7 hours. At one a second it wins 0.05 of a unit in 70 hours and waits 337
+hours at 10: a share at 11 of 0.17. So read once a second for long enough that the writing does not bind, the cycle
+should settle at 10, not at the day's 11: the depth is set by the field's time in a slot against the cycle's own time,
+and the read rate moves both the writing's limit and, by one level here, the depth.
+
+**Measured.** `runs/byt/byt5.py`: F at Boulder and Fredericksburg, all of 2024 (366 days, 31,622,400 seconds), one-second
+adjusted data from `geomag.usgs.gov`, fetched in half-month files (1st to 15th, 16th to the end), read as a share against
+its median; a flagged value takes the one before, and a gap of more than a day is dealt with by an amendment before the
+run, as in run 3. From 2,000 evenly spaced starts (the last start 1,274,915 acts before the end), for depths 8 to 13: the
+share of starts that do not leave an n-slot within a day, and within W(n − 1), the holds to win a unit at n − 1. d_day
+is the deepest n at which the first share exceeds one half (run 3's measure); d_c the deepest at which the second does.
+Run 2's cycle on the whole year at one act a second.
+
+**Predictions:**
+
+- **T1 (the day's measure).** d_day is 11 at both stations, as in February 2025.
+- **T2 (the cycle's measure).** d_c is 10 at both stations: more than half of starts stay in a 10-slot for 88.5 hours,
+  fewer than half in an 11-slot for 14.8 days.
+- **T3 (where the cycle settles).** The cycle's mean depth from 1 March to the year's end is at least 9.5 and below
+  10.5 at each station: nearer d_c than d_day. The midpoint 10.5 is a choice; the account gives about 10.2.
+- **T4 (how often at the day's depth).** Over the same span the cycle is at 11 or more for less than 0.35 of acts at each
+  station. The account gives 0.17 from February's 70 hours; the factor 2 is a choice.
+
+**Kills.** T1: the day's measure moves in another year. T2: the cycle's measure is not 10 at one a second. T3 or T4: the
+cycle settles at the day's depth when read once a second for a year, and the cycle's own time is not what sets it.
+
+**What it cannot show.** One year, two stations, one rate over the year; the account was found after run 4, and its 70
+hours are February's, not 2024's; it leaves out misses at 10 and drops to 9, which storms bring. Whether the account holds
+for a walk is not asked.
