@@ -10643,6 +10643,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1853** (25 Dec 2026; Tom, of the wording offered: "yes, record the halvings ruling and correct those three").
+  **The quantization loss is the steps home has not yet taken. After a read of K, home at the middle of the place
+  kept, each further halving is one bit and one step, and what the read holds, one less the loss, is the product of
+  cos² of every step still to come. Each bit is a whole bit and brings about a quarter of what the last one did, so
+  the loss is finite though the bits have no end. What is held is a number of the count's over the whole's total
+  squared, so π comes in only with the whole. The loss is how wide the gap is between the discrete and the
+  continuous, and the cycle is what goes across it. Say this of a sharp read and a thing that holds still. The
+  mathematics is Viète's and Kac's; the reading is ours, on a thin search.** With it, R1845, R1846 and R1848 are put
+  right. One step as large as the thing's own move tells it as closely as the whole record by the widest it can be
+  out, and on the mean where its moves follow a bell or the answer leans widely. It is the best step in one sense,
+  the mean of d · g(d), and at K = 2. On R1804, R1847.
 - **R1851** (25 Dec 2026; Tom: "if there is a be standard term for j use that instead of j"). **What a read of K
   even places misses, 1 − sinc²(π/2K), is the quantization loss, and no longer J.** It is the standard term for the
   information lost by telling something in slots. J is one of the common letters for the Fisher information, which
@@ -14836,6 +14847,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   heads ("The quantization loss", "The loss in an aggregate", "The loss and the count of facings"), as has "The
   coarse end can be the loss's"; the state page, the claims, `CLAUDE.md`'s short lines and the map follow. No claim
   moved.
+- **R1853 recorded, and R1845, R1846 and R1848 put right** (25 Dec 2026; Tom: "yes, record the halvings ruling and
+  correct those three"): *Reads and Writes* the first page, §4's pointer, §5 "The loss is the steps still to come",
+  new, and the conditions in "How much of the record is enough", "A grain of dust" and "An answer that leans";
+  claims C5.35, C5.39 and C5.42; `runs/moving-record/jumps.py`, new. The faults were found by a second Claude that
+  worked the claims from scratch. R1846 needed only its own condition said.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

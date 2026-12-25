@@ -117,14 +117,16 @@ it is exact or classical.
    the thing's, and is put in with it.
 
 Say first that the place it is in is kept for certain. For a thing that holds still, then, the steps halve, and each
-further read of a pair leaves one bit, whatever K is. For one that moves they settle at its own move. Home and its
-last step tell the thing as closely as the whole record would, and nothing else need be kept. That is worked out for a
-thing that moves at most half a slot between reads (§5).
+further read of a pair leaves one bit, whatever K is. A read's quantization loss is just these steps, not yet taken
+(§5, "The loss is the steps still to come"; R1853). For one that moves they settle at its own move. Told by how far
+out the thing can be at the most, home and its last step do as well as the whole record would, and nothing else need
+be kept. That is worked out for a thing that moves at most half a slot between reads (§5).
 
 *An answer may lean* (§5, "An answer that leans"; R1848). Nothing said of the read asks how sharply a place is kept,
-so long as the lean is alike at every place. For a thing that moves, the step as large as its own move is still the
-best, and home only stands farther off. A sharp answer is a limit. It is wanted of a thing that holds still and is to
-be told without end, and by the stretch.
+so long as the lean is alike at every place. For a thing that moves, one step as large as its own move still serves a
+read that tells only which side of home it is on. It is the best step in one sense and not in every one (§5), and home
+stands farther off. A sharp answer is a limit. It is wanted of a thing that holds still and is to be told without end,
+and by the stretch.
 
 *The stretch in place of the step.* The last kept place can be laid over the whole again, the *handover*, and each
 read then leaves log₂ K bits. The places before it can be dropped. This needs a stretch, which no move is, and of a
@@ -166,7 +168,7 @@ is worked out, and what is open. The open cells are where to push.
 | **Nothing keeps a place** | Reads, with no record, no order and no cycle. | §4, §5; by definition | What does the keeping in general (R1713). |
 | **A place kept, and the next read not taken from it** | A row of reads that stand alone. With their homes set beforehand, n of them tell a thing that holds still on a pair's ring to log₂ nK bits at most, where what is kept, setting each next read, gives a bit a read or more, without end. | §5, "What the next read is" (R1831); exact | What in the world makes a next read start from what was kept. |
 | **The last place alone kept, and nothing stretched** | Homes that go half a slot to and fro, 2K places at most. A thing that holds still on a pair's ring is told to log₂ 2K bits by the second read and no better after. One that moves a sixth of a slot or more a read is told to a width at most twice what the whole record gives. | §5, "What the next read is", "How much of the record is enough" (R1836, R1845); exact | With home's last step kept too, one rule tells either kind as the whole record does (§5, "One rule for the step"; R1847). What in the world takes each step half way to the thing's own move, or stretches a place. A grain of dust makes a step that is always the same (§5, "A grain of dust"; R1846), and a layer that breaks at its middle one that halves (§5, "A layer that breaks"; R1849). |
-| **No sharp answer**, the place a thing is in kept only more often than another | All that is said of the read. For a thing that moves, the same best step, its own move. Of a thing that holds still, no bit at every read: what is left falls as the root of the number of reads, by steps that shrink as one over the act. The stretch soon runs out. The quantization loss is the least a read misses, and no longer all it misses. | §5, "An answer that leans" (R1848); the best step exact, the rest computed or classical | How one answer comes to be left when it leans (§15). |
+| **No sharp answer**, the place a thing is in kept only more often than another | All that is said of the read. For a thing that moves, the same one step, its own move, where a read tells only the side of home. Of a thing that holds still, no bit at every read: what is left falls as the root of the number of reads, by steps that shrink as one over the act. The stretch soon runs out. The quantization loss is the least a read misses, and no longer all it misses. | §5, "An answer that leans" (R1848); the step exact in the sense given there, the rest computed or classical | How one answer comes to be left when it leans (§15). |
 | **A place kept in part** | A share of a write, held between the two that met. | §4 (R1750); quantum mechanics put in | How one answer comes to be left. |
 | **The 1 not a length** | How a and b stand, and no amount, total, circle or π. | §6 (R1766); by definition | None seen. |
 | **The 1 a wrong length** | Every amount off by the one factor B*/A. | §6, §9 (R1613); exact | None seen. |
@@ -1560,21 +1562,22 @@ it is there.
 
 **The quantization loss** (R1804, R1851). What a read of K even slots misses of the whole is 1 − sinc²(π/2K) (§3,
 "What K slots hold of the whole"): greatest at K = 2, 1 − 8/π² = 0.189, falling as π²/(12K²), each bit taking three
-quarters of what is left, and 0 only in the limit. *Quantization loss* is the standard name for this, the information
-lost by telling something in slots and not exactly; here it is given as a share. Some fields give it in decibels, or
-give what is kept, the quantization efficiency. This is a sharp read's. No read of the same K places, all leaning
-alike, misses less, and one that leans misses more: a half by one photon's law at K = 2 (R1848). Its leading term is
-the variance of a relation lumped into its slot: on the stage the turn is even, so the lumping is an error even over
-one slot of the turn, and its variance is (π/K)²/12 (Bennett 1948; Widrow 1956; that the loss falls exponentially in
-bits, Farias and Brossier 2013). Before the limit the discrete and the continuous are nonetheless exactly the same, at
-the slot edges: each edge is exactly the quantile j/K of the map at every K, the nexus first, at K = 2, and only
-between the edges does the loss lie. And no read notices its own loss: it stays below one of the read's slots at every
-K, 38% of a slot at K = 2 and 4% at K = 21, falling as 0.82/K (a share of information set against a share of weight,
-so a reading). The loss is noticed only against a finer read, one whose slots fall inside the coarser read's; how much
-finer counts as noticing is a criterion, the comparer's, never the read's or the relation space's. The loss is the
-same for every assembly of facings, each being one relation to a read (§2, "One relation"; R1807), and what an
-assembly costs is paid in kept reads, which tell the count of facings only as finely as the loss allows. From here to
-the end of the section there is no new number (R1698).
+quarters of what is left, and 0 only in the limit. It is the steps home has still to take (§5, "The loss is the steps
+still to come"; R1853). *Quantization loss* is the standard name for this, the information lost by telling something
+in slots and not exactly; here it is given as a share. Some fields give it in decibels, or give what is kept, the
+quantization efficiency. This is a sharp read's. No read of the same K places, all leaning alike, misses less, and one
+that leans misses more: a half by one photon's law at K = 2 (R1848). Its leading term is the variance of a relation
+lumped into its slot: on the stage the turn is even, so the lumping is an error even over one slot of the turn, and
+its variance is (π/K)²/12 (Bennett 1948; Widrow 1956; that the loss falls exponentially in bits, Farias and Brossier
+2013). Before the limit the discrete and the continuous are nonetheless exactly the same, at the slot edges: each edge
+is exactly the quantile j/K of the map at every K, the nexus first, at K = 2, and only between the edges does the loss
+lie. And no read notices its own loss: it stays below one of the read's slots at every K, 38% of a slot at K = 2 and
+4% at K = 21, falling as 0.82/K (a share of information set against a share of weight, so a reading). The loss is
+noticed only against a finer read, one whose slots fall inside the coarser read's; how much finer counts as noticing
+is a criterion, the comparer's, never the read's or the relation space's. The loss is the same for every assembly of
+facings, each being one relation to a read (§2, "One relation"; R1807), and what an assembly costs is paid in kept
+reads, which tell the count of facings only as finely as the loss allows. From here to the end of the section there is
+no new number (R1698).
 
 *Two distortions.* A toolbar over an array of N does what the read does, very differently (`two-toolbars.html`). There
 K is the bar's width over a button's, each item stands at its own turn, exact, and what lies past the bar's ends is
@@ -1826,12 +1829,15 @@ width; the edge at home cuts that in half; and the thing then moves up to m eith
 middle to the next by exactly m, toward the side the kept place is on. So one step, always the same, does all the
 whole record does, and home by itself holds all that is needed.
 
-*A thing that wanders* gives the same. With moves at random of spread m, none preferred, one step of m keeps home at
-1.260 m from the thing (root mean square), and the whole record at 1.259 m, give or take 0.002 (computed, m = 1/16).
-By a step of s the mean distance is exactly m · (s/m + m/s)/2, whatever the law of the moves, so long as the thing
-stays in the slots next to home. It is least at s = m, and a step twice too large costs what one twice too small does,
-a quarter more. (The square of the distance d changes on the average by −2sd + s² + m², which in the long run is
-nothing.)
+*A thing that wanders* gives the same if its moves follow a bell. With such moves of spread m, no way preferred, one
+step of m keeps home at 1.260 m from the thing (root mean square), and the whole record at 1.259 m, give or take 0.002
+(computed, m = 1/16). By a step of s the mean distance is exactly m · (s/m + m/s)/2, whatever the law of the moves, so
+long as the thing stays in the slots next to home. It is least at s = m, and a step twice too large costs what one
+twice too small does, a quarter more. (The square of the distance d changes on the average by −2sd + s² + m², which in
+the long run is nothing.) A thing that mostly rests is another matter. Let it move one read in ten, by a bell, with
+the same spread m over all its reads. Then the whole record holds home 1.47 m from it and one step of m only 1.66 m,
+and the best one step, 1.4 m, 1.58 m (computed, `runs/moving-record/jumps.py`). The record can tell that the thing has
+rested, and one step always the same cannot.
 
 *With no step chosen.* Put home at the middle of the last kept place, and the step is half a slot. That tells the
 thing to 1/2 + m, within twice the best once m is a sixth of a slot or more. From half a slot on, no rule for homes
@@ -1861,6 +1867,34 @@ nothing of the next read. What in the world makes such a step is in "A grain of 
 fixed step is the up-and-down method (Dixon and Mood 1948) and delta modulation; that it equals the whole record was
 not found stated, on one search (`runs/moving-record/check.py`; `plans/moving-record.md`). The streams were made for
 it and are no evidence about the world.
+
+**The loss is the steps still to come** (R1853). What a read of K misses (§4, "The quantization loss") is just what
+further reads would bring. After a read home goes to the middle of the place kept. Read again at K = 2, and home goes
+to the middle of one half of that place or the other, a step of π/4K, once right round being 2π. Together the two are
+a read of 2K. And what is held at K is what is held at 2K times cos² of that step, exactly. Go on so, and what is
+held, one less the loss, is the product of cos² of every step still to come: at K = 2, cos²(π/8) cos²(π/16) … = 8/π²,
+or 0.811.
+
+*In ratios* each factor is 1/(1 + T²), the Cauchy's own density, T being half the place about to be cut, as b to a
+from the place's edge: √2 − 1 at K = 2. Each next T is half the last by one square root, T/(1 + √(1 + T²)). So no
+factor has π in it, and only all of them together do.
+
+*Why they multiply.* Where a thing stands in its place is the sum of the steps still to come, each one way or the
+other. If it is as likely anywhere in the place, the sides are even and say nothing of each other: they are bits. A
+step whose side is not told keeps its cosine, and bits that say nothing of each other multiply. So the read and the
+write meet here. Each further bit is a whole bit, and each brings about a quarter of what the last one did. The bits
+have no end, and what they bring adds up to the loss. For a fine read the loss is the sum of the squares of the steps.
+
+*The count over the whole.* What is held is also (K sin(π/2K))² over (π/2)², the total squared: 2 over it at K = 2,
+9/4 over it at K = 3, and from either by square roots at each doubling. The top is the count's, and the bottom is the
+same for every K. In a writer's drawing the top is Archimedes' polygon and the bottom the circle (§6a). So the loss is
+how wide the gap is between the discrete and the continuous, and the cycle is what goes across it, a bit at a time and
+never to the end. Whether this is what the join does (R1704, R1714) is not shown.
+
+*Its limits.* All this is of a sharp read, a thing that holds still, and a small shift of the nexus; a finer pattern
+is lost sooner. The product is Viète's (1593), and that it says the bits are independent is Kac's (1959). The share
+held is the known one for a phase told in 2K places. That the loss is the steps not yet taken was not found on two
+searches (R1806), and there is no new number (R1698; `runs/halvings/check.py`; `plans/halvings.md`).
 
 **A turn gone through again** (R1832). No move stretches a place, but a turn can be gone through more than once. Say
 something turns by t at each go, alike every time, and begins at a known home. After K goes it stands at t ⊕ t ⊕ … ⊕
@@ -1953,8 +1987,10 @@ thing's side with the share (1 + d/w)/2, d being how far off the thing is and w 
 certain. For a thing that wanders by m between acts, m small against w, a step of s keeps the mean of d² at wm · (s/m
 + m/s)/2, exactly while d stays under w. That is least at s = m, where it is wm, and the whole record gives wm too, to
 within a hundredth (computed). So here too one step the size of the thing's own move does as well as the whole record.
-And it goes deeper than one act: a grain whose level is 1,000 electrons stays within 18 steps of it, where one arrival
-leans to a side by one part in 621 for each step off.
+It does so for a thing that mostly rests as well, since by so wide a lean home comes up with it over many reads, and
+its rests and moves even out (computed, w = 30 m, `runs/moving-record/jumps.py`). And it goes deeper than one act: a
+grain whose level is 1,000 electrons stays within 18 steps of it, where one arrival leans to a side by one part in 621
+for each step off.
 
 *Another kind* lets go when it has been pulled far enough, as a block dragged by a spring sticks and slips. If home
 then comes up with the thing, the step is the thing's own move with no number put in, but it tells the thing only as
@@ -1976,10 +2012,13 @@ thing: by one photon's law, a² against b², 0.44 of a bit in place of one.
 *Nor a cycle on a thing that moves.* At K = 2, let g(d) be how much more often the answer is toward the thing than
 away from it, d being how far off it is: 1 if sharp, less if it leans. The thing wanders by m between reads, no way
 preferred, and home goes a step s. Once settled, the mean of d · g(d) is (s + m²/s)/2, whatever the lean, since the
-square of d changes by −2s · d · g(d) + s² + m² on the mean, and in the long run by nothing. That is least at s = m.
-So the sharp read's step and the grain's are one rule. And one step of m does as well as the whole record at each of
-six leans, from sharp to one thirty times m wide (computed). What a wide lean costs is that home stands farther off,
-and that it takes longer to come there.
+square of d changes by −2s · d · g(d) + s² + m² on the mean, and in the long run by nothing. That is least at s = m,
+and m is the best step in that sense. By the mean of d² it need not be: for a bell's moves and a sharp answer 1.05 m
+does better by a five-hundredth, which is nothing, but for a thing that moves one read in ten 1.4 m does better by a
+tenth (`runs/halvings/check.py`, H). And it is of a read that tells only the side: a read of more places can take
+steps of more than one size. So the sharp read's step and the grain's are one rule. And for a bell's moves one step of
+m does as well as the whole record at each of six leans, from sharp to one thirty times m wide (computed). What a wide
+lean costs is that home stands farther off, and that it takes longer to come there.
 
 *What does need it.* A bit at every read of a thing that holds still. There the steps of "One rule for the step" halve
 faster than answers that lean can put home right, and it stops short, 0.04 of a slot off with an edge blurred over a
@@ -5618,6 +5657,8 @@ order, the map from the records and the checklist of what must survive are in `p
   (Brandeis Summer Institute 1962), 181–218. Benjamin.
 - Jaynes, E. T. (1968). Prior probabilities. *IEEE Transactions on Systems Science and Cybernetics* 4(3), 227–241.
 - Jaynes, E. T. (1973). The well-posed problem. *Foundations of Physics* 3, 477–492.
+- Kac, M. (1959). *Statistical Independence in Probability, Analysis and Number Theory.* Carus Mathematical Monographs
+  12. Mathematical Association of America. (Not opened; read of in search summaries.)
 - Kakutani, S. (1944). Two-dimensional Brownian motion and harmonic functions. *Proceedings of the Imperial Academy
   (Tokyo)* 20(10), 706–714.
 - Kargaev, P. and Zhigljavsky, A. (1997). Asymptotic distribution of the distance function to the Farey points. *Journal

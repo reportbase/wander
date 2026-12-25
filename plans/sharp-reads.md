@@ -109,3 +109,7 @@ that moves that is what the cycle is for, sharp or not.
 > so long as the lean is alike at every place. And home's one step, as large as the thing's own move, is the best step
 > however the answer leans. Sharpness is a limit. It is wanted only of a thing that holds still and is to be told
 > without end, and by the handover.
+
+*Put right the same day (Tom: "yes, record the halvings ruling and correct those three"): "the best step however the
+answer leans" is so in one sense, the mean of d · g(d), and of a read that tells only the side; and one step matching
+the record is of a bell's moves or a wide lean (R1848 as it now stands).*

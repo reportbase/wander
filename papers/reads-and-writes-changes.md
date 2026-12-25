@@ -1278,3 +1278,11 @@ state page is unchanged: no premise, limit or item for Tom moved. No new number 
 loss throughout, its standard name. §4's "J, the read's distortion", "J in an aggregate" and "J and the count of
 facings" are now "The quantization loss", "The loss in an aggregate" and "The loss and the count of facings". No
 claim, premise or limit moved.*
+
+*25 December 2026: R1853 (Tom: "yes, record the halvings ruling and correct those three"). §5 gains "The loss is the
+steps still to come", before "A turn gone through again"; the first page and §4 point to it; Kac 1959 is in the
+references. And three rulings are put right after a check from scratch. That one step tells a moving thing as closely
+as the whole record is now said of the widest it can be out, or of a bell's moves, or of a wide lean: a thing that
+moves one read in ten is held 1.47 m off by the record and 1.66 m by one step (R1845, R1846). That the thing's own
+move is the best step is now said in its one sense, and of a read that tells only the side (R1848). C5.35 and C5.39
+follow; C5.42 is new. No premise moved.*

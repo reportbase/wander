@@ -3,6 +3,10 @@ A. held at K = held at 2K x cos^2(home's step), the step pi/4K, from the middle 
    K = 3: held 0.911891   one halving 0.911891   all the steps still to come 0.911891
    K = 4: held 0.949641   one halving 0.949641   all the steps still to come 0.949641
    K = 8: held 0.987215   one halving 0.987215   all the steps still to come 0.987215
+   the same in ratios: 1/(1 + T^2) each, T half the place about to be cut as its edge sees it, halved each time by one square root
+   K = 2: first T 0.414214   product 0.810569
+   K = 3: first T 0.267949   product 0.911891
+   K = 8: first T 0.098491   product 0.987215
 B. held x pi^2, a number had with roots alone, on its way to pi^2 = 9.869604
    K =  2: 8.000000  8
    K =  3: 9.000000  9
@@ -29,4 +33,4 @@ G. the balance of plans/j-write.md for small shares, J over M, by the law of mov
    falling off alike  one place either side as beside home: width 0.505 J/M 0.0213   two: 0.0051
 H. K = 2, sharp, one step s: the mean of d^2 against s, over that at s = m
    a bell's move          0.9: 1.022  1: 1.000  1.05: 0.998  1.1: 1.001  1.2: 1.018  1.4: 1.088  1.6: 1.193
-   jumps one read in ten  0.9: 1.064  1: 1.000  1.05: 0.976  1.1: 0.956  1.2: 0.928  1.4: 0.907  1.6: 0.919
+   jumps one read in ten  0.9: 1.063  1: 1.000  1.05: 0.976  1.1: 0.956  1.2: 0.929  1.4: 0.908  1.6: 0.919

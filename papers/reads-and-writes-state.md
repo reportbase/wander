@@ -55,7 +55,7 @@ Before taking a number, check it is free: `grep -c '\*\*R1234\*\*' papers/serial
   recorded, with its search, in the paper's own words for depth.
 - **Its reader** is an AI model that evaluates it or iterates on it (23 Dec 2026, Tom: "ai is the audience so they can
   evaluate and iterate on it."). The paper's "For the reader" says so at the top, and the claims page serves the
-  evaluator. Every part's claims are on it: the opening's and Part I's 164 rows, Parts II and III's and the Closing's 130.
+  evaluator. Every part's claims are on it: the opening's and Part I's 165 rows, Parts II and III's and the Closing's 130.
 - **Its last stock-take** is `plans/stock-take-4-dec-2026.md` (23 Dec 2026).
 
 ## What is put in
@@ -113,7 +113,8 @@ Each was looked for and is kept as a limit, not closed.
 - Where two numbers tell how two things stand, as with quantum mechanics' amplitudes, the whole of it is not a
   relation space of this kind (R1837). All of a spin's states together are such a whole; with the phase held a and b
   stand there on many rings, one number each (R1839).
-- No read notices its own quantization loss; it is noticed only against a finer read (R1804).
+- No read notices its own quantization loss; it is noticed only against a finer read (R1804). Of a thing that holds
+  still it is the steps home has still to take, a bit each (R1853); of one that moves this is not worked.
 - A facing is bookkeeping (R1817). No read holds how many facings there are or how they are packaged: kept reads tell
   the count, at least n of them, only as finely as the loss allows, K growing as √n to tell it (R1808), and none tell
   the packaging, which is in the key kept with them (R1807, R1823).

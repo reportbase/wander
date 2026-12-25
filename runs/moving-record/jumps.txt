@@ -1,0 +1,5 @@
+how far off home stands before a read, root mean square, in the thing's own moves
+   sharp            a bell                 the whole record 1.259 (+- 0.000)   one step of 1: 1.260, 1.05: 1.259, 1.2: 1.272, 1.4: 1.315
+   sharp            jumps one read in ten  the whole record 1.472 (+- 0.001)   one step of 1: 1.658, 1.05: 1.638, 1.2: 1.598, 1.4: 1.580
+   leaning, w = 30  a bell                 the whole record 5.478 (+- 0.001)   one step of 1: 5.478, 1.05: 5.481, 1.2: 5.524, 1.4: 5.632
+   leaning, w = 30  jumps one read in ten  the whole record 5.476 (+- 0.011)   one step of 1: 5.468, 1.05: 5.471, 1.2: 5.515, 1.4: 5.624
