@@ -2,7 +2,7 @@
 that").* What in the world makes R1845's step. A grain of dust in space does, catching electrons and ions one at a time:
 one of two kept at each arrival, a step always the same, toward where the two come alike. Its answer comes by shares,
 and for such an answer too one step the size of the thing's own move does as well as the whole record. A block that
-sticks and slips is another kind and tells no deeper than one read. Not ruled; a wording is offered. About thirty
+sticks and slips is another kind and tells no deeper than one read. Ruled the same day (R1846). About thirty
 seconds; its output is beside it.
 
 *`plans/moving-record.md`, `runs/moving-record/check.py` (25 Dec 2026, Tom: "yes, work out how much record a moving

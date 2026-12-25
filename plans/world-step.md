@@ -1,8 +1,8 @@
 # Things in the world that make a step
 
 *25 December 2026. Tom, asked whether to look for things in the world that make a step like R1845's: "yes, look for
-things that make a step like that". Not ruled. Script: `runs/world-step/check.py`. Three web searches answered, and one
-paper was read in part.*
+things that make a step like that". Ruled the same day (R1846). Script: `runs/world-step/check.py`. Three web searches
+answered, and one paper was read in part.*
 
 ## What was looked for
 
@@ -48,8 +48,8 @@ record is worth one step the size of the thing's own move, and a step twice too 
 So the grain does as well as anything could where its level wanders by about one charge between arrivals. Where the
 level is slower, its step is larger than the best, and by how much is the same rule.
 
-**It goes deeper than one act.** One arrival tells the level hardly at all. The grain stays within √(w/2) steps of it, 18
-steps where w is 621 (a level of 1,000 electrons). That is the cycle's doing.
+**It goes deeper than one act.** One arrival tells the level hardly at all. The grain stays within √(w/2) steps of it,
+18 steps where w is 621 (a level of 1,000 electrons). That is the cycle's doing.
 
 ## The other kind: things that let go
 
@@ -90,7 +90,7 @@ step go toward the level.
 - The slips: a slider-block experiment on granite (EGU2010-8806) and Kilgore and others (USGS), both only as a search
   gave them.
 
-## A wording offered, not ruled
+## Ruled, 25 December 2026 (R1846)
 
 > Something in the world makes such a step: a thing that gains and loses in equal parts, where what it has gained makes
 > the next of its kind less likely. A grain of dust in space is one, met by electrons and ions. It keeps one of two at

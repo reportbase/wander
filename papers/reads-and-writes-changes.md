@@ -1213,3 +1213,9 @@ the two numbers together that are the least lossless form of the doubling (Rokhl
 added to the references). §4: Kramers has the leaving of one state that holds for another, and not going between them.
 The first page's table: the two correlated normals are of one size. `plans/references-check.md`, "The last three from memory". No
 premise and no number changed (R1698).*
+
+*25 December 2026: R1846 (Tom: "yes, record the ruling and add the grain to section 5"). §5 "A grain of dust", new,
+after "A ridge": what in the world makes a step always the same, its answer coming by shares, and that one step still
+does as well as the whole record. The sentence that nothing in the world was shown to make such a step is taken out,
+and the open question on the next read narrowed to a sharp one of K. C5.37 added; the state page follows. No premise
+moved and no new number (R1698).*
