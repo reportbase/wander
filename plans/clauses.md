@@ -152,7 +152,8 @@ next clause is not ruled.
 
 ## The surface
 
-Ruled 25 December 2026 (R1844; Tom: "yes, record the ruling").
+Ruled 25 December 2026 (R1844; Tom: "yes, record the ruling"; its last sentence, that it is classical, "yes, change
+the last sentence of R1844").
 
 25 December 2026 (Tom: "yes, add it to the first page"). A cold reading of §2 found that its arguments take the places
 of three members to be a surface and that the first page never says so. Asked before adding it whether it has to be

@@ -1192,3 +1192,6 @@ added. The state page is unchanged: no premise, limit or item for Tom moved. No 
 where the places are locally two reads side by side; Salzmann 1969, 1.3, for the rooms; Löwen 2023, §2, for what the
 clause on crossing keeps out. Löwen 1983 is now read on pp. 108–110 and cited for its Theorem 1 directly. C2.32 follows.
 No premise and no number changed (R1698).*
+
+*25 December 2026: R1844's last sentence is now "It is classical (Löwen 1983)" and no longer "Argued, not proved" (Tom:
+"yes, change the last sentence of R1844"). The paper's passages already say so and do not change.*
