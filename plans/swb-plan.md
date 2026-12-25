@@ -207,7 +207,7 @@ the minute the authors keep.
 **Why this one.** The archives were searched for a free swing of one arm from wide to small. No other was found that is
 measured, open and long enough. It is a different pendulum, a different sensor and different people, and it has what
 the first had not: the same width at three rates of dying down. **What it cannot do:** it starts at 44 degrees at most, so the wider
-half of run 1's table is not tested. Under 8 degrees one step of its sensor is over four places of 512, so nothing is said there.
+half of run 1's table is not tested. Under 8 degrees one step of its sensor is 3.7 places of 512 or more, so nothing is said there.
 
 **What has been opened.** The first trials alone, and of them only the widths of the swings, the clock and the sensor's
 step. The second and third trials, thirty swings, have not been opened. (sha256 of the thirty files end to end, by length, then
