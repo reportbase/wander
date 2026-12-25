@@ -1,0 +1,10 @@
+1. No end to the hits: off by 0.430, foretold 0.408
+2. A largest hit, a thousand or a million times the least. Off by, after 100, 1,000, 10,000 hits, and as so many like hits
+        1000: 0.354 0.135 0.044   8 55 521
+     1000000: 0.487 0.444 0.364   4 5 8
+3. The next step from the last alone, s to s/(1 + s), is 1/n in fractions: True
+   so home and its last step, told the side only, are off after 1,000 by 0.0395; the record weighed, 0.0396
+4. Knocked between hits as well. Off by, after 10, 100, 1,000, 10,000 hits
+   by a push of one, which a heavy body feels less     0.414   0.141   0.044   0.014
+   by one in speed, whatever its weight                1.785   5.611  18.440  58.206
+5. The same body, its hits taken in another order: the same speed to the last figure in fractions: True ; so no hit can be told from the body afterwards
