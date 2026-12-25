@@ -61,7 +61,9 @@ paper's figure.
   Four searches; not looked at further.
 - It is paint, and no support for the stage (R1695). No new number (R1698).
 
-## A wording offered, for two sentences of §5
+## Ruled: the wording for §5 and R1852
+
+25 December 2026 (Tom: "yes, correct both").
 
 In place of "Two atoms of one kind on the face of a crystal are the case to think of: … That their hops lean by it is
 expected, and was not looked up.":
@@ -72,5 +74,5 @@ expected, and was not looked up.":
 > other atom, and away from it when nearer (worked out from their curve, `runs/two-atoms/check.py`). So home is told how
 > far off the thing is and not which way, and the two part after a few hundred hops.
 
-And in R1852, "two atoms on a crystal are the nearest, and their answer comes by shares" would become "two atoms on a
+And in R1852, "two atoms on a crystal are the nearest, and their answer comes by shares" is now "two atoms on a
 crystal have the same step, and lean toward a distance and not toward each other".

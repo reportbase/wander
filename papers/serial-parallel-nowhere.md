@@ -14848,6 +14848,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1852 recorded** (25 Dec 2026; Tom: "yes"): *Reads and Writes* §5 "What could fit the step", new, two paragraphs after
   "One rule for the step"; the first page's step, the end of "A layer that breaks" and the Closing's line on the next read
   follow; C5.41 new; the state page; both rules files.
+- **R1852 put right** (25 Dec 2026; Tom, to the two atoms in §5 and in R1852: "yes, correct both"): its last clause,
+  that two atoms on a crystal are the nearest and their answer comes by shares, is now that *two atoms on a crystal
+  have the same step, and lean toward a distance and not toward each other*. The step is measured (Knorr and others
+  2002, copper on copper); the pull goes up and down with distance and is a push close in, so the hops lean toward a
+  ring round the other atom (`plans/two-atoms.md`, `runs/two-atoms/check.py`). The rest of R1852 stands.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

@@ -1284,3 +1284,8 @@ need not be put in as a size, since two kept places in a row can fit the step, o
 the thing can push on the ends of its piece. The first page names the two shares that can stand in its place; the end
 of "A layer that breaks" and the Closing's line on the next read follow. C5.41 added. A swap of one thing put in for
 another, not a saving; no new number (R1698).*
+
+*25 December 2026: the two atoms of R1852 put right (Tom: "yes, correct both"). §5 "What could fit the step" gave two
+atoms on a crystal as the case to think of for a home of the thing's kind, their lean expected. Looked up, the step is
+alike and measured, and the hops lean toward a ring round the other atom and not toward it. The passage's third way
+now has a paragraph of its own. C5.41 follows. No premise or limit moved.*

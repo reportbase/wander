@@ -1880,15 +1880,19 @@ not made by people and not living, was found that does it.
 *Or the thing gives the size.* Say home is a thing of the same kind as the one it follows. If the one goes by hops of
 m, so does its like, and the step is right because the two are alike. With an answer by shares ("A grain of dust",
 below) that is the best such a home can do. How strongly it leans to the thing is still put in, and it keeps no closer
-than that gives. Two atoms of one kind on the face of a crystal are the case to think of: both hop by the crystal's
-own spacing, and such pairs do act on each other at a distance (Fink and Ehrlich 1992, the abstract). That their hops
-lean by it is expected, and was not looked up. Or say each read parts a piece at its middle and keeps the half the
-thing is in, and between reads the thing pushes along any end it meets. The piece then always holds the thing and
-settles at about 0.59 of its move, with nothing told and no shares put in, and its middle is 0.32 of a move from the
-thing, where sides alone, by the step m, give 0.77 (computed). It does better because it is more than a read: a pushed
-end keeps how far the thing has gone. Nothing was found that parts a piece at its middle again and again with the
-thing loose in it. The streams were made for it and are no evidence about the world (`runs/fit-step/check.py`;
-`plans/fit-step.md`).
+than that gives. Two atoms of one kind on the face of a crystal have the step: single copper atoms on copper hop by
+whole spacings of the crystal and no other way (Knorr and others 2002). They do not have the lean. The pull between
+them goes up and down with distance, and close in they push each other off, so the hops lean toward a ring four or
+five hops round the other atom, and away from it when nearer (worked out from their curve, `runs/two-atoms/check.py`).
+So home is told how far off the thing is and not which way, and near 13 kelvin the two part after a few hundred hops
+(`plans/two-atoms.md`).
+
+*Or the thing pushes on the ends.* Say each read parts a piece at its middle and keeps the half the thing is in, and
+between reads the thing pushes along any end it meets. The piece then always holds the thing and settles at about 0.59
+of its move, with nothing told and no shares put in, and its middle is 0.32 of a move from the thing, where sides
+alone, by the step m, give 0.77 (computed). It does better because it is more than a read: a pushed end keeps how far
+the thing has gone. Nothing was found that parts a piece at its middle again and again with the thing loose in it. The
+streams were made for it and are no evidence about the world (`runs/fit-step/check.py`; `plans/fit-step.md`).
 
 **A turn gone through again** (R1832). No move stretches a place, but a turn can be gone through more than once. Say
 something turns by t at each go, alike every time, and begins at a known home. After K goes it stands at t ⊕ t ⊕ … ⊕
