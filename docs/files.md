@@ -761,7 +761,7 @@ eight by abstract, eight through later papers, one not checked (Englert and Berg
 Writes* marked as not opened, and 7 from memory, looked for on the open web and held against the paper: nineteen opened
 at the passage used, one in part, eight by abstract, eleven through later papers. Five put right (two titles, Barbour
 2003 for size, Dickson's three, Hamilton's product); no claim of the series changed. Each entry in the paper's list says
-what was read of it.
+what was read of it. The last three from memory were looked up on 25 December (its last section), and all hold.
 
 *The physics paper's small items put right (24 Dec 2026, Tom: "yes, work through the physics paper corrections").* The 77 left in `plans/physics-paper-check.md`, each checked against its run, plan or *Reads and Writes* first. In `papers/reads-and-writes-physics.md`: the selected point is the single vantage's (R1703); what was said twice is said once (the inverse square in §6.1 and §6.4.1, the disc and the circuits in §7.2, the leftover phase in §8.5 and §11, the number system in §9, told in *Reads and Writes* §5); wrong or loose facts put right (Γτ over eight orders, Euler's split at twenty-four terms, the gold foil 3.2σ below the circle, TTC's 75, the read's short coverage in the brightest bins, five reproductions and not four); any rational pick but 0 and ±1, not any exact one, leaves only the Cauchy unchanged; radiation reaction marked as reached (GWR); §13.2's kinds said; twelve references added. No run was made and no run's record changed.
 
