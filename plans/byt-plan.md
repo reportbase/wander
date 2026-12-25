@@ -571,13 +571,14 @@ What does part them is a storm: Boulder's second half (4 April to 8 July) holds 
 from 506 nT below the median to 488 above; Fredericksburg's (24 August to 31 December) has none larger than 262 nT, from
 175 below to 133 above.
 
-**Worked first.** A slot's half-width at depth n is π·m·2^−(n+1): about ±630 nT at 7, ±315 at 8, ±157 at 9, ±79 at
-10. Boulder's storm day leaves an 8-slot about any pivot within 190 nT of the median, so a cycle at 10 falls one level
-an act until its slot holds the swing: to 7 or less. Fredericksburg's largest days stay inside an 8-slot about a pivot
-within 130 nT of its median. A miss costs a level and a unit, so climbing back from 7 to 10 takes W(7) + W(8) + W(9)
-holds with no miss: 4.84 days at one a second and 48.4 days at one in ten seconds. In Boulder's second half of 95 days
-that is about half the span at the slower rate and a twentieth at one a second: the storm costs the slower read ten
-times the time, and by the law about 11.5 days of it at 8 or less with no further miss, half the 22 measured.
+**Worked first.** A slot's half-width at depth n is π·m·2^−(n+1): about ±630 nT at 7, ±315 at 8, ±157 at 9, ±79 at 10.
+Boulder's storm day spans 993 nT, wider than an 8-slot's whole 630, so it leaves an 8-slot wherever the pivot stands,
+and a cycle at 10 falls one level an act until its slot holds the swing: to 7 or less. Fredericksburg's largest days
+stay inside an 8-slot about a pivot within 130 nT of its median. A miss costs a level and a unit, so climbing back from
+7 to 10 takes W(7) + W(8) + W(9) holds with no miss: 4.84 days at one a second and 48.4 days at one in ten seconds. In
+Boulder's second half of 95 days that is about half the span at the slower rate and a twentieth at one a second: the
+storm costs the slower read ten times the time, and by the law about 11.5 days of it at 8 or less with no further miss,
+half the 22 measured.
 
 **Measured.** `runs/byt/byt7.py`: run 6's data and treatment, both rates, both stations. In each second half: the
 lowest depth at each rate and the day it is first reached; at Boulder, the window from 10 May for 49 days (48.4
