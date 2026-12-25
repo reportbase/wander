@@ -83,6 +83,13 @@ steps not yet taken; the mathematics Viète's and Kac's. The script also runs ag
 checked the J notes (E to H; a minute). Ruled the same day (R1853), with R1845, R1846 and R1848 put right;
 `runs/moving-record/jumps.py` (ten seconds) sets one step against the whole record for a thing that mostly rests.
 
+*`plans/home-goes-on.md`, `runs/home-goes-on/check.py` (25 Dec 2026, Tom: "Work it out").* What becomes of the write if
+home does not stay between reads but takes its last step again. A thing that goes round steadily is then told exactly as
+one that holds still. It takes a ratio under ⅔ of the change in home's step where the first page needs only a comparison,
+closes in at about 0.85 of a bit a read against 1½, and loses twice as much on moves by chance. By the half the largest
+of three misses shrinks to ⅚ every three reads at the worst (argued). It came from `swing.html`, whose home is always one
+move behind. Not ruled, and the paper was not changed; no new number (R1698).
+
 *`plans/any-part.md`, `runs/any-part/check.py` (25 Dec 2026, Tom: "Work it out").* Whether the next read's places have
 to be a fixed part of home's last step. They do not: any part, another at every read, if none is over one line under
 2, with the argument, the worst moves and parts together can do, and why K stays at 2 from a ratio of 1.6. It offers
