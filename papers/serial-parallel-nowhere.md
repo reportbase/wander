@@ -11305,6 +11305,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   steps 0.6 to 1.0 a tenth of the rate from one step set to the next: never measure a stream's step against one walk's";
   the full rule says the same and that a station's unflagged one-second changes over 20 nT are taken for local until
   another station shows them. No new number (R1698).
+  Corrected 25 Dec 2026 (Tom: "Fix and record", after BYT run 5c): C4.32's Fredericksburg figures, read with its local
+  bursts in, mean 9.69 and at 11 or more 0.121, become the cleaned 10.05 and 0.210 (`runs/byt/byt5c.py`), with run 5b's
+  kept in a clause; the cycle still settles near 10 at both stations. §4 gives no figures and is not changed; the
+  thirteenth chain update has a Fixed note. No new number (R1698).
 - **R1809** (24 Dec 2026; Tom: "what if every relation space needs a reader that writes it.  every read is throttled to
   a k so that j is not distorted more than allowed by the aggregation.", offered 23 Dec and held; of the split offered
   after the chain was brought up to date, "split it"; of the wording offered, "Add and record"). Ruled as a conditional.
@@ -14055,6 +14059,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **C4.32 fixed to the cleaned figures** (25 Dec 2026; Tom: "Fix and record"; R1810): Fredericksburg's mean 9.69 and
+  share at 11 or more 0.121 become run 5c's 10.05 and 0.210; §4 unchanged.
 - **BYT run 5c: run 5b on the field cleaned of local bursts** (25 Dec 2026; Tom: "Rerun run 5b"; predictions 46ad20e;
   `plans/byt-plan.md`): U1 to U4 held. Boulder is as run 5b; Fredericksburg's cycle at one act a second settles at a
   mean of 10.051 from 60 days in, not 9.689, at 11 or more 0.210 of the time, not 0.121, still near the account's 10.

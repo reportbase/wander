@@ -1528,3 +1528,8 @@ head of §5 now names this one and the two before it. The first page is not chan
 "What gives way", and C5.63 is added. The open question in the first page's row for no beat between reads is answered
 there, and what is left open is the beat. "When the thing has gone a place" no longer gives the dragged block as its
 case, since that goes only part of the way. No new number (R1698).*
+
+*25 December 2026: C4.32 read without the bursts (Tom: "Fix and record"; R1810). BYT run 5c reran run 5b with
+Fredericksburg's local bursts taken out (C4.36): the cycle there settles at a mean of 10.05, not 9.69, and is at 11 or
+more 0.210 of the time, not 0.121; Boulder's are unchanged. C4.32 gives the cleaned figures and keeps run 5b's in a
+clause. The paper's text is not changed: §4 gives no figures, and "near 10" holds at both stations.*

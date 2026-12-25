@@ -588,6 +588,11 @@ until then the paper stands as ruled.
 
 **Added** (25 Dec 2026, Tom: "Add and record"): the sentence is in §4, recorded under R1810, with C4.32.
 
+**Fixed** (25 Dec 2026, Tom: "Fix and record", after BYT run 5c): Fredericksburg's figures above, 9.69, 0.121 (12
+percent) and 0.409, were read with its local bursts in (C4.36). Cleaned, the cycle there is at a mean of 10.05, at 11 or
+more 0.210 of the time and at 9 or less 0.152; Boulder's are unchanged. It still settles near 10 at both. C4.32 gives
+the cleaned figures.
+
 ## The chain brought up to date a fourteenth time (25 Dec 2026, after BYT run 6)
 
 *Tom: "Update the chain". What moved since the thirteenth update, from the read rate on one span (`plans/byt-plan.md`,
