@@ -1230,3 +1230,5 @@ the other station it still steps 1.07 against 0.81 (`runs/byt/byt11.py`)". Run 1
 back: without the storm's two days it is 0.76. The clause could become: "and at the other station 1.07, which is the
 climb back from its storm: with the storm's two days taken out it steps 0.76 (`runs/byt/byt11.py`, `runs/byt/byt12.py`)".
 That would extend C4.35 and be recorded under R1810. It is Tom's to rule; until then the paper stands as it is.
+
+**Added** (25 Dec 2026, Tom: "Add and record"): the clause in §4 as offered, with C4.35 extended; recorded under R1810.

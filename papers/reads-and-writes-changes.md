@@ -1555,3 +1555,8 @@ whole at its share, set by the share and the number of levels alone, the parts t
 1). The field passage says most of Fredericksburg's 1.22 is where the cycle puts its pivot on a step deeper, 0.89 with
 the pivot set on the value, and that the other station still steps 1.07 (BYT run 11). C4.16 and C4.35 are extended and
 the state page follows. The first page is not changed and nothing new is ruled.*
+
+*25 December 2026: Boulder's step in §4 said to be its storm's (Tom: "Add and record", after BYT run 12). The field
+passage had the other station "still" stepping 1.07 with the pivot set on the value; it now says the 1.07 is the climb
+back from its storm, and that with the storm's two days taken out it steps 0.76. C4.35 is extended. The first page is
+not changed and nothing new is ruled.*

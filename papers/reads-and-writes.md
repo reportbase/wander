@@ -1698,13 +1698,14 @@ levels at once, and it climbs back at its own pace, ten times as slowly at a ten
 Read at one act in one to thirty seconds, the depth steps 1.22 for each tenth of the rate at one station once local
 bursts are taken out, and 1.27 at another with a storm in the span; a walk read so steps 0.6 to 1.0 from one step set to
 the next, so no one walk measures the step (`runs/byt/byt10.py`). Most of the 1.22 is where the cycle puts its pivot on
-a step deeper: set on the value instead, the field steps 0.89, near what its times in a slot give (0.78), though at the
-other station it still steps 1.07 against 0.81 (`runs/byt/byt11.py`). Of five physical systems looked at, two find their
-own count of places, a turning ring of fluid and a crystal's faces, and by different laws (`plans/own-k.md`). A sheet of
-small magnets is told by heat how fine a K it can hold, one over the spread as in the first model, but is handed its K
-by the crystal; a magnetic grain is handed its own; and a flow trapped round a ring keeps the times round and not a K.
-The point is a band in the ring of fluid: up to five counts of waves are steady at one setting, and which one it has
-depends on how it got there (von Larcher and Egbers 2005). All of it is known physics read in these terms.
+a step deeper: set on the value instead, the field steps 0.89, near what its times in a slot give (0.78), and at the
+other station 1.07, which is the climb back from its storm: with the storm's two days taken out it steps 0.76
+(`runs/byt/byt11.py`, `runs/byt/byt12.py`). Of five physical systems looked at, two find their own count of places, a
+turning ring of fluid and a crystal's faces, and by different laws (`plans/own-k.md`). A sheet of small magnets is told
+by heat how fine a K it can hold, one over the spread as in the first model, but is handed its K by the crystal; a
+magnetic grain is handed its own; and a flow trapped round a ring keeps the times round and not a K. The point is a band
+in the ring of fluid: up to five counts of waves are steady at one setting, and which one it has depends on how it got
+there (von Larcher and Egbers 2005). All of it is known physics read in these terms.
 
 *What makes a K found and not handed* (R1811). The two differ in what K is. A handed K is a whole number already in
 the law, as a crystal favours six directions: change the heat or the size and it stays six, held or washed out. A
