@@ -14048,6 +14048,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **Runs 2 to 4's data checked for bursts** (25 Dec 2026; Tom: "Check run 4's data"; `plans/byt-plan.md`,
+  `runs/byt/bursts.py`): by run 10's line, one-second changes over 20 nT. Run 4's ten-a-second data at Boulder and
+  Fredericksburg have none, nor run 2's week at five stations; run 3's Honolulu has one burst, 292 nT for ten seconds on
+  1 February, which made its widest day but leaves its day measure at 10. Nothing in the paper changes.
 - **R1810 corrected: the step is not a walk's** (25 Dec 2026; Tom: "Fix and record", after BYT run 10): §4's run 8
   sentence withdrawn, read with Fredericksburg's local bursts in; it becomes run 10's, the depth stepping 1.22 a tenth
   of the rate cleaned and 1.27 with a storm, walks read so stepping 0.6 to 1.0, so no one walk measures the step.

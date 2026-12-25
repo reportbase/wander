@@ -918,3 +918,20 @@ on run 8. None of it is changed here.
 
 **Fixed** (25 Dec 2026, Tom: "Fix and record"): §4's sentence replaced by run 10's, C4.32 to C4.35 corrected or
 marked, C4.36 added, and CLAUDE.md's R1810 clause and the full rule changed; see SPN, R1810.
+
+### Runs 2 to 4's data checked for bursts (25 Dec 2026)
+
+*Tom: "Check run 4's data". Run 10's line, one-second changes over 20 nT, on the data runs 2 to 4 read; no cycle run, no
+prediction. `python3 -I runs/byt/bursts.py <run 2 dir> <run 3 dir> <run 4 dir> | diff - runs/byt/bursts.txt`, reproduced
+by diff.*
+
+- **Run 4 (ten a second, February 2025): none.** Neither Boulder's nor Fredericksburg's |B| changes by more than 20 nT
+  in any second. What §4 says from it, about 11 bits read ten times a second, stands as read.
+- **Run 2 (1 to 7 January 2025, five stations): none,** College near the auroral zone through the storm of 1 January
+  included.
+- **Run 3 (February 2025): one burst, at Honolulu.** On 1 February at 23:28 UTC its F rises 292 nT above its value
+  within ten seconds and comes back, a change of 237 nT in one second; Boulder and Fredericksburg have no change over 20
+  nT in the month. It is in Honolulu's ten days that run 3 read: its widest day, 321 nT, is the burst's (71.6 without
+  it), and the 0.109 of starts that left a slot at 8 and 9 within a day left at it. Run 3's day measure at Honolulu is
+  10 with it and without it (not within a day at 10: 0.835 with it, 0.901 without; at 11: 0.324 both). C4.30's "10 at
+  Honolulu" stands; no recorded text gives the figures the burst made.

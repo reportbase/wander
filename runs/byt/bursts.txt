@@ -1,0 +1,12 @@
+run 2 BOU: 0 changes over 20 nT in one second, 0 clusters
+run 2 CMO: 0 changes over 20 nT in one second, 0 clusters
+run 2 FRD: 0 changes over 20 nT in one second, 0 clusters
+run 2 HON: 0 changes over 20 nT in one second, 0 clusters
+run 2 SIT: 0 changes over 20 nT in one second, 0 clusters
+run 3 BOU: 0 changes over 20 nT in one second, 0 clusters
+run 3 FRD: 0 changes over 20 nT in one second, 0 clusters
+run 3 HON: 6 changes over 20 nT in one second, 1 clusters; day 1, 23:28, 7 values, largest 237 nT
+run 4 BOU |B| at ten a second: 0 changes over 20 nT in one second, 0 clusters
+run 4 FRD |B| at ten a second: 0 changes over 20 nT in one second, 0 clusters
+run 3 HON day measure, as run 3: widest day 321.0 nT; not within a day 8: 0.891, 9: 0.891, 10: 0.835, 11: 0.324, 12: 0.000, 13: 0.000; deepest over half: 10
+run 3 HON day measure, with run 10's rule (607 values filled): widest day 71.6 nT; not within a day 8: 1.000, 9: 1.000, 10: 0.901, 11: 0.324, 12: 0.000, 13: 0.000; deepest over half: 10
