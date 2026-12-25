@@ -10643,6 +10643,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1845** (25 Dec 2026; Tom, of the wording offered: "yes, record the ruling and simplify the first page"). **Of a
+  thing that moves between reads the whole record is not needed. Home goes one step toward the kept place at each
+  read, the step as large as the thing's own move, and that tells it as closely as the whole record would. The
+  record or the stretch is the price of a thing that holds still, where the step has to halve at every act. The
+  step's size is the stream's, and is put in. Where the thing moves half a slot or more between reads, a cycle gains
+  nothing over reads that stand alone.** Refines R1836, which was worked out of a thing that holds still. Exact in
+  the worst case; for a thing that wanders, computed. The whole record needs the step's number too. That anything in
+  the world makes such a step is not shown. `plans/moving-record.md`, `runs/moving-record/check.py`. No new number
+  (R1698).
 - **R1844** (25 Dec 2026; Tom, of the wording offered: "yes, record the ruling"). **That the places of three members
   are a surface need not be put in. It comes out of one number to a read and of how reads cross: where two cross, any
   two near them cross near by. Without that last part there can be a fourth member, and no read is changed by it.
@@ -14688,6 +14697,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   uses are Salzmann's (1969, 1.3); and that the clause on crossing keeps out the lines of space is said by Löwen and
   Stroppel (2023). R1844's "classical in kind … not looked up" is so put right. Löwen's Theorem 1 (a read takes 1, 2, 4
   or 8 numbers), cited for R1837 from a survey, was read too. `plans/clauses.md` "The surface".
+- **R1845 recorded** (25 Dec 2026; Tom: "yes, record the ruling and simplify the first page"): the first page's "Put
+  in for the write" now says a step of home's, always the same for a thing that moves and halving for one that holds
+  still, with the stretch in its place; the row "The last place alone kept"; §5 "How much of the record is enough",
+  new; the open question on the next read; C0.4 reworded, C5.35 new; the state page.
 - **The last three sources from memory looked up** (25 Dec 2026; Tom: "yes, look up the other sources"): Rokhlin 1961,
   Kramers 1940 and the ratio of two correlated normals. All hold; the first two are worded as the source has them, and
   the third now says "of one size" (`plans/references-check.md`, its last section).
