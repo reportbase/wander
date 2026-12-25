@@ -1267,3 +1267,9 @@ that a step makes no jump and takes a place to the next one along; what J is a s
 follows for the read, that no mathematician has read the argument it rests on. §5 and C5.35 no longer say that a cycle
 gains nothing from half a slot on: it narrows nothing at the widest, and on the mean still gains, 0.197 of a slot
 against 0.289. No ruling's premise moved, but that a step makes no jump, which was used, is now said (R1698).*
+
+*25 December 2026: R1810 extended (Tom, of the sentence offered in the chain's twelfth update, "Add and record"). §4
+"Whether K is too small is physics' to say" adds, after how deep the field itself goes, that read ten times as often the
+field brings the cycle to that depth ten times sooner, at the same pace in acts, and the cycle settles there, not the
+quarter of log₂ 10 deeper that a walk would, reaching one level deeper only for hours (BYT run 4). C4.31 added. The
+state page is unchanged: no premise, limit or item for Tom moved. No new number (R1698).*
