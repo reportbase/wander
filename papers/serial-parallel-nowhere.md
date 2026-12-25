@@ -14618,8 +14618,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   count makes them, and every read has a move of the whole that keeps it and leaves none of its places where it was, the
   relation space is the ordinary one, by Salzmann's list of the planes with many moves. Moves carrying a read's places
   along are for the turns and the Cauchy.
-  Read for a break by two Claudes and by no mathematician. The four pages, which do not use the list, are now
+  Read for a break by a second Claude and by no mathematician. The four pages, which do not use the list, are now
   `papers/k-note-long.pdf`. Not ruled, no premise changed, no new number (R1698).
+- **R1842** (25 Dec 2026; Tom, "yes, record the ruling and add it to section 2"). **Where a third is possible, that
+  moves carry a read's places along is not needed for the relation space to be the ordinary one. It is enough that
+  reads close and that every read has a move of the whole which keeps it and leaves none of its places where it was.
+  The carrying is what makes the moves the turns and the weight the Cauchy. Argued, not proved, and it leans on
+  Salzmann's list of planes.** Found while the note for a specialist was rewritten (`papers/k-note.pdf`,
+  `plans/odd-count.md` "Shorter still"), by the Claude asked to break its first draft; a second Claude found no error.
+  Answers `plans/clauses.md` (12) in part: the turns and the Cauchy need the carrying, the ratios do not. Refines
+  R1830 and R1841. A few web searches; no new number (R1698).
+- **R1842 recorded** (25 Dec 2026; Tom: "yes, record the ruling and add it to section 2"): *Reads and Writes* §2 "What
+  carrying the places along is for", new; C2.31; the rules files. The first page keeps its words.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

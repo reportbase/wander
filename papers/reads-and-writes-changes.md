@@ -1148,3 +1148,8 @@ more for a known size badly chosen. C5.33 and C5.34 added, two references. No ru
 *25 December 2026: §2 "The K places in place of the clause" and C2.27 point to `papers/k-note-long.pdf`, the note's new
 name, and to the two-page argument now in `papers/k-note.pdf` (Tom: "yes", to rewriting the note for a specialist). No
 premise and no result changed. No new number (R1698).*
+
+*25 December 2026: R1842 (Tom, of the wording offered: "yes, record the ruling and add it to section 2"). §2 "What
+carrying the places along is for", new: where a third is possible the ordinary relation space needs only that reads
+close and that each has a move which keeps it and leaves none of its places where it was; the carrying gives the turns
+and the Cauchy. C2.31 added. No result changed and no new number (R1698).*
