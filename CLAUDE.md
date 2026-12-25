@@ -155,6 +155,7 @@ ruling stands. A new rule goes at the top of its group in both files: here in a 
 in full. The short lines use the current words; a line kept from before 20 Dec 2026 has h, v, H, V, "heat" and "sweep".
 
 ### The sweep, the read and Ω
+- With a third, the side of home each member stands on counts because the K places alike give it: say it with what follows, never among the things put in. (R1838, on R1827)
 - One number, b/a, tells how a and b stand: put in, inside the first of the four things. With it the K steps close a read into a ring, so never put the ring in as well. K of 2 or more gives the one number only for reads taken to close up and need finitely many. Where two are needed, as for quantum amplitudes, the whole is not a relation space of this kind. (R1837)
 - The whole numbers use nothing the first page's four things do not: the mark is home, same or different is the read's, and k's ring lies inside n's exactly where k divides n. *Again* is used in saying the four and is not derived: never say the whole numbers follow from them. A record can be a row where it keeps what its places leave together; that only a record can is not shown. (R1834)
 - The read rests on two things: a third is possible, and on every read, from any home, K places of its own hold it whole, K steps ending at what lies across and K more coming home. One naming: a, b and c each across from the others. One place across and no member preferred come out. Say the clause went into the K places, never that it was saved; say "argued". (R1830)
@@ -266,7 +267,7 @@ in full. The short lines use the current words; a line kept from before 20 Dec 2
 - Relation a and relation b, never buckets: more of a is less of b, with nothing added. Buckets are containers with sizes of their own that never relate, so never picture relation space as buckets. (R1681)
 - A thing is a write (provisional, R1713); the relation space is what is read. Never put a thing in the read, or say a thing reads or owns the relation space. (R1679)
 - The river and the reservoir picture the effect only: N the flowing water, K the reservoir, the whole river held at every K. Never a volume, never filling over time, never a spillway or a valve. (R1678)
-- The nexus has no unit, needs no B = A, is left unmoved by the exchange and is the K = 2 read's edge. (R1677; its "the corner is the thumb" narrowed by R1822)
+- The nexus has no unit, needs no B = A, is left unmoved by the exchange and is the K = 2 read's edge, which a cycle of halvings from the join meets again and again: say it marks the stage's edge, never the two amounts' balance. (R1677; its "the corner is the thumb" narrowed by R1822)
 - Say throttled, not truncated: K even slots hold the whole at every K. N is never read; it enters only counted or declared. (R1675)
 - Relation space is every way two things stand, given whole. It is not lengths, which are amounts placed on it, nor a volume; what moves between the two is the play's. (R1673)
 - Relation space comes first, logically and not in time; pictures of it (circles, the baker, the beam, the eye) are aids, never the thing. Name Leibniz, Kant and Rovelli as echoes, the assembly ours. (R1672)

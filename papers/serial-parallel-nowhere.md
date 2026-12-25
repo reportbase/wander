@@ -8870,6 +8870,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   relation space from outside. Part 1's R1676 paragraph and row reworded as "The corner is the thumb", R1674's paragraph
   and row, the physics paper's two paragraphs, essay 42 §7, the essays' summaries and CLAUDE.md's two lines brought to
   it.
+  Extended 25 Dec 2026 (Tom, of the sentence offered in the chain's eighth update, "Add and record"): a cycle that reads
+  in halvings, its first slot the whole with its edge at the join, meets the nexus, the K = 2 read's edge, as an edge of
+  its kept slot again and again: a share crossing the nexus is missed in 0.016 to 0.026 of crossings against 0.006 or
+  less at another place, and a cycle whose first slot's edge is elsewhere marks that place instead, at the same depth
+  (NTS runs 3 and 4, `plans/nts-plan.md`). In *Reads and Writes* §3 "The thumb ends at the nexus" a sentence added,
+  C3.16; CLAUDE.md's R1677 line and the full rule extended. That the cycle finds the two amounts' balance is not said.
+  No new number (R1698).
 - **R1678** (18 Dec 2026; Tom: "think of n as continuously flowing water, k as the resivour"; then "what is the device
   to keep water throttled"; then "yes, record the ruling and update the papers and essays") **The river and the
   reservoir.** N is continuously flowing water, the play's paint (R1620); K is the reservoir, the thumb's one bucket
@@ -10636,6 +10643,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1838** (25 Dec 2026; Tom, of the wording offered: "yes, record the ruling and change the first page"). **That
+  the side of home counts, with a third, follows from the K places and is not put in.** The first page said it
+  twice, in the first of its four things and in what follows; R1827 had already ruled that it follows, and
+  `plans/clauses.md` listed it as one of two claims that can come off. The wording offered had more: "How a and b
+  stand is one number, and a read is a ring of places. This is not one more thing put in. It comes from K being 2 or
+  more, where reads join and cross without a jump and every read closes on itself. With K = 1 it could take two
+  numbers." R1837, recorded from another session before this was written, says that part otherwise and with more
+  care, that the one number is put in, so it stands and this part is not recorded. Refines R1827. No new number
+  (R1698).
 - **R1837** (25 Dec 2026; Tom, of the wording offered: "yes, record the ruling and add it to the first page"). **One
   number, b/a, tells how a and b stand. This is put in, and the first page had used it without saying so. A read's
   places then close into a ring, which the K steps give. K of 2 or more gives the one number only where a read is
@@ -13721,6 +13737,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **R1677 extended: a cycle of halvings meets the nexus as an edge** (25 Dec 2026; Tom, of the sentence offered in the
+  chain's eighth update, "Add and record"): §3 "The thumb ends at the nexus" adds that a cycle reading in halvings from
+  the join meets the nexus, the K = 2 read's edge, as an edge of its kept slot, and a cycle started elsewhere marks that
+  place instead; C3.16; recorded under R1677, no new number.
 - **The chain brought up to date an eighth time** (25 Dec 2026; Tom: "yes", to updating the chain;
   `plans/written-levels.md`): after NTS runs 3 and 4; steps 1 and 6 moved (the K = 2 read's edge, the nexus, met by a
   cycle reading in halvings from the join; the depth on the law across the nexus); what a cycle has of the nexus is the
@@ -14470,6 +14490,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1837 recorded** (25 Dec 2026; Tom: "yes, record the ruling and add it to the first page"): *Reads and Writes*'
   first page, the first of its four things, "The ratio" and a row of its table; §2 "One number", new; a reference;
   C0.4, C0.5 and C2.28; the state page's first premise, a limit and what comes out.
+- **R1838 recorded** (25 Dec 2026; Tom: "yes, record the ruling and change the first page"): *Reads and Writes*'
+  first page, a sentence off the first of its four things and "The sides" reworded; the state page's list of what
+  comes out.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

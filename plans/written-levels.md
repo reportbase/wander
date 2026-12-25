@@ -403,6 +403,8 @@ place, 0.016 to 0.026 of crossings against 0.006 or less, and a cycle whose firs
 place instead, at the same depth (`runs/nts/nts3.py`, `nts4.py`)." It would be recorded under R1677. That is Tom's to
 rule; until then the paper stands as ruled.
 
+**Added** (25 Dec 2026, Tom: "Add and record"): the sentence is in §3, recorded under R1677, with C3.16.
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous

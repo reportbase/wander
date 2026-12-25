@@ -91,7 +91,7 @@ What is not put in, and comes out:
 - That no member is preferred, a, b or c, and no place, as home or across (R1824, R1830). With neither a nor b having a
   size, one of a counts as one of b, the thumb at 1 (R1761), partly true by definition and not resting on facings
   (R1817).
-- Nearness (R1826), and the side of home each member stands on, with three (R1827).
+- Nearness (R1826), and the side of home each member stands on, with three (R1827, R1838).
 - That crossing names the ratios, by Salzmann's theorem, and with it the linear rule (R1819, R1829). Two earlier ways to
   that rule stand by themselves: for three members, from two conditions (R1741); for a pair, from its being the same
   pair with or without a third (R1742).

@@ -11,10 +11,11 @@ ring. Two sentences of §15 (what a later read gives back) hold on one ring only
 not one relation space. No measured result moves. `runs/spin-one-number/check.py`.
 
 *`plans/clauses.md` (24 Dec 2026, Tom: "yes", to listing every separate claim inside the first page's four things; the
-move's correction ruled, R1836, and the one number, R1837 (25 Dec), with §2 "One number"; the rest not ruled).* What fails without each. Two can
-come off, the side of home and "something keeps one place". One was used and not said, that one number tells how a and
-b stand; K of 2 or more gives it where reads are closed up. And R1831's move was worded wrongly: the next home is at
-the middle of what all the kept places leave together, not of the last one. `runs/clauses/check.py`.
+move's correction ruled, R1836, the one number, R1837 (25 Dec), with §2 "One number", and the side of home off the
+first page, R1838; the rest not ruled).* What fails without each. Two can come off, the side of home and "something
+keeps one place". One was used and not said, that one number tells how a and b stand; K of 2 or more gives it where
+reads are closed up. And R1831's move was worded wrongly: the next home is at the middle of what all the kept places
+leave together, not of the last one. `runs/clauses/check.py`.
 
 *`plans/ridge.md` (24 Dec 2026, Tom: "yes", to look at whether a ridge could keep one place of the K; ruled the same
 day, R1835, in §5).* Something set just on a ridge and pushed toward the thing keeps one place of the K, once and with a
