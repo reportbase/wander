@@ -22,6 +22,15 @@ is told as a held one, K without end; 1% off that K is about 103, and read twice
 worst there is. So what holds still is a thing and a way of reading it. It says what the page demonstrates and what it does
 not, SWB's mixed answer among it. Nothing in the paper was changed.
 
+*`plans/cmt-plan.md`, `runs/cmt/`* — CMT, a comet's next wait set by what it keeps (25 Dec 2026; Tom: "the horizon session is
+working on some interesting ideas. why dont you take that session as a starting point"). `swing-byte.md` lets what is kept set
+the next wait and leaves open what in the world would. Halley's comet does: Jupiter's place at a passage shifts its energy,
+and its energy sets the time to the next. The kick worked from mechanics (`cmt.py`), predictions committed before any date,
+thirty passage times from JPL's Horizons (`run.py`, `run1.txt`): all five stand, the next wait missed by 0.23 years against
+1.27 to 1.60 with any part left out. 25 of the dates were worked back by mechanics; the five waits told from sightings alone
+are missed by 0.13. It never closes in, since nothing is lost, and would with a share lost each passage (`after.py`). A
+reproduction of Chirikov and Vecheslavov's map; nothing ruled, nothing in the paper changed.
+
 *`plans/swb-plan.md` and `runs/swb/`* — SWB, a byte from a measured swing (25 Dec 2026; Tom: "Plan the pendulum run").
 The eight reads of `swing-byte.html` on a real pendulum's arm, whose pace drifts as it dies down: how many of the eight
 bits outlast that. Run 1 (the same day; Tom: "stop the no run rule.  proceed."; `run1.txt`): the recording kept for the

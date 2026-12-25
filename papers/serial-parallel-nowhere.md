@@ -15196,6 +15196,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1865 recorded** (25 Dec 2026; Tom: "yes"): *Reads and Writes* §5 "A fall toward a sheet" new, after "Home as a
   wall"; the opening of §5, "A step that grows" (the third root) and "Home as a wall" follow it, and so does the open
   question on what starts the next read; C5.54 new, C5.48 and C5.51 put right; the state page; both rules files.
+- **CMT run 1** (25 Dec 2026; Tom: "the horizon session is working on some interesting ideas. why dont you take that session
+  as a starting point"; `plans/cmt-plan.md`, `runs/cmt/`). A comet's kept energy sets its next wait: D1 to D5 stand on the
+  thirty passages of Halley's comet, 25 of them dates worked back by mechanics, so the test by sightings alone is five waits.
+  A reproduction, no ruling. It never closes in, nothing being lost.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
