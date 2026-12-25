@@ -1166,3 +1166,8 @@ K steps (R1829's); members at other angles than the quarter turn can be alike, a
 is still open in the table's row for moves that keep the weight alone; and "One place across" says where the stage is
 another and where only the members' names are. The wordings Tom ruled stand. No premise and no number changed
 (R1698).*
+
+*25 December 2026: R1843 (Tom: "maybe its not so much not knowing N but that A and B are continuous streams"; "yes,
+record the wording and put it in section 4", the passage being in §3). §3 "N is never read, only K" gives as its
+reason that continuous streams have no N in them, and no longer that N is unknowable; "Where a stream comes in parts",
+new. C3.6 reworded and C3.17 added. No premise of the read moved and no new number (R1698).*

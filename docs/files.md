@@ -39,6 +39,10 @@ right, is it known, and what could stand in for the step's being linear. Its sha
 alike in law give the Cauchy, with no density assumed. `plans/cauchy-note.md` has the account; `runs/cauchy-note/check.py`
 tries it on cases. Build: `pdflatex` twice, in `papers/`; change the two together.
 
+*`runs/no-count/check.py` (25 Dec 2026, Tom: "maybe its not so much not knowing N but that A and B are continuous
+streams").* How many of a read's K slots a and b can land in when they come in n whole parts between them: 4 of 8 for
+3 parts, all 8 from 11. For §3 "Where a stream comes in parts" (R1843).
+
 *`plans/odd-count.md` (25 Dec 2026, Tom: "yes, work out what an odd count leaves"; ruled the same day, R1841, in §2
 "What the even count is for").* Any count of 3 or more places right round every read, odd or even, leaves only the
 ordinary relation space, with one place across from every home; the even count makes that place one of the read's own.
