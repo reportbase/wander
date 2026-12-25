@@ -145,6 +145,8 @@ or two more. The end is the one thing that would have had to be chosen well, and
 1492 as it names it, d = 195,113 days off. To tell a thing at distance d to a fineness w against a known A takes
 log₂(π(A² + d²)/(Aw)) bits, least at A = d, where it is log₂(2πd/w); an even list of the same reach, both sides, takes
 log₂(2d/w); a known thing out by a factor r adds log₂((r + 1/r)/2).
+Known already: the bits formula, for any density, is Lindstrom's (2019, "Universal coding of the reals using bisection",
+eq. 17), found on 25 December 2026 after this was written; the dial's is that with the Cauchy put in.
 Classical: the line with one point at infinity; the length of a code from the weight it is built on (Shannon 1948);
 codes that give a number's size first (Elias 1975); the Gregorian reform of 1582 (the last three from memory, not
 opened for this).

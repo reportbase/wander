@@ -1202,3 +1202,8 @@ halving at every act for one that holds still, and the handover is named as a st
 much of the record is enough", new. The row "The last place alone kept", the open question on the next read, C0.4 and
 the state page follow; C5.35 added. The write's premise is reworded, the step's size being named as put in. No new
 number (R1698).*
+
+*25 December 2026: what no range costs, searched for (Tom: "yes, search for whether it's already published"). The formula
+is known for any density (Lindstrom 2019, eq. 17) and is cited; the Cauchy's own case was not found. "The price of no
+range is log₂ π" is now said of this read only, since other laws pay less at the nexus. C5.33 changed, C5.36 added. No
+ruling and no new number (R1698).*

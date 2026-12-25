@@ -12,3 +12,7 @@
    m = 10: 11.65 bits; 7
    m = 40: 41.65 bits; 11
    m = 300: 301.65 bits; 17
+5. Other laws, by Lindstrom's formula (2019, eq. 17): -log2(s p(s)), p the density on 0 to no end
+   two buckets, 1/(1+s)^2: whole 1.000000; at the nexus 2.00 bits; far out log2(s) + 0.00
+   the Cauchy, 2/(pi(1+s^2)): whole 1.000000; at the nexus 1.65 bits; far out log2(s) + 0.65
+   a posit's, 1/2 then 1/(2s^2): whole 1.000000; at the nexus 1.00 bits; far out log2(s) + 1.00
