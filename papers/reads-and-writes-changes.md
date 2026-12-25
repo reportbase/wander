@@ -1410,7 +1410,11 @@ new, C5.46 and the state page brought to it. No new number (R1698).*
 the physics part's §12.2 and CL.2, which had 1/π below DESI's figure and not above it. The kill line, set for the
 surveys of 2027–2028, is unchanged, and the number is not marked killed. No new number (R1698).*
 
+*25 December 2026: "A part that is not fixed" in §5 (Tom: "Work it out"), with C5.50. The next places may be any part
+of home's last step, another at every read, under one line that is itself under 2; it also explains why a ratio of 1.6
+is where K stays at 2. The first page is unchanged. No premise moved; no new number (R1698).*
+
 *25 December 2026: R1861 recorded (Tom: "Record the wall"). §5 "Home as a wall" is new, after "A step that grows": if
 home is a wall and what comes from the thing stays on the side it fell and pulls, the wall tells the side and keeps
 the pushes. The crest of an ice sheet has nearly this, and nothing was found with all the parts. The open question on
-what starts the next read points to it. C5.50 and one reference are new. No premise moved; no new number (R1698).*
+what starts the next read points to it. C5.51 and one reference are new. No premise moved; no new number (R1698).*

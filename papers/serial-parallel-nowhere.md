@@ -15103,8 +15103,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that lets dark energy change comes to 0.3191 ± 0.0056 and does not count, w = −1 being part of the prediction. By its
   own kill line, set for the surveys of 2027–2028, the number is already past on today's best combination. It is not
   marked killed: that is Tom's to rule. arXiv:2503.14738, opened.
+- **Has the part to be fixed?** (25 Dec 2026; Tom: "Work it out"). No: any part of home's last step will do, another
+  at every read, if none is over one line under 2. *Reads and Writes* §5, "A part that is not fixed"; C5.50;
+  `plans/any-part.md`. The first page's clause is unchanged, and a wording without a ratio is offered in the plan.
+  No new ruling.
 - **R1861 recorded** (25 Dec 2026; Tom: "Record the wall"): *Reads and Writes* §5 "Home as a wall" new, after "A step
-  that grows"; the open question on what starts the next read points to it; C5.50 new; the state page; the rules
+  that grows"; the open question on what starts the next read points to it; C5.51 new; the state page; the rules
   files.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
