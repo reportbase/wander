@@ -149,7 +149,7 @@ is worked out, and what is open. The open cells are where to push.
 | **No last place**, K without end | The relation space itself: no slot, no bit, J = 0. | §3, §4 (R1804, R1707); by definition | None seen. |
 | **Nothing keeps a place** | Reads, with no record, no order and no cycle. | §4, §5; by definition | What does the keeping in general (R1713). |
 | **A place kept, and the next read not taken from it** | A row of reads that stand alone. With their homes set beforehand, n of them tell a thing that holds still on a pair's ring to log₂ 2nK bits at most, where what is kept, setting each next read, gives a bit a read or more, without end. | §5, "What the next read is" (R1831); exact | What in the world makes a next read start from what was kept. |
-| **The last place alone kept, and nothing stretched** | Homes that go half a slot to and fro, 4K places at most right round. A thing that holds still on a pair's ring is told to log₂ 4K bits by the second read and no better after. One that moves a sixth of a slot or more a read is told to a width at most twice what the whole record gives. | §5, "What the next read is", "How much of the record is enough" (R1836, R1845); exact | With home's last step kept too, one rule tells either kind as the whole record does (§5, "One rule for the step"; R1847). What in the world takes each step half way to the thing's own move, or stretches a place. A grain of dust makes a step that is always the same (§5, "A grain of dust"; R1846). |
+| **The last place alone kept, and nothing stretched** | Homes that go half a slot to and fro, 4K places at most right round. A thing that holds still on a pair's ring is told to log₂ 4K bits by the second read and no better after. One that moves a sixth of a slot or more a read is told to a width at most twice what the whole record gives. | §5, "What the next read is", "How much of the record is enough" (R1836, R1845); exact | With home's last step kept too, one rule tells either kind as the whole record does (§5, "One rule for the step"; R1847). What in the world takes each step half way to the thing's own move, or stretches a place. A grain of dust makes a step that is always the same (§5, "A grain of dust"; R1846), and a layer that breaks at its middle one that halves (§5, "A layer that breaks"; R1849). |
 | **No sharp answer**, the place a thing is in kept only more often than another | All that is said of the read. For a thing that moves, the same best step, its own move. Of a thing that holds still, no bit at every read: what is left falls as the root of the number of reads, by steps that shrink as one over the act. The stretch soon runs out. J is the least a read misses, and no longer what it misses. | §5, "An answer that leans" (R1848); the best step exact, the rest computed or classical | How one answer comes to be left when it leans (§15). |
 | **A place kept in part** | A share of a write, held between the two that met. | §4 (R1750); quantum mechanics put in | How one answer comes to be left. |
 | **The 1 not a length** | How a and b stand, and no amount, total, circle or π. | §6 (R1766); by definition | None seen. |
@@ -1741,7 +1741,8 @@ superposition is many such spaces, §13; R1839), the interval of chances and the
 series'.
 
 The next four passages ask one thing: what in the world could keep one place of the K, and start the next read from
-what is kept? They find it done once, and not act after act (R1713).
+what is kept? They find it done once. Later ones find it act after act, by an answer that leans
+("A grain of dust") and, of a thing that holds still, sharply ("A layer that breaks"; R1713, R1846, R1849).
 
 **What the next read is** (R1831). It is not the kept place's own two ends. A relation space's two ends lie across
 from each other, K steps apart (§2; R1830), and a kept place's are one step apart. Take them by themselves as a and b,
@@ -1942,9 +1943,37 @@ and what would give it need not be known for the rest to stand. Three members' r
 made for it and are no evidence about the world, and the rule for d · g(d) was not searched for
 (`runs/sharp-reads/check.py`; `plans/sharp-reads.md`).
 
-What keeps one place of the K sharply, act after act, stays open (R1713, R1846), and so does the plainer question,
-what keeps a place at all. The passages before the grain were checked in fractions, in symbols and by simulation
-(`runs/next-read/check.py`, `runs/stretch/check.py`, `runs/next-home/check.py`, `runs/ridge/check.py`,
+**A layer that breaks** (R1849). Something in the world does keep one place of the K sharply, act after act. Take a
+thin stiff layer of rock in softer rock that is slowly drawn out lengthwise. The soft rock drags on the layer all
+along, and the drag adds up from each end inward, so the layer is pulled hardest at its middle, and there it breaks.
+Each piece is then a shorter layer with two ends, and breaks at its own middle next. Let any one grain of it be the
+thing. After a break the grain is in one piece or the other, for certain, and the break keeps that. The next home is
+that piece's middle, since the drag is counted from the piece's own two ends. So the steps halve, as "One rule for the
+step" has them for a thing that holds still, at every act (exact), and nothing else is kept. All it takes is a piece
+with two ends alike, which parts where it is farthest from both.
+
+*Off the middle.* A flaw puts a break to one side. The grain is still in one piece for certain, and the next break is
+taken from that piece. The act only leaves a little less than a bit: 0.96 where strength is spread widely, 0.99 where
+it is spread less, and 1/(2 ln 2), 0.72, for a break that falls anywhere alike.
+
+*Where it stops.* It runs out. Half a piece is dragged half as hard, so each act asks for twice the drag, and below
+some length nothing breaks. So it is sharp, and not without end (R1848). Nor are layers so tidy: where the soft rock
+grips hard for the layer's strength, new cracks start away from the middle. And it is not the read. A layer's two
+parts are two lengths of one stuff (R1688), and after the first break, at a = b, its breaks are at even lengths, 1/4
+and 3/4, where the read's edges are at 0.293 and 0.707. That is the layer's own law, paint, and no support for the
+stage (R1695). It keeps every grain's place at once and reads no one of them, and it does not show that the world is
+made of cycles (R1745). That new cracks come half way between old ones is what the plain account of cracked layers says
+(Price 1966 for rock, Kelly and Tyson 1965 for fibres, both as cited in Schöpfer and others 2011, read in part). The
+reading as a cycle was not searched for (`runs/halving-world/check.py`, on layers made for it;
+`plans/halving-world.md`).
+
+*For a thing that moves* none is found, though each half of the rule is met by itself. Two like things that share
+evenly, one holding s and one m, come to (s + m)/2, which is the step. And a piece that grows by m at each end between
+acts, and parts at its middle, settles at the rule's widths and always holds a thing that moves by no more than m
+(exact). What would make a piece grow by just as much as the thing in it can move is not known.
+
+What keeps a place in general stays open (R1713). The passages before the grain were checked in fractions, in symbols
+and by simulation (`runs/next-read/check.py`, `runs/stretch/check.py`, `runs/next-home/check.py`, `runs/ridge/check.py`,
 `runs/clauses/check.py`), and the rest is in the notes (`plans/next-read.md`, `plans/stretch.md`,
 `plans/next-home.md`, `plans/ridge.md`, `plans/clauses.md`). The pieces are classical: searching by halves, finding a
 period by waiting longer, the mechanics. The readings were not searched for, but for the stream, which was not found
@@ -5228,9 +5257,9 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
 - *What makes the next read start from what is kept* (§5; R1831, R1836, R1845), by a step of home's, each half way
   between the last and the most the thing can move (R1847), or by the handover, which is a stretch. A thing that gains
   and loses in equal parts makes a step that is always the same, as a grain of dust in space does, by an answer that
-  comes by shares (R1846). What would do it sharply, one of K kept, is not known, though only a thing that holds
-  still, and the handover, ask for it (R1848), nor what would take each step half way to the thing's own move, as
-  something that settles by a like share at each act would. A cycle needs it as much as the keeping. One thing can do
+  comes by shares (R1846). A layer of rock that breaks at its middle does it sharply, one of two kept, for
+  a thing that holds still, until its pieces are too short to break (R1849). What would take each step half way to the
+  own move of a thing that moves is not known, though a sharp answer is not wanted there (R1848). A cycle needs it as much as the keeping. One thing can do
   both, a home that is drawn to the thing (§5; R1833), but only as deep as one read, and with no place of the K kept
   at each act. Something falling from a ridge keeps one of the K, but once, and it has to be set there finely (§5;
   R1835).
@@ -5629,6 +5658,10 @@ order, the map from the records and the checklist of what must survive are in `p
   Matematicheskaya* 25, 499–530. (Not opened; as Bruin and Kalle 2014 give it, from its Hungarian printing of
   1964.)
 - Roy, W. (1785). An account of the measurement of a base on Hounslow-Heath. *Philosophical Transactions* 75, 385–480.
+- Schöpfer, M. P. J., Arslan, A., Walsh, J. J. and Childs, C. (2011). Reconciliation of contrasting theories for
+  fracture spacing in layered rocks. *Journal of Structural Geology* 33. (The authors' copy, read in part; it cites
+  Price, N. J., 1966, *Fault and Joint Development in Brittle and Semi-Brittle Rock*, and Kelly, A. and Tyson, W. R.,
+  1965, *Journal of the Mechanics and Physics of Solids* 13, 329–350, neither opened.)
 - Salzmann, H. (1962). Kompakte zweidimensionale projektive Ebenen. *Mathematische Annalen* 145, 401–428. (Read whole.)
 - Salzmann, H. R. (1969). Geometries on surfaces. *Pacific Journal of Mathematics* 29(2), 397–402. (Read whole.)
 - Salzmann, H. (1975). Homogene kompakte projektive Ebenen. *Pacific Journal of Mathematics* 60(2), 217–234. (Pages 217

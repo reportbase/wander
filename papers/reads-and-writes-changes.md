@@ -1242,3 +1242,8 @@ little less than before; no new number (R1698).*
 its daily swing, 11 bits at two middle-latitude stations and 10 at a low-latitude one, and that the cycle reaches that
 depth in about 25 days and is pushed back within hours (BYT run 3). C4.30 added. The state page is unchanged: no
 premise, limit or item for Tom moved. No new number (R1698).*
+
+*25 December 2026: R1849 (Tom: "yes, record the ruling and add it to section 5"). §5 "A layer that breaks", new: a stiff
+layer drawn out by softer rock keeps one of two sharply, act after act, for a thing that holds still. The sentence that
+this stays open is taken out, and the open question and the table's row on the last place alone follow. C5.40 added,
+C5.26 put right. No premise moved and no new number (R1698).*

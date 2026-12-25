@@ -61,7 +61,7 @@ The rule has two halves, and each is met by itself.
 
 So what is open is narrower: what would make a piece grow by just as much as the thing in it can move.
 
-**For Tom.** A wording:
+**Ruled**, 25 December 2026 (R1849; Tom, "yes, record the ruling and add it to section 5"):
 
 > Something in the world keeps one place of the K sharply, act after act: a piece with two ends alike that parts where
 > it is farthest from both. A stiff layer of rock, drawn out by softer rock, is one. It breaks at its middle, and each
@@ -69,8 +69,9 @@ So what is open is narrower: what would make a piece grow by just as much as the
 > home is that piece's middle, so the steps halve with nothing else kept. It runs out at a length too short to break.
 > It is the cycle's keeping on the layer's own law, and not the read's. For a thing that moves none is found.
 
-If ruled, it answers for a thing that holds still what R1846 leaves open, "what keeps one place of the K sharply, act
-after act", and goes in §5 after the grain of dust.
+It answers for a thing that holds still what R1846 left open, "what keeps one place of the K sharply, act after act",
+and is in §5, "A layer that breaks". By R1848, ruled the same day, a sharp answer is wanted only there and by the
+handover.
 
 ## Sources
 
