@@ -1,0 +1,7 @@
+The band as a part of the stroke: 0.565 to 0.725 ; a new one 0.625
+Loss over the mean square of the move, by places f times as wide as the step, f = 0.625 : between 0.033 and 0.036 (R1854)
+   by a bell                  always a new width 0.035   with the band 0.036
+   all of one size            always a new width 0.035   with the band 0.037
+   evenly up to a most        always a new width 0.035   with the band 0.037
+   resting nine reads in ten  always a new width 0.039   with the band 0.039
+A thing that holds still: bits a read 1.20 and 1.17 with the band
