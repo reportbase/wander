@@ -1,7 +1,7 @@
 # Does the paper need sharp reads?
 
 *25 December 2026. Tom, asked whether to work out if the paper needs sharp reads at all: "yes, work out whether the
-paper needs sharp reads". Not ruled. Script: `runs/sharp-reads/check.py`.*
+paper needs sharp reads". Ruled the same day (R1848). Script: `runs/sharp-reads/check.py`.*
 
 ## The question
 
@@ -73,10 +73,16 @@ and a read that leans misses more: ½ for one photon's law at K = 2, against 0.1
 **The arithmetic is another matter.** That one ring's places lie among another's is about places, exactly, and nothing
 is kept in it. It needs no read, sharp or not.
 
+**With R1847's rule,** each step half way from the last to m, which came the same day: for a thing that moves it
+settles where one step of m does, and with a wide lean takes longer to come there. With m a hundredth of a slot and a
+lean half a slot wide it takes about a hundred reads. For a thing that holds still it halves too fast, and home stops
+short, 0.04 of a slot off with an edge blurred over a tenth.
+
 ## What it means
 
-Sharpness is a limit, as a point is. It is wanted where a thing holds still and is to be told without end, and nothing in
-the world is known to be such a thing. So "what keeps one place of the K sharply" need not be answered for the paper to
+Sharpness is a limit, as a point is. It is wanted where a thing holds still and is to be told without end, and in the
+world no such thing is known that goes on without end. A layer of rock that breaks at its middle does it sharply for a
+while (`plans/halving-world.md`). So "what keeps one place of the K sharply" need not be answered for the paper to
 stand. What stays open is the plainer question, what keeps a place at all (R1713), and there the grain and the photon
 are cases.
 
@@ -86,6 +92,7 @@ that moves that is what the cycle is for, sharp or not.
 
 ## Limits
 
+- The rule for d · g(d) is for K = 2, which side of home. A larger K was not worked for a cycle.
 - "Alike at each place" is put in for the even weight and for J. A lean that favours one place breaks both.
 - The rule for d · g(d) is exact, for a thing that wanders with no way preferred. That one step does as well as the
   whole record is computed at six leans and not proved. The streams were made for it and are no evidence about the world.
@@ -94,7 +101,7 @@ that moves that is what the cycle is for, sharp or not.
 - Known beforehand: a step that shrinks as one over the act (Robbins and Monro 1951), the fixed step (Dixon and Mood
   1948), the photon's numbers. No search was made for the rule above, which may well be known. No new number (R1698).
 
-## A wording offered, not ruled
+## Ruled, 25 December 2026 (R1848)
 
 > The paper needs no sharp read. An answer may lean, the place a thing stands in being kept more often and not always.
 > The K places, the even weight, the nexus and all that follows for the read say nothing of how sharply a place is kept,
