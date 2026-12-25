@@ -1,0 +1,11 @@
+ratio f   worst mean square step over M (computed)   by the short proof 1/(1-f)^2   worst loss over M
+ 0.25         1.77     1.77                              1.78                 0.009
+ 0.50         3.72     3.72                              4.00                 0.078
+ 0.75         7.64     7.64                             16.00                 0.358
+ 0.90         7.34     7.32                            100.00                 0.494
+ 1.00         8.38     8.39                              none                 0.699
+ 1.25        18.27    18.29                              none                 2.382
+ 1.50        31.80    33.03                              none                 6.193
+ 1.75        46.58    45.70                              none                11.664
+ 1.90        88.79    92.50                              none                27.828
+ 2.00          inf      inf                              none                   inf

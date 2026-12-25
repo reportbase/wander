@@ -102,6 +102,12 @@ what it found was run here again in `runs/one-rule/second.py` (half a minute).
   kept all along loses 0.0075 M at 3.79 bits. At the ratio 1 it is 2.61 bits and 0.101 M, against 0.041 M. So the rule
   is for not having to be told the size of the moves, and not for the fewest bits.
 
+*Added after (Tom: "Add the bound").* The argument above needs a ratio under 1, and I took that for a reason to have
+one. It is not. For any ratio under 2 the places narrow whenever the thing has moved little beside them, so there is a
+bound; at 2 they need not narrow even for a thing that holds still. `runs/one-rule/bound.py` (two seconds) looks for
+the worst any moves can do: a mean square step of 3.7 M at ½, which is the to and fro's 0.078 M of loss, 8.4 M at 1,
+33 M at 1½ and over 90 M at 1.9.
+
 ## Ruled, 25 December 2026 (R1857; Tom: "Record the ruling")
 
 > One rule suits a thing that holds still and one that moves: the next read's places are half as wide as home's last

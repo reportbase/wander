@@ -132,8 +132,9 @@ third of the way to what lies across (computed; §5, "Half the last step").
 Nor can it run away. What a read leaves is at most half a place, so with places half as wide as the step it is at most
 a quarter of that step. The next step is then the move and at most two such quarters, and home's steps are never more
 than twice the thing's moves, by the mean of their squares, whatever the moves are. So the loss is never over a
-twelfth of what the move takes. Any ratio under 1 gives a bound in the same way, and at 1 the argument gives none
-(exact, for moves small beside the whole and before K is made a whole number; §5, "Half the last step").
+twelfth of what the move takes. That is exact, for moves small beside the whole and before K is made a whole number.
+Any ratio under 2 has a bound too, a looser one the larger the ratio. At 2 there is none, and even a thing that holds
+still need never be closed in on (§5, "Half the last step").
 
 The loss is of a thing as likely anywhere in its place, and home can be off by more. After a jump the next places are
 wide and home is at the edge between two, so the next read takes home off the thing by a quarter of the jump. Where a
@@ -141,7 +142,7 @@ few moves are much larger than the rest home is off, after a read, by as much as
 (§5).
 
 Nothing of the thing's is put in, and home and its last step are all that is kept. That a place is half as wide as the
-step is a choice. It is a ratio and has no size. That it is under 1 is enough to keep home from running away, and
+step is a choice. It is a ratio and has no size. That it is under 2 is enough to keep home from running away, and
 nothing here picks the half. How small a loss is enough is not the read's to say, nor the loss's (R1810).
 
 *Where K has to stay as it is*, at 2 say, the step is fitted in its place: each step half way between the last step
@@ -196,7 +197,7 @@ is worked out, and what is open. The open cells are where to push.
 | **Nothing keeps a place** | Reads, with no record, no order and no cycle. | §4, §5; by definition | What does the keeping in general (R1713). |
 | **A place kept, and the next read not taken from it** | A row of reads that stand alone. With their homes set beforehand, n of them tell a thing that holds still on a pair's ring to log₂ nK bits at most, where what is kept, setting each next read, gives a bit a read or more, without end. | §5, "What the next read is" (R1831); exact | What makes a next read start from what was kept, in general. A grain of dust and a layer that breaks each do it by a law of their own (§5; R1846, R1849). |
 | **K not free to change** from read to read | The step fitted in its place. At K = 2, each step half way between the last and the most the thing can move tells it, by the widest it can be out, as well as the whole record does, but that most is put in, or two shares are. | §5, "One rule for the step", "What could fit the step" (R1847, R1852); exact, the shares computed | What holds K where it is, for a thing. |
-| **Places not half as wide as home's last step**, but f times as wide | The same cycle, with a loss of about f²/12 of what the move takes for a small f, and somewhat more for a larger: about a tenth at f = 1, where a thing that holds still is told by a bit a read. For any f under 1 it cannot run away whatever the moves, home's steps being at most 1/(1 − f) times them (exact, for small moves). From f = 1.6 on, K never leaves 2 once it is there. | §5, "K from home's last step", "Half the last step" (R1854, R1857); computed | What in the world makes a next read's places a part of home's own step. Ripples under a wave are a fixed part of the water's stroke, which is not home's (§5, "Ripples under a wave"; R1855). |
+| **Places not half as wide as home's last step**, but f times as wide | The same cycle, with a loss of about f²/12 of what the move takes for a small f, and somewhat more for a larger: about a tenth at f = 1, where a thing that holds still is told by a bit a read. For any f under 2 it cannot run away whatever the moves (for small moves, K not made whole). From f = 1.6 on, K never leaves 2 once it is there. | §5, "K from home's last step", "Half the last step" (R1854, R1857); computed | What in the world makes a next read's places a part of home's own step. Ripples under a wave are a fixed part of the water's stroke, which is not home's (§5, "Ripples under a wave"; R1855). |
 | **Places as wide as home's steps on the mean** over many reads, and not as the last | No more kept. The loss comes back between a twelfth and a ninth of what the move takes, or a little past, if no move is told by the ones before. A thing that holds still is told far more slowly, and a strict to and fro badly. Where few places are kept on each side of home it misses less, for a thing that moves, than half the last step does. | §5, "The width by many steps", "Half the last step" (R1856, R1857); computed | None seen. Half the last step suits a thing that holds still and one that moves, where all the places are there. |
 | **The last place alone kept, and nothing stretched** | Homes that go half a slot to and fro, 2K places at most. A thing that holds still on a pair's ring is told to log₂ 2K bits by the second read and no better after. One that moves a sixth of a slot or more a read is told to a width at most twice what the whole record gives. | §5, "What the next read is", "How much of the record is enough" (R1836, R1845); exact | With home's last step kept too, one rule tells either kind as the whole record does, by the widest it can be out (§5, "One rule for the step"; R1847). What in the world takes each step half way to the thing's own move, or stretches a place. A grain of dust makes a step that is always the same (§5, "A grain of dust"; R1846), and a layer that breaks at its middle one that halves (§5, "A layer that breaks"; R1849). |
 | **No sharp answer**, the place a thing is in kept only more often than another | All that is said of the read. For a thing that moves, the same one step, the spread of its moves, where a read tells only the side of home. Of a thing that holds still, no bit at every read: what is left falls as the root of the number of reads, by steps that shrink as one over the act. The stretch soon runs out. The quantization loss is the least a read misses, and no longer all it misses. | §5, "An answer that leans" (R1848); the step exact in the sense given there, the rest computed or classical | How one answer comes to be left when it leans (§15). |
@@ -2124,8 +2125,17 @@ a place, and the place was f of a step wide, so at ½ it is at most a quarter of
 move with what was left before it and after it, so on the mean, by squares, home's steps are at most 1/(1 − f) times
 the moves, twice at ½. So whatever the moves are, chosen against it or not, the loss is between M/108 and M/12, and
 the thing is missed by no more than 2¼ M before a read. Where the moves have a mean of zero and none is told by the
-ones before, the loss is between M/72 and M/24, and the miss no more than 1⅛ M. At the ratio 1 the same argument gives
-no bound at all. So a ratio under 1 has a reason, though not ½ over another.
+ones before, the loss is between M/72 and M/24, and the miss no more than 1⅛ M.
+
+*Any ratio under 2 has a bound.* The argument above needs a ratio under 1, and past it another serves. After a read
+the thing is at most half a place from home, and the next place is at least f/2 as wide as this one. So for a ratio
+over 1 it is in the first place again unless it has moved by some fixed part of a place, and then the places narrow by
+f/2. If it has moved by that much, the places are no wider than a fixed number of times its move. At the ratio 1
+itself a thing at an edge can send home out once by a step half as long again, and the two steps after are each half
+the one before, so the places narrow all the same. At 2 the places need not narrow even for a thing that holds still.
+The worst any moves can do was then looked for directly. Home's mean square step comes to 3.7 M at ½, where the
+argument above allows 4, and to 8.4 M at 1, 33 M at 1½ and over 90 M at 1.9 (computed). So nothing here picks ½ over
+another ratio, or a ratio under 1 over one a little past it.
 
 *What it costs.* The smaller loss is wholly paid for. By a bell's moves K is nearly three times as large on the mean
 as at the ratio 1, and a read leaves 3.8 bits and not 2.6. One width kept all along that leaves 3.8 bits loses a third
@@ -2144,7 +2154,8 @@ whole lean at every read.
 best. How small is enough is not the loss's to say (R1810). A width made from the last value given is known in signal
 coding, as in "K from home's last step", and the half is not claimed to be ours. The streams were made for it and are
 no evidence about the world, nothing was found in the world that does it (R1855), and there is no new number (R1698;
-`runs/one-rule/check.py`; `runs/one-rule/rests.py`; `runs/one-rule/second.py`; `plans/one-rule.md`).
+`runs/one-rule/check.py`; `runs/one-rule/rests.py`; `runs/one-rule/second.py`; `runs/one-rule/bound.py`;
+`plans/one-rule.md`).
 
 **Marks of its own making** (R1858). In the passages before, a place is kept in one thing and a width follows a step
 in another. Say home's own move makes the places. It goes from one place to the next and leaves a trough as long as
