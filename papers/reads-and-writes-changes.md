@@ -1135,3 +1135,7 @@ stream stands: dry air leaves a slot four to nine times sooner than humid, and t
 humidity's own share meets the cycle at acts of 10 to 40 minutes, where one mean time to leave over all starts puts it
 0.14 to 0.29 bits too deep (NTS runs 5 to 7). C4.28 added. The state page is unchanged: no premise, limit or item for
 Tom moved. No new number (R1698).*
+
+*25 December 2026: R1841 (Tom: "yes", to recording it and adding the passage). §2 "What the even count is for", new:
+where a third is possible, any count of 3 or more places right round every read gives the same stage, and the even
+count makes the place across one of the read's own. C2.30 added. No result changed and no new number (R1698).*

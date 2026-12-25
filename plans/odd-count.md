@@ -101,12 +101,14 @@ One web search did not find it stated. The pieces are classical: Salzmann on pla
 moves carry any place to any other is the ordinary one, and Löwen's work on planes with reflections is near it (named
 by the second Claude from memory, not opened).
 
-## Offered, not ruled
+## Ruled, 25 December 2026 (R1841)
+
+Tom, "yes", asked "Shall I record this ruling and add the passage to section 2?".
 
 > That the count of places right round a read is even need not be put in, where a third is possible. Any count of 3 or
 > more on every read, odd or even, gives the ordinary relation space, the turns, the Cauchy, and one place across from
 > every home. What the even count gives is that the place across is one of the read's own places, so that a read can
 > leave a bit and K is a whole number. Argued, not proved.
 
-The first page would keep its words, since K is counted from home to what lies across. §2 would say what the even
-count is for, and what comes without it.
+The first page keeps its words, since K is counted from home to what lies across. §2 "What the even count is for" says
+the rest.
