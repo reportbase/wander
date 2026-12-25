@@ -119,6 +119,8 @@ lag. So it is the strokes of some while.
 > moves. That is computed. Ripples in sand follow the water's strokes so, over many and not the last, though the
 > strokes are not home's.
 
+Whether one rule can suit both was worked out next, in `plans/one-rule.md`.
+
 ## Sources
 
 - Nienhuis, J. H., Perron, J. T., Kao, J. C. T. and Myrow, P. M. (2014). Wavelength selection and symmetry breaking in
