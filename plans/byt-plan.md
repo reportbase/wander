@@ -784,3 +784,31 @@ cycle's depth or step on data it was not found on.
 
 **What it cannot show.** Two stations, one year; M is one count over each second half; the interpolation in log
 between levels is a choice; why the field's leaves come as a walk's do is not asked.
+
+### Run 9, the field alone (25 Dec 2026; the cycle not run)
+
+`python3 -I runs/byt/byt9a.py <dir> | diff - runs/byt/run9a.txt` on the 2023 files (`runs/byt/obs9.sha256`, 62 files;
+every file's rows whole; 2,144,996 seconds flagged at Boulder and 4,833,911 at Fredericksburg). Stretches: Boulder 7
+March to 9 December, 277.8 days; Fredericksburg 1 January to 21 August, 232.7 days. **As planned, Z1 and Z2 were
+killed.** M(n)/M(n+1) at 9, 10 and 11 is 1.50, 19.67 and 6.02 at Boulder and 1.76, 1.93 and 1.95 at Fredericksburg,
+against [2.5, 4.5]; the median from a uniform start does not reach 9 at Boulder, but at Fredericksburg its ratios are
+2.54, 2.76 and 2.12, none above 6.
+
+**Found after, before the cycle ran: the data are not the field's at Fredericksburg.** Its second half (27 April to 21
+August) holds 1,285 one-second changes over 20 nT, swings of 100 nT within seconds, and its five widest days, all in
+August, spanning 1,494 to 1,718 nT; by month over 2023 such changes number 1,040 in August on 16 days and 3,490 in
+November. The service did not flag them. Boulder's second half (24 July to 9 December) is quiet, its widest days 113 nT
+and less besides 1 August, but holds three single seconds off by −29, −59 and +229 nT, unflagged; the +229 is wide
+enough to be a leave at 9 from a slot about the value before it, and M at 9 and 10 rests on 2 and 3 leaves. So Z1's and
+Z2's kills were read on data not the field's at one station and on a handful of leaves, some of them single bad seconds,
+at the other; they stand as recorded, and say nothing on the candidate.
+
+**Worked from the law since, no cycle run.** With Boulder's quiet year n\* is 10.58 at one act a second; the climb to
+10 with no miss takes 49 days at one in ten seconds and 148 at one in thirty, longer than its first half of 139 days,
+so at the slower rates the cycle's depth there would be its climb's, not the field's, and Z3 would test the climb.
+
+**Also found: runs 5 to 8's data.** Fredericksburg's 2024 holds 26 to 52 one-second changes over 20 nT a month from
+August to October, in the second half runs 6 to 8 read; whether they are the field's (the storm of 10 October 2024 among
+them) or the instrument's was not looked at in those runs and is not here.
+
+The cycle was not run on 2023. What next is Tom's.
