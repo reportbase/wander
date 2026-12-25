@@ -14083,6 +14083,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The chain brought up to date an eighteenth time** (25 Dec 2026; Tom: "Update the chain"; `plans/written-levels.md`):
+  after BYT run 12; step 6 moved (Boulder's 1.07 with the pivot set on the value is all its storm's climb back, 0.763
+  without it; with a walk's law, the local bursts, the pivot's place and the storm out, what is left of the step is near
+  what the field's times in a slot give); a with-and-without comparison's own noise named; a clause offered for
+  CLAUDE.md's R1810 line, held, not ruled; no paper text changed.
 - **BYT run 12's clause added** (25 Dec 2026; Tom: "Add and record"; R1810): *Reads and Writes* §4 says Boulder's 1.07
   with the pivot set on the value is the climb back from its storm, 0.76 with the storm's two days taken out; C4.35
   extended; the run 12 record and the chain's seventeenth update have notes. No new number (R1698).
