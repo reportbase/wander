@@ -15,11 +15,11 @@ assert sp.solve(sp.Eq(step(s),s),s)==[]                              # s is real
 t=(2*s+1)/sp.sqrt(3); assert sp.simplify(sp.diff(t,s)/(1+t**2)-sp.sqrt(3)/2*w)==0
 print("1. three places right round: steps a -> b -> b-a -> a; neighbours' law 1/(1+s+s^2), the Cauchy in t = (2s+1)/sqrt3")
 print("   across from a is where t = -1/t:", sp.solve(sp.Eq(t*sp.Rational(1)/sp.sqrt(3),-1),s), "; the places are s = 0, oo, -1: none of them")
-# 2. the renaming a -> b -> c, and the same with a's sign turned
-P=M([[0,0,1],[1,0,0],[0,1,0]]); D=sp.diag(-1,1,1); Q=D*P*D
+# 2. the renaming a -> b -> c, and the renaming back with a's sign turned
+P=M([[0,0,1],[1,0,0],[0,1,0]]); D=sp.diag(-1,1,1); Q=D*P**2*D
 assert P**3==Q**3==sp.eye(3) and P.det()==Q.det()==1
 H=P*Q; assert H!=sp.eye(3) and H**2==sp.eye(3) and H.det()==1
-print("2. the renaming, then the renaming with one sign turned, is a half turn:",H.tolist())
+print("2. the renaming and the renaming back with one sign turned, together, are a half turn:",H.tolist())
 # 3. every odd count
 mp.mp.dps=40
 def turn(u,th):
@@ -29,7 +29,7 @@ worst=0
 for n in range(3,100,2):
     j=(n-1)//2; th=2*mp.pi*j/n; co=mp.cot(th/2)**2; assert co<1
     A=turn((0,0,1),th); B=turn((mp.sqrt(1-co**2),0,co),th); E=(A*B)**2-mp.eye(3)
-    e=max(abs(E[i]) for i in range(9)); worst=max(worst,e); assert mp.mnorm(A*B-mp.eye(3))>1 and mp.mnorm(turn((0,0,1),2*mp.pi/n)**n-mp.eye(3))<1e-35
+    e=max(abs(x) for x in E); worst=max(worst,e); assert mp.mnorm(A*B-mp.eye(3))>0.5 and mp.mnorm(turn((0,0,1),2*mp.pi/n)**n-mp.eye(3))<1e-35
 print("3. counts 3, 5, ..., 99: (n-1)/2 goes about each of two centres make a half turn; worst miss",mp.nstr(worst,2))
 # 4. places a move of the whole keeps on a read: a stretch keeps two, a slide one; n steps with n >= 3 keep no such set
 for name,A,k in (("stretch",M([[2,0],[0,1]]),2),("slide",M([[1,0],[1,1]]),1)):

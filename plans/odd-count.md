@@ -83,10 +83,10 @@ places from that home. It is half way between the two farthest.
 
 ## Three places, worked
 
-With three places right round, a step takes a to b, b to b − a, and that home. Named by two neighbours the law is 1/(1
-+ s + s²), the first page's row for three members 60 degrees apart. That is the Cauchy, named by two places that do
-not lie across from each other: with t = (2s + 1)/√3 it is 1/(1 + t²). Across from a is s = −2, half way between b and
-b − a. The renaming a → b → c, followed by the same with one sign turned, is a half turn (exact).
+With three places right round, a step takes a to b, b to b − a, and that home. Named by two neighbours the law is
+1/(1 + s + s²), the first page's row for three members 60 degrees apart. That is the Cauchy, named by two places that
+do not lie across from each other: with t = (2s + 1)/√3 it is 1/(1 + t²). Across from a is s = −2, half way between b
+and b − a. The renaming a → b → c, and the renaming back with one sign turned, together are a half turn (exact).
 
 ## For a pair alone
 
