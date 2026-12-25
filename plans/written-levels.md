@@ -754,6 +754,43 @@ both stations'; C4.16 and C4.35 extended; recorded under R1809 and R1810.
 climb back from its 10 and 11 May storm; with those two days taken out it steps 0.763, below n\*'s 0.806. §4's clause
 says so.
 
+## The chain brought up to date an eighteenth time (25 Dec 2026, after BYT run 12)
+
+*Tom: "Update the chain". What moved since the seventeenth update: how much of Boulder's step is its storm
+(`plans/byt-plan.md`, run 12), and the two clauses added to §4 since. Held, not ruled.*
+
+| # | Step | What moved |
+| --- | --- | --- |
+| 6 | Each read is throttled to the least K that keeps the level above holding. | Boulder's 1.07 with the pivot set on the value is all its storm's: with 10 and 11 May taken out and the field joined it steps 0.763, below n\*'s 0.806 (run 12; §4 says so). At every rate the storm sent the cycle to 7, and the climb back was near the fastest the rule allows: back at 9 after 2.3 days at one act a second and 32.6 at one in thirty (fastest 1.0 and 31.1), not back at 10 in the span at one in 20 and 30. Both predictions were killed the other way: the plan took the cycle's level after the storm as n\*, and it sits 0.6 to 1.1 above. |
+
+**The moving parts, now.**
+- **What the field's step with the rate was not.** Four things in turn looked like the field's: a walk's law (no one
+  walk measures it, run 10); Fredericksburg's local bursts (runs 9 and 10); where the cycle puts its pivot on a step
+  deeper (run 11); and a storm's climb back (run 12). With these out, the centre cycle steps 0.76 at Boulder against
+  n\*'s 0.81, and 0.89 at Fredericksburg against 0.78. What is left of the step is near what the field's times in a slot
+  give.
+- **The cycle carries a storm as long as its climb lasts.** Each level deeper takes about four times the reads of the
+  one before to win back, and the reads are counted in acts, so a slower read carries a shock longer: days at one act a
+  second, months at one in thirty. A depth over a span with a storm in it is the stream's, the rate's and the cycle's
+  history together.
+- **A with-and-without comparison has noise of its own.** Taking out a day that cost the cycle about a level moved
+  Fredericksburg's later means by up to 0.43 and its slope over the half by 0.08, from the cycle's later path alone.
+  Boulder's 0.31 is about four times that. No band for it was sized beforehand; the next such test should size one from
+  several cuts or several starts (R1668's way).
+- **Still open.** n\* over the half was computed with the storm days in, so 0.76 against 0.81 is not quite like with
+  like; Fredericksburg's 0.11 above n\*; one storm at one station.
+- **Thresholds.** Run 12's least cost was worked from the law, on a level that was not: the plan named the approximation
+  and did not check it against run 11's figures, which had the cycle 0.2 to 0.6 above n\*. Worked with the cycle's own
+  level, after the run, the fastest climb gives 0.438 against 0.519 measured. A split at the storm alone could not have
+  answered, since the parts' slopes average to the whole's; that was seen before the run.
+
+**What the ruled text would need, if this were ruled** (offered, held; not ruled). §4 already says a storm takes the
+cycle down several levels at once and that it climbs back ten times as slowly at a tenth of the rate (`runs/byt/byt7.py`),
+and now that Boulder's 1.07 is that climb (`runs/byt/byt12.py`). CLAUDE.md's R1810 line could add: "A depth over a span
+with a storm in it carries the storm as long as the cycle's climb back lasts, longer at a slower rate: never give a step
+with the rate over such a span as the stream's alone." It would be recorded under R1810, with the full rule. That is
+Tom's to rule; until then the rule stands as it is.
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous
