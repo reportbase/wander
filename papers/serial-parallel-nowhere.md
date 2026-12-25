@@ -11322,6 +11322,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   station it still steps 1.07 against 0.81 (`runs/byt/byt11.py`)." (BYT run 11; C4.35 extended). Boulder's figure was
   added to the sentence offered, so that it does not read as both stations'. The rule's lines are not changed. No new
   number (R1698).
+  Extended 25 Dec 2026 (Tom: "Add and record", of the clause offered after BYT run 12): in §4's field passage "though at
+  the other station it still steps 1.07 against 0.81 (`runs/byt/byt11.py`)." becomes "and at the other station 1.07,
+  which is the climb back from its storm: with the storm's two days taken out it steps 0.76 (`runs/byt/byt11.py`,
+  `runs/byt/byt12.py`)." (C4.35 extended). The rule's lines are not changed. No new number (R1698).
 - **R1809** (24 Dec 2026; Tom: "what if every relation space needs a reader that writes it.  every read is throttled to
   a k so that j is not distorted more than allowed by the aggregation.", offered 23 Dec and held; of the split offered
   after the chain was brought up to date, "split it"; of the wording offered, "Add and record"). Ruled as a conditional.
@@ -14079,6 +14083,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **BYT run 12's clause added** (25 Dec 2026; Tom: "Add and record"; R1810): *Reads and Writes* §4 says Boulder's 1.07
+  with the pivot set on the value is the climb back from its storm, 0.76 with the storm's two days taken out; C4.35
+  extended; the run 12 record and the chain's seventeenth update have notes. No new number (R1698).
 - **BYT run 12: how much of Boulder's step is its storm** (25 Dec 2026; Tom: "Plan the Boulder step"; predictions
   480a441; `plans/byt-plan.md`): B1 and B2 killed, the other way from the plan. With its 10 and 11 May storm taken out
   and the field joined, Boulder's centre cycle steps 0.763 a tenth of the rate, not 1.073, below n*'s 0.806: the storm

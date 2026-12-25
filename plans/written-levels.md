@@ -750,6 +750,10 @@ then the paper stands as ruled.
 the nest is not read as giving its own share, and Boulder's 1.07 against 0.81 to the second, so that it is not read as
 both stations'; C4.16 and C4.35 extended; recorded under R1809 and R1810.
 
+**Answered** (25 Dec 2026, BYT run 12; Tom: "Add and record"): Boulder's 1.07 with the pivot set on the value is the
+climb back from its 10 and 11 May storm; with those two days taken out it steps 0.763, below n\*'s 0.806. §4's clause
+says so.
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous
