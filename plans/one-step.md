@@ -59,7 +59,7 @@ likely; it was not searched for.
 
 | Finding | Repair offered |
 | --- | --- |
-| K counts a read's places from home to what lies across; some rows of the table count 2K, right round. They part by one bit and the page does not say so. | Say that which side of home is one bit more, not in log₂ K, and use one count. |
+| K counts a read's places from home to what lies across; some rows of the table count 2K, right round. They part by one bit and the page does not say so. | Done, 25 December 2026 (Tom, "yes, fix the K and 2K count"): the page counts K, a place and the one across from it as one, and says that which of the two it is, is one bit more. §5 goes on counting right round where it says so. |
 | "Moves carry a read's places along" reads as empty, or as false: a move is said to be anything that takes reads to reads, and a stretch does that and does not carry what lies across. The Cauchy rests on this clause and the table has no row for it. | "The steps carry what lies across on one read to what lies across on the next." Add the row. |
 | That places alike weigh alike is put in and not listed. With it one K gives the Cauchy where a third is possible. | List it, a clause of the second thing. |
 | "Half a slot or more, a cycle gains nothing" is so of the widest the thing could be out. On the average it gains: 0.19 of a slot against 0.29, for a thing that moves up to half a slot either way, evenly. | "No longer narrows the widest it could be out." |

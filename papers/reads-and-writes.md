@@ -47,8 +47,9 @@ is in the sections named.
    holds a third; one only has to be possible (§2; R1739, R1742, R1817, R1826).
 2. *K places.* Each read has a finite number K of places of its own, 2 or more, that hold it whole. One move of the
    whole relation space, which takes reads to reads, takes every place of the read to its next. From any home, K steps
-   come to another place, the one that lies *across*, and K more come home. Moves carry a read's places along (§2,
-   "The K places in place of the clause"; §3; R1702, R1826, R1829, R1830).
+   come to another place, the one that lies *across*, and K more come home. So right round there are 2K, the K and the
+   one across from each. K counts each such two as one. Moves carry a read's places along (§2, "The K places in
+   place of the clause"; §3; R1702, R1826, R1829, R1830).
 
 And one naming: a, b and c are three places, each across from the others. Three such always exist, and any three such
 are alike (R1830).
@@ -84,11 +85,12 @@ both leaves room for a third (§2, "Which pairs a third could join").
 - *The turn.* K steps go from all a to all b and change nothing but the names: (a, b) becomes (−b, a), the sign saying
   only which way round. The steps are turns, and the K places are the K equal parts of a quarter turn. With all a and
   all b taken as one place, the join, the first comes again after the last, so the K places are a ring. Told apart,
-  there are 2K right round (§2, §3, §5; R1704, R1736).
+  they are the 2K right round (§2, §3, §5; R1704, R1736).
 - *The density.* One density gives every K its equal places: 1/(1 + s²), the Cauchy. Half of it lies each side of the
   nexus, and it has no mean (§2).
 - *The bit.* At K = 2 the one edge is the nexus. One read leaves which of its K places was kept, log₂ K bits, and at K =
-  2 that is one bit (§3; R1821).
+  2 that is one bit (§3; R1821). Which of two places, each across from the other, is one bit more. This page
+  leaves that bit out of every count, and §5 says "right round" where it is in.
 - *The distortion.* A read of K places misses J of the whole, 0.189 at K = 2 and falling as 1/K² (§4; R1804).
 - *The rest is paint.* Whatever shows up in the K places says nothing of any line above (§2; R1695, R1705).
 
@@ -148,8 +150,8 @@ is worked out, and what is open. The open cells are where to push.
 | **One K only**, no other and no cycle, of a pair alone | The K edges, and nothing between them. A density can agree with the Cauchy at K = 2, 4 and 8 and part from it at 3, 5 and 16. | `runs/one-page/drop.py`; exact | None seen: that a third is possible closes it (§2, "One premise in place of two"), and so does the cycle repeating by the handover (§5). |
 | **No last place**, K without end | The relation space itself: no slot, no bit, J = 0. | §3, §4 (R1804, R1707); by definition | None seen. |
 | **Nothing keeps a place** | Reads, with no record, no order and no cycle. | §4, §5; by definition | What does the keeping in general (R1713). |
-| **A place kept, and the next read not taken from it** | A row of reads that stand alone. With their homes set beforehand, n of them tell a thing that holds still on a pair's ring to log₂ 2nK bits at most, where what is kept, setting each next read, gives a bit a read or more, without end. | §5, "What the next read is" (R1831); exact | What in the world makes a next read start from what was kept. |
-| **The last place alone kept, and nothing stretched** | Homes that go half a slot to and fro, 4K places at most right round. A thing that holds still on a pair's ring is told to log₂ 4K bits by the second read and no better after. One that moves a sixth of a slot or more a read is told to a width at most twice what the whole record gives. | §5, "What the next read is", "How much of the record is enough" (R1836, R1845); exact | With home's last step kept too, one rule tells either kind as the whole record does (§5, "One rule for the step"; R1847). What in the world takes each step half way to the thing's own move, or stretches a place. A grain of dust makes a step that is always the same (§5, "A grain of dust"; R1846), and a layer that breaks at its middle one that halves (§5, "A layer that breaks"; R1849). |
+| **A place kept, and the next read not taken from it** | A row of reads that stand alone. With their homes set beforehand, n of them tell a thing that holds still on a pair's ring to log₂ nK bits at most, where what is kept, setting each next read, gives a bit a read or more, without end. | §5, "What the next read is" (R1831); exact | What in the world makes a next read start from what was kept. |
+| **The last place alone kept, and nothing stretched** | Homes that go half a slot to and fro, 2K places at most. A thing that holds still on a pair's ring is told to log₂ 2K bits by the second read and no better after. One that moves a sixth of a slot or more a read is told to a width at most twice what the whole record gives. | §5, "What the next read is", "How much of the record is enough" (R1836, R1845); exact | With home's last step kept too, one rule tells either kind as the whole record does (§5, "One rule for the step"; R1847). What in the world takes each step half way to the thing's own move, or stretches a place. A grain of dust makes a step that is always the same (§5, "A grain of dust"; R1846), and a layer that breaks at its middle one that halves (§5, "A layer that breaks"; R1849). |
 | **No sharp answer**, the place a thing is in kept only more often than another | All that is said of the read. For a thing that moves, the same best step, its own move. Of a thing that holds still, no bit at every read: what is left falls as the root of the number of reads, by steps that shrink as one over the act. The stretch soon runs out. J is the least a read misses, and no longer what it misses. | §5, "An answer that leans" (R1848); the best step exact, the rest computed or classical | How one answer comes to be left when it leans (§15). |
 | **A place kept in part** | A share of a write, held between the two that met. | §4 (R1750); quantum mechanics put in | How one answer comes to be left. |
 | **The 1 not a length** | How a and b stand, and no amount, total, circle or π. | §6 (R1766); by definition | None seen. |
