@@ -62,6 +62,11 @@ tries it on cases. Build: `pdflatex` twice, in `papers/`; change the two togethe
 streams").* How many of a read's K slots a and b can land in when they come in n whole parts between them: 4 of 8 for
 3 parts, all 8 from 11. For §3 "Where a stream comes in parts" (R1843).
 
+*`plans/one-step.md`, `runs/one-step/check.py` (25 Dec 2026, Tom: "yes, run the stock-take of the first page").* The
+first page read cold by a Claude new to it: what holds, the weakest link (the write), ten smaller findings with a
+repair for each, and one rule for home's step that serves a thing that moves and one that holds still. A wording for
+the write is offered; not ruled.
+
 *`plans/salzmann-1962.md` (25 Dec 2026, Tom: "yes, read Salzmann 1962 and check our argument").* The paper R1829, R1830
 and R1842 lean on, read whole: what each of our facts rests on in it; the even count from his Satz 5.5 in a paragraph;
 and R1842's result without his list of planes. Read for a break by a second Claude. The note for the
