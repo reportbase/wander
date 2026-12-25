@@ -1,0 +1,17 @@
+1. 2999 pairs of states: the weight is 1/(1+t2), t their one ratio, phases and all
+2. 3000 triples: A-C lies between s(+)t and s(-)t in weight; 1699 off one ring, every one strictly inside; 1301 on it, at an end
+3. K = 2..16, 20 rings each: K steps to the place across, K more home with the sign turned; worst 1.8e-15 (float)
+4. 500 markers: unsorted unchanged and each half on the arc at every read; read square to the ring: all given back (E = 1), nothing told
+   a, D = 3/5 4/5 ; the halves' off parts [('3/10', '-2/5'), ('3/10', '2/5')]
+   on the ring, 49 pivots: E = max(|c|, a) and I = D|w|, as the paper has it
+   500 reads with even shares, turned any way about the midline: E2+I2 = 1 at every one, I from nothing to D
+   20000 reads every way round, a = 0.6: E2+I2 at most 1.000000 (float)
+4b. a fourth party at overlap G: the form checked on 500 whole states, worst 7e-16 (float)
+   a = 0.6, G = 0.5: the best pivot on the ring gives back 0.6000, the read square to it 0.7211 = sqrt(a2 + G2 D2)
+   a third party of purity 0.5: at the midline 1.0000 given back, square to the ring 0.5000
+5. |Ex| = |Ey|: 128 different polarizations drawn, 127 of them not along a line
+6. closed walks on one ring: the leftover a sign, never anything between (exact); round five cones s2/(1+s2) of a turn, worst 2e-09 (float)
+7. weak values: on one ring no second part; with a quarter turn of phase between the states, one every time (480)
+8. 500 states averaged over the phase: a2 - b2 kept, the rest gone
+9. 500 pairs of meetings: the joint overlap's size is the product of the two sizes, whatever the phases
+10. settings on one ring: CHSH 2.8284 = 2 sqrt 2; the elegant form 6.4721 on one ring, 6.9282 = 4 sqrt 3 with the ball
