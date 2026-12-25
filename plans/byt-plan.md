@@ -812,3 +812,60 @@ August to October, in the second half runs 6 to 8 read; whether they are the fie
 them) or the instrument's was not looked at in those runs and is not here.
 
 The cycle was not run on 2023. What next is Tom's.
+
+
+## Run 10 plan: runs 6 to 8 on the field cleaned of local bursts (25 Dec 2026, before the run)
+
+*Tom: "Check the 2024 jumps". Run 9 found Fredericksburg's 2024, read by runs 6 to 8, holding one-second changes over
+20 nT that were not looked at. They were checked first, with no cycle run; this plan reruns runs 6 to 8 with them
+taken out.*
+
+**The check.** In run 6's stretches the one-second changes over 20 nT fall in 9 clusters at Boulder and 21 at
+Fredericksburg (clusters joined when under 300 seconds apart). Boulder's are single values thousands of nT off (from
+near 0 to about 20,000 nT), which run 5b's treatment already takes out, and two single seconds on 12 May (46 and 118 nT)
+that return to their value. Fredericksburg's are bursts of back-and-forth changes, the largest of each 29 to 86 nT a
+second (1,926 on 12 July), over seconds to minutes, ending where they began, nearly all between 16 and 22 UTC. Each of
+the 21 was set against the same window, from 5 minutes before to 5 minutes after, at Tucson, Newport and Bay St. Louis
+(one-second adjusted F from geomag.usgs.gov, not committed): Fredericksburg spans 30 to 251 nT (2,235 on 12 July) and
+the three span 0.3 to 5.3 nT, but on 11 May during the storm (13 to 46 nT against 244) and at Tucson on 28 July (10 and
+34 nT, Tucson's own one-second changes of 9 and 30 nT). None of the 21 is the field's; they are local to Fredericksburg.
+At Boulder during the year's largest storm, 10 and 11 May, the largest one-second change is 7.2 nT.
+
+**The rule** (set now): on top of run 6's treatment, a second is bad if it lies from 5 minutes before the first to 5
+minutes after the last of a cluster of one-second changes over 20 nT, clusters joined when under 300 seconds apart; bad
+seconds are filled from the one before. The 20 nT line stands above Boulder's 7.2 in the storm and the three stations'
+changes in the windows (to 3.2 nT but Tucson's 30 on 28 July, not looked at); the line and the margins are choices.
+It takes out 1,512 seconds at Boulder (911 in the second half) and 16,349 at Fredericksburg (7,915).
+
+**Worked first, the field alone.** Leaves of a re-centred slot over the second half, before and after the rule: at
+Boulder 24 and 24 at 9, 72 and 70 at 10; at Fredericksburg 13 and 3 at 9, 50 and 13 at 10, 191 and 90 at 11. Most of
+Fredericksburg's leaves at 9 and 10 that runs 6 to 8 read were the bursts. On the cleaned field the mean time between
+leaves (run 9's candidate) gives n\* at Fredericksburg of 10.30, 10.09, 9.96, 9.78, 9.54, 9.30 and 9.16 at one act in
+1, 2, 3, 5, 10, 20 and 30 seconds, a slope of 0.782 a tenth of the rate; Boulder's is 9.59 to 8.39 and 0.806, as before
+the rule. The climb to 10 with no miss at one act in thirty seconds takes 148 days, longer than Fredericksburg's first
+half of 129, so its slowest rates may sit low for the climb.
+
+**Measured.** `runs/byt/byt10.py`: run 8 on the cleaned field, both stations: the field and a walk of its own cleaned
+one-second steps (shuffled, seed 7), each at one act in 1, 2, 3, 5, 10, 20 and 30 seconds, the mean depth over the
+second half, the slope a tenth of the rate; and n\* from the cleaned field.
+
+**Predictions:**
+
+- **C1 (Boulder as before).** At each rate Boulder's field D(1/k) is within 0.05 of run 8's.
+- **C2 (Fredericksburg deeper).** At each rate Fredericksburg's field D(1/k) is at least 0.2 above run 8's (its leaves
+  at 10 fall from 50 to 13; the line a choice).
+- **C3 (the candidate on the cleaned field).** At Fredericksburg D(1/k) is within 0.35 of n\* at each rate (run 9's
+  line). Boulder's field is nearly run 8's and is no test of it.
+- **C4 (the step).** Fredericksburg's slope is within 0.15 of n\*'s 0.782, in [0.632, 0.932] (run 9's line).
+- **C5 (the walk control holds).** The walk of the cleaned steps has a slope in [0.70, 0.96] at both stations (run 8's
+  Y1).
+
+**Kills.** C1: the rule changes more than the bursts at Boulder. C2: the bursts did not hold Fredericksburg's cycle
+down. C3 or C4: the mean time between leaves does not give the depth or the step on the cleaned field. C5: the walk
+control fails on the cleaned steps.
+
+**What it bears on.** *Reads and Writes* §4's field passage and C4.32 to C4.35 give Fredericksburg's 2024 numbers from
+runs 5b to 8, read with the bursts in. Whatever this run gives, what they say of Fredericksburg will be put to Tom.
+
+**What it cannot show.** One rule, one year; the bursts' cause is not known; Tucson's own changes on 28 July are not
+looked at.
