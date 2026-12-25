@@ -1,3 +1,9 @@
+*Essay 65, The calendar with no last page (25 Dec 2026, Tom: "write an essay on what the calendar dial taught").*
+`papers/essays/65-the-calendar-with-no-last-page.md`, on `essays.html` and in the essays' README. What the calendar
+repository's `endless.html` taught: no end and keeping one's place go together; home has to be put in, since the dial's
+two ends add to nothing; the best known thing is as large as the distance, and a poor one costs little; a kept row says
+nothing without its key, now included; the names are the paint.
+
 *Essay 64, The slider with no end (25 Dec 2026, Tom: "write an essay on what the slider taught").*
 `papers/essays/64-the-slider-with-no-end.md`, on `essays.html` and in the essays' README. What `no-end.html` taught: far
 out, one bit a doubling; the handover goes on without the record but cannot say the amount; keep the pair; a read leaves
