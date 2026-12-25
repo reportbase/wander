@@ -1478,3 +1478,6 @@ moves with K held under a most (Martins 2006). C5.55 is added. The two papers do
 
 *25 December 2026: what the write loses when K has a most (Tom: "yes"). §5 has a new passage, "A most to K", and the
 table of other ways a row for it. C5.56 is added. The first page is not changed.*
+
+*25 December 2026: the first page says its third clause takes K to have no most, and what is lost if it has one (Tom:
+"yes."). R1862's full text says the same.*

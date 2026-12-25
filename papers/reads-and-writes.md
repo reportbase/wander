@@ -152,6 +152,11 @@ the step is put in. It is a comparison. It has no size, and no ratio has to be p
 are, and whether by the same part at every read, is left open, so the half is an example and not a premise (R1862).
 How small a loss is enough is not the read's to say, nor the loss's (R1810).
 
+*The third clause takes K to have no most.* If K has one, the places stop narrowing at π/K for the most K, and once
+home's step is under that the clause cannot be kept. A thing that holds still is then told to half a place and never
+closer, and the loss stops at the quantization loss of the most K, π²/(12K²) for a large one, and does not go to 0
+(exact; §5, "A most to K").
+
 *Where K has to stay as it is*, at 2 say, the step is fitted in its place: each step half way between the last step
 and the most the thing can move between reads (§5, "One rule for the step"; R1847). Then that most is put in, and it
 is the thing's, or two shares, which have no size, stand in its place at some cost (§5, "What could fit the step";
