@@ -1247,3 +1247,9 @@ premise, limit or item for Tom moved. No new number (R1698).*
 layer drawn out by softer rock keeps one of two sharply, act after act, for a thing that holds still. The sentence that
 this stays open is taken out, and the open question and the table's row on the last place alone follow. C5.40 added,
 C5.26 put right. No premise moved and no new number (R1698).*
+
+*25 December 2026: K and 2K (Tom: "yes, fix the K and 2K count"). The first page counted a read's places as K, from home
+to what lies across, and in two rows of its table as 2K, right round, one bit apart. It now counts K throughout, a place
+and the one across from it as one, and says that which of the two it is, is one bit more: the rows give log₂ nK and
+log₂ 2K where they gave log₂ 2nK and log₂ 4K. §5 and the claims, which say "right round", stand. No premise or ruling
+moved and no new number (R1698).*
