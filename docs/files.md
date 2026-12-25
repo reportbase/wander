@@ -140,7 +140,7 @@ streams").* How many of a read's K slots a and b can land in when they come in n
 *`plans/growing-step.md`, `runs/growing-step/check.py` (25 Dec 2026, Tom: "Look for a growing step"): something whose step
 grows when it goes the same way twice (R1858's gap). A thing held by contacts of many strengths, under a push that adds
 up, goes by 1, 3, 5, 7 and starts small on a turn, Rayleigh's law, met in some of the iron in rock. It follows a thing
-over a sixty-fourfold range of moves. What gives the push at each read and adds it up is put in. A wording is offered.*
+over a sixty-fourfold range of moves. What gives the push at each read and adds it up is put in. Ruled the same day (R1859; Tom: "Record the growing step").*
 
 *`plans/own-marks.md`, `runs/own-marks/check.py` (25 Dec 2026, Tom: "Look into the loop"): a thing that rests in marks
 its own move has made. Coming back it halves its step with no width put in, so the loop closes for a thing that holds
@@ -279,6 +279,13 @@ f4e4451): the humidity's shuffled steps held inside its bound, and the law writt
 share; B2, B3 held, B1 killed, B4 killed at 80 minutes only: the bound does not carry the excess; the pace by where the
 humidity stands does, the law so written meeting the cycle at 10 to 40 minutes and at the edge at 80. Script `nts7.py`
 (takes the zip), output `run7.txt`, reproduced by diff.
+
+*`plans/wsc-plan.md` and `runs/wsc/`* — WSC, the write's rule against the standard coder (25 Dec 2026; Tom: "Write the
+test plan"; an exception to R1698 for this test alone). *Planned, not run.* Six recorded streams, each a relation of two
+amounts alike in kind, named and not opened. `machine.py` runs every rule one way and counts bits by one code; `size.py`
+(twelve seconds, `size.txt` beside it) sizes the test on made-up streams, and there half the last step (R1857) keeps
+farther than the standard coder at the same bits for most things that move, and farther than the mean of ten steps for
+all. So the claim on trial is expected to fail, and the plan says it would not persuade.
 
 *`plans/byt-plan.md` and `runs/byt/`* — BYT, whether a measured stream holds a byte (25 Dec 2026; Tom: "yes", to
 planning the search; predictions d3deb2d). The law's depth measured on every stream of the Jena file before any cycle;

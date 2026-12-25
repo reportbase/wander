@@ -1358,6 +1358,12 @@ which closes the loop for a thing that holds still and not for one that moves. T
 next read points to it. C5.47 is new. The references for it and for R1855 are added. No premise moved; no new number
 (R1698).*
 
+*25 December 2026: R1859 recorded (Tom: "Record the growing step"). §5 "A step that grows" is new, after "Marks of its
+own making": a thing held by contacts of many strengths, under a push that adds up, goes by steps that grow the same
+way and start small on a turn, Rayleigh's law. What gives the push toward the thing, and keeps it, is put in. The open
+question on what starts the next read points to it. C5.48 and one reference are new. No premise moved; no new number
+(R1698).*
+
 *25 December 2026: R1857 checked from scratch by a second Claude (Tom: "Check R1857"). The first page and the ruling
 stand. §5 "Half the last step": the exact part now asks that no move be told by the ones before; 13.8 M is about 18 M,
 the first having come from a least width in the script; moves fitted to the places do worse than the patterns tried;
