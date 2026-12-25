@@ -1351,3 +1351,9 @@ limit or item for Tom moved. No new number (R1698).*
 places half as wide as home's last step, and not as wide, so a premise's ratio moved and nothing was added. The
 paragraph under it and two rows of the table follow. §5 "Half the last step" is new, after "The width by many steps",
 and C5.46. The state page's row for the write follows. `follow.html` runs the new ratio. No new number (R1698).*
+
+*25 December 2026: R1858 recorded (Tom: "Record the loop ruling"). §5 "Marks of its own making" is new, after "Half
+the last step": home resting between marks its own moves have made halves its step coming back with no width put in,
+which closes the loop for a thing that holds still and not for one that moves. The open question on what starts the
+next read points to it. C5.47 is new. The references for it and for R1855 are added. No premise moved; no new number
+(R1698).*

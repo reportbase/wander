@@ -10643,6 +10643,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1858** (25 Dec 2026; Tom, of the wording offered: "Record the loop ruling"). **A thing that rests between marks
+  its own moves have made comes back by halves with no width put in, since a step has two ends and home goes to the
+  middle of them. So for a thing that holds still the loop closes by itself, a whole bit a read while the marks last,
+  and the layer of rock is such a case. By itself it can only narrow. For a thing that moves, something else has to
+  make the step longer over new ground, and the marks have to fade. A thing that lies in a hollow of its own making,
+  and not at an edge, stops being told once the thing it follows holds still. All computed or exact; nothing was found
+  that does it for a thing that moves.** The gap R1849, R1852 and R1855 ended at, each half met and not the two
+  together, is closed by this for a thing that holds still and left open for one that moves. Its halving is R1854's
+  ratio 1 at K = 2, not R1857's half. `plans/own-marks.md`.
 - **R1857** (25 Dec 2026; Tom, asked whether to record this as a ruling and put it on the first page: "Record the
   ruling"). **One rule suits a thing that holds still and one that moves: the next read's places are half as wide as
   home's last step. Nothing more is kept or put in than when they are as wide as the step, only the ratio is ½ and
@@ -14989,6 +14998,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1857 recorded** (25 Dec 2026; Tom: "Work out one rule", then "Record the ruling"): *Reads and Writes*' first
   page, the write's third clause, half as wide as home's last step; two rows of its table; §5 "Half the last step",
   new, after "The width by many steps"; C5.46; the state page; both rules files; `follow.html` runs it.
+- **R1858 recorded** (25 Dec 2026; Tom: "Record the loop ruling"): *Reads and Writes* §5 "Marks of its own making"
+  new, after "Half the last step"; the open question on what starts the next read points to it; C5.47 new; the state
+  page; the rules files.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

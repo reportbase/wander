@@ -2096,6 +2096,40 @@ coding, as in "K from home's last step", and the half is not claimed to be ours.
 no evidence about the world, nothing was found in the world that does it (R1855), and there is no new number (R1698;
 `runs/one-rule/check.py`; `runs/one-rule/rests.py`; `plans/one-rule.md`).
 
+**Marks of its own making** (R1858). In the passages before, a place is kept in one thing and a width follows a step
+in another. Say home's own move makes the places. It goes from one place to the next and leaves a trough as long as
+the step, so the ground it came over has two ends, the old home and the new. At each read it is told which side the
+thing is on, and goes to the middle of the ground between home and the nearest end on that side, where two ends that
+push alike balance.
+
+*Coming back, the step halves,* and no width is put in. The trough is as long as the step because it is the step. That
+is the ratio 1 of "K from home's last step", at K = 2, and coarser than "Half the last step", which it does not give.
+What is put in is that the two ends push alike. So for a thing that holds still the loop closes by itself, a whole bit
+a read while the ends last: 1.1 × 10⁻⁶ off after 20 reads, where 2⁻²⁰ is 9.5 × 10⁻⁷ (computed). The ends are the
+record, kept in the ground (R1836). The layer of rock is this case, each break an end of its own making (R1849).
+
+*By itself it can only narrow* (exact). A place between two ends is no longer than the longest stretch gone over. So
+the ground gone over tells how to come back and never how far to go on, and a thing that moves is lost. Something else
+has to make the step longer over new ground, as the larger share does in "What could fit the step". And the ends have
+to fade, since home stops at each old one it meets: with the step made longer by a half, the mean square off after a
+read is 1.7 times the move's where an end lasts one read, 9 where it lasts three and 45 where ten. At its best home is
+1.64 σ off before a read, σ being the spread of the moves, where shares picked freely give 1.44 and the best step,
+told, 1.26 (computed). For a thing that holds still it is the other way, and the longer the ends last the better.
+
+*A whole row of marks* does the reverse. Say a move leaves a row of hollows all about where home stopped, each a part
+f of the step wide, and home lies at the bottom of one. For a thing that moves nothing more is put in, if f is under
+1. At sand's 0.625 the mean square off settles at 0.062 of the move's, for moves by a bell, and at 0.42 for a thing
+that rests nine reads in ten (computed). At f = 1 the row never gets finer (exact). But once the thing holds still
+home is soon told no more, 1.4 bits in all at 0.625, since the thing lies in home's own hollow and home does not move.
+So home has to be at an edge of its places, as it is in the write's rule, and an edge has to be held (R1835).
+
+*In the world* nothing was found that does this for a thing that moves, on six searches of summaries, which is thin. A
+drop that bounces on a shaken liquid is steered by the waves of its own earlier bounces, and they fade over a time the
+shaking sets (Fort and others 2010, searched for these lines). So a loop through a thing's own marks can be had. But
+people make it, the waves' width is the liquid's and the shaking's and not the step's, and it is told of no other
+thing. The streams were made for it and are no evidence about the world, and there is no new number (R1698;
+`runs/own-marks/check.py`; `plans/own-marks.md`).
+
 **A turn gone through again** (R1832). No move stretches a place, but a turn can be gone through more than once. Say
 something turns by t at each go, alike every time, and begins at a known home. After K goes it stands at t ⊕ t ⊕ … ⊕
 t, K of them, and that is the handover of the turn, with no place stretched. Read from that one home after 1, K, K², …
@@ -5557,10 +5591,11 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
   none of these was found whole in the world (R1852). Where K may change none of that is needed, if the next read's
   places are half as wide as home's last step (R1854, R1857). Ripples under a wave have a width that is a fixed part
   of the water's stroke, but the stroke is the wave's; nothing was found where such a step is home's, going to a place
-  kept (R1855). A sharp answer is not wanted there (R1848). A cycle needs such a step as much as the keeping. One
-  thing can do both, a home that is drawn to the thing (§5; R1833), but only as deep as one read, and with no place of
-  the K kept at each act. Something falling from a ridge keeps one of the K, but once, and it has to be set there
-  finely (§5; R1835).
+  kept (R1855). Marks of home's own making close the loop for a thing that holds still, and for one that moves they
+  need a step that grows over new ground and marks that fade (§5; R1858). A sharp answer is not wanted there (R1848).
+  A cycle needs such a step as much as the keeping. One thing can do both, a home that is drawn to the thing (§5;
+  R1833), but only as deep as one read, and with no place of the K kept at each act. Something falling from a ridge
+  keeps one of the K, but once, and it has to be set there finely (§5; R1835).
 - *What sets K for a thing* (R1659), *and what would set a tick* (§15; R1698). Until one of them is named, by routes
   physics does not already tie for K (R1802, R1805), the cycle predicts nothing of its own. The second is two questions
   (§11; R1788). What makes acts even is a part that comes back, or many meetings counted, and nothing in a cycle; what
@@ -5651,6 +5686,10 @@ order, the map from the records and the checklist of what must survive are in `p
 - Aaronson, J. (1978). Ergodic theory for inner functions of the upper half plane. *Annales de l'Institut Henri Poincaré
   B*
   14(3), 233–253.
+- Andersen, K. H., Abel, M., Krug, J., Ellegaard, C., Søndergaard, L. R. and Udesen, J. (2002). Pattern dynamics of
+  vortex ripples in sand: nonlinear modeling and experimental validation. arXiv:cond-mat/0201529. (Read in part.)
+- Auradou, H., Drazer, G., Boschan, A., Hulin, J. P. and Koplik, J. (2006). Flow channeling in a single fracture
+  induced by shear displacement. arXiv:physics/0603058. (Read in part.)
 - Bert, J. A., Koshnick, N. C., Bluhm, H. and Moler, K. A. (2011). Fluxoid fluctuations in mesoscopic superconducting
   rings. *Physical Review B* 84, 134523. (Opened as arXiv 1008.4821.)
 - Bezem, M., Buchholtz, U., Grayson, D. R. and Shulman, M. (2021). Construction of the circle in UniMath. *Journal of
@@ -5661,6 +5700,12 @@ order, the map from the records and the checklist of what must survive are in `p
   (arXiv:1908.04006).
 - Elias, P. (1975). Universal codeword sets and representations of the integers. *IEEE Transactions on Information
   Theory* 21(2), 194–203. (Not opened.)
+- Fort, E., Eddi, A., Boudaoud, A., Moukhtar, J. and Couder, Y. (2010). Path-memory induced quantization of classical
+  orbits. *PNAS* 107, 17515–17520. (Searched for the lines used.)
+- Goehring, L. and Morris, S. W. (2008). The scaling of columnar joints in basalt. *Journal of Geophysical Research*
+  113, B10203. (The abstract.)
+- Hansen, J. L., van Hecke, M., Ellegaard, C., Andersen, K. H., Bohr, T., Haaning, A. and Sams, T. (2001). Stability
+  balloon for two-dimensional vortex ripple patterns. *Physical Review Letters* 87. arXiv:cond-mat/0106465.
 - Isaksen, D. C. (2002). A cohomological viewpoint on elementary school arithmetic. *American Mathematical Monthly*
   109(9), 796–805. (The paper not opened; volume and pages checked, its result as later papers give it.)
 - Lange, L. (1885). Ueber das Beharrungsgesetz. *Berichte der Königlich Sächsischen Gesellschaft der Wissenschaften,

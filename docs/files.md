@@ -138,7 +138,7 @@ streams").* How many of a read's K slots a and b can land in when they come in n
 *`plans/own-marks.md`, `runs/own-marks/check.py` (25 Dec 2026, Tom: "Look into the loop"): a thing that rests in marks
 its own move has made. Coming back it halves its step with no width put in, so the loop closes for a thing that holds
 still; for one that moves, something else has to lengthen the step and the marks have to fade. A bouncing drop steered by
-its own waves is the nearest thing found, and is made by people. A wording is offered and not yet ruled.*
+its own waves is the nearest thing found, and is made by people. Ruled the same day (R1858; Tom: "Record the loop ruling").*
 
 *`plans/step-wide.md`, `runs/step-wide/check.py` (25 Dec 2026, Tom: "Look for it"): whether anything in the world has
 places as wide as its last step (R1854). Sand under waves makes hollows a fixed part of the water's stroke, and cuts
