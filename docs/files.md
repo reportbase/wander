@@ -49,7 +49,11 @@ opened, Xu and others' Damped Pendulum Dataset (five lengths, three rates of dyi
 2.0). Predictions pushed first; Q2, Q3, Q5 and four of Q1's six killed. The byte was worst in still air, where it should
 have been best: the middle the crossings go by was off the half-way line between the tops by up to 0.4 degrees, and a pace taken
 from one crossing carries that into every wait. After the fact (`run2_after.py`), the pace timed by a there-and-back cancels it
-and most of the made swings' figures come back; that is an account of the failure and no prediction met. `swb.py sim 0` to `sim 3` sizes it on a made pendulum, twenty seconds each at most (`sim.txt` is the four): 3 bits held
+and most of the made swings' figures come back; that is an account of the failure and no prediction met.
+Run 3 is planned and not run (the same day; Tom: "yes", to a plan for testing that; `run3.py`, `run3-sim.txt`): thirteen string
+pendulums seen by a camera (de Souza, Maia and de Andrade 2025, Zenodo 15569631, CC BY 4.0), home at the app's own zero, which
+nobody put right. Five predictions, S1 to S5: a there-and-back halves the miss, three crossings do worse than two, and keeping
+pays once the pace is right. The thirteen have not been fetched; their md5s are in the script. `swb.py sim 0` to `sim 3` sizes it on a made pendulum, twenty seconds each at most (`sim.txt` is the four): 3 bits held
 past 90 degrees, 4 to 45, 5 to 20, 6 to 8, 7 below, and all 8 at any width where the swing never dies down, so it is the
 drift that costs. `swb.py run X.csv` reads a recording and prints which of the five predictions stand; `extract.py` takes
 the angle out of the `.mat`.
