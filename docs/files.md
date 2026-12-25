@@ -1,3 +1,8 @@
+*`swing-byte.html`, the swing first on a phone (25 Dec 2026, Tom: "fix the phone layout so the swing shows first").* At 640 pixels across or less
+the swing and its slider come before the controls, which had filled the first screen; the number and Stop or Play share the controls' first row, so they
+are in view with the swing; then a measured swing's whole recording, the eight sweeps, and the rest as they were. On a screen 390 by 844 the swing is at 96 to 325,
+where it was at 635 to 865. Only the styles changed (`order`, in the page's one narrow rule), so the Tab key still meets the controls first; a wide screen is as it was.
+
 *`swing-byte.html`, a made swing that is not perfect (25 Dec 2026, Tom: "return to the demo", then "yes, add all three to the byte
 demo").* What the measured swings taught (SWB runs 2 to 6), to be put in by hand on the made one. **Home can be dragged** along the path, a
 quarter of the width either way (arrow keys too; "Home in the middle" puts it back). The swing is then longer on one side of home than
