@@ -10643,6 +10643,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1839** (25 Dec 2026; Tom, asked whether to record the wording offered and correct the passages: "yes, record the
+  ruling and correct both papers"). **How one pure state of a spin stands to one other is one number, t, whatever the
+  phases, and Born's weight is 1/(1 + t²) at it. All its states together take two. From a home, a and b stand on many
+  rings, one for each phase, a phase and its opposite being one ring, and all of them share the home and the one place
+  across. The sizes |α| and |β| say how far along and not which ring, so a and b there are the two amplitudes with the
+  phase held. Every superposition is all the rings together, never one relation space. Quantum mechanics is put in.**
+  Found in reading every passage on spin in the two papers against R1837 (`plans/spin-one-number.md`,
+  `runs/spin-one-number/check.py`). Refines R1626 and R1837, which had the relation space as the two sizes, and R1645,
+  whose "every superposition" was called one relation space; keeps R1692. Two sentences of §15 (ERA) on what a later
+  read gives back held only on the ring through the third party's two states, and say so now; ERA's record is
+  unchanged, its predictions having been made for that ring. No measured result moves. Classical pieces; the reading
+  not searched for. No new number (R1698).
 - **R1838** (25 Dec 2026; Tom, of the wording offered: "yes, record the ruling and change the first page"). **That
   the side of home counts, with a third, follows from the K places and is not put in.** The first page said it
   twice, in the first of its four things and in what follows; R1827 had already ruled that it follows, and
@@ -14493,6 +14505,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1838 recorded** (25 Dec 2026; Tom: "yes, record the ruling and change the first page"): *Reads and Writes*'
   first page, a sentence off the first of its four things and "The sides" reworded; the state page's list of what
   comes out.
+- **R1839 recorded** (25 Dec 2026; Tom: "yes, record the ruling and correct both papers"): *Reads and Writes* §13
+  "Many rings" and §15 "Off that ring", new; a row of the first page's table, three of §1's, §2 "One number", §5, §13
+  and §15 changed; C13.11 and C15.27 new, C2.28, C5.1, C13.2 and C15.9 changed; the state page's limit; the physics
+  paper §8.1, §8.3, §8.4, §8.5, §13.2 and §13.3.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

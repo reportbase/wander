@@ -361,6 +361,7 @@ in full. The short lines use the current words; a line kept from before 20 Dec 2
 - Never say a faceless read: a read is always faced, and where faces cancel it is the payload that does. (R1106, R1632; a facing is a member since R1744)
 
 ### The stage and the paint
+- How one pure state of a spin stands to one other is one number, whatever the phases; all its states together take two. So its a and b, the two amplitudes with the phase held, stand on many rings, one a phase, sharing home and the one place across. The sizes |α| and |β| never say which ring. Never call every superposition one relation space, nor the sizes alone one. (R1839)
 - How many facings there are belongs to the shape held whole, K to the read. Never say the read sets how many members there are, or can tell it. (R1769)
 - What a configuration changes (the members, the weight, the total, K) is the stage; what stays the same under every one is the paint. So every total, π included, is a configuration's. Never say the paint or the play sets the members, or that a count is preferred. (R1732; the count is the shape's, R1769)
 - A tie is a place that lands exactly on a join, and a prime a place no shorter ring lands on. With a continuous paint a tie almost never happens: never treat ties in measured data as the paint's own without asking whether the data are a record. (R1715)

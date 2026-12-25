@@ -23,10 +23,11 @@ right, is it known, and what could stand in for the step's being linear. Its sha
 alike in law give the Cauchy, with no density assumed. `plans/cauchy-note.md` has the account; `runs/cauchy-note/check.py`
 tries it on cases. Build: `pdflatex` twice, in `papers/`; change the two together.
 
-*`plans/spin-one-number.md` (25 Dec 2026, Tom: "yes, check the spin passages"; not ruled).* Whether all the papers say
+*`plans/spin-one-number.md` (25 Dec 2026, Tom: "yes, check the spin passages"; ruled the same day, R1839,
+in §13 "Many rings" and §15 "Off that ring").* Whether all the papers say
 of spin keeps to R1837's one number. How one pure state stands to one other does, at any phases; how all of them stand
 takes two. So a spin's a and b stand on many rings, one for each phase, and the sizes say how far along and not which
-ring. Two sentences of §15 (what a later read gives back) hold on one ring only, and R1645's "every superposition" is
+ring. Two sentences of §15 (what a later read gives back) held on one ring only, and R1645's "every superposition" is
 not one relation space. No measured result moves. `runs/spin-one-number/check.py`.
 
 *`plans/clauses.md` (24 Dec 2026, Tom: "yes", to listing every separate claim inside the first page's four things; the

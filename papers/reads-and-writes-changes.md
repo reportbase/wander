@@ -1111,3 +1111,10 @@ runs 3 and 4). C3.16 added. The state page is unchanged: no premise, limit or it
 *25 December 2026: R1838 (Tom, of the wording offered: "yes, record the ruling and change the first page"). That the
 side of home counts, with a third, comes off the first of the first page's four things. It was already in what
 follows, from the K places (R1827). No claim, result or number changed (R1698).*
+
+*25 December 2026: R1839 (Tom, of the ruling offered: "yes, record the ruling and correct both papers"). A spin's a
+and b are its two amplitudes with the phase held, and stand on many rings. §13 "Many rings" is new, and the first
+page's table, §1's table, §2 "One number" and §5 say it too. §15 "Off that ring" is new: two sentences on what a later
+read of the third party gives back held for the pivots on one ring only, and were worded as if for every read. C13.11
+and C15.27 new; C2.28, C5.1, C13.2 and C15.9 changed. The physics paper's §8 and §13 are corrected with it. No
+measured result changed and no new number (R1698).*
