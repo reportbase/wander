@@ -65,8 +65,8 @@ other names, and a density at home that is neither nothing nor endless makes it 
   never say the Cauchy is there because it misses least. If something in the world is worn down to what misses least,
   that is physics', and is not shown.
 - The third-member result uses three members overlapping alike, which is no member preferred.
-- What a thing with α between 0 and 2 would be is not worked. A paint can have it: correlated parts do, α = −2ρ (from
-  memory).
+- What a thing with α between 0 and 2 would be is not worked. A paint can have it: correlated parts do, α = −2ρ
+  (looked up 25 December: `plans/references-check.md`, last section).
 
 ## What is known, and the search
 

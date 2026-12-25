@@ -130,7 +130,7 @@ is worked out, and what is open. The open cells are where to push.
 | **No mixture**, for a pair | Any increasing rule that keeps the exchange, with a density for each, the lemniscate's among them. With three members, the powers s^k alone, one stage under other names. | §2, "What the first premise comes out of"; exact, classical | Things that move by another rule: a swing whose pull is not in proportion does (§2, "Which pairs a third could join"). That is their play and not the read's. What else does is not looked for. |
 | **One name preferred** | A thumb of t: the nexus's edge moves to s = t, and swapping the names no longer keeps the law. The exact points are four, six or two, by t² (R1787). | §2, "Its thumb is 1"; §6a; exact | Nothing by itself: what moves a thumb is amounts, the paint's (§5a). |
 | **K places on some reads between members and not on others**, so that c can stand apart from a and b | How c stands to the other two follows any law at all. With the read about c still having its K places, for every K, the pair a, b keeps its Cauchy, the same at every share of c. With no read having them and only the names alike, the pair keeps its nexus as median and nothing else. | §2, "If some place were preferred"; exact | None seen: no read of the pair could tell that c stands apart. |
-| **K places that do not end at what lies across**, so that a home has more than one place across on a read, or, for a pair alone, a ring closed by more than a renaming | 1/(1 + αs + s²), α above −2. Each has K like places and its median at the nexus. α = 2 is two buckets, flat on the chord; above 2 is a boost. | §2, "One premise in place of two"; §3, "A renaming in place of the peak"; exact | With three members alike, α is their reach ℓ apart: 2 cos ℓ on a stage bent like a ball, 2 on a flat one, 2 cosh ℓ on one bent like a saddle (§2, "One premise in place of two"). α is also twice how far a and b are the same stuff (§3, "What α is"). That K places on every read give the rest for the whole relation space rests on two theorems of Salzmann's and an argument between them that no mathematician has read (§2, "The K places in place of the clause", "Crossing names the ratios"). With K places that hold them on some reads and not on others there is one more kind, a band with a half twist: three members alike are on it for α between −2 and −1, its closed reads keep the Cauchy, and its open ones have no K places that hold them (§2, "The read on the twisted band"). A kept place's own two ends, read as a pair, are such: α is √2 at K = 2 and nears 2 as K grows (§5, "What the next read is"). Open: what else between 0 and 2 would be. Between −2 and 2 it is the positive side of the ratio of two correlated normals, α = −2ρ (classical, from memory), so a paint can have it. |
+| **K places that do not end at what lies across**, so that a home has more than one place across on a read, or, for a pair alone, a ring closed by more than a renaming | 1/(1 + αs + s²), α above −2. Each has K like places and its median at the nexus. α = 2 is two buckets, flat on the chord; above 2 is a boost. | §2, "One premise in place of two"; §3, "A renaming in place of the peak"; exact | With three members alike, α is their reach ℓ apart: 2 cos ℓ on a stage bent like a ball, 2 on a flat one, 2 cosh ℓ on one bent like a saddle (§2, "One premise in place of two"). α is also twice how far a and b are the same stuff (§3, "What α is"). That K places on every read give the rest for the whole relation space rests on two theorems of Salzmann's and an argument between them that no mathematician has read (§2, "The K places in place of the clause", "Crossing names the ratios"). With K places that hold them on some reads and not on others there is one more kind, a band with a half twist: three members alike are on it for α between −2 and −1, its closed reads keep the Cauchy, and its open ones have no K places that hold them (§2, "The read on the twisted band"). A kept place's own two ends, read as a pair, are such: α is √2 at K = 2 and nears 2 as K grows (§5, "What the next read is"). Open: what else between 0 and 2 would be. Between −2 and 2 it is the positive side of the ratio of two normals of one size and mean 0, correlated by ρ, with α = −2ρ, so a paint can have it (classical: it is ρ + √(1 − ρ²) times the ratio of two independent ones, which is Cauchy). |
 | **Moves that keep the weight alone**, and need not take reads to reads | Each read between members still has its K places, the K steps still change only the names, and the even weight can still be kept everywhere. Nearness goes: near places fly apart. | §2, "What a move has to keep"; computed at K = 2 | Whether steps that do take reads to reads, on the reads between members alone, could do so on some other plane of reads, if nothing were said of what lies across. With it said, or with a step on every read, none can (§2, "Crossing names the ratios", "What carrying the places along is for"). |
 | **Two numbers to say how a and b stand**, and not one | A read like the surface of a ball: its places are no ring, and home does not cut it in two, so there is no side to count. One step can still come to what lies across, but there are no K places for K of 2 or more, since some place is always home after two goes. | §2, "One number" (R1837); exact, classical | Nothing here. All the states of a spin take two numbers; with the phase held they are rings of one, and a and b stand on many (§13; R1839). |
 | **Crossing reads that near ones can pass by**, so that there can be a fourth member | Two reads need not cross, and it takes three numbers to tell a place. Each read still has its K places, and the Cauchy is still the density on it. | §2, "One number" (R1844); exact, classical | None seen. No read is changed by it, and a, b and c among themselves stand as before. |
@@ -1652,8 +1652,9 @@ a whole one stands between them, 0.987 of the time in the case run. Where none d
 below to the one above and back at nearly every block, the more exactly the more must fail together. With two counts
 between them, which both hold, it goes back and forth as well, but by chance, and the more seldom the more must fail
 together. The stays tell the two apart, even as a clock's in the first and spread as much as their mean in the second.
-That steps larger than the gap make a thing hunt is known of controls, and going by chance between two states that
-hold is Kramers's (1940); the reading is not searched.
+That steps larger than the gap make a thing hunt is known of controls. That a thing leaves by chance one state that
+holds for another, exponentially more seldom the more stands between them, is Kramers's (1940, §5); the
+reading is not searched.
 
 Superconducting rings show both ways to a point (`plans/scr-plan.md`, `runs/scr/`). Their count is times round and not
 a K, as with the trapped flow above, so what is tried is how a found count gives way; what must fail together is told
@@ -2077,8 +2078,9 @@ This is a form for the conjecture and no proof of it. Nothing in the first relat
 second is put in, by asking that nothing be dropped. In the world one act of this form is found, in a kick and in any
 meeting that keeps the speed (§14), given the laws of motion; a row of kicks does not repeat the act on what it
 leaves, which is what the cycle does. The step is the baker's map, spreading one number and drawing in the other, and
-that the second number is the least that makes the doubling lossless, and the only one up to renaming, is classical
-(Rokhlin 1961, from memory); the statement in the join and the nexus was not found, on one search.
+that the two numbers together are the least that make the doubling lossless, and the only such up to renaming, is
+classical (Rokhlin 1961, as Bruin and Kalle 2014 give it); the statement in the join and the nexus was not
+found, on one search.
 
 **What the rings write.** The sieve is the join at work on a row of places, and it asks nothing of what the places
 hold. There are three acts and no other. A ring is begun at a place nothing is written on, with a place for each place
@@ -5326,6 +5328,9 @@ order, the map from the records and the checklist of what must survive are in `p
 - Brinkman, T. (2026). *Observation from Somewhere: addresses given, payloads met.* Working paper, archived.
 - Bullock, J. M., Mallada González, L., Tamme, R., Götzenberger, L., White, S. M., Pärtel, M. and Hooftman, D. A. P.
   (2017). A synthesis of empirical plant dispersal kernels. *Journal of Ecology* 105(1), 6–19.
+- Bruin, H. and Kalle, C. (2014). Natural extensions for piecewise affine maps via Hofbauer towers. *Monatshefte für
+  Mathematik* 175(1), 65–88. arXiv:1306.5451. (Introduction and Definition 1 read: the smallest invertible system that
+  holds a given one, any two such alike by Rokhlin, and the baker's map for the doubling.)
 - Burn, B. J. (1966). On the depolarization of discrete radio sources by Faraday dispersion. *Monthly Notices of the
   Royal
   Astronomical Society* 133, 67–83.
@@ -5463,7 +5468,7 @@ order, the map from the records and the checklist of what must survive are in `p
 - Kramer, L., Ben-Jacob, E., Brand, H. and Cross, M. C. (1982). Wavelength selection in systems far from equilibrium.
   *Physical Review Letters* 49, 1891. (The abstract only.)
 - Kramers, H. A. (1940). Brownian motion in a field of force and the diffusion model of chemical reactions. *Physica*
-  7, 284–304. (From memory, not opened.)
+  7(4), 284–304. (§5 read.)
 - Früh, W.-G. and Read, P. L. (1997). Wave interactions and the transition to chaos of baroclinic waves in a thermally
   driven rotating annulus. *Philosophical Transactions of the Royal Society A* 355(1722), 101–153. (The abstract read,
   in a catalogue; the paper not opened.)
@@ -5538,8 +5543,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Rodrigues, O. (1840). Des lois géométriques qui régissent les déplacements d'un système solide dans l'espace. *Journal
   de Mathématiques Pures et Appliquées* 5, 380–440.
 - Rokhlin, V. A. (1961). Exact endomorphisms of a Lebesgue space. *Izvestiya Akademii Nauk SSSR, Seriya
-  Matematicheskaya* 25, 499–530. (Not opened; volume and pages checked; that the second number is the least and the only
-  one, from memory.)
+  Matematicheskaya* 25, 499–530. (Not opened; as Bruin and Kalle 2014 give it, from its Hungarian printing of
+  1964.)
 - Roy, W. (1785). An account of the measurement of a base on Hounslow-Heath. *Philosophical Transactions* 75, 385–480.
 - Salzmann, H. R. (1969). Geometries on surfaces. *Pacific Journal of Mathematics* 29(2), 397–402. (Read whole.)
 - Salzmann, H. (1975). Homogene kompakte projektive Ebenen. *Pacific Journal of Mathematics* 60(2), 217–234. (Pages 217
