@@ -1566,133 +1566,134 @@ open; no mechanism is proposed (R1671).
 
 ## 5. The cycle
 
-The section goes in five parts: the cycle, a bit and the relation space it implies; the ring its K places make; what
-closes when there are three members; how the ring and the map follow from the single vantage; and the cycle run. How
-the next act is set is not shown; a mechanism that could set it has a section of its own (§5a).
+The section goes in five parts: the cycle, a bit and the relation space it implies, and what could start the next read
+from what is kept; the ring its K places make; what closes when there are three members; how the ring and the map
+follow from the single vantage; and the cycle run. How the next act is set is not shown; a mechanism that could set it
+has a section of its own (§5a).
 
 **A bit and its relation space imply each other.** A write leaves which place was kept, a bit at K = 2, and the next
 read is taken from it (R1831). A bit's two values, named, are two ends, and every way those relate is a relation space
-(R1645). The two ends of the place kept are another thing, and are not one by themselves (below). The bit implies the space, never its weight: the weight is the premise of §2. Nothing
-carries the discrete over to the continuous; the pick implies it. The classical pieces are superposition, the interval
-of chances and the convex hull; the reading is the series'.
+(R1645). The bit implies the space, never its weight: the weight is the premise of §2. Nothing carries the discrete
+over to the continuous; the pick implies it. The classical pieces are superposition, the interval of chances and the
+convex hull; the reading is the series'.
 
-**What the next read is** (R1831). A relation space's two ends lie across from each other, K steps apart (§2; R1830).
-A kept place's two ends are one step apart. Take them by themselves as a and b, and every mixture of them has the
-weight 1/(1 + αs + s²), with α √2 at K = 2, √3 at K = 3, and nearing 2, two buckets, as K grows (α is 2 cos ℓ, as in
-§2, their reach ℓ one step). So they are not the next relation space, and the smaller the place kept, the nearer they
-are to two lots of one stuff. It is the second kind of R1670, a stretch between two picked points, which has no
-horizon. What makes a cycle is that what is kept *sets* the next read, and it can do so in two ways.
+The next four passages ask one thing: what in the world could keep one place of the K, and start the next read from
+what is kept? They find it done once, and not act after act (R1713).
+
+**What the next read is** (R1831). It is not the kept place's own two ends. A relation space's two ends lie across
+from each other, K steps apart (§2; R1830), and a kept place's are one step apart. Take them by themselves as a and b,
+and every mixture of them has the weight 1/(1 + αs + s²), with α √2 at K = 2, √3 at K = 3, and nearing 2, two buckets,
+as K grows (α is 2 cos ℓ, as in §2, their reach ℓ one step). It is the second kind of R1670, a stretch between two
+picked points, which has no horizon. What makes a cycle is that what is kept *sets* the next read, and it can do so in
+two ways.
 
 *By a move.* The next home stands at the middle of what all the kept places leave together, with the same K. This is
 the pivot moved (§4). One edge falls in what is left, at home, and the thing is on one side of it or the other: one
 bit, and the same again without end. It is never more than one, for a pair, since the next edges are as far apart as
 the first kept place is wide. So for a pair a K above 2 leaves log₂ K bits at the first read and one at each after it.
 
-*By the handover* (below). The kept place is laid over the whole again, and every read leaves log₂ K bits. Moves keep
-how near two places are (R1826), and this takes two ends one step apart to two that lie across, so it is no move. It
-keeps the even weight and not mixture; a mixture of the ends would keep mixture and not the weight; nothing keeps
-both. It is a gear, as a minute hand lays each hour over the whole dial by going twelve times as fast. So where a
-passage uses it as the cycle of a place that is held, it is put in. What does it in the world is below (R1832).
+*By the handover* (its arithmetic is in "The handover", below). The last kept place is laid over the whole again, as a
+minute hand lays each hour over the whole dial, and every read leaves log₂ K bits. Moves keep how near two places are
+(R1826), and this takes two ends one step apart to two that lie across, so it is no move. It keeps the even weight and
+not mixture, and nothing keeps both. So where a passage uses it as the cycle of a place that is held, it is put in.
 
-*What each needs* (R1836). A read's kept place is always one step wide. Taken from the last one alone, home goes half
-a step on and then on or back, and stands at 4K places at most, right round; the second read tells one bit more, and
-no later one tells anything new of a thing that holds still. What goes on is what all the kept places leave
-*together*, half as wide after each act. So the move needs the record kept, and nothing stretched. The handover needs
-only the last place, and stretches it. One or the other is put in with the keeping. The record need not be a list:
-from a known start and K no two runs of picks end at the same home, so home holds it, if it stands as finely as all
-that has been told. By the handover home holds nothing of the earlier picks. A home that is drawn (below) comes to the
-thing itself, and is neither way. Checked in fractions (`plans/clauses.md`, `runs/clauses/check.py`).
+*What each needs* (R1836). The move needs the record kept, and nothing stretched. A read's kept place is always one
+step wide, so taken from the last one alone home goes half a step on and then on or back, and stands at 4K places at
+most, right round: the second read tells one bit more, and no later one tells anything new of a thing that holds
+still. What goes on is what all the kept places leave *together*, half as wide after each act. The record need not be
+a list, since from a known start and K no two runs of picks end at the same home: home holds it, if it stands as
+finely as all that has been told. The handover needs only the last place, and stretches it. One rule serves whatever
+was kept, home holds nothing of the earlier picks, and it runs on with the record dropped. So one or the other is put
+in with the keeping.
 
-At K = 2 the two ways leave the same record of a thing that holds still, bit for bit (BYS run 1). With a third there
-is a way to use a larger K by moves alone, for a thing on the pair's own ring: not home but the axis, the member
-outside the pair, stands near the kept place, about a quarter of the place's width off the ring, and all the edges
-right round pass close by. At K = 2 that cuts the place in four alike, exactly.
+At K = 2 the two ways leave the same record of a thing that holds still, bit for bit (BYS run 1). With a third, moves
+alone can use a larger K, for a thing on the pair's own ring: the axis, the member outside the pair, stands near the
+kept place, a little off the ring, and more of the edges cut it (at K = 2, in four alike, exactly). Which rule was
+used is in no record, and is kept with its key (§10; R1783, R1784). None of this picks a K for a thing (R1796).
 
-Keeping adds little by itself. Sixteen reads at K = 2 with their homes set beforehand tell a thing on the pair's ring
-to 6 bits at most. By the move all that was kept is needed, since the next home is placed by it; by the handover one
-rule can serve whatever was kept, and runs on with the record dropped. Which rule was used is in no record, and is
-kept with its key (§10; R1783, R1784). None of this picks a K for a thing (R1796). Checked in fractions, the axis's
-table by search (`plans/next-read.md`, `runs/next-read/check.py`); questions set by the last answer going deeper than
-questions set beforehand is a commonplace of searching, and the reading was not searched for.
-
-**A turn gone through again** (R1832). No move stretches a place. But say something turns by t at each go, alike every
-time, and begins at a known home. After K goes it stands at t ⊕ t ⊕ … ⊕ t, K of them, and that is the handover of the
-turn, with no place stretched. Read from that one home after 1, K, K², … goes, each time from a fresh start, the places
-kept are the digits of the turn: log₂ 2K bits at the first read, right round, and log₂ K more at each after it. What
-is put in there is the start, that the goes are alike, which no record tells and which is declared (R1788), and the
-waits. With sharp reads the kept place tells which of K and sets nothing, so these are reads that stand alone, and go
-deep since each waits longer than the last. The photon sent again and again through one plate is the case measured
-(§15, HND): its goes are halved from read to read, and the digits kept do move its homes, its one answer not being a
-sharp read. A place that is only held has nothing that goes through a turn again, and for it the handover stays put in.
-
-*The stretch in the world.* A thing that meets its like is related with itself, (a, b) going to (a² − b², 2ab).
-Machines have been built on that: of two oscillators woken in turn, each drives the other, and how far on the first
-stands is doubled every cycle, near enough (Kuznetsov 2005, by computing; Kuznetsov and Seleznev 2006, a circuit).
-They run on whatever is kept. Of things nobody built, one case is known, the turns by which space of one simple kind is
-thought to shrink toward a beginning: its three shares lie on a ring, and each turn takes the ring twice round itself.
-But its stretch runs from 1 to 3, so the even weight is not kept, and it has not been observed. Bounces off round
-things spread by lengths, which are the play's (§14; Sinai 1970). The search was thin.
-
-*Fair bits do not show what is read.* Let each act of such a machine be knocked by about e. Its first place is told to
-a little short of log₂ 1/e bits. Every later act still leaves a fair bit, but of the knocks and not of the thing.
+**A turn gone through again** (R1832). No move stretches a place, but a turn can be gone through more than once. Say
+something turns by t at each go, alike every time, and begins at a known home. After K goes it stands at t ⊕ t ⊕ … ⊕
+t, K of them, and that is the handover of the turn, with no place stretched. Read from that one home after 1, K, K², …
+goes, each time from a fresh start, the places kept are the digits of the turn: log₂ 2K bits at the first read,
+counted right round, and log₂ K more at each after it. What is put in there is the start, that the goes are alike,
+which no record tells and which is declared (R1788), and the waits. With sharp reads the kept place tells which of K
+and sets nothing, so these are reads that stand alone, and they go deep since each waits longer than the last. The
+photon sent again and again through one plate is the case measured (§15, HND), though its one answer is not a sharp
+read, and there the digits kept do move its homes. A place that is only held has nothing that goes through a turn
+again, and for it the handover stays put in.
 
 *What a kept place saves.* After g goes a read has 2Kg edges right round, so reads with homes set beforehand, each
-from a fresh start, tell at most as many parts as 2K times all their goes together. At K = 2, n bits then need 2ⁿ/4
-goes or more. With what is kept setting each next home, n − 1 reads of one go do it: 15 for sixteen bits, against
-16,384 goes with homes spread beforehand, and 15 reads and 32,767 goes with the waits doubled. So waiting saves reads,
-and only what is kept, setting the next home, saves both. The home has then to be placed as finely as the thing is to
-be told, and what could place it, though no finer than one read, is below (R1833). Checked in fractions, the knocks by
-simulation (`plans/stretch.md`, `runs/stretch/check.py`). The pieces are classical, finding a period by waiting longer
-among them; the sort, a place stretched against a turn gone through again, was not searched for.
+from a fresh start, tell at most as many parts as 2K times all their goes together. At K = 2, sixteen reads of one go
+each then tell 6 bits at most, and n bits need 2ⁿ/4 goes or more. With what is kept setting each next home, n − 1
+reads of one go do it. For sixteen bits that is 15 reads and 15 goes, against 16,384 goes with homes spread
+beforehand, or 15 reads and 32,767 goes with the waits doubled. So waiting saves reads, and only what is kept, setting
+the next home, saves both. The home has then to be placed as finely as the thing is to be told. What could place it,
+though no finer than one read, is the next passage's (R1833).
 
-**A home that is drawn** (R1833). What keeps a place and what puts the next home there can be one thing. Say home is
-where something stands that yields to a push toward the thing, as a needle does to a field. That home is such a thing
-is a choice, and is named. Then where it comes to rest is the place kept, and the next home as well.
+*The stretch in the world.* A thing that meets its like is related with itself, (a, b) going to (a² − b², 2ab).
+Machines built on that do the doubling at every cycle, near enough, whether or not anything is kept (Kuznetsov 2005,
+by computing; Kuznetsov and Seleznev 2006, a circuit). Of things nobody built one case is known, on a thin search: the
+turns by which space of one simple kind is thought to shrink toward a beginning. It has not been observed, and its
+stretch is uneven, so the even weight is not kept.
 
-Take a push that goes as ab/(a² + b²), a and b being how the thing stands from home, and a pace that goes with the push.
-The leftover slope then falls by the same factor in each equal wait, u = u₀e^(−ct), exactly, from any start but one
-just across. So nothing has to place home finely: the push fades as home comes near, and n bits take a wait in
-proportion to n. (For a needle it is the slope of half its turn that falls so.) It is home that is drawn here, and not
-the thumb, which §5a's plank drives.
+*Fair bits do not show what is read.* Let each act of such a machine be knocked by about e. Its first place is told to
+a little short of log₂ 1/e bits, and every later act still leaves a fair bit, but of the knocks and not of the thing.
 
-*What it takes.* A push, and the motion passed on, for with nothing passed on home swings through and out again for
-ever. Against knocks it takes a hold as well: friction, a dent, water turned to mud.
+**A home that is drawn** (R1833). What keeps a place and what puts the next home there can be one thing, though only
+as finely as one read and with no jump. Say home is where something stands that yields to a push toward the thing, as
+a needle does to a field. That is a choice, and is named. Then where it comes to rest is the place kept, and the next
+home as well. It is neither of the two ways above, since home comes to the thing itself. And it is home that is drawn
+here, and not the thumb, which §5a's plank drives.
+
+Take first no knocks and nothing that holds home back, its motion passed on at once, so that its pace goes with the
+push; and a push that goes as ab/(a² + b²), a and b being how the thing stands from home. The leftover slope then
+falls by the same factor in each equal wait, u = u₀e^(−ct), exactly, from any start but one just across. So nothing
+has to place home finely: the push fades as home comes near, and n bits take a wait in proportion to n. (For a needle
+it is the slope of half its turn that falls so.) With nothing passed on, home swings through and out again for ever.
+And against knocks it takes a hold as well, something that resists a small push: friction, a dent, water turned to
+mud.
 
 *What a hold costs.* Home stops where the push falls to the hold, a little short of the thing, and a thing nearer than
-that does not move it. By the push above the places a hold cannot tell apart are alike wherever home stands, 2K of them
-right round, with K about π/2 times the greatest push over the hold: 3, 8 and 78 at holds of a quarter, a tenth and a
-hundredth, the greatest push being a half. This K is a limit on how fine, with one end only, and not a K found (R1811).
-Once home has stopped, waiting tells no more. So all the drawing in leaves log₂ 2K bits, what one read of K places
-leaves right round (R1821): it takes the place of one fine read, and not of a cycle that goes on. A thing just across
-gives no push either, and home cannot tell it from a thing at home.
+that does not move it. By the push above the places a hold cannot tell apart are alike wherever home stands, 2K of
+them right round, with K about π/2 times the greatest push over the hold. This K is a limit on how fine, and not a K
+found (R1811): only the knocks stop the hold from being as small as you like. So where home stands, taken by itself,
+tells log₂ 2K bits, what one read of K places leaves right round (R1821), and waiting tells no more. A thing just
+across gives no push either, and home cannot tell it from a thing at home.
 
-*What is kept so.* Home gets there without a jump, and where it stands is one of K only when told against another ring.
-So this is not the cycle above, which keeps one place of the K at each read, and what does that stays open (R1713).
-Grains that turn to the earth's field in still water and are then held in mud are a case nobody built, a bed of them
-keeping the direction better than one grain; but once held there is no next read. All of it is laws of motion put in,
-and it is one way and not a showing that every write is kept so. Checked in symbols and by simulation
-(`plans/next-home.md`, `runs/next-home/check.py`). The mechanics is classical; the reading was not searched for.
+*What is kept so.* Home gets there without a jump, and where it stands is one of K only when told against another
+ring. So this is not the cycle above, which keeps one place of the K at each read. And what is held for good has no
+next read, as with grains that turn to the earth's field in still water and are then caught in mud. All of it is laws
+of motion put in, and it is one way and not a showing that every write is kept so.
 
 **A ridge** (R1835). One place of the K can be kept with a jump, once. Set a ball just on top of a round hill with
-hollows evenly about it, one to a slot, and push it toward the thing. It falls into the hollow of the thing's own slot,
-however weak the push, where nothing knocks it, its motion is passed on at once, the push is the same all over the hill
-and the land is alike on both sides of every edge: on an edge only the push acts across, and it acts toward the thing.
-§5a's beam made top-heavy is the case of two, the nexus its edge.
+hollows evenly about it, one to a slot, and push it toward the thing. Let nothing knock it, its motion be passed on at
+once, the push be the same all over the hill and the land alike on both sides of every edge. Then it falls into the
+hollow of the thing's own slot, however weak the push: on an edge only the push acts across, and it acts toward the
+thing. What jumps is where it ends, since two things close by on either side of an edge send it to different hollows.
+(The hollows right round are the 2K places if the push is alike for (a, b) and (−a, −b); by any other they tell the
+relation's sign as well, R1798.) §5a's beam made top-heavy is the case of two, the nexus its edge.
 
-But it has to be set on the ridge more finely than the push is strong. Set off by as much as the push would move it, it
-goes right 70 times in 100 with two hollows and 24 with eight. And the push has to be more than the knocks: it always
-falls some way, so a whole bit is always kept, and it need not be the thing's.
+But it has to be set on the ridge more finely than the push is strong. Set off by as much as the push would move it,
+it goes right 70 times in 100 with two hollows, where chance gives 50, and 24 with eight, where chance gives 12.5. And
+the push has to be more than the knocks: it always falls some way, so a whole bit is always kept, and it need not be
+the thing's.
 
-For another act a ridge must stand where it came to rest, as where a valley's floor forks. Lifted back to the first
-ridge it has lost the place. And the push goes as what is left over, so against knocks each act takes four times the wait
-of the one before.
+For another act a ridge must stand where it came to rest, as where a valley's floor forks; lifted back to the first
+ridge it has lost the place. And the push goes as what is left over, about half as much at each fork in two, so
+against knocks each act takes four times the wait of the one before.
 
-*A picture of the whole cycle* is an ideal stream, forking evenly with nothing mixing. What floats goes one way of two at
-each fork, and its branch is the next stream, so its share of the flow is doubled, the kept half taken as the whole. That
-is the handover's doubling on another law: past the nexus its edges are not the read's, and two flows are two lots of one
-stuff (R1688). It is not a read, and it says nothing for the Cauchy. What keeps one place of the K, act after act, stays
-open (R1713). Checked in fractions and by simulation (`plans/ridge.md`, `runs/ridge/check.py`). The mechanics is
-classical; the stream read so was not found in one search.
+*A picture of the whole cycle* is an ideal stream, forking evenly with nothing mixing. What floats goes one way of two
+at each fork, and its branch is the next stream, so its share of the flow is doubled, less one if it went past the
+tip: the kept half is taken as the whole. That is the handover's doubling on another law. Past the nexus its edges are
+not the read's, and two flows are two lots of one stuff (R1688). So it is not a read, and it says nothing for the
+Cauchy.
+
+What keeps one place of the K, act after act, stays open (R1713). The four passages were checked in fractions, in
+symbols and by simulation (`runs/next-read/check.py`, `runs/stretch/check.py`, `runs/next-home/check.py`,
+`runs/ridge/check.py`, `runs/clauses/check.py`), and the rest is in the notes (`plans/next-read.md`,
+`plans/stretch.md`, `plans/next-home.md`, `plans/ridge.md`, `plans/clauses.md`). The pieces are classical: searching
+by halves, finding a period by waiting longer, the mechanics. The readings were not searched for, but for the stream,
+which was not found in one search.
 
 **One pair, two uses.** The pair {0, 1} is the same in both acts (R1647). Read, its ends bound the relation space
 between any two members, the density over it, the nexus their equal share; written, the record keeps one end, and,
