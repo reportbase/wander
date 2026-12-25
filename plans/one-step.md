@@ -2,8 +2,9 @@
 
 25 December 2026 (Tom: "yes, run the stock-take of the first page"). A Claude that had not seen the work read the first
 page of *Reads and Writes* cold and followed it from what is put in to the write. The points below were checked again
-in the paper or by calculation. The paper is not changed. Tom, of how the work goes now: "everything will be verified
-later, we are just researching the outline."
+in the paper or by calculation. The write's part is now ruled and on the first page (R1847); the findings at the end are
+not yet acted on. Tom, of how the work goes now: "everything will be verified later, we are just researching the
+outline."
 
 ## What holds
 
@@ -46,7 +47,7 @@ what is over in its step at each act. Something that settles by a like share at 
 and R1846's grain of dust makes only the fixed step. That the rule is known in control or in search by halving is
 likely; it was not searched for.
 
-**For Tom.** A wording for the write, in place of the first page's two cases:
+**Ruled**, 25 December 2026 (R1847; Tom, "yes, record the ruling and put it on the first page"):
 
 > Beside the read, and not from it: something in the world stands at a place on the read, and at each read the place of
 > the K it is in is kept. Home goes a step toward that place for the next read. Each step is half way between the last
