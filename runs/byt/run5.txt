@@ -1,0 +1,20 @@
+holds to win a unit at depth 9, 10, 11: 318728 1274915 5099662
+BOU: stretch day 0.00 to 189.76, 16395568 values, flagged 58736 (longest run 20038), median 51318.31 nT, daily range nT median 41.7 max 51354.6
+   depth  8: +- 314.9 nT  median leave (h)   521.28  not within a day 0.967  not within W(7) =     5.5 h 0.991
+   depth  9: +- 157.4 nT  median leave (h)   447.92  not within a day 0.961  not within W(8) =    22.1 h 0.964
+   depth 10: +-  78.7 nT  median leave (h)   394.88  not within a day 0.948  not within W(9) =    88.5 h 0.844
+   depth 11: +-  39.4 nT  median leave (h)    65.98  not within a day 0.685  not within W(10) =   354.1 h 0.134
+   depth 12: +-  19.7 nT  median leave (h)     7.96  not within a day 0.075  not within W(11) =  1416.6 h 0.000
+   depth 13: +-   9.8 nT  median leave (h)     4.00  not within a day 0.000  not within W(12) =  5666.3 h 0.000
+   d_day 11; d_c 10; cycle first at 9, 10, 11, 12: 106218, 424947, 2460853, -1; max 11; end 9
+   from 60 days in: mean 9.562; at 11 or more 0.0469; at 10 0.5734; at 9 or less 0.3797
+FRD: stretch day 107.62 to 366.00, 22323600 values, flagged 175884 (longest run 62680), median 50287.69 nT, daily range nT median 49.6 max 2235.1
+   depth  8: +- 308.6 nT  median leave (h)   512.48  not within a day 0.991  not within W(7) =     5.5 h 0.997
+   depth  9: +- 154.3 nT  median leave (h)   301.14  not within a day 0.967  not within W(8) =    22.1 h 0.969
+   depth 10: +-  77.1 nT  median leave (h)   137.47  not within a day 0.908  not within W(9) =    88.5 h 0.725
+   depth 11: +-  38.6 nT  median leave (h)    28.60  not within a day 0.543  not within W(10) =   354.1 h 0.045
+   depth 12: +-  19.3 nT  median leave (h)     6.66  not within a day 0.044  not within W(11) =  1416.6 h 0.000
+   depth 13: +-   9.6 nT  median leave (h)     3.35  not within a day 0.000  not within W(12) =  5666.3 h 0.000
+   d_day 11; d_c 10; cycle first at 9, 10, 11, 12: 106218, 552364, 5278195, -1; max 11; end 10
+   from 60 days in: mean 9.687; at 11 or more 0.1214; at 10 0.4693; at 9 or less 0.4093
+T1 held T2 held T3 held T4 held
