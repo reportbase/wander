@@ -736,8 +736,8 @@ the slots' equality and on no total; slots even on the chord keep all but 0.03 b
 be measured; whether the world is such cycles is the world-of-cycles hypothesis, and its handle is still the tick's
 bound.
 
-**A bit and the sweep over it** (R1645; Tom: "the full cycle is explained by the bit, which can be 0 or 1, which can be
-swept again continuosly.   seems like  0 and 1 are how the reads and writes cycle."; "picking a bit implies a relation
+**A bit and the sweep over it** (R1645; Tom: "the full cycle is explained by the bit, which can be 0 or 1, which can
+be swept again continuosly. seems like 0 and 1 are how the reads and writes cycle."; "picking a bit implies a relation
 space over that bit"). Pick a bit and you have picked two things, 0 and 1, and two things named are two parties: every
 way they can share the whole comes with them, the sweep, centred on the one picked. The continuum is not added to the
 bit afterwards; it is what makes 0 and 1 the two ends of one thing rather than two unrelated marks. What the bit gives
@@ -745,10 +745,11 @@ is the space, not how it is weighted: the even weight, with its corner, comes fr
 premise, not from the bit. Two outcomes give the interval of chances but no prior on it. So the cycle turns without
 anything carrying it over. A write leaves a bit, and by moving the pivot it sets where the next sweep's 0 and 1 are;
 the bit implies its sweep, and that sweep is the next read; the read, one act, whole on its continuous map, leaves at
-K = 2 a bit in turn. The discrete implies the continuous, and the read of the continuous leaves the discrete. Physics knows the
-shape: two distinguishable states imply every superposition between them, and probability's two outcomes imply the
-interval of chances; a clocked latch holds a bit between ticks. What is the series' own is the reading: the space a bit
-implies is the sweep, and that is how a write becomes the next read.
+K = 2 a bit in turn. The discrete implies the continuous, and the read of the continuous leaves the discrete. Physics
+knows the shape: two distinguishable states imply every superposition between them, though with the phase free those
+are many such spaces, one for each phase, and one space is had with the phase held (R1839); and probability's two
+outcomes imply the interval of chances; a clocked latch holds a bit between ticks. What is the series' own is the
+reading: the space a bit implies is the sweep, and that is how a write becomes the next read.
 
 **A bit's geometry** (R1646, CBU run 1, 14 December 2026; Tom: "Saying openly that a bit is *two poles plus the
 relation space facing them* keeps the geometry airtight"). Draw the bit as two points, a pivot and a picked point. The
@@ -777,12 +778,12 @@ corner, Bayes–Laplace becomes the posit's Pareto, while the Cauchy alone stays
 are read continlusly but written discretely."). The pair {0, 1} never changes; only its use does. Read, its two ends
 bound a continuum: every way two things can stand, one empty and the other full, then the reverse, with the Cauchy's
 weight over the space between and the corner where they are equal. The two things need not be lengths: two counts, two
-amplitudes, two shares will do. Written, the pair is two values, and the record keeps one. Then the next read is laid
-on that write: the end the bit names stays an end, and the old corner becomes the other one, so the last read's middle
-is always an edge of the next. Only under the Cauchy does that leave the read's geometry as it was, which is what the
-CBU runs checked. Strictly, "bit" is the record, a unit of information; the continuum is the space between its two
-ends, and the read is one act, a ring of K places on a continuous map, not a reading that goes on (R1707). The pieces
-are old (the interval between two values, superposition and measurement); the reading is ours.
+amplitudes with their phase held, two shares will do. Written, the pair is two values, and the record keeps one. Then
+the next read is laid on that write: the end the bit names stays an end, and the old corner becomes the other one, so
+the last read's middle is always an edge of the next. Only under the Cauchy does that leave the read's geometry as it
+was, which is what the CBU runs checked. Strictly, "bit" is the record, a unit of information; the continuum is the
+space between its two ends, and the read is one act, a ring of K places on a continuous map, not a reading that goes
+on (R1707). The pieces are old (the interval between two values, superposition and measurement); the reading is ours.
 
 **The Cauchy as a number system** (R1649, CBU runs 5 to 7 and CNS, 14 December 2026; Tom: "the fact that you can do math with cauchy is new to me.     and if true, does seem to prove our cauchy to bit connection."). Keep going round the cycle and the record grows: eight cycles read a byte, one of 256 slots, every cycle reading the last write. The slope is then a number system in its own right, worked with fractions only. Two slopes add by (a + b)/(1 − ab), turned once by −1/t when the sum passes the facing, and the byte of the sum is the sum of the bytes, carries and all, like a car's odometer; doubling and tripling are the bit's own map and the three-slot reader's. Home is zero. Turning a slope over, s for 1/s, is the minus sign: a slope added to its exchange gives zero. The corner is the one number that added to itself gives zero, and the K slots are a clock of K hours, each slot an hour; of all the slot edges only home and the corner are fractions, the rest irrational, as Niven proved. All of that is exact whatever spread the slopes came from.
 

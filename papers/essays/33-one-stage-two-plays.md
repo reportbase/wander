@@ -734,7 +734,7 @@ squared, half within the corner. An even spread of complex qubit states has the 
 face does; no read meets these spreads (R1558).
 
 On the stage the sweep is one unit, whole and not divided (R1643); a measurement's play names its two ends, the analyser's pass and block, and the outcome records one of them. There, and only where a play names the ends, the sweep is met as a bit. The next read is a whole sweep again; the bit is the play's, not the stage's.
- And the bit implies its sweep again (R1645): the outcome's two named states imply every superposition between them (the space, not its weight: the half-angle Cauchy on it is the even turn's, a premise), the state moves continuously over that sweep, and the next measurement leaves a bit; measurement and evolution are the cycle's write and read.
+ And the bit implies its sweep again (R1645): the outcome's two named states imply, with the phase held, every way the two can be mixed (the space, not its weight: the half-angle Cauchy on it is the even turn's, a premise), a state that keeps its phase moves continuously over that sweep, and the next measurement leaves a bit. With the phase free there is a sweep for each phase, all with the same two ends, and every superposition is all of them together, never one (R1839); measurement and evolution are the cycle's write and read.
 
 Why the stage is the Cauchy can be derived, by either of two routes, and the derivations say what the stage can hold
 (R1573; Tom, 7 December: "i think thats what we should try to prove, that cauchy is a stage, and it can host different
