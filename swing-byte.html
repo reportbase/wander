@@ -46,10 +46,13 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
 .figure svg { display: block; width: 100%; height: auto; }
 .duo .figure { display: flex; flex-direction: column; justify-content: center; }
 .figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
-/* on a narrow screen the ring and the 256 places stand side by side under the swing, and the bytes under them */
+/* on a narrow screen the swing comes first (25 Dec 2026, Tom: "fix the phone layout so the swing shows first"), its slider under it,
+   then the controls, the number and Stop or Play on their first row, so that both are in view with the swing; then the rest, the ring
+   and the 256 places side by side and the bytes under them */
 #all { display: grid; gap: 22px; } #pair2 svg { height: 330px; width: auto; max-width: 100%; margin: 0 auto; }
-@media (max-width: 640px) { #all { grid-template-columns: 1fr 1fr; gap: 14px; } main { gap: 14px; } #pair1, #pair2 { display: contents; }
-  .wide { grid-column: 1 / -1; } #sweeps { order: 1; } #pair1 .figure:last-child, #pair2 .figure { order: 2; } #pair2 #field { height: auto; width: 100%; } #pair2 #bytes { height: 176px; } }
+@media (max-width: 640px) { body { padding-top: 16px; } main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; }
+  #all, #pair1, #pair2 { display: contents; } header, .controls, .wide { grid-column: 1 / -1; } .controls { order: 1; } .controls > .ctl { order: 1; }
+  .controls > .ctl.first { order: 0; } #runs, #sweeps { order: 2; } #pair1 .figure:last-child, #pair2 .figure { order: 3; } #pair2 #field { height: auto; width: 100%; } #pair2 #bytes { height: 176px; } }
 #field, #run { cursor: pointer; touch-action: manipulation; }
 #home.free { cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; } #home.held { cursor: grabbing; } #home:focus { outline: none; } #home:focus-visible .hold { stroke: var(--fg); } #home:not(.free) .hold { display: none; }
 #bar circle { fill: var(--fg); stroke: var(--panel); }   /* the swing, a full dot as elsewhere here; an open one is home */
@@ -71,10 +74,10 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   </header>
 
   <div class="controls">
-    <div class="ctl"><label for="num">Number</label><div class="seg"><input id="num" type="text" inputmode="numeric" maxlength="10" placeholder="Any" autocomplete="off"><button type="button" id="bAny">Any</button></div></div>
+    <div class="ctl first"><label for="num">Number</label><div class="seg"><input id="num" type="text" inputmode="numeric" maxlength="10" placeholder="Any" autocomplete="off"><button type="button" id="bAny">Any</button></div></div>
     <div class="ctl"><span id="lb">Its bits</span><div id="bits" role="group" aria-labelledby="lb"></div></div>
     <div class="ctl"><span id="lw">Wait to the next read</span><div class="seg" id="segW" role="group" aria-labelledby="lw"><button type="button" data-v="kept">Set by the place kept</button><button type="button" data-v="even">Always the same</button></div></div>
-    <div class="ctl"><span id="lg">Play</span><div class="seg" role="group" aria-labelledby="lg"><button type="button" id="bPlay">Stop</button></div></div>
+    <div class="ctl first"><span id="lg">Play</span><div class="seg" role="group" aria-labelledby="lg"><button type="button" id="bPlay">Stop</button></div></div>
     <div class="ctl"><span id="ls">The swing</span><div class="seg" id="segS" role="group" aria-labelledby="ls"><button type="button" data-v="made">Made</button><button type="button" data-v="arm" title="Kaheman and others 2022, CC BY 4.0">An arm, measured</button><button type="button" data-v="string" title="de Souza, Maia and de Andrade 2025, CC BY 4.0">A string, measured</button></div></div>
     <div class="ctl" id="uneven"><span id="lu">The made swing</span><div class="seg" role="group" aria-labelledby="lu"><button type="button" id="bMid" aria-pressed="true">Home in the middle</button><button type="button" id="bDies" aria-pressed="false">Dies down</button></div></div>
     <div class="ctl" id="paces"><span id="lp">Its pace, told by</span><div class="seg" id="segP" role="group" aria-labelledby="lp"><button type="button" data-v="last">The last crossing</button><button type="button" data-v="sides">The last two, by side</button><button type="button" data-v="change">The last four, changing</button></div></div>
