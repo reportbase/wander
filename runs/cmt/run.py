@@ -1,10 +1,6 @@
-"""CMT run 1: the dates of Halley's passages, read by the figures of plans/cmt-plan.md. Dates in runs/cmt/dates.txt: year month day."""
+"""CMT run 1: the dates of Halley's passages, read by the figures of plans/cmt-plan.md. Dates in runs/cmt/dates.txt."""
 import numpy as np
 from cmt import *
-def jd(y,m,d):
-    greg=(y,m,d)>=(1582,10,15)
-    if m<3: y-=1; m+=12
-    return np.floor(365.25*(y+4716))+np.floor(30.6001*(m+1))+d-1524.5+((2-np.floor(y/100)+np.floor(np.floor(y/100)/4)) if greg else 0)
 EL={'J':(34.33479152,3034.90371757,14.27495244,.18199196,.04853590,.00018026,-.00012452,.06064060,-.35635438,38.35125),
     'S':(50.07571329,1222.11494724,92.86136063,.54179478,.05550825,-.00032044,.00025899,-.13434469,.87320147,38.35125)}   # JPL, 3000 BC to 3000 AD
 def lon(p,j):
@@ -12,8 +8,7 @@ def lon(p,j):
     m=L+Ld*T+b*T*T+cc*np.cos(r(f*T))+ss*np.sin(r(f*T)); w=g+gd*T; e=e+ed*T; M=r(m-w); E=M.copy()
     for _ in range(30): E=E-(E-e*np.sin(E)-M)/(1-e*np.cos(E))
     return 2*np.arctan2(np.sqrt(1+e)*np.sin(E/2),np.sqrt(1-e)*np.cos(E/2))+r(w)
-D=[tuple(float(x) for x in l.split()[:3]) for l in open('runs/cmt/dates.txt') if l.strip() and l[0]!='#']
-D=sorted((int(a),int(b),cc) for a,b,cc in D); J=np.array([jd(*d) for d in D]); F={p:kick(p) for p in PL}
+D=[(int(l.split()[1]),float(l.split()[0])) for l in open('runs/cmt/dates.txt') if l[0]!='#']; J=np.array([d[1] for d in D]); F={p:kick(p) for p in PL}
 def show(name,sel):
     j=J[sel]; T=(j/365.25)[:,None]; pl={p:(lon(p,j)-LP)[:,None] for p in PL}; R=read(T,pl,F); print(name,len(j),'dates')
     for k,v in R.items(): print(f'  {k:26s}{v[0]:6.2f}')
