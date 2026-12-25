@@ -1,3 +1,8 @@
+*`plans/j-write.md`, `runs/j-write/check.py` (25 Dec 2026, Tom: "the write could use this information to figure out k").*
+K need be only so large that J is small against what the thing's own move or lean takes, and the write can find that K
+from two kept places in a row, told no size: J settles at 0.039 of what the move takes at an even balance, at every
+speed. Not ruled; a wording is offered. Two seconds; its output is beside it.
+
 *`plans/leaning-k.md`, `runs/leaning-k/check.py` (25 Dec 2026, Tom: "yes, work out leaning answers for K above 2").* The
 best steps are not all one size past K = 2, but their mean square is always that of the thing's own move, at every K,
 sharp or leaning (exact). A larger K brings a thing that moves little, unless the lean has hard ends. It narrows one
