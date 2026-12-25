@@ -11145,6 +11145,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   at the same pace in acts, and the cycle settles there, its second-half mean 10.88 and 10.81 where a walk read so would
   sit 0.83 bits deeper; it reaches 12 only for hours (BYT run 4, `plans/byt-plan.md`). §4, C4.31; CLAUDE.md's R1810 line
   and the full rule extended. No new number (R1698).
+  Corrected 25 Dec 2026 (Tom: "Fix and update"): the clause added with BYT run 4, that the read rate moves only the
+  writing's limit, is withdrawn. BYT run 5 read the field once a second over half a year and more and the cycle settled
+  near 10, its own measure, where the day's measure gives 11 and ten a second held it at 11: the read rate moves the
+  writing's limit and, through the cycle's own time to win back the level below, can move the depth a level. The two
+  rates were read in different months. CLAUDE.md's R1810 line and the full rule changed; §4's sentence, which says what
+  run 4 found, stands. No new number (R1698).
 - **R1809** (24 Dec 2026; Tom: "what if every relation space needs a reader that writes it.  every read is throttled to
   a k so that j is not distorted more than allowed by the aggregation.", offered 23 Dec and held; of the split offered
   after the chain was brought up to date, "split it"; of the wording offered, "Add and record"). Ruled as a conditional.
@@ -13895,6 +13901,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The chain brought up to date a thirteenth time** (25 Dec 2026; Tom: "Fix and update";
+  `plans/written-levels.md`): after BYT run 5; step 6 moved (where the cycle settles is told by its own time to win back
+  the level below, not by the day: once a second over half a year and more, near 10, where the day gives 11); the
+  twelfth update's "the read rate moves only the writing's limit" withdrawn; a sentence offered for *Reads and Writes*
+  §4 "Whether K is too small is physics' to say", under R1810; held, not ruled; no paper text changed.
+- **R1810 corrected: the read rate can move the depth** (25 Dec 2026; Tom: "Fix and update", to fixing the clause on the
+  read rate): the clause added with BYT run 4, that the read rate moves only the writing's limit, is withdrawn after BYT
+  run 5; the rule now says the read rate moves the writing's limit and can move the depth a level, through the cycle's
+  own time to win back the level below. CLAUDE.md's R1810 line and `docs/rules.md` changed; no paper text changed.
 - **BYT run 5: is the day the right time to set the field's depth by** (25 Dec 2026; Tom: "yes", to planning the test;
   predictions 6d3b839; amended before the run, d0d3150, and after it, d7a0489, for unflagged bad values in the service's
   files; `plans/byt-plan.md`): 2024 at Boulder and Fredericksburg, one second, each over its longest clean stretch; T1

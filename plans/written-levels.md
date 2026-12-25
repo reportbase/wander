@@ -549,6 +549,43 @@ settles there, not the quarter of log₂ 10 deeper that a walk would; it reaches
 
 **Added** (25 Dec 2026, Tom: "Add and record"): the sentence is in §4, recorded under R1810, with C4.31.
 
+## The chain brought up to date a thirteenth time (25 Dec 2026, after BYT run 5)
+
+*Tom: "Fix and update", to correcting R1810's clause on the read rate and updating the chain. What moved since the
+twelfth update, from whether the day is the right time to set the field's depth by (`plans/byt-plan.md`, run 5): 2024 at
+Boulder and Fredericksburg, one second, each over its longest stretch with no flagged run over a day. Held, not ruled;
+no paper text changed.*
+
+| # | Step | What moved |
+| --- | --- | --- |
+| 6 | Each read is throttled to the least K that keeps the level above holding. | Where the cycle settles is told by its own time to win back the level below, not by the day. Read once a second over half a year and more, the field holds it near 10 (mean 9.92 and 9.69; at 11 or more 6 and 12 percent of the time), the deepest slot the field stays in for longer than that time, 88.5 hours at 10 and 14.8 days at 11; by the day the depth is 11. At ten a second, where the time is a tenth, the field held it at 11 (run 4). |
+
+**The moving parts, now.**
+- **The cycle's own time.** At depth n the cycle wins one unit of credit in (1 − J)/J holds, and a miss costs a level and
+  a unit. So it settles at the deepest level whose slot the field stays in for longer than the cycle needs to win back
+  the level below. That time is the cycle's, set by J and the read rate; the day is no part of the cycle.
+- **The read rate can move the depth.** Twelfth update: "the read rate moves only the writing's limit". Not so at one a
+  second given time: the cycle settled a level shallower than at ten a second, since winning back a level takes ten
+  times as long. The two rates were read in different months, and Fredericksburg's field in 2024 left an 11-slot sooner
+  than in February 2025 (28.6 hours against 68.6), so how much is the rate is not settled. R1810's clause is corrected.
+- **The account is rough.** From February 2025's 70 hours it gave a mean of about 10.2 and 0.17 of the time at 11; the
+  cycle was at 9.92 and 9.69, at 11 for 0.065 and 0.121, and at 9 or less for 0.116 and 0.409, which the account left
+  out.
+- **Bad values the service does not flag.** Boulder's files hold values near −22 nT and Fredericksburg's single
+  seconds 1,900 nT off; the cycle reads each as the field, and a run of them takes it to depth 0. The corrected run
+  treats a value more than 1,000 nT from the median as flagged; the run as first made held its predictions too.
+- **Still open.** Both rates on one span; whether the account holds for a walk; whether a stream's depth should be named
+  at all apart from the rate it is read at.
+- **Thresholds.** The holds to win a unit and the two measures were worked; T3's midpoint and T4's factor 2 were
+  choices and said so; the bad-value threshold was chosen after run 5 was seen and said so.
+
+**What the ruled text would need, if this were ruled** (offered, held; not ruled). *Reads and Writes* §4 "Whether K is
+too small is physics' to say" ends its measured streams with the field read ten times as often. After it could come:
+"Which depth the cycle settles at is told by its own time to win back the level below, not by the day: read once a
+second over half a year and more, the field holds it near 10, a level shallower than at ten a second, though the two
+rates were read in different months (`runs/byt/byt5b.py`)." It would be recorded under R1810. That is Tom's to rule;
+until then the paper stands as ruled.
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous
