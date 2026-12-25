@@ -6,13 +6,19 @@ does that. Things people make and things that live are left out (R1747). Seven s
 part, two more searched for the lines that bear on this, and four pages read. Script: `runs/ripples/check.py` (three
 seconds). Nothing is ruled and the paper is not changed.
 
-## Found whole, for a thing that holds still: the layer again
+**Read with R1855.** Another session looked for the same thing at the same time, and its answer was ruled first
+(`plans/step-wide.md`). The two agree: ripples have places as wide as a part of a step, the step is the water's and
+not home's, and nothing was found that does the whole. What this note adds is that ripples follow many strokes and not
+the last, what the layer of rock does and does not have, and what a width that follows many steps does for the rule.
+
+## The layer again: the widths agree, and the step does not make them
 
 R1849's layer of rock breaks at its middle, and each piece at its own middle after. Take one grain of it. From a piece
 L long home goes L/4, to the middle of the half the grain is in. That half has two halves of its own, and each is L/4
-long. So the next places are just as wide as the step home took, at every break. This is R1854's rule with nothing
-added, and it was there already without being seen. It is for a thing that holds still, and it stops when a piece is
-too short to break.
+long. So the next places are just as wide as the step home took, at every break, and a place is kept each time. But
+the step does not make the width. Both come from how long the piece is. R1855 asks that the width follow because of
+the step, and by that the layer is not the rule. It only gives the same places, for a thing that holds still, till a
+piece is too short to break.
 
 ## Found in part, for a thing that moves: ripples in sand
 
@@ -86,21 +92,22 @@ for this and are no evidence about the world.
 
 ## What this means
 
-For a thing that holds still the whole rule is found. For one that moves its third clause is found by itself, in
-ripples, with 0.65 where the rule has 1 and many moves where it has one. The keeping of a place is found by itself
-too, in the grain of dust by shares (R1846). Nothing was found that has them together. The ripples' law is their own,
-paint, and no support for the stage (R1695), and one case does not show that the world is made of cycles (R1745).
+Nothing here goes against R1855. The ripples have the third clause by itself, with 0.65 where the rule has 1. The
+keeping of a place is found by itself, in the layer of rock and, by shares, in the grain of dust (R1846, R1849).
+Nothing was found that has them together for a thing that moves. The ripples' law is their own, paint, and no support
+for the stage (R1695).
+
+One wording of R1855 looks too narrow. It has the ripples a part of the water's *last* stroke. The run read here took
+some 700 strokes to raise a new crest, and Dingler and Clifton saw a lag. So it is the strokes of some while.
 
 ## A wording offered, not ruled
 
-> Things in the world set their places by their moves. A layer of rock that breaks at its middle has R1854's whole
-> rule, for a thing that holds still: each grain's next places are as wide as the step home has just taken. Sand under
-> waves has its third clause, for a thing that moves: the water's own stroke makes the ripples, at 0.65 of its length
-> over a wide range, new crests coming up in the troughs when it shortens and crests joining when it grows. But
-> ripples follow many strokes and not the last, and they keep no place. The width can follow home's steps on the mean
-> over many reads, with nothing more kept. The loss is then between a twelfth and a ninth of what the move takes,
-> where no move is told by the ones before, and a thing that holds still is told more slowly. That is computed. For a
-> thing that moves nothing was found that has all three clauses.
+> The places can be as wide as home's steps on the mean over many reads, and not as the last one. No more is kept,
+> home and one width. Where no move is told by the ones before, the loss is then between a twelfth and a ninth of what
+> the move takes, and a thing that mostly rests is missed by less. A thing that holds still is told more slowly, and a
+> strict to and fro is told badly. So the last step suits a thing that holds still, and the mean of many one that
+> moves. That is computed. Ripples in sand follow the water's strokes so, over many and not the last, though the
+> strokes are not home's.
 
 ## Sources
 
