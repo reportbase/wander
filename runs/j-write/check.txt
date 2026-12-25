@@ -1,0 +1,53 @@
+A. 1 - J is (one place's straight width / its curved width)^2
+   K =  2: 0.810569  0.810569
+   K =  4: 0.949641  0.949641
+   K = 16: 0.996791  0.996791
+
+B. A thing whose move is 0.2 (the ring 6.28 round), K held fixed. Missed just before the next read, against 1 - (1 - J)(1 - M); M = 0.0392
+   K =  2: J 0.1894  missed 0.2211  0.2212
+   K =  4: J 0.0504  missed 0.0877  0.0876
+   K =  8: J 0.0128  missed 0.0517  0.0515
+   K = 16: J 0.0032  missed 0.0422  0.0423
+   K = 32: J 0.0008  missed 0.0400  0.0400
+   K = 64: J 0.0002  missed 0.0394  0.0394
+
+C. K found by the write. c: how many times larger the share down than the share up (1.5)
+   c   the thing's move   K found   K x move   J there / M   beside home   missed before the next read / M
+   1   0.2                    23   4.60       0.061         0.50          1.059
+   1   0.02                  259   5.18       0.060         0.50          1.059
+   1   0.002                1971   3.94       0.060         0.50          1.061
+   3   0.2                    10   2.00       0.531         0.75          1.629
+   3   0.02                  115   2.30       0.533         0.75          1.651
+   3   0.002                 876   1.75       0.537         0.75          1.655
+   9   0.2                     7   1.40       1.451         0.84          2.962
+   9   0.02                   23   0.46       32.427         0.90          59.804
+   9   0.002                 216   0.43       45.723         0.90          85.472
+
+D. The move grows 16 times at read 200 (c = 3): K before, and 2, 5, 10, 20, 100 reads after: [876, 389, 77, 77, 51, 51]
+
+E. A thing that holds still, sharp answers: K after 1, 2, 3, 6, 12 reads, and the share missed just after the read
+   up by 1.5: K [2, 2, 3, 12, 144]  missed ['1.9e-01', '1.3e-01', '5.7e-02', '5.1e-03', '3.7e-05']  J ['1.9e-01', '1.4e-01', '6.9e-02', '5.9e-03', '4.5e-05']
+   up by 2: K [2, 3, 6, 48, 3072]  missed ['1.9e-01', '1.2e-01', '3.1e-02', '4.9e-04', '1.2e-07']  J ['1.9e-01', '1.2e-01', '3.2e-02', '5.0e-04', '1.2e-07']
+
+F. A thing that holds still, answers that lean by a bell of width w (c = 3): K found, K x w, J there over the lean's own share L
+   w = 0.2    K      7   1.40   0.819
+   w = 0.02   K     77   1.54   0.920
+   w = 0.002  K    876   1.75   0.925
+
+G. Up and down by the same share, so K settles where the thing is beside home as often as not (c = 1)
+   what blurs it      share   beside home   K found x blur   J there / what the blur takes   missed before the next read / that
+   move 0.002         1.05    0.50          4.50             0.041                           1.042
+   move 0.002         1.2     0.50          4.90             0.047                           1.047
+   move 0.002         1.5     0.50          3.94             0.060                           1.060
+   move 0.002         2       0.50          4.10             0.087                           1.091
+   move 0.002         3       0.50          0.04             8699.067                           18189.918
+   move 0.02          1.05    0.50          4.54             0.041                           1.041
+   move 0.02          1.2     0.50          4.58             0.047                           1.047
+   move 0.02          1.5     0.50          5.18             0.060                           1.061
+   move 0.02          2       0.50          5.12             0.087                           1.090
+   move 0.02          3       0.50          3.24             9.432                           21.578
+   lean 0.02          1.05    0.50          3.22             0.084                           -
+   lean 0.02          1.2     0.50          3.18             0.100                           -
+   lean 0.02          1.5     0.50          3.46             0.130                           -
+   lean 0.02          2       0.50          2.56             0.183                           -
+   lean 0.02          3       0.50          1.08             75.552                           -
