@@ -1,7 +1,8 @@
 # The two writes, when home is knocked
 
-*25 December 2026. Tom, asked whether to work out what a write that keeps its record gains over the first page's: "yes, compare the two
-writes". Script: `runs/two-writes/check.py`, about ten seconds, on streams made for it. No data. Nothing ruled, the paper unchanged.*
+*25 December 2026. Tom, asked whether to work out what a write that keeps its record gains over the first page's:
+"yes, compare the two writes". Script: `runs/two-writes/check.py`, about ten seconds, on streams made for it. No data.
+Ruled the same day, R1868, and in the paper at §5, "Two writes, two questions".*
 
 ## The question
 
@@ -75,7 +76,7 @@ the world would be it is not said.
   where a fixed mark does not. No source was looked up. Only the reading of which write asks for what is ours, not searched for. There is
   no new number (R1698), and no support here for the stage, since nothing about the Cauchy is used (R1695).
 
-## A wording offered
+## Ruled, 25 December 2026 (R1868; Tom: "yes, record the ruling and add it to section 5")
 
 *Home and its last step tell where the thing is from here, and for that a record adds nothing: a knock to home and a move of the thing leave
 the same record. A record tells where the thing is from something that stays put, closer the more reads are kept, and that something has

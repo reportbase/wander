@@ -1842,14 +1842,15 @@ series'.
 
 The passages on the write come in two groups. *The rule, worked out,* is in "What the next read is", "How much of the
 record is enough", "The loss is the steps still to come", "K from home's last step", "The width by many steps", "Half
-the last step" and "A part that is not fixed". *What in the world could do a part of it* is in the rest, down to "A
-fall toward a sheet", and they ask two things. What could keep one place of the K, and start the next read from what
-is kept? "A turn gone through again", "A home that is drawn" and "A ridge" find it done once. Two more find it act
-after act: by an answer that leans ("A grain of dust"; "An answer that leans" says what the lean costs) and, of a
-thing that holds still, sharply ("A layer that breaks"; R1713, R1846, R1849). And what could make the next read's
-places, or home's next step, as large as they should be? "Ripples under a wave", "Marks of its own making", "A step
-that grows" and "Home as a wall" each find a part, and "A fall toward a sheet" has the parts of a home that follows a
-thing, but keeps no place of the K. Nothing was found that is all of it (R1855, R1858, R1859, R1861, R1865).
+the last step", "A part that is not fixed", "What a beat is for", "What keeping a place is for" and "Two writes, two
+questions". *What in the world could do a part of it* is in the rest, down to "A fall toward a sheet", and they ask
+two things. What could keep one place of the K, and start the next read from what is kept? "A turn gone through
+again", "A home that is drawn" and "A ridge" find it done once. Two more find it act after act: by an answer that
+leans ("A grain of dust"; "An answer that leans" says what the lean costs) and, of a thing that holds still, sharply
+("A layer that breaks"; R1713, R1846, R1849). And what could make the next read's places, or home's next step, as
+large as they should be? "Ripples under a wave", "Marks of its own making", "A step that grows" and "Home as a wall"
+each find a part, and "A fall toward a sheet" has the parts of a home that follows a thing, but keeps no place of the
+K. Nothing was found that is all of it (R1855, R1858, R1859, R1861, R1865).
 
 **What the next read is** (R1831). It is not the kept place's own two ends. A relation space's two ends lie across
 from each other, K steps apart (§2; R1830), and a kept place's are one step apart. Take them by themselves as a and b,
@@ -2554,6 +2555,35 @@ be, and the next reads put it right as they would that (exact). So this is a rea
 a write must. How knocks come is paint. The gain is well known in passing signals on: a signal cut to steps can be
 made fresh at each station, and gathers no noise (Goodall 1948). Only the reading of which half does which is ours,
 not searched for, and there is no new number (R1698; `runs/place-or-sum/check.py`; `plans/place-or-sum.md`).
+
+**Two writes, two questions** (R1868). A write can go on from home and its last step, as the first page's does, or
+from every place kept, the record. When home is knocked a little at each act, they turn out to answer different
+questions. Lengths here are in knocks, a knock's spread being 1.
+
+*Where the thing is from here.* Let each place be told from the last home, and home go on from wherever it is. Then a
+knock to home and a move of the thing the other way leave the same record, so nothing made of the kept places can tell
+the two apart (exact). And before a read there is one fresh knock that nothing kept can hold. So of a thing that holds
+still no write is off by less than 1 then, and the first page's is off by 1.0 however long it runs (computed). For
+this question a record adds next to nothing.
+
+*Where the thing is from something that stays.* Let there be a start that is not knocked, and put home to its place
+against that start at each act, one knock off. The first page's write is still off by 1, since its last read is all it
+has. The record of a thing that holds still, at K = 2, is off by 0.63 after ten reads, 0.14 after a hundred and 0.04
+after a thousand, falling as one over the root of the reads (computed).
+
+*What the record asks for.* Something that stays put. Home cannot be it, since home is what goes, and no record tells
+where the whole stands (§10; R1784), so it is brought. It asks also how large the knocks are, for its places have to
+be weighed. Taken each as sure, one place kept wrongly is never put right, and the record stops at 0.69, where the
+first page's write mends such a place in a few reads. And it asks for a slow thing. Its old places go out of date
+("How much of the record is enough"), and once the thing moves about as far at each act as home is knocked, the gain
+is gone.
+
+So the first page's write brings in nothing from outside to follow a thing. What stays would itself have to be kept
+from knocks, and a kept place is one way (R1867); what in the world would be it is not said. This was worked on a
+line, with knocks by a bell, on streams made for it. Averaging coarse answers, and dead reckoning, which gathers its
+errors where a fixed mark does not, are well known, and no source was looked up. Only the reading of which write
+answers what is ours, not searched for, and there is no new number (R1698; `runs/two-writes/check.py`;
+`plans/two-writes.md`).
 
 **A lean and the next places.** If an answer only leans, can home run away with its places taken from its own step? It
 hangs on whether the lean has a width of its own or goes with the places.

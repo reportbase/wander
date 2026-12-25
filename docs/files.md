@@ -26,7 +26,7 @@ not, SWB's mixed answer among it. Nothing in the paper was changed.
 last step) beside one that keeps its record, home knocked at every act. Told from home itself the record gains nothing: a knock to home and
 a move of the thing leave the same record (exact). Told from a start that stays put it closes in as one over the root of the reads, where the
 first page's stays one knock off; but it has to be weighed and not taken as sure, and only for a thing that moves less than the knocks. So
-the record needs something that stays, which is put in. Classical, no source looked up. A wording offered; the paper unchanged.
+the record needs something that stays, which is put in. Classical, no source looked up. R1868, in the paper's §5.
 
 *`plans/place-or-sum.md`, `runs/place-or-sum/check.py`* (25 Dec 2026, Tom: "yes, work out place versus sum"): what the write gets from
 keeping one place of the K and not an amount. Small knocks never move a kept place, however many (exact), and a sum gathers every
