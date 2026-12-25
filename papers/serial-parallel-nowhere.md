@@ -13699,6 +13699,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The chain brought up to date an eighth time** (25 Dec 2026; Tom: "yes", to updating the chain;
+  `plans/written-levels.md`): after NTS runs 3 and 4; steps 1 and 6 moved (the K = 2 read's edge, the nexus, met by a
+  cycle reading in halvings from the join; the depth on the law across the nexus); what a cycle has of the nexus is the
+  stage's edge, not the balance; a sentence offered for *Reads and Writes* §3 "The thumb ends at the nexus", under
+  R1677; held, not ruled; no paper text changed.
 - **NTS run 4, the moved mark: all four held** (24 Dec 2026; Tom: "yes", to testing whether moving the pivot's first
   place moves the mark; `plans/nts-plan.md`, `runs/nts/nts4.py`, `run4.txt`; predictions committed first, 3421359): run
   3's streams read by two cycles, the pivot starting at ½ and at u(L = 1); the nexus an edge of the kept slot and its
