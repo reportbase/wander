@@ -47,7 +47,9 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
 .figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
 /* on a narrow screen the single vantage comes next to the swing, the ring last, and K stays in reach */
 @media (max-width: 640px) { .duo { display: contents; } .duo .figure:last-child { order: 1; }
-  .controls { position: sticky; top: 0; z-index: 2; background: var(--bg); padding-block: 8px; margin-block: -8px; } }
+  .controls { position: sticky; top: 0; z-index: 2; background: var(--bg); padding-block: 8px; margin-block: -8px; }
+  #cK, #cLeast, #cReads { order: 1; } }
+.off { display: none !important; }
 .swing { cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; } .swing.held { cursor: grabbing; }
 </style>
 </head>
@@ -59,9 +61,11 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   </header>
 
   <div class="controls">
-    <div class="ctl"><span id="lk">K</span><div class="seg" id="segK" role="group" aria-labelledby="lk"></div></div>
-    <div class="ctl"><span id="lf">Least fisheye</span><div class="seg" role="group" aria-labelledby="lf"><button type="button" id="bLeast" aria-pressed="false"></button></div></div>
-    <div class="ctl"><span id="ls">The swing</span><div class="seg" role="group" aria-labelledby="ls"><button type="button" id="bPlay">Stop</button></div></div>
+    <div class="ctl"><span id="lh">Home</span><div class="seg" id="segH" role="group" aria-labelledby="lh"><button type="button" data-v="0">At a top</button><button type="button" data-v="1">Follows the swing</button></div></div>
+    <div class="ctl off" id="cReads"><span id="lr">Reads a crossing</span><div class="seg" id="segR" role="group" aria-labelledby="lr"></div></div>
+    <div class="ctl" id="cK"><span id="lk">K</span><div class="seg" id="segK" role="group" aria-labelledby="lk"></div></div>
+    <div class="ctl" id="cLeast"><span id="lf">Least fisheye</span><div class="seg" role="group" aria-labelledby="lf"><button type="button" id="bLeast" aria-pressed="false"></button></div></div>
+    <div class="ctl"><span id="ls">The swing</span><div class="seg" role="group" aria-labelledby="ls"><button type="button" id="bPlay">Stop</button><button type="button" id="bHold" class="off">Hold</button></div></div>
   </div>
 
   <div class="duo">
@@ -69,6 +73,7 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
     <div class="figure"><svg id="ring" viewBox="28 28 344 344" role="img" aria-label="The same slots laid even round a ring: all height at the top of the ring, all rate at its foot. The dot goes round at one pace, once for each crossing of the swing"></svg></div>
   </div>
   <div class="figure"><svg id="view" role="img" aria-label="The same slots from one vantage, standing where the swing is: even spokes from it, met by a straight line in front of it. The slots widen toward the one horizon, which runs level through the vantage; with K small the vantage is close and they widen fast, with K large it is far back and they are nearly even"></svg></div>
+  <div class="figure off" id="fPast"><svg id="past" role="img" aria-label="K at each read, the newest at the right, a line for each doubling"></svg></div>
 </main>
 
 <script src="divider.js"></script>
@@ -103,6 +108,21 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   // one the button names and sets.  At the frame's edge, at the slope s, a slot is 1 + s^2 times the middle one; the button's K is
   // the smallest at which that is under one pixel more.  It is the screen's, so a phone has a smaller one, and it moves with the
   // window.  It is about the picture and not the read: any K holds the whole.
+  //
+  // THE WRITE (the same day, Tom: "This may be our thesis in one demo", then "Add the write").  All of the above has home at a top
+  // and K where it is put, and nothing is kept: it is the read.  With home following the swing it is the first page's write as it
+  // stands since R1857, the one follow.html runs: at each read the place of the K the swing is in is kept, home goes to the middle
+  // of that place, and the next read's places are half as wide as the step home has just taken.  Home and that step are all that
+  // is kept.  So K is no longer put anywhere: it comes to about as many as the reads in a crossing, since a crossing is one and a
+  // place half a step (the half is an example and no premise, R1860).  Hold the seat out and the swing has no rate, so it stands
+  // still at all height; home closes in on it and K grows at every read, with no end but the number format's, and the fish eye
+  // goes; let go, and the first read brings K back.
+  //
+  // Here the single vantage stands at home, since a read is taken from home (R1815), and the swing goes out from it between reads.
+  // An open circle is home on all three drawings, and the full dot the swing.  On the path the slots are those of the crossing
+  // home is on: the way back is the way there seen in a mirror, a pair's ring being gone round once a crossing.  The swing goes
+  // slower than with home at a top, so that a read can be seen.  Under them K at each read, a line a doubling, as follow.html has
+  // it.  It is not evidence of anything: that the swing is as long in each place is how a small swing moves, its play (R1695).
   var KS = [2, 4, 8, 16, 32], TIME = 4200, LOW = 6, TOP = 62;           // a swing there and back, in ms; how wide it may be, in degrees
   var $ = function (id) { return document.getElementById(id); }, css = function (v) { return 'var(' + v + ')'; }, f1 = function (x) { return x.toFixed(2); };
   var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches, q = new URLSearchParams(location.search);
@@ -131,10 +151,11 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   // ── THE DRAWING: what stands still is made when K or the width changes, what moves at each frame ──
   $('swing').innerHTML = '<g></g><path d="M196 ' + PY + 'H364" stroke="' + css('--line') + '" stroke-width="9" stroke-linecap="round"/><g></g>'; $('ring').innerHTML = '<g></g><g></g>';
   var gs = $('swing').querySelectorAll('g'), gr = $('ring').querySelectorAll('g');
-  function lay() { gs[0].innerHTML = slots(onPath, RP, WP, false); gr[0].innerHTML = slots(onRing, RR, WR, true); $('swing').setAttribute('aria-valuenow', Math.round(st.wide)); }
+  function lay() { gs[0].innerHTML = st.write ? DIVIDER.band(onPath, ROUND, RP, WP) : slots(onPath, RP, WP, false); gr[0].innerHTML = st.write ? DIVIDER.band(onRing, ROUND, RR, WR) : slots(onRing, RR, WR, true); $('swing').setAttribute('aria-valuenow', Math.round(st.wide)); }
   function move() {
     var u = st.u % 2, p = u % 1, along = u < 1 ? u : 2 - u;            // along: the same place on the path, whichever way it is going
     var t = lean(along), deg = -t * 180 / Math.PI, e = onPath(along, RP - WP / 2);
+    if (st.write) return moveHome(p, along, deg, e);
     gs[1].innerHTML = '<path d="M' + PX + ' ' + PY + 'L' + f1(e[0]) + ' ' + f1(e[1]) + '" stroke="' + css('--hair') + '" stroke-width="2"/>' +
       '<g transform="rotate(' + f1(deg) + ' ' + PX + ' ' + PY + ')"><path d="M' + PX + ' ' + PY + 'V' + (PY + L) + '" stroke="' + css('--fg') + '" stroke-width="3"/>' +
       '<rect x="' + (PX - 30) + '" y="' + (PY + L - 5) + '" width="60" height="10" rx="4" fill="' + css('--fg') + '"/></g><circle cx="' + PX + '" cy="' + PY + '" r="7" fill="' + css('--fg') + '"/>' + here(onPath, RP, WP, along);
@@ -144,7 +165,7 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   // ── THE SINGLE VANTAGE ──
   var VW = 0, VH = 356, VY = 32, BH = 48, PITCH = 52, view = $('view'), EDGE = [];
   function reach() { return PITCH / Math.tan(Math.PI / (2 * st.K)); }       // from the vantage to the line
-  function fitView() { VW = view.parentNode.clientWidth < 560 ? 470 : 860; view.setAttribute('viewBox', '0 0 ' + VW + ' ' + f1(Math.min(VH, VY + BH + reach() + 16))); }
+  function fitView() { VW = view.parentNode.clientWidth < 560 ? 470 : 860; view.setAttribute('viewBox', '0 0 ' + VW + ' ' + f1(st.write ? LOWER : Math.min(VH, VY + BH + reach() + 16))); }
   function pair(p) { return [Math.cos(Math.PI * p), Math.sin(Math.PI * p)]; }
   function look() {
     var X = VW / 2, foot = VY + BH, n = 2 * st.K, p = st.u % 1, w = pair(p), P = reach(), V = foot + P, o = [], cuts = [], bar = [];
@@ -170,29 +191,123 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   // the first K whose slots, out to the frame's edge, are all within a pixel of the middle one: PITCH * s * s < 1 px, s = VW / 2P
   function least() { var px = view.getBoundingClientRect().width / VW || 1; return Math.ceil(Math.PI / 2 / Math.atan(2 * PITCH / (VW * Math.sqrt(PITCH * px)))); }
   function named() { var K = least(); $('bLeast').textContent = K; $('bLeast').setAttribute('aria-label', 'Least fisheye: K = ' + K); return K; }
-  window.addEventListener('resize', function () { fitView(); var K = named(); if (st.least && K !== st.K) setK(K, true); else look(); });
+  window.addEventListener('resize', function () { fitView(); var K = named(); if (st.least && K !== st.K) setK(K, true); else move(); if (st.write) drawPast(); });
+
+  // ── THE WRITE: home follows the swing ──
+  // d: from home to the swing at the last read, held by itself so that it stays as fine as the places are; at: where the swing was
+  // then; t: how far on it is to the next read; was: the read before, its K, the place kept and the step home took from it
+  var READS = [4, 8, 16], CROSS = 4800, MOST = Math.pow(2, 1000), LOWER = 270, way = null;   // LOWER: that frame's foot, so that the horizon is in it at K = 5 and under
+  var wrap = function (x) { return x - Math.floor(x + 0.5); }, fold = function (x) { x -= 2 * Math.floor(x / 2); return x > 1 ? 2 - x : x; };
+  // only which place it is in is used: everything after that is made from home's own step
+  function read() { var w = way, s = 1 / (2 * w.K), d = wrap(w.d + wrap(st.u - w.at)), i = Math.max(-w.K, Math.min(w.K - 1, Math.floor(d / s))), step = (i + 0.5) * s;
+    w.was = { K: w.K, i: i, step: step }; w.at = st.u;
+    // the swing's place has no last digit, and a number here has: finer ones are drawn as the places come to need them
+    w.d = d - step + (Math.random() - 0.5) * s * Math.pow(2, -30);
+    w.past.push(w.K); if (w.past.length > 70) w.past.shift();
+    w.K = Math.min(MOST, Math.max(2, Math.round(1 / Math.abs(step)))); }
+  function beat(far) { var u = st.u; way.t += far * st.reads;
+    if (!st.held && !st.hold) { st.u = (u + far) % 2; if (st.want && Math.floor(u) !== Math.floor(st.u)) { st.u = Math.floor(st.u); st.hold = true; } }   // caught at its next top
+    if (way.t >= 1) { way.t %= 1; read(); drawPast(); } }
+
+  // the slots about a home, thinner as they get narrower, and past a hair's breadth not there to draw: the band looks whole again
+  function cutPath(H, K, show) { if (K > 300 || show <= 0) return ''; var n = 2 * K, c = Math.floor(H), o = '';
+    for (var i = 0; i < n; i++) { var g = H + i / n, p = fold(c + g - Math.floor(g)), z = onPath(p, RP), near = Math.min.apply(null, [p - 1 / n, p + 1 / n].map(function (q) { var y = onPath(q, RP); return Math.hypot(z[0] - y[0], z[1] - y[1]); })), wide = Math.min(4, 0.34 * near);
+      if (wide < 0.3) continue; var x = onPath(p, RP - WP / 2 - 2), y = onPath(p, RP + WP / 2 + 2); o += '<path d="M' + f1(x[0]) + ' ' + f1(x[1]) + 'L' + f1(y[0]) + ' ' + f1(y[1]) + '" stroke-width="' + f1(wide) + '"/>'; }
+    return '<g stroke="' + css('--panel') + '" opacity="' + f1(show) + '">' + o + '</g>'; }
+  function cutRing(H, K, show) { var wide = Math.min(4, 0.34 * Math.PI * RR / K), o = ''; if (wide < 0.3 || show <= 0) return '';
+    for (var i = 0; i < 2 * K; i++) { var x = onRing(H + i / (2 * K), RR - WR / 2 - 2), y = onRing(H + i / (2 * K), RR + WR / 2 + 2); o += 'M' + f1(x[0]) + ' ' + f1(x[1]) + 'L' + f1(y[0]) + ' ' + f1(y[1]); }
+    return '<path d="' + o + '" stroke="' + css('--panel') + '" stroke-width="' + f1(wide) + '" opacity="' + f1(show) + '"/>'; }
+  function arc(at, p, s, r, wide, ink, show) { var n = Math.max(2, Math.ceil(Math.abs(s - p) * 96)), o = []; for (var i = 0; i <= n; i++) { var z = at(p + (s - p) * i / n, r); o.push(f1(z[0]) + ' ' + f1(z[1])); }
+    return '<path d="M' + o.join('L') + '" fill="none" stroke="' + css(ink) + '" stroke-width="' + wide + '" stroke-linecap="round" stroke-linejoin="round" opacity="' + f1(show) + '"/>'; }
+  function open(z) { return '<circle cx="' + f1(z[0]) + '" cy="' + f1(z[1]) + '" r="8" fill="' + css('--panel') + '" stroke="' + css('--fg') + '" stroke-width="3"/>'; }
+  function full(z) { return '<circle cx="' + f1(z[0]) + '" cy="' + f1(z[1]) + '" r="11" fill="' + css('--fg') + '" stroke="' + css('--panel') + '" stroke-width="3"/>'; }
+  function gold(at, r) { return [0.25, 0.75].map(function (p) { var z = at(p, r); return DIVIDER.nexus(z[0], z[1], 9); }).join(''); }
+
+  // on is how far on the read is: 0 the place is kept and home has not gone; 1 home is at its middle and the new places are there
+  function moveHome(p, along, deg, e) {
+    var w = way, v = w.was, g = v ? Math.min(1, Math.max(0, (w.t - 0.12) / 0.45)) : 1, on = g * g * (3 - 2 * g), H = w.at - w.d, step = v ? v.step : 0, h = H - step * (1 - on);
+    var folded = function (q, r) { return onPath(fold(q), r); }, lo = v && H - step + v.i / (2 * v.K), kept = v && 1 / (2 * v.K), dim = 1 - 0.6 * on;
+    var mark = function (at, r) { if (!v) return ''; var c = lo + kept / 2, half = 0.46 * kept; return arc(at, c - half, c + half, r, 7, '--fg', dim); };
+    gs[1].innerHTML = (v ? cutPath(H - step, v.K, 1 - on) : '') + cutPath(H, w.K, on) + gold(onPath, RP) +
+      '<path d="M' + PX + ' ' + PY + 'L' + f1(e[0]) + ' ' + f1(e[1]) + '" stroke="' + css('--hair') + '" stroke-width="2"/>' +
+      '<g transform="rotate(' + f1(deg) + ' ' + PX + ' ' + PY + ')"><path d="M' + PX + ' ' + PY + 'V' + (PY + L) + '" stroke="' + css('--fg') + '" stroke-width="3"/>' +
+      '<rect x="' + (PX - 30) + '" y="' + (PY + L - 5) + '" width="60" height="10" rx="4" fill="' + css('--fg') + '"/></g><circle cx="' + PX + '" cy="' + PY + '" r="7" fill="' + css('--fg') + '"/>' +
+      mark(folded, RP + WP / 2 + 11) + open(folded(h, RP + WP / 2 + 11)) + full(onPath(along, RP));
+    var RH = RR - WR / 2 - 15, c = onRing(h, RH);
+    gr[1].innerHTML = (v ? cutRing(H - step, v.K, 1 - on) : '') + cutRing(H, w.K, on) + gold(onRing, RR) + mark(onRing, RR + WR / 2 + 11) + (v ? arc(onRing, H - step, h, RH, 6, '--line', 1) : '') +
+      '<path d="M200 200L' + f1(c[0]) + ' ' + f1(c[1]) + '" stroke="' + css('--fg') + '" stroke-width="3" stroke-linecap="round"/><circle cx="200" cy="200" r="5" fill="' + css('--fg') + '"/>' + open(c) + full(onRing(p, RR));
+    lookHome(h, on, dim); }
+
+  // the single vantage, at home. Every place is told from the vantage, never from a top, so it stays as fine as the places are
+  function lookHome(h, on, dim) {
+    var w = way, v = w.was || { K: w.K, i: 0, step: 0 }, X = VW / 2, foot = VY + BH, B = LOWER, far = function (K) { return Math.log(PITCH / Math.tan(Math.PI / (2 * K))); };
+    var P = Math.exp(far(v.K) + (far(w.K) - far(v.K)) * on), V = foot + P, at = function (off) { return X + P * Math.tan(Math.PI * wrap(off)); }, o = [], top = [], q = pair(h);
+    for (var i = 0; i <= VW / 4; i++) { var x = i * 4, t = (x - X) / P, a = Math.abs(q[0] - q[1] * t), b = Math.abs(q[1] + q[0] * t); top.push(f1(x) + ' ' + f1(VY + BH * b / (a + b))); }
+    o.push('<rect x="0" y="' + VY + '" width="' + VW + '" height="' + BH + '" fill="' + css('--b') + '"/><path d="M0 ' + foot + 'L' + top.join('L') + 'V' + foot + 'Z" fill="' + css('--a') + '"/>');
+    // the old places going and the new ones coming: by is where their home lies from the vantage
+    [[v.K, -v.step * on, 1 - on], [w.K, v.step * (1 - on), on]].forEach(function (s) { var K = s[0], by = s[1], mid = Math.round(-by * 2 * K), m = Math.min(K, 64), wide = Math.min(4, 0.34 * P * Math.tan(Math.PI / (2 * K))), rays = '', cuts = '';
+      if (s[2] <= 0 || wide < 0.3 || Math.abs(mid) > 1e9) return;
+      for (var i = mid - m; i <= mid + m; i++) { var off = wrap(i / (2 * K) + by), x = X + P * Math.tan(Math.PI * off);
+        if (V > B) { if (Math.abs(x - X) < 2 * VW || P < 4000) rays += 'M' + f1(X + (Math.max(-9e4, Math.min(9e4, x - X))) * (1 - (B - foot) / P)) + ' ' + B + 'L' + f1(Math.max(-9e4, Math.min(9e4, x))) + ' ' + foot; }
+        else { var len = Math.min(P / Math.max(Math.cos(Math.PI * off), 1e-9), 4000); rays += 'M' + X + ' ' + f1(V) + 'L' + f1(X + len * Math.sin(Math.PI * off)) + ' ' + f1(V - len * Math.cos(Math.PI * off)); }
+        if (x > -4 && x < VW + 4) cuts += 'M' + f1(x) + ' ' + (VY - 2) + 'V' + (foot + 2); }
+      o.unshift('<path d="' + rays + '" stroke="' + css('--line') + '" stroke-width="1.5" opacity="' + f1(0.65 * s[2]) + '"/>');
+      o.push('<path d="' + cuts + '" stroke="' + css('--panel') + '" stroke-width="' + f1(wide) + '" opacity="' + f1(s[2]) + '"/>'); });
+    [0.25, 0.75].forEach(function (g) { var x = at(g - h); if (x > -9 && x < VW + 9) o.push(DIVIDER.nexus(x, VY + BH / 2, 9)); });
+    if (w.was) { var lo = v.i / (2 * v.K) - v.step * on, x0 = X + P * Math.tan(Math.PI * Math.max(-0.5, lo)), x1 = X + P * Math.tan(Math.PI * Math.min(0.5, lo + 1 / (2 * v.K))), c = Math.min(x1 - x0, 12) / 2;
+      if (x1 > 0 && x0 < VW) o.push('<path d="M' + f1(Math.max(4, x0 + c)) + ' ' + (VY - 13) + 'H' + f1(Math.max(4, Math.min(VW - 4, x1 - c)) + 0.1) + '" stroke="' + css('--fg') + '" stroke-width="7" stroke-linecap="round" opacity="' + f1(dim) + '"/>');
+      // the step home has taken, two of the new places long
+      o.push('<path d="M' + f1(Math.max(-20, Math.min(VW + 20, at(-v.step * on)))) + ' ' + (foot + 22) + 'H' + X + '" stroke="' + css('--line') + '" stroke-width="6"/>'); }
+    o.push((V < B ? '<path d="M0 ' + f1(V) + 'H' + VW + '" stroke="' + css('--line') + '" stroke-width="3"/><circle cx="' + X + '" cy="' + f1(V) + '" r="7" fill="' + css('--fg') + '"/>' : '') +
+      '<path d="M' + X + ' ' + f1(Math.min(V, B)) + 'V' + (foot + 22) + '" stroke="' + css('--fg') + '" stroke-width="3" stroke-linecap="round"/>' + open([X, foot + 22]));
+    var z = at(w.d + wrap(st.u - w.at) + v.step * (1 - on)); if (z > -14 && z < VW + 14) o.push(full([z, VY + BH / 2]));
+    view.innerHTML = o.join(''); }
+
+  // K at each read, a line a doubling
+  function drawPast() { var D = 14, T = 74, n = Math.min(way.past.length, Math.floor(VW / D)), ks = way.past.slice(way.past.length - n), most = 6, o = ''; ks.forEach(function (K) { most = Math.max(most, Math.log2(K)); }); var u = T / most;
+    ks.forEach(function (K, k) { var y = u * Math.log2(K); o += '<rect x="' + (VW - D * (n - k) + 1) + '" y="' + f1(T - y) + '" width="' + (D - 2) + '" height="' + f1(y) + '" fill="' + css('--fg') + '"/>'; });
+    if (u > 3) for (var i = 1; i <= most; i++) o += '<path d="M0 ' + f1(T - u * i) + 'H' + VW + '" stroke="' + css('--panel') + '" stroke-width="1.5"/>';
+    $('past').setAttribute('viewBox', '0 0 ' + VW + ' ' + (T + 2)); $('past').innerHTML = o + '<path d="M0 ' + T + 'H' + VW + '" stroke="' + css('--line') + '" stroke-width="1.5"/>'; }
+
+  function press(seg, v) { [].forEach.call(seg.children, function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === String(v))); }); }
+  function setReads(n) { st.reads = n; press($('segR'), n); }
+  function hold(on) { st.want = on; if (!on) st.hold = false; $('bHold').textContent = on ? 'Let go' : 'Hold'; }
+  var SAID = ['swing', 'ring', 'view'].map(function (id) { return $(id).getAttribute('aria-label'); }), SAYS = [
+    'A swing over its path, the path cut into K slots about home, which goes to the middle of the slot the swing is in at each read. Drag the seat to hold it out; arrow keys set how wide it swings',
+    'The same slots even round a ring, from home, the open circle. At each read the slot the swing is in is kept, home goes to its middle, and the next slots are half as wide as that step',
+    'The same slots from one vantage, which stands at home: even spokes met by a straight line, widening toward the one horizon. The swing goes out from home between reads. Held still, the slots come to lie even'];
+  // it begins from what is there to be seen: home at the top the swing came from, and K as it was put
+  function write(on) { st.write = on; way = on ? { d: st.u % 1, at: st.u, K: st.K, t: 0, was: null, past: [] } : null; if (on) way.d = wrap(way.d); hold(false); press($('segH'), on ? 1 : 0);
+    [['cReads', on], ['cK', !on], ['cLeast', !on], ['bHold', on], ['fPast', on]].forEach(function (c) { $(c[0]).classList.toggle('off', !c[1]); });
+    ['swing', 'ring', 'view'].forEach(function (id, i) { $(id).setAttribute('aria-label', (on ? SAYS : SAID)[i]); }); fitView(); lay(); if (on) drawPast(); move(); }
 
   // ── THE BEAT ──
   var last = 0, frame = 0;
-  function go(now) { frame = 0; if (!st.on || st.held) return; if (last) st.u = (st.u + Math.min(80, now - last) * 2 / TIME) % 2; last = now; move(); frame = requestAnimationFrame(go); }
+  function go(now) { frame = 0; if (!st.on || (st.held && !st.write)) return; var ms = last ? Math.min(80, now - last) : 0; if (st.write) beat(ms / CROSS); else st.u = (st.u + ms * 2 / TIME) % 2; last = now; move(); frame = requestAnimationFrame(go); }
   function run(on) { st.on = on; last = 0; $('bPlay').textContent = on ? 'Stop' : 'Swing'; if (on && !frame) frame = requestAnimationFrame(go); }
 
   // ── THE HAND: the seat is pulled out and let go. Held it has no rate, so it stands at home, and home is where the hand is ──
   var s = $('swing');
   function pull(e) { var m = s.getScreenCTM(), x = (e.clientX - m.e) / m.a - PX, y = (e.clientY - m.f) / m.d - PY, d = Math.atan2(x, Math.max(1, y)) * 180 / Math.PI;
     st.wide = Math.max(LOW, Math.min(TOP, Math.abs(d))); st.u = d < 0 ? 0 : 1; lay(); move(); }
-  s.addEventListener('pointerdown', function (e) { st.held = true; s.classList.add('held'); try { s.setPointerCapture(e.pointerId); } catch (_) {} pull(e); });
+  s.addEventListener('pointerdown', function (e) { st.held = true; s.classList.add('held'); try { s.setPointerCapture(e.pointerId); } catch (_) {} pull(e); if (st.write && !st.on) run(true); });
   s.addEventListener('pointermove', function (e) { if (st.held) pull(e); });
-  ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(function (k) { s.addEventListener(k, function () { if (!st.held) return; st.held = false; s.classList.remove('held'); run(true); }); });
+  ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(function (k) { s.addEventListener(k, function () { if (!st.held) return; st.held = false; s.classList.remove('held'); if (st.write) hold(false); run(true); }); });
   s.addEventListener('keydown', function (e) { var d = e.key === 'ArrowRight' || e.key === 'ArrowUp' ? 4 : e.key === 'ArrowLeft' || e.key === 'ArrowDown' ? -4 : 0; if (d) { st.wide = Math.max(LOW, Math.min(TOP, st.wide + d)); lay(); move(); e.preventDefault(); } });
 
   function setK(K, least) { st.K = K; st.least = !!least; EDGE = []; for (var i = 0; i < 2 * K; i++) EDGE.push(pair(i / (2 * K))); fitView(); [].forEach.call($('segK').children, function (b) { b.setAttribute('aria-pressed', String(!least && +b.textContent === K)); }); $('bLeast').setAttribute('aria-pressed', String(!!least)); lay(); move(); }
   KS.forEach(function (K) { var b = document.createElement('button'); b.type = 'button'; b.textContent = K; b.addEventListener('click', function () { setK(K); }); $('segK').appendChild(b); });
   $('bLeast').addEventListener('click', function () { setK(named(), true); });
+  [].forEach.call($('segH').children, function (b) { b.addEventListener('click', function () { write(b.dataset.v === '1'); }); });
+  READS.forEach(function (n) { var b = document.createElement('button'); b.type = 'button'; b.dataset.v = b.textContent = n; b.addEventListener('click', function () { setReads(n); }); $('segR').appendChild(b); });
+  $('bHold').addEventListener('click', function () { hold(!st.want); if (!st.on) run(true); });
   $('bPlay').addEventListener('click', function () { run(!st.on); });
   if (q.has('u')) st.u = Math.max(0, +q.get('u') || 0) % 2;
-  setK(KS.indexOf(+q.get('K')) >= 0 ? +q.get('K') : 8); named(); if (q.get('K') === 'least') setK(named(), true); run(!calm && q.get('go') !== '0');
-  window.__swing = { state: st, lean: lean, setK: setK, least: least, run: run, draw: function () { lay(); move(); } };
+  setK(KS.indexOf(+q.get('K')) >= 0 ? +q.get('K') : 8); named(); if (q.get('K') === 'least') setK(named(), true); setReads(READS.indexOf(+q.get('reads')) >= 0 ? +q.get('reads') : 8);
+  // opened on the write, it opens part way through, so that the first look shows what has been going on
+  if (q.get('home') === 'follows') { write(true); for (var r = 0; r < 70; r++) { st.u = (st.u + 1 / st.reads) % 2; read(); } way.t = 0.6; drawPast(); move(); } else write(false);
+  run(!calm && q.get('go') !== '0');
+  window.__swing = { state: st, lean: lean, setK: setK, least: least, run: run, write: write, setReads: setReads, hold: hold, read: read, way: function () { return way; }, draw: function () { lay(); move(); } };
 })();
 </script>
 </body>

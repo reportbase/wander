@@ -1,3 +1,22 @@
+*`swing.html`, the write added (25 Dec 2026, Tom: "This may be our thesis in one demo", then, of the write being what the page
+lacked, "Add the write").* A second way to run the page; as it was, with home at a top and K put by hand, it draws the same
+(25 states compared, drawing for drawing). With **Home** set to follow the swing it runs the first page's write as it stands
+since R1857, the read of `follow.html` line for line: at each read the place of the K the swing is in is kept, home goes to
+the middle of that place, and the next places are half as wide as the step home has just taken. K is then put by no one. Read
+4, 8 or 16 times a crossing, it comes to 4, 8 and 16 in the middle and stays mostly at 3 to 5, 6 to 11 and 12 to 23 (4,000
+reads each): a crossing is one, a step is about a crossing over its reads, and a place is half a step with 2K right round. So
+the match to the number of reads is the half's, which is an example and no premise (R1860), and the K is this swing's at that
+rate, never one without the rate (R1810). **Hold**, or the seat held by hand, keeps the swing out at a top, where it has no
+rate and so stands still at all height: home closes in, K goes 17, 68, 272 … past 2⁶⁰ in 40 reads, and in the single vantage
+the slots come to lie even, the fisheye gone by itself; let go, and the first read or two bring K back to about 8. In this mode the single
+vantage stands at home (a read is taken from home, R1815) and the swing goes out from it between reads; an open circle is
+home on every drawing, and a grey bar the step it took. On the path the slots are those of the crossing home is on, the way
+back being the way there in a mirror (R1798). Under them K at each read, a line a doubling. The swing goes slower, 4.8 s a
+crossing for 2.1, so that a read can be seen. It shows the read and the write in one picture and is evidence of nothing: that
+the swing is as long in each place is how a small swing moves, its play (R1695), and that a third is possible, which the read
+also rests on, one swing does not show. Params `home=follows`, `reads` (4, 8, 16); hook adds `write`, `setReads`, `hold`,
+`read`, `way`. No text on it, and nothing in the paper was changed.
+
 *`swing.html`, a K for the least fisheye (25 Dec 2026, Tom: "Add a way to set to k with the least fish eye distortion").*
 A button beside K, "Least fisheye", named by the K it sets. The swelling falls as K grows and never ends, so no K has the
 least; the button takes the first K at which it is not to be seen: at the frame's edge, at the slope s, a slot is 1 + s²
