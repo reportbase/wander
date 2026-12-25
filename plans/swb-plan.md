@@ -537,3 +537,55 @@ rig that is wrong by itself, which is what run 3 asks. The usual account of a cl
 (R1698).
 
 **What is left.** Run 3. A free swing from past 90 degrees that nobody here has opened.
+
+### Run 3, run (25 December 2026; Tom: "yes"; `runs/swb/run3.txt`). All five stand, S4 by little.
+
+The thirteen were fetched after the plan was merged (d4a302e6), their md5s are the archive's, and the script is the one merged then. It was run once, and
+again to see that it gives the same. Twelve of the thirteen had room; seven were wanted. Runs 4 and 5 were made by another session in between, and
+neither plan nor script was changed for them.
+
+| The miss, in places of 512 | Made | The thirteen | Bits held |
+| --- | --- | --- | --- |
+| Kept, by one crossing | 22 (15 to 31) | 28.1 | 3 |
+| **Kept, there and back** | 7.0 (5.5 to 8.1) | **5.5** | 4 |
+| Kept, by three crossings | 10 (7 to 15) | 12.8 | 3 |
+| Kept, by five there-and-backs | 4.5 (3.2 to 6.0) | 4.6 | 4 |
+| Beforehand, by five there-and-backs | 5.5 (4.8 to 6.3) | 5.6 | 4 |
+
+- **S1 stands:** there and back the miss is 0.19 of that by one crossing, where 0.5 was the most, and it is the less in all twelve.
+- **S2 stands:** by three crossings it is 2.34 times that by two. More timing did worse, so it is the cancelling. A poor clock, which runs 4 and 5 had to
+  guard against, would have made three the better.
+- **S3 stands:** 0.82 of the miss of waits set beforehand, with the first five bits right 0.42 of the time against 0.33.
+- **S4 stands, by little:** with home put half way between the tops the miss by one crossing falls to 0.77, where 0.80 was the most, and there and back to 0.81.
+- **S5 stands:** 5.5, where 3 to 11 was said.
+
+*Outside what the made ones gave,* though inside the lines drawn: S1's 0.19 (0.26 to 0.42), S2's 2.34 (1.05 to 1.79) and S4's 0.77 (0.36 to
+0.67). The real swings are more uneven than I made them.
+
+**Looked at after the fact; it changes no verdict** (`runs/swb/run3_after.py`, `runs/swb/run3-after.txt`).
+- *How firm.* With the thirteen drawn afresh 400 times S1, S2 and S5 stand every time, S3 376 times and **S4 197**. S4 is killed if any
+  one of three swings is left out. So S4 is no result to lean on.
+- *Why S4 is weak.* Half way between the tops is not the line on which a crossing one way takes as long as one the other. In
+  five of the thirteen putting home there made the crossings more uneven. Run 2 found the two lines apart as well. Why was not looked for.
+- *Where keeping pays.* Swing by swing it wins in only 7 of 13, and which 7 goes by how far off home is. Run 5 said a twentieth of the width
+  is where keeping stops paying, and that is the split used here, with the app's zero measured from the even line:
+
+| The app's zero | Swings | Kept | Beforehand | Swings where keeping wins |
+| --- | --- | --- | --- | --- |
+| Within 1/20 of the width | 7 | 2.8 (5 bits) | 4.4 (4) | 6 |
+| Farther out, 1/18 to 1/6 | 6 | 8.3 (3) | 7.4 (4) | 1 |
+| All, read from the even line | 13 | 2.3 (5) | 4.3 (4) | 12 of the 12 with room |
+
+  Both by five there-and-backs. The even line is known only from the whole swing, so the last row is a floor and no way of reading.
+
+**What it says.**
+- *The rule holds on a rig that is wrong by itself.* Run 5 put the middle off on purpose. Here an app set it, by a thirtieth to a sixth of the width out in most, and a
+  wait timed there and back still misses by a fifth of what one crossing does.
+- *Keeping pays if home is within about a twentieth of the width.* Two rigs give that now, by different people. Past it, waits set beforehand do as well or
+  better. The pace needs no middle; the reads do. So S4's "no middle has to be known" is too much, as run 5 found of run 2's wording.
+
+**What it does not say.** Anything of a whole byte: the camera is too rough, and four or five bits is what it holds. Anything of a wide swing: none here is over 19 degrees. The
+thirteen are one rig, one app and one room, so not thirteen witnesses. The usual account of a clock and an uneven beat gives all of it; there is
+no number of the series' own (R1698), and it is no evidence for the series over that account (R1864).
+
+**What is left.** A free swing from past 90 degrees that nobody here has opened. None was found that is finely timed and slow to die down (`plans/to-do.md`).

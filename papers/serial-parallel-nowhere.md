@@ -15214,6 +15214,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   from 37 commands: U1 to U5 stand. Middle out by 1/50 of the width: 2.9 and 4.1 of 512 there and back, 18.4 and 16.9 by one
   crossing. Out by 1/20 both fail, so the pace needs no middle and the reads do. With the pace right keeping holds six and
   five bits of six, waits set beforehand four. The usual account gives all of it. No ruling, nothing in the paper, no new number.
+- **SWB run 3** (25 Dec 2026; Tom: "yes"; `plans/swb-plan.md`, `runs/swb/run3.txt`). The thirteen string pendulums, home where an app
+  put it. S1 to S5 stand: the miss is 5.5 places of 512 there and back, 28.1 by one crossing and 12.8 by three, so it is the cancelling and not
+  the longer timing; by five there-and-backs the kept byte misses 0.82 of what waits set beforehand do. S4, that no middle has to be known, stands
+  by 0.77 against 0.80 and falls in half of 400 redraws. After the fact: keeping wins in 6 of the 7 swings whose home is within a
+  twentieth of the width and 1 of the 6 farther out, the line run 5 gave on another rig. The usual account gives all of it. No ruling, nothing in the paper, no
+  new number.
 - **R1865 recorded** (25 Dec 2026; Tom: "yes"): *Reads and Writes* §5 "A fall toward a sheet" new, after "Home as a
   wall"; the opening of §5, "A step that grows" (the third root) and "Home as a wall" follow it, and so does the open
   question on what starts the next read; C5.54 new, C5.48 and C5.51 put right; the state page; both rules files.

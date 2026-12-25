@@ -50,10 +50,12 @@ opened, Xu and others' Damped Pendulum Dataset (five lengths, three rates of dyi
 have been best: the middle the crossings go by was off the half-way line between the tops by up to 0.4 degrees, and a pace taken
 from one crossing carries that into every wait. After the fact (`run2_after.py`), the pace timed by a there-and-back cancels it
 and most of the made swings' figures come back; that is an account of the failure and no prediction met.
-Run 3 is planned and not run (the same day; Tom: "yes", to a plan for testing that; `run3.py`, `run3-sim.txt`): thirteen string
+Run 3 (the same day; Tom: "yes", to a plan for testing that, and "yes" to running it; `run3.py`, `run3-sim.txt`, `run3.txt`): thirteen string
 pendulums seen by a camera (de Souza, Maia and de Andrade 2025, Zenodo 15569631, CC BY 4.0), home at the app's own zero, which
 nobody put right. Five predictions, S1 to S5: a there-and-back halves the miss, three crossings do worse than two, and keeping
-pays once the pace is right. The thirteen have not been fetched; their md5s are in the script.
+pays once the pace is right. All five stand: the miss is 5.5 of 512 there and back, 28 by one crossing and 13 by three. S4, that
+it needs no middle, stands by little and falls in half of 400 redraws. After the fact (`run3_after.py`), keeping beats waits set beforehand
+in 6 of 7 swings with home within a twentieth of the width, and in 1 of 6 farther out, which is where run 5 had put it.
 Runs 4 and 5 (the same day; Tom: "yes, run the crane test"; `run4.py`, `run5.py`, `run4_after.py`, `run5_after.py` and their
 outputs): a load under a gantry crane, left swinging when the trolley stops (AlSaibie, Alfares and Alhazza, Zenodo 23877854,
 CC BY 4.0). A poor clock alone favours a there-and-back, so the middle was put off on purpose. Run 4, the short pendulum, is
