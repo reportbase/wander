@@ -1486,6 +1486,9 @@ table of other ways a row for it. C5.56 is added. The first page is not changed.
 swing for ideas). §5 has a new passage, "When the thing has gone a place". C5.57 and two references are added. The
 first page is not changed.*
 
+*25 December 2026: the first page's table has a row for no beat between reads (Tom: "yes, add the row"), pointing to
+§5, "When the thing has gone a place".*
+
 *25 December 2026: measured swings are in the paper (Tom: "yes, add the passage to section 5"). §5 has a new passage,
 "A swing read so": what keeping gains on a swing, that its pace has to be taken there and back, and how near home has
 to be. C5.58, C5.59 and three references are added. The first page is not changed and nothing is ruled.*
