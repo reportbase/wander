@@ -34,14 +34,15 @@ So R1859's two gaps are one thing, a wall that does not let through. That is arg
 ## How good must the wall be?
 
 Not very. Home is held by rubbing as in R1859. The figures are how far off it is before a read, in spreads of the thing's
-move, σ, counted in home's first step.
+move, σ, counted in home's first step. (Run again the same day with the contacts twice as close, as R1859's are; until then the first
+column read 2.6, 2.4, 2.5, 1.9 and 1.5.)
 
 | σ in first steps | 1 | 4 | 16 | 64 |
 | --- | --- | --- | --- | --- |
-| **all kept** | 2.6 | 1.9 | 2.1 | 2.9 |
-| one part in 100 lost each read | 2.4 | 1.7 | 2.1 | 2.9 |
-| the wall presses back by 1/100 of a push a step | 2.5 | 1.8 | 2.1 | 3.1 |
-| … by 1/10 | 1.9 | 1.6 | 2.6 | 6.2 |
+| **all kept** | 2.4 | 1.8 | 2.1 | 2.9 |
+| one part in 100 lost each read | 2.2 | 1.7 | 2.0 | 2.9 |
+| the wall presses back by 1/100 of a push a step | 2.3 | 1.8 | 2.1 | 3.1 |
+| … by 1/10 | 1.7 | 1.6 | 2.6 | 6.2 |
 | … by a whole push | 1.5 | 3.4 | 11 | 22 |
 
 - **A leak costs reach and not closeness.** If a share λ of what is kept is lost at each read, the pushes never add to

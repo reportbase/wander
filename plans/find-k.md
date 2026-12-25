@@ -138,7 +138,8 @@ the 5.4 M, the fifth of a lean, and that no other passage read contradicts the f
 What in the world does it was looked for next, in `plans/ripples.md`.
 
 Later the same day four more laws were run there, and the loss went to 0.145 of M for moves all of one size after
-rests of 99 reads in 100. So 0.128 above is not the largest found.
+rests of 99 reads in 100. That was the rounding of the widths: with nothing rounded but K it is 0.109
+(`runs/one-rule/rests.py`), and the largest that stands is 0.122.
 
 Where only four places are kept on each side, the 5.4 M above for a thing that rests nine reads in ten is about 5.7 M.
 The script let no width go under 1e-9 (`runs/one-rule/second.py`).

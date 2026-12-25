@@ -45,3 +45,21 @@ is now and then more than a slot out. R1845 and its short lines have the two sen
 
 Two of these are about the world and both were stated too widely, the grain's and the layer's. None changes a ruling's
 main claim. Of the rulings, R1845, R1847 and the first page need the words "at the widest" where the whole record is spoken of.
+
+## Read cold a second time
+
+The same day, after nine more passages from two sessions (Tom: "Read section 5 cold"). Another Claude new to the work
+read the first page and §5 from its start to "A layer that breaks". Its findings were checked before anything was
+changed, and all the repairs are made.
+
+| Where | What was wrong | Repair |
+| --- | --- | --- |
+| "Half the last step", why the loss is f²M/12 | It was called exact for a thing spread evenly over its place, and the reason it is not quite met was put down to the spread. The spread over all places together can be even and the loss still be more: in the places nearest home the thing lies toward home's side. | Say "whichever place was kept", and give what comes out instead for a width that does not change and moves wide against it: f²M/(12 − 2f²), M/10 at 1 and M/46 at ½ (exact; `runs/section-5-cold/second.py` meets it to four places). |
+| "K from home's last step", 0.086 to 0.145 | 0.145 was the rounding of the widths in one script. With nothing rounded but K that law gives 0.109. | 0.086 to 0.122. |
+| "A step that grows" against "Home as a wall" | The grain of dust was given the kept push in one and not in the other. | What it keeps is its steps and not a push. |
+| "Home as a wall", 2.6 and 2.4 σ | The same case had 2.4 σ in the passage before. The contacts were set twice as far apart in the second script. | Run again as close as the first: 2.4 with all kept and 2.2 with one part in 100 lost. The conclusion stands. |
+| "It cannot run away" | Its two conditions are lifted by "A part that is not fixed", and nothing said so. The bound for any ratio under 2 was argued twice, the first time loosely. | Point to it, and keep the one argument. |
+| "All the places have to be there" | "The first grows without end" read as if the mean of ten did not grow. | Both grow, to about 190 M and 10 M. |
+| s, d and T | s was a place's width once, d the step in three passages and the distance in the rest, T a ratio and a count of reads. | s the step, d the distance, w a width, T a count of reads, t the ratio. |
+| "Marks of its own making" | "The ratio 1 at K = 2" contradicts a K that doubles; sand's 0.625 was never said; an "after a read" and a "before a read" of one case stood side by side unjoined. | Reworded, each. |
+| Order | The rule and the search in the world took turns, and the grain and the layer were used 150 lines before they were told. | The rule first, then the world: the ripples, the marks, the growing step and the wall now follow the layer. The opening of §5 says which passage asks what. |

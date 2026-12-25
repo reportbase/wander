@@ -64,8 +64,8 @@ step larger.
 **What it lacks** is the rest of the cycle. In rock the push is a field from outside. Nothing there gives one like push
 at each read toward the side a thing is on, and nothing keeps the pushes added up. If each push came and went, the steps
 would not grow at all. So this is a home that would step rightly if it were told, and nothing was found that tells it.
-The grain of dust has just that part: each arrival adds one like charge, and the charge is kept (R1846). Nothing was
-found that has the two together.
+The grain of dust keeps each arrival, one like charge (R1846), but as a step it has taken and not as a push still acting.
+Nothing was found that keeps the push and steps so.
 
 ## Others looked at
 

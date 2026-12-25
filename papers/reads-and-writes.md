@@ -1828,10 +1828,15 @@ over to the continuous; the pick implies it. The classical pieces are superposit
 superposition is many such spaces, §13; R1839), the interval of chances and the convex hull; the reading is the
 series'.
 
-Four of the passages that follow ask one thing: what in the world could keep one place of the K, and start the next
-read from what is kept? They are "What the next read is", "A turn gone through again", "A home that is drawn" and "A
-ridge", and they find it done once. Later ones find it act after act, by an answer that leans ("A grain of dust") and,
-of a thing that holds still, sharply ("A layer that breaks"; R1713, R1846, R1849).
+The passages on the write come in two groups. *The rule, worked out,* is in "What the next read is", "How much of the
+record is enough", "The loss is the steps still to come", "K from home's last step", "The width by many steps", "Half
+the last step" and "A part that is not fixed". *What in the world could do a part of it* is in the rest, down to "Home
+as a wall", and they ask two things. What could keep one place of the K, and start the next read from what is kept? "A
+turn gone through again", "A home that is drawn" and "A ridge" find it done once. Two more find it act after act: by
+an answer that leans ("A grain of dust"; "An answer that leans" says what the lean costs) and, of a thing that holds
+still, sharply ("A layer that breaks"; R1713, R1846, R1849). And what could make the next read's places, or home's
+next step, as large as they should be? "Ripples under a wave", "Marks of its own making", "A step that grows" and
+"Home as a wall" each find a part, and nothing was found that is all of it (R1855, R1858, R1859, R1861).
 
 **What the next read is** (R1831). It is not the kept place's own two ends. A relation space's two ends lie across
 from each other, K steps apart (§2; R1830), and a kept place's are one step apart. Take them by themselves as a and b,
@@ -1961,8 +1966,8 @@ a read of 2K. And what is held at K is what is held at 2K times cos² of that st
 held, one less the loss, is the product of cos² of every step still to come: at K = 2, cos²(π/8) cos²(π/16) … = 8/π²,
 or 0.811.
 
-*In ratios* each factor is 1/(1 + T²), the Cauchy's own density, T being half the place about to be cut, as b to a
-from the place's edge: √2 − 1 at K = 2. Each next T is half the last by one square root, T/(1 + √(1 + T²)). So no
+*In ratios* each factor is 1/(1 + t²), the Cauchy's own density, t being half the place about to be cut, as b to a
+from the place's edge: √2 − 1 at K = 2. Each next t is half the last by one square root, t/(1 + √(1 + t²)). So no
 factor has π in it, and only all of them together do.
 
 *Why they multiply.* Where a thing stands in its place is the sum of the steps still to come, each one way or the
@@ -1986,11 +1991,11 @@ are independent is Kac's (1959). The share held is the known one for a phase tol
 steps not yet taken was not found on two searches (R1806), and there is no new number (R1698;
 `runs/halvings/check.py`; `plans/halvings.md`).
 
-**K from home's last step** (R1854). A read whose places are s wide misses s²/12, once right round being 2π and the
+**K from home's last step** (R1854). A read whose places are w wide misses w²/12, once right round being 2π and the
 read fine (§4, "The quantization loss"). And the place kept says how far home has to go. So the step home has just
 taken and the loss of the next read can be set against each other, and one rule does it: *make the next read's places
-as wide as home's last step.* With a step of d, K is π/d, made the nearest whole number, 2 at least, and the loss to
-come is d²/12. Home and its last step are all that is kept. The first page takes places half as wide as this for its
+as wide as home's last step.* With a step of s, K is π/s, made the nearest whole number, 2 at least, and the loss to
+come is s²/12. Home and its last step are all that is kept. The first page takes places half as wide as this for its
 example, for what is found in "Half the last step", below (R1857). The ratio 1 is the simplest to follow, so it is
 taken first.
 
@@ -2003,16 +2008,18 @@ short (exact). Then this is "One rule for the step" with nothing moving.
 *A thing that moves* has its move in the step. Were it as likely anywhere in a place of the next read, a move of x
 places would give a step whose mean is x and whose mean square is x² + p(1 − p), with p a part of a place, so between
 x² and x² + ¼ (exact; the classical dither, Gray and Neuhoff 1998). Put that round the rule, with M the mean square of
-the move, which is what a small move takes from what is held, and the loss would be on the mean between M/12 and M/9.
+the move, which is σ² and is what a small move takes from what is held, and the loss would be on the mean between M/12
+and M/9.
 
 *The rule does not quite meet that.* After a step of half a place the next places are half as wide, and the thing is
 spread over two of them and not one. So the loss was run and not proved. With each move not told by the ones before,
-it came out from 0.086 to 0.145 of M under fourteen laws: by a bell 0.101, all of one size 0.086, even, falling off
+it came out from 0.086 to 0.122 of M under fourteen laws: by a bell 0.101, all of one size 0.086, even, falling off
 alike, lopsided, a few moves much larger than the rest, and resting for 70 to 99 reads in a hundred. No ceiling is
 shown. Moves that keep a pattern go outside that both ways, 0.07 for to and fro and 0.16 for one of six moves
-(computed, `runs/find-k/second.py`; `runs/ripples/more.py`). When the move grew sixteen times K was right again two
-reads after. For a thing that mostly rests the mean says little: K rises without end while it rests and comes down at
-the next jump, and nearly all the loss is in the few reads after.
+(computed, `runs/find-k/second.py`; `runs/ripples/more.py`; `runs/one-rule/rests.py`, where nothing is rounded but K).
+When the move grew sixteen times K was right again two reads after. For a thing that mostly rests the mean says
+little: K rises without end while it rests and comes down at the next jump, and nearly all the loss is in the few
+reads after.
 
 *What it does and costs.* Where no move is told by the ones before, no rule can miss less than about M. This one
 misses 1.09 to 1.24 M just before the next read, and up to 4/3 M for a thing that mostly rests. With K kept at 2 and
@@ -2020,53 +2027,27 @@ the best step told, home misses 1.59 M for a bell's moves and 2.5 M for a thing 
 are not told alike: at K = 2 a read leaves one bit at most, and here up to three. A K held large enough misses M and
 no more, at more bits a read still. So the rule is not the one that misses least. It is one that finds a K fit for the
 thing with nothing told. The resting thing pays more since it is told finely where it stands, and home is an edge:
-after a jump the places are wide again, and the halving is done over. With an answer that leans, a thing that holds
-still is told until the places are about as wide as the lean, and there the loss is about a fifth of what the lean
-takes.
+after a jump the places are wide again, and the halving is done over. With an answer that only leans ("An answer that
+leans", below) a thing that holds still is told until the places are about as wide as the lean, and there the loss is
+about a fifth of what the lean takes.
 
-*What is put in.* That a place is as wide as the step. It is a ratio and has no size, but it is a choice: with places
-half as wide the loss is about a fifth of it, 0.022 of M for a bell, and how small is enough is not the loss's to say
-(R1810). And K has to be free to change with all its places there. With four either side of home and no more, a thing
-that rests nine in ten misses about 5.7 M. The K found is the cycle's, on that thing, and not the thing's own.
+*What is put in.* That a place is as wide as the step. It is a ratio and has no size, but it is a choice, and the half
+is taken two passages on. And K has to be free to change with all its places there. With four either side of home and
+no more, a thing that rests nine in ten misses about 5.7 M. The K found is the cycle's, on that thing, and not the
+thing's own.
 
 *What is known.* That the next width is the last one times a number set by the place just kept is known in signal
 coding (Jayant 1973), and so is that such a width settles where each value is not told by the ones before (Goodman and
 Gersho 1974; both read of in search summaries only). This is that, with the number how many places home went. That
 choice, and a loss at one part of the move, were not found stated, on five searches of summaries, which is thin
-(R1806). What in the world does a part of it is in the next passage. The streams were made for it and are no evidence
-about the world, and there is no new number (R1698; `runs/find-k/check.py`; `runs/find-k/second.py`;
+(R1806). What in the world does a part of it is in "Ripples under a wave", below. The streams were made for it and are
+no evidence about the world, and there is no new number (R1698; `runs/find-k/check.py`; `runs/find-k/second.py`;
 `plans/find-k.md`).
 
-**Ripples under a wave** (R1855). Is there anything in the world whose places are as wide as its last step? The rule
-above asks for three things together: a place is kept and home goes to it, the next places are as wide as a step
-because of that step, and the step is home's. The second is met nearly to the letter. A wave moves the water at the
-bottom to and fro, and the sand lies in ripples. While the wave is not too strong for the grain, their width is a
-fixed part of the water's whole stroke, about 0.65 of it (Miller and Komar 1980, as cited in Wiberg and Harris 1994),
-whatever the grain or the beat. The stroke is what makes it so, by the eddy it leaves behind each crest. And let the
-stroke fall far enough, and a new ripple grows between each two of the old, so each hollow becomes two (Hansen and
-others 2001). That is K doubling. They follow many strokes and not the last: in one tank a new crest took a quarter of
-an hour to come up, some 700 strokes (Nienhuis and others 2014, read in part).
-
-*What is missing* is that the stroke is the wave's. Which hollow a grain lies in changes nothing about the next
-stroke, so the width follows a step, and the step follows nothing that is kept. It is no cycle. Were the step home's,
-sand's way would do. In one sand the ripples held while they were 0.565 to 0.725 of the stroke, and past either end
-some were made or lost (Andersen and others 2002). Places held so, inside that band of home's step, settle at a loss
-of 0.036 to 0.039 of what the move takes, for four ways of moving, and 0.035 to 0.039 with a new width at every read
-(computed, on streams made for it). So the ratio need be neither 1 nor held exactly.
-
-*Others have a part.* Two rough faces of broken rock have no size of their own over a wide range, and after a slip the
-gap between them has a pattern as wide as the slip, in proportion (Auradou and others 2006). There the step is the
-faces' own, but it goes with the push and not to a place kept. The columns of cooled lava are as wide, in proportion,
-as the steps their cracks went in by (Goehring and Morris 2008, the abstract), but how fast the lava cooled set both.
-So a width that follows a step asks for little, since a stroke leaves a mark as long as itself where the stuff has no
-size of its own near that length. The loop is the hard part, as in "What could fit the step". None of this shows that
-anything finds its K so, or that the world is made of cycles (R1745), and sand stops at its grain. It rests on eight
-searches, with one paper read and two read in part (`runs/step-wide/check.py`; `plans/step-wide.md`).
-
-**The width by many steps** (R1856). Ripples follow many strokes. Let the places follow home's steps so: at each read
-the square of their width goes a part 1/T of the way to the square of the last step. The width is then a mean of
-home's steps over some T reads. No more is kept than by the last step alone, home and one width, and T = 1 is that
-rule.
+**The width by many steps** (R1856). The places can follow home's steps over many reads, as ripples in sand follow the
+water's strokes (below): at each read the square of their width goes a part 1/T of the way to the square of the last
+step. The width is then a mean of home's steps over some T reads. No more is kept than by the last step alone, home
+and one width, and T = 1 is that rule.
 
 *For a thing that moves it does better.* By the last step the places may be half as wide at the next read, and then
 the thing is spread over two of them, which broke the band of a twelfth to a ninth. A width that hardly changes mends
@@ -2089,7 +2070,7 @@ them. There is no new number (R1698; `runs/ripples/check.py`; `runs/ripples/more
 
 **Half the last step** (R1857, R1862). *Make the next read's places half as wide as home's last step.* That is "K from
 home's last step" with its one ratio ½ and not 1. No more is kept, home and its last step, and there is no mean and no
-T. With a step of d, K is 2π/d, twice as large for the same step. It suits a thing that holds still and one that
+T. With a step of s, K is 2π/s, twice as large for the same step. It suits a thing that holds still and one that
 moves.
 
 *A thing that holds still* is, after the first read, always in one of the four places nearest home. Each read leaves
@@ -2106,12 +2087,16 @@ over and over the loss was 0.015 to 0.033 of M. Moves fitted to the places do wo
 M, missed by 2.15 M before a read (computed).
 
 *Why.* Say no move is told by the ones before, and that at every read the thing is spread evenly over the place it is
-kept in, with home at the middle. What home misses just before a read is, on the mean, the square of the step it takes
-and the loss together. It is also M and the loss together, since the move has been added to what the last read left.
-So in the long run the step's square is M, on the mean, and with places f times as wide the loss is f²M/12, whatever
-the law of such moves (exact, where the spread is even at every read): M/12 at the ratio 1 and M/48 at ½. The spread
-is not quite even, and it comes nearer to it the narrower the places are beside the moves. Under the laws run the loss
-goes up to 46 in 100 over at the ratio 1, to about 12 in 100 at ½ and 4 at ¼ (computed, and not proved to go so).
+kept in, whichever place that is, with home at the middle. What home misses just before a read is, on the mean, the
+square of the step it takes and the loss together. It is also M and the loss together, since the move has been added
+to what the last read left. So in the long run the step's square is M, on the mean, and with places f times as wide
+the loss is f²M/12, whatever the law of such moves (exact, where the spread is so at every read): M/12 at the ratio 1
+and M/48 at ½. It is not quite so. In the places nearest home the thing lies more toward home's side, however even it
+is over all the places kept taken together, and so home's steps are a little longer than the moves. For places that do
+not change, and moves wide against them, the loss is f²M/(12 − 2f²): M/10 at the ratio 1 and M/46 at ½, which is about
+what a bell's moves gave (exact, by the term p(1 − p) of "K from home's last step", which is 1/6 on the mean;
+`runs/section-5-cold/second.py`). The narrower the places are beside the moves the less it is. Under the laws run the
+loss goes up to 46 in 100 over at the ratio 1, to about 12 in 100 at ½ and 4 at ¼ (computed, and not proved to go so).
 
 *How large a move.* M is the move's mean square, and only for a small move is it the share taken from what is held.
 Against M the loss was from a fiftieth to a forty-fourth for four ways of moving, as long as the spread of a move,
@@ -2128,22 +2113,19 @@ that rests for long home's own misses come to M/15 and the losses to 11/480 of M
 stood on the thing, and nothing that is kept says so. By moves that follow the Cauchy home is off by M/15 to M/17, for
 a slow thing (computed).
 
-*It cannot run away* (exact, for moves small beside the ring and K not made whole). What a read leaves is at most half
-a place, and the place was f of a step wide, so at ½ it is at most a quarter of the step before. The next step is the
-move with what was left before it and after it, so on the mean, by squares, home's steps are at most 1/(1 − f) times
-the moves, twice at ½. So whatever the moves are, chosen against it or not, the loss is between M/108 and M/12, and
-the thing is missed by no more than 2¼ M before a read. Where the moves have a mean of zero and none is told by the
-ones before, the loss is between M/72 and M/24, and the miss no more than 1⅛ M.
+*It cannot run away* (exact, for moves small beside the ring and K not made whole; the next passage has it without
+either). What a read leaves is at most half a place, and the place was f of a step wide, so at ½ it is at most a
+quarter of the step before. The next step is the move with what was left before it and after it, so on the mean, by
+squares, home's steps are at most 1/(1 − f) times the moves, twice at ½. So whatever the moves are, chosen against it
+or not, the loss is between M/108 and M/12, and the thing is missed by no more than 2¼ M before a read. Where the
+moves have a mean of zero and none is told by the ones before, the loss is between M/72 and M/24, and the miss no more
+than 1⅛ M.
 
-*Any ratio under 2 has a bound.* The argument above needs a ratio under 1, and past it another serves. After a read
-the thing is at most half a place from home, and the next place is at least f/2 as wide as this one. So for a ratio
-over 1 it is in the first place again unless it has moved by some fixed part of a place, and then the places narrow by
-f/2. If it has moved by that much, the places are no wider than a fixed number of times its move. At the ratio 1
-itself a thing at an edge can send home out once by a step half as long again, and the two steps after are each half
-the one before, so the places narrow all the same. At 2 the places need not narrow even for a thing that holds still.
-The worst any moves can do was then looked for directly. Home's mean square step comes to 3.7 M at ½, where the
-argument above allows 4, and to 8.4 M at 1, 33 M at 1½ and over 90 M at 1.9 (computed). So nothing here picks ½ over
-another ratio, or a ratio under 1 over one a little past it.
+*Any ratio under 2 has a bound.* The argument above needs a ratio under 1. The one for all of them is in the next
+passage. At 2 the places need not narrow even for a thing that holds still. The worst any moves can do was then looked
+for directly. Home's mean square step comes to 3.7 M at ½, where the argument for ½ allows 4, and to 8.4 M at 1, 33 M
+at 1½ and over 90 M at 1.9 (computed). So nothing here picks ½ over another ratio, or a ratio under 1 over one a
+little past it.
 
 *What it costs.* The smaller loss is wholly paid for. By a bell's moves K is nearly three times as large on the mean
 as at the ratio 1, and a read leaves 3.8 bits and not 2.6. One width kept all along that leaves 3.8 bits loses a third
@@ -2170,12 +2152,12 @@ better of the two for a thing that moves (`runs/one-rule/samebits.py`).
 
 *All the places have to be there,* as the first page has them. By laws that do not rest the place kept was within 133
 of home 999 reads in 1,000, and for a thing that rests there is no most. Where they are few half the last step falls
-further behind the mean of many. With four on each side a bell's moves are missed by 1.57 M, and by the
-mean of ten steps 1.10 M; for a thing that rests nine reads in ten it is about 18 M and 1.5 M, and the first grows
-without end the more it rests. With only two places kept on each side home's longest step is a place and a half, so
-the next places are always narrower, and a thing that moves is lost. With an answer that leans, a thing that holds
-still is told until the loss is about a twenty-third of what the lean takes, though home itself stays off by about the
-whole lean at every read.
+further behind the mean of many. With four on each side a bell's moves are missed by 1.57 M, and by the mean of ten
+steps 1.10 M; for a thing that rests nine reads in ten it is about 18 M and 1.5 M, and both grow the more it rests, to
+about 190 M and 10 M at 99 reads in 100. With only two places kept on each side home's longest step is a place and a
+half, so the next places are always narrower, and a thing that moves is lost. With an answer that leans (below), a
+thing that holds still is told until the loss is about a twenty-third of what the lean takes, though home itself stays
+off by about the whole lean at every read.
 
 *What is put in* is the ½, an example, as the 1 was. The first page asks only that the places be no wider than the
 step (R1862). A smaller ratio gives a smaller loss at a larger K, and no ratio is best. How small is enough is not the
@@ -2189,10 +2171,10 @@ nothing was found in the world that does it (R1855), and there is no new number 
 home's last step, another each time, so long as none is over one line F, itself under 2. Then a thing that holds still
 is closed in on, and home cannot run away from one that moves.
 
-*Why* (exact). Let d be home's last step and x how far off the thing is. Take the largest of d, 1½ x and 1½ (d − x). A
+*Why* (exact). Let s be home's last step and d how far off the thing is. Take the largest of s, 1½ d and 1½ (s − d). A
 read of a thing that holds still never makes it larger. If home steps to the middle of the first place its step is at
-most F/2 of the last, and if to a later one, at most 1½ x, with the thing no more than a third of that step off. A
-read can leave the largest as it was only by a step near 1½ x or by one onto the thing, and the read after brings it
+most F/2 of the last, and if to a later one, at most 1½ d, with the thing no more than a third of that step off. A
+read can leave the largest as it was only by a step near 1½ d or by one onto the thing, and the read after brings it
 down. So every two reads take it to F/2 of itself or less, or to a half where that is more. A move adds at most 1½
 times itself. So, by the mean of the squares, home's steps are never over 3/(1 − F/2) times the moves, F/2 being taken
 as a half where it is less, and never over 1/(1 − F) times where F is under 1. Nothing in this asks that the moves be
@@ -2211,91 +2193,6 @@ ratio, and by it a thing that holds still is closed in on by at least a half eve
 for the loss, which hangs on how narrow the places are. The forty-fifth is by the half. That the places are kept
 within the step is still put in, and nothing was found in the world that does it (R1855, R1862;
 `runs/any-part/check.py`; `plans/any-part.md`).
-
-**Marks of its own making** (R1858). In the passages before, a place is kept in one thing and a width follows a step
-in another. Say home's own move makes the places. It goes from one place to the next and leaves a trough as long as
-the step, so the ground it came over has two ends, the old home and the new. At each read it is told which side the
-thing is on, and goes to the middle of the ground between home and the nearest end on that side, where two ends that
-push alike balance.
-
-*Coming back, the step halves,* and no width is put in. The trough is as long as the step because it is the step. That
-is the ratio 1 of "K from home's last step", at K = 2, and coarser than "Half the last step", which it does not give.
-What is put in is that the two ends push alike. So for a thing that holds still the loop closes by itself, a whole bit
-a read while the ends last: 1.1 × 10⁻⁶ off after 20 reads, where 2⁻²⁰ is 9.5 × 10⁻⁷ (computed). The ends are the
-record, kept in the ground (R1836). The layer of rock is this case, each break an end of its own making (R1849).
-
-*By itself it can only narrow* (exact). A place between two ends is no longer than the longest stretch gone over. So
-the ground gone over tells how to come back and never how far to go on, and a thing that moves is lost. Something else
-has to make the step longer over new ground, as the larger share does in "What could fit the step". And the ends have
-to fade, since home stops at each old one it meets: with the step made longer by a half, the mean square off after a
-read is 1.7 times the move's where an end lasts one read, 9 where it lasts three and 45 where ten. At its best home is
-1.64 σ off before a read, σ being the spread of the moves, where shares picked freely give 1.44 and the best step,
-told, 1.26 (computed). For a thing that holds still it is the other way, and the longer the ends last the better.
-
-*A whole row of marks* does the reverse. Say a move leaves a row of hollows all about where home stopped, each a part
-f of the step wide, and home lies at the bottom of one. For a thing that moves nothing more is put in, if f is under
-1. At sand's 0.625 the mean square off settles at 0.062 of the move's, for moves by a bell, and at 0.42 for a thing
-that rests nine reads in ten (computed). At f = 1 the row never gets finer (exact). But once the thing holds still
-home is soon told no more, 1.4 bits in all at 0.625, since the thing lies in home's own hollow and home does not move.
-So home has to be at an edge of its places, as it is in the write's rule, and an edge has to be held (R1835).
-
-*In the world* nothing was found that does this for a thing that moves, on six searches of summaries, which is thin. A
-drop that bounces on a shaken liquid is steered by the waves of its own earlier bounces, and they fade over a time the
-shaking sets (Fort and others 2010, searched for these lines). So a loop through a thing's own marks can be had. But
-people make it, the waves' width is the liquid's and the shaking's and not the step's, and it is told of no other
-thing. The streams were made for it and are no evidence about the world, and there is no new number (R1698;
-`runs/own-marks/check.py`; `plans/own-marks.md`).
-
-**A step that grows** (R1859). Home's own marks tell it how to come back. Going on over new ground wants a longer
-step, and something in the world gives one. Take a thing held by a great many small contacts, each letting go at a
-strength of its own, weak ones and strong ones alike in number. A small push frees the weakest, and more push the same
-way frees more, so the distance gone is as the square of the push added since the start. Let each read add one like
-push toward the thing. Then home's steps the same way are 1, 3, 5, 7. After a turn every contact has first to be
-turned round, which takes twice the push, and the steps start small, ½, 1½, 2½ (exact). Nothing is kept for it but how
-each contact stands. This is Rayleigh's law of 1887, first found for iron in a weak field, and some of the
-iron-bearing grains in rock follow it (Hamilton and others 2024, searched for the law).
-
-*How well it follows* a thing that moves. Say σ is the spread of the moves, counted in home's first step. Home is off
-before a read by 2.4 σ at a σ of 1, 1.9 at 4, 2.1 at 16, 2.9 at 64 and 4.5 at 256, and by about that for four ways of
-moving. A step always the same gives 1.3 at 1 and 12 at 16. So one size serves a wide range of moves (computed). But
-the steps grow by adding and not by shares, so a distance D takes the root of D reads, and past the best place home is
-off by about the fourth root of σ, in σ. The shares of "What could fit the step" have no size and give 1.44 at every
-σ. And the steps grow only until the strongest contact has let go. A thing that holds still is not closed in on: that
-has the marks of the passage before.
-
-*What is still put in* is the push. In rock it is a field from outside, and nothing there gives one like push at each
-read toward the side a thing is on, or keeps the pushes added up. If each came and went the steps would not grow. The
-grain of dust has that part, each arrival adding a charge that is kept (R1846), and nothing was found that has the two
-together. The plain part that goes beside the square in Rayleigh's law was left out of the sums, and it would make the
-first step larger. So what is left is not the step but what pushes home toward the thing and holds what it has pushed.
-A body on ice also goes by steps that grow, 1, 2, 3, but a turn does not shorten them, and it swings past. This rests
-on seven searches of summaries, which is thin. The streams were made for it and are no evidence about the world, and
-there is no new number (R1698; `runs/growing-step/check.py`; `plans/growing-step.md`).
-
-**Home as a wall** (R1861). What gives home a like push toward the thing at each read, and keeps it? One thing can do
-both. Let home be a wall, with something coming from the thing at each read and staying on the side it fell. Then the
-wall itself tells the side: what comes from the left stays left. And it keeps the pushes, since what each side has
-gained is still there at the next read, one side less the other. They are alike where what arrives is alike. So
-nothing more has to be put in for either (argued). Which way home goes is not free. What arrives has to *pull*, or the
-thing has to *take* from its own side. What only presses, as gas let into a room does, drives home away from the
-thing.
-
-*It need not be a perfect wall.* Let home be held by rubbing, as in the passage before. With one part in 100 of what
-is kept lost at each read, home is off by 2.4, 1.7, 2.1 and 2.9 σ where σ is 1, 4, 16 and 64 of its first steps,
-against 2.6, 1.9, 2.1 and 2.9 with all of it kept (computed, on streams made for it). What is lost is reach. With a
-share λ lost the pushes never add to more than 1/λ, so home can go no farther than 1/λ² first steps from where it
-began, 10,000 at one part in 100. A wall that presses back as it goes loses the growing step instead: by a hundredth
-of a push for each first step gone it does as well, and by a whole push it is 11 σ off at 16.
-
-*The crest of an ice sheet comes nearest.* Snow falls to one side of it or the other and stays, till the flow has
-carried its mark away, and for the place of the crest that takes about 200 to 350 years at Siple Dome in Antarctica
-(Nereson and others 1998, the abstract read). The crest there has gone toward the snowier side, and a slow growth in
-the lean of the snowfall would do that, though a change at the ice's edges is thought the likelier. Three things are
-missing. When the crest has moved the next storm still comes from where it came, so nothing tells it that it has
-passed a thing. Its step does not grow. And storms are not alike. So a growing step (rock), a push told by the side
-and kept (ice, nearly) and an answer that turns once home has passed (the grain of dust) have each been met alone.
-Nothing was found with any two of them whole. That rests on eight searches, which is thin, and there is no new number
-(R1698; `runs/what-pushes/check.py`; `plans/what-pushes.md`).
 
 **A turn gone through again** (R1832). No move stretches a place, but a turn can be gone through more than once. Say
 something turns by t at each go, alike every time, and begins at a known home. After K goes it stands at t ⊕ t ⊕ … ⊕
@@ -2464,6 +2361,119 @@ evenly, one holding s and one m, come to (s + m)/2, which is the step. And a pie
 acts, and parts at its middle, settles at the rule's widths and always holds a thing that moves by no more than m
 (exact). The thing itself could make it grow, by pushing on the ends ("What could fit the step", above; R1852), but
 nothing was found where that and the parting go together.
+
+**Ripples under a wave** (R1855). Is there anything in the world whose places are as wide as its last step? "K from
+home's last step" asks for three things together: a place is kept and home goes to it, the next places are as wide as
+a step because of that step, and the step is home's. The second is met nearly to the letter. A wave moves the water at
+the bottom to and fro, and the sand lies in ripples. While the wave is not too strong for the grain, their width is a
+fixed part of the water's whole stroke, about 0.65 of it (Miller and Komar 1980, as cited in Wiberg and Harris 1994),
+whatever the grain or the beat. The stroke is what makes it so, by the eddy it leaves behind each crest. And let the
+stroke fall far enough, and a new ripple grows between each two of the old, so each hollow becomes two (Hansen and
+others 2001). That is K doubling. They follow many strokes and not the last: in one tank a new crest took a quarter of
+an hour to come up, some 700 strokes (Nienhuis and others 2014, read in part).
+
+*What is missing* is that the stroke is the wave's. Which hollow a grain lies in changes nothing about the next
+stroke, so the width follows a step, and the step follows nothing that is kept. It is no cycle. Were the step home's,
+sand's way would do. In one sand the ripples held while they were 0.565 to 0.725 of the stroke, and past either end
+some were made or lost (Andersen and others 2002). Places held so, inside that band of home's step, settle at a loss
+of 0.036 to 0.039 of what the move takes, for four ways of moving, and 0.035 to 0.039 with a new width at every read
+(computed, on streams made for it). So the ratio need be neither 1 nor held exactly.
+
+*Others have a part.* Two rough faces of broken rock have no size of their own over a wide range, and after a slip the
+gap between them has a pattern as wide as the slip, in proportion (Auradou and others 2006). There the step is the
+faces' own, but it goes with the push and not to a place kept. The columns of cooled lava are as wide, in proportion,
+as the steps their cracks went in by (Goehring and Morris 2008, the abstract), but how fast the lava cooled set both.
+So a width that follows a step asks for little, since a stroke leaves a mark as long as itself where the stuff has no
+size of its own near that length. The loop is the hard part, as in "What could fit the step". None of this shows that
+anything finds its K so, or that the world is made of cycles (R1745), and sand stops at its grain. It rests on eight
+searches, with one paper read and two read in part (`runs/step-wide/check.py`; `plans/step-wide.md`).
+
+**Marks of its own making** (R1858). In the layer and the ripples a place is kept in one thing and a width follows a
+step in another. Say home's own move makes the places. It goes from one place to the next and leaves a trough as long
+as the step, so the ground it came over has two ends, the old home and the new. At each read it is told which side the
+thing is on, and goes to the middle of the ground between home and the nearest end on that side, where two ends that
+push alike balance.
+
+*Coming back, the step halves,* and no width is put in. The trough is as long as the step because it is the step. So
+it goes as by the ratio 1 of "K from home's last step", with one of two places told at a read and no more, and it does
+not give the narrower places of "Half the last step". What is put in is that the two ends push alike. So for a thing
+that holds still the loop closes by itself, a whole bit a read while the ends last: 1.1 × 10⁻⁶ off after 20 reads,
+where 2⁻²⁰ is 9.5 × 10⁻⁷ (computed). The ends are the record, kept in the ground (R1836). The layer of rock is this
+case, each break an end of its own making (R1849).
+
+*By itself it can only narrow* (exact). A place between two ends is no longer than the longest stretch gone over. So
+the ground gone over tells how to come back and never how far to go on, and a thing that moves is lost. Something else
+has to make the step longer over new ground, as the larger share does in "What could fit the step". And the ends have
+to fade, since home stops at each old one it meets: with the step made longer by a half, the mean square off after a
+read is 1.7 times the move's where an end lasts one read, 9 where it lasts three and 45 where ten. That best is 1.64 σ
+off before a read, the move's own square being added in, where shares picked freely give 1.44 and the best step, told,
+1.26 (computed). For a thing that holds still it is the other way, and the longer the ends last the better.
+
+*A whole row of marks* does the reverse. Say a move leaves a row of hollows all about where home stopped, each a part
+f of the step wide, and home lies at the bottom of one. For a thing that moves nothing more is put in, if f is under
+1. At 0.625 of the step, where new ripples came in one sand, the mean square off settles at 0.062 of the move's, for moves by a bell, and
+at 0.42 for a thing that rests nine reads in ten (computed). At f = 1 the row never gets finer (exact). But once the
+thing holds still home is soon told no more, 1.4 bits in all at 0.625, since the thing lies in home's own hollow and
+home does not move. So home has to be at an edge of its places, as it is in the write's rule, and an edge has to be
+held (R1835).
+
+*In the world* nothing was found that does this for a thing that moves, on six searches of summaries, which is thin. A
+drop that bounces on a shaken liquid is steered by the waves of its own earlier bounces, and they fade over a time the
+shaking sets (Fort and others 2010, searched for these lines). So a loop through a thing's own marks can be had. But
+people make it, the waves' width is the liquid's and the shaking's and not the step's, and it is told of no other
+thing. The streams were made for it and are no evidence about the world, and there is no new number (R1698;
+`runs/own-marks/check.py`; `plans/own-marks.md`).
+
+**A step that grows** (R1859). Home's own marks tell it how to come back. Going on over new ground wants a longer
+step, and something in the world gives one. Take a thing held by a great many small contacts, each letting go at a
+strength of its own, weak ones and strong ones alike in number. A small push frees the weakest, and more push the same
+way frees more, so the distance gone is as the square of the push added since the start. Let each read add one like
+push toward the thing. Then home's steps the same way are 1, 3, 5, 7. After a turn every contact has first to be
+turned round, which takes twice the push, and the steps start small, ½, 1½, 2½ (exact). Nothing is kept for it but how
+each contact stands. This is Rayleigh's law of 1887, first found for iron in a weak field, and some of the
+iron-bearing grains in rock follow it (Hamilton and others 2024, searched for the law).
+
+*How well it follows* a thing that moves. Say σ is the spread of the moves, counted in home's first step. Home is off
+before a read by 2.4 σ at a σ of 1, 1.9 at 4, 2.1 at 16, 2.9 at 64 and 4.5 at 256, and by about that for four ways of
+moving. A step always the same gives 1.3 at 1 and 12 at 16. So one size serves a wide range of moves (computed). But
+the steps grow by adding and not by shares, so a distance D takes the root of D reads, and past the best place home is
+off by about the fourth root of σ, in σ. The shares of "What could fit the step" have no size and give 1.44 at every
+σ. And the steps grow only until the strongest contact has let go. A thing that holds still is not closed in on: that
+has the marks of the passage before.
+
+*What is still put in* is the push. In rock it is a field from outside, and nothing there gives one like push at each
+read toward the side a thing is on, or keeps the pushes added up. If each came and went the steps would not grow. The
+grain of dust keeps every arrival, but as a step it has taken and not as a push (R1846). The plain part that goes
+beside the square in Rayleigh's law was left out of the sums, and it would make the first step larger. So what is left
+is not the step but what pushes home toward the thing and holds what it has pushed, and the next passage takes that
+up. A body on ice also goes by steps that grow, 1, 2, 3, but a turn does not shorten them, and it swings past. This
+rests on seven searches of summaries, which is thin. The streams were made for it and are no evidence about the world,
+and there is no new number (R1698; `runs/growing-step/check.py`; `plans/growing-step.md`).
+
+**Home as a wall** (R1861). What gives home a like push toward the thing at each read, and keeps it? One thing can do
+both. Let home be a wall, with something coming from the thing at each read and staying on the side it fell. Then the
+wall itself tells the side: what comes from the left stays left. And it keeps the pushes, since what each side has
+gained is still there at the next read, one side less the other. They are alike where what arrives is alike. So
+nothing more has to be put in for either (argued). Which way home goes is not free. What arrives has to *pull*, or the
+thing has to *take* from its own side. What only presses, as gas let into a room does, drives home away from the
+thing.
+
+*It need not be a perfect wall.* Let home be held by a great many small contacts, as in the passage before. With one
+part in 100 of what is kept lost at each read, home is off by 2.2, 1.7, 2.0 and 2.9 σ where σ is 1, 4, 16 and 64 of
+its first steps, against 2.4, 1.8, 2.1 and 2.9 with all of it kept (computed, on streams made for it). What is lost is
+reach. With a share λ lost the pushes never add to more than 1/λ, so home can go no farther than 1/λ² first steps from
+where it began, 10,000 at one part in 100. A wall that presses back as it goes loses the growing step instead: by a
+hundredth of a push for each first step gone it does as well, and by a whole push it is 11 σ off at 16.
+
+*The crest of an ice sheet comes nearest.* Snow falls to one side of it or the other and stays, till the flow has
+carried its mark away, and for the place of the crest that takes about 200 to 350 years at Siple Dome in Antarctica
+(Nereson and others 1998, the abstract read). The crest there has gone toward the snowier side, and a slow growth in
+the lean of the snowfall would do that, though a change at the ice's edges is thought the likelier. Three things are
+missing. When the crest has moved the next storm still comes from where it came, so nothing tells it that it has
+passed a thing. Its step does not grow. And storms are not alike. So a growing step (rock), a push told by the side
+and kept (ice, nearly) and an answer that turns once home has passed (the grain of dust) have each been met alone.
+Nothing was found with any two of them whole. That rests on eight searches, which is thin, and there is no new number
+(R1698; `runs/what-pushes/check.py`; `plans/what-pushes.md`).
 
 What keeps a place in general stays open (R1713). The passages that name no script of their own were checked in
 fractions, in symbols and by simulation (`runs/next-read/check.py`, `runs/stretch/check.py`,

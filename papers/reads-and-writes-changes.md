@@ -1424,3 +1424,11 @@ places are "no wider than the step home has just taken", where they were a fixed
 holds for moves of any size and with K a whole number, so "for moves small beside the whole and before K is made a
 whole number" is taken out. The half is the example the numbers are by. §5, the table and the state page follow. The
 clause asks less, and is still put in. No new number (R1698).*
+
+*25 December 2026: §5's passages on the write read cold a second time and put right (Tom: "Read section 5 cold";
+`plans/section-5-cold.md`). They now go in two groups, the rule worked out and then what in the world could do a part of
+it, so "Ripples under a wave", "Marks of its own making", "A step that grows" and "Home as a wall" follow "A layer that
+breaks", and the opening of §5 says which passage asks what. The loss by the last step is 0.086 to 0.122 of M, 0.145
+having been a script's rounding. Why the loss is not quite f²M/12 is put right, with what it is for a width that does
+not change. The grain of dust keeps its steps and not a push. The wall's figures are run again with closer contacts. No
+ruling's main claim, premise or limit moved; no new number (R1698).*

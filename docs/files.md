@@ -229,7 +229,9 @@ part. None does the whole. Ruled the same day (R1855; Tom: "Record and add it").
 *`plans/section-5-cold.md`, `runs/section-5-cold/check.py` (25 Dec 2026, Tom: "yes, read section 5 cold"): §5's
 passages on the write read by a Claude new to them. The algebra holds; m is used for the most a thing can move and for
 the spread of its moves, and thirteen smaller points, two of them about the world (the grain, the layer), with a
-repair for each (all made the same day; Tom: "yes, fix them all").*
+repair for each (all made the same day; Tom: "yes, fix them all"). Read cold a second time the same day (Tom: "Read
+section 5 cold"): the passages now go the rule first and the world after, 0.145 is 0.122, and the reason the loss is not
+quite f²M/12 is put right (`runs/section-5-cold/second.py`).*
 
 *`plans/two-atoms.md`, `runs/two-atoms/check.py` (25 Dec 2026, Tom: "yes, look up the two atoms"): whether two atoms on a
 crystal hop toward each other, for R1852's second way. By Knorr and others 2002, copper atoms on copper hop by whole
