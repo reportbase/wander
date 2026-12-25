@@ -10643,6 +10643,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1849** (25 Dec 2026; Tom, of the wording offered: "yes, record the ruling and add it to section 5"). **Something
+  in the world keeps one place of the K sharply, act after act: a piece with two ends alike that parts where it is
+  farthest from both. A stiff layer of rock, drawn out by softer rock, is one. It breaks at its middle, and each piece
+  at its own middle after. Any grain of it is then in one piece for certain, the break keeps that, and the next home
+  is that piece's middle, so the steps halve with nothing else kept. It runs out at a length too short to break. It is
+  the cycle's keeping on the layer's own law, and not the read's. For a thing that moves none is found.** Answers for
+  a thing that holds still what R1833, R1835 and R1846 left open; beside R1848, by which sharpness is wanted only
+  there. The place of new cracks is the plain account's (Price, Kelly and Tyson); reading it as a cycle was not
+  searched for. `plans/halving-world.md`, `runs/halving-world/check.py`. No new number (R1698).
 - **R1848** (25 Dec 2026; Tom, of the wording offered: "yes", to recording it and putting it on the first page).
   **The paper needs no sharp read. An answer may lean, the place a thing stands in being kept more often and not
   always. The K places, the even weight, the nexus and all that follows for the read say nothing of how sharply a
@@ -14778,6 +14787,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1848 recorded** (25 Dec 2026; Tom: "yes", to recording it and putting it on the first page): *Reads and Writes*
   the first page ("An answer may lean", a row in the table, the write's first clause), §4 on J, §5 "An answer that
   leans", new, and the open question on the next read; C5.39 new, C0.4; the state page.
+- **R1849 recorded** (25 Dec 2026; Tom: "yes, record the ruling and add it to section 5"): *Reads and Writes* §5, "A layer
+  that breaks", new; the table's row on the last place alone; the open question; C5.40 new, C5.26; the state page; both
+  rules files.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
