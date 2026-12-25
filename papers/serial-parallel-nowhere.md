@@ -8870,6 +8870,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   relation space from outside. Part 1's R1676 paragraph and row reworded as "The corner is the thumb", R1674's paragraph
   and row, the physics paper's two paragraphs, essay 42 §7, the essays' summaries and CLAUDE.md's two lines brought to
   it.
+  Extended 25 Dec 2026 (Tom, of the sentence offered in the chain's eighth update, "Add and record"): a cycle that reads
+  in halvings, its first slot the whole with its edge at the join, meets the nexus, the K = 2 read's edge, as an edge of
+  its kept slot again and again: a share crossing the nexus is missed in 0.016 to 0.026 of crossings against 0.006 or
+  less at another place, and a cycle whose first slot's edge is elsewhere marks that place instead, at the same depth
+  (NTS runs 3 and 4, `plans/nts-plan.md`). In *Reads and Writes* §3 "The thumb ends at the nexus" a sentence added,
+  C3.16; CLAUDE.md's R1677 line and the full rule extended. That the cycle finds the two amounts' balance is not said.
+  No new number (R1698).
 - **R1678** (18 Dec 2026; Tom: "think of n as continuously flowing water, k as the resivour"; then "what is the device
   to keep water throttled"; then "yes, record the ruling and update the papers and essays") **The river and the
   reservoir.** N is continuously flowing water, the play's paint (R1620); K is the reservoir, the thumb's one bucket
@@ -13730,6 +13737,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **R1677 extended: a cycle of halvings meets the nexus as an edge** (25 Dec 2026; Tom, of the sentence offered in the
+  chain's eighth update, "Add and record"): §3 "The thumb ends at the nexus" adds that a cycle reading in halvings from
+  the join meets the nexus, the K = 2 read's edge, as an edge of its kept slot, and a cycle started elsewhere marks that
+  place instead; C3.16; recorded under R1677, no new number.
 - **The chain brought up to date an eighth time** (25 Dec 2026; Tom: "yes", to updating the chain;
   `plans/written-levels.md`): after NTS runs 3 and 4; steps 1 and 6 moved (the K = 2 read's edge, the nexus, met by a
   cycle reading in halvings from the join; the depth on the law across the nexus); what a cycle has of the nexus is the

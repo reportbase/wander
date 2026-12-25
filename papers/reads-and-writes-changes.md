@@ -1101,6 +1101,13 @@ without saying so. §2 "One number", new, says what goes without it, that the K 
 and how far K of 2 or more goes toward it. A row of the first page's table, C2.28, a reference; C0.4 and C0.5 changed.
 No result changed and no new number (R1698).*
 
+*25 December 2026: R1677 extended (Tom, of the sentence offered in the chain's eighth update, "Add and record"). §3 "The
+thumb ends at the nexus" adds that a cycle reading in halvings, its first slot the whole with its edge at the join,
+meets the nexus as an edge of its kept slot again and again, a share crossing it missed far more often than one crossing
+another place, and that a cycle whose first slot's edge is elsewhere marks that place instead, at the same depth (NTS
+runs 3 and 4). C3.16 added. The state page is unchanged: no premise, limit or item for Tom moved. No new number
+(R1698).*
+
 *25 December 2026: R1838 (Tom, of the wording offered: "yes, record the ruling and change the first page"). That the
 side of home counts, with a third, comes off the first of the first page's four things. It was already in what
 follows, from the K places (R1827). No claim, result or number changed (R1698).*

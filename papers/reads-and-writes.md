@@ -1086,9 +1086,12 @@ quantization.
 thumb. Laid from home it ends at the nexus, a = b, s = 1, which is the stage's median (R1580, R1822): half the weight
 falls where b stands below a and half where it stands above, whatever N. So the thumb is a gap and the nexus a place,
 the one at the other's end. The nexus has no unit, needs no B = A, and is unmoved by the exchange; and "nearer than a
-thumb, or farther" is one bit, the K = 2 read, whose single edge is the nexus (R1644, R1677). Two equal amounts are the
-same nexus once sizes are given, a step toward the dual vantage. Where a passage speaks of where the thumb is, or of
-what lies on each side of it, the place meant is the thumb's end.
+thumb, or farther" is one bit, the K = 2 read, whose single edge is the nexus (R1644, R1677). A cycle that reads in
+halvings, its first slot the whole with its edge at the join, meets that edge again and again: a share crossing the
+nexus is missed far more often than one crossing another place, 0.016 to 0.026 of crossings against 0.006 or less, and a
+cycle whose first slot's edge is elsewhere marks that place instead, at the same depth (`runs/nts/nts3.py`, `nts4.py`).
+Two equal amounts are the same nexus once sizes are given, a step toward the dual vantage. Where a passage speaks of
+where the thumb is, or of what lies on each side of it, the place meant is the thumb's end.
 
 **One read leaves log₂ K bits.** A read is one act and has all of K (§10; R1780), so what it leaves is which of its K
 places was kept, log₂ K bits (R1821). At K = 2 that is one bit, which side of the nexus. The same slot can be had by
