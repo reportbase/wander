@@ -78,7 +78,7 @@ Named wherever a chain is stated; never "from nothing" (R1716).
 | Something in the world stands at a place on the read, and at each read the place of the K it is in is kept, for certain or only more often than another. Home goes a step toward it for the next read, each step half way between the last and the most the thing can move, which is put in: the steps halve for a thing that holds still and settle at its own move for one that moves. Home and its last step are all that is kept. Or by the handover, the last place laid over the whole, for a place that is held a stretch; for a turn gone through again the start, goes alike and the waits are put in instead. A home drawn to the thing can do both, by laws of motion put in, only as deep as one read and with no place of the K kept at each act; a fall from a ridge keeps one of the K once, set there finely. A grain of dust in space keeps one of two at each arrival and goes a step always the same, its answer by shares. A sharp answer is a limit, wanted only of a thing that holds still and by the handover. A layer of rock that breaks at the middle of each piece keeps one of two sharply, act after act, for a thing that holds still, until the pieces are too short to break; none is found for a thing that moves | R1713, R1746, R1831, R1832, R1833, R1835, R1836, R1845, R1846, R1847, R1848, R1849 | §4, §5 |
 | A record keeps its order; the laws are the same at all times and places | R1786, R1788 | §6, Part II §11 |
 | For the dual vantage, that the 1 is a length (B = A) | R1766 | §6 |
-| For J in an aggregate, that parts are composed as lumped values with independent errors | R1804 | §4 |
+| For the quantization loss in an aggregate, that parts are composed as lumped values with independent errors | R1804 | §4 |
 
 Used in saying these, and not derived: a step taken *again*, as often as you like. With it the arithmetic of whole
 numbers needs no premise of its own, the mark being home and same or different the read's (R1834, §5).
@@ -108,19 +108,20 @@ Each was looked for and is kept as a limit, not closed.
 - What sets which place lies across is in neither the relation space nor the record (R1783).
 - The primes: 3 on the line, the half points at eight, which K a read uses, a read telling a three-member turn apart,
   the laws that do not commute (R1800).
-- K's routes check consistency and give no number (R1802); a K named before its data predicts only by two routes physics
-  does not already tie (R1805); any K works and nothing in a relation is a size (R1803).
-- Where two numbers tell how two things stand, as with quantum mechanics' amplitudes, the whole of it is not a relation
-  space of this kind (R1837). All of a spin's states together are such a whole; with the phase held a and b stand there
-  on many rings, one number each (R1839).
-- No read notices its own J; J is noticed only against a finer read (R1804).
+- K's routes check consistency and give no number (R1802); a K named before its data predicts only by two routes
+  physics does not already tie (R1805); any K works and nothing in a relation is a size (R1803).
+- Where two numbers tell how two things stand, as with quantum mechanics' amplitudes, the whole of it is not a
+  relation space of this kind (R1837). All of a spin's states together are such a whole; with the phase held a and b
+  stand there on many rings, one number each (R1839).
+- No read notices its own quantization loss; it is noticed only against a finer read (R1804).
 - A facing is bookkeeping (R1817). No read holds how many facings there are or how they are packaged: kept reads tell
-  the count, at least n of them, only as finely as J allows, K growing as √n to tell it (R1808), and none tell the
-  packaging, which is in the key kept with them (R1807, R1823).
+  the count, at least n of them, only as finely as the loss allows, K growing as √n to tell it (R1808), and none tell
+  the packaging, which is in the key kept with them (R1807, R1823).
 - If a thing is written in levels, a cycle finds the K its writes need from its own count, K flowing up as a bound and
-  the criterion down, only the whole's put in, and taken as the whole's own J no number is chosen, the parts' K then
-  growing as the cube of the whole's; one count cannot set both the whole's K and its middles' criterion, and each level
-  taking the J of the level above determines the nest; whether things are written in levels is held (R1809).
+  the criterion down, only the whole's put in, and taken as the whole's own quantization loss no number is chosen, the
+  parts' K then growing as the cube of the whole's; one count cannot set both the whole's K and its middles'
+  criterion, and each level taking the loss of the level above determines the nest; whether things are written in
+  levels is held (R1809).
 
 ## Left for Tom
 

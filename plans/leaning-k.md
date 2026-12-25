@@ -1,5 +1,7 @@
 # Answers that lean, at K above 2
 
+*J here is the quantization loss (R1851).*
+
 *25 December 2026. Tom: "yes, work out leaning answers for K above 2". Not ruled. Script: `runs/leaning-k/check.py`.*
 
 ## The question
@@ -110,5 +112,5 @@ of one-bit estimation. Both from memory and not looked up. The rule itself was n
 > wanders with no way preferred, the mean square of home's step is the mean square of the thing's own move, at every
 > K, sharp or leaning. At K = 2, with home alone kept, there is only one size of step, so it is the thing's own move.
 > A larger K lets the step be longer where the kept place is farther out. For an answer that leans widely that brings
-> little, unless the lean has hard ends. J is K's part of what a read misses, and the lean's part is its own: what is
-> kept is the two shares multiplied. J does not set home's step.
+> little, unless the lean has hard ends. The quantization loss is K's part of what a read misses, and the lean's part
+> is its own: what is kept is the two shares multiplied. It does not set home's step.

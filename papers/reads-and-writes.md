@@ -96,13 +96,14 @@ it is exact or classical.
   only which way round. The steps are turns, and the K places are the K equal parts of a quarter turn. With all a and
   all b taken as one place, the join, the first comes again after the last, so the K places are a ring. Told apart,
   they are the 2K right round (§2, §3, §5; R1704, R1736).
-- *The density.* Since places alike weigh alike, there is one density and no other, whichever K is used: 1/(1 + s²), the
-  Cauchy. It gives every K its equal places. Half of it lies each side of the nexus, and it has no mean (§2).
-- *The bit.* At K = 2 the one edge is the nexus. One read leaves which of its K places was kept, log₂ K bits, and at K =
-  2 that is one bit (§3; R1821). Which of two places, each across from the other, is one bit more. This page
-  leaves that bit out of every count, and §5 says "right round" where it is in.
-- *The distortion.* Move the nexus a little, and the whole tells it. A read of K places misses the share J of what the
-  whole tells of that, 0.189 at K = 2 and falling as 1/K² (§3, "What K slots hold of the whole"; §4; R1804).
+- *The density.* Since places alike weigh alike, there is one density and no other, whichever K is used: 1/(1 + s²),
+  the Cauchy. It gives every K its equal places. Half of it lies each side of the nexus, and it has no mean (§2).
+- *The bit.* At K = 2 the one edge is the nexus. One read leaves which of its K places was kept, log₂ K bits, and at K
+  = 2 that is one bit (§3; R1821). Which of two places, each across from the other, is one bit more. This page leaves
+  that bit out of every count, and §5 says "right round" where it is in.
+- *The quantization loss.* Move the nexus a little, and the whole tells it. A read of K places misses a share of what
+  the whole tells of that, 1 − sinc²(π/2K): 0.189 at K = 2 and falling as 1/K² (§3, "What K slots hold of the whole";
+  §4; R1804).
 - *The rest is paint.* Whatever shows up in the K places says nothing of any line above (§2; R1695, R1705).
 
 **Put in for the write.** One thing, in three clauses, and it stands beside the read and does not follow from it (R1847;
@@ -152,7 +153,7 @@ is worked out, and what is open. The open cells are where to push.
 | **One name preferred** | A thumb of t: the nexus's edge moves to s = t, and swapping the names no longer keeps the law. The exact points are four, six or two, by t² (R1787). | §2, "Its thumb is 1"; §6a; exact | Nothing by itself: what moves a thumb is amounts, the paint's (§5a). |
 | **K places on some reads between members and not on others**, so that c can stand apart from a and b | How c stands to the other two follows any law at all. With the read about c still having its K places, for every K, the pair a, b keeps its Cauchy, the same at every share of c. With no read having them and only the names alike, the pair keeps its nexus as median and nothing else. | §2, "If some place were preferred"; exact | None seen: no read of the pair could tell that c stands apart. |
 | **K places that do not end at what lies across**, so that a home has more than one place across on a read, or, for a pair alone, a ring closed by more than a renaming | 1/(1 + αs + s²), α above −2. Each has K like places and its median at the nexus. α = 2 is two buckets, flat on the chord; above 2 is a boost. | §2, "One premise in place of two"; §3, "A renaming in place of the peak"; exact | With three members alike, α is their reach ℓ apart: 2 cos ℓ on a stage bent like a ball, 2 on a flat one, 2 cosh ℓ on one bent like a saddle (§2, "One premise in place of two"). α is also twice how far a and b are the same stuff (§3, "What α is"). With K places that hold them on some reads and not on others there is one more kind, a band with a half twist: three members alike are on it for α between −2 and −1, its closed reads keep the Cauchy, and its open ones have no K places that hold them (§2, "The read on the twisted band"). A kept place's own two ends, read as a pair, are such: α is √2 at K = 2 and nears 2 as K grows (§5, "What the next read is"). Open: what else between 0 and 2 would be. Between −2 and 2 it is the positive side of the ratio of two normals of one size and mean 0, correlated by ρ, with α = −2ρ, so a paint can have it (classical: it is ρ + √(1 − ρ²) times the ratio of two independent ones, which is Cauchy). |
-| **What lies across chosen read by read**, and not taken along by the steps | The ordinary relation space still, with crossing naming its ratios, and K places on each read. But the steps of two reads can together stretch a third, which draws its places toward one, and then there is no weight they keep: no density, no median, no J. | §2, "What carrying the places along is for" (R1842, R1850); argued, the stretch exact | None seen. |
+| **What lies across chosen read by read**, and not taken along by the steps | The ordinary relation space still, with crossing naming its ratios, and K places on each read. But the steps of two reads can together stretch a third, which draws its places toward one, and then there is no weight they keep: no density, no median, no quantization loss. | §2, "What carrying the places along is for" (R1842, R1850); argued, the stretch exact | None seen. |
 | **Places alike not weighed alike** | The ordinary relation space, its turns, its nexus and its K places, all of which stand without a weight. No density, and nothing to say how much a read misses. | §2, "What carrying the places along is for" (R1850); by definition | What else could give a read a weight. For a pair alone the ways are in §2, "What it rests on". |
 | **Moves that keep the weight alone**, and need not take reads to reads | Each read between members still has its K places, the K steps still change only the names, and the even weight can still be kept everywhere. Nearness goes: near places fly apart. | §2, "What a move has to keep"; computed at K = 2 | Whether steps that do take reads to reads, on the reads between members alone, could do so on some other plane of reads, if nothing were said of what lies across. With it said, or with a step on every read, none can (§2, "Crossing names the ratios", "What carrying the places along is for"). |
 | **Two numbers to say how a and b stand**, and not one | A read like the surface of a ball: its places are no ring, and home does not cut it in two, so there is no side to count. One step can still come to what lies across, but there are no K places for K of 2 or more, since some place is always home after two goes. | §2, "One number" (R1837); exact, classical | Nothing here. All the states of a spin take two numbers; with the phase held they are rings of one, and a and b stand on many (§13; R1839). |
@@ -161,11 +162,11 @@ is worked out, and what is open. The open cells are where to push.
 | **No side counted**, with three members | The triangle of a, b and c with none negative. It has no K places alike, and two reads need not cross in it. Each pair can still be read by itself, by mixture and the change of names, and keeps its Cauchy; that no place is preferred, nearness and mixture no longer come out. | §2, "Which side each stands on"; exact | None seen. |
 | **Places not all alike** | Any density the exchange keeps. The nexus is still its median. | §2 (R1686); exact | What sets one, if a thing has it. |
 | **One K only**, no other and no cycle, of a pair alone | The K edges, and nothing between them. A density can agree with the Cauchy at K = 2, 4 and 8 and part from it at 3, 5 and 16. | `runs/one-page/drop.py`; exact | None seen: that a third is possible closes it (§2, "One premise in place of two"), and so does the cycle repeating by the handover (§5). |
-| **No last place**, K without end | The relation space itself: no slot, no bit, J = 0. | §3, §4 (R1804, R1707); by definition | None seen. |
+| **No last place**, K without end | The relation space itself: no slot, no bit, no quantization loss. | §3, §4 (R1804, R1707); by definition | None seen. |
 | **Nothing keeps a place** | Reads, with no record, no order and no cycle. | §4, §5; by definition | What does the keeping in general (R1713). |
 | **A place kept, and the next read not taken from it** | A row of reads that stand alone. With their homes set beforehand, n of them tell a thing that holds still on a pair's ring to log₂ nK bits at most, where what is kept, setting each next read, gives a bit a read or more, without end. | §5, "What the next read is" (R1831); exact | What in the world makes a next read start from what was kept. |
 | **The last place alone kept, and nothing stretched** | Homes that go half a slot to and fro, 2K places at most. A thing that holds still on a pair's ring is told to log₂ 2K bits by the second read and no better after. One that moves a sixth of a slot or more a read is told to a width at most twice what the whole record gives. | §5, "What the next read is", "How much of the record is enough" (R1836, R1845); exact | With home's last step kept too, one rule tells either kind as the whole record does (§5, "One rule for the step"; R1847). What in the world takes each step half way to the thing's own move, or stretches a place. A grain of dust makes a step that is always the same (§5, "A grain of dust"; R1846), and a layer that breaks at its middle one that halves (§5, "A layer that breaks"; R1849). |
-| **No sharp answer**, the place a thing is in kept only more often than another | All that is said of the read. For a thing that moves, the same best step, its own move. Of a thing that holds still, no bit at every read: what is left falls as the root of the number of reads, by steps that shrink as one over the act. The stretch soon runs out. J is the least a read misses, and no longer what it misses. | §5, "An answer that leans" (R1848); the best step exact, the rest computed or classical | How one answer comes to be left when it leans (§15). |
+| **No sharp answer**, the place a thing is in kept only more often than another | All that is said of the read. For a thing that moves, the same best step, its own move. Of a thing that holds still, no bit at every read: what is left falls as the root of the number of reads, by steps that shrink as one over the act. The stretch soon runs out. The quantization loss is the least a read misses, and no longer all it misses. | §5, "An answer that leans" (R1848); the best step exact, the rest computed or classical | How one answer comes to be left when it leans (§15). |
 | **A place kept in part** | A share of a write, held between the two that met. | §4 (R1750); quantum mechanics put in | How one answer comes to be left. |
 | **The 1 not a length** | How a and b stand, and no amount, total, circle or π. | §6 (R1766); by definition | None seen. |
 | **The 1 a wrong length** | Every amount off by the one factor B*/A. | §6, §9 (R1613); exact | None seen. |
@@ -404,26 +405,26 @@ is home comes with the orientation, which is §5's (R1744, R1770, R1771), and ne
 none. Many reads, from different homes, may tell the number when they are kept together. Those are **kept reads**, and
 the number is theirs to say and not a read's (R1823).
 
-So a facing is bookkeeping: how many there are, how they are packaged and what they total belong to kept reads, never to
-a read (R1817, R1807). Nor is it one write's, since a write keeps one slot and says nothing of a count. The total
-follows from the count, and where π is in it, it is declared (R1639). Any assembly of facings, however many and however
-packaged, is one relation to a read: from a member or a package as home, toward any place across, its K slots are even
-and its J is the same at every K, for two facings or twenty (`runs/facings-write/check.py`). The parts and their count
-are not hard to see in a read; they are not in it. Kept reads tell the count: m of them have min(m + 1, n) free
-directions, so n facings are told by the first read that those already kept fix, after at least n reads, and only as
-finely as the reads' J allows, the gap that marks n closing as K falls and as n grows, so that K must grow as √n to tell
-it (§4, "J and the count of facings"; R1808). How they are packaged no kept reads tell, since packaging changes only
-which directions are named, and that is in the key kept with them (§11, "What no record tells"). In a classical word,
-one read is Student's t with one degree of freedom, the Cauchy, whatever the number of facings, and home against every
-place across, totalled and taken √(n − 1) times, is the t with n − 1: the count is the total's degrees of freedom and no
-read's. A paint carries a trace of it only where its parts are not Gaussian, and the trace fades as parts are added; a
-Gaussian paint with its members unequal moves only the thumb. The arithmetic is classical (a ratio of two components
-under spherical symmetry is the Cauchy in any dimension, and one component against all the rest the t with n − 1;
-Cacoullos 2014), and so is the wall, met from outside as an indeterminacy of methods that try to get the parts back from
-a mix: factor analysis's rotation, ICA's Gaussian sources (Comon 1994), and the theorem that disentangling needs
-assumptions put in (Locatello et al. 2019). Placing the wall in the read itself, with the count sorted to kept reads and
-the parts to the paint, was not found on a thin search of its own (`plans/facings-search.md`): new as a framing on that
-search (R1806). It gives no number (R1698).
+So a facing is bookkeeping: how many there are, how they are packaged and what they total belong to kept reads, never
+to a read (R1817, R1807). Nor is it one write's, since a write keeps one slot and says nothing of a count. The total
+follows from the count, and where π is in it, it is declared (R1639). Any assembly of facings, however many and
+however packaged, is one relation to a read: from a member or a package as home, toward any place across, its K slots
+are even and its quantization loss is the same at every K, for two facings or twenty (`runs/facings-write/check.py`).
+The parts and their count are not hard to see in a read; they are not in it. Kept reads tell the count: m of them have
+min(m + 1, n) free directions, so n facings are told by the first read that those already kept fix, after at least n
+reads, and only as finely as the reads' loss allows, the gap that marks n closing as K falls and as n grows, so that K
+must grow as √n to tell it (§4, "The loss and the count of facings"; R1808). How they are packaged no kept reads tell,
+since packaging changes only which directions are named, and that is in the key kept with them (§11, "What no record
+tells"). In a classical word, one read is Student's t with one degree of freedom, the Cauchy, whatever the number of
+facings, and home against every place across, totalled and taken √(n − 1) times, is the t with n − 1: the count is the
+total's degrees of freedom and no read's. A paint carries a trace of it only where its parts are not Gaussian, and the
+trace fades as parts are added; a Gaussian paint with its members unequal moves only the thumb. The arithmetic is
+classical (a ratio of two components under spherical symmetry is the Cauchy in any dimension, and one component
+against all the rest the t with n − 1; Cacoullos 2014), and so is the wall, met from outside as an indeterminacy of
+methods that try to get the parts back from a mix: factor analysis's rotation, ICA's Gaussian sources (Comon 1994),
+and the theorem that disentangling needs assumptions put in (Locatello et al. 2019). Placing the wall in the read
+itself, with the count sorted to kept reads and the parts to the paint, was not found on a thin search of its own
+(`plans/facings-search.md`): new as a framing on that search (R1806). It gives no number (R1698).
 
 **Its thumb is 1.** One of a counts as one of b, because nothing in the relation could say otherwise (R1761, R1817). a
 and b have no size, so there is no unit in which one of a could count as two of b. And neither is preferred (§5, "The
@@ -1295,16 +1296,16 @@ in every chart. The median's 8/π² (§2) is its K = 2 case, and so are the pric
 loops; XTL's and CRS's are the same computation on other paints, an exponential tail's (ln 2)² and a power law's, which
 depends on its window (`plans/information-theory.md` Part D).
 
-**A fine read misses least at the Cauchy.** Lay K places of equal weight on any law, and let J be the share missed of
-what the whole holds about where the nexus sits, as above. As K grows, K²J tends to (1/12)∫h″²/∫h′², where h(x) is the
-density per unit of ln s at the place with a share x of the weight below it, 0 at both ends. In sines, h = Σ cₙ sin nπx,
-that is (π²/12)Σn⁴cₙ²/Σn²cₙ². So it is never below π²/12, and is π²/12 only for h = c sin πx, which is s =
-t·tan(πx/2)^k: the Cauchy, up to a thumb t, 1 where neither is preferred, and the power k that §2 also leaves over. Two
-buckets have 1 in place of 0.822. This asks nothing of mixture or of a ring. It holds for a fine read and not for few
-places, where a law with its corners at the edges can lose nothing. It is a property of the stage, not a reason for it,
-since nothing in relation space tests how much is missed or brings the least about (R1810, R1818). The inequality is
-classical; that it singles out this law was not found in three searches, so it is new as a small result on that thin
-search (R1806; `plans/between-laws.md`). It gives no number (R1698).
+**A fine read misses least at the Cauchy.** Lay K places of equal weight on any law, and take the share missed of what
+the whole holds about where the nexus sits, as above. As K grows, K² times that share tends to (1/12)∫h″²/∫h′², where
+h(x) is the density per unit of ln s at the place with a share x of the weight below it, 0 at both ends. In sines, h =
+Σ cₙ sin nπx, that is (π²/12)Σn⁴cₙ²/Σn²cₙ². So it is never below π²/12, and is π²/12 only for h = c sin πx, which is s
+= t·tan(πx/2)^k: the Cauchy, up to a thumb t, 1 where neither is preferred, and the power k that §2 also leaves over.
+Two buckets have 1 in place of 0.822. This asks nothing of mixture or of a ring. It holds for a fine read and not for
+few places, where a law with its corners at the edges can lose nothing. It is a property of the stage, not a reason
+for it, since nothing in relation space tests how much is missed or brings the least about (R1810, R1818). The
+inequality is classical; that it singles out this law was not found in three searches, so it is new as a small result
+on that thin search (R1806; `plans/between-laws.md`). It gives no number (R1698).
 
 **Calibrated against the map.** The Cauchy is a density map, and what it gives a read is something to calibrate a
 capacity against (R1700): K slots, each 1/K of the weight, their edges laid from the map and K alone, by the handover's
@@ -1379,8 +1380,8 @@ whole, as many as one read of 2K slots, so a look drawn at K is half of a read o
 ## 4. Things are writes
 
 The section goes in six parts: what a write is, and what making one does; how reads are put together into a write; the
-record writes build; K, which read and write share; J, what a read of K slots misses, and what it comes to in an
-aggregate; and where a thing's K comes from. It ends on how things aggregate, which is not known.
+record writes build; K, which read and write share; the quantization loss, what a read of K slots misses, and what it
+comes to in an aggregate; and where a thing's K comes from. It ends on how things aggregate, which is not known.
 
 **A thing is a write.** A relation space is continuous and read; a thing is discrete and written: the slot kept, the
 bit left, and the record those build. The smallest thing is the smallest write, one bit (R1679). No thing reads, and
@@ -1557,88 +1558,94 @@ has one, is an amount physics inserts, as the parts that set K are (above, R1801
 names no K and no smallest size: what it says, it says at every K and every scale, and where it has content of its own
 it is there.
 
-**J, the read's distortion** (R1804). What a read of K even slots misses of the whole is J = 1 − sinc²(π/2K) (§3,
+**The quantization loss** (R1804, R1851). What a read of K even slots misses of the whole is 1 − sinc²(π/2K) (§3,
 "What K slots hold of the whole"): greatest at K = 2, 1 − 8/π² = 0.189, falling as π²/(12K²), each bit taking three
-quarters of what is left, and 0 only in the limit. That is a sharp read's. No read of the same K places, all leaning
+quarters of what is left, and 0 only in the limit. *Quantization loss* is the standard name for this, the information
+lost by telling something in slots and not exactly; here it is given as a share. Some fields give it in decibels, or
+give what is kept, the quantization efficiency. This is a sharp read's. No read of the same K places, all leaning
 alike, misses less, and one that leans misses more: a half by one photon's law at K = 2 (R1848). Its leading term is
 the variance of a relation lumped into its slot: on the stage the turn is even, so the lumping is an error even over
 one slot of the turn, and its variance is (π/K)²/12 (Bennett 1948; Widrow 1956; that the loss falls exponentially in
 bits, Farias and Brossier 2013). Before the limit the discrete and the continuous are nonetheless exactly the same, at
 the slot edges: each edge is exactly the quantile j/K of the map at every K, the nexus first, at K = 2, and only
-between the edges does J lie. And no read notices its own J: it stays below one of the read's slots at every K, 38% of
-a slot at K = 2 and 4% at K = 21, falling as 0.82/K (a share of information set against a share of weight, so a
-reading). J is noticed only against a finer read, one whose slots fall inside the coarser read's; how much finer
-counts as noticing is a criterion, the comparer's, never the read's or the relation space's. J is the same for every
-assembly of facings, each being one relation to a read (§2, "One relation"; R1807), and what an assembly costs is paid
-in kept reads, which tell the count of facings only as finely as J allows. From here to the end of the section there
-is no new number (R1698).
+between the edges does the loss lie. And no read notices its own loss: it stays below one of the read's slots at every
+K, 38% of a slot at K = 2 and 4% at K = 21, falling as 0.82/K (a share of information set against a share of weight,
+so a reading). The loss is noticed only against a finer read, one whose slots fall inside the coarser read's; how much
+finer counts as noticing is a criterion, the comparer's, never the read's or the relation space's. The loss is the
+same for every assembly of facings, each being one relation to a read (§2, "One relation"; R1807), and what an
+assembly costs is paid in kept reads, which tell the count of facings only as finely as the loss allows. From here to
+the end of the section there is no new number (R1698).
 
-*Two distortions.* A toolbar over an array of N does what the read does, very differently (`two-toolbars.html`). There K
-is the bar's width over a button's, each item stands at its own turn, exact, and what lies past the bar's ends is not
-shown: the array cuts, and its J is 0. Its distortion is the count's: the spacing bends toward the ends by about
-(πK/2N)², 3.4 times at N = 22 with K about 21, past seeing by N = 1,000, so the bar is smooth because N is large beside
-K. A bar of K even slots over a relation space never asks N: it holds every item, the end slots out to the horizon, and
-lumps, so its J is above 0 at every K and only K brings it down. A thing of few parts is distorted by its parts, never
-by the relation space, which has no N. So there are two distortions, J, the read's, by K, and the count's, by N, and
-only J is a relation space's. The array lays an index to a pixel by one tangent and back by one arctangent; the relation
-space finds a pixel's slot by division and needs one tangent a layout, and no arctangent.
+*Two distortions.* A toolbar over an array of N does what the read does, very differently (`two-toolbars.html`). There
+K is the bar's width over a button's, each item stands at its own turn, exact, and what lies past the bar's ends is
+not shown: the array cuts, and its quantization loss is 0. Its distortion is the count's: the spacing bends toward the
+ends by about (πK/2N)², 3.4 times at N = 22 with K about 21, past seeing by N = 1,000, so the bar is smooth because N
+is large beside K. A bar of K even slots over a relation space never asks N: it holds every item, the end slots out to
+the horizon, and lumps, so its loss is above 0 at every K and only K brings it down. A thing of few parts is distorted
+by its parts, never by the relation space, which has no N. So there are two distortions, the read's, by K, which is
+the quantization loss, and the count's, by N, and only the first is a relation space's. The array lays an index to a
+pixel by one tangent and back by one arctangent; the relation space finds a pixel's slot by division and needs one
+tangent a layout, and no arctangent.
 
-*J in an aggregate.* Composed, lumped parts carry their errors with them, and the errors add: m lumped parts composed
-carry m·J (to 1% at K = 16 and 64, m to 64; `runs/which-k/aggregate.py`). So an aggregate read at the parts' own K
-falls in another slot half the time from two parts on, whatever K, and holds its slot only if its parts are read about
-√m finer than it is (wrong a steady 0.22 of the time with the parts at 8√m against 8, m = 1 … 256, and 0.87, nothing
-told, with the parts held at 8). With K growing as √n the aggregate's whole distortion n·J stays level at every size,
-at π/(6e) = 0.193 by entropy or 1/12 with neighbours a standard deviation apart (the level the criterion's, R1802, the
-√n not); K growing as n^0.4 or log n lets it pile up without bound (13 and 2,154 at n = 10⁶). So aggregates that hold
-are those whose K grows at least as √n, the √n of counting by parts (R1659), and nothing has to decide it: one whose K
-grows more slowly does not hold. This is Schrödinger's √n law (1944), the laws of n cooperating parts true only to
-about 1/√n, said of a read. It assumes the parts are composed as lumped values with their errors independent, which is
-physics' question; reads taken one inside another lose nothing (R1795). That 0.193 lies near J(2) = 0.189 is not taken
-as anything. The pieces are classical (Schrödinger 1944; Bennett 1948; Widrow 1956; Gray and Neuhoff 1998); the
-assembly is new, not found in repeated searches (R1806); the reading is the series'.
+*The loss in an aggregate.* Composed, lumped parts carry their errors with them, and the errors add: m lumped parts
+composed carry m times one part's loss (to 1% at K = 16 and 64, m to 64; `runs/which-k/aggregate.py`). So an aggregate
+read at the parts' own K falls in another slot half the time from two parts on, whatever K, and holds its slot only if
+its parts are read about √m finer than it is (wrong a steady 0.22 of the time with the parts at 8√m against 8, m = 1 …
+256, and 0.87, nothing told, with the parts held at 8). With K growing as √n the aggregate's whole loss, n times one
+part's, stays level at every size, at π/(6e) = 0.193 by entropy or 1/12 with neighbours a standard deviation apart
+(the level the criterion's, R1802, the √n not); K growing as n^0.4 or log n lets it pile up without bound (13 and
+2,154 at n = 10⁶). So aggregates that hold are those whose K grows at least as √n, the √n of counting by parts
+(R1659), and nothing has to decide it: one whose K grows more slowly does not hold. This is Schrödinger's √n law
+(1944), the laws of n cooperating parts true only to about 1/√n, said of a read. It assumes the parts are composed as
+lumped values with their errors independent, which is physics' question; reads taken one inside another lose nothing
+(R1795). That 0.193 lies near the loss at K = 2, 0.189, is not taken as anything. The pieces are classical
+(Schrödinger 1944; Bennett 1948; Widrow 1956; Gray and Neuhoff 1998); the assembly is new, not found in repeated
+searches (R1806); the reading is the series'.
 
-*J and the count of facings* (R1808). Kept reads from one home are not an aggregate in this sense. A further read is a
-mix of the kept reads whose weights' squares sum to 1, so their lumping averages and does not pile up: a complete set of
-them, the n − 1 reads from one home, puts the next read in its own slot all but a fifth of the time with its reads 3.4
-times finer than the next read, and all but a tenth with them 8.25 times finer, for 2 to 128 facings across alike, the
-factor growing only as about (n − 1)^0.13 (`runs/facings-write/aggregate.py`). What grows with n is telling the count
-(§2, "One relation"; R1807). One facing among n is 1/n of a read, so it shows against the reads' J only while n·J stays
-below a level: to tell a complete set from one a facing short, by the short one missing the next read 0.3 more often, K
-grows as √(n − 1) (exponents 0.52 to 0.54 over three levels), with n·J level at about 0.10 (0.29 to 0.39 at a difference
-of 0.2, 0.034 to 0.043 at 0.4). It is the same √n as an aggregate that holds and as counting by parts (R1659); the level
-is the comparer's criterion, the √n is not. The pieces are classical (the variance of a mix with unit weights; a 1/n
-share found against quantization noise); the assembly is not searched.
+*The loss and the count of facings* (R1808). Kept reads from one home are not an aggregate in this sense. A further
+read is a mix of the kept reads whose weights' squares sum to 1, so their lumping averages and does not pile up: a
+complete set of them, the n − 1 reads from one home, puts the next read in its own slot all but a fifth of the time
+with its reads 3.4 times finer than the next read, and all but a tenth with them 8.25 times finer, for 2 to 128
+facings across alike, the factor growing only as about (n − 1)^0.13 (`runs/facings-write/aggregate.py`). What grows
+with n is telling the count (§2, "One relation"; R1807). One facing among n is 1/n of a read, so it shows against the
+reads' loss only while n times that loss stays below a level: to tell a complete set from one a facing short, by the
+short one missing the next read 0.3 more often, K grows as √(n − 1) (exponents 0.52 to 0.54 over three levels), with n
+times the loss level at about 0.10 (0.29 to 0.39 at a difference of 0.2, 0.034 to 0.043 at 0.4). It is the same √n as
+an aggregate that holds and as counting by parts (R1659); the level is the comparer's criterion, the √n is not. The
+pieces are classical (the variance of a mix with unit weights; a 1/n share found against quantization noise); the
+assembly is not searched.
 
 **Whether K is too small is physics' to say** (R1810). Relation space makes no test (Tom: "geometry can't do any tests
-or logic itself.", geometry there being relation space's own and not Part II's). The stage is continuous and the K slots
-are discrete, and nothing in relation space holds one against the other. It fixes how much a read of K slots misses, J,
-the same for everything read at that K; it cannot say that J is too much, or enough. Saying so takes a test, whether a
-write holds or an aggregate does, and a test is something that happens in the world. So the K at which a thing holds is
-that thing's. It is expected, and not shown, that it differs widely from one physical system to another (Tom: "it
-probably very different for different physical systems. each one finds that point itself, probably."), that some systems
-find their own K and others are handed it, and that the point may be a band that depends on the past. In the series' own
-models K is found, from the count of its own writes, and goes as one over the streams' jitter in one (§5a) and about as
-one over the root of their drift in another (`plans/owj-plan.md`), so with the test and the disturbance changed the law
-K follows changes too. Built bit by bit against a moving stream the K the cycle holds goes the same way
-(`runs/mby/mby.py`); on a measured one, the wind's direction at Jena, it is set by the stream's own times to leave a
-slot, written over its spells (`runs/mbm/mbm.py`, `mbm3.py`): the cycle's K on the wind, not the wind's. On the relative
-humidity there the spells are of where the stream stands: dry air leaves a slot four to nine times sooner than humid,
-and the law written over thirds of the humidity's own share meets the cycle at acts of 10 to 40 minutes, where one mean
-time to leave over all starts, set long by the humid ones, puts it 0.14 to 0.29 bits too deep (`runs/nts/nts5.py` to
-`nts7.py`). A measured stream holds a byte: the Earth's field, read once a second against its own size at middle and low
-latitudes, does not leave a byte's slot in a week, a storm included, and there the cycle's depth is set by how long it
-has written, 9 bits in the week; near the auroral zone the field moves more than a byte's slot within an hour and the
-cycle loses the byte for a day and more (`runs/byt/byt2.py`). How deep the field itself goes is set by its daily swing:
-the deepest slot that holds half the day's range, 11 bits at two middle-latitude stations and 10 at a low-latitude one;
-the cycle, writing once a second, reaches that depth in about 25 days and is pushed back from it within hours, never
-holding deeper (`runs/byt/byt3.py`). Read ten times as often, the field brings the cycle to that depth ten times sooner,
-at the same pace in acts, and the cycle settles there, not the quarter of log₂ 10 deeper that a walk would; it reaches
-one level deeper only for hours (`runs/byt/byt4.py`). Of five physical systems looked at, two find their own count of
-places, a turning ring of fluid and a crystal's faces, and by different laws (`plans/own-k.md`). A sheet of small
-magnets is told by heat how fine a K it can hold, one over the spread as in the first model, but is handed its K by the
-crystal; a magnetic grain is handed its own; and a flow trapped round a ring keeps the times round and not a K. The
-point is a band in the ring of fluid: up to five counts of waves are steady at one setting, and which one it has depends
-on how it got there (von Larcher and Egbers 2005). All of it is known physics read in these terms.
+or logic itself.", geometry there being relation space's own and not Part II's). The stage is continuous and the K
+slots are discrete, and nothing in relation space holds one against the other. It fixes how much a read of K slots
+misses, the quantization loss, the same for everything read at that K; it cannot say that the loss is too much, or
+enough. Saying so takes a test, whether a write holds or an aggregate does, and a test is something that happens in
+the world. So the K at which a thing holds is that thing's. It is expected, and not shown, that it differs widely from
+one physical system to another (Tom: "it probably very different for different physical systems. each one finds that
+point itself, probably."), that some systems find their own K and others are handed it, and that the point may be a
+band that depends on the past. In the series' own models K is found, from the count of its own writes, and goes as one
+over the streams' jitter in one (§5a) and about as one over the root of their drift in another (`plans/owj-plan.md`),
+so with the test and the disturbance changed the law K follows changes too. Built bit by bit against a moving stream
+the K the cycle holds goes the same way (`runs/mby/mby.py`); on a measured one, the wind's direction at Jena, it is
+set by the stream's own times to leave a slot, written over its spells (`runs/mbm/mbm.py`, `mbm3.py`): the cycle's K
+on the wind, not the wind's. On the relative humidity there the spells are of where the stream stands: dry air leaves
+a slot four to nine times sooner than humid, and the law written over thirds of the humidity's own share meets the
+cycle at acts of 10 to 40 minutes, where one mean time to leave over all starts, set long by the humid ones, puts it
+0.14 to 0.29 bits too deep (`runs/nts/nts5.py` to `nts7.py`). A measured stream holds a byte: the Earth's field, read
+once a second against its own size at middle and low latitudes, does not leave a byte's slot in a week, a storm
+included, and there the cycle's depth is set by how long it has written, 9 bits in the week; near the auroral zone the
+field moves more than a byte's slot within an hour and the cycle loses the byte for a day and more
+(`runs/byt/byt2.py`). How deep the field itself goes is set by its daily swing: the deepest slot that holds half the
+day's range, 11 bits at two middle-latitude stations and 10 at a low-latitude one; the cycle, writing once a second,
+reaches that depth in about 25 days and is pushed back from it within hours, never holding deeper
+(`runs/byt/byt3.py`). Read ten times as often, the field brings the cycle to that depth ten times sooner, at the same
+pace in acts, and the cycle settles there, not the quarter of log₂ 10 deeper that a walk would; it reaches one level
+deeper only for hours (`runs/byt/byt4.py`). Of five physical systems looked at, two find their own count of places, a
+turning ring of fluid and a crystal's faces, and by different laws (`plans/own-k.md`). A sheet of small magnets is
+told by heat how fine a K it can hold, one over the spread as in the first model, but is handed its K by the crystal;
+a magnetic grain is handed its own; and a flow trapped round a ring keeps the times round and not a K. The point is a
+band in the ring of fluid: up to five counts of waves are steady at one setting, and which one it has depends on how
+it got there (von Larcher and Egbers 2005). All of it is known physics read in these terms.
 
 *What makes a K found and not handed* (R1811). The two differ in what K is. A handed K is a whole number already in
 the law, as a crystal favours six directions: change the heat or the size and it stays six, held or washed out. A
@@ -1664,18 +1671,19 @@ drawn too: the waves round the axis of a flow between two spheres, 3 or 4, which
 up slowly, its past when quicker, and, it seems, chance when quicker still (Zhilenko and others 2018). So one thing's
 count can be told in more than one way (`plans/kinds-of-count.md`).
 
-*The coarse end can be J's.* A thing of m parts holds as a whole only if its parts are read finely enough (above, "J in
-an aggregate"), so J presses the parts' K from below while the jitter presses it from above. How large J is, is relation
-space's; that the whole then fails is the world's (R1810). On parts made for it, with s the jitter in turns of the ring
-and the whole read in Kw slots, the two failures are equally common at K = √(A Kw/1.128 s), A about 0.23 √m: one over
-the root of the jitter, where a push and one end give one over the jitter (`runs/tek/tek.py`; four predictions written
-first, all held). What K does between them turns on what it takes to move it. Where K moves at every failure it rests at
-that one point and forgets its past. Where it moves only when failures pass a fifth, every K between the ends stays as
-it is for a long while, a band. In the case run a jitter raised threefold and let down again leaves K at 26 where it had
-been 60. The ends meet as m grows, and past that no K holds, so a jitter gives an aggregate a largest size, 92 parts in
-the case run and a quarter of that at twice the jitter; the fifth is put in, and with it the 92. The band is known in
-patterns (Eckhaus 1965), and so is its closing to one point where one end of the pattern is let fade out (Kramer and
-others 1982). The streams here are made by us and are no evidence about the world; the assembly is not searched.
+*The coarse end can be the loss's.* A thing of m parts holds as a whole only if its parts are read finely enough
+(above, "The loss in an aggregate"), so the loss presses the parts' K from below while the jitter presses it from
+above. How large the loss is, is relation space's; that the whole then fails is the world's (R1810). On parts made for
+it, with s the jitter in turns of the ring and the whole read in Kw slots, the two failures are equally common at K =
+√(A Kw/1.128 s), A about 0.23 √m: one over the root of the jitter, where a push and one end give one over the jitter
+(`runs/tek/tek.py`; four predictions written first, all held). What K does between them turns on what it takes to move
+it. Where K moves at every failure it rests at that one point and forgets its past. Where it moves only when failures
+pass a fifth, every K between the ends stays as it is for a long while, a band. In the case run a jitter raised
+threefold and let down again leaves K at 26 where it had been 60. The ends meet as m grows, and past that no K holds,
+so a jitter gives an aggregate a largest size, 92 parts in the case run and a quarter of that at twice the jitter; the
+fifth is put in, and with it the 92. The band is known in patterns (Eckhaus 1965), and so is its closing to one point
+where one end of the pattern is let fade out (Kramer and others 1982). The streams here are made by us and are no
+evidence about the world; the assembly is not searched.
 
 *Point and band are one thing* (R1812). A found K moves when enough failures come together, so it is a band to a wait
 too short for that and a point to a longer one. How many must come together, and how likely each is, are the thing's.
@@ -1733,28 +1741,29 @@ a word is not a spread, since a ring with no whole count is uneven too where few
 irregular with nothing shaking it. Known physics again, and no evidence for the stage.
 
 *If a thing is written in levels* (R1809). If a thing is written in levels, each level's kept values composed into the
-next, three things follow for a cycle, and none needs a comparer outside it. First, a cycle tells whether its last write
-held by reading the thing again about the kept slot's middle, one bit finer than it wrote: the leftover lies in a slot
-by home exactly when the write held (exact; `runs/written-levels/leftover.py`). At the write's own K it cannot tell, and
-a cycle that reads only changes never can. Second, moving its K by that count alone, a step finer after a miss and a
-fraction of a step coarser after a hold, it finds the K its writes need: the parts' K about 1.2√m times the whole's with
-a fifth missed, about 2.4√m with a tenth (`runs/cfk/cfk.py`). The √m is J in an aggregate's, and the constant is the
-criterion's. Third, nested, K flows up and the criterion flows down. The parts' K bounds every level above them: no
-criterion holds a whole that the parts could not hold written flat (K₁ below 1.15√(m₁m₂)·K₃). Only the whole's criterion
-is put in, and each level below finds its own from the count of the level above (`runs/cfk/cfk2.py`), the criterion
-handed down being the whole setting its middles' K. The whole's criterion can be the whole's own J, so that no number is
-chosen: the nest then holds its whole at J(K₃) (`runs/cfk/cfk3.py`), and the parts' K a whole needs grows as the cube of
-the whole's K, K₁ > 0.230 √(m₁m₂) K₃/J(K₃); below that the whole misses at its parts' own lumping, about 0.230 √(m₁m₂)
-K₃/K₁ (`runs/cfk/cfk4.py`). That a write may miss as often as its read misses of the whole is a premise with no number
-in it. One count cannot set both the whole's K and its middles' criterion: handed by the count, the nest rests where its
-start leaves it (`runs/cfk/cfk5.py`, `cfk6.py`). Taking at each level the J of the level above as its criterion
-determines the nest with no number chosen, the whole's K the fifth root of the parts' over two written levels and the
-eleventh over three (`runs/cfk/cfk6.py`, `cfk7.py`). The √m needs the writes' errors independent, not the parts: parts
-alike to within a slot write the same error, and K must then grow as m. Whether a thing's parts are so is physics'. That
-a cycle settles at the coarsest K that holds is its rule's, an economy put in. Whether things are written in levels at
-all is not said here; it is held, not ruled (R1809), and how things aggregate stays open (R1671). The pieces are
-classical: the lumping variance (Bennett 1948; Widrow 1956), the up-down staircase (Levitt 1971; Robbins and Monro
-1951), and an error budget, the levels' lumpings adding in quadrature. The assembly is not searched.
+next, three things follow for a cycle, and none needs a comparer outside it. First, a cycle tells whether its last
+write held by reading the thing again about the kept slot's middle, one bit finer than it wrote: the leftover lies in
+a slot by home exactly when the write held (exact; `runs/written-levels/leftover.py`). At the write's own K it cannot
+tell, and a cycle that reads only changes never can. Second, moving its K by that count alone, a step finer after a
+miss and a fraction of a step coarser after a hold, it finds the K its writes need: the parts' K about 1.2√m times the
+whole's with a fifth missed, about 2.4√m with a tenth (`runs/cfk/cfk.py`). The √m is the loss in an aggregate's, and
+the constant is the criterion's. Third, nested, K flows up and the criterion flows down. The parts' K bounds every
+level above them: no criterion holds a whole that the parts could not hold written flat (K₁ below 1.15√(m₁m₂)·K₃).
+Only the whole's criterion is put in, and each level below finds its own from the count of the level above
+(`runs/cfk/cfk2.py`), the criterion handed down being the whole setting its middles' K. The whole's criterion can be
+the whole's own quantization loss, so that no number is chosen: the nest then holds its whole at the loss at K₃
+(`runs/cfk/cfk3.py`), and the parts' K a whole needs grows as the cube of the whole's K, K₁ > 0.230 √(m₁m₂)
+K₃/loss(K₃); below that the whole misses at its parts' own lumping, about 0.230 √(m₁m₂) K₃/K₁ (`runs/cfk/cfk4.py`).
+That a write may miss as often as its read misses of the whole is a premise with no number in it. One count cannot set
+both the whole's K and its middles' criterion: handed by the count, the nest rests where its start leaves it
+(`runs/cfk/cfk5.py`, `cfk6.py`). Taking at each level the loss of the level above as its criterion determines the nest
+with no number chosen, the whole's K the fifth root of the parts' over two written levels and the eleventh over three
+(`runs/cfk/cfk6.py`, `cfk7.py`). The √m needs the writes' errors independent, not the parts: parts alike to within a
+slot write the same error, and K must then grow as m. Whether a thing's parts are so is physics'. That a cycle settles
+at the coarsest K that holds is its rule's, an economy put in. Whether things are written in levels at all is not said
+here; it is held, not ruled (R1809), and how things aggregate stays open (R1671). The pieces are classical: the
+lumping variance (Bennett 1948; Widrow 1956), the up-down staircase (Levitt 1971; Robbins and Monro 1951), and an
+error budget, the levels' lumpings adding in quadrature. The assembly is not searched.
 
 **Things aggregate; how is not known.** Writes put together are larger things: their faces may cancel, as in a pull
 whose parts sum to no single direction (Part III), or give one collective face. How they aggregate is physics and
@@ -2641,14 +2650,15 @@ One stream more, and not two, is told against b alone. Set c against a, with a o
 (c/a)/(b/a) = c/b: a moves both thumbs and, once they are at rest, drops out. It is the third pair's ratio, got from
 the other two (§1; R1721). `plank.html` shows two pairs, each on a plank or in a tube.
 
-**It calibrates itself.** Pass in streams of unknown size and nothing need be set by hand (Tom: "just pass in streams of
-unknown sizes and it calibrates itself."). Three tools do it, each with one job, and the last is not relation space's.
-The thumb goes to where a and b are level. The read counts another pair's ratio in that thumb, in K slots. And K is
-found by the write: read again, a write that lands in the same slot holds and K goes up by one, and one that does not
-misses and K goes down by one (§4, R1809). J comes with K. On synthetic streams with sizes over 24 powers of ten, each
-stream jittering by a share s of itself, K comes to rest at about 1.08/s for a ratio near the nexus, wherever it starts,
-and follows when the jitter changes. Sizes drop out exactly. The jitter's law moves K by less than a tenth over the
-three laws tried, and the thumb's own jitter not at all where both readings share it.
+**It calibrates itself.** Pass in streams of unknown size and nothing need be set by hand (Tom: "just pass in streams
+of unknown sizes and it calibrates itself."). Three tools do it, each with one job, and the last is not relation
+space's. The thumb goes to where a and b are level. The read counts another pair's ratio in that thumb, in K slots.
+And K is found by the write: read again, a write that lands in the same slot holds and K goes up by one, and one that
+does not misses and K goes down by one (§4, R1809). The quantization loss comes with K. On synthetic streams with
+sizes over 24 powers of ten, each stream jittering by a share s of itself, K comes to rest at about 1.08/s for a ratio
+near the nexus, wherever it starts, and follows when the jitter changes. Sizes drop out exactly. The jitter's law
+moves K by less than a tenth over the three laws tried, and the thumb's own jitter not at all where both readings
+share it.
 
 *What is left to choose.* How a hold is weighed against a miss, and relation space cannot say. The stage is continuous
 and the K slots are discrete, two different things, and relation space makes no test of one against the other (Tom:
@@ -3824,13 +3834,13 @@ tells where the whole stands, which way it is turned, how large it is, which is 
 of a mirror's two it is, which is the orientation's bit (R1771). In space that is three numbers, three, one and a bit;
 in the plane two, one, one and a bit.
 
-There is no more of this kind. Two vantages in space, anywhere and turned anyhow, reading the same five things or more,
-leave exactly seven numbers free, and more vantages or more things leave the same seven. In the plane it takes three
-vantages to come down to four. The count is classical, bundle adjustment's (Triggs et al. 2000). So everything a record
-never tells is of the whole, and how things stand to each other is told by more reads, as finely as their slots go, so
-long as they are reads of the same things (§5; R1771). One vantage leaves each thing's distance free, and a second gives
-them, in thumbs (§9). Reads, from one home or many, tell how many facings there are, which no one read can: n facings
-take at least n reads, told only as finely as their J allows (§2; R1764, R1807).
+There is no more of this kind. Two vantages in space, anywhere and turned anyhow, reading the same five things or
+more, leave exactly seven numbers free, and more vantages or more things leave the same seven. In the plane it takes
+three vantages to come down to four. The count is classical, bundle adjustment's (Triggs et al. 2000). So everything a
+record never tells is of the whole, and how things stand to each other is told by more reads, as finely as their slots
+go, so long as they are reads of the same things (§5; R1771). One vantage leaves each thing's distance free, and a
+second gives them, in thumbs (§9). Reads, from one home or many, tell how many facings there are, which no one read
+can: n facings take at least n reads, told only as finely as their quantization loss allows (§2; R1764, R1807).
 
 A record needs its key as well. One record under two keys is two places, so the key is kept with it: K, since one act
 at K = 4 keeps the very slot that two acts at K = 2 toward the same place keep; the rule for the place across (§10;

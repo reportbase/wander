@@ -1,3 +1,7 @@
+*J is the quantization loss (25 Dec 2026, Tom: "if there is a be standard term for j use that instead of j"; R1851).*
+The paper, its state page and claims and `CLAUDE.md` say it so; older plans, runs, the full rules and SPN keep J for
+the same thing.
+
 *`plans/halvings.md`, `runs/halvings/check.py` (25 Dec 2026, Tom: "yes, write up J and the halvings once the check is
 back").* What a read of K holds is the product of cos² of every step home has still to take, one bit a step, so J is the
 steps not yet taken; the mathematics Viète's and Kac's. The script also runs again what a second Claude found when it

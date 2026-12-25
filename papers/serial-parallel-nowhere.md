@@ -10643,6 +10643,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1851** (25 Dec 2026; Tom: "if there is a be standard term for j use that instead of j"). **What a read of K
+  even places misses, 1 − sinc²(π/2K), is the quantization loss, and no longer J.** It is the standard term for the
+  information lost by telling something in slots. J is one of the common letters for the Fisher information, which
+  the loss is a share of. What is kept is the quantization efficiency. J stays in older texts and quoted words. On
+  R1804.
 - **R1850** (25 Dec 2026; Tom, to fixing the first page's clause on carrying and listing that places alike weigh
   alike: "yes, fix both clauses"). **The steps take reads to reads, and what lies across on the one to what lies
   across on the other. And places alike weigh alike. Both are put in, as clauses of the K places, and the Cauchy needs
@@ -14826,6 +14831,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   head of "What follows", that no mathematician has read the main argument; J is of a small move of the nexus. And
   R1845's "gains nothing" from half a slot on is put right: it is of the widest, and on the mean a cycle still gains,
   0.197 of a slot against 0.289 (`runs/moving-record/average.py`).
+- **R1851 recorded** (25 Dec 2026; Tom: "if there is a be standard term for j use that instead of j"): *Reads and
+  Writes* the first page, §2 to §5a and §11 say the quantization loss for J, and three of §4's passages have new
+  heads ("The quantization loss", "The loss in an aggregate", "The loss and the count of facings"), as has "The
+  coarse end can be the loss's"; the state page, the claims, `CLAUDE.md`'s short lines and the map follow. No claim
+  moved.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
