@@ -121,4 +121,5 @@ twentieth of the width. Runs 4 and 5 put it to a load under a crane the same day
 nobody had opened and with six reads, stands: timed there and back the kept place holds six bits of six from 8 to 20 degrees and five from 3
 to 8, where waits set beforehand hold four, and it stands a middle a fiftieth of the width out, but not a twentieth.
 Then that limit went too (the same day, on swings already read): the long and the short crossing tell the reader how far off home is, and with its waits put right by them a
-twentieth out costs next to nothing.
+twentieth out costs next to nothing. Said beforehand of swings nobody had opened, a bridge deck let go on springs (run 6), that was killed in part. The limit moves out past a tenth of
+the width and does not go: as a swing dies down its long side is longer still the next time round.
