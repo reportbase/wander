@@ -1492,3 +1492,7 @@ first page is not changed.*
 *25 December 2026: measured swings are in the paper (Tom: "yes, add the passage to section 5"). §5 has a new passage,
 "A swing read so": what keeping gains on a swing, that its pace has to be taken there and back, and how near home has
 to be. C5.58, C5.59 and three references are added. The first page is not changed and nothing is ruled.*
+
+*25 December 2026: what a beat is for (Tom: "yes, look for the rule"). §5 has a new passage of that name and C5.60 is
+added. The open question in the first page's row for no beat between reads is answered there; nothing else on that
+page is changed.*

@@ -57,5 +57,7 @@ a bit and a half a read. That it is new: see the passage's last paragraph.
 
 ## Open
 
+*Answered the same day: one rule does both, with a beat (`plans/one-write.md`).*
+
 One rule that does both: narrows the places while nothing happens, and lets them be when the thing moves. Narrowing
 while nothing happens needs something that counts how long nothing has, so a beat comes back in.
