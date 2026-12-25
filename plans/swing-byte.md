@@ -52,4 +52,5 @@ cuts, are classical, and there is no number of the series' own (R1698).
 ## What is left
 
 A measured swing, whose pace drifts as it dies down. PDM run 2 read one (an encoder on a pendulum's arm, 1 kHz, 149
-degrees to 2; Kaheman and others 2022). It would tell how many of the eight bits outlast the drift. Not planned.
+degrees to 2; Kaheman and others 2022). It would tell how many of the eight bits outlast the drift. Planned the
+same day, `plans/swb-plan.md`, on a free swing from the same archive that nobody here has opened; not run.

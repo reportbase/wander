@@ -15150,6 +15150,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   it is f²/(12 − 2f²); the grain of dust keeps its arrivals as steps and not as a push; home as a wall is off by 2.2
   and 2.4 spreads, and not 2.4 and 2.6, at the finest case, by closer contacts. No ruling's main claim changed.
   *Reads and Writes* §5 goes the rule first and then the world. `plans/section-5-cold.md`, "Read cold a second time".
+- **SWB plan** (25 Dec 2026; Tom: "Plan the pendulum run"; `plans/swb-plan.md`, `runs/swb/swb.py`). The byte from a swing
+  put to a measured one, whose pace drifts as it dies down: eight reads at K = 2, each wait set by the place kept, the pace
+  the last crossing's. Sized on a pendulum made with the losses PDM run 2 printed, before any recording was opened: 3 of the
+  8 bits past 90 degrees, 4 to 45, 5 to 20, 6 to 8, 7 below; 8 at any width with no drift. The test is on a free swing
+  nobody here has opened. Every prediction is what the usual account gives too. Not run, and running it is an exception to
+  R1698 that is Tom's to give; no ruling, no new number.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
