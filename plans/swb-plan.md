@@ -675,3 +675,6 @@ alike. One that knows how long each lasts may stand anywhere the thing passes. I
 **What it does not say.** Nothing here was a swing unseen and counted. The thirteen and the crane had been read before, and the one new swing is void. The rule is an old one of clocks, and there is no number of the series' own.
 
 **What is left.** The waits put right, said beforehand, on swings nobody has opened.
+
+*The paper.* §5 "A swing read so" and C5.59 were merged while this was worked out. They end on "The pace asks for no middle, and the reads do", which is so only of a reader that takes both sides of home to last
+alike. A correction is Tom's to approve and has not been made.
