@@ -1,0 +1,21 @@
+A. The place kept is the one in which u + e falls, e by one law at every place. Share kept, against (1 - J) x (mean of cos e)^2
+   even over 1 either way       K = 2: 0.57396  0.57396
+   even over 1 either way       K = 3: 0.64571  0.64570
+   even over 1 either way       K = 4: 0.67243  0.67243
+   even over 1 either way       K = 8: 0.69904  0.69904
+   bell, 0.8 wide               K = 2: 0.42741  0.42741
+   bell, 0.8 wide               K = 3: 0.48084  0.48083
+   bell, 0.8 wide               K = 4: 0.50074  0.50074
+   bell, 0.8 wide               K = 8: 0.52055  0.52055
+   two answers, at 0 or at 1.5  K = 2: 0.49423  0.49423
+   two answers, at 0 or at 1.5  K = 3: 0.55601  0.55601
+   two answers, at 0 or at 1.5  K = 4: 0.57903  0.57903
+   two answers, at 0 or at 1.5  K = 8: 0.60194  0.60194
+B. A thing near home whose answer leans as the Cauchy, the K places either side laid evenly in that lean's own weight:
+   share kept of what the answer tells, against 1 - J; and how much farther off home stands of a thing that moves, its -1/4 power
+   side alone 0.81057  0.81057   1.0539
+   K = 2      0.81057  0.81057   1.0539
+   K = 3      0.91189  0.91189   1.0233
+   K = 4      0.94964  0.94964   1.0130
+   K = 8      0.98721  0.98721   1.0032
+C. By one photon's law at K = 2 a read keeps 1/2: (1 - J) = 0.8106 times the lean's own share 0.6169 = pi^2/16
