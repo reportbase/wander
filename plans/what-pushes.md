@@ -1,9 +1,9 @@
 # What could push home toward the thing at each read, and keep the pushes?
 
 *25 December 2026. Tom, asked whether to look: "Look for the push". Script: `runs/what-pushes/check.py` (17 seconds).
-Eight web searches; two papers read in part, two searched for the lines that bear on this. No paper changed; a wording
-is offered at the end. The figures for how closely home follows are computed on streams made for it, and are no
-evidence about the world.*
+Eight web searches; two papers read in part, two searched for the lines that bear on this. Ruled (R1861), and *Reads
+and Writes* §5 "Home as a wall" has it. The figures for how closely home follows are computed on streams made for it,
+and are no evidence about the world.*
 
 **In short: a wall can do it. If home is a wall, and what arrives stays on the side it came to, then the wall itself
 tells the side and keeps the count.** Both parts that R1859 left open then come from one thing. The crest of an ice
@@ -95,7 +95,7 @@ small on a turn. (3) Like pushes. Storms differ.
 - **What is left is the turn**: that the next arrival falls on the other side once home has passed the thing. For a wall
   that is so whenever the thing has a place of its own and what comes from it does not cross.
 
-## The wording offered
+## Ruled, 25 December 2026 (R1861; Tom: "Record the wall")
 
 > If home is a wall, and what comes from the thing stays on the side it fell, then the side is told by the wall itself and
 > the pushes are kept by it, and nothing more has to be put in for either. What arrives has to pull, or the thing has to

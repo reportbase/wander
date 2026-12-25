@@ -185,7 +185,7 @@ streams").* How many of a read's K slots a and b can land in when they come in n
 *`plans/what-pushes.md`, `runs/what-pushes/check.py` (25 Dec 2026, Tom: "Look for the push"): what could give home a like
 push toward the thing at each read, and keep it (R1859's gap). A wall does both, if what arrives stays on the side it fell
 and pulls. It need not be a perfect one. The crest of an ice sheet has nearly this, but is not told when it has passed a
-thing, and its step does not grow. A wording is offered.*
+thing, and its step does not grow. Ruled the same day (R1861; Tom: "Record the wall").*
 
 *`plans/growing-step.md`, `runs/growing-step/check.py` (25 Dec 2026, Tom: "Look for a growing step"): something whose step
 grows when it goes the same way twice (R1858's gap). A thing held by contacts of many strengths, under a push that adds

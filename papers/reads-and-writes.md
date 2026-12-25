@@ -2241,6 +2241,31 @@ A body on ice also goes by steps that grow, 1, 2, 3, but a turn does not shorten
 on seven searches of summaries, which is thin. The streams were made for it and are no evidence about the world, and
 there is no new number (R1698; `runs/growing-step/check.py`; `plans/growing-step.md`).
 
+**Home as a wall** (R1861). What gives home a like push toward the thing at each read, and keeps it? One thing can do
+both. Let home be a wall, with something coming from the thing at each read and staying on the side it fell. Then the
+wall itself tells the side: what comes from the left stays left. And it keeps the pushes, since what each side has
+gained is still there at the next read, one side less the other. They are alike where what arrives is alike. So
+nothing more has to be put in for either (argued). Which way home goes is not free. What arrives has to *pull*, or the
+thing has to *take* from its own side. What only presses, as gas let into a room does, drives home away from the
+thing.
+
+*It need not be a perfect wall.* Let home be held by rubbing, as in the passage before. With one part in 100 of what
+is kept lost at each read, home is off by 2.4, 1.7, 2.1 and 2.9 σ where σ is 1, 4, 16 and 64 of its first steps,
+against 2.6, 1.9, 2.1 and 2.9 with all of it kept (computed, on streams made for it). What is lost is reach. With a
+share λ lost the pushes never add to more than 1/λ, so home can go no farther than 1/λ² first steps from where it
+began, 10,000 at one part in 100. A wall that presses back as it goes loses the growing step instead: by a hundredth
+of a push for each first step gone it does as well, and by a whole push it is 11 σ off at 16.
+
+*The crest of an ice sheet comes nearest.* Snow falls to one side of it or the other and stays, till the flow has
+carried its mark away, and for the place of the crest that takes about 200 to 350 years at Siple Dome in Antarctica
+(Nereson and others 1998, the abstract read). The crest there has gone toward the snowier side, and a slow growth in
+the lean of the snowfall would do that, though a change at the ice's edges is thought the likelier. Three things are
+missing. When the crest has moved the next storm still comes from where it came, so nothing tells it that it has
+passed a thing. Its step does not grow. And storms are not alike. So a growing step (rock), a push told by the side
+and kept (ice, nearly) and an answer that turns once home has passed (the grain of dust) have each been met alone.
+Nothing was found with any two of them whole. That rests on eight searches, which is thin, and there is no new number
+(R1698; `runs/what-pushes/check.py`; `plans/what-pushes.md`).
+
 **A turn gone through again** (R1832). No move stretches a place, but a turn can be gone through more than once. Say
 something turns by t at each go, alike every time, and begins at a known home. After K goes it stands at t ⊕ t ⊕ … ⊕
 t, K of them, and that is the handover of the turn, with no place stretched. Read from that one home after 1, K, K², …
@@ -5704,11 +5729,12 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
   is a fixed part of the water's stroke, but the stroke is the wave's; nothing was found where such a step is home's,
   going to a place kept (R1855). Marks of home's own making close the loop for a thing that holds still, and for one
   that moves they need a step that grows over new ground and marks that fade (§5; R1858). Such a step is given by a
-  thing held by contacts of many strengths, if like pushes toward the thing are added up, and what gives and keeps
-  those is not known (§5; R1859). A sharp answer is not wanted there (R1848). A cycle needs such a step as much as the
-  keeping. One thing can do both, a home that is drawn to the thing (§5; R1833), but only as deep as one read, and
-  with no place of the K kept at each act. Something falling from a ridge keeps one of the K, but once, and it has to
-  be set there finely (§5; R1835).
+  thing held by contacts of many strengths, if like pushes toward the thing are added up, and a home that is a wall,
+  with what comes from the thing staying on its side, would give and keep those, but nothing in the world was found
+  that is all of it (§5; R1859, R1861). A sharp answer is not wanted there (R1848). A cycle needs such a step as much
+  as the keeping. One thing can do both, a home that is drawn to the thing (§5; R1833), but only as deep as one read,
+  and with no place of the K kept at each act. Something falling from a ridge keeps one of the K, but once, and it has
+  to be set there finely (§5; R1835).
 - *What sets K for a thing* (R1659), *and what would set a tick* (§15; R1698). Until one of them is named, by routes
   physics does not already tie for K (R1802, R1805), the cycle predicts nothing of its own. The second is two questions
   (§11; R1788). What makes acts even is a part that comes back, or many meetings counted, and nothing in a cycle; what
@@ -6097,6 +6123,8 @@ order, the map from the records and the checklist of what must survive are in `p
   Mechanics and Dynamical Astronomy* 74, 287–295.
 - Néel, L. (1949). Théorie du traînage magnétique des ferromagnétiques en grains fins avec application aux terres
   cuites. *Annales de Géophysique* 5, 99–136. (Not opened; pages checked, its law as later accounts give it.)
+- Nereson, N. A., Hindmarsh, R. C. A. and Raymond, C. F. (1998). Sensitivity of the divide position at Siple Dome,
+  West Antarctica, to boundary forcing. *Annals of Glaciology* 27, 207–214. (The abstract read, the rest searched.)
 - Neumann, C. (1870). *Ueber die Principien der Galilei-Newton'schen Theorie.* Teubner, Leipzig.
 - Newton, I. (1687). *Philosophiæ Naturalis Principia Mathematica.* London.
 - Nie, X. and Wang, S. (2026). Edge-stabilized rotating flames in a circular Hele-Shaw cell. arXiv 2603.22116; and
