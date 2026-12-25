@@ -11173,6 +11173,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   a year and more of 2024 at Boulder and Fredericksburg, the field holds it near 10, a level shallower than at ten a
   second, the two rates read in different months (BYT run 5, `plans/byt-plan.md`). §4, C4.32; the full rule notes it;
   CLAUDE.md's R1810 line, corrected the same day, unchanged. No new number (R1698).
+  Extended 25 Dec 2026 (Tom, of the sentence offered in the chain's fourteenth update, "Add and record"): read on one
+  span ten times less often, at Boulder and Fredericksburg over run 5's 2024 stretches, the same field holds the cycle
+  lower by 0.7 to 1.0 of a level, so the depth the cycle settles at is the field's and the rate's together, never the
+  field's alone (BYT run 6, `plans/byt-plan.md`). §4, C4.33; CLAUDE.md's R1810 line and the full rule extended. No new
+  number (R1698).
 - **R1809** (24 Dec 2026; Tom: "what if every relation space needs a reader that writes it.  every read is throttled to
   a k so that j is not distorted more than allowed by the aggregation.", offered 23 Dec and held; of the split offered
   after the chain was brought up to date, "split it"; of the wording offered, "Add and record"). Ruled as a conditional.
@@ -13923,6 +13928,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **R1810 extended: the depth is the field's and the rate's** (25 Dec 2026; Tom, of the sentence offered in the
+  chain's fourteenth update, "Add and record"): §4 "Whether K is too small is physics' to say" adds that read on one span
+  ten times less often, the same field holds the cycle 0.7 to 1.0 of a level lower, so the depth is the field's and the
+  rate's together; C4.33; recorded under R1810, no new number.
 - **The chain brought up to date a fourteenth time** (25 Dec 2026; Tom: "Update the chain"; `plans/written-levels.md`):
   after BYT run 6; step 6 moved (on one span the read rate moves the depth: ten times less often, the same field holds
   the cycle 0.7 to 1.0 of a level lower); three rates give three depths, so no depth of the field apart from a rate; a

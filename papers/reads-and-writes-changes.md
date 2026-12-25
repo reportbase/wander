@@ -1340,3 +1340,9 @@ new, after "Ripples under a wave", with a row in the first page's table and C5.4
 third clause is still the last step. In R1855 the water's "last stroke" is now its "stroke", since ripples follow
 many. The range of R1854's loss goes to 0.145 and not 0.128, after four more laws. Nienhuis and others 2014 is in the
 references.*
+
+*25 December 2026: R1810 extended (Tom, of the sentence offered in the chain's fourteenth update, "Add and record"). §4
+"Whether K is too small is physics' to say" adds, after the cycle's own time, that read on one span ten times less
+often, the same field holds the cycle lower by 0.7 to 1.0 of a level, so the depth the cycle settles at is the field's
+and the rate's together, never the field's alone (BYT run 6). C4.33 added. The state page is unchanged: no premise,
+limit or item for Tom moved. No new number (R1698).*
