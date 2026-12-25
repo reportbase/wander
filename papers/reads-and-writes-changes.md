@@ -1107,3 +1107,7 @@ meets the nexus as an edge of its kept slot again and again, a share crossing it
 another place, and that a cycle whose first slot's edge is elsewhere marks that place instead, at the same depth (NTS
 runs 3 and 4). C3.16 added. The state page is unchanged: no premise, limit or item for Tom moved. No new number
 (R1698).*
+
+*25 December 2026: R1838 (Tom, of the wording offered: "yes, record the ruling and change the first page"). That the
+side of home counts, with a third, comes off the first of the first page's four things. It was already in what
+follows, from the K places (R1827). No claim, result or number changed (R1698).*

@@ -42,9 +42,8 @@ is in the sections named.
 **Put in for the read.** Two things (R1819, R1826 to R1830).
 
 1. *A third is possible.* There is relation a and relation b, and every way they stand, without a gap, told by one
-   number, b/a (§2, "One number"; R1837). With a third, the side of home each stands on counts too. Any two places
-   have one read between them, and reads join and cross without a jump. No read holds a third; one only has to be
-   possible (§2; R1739, R1742, R1817, R1826, R1827).
+   number, b/a (§2, "One number"; R1837). Any two places have one read between them, and reads join and cross without
+   a jump. No read holds a third; one only has to be possible (§2; R1739, R1742, R1817, R1826).
 2. *K places.* Each read has a finite number K of places of its own, 2 or more, that hold it whole. One move of the
    whole relation space, which takes reads to reads, takes every place of the read to its next. From any home, K steps
    come to another place, the one that lies *across*, and K more come home. Moves carry a read's places along (§2,
@@ -70,9 +69,10 @@ both leaves room for a third (§2, "Which pairs a third could join").
   others across. So neither a nor b has a size, and naming a as b changes nothing (§2; R1739, R1761, R1830).
 - *Nearness.* The steps keep how near two places are, though nothing was said of it (§2, "What a move has to keep";
   R1826).
-- *The sides.* That a side counts, with a third, is not one more thing put in: the K places alike give it. The ways a,
-  b and c stand with none negative have no K places alike by themselves. The steps carry them onto four triangles like
-  the first, which are together the hemisphere one vantage faces (§2, "Which side each stands on"; R1827).
+- *The sides.* With a third, a place also says which side of home each member stands on. The K places alike give this,
+  and it is not put in. The ways a, b and c stand with none negative have no K places alike by themselves. The steps
+  carry them onto four triangles like the first, which are together the hemisphere one vantage faces (§2, "Which side
+  each stands on"; R1827, R1838).
 - *The ratio.* With no size, all that is left is that one number, how b stands to a, s = b/a. Swapping the names turns
   s into 1/s and leaves one place where it was, a = b, the **nexus**. One of a counts as one of b (§2).
 - *Mixture.* Reads crossing name the ratios, which need not be put in (§2, "Crossing names the ratios"; R1829). A read

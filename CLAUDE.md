@@ -155,6 +155,7 @@ ruling stands. A new rule goes at the top of its group in both files: here in a 
 in full. The short lines use the current words; a line kept from before 20 Dec 2026 has h, v, H, V, "heat" and "sweep".
 
 ### The sweep, the read and Ω
+- With a third, the side of home each member stands on counts because the K places alike give it: say it with what follows, never among the things put in. (R1838, on R1827)
 - One number, b/a, tells how a and b stand: put in, inside the first of the four things. With it the K steps close a read into a ring, so never put the ring in as well. K of 2 or more gives the one number only for reads taken to close up and need finitely many. Where two are needed, as for quantum amplitudes, the whole is not a relation space of this kind. (R1837)
 - The whole numbers use nothing the first page's four things do not: the mark is home, same or different is the read's, and k's ring lies inside n's exactly where k divides n. *Again* is used in saying the four and is not derived: never say the whole numbers follow from them. A record can be a row where it keeps what its places leave together; that only a record can is not shown. (R1834)
 - The read rests on two things: a third is possible, and on every read, from any home, K places of its own hold it whole, K steps ending at what lies across and K more coming home. One naming: a, b and c each across from the others. One place across and no member preferred come out. Say the clause went into the K places, never that it was saved; say "argued". (R1830)

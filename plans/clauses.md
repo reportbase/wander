@@ -4,7 +4,8 @@
 first page of *Reads and Writes* puts in four things, some said in several clauses. This takes them apart, asks of
 each what fails without it, and says which can go. An argument on paper with a short check, `runs/clauses/check.py`. A
 second Claude, briefed to break the first draft, found it wrong in two places and loose in several; "Put right", at
-the end. Its points 2 and 3 are ruled (R1837, R1836); the rest is not. Nothing here is evidence about the world.
+the end. Its points 2 and 3 are ruled (R1837, R1836), and the side of home in point 1 (R1838); the rest is not.
+Nothing here is evidence about the world.
 
 ## In short
 
@@ -136,5 +137,15 @@ Tom, of the wording offered: "yes, record the ruling and add it to the first pag
 > quantum mechanics, the whole of how two things stand is not a relation space of this kind.
 
 The wording offered had the ring put in as well. It is not needed: on an open line of places a move that brings every
-place home does so by the second go, and leaves some place where it was. So with one number the K steps close the read.
-The two claims that can come off are not ruled.
+place home does so by the second go, and leaves some place where it was. So with one number the K steps close the
+read. Of the two claims that can come off, the side of home is ruled below.
+
+## Ruled, 25 December 2026 (R1838)
+
+Tom, of the wording offered: "yes, record the ruling and change the first page".
+
+> That the side of home counts, with a third, follows from the K places and is not put in.
+
+It is off the first of the first page's four things and stays in what follows. The wording offered also had the one
+number as not put in; R1837 says that part with more care and stands. That "something keeps one place" is inside the
+next clause is not ruled.
