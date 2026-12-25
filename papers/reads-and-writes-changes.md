@@ -1128,3 +1128,10 @@ point changed, no new number (R1698).*
 between any two", new: that any two places have at least one read has to be put in, and it is enough said of near
 places. A row of the first page's table and a pointer there; C2.29 added. No result changed and no new number
 (R1698).*
+
+*25 December 2026: R1810 extended (Tom, of the sentence offered in the chain's ninth update, "yes"). §4 "Whether K is
+too small is physics' to say" adds, after the wind, that on the relative humidity at Jena the spells are of where the
+stream stands: dry air leaves a slot four to nine times sooner than humid, and the law written over thirds of the
+humidity's own share meets the cycle at acts of 10 to 40 minutes, where one mean time to leave over all starts puts it
+0.14 to 0.29 bits too deep (NTS runs 5 to 7). C4.28 added. The state page is unchanged: no premise, limit or item for
+Tom moved. No new number (R1698).*
