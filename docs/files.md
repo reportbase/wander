@@ -148,7 +148,7 @@ bridge. No ruling changed.
 *`papers/k-note.tex`, `papers/k-note.pdf` (25 Dec 2026, Tom: "yes", to rewriting the note round a shorter argument).*
 R1830 and R1841 in standard terms, the one to send (`plans/to-do.md`). Two pages, seven steps, two questions: a
 collineation on every line with no fixed point there gives the real projective plane, by Salzmann's list of planes;
-with a finite count and naturality the moves are SO(3). Build: `pdflatex` twice, in `papers/`.
+with a finite count and naturality the moves are SO(3). In the project's words it is R1842. Build: `pdflatex` twice, in `papers/`.
 
 *`papers/k-note-long.tex`, `papers/k-note-long.pdf` (24 Dec 2026, Tom: "yes, write the note for a specialist"; `k-note`
 until 25 Dec).* The long version, which does not use the list of planes. R1830's

@@ -845,6 +845,28 @@ above and covers every count but 2, which that one covers. An argument on paper,
 who found no step false, and by no mathematician; one web search did not find it stated (`plans/odd-count.md`,
 `runs/odd-count/check.py`).
 
+*What carrying the places along is for* (R1842). Moves carry a read's places along: that too is put in, and it can be
+asked what it does. Where a third is possible it is not needed for the relation space to be the ordinary one. It is
+enough that reads close, as a finite count of places makes them, and that every read has a move of the whole which
+keeps it and leaves none of its places where it was. Any two reads then cross, and crossing names the ratios. The
+closing has to be said where no count is: on an open read a slide leaves no place where it was.
+
+What the carrying gives comes after that. With it, and a finite count, the moves are the turns, the weight is the
+Cauchy and no place is preferred. Without it the moves could be every move there is that takes reads to reads. The
+places could then be chosen read by read in any way at all, what lies across from a home need not be a read, and
+nothing picks a weight. So the ratios do not rest on the carrying, and the Cauchy does.
+
+The argument, in short. A read's move keeps no read but that one, so there are more moves than can be counted off, and
+small ones among them. The small moves together keep no place: if they kept one, the move of each read through it
+would give that read a second kept place, so every such read would be kept, and in the end every place. Nor do they
+keep a read. So they are of many kinds, and the planes with so many are all on a list (Salzmann). Beside the ordinary
+one, one family on it has no place and no read kept by all its moves. Its reads bend where they cross a ring, and a
+move keeps the ring. So the move of a read that crosses the ring takes the piece inside to itself, and leaves some
+place of it where it was. That family is out. This leans on the list, which is long work by others and was read only
+as two later surveys give it; the two arguments above do not use it, but they need the carrying. An argument on paper,
+read for a break by a second Claude, who found no error, and by no mathematician; a few web searches did not find it
+stated (`papers/k-note.pdf`, `plans/odd-count.md`).
+
 *One number* (R1837). The first premise has one thing more in it, which the passages above used: one number, b/a,
 tells how a and b stand, with all a and all b among its values. Above it stands as a read being a line of places in
 one piece, and the relation space of three members a surface. It has to be said. There is another relation space, in

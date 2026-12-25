@@ -18,7 +18,7 @@ has read it. Nothing here is evidence about the world, and no number is new (R16
    places*. That is what a bit takes, home or across, and what makes K, half the count, a whole number.
 4. The argument is shorter than R1830's (`papers/k-note-long.pdf`), and takes in every count but 2. For a count of 2 the
    note's own argument is the one there is.
-5. **Less still will do for the ordinary relation space** (offered, not ruled; "Shorter still", below): it is enough
+5. **Less still will do for the ordinary relation space** (R1842; "Shorter still", below): it is enough
    that reads close, and that every read has a move of the whole which keeps it and leaves none of its places where it
    was. Moves carrying a read's places along are for what comes after: the turns and the Cauchy.
 
@@ -119,6 +119,15 @@ do not rest on it, and the Cauchy and "no place is preferred" do. A count of 2 i
 **The cost.** This leans on Salzmann's list, which is long work by others and was read only as two later surveys give
 it. The argument further up does not use the list, and stands beside this one as a check on it.
 Both of the longer ones are in `papers/k-note-long.pdf`.
+
+**Ruled**, 25 December 2026 (R1842; Tom, "yes, record the ruling and add it to section 2"):
+
+> Where a third is possible, that moves carry a read's places along is not needed for the relation space to be the
+> ordinary one. It is enough that reads close and that every read has a move of the whole which keeps it and leaves
+> none of its places where it was. The carrying is what makes the moves the turns and the weight the Cauchy. Argued,
+> not proved, and it leans on Salzmann's list of planes.
+
+The first page keeps its words, since it needs the Cauchy too.
 
 ## For a pair alone
 
