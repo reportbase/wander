@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Which primes turn a quarter</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 6a, "Why 3, 7, 11 have no prime ratio",
+   and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --nexus: #d99a00;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --nexus: #f0b429; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --nexus: #f0b429; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#board, #ring { touch-action: none; cursor: pointer; user-select: none; -webkit-user-select: none; } #all { cursor: pointer; touch-action: pan-y; }
+/* on a narrow screen the board comes first, then the controls */
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 10px; } .duo { display: contents; }
+  #board, #ring { max-height: 330px; } .controls { order: 1; } .late { order: 2; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Which primes turn a quarter</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="ctl"><span id="lp">Prime</span><div class="seg" id="segP" role="group" aria-labelledby="lp"></div></div>
+    <div class="ctl"><span id="ls">Step</span><div class="seg" role="group" aria-labelledby="ls"><button type="button" id="bLess" aria-label="A step one less">−</button><button type="button" id="bMore" aria-label="A step one more">+</button></div></div>
+    <div class="ctl"><span id="lt">Turn</span><div class="seg" role="group" aria-labelledby="lt"><button type="button" id="bTurn">A quarter</button></div></div>
+    <div class="ctl"><span id="lg">Try every step</span><div class="seg" role="group" aria-labelledby="lg"><button type="button" id="bPlay">Stop</button></div></div>
+  </div>
+
+  <div class="duo">
+    <div class="figure"><svg id="board" viewBox="0 0 400 400" tabindex="0" role="slider" aria-valuemin="1" aria-label="A board with one counter in every row, each so many squares on from the one in the row below. Turned a quarter round home, the counters land in the holes they left, or beside them. Press a square to have a counter stand there"></svg></div>
+    <div class="figure late"><svg id="ring" viewBox="0 0 400 400" role="img" aria-label="The steps there are, in a ring, home at the top. Two strides of the step chosen have to end half way round, at the square mark. Where there is a place a quarter of the way round they can"></svg></div>
+  </div>
+  <div class="figure late"><svg id="all" role="img" aria-label="A row for each prime, a dot for each step. The large dots are the steps that come back after a quarter turn: two, one, or none. Beside each row is its one relation, a in blue and b in red, or nothing. Press a dot to try it"></svg></div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // WHICH PRIMES TURN A QUARTER (25 Dec 2026, Tom: "continue making demos for the harder to understand claims and concepts of the papers.", then "yes" to
+  // the next two; plans/claim-demos.md, section 8).  R1776, on R1775, R1777, R1781: a prime has a prime ratio exactly when its ring of turnings holds a quarter turn.
+  // The board: a counter in every row, each x squares on from the one in the row below, counted round after p.  So the counters are the places (c, r) with c = x·r at the prime p.  Turn them all a
+  //   quarter round home and (c, r) goes to (−r, c), which has a counter only where x·x = −1 at p.  Then they all land in the holes they left.
+  //   The cell of the pattern always holds p squares.  It is a square itself only when the pattern comes back, and its side is then a across and b up, the one relation with a² + b² = p.
+  // The ring: the p − 1 steps in one cycle, each the last times g, the least g that gets to them all (which g is only how it is drawn).  x·x = −1 says that two strides of x end half way
+  //   round.  So there has to be a place a quarter of the way round, and there is only where 4 divides p − 1.  Every odd prime has the half turn: turn twice and any pattern comes back.
+  // The rows: every step of every prime to 61 at once.  Two steps come back, x and p − x, b/a and a/b, one relation read from its two ends; or none.  2 has one, the nexus, its own mirror.
+  // All of it is classical (Fermat; Euler; Gauss 1801, 1832), the board too: weavers' "square satins", which Lucas worked in 1867 (told by later papers; not read).  Only the reading is the paper's.  Nothing here is evidence about the world.
+  var $ = function (id) { return document.getElementById(id); }, css = function (v) { return 'var(' + v + ')'; }, f1 = function (x) { return x.toFixed(1); };
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches, q = new URLSearchParams(location.search);
+  var PRIMES = [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61], CHIPS = PRIMES.slice(0, 10), st = { p: 7, x: 2, q: 0, u: 1, on: false, wait: 0 };       // q: quarters turned, u: how far through the last
+  function mod(a, p) { return ((a % p) + p) % p; }
+  function comes(p, x) { return mod(x * x + 1, p) === 0; }                                  // does the pattern come back after a quarter
+  function inverse(r, p) { for (var k = 1; k < p; k++) if (mod(k * r, p) === 1) return k; return 1; }
+  function order(p) { for (var g = 1; g < p; g++) { var o = [], y = 1; do { o.push(y); y = mod(y * g, p); } while (y !== 1 && o.length < p); if (o.length === p - 1) return o; } return [1]; }
+
+  // the shortest way from one counter to another, and the shortest that does not lie along it: the sides of the cell
+  function cell(p, x) { var all = []; for (var r = 0; r <= p; r++) { var c = mod(x * r, p); [c, c - p].forEach(function (d) { if (d || r) all.push([d, r]); }); }
+    all.sort(function (a, b) { return a[0] * a[0] + a[1] * a[1] - b[0] * b[0] - b[1] * b[1] || b[0] - a[0]; }); var u = all[0], v = null; for (var i = 1; i < all.length && !v; i++) if (Math.abs(u[0] * all[i][1] - u[1] * all[i][0]) === p) v = all[i];
+    if (u[0] < 0 && v[0] > 0 && v[0] * v[0] + v[1] * v[1] === u[0] * u[0] + u[1] * u[1]) { var t = u; u = v; v = t; } return [u, v]; }
+  function relation(p, x) { if (!comes(p, x)) return null; var u = cell(p, x)[0]; return [u[0], u[1]]; }
+
+  // ── THE BOARD ──
+  var B = $('board');
+  function across(p) { var n = Math.max(11, Math.min(31, 2 * p + 1)); return n; }
+  function drawBoard() { var p = st.p, n = across(p), s = 400 / n, h = (n - 1) / 2, o = '<defs><clipPath id="in"><rect width="400" height="400" rx="4"/></clipPath></defs><g clip-path="url(#in)"><rect width="400" height="400" fill="' + css('--panel') + '"/>', far = Math.ceil(h * 1.45), X = function (c) { return 200 + c * s; }, Y = function (r) { return 200 - r * s; }, R = s * 0.32;
+    var good = comes(p, st.x), C = cell(p, st.x), u = C[0], v = C[1], grid = ''; for (var i = 0; i <= n; i++) grid += 'M' + f1(i * s) + ' 0V400M0 ' + f1(i * s) + 'H400';
+    o += '<path d="M200 200L' + f1(X(u[0])) + ' ' + f1(Y(u[1])) + 'L' + f1(X(u[0] + v[0])) + ' ' + f1(Y(u[1] + v[1])) + 'L' + f1(X(v[0])) + ' ' + f1(Y(v[1])) + 'Z" fill="' + css('--faint') + '"/><path d="' + grid + '" stroke="' + css('--hair') + '" stroke-width="1"/>';
+    o += '<path d="M200 200L' + f1(X(u[0])) + ' ' + f1(Y(u[1])) + 'L' + f1(X(u[0] + v[0])) + ' ' + f1(Y(u[1] + v[1])) + 'L' + f1(X(v[0])) + ' ' + f1(Y(v[1])) + 'Z" fill="none" stroke="' + css(good ? '--fg' : '--line') + '" stroke-width="' + (good ? 3 : 1.6) + '" stroke-linejoin="round"/>';
+    if (good) o += '<path d="M200 200H' + f1(X(u[0])) + '" stroke="' + css('--a') + '" stroke-width="5" stroke-linecap="round"/><path d="M' + f1(X(u[0])) + ' 200V' + f1(Y(u[1])) + '" stroke="' + css('--b') + '" stroke-width="5" stroke-linecap="round"/>';
+    var still = st.u >= 1, a = Math.PI / 2 * (st.q - 1 + st.u * st.u * (3 - 2 * st.u)), ca = Math.cos(a), sa = Math.sin(a), holes = '', dots = '', astray = ''; if (!st.q) { ca = 1; sa = 0; }
+    for (var r = -far; r <= far; r++) for (var c = -far; c <= far; c++) if (mod(c - st.x * r, p) === 0) { if (Math.abs(c) <= h && Math.abs(r) <= h) holes += '<circle cx="' + f1(X(c)) + '" cy="' + f1(Y(r)) + '" r="' + f1(R * 1.12) + '"/>';
+      var x = c * ca - r * sa, y = c * sa + r * ca; if (Math.abs(x) > h + 1 || Math.abs(y) > h + 1 || (!c && !r)) continue; var lands = !still || mod(Math.round(x) - st.x * Math.round(y), p) === 0, d = '<circle cx="' + f1(X(x)) + '" cy="' + f1(Y(y)) + '" r="' + f1(R) + '"/>'; if (lands) dots += d; else astray += d; }
+    B.innerHTML = o + '<g fill="' + css('--panel') + '" stroke="' + css('--line') + '" stroke-width="1.6">' + holes + '</g><g fill="' + css('--fg') + '">' + dots + '</g><g fill="' + css('--line') + '">' + astray + '</g><circle cx="200" cy="200" r="' + f1(R * 1.1) + '" fill="' + css('--panel') + '" stroke="' + css('--fg') + '" stroke-width="' + f1(Math.max(2, s * 0.11)) + '"/></g>';
+    B.setAttribute('aria-valuemax', p - 1); B.setAttribute('aria-valuenow', st.x); }
+
+  // ── THE RING OF STEPS ──
+  var G = $('ring'), RAD = 150;
+  function spot(k, m, r) { var a = 2 * Math.PI * k / m; return [200 + RAD * r * Math.sin(a), 200 - RAD * r * Math.cos(a)]; }
+  function xy(p) { return f1(p[0]) + ' ' + f1(p[1]); }
+  function drawRing() { var p = st.p, m = p - 1, O = order(p), k = O.indexOf(st.x), good = comes(p, st.x), back = O.indexOf(p - 1), o = '<circle cx="200" cy="200" r="' + RAD + '" fill="none" stroke="' + css('--hair') + '" stroke-width="2"/>', r = Math.max(3, Math.min(8, 300 / m));
+    [0.25, 0.5, 0.75].forEach(function (t) { o += '<path d="M' + xy(spot(t, 1, 1.09)) + 'L' + xy(spot(t, 1, 1.24)) + '" stroke="' + css('--line') + '" stroke-width="3"/>'; });
+    for (var i = 0; i < m; i++) { var P = spot(i, m, 1); if (i) o += '<circle cx="' + f1(P[0]) + '" cy="' + f1(P[1]) + '" r="' + f1(r) + '" fill="' + css('--line') + '" opacity="0.75"/>'; }
+    var H = spot(back, m, 1), w = r + 6; o += '<rect x="' + f1(H[0] - w) + '" y="' + f1(H[1] - w) + '" width="' + f1(2 * w) + '" height="' + f1(2 * w) + '" rx="3" fill="' + css('--panel') + '" stroke="' + css('--fg') + '" stroke-width="2.5"/>' + (back ? '<circle cx="' + f1(H[0]) + '" cy="' + f1(H[1]) + '" r="' + f1(r) + '" fill="' + css('--line') + '" opacity="0.75"/>' : '');
+    var A = spot(0, m, 1), M = spot(k, m, 1), Z = spot(2 * k, m, 1);
+    if (k) o += '<path d="M' + xy(A) + 'L' + xy(M) + 'L' + xy(Z) + '" fill="none" stroke="' + css('--fg') + '" stroke-width="' + (good ? 5 : 3) + '" stroke-linejoin="round" stroke-linecap="round"' + (good ? '' : ' opacity="0.55"') + '/>';
+    if (back || k) o += '<circle cx="' + f1(A[0]) + '" cy="' + f1(A[1]) + '" r="8" fill="' + css('--panel') + '" stroke="' + css('--fg') + '" stroke-width="4"/>'; else o += '<circle cx="' + f1(A[0]) + '" cy="' + f1(A[1]) + '" r="6.5" fill="' + css('--panel') + '" stroke="' + css('--fg') + '" stroke-width="4"/>';
+    if (k) o += '<circle cx="' + f1(M[0]) + '" cy="' + f1(M[1]) + '" r="' + f1(r + 3) + '" fill="' + css('--fg') + '" stroke="' + css('--panel') + '" stroke-width="2"/>' + (mod(2 * k, m) ? '<circle cx="' + f1(Z[0]) + '" cy="' + f1(Z[1]) + '" r="' + f1(r) + '" fill="' + css('--fg') + '" stroke="' + css('--panel') + '" stroke-width="1.5"/>' : '');
+    G.innerHTML = o; }
+
+  // ── EVERY STEP OF EVERY PRIME ──
+  var E = $('all'), W = 860, ROW = 17, BAR = 150, BAND;
+  function wide() { return E.parentNode.clientWidth < 560; }
+  function drawAll() { W = wide() ? 420 : 860; BAR = wide() ? 84 : 150; ROW = wide() ? 18 : 17; BAND = W - BAR - 34; var H = PRIMES.length * ROW + 6, o = ''; E.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+    PRIMES.forEach(function (p, i) { var y = 3 + (i + 0.5) * ROW, here = p === st.p, rel = null, x0 = W - BAR - 4; if (here) o += '<rect x="0" y="' + f1(y - ROW / 2) + '" width="' + W + '" height="' + ROW + '" rx="4" fill="' + css('--faint') + '"/>';
+      for (var x = 1; x < p; x++) { var good = comes(p, x), cx = 8 + BAND * x / p; if (good && (!rel || (here && x === st.x))) rel = relation(p, x); o += '<circle cx="' + f1(cx) + '" cy="' + f1(y) + '" r="' + (good ? 5.5 : wide() ? 1.4 : 2.1) + '" fill="' + css(good ? '--fg' : '--line') + '"/>'; if (here && x === st.x) o += '<circle cx="' + f1(cx) + '" cy="' + f1(y) + '" r="7.6" fill="none" stroke="' + css('--fg') + '" stroke-width="1.8"/>'; }
+      if (rel) { var cut = BAR * rel[0] / (rel[0] + rel[1]); o += '<rect x="' + x0 + '" y="' + f1(y - 5) + '" width="' + f1(cut) + '" height="10" fill="' + css('--a') + '"/><rect x="' + f1(x0 + cut) + '" y="' + f1(y - 5) + '" width="' + f1(BAR - cut) + '" height="10" fill="' + css('--b') + '"/>'; if (rel[0] === rel[1]) o += '<path d="M' + f1(x0 + cut) + ' ' + f1(y - 8) + 'l7 8l-7 8l-7 -8z" fill="' + css('--nexus') + '" stroke="' + css('--panel') + '" stroke-width="1.5"/>'; }
+      else o += '<rect x="' + x0 + '" y="' + f1(y - 4.5) + '" width="' + BAR + '" height="9" fill="none" stroke="' + css('--hair') + '" stroke-width="1"/>'; });
+    E.innerHTML = o; }
+
+  // ── THE CONTROLS ──
+  $('segP').innerHTML = CHIPS.map(function (p) { return '<button type="button" data-v="' + p + '">' + p + '</button>'; }).join('');
+  function draw() { drawBoard(); drawRing(); drawAll(); Array.prototype.forEach.call($('segP').children, function (b) { b.setAttribute('aria-pressed', String(+b.dataset.v === st.p)); }); $('bLess').disabled = $('bMore').disabled = st.p === 2; }
+  function set(p, x) { st.p = p; st.x = p === 2 ? 1 : Math.max(1, Math.min(p - 1, x)); st.q = 0; st.u = 1; st.wait = 0; draw(); }
+  function turn() { st.q++; st.u = calm ? 1 : 0; st.wait = 0; drawBoard(); begin(); }
+  function pace() { return Math.max(300, Math.min(900, 7000 / st.p)); }                      // a prime's steps are all tried in about the same time
+  var going = false, last = 0; function begin() { if (!going) { going = true; last = 0; requestAnimationFrame(tock); } }
+  function tock(t) { var d = last ? Math.min(60, t - last) : 0; last = t; if (st.u < 1) { st.u = Math.min(1, st.u + d / (st.on ? pace() * 0.6 : 900)); drawBoard(); }
+    else if (st.on) { st.wait += d; if (!st.q) { if (st.wait > pace() * 0.25) turn(); } else if (st.wait > (comes(st.p, st.x) ? 2400 : pace() * 0.35)) { if (comes(st.p, st.x) || st.x === st.p - 1) { var i = CHIPS.indexOf(st.p); set(CHIPS[(i + 1) % CHIPS.length], 1); } else set(st.p, st.x + 1); } }
+    if (st.on || st.u < 1) requestAnimationFrame(tock); else going = false; }
+  function run(yes) { st.on = yes; st.wait = 0; $('bPlay').textContent = yes ? 'Stop' : 'Play'; if (yes) begin(); }
+  function step(d) { run(false); set(st.p, mod(st.x - 1 + d, st.p - 1) + 1); }
+  $('segP').addEventListener('click', function (e) { var v = +e.target.dataset.v; if (v) { run(false); set(v, v === st.p ? st.x : Math.min(2, v - 1)); } });
+  $('bLess').addEventListener('click', function () { step(-1); }); $('bMore').addEventListener('click', function () { step(1); });
+  $('bTurn').addEventListener('click', function () { run(false); turn(); }); $('bPlay').addEventListener('click', function () { if (!st.on) { st.q = 0; set(st.p, 1); } run(!st.on); });
+  function hold(el, to) { var on = false; el.addEventListener('pointerdown', function (e) { on = true; run(false); try { el.setPointerCapture(e.pointerId); } catch (_) {} e.preventDefault(); to(e); }); el.addEventListener('pointermove', function (e) { if (on) to(e); }); ['pointerup', 'pointercancel'].forEach(function (k) { el.addEventListener(k, function () { on = false; }); }); }
+  function at(el, e) { var m = el.getScreenCTM(); return [(e.clientX - m.e) / m.a, (e.clientY - m.f) / m.d]; }
+  hold(B, function (e) { var P = at(B, e), s = 400 / across(st.p), c = Math.round((P[0] - 200) / s), r = Math.round((200 - P[1]) / s), p = st.p; if (mod(r, p) === 0 || mod(c, p) === 0) return; var x = mod(c * inverse(mod(r, p), p), p); if (x !== st.x || st.q) set(p, x); });       // p being prime, any square off home's own row and column can have one
+  hold(G, function (e) { var P = at(G, e), O = order(st.p), m = O.length, k = Math.round(Math.atan2(P[0] - 200, 200 - P[1]) / (2 * Math.PI) * m); var x = O[mod(k, m)]; if (x !== st.x || st.q) set(st.p, x); });
+  E.addEventListener('click', function (e) { var P = at(E, e), i = Math.floor((P[1] - 3) / ROW), p = PRIMES[Math.max(0, Math.min(PRIMES.length - 1, i))]; run(false); var x = P[0] > W - BAR - 12 ? (function () { for (var k = 1; k < p; k++) if (comes(p, k)) return k; return 1; })() : Math.round((P[0] - 8) / BAND * p); set(p, x); });
+  B.addEventListener('keydown', function (e) { if (e.key === 'ArrowRight' || e.key === 'ArrowUp') step(1); else if (e.key === 'ArrowLeft' || e.key === 'ArrowDown') step(-1); else if (e.key === 'Enter' || e.key === ' ') { run(false); turn(); } else return; e.preventDefault(); });
+  window.addEventListener('resize', drawAll);
+
+  var p = +q.get('p'), x = +q.get('x'); if (PRIMES.indexOf(p) < 0) p = 5; set(p, x || (q.get('go') === '0' ? 2 : 1)); if (q.get('turn')) { st.q = +q.get('turn') || 0; drawBoard(); }
+  run(!calm && q.get('go') !== '0');
+  window.__quarter = { state: st, set: set, turn: turn, comes: comes, relation: relation, cell: cell, order: order, run: run, PRIMES: PRIMES };
+})();
+</script>
+</body>
+</html>
