@@ -50,8 +50,9 @@ times the thing's own move:
 | 10 | 3.387 | 3.393 ± 0.017 |
 | 30 | 5.608 | 5.593 ± 0.042 |
 
-(How far home is from the thing, root mean square, in m.) So a lean narrower than the thing's own move is as good as
-sharp, within a twentieth. What a wide lean costs is only that home stands farther off.
+(How far home is from the thing, root mean square, in m.) A lean a third as wide as the
+thing's own move costs a twentieth against sharp, and one as wide as that move about a quarter. What a wide lean costs
+is only that home stands farther off.
 
 ## What does need it
 
