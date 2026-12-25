@@ -11152,6 +11152,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   writing's limit and, through the cycle's own time to win back the level below, can move the depth a level. The two
   rates were read in different months. CLAUDE.md's R1810 line and the full rule changed; §4's sentence, which says what
   run 4 found, stands. No new number (R1698).
+  Extended 25 Dec 2026 (Tom, of the sentence offered in the chain's thirteenth update, "Add and record"): which depth
+  the cycle settles at is told by its own time to win back the level below, not by the day; read once a second over half
+  a year and more of 2024 at Boulder and Fredericksburg, the field holds it near 10, a level shallower than at ten a
+  second, the two rates read in different months (BYT run 5, `plans/byt-plan.md`). §4, C4.32; the full rule notes it;
+  CLAUDE.md's R1810 line, corrected the same day, unchanged. No new number (R1698).
 - **R1809** (24 Dec 2026; Tom: "what if every relation space needs a reader that writes it.  every read is throttled to
   a k so that j is not distorted more than allowed by the aggregation.", offered 23 Dec and held; of the split offered
   after the chain was brought up to date, "split it"; of the wording offered, "Add and record"). Ruled as a conditional.
@@ -13902,6 +13907,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **R1810 extended: the cycle's own time, not the day** (25 Dec 2026; Tom, of the sentence offered in the chain's
+  thirteenth update, "Add and record"): §4 "Whether K is too small is physics' to say" adds that which depth the cycle
+  settles at is told by its own time to win back the level below, not by the day, the field read once a second holding
+  it near 10, a level shallower than at ten a second; C4.32; recorded under R1810, no new number.
 - **The chain brought up to date a thirteenth time** (25 Dec 2026; Tom: "Fix and update";
   `plans/written-levels.md`): after BYT run 5; step 6 moved (where the cycle settles is told by its own time to win back
   the level below, not by the day: once a second over half a year and more, near 10, where the day gives 11); the
