@@ -1,0 +1,19 @@
+Steps halved, Jupiter's kick changes by 7e-04 of its largest. Today's wait 75.3 years; the passage at longitude 306
+J kick from -1.13 to 1.29, spread 0.73, in thousandths of one over the half-length
+S kick from -0.18 to 0.16, spread 0.12, in thousandths of one over the half-length
+The next wait less the last, in years, by where Jupiter stands past the place of the passage: 0:-0.02 20:-0.40 40:-0.76 60:-1.06 80:-1.31 100:-1.52 120:-1.74 140:-2.10 160:-2.60 180:0.47 200:2.25 220:2.10 240:1.80 260:1.56 280:1.32 300:1.05 320:0.73 340:0.37
+S, how much the next place answers to this one: under 0 (brought back) at 0.88 of the places, from -0.91 to 8.0; within 0 and -4 at 0.88
+A small gap doubles 0.22 times a passage over the first 28 (Jupiter alone; the middle of 4000 starts; nine in ten -0.02 to 0.58)
+Made comets that came back 30 times: 480 of 480
+  side                     middle   1.00   95 in 100 from   0.89 to   1.00
+  corr                     middle   0.99   95 in 100 from   0.97 to   0.99
+  kept wait alone          middle   1.70   95 in 100 from   1.42 to   1.96
+  even waits               middle   1.31   95 in 100 from   0.90 to   3.56
+  kept and Jupiter         middle   0.27   95 in 100 from   0.22 to   0.43
+  kept, Jupiter, Saturn    middle   0.13   95 in 100 from   0.03 to   0.33
+  Jupiter alone            middle   1.26   95 in 100 from   0.90 to   3.56
+  passages told ahead      middle  10.00   95 in 100 from   6.00 to  19.34
+  all three over kept wait alone    middle 0.08   95 in 100 under 0.18, 97.5 under 0.19
+  all three over even waits         middle 0.07   95 in 100 under 0.21, 97.5 under 0.23
+  all three over Jupiter alone      middle 0.07   95 in 100 under 0.22, 97.5 under 0.26
+  all three over kept and Jupiter   middle 0.47   95 in 100 under 0.86, 97.5 under 0.91
