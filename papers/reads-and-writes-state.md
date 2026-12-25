@@ -56,7 +56,7 @@ Before taking a number, check it is free: `grep -c '\*\*R1234\*\*' papers/serial
 - **Its reader** is an AI model that evaluates it or iterates on it (23 Dec 2026, Tom: "ai is the audience so they can
   evaluate and iterate on it."). The paper's "For the reader" says so at the top, and the claims page serves the
   evaluator. Every part's claims are on it: the opening's and
-  Part I's 189 rows, Parts II and III's and the Closing's 130.
+  Part I's 192 rows, Parts II and III's and the Closing's 130.
 - **Its last stock-take** is `plans/stock-take-4-dec-2026.md` (23 Dec 2026).
 
 ## What is put in
@@ -119,6 +119,9 @@ Each was looked for and is kept as a limit, not closed.
   forty-fifth of the move's mean square (R1854, R1857), though home is then off by up to three times as much if the
   thing mostly rests, and the mean of many steps does it with fewer bits a read (C5.49). How small is enough is not
   told.
+- What is kept helps only while home is nearly right. On measured swings, home fixed and the pace timed there and back,
+  waits set by the places kept do better than waits set beforehand with home within about a twentieth of how wide it
+  swings to a side, and not past it (C5.59). No whole byte has been had from a measured swing.
 - A facing is bookkeeping (R1817). No read holds how many facings there are or how they are packaged: kept reads tell
   the count, at least n of them, only as finely as the loss allows, K growing as √n to tell it (R1808), and none tell
   the packaging, which is in the key kept with them (R1807, R1823).

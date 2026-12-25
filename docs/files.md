@@ -22,6 +22,12 @@ is told as a held one, K without end; 1% off that K is about 103, and read twice
 worst there is. So what holds still is a thing and a way of reading it. It says what the page demonstrates and what it does
 not, SWB's mixed answer among it. Nothing in the paper was changed.
 
+*`plans/place-or-sum.md`, `runs/place-or-sum/check.py`* (25 Dec 2026, Tom: "yes, work out place versus sum"): what the write gets from
+keeping one place of the K and not an amount. Small knocks never move a kept place, however many (exact), and a sum gathers every
+one. So the quantization loss is paid once, against something at every knock; the place has to be over about 3½ knocks wide and
+settled again at every act; it does nothing against one large knock. Depth comes from the handing on, and the place makes it
+last. Classical (Shannon's repeaters); ours is only which part of the write does which. A wording offered; the paper unchanged.
+
 *`plans/loss.md`, `runs/loss/check.py`* (25 Dec 2026, Tom: "yes, look for the loss"): the comet of `cmt-plan.md` with a share lost at
 each act. Mercury's turning is one: the Sun straightens its long axis mostly at the closest passage (0.87 of it in a third of the
 time), the spin keeps what is left, and a little is lost inside each round, so it has closed in. It keeps one of its two alike
@@ -56,7 +62,7 @@ nobody put right. Five predictions, S1 to S5: a there-and-back halves the miss, 
 pays once the pace is right. All five stand, S4 by a hair: 5.5 of 512 there and back, 28.1 by one crossing, 12.8 by three. One by
 one, keeping wins on the seven swings whose home was within about a twentieth of the width and loses on most of the rest; `home_off.py` works
 the same limit out for a perfect swing, 4 to 5 hundredths at eight reads, and with home put right (`run3_even.py`) keeping wins on all twelve
-that have room. Their md5s are in the script.
+that have room. In the paper since the same day (Tom: "yes, add the passage to section 5"): §5 "A swing read so", C5.58 and C5.59. Their md5s are in the script.
 Runs 4 and 5 (the same day; Tom: "yes, run the crane test"; `run4.py`, `run5.py`, `run4_after.py`, `run5_after.py` and their
 outputs): a load under a gantry crane, left swinging when the trolley stops (AlSaibie, Alfares and Alhazza, Zenodo 23877854,
 CC BY 4.0). A poor clock alone favours a there-and-back, so the middle was put off on purpose. Run 4, the short pendulum, is
@@ -190,6 +196,11 @@ seconds.
 ideas.    use that session for ideas.").* K held, and the next read when the thing has gone one place from home. The
 first page's third clause is then kept at any K with no beat, size or share put in, and the record is the same at any
 pace. A thing that holds still is told no closer than a place. Six seconds.
+
+*`plans/one-write.md`, `runs/one-write/check.py` (25 Dec 2026, Tom: "yes, look for the rule").* One write for a thing
+that moves and one that holds still: a read at a beat or a leaving, whichever is first, and the next places as wide as
+home has gone since the last beat. With no beat none can. It is no better read for read than the first page's; what it
+shows is that a beat is for rests alone. Two seconds.
 
 *`plans/one-rule.md`, `runs/one-rule/check.py`, `runs/one-rule/rests.py` (25 Dec 2026, Tom: "Work out one rule").* One
 rule for the write's places that suits a thing that holds still and one that moves: half as wide as home's last step,

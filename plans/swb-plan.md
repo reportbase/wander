@@ -589,6 +589,10 @@ other. Keeping then misses less than waits set beforehand in all twelve that hav
 had lost from the app's zero all win. So what cost them was home and not the camera, as the perfect swing had said. The even line is known only from the
 whole swing, so this is a floor and no way of reading.
 
+**In the paper** (25 December 2026; Tom: "yes, add the passage to section 5"): *Reads and Writes* §5 "A swing read so", C5.58 and
+C5.59, from runs 1, 3 and 5. Its crane figures are for the swings that could be read both ways (34 and 44), so the narrower ones miss by 3.7 and 7.4
+and not run 5's 3.4 and 7.3, which are over all 66.
+
 ### The reader's own middle (25 December 2026; Tom, asked whether to work out if a reader can put its own middle right from the long and short crossings: "yes, work it out"; written and pushed before any recording was scored this way)
 
 **In short.** *Can it?* Yes, and with no size and no angle. Home off the middle makes the crossings long and short by turns. Their sum gives the

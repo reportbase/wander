@@ -697,6 +697,10 @@ under R1810. That is Tom's to rule; until then the paper stands as ruled.
 **Added** (25 Dec 2026, Tom: "Add and record"): the §4 sentence in place of the open walk sentence, with C4.35, and
 the R1810 clause in CLAUDE.md and the full rule.
 
+**Withdrawn** (25 Dec 2026, Tom: "Fix and record", after BYT run 10): the added sentence and clause rested on
+Fredericksburg's 2024 read with local bursts in; cleaned, the field steps 1.22 a tenth of the rate, and walks read so
+step 0.63 to 1.00. §4 and R1810 now say so.
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous

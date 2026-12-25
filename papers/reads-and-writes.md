@@ -212,7 +212,7 @@ is worked out, and what is open. The open cells are where to push.
 | **A place kept, and the next read not taken from it** | A row of reads that stand alone. With their homes set beforehand, n of them tell a thing that holds still on a pair's ring to log₂ nK bits at most, where what is kept, setting each next read, gives a bit a read or more, without end. | §5, "What the next read is" (R1831); exact | What makes a next read start from what was kept, in general. A grain of dust and a layer that breaks each do it by a law of their own (§5; R1846, R1849). |
 | **K not free to change** from read to read | The step fitted in its place. At K = 2, each step half way between the last and the most the thing can move tells it, by the widest it can be out, as well as the whole record does, but that most is put in, or two shares are. | §5, "One rule for the step", "What could fit the step" (R1847, R1852); exact, the shares computed | What holds K where it is, for a thing. |
 | **K free to change, but with a most** | The same cycle while the thing's moves are large beside the narrowest place. Under that the clause cannot be kept, and the loss stops at the quantization loss of the most K. A home that steps less than half a place goes under it, at the price of the row above. | §5, "A most to K", "A part that is not fixed" (R1862); the floor exact, the rest computed | Whether anything goes from the one way to the other. |
-| **No beat between reads**, K held, and the next read when the thing has gone one place from home | Home goes that one place. For a thing that makes no jump the third clause is then kept at every K, a place being as wide as the step, and nothing of the thing's is put in. Home is never a whole place off, its steps are among the K, and the record is the same at any pace. At K = 2 the read comes at the nexus. What is kept is which end of the places next to home the thing has come to, and not which place it is in. A thing that holds still brings no read, and is told to a place and never closer. | §5, "When the thing has gone a place" (R1862, R1788); exact | Whether one rule can do this for a thing that moves and also close in on one that holds still. What in the world gives way just when a thing has gone a place, and keeps the side. |
+| **No beat between reads**, K held, and the next read when the thing has gone one place from home | Home goes that one place. For a thing that makes no jump the third clause is then kept at every K, a place being as wide as the step, and nothing of the thing's is put in. Home is never a whole place off, its steps are among the K, and the record is the same at any pace. At K = 2 the read comes at the nexus. What is kept is which end of the places next to home the thing has come to, and not which place it is in. A thing that holds still brings no read, and is told to a place and never closer. | §5, "When the thing has gone a place" (R1862, R1788); exact | One rule also closes in on a thing that holds still, but only with a beat (§5, "What a beat is for"). Open: what in the world gives way just when a thing has gone a place, and keeps the side. |
 | **Home does not stay between reads**, but takes its last step again | The same cycle, home's new step being its last and a correction. A thing that goes on evenly is told as one that holds still is, by about 0.85 of a bit a read by the half, where a thing that holds still has about a bit and a half if home stays. The next places have to be under ⅔ of the change in home's step, and not only no wider than it, so a ratio is put in. For a thing that moves by chance the loss is twice as large. | `runs/home-goes-on/check.py`, `plans/home-goes-on.md` (R1863); a steady move and the ⅔ exact, the closing in by the half argued, the rest computed | How far home should go on. Nothing in the write says, and which way suits hangs on how far a move is told by the last, which is paint. |
 | **Places wider than home's last step**, or a fixed part of it other than half, f times as wide | The same cycle up to any line under twice the step. By a fixed part it has a loss of about f²/12 of what the move takes for a small f, and somewhat more for a larger: about a tenth at f = 1, where a thing that holds still is told by a bit a read. At twice the step a thing that holds still need never be closed in on. With K the nearest whole number that comes sooner: from f = 1.6 on, K never leaves 2 once it is there. | §5, "K from home's last step", "Half the last step", "A part that is not fixed" (R1854, R1857, R1862); exact, the losses computed | What in the world keeps a next read's places within home's own step. Ripples under a wave are a fixed part of the water's stroke, which is not home's (§5, "Ripples under a wave"; R1855). |
 | **Places as wide as home's steps on the mean** over many reads, and not as the last | No more kept. The loss comes back between a twelfth and a ninth of what the move takes, or a little past, if no move is told by the ones before. A thing that holds still is told far more slowly, and a strict to and fro badly. For a thing that moves it does better than half the last step, bit for bit, by laws where no move is told by the ones before: about a third of the loss for much the same bits a read. Where few places are kept on each side of home it does better still. | §5, "The width by many steps", "Half the last step" (R1856, R1857); computed | None seen. Half the last step suits a thing that holds still and one that moves, where all the places are there. |
@@ -1694,15 +1694,15 @@ as one over the read rate, so the depth is the field's and the rate's together, 
 middle-latitude stations about 11 bits read ten times a second, 10 once a second and 9 once in ten seconds, the last two
 over the same months of 2024 and the first in another month, where a day's measure gives 11 and names no rate
 (`runs/byt/byt3.py`, `runs/byt/byt4.py`, `runs/byt/byt5b.py`, `runs/byt/byt6.py`). A storm takes the cycle down several
-levels at once, and it climbs back at its own pace, ten times as slowly at a tenth of the rate (`runs/byt/byt7.py`). At
-one station with no storm in the span, read at one act in one to thirty seconds, the depth steps 0.90 for each tenth of
-the rate, as a walk made of the field's own steps does, though the field's time in a slot does not shrink as a walk's
-does level by level (`runs/byt/byt8.py`). Of five physical systems looked at, two find their own count of places, a
-turning ring of fluid and a crystal's faces, and by different laws (`plans/own-k.md`). A sheet of small magnets is told
-by heat how fine a K it can hold, one over the spread as in the first model, but is handed its K by the crystal; a
-magnetic grain is handed its own; and a flow trapped round a ring keeps the times round and not a K. The point is a band
-in the ring of fluid: up to five counts of waves are steady at one setting, and which one it has depends on how it got
-there (von Larcher and Egbers 2005). All of it is known physics read in these terms.
+levels at once, and it climbs back at its own pace, ten times as slowly at a tenth of the rate (`runs/byt/byt7.py`).
+Read at one act in one to thirty seconds, the depth steps 1.22 for each tenth of the rate at one station once local
+bursts are taken out, and 1.27 at another with a storm in the span; a walk read so steps 0.6 to 1.0 from one step set to
+the next, so no one walk measures the step (`runs/byt/byt10.py`). Of five physical systems looked at, two find their own
+count of places, a turning ring of fluid and a crystal's faces, and by different laws (`plans/own-k.md`). A sheet of
+small magnets is told by heat how fine a K it can hold, one over the spread as in the first model, but is handed its K
+by the crystal; a magnetic grain is handed its own; and a flow trapped round a ring keeps the times round and not a K.
+The point is a band in the ring of fluid: up to five counts of waves are steady at one setting, and which one it has
+depends on how it got there (von Larcher and Egbers 2005). All of it is known physics read in these terms.
 
 *What makes a K found and not handed* (R1811). The two differ in what K is. A handed K is a whole number already in
 the law, as a crystal favours six directions: change the heat or the size and it stays six, held or washed out. A
@@ -2247,7 +2247,7 @@ each then tell 6 bits at most, and n bits need 2ⁿ/4 goes or more. With what is
 reads of one go do it. For sixteen bits that is 15 reads and 15 goes, against 16,384 goes with homes spread
 beforehand, or 15 reads and 32,767 goes with the waits doubled. So waiting saves reads, and only what is kept, setting
 the next home, saves both. The home has then to be placed as finely as the thing is to be told. What could place it,
-though no finer than one read, is the next passage's (R1833).
+though no finer than one read, is in "A home that is drawn", below (R1833).
 
 *The stretch in the world.* A thing that meets its like is related with itself, (a, b) going to (a² − b², 2ab).
 Machines built on that do the doubling at every cycle, near enough, whether or not anything is kept (Kuznetsov 2005,
@@ -2257,6 +2257,51 @@ stretch is uneven, so the even weight is not kept.
 
 *Fair bits do not show what is read.* Let each act of such a machine be knocked by about e. Its first place is told to
 a little short of log₂ 1/e bits, and every later act still leaves a fair bit, but of the knocks and not of the thing.
+
+**A swing read so** (R1832, R1836, R1864). What a kept place saves can be tried on a measured thing. A swing's height
+and rate go round the read's ring once a crossing of its middle, so home can stay at the middle of the path, and
+waiting does the turning. Take K = 2 and eight reads, and let each wait be a crossing and as much more or less as
+brings the middle of what the kept places leave to home. On a made swing that never dies down, its pace known, that
+leaves one place of 512 right round. With the waits set beforehand, whatever they are, no more than 32 can be told
+apart (exact; `runs/swing-byte/check.py`). So the swing turns by itself, and it is the keeping that tells it so
+finely.
+
+*The pace.* A measured swing gives no pace, so one has to be taken from its own crossings, and every wait is reckoned
+by it. If home is a little off the middle, crossings go long and short by turns, and a pace taken from the last one
+carries that into every wait after. Over two crossings, there and back, the long and the short cancel. That was
+foretold of thirteen string pendulums seen by a camera, none swinging over 19 degrees, with home where an app had put
+it (de Souza, Maia and de Andrade 2025), and it stands. By the pace of one crossing the middle miss is 28 places of
+the 512, there and back 5.5, and over three crossings 13, which is a longer timing but an odd one.
+
+*Home.* With the pace taken there and back, keeping tells the place more closely than waits set beforehand by the same
+pace, but only while home is nearly right. The middle miss, in places of 512, home's error given as a part of how wide
+it swings to a side; the crane's pace is by the last there-and-back, the pendulums' by the last five:
+
+| The swing | Home off by | Kept | Set beforehand |
+| --- | --- | --- | --- |
+| A load under a crane, six reads, 8 to 20 degrees | about 1/350 | 1.5 | 5.5 |
+| | 1/20, on purpose | 6.7 | 6.2 |
+| The same, 3 to 8 degrees | about 1/250 | 3.7 | 5.9 |
+| | 1/20, on purpose | 7.4 | 7.0 |
+| String pendulums, eight reads | under 1/20, seven of them | 2.8 | 4.4 |
+| | more, to about 1/5, six of them | 8.3 | 7.4 |
+
+The crane is AlSaibie, Alfares and Alhazza's (2026). That keeping does better with home right was foretold of its
+narrower swings, and of the thirteen pendulums taken together, where it stands at 0.82 of the other's miss. The split
+of the pendulums by how far home is off was made after the fact. But a perfect swing, its pace known, gives the same
+limit: at eight reads keeping stops doing better with home 4 to 5 hundredths off, and at six the two are nearly level
+from there to a tenth (computed; `runs/swb/home_off.py`). And with home put right, by a line known only from the whole
+swing, keeping does better in all twelve of the pendulums that have room for the reads. So it is home that sets the
+limit, and not the camera. Each wait set by a kept place is reckoned from home, so a home that is off comes back at
+every read. The pace asks for no middle, and the reads do.
+
+*What it leaves out.* No measured swing has given a whole byte. Its pace changes as it dies down: one read from 142
+degrees down (Kaheman and others 2022), by the pace of its last crossing, has the first 3 bits of 8 right at least
+half the time while it swings past 90 degrees, and the first 6 from 20 degrees to 8. No other from past 90 has been
+read. The reads were made afterward on recordings and are bookkeeping about them, not writes (R1746), and what in the
+world would set a wait by the place kept is not said. The usual account of a clock and an uneven beat gives every
+figure here. So none of it speaks for the series over that account, and no number is the series' own (R1698;
+`plans/swb-plan.md`).
 
 **A home that is drawn** (R1833). What keeps a place and what puts the next home there can be one thing, though only
 as finely as one read and with no jump. Say home is where something stands that yields to a push toward the thing, as
@@ -2432,14 +2477,48 @@ been changed too. What is kept is which end of the places next to home the thing
 place it is in, and something has to give way just then. A block dragged by a spring does (below, "A grain of dust").
 If where the thing stands is told with knocks, a tenth of a place does little harm, and at three tenths nearly all the
 acts are the knocks' (computed, at a hundred looks to a step). After a jump the read is the first page's again, with
-all the places there to be kept. Whether one rule closes in on a still thing and also keeps this for a moving one is
-open.
+all the places there to be kept. One rule can also close in on a still thing, but it needs a beat (the next passage).
 
 *Known.* A coder that sends a side when its input has gone a fixed step, with no clock, is asynchronous delta
 modulation, of the 1960s. That reads so taken do better than even ones for a thing that goes by chance is Åström and
 Bernhardsson's (2002), and records that nest are the crossing tree of Jones and Shen (2004). Three searches, summaries
 only. What is said here is where these stand in the read: the step is one of the K, and at K = 2 it ends at the nexus.
 No new number (R1698; `runs/when-it-leaves/check.py`; `plans/when-it-leaves.md`).
+
+**What a beat is for** (R1862, R1788). Can one rule follow a moving thing as the last passage does, and also close in
+on one that holds still? Not with no beat. A record that is the same at any pace is the same whether or not the thing
+rested on its way, so a rest leaves nothing in it (exact). Something has to go on while the thing does not. A beat
+will do.
+
+With a beat one rule does both, and it is the first page's third clause read a little more widely. A read comes at a
+beat, or as soon as the thing has gone one place from home, whichever is first. At a beat home goes to the middle of
+the place the thing is in, as on the first page, and at a leaving it goes the one place. *The next places are as wide
+as home has gone, at the farthest, since the last beat.* For a thing that makes no jump:
+
+- *A thing that holds still* is told by a bit at every beat, without end, and the loss goes to 0 (exact).
+- *Home is never more than a place off,* and the places are never more than six times as wide as the most the thing
+  covers in a beat (argued; the widest found was about twice).
+- *A rest is paid for when it ends.* The places double at each leaving, so a thing that goes on after ten beats at
+  rest brings some twelve reads in the first beat, after forty some forty-two, and then it is as before.
+- *No time is asked, only which came first,* a beat or a leaving. So the beats need not be even and their length need
+  not be known, and neither of a tick's two declarations is made (R1788). At rest K doubles at each beat, so it counts
+  them.
+
+So a beat is for rests and for nothing else. While the thing goes on without a jump, the order of the places it comes
+to is enough.
+
+*It is no better write.* The first page's is this rule with the leavings bringing no read and the places half as wide,
+and it does both things already, by reading at every beat. Worked to as many reads, home is off by about as much for a
+thing that goes by chance, 0.27 of what the move takes against 0.25, and by more for a steady one, 0.17 against 0.12.
+The loss is larger too, a twentieth to a fifth of what the move takes by the paths tried, against about a forty-fifth
+(computed). What is found is what the beat does there. If a thing at rest is seen with knocks, the places stop
+narrowing at 1.4 to 3 times the knocks' spread, the more the oftener it is looked at (computed).
+
+*What is put in* is a beat, and that a leaving brings a read. What in the world would do either is not said. It was
+worked on a line, for moves small beside the whole round, and K was not held to a whole number. Coders whose steps
+follow their own answers are old, and control by coarse readings has widths that narrow and widen by events. This rule
+was not found stated, on two searches, summaries only, which is thin (R1806). No new number (R1698;
+`runs/one-write/check.py`; `plans/one-write.md`).
 
 **A lean and the next places.** If an answer only leans, can home run away with its places taken from its own step? It
 hangs on whether the lean has a width of its own or goes with the places.
@@ -6055,6 +6134,8 @@ order, the map from the records and the checklist of what must survive are in `p
   systems. *Proceedings of the 41st IEEE Conference on Decision and Control*. (A search's summary only.)
 - Aldajani, M. A. and Sayed, A. H. (2001). A stable adaptive structure for delta modulation with improved performance.
   *Proceedings of ICASSP 2001*, 2621–2624. (Read.)
+- AlSaibie, A., Alfares, M. and Alhazza, K. (2026). *Experimental data: nonlinearity-compensating shapers for a damped
+  overhead crane*. Zenodo, doi:10.5281/zenodo.23877854. (The data read.)
 - Andersen, K. H., Abel, M., Krug, J., Ellegaard, C., Søndergaard, L. R. and Udesen, J. (2002). Pattern dynamics of
   vortex ripples in sand: nonlinear modeling and experimental validation. arXiv:cond-mat/0201529. (Read in part.)
 - Auradou, H., Drazer, G., Boschan, A., Hulin, J. P. and Koplik, J. (2006). Flow channeling in a single fracture
@@ -6067,6 +6148,8 @@ order, the map from the records and the checklist of what must survive are in `p
   rings with two order parameters. *Physical Review Letters* 97, 237002. (Opened as arXiv cond-mat/0608287.)
 - Chin, W., Jung, P. and Markowsky, G. (2019). A note on invariance of the Cauchy and related distributions
   (arXiv:1908.04006).
+- de Souza, M. P. M., Maia, J. G. and de Andrade, L. N. (2025). Pendulum Tracker – SimuFísica: a web-based tool for
+  real-time measurement of oscillatory motion. arXiv:2506.07301. (Read; the data, doi:10.5281/zenodo.15569631.)
 - Elias, P. (1975). Universal codeword sets and representations of the integers. *IEEE Transactions on Information
   Theory* 21(2), 194–203. (Not opened.)
 - Fort, E., Eddi, A., Boudaoud, A., Moukhtar, J. and Couder, Y. (2010). Path-memory induced quantization of classical
@@ -6082,6 +6165,8 @@ order, the map from the records and the checklist of what must survive are in `p
   109(9), 796–805. (The paper not opened; volume and pages checked, its result as later papers give it.)
 - Jones, O. D. and Shen, Y. (2004). Estimating the Hurst index of a self-similar process via the crossing tree. *IEEE
   Signal Processing Letters* 11(4), 416–419. (As a later paper gives it.)
+- Kaheman, K., Fasel, U., Bramburger, J. J., Strom, B., Kutz, J. N. and Brunton, S. L. (2022). The experimental
+  multi-arm pendulum on a cart. arXiv:2205.06231. (The data read, doi:10.5281/zenodo.6633719.)
 - Kieffer, J. C. (1982). Stochastic stability for feedback quantization schemes. *IEEE Transactions on Information
   Theory* 28(2), 248–254. (The abstract read.)
 - Lange, L. (1885). Ueber das Beharrungsgesetz. *Berichte der Königlich Sächsischen Gesellschaft der Wissenschaften,
