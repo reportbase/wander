@@ -34,7 +34,7 @@ its own long path and its own shape:
 
 The two shares lost are far larger than Mercury's, to make the run short. Peale (2005) worked the loss for Mercury itself: a
 free swing dies down in about 100,000 years, mostly by the liquid core rubbing on the shell and less by tides. That is about 5
-parts in a million each round, and very short beside the planet's age. What is seen fits. The swing the Sun forces each year
+parts in a million each round, and very short beside the planet's age. What is seen fits. The swing the Sun forces each round
 is 38.5 seconds of arc (Margot and others 2012), and what has been reported of slower ones is about 18 (a meeting abstract
 of 2025, unsettled). So the axis is within a minute of arc or so of its place.
 
@@ -80,8 +80,8 @@ told l/S of its move off: the less is lost, the better. One that moves by chance
 | 0.5 | 1.18 | 1.17 | 0.50 |
 | 1 | 1.15 | 1.00 | 1.00 |
 
-So R1863's two homes are the two ends of one row, and something in the world stands near each end of it that keeps nearly all:
-Mercury at five parts in a million.
+So R1863's two homes are the two ends of one row. The comet stands at the end where nothing is lost, and Mercury, at five parts
+in a million, close beside it.
 
 One thing differs from the write. R1863's home that goes on is also put right by the kept place itself, and so it closes in. Here
 only the going is put right, never the place, and so a loss is needed.
