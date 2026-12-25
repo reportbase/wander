@@ -10643,6 +10643,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1868** (25 Dec 2026; Tom, of the wording offered: "yes, record the ruling and add it to section 5"). **Home and
+  its last step tell where the thing is from here, and for that a record adds nothing: a knock to home and a move of
+  the thing leave the same record. A record tells where the thing is from something that stays put, closer the more
+  reads are kept, and that something has to be brought. It gains only while the thing moves less than home is knocked,
+  and only if it is weighed and not taken as sure.** In the paper "adds next to nothing", since the first page's write
+  is within a few parts in a hundred of the least there is. On R1845, R1867 and R1784. Classical, no source looked up.
+  `plans/two-writes.md`, `runs/two-writes/check.py`. No new number (R1698).
 - **R1867** (25 Dec 2026; Tom, of the wording offered: "yes, record the ruling and add it to section 5"). **Keeping
   one place of the K costs the quantization loss once. Keeping an amount costs something at every knock. So a kept
   place outlasts any number of small knocks, if it is wide against them and is settled again at every act; one large
@@ -15286,6 +15293,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1867 recorded** (25 Dec 2026; Tom: "yes, record the ruling and add it to section 5"): *Reads and Writes* §5 "What
   keeping a place is for" new, after "What a beat is for", and a sentence in the open question on what keeps a write;
   C5.61; Goodall 1948; the state page; both rules files; `plans/place-or-sum.md`, its source put right.
+- **R1868 recorded** (25 Dec 2026; Tom: "yes, record the ruling and add it to section 5"): *Reads and Writes* §5 "Two
+  writes, two questions" new, after "What keeping a place is for", and three passages named in the section's list;
+  C5.62; the state page; both rules files; `plans/two-writes.md`.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
