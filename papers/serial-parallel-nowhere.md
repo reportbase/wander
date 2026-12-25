@@ -11204,6 +11204,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   lower by 0.7 to 1.0 of a level, so the depth the cycle settles at is the field's and the rate's together, never the
   field's alone (BYT run 6, `plans/byt-plan.md`). §4, C4.33; CLAUDE.md's R1810 line and the full rule extended. No new
   number (R1698).
+  Rewritten 25 Dec 2026 (Tom: "Rule and record", of the rewrite drafted after "What do you think" and "Draft the
+  rewrite"): §4's four sentences on the Earth's field after the byte, added under this rule the same day after BYT runs
+  3 to 6, are replaced by one passage, with the storm of BYT run 7 as a clause; the fifteenth chain update's sentence is
+  not added as offered. Withdrawn from the paper's body, as R1235 asks: that the field has a depth of its own ("How deep
+  the field itself goes is set by its daily swing"); that read ten times as often the cycle "settles there" at the
+  field's depth; and that it settles "not the quarter of log₂ 10 deeper that a walk would". The last rested on taking 11
+  as the depth at one a second; BYT run 5 found 10 there, against which the walk's law gives 10.83 at ten a second, and
+  10.88 and 10.81 were measured; BYT run 6's step for a tenth of the rate, 0.71 and 1.00 (0.67 at Boulder outside the
+  storm, BYT run 7), lies about a walk's 0.83 too. So whether the field steps with the rate as a walk would is put as
+  open. C4.30 to C4.33 reworded, C4.34 added; CLAUDE.md's R1810 line and the full rule changed ("never apply a walk's
+  law to it" withdrawn for "whether a walk's law gives its step with rate is open"). No new number (R1698).
 - **R1809** (24 Dec 2026; Tom: "what if every relation space needs a reader that writes it.  every read is throttled to
   a k so that j is not distorted more than allowed by the aggregation.", offered 23 Dec and held; of the split offered
   after the chain was brought up to date, "split it"; of the wording offered, "Add and record"). Ruled as a conditional.
@@ -13954,6 +13965,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **R1810 rewritten: §4's field passage as one account** (25 Dec 2026; Tom: "Rule and record", of the rewrite drafted
+  after "What do you think" and "Draft the rewrite"): the four sentences on the Earth's field added to §4 that day are
+  replaced by one passage, the depth the field's and the rate's together, with the storm as a clause; withdrawn: the
+  field's own depth, "the cycle settles there", and "not the quarter of log₂ 10 deeper that a walk would", which runs 5
+  and 6 undo; whether the field steps with the rate as a walk would is put as open. C4.30 to C4.33 reworded, C4.34
+  added; CLAUDE.md's R1810 line and the full rule changed. No new number.
 - **The chain brought up to date a fifteenth time** (25 Dec 2026; Tom: "Update the chain"; `plans/written-levels.md`):
   after BYT run 7; step 6 moved (a storm costs the cycle levels at once and the climb back takes the cycle's own time,
   ten times as long at a tenth of the rate; outside a storm two stations drop alike, 0.67 and 0.71); a sentence offered

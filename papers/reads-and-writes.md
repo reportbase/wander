@@ -1671,17 +1671,15 @@ where one mean time to leave over all starts, set long by the humid ones, puts i
 (`runs/nts/nts5.py` to `nts7.py`). A measured stream holds a byte: the Earth's field, read once a second against its own
 size at middle and low latitudes, does not leave a byte's slot in a week, a storm included, and there the cycle's depth
 is set by how long it has written, 9 bits in the week; near the auroral zone the field moves more than a byte's slot
-within an hour and the cycle loses the byte for a day and more (`runs/byt/byt2.py`). How deep the field itself goes is
-set by its daily swing: the deepest slot that holds half the day's range, 11 bits at two middle-latitude stations and 10
-at a low-latitude one; the cycle, writing once a second, reaches that depth in about 25 days and is pushed back from it
-within hours, never holding deeper (`runs/byt/byt3.py`). Read ten times as often, the field brings the cycle to that
-depth ten times sooner, at the same pace in acts, and the cycle settles there, not the quarter of log₂ 10 deeper that a
-walk would; it reaches one level deeper only for hours (`runs/byt/byt4.py`). Which depth the cycle settles at is told by
-its own time to win back the level below, not by the day: read once a second over half a year and more, the field holds
-it near 10, a level shallower than at ten a second, though the two rates were read in different months
-(`runs/byt/byt5b.py`). Read on one span ten times less often, the same field holds the cycle lower by 0.7 to 1.0 of a
-level, so the depth the cycle settles at is the field's and the rate's together, never the field's alone
-(`runs/byt/byt6.py`). Of five physical systems looked at, two find their own count of places, a turning ring of fluid
+within an hour and the cycle loses the byte for a day and more (`runs/byt/byt2.py`). How deep the cycle settles on the
+field is set by how long the field stays in a slot against the cycle's own time to win back the level below, which goes
+as one over the read rate, so the depth is the field's and the rate's together, never the field's alone: at two
+middle-latitude stations about 11 bits read ten times a second, 10 once a second and 9 once in ten seconds, the last two
+over the same months of 2024 and the first in another month, where a day's measure gives 11 and names no rate
+(`runs/byt/byt3.py`, `runs/byt/byt4.py`, `runs/byt/byt5b.py`, `runs/byt/byt6.py`). A storm takes the cycle down several
+levels at once, and it climbs back at its own pace, ten times as slowly at a tenth of the rate (`runs/byt/byt7.py`).
+Whether the depth steps with the rate as a walk's would, a quarter of log₂ 10 for each tenth, is not settled: the steps
+measured are 0.7 to 1.0. Of five physical systems looked at, two find their own count of places, a turning ring of fluid
 and a crystal's faces, and by different laws (`plans/own-k.md`). A sheet of small magnets is told by heat how fine a K
 it can hold, one over the spread as in the first model, but is handed its K by the crystal; a magnetic grain is handed
 its own; and a flow trapped round a ring keeps the times round and not a K. The point is a band in the ring of fluid: up
