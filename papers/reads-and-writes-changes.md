@@ -1320,3 +1320,12 @@ asks more than the rule gives. It is now computed, 0.086 to 0.128 where no move 
 outside that for moves in a pattern. Also put right: that no rule can miss less than the move, that every read of a
 still thing leaves a bit, and the comparison with K = 2, which left out how many bits each has. The first page, its
 table, C5.43 and the state page follow. Goodman and Gersho 1974 is in the references. No premise moved.*
+
+*25 December 2026: R1854's own words now have the condition "if no move is told by the ones before" (Tom: "Yes, add
+the condition"). The paper had it already, and nothing in it is changed.*
+
+*25 December 2026: R1810 extended (Tom, of the sentence offered in the chain's thirteenth update, "Add and record"). §4
+"Whether K is too small is physics' to say" adds, after the field read ten times as often, that which depth the cycle
+settles at is told by its own time to win back the level below, not by the day: read once a second over half a year and
+more, the field holds it near 10, a level shallower than at ten a second, the two rates read in different months (BYT
+run 5). C4.32 added. The state page is unchanged: no premise, limit or item for Tom moved. No new number (R1698).*

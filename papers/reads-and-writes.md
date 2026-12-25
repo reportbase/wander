@@ -1632,36 +1632,38 @@ pieces are classical (the variance of a mix with unit weights; a 1/n share found
 assembly is not searched.
 
 **Whether K is too small is physics' to say** (R1810). Relation space makes no test (Tom: "geometry can't do any tests
-or logic itself.", geometry there being relation space's own and not Part II's). The stage is continuous and the K
-slots are discrete, and nothing in relation space holds one against the other. It fixes how much a read of K slots
-misses, the quantization loss, the same for everything read at that K; it cannot say that the loss is too much, or
-enough. Saying so takes a test, whether a write holds or an aggregate does, and a test is something that happens in
-the world. So the K at which a thing holds is that thing's. It is expected, and not shown, that it differs widely from
-one physical system to another (Tom: "it probably very different for different physical systems. each one finds that
-point itself, probably."), that some systems find their own K and others are handed it, and that the point may be a
-band that depends on the past. In the series' own models K is found, from the count of its own writes, and goes as one
-over the streams' jitter in one (§5a) and about as one over the root of their drift in another (`plans/owj-plan.md`),
-so with the test and the disturbance changed the law K follows changes too. Built bit by bit against a moving stream
-the K the cycle holds goes the same way (`runs/mby/mby.py`); on a measured one, the wind's direction at Jena, it is
-set by the stream's own times to leave a slot, written over its spells (`runs/mbm/mbm.py`, `mbm3.py`): the cycle's K
-on the wind, not the wind's. On the relative humidity there the spells are of where the stream stands: dry air leaves
-a slot four to nine times sooner than humid, and the law written over thirds of the humidity's own share meets the
-cycle at acts of 10 to 40 minutes, where one mean time to leave over all starts, set long by the humid ones, puts it
-0.14 to 0.29 bits too deep (`runs/nts/nts5.py` to `nts7.py`). A measured stream holds a byte: the Earth's field, read
-once a second against its own size at middle and low latitudes, does not leave a byte's slot in a week, a storm
-included, and there the cycle's depth is set by how long it has written, 9 bits in the week; near the auroral zone the
-field moves more than a byte's slot within an hour and the cycle loses the byte for a day and more
-(`runs/byt/byt2.py`). How deep the field itself goes is set by its daily swing: the deepest slot that holds half the
-day's range, 11 bits at two middle-latitude stations and 10 at a low-latitude one; the cycle, writing once a second,
-reaches that depth in about 25 days and is pushed back from it within hours, never holding deeper
-(`runs/byt/byt3.py`). Read ten times as often, the field brings the cycle to that depth ten times sooner, at the same
-pace in acts, and the cycle settles there, not the quarter of log₂ 10 deeper that a walk would; it reaches one level
-deeper only for hours (`runs/byt/byt4.py`). Of five physical systems looked at, two find their own count of places, a
-turning ring of fluid and a crystal's faces, and by different laws (`plans/own-k.md`). A sheet of small magnets is
-told by heat how fine a K it can hold, one over the spread as in the first model, but is handed its K by the crystal;
-a magnetic grain is handed its own; and a flow trapped round a ring keeps the times round and not a K. The point is a
-band in the ring of fluid: up to five counts of waves are steady at one setting, and which one it has depends on how
-it got there (von Larcher and Egbers 2005). All of it is known physics read in these terms.
+or logic itself.", geometry there being relation space's own and not Part II's). The stage is continuous and the K slots
+are discrete, and nothing in relation space holds one against the other. It fixes how much a read of K slots misses, the
+quantization loss, the same for everything read at that K; it cannot say that the loss is too much, or enough. Saying so
+takes a test, whether a write holds or an aggregate does, and a test is something that happens in the world. So the K at
+which a thing holds is that thing's. It is expected, and not shown, that it differs widely from one physical system to
+another (Tom: "it probably very different for different physical systems. each one finds that point itself, probably."),
+that some systems find their own K and others are handed it, and that the point may be a band that depends on the past.
+In the series' own models K is found, from the count of its own writes, and goes as one over the streams' jitter in one
+(§5a) and about as one over the root of their drift in another (`plans/owj-plan.md`), so with the test and the
+disturbance changed the law K follows changes too. Built bit by bit against a moving stream the K the cycle holds goes
+the same way (`runs/mby/mby.py`); on a measured one, the wind's direction at Jena, it is set by the stream's own times
+to leave a slot, written over its spells (`runs/mbm/mbm.py`, `mbm3.py`): the cycle's K on the wind, not the wind's. On
+the relative humidity there the spells are of where the stream stands: dry air leaves a slot four to nine times sooner
+than humid, and the law written over thirds of the humidity's own share meets the cycle at acts of 10 to 40 minutes,
+where one mean time to leave over all starts, set long by the humid ones, puts it 0.14 to 0.29 bits too deep
+(`runs/nts/nts5.py` to `nts7.py`). A measured stream holds a byte: the Earth's field, read once a second against its own
+size at middle and low latitudes, does not leave a byte's slot in a week, a storm included, and there the cycle's depth
+is set by how long it has written, 9 bits in the week; near the auroral zone the field moves more than a byte's slot
+within an hour and the cycle loses the byte for a day and more (`runs/byt/byt2.py`). How deep the field itself goes is
+set by its daily swing: the deepest slot that holds half the day's range, 11 bits at two middle-latitude stations and 10
+at a low-latitude one; the cycle, writing once a second, reaches that depth in about 25 days and is pushed back from it
+within hours, never holding deeper (`runs/byt/byt3.py`). Read ten times as often, the field brings the cycle to that
+depth ten times sooner, at the same pace in acts, and the cycle settles there, not the quarter of log₂ 10 deeper that a
+walk would; it reaches one level deeper only for hours (`runs/byt/byt4.py`). Which depth the cycle settles at is told by
+its own time to win back the level below, not by the day: read once a second over half a year and more, the field holds
+it near 10, a level shallower than at ten a second, though the two rates were read in different months
+(`runs/byt/byt5b.py`). Of five physical systems looked at, two find their own count of places, a turning ring of fluid
+and a crystal's faces, and by different laws (`plans/own-k.md`). A sheet of small magnets is told by heat how fine a K
+it can hold, one over the spread as in the first model, but is handed its K by the crystal; a magnetic grain is handed
+its own; and a flow trapped round a ring keeps the times round and not a K. The point is a band in the ring of fluid: up
+to five counts of waves are steady at one setting, and which one it has depends on how it got there (von Larcher and
+Egbers 2005). All of it is known physics read in these terms.
 
 *What makes a K found and not handed* (R1811). The two differ in what K is. A handed K is a whole number already in
 the law, as a crystal favours six directions: change the heat or the size and it stays six, held or washed out. A
