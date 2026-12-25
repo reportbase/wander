@@ -6,7 +6,8 @@ Script: `runs/j-write/check.py`.*
 
 **In short: it can.** J is made small against what the thing itself blurs between reads. The write can tell when that
 is so from the places it keeps, two at a time, with no size told to it. It settles where J is about a twenty-fifth of
-what the thing's own move takes, for a slow thing and a fast one alike.
+what the thing's own move takes, for a slow thing and a fast one alike, if their moves follow a bell. *(Checked from
+scratch by a second Claude the same day, and corrected: see "What the check changed".)*
 
 ## The fish eye, exactly
 
@@ -33,7 +34,10 @@ of 0.2:
 | 16 | 0.003 | 0.042 |
 | 32 | 0.001 | 0.040 |
 
-So K need be only so large, and how large is the thing's: about 1 over its move.
+So K need be only so large, and how large is the thing's: about 1 over its move. **This is for a home that goes to the
+middle of the last place kept.** At K = 2 a home that takes one step as large as the thing's own move misses 0.061 and
+not 0.221 (`runs/halvings/check.py`, E). So what a found K gains over the best of K = 2 is about a third of what is
+missed, and not the factor of 3.6 the table seems to show.
 
 ## How the write can tell
 
@@ -44,18 +48,19 @@ in a row, and they do test it.
 thing has stayed: take more places. If it is farther out, the thing has left: take fewer.*
 
 Take up and down by the same share, so that neither is preferred. Then K settles where the thing has stayed as often
-as it has left. There the two are level, and for small shares, exactly:
+as it has left. There the two are level, and for small shares and a bell's move, small against the ring:
 
 - a place is 0.69 of the thing's move wide, and K is 4.6 over its move;
-- J is 0.039 of M, whatever the move is.
+- J is 0.039 of M, however large or small the move.
 
 Run at moves of 0.2, 0.02 and 0.002, with a share of 1.5, K came out at 23, 259 and 1,971, and J at 0.060 of M each
-time. So the write misses 6% more than if K had no end, and it was told nothing.
+time. So the write misses 6% more than if K had no end, and it was not told the move.
 
 - **It follows.** When the move grew 16 times, K was within a half of its new size in five reads (run with down three
   times up).
-- **A thing that holds still** never leaves, so K grows at every read and J goes to 0. With doubling, 12 reads bring J
-  to 10⁻⁷. Only home and K are kept. (The last place alone, at one K, tells no more after the second read, R1836.)
+- **A thing that holds still** never leaves, so K grows at every read from the second and J goes to 0, for a share up
+  to 2 and sharp answers. With doubling, 12 reads bring J to 10⁻⁷. Only home and K are kept. (The last place alone, at
+  one K, tells no more after the second read, R1836.)
 - **An answer that leans** stops K too, where a place is about as wide as the lean. J is then a tenth or so of what
   the lean takes.
 
@@ -63,8 +68,10 @@ time. So the write misses 6% more than if K had no end, and it was told nothing.
 
 R1811 has a found K as what one amount is to another, with something against it on both sides. Here are both sides,
 for one thing. J pushes toward more places. The thing's own move, or its lean, pushes toward fewer. And R1845's and
-R1847's m, the size of the thing's move, need not be put in: K finds it. `plans/fit-step.md` found the same for the
-step at K = 2, the same day in another session. This is that rule said of K, and it says what the step was for: J.
+R1847's m, the size of the thing's move, need not be put in: K finds the move's usual size. (R1845 asks for the root
+of its mean square and R1847 for the most, and how those stand to the usual size turns on the law of moving.)
+`plans/fit-step.md` found the same for the step at K = 2, the same day in another session. This is that rule said of
+K, and it says what the step was for: J.
 
 It is also what Tom said on 24 December, that with K and J set by the physics "there is no free parameter, it's a
 closed mechanism".
@@ -72,21 +79,39 @@ closed mechanism".
 ## What is still put in, and where it stops
 
 - **The balance.** That up and down go by one share is a choice, the one that prefers neither. With down three times
-  up, J settles at 0.53 of M and not 0.06. So how small counts as negligible is not J's to say, as R1810 has it.
-- **The share itself,** a pure number. Small ones settle a little nearer 0.039 and take longer. At 3 it fails: K falls
-  away and does not hold.
-- **A read of K places all round at each act.** A write with 2 places only has to take steps in place of a larger K.
-- The move is a bell's, no way preferred, each not told by the last. Another law of moving changes 0.039.
+  up, at a share of 1.5, J settles at 0.53 of M and not 0.06. So how small counts as negligible is not J's to say, as
+  R1810 has it.
+- **The share itself,** a pure number. Small ones settle a little nearer 0.039 and take longer. At 3 it fails: from K
+  = 2 it may never climb to a small move, though it holds if it starts there.
+- **A few places either side of home at each act.** Four do as well as the whole ring, and with one J comes out twice
+  as large. So a larger K is only finer places near home. A write with 2 places has to take steps in place of a larger
+  K.
+- The move is a bell's, no way preferred, each not told by the last. Another law of moving changes 0.039: to 0.083 for
+  a move of one size, 0.021 for one falling off alike with distance. And what counts as beside home is put in: with
+  two places either side it is 0.0096.
 - Streams made for it, and no evidence about the world. **Nothing in the world was found that does this,** nor looked
   for here.
 - Making a scale finer or coarser by what was just kept is known in signal coding (Jayant 1973, from memory, not
   looked up). That it is J being weighed against the thing's own move was not searched for. No new number (R1698).
 
+## What the check changed
+
+A second Claude worked each claim out before it read this note. What it found was run again here.
+
+- **The rule never sees J.** It sets a place's width against the thing's usual move, and J is only a reading of that
+  width. The two go together for one law of moving, and can part.
+- **Where they part, K runs away.** Let a thing rest nine reads in ten and jump by 0.2 on the tenth. What its moves
+  take has a floor, but it stays more often than it leaves, so K grows without end (10²⁷ by read 200). So the rule
+  finds K for a thing that keeps moving, and not for one that mostly rests.
+- **The need for a large K is partly the home's.** Home at the middle of the last place kept throws the rest of the
+  record away. A larger K makes that good, and at K = 2 a step does it in another way.
+
 ## A wording offered, not ruled
 
-> K need be only as large as makes J small against what the thing itself blurs between reads, by its move or by its
-> lean. What is held is the shares multiplied, and K has a hand in J alone. The write can find that K from two kept
-> places in a row: more places when the thing has stayed beside home, fewer when it has left. With neither preferred, J
-> settles at the same small part of what the move takes, a twenty-fifth for small shares, for a slow thing and a fast
-> one alike. A thing that holds still takes K up without end and J to 0. What is put in is the balance and a share,
-> which have no size. That anything in the world does this is not shown.
+> K need be only as large as makes J small against what the thing itself blurs between reads. What is held is the
+> shares multiplied, and K has a hand in J alone. For a thing that keeps moving, the write can find such a K from two
+> kept places in a row: more places when the thing has stayed beside home, fewer when it has left. It sets a place's
+> width against the thing's usual move, and J follows: for one law of moving it settles at one part of what the move
+> takes, for a slow thing and a fast one alike. A thing that holds still, told sharply, takes K up without end and J
+> to 0. A thing that mostly rests does so too, though it moves. What is put in is the balance, a share and what
+> counts as beside home, none with a size. That anything in the world does this is not shown.
