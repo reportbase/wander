@@ -10643,6 +10643,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1850** (25 Dec 2026; Tom, to fixing the first page's clause on carrying and listing that places alike weigh
+  alike: "yes, fix both clauses"). **The steps take reads to reads, and what lies across on the one to what lies
+  across on the other. And places alike weigh alike. Both are put in, as clauses of the K places, and the Cauchy needs
+  both. Without the first, steps of two reads can together stretch a third, and a stretch keeps no weight. Without the
+  second the turns stand, and a read has its K places and no density. With both, the weight on every read is the
+  Cauchy and no other, whichever K is used.** From the first page read cold (`plans/one-step.md`). A premise used and
+  not listed is now listed. On R1830 and R1842, and moves neither. The stretch exact (`runs/carrying/check.py`); the
+  one weight every turn keeps classical; that the steps make all the turns argued. No new number (R1698).
 - **R1849** (25 Dec 2026; Tom, of the wording offered: "yes, record the ruling and add it to section 5"). **Something
   in the world keeps one place of the K sharply, act after act: a piece with two ends alike that parts where it is
   farthest from both. A stiff layer of rock, drawn out by softer rock, is one. It breaks at its middle, and each piece
@@ -14790,6 +14798,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1849 recorded** (25 Dec 2026; Tom: "yes, record the ruling and add it to section 5"): *Reads and Writes* §5, "A layer
   that breaks", new; the table's row on the last place alone; the open question; C5.40 new, C5.26; the state page; both
   rules files.
+- **R1850 recorded** (25 Dec 2026; Tom: "yes, fix both clauses"): *Reads and Writes*'s first page, the K places' clauses,
+  the density and two rows of the table, new; §2 "Two clauses for the weight", new, and three passages put right; C2.33
+  new, C2.27, C2.31, C0.4; the state page; both rules files.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

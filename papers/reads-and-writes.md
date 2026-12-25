@@ -48,8 +48,10 @@ is in the sections named.
 2. *K places.* Each read has a finite number K of places of its own, 2 or more, that hold it whole. One move of the
    whole relation space, which takes reads to reads, takes every place of the read to its next. From any home, K steps
    come to another place, the one that lies *across*, and K more come home. So right round there are 2K, the K and the
-   one across from each. K counts each such two as one. Moves carry a read's places along (§2, "The K places in
-   place of the clause"; §3; R1702, R1826, R1829, R1830).
+   one across from each. K counts each such two as one. The steps take what lies across on one read to what lies
+   across on the read it goes to. And places alike weigh alike: a read's places have a weight, and a step takes it
+   along with them (§2, "The K places in place of the clause", "What carrying the places along is for"; §3; R1702,
+   R1826, R1829, R1830, R1850).
 
 And one naming: a, b and c are three places, each across from the others. Three such always exist, and any three such
 are alike (R1830).
@@ -86,8 +88,8 @@ both leaves room for a third (§2, "Which pairs a third could join").
   only which way round. The steps are turns, and the K places are the K equal parts of a quarter turn. With all a and
   all b taken as one place, the join, the first comes again after the last, so the K places are a ring. Told apart,
   they are the 2K right round (§2, §3, §5; R1704, R1736).
-- *The density.* One density gives every K its equal places: 1/(1 + s²), the Cauchy. Half of it lies each side of the
-  nexus, and it has no mean (§2).
+- *The density.* Since places alike weigh alike, there is one density and no other, whichever K is used: 1/(1 + s²), the
+  Cauchy. It gives every K its equal places. Half of it lies each side of the nexus, and it has no mean (§2).
 - *The bit.* At K = 2 the one edge is the nexus. One read leaves which of its K places was kept, log₂ K bits, and at K =
   2 that is one bit (§3; R1821). Which of two places, each across from the other, is one bit more. This page
   leaves that bit out of every count, and §5 says "right round" where it is in.
@@ -141,6 +143,8 @@ is worked out, and what is open. The open cells are where to push.
 | **One name preferred** | A thumb of t: the nexus's edge moves to s = t, and swapping the names no longer keeps the law. The exact points are four, six or two, by t² (R1787). | §2, "Its thumb is 1"; §6a; exact | Nothing by itself: what moves a thumb is amounts, the paint's (§5a). |
 | **K places on some reads between members and not on others**, so that c can stand apart from a and b | How c stands to the other two follows any law at all. With the read about c still having its K places, for every K, the pair a, b keeps its Cauchy, the same at every share of c. With no read having them and only the names alike, the pair keeps its nexus as median and nothing else. | §2, "If some place were preferred"; exact | None seen: no read of the pair could tell that c stands apart. |
 | **K places that do not end at what lies across**, so that a home has more than one place across on a read, or, for a pair alone, a ring closed by more than a renaming | 1/(1 + αs + s²), α above −2. Each has K like places and its median at the nexus. α = 2 is two buckets, flat on the chord; above 2 is a boost. | §2, "One premise in place of two"; §3, "A renaming in place of the peak"; exact | With three members alike, α is their reach ℓ apart: 2 cos ℓ on a stage bent like a ball, 2 on a flat one, 2 cosh ℓ on one bent like a saddle (§2, "One premise in place of two"). α is also twice how far a and b are the same stuff (§3, "What α is"). That K places on every read give the rest for the whole relation space rests on two theorems of Salzmann's and an argument between them that no mathematician has read (§2, "The K places in place of the clause", "Crossing names the ratios"). With K places that hold them on some reads and not on others there is one more kind, a band with a half twist: three members alike are on it for α between −2 and −1, its closed reads keep the Cauchy, and its open ones have no K places that hold them (§2, "The read on the twisted band"). A kept place's own two ends, read as a pair, are such: α is √2 at K = 2 and nears 2 as K grows (§5, "What the next read is"). Open: what else between 0 and 2 would be. Between −2 and 2 it is the positive side of the ratio of two normals of one size and mean 0, correlated by ρ, with α = −2ρ, so a paint can have it (classical: it is ρ + √(1 − ρ²) times the ratio of two independent ones, which is Cauchy). |
+| **What lies across chosen read by read**, and not taken along by the steps | The ordinary relation space still, with crossing naming its ratios, and K places on each read. But the steps of two reads can together stretch a third, which draws its places toward one, and then there is no weight they keep: no density, no median, no J. | §2, "What carrying the places along is for" (R1842, R1850); argued, the stretch exact | None seen. |
+| **Places alike not weighed alike** | The ordinary relation space, its turns, its nexus and its K places, all of which stand without a weight. No density, and nothing to say how much a read misses. | §2, "What carrying the places along is for" (R1850); by definition | What else could give a read a weight. For a pair alone the ways are in §2, "What it rests on". |
 | **Moves that keep the weight alone**, and need not take reads to reads | Each read between members still has its K places, the K steps still change only the names, and the even weight can still be kept everywhere. Nearness goes: near places fly apart. | §2, "What a move has to keep"; computed at K = 2 | Whether steps that do take reads to reads, on the reads between members alone, could do so on some other plane of reads, if nothing were said of what lies across. With it said, or with a step on every read, none can (§2, "Crossing names the ratios", "What carrying the places along is for"). |
 | **Two numbers to say how a and b stand**, and not one | A read like the surface of a ball: its places are no ring, and home does not cut it in two, so there is no side to count. One step can still come to what lies across, but there are no K places for K of 2 or more, since some place is always home after two goes. | §2, "One number" (R1837); exact, classical | Nothing here. All the states of a spin take two numbers; with the phase held they are rings of one, and a and b stand on many (§13; R1839). |
 | **Crossing reads that near ones can pass by**, so that there can be a fourth member | Two reads need not cross, and it takes three numbers to tell a place. Each read still has its K places, and the Cauchy is still the density on it. | §2, "One number" (R1844); exact, classical | None seen. No read is changed by it, and a, b and c among themselves stand as before. |
@@ -498,11 +502,13 @@ at a square, geometry's; the square, max(a, b) = 1, capped, a chart and no law's
 and its inverse. How the parts stand decides the form, never the fit (R1617, R1618; FRM found all seventeen laws as
 predicted). The arc is the dual vantage's drawing of the same weight (§6); the chord does not lose the Cauchy.
 
-**What it rests on.** The weight is a premise, the even turn's, and is named as one (R1645, R1646). Without an angle
-it can be stated as the one smooth rational weight that the exchange and one bit's cycle leave unchanged: within the
-Cauchy family CBU checked that the doubling w ↦ ±w² (k = 2) keeps only it, and its uniqueness over all densities is
-classical (Chin, Jung and Markowsky 2019; its identity checked in CBU run 2). Jaynes's method of transformation groups
-is the anchor: the measure a group of undetectable changes leaves unmoved, here the exchange and the doubling.
+**What it rests on.** The weight is a premise, the even turn's, and is named as one (R1645, R1646). Where a third is
+possible the premise is only that places alike weigh alike, and the law then comes out (R1850, below). The rest of
+this passage is of a pair alone. Without an angle it can be stated as the one smooth rational weight that the exchange
+and one bit's cycle leave unchanged: within the Cauchy family CBU checked that the doubling w ↦ ±w² (k = 2) keeps only
+it, and its uniqueness over all densities is classical (Chin, Jung and Markowsky 2019; its identity checked in CBU run
+2). Jaynes's method of transformation groups is the anchor: the measure a group of undetectable changes leaves
+unmoved, here the exchange and the doubling.
 
 Two more statements of the same premise come from the cycle (§5): the weight every other weight is carried to, pass by
 pass (OBP), and, among the laws the handover keeps, the one under which a pass yields a whole bit, each of the 2ⁿ
@@ -641,19 +647,20 @@ premise is its sameness. K plays no part. Checked in symbols, in whole numbers a
 sphere and Cauchy's functional equation for the powers; the surface with free mobility; Salzmann 1975).
 
 **What the two things put in do.** The first page puts in two things for the read: a third is possible, and each read
-has K places of its own. The thirteen passages from here to "One function, two uses" ask what is then left to choose
+has K places of its own. The fourteen passages from here to "One function, two uses" ask what is then left to choose
 about the relation space, and what each part of the two does. What is left is K (argued). Any place can be carried to
 any other, crossing names the ratios, the moves are turns and the density is the Cauchy: call that the ordinary
 relation space (in standard words, the real projective plane with its rotations). First come the two things that have
 to be said of a third, then what the K places give, then what comes out with it, and last what is left when less is
 put in.
 
-The places of three members are a surface in one piece with no edge, which comes out ("One number"). A *move* is a
-move of the whole that takes reads to reads. Some passages ask K places of every read, and some only of the reads
-between a, b and c; each says which. An *argued* result is an argument on paper, resting on named theorems, read for a
-break by a second Claude, any gap found since mended, and by no mathematician. An *exact* one is checked in fractions
-or symbols by the script named. The pieces are classical throughout; where no search is spoken of, whether they had
-been put to this use was not searched for.
+The places of three members are a surface in one piece with no edge, which comes out ("One number"). A *step* is a
+read's own move, and a *move* is of the whole and takes reads to reads. Where the steps are said to take something
+along, so does any move made of them, and a stretch, which takes reads to reads too, is not one. Some passages ask K
+places of every read, and some only of the reads between a, b and c; each says which. An *argued* result is an
+argument on paper, resting on named theorems, read for a break by a second Claude, any gap found since mended, and by
+no mathematician. An *exact* one is checked in fractions or symbols by the script named. The pieces are classical
+throughout; where no search is spoken of, whether they had been put to this use was not searched for.
 
 *One number* (R1837). The first thing put in also says that one number, b/a, tells how a and b stand, with all a and
 all b among its values. So a read is a line of places in one piece. This has to be said. There is another relation
@@ -738,10 +745,10 @@ reads alone would do with nothing said of what lies across.
 *The K places in place of the clause* (R1830). That each place has one across is a clause of its own in the last
 passage. On every read looked at so far it came to the same as K places holding the read whole, so it goes into the K
 places, which are said of every read: *on each read, one move takes every place to the next; from any home K steps
-come to another place, and K more come home; and moves carry a read's places along.* What lies across is then where
-the K places end. That it is one place, never the home itself, and that each is across from the other are said in
-that. That it changes without a jump from read to read comes out. This is what the first page puts in, and the rest of
-the ordinary relation space comes out of it.
+come to another place, and K more come home; and the steps take what lies across on one read to what lies across on
+the read it goes to.* What lies across is then where the K places end. That it is one place, never the home itself,
+and that each is across from the other are said in that. That it changes without a jump from read to read comes out.
+This is what the first page puts in, and the rest of the ordinary relation space comes out of it.
 
 The argument, in short. Reads close, so any two cross. Going once round a read, K steps and K more, leaves each of its
 places and is still a move of the whole, with that read as its axis and a centre off it. It is a reflection. If going
@@ -793,16 +800,17 @@ stretch a read are shut out, since a stretch keeps two of its places, and steps 
 two. This covers every count but 2, which the last argument covers; for 2 on some reads and odd counts on others there
 is only the next. Argued; one web search did not find it stated (`plans/odd-count.md`, `runs/odd-count/check.py`).
 
-*What carrying the places along is for* (R1842). That moves carry a read's places along is put in too. Where a third
-is possible it is not needed for crossing to name the ratios. It is enough that reads close, as a finite count of
-places makes them, and that every read has a move which keeps it and leaves none of its places where it was. That
-gives the ordinary relation space but for its turns and its weight, and the moves carry any place as near as you like
-to any other. (Where no count is, the closing has to be said: on an open read a slide leaves no place where it was.)
+*What carrying the places along is for* (R1842). That the steps take what lies across along with the reads is put in
+too. Where a third is possible it is not needed for crossing to name the ratios. It is enough that reads close, as a
+finite count of places makes them, and that every read has a move which keeps it and leaves none of its places where
+it was. That gives the ordinary relation space but for its turns and its weight, and the moves carry any place as near
+as you like to any other. (Where no count is, the closing has to be said: on an open read a slide leaves no place
+where it was.)
 
-What the carrying gives, with a finite count, 2 or more, is that the moves are turns and the weight is the Cauchy.
-Without it the moves could be every move there is that takes reads to reads. The places could then be chosen read by
-read in any way at all, what lies across from a home need not be a read, and nothing picks a weight. So the ratios do
-not rest on the carrying, and the Cauchy does.
+What the carrying gives, with a finite count, 2 or more, is that the moves are turns, and then, if places alike weigh
+alike, that the weight is the Cauchy. Without it the moves could be every move there is that takes reads to reads. The
+places could then be chosen read by read in any way at all, what lies across from a home need not be a read, and
+nothing picks a weight. So the ratios do not rest on the carrying, and the Cauchy does.
 
 The argument, in short. A read's move keeps no read but that one, so there are more moves than can be counted off, and
 small ones among them. The small moves together keep no place, since each read through it would have a second kept
@@ -814,6 +822,17 @@ where it was. That family is out. This is the shortest of the arguments, and it 
 It leans on the list, which is long work by others and was read only as two later surveys give it; the ones before it
 do not use the list, but they need the carrying. Argued; a few web searches did not find it stated
 (`papers/k-note.pdf`, two pages in standard terms for a specialist; `plans/odd-count.md`).
+
+*Two clauses for the weight* (R1850). It rests on one thing more. A read's K places are had with no weight, by the
+steps alone. That a read's places weigh something, and that places a step takes to one another weigh the same, is put
+in. The two clauses do different work. Go twice through the K steps of a read, and that is a reflection, which on any
+read through its centre keeps two places, the centre and what lies across from it. Take two such on one read. If what
+lies across was taken along, the two pairs always part each other, and together the reflections make a turn (exact,
+3,862 tried). If it was chosen read by read, they need not, and together they can make a stretch, 2,541 times in
+3,870. A stretch draws all the places but one toward another, so no weight spread over the read is kept by it. So
+without the first clause there is no weight to have. With it the steps make all the turns, and a weight that every
+turn keeps is the even one, 1/(1 + s²), alone (classical). One K is enough for that, where a third is possible; a pair
+alone, with one K and no cycle, has more (the first page's table) (`runs/carrying/check.py`).
 
 *If some place were preferred* (R1824). That no place is preferred is a result, and it takes K places on the reads
 between members only. Where crossing names the ratios, let a, b and c each lie across from the others with none
@@ -1165,10 +1184,11 @@ was not searched for (`plans/read-alone.md`).
 **Nothing picks a point.** A thing faces, and the single vantage inherently forces a selected point (R1701, R1703):
 one vantage holds one hemisphere, no size and a finite capacity, and the forcing is the vantage's, never a thing's.
 The direction faced is the orientation, and it sets which end is home, all a, and which the horizon, all b (R1744). In
-ratios the read needs nothing more: the nexus, s = 1, and the density carry no scale and no point; the weight stays a
-premise (§2). The single vantage forces *that* a point is selected: K slots must have edges, the first of them, at K =
-2, the nexus, and they cannot leave a continuous paint unheld, so a slot is kept each act, and a capacity is never
-done with it, moved or still. Which slot is kept is the play's: the write's tip comes from outside (R1669).
+ratios the read needs nothing more: the nexus, s = 1, and the density carry no scale and no point; that places alike
+weigh alike stays a premise (§2; R1850). The single vantage forces *that* a point is selected: K slots must have
+edges, the first of them, at K = 2, the nexus, and they cannot leave a continuous paint unheld, so a slot is kept each
+act, and a capacity is never done with it, moved or still. Which slot is kept is the play's: the write's tip comes
+from outside (R1669).
 
 The thumb is the gap between the pivot, where a read is taken from, and the picked point, and it is the read's unit,
 what the read is counted in (§5a, §7; R1822, R1757). As a ratio it is 1, one of a counting as one of b (§2; R1761), so

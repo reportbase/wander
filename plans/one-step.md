@@ -60,8 +60,8 @@ likely; it was not searched for.
 | Finding | Repair offered |
 | --- | --- |
 | K counts a read's places from home to what lies across; some rows of the table count 2K, right round. They part by one bit and the page does not say so. | Done, 25 December 2026 (Tom, "yes, fix the K and 2K count"): the page counts K, a place and the one across from it as one, and says that which of the two it is, is one bit more. §5 goes on counting right round where it says so. |
-| "Moves carry a read's places along" reads as empty, or as false: a move is said to be anything that takes reads to reads, and a stretch does that and does not carry what lies across. The Cauchy rests on this clause and the table has no row for it. | "The steps carry what lies across on one read to what lies across on the next." Add the row. |
-| That places alike weigh alike is put in and not listed. With it one K gives the Cauchy where a third is possible. | List it, a clause of the second thing. |
+| "Moves carry a read's places along" reads as empty, or as false: a move is said to be anything that takes reads to reads, and a stretch does that and does not carry what lies across. The Cauchy rests on this clause and the table has no row for it. | "The steps carry what lies across on one read to what lies across on the next." Add the row. Done, 25 December 2026 (R1850; `runs/carrying/check.py`). |
+| That places alike weigh alike is put in and not listed. With it one K gives the Cauchy where a third is possible. | List it, a clause of the second thing. Done, 25 December 2026 (R1850; `runs/carrying/check.py`). |
 | "Half a slot or more, a cycle gains nothing" is so of the widest the thing could be out. On the average it gains: 0.19 of a slot against 0.29, for a thing that moves up to half a slot either way, evenly. | "No longer narrows the widest it could be out." |
 | That no mathematician has read the main argument is said only deep in the table. | Say it at the head of "What follows". |
 | Moves are taken to be without a jump and it is not said, where reads are shown to close. | Say it of the step. |
