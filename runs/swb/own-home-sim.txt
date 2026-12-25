@@ -1,0 +1,13 @@
+12 made samples of thirteen
+  kept, last there-and-back      miss 6.7 (5.8 to 8.1)   bits held 4 (4 to 4)
+  the same, waits put right      miss 6.0 (5.5 to 7.5)   bits held 4 (4 to 4)
+  kept, five there-and-backs     miss 4.3 (3.5 to 5.2)   bits held 4 (4 to 5)
+  the same, waits put right      miss 3.0 (2.7 to 3.9)   bits held 5 (4 to 5)
+  the same, home put right       miss 3.2 (2.8 to 3.9)   bits held 5 (4 to 5)
+  beforehand, five               miss 5.4 (4.8 to 5.8)   bits held 4 (4 to 4)
+  beforehand, waits put right    miss 5.1 (4.6 to 5.5)   bits held 4 (4 to 4)
+  beforehand, home put right     miss 4.7 (4.5 to 5.1)   bits held 4 (4 to 4)
+  keeping misses less than waits set beforehand, pace alone: 10 (8 to 13) of 13 (13 to 13)
+  keeping misses less than waits set beforehand, waits put right: 13 (13 to 13) of 13 (13 to 13)
+  keeping misses less than waits set beforehand, home put right: 13 (12 to 13) of 13 (13 to 13)
+  home within a fiftieth of the width: at first 4 (3 to 7), put right 12 (10 to 13), and within a twentieth 13 (13 to 13), of 13
