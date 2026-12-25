@@ -180,6 +180,11 @@ most).* A most to K is a narrowest place. The loss stops at the quantization los
 moves are four such places or more; a home that steps less than half a place goes under it, at a price. About fifteen
 seconds.
 
+*`plans/when-it-leaves.md`, `runs/when-it-leaves/check.py` (25 Dec 2026, Tom: "thumb session is working on interesting
+ideas.    use that session for ideas.").* K held, and the next read when the thing has gone one place from home. The
+first page's third clause is then kept at any K with no beat, size or share put in, and the record is the same at any
+pace. A thing that holds still is told no closer than a place. Six seconds.
+
 *`plans/one-rule.md`, `runs/one-rule/check.py`, `runs/one-rule/rests.py` (25 Dec 2026, Tom: "Work out one rule").* One
 rule for the write's places that suits a thing that holds still and one that moves: half as wide as home's last step,
 R1854 with its ratio ½ and not 1. About 1.5 bits a read for a still thing; a loss of 0.021 to 0.023 of M under twelve

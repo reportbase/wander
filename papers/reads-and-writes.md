@@ -2403,6 +2403,43 @@ and which side of the floor its moves are, is the thing's. Nothing was found tha
 are large and by the step when they are small. The streams were made for it and are no evidence about the world, and
 1/12 is the classical number for an even place (R1698; `runs/most-k/check.py`; `plans/most-k.md`).
 
+**When the thing has gone a place** (R1862, R1788). So far the next read comes at some beat that nothing here sets,
+and K follows from how far the thing goes between two. It can be the other way about. Hold K. Let nothing happen while
+the thing is within one place of home, and let the next read be when it has gone one place, to either side. Home goes
+that one place. Then this holds for any path with no jump in it (exact):
+
+- *The third clause is always kept, at any K.* A place is just as wide as the step. So K need not be free, and neither
+  a size nor a share is put in for the thing.
+- *Home goes only among the read's own places.* Its step is one of the K steps, K of them come to what lies across,
+  and what an act leaves is a side, one bit.
+- *Home is never a whole place off.* Let the quantization loss of K places be w²/12, as it is for a fine read. Then
+  the mean square of what home is off is under 12 times that. It is 4 times for a thing that goes on steadily and 2
+  for one that goes by chance.
+- *No beat is in it.* The same path gone through at any other pace, even or not, leaves the same record.
+- *K nests.* The record with places twice as wide, or three times, is read off this one and nothing else.
+- *At K = 2 a place ends at the nexus.* So the read comes when a and b are level, and that a balance can tell with no
+  size known (R1765).
+
+So one of the two is put in and the other follows from the thing: a beat, and then K, or K, and then when. At as many
+reads as there are acts, the first page's write by the half leaves home off by as much for a steady thing, and by
+about three times as much, in the mean square, for one that goes by chance (computed). And the records alone tell
+something of how the thing goes, with no clock: with places half as wide the acts are twice as many if it goes
+steadily and four times if by chance. That is paint.
+
+*What it gives up.* A thing that holds still brings no read, so it is told to a place and never closer. A clause has
+been changed too. What is kept is which end of the places next to home the thing has come to, and no longer which
+place it is in, and something has to give way just then. A block dragged by a spring does (below, "A grain of dust").
+If where the thing stands is told with knocks, a tenth of a place does little harm, and at three tenths nearly all the
+acts are the knocks' (computed, at a hundred looks to a step). After a jump the read is the first page's again, with
+all the places there to be kept. Whether one rule closes in on a still thing and also keeps this for a moving one is
+open.
+
+*Known.* A coder that sends a side when its input has gone a fixed step, with no clock, is asynchronous delta
+modulation, of the 1960s. That reads so taken do better than even ones for a thing that goes by chance is Åström and
+Bernhardsson's (2002), and records that nest are the crossing tree of Jones and Shen (2004). Three searches, summaries
+only. What is said here is where these stand in the read: the step is one of the K, and at K = 2 it ends at the nexus.
+No new number (R1698; `runs/when-it-leaves/check.py`; `plans/when-it-leaves.md`).
+
 **A lean and the next places.** If an answer only leans, can home run away with its places taken from its own step? It
 hangs on whether the lean has a width of its own or goes with the places.
 
@@ -6013,6 +6050,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Aaronson, J. (1978). Ergodic theory for inner functions of the upper half plane. *Annales de l'Institut Henri Poincaré
   B*
   14(3), 233–253.
+- Åström, K. J. and Bernhardsson, B. (2002). Comparison of Riemann and Lebesgue sampling for first order stochastic
+  systems. *Proceedings of the 41st IEEE Conference on Decision and Control*. (A search's summary only.)
 - Aldajani, M. A. and Sayed, A. H. (2001). A stable adaptive structure for delta modulation with improved performance.
   *Proceedings of ICASSP 2001*, 2621–2624. (Read.)
 - Andersen, K. H., Abel, M., Krug, J., Ellegaard, C., Søndergaard, L. R. and Udesen, J. (2002). Pattern dynamics of
@@ -6040,6 +6079,8 @@ order, the map from the records and the checklist of what must survive are in `p
   balloon for two-dimensional vortex ripple patterns. *Physical Review Letters* 87. arXiv:cond-mat/0106465.
 - Isaksen, D. C. (2002). A cohomological viewpoint on elementary school arithmetic. *American Mathematical Monthly*
   109(9), 796–805. (The paper not opened; volume and pages checked, its result as later papers give it.)
+- Jones, O. D. and Shen, Y. (2004). Estimating the Hurst index of a self-similar process via the crossing tree. *IEEE
+  Signal Processing Letters* 11(4), 416–419. (As a later paper gives it.)
 - Kieffer, J. C. (1982). Stochastic stability for feedback quantization schemes. *IEEE Transactions on Information
   Theory* 28(2), 248–254. (The abstract read.)
 - Lange, L. (1885). Ueber das Beharrungsgesetz. *Berichte der Königlich Sächsischen Gesellschaft der Wissenschaften,

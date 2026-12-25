@@ -1481,3 +1481,7 @@ table of other ways a row for it. C5.56 is added. The first page is not changed.
 
 *25 December 2026: the first page says its third clause takes K to have no most, and what is lost if it has one (Tom:
 "yes."). R1862's full text says the same.*
+
+*25 December 2026: the next read when the thing has gone a place, with K held (Tom, pointing to another session's
+swing for ideas). §5 has a new passage, "When the thing has gone a place". C5.57 and two references are added. The
+first page is not changed.*
