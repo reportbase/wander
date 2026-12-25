@@ -10643,6 +10643,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1859** (25 Dec 2026; Tom, of the wording offered: "Record the growing step"). **A step that grows when home goes
+  the same way twice is met in the world. A thing held by many contacts of all strengths, under a push that adds up,
+  goes by 1, 3, 5, 7 the same way and starts small again on a turn. That is Rayleigh's law, found in some of the iron
+  in rock. With it home follows a thing whose moves are from one to 64 times its first step, and is never more than
+  about three spreads of the move off before a read. It grows by adding and not by shares, so it has a size, and falls
+  behind slowly past that range. It does not make a cycle by itself: what gives a like push toward the thing at each
+  read, and adds them up, is put in. How closely it follows is computed.** It gives most of what R1858 left open for a
+  thing that moves, and moves the question from the step to the push. `plans/growing-step.md`.
 - **R1858** (25 Dec 2026; Tom, of the wording offered: "Record the loop ruling"). **A thing that rests between marks
   its own moves have made comes back by halves with no width put in, since a step has two ends and home goes to the
   middle of them. So for a thing that holds still the loop closes by itself, a whole bit a read while the marks last,
@@ -15015,6 +15023,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   new, after "The width by many steps"; C5.46; the state page; both rules files; `follow.html` runs it.
 - **R1858 recorded** (25 Dec 2026; Tom: "Record the loop ruling"): *Reads and Writes* §5 "Marks of its own making"
   new, after "Half the last step"; the open question on what starts the next read points to it; C5.47 new; the state
+  page; the rules files.
+- **R1859 recorded** (25 Dec 2026; Tom: "Record the growing step"): *Reads and Writes* §5 "A step that grows" new,
+  after "Marks of its own making"; the open question on what starts the next read points to it; C5.48 new; the state
   page; the rules files.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two

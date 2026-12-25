@@ -1,9 +1,9 @@
 # Is there anything in the world whose step grows when it goes the same way twice?
 
 *25 December 2026. Tom, asked whether to look: "Look for a growing step". Script: `runs/growing-step/check.py` (23
-seconds). Seven web searches; two papers searched for the lines that bear on this, none read whole. No paper changed; a
-wording is offered at the end. The figures for how closely home follows are computed on streams made for it, and are no
-evidence about the world.*
+seconds). Seven web searches; two papers searched for the lines that bear on this, none read whole. Ruled (R1859), and
+*Reads and Writes* §5 "A step that grows" has it. The figures for how closely home follows are computed on streams
+made for it, and are no evidence about the world.*
 
 **In short: yes. A thing held by rubbing, under a push that adds up, goes by steps of 1, 3, 5, 7 while it is pushed the
 same way, and starts small again when it is turned.** That law is over a century old and is met in natural rock. It
@@ -84,7 +84,7 @@ No search gave anything in the world, not built and not living, whose step grows
   step short after a turn, and the other lets it grow again.
 - **What is left is not the step.** It is what gives a like push toward the thing at each read, and keeps it.
 
-## The wording offered
+## Ruled, 25 December 2026 (R1859; Tom: "Record the growing step")
 
 > A step that grows when home goes the same way twice is met in the world. A thing held by many contacts of all strengths,
 > under a push that adds up, goes by 1, 3, 5, 7 the same way and starts small again on a turn. That is Rayleigh's law,

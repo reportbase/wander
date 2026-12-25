@@ -2130,6 +2130,32 @@ people make it, the waves' width is the liquid's and the shaking's and not the s
 thing. The streams were made for it and are no evidence about the world, and there is no new number (R1698;
 `runs/own-marks/check.py`; `plans/own-marks.md`).
 
+**A step that grows** (R1859). Home's own marks tell it how to come back. Going on over new ground wants a longer
+step, and something in the world gives one. Take a thing held by a great many small contacts, each letting go at a
+strength of its own, weak ones and strong ones alike in number. A small push frees the weakest, and more push the same
+way frees more, so the distance gone is as the square of the push added since the start. Let each read add one like
+push toward the thing. Then home's steps the same way are 1, 3, 5, 7. After a turn every contact has first to be
+turned round, which takes twice the push, and the steps start small, ½, 1½, 2½ (exact). Nothing is kept for it but how
+each contact stands. This is Rayleigh's law of 1887, first found for iron in a weak field, and some of the
+iron-bearing grains in rock follow it (Hamilton and others 2024, searched for the law).
+
+*How well it follows* a thing that moves. Say σ is the spread of the moves, counted in home's first step. Home is off
+before a read by 2.4 σ at a σ of 1, 1.9 at 4, 2.1 at 16, 2.9 at 64 and 4.5 at 256, and by about that for four ways of
+moving. A step always the same gives 1.3 at 1 and 12 at 16. So one size serves a wide range of moves (computed). But
+the steps grow by adding and not by shares, so a distance D takes the root of D reads, and past the best place home is
+off by about the fourth root of σ, in σ. The shares of "What could fit the step" have no size and give 1.44 at every
+σ. And the steps grow only until the strongest contact has let go. A thing that holds still is not closed in on: that
+has the marks of the passage before.
+
+*What is still put in* is the push. In rock it is a field from outside, and nothing there gives one like push at each
+read toward the side a thing is on, or keeps the pushes added up. If each came and went the steps would not grow. The
+grain of dust has that part, each arrival adding a charge that is kept (R1846), and nothing was found that has the two
+together. The plain part that goes beside the square in Rayleigh's law was left out of the sums, and it would make the
+first step larger. So what is left is not the step but what pushes home toward the thing and holds what it has pushed.
+A body on ice also goes by steps that grow, 1, 2, 3, but a turn does not shorten them, and it swings past. This rests
+on seven searches of summaries, which is thin. The streams were made for it and are no evidence about the world, and
+there is no new number (R1698; `runs/growing-step/check.py`; `plans/growing-step.md`).
+
 **A turn gone through again** (R1832). No move stretches a place, but a turn can be gone through more than once. Say
 something turns by t at each go, alike every time, and begins at a known home. After K goes it stands at t ⊕ t ⊕ … ⊕
 t, K of them, and that is the handover of the turn, with no place stretched. Read from that one home after 1, K, K², …
@@ -5592,10 +5618,12 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
   places are half as wide as home's last step (R1854, R1857). Ripples under a wave have a width that is a fixed part
   of the water's stroke, but the stroke is the wave's; nothing was found where such a step is home's, going to a place
   kept (R1855). Marks of home's own making close the loop for a thing that holds still, and for one that moves they
-  need a step that grows over new ground and marks that fade (§5; R1858). A sharp answer is not wanted there (R1848).
-  A cycle needs such a step as much as the keeping. One thing can do both, a home that is drawn to the thing (§5;
-  R1833), but only as deep as one read, and with no place of the K kept at each act. Something falling from a ridge
-  keeps one of the K, but once, and it has to be set there finely (§5; R1835).
+  need a step that grows over new ground and marks that fade (§5; R1858). Such a step is given by a thing held by
+  contacts of many strengths, if like pushes toward the thing are added up, and what gives and keeps those is not
+  known (§5; R1859). A sharp answer is not wanted there (R1848). A cycle needs such a step as much as the keeping. One
+  thing can do both, a home that is drawn to the thing (§5; R1833), but only as deep as one read, and with no place of
+  the K kept at each act. Something falling from a ridge keeps one of the K, but once, and it has to be set there
+  finely (§5; R1835).
 - *What sets K for a thing* (R1659), *and what would set a tick* (§15; R1698). Until one of them is named, by routes
   physics does not already tie for K (R1802, R1805), the cycle predicts nothing of its own. The second is two questions
   (§11; R1788). What makes acts even is a part that comes back, or many meetings counted, and nothing in a cycle; what
@@ -5704,6 +5732,9 @@ order, the map from the records and the checklist of what must survive are in `p
   orbits. *PNAS* 107, 17515–17520. (Searched for the lines used.)
 - Goehring, L. and Morris, S. W. (2008). The scaling of columnar joints in basalt. *Journal of Geophysical Research*
   113, B10203. (The abstract.)
+- Hamilton, M., Jackson, M., Chadima, M., Egli, R. and Elmore, R. D. (2024). Strongly negative low-field variation of
+  magnetic susceptibility: rock magnetic character of the basement-cover interface of northeastern Oklahoma. *Journal
+  of Geophysical Research: Solid Earth* 129, e2023JB028606. (Searched for Rayleigh's law.)
 - Hansen, J. L., van Hecke, M., Ellegaard, C., Andersen, K. H., Bohr, T., Haaning, A. and Sams, T. (2001). Stability
   balloon for two-dimensional vortex ripple patterns. *Physical Review Letters* 87. arXiv:cond-mat/0106465.
 - Isaksen, D. C. (2002). A cohomological viewpoint on elementary school arithmetic. *American Mathematical Monthly*

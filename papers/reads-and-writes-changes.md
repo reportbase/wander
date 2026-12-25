@@ -1357,3 +1357,9 @@ the last step": home resting between marks its own moves have made halves its st
 which closes the loop for a thing that holds still and not for one that moves. The open question on what starts the
 next read points to it. C5.47 is new. The references for it and for R1855 are added. No premise moved; no new number
 (R1698).*
+
+*25 December 2026: R1859 recorded (Tom: "Record the growing step"). §5 "A step that grows" is new, after "Marks of its
+own making": a thing held by contacts of many strengths, under a push that adds up, goes by steps that grow the same
+way and start small on a turn, Rayleigh's law. What gives the push toward the thing, and keeps it, is put in. The open
+question on what starts the next read points to it. C5.48 and one reference are new. No premise moved; no new number
+(R1698).*
