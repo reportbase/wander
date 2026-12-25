@@ -158,10 +158,12 @@ R1852). That is for a place kept for certain.
 
 *An answer may lean* (§5, "An answer that leans"; R1848). Nothing said of the read asks how sharply a place is kept,
 so long as the lean is alike at every place. By the third clause the places then stop narrowing when they are about as
-wide as the lean. Where K stays at 2, and a read tells only which side of home a thing is on, one step as large as the
-spread of the thing's moves still serves, and for a thing that holds still the steps have to shrink more slowly than
-by halves. A sharp answer is a limit. It is wanted of a thing that holds still and is to be told without end, and by
-the stretch.
+wide as the lean. Home still cannot run away if the lean has a width of its own. If the lean goes with the places, so
+that the place next door is kept as often however narrow they are, it can, and the places have then to be narrower
+than the step (§5, "A lean and the next places"). Where K stays at 2, and a read tells only which side of home a thing
+is on, one step as large as the spread of the thing's moves still serves, and for a thing that holds still the steps
+have to shrink more slowly than by halves. A sharp answer is a limit. It is wanted of a thing that holds still and is
+to be told without end, and by the stretch.
 
 *The stretch in place of the step.* The last kept place can be laid over the whole again, the *handover*, and each
 read then leaves log₂ K bits. The places before it can be dropped. This needs a stretch, which no move is, and of a
@@ -2349,8 +2351,8 @@ grows with home's own step, and home can run away. Say the place on either side 
 that the right one is kept more often than either for p under 2/3. With places as wide as the step, a still thing's
 step shrinks by its mean square only for p up to about 0.50, or 0.38 if the places may be any part of the step and the
 worst is taken (computed). Past that home nearly always still closes in, up to 0.80, but now and then goes so far off
-that no number of moves bounds its steps, only the ring. So the first page's clause, with a place kept "only more
-often than another", is not enough by itself.
+that no number of moves bounds its steps, only the ring. So with a lean of this kind the first page's third clause is
+not enough by itself, as it says.
 
 *Narrower places mend it* (exact). What a read leaves is e and half a place together. If that is under one place, by
 the mean of the squares and wherever in its place the thing is, then by the half home cannot run away; for places no
