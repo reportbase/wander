@@ -370,3 +370,53 @@ clock and sensor alone, and nothing that keeps to one side.
 **What a stand would say.** That on a second pendulum, by other people with another sensor, a wait timed there and back stands a middle
 that is a little wrong, and how wrong it may be. It is known to anyone who times a clock's pendulum by its full swing, and not by its tick against
 its tock (from memory, not searched). No number of the series' own (R1698), and no evidence for the stage.
+
+**Run 3, run (the same day; `runs/swb/run3.txt`). Void, by the rule above.** Only 31 of the 377 swings of 3 degrees or more could be
+scored, 7, 13 and 10 to a width, and 12 were wanted in each. On those few, had it not been void, T4 would have been killed in both widths
+(misses of 8.2 and 14.0 where 5 and 6 were the most), T1 too (0.40 and 0.61 where 0.4 was the line), and T2, T3 and T5 as well.
+
+**Why so few.** The crane stops with the load just past the middle, so the first crossing comes 0.43 s after the cut and not anywhere from 0 to
+0.47 as I had made it. That costs a crossing: nearly all have 10 and not 11. Waits set beforehand want the eleventh, and the
+script dropped a swing if any one of the ways could not be read on it. Both were faults of the plan, and the swings were good.
+
+**Looked at after the fact; it changes no verdict** (`runs/swb/run3_after.py`, `runs/swb/run3-after.txt`). The same swings by the three paces
+alone, which want ten crossings: 315 of them, the miss in places of 512.
+
+| Width, swings | The line | One crossing | There and back | Told afterward |
+| --- | --- | --- | --- | --- |
+| 20 and up, 39 | the tops' | 4.2 | 5.0 | 0.8 |
+| | off by 1/50 | 19.7 | 4.4 | 2.4 |
+| | off by 1/20 | 34.1 | 6.2 | 3.9 |
+| 8 to 20, 147 | the tops' | 6.4 | 4.0 | 1.0 |
+| | off by 1/50 | 19.0 | 4.0 | 2.3 |
+| | off by 1/20 | 33.5 | 6.4 | 4.0 |
+| 3 to 8, 129 | the tops' | 11.2 | 4.3 | 2.0 |
+| | off by 1/50 | 18.0 | 4.7 | 2.9 |
+| | off by 1/20 | 31.6 | 6.8 | 4.5 |
+
+T1, T2 and T4 hold there as they are worded, and the first half of T3. That is what a second run is for, on swings not yet opened.
+
+### Run 4, planned (25 December 2026; written and pushed before any swing of the long pendulum was opened)
+
+**The data.** The same set's long pendulum, 0.32 m, 336 moves. *Its angles have not been read,* only its clock and the widths in the set's
+own results. Same crane, same sensor and same people as run 3, so it is not a third witness. It is a set of swings nobody has seen.
+
+**What is mended.** It has 8 or 9 crossings after the stop, so **six reads and not eight**: 128 places, a floor of 1 in the miss, still
+counted in 512. A byte's first six bits, then, and no whole byte. Starts are in the first half of the third crossing. Each way is scored
+on the swings it can be read on. Waits set beforehand want a ninth crossing, and go by a crossing and 1/24, which is to six reads what 1/32
+is to eight. A swing is left out if one of its crossings is a third off the others, which is the finder's miss. `runs/swb/run4.py`; made
+swings in `runs/swb/run4-sim.txt`, half of them stopped with the middle just passed.
+
+**The predictions,** in both widths, 8 to 20 and 3 to 8 degrees:
+- **U1, the rule.** With the line off by 1/50 the there-and-back's miss is under 0.45 of the single crossing's. *Made: 0.15 to 0.27.*
+- **U2, it needs no middle.** That adds less than 2.5 places to the there-and-back's miss and 4 or more to the single crossing's.
+- **U3, but only so far.** With the line off by 1/20 the there-and-back misses by 4 to 7.5. *Made: 6.1 to 7.0.*
+- **U4, with the tops' line** it misses by 0.8 to 4.5 places from 8 to 20 degrees and 0.8 to 5 from 3 to 8, and by under 0.9 of the single
+  crossing's. The last part leans on run 3's after-look, 0.62 and 0.39: with a clock whose stamps were right the made ones give about 1, and it
+  would be killed.
+- **U5, keeping pays when the pace is right.** From 3 to 8 degrees, where there is room, the kept place misses by less than 0.8 of waits set
+  beforehand.
+
+*Killed, each if what it says is not so; void with fewer than 12 swings in a width it needs.* The deciding one is U1, with U2.
+With a clock looser by 12 ms U1, U3 and U4 are killed every time.
+
