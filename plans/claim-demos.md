@@ -22,7 +22,7 @@ holds: title, controls and figures, no text.
 | The claim | What shows it | Does it break when a part is taken away? |
 | --- | --- | --- |
 | **Put in 1.** A third is possible; of a pair, every mixture of a and b is again a way they stand | `two-swings.html`, new today | yes: a pull that is not in proportion |
-| **Put in 2.** K places, alike, on every read | `swing.html`, `k-capacity.html`, `k-chord.html` | no. **To make, 3** |
+| **Put in 2.** K places, alike, on every read | `swing.html`, `k-capacity.html`, `k-chord.html` | yes, on `swing.html`: the places cut by the path, the share or a wave |
 | **Put in 3.** The write: a place kept, home gone to its middle, the next places no wider than that step | `follow.html`; `no-end.html` for a slider | yes: the places twice as wide as the step; K held |
 | **Put in 4.** The 1 is a length | `read-back.html` | yes: the length not given, or given wrong; the two moved without the drawing |
 | What lies across; any two reads cross in one place | `reads-cross.html` | yes: none negative, the triangle alone |
@@ -31,7 +31,7 @@ holds: title, controls and figures, no text.
 | The nexus | `plank.html`: gravity finds it, or two gases do | no |
 | Mixture | `two-swings.html` | yes |
 | The turn, and the ring the K places make | `join.html` | no |
-| The density, and no other | `any-centre.html`, `swing.html` | in part: with "To make, 3" |
+| The density, and no other | `any-centre.html`, `swing.html` | yes: a cut that is right at some K and at no others |
 | The bit | `swing-byte.html` | yes: the same wait every time; home off the middle |
 | The quantization loss | `steps-to-come.html` (`nested-levels.html` and `snap-path.html` use it) | yes: places not cut in the middle |
 | The rest is paint | `join.html`, `k-chord.html`, `compare.html`: the paint swapped, the places the same | the claim is that nothing breaks |
@@ -56,7 +56,7 @@ concepts of the papers."):
 2. *Made, 25 December: section 7 below.* **The write, broken** (put in 3; R1857, R1860, R1862), a control on `follow.html`: the next places half as wide as home's last
    step, as wide, or twice as wide. At twice a thing that holds still need never be closed in on, and with K the nearest whole
    number it stays at 2 from about 1.6 on.
-3. **Places cut another way** (put in 2; R1850), a control on `swing.html`: the K places cut even along the path, or by a density that agrees with the
+3. *Made, 25 December: section 10 below.* **Places cut another way** (put in 2; R1850), a control on `swing.html`: the K places cut even along the path, or by a density that agrees with the
    Cauchy at some K and not at others, with a count of how long the swing is in each. Only the one cut keeps them level at every K.
 4. *Made, 25 December: section 6 below, as the steps still to come and not as looks counted.* **What a coarse read misses** (R1804, R1853): two reads of one nexus moved a little, one of K places and one of far more, and how many
    more looks the coarse one needs to tell it as well: 1.23 times as many at K = 2, by the loss of 0.189.
@@ -247,7 +247,29 @@ classical, and so is the wall from outside. Which places a read *could* fall in 
 **Checked.** One read against 100,000 things at random, any of the six dials, for 2, 3, 6 and 20 facings: 16 places alike to within chance. Every told ring at every K against 60,000 tries worked another way: no place missed. For K = 4, things
 at random that fell in the kept places: the same places. `npm test` was not run for either page.
 
-## 10. A place laid over the whole (`handover.html`)
+## 10. Places cut another way (`swing.html`)
+
+Tom, asked whether to build it next: "yes". The page had the swing, its path cut into the K places, and one way to cut them.
+
+**What it shows.** The K places can be cut even by four things, and bars say how long the swing is in each, against a line for an even share.
+
+- **The step:** one step takes each place to the next. The swing is as long in every place, at every K.
+- **The path:** the places are as long as one another on the path. The swing dwells at a top, 2.57 even shares there at K = 8 and 0.64 beside the middle.
+- **The share:** b's part of a + b goes up by as much in each, the two buckets. Level at K = 2, where the one edge is the nexus, and at no other K up to 32.
+- **A wave:** the read's own law with a wave of 8 laid on it, the paper's example ("One K only", on its first page). Level at K = 2, 4 and 8. At 16 the times are 0.71 and 1.29.
+
+The figure under the bars has every K from 2 to 32, for these and for every wave from 1 to 16. One wave of m is level where K goes into m and nowhere else, so its row comes to an end at K = m. Only the step's row goes on.
+
+**Why there is no other.** At K the step's edges are at every j/2K of the way round, and all the K together have an edge as near as you like to any place. A law with the same edges at every K is the step's law. So no
+machinery is needed, and the figure is examples of it. The rule for one wave is not a rule for every law, since two waves can cancel each other's part at one K.
+
+**What it does not show.** That the step weighs places alike: that is put in (R1850). The swing goes round at one pace, how a small swing moves, which is its play. It stands in for the step here and is no evidence for it
+(R1695). Nor that one K is enough where a third is possible (R1850): this is a pair alone.
+
+**Checked.** `runs/cut-places/check.py` finds the edges from each law's own share, where the page turns three of the four back by formula: the 589 squares are alike to a part in 10¹⁴. With the step's cut the swing, the ring and the
+vantage draw as they did, 60 drawings of 60. `npm test` was not run.
+
+## 11. A place laid over the whole (`handover.html`)
 
 **What it shows.** An hour hand, and the reads of where it stands. Each leaves which of K places round the dial the hand is in, and what sets the next read is chosen.
 
@@ -257,7 +279,7 @@ at random that fell in the kept places: the same places. `npm test` was not run 
 - **The hour hand going,** at a clock's own pace: the stretch stretches the thing's moves too. At K = 12 each dial's hand goes twelve times as fast as the last's, and a place kept holds for 30 minutes on the mean, then 2½, then 12½ seconds, one second, a twelfth of one, and a hundred and fiftieth. One the hand has left is drawn empty, the finest first.
 
 **What is put in.** The handover itself. The clock is only a picture of it: in a clock the fast hand drives the slow one, and nothing lays a place over a dial. For a place only held the handover stays put in, since no move stretches (R1832). Sharp reads, too, and the clock's pace. The places are drawn even on the dial, as the weight has them, and
-are counted from one horizon through home to the other, as in §5's "The same on both sides of home"; counted from home to what lies across, a dial has twice as many right round. That only the one weight is left as it was by the handover, at every K, is not shown here; it is nearest to "To make, 3". The mathematics is a number's digits, and classical.
+are counted from one horizon through home to the other, as in §5's "The same on both sides of home"; counted from home to what lies across, a dial has twice as many right round. That only the one weight is left as it was by the handover, at every K, is not shown here; section 10 is the nearest to it. The mathematics is a number's digits, and classical.
 
 **Checked.** At each K, 4,000 places of the hand at random: up to six reads handed over against one read of Kⁿ places, worked in whole numbers, the same place every time; the last place by a move, 40 reads, never under 1/2K and home back after every two; all the places, 1/K halved at each read, and at K = 2 the handover's own places. The minute hand against each of the 43,200 seconds of the half day.
 How long a place holds, by the page's own test, from 400 at random: 0.93 to 1.02 of half a place in the first five dials. `npm test` was not run.

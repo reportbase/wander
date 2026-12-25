@@ -1,0 +1,32 @@
+1. The K from 2 to 32 at which the swing is as long in each place as in any other
+   step     every one
+   path     
+   share    2
+   wave 1   
+   wave 2   2
+   wave 3   3
+   wave 4   2, 4
+   wave 5   5
+   wave 6   2, 3, 6
+   wave 7   7
+   wave 8   2, 4, 8
+   wave 9   3, 9
+   wave 10  2, 5, 10
+   wave 11  11
+   wave 12  2, 3, 4, 6, 12
+   wave 13  13
+   wave 14  2, 7, 14
+   wave 15  3, 5, 15
+   wave 16  2, 4, 8, 16
+2. A wave of m is level where K goes into m and nowhere else, by the table: True
+   and by whole numbers: the wave leaves the edge j where it was only if m j/K is whole, and that is so for every j where K goes into m and nowhere else: True
+3. How long the swing is in each place from a top to the middle, in even shares
+   step     K =  8: 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000
+   path     K =  8: 2.574 1.107 0.881 0.772 0.709 0.671 0.649 0.638
+   share    K =  8: 0.723 0.916 1.114 1.248 1.248 1.114 0.916 0.723
+   wave 8   K =  8: 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000
+   wave 8   K = 16: 0.713 1.287 1.287 0.713 0.713 1.287 1.287 0.713 0.713 1.287 1.287 0.713 0.713 1.287 1.287 0.713
+   wave 8   K =  3: 0.940 1.119 0.940
+   wave 8   K =  5: 1.076 1.011 0.826 1.011 1.076
+4. The least of the gap from level, 1 less the shortest over the longest, among all the squares that are not level: 0.0375
+5. The page's own 19 rows of 31 against these, farthest apart: 8.4e-15; its edges, five laws at K = 2, 3, 8, 16 and 32: 2.2e-16
