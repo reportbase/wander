@@ -134,3 +134,5 @@ the 5.4 M, the fifth of a lean, and that no other passage read contradicts the f
 - **f = 1.6 and more** keeps K at 2 only once it is there. Begun near the thing at K = 1,000 it stayed in the
   hundreds.
 - **Known before:** Goodman and Gersho 1974 as well as Jayant 1973.
+
+What in the world does it was looked for next, in `plans/ripples.md`.

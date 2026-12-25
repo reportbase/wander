@@ -1,0 +1,47 @@
+A. The loss over the move's mean square M, by the reads T the width is a mean over; a twelfth 0.0833, a ninth 0.1111
+                                 T=1       T=3       T=10      T=30      T=100     
+   a bell                        0.1014    0.1000    0.0998    0.0997    0.1000      +- 0.0002
+   rests 90 in 100               0.1122    0.1101    0.1099    0.1097    0.1097      +- 0.0007
+   rests 99 in 100               0.1266    0.1105    0.1108    0.1134    0.1122      +- 0.0028
+   3 in 100 twenty times larger  0.1217    0.1078    0.1053    0.1029    0.1026      +- 0.0008
+   to and fro                    0.0686    0.1681    0.2685    0.3107    0.3254      +- 0.0008
+   always one way                0.0936    0.1007    0.1061    0.1079    0.1086      +- 0.0002
+   one way, 1 then 3             0.0777    0.0895    0.0897    0.0944    0.0953      +- 0.0006
+   + + - and three rests         0.1661    0.1041    0.1024    0.1044    0.1054      +- 0.0021
+
+B. Missed just before the next read, over M
+   a bell                        1.103     1.099     1.098     1.098     1.101     
+   rests 90 in 100               1.283     1.145     1.122     1.109     1.109     
+   rests 99 in 100               1.319     1.159     1.152     1.174     1.135     
+   3 in 100 twenty times larger  1.231     1.123     1.108     1.102     1.104     
+   to and fro                    0.931     1.598     2.286     2.588     2.693     
+   always one way                1.092     1.192     1.180     1.110     1.100     
+   one way, 1 then 3             0.797     1.056     1.100     1.111     1.111     
+   + + - and three rests         1.343     1.027     1.093     1.101     1.099     
+   To and fro is outside: the width comes to twice the move and stays, two places and the thing now in one, now in the other; 4/12 = 0.3333
+
+C. A thing that holds still: bits a read, half log2 of 1/(1 - 3/(4T))
+   T=1: 1.000  T=3: 0.208  T=10: 0.056  T=30: 0.018  T=100: 0.005
+
+D. The places made by the moves themselves, f of the move on the mean: loss over M, against f^2/12; and missed, against 1 + f^2/12
+   f=0.65 a bell                        0.0352  0.0352    1.035  1.035
+   f=0.65 rests 90 in 100               0.0351  0.0352    1.033  1.035
+   f=0.65 rests 99 in 100               0.0360  0.0352    1.070  1.035
+   f=0.65 3 in 100 twenty times larger  0.0351  0.0352    1.034  1.035
+   f=0.65 to and fro                    0.0352  0.0352    1.103  1.035
+   f=0.65 always one way                0.0352  0.0352    1.035  1.035
+   f=0.65 one way, 1 then 3             0.0352  0.0352    1.028  1.035
+   f=0.65 + + - and three rests         0.0352  0.0352    1.032  1.035
+   f=1.63 a bell                        0.2213  0.2214    1.221  1.221
+   f=1.63 rests 90 in 100               0.2208  0.2214    1.227  1.221
+   f=1.63 rests 99 in 100               0.2262  0.2214    1.267  1.221
+   f=1.63 3 in 100 twenty times larger  0.2207  0.2214    1.221  1.221
+   f=1.63 to and fro                    0.2215  0.2214    1.305  1.221
+   f=1.63 always one way                0.2215  0.2214    1.221  1.221
+   f=1.63 one way, 1 then 3             0.2214  0.2214    1.242  1.221
+   f=1.63 + + - and three rests         0.2214  0.2214    1.298  1.221
+
+E. With the width held, the place in a place goes round by a turn, e -> e + m - w/2 (mod w), whatever the moves m: an even spread stays even (exact)
+   100,000 places after six moves of a pattern, in twenty parts: least and most 5000 5000
+
+F. R1849's layer: piece L breaks at its middle; the step of a grain's home and the next places, over L: 0.25 0.25
