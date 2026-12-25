@@ -13832,6 +13832,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The chain brought up to date an eleventh time** (25 Dec 2026; Tom: "yes", to updating the chain;
+  `plans/written-levels.md`): after BYT run 3; step 6 moved (both limits found on one stream: the field's own depth set
+  by its daily swing, 11 and 10 bits, and the cycle reaching 11 in about 25 days and held no deeper); a swing's limit is
+  its range, not a pace; a sentence offered for *Reads and Writes* §4 "Whether K is too small is physics' to say", under
+  R1810; held, not ruled; no paper text changed.
 - **BYT run 3, how deep the field itself goes: Q2, Q3, Q4 held, Q1 killed** (25 Dec 2026; Tom: "yes", to finding how
   deep the field itself goes from a longer record; `plans/byt-plan.md`, `runs/byt/byt3.py`, `run3.txt`, `obs3.sha256`;
   predictions committed first, bd79519, amended before the run, 1e8881d, for Honolulu's missing days): the field's own
