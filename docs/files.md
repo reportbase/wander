@@ -22,6 +22,12 @@ is told as a held one, K without end; 1% off that K is about 103, and read twice
 worst there is. So what holds still is a thing and a way of reading it. It says what the page demonstrates and what it does
 not, SWB's mixed answer among it. Nothing in the paper was changed.
 
+*`plans/place-or-sum.md`, `runs/place-or-sum/check.py`* (25 Dec 2026, Tom: "yes, work out place versus sum"): what the write gets from
+keeping one place of the K and not an amount. Small knocks never move a kept place, however many (exact), and a sum gathers every
+one. So the quantization loss is paid once, against something at every knock; the place has to be over about 3½ knocks wide and
+settled again at every act; it does nothing against one large knock. Depth comes from the handing on, and the place makes it
+last. Classical (Shannon's repeaters); ours is only which part of the write does which. A wording offered; the paper unchanged.
+
 *`plans/loss.md`, `runs/loss/check.py`* (25 Dec 2026, Tom: "yes, look for the loss"): the comet of `cmt-plan.md` with a share lost at
 each act. Mercury's turning is one: the Sun straightens its long axis mostly at the closest passage (0.87 of it in a third of the
 time), the spin keeps what is left, and a little is lost inside each round, so it has closed in. It keeps one of its two alike
