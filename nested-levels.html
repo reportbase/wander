@@ -20,7 +20,7 @@
 body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
   padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
   padding-block: 28px 40px; }
-main { max-width: 1100px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+main { max-width: 1400px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
 header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
 .about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
@@ -35,7 +35,8 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
 .seg button:hover { border-color: var(--line); }
 .seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
 .seg button:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
-.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.pair { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 18px; }
+@media (max-width: 1080px) { .pair { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 760px) { .pair { grid-template-columns: 1fr; } }
 .figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; display: flex;
   flex-direction: column; gap: 10px; min-width: 0; }
@@ -80,6 +81,15 @@ canvas { display: block; width: 100%; }
         <div class="stat"><b id="missN">–</b><span>the whole missed</span></div>
         <div class="stat"><b id="botN">–</b><span>K at the parts</span></div>
         <div class="stat"><b id="nN">0</b><span>wholes</span></div>
+      </div>
+    </div>
+    <div class="figure">
+      <h2 id="titleG">Found</h2>
+      <canvas id="cvG" aria-label="The same levels, each finding its own K by its own count"></canvas>
+      <div class="stats">
+        <div class="stat"><b id="missG">–</b><span>the whole missed</span></div>
+        <div class="stat"><b id="botG">–</b><span>K at the parts</span></div>
+        <div class="stat"><b id="nG">0</b><span>wholes</span></div>
       </div>
     </div>
   </div>
@@ -144,6 +154,48 @@ canvas { display: block; width: 100%; }
     return Ks;
   }
 
+  // ── Found (FKP, plans/fkp-plan.md): every level finds its own K by its own count, nothing outside the nest. A level's
+  // count for a group of m inputs: the composite of the m written inputs lies in the same slot of the level above as the
+  // composite of the inputs as they came (levelK's test; the leftover read one bit finer is the same identity, CFK F5).
+  // log2 K up a quarter a miss, down q/(1 - q) of a quarter a hold, averaged over the level's groups (CFK run 1). Mode
+  // 'level': each level's criterion q. Mode 'whole': one criterion q_h for every level, moved by the whole's own count,
+  // log2 q_h down 0.1 a miss and up q/(1 - q) of 0.1 a hold (CFK run 2's handed criterion, the top's K given). ──
+  var LKMAX = 20, LQMIN = Math.log2(0.005), LQMAX = Math.log2(0.5);
+  function foundState(shape, Ktop, q, mode) {
+    return { shape: shape, Ktop: Ktop, q: q, mode: mode, lK: shape.map(function () { return 1; }), lq: Math.log2(q) };
+  }
+  function foundKs(S) { return S.lK.map(function (l) { return Math.max(2, Math.round(Math.pow(2, l))); }); }
+  function foundAct(S, R, keep) {
+    var shape = S.shape, Ks = foundKs(S), tr = [], ap = [], i, j, n = 1, qL = S.mode === 'whole' ? Math.pow(2, S.lq) : S.q;
+    for (i = 0; i < shape.length; i++) n *= shape[i];
+    for (i = 0; i < n; i++) { var u = (R() - 0.5) * PI; tr.push(u); ap.push(u); }
+    var levels = keep ? [] : null, up = 0.25, down = 0.25 * qL / (1 - qL);
+    for (var L = 0; L < shape.length; L++) {
+      var m = shape[L], K = Ks[L], Kab = L + 1 < shape.length ? Ks[L + 1] : S.Ktop, t2 = [], a2 = [], miss = 0, groups = 0;
+      if (keep) levels.push({ t: tr[0], a: ap[0], w: lump(ap[0], K), K: K });
+      for (i = 0; i < tr.length; i += m) {
+        var st2 = 0, sa = 0, sc = 0;
+        for (j = 0; j < m; j++) { st2 += tr[i + j]; sa += lump(ap[i + j], K); sc += ap[i + j]; }
+        if (slot(sa, Kab) !== slot(sc, Kab)) miss++;
+        groups++; t2.push(wrap(st2)); a2.push(wrap(sa));
+      }
+      S.lK[L] = Math.min(LKMAX, Math.max(1, S.lK[L] + (miss * up - (groups - miss) * down) / groups));
+      tr = t2; ap = a2;
+    }
+    var wmiss = slot(tr[0], S.Ktop) !== slot(ap[0], S.Ktop);
+    if (S.mode === 'whole') S.lq = Math.min(LQMAX, Math.max(LQMIN, S.lq + (wmiss ? -0.1 : 0.1 * S.q / (1 - S.q))));
+    return { miss: wmiss, t: tr[0], a: ap[0], levels: levels, Ks: Ks };
+  }
+  function found(shape, Ktop, q, mode, acts, seed) {  // settled: geometric means of K used and q_h over the second half
+    var S = foundState(shape, Ktop, q, mode), R = rng(seed), h = Math.floor(acts / 2), sK = shape.map(function () { return 0; }), sq = 0, w = 0;
+    for (var t = 0; t < acts; t++) {
+      var qh = S.lq, r = foundAct(S, R, false);
+      if (t >= h) { r.Ks.forEach(function (k, L) { sK[L] += Math.log2(k); }); sq += qh; if (r.miss) w++; }
+    }
+    return { Ks: sK.map(function (s) { return Math.pow(2, s / (acts - h)); }), qh: S.mode === 'whole' ? Math.pow(2, sq / (acts - h)) : q,
+      miss: w / (acts - h) };
+  }
+
   // ── State and controls ──
   var PACKS = {
     16: [[16], [4, 4], [2, 2, 2, 2]],
@@ -182,6 +234,7 @@ canvas { display: block; width: 100%; }
     seg('segM', [['level', 'each level to its own limit'], ['whole', 'the whole held']], function () { return st.mode; },
       function (v) { st.mode = v; });
     document.getElementById('titleN').textContent = 'Nested, ' + packName(PACKS[st.N][st.pack]);
+    document.getElementById('titleG').textContent = 'Found, ' + packName(PACKS[st.N][st.pack]);
     recompute();
   }
 
@@ -189,6 +242,7 @@ canvas { display: block; width: 100%; }
   var css = function (n) { return getComputedStyle(document.documentElement).getPropertyValue(n).trim(); };
   var F = { shape: null, Ks: null, n: 0, w: 0, last: null, cv: document.getElementById('cvF'), id: 'F' };
   var N = { shape: null, Ks: null, n: 0, w: 0, last: null, cv: document.getElementById('cvN'), id: 'N' };
+  var G = { shape: null, Ks: null, n: 0, w: 0, last: null, cv: document.getElementById('cvG'), id: 'G', fs: null, ring: [] };
   var ROW = 46, TOP = 12;
   function draw(S) {
     var cv = S.cv, rows = S.shape ? S.shape.length + 1 : 1, d = window.devicePixelRatio || 1;
@@ -223,6 +277,7 @@ canvas { display: block; width: 100%; }
   }
   function stats(S) {
     var r = S.n ? S.w / S.n : NaN, el = document.getElementById('miss' + S.id);
+    if (S.ring) r = S.ring.length ? S.w / S.ring.length : NaN;         // found: over the last 2,000 wholes
     el.textContent = S.n ? r.toFixed(3) : '–'; el.classList.toggle('over', S.n > 400 && r > st.q + 0.02);
     document.getElementById('bot' + S.id).textContent = S.Ks ? S.Ks[0] : '–';
     document.getElementById('n' + S.id).textContent = S.n.toLocaleString();
@@ -232,7 +287,8 @@ canvas { display: block; width: 100%; }
   function recompute() {
     var my = ++job; F.Ks = N.Ks = null; F.n = F.w = N.n = N.w = 0; F.last = N.last = null;
     F.shape = PACKS[st.N][0]; N.shape = PACKS[st.N][st.pack];
-    stats(F); stats(N); draw(F); draw(N);
+    G.shape = N.shape; G.fs = foundState(G.shape, st.K, st.q, st.mode); G.Ks = foundKs(G.fs); G.n = G.w = 0; G.ring = []; G.last = null; G.live = rng(9);
+    stats(F); stats(N); stats(G); draw(F); draw(N); draw(G);
     history.replaceState(null, '', '?N=' + st.N + '&pack=' + st.pack + '&K=' + st.K + '&q=' + st.q + (st.mode === 'whole' ? '&mode=whole' : ''));
     setTimeout(function () {                            // let the controls paint before the search
       if (my !== job) return;
@@ -247,11 +303,16 @@ canvas { display: block; width: 100%; }
       if (!S.Ks) return;
       for (var i = 0; i < 40; i++) { var r = whole(S.shape, S.Ks, st.K, live, i === 39); S.n++; if (r.miss) S.w++; if (i === 39) S.last = r; }
     });
-    if (now - lastDraw > 350) { lastDraw = now; draw(F); draw(N); stats(F); stats(N); }
+    if (G.fs) for (var i = 0; i < 40; i++) {
+      var r = foundAct(G.fs, G.live, i === 39); G.n++; G.ring.push(r.miss); if (r.miss) G.w++;
+      if (G.ring.length > 2000 && G.ring.shift()) G.w--;
+      if (i === 39) { G.last = r; G.Ks = foundKs(G.fs); }
+    }
+    if (now - lastDraw > 350) { lastDraw = now; draw(F); draw(N); draw(G); stats(F); stats(N); stats(G); }
     requestAnimationFrame(tick);
   }
-  window.addEventListener('resize', function () { draw(F); draw(N); });
-  window.__nest = { st: st, flat: F, nested: N, throttle: throttle, missRate: missRate, PACKS: PACKS,
+  window.addEventListener('resize', function () { draw(F); draw(N); draw(G); });
+  window.__nest = { st: st, flat: F, nested: N, foundPanel: G, found: found, throttle: throttle, missRate: missRate, PACKS: PACKS,
     ready: function () { return !!(F.Ks && N.Ks); } };
   build();
   requestAnimationFrame(tick);
