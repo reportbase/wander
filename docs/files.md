@@ -5,7 +5,8 @@ the same thing.
 *`plans/halvings.md`, `runs/halvings/check.py` (25 Dec 2026, Tom: "yes, write up J and the halvings once the check is
 back").* What a read of K holds is the product of cos² of every step home has still to take, one bit a step, so J is the
 steps not yet taken; the mathematics Viète's and Kac's. The script also runs again what a second Claude found when it
-checked the J notes (E to H; a minute). Not ruled; a wording is offered.
+checked the J notes (E to H; a minute). Ruled the same day (R1853), with R1845, R1846 and R1848 put right;
+`runs/moving-record/jumps.py` (ten seconds) sets one step against the whole record for a thing that mostly rests.
 
 *`plans/j-write.md`, `runs/j-write/check.py` (25 Dec 2026, Tom: "the write could use this information to figure out k").*
 K need be only so large that J is small against what the thing's own move or lean takes, and the write can find that K

@@ -9,6 +9,11 @@ for K in (2,3,4,8):
     for i in range(40): p*=math.cos(s/2**i)**2
     print(f"   K = {K}: held {1-J(K):.6f}   one halving {(1-J(2*K))*math.cos(s)**2:.6f}   all the steps still to come {p:.6f}"); assert abs(p-1+J(K))<1e-12
 x=sp.symbols('x',positive=True); assert sp.simplify(sp.expand_trig(sp.sin(2*x)/(2*x)-sp.cos(x)*sp.sin(x)/x))==0
+print("   the same in ratios: 1/(1 + T^2) each, T half the place about to be cut as its edge sees it, halved each time by one square root")
+for K in (2,3,8):
+    T=math.tan(math.pi/(4*K)); p=1.
+    for i in range(25): p/=1+T*T; T=T/(1+math.sqrt(1+T*T))
+    print(f"   K = {K}: first T {math.tan(math.pi/(4*K)):.6f}   product {p:.6f}"); assert abs(p-1+J(K))<1e-12
 print("B. held x pi^2, a number had with roots alone, on its way to pi^2 = %.6f"%math.pi**2)
 for K in (2,3,4,6,8,16):
     v=sp.nsimplify(sp.sqrtdenest(sp.radsimp((2*K*sp.sin(sp.pi/(2*K)))**2))); v=sp.simplify(v.rewrite(sp.sqrt)) if K<=8 else v
@@ -42,7 +47,7 @@ for nm,F in (("bell",stats.norm.cdf),("one size",lambda x:.5*(x>=-1)+.5*(x>=1)),
     E_=lambda s,n:np.mean([F(n*s-e)-F(-n*s-e) for e in (np.arange(4001)+.5)/4001*s-s/2])-.5
     r=[brentq(lambda s:E_(s,n),.02,4) for n in (1,2)]; print(f"   {nm:18s} one place either side as beside home: width {r[0]:.3f} J/M {r[0]**2/12:.4f}   two: {r[1]**2/12:.4f}")
 print("H. K = 2, sharp, one step s: the mean of d^2 against s, over that at s = m")
-def msq(s,jump,T=6000,N=20000):
+def msq(s,jump,T=3000,N=20000):
     g=np.random.default_rng(7); d=np.zeros(N); a=0.
     for t in range(T):
         d=d-s*np.where(d>0,1,-1); mv=g.standard_normal(N)

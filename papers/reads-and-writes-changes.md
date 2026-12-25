@@ -1289,3 +1289,11 @@ another, not a saving; no new number (R1698).*
 atoms on a crystal as the case to think of for a home of the thing's kind, their lean expected. Looked up, the step is
 alike and measured, and the hops lean toward a ring round the other atom and not toward it. The passage's third way
 now has a paragraph of its own. C5.41 follows. No premise or limit moved.*
+
+*25 December 2026: R1853 (Tom: "yes, record the halvings ruling and correct those three"). §5 gains "The loss is the
+steps still to come", before "A turn gone through again"; the first page and §4 point to it; Kac 1959 is in the
+references. And three rulings are put right after a check from scratch. That one step tells a moving thing as closely
+as the whole record is now said of the widest it can be out, or of a bell's moves, or of a wide lean: a thing that
+moves one read in ten is held 1.47 m off by the record and 1.66 m by one step (R1845, R1846). That the thing's own
+move is the best step is now said in its one sense, and of a read that tells only the side (R1848). C5.35 and C5.39
+follow; C5.42 is new. No premise moved.*

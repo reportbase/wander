@@ -3,7 +3,7 @@
 *J here is the quantization loss (R1851).*
 
 *25 December 2026. Tom: "it would be pure poetry if the fish eye distortion is the bridge between the continuous and
-the discrete"; "yes, write up J and the halvings once the check is back". Not ruled. Script:
+the discrete"; "yes, write up J and the halvings once the check is back". Ruled the same day (R1853). Script:
 `runs/halvings/check.py`.*
 
 **In short.** J is the steps home has not yet taken. Each step is one bit, and what a read holds is the cosines of all
@@ -97,7 +97,7 @@ break. It does so by its own law, so it shows a thing that halves, and is no sup
   places, sinc²(π/2K), in the building of antennas (TU Berlin's course notes, seen in a search's summary only). That J
   is the steps not taken is a reading. It was not found in two searches, which is thin (R1806).
 
-## A wording offered, not ruled
+## Ruled, 25 December 2026 (R1853)
 
 > The quantization loss is the steps home has not yet taken. After a read of K, home at the middle of the place kept,
 > each further halving is one bit and one step, and what the read holds, one less the loss, is the product of cos² of
