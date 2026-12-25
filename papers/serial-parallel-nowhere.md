@@ -14706,6 +14706,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **The last three sources from memory looked up** (25 Dec 2026; Tom: "yes, look up the other sources"): Rokhlin 1961,
   Kramers 1940 and the ratio of two correlated normals. All hold; the first two are worded as the source has them, and
   the third now says "of one size" (`plans/references-check.md`, its last section).
+- **The physics paper's last from memory looked up** (25 Dec 2026; Tom: "yes, look up the two in the physics paper"): the
+  list of what is in print about a pull carried up, and the double layer. All hold; the double layer's 4π is a choice of
+  unit (Kellogg 1929). `plans/references-check.md`, its last section.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

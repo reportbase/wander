@@ -1339,13 +1339,14 @@ Three things stop it. The identity is a sum, a write's statistic: the read's own
 misses by 59%. It holds only with nothing on the reader's side: a mass between misses by 82%, one above the reader by
 96%. And what lies on that side the reading takes for its mirror in the plane, the vertical part flipped (found after
 the run). The read's heat carries a write's pull only through a write's operation, and being one hemisphere folds the
-near side onto the far. Every part is in print (Poisson's half-space integral; upward continuation, Peters 1949,
-Henderson and Zietz 1949, Dean 1958, Blakely 1995; equivalent sources, Dampney 1969; Kelvin's images; Cauchy's
-closure, 1853; Kakutani 1944, Spitzer 1958; cited from memory, not checked), none sorted by reads and writes: the
-kernel and density both held as gravity's (R1195), the survey plane data rather than a write others read, the
-continuation height a sensor's setting rather than a standpoint, the mirror a boundary condition with no reader; and
-Holtsmark's law of random pulls (1919; Chandrasekhar 1943) is a law of amounts, index 3/2, not the turn's (R1203).
-[exact: CRC]
+near side onto the far. Every part is in print: Poisson's integral for a half-space, which Kellogg (1929, p. 243) puts
+as taken over the solid angle; the mirror in a plane (Kellogg, p. 229); upward continuation (Peters 1949, Henderson and
+Zietz 1949, Dean 1958, Blakely 1995); equivalent sources (Dampney 1969); the Cauchy's widths adding (Cauchy 1853, eqs.
+14 and 25); and a random path's first landing place (Kakutani 1944), which on lines at growing depth is the Cauchy
+process (Spitzer 1958). What was read of each is in the references. None is sorted by reads and writes: the kernel and
+density both held as gravity's (R1195), the survey plane data rather than a write others read, the continuation height a
+sensor's setting rather than a standpoint, the mirror a boundary condition with no reader; and Holtsmark's law of random
+pulls (1919; Chandrasekhar 1943) is a law of amounts, index 3/2, not the turn's (R1203). [exact: CRC]
 
 *Fingers reading fingers reading the payload* (R1238). Read as layers, the reader's fingers (one hemisphere, no
 amount), the plane's (each weighing its column) and the payload stack into one set, heights summed: a plane at 1 over
@@ -1529,21 +1530,21 @@ with an independently known depth. [exact: ACS]
 *Writes the read takes for a continuum* (R1268–R1271; CDW runs 1–3; on a line, `gravity-ring.html`'s row). The read's
 heat over writes at the whole numbers sums exactly to sinh(2πH)/(cosh(2πH) − cos(2πf)), the wrapped Cauchy (Poisson
 summation): discreteness is left as a half-ripple of about 2e^(−2πH) of the mean, 0.0037 at one write a thumb, 3·10⁻²²
-at eight, so past one write a thumb a read cannot tell its writes from a continuum. Discreteness is an actor only for
-a read fine enough to see it. A row of masses s apart at depth d, read from a, is the same with u = (a + d)/s: an
-equal row's ripple (max − min, over the mean) is exactly 2/sinh(2πu), masses told apart go as e^(−πu). Pulled back
-out, the total mass always comes back; the arrangement fails near u ≈ ln(1/σ)/π (slope 0.925 of π at σ = 10⁻⁶; at 10⁻³
-untested by my window): the inverse problem as discreteness falling below the read's reach. A chain of reads is one
-read: an objective h₁, a magnification M and later reads h₂, h₃ give exactly the read from h₁ + (h₂ + h₃)/M (to
-2·10⁻¹² of the peak), so the layers never show, a later read counts 1/M, and none gives back what an earlier one
-smoothed. A detector between is a write: its pixels leave their own ripple, 2e^(−2πh₃/p), and its box adds sinc(πp/M).
-A search at snippet depth found the equation and its uses standard (upward continuation, e^(−kh) a wavelength, so
-e^(−2πh/s) for a row; downward continuation ill-posed; the Poisson kernel; the wrapped Cauchy; Abel summation) and the
-kernel as the point's geometry in part (an interval's harmonic measure in the half-plane is the angle it subtends over
-π; from memory, a uniform double layer's potential is its solid angle over 4π); not found: the continuation kernel
-named as the law a look uses, the row's ripple as a lattice against a sheet, and the sorting. By R1240 the two
-densities share a form for different reasons; this says what each reads of the other, not that they are one. [exact:
-CDW]
+at eight, so past one write a thumb a read cannot tell its writes from a continuum. Discreteness is an actor only for a
+read fine enough to see it. A row of masses s apart at depth d, read from a, is the same with u = (a + d)/s: an equal
+row's ripple (max − min, over the mean) is exactly 2/sinh(2πu), masses told apart go as e^(−πu). Pulled back out, the
+total mass always comes back; the arrangement fails near u ≈ ln(1/σ)/π (slope 0.925 of π at σ = 10⁻⁶; at 10⁻³ untested
+by my window): the inverse problem as discreteness falling below the read's reach. A chain of reads is one read: an
+objective h₁, a magnification M and later reads h₂, h₃ give exactly the read from h₁ + (h₂ + h₃)/M (to 2·10⁻¹² of the
+peak), so the layers never show, a later read counts 1/M, and none gives back what an earlier one smoothed. A detector
+between is a write: its pixels leave their own ripple, 2e^(−2πh₃/p), and its box adds sinc(πp/M). A search at snippet
+depth found the equation and its uses standard (upward continuation, e^(−kh) a wavelength, so e^(−2πh/s) for a row;
+downward continuation ill-posed; the Poisson kernel; the wrapped Cauchy; Abel summation) and the kernel as the point's
+geometry in part (an interval's harmonic measure in the half-plane is the angle it subtends over π; a double layer of
+unit moment has for its potential the solid angle it subtends, Kellogg 1929, p. 68, a 4π dividing it only where the unit
+is so chosen); not found: the continuation kernel named as the law a look uses, the row's ripple as a lattice against a
+sheet, and the sorting. By R1240 the two densities share a form for different reasons; this says what each reads of the
+other, not that they are one. [exact: CDW]
 
 *Pulling overlapping Cauchys apart* (R1274–R1281; SEP runs 1–6; `separate.html`). Each line is a standpoint m + iγ,
 the read geometry, and an amount, the payload; with no noise both come back exactly (Prony). From one standpoint the
@@ -3947,10 +3948,15 @@ Cook, J. D. (2018). Anatomy of a posit number. Blog post, johndcook.com, 11 Apri
 
 Curry, J. J., Den Hartog, E. A. and Lawler, J. E. (1997). Radiative lifetimes of Dy I and Dy II. *Journal of the Optical Society of America B* 14, 2788.
 
+Dampney, C. N. G. (1969). The equivalent source technique. *Geophysics* 34(1), 39–53. (The abstract only.)
+
 Damour, T. and Deruelle, N. (1985). General relativistic celestial mechanics of binary systems. I. The post-Newtonian
 motion. *Annales de l'Institut Henri Poincaré, Physique théorique* 43, 107–132.
 
 Darwin, C. G. (1920). The dynamical motions of charged particles. *Philosophical Magazine* 39, 537–551.
+
+Dean, W. C. (1958). Frequency analysis for gravity and magnetic interpretation. *Geophysics* 23(1), 97–127. (The
+abstract only: going up is an exponential falling with frequency, and going down is one over it.)
 
 Dehlinger, D. and Mitchell, M. W. (2002). Entangled photons, nonlocality, and Bell inequalities in the undergraduate
 laboratory. *American Journal of Physics* 70, 903–910. arXiv:quant-ph/0205171.
@@ -4097,6 +4103,9 @@ Helmholtz, H. von (1868). Über die Thatsachen, die der Geometrie zum Grunde lie
 
 Henderson, D. (1975). A simple equation of state for hard discs. *Molecular Physics* 30, 971.
 
+Henderson, R. G. and Zietz, I. (1949). The upward continuation of anomalies in total magnetic intensity fields.
+*Geophysics* 14(4), 517–534. (The abstract only.)
+
 Hofsäss, S., Padilla-Castillo, J. E., Wright, S. C., Kray, S., Thomas, R., Sartakov, B. G., Ohayon, B., Meijer, G. and Truppe, S. (2023). High-resolution isotope-shift spectroscopy of Cd I. arXiv:2210.11425.
 
 Horodecki, R., Horodecki, P. and Horodecki, M. (1995). Violating Bell inequality by mixed spin-½ states: necessary and
@@ -4124,6 +4133,9 @@ Inference, and Statistical Theories of Science*, vol. II, ed. W. L. Harper and C
 Johnson, M. D. et al. (2020). Universal interferometric signatures of a black hole's photon ring. *Science
 Advances* 6, eaaz1310.
 
+Kakutani, S. (1944). Two-dimensional Brownian motion and harmonic functions. *Proceedings of the Imperial Academy
+(Tokyo)* 20(10), 706–714. (Pp. 706, 710 and 711 read.)
+
 Kato, S. and McCullagh, P. (2020). Some properties of a Cauchy family on the sphere derived from the Möbius
 transformations. *Bernoulli* 26(4), 3224–3248.
 
@@ -4132,6 +4144,8 @@ et appliquées* 10, 364–367. (Inversion in a sphere; the method of images.)
 
 Kidder, L. E. (1995). Coalescing binary systems of compact objects to (post)^{5/2}-Newtonian order. V. Spin effects.
 *Physical Review D* 52, 821–847.
+
+Kellogg, O. D. (1929). *Foundations of Potential Theory.* Berlin: Springer. (Pp. 67–69, 228–230 and 243 read.)
 
 Knight, F. B. (1976). A characterization of the Cauchy type. *Proceedings of the American Mathematical Society* 55,
 130–135.
@@ -4220,6 +4234,9 @@ Pauli, W. (1927). Zur Quantenmechanik des magnetischen Elektrons. *Zeitschrift f
 Peebles, P. J. E. and Wilkinson, D. T. (1968). Comment on the anisotropy of the primeval fireball. *Physical Review* 174,
 2168.
 
+Peters, L. J. (1949). The direct approach to magnetic interpretation and its practical application. *Geophysics* 14(3),
+290–320. (The abstract only.)
+
 Penrose, R. (1959). The apparent shape of a relativistically moving sphere. *Proceedings of the Cambridge Philosophical
 Society* 55, 137.
 
@@ -4273,6 +4290,9 @@ for mixed states in interferometry. *Physical Review Letters* 85, 2845–2849.
 
 Smith, H. Jr. and Eichhorn, H. (1996). On the estimation of distances from trigonometric parallaxes. *Monthly Notices
 of the Royal Astronomical Society* 281, 211–218.
+
+Spitzer, F. (1958). Some theorems concerning 2-dimensional Brownian motion. *Transactions of the American Mathematical
+Society* 87, 187–197. (§3 read.)
 
 Standish, E. M. Keplerian elements for approximate positions of the major planets. JPL Solar System Dynamics,
 ssd.jpl.nasa.gov/planets/approx_pos.html (read 10 December 2026).
