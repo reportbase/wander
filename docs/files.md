@@ -192,6 +192,11 @@ ideas.    use that session for ideas.").* K held, and the next read when the thi
 first page's third clause is then kept at any K with no beat, size or share put in, and the record is the same at any
 pace. A thing that holds still is told no closer than a place. Six seconds.
 
+*`plans/one-write.md`, `runs/one-write/check.py` (25 Dec 2026, Tom: "yes, look for the rule").* One write for a thing
+that moves and one that holds still: a read at a beat or a leaving, whichever is first, and the next places as wide as
+home has gone since the last beat. With no beat none can. It is no better read for read than the first page's; what it
+shows is that a beat is for rests alone. Two seconds.
+
 *`plans/one-rule.md`, `runs/one-rule/check.py`, `runs/one-rule/rests.py` (25 Dec 2026, Tom: "Work out one rule").* One
 rule for the write's places that suits a thing that holds still and one that moves: half as wide as home's last step,
 R1854 with its ratio ½ and not 1. About 1.5 bits a read for a still thing; a loss of 0.021 to 0.023 of M under twelve

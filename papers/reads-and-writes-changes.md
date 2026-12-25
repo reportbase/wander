@@ -1500,3 +1500,7 @@ bursts, unflagged, that made most of its leaves at 9 and 10 (BYT run 10, C4.36).
 tenth of the rate there, and 1.27 at Boulder with its storm; walks read so step 0.6 to 1.0 from one step set to the
 next, so no one walk measures the step. C4.33 to C4.35 reworded with the cleaned figures, C4.32 marked as read with the
 bursts in, C4.36 added. The state page is unchanged: no premise, limit or item for Tom moved. No new number (R1698).*
+
+*25 December 2026: what a beat is for (Tom: "yes, look for the rule"). §5 has a new passage of that name and C5.60 is
+added. The open question in the first page's row for no beat between reads is answered there; nothing else on that
+page is changed.*
