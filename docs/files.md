@@ -477,7 +477,10 @@ staircase predicted from its median time in a slot is not there. Script `byt8.py
 diff. Run 9 (Tom: "Plan that test"; predictions fdac427): the field-alone stage on 2023 only;
 Z1 and Z2 killed as planned, then Fredericksburg's 2023 found to hold unflagged values not the field's and Boulder's
 three bad single seconds; the cycle not run. Script `byt9a.py`, output `run9a.txt`, reproduced by diff; `byt9.py` not
-run; checksums `obs9.sha256`.
+run; checksums `obs9.sha256`. Run 10 (Tom: "Check the 2024 jumps"; predictions 2bbc7f4): Fredericksburg's
+2024 one-second changes over 20 nT, all 21 clusters local (set against Tucson, Newport and Bay St. Louis), taken out by
+a rule; C1 held, C2 to C5 killed: cleaned, Fredericksburg settles at 10.28 at one act a second and steps 1.22 a tenth of
+the rate, not 0.90; walks read so step 0.63 to 1.00. Script `byt10.py`, output `run10.txt`, reproduced by diff.
 
 *`docs/keep-the-case.md` (24 Dec 2026, Tom: "yes, shorten the keep the case section").* The October text of `CLAUDE.md`'s
 "keep the case" section, moved word for word, with a list of what later rulings changed in it. `CLAUDE.md` keeps the
