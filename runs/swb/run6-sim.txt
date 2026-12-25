@@ -1,0 +1,251 @@
+# python3 -W ignore -I runs/swb/run6.py sim A.zip
+bending f025  width  7.26, loses  3.5 hundredths a crossing, rests  0.01 off, a round differs from the next by  1.6 places, half a swing 296 ms
+bending f055  width  7.05, loses 10.0 hundredths a crossing, rests  0.02 off, a round differs from the next by  2.1 places, half a swing 298 ms
+bending f090  width  7.10, loses 13.3 hundredths a crossing, rests  0.04 off, a round differs from the next by  3.8 places, half a swing 300 ms
+bending f120  width  6.78, loses 16.7 hundredths a crossing, rests  0.19 off, a round differs from the next by  5.4 places, half a swing 299 ms
+bending f145  width  5.98, loses 22.2 hundredths a crossing, rests  0.57 off, a round differs from the next by  5.7 places, half a swing 298 ms
+bending f170  width  5.12, loses 29.8 hundredths a crossing, rests  1.47 off, a round differs from the next by  7.3 places, half a swing 296 ms
+torsion f025  width  1.07, loses  1.0 hundredths a crossing, rests  0.02 off, a round differs from the next by  2.9 places, half a swing 191 ms
+torsion f055  width  1.07, loses  1.8 hundredths a crossing, rests  0.06 off, a round differs from the next by  3.5 places, half a swing 191 ms
+torsion f090  width  1.27, loses  7.0 hundredths a crossing, rests  0.16 off, a round differs from the next by  5.0 places, half a swing 191 ms
+torsion f120  width  2.25, loses 12.2 hundredths a crossing, rests  0.29 off, a round differs from the next by  4.0 places, half a swing 195 ms
+torsion f145  width  1.95, loses 15.1 hundredths a crossing, rests  0.45 off, a round differs from the next by  5.3 places, half a swing 199 ms
+torsion f170  width  1.91, loses 17.5 hundredths a crossing, rests  0.66 off, a round differs from the next by  6.6 places, half a swing 202 ms
+24 made samples of sixty swings
+calm, home put off by 0.00: 20 (20 to 20) swings
+    kept, both sides taken alike             miss 7.6 (6.8 to 8.8)   bits held 4 (4 to 4)
+    kept, by the long and the short          miss 7.2 (6.4 to 8.9)   bits held 4 (4 to 4)
+    beforehand, alike                        miss 7.9 (7.3 to 9.4)   bits held 4 (3 to 4)
+    beforehand, by the long and the short    miss 7.6 (7.2 to 9.3)   bits held 4 (3 to 4)
+    of the swings: keeping misses less than waits set beforehand, by the long and the short 13 (10 to 17), both alike 14 (9 to 17); the long and the short miss less than alike 11 (7 to 14)
+calm, home put off by 0.05: 20 (20 to 20) swings
+    kept, both sides taken alike             miss 8.2 (7.4 to 8.9)   bits held 3 (3 to 3)
+    kept, by the long and the short          miss 7.3 (6.4 to 8.9)   bits held 4 (4 to 4)
+    beforehand, alike                        miss 8.8 (8.1 to 10.2)   bits held 3 (3 to 3)
+    beforehand, by the long and the short    miss 8.3 (7.5 to 9.7)   bits held 3 (3 to 4)
+    of the swings: keeping misses less than waits set beforehand, by the long and the short 15 (13 to 17), both alike 14 (10 to 18); the long and the short miss less than alike 15 (10 to 19)
+calm, home put off by 0.10: 20 (20 to 20) swings
+    kept, both sides taken alike             miss 10.5 (9.9 to 11.2)   bits held 3 (3 to 3)
+    kept, by the long and the short          miss 7.3 (6.5 to 8.8)   bits held 4 (4 to 4)
+    beforehand, alike                        miss 10.8 (10.4 to 12.1)   bits held 3 (3 to 3)
+    beforehand, by the long and the short    miss 8.6 (8.0 to 9.8)   bits held 3 (3 to 3)
+    of the swings: keeping misses less than waits set beforehand, by the long and the short 15 (12 to 18), both alike 11 (8 to 16); the long and the short miss less than alike 18 (14 to 20)
+calm, home put off by 0.20: 20 (20 to 20) swings
+    kept, both sides taken alike             miss 19.0 (18.5 to 19.7)   bits held 2 (2 to 2)
+    kept, by the long and the short          miss 8.1 (7.7 to 9.1)   bits held 3 (3 to 4)
+    beforehand, alike                        miss 15.2 (14.3 to 16.0)   bits held 3 (3 to 3)
+    beforehand, by the long and the short    miss 8.7 (8.3 to 9.5)   bits held 3 (3 to 3)
+    of the swings: keeping misses less than waits set beforehand, by the long and the short 13 (10 to 18), both alike 2 (0 to 4); the long and the short miss less than alike 20 (20 to 20)
+wind, home off by 0.05 to 0.15 of the width: 12 (10 to 17) swings, off by 0.12 (0.09 to 0.17) when the reads end
+    kept, both sides taken alike             miss 9.4 (7.6 to 12.9)   bits held 3 (3 to 4)
+    kept, by the long and the short          miss 8.5 (6.8 to 10.8)   bits held 4 (3 to 4)
+    beforehand, alike                        miss 9.5 (7.9 to 12.0)   bits held 3 (3 to 3)
+    beforehand, by the long and the short    miss 9.3 (7.5 to 10.8)   bits held 3 (3 to 3)
+    of the swings: keeping misses less than waits set beforehand, by the long and the short 8 (3 to 13), both alike 7 (3 to 12); the long and the short miss less than alike 8 (3 to 12)
+wind, home off by 0.15 to 0.3 of the width: 19 (12 to 22) swings, off by 0.40 (0.34 to 0.42) when the reads end
+    kept, both sides taken alike             miss 20.1 (17.6 to 23.5)   bits held 2 (2 to 2)
+    kept, by the long and the short          miss 11.8 (9.1 to 12.7)   bits held 3 (3 to 3)
+    beforehand, alike                        miss 16.9 (14.8 to 18.8)   bits held 2 (2 to 3)
+    beforehand, by the long and the short    miss 12.7 (10.0 to 15.1)   bits held 3 (3 to 3)
+    of the swings: keeping misses less than waits set beforehand, by the long and the short 10 (8 to 17), both alike 6 (3 to 10); the long and the short miss less than alike 16 (10 to 20)
+wind, home off by 0.3 to 0.6 of the width: 10 (4 to 15) swings, off by 0.62 (0.46 to 0.71) when the reads end
+    kept, both sides taken alike             miss 30.5 (27.8 to 36.1)   bits held 2 (1 to 2)
+    kept, by the long and the short          miss 15.7 (11.8 to 20.7)   bits held 3 (2 to 3)
+    beforehand, alike                        miss 24.9 (20.8 to 34.1)   bits held 2 (2 to 2)
+    beforehand, by the long and the short    miss 16.1 (12.9 to 22.6)   bits held 3 (2 to 3)
+    of the swings: keeping misses less than waits set beforehand, by the long and the short 6 (2 to 10), both alike 3 (0 to 6); the long and the short miss less than alike 10 (3 to 15)
+wind, home off by 0.15 to 0.6 of the width: 20 (12 to 23) swings
+    kept, both sides taken alike             miss 23.2 (20.8 to 26.7)   bits held 2 (2 to 2)
+    kept, by the long and the short          miss 12.7 (11.3 to 14.1)   bits held 3 (3 to 3)
+    beforehand, alike                        miss 19.3 (16.7 to 21.0)   bits held 2 (2 to 3)
+    beforehand, by the long and the short    miss 13.6 (11.1 to 16.4)   bits held 3 (2 to 3)
+    of the swings: keeping misses less than waits set beforehand, by the long and the short 12 (6 to 16), both alike 6 (2 to 11); the long and the short miss less than alike 17 (11 to 21)
+  calm, off by 1/5 over not off, taken alike: 2.55 (2.13 to 2.81)
+  calm, off by 1/5, kept over set beforehand, taken alike: 1.25 (1.18 to 1.32)
+  calm, off by 1/5 over not off, by the long and the short: 1.13 (0.98 to 1.22)
+  calm, off by 1/5, by the long and the short over alike: 0.43 (0.40 to 0.48)
+  calm, off by 1/20, 1/10 and 1/5 together, kept over set beforehand, by the long and the short: 0.89 (0.82 to 0.95)
+  wind, home off by 0.15 to 0.6, by the long and the short over alike: 0.55 (0.47 to 0.64)
+  wind, by the long and the short, home off by 0.3 to 0.6 over 0.05 to 0.15: 1.96 (1.32 to 2.65)
+bytes with home put off where it was not passed all through: ['0 (0 to 0)', '0 (0 to 1)', '0 (0 to 2)', '4 (0 to 8)']
+the plan's predictions on these, stand of 24 {'V1': 24, 'V2': 24, 'V3': 24, 'V4': 24, 'V5': 24} void {'V1': 0, 'V2': 0, 'V3': 0, 'V4': 0, 'V5': 0}
+
+# the same, loud
+24 made samples of sixty swings loud
+calm, home put off by 0.00: 20 (18 to 20) swings
+    kept, both sides taken alike             miss 11.6 (10.1 to 14.4)   bits held 3 (3 to 3)
+    kept, by the long and the short          miss 11.8 (10.2 to 14.2)   bits held 3 (3 to 3)
+    beforehand, alike                        miss 12.8 (11.6 to 15.7)   bits held 3 (3 to 3)
+    beforehand, by the long and the short    miss 12.5 (11.3 to 15.5)   bits held 3 (3 to 3)
+    of the swings: keeping misses less than waits set beforehand, by the long and the short 13 (8 to 17), both alike 14 (6 to 17); the long and the short miss less than alike 9 (5 to 12)
+calm, home put off by 0.05: 20 (18 to 20) swings
+    kept, both sides taken alike             miss 11.9 (10.9 to 13.8)   bits held 3 (3 to 3)
+    kept, by the long and the short          miss 11.5 (9.9 to 14.2)   bits held 3 (3 to 3)
+    beforehand, alike                        miss 13.5 (12.3 to 16.2)   bits held 3 (3 to 3)
+    beforehand, by the long and the short    miss 12.8 (11.2 to 15.9)   bits held 3 (3 to 3)
+    of the swings: keeping misses less than waits set beforehand, by the long and the short 13 (7 to 18), both alike 15 (11 to 18); the long and the short miss less than alike 10 (7 to 14)
+calm, home put off by 0.10: 20 (18 to 20) swings
+    kept, both sides taken alike             miss 13.2 (12.3 to 14.2)   bits held 3 (3 to 3)
+    kept, by the long and the short          miss 11.6 (10.0 to 14.4)   bits held 3 (3 to 3)
+    beforehand, alike                        miss 15.1 (13.8 to 16.9)   bits held 3 (3 to 3)
+    beforehand, by the long and the short    miss 12.7 (11.5 to 15.2)   bits held 3 (3 to 3)
+    of the swings: keeping misses less than waits set beforehand, by the long and the short 14 (8 to 17), both alike 15 (11 to 19); the long and the short miss less than alike 14 (9 to 17)
+calm, home put off by 0.20: 20 (18 to 20) swings
+    kept, both sides taken alike             miss 19.3 (18.4 to 20.7)   bits held 2 (2 to 2)
+    kept, by the long and the short          miss 11.8 (10.5 to 14.3)   bits held 3 (3 to 3)
+    beforehand, alike                        miss 18.1 (16.4 to 20.0)   bits held 3 (2 to 3)
+    beforehand, by the long and the short    miss 12.5 (11.1 to 15.4)   bits held 3 (3 to 3)
+    of the swings: keeping misses less than waits set beforehand, by the long and the short 13 (8 to 16), both alike 6 (2 to 12); the long and the short miss less than alike 19 (16 to 20)
+wind, home off by 0.05 to 0.15 of the width: 14 (11 to 19) swings, off by 0.15 (0.10 to 0.21) when the reads end
+    kept, both sides taken alike             miss 13.5 (11.2 to 17.3)   bits held 3 (3 to 3)
+    kept, by the long and the short          miss 13.2 (10.9 to 17.4)   bits held 3 (3 to 3)
+    beforehand, alike                        miss 13.3 (10.8 to 17.5)   bits held 3 (2 to 3)
+    beforehand, by the long and the short    miss 13.1 (11.5 to 17.1)   bits held 3 (2 to 3)
+    of the swings: keeping misses less than waits set beforehand, by the long and the short 8 (3 to 16), both alike 7 (4 to 11); the long and the short miss less than alike 6 (4 to 10)
+wind, home off by 0.15 to 0.3 of the width: 19 (12 to 25) swings, off by 0.37 (0.33 to 0.43) when the reads end
+    kept, both sides taken alike             miss 21.1 (17.8 to 25.7)   bits held 2 (2 to 2)
+    kept, by the long and the short          miss 15.9 (12.4 to 21.6)   bits held 3 (2 to 3)
+    beforehand, alike                        miss 18.8 (17.2 to 23.5)   bits held 2 (2 to 3)
+    beforehand, by the long and the short    miss 16.9 (13.2 to 19.4)   bits held 3 (2 to 3)
+    of the swings: keeping misses less than waits set beforehand, by the long and the short 10 (4 to 17), both alike 8 (5 to 15); the long and the short miss less than alike 13 (8 to 18)
+wind, home off by 0.3 to 0.6 of the width: 12 (5 to 16) swings, off by 0.59 (0.44 to 0.68) when the reads end
+    kept, both sides taken alike             miss 29.7 (25.7 to 33.0)   bits held 2 (1 to 2)
+    kept, by the long and the short          miss 21.0 (16.2 to 25.4)   bits held 2 (2 to 3)
+    beforehand, alike                        miss 27.0 (22.7 to 32.0)   bits held 2 (2 to 2)
+    beforehand, by the long and the short    miss 21.9 (17.5 to 24.3)   bits held 2 (2 to 2)
+    of the swings: keeping misses less than waits set beforehand, by the long and the short 6 (2 to 10), both alike 5 (1 to 7); the long and the short miss less than alike 9 (4 to 13)
+wind, home off by 0.15 to 0.6 of the width: 20 (17 to 25) swings
+    kept, both sides taken alike             miss 24.3 (21.2 to 28.6)   bits held 2 (2 to 2)
+    kept, by the long and the short          miss 17.3 (14.9 to 21.9)   bits held 3 (2 to 3)
+    beforehand, alike                        miss 22.3 (19.6 to 25.3)   bits held 2 (2 to 2)
+    beforehand, by the long and the short    miss 18.4 (14.5 to 21.0)   bits held 2 (2 to 3)
+    of the swings: keeping misses less than waits set beforehand, by the long and the short 12 (7 to 19), both alike 8 (5 to 13); the long and the short miss less than alike 14 (11 to 20)
+  calm, off by 1/5 over not off, taken alike: 1.66 (1.35 to 1.97)
+  calm, off by 1/5, kept over set beforehand, taken alike: 1.07 (0.97 to 1.16)
+  calm, off by 1/5 over not off, by the long and the short: 1.01 (0.91 to 1.17)
+  calm, off by 1/5, by the long and the short over alike: 0.60 (0.53 to 0.74)
+  calm, off by 1/20, 1/10 and 1/5 together, kept over set beforehand, by the long and the short: 0.93 (0.86 to 0.99)
+  wind, home off by 0.15 to 0.6, by the long and the short over alike: 0.71 (0.61 to 0.84)
+  wind, by the long and the short, home off by 0.3 to 0.6 over 0.05 to 0.15: 1.52 (1.01 to 2.34)
+bytes with home put off where it was not passed all through: ['0 (0 to 2)', '1 (0 to 4)', '2 (0 to 6)', '8 (0 to 18)']
+the plan's predictions on these, stand of 24 {'V1': 6, 'V2': 11, 'V3': 24, 'V4': 19, 'V5': 22} void {'V1': 0, 'V2': 0, 'V3': 0, 'V4': 0, 'V5': 0}
+
+# the same, wander
+24 made samples of sixty swings wander
+calm, home put off by 0.00: 14 (12 to 15) swings
+    kept, both sides taken alike             miss 13.6 (11.8 to 15.8)   bits held 3 (3 to 3)
+    kept, by the long and the short          miss 17.6 (15.7 to 20.0)   bits held 2 (2 to 3)
+    beforehand, alike                        miss 15.8 (12.9 to 19.1)   bits held 3 (2 to 3)
+    beforehand, by the long and the short    miss 18.9 (14.6 to 21.7)   bits held 2 (2 to 3)
+    of the swings: keeping misses less than waits set beforehand, by the long and the short 8 (5 to 11), both alike 9 (7 to 13); the long and the short miss less than alike 2 (0 to 6)
+calm, home put off by 0.05: 14 (12 to 15) swings
+    kept, both sides taken alike             miss 14.5 (12.6 to 16.6)   bits held 3 (3 to 3)
+    kept, by the long and the short          miss 17.6 (16.0 to 19.4)   bits held 2 (2 to 3)
+    beforehand, alike                        miss 15.8 (13.6 to 20.3)   bits held 3 (2 to 3)
+    beforehand, by the long and the short    miss 19.0 (16.1 to 21.3)   bits held 2 (2 to 3)
+    of the swings: keeping misses less than waits set beforehand, by the long and the short 8 (4 to 12), both alike 9 (6 to 12); the long and the short miss less than alike 2 (0 to 5)
+calm, home put off by 0.10: 14 (12 to 15) swings
+    kept, both sides taken alike             miss 15.7 (14.4 to 17.2)   bits held 3 (2 to 3)
+    kept, by the long and the short          miss 17.5 (16.0 to 19.4)   bits held 2 (2 to 3)
+    beforehand, alike                        miss 16.7 (14.4 to 19.2)   bits held 3 (2 to 3)
+    beforehand, by the long and the short    miss 18.7 (15.7 to 20.7)   bits held 2 (2 to 3)
+    of the swings: keeping misses less than waits set beforehand, by the long and the short 8 (5 to 12), both alike 9 (5 to 14); the long and the short miss less than alike 4 (1 to 7)
+calm, home put off by 0.20: 14 (12 to 15) swings
+    kept, both sides taken alike             miss 20.2 (18.7 to 21.2)   bits held 2 (2 to 2)
+    kept, by the long and the short          miss 17.7 (16.0 to 19.5)   bits held 2 (2 to 3)
+    beforehand, alike                        miss 19.1 (17.6 to 20.7)   bits held 2 (2 to 3)
+    beforehand, by the long and the short    miss 18.4 (16.5 to 19.8)   bits held 2 (2 to 3)
+    of the swings: keeping misses less than waits set beforehand, by the long and the short 8 (5 to 14), both alike 5 (3 to 9); the long and the short miss less than alike 9 (6 to 12)
+wind, home off by 0.05 to 0.15 of the width: 8 (4 to 12) swings, off by 0.28 (0.14 to 0.48) when the reads end
+    kept, both sides taken alike             miss 19.0 (14.7 to 22.4)   bits held 2 (2 to 3)
+    kept, by the long and the short          miss 19.0 (13.0 to 22.2)   bits held 2 (2 to 3)
+    beforehand, alike                        miss 18.0 (13.5 to 27.0)   bits held 2 (2 to 3)
+    beforehand, by the long and the short    miss 18.2 (14.4 to 29.7)   bits held 2 (2 to 3)
+    of the swings: keeping misses less than waits set beforehand, by the long and the short 4 (2 to 9), both alike 4 (1 to 7); the long and the short miss less than alike 3 (1 to 8)
+wind, home off by 0.15 to 0.3 of the width: 8 (4 to 14) swings, off by 0.32 (0.07 to 0.57) when the reads end
+    kept, both sides taken alike             miss 24.6 (17.2 to 31.3)   bits held 2 (2 to 2)
+    kept, by the long and the short          miss 19.1 (10.5 to 30.6)   bits held 2 (2 to 3)
+    beforehand, alike                        miss 22.8 (15.8 to 38.3)   bits held 2 (2 to 3)
+    beforehand, by the long and the short    miss 21.0 (14.5 to 36.1)   bits held 2 (2 to 3)
+    of the swings: keeping misses less than waits set beforehand, by the long and the short 4 (2 to 8), both alike 4 (1 to 8); the long and the short miss less than alike 5 (2 to 11)
+wind, home off by 0.3 to 0.6 of the width: 6 (3 to 13) swings, off by 0.40 (0.11 to 0.58) when the reads end
+    kept, both sides taken alike             miss 29.9 (20.0 to 42.2)   bits held 2 (1 to 2)
+    kept, by the long and the short          miss 22.4 (15.3 to 32.9)   bits held 2 (2 to 3)
+    beforehand, alike                        miss 30.8 (16.6 to 38.7)   bits held 2 (2 to 2)
+    beforehand, by the long and the short    miss 23.9 (14.5 to 31.7)   bits held 2 (2 to 3)
+    of the swings: keeping misses less than waits set beforehand, by the long and the short 3 (0 to 9), both alike 3 (0 to 10); the long and the short miss less than alike 4 (1 to 9)
+wind, home off by 0.15 to 0.6 of the width: 10 (6 to 15) swings
+    kept, both sides taken alike             miss 27.2 (19.2 to 31.6)   bits held 2 (2 to 2)
+    kept, by the long and the short          miss 20.1 (16.8 to 27.5)   bits held 2 (2 to 3)
+    beforehand, alike                        miss 26.5 (21.1 to 32.4)   bits held 2 (2 to 2)
+    beforehand, by the long and the short    miss 22.7 (17.7 to 29.9)   bits held 2 (2 to 2)
+    of the swings: keeping misses less than waits set beforehand, by the long and the short 6 (0 to 11), both alike 5 (2 to 9); the long and the short miss less than alike 7 (1 to 12)
+  calm, off by 1/5 over not off, taken alike: 1.48 (1.27 to 1.71)
+  calm, off by 1/5, kept over set beforehand, taken alike: 1.06 (0.98 to 1.14)
+  calm, off by 1/5 over not off, by the long and the short: 1.02 (0.97 to 1.07)
+  calm, off by 1/5, by the long and the short over alike: 0.88 (0.81 to 0.99)
+  calm, off by 1/20, 1/10 and 1/5 together, kept over set beforehand, by the long and the short: 0.95 (0.80 to 1.03)
+  wind, home off by 0.15 to 0.6, by the long and the short over alike: 0.78 (0.59 to 1.11)
+  wind, by the long and the short, home off by 0.3 to 0.6 over 0.05 to 0.15: 1.29 (0.79 to 1.63)
+bytes with home put off where it was not passed all through: ['5 (0 to 11)', '10 (0 to 20)', '12 (1 to 20)', '17 (7 to 25)']
+the plan's predictions on these, stand of 24 {'V1': 0, 'V2': 0, 'V3': 19, 'V4': 13, 'V5': 13} void {'V1': 0, 'V2': 0, 'V3': 0, 'V4': 2, 'V5': 1}
+
+# python3 -W ignore -I runs/swb/run6.py seen A.zip
+60 swings
+calm, home put off by 0.00: 20 swings
+    kept, both sides taken alike             miss 5.7   bits held 4
+    kept, by the long and the short          miss 4.3   bits held 4
+    beforehand, alike                        miss 5.9   bits held 4
+    beforehand, by the long and the short    miss 5.6   bits held 4
+    of the swings: keeping misses less than waits set beforehand, by the long and the short 15, both alike 8; the long and the short miss less than alike 19
+calm, home put off by 0.05: 20 swings
+    kept, both sides taken alike             miss 7.1   bits held 3
+    kept, by the long and the short          miss 4.8   bits held 4
+    beforehand, alike                        miss 6.7   bits held 4
+    beforehand, by the long and the short    miss 5.8   bits held 4
+    of the swings: keeping misses less than waits set beforehand, by the long and the short 17, both alike 8; the long and the short miss less than alike 18
+calm, home put off by 0.10: 20 swings
+    kept, both sides taken alike             miss 10.2   bits held 3
+    kept, by the long and the short          miss 5.3   bits held 4
+    beforehand, alike                        miss 9.1   bits held 3
+    beforehand, by the long and the short    miss 6.4   bits held 4
+    of the swings: keeping misses less than waits set beforehand, by the long and the short 16, both alike 5; the long and the short miss less than alike 19
+calm, home put off by 0.20: 20 swings
+    kept, both sides taken alike             miss 19.7   bits held 2
+    kept, by the long and the short          miss 6.6   bits held 4
+    beforehand, alike                        miss 14.6   bits held 3
+    beforehand, by the long and the short    miss 6.8   bits held 4
+    of the swings: keeping misses less than waits set beforehand, by the long and the short 12, both alike 0; the long and the short miss less than alike 20
+wind, home off by 0.05 to 0.15 of the width: 20 swings, off by 0.14 when the reads end
+    kept, both sides taken alike             miss 10.7   bits held 3
+    kept, by the long and the short          miss 8.7   bits held 4
+    beforehand, alike                        miss 11.3   bits held 3
+    beforehand, by the long and the short    miss 9.9   bits held 3
+    of the swings: keeping misses less than waits set beforehand, by the long and the short 12, both alike 8; the long and the short miss less than alike 14
+wind, home off by 0.15 to 0.3 of the width: 19 swings, off by 0.36 when the reads end
+    kept, both sides taken alike             miss 21.5   bits held 2
+    kept, by the long and the short          miss 12.2   bits held 3
+    beforehand, alike                        miss 17.5   bits held 2
+    beforehand, by the long and the short    miss 12.8   bits held 3
+    of the swings: keeping misses less than waits set beforehand, by the long and the short 10, both alike 4; the long and the short miss less than alike 16
+wind, home off by 0.3 to 0.6 of the width: 10 swings, off by 0.50 when the reads end
+    kept, both sides taken alike             miss 28.5   bits held 1
+    kept, by the long and the short          miss 15.5   bits held 3
+    beforehand, alike                        miss 24.2   bits held 2
+    beforehand, by the long and the short    miss 13.2   bits held 3
+    of the swings: keeping misses less than waits set beforehand, by the long and the short 3, both alike 2; the long and the short miss less than alike 10
+wind, home off by 0.15 to 0.6 of the width: 19 swings
+    kept, both sides taken alike             miss 23.6   bits held 2
+    kept, by the long and the short          miss 13.2   bits held 3
+    beforehand, alike                        miss 19.2   bits held 2
+    beforehand, by the long and the short    miss 13.0   bits held 3
+    of the swings: keeping misses less than waits set beforehand, by the long and the short 9, both alike 6; the long and the short miss less than alike 16
+  calm, off by 1/5 over not off, taken alike: 3.47
+  calm, off by 1/5, kept over set beforehand, taken alike: 1.35
+  calm, off by 1/5 over not off, by the long and the short: 1.52
+  calm, off by 1/5, by the long and the short over alike: 0.34
+  calm, off by 1/20, 1/10 and 1/5 together, kept over set beforehand, by the long and the short: 0.88
+  wind, home off by 0.15 to 0.6, by the long and the short over alike: 0.56
+  wind, by the long and the short, home off by 0.3 to 0.6 over 0.05 to 0.15: 1.79
+bytes with home put off where it was not passed all through: ['1', '1', '1', '2']
+{'V1': 'stands', 'V2': 'stands', 'V3': 'stands', 'V4': 'stands', 'V5': 'stands'} (opened, so no evidence)
