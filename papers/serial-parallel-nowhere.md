@@ -10643,6 +10643,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1865** (25 Dec 2026; Tom, asked whether to record the falling body and correct the fourth root in §5: "yes").
+  **The three parts of R1861 are met together in one plain case. A body pulled by a wide flat sheet goes by 1, 3, 5,
+  7, its speed keeps the pulls added up, and the pull turns when it has passed; if the sheet takes a share of its
+  speed at each passage it closes in on a sheet that rests or goes on evenly, and follows one that moves by chance.
+  Stars and black holes that pass through discs of gas are nearly that, by theory and simulation, but their pull tells
+  how far as well as which side. It is no cycle: no place of the K is kept, there are no separate reads, and home goes
+  on between. Never say that a falling body reads or writes. How closely it follows is computed.** Refines R1861,
+  whose "nothing was found that has all the parts" was of eight searches before. Corrects R1859's account: far out the
+  contacts are off by the third root of the spread and not the fourth. `plans/two-parts.md`,
+  `runs/two-parts/check.py`. No new number (R1698).
 - **R1864** (25 Dec 2026; Tom, asked whether to run SWB as a one-time exception to R1698: "stop the no run rule.
   proceed.    why was that rule started"). **Runs on the read–write cycle no longer wait for a claim with a number of its
   own.** R1698 had stopped them on 19 December, on Claude's recommendation in the third stock-take: eleven codes had been
@@ -15169,6 +15179,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   below 8 degrees, where a crossing is uneven by 1.1 ms. The sizing leaned on that recording, so it is a match and no test
   yet. Nothing goes in the paper from it. R1864: the rule in both rules files, a sentence in *Reads and Writes* §16 and
   one in the physics paper §13.5, and the stock-take.
+- **R1865 recorded** (25 Dec 2026; Tom: "yes"): *Reads and Writes* §5 "A fall toward a sheet" new, after "Home as a
+  wall"; the opening of §5, "A step that grows" (the third root) and "Home as a wall" follow it, and so does the open
+  question on what starts the next read; C5.54 new, C5.48 and C5.51 put right; the state page; both rules files.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

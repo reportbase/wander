@@ -1835,13 +1835,14 @@ series'.
 
 The passages on the write come in two groups. *The rule, worked out,* is in "What the next read is", "How much of the
 record is enough", "The loss is the steps still to come", "K from home's last step", "The width by many steps", "Half
-the last step" and "A part that is not fixed". *What in the world could do a part of it* is in the rest, down to "Home
-as a wall", and they ask two things. What could keep one place of the K, and start the next read from what is kept? "A
-turn gone through again", "A home that is drawn" and "A ridge" find it done once. Two more find it act after act: by
-an answer that leans ("A grain of dust"; "An answer that leans" says what the lean costs) and, of a thing that holds
-still, sharply ("A layer that breaks"; R1713, R1846, R1849). And what could make the next read's places, or home's
-next step, as large as they should be? "Ripples under a wave", "Marks of its own making", "A step that grows" and
-"Home as a wall" each find a part, and nothing was found that is all of it (R1855, R1858, R1859, R1861).
+the last step" and "A part that is not fixed". *What in the world could do a part of it* is in the rest, down to "A
+fall toward a sheet", and they ask two things. What could keep one place of the K, and start the next read from what
+is kept? "A turn gone through again", "A home that is drawn" and "A ridge" find it done once. Two more find it act
+after act: by an answer that leans ("A grain of dust"; "An answer that leans" says what the lean costs) and, of a
+thing that holds still, sharply ("A layer that breaks"; R1713, R1846, R1849). And what could make the next read's
+places, or home's next step, as large as they should be? "Ripples under a wave", "Marks of its own making", "A step
+that grows" and "Home as a wall" each find a part, and "A fall toward a sheet" has the parts of a home that follows a
+thing, but keeps no place of the K. Nothing was found that is all of it (R1855, R1858, R1859, R1861, R1865).
 
 **What the next read is** (R1831). It is not the kept place's own two ends. A relation space's two ends lie across
 from each other, K steps apart (§2; R1830), and a kept place's are one step apart. Take them by themselves as a and b,
@@ -2043,11 +2044,11 @@ thing's own.
 
 *What is known.* That the next width is the last one times a number set by the place just kept is known in signal
 coding (Jayant 1973), and so is that such a width settles where each value is not told by the ones before (Goodman and
-Gersho 1974; both read of in search summaries only). This is that, with the number how many places home went. That
-choice, and a loss at one part of the move, were not found stated, on five searches of summaries, which is thin
-(R1806). What in the world does a part of it is in "Ripples under a wave", below. The streams were made for it and are
-no evidence about the world, and there is no new number (R1698; `runs/find-k/check.py`; `runs/find-k/second.py`;
-`plans/find-k.md`).
+Gersho 1974; the abstracts read; "A part that is not fixed" says what else is known). This is that, with the number
+how many places home went. That choice, and a loss at one part of the move, were not found stated, on five searches of
+summaries, which is thin (R1806). What in the world does a part of it is in "Ripples under a wave", below. The streams
+were made for it and are no evidence about the world, and there is no new number (R1698; `runs/find-k/check.py`;
+`runs/find-k/second.py`; `plans/find-k.md`).
 
 **The width by many steps** (R1856). The places can follow home's steps over many reads, as ripples in sand follow the
 water's strokes (below): at each read the square of their width goes a part 1/T of the way to the square of the last
@@ -2198,6 +2199,17 @@ ratio, and by it a thing that holds still is closed in on by at least a half eve
 for the loss, which hangs on how narrow the places are. The forty-fifth is by the half. That the places are kept
 within the step is still put in, and nothing was found in the world that does it (R1855, R1862;
 `runs/any-part/check.py`; `plans/any-part.md`).
+
+*What is known beforehand.* That a width set by the last value given does not run away is proved in signal coding: on
+the mean, for values not told by the ones before (Goodman and Gersho 1974; Mitra 1974 for four levels), and for values
+that hang on each other, some kinds of it (Kieffer 1982). For a reading of one side only, with a step that grows or
+shrinks by a factor, there is a bound for any input that has a most, given for factors under 2 with a random error put
+in for the working (Aldajani and Sayed 2001); that 2 is of the step's growth and not of this passage's line. Nearest
+is control by coarse readings. There how far off a thing is stays within bounds set by its knocks alone, whatever they
+are and with none of them known, by finitely many places whose width, or width and middle, are set again as it goes
+(Liberzon and Nešić 2007; Sharon and Liberzon 2012). So a bound of this kind is not ours. There the widths go back and
+forth between widening and narrowing. The rule by the last step alone, the line at 2, and the six and the two were not
+found stated, on eight searches, the abstracts and one paper read, which is thin (R1806).
 
 **A turn gone through again** (R1832). No move stretches a place, but a turn can be gone through more than once. Say
 something turns by t at each go, alike every time, and begins at a known home. After K goes it stands at t ⊕ t ⊕ … ⊕
@@ -2367,9 +2379,14 @@ step where an answer leans by places. It is no reason for the half: which part i
 lean that falls off only as the inverse square of the distance, counted in places, has no mean square but the ring's,
 and at a quarter of the step home's steps were still 6 to 10 times the moves (computed).
 
+*What is known beforehand.* Signal coding meets wrong places as faults on the way to a far copy, which then keeps
+another width than the sender's, and mends it by letting the width forget its past, at a cost in how well it follows
+(Goodman and Wilkinson 1975, the abstract read). Here there is one home and no copy, and what is wrong is the answer
+itself. A lean that goes with the places, and how wide it may be, were not found stated, on the same thin search.
+
 Which kind a thing's lean is belongs to the thing and is paint (R1695); nothing in the world was looked for here. The
-streams are no evidence about the world, whether the like is known in signal coding was not looked up, and there is no
-new number (R1698; `runs/leaning-clause/check.py`; `plans/leaning-clause.md`).
+streams are no evidence about the world, and there is no new number (R1698; `runs/leaning-clause/check.py`;
+`plans/leaning-clause.md`).
 
 **A layer that breaks** (R1849). Something in the world does keep one place of the K sharply, act after act. Take a
 thin stiff layer of rock in softer rock that is slowly drawn out lengthwise. The soft rock drags on the layer all
@@ -2477,10 +2494,10 @@ iron-bearing grains in rock follow it (Hamilton and others 2024, searched for th
 *How well it follows* a thing that moves. Say σ is the spread of the moves, counted in home's first step. Home is off
 before a read by 2.4 σ at a σ of 1, 1.9 at 4, 2.1 at 16, 2.9 at 64 and 4.5 at 256, and by about that for four ways of
 moving. A step always the same gives 1.3 at 1 and 12 at 16. So one size serves a wide range of moves (computed). But
-the steps grow by adding and not by shares, so a distance D takes the root of D reads, and past the best place home is
-off by about the fourth root of σ, in σ. The shares of "What could fit the step" have no size and give 1.44 at every
-σ. And the steps grow only until the strongest contact has let go. A thing that holds still is not closed in on: that
-has the marks of the passage before.
+the steps grow by adding and not by shares, so a distance D takes the root of D reads, and far past the best place
+home is off by about the third root of σ, in σ (argued; "A fall toward a sheet"). The shares of "What could fit the
+step" have no size and give 1.44 at every σ. And the steps grow only until the strongest contact has let go. A thing
+that holds still is not closed in on: that has the marks of the passage before.
 
 *What is still put in* is the push. In rock it is a field from outside, and nothing there gives one like push at each
 read toward the side a thing is on, or keeps the pushes added up. If each came and went the steps would not grow. The
@@ -2512,9 +2529,39 @@ carried its mark away, and for the place of the crest that takes about 200 to 35
 the lean of the snowfall would do that, though a change at the ice's edges is thought the likelier. Three things are
 missing. When the crest has moved the next storm still comes from where it came, so nothing tells it that it has
 passed a thing. Its step does not grow. And storms are not alike. So a growing step (rock), a push told by the side
-and kept (ice, nearly) and an answer that turns once home has passed (the grain of dust) have each been met alone.
-Nothing was found with any two of them whole. That rests on eight searches, which is thin, and there is no new number
+and kept (ice, nearly) and an answer that turns once home has passed (the grain of dust) have each been met alone
+here. The next passage has them together. This rests on eight searches, which is thin, and there is no new number
 (R1698; `runs/what-pushes/check.py`; `plans/what-pushes.md`).
+
+**A fall toward a sheet** (R1865). The three parts are met together in one plain case. Let the thing be a wide flat
+sheet, and home a body that it pulls. Such a pull is alike at any distance, so it tells the side and not how far. *The
+step grows*: from rest the body goes 1, 3, 5, 7 in the reads that follow (exact). *The push is kept*: the body's speed
+is the pulls added up, and nothing else has to hold them. *The answer turns*: once the body has gone through, the
+sheet pulls the other way. That alone goes to and fro without end. But let the sheet take a share of the body's speed
+at each passage, leaving q of it. Then the body goes out q² as far after each, ¼, 1/16, 1/64 with half the speed left
+(exact), and it closes in on a sheet at rest. A sheet that goes on evenly is the same as one at rest, since what is
+taken is of the speed against the sheet (exact).
+
+*How well it follows* a sheet that moves by chance, σ being counted in the way the body goes in one read from rest.
+With half its speed taken at a passage it is off before a read by 1.4 σ at a σ of 1, 2.2 at 4, 3.8 at 16 and 6.6 at
+64, where the contacts of "A step that grows" give 2.4, 1.9, 2.1 and 2.9 (computed). So it does better for small moves
+and worse for wide ones, and the more is taken at a passage the better. Both have a size. In T reads either home can
+go about T², and the thing wanders about σ√T, so the two meet at a T of about σ to the ⅔, and home is off by about the
+third root of σ, in σ (argued). The runs come near that far out.
+
+*In the world* a star or a black hole that goes round a great mass on a tilted path, through a disc of gas twice a
+round, is nearly this. By theory the gas takes a share of its speed against the gas (Vokrouhlický and Karas 1998), and
+in simulations of black holes the tilt lost at a passage is in proportion to the tilt there was, while that is small
+(Whitehead and others 2025). Bursts of X-rays from two galaxies may be such passages, and the time between them is
+getting shorter (Xian and others 2025); other readings were not looked into. But the pull there is mostly the great
+mass's and grows with the height above the disc, so it tells how far as well as which side.
+
+*It is not the cycle.* No place of the K is kept, and no width gets narrower. The pull never stops, so there are no
+separate reads, and the read in the figures is a length of time put in. And home goes on between, which is the other
+home of the first page's table (R1863). So the three parts are enough to follow a thing, and they are not a read or a
+write. What is not found is still something that comes act by act and keeps one place of the K, for a thing that
+moves. This rests on eight searches and no paper read whole, which is thin. The mechanics is classical, the streams
+were made for it, and there is no new number (R1698; `runs/two-parts/check.py`; `plans/two-parts.md`).
 
 What keeps a place in general stays open (R1713). The passages that name no script of their own were checked in
 fractions, in symbols and by simulation (`runs/next-read/check.py`, `runs/stretch/check.py`,
@@ -5814,11 +5861,12 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
   place kept (R1855). Marks of home's own making close the loop for a thing that holds still, and for one that moves
   they need a step that grows over new ground and marks that fade (§5; R1858). Such a step is given by a thing held by
   contacts of many strengths, if like pushes toward the thing are added up, and a home that is a wall, with what comes
-  from the thing staying on its side, would give and keep those, but nothing in the world was found that is all of it
-  (§5; R1859, R1861). A sharp answer is not wanted there (R1848). A cycle needs such a step as much as the keeping.
-  One thing can do both, a home that is drawn to the thing (§5; R1833), but only as deep as one read, and with no
-  place of the K kept at each act. Something falling from a ridge keeps one of the K, but once, and it has to be set
-  there finely (§5; R1835).
+  from the thing staying on its side, would give and keep those. A body that falls to a sheet and loses speed at each
+  passage has a growing step, a push kept and an answer that turns, all three, but keeps no place of the K, so nothing
+  in the world was found that is all of it (§5; R1859, R1861, R1865). A sharp answer is not wanted there (R1848). A
+  cycle needs such a step as much as the keeping. One thing can do both, a home that is drawn to the thing (§5;
+  R1833), but only as deep as one read, and with no place of the K kept at each act. Something falling from a ridge
+  keeps one of the K, but once, and it has to be set there finely (§5; R1835).
 - *What sets K for a thing* (R1659), *and what would set a tick* (§15; R1698). Until one of them is named, by routes
   physics does not already tie for K (R1802, R1805), the cycle predicts nothing of its own. The second is two questions
   (§11; R1788). What makes acts even is a part that comes back, or many meetings counted, and nothing in a cycle; what
@@ -5909,6 +5957,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Aaronson, J. (1978). Ergodic theory for inner functions of the upper half plane. *Annales de l'Institut Henri Poincaré
   B*
   14(3), 233–253.
+- Aldajani, M. A. and Sayed, A. H. (2001). A stable adaptive structure for delta modulation with improved performance.
+  *Proceedings of ICASSP 2001*, 2621–2624. (Read.)
 - Andersen, K. H., Abel, M., Krug, J., Ellegaard, C., Søndergaard, L. R. and Udesen, J. (2002). Pattern dynamics of
   vortex ripples in sand: nonlinear modeling and experimental validation. arXiv:cond-mat/0201529. (Read in part.)
 - Auradou, H., Drazer, G., Boschan, A., Hulin, J. P. and Koplik, J. (2006). Flow channeling in a single fracture
@@ -5934,6 +5984,8 @@ order, the map from the records and the checklist of what must survive are in `p
   balloon for two-dimensional vortex ripple patterns. *Physical Review Letters* 87. arXiv:cond-mat/0106465.
 - Isaksen, D. C. (2002). A cohomological viewpoint on elementary school arithmetic. *American Mathematical Monthly*
   109(9), 796–805. (The paper not opened; volume and pages checked, its result as later papers give it.)
+- Kieffer, J. C. (1982). Stochastic stability for feedback quantization schemes. *IEEE Transactions on Information
+  Theory* 28(2), 248–254. (The abstract read.)
 - Lange, L. (1885). Ueber das Beharrungsgesetz. *Berichte der Königlich Sächsischen Gesellschaft der Wissenschaften,
   Math.-phys. Classe* 37, 333–351.
 - Langer, J. S. and Ambegaokar, V. (1967). Intrinsic resistive transition in narrow superconducting channels. *Physical
@@ -5944,6 +5996,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Martens, E. A., Watanabe, S. and Bohr, T. (2012). Model for polygonal hydraulic jumps. *Physical Review E* 85,
   036316. (Opened as arXiv 1111.4599.)
 - McCullagh, P. (1996). Möbius transformation and Cauchy parameter estimation. *Annals of Statistics* 24(2), 787–808.
+- Mitra, D. (1974). Mathematical analysis of an adaptive quantizer. *Bell System Technical Journal* 53(5), 867–898.
+  (The abstract read.)
 - Monaco, R., Mygind, J., Rivers, R. J. and Koshelets, V. P. (2009). Spontaneous fluxoid formation in superconducting
   loops. *Physical Review B* 80, 180501. arXiv 0907.2505. The measurements read.
 - Morse, M., and Hedlund, G. A. (1940). Symbolic dynamics II: Sturmian trajectories. *American Journal of Mathematics*
@@ -6099,7 +6153,9 @@ order, the map from the records and the checklist of what must survive are in `p
 - Golomb, S. W. (1956). Combinatorial proof of Fermat's "little" theorem. *American Mathematical Monthly* 63(10), 718.
 - Gosset, W. S. ("Student") (1908). The probable error of a mean. *Biometrika* 6(1), 1–25.
 - Goodman, D. J. and Gersho, A. (1974). Theory of an adaptive quantizer. *IEEE Transactions on Communications* 22(8),
-  1037–1045. (Not opened; read of in a search's summary.)
+  1037–1045. (The abstract read.)
+- Goodman, D. J. and Wilkinson, R. M. (1975). A robust adaptive quantizer. *IEEE Transactions on Communications*
+  23(11), 1362–1365. (The abstract read.)
 - Gray, R. M. and Neuhoff, D. L. (1998). Quantization. *IEEE Transactions on Information Theory* 44(6), 2325–2383.
   (Abstract only.)
 - Greenberger, D. M. and Yasin, A. (1988). Simultaneous wave and particle knowledge in a neutron interferometer.
@@ -6183,6 +6239,8 @@ order, the map from the records and the checklist of what must survive are in `p
   Religion.* London.
 - Levitt, H. (1971). Transformed up-down methods in psychoacoustics. *Journal of the Acoustical Society of America*
   49(2B), 467–477.
+- Liberzon, D. and Nešić, D. (2007). Input-to-state stabilization of linear systems with quantized state measurements.
+  *IEEE Transactions on Automatic Control* 52(5), 767–781. (The abstract read.)
 - Lie, S. (1880). Theorie der Transformationsgruppen I. *Mathematische Annalen* 16, 441–528.
 - Lindemann, F. (1882). Ueber die Zahl π. *Mathematische Annalen* 20, 213–225.
 - Liouville, J. (1850). Extension au cas des trois dimensions de la question du tracé géographique. Note VI in
@@ -6252,6 +6310,8 @@ order, the map from the records and the checklist of what must survive are in `p
   L51.
 - Serret, J.-A. (1848). Sur un théorème relatif aux nombres entiers. *Journal de Mathématiques Pures et Appliquées* 13,
   12–14.
+- Sharon, Y. and Liberzon, D. (2012). Input to state stabilizing controller for systems with coarse quantization.
+  *IEEE Transactions on Automatic Control* 57(4), 830–844. (The abstract read.)
 - Shepard, R. N. (1964). Circularity in judgments of relative pitch. *Journal of the Acoustical Society of America*
   36(12), 2346–2353.
 - Sinai, Ya. G. (1970). Dynamical systems with elastic reflections. *Russian Mathematical Surveys* 25(2), 137–189.
@@ -6290,6 +6350,9 @@ order, the map from the records and the checklist of what must survive are in `p
 - Van Oosterom, A. and Strackee, J. (1983). The solid angle of a plane triangle. *IEEE Transactions on Biomedical
   Engineering* BME-30(2), 125–126.
 - Viète, F. (1593). *Variorum de rebus mathematicis responsorum liber VIII.* Tours.
+- Vokrouhlický, D. and Karas, V. (1998). Stellar dynamics in a galactic centre surrounded by a massive accretion disc.
+  I. Newtonian description. *Monthly Notices of the Royal Astronomical Society*.
+  https://arxiv.org/abs/astro-ph/9805011 (Searched for the loss at a passage.)
 - von Larcher, Th. and Egbers, C. (2005). Experiments on transitions of baroclinic waves in a differentially heated
   rotating annulus. *Nonlinear Processes in Geophysics* 12, 1033–1041. (The narrow-ring results opened.)
 - Wallis, J. (1656). *Arithmetica infinitorum.* Oxford.
@@ -6300,11 +6363,16 @@ order, the map from the records and the checklist of what must survive are in `p
   strict Einstein locality conditions. *Physical Review Letters* 81, 5039–5043.
 - Weyl, H. (1918). *Raum, Zeit, Materie*. Springer, Berlin. English translation by H. L. Brose, *Space–Time–Matter*,
   Methuen, London, 1922.
+- Whitehead, H., Rowan, C. and Kocsis, B. (2025). Hydrodynamic simulations of black hole evolution in AGN discs II:
+  inclination damping for partially embedded satellites. *Monthly Notices of the Royal Astronomical Society* 543,
+  3768–3782. https://arxiv.org/abs/2505.23899 (The abstract read, and searched for the loss at a passage.)
 - Widrow, B. (1956). A study of rough amplitude quantization by means of Nyquist sampling theory. *IRE Transactions on
   Circuit Theory* 3(4), 266–276. (Abstract only.)
 - Wigner, E. (1939). On unitary representations of the inhomogeneous Lorentz group. *Annals of Mathematics* 40(1),
   149–204.
 - Wilbraham, H. (1848). On a certain periodic function. *Cambridge and Dublin Mathematical Journal* 3, 198–201.
+- Xian, J., Zhang, F., Dou, L. and Chen, Z. (2025). The secular periodic evolution of X-ray quasi-periodic eruptions
+  driven by star-disc collisions. https://arxiv.org/abs/2505.02596 (The abstract read, and searched for the rates.)
 - Zhilenko, D., Krivonosova, O., Gritsevich, M. and Read, P. (2018). Wave number selection in the presence of noise:
   experimental results. *Chaos* 28, 053110. The introduction and results read; the randomness is quoted there from
   their earlier work, not opened.

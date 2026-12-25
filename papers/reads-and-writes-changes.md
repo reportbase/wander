@@ -1459,3 +1459,15 @@ The write is as it was: what is said now was in it before and not named. No new 
 *25 December 2026: runs on the cycle no longer wait for a number of its own (Tom: "stop the no run rule.  proceed.";
 R1864). One sentence in §16, "Numbers and the groundwork", and one in the physics paper §13.5. What R1698 says of the
 cycle, that it predicts nothing of its own, is unchanged, and so are the claims and the state page.*
+
+*25 December 2026: §5, "A fall toward a sheet" (Tom, asked whether to record it and correct the fourth root: "yes";
+R1865). A body pulled by a flat sheet that takes a share of its speed at each passage has the growing step, the push
+kept and the answer that turns, together, and is no cycle, since no place of the K is kept. In "A step that grows"
+home is off, far out, by the third root of σ and not the fourth, which had been read off runs too short. "Home as a
+wall", the opening of §5 and the open question on what starts the next read follow. C5.54 is added, C5.48 and C5.51
+are put right, and the state page follows. Three sources added. No new number (R1698).*
+
+*25 December 2026: what is known beforehand of the bound on home's steps (Tom: "ok", to looking it up). §5's "A part
+that is not fixed" and "A lean and the next places" cite it: signal coding since 1974, and control by coarse readings
+since 2007. The bound's kind is known; the first page's rule and its numbers were not found, on a thin search. Six
+references are added, C5.50 and C5.52 follow. No claim moved.*

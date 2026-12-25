@@ -59,6 +59,5 @@ enough to keep home from running away. A sentence for the paragraph on answers t
 ## Not claimed
 
 Which kind of lean a thing in the world has: that is the thing's, and nothing was looked for. That this picks the
-half: how narrow is narrow enough hangs on the lean. That it is new: signal coding knows wrong digits in a width that
-follows the last value (its "channel errors"), from memory, and its proofs were not looked up. The thresholds are for
-leans alike on both sides. Three members were not worked. No new number (R1698).
+half: how narrow is narrow enough hangs on the lean. That it is new: what is known is in `plans/known-bounds.md`. The
+thresholds are for leans alike on both sides. Three members were not worked. No new number (R1698).

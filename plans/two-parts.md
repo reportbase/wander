@@ -2,8 +2,8 @@
 
 *25 December 2026. Tom, asked whether to look: "Look for two parts". Script: `runs/two-parts/check.py` (25 seconds).
 Eight web searches; five papers searched for the lines that bear on this, none read whole, the rest as searches gave
-them. Not ruled. The figures for how closely home follows are computed on streams made for it, and are no evidence about the
-world.*
+them. Ruled (R1865), and *Reads and Writes* §5 "A fall toward a sheet" has it. The figures for how closely home
+follows are computed on streams made for it, and are no evidence about the world.*
 
 **In short: yes, all three together, in a plain case. A body falls toward a wide sheet that takes some of its speed each
 time it goes through.** Its step grows, its speed keeps the pulls added up, and the pull turns round when it has passed.
@@ -106,7 +106,7 @@ So the three parts are what follows a thing, and they are not yet the cycle.
 - None of this supports the world-of-cycles hypothesis (R1745), and there is no new number (R1698). The mechanics is
   classical. That it had been set out as a way of following a thing was not searched for.
 
-## The wording offered
+## Ruled, 25 December 2026 (R1865; Tom, asked whether to record it and correct the fourth root: "yes")
 
 > The three parts of R1861 are met together in one plain case. A body pulled by a wide flat sheet goes by 1, 3, 5, 7, its
 > speed keeps the pulls added up, and the pull turns when it has passed; if the sheet takes a share of its speed at each
