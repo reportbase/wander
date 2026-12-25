@@ -134,6 +134,12 @@ share; B2, B3 held, B1 killed, B4 killed at 80 minutes only: the bound does not 
 humidity stands does, the law so written meeting the cycle at 10 to 40 minutes and at the edge at 80. Script `nts7.py`
 (takes the zip), output `run7.txt`, reproduced by diff.
 
+*`plans/byt-plan.md` and `runs/byt/`* — BYT, whether a measured stream holds a byte (25 Dec 2026; Tom: "yes", to
+planning the search; predictions d3deb2d). The law's depth measured on every stream of the Jena file before any cycle;
+the four deepest run through NTS run 2's cycle. Run 1: all held; no stream holds a byte, the share Tpot/T_K the deepest
+at 7.06 bits, deeper than the pressure by the law's gap. Script `byt.py` (takes the zip), output `run1.txt`, reproduced
+by diff.
+
 *`docs/keep-the-case.md` (24 Dec 2026, Tom: "yes, shorten the keep the case section").* The October text of `CLAUDE.md`'s
 "keep the case" section, moved word for word, with a list of what later rulings changed in it. `CLAUDE.md` keeps the
 rule in today's letters: a and b are relations with no size, A and B sizes, and a conclusion that crosses names its
