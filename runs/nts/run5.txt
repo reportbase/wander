@@ -1,0 +1,31 @@
+NTS run 5: the humidity's spells, classed by thirds of how far the temperature moves across the hour
+thirds cut at 0.29 and 0.79 degC
+
+cadence 1 (10 min); shares of the thirds (still, middle, turning) 0.338 0.334 0.328
+  n_m 3.092; n_s 3.026 (fast spells); n_k 3.245 3.086 2.880, n-bar 3.072 (slow spells)
+  depth found 2.961; band [2.776, 3.152]
+  cycle's miss rate over the law's: from the mean T 1.49; written over spells 1.25
+  depth held by third: 3.175 (n_k 3.245)  2.959 (n_k 3.086)  2.744 (n_k 2.880)
+
+cadence 2 (20 min); shares of the thirds (still, middle, turning) 0.339 0.333 0.328
+  n_m 2.867; n_s 2.817 (fast spells); n_k 2.993 2.864 2.687, n-bar 2.849 (slow spells)
+  depth found 2.679; band [2.567, 2.929]
+  cycle's miss rate over the law's: from the mean T 1.94; written over spells 1.67
+
+cadence 4 (40 min); shares of the thirds (still, middle, turning) 0.339 0.334 0.327
+  n_m 2.671; n_s 2.631 (fast spells); n_k 2.777 2.677 2.508, n-bar 2.655 (slow spells)
+  depth found 2.458; band [2.381, 2.735]
+  cycle's miss rate over the law's: from the mean T 2.22; written over spells 1.97
+
+cadence 8 (80 min); shares of the thirds (still, middle, turning) 0.338 0.334 0.328
+  n_m 2.494; n_s 2.457 (fast spells); n_k 2.596 2.504 2.357, n-bar 2.487 (slow spells)
+  depth found 2.217; band [2.207, 2.567]
+  cycle's miss rate over the law's: from the mean T 3.13; written over spells 2.91
+
+shuffled steps (five shuffles): miss rate over the law's from the mean T, mean (range); depth found less n_m, mean
+  cadence 1: 1.00 (0.98 to 1.02); +0.007
+  cadence 2: 0.93 (0.91 to 0.96); +0.034
+  cadence 4: 0.93 (0.92 to 0.94); +0.041
+  cadence 8: 0.99 (0.97 to 1.01); +0.019
+
+verdict: H1 killed, H2 held, H3 held, H4 held

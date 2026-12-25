@@ -93,7 +93,11 @@ nexus, the K = 2 read's edge (R1677); a control crossing (L = ±1) and that line
 `nts3.py`, output `run3.txt`, reproduced by diff. Run 4 (Tom: "yes", to testing whether moving the pivot's first place
 moves the mark; predictions 3421359): run 3's streams read by two cycles, the pivot starting at ½ and at u(L = 1); all
 four held: the mark follows the start (the nexus under the first, L = 1 under the second, L = −1 under neither) and the
-depth does not. Script `nts4.py`, output `run4.txt`, reproduced by diff.
+depth does not. Script `nts4.py`, output `run4.txt`, reproduced by diff. Run 5 (Tom: "yes", to testing why the measured
+humidity sits below its law; predictions 0a29696): MBM run 3's law written over spells, the humidity's spells classed by
+thirds of how far the temperature moves across the hour, and the humidity's steps shuffled; H2, H3, H4 held, H1 killed:
+the shortfall is in the order of the steps, gone when shuffled, but the temperature's spells carry little of it. Script
+`nts5.py` (takes the zip), output `run5.txt`, reproduced by diff.
 
 *`docs/keep-the-case.md` (24 Dec 2026, Tom: "yes, shorten the keep the case section").* The October text of `CLAUDE.md`'s
 "keep the case" section, moved word for word, with a list of what later rulings changed in it. `CLAUDE.md` keeps the

@@ -13749,6 +13749,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **NTS run 5, the humidity's spells: H2, H3, H4 held, H1 killed** (25 Dec 2026; Tom: "yes", to testing why the measured
+  humidity sits below its law; `plans/nts-plan.md`, `runs/nts/nts5.py`, `run5.txt`; predictions committed first,
+  0a29696): MBM run 3's law written over spells, carried to the humidity, the spells classed by how far the temperature
+  moves across the hour; the depth between the spell limits (H2) and each third near its own law (H3); the excess gone
+  on shuffled steps (H4); but over the temperature's spells the miss rate stays 1.67 to 2.91 times the law's at 20 to 80
+  minutes (H1 killed): the shortfall is in the order of the steps, not in those spells; a reading, a drift with memory
+  over the day, not tested; held, not ruled.
 - **R1677 extended: a cycle of halvings meets the nexus as an edge** (25 Dec 2026; Tom, of the sentence offered in the
   chain's eighth update, "Add and record"): §3 "The thumb ends at the nexus" adds that a cycle reading in halvings from
   the join meets the nexus, the K = 2 read's edge, as an edge of its kept slot, and a cycle started elsewhere marks that
