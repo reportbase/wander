@@ -737,7 +737,7 @@ be measured; whether the world is such cycles is the world-of-cycles hypothesis,
 bound.
 
 **A bit and the sweep over it** (R1645; Tom: "the full cycle is explained by the bit, which can be 0 or 1, which can
-be swept again continuosly. seems like 0 and 1 are how the reads and writes cycle."; "picking a bit implies a relation
+be swept again continuosly.   seems like  0 and 1 are how the reads and writes cycle."; "picking a bit implies a relation
 space over that bit"). Pick a bit and you have picked two things, 0 and 1, and two things named are two parties: every
 way they can share the whole comes with them, the sweep, centred on the one picked. The continuum is not added to the
 bit afterwards; it is what makes 0 and 1 the two ends of one thing rather than two unrelated marks. What the bit gives
