@@ -14079,6 +14079,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **BYT run 12: how much of Boulder's step is its storm** (25 Dec 2026; Tom: "Plan the Boulder step"; predictions
+  480a441; `plans/byt-plan.md`): B1 and B2 killed, the other way from the plan. With its 10 and 11 May storm taken out
+  and the field joined, Boulder's centre cycle steps 0.763 a tenth of the rate, not 1.073, below n*'s 0.806: the storm
+  is all of its step above n*, the climb back near the fastest the rule allows. The plan's line took the cycle's level
+  after the storm as n*, an approximation it named, and the cycle sits 0.6 to 1.1 above it; with that level, seen after,
+  the fastest climb adds 0.438 to the slope after the storm, against 0.519 measured. At Fredericksburg taking out one
+  day of a storm that cost at most a level moved later means by up to 0.43, the size of a path's noise. A clause offered
+  for §4, held; nothing in the paper changes.
 - **The chain's seventeenth sentences added** (25 Dec 2026; Tom: "yes"; `plans/written-levels.md`): *Reads and Writes*
   §4 has one sentence more in "If a thing is written in levels" (one criterion from the whole's own count holds a nest
   of any depth at its share, set by the share and the depth alone; FKP run 1) and one in the field passage (most of the

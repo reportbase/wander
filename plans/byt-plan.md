@@ -1175,3 +1175,58 @@ Boulder.
 
 **What it is not.** One storm at one station; the centre cycle is a control; the join removes two days and the field
 after it is shifted, the field's own later course unchanged.
+
+### Run 12 (25 Dec 2026)
+
+`python3 -I runs/byt/byt12.py <dir> | diff - runs/byt/run12.txt`, reproduced by diff, on run 5's files. Both checks
+passed: with the storm, the depths over the half are run 11's to the third decimal, and before the storm they are the
+same both ways, act for act. **B1 and B2 were killed, the other way from the plan. The storm is all of Boulder's step
+above n\*, not a small part of it. With 10 and 11 May taken out, Boulder's centre cycle steps 0.763 a tenth of the rate,
+not 1.073, below n\*'s 0.806.**
+
+| Boulder, centre cycle, mean depth | k = 1 | 2 | 3 | 5 | 10 | 20 | 30 | slope a tenth |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| n\* over the half (run 10) | 9.592 | 9.310 | 9.145 | 8.952 | 8.733 | 8.515 | 8.388 | 0.806 |
+| half, with the storm | 10.056 | 9.876 | 9.724 | 9.493 | 9.005 | 8.765 | 8.553 | 1.073 |
+| half, without it | 10.096 | 9.955 | 9.816 | 9.674 | 9.265 | 9.287 | 8.949 | 0.763 |
+| before the storm (both) | 10.098 | 10.019 | 9.857 | 9.574 | 9.083 | 9.000 | 8.864 | 0.936 |
+| after it, with | 10.082 | 9.839 | 9.686 | 9.499 | 8.983 | 8.654 | 8.387 | 1.177 |
+| after it, without | 10.094 | 9.917 | 9.792 | 9.735 | 9.375 | 9.461 | 9.000 | 0.657 |
+
+- **B1 killed.** The storm adds 0.519 to the slope after it, against one to 2.5 times the law's least cost, 0.072 to
+  0.180. Its cost to the mean after it is 0.012 at one act a second, rising to 0.807 and 0.613 at one in 20 and 30.
+- **B2 killed.** Without the storm the slope over the half is 0.763, against 0.958 to 1.027; the storm adds 0.311 to it.
+
+**Why the line was wrong, worked after the run.** The climb itself was near the fastest the rule allows. At every rate
+the cycle fell to 7, 0.90 days into 10 May. It was back at 9 after 2.29 days at one act a second (fastest 1.0) and 32.63
+at one in thirty (fastest 31.1), and back at 10 after 5.98, 10.06, 14.45, 24.58 and 48.35 days at one in 1 to 10 seconds
+(fastest 4.7, 9.5, 14.2, 23.6, 47.3). At one in 20 and 30 it was not back at 10 in the span. What the plan got wrong was
+the level the cycle climbs back to. It took that level as the part's n\*, which the plan named as an approximation.
+Without the storm the cycle sits 0.6 to 1.1 above n\* after it (9.461 against 8.392 at one in twenty seconds), so it has
+more to win back. With that level, seen after, the fastest climb from 7 at 0.90 days costs 0.093 to 0.822 and adds 0.438
+to the slope after the storm, against the 0.519 measured. The threshold was worked from the law on a level that was not
+worked: say so.
+
+**Fredericksburg, printed and not predicted.** Its cycle fell only to 9 in the 10 October storm, and to 8 at one in
+twenty seconds. Taking that one day out does not lower its step: it steps 0.970 over the half without it, against 0.891
+with it. The differences after it run −0.010 to −0.425: taking a storm out could only raise the depths after it if its
+climb were all, and instead they fell. They are the cycle's later course taking another path once one day is gone, so a
+with-and-without comparison carries noise of up to about 0.4 a rate and 0.1 in a slope. Boulder's 0.311 over the half is
+about four times Fredericksburg's 0.079.
+
+**What it shows.** Boulder's step above n\* is its storm. At every rate the storm sends the cycle down to 7, and the
+climb back takes the cycle's own time, ten times as long at a tenth of the rate, as run 7 found with the moving pivot.
+With the storm's two days taken out, Boulder's centre cycle steps 0.76 against n\*'s 0.81. Fredericksburg's, whose storm
+cost it about a level, steps 0.89 with it and 0.97 without, the difference the path's noise, against n\*'s 0.78. So with
+the pivot set on the value and Boulder's storm out, Boulder steps under what its times in a slot give and Fredericksburg
+0.11 to 0.19 above.
+
+**What it is not.** One storm at one station. The control cycle, not the paper's. n\* over the half was not recomputed
+without the storm days. Taking a day out changes the cycle's later path, and at Fredericksburg that moved the means by up
+to 0.43.
+
+**What it bears on, for Tom.** *Reads and Writes* §4 now says of the cycle with the pivot set on the value, "though at
+the other station it still steps 1.07 against 0.81 (`runs/byt/byt11.py`)". Run 12 finds that 1.07 is the storm's climb
+back: without the storm's two days it is 0.76. The clause could become: "and at the other station 1.07, which is the
+climb back from its storm: with the storm's two days taken out it steps 0.76 (`runs/byt/byt11.py`, `runs/byt/byt12.py`)".
+That would extend C4.35 and be recorded under R1810. It is Tom's to rule; until then the paper stands as it is.

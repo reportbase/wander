@@ -622,36 +622,41 @@ loses it. Script `byt2.py` (takes the data directory), output `run2.txt`, reprod
 deep the field itself goes; predictions bd79519, amended before the run 1e8881d): February 2025 at Boulder,
 Fredericksburg and Honolulu (ten days), not committed, checked against `obs3.sha256`; Q2, Q3, Q4 held, Q1 killed: the
 field's own depth is set by its daily swing, 11 and 10 bits, and the cycle holds no deeper. Script `byt3.py`, output
-`run3.txt`, reproduced by diff. Run 4 (Tom: "yes", to checking ten-a-second data and planning the read-rate test; predictions
-9be81db): the field's vector at Boulder and Fredericksburg, February 2025, ten values a second, not committed, checked
-against `obs4.sha256`; R1 to R4 held: read ten times as often, the cycle reaches the field's depth ten times sooner, at
-the same pace in acts, and settles near 11, reaching 12 only for hours. Script `byt4.py`, output `run4.txt`, reproduced
-by diff. Run 5 (Tom: "yes", to testing whether the day is the right time to set the field's depth by;
-predictions 6d3b839, amended before the run d0d3150 for flagged runs over a day, and after it d7a0489 for unflagged bad
-values): 2024 at Boulder (1 January to 8 July) and Fredericksburg (17 April to the year's end), one second, not
+`run3.txt`, reproduced by diff. Run 4 (Tom: "yes", to checking ten-a-second data and planning the read-rate test;
+predictions 9be81db): the field's vector at Boulder and Fredericksburg, February 2025, ten values a second, not
+committed, checked against `obs4.sha256`; R1 to R4 held: read ten times as often, the cycle reaches the field's depth
+ten times sooner, at the same pace in acts, and settles near 11, reaching 12 only for hours. Script `byt4.py`, output
+`run4.txt`, reproduced by diff. Run 5 (Tom: "yes", to testing whether the day is the right time to set the field's depth
+by; predictions 6d3b839, amended before the run d0d3150 for flagged runs over a day, and after it d7a0489 for unflagged
+bad values): 2024 at Boulder (1 January to 8 July) and Fredericksburg (17 April to the year's end), one second, not
 committed, checked against `obs5.sha256`; T1 to T4 held: read once a second for long enough, the cycle settles near 10,
 set by its own time to win back a level, not at the day's 11. Scripts `byt5.py` (as planned, `run5.txt`) and `byt5b.py`
-(corrected, `run5b.txt`), both reproduced by diff. Run 6 (Tom: "Plan the rate test"; predictions 3d479b2): run 5's stretches read at one act a second
-and at one in ten seconds; U1 to U3 held: on one span the slower read settles lower, by 1.00 and 0.71, near 9, its
-cycle's measure. Script `byt6.py`, output `run6.txt`, reproduced by diff. Run 7 (Tom: "Plan the Boulder test"; predictions b57fd24): V1 to V5
-held: Boulder's further drop is the 10 May 2024 storm's, which took both rates to 7, the slower read needing ten times
-as long to climb back; outside it Boulder drops 0.67, as Fredericksburg's 0.71. Script `byt7.py`, output `run7.txt`,
-reproduced by diff. Run 8 (Tom: "Plan the walk test"; predictions 6676ece): Y1 and Y4 held, Y2 and Y3 killed:
-at Fredericksburg the field steps with the rate 0.90 a tenth, as a shuffled walk of its own steps does, 0.90; the
-staircase predicted from its median time in a slot is not there. Script `byt8.py`, output `run8.txt`, reproduced by
-diff. Run 9 (Tom: "Plan that test"; predictions fdac427): the field-alone stage on 2023 only;
-Z1 and Z2 killed as planned, then Fredericksburg's 2023 found to hold unflagged values not the field's and Boulder's
-three bad single seconds; the cycle not run. Script `byt9a.py`, output `run9a.txt`, reproduced by diff; `byt9.py` not
-run; checksums `obs9.sha256`. Run 10 (Tom: "Check the 2024 jumps"; predictions 2bbc7f4): Fredericksburg's
-2024 one-second changes over 20 nT, all 21 clusters local (set against Tucson, Newport and Bay St. Louis), taken out by
-a rule; C1 held, C2 to C5 killed: cleaned, Fredericksburg settles at 10.28 at one act a second and steps 1.22 a tenth of
-the rate, not 0.90; walks read so step 0.63 to 1.00. Script `byt10.py`, output `run10.txt`, reproduced by diff. `bursts.py` (Tom: "Check run 4's data"): runs 2 to 4's data checked by run 10's line;
-none in runs 2 and 4, one burst at Honolulu in run 3 that leaves its day measure at 10; output `bursts.txt`, reproduced
-by diff. Run 5c (Tom: "Rerun run 5b"; predictions 46ad20e): run 5b with run 10's rule;
-U1 to U4 held: Boulder as run 5b; Fredericksburg's mean from 60 days in 10.051, not 9.689, still near the account's 10.
-Script `byt5c.py`, output `run5c.txt`, reproduced by diff. Run 11 (Tom: "Plan the step test"; predictions 2c882e7): the
-cycle with its pivot moved, set on the value, or left, at each step deeper; V1 held, V2 and V3 killed: set on the
-value, Fredericksburg steps 0.891, not 1.217, near n*'s 0.782. Script `byt11.py`, output `run11.txt`, reproduced by diff.
+(corrected, `run5b.txt`), both reproduced by diff. Run 6 (Tom: "Plan the rate test"; predictions 3d479b2): run 5's
+stretches read at one act a second and at one in ten seconds; U1 to U3 held: on one span the slower read settles lower,
+by 1.00 and 0.71, near 9, its cycle's measure. Script `byt6.py`, output `run6.txt`, reproduced by diff. Run 7 (Tom:
+"Plan the Boulder test"; predictions b57fd24): V1 to V5 held: Boulder's further drop is the 10 May 2024 storm's, which
+took both rates to 7, the slower read needing ten times as long to climb back; outside it Boulder drops 0.67, as
+Fredericksburg's 0.71. Script `byt7.py`, output `run7.txt`, reproduced by diff. Run 8 (Tom: "Plan the walk test";
+predictions 6676ece): Y1 and Y4 held, Y2 and Y3 killed: at Fredericksburg the field steps with the rate 0.90 a tenth, as
+a shuffled walk of its own steps does, 0.90; the staircase predicted from its median time in a slot is not there. Script
+`byt8.py`, output `run8.txt`, reproduced by diff. Run 9 (Tom: "Plan that test"; predictions fdac427): the field-alone
+stage on 2023 only; Z1 and Z2 killed as planned, then Fredericksburg's 2023 found to hold unflagged values not the
+field's and Boulder's three bad single seconds; the cycle not run. Script `byt9a.py`, output `run9a.txt`, reproduced by
+diff; `byt9.py` not run; checksums `obs9.sha256`. Run 10 (Tom: "Check the 2024 jumps"; predictions 2bbc7f4):
+Fredericksburg's 2024 one-second changes over 20 nT, all 21 clusters local (set against Tucson, Newport and Bay St.
+Louis), taken out by a rule; C1 held, C2 to C5 killed: cleaned, Fredericksburg settles at 10.28 at one act a second and
+steps 1.22 a tenth of the rate, not 0.90; walks read so step 0.63 to 1.00. Script `byt10.py`, output `run10.txt`,
+reproduced by diff. `bursts.py` (Tom: "Check run 4's data"): runs 2 to 4's data checked by run 10's line; none in runs 2
+and 4, one burst at Honolulu in run 3 that leaves its day measure at 10; output `bursts.txt`, reproduced by diff. Run 5c
+(Tom: "Rerun run 5b"; predictions 46ad20e): run 5b with run 10's rule; U1 to U4 held: Boulder as run 5b;
+Fredericksburg's mean from 60 days in 10.051, not 9.689, still near the account's 10. Script `byt5c.py`, output
+`run5c.txt`, reproduced by diff. Run 11 (Tom: "Plan the step test"; predictions 2c882e7): the cycle with its pivot
+moved, set on the value, or left, at each step deeper; V1 held, V2 and V3 killed: set on the value, Fredericksburg steps
+0.891, not 1.217, near n*'s 0.782. Script `byt11.py`, output `run11.txt`, reproduced by diff. Run 12 (Tom: "Plan the
+Boulder step"; predictions 480a441): the centre cycle with Boulder's 10 and 11 May storm, and Fredericksburg's 10
+October, taken out and the field joined; B1 and B2 killed the other way: the storm is all of Boulder's step above n*,
+which without it steps 0.763, not 1.073; the plan's line took the cycle's level after the storm as n*, and the cycle
+sits 0.6 to 1.1 above it. Script `byt12.py`, output `run12.txt`, reproduced by diff.
 
 *`docs/keep-the-case.md` (24 Dec 2026, Tom: "yes, shorten the keep the case section").* The October text of `CLAUDE.md`'s
 "keep the case" section, moved word for word, with a list of what later rulings changed in it. `CLAUDE.md` keeps the
