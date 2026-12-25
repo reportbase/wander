@@ -2044,11 +2044,11 @@ thing's own.
 
 *What is known.* That the next width is the last one times a number set by the place just kept is known in signal
 coding (Jayant 1973), and so is that such a width settles where each value is not told by the ones before (Goodman and
-Gersho 1974; both read of in search summaries only). This is that, with the number how many places home went. That
-choice, and a loss at one part of the move, were not found stated, on five searches of summaries, which is thin
-(R1806). What in the world does a part of it is in "Ripples under a wave", below. The streams were made for it and are
-no evidence about the world, and there is no new number (R1698; `runs/find-k/check.py`; `runs/find-k/second.py`;
-`plans/find-k.md`).
+Gersho 1974; the abstracts read; "A part that is not fixed" says what else is known). This is that, with the number
+how many places home went. That choice, and a loss at one part of the move, were not found stated, on five searches of
+summaries, which is thin (R1806). What in the world does a part of it is in "Ripples under a wave", below. The streams
+were made for it and are no evidence about the world, and there is no new number (R1698; `runs/find-k/check.py`;
+`runs/find-k/second.py`; `plans/find-k.md`).
 
 **The width by many steps** (R1856). The places can follow home's steps over many reads, as ripples in sand follow the
 water's strokes (below): at each read the square of their width goes a part 1/T of the way to the square of the last
@@ -2199,6 +2199,17 @@ ratio, and by it a thing that holds still is closed in on by at least a half eve
 for the loss, which hangs on how narrow the places are. The forty-fifth is by the half. That the places are kept
 within the step is still put in, and nothing was found in the world that does it (R1855, R1862;
 `runs/any-part/check.py`; `plans/any-part.md`).
+
+*What is known beforehand.* That a width set by the last value given does not run away is proved in signal coding: on
+the mean, for values not told by the ones before (Goodman and Gersho 1974; Mitra 1974 for four levels), and for values
+that hang on each other, some kinds of it (Kieffer 1982). For a reading of one side only, with a step that grows or
+shrinks by a factor, there is a bound for any input that has a most, given for factors under 2 with a random error put
+in for the working (Aldajani and Sayed 2001); that 2 is of the step's growth and not of this passage's line. Nearest
+is control by coarse readings. There how far off a thing is stays within bounds set by its knocks alone, whatever they
+are and with none of them known, by finitely many places whose width, or width and middle, are set again as it goes
+(Liberzon and Nešić 2007; Sharon and Liberzon 2012). So a bound of this kind is not ours. There the widths go back and
+forth between widening and narrowing. The rule by the last step alone, the line at 2, and the six and the two were not
+found stated, on eight searches, the abstracts and one paper read, which is thin (R1806).
 
 **A turn gone through again** (R1832). No move stretches a place, but a turn can be gone through more than once. Say
 something turns by t at each go, alike every time, and begins at a known home. After K goes it stands at t ⊕ t ⊕ … ⊕
@@ -2368,9 +2379,14 @@ step where an answer leans by places. It is no reason for the half: which part i
 lean that falls off only as the inverse square of the distance, counted in places, has no mean square but the ring's,
 and at a quarter of the step home's steps were still 6 to 10 times the moves (computed).
 
+*What is known beforehand.* Signal coding meets wrong places as faults on the way to a far copy, which then keeps
+another width than the sender's, and mends it by letting the width forget its past, at a cost in how well it follows
+(Goodman and Wilkinson 1975, the abstract read). Here there is one home and no copy, and what is wrong is the answer
+itself. A lean that goes with the places, and how wide it may be, were not found stated, on the same thin search.
+
 Which kind a thing's lean is belongs to the thing and is paint (R1695); nothing in the world was looked for here. The
-streams are no evidence about the world, whether the like is known in signal coding was not looked up, and there is no
-new number (R1698; `runs/leaning-clause/check.py`; `plans/leaning-clause.md`).
+streams are no evidence about the world, and there is no new number (R1698; `runs/leaning-clause/check.py`;
+`plans/leaning-clause.md`).
 
 **A layer that breaks** (R1849). Something in the world does keep one place of the K sharply, act after act. Take a
 thin stiff layer of rock in softer rock that is slowly drawn out lengthwise. The soft rock drags on the layer all
@@ -5941,6 +5957,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Aaronson, J. (1978). Ergodic theory for inner functions of the upper half plane. *Annales de l'Institut Henri Poincaré
   B*
   14(3), 233–253.
+- Aldajani, M. A. and Sayed, A. H. (2001). A stable adaptive structure for delta modulation with improved performance.
+  *Proceedings of ICASSP 2001*, 2621–2624. (Read.)
 - Andersen, K. H., Abel, M., Krug, J., Ellegaard, C., Søndergaard, L. R. and Udesen, J. (2002). Pattern dynamics of
   vortex ripples in sand: nonlinear modeling and experimental validation. arXiv:cond-mat/0201529. (Read in part.)
 - Auradou, H., Drazer, G., Boschan, A., Hulin, J. P. and Koplik, J. (2006). Flow channeling in a single fracture
@@ -5966,6 +5984,8 @@ order, the map from the records and the checklist of what must survive are in `p
   balloon for two-dimensional vortex ripple patterns. *Physical Review Letters* 87. arXiv:cond-mat/0106465.
 - Isaksen, D. C. (2002). A cohomological viewpoint on elementary school arithmetic. *American Mathematical Monthly*
   109(9), 796–805. (The paper not opened; volume and pages checked, its result as later papers give it.)
+- Kieffer, J. C. (1982). Stochastic stability for feedback quantization schemes. *IEEE Transactions on Information
+  Theory* 28(2), 248–254. (The abstract read.)
 - Lange, L. (1885). Ueber das Beharrungsgesetz. *Berichte der Königlich Sächsischen Gesellschaft der Wissenschaften,
   Math.-phys. Classe* 37, 333–351.
 - Langer, J. S. and Ambegaokar, V. (1967). Intrinsic resistive transition in narrow superconducting channels. *Physical
@@ -5976,6 +5996,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Martens, E. A., Watanabe, S. and Bohr, T. (2012). Model for polygonal hydraulic jumps. *Physical Review E* 85,
   036316. (Opened as arXiv 1111.4599.)
 - McCullagh, P. (1996). Möbius transformation and Cauchy parameter estimation. *Annals of Statistics* 24(2), 787–808.
+- Mitra, D. (1974). Mathematical analysis of an adaptive quantizer. *Bell System Technical Journal* 53(5), 867–898.
+  (The abstract read.)
 - Monaco, R., Mygind, J., Rivers, R. J. and Koshelets, V. P. (2009). Spontaneous fluxoid formation in superconducting
   loops. *Physical Review B* 80, 180501. arXiv 0907.2505. The measurements read.
 - Morse, M., and Hedlund, G. A. (1940). Symbolic dynamics II: Sturmian trajectories. *American Journal of Mathematics*
@@ -6131,7 +6153,9 @@ order, the map from the records and the checklist of what must survive are in `p
 - Golomb, S. W. (1956). Combinatorial proof of Fermat's "little" theorem. *American Mathematical Monthly* 63(10), 718.
 - Gosset, W. S. ("Student") (1908). The probable error of a mean. *Biometrika* 6(1), 1–25.
 - Goodman, D. J. and Gersho, A. (1974). Theory of an adaptive quantizer. *IEEE Transactions on Communications* 22(8),
-  1037–1045. (Not opened; read of in a search's summary.)
+  1037–1045. (The abstract read.)
+- Goodman, D. J. and Wilkinson, R. M. (1975). A robust adaptive quantizer. *IEEE Transactions on Communications*
+  23(11), 1362–1365. (The abstract read.)
 - Gray, R. M. and Neuhoff, D. L. (1998). Quantization. *IEEE Transactions on Information Theory* 44(6), 2325–2383.
   (Abstract only.)
 - Greenberger, D. M. and Yasin, A. (1988). Simultaneous wave and particle knowledge in a neutron interferometer.
@@ -6215,6 +6239,8 @@ order, the map from the records and the checklist of what must survive are in `p
   Religion.* London.
 - Levitt, H. (1971). Transformed up-down methods in psychoacoustics. *Journal of the Acoustical Society of America*
   49(2B), 467–477.
+- Liberzon, D. and Nešić, D. (2007). Input-to-state stabilization of linear systems with quantized state measurements.
+  *IEEE Transactions on Automatic Control* 52(5), 767–781. (The abstract read.)
 - Lie, S. (1880). Theorie der Transformationsgruppen I. *Mathematische Annalen* 16, 441–528.
 - Lindemann, F. (1882). Ueber die Zahl π. *Mathematische Annalen* 20, 213–225.
 - Liouville, J. (1850). Extension au cas des trois dimensions de la question du tracé géographique. Note VI in
@@ -6284,6 +6310,8 @@ order, the map from the records and the checklist of what must survive are in `p
   L51.
 - Serret, J.-A. (1848). Sur un théorème relatif aux nombres entiers. *Journal de Mathématiques Pures et Appliquées* 13,
   12–14.
+- Sharon, Y. and Liberzon, D. (2012). Input to state stabilizing controller for systems with coarse quantization.
+  *IEEE Transactions on Automatic Control* 57(4), 830–844. (The abstract read.)
 - Shepard, R. N. (1964). Circularity in judgments of relative pitch. *Journal of the Acoustical Society of America*
   36(12), 2346–2353.
 - Sinai, Ya. G. (1970). Dynamical systems with elastic reflections. *Russian Mathematical Surveys* 25(2), 137–189.

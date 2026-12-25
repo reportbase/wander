@@ -67,9 +67,8 @@ within the step is put in.
 
 ## Not claimed
 
-That anything in the world does it (R1855). That the bound is new: a width that follows the last value given is known
-in signal coding, whose proofs that such a rule does not run away were not looked up. The streams are no evidence about
-the world, and there is no new number (R1698).
+That anything in the world does it (R1855). That the bound is new: bounds of the kind are known
+(`plans/known-bounds.md`). The streams are no evidence about the world, and there is no new number (R1698).
 
 ## Ruled, 25 December 2026
 
