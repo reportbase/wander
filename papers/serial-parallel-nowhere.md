@@ -14747,6 +14747,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   first page, "Put in for the write", now one statement in three clauses in place of two cases; §5 "One rule for the
   step", new; the table's row on the last place alone; the open question; C5.38 new, C0.4; the state page; both rules
   files.
+- **Something that halves its step** (25 Dec 2026; Tom: "yes, look for something that takes steps like this"): a stiff
+  layer drawn out by softer rock breaks at the middle of each piece, so a grain of it is kept in one of two, sharply, at
+  every act, and the steps halve (R1847 with m = 0). Not the read's law. None found for a thing that moves.
+  `plans/halving-world.md`; a wording waits on Tom.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
