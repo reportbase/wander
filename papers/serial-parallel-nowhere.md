@@ -14066,6 +14066,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **BYT run 11: why the field steps 1.22 a tenth of the rate** (25 Dec 2026; Tom: "Plan the step test"; predictions
+  2c882e7; `plans/byt-plan.md`): V1 held, V2 and V3 killed. With the pivot set on the value at each step deeper,
+  Fredericksburg's cleaned field steps 0.891 a tenth of the rate, not 1.217, near n*'s 0.782, and is within 0.08 of n*
+  at six of seven rates. So most of the step above n* there is where run 2's cycle sets its pivot. That the field coming
+  back is why was not shown. A V4 dropped from the plan was left in the script; it is not a prediction. Nothing in the
+  paper changes.
 - **C4.32 fixed to the cleaned figures** (25 Dec 2026; Tom: "Fix and record"; R1810): Fredericksburg's mean 9.69 and
   share at 11 or more 0.121 become run 5c's 10.05 and 0.210; §4 unchanged.
 - **BYT run 5c: run 5b on the field cleaned of local bursts** (25 Dec 2026; Tom: "Rerun run 5b"; predictions 46ad20e;

@@ -994,3 +994,118 @@ the account's depth, holds at both stations.
 
 **Fixed** (25 Dec 2026, Tom: "Fix and record"): C4.32 gives the cleaned figures, 10.05 and 0.210, and run 5b's in a
 clause; the thirteenth chain update has a **Fixed** note. §4 gives no figures and is not changed.
+
+
+## Run 11 plan: why the field's depth steps 1.22 a tenth of the rate (25 Dec 2026, before the run)
+
+*Tom: "Plan the step test". Run 10: cleaned, Fredericksburg's depth steps 1.217 a tenth of the rate over one act in one
+to thirty seconds, against n\*'s 0.782, where n\* is the depth at which the field's mean time between leaves of a
+re-centred slot meets the cycle's time to win back the level below. The cycle is within 0.35 of n\* at one act in 1 to 5
+seconds and falls 0.405, 0.603 and 0.638 below it at 10, 20 and 30. This plan names a cause, found by reading the cycle,
+not the data, and tests it on run 10's data with two controls. The controls are not offered as a new cycle; the cycle in
+the paper is not changed.*
+
+**Worked first, from the cycle.** On a miss run 2's cycle drops a level and keeps its pivot. When it has won back the
+level, it steps deeper and moves the pivot a quarter of the old slot, the new slot's half-width, toward the read value.
+n\* counts leaves of a slot re-centred at each leave, so it holds only where that move centres the value:
+
+- If the value is still where it left, at the edge of the deeper slot, the move puts it at the centre.
+- If it has come back to the pivot, the move puts it at the deeper slot's edge, and it leaves again sooner.
+
+The climb back takes W(n − 1) acts, W(n − 1)·k seconds at one act in k: to win back 9 it takes 22.1 hours at one a second
+and 27.7 days at one in thirty; to win back 10, 3.7 days and 111 days. The field comes back after a storm over days,
+and over a year it stays near its median. A walk does not come back. So, if this is the cause, the slower the read, the
+more often the field has come back before the cycle steps deeper. The move then lands it off-centre, and the cycle falls
+below n\* more the slower it reads: the extra step. With the pivot set on the value at each step deeper, the cycle should
+meet n\*.
+
+**The test.** `runs/byt/byt11.py`: run 10's data and treatment at Boulder and Fredericksburg; the cleaned field and run
+10's walk of its cleaned steps (seed 7); the seven rates. Each is read by three cycles that differ only in the pivot at a
+step deeper:
+
+- **move:** run 2's cycle, as run 10. It is to give run 10's figures to the third decimal; if it does not, the run is
+  void.
+- **centre:** the pivot set on the read value.
+- **stay:** the pivot left where it is. It starts at 0.5, each stream's median share, so this is a slot fixed at the
+  median.
+
+It prints the mean depth over the second half, its slope a tenth of the rate, and, for each, the mean offset of the value
+from the new pivot just after each step to 9 or deeper in the second half, in the new slot's half-widths. The offset is
+printed with no line. For a value held still it follows a tent map, |2f − 1|, from one step to the next; for a moving
+one it was not worked out, and a made-up walk gave 0.77.
+
+**Predictions:**
+
+- **V1 (re-centring gives n\*'s step).** At Fredericksburg the centre cycle's slope on the cleaned field is within 0.15
+  of n\*'s 0.782 (run 9's Z4 line, a choice).
+- **V2 (re-centring gives n\*'s depth).** At Fredericksburg the centre cycle on the cleaned field is within 0.35 of n\*
+  at each of the seven rates (run 10's C3 line, a choice).
+- **V3 (the field comes back; a walk does not).** At both stations, at one act in 10, 20 and 30 seconds, the stay cycle
+  is deeper than the move cycle on the field and shallower on the walk (signs, no line).
+
+Boulder is held to V3 only: run 10 had its field 0.32 to 0.39 above n\* at one act in one to three seconds with the move.
+Re-centring is not expected to lower that, so V1 and V2 there would not bear on this cause. Its figures are printed.
+
+**Kills.** V1 or V2: re-centring does not bring the cycle to n\*, and where the move lands the value is not why the field
+steps more than n\*. V3: at slow reads a fixed slot does no better on the field than on its walk, so the field's coming
+back is not there to land off-centre.
+
+**What it cannot show.** One year, two stations, one walk per station. n\* is run 10's, with its interpolation in log. A
+held V1 says the extra step is the cycle's move meeting a field that comes back, not why the field comes back.
+
+### Run 11 (25 Dec 2026)
+
+`python3 -I runs/byt/byt11.py <dir> | diff - runs/byt/run11.txt`, reproduced by diff, on run 5's files. The move cycle gives run 10's
+figures to the third decimal, so the run stands. **V1 held; V2 and V3 were killed. With the pivot set on the value at
+each step deeper, Fredericksburg's field steps 0.891 a tenth of the rate, not 1.217, near n\*'s 0.782. Most of its extra
+step is where run 2's cycle puts its pivot, not the field's times in a slot. That the field coming back is why was not
+shown.**
+
+| mean depth over the second half | k = 1 | 2 | 3 | 5 | 10 | 20 | 30 | slope a tenth |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Fredericksburg n\* | 10.298 | 10.090 | 9.962 | 9.783 | 9.540 | 9.297 | 9.155 | 0.782 |
+| field, move (run 10) | 10.280 | 9.967 | 9.760 | 9.435 | 9.135 | 8.694 | 8.517 | 1.217 |
+| field, centre | 10.247 | 10.034 | 10.008 | 9.863 | 9.519 | 8.891 | 9.145 | 0.891 |
+| field, stay | 9.998 | 9.883 | 9.716 | 9.726 | 9.267 | 8.891 | 8.877 | 0.842 |
+| walk, move (run 10) | 10.683 | 10.265 | 10.154 | 9.859 | 9.894 | 9.913 | 9.512 | 0.631 |
+| walk, centre | 10.578 | 10.148 | 10.164 | 9.843 | 9.782 | 9.126 | 9.171 | 0.964 |
+| walk, stay | 9.674 | 9.580 | 9.499 | 9.415 | 9.266 | 9.030 | 9.066 | 0.458 |
+| Boulder n\* | 9.592 | 9.310 | 9.145 | 8.952 | 8.733 | 8.515 | 8.388 | 0.806 |
+| field, move (run 10) | 9.912 | 9.695 | 9.492 | 8.995 | 8.914 | 8.252 | 8.117 | 1.271 |
+| field, centre | 10.056 | 9.876 | 9.724 | 9.493 | 9.005 | 8.765 | 8.553 | 1.073 |
+| field, stay | 9.941 | 9.728 | 9.717 | 9.382 | 8.891 | 8.766 | 8.553 | 0.997 |
+| walk, move (run 10) | 10.316 | 10.291 | 9.853 | 9.761 | 9.514 | 8.975 | 9.000 | 0.995 |
+| walk, centre | 10.452 | 10.062 | 10.175 | 9.848 | 9.384 | 9.558 | 9.146 | 0.820 |
+| walk, stay | 9.663 | 9.611 | 9.486 | 9.410 | 9.201 | 9.005 | 9.189 | 0.424 |
+
+- **V1 held.** Fredericksburg's centre slope is 0.891, 0.109 from n\*'s 0.782, against 0.15.
+- **V2 killed, at one rate.** The centre cycle is within 0.08 of n\* at six of the seven rates (−0.051, −0.056, +0.046,
+  +0.080, −0.021 and −0.010) and 0.406 below it at one act in 20 seconds, against 0.35.
+- **V3 killed, at Boulder.** At Fredericksburg the fixed slot is deeper than the move on the field and shallower on the
+  walk at all three slow rates. At Boulder it is 0.023 shallower on the field at one act in 10 seconds, and deeper on
+  the walk at 20 and 30 (9.005 against 8.975, 9.189 against 9.000).
+- **A slip in the script.** The script also prints a "V4": at one act in 30 seconds, the field's mean offset after a
+  move step over 0.5 and over its walk's. The plan dropped V4 before the run, since the offset could not be worked out,
+  but it was left in the script. It is not a prediction; it printed killed.
+
+**Seen after, not predicted.** Re-centring raises Fredericksburg's field little at one act a second (−0.033) and most at
+the slow rates (+0.384, +0.197 and +0.628 at 10, 20 and 30). At Boulder, with its storm, it raises the field at every
+rate, 0.091 to 0.513, and leaves it 0.17 to 0.58 above n\*, so the slope falls only to 1.073. Re-centring moves the
+walks' slopes too, 0.631 to 0.964 and 0.995 to 0.820. The mean offset just after a move step is 0.32 to 0.64 at
+Fredericksburg, with no trend over the rates, and at Boulder it rises from 0.31 at one act a second to about 0.5 at the
+slow rates, the mean for a value placed at random, not toward 1, the edge; each rests on 2 to 8 steps. So the offsets do
+not show the field landing at the slot's edge when read slowly, the picture the plan gave. The fixed slot about the
+median steps 0.842 and 0.997 on the field and 0.458 and 0.424 on the walks.
+
+**What it shows.** At Fredericksburg, setting the pivot on the value at a step deeper takes the cycle from 1.217 a tenth
+of the rate to 0.891, and to within 0.08 of n\* at six of seven rates. So where run 2's cycle lands its pivot accounts
+for most of the step above n\*, there. Why that matters more at slow reads is not shown: the offsets are too few, and
+do not reach the edge, and at Boulder the field and its walk do not part as the plan's reason has them.
+
+**What it is not.** One year, two stations, one walk each. The controls are controls, not a new cycle. The offsets rest
+on 1 to 19 steps a rate. Boulder's field above n\* at the fast rates is not explained.
+
+**What it bears on, for Tom.** *Reads and Writes* §4 says the depth "steps 1.22 for each tenth of the rate at one
+station once local bursts are taken out". That is the cycle's measure and stands. Run 11 adds that most of the step
+above n\*, at that station, comes from where the cycle sets its pivot when it steps deeper, not from the field alone.
+Nothing is changed here.
