@@ -1094,3 +1094,9 @@ repeats are said once; the conditions each rests on are said where it is claimed
 drawn exactly; chance beside the ridge's two figures; the push alike for (a, b) and (−a, −b)); and side matter the
 plan notes have was taken out. "Where home stands, taken by itself" narrows what a hold leaves. The section's opening
 line names the question. The titles stand. No ruling and no new number (R1698).*
+
+*25 December 2026: R1837 (Tom, of the wording offered: "yes, record the ruling and add it to the first page"). The
+first page says, inside the first of its four things, that one number, b/a, tells how a and b stand, which it had used
+without saying so. §2 "One number", new, says what goes without it, that the K steps then close a read into a ring,
+and how far K of 2 or more goes toward it. A row of the first page's table, C2.28, a reference; C0.4 and C0.5 changed.
+No result changed and no new number (R1698).*

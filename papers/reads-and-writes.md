@@ -41,9 +41,10 @@ is in the sections named.
 
 **Put in for the read.** Two things (R1819, R1826 to R1830).
 
-1. *A third is possible.* There is relation a and relation b, and every way they stand, without a gap. With a third,
-   the side of home each stands on counts too. Any two places have one read between them, and reads join and cross
-   without a jump. No read holds a third; one only has to be possible (§2; R1739, R1742, R1817, R1826, R1827).
+1. *A third is possible.* There is relation a and relation b, and every way they stand, without a gap, told by one
+   number, b/a (§2, "One number"; R1837). With a third, the side of home each stands on counts too. Any two places
+   have one read between them, and reads join and cross without a jump. No read holds a third; one only has to be
+   possible (§2; R1739, R1742, R1817, R1826, R1827).
 2. *K places.* Each read has a finite number K of places of its own, 2 or more, that hold it whole. One move of the
    whole relation space, which takes reads to reads, takes every place of the read to its next. From any home, K steps
    come to another place, the one that lies *across*, and K more come home. Moves carry a read's places along (§2,
@@ -72,8 +73,8 @@ both leaves room for a third (§2, "Which pairs a third could join").
 - *The sides.* That a side counts, with a third, is not one more thing put in: the K places alike give it. The ways a,
   b and c stand with none negative have no K places alike by themselves. The steps carry them onto four triangles like
   the first, which are together the hemisphere one vantage faces (§2, "Which side each stands on"; R1827).
-- *The ratio.* With no size, all that is left is how b stands to a, s = b/a. Swapping the names turns s into 1/s and
-  leaves one place where it was, a = b, the **nexus**. One of a counts as one of b (§2).
+- *The ratio.* With no size, all that is left is that one number, how b stands to a, s = b/a. Swapping the names turns
+  s into 1/s and leaves one place where it was, a = b, the **nexus**. One of a counts as one of b (§2).
 - *Mixture.* Reads crossing name the ratios, which need not be put in (§2, "Crossing names the ratios"; R1829). A read
   is every mixture of its home and what lies across, all a to all b (§2, "One premise in place of two").
 - *The turn.* K steps go from all a to all b and change nothing but the names: (a, b) becomes (−b, a), the sign saying
@@ -122,6 +123,7 @@ is worked out, and what is open. The open cells are where to push.
 | **K places on some reads between members and not on others**, so that c can stand apart from a and b | How c stands to the other two follows any law at all. With the read about c still having its K places, for every K, the pair a, b keeps its Cauchy, the same at every share of c. With no read having them and only the names alike, the pair keeps its nexus as median and nothing else. | §2, "If some place were preferred"; exact | None seen: no read of the pair could tell that c stands apart. |
 | **K places that do not end at what lies across**, so that a home has more than one place across on a read, or, for a pair alone, a ring closed by more than a renaming | 1/(1 + αs + s²), α above −2. Each has K like places and its median at the nexus. α = 2 is two buckets, flat on the chord; above 2 is a boost. | §2, "One premise in place of two"; §3, "A renaming in place of the peak"; exact | With three members alike, α is their reach ℓ apart: 2 cos ℓ on a stage bent like a ball, 2 on a flat one, 2 cosh ℓ on one bent like a saddle (§2, "One premise in place of two"). α is also twice how far a and b are the same stuff (§3, "What α is"). That K places on every read give the rest for the whole relation space rests on two theorems of Salzmann's and an argument between them that no mathematician has read (§2, "The K places in place of the clause", "Crossing names the ratios"). With K places that hold them on some reads and not on others there is one more kind, a band with a half twist: three members alike are on it for α between −2 and −1, its closed reads keep the Cauchy, and its open ones have no K places that hold them (§2, "The read on the twisted band"). A kept place's own two ends, read as a pair, are such: α is √2 at K = 2 and nears 2 as K grows (§5, "What the next read is"). Open: what else between 0 and 2 would be. Between −2 and 2 it is the positive side of the ratio of two correlated normals, α = −2ρ (classical, from memory), so a paint can have it. |
 | **Moves that keep the weight alone**, and need not take reads to reads | Each read between members still has its K places, the K steps still change only the names, and the even weight can still be kept everywhere. Nearness goes: near places fly apart. | §2, "What a move has to keep"; computed at K = 2 | Whether steps that do take reads to reads could do so on some other plane of reads, if nothing were said of what lies across. With it said, none can (§2, "Crossing names the ratios"). |
+| **Two numbers to say how a and b stand**, and not one | A read like the surface of a ball: its places are no ring, and home does not cut it in two, so there is no side to count. One step can still come to what lies across, but there are no K places for K of 2 or more, since some place is always home after two goes. | §2, "One number" (R1837); exact, classical | Whether all that is said of spin (§13, physics) keeps to one ring of the ball. |
 | **No side counted**, with three members | The triangle of a, b and c with none negative. It has no K places alike, and two reads need not cross in it. Each pair can still be read by itself, by mixture and the change of names, and keeps its Cauchy; that no place is preferred, nearness and mixture no longer come out. | §2, "Which side each stands on"; exact | None seen. |
 | **Places not all alike** | Any density the exchange keeps. The nexus is still its median. | §2 (R1686); exact | What sets one, if a thing has it. |
 | **One K only**, no other and no cycle, of a pair alone | The K edges, and nothing between them. A density can agree with the Cauchy at K = 2, 4 and 8 and part from it at 3, 5 and 16. | `runs/one-page/drop.py`; exact | None seen: that a third is possible closes it (§2, "One premise in place of two"), and so does the cycle repeating by the handover (§5). |
@@ -815,6 +817,32 @@ alone this gives only the change of names, and mixture is the third's ("Which pa
 argument on paper, read for a break by a second Claude and by no mathematician. Two web searches did not find it
 stated; planes other than the ordinary one can have what lies across be a read for every home, so that by itself would
 not do (`plans/k-for-across.md`, `papers/k-note.pdf` in standard terms, `runs/k-for-across/check.py`).
+
+*One number* (R1837). The first premise has one thing more in it, which the passages above used: one number, b/a,
+tells how a and b stand, with all a and all b among its values. Above it stands as a read being a line of places in
+one piece, and the relation space of three members a surface. It has to be said. There is another relation space, in
+which it takes two numbers, how much of b there is to a, and a place on a ring besides (in standard words, the plane
+over the complex numbers). There too any two places have one read between them and any two reads cross in one place,
+and on every read one move of the whole takes each home to what lies across and then back (exact). But a read there is
+like the surface of a ball. Its places are no ring, and home does not cut it in two, so there is no side to count.
+
+With one number, that a read closes into a ring is not one more thing put in. On an open line of places a move that
+brings every place home, after however many goes, does so by the second, and it leaves some place where it was. So K
+steps to another place and K more home close the read.
+
+K of 2 or more goes part of the way to the one number. A ball's surface has no such steps. A change without a jump
+that leaves no place where it was turns the surface inside out, in kind. Done twice it does not, so done twice it
+leaves some place where it was, and that place is home after two goes and not after 2K (classical: Lefschetz's count
+of the places kept). The same count rules out four numbers and eight. And where finitely many numbers tell the places,
+a read takes 1, 2, 4 or 8 of them and no other (Löwen 1983, as a survey gives it). So one is left, but only for reads
+already taken to close up and to need finitely many numbers. Something has to be put in either way, and the one number
+is the plainest.
+
+The amplitudes of quantum mechanics are the known case of two numbers. The whole of how two of them stand has a phase
+in it besides their sizes, and is not a relation space of this kind. A spin's relation space (§13) is of the two
+sizes, |β/α|, which is one number. Whether everything said of spin keeps to that was not looked into. Checked on
+random places (`plans/clauses.md`, `runs/clauses/check.py`). The pieces are classical; that K of 2 or more is what
+leaves the ratio one number was not searched for.
 
 **One function, two uses.** The classical Cauchy is the baseline: every fact and number here agrees with it, and a
 statement that did not would be a fault (R1699). Classical statistics takes the Cauchy as a write, the law of a record:
@@ -5261,6 +5289,9 @@ order, the map from the records and the checklist of what must survive are in `p
   Conference on Machine Learning*, PMLR 97, 4114–4124.
 - Lopez et al. (2025). Performance study of the vibrating wire technique to determine longitudinal magnetic field
   profile using scans to high wire harmonic. Data: Zenodo 10.5281/zenodo.15485044.
+- Löwen, R. (1983). Topology and dimension of stable planes: On a conjecture of H. Freudenthal. *Journal für die reine
+  und angewandte Mathematik* 343, 108–122. (Not opened; its result from the survey arXiv:1402.0304, as a search gave
+  it.)
 - Löwen, R. (2023). Helmut Salzmann and his legacy. arXiv:2310.09209. (§3 read.)
 - Machin, J. (1706), in W. Jones, *Synopsis palmariorum matheseos.* London.
 - Malmquist, F. (1926). Sur la détermination d'une classe de fonctions analytiques par leurs valeurs dans un ensemble

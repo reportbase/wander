@@ -24,6 +24,8 @@ named so that each lies across from the others (`plans/k-for-across.md`).
 **And by R1831 and R1836**: the next read is not the kept place's two ends. It is taken from what all the kept places
 leave together, by a move, or from the last place, stretched, by the handover (`plans/clauses.md`).
 
+**And by R1837**: that one number, b/a, tells how a and b stand is said, inside the first (`plans/clauses.md`).
+
 ---
 
 **Put in for the read: three things.**
