@@ -1,3 +1,9 @@
+*`plans/moving-record.md`, `runs/moving-record/check.py` (25 Dec 2026, Tom: "yes, work out how much record a moving
+stream needs").* Of a thing that moves m slots between reads, homes set by one fixed step of m toward the kept side do
+as well as the whole record: exactly in the worst case, and 1.260 m against 1.259 m for one that wanders. The record or
+the stretch (R1836) is the price of a thing that holds still. From half a slot a read on, no cycle gains anything. Not
+ruled; a wording is offered. About twenty seconds; its output is beside it.
+
 *`runs/no-range/check.py` (25 Dec 2026, Tom: "yes, add it to section 5").* What it costs to tell a thing when no range
 is given, for *Reads and Writes* §5 "What no range costs": the bits left by the handover and by a move against the
 density's, the least at the nexus, a known size badly chosen, twice as far, and Elias's code for the doubling alone.
