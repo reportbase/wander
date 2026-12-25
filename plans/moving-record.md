@@ -1,7 +1,7 @@
 # How much of the record a moving stream needs
 
 *25 December 2026. Tom: "maybe its not so much not knowing N but that A and B are continuous streams" (R1843); then, of
-what to do next, "yes, work out how much record a moving stream needs". Not ruled. Script:
+what to do next, "yes, work out how much record a moving stream needs". Ruled the same day (R1845). Script:
 `runs/moving-record/check.py`.*
 
 ## The question
@@ -38,9 +38,9 @@ once the thing moves a sixth of a slot between reads.
 where it is and keeping nothing: a slot, either way. So what a cycle gains, it gains from the thing's being slow against
 the slots. Of a thing that holds still it gains without end, and of a moving one down to 2m and no further.
 
-**6. The stretch runs out.** Each handover stretches the thing's moves by K as well. After about log(K/2m)/log K of them
-one move is half the ring, and the place kept no longer says where the thing is at the next read: 6 handovers at K = 2 and m = 1/64. To go on,
-the cycle has to come back out, which is one thing more. By a move it goes on as it is.
+**6. The stretch runs out.** Each handover stretches the thing's moves by K as well. After about log(K/2m)/log K of
+them one move is half the ring, and the place kept no longer says where the thing is at the next read: 6 handovers at
+K = 2 and m = 1/64. To go on, the cycle has to come back out, which is one thing more. By a move it goes on as it is.
 
 ## What it means for the first page
 
@@ -74,7 +74,7 @@ moved holding deeper than the handover on a moving stream (§4), which point 6 s
 statement that one fixed step equals the whole record; that is thin, and it may well be known. No new number is claimed
 (R1698).
 
-## A wording offered, not ruled
+## Ruled, 25 December 2026 (R1845)
 
 > Of a thing that moves between reads the whole record is not needed. Home goes one step toward the kept place at each
 > read, the step as large as the thing's own move, and that tells it as closely as the whole record would. The record

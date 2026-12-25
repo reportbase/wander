@@ -1195,3 +1195,10 @@ No premise and no number changed (R1698).*
 
 *25 December 2026: R1844's last sentence is now "It is classical (Löwen 1983)" and no longer "Argued, not proved" (Tom:
 "yes, change the last sentence of R1844"). The paper's passages already say so and do not change.*
+
+*25 December 2026: R1845 (Tom: "yes, record the ruling and simplify the first page"). The first page's "Put in for the
+write" is shorter by one choice: home goes a step toward the kept place, always the same for a thing that moves,
+halving at every act for one that holds still, and the handover is named as a stretch in the step's place. §5 "How
+much of the record is enough", new. The row "The last place alone kept", the open question on the next read, C0.4 and
+the state page follow; C5.35 added. The write's premise is reworded, the step's size being named as put in. No new
+number (R1698).*
