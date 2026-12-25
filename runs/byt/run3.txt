@@ -1,0 +1,28 @@
+no-miss first act at depth 10, 11, 12: 424947 1699859 6799518
+BOU: flagged 67265, median 51215.27 nT, daily range nT min 16.3 median 41.1 max 58.0
+   depth  8: +- 314.3 nT  median leave (h)     nan  never left 1.000  not within a day 1.000
+   depth  9: +- 157.1 nT  median leave (h)     nan  never left 1.000  not within a day 1.000
+   depth 10: +-  78.6 nT  median leave (h)     nan  never left 1.000  not within a day 1.000
+   depth 11: +-  39.3 nT  median leave (h)   74.71  never left 0.136  not within a day 0.816
+   depth 12: +-  19.6 nT  median leave (h)    8.30  never left 0.000  not within a day 0.090
+   depth 13: +-   9.8 nT  median leave (h)    3.24  never left 0.000  not within a day 0.001
+   flagged values filled from the one before: 67265, acts 2073600 to 2140864; starts inside 58; cycle depth over the gap 10 to 10
+   d_s 11; cycle first at 9, 10, 11: 131758, 533901, 2162160; max 11; end 10; acts deeper than d_s 0; ratios 12/13 2.56, 11/12 9.00
+FRD: flagged 67273, median 50233.02 nT, daily range nT min 20.2 median 38.1 max 72.5
+   depth  8: +- 308.2 nT  median leave (h)     nan  never left 1.000  not within a day 1.000
+   depth  9: +- 154.1 nT  median leave (h)     nan  never left 1.000  not within a day 1.000
+   depth 10: +-  77.1 nT  median leave (h)  218.44  never left 0.999  not within a day 1.000
+   depth 11: +-  38.5 nT  median leave (h)   68.56  never left 0.020  not within a day 0.772
+   depth 12: +-  19.3 nT  median leave (h)    9.05  never left 0.000  not within a day 0.083
+   depth 13: +-   9.6 nT  median leave (h)    4.04  never left 0.000  not within a day 0.000
+   flagged values filled from the one before: 67273, acts 2073600 to 2140872; starts inside 58; cycle depth over the gap 10 to 10
+   d_s 11; cycle first at 9, 10, 11: 146279, 555609, 2160225; max 11; end 10; acts deeper than d_s 0; ratios 12/13 2.24, 11/12 7.57
+HON: flagged 0, median 34325.54 nT, daily range nT min 30.7 median 43.5 max 321.0
+   depth  8: +- 210.6 nT  median leave (h)   11.76  never left 0.891  not within a day 0.891
+   depth  9: +- 105.3 nT  median leave (h)   11.76  never left 0.891  not within a day 0.891
+   depth 10: +-  52.7 nT  median leave (h)   33.69  never left 0.605  not within a day 0.835
+   depth 11: +-  26.3 nT  median leave (h)   13.32  never left 0.000  not within a day 0.324
+   depth 12: +-  13.2 nT  median leave (h)    4.31  never left 0.000  not within a day 0.000
+   depth 13: +-   6.6 nT  median leave (h)    1.75  never left 0.000  not within a day 0.000
+   d_s 10; cycle first at 9, 10, 11: 229517, 647085, -1; max 10; end 9; acts deeper than d_s 0; ratios 12/13 2.46, 11/12 3.09
+Q1 killed Q2 held Q3 held Q4 held

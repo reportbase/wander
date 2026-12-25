@@ -13795,6 +13795,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **BYT run 3, how deep the field itself goes: Q2, Q3, Q4 held, Q1 killed** (25 Dec 2026; Tom: "yes", to finding how
+  deep the field itself goes from a longer record; `plans/byt-plan.md`, `runs/byt/byt3.py`, `run3.txt`, `obs3.sha256`;
+  predictions committed first, bd79519, amended before the run, 1e8881d, for Honolulu's missing days): the field's own
+  depth, the deepest slot that holds half its daily range, is 11 bits at Boulder and Fredericksburg and 10 at Honolulu;
+  the cycle, writing once a second, reached 11 at the two in about 25 days and was pushed back within hours, never
+  deeper than the field; Q1 killed by the plan applying the swing's factor 2 to a slot as wide as half the swing, where
+  the time to leave jumps 3 to 9 times; held, not ruled.
 - **R1810 extended: a measured stream holds a byte** (25 Dec 2026; Tom, of the sentence offered in the chain's tenth
   update, "Add and record"): §4 "Whether K is too small is physics' to say" adds that the Earth's field at one second,
   at middle and low latitudes, holds a byte, its depth set by how long the cycle has written, and near the auroral zone
