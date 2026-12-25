@@ -3,8 +3,8 @@
 25 December 2026 (Tom, asked whether to work out if one rule can suit both: "Work out one rule"). R1854 makes the next
 read's places as wide as home's last step, which suits a thing that holds still. R1856 makes them as wide as home's
 steps on the mean over many reads, which suits one that moves, and tells a still thing slowly. Scripts:
-`runs/one-rule/check.py` (fifteen seconds) and `runs/one-rule/rests.py` (three). Nothing is ruled and the paper is not
-changed.
+`runs/one-rule/check.py` (twenty seconds) and `runs/one-rule/rests.py` (three). Ruled the same day (R1857). *Reads and
+Writes* has it on the first page and in §5, "Half the last step".
 
 ## The rule
 
@@ -53,9 +53,11 @@ computed and not proved.
 - **Twice the places.** Each place is half as wide, so K is twice as large, and a read leaves more bits. The rule does
   not get a smaller loss for nothing.
 - **All of them have to be there.** By the three laws without rests the place kept was within 133 of home 999 reads in
-  1,000. At the ratio 1 it was 30, and by the mean of ten 6. With only 8 places kept on each side a bell's moves are
-  still missed by 1.12 M, but a thing that rests nine reads in ten is missed by 6.4 M. R1854 has all the places there
-  to be kept, so this is nothing new put in. But a thing in the world with few places would do better by the mean.
+  1,000. At the ratio 1 it was 30, and by the mean of ten 6. R1854 has all the places there to be kept, so this is
+  nothing new put in. Where they are few the mean does better, run before it was ruled: with 4 on each side a bell's
+  moves are missed by 1.57 M and by the mean of ten by 1.10 M, and a thing that rests nine reads in ten by 13.8 M and
+  1.49 M. With only two places kept on each side home's longest step is a place and a half, so the next places are
+  always narrower, and a thing that moves is lost.
 - **The ½ is a choice,** as the 1 was. At ¾ and at ¼ the rule works too, and the smaller the ratio the smaller the
   loss, with no best one. How small a loss is enough is not the read's to say (R1810).
 - **Some patterns are still told badly.** One was missed by 1.51 M.
@@ -76,7 +78,7 @@ A step size made from the last one is classical in signal coding (Jayant 1973, n
 is what every such coder has, and no claim is made that this one is new. There is no new number (R1698). The streams
 were made for this and are no evidence about the world, and nothing in the world was looked for that does it (R1855).
 
-## A wording offered, not ruled
+## Ruled, 25 December 2026 (R1857; Tom: "Record the ruling")
 
 > One rule suits a thing that holds still and one that moves: the next read's places are half as wide as home's last
 > step. Nothing more is kept or put in than when they are as wide as the step, only the ratio is ½ and not 1, and K is

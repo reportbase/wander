@@ -1346,3 +1346,8 @@ references.*
 often, the same field holds the cycle lower by 0.7 to 1.0 of a level, so the depth the cycle settles at is the field's
 and the rate's together, never the field's alone (BYT run 6). C4.33 added. The state page is unchanged: no premise,
 limit or item for Tom moved. No new number (R1698).*
+
+*25 December 2026: R1857 recorded (Tom: "Record the ruling"). The first page's third clause for the write has the next
+places half as wide as home's last step, and not as wide, so a premise's ratio moved and nothing was added. The
+paragraph under it and two rows of the table follow. §5 "Half the last step" is new, after "The width by many steps",
+and C5.46. The state page's row for the write follows. `follow.html` runs the new ratio. No new number (R1698).*

@@ -7,7 +7,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
 <style>
 /* One quiet column, as the other relation-space pages; gold marks the nexus alone. The page carries no text: the account is the
-   paper's, section 5, "K from home's last step" (Tom, 21 Dec 2026). */
+   paper's, section 5, "Half the last step" (Tom, 21 Dec 2026). */
 :root {
   --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
   --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228;
@@ -59,14 +59,14 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   <div class="controls">
     <div class="ctl"><span id="lt">The thing</span><div class="seg" id="segT" role="group" aria-labelledby="lt"></div></div>
     <div class="ctl"><span id="lw">The next read's places</span><div class="seg" role="group" aria-labelledby="lw">
-      <button type="button" id="bStep" aria-pressed="true">As wide as home's last step</button><button type="button" id="bHeld" aria-pressed="true">K held</button></div></div>
+      <button type="button" id="bStep" aria-pressed="true">Half as wide as home's last step</button><button type="button" id="bHeld" aria-pressed="true">K held</button></div></div>
     <div class="ctl"><span id="lk">K held at</span><div class="seg" id="segK" role="group" aria-labelledby="lk"></div></div>
     <div class="ctl"><span id="lr">Reads</span><div class="seg" role="group" aria-labelledby="lr">
       <button type="button" id="bPlay">Go on</button><button type="button" id="bOne">One read</button><button type="button" id="bNew">Begin again</button></div></div>
   </div>
 
   <div class="duo">
-    <div class="figure"><svg class="ring" id="ring0" viewBox="28 28 344 344" tabindex="0" role="slider" aria-valuemin="0" aria-valuemax="100" aria-label="The thing on the ring, each next read's places as wide as home's last step. Arrow keys move the thing"></svg><svg id="past0" role="img" aria-label="The reads so far: above, the thing as a dot in the place that was kept; below, K, a line for each doubling"></svg></div>
+    <div class="figure"><svg class="ring" id="ring0" viewBox="28 28 344 344" tabindex="0" role="slider" aria-valuemin="0" aria-valuemax="100" aria-label="The thing on the ring, each next read's places half as wide as home's last step. Arrow keys move the thing"></svg><svg id="past0" role="img" aria-label="The reads so far: above, the thing as a dot in the place that was kept; below, K, a line for each doubling"></svg></div>
     <div class="figure"><svg class="ring" id="ring1" viewBox="28 28 344 344" tabindex="0" role="slider" aria-valuemin="0" aria-valuemax="100" aria-label="The same thing on the ring, K held. Arrow keys move the thing"></svg><svg id="past1" role="img" aria-label="The reads so far with K held: above, the thing as a dot in the place that was kept; below, K, a line for each doubling"></svg></div>
   </div>
 </main>
@@ -77,8 +77,8 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   'use strict';
   // HOME FOLLOWS A THING (25 Dec 2026, Tom: "what we can do in the mean time is show  it working in software", then "Build the
   // page").  The slider with no end is for a thing that holds still.  Here the thing moves, and the write is the first page's as
-  // it stands since R1854, in three clauses: something stands at a place on the read and the place of the K it is in is kept;
-  // home goes to the middle of that place; and the next read's places are as wide as the step home has just taken.  Home and
+  // it stands since R1857, in three clauses: something stands at a place on the read and the place of the K it is in is kept;
+  // home goes to the middle of that place; and the next read's places are half as wide as the step home has just taken.  Home and
   // its last step are all that is kept, and nothing of the thing's is told to it: not how it moves, nor how far.
   //
   // Beside it the same thing, at the same reads, with K held: home goes to the middle of the place kept there too, and that is
@@ -106,7 +106,7 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
     // the thing's place has no last digit, and a number here has: finer ones are drawn as the places come to need them
     w.d = d - step + (Math.random() - 0.5) * s * Math.pow(2, -30);
     w.h = w.h + step;
-    if (free) w.K = Math.min(MOST, Math.max(2, Math.round(1 / (2 * Math.abs(step)))));
+    if (free) w.K = Math.min(MOST, Math.max(2, Math.round(1 / Math.abs(step))));
     return i; }
   function bell(m) { return m * Math.sqrt(-2 * Math.log(1 - Math.random())) * Math.cos(2 * Math.PI * Math.random()); }
   function next() { return state.thing === 'small' ? bell(1 / 60) : state.thing === 'large' ? bell(1 / 14) : state.thing === 'rest' ? (Math.random() < 0.1 ? bell(1 / 6) : 0) : 0; }
@@ -133,7 +133,7 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
     o.push(edges(h1, w.K, v ? e : 1), NEXUS);
     if (v && t > 0) { var lo = h0 + v.i / (2 * v.K), hi = lo + 1 / (2 * v.K), c = (lo + hi) / 2, half = Math.max(0.0015, (hi - lo) / 2 - 0.006);
       o.push('<path d="' + arc(c - half, c + half, R0 + W / 2 + 11) + '" fill="none" stroke="' + css('--fg') + '" stroke-width="7" stroke-linecap="round" opacity="' + f1(1 - 0.6 * e) + '"/>');
-      // the step home has taken, which is how wide the new places are
+      // the step home has taken: the new places are half as wide
       if (e > 0) o.push('<path d="' + arc(h0, h, RH) + '" fill="none" stroke="' + css('--line') + '" stroke-width="6"/>'); }
     var z = pt(h, RH), x = pt(state.T, R0);
     o.push('<path d="M200 200L' + P(h, RH) + '" stroke="' + css('--fg') + '" stroke-width="3" stroke-linecap="round"/><circle cx="200" cy="200" r="5" fill="' + css('--fg') + '"/><circle cx="' + f1(z[0]) + '" cy="' + f1(z[1]) + '" r="9" fill="' + css('--panel') + '" stroke="' + css('--fg') + '" stroke-width="3"/>');

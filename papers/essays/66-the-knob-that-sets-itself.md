@@ -1,8 +1,10 @@
 # The knob that sets itself: what following a thing taught
 
-*The sixty-sixth of a series of essays on what can be known from where one stands. Draft, 25 December 2026 (Tom: "Write
-an essay on what you learned"). The page is `follow.html`; the ruling it puts to use is R1854. The pieces are known and
-there is no new number (R1698). It can be read alone, though it follows essays 64 and 65.*
+*The sixty-sixth of a series of essays on what can be known from where one stands. Draft, 25 December 2026 (Tom:
+"Write an essay on what you learned"). The page is `follow.html`; the ruling it puts to use is R1854. Later that day
+the paper's first page and the page itself went to places half as wide as the step (R1857); this was written by the
+ratio 1, and its figures are by that. The pieces are known and there is no new number (R1698). It can be read alone,
+though it follows essays 64 and 65.*
 
 ## Two knobs
 
@@ -59,8 +61,8 @@ The cure that comes to mind is to make home the middle of a place, so that it co
 be kept in home's own place, the step would be nothing, and the next places would be as wide as nothing. The rule lives
 on being a little off. It cannot stand on a thing and go on telling where it is.
 
-A note of the same day, not ruled on, makes the places half as wide as the step. Home still leaves, by a quarter and not
-a half, and the third comes down to a fifteenth. It does not come to nothing at any ratio.
+A ruling made later the same day (R1857) makes the places half as wide as the step. Home still leaves, by a quarter
+and not a half, and the third comes down to a fifteenth. It does not come to nothing at any ratio.
 
 ## The other ring
 
@@ -129,9 +131,9 @@ since it came from so far, it lets go and hunts for it all over again.
 ---
 
 *Sources.* `follow.html` (its account is in `docs/files.md`); *Reads and Writes*, "The model on one page" and §5 ("K
-from home's last step"); `plans/find-k.md`; the note on places half as wide, `plans/one-rule.md`, which is not ruled;
-essays 64 and 65; the rulings R1698, R1824, R1849, R1854 and R1855 in `papers/serial-parallel-nowhere.md`. The gaps
-after a jump are for a rest so long that home stands on the thing, worked in fractions with nothing rounded; on the
-page, 20,000 jumps after a rest of twenty reads gave them to three places, home being farther off after the second read
-than after the first every time. The gaps on the two rings are over 4,000 made-up things and 200 reads each, moving by a
-bell with a spread of 1/60 and 1/14 of the way round, and resting nine reads in ten with jumps spread by 1/6.
+from home's last step"); `plans/find-k.md`; the ruling on places half as wide, `plans/one-rule.md`; essays 64 and 65;
+the rulings R1698, R1824, R1849, R1854, R1855 and R1857 in `papers/serial-parallel-nowhere.md`. The gaps after a jump
+are for a rest so long that home stands on the thing, worked in fractions with nothing rounded; on the page, 20,000
+jumps after a rest of twenty reads gave them to three places, home being farther off after the second read than after
+the first every time. The gaps on the two rings are over 4,000 made-up things and 200 reads each, moving by a bell
+with a spread of 1/60 and 1/14 of the way round, and resting nine reads in ten with jumps spread by 1/6.
