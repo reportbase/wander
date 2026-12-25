@@ -731,3 +731,56 @@ a walk's level by level. The median time in a slot, set against the cycle's time
 
 **What it is not.** One station for the field with no storm in its second half; the walk keeps the steps' sizes, not
 their order; one shuffle; the slope over 1.5 decades of the rate.
+
+
+## Run 9 plan: why the field's step is a walk's (25 Dec 2026, before the 2023 data were fetched)
+
+*Tom: "Plan that test". Run 8 found the field at Fredericksburg stepping with the rate as a walk of its own steps does,
+though its median time in a slot from a random start does not shrink as a walk's. This plan names a cause, found on
+run 8's data, and tests it on a year not yet fetched.*
+
+**Set aside first, on run 8's data, field alone, no cycle run.** Splitting the field into its one-day running mean
+(slow) and the rest (fast): over the second half the slow part spans 55 nT at Fredericksburg and 129 at Boulder, and
+holds an 11-slot more than half the time; the fast part has the field's own times in a slot (at Fredericksburg the
+median at 10 is 5.5 days against the field's 4.8; at 9, 14.9 against 18.4). So the step is not the slow wander's; it is
+in motions shorter than a day. A plan to shuffle steps within each day, offered after run 8, would have broken the daily
+swing, not kept it, and turned the second's noise into wander; it is not used.
+
+**The candidate, found after the fact.** The cycle averages over long holds, so what should count is how often the
+field leaves a slot over the whole span, the rare wide excursions with their full weight, not the median time from a
+random start. Measured as the mean time between leaves, M(n): the second half's length over the number of leaves of a
+slot of depth n re-centred on the value at each leave. On run 8's data M shrinks by 3.5 to 3.9 a level from 9 to 12 at
+Fredericksburg and 3.0 to 3.1 at Boulder, near a walk's 4, where the median from a random start shrinks by 2.7 to 13.6.
+Where M(n) meets the cycle's time W(n−1)/r, interpolated in log between levels, gives n\*(r). At Fredericksburg n\* is
+9.87, 9.03 and 8.74 at one act in 1, 10 and 30 seconds, against the cycle's 9.869, 9.158 and 8.463; at Boulder 9.59,
+8.73 and 8.39 against 9.912, 8.914 and 8.117; the largest miss at any of the seven rates is 0.32. The slope of n\* is
+0.772 at Fredericksburg (the cycle's 0.904) and 0.802 at Boulder (1.271, with its storm). This was found on data whose
+answers were known: it is a candidate, not a result.
+
+**The test.** 2023 at Boulder and Fredericksburg, one-second adjusted F from geomag.usgs.gov, fetched as run 5's 2024
+was, checked by sha256 (`runs/byt/obs9.sha256`), treated as run 5b (values more than 1,000 nT from the median
+flagged), each station over its longest stretch with no flagged run over a day. A station whose stretch is shorter than
+80 days is dropped and said so (the climb to 9 with no miss at one act in thirty seconds takes 36.9 days and has to
+fall in the first half). Then, before any cycle runs on 2023, from the field alone: M(n), the median time from a
+uniform start, n\*(1/k) at k = 1, 2, 3, 5, 10, 20 and 30, n\*'s slope, and whether the second half holds a day wider
+than an 8-slot's whole width (2π·m·2^−9, about 617 nT); these are committed as an amendment. Then
+`runs/byt/byt9.py` runs run 2's cycle on each stretch at the seven rates, as run 8.
+
+**Predictions** (lines set now; the numbers they apply to come from the field alone in the amendment):
+
+- **Z1 (the mean time between leaves is a walk's).** At each station M(n)/M(n+1) is in [2.5, 4.5] for n = 9, 10 and 11
+  (a walk's 4; run 8's data 3.0 to 3.9; the band a choice).
+- **Z2 (the median from a random start is not).** At each station the median's ratio exceeds 6 at one or more of those
+  levels, or the median at 9 is not reached (more than half of starts never leave).
+- **Z3 (M gives the depth).** At each station and each of the seven rates the cycle's mean depth over the second half
+  is within 0.35 of n\* (run 8's data's largest miss 0.32; the line a choice).
+- **Z4 (M gives the step).** At a station whose second half holds no day wider than an 8-slot, the cycle's slope is
+  within 0.15 of n\*'s (Fredericksburg's run 8 miss 0.13; the line a choice). A station with such a day is printed with
+  no line.
+
+**Kills.** Z1: the mean time between leaves is not a walk's, and the candidate's reason fails. Z2: the median is as
+walk-like as the mean in 2023, and the two do not part there. Z3 or Z4: the mean time between leaves does not give the
+cycle's depth or step on data it was not found on.
+
+**What it cannot show.** Two stations, one year; M is one count over each second half; the interpolation in log
+between levels is a choice; why the field's leaves come as a walk's do is not asked.
