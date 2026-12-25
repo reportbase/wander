@@ -11269,6 +11269,20 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   open: never say it does, nor that it does not" becomes "A stream's step with rate can be a walk's where its time in a
   slot is not: say so only where it was measured against a walk of the stream's own steps"; the full rule says the same.
   No new number (R1698).
+  Corrected 25 Dec 2026 (Tom: "Fix and record", after BYT run 10): §4's last field sentence, added the same day from BYT
+  run 8, "At one station with no storm in the span, read at one act in one to thirty seconds, the depth steps 0.90 for
+  each tenth of the rate, as a walk made of the field's own steps does, though the field's time in a slot does not
+  shrink as a walk's does level by level", is withdrawn: run 8 read Fredericksburg with local bursts in, 21 clusters set
+  against three other stations, and they made most of its leaves at 9 and 10; cleaned, it steps 1.22, and walks read by
+  the cycle step 0.63 to 1.00 from one step set to the next. It becomes "Read at one act in one to thirty seconds, the
+  depth steps 1.22 for each tenth of the rate at one station once local bursts are taken out, and 1.27 at another with a
+  storm in the span; a walk read so steps 0.6 to 1.0 from one step set to the next, so no one walk measures the step
+  (`runs/byt/byt10.py`)." C4.33 to C4.35 reworded with the cleaned figures, C4.32 marked as read with the bursts in,
+  C4.36 added (the bursts). CLAUDE.md's R1810 clause "A stream's step with rate can be a walk's where its time in a slot
+  is not: say so only where it was measured against a walk of the stream's own steps" becomes "A walk read by this cycle
+  steps 0.6 to 1.0 a tenth of the rate from one step set to the next: never measure a stream's step against one walk's";
+  the full rule says the same and that a station's unflagged one-second changes over 20 nT are taken for local until
+  another station shows them. No new number (R1698).
 - **R1809** (24 Dec 2026; Tom: "what if every relation space needs a reader that writes it.  every read is throttled to
   a k so that j is not distorted more than allowed by the aggregation.", offered 23 Dec and held; of the split offered
   after the chain was brought up to date, "split it"; of the wording offered, "Add and record"). Ruled as a conditional.
@@ -14019,6 +14033,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **R1810 corrected: the step is not a walk's** (25 Dec 2026; Tom: "Fix and record", after BYT run 10): §4's run 8
+  sentence withdrawn, read with Fredericksburg's local bursts in; it becomes run 10's, the depth stepping 1.22 a tenth
+  of the rate cleaned and 1.27 with a storm, walks read so stepping 0.6 to 1.0, so no one walk measures the step.
+  C4.32 to C4.35 corrected or marked, C4.36 added; CLAUDE.md's R1810 clause and the full rule changed. No new number.
 - **BYT run 10: runs 6 to 8 on the field cleaned of local bursts** (25 Dec 2026; Tom: "Check the 2024 jumps";
   predictions 2bbc7f4; `plans/byt-plan.md`): Fredericksburg's 2024 one-second changes over 20 nT fall in 21 clusters,
   each set against Tucson, Newport and Bay St. Louis at the same minutes: all local, none the field's; they made most

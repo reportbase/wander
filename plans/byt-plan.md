@@ -915,3 +915,6 @@ were not looked at for bursts.
 Fredericksburg's 2024 numbers with the bursts in; C4.34's setting of Boulder's 0.67 beside Fredericksburg's 0.71 does
 not stand. CLAUDE.md's R1810 clause "A stream's step with rate can be a walk's where its time in a slot is not" rests
 on run 8. None of it is changed here.
+
+**Fixed** (25 Dec 2026, Tom: "Fix and record"): §4's sentence replaced by run 10's, C4.32 to C4.35 corrected or
+marked, C4.36 added, and CLAUDE.md's R1810 clause and the full rule changed; see SPN, R1810.

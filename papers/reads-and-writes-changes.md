@@ -1493,6 +1493,14 @@ first page is not changed.*
 "A swing read so": what keeping gains on a swing, that its pace has to be taken there and back, and how near home has
 to be. C5.58, C5.59 and three references are added. The first page is not changed and nothing is ruled.*
 
+*25 December 2026: R1810 corrected, the field's step with rate (Tom: "Fix and record"). In "Whether K is too small is
+physics' to say" the field passage's last sentence, added the same day from BYT run 8, that the depth steps 0.90 for
+each tenth of the rate as a walk made of the field's own steps does, is withdrawn: Fredericksburg's 2024 data held local
+bursts, unflagged, that made most of its leaves at 9 and 10 (BYT run 10, C4.36). Cleaned, the depth steps 1.22 for each
+tenth of the rate there, and 1.27 at Boulder with its storm; walks read so step 0.6 to 1.0 from one step set to the
+next, so no one walk measures the step. C4.33 to C4.35 reworded with the cleaned figures, C4.32 marked as read with the
+bursts in, C4.36 added. The state page is unchanged: no premise, limit or item for Tom moved. No new number (R1698).*
+
 *25 December 2026: what a beat is for (Tom: "yes, look for the rule"). §5 has a new passage of that name and C5.60 is
 added. The open question in the first page's row for no beat between reads is answered there; nothing else on that
 page is changed.*

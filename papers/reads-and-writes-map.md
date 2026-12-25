@@ -192,7 +192,7 @@ Each bold head, and each italic head under it, with what it cites and, in bracke
   - 1633: Two distortions — `two-toolbars.html` — [C4.12]
   - 1644: The loss in an aggregate — R1659, R1795, R1802, R1806 — `runs/which-k/aggregate.py` — [C4.13]
   - 1659: The loss and the count of facings — R1659, R1807, R1808 — `runs/facings-write/aggregate.py` — [C4.15]
-- 1672: Whether K is too small is physics' to say — R1810 — `runs/byt/byt2.py`; `runs/byt/byt3.py`; `runs/byt/byt4.py`; `runs/byt/byt5b.py`; `runs/byt/byt6.py`; `runs/byt/byt7.py`; `runs/byt/byt8.py`; `runs/mbm/mbm.py`; `runs/mby/mby.py`; `runs/nts/nts5.py`; `plans/owj-plan.md`; `plans/own-k.md` — [C4.17, C4.18, C4.25, C4.28, C4.29, C4.30, C4.31, C4.32, C4.33, C4.34, C4.35]
+- 1672: Whether K is too small is physics' to say — R1810 — `runs/byt/byt10.py`; `runs/byt/byt2.py`; `runs/byt/byt3.py`; `runs/byt/byt4.py`; `runs/byt/byt5b.py`; `runs/byt/byt6.py`; `runs/byt/byt7.py`; `runs/mbm/mbm.py`; `runs/mby/mby.py`; `runs/nts/nts5.py`; `plans/owj-plan.md`; `plans/own-k.md` — [C4.17, C4.18, C4.25, C4.28, C4.29, C4.30, C4.31, C4.32, C4.33, C4.34, C4.35, C4.36]
   - 1707: What makes a K found and not handed — R1811 — `plans/hof-plan.md`; `plans/kinds-of-count.md`; `plans/sixth-system.md` — [C4.19]
   - 1731: The coarse end can be the loss's — R1810 — `runs/tek/tek.py` — [C4.20]
   - 1745: Point and band are one thing — R1812 — `runs/pbc/pbc.py`; `runs/pob/pob.py`; `runs/rof/`; `runs/scr/`; `plans/baf-plan.md`; `plans/pbc-plan.md`; `plans/rof-plan.md`; `plans/scr-plan.md` — [C4.21, C4.22, C4.23, C4.24]
@@ -1043,13 +1043,13 @@ read again.
 
 - `runs/any-part/check.py`: lines 2202
 - `runs/between-laws/check.py`: lines 1224
+- `runs/byt/byt10.py`: lines 1672
 - `runs/byt/byt2.py`: lines 1672
 - `runs/byt/byt3.py`: lines 1672
 - `runs/byt/byt4.py`: lines 1672
 - `runs/byt/byt5b.py`: lines 1672
 - `runs/byt/byt6.py`: lines 1672
 - `runs/byt/byt7.py`: lines 1672
-- `runs/byt/byt8.py`: lines 1672
 - `runs/carrying/check.py`: lines 887
 - `runs/cauchy-note/check.py`: lines 2847
 - `runs/cfk/cfk.py`: lines 1800
