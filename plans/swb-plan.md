@@ -145,3 +145,53 @@ wide.* `extract.py`, which takes the angle out of the file, could not be tried b
 any mend is written under "Runs".
 
 ## Runs
+
+### Run 1 (25 December 2026; Tom: "stop the no run rule.  proceed."; output `runs/swb/run1.txt`)
+
+**In short.** *The test recording could not decide anything. On the other, the one PDM had read, all five predictions
+stand.* So this is a good match to a recording the made pendulum was partly set by, and no test yet on one it was not.
+
+**The rule.** R1698's stop on new runs was lifted the same day (R1864), so this needed no exception.
+
+**The files.** A: sha256 5e6272350a91fb9fb99b6949bc49e3e63e21af977cc1f777310f5d8e9b0fc7e7. B: a036ac5b…, the same as
+PDM run 2's. Both came whole.
+
+**A is only the tail of a swing.** Its own clock runs from 60 s to 83 s, and the arm is never more than 3.8 degrees
+from straight down. It has 10 crossings, from 3.5 degrees to 0.6. Every prediction is about widths of 8 degrees and
+more, so all five are void, by the plan's own rule. No byte could be scored either, since eight reads need more
+crossings ahead of them than it has. I had taken from its name and note that it was a whole swing, and should have
+asked for its length.
+
+**B, from 142 degrees down, 197 crossings:**
+
+| Width of the swing | Kept: bits held | Kept: miss | Made: miss | Beforehand: bits held | Put right for the width: miss | Home goes on: 256 places or more |
+| --- | --- | --- | --- | --- | --- | --- |
+| 90 to 150 degrees | 3 | 28 | 29 (24 to 35) | 2 | 20 | at no read |
+| 45 to 90 | 4 | 10.9 | 12 (8 to 15) | 3 | 8.0 | 0.76 of reads |
+| 20 to 45 | 5 | 4.8 | 4.5 (2.7 to 6.3) | 4 | 3.6 | all |
+| 8 to 20 | 6 | 2.2 | 1.9 (1.3 to 2.5) | 4 | 1.8 | all |
+| 2 to 8 | **6** | **2.3** | 0.8 (0.3 to 1.7) | 4 | 2.3 | 0.77 |
+
+- **B1 stands:** 10.9, 4.8 and 2.2, each inside its band.
+- **B2 stands:** the miss from 90 to 45 degrees is 5.1 times the miss from 20 to 8. The line was 3.
+- **B3 stands:** 6 bits against 4 from 20 to 8 degrees, with the first six right 0.59 of the time against 0.25.
+- **B4 stands:** put right for the width the miss is 0.74 and 0.75 of what it was.
+- **B5 stands:** the swing was never lost, with 256 places or more at 0.76, all and all of the reads.
+
+**One expectation was wrong.** Below 8 degrees I had said 7 bits, and it holds 6. There the drift is not what costs.
+The time of a crossing is uneven by 1.1 ms, one place and a half of 512, where on wider swings it is 0.2 to 0.4 ms and
+on the made pendulum's small ones 0.1 to 0.5. So the byte is best at 8 to 20 degrees and gets no better as the drift
+goes.
+
+**What it says.** On this pendulum, with no better clock than its own last crossing, eight reads keep 3 bits of a byte
+when the swing is wide and 6 when it is small. Keeping sets that apart from reading at times fixed beforehand by one
+bit on a wide swing and by two on a small one. It is the drift that takes the rest above 8 degrees, and the unevenness
+of the crossings below. Every number is what the usual account of a drifting clock gives, and none is the series' own.
+
+**Mends.** *The angle:* the plan's rule for finding it, by the encoder's steps, found none, since both files give it
+smoothed. It is taken by name in A (`Theta1`) and as the first signal in B, as the archive's note says. *The middle:*
+it was taken from tops over 5 degrees, and A has none, so where there are none all tops are used. B's output is the
+same to the last figure with and without.
+
+**What is left.** A free swing from wide to small that nobody here has opened. This archive has no other with one arm
+and a still cart. The predictions and the script can go to another as they are, its length asked first.

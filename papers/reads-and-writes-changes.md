@@ -1455,3 +1455,7 @@ files. No new number (R1698).*
 page's second clause for the write says so, and that it favours a thing that holds still. Its table has a row for a
 home that takes its last step again, worked out in `plans/home-goes-on.md`. C5.53 is added and the state page follows.
 The write is as it was: what is said now was in it before and not named. No new number (R1698).*
+
+*25 December 2026: runs on the cycle no longer wait for a number of its own (Tom: "stop the no run rule.  proceed.";
+R1864). One sentence in §16, "Numbers and the groundwork", and one in the physics paper §13.5. What R1698 says of the
+cycle, that it predicts nothing of its own, is unchanged, and so are the claims and the state page.*
