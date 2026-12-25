@@ -405,6 +405,41 @@ rule; until then the paper stands as ruled.
 
 **Added** (25 Dec 2026, Tom: "Add and record"): the sentence is in §3, recorded under R1677, with C3.16.
 
+## The chain brought up to date a ninth time (25 Dec 2026, after NTS runs 5 to 7)
+
+*Tom: "yes", to updating the chain. What moved since the eighth update, from why the measured relation, the relative
+humidity at Jena, sat below its law (`plans/nts-plan.md`, runs 5 to 7): the law written over spells of the temperature's
+pace, then surrogates of the humidity's own steps, then the law written by where the humidity stands. Held, not ruled;
+no paper text changed.*
+
+| # | Step | What moved |
+| --- | --- | --- |
+| 6 | Each read is throttled to the least K that keeps the level above holding. | On a measured relation the depth is set by its movement where it stands: written over thirds of the humidity's own share, the law meets the cycle at 10 to 40 minutes (miss rate over the law's 0.91 to 1.03) and is at the edge at 80 (1.60), the fast-spell limit within 0.08 bits of the depth found at every cadence (run 7, B4). One mean time to leave a slot over all starts sets the law 0.14 to 0.29 bits too deep, by the humid starts, which leave four to nine times later than the dry (B3). |
+
+**The moving parts, now.**
+- **What a spell is depends on the stream.** On the wind the spells that carried the excess were classed by the wind's
+  speed (MBM run 3); on the humidity by its own level, not by the temperature's pace (run 5, H1 killed), the bound it is
+  held in (run 7, B1 killed) or the order of its steps within a day (run 6, D3 killed). Each time the law written over
+  the right classes meets the cycle, and one mean over all starts sets it too deep.
+- **The order mattered only as a tie.** Every surrogate that rebuilt the humidity from its own steps lost the excess,
+  signs drawn or blocks shuffled or held inside the bound. A reading, not tested: each cut the tie between a step's size
+  and the level it was taken at.
+- **Still open.** Why the law so written is at the edge at 80 minutes; why the humidity's pace differs with its level as
+  it does (meteorology's, not asked here); whether any measured stream holds a byte.
+- **Thresholds worked first, three kills.** Every band was the law's or MBM's, worked before the runs; the three
+  readings tested in turn (the temperature's spells, a drift within the day, the bound) were each killed by its own
+  prediction, and the fourth, written by the humidity's level, held at three cadences of four. D4's 0.1 was borrowed
+  from run 5's spread and said so.
+
+**What the ruled text would need, if this were ruled** (offered, held; not ruled). *Reads and Writes* §4 "Whether K is
+too small is physics' to say" says: "on a measured one, the wind's direction at Jena, it is set by the stream's own
+times to leave a slot, written over its spells (`runs/mbm/mbm.py`, `mbm3.py`): the cycle's K on the wind, not the
+wind's." After it could come: "On the relative humidity there the spells are of where the stream stands: dry air leaves
+a slot four to nine times sooner than humid, and the law written over thirds of the humidity's own share meets the cycle
+at acts of 10 to 40 minutes, where one mean time to leave over all starts, set long by the humid ones, puts it 0.14 to
+0.29 bits too deep (`runs/nts/nts5.py` to `nts7.py`)." It would be recorded under R1810. That is Tom's to rule; until
+then the paper stands as ruled.
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous
