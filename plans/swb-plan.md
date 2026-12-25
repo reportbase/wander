@@ -640,3 +640,34 @@ taken.
 
 **What kind it is (R1864).** An account worked out, with a check. It is a clockmaker's: a clock whose beat is uneven is put in beat by making tick and tock the same, by ear.
 Nothing here is claimed as new.
+
+**On measured swings (the same day; `runs/swb/own-home-seen.txt`, `runs/swb/own-home-long.txt`). Putting the waits right stands everywhere. Putting home right once is
+killed in part. The unopened swing is void by a hair.** The miss, in places of 512, and the bits held:
+
+| The thirteen, by five there-and-backs | Kept | Beforehand | Keeping wins on |
+| --- | --- | --- | --- |
+| Pace alone | 4.6 (4) | 5.6 (4) | 7 of 12 |
+| The waits put right | **2.1 (5)** | 4.6 (4) | **12 of 12** |
+| Home put right once | 3.1 (5) | 4.9 (4) | 8 of 12 |
+
+- **W1 stands:** 2.1, where 3.4 was the most.
+- **W2 is killed.** The miss is 3.1, within what was said, but home came within a fiftieth of the width on 4 of the 13, and 10 were wanted.
+- **W3 stands for the waits, 12 of 12, and is killed for home, 8.** It was said of either way, so as said it is killed.
+- **W4 stands.** With the crane's line put off by a twentieth and two crossings to go by, 1.8 and 3.6, where they had been 6.7 and 7.3. That is all but what the tops' line gives, 1.5 and 3.2.
+- **W5 is void.** On the 31.2 cm swing home was off by 0.059 of the width, and 0.06 was wanted. What it gave: by the pace alone 6.9, with the waits put right 2.8, with
+  home put right 3.4, and waits set beforehand, put right, 5.2. All three would have stood. By the rule it counts for nothing.
+
+*One mend at the run:* the crane part stopped on a name not set for a swing too short to read. No scoring changed. The run above over the thirteen counts keeping's wins on the twelve with room, where run 3's
+account counts all thirteen.
+
+**Why home put right once does worse than was said** (`runs/swb/own_home_after.py`, `runs/swb/own-home-after.txt`; after the fact, no verdict changes by it). *The middle does not hold still.* Told
+ten crossings at a time, it goes from 1.4 degrees to 0.3 along one swing, and from −1.0 to +0.4 along another, most of it in the first forty crossings. Whether the thing or the camera's reckoning of it moves is not known. The made
+swings had a middle that stayed. So a home put right at the start is soon out of date, and the last few crossings are not. Put right afresh before every byte, from the ten crossings before it, home does as
+well as the waits: 2.4 against 4.4, and keeping wins on 12 of 12.
+
+**What it says.** The limit runs 3 and 5 found, home within a twentieth of the width, is not the reads'. It is the limit of a reader that takes both sides of home to last
+alike. One that knows how long each lasts may stand anywhere the thing passes. It has to keep looking, though, since what was even a minute ago may not be now.
+
+**What it does not say.** Nothing here was a swing unseen and counted. The thirteen and the crane had been read before, and the one new swing is void. The rule is an old one of clocks, and there is no number of the series' own.
+
+**What is left.** The waits put right, said beforehand, on swings nobody has opened.

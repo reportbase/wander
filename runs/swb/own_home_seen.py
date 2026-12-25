@@ -30,7 +30,7 @@ def whole(got):
     T = {w: sums([r for g in got for r in g[0][w]]) for w in WAYS}; e = [[sums(g[0][w])[0] for w in WAYS] for g in got if len(g[0][WAYS[0]]) >= 6 * run3.STARTS]
     T['wins'] = [sum(a[k] < a[m] for a in e) for k, m in ((2, 5), (3, 6), (4, 7))] + [len(e)]; T['home'] = sum(g[2] <= 0.02 for g in got), sum(g[2] <= 0.05 for g in got), sum(g[1] <= 0.02 for g in got), len(got); return T
 def crane(job):
-    t, x, seed = job; swb.READS = 6; out = {}; us = np.random.default_rng(seed).random(24) / 2
+    t, x, seed = job; swb.READS = 6; out = {}; wide = 0; us = np.random.default_rng(seed).random(24) / 2
     if len(x) < 50 or np.ptp(x) < math.radians(5): return 0, {}
     try:
         for o in run5.OFF:

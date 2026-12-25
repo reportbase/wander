@@ -15220,6 +15220,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   beats waits set beforehand while home is within about a twentieth of the width (2.8 against 4.4) and loses past it (8.3
   against 7.4). A perfect swing gives the same limit, worked out: 4 to 5 hundredths at eight reads (`home_off.py`). The usual
   account gives all of it. No ruling, nothing in the paper, no new number.
+- **SWB, the reader's own middle** (25 Dec 2026; Tom: "yes, work it out"; `plans/swb-plan.md`, `runs/swb/own_home.py`). Home off the
+  middle makes crossings long and short, L and S. L + S gives the pace and L − S gives home, with no size and no angle: take each
+  crossing to last as the same one did last time round, or put home where the thing stands (L − S)/4 after it enters its long
+  side. The second is exact for any swing that loses nothing, lopsided or not, since it falls from its top as it rose. On swings
+  opened before, so no test: with the waits put right keeping wins on 12 of 12 (2.1 of 512 against 4.6) and the crane's twentieth
+  out falls from 6.7 and 7.3 to 1.8 and 3.6. Killed in part: home moved once, 8 of 12, the middle itself wandering by a degree
+  or more; moved afresh before each byte, 12 of 12, after the fact. The one unopened swing is void by a hair (home off by 0.059,
+  0.06 wanted). Clockmakers put a clock in beat so. No ruling, nothing in the paper, no new number.
 - **R1865 recorded** (25 Dec 2026; Tom: "yes"): *Reads and Writes* §5 "A fall toward a sheet" new, after "Home as a
   wall"; the opening of §5, "A step that grows" (the third root) and "Home as a wall" follow it, and so does the open
   question on what starts the next read; C5.54 new, C5.48 and C5.51 put right; the state page; both rules files.
