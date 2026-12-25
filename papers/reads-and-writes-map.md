@@ -35,7 +35,7 @@ is used is in `papers/reads-and-writes-state.md`; the claims, by kind and check,
 | 5073–5207 | 16. The ground checked | 11 | 32 |
 | 5208–5322 | Closing | 6 | 61 |
 | 5323–5350 | How this paper is kept | 0 | 3 |
-| 5351–5914 | References | 0 | 0 |
+| 5351–5918 | References | 0 | 0 |
 
 ## Paragraphs
 
@@ -199,7 +199,7 @@ Each bold head, and each italic head under it, with what it cites and, in bracke
 
 ### 5. The cycle (line 1729)
 
-- 1736: A bit and its relation space imply each other — R1645, R1831, R1839, R1846, R1849 — [C5.1]
+- 1736: A bit and its relation space imply each other — R1645, R1713, R1831, R1839, R1846, R1849 — [C5.1]
 - 1747: What the next read is — R1670, R1830, R1831 — [C5.22, C5.32]
   - 1754: By a move
   - 1759: By the handover — R1826
@@ -807,7 +807,7 @@ read again.
 - R1710: 183 (Opening, Two vantages); 2746 (6, The two are different, and need not agree); 2758 (6, One look, and once round); 5085 (16, Numbers and the groundwork)
 - R1711: 2121 (5, Ring and circle); 2758 (6, One look, and once round); 5214 (Closing, What is ours)
 - R1712: 2194 (5, What the rings write)
-- R1713: 131 (The model on one page, To explore it, drop one thing); 170 (Opening, In the paper's words); 1358 (4, What counts as a write); 1437 (4, The record); 1970 (5, For a thing that moves); 3238 (7, The thumb); 4859 (15, Where letting go costs); 5251 (Closing, Open questions)
+- R1713: 131 (The model on one page, To explore it, drop one thing); 170 (Opening, In the paper's words); 1358 (4, What counts as a write); 1437 (4, The record); 1736 (5, A bit and its relation space imply each other); 1970 (5, For a thing that moves); 3238 (7, The thumb); 4859 (15, Where letting go costs); 5251 (Closing, Open questions)
 - R1714: 2160 (5, Two conjectures about the join); 5251 (Closing, Open questions)
 - R1715: 2206 (5, The tie); 2927 (6a, A prime needs no number either); 4336 (14, Inside the contact)
 - R1716: 298 (1, The relation space is what is read); 2406 (5, From the single vantage); 5214 (Closing, What is ours)
