@@ -815,3 +815,5 @@ keeping has next to nothing left over waits set beforehand. So "the reads ask fo
 > what it is with the two sides taken alike, but it is still 1.75 times the miss with home not off, and 1.7 at most was foretold. So the limit moves out, from a twentieth of the width to past a tenth, and does not go.
 
 C5.59 would follow. Whether a reader that also lets each round change as the last one did ("Four readers", above) does better is not said here: both decks are now opened, so they cannot test it.
+
+*In the paper* (the same day; Tom: "yes, replace the sentence in section 5"): the sentence is replaced with the wording above, as it stands, and C5.59 and the state page follow.
