@@ -72,3 +72,6 @@ move makes the stroke, as a stone rocked in the hollow it has worn. One search f
 > made smaller cuts each hollow in two. But the stroke is the wave's, and not a step of home's to the place kept, so it is
 > not a cycle. Two rough faces of broken rock have a pattern as wide as they have slipped. Nothing was found that does
 > both. Never say that anything in the world finds its K so.
+
+See also `plans/ripples.md`, made at the same time by another session: the ripples follow many strokes and not the
+last, and what a width that follows many of home's steps does.

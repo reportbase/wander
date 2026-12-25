@@ -8,11 +8,11 @@ steps not yet taken; the mathematics Viète's and Kac's. The script also runs ag
 checked the J notes (E to H; a minute). Ruled the same day (R1853), with R1845, R1846 and R1848 put right;
 `runs/moving-record/jumps.py` (ten seconds) sets one step against the whole record for a thing that mostly rests.
 
-*`plans/ripples.md`, `runs/ripples/check.py` (25 Dec 2026, Tom: "Look for one").* Something in the world whose places
-are as wide as its moves, for R1854. The layer of rock has the whole rule for a thing that holds still; ripples in
-sand have its third clause for one that moves, at 0.65 of the water's stroke, and keep no place. A width that follows
-the steps on the mean over many reads brings back the band of a twelfth to a ninth, but for a strict to and fro. A
-wording is offered and not ruled. Three seconds.
+*`plans/ripples.md`, `runs/ripples/check.py` (25 Dec 2026, Tom: "Look for one").* Beside `plans/step-wide.md` (R1855),
+which another session made at the same time and which agrees. What it adds: ripples follow many strokes and not the
+last; the layer of rock gives places as wide as home's step, though the step does not make them; and a width that
+follows home's steps on the mean over many reads brings back the band of a twelfth to a ninth, but for a strict to and
+fro. A wording is offered and not ruled. Three seconds.
 
 *`plans/find-k.md`, `runs/find-k/check.py` (25 Dec 2026, Tom: "yes, work out the ruling that the write can find K").*
 Takes the place of `plans/j-write.md`'s rule. Make the next read's places as wide as home's last step, and the loss
