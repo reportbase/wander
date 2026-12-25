@@ -206,6 +206,7 @@ is worked out, and what is open. The open cells are where to push.
 | **Nothing keeps a place** | Reads, with no record, no order and no cycle. | §4, §5; by definition | What does the keeping in general (R1713). |
 | **A place kept, and the next read not taken from it** | A row of reads that stand alone. With their homes set beforehand, n of them tell a thing that holds still on a pair's ring to log₂ nK bits at most, where what is kept, setting each next read, gives a bit a read or more, without end. | §5, "What the next read is" (R1831); exact | What makes a next read start from what was kept, in general. A grain of dust and a layer that breaks each do it by a law of their own (§5; R1846, R1849). |
 | **K not free to change** from read to read | The step fitted in its place. At K = 2, each step half way between the last and the most the thing can move tells it, by the widest it can be out, as well as the whole record does, but that most is put in, or two shares are. | §5, "One rule for the step", "What could fit the step" (R1847, R1852); exact, the shares computed | What holds K where it is, for a thing. |
+| **K free to change, but with a most** | The same cycle while the thing's moves are large beside the narrowest place. Under that the clause cannot be kept, and the loss stops at the quantization loss of the most K. A home that steps less than half a place goes under it, at the price of the row above. | §5, "A most to K", "A part that is not fixed" (R1862); the floor exact, the rest computed | Whether anything goes from the one way to the other. |
 | **Home does not stay between reads**, but takes its last step again | The same cycle, home's new step being its last and a correction. A thing that goes on evenly is told as one that holds still is, by about 0.85 of a bit a read by the half, where a thing that holds still has about a bit and a half if home stays. The next places have to be under ⅔ of the change in home's step, and not only no wider than it, so a ratio is put in. For a thing that moves by chance the loss is twice as large. | `runs/home-goes-on/check.py`, `plans/home-goes-on.md` (R1863); a steady move and the ⅔ exact, the closing in by the half argued, the rest computed | How far home should go on. Nothing in the write says, and which way suits hangs on how far a move is told by the last, which is paint. |
 | **Places wider than home's last step**, or a fixed part of it other than half, f times as wide | The same cycle up to any line under twice the step. By a fixed part it has a loss of about f²/12 of what the move takes for a small f, and somewhat more for a larger: about a tenth at f = 1, where a thing that holds still is told by a bit a read. At twice the step a thing that holds still need never be closed in on. With K the nearest whole number that comes sooner: from f = 1.6 on, K never leaves 2 once it is there. | §5, "K from home's last step", "Half the last step", "A part that is not fixed" (R1854, R1857, R1862); exact, the losses computed | What in the world keeps a next read's places within home's own step. Ripples under a wave are a fixed part of the water's stroke, which is not home's (§5, "Ripples under a wave"; R1855). |
 | **Places as wide as home's steps on the mean** over many reads, and not as the last | No more kept. The loss comes back between a twelfth and a ninth of what the move takes, or a little past, if no move is told by the ones before. A thing that holds still is told far more slowly, and a strict to and fro badly. For a thing that moves it does better than half the last step, bit for bit, by laws where no move is told by the ones before: about a third of the loss for much the same bits a read. Where few places are kept on each side of home it does better still. | §5, "The width by many steps", "Half the last step" (R1856, R1857); computed | None seen. Half the last step suits a thing that holds still and one that moves, where all the places are there. |
@@ -2208,7 +2209,8 @@ then go on evenly for n reads, n well over C. Home's place then tells the size o
 The longer the rest, the more sizes there are to tell apart, without end, while n reads of at most K places can leave
 only so many answers. So the six and the two are had only because the places narrow with the step and all of them are
 there: a long rest makes K large, and the first read after it is the one that needs them. With K held under a most,
-how far off home is can still be kept within bounds set by the moves, but by no fixed number of times them.
+how far off home is can still be kept within bounds set by the moves, but by no fixed number of times them. What is
+lost then is in "A most to K", below.
 
 *What is known beforehand.* That a width set by the last value given does not run away is proved in signal coding: on
 the mean, for values not told by the ones before (Goodman and Gersho 1974; Mitra 1974 for four levels), and for values
@@ -2357,6 +2359,44 @@ with one in a hundred wrong, the first comes after 99 right ones on the mean. So
 and what would give it need not be known for the rest to stand. Three members' reads were not worked, the streams were
 made for it and are no evidence about the world, and the rule for d · g(d) was not searched for
 (`runs/sharp-reads/check.py`; `plans/sharp-reads.md`).
+
+**A most to K** (R1862, R1810). Say K can grow no further than some most. This is what the write then loses.
+
+*A most to K is a narrowest place.* The places of a read are alike right round, so none of them is missing and the
+thing is never out of reach. All that a most does is stop the places from narrowing, at w = π/K for the most K. But
+the clause is lost there. Home is an edge, so its step is half a place at the least. Once the places are at their
+narrowest, a step of w/2 asks for places no wider than w/2, and there are none.
+
+*A thing that holds still* is then never closed in on past half a place. Home goes to and fro across it by w/2 without
+end, and all the kept places together leave it a width of w/2 however many reads there are (exact). The loss stops at
+w²/12, which is π²/(12K²), the quantization loss of a fine read of the most K. With no most it goes to 0.
+
+*A thing that moves.* Let r be the root of its mean square move, and the places half as wide as the step. The width's
+root mean square is never over (r + 2√(r² + 3w²))/3, for moves of any size (exact), so the most adds a floor and takes
+no hold away. Where r is four of the narrowest places or more, the loss is what it was with no most, but for about a
+sixteenth more by a bell's moves and a sixth more by a thing that rests nine reads in ten. At two places it is half
+again as much, or three quarters. At one place and under it is mostly the floor (computed). So a most of about twice
+the K that the thing's moves usually ask for costs little, and one of half of it or less sets nearly all of the loss.
+
+*The floor is home's and not K's.* It comes of home going to the middle of a kept place. With the same most, a home
+that can step less than half a place goes under it. If it goes to the middle of what all the kept places leave
+together, a thing that holds still is told by a bit a read without end (exact; R1836). If its step is as large as the
+thing's own move, home stays off by 0.59 M by the mean of the squares after a read. If its step grows by a third on
+the same side and shrinks to 0.7 on a turn (R1852), it is 1.08 M. Both are the same for moves of a tenth of a place
+and of a thousandth, by a bell's moves. There K only tells the side, and what it did by growing the step does by
+shrinking. It is done less well, since with K free the like number is 0.022 M, and each way has its price: the whole
+record, or the size of the move, or two shares and the last side. The handover goes under the floor too, by a stretch
+and no move (R1831).
+
+*After a rest* the price of the most shows even so. Let the thing hold still for some reads and then go on evenly.
+With K free home is never more than about 0.3 of a move off after a read. With the most, and the step that grows, the
+worst is about 6 moves after 10 reads at rest, 13 after 40 and 63 after 160 (computed), and it goes on growing. That
+is what the passage on K free to grow says has to happen.
+
+*What is put in and what is not said.* The most is put in, and so is the half. Whether a thing has a most to its K,
+and which side of the floor its moves are, is the thing's. Nothing was found that keeps by the places while its moves
+are large and by the step when they are small. The streams were made for it and are no evidence about the world, and
+1/12 is the classical number for an even place (R1698; `runs/most-k/check.py`; `plans/most-k.md`).
 
 **A lean and the next places.** If an answer only leans, can home run away with its places taken from its own step? It
 hangs on whether the lean has a width of its own or goes with the places.

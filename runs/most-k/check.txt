@@ -1,0 +1,37 @@
+A thing at rest, places all w wide. All the kept places together tell it to, in w (exact):
+  home at the kept place's middle: 1/2
+  home at the middle of what all have left: each read leaves 1/2 of what was left
+
+The clause by the half, with places never under w. r is the root of the mean square move, in w.
+  loss: mean of place squared over 12.  floor: w squared over 12.  miss: mean square of thing from home
+                 bell moves                          rests nine in ten
+  r        loss/floor  loss/rr   miss/rr      loss/floor  loss/rr   miss/rr
+  0.01        1.000   833.3333   834.125       1.000   833.3333   835.860
+  0.1         1.000     8.3333     8.336       1.000     8.3333     8.333
+  0.25        1.000     1.3333     1.334       1.001     1.3347     1.333
+  0.5         1.000     0.3334     0.333       1.024     0.3415     0.346
+  1           1.037     0.0864     0.086       1.189     0.0991     0.115
+  2           1.544     0.0322     0.032       1.953     0.0407     0.065
+  4           4.427     0.0231     0.023       5.183     0.0270     0.057
+  8          16.793     0.0219     0.022      18.289     0.0238     0.056
+  16         66.856     0.0218     0.022      70.912     0.0231     0.057
+
+Width against its bound, any moves, the worst of 400 goes: 0.866 of (r + 2 sqrt(rr + 3ww))/3
+
+The same most, stepping less than half a place. miss/rr:
+            bell: clause   set step r   grows     rests: clause   set step r   grows
+  0.001      113579.508        0.589        1.077   113734.688        1.762        3.839
+  0.01          834.125        0.589        1.077      835.860        1.762        3.839
+  0.1             8.336        0.589        1.077        8.333        1.563        3.217
+  0.25            1.334        0.554        0.889        1.333        0.499        0.838
+  0.5             0.333        0.333        0.369        0.346        0.333        0.179
+  1               0.086        0.083        0.091        0.115        0.083        0.039
+
+Rest, then even going: the farthest off, in moves; sizes from w down to home's miss after the rest, or, for
+the clause with a most, down to w halved once for each read at rest
+  reads at rest      clause, no most   clause, most   step that grows, most
+  10                          0.29          407.2           5.65
+  20                          0.29      3.147e+05           7.88
+  40                          0.29      3.299e+11          13.17
+  80                          0.30      3.627e+23          29.02
+  160                         0.30      4.385e+47          63.31
