@@ -86,7 +86,8 @@ streams").* How many of a read's K slots a and b can land in when they come in n
 *`plans/two-atoms.md`, `runs/two-atoms/check.py` (25 Dec 2026, Tom: "yes, look up the two atoms"): whether two atoms on a
 crystal hop toward each other, for R1852's second way. By Knorr and others 2002, copper atoms on copper hop by whole
 spacings, so the step is alike; but the pull goes up and down with distance and is a push close in, so the hops lean
-toward a ring four or five hops off, and not toward the atom. A wording for two sentences of §5 offered, not yet ruled.*
+toward a ring four or five hops off, and not toward the atom. §5 and R1852 were put
+right by it the same day.*
 
 *`plans/fit-step.md`, `runs/fit-step/check.py` (25 Dec 2026, Tom: "yes, look into what could fit the step"): what could
 fit home's step to a moving thing's own move, with nobody saying how large that is. Three ways: the last side as well as

@@ -14859,6 +14859,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1852 recorded** (25 Dec 2026; Tom: "yes"): *Reads and Writes* §5 "What could fit the step", new, two paragraphs after
   "One rule for the step"; the first page's step, the end of "A layer that breaks" and the Closing's line on the next read
   follow; C5.41 new; the state page; both rules files.
+- **R1852 put right** (25 Dec 2026; Tom, to the two atoms in §5 and in R1852: "yes, correct both"): its last clause,
+  that two atoms on a crystal are the nearest and their answer comes by shares, is now that *two atoms on a crystal
+  have the same step, and lean toward a distance and not toward each other*. The step is measured (Knorr and others
+  2002, copper on copper); the pull goes up and down with distance and is a push close in, so the hops lean toward a
+  ring round the other atom (`plans/two-atoms.md`, `runs/two-atoms/check.py`). The rest of R1852 stands.
 - **R1853 recorded, and R1845, R1846 and R1848 put right** (25 Dec 2026; Tom: "yes, record the halvings ruling and
   correct those three"): *Reads and Writes* the first page, §4's pointer, §5 "The loss is the steps still to come",
   new, and the conditions in "How much of the record is enough", "A grain of dust" and "An answer that leans";
