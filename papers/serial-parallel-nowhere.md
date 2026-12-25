@@ -13970,6 +13970,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The chain brought up to date a sixteenth time** (25 Dec 2026; Tom: "Update the chain"; `plans/written-levels.md`):
+  after BYT run 8; step 6 moved (at Fredericksburg the field steps with the rate as a walk of its own steps does, 0.90
+  a tenth, though its time in a slot is not a walk's; the median time in a slot does not give the steps); a sentence
+  offered for *Reads and Writes* §4 in place of its open walk sentence, and a clause for CLAUDE.md's R1810 line; held,
+  not ruled; no paper text changed.
 - **BYT run 8: does the field step with the rate as a walk would?** (25 Dec 2026; Tom: "Plan the walk test";
   predictions 6676ece; `plans/byt-plan.md`): Y1 and Y4 held, Y2 and Y3 killed. Read at one act in 1 to 30 seconds, a
   walk made of the field's own shuffled steps steps by its law (0.81 and 0.90 a tenth of the rate); the field at
