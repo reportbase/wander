@@ -1377,3 +1377,7 @@ of a half; home can be off by more than the loss; and the stretch leaves the sam
 K held at 2. §5 "Half the last step" has two new paragraphs, "How large a move" and "Home can be farther off than the
 loss", and "The loss is the steps still to come" a sentence. C5.42, C5.46 and two rows of the state page follow. No
 premise moved; no new number (R1698).*
+
+*25 December 2026: the bound on the first page (Tom: "Add the bound"; R1857). A paragraph, "Nor can it run away",
+after the loss of a thing that moves; the clause on what is put in says that a ratio under 1 is enough for that and
+nothing picks the half; one table row. The proof was in §5 already, C5.46. No premise moved; no new number (R1698).*

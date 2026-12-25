@@ -15042,6 +15042,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   nearest whole number; the loss's halvings are not home's own steps; the stretch and the steps leave one record only
   with K held at 2; and home can be off by more than the loss, by M/15 where a thing mostly rests. *Reads and Writes*
   the first page and §5, C5.42, C5.46, the state page, `docs/rules.md`. `plans/write-cold.md`.
+- **R1857's bound on the first page** (25 Dec 2026; Tom, asked whether to add that any ratio under 1 can't run away:
+  "Add the bound"). *Reads and Writes*, the first page, "Put in for the write", its table, the state page and both
+  rules files. The proof is §5's, "Half the last step"; no new ruling.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
