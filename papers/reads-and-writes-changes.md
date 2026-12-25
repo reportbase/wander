@@ -1305,3 +1305,11 @@ thing's is put in. By the second clause home goes to the middle of the place kep
 one, for where K stays as it is. Two rows join the table, for K not free to change and for places not as wide as the
 step. §5 "K from home's last step" is new, before "A turn gone through again". C5.43 is new. A swap, not a saving; no
 new number (R1698).*
+
+*25 December 2026 (Tom, to §5's passages on the write read cold, `plans/section-5-cold.md`: "yes, fix them all"). m
+was two sizes: it is now the most a thing can move, and σ the spread of its moves, and "as the whole record does" is
+said of the widest the thing can be out. "No one step is best both ways" is new. The grain of dust is in a plasma and
+out of strong light, and a long layer's breaks are chosen by flaws. A like thing's hop is best only if home alone
+leans. The four passages that find the keeping done once are named, the table's row for a next read not taken from
+what is kept points to the grain and the layer, and numbers are marked before or after a read. C5.35, C5.37 to C5.41
+follow. No ruling's main claim changed; no new number (R1698).*

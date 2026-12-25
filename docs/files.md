@@ -89,10 +89,10 @@ tries it on cases. Build: `pdflatex` twice, in `papers/`; change the two togethe
 streams").* How many of a read's K slots a and b can land in when they come in n whole parts between them: 4 of 8 for
 3 parts, all 8 from 11. For §3 "Where a stream comes in parts" (R1843).
 
-*`plans/section-5-cold.md`, `runs/section-5-cold/check.py` (25 Dec 2026, Tom: "yes, read section 5 cold"): §5's passages
-on the write read by a Claude new to them. The algebra holds; m is used for the most a thing can move and for the spread
-of its moves, and thirteen smaller points, two of them about the world (the grain, the layer), with a repair for each
-(not yet acted on).*
+*`plans/section-5-cold.md`, `runs/section-5-cold/check.py` (25 Dec 2026, Tom: "yes, read section 5 cold"): §5's
+passages on the write read by a Claude new to them. The algebra holds; m is used for the most a thing can move and for
+the spread of its moves, and thirteen smaller points, two of them about the world (the grain, the layer), with a
+repair for each (all made the same day; Tom: "yes, fix them all").*
 
 *`plans/two-atoms.md`, `runs/two-atoms/check.py` (25 Dec 2026, Tom: "yes, look up the two atoms"): whether two atoms on a
 crystal hop toward each other, for R1852's second way. By Knorr and others 2002, copper atoms on copper hop by whole

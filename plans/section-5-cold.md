@@ -1,8 +1,9 @@
 # Section 5's passages on the write, read cold
 
-25 December 2026 (Tom: "yes, read section 5 cold"). A Claude that had not seen the work read the first page and §5 from
-its start through "The handover" of *Reads and Writes*, and worked the numbers again. The points below were then
-checked in the paper, by `runs/section-5-cold/check.py`, or by a search. Nothing is changed in the paper yet.
+25 December 2026 (Tom: "yes, read section 5 cold"). A Claude that had not seen the work read the first page and §5
+from its start through "The handover" of *Reads and Writes*, and worked the numbers again. The points below were then
+checked in the paper, by `runs/section-5-cold/check.py`, or by a search. All the repairs below were made the same day
+(Tom: "yes, fix them all"), and where a row speaks of the first page it is of the page before R1854.
 
 **What holds.** The algebra: every figure in "What the next read is", "The loss is the steps still to come", "A turn gone
 through again", "A home that is drawn", "A ridge", "What no range costs" and "The handover" came out again. So did the width
