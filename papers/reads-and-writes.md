@@ -823,16 +823,17 @@ It leans on the list, which is long work by others and was read only as two late
 do not use the list, but they need the carrying. Argued; a few web searches did not find it stated
 (`papers/k-note.pdf`, two pages in standard terms for a specialist; `plans/odd-count.md`).
 
-*Two clauses for the weight* (R1850). It rests on one thing more. A read's K places are had with no weight, by the
-steps alone. That a read's places weigh something, and that places a step takes to one another weigh the same, is put
-in. The two clauses do different work. Go twice through the K steps of a read, and that is a reflection, which on any
-read through its centre keeps two places, the centre and what lies across from it. Take two such on one read. If what
-lies across was taken along, the two pairs always part each other, and together the reflections make a turn (exact,
-3,862 tried). If it was chosen read by read, they need not, and together they can make a stretch, 2,541 times in
-3,870. A stretch draws all the places but one toward another, so no weight spread over the read is kept by it. So
-without the first clause there is no weight to have. With it the steps make all the turns, and a weight that every
-turn keeps is the even one, 1/(1 + s²), alone (classical). One K is enough for that, where a third is possible; a pair
-alone, with one K and no cycle, has more (the first page's table) (`runs/carrying/check.py`).
+*Two clauses for the weight* (R1850). The Cauchy rests on one thing more than the carrying. A read's K places are had
+with no weight, by the steps alone. That a read's places weigh something, and that places a step takes to one another
+weigh the same, is put in. The two clauses do different work. Go twice through the K steps of a read, and that is a
+reflection, which on any read through its centre keeps two places, the centre and what lies across from it. Take two
+such on one read. If what lies across was taken along, the two pairs always part each other, and together the
+reflections make a turn (exact, 3,862 tried). If it was chosen read by read, they need not, and together they can make
+a stretch, 2,541 times in 3,870. A stretch draws all the places but one toward another, so no weight spread over the
+read is kept by it. So without the first clause there need be no weight to have. With it the steps make all the turns,
+and a weight that every turn keeps is the even one, 1/(1 + s²), alone (classical). One K is enough for that, where a
+third is possible; a pair alone, with one K and no cycle, has more (the first page's table)
+(`runs/carrying/check.py`).
 
 *If some place were preferred* (R1824). That no place is preferred is a result, and it takes K places on the reads
 between members only. Where crossing names the ratios, let a, b and c each lie across from the others with none
