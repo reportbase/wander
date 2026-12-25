@@ -1,0 +1,22 @@
+NTS run 6: the drift test; the humidity rebuilt from its own 10-minute steps
+recorded steps' correlation at lags 1 to 6: +0.471 +0.208 +0.170 +0.163 +0.155 +0.145; sum +1.313
+
+signs drawn afresh: miss rate over the law's from the mean T, mean (range); depth found less n_m, mean (range)
+  cadence 1: 1.11 (1.09 to 1.15); -0.038 (-0.052 to -0.028)
+  cadence 2: 1.05 (1.00 to 1.10); -0.011 (-0.031 to +0.008)
+  cadence 4: 1.03 (1.01 to 1.06); +0.003 (-0.011 to +0.010)
+  cadence 8: 1.01 (0.97 to 1.03); +0.012 (+0.004 to +0.027)
+
+day blocks: miss rate over the law's from the mean T, mean (range); depth found less n_m, mean (range)
+  cadence 1: 0.98 (0.97 to 0.99); +0.022 (+0.016 to +0.026)
+  cadence 2: 0.99 (0.98 to 1.00); +0.021 (+0.016 to +0.028)
+  cadence 4: 0.91 (0.88 to 0.93); +0.062 (+0.051 to +0.074)
+  cadence 8: 0.97 (0.96 to 0.97); +0.046 (+0.044 to +0.048)
+
+hour blocks: miss rate over the law's from the mean T, mean (range); depth found less n_m, mean (range)
+  cadence 1: 0.93 (0.93 to 0.94); +0.045 (+0.042 to +0.047)
+  cadence 2: 0.91 (0.91 to 0.92); +0.052 (+0.047 to +0.056)
+  cadence 4: 0.93 (0.93 to 0.93); +0.046 (+0.045 to +0.047)
+  cadence 8: 0.95 (0.92 to 0.97); +0.048 (+0.039 to +0.059)
+
+verdict: D1 held, D2 held, D3 killed, D4 held
