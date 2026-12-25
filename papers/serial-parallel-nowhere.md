@@ -15179,6 +15179,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   below 8 degrees, where a crossing is uneven by 1.1 ms. The sizing leaned on that recording, so it is a match and no test
   yet. Nothing goes in the paper from it. R1864: the rule in both rules files, a sentence in *Reads and Writes* §16 and
   one in the physics paper §13.5, and the stock-take.
+- **SWB run 2** (25 Dec 2026; Tom: "yes, find another swing"; `plans/swb-plan.md`, `runs/swb/run2.txt`). Thirty measured swings
+  nobody here had opened (Xu and others, five lengths, three rates of dying down), the predictions pushed first. Killed: that
+  the dying down is what costs (Q2), that keeping always pays (Q3), home going on in still air (Q5), and four of six bands (Q1).
+  Stand: two bands, and Q4. After the fact: the middle taken half way between the tops was off the one the crossings go by, by
+  0.18 degrees in still air and 0.40 at most, so crossings go long and short by turns, and a pace from the last one spoils
+  every wait after. A there-and-back cancels it: 0.9 to 5.2 of 512, against 3.6 to 7.1 as planned. An account of the failure
+  and no prediction met. No ruling, nothing in the paper, no new number.
 - **R1865 recorded** (25 Dec 2026; Tom: "yes"): *Reads and Writes* §5 "A fall toward a sheet" new, after "Home as a
   wall"; the opening of §5, "A step that grows" (the third root) and "Home as a wall" follow it, and so does the open
   question on what starts the next read; C5.54 new, C5.48 and C5.51 put right; the state page; both rules files.

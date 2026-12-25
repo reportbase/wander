@@ -1,0 +1,48 @@
+thirty swings, the second and third trials; widest and crossings: 112:55/115 113:56/114 122:45/117 123:35/118 132:42/118 133:43/118 212:21/100 213:24/101 222:39/100 223:35/100 232:25/100 233:39/101 312:35/87 313:38/88 322:39/89 323:38/89 332:41/89 333:30/89 412:43/79 413:42/79 422:31/81 423:35/81 432:30/80 433:30/81 512:31/74 513:53/72 522:31/74 523:36/75 532:34/74 533:28/75
+20-45 deg, still air
+   kept                           miss  7.20  bits held 4   first b right: 1.00 0.99 0.93 0.78 0.43 0.18 0.08 0.03
+   beforehand                     miss  6.03  bits held 4   first b right: 1.00 0.95 0.83 0.64 0.32 0.17 0.08 0.04
+   kept, put right for the width  miss  7.22  bits held 4   first b right: 1.00 0.99 0.93 0.78 0.43 0.18 0.07 0.03
+   home goes on                   a byte or more at 0.32 of reads, off before a read by 2.98
+20-45 deg, small baffle
+   kept                           miss  4.15  bits held 5   first b right: 1.00 0.99 0.96 0.88 0.66 0.34 0.16 0.07
+   beforehand                     miss  4.82  bits held 4   first b right: 1.00 0.97 0.90 0.78 0.34 0.19 0.10 0.05
+   kept, put right for the width  miss  3.80  bits held 5   first b right: 1.00 0.99 0.96 0.88 0.67 0.35 0.15 0.07
+   home goes on                   a byte or more at 0.56 of reads, off before a read by 1.61
+20-45 deg, large baffle
+   kept                           miss  5.64  bits held 5   first b right: 1.00 0.99 0.95 0.83 0.54 0.25 0.12 0.06
+   beforehand                     miss  5.48  bits held 4   first b right: 1.00 0.95 0.85 0.68 0.29 0.18 0.09 0.05
+   kept, put right for the width  miss  4.78  bits held 5   first b right: 1.00 0.99 0.96 0.86 0.61 0.29 0.12 0.06
+   home goes on                   a byte or more at 0.40 of reads, off before a read by 2.25
+8-20 deg, still air
+   kept                           miss  5.65  bits held 5   first b right: 1.00 0.99 0.95 0.84 0.51 0.17 0.06 0.03
+   beforehand                     miss  5.12  bits held 4   first b right: 1.00 0.95 0.88 0.72 0.35 0.20 0.10 0.06
+   kept, put right for the width  miss  5.78  bits held 5   first b right: 1.00 0.99 0.95 0.84 0.50 0.16 0.06 0.03
+   home goes on                   a byte or more at 0.23 of reads, off before a read by 2.91
+8-20 deg, small baffle
+   kept                           miss  3.55  bits held 5   first b right: 1.00 0.99 0.96 0.89 0.70 0.38 0.17 0.08
+   beforehand                     miss  4.44  bits held 4   first b right: 1.00 0.97 0.92 0.82 0.39 0.22 0.12 0.06
+   kept, put right for the width  miss  3.51  bits held 5   first b right: 1.00 0.99 0.96 0.89 0.71 0.38 0.17 0.08
+   home goes on                   a byte or more at 0.61 of reads, off before a read by 1.62
+8-20 deg, large baffle
+   kept                           miss  4.69  bits held 5   first b right: 1.00 0.99 0.95 0.83 0.57 0.29 0.13 0.05
+   beforehand                     miss  5.02  bits held 4   first b right: 1.00 0.96 0.88 0.74 0.36 0.19 0.10 0.05
+   kept, put right for the width  miss  4.70  bits held 5   first b right: 1.00 0.99 0.95 0.83 0.58 0.29 0.13 0.06
+   home goes on                   a byte or more at 0.47 of reads, off before a read by 2.12
+lost, of thirty: 0
+large baffle over still air, 20-45: 0.78
+small baffle over still air, 20-45: 0.58
+put right over not, large baffle, 20-45: 0.85
+put right over not, still air, 8-20: 1.02
+large baffle, 20-45 over 8-20: 1.20
+bits kept less beforehand, least of six: 0.00
+Q1 20-45 deg, still air: KILLED
+Q1 20-45 deg, small baffle: stands
+Q1 20-45 deg, large baffle: stands
+Q1 8-20 deg, still air: KILLED
+Q1 8-20 deg, small baffle: KILLED
+Q1 8-20 deg, large baffle: KILLED
+Q2 KILLED
+Q3 KILLED
+Q4 stands
+Q5 KILLED
