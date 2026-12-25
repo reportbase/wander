@@ -218,7 +218,7 @@ C16 by section, then CL for the Closing.
 | --- | --- | --- | --- | --- | --- | --- |
 | C5.1 | A bit's two values, named, are two ends, and every way they relate is a relation space; a read leaves which place was kept, a bit at K = 2, and the next read is taken from it. | reading | | | R1645, R1831 | §5 "A bit and its relation space imply each other" |
 | C5.2 | The handover lays a kept half over the whole by a rational map, s ↦ 2s/(1 − s²) or ½(s − 1/s), the kept half's middle the new nexus. | classical | tangent doubling | | R1653 | §5 "The handover" |
-| C5.3 | Only the Cauchy is left unchanged by the handover, cycle after cycle. | classical | Chin, Jung and Markowsky 2019; CBU | | R1646, R1649 | §5 "Only the Cauchy" |
+| C5.3 | Among laws with a density, only the Cauchy is left unchanged by the handover, cycle after cycle. | classical | Chin, Jung and Markowsky 2019; CBU | | R1646, R1649 | §5 "Only the Cauchy" |
 | C5.4 | Read as a number system, eight cycles read a byte and tangent addition adds mod 1 with carries, exactly under every law; the Cauchy is the one law the arithmetic leaves unchanged. | exact | CBU runs 5 to 7 | | R1649 | §5 "The Cauchy as a number system" |
 | C5.5 | A finite capacity with no last place must close into a ring, before number. | classical | Dedekind 1888 | | R1704 | §5 "The join" |
 | C5.6 | The ring is the circle folded by the quarter turn; the eighth turn s ↦ (s + 1)/(1 − s), half way round the ring, swaps the nexus and the join, so the stage cannot tell them apart at even K. | exact | in fractions (R1735) | | R1735 | §5 "Ring and circle" |
@@ -240,6 +240,7 @@ C16 by section, then CL for the Closing.
 | C5.28 | A record can be a row in the world where it keeps what all its kept places leave together, and not where it keeps only which of the K was last. That only a record can is not shown. | exact | `runs/row-and-mark/check.py` | none | R1704, R1834 | §5 "What a row takes" |
 | C5.29 | Set just on top of a hill with hollows evenly about it and pushed toward the thing, with no knocks, a ball ends in the hollow of the thing's own slot. Set off by as much as the push would move it, it goes right 70 times in 100 with two hollows, 24 with eight (by simulation). | exact | `runs/ridge/check.py` | none | R1835, R1713, R1748 | §5 "A ridge" |
 | C5.30 | In an ideal stream that forks evenly a floating thing's share of the flow is doubled at each fork, less one past the tip: the handover's doubling on another law, and not a read. | exact | `runs/ridge/check.py` | none | R1835, R1688, R1831 | §5 "A ridge" |
+| C5.31 | A law left unchanged by both the handover and the change of names, s ↦ −1/s, is the Cauchy, with no density asked; the handover alone also keeps all the weight at the horizon, or half at each of 1/√3 and −1/√3. Proved in the note, tried on cases by the script. | exact | `papers/cauchy-note.pdf`, `runs/cauchy-note/check.py` | thin | R1646, R1649 | §5 "Only the Cauchy" |
 
 ### §5a. A mechanism
 
