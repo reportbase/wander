@@ -555,7 +555,9 @@ run; checksums `obs9.sha256`. Run 10 (Tom: "Check the 2024 jumps"; predictions 2
 a rule; C1 held, C2 to C5 killed: cleaned, Fredericksburg settles at 10.28 at one act a second and steps 1.22 a tenth of
 the rate, not 0.90; walks read so step 0.63 to 1.00. Script `byt10.py`, output `run10.txt`, reproduced by diff. `bursts.py` (Tom: "Check run 4's data"): runs 2 to 4's data checked by run 10's line;
 none in runs 2 and 4, one burst at Honolulu in run 3 that leaves its day measure at 10; output `bursts.txt`, reproduced
-by diff.
+by diff. Run 5c (Tom: "Rerun run 5b"; predictions 46ad20e): run 5b with run 10's rule;
+U1 to U4 held: Boulder as run 5b; Fredericksburg's mean from 60 days in 10.051, not 9.689, still near the account's 10.
+Script `byt5c.py`, output `run5c.txt`, reproduced by diff.
 
 *`docs/keep-the-case.md` (24 Dec 2026, Tom: "yes, shorten the keep the case section").* The October text of `CLAUDE.md`'s
 "keep the case" section, moved word for word, with a list of what later rulings changed in it. `CLAUDE.md` keeps the

@@ -1,0 +1,24 @@
+holds to win a unit at depth 9, 10, 11: 318728 1274915 5099662
+BOU: unflagged values more than 1,000 nT from the median, treated as flagged: 7871
+BOU: run 10's rule: 3 clusters, 1512 values filled
+BOU: stretch day 0.00 to 189.76, 16395568 values, flagged 58926 (longest run 20212), median 51318.31 nT, daily range nT median 41.3 max 993.3
+   depth  8: +- 314.9 nT  median leave (h)  1563.69  not within a day 0.991  not within W(7) =     5.5 h 0.996
+   depth  9: +- 157.4 nT  median leave (h)   815.42  not within a day 0.985  not within W(8) =    22.1 h 0.986
+   depth 10: +-  78.7 nT  median leave (h)   702.01  not within a day 0.972  not within W(9) =    88.5 h 0.929
+   depth 11: +-  39.4 nT  median leave (h)    79.14  not within a day 0.704  not within W(10) =   354.1 h 0.147
+   depth 12: +-  19.7 nT  median leave (h)     7.97  not within a day 0.075  not within W(11) =  1416.6 h 0.000
+   depth 13: +-   9.8 nT  median leave (h)     4.00  not within a day 0.000  not within W(12) =  5666.3 h 0.000
+   d_day 11; d_c 10; cycle first at 9, 10, 11, 12: 106218, 424947, 2460853, -1; max 11; end 10
+   from 60 days in: mean 9.923; at 11 or more 0.0646; at 10 0.8191; at 9 or less 0.1164
+FRD: unflagged values more than 1,000 nT from the median, treated as flagged: 3
+FRD: run 10's rule: 23 clusters, 16349 values filled
+FRD: stretch day 107.62 to 366.00, 22323600 values, flagged 175887 (longest run 62680), median 50287.70 nT, daily range nT median 48.9 max 1073.3
+   depth  8: +- 308.6 nT  median leave (h)   275.66  not within a day 0.995  not within W(7) =     5.5 h 0.998
+   depth  9: +- 154.3 nT  median leave (h)   908.08  not within a day 0.989  not within W(8) =    22.1 h 0.989
+   depth 10: +-  77.1 nT  median leave (h)   397.64  not within a day 0.962  not within W(9) =    88.5 h 0.897
+   depth 11: +-  38.6 nT  median leave (h)    31.24  not within a day 0.567  not within W(10) =   354.1 h 0.048
+   depth 12: +-  19.3 nT  median leave (h)     6.73  not within a day 0.045  not within W(11) =  1416.6 h 0.000
+   depth 13: +-   9.6 nT  median leave (h)     3.35  not within a day 0.000  not within W(12) =  5666.3 h 0.000
+   d_day 11; d_c 10; cycle first at 9, 10, 11, 12: 106218, 552364, 4177639, -1; max 11; end 10
+   from 60 days in: mean 10.051; at 11 or more 0.2100; at 10 0.6378; at 9 or less 0.1522
+U1 held U2 held U3 held U4 held
