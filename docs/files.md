@@ -1,3 +1,18 @@
+*`swing.html` (25 Dec 2026, Tom: "No toolbar this time.    Let's say we have a swing.    Let's draw the k slots that
+correspond to the swing.").* The paper's opening example drawn (*Reads and Writes*, Opening, and §2, "Which pairs a
+third could join"). a is the swing's height, blue, and b its rate, red. On the left the swing hangs over its path, and
+the path is cut into its slots: K from a top, home, to the middle, what lies across, and K more on to the other top,
+home again. On the right are the same slots as the read has them, all alike, round a ring. The slot the swing is in is
+marked on both, and the nexus in gold. "Height" is the paper's word for how far out the swing is along its path, not how
+far it is off the ground. Where the pull grows in proportion to that, slot j ends at cos(jπ/2K) of the way out, so the
+slots are narrow at a top and wide in the middle (at K = 8 from 0.019 to 0.195 of the way, ten times), and the swing is
+as long in each as in any other (1.000 of an even share in all 16, sampled from the page's own layout). Pulling the seat
+out and letting it go sets how wide it swings: the slots on the path go with it and the ring stays as it was. The ring is
+gone round once a crossing, so twice there and back, the relation's sign being in no read (R1798). It is drawn swinging
+wide but moves as a small swing does; a real one keeps the slots' times even only as it gets small
+(`plans/swing-third.md`). Params `K`, `u` (where it starts, 1 a crossing), `go=0` (still). Hook `window.__swing`. No text
+on it. Known mechanics, no new number (R1698); the paper was not changed.
+
 *J is the quantization loss (25 Dec 2026, Tom: "if there is a be standard term for j use that instead of j"; R1851).*
 The paper, its state page and claims and `CLAUDE.md` say it so; older plans, runs, the full rules and SPN keep J for
 the same thing.
