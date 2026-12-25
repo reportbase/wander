@@ -1,3 +1,12 @@
+*Essay 67, Always one move behind (25 Dec 2026, Tom: "write an essay about what learned and what this demo demonstrates").*
+`papers/essays/67-always-one-move-behind.md`, on `essays.html` and in the essays' README. What `swing.html` taught: the
+two uneven drawings are uneven by different things, the swing's pace and the straight line; a button for the least fisheye
+has the screen's pixels in it; how much the view swells is how far home has just gone; home is one move behind a steady swing
+because it waits between reads (R1863). New in the writing, by the page's own rule: read exactly once a crossing a going swing
+is told as a held one, K without end; 1% off that K is about 103, and read twice a crossing home is off by 0.44 of one, the
+worst there is. So what holds still is a thing and a way of reading it. It says what the page demonstrates and what it does
+not, SWB's mixed answer among it. Nothing in the paper was changed.
+
 *`plans/swb-plan.md` and `runs/swb/`* — SWB, a byte from a measured swing (25 Dec 2026; Tom: "Plan the pendulum run").
 The eight reads of `swing-byte.html` on a real pendulum's arm, whose pace drifts as it dies down: how many of the eight
 bits outlast that. Run 1 (the same day; Tom: "stop the no run rule.  proceed."; `run1.txt`): the recording kept for the
