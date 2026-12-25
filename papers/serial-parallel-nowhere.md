@@ -14883,6 +14883,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   the first page, the write's second and third clauses and what follows from them, and two rows of the table; §5 "K
   from home's last step", new; a line in §4 "Which K a read uses" and in the open questions; C5.43; the state page;
   both rules files; Jayant 1973 in the references.
+- **R1845, R1846, R1847, R1849 and R1852 put right** (25 Dec 2026; Tom, to §5 read cold: "yes, fix them all"): the
+  most a thing can move and the spread of its moves told apart, m and σ; the grain one in a plasma, out of strong
+  light; a long layer's breaks chosen by flaws; a like thing's hop best only if home alone leans. *Reads and Writes*
+  §5 and the first page, C5.35 and C5.37 to C5.41, the rules files. `plans/section-5-cold.md`.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
