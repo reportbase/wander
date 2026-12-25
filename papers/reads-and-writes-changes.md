@@ -1230,3 +1230,9 @@ write" is one statement in three clauses, in place of two cases: a thing stands 
 toward the place kept, and each step is half way between the last and the most the thing can move. It is said to stand
 beside the read. §5 "One rule for the step", new; "What each needs", the table's row on the last place alone and the
 open question follow. C5.38 added. What was put in unsaid is now said; no new number (R1698).*
+
+*25 December 2026: R1810 extended (Tom, of the sentence offered in the chain's eleventh update, "Add and record"). §4
+"Whether K is too small is physics' to say" adds, after the byte, that how deep the Earth's field itself goes is set by
+its daily swing, 11 bits at two middle-latitude stations and 10 at a low-latitude one, and that the cycle reaches that
+depth in about 25 days and is pushed back within hours (BYT run 3). C4.30 added. The state page is unchanged: no
+premise, limit or item for Tom moved. No new number (R1698).*

@@ -11073,6 +11073,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   written, 9 at the week's end; near the auroral zone, at Sitka and College, the field moves more than a byte's slot
   within an hour and the cycle loses the byte for 32 to 34 hours (BYT run 2, `plans/byt-plan.md`). §4, C4.29;
   CLAUDE.md's R1810 line and the full rule extended. No new number (R1698).
+  Extended 25 Dec 2026 (Tom, of the sentence offered in the chain's eleventh update, "Add and record"): how deep the
+  Earth's field itself goes is set by its daily swing, the deepest slot that holds half the day's range, 11 bits at
+  Boulder and Fredericksburg and 10 at Honolulu; below it the field leaves a slot in hours, the time about halving with
+  each level as a swing's does; the cycle, writing once a second, reaches 11 at the two in about 25 days and is pushed
+  back within hours, never holding deeper (BYT run 3, `plans/byt-plan.md`). §4, C4.30; CLAUDE.md's R1810 line and the
+  full rule extended. No new number (R1698).
 - **R1809** (24 Dec 2026; Tom: "what if every relation space needs a reader that writes it.  every read is throttled to
   a k so that j is not distorted more than allowed by the aggregation.", offered 23 Dec and held; of the split offered
   after the chain was brought up to date, "split it"; of the wording offered, "Add and record"). Ruled as a conditional.
@@ -13823,6 +13829,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **R1810 extended: how deep the field itself goes** (25 Dec 2026; Tom, of the sentence offered in the chain's eleventh
+  update, "Add and record"): §4 "Whether K is too small is physics' to say" adds that the field's own depth is set by
+  its daily swing, 11 and 10 bits, and that the cycle reaches it in about 25 days and holds no deeper; C4.30; recorded
+  under R1810, no new number.
 - **The chain brought up to date an eleventh time** (25 Dec 2026; Tom: "yes", to updating the chain;
   `plans/written-levels.md`): after BYT run 3; step 6 moved (both limits found on one stream: the field's own depth set
   by its daily swing, 11 and 10 bits, and the cycle reaching 11 in about 25 days and held no deeper); a swing's limit is
