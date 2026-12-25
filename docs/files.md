@@ -1,3 +1,18 @@
+*`swing-byte.html`, a number put in (25 Dec 2026, Tom: "it would be interesting to enter a number or byte and the animation
+shows how to sweep that number").* A box for a number, its bits beside it to press, and a drawing of the eight sweeps. A row is
+one crossing laid straight with home in its middle. The thin line is how far the swing goes on before that read, out at the
+right end and in at the left; the dark bar is what the read keeps, and the square at the end is the bit. The first sweep is the
+byte itself, c/256 of the way from home to what lies across. The second is ⅞ or ⅝ of a crossing, by the first bit. From then
+on a sweep is a crossing less 1/16, 1/32, … after a 1, and a crossing and as much more after a 0. With a number put in all
+eight are there beforehand, pale, worked out by the lines that take the reads, and the swing goes along them; with none they
+come as they are made. A number over 255 is swept a byte at a time, the largest first, up to four bytes, and then again. It
+is put in by when the first read is taken: the swing makes no number, and the reads find the one put in. With the wait always
+the same the drawing shows why sixteen are left. The lower rows are at true scale, so past the sixth the squares have to say
+which side of home it is. Picking a place of the 256 puts its number in the box, and "Any" goes back to bytes by chance.
+Checked in the page: 256 of 256 right and swept as drawn, five larger numbers up to 4,294,967,295 read back, sixteen left by
+even waits every time, and typing, pressing and picking. Param `number` (`byte` still works); hook adds `number`. No text on
+it, and nothing in the paper was changed.
+
 *Essay 67, Always one move behind (25 Dec 2026, Tom: "write an essay about what learned and what this demo demonstrates").*
 `papers/essays/67-always-one-move-behind.md`, on `essays.html` and in the essays' README. What `swing.html` taught: the
 two uneven drawings are uneven by different things, the swing's pace and the straight line; a button for the least fisheye
