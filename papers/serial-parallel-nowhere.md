@@ -10643,6 +10643,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1860** (25 Dec 2026; Tom, asked whether to reword the first page's third clause to "a fixed part of the step,
+  half say": "Reword the clause"). **The next read's places are a fixed part of the step home has just taken, half
+  of it say.** That there is such a part is put in, and which is not: any under 2 keeps home from running away
+  (`runs/one-rule/bound.py`), and nothing picks one. So the half is an example and no premise. The first page's
+  numbers are by the half and say so. Refines R1857, whose rule and figures stand.
 - **R1859** (25 Dec 2026; Tom, of the wording offered: "Record the growing step"). **A step that grows when home goes
   the same way twice is met in the world. A thing held by many contacts of all strengths, under a push that adds up,
   goes by 1, 3, 5, 7 the same way and starts small again on a turn. That is Rayleigh's law, found in some of the iron
@@ -15063,6 +15068,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   "Add the bound"). *Reads and Writes*, the first page, "Put in for the write", its table, the state page and both
   rules files. The proof is §5's, "Half the last step"; no new ruling. *Put right right after:* the bound holds for
   any ratio under 2 and not only under 1, so it is no reason for a ratio under 1 (`runs/one-rule/bound.py`).
+- **R1860 recorded** (25 Dec 2026): *Reads and Writes*, the first page's third clause for the write, the paragraphs
+  under it and its table; §5, "K from home's last step" and "Half the last step"; the state page; both rules files;
+  `plans/one-rule.md`.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

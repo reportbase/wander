@@ -1393,3 +1393,8 @@ takes it down several levels at once and it climbs back at its own pace (BYT run
 walk's would is not settled. Withdrawn: the field's own depth, "the cycle settles there", and the comparison with a walk
 that put the cycle short of it. C4.30 to C4.33 reworded, C4.34 added. The state page is unchanged: no premise, limit or
 item for Tom moved. No new number (R1698).*
+
+*25 December 2026: the third clause for the write reworded (Tom: "Reword the clause"; R1860). The next read's places
+are "a fixed part of the step home has just taken, half of it say", where they were half as wide. The half is an
+example, and the numbers under it are by the half. §5, the table and the state page follow. One chosen number fewer
+among the premises; that there is a fixed part is still put in. No new number (R1698).*
