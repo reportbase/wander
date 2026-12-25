@@ -1177,3 +1177,7 @@ page"). It stands with what follows and not with what is put in, since it comes 
 reads cross; the first of the four things now says what crossing without a jump is, that any two reads near two that
 cross do so near by. The table gains a row for that part dropped, a fourth member. The argument is in §2 "One number"
 and `plans/clauses.md` "The surface". C2.32 added. No ruling and no new number (R1698).*
+
+*25 December 2026: R1844 (Tom, of the wording offered: "yes, record the ruling"). That the places of three members are a
+surface is a result and is not put in. The passages were already in; the first page, its table's row and §2 "One number"
+now carry the tag, and C2.32 with them. No premise and no number changed (R1698).*
