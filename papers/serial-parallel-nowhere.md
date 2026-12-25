@@ -14019,6 +14019,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **BYT run 10: runs 6 to 8 on the field cleaned of local bursts** (25 Dec 2026; Tom: "Check the 2024 jumps";
+  predictions 2bbc7f4; `plans/byt-plan.md`): Fredericksburg's 2024 one-second changes over 20 nT fall in 21 clusters,
+  each set against Tucson, Newport and Bay St. Louis at the same minutes: all local, none the field's; they made most
+  of its leaves at 9 and 10. Taken out by a rule set before the rerun: C1 held (Boulder as before), C2 to C5 killed.
+  Cleaned, Fredericksburg settles at 10.28 at one act a second and steps 1.22 a tenth of the rate over one to thirty
+  seconds, not run 8's 0.90; walks read by the cycle step 0.63 to 1.00 from one step set to the next, so run 8's "as
+  its own walk does" does not stand. §4's last field sentence, C4.32 to C4.35 and CLAUDE.md's R1810 walk clause rest on
+  the uncleaned data; put to Tom, not changed.
 - **BYT run 9, the field alone: why the field's step is a walk's** (25 Dec 2026; Tom: "Plan that test"; predictions
   fdac427; `plans/byt-plan.md`): the candidate, found on run 8's data, is the mean time between the field's leaves of a
   slot, shrinking about as a walk's does. On 2023, before any cycle ran, Z1 and Z2 were killed as planned; then
