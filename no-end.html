@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A slider with no end</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages; gold marks the nexus alone. The page carries no text: the account is the
+   paper's, section 5, "What the next read is" (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: flex-end; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl > span { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; } .duo.one { grid-template-columns: minmax(0, 420px); }
+@media (max-width: 640px) { .duo { grid-template-columns: 1fr; } h1 { font-size: 25px; } .figure { padding: 10px; } }
+.figure svg { display: block; width: 100%; height: auto; }
+.duo .figure { display: flex; flex-direction: column; gap: 10px; }
+.num { font: 600 17px/1 var(--body); font-variant-numeric: tabular-nums; color: var(--fg); background: var(--panel); border: 2px solid var(--line);
+  border-radius: 7px; padding: 8px 10px; width: 9.5em; max-width: 100%; box-sizing: border-box; }
+.num.a { border-color: var(--a); width: 6em; } .num.b { border-color: var(--b); } .num.e { width: 6em; }
+.num:focus-visible, svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+#move, #lay { touch-action: manipulation; cursor: pointer; } #plain { touch-action: pan-y; cursor: ew-resize; }
+.ends { display: flex; gap: 14px; align-items: end; } .ends svg { flex: 1; min-width: 0; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>A slider with no end</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="ctl"><span id="la">Known, A</span><input class="num a" id="A" type="text" inputmode="decimal" autocomplete="off" aria-labelledby="la"></div>
+    <div class="ctl"><span id="lb">Amount, B</span><input class="num b" id="B" type="text" inputmode="decimal" autocomplete="off" aria-labelledby="lb"></div>
+    <div class="ctl"><span id="lk">Places, K</span><div class="seg" id="segK" role="group" aria-labelledby="lk"></div></div>
+    <div class="ctl"><span id="ln">The next read</span><div class="seg" role="group" aria-labelledby="ln">
+      <button type="button" id="bMove" aria-pressed="true">By a move</button><button type="button" id="bLay" aria-pressed="true">By the handover</button></div></div>
+    <div class="ctl"><span id="lr">Reads</span><div class="seg" role="group" aria-labelledby="lr">
+      <button type="button" id="bBack">One back</button><button type="button" id="bNew">Begin again</button></div></div>
+  </div>
+
+  <div class="duo">
+    <div class="figure"><svg id="move" tabindex="0" role="group" aria-label="The next read by a move: the ring stays, and home goes to the middle of what all the kept places leave together. Arrow keys mark a place, Enter keeps it"></svg><svg id="moveRec" role="img" aria-label="The reads so far, by a move"></svg></div>
+    <div class="figure"><svg id="lay" tabindex="0" role="group" aria-label="The next read by the handover: the kept place is laid over the whole ring. Arrow keys mark a place, Enter keeps it"></svg><svg id="layRec" role="img" aria-label="The reads so far, by the handover"></svg></div>
+  </div>
+  <div class="figure"><svg id="bars" role="img" aria-label="The known amount in blue and the amount kept so far in red, drawn to one scale; the pale part is what is not yet told"></svg></div>
+  <div class="figure"><div class="ends"><svg id="plain" tabindex="0" role="slider" aria-label="An ordinary slider, which has an end" aria-valuemin="0"></svg>
+    <div class="ctl"><span id="lp">An end</span><input class="num e" id="E" type="text" inputmode="decimal" autocomplete="off" aria-labelledby="lp"></div></div></div>
+</main>
+
+<script src="divider.js"></script>
+<script>
+(function () {
+  'use strict';
+  // A SLIDER WITH NO END (25 Dec 2026, Tom: "what we can do in the mean time is show  it working in software", then "yes, build
+  // the slider with no end").  An amount of any size is had by keeping one place of K at each read, told only against one
+  // known thing, with no largest amount given.  The four things of the paper's first page are at work: a and b stand some way,
+  // one number, b/a; a read has K places that hold all of it, none of a to none of b; one place is kept, and the next read
+  // is taken from what is kept; and an amount comes in only with A, when the known thing is given a length (B = A times b/a).
+  //
+  // Two ways on to the next read stand side by side, on one record (R1831, R1836):
+  //   by a move, the ring is as it was and home goes to the middle of what all the kept places leave TOGETHER, so one edge,
+  //   home's own, cuts what is left: log2 K bits at the first read and one at each after it;
+  //   by the handover, the last place kept is laid over the whole ring, log2 K bits at every read; that is a stretch.
+  // The amount asks for the record on both sides. The ring of the handover needs none of it, so its row of reads is drawn pale.
+  //
+  // No angle is in the reading.  A place is a pair (a, b); a middle is the sum of two pairs of one length, so the edges are
+  // laid by square roots; and which side of an edge a thing lies on is the sign of a product.  Sines are the drawing's.
+  // K is a power of 2 here so that every edge is a middle.
+  var KS = [2, 4, 8, 16], MOST = 1020, N = 128;   // MOST: the number format's own end, near 1e300 times A either way; the method has none
+  var $ = function (id) { return document.getElementById(id); };
+  var css = function (v) { return 'var(' + v + ')'; }, f1 = function (x) { return x.toFixed(2); };
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var q = new URLSearchParams(location.search);
+  var state = { K: 8, A: 1, end: 100, rec: [], L: 0, R: 0 };        // rec: the bits kept; L and R: how many each way has read
+  var show = { home: 0, win: [0, 1], pickL: -1, pickR: -1 }, timer = 0, anim = 0, coming = null;
+
+  // pairs
+  function mid(p, r) { var a = p[0] + r[0], b = p[1] + r[1], n = Math.sqrt(a * a + b * b); return [a / n, b / n]; }
+  function span(n) { var lo = [1, 0], hi = [0, 1], m; for (var i = 0; i < n; i++) { m = mid(lo, hi); if (state.rec[i]) lo = m; else hi = m; } return [lo, hi]; }
+  // the pairs at n + 1 even places from lo to hi, n a power of 2
+  function even(lo, hi, n) { var o = [lo, hi]; while (o.length <= n) { var t = [o[0]]; for (var i = 1; i < o.length; i++) t.push(mid(o[i - 1], o[i]), o[i]); o = t; } return o; }
+  function at(n) { var x = 0, w = 1; for (var i = 0; i < n; i++) { w /= 2; if (state.rec[i]) x += w; } return [x, x + w]; }   // where the span stands on the ring
+  function bits() { return Math.round(Math.log2(state.K)); }
+
+  // the amount: the shortest decimal in what is kept
+  function told(n) { var s = span(n), m = mid(s[0], s[1]), v = state.A * m[1] / m[0], lo = state.A * s[0][1] / s[0][0], hi = s[1][0] > 0 ? state.A * s[1][1] / s[1][0] : Infinity;
+    for (var p = 1; p < 17; p++) { var r = Number(v.toPrecision(p)); if (r >= lo && r < hi) return { v: r, lo: lo, hi: hi, m: v }; } return { v: v, lo: lo, hi: hi, m: v }; }
+  function text(v) { return v !== 0 && (v >= 1e15 || v < 1e-6) ? v.toExponential() : v.toLocaleString('en-US', { maximumFractionDigits: 20, useGrouping: v >= 1e4 }); }
+  function number(t) { var v = Number(String(t).replace(/[,\s_]/g, '')); return v > 0 && isFinite(v) ? v : null; }
+
+  // the record of a thing of size B: read until the shortest decimal in what is kept is the one asked for
+  function readTo(B) { var lo = [1, 0], hi = [0, 1], k = bits(), was = state.rec; state.rec = [];
+    while (state.rec.length < MOST) { for (var i = 0; i < k; i++) { var m = mid(lo, hi), up = m[0] * B - m[1] * state.A >= 0; state.rec.push(up ? 1 : 0); if (up) lo = m; else hi = m; }
+      var t = told(state.rec.length); if (t.v === B || t.m <= t.lo || t.m >= t.hi) break; }   // told, or as fine as the numbers here go
+    var same = 0; while (same < was.length && same < state.rec.length && was[same] === state.rec[same]) same++;
+    cutTo(same); }
+  function cutTo(n) { var k = bits(); state.R = Math.min(state.R, Math.floor(n / k) * k); state.L = Math.min(state.L, n < k ? 0 : n); }
+
+  // ── THE READS, one act a beat, each way at its own ──
+  function step() { var k = bits(), n = state.rec.length, did = false, fromH = show.home, fromW = [0, 1], toW = null;
+    if (state.R + k <= n) { var j = 0; for (var i = 0; i < k; i++) j = 2 * j + state.rec[state.R + i]; toW = [j / state.K, (j + 1) / state.K]; did = true; }
+    if (state.L < n && (state.L || n >= k)) { state.L = state.L ? state.L + 1 : k; did = true; }
+    if (!did) return false;
+    var x = at(state.L), toH = state.L ? (x[0] + x[1]) / 2 : 0, t0 = performance.now(), D = calm ? 0 : 0.65 * beat();
+    var newR = toW ? state.R + k : state.R; coming = newR;
+    cancelAnimationFrame(anim);
+    (function go(now) { var t = D ? Math.min(1, Math.max(0, (now - t0) / D)) : 1, e = t * t * (3 - 2 * t);
+      show.home = fromH + (toH - fromH) * e; if (toW) show.win = [fromW[0] + (toW[0] - fromW[0]) * e, fromW[1] + (toW[1] - fromW[1]) * e];
+      if (t >= 1) { state.R = newR; coming = null; show.win = [0, 1]; show.home = toH; } draw(); if (t < 1) anim = requestAnimationFrame(go); })(t0);
+    return true; }
+  // a long record is read in the same few seconds as a short one
+  function beat() { var k = bits(), n = state.rec.length, left = Math.max((n - state.R) / k, state.L ? n - state.L : n - k + 1); return Math.max(24, Math.min(640, 9000 / Math.max(1, left))); }
+  // a tap while a place is still being laid over the ring is on the ring that is coming, so quick taps all count
+  function land() { if (coming != null) state.R = coming; rest(); }
+  function rest() { coming = null; cancelAnimationFrame(anim); clearTimeout(timer); var x = at(state.L); show.win = [0, 1]; show.home = state.L ? (x[0] + x[1]) / 2 : 0; }
+  function play() { rest(); draw(); var b = beat(); if (step()) timer = setTimeout(play, calm ? 0 : b); }
+  function keepL(j) { var k = bits(), first = !state.L; if (j < 0 || state.L + (first ? k : 1) > MOST) return; land(); state.rec = state.rec.slice(0, state.L);
+    if (first) for (var i = k - 1; i >= 0; i--) state.rec.push(j >> i & 1); else state.rec.push(j);
+    cutTo(Math.min(state.R, state.rec.length - (first ? k : 1))); show.pickL = -1; play(); field(); }
+  function keepR(j) { var k = bits(); if (j < 0 || state.R + 2 * k > MOST) return; land(); var n = state.R; state.rec = state.rec.slice(0, n); for (var i = k - 1; i >= 0; i--) state.rec.push(j >> i & 1);
+    state.L = Math.min(state.L, n); if (state.L < k) state.L = 0; show.pickR = -1; play(); field(); }
+
+  // ── THE DRAWING ──
+  var C = 200, R0 = 122, W = 56;
+  function pt(p, r) { var t = 2 * Math.PI * p - Math.PI / 2; return [C + r * Math.cos(t), C + r * Math.sin(t)]; }
+  function P(p, r) { var z = pt(p, r); return f1(z[0]) + ' ' + f1(z[1]); }
+  function arc(p, s, r) { var n = Math.max(2, Math.ceil((s - p) * 96)), o = []; for (var i = 0; i <= n; i++) o.push(P(p + (s - p) * i / n, r)); return o; }
+  function wedge(p, s, r0, r1) { return 'M' + arc(p, s, r0).join('L') + 'L' + arc(p, s, r1).reverse().join('L') + 'Z'; }
+  function veil(p, s) { return s - p < 1e-9 ? '' : '<path d="' + wedge(p, s, R0 - W / 2 - 1, R0 + W / 2 + 1) + '" fill="' + css('--panel') + '" opacity="0.78"/>'; }
+  function mark(p, s) { return '<path d="M' + arc(p, s, R0 + W / 2 + 9).join('L') + '" fill="none" stroke="' + css('--fg') + '" stroke-width="7" stroke-linecap="round"/>'; }
+  function edge(p) { return '<path d="M' + P(p, R0 - W / 2 - 3) + 'L' + P(p, R0 + W / 2 + 3) + '" stroke="' + css('--panel') + '" stroke-width="4"/>'; }
+  function home(p) { var z = pt(p, R0 - W / 2 - 14); return '<path d="M200 200L' + P(p, R0 - W / 2 - 14) + '" stroke="' + css('--fg') + '" stroke-width="3" stroke-linecap="round"/><circle cx="200" cy="200" r="5" fill="' + css('--fg') + '"/><circle cx="' + f1(z[0]) + '" cy="' + f1(z[1]) + '" r="9" fill="' + css('--panel') + '" stroke="' + css('--fg') + '" stroke-width="3"/>'; }
+  function band(pairs) { return DIVIDER.band(pt, pairs.map(function (z, i) { return [i / (pairs.length - 1), z[1] / (z[0] + z[1])]; }), R0, W); }
+  var WHOLE = even([1, 0], [0, 1], N);
+
+  function drawMove() { var K = state.K, o = [band(WHOLE)], z = pt(0.5, R0), h = show.home, x = at(state.L), i;
+    if (state.L) o.push(veil(0, x[0]), veil(x[1], 1));
+    for (i = 0; i < K; i++) o.push(edge(h + i / K));
+    o.push(DIVIDER.nexus(z[0], z[1], 9));
+    // all that the kept places leave together, one inside the other: the record, which home holds
+    for (i = bits(); i <= state.L && i < bits() + 9; i++) { var y = at(i); o.push('<path d="M' + arc(y[0], Math.max(y[1], y[0] + 0.004), R0 - W / 2 - 9 - 6 * (i - bits())).join('L') + '" fill="none" stroke="' + css('--line') + '" stroke-width="3"/>'); }
+    if (state.L) o.push(mark(x[0], Math.max(x[1], x[0] + 0.002)));
+    if (show.pickL >= 0) o.push(state.L ? mark2(show.pickL ? h : x[0], show.pickL ? x[1] : h) : mark2(show.pickL / K, (show.pickL + 1) / K));
+    o.push(home(h)); $('move').setAttribute('viewBox', '32 32 336 336'); $('move').innerHTML = o.join(''); }
+  function mark2(p, s) { return '<path d="M' + arc(p, Math.max(s, p + 0.004), R0 + W / 2 + 9).join('L') + '" fill="none" stroke="' + css('--join') + '" stroke-width="13" stroke-linecap="round" opacity="0.65"/>'; }
+
+  function drawLay() { var K = state.K, s = span(state.R), w = show.win, k = bits(), o = [], i, zoom = w[1] - w[0] < 0.9999;
+    // the ring holds what is kept, from end to end; while the kept place is being laid over it, the window w of the old ring
+    var fine = even(s[0], s[1], N), pairs = []; if (!zoom) pairs = fine; else for (i = 0; i <= N; i++) { var t = (w[0] + (w[1] - w[0]) * i / N) * N, u = Math.min(N - 1, Math.floor(t)), g = t - u; pairs.push([fine[u][0] * (1 - g) + fine[u + 1][0] * g, fine[u][1] * (1 - g) + fine[u + 1][1] * g]); }
+    o.push(band(pairs));
+    var pos = function (p) { return (p - w[0]) / (w[1] - w[0]); };
+    for (i = 0; i <= K; i++) { var p = pos(i / K); if (p > -1e-9 && p < 1 - 1e-9) o.push(edge(Math.max(0, p))); }
+    if (!state.R) { var c = pos(0.5); if (c > 0 && c < 1) { var z = pt(c, R0); o.push(DIVIDER.nexus(z[0], z[1], 9)); } }
+    // the bits the other way has read past this one's last whole read: the places they leave
+    var left = state.rec.length - state.R; if (!zoom && left > 0 && left < k) { var a = 0, b = 1; for (i = 0; i < left; i++) { var m = (a + b) / 2; if (state.rec[state.R + i]) a = m; else b = m; } o.push(veil(0, a), veil(b, 1)); }
+    if (show.pickR >= 0) o.push(mark2(show.pickR / K, (show.pickR + 1) / K));
+    o.push(home(0)); $('lay').setAttribute('viewBox', '32 32 336 336'); $('lay').innerHTML = o.join(''); }
+
+  // one small ring for each read, its kept place filled
+  function row(id, reads, pale) { var o = [], D = 34, n = 11, k = Math.max(0, reads.length - 2 * n);
+    reads.slice(k).forEach(function (r, i) { var cx = 18 + D * (i % n), cy = 18 + D * Math.floor(i / n), K = r[0], j = r[1], d = [], m = 12;
+      for (var t = 0; t <= m; t++) { var g = 2 * Math.PI * (j + t / m) / K - Math.PI / 2; d.push(f1(cx + 12 * Math.cos(g)) + ' ' + f1(cy + 12 * Math.sin(g))); }
+      o.push('<circle cx="' + cx + '" cy="' + cy + '" r="12" fill="none" stroke="' + css('--line') + '" stroke-width="1.5"/><path d="M' + cx + ' ' + cy + 'L' + d.join('L') + 'Z" fill="' + css('--fg') + '"/>'); });
+    $(id).setAttribute('viewBox', '0 0 ' + (36 + D * (n - 1)) + ' ' + (reads.length > n ? 70 : 36)); $(id).innerHTML = '<g opacity="' + (pale ? 0.38 : 1) + '">' + o.join('') + '</g>'; }
+  function rows() { var k = bits(), l = [], r = [], i, j, t; for (i = 0; i + k <= state.R; i += k) { for (j = 0, t = 0; t < k; t++) j = 2 * j + state.rec[i + t]; r.push([state.K, j]); }
+    if (state.L) { for (j = 0, t = 0; t < k; t++) j = 2 * j + state.rec[t]; l.push([state.K, j]); for (i = k; i < state.L; i++) l.push([2, 1 - state.rec[i]]); }
+    row('moveRec', l, false); row('layRec', r, true); }
+
+  function drawBars() { var W1 = $('bars').clientWidth < 560 ? 420 : 860, t = told(Math.max(state.L, state.R)), any = state.L || state.R, w = W1 - 8, top = Math.max(state.A, any ? t.m : 0) * 1.12, x = function (v) { return Math.min(w, w * v / top); };
+    var o = '<rect x="4" y="6" width="' + f1(Math.max(1.5, x(state.A))) + '" height="26" fill="' + css('--a') + '"/>';
+    if (any) o += '<rect x="4" y="40" width="' + f1(x(t.hi)) + '" height="26" fill="' + css('--b') + '" opacity="0.28"/><rect x="4" y="40" width="' + f1(Math.max(1.5, x(t.lo))) + '" height="26" fill="' + css('--b') + '"/>';
+    $('bars').setAttribute('viewBox', '0 0 ' + W1 + ' 72'); $('bars').innerHTML = o; }
+
+  function amount() { return state.rec.length ? told(state.rec.length).v : 0; }
+  function drawPlain() { var W1 = $('plain').clientWidth < 480 ? 340 : 700, v = amount(), over = v > state.end, w = W1 - 28, x = 14 + w * Math.min(1, v / state.end);
+    var o = '<rect x="14" y="17" width="' + w + '" height="8" rx="4" fill="' + css('--hair') + '"/><rect x="14" y="17" width="' + f1(x - 14) + '" height="8" rx="4" fill="' + css('--b') + '"/>';
+    if (state.A <= state.end) o += '<path d="M' + f1(14 + w * state.A / state.end) + ' 8V34" stroke="' + css('--a') + '" stroke-width="4"/>';
+    o += over ? '<path d="M' + (W1 - 14) + ' 4V38" stroke="' + css('--fg') + '" stroke-width="5" stroke-linecap="round"/>' : '<circle cx="' + f1(x) + '" cy="21" r="10" fill="' + css('--panel') + '" stroke="' + css('--fg') + '" stroke-width="3"/>';
+    var s = $('plain'); s.setAttribute('viewBox', '0 0 ' + W1 + ' 42'); s.innerHTML = o; s.setAttribute('aria-valuemax', state.end); s.setAttribute('aria-valuenow', Math.min(v, state.end)); }
+
+  function draw() { drawMove(); drawLay(); rows(); drawBars(); drawPlain(); $('bBack').disabled = $('bNew').disabled = !state.rec.length; }
+  function field() { $('B').value = state.rec.length ? text(amount()) : ''; }
+  function setB(B, now) { readTo(B); if (now) { state.L = state.rec.length; state.R = state.L; rest(); draw(); } else play(); field(); }
+
+  // ── THE HAND ──
+  function placeAt(svg, e) { var r = svg.getBoundingClientRect(), x = (e.clientX - r.left) / r.width * 336 - 168, y = (e.clientY - r.top) / r.height * 336 - 168, p = Math.atan2(x, -y) / (2 * Math.PI); return Math.hypot(x, y) < 40 ? -1 : p < 0 ? p + 1 : p; }
+  function placeL(e) { var p = placeAt($('move'), e); if (p < 0) return -1; if (!state.L) return Math.min(state.K - 1, Math.floor(p * state.K)); return ((p - show.home) % 1 + 1) % 1 < 0.5 ? 1 : 0; }   // on home's one side or the other
+  function placeR(e) { var p = placeAt($('lay'), e); return p < 0 ? -1 : Math.min(state.K - 1, Math.floor(p * state.K)); }
+  function hand(id, place, key, keep, count) { var svg = $(id), down = false; svg.addEventListener('mousedown', function (e) { e.preventDefault(); });
+    svg.addEventListener('pointerdown', function (e) { down = true; show[key] = place(e); draw(); });
+    svg.addEventListener('pointermove', function (e) { if (!down && e.pointerType !== 'mouse') return; var j = place(e); if (j !== show[key]) { show[key] = j; draw(); } });
+    svg.addEventListener('pointerup', function (e) { if (down) { down = false; keep(place(e)); } });
+    ['pointercancel', 'pointerleave'].forEach(function (n) { svg.addEventListener(n, function () { down = false; show[key] = -1; draw(); }); });
+    svg.addEventListener('keydown', function (e) { var d = e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : e.key === 'ArrowLeft' || e.key === 'ArrowUp' ? -1 : 0, n = count();
+      if (d) { show[key] = show[key] < 0 ? (d > 0 ? 0 : n - 1) : (show[key] + d + n) % n; draw(); e.preventDefault(); } else if (e.key === 'Enter' && show[key] >= 0) { keep(show[key]); e.preventDefault(); } }); }
+  hand('move', placeL, 'pickL', keepL, function () { return state.L ? 2 : state.K; });
+  hand('lay', placeR, 'pickR', keepR, function () { return state.K; });
+  (function () { var svg = $('plain'), on = false; var to = function (e) { var r = svg.getBoundingClientRect(), W1 = svg.viewBox.baseVal.width, x = ((e.clientX - r.left) / r.width * W1 - 14) / (W1 - 28), v = Number((state.end * Math.max(0.001, Math.min(1, x))).toPrecision(3)); setB(v, true); };
+    svg.addEventListener('pointerdown', function (e) { on = true; try { svg.setPointerCapture(e.pointerId); } catch (_) {} to(e); });
+    svg.addEventListener('pointermove', function (e) { if (on) to(e); });
+    ['pointerup', 'pointercancel'].forEach(function (n) { svg.addEventListener(n, function () { on = false; }); });
+    svg.addEventListener('keydown', function (e) { var d = e.key === 'ArrowRight' || e.key === 'ArrowUp' ? 1 : e.key === 'ArrowLeft' || e.key === 'ArrowDown' ? -1 : 0; if (d) { setB(Number(Math.max(state.end / 100, Math.min(state.end, amount() + d * state.end / 100)).toPrecision(3)), true); e.preventDefault(); } }); })();
+  function entry(id, set, back) { $(id).addEventListener('change', function () { var v = number(this.value); if (v == null) back(); else set(v); }); $(id).addEventListener('keydown', function (e) { if (e.key === 'Enter') this.blur(); }); }
+  entry('B', function (v) { setB(v); }, field);
+  // another known thing, the same place: how a and b stand asks no size, so only the amount changes
+  entry('A', function (v) { state.A = v; $('A').value = text(v); field(); draw(); }, function () { $('A').value = text(state.A); });
+  entry('E', function (v) { state.end = v; $('E').value = text(v); draw(); }, function () { $('E').value = text(state.end); });
+  $('bBack').addEventListener('click', function () { var k = bits(), n = state.rec.length, m = n % k ? n - n % k : n - k; state.rec = state.rec.slice(0, Math.max(0, m)); cutTo(state.rec.length); rest(); field(); draw(); });
+  $('bNew').addEventListener('click', function () { state.rec = []; state.L = state.R = 0; rest(); field(); draw(); });
+  // which of the two ways is shown; one always is
+  [['bMove', 'bLay', 0], ['bLay', 'bMove', 1]].forEach(function (w) { $(w[0]).addEventListener('click', function () { var on = this.getAttribute('aria-pressed') !== 'true', other = $(w[1]).getAttribute('aria-pressed') === 'true'; if (!on && !other) return;
+    this.setAttribute('aria-pressed', String(on)); var duo = document.querySelector('.duo'); duo.children[w[2]].style.display = on ? '' : 'none'; duo.classList.toggle('one', !(on && other)); draw(); }); });
+  KS.forEach(function (K) { var b = document.createElement('button'); b.type = 'button'; b.textContent = K; b.addEventListener('click', function () { var v = amount(); setK(K); if (v) setB(v); else draw(); }); $('segK').appendChild(b); });
+  function setK(K) { state.K = K; state.rec = []; state.L = state.R = 0; rest(); [].forEach.call($('segK').children, function (b) { b.setAttribute('aria-pressed', String(+b.textContent === K)); }); }
+  window.addEventListener('resize', draw);
+
+  state.A = number(q.get('A')) || 1; state.end = number(q.get('end')) || 100;
+  setK(KS.indexOf(+q.get('K')) >= 0 ? +q.get('K') : 8); $('A').value = text(state.A); $('E').value = text(state.end); setB(number(q.get('B')) || 250);
+  window.__slider = { state: state, told: told, amount: amount, setB: setB, setK: setK, keepL: keepL, keepR: keepR, span: span, at: at };
+})();
+</script>
+</body>
+</html>
