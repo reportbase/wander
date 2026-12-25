@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The K slots of a swing</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages; gold marks the nexus alone. The page carries no text: the account is the
+   paper's, its Opening and section 2 (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: flex-end; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl > span { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: 1.62fr 1fr; gap: 22px; }
+@media (max-width: 640px) { .duo { grid-template-columns: 1fr; } h1 { font-size: 25px; } .figure { padding: 10px; } }
+.figure svg { display: block; width: 100%; height: auto; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.swing { cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; } .swing.held { cursor: grabbing; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>The K slots of a swing</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="ctl"><span id="lk">K</span><div class="seg" id="segK" role="group" aria-labelledby="lk"></div></div>
+    <div class="ctl"><span id="ls">The swing</span><div class="seg" role="group" aria-labelledby="ls"><button type="button" id="bPlay">Stop</button></div></div>
+  </div>
+
+  <div class="duo">
+    <div class="figure"><svg class="swing" id="swing" viewBox="0 14 560 382" tabindex="0" role="slider" aria-valuemin="6" aria-valuemax="62" aria-label="A swing over its path, the path cut into K slots from each top to the middle. Drag the seat to set how wide it swings; arrow keys do the same"></svg></div>
+    <div class="figure"><svg id="ring" viewBox="28 28 344 344" role="img" aria-label="The same slots laid even round a ring: all height at the top of the ring, all rate at its foot. The dot goes round at one pace, once for each crossing of the swing"></svg></div>
+  </div>
+</main>
+
+<script src="divider.js"></script>
+<script>
+(function () {
+  'use strict';
+  // THE K SLOTS OF A SWING (25 Dec 2026, Tom: "Let's say we have a swing.    Let's draw the k slots that correspond to the swing.").
+  // The paper opens on a swing: at the top all height and no rate, through the middle all rate and no height.  So a is its height,
+  // blue, and b its rate, red, and a read's K slots run from a top, home, to the middle, what lies across, with K more on to the
+  // other top, home again.  Here they are where the swing meets them, on its path, and beside it as the read has them, all alike.
+  //
+  // "Height" is the paper's word for how far out the swing is, along its path from the middle, each kept as a share of its own
+  // most.  Where the pull grows in proportion to that, out = cos and rate = sin of one steady turn, so slot j of K ends at
+  // cos(j * pi / 2K) of the way out: even slots on the read are narrow at a top and wide in the middle, and the swing is as long in
+  // each as in any other.  How wide it swings enters only the drawing's size: the seat can be pulled out, the slots go with it, and
+  // the ring stays as it was.  A real swing keeps this only as it gets small (plans/swing-third.md); this one keeps it drawn wide.
+  //
+  // The ring is a pair's, 1 once right round.  A place on it is the ratio alone, so out on one side and coming in is the place of
+  // out on the other and coming in: the swing goes round once a crossing, twice there and back (R1798, the sign no read holds).
+  var KS = [2, 4, 8, 16, 32], TIME = 4200, LOW = 6, TOP = 62;           // a swing there and back, in ms; how wide it may be, in degrees
+  var $ = function (id) { return document.getElementById(id); }, css = function (v) { return 'var(' + v + ')'; }, f1 = function (x) { return x.toFixed(2); };
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches, q = new URLSearchParams(location.search);
+  // u: how far on the swing is, 1 a crossing: 0 the left top, 1 the right top, 2 the left again
+  var st = { K: 8, wide: 52, u: 0.31, on: false, held: false };
+
+  // ── THE TWO LAYOUTS: a place p, 0 to 1 from home round to home, on the swing's path and on the ring ──
+  var PX = 280, PY = 34, L = 262, RP = L + 40, WP = 36, C = 200, RR = 122, WR = 52;
+  function lean(p) { return -st.wide * Math.PI / 180 * Math.cos(Math.PI * p); }
+  function onPath(p, r) { var t = lean(p); return [PX + r * Math.sin(t), PY + r * Math.cos(t)]; }
+  function onRing(p, r) { var t = 2 * Math.PI * p - Math.PI / 2; return [C + r * Math.cos(t), C + r * Math.sin(t)]; }
+  var ROUND = (function () { var o = [], n = 240; for (var i = 0; i <= n; i++) { var a = Math.abs(Math.cos(Math.PI * i / n)), b = Math.abs(Math.sin(Math.PI * i / n)); o.push([i / n, b / (a + b)]); } return o; })();
+
+  // the band with its slots cut in it: an edge is no wider than a third of the narrower slot beside it
+  function slots(at, r, w, closed) { var n = 2 * st.K, o = [DIVIDER.band(at, ROUND, r, w)], gap = function (p, s) { var x = at(p, r), y = at(s, r); return Math.hypot(x[0] - y[0], x[1] - y[1]); };
+    for (var i = closed ? 0 : 1; i < n; i++) { var p = i / n, wide = Math.min(4, 0.34 * Math.min(gap(p, p + 1 / n), gap(p, p - 1 / n))), x = at(p, r - w / 2 - 2), y = at(p, r + w / 2 + 2);
+      o.push('<path d="M' + f1(x[0]) + ' ' + f1(x[1]) + 'L' + f1(y[0]) + ' ' + f1(y[1]) + '" stroke="' + css('--panel') + '" stroke-width="' + f1(wide) + '"/>'); }
+    [0.25, 0.75].forEach(function (p) { var z = at(p, r); o.push(DIVIDER.nexus(z[0], z[1], 9)); });
+    return o.join(''); }
+  // the slot it is in, marked along the band's outer side, and the dot where it stands
+  function here(at, r, w, p) { var n = 2 * st.K, i = Math.min(n - 1, Math.floor(p * n)), o = [], z = at(p, r);
+    for (var k = 0; k <= 24; k++) { var x = at((i + 0.04 + 0.92 * k / 24) / n, r + w / 2 + 11); o.push(f1(x[0]) + ' ' + f1(x[1])); }
+    return '<path d="M' + o.join('L') + '" fill="none" stroke="' + css('--fg') + '" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>' +
+      '<circle cx="' + f1(z[0]) + '" cy="' + f1(z[1]) + '" r="11" fill="' + css('--fg') + '" stroke="' + css('--panel') + '" stroke-width="3"/>'; }
+
+  // ── THE DRAWING: what stands still is made when K or the width changes, what moves at each frame ──
+  $('swing').innerHTML = '<g></g><path d="M196 ' + PY + 'H364" stroke="' + css('--line') + '" stroke-width="9" stroke-linecap="round"/><g></g>'; $('ring').innerHTML = '<g></g><g></g>';
+  var gs = $('swing').querySelectorAll('g'), gr = $('ring').querySelectorAll('g');
+  function lay() { gs[0].innerHTML = slots(onPath, RP, WP, false); gr[0].innerHTML = slots(onRing, RR, WR, true); $('swing').setAttribute('aria-valuenow', Math.round(st.wide)); }
+  function move() {
+    var u = st.u % 2, p = u % 1, along = u < 1 ? u : 2 - u;            // along: the same place on the path, whichever way it is going
+    var t = lean(along), deg = -t * 180 / Math.PI, e = onPath(along, RP - WP / 2);
+    gs[1].innerHTML = '<path d="M' + PX + ' ' + PY + 'L' + f1(e[0]) + ' ' + f1(e[1]) + '" stroke="' + css('--hair') + '" stroke-width="2"/>' +
+      '<g transform="rotate(' + f1(deg) + ' ' + PX + ' ' + PY + ')"><path d="M' + PX + ' ' + PY + 'V' + (PY + L) + '" stroke="' + css('--fg') + '" stroke-width="3"/>' +
+      '<rect x="' + (PX - 30) + '" y="' + (PY + L - 5) + '" width="60" height="10" rx="4" fill="' + css('--fg') + '"/></g><circle cx="' + PX + '" cy="' + PY + '" r="7" fill="' + css('--fg') + '"/>' + here(onPath, RP, WP, along);
+    var c = onRing(p, RR - WR / 2 - 15);
+    gr[1].innerHTML = '<path d="M200 200L' + f1(c[0]) + ' ' + f1(c[1]) + '" stroke="' + css('--fg') + '" stroke-width="3" stroke-linecap="round"/><circle cx="200" cy="200" r="5" fill="' + css('--fg') + '"/>' + here(onRing, RR, WR, p); }
+
+  // ── THE BEAT ──
+  var last = 0, frame = 0;
+  function go(now) { frame = 0; if (!st.on || st.held) return; if (last) st.u = (st.u + Math.min(80, now - last) * 2 / TIME) % 2; last = now; move(); frame = requestAnimationFrame(go); }
+  function run(on) { st.on = on; last = 0; $('bPlay').textContent = on ? 'Stop' : 'Swing'; if (on && !frame) frame = requestAnimationFrame(go); }
+
+  // ── THE HAND: the seat is pulled out and let go. Held it has no rate, so it stands at home, and home is where the hand is ──
+  var s = $('swing');
+  function pull(e) { var m = s.getScreenCTM(), x = (e.clientX - m.e) / m.a - PX, y = (e.clientY - m.f) / m.d - PY, d = Math.atan2(x, Math.max(1, y)) * 180 / Math.PI;
+    st.wide = Math.max(LOW, Math.min(TOP, Math.abs(d))); st.u = d < 0 ? 0 : 1; lay(); move(); }
+  s.addEventListener('pointerdown', function (e) { st.held = true; s.classList.add('held'); try { s.setPointerCapture(e.pointerId); } catch (_) {} pull(e); });
+  s.addEventListener('pointermove', function (e) { if (st.held) pull(e); });
+  ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(function (k) { s.addEventListener(k, function () { if (!st.held) return; st.held = false; s.classList.remove('held'); run(true); }); });
+  s.addEventListener('keydown', function (e) { var d = e.key === 'ArrowRight' || e.key === 'ArrowUp' ? 4 : e.key === 'ArrowLeft' || e.key === 'ArrowDown' ? -4 : 0; if (d) { st.wide = Math.max(LOW, Math.min(TOP, st.wide + d)); lay(); move(); e.preventDefault(); } });
+
+  function setK(K) { st.K = K; [].forEach.call($('segK').children, function (b) { b.setAttribute('aria-pressed', String(+b.textContent === K)); }); lay(); move(); }
+  KS.forEach(function (K) { var b = document.createElement('button'); b.type = 'button'; b.textContent = K; b.addEventListener('click', function () { setK(K); }); $('segK').appendChild(b); });
+  $('bPlay').addEventListener('click', function () { run(!st.on); });
+  if (q.has('u')) st.u = Math.max(0, +q.get('u') || 0) % 2;
+  setK(KS.indexOf(+q.get('K')) >= 0 ? +q.get('K') : 8); run(!calm && q.get('go') !== '0');
+  window.__swing = { state: st, lean: lean, setK: setK, run: run, draw: function () { lay(); move(); } };
+})();
+</script>
+</body>
+</html>
