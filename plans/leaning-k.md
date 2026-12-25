@@ -52,6 +52,33 @@ Slots much narrower than the lean bring nothing more. At a bell, slots as wide a
 the thing is when that place is kept, home stands as near as by the whole record, within a hundredth at all sixteen.
 The one size of m, by the side alone, still tells the thing at any K, and loses what the table says.
 
+## Where J comes in
+
+*Tom, 25 December 2026: "what about j". Script: `runs/leaning-k/j.py`.*
+
+**What a read keeps is two shares multiplied.** Of what the whole tells of a small shift of the nexus, a read of K
+places keeps 1 − J, J = 1 − sinc²(π/2K) (R1804). Say its answer leans by one law of error, the same at every place and
+at every K. Then it keeps
+
+> (1 − J) times the lean's own share,
+
+exactly. The first has only K in it, and is the stage's. The second has only the lean in it, and is the paint's. A
+larger K takes away J and nothing else. By one photon's law at K = 2 the half that is kept is 0.811 times 0.617, that
+is 8/π² times π²/16.
+
+**J does not set home's step.** The step's mean square is m² whatever J is. J can only tell how far off home then
+stands, and weakly: of a thing that moves, how far off goes as the fourth root of what the answer fails to keep.
+
+**In one case it is just J.** Say the answer leans as the Cauchy, and K places either side of home are laid evenly in
+that lean's own weight. Then what they miss is J, exactly, at every K. So home stands farther off by 5.4% at K = 2,
+1.3% at K = 4 and 0.3% at K = 8. That is where the 1.05 in the table comes from. The side alone misses as much as K =
+2 does.
+
+**In general it is not J.** J is of one read, with the thing as likely anywhere. In a cycle home is already near the
+thing, so what counts is how the lean falls close by home. By the side alone a bell misses 0.36, where J at K = 2 is
+0.19. A sharp read of a thing that moves half a slot or less keeps only the two slots next to home, so there J costs
+the cycle nothing past K = 2.
+
 ## What it does to R1848
 
 Everything stands but one sentence, which is too wide. "Home's one step, as large as the thing's own move, is the best
@@ -79,4 +106,5 @@ of one-bit estimation. Both from memory and not looked up. The rule itself was n
 > wanders with no way preferred, the mean square of home's step is the mean square of the thing's own move, at every
 > K, sharp or leaning. At K = 2, with home alone kept, there is only one size of step, so it is the thing's own move.
 > A larger K lets the step be longer where the kept place is farther out. For an answer that leans widely that brings
-> little, unless the lean has hard ends.
+> little, unless the lean has hard ends. J is K's part of what a read misses, and the lean's part is its own: what is
+> kept is the two shares multiplied. J does not set home's step.
