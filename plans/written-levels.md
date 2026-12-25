@@ -622,6 +622,36 @@ recorded under R1810. That is Tom's to rule; until then the paper stands as rule
 
 **Added** (25 Dec 2026, Tom: "Add and record"): the sentence is in §4, recorded under R1810, with C4.33.
 
+## The chain brought up to date a fifteenth time (25 Dec 2026, after BYT run 7)
+
+*Tom: "Update the chain". What moved since the fourteenth update, from why Boulder's slower read dropped a whole level
+(`plans/byt-plan.md`, run 7): run 6's data, both rates, both stations, with the field's drift, off-centre starts and
+storms looked at first on the field alone. Held, not ruled; no paper text changed.*
+
+| # | Step | What moved |
+| --- | --- | --- |
+| 6 | Each read is throttled to the least K that keeps the level above holding. | A storm costs the cycle levels at once, and the climb back takes the cycle's own time. The 10 May 2024 storm (a daily range of 993 nT, wider than an 8-slot) took both rates at Boulder to 7; at one a second the cycle was back at 10 after 8.1 days, at one in ten seconds the climb takes 48 days with no miss, and all of the slower read's 22 days at 8 or less fell in the storm's 49. Outside them Boulder drops 0.67 from one rate to the other, as Fredericksburg's 0.71. |
+
+**The moving parts, now.**
+- **A depth at a rate carries its storms.** Where the cycle settles is the field's time in a slot against the cycle's
+  time to win back a level (thirteenth update); a storm adds a cost of its own, the levels it takes at once, paid back
+  at the cycle's own pace. At a tenth of the rate the same storm costs ten times the time.
+- **The rate's own drop, without storms, is alike at two stations.** 0.67 and 0.71 of a level for a tenth of the
+  rate, where a walk would drop 0.83 and a depth set by the range alone would not drop.
+- **Two causes set aside on the field alone.** The slow drift runs the wrong way between the stations; starting off
+  the slot's middle, as the pivot rule leaves the field, shortens its time in a slot by about the same factor at both.
+- **Still open.** Half of the slower read's time at 8 or less comes from misses during the climb back, not looked at;
+  one storm at one station; why the rate's own drop is 0.7 and not another number is not worked.
+- **Thresholds.** The slots' widths, the storm's span against them and the climb back were worked; V2's 0.05 and V5's
+  factor 2 were choices and said so.
+
+**What the ruled text would need, if this were ruled** (offered, held; not ruled). *Reads and Writes* §4 "Whether K is
+too small is physics' to say" ends its measured streams with the depth as the field's and the rate's together. After it
+could come: "A storm takes the cycle down several levels at once and it climbs back at its own pace, ten times slower at
+a tenth of the rate, so a depth read at a rate carries the storms in it; outside a storm two stations drop alike from
+one rate to the other (`runs/byt/byt7.py`)." It would be recorded under R1810. That is Tom's to rule; until then the
+paper stands as ruled.
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous
