@@ -10643,6 +10643,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1852** (25 Dec 2026; Tom, asked whether to record what could fit home's step and add it to §5: "yes"). **The size
+  of a moving thing's own move need not be put in. Two kept places in a row tell it: let the step grow by a share when
+  the side kept is the same as the last, and shrink by a share when it turns. Home then keeps about a seventh farther
+  off than with the best step, for a slow thing and a fast one alike. What is put in is two shares, which have no
+  size. Or home is a thing of the same kind as the one it follows, and has the same step because of that, with its
+  lean put in. Or the thing pushes on the ends of the piece it is in. None of these has been found whole in the world:
+  two atoms on a crystal are the nearest, and their answer comes by shares.** (`plans/fit-step.md`, offered there as
+  R1851, a number taken meanwhile.) On R1845, R1846, R1847 and R1849, whose last open line it answers in part. The
+  first way is classical (Jayant 1970). Computed on made-up streams (`runs/fit-step/check.py`). No new number (R1698).
 - **R1851** (25 Dec 2026; Tom: "if there is a be standard term for j use that instead of j"). **What a read of K
   even places misses, 1 − sinc²(π/2K), is the quantization loss, and no longer J.** It is the standard term for the
   information lost by telling something in slots. J is one of the common letters for the Fisher information, which
@@ -14836,6 +14845,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   heads ("The quantization loss", "The loss in an aggregate", "The loss and the count of facings"), as has "The
   coarse end can be the loss's"; the state page, the claims, `CLAUDE.md`'s short lines and the map follow. No claim
   moved.
+- **R1852 recorded** (25 Dec 2026; Tom: "yes"): *Reads and Writes* §5 "What could fit the step", new, two paragraphs after
+  "One rule for the step"; the first page's step, the end of "A layer that breaks" and the Closing's line on the next read
+  follow; C5.41 new; the state page; both rules files.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
