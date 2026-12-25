@@ -14433,6 +14433,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   for a pair the change of names and the handover at K = 2 are enough, with no density. A second Claude found no step
   wrong; no mathematician has read it. Williams 1969 and Arnold 1979, nearer than anything cited so far, were not
   opened. No ruling, the paper unchanged, no new number (R1698).
+- **A condition put into §5** (25 Dec 2026; Tom: "yes", to putting the missing condition into §5 and claim C5.3;
+  `plans/cauchy-note.md`): only the Cauchy is unchanged by the handover among laws with a density; with the change of
+  names beside the handover, no density is asked. R1649 stands, since its arithmetic includes adding any ratio. *Reads
+  and Writes* §5 "Only the Cauchy" and "With no density asked", C5.3 and C5.31. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

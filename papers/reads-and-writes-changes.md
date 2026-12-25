@@ -1076,3 +1076,8 @@ something set just on a ridge and pushed toward the thing keeps one place of the
 act would take; an ideal forking stream as a picture of the cycle, on another law. What keeps one of K, act after act,
 stays open. A line in the Closing's open questions, C5.29 and C5.30. The first page is unchanged. No new number
 (R1698).*
+
+*25 December 2026: §5 "Only the Cauchy" gives the condition it left out (Tom: "yes", to putting it in): the Cauchy is
+the one law the handover leaves unchanged among laws with a density. "With no density asked", new, says what the
+handover alone also keeps, and that the change of names beside it leaves only the Cauchy. C5.3 changed, C5.31 added.
+Found in writing the Cauchy note. No ruling and no new number (R1698).*

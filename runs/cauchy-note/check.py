@@ -91,3 +91,19 @@ print("   ratio of normals with correlation 0.6 (synthetic) against alpha = -1.2
       f"{max(abs((q <= x).mean() - f(x)) for x in (-1, 0, .6, 1, 3)):.4f}")
 print(f"   s^{r} in place of s: places keep their weights and the exchange, the step is no longer fractional linear;")
 print("      its K = 4 places:", ", ".join(f"{tan(pi*i/8)**r:.4f}" for i in (1, 2, 3)), "against", ", ".join(f"{tan(pi*i/8):.4f}" for i in (1, 2, 3)))
+
+print()
+print("5. The same in the paper's form of the handover, h(s) = (s - 1/s)/2, on both sides of home (its section 5)")
+h = lambda x: sp.simplify((x - 1/x)/2)
+q3 = 1/sp.sqrt(3)
+print("   h(-1/s) - h(s) =", sp.simplify(h(-1/s) - h(s)), "; h(1/sqrt 3) =", h(q3), "; h(-1/sqrt 3) =", h(-q3), "; h at the horizon:", sp.limit((s - 1/s)/2, s, sp.oo))
+def kept(N, names):
+    """Measures kept on the N ratios tan(pi i/N): h is i -> 2i + N/2, the change of names i -> i + N/2."""
+    rows = []
+    for to in [lambda i: 2*i + N//2] + ([lambda i: i + N//2] if names else []):
+        M = sp.zeros(N, N)
+        for i in range(N): M[i, i] -= 1; M[to(i) % N, i] += 1
+        rows.append(M)
+    return N - sp.Matrix.vstack(*rows).rank()
+print("   measures on N ratios kept by h alone:", {N: kept(N, False) for N in (6, 8, 12, 14, 24, 30)})
+print("   and by the change of names as well:  ", {N: kept(N, True) for N in (6, 8, 12, 14, 24, 30)})
