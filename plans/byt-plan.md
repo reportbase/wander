@@ -636,3 +636,98 @@ in it, as long as the climb back lasts: outside the storm the two stations drop 
 
 **What it is not.** One storm at one station; the window is the climb with no miss; Boulder's span outside it is 46
 days.
+
+
+## Run 8 plan: does the field step with the rate as a walk would? (25 Dec 2026, before the run)
+
+*Tom: "Plan the walk test". The question left open when §4's field passage was rewritten under R1810: whether the
+depth steps with the rate as a walk's would, a quarter of log₂ 10 for each tenth. The field's own times in a slot and its
+one-second steps were measured first, on the field alone, with no cycle run (scratch scripts, not committed).*
+
+**Worked first: the law.** The cycle's time to win back level n from n−1 is W(n−1) acts, W(n−1)/r seconds at r acts a
+second, and grows by 4.00 a level (W(8)/W(7) = 79,682/19,920). It settles where the field's time in a slot, T(n), meets
+that time. If T shrinks by a factor b a level, T(n) ∝ b^−n, the settling depth moves with the rate as log r / log(4b),
+by log₂ 10/(2 + log₂ b) for each tenth of the rate. A walk leaves a slot in a time that goes as its width squared,
+b = 4: 3.32/4 = 0.83 a tenth, the same at every level. A swing whose range a slot holds has b without bound there, and
+there the step is 0.
+
+**Worked first: the field.** Over each second half (run 6's data and treatment), the median time to leave a slot from
+a start offset uniformly within it, as the pivot rule leaves the field after a climb, starts each hour:
+
+| | at 12 | 11 | 10 | 9 | 8 |
+| --- | --- | --- | --- | --- | --- |
+| Fredericksburg | 0.25 d | 0.68 d | 4.7 d | 19.1 d | more than half never leave |
+| Boulder, starts outside the storm | 0.22 d | 0.58 d | 10.6 d | 24.5 d | 28.6 d |
+
+The ratio a level is 2.6 to 2.7 from 12 to 11, 7 to 18 from 11 to 10, and 4 to 2.3 from 10 to 9: the daily swing makes
+10 a step, not a walk's even 4. Set against the cycle's times W(n−1)/r at Fredericksburg: 10 holds at one a second (3.7
+days < 4.7) and not at one in two (7.4 > 4.7); 9 holds from one in two to one in twenty (0.9/r days: 18.4 at one in
+twenty < 19.1) and not at one in thirty (27.7 > 19.1); 8 then holds. So the account by time in a slot puts the field's
+drops between one a second and one in two, and between one in twenty and one in thirty, and none between: a staircase
+where a walk steps evenly. The margins are thin (4.7 days against 3.7 and 7.4; 19.1 against 18.4).
+
+**The control.** A walk with the field's own steps: each station's one-second steps in u, shuffled (seed 7) and summed
+from the stretch's first value. Its steps' spread is 0.059 nT at Boulder and 0.31 at Fredericksburg; by the walk's mean
+time from a uniform start, (2/3)(half-width)²/spread², it settles about 10.5 and 9.3 at one a second, near the field.
+The climb to 9 with no miss at one in thirty seconds takes 36.9 days, inside each first half (95 and 129 days).
+
+**Measured.** `runs/byt/byt8.py`: run 6's data and treatment, both stations, the field and its shuffled walk, each read
+at one act in 1, 2, 3, 5, 10, 20 and 30 seconds (`u[::k]`), run 2's cycle; for each, the mean depth over the second
+half, each act's depth held for its k seconds; the least-squares slope of the mean depth on log₁₀ of the rate; D(1/k)
+for the mean at one in k seconds.
+
+**Predictions:**
+
+- **Y1 (the law holds for a walk under this cycle).** On the shuffled walk at both stations the slope is in [0.70,
+  0.96] (0.83; ±0.13 for the levels' discreteness, a choice), its middle drop D(1/2) − D(1/10) is 0.29 or more and its
+  lower drop D(1/10) − D(1/30) is less than 0.70 (a walk's 0.58 and 0.40; the lines as in Y2 and Y3).
+- **Y2 (the field's middle is flat).** At Fredericksburg D(1/2) − D(1/10) is less than 0.29, half a walk's 0.58, where
+  the account gives 0. With D(1) = 9.869 and D(1/10) = 9.158 from run 6, that is D(1/2) below 9.45, where a walk's
+  step would put it at 9.62.
+- **Y3 (the field's lower step is a level).** At Fredericksburg D(1/10) − D(1/30) is 0.70 or more, midway between a
+  walk's 0.40 and the account's one level.
+- **Y4 (run 6 again).** D(1) and D(1/10) for the field are run 6's to the third decimal at both stations.
+
+Boulder's field is measured and printed with no prediction: its storm's climb back at one in thirty seconds would last
+about 145 days, longer than the second half.
+
+**Kills.** Y1: a walk does not step by its law under this cycle, and the test cannot tell the field from a walk. Y2 or
+Y3: the field steps as a walk's would there, and the account by time in a slot fails. Y4: the script is not run 6's.
+
+**What it cannot show.** One station's field for the predictions; the account's margins are thin; the shuffled walk
+keeps the steps' sizes, not their order, so it says what the order does, not which of the field's motions.
+
+### Run 8 (25 Dec 2026)
+
+`python3 -I runs/byt/byt8.py <dir> | diff - runs/byt/run8.txt`, reproduced by diff, on run 5's files. **Y1 and Y4 held;
+Y2 and Y3 were killed. The shuffled walk steps by its law, 0.81 and 0.90 a tenth of the rate. The field at
+Fredericksburg shows no staircase: it steps 0.90 a tenth, as its own shuffled walk does, 0.90. The account by the
+field's median time in a slot, which put the drops at the ends and none between, is wrong there.**
+
+| D(1/k), mean depth over the second half | k = 1 | 2 | 3 | 5 | 10 | 20 | 30 | slope a tenth |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Fredericksburg, field | 9.869 | 9.798 | 9.394 | 9.359 | 9.158 | 8.852 | 8.463 | 0.904 |
+| Fredericksburg, shuffled walk | 9.125 | 8.820 | 8.673 | 8.364 | 8.352 | 7.885 | 7.774 | 0.896 |
+| Boulder, field (no prediction) | 9.912 | 9.695 | 9.492 | 8.995 | 8.914 | 8.252 | 8.117 | 1.271 |
+| Boulder, shuffled walk | 9.946 | 10.051 | 9.767 | 9.538 | 9.183 | 9.167 | 8.839 | 0.806 |
+
+- **Y1 held.** The walk's slopes are 0.806 at Boulder and 0.896 at Fredericksburg, in [0.70, 0.96]; its middle drops
+  0.869 and 0.468, 0.29 or more; its lower drops 0.343 and 0.578, less than 0.70.
+- **Y2 killed.** At Fredericksburg the field's middle drop, D(1/2) − D(1/10), is 0.641, against less than 0.29; D(1/2)
+  is 9.798, not below 9.45. The account said 10 would not hold at one in two seconds (7.4 days against the field's
+  median 4.7); the cycle held it nearly as at one a second, and the drop came between one in two and one in three.
+- **Y3 killed.** The field's lower drop, D(1/10) − D(1/30), is 0.695, against 0.70 or more: by 0.005, and so killed.
+- **Y4 held.** The field's D(1) and D(1/10) are run 6's to the third decimal at both stations.
+
+**Seen after, not predicted.** The walk's own local drops scatter widely about a walk's (middle 0.47 to 0.87 against
+0.58; lower 0.34 to 0.58 against 0.40), so drops over one or two factors of the rate are not where a walk and the field
+part; Y2's and Y3's lines were drawn inside that scatter. The field at Fredericksburg sits 0.69 to 1.00 of a level
+deeper than its walk at each rate (0.74 at one a second), with the same slope. Boulder's field steps 1.27 a tenth
+against its walk's 0.81; its storm's climb back is in each slower read's second half, and no line was set for it.
+
+**What it shows.** At Fredericksburg over one to one in thirty seconds, the field's depth steps with the rate as a
+walk made of its own steps does, 0.90 a tenth beside 0.90, near the law's 0.83, though its time in a slot does not go as
+a walk's level by level. The median time in a slot, set against the cycle's time, does not give the steps.
+
+**What it is not.** One station for the field with no storm in its second half; the walk keeps the steps' sizes, not
+their order; one shuffle; the slope over 1.5 decades of the rate.
