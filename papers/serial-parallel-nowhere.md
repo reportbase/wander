@@ -14509,6 +14509,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   "Many rings" and §15 "Off that ring", new; a row of the first page's table, three of §1's, §2 "One number", §5, §13
   and §15 changed; C13.11 and C15.27 new, C2.28, C5.1, C13.2 and C15.9 changed; the state page's limit; the physics
   paper §8.1, §8.3, §8.4, §8.5, §13.2 and §13.3.
+- **The check behind R1839 read over** (25 Dec 2026; Tom: "yes", to checking the spin passages, asked in two
+  sessions; `plans/spin-one-number.md`, "Found since"; `runs/spin-one-number/mixed.py`): what a later read gives
+  back of a mixed third party depends on the meeting; §15 had ERA's rule, a half-wave plate in one way, worded for
+  all. *Reads and Writes* §15 "What a later read sorts", C15.28. No ruling, no measured point changed, no new number
+  (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

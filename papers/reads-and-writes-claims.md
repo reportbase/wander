@@ -459,6 +459,7 @@ used again.
 | C15.25 | Counted up to four sizes, fractions fall as four paints on one map, while the cull at K = 2 is exact under all four. The four read as one fact was not found. | exact | HTS; HTT | thin | R1618, R1687 | §15 "The cutoff paints, the Cauchy culls" |
 | C15.26 | Euclid's fold ends on every fraction but keeps ds/s, with no total; only the doubling has a density, a total and a whole bit a pass together. | exact | EUC | | R1607, R1630, R1686 | §15 "The fold that ends on a fraction" |
 | C15.27 | A pure third party can be read off the ring of its two states with nothing lost: E² + I² = 1 at every read whose answers come evenly, and square to the ring nothing is told and all the contrast given back. After a fourth party at overlap G that read still gives back √(a² + G²D²), where no pivot on the ring gives more than a once G ≤ a. | exact | `runs/spin-one-number/check.py` | none | R1839 | §15 "Off that ring" |
+| C15.28 | For a mixed third party the later read that gives the pair's whole contrast back depends on how the two were met: with a half-wave plate in one way it is the midline, and the read square to the ring gives back p; with each way turning it, one on and one back, it is the read square to the ring, and the midline gives back the greater of a and p. For a pure one both do, by either meeting. | exact | `runs/spin-one-number/mixed.py` | none | R1839 | §15 "What a later read sorts" |
 
 ### §16. The ground checked
 

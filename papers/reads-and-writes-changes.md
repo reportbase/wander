@@ -1118,3 +1118,8 @@ page's table, §1's table, §2 "One number" and §5 say it too. §15 "Off that r
 read of the third party gives back held for the pivots on one ring only, and were worded as if for every read. C13.11
 and C15.27 new; C2.28, C5.1, C13.2 and C15.9 changed. The physics paper's §8 and §13 are corrected with it. No
 measured result changed and no new number (R1698).*
+
+*25 December 2026: §15 "What a later read sorts" names the meeting its rule for a mixed third party holds for, a
+half-wave plate in one way, and says what another meeting gives ("The meeting counts too", new; the fourth party in a
+paragraph of its own). Found in reading over the check behind R1839 (Tom: "yes"). C15.28 added. No ruling, no measured
+point changed, no new number (R1698).*
