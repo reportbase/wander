@@ -2628,9 +2628,11 @@ It changes no physics. It sorts, and the sort gives four working rules.
   projection of a uniform direction in two dimensions and in three, as if they were filters in sequence, and the sort
   above would place both with the dual hemispherical vantage. But the numbers were written down before the next surveys report, so they
   are a fair test whatever their origin. Planck 2018 gives Ω_m = 0.3153 ± 0.0073 (Planck Collaboration 2020), 0.4σ from
-  1/π; DESI's second data release's BAO alone gives 0.2975 ± 0.0086, 2.4σ below. Against DESI's five-year BAO with Euclid
-  (2027) and Roman's and Rubin's supernovae and growth (2027–2028): if the best combination sits more than 3σ from 1/π,
-  the number is killed.
+  1/π; DESI's second data release's BAO alone gives 0.2975 ± 0.0086, 2.4σ below, and with
+  the CMB, in flat ΛCDM as the prediction has it, 0.3027 ± 0.0036, 4.3σ below (DESI Collaboration 2025). DESI's BAO and
+  the CMB are 2.3σ apart in that model. The test set is DESI's five-year BAO with Euclid (2027) and Roman's and Rubin's
+  supernovae and growth (2027–2028): if the best combination sits more than 3σ from 1/π, the number is killed. By
+  today's best combination it is already past that line (`papers/physics.md` §5.1).
 - **The contrast against the slits' shares.** A double slit with one slit partly covered, recorded photon by photon with
   the shares measured, should lose contrast as sech of the logarithm of the amplitudes' ratio, the same at k and 1/k. The
   duality relation is long tested; what would be the sort's is reading it as a ratio.
@@ -3969,6 +3971,9 @@ Delmerico, J., Cieslewski, T., Rebecq, H., Faessler, M. and Scaramuzza, D. (2019
 Delsarte, P., Goethals, J. M. and Seidel, J. J. (1977). Spherical codes and designs. *Geometriae Dedicata* 6, 363–388.
 
 Deser, S. (1970). Self-interaction and gauge invariance. *General Relativity and Gravitation* 1, 9–18.
+
+DESI Collaboration (2025). DESI DR2 results II: measurements of baryon acoustic oscillations and cosmological
+constraints. arXiv:2503.14738. (The table of results and the sections on flat ΛCDM and dark energy opened.)
 
 Dirac, P. A. M. (1949). Forms of relativistic dynamics. *Reviews of Modern Physics* 21, 392–399.
 

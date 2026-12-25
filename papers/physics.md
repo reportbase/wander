@@ -943,8 +943,21 @@ the rules of §0; neither is a result of this paper yet.*
   R470). `plans/omm-plan.md` asks whether today's geometry gives the share by another route; its stages are not worked.
 - **Against data, as the note states it and as checked here.** Planck 2018 gives Ω_m = 0.3153 ± 0.0073, 0.4σ from 1/π.
   DESI DR2's BAO alone gives 0.2975 ± 0.0086, **2.4σ** below 1/π (the note's "1–2σ" understates it); its Lyα
-  Alcock–Paczyński value, 0.325 ± 0.018, is 0.4σ above. The note's other figures (the combinations, the 2.8–4.2σ
-  preference for w₀w_a) are its own and not rechecked here.
+  Alcock–Paczyński value, 0.325 ± 0.018, is 0.4σ above.
+- **Against DESI and the CMB together it is 4.3σ off** (added 25 December 2026; Tom: "Add the DESI figure"). In flat
+  ΛCDM, which is the prediction's own model, DESI DR2's BAO with the CMB (Planck, with the lensing from Planck and ACT)
+  gives Ω_m = 0.3027 ± 0.0036, **4.3σ** below 1/π. The CMB alone gives 0.3169 ± 0.0065 there, 0.2σ below. DESI's paper
+  finds its BAO and the CMB 2.3σ apart in that model and still holds it valid to combine them. So the number agrees with
+  the CMB and not with the two together, and agreement with one alone is not counted as support (`plans/omm-plan.md`,
+  P3). The note's "1–2σ" for most combinations is wrong in this model. (DESI Collaboration 2025, arXiv:2503.14738, its
+  table of results and its section on flat ΛCDM, opened.)
+- **What that does to it.** The test below drops the number when the best combination sits more than 3σ from 1/π. That
+  line was written for the surveys of 2027–2028 and has not been used on these data, so the number is not marked killed.
+  By today's best combination in its own model it is already past the line.
+- **A match that does not count.** Where dark energy may change with time, the same paper's fit with the CMB and the Dark
+  Energy Survey's supernovae gives 0.3191 ± 0.0056, 0.1σ from 1/π. That fit has w₀ = −0.752 ± 0.057, and w = −1 is part
+  of the prediction. The preference for such a change is DESI's own: 3.1σ with the CMB, and 2.8, 3.8 or 4.2σ with one or
+  another set of supernovae.
 - **Its escape is not yet a prediction.** The note answers w ≠ −1 with an l = 2 back-reaction from structure growth
   (its item M2), not calculated. Until it is, any measured w(z) can be absorbed by it, so its falsification conditions
   (a) and (b) have no content yet. Condition (c), dark energy that clusters, stands as stated.
