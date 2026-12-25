@@ -208,6 +208,8 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   $('c').oninput = function () { var v = +this.value; stop(); halt(); state.c = v; draw(); };
   if (window.matchMedia) window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', draw);
   var rt = 0; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(draw, 120); });
+  // ?rule=buckets opens it on the two buckets, for the list of claims at the top of demos.html (25 Dec 2026)
+  if (new URLSearchParams(location.search).get('rule') === 'buckets') state.rule = 'buckets';
   window.__centre = { state: state, share: share, rules: RULES, edges: edges };
   buttons(); draw();
 })();
