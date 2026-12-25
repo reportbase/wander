@@ -511,7 +511,7 @@ used again.
 | ID | Claim | Kind | Check or source | Searched | Rulings | Where |
 | --- | --- | --- | --- | --- | --- | --- |
 | CL.1 | What is the series' own is the framing and the assembly; the chain and the mechanism were not found, each on a thin search, and are new as assemblies on it; neither gives a new number. | reading | `plans/assembly-claims.md` | thin | R1698, R1716, R1756, R1806 | Closing "What is ours" |
-| CL.2 | One physical prediction is registered, Ω_m = 1/π, its derivation not accepted: 0.4σ from Planck, 2.4σ below DESI DR2, to be killed if more than 3σ off on DESI's five-year data. | open | physics §12.2 | | | Closing "One prediction, and small results" |
+| CL.2 | One physical prediction is registered, Ω_m = 1/π, its derivation not accepted: 0.4σ from Planck, 2.4σ above DESI DR2's BAO alone and 4.3σ above DESI with the CMB in flat ΛCDM; to be killed if more than 3σ off on DESI's five-year data. | open | physics §12.2 | | | Closing "One prediction, and small results" |
 | CL.3 | Small results not found in print: ACT, PRX, GRS, ORB, each from one snippet-depth search, and the Cauchy as the only law unchanged by tangent addition of one fixed rational slope other than 0 and ±1 (four searches). | exact | ACT; PRX; GRS; ORB | one search | | Closing "One prediction, and small results" |
 | CL.4 | The assembly was not found stated for the π-free path, the thumb as a synthesis bridge, and K against the Cauchy. | reading | physics §13.4 | thin | | Closing "Searched for" |
 | CL.5 | The open questions, of relation space, the read and the write first, then those the runs left. | open | | | R1659, R1698, R1713, R1783, R1805 | Closing "Open questions" |

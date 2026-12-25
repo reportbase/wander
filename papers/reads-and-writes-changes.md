@@ -1405,6 +1405,11 @@ thing that moves where few places are kept. It is so with every place there, cou
 much the same bits a read under all twelve laws, with a strict to and fro the exception. The reason is worked. C5.49
 new, C5.46 and the state page brought to it. No new number (R1698).*
 
+*25 December 2026: DESI's combined figure beside Ω_m = 1/π (Tom: "Add the DESI figure"). DESI DR2 with the CMB, in flat
+ΛCDM, gives 0.3027 ± 0.0036, 4.3σ below 1/π. It is in `papers/physics.md` §5.1 in full, and in a line in the Closing,
+the physics part's §12.2 and CL.2, which had 1/π below DESI's figure and not above it. The kill line, set for the
+surveys of 2027–2028, is unchanged, and the number is not marked killed. No new number (R1698).*
+
 *25 December 2026: R1861 recorded (Tom: "Record the wall"). §5 "Home as a wall" is new, after "A step that grows": if
 home is a wall and what comes from the thing stays on the side it fell and pulls, the wall tells the side and keeps
 the pushes. The crest of an ice sheet has nearly this, and nothing was found with all the parts. The open question on
