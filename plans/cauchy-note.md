@@ -22,7 +22,7 @@ about one ratio.*
 
 - **The paper leaves out a condition.** §5 "Only the Cauchy" and C5.3 (R1649) say the Cauchy is the one law the handover
   leaves unchanged. That holds among laws with a density. Without one the handover alone also keeps all the weight at
-  home, and laws like the one below. Not changed in the paper; for Tom.
+  home, and laws like the one below. Put right in the paper on 25 December (Tom: "yes").
 - **What puts it right.** With the turn by π/K beside the handover no density is needed, and at K = 2 that turn is the
   change of names, b/a to −a/b. So for a pair the change of names and the handover at K = 2 leave only the Cauchy. The
   reader saw that half the step was enough.

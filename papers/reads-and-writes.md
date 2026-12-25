@@ -1758,11 +1758,20 @@ series'.
   s^σ, which keeps home, the nexus and the exchange, parts them at K = 1024 when σ = 1 ± 1/128. In all 27 laws tried,
   the parting came at the first power of 2 past 1/2δ or the next.
 
-So keeping home, the nexus and the exchange is not enough; the Cauchy's weight is. The uniqueness is classical: the
-Cauchy is the one law the handover leaves unchanged (Chin, Jung and Markowsky 2019, Lemma 6; Umeno 1998; Aaronson
-1978). The criterion at finite K and its band are the series' own statements; they were not searched for. UNQ's first
+So keeping home, the nexus and the exchange is not enough; the Cauchy's weight is. The uniqueness is classical:
+among laws with a density, the Cauchy is the one the handover leaves unchanged (Chin, Jung and Markowsky 2019, Lemma 6;
+Umeno 1998; Aaronson 1978). The criterion at finite K and its band are the series' own statements; they were not searched for. UNQ's first
 run put the criterion at K, not K/2, and was killed where a middle strayed into its sibling's slot without parting the
 routes.
+
+**With no density asked.** The handover alone is then not enough. It also leaves unchanged all the weight at the
+horizon, half of it at each of 1/√3 and −1/√3, and laws with no weight at any one place whose bits are fair and lean on
+each other. The change of names, s ↦ −1/s, is what is missing: a law that it and the handover both leave unchanged is
+the Cauchy. It takes each ratio to one on the other side of home, and the handover lays the two on one place, h(−1/s) =
+h(s). So which side is kept is fair, whatever comes after it, and the handover carries that to every bit: the bits are
+fair and independent, which is the Cauchy. Exact on cases (`runs/cauchy-note/check.py`), with the proof in
+`papers/cauchy-note.pdf` for the handover's other form, s ↦ 2s/(1 − s²), which is h followed by the change of names. Ten
+web searches did not find it stated, and it may well be known.
 
 **The Cauchy as a number system.** On ratios the cycle is arithmetic (R1649). Writing a ratio as w = (1 + is)/(1 −
 is), eight cycles read a byte, w ↦ ±w²⁵⁶; adding two ratios by tangent addition adds their positions mod 1 with

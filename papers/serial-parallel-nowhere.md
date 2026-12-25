@@ -13710,6 +13710,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The chain brought up to date an eighth time** (25 Dec 2026; Tom: "yes", to updating the chain;
+  `plans/written-levels.md`): after NTS runs 3 and 4; steps 1 and 6 moved (the K = 2 read's edge, the nexus, met by a
+  cycle reading in halvings from the join; the depth on the law across the nexus); what a cycle has of the nexus is the
+  stage's edge, not the balance; a sentence offered for *Reads and Writes* §3 "The thumb ends at the nexus", under
+  R1677; held, not ruled; no paper text changed.
 - **NTS run 4, the moved mark: all four held** (24 Dec 2026; Tom: "yes", to testing whether moving the pivot's first
   place moves the mark; `plans/nts-plan.md`, `runs/nts/nts4.py`, `run4.txt`; predictions committed first, 3421359): run
   3's streams read by two cycles, the pivot starting at ½ and at u(L = 1); the nexus an edge of the kept slot and its
@@ -14444,9 +14449,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   for a pair the change of names and the handover at K = 2 are enough, with no density. A second Claude found no step
   wrong; no mathematician has read it. Williams 1969 and Arnold 1979, nearer than anything cited so far, were not
   opened. No ruling, the paper unchanged, no new number (R1698).
+- **A condition put into §5** (25 Dec 2026; Tom: "yes", to putting the missing condition into §5 and claim C5.3;
+  `plans/cauchy-note.md`): only the Cauchy is unchanged by the handover among laws with a density; with the change of
+  names beside the handover, no density is asked. R1649 stands, since its arithmetic includes adding any ratio. *Reads
+  and Writes* §5 "Only the Cauchy" and "With no density asked", C5.3 and C5.31. No new number (R1698).
 - **R1836 recorded** (24 Dec 2026; Tom: "yes"): *Reads and Writes*' first page, "Put in for the write" and a row of
   its table; §5 "What the next read is", with "What each needs" new; a line of the Closing's open questions; C0.4,
-  C5.22 and C5.31; the state page's premise for the write.
+  C5.22 and C5.32; the state page's premise for the write.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

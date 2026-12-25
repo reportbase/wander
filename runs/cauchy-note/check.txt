@@ -24,3 +24,8 @@
    ratio of normals with correlation 0.6 (synthetic) against alpha = -1.2, largest gap in the distribution function at 5 points: 0.0007
    s^3 in place of s: places keep their weights and the exchange, the step is no longer fractional linear;
       its K = 4 places: 0.0711, 1.0000, 14.0711 against 0.4142, 1.0000, 2.4142
+
+5. The same in the paper's form of the handover, h(s) = (s - 1/s)/2, on both sides of home (its section 5)
+   h(-1/s) - h(s) = 0 ; h(1/sqrt 3) = -sqrt(3)/3 ; h(-1/sqrt 3) = sqrt(3)/3 ; h at the horizon: oo
+   measures on N ratios kept by h alone: {6: 2, 8: 1, 12: 2, 14: 3, 24: 2, 30: 5}
+   and by the change of names as well:   {6: 0, 8: 0, 12: 0, 14: 0, 24: 0, 30: 0}
