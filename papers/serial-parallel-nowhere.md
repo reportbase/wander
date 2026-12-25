@@ -14514,6 +14514,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   back of a mixed third party depends on the meeting; §15 had ERA's rule, a half-wave plate in one way, worded for
   all. *Reads and Writes* §15 "What a later read sorts", C15.28. No ruling, no measured point changed, no new number
   (R1698).
+- **Essay 64, The slider with no end** (25 Dec 2026; Tom: "write an essay on what the slider taught";
+  `papers/essays/64-the-slider-with-no-end.md`; the page `no-end.html`). Far out a doubling of the amount costs one bit,
+  so 10¹⁰⁰ takes 336 bits at K = 8, about its digits in twos (333); the handover goes on from the last place alone, but
+  the amount asks for the record by either way (R1836); held as a pair the record goes to 1,020 bits where a place held
+  as a part of the ring runs out at 54; a read leaves a place, and the number shown for it is the page's choice. What
+  keeps a place is brought from outside the page, so it says nothing of that question (R1835). No ruling, no new number
+  (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
