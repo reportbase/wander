@@ -143,6 +143,11 @@ tries it on cases. Build: `pdflatex` twice, in `papers/`; change the two togethe
 streams").* How many of a read's K slots a and b can land in when they come in n whole parts between them: 4 of 8 for
 3 parts, all 8 from 11. For §3 "Where a stream comes in parts" (R1843).
 
+*`plans/what-pushes.md`, `runs/what-pushes/check.py` (25 Dec 2026, Tom: "Look for the push"): what could give home a like
+push toward the thing at each read, and keep it (R1859's gap). A wall does both, if what arrives stays on the side it fell
+and pulls. It need not be a perfect one. The crest of an ice sheet has nearly this, but is not told when it has passed a
+thing, and its step does not grow. A wording is offered.*
+
 *`plans/growing-step.md`, `runs/growing-step/check.py` (25 Dec 2026, Tom: "Look for a growing step"): something whose step
 grows when it goes the same way twice (R1858's gap). A thing held by contacts of many strengths, under a push that adds
 up, goes by 1, 3, 5, 7 and starts small on a turn, Rayleigh's law, met in some of the iron in rock. It follows a thing
