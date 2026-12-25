@@ -177,7 +177,7 @@ is worked out, and what is open. The open cells are where to push.
 | **Nothing keeps a place** | Reads, with no record, no order and no cycle. | §4, §5; by definition | What does the keeping in general (R1713). |
 | **A place kept, and the next read not taken from it** | A row of reads that stand alone. With their homes set beforehand, n of them tell a thing that holds still on a pair's ring to log₂ nK bits at most, where what is kept, setting each next read, gives a bit a read or more, without end. | §5, "What the next read is" (R1831); exact | What makes a next read start from what was kept, in general. A grain of dust and a layer that breaks each do it by a law of their own (§5; R1846, R1849). |
 | **K not free to change** from read to read | The step fitted in its place. At K = 2, each step half way between the last and the most the thing can move tells it, by the widest it can be out, as well as the whole record does, but that most is put in, or two shares are. | §5, "One rule for the step", "What could fit the step" (R1847, R1852); exact, the shares computed | What holds K where it is, for a thing. |
-| **Places not as wide as home's last step**, but f times as wide | The same cycle, with a loss of about f²/12 of what the move takes for a small f, and somewhat more for a larger: at f = ½ about a fifth of what it is at 1. From f = 1.6 on, K never leaves 2 once it is there. | §5, "K from home's last step" (R1854); computed | What in the world makes a next read's places as wide as a step, or any part of one. |
+| **Places not as wide as home's last step**, but f times as wide | The same cycle, with a loss of about f²/12 of what the move takes for a small f, and somewhat more for a larger: at f = ½ about a fifth of what it is at 1. From f = 1.6 on, K never leaves 2 once it is there. | §5, "K from home's last step" (R1854); computed | What in the world makes a next read's places a part of home's own step. Ripples under a wave are a fixed part of the water's stroke, which is not home's (§5, "Ripples under a wave"; R1855). |
 | **The last place alone kept, and nothing stretched** | Homes that go half a slot to and fro, 2K places at most. A thing that holds still on a pair's ring is told to log₂ 2K bits by the second read and no better after. One that moves a sixth of a slot or more a read is told to a width at most twice what the whole record gives. | §5, "What the next read is", "How much of the record is enough" (R1836, R1845); exact | With home's last step kept too, one rule tells either kind as the whole record does, by the widest it can be out (§5, "One rule for the step"; R1847). What in the world takes each step half way to the thing's own move, or stretches a place. A grain of dust makes a step that is always the same (§5, "A grain of dust"; R1846), and a layer that breaks at its middle one that halves (§5, "A layer that breaks"; R1849). |
 | **No sharp answer**, the place a thing is in kept only more often than another | All that is said of the read. For a thing that moves, the same one step, the spread of its moves, where a read tells only the side of home. Of a thing that holds still, no bit at every read: what is left falls as the root of the number of reads, by steps that shrink as one over the act. The stretch soon runs out. The quantization loss is the least a read misses, and no longer all it misses. | §5, "An answer that leans" (R1848); the step exact in the sense given there, the rest computed or classical | How one answer comes to be left when it leans (§15). |
 | **A place kept in part** | A share of a write, held between the two that met. | §4 (R1750); quantum mechanics put in | How one answer comes to be left. |
@@ -2000,8 +2000,34 @@ that rests nine in ten misses 5.4 M. The K found is the cycle's, on that thing, 
 coding (Jayant 1973), and so is that such a width settles where each value is not told by the ones before (Goodman and
 Gersho 1974; both read of in search summaries only). This is that, with the number how many places home went. That
 choice, and a loss at one part of the move, were not found stated, on five searches of summaries, which is thin
-(R1806). Nothing in the world was looked for that does it, the streams were made for it and are no evidence about the
-world, and there is no new number (R1698; `runs/find-k/check.py`; `runs/find-k/second.py`; `plans/find-k.md`).
+(R1806). What in the world does a part of it is in the next passage. The streams were made for it and are no evidence
+about the world, and there is no new number (R1698; `runs/find-k/check.py`; `runs/find-k/second.py`;
+`plans/find-k.md`).
+
+**Ripples under a wave** (R1855). Is there anything in the world whose places are as wide as its last step? The rule
+above asks for three things together: a place is kept and home goes to it, the next places are as wide as a step
+because of that step, and the step is home's. The second is met nearly to the letter. A wave moves the water at the
+bottom to and fro, and the sand lies in ripples. While the wave is not too strong for the grain, their width is a
+fixed part of the water's whole stroke, about 0.65 of it (Miller and Komar 1980, as cited in Wiberg and Harris 1994),
+whatever the grain or the beat. The stroke is what makes it so, by the eddy it leaves behind each crest. And let the
+stroke fall far enough, and a new ripple grows between each two of the old, so each hollow becomes two (Hansen and
+others 2001). That is K doubling.
+
+*What is missing* is that the stroke is the wave's. Which hollow a grain lies in changes nothing about the next
+stroke, so the width follows a step, and the step follows nothing that is kept. It is no cycle. Were the step home's,
+sand's way would do. In one sand the ripples held while they were 0.565 to 0.725 of the stroke, and past either end
+some were made or lost (Andersen and others 2002). Places held so, inside that band of home's step, settle at a loss
+of 0.036 to 0.039 of what the move takes, for four ways of moving, and 0.035 to 0.039 with a new width at every read
+(computed, on streams made for it). So the ratio need be neither 1 nor held exactly.
+
+*Others have a part.* Two rough faces of broken rock have no size of their own over a wide range, and after a slip the
+gap between them has a pattern as wide as the slip, in proportion (Auradou and others 2006). There the step is the
+faces' own, but it goes with the push and not to a place kept. The columns of cooled lava are as wide, in proportion,
+as the steps their cracks went in by (Goehring and Morris 2008, the abstract), but how fast the lava cooled set both.
+So a width that follows a step asks for little, since a stroke leaves a mark as long as itself where the stuff has no
+size of its own near that length. The loop is the hard part, as in "What could fit the step". None of this shows that
+anything finds its K so, or that the world is made of cycles (R1745), and sand stops at its grain. It rests on eight
+searches, with one paper read and two read in part (`runs/step-wide/check.py`; `plans/step-wide.md`).
 
 **A turn gone through again** (R1832). No move stretches a place, but a turn can be gone through more than once. Say
 something turns by t at each go, alike every time, and begins at a known home. After K goes it stands at t ⊕ t ⊕ … ⊕
@@ -5462,7 +5488,7 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
   that holds still, until its pieces are too short to break (R1849). A thing that moves can have its own move told by
   two kept places in a row, or give it by being of home's kind or by pushing on the ends of its piece, but none of
   these was found whole in the world (R1852). Where K may change none of that is needed, if the next read's places are
-  as wide as home's last step (R1854). What in the world would make them so was not looked for. A sharp answer is not
+  as wide as home's last step (R1854). Ripples under a wave have a width that is a fixed part of the last stroke, but the stroke is the wave's; nothing was found where such a step is home's, going to a place kept (R1855). A sharp answer is not
   wanted there (R1848). A cycle needs such a step as much as the keeping. One thing can do both, a home that is drawn
   to the thing (§5; R1833), but only as deep as one read, and with no place of the K kept at each act. Something
   falling from a ridge keeps one of the K, but once, and it has to be set there finely (§5; R1835).

@@ -1329,3 +1329,8 @@ the condition"). The paper had it already, and nothing in it is changed.*
 settles at is told by its own time to win back the level below, not by the day: read once a second over half a year and
 more, the field holds it near 10, a level shallower than at ten a second, the two rates read in different months (BYT
 run 5). C4.32 added. The state page is unchanged: no premise, limit or item for Tom moved. No new number (R1698).*
+
+*25 December 2026: R1855 recorded (Tom: "Record and add it"). §5 "Ripples under a wave" is new, after "K from home's
+last step": sand under waves has places a fixed part of the last stroke wide, but the stroke is the wave's, so it is a
+part of R1854's rule and no cycle. The first page's row for places not as wide as the step, and the open question,
+point to it. C5.44 is new. No premise moved; no new number (R1698).*
