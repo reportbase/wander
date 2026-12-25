@@ -90,6 +90,11 @@ tries it on cases. Build: `pdflatex` twice, in `papers/`; change the two togethe
 streams").* How many of a read's K slots a and b can land in when they come in n whole parts between them: 4 of 8 for
 3 parts, all 8 from 11. For §3 "Where a stream comes in parts" (R1843).
 
+*`plans/step-wide.md`, `runs/step-wide/check.py` (25 Dec 2026, Tom: "Look for it"): whether anything in the world has
+places as wide as its last step (R1854). Sand under waves makes hollows a fixed part of the water's stroke, and cuts them
+in two when the stroke falls, but the stroke is the wave's. Rough rock, lava's columns and lightning each have a part.
+None does the whole. A wording is offered and not yet ruled.*
+
 *`plans/section-5-cold.md`, `runs/section-5-cold/check.py` (25 Dec 2026, Tom: "yes, read section 5 cold"): §5's
 passages on the write read by a Claude new to them. The algebra holds; m is used for the most a thing can move and for
 the spread of its moves, and thirteen smaller points, two of them about the world (the grain, the layer), with a
