@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>One home, many rings</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages; gold marks the nexus alone. The page carries no text: the account is the
+   paper's, section 13, "Many rings", and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+#ball { touch-action: none; cursor: grab; user-select: none; -webkit-user-select: none; }
+.bars { display: flex; flex-direction: column; justify-content: space-evenly; gap: 12px; } .row { display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 10px; align-items: center; }
+.row > svg { width: 74px; } #every { cursor: pointer; touch-action: pan-y; }
+/* on a narrow screen the ball comes first, the three bars under it, then the controls */
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 10px; } .duo { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  #ball { max-height: 300px; } .controls { order: 0; } .late { order: 2; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>One home, many rings</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="ctl"><span id="lp">Phase</span><div class="seg" id="segP" role="group" aria-labelledby="lp"><button type="button" data-v="held">Held</button><button type="button" data-v="free">Let go</button></div></div>
+    <div class="ctl"><span id="lg">Turn</span><div class="seg" role="group" aria-labelledby="lg"><button type="button" id="bPlay">Stop</button></div></div>
+  </div>
+
+  <div class="duo">
+    <div class="figure"><svg id="ball" viewBox="0 0 400 392" role="img" aria-label="Every way a spin can stand, as places on a ball: home in blue at the top, the one place across in red at the foot, and the rings that join them, one for each phase. Two ways stand on it, a dark dot and a grey one, each with its ring. Drag a dot to move it, or the ball to turn it"></svg></div>
+    <div class="figure bars">
+      <div class="row"><svg id="i0" viewBox="0 0 74 40" aria-hidden="true"></svg><div id="b0"></div></div>
+      <div class="row"><svg id="i1" viewBox="0 0 74 40" aria-hidden="true"></svg><div id="b1"></div></div>
+      <div class="row"><svg id="i2" viewBox="0 0 74 40" aria-hidden="true"></svg><div id="b2"><svg id="third" viewBox="0 0 420 62" role="img" aria-label="How the dark one stands to the grey one. The two marks under it are where it would be if they stood on one ring"></svg></div></div>
+    </div>
+  </div>
+  <div class="figure late"><svg id="every" tabindex="0" role="slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="How the dark one stands to the grey one, for five shares of the dark one, a row each, with the phase between them going once round from left to right. Where the two are on one ring is marked under it. Press a place to go there"></svg></div>
+</main>
+
+<script src="divider.js"></script>
+<script>
+(function () {
+  'use strict';
+  // ONE HOME, MANY RINGS (25 Dec 2026, Tom: "continue making demos for the harder to understand claims and concepts of the papers.").  R1839.
+  // How one pure state of a spin stands to one other is one number, whatever the phases, and all its states together take two.  Drawn on the known ball (Bloch), the
+  // home is at the top and the one place across is at the foot.  From home, a and b stand on many rings, one for each phase, and a phase and its opposite are one ring.  All of them
+  // share the home and the place across, and nothing else.
+  // Two ways stand here, a dark dot and a grey one.  The first two bars are how each stands to home, a in blue and b in red, and they do not ask which ring.  The third is how the dark one
+  // stands to the grey.
+  //   Phase held: both on one ring.  Then the third follows from the other two by the turn, and it is on one of the two marks: one mark if they are on one side of home, the other if they are on both.
+  //   Let go: the dark one is carried round from ring to ring.  Its own bar and the grey one's stay just as they were, and the third goes anywhere between the marks.
+  // So the sizes alone do not say which ring, and no turn composes them (the two marks are |s - t| and s + t taken by the turn, in shares).  Every way the spin can stand is all the rings together, and never one relation
+  // space.  The gold marks are where a and b are equal, one on each half of a ring.
+  // Quantum mechanics is put in: Born's weight, (1 + p.q)/2 for two places on the ball.  Never the arrangement of directions in space, where a home has a whole ring of places across.
+  // The mathematics is classical, checked in runs/spin-one-number/check.py, item 2.  A demonstration, never evidence.
+  var $ = function (id) { return document.getElementById(id); }, css = function (v) { return 'var(' + v + ')'; }, f1 = function (x) { return x.toFixed(1); }, TAU = 2 * Math.PI;
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches, q = new URLSearchParams(location.search);
+  // each way is its share of b from home, and its phase, a part of once round
+  var st = { hold: 'free', b: [0.3, 0.6], phase: [0.06, 0], yaw: 0.9, tilt: 0.32, on: false, held: -1 }, INK = ['--fg', '--line'];
+  function place(b, ph) { var c = 1 - 2 * b, s = 2 * Math.sqrt(b * (1 - b)); return [s * Math.cos(TAU * ph), s * Math.sin(TAU * ph), c]; }
+  function dot(u, v) { return u[0] * v[0] + u[1] * v[1] + u[2] * v[2]; }
+  function between(b, c, ph) { return (1 - dot(place(b, ph), place(c, 0))) / 2; }                         // the share of b that the one has with the other for its home
+  function marks() { return [between(st.b[0], st.b[1], 0), between(st.b[0], st.b[1], 0.5)]; }
+  function gap() { var d = (st.phase[0] - st.phase[1]) % 1; return d < 0 ? d + 1 : d; }
+
+  // ── THE BALL ──
+  var B = $('ball'), CX = 200, CY = 196, RAD = 168;
+  function seen(p) { var cy = Math.cos(st.yaw), sy = Math.sin(st.yaw), u = -p[0] * sy + p[1] * cy, d = p[0] * cy + p[1] * sy, ce = Math.cos(st.tilt), se = Math.sin(st.tilt); return [CX + RAD * u, CY - RAD * (p[2] * ce - d * se), d * ce + p[2] * se]; }
+  function world(x, y, back) { var u = (x - CX) / RAD, v = (CY - y) / RAD, r = Math.hypot(u, v); if (r > 0.999) { u *= 0.999 / r; v *= 0.999 / r; } var w = Math.sqrt(Math.max(0, 1 - u * u - v * v)) * (back ? -1 : 1), ce = Math.cos(st.tilt), se = Math.sin(st.tilt), z = v * ce + w * se, d = w * ce - v * se, cy = Math.cos(st.yaw), sy = Math.sin(st.yaw); return [d * cy - u * sy, d * sy + u * cy, z]; }
+  // a curve on the ball, its far half pale
+  function curve(at, n, ink, w, show) { var P = []; for (var i = 0; i <= n; i++) P.push(seen(at(i / n))); var near = '', far = '', was = null; P.forEach(function (p, i) { if (!i) { was = p[2] >= 0; return; } var f = p[2] >= 0, s = f1(p[0]) + ' ' + f1(p[1]), a = 'M' + f1(P[i - 1][0]) + ' ' + f1(P[i - 1][1]) + 'L' + s; if (f || was) near += (near && was && f && i > 1 ? 'L' + s : a); if (!f || !was) far += (far && !was && !f && i > 1 ? 'L' + s : a); was = f; });
+    var o = function (d, op) { return d ? '<path d="' + d + '" fill="none" stroke="' + css(ink) + '" stroke-width="' + w + '" stroke-linecap="round" stroke-linejoin="round" opacity="' + op + '"/>' : ''; }; return [o(far, 0.28 * show), o(near, show)]; }
+  function ring(ph) { return function (t) { var a = TAU * t, x = Math.sin(a), z = Math.cos(a); return [x * Math.cos(TAU * ph), x * Math.sin(TAU * ph), z]; }; }
+  function spot(p, r, ink) { var s = seen(p); return [s[2], '<circle cx="' + f1(s[0]) + '" cy="' + f1(s[1]) + '" r="' + r + '" fill="' + css(ink) + '" stroke="' + css('--panel') + '" stroke-width="3" opacity="' + (s[2] < -0.02 ? 0.55 : 1) + '"/>']; }
+  function drawBall() { var far = '', near = '', add = function (c) { far += c[0]; near += c[1]; }, p = place(st.b[0], st.phase[0]), r = place(st.b[1], st.phase[1]), i;
+    for (i = 0; i < 8; i++) add(curve(ring(i / 16), 72, '--line', 1.2, 0.5));
+    add(curve(function (t) { return [Math.cos(TAU * t), Math.sin(TAU * t), 0]; }, 72, '--line', 1.2, 0.5));
+    add(curve(ring(st.phase[1]), 90, INK[1], 4, 1)); add(curve(ring(st.phase[0]), 90, INK[0], 4, 1));
+    var c = Math.max(-1, Math.min(1, dot(p, r))), w = Math.acos(c), g = Math.sin(w); if (g > 1e-3) { var on = curve(function (t) { var a = Math.sin((1 - t) * w) / g, b = Math.sin(t * w) / g; return [a * p[0] + b * r[0], a * p[1] + b * r[1], a * p[2] + b * r[2]]; }, 40, '--fg', 3, 1); add([on[0].replace('/>', ' stroke-dasharray="1 8"/>'), on[1].replace('/>', ' stroke-dasharray="1 8"/>')]); }
+    var gold = [0, 1].map(function (k) { return [0, 0.5].map(function (h) { var s = seen([Math.cos(TAU * (st.phase[k] + h)), Math.sin(TAU * (st.phase[k] + h)), 0]); return '<g opacity="' + (s[2] < 0 ? 0.4 : 1) + '">' + DIVIDER.nexus(s[0], s[1], 7) + '</g>'; }).join(''); }).join('');
+    var dots = [spot([0, 0, 1], 11, '--a'), spot([0, 0, -1], 11, '--b'), spot(r, 10, INK[1]), spot(p, 10, INK[0])].sort(function (a, b) { return a[0] - b[0]; }).map(function (d) { return d[1]; }).join('');
+    B.innerHTML = '<circle cx="' + CX + '" cy="' + CY + '" r="' + RAD + '" fill="' + css('--faint') + '" opacity="0.55"/>' + far + near + '<circle cx="' + CX + '" cy="' + CY + '" r="' + RAD + '" fill="none" stroke="' + css('--line') + '" stroke-width="1.5"/>' + gold + dots; }
+
+  // ── THE THREE BARS: a + b = 1 in each ──
+  [['--a', '--fg'], ['--a', '--line'], ['--line', '--fg']].forEach(function (c, i) { $('i' + i).innerHTML = '<path d="M16 20H58" stroke="' + css('--fg') + '" stroke-width="3" stroke-dasharray="1 7" stroke-linecap="round"/><circle cx="14" cy="20" r="9" fill="' + css(c[0]) + '"/><circle cx="60" cy="20" r="9" fill="' + css(c[1]) + '"/>'; });
+  var bars = [0, 1].map(function (k) { return DIVIDER.scroll($('b' + k), function () { return st.b[k]; }, function (x) { st.b[k] = x; draw(); drawEvery(); }); });
+  function third() { var W = $('b2').clientWidth < 560 ? 420 : 860, w = W - 24, X = function (b) { return 12 + w * (1 - b); }, d = X(between(st.b[0], st.b[1], gap())), m = marks().map(X); $('third').setAttribute('viewBox', '0 0 ' + W + ' 62');
+    $('third').innerHTML = '<rect x="12" y="10" width="' + w + '" height="32" fill="' + css('--b') + '"/><rect x="12" y="10" width="' + f1(d - 12) + '" height="32" fill="' + css('--a') + '"/><path d="M' + f1(m[0]) + ' 50H' + f1(m[1]) + '" stroke="' + css('--hair') + '" stroke-width="5"/>' + m.map(function (x) { return '<path d="M' + f1(x) + ' 43V59" stroke="' + css('--fg') + '" stroke-width="3.5" stroke-linecap="round"/>'; }).join('') + '<path d="M' + f1(d) + ' 6V46" stroke="' + css('--fg') + '" stroke-width="4" stroke-linecap="round"/>'; }
+
+  // ── EVERY PHASE, FOR FIVE SHARES ──
+  var E = $('every'), ROWS = 5, W = 860, LEFT = 64, BAND = 44, GAP = 10, TOPS = 4; E.innerHTML = '<g></g><g></g>';
+  function share(r) { return (2 * r + 1) / (2 * ROWS); }
+  function EX(ph) { return LEFT + (W - LEFT - 10) * ph; }
+  function drawEvery() { W = E.parentNode.clientWidth < 560 ? 420 : 860; BAND = W > 500 ? 44 : 36; var o = '', H = TOPS + ROWS * (BAND + GAP), N = 60; E.setAttribute('viewBox', '0 0 ' + W + ' ' + (H + 24));
+    for (var r = 0; r < ROWS; r++) { var y = TOPS + r * (BAND + GAP), b = share(r), L = []; o += '<rect x="4" y="' + y + '" width="' + (LEFT - 22) + '" height="' + BAND + '" fill="' + css('--b') + '"/><rect x="4" y="' + y + '" width="' + f1((LEFT - 22) * (1 - b)) + '" height="' + BAND + '" fill="' + css('--a') + '"/>'; for (var i = 0; i <= N; i++) L.push(f1(EX(i / N)) + ' ' + f1(y + BAND * between(b, st.b[1], i / N)));
+      o += '<rect x="' + LEFT + '" y="' + y + '" width="' + (W - LEFT - 10) + '" height="' + BAND + '" fill="' + css('--b') + '"/><path d="M' + L.join('L') + 'L' + EX(1) + ' ' + (y + BAND) + 'H' + LEFT + 'Z" fill="' + css('--a') + '"/>'; }
+    [0, 0.5, 1].forEach(function (p) { var x = EX(p); o += '<path d="M' + f1(x) + ' ' + H + 'v5" stroke="' + css('--line') + '" stroke-width="2"/><circle cx="' + f1(x) + '" cy="' + (H + 14) + '" r="7" fill="none" stroke="' + css('--line') + '" stroke-width="3"/>'; }); E.children[0].innerHTML = o; now(); }
+  function now() { var x = EX(gap()), r = Math.max(-0.5, Math.min(ROWS - 0.5, st.b[0] * ROWS - 0.5)), y = TOPS + BAND / 2 + r * (BAND + GAP); E.children[1].innerHTML = '<path d="M' + f1(x) + ' 0V' + (TOPS + ROWS * (BAND + GAP)) + '" stroke="' + css('--fg') + '" stroke-width="2"/><circle cx="' + f1(x) + '" cy="' + f1(y) + '" r="7" fill="' + css('--fg') + '" stroke="' + css('--panel') + '" stroke-width="2.5"/>'; E.setAttribute('aria-valuenow', Math.round(100 * gap())); }
+
+  // ── THE CONTROLS ──
+  function draw() { drawBall(); bars[0](); bars[1](); third(); now(); }
+  // on one ring: the grey one's phase or its opposite, whichever is nearer
+  function near(ph) { var d = ph - st.phase[1]; return st.phase[1] + Math.round(2 * d) / 2; }
+  function hold(v) { st.hold = v; Array.prototype.forEach.call($('segP').querySelectorAll('button'), function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === v)); }); if (v === 'held') st.phase[0] = near(st.phase[0]); $('bPlay').disabled = v === 'held'; draw(); }
+  $('segP').addEventListener('click', function (e) { var v = e.target.dataset.v; if (v) { hold(v); if (v === 'free' && !st.on && !calm) run(true); } });
+  $('bPlay').addEventListener('click', function () { run(!st.on); });
+  var last = 0; function tock(t) { if (!st.on) return; if (last && st.hold === 'free' && st.held < 0) { st.phase[0] = (st.phase[0] + Math.min(60, t - last) / 9000) % 1; drawBall(); third(); now(); } last = t; requestAnimationFrame(tock); }
+  function run(yes) { st.on = yes; last = 0; $('bPlay').textContent = yes ? 'Stop' : 'Play'; if (yes) requestAnimationFrame(tock); }
+  // a dot dragged goes over the ball, or along its ring where the phase is held; the ball dragged turns
+  (function () { var at = null, back = false, pt = function (e) { var m = B.getScreenCTM(); return [(e.clientX - m.e) / m.a, (e.clientY - m.f) / m.d]; };
+    B.addEventListener('pointerdown', function (e) { var p = pt(e), best = 30; st.held = -1; [0, 1].forEach(function (k) { var s = seen(place(st.b[k], st.phase[k])), d = Math.hypot(s[0] - p[0], s[1] - p[1]) + (s[2] < 0 ? 6 : 0); if (d < best) { best = d; st.held = k; back = s[2] < 0; } }); at = p; try { B.setPointerCapture(e.pointerId); } catch (_) {} e.preventDefault(); });
+    B.addEventListener('pointermove', function (e) { if (!at) return; var p = pt(e), k = st.held; if (k < 0) { st.yaw -= (p[0] - at[0]) / RAD; st.tilt = Math.max(-1.4, Math.min(1.4, st.tilt + (p[1] - at[1]) / RAD)); at = p; drawBall(); return; }
+      if (Math.hypot(p[0] - CX, p[1] - CY) > RAD) back = false; var w = world(p[0], p[1], back), ph = Math.atan2(w[1], w[0]) / TAU; st.b[k] = Math.max(0.002, Math.min(0.998, (1 - w[2]) / 2)); if (Math.hypot(w[0], w[1]) > 0.02) { if (st.hold === 'held') { if (k) { var was = st.phase[0] - st.phase[1]; st.phase = [ph + was, ph]; } else st.phase[0] = near(ph); } else st.phase[k] = ph; } draw(); drawEvery(); });
+    ['pointerup', 'pointercancel'].forEach(function (k) { B.addEventListener(k, function () { at = null; st.held = -1; }); }); })();
+  (function () { var held = false, to = function (e) { var m = E.getScreenCTM(), x = (e.clientX - m.e) / m.a, y = (e.clientY - m.f) / m.d, r = Math.floor((y - TOPS) / (BAND + GAP)); if (r >= 0 && r < ROWS) st.b[0] = share(r); if (st.on) run(false); var g = Math.max(0, Math.min(0.9999, (x - LEFT) / (W - LEFT - 10))); if (x >= LEFT - 12) { st.phase[0] = st.phase[1] + g; if (st.hold === 'held') st.phase[0] = near(st.phase[0]); } draw(); };
+    E.addEventListener('pointerdown', function (e) { held = true; try { E.setPointerCapture(e.pointerId); } catch (_) {} to(e); }); E.addEventListener('pointermove', function (e) { if (held) to(e); }); ['pointerup', 'pointercancel'].forEach(function (k) { E.addEventListener(k, function () { held = false; }); });
+    E.addEventListener('keydown', function (e) { var d = { ArrowRight: 0.02, ArrowLeft: -0.02 }[e.key], v = { ArrowDown: 0.05, ArrowUp: -0.05 }[e.key]; if (d) { if (st.on) run(false); st.phase[0] += st.hold === 'held' ? (d > 0 ? 0.5 : -0.5) : d; } else if (v) st.b[0] = Math.max(0.002, Math.min(0.998, st.b[0] + v)); else return; draw(); e.preventDefault(); }); })();
+  window.addEventListener('resize', function () { drawEvery(); draw(); });
+
+  ['p', 'q'].forEach(function (n, k) { var v = parseFloat(q.get(n)); if (v > 0 && v < 1) st.b[k] = v; }); if (q.has('phase')) st.phase[0] = (parseFloat(q.get('phase')) || 0) % 1;
+  drawEvery(); hold(q.get('hold') === 'held' ? 'held' : 'free'); run(!calm && q.get('go') !== '0');
+  window.__rings = { state: st, hold: hold, between: between, marks: marks, gap: gap, run: run, draw: draw, place: place, seen: seen, world: world };
+})();
+</script>
+</body>
+</html>

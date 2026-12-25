@@ -25,7 +25,7 @@ holds: title, controls and figures, no text.
 | **Put in 2.** K places, alike, on every read | `swing.html`, `k-capacity.html`, `k-chord.html` | no. **To make, 3** |
 | **Put in 3.** The write: a place kept, home gone to its middle, the next places no wider than that step | `follow.html`; `no-end.html` for a slider | in part: K held beside it. The step rule itself cannot be broken there. **To make, 2** |
 | **Put in 4.** The 1 is a length | `read-back.html` | yes: the length not given, or given wrong; the two moved without the drawing |
-| What lies across; any two reads cross in one place | nothing | **To make, 5** |
+| What lies across; any two reads cross in one place | `reads-cross.html` | yes: none negative, the triangle alone |
 | No place is preferred | `any-centre.html` | yes: the two buckets' rule |
 | No member is preferred, and neither has a size | `tipping.html`, `plank.html`, both sides made ten times as large | no |
 | The nexus | `plank.html`: gravity finds it, or two gases do | no |
@@ -35,6 +35,14 @@ holds: title, controls and figures, no text.
 | The bit | `swing-byte.html` | yes: the same wait every time; home off the middle |
 | The quantization loss | nothing by itself (`nested-levels.html` and `snap-path.html` use it) | **To make, 4** |
 | The rest is paint | `join.html`, `k-chord.html`, `compare.html`: the paint swapped, the places the same | the claim is that nothing breaks |
+
+Off the first page, but hard to follow from the words (added 25 December, Tom: "continue making demos for the harder to understand claims and
+concepts of the papers."):
+
+| The claim | What shows it | Does it break when a part is taken away? |
+| --- | --- | --- |
+| What keeping a place is for (§5, R1867) | `keep-place.html` | yes: settled now and then; knocks over half a place; one large in 100 |
+| A spin's many rings (§13, R1839) | `many-rings.html` | yes: the phase let go |
 
 ## To make, in the order proposed
 
@@ -49,7 +57,7 @@ holds: title, controls and figures, no text.
    Cauchy at some K and not at others, with a count of how long the swing is in each. Only the one cut keeps them level at every K.
 4. **What a coarse read misses** (R1804, R1853): two reads of one nexus moved a little, one of K places and one of far more, and how many
    more looks the coarse one needs to tell it as well: 1.23 times as many at K = 2, by the loss of 0.189.
-5. **Two reads cross once** (R1827, R1830): three members, each across from the others, any two reads carried on until they come
+5. *Made, 25 December: section 4 below.* **Two reads cross once** (R1827, R1830): three members, each across from the others, any two reads carried on until they come
    home, and the one place they cross; with the part where none is negative alone, two reads need not cross.
 
 ## 1. Two swings make a swing (`two-swings.html`)
@@ -111,3 +119,53 @@ complete is not shown (R1784). There is no button that takes away the key.
 is moved, turned, made 1000 times larger or seen in a mirror; 99 in 100 change, at K = 256, when the two alone turn
 by 5 degrees, or one of them steps a tenth of the length to the side. On the page, a
 place found by halvings is the place found by the angle, 40,000 of 40,000. `npm test` was not run.
+
+## 3. A place kept, an amount kept (`keep-place.html`)
+
+**What it shows.** Press anywhere, and twenty-five needles point there. The left ones have clicks round them, 2K places right round, so each is
+set to the middle of the place your spot is in. The right ones are set exactly. Then the same knocks go to both, up to 65,536 of them.
+
+- **Every knock half a place or less, settled after each:** the left ones never change, at any K (exact; on the page, none of twenty-five at the four Ks). The
+  right ones have lost it all in some hundreds.
+- **What it costs:** the left ones start a little off, by the quantization loss, 0.189 of what could be told at K = 2 and 0.050 at K = 4, and pay nothing after. The right ones
+  start with everything and pay at every knock.
+- **Settled only every 4th or 16th knock:** between two settlings the knocks add up, and the left ones go as the right ones do, or a little sooner.
+- **By a bell:** some knocks are large, so the places have to be wide. At the row where a place is 3.5 knocks wide the two go about alike.
+- **One knock in a hundred sends a needle anywhere:** both sets go. The clicks gain next to nothing.
+
+**What it does not show.** Whether a write must keep a place, or what in the world settles one. It is said of a record, whose places stay as they were kept. For the first
+page's write a knock to home is as a move of the thing's (`plans/place-or-sum.md`).
+
+**Checked.** `runs/keep-place/check.py` walks the ring by the chances of each place and knocks 40,000 needles; the page works from the waves of a knock. The 240
+numbers from the ring agree to the four places printed, and the 90 from the needles within 0.008.
+
+## 4. Two reads cross once (`reads-cross.html`)
+
+**What it shows.** a, b and c at the corners of a triangle, and two reads, each through two places that can be dragged.
+
+- **None negative:** the triangle alone. A read ends at its sides, and two need not cross. Of twelve reads, 38 of the 66 pairs do.
+- **Both sides of home:** each read runs on out of the triangle, through one of the three others, and comes home the other way. All 66 pairs cross, in one place each. The four tints
+  are the four triangles.
+- **As one vantage faces it:** the same places on half a ball, the rim one place with the place opposite. Two reads that run alongside on the flat drawing cross there
+  at a place like any other. It is where a + b + c = 0, which the flat drawing has no room for.
+- **Carry on:** two runners leave the crossing at one pace and come home to it together. Between, they are never at one place.
+
+**What it does not show.** Why any two cross. That comes out of the two things put in for the read, by an argument (R1830; the paper's §2). The page takes the relation space they give and draws it. The K places are not on it.
+Classical: the projective plane.
+
+**Checked.** The 66 pairs in the triangle by where the drawn lines' ends fall, against the page's own way: no difference. 2,000 pairs at random came home to 2 parts in 10¹⁶.
+
+## 5. One home, many rings (`many-rings.html`)
+
+**What it shows.** Two ways for a spin to stand, on the ball of all of them. Two bars say how each stands to home and a third how they stand to each other.
+
+- **Phase held:** both on one ring. The third is on one of two marks, the two shares taken by the turn, one for both on one side of home and one for either side.
+- **Let go:** the dark one is carried from ring to ring. Its own bar and the grey one's stay as they are, and the third goes anywhere between the marks.
+
+The lower figure has the third for every phase, at five shares of the dark one.
+
+**What it does not show.** Anything of what the phase is. Quantum mechanics is put in. It is not the arrangement of directions in space, where a home has a whole
+ring of places across (R1772).
+
+**Checked.** The third share against the two states' amplitudes worked out as complex numbers, 5,000 pairs, and the marks against the turn: alike to 5 parts in 10¹⁶, and none outside the marks. `npm test` was not run for
+any of the three.
