@@ -5,8 +5,8 @@ alike in law give the Cauchy, with no density assumed. `plans/cauchy-note.md` ha
 tries it on cases. Build: `pdflatex` twice, in `papers/`; change the two together.
 
 *`plans/clauses.md` (24 Dec 2026, Tom: "yes", to listing every separate claim inside the first page's four things; the
-move's correction ruled, R1836, on the first page and in §5; the rest not ruled).* What fails without each. Two can
-come off, the side of home and "something keeps one place". One is used and not said, that one number tells how a and
+move's correction ruled, R1836, and the one number, R1837 (25 Dec), with §2 "One number"; the rest not ruled).* What fails without each. Two can
+come off, the side of home and "something keeps one place". One was used and not said, that one number tells how a and
 b stand; K of 2 or more gives it where reads are closed up. And R1831's move was worded wrongly: the next home is at
 the middle of what all the kept places leave together, not of the last one. `runs/clauses/check.py`.
 

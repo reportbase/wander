@@ -4,7 +4,7 @@
 first page of *Reads and Writes* puts in four things, some said in several clauses. This takes them apart, asks of
 each what fails without it, and says which can go. An argument on paper with a short check, `runs/clauses/check.py`. A
 second Claude, briefed to break the first draft, found it wrong in two places and loose in several; "Put right", at
-the end. Its point 3 is ruled (R1836); the rest is not. Nothing here is evidence about the world.
+the end. Its points 2 and 3 are ruled (R1837, R1836); the rest is not. Nothing here is evidence about the world.
 
 ## In short
 
@@ -124,5 +124,17 @@ Tom, of the wording offered: "yes".
 > last place is enough, but it is stretched. So the move needs the record kept, and the handover needs the stretch:
 > one or the other is put in.
 
-It corrects R1831. The first page and §5 are changed to match. The rest of this note, the two claims that can come off
-and the one that is used and not said, is not ruled.
+It corrects R1831. The first page and §5 are changed to match.
+
+## Ruled, 25 December 2026 (R1837)
+
+Tom, of the wording offered: "yes, record the ruling and add it to the first page".
+
+> One number, b/a, tells how a and b stand. This is put in, and the first page had used it without saying so. A read's
+> places then close into a ring, which the K steps give. K of 2 or more gives the one number only where a read is
+> already taken to close up and to need finitely many numbers. Where two numbers are needed, as with the amplitudes of
+> quantum mechanics, the whole of how two things stand is not a relation space of this kind.
+
+The wording offered had the ring put in as well. It is not needed: on an open line of places a move that brings every
+place home does so by the second go, and leaves some place where it was. So with one number the K steps close the read.
+The two claims that can come off are not ruled.
