@@ -33,7 +33,7 @@ holds: title, controls and figures, no text.
 | The turn, and the ring the K places make | `join.html` | no |
 | The density, and no other | `any-centre.html`, `swing.html` | in part: with "To make, 3" |
 | The bit | `swing-byte.html` | yes: the same wait every time; home off the middle |
-| The quantization loss | nothing by itself (`nested-levels.html` and `snap-path.html` use it) | **To make, 4** |
+| The quantization loss | `steps-to-come.html` (`nested-levels.html` and `snap-path.html` use it) | yes: places not cut in the middle |
 | The rest is paint | `join.html`, `k-chord.html`, `compare.html`: the paint swapped, the places the same | the claim is that nothing breaks |
 
 Off the first page, but hard to follow from the words (added 25 December, Tom: "continue making demos for the harder to understand claims and
@@ -55,7 +55,7 @@ concepts of the papers."):
    number it stays at 2 from about 1.6 on.
 3. **Places cut another way** (put in 2; R1850), a control on `swing.html`: the K places cut even along the path, or by a density that agrees with the
    Cauchy at some K and not at others, with a count of how long the swing is in each. Only the one cut keeps them level at every K.
-4. **What a coarse read misses** (R1804, R1853): two reads of one nexus moved a little, one of K places and one of far more, and how many
+4. *Made, 25 December: section 6 below, as the steps still to come and not as looks counted.* **What a coarse read misses** (R1804, R1853): two reads of one nexus moved a little, one of K places and one of far more, and how many
    more looks the coarse one needs to tell it as well: 1.23 times as many at K = 2, by the loss of 0.189.
 5. *Made, 25 December: section 4 below.* **Two reads cross once** (R1827, R1830): three members, each across from the others, any two reads carried on until they come
    home, and the one place they cross; with the part where none is negative alone, two reads need not cross.
@@ -169,3 +169,22 @@ ring of places across (R1772).
 
 **Checked.** The third share against the two states' amplitudes worked out as complex numbers, 5,000 pairs, and the marks against the turn: alike to 5 parts in 10¹⁶, and none outside the marks. `npm test` was not run for
 any of the three.
+
+## 6. The steps still to come (`steps-to-come.html`)
+
+**What it shows.** A thing on a ring of 2K places, home at the middle of the one it is in, and each read cutting that place in two. The loss is drawn three ways.
+
+- **As a gap:** a straight line across each place. The lines together against the ring, squared, is what is held. The gap is plain at K = 2 and can hardly be seen at K = 8.
+- **As what is left:** the whole is a bar, and what is left of it is drawn out below at full width, again and again. A read leaves 0.32, 0.27, 0.25, 0.25, … of what was left. So it is the
+  same picture however far down, and never the end.
+- **As home's steps:** each half the last, those not yet taken pale. What is held is the product of cos² of all of them.
+- **Each place cut at a third, or a tenth:** a read is less than a whole bit, and it leaves a third of what was left, or nearly three quarters.
+
+**Why not looks counted.** The plan had two reads of a nexus moved a little, and how many more looks the coarse one needs: 1.23 times as many at K = 2. In tries with luck in them a difference of
+that size takes thousands to see, and then as a number and not a picture.
+
+**What it does not show.** The first page's write, whose places are narrower than these halvings (R1857). It is said of a sharp read and a thing that holds still. The product is Viète's and that the bits are
+independent is Kac's; only the reading is the paper's.
+
+**Checked.** What the page holds at each K against sinc²(π/2K), the product of cos², and the lines measured against the ring: alike to 15 places. The cuts at a third and a tenth against 60,000 things put at random:
+within 0.006. `npm test` was not run.
