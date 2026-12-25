@@ -10643,13 +10643,22 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
-- **R1855** (25 Dec 2026; Tom, of the wording offered: "Record and add it"). **A place as wide as a step is met in the
-  world, though not the whole rule. Sand under waves lies in ripples whose width is a fixed part of the water's last
-  stroke, about two thirds, whatever the stroke, over a wide range, and a stroke made smaller cuts each hollow in two.
-  But the stroke is the wave's, and not a step of home's to the place kept, so it is not a cycle. Two rough faces of
-  broken rock have a pattern as wide as they have slipped. Nothing was found that does both. Never say that anything
-  in the world finds its K so.** It answers in part what R1854 left open, and finds the same gap R1849 and R1852 did,
-  each half met and not the two together. `plans/step-wide.md`.
+- **R1856** (25 Dec 2026; Tom, of the wording offered: "Record and correct"). **The places can be as wide as home's
+  steps on the mean over many reads, and not as the last one. No more is kept, home and one width. Where no move is
+  told by the ones before, the loss is then between a twelfth and a ninth of what the move takes, and a thing that
+  mostly rests is missed by less. A thing that holds still is told more slowly, and a strict to and fro is told
+  badly. So the last step suits a thing that holds still, and the mean of many one that moves. That is computed.
+  Ripples in sand follow the water's strokes so, over many and not the last, though the strokes are not home's.**
+  Beside R1854, whose rule by the last step stands on the first page. On R1853, R1855. `plans/ripples.md`.
+- **R1855** (25 Dec 2026; Tom, of the wording offered: "Record and add it"). **A place as wide as a step is met in
+  the world, though not the whole rule. Sand under waves lies in ripples whose width is a fixed part of the water's
+  stroke, about two thirds, whatever the stroke, over a wide range, and a stroke made smaller cuts each hollow in
+  two. They follow many strokes and not the last. But the stroke is the wave's, and not a step of home's to the
+  place kept, so it is not a cycle. Two rough faces of broken rock have a pattern as wide as they have slipped.
+  Nothing was found that does both. Never say that anything in the world finds its K so.** It answers in part what
+  R1854 left open, and finds the same gap R1849 and R1852 did, each half met and not the two together.
+  `plans/step-wide.md`. ("The water's stroke" was "the water's last stroke" until later the same day; a new crest
+  took some 700 strokes to come up in one tank, Nienhuis and others 2014. Tom: "Record and correct".)
 - **R1854** (25 Dec 2026; Tom, of the wording offered: "yes, record the ruling and put it on the first page"). **The
   write can find K from home's last step. Make each next read's places as wide as that step. For a thing that holds
   still K then doubles at every read, and the quantization loss goes to 0. For a thing that moves, the move sets the
@@ -14937,6 +14946,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1855 recorded** (25 Dec 2026; Tom: "Record and add it"): *Reads and Writes* §5 "Ripples under a wave" new, after
   "K from home's last step"; the first page's row "Places not as wide as home's last step" and the open question point
   to it; C5.44 new; the state page; the rules files.
+- **R1856 recorded, R1855 corrected** (25 Dec 2026; Tom: "Record and correct"): *Reads and Writes* §5 "The width by
+  many steps", new, after "Ripples under a wave"; a row in the first page's table; C5.45; both rules files. R1855's
+  "last stroke" is "stroke", since ripples follow many. R1854's account: the loss by the last step goes to 0.145 of
+  the move's mean square and not 0.128.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

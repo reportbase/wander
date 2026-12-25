@@ -1334,3 +1334,9 @@ run 5). C4.32 added. The state page is unchanged: no premise, limit or item for 
 last step": sand under waves has places a fixed part of the last stroke wide, but the stroke is the wave's, so it is a
 part of R1854's rule and no cycle. The first page's row for places not as wide as the step, and the open question,
 point to it. C5.44 is new. No premise moved; no new number (R1698).*
+
+*25 December 2026: R1856 recorded and R1855 corrected (Tom: "Record and correct"). §5 "The width by many steps" is
+new, after "Ripples under a wave", with a row in the first page's table and C5.45. No premise moved: the first page's
+third clause is still the last step. In R1855 the water's "last stroke" is now its "stroke", since ripples follow
+many. The range of R1854's loss goes to 0.145 and not 0.128, after four more laws. Nienhuis and others 2014 is in the
+references.*

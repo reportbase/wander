@@ -136,3 +136,6 @@ the 5.4 M, the fifth of a lean, and that no other passage read contradicts the f
 - **Known before:** Goodman and Gersho 1974 as well as Jayant 1973.
 
 What in the world does it was looked for next, in `plans/ripples.md`.
+
+Later the same day four more laws were run there, and the loss went to 0.145 of M for moves all of one size after
+rests of 99 reads in 100. So 0.128 above is not the largest found.

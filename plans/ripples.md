@@ -4,7 +4,7 @@
 for one"). R1854 has the next read's places as wide as home's last step, and left open whether anything in the world
 does that. Things people make and things that live are left out (R1747). Seven searches were made, one paper read in
 part, two more searched for the lines that bear on this, and four pages read. Script: `runs/ripples/check.py` (three
-seconds). Nothing is ruled and the paper is not changed.
+seconds). Ruled the same day (R1856), and *Reads and Writes* §5 "The width by many steps" has it.
 
 **Read with R1855.** Another session looked for the same thing at the same time, and its answer was ruled first
 (`plans/step-wide.md`). The two agree: ripples have places as wide as a part of a step, the step is the water's and
@@ -90,6 +90,15 @@ A width that follows a running mean of the steps is known in signal coding, I be
 Noll's book of 1984 was named by a search and not opened). There is no new number (R1698), and the streams were made
 for this and are no evidence about the world.
 
+## Tried harder before it was ruled
+
+Eight more laws, picked to break the band, were run in `runs/ripples/more.py` (four seconds). With the width a mean
+over 3 to 100 reads the loss came out from 0.099 to 0.112 of M, so past the ninth, 0.111, by a hundredth of it at the
+most. The largest were for a thing that rests 99 reads in 100, more reads in a row than the mean is over. The band
+asks that the width hardly change, and over so long a rest it does. The same laws put R1854's own range right: by the
+last step the loss goes to 0.145 for moves all of one size after rests of 99 in 100, where 0.128 had been the largest
+found.
+
 ## What this means
 
 Nothing here goes against R1855. The ripples have the third clause by itself, with 0.65 where the rule has 1. The
@@ -97,10 +106,11 @@ keeping of a place is found by itself, in the layer of rock and, by shares, in t
 Nothing was found that has them together for a thing that moves. The ripples' law is their own, paint, and no support
 for the stage (R1695).
 
-One wording of R1855 looks too narrow. It has the ripples a part of the water's *last* stroke. The run read here took
-some 700 strokes to raise a new crest, and Dingler and Clifton saw a lag. So it is the strokes of some while.
+One wording of R1855 was too narrow, and is corrected (Tom: "Record and correct"). It had the ripples a part of the
+water's *last* stroke. The run read here took some 700 strokes to raise a new crest, and Dingler and Clifton saw a
+lag. So it is the strokes of some while.
 
-## A wording offered, not ruled
+## Ruled, 25 December 2026 (R1856; Tom: "Record and correct")
 
 > The places can be as wide as home's steps on the mean over many reads, and not as the last one. No more is kept,
 > home and one width. Where no move is told by the ones before, the loss is then between a twelfth and a ninth of what

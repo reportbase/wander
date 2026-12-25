@@ -6,8 +6,8 @@ patterns", arXiv cond-mat/0106465), two read in part, the rest as a search or an
 and *Reads and Writes* §5 "Ripples under a wave" has it.*
 
 **In short: one half of R1854's rule is common in the world, and nearly exact in one case. Nothing was found that does
-the whole of it.** Sand under waves makes its hollows as wide as a fixed part of the water's last stroke. But the stroke
-is the wave's, and not a step that home takes to where the thing is.
+the whole of it.** Sand under waves makes its hollows as wide as a fixed part of the water's stroke. But the stroke is
+the wave's, and not a step that home takes to where the thing is.
 
 ## What was looked for
 
@@ -68,10 +68,13 @@ move makes the stroke, as a stone rocked in the hollow it has worn. One search f
 ## Ruled, 25 December 2026 (R1855; Tom: "Record and add it")
 
 > A place as wide as a step is met in the world, though not the whole rule. Sand under waves lies in ripples whose
-> width is a fixed part of the water's last stroke, about two thirds, whatever the stroke, over a wide range, and a stroke
-> made smaller cuts each hollow in two. But the stroke is the wave's, and not a step of home's to the place kept, so it is
-> not a cycle. Two rough faces of broken rock have a pattern as wide as they have slipped. Nothing was found that does
-> both. Never say that anything in the world finds its K so.
+> width is a fixed part of the water's stroke, about two thirds, whatever the stroke, over a wide range, and a stroke
+> made smaller cuts each hollow in two. They follow many strokes and not the last. But the stroke is the wave's, and
+> not a step of home's to the place kept, so it is not a cycle. Two rough faces of broken rock have a pattern as wide
+> as they have slipped. Nothing was found that does both. Never say that anything in the world finds its K so.
+
+"Last" was taken out later the same day, and the sentence on many strokes put in (Tom: "Record and correct";
+`plans/ripples.md`).
 
 See also `plans/ripples.md`, made at the same time by another session: the ripples follow many strokes and not the
 last, and what a width that follows many of home's steps does.
