@@ -233,6 +233,12 @@ tries it on cases. Build: `pdflatex` twice, in `papers/`; change the two togethe
 streams").* How many of a read's K slots a and b can land in when they come in n whole parts between them: 4 of 8 for
 3 parts, all 8 from 11. For §3 "Where a stream comes in parts" (R1843).
 
+*`plans/two-parts.md`, `runs/two-parts/check.py` (25 Dec 2026, Tom: "Look for two parts"): whether anything in the world
+has two of R1861's three parts together. A body pulled by a wide flat sheet that takes a share of its speed at each
+passage has all three (steps of 1, 3, 5, 7; its speed keeps the pulls; the pull turns). Stars and black holes passing
+through discs of gas are nearly that. No cycle: no place of the K is kept. It also finds that R1859's fourth root is a
+third root for wide moves. Not ruled; a wording is offered.*
+
 *`plans/what-pushes.md`, `runs/what-pushes/check.py` (25 Dec 2026, Tom: "Look for the push"): what could give home a like
 push toward the thing at each read, and keep it (R1859's gap). A wall does both, if what arrives stays on the side it fell
 and pulls. It need not be a perfect one. The crest of an ice sheet has nearly this, but is not told when it has passed a
