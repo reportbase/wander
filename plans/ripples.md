@@ -97,7 +97,7 @@ over 3 to 100 reads the loss came out from 0.099 to 0.112 of M, so past the nint
 most. The largest were for a thing that rests 99 reads in 100, more reads in a row than the mean is over. The band
 asks that the width hardly change, and over so long a rest it does. The same laws put R1854's own range right: by the
 last step the loss goes to 0.145 for moves all of one size after rests of 99 in 100, where 0.128 had been the largest
-found.
+found. (Put right the same day: that was rounding. With nothing rounded but K it is 0.109, `runs/one-rule/rests.py`.)
 
 ## What this means
 

@@ -1,0 +1,7 @@
+ratio, way of moving: the loss, f^2/(12 - 2f^2), f^2/12; home's mean square step; the most any tenth of a place is off even
+      1 by a bell            0.1000 0.1000 0.0833   1.1999   0.0015
+      1 evenly up to a most  0.1000 0.1000 0.0833   1.1914   0.0026
+    0.5 by a bell            0.0217 0.0217 0.0208   1.0432   0.0032
+    0.5 evenly up to a most  0.0217 0.0217 0.0208   1.0445   0.0016
+   0.25 by a bell            0.0053 0.0053 0.0052   1.0099   0.0027
+   0.25 evenly up to a most  0.0053 0.0053 0.0052   1.0103   0.0017

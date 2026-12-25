@@ -15120,6 +15120,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1862 recorded** (25 Dec 2026): *Reads and Writes*, the first page's third clause for the write, the paragraphs
   under it and its table; §5, "Half the last step" and "A part that is not fixed"; the state page; both rules files;
   `plans/any-part.md`.
+- **R1854, R1857, R1859 and R1861, their accounts put right** (25 Dec 2026; Tom: "Read section 5 cold"): the loss by
+  the last step is 0.086 to 0.122 of the move's mean square, 0.145 having been a script's rounding; f²/12 is exact only
+  where the thing is even over its place whichever place was kept, and for a width that does not change and wide moves
+  it is f²/(12 − 2f²); the grain of dust keeps its arrivals as steps and not as a push; home as a wall is off by 2.2
+  and 2.4 spreads, and not 2.4 and 2.6, at the finest case, by closer contacts. No ruling's main claim changed.
+  *Reads and Writes* §5 goes the rule first and then the world. `plans/section-5-cold.md`, "Read cold a second time".
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

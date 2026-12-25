@@ -4,8 +4,8 @@ the world. A wall: what arrives stays on the side it came to, so the side is tol
 import numpy as np
 from multiprocessing import Pool
 class Rub:
-    def __init__(s, P, R): s.r = np.arange(R) + .5; s.u = np.zeros(P); s.p = np.zeros((P, R))
-    def at(s, u): new = np.clip(s.p, u[:, None] - s.r, u[:, None] + s.r); return new, 2 * new.sum(1)
+    def __init__(s, P, R): s.r = (np.arange(2 * R) + .5) / 2; s.u = np.zeros(P); s.p = np.zeros((P, 2 * R))
+    def at(s, u): new = np.clip(s.p, u[:, None] - s.r, u[:, None] + s.r); return new, new.sum(1)
     def to(s, u): s.p, x = s.at(u); s.u = u; return x
 def run(kind, sig, k=0., P=100, T=1200, seed=5, L=np.inf):
     """wall: a push of one kept for each arrival, the share k of all that is kept lost each read; spring: the wall's going
