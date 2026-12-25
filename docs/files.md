@@ -1,3 +1,7 @@
+*`swing-byte.html`, a slider for a + b = 1 (25 Dec 2026, Tom: "show a linear slider that shows a+b=1").* Under the swing is the shared bar and divider (`DIVIDER.scroll`): blue as long as a is, red as long as b is, the two the
+whole bar wherever the swing stands, all a at a top, all b at home, half and half over the gold mark at the nexus. The swing drives it over and back once a crossing. Taken hold of, or moved by the arrow keys, it puts the swing where the divider
+is, on the side it was on, and lets it go there; the eight reads then begin again. It works on the measured swings too. Its handle is the full dot, the swing's mark on this page. No text on it, no ruling.
+
 *`swing-byte.html`, two measured swings (25 Dec 2026, Tom: "return to the demo").* Beside the made swing, whose pace is known, are an arm
 let go from 142 degrees that dies down to 2 (Kaheman and others 2022, Zenodo 6633719) and a string of 57.3 cm seen by a camera (de Souza, Maia and de Andrade 2025, Zenodo 15569631), the one of
 SWB run 3's thirteen nearest their middle miss by every reader; both CC BY 4.0. The page carries only how long each crossing lasted and how far out it went, printed by

@@ -51,6 +51,7 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
 @media (max-width: 640px) { #all { grid-template-columns: 1fr 1fr; gap: 14px; } main { gap: 14px; } #pair1, #pair2 { display: contents; }
   .wide { grid-column: 1 / -1; } #sweeps { order: 1; } #pair1 .figure:last-child, #pair2 .figure { order: 2; } #pair2 #field { height: auto; width: 100%; } #pair2 #bytes { height: 176px; } }
 #field, #run { cursor: pointer; touch-action: manipulation; }
+#bar circle { fill: var(--fg); stroke: var(--panel); }   /* the swing, a full dot as elsewhere here; an open one is home */
 #num { font: 500 16px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair); border-radius: 7px;
   padding: 0 12px; height: 33px; width: 8.2em; box-sizing: border-box; font-variant-numeric: tabular-nums; } #num:hover { border-color: var(--line); }
 #num:focus-visible, .bit:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; } #num::placeholder { color: var(--muted); }
@@ -83,6 +84,7 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
       <div class="figure wide"><svg id="swing" viewBox="0 14 560 382" role="img" aria-label="A swing over its path. Home, the open circle, stays at the middle. The dark line along the path is where the swing could be, by what has been kept so far; each read cuts it at home and one side is kept"></svg></div>
       <div class="figure"><svg id="ring" viewBox="28 28 344 344" role="img" aria-label="The same round a ring: the swing goes round once a crossing, and home stays at the foot. The dark line, where the swing could be, goes round with it and is cut at each read"></svg></div>
     </div>
+    <div class="figure wide" id="bar"></div>
     <div class="figure wide" id="sweeps"><svg id="sweep" role="img" aria-label="The eight sweeps, a row each. A row is one crossing laid straight, home in the middle. The thin line is how far the swing goes on before the read, round by the end if need be; the dark bar is what the read keeps, one side of home. With a number put in, all eight are there beforehand, pale"></svg></div>
     <div class="duo" id="pair2">
       <div class="figure"><svg id="field" viewBox="0 0 318 318" tabindex="0" role="slider" aria-valuemin="0" aria-valuemax="255" aria-valuenow="0" aria-label="The 256 places the swing can be read at, from home to what lies across, sixteen to a row. The dark ones are those it could still be at. Pick one and the next eight reads begin there; arrow keys do the same"></svg></div>
@@ -97,7 +99,7 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   'use strict';
   // A BYTE FROM A SWING (25 Dec 2026, Tom: "Let's see if this mechanism can create bytes from just rotating the swing").
   // The swing of swing.html, its height blue and its rate red.  It goes round the pair's ring once a crossing by itself, so all
-  // that turns it is waiting; nothing touches it and nothing stops it.  Home stays at the middle of the path.  A read has K = 2:
+  // that turns it is waiting; nothing touches it and nothing stops it, unless the slider is taken hold of.  Home stays at the middle of the path.  A read has K = 2:
   // four places right round, edges at home, at the two nexuses and at what lies across, and it leaves which of them the swing is
   // in.  A byte is one of the 256 places from home to what lies across; the first read tells which half of the crossing as well.
   //
@@ -130,6 +132,12 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   // The recording's own figure has a column a crossing: how far out it went, and under that how many of the eight bits a byte begun
   // there has right at least half the time, over 24 places in it and in the two crossings either side.  That is the run's figure and was found after the fact, on swings all read
   // before: no test of anything (plans/swb-plan.md, "Four readers"; the paper's section 5).
+  //
+  // THE SLIDER (the same day, Tom: "show a linear slider that shows a+b=1").  The shared bar and divider: blue from the left as long as
+  // a is, red from the right as long as b is, and the two are the whole bar wherever the swing stands, a + b = 1.  At a top it is all
+  // a, at home all b, and at the nexuses, over the gold mark, half and half; so the divider goes over and back once a crossing.  It can
+  // be taken hold of, and the swing goes where the divider is put, on the side it was on, and is let go there.  It has been moved then,
+  // so the eight reads begin again.
   //
   // The bits are bookkeeping about a swing: no write in the world (R1746), and no evidence of anything.
   var $ = function (id) { return document.getElementById(id); }, css = function (v) { return 'var(' + v + ')'; }, f1 = function (x) { return x.toFixed(2); };
@@ -197,7 +205,8 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
     while (s.n < READS) read(s, s.next); return s; }
   // the next eight begin at the number's next byte, or anywhere
   function begin() { var any = st.num == null, c = any ? Math.floor(Math.random() * ALL) : st.bytes[st.turn], u = (c + (any ? 0.2 + 0.6 * Math.random() : 0.5)) / ALL, lead = any ? 0.35 : 0.6, x = st.x + lead; x += one(u + 0.5 - x);
-    if (!swing.made && (x < st.from + 0.5 || x > swing.last + 1.5)) { st.x = st.from + 0.2; st.t = swing.when(st.x); x = st.from + 0.5 + u; }          // the recording is over, and begins again
+    if (!swing.made && x < st.from + 0.5) x += 1;
+    if (!swing.made && x > swing.last + 1.5) { st.x = st.from + 0.2; st.t = swing.when(st.x); x = st.from + 0.5 + u; }          // the recording is over, and begins again
     var i = Math.floor(x - 0.5); st.n = 0; st.lo = 0; st.hi = 1; st.rows = []; st.done = false; st.goal = any ? null : c & 255; st.was = c & 255; st.w = told(i); st.where = swing.at; st.next = swing.when(x); st.home = x - u; st.plan = any ? null : eight(i, u, false);
     if (!any) { st.now = st.turn; st.turn = (st.turn + 1) % st.bytes.length; $('field').setAttribute('aria-valuenow', c); lit(); } }
   function could(s) { s = s || st; var o = []; for (var c = Math.floor(s.lo * ALL + 1e-6); c < s.hi * ALL - 1e-6; c++) { var p = c & 255; if (o.indexOf(p) < 0) o.push(p); if (o.length === 256) break; } return o; }
@@ -237,7 +246,13 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
       arc(onPath, a, b, OP) + flash(onPath, RP, WP) + open(onPath(0.5, OP)) + full(onPath(x, RP));
     var c = onRing(0.5, RR - WR / 2 - 15), marks = st.rows.map(function (w, i) { var z = onRing(w.u + 0.5, RR - WR / 2 - 15); return '<circle cx="' + f1(z[0]) + '" cy="' + f1(z[1]) + '" r="' + f1(5.5 - 0.35 * i) + '" fill="' + css('--fg') + '"/>'; }).join('');
     gr.innerHTML = '<path d="M200 200L' + f1(c[0]) + ' ' + f1(c[1]) + '" stroke="' + css('--fg') + '" stroke-width="3" stroke-linecap="round"/><circle cx="200" cy="200" r="5" fill="' + css('--fg') + '"/>' +
-      open(c) + marks + arc(onRing, a, b, OR) + flash(onRing, RR, WR) + full(onRing(p, RR)); runRow(); runMark(); }
+      open(c) + marks + arc(onRing, a, b, OR) + flash(onRing, RR, WR) + full(onRing(p, RR)); runRow(); runMark(); bar(); }
+
+  // ── THE SLIDER: a + b = 1 ──
+  var inHand = false, bar = DIVIDER.scroll($('bar'), function () { var a = Math.abs(Math.cos(Math.PI * st.x)), b = Math.abs(Math.sin(Math.PI * st.x)); return b / (a + b); }, function (b) {
+    var from = Math.atan2(b, 1 - b) / Math.PI, k = Math.floor(2 * st.x); st.x = k % 2 ? (k + 1) / 2 - from : k / 2 + from;          // so far on from the top it is nearest, or so far short of it
+    if (!swing.made) { while (st.x > swing.last + 1) st.x -= 2; st.from = Math.max(swing.first, Math.floor(st.x - 0.5)); } st.t = swing.when(st.x); st.turn = 0; begin(); table(); draw(); });
+  $('bar').addEventListener('pointerdown', function () { inHand = true; }, true); ['pointerup', 'pointercancel'].forEach(function (k) { window.addEventListener(k, function () { inHand = false; }); });
 
   // ── THE EIGHT SWEEPS ──
   var VW = 860, TOP = 64, ROW = 31, BIT = 22, SW = $('sweep'); SW.innerHTML = '<g></g><g></g>';
@@ -300,7 +315,7 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   var last = 0, frame = 0;
   function on(ms) { st.t += ms; var saw = false; while (st.next <= st.t) { if (st.done) begin(); else { read(st, st.next); if (st.n === READS) { st.done = true; st.past.unshift(mine()); if (st.past.length > ROWS - 1) st.past.pop(); st.next = swing.when(st.rows[READS - 1].x + REST); } } saw = true; }
     if (swing.made && st.t > 4096 && st.n === 0) { st.t -= 4096; st.next -= 4096; st.home -= 4096; } st.x = swing.at(st.t); if (saw) table(); draw(); }
-  function go(now) { frame = 0; if (!st.on) return; var ms = last ? Math.min(80, now - last) : 0; last = now; on(ms / CROSS); frame = requestAnimationFrame(go); }
+  function go(now) { frame = 0; if (!st.on) return; var ms = last && !inHand ? Math.min(80, now - last) : 0; last = now; on(ms / CROSS); frame = requestAnimationFrame(go); }
   function run(yes) { st.on = yes; last = 0; $('bPlay').textContent = yes ? 'Stop' : 'Swing'; if (yes && !frame) frame = requestAnimationFrame(go); }
   function wait(mode) { st.mode = mode; press('segW', mode); st.past = []; st.turn = 0; layRun(); if (swing.made) { begin(); table(); draw(); } else start(st.from); }
 

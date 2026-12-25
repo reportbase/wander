@@ -107,6 +107,11 @@ What the runs on measured swings found is on the page now, beside the made one. 
 - *Checked.* The page's reader names the same middle miss as the run's in all twelve settings (`node runs/swb/page-check.mjs`, on what `runs/swb/page.py` writes). With the string's recording itself read, and not its crossing times,
   the last two by side miss by 4.2 and not 4.8: that is the camera's roughness.
 
+## A slider for a + b = 1 (25 December 2026; Tom: "show a linear slider that shows a+b=1")
+
+Under the swing is one bar of one length, a in blue and b in red, cut where the swing stands: a/(a + b) of it blue, from how far out the swing is and how fast it goes, each as a part of its own most. More of one is less of the other, and
+nothing is added. The swing drives it, and it can be taken hold of, which moves the swing and begins the eight reads again. *Checked:* over four crossings the blue is a/(a + b) to within the drawing's rounding.
+
 ## What is left
 
 A measured swing, whose pace drifts as it dies down. PDM run 2 read one (an encoder on a pendulum's arm, 1 kHz, 149
