@@ -172,3 +172,99 @@ and a stage set otherwise gives other depths; the depth reached is the record's,
 the quiet stations, and how deep the field itself goes is not found. That the main field is steady against its daily
 swing, and storms strongest near the auroral zone, is classical.
 
+
+## Run 3 plan: how deep the field itself goes (25 Dec 2026, before the run)
+
+*Tom: "yes", to finding how deep the field itself goes from a longer record. Written before February's data were
+fetched. Run 2's week was looked at again first, as a scratch run, and is reported as seen.*
+
+**The question.** In run 2 the cycle's depth on the quiet field was the record's, 9 after a week. A longer record lets
+the writing go deeper: with no miss, depth 11 at act 1,699,859 (19.7 days), 12 at 6,799,518 (78.7 days). So in a month
+the writing allows 11, and the stream can show whether it stops the cycle sooner.
+
+**Seen in the scratch run, run 2's week.** From 1,000 evenly spaced starts, the field leaves a slot of depth 11 (±39 nT
+at Boulder, ±39 at Fredericksburg, ±26 at Honolulu) in a median of 11.8, 16.4 and 7.4 hours among starts that leave at
+all (50%, 33% and 8% never left in the week); at depth 12 in 5.6, 6.6, 2.6 hours; at 13 in 2.5, 2.9, 1.0. Daily ranges
+of F were 27 to 62 nT at Boulder and Fredericksburg after the storm's day, 37 to 94 at Honolulu. The law's times at
+these depths are hundreds to thousands of hours: the field is far from a walk at the law's pace.
+
+**Worked first.** A swing of amplitude A crosses a slot much narrower than itself at its own speed, so its time to leave
+a slot from its middle goes as the slot's width: twice as long for each level up, where a walk's goes as the width
+squared, four times. And a swing whose range is smaller than a slot's width, the pivot near its middle, does not leave
+it at all. So the stream's own depth is set by its daily range: the deepest level whose slot, ±π m 2^−(n+1) nT, is wider
+than about half the daily range. From the seen week's ranges, half of 27 to 62 nT is 14 to 31, inside ±39 and not inside
+±19: depth 11 at Boulder and Fredericksburg; at Honolulu half of 37 to 94 is 19 to 47, inside ±53 and not inside ±26:
+depth 10.
+
+**Measured.** `runs/byt/byt3.py`: F at Boulder, Fredericksburg and Honolulu, February 2025, a month chosen by date
+(2,419,200 one-second values a station), from `geomag.usgs.gov` as in run 2, each against its month's median, flagged
+values taking the one before; 2,000 evenly spaced starts; the stream's depth d_s the deepest n at which more than half
+the starts do not leave the slot within one day (86,400 acts); and run 2's cycle.
+
+**Predictions:**
+
+- **Q1 (a swing, not a walk).** At each station the median time to leave, among starts that leave, rises by a factor in
+  [1.5, 3] from depth 13 to 12 and from 12 to 11. Worked: 2; the band is a choice; the seen week gave 2.1 to 2.8.
+- **Q2 (the field's own depth).** d_s is 11 at Boulder and Fredericksburg and 10 at Honolulu.
+- **Q3 (which binds).** The cycle's depth never exceeds 11, the writing's limit in a month, and at the month's end is 10
+  or 11 at Boulder and Fredericksburg, 9 or 10 at Honolulu.
+- **Q4 (the stream stops the cycle).** At no station is the cycle deeper than d_s for more than one day of the month.
+
+**Kills.** Q1: the field leaves deep slots as a walk does, or faster than a swing. Q2: the daily range does not set the
+field's depth. Q3: the cycle is stopped below what the stream and the writing allow, or goes past the writing's limit (a
+fault). Q4: the cycle holds deeper than the field's own depth.
+
+**What it cannot show.** One month at three stations; the stage is the field's whole size; the day as the time for d_s
+is a choice, and another gives another depth; the daily swing is classical, and that it sets the depth is its reading
+here.
+
+
+**Amended before the run** (25 Dec 2026, after the data were fetched and their flags counted, before any exit time or
+cycle was computed). Honolulu's adjusted F is flagged 99999 from 11 February to the month's end (1,538,852 values);
+taking the one before would make 17 days of one value. So Honolulu is read over 1 to 10 February only, 864,000 values,
+none flagged; its predictions stand, Q3's writing limit there 10 (depth 11 needs 1,699,859 acts). Boulder and
+Fredericksburg are flagged for 67,265 and 67,273 values, all on 25 February, about 18.7 hours; the plan's rule stands
+for them, and the run reports how the flat stretch bears on the results.
+
+### Run 3 (25 Dec 2026)
+
+`python3 -I runs/byt/byt3.py <dir> | diff - runs/byt/run3.txt` (90 s), reproduced by diff; the 84 files' sha256 are in
+`runs/byt/obs3.sha256`. **Q2, Q3, Q4 held; Q1 killed. The field's own depth, by the day's measure, is 11 at Boulder and
+Fredericksburg and 10 at Honolulu, the deepest slot that holds half its daily range; in a month the writing reaches the
+same depth, and the cycle never held deeper than the field.**
+
+| station | daily range, median (nT) | median time to leave at 13, 12, 11 (h) | not left within a day at 11 | d_s | first at 11 | held 11 | end |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Boulder | 41.1 | 3.24, 8.30, 74.71 | 0.816 | 11 | 2,162,160 | 3.3 h | 10 |
+| Fredericksburg | 38.1 | 4.04, 9.05, 68.56 | 0.772 | 11 | 2,160,225 | 4.0 h | 10 |
+| Honolulu (10 days) | 43.5 | 1.75, 4.31, 13.32 | 0.324 | 10 | never | — | 9 |
+
+- **Q1 killed.** From 13 to 12 the time to leave rose 2.56, 2.24, 2.46 times, by the swing's 2; from 12 to 11 it rose
+  9.00, 7.57, 3.09 times. The plan applied a law worked for slots much narrower than the swing to a slot as wide as half
+  the daily range, where the swing stops leaving it: that was the planning's error, not the field's. The jump at 11 is
+  the same fact Q2 tests.
+- **Q2 held.** d_s is 11, 11, 10, as worked from half the daily range against the slots' half-widths.
+- **Q3 held.** The cycle reached 11 at Boulder and Fredericksburg on 26 February, about 1.27 times the no-miss act, held
+  it 3.3 and 4.0 hours and fell back to 10; at Honolulu, in ten days, it reached 10 and ended at 9. None went past 11.
+- **Q4 held.** No act at any station had the cycle deeper than d_s.
+
+**The flagged stretch.** Boulder's and Fredericksburg's 25 February, acts 2,073,600 to 2,140,872, were filled with one
+value. The cycle sat at 10 throughout and those acts counted as holds; no start anywhere in the month left a depth-10
+slot at Boulder, and 2 of 2,000 at Fredericksburg, so the real field would likely have held there too, which is not
+known. 58 of 2,000 starts fell inside it; Q2's shares at 11, 0.816 and 0.772, do not hang on them.
+
+**Seen after, not predicted.** The cycle left 11 at both stations within 600 acts of each other, the field moving less
+than 6 nT in the hour before at each: the miss came from where the field sat in the slot, not from a fast move. Why both
+at once was not looked at.
+
+**What it shows.** How deep the field itself goes is set by its daily swing: the deepest slot that holds half the day's
+range, 11 bits at the two middle-latitude stations against the field's whole size, 10 at Honolulu, where the swing is
+wider against a smaller field. Below that depth the field leaves a slot in hours, the time halving with each level as a
+swing's does; above it, in days or not at all. The cycle, writing once a second, reaches 11 in about 25 days and is
+pushed back by the field within hours: in a month the writing's limit and the stream's meet at 11, and the cycle holds
+no deeper than the field.
+
+**What it is not.** One month; Honolulu ten days; the day as the time for d_s is a choice; the stage is the field's
+whole size. That the field's daily variation is tens of nT, larger at low latitudes against a smaller field, is
+classical.
+
