@@ -1,3 +1,12 @@
+*`plans/swb-plan.md` and `runs/swb/`* — SWB, a byte from a measured swing (25 Dec 2026; Tom: "Plan the pendulum run").
+*Planned, not run; running it would be an exception to R1698, Tom's to give.* The eight reads of `swing-byte.html` on a
+real pendulum's arm, whose pace drifts as it dies down: how many of the eight bits outlast that. The test is on a free
+swing in the archive PDM run 2 used (Kaheman and others 2022) that nobody here has opened, with PDM's own recording beside
+it. `swb.py sim 0` to `sim 3` sizes it on a made pendulum, twenty seconds each at most (`sim.txt` is the four): 3 bits held
+past 90 degrees, 4 to 45, 5 to 20, 6 to 8, 7 below, and all 8 at any width where the swing never dies down, so it is the
+drift that costs. `swb.py run X.csv` reads a recording and prints which of the five predictions stand; `extract.py` takes
+the angle out of the `.mat` and has not been tried on either.
+
 *`swing-byte.html` (25 Dec 2026, Tom: "Let's see if this mechanism can create bytes from just rotating the swing").* The
 swing of `swing.html`, touched by nothing, read eight times at K = 2 with home fixed at the middle of its path. Waiting is
 all that turns it. A dark line along the path and round the ring is where it could be by what has been kept; it goes with

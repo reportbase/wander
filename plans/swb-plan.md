@@ -1,0 +1,147 @@
+# SWB: a byte from a measured swing
+
+*Plan, sizing, predictions and kills written 25 December 2026, before either recording was opened for it (Claude; Tom:
+"Plan the pendulum run"). Not run. Running it would be an exception to R1698, for this one test, and is Tom's to give.
+The code was checked free first (no `plans/swb-plan.md`, no `runs/swb/`, no SWB in SPN). Nothing above "Runs" is edited
+after a run.*
+
+**In short.** `swing-byte.html` gets all 256 bytes right from a swing whose pace is steady and known. A real swing's pace
+drifts as it dies down. *How many of the eight bits outlast that?* By a pendulum made with the losses of a measured one,
+I expect **3 of the 8 while it swings past 90 degrees, 4 from 90 down to 45, 5 to 20, 6 to 8, and 7 below that.** So the
+byte should not survive whole at any width. There is a recording of a free swing that nobody here has opened, and the
+test is on that one.
+
+## The question
+
+Home stays at the middle of the path. A read asks which of four places right round the swing is in (K = 2), and keeps
+it. The wait to the next read is set by the place kept, so that the middle of what is left comes to home. Eight reads
+name one of 512 places right round, which is one of 256 from home to what lies across. The wait needs a pace. *With no
+better pace than the swing's own last crossing, how many of the eight bits are right, and is it the drift that takes the
+rest?*
+
+## The recordings
+
+Both are from Kaheman, Fasel, Bramburger, Strom, Kutz and Brunton 2022, *The Experimental Multi-Arm Pendulum on a Cart*
+(Zenodo 6633719, DOI 10.5281/zenodo.6633719), CC BY 4.0, inside `MultiArm-Pendulum.zip` (288,440,869 bytes, md5
+b7ef285267d3ebb7f31370ad1df55b99). Only the archive's list of names and two of its notes were read for this plan.
+
+| | File in the zip | Place in it (first byte, length packed) | Standing |
+| --- | --- | --- | --- |
+| **A, the test** | `Datas/SinglePendulum/SingleDataFreeSwing_1_Dt_0_0001.mat`, one arm swinging free, a sample each 0.1 ms, "with the pendulum cart mounted" | 168523561, 2190798 | Never opened here. It decides. |
+| **B, beside it** | `ParameterEstimation/SinglePendulum/SinglePendulumArm_RawData_1.mat`, the same kind of swing, a sample each 1 ms, sha256 a036ac5b… | 271944229, 1183555 | Read by PDM run 2, for its period and width. |
+
+A is read at every tenth sample, so that both are read at 1 ms. Its sha256 goes under "Runs" before it is used. Neither
+file is committed.
+
+## Known beforehand
+
+- **From PDM run 2, on B:** 190 crossings from 135 degrees to 2, a small swing's crossing 392.3 ms, the width down 1.5% a
+  crossing at the median, and the period by width as the exact law has it to about a tenth of a percent. The made
+  pendulum was given losses that bring out PDM's printed count of crossings in each 15 degrees. So for B the predictions
+  lean on that recording, and only A is a test.
+- **On a steady swing** (`plans/swing-byte.md`): all 256 right by waits set by the place kept, and 16 of the 256 at best
+  by waits set beforehand, by any choice of waits. That bound is the paper's (§5, claim C5.24).
+- **Classical:** halving with a clock that drifts, and following a thing by its last step and the last correction, which
+  is an alpha–beta tracker with both gains 1. *No prediction here differs from what the usual account gives.*
+- *Draw's labs* have nothing on a pendulum or on telling a phase in bits.
+
+## The four ways it is read
+
+1. **Kept.** Each wait set by the place kept, the pace being the last whole crossing's before the byte began.
+2. **Beforehand,** the control. Eight reads, each a crossing and 1/32 after the last, whatever was kept. The same pace.
+3. **Kept, put right for the width.** As the first, with the last crossing's time multiplied by how much the exact law
+   says a crossing changes with the width. This is where amounts come in: the width in degrees of both crossings. It
+   takes the pace of the crossing the byte begins in as known, and leaves the drift after that.
+4. **Home goes on, no clock.** One read a crossing. Home takes its last step again, goes to the middle of the place kept,
+   and the next places are half as wide as that correction (R1863, `plans/home-goes-on.md`). It is given the first
+   crossing and nothing after. What it leaves is a K and not a byte, so it is scored by how often K is 256 or more and
+   by how far off home was before the read. It is there to show what following does with the same swing. It is not
+   offered as the better write: a swing goes round evenly, which is the kind of thing it suits (R1863), and K is this
+   swing's at one read a crossing (R1810).
+
+**What counts as right.** Where the swing was, as a share of its crossing, is told afterward from the times it passed the
+middle on either side, from the recording held whole. That is the dual vantage's route, and it is the referee. On the made
+pendulum those times are had to 0.03 ms above 8 degrees and 0.2 ms below, a quarter of a place at most. The middle is half
+way between the tops, since the encoder's zero need not be straight down. *Bits held* is the largest b for which the first b bits are right at least half
+the time. The *miss* is the middle one of the gaps from the place named to the place it was, in places of 512. Twenty-four
+starts are drawn at random in every crossing.
+
+## Sized on a made pendulum
+
+`runs/swb/swb.py`, output `runs/swb/sim.txt`: a pull as the sine of the angle, a bearing's rub, and losses with the rate
+and its square, each varied by about 30%, read to the encoder's step. Forty made, 97 s each. The middle one, and the
+least and most in brackets:
+
+| Width of the swing | Kept: bits held | Kept: miss | Beforehand: bits held | Beforehand: miss | Put right for the width: miss |
+| --- | --- | --- | --- | --- | --- |
+| 90 to 150 degrees | 3 (2 to 3) | 29 (24 to 35) | 2 (1 to 2) | 29 | 21 |
+| 45 to 90 | 4 (3 to 4) | 12 (8 to 15) | 3 (3 to 4) | 10 | 8.5 |
+| 20 to 45 | 5 (5 to 6) | 4.5 (2.7 to 6.3) | 4 | 4.7 | 3.5 |
+| 8 to 20 | 6 (6 to 7) | 1.9 (1.3 to 2.5) | 4 | 4.0 | 1.4 |
+| 2 to 8 | 7 (6 to 8) | 0.8 (0.3 to 1.7) | 4 (4 to 5) | 3.9 | 0.8 |
+
+- **It is the drift and not the width.** Six pendulums that never die down hold all 8 bits at 149 degrees, with a miss of
+  a quarter of a place, which is the least there can be.
+- **Why it costs so much.** Each crossing is a little shorter than the last. By the eighth read some seven crossings have
+  gone by, and the clock is off by about 28 times what one crossing changes by, since the shortfalls add up.
+- **While the swing is wide the keeping hardly pays.** It holds a bit more, and the miss is as large with waits set
+  beforehand. Below 20 degrees it holds two bits more or three, and the miss is half or less.
+- **Put right for the width** it does about a quarter better and no more, since the swing goes on dying during the byte.
+- **Home going on, with no clock, loses less.** It is asked again at every crossing, so only one crossing's change is
+  against it. It was off by 6 of 512 past 90 degrees, 1.0 from 90 to 45, and 0.3 or less from 45 to 8, with 256 places
+  or more at 79 reads in a hundred, then at all of them. It never lost the swing.
+- **With the angle shaken** by one of the encoder's steps the predictions below all stand (20 of 20). Shaken by four,
+  B3 and B5 are killed in 10 and in all of the 11 made ones they could be judged on. So they can fail.
+
+## Predictions, on A
+
+- **B1. The numbers.** By the first way the miss is between 6 and 18 places of 512 from 90 to 45 degrees, 2 and 8 from 45
+  to 20, and 0.9 and 3.2 from 20 to 8. That is 4, 5 and 6 bits held or one off.
+- **B2. The drift is what binds.** The miss from 90 to 45 degrees is at least 3 times the miss from 20 to 8. The made ones
+  had 4.9 to 7.6.
+- **B3. Keeping pays, where the swing is small.** From 20 to 8 degrees the first way holds more bits than the second, with
+  the first six right at least half the time, and by the second less than half.
+- **B4. The width tells part of the drift.** The third way's miss is less than 0.9 of the first's, from 90 to 45 degrees and
+  from 45 to 20. The made ones had 0.68 to 0.80.
+- **B5. With no clock the swing is not lost,** and in each of the three widths from 90 down to 8 K is 256 or more at half
+  the reads or more.
+
+## Kills and voids
+
+Each is killed if what it says is not so; `swb.py` prints which. What a kill would mean:
+
+- **B1:** the arm dies down otherwise than B's, or something else takes bits.
+- **B2:** the timing or the encoder binds, and not the drift. The account above is then wrong.
+- **B3:** the claim that matters. What was kept did not make the byte on a real swing, even where the drift is least.
+- **B4:** the law of the width does not help, though it met B's crossings.
+- **B5:** following fails on a real swing.
+
+*Void:* a prediction for a width with fewer than six crossings in it. B1, if a small swing's crossing on A is over 1% off
+B's 392.3 ms, since it is then another arm or a cart that moved. The whole run on A, if A is B's swing over again, or if the
+arm did not swing alone. B is then all there is, and says how well the made pendulum was made.
+
+The bands of B1 are the made ones' least and most, a quarter or so wider (R1668). B2 and B4 are lines well outside them.
+
+## What is put in
+
+The pace of the last crossing, and for the third way the widths and the law. The first crossing, for the fourth, and the
+swing's rate at the middle, by which an angle is turned into a share of a crossing. That what is kept sets the wait. Sharp
+reads. That a crossing is one time round, in even parts of its time, which is the clock's way of cutting it and the
+swing's play, not the stage's (R1636).
+
+## What it cannot show
+
+That anything in the world keeps places so, or that the read is what the paper says. The bits are bookkeeping about a
+recording and no writes (R1746), and the referee holds the whole recording, which no read has. It would show whether the
+mechanism does on a real thing what it does on a made one, and what the drift costs. There is no number of the series'
+own in it (R1698).
+
+## What I would do
+
+Run it, if the exception is given. It takes a minute or two once A is fetched, about 2 MB. The likely result is that all five
+stand, since the made pendulum already carries what is known of the real one. The use of it is a plain sentence that can
+then be said of a measured swing: *the byte outlasts the drift to 6 bits or so when the swing is small, and to 3 when it is
+wide.* `extract.py`, which takes the angle out of the file, could not be tried beforehand. Mending it decides nothing, and
+any mend is written under "Runs".
+
+## Runs
