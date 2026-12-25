@@ -13895,6 +13895,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **BYT run 5: is the day the right time to set the field's depth by** (25 Dec 2026; Tom: "yes", to planning the test;
+  predictions 6d3b839; amended before the run, d0d3150, and after it, d7a0489, for unflagged bad values in the service's
+  files; `plans/byt-plan.md`): 2024 at Boulder and Fredericksburg, one second, each over its longest clean stretch; T1
+  to T4 held, in the run as planned and in the corrected run. By the day the field's depth is 11, as in 2025; by the
+  cycle's own time to win back a level it is 10, and the cycle settles near 10 (mean 9.92 and 9.69), at 11 or more for 6
+  and 12 percent of the time against 75 to 87 percent at ten a second in run 4. The two rates were not read on one span.
+  Run 4's reading that the read rate moves only the writing's limit is put in question: at one a second, given time, the
+  cycle settles a level shallower.
 - **R1810 extended: reading the field more often** (25 Dec 2026; Tom, of the sentence offered in the chain's twelfth
   update, "Add and record"): §4 "Whether K is too small is physics' to say" adds that the field read ten times as often
   brings the cycle to its depth ten times sooner, at the same pace in acts, and the cycle settles there, not a walk's
