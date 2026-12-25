@@ -1548,3 +1548,10 @@ so" had said the reads ask for no middle, only for how long each side lasts. SWB
 deck nobody had opened, killed that in part, and the sentence is replaced: the limit moves out, from a twentieth of the
 width to past a tenth, and does not go. C5.59 and the state page follow, and one reference is added. The first page is
 not changed and nothing is ruled.*
+
+*25 December 2026: the two sentences offered in the chain's seventeenth update added (Tom: "yes"). §4 "If a thing is
+written in levels" says that in a nest of cycles of any depth one criterion, moved by the whole's own count, holds the
+whole at its share, set by the share and the number of levels alone, the parts then finer than one factor gives (FKP run
+1). The field passage says most of Fredericksburg's 1.22 is where the cycle puts its pivot on a step deeper, 0.89 with
+the pivot set on the value, and that the other station still steps 1.07 (BYT run 11). C4.16 and C4.35 are extended and
+the state page follows. The first page is not changed and nothing new is ruled.*
