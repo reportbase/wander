@@ -14652,6 +14652,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1843 recorded** (25 Dec 2026; Tom: "yes, record the wording and put it in section 4"): *Reads and Writes* §3 "N
   is never read, only K" reworded, "Where a stream comes in parts" new; C3.6 reworded, C3.17 new; the state page's
   second premise; the rules files.
+- **The surface on the first page** (25 Dec 2026; Tom: "yes, add it to the first page"): that the places of three
+  members are a surface comes out of one number to a read and of how reads cross, so it is said with what follows
+  (`plans/clauses.md` "The surface", C2.32).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

@@ -30,7 +30,7 @@ clauses are cut, so no count is claimed.
 | 2 | No gap. | Relation spaces with holes. Of the places got by square roots alone, every read has the steps for K = 2, 3, 4, 5, 6 and 8, and none for 7 or 9. Of all the roots of whole-number equations, every K has its steps, and π's place is still missing. | No. |
 | 3a | Any two places have at least one read between them. | A torus with reads in three directions has all the rest, and no mixture (`plans/near-places.md`). | No, but it is enough said of near places. |
 | 3b | And no more than one. | A ball with opposite places kept as two. Two opposite places have endlessly many reads between them, and every read out of a home has the same place across, so a, b and c cannot each lie across from the others. | No. |
-| 4 | Reads join without a jump, and cross without one. | On the ordinary closed surface, none: it comes out. Elsewhere not known. | Only by a swap ("One number or two"). |
+| 4 | Reads join without a jump, and cross without one: where two cross, any two near them cross near by. | On the ordinary closed surface, none: it comes out. Without the last part there can be a fourth member, and the places are no surface ("The surface", at the end). | Only by a swap ("One number or two"). |
 | 5 | With a third, the side of home counts. | It follows (R1827). | Yes. |
 | 6 | One move of the whole takes reads to reads, and each place of a read to its next. | Moves that keep the weight alone: near places fly apart (the first page's table). | No. |
 | 7 | K is finite. | The relation space with no slot (the first page's table). | No. |
@@ -149,3 +149,33 @@ Tom, of the wording offered: "yes, record the ruling and change the first page".
 It is off the first of the first page's four things and stays in what follows. The wording offered also had the one
 number as not put in; R1837 says that part with more care and stands. That "something keeps one place" is inside the
 next clause is not ruled.
+
+## The surface
+
+25 December 2026 (Tom: "yes, add it to the first page"). A cold reading of §2 found that its arguments take the places
+of three members to be a surface and that the first page never says so. Asked before adding it whether it has to be
+put in: it does not. It comes out of one number to a read and of how reads join and cross.
+
+**What is used.** Any two places have one read between them; a read is a line of places in one piece, open or a ring;
+some three places are not on one read; joining is without a jump; and crossing is too, which says that where two reads
+cross at x, any two reads near them are different and cross, near x.
+
+**The argument.** Let the reads R and S cross at x. Take p on R and q on S, neither of them x. For s on S and t on R,
+both near x, let F(s, t) be where the read ps crosses the read qt. For y near x let G(y) be the pair of where py meets
+S and where qy meets R. Both are had near x and change without a jump. If y = F(s, t), then py is ps, which meets S at
+s and nowhere else, and qy is qt; so G gives back s and t. If (s, t) = G(y), then ps is py and qt is qy, which cross
+at y and nowhere else; so F gives back y. So the places near x go one to one with pairs of numbers, both ways without
+a jump. That is a surface with no edge, and it is in one piece since any two places have a read between them.
+
+**With the K places** every read is a ring; any two reads then cross (Salzmann 1969, 1.9), and the places are in kind
+those of the ordinary relation space. That says nothing yet of the reads, which can bend.
+
+**What fails without how reads cross.** The lines of space keep all the rest. Two that cross can be moved a little so
+as to pass each other by, and three numbers tell a place. That is a relation space of four members. Each read there is
+as before, with its K places and the Cauchy. So the clause on crossing is where it is said that a, b and c are all the
+members.
+
+A second Claude, briefed to break it, worked it through by hand and found it right, and showed that the finer
+conditions of the word surface (places told apart by room round each, no more than can be counted off by small rooms)
+come out too. No mathematician has read it. It is classical in kind: two-dimensional stable planes are known to be
+surfaces (Löwen, Salzmann; from memory, not looked up). No new number (R1698).
