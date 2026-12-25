@@ -10,14 +10,14 @@ is used is in `papers/reads-and-writes-state.md`; the claims, by kind and check,
 | --- | --- | --- | --- |
 | 1–6 | **Reads and Writes** | 2 | 0 |
 | 7–35 | For the reader | 0 | 3 |
-| 36–228 | The model on one page | 11 | 54 |
+| 36–228 | The model on one page | 11 | 55 |
 | 229–291 | Opening | 6 | 30 |
 | 292–293 | **Part I. Relation space** | 0 | 0 |
 | 294–443 | 1. Relation a and relation b | 16 | 46 |
 | 444–1162 | 2. The weight on a relation space | 46 | 62 |
 | 1163–1430 | 3. The read | 21 | 55 |
 | 1431–1828 | 4. Things are writes | 28 | 51 |
-| 1829–3275 | 5. The cycle | 157 | 109 |
+| 1829–3275 | 5. The cycle | 157 | 110 |
 | 3276–3407 | 5a. A mechanism | 10 | 18 |
 | 3408–3546 | 6. The two vantages | 12 | 43 |
 | 3547–3981 | 6a. Whole numbers in the same terms | 47 | 33 |
@@ -33,9 +33,9 @@ is used is in `papers/reads-and-writes-state.md`; the claims, by kind and check,
 | 5080–5239 | 14. The engines | 11 | 11 |
 | 5240–5838 | 15. The cycle, measured | 82 | 38 |
 | 5839–5974 | 16. The ground checked | 11 | 33 |
-| 5975–6099 | Closing | 6 | 70 |
-| 6100–6127 | How this paper is kept | 0 | 3 |
-| 6128–6753 | References | 0 | 0 |
+| 5975–6101 | Closing | 6 | 71 |
+| 6102–6129 | How this paper is kept | 0 | 3 |
+| 6130–6755 | References | 0 | 0 |
 
 ## Paragraphs
 
@@ -62,7 +62,7 @@ Each bold head, and each italic head under it, with what it cites and, in bracke
 - 180: Put in for size — R1766
 - 183: Left to physics
 - 186: Used in saying the four, and not derived from them — R1834
-- 190: To explore it, drop one thing — R1613, R1686, R1707, R1713, R1732, R1750, R1764, R1766, R1787, R1788, R1804, R1807, R1831, R1834, R1836, R1837, R1839, R1840, R1842, R1844, R1845, R1846, R1847, R1848, R1849, R1850, R1852, R1854, R1855, R1856, R1857, R1862, R1863 — `runs/home-goes-on/check.py`; `runs/one-page/drop.py`; `plans/home-goes-on.md` — [C0.5, C5.53]
+- 190: To explore it, drop one thing — R1613, R1686, R1707, R1713, R1732, R1750, R1764, R1766, R1787, R1788, R1804, R1807, R1831, R1834, R1836, R1837, R1839, R1840, R1842, R1844, R1845, R1846, R1847, R1848, R1849, R1850, R1852, R1854, R1855, R1856, R1857, R1862, R1863, R1866 — `runs/home-goes-on/check.py`; `runs/one-page/drop.py`; `plans/home-goes-on.md` — [C0.5, C5.53]
 
 ### Opening (line 229)
 
@@ -281,7 +281,7 @@ Each bold head, and each italic head under it, with what it cites and, in bracke
 - 2452: When the thing has gone a place — R1765, R1788, R1862 — [C5.57]
   - 2475: What it gives up
   - 2482: Known — R1698 — `runs/when-it-leaves/check.py`; `plans/when-it-leaves.md`
-- 2488: What a beat is for — R1788, R1862 — [C5.60]
+- 2488: What a beat is for — R1788, R1866 — [C5.60]
   - 2510: It is no better write
   - 2517: What is put in — R1698, R1806 — `runs/one-write/check.py`; `plans/one-write.md`
 - 2523: A lean and the next places — [C5.52]
@@ -668,10 +668,10 @@ Each bold head, and each italic head under it, with what it cites and, in bracke
 - 5981: What is ours — R1658, R1666, R1682, R1698, R1699, R1704, R1711, R1716, R1717, R1719, R1732, R1756, R1758, R1761, R1764, R1765, R1769, R1806, R1819, R1830
 - 6001: One prediction, and small results
 - 6012: Searched for
-- 6019: Open questions — R792, R824, R825, R826, R827, R1243, R1244, R1659, R1664, R1671, R1698, R1704, R1706, R1713, R1714, R1732, R1739, R1742, R1744, R1746, R1748, R1749, R1750, R1763, R1764, R1770, R1771, R1773, R1783, R1788, R1802, R1805, R1817, R1819, R1829, R1830, R1831, R1833, R1835, R1836, R1845, R1846, R1847, R1848, R1849, R1852, R1854, R1855, R1857, R1858, R1859, R1861, R1862, R1865
-- 6091: Code and data — `runs/xxx/`; `plans/rw-relation-space-outline.md`; `plans/xxx-plan.md`; `approach.html`; `byte-synthesis.html`; `crosshairs.html`; `dial-bridge.html`; `euler.html`; `heat-cube.html`; `read.html`; `ring.html`; `sky-city.html`; `slide-rule.html`; `thumb-sphere.html`; `ttc.html`
+- 6019: Open questions — R792, R824, R825, R826, R827, R1243, R1244, R1659, R1664, R1671, R1698, R1704, R1706, R1713, R1714, R1732, R1739, R1742, R1744, R1746, R1748, R1749, R1750, R1763, R1764, R1770, R1771, R1773, R1783, R1788, R1802, R1805, R1817, R1819, R1829, R1830, R1831, R1833, R1835, R1836, R1845, R1846, R1847, R1848, R1849, R1852, R1854, R1855, R1857, R1858, R1859, R1861, R1862, R1865, R1866
+- 6093: Code and data — `runs/xxx/`; `plans/rw-relation-space-outline.md`; `plans/xxx-plan.md`; `approach.html`; `byte-synthesis.html`; `crosshairs.html`; `dial-bridge.html`; `euler.html`; `heat-cube.html`; `read.html`; `ring.html`; `sky-city.html`; `slide-rule.html`; `thumb-sphere.html`; `ttc.html`
 
-### How this paper is kept (line 6100)
+### How this paper is kept (line 6102)
 
 
 ## Rulings, and where the paper uses them
@@ -1032,10 +1032,11 @@ read again.
 - R1858: 1836 (5, A bit and its relation space imply each other); 2622 (5, Marks of its own making); 6019 (Closing, Open questions)
 - R1859: 1836 (5, A bit and its relation space imply each other); 2658 (5, A step that grows); 6019 (Closing, Open questions)
 - R1861: 1836 (5, A bit and its relation space imply each other); 2684 (5, Home as a wall); 6019 (Closing, Open questions)
-- R1862: 109 (The model on one page, Put in for the write); 190 (The model on one page, To explore it, drop one thing); 2084 (5, Half the last step); 2175 (5, What is put in); 2183 (5, A part that is not fixed); 2202 (5, What it takes and what it leaves); 2414 (5, A most to K); 2452 (5, When the thing has gone a place); 2488 (5, What a beat is for); 6019 (Closing, Open questions)
+- R1862: 109 (The model on one page, Put in for the write); 190 (The model on one page, To explore it, drop one thing); 2084 (5, Half the last step); 2175 (5, What is put in); 2183 (5, A part that is not fixed); 2202 (5, What it takes and what it leaves); 2414 (5, A most to K); 2452 (5, When the thing has gone a place); 6019 (Closing, Open questions)
 - R1863: 109 (The model on one page, Put in for the write); 190 (The model on one page, To explore it, drop one thing); 2732 (5, It is not the cycle)
 - R1864: 2261 (5, A swing read so); 5851 (16, Numbers and the groundwork)
 - R1865: 1836 (5, A bit and its relation space imply each other); 2709 (5, A fall toward a sheet); 6019 (Closing, Open questions)
+- R1866: 190 (The model on one page, To explore it, drop one thing); 2488 (5, What a beat is for); 6019 (Closing, Open questions)
 
 ## Runs the paper cites
 
@@ -1168,7 +1169,7 @@ read again.
 - `runs/world-step/check.py`: lines 2381
 - `runs/write-cold/check.py`: lines 1998, 2114
 - `runs/written-levels/leftover.py`: lines 1800
-- `runs/xxx/`: lines 6091
+- `runs/xxx/`: lines 6093
 
 ## References not opened
 
