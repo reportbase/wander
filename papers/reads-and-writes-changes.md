@@ -1369,3 +1369,11 @@ stand. §5 "Half the last step": the exact part now asks that no move be told by
 the first having come from a least width in the script; moves fitted to the places do worse than the patterns tried;
 the smaller loss is wholly paid for in bits; and "It cannot run away" is new, with a bound that is exact. In "K from
 home's last step" 5.4 M is about 5.7 M, for the same cause. C5.46 follows. No premise moved; no new number (R1698).*
+
+*25 December 2026: the first page's clauses for the write read cold, and six repairs made (Tom: "Read the write cold";
+"Make the six repairs"; `plans/write-cold.md`). On the first page: K is the nearest whole number; the halvings the
+loss is made of are not home's own steps; what the move takes is its mean square; the forty-fifth is mostly the choice
+of a half; home can be off by more than the loss; and the stretch leaves the same record as steps that halve only with
+K held at 2. §5 "Half the last step" has two new paragraphs, "How large a move" and "Home can be farther off than the
+loss", and "The loss is the steps still to come" a sentence. C5.42, C5.46 and two rows of the state page follow. No
+premise moved; no new number (R1698).*

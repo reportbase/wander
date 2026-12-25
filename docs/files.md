@@ -2,6 +2,11 @@
 The paper, its state page and claims and `CLAUDE.md` say it so; older plans, runs, the full rules and SPN keep J for
 the same thing.
 
+*`plans/write-cold.md`, `runs/write-cold/check.py` (25 Dec 2026, Tom: "Read the write cold"; "Make the six repairs").*
+The first page's clauses for the write read cold and run as they are written, on a pair's ring with K whole. The
+clauses and their figures hold. Six sentences round them were put right: chief of them, home can be off by more than
+the loss, M/15 against 11/480 of M after a jump and a long rest. Six seconds; its output is beside it.
+
 *`plans/halvings.md`, `runs/halvings/check.py` (25 Dec 2026, Tom: "yes, write up J and the halvings once the check is
 back").* What a read of K holds is the product of cos² of every step home has still to take, one bit a step, so J is the
 steps not yet taken; the mathematics Viète's and Kac's. The script also runs again what a second Claude found when it

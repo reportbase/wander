@@ -114,17 +114,29 @@ it is exact or classical.
 2. *A next read.* For the next read home goes to the middle of that place. So there is a cycle. The step it takes is
    home's, and not one of the K.
 3. *Its places.* The next read's places are half as wide as the step home has just taken. So K may change from one
-   read to the next. It is a whole number, 2 at least, and all its places are there to be kept.
+   read to the next. It is the nearest whole number, 2 at least, and all its places are there to be kept.
 
 Say first that the place it is in is kept for certain. After the first read a thing that holds still is always in one
 of the four places nearest home, two on each side. So each step is half a place or a place and a half, K grows at
-every read, and each further read of a pair leaves about a bit and a half. A read's quantization loss is just the
-steps still to come, the place halved again and again (§5, "The loss is the steps still to come"; R1853), and here it
-goes to 0. For a thing that moves, the move sets the step, the step sets K, and K sets the loss, which settles, on the
-mean, at about a forty-fifth of what the move takes. That is so for a slow thing or a fast one, however its moves are
-spread, if no move is told by the ones before (computed, §5). Nothing of the thing's is put in, and home and its last
-step are all that is kept. That a place is half as wide as the step, and not as wide, is a choice. It is a ratio and
-has no size. How small a loss is enough is not the read's to say, nor the loss's (R1810).
+every read, and each further read of a pair leaves about a bit and a half. A read's quantization loss is what halving
+the place again and again would still bring (§5, "The loss is the steps still to come"; R1853), and here it goes to 0.
+Those halvings are not the steps home takes here.
+
+For a thing that moves, the move sets the step, the step sets K, and K sets the loss. *What the move takes* is its
+mean square, once right round being 2π, which for a small move is the share it takes from what is held. The loss
+settles, on the mean, at about a forty-fifth of that. That number is mostly the choice of a half, since ½² over 12 is
+1/48. Narrower places make it smaller, and are paid for by a larger K. What is found is that it hardly asks how large
+the moves are, or how they are spread, if no move is told by the ones before and their spread is no more than about a
+third of the way to what lies across (computed; §5, "Half the last step").
+
+The loss is of a thing as likely anywhere in its place, and home can be off by more. After a jump the next places are
+wide and home is at the edge between two, so the next read takes home off the thing by a quarter of the jump. Where a
+few moves are much larger than the rest home is off, after a read, by as much as a fifteenth of what the move takes
+(§5).
+
+Nothing of the thing's is put in, and home and its last step are all that is kept. That a place is half as wide as the
+step, and not as wide, is a choice. It is a ratio and has no size. How small a loss is enough is not the read's to
+say, nor the loss's (R1810).
 
 *Where K has to stay as it is*, at 2 say, the step is fitted in its place: each step half way between the last step
 and the most the thing can move between reads (§5, "One rule for the step"; R1847). Then that most is put in, and it
@@ -140,9 +152,9 @@ the stretch.
 
 *The stretch in place of the step.* The last kept place can be laid over the whole again, the *handover*, and each
 read then leaves log₂ K bits. The places before it can be dropped. This needs a stretch, which no move is, and of a
-thing that moves it soon runs out, since the thing's moves are stretched too. At K = 2 it leaves the same record as
-the steps do, of a thing that holds still. The kept place's own two ends are never the next read, since they do
-not lie across from each other (§5, "What the next read is").
+thing that moves it soon runs out, since the thing's moves are stretched too. With K held at 2 it leaves the same
+record of a thing that holds still as steps that halve. The kept place's own two ends are never the next read, since
+they do not lie across from each other (§5, "What the next read is").
 
 **Put in for size.** One thing: the 1 is a length (§6; R1766). Then there are amounts, a total, the circle and π,
 which are geometry's (Part II).
@@ -1955,16 +1967,20 @@ how wide the gap is between the discrete and the continuous, and the cycle is wh
 never to the end. Whether this is what the join does (R1704, R1714) is not shown.
 
 *Its limits.* All this is of a sharp read, a thing that holds still, and a small shift of the nexus; a finer pattern
-is lost sooner. The product is Viète's (1593), and that it says the bits are independent is Kac's (1959). The share
-held is the known one for a phase told in 2K places. That the loss is the steps not yet taken was not found on two
-searches (R1806), and there is no new number (R1698; `runs/halvings/check.py`; `plans/halvings.md`).
+is lost sooner. The steps are halvings, as home takes them by "One rule for the step" or by the ratio 1 of the next
+passage. By "Half the last step" they are not. There the squares of home's own steps come, on the mean, to 1.04 times
+the loss of the place it starts in, since after a step of a place and a half the thing can be in only two thirds of
+the next place kept (computed, `runs/write-cold/check.py`). The product is Viète's (1593), and that it says the bits
+are independent is Kac's (1959). The share held is the known one for a phase told in 2K places. That the loss is the
+steps not yet taken was not found on two searches (R1806), and there is no new number (R1698;
+`runs/halvings/check.py`; `plans/halvings.md`).
 
 **K from home's last step** (R1854). A read whose places are s wide misses s²/12, once right round being 2π and the
 read fine (§4, "The quantization loss"). And the place kept says how far home has to go. So the step home has just
 taken and the loss of the next read can be set against each other, and one rule does it: *make the next read's places
-as wide as home's last step.* With a step of d, K is π/d, made a whole number, 2 at least, and the loss to come is
-d²/12. Home and its last step are all that is kept. The first page has the places half as wide as this, for what is
-found in "Half the last step", below (R1857). The ratio 1 is the simplest to follow, so it is taken first.
+as wide as home's last step.* With a step of d, K is π/d, made the nearest whole number, 2 at least, and the loss to
+come is d²/12. Home and its last step are all that is kept. The first page has the places half as wide as this, for
+what is found in "Half the last step", below (R1857). The ratio 1 is the simplest to follow, so it is taken first.
 
 *A thing that holds still* is, after the first read, always in one of the two places beside home, whose middles are
 half a place off. So each step is half a place, and K goes 2, 4, 8, 16, … Each read leaves one bit, but for a few near
@@ -2083,6 +2099,21 @@ So in the long run the step's square is M, on the mean, and with places f times 
 the law of such moves (exact, where the spread is even at every read): M/12 at the ratio 1 and M/48 at ½. The spread
 is not quite even, and it comes nearer to it the narrower the places are beside the moves. Under the laws run the loss
 goes up to 46 in 100 over at the ratio 1, to about 12 in 100 at ½ and 4 at ¼ (computed, and not proved to go so).
+
+*How large a move.* M is the move's mean square, and only for a small move is it the share taken from what is held.
+Against M the loss was from a fiftieth to a forty-fourth for four ways of moving, as long as the spread of a move,
+when one is made, was no more than a third of the way to what lies across. Against the share it is more, a
+twenty-eighth for a bell's moves of that spread. If the moves follow the Cauchy itself they have every size, and the
+loss is about M/43 and a thirtieth of the share, however slow the thing (computed, `runs/write-cold/check.py`).
+
+*Home can be farther off than the loss.* The loss is what a read misses of a thing as likely anywhere in its place.
+Where no move is much larger than the rest home is off, after a read, by just that. Where a few are much larger than
+the rest it is off by more. Let a thing jump by J, once, and then rest. Home comes as near to it as it was told
+before, since all the places are there. But the step was J, so the next places are J/2 wide and home is the edge
+between two. Home goes to the middle of one of them, J/4 off the thing, and then is J/16 off, and J/64. So for a thing
+that rests for long home's own misses come to M/15 and the losses to 11/480 of M, about a third as much (exact). Home
+stood on the thing, and nothing that is kept says so. By moves that follow the Cauchy home is off by M/15 to M/17, for
+a slow thing (computed).
 
 *It cannot run away* (exact, for moves small beside the ring and K not made whole). What a read leaves is at most half
 a place, and the place was f of a step wide, so at ½ it is at most a quarter of the step before. The next step is the

@@ -1,0 +1,20 @@
+1. HOW K IS MADE WHOLE. A thing that holds still, K = 2 at the first read, 200,000 places
+  nearest K does not grow at the first read for 0.00 of them, at a later one for 0.00; outside the four nearest 0.00; bits a read 1.52
+  down    K does not grow at the first read for 0.50 of them, at a later one for 0.00; outside the four nearest 0.00; bits a read 1.52
+  up      K does not grow at the first read for 0.00 of them, at a later one for 0.00; outside the four nearest 0.00; bits a read 1.52
+2. A THING THAT MOVES. The mean square of the move, as so many times the loss; the share the move takes from what is
+   held, as so many times the loss; and the mean square, as so many times home's own miss after a read
+   spread of a move when one is made, in degrees of 90 to what lies across
+  a bell         1:  46.0  46.0  46.0  10:  46.0  43.3  45.9  20:  46.2  36.5  45.6  30:  46.2  28.1  44.8  45:  53.1  19.7  50.5
+  even           1:  46.0  46.0  45.8  10:  46.0  43.8  45.7  20:  46.6  38.4  46.3  30:  45.3  29.5  44.3  45:  44.4  17.6  43.7
+  one size       1:  47.1  47.0  48.0  10:  47.5  45.6  49.9  20:  45.9  38.9  48.2  30:  49.9  34.1  45.5  45:  44.6  18.1  63.3
+  rests 9 in 10  1:  43.8  43.8  17.2  10:  43.8  42.4  17.1  20:  43.9  38.6  17.0  30:  44.1  33.3  16.9  45:  49.8  27.7  18.7
+  Cauchy, 0.001   42.4  30.7  14.8
+  Cauchy, 0.010   42.4  30.4  16.8
+  Cauchy, 0.100   43.8  29.7  26.4
+3. ONE JUMP OF 1, THEN A REST. Home was as near as you like before it, by d
+  home is off after each read by 0.2500, 0.0625, 0.0156, 0.0039, 0.0010
+  the losses come to 0.02292 (11/480 = 0.02292), home's own misses to 0.06667 (1/15 = 0.06667)
+4. THE WRITE'S OWN STEPS. Their squares, over the loss of the place a thing that holds still starts in
+  places 1.0 of the step: 1.000
+  places 0.5 of the step: 1.038
