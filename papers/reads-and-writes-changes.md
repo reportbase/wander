@@ -1211,7 +1211,7 @@ ruling and no new number (R1698).*
 *25 December 2026: the last three sources cited from memory looked up (Tom: "yes, look up the other sources"). §5: it is
 the two numbers together that are the least lossless form of the doubling (Rokhlin, as Bruin and Kalle 2014 give it,
 added to the references). §4: Kramers has the leaving of one state that holds for another, and not going between them.
-The first page's table: the two correlated normals are of one size. `plans/references-check.md`, last section. No
+The first page's table: the two correlated normals are of one size. `plans/references-check.md`, "The last three from memory". No
 premise and no number changed (R1698).*
 
 *25 December 2026: R1846 (Tom: "yes, record the ruling and add the grain to section 5"). §5 "A grain of dust", new,

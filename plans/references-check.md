@@ -190,3 +190,21 @@ hold, and two are now worded as the source has them.
 | Two correlated normals | an account ("Ratio distribution", Wikipedia; it was found in no primary source on two searches) and the algebra | α = −2ρ | right, for two of one size and mean 0. X = ρY + √(1 − ρ²)W with W independent of Y, so X/Y is ρ + √(1 − ρ²) times W/Y, which is Cauchy; and (s − ρ)² + 1 − ρ² = 1 − 2ρs + s². The one size had not been said |
 
 No premise and no number changed (R1698).
+
+## The physics paper's last from memory
+
+25 December 2026 (Tom: "yes, look up the two in the physics paper"). The physics paper said "from memory" twice: over a
+whole list of what is in print about a pull carried up (the CRC passage), and of the double layer (CDW's). All of it
+holds; six were not in the paper's references and now are, with Kellogg.
+
+| Reference | Read | Taken from it | Found |
+| --- | --- | --- | --- |
+| Kellogg 1929 | pp. 67–69, 228–230, 243, in a scan's text | The double layer; the mirror in a plane; Poisson's integral for a half-space | the double layer's potential is the solid angle itself at unit moment, so "over 4π" was a choice of unit and is now said to be. The half-space integral is his exercise 4, "with respect to the solid angle subtended at P", which is the even read's weight |
+| Cauchy 1853 | eqs. 11–25, in Pulskamp's translation | Widths add | as cited, and in the note the paper already lists: eq. 14 with N = 1, whose law is eq. 25, (k/π)/(1 + k²ε²) |
+| Kakutani 1944 | pp. 706, 710–711 | Where a random path first lands | as cited: its chance is the harmonic measure. The half-plane is a case of it, not worked there |
+| Spitzer 1958 | §3 | The Cauchy as landings | as cited: the first landings on lines y = const, followed as y grows, are the Cauchy process |
+| Peters 1949; Henderson and Zietz 1949; Dean 1958 | abstracts; a Durham thesis on the three | Upward continuation | as cited. Dean has the falling exponential, and one over it for going down |
+| Dampney 1969 | abstract | Equivalent sources | as cited: point masses on a plane below, its depth kept within limits of the station spacing |
+| Blakely 1995 | a review, as it cites the book | Upward continuation | as cited; the book itself not opened for this |
+
+No premise and no number changed (R1698).

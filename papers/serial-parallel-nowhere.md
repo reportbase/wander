@@ -14717,6 +14717,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1846 recorded** (25 Dec 2026; Tom: "yes, record the ruling and add the grain to section 5"): *Reads and Writes*
   §5 "A grain of dust", new; "How much of the record is enough", the open question on the next read and the first
   page's row "The last place alone kept" point to it; C5.37 new; the state page; R1845's line in the rules files.
+- **The physics paper's last from memory looked up** (25 Dec 2026; Tom: "yes, look up the two in the physics paper"): the
+  list of what is in print about a pull carried up, and the double layer. All hold; the double layer's 4π is a choice of
+  unit (Kellogg 1929). `plans/references-check.md`, its last section.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

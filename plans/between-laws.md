@@ -66,7 +66,7 @@ other names, and a density at home that is neither nothing nor endless makes it 
   that is physics', and is not shown.
 - The third-member result uses three members overlapping alike, which is no member preferred.
 - What a thing with α between 0 and 2 would be is not worked. A paint can have it: correlated parts do, α = −2ρ
-  (looked up 25 December: `plans/references-check.md`, last section).
+  (looked up 25 December: `plans/references-check.md`, "The last three from memory").
 
 ## What is known, and the search
 
