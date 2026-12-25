@@ -1,3 +1,8 @@
+*`plans/leaning-k.md`, `runs/leaning-k/check.py` (25 Dec 2026, Tom: "yes, work out leaning answers for K above 2").* The
+best steps are not all one size past K = 2, but their mean square is always that of the thing's own move, at every K,
+sharp or leaning (exact). A larger K brings a thing that moves little, unless the lean has hard ends. It narrows one
+sentence of R1848. Not ruled; a wording is offered. About fifty seconds; its output is beside it.
+
 *`plans/sharp-reads.md`, `runs/sharp-reads/check.py` (25 Dec 2026, Tom: "yes, work out whether the paper needs sharp
 reads").* It does not, but for a thing that holds still told without end, and for the handover. One rule covers sharp
 reads and reads that lean: the mean of d · g(d) is (s + m²/s)/2, least at s = m, and one step of m does as well as the
