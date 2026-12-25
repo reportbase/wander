@@ -1,0 +1,55 @@
+A. The number L = max(d, 1.5 x, 1.5 (d - x)), d the last step and x how far off a thing that holds still is.
+   Claimed: never larger after a read for any part up to 2, and after two reads at most max(1/2, F/2) of it.
+   F = 0.50: after one read at most 1.0000, after two 0.3750; claimed 0.5000
+   F = 1.00: after one read at most 1.0000, after two 0.5000; claimed 0.5000
+   F = 1.25: after one read at most 1.0000, after two 0.6250; claimed 0.6250
+   F = 1.50: after one read at most 1.0000, after two 0.7500; claimed 0.7500
+   F = 1.90: after one read at most 1.0000, after two 0.9500; claimed 0.9500
+   F = 2.00: after one read at most 1.0000, after two 1.0000; claimed 1.0000
+B. The worst that moves and parts together can do: home's mean square step over M (computed on a grid)
+   F = 0.50:    3.73    3.73   proved: at most 4.0 (1/(1-F)^2)
+   F = 0.75:    9.02    9.02   proved: at most 16.0 (1/(1-F)^2)
+   F = 1.00:    9.59    9.62   proved: at most 36 (9/(1-F/2)^2)
+   F = 1.25:   20.08   20.08   proved: at most 64 (9/(1-F/2)^2)
+   F = 1.50:   50.62   51.17   proved: at most 144 (9/(1-F/2)^2)
+   F = 1.75:  228.46  230.10   proved: at most 576 (9/(1-F/2)^2)
+C. On the ring itself, K a whole number, moves of any size up to right across. 2K places of pi/K.
+   home's mean square step over M, and the loss over M (the loss itself, 1 - sinc^2, not its small form; from the 500th read)
+   a bell, 0.01
+      half, nearest whole                 1.041   0.0217
+      no wider than half                  1.040   0.0216
+      no wider than the step              1.221   0.1014
+      any part up to the step             1.070   0.0311
+      half or the whole step, by chance   1.122   0.0575
+   a bell, 0.3
+      half, nearest whole                 1.046   0.0218
+      no wider than half                  1.039   0.0203
+      no wider than the step              1.180   0.0877
+      any part up to the step             1.058   0.0276
+      half or the whole step, by chance   1.111   0.0512
+   a bell, 1.5
+      half, nearest whole                 1.021   0.0219
+      no wider than half                  1.013   0.0150
+      no wider than the step              1.039   0.0456
+      any part up to the step             1.022   0.0187
+      half or the whole step, by chance   1.029   0.0303
+   rests 9 in 10, 0.5
+      half, nearest whole                 1.096   0.0228
+      no wider than half                  1.085   0.0202
+      no wider than the step              1.281   0.0887
+      any part up to the step             1.143   0.0273
+      half or the whole step, by chance   1.194   0.0508
+   to and fro, 0.4
+      half, nearest whole                 0.851   0.0178
+      no wider than half                  1.041   0.0210
+      no wider than the step              0.643   0.0474
+      any part up to the step             1.202   0.0313
+      half or the whole step, by chance   1.092   0.0513
+   on and on, 0.2
+      half, nearest whole                 1.031   0.0214
+      no wider than half                  1.033   0.0209
+      no wider than the step              1.135   0.0892
+      any part up to the step             1.072   0.0296
+      half or the whole step, by chance   1.107   0.0547
+D. The nearest whole number is itself a part that is not fixed: the widest places over f d, any d: 1.2500, so it is under 2 for f under 1.600
+E. Parts that go up to 2, each under it: f_n = 2 - 1/(n+1)^2. A thing that holds still, last step after 3, 30, 3000 reads: always the first place, so times 0.8006 0.7278 0.7165

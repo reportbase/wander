@@ -13970,6 +13970,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The chain brought up to date a sixteenth time** (25 Dec 2026; Tom: "Update the chain"; `plans/written-levels.md`):
+  after BYT run 8; step 6 moved (at Fredericksburg the field steps with the rate as a walk of its own steps does, 0.90
+  a tenth, though its time in a slot is not a walk's; the median time in a slot does not give the steps); a sentence
+  offered for *Reads and Writes* §4 in place of its open walk sentence, and a clause for CLAUDE.md's R1810 line; held,
+  not ruled; no paper text changed.
 - **BYT run 8: does the field step with the rate as a walk would?** (25 Dec 2026; Tom: "Plan the walk test";
   predictions 6676ece; `plans/byt-plan.md`): Y1 and Y4 held, Y2 and Y3 killed. Read at one act in 1 to 30 seconds, a
   walk made of the field's own shuffled steps steps by its law (0.81 and 0.90 a tenth of the rate); the field at
@@ -15084,6 +15089,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   both. Counted as the paper counts bits the saving at one loss is 0.7 of a bit for a bell's moves, where the plan's
   one fixed code had 1.2. *Reads and Writes*, the first page's table and §5 "Half the last step"; C5.49; the state
   page; both rules files; `runs/one-rule/samebits.py`. No new ruling, no new number (R1698).
+- **DESI's combined figure** (25 Dec 2026; Tom, asked whether to add it to the physics paper's §5.1: "Add the DESI
+  figure"). The registered number Ω_m = 1/π (R474) is 4.3σ above DESI DR2 with the CMB in flat ΛCDM, 0.3027 ± 0.0036,
+  its own model, where the CMB alone is 0.2σ off and DESI's BAO alone 2.4σ. DESI's paper has those two 2.3σ apart. A fit
+  that lets dark energy change comes to 0.3191 ± 0.0056 and does not count, w = −1 being part of the prediction. By its
+  own kill line, set for the surveys of 2027–2028, the number is already past on today's best combination. It is not
+  marked killed: that is Tom's to rule. arXiv:2503.14738, opened.
+- **Has the part to be fixed?** (25 Dec 2026; Tom: "Work it out"). No: any part of home's last step will do, another
+  at every read, if none is over one line under 2. *Reads and Writes* §5, "A part that is not fixed"; C5.50;
+  `plans/any-part.md`. The first page's clause is unchanged, and a wording without a ratio is offered in the plan.
+  No new ruling.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
