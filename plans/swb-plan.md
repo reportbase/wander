@@ -608,7 +608,7 @@ the top, and the place a quarter of the difference in from one end is passed aga
 L − (L − S)/2, which is half the round. The two sides then last the same. That asks nothing of how wide it swings, nor that the pull be alike on the two sides.
 On a lopsided swing home comes to where the crossings are even, which is not half way between the tops, and it is the even place the reads want.
 
-**Made swings** (`runs/swb/own_home.py`, `runs/swb/own-home.txt`). Let go from 5, 60 and 150 degrees with home off by up to half the width, home is right to five
+**Made swings** (`runs/swb/own_home.py`, `runs/swb/own_home.txt`). Let go from 5, 60 and 150 degrees with home off by up to half the width, home is right to five
 places after one move. The miss, in places of 512, eight reads, with the clock exact:
 
 | Home off by | Kept, pace alone | Kept, waits or home put right | Beforehand, pace alone |
@@ -676,5 +676,5 @@ alike. One that knows how long each lasts may stand anywhere the thing passes. I
 
 **What is left.** The waits put right, said beforehand, on swings nobody has opened.
 
-*The paper.* §5 "A swing read so" and C5.59 were merged while this was worked out. They end on "The pace asks for no middle, and the reads do", which is so only of a reader that takes both sides of home to last
-alike. A correction is Tom's to approve and has not been made.
+*The paper* (the same day; Tom: "yes, make the correction to section 5"). §5 "A swing read so" and C5.59, merged while this was worked out, said that the pace asks for no
+middle and the reads do. They now say that the reads ask only for how long each side of home lasts, and that the limit is of a reader that takes the two alike.

@@ -1507,3 +1507,8 @@ page is changed.*
 
 *25 December 2026: a beat is for rests alone (Tom: "yes"; R1866). The tag is added at §5's "What a beat is for" and
 the first page's row, and the open question on a tick has two sentences more. No claim changed.*
+
+*25 December 2026: what the reads ask of home, corrected (Tom: "yes, make the correction to section 5"). §5's "A swing read so"
+said that the pace asks for no middle and the reads do. That is so only of a reader that takes both sides of home to last
+alike. One that sets its waits by how long each side lasted the last time round asks for no middle. C5.59 and the state
+page's line on home follow it.*
