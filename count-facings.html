@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kept reads tell the count</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 2, "One relation",
+   and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#dials { touch-action: none; cursor: grab; user-select: none; -webkit-user-select: none; } #all { cursor: pointer; touch-action: pan-y; }
+/* on a narrow screen the dials come first, then the controls */
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 10px; } .duo { display: contents; }
+  .controls { order: 1; } .late { order: 2; } #inside { max-height: 220px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Kept reads tell the count</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="ctl"><span id="ln">Facings</span><div class="seg" id="segN" role="group" aria-labelledby="ln"><button type="button" data-v="2">2</button><button type="button" data-v="3">3</button><button type="button" data-v="4">4</button><button type="button" data-v="5">5</button><button type="button" data-v="6">6</button><button type="button" data-v="20">20</button></div></div>
+    <div class="ctl"><span id="lk">K</span><div class="seg" id="segK" role="group" aria-labelledby="lk"><button type="button" data-v="2">2</button><button type="button" data-v="4">4</button><button type="button" data-v="8">8</button><button type="button" data-v="16">16</button><button type="button" data-v="32">32</button><button type="button" data-v="64">64</button></div></div>
+    <div class="ctl"><span id="lr">Reads kept</span><div class="seg" id="segR" role="group" aria-labelledby="lr"><button type="button" data-v="all">Every one</button><button type="button" data-v="last">Only the last</button></div></div>
+    <div class="ctl"><span id="lh">Homes</span><div class="seg" role="group" aria-labelledby="lh"><button type="button" id="bHomes">Elsewhere</button></div></div>
+    <div class="ctl"><span id="lq">Packaged</span><div class="seg" role="group" aria-labelledby="lq"><button type="button" id="bPack">Another way</button></div></div>
+    <div class="ctl"><span id="lg">Play</span><div class="seg" role="group" aria-labelledby="lg"><button type="button" id="bPlay">Stop</button></div></div>
+  </div>
+
+  <div class="duo">
+    <div class="figure late"><svg id="inside" viewBox="0 0 220 330" role="img" aria-label="What no read has: the members of the thing, a bar for each, up or down, and over them one way of packaging them"></svg></div>
+    <div class="figure"><svg id="dials" viewBox="0 0 480 340" role="group" aria-label="Six reads of one thing, a dial for each. Dark is where a read could still fall, given the reads kept. Drag round a dial to turn the thing and keep that read; those kept before it stay while they can"></svg></div>
+  </div>
+  <div class="figure late"><svg id="all" role="img" aria-label="Across, things of 2, 3, 4, 5, 6 and 20 facings; down, none to five reads kept. Each small ring is dark where the next read could still fall. Press one to try it"></svg></div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // KEPT READS TELL THE COUNT (25 Dec 2026, Tom: "continue making demos for the harder to understand claims and concepts of the papers.", then "yes" to
+  // the next two; plans/claim-demos.md, section 9).  R1807, on R1764, R1817, R1808: any assembly of facings is one relation to a read, home and one place across, so no read has the count in it.
+  // Reads kept together do: n facings are told by the first read that those already kept fix, after at least n reads.
+  // A thing here is n numbers, a member each, their common size nothing: a direction.  A read has a home h and a place across u, each any mix of the members, and holds how h·x stands to u·x and no more.
+  //   The dials: six reads of one thing, home at the top of each, what lies across at the foot, 2K places right round.  Dark is every place a read could still fall in, given the places kept.  Turn a dial and
+  //     that read is kept.  With n facings n − 1 can be put where you like; then the rest are told.  One more put elsewhere, and the one kept longest has to go.
+  //   Inside: the members, which no read has, and one way of packaging them.  Package them another way and nothing in the dials moves, since it only names directions (R1762): it is in the key.
+  //   The rings: every count and every number of reads kept.  The first row is alike whatever the count.  Each count's rings close one row lower than the last, and 20's not at all in six reads.
+  // Taken away: that the reads are kept.  Keep only the last and nothing is told past two facings, however many are read.  And K: a kept place is only a place, so at a small K the count blurs (R1808).
+  // The page knows every home and place across, the key (R1784).  The homes were picked among a few hundred draws so that no two of six reads are nearly one; "Elsewhere" draws them as they come.
+  // A place kept is held as a pair, and which of the K it is in is found from the edges' pairs, with no angle.  Classical throughout: a direction with n parts has n − 1 to give.
+  var $ = function (id) { return document.getElementById(id); }, css = function (v) { return 'var(' + v + ')'; }, f1 = function (x) { return x.toFixed(1); }, SIX = 6, TRIES = function (K) { return K < 8 ? 1500 : 500; }, COUNTS = [2, 3, 4, 5, 6, 20];
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches, q = new URLSearchParams(location.search);
+  var st = { n: 3, K: 32, only: false, homes: 0, kept: [], m: 0, on: false, wait: 0, go: null }, sets = {}, X = {}, tree = 1;      // kept: { i, v }, newest first; m: how many reads taken
+  function rng(seed) { var a = seed >>> 0; return function () { a = (a + 0x6D2B79F5) >>> 0; var t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+  function bell(r) { return Math.sqrt(-2 * Math.log(1 - r())) * Math.cos(2 * Math.PI * r()); }
+  function dot(a, b) { var s = 0; for (var i = 0; i < a.length; i++) s += a[i] * b[i]; return s; }
+  function unit(a) { var l = Math.sqrt(dot(a, a)); return a.map(function (v) { return v / l; }); }
+  function less(a, basis) { a = a.slice(); for (var k = 0; k < 2; k++) basis.forEach(function (b) { var d = dot(a, b); for (var i = 0; i < a.length; i++) a[i] -= d * b[i]; }); return a; }
+  function some(n, r) { var a = []; for (var i = 0; i < n; i++) a.push(bell(r)); return unit(a); }
+
+  // ── THE READS: a home and a place across for each of six ──
+  function draw6(n, seed) { var r = rng(seed * 7919 + n * 104729), o = []; for (var i = 0; i < SIX; i++) { var h = some(n, r); o.push({ h: h, u: unit(less(some(n, r), [h])) }); } return o; }
+  // how far a read falls outside those before it: the least of it over every read that comes after n − 1 others is what tells two apart
+  function apart(R, n) { var worst = 1, r = rng(5); for (var t = 0; t < 12; t++) { var x = some(n, r), C = R.map(function (d) { return row(d, value(d, x)); }), m = Math.min(n - 1, SIX); for (var s = 0; s + m <= SIX; s++) { var B = []; for (var i = s; i < s + m; i++) { var v = less(C[i], B), l = Math.sqrt(dot(v, v)); worst = Math.min(worst, l); B.push(v.map(function (y) { return y / (l || 1); })); } } } return worst; }
+  function reads(n) { var key = n + ':' + st.homes; if (!sets[key]) { if (st.homes) sets[key] = draw6(n, st.homes); else { var best = -1; for (var s = 1; s <= 240; s++) { var R = draw6(n, 1000 + s), a = apart(R, n); if (a > best) { best = a; sets[key] = R; } } } } return sets[key]; }
+  function value(d, x) { var a = dot(d.h, x), b = dot(d.u, x), l = Math.sqrt(a * a + b * b) || 1; if (b < 0 || (b === 0 && a < 0)) l = -l; return [a / l, b / l]; }       // home's part and the other's, the sign of both together nothing
+  function row(d, v) { var o = []; for (var i = 0; i < d.h.length; i++) o.push(v[1] * d.h[i] - v[0] * d.u[i]); return o; }                                             // what a read holds of the thing: this times it is nothing
+  function thing(n) { var key = n + ':' + st.homes; return X[key] || (X[key] = some(n, rng(n * 31 + st.homes + 3))); }
+  function setThing(x) { X[st.n + ':' + st.homes] = x; }
+
+  // the thing nearest to x that has all these reads as they stand
+  function turned(x, rows) { var B = []; rows.forEach(function (c) { var v = less(c, B), l = Math.sqrt(dot(v, v)); if (l > 1e-9) B.push(v.map(function (y) { return y / l; })); }); var o = less(x, B), k = 0; while (dot(o, o) < 1e-8 && k < x.length) { o = less(x.map(function (_, i) { return i === k ? 1 : 0.1; }), B); k++; } return unit(o); }
+
+  // ── THE PLACES: 2K right round, the edges had by halving ──
+  var edges = {}; function E(K) { if (edges[K]) return edges[K]; var s = [0, 1]; for (var k = K; k > 1; k /= 2) { var l = Math.sqrt(s[0] * s[0] + s[1] * s[1]); s = unit([s[0] + l, s[1]]); } var o = [[1, 0]]; for (var j = 1; j <= 2 * K; j++) { var e = o[j - 1]; o.push(unit([e[0] * s[0] - e[1] * s[1], e[0] * s[1] + e[1] * s[0]])); } return (edges[K] = o); }
+  function place(v, K) { var e = E(K), lo = 0, hi = 2 * K; while (hi - lo > 1) { var m = (lo + hi) >> 1; if (e[m][0] * v[1] - e[m][1] * v[0] >= 0) lo = m; else hi = m; } return lo; }
+  // everywhere read j could fall, the reads kept being known to their places and no better
+  function could(n, x, R, kept, j, K, many) { var o = new Uint8Array(2 * K); if (kept.length < n - 1) { o.fill(1); return o; }       // one thing or more still free: that it can fall anywhere is exact
+    var e = E(K), r = rng(17 + j + n * 7), P = kept.map(function (i) { return place(value(R[i], x), K); }), m = n - 1; o[place(value(R[j], x), K)] = 1;
+    for (var t = 0; t < many; t++) { var rows = []; for (var k = 0; k < m; k++) { var a = e[P[k]], b = e[P[k] + 1], z = r(), w = t < (1 << m) ? ((t >> k) & 1 ? 0.9999 : 0.0001) : z < 0.3 ? 0.0001 : z > 0.7 ? 0.9999 : (z - 0.3) / 0.4; rows.push(row(R[kept[k]], unit([a[0] * (1 - w) + b[0] * w, a[1] * (1 - w) + b[1] * w]))); }          // the ends of the places are tried most: what they can bring lies farthest
+      var y = turned(x, rows), ok = true; for (k = m; k < kept.length && ok; k++) ok = place(value(R[kept[k]], y), K) === P[k]; if (ok) o[place(value(R[j], y), K)] = 1; }
+    return o; }
+
+  // ── DRAWING ──
+  function on(v, cx, cy, r) { return [cx + r * 2 * v[0] * v[1], cy - r * (v[0] * v[0] - v[1] * v[1])]; }           // a pair's place on its ring: home at the top, across at the foot
+  function xy(p) { return f1(p[0]) + ' ' + f1(p[1]); }
+  function arcs(o, K, cx, cy, r, w, col) { var e = E(K), N = 2 * K, s = '', i, j; if (o.every(function (v) { return v; })) return '<circle cx="' + cx + '" cy="' + cy + '" r="' + r + '" fill="none" stroke="' + css(col) + '" stroke-width="' + w + '"/>';
+    for (i = 0; i < N; i++) if (o[i] && !o[(i + N - 1) % N]) { for (j = i; o[(j + 1) % N]; j++); s += 'M' + xy(on(e[i], cx, cy, r)) + 'A' + r + ' ' + r + ' 0 ' + (j - i + 1 > K ? 1 : 0) + ' 1 ' + xy(on(e[(j + 1) % N], cx, cy, r)); }
+    return '<path d="' + s + '" fill="none" stroke="' + css(col) + '" stroke-width="' + w + '"/>'; }
+  var D = $('dials'), RAD = 58; function centre(i) { return [80 + 160 * (i % 3), 88 + 164 * Math.floor(i / 3)]; }
+  function drawDials() { var n = st.n, R = reads(n), x = thing(n), K = st.K, e = E(K), ids = st.kept.map(function (k) { return k.i; }), s = '';
+    for (var i = 0; i < SIX; i++) { var c = centre(i), cx = c[0], cy = c[1], mine = ids.indexOf(i), ticks = ''; s += '<circle cx="' + cx + '" cy="' + cy + '" r="' + RAD + '" fill="' + css('--panel') + '" stroke="' + css('--faint') + '" stroke-width="13"/>';
+      if (mine >= 0) { var v = value(R[i], x), p = place(v, K), A = on(e[p], cx, cy, RAD + 6.5), Z = on(e[p + 1], cx, cy, RAD + 6.5), t = on(v, cx, cy, RAD - 14); s += '<path d="M' + cx + ' ' + cy + 'L' + xy(A) + 'A' + (RAD + 6.5) + ' ' + (RAD + 6.5) + ' 0 0 1 ' + xy(Z) + 'Z" fill="' + css('--line') + '" opacity="0.45"/><path d="M' + cx + ' ' + cy + 'L' + xy(t) + '" stroke="' + css('--fg') + '" stroke-width="5" stroke-linecap="round"/><circle cx="' + f1(on(v, cx, cy, RAD)[0]) + '" cy="' + f1(on(v, cx, cy, RAD)[1]) + '" r="7.5" fill="' + css('--fg') + '" stroke="' + css('--panel') + '" stroke-width="2"/><circle cx="' + cx + '" cy="' + cy + '" r="5" fill="' + css('--fg') + '"/>'; }
+      else s += arcs(could(n, x, R, ids, i, K, TRIES(K)), K, cx, cy, RAD, 13, '--fg');
+      if (K <= 32) { for (var j = 0; j < 2 * K; j++) ticks += 'M' + xy(on(e[j], cx, cy, RAD - 6.5)) + 'L' + xy(on(e[j], cx, cy, RAD + 6.5)); s += '<path d="' + ticks + '" stroke="' + css('--panel') + '" stroke-width="' + (K > 16 ? 0.8 : 1.4) + '" opacity="0.8"/>'; }
+      s += '<circle cx="' + cx + '" cy="' + (cy - RAD - 14) + '" r="4.5" fill="' + css('--panel') + '" stroke="' + css('--fg') + '" stroke-width="2.6"/>'; }
+    D.innerHTML = s; }
+
+  // the members, and a way of packaging them: a tree of twos over them
+  function drawInside() { var n = st.n, x = thing(n), s = '', w = 200 / n, bar = Math.min(26, w * 0.62), mid = 240, tall = 80, r = rng(tree * 101 + n), big = 0, m = function (i) { return 10 + (i + 0.5) * w; }; x.forEach(function (v) { big = Math.max(big, Math.abs(v)); });
+    s += '<path d="M6 ' + mid + 'H214" stroke="' + css('--line') + '" stroke-width="1.2"/>'; x.forEach(function (v, i) { var h = tall * v / Math.max(big, 0.35); s += '<rect x="' + f1(m(i) - bar / 2) + '" y="' + f1(h > 0 ? mid - h : mid) + '" width="' + f1(bar) + '" height="' + f1(Math.max(1, Math.abs(h))) + '" fill="' + css('--fg') + '"/>'; });
+    var deep = 0, nodes = []; (function split(a, b, d) { deep = Math.max(deep, d); if (b - a === 1) return { x: m(a), d: d, leaf: true }; var c = a + 1 + Math.floor(r() * (b - a - 1)), L = split(a, c, d + 1), G = split(c, b, d + 1), me = { x: (L.x + G.x) / 2, d: d, L: L, G: G }; nodes.push(me); return me; })(0, n, 0);
+    var top = 10, foot = 150, Y = function (o) { return o.leaf ? foot : top + (foot - 12 - top) * o.d / Math.max(1, deep); }; nodes.forEach(function (o) { s += '<path d="M' + f1(o.L.x) + ' ' + f1(Y(o.L)) + 'V' + f1(Y(o)) + 'H' + f1(o.G.x) + 'V' + f1(Y(o.G)) + '" fill="none" stroke="' + css('--line') + '" stroke-width="' + (n > 6 ? 1.6 : 2.6) + '" stroke-linejoin="round"/>'; }); $('inside').innerHTML = s; }
+
+  // every count, and every number of reads kept
+  var T = $('all'), TW = 860, small; function drawAll() { small = T.parentNode.clientWidth < 560; TW = small ? 420 : 860; var left = small ? 34 : 110, cw = (TW - left) / 6, ch = small ? 54 : 62, r = small ? 16 : 19, top = 30, s = ''; T.setAttribute('viewBox', '0 0 ' + TW + ' ' + (top + 6 * ch));
+    COUNTS.forEach(function (n, c) { var cx = left + (c + 0.5) * cw, per = n > 6 ? 10 : n; for (var i = 0; i < n; i++) s += '<rect x="' + f1(cx + (i % per - per / 2) * 6 + 1) + '" y="' + (n > 6 ? 4 + 9 * Math.floor(i / per) : 8) + '" width="4" height="7" fill="' + css('--line') + '"/>'; });
+    for (var m = 0; m < 6; m++) { var cy = top + (m + 0.5) * ch; for (var k = 0; k < m; k++) s += '<circle cx="' + f1(left - 12 - (small ? 6.5 : 12) * k - (small ? 0 : 14)) + '" cy="' + f1(cy) + '" r="' + (small ? 2.6 : 4) + '" fill="' + css(st.only && k ? '--hair' : '--fg') + '"/>';
+      COUNTS.forEach(function (n, c) { var cx = left + (c + 0.5) * cw, R = reads(n), x = some(n, rng(n * 13 + 1)), kept = []; for (var i = 0; i < m; i++) if (!st.only || i === m - 1) kept.push(i); if (n === st.n && m === (st.only ? st.m : st.kept.length)) s += '<rect x="' + f1(cx - cw / 2 + 4) + '" y="' + f1(cy - ch / 2 + 2) + '" width="' + f1(cw - 8) + '" height="' + (ch - 4) + '" rx="8" fill="none" stroke="' + css('--fg') + '" stroke-width="2"/>';
+        s += '<circle cx="' + f1(cx) + '" cy="' + f1(cy) + '" r="' + r + '" fill="' + css('--panel') + '" stroke="' + css('--faint') + '" stroke-width="7"/><circle cx="' + f1(cx) + '" cy="' + f1(cy) + '" r="' + r + '" fill="none" stroke="' + css('--hair') + '" stroke-width="1"/>' + arcs(could(n, x, R, kept, m, st.K, TRIES(st.K)), st.K, +f1(cx), +f1(cy), r, 7, '--fg'); }); }
+    T.innerHTML = s; }
+
+  // ── TURNING THE THING ──
+  function draw() { drawDials(); drawInside(); }
+  function keep(i, v, base) { var n = st.n, R = reads(n), x = thing(n), was = (base || st.kept).filter(function (k) { return k !== i && k.i !== i; }), hold = st.only ? [] : was.slice(0, Math.max(0, n - 2));      // the newest stay, as many as can
+    if (v) { setThing(turned(x, [row(R[i], v)].concat(hold.map(function (k) { return row(R[k.i], k.v); })))); x = thing(n); } if (!(st.kept[0] && st.kept[0].i === i)) st.m++; st.kept = [{ i: i, v: value(R[i], x) }].concat(v ? hold : st.only ? [] : was); draw(); }
+  function press(id, v) { Array.prototype.forEach.call($(id).querySelectorAll('button'), function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === String(v))); }); }
+  function show() { press('segN', st.n); press('segK', st.K); press('segR', st.only ? 'last' : 'all'); draw(); drawAll(); }
+  function start(n, m) { st.n = n; st.kept = []; st.go = null; st.wait = 0; st.m = m || 0; var R = reads(n), x = thing(n); for (var i = 0; i < (m || 0); i++) if (!st.only || i === m - 1) st.kept.unshift({ i: i, v: value(R[i], x) }); show(); }
+  function told() { var n = st.n, R = reads(n), x = thing(n), ids = st.kept.map(function (k) { return k.i; }), o = []; for (var i = 0; i < SIX; i++) o.push(ids.indexOf(i) >= 0 ? -1 : could(n, x, R, ids, i, st.K, TRIES(st.K)).reduce(function (a, b) { return a + b; }, 0) / (2 * st.K)); return o; }
+  // by itself: each read in turn put somewhere, until the rest are told, and then another count
+  var going = false, last = 0, dice = rng(8); function begin() { if (!going) { going = true; last = 0; requestAnimationFrame(tock); } }
+  function tock(t) { var d = last ? Math.min(60, t - last) : 0; last = t; if (st.go) { var g = st.go; g.t = Math.min(1, g.t + d / 800); var s = g.t * g.t * (3 - 2 * g.t), a = Math.PI * (g.from + (g.to - g.from) * s); keep(g.i, [Math.cos(a), Math.sin(a)], g.base); if (g.t === 1) { st.go = null; st.wait = 0; drawAll(); } }
+    else if (st.on) { st.wait += d; var free = st.only ? SIX : Math.min(SIX, st.n - 1), done = st.kept.length >= free || (st.only && st.lap >= SIX); if (done ? st.wait > 2800 : st.wait > 700) { if (done) { st.lap = 0; start(COUNTS[(COUNTS.indexOf(st.n) + 1) % COUNTS.length]); } else { var i = st.only ? (st.lap || 0) : st.kept.length, f = dice(); st.lap = i + 1; st.go = { i: i, from: f, to: f + 0.35 + 0.3 * dice(), t: 0, base: st.kept.slice() }; } } }
+    if (st.on || st.go) requestAnimationFrame(tock); else going = false; }
+  function run(yes) { st.on = yes; st.wait = 0; if (!yes) st.go = null; $('bPlay').textContent = yes ? 'Stop' : 'Play'; if (yes) { st.lap = 0; begin(); } }
+
+  $('segN').addEventListener('click', function (e) { var v = +e.target.dataset.v; if (v) { run(false); start(v); } });
+  $('segK').addEventListener('click', function (e) { var v = +e.target.dataset.v; if (v) { st.K = v; show(); } });
+  $('segR').addEventListener('click', function (e) { var v = e.target.dataset.v; if (v) { st.only = v === 'last'; if (st.only) st.kept = st.kept.slice(0, 1); st.go = null; show(); } });
+  $('bHomes').addEventListener('click', function () { run(false); st.homes++; start(st.n, Math.min(st.kept.length, SIX)); });
+  $('bPack').addEventListener('click', function () { tree++; drawInside(); });
+  $('bPlay').addEventListener('click', function () { var go = !st.on; if (go) start(st.n); run(go); });
+  (function () { var i = -1, base = null, from = null, at = function (e) { var m = D.getScreenCTM(); return [(e.clientX - m.e) / m.a, (e.clientY - m.f) / m.d]; }, pair = function (P) { var c = centre(i), dx = P[0] - c[0], dy = c[1] - P[1], l = Math.sqrt(dx * dx + dy * dy); if (l < 6) return null; var v = [l + dy, dx]; if (v[0] < 1e-6 * l) v = [0, 1]; v = unit(v); return v[1] < 0 ? [-v[0], -v[1]] : v; };
+    D.addEventListener('pointerdown', function (e) { var P = at(e); i = Math.max(0, Math.min(2, Math.floor(P[0] / 160))) + 3 * (P[1] > 172 ? 1 : 0); run(false); base = st.kept.slice(); from = P; try { D.setPointerCapture(e.pointerId); } catch (_) {} e.preventDefault(); var v = pair(P), ids = base.map(function (k) { return k.i; }); if (!v) return; if (ids.indexOf(i) < 0 && ids.length >= st.n - 1 && could(st.n, thing(st.n), reads(st.n), ids, i, st.K, TRIES(st.K))[place(v, st.K)]) keep(i, null); else if (ids.indexOf(i) < 0) keep(i, v, base); });       // pressed where it has to be, a told read is only read
+    D.addEventListener('pointermove', function (e) { if (i < 0) return; var P = at(e); if (from && Math.abs(P[0] - from[0]) + Math.abs(P[1] - from[1]) < 6) return; from = null; var v = pair(P); if (v) keep(i, v, base); });
+    ['pointerup', 'pointercancel'].forEach(function (k) { D.addEventListener(k, function () { if (i >= 0) drawAll(); i = -1; }); }); })();
+  T.addEventListener('click', function (e) { var m = T.getScreenCTM(), left = small ? 34 : 110, ch = small ? 54 : 62, c = Math.floor(((e.clientX - m.e) / m.a - left) / ((TW - left) / 6)), r = Math.floor(((e.clientY - m.f) / m.d - 30) / ch); if (c < 0 || c > 5 || r < 0 || r > 5) return; run(false); start(COUNTS[c], r); });
+  window.addEventListener('resize', drawAll);
+
+  var n = +q.get('n'), K = +q.get('K'); if (COUNTS.indexOf(n) >= 0) st.n = n; if ([2, 4, 8, 16, 32, 64].indexOf(K) >= 0) st.K = K; st.only = q.get('reads') === 'last'; st.homes = Math.max(0, +q.get('homes') || 0);
+  start(st.n, Math.max(0, Math.min(6, +q.get('kept') || 0))); run(!calm && q.get('go') !== '0');
+  window.__count = { state: st, start: start, keep: keep, told: told, could: could, reads: reads, thing: thing, value: value, row: row, turned: turned, place: place, edges: E, apart: apart, run: run };
+})();
+</script>
+</body>
+</html>

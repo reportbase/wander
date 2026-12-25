@@ -43,6 +43,8 @@ concepts of the papers."):
 | --- | --- | --- |
 | What keeping a place is for (§5, R1867) | `keep-place.html` | yes: settled now and then; knocks over half a place; one large in 100 |
 | A spin's many rings (§13, R1839) | `many-rings.html` | yes: the phase let go |
+| Why some primes have a prime ratio and others none (§6a, R1776) | `prime-turn.html` | yes: a prime with no quarter turn. Turned half way, all come back |
+| What no read can tell of its facings (§2, R1807) | `count-facings.html` | yes: only the last read kept; a small K |
 
 ## To make, in the order proposed
 
@@ -209,3 +211,37 @@ With a thing that moves the same rows are part full or empty.
 **Checked.** `runs/write-broken/check.py` goes by whole fractions where the page goes by floating numbers: the still thing's figure is alike to 2 parts in a million by the sixth read and 1 in 1,000 by
 the tenth. Past that the page draws a still thing's finer digits at random, as it always has. For moves by a bell the page's loss is 0.0217 of what the move takes at the half and 0.1014 at the whole step, as
 `runs/any-part/check.txt` has it. `npm test` was not run.
+
+## 8. Which primes turn a quarter (`prime-turn.html`)
+
+**What it shows.** A board with a counter in every row, each x squares on from the one below, counted round after p. The counters are turned a quarter round home.
+
+- **At 5, 13, 17, …** two steps bring them all back into the holes they left. The cell of the pattern is then a square of p squares, its side a across and b up: the one relation with a² + b² = p, read from
+  either end.
+- **At 3, 7, 11, …** no step does. The cell still holds p squares and is never a square.
+- **At 2** the one step there is does, a and b alike: the nexus, its own mirror (R1781).
+- **Turned twice,** every pattern of every prime comes back: every odd prime has the half turn.
+- **Why:** the p − 1 steps stand in one ring. The step has to go half way round in two equal strides, so there has to be a place a quarter of the way round, and there is only where 4 divides p − 1.
+
+**What is put in.** That the steps make one ring is Gauss's (1801), and which g it is drawn by is only the drawing's. All of it is classical. The board is a weaver's: these are the regular satins, and those that come back the "square satins",
+which Lucas worked in 1867. That is told from two later papers (*Satins, lattices, and extended Euclid's algorithm*, doi 10.1007/s13160-021-00477-9; arXiv 2108.09464) as a search gave them; Lucas was not read. The primes are counted and not made (R1790), and the
+agreement is about the mathematics (R1800).
+
+**Checked.** All 483 steps of the 18 primes to 61, the counters turned one square at a time: each comes back just where x² + 1 is a multiple of p, where the cell is a square, where two strides end half way round, and where p is a sum of two squares. No faults.
+
+## 9. Kept reads tell the count (`count-facings.html`)
+
+**What it shows.** Six reads of one thing, a dial each, home at the top. Dark is every place a read could still fall in, given the places kept.
+
+- **One read** leaves the others wherever they were, unless there are only two facings, and by itself is the same for 2 facings as for 20.
+- **With n facings** n − 1 reads can be put anywhere, and then the rest are told. So the count is told by the next one, after at least n reads. One more put elsewhere, and the one kept longest has to go.
+- **Of 20,** six reads tell nothing yet.
+- **Packaged another way,** no dial moves.
+- **Only the last read kept:** nothing is told past two facings, however many are read.
+- **A small K:** a kept place is only a place. On the mean the told reads are known to 0.05 of the ring at K = 32, 0.19 at 8 and 0.72 at 2, so the count blurs (R1808).
+
+**What is put in.** The page knows every home and place across, the key (R1784). The homes were picked among 240 draws so that no two of the six reads are nearly one; "Elsewhere" takes them as they come, and some are told less well. That a direction of n parts has n − 1 to give is
+classical, and so is the wall from outside. Which places a read *could* fall in is geometry and needs no law of chance; the even weight is not shown here.
+
+**Checked.** One read against 100,000 things at random, any of the six dials, for 2, 3, 6 and 20 facings: 16 places alike to within chance. Every told ring at every K against 60,000 tries worked another way: no place missed. For K = 4, things
+at random that fell in the kept places: the same places. `npm test` was not run for either page.
