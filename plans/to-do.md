@@ -10,11 +10,12 @@ commit a paper or a book scan; give the file to a session instead.
 
 ## First
 
-- [ ] **Send the K note to a specialist** (`papers/k-note.pdf`, three pages). The paper's first page rests on it
-  (R1830), and no mathematician has read it. Ask **Rainer Löwen** first (Technische Universität Braunschweig): he
-  wrote a survey of Salzmann's work, on which the note's facts rest, and published on neighbouring planes in April
-  2025. *What a reply settles:* whether a step is wrong, and whether the theorem is known. The older crossing note
-  (`papers/crossing-note.pdf`, R1829) can go with it, but nothing on the first page waits on it now.
+- [ ] **Send the K note to a specialist** (`papers/k-note.pdf`, four pages; since 25 December with a second theorem,
+  for odd counts too, R1841). The paper's first page rests on it (R1830), and no mathematician has read it. Ask
+  **Rainer Löwen** first (Technische Universität Braunschweig): he wrote a survey of Salzmann's work, on which the
+  note's facts rest, and published on neighbouring planes in April 2025. *What a reply settles:* whether a step is
+  wrong, and whether the theorem is known. The older crossing note (`papers/crossing-note.pdf`, R1829) can go with it,
+  but nothing on the first page waits on it now.
 - [ ] **Get *Compact Projective Planes*** (Salzmann, Betten, Grundhöfer, Hähl, Löwen, Stroppel; de Gruyter 1995), by
   a library loan. The parts wanted are the chapter on planes of dimension two and the pages around 63.8. *What it
   settles:* the facts the note takes as known are cited there

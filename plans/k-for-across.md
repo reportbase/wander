@@ -116,7 +116,8 @@ from line to line.
 the note for a specialist"): theorem, facts used, proof and three questions. It asks only for the pairing on each
 line, induced by a move. Another Claude, briefed to break it and not shown this plan, found no step wrong and no
 counterexample. It put right the reason given for one classical fact and a remark that claimed more than its example
-shows. No mathematician has read it.
+shows. No mathematician has read it. On 25 December a second theorem was added, for any count of 3 or more, odd or
+even (`plans/odd-count.md`); the note is four pages now.
 
 **A second proof.** The same day another session, not knowing of the note, proved the same theorem in standard terms
 for the crossing note. Steps 1 to 4 came out alike; the ending went by limits of reflections, as R1829's does, and a
