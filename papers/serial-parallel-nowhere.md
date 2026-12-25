@@ -15071,6 +15071,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1860 recorded** (25 Dec 2026): *Reads and Writes*, the first page's third clause for the write, the paragraphs
   under it and its table; §5, "K from home's last step" and "Half the last step"; the state page; both rules files;
   `plans/one-rule.md`.
+- **R1857 and R1856, bit for bit** (25 Dec 2026; Tom, asked whether to add to the paper that for a moving thing the
+  mean of many steps does better bit for bit: "Add it to the paper"). What the WSC plan left for Tom, settled. With
+  every place there, and not only where they are few, three tenths of the mean of ten steps loses about a third of what
+  half the last step does, for at most a fifth of a bit a read more, under the twelve laws. A strict to and fro goes
+  the other way, and a thing that holds still is told far faster by half the last step, which stays the one rule for
+  both. Counted as the paper counts bits the saving at one loss is 0.7 of a bit for a bell's moves, where the plan's
+  one fixed code had 1.2. *Reads and Writes*, the first page's table and §5 "Half the last step"; C5.49; the state
+  page; both rules files; `runs/one-rule/samebits.py`. No new ruling, no new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

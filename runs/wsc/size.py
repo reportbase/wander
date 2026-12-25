@@ -1,6 +1,7 @@
 """WSC: sizing on made-up streams, before any data are opened (plans/wsc-plan.md). About half a minute on four cores."""
 import math,sys,numpy as np
 from concurrent.futures import ProcessPoolExecutor
+import os,sys; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))      # found under python3 -I too, as runs/rw-map/checks.sh runs it
 from machine import *
 n=30000; M=1/300
 def ar(z,a):
