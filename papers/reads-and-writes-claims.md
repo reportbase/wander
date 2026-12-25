@@ -180,6 +180,7 @@ C16 by section, then CL for the Closing.
 | C3.13 | Of every smooth law, a fine read of K equal-weight places misses least of the Cauchy: K²J tends to at least π²/12, with equality only there, up to a thumb and a power. Not so for few places. | exact | `runs/between-laws/check.py`, `plans/between-laws.md` | thin | R1806, R1810, R1818 | §3 "A fine read misses least at the Cauchy" |
 | C3.14 | One read of K slots leaves which of its K places was kept, log₂ K bits, one bit at K = 2; that is the length of the record, and what it tells of the paint is less where the paint leans. | def | | | R1780, R1821 (changing R1660) | §3 "One read leaves log₂ K bits" |
 | C3.15 | The thumb is the gap between the pivot and the picked point, and the read's unit; laid from home it ends at the nexus, the stage's median, so the nexus is a place and not the thumb itself. | def | | | R1633, R1757, R1822 (changing R1677) | §3 "The thumb ends at the nexus" |
+| C3.16 | A cycle that reads in halvings from the join meets the nexus, the K = 2 read's edge, as an edge of its kept slot: a share crossing it is missed in 0.016 to 0.026 of crossings against 0.006 or less at another place; a cycle whose first slot's edge is elsewhere marks that place instead, at the same depth. | measured | `plans/nts-plan.md` | none | R1677 | §3 "The thumb ends at the nexus" |
 
 ### §4. Things are writes
 
