@@ -1188,15 +1188,26 @@ the last (§6a). A byte is one read of 256 slots or eight reads of two. The two 
 what each act needs held, 256 slots or 2, and not in the slot. The bits are the length of the record. How much of them
 is news about the paint is less wherever the paint leans ("The capacity is spent two ways", below). (Changes R1660.)
 
-**N is never read, only K.** N, how much there is or how many things lie out there, never enters a read, and is
-unknowable to one. The slots, their edges and their reach follow from K alone, and a read costs the same whatever N
-(R1658, R1675). So K is not based on N: it is simply the capacity to read, not a part of N and not sized by it, the same
-K over a paint of any size (R1730). Nor does pointing need N. The relation space is always the same and is not N; N is
-what it points at (R1728). Neither member is sized, the ratio b/a is the same when both are scaled alike, and a
-proportion points into N whatever N is, as a quantile does. N enters only where a proportion is turned into a count, and
-that step is never the read's (R1729): N is counted, as the record of many writes, or declared, B = A, the dual
-vantage's (§4, §6). This is the **cull**: the Cauchy holds K, not N (R1575). **Checked**: a ring of 23 tools held the
-same at every N from 100 to 10¹⁵ and without end (`ring.html`).
+**N is never read, only K.** N, how many things lie out there, never enters a read, and nor does how much there is.
+The reason is not that N is hidden. A and B are continuous streams, so there is no N in them to know: a count comes
+only where a stream is cut into parts, or where writes are kept and counted. The one count in a read is K (R1843). The
+slots, their edges and their reach follow from K alone, and a read costs the same whatever N (R1658, R1675). So K is
+not based on N: it is simply the capacity to read, not a part of N and not sized by it, the same K over a paint of any
+size (R1730). Nor does pointing need N. The relation space is always the same and is not N; N is what it points at
+(R1728). Neither member is sized, the ratio b/a is the same when both are scaled alike, and a proportion points into N
+whatever N is, as a quantile does. N enters only where a proportion is turned into a count, and that step is never the
+read's (R1729): N is counted, as the record of many writes, or declared, B = A, the dual vantage's (§4, §6). This is
+the **cull**: the Cauchy holds K, not N (R1575). **Checked**: a ring of 23 tools held the same at every N from 100 to
+10¹⁵ and without end (`ring.html`).
+
+**Where a stream comes in parts.** Some do, as light does. Then there is an N, and the read never asks it: the slots
+are the same. What changes is what can land in them. A and B that come in n whole parts between them stand in n + 1
+ways and no more. Three parts can land in 4 of the slots at K = 8, seven in 6, and from 11 parts on in all 8 (counted,
+`runs/no-count/check.py`). Two continuous streams can land in every slot at every K. So a stream in many parts is, to
+a read of few slots, like a continuous one, and this too asks only how n stands to K. That the streams are continuous
+is the paint's, and is put in, not shown. That the relation space has no gap is its own, whatever is laid on it (§2).
+And being continuous takes away the count, not the amount: a stream with no N in it can still be so many litres. That
+neither a nor b has a size comes from elsewhere, neither being preferred (§2; R1843).
 
 **The river and the reservoir.** A picture for the throttle (R1678): N is a river, flowing continuously, the play's; K
 is a reservoir, the relation space laid in K slots of equal weight, the whole river held at every K. The reservoir is

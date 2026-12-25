@@ -1167,6 +1167,11 @@ is still open in the table's row for moves that keep the weight alone; and "One 
 another and where only the members' names are. The wordings Tom ruled stand. No premise and no number changed
 (R1698).*
 
+*25 December 2026: R1843 (Tom: "maybe its not so much not knowing N but that A and B are continuous streams"; "yes,
+record the wording and put it in section 4", the passage being in §3). §3 "N is never read, only K" gives as its
+reason that continuous streams have no N in them, and no longer that N is unknowable; "Where a stream comes in parts",
+new. C3.6 reworded and C3.17 added. No premise of the read moved and no new number (R1698).*
+
 *25 December 2026: the first page says that the places of a, b and c are a surface (Tom: "yes, add it to the first
 page"). It stands with what follows and not with what is put in, since it comes out of one number to a read and of how
 reads cross; the first of the four things now says what crossing without a jump is, that any two reads near two that

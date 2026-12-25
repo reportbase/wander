@@ -10643,6 +10643,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1843** (25 Dec 2026; Tom: "maybe its not so much not knowing N but that A and B are continuous streams"; of the
+  wording offered, "yes, record the wording and put it in section 4"). **A and B are continuous streams, so there is
+  no N in them to know: a count comes only where a stream is cut into parts, or where writes are kept and counted.
+  The one count in a read is K. Where a stream does come in parts, as light does, there is an N, and the read never
+  asks it. That the streams are continuous is the paint's, and is put in. That the relation space has no gap is its
+  own.** Refines R1730, whose "unknowable" read as if there were a number the read fails to get. Being continuous
+  takes away the count and not the amount. With n whole parts there are n + 1 ways to stand
+  (`runs/no-count/check.py`). The passage is in §3, named §4 by mistake in the offer. No new number (R1698).
 - **R1841** (25 Dec 2026; Tom: "yes", asked "Shall I record this ruling and add the passage to section 2?"). **That
   the count of places right round a read is even need not be put in, where a third is possible. Any count of 3 or
   more on every read, odd or even, gives the ordinary relation space, the turns, the Cauchy, and one place across
@@ -13773,6 +13781,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **BYT run 2, the Earth's field at one second: Y4, Y6, Y7 held, Y5 killed at Sitka** (25 Dec 2026; Tom: "yes", to
+  planning a search for a stream sampled finely enough to hold a byte; `plans/byt-plan.md`, `runs/byt/byt2.py`,
+  `run2.txt`, `obs2.sha256`; predictions committed first, 161a80f; the data from `geomag.usgs.gov`, a host allowed for
+  it in a new personal environment Tom approved): a measured stream holds a byte; the field's total intensity at
+  Fredericksburg, Honolulu and Boulder, a week of one-second values against its own size, never left a byte's slot (±211
+  to ±314 nT) through the storm of 1 January, and the cycle's depth was set by how long it had written, 9 at the week's
+  end; at Sitka and College, under the auroral zone's edge, the field moved 1,374 to 1,511 nT and the cycle lost the
+  byte for 32 to 34 hours; held, not ruled.
 - **BYT run 1, a measured stream that holds a byte: Y1, Y2, Y3 held** (25 Dec 2026; Tom: "yes", to planning the search
   for a measured stream that holds a byte; `plans/byt-plan.md`, `runs/byt/byt.py`, `run1.txt`; predictions committed
   first, d3deb2d): a byte needs a stream moving less than 6 × 10⁻⁶ of its stage per act; no stream in the Jena file
@@ -14633,6 +14649,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **§2's passages on the read tightened** (25 Dec 2026; Tom: "yes, read section 2 cold and tighten it"): thirteen passages
   given one head and one order, with four statements put right beside R1829, R1830, R1841 and R1842; the wordings ruled
   stand (`papers/reads-and-writes-changes.md`, its last note).
+- **R1843 recorded** (25 Dec 2026; Tom: "yes, record the wording and put it in section 4"): *Reads and Writes* §3 "N
+  is never read, only K" reworded, "Where a stream comes in parts" new; C3.6 reworded, C3.17 new; the state page's
+  second premise; the rules files.
 - **The surface on the first page** (25 Dec 2026; Tom: "yes, add it to the first page"): that the places of three
   members are a surface comes out of one number to a read and of how reads cross, so it is said with what follows
   (`plans/clauses.md` "The surface", C2.32).

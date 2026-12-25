@@ -174,7 +174,7 @@ C16 by section, then CL for the Closing.
 | C3.3 | Densest at a centre and read evenly, with a and b recombining linearly: the densities the same from every centre are 1/(1 + αs + γs²), and a peak needs α = 0, γ > 0, the Cauchy. | exact | `runs/read-alone/check.py` | none | R1751 | §3 "The read by itself" |
 | C3.4 | Nothing picks a point; the single vantage forces that one is selected, and which slot is kept is the play's. | reading | `plans/calibrated-capacity.md` | | R1701, R1703, R1743 | §3 "Nothing picks a point" |
 | C3.5 | Capacity, thumb and map come as one package, none first. | reading | | | R1702 | §3 "Capacity, thumb and map, one package" |
-| C3.6 | No read has N; K is not based on N, and a proportion points into N whatever N is. | def | | | R1675, R1729, R1730 | §3 "N is never read, only K" |
+| C3.6 | No read has N; K is not based on N, and a proportion points into N whatever N is. Continuous streams have no N in them: a count comes where a stream is cut into parts or writes are kept and counted. That the streams are continuous is the paint's, and put in. | def | | | R1675, R1729, R1730, R1843 | §3 "N is never read, only K" |
 | C3.7 | Equal-weight slots carry the most bits. On LIGO strain and KiDS shapes, K = 2 to 64, the Cauchy's slots came within 3·10⁻⁵ to 2.6·10⁻⁴ bits of log₂ K; the chord's equal steps fell short by up to 0.0310378 = (4G/π − ln π)/ln 2. | measured | BIT run 1; EUC | | R1644 | §3 "Equal slots carry the most" |
 | C3.8 | K equal slots hold sinc²(π/2K) of the Fisher information about the nexus: 8/π² at K = 2, rising as 1 − π²/(12K²). | exact | KAL; `plans/information-theory.md` | | | §3 "What K slots hold of the whole" |
 | C3.9 | The slots' edges are laid from the map and K alone, by the handover's signs, with no total and no π. | exact | `plans/calibrated-capacity.md` | | R1700 | §3 "Calibrated against the map" |
@@ -185,6 +185,7 @@ C16 by section, then CL for the Closing.
 | C3.14 | One read of K slots leaves which of its K places was kept, log₂ K bits, one bit at K = 2; that is the length of the record, and what it tells of the paint is less where the paint leans. | def | | | R1780, R1821 (changing R1660) | §3 "One read leaves log₂ K bits" |
 | C3.15 | The thumb is the gap between the pivot and the picked point, and the read's unit; laid from home it ends at the nexus, the stage's median, so the nexus is a place and not the thumb itself. | def | | | R1633, R1757, R1822 (changing R1677) | §3 "The thumb ends at the nexus" |
 | C3.16 | A cycle that reads in halvings from the join meets the nexus, the K = 2 read's edge, as an edge of its kept slot: a share crossing it is missed in 0.016 to 0.026 of crossings against 0.006 or less at another place; a cycle whose first slot's edge is elsewhere marks that place instead, at the same depth. | measured | `plans/nts-plan.md` | none | R1677 | §3 "The thumb ends at the nexus" |
+| C3.17 | A and B that come in n whole parts between them stand in n + 1 ways, so they can land in only some of a read's slots where n is small: at K = 8, 3 parts in 4 slots, 7 in 6, 11 or more in all 8. | exact | `runs/no-count/check.py` | none | R1843 | §3 "Where a stream comes in parts" |
 
 ### §4. Things are writes
 

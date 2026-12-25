@@ -39,6 +39,10 @@ right, is it known, and what could stand in for the step's being linear. Its sha
 alike in law give the Cauchy, with no density assumed. `plans/cauchy-note.md` has the account; `runs/cauchy-note/check.py`
 tries it on cases. Build: `pdflatex` twice, in `papers/`; change the two together.
 
+*`runs/no-count/check.py` (25 Dec 2026, Tom: "maybe its not so much not knowing N but that A and B are continuous
+streams").* How many of a read's K slots a and b can land in when they come in n whole parts between them: 4 of 8 for
+3 parts, all 8 from 11. For §3 "Where a stream comes in parts" (R1843).
+
 *`plans/odd-count.md` (25 Dec 2026, Tom: "yes, work out what an odd count leaves"; ruled the same day, R1841, in §2
 "What the even count is for").* Any count of 3 or more places right round every read, odd or even, leaves only the
 ordinary relation space, with one place across from every home; the even count makes that place one of the read's own.
@@ -140,7 +144,10 @@ humidity stands does, the law so written meeting the cycle at 10 to 40 minutes a
 planning the search; predictions d3deb2d). The law's depth measured on every stream of the Jena file before any cycle;
 the four deepest run through NTS run 2's cycle. Run 1: all held; no stream holds a byte, the share Tpot/T_K the deepest
 at 7.06 bits, deeper than the pressure by the law's gap. Script `byt.py` (takes the zip), output `run1.txt`, reproduced
-by diff.
+by diff. Run 2 (Tom: "yes", to a finer stream; predictions 161a80f): the Earth's field at five USGS observatories, a
+week of one-second values from geomag.usgs.gov, not committed, checked against `obs2.sha256`; Y4, Y6, Y7 held, Y5 killed
+at Sitka: the field holds a byte at middle and low latitudes, the depth set by the record; under the auroral zone it
+loses it. Script `byt2.py` (takes the data directory), output `run2.txt`, reproduced by diff.
 
 *`docs/keep-the-case.md` (24 Dec 2026, Tom: "yes, shorten the keep the case section").* The October text of `CLAUDE.md`'s
 "keep the case" section, moved word for word, with a list of what later rulings changed in it. `CLAUDE.md` keeps the

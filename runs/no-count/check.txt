@@ -1,0 +1,5 @@
+K =   2: 1 parts reach 2, 3 parts reach 2, 7 parts reach 2, 20 parts reach 2, 100 parts reach 2; all 2 from 1 parts on (looked to 6)
+K =   4: 1 parts reach 2, 3 parts reach 4, 7 parts reach 4, 20 parts reach 4, 100 parts reach 4; all 4 from 5 parts on (looked to 16)
+K =   8: 1 parts reach 2, 3 parts reach 4, 7 parts reach 6, 20 parts reach 8, 100 parts reach 8; all 8 from 11 parts on (looked to 34)
+K =  16: 1 parts reach 2, 3 parts reach 4, 7 parts reach 8, 20 parts reach 15, 100 parts reach 16; all 16 from 21 parts on (looked to 68)
+K =  64: 1 parts reach 2, 3 parts reach 4, 7 parts reach 8, 20 parts reach 21, 100 parts reach 64; all 64 from 81 parts on (looked to 272)
