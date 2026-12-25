@@ -1253,3 +1253,10 @@ to what lies across, and in two rows of its table as 2K, right round, one bit ap
 and the one across from it as one, and says that which of the two it is, is one bit more: the rows give log₂ nK and
 log₂ 2K where they gave log₂ 2nK and log₂ 4K. §5 and the claims, which say "right round", stand. No premise or ruling
 moved and no new number (R1698).*
+
+*25 December 2026: R1850 (Tom: "yes, fix both clauses"). The first page's K places say what is taken along, what lies
+across, and by what, the steps, where they said that moves carry a read's places along; and they list that places alike
+weigh alike, which was used and not listed. Two rows are added to the table, one for dropping each. §2 "Two clauses for
+the weight", new; the definition of a move, "The K places in place of the clause", "What carrying the places along is
+for", "What it rests on" and a line of §3 follow. C2.33 added. One small thing more is put in, by name; no new number
+(R1698).*

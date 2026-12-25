@@ -1,0 +1,9 @@
+1. Two reads' own reflections, met on a third read: each keeps a centre and a place on its axis
+   what lies across chosen read by read: {'stretch': 2541, 'turn': 1289, 'slide': 40}
+   what lies across carried along (across from s is -1/s): {'stretch': 0, 'turn': 3862, 'slide': 0}
+2. A stretch keeps no weight: the places from 1 to 2 under one, gone through 1, 5 and 20 times
+    1 goes: 2.290323 to 2.291667
+    5 goes: 2.292221 to 2.292221
+   20 goes: 2.292221 to 2.292221
+3. By turns the weight 1/(1 + s^2) is kept: s to (ps + q)/(-qs + p)
+   wrong: 0
