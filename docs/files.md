@@ -452,7 +452,10 @@ as long to climb back; outside it Boulder drops 0.67, as Fredericksburg's 0.71. 
 reproduced by diff. Run 8 (Tom: "Plan the walk test"; predictions 6676ece): Y1 and Y4 held, Y2 and Y3 killed:
 at Fredericksburg the field steps with the rate 0.90 a tenth, as a shuffled walk of its own steps does, 0.90; the
 staircase predicted from its median time in a slot is not there. Script `byt8.py`, output `run8.txt`, reproduced by
-diff.
+diff. Run 9 (Tom: "Plan that test"; predictions fdac427): the field-alone stage on 2023 only;
+Z1 and Z2 killed as planned, then Fredericksburg's 2023 found to hold unflagged values not the field's and Boulder's
+three bad single seconds; the cycle not run. Script `byt9a.py`, output `run9a.txt`, reproduced by diff; `byt9.py` not
+run; checksums `obs9.sha256`.
 
 *`docs/keep-the-case.md` (24 Dec 2026, Tom: "yes, shorten the keep the case section").* The October text of `CLAUDE.md`'s
 "keep the case" section, moved word for word, with a list of what later rulings changed in it. `CLAUDE.md` keeps the
