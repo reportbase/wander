@@ -664,7 +664,7 @@ text changed.*
 
 | # | Step | What moved |
 | --- | --- | --- |
-| 6 | Each read is throttled to the least K that keeps the level above holding. | Over the read rates, the depth steps as a walk's would at one station: at Fredericksburg the field steps 0.90 a tenth of the rate, as a walk of its own steps does (0.90), near the law's 0.83, though its time in a slot shrinks by 2.6 to 18 a level, not a walk's even 4. The staircase predicted from its median time in a slot was not there (Y2 and Y3 killed). Boulder's field steps 1.27, its storm in each read's second half. |
+| 6 | Each read is throttled to the least K that keeps the level above holding. | Over the read rates, the depth steps as a walk's would at one station: at Fredericksburg the field steps 0.90 a tenth of the rate, as a walk of its own steps does (0.90), near the law's 0.83, though its time in a slot shrinks by 2.7 to 7.0 a level, 2.3 to 18 at the two stations, not a walk's even 4. The staircase predicted from its median time in a slot was not there (Y2 and Y3 killed). Boulder's field steps 1.27, its storm in each read's second half. |
 
 **The moving parts, now.**
 - **The step with the rate is a walk's at one station.** Over 1.5 decades of the rate the field's slope at
@@ -689,6 +689,13 @@ does level by level (`runs/byt/byt8.py`)." CLAUDE.md's R1810 clause "Whether a w
 open: never say it does, nor that it does not" could become: "A stream's step with rate can be a walk's where its time
 in a slot is not: say so only where it was measured against a walk of the stream's own steps." It would be recorded
 under R1810. That is Tom's to rule; until then the paper stands as ruled.
+
+**Put right** (25 Dec 2026, before the sentence was added): the step-6 row had the field's time in a slot shrinking by
+"2.6 to 18 a level"; run 8's worked step gives 2.7 to 7.0 at Fredericksburg and 2.3 to 18 at the two stations
+(Boulder's 2.31 from 10 to 9).
+
+**Added** (25 Dec 2026, Tom: "Add and record"): the §4 sentence in place of the open walk sentence, with C4.35, and
+the R1810 clause in CLAUDE.md and the full rule.
 
 ## Refinements since, held with it
 

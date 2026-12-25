@@ -1683,14 +1683,15 @@ as one over the read rate, so the depth is the field's and the rate's together, 
 middle-latitude stations about 11 bits read ten times a second, 10 once a second and 9 once in ten seconds, the last two
 over the same months of 2024 and the first in another month, where a day's measure gives 11 and names no rate
 (`runs/byt/byt3.py`, `runs/byt/byt4.py`, `runs/byt/byt5b.py`, `runs/byt/byt6.py`). A storm takes the cycle down several
-levels at once, and it climbs back at its own pace, ten times as slowly at a tenth of the rate (`runs/byt/byt7.py`).
-Whether the depth steps with the rate as a walk's would, a quarter of log₂ 10 for each tenth, is not settled: the steps
-measured are 0.7 to 1.0. Of five physical systems looked at, two find their own count of places, a turning ring of fluid
-and a crystal's faces, and by different laws (`plans/own-k.md`). A sheet of small magnets is told by heat how fine a K
-it can hold, one over the spread as in the first model, but is handed its K by the crystal; a magnetic grain is handed
-its own; and a flow trapped round a ring keeps the times round and not a K. The point is a band in the ring of fluid: up
-to five counts of waves are steady at one setting, and which one it has depends on how it got there (von Larcher and
-Egbers 2005). All of it is known physics read in these terms.
+levels at once, and it climbs back at its own pace, ten times as slowly at a tenth of the rate (`runs/byt/byt7.py`). At
+one station with no storm in the span, read at one act in one to thirty seconds, the depth steps 0.90 for each tenth of
+the rate, as a walk made of the field's own steps does, though the field's time in a slot does not shrink as a walk's
+does level by level (`runs/byt/byt8.py`). Of five physical systems looked at, two find their own count of places, a
+turning ring of fluid and a crystal's faces, and by different laws (`plans/own-k.md`). A sheet of small magnets is told
+by heat how fine a K it can hold, one over the spread as in the first model, but is handed its K by the crystal; a
+magnetic grain is handed its own; and a flow trapped round a ring keeps the times round and not a K. The point is a band
+in the ring of fluid: up to five counts of waves are steady at one setting, and which one it has depends on how it got
+there (von Larcher and Egbers 2005). All of it is known physics read in these terms.
 
 *What makes a K found and not handed* (R1811). The two differ in what K is. A handed K is a whole number already in
 the law, as a crystal favours six directions: change the heat or the size and it stays six, held or washed out. A
