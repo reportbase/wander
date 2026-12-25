@@ -58,13 +58,15 @@ svg text { display: none; }
     <div class="ctl"><span id="la">Left</span><input type="range" id="sa" min="1" max="12" value="3" aria-labelledby="la"></div>
     <div class="ctl"><span id="lb">Right</span><input type="range" id="sb" min="1" max="12" value="8" aria-labelledby="lb"></div>
     <div class="ctl"><span id="lk">The lower pair, both times</span><div class="seg" id="segX" role="group" aria-labelledby="lk"></div></div>
+    <div class="ctl"><span id="ln">The lower pair’s names</span><div class="seg" id="segN" role="group" aria-labelledby="ln"></div></div>
+    <div class="ctl"><span id="lc">Counted</span><div class="seg" id="segC" role="group" aria-labelledby="lc"></div></div>
     <div class="ctl"><span id="lr">Move the pivot</span><div class="seg" role="group" aria-labelledby="lr">
       <button type="button" id="bStep">Step</button><button type="button" id="bPlay">Play</button><button type="button" id="bReset">Reset</button>
     </div></div>
   </div>
 
-  <div class="figure"><svg id="beams" role="img" aria-label="Two beams, the same pair at two scales, the pivot moved by which way each tips"></svg></div>
-  <div class="figure"><svg id="record" role="img" aria-label="The record of tips and the place it reads back to"></svg></div>
+  <div class="figure"><svg id="beams" role="img" aria-label="Two beams, the same pair at two scales, the lower one's names swapped if asked, each pivot moved by which way its beam tips"></svg></div>
+  <div class="figure"><svg id="record" role="img" aria-label="The record of tips of each beam, and the place each reads back to"></svg></div>
 </main>
 
 <script src="divider.js"></script>
@@ -76,55 +78,70 @@ svg text { display: none; }
   // read back it is a place on the link, the share b/(a + b), where the beam would be level. The lower beam carries
   // the same pair scaled alike (counted as lots): its record is the same, bit for bit, so neither strength has a value
   // of its own. No quotient is formed: the beam is asked only a sign (a·x against b·(1 − x)).
-  var XS = [[1, '×1'], [4, '×4'], [10, '×10']];
-  var state = { a: 3, b: 8, k: 4, bits: [], play: false };
+  // ONE NAME PREFERRED, the part to take away (Tom, 25 Dec 2026, asked whether to add it: "yes").  The lower pair can have
+  // its names swapped: the same two piles, a on the right.  As long as one a counts as one b nothing on the beam asks which
+  // is called a, so the record is the same again.  Count one a as two b and the two beams part: the same piles, and where
+  // they are level hangs on a name.  Two equal piles then rest at 1/3 and at 2/3, and neither at the middle, where the gold
+  // is (runs/read-alone/unequal.py; the paper's first page, "One name preferred").  Two is only the page's number.
+  var XS = [[1, '\u00d71'], [4, '\u00d74'], [10, '\u00d710']];
+  // left and right are the piles; n the moves made; count how many b one a counts as; swap the lower pair's names
+  var state = { left: 3, right: 8, k: 4, count: 1, swap: false, n: 0, play: false };
   var MAX = 14;
   var css = function (v) { return getComputedStyle(document.documentElement).getPropertyValue(v).trim(); };
   var f1 = function (x) { return x.toFixed(1); };
-  // A place's colour: never blue and red mixed, which is no relation, but both, cut where the divider stands (divider.js)
-  var cut = DIVIDER.cut, BLUE = 'var(--a)', RED = 'var(--b)';
+  var A = { ink: 'var(--a)', a: true }, B = { ink: 'var(--b)', a: false };
 
+  // a beam's pair: how many lots hang left and right, and which name each pile has
+  function pairOf(low) { var k = low ? state.k : 1, sw = low && state.swap; return { l: state.left * k, r: state.right * k, L: sw ? B : A, R: sw ? A : B }; }
+  function counts(name) { return name.a ? state.count : 1; }
   // the pivot after the bits so far: start at the middle, each bit a half step toward the side that was down
   function pivotOf(bits) { var x = 0.5, h = 0.25; bits.forEach(function (b) { if (b === 0) x -= h; else if (b === 1) x += h; h /= 2; }); return { x: x, h: h * 2 }; }
   // the one question: which side is down at pivot x (0 left, 1 right, 2 level)
-  function tip(a, b, x) { var l = a * x, r = b * (1 - x); return l > r ? 0 : r > l ? 1 : 2; }
+  function tip(p, x) { var l = counts(p.L) * p.l * x, r = counts(p.R) * p.r * (1 - x); return l > r ? 0 : r > l ? 1 : 2; }
+  // a beam's own record of the moves made; level is the end of it
+  function recordOf(p) { var bits = []; while (bits.length < state.n && bits[bits.length - 1] !== 2) bits.push(tip(p, pivotOf(bits).x)); return bits; }
 
-  function beam(o, y, a, b, k, W) {
-    var x0 = 70, x1 = W - 70, L = x1 - x0, pv = pivotOf(state.bits), px = x0 + L * pv.x;
-    var t = state.bits.length < MAX ? tip(a * k, b * k, pv.x) : 2, ang = t === 0 ? 1 : t === 1 ? -1 : 0, s = 0.16;
+  function beam(o, y, p, W) {
+    var bits = recordOf(p), x0 = 70, x1 = W - 70, L = x1 - x0, pv = pivotOf(bits), px = x0 + L * pv.x;
+    var t = state.n < MAX ? tip(p, pv.x) : 2, ang = t === 0 ? 1 : t === 1 ? -1 : 0, s = 0.16;
     // the beam turned about the pivot by the sign alone (the drawing's slope is fixed, only its sign is asked)
     var yl = y + ang * s * (px - x0), yr = y - ang * s * (x1 - px);
     o.push('<line x1="' + x0 + '" y1="' + f1(yl) + '" x2="' + x1 + '" y2="' + f1(yr) + '" stroke="' + css('--fg') + '" stroke-width="5" stroke-linecap="round"/>');
     o.push('<path d="M' + f1(px) + ' ' + y + ' l14 26 l-28 0Z" fill="' + css('--join') + '"/>');
-    // each side's strength as a pile of lots, as many as strength × scale
-    var pile = function (cx, cy, n, col) {
-      var per = n <= 12 ? 4 : n <= 48 ? 8 : 12, r = n <= 12 ? 7 : n <= 48 ? 4.2 : 2.8, g = r * 2.3;
-      for (var i = 0; i < n; i++) { var row = Math.floor(i / per), c = i % per;
-        o.push('<circle cx="' + f1(cx + (c - (per - 1) / 2) * g) + '" cy="' + f1(cy - r - 3 - row * g) + '" r="' + f1(r) + '" fill="' + col + '"/>'); } };
-    pile(x0, yl, a * k, BLUE); pile(x1, yr, b * k, RED);
+    // each side's strength as a pile of lots, as many as strength × scale; a lot counted as two has two marks on it
+    var pile = function (cx, cy, n, name) {
+      var per = n <= 12 ? 4 : n <= 48 ? 8 : 12, r = n <= 12 ? 7 : n <= 48 ? 4.2 : 2.8, g = r * 2.3, m = '';
+      for (var i = 0; i < n; i++) { var row = Math.floor(i / per), c = i % per, X = cx + (c - (per - 1) / 2) * g, Y = cy - r - 3 - row * g;
+        o.push('<circle cx="' + f1(X) + '" cy="' + f1(Y) + '" r="' + f1(r) + '" fill="' + name.ink + '"/>');
+        if (counts(name) === 2) m += 'M' + f1(X - r * 0.42) + ' ' + f1(Y) + 'h0M' + f1(X + r * 0.42) + ' ' + f1(Y) + 'h0'; }
+      if (m) o.push('<path d="' + m + '" stroke="' + css('--panel') + '" stroke-width="' + f1(r * 0.5) + '" stroke-linecap="round"/>'); };
+    pile(x0, yl, p.l, p.L); pile(x1, yr, p.r, p.R);
   }
 
   function draw() {
     var W = 820, H = 470, o = [];
-    beam(o, 190, state.a, state.b, 1, W); beam(o, 420, state.a, state.b, state.k, W);
+    beam(o, 190, pairOf(false), W); beam(o, 420, pairOf(true), W);
     var sv = document.getElementById('beams'); sv.setAttribute('viewBox', '0 0 ' + W + ' ' + H); sv.innerHTML = o.join('');
     record(); controls();
   }
 
-  // the record: one row of bits a beam, the two rows the same; under them the link as a chord, cut at every place, the
-  // places the record still allows narrowing about the pivot, and where it reads back to
+  // the record: one row of bits a beam, each in the colour of the pile that was down and pointing to its side.  Under them
+  // the link as a chord, once for each beam in its own names, cut at every place, with the places the record still allows
+  // narrowing about the pivot and where it reads back to: the upper beam's from above and the lower's from below, so that
+  // two records alike point at one place
   function record() {
-    var svg = document.getElementById('record'), W = 820, H = 200, o = [], i, r, x0 = 40, x1 = W - 40, cw = (x1 - x0) / MAX;
-    for (r = 0; r < 2; r++) { var y = 16 + r * 40, k = r ? state.k : 1, bits = [], x = 0.5, h = 0.25;
-      for (i = 0; i < state.bits.length; i++) { var b = tip(state.a * k, state.b * k, x); bits.push(b); if (b === 0) x -= h; else if (b === 1) x += h; h /= 2; }
-      for (i = 0; i < MAX; i++) { var bb = bits[i];
-        o.push('<rect x="' + f1(x0 + i * cw + 2) + '" y="' + y + '" width="' + f1(cw - 4) + '" height="30" rx="6" fill="' +
-          (bb === undefined ? css('--panel') : bb === 2 ? css('--join') : bb ? RED : BLUE) + '" stroke="' + (bb === undefined ? css('--hair') : 'none') + '"/>'); } }
-    var cy = 150, pv = pivotOf(state.bits), X = function (t) { return x0 + (x1 - x0) * t; };
-    o.push('<g opacity="0.45">' + DIVIDER.strip(x0, cy - 9, x1 - x0, 18) + '</g>' + DIVIDER.nexus(X(0.5), cy));
-    var lo = Math.max(0, pv.x - pv.h), hi = Math.min(1, pv.x + pv.h);
-    if (state.bits.length) o.push('<rect x="' + f1(X(lo)) + '" y="' + (cy - 14) + '" width="' + f1(Math.max(2, X(hi) - X(lo))) + '" height="28" rx="5" fill="none" stroke="' + css('--fg') + '" stroke-width="2"/>');
-    o.push('<path d="M' + f1(X(pv.x)) + ' ' + (cy + 16) + ' l9 16 l-18 0Z" fill="' + css('--join') + '"/>');
+    var svg = document.getElementById('record'), W = 820, H = 212, o = [], x0 = 40, x1 = W - 40, cw = (x1 - x0) / MAX;
+    var X = function (t) { return x0 + (x1 - x0) * t; };
+    [false, true].forEach(function (low, r) {
+      var p = pairOf(low), bits = recordOf(p), y = 16 + r * 40, i;
+      for (i = 0; i < MAX; i++) { var b = bits[i], bx = x0 + i * cw, m = bx + cw / 2;
+        o.push('<rect x="' + f1(bx + 2) + '" y="' + y + '" width="' + f1(cw - 4) + '" height="30" rx="6" fill="' +
+          (b === undefined ? css('--panel') : b === 2 ? css('--join') : (b ? p.R : p.L).ink) + '" stroke="' + (b === undefined ? css('--hair') : 'none') + '"/>');
+        if (b === 0 || b === 1) o.push('<path d="M' + f1(m + (b ? 6 : -6)) + ' ' + (y + 15) + 'l' + (b ? -11 : 11) + ' -7v14Z" fill="' + css('--panel') + '"/>'); }
+      var cy = 137 + r * 32, pv = pivotOf(bits), lo = Math.max(0, pv.x - pv.h), hi = Math.min(1, pv.x + pv.h), tipY = r ? cy + 16 : cy - 16;
+      o.push('<g opacity="0.45">' + DIVIDER.strip(x0, cy - 9, x1 - x0, 18, p.L.a ? 0 : 1, p.L.a ? 1 : 0) + '</g>' + DIVIDER.nexus(X(0.5), cy));
+      if (bits.length) o.push('<rect x="' + f1(X(lo)) + '" y="' + (cy - 13) + '" width="' + f1(Math.max(2, X(hi) - X(lo))) + '" height="26" rx="5" fill="none" stroke="' + css('--fg') + '" stroke-width="2"/>');
+      o.push('<path d="M' + f1(X(pv.x)) + ' ' + tipY + (r ? 'l9 16h-18Z' : 'l9 -16h-18Z') + '" fill="' + css('--join') + '"/>'); });
     svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.innerHTML = o.join('');
   }
 
@@ -136,21 +153,29 @@ svg text { display: none; }
   }
   function controls() {
     seg('segX', XS, function () { return state.k; }, function (v) { state.k = +v; });
+    seg('segN', [[false, 'As above'], [true, 'Swapped']], function () { return state.swap; }, function (v) { state.swap = v; });
+    seg('segC', [[1, 'One a as one b'], [2, 'One a as two b']], function () { return state.count; }, function (v) { state.count = v; });
     var bp = document.getElementById('bPlay'); bp.textContent = state.play ? 'Pause' : 'Play'; bp.setAttribute('aria-pressed', String(state.play));
     document.getElementById('bStep').disabled = done();
   }
-  function done() { var n = state.bits.length; return n >= MAX || (n > 0 && state.bits[n - 1] === 2); }
+  function done() { return state.n >= MAX || (state.n > 0 && [false, true].every(function (low) { var b = recordOf(pairOf(low)); return b[b.length - 1] === 2; })); }
   var timer = 0;
-  function step() { if (done()) { stop(); return; } state.bits.push(tip(state.a, state.b, pivotOf(state.bits).x)); draw(); }
+  function step() { if (done()) { stop(); return; } state.n++; draw(); }
   function stop() { state.play = false; clearInterval(timer); timer = 0; draw(); }
   document.getElementById('bStep').onclick = function () { stop(); step(); };
-  document.getElementById('bPlay').onclick = function () { if (state.play) { stop(); return; } if (done()) state.bits = [];
+  document.getElementById('bPlay').onclick = function () { if (state.play) { stop(); return; } if (done()) state.n = 0;
     state.play = true; clearInterval(timer); timer = setInterval(step, 520); draw(); };
-  document.getElementById('bReset').onclick = function () { stop(); state.bits = []; draw(); };
+  document.getElementById('bReset').onclick = function () { state.n = 0; stop(); };
   ['sa', 'sb'].forEach(function (id) { document.getElementById(id).oninput = function (e) {
-    state[id === 'sa' ? 'a' : 'b'] = +e.target.value; state.bits = []; stop(); }; });
+    state[id === 'sa' ? 'left' : 'right'] = +e.target.value; state.n = 0; stop(); }; });
   if (window.matchMedia) window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', draw);
-  draw();
+  // a card on demos.html can open the page as it wants it: ?left=6&right=6&k=1&swap=1&count=2&play=1
+  var ask = new URLSearchParams(location.search), num = function (name, lo, hi, was) { var v = Math.round(+ask.get(name)); return ask.get(name) !== null && v >= lo && v <= hi ? v : was; };
+  state.left = num('left', 1, 12, state.left); state.right = num('right', 1, 12, state.right); state.count = num('count', 1, 2, 1); state.swap = num('swap', 0, 1, 0) === 1;
+  if (XS.some(function (q) { return q[0] === +ask.get('k'); })) state.k = +ask.get('k');
+  document.getElementById('sa').value = state.left; document.getElementById('sb').value = state.right;
+  window.__tip = { state: state, record: function (low) { return recordOf(pairOf(low)); }, place: function (low) { return pivotOf(recordOf(pairOf(low))).x; }, step: step, draw: draw };
+  draw(); if (ask.get('play') === '1') document.getElementById('bPlay').click();
 })();
 </script>
 </body>

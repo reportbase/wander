@@ -55,6 +55,7 @@ svg text { display: none; }
 
   <div class="controls">
     <div class="ctl"><span id="lk">Places, K</span><div class="seg" id="segK" role="group" aria-labelledby="lk"></div></div>
+    <div class="ctl"><span id="lj">The join</span><div class="seg" id="segJ" role="group" aria-labelledby="lj"></div></div>
     <div class="ctl"><span id="ln">Paint length</span><div class="seg" id="segN" role="group" aria-labelledby="ln"></div></div>
     <div class="ctl"><span id="la">Left paint</span><div class="seg" id="segA" role="group" aria-labelledby="la"></div></div>
     <div class="ctl"><span id="lb">Right paint</span><div class="seg" id="segB" role="group" aria-labelledby="lb"></div></div>
@@ -80,12 +81,20 @@ svg text { display: none; }
   // thing lies at r = n mod K and has crossed the join q = floor(n / K) times. The two rings are stepped together
   // under two paints: the places, the wrapping and the crossings are the ring's and come out the same; only what shows
   // up at each place differs (R1705).
+  // THE JOIN CUT, the part to take away (Tom, 25 Dec 2026, asked whether to add it: "yes"): the last place then has no next.
+  // So K things are laid and the next has nowhere to go, at the same place whatever the paint and however long it is.  It
+  // is drawn past the last place, in the gap, and in the row below what waits is pale and has no place under it.
   var KS = [2, 3, 4, 5, 6, 8, 12], NS = [[12, '12'], [40, '40'], [200, '200'], [0, 'Endless']];
   var PAINTS = [['num', 'Numbers'], ['fruit', 'Fruit'], ['mixed', 'Mixed'], ['colour', 'Colours']];
   var SPEEDS = [[600, 'Slow'], [220, 'Medium'], [60, 'Fast']];
-  var state = { K: 8, N: 40, A: 'num', B: 'fruit', laid: 0, play: false, ms: 220 };
+  var state = { K: 8, N: 40, A: 'num', B: 'fruit', laid: 0, play: false, ms: 220, cut: false };
   var css = function (v) { return getComputedStyle(document.documentElement).getPropertyValue(v).trim(); };
   var f1 = function (x) { return x.toFixed(1); };
+
+  // how far the paint can be laid: all of it round a ring, and K things on one that is cut
+  function most() { var n = state.N || Infinity; return state.cut ? Math.min(n, state.K) : n; }
+  // the join is cut, every place has its thing, and there is more
+  function stuck() { return state.cut && state.laid === state.K && state.N !== state.K; }
 
   // What a thing is does not follow from where it lies: a hash of its index picks it.
   function hash(n) { var h = Math.imul(n + 0x9E3779B9 | 0, 0x85EBCA6B); h ^= h >>> 13; h = Math.imul(h, 0xC2B2AE35); h ^= h >>> 16; return (h >>> 0) / 4294967296; }
@@ -136,7 +145,7 @@ svg text { display: none; }
     var cell = Math.min(34, R * Math.sin(Math.PI / K) * 0.78);
     // the links, each place to the next; the last to the first is the join
     for (j = 0; j < K; j++) {
-      var p = at(j), q = at((j + 1) % K), isJoin = j === K - 1;
+      var p = at(j), q = at((j + 1) % K), isJoin = j === K - 1; if (isJoin && state.cut) continue;
       var mx = (p[0] + q[0]) / 2, my = (p[1] + q[1]) / 2, out = Math.hypot(mx - cx, my - cy) || 1;
       var bend = R + (K === 2 ? 60 : 14), qx = cx + (mx - cx) / out * bend, qy = cy + (my - cy) / out * bend;
       if (K === 2) { var sgn = j === 0 ? 1 : -1; qx = cx + sgn * (R * 0.95); qy = cy; }
@@ -156,6 +165,9 @@ svg text { display: none; }
       o.push('<circle cx="' + f1(c[0]) + '" cy="' + f1(c[1]) + '" r="' + f1(cell) + '" fill="' + css('--panel') + '" stroke="' + (cur ? css('--fg') : css('--line')) + '" stroke-width="' + (cur ? 3 : 1.5) + '"/>');
       if (laid > j) { var n = last - ((last - j) % K + K) % K; o.push(glyph(paint, n, c[0], c[1], cell * 0.62)); }
     }
+    // the thing after the last: past the last place, where the next would be
+    if (stuck()) { var past = at(K - 1 + (K === 2 ? 0.5 : Math.min(0.62, 1.4 * cell / (2 * R * Math.sin(Math.PI / K)) + 0.12)), R + (K === 2 ? 0 : cell * 0.95));
+      o.push('<g opacity="0.5">' + glyph(paint, K, past[0], past[1], cell * 0.62) + '</g>'); }
     if (laid > 0 && last % K === 0 && last > 0) {   // a crossing just made: the join lights
       var a0 = at(K - 1), a1 = at(0); o.push('<circle cx="' + f1((a0[0] + a1[0]) / 2) + '" cy="' + f1((a0[1] + a1[1]) / 2 - 10) + '" r="7" fill="' + css('--join') + '"/>');
     }
@@ -166,17 +178,18 @@ svg text { display: none; }
   // of a finite paint is laid. An endless paint has no bar. ──
   function strip() {
     var svg = document.getElementById('strip'), H = 170, K = state.K, laid = state.laid, SHOW = svg.parentNode.clientWidth < 560 ? 5 : 12, W = 40 + SHOW * 66, o = [], i;
+    var ahead = stuck() ? Math.min(SHOW > 5 ? 4 : 2, (state.N || Infinity) - K) : 0;   // how many of those waiting are shown
     var gap = (W - 40) / SHOW, y = 62, r = Math.min(24, gap * 0.34);
     for (i = 0; i < SHOW; i++) {
-      var n = laid - SHOW + i; if (n < 0) continue;
+      var n = laid - SHOW + ahead + i, wait = n >= laid; if (n < 0) continue;
       var x = 20 + gap * (i + 0.5), half = gap * 0.24;
-      o.push(glyph(state.A, n, x - half, y, r * 0.8)); o.push(glyph(state.B, n, x + half, y, r * 0.8));
+      o.push('<g' + (wait ? ' opacity="0.35"' : '') + '>' + glyph(state.A, n, x - half, y, r * 0.8) + glyph(state.B, n, x + half, y, r * 0.8) + '</g>'); if (wait) continue;
       // its place r = n mod K, a dot lit on a ring of K
       var rr = Math.min(16, gap * 0.22), cy2 = y + 56;
       for (var j = 0; j < K; j++) { var a = -Math.PI / 2 + 2 * Math.PI * j / K;
         o.push('<circle cx="' + f1(x + rr * Math.cos(a)) + '" cy="' + f1(cy2 + rr * Math.sin(a)) + '" r="' + (j === n % K ? 3.6 : 1.8) + '" fill="' + (j === n % K ? css('--fg') : css('--line')) + '"/>'); }
       if (n % K === 0 && n > 0) o.push('<circle cx="' + f1(x) + '" cy="' + cy2 + '" r="3" fill="' + css('--join') + '"/>');
-      if (i === SHOW - 1) o.push('<rect x="' + f1(x - gap / 2 + 2) + '" y="18" width="' + f1(gap - 4) + '" height="' + (H - 36) + '" rx="8" fill="none" stroke="' + css('--fg') + '" stroke-width="1.5"/>');
+      if (n === laid - 1) o.push('<rect x="' + f1(x - gap / 2 + 2) + '" y="18" width="' + f1(gap - 4) + '" height="' + (H - 36) + '" rx="8" fill="none" stroke="' + css('--fg') + '" stroke-width="1.5"/>');
     }
     if (state.N) { o.push('<rect x="20" y="' + (H - 8) + '" width="' + (W - 40) + '" height="5" rx="2.5" fill="' + css('--faint') + '"/>');
       o.push('<rect x="20" y="' + (H - 8) + '" width="' + f1((W - 40) * laid / state.N) + '" height="5" rx="2.5" fill="' + css('--fg') + '"/>'); }
@@ -184,9 +197,9 @@ svg text { display: none; }
   }
 
   var timer = 0;
-  function step() { if (state.N && state.laid >= state.N) { stop(); return; } state.laid++; draw(); }
+  function step() { if (state.laid >= most()) { stop(); return; } state.laid++; draw(); }
   function stop() { state.play = false; clearInterval(timer); timer = 0; draw(); }
-  function start() { if (state.N && state.laid >= state.N) state.laid = 0; state.play = true; clearInterval(timer); timer = setInterval(step, state.ms); draw(); }
+  function start() { if (state.laid >= most()) state.laid = 0; state.play = true; clearInterval(timer); timer = setInterval(step, state.ms); draw(); }
   function seg(id, items, get, set) {
     var el = document.getElementById(id); el.innerHTML = '';
     items.forEach(function (it) { var b = document.createElement('button'); b.type = 'button'; b.textContent = it[1];
@@ -194,20 +207,26 @@ svg text { display: none; }
       b.onclick = function () { set(it[0]); draw(); }; el.appendChild(b); });
   }
   function draw() {
-    seg('segK', KS.map(function (v) { return [v, v]; }), function () { return state.K; }, function (v) { state.K = +v; });
-    seg('segN', NS, function () { return state.N; }, function (v) { state.N = +v; if (state.N && state.laid > state.N) state.laid = state.N; });
+    seg('segK', KS.map(function (v) { return [v, v]; }), function () { return state.K; }, function (v) { state.K = +v; state.laid = Math.min(state.laid, most()); });
+    seg('segJ', [[false, 'Joined'], [true, 'Cut']], function () { return state.cut; }, function (v) { state.cut = v; state.laid = Math.min(state.laid, most()); });
+    seg('segN', NS, function () { return state.N; }, function (v) { state.N = +v; state.laid = Math.min(state.laid, most()); });
     seg('segA', PAINTS, function () { return state.A; }, function (v) { state.A = v; });
     seg('segB', PAINTS, function () { return state.B; }, function (v) { state.B = v; });
     seg('segS', SPEEDS, function () { return state.ms; }, function (v) { state.ms = +v; if (state.play) start(); });
     var bp = document.getElementById('bPlay'); bp.textContent = state.play ? 'Pause' : 'Play'; bp.setAttribute('aria-pressed', String(state.play));
-    document.getElementById('bStep').disabled = !!(state.N && state.laid >= state.N);
+    document.getElementById('bStep').disabled = state.laid >= most();
     ring('ringA', state.A); ring('ringB', state.B); strip();
   }
   document.getElementById('bStep').onclick = function () { stop(); step(); };
   document.getElementById('bPlay').onclick = function () { if (state.play) stop(); else start(); };
   document.getElementById('bReset').onclick = function () { stop(); state.laid = 0; draw(); };
   if (window.matchMedia) window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', draw);
-  state.laid = 11; draw();
+  // a card on demos.html can open the page as it wants it: ?join=cut&K=5&play=1
+  var ask = new URLSearchParams(location.search); state.laid = 11;
+  if (KS.indexOf(+ask.get('K')) >= 0) state.K = +ask.get('K');
+  if (ask.get('join') === 'cut') { state.cut = true; state.laid = state.K; }
+  window.__join = { state: state, most: most, stuck: stuck, step: step, draw: draw };
+  draw(); if (ask.get('play') === '1') start();
   var rt = 0; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(draw, 120); });
 })();
 </script>
