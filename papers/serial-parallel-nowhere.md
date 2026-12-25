@@ -13946,6 +13946,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **BYT run 7: why Boulder's slower read dropped a whole level** (25 Dec 2026; Tom: "Plan the Boulder test";
+  predictions b57fd24; `plans/byt-plan.md`): V1 to V5 held. The 10 May 2024 storm, a daily range of 993 nT, took both
+  rates at Boulder down to 7; the slower read needed ten times as long to climb back, and all its time at 8 or less
+  fell in the storm's 49 days. Outside them Boulder's drop from one rate to the other is 0.67, as Fredericksburg's 0.71;
+  Fredericksburg's second half has no such storm and neither rate went below 8 there.
 - **R1810 extended: the depth is the field's and the rate's** (25 Dec 2026; Tom, of the sentence offered in the
   chain's fourteenth update, "Add and record"): §4 "Whether K is too small is physics' to say" adds that read on one span
   ten times less often, the same field holds the cycle 0.7 to 1.0 of a level lower, so the depth is the field's and the
