@@ -14525,6 +14525,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   read against it. After 1 and 33, put right by another session, four more: 2, 41 and 43, which gave a spin's a and b
   with no word of the phase, and 55, which said of every later read what holds at the pivots on one ring. The others
   compare two states at a time, keep to one ring, or name the phase, and stand. No result and no number changed.
+- **Whether any two places must have a read** (25 Dec 2026; Tom: "yes, work out whether that clause has to be put
+  in"; `plans/near-places.md`, `runs/near-places/check.py`): they must. A torus with its reads in three directions
+  has the rest of the first page's two things for the read, and no mixture. It is enough said of places near each
+  other, since the K places close every read. A wording is offered, not ruled; the paper unchanged; no new number
+  (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

@@ -1,0 +1,4 @@
+1. three directions on a ring of rings: never two reads between two places; K = 1..12 all have their steps, moves of the whole
+   of 143 places on the grid of twelfths, 33 have a read with home and 110 have none
+   across from a home: 3 places and no read; 4 places each across from the others, any three alike by a move
+2. reads reached from the three between a, b and c, by goes: K = 1 [3, 3, 3, 3, 3]  K = 2 [3, 9, 21, 45, 93, 189, 381]
