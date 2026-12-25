@@ -1,3 +1,22 @@
+*`no-end.html` (25 Dec 2026, Tom: "what we can do in the mean time is show  it working in software", then "yes, build
+the slider with no end").* The cycle put to a use: choosing an amount when nobody knows how large it may be. The four
+things of *Reads and Writes*' first page are at work. A read has K places from none of a to none of b; one is kept; the
+next read is taken from what is kept; and an amount comes in only with the known thing's size, A, as A times b/a. Change
+A and the same place is another amount. The two ways to the next read stand side by side on one record (R1831, R1836):
+by a move, home goes to the middle of what all the kept places leave together, log₂ K bits and then one a read; by the
+handover, the last place is laid over the whole, log₂ K bits every read, its row of reads drawn pale since its ring
+needs none of them. The amount itself asks for the record on both. The number shown is the shortest decimal in what is
+kept, a choice of the page's. An ordinary slider with an end stands below and stops there.
+- **No angle in the reading.** A place is a pair, an edge the sum of two pairs, and the side a thing lies on the sign of
+  a product; the pairs keep their fineness out to the horizon. K is a power of 2 so that every edge is a middle. It
+  stops at 1,020 bits, the number format's end and not the method's.
+- **Checked** in headless Chromium: 1,220 amounts typed, from 10⁻²⁵⁰ to 10²⁵⁰, at K = 2, 4, 8 and 16, all told back
+  exactly; 600 of them held against the arctangent, all in their place; taps, keys, a phone's width. At K = 8, 250 takes
+  4 reads by the handover and 10 by a move, 10⁶ takes 8 and 22, 10¹⁰⁰ takes 112 and 334. `npm test` not run.
+- **What it is not.** A demonstration, never evidence about the world (R1698). Log scales and searching by halves are
+  its known relatives, and neither was looked up for this page; it is not called new.
+Links: `?A=&B=&K=2|4|8|16&end=`; hook `window.__slider`.
+
 *`papers/cauchy-note.tex`, `papers/cauchy-note.pdf` (24 Dec 2026, Tom: "yes, write the note for a specialist").* The
 step from a finite K to the Cauchy in standard terms, two pages, for a probabilist to check, with three questions: is it
 right, is it known, and what could stand in for the step's being linear. Its sharpest line: X, −1/X and 2X/(1 − X²)
