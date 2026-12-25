@@ -473,3 +473,33 @@ the law written by where the stream stands does not meet the cycle. B1 and B3 co
 then carry the excess without thirds of the share being the right classes. Script `runs/nts/nts7.py`, output `run7.txt`;
 the same zip.
 
+
+### Run 7 (25 Dec 2026)
+
+`python3 -I runs/nts/nts7.py <zip> | diff - runs/nts/run7.txt` (10 min), reproduced by diff. **B2 and B3 held; B1
+killed; B4 killed at 80 minutes only.** The bound does not carry the excess; where the humidity stands does, at 10 to 40
+minutes.
+
+- **B1 killed.** The shuffled steps held inside [0.0818, 0.5], resting at saturation in 0.87% to 0.94% of acts (recorded
+  0.44%), give a miss rate over the law's of 1.16, 1.12, 1.11, 1.16: a little above the free walk's, far from above 1.6.
+- **B2 held.** The same steps walked freely: 0.98, 0.93, 0.93, 0.98.
+- **B3 held.** At the law's depth the mean time to leave a slot is 157.5, 101.5, 68.1, 45.7 acts from starts nearest
+  saturation against 33.9, 21.5, 13.8, 9.7 from the driest third. But the slowest third is the middle one at three
+  cadences (136.4, 117.3, 101.3, 87.7): the share leaves a slot soonest in dry air and latest in humid air, and the
+  bound is not where it is slowest.
+- **B4 killed at 80 minutes.** Written over thirds of the humidity's own share, the cycle's miss rate over the law's is
+  0.91, 1.00, 1.03 at 10, 20, 40 minutes, inside [0.8, 1.6], and 1.60 at 80, over the edge in the third decimal (the
+  verdict's test). From the mean T it was 1.49, 1.94, 2.22, 3.13. n_s, 2.913, 2.665, 2.451, 2.294, lies by the depth
+  found (2.961, 2.679, 2.458, 2.217).
+
+**What it shows.** The humidity's excess over its law, and so its shortfall in depth, is in how its pace differs with
+where it stands: starts in dry air leave a slot four to nine times sooner than starts in humid air, and one mean time to
+leave a slot over all starts is long, set by the slow humid starts, while the cycle misses at the average of the rates.
+Written by the humidity's own level, the law meets the cycle at three cadences of four and nearly at the fourth: the
+fast-spell limit n_s lies within 0.08 of the depth found at every cadence. Not the bound (B1), not the temperature's
+pace (run 5, H1), not the order within a day (run 6, D3). A reading, not tested: the order of the steps mattered in runs
+5 and 6 because every surrogate cut the tie between a step's size and where the stream stood when it took it.
+
+**What it is not.** One measured stream; the classes are the stream's own level, a measured variable, cut in thirds and
+not searched over; at 80 minutes the law written so is at the edge of its range.
+

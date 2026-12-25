@@ -117,7 +117,11 @@ the shortfall is in the order of the steps, gone when shuffled, but the temperat
 eb0cb36): the humidity rebuilt from its own steps with signs drawn afresh, in shuffled day blocks and in shuffled hour
 blocks; D1, D2, D4 held, D3 killed: the steps run one way, but the excess over the law goes under every surrogate, day
 blocks included, so it is not in the order within a day; every surrogate also loses the humidity's bound. Script
-`nts6.py` (takes the zip), output `run6.txt`, reproduced by diff.
+`nts6.py` (takes the zip), output `run6.txt`, reproduced by diff. Run 7 (Tom: "yes", to the bound test; predictions
+f4e4451): the humidity's shuffled steps held inside its bound, and the law written over thirds of the humidity's own
+share; B2, B3 held, B1 killed, B4 killed at 80 minutes only: the bound does not carry the excess; the pace by where the
+humidity stands does, the law so written meeting the cycle at 10 to 40 minutes and at the edge at 80. Script `nts7.py`
+(takes the zip), output `run7.txt`, reproduced by diff.
 
 *`docs/keep-the-case.md` (24 Dec 2026, Tom: "yes, shorten the keep the case section").* The October text of `CLAUDE.md`'s
 "keep the case" section, moved word for word, with a list of what later rulings changed in it. `CLAUDE.md` keeps the
