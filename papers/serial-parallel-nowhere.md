@@ -10643,6 +10643,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1857** (25 Dec 2026; Tom, asked whether to record this as a ruling and put it on the first page: "Record the
+  ruling"). **One rule suits a thing that holds still and one that moves: the next read's places are half as wide as
+  home's last step. Nothing more is kept or put in than when they are as wide as the step, only the ratio is ½ and
+  not 1, and K is twice as large. A thing that holds still is told by about one and a half bits a read. For one that
+  moves the loss settles, on the mean, at about a forty-fifth of what the move takes, if no move is told by the ones
+  before. That is computed. The ½ is a choice, and a smaller ratio gives a smaller loss at a larger K. All the
+  places have to be there to be kept: where they are few, the mean of many steps does better for a thing that
+  moves.** The ratio on the first page is ½ from here, where R1854 had 1. On R1854, R1856, R1853, R1810.
+  `plans/one-rule.md`.
 - **R1856** (25 Dec 2026; Tom, of the wording offered: "Record and correct"). **The places can be as wide as home's
   steps on the mean over many reads, and not as the last one. No more is kept, home and one width. Where no move is
   told by the ones before, the loss is then between a twelfth and a ninth of what the move takes, and a thing that
@@ -14960,6 +14969,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   many steps", new, after "Ripples under a wave"; a row in the first page's table; C5.45; both rules files. R1855's
   "last stroke" is "stroke", since ripples follow many. R1854's account: the loss by the last step goes to 0.145 of
   the move's mean square and not 0.128.
+- **R1857 recorded** (25 Dec 2026; Tom: "Work out one rule", then "Record the ruling"): *Reads and Writes*' first
+  page, the write's third clause, half as wide as home's last step; two rows of its table; §5 "Half the last step",
+  new, after "The width by many steps"; C5.46; the state page; both rules files; `follow.html` runs it.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

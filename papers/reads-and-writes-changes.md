@@ -1340,3 +1340,8 @@ new, after "Ripples under a wave", with a row in the first page's table and C5.4
 third clause is still the last step. In R1855 the water's "last stroke" is now its "stroke", since ripples follow
 many. The range of R1854's loss goes to 0.145 and not 0.128, after four more laws. Nienhuis and others 2014 is in the
 references.*
+
+*25 December 2026: R1857 recorded (Tom: "Record the ruling"). The first page's third clause for the write has the next
+places half as wide as home's last step, and not as wide, so a premise's ratio moved and nothing was added. The
+paragraph under it and two rows of the table follow. §5 "Half the last step" is new, after "The width by many steps",
+and C5.46. The state page's row for the write follows. `follow.html` runs the new ratio. No new number (R1698).*
