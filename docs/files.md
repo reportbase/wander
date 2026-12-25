@@ -36,8 +36,7 @@ not, SWB's mixed answer among it. Nothing in the paper was changed.
 It need not stay put, only be knocked less than home: at r of home's knocks the record comes to 1.12 √r of one. A thing is knocked less by
 weight, by a hold, or as one of many tied in a block, where far parts keep step though none is at rest (a row's and a sheet's do not); a
 common middle stays exactly under knocks passed between its members, but is told only from the whole. A pile of lava flows is a case of
-keeping and start together, no cycle; the spot under Hawaii is one taken to stay that moved. Classical, abstracts only. A wording offered;
-the paper unchanged.
+keeping and start together, no cycle; the spot under Hawaii is one taken to stay that moved. Classical, abstracts only. R1869, in the paper's §5.
 
 *`plans/two-writes.md`, `runs/two-writes/check.py`* (25 Dec 2026, Tom: "yes, compare the two writes"): the first page's write (home and its
 last step) beside one that keeps its record, home knocked at every act. Told from home itself the record gains nothing: a knock to home and

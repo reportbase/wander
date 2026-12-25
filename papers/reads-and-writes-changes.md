@@ -1537,3 +1537,8 @@ clause. The paper's text is not changed: §4 gives no figures, and "near 10" hol
 *25 December 2026: a swing's dying down allowed for from its last four crossings, marked as found after the fact (Tom:
 "yes, add the four-crossing result to section 5"). §5 "A swing read so" has a new part, "The dying down", with a table,
 and "What it leaves out" is shorter. C5.64 is added. The first page is not changed and nothing is ruled.*
+
+*25 December 2026: what a record is told from need not stay put (Tom: "yes, record the ruling and correct section 5";
+R1869). In §5 "Two writes, two questions" the record is no longer said to ask for something that stays put: a start
+knocked less than home is enough. Three paragraphs say how much less, what could be it, and a case and a warning.
+C5.62 is reworded, C5.65 and three references are added. The first page is not changed.*

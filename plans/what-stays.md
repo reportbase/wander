@@ -1,7 +1,8 @@
 # What could stay put
 
 *25 December 2026. Tom, asked whether to look for what in the world could be the thing that stays put: "yes". Script:
-`runs/what-stays/check.py`, about ten seconds, on streams made for it. No data. Nothing ruled, the paper unchanged.*
+`runs/what-stays/check.py`, about ten seconds, on streams made for it. No data. Ruled the same day, R1869, and in the
+paper at §5, "Two writes, two questions".*
 
 ## The question
 
@@ -88,7 +89,7 @@ three (R1794).
 - Everything here is well known. Four searches, abstracts and summaries only; the fit of the root of r is the usual balance of what a read
   adds against what a move takes. No new number (R1698), and no support for the stage (R1695).
 
-## A wording offered
+## Ruled, 25 December 2026 (R1869; Tom: "yes, record the ruling and correct section 5")
 
 *What a record is told from need not stay put. It has only to be knocked less than home, and the record comes as close as the root of
 how much less. A thing is knocked less by weight, by a hold, or by being one of many tied together in a block, where nothing is at rest
