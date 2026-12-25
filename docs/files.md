@@ -90,8 +90,10 @@ outputs): the sum of a long crossing and a short one gives the pace and their di
 go by the long and the short, or home goes to where the thing stands a quarter of the difference after it enters its long side, exact for a
 swing that loses nothing. On swings opened before, the waits put right bring the twentieth out from 6.7 and 7.3 to 1.8 and 3.6 on the crane, and win on
 12 of 12 pendulums; home moved once is killed in part, the middle there wandering by a degree.
-Run 6 (planned the same day, not run; Tom: "yes, look for new recordings and plan the test"; `run6.py`, `run6-sim.txt`): the same rule on swings nobody here has opened, a bridge deck let go on springs in a wind tunnel
+Run 6 (planned and run the same day; Tom: "yes, look for new recordings and plan the test", then "yes"; `run6.py`, `run6-sim.txt`, `run6.txt`, `run6_after.py`, `run6_after.txt`): the same rule on swings nobody here has opened, a bridge deck let go on springs in a wind tunnel
 (Martínez-López and others, Zenodo 20377039, CC BY 4.0). The first deck was opened to size it and the second is the test. The wind puts home off by itself, and in the calm it is put off on purpose. It needs `h5py`.
+V1, V3, V4 and V5 stand and V2, the one the paper leans on, is killed by a hair: home a fifth off costs 1.75 times the miss of home not off, where 1.7 at most was said. The limit moves out past a tenth and does not go, the long side being longer
+each time round as a swing dies down.
 `swb.py sim 0` to `sim 3` sizes it on a made pendulum, twenty seconds each at most (`sim.txt` is the four): 3 bits held
 past 90 degrees, 4 to 45, 5 to 20, 6 to 8, 7 below, and all 8 at any width where the swing never dies down, so it is the
 drift that costs. `swb.py run X.csv` reads a recording and prints which of the five predictions stand; `extract.py` takes
