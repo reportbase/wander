@@ -10647,12 +10647,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   write can find K from home's last step. Make each next read's places as wide as that step. For a thing that holds
   still K then doubles at every read, and the quantization loss goes to 0. For a thing that moves, the move sets the
   step, and the loss settles at about a tenth of what the move takes, a slow thing or a fast one, however its moves
-  are spread. Home and its last step are all that is kept, and nothing of the thing's is put in. What is put in is
-  that a place is as wide as the step, which is a ratio, and that K may change from read to read with all its places
-  there. A narrower place makes the loss smaller, and how small is enough is not the loss's to say. That anything in
-  the world does this is not shown. The mathematics is known in signal coding.** It takes the place of the first
-  page's third clause for the write, in which the most the thing can move was put in. That is now for where K stays
-  as it is (R1847, R1852). On R1853, R1810.
+  are spread, if no move is told by the ones before. Home and its last step are all that is kept, and nothing of the
+  thing's is put in. What is put in is that a place is as wide as the step, which is a ratio, and that K may change
+  from read to read with all its places there. A narrower place makes the loss smaller, and how small is enough is
+  not the loss's to say. That anything in the world does this is not shown. The mathematics is known in signal
+  coding.** It takes the place of the first page's third clause for the write, in which the most the thing can move
+  was put in. That is now for where K stays as it is (R1847, R1852). On R1853, R1810. The condition, "if no move is
+  told by the ones before", was put in the same day, after a check from scratch (Tom: "Yes, add the condition").
 - **R1853** (25 Dec 2026; Tom, of the wording offered: "yes, record the halvings ruling and correct those three").
   **The quantization loss is the steps home has not yet taken. After a read of K, home at the middle of the place
   kept, each further halving is one bit and one step, and what the read holds, one less the loss, is the product of
@@ -14915,6 +14916,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   between a twelfth and a ninth under any law; a still thing's reads leave a bit each but for a few near the start;
   the comparison with K = 2 now says the bits each has. The ruling's sentence itself stands as ruled, with the
   condition noted beside it.
+- **R1854's words given their condition** (25 Dec 2026; Tom: "Yes, add the condition"): "if no move is told by the
+  ones before" now stands in the ruling itself, here, in `docs/rules.md` and in `plans/find-k.md`.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

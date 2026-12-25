@@ -100,10 +100,14 @@ loss is held to one part of the move. The one part is the choice that is left.
 > The write can find K from home's last step. Make each next read's places as wide as that step. For a thing that
 > holds still K then doubles at every read, and the quantization loss goes to 0. For a thing that moves, the move sets
 > the step, and the loss settles at about a tenth of what the move takes, a slow thing or a fast one, however its
-> moves are spread. Home and its last step are all that is kept, and nothing of the thing's is put in. What is put in
-> is that a place is as wide as the step, which is a ratio, and that K may change from read to read with all its
-> places there. A narrower place makes the loss smaller, and how small is enough is not the loss's to say. That
-> anything in the world does this is not shown. The mathematics is known in signal coding.
+> moves are spread, if no move is told by the ones before. Home and its last step are all that is kept, and nothing of
+> the thing's is put in. What is put in is that a place is as wide as the step, which is a ratio, and that K may
+> change from read to read with all its places there. A narrower place makes the loss smaller, and how small is enough
+> is not the loss's to say. That anything in the world does this is not shown. The mathematics is known in signal
+> coding.
+
+The words "if no move is told by the ones before" were added the same day, after the second check (Tom: "Yes, add the
+condition").
 
 ## What the second check found
 

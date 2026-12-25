@@ -1320,3 +1320,6 @@ asks more than the rule gives. It is now computed, 0.086 to 0.128 where no move 
 outside that for moves in a pattern. Also put right: that no rule can miss less than the move, that every read of a
 still thing leaves a bit, and the comparison with K = 2, which left out how many bits each has. The first page, its
 table, C5.43 and the state page follow. Goodman and Gersho 1974 is in the references. No premise moved.*
+
+*25 December 2026: R1854's own words now have the condition "if no move is told by the ones before" (Tom: "Yes, add
+the condition"). The paper had it already, and nothing in it is changed.*
