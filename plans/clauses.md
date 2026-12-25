@@ -89,9 +89,9 @@ where it was; and that place is home after two goes and not after 2K (classical:
 kept). Every way of turning a ball, ends changed over or not, shows it: its ends are home in two goes at most.
 
 In general, where the places are in one piece and of finite dimension and every read is closed up, a read has
-dimension 1, 2, 4 or 8 and is a ball's surface in kind (Löwen 1983, seen cited and not opened), and the same count
-rules out 2, 4 and 8. So on those terms K of 2 or more is why one number, s = b/a, tells how a and b stand, and why a
-read is a ring. It had been thought to serve only the bit.
+dimension 1, 2, 4 or 8 and is a ball's surface in kind (Löwen 1983, Theorems 1 and 3, "in kind" meaning up to
+homotopy), and the same count rules out 2, 4 and 8. So on those terms K of 2 or more is why one number, s = b/a, tells
+how a and b stand, and why a read is a ring. It had been thought to serve only the bit.
 
 **The other way to have it.** Say instead that a read is a ring and that the places with a third are the ordinary
 closed surface, one read to any two places. Then reads join and cross without a jump, with nothing more said
@@ -152,7 +152,8 @@ next clause is not ruled.
 
 ## The surface
 
-Ruled 25 December 2026 (R1844; Tom: "yes, record the ruling").
+Ruled 25 December 2026 (R1844; Tom: "yes, record the ruling"; its last sentence, that it is classical, "yes, change
+the last sentence of R1844").
 
 25 December 2026 (Tom: "yes, add it to the first page"). A cold reading of §2 found that its arguments take the places
 of three members to be a surface and that the first page never says so. Asked before adding it whether it has to be
@@ -179,5 +180,28 @@ members.
 
 A second Claude, briefed to break it, worked it through by hand and found it right, and showed that the finer
 conditions of the word surface (places told apart by room round each, no more than can be counted off by small rooms)
-come out too. No mathematician has read it. It is classical in kind: two-dimensional stable planes are known to be
-surfaces (Löwen, Salzmann; from memory, not looked up). No new number (R1698).
+come out too. No mathematician has read that argument. No new number (R1698).
+
+**Where it is in print** (25 December 2026; Tom: "yes", to looking the sources up). It is classical, and both halves
+are stated.
+
+- *The surface.* R. Löwen, "Topology and dimension of stable planes: On a conjecture of H. Freudenthal", *J. reine
+  angew. Math.* 343 (1983), 108–122, read on pp. 108–110 in the Göttingen scans. His stable plane is what is used here:
+  any two places have one read, joining and crossing are without a jump, and the pairs of reads that cross are open. He
+  also takes the places locally compact and of positive dimension. Then (p. 109) the places are "locally homeomorphic
+  to the cartesian square L² of a line". With a read a line of places, that is a surface. He gives it as basic and sends
+  the reader to his "Vierdimensionale stabile Ebenen", *Geom. Dedicata* 5 (1976), 239–294, which was not opened.
+- *The same rooms.* H. Salzmann, "Geometries on surfaces" (1969), Lemma 1.3, read: near a place, the places where reads
+  out of one place cross reads out of another are the pairs from two short pieces of read. That is F above. He takes the
+  surface from the start and uses it for something else.
+- *What the clause on crossing keeps out.* R. Löwen and M. Stroppel, "Semiaffine stable planes" (arXiv:2309.00360, §1):
+  that near reads still cross "distinguishes stable planes from spatial geometries, where pairs of intersecting lines
+  may be approximated by pairs of skew lines". Löwen's survey says the same (arXiv:2310.09209, §2).
+
+So nothing here is claimed as found. One thing differs: the argument above does not take the places to be locally
+compact, since a read's being a line of numbers gives it. Whether that is in print was not looked for.
+
+The same paper's Theorem 1 is the count used under "One number or two": the dimension of a read is 1, 2, 4 or 8, the
+places' is twice that, for any locally compact stable plane whose reads have finite positive dimension. It does not ask
+that reads close. The closing is needed only for what comes after, that K of 2 or more leaves the one number, by
+Lefschetz's count.

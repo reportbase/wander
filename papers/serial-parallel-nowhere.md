@@ -10646,11 +10646,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1844** (25 Dec 2026; Tom, of the wording offered: "yes, record the ruling"). **That the places of three members
   are a surface need not be put in. It comes out of one number to a read and of how reads cross: where two cross, any
   two near them cross near by. Without that last part there can be a fourth member, and no read is changed by it.
-  Argued, not proved.** Found when §2 was read cold: its arguments took the surface and the first page never said it.
+  It is classical (Löwen 1983).** The last sentence was "Argued, not proved" until the sources were looked up the same
+  day (Tom: "yes, change the last sentence of R1844"). Found when §2 was read cold: its arguments took the surface and the first page never said it.
   Asked whether it had to be put in, it did not (`plans/clauses.md` "The surface"). What had been left unsaid is what
   crossing without a jump means, and it is there that a, b and c are said to be all the members. Beside R1829 and
-  R1837, and moves neither. Read for a break by a second Claude and by no mathematician. Classical in kind (stable
-  planes, Salzmann and Löwen, from memory, not looked up). No new number (R1698).
+  R1837, and moves neither. In print for places locally compact (Löwen 1983, p. 109; the rooms, Salzmann 1969, 1.3).
+  The argument here does not take that beforehand; it was read for a break by a second Claude and by no mathematician.
+  No new number (R1698).
 - **R1843** (25 Dec 2026; Tom: "maybe its not so much not knowing N but that A and B are continuous streams"; of the
   wording offered, "yes, record the wording and put it in section 4"). **A and B are continuous streams, so there is
   no N in them to know: a count comes only where a stream is cut into parts, or where writes are kept and counted.
@@ -14681,6 +14683,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (`plans/clauses.md` "The surface", C2.32).
 - **R1844 recorded** (25 Dec 2026; Tom: "yes, record the ruling"): the first page's passages on the surface and on
   crossing, its table's row and §2 "One number" carry the tag; C2.32; the state page's first premise; the rules files.
+- **R1844's sources looked up** (25 Dec 2026; Tom: "yes"): it is in print. In a locally compact stable plane the places
+  are locally the square of a line (Löwen 1983, p. 109, read; from his 1976 paper, not opened); the rooms the argument
+  uses are Salzmann's (1969, 1.3); and that the clause on crossing keeps out the lines of space is said by Löwen and
+  Stroppel (2023). R1844's "classical in kind … not looked up" is so put right. Löwen's Theorem 1 (a read takes 1, 2, 4
+  or 8 numbers), cited for R1837 from a survey, was read too. `plans/clauses.md` "The surface".
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
