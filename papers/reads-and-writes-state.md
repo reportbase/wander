@@ -122,10 +122,12 @@ Each was looked for and is kept as a limit, not closed.
 - What is kept helps only while home is nearly right, if both sides of home are taken to last alike. On measured
   swings, home fixed and the pace timed there and back, waits set by the places kept do better than waits set beforehand
   with home within about a twentieth of how wide it swings to a side, and not past it. With each wait set by how long
-  that side lasted the last time round the limit goes, on the same recordings, opened before (C5.59); that is not yet
-  tried on swings nobody has opened. A wide swing's dying down costs more, and can mostly be allowed for from its last
-  four crossings, but only where the times are not rough, and that was found after the fact (C5.64). No measured swing
-  has given a whole byte even half the time.
+  that side lasted the last time round the limit goes, on the same recordings, opened before (C5.59). Tried beforehand on
+  swings nobody had opened, a bridge deck on springs, that is killed in part (SWB run 6): the limit moves out past a
+  tenth and does not go, since a swing that dies down has its long side longer still the next time round. §5's sentence that
+  the reads ask only for how long each side lasts is too strong, and its new wording waits for Tom. A wide swing's dying
+  down costs more, and can mostly be allowed for from its last four crossings, but only where the times are not rough, and
+  that was found after the fact (C5.64). No measured swing has given a whole byte even half the time.
 - A facing is bookkeeping (R1817). No read holds how many facings there are or how they are packaged: kept reads tell
   the count, at least n of them, only as finely as the loss allows, K growing as √n to tell it (R1808), and none tell
   the packaging, which is in the key kept with them (R1807, R1823).
