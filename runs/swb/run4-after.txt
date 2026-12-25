@@ -1,0 +1,13 @@
+315 swings read by the three paces;  the first crossing comes 0.43 s after the cut
+20-60 deg, 39 swings, the line where the tops put it   miss (bits held):  one crossing  4.16 (5)   there and back  5.03 (5)   told afterward  0.81 (6)   there and back over one 1.21
+20-60 deg, 39 swings, the line off by 1/50             miss (bits held):  one crossing 19.69 (3)   there and back  4.39 (5)   told afterward  2.39 (5)   there and back over one 0.22
+20-60 deg, 39 swings, the line off by 1/20             miss (bits held):  one crossing 34.10 (2)   there and back  6.16 (3)   told afterward  3.92 (4)   there and back over one 0.18
+      the line the crossings go by, off the tops' in hundredths of the width: a swing 0.34; with its side -0.34; first crossing one way -0.02 (17), the other -0.40 (22);  in degrees -0.085
+8-20 deg, 147 swings, the line where the tops put it   miss (bits held):  one crossing  6.41 (4)   there and back  3.99 (5)   told afterward  1.00 (6)   there and back over one 0.62
+8-20 deg, 147 swings, the line off by 1/50             miss (bits held):  one crossing 18.95 (3)   there and back  3.95 (5)   told afterward  2.32 (5)   there and back over one 0.21
+8-20 deg, 147 swings, the line off by 1/20             miss (bits held):  one crossing 33.50 (2)   there and back  6.39 (3)   told afterward  3.98 (4)   there and back over one 0.19
+      the line the crossings go by, off the tops' in hundredths of the width: a swing 0.46; with its side -0.45; first crossing one way -0.24 (87), the other -0.78 (60);  in degrees -0.061
+3-8 deg, 129 swings, the line where the tops put it   miss (bits held):  one crossing 11.17 (4)   there and back  4.31 (5)   told afterward  1.97 (5)   there and back over one 0.39
+3-8 deg, 129 swings, the line off by 1/50             miss (bits held):  one crossing 17.96 (3)   there and back  4.71 (4)   told afterward  2.85 (4)   there and back over one 0.26
+3-8 deg, 129 swings, the line off by 1/20             miss (bits held):  one crossing 31.62 (2)   there and back  6.77 (3)   told afterward  4.50 (4)   there and back over one 0.21
+      the line the crossings go by, off the tops' in hundredths of the width: a swing 0.82; with its side 0.02; first crossing one way 0.24 (82), the other -1.51 (47);  in degrees 0.001

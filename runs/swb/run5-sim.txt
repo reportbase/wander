@@ -1,0 +1,144 @@
+==== read when stamped, steps of 0.01 deg ; 12 whole samples of 336, half of them stopped with the middle just passed
+8-20 deg, 32 swings, 8 with room for waits set beforehand
+  the line where the tops put it
+     one crossing      miss  1.32 (1.15 to 1.52)  bits held 6  first b right: 1.00 1.00 0.99 0.98 0.91 0.71
+     there and back    miss  1.52 (1.37 to 1.63)  bits held 6  first b right: 1.00 1.00 0.99 0.97 0.88 0.63
+     told afterward    miss  1.01 (0.90 to 1.06)  bits held 6  first b right: 1.00 1.00 1.00 0.99 0.98 0.97
+     back, where both  miss  1.51 (1.35 to 1.71)  bits held 6  first b right: 1.00 1.00 0.99 0.97 0.88 0.63
+     set beforehand    miss  5.44 (5.24 to 5.84)  bits held 4  first b right: 1.00 1.00 0.85 0.68 0.37 0.18
+     there and back over one crossing  1.13 (1.06 to 1.30)
+  the line off by 1/50 of the width
+     one crossing      miss 19.77 (19.39 to 20.00)  bits held 3  first b right: 1.00 0.92 0.78 0.28 0.06 0.03
+     there and back    miss  3.00 (2.91 to 3.15)  bits held 5  first b right: 1.00 0.96 0.93 0.76 0.64 0.34
+     told afterward    miss  2.85 (2.64 to 2.95)  bits held 4  first b right: 1.00 0.97 0.90 0.86 0.45 0.37
+     back, where both  miss  2.97 (2.92 to 3.11)  bits held 5  first b right: 1.00 0.96 0.94 0.77 0.64 0.34
+     set beforehand    miss  5.49 (5.28 to 5.87)  bits held 4  first b right: 1.00 0.98 0.83 0.66 0.37 0.18
+     there and back over one crossing  0.15 (0.15 to 0.16)
+  the line off by 1/20 of the width
+     one crossing      miss 32.36 (31.60 to 33.08)  bits held 2  first b right: 1.00 0.81 0.44 0.12 0.06 0.03
+     there and back    miss  6.64 (6.41 to 6.96)  bits held 3  first b right: 1.00 0.90 0.84 0.44 0.35 0.17
+     told afterward    miss  4.56 (4.21 to 4.87)  bits held 4  first b right: 1.00 0.92 0.75 0.66 0.36 0.24
+     back, where both  miss  6.66 (6.57 to 6.75)  bits held 3  first b right: 1.00 0.90 0.83 0.44 0.35 0.17
+     set beforehand    miss  6.29 (6.07 to 6.79)  bits held 4  first b right: 1.00 0.95 0.79 0.58 0.32 0.16
+     there and back over one crossing  0.20 (0.20 to 0.21)
+  the line the crossings go by, off the tops' in hundredths of the width: a swing  0.03 (0.02 to 0.04) ; with its side  0.00 (-0.01 to 0.01)
+3-8 deg, 79 swings, 22 with room for waits set beforehand
+  the line where the tops put it
+     one crossing      miss  1.03 (1.01 to 1.09)  bits held 6  first b right: 1.00 1.00 1.00 0.98 0.95 0.86
+     there and back    miss  0.99 (0.94 to 1.02)  bits held 6  first b right: 1.00 1.00 1.00 0.99 0.97 0.92
+     told afterward    miss  0.99 (0.94 to 1.02)  bits held 6  first b right: 1.00 1.00 1.00 1.00 0.99 0.98
+     back, where both  miss  0.99 (0.94 to 1.08)  bits held 6  first b right: 1.00 1.00 1.00 0.99 0.97 0.93
+     set beforehand    miss  5.24 (5.11 to 5.36)  bits held 4  first b right: 1.00 1.00 0.84 0.68 0.38 0.19
+     there and back over one crossing  0.96 (0.92 to 0.98)
+  the line off by 1/50 of the width
+     one crossing      miss 19.82 (19.68 to 20.06)  bits held 3  first b right: 1.00 0.92 0.78 0.28 0.07 0.03
+     there and back    miss  2.98 (2.88 to 3.07)  bits held 5  first b right: 1.00 0.96 0.94 0.76 0.66 0.34
+     told afterward    miss  2.81 (2.77 to 2.89)  bits held 4  first b right: 1.00 0.97 0.90 0.86 0.45 0.37
+     back, where both  miss  2.95 (2.86 to 3.06)  bits held 5  first b right: 1.00 0.96 0.93 0.77 0.66 0.35
+     set beforehand    miss  5.27 (5.11 to 5.36)  bits held 4  first b right: 1.00 0.98 0.82 0.66 0.38 0.19
+     there and back over one crossing  0.15 (0.15 to 0.15)
+  the line off by 1/20 of the width
+     one crossing      miss 32.47 (31.64 to 33.04)  bits held 2  first b right: 1.00 0.81 0.44 0.12 0.06 0.03
+     there and back    miss  6.66 (6.48 to 6.95)  bits held 3  first b right: 1.00 0.90 0.84 0.44 0.35 0.17
+     told afterward    miss  4.53 (4.41 to 4.63)  bits held 4  first b right: 1.00 0.92 0.76 0.66 0.36 0.24
+     back, where both  miss  6.71 (6.43 to 6.81)  bits held 3  first b right: 1.00 0.90 0.84 0.44 0.35 0.17
+     set beforehand    miss  6.03 (5.87 to 6.27)  bits held 4  first b right: 1.00 0.94 0.79 0.59 0.33 0.16
+     there and back over one crossing  0.21 (0.20 to 0.21)
+  the line the crossings go by, off the tops' in hundredths of the width: a swing  0.03 (0.03 to 0.04) ; with its side -0.00 (-0.01 to 0.00)
+   stand, killed, void: {'U1': [12, 0, 0], 'U2': [12, 0, 0], 'U3': [12, 0, 0], 'U4': [0, 12, 0], 'U5': [6, 0, 6]}
+==== read on an even beat and stamped late, steps of 0.01 deg ; 12 whole samples of 336, half of them stopped with the middle just passed
+8-20 deg, 31 swings, 3 with room for waits set beforehand
+  the line where the tops put it
+     one crossing      miss  4.48 (3.70 to 5.27)  bits held 4  first b right: 1.00 0.97 0.90 0.73 0.46 0.24
+     there and back    miss  3.20 (2.53 to 3.64)  bits held 5  first b right: 1.00 0.97 0.90 0.78 0.56 0.34
+     told afterward    miss  3.19 (2.73 to 3.36)  bits held 5  first b right: 1.00 0.98 0.92 0.80 0.59 0.30
+     back, where both  miss  3.32 (1.85 to 3.81)  bits held 5  first b right: 1.00 0.98 0.92 0.77 0.58 0.33
+     set beforehand    miss  5.61 (4.66 to 5.87)  bits held 4  first b right: 1.00 0.98 0.80 0.61 0.34 0.18
+     there and back over one crossing  0.69 (0.59 to 0.88)
+  the line off by 1/50 of the width
+     one crossing      miss 17.88 (16.97 to 18.33)  bits held 3  first b right: 1.00 0.92 0.77 0.30 0.10 0.04
+     there and back    miss  3.95 (3.56 to 4.27)  bits held 5  first b right: 1.00 0.96 0.89 0.70 0.50 0.28
+     told afterward    miss  3.82 (3.56 to 4.18)  bits held 4  first b right: 1.00 0.97 0.88 0.77 0.47 0.28
+     back, where both  miss  3.76 (2.94 to 4.10)  bits held 5  first b right: 1.00 0.96 0.90 0.71 0.51 0.28
+     set beforehand    miss  5.66 (4.67 to 6.01)  bits held 4  first b right: 1.00 0.97 0.80 0.59 0.33 0.18
+     there and back over one crossing  0.22 (0.20 to 0.25)
+  the line off by 1/20 of the width
+     one crossing      miss 31.85 (30.81 to 32.57)  bits held 2  first b right: 1.00 0.81 0.46 0.13 0.06 0.03
+     there and back    miss  6.44 (6.12 to 6.92)  bits held 3  first b right: 1.00 0.90 0.82 0.47 0.35 0.17
+     told afterward    miss  5.59 (4.57 to 6.20)  bits held 4  first b right: 1.00 0.93 0.76 0.64 0.34 0.20
+     back, where both  miss  6.29 (5.96 to 6.65)  bits held 3  first b right: 1.00 0.90 0.81 0.47 0.36 0.17
+     set beforehand    miss  6.41 (5.69 to 6.87)  bits held 4  first b right: 1.00 0.95 0.76 0.55 0.30 0.16
+     there and back over one crossing  0.20 (0.19 to 0.22)
+  the line the crossings go by, off the tops' in hundredths of the width: a swing  0.28 (0.20 to 0.34) ; with its side -0.00 (-0.15 to 0.14)
+3-8 deg, 80 swings, 23 with room for waits set beforehand
+  the line where the tops put it
+     one crossing      miss  5.08 (4.29 to 6.13)  bits held 4  first b right: 1.00 0.97 0.90 0.74 0.45 0.23
+     there and back    miss  3.08 (2.89 to 3.78)  bits held 5  first b right: 1.00 0.97 0.91 0.79 0.59 0.35
+     told afterward    miss  2.65 (2.45 to 2.99)  bits held 5  first b right: 1.00 0.97 0.93 0.83 0.64 0.40
+     back, where both  miss  3.20 (2.85 to 3.67)  bits held 5  first b right: 1.00 0.97 0.91 0.79 0.60 0.34
+     set beforehand    miss  5.68 (5.51 to 6.10)  bits held 4  first b right: 1.00 0.97 0.76 0.58 0.33 0.18
+     there and back over one crossing  0.65 (0.56 to 0.73)
+  the line off by 1/50 of the width
+     one crossing      miss 17.48 (16.69 to 17.81)  bits held 3  first b right: 1.00 0.92 0.78 0.31 0.11 0.05
+     there and back    miss  3.93 (3.75 to 4.53)  bits held 5  first b right: 1.00 0.96 0.89 0.70 0.52 0.28
+     told afterward    miss  3.59 (3.51 to 3.85)  bits held 4  first b right: 1.00 0.96 0.89 0.79 0.47 0.30
+     back, where both  miss  4.02 (3.64 to 4.48)  bits held 4  first b right: 1.00 0.96 0.89 0.69 0.50 0.28
+     set beforehand    miss  5.87 (5.68 to 6.22)  bits held 4  first b right: 1.00 0.96 0.76 0.57 0.32 0.18
+     there and back over one crossing  0.22 (0.21 to 0.27)
+  the line off by 1/20 of the width
+     one crossing      miss 31.44 (31.12 to 32.24)  bits held 2  first b right: 1.00 0.81 0.47 0.14 0.06 0.03
+     there and back    miss  6.64 (6.27 to 7.03)  bits held 3  first b right: 1.00 0.90 0.81 0.48 0.34 0.17
+     told afterward    miss  5.67 (5.35 to 5.76)  bits held 4  first b right: 1.00 0.92 0.75 0.64 0.33 0.21
+     back, where both  miss  6.73 (6.35 to 7.04)  bits held 3  first b right: 1.00 0.90 0.81 0.47 0.34 0.16
+     set beforehand    miss  6.71 (6.40 to 6.87)  bits held 4  first b right: 1.00 0.94 0.73 0.52 0.29 0.16
+     there and back over one crossing  0.21 (0.20 to 0.23)
+  the line the crossings go by, off the tops' in hundredths of the width: a swing  0.26 (0.20 to 0.30) ; with its side -0.00 (-0.10 to 0.09)
+   stand, killed, void: {'U1': [12, 0, 0], 'U2': [12, 0, 0], 'U3': [12, 0, 0], 'U4': [12, 0, 0], 'U5': [6, 0, 6]}
+==== a clock loose by 12 ms besides, to see whether the predictions can fail ; 6 whole samples of 336, half of them stopped with the middle just passed
+8-20 deg, 26 swings, 9 with room for waits set beforehand
+  the line where the tops put it
+     one crossing      miss 12.25 (9.30 to 16.15)  bits held 3  first b right: 1.00 0.92 0.70 0.38 0.19 0.10
+     there and back    miss  9.31 (7.63 to 10.68)  bits held 3  first b right: 1.00 0.93 0.75 0.48 0.26 0.13
+     told afterward    miss  4.89 (4.46 to 5.01)  bits held 4  first b right: 1.00 0.93 0.82 0.61 0.38 0.23
+     back, where both  miss  7.87 (7.39 to 7.90)  bits held 4  first b right: 1.00 0.93 0.81 0.53 0.32 0.15
+     set beforehand    miss  8.83 (7.38 to 9.06)  bits held 3  first b right: 1.00 0.91 0.71 0.47 0.23 0.13
+     there and back over one crossing  0.74 (0.62 to 0.86)
+  the line off by 1/50 of the width
+     one crossing      miss 15.48 (14.06 to 17.43)  bits held 3  first b right: 1.00 0.90 0.68 0.35 0.16 0.08
+     there and back    miss  9.55 (7.56 to 10.89)  bits held 3  first b right: 1.00 0.92 0.75 0.47 0.25 0.14
+     told afterward    miss  5.32 (4.82 to 5.52)  bits held 4  first b right: 1.00 0.94 0.81 0.59 0.35 0.22
+     back, where both  miss  7.73 (7.32 to 8.83)  bits held 4  first b right: 1.00 0.93 0.79 0.51 0.32 0.17
+     set beforehand    miss  8.48 (7.09 to 9.13)  bits held 3  first b right: 1.00 0.91 0.71 0.47 0.22 0.13
+     there and back over one crossing  0.60 (0.48 to 0.72)
+  the line off by 1/20 of the width
+     one crossing      miss 27.11 (25.10 to 30.48)  bits held 3  first b right: 1.00 0.81 0.51 0.21 0.10 0.04
+     there and back    miss  9.44 (7.77 to 10.70)  bits held 3  first b right: 1.00 0.89 0.73 0.45 0.25 0.13
+     told afterward    miss  6.77 (6.38 to 7.06)  bits held 4  first b right: 1.00 0.91 0.74 0.55 0.28 0.17
+     back, where both  miss  8.60 (7.84 to 8.98)  bits held 3  first b right: 1.00 0.89 0.74 0.48 0.27 0.15
+     set beforehand    miss  8.86 (7.48 to 9.03)  bits held 3  first b right: 1.00 0.91 0.71 0.47 0.23 0.13
+     there and back over one crossing  0.35 (0.25 to 0.39)
+  the line the crossings go by, off the tops' in hundredths of the width: a swing  0.89 (0.64 to 1.15) ; with its side -0.04 (-0.51 to 0.12)
+3-8 deg, 78 swings, 23 with room for waits set beforehand
+  the line where the tops put it
+     one crossing      miss 12.70 (11.68 to 13.30)  bits held 3  first b right: 1.00 0.92 0.72 0.41 0.20 0.10
+     there and back    miss  9.17 (8.28 to 9.86)  bits held 3  first b right: 1.00 0.93 0.77 0.50 0.26 0.13
+     told afterward    miss  4.89 (4.45 to 5.29)  bits held 4  first b right: 1.00 0.94 0.83 0.61 0.39 0.23
+     back, where both  miss  9.13 (8.24 to 10.76)  bits held 3  first b right: 1.00 0.94 0.76 0.48 0.25 0.12
+     set beforehand    miss  9.17 (8.88 to 10.13)  bits held 3  first b right: 1.00 0.90 0.69 0.44 0.22 0.10
+     there and back over one crossing  0.75 (0.64 to 0.78)
+  the line off by 1/50 of the width
+     one crossing      miss 16.22 (15.02 to 16.77)  bits held 3  first b right: 1.00 0.90 0.66 0.34 0.16 0.08
+     there and back    miss  9.29 (8.26 to 10.21)  bits held 3  first b right: 1.00 0.93 0.76 0.48 0.26 0.13
+     told afterward    miss  5.27 (4.82 to 5.49)  bits held 4  first b right: 1.00 0.94 0.80 0.59 0.36 0.21
+     back, where both  miss  9.53 (9.17 to 10.99)  bits held 3  first b right: 1.00 0.93 0.75 0.47 0.26 0.12
+     set beforehand    miss  9.45 (9.00 to 10.02)  bits held 3  first b right: 1.00 0.89 0.68 0.42 0.21 0.10
+     there and back over one crossing  0.58 (0.54 to 0.62)
+  the line off by 1/20 of the width
+     one crossing      miss 27.73 (26.89 to 28.79)  bits held 3  first b right: 1.00 0.81 0.50 0.20 0.09 0.05
+     there and back    miss  9.66 (9.27 to 9.99)  bits held 3  first b right: 1.00 0.89 0.72 0.43 0.24 0.12
+     told afterward    miss  6.75 (6.48 to 7.10)  bits held 4  first b right: 1.00 0.91 0.73 0.54 0.29 0.16
+     back, where both  miss  9.95 (9.88 to 10.92)  bits held 3  first b right: 1.00 0.89 0.71 0.41 0.24 0.11
+     set beforehand    miss  9.70 (9.58 to 10.13)  bits held 3  first b right: 1.00 0.88 0.67 0.41 0.20 0.09
+     there and back over one crossing  0.34 (0.32 to 0.37)
+  the line the crossings go by, off the tops' in hundredths of the width: a swing  0.90 (0.79 to 1.08) ; with its side  0.18 (-0.40 to 0.32)
+   stand, killed, void: {'U1': [0, 6, 0], 'U2': [1, 5, 0], 'U3': [0, 6, 0], 'U4': [0, 6, 0], 'U5': [0, 3, 3]}

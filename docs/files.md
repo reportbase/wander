@@ -53,7 +53,13 @@ and most of the made swings' figures come back; that is an account of the failur
 Run 3 is planned and not run (the same day; Tom: "yes", to a plan for testing that; `run3.py`, `run3-sim.txt`): thirteen string
 pendulums seen by a camera (de Souza, Maia and de Andrade 2025, Zenodo 15569631, CC BY 4.0), home at the app's own zero, which
 nobody put right. Five predictions, S1 to S5: a there-and-back halves the miss, three crossings do worse than two, and keeping
-pays once the pace is right. The thirteen have not been fetched; their md5s are in the script. `swb.py sim 0` to `sim 3` sizes it on a made pendulum, twenty seconds each at most (`sim.txt` is the four): 3 bits held
+pays once the pace is right. The thirteen have not been fetched; their md5s are in the script.
+Runs 4 and 5 (the same day; Tom: "yes, run the crane test"; `run4.py`, `run5.py`, `run4_after.py`, `run5_after.py` and their
+outputs): a load under a gantry crane, left swinging when the trolley stops (AlSaibie, Alfares and Alhazza, Zenodo 23877854,
+CC BY 4.0). A poor clock alone favours a there-and-back, so the middle was put off on purpose. Run 4, the short pendulum, is
+void: a swing keeps 10 crossings and the scoring wanted 11. Run 5, the long one, six reads, 100 swings nobody had opened: the mended
+predictions U1 to U5 all stand. With the middle a fiftieth of the width out a wait timed there and back misses by 2.9 and 4.1 of 512, by one
+crossing 18 and 17; a twentieth out it fails too. `swb.py sim 0` to `sim 3` sizes it on a made pendulum, twenty seconds each at most (`sim.txt` is the four): 3 bits held
 past 90 degrees, 4 to 45, 5 to 20, 6 to 8, 7 below, and all 8 at any width where the swing never dies down, so it is the
 drift that costs. `swb.py run X.csv` reads a recording and prints which of the five predictions stand; `extract.py` takes
 the angle out of the `.mat`.

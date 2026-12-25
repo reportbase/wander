@@ -15207,6 +15207,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   crossing. S2: three crossings do worse than two, being odd. S3: by five there-and-backs keeping beats waits set
   beforehand. S4: it needs no middle known. S5: 3 to 11 places of 512. With the zero made right S1, S2 and S4 fail in all 24
   made samples. The usual account gives every number. Not run; no ruling.
+- **SWB runs 4 and 5** (25 Dec 2026; Tom: "yes, run the crane test"; `plans/swb-plan.md`, `runs/swb/run4.txt`, `runs/swb/run5.txt`). The
+  there-and-back rule on a load swinging under a crane (Zenodo 23877854), predictions pushed before any angle was read. Since a
+  poor clock alone favours two crossings over one, the test put the middle off on purpose. Run 4, 0.22 m, void: 31 swings had
+  room where 12 to a width were wanted; after the fact the rule holds on 315. Run 5, 0.32 m, unopened, six reads, 100 swings
+  from 37 commands: U1 to U5 stand. Middle out by 1/50 of the width: 2.9 and 4.1 of 512 there and back, 18.4 and 16.9 by one
+  crossing. Out by 1/20 both fail, so the pace needs no middle and the reads do. With the pace right keeping holds six and
+  five bits of six, waits set beforehand four. The usual account gives all of it. No ruling, nothing in the paper, no new number.
 - **R1865 recorded** (25 Dec 2026; Tom: "yes"): *Reads and Writes* §5 "A fall toward a sheet" new, after "Home as a
   wall"; the opening of §5, "A step that grows" (the third root) and "Home as a wall" follow it, and so does the open
   question on what starts the next read; C5.54 new, C5.48 and C5.51 put right; the state page; both rules files.
