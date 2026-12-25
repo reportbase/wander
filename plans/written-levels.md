@@ -588,6 +588,38 @@ until then the paper stands as ruled.
 
 **Added** (25 Dec 2026, Tom: "Add and record"): the sentence is in §4, recorded under R1810, with C4.32.
 
+## The chain brought up to date a fourteenth time (25 Dec 2026, after BYT run 6)
+
+*Tom: "Update the chain". What moved since the thirteenth update, from the read rate on one span (`plans/byt-plan.md`,
+run 6): run 5's 2024 stretches at Boulder and Fredericksburg read at one act a second and at one every ten seconds.
+Held, not ruled; no paper text changed.*
+
+| # | Step | What moved |
+| --- | --- | --- |
+| 6 | Each read is throttled to the least K that keeps the level above holding. | On one span the read rate moves the depth. Read ten times less often, the same field holds the cycle lower by 1.00 and 0.71 (second-half means 8.91 and 9.16 against 9.91 and 9.87), near 9, the deepest slot the field stays in for the slower cycle's time to win back the level below (9.2 days at 9, 36.9 at 10), where at one a second it is 10. The slower cycle reached 10 before the second half began, so the writing did not bind. |
+
+**The moving parts, now.**
+- **The rate's part, settled on one span.** The thirteenth update left open how much of the level between ten a second
+  and one a second was the rate and how much the months. Here the months are the same and the slower read is still a
+  level lower: the cycle's time to win back a level goes as one over the rate, and the field does not stay in a slot
+  that long.
+- **No depth of the field apart from a rate.** Three rates now give three depths on the field: about 11 at ten a
+  second (February 2025), 10 at one a second and 9 at one in ten seconds (2024). A depth named for the field alone, as
+  the day's 11, names no rate.
+- **The account is good for the level, not the share.** It gave the level at both stations and the drop at
+  Fredericksburg (0.7, measured 0.71); at Boulder it gave 0.5 and the drop was 1.00, more than a walk's 0.83, the cycle
+  at 8 or less for 0.24 of the time, which the account leaves out. Why Boulder dropped further is not looked at.
+- **Still open.** Why Boulder's drop is larger than its field's medians give; a walk read at the same rates beside it;
+  an average of ten values in place of every tenth.
+- **Thresholds.** The holds to win a unit, the writing's climb and the cycle's measure were worked; U1's 0.25 was a
+  choice and said so.
+
+**What the ruled text would need, if this were ruled** (offered, held; not ruled). *Reads and Writes* §4 "Whether K is
+too small is physics' to say" ends its measured streams with the cycle's own time, not the day. After it could come:
+"Read on one span ten times less often, the same field holds the cycle lower by 0.7 to 1.0 of a level, so the depth the
+cycle settles at is the field's and the rate's together, never the field's alone (`runs/byt/byt6.py`)." It would be
+recorded under R1810. That is Tom's to rule; until then the paper stands as ruled.
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous

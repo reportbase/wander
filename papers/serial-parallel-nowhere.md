@@ -13923,6 +13923,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The chain brought up to date a fourteenth time** (25 Dec 2026; Tom: "Update the chain"; `plans/written-levels.md`):
+  after BYT run 6; step 6 moved (on one span the read rate moves the depth: ten times less often, the same field holds
+  the cycle 0.7 to 1.0 of a level lower); three rates give three depths, so no depth of the field apart from a rate; a
+  sentence offered for *Reads and Writes* §4 "Whether K is too small is physics' to say", under R1810; held, not ruled;
+  no paper text changed.
 - **BYT run 6: the read rate on one span** (25 Dec 2026; Tom: "Plan the rate test"; predictions 3d479b2;
   `plans/byt-plan.md`): run 5's 2024 stretches at Boulder and Fredericksburg read at one act a second and at one in ten
   seconds; U1 to U3 held. The slower read settles lower by 1.00 and 0.71 (second-half means 8.91 and 9.16 against 9.91
