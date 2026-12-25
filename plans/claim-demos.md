@@ -24,7 +24,7 @@ holds: title, controls and figures, no text.
 | **Put in 1.** A third is possible; of a pair, every mixture of a and b is again a way they stand | `two-swings.html`, new today | yes: a pull that is not in proportion |
 | **Put in 2.** K places, alike, on every read | `swing.html`, `k-capacity.html`, `k-chord.html` | no. **To make, 3** |
 | **Put in 3.** The write: a place kept, home gone to its middle, the next places no wider than that step | `follow.html`; `no-end.html` for a slider | in part: K held beside it. The step rule itself cannot be broken there. **To make, 2** |
-| **Put in 4.** The 1 is a length | nothing in Part I | **To make, 1** |
+| **Put in 4.** The 1 is a length | `read-back.html` | yes: the length not given, or given wrong; the two moved without the drawing |
 | What lies across; any two reads cross in one place | nothing | **To make, 5** |
 | No place is preferred | `any-centre.html` | yes: the two buckets' rule |
 | No member is preferred, and neither has a size | `tipping.html`, `plank.html`, both sides made ten times as large | no |
@@ -38,8 +38,8 @@ holds: title, controls and figures, no text.
 
 ## To make, in the order proposed
 
-1. **Draw it, and read it back** (put in 4; R1784, R1786, R1766, R1613). You draw a path. Only how each piece stands to the one
-   before is kept. It comes back, but turned any way, in any place, at any size and in either of a mirror's two, and all of them leave the same
+1. *Made, 25 December: section 2 below, with two vantages in place of each piece against the one before.* **Draw it, and read it back** (put in 4;
+   R1784, R1786, R1766, R1613). You draw a path. Only how each piece stands to the one before is kept. It comes back, but turned any way, in any place, at any size and in either of a mirror's two, and all of them leave the same
    record. Give the 1 a length and it has one size; give it a wrong one and every amount is off by the same factor, with the shape as
    it was. Taken away: the length; the key.
 2. **The write, broken** (put in 3; R1857, R1860, R1862), a control on `follow.html`: the next places half as wide as home's last
@@ -75,3 +75,39 @@ a third could join"; C2.20; `plans/swing-third.md`).
 
 **Checked.** `runs/two-swings/check.py` works the same from the known formulas (elliptic functions) where the page goes by steps. The sixty
 distances and eight totals printed are alike to every place printed. `npm test` was not run.
+
+## 2. Draw it, and read it back (`read-back.html`)
+
+Tom: "yes, build the draw it and read it back demo".
+
+**What it shows.** You draw. Two vantages stand under the drawing, and each has the other for its home. Each keeps, for every point,
+which of its 2K places right round the point is in, K of them from home to what lies across. Nothing else is kept. Two such places cross in
+one, so the drawing can be had back, in lengths between the two and in nothing else.
+
+- **The whole moved, turned, resized or seen in a mirror:** read again where it now stands, it leaves the very same bits, every one. So
+  nothing kept says which of all these it was. In the plane that is four numbers and a bit: two for its place, one for its turn, one for its size.
+- **The two moved and not the drawing:** the bits change. How things stand to each other is told.
+- **The length between the two given:** one size is left. The place, the turn and the mirror stay free, and are only names.
+- **The length given wrong:** every distance is off by the one factor, and the shape is as it was.
+- **Few places:** it comes back rough, as finely as the slots go. In lengths between the two, over a sheet about as large as the page's, half the points
+  come back within 0.29 at K = 4, 0.063 at K = 16 and 0.0040 at K = 256.
+
+The lower figure has distances between the points against the same ones read back, up to about 900 pairs of them. They lie along one straight line through its
+corner, more tightly the larger K is, and on the pale line where the amounts are right.
+
+**Two vantages, and not each piece against the one before.** The plan above had the second. The first is the paper's own case, a record of
+reads from vantages, and a mistake in one point does not run on into the rest.
+
+**Why four and not six.** `plans/untold.md` finds that two vantages in the plane leave six numbers free, and three bring it to four.
+There each vantage's home may face anywhere. Here each has the other for its home, which ties the two, and two are enough.
+
+**Put in.** K, and which point here is which there, which are of the key kept with a record; and that the two call the same side across. That the key is
+complete is not shown (R1784). There is no button that takes away the key.
+
+**What it does not show.** That the world keeps any such record. Classical: two sightings from the ends of a measured line (Snellius
+1617), and the four free numbers (Triggs and others 2000). The reading is the paper's.
+
+**Checked.** `runs/read-back/check.py`, on points drawn at random: four numbers free for 1 to 60 points; none of the places kept changes when the whole
+is moved, turned, made 1000 times larger or seen in a mirror; 99 in 100 change, at K = 256, when the two alone turn
+by 5 degrees, or one of them steps a tenth of the length to the side. On the page, a
+place found by halvings is the place found by the angle, 40,000 of 40,000. `npm test` was not run.

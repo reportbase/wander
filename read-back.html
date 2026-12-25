@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Draw it, and read it back</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages; gold marks the nexus alone. The page carries no text: the account is the
+   paper's, its sections 6 and 11, and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.pad { padding: 0; overflow: hidden; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: -3px; border-radius: 12px; }
+#draw { cursor: crosshair; touch-action: none; }
+#back { cursor: move; touch-action: pan-y; } #back .end { cursor: grab; touch-action: none; } #back.held, #back.held .end { cursor: grabbing; }
+svg { user-select: none; -webkit-user-select: none; }
+/* on a narrow screen the two drawings come first, then the controls, then what is kept of them */
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 10px; } .figure.pad { padding: 0; } .duo { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .controls { order: 1; } #cards, #all { order: 2; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Draw it, and read it back</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="ctl"><span id="ld">Draw</span><div class="seg" id="segD" role="group" aria-labelledby="ld"><button type="button" data-v="fish">A fish</button><button type="button" data-v="boat">A boat</button><button type="button" data-v="clear">Your own</button></div></div>
+    <div class="ctl"><span id="lk">Places, K</span><div class="seg" id="segK" role="group" aria-labelledby="lk"><button type="button" data-v="4">4</button><button type="button" data-v="8">8</button><button type="button" data-v="16">16</button><button type="button" data-v="64">64</button><button type="button" data-v="256">256</button></div></div>
+    <div class="ctl"><span id="ll">The length between the two</span><div class="seg" id="segL" role="group" aria-labelledby="ll"><button type="button" data-v="none">Not given</button><button type="button" data-v="given">Given</button><button type="button" data-v="wrong">Given wrong</button></div></div>
+    <div class="ctl"><span id="lm">Read back</span><div class="seg" role="group" aria-labelledby="lm"><button type="button" id="bMirror" aria-pressed="false">In a mirror</button></div></div>
+    <div class="ctl"><span id="lw">What moves</span><div class="seg" id="segW" role="group" aria-labelledby="lw"><button type="button" data-v="whole">The whole</button><button type="button" data-v="two">The two alone</button></div></div>
+    <div class="ctl"><span id="lg">Play</span><div class="seg" role="group" aria-labelledby="lg"><button type="button" id="bPlay">Stop</button></div></div>
+  </div>
+
+  <div class="duo">
+    <div class="figure pad"><svg id="draw" viewBox="0 0 420 360" role="img" aria-label="The drawing, made here with a finger or a mouse. Under it stand two vantages, each with the other for its home, and each reads every point of the drawing: which of its places it is in"></svg></div>
+    <div class="figure pad"><svg id="back" viewBox="0 0 420 360" tabindex="0" role="application" aria-label="The drawing read back from what the two kept, and nothing else. Drag either of the two and it turns and grows with them; the arrow keys do the same, left and right to turn, up and down for its size"></svg></div>
+  </div>
+  <div class="duo" id="cards">
+    <div class="figure"><svg id="kept" viewBox="0 0 420 164" role="img" aria-label="What is kept: a column for each point of the drawing, the first vantage's bits over the second's"></svg></div>
+    <div class="figure"><svg id="again" viewBox="0 0 420 164" role="img" aria-label="The drawing that was read back, read again by its own two vantages where they stand now. A bit that is not as it was kept is pale and struck through"></svg></div>
+  </div>
+  <div class="figure" id="all"><svg id="dist" role="img" aria-label="Every distance in the drawing, along, against the same distance in the one read back, up. The pale line is where the two are the same amount. On one straight line through the corner, every amount is off by one factor"></svg></div>
+</main>
+
+<script src="divider.js"></script>
+<script>
+(function () {
+  'use strict';
+  // DRAW IT, AND READ IT BACK (25 Dec 2026, Tom, of the byte page: "we need show the claims of the paper with demos like this."; then "yes, build the draw
+  // it and read it back demo").  Two claims of the paper's.  No record tells where the whole stands, how it is turned, how large it is, or which of a mirror's
+  // two it is: in the plane four numbers and a bit (its section 11, R1784).  And size is put in, as one thing: the 1 is a length (section 6, R1766).
+  //
+  // You draw.  Two vantages stand under the drawing, and each has the other for its home, so nothing outside the two is used.  Each reads every point:
+  // which of its 2K places right round the point is in, K of them from home to what lies across.  That is all that is kept.  Two such places cross in one, so
+  // the drawing can be had back from them in the length between the two, and in nothing else.
+  //   Drag either of the two on the right.  Where they stand is four numbers, and the button is the bit.  The drawing turns and grows with them, and read again there it
+  //     leaves what was kept, to the last square.  So nothing kept can say which of all these it was.
+  //   What moves, the two alone: the drawing stays and the two do not.  Then what they read is not what was kept.  How things stand to each other is told.
+  //   The length between the two, given: one size is left.  Its place, its turn and the mirror are still free, but they are only names and nothing below goes
+  //     wrong with them.  Given wrong, the shape is as it was and every distance is off by the same factor.
+  //   The lower figure is every distance in the drawing at once.  On a straight line through its corner all of them are off by one factor, and on the pale line by none.
+  //
+  // Put in: K, and that a point here and a point there are the same one (the order they were drawn in), which are of the key kept with a record; and that the two call the same side across.
+  // A point is kept by halvings of a pair, with no angle taken; the writer's tables that draw it back use one.  Classical: two sightings from the ends of a line
+  // (Snellius 1617), and the four free numbers (bundle adjustment; Triggs and others 2000).  A demonstration, never evidence.  runs/read-back/check.py.
+  var $ = function (id) { return document.getElementById(id); }, css = function (v) { return 'var(' + v + ')'; }, f1 = function (x) { return x.toFixed(1); };
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches, q = new URLSearchParams(location.search);
+  var PW = 420, PH = 360, D = 180, V0 = [120, 328], W0 = [300, 328], MOST = 96, STEP = 8, LOW = 288, CELL = 30, WRONG = Math.max(0.3, Math.min(1.6, +q.get('wrong') || 0.7));
+  var st = { lines: [], own: false, pts: [], cut: [], K: 256, n: 9, len: 'none', way: 'whole', mir: 1, V: [0, 0], W: [0, 0], at: 0, t: 0, on: false, kept: [], back: [], still: null };
+
+  // ── A READ: which of the 2K places right round a pair is in, by halvings ──
+  function place(a, b, n) { var k = 0, m; for (var i = 0; i < n; i++) { if (b < 0 || (b === 0 && a < 0)) { a = -a; b = -b; } k = 2 * k + (a <= 0 ? 1 : 0); m = a * a + b * b || 1; var c = (a * a - b * b) / m; b = 2 * a * b / m; a = c; } return k; }
+  // the two vantages' own way: home is toward the other one, and across is the same side for both
+  function frame(V, W, way) { var x = W[0] - V[0], y = W[1] - V[1], L = Math.hypot(x, y) || 1e-9; return { V: V, W: W, L: L, u: [x / L, y / L], w: [way * y / L, -way * x / L] }; }
+  function look(P, F, n) { var x = P[0] - F.V[0], y = P[1] - F.V[1], X = P[0] - F.W[0], Y = P[1] - F.W[1]; var b = x * F.w[0] + y * F.w[1]; return [place(x * F.u[0] + y * F.u[1], b, n), place(-(X * F.u[0] + Y * F.u[1]), X * F.w[0] + Y * F.w[1], n)]; }
+  // where the middles of two kept places cross, in lengths between the two: along, and to the side.  None where they never cross
+  function cross(k) { var m = Math.pow(2, st.n); if (k[0] + k[1] + 1 === m) return null; var a = (k[0] + 0.5) * Math.PI / m, b = (k[1] + 0.5) * Math.PI / m, s = Math.sin(a + b); return [Math.cos(a) * Math.sin(b) / s, Math.sin(a) * Math.sin(b) / s]; }
+  function put(p, F) { return [F.V[0] + F.L * (p[0] * F.u[0] + p[1] * F.w[0]), F.V[1] + F.L * (p[0] * F.u[1] + p[1] * F.w[1])]; }
+
+  // ── THE DRAWING: points a step apart along what is drawn, and never more than fill what is kept ──
+  function spaced(lines) { var len = lines.map(function (l) { var s = 0; for (var i = 1; i < l.length; i++) s += Math.hypot(l[i][0] - l[i - 1][0], l[i][1] - l[i - 1][1]); return s; }), all = len.reduce(function (s, v) { return s + v; }, 0), step = Math.max(STEP, all / (MOST - 2 * lines.length)), pts = [], cut = [];
+    lines.forEach(function (l, j) { var m = Math.max(st.own ? 1 : 6, Math.floor(len[j] / step)), i = 1, gone = 0; cut.push(pts.length); if (len[j] < 1) { pts.push(l[0]); return; }
+      for (var k = 0; k <= m; k++) { var want = Math.min(len[j] * k / m, len[j] - 1e-6), d; while (gone + (d = Math.hypot(l[i][0] - l[i - 1][0], l[i][1] - l[i - 1][1])) < want && i < l.length - 1) { gone += d; i++; } d = d || 1; var f = Math.max(0, Math.min(1, (want - gone) / d)); pts.push([l[i - 1][0] + f * (l[i][0] - l[i - 1][0]), l[i - 1][1] + f * (l[i][1] - l[i - 1][1])]); } });
+    st.cut = cut; return pts.slice(0, MOST); }
+  function curve(n, at) { var o = []; for (var i = 0; i <= n; i++) o.push(at(i / n)); return o; }
+  var MADE = {
+    fish: [curve(120, function (t) { var s = 2 * Math.PI * t - 1.9; return [196 - 118 * (Math.cos(s) - Math.pow(Math.sin(s), 2) / 1.4142), 150 + 150 * Math.cos(s) * Math.sin(s)]; }), curve(20, function (t) { return [124 + 7 * Math.cos(6.2832 * t), 130 + 7 * Math.sin(6.2832 * t)]; }), [[176, 80], [214, 42], [236, 96]]],
+    boat: [[[96, 226], [322, 226], [280, 274], [134, 274], [96, 226]], [[200, 226], [200, 44]], curve(24, function (t) { return [208 + 96 * t + 26 * Math.sin(3.1416 * t), 54 + 156 * t]; }).concat([[208, 210], [208, 54]]), [[200, 44], [168, 56], [200, 68]]] };
+  function read() { var F = frame(V0, W0, 1); st.kept = st.pts.map(function (p) { return look(p, F, st.n); }); st.back = st.kept.map(cross);
+    // the middle of all of it, the two with the drawing, and how far it reaches from there: so that it stays on the sheet as it goes round
+    var all = st.pts.concat([V0, W0]).map(function (p) { return [(p[0] - V0[0]) / D, (V0[1] - p[1]) / D]; }), box = [0, 1].map(function (i) { var v = all.map(function (p) { return p[i]; }); return (Math.min.apply(null, v) + Math.max.apply(null, v)) / 2; });
+    st.mid = box; st.far = Math.max.apply(null, all.map(function (p) { return Math.hypot(p[0] - box[0], p[1] - box[1]); })); st.at = Math.min(st.at, Math.max(0, st.pts.length - 1)); if (st.way === 'two') st.still = there(); last2 = ''; pairs(); card($('kept'), st.kept, null); }
+  function take(lines, own) { st.lines = lines; st.own = own; st.pts = spaced(lines); read(); press('segD', own ? 'clear' : st.name); draw(); }
+  function there() { var F = frame(st.V, st.W, st.mir); return st.back.map(function (p) { return p && put(p, F); }); }
+
+  // ── WHERE THE TWO STAND ON THE RIGHT ──
+  function size() { return st.len === 'given' ? D : st.len === 'wrong' ? D * WRONG : 0; }
+  function stand(G, turn, L) { var u = [Math.cos(turn), Math.sin(turn)], w = [st.mir * u[1], -st.mir * u[0]], m = st.mid; st.V = [G[0] - L * (m[0] * u[0] + m[1] * w[0]), G[1] - L * (m[0] * u[1] + m[1] * w[1])]; st.W = [st.V[0] + L * u[0], st.V[1] + L * u[1]]; }
+  function now() { var F = frame(st.V, st.W, st.mir); return { G: put(st.mid, F), turn: Math.atan2(F.u[1], F.u[0]), L: F.L }; }
+  function wander(d) { st.t += d; var p = now(), want = size() || Math.min(1.3 * D, 168 / st.far) * (0.72 + 0.26 * Math.sin(0.55 * st.t + 0.4)), e = 1 - Math.exp(-1.6 * d), G = [210 + 22 * Math.sin(0.4 * st.t), 180 + 7 * Math.sin(0.31 * st.t)];
+    if (st.way === 'two') { var c = [(st.V[0] + st.W[0]) / 2, (st.V[1] + st.W[1]) / 2], k = size() ? 1 : 1 + 0.16 * d * Math.cos(0.9 * st.t), r = 0.3 * d * Math.cos(0.7 * st.t), s = Math.sin(r) * k, h = Math.cos(r) * k; ['V', 'W'].forEach(function (n) { var x = st[n][0] - c[0], y = st[n][1] - c[1]; st[n] = [c[0] + h * x - s * y, c[1] + s * x + h * y]; }); return; }
+    stand([p.G[0] + e * (G[0] - p.G[0]), p.G[1] + e * (G[1] - p.G[1])], p.turn + 0.4 * d, size() || p.L + e * (want - p.L)); }
+
+  // ── THE TWO DRAWINGS ──
+  var ROUND = (function () { var o = []; for (var i = 0; i <= 60; i++) { var a = Math.abs(Math.cos(Math.PI * i / 60)), b = Math.abs(Math.sin(Math.PI * i / 60)); o.push([i / 60, b / (a + b)]); } return o; })();
+  var GRID = (function () { var o = ''; for (var x = CELL; x < PW; x += CELL) o += 'M' + x + ' 0V' + PH; for (var y = CELL; y < PH; y += CELL) o += 'M0 ' + y + 'H' + PW; return '<path d="' + o + '" stroke="' + css('--faint') + '" stroke-width="1"/>'; })();
+  $('draw').innerHTML = GRID + '<g></g>'; $('back').innerHTML = GRID + '<g></g><circle class="end" r="30" fill="transparent"/><circle class="end" r="30" fill="transparent"/>';
+  // a vantage's places right round, home toward the other: blue at home, red across, and the slot it kept
+  function vantage(F, second, k) { var O = second ? F.W : F.V, s = second ? -1 : 1, at = function (p, r) { var c = Math.cos(Math.PI * p) * s, d = Math.sin(Math.PI * p); return [O[0] + r * (c * F.u[0] + d * F.w[0]), O[1] + r * (c * F.u[1] + d * F.w[1])]; }, m = Math.pow(2, st.n), o = '';
+    if (k != null) { var a = at(k / m, 620), b = at((k + 1) / m, 620), w = Math.hypot(a[0] - b[0], a[1] - b[1]); o += '<path d="M' + f1(O[0]) + ' ' + f1(O[1]) + 'L' + a.map(f1).join(' ') + 'L' + b.map(f1).join(' ') + 'Z" fill="' + css('--line') + '" opacity="0.3" stroke="' + css('--line') + '" stroke-width="' + (w < 12 ? 1.4 : 0.6) + '"/>'; }
+    var r = 24, h = 15, cuts = ''; if (st.K <= 8) for (var j = 1; j < m; j++) { var x = at(j / m, r - h / 2 - 1), y = at(j / m, r + h / 2 + 1); cuts += 'M' + x.map(f1).join(' ') + 'L' + y.map(f1).join(' '); }
+    return [o, DIVIDER.band(at, ROUND, r, h) + '<path d="' + cuts + '" stroke="' + css('--panel') + '" stroke-width="1.6"/>' + [0.25, 0.75].map(function (p) { var z = at(p, r); return DIVIDER.nexus(z[0], z[1], 5); }).join('') + '<circle cx="' + f1(O[0]) + '" cy="' + f1(O[1]) + '" r="8" fill="' + css('--fg') + '" stroke="' + css('--panel') + '" stroke-width="2"/>']; }
+  function ink(pts) { var o = '', dots = ''; pts.forEach(function (p, i) { if (!p) return; var up = i === 0 || st.cut.indexOf(i) >= 0 || !pts[i - 1]; o += (up ? 'M' : 'L') + f1(p[0]) + ' ' + f1(p[1]); if (up && (!pts[i + 1] || st.cut.indexOf(i + 1) >= 0)) dots += 'h0.01'; if (dots) { o += dots; dots = ''; } });
+    return '<path d="' + o + '" fill="none" stroke="' + css('--fg') + '" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>'; }
+  function scene(F, pts, k) { var a = vantage(F, false, k && k[0]), b = vantage(F, true, k && k[1]), p = pts[st.at];
+    return a[0] + b[0] + '<path d="M' + F.V.map(f1).join(' ') + 'L' + F.W.map(f1).join(' ') + '" stroke="' + css('--fg') + '" stroke-width="3"/>' + ink(pts) + a[1] + b[1] + (p ? '<circle cx="' + f1(p[0]) + '" cy="' + f1(p[1]) + '" r="7" fill="' + css('--panel') + '" stroke="' + css('--fg') + '" stroke-width="3"/>' : ''); }
+  var gd = $('draw').querySelector('g'), gb = $('back').querySelector('g'), ends = $('back').querySelectorAll('.end'), last2 = '';
+  function draw() { gd.innerHTML = scene(frame(V0, W0, 1), st.pts, st.kept[st.at]);
+    var F = frame(st.V, st.W, st.mir), pts = st.way === 'two' && st.still ? st.still : there(), again = pts.map(function (p, i) { return p ? look(p, F, st.n) : st.way === 'two' ? null : st.kept[i]; });
+    gb.innerHTML = scene(F, pts, again[st.at]); [st.V, st.W].forEach(function (p, i) { ends[i].setAttribute('cx', f1(p[0])); ends[i].setAttribute('cy', f1(p[1])); });
+    var s = again.join(); if (s !== last2) { last2 = s; card($('again'), again, st.kept); } st.again = again; mark(); tilt(F.L); }
+
+  // ── WHAT IS KEPT: a column a point, the first one's bits over the second's ──
+  function card(svg, list, held) { var n = st.n, h = 72 / n, w = 400 / MOST, full = '', open = '', off = '', wrong = 0;
+    for (var i = 0; i < MOST; i++) for (var v = 0; v < 2; v++) for (var b = 0; b < n; b++) { var k = list[i] && list[i][v], x = 10 + i * w, y = 6 + v * 80 + b * h, d = 'M' + f1(x) + ' ' + f1(y) + 'h' + f1(w - 0.8) + 'v' + f1(h - 1) + 'h' + f1(0.8 - w) + 'z';
+        if (k == null) { open += d; continue; } var bit = k >> (n - 1 - b) & 1; if (held && held[i] && (held[i][v] >> (n - 1 - b) & 1) !== bit) { wrong++; off += 'M' + f1(x) + ' ' + f1(y + h - 1) + 'L' + f1(x + w - 0.8) + ' ' + f1(y); open += d; } else if (bit) full += d; else open += d; }
+    st.wrong = held ? wrong : st.wrong; svg.innerHTML = '<path d="' + open + '" fill="' + css('--faint') + '"/><path d="' + full + '" fill="' + css('--fg') + '"/><path d="' + off + '" stroke="' + css('--fg') + '" stroke-width="1.3"/><path class="now" stroke="' + css('--line') + '" stroke-width="1.6" fill="none"/>'; mark(); }
+  function mark() { var w = 400 / MOST, x = 10 + st.at * w - 1.4; [$('kept'), $('again')].forEach(function (s) { var m = s.querySelector('.now'); if (m) m.setAttribute('d', st.pts.length ? 'M' + f1(x) + ' 2h' + f1(w + 2) + 'v160h' + f1(-w - 2) + 'z' : ''); }); }
+
+  // ── EVERY DISTANCE: in the drawing, along, and in the one read back, up ──
+  var DW = 860, DH = 250, far = 1;
+  function pairs() { var o = '', n = st.pts.length, i, j, every = Math.max(1, Math.round(n * n / 2 / 900)), c = 0; far = 60; for (i = 0; i < n; i++) for (j = 0; j < i; j++) far = Math.max(far, Math.hypot(st.pts[i][0] - st.pts[j][0], st.pts[i][1] - st.pts[j][1]));
+    DW = $('dist').parentNode.clientWidth < 560 ? 420 : 860; DH = DW > 500 ? 250 : 210; $('dist').setAttribute('viewBox', '0 0 ' + DW + ' ' + DH); var X = (DW - 40) / far, Y = (DH - 34) / (1.12 * far);
+    for (i = 0; i < n; i++) for (j = 0; j < i; j++) { if (c++ % every || !st.back[i] || !st.back[j]) continue; var a = Math.hypot(st.pts[i][0] - st.pts[j][0], st.pts[i][1] - st.pts[j][1]), b = Math.hypot(st.back[i][0] - st.back[j][0], st.back[i][1] - st.back[j][1]) * D; if (b < 4 * far) o += 'M' + f1(20 + a * X) + ' ' + f1(b * Y) + 'h0.01'; }
+    var t = ''; for (i = CELL; i < 1.12 * far; i += CELL) { if (i <= far) t += 'M' + f1(20 + i * X) + ' ' + (DH - 18) + 'v7'; t += 'M20 ' + f1(DH - 18 - i * Y) + 'h-7'; }
+    $('dist').innerHTML = '<clipPath id="in"><rect x="16" y="2" width="' + (DW - 22) + '" height="' + (DH - 14) + '"/></clipPath><path d="M20 6V' + (DH - 18) + 'H' + (DW - 12) + t + '" stroke="' + css('--line') + '" stroke-width="1.5" fill="none"/><path d="M20 ' + (DH - 18) + 'L' + f1(20 + far * X) + ' ' + f1(DH - 18 - far * Y) + '" stroke="' + css('--hair') + '" stroke-width="11" stroke-linecap="round"/>' +
+      '<g clip-path="url(#in)"><path class="cloud" d="' + o + '" stroke="' + css('--fg') + '" stroke-width="3.4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></g>'; }
+  function tilt(L) { var c = $('dist').querySelector('.cloud'); if (c) c.setAttribute('transform', 'translate(0 ' + (DH - 18) + ') scale(1 ' + (-(st.way === 'two' && st.stillL || L) / D).toFixed(4) + ')'); }
+
+  // ── THE CONTROLS ──
+  function press(id, v) { Array.prototype.forEach.call($(id).querySelectorAll('button'), function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === String(v))); }); }
+  function setK(K) { if ([4, 8, 16, 64, 256].indexOf(K) < 0) K = 256; st.K = K; st.n = Math.round(Math.log2(2 * K)); press('segK', K); read(); draw(); }
+  function length(v) { st.len = v; press('segL', v); if (size()) { var p = now(); if (st.way === 'two') way('whole'); stand(p.G, p.turn, size()); } draw(); }
+  function mirror(yes) { var p = now(); st.mir = yes ? -1 : 1; $('bMirror').setAttribute('aria-pressed', String(yes)); stand(p.G, p.turn, p.L); if (st.way === 'two') { st.still = there(); st.stillL = p.L; } draw(); }
+  function way(v) { if (v === 'two' && st.way !== 'two') { st.still = there(); st.stillL = now().L; } st.way = v; press('segW', v); draw(); }
+  function on(d) { if (!hand) wander(d); if (!pen && st.pts.length) { st.beat = (st.beat || 0) + d; while (st.beat > 0.07) { st.beat -= 0.07; st.at = (st.at + 1) % st.pts.length; } } draw(); }
+  var last = 0; function tock(t) { if (!st.on) return; if (last) on(Math.min(60, t - last) / 1000); last = t; requestAnimationFrame(tock); }
+  function run(yes) { if (yes && !st.on) { last = 0; requestAnimationFrame(tock); } st.on = yes; $('bPlay').textContent = yes ? 'Stop' : 'Play'; }
+  function where(svg, e) { var m = svg.getScreenCTM(); return [(e.clientX - m.e) / m.a, (e.clientY - m.f) / m.d]; }
+  // drawing: a new line at each press, on a clean sheet if what is there was made beforehand
+  var pen = null, hand = null;
+  function onto(p) { return [Math.max(8, Math.min(PW - 8, p[0])), Math.max(8, Math.min(LOW, p[1]))]; }
+  $('draw').addEventListener('pointerdown', function (e) { var p = onto(where(this, e)); try { this.setPointerCapture(e.pointerId); } catch (_) {} e.preventDefault(); pen = [p]; take((st.own ? st.lines : []).concat([pen]), true); });
+  $('draw').addEventListener('pointermove', function (e) { if (!pen) return; var p = onto(where(this, e)), l = pen[pen.length - 1]; if (Math.hypot(p[0] - l[0], p[1] - l[1]) < 2) return; pen.push(p); st.at = MOST; take(st.lines, true); });
+  ['pointerup', 'pointercancel'].forEach(function (k) { $('draw').addEventListener(k, function () { pen = null; }); });
+  // the two on the right: an end taken hold of goes where the hand goes, the other staying; anywhere else moves both
+  $('back').addEventListener('pointerdown', function (e) { var p = where(this, e), i = Array.prototype.indexOf.call(ends, e.target); hand = { end: i < 0 ? null : i ? 'W' : 'V', p: p }; this.classList.add('held'); try { this.setPointerCapture(e.pointerId); } catch (_) {} if (i >= 0) e.preventDefault(); });
+  $('back').addEventListener('pointermove', function (e) { if (!hand) return; var p = where(this, e); p = [Math.max(6, Math.min(PW - 6, p[0])), Math.max(6, Math.min(PH - 6, p[1]))];
+    if (hand.end) { var o = st[hand.end === 'V' ? 'W' : 'V'], x = p[0] - o[0], y = p[1] - o[1], d = Math.hypot(x, y) || 1, L = size() || Math.max(24, d); st[hand.end] = [o[0] + x / d * L, o[1] + y / d * L]; }
+    else { var dx = p[0] - hand.p[0], dy = p[1] - hand.p[1]; hand.p = p; st.V = [st.V[0] + dx, st.V[1] + dy]; st.W = [st.W[0] + dx, st.W[1] + dy]; } draw(); });
+  ['pointerup', 'pointercancel'].forEach(function (k) { $('back').addEventListener(k, function () { if (hand && k === 'pointerup') run(false); hand = null; this.classList.remove('held'); }); });
+  $('back').addEventListener('keydown', function (e) { var r = { ArrowLeft: -0.09, ArrowRight: 0.09 }[e.key], s = { ArrowUp: 1.06, ArrowDown: 1 / 1.06 }[e.key]; if (!r && !s) return; e.preventDefault(); run(false); var p = now(); stand(p.G, p.turn + (r || 0), size() || Math.max(24, Math.min(400, p.L * (s || 1)))); draw(); });
+  $('segD').addEventListener('click', function (e) { var v = e.target.dataset.v; if (!v) return; st.at = 0; if (v === 'clear') take([], true); else { st.name = v; take(MADE[v], false); } });
+  $('segK').addEventListener('click', function (e) { if (e.target.dataset.v) setK(+e.target.dataset.v); });
+  $('segL').addEventListener('click', function (e) { if (e.target.dataset.v) length(e.target.dataset.v); });
+  $('segW').addEventListener('click', function (e) { if (e.target.dataset.v) way(e.target.dataset.v); });
+  $('bMirror').addEventListener('click', function () { mirror(st.mir > 0); });
+  $('bPlay').addEventListener('click', function () { run(!st.on); });
+  window.addEventListener('resize', function () { pairs(); draw(); });
+
+  st.name = MADE[q.get('draw')] ? q.get('draw') : 'fish'; press('segW', 'whole'); press('segL', 'none'); take(MADE[st.name], false); setK(+q.get('K')); st.at = 30;
+  stand([210, 180], 0.62, Math.min(D, 140 / st.far)); if (['given', 'wrong'].indexOf(q.get('length')) >= 0) length(q.get('length')); if (q.get('mirror') === '1') mirror(true); if (q.get('moves') === 'two') { way('two'); wander(1.2); }
+  draw(); run(!calm && q.get('go') !== '0');
+  window.__back = { state: st, setK: setK, length: length, mirror: mirror, way: way, on: on, run: run, take: take, place: place, look: look, frame: frame, now: now, stand: stand, there: there, draw: draw, size: size };
+})();
+</script>
+</body>
+</html>
