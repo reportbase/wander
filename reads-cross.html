@@ -95,7 +95,7 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   var cross = function (u, v) { return [u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0]]; }, dot = function (u, v) { return u[0] * v[0] + u[1] * v[1] + u[2] * v[2]; };
   var unit = function (u) { var n = Math.sqrt(dot(u, u)) || 1; return [u[0] / n, u[1] / n, u[2] / n]; }, sum = function (u) { return u[0] + u[1] + u[2]; }, INK = ['--a', '--b', '--c'];
   var S2 = Math.SQRT1_2, S3 = 1 / Math.sqrt(3), S6 = 1 / Math.sqrt(6), FACE = [[-S2, S2, 0], [-S6, -S6, 2 * S6], [S3, S3, S3]];
-  var st = { count: 'none', p: [[0.74, 0.06, 0.2], [0.05, 0.62, 0.33], [0.55, 0.04, 0.41], [0.04, 0.36, 0.6]], t: 0, on: false, turn: FACE.map(function (r) { return r.slice(); }), cell: null };
+  var st = { count: 'none', p: [[0.77, 0.041, 0.19], [0.058, 0.599, 0.343], [0.569, 0.048, 0.383], [0.044, 0.347, 0.609]], t: 0, on: false, turn: FACE.map(function (r) { return r.slice(); }), cell: null };
 
   // ── THE TWO READS AND WHERE THEY CROSS ──
   function pole(k) { return unit(cross(st.p[2 * k], st.p[2 * k + 1])); }
