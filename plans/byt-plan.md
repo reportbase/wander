@@ -314,3 +314,44 @@ its own depth, as a walk would. R4: the two rates hold the same depth, the writi
 3, though at one a second the two agree to within a few nT; a walk is not run beside it, its 0.83 bits being the law's.
 That reading faster finds the same range is close to obvious; what is tested is that the cycle does not read past it.
 
+
+### Run 4 (25 Dec 2026)
+
+`python3 -I runs/byt/byt4.py <dir> | diff - runs/byt/run4.txt` (2 min), reproduced by diff; the 336 files' sha256 are in
+`runs/byt/obs4.sha256`. No value was flagged at either station. One Boulder file (24 February, 12:00) first came back as
+the service's not-found page; the script's row count stopped the run, the file was fetched again whole and the run
+started over, before any output was looked at. **R1, R2, R3, R4 held. Read ten times as often, the field brings the
+cycle to its depth ten times sooner, in acts at the same pace, and holds it there: the mean depth stays near 11, not the
+walk's 11.8; at ten a second the cycle reaches 12 and is pushed back within hours.**
+
+| station | rate | first at 10, 11, 12 (acts) | first at 11 | acts at 12 or more | max | end | 2nd half mean | 2nd half at 11 or more |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Boulder | 10/s | 560,108; 2,171,708; 19,591,777 | 2.5 days | 116,202 (3.2 h) | 12 | 11 | 10.875 | 0.866 |
+| Boulder | 1/s | 533,775; 2,162,022; never | 25.0 days | 0 | 11 | 10 | 10.010 | 0.010 |
+| Fredericksburg | 10/s | 636,106; 2,278,561; 8,787,591 | 2.6 days | 690,501 (19.2 h) | 12 | 10 | 10.806 | 0.754 |
+| Fredericksburg | 1/s | 555,612; 2,160,198; never | 25.0 days | 0 | 11 | 10 | 10.012 | 0.012 |
+
+- **R1 held.** At ten a second the cycle first reached 11 at acts 2,171,708 and 2,278,561, 1.28 and 1.34 times the
+  no-miss act, below the plan's 2.
+- **R2 held.** At 12 or more, 116,202 and 690,501 acts in all, 3.2 and 19.2 hours, against the limit of a day; at
+  Fredericksburg the cycle reached 12 on the eleventh day, at Boulder on the twenty-third.
+- **R3 held.** The second half's mean depth is 10.875 and 10.806, in [10.5, 11.5); the walk's law would put it at 11.8.
+- **R4 held.** One value in ten, the same series reached 11 at 2,162,022 and 2,160,198, 1.27 times the no-miss act, on 26
+  February, as run 3's adjusted F did (2,162,160 and 2,160,225); its share at 11 or more in the second half is
+  0.010 and 0.012, against 0.866 and 0.754 at ten a second: at one a second the month ends before the writing reaches the
+  field's depth.
+
+**Seen after, not predicted.** Counted in acts, the climb has the same pace at both rates: depth 10 at 1.26 to 1.50 times
+the no-miss act, 11 at 1.27 to 1.34. Reading more often brings the depth sooner in time only because there are more acts
+in the time. The plan's no-miss act for 13 was written 27,198,075; the script gives 27,198,165, and no prediction used
+it.
+
+**What it shows.** The field's own depth, found in run 3 from its daily swing, is where the cycle settles when the
+writing does not bind: at ten a second it reaches 11 in two and a half days and its mean over the second half stays near
+11, at 12 only for hours. Reading more often moves only the writing's limit; a walk read so would have settled 0.83 bits
+deeper. Run 3's "never holding deeper" stands of once a second: at ten a second the cycle reaches 12, the slot of ±19 nT,
+and is pushed back within hours.
+
+**What it is not.** One month, two stations; |B| of the variation vector, not the adjusted F; the walk is the law's, not
+run beside it. That a faster read of a swing finds the same range is close to obvious; what was tested is that the cycle
+does not settle past it.

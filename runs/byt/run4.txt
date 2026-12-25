@@ -1,0 +1,8 @@
+no-miss first act at depth 11, 12, 13: 1699859 6799518 27198165
+BOU: 24192000 values, flagged 0 (longest run 0), median |B| 51216.95 nT, range 69.9 nT
+   10/s: first at 10, 11, 12: 560108, 2171708, 19591777; acts at 12 or more 116202; max 12; end 11; 2nd half mean 10.875, at 11 or more 0.8657
+   1/s : first at 10, 11, 12: 533775, 2162022, -1; acts at 12 or more 0; max 11; end 10; 2nd half mean 10.010, at 11 or more 0.0100
+FRD: 24192000 values, flagged 0 (longest run 0), median |B| 50236.58 nT, range 79.7 nT
+   10/s: first at 10, 11, 12: 636106, 2278561, 8787591; acts at 12 or more 690501; max 12; end 10; 2nd half mean 10.806, at 11 or more 0.7536
+   1/s : first at 10, 11, 12: 555612, 2160198, -1; acts at 12 or more 0; max 11; end 10; 2nd half mean 10.012, at 11 or more 0.0120
+R1 held R2 held R3 held R4 held

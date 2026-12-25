@@ -195,7 +195,11 @@ loses it. Script `byt2.py` (takes the data directory), output `run2.txt`, reprod
 deep the field itself goes; predictions bd79519, amended before the run 1e8881d): February 2025 at Boulder,
 Fredericksburg and Honolulu (ten days), not committed, checked against `obs3.sha256`; Q2, Q3, Q4 held, Q1 killed: the
 field's own depth is set by its daily swing, 11 and 10 bits, and the cycle holds no deeper. Script `byt3.py`, output
-`run3.txt`, reproduced by diff.
+`run3.txt`, reproduced by diff. Run 4 (Tom: "yes", to checking ten-a-second data and planning the read-rate test; predictions
+9be81db): the field's vector at Boulder and Fredericksburg, February 2025, ten values a second, not committed, checked
+against `obs4.sha256`; R1 to R4 held: read ten times as often, the cycle reaches the field's depth ten times sooner, at
+the same pace in acts, and settles near 11, reaching 12 only for hours. Script `byt4.py`, output `run4.txt`, reproduced
+by diff.
 
 *`docs/keep-the-case.md` (24 Dec 2026, Tom: "yes, shorten the keep the case section").* The October text of `CLAUDE.md`'s
 "keep the case" section, moved word for word, with a list of what later rulings changed in it. `CLAUDE.md` keeps the

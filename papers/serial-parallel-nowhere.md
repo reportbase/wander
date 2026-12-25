@@ -13855,6 +13855,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **BYT run 4: does reading more often go deeper** (25 Dec 2026; Tom: "yes", to checking whether ten-a-second data are
+  to be had and planning the read-rate test; predictions 9be81db; `plans/byt-plan.md`): the field at Boulder and
+  Fredericksburg, February 2025, ten values a second; R1 to R4 held. The cycle reached the field's depth, 11, in 2.5 and
+  2.6 days against 25 at one a second, at the same pace in acts (1.27 to 1.34 times the no-miss climb), and settled
+  there: second-half mean 10.88 and 10.81, where a walk would sit at 11.8; it reached 12 for 3.2 and 19.2 hours in all.
+  Run 3's "never holding deeper" stands of once a second only.
 - **R1810 extended: how deep the field itself goes** (25 Dec 2026; Tom, of the sentence offered in the chain's eleventh
   update, "Add and record"): §4 "Whether K is too small is physics' to say" adds that the field's own depth is set by
   its daily swing, 11 and 10 bits, and that the cycle reaches it in about 25 days and holds no deeper; C4.30; recorded
