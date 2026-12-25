@@ -429,3 +429,46 @@ before like the rest. The threshold was chosen after the bad values were seen: i
 departure from its median in either stretch, bad values set aside (596 nT, at Fredericksburg), and below the nearest bad
 value there (1,443 nT). The stretches do not change. The predictions T1 to T4 are unchanged; this run is not blind,
 since run 5's output had been seen.
+
+### Run 5 (25 Dec 2026)
+
+`python3 -I runs/byt/byt5.py <dir> | diff - runs/byt/run5.txt` and `python3 -I runs/byt/byt5b.py <dir> | diff -
+runs/byt/run5b.txt` (about 15 minutes each), both reproduced by diff; the 62 files' sha256 are in
+`runs/byt/obs5.sha256`. `run5.txt` is the run as planned and amended before it; `run5b.txt` is the corrected run, under
+the amendment after the run. **T1 to T4 held in both. Read once a second over half a year and more, the field holds the
+cycle near 10, the cycle's own measure, not at the day's 11: the time that tells where the cycle settles is its own time
+to win back a level.**
+
+The corrected run (`run5b.txt`), from 60 days into each stretch:
+
+| station | stretch | not leaving an 11-slot within a day | within 14.8 days | not leaving a 10-slot within 88.5 h | d_day | d_c | first at 11 | mean | at 11 or more | at 10 | at 9 or less |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Boulder | 1 Jan to 8 Jul | 0.704 | 0.147 | 0.928 | 11 | 10 | 28.5 days | 9.923 | 0.065 | 0.819 | 0.116 |
+| Fredericksburg | 17 Apr to 31 Dec | 0.543 | 0.045 | 0.725 | 11 | 10 | 61.1 days | 9.689 | 0.121 | 0.469 | 0.409 |
+
+- **T1 held.** By the day's measure the field's depth is 11 at both, as in February 2025.
+- **T2 held.** By the cycle's measure it is 10 at both: more than half of starts stay in a 10-slot for 88.5 hours, and
+  0.147 and 0.045 of them in an 11-slot for 14.8 days.
+- **T3 held.** The mean depth is 9.923 and 9.689, in [9.5, 10.5): nearer d_c than d_day. The account gave about 10.2;
+  at Fredericksburg the cycle spent 0.409 of the time at 9 or less, which the account left out.
+- **T4 held.** At 11 or more for 0.065 and 0.121 of the time, below 0.35; the account gave 0.17.
+
+**The run as first made** (`run5.txt`), on the same data with the unflagged bad values taken as the field: T1 to T4
+held as well. At Boulder the bad values cost depth: mean 9.562, at 11 or more 0.047, at 9 or less 0.380; Fredericksburg's
+three seconds changed its numbers in the third decimal (mean 9.687). Boulder's shares of starts were also moved by them
+(at 10, 0.844 not leaving within 88.5 hours against 0.928). Its verdicts are recorded, and the corrected run is the one
+the account below rests on.
+
+**Seen after, not predicted.** Fredericksburg's field in this stretch leaves an 11-slot sooner than in February 2025: a
+median of 28.6 hours against 68.6. The cycle there first reached 11 only after 61 days, 3.1 times its no-miss climb,
+against 1.45 at Boulder and 1.27 in February 2025.
+
+**What it shows.** The day is a choice that gives 11 in both years; where the cycle settles is given by the cycle's own
+time to win back the level below, 88.5 hours at 10 and 14.8 days at 11 at one act a second, against which the field
+holds a 10-slot and not an 11-slot. At one act a second, given time, the cycle does not settle at the day's 11: it is
+at 11 or more for 6 to 12 percent of the time, against 75 to 87 percent at ten a second in February 2025 (run 4).
+
+**What it is not.** The two rates were not run on one span: ten a second was read in February 2025, one a second here
+in 2024, and Fredericksburg's field in this stretch is busier than in February 2025, so how much of the difference is
+the rate and how much the field is not settled by this run. Two stations; each over its longest clean stretch, not the
+whole year; the bad-value threshold chosen after run 5 was seen. The account's 70 hours are February 2025's.

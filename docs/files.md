@@ -214,7 +214,12 @@ field's own depth is set by its daily swing, 11 and 10 bits, and the cycle holds
 9be81db): the field's vector at Boulder and Fredericksburg, February 2025, ten values a second, not committed, checked
 against `obs4.sha256`; R1 to R4 held: read ten times as often, the cycle reaches the field's depth ten times sooner, at
 the same pace in acts, and settles near 11, reaching 12 only for hours. Script `byt4.py`, output `run4.txt`, reproduced
-by diff.
+by diff. Run 5 (Tom: "yes", to testing whether the day is the right time to set the field's depth by;
+predictions 6d3b839, amended before the run d0d3150 for flagged runs over a day, and after it d7a0489 for unflagged bad
+values): 2024 at Boulder (1 January to 8 July) and Fredericksburg (17 April to the year's end), one second, not
+committed, checked against `obs5.sha256`; T1 to T4 held: read once a second for long enough, the cycle settles near 10,
+set by its own time to win back a level, not at the day's 11. Scripts `byt5.py` (as planned, `run5.txt`) and `byt5b.py`
+(corrected, `run5b.txt`), both reproduced by diff.
 
 *`docs/keep-the-case.md` (24 Dec 2026, Tom: "yes, shorten the keep the case section").* The October text of `CLAUDE.md`'s
 "keep the case" section, moved word for word, with a list of what later rulings changed in it. `CLAUDE.md` keeps the
