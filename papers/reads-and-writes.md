@@ -39,19 +39,23 @@ Part I rests on four things put in: two for the read, one for the write and one 
 clauses, and the table under this page drops some of the clauses one at a time. What each is, and where it is argued,
 is in the sections named.
 
-**Put in for the read.** Two things (R1819, R1826 to R1830).
+Two words are used in two senses each. A *read* is a line of places, and it is also the act that lays K slots along
+such a line, from a home. A *place* is one point of the line, and of the K it is also the slot that starts there. What
+is said of weight, of the bit and of the write is said of slots and acts, and the rest of lines and points.
+
+**Put in for the read.** Two things (R1819, R1826 to R1830, R1850).
 
 1. *A third is possible.* There is relation a and relation b, and every way they stand, without a gap, told by one
-   number, b/a (§2, "One number"; R1837). Any two places have one read between them (§2, "One read between any two";
+   number (§2, "One number"; R1837). Any two places have one read between them (§2, "One read between any two";
    R1840), and reads join and cross without a jump: where two cross, any two near them cross near by (R1844). No read
    holds a third; one only has to be possible (§2; R1739, R1742, R1817, R1826).
 2. *K places.* Each read has a finite number K of places of its own, 2 or more, that hold it whole. One move of the
-   whole relation space, which takes reads to reads, takes every place of the read to its next. From any home, K steps
-   come to another place, the one that lies *across*, and K more come home. So right round there are 2K, the K and the
-   one across from each. K counts each such two as one. The steps take what lies across on one read to what lies
-   across on the read it goes to. And places alike weigh alike: a read's places have a weight, and a step takes it
-   along with them (§2, "The K places in place of the clause", "What carrying the places along is for"; §3; R1702,
-   R1826, R1829, R1830, R1850).
+   whole relation space, which takes reads to reads and makes no jump, takes every place of the read to the next one
+   along. From any home, K steps come to another place, the one that lies *across*, and K more come home. So right
+   round there are 2K, the K and the one across from each. K counts each such two as one. The steps take what lies
+   across on one read to what lies across on the read it goes to. And places alike weigh alike: a read's places have a
+   weight, and a step takes it along with them (§2, "The K places in place of the clause", "What carrying the places
+   along is for"; §3; R1702, R1826, R1829, R1830, R1850).
 
 And one naming: a, b and c are three places, each across from the others. Three such always exist, and any three such
 are alike (R1830).
@@ -60,7 +64,10 @@ are alike (R1830).
 With that, the first comes to the same as *mixture*, that a read is every mixture of a and b, since a pair that has
 both leaves room for a third (§2, "Which pairs a third could join").
 
-**What follows for the read.**
+**What follows for the read.** The step from the two things to the ordinary relation space, where any place can be
+carried to any other and the moves are turns, rests on theorems of Salzmann's (1962) and an argument between them that
+no mathematician has read (§2, "The K places in place of the clause", "Crossing names the ratios"). What is said after
+it is exact or classical.
 
 - *A surface.* Two numbers tell the places near any one, so the places of a, b and c are a surface, in one piece and
   with no edge. This comes from one number to a read and from how reads cross, and is not put in (§2, "One number";
@@ -74,14 +81,15 @@ both leaves room for a third (§2, "Which pairs a third could join").
   R1829).
 - *No member is preferred.* The steps carry a, b and c to one another in any order, so any can be home and any of the
   others across. So neither a nor b has a size, and naming a as b changes nothing (§2; R1739, R1761, R1830).
-- *Nearness.* The steps keep how near two places are, though nothing was said of it (§2, "What a move has to keep";
-  R1826).
+- *Nearness.* The steps keep how near two places are, though all that was said is that they make no jump (§2, "What a
+  move has to keep"; R1826).
 - *The sides.* With a third, a place also says which side of home each member stands on. The K places alike give this,
   and it is not put in. The ways a, b and c stand with none negative have no K places alike by themselves. The steps
   carry them onto four triangles like the first, which are together the hemisphere one vantage faces (§2, "Which side
   each stands on"; R1827, R1838).
-- *The ratio.* With no size, all that is left is that one number, how b stands to a, s = b/a. Swapping the names turns
-  s into 1/s and leaves one place where it was, a = b, the **nexus**. One of a counts as one of b (§2).
+- *The ratio.* With no size, all that is left is that one number, and crossing makes it a ratio, how b stands to a, s
+  = b/a (§2, "Crossing names the ratios"; R1829). Swapping the names turns s into 1/s and leaves one place where it
+  was, a = b, the **nexus**. One of a counts as one of b (§2).
 - *Mixture.* Reads crossing name the ratios, which need not be put in (§2, "Crossing names the ratios"; R1829). A read
   is every mixture of its home and what lies across, all a to all b (§2, "One premise in place of two").
 - *The turn.* K steps go from all a to all b and change nothing but the names: (a, b) becomes (−b, a), the sign saying
@@ -93,7 +101,8 @@ both leaves room for a third (§2, "Which pairs a third could join").
 - *The bit.* At K = 2 the one edge is the nexus. One read leaves which of its K places was kept, log₂ K bits, and at K =
   2 that is one bit (§3; R1821). Which of two places, each across from the other, is one bit more. This page
   leaves that bit out of every count, and §5 says "right round" where it is in.
-- *The distortion.* A read of K places misses J of the whole, 0.189 at K = 2 and falling as 1/K² (§4; R1804).
+- *The distortion.* Move the nexus a little, and the whole tells it. A read of K places misses the share J of what the
+  whole tells of that, 0.189 at K = 2 and falling as 1/K² (§3, "What K slots hold of the whole"; §4; R1804).
 - *The rest is paint.* Whatever shows up in the K places says nothing of any line above (§2; R1695, R1705).
 
 **Put in for the write.** One thing, in three clauses, and it stands beside the read and does not follow from it (R1847;
@@ -142,7 +151,7 @@ is worked out, and what is open. The open cells are where to push.
 | **No mixture**, for a pair | Any increasing rule that keeps the exchange, with a density for each, the lemniscate's among them. With three members, the powers s^k alone, one stage under other names. | §2, "What the first premise comes out of"; exact, classical | Things that move by another rule: a swing whose pull is not in proportion does (§2, "Which pairs a third could join"). That is their play and not the read's. What else does is not looked for. |
 | **One name preferred** | A thumb of t: the nexus's edge moves to s = t, and swapping the names no longer keeps the law. The exact points are four, six or two, by t² (R1787). | §2, "Its thumb is 1"; §6a; exact | Nothing by itself: what moves a thumb is amounts, the paint's (§5a). |
 | **K places on some reads between members and not on others**, so that c can stand apart from a and b | How c stands to the other two follows any law at all. With the read about c still having its K places, for every K, the pair a, b keeps its Cauchy, the same at every share of c. With no read having them and only the names alike, the pair keeps its nexus as median and nothing else. | §2, "If some place were preferred"; exact | None seen: no read of the pair could tell that c stands apart. |
-| **K places that do not end at what lies across**, so that a home has more than one place across on a read, or, for a pair alone, a ring closed by more than a renaming | 1/(1 + αs + s²), α above −2. Each has K like places and its median at the nexus. α = 2 is two buckets, flat on the chord; above 2 is a boost. | §2, "One premise in place of two"; §3, "A renaming in place of the peak"; exact | With three members alike, α is their reach ℓ apart: 2 cos ℓ on a stage bent like a ball, 2 on a flat one, 2 cosh ℓ on one bent like a saddle (§2, "One premise in place of two"). α is also twice how far a and b are the same stuff (§3, "What α is"). That K places on every read give the rest for the whole relation space rests on two theorems of Salzmann's and an argument between them that no mathematician has read (§2, "The K places in place of the clause", "Crossing names the ratios"). With K places that hold them on some reads and not on others there is one more kind, a band with a half twist: three members alike are on it for α between −2 and −1, its closed reads keep the Cauchy, and its open ones have no K places that hold them (§2, "The read on the twisted band"). A kept place's own two ends, read as a pair, are such: α is √2 at K = 2 and nears 2 as K grows (§5, "What the next read is"). Open: what else between 0 and 2 would be. Between −2 and 2 it is the positive side of the ratio of two normals of one size and mean 0, correlated by ρ, with α = −2ρ, so a paint can have it (classical: it is ρ + √(1 − ρ²) times the ratio of two independent ones, which is Cauchy). |
+| **K places that do not end at what lies across**, so that a home has more than one place across on a read, or, for a pair alone, a ring closed by more than a renaming | 1/(1 + αs + s²), α above −2. Each has K like places and its median at the nexus. α = 2 is two buckets, flat on the chord; above 2 is a boost. | §2, "One premise in place of two"; §3, "A renaming in place of the peak"; exact | With three members alike, α is their reach ℓ apart: 2 cos ℓ on a stage bent like a ball, 2 on a flat one, 2 cosh ℓ on one bent like a saddle (§2, "One premise in place of two"). α is also twice how far a and b are the same stuff (§3, "What α is"). With K places that hold them on some reads and not on others there is one more kind, a band with a half twist: three members alike are on it for α between −2 and −1, its closed reads keep the Cauchy, and its open ones have no K places that hold them (§2, "The read on the twisted band"). A kept place's own two ends, read as a pair, are such: α is √2 at K = 2 and nears 2 as K grows (§5, "What the next read is"). Open: what else between 0 and 2 would be. Between −2 and 2 it is the positive side of the ratio of two normals of one size and mean 0, correlated by ρ, with α = −2ρ, so a paint can have it (classical: it is ρ + √(1 − ρ²) times the ratio of two independent ones, which is Cauchy). |
 | **What lies across chosen read by read**, and not taken along by the steps | The ordinary relation space still, with crossing naming its ratios, and K places on each read. But the steps of two reads can together stretch a third, which draws its places toward one, and then there is no weight they keep: no density, no median, no J. | §2, "What carrying the places along is for" (R1842, R1850); argued, the stretch exact | None seen. |
 | **Places alike not weighed alike** | The ordinary relation space, its turns, its nexus and its K places, all of which stand without a weight. No density, and nothing to say how much a read misses. | §2, "What carrying the places along is for" (R1850); by definition | What else could give a read a weight. For a pair alone the ways are in §2, "What it rests on". |
 | **Moves that keep the weight alone**, and need not take reads to reads | Each read between members still has its K places, the K steps still change only the names, and the even weight can still be kept everywhere. Nearness goes: near places fly apart. | §2, "What a move has to keep"; computed at K = 2 | Whether steps that do take reads to reads, on the reads between members alone, could do so on some other plane of reads, if nothing were said of what lies across. With it said, or with a step on every read, none can (§2, "Crossing names the ratios", "What carrying the places along is for"). |
@@ -655,12 +664,12 @@ to be said of a third, then what the K places give, then what comes out with it,
 put in.
 
 The places of three members are a surface in one piece with no edge, which comes out ("One number"). A *step* is a
-read's own move, and a *move* is of the whole and takes reads to reads. Where the steps are said to take something
-along, so does any move made of them, and a stretch, which takes reads to reads too, is not one. Some passages ask K
-places of every read, and some only of the reads between a, b and c; each says which. An *argued* result is an
-argument on paper, resting on named theorems, read for a break by a second Claude, any gap found since mended, and by
-no mathematician. An *exact* one is checked in fractions or symbols by the script named. The pieces are classical
-throughout; where no search is spoken of, whether they had been put to this use was not searched for.
+read's own move, and a *move* is of the whole, takes reads to reads and makes no jump. Where the steps are said to
+take something along, so does any move made of them, and a stretch, which takes reads to reads too, is not one. Some
+passages ask K places of every read, and some only of the reads between a, b and c; each says which. An *argued*
+result is an argument on paper, resting on named theorems, read for a break by a second Claude, any gap found since
+mended, and by no mathematician. An *exact* one is checked in fractions or symbols by the script named. The pieces are
+classical throughout; where no search is spoken of, whether they had been put to this use was not searched for.
 
 *One number* (R1837). The first thing put in also says that one number, b/a, tells how a and b stand, with all a and
 all b among its values. So a read is a line of places in one piece. This has to be said. There is another relation
@@ -851,14 +860,14 @@ move (next). K places by the lemniscate's rule on all three reads do not keep ne
 reads to reads (computed, not proved). (Classical: the finite families of turns in space;
 `runs/preferred-place/check.py`.)
 
-*What a move has to keep* (R1826). A move takes reads to reads, and it need not be put in that it keeps nearness.
-Where crossing names the ratios, the steps between members are turns of a and b, of b and c, and of c and a. They
-could still count one of each member as t of the next, but naming a as b, with nothing changed, forces t = 1 (exact);
-with K places on every read that comes out too. So they keep a² + b² + c², and nearness with it. Keeping the weight
-alone is not enough. There are steps, computed at K = 2, that keep the even weight everywhere and give each read
-between members its places, with a, b and c alike, and near places fly apart under them. So "alike in weight" is not
-"alike". This is a swap and not a saving; but reads are the relation space's own, and nearness brings in a distance it
-has not got (`plans/nearness.md`, `runs/nearness/check.py`).
+*What a move has to keep* (R1826). A move takes reads to reads. That it makes no jump is put in, and that it keeps how
+near two places are need not be. Where crossing names the ratios, the steps between members are turns of a and b, of b
+and c, and of c and a. They could still count one of each member as t of the next, but naming a as b, with nothing
+changed, forces t = 1 (exact); with K places on every read that comes out too. So they keep a² + b² + c², and nearness
+with it. Keeping the weight alone is not enough. There are steps, computed at K = 2, that keep the even weight
+everywhere and give each read between members its places, with a, b and c alike, and near places fly apart under them.
+So "alike in weight" is not "alike". This is a swap and not a saving; but reads are the relation space's own, and
+nearness brings in a distance it has not got (`plans/nearness.md`, `runs/nearness/check.py`).
 
 *Which side each stands on.* With a, b and c never negative (§1), two reads need not cross, and the reads have no K
 places alike. On one read a is twice b and c together, and on another b is twice a and c together: no amounts do both,
@@ -1815,8 +1824,12 @@ nothing.)
 
 *With no step chosen.* Put home at the middle of the last kept place, and the step is half a slot. That tells the
 thing to 1/2 + m, within twice the best once m is a sixth of a slot or more. From half a slot on, no rule for homes
-does better than leaving home where it is. So a cycle gains only from what is slow against the slots: without end from
-a thing that holds still, and down to 2m from one that moves.
+narrows the widest the thing can be out, half a slot either way, below what leaving home where it is gives. On the
+mean a cycle still gains there. For a thing that moves up to half a slot either way, evenly, the distance after a read
+is 0.197 of a slot by the whole record and by one step alike, the step as large as the thing's move on the mean, and
+0.289 by reads that stand alone (root mean square, computed, `runs/moving-record/average.py`). So what a cycle gains
+is most from what is slow against the slots: without end from a thing that holds still, and down to 2m, at the widest,
+from one that moves.
 
 *One rule for the step* (R1847). The still thing and the moving one need not be two cases. Before a read all the kept
 places leave the thing within a width W, with home at the middle. The next middle is W/4 away, and W goes to W/2 + 2m.

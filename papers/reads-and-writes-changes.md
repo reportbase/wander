@@ -1260,3 +1260,10 @@ weigh alike, which was used and not listed. Two rows are added to the table, one
 the weight", new; the definition of a move, "The K places in place of the clause", "What carrying the places along is
 for", "What it rests on" and a line of §3 follow. C2.33 added. One small thing more is put in, by name; no new number
 (R1698).*
+
+*25 December 2026: the last seven findings of the first page's cold reading (Tom: "yes, fix all seven findings"). The
+page says the two senses of *read* and *place*; that one number tells how a and b stand, which crossing makes a ratio;
+that a step makes no jump and takes a place to the next one along; what J is a share of; and, at the head of what
+follows for the read, that no mathematician has read the argument it rests on. §5 and C5.35 no longer say that a cycle
+gains nothing from half a slot on: it narrows nothing at the widest, and on the mean still gains, 0.197 of a slot
+against 0.289. No ruling's premise moved, but that a step makes no jump, which was used, is now said (R1698).*

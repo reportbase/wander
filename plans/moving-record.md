@@ -34,7 +34,8 @@ about log₂(1/m) places and a few more: 12 at m = 1/64, 8 to 12 at 1/16, 3 or 4
 needs no step chosen and no record. It tells the thing to within 1/2 + m, against 2m. So it is within twice the best
 once the thing moves a sixth of a slot between reads.
 
-**5. Where a cycle gains nothing.** From half a slot between reads on, no rule for homes does better than leaving home
+**5. Where a cycle gains nothing** (at the widest; on the mean it gains still, 0.197 of a slot against 0.289 for even
+moves up to half a slot, `runs/moving-record/average.py`, found later the same day). From half a slot between reads on, no rule for homes does better than leaving home
 where it is and keeping nothing: a slot, either way. So what a cycle gains, it gains from the thing's being slow against
 the slots. Of a thing that holds still it gains without end, and of a moving one down to 2m and no further.
 
