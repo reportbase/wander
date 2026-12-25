@@ -1485,3 +1485,6 @@ table of other ways a row for it. C5.56 is added. The first page is not changed.
 *25 December 2026: the next read when the thing has gone a place, with K held (Tom, pointing to another session's
 swing for ideas). §5 has a new passage, "When the thing has gone a place". C5.57 and two references are added. The
 first page is not changed.*
+
+*25 December 2026: the first page's table has a row for no beat between reads (Tom: "yes, add the row"), pointing to
+§5, "When the thing has gone a place".*
