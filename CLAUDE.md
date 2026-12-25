@@ -266,7 +266,7 @@ in full. The short lines use the current words; a line kept from before 20 Dec 2
 - Relation a and relation b, never buckets: more of a is less of b, with nothing added. Buckets are containers with sizes of their own that never relate, so never picture relation space as buckets. (R1681)
 - A thing is a write (provisional, R1713); the relation space is what is read. Never put a thing in the read, or say a thing reads or owns the relation space. (R1679)
 - The river and the reservoir picture the effect only: N the flowing water, K the reservoir, the whole river held at every K. Never a volume, never filling over time, never a spillway or a valve. (R1678)
-- The nexus has no unit, needs no B = A, is left unmoved by the exchange and is the K = 2 read's edge. (R1677; its "the corner is the thumb" narrowed by R1822)
+- The nexus has no unit, needs no B = A, is left unmoved by the exchange and is the K = 2 read's edge, which a cycle of halvings from the join meets again and again: say it marks the stage's edge, never the two amounts' balance. (R1677; its "the corner is the thumb" narrowed by R1822)
 - Say throttled, not truncated: K even slots hold the whole at every K. N is never read; it enters only counted or declared. (R1675)
 - Relation space is every way two things stand, given whole. It is not lengths, which are amounts placed on it, nor a volume; what moves between the two is the play's. (R1673)
 - Relation space comes first, logically and not in time; pictures of it (circles, the baker, the beam, the eye) are aids, never the thing. Name Leibniz, Kant and Rovelli as echoes, the assembly ours. (R1672)
