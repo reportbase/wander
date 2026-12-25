@@ -24,6 +24,11 @@ commit a paper or a book scan; give the file to a session instead.
   doi:10.1007/BF01471086 (28 pages, in German, which is no trouble). The theorem R1829
   and R1830 rest on is proved there.
 
+- [ ] **Two papers for the surface** (R1844), if ever wanted; nothing waits on them. Salzmann 1967, "Topological
+  planes", *Advances in Mathematics* 2, 1–60, doi:10.1016/S0001-8708(67)80002-1, is free to read in a browser (the
+  site turns away a script). Löwen 1976, "Vierdimensionale stabile Ebenen", *Geometriae Dedicata* 5, 239–294. *What they
+  settle:* where it is proved that near a place the places are those of two reads side by side.
+
 ## People to ask
 
 - [ ] **Markus Stroppel** (Universität Stuttgart), if Löwen does not answer. He has worked on planes with a pairing

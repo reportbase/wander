@@ -14681,6 +14681,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (`plans/clauses.md` "The surface", C2.32).
 - **R1844 recorded** (25 Dec 2026; Tom: "yes, record the ruling"): the first page's passages on the surface and on
   crossing, its table's row and §2 "One number" carry the tag; C2.32; the state page's first premise; the rules files.
+- **R1844's sources looked up** (25 Dec 2026; Tom: "yes"): it is in print. In a locally compact stable plane the places
+  are locally the square of a line (Löwen 1983, p. 109, read; from his 1976 paper, not opened); the rooms the argument
+  uses are Salzmann's (1969, 1.3); and that the clause on crossing keeps out the lines of space is said by Löwen and
+  Stroppel (2023). R1844's "classical in kind … not looked up" is so put right. Löwen's Theorem 1 (a read takes 1, 2, 4
+  or 8 numbers), cited for R1837 from a survey, was read too. `plans/clauses.md` "The surface".
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
