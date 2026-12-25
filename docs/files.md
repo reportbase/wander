@@ -68,7 +68,12 @@ outputs): a load under a gantry crane, left swinging when the trolley stops (AlS
 CC BY 4.0). A poor clock alone favours a there-and-back, so the middle was put off on purpose. Run 4, the short pendulum, is
 void: a swing keeps 10 crossings and the scoring wanted 11. Run 5, the long one, six reads, 100 swings nobody had opened: the mended
 predictions U1 to U5 all stand. With the middle a fiftieth of the width out a wait timed there and back misses by 2.9 and 4.1 of 512, by one
-crossing 18 and 17; a twentieth out it fails too. `swb.py sim 0` to `sim 3` sizes it on a made pendulum, twenty seconds each at most (`sim.txt` is the four): 3 bits held
+crossing 18 and 17; a twentieth out it fails too.
+The reader's own middle (the same day; Tom: "yes, work it out"; `own_home.py`, `own_home_seen.py`, `own_home_after.py` and their
+outputs): the sum of a long crossing and a short one gives the pace and their difference gives home, with no size and no angle. Either the waits
+go by the long and the short, or home goes to where the thing stands a quarter of the difference after it enters its long side, exact for a
+swing that loses nothing. On swings opened before, the waits put right bring the twentieth out from 6.7 and 7.3 to 1.8 and 3.6 on the crane, and win on
+12 of 12 pendulums; home moved once is killed in part, the middle there wandering by a degree. `swb.py sim 0` to `sim 3` sizes it on a made pendulum, twenty seconds each at most (`sim.txt` is the four): 3 bits held
 past 90 degrees, 4 to 45, 5 to 20, 6 to 8, 7 below, and all 8 at any width where the swing never dies down, so it is the
 drift that costs. `swb.py run X.csv` reads a recording and prints which of the five predictions stand; `extract.py` takes
 the angle out of the `.mat`.

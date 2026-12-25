@@ -107,3 +107,5 @@ camera, home being an app's guess: 5.5 of 512 there and back against 28 by one c
 twentieth of the width. Runs 4 and 5 put it to a load under a crane the same day. Run 4 was void, too few of its swings having room. Run 5, on 100 swings
 nobody had opened and with six reads, stands: timed there and back the kept place holds six bits of six from 8 to 20 degrees and five from 3
 to 8, where waits set beforehand hold four, and it stands a middle a fiftieth of the width out, but not a twentieth.
+Then that limit went too (the same day, on swings already read): the long and the short crossing tell the reader how far off home is, and with its waits put right by them a
+twentieth out costs next to nothing.

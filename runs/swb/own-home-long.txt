@@ -1,0 +1,9 @@
+31.2 cm: 381 s, 9743 readings, widest 6.3, narrowest 3.0 deg, 235 crossings, 134 to begin a byte in; home off by 5.9 hundredths of the width, once put right 2.2
+  kept, last there-and-back      miss 7.5   bits held 3
+  the same, waits put right      miss 5.4   bits held 4
+  kept, five there-and-backs     miss 6.9   bits held 3
+  the same, waits put right      miss 2.8   bits held 5
+  the same, home put right       miss 3.4   bits held 5
+  beforehand, five               miss 6.0   bits held 4
+  beforehand, waits put right    miss 5.2   bits held 4
+  beforehand, home put right     miss 4.6   bits held 4

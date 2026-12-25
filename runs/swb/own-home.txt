@@ -1,0 +1,44 @@
+one move of home, and how far off it still is, in parts of the width to a side:
+  let go from   5 deg: off 0.02, L/S 1.026, then 0.00000  off 0.05, L/S 1.066, then 0.00000  off 0.20, L/S 1.294, then 0.00000  off 0.50, L/S 2.000, then 0.00000
+  let go from  60 deg: off 0.02, L/S 1.025, then 0.00000  off 0.05, L/S 1.064, then 0.00000  off 0.20, L/S 1.286, then 0.00000  off 0.50, L/S 1.970, then 0.00000
+  let go from 150 deg: off 0.02, L/S 1.020, then 0.00000  off 0.05, L/S 1.050, then 0.00000  off 0.20, L/S 1.220, then 0.00000  off 0.50, L/S 1.725, then 0.00000
+a lopsided swing, the pull 1 + x/5 as strong at x, let go from 40 deg; L/S before, and after each move of home: off 0.05: 1.2134 1.0000 1.0000 1.0000  off 0.20: 1.4582 1.0000 1.0000 1.0000
+what being off costs a read of two places, in bits, were the long and short known: 0.05: 0.0007  0.10: 0.0029  0.20: 0.0119  0.50: 0.0817
+6 reads, the miss in places of 512.  Kept: pace alone, the waits put right, home put right; waits set beforehand: the same three
+  steady, the clock exact
+    off by 0.00     1.0   1.0   1.0        5.5   5.5   5.5
+    off by 0.02     2.8   1.0   1.0        5.5   5.4   5.5
+    off by 0.05     6.4   1.0   1.0        6.6   5.6   5.5
+    off by 0.10     9.5   1.0   1.0        8.7   6.1   5.5
+    off by 0.20    18.3   1.0   1.0       12.4   5.9   5.5
+    off by 0.50    29.8   1.0   1.0       22.8   6.4   5.5
+  each crossing told to 3 places
+    off by 0.00     5.0   4.9   5.0        6.6   6.4   6.6
+    off by 0.01     5.1   5.0   5.0        6.6   6.5   6.6
+    off by 0.02     5.1   5.0   5.0        6.8   6.4   6.6
+    off by 0.05     6.7   5.0   5.0        7.5   6.7   6.6
+    off by 0.10     9.5   4.9   5.0        9.3   7.1   6.6
+    off by 0.20    18.5   4.9   5.0       12.3   6.9   6.6
+  each crossing a thousandth shorter than the last
+    off by 0.00     7.3   7.3   7.3        6.5   6.5   6.5
+    off by 0.05     6.1   7.3   7.3        7.3   6.6   6.5
+    off by 0.20    18.7   7.3   7.3       12.6   7.3   6.5
+8 reads, the miss in places of 512.  Kept: pace alone, the waits put right, home put right; waits set beforehand: the same three
+  steady, the clock exact
+    off by 0.00     0.3   0.3   0.3        4.2   4.2   4.2
+    off by 0.02     2.3   0.3   0.3        4.3   4.0   4.2
+    off by 0.05     5.9   0.3   0.3        5.3   4.5   4.2
+    off by 0.10     9.3   0.3   0.3        7.4   5.0   4.2
+    off by 0.20    17.8   0.3   0.3       11.3   4.6   4.2
+    off by 0.50    29.9   0.3   0.3       21.6   4.3   4.2
+  each crossing told to 3 places
+    off by 0.00     6.3   5.9   5.9        5.9   5.9   5.9
+    off by 0.01     6.0   5.9   5.9        6.0   6.1   5.9
+    off by 0.02     5.6   5.9   5.9        6.2   6.2   5.9
+    off by 0.05     6.6   5.9   5.9        7.4   7.1   5.9
+    off by 0.10     9.2   5.9   5.9        9.0   6.7   5.9
+    off by 0.20    17.8   5.9   5.9       11.9   6.2   5.9
+  each crossing a thousandth shorter than the last
+    off by 0.00     8.8   8.8   8.8        7.2   7.2   7.2
+    off by 0.05     6.3   8.8   8.8        8.1   7.7   7.2
+    off by 0.20    18.2   8.8   8.8       12.6   7.8   7.2

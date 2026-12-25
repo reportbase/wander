@@ -592,3 +592,89 @@ whole swing, so this is a floor and no way of reading.
 **In the paper** (25 December 2026; Tom: "yes, add the passage to section 5"): *Reads and Writes* §5 "A swing read so", C5.58 and
 C5.59, from runs 1, 3 and 5. Its crane figures are for the swings that could be read both ways (34 and 44), so the narrower ones miss by 3.7 and 7.4
 and not run 5's 3.4 and 7.3, which are over all 66.
+
+### The reader's own middle (25 December 2026; Tom, asked whether to work out if a reader can put its own middle right from the long and short crossings: "yes, work it out"; written and pushed before any recording was scored this way)
+
+**In short.** *Can it?* Yes, and with no size and no angle. Home off the middle makes the crossings long and short by turns. Their sum gives the
+pace, which is the there-and-back rule. **Their difference gives home.** On a made swing that keeps going, one try puts it right exactly.
+
+**Two ways to use the difference.** L is the long crossing and S the short.
+- *Put the waits right.* Home stays where it is. Take each crossing to last as long as the same one did last time round, long for the long side and
+  short for the short, and aim the wait by that.
+- *Put home right.* A quarter of L − S after the thing goes into its long side, home goes to where the thing stands.
+
+**Why the second is exact.** With nothing lost, a thing falls from its top just as it rose to it. So its stay on the long side is the same either way from
+the top, and the place a quarter of the difference in from one end is passed again a quarter of the difference before the other. Between the two is
+L − (L − S)/2, which is half the round. The two sides then last the same. That asks nothing of how wide it swings, nor that the pull be alike on the two sides.
+On a lopsided swing home comes to where the crossings are even, which is not half way between the tops, and it is the even place the reads want.
+
+**Made swings** (`runs/swb/own_home.py`, `runs/swb/own-home.txt`). Let go from 5, 60 and 150 degrees with home off by up to half the width, home is right to five
+places after one move. The miss, in places of 512, eight reads, with the clock exact:
+
+| Home off by | Kept, pace alone | Kept, waits or home put right | Beforehand, pace alone |
+| --- | --- | --- | --- |
+| 0 | 0.3 | 0.3 | 4.0 |
+| 0.05 | 5.9 | 0.3 | 5.3 |
+| 0.20 | 17.5 | 0.3 | 11.3 |
+
+A home that is off costs the reads almost nothing by itself: 0.003 of a bit a read at a tenth of the width, if the reader knows the long and the short. What it
+costs is in taking the two to be the same.
+
+**What is put in.** The times the thing passes home, as in every run here. A clock. That little is lost in a round. And two or three crossings kept, so
+this is no single read's.
+
+**What it cannot do.** The dying down is another fault and stays. A poor clock blurs the difference as it does the pace, though the difference is used about once
+in a byte and the pace at every wait. If the thing never passes home, there is nothing to go by.
+
+**On measured swings, the predictions.** The camera's thirteen and the crane were opened for runs 3 and 5, and the other session has shown what the thirteen give with home
+exactly even, so this is a check of the working and *no test*. What is had for each byte comes before it: the last five there-and-backs for the waits, the first ten crossings for home, moved once.
+`runs/swb/own_home_seen.py`; sizes from twelve made samples in `runs/swb/own-home-sim.txt`.
+- **W1, the waits.** By five there-and-backs the kept byte misses by 3.4 or less on the thirteen, where it was 4.6. *Made: 2.7 to 3.9.*
+- **W2, home.** Put right once it does as well, 3.4 or less. *Made: 2.8 to 3.9.* And home is then within a fiftieth of the width in at least 10 of the 13.
+- **W3, keeping pays everywhere.** Either way it beats waits set beforehand, put right alike, in at least 11 of the 12 with room. It was 7 of 13.
+- **W4, the crane.** With the line put off by a twentieth and only two crossings to go by, the miss falls to 2.5 or less from 8 to 20 degrees and 4.5 or less from 3 to 8. It
+  was 6.7 and 7.3.
+
+*The one swing not opened* is the archive's 31.2 cm, left out of run 3 since it swings about 6 degrees where nothing was said under 8. Its file is five times as long as the others. Crossings down to 4 degrees are
+taken.
+- **W5.** If home is off by 0.06 of its width or more, the kept byte misses less with the waits put right than by the pace alone, and less with home put right, and with the waits put right it beats
+  waits set beforehand. *Made, 54 such swings: all, all, and 51.* If home is off by less, or fewer than six crossings can be begun in, it is void.
+
+*Each is killed if it is not so.*
+
+**What kind it is (R1864).** An account worked out, with a check. It is a clockmaker's: a clock whose beat is uneven is put in beat by making tick and tock the same, by ear.
+Nothing here is claimed as new.
+
+**On measured swings (the same day; `runs/swb/own-home-seen.txt`, `runs/swb/own-home-long.txt`). Putting the waits right stands everywhere. Putting home right once is
+killed in part. The unopened swing is void by a hair.** The miss, in places of 512, and the bits held:
+
+| The thirteen, by five there-and-backs | Kept | Beforehand | Keeping wins on |
+| --- | --- | --- | --- |
+| Pace alone | 4.6 (4) | 5.6 (4) | 7 of 12 |
+| The waits put right | **2.1 (5)** | 4.6 (4) | **12 of 12** |
+| Home put right once | 3.1 (5) | 4.9 (4) | 8 of 12 |
+
+- **W1 stands:** 2.1, where 3.4 was the most.
+- **W2 is killed.** The miss is 3.1, within what was said, but home came within a fiftieth of the width on 4 of the 13, and 10 were wanted.
+- **W3 stands for the waits, 12 of 12, and is killed for home, 8.** It was said of either way, so as said it is killed.
+- **W4 stands.** With the crane's line put off by a twentieth and two crossings to go by, 1.8 and 3.6, where they had been 6.7 and 7.3. That is all but what the tops' line gives, 1.5 and 3.2.
+- **W5 is void.** On the 31.2 cm swing home was off by 0.059 of the width, and 0.06 was wanted. What it gave: by the pace alone 6.9, with the waits put right 2.8, with
+  home put right 3.4, and waits set beforehand, put right, 5.2. All three would have stood. By the rule it counts for nothing.
+
+*One mend at the run:* the crane part stopped on a name not set for a swing too short to read. No scoring changed. The run above over the thirteen counts keeping's wins on the twelve with room, where run 3's
+account counts all thirteen.
+
+**Why home put right once does worse than was said** (`runs/swb/own_home_after.py`, `runs/swb/own-home-after.txt`; after the fact, no verdict changes by it). *The middle does not hold still.* Told
+ten crossings at a time, it goes from 1.4 degrees to 0.3 along one swing, and from −1.0 to +0.4 along another, most of it in the first forty crossings. Whether the thing or the camera's reckoning of it moves is not known. The made
+swings had a middle that stayed. So a home put right at the start is soon out of date, and the last few crossings are not. Put right afresh before every byte, from the ten crossings before it, home does as
+well as the waits: 2.4 against 4.4, and keeping wins on 12 of 12.
+
+**What it says.** The limit runs 3 and 5 found, home within a twentieth of the width, is not the reads'. It is the limit of a reader that takes both sides of home to last
+alike. One that knows how long each lasts may stand anywhere the thing passes. It has to keep looking, though, since what was even a minute ago may not be now.
+
+**What it does not say.** Nothing here was a swing unseen and counted. The thirteen and the crane had been read before, and the one new swing is void. The rule is an old one of clocks, and there is no number of the series' own.
+
+**What is left.** The waits put right, said beforehand, on swings nobody has opened.
+
+*The paper.* §5 "A swing read so" and C5.59 were merged while this was worked out. They end on "The pace asks for no middle, and the reads do", which is so only of a reader that takes both sides of home to last
+alike. A correction is Tom's to approve and has not been made.
