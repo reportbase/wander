@@ -84,4 +84,6 @@ Each is cited and checked only through later papers, or by title and pages; no c
 
 ## Done
 
-Nothing yet.
+- [x] **Two control papers on coarse readings** (Liberzon and Nešić 2007; Sharon and Liberzon 2012), 25 December 2026:
+  found open on Liberzon's own page, so nothing to get. Neither states the first page's rule
+  (`plans/known-bounds.md`).

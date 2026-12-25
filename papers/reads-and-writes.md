@@ -2200,6 +2200,16 @@ for the loss, which hangs on how narrow the places are. The forty-fifth is by th
 within the step is still put in, and nothing was found in the world that does it (R1855, R1862;
 `runs/any-part/check.py`; `plans/any-part.md`).
 
+*K must be free to grow without end.* That home stays within a fixed number of times the moves, for moves of any size,
+cannot be had with K held under some most. It is known in control, where a fixed most of bits a reading rules out such
+a bound (Martins 2006, as the two papers cited next give it). In the words here it is short (argued). Say home is
+never farther off than C times the largest move, once its start has died away. Let the thing rest a long while and
+then go on evenly for n reads, n well over C. Home's place then tells the size of the move to within a fixed factor.
+The longer the rest, the more sizes there are to tell apart, without end, while n reads of at most K places can leave
+only so many answers. So the six and the two are had only because the places narrow with the step and all of them are
+there: a long rest makes K large, and the first read after it is the one that needs them. With K held under a most,
+how far off home is can still be kept within bounds set by the moves, but by no fixed number of times them.
+
 *What is known beforehand.* That a width set by the last value given does not run away is proved in signal coding: on
 the mean, for values not told by the ones before (Goodman and Gersho 1974; Mitra 1974 for four levels), and for values
 that hang on each other, some kinds of it (Kieffer 1982). For a reading of one side only, with a step that grows or
@@ -2208,8 +2218,9 @@ in for the working (Aldajani and Sayed 2001); that 2 is of the step's growth and
 is control by coarse readings. There how far off a thing is stays within bounds set by its knocks alone, whatever they
 are and with none of them known, by finitely many places whose width, or width and middle, are set again as it goes
 (Liberzon and Nešić 2007; Sharon and Liberzon 2012). So a bound of this kind is not ours. There the widths go back and
-forth between widening and narrowing. The rule by the last step alone, the line at 2, and the six and the two were not
-found stated, on eight searches, the abstracts and one paper read, which is thin (R1806).
+forth between widening and narrowing. Neither paper has the rule by the last step alone. It, the line at 2, and the
+six and the two were not found stated, on eight searches, with one paper read and those two in part, which is thin
+(R1806).
 
 **A turn gone through again** (R1832). No move stretches a place, but a turn can be gone through more than once. Say
 something turns by t at each go, alike every time, and begins at a known home. After K goes it stands at t ⊕ t ⊕ … ⊕
@@ -5995,6 +6006,9 @@ order, the map from the records and the checklist of what must survive are in `p
 - Lindstrom, P. (2019). Universal coding of the reals using bisection. *CoNGA '19*, ACM. (§3 read.)
 - Martens, E. A., Watanabe, S. and Bohr, T. (2012). Model for polygonal hydraulic jumps. *Physical Review E* 85,
   036316. (Opened as arXiv 1111.4599.)
+- Martins, N. C. (2006). Finite gain l_p stabilization is impossible by bit-rate constrained feedback. *Hybrid
+  Systems: Computation and Control*, Lecture Notes in Computer Science 3927, 451–459. (Not opened; its result as
+  Liberzon and Nešić 2007 and Sharon and Liberzon 2012 give it.)
 - McCullagh, P. (1996). Möbius transformation and Cauchy parameter estimation. *Annals of Statistics* 24(2), 787–808.
 - Mitra, D. (1974). Mathematical analysis of an adaptive quantizer. *Bell System Technical Journal* 53(5), 867–898.
   (The abstract read.)
@@ -6240,7 +6254,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Levitt, H. (1971). Transformed up-down methods in psychoacoustics. *Journal of the Acoustical Society of America*
   49(2B), 467–477.
 - Liberzon, D. and Nešić, D. (2007). Input-to-state stabilization of linear systems with quantized state measurements.
-  *IEEE Transactions on Automatic Control* 52(5), 767–781. (The abstract read.)
+  *IEEE Transactions on Automatic Control* 52(5), 767–781. (Read in part, on the first author's page: the rules and
+  the results, not the proofs.)
 - Lie, S. (1880). Theorie der Transformationsgruppen I. *Mathematische Annalen* 16, 441–528.
 - Lindemann, F. (1882). Ueber die Zahl π. *Mathematische Annalen* 20, 213–225.
 - Liouville, J. (1850). Extension au cas des trois dimensions de la question du tracé géographique. Note VI in
@@ -6311,7 +6326,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Serret, J.-A. (1848). Sur un théorème relatif aux nombres entiers. *Journal de Mathématiques Pures et Appliquées* 13,
   12–14.
 - Sharon, Y. and Liberzon, D. (2012). Input to state stabilizing controller for systems with coarse quantization.
-  *IEEE Transactions on Automatic Control* 57(4), 830–844. (The abstract read.)
+  *IEEE Transactions on Automatic Control* 57(4), 830–844. (Read in part, on the second author's page: the rules and
+  the results, not the proofs.)
 - Shepard, R. N. (1964). Circularity in judgments of relative pitch. *Journal of the Acoustical Society of America*
   36(12), 2346–2353.
 - Sinai, Ya. G. (1970). Dynamical systems with elastic reflections. *Russian Mathematical Surveys* 25(2), 137–189.
