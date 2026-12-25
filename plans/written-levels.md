@@ -652,6 +652,9 @@ a tenth of the rate, so a depth read at a rate carries the storms in it; outside
 one rate to the other (`runs/byt/byt7.py`)." It would be recorded under R1810. That is Tom's to rule; until then the
 paper stands as ruled.
 
+**Folded in** (25 Dec 2026, Tom: "Rule and record"): not added as offered; the storm is a clause of §4's field passage,
+rewritten as one account under R1810, with C4.34.
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous

@@ -1381,3 +1381,13 @@ premise moved; no new number (R1698).*
 *25 December 2026: the bound on the first page (Tom: "Add the bound"; R1857). A paragraph, "Nor can it run away",
 after the loss of a thing that moves; the clause on what is put in says that a ratio under 1 is enough for that and
 nothing picks the half; one table row. The proof was in §5 already, C5.46. No premise moved; no new number (R1698).*
+
+*25 December 2026: R1810, §4's field passage rewritten (Tom: "Rule and record"). In "Whether K is too small is physics'
+to say" the four sentences after the byte, on how deep the field goes, how it goes read ten times as often, the cycle's
+own time and the read rate on one span (C4.30 to C4.33, added that day), are replaced by one passage: the depth the
+cycle settles at is set by the field's time in a slot against the cycle's own time to win back a level, so it is the
+field's and the rate's together, about 11, 10 and 9 bits at ten a second, once a second and once in ten seconds; a storm
+takes it down several levels at once and it climbs back at its own pace (BYT run 7); whether it steps with the rate as a
+walk's would is not settled. Withdrawn: the field's own depth, "the cycle settles there", and the comparison with a walk
+that put the cycle short of it. C4.30 to C4.33 reworded, C4.34 added. The state page is unchanged: no premise, limit or
+item for Tom moved. No new number (R1698).*
