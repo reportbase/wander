@@ -95,15 +95,22 @@ both leaves room for a third (§2, "Which pairs a third could join").
 **Put in for the write.** One thing, in three clauses, and it stands beside the read and does not follow from it (R1847;
 §4, §5, "One rule for the step"; R1746, R1831, R1836, R1845).
 
-1. *A thing.* Something in the world stands at a place on the read, and at each read the place of the K it is in is kept.
-2. *A next read.* Home goes a step toward that place for the next read. So there is a cycle. The step is home's, and not
-   one of the K.
+1. *A thing.* Something in the world stands at a place on the read, and at each read one place of the K is kept, the
+   one it is in, for certain or only more often than another.
+2. *A next read.* Home goes a step toward that place for the next read. So there is a cycle. The step is home's, and
+   not one of the K.
 3. *The step.* Each step is half way between the last step and the most the thing can move between reads. That most is
    the thing's, and is put in with it.
 
-For a thing that holds still, then, the steps halve, and each further read of a pair leaves one bit, whatever K is. For
-one that moves they settle at its own move. Home and its last step tell the thing as closely as the whole record would,
-and nothing else need be kept. That is worked out for a thing that moves at most half a slot between reads (§5).
+Say first that the place it is in is kept for certain. For a thing that holds still, then, the steps halve, and each
+further read of a pair leaves one bit, whatever K is. For one that moves they settle at its own move. Home and its
+last step tell the thing as closely as the whole record would, and nothing else need be kept. That is worked out for a
+thing that moves at most half a slot between reads (§5).
+
+*An answer may lean* (§5, "An answer that leans"; R1848). Nothing said of the read asks how sharply a place is kept,
+so long as the lean is alike at every place. For a thing that moves, the step as large as its own move is still the
+best, and home only stands farther off. A sharp answer is a limit. It is wanted of a thing that holds still and is to
+be told without end, and by the stretch.
 
 *The stretch in place of the step.* The last kept place can be laid over the whole again, the *handover*, and each
 read then leaves log₂ K bits. The places before it can be dropped. This needs a stretch, which no move is, and of a
@@ -143,6 +150,7 @@ is worked out, and what is open. The open cells are where to push.
 | **Nothing keeps a place** | Reads, with no record, no order and no cycle. | §4, §5; by definition | What does the keeping in general (R1713). |
 | **A place kept, and the next read not taken from it** | A row of reads that stand alone. With their homes set beforehand, n of them tell a thing that holds still on a pair's ring to log₂ 2nK bits at most, where what is kept, setting each next read, gives a bit a read or more, without end. | §5, "What the next read is" (R1831); exact | What in the world makes a next read start from what was kept. |
 | **The last place alone kept, and nothing stretched** | Homes that go half a slot to and fro, 4K places at most right round. A thing that holds still on a pair's ring is told to log₂ 4K bits by the second read and no better after. One that moves a sixth of a slot or more a read is told to a width at most twice what the whole record gives. | §5, "What the next read is", "How much of the record is enough" (R1836, R1845); exact | With home's last step kept too, one rule tells either kind as the whole record does (§5, "One rule for the step"; R1847). What in the world takes each step half way to the thing's own move, or stretches a place. A grain of dust makes a step that is always the same (§5, "A grain of dust"; R1846). |
+| **No sharp answer**, the place a thing is in kept only more often than another | All that is said of the read. For a thing that moves, the same best step, its own move. Of a thing that holds still, no bit at every read: what is left falls as the root of the number of reads, by steps that shrink as one over the act. The stretch soon runs out. J is the least a read misses, and no longer what it misses. | §5, "An answer that leans" (R1848); the best step exact, the rest computed or classical | How one answer comes to be left when it leans (§15). |
 | **A place kept in part** | A share of a write, held between the two that met. | §4 (R1750); quantum mechanics put in | How one answer comes to be left. |
 | **The 1 not a length** | How a and b stand, and no amount, total, circle or π. | §6 (R1766); by definition | None seen. |
 | **The 1 a wrong length** | Every amount off by the one factor B*/A. | §6, §9 (R1613); exact | None seen. |
@@ -1517,19 +1525,21 @@ has one, is an amount physics inserts, as the parts that set K are (above, R1801
 names no K and no smallest size: what it says, it says at every K and every scale, and where it has content of its own
 it is there.
 
-**J, the read's distortion** (R1804). What a read of K even slots misses of the whole is J = 1 − sinc²(π/2K) (§3, "What
-K slots hold of the whole"): greatest at K = 2, 1 − 8/π² = 0.189, falling as π²/(12K²), each bit taking three quarters
-of what is left, and 0 only in the limit. Its leading term is the variance of a relation lumped into its slot: on the
-stage the turn is even, so the lumping is an error even over one slot of the turn, and its variance is (π/K)²/12
-(Bennett 1948; Widrow 1956; that the loss falls exponentially in bits, Farias and Brossier 2013). Before the limit the
-discrete and the continuous are nonetheless exactly the same, at the slot edges: each edge is exactly the quantile j/K
-of the map at every K, the nexus first, at K = 2, and only between the edges does J lie. And no read notices its own J:
-it stays below one of the read's slots at every K, 38% of a slot at K = 2 and 4% at K = 21, falling as 0.82/K (a share
-of information set against a share of weight, so a reading). J is noticed only against a finer read, one whose slots
-fall inside the coarser read's; how much finer counts as noticing is a criterion, the comparer's, never the read's or
-the relation space's. J is the same for every assembly of facings, each being one relation to a read (§2, "One
-relation"; R1807), and what an assembly costs is paid in kept reads, which tell the count of facings only as finely as J
-allows. From here to the end of the section there is no new number (R1698).
+**J, the read's distortion** (R1804). What a read of K even slots misses of the whole is J = 1 − sinc²(π/2K) (§3,
+"What K slots hold of the whole"): greatest at K = 2, 1 − 8/π² = 0.189, falling as π²/(12K²), each bit taking three
+quarters of what is left, and 0 only in the limit. That is a sharp read's. No read of the same K places, all leaning
+alike, misses less, and one that leans misses more: a half by one photon's law at K = 2 (R1848). Its leading term is
+the variance of a relation lumped into its slot: on the stage the turn is even, so the lumping is an error even over
+one slot of the turn, and its variance is (π/K)²/12 (Bennett 1948; Widrow 1956; that the loss falls exponentially in
+bits, Farias and Brossier 2013). Before the limit the discrete and the continuous are nonetheless exactly the same, at
+the slot edges: each edge is exactly the quantile j/K of the map at every K, the nexus first, at K = 2, and only
+between the edges does J lie. And no read notices its own J: it stays below one of the read's slots at every K, 38% of
+a slot at K = 2 and 4% at K = 21, falling as 0.82/K (a share of information set against a share of weight, so a
+reading). J is noticed only against a finer read, one whose slots fall inside the coarser read's; how much finer
+counts as noticing is a criterion, the comparer's, never the read's or the relation space's. J is the same for every
+assembly of facings, each being one relation to a read (§2, "One relation"; R1807), and what an assembly costs is paid
+in kept reads, which tell the count of facings only as finely as J allows. From here to the end of the section there
+is no new number (R1698).
 
 *Two distortions.* A toolbar over an array of N does what the read does, very differently (`two-toolbars.html`). There K
 is the bar's width over a button's, each item stands at its own turn, exact, and what lies past the bar's ends is not
@@ -1909,12 +1919,36 @@ world is made of cycles (R1745). The grain is textbook: Cui and Goree 1994 worke
 arrivals (the abstract read), and Shotorban 2014 writes it as a law of single steps (read in part). Single steps
 watched on a grain in space were not found reported (`runs/world-step/check.py`; `plans/world-step.md`).
 
-What keeps one place of the K sharply, act after act, stays open (R1713, R1846). The passages before the grain were
-checked in fractions, in symbols and by simulation (`runs/next-read/check.py`, `runs/stretch/check.py`,
-`runs/next-home/check.py`, `runs/ridge/check.py`, `runs/clauses/check.py`), and the rest is in the notes
-(`plans/next-read.md`, `plans/stretch.md`, `plans/next-home.md`, `plans/ridge.md`, `plans/clauses.md`). The pieces are
-classical: searching by halves, finding a period by waiting longer, the mechanics. The readings were not searched for,
-but for the stream, which was not found in one search.
+**An answer that leans** (R1848). The grain and the photon (§15) both only lean to an answer. So what in this paper
+needs a *sharp* one, the place the thing is in kept for certain? Not the read. A third possible and K places alike
+speak of places and moves, and not of what is kept. So the density, the nexus and the rest stand, so long as the lean
+is alike at every place. A read still leaves which of its K places was kept, log₂ K bits. Less of that is news of the
+thing: by one photon's law, a² against b², 0.44 of a bit in place of one.
+
+*Nor a cycle on a thing that moves.* At K = 2, let g(d) be how much more often the answer is toward the thing than
+away from it, d being how far off it is: 1 if sharp, less if it leans. The thing wanders by m between reads, no way
+preferred, and home goes a step s. Once settled, the mean of d · g(d) is (s + m²/s)/2, whatever the lean, since the
+square of d changes by −2s · d · g(d) + s² + m² on the mean, and in the long run by nothing. That is least at s = m.
+So the sharp read's step and the grain's are one rule. And one step of m does as well as the whole record at each of
+six leans, from sharp to one thirty times m wide (computed). What a wide lean costs is that home stands farther off,
+and that it takes longer to come there.
+
+*What does need it.* A bit at every read of a thing that holds still. There the steps of "One rule for the step" halve
+faster than answers that lean can put home right, and it stops short, 0.04 of a slot off with an edge blurred over a
+tenth (computed). The step has to shrink as one over the act instead, and what is left falls as the root of the number
+of reads (Robbins and Monro 1951). The handover needs it too, since a wrong digit, once stretched, is never put right:
+with one in a hundred wrong, the first comes after 99 right ones on the mean. So sharpness is a limit, as a point is,
+and what would give it need not be known for the rest to stand. Three members' reads were not worked, the streams were
+made for it and are no evidence about the world, and the rule for d · g(d) was not searched for
+(`runs/sharp-reads/check.py`; `plans/sharp-reads.md`).
+
+What keeps one place of the K sharply, act after act, stays open (R1713, R1846), and so does the plainer question,
+what keeps a place at all. The passages before the grain were checked in fractions, in symbols and by simulation
+(`runs/next-read/check.py`, `runs/stretch/check.py`, `runs/next-home/check.py`, `runs/ridge/check.py`,
+`runs/clauses/check.py`), and the rest is in the notes (`plans/next-read.md`, `plans/stretch.md`,
+`plans/next-home.md`, `plans/ridge.md`, `plans/clauses.md`). The pieces are classical: searching by halves, finding a
+period by waiting longer, the mechanics. The readings were not searched for, but for the stream, which was not found
+in one search.
 
 **What no range costs.** A read is never given how far off a thing may be (R1730). That has a price, and the price is in
 the density. Say b is told against a, s = b/a. Per ln s the density is ab, where a² + b² = 1 (§2 "Charts"): it is
@@ -5192,12 +5226,14 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
   open (R1664, R1706), and so is how one answer comes to be left when a record is read (§15); what rests on it is
   provisional (R1713).
 - *What makes the next read start from what is kept* (§5; R1831, R1836, R1845), by a step of home's, each half way
-  between the last and the most the thing can move (R1847), or by the handover, which is a stretch. A thing that gains and loses in equal parts makes a step that is always the same, as a grain of dust in
-  space does, by an answer that comes by shares (R1846). What would do it sharply, one of K kept, is not known, nor
-  what would take each step half way to the thing's own move, as something that settles by a like share at each act
-  would. A cycle needs it as much as the keeping. One thing can do both, a
-  home that is drawn to the thing (§5; R1833), but only as deep as one read, and with no place of the K kept at each
-  act. Something falling from a ridge keeps one of the K, but once, and it has to be set there finely (§5; R1835).
+  between the last and the most the thing can move (R1847), or by the handover, which is a stretch. A thing that gains
+  and loses in equal parts makes a step that is always the same, as a grain of dust in space does, by an answer that
+  comes by shares (R1846). What would do it sharply, one of K kept, is not known, though only a thing that holds
+  still, and the handover, ask for it (R1848), nor what would take each step half way to the thing's own move, as
+  something that settles by a like share at each act would. A cycle needs it as much as the keeping. One thing can do
+  both, a home that is drawn to the thing (§5; R1833), but only as deep as one read, and with no place of the K kept
+  at each act. Something falling from a ridge keeps one of the K, but once, and it has to be set there finely (§5;
+  R1835).
 - *What sets K for a thing* (R1659), *and what would set a tick* (§15; R1698). Until one of them is named, by routes
   physics does not already tie for K (R1802, R1805), the cycle predicts nothing of its own. The second is two questions
   (§11; R1788). What makes acts even is a part that comes back, or many meetings counted, and nothing in a cycle; what

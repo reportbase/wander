@@ -511,6 +511,8 @@ middle-latitude stations and 10 at a low-latitude one; the cycle, writing once a
 days and is pushed back from it within hours, never holding deeper (`runs/byt/byt3.py`)." It would be recorded under
 R1810. That is Tom's to rule; until then the paper stands as ruled.
 
+**Added** (25 Dec 2026, Tom: "Add and record"): the sentence is in §4, recorded under R1810, with C4.30.
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous

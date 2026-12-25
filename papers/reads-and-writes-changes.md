@@ -1231,6 +1231,12 @@ toward the place kept, and each step is half way between the last and the most t
 beside the read. §5 "One rule for the step", new; "What each needs", the table's row on the last place alone and the
 open question follow. C5.38 added. What was put in unsaid is now said; no new number (R1698).*
 
+*25 December 2026: R1848 (Tom: "yes", to recording it and putting it on the first page). The first page's write says
+that the place kept may be the thing's for certain or only more often than another, with a paragraph, "An answer may
+lean", and a row in the table. §5 "An answer that leans", new, after the grain of dust: what needs a sharp read and
+what does not. §4 says that J is a sharp read's, and the least. C5.39 added. What is put in for the write asks a
+little less than before; no new number (R1698).*
+
 *25 December 2026: R1810 extended (Tom, of the sentence offered in the chain's eleventh update, "Add and record"). §4
 "Whether K is too small is physics' to say" adds, after the byte, that how deep the Earth's field itself goes is set by
 its daily swing, 11 bits at two middle-latitude stations and 10 at a low-latitude one, and that the cycle reaches that
