@@ -13759,6 +13759,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **NTS run 6, the drift test: D1, D2, D4 held, D3 killed** (25 Dec 2026; Tom: "yes", to the drift test;
+  `plans/nts-plan.md`, `runs/nts/nts6.py`, `run6.txt`; predictions committed first, eb0cb36): the humidity's steps run
+  one way (lag-1 correlation +0.471, D1); rebuilt with their signs drawn afresh the excess over the law goes and the
+  depth sits on the law (D2, D4); but rebuilt from shuffled day blocks it goes too (D3 killed), so it is not in the
+  order within a day; every surrogate also loses the humidity's bound (0.08 to 0.5 of the stage, resting at saturation),
+  which may carry it; held, not ruled.
 - **NTS run 5, the humidity's spells: H2, H3, H4 held, H1 killed** (25 Dec 2026; Tom: "yes", to testing why the measured
   humidity sits below its law; `plans/nts-plan.md`, `runs/nts/nts5.py`, `run5.txt`; predictions committed first,
   0a29696): MBM run 3's law written over spells, carried to the humidity, the spells classed by how far the temperature

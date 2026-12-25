@@ -108,7 +108,11 @@ depth does not. Script `nts4.py`, output `run4.txt`, reproduced by diff. Run 5 (
 humidity sits below its law; predictions 0a29696): MBM run 3's law written over spells, the humidity's spells classed by
 thirds of how far the temperature moves across the hour, and the humidity's steps shuffled; H2, H3, H4 held, H1 killed:
 the shortfall is in the order of the steps, gone when shuffled, but the temperature's spells carry little of it. Script
-`nts5.py` (takes the zip), output `run5.txt`, reproduced by diff.
+`nts5.py` (takes the zip), output `run5.txt`, reproduced by diff. Run 6 (Tom: "yes", to the drift test; predictions
+eb0cb36): the humidity rebuilt from its own steps with signs drawn afresh, in shuffled day blocks and in shuffled hour
+blocks; D1, D2, D4 held, D3 killed: the steps run one way, but the excess over the law goes under every surrogate, day
+blocks included, so it is not in the order within a day; every surrogate also loses the humidity's bound. Script
+`nts6.py` (takes the zip), output `run6.txt`, reproduced by diff.
 
 *`docs/keep-the-case.md` (24 Dec 2026, Tom: "yes, shorten the keep the case section").* The October text of `CLAUDE.md`'s
 "keep the case" section, moved word for word, with a list of what later rulings changed in it. `CLAUDE.md` keeps the

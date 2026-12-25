@@ -413,3 +413,30 @@ not the signs'; D3, the memory that carries it is longer than a day; D4, the dep
 signs lose their memory. The 0.1 in D4 is the shuffled stream's own spread about its law in run 5 (+0.007 to +0.041),
 rounded up. Script `runs/nts/nts6.py`, output `run6.txt`; the same zip.
 
+
+### Run 6 (25 Dec 2026)
+
+`python3 -I runs/nts/nts6.py <zip> | diff - runs/nts/run6.txt` (5 min), reproduced by diff. **D1, D2 and D4 held; D3
+killed.** The excess goes with day blocks as with every other surrogate, so what carries it is longer than a day or is
+something every surrogate breaks.
+
+- **D1 held.** The recorded steps' correlation is +0.471 at one lag, then +0.208, +0.170, +0.163, +0.155, +0.145; summed
+  over the hour, +1.313. The humidity's steps run one way.
+- **D2 held.** Signs drawn afresh, sizes kept in order: the miss rate over the law's is 1.11, 1.05, 1.03, 1.01, inside
+  [0.8, 1.6].
+- **D3 killed.** Day blocks shuffled: 0.98, 0.99, 0.91, 0.97, not above 1.6. Hour blocks: 0.91 to 0.95. Memory within a
+  day, kept, does not keep the excess.
+- **D4 held.** Signs drawn afresh: the depth lies −0.052 to +0.027 from its law in every draw and cadence, +0.012 on
+  average at 80 minutes, against −0.287 recorded.
+
+**What the kill says.** D2 held, but D3's kill takes away what D2 seemed to show. Every surrogate, signs drawn or blocks
+shuffled, rebuilds the humidity by adding steps freely round the ring, and all of them lose the excess. What they all
+lose, besides any order, is the bound: the recorded humidity stays between 0.08 and 0.5 of the stage, and rests at the
+nexus at saturation (run 2: 0.44% of rows), while each surrogate wanders over the whole ring. So the excess is in
+something longer than a day or in that bound, and not shown to be in the signs' memory. A reading, not tested: the law's
+mean time to leave a slot, over all starts, is long where the stream is held, still against saturation or turned back at
+its bounds, and those starts set the law deeper than the cycle, which misses where the stream moves.
+
+**What it is not.** One stream; three kinds of surrogate, all unbounded; the order of the steps within a day kept and
+found not to matter, the rest not separated.
+
