@@ -4,7 +4,7 @@
 first page of *Reads and Writes* puts in four things, some said in several clauses. This takes them apart, asks of
 each what fails without it, and says which can go. An argument on paper with a short check, `runs/clauses/check.py`. A
 second Claude, briefed to break the first draft, found it wrong in two places and loose in several; "Put right", at
-the end. Not ruled, and the paper is unchanged. Nothing here is evidence about the world.
+the end. Its point 3 is ruled (R1836); the rest is not. Nothing here is evidence about the world.
 
 ## In short
 
@@ -15,7 +15,7 @@ what follows; it follows (R1827). And that a place is kept is inside "the next r
 said, or got from K being 2 or more (below).
 
 3. **One is said wrongly.** By a move, the next read cannot be taken from the last kept place alone. It takes what
-*all* the kept places leave together. As worded, the first page, §5 and R1831 give a cycle that stops telling anything
+*all* the kept places leave together. As they were worded, the first page, §5 and R1831 gave a cycle that stopped telling anything
 new after its second read.
 
 4. The others each have a case that breaks without them, or an open question. How many there are depends on how the
@@ -48,7 +48,7 @@ Beside these there is a naming, a, b and c each across from the others, which ha
 
 ## The write
 
-The first page says: "The next home stands at the kept place's middle, and the stage is as it was. For a pair, each
+The first page said: "The next home stands at the kept place's middle, and the stage is as it was. For a pair, each
 further read then leaves one bit". Take that at its word, with a read's kept place one of its K. The places are all
 one step wide, at every read. So home goes half a step on, and at the next act half a step on again or back. Only 4K
 homes are ever reached, right round: 8 at K = 2. The second read tells one bit more than the first, and no later read
@@ -115,9 +115,14 @@ did not do; that leads to "The write" above. It said that having no gap is what 
 of whole-number equations refute. It said everything on the first page holds at K = 1, where the side of home does
 not. It counted the claims, fourteen and then twelve, having left out three. All its corrections are in.
 
-## Offered, not ruled
+## Ruled, 24 December 2026 (R1836)
+
+Tom, of the wording offered: "yes".
 
 > By a move, the next read is taken from what all the kept places leave together, its home at the middle of that, and
 > it leaves one bit. From the last kept place alone it would go no deeper than its second read. By the handover the
 > last place is enough, but it is stretched. So the move needs the record kept, and the handover needs the stretch:
 > one or the other is put in.
+
+It corrects R1831. The first page and §5 are changed to match. The rest of this note, the two claims that can come off
+and the one that is used and not said, is not ruled.

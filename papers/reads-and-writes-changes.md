@@ -1076,3 +1076,9 @@ something set just on a ridge and pushed toward the thing keeps one place of the
 act would take; an ideal forking stream as a picture of the cycle, on another law. What keeps one of K, act after act,
 stays open. A line in the Closing's open questions, C5.29 and C5.30. The first page is unchanged. No new number
 (R1698).*
+
+*24 December 2026: R1836, a correction of R1831 (Tom, of the wording offered: "yes"). By a move the next home stands
+at the middle of what all the kept places leave together, and not of the last one, from which no read after the second
+tells more. So the move needs the record kept and the handover the stretch. The first page's "Put in for the write"
+and a row of its table, §5 "What the next read is" with "What each needs" new, a line in the Closing. C5.31; C0.4 and
+C5.22 changed. No number changed and none is new (R1698).*

@@ -116,7 +116,7 @@ and it was not searched for. No new number (R1698).
 A read's kept place is always one step wide, so taken from the last one alone the reads stop telling anything new
 after the second. The script puts home at the middle of what *all* the kept places leave together, and it is that
 which leaves a bit a read for ever. So by a move the record has to be kept, and not the last place only
-(`plans/clauses.md`, "The write"; a correction to the ruling is offered there).
+(`plans/clauses.md`, "The write"; ruled since, R1836).
 
 ## Put right
 
