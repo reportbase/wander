@@ -480,6 +480,37 @@ paper stands as ruled.
 
 **Added** (25 Dec 2026, Tom: "Add and record"): the sentence is in §4, recorded under R1810, with C4.29.
 
+## The chain brought up to date an eleventh time (25 Dec 2026, after BYT run 3)
+
+*Tom: "yes", to updating the chain. What moved since the tenth update, from how deep the Earth's field itself goes
+(`plans/byt-plan.md`, run 3): a month of one-second values at Boulder and Fredericksburg, ten days at Honolulu. Held,
+not ruled; no paper text changed.*
+
+| # | Step | What moved |
+| --- | --- | --- |
+| 6 | Each read is throttled to the least K that keeps the level above holding. | Both limits found on one stream. The field's own depth is the deepest slot that holds half its daily range, 11 bits at Boulder and Fredericksburg and 10 at Honolulu: below it the field leaves a slot within hours, the time halving with each level as a swing's does; above it, in days or not at all. The cycle, writing once a second, reaches 11 in about 25 days and is pushed back within hours; in a month it held no deeper than the field at any station. |
+
+**The moving parts, now.**
+- **The stream's limit, found for a swing.** A walk leaves a slot in a time that goes as the width squared, and MBM's
+  law is written for it; a swing leaves a narrow slot in a time that goes as the width, and not at all once the slot
+  holds its range. The field is a swing: its depth is set by its daily range, not by a pace.
+- **Where the two limits meet.** At one act a second the writing reaches 11 in about 20 days with no miss, and the
+  field's own depth is 11: a month is where they meet. A finer act would let the writing go deeper sooner and the field
+  would still stop it at 11; a coarser one would leave the writing's limit binding.
+- **The cycle does not hold past the stream.** No act at any station had it deeper than the field's own depth.
+- **Still open.** Whether the day is the right time to set the field's depth by; why the cycle left 11 at Boulder and
+  Fredericksburg within 600 acts of each other; whether the meeting of the two limits is general or this stream's.
+- **A planning error, killed.** Q1 applied the swing's factor 2 at a slot as wide as half the swing, where the worked
+  law does not hold; recorded as the plan's error. Honolulu's missing days were handled by an amendment committed before
+  the run.
+
+**What the ruled text would need, if this were ruled** (offered, held; not ruled). *Reads and Writes* §4 "Whether K is
+too small is physics' to say" ends its measured streams with the Earth's field holding a byte. After it could come: "How
+deep the field itself goes is set by its daily swing: the deepest slot that holds half the day's range, 11 bits at two
+middle-latitude stations and 10 at a low-latitude one; the cycle, writing once a second, reaches that depth in about 25
+days and is pushed back from it within hours, never holding deeper (`runs/byt/byt3.py`)." It would be recorded under
+R1810. That is Tom's to rule; until then the paper stands as ruled.
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous
