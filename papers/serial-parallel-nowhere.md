@@ -14969,6 +14969,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   many steps", new, after "Ripples under a wave"; a row in the first page's table; C5.45; both rules files. R1855's
   "last stroke" is "stroke", since ripples follow many. R1854's account: the loss by the last step goes to 0.145 of
   the move's mean square and not 0.128.
+- **Essay 66, The knob that sets itself** (25 Dec 2026; Tom: "Write an essay on what you learned";
+  `papers/essays/66-the-knob-that-sets-itself.md`; the page `follow.html`, Tom: "Build the page"). With the next read's
+  places as wide as home's last step (R1854), a thing that has rested long and then jumps by 1 is met at the next read to
+  a hair, and home is then ½, ¼, ⅛, … from it, since home is an edge and the places are as wide as the jump. The squares
+  add to 1/3, which with the jump's own 1 is §5's 4/3 M for a thing that mostly rests (exact, in fractions). With places
+  half the step it is ¼, 1/16, …, 1/15 in all. Were home the middle of a place, a still thing would give a step of
+  nothing and the rule no width. K held at 32 keeps nearer than the K found, by the root mean square, for all three ways
+  the page's thing moves. No ruling, no new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
