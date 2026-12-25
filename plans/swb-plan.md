@@ -308,3 +308,65 @@ there is no number of the series' own.
 **What is left.** The there-and-back rule, said beforehand and put to another pendulum. And a free swing from past 90
 degrees that nobody here has opened, which was not found.
 
+### Run 3, planned (25 December 2026; Tom: "yes, run the crane test"; written and pushed before any swing of it was opened)
+
+**The question.** Run 2 left a rule found after the fact: a wait timed by the last there-and-back, two crossings halved, needs no
+knowledge of where the middle is, and one timed by the last single crossing does. *Does it hold on swings it was not made from?*
+
+**The data.** Ali AlSaibie, Mohammed Alfares and Khaled Alhazza (Kuwait University), *Experimental data: nonlinearity-compensating
+shapers for a damped overhead crane* (Zenodo 23877854, version 1.0, CC BY 4.0; `DFOR_damped_crane_data.zip`, 4,495,778 bytes,
+sha256 3ee9ecbe9c6fdb1ed6961677fa6988ef6321e43ed4043488b5a9df0323a52649). A pendulum hangs from the trolley of a gantry crane. The
+trolley makes one move and stops, and the load is left swinging. 861 moves, two pendulums, 0.22 and 0.32 m.
+
+**What has been opened.** The notes, the code, the list of moves, and the set's own results, which give how wide each cell was left
+swinging. Of the recordings, the time column and the trolley's own speed and place. *No reading of the pendulum.*
+
+**What that settled.**
+- *Length.* 5.2 s are kept after the stop. That is 11 crossings of the short pendulum and 9 of the long. Two crossings to time a
+  byte by and eight reads ask for up to 11, so a short one has room for one byte, begun in the third crossing, and a long one
+  has none. **The 525 swings of the short pendulum decide, and the long is left out.**
+- *The clock.* About 50 readings a second, 5 to 37 ms apart. The stamps go 3.4 ms to either side of an even beat, where 1 ms is a place of
+  512. Whether the angle was read when it was stamped, or on the beat and stamped late, is not known, so both were made.
+- *The trolley* creeps a third of a millimetre more in the first quarter second after the set's own cut (0.15 s after the
+  move), a tenth of a degree at the load, and is still from then on. It is left in.
+
+**A clock can fake the rule.** A there-and-back is two crossings averaged, so with a poor clock it does better than one
+crossing even if the middle is right. On made swings, with the middle where the tops put it, its miss is anything from the same to
+half, by the clock alone. So that comparison cannot decide it. What does is **the line put off on purpose**: the same swings read
+again with home a fiftieth of the width to one side, then to the other, and a twentieth. No clock makes the single crossing bad there
+and leaves the there-and-back alone.
+
+**The reads** are run 1's, out of `swb.py`, untouched. A crossing is found by a line through five readings, by their stamps. The four
+ways: the last crossing, the last there-and-back, the pace told afterward from the byte's own seven crossings (the floor: what is
+left is the clock's and the line's), and waits set beforehand, by the there-and-back. `runs/swb/run3.py`; made swings in
+`runs/swb/run3-sim.txt`: three worlds of clock and sensor, 8 whole samples each, on the set's own stamps and widths.
+
+| Made, 8 to 20 degrees, the miss in places of 512 | One crossing | There and back | Set beforehand |
+| --- | --- | --- | --- |
+| The line where the tops put it | 2.3 to 8 | 2.1 to 4.1 | 3.9 to 5.0 |
+| Off by 1/50 of the width | 17 to 22 | 2.5 to 4.2 | 4.1 to 5.1 |
+| Off by 1/20 | 33 to 37 | 5.7 to 6.4 | 5.4 to 6.2 |
+
+**The predictions.** Widths are those at the third crossing, 8 to 20 and 3 to 8 degrees; each must hold in both.
+- **T1, the rule.** With the line off by 1/50, the there-and-back's miss is under 0.4 of the single crossing's. Also from 20 degrees
+  up, if there are swings enough. *Made: 0.11 to 0.34.*
+- **T2, it needs no middle.** Putting the line off by 1/50 adds less than 2 places to the there-and-back's miss, and 5 or more to the single
+  crossing's.
+- **T3, but only so far.** With the line off by 1/20 the there-and-back misses by 5 to 7.5 places too, and holds no more bits than
+  waits set beforehand. A crossing is then so uneven that its parts are not where they are reckoned to be, whatever the pace. *This was
+  not known before the made swings were run.*
+- **T4, with the line where the tops put it,** the there-and-back misses by 1.7 to 5 places from 8 to 20 degrees and 1 to 6 from
+  3 to 8, and by under 1.15 and 0.8 of the single crossing's.
+- **T5, keeping pays when the pace is right.** With the tops' line and the there-and-back, the kept byte misses by less than 0.95 of
+  waits set beforehand. Run 2 says so, after the fact.
+
+*Killed, each if what it says is not so. Void with fewer than 12 swings in either width.* On the 24 whole samples made, all five stand
+every time. With a clock looser by 12 ms they are nearly all killed, so they can fail.
+
+**Told and not predicted.** How far the line the crossings go by lies from the tops', as a part of the width, for each swing and for
+all together with its side. Run 2 found the two apart in still air and not why. The made ones give 0.1 to 0.9 hundredths a swing, from the
+clock and sensor alone, and nothing that keeps to one side.
+
+**What a stand would say.** That on a second pendulum, by other people with another sensor, a wait timed there and back stands a middle
+that is a little wrong, and how wrong it may be. It is known to anyone who times a clock's pendulum by its full swing, and not by its tick against
+its tock (from memory, not searched). No number of the series' own (R1698), and no evidence for the stage.
