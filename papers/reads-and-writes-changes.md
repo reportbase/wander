@@ -1475,3 +1475,6 @@ references are added, C5.50 and C5.52 follow. No claim moved.*
 *25 December 2026: K must be free to grow without end (Tom: "Add the papers"; the two control papers were found open
 and read). §5's "A part that is not fixed" has a new passage: home cannot stay within a fixed number of times the
 moves with K held under a most (Martins 2006). C5.55 is added. The two papers do not state the first page's rule.*
+
+*25 December 2026: what the write loses when K has a most (Tom: "yes"). §5 has a new passage, "A most to K", and the
+table of other ways a row for it. C5.56 is added. The first page is not changed.*

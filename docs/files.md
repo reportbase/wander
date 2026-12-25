@@ -147,6 +147,11 @@ four at a time.
 a width that follows the last reading. Bounds of the kind are known; the first page's rule and its numbers were not
 found, on a thin search.
 
+*`plans/most-k.md`, `runs/most-k/check.py` (25 Dec 2026, Tom: "yes", to working out what the write loses when K has a
+most).* A most to K is a narrowest place. The loss stops at the quantization loss of the most K, little felt while the
+moves are four such places or more; a home that steps less than half a place goes under it, at a price. About fifteen
+seconds.
+
 *`plans/one-rule.md`, `runs/one-rule/check.py`, `runs/one-rule/rests.py` (25 Dec 2026, Tom: "Work out one rule").* One
 rule for the write's places that suits a thing that holds still and one that moves: half as wide as home's last step,
 R1854 with its ratio ½ and not 1. About 1.5 bits a read for a still thing; a loss of 0.021 to 0.023 of M under twelve
