@@ -13759,6 +13759,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **NTS run 7, the bound test: B2, B3 held, B1 killed, B4 killed at 80 minutes** (25 Dec 2026; Tom: "yes", to the bound
+  test; `plans/nts-plan.md`, `runs/nts/nts7.py`, `run7.txt`; predictions committed first, f4e4451): the humidity's
+  shuffled steps held inside its bound keep little of the excess over the law (B1 killed, 1.11 to 1.16); written over
+  thirds of the humidity's own share the law meets the cycle at 10 to 40 minutes (0.91 to 1.03) and is at the edge at 80
+  (1.60); starts in dry air leave a slot four to nine times sooner than in humid air (B3); the shortfall is in how the
+  pace differs with where the stream stands, which every earlier surrogate cut; held, not ruled.
 - **NTS run 6, the drift test: D1, D2, D4 held, D3 killed** (25 Dec 2026; Tom: "yes", to the drift test;
   `plans/nts-plan.md`, `runs/nts/nts6.py`, `run6.txt`; predictions committed first, eb0cb36): the humidity's steps run
   one way (lag-1 correlation +0.471, D1); rebuilt with their signs drawn afresh the excess over the law goes and the

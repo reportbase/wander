@@ -1,0 +1,23 @@
+NTS run 7: the bound test
+recorded range of u 0.0818 to 0.5000; recorded rows at the top 0.0044
+bounded walks: share of acts resting at saturation 0.0094, 0.0088, 0.0087; at the least 0.0089, 0.0081, 0.0078
+
+bounded: miss rate over the law's from the mean T, mean (range); depth found less n_m, mean
+  cadence 1: 1.16 (1.13 to 1.18); -0.050
+  cadence 2: 1.12 (1.09 to 1.15); -0.034
+  cadence 4: 1.11 (1.06 to 1.16); -0.028
+  cadence 8: 1.16 (1.13 to 1.19); -0.039
+
+free: miss rate over the law's from the mean T, mean (range); depth found less n_m, mean
+  cadence 1: 0.98 (0.96 to 1.00); +0.014
+  cadence 2: 0.93 (0.91 to 0.94); +0.034
+  cadence 4: 0.93 (0.92 to 0.93); +0.044
+  cadence 8: 0.98 (0.98 to 0.98); +0.025
+
+the law written by thirds of the humidity's share, cut at u 0.3921 and 0.4527
+  cadence 1: n_m 3.092, n_s 2.913, depth 2.961; mean acts to leave at n_m from the thirds (driest, middle, nearest saturation) 33.9 136.4 157.5; miss rate over the law's from the mean T 1.49, written by the thirds 0.91
+  cadence 2: n_m 2.867, n_s 2.665, depth 2.679; mean acts to leave at n_m from the thirds (driest, middle, nearest saturation) 21.5 117.3 101.5; miss rate over the law's from the mean T 1.94, written by the thirds 1.00
+  cadence 4: n_m 2.671, n_s 2.451, depth 2.458; mean acts to leave at n_m from the thirds (driest, middle, nearest saturation) 13.8 101.3 68.1; miss rate over the law's from the mean T 2.22, written by the thirds 1.03
+  cadence 8: n_m 2.494, n_s 2.294, depth 2.217; mean acts to leave at n_m from the thirds (driest, middle, nearest saturation) 9.7 87.7 45.7; miss rate over the law's from the mean T 3.13, written by the thirds 1.60
+
+verdict: B1 killed, B2 held, B3 held, B4 killed
