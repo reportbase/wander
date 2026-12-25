@@ -1,0 +1,13 @@
+A. Answers by shares, (1 + d/w)/2 toward the thing at distance d. Mean square distance over m w
+   m = 0.1 w: whole record 0.995 +- 0.010; one fixed step of 0.5 m: 1.256 (exact 1.250), 1 m: 0.999 (exact 1.000), 2 m: 1.253 (exact 1.250)
+   m = 0.05 w: whole record 1.002 +- 0.007; one fixed step of 0.5 m: 1.245 (exact 1.250), 1 m: 1.000 (exact 1.000), 2 m: 1.250 (exact 1.250)
+   m = 0.02 w: whole record 1.008 +- 0.010; one fixed step of 0.5 m: 1.242 (exact 1.250), 1 m: 0.993 (exact 1.000), 2 m: 1.249 (exact 1.250)
+
+B. A grain in space: hydrogen, one temperature. The level is where electrons and ions come alike
+   level     10 electrons (potential 2.504 kT/e): stays within 1.83 steps of it (rms), 0.579 of root N; by sqrt(w/2), w = 6.2 steps: 1.76
+   level    100 electrons (potential 2.504 kT/e): stays within 5.60 steps of it (rms), 0.560 of root N; by sqrt(w/2), w = 62.1 steps: 5.57
+   level   1000 electrons (potential 2.504 kT/e): stays within 17.63 steps of it (rms), 0.558 of root N; by sqrt(w/2), w = 621.4 steps: 17.63
+   level  10000 electrons (potential 2.504 kT/e): stays within 55.74 steps of it (rms), 0.557 of root N; by sqrt(w/2), w = 6214.2 steps: 55.74
+
+C. Lets go when the thing is h from home, home then coming up with it. The thing wanders, none preferred
+   between acts the thing moves h exactly, so the step is always its own move; mean square distance 0.170 h^2 (exact 1/6); acts in the time it takes to wander h: 0.98 (exact 1)
