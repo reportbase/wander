@@ -92,19 +92,24 @@ both leaves room for a third (§2, "Which pairs a third could join").
 - *The distortion.* A read of K places misses J of the whole, 0.189 at K = 2 and falling as 1/K² (§4; R1804).
 - *The rest is paint.* Whatever shows up in the K places says nothing of any line above (§2; R1695, R1705).
 
-**Put in for the write.** One thing: at each read something in the world keeps one place of the K, and the next read
-is taken from what is kept (§4, §5; R1746, R1831, R1836). So there is a cycle. The next read is not the kept place's
-own two ends, since they do not lie across from each other. There are two ways on, and neither comes with the keeping
-of one place alone (§5, "What the next read is").
+**Put in for the write.** One thing: at each read something in the world keeps one place of the K, and home goes a
+step toward it for the next read (§4, §5; R1746, R1831, R1836, R1845). So there is a cycle. The step is home's, and
+not one of the K. How large it is comes from the thing, and is put in with it (§5, "How much of the record is
+enough").
 
-- *By a move.* The next home stands at the middle of what all the kept places leave together, and the stage is as it
-  was. For a pair, each further read then leaves one bit, whatever K is. This needs the whole record kept, which has
-  an order. From the last place alone no read after the second would tell more.
-- *By the handover.* The last kept place is laid over the whole again, and each read leaves log₂ K bits. The places
-  before it can be dropped, or kept besides as a record. This needs a stretch, which no move is.
+- *A thing that moves.* The step is always the same, as large as the thing's own move between reads. Nothing else is
+  kept, and it tells the thing as closely as the whole record would. Where the thing moves half a slot or more, a
+  cycle gains nothing over reads that stand alone.
+- *A thing that holds still.* The step has to halve at every act, and each further read of a pair leaves one bit,
+  whatever K is. So what is kept has to say which act it is. Kept whole, the record does: home then stands at the
+  middle of what all the kept places leave together. From the last place alone no read after the second would tell
+  more.
 
-So one or the other is put in with it, the record or the stretch. At K = 2 the two leave the same record of a thing
-that holds still.
+*The stretch in place of the step.* The last kept place can be laid over the whole again, the *handover*, and each
+read then leaves log₂ K bits. The places before it can be dropped. This needs a stretch, which no move is, and of a
+thing that moves it soon runs out, since the thing's moves are stretched too. At K = 2 it leaves the same record as
+the halving step, of a thing that holds still. The kept place's own two ends are never the next read, since they do
+not lie across from each other (§5, "What the next read is").
 
 **Put in for size.** One thing: the 1 is a length (§6; R1766). Then there are amounts, a total, the circle and π,
 which are geometry's (Part II).
@@ -136,7 +141,7 @@ is worked out, and what is open. The open cells are where to push.
 | **No last place**, K without end | The relation space itself: no slot, no bit, J = 0. | §3, §4 (R1804, R1707); by definition | None seen. |
 | **Nothing keeps a place** | Reads, with no record, no order and no cycle. | §4, §5; by definition | What does the keeping in general (R1713). |
 | **A place kept, and the next read not taken from it** | A row of reads that stand alone. With their homes set beforehand, n of them tell a thing that holds still on a pair's ring to log₂ 2nK bits at most, where what is kept, setting each next read, gives a bit a read or more, without end. | §5, "What the next read is" (R1831); exact | What in the world makes a next read start from what was kept. |
-| **The last place alone kept, and nothing stretched** | Homes that go to and fro, 4K places at most right round. A thing that holds still on a pair's ring is told to log₂ 4K bits by the second read and no better after. | §5, "What the next read is" (R1836); exact | What in the world keeps a whole record, or stretches a place. |
+| **The last place alone kept, and nothing stretched** | Homes that go half a slot to and fro, 4K places at most right round. A thing that holds still on a pair's ring is told to log₂ 4K bits by the second read and no better after. One that moves a sixth of a slot or more a read is told to a width at most twice what the whole record gives. | §5, "What the next read is", "How much of the record is enough" (R1836, R1845); exact | What in the world makes a step the size of the thing's own move, or halves it, or stretches a place. |
 | **A place kept in part** | A share of a write, held between the two that met. | §4 (R1750); quantum mechanics put in | How one answer comes to be left. |
 | **The 1 not a length** | How a and b stand, and no amount, total, circle or π. | §6 (R1766); by definition | None seen. |
 | **The 1 a wrong length** | Every amount off by the one factor B*/A. | §6, §9 (R1613); exact | None seen. |
@@ -1745,12 +1750,40 @@ still. What goes on is what all the kept places leave *together*, half as wide a
 a list, since from a known start and K no two runs of picks end at the same home: home holds it, if it stands as
 finely as all that has been told. The handover needs only the last place, and stretches it. One rule serves whatever
 was kept, home holds nothing of the earlier picks, and it runs on with the record dropped. So one or the other is put
-in with the keeping.
+in with the keeping. All this is of a thing that holds still.
 
 At K = 2 the two ways leave the same record of a thing that holds still, bit for bit (BYS run 1). With a third, moves
 alone can use a larger K, for a thing on the pair's own ring: the axis, the member outside the pair, stands near the
 kept place, a little off the ring, and more of the edges cut it (at K = 2, in four alike, exactly). Which rule was
 used is in no record, and is kept with its key (§10; R1783, R1784). None of this picks a K for a thing (R1796).
+
+**How much of the record is enough** (R1845). A stream goes on changing (§3; R1843), and then old places go out of
+date. Say the thing moves at most m slots between reads, m no more than a half. Before a read it is known to some
+width; the edge at home cuts that in half; and the thing then moves up to m either way. So the width W goes to W/2 +
+2m, and settles at 4m before a read and 2m just after one. No choice of homes does better. There home goes from one
+middle to the next by exactly m, toward the side the kept place is on. So one step, always the same, does all the
+whole record does, and home by itself holds all that is needed.
+
+*A thing that wanders* gives the same. With moves at random of spread m, none preferred, one step of m keeps home at
+1.260 m from the thing (root mean square), and the whole record at 1.259 m, give or take 0.002 (computed, m = 1/16).
+By a step of s the mean distance is exactly m · (s/m + m/s)/2, whatever the law of the moves, so long as the thing
+stays in the slots next to home. It is least at s = m, and a step twice too large costs what one twice too small does,
+a quarter more. (The square of the distance d changes on the average by −2sd + s² + m², which in the long run is
+nothing.)
+
+*With no step chosen.* Put home at the middle of the last kept place, and the step is half a slot. That tells the
+thing to 1/2 + m, within twice the best once m is a sixth of a slot or more. From half a slot on, no rule for homes
+does better than leaving home where it is. So a cycle gains only from what is slow against the slots: without end from
+a thing that holds still, and down to 2m from one that moves.
+
+*What it costs, and what is not shown.* The size of the step is one number, the stream's. The whole record needs it
+too, to say how far old places are out of date. From the first kept place a fixed step may take 1/(2m) reads to come
+up with the thing, where the record takes about log₂(1/m). A thing that goes on one way by more than the step is left
+behind. The handover stretches the thing's moves by K at each act, so after about log(K/2m)/log K of them it says
+nothing of the next read. That anything in the world makes such a step is not shown. One bit an act and a fixed step
+is the up-and-down method (Dixon and Mood 1948) and delta modulation; that it equals the whole record was not found
+stated, on one search (`runs/moving-record/check.py`; `plans/moving-record.md`). The streams were made for it and are
+no evidence about the world.
 
 **A turn gone through again** (R1832). No move stretches a place, but a turn can be gone through more than once. Say
 something turns by t at each go, alike every time, and begins at a known home. After K goes it stands at t ⊕ t ⊕ … ⊕
@@ -5101,10 +5134,12 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
   to arrive; where a record is kept in part it is kept between the two that met (R1750). What does it in general is
   open (R1664, R1706), and so is how one answer comes to be left when a record is read (§15); what rests on it is
   provisional (R1713).
-- *What makes the next read start from what is kept* (§5; R1831, R1836), by a move, which needs the whole record, or
-  by the handover, which is a stretch. A cycle needs it as much as the keeping. One thing can do both, a home that is
-  drawn to the thing (§5; R1833), but only as deep as one read, and with no place of the K kept at each act. Something
-  falling from a ridge keeps one of the K, but once, and it has to be set there finely (§5; R1835).
+- *What makes the next read start from what is kept* (§5; R1831, R1836, R1845), by a step of home's, which for a thing
+  that moves is always the same and for one that holds still halves at every act, or by the handover, which is a
+  stretch. What in the world would make a step as large as the thing's own move is not known. A cycle needs it as much
+  as the keeping. One thing can do both, a home that is drawn to the thing (§5; R1833), but only as deep as one read,
+  and with no place of the K kept at each act. Something falling from a ridge keeps one of the K, but once, and it has
+  to be set there finely (§5; R1835).
 - *What sets K for a thing* (R1659), *and what would set a tick* (§15; R1698). Until one of them is named, by routes
   physics does not already tie for K (R1802, R1805), the cycle predicts nothing of its own. The second is two questions
   (§11; R1788). What makes acts even is a part that comes back, or many meetings counted, and nothing in a cycle; what
