@@ -1,3 +1,12 @@
+*`swing.html`, a K for the least fisheye (25 Dec 2026, Tom: "Add a way to set to k with the least fish eye distortion").*
+A button beside K, "Least fisheye", named by the K it sets. The swelling falls as K grows and never ends, so no K has the
+least; the button takes the first K at which it is not to be seen: at the frame's edge, at the slope s, a slot is 1 + s²
+times the middle one, and that is under one pixel more. So it is the screen's own, 93 on a wide window and 44 on a phone
+390 pixels across, and it follows the window. Measured from the drawing over 60 places of the swing, the widest whole
+slot in view is wider than the narrowest by 0.86 of a pixel at 93 and 0.76 at 44, against 7.0 and 1.4 at K = 32 and 211
+and 57 at K = 4. It is a K for the picture and not for the read, which holds the whole at any K (R1813), and nothing in
+the relation space picks it (R1796). `K=least` in the address sets it; `window.__swing.least()` gives it.
+
 *`swing.html`, the single vantage added (25 Dec 2026, Tom: "Great demo.  The  thing I'd add is a new animation that shows the
 shv.   Which is one horizon.   When k is low, this should show the fish eye distortion").* Under the swing and the ring, the
 same slots from one vantage, which stands where the swing is. The slots' edges are even spokes from it, turning at one

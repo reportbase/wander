@@ -60,6 +60,7 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
 
   <div class="controls">
     <div class="ctl"><span id="lk">K</span><div class="seg" id="segK" role="group" aria-labelledby="lk"></div></div>
+    <div class="ctl"><span id="lf">Least fisheye</span><div class="seg" role="group" aria-labelledby="lf"><button type="button" id="bLeast" aria-pressed="false"></button></div></div>
     <div class="ctl"><span id="ls">The swing</span><div class="seg" role="group" aria-labelledby="ls"><button type="button" id="bPlay">Stop</button></div></div>
   </div>
 
@@ -96,6 +97,12 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   // the right.  P puts the dot's neighbours a pitch apart whatever K is, P = pitch/tan(pi/2K): with K small the vantage is close
   // and the slots swell (the fish eye), with K large it is far back and they lie nearly even.  The line is cut by the drawing's
   // frame, never by the read, which holds the whole at every K (R1813).
+  //
+  // LEAST FISHEYE (the same day, Tom: "Add a way to set to k with the least fish eye distortion").  The swelling falls with K and
+  // never comes to an end, so there is no K that has the least; there is a first K at which it is not to be seen, and that is the
+  // one the button names and sets.  At the frame's edge, at the slope s, a slot is 1 + s^2 times the middle one; the button's K is
+  // the smallest at which that is under one pixel more.  It is the screen's, so a phone has a smaller one, and it moves with the
+  // window.  It is about the picture and not the read: any K holds the whole.
   var KS = [2, 4, 8, 16, 32], TIME = 4200, LOW = 6, TOP = 62;           // a swing there and back, in ms; how wide it may be, in degrees
   var $ = function (id) { return document.getElementById(id); }, css = function (v) { return 'var(' + v + ')'; }, f1 = function (x) { return x.toFixed(2); };
   var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches, q = new URLSearchParams(location.search);
@@ -160,7 +167,10 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
     o.push('<path d="M0 ' + f1(V) + 'H' + VW + '" stroke="' + css('--line') + '" stroke-width="3"/><path d="M' + X + ' ' + f1(V) + 'V' + (foot + 14) + '" stroke="' + css('--fg') + '" stroke-width="3" stroke-linecap="round"/>' +
       '<circle cx="' + X + '" cy="' + f1(V) + '" r="7" fill="' + css('--fg') + '"/><circle cx="' + X + '" cy="' + (VY + BH / 2) + '" r="11" fill="' + css('--fg') + '" stroke="' + css('--panel') + '" stroke-width="3"/>');
     view.innerHTML = o.join(''); }
-  window.addEventListener('resize', function () { fitView(); look(); });
+  // the first K whose slots, out to the frame's edge, are all within a pixel of the middle one: PITCH * s * s < 1 px, s = VW / 2P
+  function least() { var px = view.getBoundingClientRect().width / VW || 1; return Math.ceil(Math.PI / 2 / Math.atan(2 * PITCH / (VW * Math.sqrt(PITCH * px)))); }
+  function named() { var K = least(); $('bLeast').textContent = K; $('bLeast').setAttribute('aria-label', 'Least fisheye: K = ' + K); return K; }
+  window.addEventListener('resize', function () { fitView(); var K = named(); if (st.least && K !== st.K) setK(K, true); else look(); });
 
   // ── THE BEAT ──
   var last = 0, frame = 0;
@@ -176,12 +186,13 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(function (k) { s.addEventListener(k, function () { if (!st.held) return; st.held = false; s.classList.remove('held'); run(true); }); });
   s.addEventListener('keydown', function (e) { var d = e.key === 'ArrowRight' || e.key === 'ArrowUp' ? 4 : e.key === 'ArrowLeft' || e.key === 'ArrowDown' ? -4 : 0; if (d) { st.wide = Math.max(LOW, Math.min(TOP, st.wide + d)); lay(); move(); e.preventDefault(); } });
 
-  function setK(K) { st.K = K; EDGE = []; for (var i = 0; i < 2 * K; i++) EDGE.push(pair(i / (2 * K))); fitView(); [].forEach.call($('segK').children, function (b) { b.setAttribute('aria-pressed', String(+b.textContent === K)); }); lay(); move(); }
+  function setK(K, least) { st.K = K; st.least = !!least; EDGE = []; for (var i = 0; i < 2 * K; i++) EDGE.push(pair(i / (2 * K))); fitView(); [].forEach.call($('segK').children, function (b) { b.setAttribute('aria-pressed', String(!least && +b.textContent === K)); }); $('bLeast').setAttribute('aria-pressed', String(!!least)); lay(); move(); }
   KS.forEach(function (K) { var b = document.createElement('button'); b.type = 'button'; b.textContent = K; b.addEventListener('click', function () { setK(K); }); $('segK').appendChild(b); });
+  $('bLeast').addEventListener('click', function () { setK(named(), true); });
   $('bPlay').addEventListener('click', function () { run(!st.on); });
   if (q.has('u')) st.u = Math.max(0, +q.get('u') || 0) % 2;
-  setK(KS.indexOf(+q.get('K')) >= 0 ? +q.get('K') : 8); run(!calm && q.get('go') !== '0');
-  window.__swing = { state: st, lean: lean, setK: setK, run: run, draw: function () { lay(); move(); } };
+  setK(KS.indexOf(+q.get('K')) >= 0 ? +q.get('K') : 8); named(); if (q.get('K') === 'least') setK(named(), true); run(!calm && q.get('go') !== '0');
+  window.__swing = { state: st, lean: lean, setK: setK, least: least, run: run, draw: function () { lay(); move(); } };
 })();
 </script>
 </body>
