@@ -5633,7 +5633,8 @@ not a small reformulation, it's the pi free version of geometry."), beside Wildb
 laying the ground work for a new theory"). So a new number is welcome and is not what the work waits on or is measured
 by. None of the series' own has been found so far and no route to one is known (R1698, R1802). Should one turn up, it
 counts when its prediction was written first and met; a K counts only when two routes meet it that physics does not
-already tie and whose tie hangs on no criterion (R1805). No run goes looking for one until a route is named (R1698).
+already tie and whose tie hangs on no criterion (R1805). Runs do not wait for one, and each says that it gives none
+(R1864).
 
 The two vantages are fundamentally different and need not agree; that they typically do is found case by case, never
 owed (R1710). Drawn, they are one turn in two charts with one weight, which is why the numbers that ask no chart and

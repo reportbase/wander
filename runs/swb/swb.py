@@ -39,6 +39,7 @@ def middle(x):
     """The line half way between the tops: one top against the mean of the two beside it on the other side."""
     a, b, s = swings(x); top = np.array([x[i:j + 1].max() if g > 0 else x[i:j + 1].min() for i, j, g in zip(a, b, s)])
     m = (top[1:-1] + (top[:-2] + top[2:]) / 2) / 2; ok = np.abs(top[1:-1]) > math.radians(5)
+    if ok[1:].sum() < 3: ok[:] = True                                                # mended at the run: a swing never over 5 degrees
     return float(np.median(m[1:][ok[1:]]))
 class Swing:
     def __init__(self, x):
