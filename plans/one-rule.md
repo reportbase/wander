@@ -116,3 +116,6 @@ the worst any moves can do: a mean square step of 3.7 M at ½, which is the to a
 > settles, on the mean, at about a forty-fifth of what the move takes, if no move is told by the ones before. That is
 > computed. The ½ is a choice, and a smaller ratio gives a smaller loss at a larger K. All the places have to be there
 > to be kept: where they are few, the mean of many steps does better for a thing that moves.
+
+*Reworded the same day (R1860; Tom: "Reword the clause").* The first page asks only for a fixed part of the step and
+has the half as its example, since any ratio under 2 is safe from running away and nothing picks one.
