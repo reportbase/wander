@@ -652,8 +652,11 @@ reads that cross at a place, and pick another place on each, p and q. Every plac
 out of p and a read out of q cross. The read out of p is told by where it meets the second read, and the read out of q
 by where it meets the first. So two numbers tell the places near any one, with no place left at an edge, and the reads
 out of one home join the whole in one piece. Were there a fourth member, reads near two that cross could pass each
-other by, as lines in space do; so it is in how reads cross that the three members are said to be all (R1844). Argued;
-classical in kind (the stable planes of Salzmann and Löwen, from memory).
+other by, as lines in space do; so it is in how reads cross that the three members are said to be all (R1844). This is
+classical. A relation space with reads that cross so is a *stable plane* in standard words, and near any place its
+places are those of two reads side by side, one number from each (Löwen 1983, p. 109, stated there as known, for places
+locally compact; the argument here does not take that beforehand). The rooms made by reads out of two places are in
+Salzmann (1969, 1.3). That the clause on crossing is what keeps out the lines of space is said by Löwen (2023, §2).
 
 Nor is it one more thing put in that a read closes into a ring. On an open line of places a move that brings every
 place home, after however many goes, does so by the second, and it leaves some place where it was. So K steps to
@@ -666,7 +669,7 @@ K of 2 or more goes part of the way to the one number. A ball's surface has no s
 that leaves no place where it was turns the surface inside out, in kind, so done twice it does not, and leaves some
 place where it was. That place is home after two goes and not after 2K (classical: Lefschetz's count of the places
 kept). The same count rules out four numbers and eight. And where finitely many numbers tell the places, a read takes
-1, 2, 4 or 8 of them and no other (Löwen 1983, as a survey gives it). So one is left, but only for reads already taken
+1, 2, 4 or 8 of them and no other (Löwen 1983, Theorem 1). So one is left, but only for reads already taken
 to close up and to need finitely many numbers. Something has to be put in either way, and the one number is the
 plainest.
 
@@ -5456,9 +5459,9 @@ order, the map from the records and the checklist of what must survive are in `p
 - Lopez et al. (2025). Performance study of the vibrating wire technique to determine longitudinal magnetic field
   profile using scans to high wire harmonic. Data: Zenodo 10.5281/zenodo.15485044.
 - Löwen, R. (1983). Topology and dimension of stable planes: On a conjecture of H. Freudenthal. *Journal für die reine
-  und angewandte Mathematik* 343, 108–122. (Not opened; its result from the survey arXiv:1402.0304, as a search gave
-  it.)
-- Löwen, R. (2023). Helmut Salzmann and his legacy. arXiv:2310.09209. (§3 read.)
+  und angewandte Mathematik* 343, 108–122. (Pages 108 to 110 read, not the proofs. It gives his "Vierdimensionale
+  stabile Ebenen", *Geometriae Dedicata* 5 (1976), 239–294, for the basic facts; that was not opened.)
+- Löwen, R. (2023). Helmut Salzmann and his legacy. arXiv:2310.09209. (§§2–3 read.)
 - Machin, J. (1706), in W. Jones, *Synopsis palmariorum matheseos.* London.
 - Malmquist, F. (1926). Sur la détermination d'une classe de fonctions analytiques par leurs valeurs dans un ensemble
   donné de points. *Comptes Rendus du Sixième Congrès des Mathématiciens Scandinaves* (Copenhagen, 1925), 253–259.
