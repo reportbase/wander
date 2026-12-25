@@ -11,7 +11,9 @@ checked the J notes (E to H; a minute). Ruled the same day (R1853), with R1845, 
 *`plans/one-rule.md`, `runs/one-rule/check.py`, `runs/one-rule/rests.py` (25 Dec 2026, Tom: "Work out one rule").* One
 rule for the write's places that suits a thing that holds still and one that moves: half as wide as home's last step,
 R1854 with its ratio ½ and not 1. About 1.5 bits a read for a still thing; a loss of 0.021 to 0.023 of M under twelve
-laws. K is twice as large, and all its places have to be there. Ruled the same day (R1857). Twenty-three seconds.
+laws. K is twice as large, and all its places have to be there. Ruled the same day (R1857), and checked from scratch
+by a second Claude: `second.py` has what it found, a bound that the rule cannot run away among it. Half a minute each
+at the most.
 
 *`plans/ripples.md`, `runs/ripples/check.py` (25 Dec 2026, Tom: "Look for one").* Beside `plans/step-wide.md` (R1855),
 which another session made at the same time and which agrees. What it adds: ripples follow many strokes and not the

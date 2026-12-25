@@ -1357,3 +1357,9 @@ the last step": home resting between marks its own moves have made halves its st
 which closes the loop for a thing that holds still and not for one that moves. The open question on what starts the
 next read points to it. C5.47 is new. The references for it and for R1855 are added. No premise moved; no new number
 (R1698).*
+
+*25 December 2026: R1857 checked from scratch by a second Claude (Tom: "Check R1857"). The first page and the ruling
+stand. §5 "Half the last step": the exact part now asks that no move be told by the ones before; 13.8 M is about 18 M,
+the first having come from a least width in the script; moves fitted to the places do worse than the patterns tried;
+the smaller loss is wholly paid for in bits; and "It cannot run away" is new, with a bound that is exact. In "K from
+home's last step" 5.4 M is about 5.7 M, for the same cause. C5.46 follows. No premise moved; no new number (R1698).*

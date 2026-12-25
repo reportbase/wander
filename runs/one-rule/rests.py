@@ -8,7 +8,7 @@ def run(a):
     for t in range(60000):
         K=max(2,(2*R+w)//(2*w)); w=R//K; k=b//w; st=k*w+w//2; b-=st; w=max(1,abs(st)*num//den)
         if r.random()<q:
-            j=(1 if r.random()<.5 else -1) if kind=="one size" else r.gauss(0,1); j*=q**-.5; b+=int(j*2**45)*(S>>45); jumps+=j*j
+            j=(1 if r.random()<.5 else -1) if kind=="one size" else r.gauss(0,1); j*=q**-.5; b+=int(j*2**45)*(S>>45); jumps+=j*j*(t>500)
         if t>500: x=float(w>>1400)/2.**100; y=float(b>>1400)/2.**100; tot+=x*x; miss+=y*y; n+=1
     return tot/12/jumps, miss/jumps
 if __name__=="__main__":

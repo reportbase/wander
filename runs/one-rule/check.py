@@ -67,7 +67,7 @@ def grow(f):
     e=np.mean(o[52:]); return [x/e for x in o[40:45]]
 if __name__=="__main__":
     RU=[("f",1.),("f",.75),("f",.5),("f",.25),("T",10)]
-    J=[(l,k,q,0,1.) for k,q in RU for l in LAWS]; CP=[(k,q) for k,q in RU if q!=.75 and q!=.25]; CL=["a bell","falls off alike","a bell, rests 90","3 in 100 twenty times larger"]; X=[(l,k,q,c,1.) for k,q in CP for c in (2,4,8,16) for l in CL]+[("a bell","f",.5,0,s) for s in (100.,.01)]
+    J=[(l,k,q,0,1.) for k,q in RU for l in LAWS]; CP=[(k,q) for k,q in RU if q!=.75 and q!=.25]; CL=["a bell","falls off alike"]; X=[(l,k,q,c,1.) for k,q in CP for c in (2,4,8,16) for l in CL]+[("a bell","f",.5,0,s) for s in (100.,.01)]
     PJ=[(k,q,s) for k,q in RU for s in range(4)]
     with ProcessPoolExecutor(4) as e:
         P=e.map(patterns,PJ); O=dict(zip(J+X,e.map(run,J+X,chunksize=2))); P=dict(zip(PJ,P))
@@ -78,7 +78,7 @@ if __name__=="__main__":
     print("   by law, f = 1, 1/2: "+"; ".join(f"{l} {O[l,'f',1.,0,1.][0]:.4f}, {O[l,'f',.5,0,1.][0]:.4f}" for l in LAWS))
     print("\nB. A thing that holds still: bits a read on the mean, exact, begun at K = 2")
     for f in (Fr(1),Fr(3,4),Fr(1,2),Fr(1,4)): x=still(f,2,11 if f>=Fr(1,2) else 8); print(f"   f = {float(f):<5g}"," ".join(f"{v:.2f}" for v in x),f"  all {sum(x):.1f}")
-    print("\nC. Fewer places kept, 2, 4, 8 or 16 either side of home: missed over M")
+    print("\nC. Fewer places kept, 2, 4, 8 or 16 either side of home: missed over M. A thing that rests is in second.py, since no width here goes under 1e-9 and there it matters")
     for l in CL:
         for k,q in CP: print(f"   {l:29s}{k} = {q:<4g} "+"  ".join(f"{c}: {O[l,k,q,c,1.][1]:.3f}" for c in (2,4,8,16)))
     print("\nD. The move a hundred times larger or smaller, f = 1/2: loss over M"," ".join(f"{O['a bell','f',.5,0,s][0]:.4f}" for s in (100.,1.,.01)))

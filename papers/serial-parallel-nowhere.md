@@ -15006,6 +15006,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1858 recorded** (25 Dec 2026; Tom: "Record the loop ruling"): *Reads and Writes* §5 "Marks of its own making"
   new, after "Half the last step"; the open question on what starts the next read points to it; C5.47 new; the state
   page; the rules files.
+- **R1857 checked** (25 Dec 2026; Tom: "Check R1857"): a second Claude, from scratch. The ruling's words stand.
+  *Reads and Writes* §5 "Half the last step" put right: the condition on the exact part, 18 M and not 13.8 M where
+  few places are kept, worse moves than the patterns tried, the bits it pays; and new there, that it cannot run
+  away. `runs/one-rule/second.py`.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
