@@ -1398,3 +1398,9 @@ item for Tom moved. No new number (R1698).*
 are "a fixed part of the step home has just taken, half of it say", where they were half as wide. The half is an
 example, and the numbers under it are by the half. §5, the table and the state page follow. One chosen number fewer
 among the premises; that there is a fixed part is still put in. No new number (R1698).*
+
+*25 December 2026: the mean of many steps against half the last step, bit for bit (Tom: "Add it to the paper"; under
+R1857 and R1856, whose words stand). §5 "Half the last step" and the first page's table had the mean the better for a
+thing that moves where few places are kept. It is so with every place there, counted in bits: a third of the loss for
+much the same bits a read under all twelve laws, with a strict to and fro the exception. The reason is worked. C5.49
+new, C5.46 and the state page brought to it. No new number (R1698).*
