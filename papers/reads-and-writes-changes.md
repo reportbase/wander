@@ -1139,3 +1139,8 @@ Tom moved. No new number (R1698).*
 *25 December 2026: R1841 (Tom: "yes", to recording it and adding the passage). §2 "What the even count is for", new:
 where a third is possible, any count of 3 or more places right round every read gives the same stage, and the even
 count makes the place across one of the read's own. C2.30 added. No result changed and no new number (R1698).*
+
+*25 December 2026: what no range costs (Tom: "yes, add it to section 5"). §5 "What no range costs", new: the bits a read
+takes to tell a thing with no range given, least at the nexus and 1.65 over a list whose range was known, and little
+more for a known size badly chosen. C5.33 and C5.34 added, two references. No ruling, no result changed and no new number
+(R1698).*
