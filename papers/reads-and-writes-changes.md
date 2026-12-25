@@ -1380,4 +1380,6 @@ premise moved; no new number (R1698).*
 
 *25 December 2026: the bound on the first page (Tom: "Add the bound"; R1857). A paragraph, "Nor can it run away",
 after the loss of a thing that moves; the clause on what is put in says that a ratio under 1 is enough for that and
-nothing picks the half; one table row. The proof was in §5 already, C5.46. No premise moved; no new number (R1698).*
+nothing picks the half; one table row. The proof was in §5 already, C5.46. No premise moved; no new number (R1698).
+Put right right after: the bound holds for any ratio under 2, by a second argument, and the paragraph, the clause and
+the row say so; "a ratio under 1 has a reason" is taken out of §5.*
