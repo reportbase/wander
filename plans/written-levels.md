@@ -655,6 +655,41 @@ paper stands as ruled.
 **Folded in** (25 Dec 2026, Tom: "Rule and record"): not added as offered; the storm is a clause of §4's field passage,
 rewritten as one account under R1810, with C4.34.
 
+## The chain brought up to date a sixteenth time (25 Dec 2026, after BYT run 8)
+
+*Tom: "Update the chain". What moved since the fifteenth update and the rewrite of §4's field passage under R1810, from
+whether the field steps with the rate as a walk would (`plans/byt-plan.md`, run 8): run 6's data, the field and a walk
+of its own shuffled one-second steps, read at one act in 1, 2, 3, 5, 10, 20 and 30 seconds. Held, not ruled; no paper
+text changed.*
+
+| # | Step | What moved |
+| --- | --- | --- |
+| 6 | Each read is throttled to the least K that keeps the level above holding. | Over the read rates, the depth steps as a walk's would at one station: at Fredericksburg the field steps 0.90 a tenth of the rate, as a walk of its own steps does (0.90), near the law's 0.83, though its time in a slot shrinks by 2.6 to 18 a level, not a walk's even 4. The staircase predicted from its median time in a slot was not there (Y2 and Y3 killed). Boulder's field steps 1.27, its storm in each read's second half. |
+
+**The moving parts, now.**
+- **The step with the rate is a walk's at one station.** Over 1.5 decades of the rate the field's slope at
+  Fredericksburg is its walk's, to 0.01; the field sits 0.69 to 1.00 of a level deeper than the walk at every rate. So
+  the step with the rate and the depth at a rate part: the walk gives the first and not the second.
+- **The median time in a slot does not give the steps.** Set against the cycle's time it named the depth near which the
+  cycle settles in runs 5 and 6; it put the steps at the wrong rates here (10 held at one in two seconds where it said
+  it would not).
+- **Local drops scatter.** Even the walk's drop over one or two factors of the rate ranges 0.47 to 0.87 where the law
+  gives 0.58; a test of the step has to take the slope over a span, not a drop between two rates.
+- **Still open.** Why the field's slope is a walk's when its time in a slot is not; one station with no storm; one
+  shuffle; Boulder's 1.27 with its storm.
+- **Thresholds.** The law's step was worked; Y1's band ±0.13 and Y2's and Y3's lines (midway) were choices and said
+  so; the lines fell inside the walk's own scatter, seen only after.
+
+**What the ruled text would need, if this were ruled** (offered, held; not ruled). *Reads and Writes* §4 "Whether K is
+too small is physics' to say" ends its field passage: "Whether the depth steps with the rate as a walk's would, a
+quarter of log₂ 10 for each tenth, is not settled: the steps measured are 0.7 to 1.0." That sentence could become: "At
+one station with no storm in the span, read at one act in one to thirty seconds, the depth steps 0.90 for each tenth of
+the rate, as a walk made of the field's own steps does, though the field's time in a slot does not shrink as a walk's
+does level by level (`runs/byt/byt8.py`)." CLAUDE.md's R1810 clause "Whether a walk's law gives its step with rate is
+open: never say it does, nor that it does not" could become: "A stream's step with rate can be a walk's where its time
+in a slot is not: say so only where it was measured against a walk of the stream's own steps." It would be recorded
+under R1810. That is Tom's to rule; until then the paper stands as ruled.
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous
