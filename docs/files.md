@@ -1,3 +1,17 @@
+*`swing-byte.html` (25 Dec 2026, Tom: "Let's see if this mechanism can create bytes from just rotating the swing").* The
+swing of `swing.html`, touched by nothing, read eight times at K = 2 with home fixed at the middle of its path. Waiting is
+all that turns it. A dark line along the path and round the ring is where it could be by what has been kept; it goes with
+the swing, and each read cuts it. Under them the 256 places from home to what lies across, sixteen to a row, the ones left
+dark, and the bytes made so far, a row each: a full square 1, an open one 0, a pale one not told. Two buttons differ in one
+thing, the wait to the next read. **Set by the place kept**, it is a crossing and as much more or less as brings the middle
+of the line to home, so home halves it and eight reads leave one place: all 256 bytes come out right. **Always the same**,
+a crossing and 1/32, the best there is, eight reads leave 16 of the 256, one row, and never the place in it, since eight
+reads whose waits are set beforehand have 32 edges right round between them. So the byte comes of the keeping and not of
+the going round. Pick any of the 256 and the next eight reads begin there. Checked in the page: 256 of 256 by the place
+kept, 16 left every time by even waits, and the drawn swing on its line in 5,376 drawings. A demonstration, never evidence;
+the pace is put in, steady and known. Account `plans/swing-byte.md`, check `runs/swing-byte/check.py`. Params `waits=even`,
+`byte` (0 to 255), `go=0`; hook `window.__byte`. No text on it, and nothing in the paper was changed.
+
 *`swing.html`, the write added (25 Dec 2026, Tom: "This may be our thesis in one demo", then, of the write being what the page
 lacked, "Add the write").* A second way to run the page; as it was, with home at a top and K put by hand, it draws the same
 (25 states compared, drawing for drawing). With **Home** set to follow the swing it runs the first page's write as it stands

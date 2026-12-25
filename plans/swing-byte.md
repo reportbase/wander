@@ -1,0 +1,55 @@
+# Can a byte be had from a swing that only goes round?
+
+*Working note, 25 December 2026 (Tom: "Let's see if this mechanism can create bytes from just rotating the swing").
+Exact arithmetic, and two parts computed; the swing is made, and nothing here is evidence about the world. Nothing
+ruled, nothing changed in the paper. Script and output `runs/swing-byte/`; shown on `swing-byte.html`.*
+
+## In short
+
+1. **Yes, if what is kept sets the next wait.** Eight reads of a swing that nothing touches leave a byte: all 256 come
+   out, each from one place of 256 alike in weight, and none is named wrong.
+2. **No, by going round alone.** With the waits set beforehand, whatever they are, eight reads leave at best 16 of the
+   256, half a byte. So the swing turns, and it is the keeping that makes the byte.
+3. **What it costs is a steady pace, known beforehand,** to about 3 parts in 100,000 for nine bytes right in ten.
+
+## How it goes
+
+A swing's height and rate go round the pair's ring once a crossing, so waiting turns it, and nothing else has to. Home
+stays where it is, at the middle of the path. A read has K = 2, four places right round. A byte is one of the 256
+places from home to what lies across, and the first read tells which half of the crossing as well, the bit the first
+page leaves out of its counts. So eight reads can tell 512 places right round at most.
+
+*The wait set by the place kept.* Each wait is one crossing, and as much more or less as brings the middle of what is
+left to home. The next read's edge then cuts it in half. After the first, the waits differ from a crossing by 1/16,
+1/32, 1/64, 1/128, 1/256 and 1/512, and whether by more or by less is the bit the read before it left. The eight reads
+take 6.5 to 7.5 crossings. This is R1836's way on: by a move, home at the middle of what the kept places leave
+together, one bit a read, with the swing turned to home in place of home to the swing. No place is stretched.
+
+*Waits set beforehand.* A read has four edges right round and a wait only moves them, so eight reads cut the ring in 32
+places at most: 16 of the 256. Even waits of a crossing and 1/32 reach that, all alike. Doubled waits do no better for
+where the swing is. This is the paper's bound (§5, "What a kept place saves"; claim C5.24), met by a swing.
+
+*Doubled waits tell something else.* Let the swing go from home, and read after 1, 2, 4 … 128 goes. That leaves a byte
+too, of its pace and not of its place (R1832). What is put in there is the known start, and that the goes are alike.
+
+*With K left free,* by the first page's write (R1862, places half as wide as home's last step for the example), a byte
+is told in 6.6 reads on the mean, and nearly always in 5 to 10: a thing near an edge of the 256 takes longer.
+
+## What is put in
+
+- The pace, steady and known. Off by 1 part in 10,000 the byte is right seven times in ten and otherwise the next one;
+  off by 1 in 1,000 it is wrong. A real swing goes a little quicker as it dies down, so its pace would have to be told
+  at the same time.
+- That what is kept sets the wait. What in the world would do that is not said (R1713, R1835, R1849).
+- Sharp reads.
+
+## What it does not say
+
+That the swing holds a byte by itself: the byte is where it was when it was first read, told against home. That these
+bits are writes in the world: they are bookkeeping about a made swing (R1746). Anything new: halving, and the bound on
+cuts, are classical, and there is no number of the series' own (R1698).
+
+## What is left
+
+A measured swing, whose pace drifts as it dies down. PDM run 2 read one (an encoder on a pendulum's arm, 1 kHz, 149
+degrees to 2; Kaheman and others 2022). It would tell how many of the eight bits outlast the drift. Not planned.
