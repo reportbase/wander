@@ -268,3 +268,49 @@ no deeper than the field.
 whole size. That the field's daily variation is tens of nT, larger at low latitudes against a smaller field, is
 classical.
 
+
+## Run 4 plan: does reading more often go deeper? (25 Dec 2026, before the run)
+
+*Tom: "yes", to checking whether ten-a-second data are to be had and planning the read-rate test. Written before
+February's ten-a-second data were fetched; one hour and four hours of 1 March 2025 at Boulder were fetched to learn the
+service's limits, and were not looked at further.*
+
+**The question.** Run 3 found the field's own depth set by its daily range, 11 bits at Boulder and Fredericksburg, and
+the cycle reaching it at one act a second only after about 25 days. If the depth is the range's, reading ten times as
+often lets the cycle reach 11 sooner and no deeper. If the field were a walk, reading ten times as often would put it
+deeper.
+
+**Worked first.** For a walk the settled law gives n* = −¼ log₂ 6 − ½ log₂ σ, and the step per act σ goes as the root of
+the time between acts, so a read r times as often holds ¼ log₂ r bits deeper: 0.83 bits at ten times. (Said in
+conversation first as half a bit a doubling; it is a quarter.) For the cycle, with no miss, depth n comes at 0.405 × 4^n
+acts: at ten acts a second 11 at 1,699,859 acts (47 hours), 12 at 6,799,518 (7.9 days), 13 at 27,198,075, past
+February's 24,192,000. So the writing allows 12 from the eighth day on. To climb from 11 to 12 the cycle needs about 1.2
+× 4^11, five million, holds at 11 without a miss: six days at ten a second. At 12 the slot is ±19 nT, and in February
+the field left one from its middle in a median 8.3 and 9.1 hours (run 3): about 300,000 acts, where holding 12 against
+the climb would need the field to stay twenty million.
+
+**Measured.** `runs/byt/byt4.py`: the field's vector at Boulder and Fredericksburg, February 2025, ten values a second,
+from `geomag.usgs.gov` (variation data, components U, V, W, four-hour requests, the service's limit being 1,296,000
+values a request), its length |B| = √(U² + V² + W²) taken as the field's total intensity, read as a share against its
+median; flagged values take the one before, and a gap of more than a day would be dealt with by an amendment before the
+run, as in run 3. The same series taken every tenth value gives the one-a-second stream. Run 2's cycle on both.
+
+**Predictions:**
+
+- **R1 (sooner).** At ten a second the cycle first reaches 11 by act 3,399,718, twice the no-miss act, at both stations.
+  The factor 2 is a choice; run 3 at one a second took 1.27.
+- **R2 (no deeper).** At ten a second the cycle spends less than one day of acts (864,000) in all at 12 or more, at each
+  station, though the writing allows 12 from the eighth day.
+- **R3 (not a walk).** At ten a second the cycle's mean depth over the month's second half is at least 10.5 and below
+  11.5 at each station. A walk, deeper by 0.83 bits than the field's 11, would be at 11.5 or more.
+- **R4 (the read rate moves only the writing).** The one-a-second stream from the same series reaches 11 no sooner than
+  act 1,699,859, about 20 days, as in run 3; at ten a second the cycle is at 11 or more for a larger share of the second
+  half than at one a second, at each station.
+
+**Kills.** R1: reading more often does not bring the depth sooner. R2 or R3: the field read more often holds deeper than
+its own depth, as a walk would. R4: the two rates hold the same depth, the writing not binding at one a second.
+
+**What it cannot show.** One month, two stations; the length of the variation vector, not the adjusted F of runs 2 and
+3, though at one a second the two agree to within a few nT; a walk is not run beside it, its 0.83 bits being the law's.
+That reading faster finds the same range is close to obvious; what is tested is that the cycle does not read past it.
+
