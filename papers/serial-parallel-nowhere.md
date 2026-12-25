@@ -14066,6 +14066,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The chain brought up to date a seventeenth time** (25 Dec 2026; Tom: "Yes", to updating the chain;
+  `plans/written-levels.md`): after BYT runs 9 to 11 and 5c and FKP run 1; step 6 moved (the sixteenth's walk step was
+  the local bursts'; cleaned the field steps 1.22, most of it where the cycle puts its pivot on a step deeper, 0.89 with
+  the pivot set on the value), steps 7 and 9 moved (every level of the demo finds its K by its own count, a few percent
+  above the searched a level, compounding; one criterion moved by the whole's count holds it at q, set by q and depth
+  alone, a deep nest paying at its parts); two sentences offered for *Reads and Writes* §4, held, not ruled; no paper
+  text changed.
 - **FKP: the found K panel** (25 Dec 2026; Tom: "return to the demo"; "Plan the found K panel"; predictions e43305d;
   `plans/fkp-plan.md`): `nested-levels.html` has a third panel in which every level finds its own K by its own count
   (CFK's staircase), nothing outside the nest. O2 and H1 to H4 held, O1 killed: the found K sits a few percent above the

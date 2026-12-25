@@ -706,6 +706,46 @@ the R1810 clause in CLAUDE.md and the full rule.
 Fredericksburg's 2024 read with local bursts in; cleaned, the field steps 1.22 a tenth of the rate, and walks read so
 step 0.63 to 1.00. §4 and R1810 now say so.
 
+## The chain brought up to date a seventeenth time (25 Dec 2026, after BYT runs 9 to 11 and 5c, and FKP run 1)
+
+*Tom: "Yes" (to "Update the chain?"). What moved since the sixteenth update: Fredericksburg's local bursts found and
+taken out (BYT runs 9 and 10, the check of runs 2 to 4's data, run 5c; R1810's rule), why the cleaned field steps as it
+does with the rate (run 11), and the levels demo's found panel (`plans/fkp-plan.md`, run 1). Held, not ruled; no paper
+text changed.*
+
+| # | Step | What moved |
+| --- | --- | --- |
+| 6 | Each read is throttled to the least K that keeps the level above holding. | The sixteenth update's walk step was the bursts': cleaned, Fredericksburg steps 1.22 a tenth of the rate, not 0.90, and a walk read by the cycle steps 0.63 to 1.00 from one step set to the next (run 10; §4 and R1810 say so). Set on the value at each step deeper, in place of a quarter of the old slot toward it, the cycle steps 0.89 there, near n\*'s 0.78 (run 11): most of the extra step is where the cycle puts its pivot, not the field's time in a slot. At Boulder the same change leaves 1.07 against n\*'s 0.81. At one act a second, cleaned, Fredericksburg settles at 10.05 from 60 days in, not 9.69 (run 5c, C4.32). |
+| 7 | K is handed down: about 1.16√m times the K above, a level. | Every level of the demo's nest can find its K from its own count, with no search and no exact values: it lands a few percent above the searched K at each level (0.95 to 1.09 a step, 1.03 on the mean), which compounds down the nest, to 1.37 at the parts of 2⁸ and 1.45 at the level above them (FKP O1 killed: its 10% line was not worked through the compounding). With one criterion moved by the whole's count, every level takes the same ratio to the one above, and the criterion is the composition law's, set by q and the number of levels alone (0.98 to 1.00 of it; 4·4, 8·8 and 16·16 within 2%). |
+| 9 | Each level throttled to its own limit, the whole holds less often (0.20 to 0.32). | Found, not searched, the whole misses the same: 0.253 to 0.331 at a fifth allowed, within 0.017 of the searched panel's. Handed one criterion, it misses 0.200 exactly; a deep nest so held pays at its parts, about 3.4 times one factor's K at six levels of pairs and 6.2 at eight (the law's 2.5 and 4.3, the staircase's few percent compounding again). |
+
+**The moving parts, now.**
+- **Which way K flows has a working answer in the demo.** The parts' K bounds the levels above (cfk2); the criterion
+  flows down. Handed from the whole's own count, one criterion is enough at any depth, and it is not chosen: it is set
+  by q and the depth. What a nest costs for holding its whole is then paid at the parts, more with every level.
+- **The cycle's own staircase sits a few percent high.** At one level it hardly shows (CFK run 1; FKP's single levels
+  1.04 to 1.10, and 0.95 at 256 parts with a tenth allowed); down a nest it multiplies. A threshold on a nest has to be worked through it.
+- **The field's step with the rate is partly the cycle's.** Where the pivot goes on a step deeper moves the step as
+  much as the field does; which placement is the paper's is settled (run 2's), and the controls are not new cycles.
+  Boulder's step stays above n\*'s with the pivot centred, its storm in the span.
+- **Data first.** A station's unflagged one-second changes over 20 nT are taken as local until another station shows
+  them (R1810); runs 2 to 4's data have one such burst, at Honolulu, and none moves a recorded figure.
+- **Still open.** Why Boulder steps 1.07 with the pivot centred; one station with no storm; what in a thing, if
+  anything, does what the found panel does (R1809: nothing here says a thing does).
+- **Thresholds.** FKP's O1 band (10%) and H3's (15%) were choices; H1 and H2 were worked from the law; O1's was not
+  worked through the compounding, said so in the run's record. Run 11's V1 and V2 lines were
+  carried from runs 9 and 10, choices, and said so.
+
+**What the ruled text would need, if this were ruled** (offered, held; not ruled). *Reads and Writes* §4 "If a thing is
+written in levels", after "the criterion handed down being the whole setting its middles' K.", could add: "In a nest of
+any depth one criterion, moved by the whole's own count, holds the whole at its allowed misses; it is the one the
+composition gives, set by the share allowed and the number of levels alone, and a deep nest so held needs its parts
+finer than scaling every level by one factor (`nested-levels.html`, `runs/fkp/check.mjs`)." And the field passage, after
+"so no one walk measures the step (`runs/byt/byt10.py`).", could add: "Most of the 1.22 is where the cycle puts its
+pivot on a step deeper: set on the value instead, the field steps 0.89, near what its times in a slot give (0.78)
+(`runs/byt/byt11.py`)." Each would take a claims row and be recorded under R1809 and R1810. That is Tom's to rule; until
+then the paper stands as ruled.
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous
