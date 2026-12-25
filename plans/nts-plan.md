@@ -440,3 +440,36 @@ its bounds, and those starts set the law deeper than the cycle, which misses whe
 **What it is not.** One stream; three kinds of surrogate, all unbounded; the order of the steps within a day kept and
 found not to matter, the rest not separated.
 
+
+### Run 7: predictions (25 Dec 2026, Tom: "yes", to the bound test; written and committed before the run)
+
+Run 6 left two places for the humidity's excess of misses over its law: memory longer than a day, or the bound. The
+recorded humidity stays between its least share and saturation (u from 0.082 to 0.5, the nexus), resting at saturation
+in 0.44% of rows, and every surrogate so far added its steps freely round the ring. The reading: where the stream is
+held, still at saturation or turned back at an edge, a slot is left late, so those starts lengthen the law's mean time
+to leave and set the law deeper than the cycle. Two tests, with run 5's law and cycle unchanged.
+
+**A bounded surrogate.** The humidity's 10-minute steps in shuffled order (three shuffles, a new seed), walked from the
+first value and held inside the recorded range, [least, saturation]: a step that would carry it past an edge leaves it
+at the edge, where it rests until a step carries it back. Beside it, the same shuffled steps walked freely round the
+ring, as in runs 5 and 6.
+
+**The law written by nearness to saturation.** On the recorded humidity, the spells of MBM run 3 and run 5 classed
+instead by the humidity's own share, in thirds over the record: the top third nearest saturation. Each third's own mean
+time to leave, T_k, its rate r_k, the average rate R(n) and n_s, as before.
+
+- **B1 (the bound keeps it).** On the bounded surrogate the miss rate over the law's from the mean T is above 1.6 at 20,
+  40 and 80 minutes (mean over the shuffles), as the recorded humidity's was (1.94, 2.22, 3.13).
+- **B2 (free, it goes).** On the same steps walked freely it lies in [0.8, 1.6] at every cadence (mean over the
+  shuffles), as in run 5 (H4).
+- **B3 (the starts near saturation are slow).** At each cadence, at the law's depth n_m, the mean time to leave a slot
+  from starts in the top third is longer than from starts in the bottom third.
+- **B4 (written by nearness, the law meets the cycle).** At each cadence the cycle's miss rate over the rate written by
+  the humidity's thirds, R(m), lies in [0.8, 1.6].
+
+Kills: B1, holding the steps inside the bound does not keep the excess, and it is not in the bound (then in memory
+longer than a day); B2, a script fault, since run 5 found it; B3, the starts near saturation are not the slow ones; B4,
+the law written by where the stream stands does not meet the cycle. B1 and B3 could hold while B4 fails: the bound would
+then carry the excess without thirds of the share being the right classes. Script `runs/nts/nts7.py`, output `run7.txt`;
+the same zip.
+
