@@ -965,3 +965,29 @@ U3 or U4: the bursts did not hold Fredericksburg's cycle down over run 5b's span
 
 **What it bears on.** C4.32's figures for Fredericksburg (mean 9.69, at 11 or more 0.121); any change to it is put to
 Tom.
+
+### Run 5c (25 Dec 2026)
+
+`python3 -I runs/byt/byt5c.py <dir> | diff - runs/byt/run5c.txt`, reproduced by diff, on run 5's files. **U1 to U4 held.
+With its local bursts out, Fredericksburg's cycle at one act a second still settles near 10, the account's depth, but
+higher than run 5b had it: a mean of 10.051 from 60 days in, not 9.689.**
+
+| from 60 days in | mean | at 11 or more | at 10 | at 9 or less | d_day | d_c |
+| --- | --- | --- | --- | --- | --- | --- |
+| Boulder, run 5b | 9.923 | 0.0646 | 0.8191 | 0.1164 | 11 | 10 |
+| Boulder, cleaned | 9.923 | 0.0646 | 0.8191 | 0.1164 | 11 | 10 |
+| Fredericksburg, run 5b | 9.689 | 0.1214 | 0.4694 | 0.4092 | 11 | 10 |
+| Fredericksburg, cleaned | 10.051 | 0.2100 | 0.6378 | 0.1522 | 11 | 10 |
+
+- **U1 held.** Boulder's mean and shares are run 5b's to the printed figure.
+- **U2 held.** d_day is 11 and d_c 10 at both stations.
+- **U3 held.** Fredericksburg's mean rose 0.362, against at least 0.2.
+- **U4 held.** Fredericksburg's share at 9 or less is 0.1522, below half of 0.4092.
+
+**Seen after, not predicted.** Cleaned, Fredericksburg first reaches 11 at act 4,177,639, not 5,278,195; its median
+time to leave a slot at 9 and 10 from its middle is 908 and 398 hours, not 301 and 137; at 8 it is 276, not 513, from
+fewer starts that leave. Its widest day is still 1,073 nT, inside the cleaned stretch, and was not looked at here.
+
+**What it bears on, for Tom.** C4.32 gives Fredericksburg's mean as 9.69 and its share at 11 or more as 0.121, run 5b's
+with the bursts in, and is marked so; cleaned they are 10.05 and 0.210. Its sentence that the cycle settles near 10,
+the account's depth, holds at both stations.

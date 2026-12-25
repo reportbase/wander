@@ -14048,6 +14048,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **BYT run 5c: run 5b on the field cleaned of local bursts** (25 Dec 2026; Tom: "Rerun run 5b"; predictions 46ad20e;
+  `plans/byt-plan.md`): U1 to U4 held. Boulder is as run 5b; Fredericksburg's cycle at one act a second settles at a
+  mean of 10.051 from 60 days in, not 9.689, at 11 or more 0.210 of the time, not 0.121, still near the account's 10.
+  C4.32's Fredericksburg figures put to Tom, not changed.
 - **Runs 2 to 4's data checked for bursts** (25 Dec 2026; Tom: "Check run 4's data"; `plans/byt-plan.md`,
   `runs/byt/bursts.py`): by run 10's line, one-second changes over 20 nT. Run 4's ten-a-second data at Boulder and
   Fredericksburg have none, nor run 2's week at five stations; run 3's Honolulu has one burst, 292 nT for ten seconds on
