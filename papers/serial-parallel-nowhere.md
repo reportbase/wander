@@ -10643,6 +10643,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1867** (25 Dec 2026; Tom, of the wording offered: "yes, record the ruling and add it to section 5"). **Keeping
+  one place of the K costs the quantization loss once. Keeping an amount costs something at every knock. So a kept
+  place outlasts any number of small knocks, if it is wide against them and is settled again at every act; one large
+  knock undoes it. Moving home makes the next read tell something new, and keeping a place makes it stay told.** Added
+  in recording it: it is said of a record. The first page's write keeps only home and its last step, and home is
+  itself an amount, whose knocks are to the write as moves of the thing's are. A reason to keep places and no proof
+  that a write must. On R1836, R1853 and R1748. The gain is classical (Goodall 1948). `plans/place-or-sum.md`,
+  `runs/place-or-sum/check.py`. No new number (R1698).
 - **R1866** (25 Dec 2026; Tom, asked whether to record this wording as a ruling: "yes"). **A beat is for rests
   alone. While a thing goes on without a jump, the order of the places it comes to is enough; with no beat, a rest
   leaves nothing in the record. The beats need not be even, nor their length known.** That a rest leaves nothing is
@@ -15271,6 +15279,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1866 recorded** (25 Dec 2026; Tom: "yes"): *Reads and Writes* §5 "What a beat is for", the first page's row for
   no beat between reads and the open question on a tick; C5.60; the state page; both rules files;
   `plans/one-write.md`.
+- **R1867 recorded** (25 Dec 2026; Tom: "yes, record the ruling and add it to section 5"): *Reads and Writes* §5 "What
+  keeping a place is for" new, after "What a beat is for", and a sentence in the open question on what keeps a write;
+  C5.61; Goodall 1948; the state page; both rules files; `plans/place-or-sum.md`, its source put right.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

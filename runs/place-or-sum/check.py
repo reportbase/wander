@@ -55,3 +55,13 @@ def row(m,T,place,N=20000,n=4):
 print('6. A row of 8 keepers, each the one before doubled: how often the byte comes back to within its own width, kept as sums and as 4 places each')
 for T in (1,10,100,300,1000,10**4,10**6): print(f'   {T:>8d} knocks: sums {row(8,T,False):.3f}, places {row(8,T,True):.3f}')
 print(f'   8 plain copies kept as sums, one knock: off by {e/sqrt(8):.4f}, {log2(sqrt(8)):.1f} bits better than one')
+# 7. a home that is knocked is as one whose thing has moved: only the gap between them is in the write
+def run(seed,on_home):
+    r=random.Random(seed); home=Fr(0); thing=Fr(r.randint(-300,300),1000); step=Fr(1,2); out=[]
+    for _ in range(60):
+        k=Fr(r.randint(-40,40),1000)
+        if on_home: home+=k                                      # a knock to home
+        else: thing-=k                                           # the like move of the thing, the other way
+        w=step/2; d=thing-home; j=d//w; s=w*(j+Fr(1,2)); home+=s; step=abs(s); out.append((j,s,thing-home))
+    return out
+print('7. The first page\'s write, 200 runs of 60 reads: a knocked home and a moved thing give the same record and the same gap in',sum(run(i,True)==run(i,False) for i in range(200)))

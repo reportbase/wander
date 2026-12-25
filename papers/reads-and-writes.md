@@ -2526,6 +2526,35 @@ follow their own answers are old, and control by coarse readings has widths that
 was not found stated, on two searches, summaries only, which is thin (R1806). No new number (R1698;
 `runs/one-write/check.py`; `plans/one-write.md`).
 
+**What keeping a place is for** (R1867). To keep one of the K costs the quantization loss. What does that buy? Set it
+beside keeping an amount, as a comet keeps every push it is given in its speed. Let what is kept be knocked, a little
+at each act. The amount takes in every knock. The place, put back each time to the middle of the place it is in, is
+not changed by any number of knocks that are each under half a place (exact). So it pays the loss once, where the
+amount pays something at every knock.
+
+*How long.* Let the knocks follow a bell, their spread a hundredth of a round. An amount then holds 4.6 bits after one
+knock, 2.9 after ten, and 0.03 after a thousand. Eight places right round (K = 4) hold their 3 bits after a thousand,
+and 2.99 after a million (computed). They have to be wide against the knocks. Under about 3½ knocks wide the amount
+does better, and thirty-two places have lost nearly all after a thousand. Past that a longer wait costs little: the
+best width is 9 knocks for a thousand of them and 14 for a billion.
+
+*It takes the act by act.* Between one putting back and the next the place gathers knocks as an amount does. Eight
+places over a thousand knocks hold their 3 bits if they are put back after each, and under one bit if after every
+fifth. Each putting back brings several beginnings to one end, so something is passed on (R1748).
+
+*Two halves.* Keep a byte in a row of eight, each the one before doubled, which is the handover. A row of amounts goes
+as deep as a row of places at first, and after a thousand knocks it has nothing left, where the places still have it
+after a million (computed). So moving home, or handing over, makes the next read tell something new, and keeping a
+place makes it stay told.
+
+*Its limits.* One knock of half a place or more undoes a kept place, and where such knocks are common it gains next to
+nothing. It is said of a record, whose places stay as they were kept. The first page's write keeps only home and its
+last step, and home is itself an amount: if it is knocked, that is to the write just what a move of the thing's would
+be, and the next reads put it right as they would that (exact). So this is a reason to keep places, and no proof that
+a write must. How knocks come is paint. The gain is well known in passing signals on: a signal cut to steps can be
+made fresh at each station, and gathers no noise (Goodall 1948). Only the reading of which half does which is ours,
+not searched for, and there is no new number (R1698; `runs/place-or-sum/check.py`; `plans/place-or-sum.md`).
+
 **A lean and the next places.** If an answer only leans, can home run away with its places taken from its own step? It
 hangs on whether the lean has a width of its own or goes with the places.
 
@@ -6025,9 +6054,9 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
 **Open questions.** The first are of relation space, the read and the write; the later ones were left by the runs.
 - *What keeps a write.* What a write is has its wording, and making one passes something on and makes nothing new (§4;
   R1746, R1748, R1749). The other party does the keeping in a contact, and in a pull too, apart from the time it takes
-  to arrive; where a record is kept in part it is kept between the two that met (R1750). What does it in general is
-  open (R1664, R1706), and so is how one answer comes to be left when a record is read (§15); what rests on it is
-  provisional (R1713).
+  to arrive; where a record is kept in part it is kept between the two that met (R1750). What keeping a place is good
+  for has its answer (§5; R1867). What does it in general is open (R1664, R1706), and so is how one answer comes to be
+  left when a record is read (§15); what rests on it is provisional (R1713).
 - *What makes the next read start from what is kept* (§5; R1831, R1836, R1845), by a step of home's, each half way
   between the last and the most the thing can move (R1847), or by the handover, which is a stretch. A thing that gains
   and loses in equal parts makes a step that is always the same, as a grain of dust in a plasma does, by an answer
@@ -6346,6 +6375,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Girard, A. (1629). *Invention nouvelle en l'algèbre.* Blaeuw, Amsterdam.
 - Golomb, S. W. (1956). Combinatorial proof of Fermat's "little" theorem. *American Mathematical Monthly* 63(10), 718.
 - Gosset, W. S. ("Student") (1908). The probable error of a mean. *Biometrika* 6(1), 1–25.
+- Goodall, W. M. (1948). Removing the distance limitation in communication. *Engineering and Science* 11(3), March
+  1948. (Read in part.)
 - Goodman, D. J. and Gersho, A. (1974). Theory of an adaptive quantizer. *IEEE Transactions on Communications* 22(8),
   1037–1045. (The abstract read.)
 - Goodman, D. J. and Wilkinson, R. M. (1975). A robust adaptive quantizer. *IEEE Transactions on Communications*

@@ -26,7 +26,7 @@ not, SWB's mixed answer among it. Nothing in the paper was changed.
 keeping one place of the K and not an amount. Small knocks never move a kept place, however many (exact), and a sum gathers every
 one. So the quantization loss is paid once, against something at every knock; the place has to be over about 3½ knocks wide and
 settled again at every act; it does nothing against one large knock. Depth comes from the handing on, and the place makes it
-last. Classical (Shannon's repeaters); ours is only which part of the write does which. A wording offered; the paper unchanged.
+last. Classical (Goodall 1948, of repeaters); ours is only which part of the write does which. R1867, in the paper's §5; of a record, home by itself being an amount.
 
 *`plans/loss.md`, `runs/loss/check.py`* (25 Dec 2026, Tom: "yes, look for the loss"): the comet of `cmt-plan.md` with a share lost at
 each act. Mercury's turning is one: the Sun straightens its long axis mostly at the closest passage (0.87 of it in a third of the

@@ -38,3 +38,4 @@
       10000 knocks: sums 0.004, places 1.000
     1000000 knocks: sums 0.005, places 1.000
    8 plain copies kept as sums, one knock: off by 0.0035, 1.5 bits better than one
+7. The first page's write, 200 runs of 60 reads: a knocked home and a moved thing give the same record and the same gap in 200

@@ -1512,3 +1512,9 @@ the first page's row, and the open question on a tick has two sentences more. No
 said that the pace asks for no middle and the reads do. That is so only of a reader that takes both sides of home to last
 alike. One that sets its waits by how long each side lasted the last time round asks for no middle. C5.59 and the state
 page's line on home follow it.*
+
+*25 December 2026: what keeping a place is for (Tom: "yes, record the ruling and add it to section 5"; R1867). §5 has
+a new passage of that name, after "What a beat is for": a kept place pays the quantization loss once and outlasts
+small knocks, where an amount pays at every one. It is said of a record and not of the first page's home, which is an
+amount. C5.61 and Goodall (1948) are added, and a sentence in the open question on what keeps a write. The first page
+is not changed.*
