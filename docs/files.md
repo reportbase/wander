@@ -64,8 +64,8 @@ streams").* How many of a read's K slots a and b can land in when they come in n
 
 *`plans/salzmann-1962.md` (25 Dec 2026, Tom: "yes, read Salzmann 1962 and check our argument").* The paper R1829, R1830
 and R1842 lean on, read whole: what each of our facts rests on in it; the even count from his Satz 5.5 in a paragraph;
-and R1842's result without his list of planes. Read for a break by a second Claude. A new note for the specialist
-should be made from it before the message goes out.
+and R1842's result without his list of planes. Read for a break by a second Claude. The note for the
+specialist stays as it is (Tom, the same day).
 
 *`plans/odd-count.md` (25 Dec 2026, Tom: "yes, work out what an odd count leaves"; ruled the same day, R1841, in §2
 "What the even count is for").* Any count of 3 or more places right round every read, odd or even, leaves only the
