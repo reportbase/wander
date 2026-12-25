@@ -114,7 +114,9 @@ different reads go together. Then the relation space is the ordinary one, and cr
 
 **What the count and the carrying are for.** With them the moves are turns, by a short check of which lots of moves
 are left in the ordinary relation space. Without the carrying the moves could be every move there is. So the ratios
-do not rest on it, and the Cauchy and "no place is preferred" do. A count of 2 is taken in as well.
+do not rest on it, and the Cauchy does. Nor does any place being carried as near as you like to any other: the moves
+come near all the turns or near every move there is, and either way that follows. (Put right the same day. This
+paragraph had said that "no place is preferred" rests on the carrying.) A count of 2 is taken in as well.
 
 **The cost.** This leans on Salzmann's list, which is long work by others and was read only as two later surveys give
 it. The argument further up does not use the list, and stands beside this one as a check on it.

@@ -14630,6 +14630,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   R1830 and R1841. A few web searches; no new number (R1698).
 - **R1842 recorded** (25 Dec 2026; Tom: "yes, record the ruling and add it to section 2"): *Reads and Writes* §2 "What
   carrying the places along is for", new; C2.31; the rules files. The first page keeps its words.
+- **§2's passages on the read tightened** (25 Dec 2026; Tom: "yes, read section 2 cold and tighten it"): thirteen passages
+  given one head and one order, with four statements put right beside R1829, R1830, R1841 and R1842; the wordings ruled
+  stand (`papers/reads-and-writes-changes.md`, its last note).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

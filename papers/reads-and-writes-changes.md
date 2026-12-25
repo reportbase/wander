@@ -1153,3 +1153,16 @@ premise and no result changed. No new number (R1698).*
 carrying the places along is for", new: where a third is possible the ordinary relation space needs only that reads
 close and that each has a move which keeps it and leaves none of its places where it was; the carrying gives the turns
 and the Cauchy. C2.31 added. No result changed and no new number (R1698).*
+
+*25 December 2026: §2's thirteen passages from "One number" to "Which pairs a third could join" read cold by a second
+Claude and tightened (Tom: "yes, read section 2 cold and tighten it"), and the old and new texts compared by a third.
+A head, "What the two things put in do", now says the question they share, and they stand in its order: what has to be
+said of a third, what the K places give, what comes out, what less leaves. The titles stand. Repeats are said once:
+that reads close and so cross is in "One number", and that an argued result has been read by no mathematician is in
+the head. Put right: any place being carried as near as you like to any other does not rest on the carrying (R1842's
+passage had said that it does); with counts that have no common part of 2 or more the moves are not shown to be all
+the turns (R1841's had said flatly that they are); a place across has to be across both ways where only two reads have
+K steps (R1829's); members at other angles than the quarter turn can be alike, at 60 degrees for one (R1830's); what
+is still open in the table's row for moves that keep the weight alone; and "One place across" says where the stage is
+another and where only the members' names are. The wordings Tom ruled stand. No premise and no number changed
+(R1698).*
