@@ -94,6 +94,19 @@ That the swing holds a byte by itself: the byte is where it was when it was firs
 bits are writes in the world: they are bookkeeping about a made swing (R1746). Anything new: halving, and the bound on
 cuts, are classical, and there is no number of the series' own (R1698).
 
+## Two measured swings (25 December 2026; Tom: "return to the demo")
+
+What the runs on measured swings found is on the page now, beside the made one. "The swing" is Made, an arm, or a string, the last two real recordings read before
+(`plans/swb-plan.md`, recording B of run 1 and the 57.3 cm string of run 3). It is a demonstration of those runs, found after the fact, and no test.
+
+- *What changes.* The pace is no longer known. The reader has only the crossings just gone, and has to take something to be the same again: the last crossing, the last two, one for each side of home, or the
+  last four, each round changing as the last one did. That is put in, and the three buttons are the three choices.
+- *What is seen.* The dark line goes at the pace told and the swing at its own, so they part. A wrong bit is struck through, and the place the swing was truly at is outlined. The recording's own figure gives, for every crossing,
+  the bits a byte begun there has right at least half the time, over 24 places in it and in the two crossings either side. On the arm the last four do far better than the last one from 90 degrees down to 20. Past 90 they do better too, but waits always the same do as well there. On the string they do worse than the last two by side.
+- *What the drawing puts in.* Between two crossings of home the swing is drawn as going on evenly, since the page has only the times. A read asks only the side of home, so no read uses that.
+- *Checked.* The page's reader names the same middle miss as the run's in all twelve settings (`node runs/swb/page-check.mjs`, on what `runs/swb/page.py` writes). With the string's recording itself read, and not its crossing times,
+  the last two by side miss by 4.2 and not 4.8: that is the camera's roughness.
+
 ## What is left
 
 A measured swing, whose pace drifts as it dies down. PDM run 2 read one (an encoder on a pendulum's arm, 1 kHz, 149
