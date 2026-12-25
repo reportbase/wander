@@ -208,3 +208,11 @@ holds; six were not in the paper's references and now are, with Kellogg.
 | Blakely 1995 | a review, as it cites the book | Upward continuation | as cited; the book itself not opened for this |
 
 No premise and no number changed (R1698).
+
+## Salzmann 1962
+
+25 December 2026 (Tom: "yes, read Salzmann 1962 and check our argument"). Read whole, in Göttingen's open scan. The
+theorem the first page leans on is proved there (Hauptsatz 4.3), and so are the smaller facts used with it. One of our
+"not found stated" was stated there (Satz 5.5) and is put right. `plans/salzmann-1962.md` has the account.
+
+No premise and no number changed (R1698).

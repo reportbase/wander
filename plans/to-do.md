@@ -13,14 +13,18 @@ commit a paper or a book scan; give the file to a session instead.
 - [ ] **Send the K note to a specialist** (`papers/k-note.pdf`, two pages since 25 December, for any count, R1841).
   The paper's first page rests on it (R1830), and no mathematician has read it. Ask
   **Rainer Löwen** first (Technische Universität Braunschweig): he wrote a survey of Salzmann's work, on which the
-  note's facts rest, and published on neighbouring planes in April 2025. *What a reply settles:* whether a step is
+  note's facts rest, and published on neighbouring planes in April 2025. **Wait for a new note** (25 December): the
+  even count is a line away from a theorem of 1962, and the rest can be argued without the list the present note leans on
+  (`plans/salzmann-1962.md`). *What a reply settles:* whether a step is
   wrong, and whether the theorem is known. The long version (`papers/k-note-long.pdf`) and the older
   crossing note need not go with it.
 - [ ] **Get *Compact Projective Planes*** (Salzmann, Betten, Grundhöfer, Hähl, Löwen, Stroppel; de Gruyter 1995), by
   a library loan. The parts wanted are the chapter on planes of dimension two (Chapter 3) and the pages
   around 63.8. *What it settles:* the note leans on the list of planes in §§34–37, which was read only as two later
-  surveys give it.
-- [ ] **Get Salzmann 1962**, "Kompakte zweidimensionale projektive Ebenen", *Mathematische Annalen* 145, 401–428,
+  surveys give it. Less pressing since 25 December, when a way without the list was found; it would still tell
+  whether our statement is known.
+- [x] **Get Salzmann 1962** (25 December 2026: found open at Göttingen and read whole; the theorem holds as used,
+  `plans/salzmann-1962.md`), "Kompakte zweidimensionale projektive Ebenen", *Mathematische Annalen* 145, 401–428,
   doi:10.1007/BF01471086 (28 pages, in German, which is no trouble). The theorem R1829
   and R1830 rest on is proved there.
 

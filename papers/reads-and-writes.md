@@ -704,7 +704,7 @@ between them. It is a clause made smaller and not one saved, so the first page k
 searches did not find it stated (`plans/near-places.md`, `runs/near-places/check.py`).
 
 *Crossing names the ratios* (R1829). That reads crossing name the ratios need not be put in. Not every continuous
-plane of reads is of that kind, but by a theorem of Salzmann's (1975, p. 217) one is, if its moves carry any place to
+plane of reads is of that kind, but by a theorem of Salzmann's (1962, 4.3) one is, if its moves carry any place to
 any other. So it has to be shown, with no use of the ratios, that they do. This passage shows it, and so do "The K
 places in place of the clause" and "What the even count is for", each from something different put in. Here the K
 steps are asked of two reads only, those about c and about a, for one K of 2 or more. It is put in besides that on
@@ -755,8 +755,10 @@ So the read rests on two things, a possible third and the K places. The cost is 
 read and not only of those between members, which the twisted band shows is needed (below). That they end at a place
 which has the home as its own end is put in and no longer comes out. And the choice of K stays the thing's. For a pair
 alone the K places give only the change of names, and mixture is the third's ("Which pairs a third could join",
-below). Argued. Two web searches did not find it stated; planes other than the ordinary one can have what lies across
-be a read for every home, so that by itself would not do (`plans/k-for-across.md`, `papers/k-note-long.pdf` in
+below). Argued. That a plane where every read is the axis of a move is the ordinary one is a theorem of Salzmann's
+(1962, 5.5, said there of centres), so for the ordinary relation space the argument could stop where each read is shown to be an axis; the step from the K
+places to that was not found stated in two web searches. Planes other than the ordinary one can have what lies across
+be a read for every home, so that by itself would not do (`plans/k-for-across.md`, `plans/salzmann-1962.md`, `papers/k-note-long.pdf` in
 standard terms, `runs/k-for-across/check.py`).
 
 *What the even count is for* (R1841). K steps to what lies across and K more home make 2K places right round. Where a
@@ -5575,9 +5577,10 @@ order, the map from the records and the checklist of what must survive are in `p
   Matematicheskaya* 25, 499–530. (Not opened; as Bruin and Kalle 2014 give it, from its Hungarian printing of
   1964.)
 - Roy, W. (1785). An account of the measurement of a base on Hounslow-Heath. *Philosophical Transactions* 75, 385–480.
+- Salzmann, H. (1962). Kompakte zweidimensionale projektive Ebenen. *Mathematische Annalen* 145, 401–428. (Read whole.)
 - Salzmann, H. R. (1969). Geometries on surfaces. *Pacific Journal of Mathematics* 29(2), 397–402. (Read whole.)
 - Salzmann, H. (1975). Homogene kompakte projektive Ebenen. *Pacific Journal of Mathematics* 60(2), 217–234. (Pages 217
-  to 223 read. The case used here is stated on p. 217 as known.)
+  to 223 read. The case used here, proved in the paper of 1962, is stated on p. 217 as known.)
 - Sanov, I. N. (1957). On the probability of large deviations of random variables. *Matematicheskii Sbornik* 42(84),
   11–44.
 - Schrödinger, E. (1944). *What Is Life? The Physical Aspect of the Living Cell.* Cambridge: Cambridge University Press.

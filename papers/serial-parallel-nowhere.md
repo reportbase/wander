@@ -14727,6 +14727,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **The physics paper's last from memory looked up** (25 Dec 2026; Tom: "yes, look up the two in the physics paper"): the
   list of what is in print about a pull carried up, and the double layer. All hold; the double layer's 4π is a choice of
   unit (Kellogg 1929). `plans/references-check.md`, its last section.
+- **Salzmann 1962 read whole** (25 Dec 2026; Tom: "yes, read Salzmann 1962 and check our argument"): the theorem R1829
+  and R1830 rest on is proved there (4.3). For an even count the last step is his (5.5), which we had as not found
+  stated. A way to R1842's result without his list of planes is written out, read for a break by a second Claude; its
+  wording is Tom's to rule on. `plans/salzmann-1962.md`.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

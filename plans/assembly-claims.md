@@ -60,7 +60,7 @@ Smaller claims, in the order of the paper.
 | The rest of the prime readings (R1776 to R1799) | §6a | Only the first reading (R1775) was searched for |
 | Declared and named: the dual vantage declares the length alone | §6, R1786 | Not searched |
 | The steps from what lies across to every place reached, so that Salzmann's theorem holds | §2, R1829 | A thin search: six web searches, one paper read in part, no book (`plans/crossing-source.md`) |
-| The ordinary relation space from K places on every read, from any count of 3 or more, and from a move on every read that keeps none of its places | §2, R1830, R1841, R1842 | A thin search: five web searches in all; Salzmann's list read as two later surveys give it (`papers/k-note.pdf`) |
+| The ordinary relation space from K places on every read, from any count of 3 or more, and from a move on every read that keeps none of its places | §2, R1830, R1841, R1842 | A thin search: five web searches in all; Salzmann's list read as two later surveys give it (`papers/k-note.pdf`). For an even count only the step from the K places to an axis is claimed: the rest is Salzmann 1962, 5.5 (`plans/salzmann-1962.md`) |
 | Contact as one time round | Part III | A thin search |
 | The chord against the arc as the test of a record kept in part | Part III | Two searches |
 | The four sizes as one fact | Part III | Two searches |
