@@ -13773,6 +13773,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **BYT run 1, a measured stream that holds a byte: Y1, Y2, Y3 held** (25 Dec 2026; Tom: "yes", to planning the search
+  for a measured stream that holds a byte; `plans/byt-plan.md`, `runs/byt/byt.py`, `run1.txt`; predictions committed
+  first, d3deb2d): a byte needs a stream moving less than 6 × 10⁻⁶ of its stage per act; no stream in the Jena file
+  does, the pressure the steadiest at 6.24 bits by its law; the share of the potential temperature against the
+  temperature, the station's formula, cancels the temperature and holds 7.06 bits, deeper than the pressure by the law's
+  gap (cycle 1.08, law 1.11); about a sixth of its movement per act is the station's rounding; each cycle 0.13 to 0.29
+  below its law; held, not ruled.
 - **R1810 extended: the humidity's spells are of where it stands** (25 Dec 2026; Tom, of the sentence offered in the
   chain's ninth update, "yes"): §4 "Whether K is too small is physics' to say" adds that on the relative humidity at
   Jena the spells are of where the stream stands, the law so written meeting the cycle at 10 to 40 minutes; C4.28;

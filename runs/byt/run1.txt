@@ -1,0 +1,7 @@
+stream                  rms step    n_m  depth less n_m
+pressure / median       5.28e-05  6.238  5.982   -0.256
+Tpot / median           2.78e-04  5.171  4.985   -0.186
+air density / median    2.90e-04  5.026  4.900   -0.126
+Tpot / T_K              1.60e-05  7.352  7.058   -0.294
+Tpot/T_K less pressure: cycle +1.076, law +1.114
+Y1 held Y2 held Y3 held
