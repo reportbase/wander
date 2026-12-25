@@ -23,7 +23,7 @@ holds: title, controls and figures, no text.
 | --- | --- | --- |
 | **Put in 1.** A third is possible; of a pair, every mixture of a and b is again a way they stand | `two-swings.html`, new today | yes: a pull that is not in proportion |
 | **Put in 2.** K places, alike, on every read | `swing.html`, `k-capacity.html`, `k-chord.html` | no. **To make, 3** |
-| **Put in 3.** The write: a place kept, home gone to its middle, the next places no wider than that step | `follow.html`; `no-end.html` for a slider | in part: K held beside it. The step rule itself cannot be broken there. **To make, 2** |
+| **Put in 3.** The write: a place kept, home gone to its middle, the next places no wider than that step | `follow.html`; `no-end.html` for a slider | yes: the places twice as wide as the step; K held |
 | **Put in 4.** The 1 is a length | `read-back.html` | yes: the length not given, or given wrong; the two moved without the drawing |
 | What lies across; any two reads cross in one place | `reads-cross.html` | yes: none negative, the triangle alone |
 | No place is preferred | `any-centre.html` | yes: the two buckets' rule |
@@ -50,7 +50,7 @@ concepts of the papers."):
    R1784, R1786, R1766, R1613). You draw a path. Only how each piece stands to the one before is kept. It comes back, but turned any way, in any place, at any size and in either of a mirror's two, and all of them leave the same
    record. Give the 1 a length and it has one size; give it a wrong one and every amount is off by the same factor, with the shape as
    it was. Taken away: the length; the key.
-2. **The write, broken** (put in 3; R1857, R1860, R1862), a control on `follow.html`: the next places half as wide as home's last
+2. *Made, 25 December: section 7 below.* **The write, broken** (put in 3; R1857, R1860, R1862), a control on `follow.html`: the next places half as wide as home's last
    step, as wide, or twice as wide. At twice a thing that holds still need never be closed in on, and with K the nearest whole
    number it stays at 2 from about 1.6 on.
 3. **Places cut another way** (put in 2; R1850), a control on `swing.html`: the K places cut even along the path, or by a density that agrees with the
@@ -188,3 +188,24 @@ independent is Kac's; only the reading is the paper's.
 
 **Checked.** What the page holds at each K against sinc²(π/2K), the product of cos², and the lines measured against the ring: alike to 15 places. The cuts at a third and a tenth against 60,000 things put at random:
 within 0.006. `npm test` was not run.
+
+## 7. The write, broken (`follow.html`)
+
+Tom, asked whether to build it next: "yes". The page was there, with the half alone.
+
+**What it shows.** Home follows a thing on a ring. The next read's places can be half as wide as the step home has just taken, as wide, or twice as wide.
+
+- **Half as wide:** K climbs while the thing holds still and drops when it moves. A thing that holds still is told to 0.00024 of the way round by the sixth read, in the middle case, met from K = 2.
+- **As wide,** the most the clause allows: it still closes in, more slowly, to 0.0027 by the sixth.
+- **Twice as wide:** K never grows again, whatever place is kept (exact). A thing that holds still is never closed in on, and home goes to and fro by half a place for ever.
+
+The lower figure tries seventeen widths at once, from a quarter of the step to two and a quarter, over 24 reads. For a thing that holds still every row up to 1.5 goes on filling, the last of them slowly, and
+every row from 1.625 stays empty. The paper puts the line at twice the step, and at 1.6 where K is the nearest whole number, as here: places come out at most 1.25 times as wide as asked (§5, "A part that is not fixed").
+With a thing that moves the same rows are part full or empty.
+
+**What it does not show.** That home can run away without end. On a ring K is 2 at the least, so all that is seen is K falling, to 2 once a move is large enough, and never growing. Nor that the half is best, or that anything in the world keeps the clause
+(R1855, R1860, R1862). The thing's moves are made up.
+
+**Checked.** `runs/write-broken/check.py` goes by whole fractions where the page goes by floating numbers: the still thing's figure is alike to 2 parts in a million by the sixth read and 1 in 1,000 by
+the tenth. Past that the page draws a still thing's finer digits at random, as it always has. For moves by a bell the page's loss is 0.0217 of what the move takes at the half and 0.1014 at the whole step, as
+`runs/any-part/check.txt` has it. `npm test` was not run.

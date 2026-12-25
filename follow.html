@@ -40,8 +40,10 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
 .seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
 .seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
 .figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
-.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; } .duo.one { grid-template-columns: minmax(0, 480px); }
-@media (max-width: 640px) { .duo { grid-template-columns: 1fr; } h1 { font-size: 25px; } .figure { padding: 10px; } }
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+/* on a narrow screen the ring comes first, then the controls, then every width at once, and the ring with K held last */
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } .duo { display: contents; } h1 { font-size: 25px; } .figure { padding: 10px; } .controls { order: 1; } #cardAll { order: 2; } .duo > :last-child { order: 3; } }
+#all { cursor: pointer; }
 .figure svg { display: block; width: 100%; height: auto; }
 .duo .figure { display: flex; flex-direction: column; gap: 14px; }
 .figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
@@ -58,17 +60,17 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
 
   <div class="controls">
     <div class="ctl"><span id="lt">The thing</span><div class="seg" id="segT" role="group" aria-labelledby="lt"></div></div>
-    <div class="ctl"><span id="lw">The next read's places</span><div class="seg" role="group" aria-labelledby="lw">
-      <button type="button" id="bStep" aria-pressed="true">Half as wide as home's last step</button><button type="button" id="bHeld" aria-pressed="true">K held</button></div></div>
-    <div class="ctl"><span id="lk">K held at</span><div class="seg" id="segK" role="group" aria-labelledby="lk"></div></div>
+    <div class="ctl"><span id="lw">The next read's places, by home's last step</span><div class="seg" id="segF" role="group" aria-labelledby="lw"></div></div>
+    <div class="ctl"><span id="lk">Beside it, K held at</span><div class="seg" id="segK" role="group" aria-labelledby="lk"></div></div>
     <div class="ctl"><span id="lr">Reads</span><div class="seg" role="group" aria-labelledby="lr">
       <button type="button" id="bPlay">Go on</button><button type="button" id="bOne">One read</button><button type="button" id="bNew">Begin again</button></div></div>
   </div>
 
   <div class="duo">
-    <div class="figure"><svg class="ring" id="ring0" viewBox="28 28 344 344" tabindex="0" role="slider" aria-valuemin="0" aria-valuemax="100" aria-label="The thing on the ring, each next read's places half as wide as home's last step. Arrow keys move the thing"></svg><svg id="past0" role="img" aria-label="The reads so far: above, the thing as a dot in the place that was kept; below, K, a line for each doubling"></svg></div>
+    <div class="figure"><svg class="ring" id="ring0" viewBox="28 28 344 344" tabindex="0" role="slider" aria-valuemin="0" aria-valuemax="100" aria-label="The thing on the ring, each next read's places set by home's last step. Arrow keys move the thing"></svg><svg id="past0" role="img" aria-label="The reads so far: above, the thing as a dot in the place that was kept; below, K, a line for each doubling"></svg></div>
     <div class="figure"><svg class="ring" id="ring1" viewBox="28 28 344 344" tabindex="0" role="slider" aria-valuemin="0" aria-valuemax="100" aria-label="The same thing on the ring, K held. Arrow keys move the thing"></svg><svg id="past1" role="img" aria-label="The reads so far with K held: above, the thing as a dot in the place that was kept; below, K, a line for each doubling"></svg></div>
   </div>
+  <div class="figure" id="cardAll"><svg id="all" tabindex="0" role="slider" aria-valuemin="0.25" aria-valuemax="2.25" aria-label="Every width at once, a row for each: at its start the step home took, pale, and under it a place of the next read. Along the row its first reads, each square as full as home is near the thing. Rows whose places are too wide stay empty. A press on a row takes its width, and the arrow keys go from row to row"></svg></div>
 </main>
 
 <script src="divider.js"></script>
@@ -81,6 +83,13 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   // home goes to the middle of that place; and the next read's places are half as wide as the step home has just taken.  Home and
   // its last step are all that is kept, and nothing of the thing's is told to it: not how it moves, nor how far.
   //
+  // THE WRITE, BROKEN (the same day; Tom: "we need show the claims of the paper with demos like this.", and "yes" to this one; plans/claim-demos.md, 7).
+  // The half is an example.  The clause is that the places are no wider than the step (R1862), and any line under twice the step serves.  So the width can be
+  // changed: as wide as the step, and it still closes in, more slowly; twice as wide, and it is broken: K never grows again, and home goes to and fro about a
+  // thing that never moves.  The lower figure tries seventeen widths at once, from a quarter of the step to two and a quarter, on the thing chosen.  K is the nearest whole number,
+  // which gives places up to 1.25 times as wide as asked, so it breaks from 1.6 on and not from 2 (the paper, "A part that is not fixed").  On a ring K is 2 at
+  // the least, so home cannot be seen to run away without end: what is seen is K falling, to 2 once a move is large enough, and never growing.
+  //
   // Beside it the same thing, at the same reads, with K held: home goes to the middle of the place kept there too, and that is
   // all, so it is told no finer than its places are (the paper's row "The last place alone kept, and nothing stretched").
   //
@@ -92,26 +101,34 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var q = new URLSearchParams(location.search);
   var wrap = function (x) { return x - Math.floor(x + 0.5); };          // to within half a round either way
-  var state = { thing: 'rest', T: 0.3, at: 0.3, held: 8, on: false, hand: false };   // T: where the thing is; at: where it was at the last read
+  var WIDTHS = [[0.5, 'Half as wide'], [1, 'As wide'], [2, 'Twice as wide']];
+  var state = { thing: 'rest', f: 0.5, T: 0.3, at: 0.3, held: 8, on: false, hand: false };   // T: where the thing is; at: where it was at the last read
   var ways = [way(), way()];
   // d: from home to the thing, held by itself so that it stays as fine as the places are; h: home, for the drawing; past: the reads
   function way() { return { d: 0, h: 0, K: 2, past: [], was: null }; }
 
   // ── ONE READ ──
   // d is where the thing is from home. Only which place it is in is used: everything after that line is made from home's own step.
-  function read(w, moved, free) {
+  // f: how wide the next places are, by that step; none, and K is held
+  function read(w, moved, f) {
     var s = 1 / (2 * w.K), d = wrap(w.d + moved), i = Math.max(-w.K, Math.min(w.K - 1, Math.floor(d / s)));
     var step = (i + 0.5) * s;
     w.was = { h: w.h, K: w.K, i: i, step: step };
     // the thing's place has no last digit, and a number here has: finer ones are drawn as the places come to need them
     w.d = d - step + (Math.random() - 0.5) * s * Math.pow(2, -30);
     w.h = w.h + step;
-    if (free) w.K = Math.min(MOST, Math.max(2, Math.round(1 / Math.abs(step))));
+    if (f) w.K = Math.min(MOST, Math.max(2, Math.round(1 / (2 * f * Math.abs(step)))));
     return i; }
   function bell(m) { return m * Math.sqrt(-2 * Math.log(1 - Math.random())) * Math.cos(2 * Math.PI * Math.random()); }
   function next() { return state.thing === 'small' ? bell(1 / 60) : state.thing === 'large' ? bell(1 / 14) : state.thing === 'rest' ? (Math.random() < 0.1 ? bell(1 / 6) : 0) : 0; }
+  // every width at once: 400 of the thing, set evenly round the ring and none on an edge, each met from K = 2; how far off home is after each read, in the middle case
+  var ROWS = 17, READS = 24, MANY = 400, every = [];
+  function width(r) { return 0.25 + r / 8; }
+  function tryAll() { every = []; for (var r = 0; r < ROWS; r++) { var ws = [], row = [], j, k; for (j = 0; j < MANY; j++) { ws.push(way()); ws[j].d = (j + 0.5) / MANY - 0.5; }
+      for (k = 0; k < READS; k++) { ws.forEach(function (w) { read(w, k ? next() : 0, width(r)); }); row.push(ws.map(function (w) { return Math.abs(w.d); }).sort(function (a, b) { return a - b; })[MANY >> 1]); }
+      every.push(row); } }
   function readAll() { var moved = wrap(state.T - state.at); if (Math.abs(moved) < 1e-13) moved = 0; state.at = state.T;
-    ways.forEach(function (w, n) { read(w, moved, n === 0); w.h = state.T - w.d; w.past.push({ T: state.T, lo: w.was.h + w.was.i / (2 * w.was.K), wide: 1 / (2 * w.was.K), K: w.was.K }); if (w.past.length > N) w.past.shift(); }); }
+    ways.forEach(function (w, n) { read(w, moved, n === 0 && state.f); w.h = state.T - w.d; w.past.push({ T: state.T, lo: w.was.h + w.was.i / (2 * w.was.K), wide: 1 / (2 * w.was.K), K: w.was.K }); if (w.past.length > N) w.past.shift(); }); }
 
   // ── THE DRAWING ──
   var C = 200, R0 = 122, W = 52, RH = R0 - W / 2 - 15;
@@ -133,7 +150,7 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
     o.push(edges(h1, w.K, v ? e : 1), NEXUS);
     if (v && t > 0) { var lo = h0 + v.i / (2 * v.K), hi = lo + 1 / (2 * v.K), c = (lo + hi) / 2, half = Math.max(0.0015, (hi - lo) / 2 - 0.006);
       o.push('<path d="' + arc(c - half, c + half, R0 + W / 2 + 11) + '" fill="none" stroke="' + css('--fg') + '" stroke-width="7" stroke-linecap="round" opacity="' + f1(1 - 0.6 * e) + '"/>');
-      // the step home has taken: the new places are half as wide
+      // the step home has taken, by which the new places are as wide as they are
       if (e > 0) o.push('<path d="' + arc(h0, h, RH) + '" fill="none" stroke="' + css('--line') + '" stroke-width="6"/>'); }
     var z = pt(h, RH), x = pt(state.T, R0);
     o.push('<path d="M200 200L' + P(h, RH) + '" stroke="' + css('--fg') + '" stroke-width="3" stroke-linecap="round"/><circle cx="200" cy="200" r="5" fill="' + css('--fg') + '"/><circle cx="' + f1(z[0]) + '" cy="' + f1(z[1]) + '" r="9" fill="' + css('--panel') + '" stroke="' + css('--fg') + '" stroke-width="3"/>');
@@ -152,6 +169,15 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
     if (u > 3) for (i = 1; i <= most; i++) o.push('<path d="M0 ' + f1(Y + L - u * i) + 'H' + X + '" stroke="' + css('--panel') + '" stroke-width="1.5"/>');
     o.push('<path d="M0 ' + (Y + L) + 'H' + X + '" stroke="' + css('--line') + '" stroke-width="1.5"/>');
     var s = $('past' + n); s.setAttribute('viewBox', '0 0 ' + X + ' ' + (Y + L + 2)); s.innerHTML = o.join(''); }
+  // a square is empty where home is no nearer than K = 2 leaves it, a sixteenth of the way round in the middle case, and full twelve halvings under that
+  var CELL = 16, GAP = 3, LEFT = 118, AW = 860, UNIT = 44;
+  function drawAll() { if (!every.length) return; var o = '', ring = '', slim = $('all').parentNode.clientWidth < 560; AW = slim ? 420 : 860; LEFT = slim ? 70 : 118; UNIT = slim ? 26 : 44; var w = (AW - LEFT) / READS;
+    for (var r = 0; r < ROWS; r++) { var y = r * (CELL + GAP) + 3, f = width(r), on = Math.abs(f - state.f) < 1e-9;
+      if (on) ring = '<rect x="1" y="' + (y - 2.5) + '" width="' + (AW - 2) + '" height="' + (CELL + 5) + '" rx="4" fill="none" stroke="' + css('--fg') + '" stroke-width="2"/>';
+      o += '<rect x="6" y="' + (y + 2) + '" width="' + UNIT + '" height="5" fill="' + css('--line') + '"/><rect x="6" y="' + (y + 9) + '" width="' + f1(UNIT * f) + '" height="5" fill="' + css('--fg') + '"/>';
+      for (var k = 0; k < READS; k++) { var h = CELL * Math.max(0, Math.min(1, Math.log2(1 / 16 / Math.max(1e-300, every[r][k])) / 12)), x = LEFT + k * w;
+        o += '<rect x="' + f1(x) + '" y="' + y + '" width="' + f1(w - 2.5) + '" height="' + CELL + '" fill="' + css('--faint') + '"/><rect x="' + f1(x) + '" y="' + f1(y + CELL - h) + '" width="' + f1(w - 2.5) + '" height="' + f1(h) + '" fill="' + css('--fg') + '"/>'; } }
+    $('all').setAttribute('viewBox', '0 0 ' + AW + ' ' + (ROWS * (CELL + GAP) + 4)); $('all').innerHTML = o + ring; $('all').setAttribute('aria-valuenow', state.f); }
   function draw(t) { drawRing(0, t); drawRing(1, t); }
   function pasts() { drawPast(0); drawPast(1); }
 
@@ -181,23 +207,25 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
 
   function press(seg, v) { [].forEach.call(seg.children, function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === String(v))); }); }
   function choice(seg, list, set) { list.forEach(function (c) { var b = document.createElement('button'); b.type = 'button'; b.dataset.v = c[0]; b.textContent = c[1]; b.addEventListener('click', function () { set(c[0]); }); seg.appendChild(b); }); }
-  function setThing(v) { state.thing = v; press($('segT'), v); }
+  function setThing(v) { state.thing = v; press($('segT'), v); tryAll(); drawAll(); }
+  function setWidth(f) { state.f = f; press($('segF'), f); drawAll(); }
   function setHeld(K) { finish(); state.held = K; press($('segK'), K); ways[1].K = K; ways[1].was = null; if (state.on) begin(); draw(1); }
   function again() { finish(); ways = [way(), way()]; ways[1].K = state.held; ways.forEach(function (w) { w.d = wrap(state.T); w.h = state.T - w.d; }); state.at = state.T; pasts(); draw(1); if (state.on) begin(); }
-  choice($('segT'), THINGS, setThing); choice($('segK'), KS.map(function (K) { return [K, K]; }), setHeld);
+  choice($('segT'), THINGS, setThing); choice($('segF'), WIDTHS, setWidth); choice($('segK'), KS.map(function (K) { return [K, K]; }), setHeld);
   $('bPlay').addEventListener('click', function () { run(!state.on); });
   $('bOne').addEventListener('click', function () { if (state.on) run(false); finish(); begin(); });
   $('bNew').addEventListener('click', again);
-  // which of the two is shown; one always is
-  [['bStep', 'bHeld', 0], ['bHeld', 'bStep', 1]].forEach(function (w) { $(w[0]).addEventListener('click', function () { var on = this.getAttribute('aria-pressed') !== 'true', other = $(w[1]).getAttribute('aria-pressed') === 'true'; if (!on && !other) return;
-    this.setAttribute('aria-pressed', String(on)); var duo = document.querySelector('.duo'); duo.children[w[2]].style.display = on ? '' : 'none'; duo.classList.toggle('one', !(on && other)); }); });
+  $('all').addEventListener('click', function (e) { var m = this.getScreenCTM(), r = Math.floor(((e.clientY - m.f) / m.d - 1) / (CELL + GAP)); setWidth(width(Math.max(0, Math.min(ROWS - 1, r)))); });
+  $('all').addEventListener('keydown', function (e) { var d = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key]; if (d) { setWidth(Math.max(width(0), Math.min(width(ROWS - 1), state.f + d / 8))); e.preventDefault(); } });
+  window.addEventListener('resize', drawAll);
 
-  setThing(THINGS.some(function (t) { return t[0] === q.get('thing'); }) ? q.get('thing') : 'rest');
+  var f0 = +q.get('wide'); f0 = f0 ? width(Math.max(0, Math.min(ROWS - 1, Math.round((f0 - 0.25) * 8)))) : 0.5;
+  setWidth(f0); setThing(THINGS.some(function (t) { return t[0] === q.get('thing'); }) ? q.get('thing') : 'rest');
   state.held = KS.indexOf(+q.get('K')) >= 0 ? +q.get('K') : 8; press($('segK'), state.held); again();
   // it opens part way through, so that the first look shows what has been going on
   for (var i = 0; i < N; i++) { state.T += next(); readAll(); }
   pasts(); draw(1); run(!calm && q.get('go') !== '0');
-  window.__follow = { state: state, ways: function () { return ways; }, read: read, way: way, wrap: wrap, bell: bell, put: put, run: run, one: function () { finish(); begin(); finish(); draw(1); }, again: again };
+  window.__follow = { state: state, ways: function () { return ways; }, read: read, way: way, wrap: wrap, bell: bell, put: put, run: run, one: function () { finish(); begin(); finish(); draw(1); }, again: again, setWidth: setWidth, setThing: setThing, every: function () { return every; }, width: width };
 })();
 </script>
 </body>
