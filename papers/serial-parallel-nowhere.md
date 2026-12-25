@@ -11039,6 +11039,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   minutes, where one mean time to leave over all starts puts it 0.14 to 0.29 bits too deep; the temperature's spells,
   the bound and the order within a day were each tested and do not carry it (NTS runs 5 to 7, `plans/nts-plan.md`). §4,
   C4.28; CLAUDE.md's R1810 line and the full rule extended. No new number (R1698).
+  Extended 25 Dec 2026 (Tom, of the sentence offered in the chain's tenth update, "Add and record"): a measured stream
+  holds a byte; the Earth's total field, read once a second against its own size at Fredericksburg, Honolulu and
+  Boulder, stays inside a byte's slot through a week with a storm, and the cycle's depth there is set by how long it has
+  written, 9 at the week's end; near the auroral zone, at Sitka and College, the field moves more than a byte's slot
+  within an hour and the cycle loses the byte for 32 to 34 hours (BYT run 2, `plans/byt-plan.md`). §4, C4.29;
+  CLAUDE.md's R1810 line and the full rule extended. No new number (R1698).
 - **R1809** (24 Dec 2026; Tom: "what if every relation space needs a reader that writes it.  every read is throttled to
   a k so that j is not distorted more than allowed by the aggregation.", offered 23 Dec and held; of the split offered
   after the chain was brought up to date, "split it"; of the wording offered, "Add and record"). Ruled as a conditional.
@@ -13789,6 +13795,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **R1810 extended: a measured stream holds a byte** (25 Dec 2026; Tom, of the sentence offered in the chain's tenth
+  update, "Add and record"): §4 "Whether K is too small is physics' to say" adds that the Earth's field at one second,
+  at middle and low latitudes, holds a byte, its depth set by how long the cycle has written, and near the auroral zone
+  loses it; C4.29; recorded under R1810, no new number.
 - **The chain brought up to date a tenth time** (25 Dec 2026; Tom: "yes", to updating the chain;
   `plans/written-levels.md`): after BYT runs 1 and 2; step 6 moved (where the stream sets no depth within the record,
   the record does: the Earth's field at middle and low latitudes holds a byte, the cycle ending at 9 after a week of

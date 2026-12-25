@@ -1181,3 +1181,9 @@ and `plans/clauses.md` "The surface". C2.32 added. No ruling and no new number (
 *25 December 2026: R1844 (Tom, of the wording offered: "yes, record the ruling"). That the places of three members are a
 surface is a result and is not put in. The passages were already in; the first page, its table's row and §2 "One number"
 now carry the tag, and C2.32 with them. No premise and no number changed (R1698).*
+
+*25 December 2026: R1810 extended (Tom, of the sentence offered in the chain's tenth update, "Add and record"). §4
+"Whether K is too small is physics' to say" adds, after the humidity, that a measured stream holds a byte: the Earth's
+field read once a second at middle and low latitudes does not leave a byte's slot in a week, and there the cycle's depth
+is set by how long it has written; near the auroral zone the cycle loses the byte for a day and more (BYT run 2). C4.29
+added. The state page is unchanged: no premise, limit or item for Tom moved. No new number (R1698).*
