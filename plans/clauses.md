@@ -28,7 +28,7 @@ clauses are cut, so no count is claimed.
 | --- | --- | --- | --- |
 | 1 | A third is possible: some place is off the read of a and b. | A pair by itself, with K places and any of many rules (the first page's table). | No. |
 | 2 | No gap. | Relation spaces with holes. Of the places got by square roots alone, every read has the steps for K = 2, 3, 4, 5, 6 and 8, and none for 7 or 9. Of all the roots of whole-number equations, every K has its steps, and π's place is still missing. | No. |
-| 3a | Any two places have at least one read between them. | Not looked at. | Not known. |
+| 3a | Any two places have at least one read between them. | A torus with reads in three directions has all the rest, and no mixture (`plans/near-places.md`). | No, but it is enough said of near places. |
 | 3b | And no more than one. | A ball with opposite places kept as two. Two opposite places have endlessly many reads between them, and every read out of a home has the same place across, so a, b and c cannot each lie across from the others. | No. |
 | 4 | Reads join without a jump, and cross without one. | On the ordinary closed surface, none: it comes out. Elsewhere not known. | Only by a swap ("One number or two"). |
 | 5 | With a third, the side of home counts. | It follows (R1827). | Yes. |

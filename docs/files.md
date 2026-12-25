@@ -23,6 +23,11 @@ right, is it known, and what could stand in for the step's being linear. Its sha
 alike in law give the Cauchy, with no density assumed. `plans/cauchy-note.md` has the account; `runs/cauchy-note/check.py`
 tries it on cases. Build: `pdflatex` twice, in `papers/`; change the two together.
 
+*`plans/near-places.md` (25 Dec 2026, Tom: "yes, work out whether that clause has to be put in"; offered, not ruled,
+the paper unchanged).* That any two places have at least one read between them cannot go: a torus with its reads in
+three directions has the rest, and no mixture. It is enough said of places near each other, since the K places close
+every read. `runs/near-places/check.py`.
+
 *`plans/spin-one-number.md` (25 Dec 2026, Tom: "yes, check the spin passages"; ruled the same day, R1839, in §13 "Many
 rings" and §15 "Off that ring").* Whether all the papers say of spin keeps to R1837's one number. How one pure state
 stands to one other does, at any phases; how all of them stand takes two. So a spin's a and b stand on many rings, one
