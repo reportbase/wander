@@ -13789,6 +13789,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The chain brought up to date a tenth time** (25 Dec 2026; Tom: "yes", to updating the chain;
+  `plans/written-levels.md`): after BYT runs 1 and 2; step 6 moved (where the stream sets no depth within the record,
+  the record does: the Earth's field at middle and low latitudes holds a byte, the cycle ending at 9 after a week of
+  seconds); the open item since MBY answered for one stream; two limits on the depth, the stream's and the writing's; a
+  sentence offered for *Reads and Writes* §4 "Whether K is too small is physics' to say", under R1810; held, not ruled;
+  no paper text changed.
 - **BYT run 2, the Earth's field at one second: Y4, Y6, Y7 held, Y5 killed at Sitka** (25 Dec 2026; Tom: "yes", to
   planning a search for a stream sampled finely enough to hold a byte; `plans/byt-plan.md`, `runs/byt/byt2.py`,
   `run2.txt`, `obs2.sha256`; predictions committed first, 161a80f; the data from `geomag.usgs.gov`, a host allowed for
