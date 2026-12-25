@@ -442,6 +442,42 @@ then the paper stands as ruled.
 
 **Added** (25 Dec 2026, Tom: "yes"): the sentence is in §4, recorded under R1810, with C4.28.
 
+## The chain brought up to date a tenth time (25 Dec 2026, after BYT runs 1 and 2)
+
+*Tom: "yes", to updating the chain. What moved since the ninth update, from the search for a measured stream that holds
+a byte (`plans/byt-plan.md`, runs 1 and 2): every stream of the Jena file, read at 10 minutes, and the Earth's field at
+five observatories, read once a second. Held, not ruled; no paper text changed.*
+
+| # | Step | What moved |
+| --- | --- | --- |
+| 6 | Each read is throttled to the least K that keeps the level above holding. | Where the stream sets no depth within the record, the record does. On the Earth's field at Fredericksburg, Honolulu and Boulder, read once a second against its own size, the field never left a byte's slot in a week, storm included; the cycle climbed near its no-miss pace, depth n at 0.405 × 4^n acts, held 8 or more through the second half and ended at 9. Near the auroral zone the field moved more than a byte's slot in an hour and the cycle lost the byte for 32 to 34 hours (Sitka, College). On the Jena file at 10 minutes no stream holds a byte, the deepest the station's own Tpot/T_K at 7.06 bits (BYT run 1). |
+
+**The moving parts, now.**
+- **A measured stream holds a byte.** The open item since MBY is answered for one stream: the Earth's field at middle
+  and low latitudes, once a second, against its own size. Where it holds is the place's, here latitude, as R1810 has it.
+- **Two limits on the depth, and which one binds.** The stream limits it where it leaves a slot within the record (the
+  wind, the humidity, the Jena pressure); the writing limits it where it does not, at 0.405 × 4^n acts to reach depth n
+  with no miss, so a week of seconds reaches 10 at most. On the quiet field the second binds, and the law from first
+  passages cannot place a depth: no start left a byte's slot in the week.
+- **The search runs on the streams.** On the Jena file the law, from each stream's own first passages, named the deepest
+  stream and its depth before any cycle ran, and the cycles agreed within 0.3 bits.
+- **A drop costs hours.** A miss takes a level and a unit of credit; at depth 7 a unit takes about 20,000 holds to win
+  back.
+- **Still open.** How deep the field itself goes, which a longer record would find; whether a depth set by the record is
+  the stream's at all, or only the cycle's age; the stage was the stream's whole size, and a stage set otherwise gives
+  other depths.
+- **Thresholds.** The byte's ± nT, the no-miss climb and Y6's one-level allowance were worked; Y4's factor 2 and Y5's
+  99% were choices and said so. Y5 was killed at Sitka by a wrong premise, that Sitka is quiet; it sits near the auroral
+  zone's edge.
+
+**What the ruled text would need, if this were ruled** (offered, held; not ruled). *Reads and Writes* §4 "Whether K is
+too small is physics' to say" ends its measured streams with the relative humidity at Jena. After it could come: "A
+measured stream holds a byte: the Earth's field, read once a second against its own size at middle and low latitudes,
+does not leave a byte's slot in a week, a storm included, and there the cycle's depth is set by how long it has written,
+9 bits in the week; near the auroral zone the field moves more than a byte's slot within an hour and the cycle loses the
+byte for a day and more (`runs/byt/byt2.py`)." It would be recorded under R1810. That is Tom's to rule; until then the
+paper stands as ruled.
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous
