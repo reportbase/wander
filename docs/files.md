@@ -138,7 +138,7 @@ streams").* How many of a read's K slots a and b can land in when they come in n
 *`plans/growing-step.md`, `runs/growing-step/check.py` (25 Dec 2026, Tom: "Look for a growing step"): something whose step
 grows when it goes the same way twice (R1858's gap). A thing held by contacts of many strengths, under a push that adds
 up, goes by 1, 3, 5, 7 and starts small on a turn, Rayleigh's law, met in some of the iron in rock. It follows a thing
-over a sixty-fourfold range of moves. What gives the push at each read and adds it up is put in. A wording is offered.*
+over a sixty-fourfold range of moves. What gives the push at each read and adds it up is put in. Ruled the same day (R1859; Tom: "Record the growing step").*
 
 *`plans/own-marks.md`, `runs/own-marks/check.py` (25 Dec 2026, Tom: "Look into the loop"): a thing that rests in marks
 its own move has made. Coming back it halves its step with no width put in, so the loop closes for a thing that holds
