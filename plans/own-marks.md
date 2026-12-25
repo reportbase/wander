@@ -1,9 +1,9 @@
 # What a loop would need: a thing that rests in marks its own move has made
 
-*25 December 2026. Tom, asked whether to look at what a loop would need, a thing whose own move makes the marks it rests
-in: "Look into the loop". Script: `runs/own-marks/check.py` (ten seconds). Six web searches, one paper searched for the
-lines that bear on this (Fort and others 2010). No paper changed; a wording is offered at the end. Every figure is
-computed on streams made for it, and is no evidence about the world.*
+*25 December 2026. Tom, asked whether to look at what a loop would need, a thing whose own move makes the marks it
+rests in: "Look into the loop". Script: `runs/own-marks/check.py` (ten seconds). Six web searches, one paper searched
+for the lines that bear on this (Fort and others 2010). Ruled (R1858), and *Reads and Writes* §5 "Marks of its own
+making" has it. Every figure is computed on streams made for it, and is no evidence about the world.*
 
 **In short: a loop through a thing's own marks closes by itself for a thing that holds still, and does not for one that
 moves.** A move marks the ground it went over. That is enough to come back by halves, with no width put in. It says
@@ -86,20 +86,21 @@ its own track gave nothing that halves its step or has a width that goes with it
 ## What it says of the rule
 
 - **R1854's ratio has a plain source at K = 2.** A step has two ends, and the middle of them is half a step from home. No
-  size and no number is needed. For more places than two it does not follow.
+  size and no number is needed. For more places than two it does not follow, and so not for R1857's half, which was
+  ruled while this was being written.
 - **Coming back and going on are two different things.** The ground gone over can hold the one and never the other. That
   is why the still thing's case is met in the world, and the moving one's is met only in halves.
 - **What to look for next is narrower:** something whose step grows when it goes the same way twice. A slide that gathers
   speed on fresh ground, and is stopped halfway when turned back, would be one. That was not looked for.
 
-## The wording offered
+## Ruled, 25 December 2026 (R1858; Tom: "Record the loop ruling")
 
 > A thing that rests between marks its own moves have made comes back by halves with no width put in, since a step has
 > two ends and home goes to the middle of them. So for a thing that holds still the loop closes by itself, a whole bit a
 > read while the marks last, and the layer of rock is such a case. By itself it can only narrow. For a thing that moves,
 > something else has to make the step longer over new ground, and the marks have to fade. A thing that lies in a hollow of
-> its own making, and not at an edge, stops being told once the thing holds still. All computed or exact; nothing was
-> found that does it for a thing that moves.
+> its own making, and not at an edge, stops being told once the thing it follows holds still. All computed or exact;
+> nothing was found that does it for a thing that moves.
 
 ## Sources
 
