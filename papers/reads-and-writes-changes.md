@@ -1236,3 +1236,9 @@ that the place kept may be the thing's for certain or only more often than anoth
 lean", and a row in the table. §5 "An answer that leans", new, after the grain of dust: what needs a sharp read and
 what does not. §4 says that J is a sharp read's, and the least. C5.39 added. What is put in for the write asks a
 little less than before; no new number (R1698).*
+
+*25 December 2026: R1810 extended (Tom, of the sentence offered in the chain's eleventh update, "Add and record"). §4
+"Whether K is too small is physics' to say" adds, after the byte, that how deep the Earth's field itself goes is set by
+its daily swing, 11 bits at two middle-latitude stations and 10 at a low-latitude one, and that the cycle reaches that
+depth in about 25 days and is pushed back within hours (BYT run 3). C4.30 added. The state page is unchanged: no
+premise, limit or item for Tom moved. No new number (R1698).*
