@@ -1,0 +1,2 @@
+1. three places right round: steps a -> b -> b-a -> a; neighbours' law 1/(1+s+s^2), the Cauchy in t = (2s+1)/sqrt3
+   across from a is where t = -1/t: [-2] ; the places are s = 0, oo, -1: none of them

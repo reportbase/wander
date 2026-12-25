@@ -28,6 +28,11 @@ right, is it known, and what could stand in for the step's being linear. Its sha
 alike in law give the Cauchy, with no density assumed. `plans/cauchy-note.md` has the account; `runs/cauchy-note/check.py`
 tries it on cases. Build: `pdflatex` twice, in `papers/`; change the two together.
 
+*`plans/odd-count.md` (25 Dec 2026, Tom: "yes, work out what an odd count leaves"; offered, not ruled, the paper
+unchanged).* Any count of 3 or more places right round every read, odd or even, leaves only the ordinary relation
+space, with one place across from every home; the even count makes that place one of the read's own.
+`runs/odd-count/check.py`.
+
 *`plans/near-places.md` (25 Dec 2026, Tom: "yes, work out whether that clause has to be put in"; ruled the same day,
 R1840, in §2 "One read between any two").* That any two places have at least one read between them cannot go: a torus
 with its reads in three directions has the rest, and no mixture. It is enough said of places near each other, since
