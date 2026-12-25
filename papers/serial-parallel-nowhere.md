@@ -10636,6 +10636,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1836** (24 Dec 2026; Tom, of the wording offered, to recording it as a correction of R1831: "yes"). **By a
+  move, the next read is taken from what all the kept places leave together, its home at the middle of that, and it
+  leaves one bit. From the last kept place alone it would go no deeper than its second read. By the handover the
+  last place is enough, but it is stretched. So the move needs the record kept, and the handover needs the stretch:
+  one or the other is put in.** Found in listing every claim inside the first page's four things (Tom: "yes";
+  `plans/clauses.md`, `runs/clauses/check.py`), by a second Claude briefed to break the list. R1831 put the next
+  home at the kept place's middle; its script, and those of R1833 and R1834, put it at the middle of what all the
+  kept places leave together. A kept place is one step wide at every read, so from the last alone home stands at 4K
+  places at most, right round. Home by itself can hold the record, from a known start and K. The same note finds two
+  of the first page's claims that can come off and one used and not said; none of that is ruled. Corrects R1831. No
+  new number (R1698).
 - **R1835** (24 Dec 2026; Tom, of the wording offered: "yes, record the ruling and add it to §5"). **Something set
   just on a ridge, with a push toward the thing greater than the knocks and enough of its motion passed on, falls into
   the thing's own slot, with a jump. That keeps one place of the K once. It has to be set there more finely than the
@@ -14442,6 +14453,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   `plans/cauchy-note.md`): only the Cauchy is unchanged by the handover among laws with a density; with the change of
   names beside the handover, no density is asked. R1649 stands, since its arithmetic includes adding any ratio. *Reads
   and Writes* §5 "Only the Cauchy" and "With no density asked", C5.3 and C5.31. No new number (R1698).
+- **R1836 recorded** (24 Dec 2026; Tom: "yes"): *Reads and Writes*' first page, "Put in for the write" and a row of
+  its table; §5 "What the next read is", with "What each needs" new; a line of the Closing's open questions; C0.4,
+  C5.22 and C5.32; the state page's premise for the write.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

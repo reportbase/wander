@@ -21,6 +21,9 @@ place is preferred and a finite K (`plans/possible-third.md`). For a pair alone 
 **And by R1830**: two things for the read and not three, a third possible and K places on every read, a, b and c being
 named so that each lies across from the others (`plans/k-for-across.md`).
 
+**And by R1831 and R1836**: the next read is not the kept place's two ends. It is taken from what all the kept places
+leave together, by a move, or from the last place, stretched, by the handover (`plans/clauses.md`).
+
 ---
 
 **Put in for the read: three things.**
