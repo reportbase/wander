@@ -3771,7 +3771,8 @@ which of them could have failed because the hypothesis was wrong. None could. Ea
 construction, a reproduction, or a simple model of the cycle against a laboratory whose own theory did better (DCH's
 photons and gases, ZNO's interrupted decay). The cycle's claims beyond the classical account, a tick and a physical K,
 are free numbers: TCK bounds the tick and finds none. The cycle is therefore recorded as a reformulation that predicts
-nothing of its own, and runs on it wait for a claim that commits to a number (R1698).
+nothing of its own (R1698). A run on it is a reproduction, or measures what is kept and lost, and is planned as that
+(R1864).
 
 **What stays a reading.** Each open question of the core was asked whether any test could tell the framing from the
 usual physics (stock-take 2). None could; each is held as a reading, named here so that a later test can change it.

@@ -1,11 +1,12 @@
 *`plans/swb-plan.md` and `runs/swb/`* — SWB, a byte from a measured swing (25 Dec 2026; Tom: "Plan the pendulum run").
-*Planned, not run; running it would be an exception to R1698, Tom's to give.* The eight reads of `swing-byte.html` on a
-real pendulum's arm, whose pace drifts as it dies down: how many of the eight bits outlast that. The test is on a free
-swing in the archive PDM run 2 used (Kaheman and others 2022) that nobody here has opened, with PDM's own recording beside
-it. `swb.py sim 0` to `sim 3` sizes it on a made pendulum, twenty seconds each at most (`sim.txt` is the four): 3 bits held
+The eight reads of `swing-byte.html` on a real pendulum's arm, whose pace drifts as it dies down: how many of the eight
+bits outlast that. Run 1 (the same day; Tom: "stop the no run rule.  proceed."; `run1.txt`): the recording kept for the
+test, unopened till then, is only the tail of a swing, never over 3.8 degrees, and all five predictions are void on it; on
+PDM run 2's recording (Kaheman and others 2022), whose losses the sizing leaned on, all five stand, with 3, 4, 5 and 6 bits
+as said, and 6 where 7 was expected below 8 degrees, the crossings being uneven there. So a match and no test yet. `swb.py sim 0` to `sim 3` sizes it on a made pendulum, twenty seconds each at most (`sim.txt` is the four): 3 bits held
 past 90 degrees, 4 to 45, 5 to 20, 6 to 8, 7 below, and all 8 at any width where the swing never dies down, so it is the
 drift that costs. `swb.py run X.csv` reads a recording and prints which of the five predictions stand; `extract.py` takes
-the angle out of the `.mat` and has not been tried on either.
+the angle out of the `.mat`.
 
 *`swing-byte.html` (25 Dec 2026, Tom: "Let's see if this mechanism can create bytes from just rotating the swing").* The
 swing of `swing.html`, touched by nothing, read eight times at K = 2 with home fixed at the middle of its path. Waiting is
@@ -245,7 +246,7 @@ streams").* How many of a read's K slots a and b can land in when they come in n
 *`plans/two-parts.md`, `runs/two-parts/check.py` (25 Dec 2026, Tom: "Look for two parts"): whether anything in the world
 has two of R1861's three parts together. A body pulled by a wide flat sheet that takes a share of its speed at each
 passage has all three (steps of 1, 3, 5, 7; its speed keeps the pulls; the pull turns). Stars and black holes passing
-through discs of gas are nearly that. No cycle: no place of the K is kept. It also finds that R1859's fourth root is a third root for wide moves. Ruled the same day (R1864; Tom: "yes").*
+through discs of gas are nearly that. No cycle: no place of the K is kept. It also finds that R1859's fourth root is a third root for wide moves. Ruled the same day (R1865; Tom: "yes").*
 
 *`plans/what-pushes.md`, `runs/what-pushes/check.py` (25 Dec 2026, Tom: "Look for the push"): what could give home a like
 push toward the thing at each read, and keep it (R1859's gap). A wall does both, if what arrives stays on the side it fell
@@ -1882,7 +1883,7 @@ three ways on are offered for Tom to choose. SPN "Stock-take 3".
 **R1698 recorded** (19 Dec 2026; Tom: "proceed with your recommendation"). The stock-take's third way: the cycle stated
 as a complete π-free reformulation that predicts nothing of its own, in *Reads and Writes* §16 ("The hypothesis's own
 claims"), the physics paper §13.5 and the stock-take's "The ruling"; a standing rule in CLAUDE.md. No new run on the
-hypothesis until a claim commits to a number the classical account does not give.
+hypothesis until a claim commits to a number the classical account does not give (that stop lifted 25 Dec 2026, R1864).
 
 **Part I in line with R1698** (19 Dec 2026; Tom: "yes"). *Reads and Writes*' opening, §4 and §5 say where the hypothesis
 stands: a reformulation predicting nothing of its own, K named before no data, the tick bounded and fixed by nothing. SPN

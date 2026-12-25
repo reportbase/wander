@@ -1842,7 +1842,7 @@ after act: by an answer that leans ("A grain of dust"; "An answer that leans" sa
 thing that holds still, sharply ("A layer that breaks"; R1713, R1846, R1849). And what could make the next read's
 places, or home's next step, as large as they should be? "Ripples under a wave", "Marks of its own making", "A step
 that grows" and "Home as a wall" each find a part, and "A fall toward a sheet" has the parts of a home that follows a
-thing, but keeps no place of the K. Nothing was found that is all of it (R1855, R1858, R1859, R1861, R1864).
+thing, but keeps no place of the K. Nothing was found that is all of it (R1855, R1858, R1859, R1861, R1865).
 
 **What the next read is** (R1831). It is not the kept place's own two ends. A relation space's two ends lie across
 from each other, K steps apart (§2; R1830), and a kept place's are one step apart. Take them by themselves as a and b,
@@ -2517,7 +2517,7 @@ and kept (ice, nearly) and an answer that turns once home has passed (the grain 
 here. The next passage has them together. This rests on eight searches, which is thin, and there is no new number
 (R1698; `runs/what-pushes/check.py`; `plans/what-pushes.md`).
 
-**A fall toward a sheet** (R1864). The three parts are met together in one plain case. Let the thing be a wide flat
+**A fall toward a sheet** (R1865). The three parts are met together in one plain case. Let the thing be a wide flat
 sheet, and home a body that it pulls. Such a pull is alike at any distance, so it tells the side and not how far. *The
 step grows*: from rest the body goes 1, 3, 5, 7 in the reads that follow (exact). *The push is kept*: the body's speed
 is the pulls added up, and nothing else has to hold them. *The answer turns*: once the body has gone through, the
@@ -5664,7 +5664,8 @@ not a small reformulation, it's the pi free version of geometry."), beside Wildb
 laying the ground work for a new theory"). So a new number is welcome and is not what the work waits on or is measured
 by. None of the series' own has been found so far and no route to one is known (R1698, R1802). Should one turn up, it
 counts when its prediction was written first and met; a K counts only when two routes meet it that physics does not
-already tie and whose tie hangs on no criterion (R1805). No run goes looking for one until a route is named (R1698).
+already tie and whose tie hangs on no criterion (R1805). Runs do not wait for one, and each says that it gives none
+(R1864).
 
 The two vantages are fundamentally different and need not agree; that they typically do is found case by case, never
 owed (R1710). Drawn, they are one turn in two charts with one weight, which is why the numbers that ask no chart and
@@ -5846,7 +5847,7 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
   contacts of many strengths, if like pushes toward the thing are added up, and a home that is a wall, with what comes
   from the thing staying on its side, would give and keep those. A body that falls to a sheet and loses speed at each
   passage has a growing step, a push kept and an answer that turns, all three, but keeps no place of the K, so nothing
-  in the world was found that is all of it (§5; R1859, R1861, R1864). A sharp answer is not wanted there (R1848). A
+  in the world was found that is all of it (§5; R1859, R1861, R1865). A sharp answer is not wanted there (R1848). A
   cycle needs such a step as much as the keeping. One thing can do both, a home that is drawn to the thing (§5;
   R1833), but only as deep as one read, and with no place of the K kept at each act. Something falling from a ridge
   keeps one of the K, but once, and it has to be set there finely (§5; R1835).

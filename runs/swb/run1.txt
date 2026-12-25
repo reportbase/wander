@@ -1,0 +1,46 @@
+A, SingleDataFreeSwing_1
+crossings 10  the widest 3.5 deg, the narrowest 0.6 ;  in each 15 degrees [11, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+kept
+beforehand
+kept, put right for the width
+home goes on, no clock; never lost
+    2-  8 deg    4 reads  bits at a read 2.2  a byte or more at 0.00  off before a read by 44.08 of 1/512, at most 133.6
+a small swing's crossing 389.55 ms; PDM run 2 had 392.34
+B1 void
+B2 void
+B3 void
+B4 void
+B5 void
+
+B, SinglePendulumArm_RawData_1
+crossings 197  the widest 142.1 deg, the narrowest 0.7 ;  in each 15 degrees [49, 38, 35, 24, 18, 12, 9, 7, 4, 2]
+kept
+   90-150 deg    504 bytes  miss  28.01 of 1/512  bits held 3  first b right: 1.00 0.92 0.55 0.20 0.09 0.04 0.02 0.01
+   45- 90 deg   1296 bytes  miss  10.89 of 1/512  bits held 4  first b right: 1.00 0.98 0.91 0.64 0.25 0.06 0.02 0.01
+   20- 45 deg   1440 bytes  miss   4.83 of 1/512  bits held 5  first b right: 1.00 1.00 0.98 0.93 0.72 0.28 0.06 0.02
+    8- 20 deg    840 bytes  miss   2.15 of 1/512  bits held 6  first b right: 1.00 1.00 0.98 0.94 0.85 0.59 0.34 0.16
+    2-  8 deg    312 bytes  miss   2.26 of 1/512  bits held 6  first b right: 1.00 0.99 0.99 0.96 0.84 0.55 0.23 0.10
+beforehand
+   90-150 deg    504 bytes  miss  27.90 of 1/512  bits held 2  first b right: 1.00 0.58 0.32 0.19 0.09 0.05 0.03 0.01
+   45- 90 deg   1296 bytes  miss  10.03 of 1/512  bits held 3  first b right: 1.00 0.89 0.66 0.41 0.16 0.10 0.04 0.03
+   20- 45 deg   1440 bytes  miss   4.55 of 1/512  bits held 4  first b right: 1.00 0.98 0.93 0.80 0.31 0.20 0.12 0.07
+    8- 20 deg    840 bytes  miss   4.00 of 1/512  bits held 4  first b right: 1.00 0.98 0.95 0.88 0.40 0.25 0.12 0.06
+    2-  8 deg    312 bytes  miss   3.98 of 1/512  bits held 4  first b right: 1.00 0.98 0.98 0.93 0.42 0.24 0.15 0.10
+kept, put right for the width
+   90-150 deg    504 bytes  miss  20.13 of 1/512  bits held 3  first b right: 1.00 0.98 0.76 0.36 0.14 0.07 0.03 0.02
+   45- 90 deg   1296 bytes  miss   8.04 of 1/512  bits held 4  first b right: 1.00 0.99 0.95 0.78 0.42 0.12 0.04 0.02
+   20- 45 deg   1440 bytes  miss   3.63 of 1/512  bits held 5  first b right: 1.00 1.00 0.99 0.96 0.81 0.44 0.11 0.03
+    8- 20 deg    840 bytes  miss   1.79 of 1/512  bits held 6  first b right: 1.00 1.00 0.98 0.94 0.86 0.63 0.35 0.16
+    2-  8 deg    312 bytes  miss   2.32 of 1/512  bits held 6  first b right: 1.00 0.99 0.99 0.97 0.84 0.57 0.24 0.11
+home goes on, no clock; never lost
+   90-150 deg   20 reads  bits at a read 6.4  a byte or more at 0.00  off before a read by 5.01 of 1/512, at most 63.9
+   45- 90 deg   54 reads  bits at a read 9.1  a byte or more at 0.76  off before a read by 0.95 of 1/512, at most 4.0
+   20- 45 deg   60 reads  bits at a read 10.6  a byte or more at 1.00  off before a read by 0.33 of 1/512, at most 0.9
+    8- 20 deg   36 reads  bits at a read 9.5  a byte or more at 1.00  off before a read by 0.68 of 1/512, at most 1.4
+    2-  8 deg   22 reads  bits at a read 8.9  a byte or more at 0.77  off before a read by 1.14 of 1/512, at most 4.0
+a small swing's crossing 392.42 ms; PDM run 2 had 392.34
+B1 stands
+B2 stands
+B3 stands
+B4 stands
+B5 stands

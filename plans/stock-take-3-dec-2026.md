@@ -155,3 +155,6 @@ cycle is stated in the papers as a complete π-free reformulation, adequate wher
 predicts nothing of its own (*Reads and Writes* §16, "The hypothesis's own claims"; the physics paper §13.5). No new
 run is planned on the hypothesis until a claim commits to a number the classical account does not give: the tick
 tied to something the hypothesis names, or a thing's K named before its data. The work turns to the papers.
+
+*Added 25 December 2026.* Tom: "stop the no run rule.  proceed." The stop on runs is lifted (R1864). The assessment
+stands: as stated the cycle predicts nothing of its own.

@@ -10643,7 +10643,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
-- **R1864** (25 Dec 2026; Tom, asked whether to record the falling body and correct the fourth root in §5: "yes").
+- **R1865** (25 Dec 2026; Tom, asked whether to record the falling body and correct the fourth root in §5: "yes").
   **The three parts of R1861 are met together in one plain case. A body pulled by a wide flat sheet goes by 1, 3, 5,
   7, its speed keeps the pulls added up, and the pull turns when it has passed; if the sheet takes a share of its
   speed at each passage it closes in on a sheet that rests or goes on evenly, and follows one that moves by chance.
@@ -10653,6 +10653,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   whose "nothing was found that has all the parts" was of eight searches before. Corrects R1859's account: far out the
   contacts are off by the third root of the spread and not the fourth. `plans/two-parts.md`,
   `runs/two-parts/check.py`. No new number (R1698).
+- **R1864** (25 Dec 2026; Tom, asked whether to run SWB as a one-time exception to R1698: "stop the no run rule.
+  proceed.    why was that rule started"). **Runs on the read–write cycle no longer wait for a claim with a number of its
+  own.** R1698 had stopped them on 19 December, on Claude's recommendation in the third stock-take: eleven codes had been
+  run in two days, and none could have failed because the hypothesis was wrong. What R1698 found stands: as stated the
+  cycle predicts nothing of its own, and that is said plainly. So a run's plan says beforehand which kind it is, an
+  identity, a reproduction, or a measure of what is kept and lost, and its kill is one the hypothesis could fail. R1696
+  stands, and R1802, on K's two routes, was not asked about. No new number.
 - **R1863** (25 Dec 2026; Tom, asked whether to add to the paper the sentence that home staying put is put in, and a
   row for a home that goes on: "Add both to the paper"). **Home stays where it has gone until the next read. That is
   put in too, and it favours a thing that holds still.** The read prefers no place (R1824), and the write does. A home
@@ -15166,7 +15173,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   8 bits past 90 degrees, 4 to 45, 5 to 20, 6 to 8, 7 below; 8 at any width with no drift. The test is on a free swing
   nobody here has opened. Every prediction is what the usual account gives too. Not run, and running it is an exception to
   R1698 that is Tom's to give; no ruling, no new number.
-- **R1864 recorded** (25 Dec 2026; Tom: "yes"): *Reads and Writes* §5 "A fall toward a sheet" new, after "Home as a
+- **SWB run 1, and R1864 recorded** (25 Dec 2026; Tom: "stop the no run rule.  proceed."; `runs/swb/run1.txt`). The unopened
+  recording is the tail of a swing, never over 3.8 degrees, so all five predictions are void on it. On PDM run 2's recording
+  all five stand: 3 bits held past 90 degrees, 4, 5, and 6 from 20 to 8, the miss 28, 10.9, 4.8 and 2.2 of 512; 6 and not 7
+  below 8 degrees, where a crossing is uneven by 1.1 ms. The sizing leaned on that recording, so it is a match and no test
+  yet. Nothing goes in the paper from it. R1864: the rule in both rules files, a sentence in *Reads and Writes* §16 and
+  one in the physics paper §13.5, and the stock-take.
+- **R1865 recorded** (25 Dec 2026; Tom: "yes"): *Reads and Writes* §5 "A fall toward a sheet" new, after "Home as a
   wall"; the opening of §5, "A step that grows" (the third root) and "Home as a wall" follow it, and so does the open
   question on what starts the next read; C5.54 new, C5.48 and C5.51 put right; the state page; both rules files.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"

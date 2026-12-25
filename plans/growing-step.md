@@ -47,7 +47,7 @@ Off just before a read, in spreads of the thing's move, σ. The unit is the firs
   figures of its row are by that rule, the runs being too short to settle.
 - **It is not free of size.** Far past the best place home is off by about the third root of σ, in σ. The reason is
   that the steps grow by *adding* and not by shares: to go a distance D takes the root of D reads. So eight times the
-  σ makes it about twice as far off, in σ. (Put right the same day, R1864: this said the fourth root, and sixteen
+  σ makes it about twice as far off, in σ. (Put right the same day, R1865: this said the fourth root, and sixteen
   times, read off runs too short; `plans/two-parts.md`.)
 - **It needs strong contacts as well as weak.** Once the strongest has let go the steps stop growing. At a σ of 64 the
   strongest has to hold against about 16 pushes, and stronger ones add nothing.
