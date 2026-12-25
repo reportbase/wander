@@ -102,3 +102,7 @@ does not close up or give way, and nothing is loose in it.
 > whole in the world: two atoms on a crystal are the nearest, and their answer comes by shares.
 
 It is in *Reads and Writes* §5, "What could fit the step", after "One rule for the step".
+
+Put right the same day (Tom: "yes, correct both"): the two atoms have the step and not the lean, so they are not the
+nearest case (`plans/two-atoms.md`). The last clause now reads: "two atoms on a crystal have the same step, and lean
+toward a distance and not toward each other".
