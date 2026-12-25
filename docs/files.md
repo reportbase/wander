@@ -3,7 +3,13 @@ The eight reads of `swing-byte.html` on a real pendulum's arm, whose pace drifts
 bits outlast that. Run 1 (the same day; Tom: "stop the no run rule.  proceed."; `run1.txt`): the recording kept for the
 test, unopened till then, is only the tail of a swing, never over 3.8 degrees, and all five predictions are void on it; on
 PDM run 2's recording (Kaheman and others 2022), whose losses the sizing leaned on, all five stand, with 3, 4, 5 and 6 bits
-as said, and 6 where 7 was expected below 8 degrees, the crossings being uneven there. So a match and no test yet. `swb.py sim 0` to `sim 3` sizes it on a made pendulum, twenty seconds each at most (`sim.txt` is the four): 3 bits held
+as said, and 6 where 7 was expected below 8 degrees, the crossings being uneven there. So a match and no test yet.
+Run 2 (the same day; Tom: "yes, find another swing"; `run2.py`, `run2-sim.txt`, `run2.txt`): thirty swings nobody here had
+opened, Xu and others' Damped Pendulum Dataset (five lengths, three rates of dying down, 21 to 56 degrees at the start; Apache
+2.0). Predictions pushed first; Q2, Q3, Q5 and four of Q1's six killed. The byte was worst in still air, where it should
+have been best: the middle the crossings go by was off the half-way line between the tops by up to 0.4 degrees, and a pace taken
+from one crossing carries that into every wait. After the fact (`run2_after.py`), the pace timed by a there-and-back cancels it
+and most of the made swings' figures come back; that is an account of the failure and no prediction met. `swb.py sim 0` to `sim 3` sizes it on a made pendulum, twenty seconds each at most (`sim.txt` is the four): 3 bits held
 past 90 degrees, 4 to 45, 5 to 20, 6 to 8, 7 below, and all 8 at any width where the swing never dies down, so it is the
 drift that costs. `swb.py run X.csv` reads a recording and prints which of the five predictions stand; `extract.py` takes
 the angle out of the `.mat`.

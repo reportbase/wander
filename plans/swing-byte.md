@@ -54,4 +54,7 @@ cuts, are classical, and there is no number of the series' own (R1698).
 A measured swing, whose pace drifts as it dies down. PDM run 2 read one (an encoder on a pendulum's arm, 1 kHz, 149
 degrees to 2; Kaheman and others 2022). It would tell how many of the eight bits outlast the drift. Planned and
 run the same day (`plans/swb-plan.md`): on that recording 3 bits while the swing is wide and 6 when it is small. The one
-nobody had opened was only the tail of a swing and decided nothing.
+nobody had opened was only the tail of a swing and decided nothing. Run 2, on thirty swings nobody here had opened, killed most
+of what was said: a middle off by a fifth of a degree makes the crossings long and short by turns, and a pace taken from
+one of them spoils every wait after. Timed by a there-and-back it is told far better, which is still to be put to a
+swing not yet seen.

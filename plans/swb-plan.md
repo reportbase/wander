@@ -244,3 +244,67 @@ seventh, each is let go from 16 to 44 degrees, and the sensor is made with its o
 **What kind of run it is (R1864).** A measure of what a record keeps and loses on a real thing. Q2 and Q3 are the ones that ask
 something of the mechanism: that keeping the place makes the byte, and that what it loses is lost to the pace changing. The usual
 account of a clock that drifts gives the same numbers, so if all of it stands it is no evidence for the series over that account.
+
+### Run 2 (25 December 2026; `runs/swb/run2.txt`, and after the fact `runs/swb/run2-after.txt`)
+
+**In short.** *Killed: Q2, Q3, Q5 and four of Q1's six. Stand: Q4 and two of Q1's six.* The byte kept less than the
+made swings said, and least in still air, where it should have kept most. The fault is where the reads take home to
+be, and it is in how I set the pace.
+
+**The thirty swings.** They start at 21 to 56 degrees. All six cells had enough bytes, so nothing is void.
+
+| Width, and how it dies down | Kept: miss | Its band | Kept: bits | Beforehand: miss | Beforehand: bits | Home goes on: 256 places or more |
+| --- | --- | --- | --- | --- | --- | --- |
+| 20 to 45, still air | **7.2** | 0.9 to 2.2 | 4 | 6.0 | 4 | **0.32** |
+| 20 to 45, small baffle | 4.2 | 2.2 to 4.7 | 5 | 4.8 | 4 | 0.56 |
+| 20 to 45, large baffle | 5.6 | 3.3 to 6.2 | 5 | 5.5 | 4 | 0.40 (nothing said) |
+| 8 to 20, still air | **5.7** | 0.6 to 4.0 | 5 | 5.1 | 4 | **0.23** |
+| 8 to 20, small baffle | **3.6** | 1.1 to 2.4 | 5 | 4.4 | 4 | 0.61 |
+| 8 to 20, large baffle | **4.7** | 1.4 to 2.6 | 5 | 5.0 | 4 | **0.47** |
+
+- **Q1:** the two baffles from 20 to 45 degrees stand; the other four are killed, all on the high side.
+- **Q2 is killed:** the miss with the large baffle is 0.78 of that in still air, where at least twice was said.
+- **Q3 is killed:** in still air from 20 to 45 degrees the kept byte holds 4 bits and so do waits set beforehand,
+  which miss by less. In the other five it holds one more.
+- **Q4 stands:** put right for the width the miss is 0.85 of what it was with the large baffle, and 1.02 in still air.
+- **Q5 is killed:** none of the thirty is lost, but in still air at both widths, and with the large baffle from 8 to
+  20, K is 256 or more at under half the reads.
+
+**Why, looked at after the fact; it changes no verdict.** The crossings go long, short, long, short, by a place or two
+of 512, where the made ones hardly do. That is what a middle set a little to one side gives. The middle was taken half
+way between the tops. The middle the crossings go by, with as long on one side as on the other, is off that by 0.18
+degrees in still air, 0.40 at most, and by 0.02 with the baffles. Why the two part, and in still air, is not known.
+The set gives nothing to tell the arm from its sensor.
+
+The pace was the last single crossing. With the middle off, a long crossing gives the pace for a short one, and each
+wait after carries the fault on. Timed by the last there-and-back, two crossings halved, the long and the short
+cancel, with no better middle. The same thirty swings,
+started at other moments, so the first column is a little off the table above:
+
+| Miss (bits held) | As planned | Middle put right | Timed there and back | Made, there and back |
+| --- | --- | --- | --- | --- |
+| 20 to 45, still air | 7.1 (4) | 2.8 (5) | 2.2 (6) | 1.2 (6) |
+| 20 to 45, small baffle | 4.1 (5) | 3.6 (5) | 3.9 (5) | 3.5 (5) |
+| 20 to 45, large baffle | 5.5 (5) | 5.3 (5) | 5.2 (5) | 5.3 (5) |
+| 8 to 20, still air | 5.7 (5) | 2.0 (6) | 0.9 (7) | 0.7 (7) |
+| 8 to 20, small baffle | 3.6 (5) | 2.4 (6) | 1.5 (6) | 1.3 (6) |
+| 8 to 20, large baffle | 4.7 (5) | 3.0 (5) | 2.1 (6) | 1.5 (6) |
+
+So timed, still air is the best and the large baffle the worst at both widths, as Q2 had it. Run 1's swing had some of
+the same: below 8 degrees its miss goes from 2.2 to 1.4 timed there and back, though on wider swings it goes up a
+little, 2.2 to 2.5 from 8 to 20 degrees and 28 to 32 past 90, since a there-and-back is older news of a pace that is
+changing. So run 1's "unevenness of the crossings" was partly this.
+
+**What it says.** Keeping the place does not pay by itself. It pays if the pace it goes by is right, since every wait
+after is reckoned from it, and a fault in where home is comes back at each. Waits set beforehand reckon by the same
+pace and are hurt less, having less to lose. A there-and-back needs no knowledge of where the middle is, which a
+single crossing does.
+
+**What it does not say.** The last table was made knowing the answer, on swings already read, so it is an account of a
+failure and no prediction met. It would need swings nobody here has opened, and this set has none left: the first
+trials' crossings were looked at too in finding the fault. The usual account of a drifting clock gives all of it, and
+there is no number of the series' own.
+
+**What is left.** The there-and-back rule, said beforehand and put to another pendulum. And a free swing from past 90
+degrees that nobody here has opened, which was not found.
+
