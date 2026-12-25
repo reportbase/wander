@@ -420,11 +420,12 @@ stretch's start, as 1 March is 60 days into the year, to its end; the 2,000 star
 **Amendment after the run, before the corrected run** (25 Dec 2026). Run 5 ran as planned (recorded below), and its
 output showed a daily range at Boulder of 51,354.6 nT, the field's whole size. Looked at then: the service's files hold
 values that are wrong and not flagged: at Boulder 7,871 of them, runs of −22.0 nT and others near zero, 190 inside its
-stretch (174 seconds on 14 March, straight after a flagged run, the rest on 24 May and 14 June); at Fredericksburg three
-single seconds on 12 July about 1,900 nT below the field and back within the second. The cycle took each as the field:
-every such act is a miss, and a miss at depth 10 costs a level and a unit, 14.8 days of holds at one a second; 174 of
-them take it to depth 0. So run 5's verdicts rest in part on bad values. The corrected run treats an unflagged value
-more than 1,000 nT from the station's median as flagged, filled from the one before like the rest. The threshold was
-chosen after the bad values were seen: it lies above the largest swing of the field in either stretch (Fredericksburg's
-808 nT on 11 May) and below the nearest bad value (about 1,400 nT from the median). The stretches do not change. The
-predictions T1 to T4 are unchanged; this run is not blind, since run 5's output had been seen.
+stretch (174 seconds on 14 March, straight after a flagged run, the rest single seconds and short runs on 24 May, 14 and
+18 June and 3 July); at Fredericksburg three single seconds on 12 July about 1,900 nT below the field and back within
+the second. The cycle took each as the field: every such act is a miss, and a miss at depth 10 costs a level and a unit,
+14.8 days of holds at one a second; 174 of them take it to depth 0. So run 5's verdicts rest in part on bad values. The
+corrected run treats an unflagged value more than 1,000 nT from the station's median as flagged, filled from the one
+before like the rest. The threshold was chosen after the bad values were seen: it lies above the field's largest
+departure from its median in either stretch, bad values set aside (596 nT, at Fredericksburg), and below the nearest bad
+value there (1,443 nT). The stretches do not change. The predictions T1 to T4 are unchanged; this run is not blind,
+since run 5's output had been seen.
