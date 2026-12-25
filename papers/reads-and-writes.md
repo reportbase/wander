@@ -141,7 +141,7 @@ is worked out, and what is open. The open cells are where to push.
 | **No last place**, K without end | The relation space itself: no slot, no bit, J = 0. | §3, §4 (R1804, R1707); by definition | None seen. |
 | **Nothing keeps a place** | Reads, with no record, no order and no cycle. | §4, §5; by definition | What does the keeping in general (R1713). |
 | **A place kept, and the next read not taken from it** | A row of reads that stand alone. With their homes set beforehand, n of them tell a thing that holds still on a pair's ring to log₂ 2nK bits at most, where what is kept, setting each next read, gives a bit a read or more, without end. | §5, "What the next read is" (R1831); exact | What in the world makes a next read start from what was kept. |
-| **The last place alone kept, and nothing stretched** | Homes that go half a slot to and fro, 4K places at most right round. A thing that holds still on a pair's ring is told to log₂ 4K bits by the second read and no better after. One that moves a sixth of a slot or more a read is told to a width at most twice what the whole record gives. | §5, "What the next read is", "How much of the record is enough" (R1836, R1845); exact | What in the world makes a step the size of the thing's own move, or halves it, or stretches a place. |
+| **The last place alone kept, and nothing stretched** | Homes that go half a slot to and fro, 4K places at most right round. A thing that holds still on a pair's ring is told to log₂ 4K bits by the second read and no better after. One that moves a sixth of a slot or more a read is told to a width at most twice what the whole record gives. | §5, "What the next read is", "How much of the record is enough" (R1836, R1845); exact | What in the world fits a step to the thing's own move, or halves it, or stretches a place. A grain of dust makes a step that is always the same (§5, "A grain of dust"; R1846). |
 | **A place kept in part** | A share of a write, held between the two that met. | §4 (R1750); quantum mechanics put in | How one answer comes to be left. |
 | **The 1 not a length** | How a and b stand, and no amount, total, circle or π. | §6 (R1766); by definition | None seen. |
 | **The 1 a wrong length** | Every amount off by the one factor B*/A. | §6, §9 (R1613); exact | None seen. |
@@ -1781,10 +1781,10 @@ a thing that holds still, and down to 2m from one that moves.
 too, to say how far old places are out of date. From the first kept place a fixed step may take 1/(2m) reads to come
 up with the thing, where the record takes about log₂(1/m). A thing that goes on one way by more than the step is left
 behind. The handover stretches the thing's moves by K at each act, so after about log(K/2m)/log K of them it says
-nothing of the next read. That anything in the world makes such a step is not shown. One bit an act and a fixed step
-is the up-and-down method (Dixon and Mood 1948) and delta modulation; that it equals the whole record was not found
-stated, on one search (`runs/moving-record/check.py`; `plans/moving-record.md`). The streams were made for it and are
-no evidence about the world.
+nothing of the next read. What in the world makes such a step is in "A grain of dust", below. One bit an act and a
+fixed step is the up-and-down method (Dixon and Mood 1948) and delta modulation; that it equals the whole record was
+not found stated, on one search (`runs/moving-record/check.py`; `plans/moving-record.md`). The streams were made for
+it and are no evidence about the world.
 
 **A turn gone through again** (R1832). No move stretches a place, but a turn can be gone through more than once. Say
 something turns by t at each go, alike every time, and begins at a known home. After K goes it stands at t ⊕ t ⊕ … ⊕
@@ -1863,12 +1863,40 @@ tip: the kept half is taken as the whole. That is the handover's doubling on ano
 not the read's, and two flows are two lots of one stuff (R1688). So it is not a read, and it says nothing for the
 Cauchy.
 
-What keeps one place of the K, act after act, stays open (R1713). The four passages were checked in fractions, in
-symbols and by simulation (`runs/next-read/check.py`, `runs/stretch/check.py`, `runs/next-home/check.py`,
-`runs/ridge/check.py`, `runs/clauses/check.py`), and the rest is in the notes (`plans/next-read.md`,
-`plans/stretch.md`, `plans/next-home.md`, `plans/ridge.md`, `plans/clauses.md`). The pieces are classical: searching
-by halves, finding a period by waiting longer, the mechanics. The readings were not searched for, but for the stream,
-which was not found in one search.
+**A grain of dust** (R1846). Something in the world does go one step toward a side, always the same ("How much of the
+record is enough", above). A grain between the planets is met by two streams, electrons and ions, and whichever meets
+it stays. So each arrival keeps one of two, as one step of charge, and the steps are alike, since every electron has
+the same charge, and so has every ion of one charge. The next act is taken from what is kept: the more electrons
+aboard, the more the next ones are turned away. So the grain comes to rest where the two come alike, a = b, and goes
+on stepping to and fro there. Where the streams change it follows. It holds neither the order of the arrivals nor
+their number, only where it now stands. Two things make it so. The parts are all alike, and what is kept makes the
+next of its kind less likely.
+
+*An answer by shares.* A sharp read says the side for certain, and an arrival only leans to it. Say it comes from the
+thing's side with the share (1 + d/w)/2, d being how far off the thing is and w the distance at which it would be
+certain. For a thing that wanders by m between acts, m small against w, a step of s keeps the mean of d² at wm · (s/m
++ m/s)/2, exactly while d stays under w. That is least at s = m, where it is wm, and the whole record gives wm too, to
+within a hundredth (computed). So here too one step the size of the thing's own move does as well as the whole record.
+And it goes deeper than one act: a grain whose level is 1,000 electrons stays within 18 steps of it, where one arrival
+leans to a side by one part in 621 for each step off.
+
+*Another kind* lets go when it has been pulled far enough, as a block dragged by a spring sticks and slips. If home
+then comes up with the thing, the step is the thing's own move with no number put in, but it tells the thing only as
+closely as the distance at which it lets go, one read's depth.
+
+*What it is not.* The law by which the shares change is the grain's own, by its charge and the heat of the streams. It
+is paint and not the Cauchy, and it is no support for the stage (R1695). What the grain keeps is an amount, a charge;
+that this is the write of this section, a slot kept, is a reading. It is one case, and says nothing of whether the
+world is made of cycles (R1745). The grain is textbook: Cui and Goree 1994 worked out its to and fro from single
+arrivals (the abstract read), and Shotorban 2014 writes it as a law of single steps (read in part). Single steps
+watched on a grain in space were not found reported (`runs/world-step/check.py`; `plans/world-step.md`).
+
+What keeps one place of the K sharply, act after act, stays open (R1713, R1846). The passages before the grain were
+checked in fractions, in symbols and by simulation (`runs/next-read/check.py`, `runs/stretch/check.py`,
+`runs/next-home/check.py`, `runs/ridge/check.py`, `runs/clauses/check.py`), and the rest is in the notes
+(`plans/next-read.md`, `plans/stretch.md`, `plans/next-home.md`, `plans/ridge.md`, `plans/clauses.md`). The pieces are
+classical: searching by halves, finding a period by waiting longer, the mechanics. The readings were not searched for,
+but for the stream, which was not found in one search.
 
 **What no range costs.** A read is never given how far off a thing may be (R1730). That has a price, and the price is in
 the density. Say b is told against a, s = b/a. Per ln s the density is ab, where a² + b² = 1 (§2 "Charts"): it is
@@ -5147,10 +5175,11 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
   provisional (R1713).
 - *What makes the next read start from what is kept* (§5; R1831, R1836, R1845), by a step of home's, which for a thing
   that moves is always the same and for one that holds still halves at every act, or by the handover, which is a
-  stretch. What in the world would make a step as large as the thing's own move is not known. A cycle needs it as much
-  as the keeping. One thing can do both, a home that is drawn to the thing (§5; R1833), but only as deep as one read,
-  and with no place of the K kept at each act. Something falling from a ridge keeps one of the K, but once, and it has
-  to be set there finely (§5; R1835).
+  stretch. A thing that gains and loses in equal parts makes a step that is always the same, as a grain of dust in
+  space does, by an answer that comes by shares (R1846). What would do it sharply, one of K kept, is not known, nor
+  what would fit the step to the thing's own move. A cycle needs it as much as the keeping. One thing can do both, a
+  home that is drawn to the thing (§5; R1833), but only as deep as one read, and with no place of the K kept at each
+  act. Something falling from a ridge keeps one of the K, but once, and it has to be set there finely (§5; R1835).
 - *What sets K for a thing* (R1659), *and what would set a tick* (§15; R1698). Until one of them is named, by routes
   physics does not already tie for K (R1802, R1805), the cycle predicts nothing of its own. The second is two questions
   (§11; R1788). What makes acts even is a part that comes back, or many meetings counted, and nothing in a cycle; what
