@@ -1,9 +1,9 @@
 # Is there anything in the world whose places are as wide as its last step?
 
-*25 December 2026. Tom, asked whether to look: "Look for it". Script: `runs/step-wide/check.py` (a few seconds).
-Eight web searches; one paper read (Hansen and others 2001, "The stability balloon for two-dimensional vortex ripple
-patterns", arXiv cond-mat/0106465), two read in part, the rest as a search or an abstract gave them. No paper changed;
-a wording is offered at the end.*
+*25 December 2026. Tom, asked whether to look: "Look for it". Script: `runs/step-wide/check.py` (a few seconds). Eight
+web searches; one paper read (Hansen and others 2001, "The stability balloon for two-dimensional vortex ripple
+patterns", arXiv cond-mat/0106465), two read in part, the rest as a search or an abstract gave them. Ruled (R1855),
+and *Reads and Writes* §5 "Ripples under a wave" has it.*
 
 **In short: one half of R1854's rule is common in the world, and nearly exact in one case. Nothing was found that does
 the whole of it.** Sand under waves makes its hollows as wide as a fixed part of the water's last stroke. But the stroke
@@ -65,7 +65,7 @@ no place kept. In lightning home does go to a place kept, but nothing found says
 *What was not looked for:* the other marks that go with a stroke, in soils, ice and metals; and any case where a thing's own
 move makes the stroke, as a stone rocked in the hollow it has worn. One search for such a stone gave nothing.
 
-## The wording offered
+## Ruled, 25 December 2026 (R1855; Tom: "Record and add it")
 
 > A place as wide as a step is met in the world, though not the whole rule. Sand under waves lies in ripples whose
 > width is a fixed part of the water's last stroke, about two thirds, whatever the stroke, over a wide range, and a stroke
