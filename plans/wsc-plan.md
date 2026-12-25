@@ -137,12 +137,14 @@ counts bits is one of many.
 the streams. A loss on real data would add how much. It takes a minute or two once the data are fetched, if that is
 wanted for its own sake.
 
-**One thing it shows about the paper, which is Tom's to rule on.** The first page's table and §5 "Half the last step"
-have the mean of many steps the better for a moving thing only *where few places are kept*. At the same ratio of ½ the
+**One thing it showed about the paper, since added to it** (25 Dec 2026, Tom: "Add it to the paper"). The first page's
+table and §5 "Half the last step" had the mean of many steps the better for a moving thing only *where few places are kept*. At the same ratio of ½ the
 two leave the same loss for a bell's moves, and the mean of ten steps does it with 3.1 bits a read where half the last
 step takes 4.3, with every place there. So for a thing that moves the mean is the better by bits, whatever places there
 are. Half the last step is the better for a thing that holds still, and for having one rule for both. That is what R1857
-claims, and it stands.
+claims, and it stands. Counted as the paper counts a read's bits, given every place before it, the bell's figures are
+3.1 and 3.8 (`runs/one-rule/samebits.py`). One fixed code, as here, charges half the last step more. A strict to and
+fro, not among the streams here, goes the other way.
 
 **What would persuade** is still what R1698 and R1805 say: a number written first that the usual account does not give,
 or something found in the world that does the write.

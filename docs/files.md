@@ -47,7 +47,9 @@ R1854 with its ratio ½ and not 1. About 1.5 bits a read for a still thing; a lo
 laws. K is twice as large, and all its places have to be there. Ruled the same day (R1857), and checked from scratch
 by a second Claude: `second.py` has what it found, a bound that the rule cannot run away among it. `bound.py` has how
 far it can be driven at each ratio: any under 2 has a bound. So since R1860 the first page asks for a fixed part of
-the step, with the half its example. Half a minute each at the most.
+the step, with the half its example. `samebits.py` sets it against the mean of ten steps at the same bits a read, by
+law, with the reason the mean does better for a thing that moves (it imports `runs/wsc/machine.py` for the moves told
+by the ones before). Half a minute each at the most.
 
 *`plans/ripples.md`, `runs/ripples/check.py` (25 Dec 2026, Tom: "Look for one").* Beside `plans/step-wide.md` (R1855),
 which another session made at the same time and which agrees. What it adds: ripples follow many strokes and not the

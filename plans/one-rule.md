@@ -108,6 +108,12 @@ bound; at 2 they need not narrow even for a thing that holds still. `runs/one-ru
 the worst any moves can do: a mean square step of 3.7 M at ½, which is the to and fro's 0.078 M of loss, 8.4 M at 1,
 33 M at 1½ and over 90 M at 1.9.
 
+*Added after that (Tom: "Add it to the paper").* "Where they are few the mean does better" holds with every place there
+too, counted in bits. `runs/one-rule/samebits.py` (twenty seconds) counts bits as `second.py` does, for all twelve
+laws. Three tenths of the mean of ten steps loses about a third of what half the last step loses, for at most 0.2 of a
+bit a read more. Moves told in part by the ones before go the same way, and a strict to and fro the other. A thing
+that holds still is told far faster by half the last step, so it stays the one rule for both kinds.
+
 ## Ruled, 25 December 2026 (R1857; Tom: "Record the ruling")
 
 > One rule suits a thing that holds still and one that moves: the next read's places are half as wide as home's last
