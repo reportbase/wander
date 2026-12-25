@@ -1,0 +1,20 @@
+A. Twelve laws, no move told by the ones before: loss over M, least and most; missed before the next read over M; the farthest place kept, 999 reads in 1,000. And 400 patterns gone through over and over
+   f = 1     loss 0.0864 to 0.1219, most over least 1.41; missed 1.087 to 1.333; place 30 (first three laws) | patterns: loss 0.0596 to 0.1676, 99 in 100 under 0.1618; missed at most 1.73
+   f = 0.75  loss 0.0517 to 0.0635, most over least 1.23; missed 1.051 to 1.161; place 58 (first three laws) | patterns: loss 0.0276 to 0.0964, 99 in 100 under 0.0787; missed at most 1.53
+   f = 0.5   loss 0.0213 to 0.0234, most over least 1.10; missed 1.021 to 1.070; place 133 (first three laws) | patterns: loss 0.0154 to 0.0333, 99 in 100 under 0.0291; missed at most 1.51
+   f = 0.25  loss 0.0052 to 0.0054, most over least 1.04; missed 0.999 to 1.020; place 482 (first three laws) | patterns: loss 0.0046 to 0.0067, 99 in 100 under 0.0061; missed at most 1.26
+   T = 10    loss 0.0999 to 0.1115, most over least 1.12; missed 1.099 to 1.161; place 6 (first three laws) | patterns: loss 0.0717 to 0.2686, 99 in 100 under 0.1984; missed at most 2.29
+   by law, f = 1, 1/2: a bell 0.1013, 0.0217; even 0.0977, 0.0217; falls off alike 0.1069, 0.0219; a bell, rests 90 0.1120, 0.0228; a bell, rests 99 0.1117, 0.0230; one size 0.0864, 0.0213; one size or a rest 0.1084, 0.0226; +10 one in 11, else -1 0.1157, 0.0224; 3 in 100 twenty times larger 0.1219, 0.0230; 1 in 1,000 fifty times larger 0.1141, 0.0224; one size, rests 90 0.1176, 0.0234; one size, rests 99 0.1088, 0.0229
+B. A thing that holds still: bits a read on the mean, exact, begun at K = 2
+   f = 1     2.00 1.00 0.50 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00   all 11.5
+   f = 0.75  2.00 1.36 1.07 1.27 1.07 1.07 1.20 1.25 1.19 1.16 1.17   all 13.8
+   f = 0.5   2.00 1.50 1.54 1.60 1.52 1.54 1.52 1.53 1.53 1.52 1.52   all 17.3
+   f = 0.25  2.00 2.36 2.15 1.97 2.00 2.05 2.05 2.05   all 16.6
+C. Fewer places kept, 4, 8 or 16 either side of home: missed over M
+   f = 1   a bell            4: 1.143  8: 1.107  16: 1.102
+   f = 1   a bell, rests 90  4: 5.301  8: 3.586  16: 2.848
+   f = 0.5 a bell            4: 1.570  8: 1.116  16: 1.044
+   f = 0.5 a bell, rests 90  4: 13.757  8: 6.382  16: 4.392
+D. The move a hundred times larger or smaller, f = 1/2: loss over M 0.0217 0.0217 0.0217
+E. An answer that leans, a thing that holds still: loss over the lean's square f=1.0: 0.1903 f=0.5: 0.0435
+F. The move grows sixteen times: the width over what it comes to, the reads after f=1.0: 0.06 0.90 0.95 0.98 0.99 f=0.5: 0.06 0.98 0.99 1.00 1.00
