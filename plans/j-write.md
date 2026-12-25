@@ -1,12 +1,12 @@
 # The write can find K by J
 
-*25 December 2026. Tom: "the k slots have fish eye distortion J but it's negligible at large K. the idea is that K only
-needs to be as large as when J approaches 0. the write could use this information to figure out k." Not ruled. Script:
-`runs/j-write/check.py`.*
+*25 December 2026. Tom: "the k slots have fish eye distortion J but it's negligible at large K. the idea is that K
+only needs to be as large as when J approaches 0. the write could use this information to figure out k." Not ruled.
+Script: `runs/j-write/check.py`.*
 
-**In short: it can.** J is made small against what the thing itself blurs between reads. The write can tell when that is
-so from the places it keeps, two at a time, with no size told to it. It settles where J is about a twenty-fifth of what
-the thing's own move takes, for a slow thing and a fast one alike.
+**In short: it can.** J is made small against what the thing itself blurs between reads. The write can tell when that
+is so from the places it keeps, two at a time, with no size told to it. It settles where J is about a twenty-fifth of
+what the thing's own move takes, for a slow thing and a fast one alike.
 
 ## The fish eye, exactly
 
@@ -37,8 +37,8 @@ So K need be only so large, and how large is the thing's: about 1 over its move.
 
 ## How the write can tell
 
-J is noticed only against a finer read (R1804), and geometry makes no test (R1810). But the write has two kept places in
-a row, and they do test it.
+J is noticed only against a finer read (R1804), and geometry makes no test (R1810). But the write has two kept places
+in a row, and they do test it.
 
 *After a read, home goes to the middle of the place kept. If the next place kept is one of the two beside home, the
 thing has stayed: take more places. If it is farther out, the thing has left: take fewer.*
@@ -52,34 +52,35 @@ as it has left. There the two are level, and for small shares, exactly:
 Run at moves of 0.2, 0.02 and 0.002, with a share of 1.5, K came out at 23, 259 and 1,971, and J at 0.060 of M each
 time. So the write misses 6% more than if K had no end, and it was told nothing.
 
-- **It follows.** When the move grew 16 times, K was within a half of its new size in five reads.
-- **A thing that holds still** never leaves, so K grows at every read and J goes to 0. With doubling, 12 reads bring J to
-  10⁻⁷. Only home and K are kept. (The last place alone, at one K, tells no more after the second read, R1836.)
-- **An answer that leans** stops K too, where a place is about as wide as the lean. J is then a tenth or so of what the
-  lean takes.
+- **It follows.** When the move grew 16 times, K was within a half of its new size in five reads (run with down three
+  times up).
+- **A thing that holds still** never leaves, so K grows at every read and J goes to 0. With doubling, 12 reads bring J
+  to 10⁻⁷. Only home and K are kept. (The last place alone, at one K, tells no more after the second read, R1836.)
+- **An answer that leans** stops K too, where a place is about as wide as the lean. J is then a tenth or so of what
+  the lean takes.
 
 ## What this closes
 
-R1811 has a found K as what one amount is to another, with something against it on both sides. Here are both sides, for
-one thing. J pushes toward more places. The thing's own move, or its lean, pushes toward fewer. And R1845's and R1847's
-m, the size of the thing's move, need not be put in: K finds it. `plans/fit-step.md` found the same for the step at
-K = 2, the same day in another session. This is that rule said of K, and it says what the step was for: J.
+R1811 has a found K as what one amount is to another, with something against it on both sides. Here are both sides,
+for one thing. J pushes toward more places. The thing's own move, or its lean, pushes toward fewer. And R1845's and
+R1847's m, the size of the thing's move, need not be put in: K finds it. `plans/fit-step.md` found the same for the
+step at K = 2, the same day in another session. This is that rule said of K, and it says what the step was for: J.
 
-It is also what Tom said on 24 December, that with K and J set by the physics "there is no free parameter, it's a closed
-mechanism".
+It is also what Tom said on 24 December, that with K and J set by the physics "there is no free parameter, it's a
+closed mechanism".
 
 ## What is still put in, and where it stops
 
-- **The balance.** That up and down go by one share is a choice, the one that prefers neither. With down three times up,
-  J settles at 0.53 of M and not 0.06. So how small counts as negligible is not J's to say, as R1810 has it.
+- **The balance.** That up and down go by one share is a choice, the one that prefers neither. With down three times
+  up, J settles at 0.53 of M and not 0.06. So how small counts as negligible is not J's to say, as R1810 has it.
 - **The share itself,** a pure number. Small ones settle a little nearer 0.039 and take longer. At 3 it fails: K falls
   away and does not hold.
 - **A read of K places all round at each act.** A write with 2 places only has to take steps in place of a larger K.
 - The move is a bell's, no way preferred, each not told by the last. Another law of moving changes 0.039.
 - Streams made for it, and no evidence about the world. **Nothing in the world was found that does this,** nor looked
   for here.
-- Making a scale finer or coarser by what was just kept is known in signal coding (Jayant 1973, from memory, not looked
-  up). That it is J being weighed against the thing's own move was not searched for. No new number (R1698).
+- Making a scale finer or coarser by what was just kept is known in signal coding (Jayant 1973, from memory, not
+  looked up). That it is J being weighed against the thing's own move was not searched for. No new number (R1698).
 
 ## A wording offered, not ruled
 
