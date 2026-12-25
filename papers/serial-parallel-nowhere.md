@@ -14550,6 +14550,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1840 recorded** (25 Dec 2026; Tom: "yes, record the ruling and add it to section 2"): *Reads and Writes* §2
   "One read between any two", new; the first page, a pointer and a row of its table; C2.29; the state page's first
   premise.
+- **What an odd count leaves** (25 Dec 2026; Tom: "yes, work out what an odd count leaves"; `plans/odd-count.md`,
+  `runs/odd-count/check.py`): the ordinary relation space, as an even one does, for any count of 3 or more on every
+  read. What lies across comes out, though no step lands on it. A shorter argument than R1830's, read for a break by
+  a second Claude and by no mathematician. A wording is offered, not ruled; the paper unchanged; no new number
+  (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

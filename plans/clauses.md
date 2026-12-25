@@ -35,7 +35,7 @@ clauses are cut, so no count is claimed.
 | 6 | One move of the whole takes reads to reads, and each place of a read to its next. | Moves that keep the weight alone: near places fly apart (the first page's table). | No. |
 | 7 | K is finite. | The relation space with no slot (the first page's table). | No. |
 | 8 | K is 2 or more. | How a and b stand may take two numbers and not one (below). If a read is said to be a line, only the bit is lost. | No. |
-| 9 | K steps come to *another* place, and K *more* come home: the count right round is even. | An odd count, three places right round for one. No step comes to what lies across, and neighbours have the law 1/(1 + s + s²). | Not as things stand. Whether an odd count on every read still leaves only the ordinary relation space is open. |
+| 9 | K steps come to *another* place, and K *more* come home: the count right round is even. | An odd count, three places right round for one. No step comes to what lies across, and neighbours have the law 1/(1 + s + s²). | With a third, yes for the stage: any count of 3 or more on every read leaves only the ordinary relation space, and what lies across comes out (`plans/odd-count.md`). It is what makes what lies across one of the read's own places. |
 | 10 | The K places hold the read whole. | Three members 60 degrees apart have K like places between each two, which do not end at what lies across (`plans/k-for-across.md`). | No. |
 | 11 | They are on *every* read. | The twisted band (§2, "The read on the twisted band"). | No. |
 | 12 | Moves carry a read's places along. | Any choice of places, read by read, will do, and what lies across from a home is not a read (`plans/k-for-across.md`). | No. |
