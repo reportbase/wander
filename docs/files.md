@@ -61,6 +61,12 @@ is given, for *Reads and Writes* §5 "What no range costs": the bits left by the
 density's, the least at the nexus, a known size badly chosen, twice as far, and Elias's code for the doubling alone.
 About four seconds; its output is beside it.
 
+*Essay 66, The knob that sets itself (25 Dec 2026, Tom: "Write an essay on what you learned").*
+`papers/essays/66-the-knob-that-sets-itself.md`, on `essays.html` and in the essays' README. What `follow.html` taught:
+the rule never uses where home stands; home lands on a thing that jumps and leaves it at the next read, a third of the
+jump's square in all; a K held large enough keeps nearer than the K found, which only nobody had to choose; a fine ring
+looks whole; and a whole turn between two reads is not told.
+
 *Essay 65, The calendar with no last page (25 Dec 2026, Tom: "write an essay on what the calendar dial taught").*
 `papers/essays/65-the-calendar-with-no-last-page.md`, on `essays.html` and in the essays' README. What the calendar
 repository's `endless.html` taught: no end and keeping one's place go together; home has to be put in, since the dial's

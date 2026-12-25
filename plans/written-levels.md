@@ -620,6 +620,8 @@ too small is physics' to say" ends its measured streams with the cycle's own tim
 cycle settles at is the field's and the rate's together, never the field's alone (`runs/byt/byt6.py`)." It would be
 recorded under R1810. That is Tom's to rule; until then the paper stands as ruled.
 
+**Added** (25 Dec 2026, Tom: "Add and record"): the sentence is in §4, recorded under R1810, with C4.33.
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous
