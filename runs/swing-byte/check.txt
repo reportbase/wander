@@ -1,0 +1,19 @@
+1. EACH WAIT SET BY THE PLACE KEPT (exact)
+   1536 starts, three in each of 512 places: 0 named wrong, so 256 bytes, each from one place of 256, on either half
+   after the first, each wait is a crossing and this much more or less: 1/16, 1/32, 1/64, 1/128, 1/256, 1/512 
+   the eight reads take 6.50 to 7.50 crossings
+2. WAITS SET BEFOREHAND, NOTHING KEPT (exact)
+   3,000 lots of seven waits: never more than 32 places of the 512, 4 edges a read and 8 reads
+   even waits, a crossing and 1/32: 32 places, all alike: True; so 16 of 256, half a byte
+   waits doubled do no better for where it is: 32
+3. WAITS DOUBLED, FROM A KNOWN START: THE BYTE OF ITS PACE (exact)
+   let go from home and read after 1, 2, 4 ... 128 goes: 512 paces, 0 named wrong; 128 goes
+4. A PACE THAT IS NOT QUITE KNOWN (computed)
+   off by 3e-03: the byte right 0.011, right or the next one 0.025
+   off by 1e-03: the byte right 0.012, right or the next one 0.059
+   off by 3e-04: the byte right 0.116, right or the next one 0.968
+   off by 1e-04: the byte right 0.698, right or the next one 1.000
+   off by 3e-05: the byte right 0.910, right or the next one 1.000
+   off by 1e-05: the byte right 0.970, right or the next one 1.000
+5. THE FIRST PAGE'S WRITE, K FREE: PLACES HALF AS WIDE AS THE LAST STEP (computed)
+   reads until one byte is left: 5: 0.127, 6: 0.417, 7: 0.268, 8: 0.121, 9: 0.043, 10: 0.016, 11: 0.005, 12: 0.002 ; mean 6.62

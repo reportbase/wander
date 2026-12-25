@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A byte from a swing</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages; gold marks the nexus alone. The page carries no text: the account is the
+   paper's, its section 5, and plans/swing-byte.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: flex-end; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl > span { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: 1.62fr 1fr; gap: 22px; }
+@media (max-width: 640px) { .duo { grid-template-columns: 1fr; } h1 { font-size: 25px; } .figure { padding: 10px; } }
+.figure svg { display: block; width: 100%; height: auto; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+/* on a narrow screen the ring and the 256 places stand side by side under the swing, and the bytes under them */
+#all { display: grid; gap: 22px; } #pair2 svg { height: 330px; width: auto; max-width: 100%; margin: 0 auto; }
+@media (max-width: 640px) { #all { grid-template-columns: 1fr 1fr; gap: 14px; } main { gap: 14px; } #pair1, #pair2 { display: contents; }
+  .wide { grid-column: 1 / -1; } #pair2 #field { height: auto; width: 100%; } #pair2 #bytes { height: 176px; } }
+#field { cursor: pointer; touch-action: manipulation; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>A byte from a swing</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="ctl"><span id="lw">Wait to the next read</span><div class="seg" id="segW" role="group" aria-labelledby="lw"><button type="button" data-v="kept">Set by the place kept</button><button type="button" data-v="even">Always the same</button></div></div>
+    <div class="ctl"><span id="ls">The swing</span><div class="seg" role="group" aria-labelledby="ls"><button type="button" id="bPlay">Stop</button></div></div>
+  </div>
+
+  <div id="all">
+    <div class="duo" id="pair1">
+      <div class="figure wide"><svg id="swing" viewBox="0 14 560 382" role="img" aria-label="A swing over its path. Home, the open circle, stays at the middle. The dark line along the path is where the swing could be, by what has been kept so far; each read cuts it at home and one side is kept"></svg></div>
+      <div class="figure"><svg id="ring" viewBox="28 28 344 344" role="img" aria-label="The same round a ring: the swing goes round once a crossing, and home stays at the foot. The dark line, where the swing could be, goes round with it and is cut at each read"></svg></div>
+    </div>
+    <div class="duo" id="pair2">
+      <div class="figure"><svg id="field" viewBox="0 0 318 318" tabindex="0" role="slider" aria-valuemin="0" aria-valuemax="255" aria-valuenow="0" aria-label="The 256 places the swing can be read at, from home to what lies across, sixteen to a row. The dark ones are those it could still be at. Pick one and the next eight reads begin there; arrow keys do the same"></svg></div>
+      <div class="figure wide"><svg id="bytes" viewBox="0 0 158 318" role="img" aria-label="The bytes, a row each and the newest at the top: a full square is a 1, an open one a 0, and a pale one was not told"></svg></div>
+    </div>
+  </div>
+</main>
+
+<script src="divider.js"></script>
+<script>
+(function () {
+  'use strict';
+  // A BYTE FROM A SWING (25 Dec 2026, Tom: "Let's see if this mechanism can create bytes from just rotating the swing").
+  // The swing of swing.html, its height blue and its rate red.  It goes round the pair's ring once a crossing by itself, so all
+  // that turns it is waiting; nothing touches it and nothing stops it.  Home stays at the middle of the path.  A read has K = 2:
+  // four places right round, edges at home, at the two nexuses and at what lies across, and it leaves which of them the swing is
+  // in.  A byte is one of the 256 places from home to what lies across; the first read tells which half of the crossing as well.
+  //
+  // The dark line is where the swing could be, by the places kept so far.  It goes with the swing, and each read cuts it.
+  // The two buttons differ in one thing, the wait to the next read:
+  //   set by the place kept: a crossing, and as much more or less as brings the middle of the dark line to home.  So home cuts it
+  //     in half each time, the bit is which way the wait was off, and eight reads leave one place of the 256: a byte;
+  //   always the same: a crossing and 1/32, the best there is.  Eight reads have 32 edges right round between them, whatever the
+  //     waits, if the waits are set beforehand, so they leave 16 of the 256: half a byte, and it never gets the other half.
+  // So it is the keeping that makes a byte, and not the going round.  Put in: that the swing's pace is known and steady (it has
+  // to be, to about 3 parts in 100,000), and that what is kept sets the wait.  runs/swing-byte/check.py, plans/swing-byte.md.
+  // The bits are bookkeeping about a drawn swing: no write in the world (R1746), and no evidence of anything.
+  var $ = function (id) { return document.getElementById(id); }, css = function (v) { return 'var(' + v + ')'; }, f1 = function (x) { return x.toFixed(2); };
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches, q = new URLSearchParams(location.search);
+  var CROSS = 1500, WIDE = 52, ALL = 512, READS = 8, REST = 1.4, ROWS = window.innerWidth > 640 ? 16 : 8;   // a crossing in ms; how wide it swings, in degrees; places right round
+  var wrap = function (x) { return x - Math.floor(x + 0.5); }, one = function (x) { return x - Math.floor(x); }, fold = function (x) { x -= 2 * Math.floor(x / 2); return x > 1 ? 2 - x : x; };
+  // x: how far on it is, 1 a crossing: 0 the left top, 0.5 the middle, 1 the right top.  From home it is x - 0.5
+  var st = { x: 0.2, on: false, mode: 'kept', next: 0, first: 0, lo: 0, hi: 1, n: 0, stood: [], done: false, past: [], pick: null };
+
+  // ── THE READ AND THE WAIT ──
+  // lo to hi: where it was at the first read, by all that has been kept, 0 to 1 from home round to home
+  function read(at) {
+    var u = one(at - 0.5), k = Math.min(3, Math.floor(u * 4)), gone = at - st.first;
+    if (st.n === 0) { st.first = at; st.lo = k / 4; st.hi = (k + 1) / 4; }
+    else { var a = k / 4 - gone; a += Math.round((st.lo + st.hi) / 2 - (a + 0.125)); st.lo = Math.max(st.lo, a); st.hi = Math.min(st.hi, a + 0.25); }
+    st.n++; st.read = at; st.stood.push(u);
+    if (st.n === READS) { st.done = true; st.past.unshift(bits()); if (st.past.length > ROWS - 1) st.past.pop(); st.next = at + REST; }
+    else st.next = at + 1 + (st.mode === 'even' ? 1 / 32 : wrap(-((st.lo + st.hi) / 2 + at - st.first))); }
+  // the next eight begin at the place picked, or anywhere
+  function begin() { var c = st.pick == null ? Math.floor(Math.random() * ALL) : st.pick, u = (c + 0.2 + 0.6 * Math.random()) / ALL;
+    st.n = 0; st.lo = 0; st.hi = 1; st.stood = []; st.done = false; st.goal = st.pick; st.pick = null; st.next = st.x + 0.35 + one(u + 0.5 - st.x - 0.35); }
+  function could() { var o = []; for (var c = Math.floor(st.lo * ALL + 1e-6); c < st.hi * ALL - 1e-6; c++) { var p = c & 255; if (o.indexOf(p) < 0) o.push(p); if (o.length === 256) break; } return o; }
+  // a bit is told when every place left has it alike
+  function bits() { var all = could(), o = []; for (var b = 7; b >= 0; b--) { var ones = all.filter(function (p) { return p >> b & 1; }).length; o.push(ones === all.length ? 1 : ones ? null : 0); } return o; }
+
+  // ── THE LAYOUTS: a place p, 0 to 1 from the left top to the right, on the path and on the ring ──
+  var PX = 280, PY = 34, L = 262, RP = L + 40, WP = 36, C = 200, RR = 122, WR = 52, CELL = 20;
+  function onPath(p, r) { var t = -WIDE * Math.PI / 180 * Math.cos(Math.PI * fold(p)); return [PX + r * Math.sin(t), PY + r * Math.cos(t)]; }
+  function onRing(p, r) { var t = 2 * Math.PI * p - Math.PI / 2; return [C + r * Math.cos(t), C + r * Math.sin(t)]; }
+  var ROUND = (function () { var o = [], n = 240; for (var i = 0; i <= n; i++) { var a = Math.abs(Math.cos(Math.PI * i / n)), b = Math.abs(Math.sin(Math.PI * i / n)); o.push([i / n, b / (a + b)]); } return o; })();
+  function cuts(at, r, w) { return [0, 0.25, 0.5, 0.75].map(function (p) { var x = at(p, r - w / 2 - 2), y = at(p, r + w / 2 + 2); return '<path d="M' + f1(x[0]) + ' ' + f1(x[1]) + 'L' + f1(y[0]) + ' ' + f1(y[1]) + '" stroke="' + css('--panel') + '" stroke-width="4"/>'; }).join('') +
+    [0.25, 0.75].map(function (p) { var z = at(p, r); return DIVIDER.nexus(z[0], z[1], 9); }).join(''); }
+  function open(z) { return '<circle cx="' + f1(z[0]) + '" cy="' + f1(z[1]) + '" r="8" fill="' + css('--panel') + '" stroke="' + css('--fg') + '" stroke-width="3"/>'; }
+  function full(z) { return '<circle cx="' + f1(z[0]) + '" cy="' + f1(z[1]) + '" r="11" fill="' + css('--fg') + '" stroke="' + css('--panel') + '" stroke-width="3"/>'; }
+  function arc(at, a, b, r) { var n = Math.max(2, Math.ceil((b - a) * 120)), o = []; for (var i = 0; i <= n; i++) { var z = at(a + (b - a) * i / n, r); o.push(f1(z[0]) + ' ' + f1(z[1])); }
+    return '<path d="M' + o.join('L') + '" fill="none" stroke="' + css('--fg') + '" stroke-width="8" stroke-linecap="' + (b - a > 0.02 ? 'butt' : 'round') + '" stroke-linejoin="round"/>'; }
+  // home's edge, lit as the read is taken
+  function flash(at, r, w) { var since = st.n ? st.x - st.read : 9; if (since > 0.4) return ''; var x = at(0.5, r - w / 2 - 2), y = at(0.5, r + w / 2 + 2);
+    return '<path d="M' + f1(x[0]) + ' ' + f1(x[1]) + 'L' + f1(y[0]) + ' ' + f1(y[1]) + '" stroke="' + css('--fg') + '" stroke-width="6" opacity="' + f1(1 - since / 0.4) + '"/>'; }
+
+  $('swing').innerHTML = DIVIDER.band(onPath, ROUND, RP, WP) + cuts(onPath, RP, WP) + '<path d="M196 ' + PY + 'H364" stroke="' + css('--line') + '" stroke-width="9" stroke-linecap="round"/><g></g>';
+  $('ring').innerHTML = DIVIDER.band(onRing, ROUND, RR, WR) + cuts(onRing, RR, WR) + '<g></g>';
+  var gs = $('swing').querySelector('g'), gr = $('ring').querySelector('g');
+  function draw() {
+    var x = st.x, p = one(x), deg = WIDE * Math.cos(Math.PI * x), e = onPath(x, RP - WP / 2), OUT = RP + WP / 2 + 12, OR = RR + WR / 2 + 12;
+    // the dark line now: as far on from where it was at the first read as the swing has gone since, on the same crossing as it is
+    var back = st.n ? x - st.first + 0.5 + Math.floor(st.first - 0.5) : 0, a = st.n ? st.lo + back : 0, b = st.n ? st.hi + back : 1;
+    gs.innerHTML = '<path d="M' + PX + ' ' + PY + 'L' + f1(e[0]) + ' ' + f1(e[1]) + '" stroke="' + css('--hair') + '" stroke-width="2"/>' +
+      '<g transform="rotate(' + f1(deg) + ' ' + PX + ' ' + PY + ')"><path d="M' + PX + ' ' + PY + 'V' + (PY + L) + '" stroke="' + css('--fg') + '" stroke-width="3"/>' +
+      '<rect x="' + (PX - 30) + '" y="' + (PY + L - 5) + '" width="60" height="10" rx="4" fill="' + css('--fg') + '"/></g><circle cx="' + PX + '" cy="' + PY + '" r="7" fill="' + css('--fg') + '"/>' +
+      arc(onPath, a, b, OUT) + flash(onPath, RP, WP) + open(onPath(0.5, OUT)) + full(onPath(x, RP));
+    var c = onRing(0.5, RR - WR / 2 - 15), marks = st.stood.map(function (u, i) { var z = onRing(u + 0.5, RR - WR / 2 - 15); return '<circle cx="' + f1(z[0]) + '" cy="' + f1(z[1]) + '" r="' + f1(5.5 - 0.35 * i) + '" fill="' + css('--fg') + '"/>'; }).join('');
+    gr.innerHTML = '<path d="M200 200L' + f1(c[0]) + ' ' + f1(c[1]) + '" stroke="' + css('--fg') + '" stroke-width="3" stroke-linecap="round"/><circle cx="200" cy="200" r="5" fill="' + css('--fg') + '"/>' +
+      open(c) + marks + arc(onRing, a, b, OR) + flash(onRing, RR, WR) + full(onRing(p, RR)); }
+
+  // ── THE 256 PLACES, AND THE BYTES ──
+  function square(x, y, w, kind) { return kind === 1 ? '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + w + '" rx="3" fill="' + css('--fg') + '"/>' :
+    kind === 0 ? '<rect x="' + (x + 1.25) + '" y="' + (y + 1.25) + '" width="' + (w - 2.5) + '" height="' + (w - 2.5) + '" rx="2" fill="none" stroke="' + css('--fg') + '" stroke-width="2.5"/>' :
+    '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + w + '" rx="3" fill="' + css('--faint') + '"/>'; }
+  function table() {
+    var left = {}, o = ''; could().forEach(function (p) { left[p] = 1; });
+    for (var p = 0; p < 256; p++) o += square(p % 16 * CELL, (p >> 4) * CELL, CELL - 2, left[p] ? 1 : null);
+    var g = st.pick != null ? st.pick : st.goal; if (g != null) { g &= 255; o += '<rect x="' + (g % 16 * CELL - 1) + '" y="' + ((g >> 4) * CELL - 1) + '" width="' + CELL + '" height="' + CELL + '" rx="4" fill="none" stroke="' + css('--line') + '" stroke-width="2.5"/>'; }
+    $('field').innerHTML = o;
+    var rows = st.done ? st.past : [bits()].concat(st.past), t = '';
+    for (var r = 0; r < ROWS; r++) for (var b = 0; b < 8; b++) if (rows[r]) t += square(b * CELL, r * CELL, CELL - 2, rows[r][b]);
+    $('bytes').innerHTML = t; $('bytes').setAttribute('viewBox', '0 0 158 ' + (ROWS * CELL - 2)); }
+
+  // ── THE BEAT ──
+  var last = 0, frame = 0;
+  function on(far) { st.x += far; var saw = false; while (st.next <= st.x) { if (st.done) begin(); else read(st.next); saw = true; }
+    if (saw) table(); if (st.x > 4096 && st.n === 0) { st.x -= 4096; st.next -= 4096; } draw(); }
+  function go(now) { frame = 0; if (!st.on) return; var ms = last ? Math.min(80, now - last) : 0; last = now; on(ms / CROSS); frame = requestAnimationFrame(go); }
+  function run(yes) { st.on = yes; last = 0; $('bPlay').textContent = yes ? 'Stop' : 'Swing'; if (yes && !frame) frame = requestAnimationFrame(go); }
+  function wait(mode) { st.mode = mode; [].forEach.call($('segW').children, function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === mode)); }); st.past = []; begin(); table(); draw(); }
+  function pick(c) { st.pick = Math.max(0, Math.min(255, c)); $('field').setAttribute('aria-valuenow', st.pick); begin(); table(); draw(); if (!st.on) run(true); }
+
+  $('bPlay').addEventListener('click', function () { run(!st.on); });
+  $('segW').addEventListener('click', function (e) { var v = e.target.dataset.v; if (v) { wait(v); if (!st.on) run(true); } });
+  $('field').addEventListener('click', function (e) { var m = this.getScreenCTM(), x = Math.floor((e.clientX - m.e) / m.a / CELL), y = Math.floor((e.clientY - m.f) / m.d / CELL); if (x >= 0 && x < 16 && y >= 0 && y < 16) pick(16 * y + x); });
+  $('field').addEventListener('keydown', function (e) { var d = { ArrowRight: 1, ArrowLeft: -1, ArrowDown: 16, ArrowUp: -16 }[e.key]; if (d) { pick(+this.getAttribute('aria-valuenow') + d); e.preventDefault(); } });
+
+  wait(q.get('waits') === 'even' ? 'even' : 'kept');
+  // it opens with some bytes made and one part way, so that the first look shows what has been going on
+  for (var k = 0; k < 6 * (READS + 2); k++) on(st.next - st.x);
+  while (st.n !== 3) on(st.next - st.x);
+  if (q.has('byte')) { st.pick = Math.max(0, Math.min(255, +q.get('byte') || 0)); $('field').setAttribute('aria-valuenow', st.pick); begin(); }
+  on(0.3); table();
+  run(!calm && q.get('go') !== '0');
+  window.__byte = { state: st, on: on, run: run, wait: wait, pick: pick, could: could, bits: bits };
+})();
+</script>
+</body>
+</html>
