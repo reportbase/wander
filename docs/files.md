@@ -278,6 +278,13 @@ share; B2, B3 held, B1 killed, B4 killed at 80 minutes only: the bound does not 
 humidity stands does, the law so written meeting the cycle at 10 to 40 minutes and at the edge at 80. Script `nts7.py`
 (takes the zip), output `run7.txt`, reproduced by diff.
 
+*`plans/wsc-plan.md` and `runs/wsc/`* — WSC, the write's rule against the standard coder (25 Dec 2026; Tom: "Write the
+test plan"; an exception to R1698 for this test alone). *Planned, not run.* Six recorded streams, each a relation of two
+amounts alike in kind, named and not opened. `machine.py` runs every rule one way and counts bits by one code; `size.py`
+(twelve seconds, `size.txt` beside it) sizes the test on made-up streams, and there half the last step (R1857) keeps
+farther than the standard coder at the same bits for most things that move, and farther than the mean of ten steps for
+all. So the claim on trial is expected to fail, and the plan says it would not persuade.
+
 *`plans/byt-plan.md` and `runs/byt/`* — BYT, whether a measured stream holds a byte (25 Dec 2026; Tom: "yes", to
 planning the search; predictions d3deb2d). The law's depth measured on every stream of the Jena file before any cycle;
 the four deepest run through NTS run 2's cycle. Run 1: all held; no stream holds a byte, the share Tpot/T_K the deepest
