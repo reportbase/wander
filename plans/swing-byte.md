@@ -35,6 +35,51 @@ too, of its pace and not of its place (R1832). What is put in there is the known
 *With K left free,* by the first page's write (R1862, places half as wide as home's last step for the example), a byte
 is told in 6.6 reads on the mean, and nearly always in 5 to 10: a thing near an edge of the 256 takes longer.
 
+## Does it scale?
+
+*Added the same day (Tom: "does this scale. interesting that we can create bytes from a pendulum", then "yes, add the
+scaling figures to the plan"). `runs/swing-byte/scale.py`, a second.*
+
+**More swings: yes. More bits from one place of one swing: only as far as it is steady.**
+
+*More bits in one go.* A bit more is one read more, about a crossing. But the last places are half as wide and the swing
+has gone on a little longer, so its pace has to be known a little more than twice as well. For n bits to come out right
+nine times in ten:
+
+| Bits in one go | The pace known to 1 part in | Right at that pace, of 10,000 drawn |
+| --- | --- | --- |
+| 4 | 680 | 0.904 |
+| 8 | 31,000 | 0.907 |
+| 12 | 820,000 | 0.901 |
+| 16 | 18 million | 0.907 |
+| 24 | 7.4 billion | 0.900 |
+| 32 | 2.6 trillion | 0.900 |
+
+The middle column is worked by hand. The last read is n − 1 crossings or so after the first, and by then a pace off by e
+has put the swing out by (n − 1)e. What is left to it is 1/2ⁿ of a round wide and lies even about home, so it is on the
+wrong side with the chance 2ⁿ(n − 1)e. The read before has half that, and a crossing less to go wrong in, and so on back.
+Together they come to about 2ⁿ(2n − 4)e. The bits go up as the logarithm of how steady the swing is: ten times steadier
+is about three bits more.
+
+*Bytes in turn.* This is how the page takes a number over 255. Each byte is begun afresh, so none asks for a steadier swing
+than another, and m bytes take m times as long. That is for each byte by itself. At the pace that gets one byte right
+nine times in ten, four in a row are all right two times in three, and for all four nine times in ten the pace has to be
+known four times as well. That still beats 32 bits in one go by about twenty million times. The time adds up. A swing that
+crosses once a second gives a byte in about eight seconds and a thousand bytes in over two hours.
+
+*Swings side by side.* A thousand swings give a thousand bytes in the time of one.
+
+*What does not grow.* A swing that nobody touches, its pace known, has one place to tell. After that everything it will do
+is known. To read on gives more digits of the same number and never a new one. Each new byte has to be put in, by a push or
+by when the first read is taken. So the reads find a byte, and the swing does not make one.
+
+*Measured swings* are well short of this. They kept 3 to 6 of the 8 bits as planned (`plans/swb-plan.md`), since their
+pace changes as they die down and their crossings are uneven. Nothing here is a pendulum's alone: whatever goes round
+steadily would do.
+
+*Classical:* halving is how many converters turn an amount into bits, and that each bit more asks for twice the steadiness is
+common knowledge there (both from memory, not searched). No number of the series' own (R1698).
+
 ## What is put in
 
 - The pace, steady and known. Off by 1 part in 10,000 the byte is right seven times in ten and otherwise the next one;
