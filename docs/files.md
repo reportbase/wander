@@ -67,6 +67,12 @@ tries it on cases. Build: `pdflatex` twice, in `papers/`; change the two togethe
 streams").* How many of a read's K slots a and b can land in when they come in n whole parts between them: 4 of 8 for
 3 parts, all 8 from 11. For §3 "Where a stream comes in parts" (R1843).
 
+*`plans/fit-step.md`, `runs/fit-step/check.py` (25 Dec 2026, Tom: "yes, look into what could fit the step"): what could
+fit home's step to a moving thing's own move, with nobody saying how large that is. Three ways: the last side as well as
+the last step kept, the step growing by a share when a side repeats and shrinking when it turns (Jayant 1970); home
+a thing of the same kind as the one it follows; and the thing pushing on the ends of the piece it is in. A wording
+offered as R1851, not yet ruled.*
+
 *`plans/halving-world.md`, `runs/halving-world/check.py` (25 Dec 2026, Tom: "yes, look for something that takes steps
 like this").* A layer of rock that breaks at the middle of each piece keeps one of two sharply, act after act, with steps
 that halve; for a thing that moves, none found. Ruled (R1849; §5 "A layer that breaks").

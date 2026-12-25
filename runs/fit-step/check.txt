@@ -1,0 +1,24 @@
+1. A thing that moves: how far home is from it, in its own moves, with m given to no rule but the first
+   the step m itself:                1.26; a side kept twice running 0.48 of the time
+   up by 1.33, down to 0.7:           1.44, 1.45, 1.44 at m = 1/16, 1/256, 1/4096
+   up by 1.5, down to 0.6:           1.52, 1.52, 1.52 at m = 1/16, 1/256, 1/4096
+   up by 1.6, down to 0.5:           1.61, 1.61, 1.62 at m = 1/16, 1/256, 1/4096
+2. The same rules for a thing that holds still: bits a read
+   up by 1.33, down to 0.7: 0.13
+   up by 1.5, down to 0.6: 0.18
+   up by 1.6, down to 0.5: 0.30
+   the first of them, the worst of 4,000 starts after 10, 40, 80, 160 reads: 2.5e-01, 8.5e-02, 2.0e-02, 1.0e-03
+   shares each other's inverse, 1.5 and 1/1.5, the middle start after 10 and 160 reads: 0.072, 0.072
+3. The thing's move grows sixteen times at read 300 and goes back at read 600 (up 1.33, down 0.7); home's distance in moves
+   read 290: 1.43;   read 305: 2.09;   read 310: 2.50;   read 320: 1.81;   read 340: 1.47;   read 590: 1.45;   read 605: 8.96;   read 610: 5.55;   read 620: 2.85;   read 640: 1.47;   read 890: 1.43;
+4. Up times down has to be under one
+   1.4 and 0.7, 0.98: 1.44
+   1.5 and 0.7, 1.05: runs away
+5. Two like things that hop by a step each, one leaning to the other by the share (1 + d/w)/2: mean of d^2 over w m
+   home's hop 0.5 of the thing's: only home leans 1.26 (worked out 1.25); both lean 0.42 (0.42)
+   home's hop 1 of the thing's: only home leans 0.99 (worked out 1.00); both lean 0.50 (0.50)
+   home's hop 2 of the thing's: only home leans 1.25 (worked out 1.25); both lean 0.83 (0.83)
+6. A piece halved at each read with the thing in it, whose ends the thing pushes on when it passes them
+   m = 1/16: width after a read 0.59 m, home 0.32 m from the thing, held True
+   m = 1/4096: width after a read 0.58 m, home 0.32 m from the thing, held True
+   by sides alone, after a read, the step m: 0.77 m
