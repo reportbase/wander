@@ -55,18 +55,18 @@ Before taking a number, check it is free: `grep -c '\*\*R1234\*\*' papers/serial
   recorded, with its search, in the paper's own words for depth.
 - **Its reader** is an AI model that evaluates it or iterates on it (23 Dec 2026, Tom: "ai is the audience so they can
   evaluate and iterate on it."). The paper's "For the reader" says so at the top, and the claims page serves the
-  evaluator. Every part's claims are on it: the opening's and Part I's 166 rows, Parts II and III's and the Closing's 130.
+  evaluator. Every part's claims are on it: the opening's and Part I's 167 rows, Parts II and III's and the Closing's 130.
 - **Its last stock-take** is `plans/stock-take-4-dec-2026.md` (23 Dec 2026).
 
 ## What is put in
 
 The paper's first page, "The model on one page", has it as four things, two of them the read's: a third possible, and
 K places on every read (R1819, R1830), a, b and c being named so that each lies across from the others; the write's is
-that a thing stands at a place on the read, the place of the K it is in is kept, and home goes a step toward it, by one
-rule (R1831, R1836, R1845, R1847). It stands beside the read and does not follow from it.
-Where each of the eight premises listed before that page went is in `plans/one-page-model.md`, and how mixture and the
-change of names came out in `plans/possible-third.md`. Under it is a table of what is left when each is dropped, with
-what is open. A change to a premise changes that page too.
+that a thing stands at a place on the read, the place of the K it is in is kept, home goes to its middle, and the next
+read's places are as wide as that step (R1831, R1836, R1847, R1854). It stands beside the read and does not follow
+from it. Where each of the eight premises listed before that page went is in `plans/one-page-model.md`, and how
+mixture and the change of names came out in `plans/possible-third.md`. Under it is a table of what is left when each
+is dropped, with what is open. A change to a premise changes that page too.
 
 Named wherever a chain is stated; never "from nothing" (R1716).
 
@@ -75,7 +75,7 @@ Named wherever a chain is stated; never "from nothing" (R1716).
 | A third is possible: there is relation a and relation b and every way they stand, told by one number, which crossing makes the ratio b/a (R1829); any two places have one read between them (enough said of near ones, R1840), and reads join and cross without a jump, near reads to two that cross crossing near by; so the places of three members are a surface (C2.32, R1844). No read holds a third (R1817). Said of a pair alone it comes to the same as mixture, once the K places are put in | R1819, R1826, R1829, R1830, R1837, R1844 | §2 |
 | A finite capacity, K places, no size and no N (continuous streams have none to know, R1843); K a whole number of 2 or more; on every read, of its own, one move of the whole, taking reads to reads with no jump, takes each place to the next one along, K steps ending at what lies across and K more coming home; the steps take what lies across along with the reads (R1850). a, b and c are named so that each lies across from the others. Said of a pair alone, a change of names | R1702, R1703, R1796, R1803, R1826, R1829, R1830 | §2, §3, §4 |
 | The weight, the even turn's: put in as *places alike weigh alike*, a clause of the K places, from which the law follows where a third is possible (R1850); for a pair it follows from the linear rule, the join and a peak or a change of names, and is still a premise as far as data go | R1686, R1695, R1751, R1819, R1830, R1850 | §2, §3 |
-| Something in the world stands at a place on the read, and at each read the place of the K it is in is kept, for certain or only more often than another. Home goes a step toward it for the next read, each step half way between the last and the most the thing can move, which is put in, or two shares in its place, the step growing when the side repeats and shrinking when it turns (R1852): the steps halve for a thing that holds still and settle at its own move for one that moves. Home and its last step are all that is kept. Or by the handover, the last place laid over the whole, for a place that is held a stretch; for a turn gone through again the start, goes alike and the waits are put in instead. A home drawn to the thing can do both, by laws of motion put in, only as deep as one read and with no place of the K kept at each act; a fall from a ridge keeps one of the K once, set there finely. A grain of dust in space keeps one of two at each arrival and goes a step always the same, its answer by shares. A sharp answer is a limit, wanted only of a thing that holds still and by the handover. A layer of rock that breaks at the middle of each piece keeps one of two sharply, act after act, for a thing that holds still, until the pieces are too short to break; none is found for a thing that moves | R1713, R1746, R1831, R1832, R1833, R1835, R1836, R1845, R1846, R1847, R1848, R1849, R1852 | §4, §5 |
+| Something in the world stands at a place on the read, and at each read the place of the K it is in is kept, for certain or only more often than another. Home goes to its middle for the next read, whose places are as wide as that step, so that K may change from read to read, and nothing of the thing's is put in (R1854): K doubles for a thing that holds still, and for one that moves the loss settles at about a tenth of what the move takes. Where K has to stay as it is the step is fitted instead, each half way between the last and the most the thing can move, which is put in, or two shares in its place, the step growing when the side repeats and shrinking when it turns (R1852). Home and its last step are all that is kept. Or by the handover, the last place laid over the whole, for a place that is held a stretch; for a turn gone through again the start, goes alike and the waits are put in instead. A home drawn to the thing can do both, by laws of motion put in, only as deep as one read and with no place of the K kept at each act; a fall from a ridge keeps one of the K once, set there finely. A grain of dust in space keeps one of two at each arrival and goes a step always the same, its answer by shares. A sharp answer is a limit, wanted only of a thing that holds still and by the handover. A layer of rock that breaks at the middle of each piece keeps one of two sharply, act after act, for a thing that holds still, until the pieces are too short to break; none is found for a thing that moves | R1713, R1746, R1831, R1832, R1833, R1835, R1836, R1845, R1846, R1847, R1848, R1849, R1852, R1854 | §4, §5 |
 | A record keeps its order; the laws are the same at all times and places | R1786, R1788 | §6, Part II §11 |
 | For the dual vantage, that the 1 is a length (B = A) | R1766 | §6 |
 | For the quantization loss in an aggregate, that parts are composed as lumped values with independent errors | R1804 | §4 |
@@ -114,7 +114,8 @@ Each was looked for and is kept as a limit, not closed.
   relation space of this kind (R1837). All of a spin's states together are such a whole; with the phase held a and b
   stand there on many rings, one number each (R1839).
 - No read notices its own quantization loss; it is noticed only against a finer read (R1804). Of a thing that holds
-  still it is the steps home has still to take, a bit each (R1853); of one that moves this is not worked.
+  still it is the steps home has still to take, a bit each (R1853); of one that moves a cycle can hold it to about a
+  tenth of what the move takes (R1854), and how small is enough is not told.
 - A facing is bookkeeping (R1817). No read holds how many facings there are or how they are packaged: kept reads tell
   the count, at least n of them, only as finely as the loss allows, K growing as √n to tell it (R1808), and none tell
   the packaging, which is in the key kept with them (R1807, R1823).

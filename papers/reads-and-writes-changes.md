@@ -1297,3 +1297,11 @@ as the whole record is now said of the widest it can be out, or of a bell's move
 moves one read in ten is held 1.47 m off by the record and 1.66 m by one step (R1845, R1846). That the thing's own
 move is the best step is now said in its one sense, and of a read that tells only the side (R1848). C5.35 and C5.39
 follow; C5.42 is new. No premise moved.*
+
+*25 December 2026: R1854 (Tom: "yes, record the ruling and put it on the first page"). A premise is changed. The first
+page's third clause for the write was the step, half way between the last and the most the thing can move, that most
+put in. It is now that the next read's places are as wide as home's last step, so K may change and nothing of the
+thing's is put in. By the second clause home goes to the middle of the place kept. The old clause stands under the new
+one, for where K stays as it is. Two rows join the table, for K not free to change and for places not as wide as the
+step. §5 "K from home's last step" is new, before "A turn gone through again". C5.43 is new. A swap, not a saving; no
+new number (R1698).*
