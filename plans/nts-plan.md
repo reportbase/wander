@@ -379,3 +379,37 @@ order of the steps without a spell of size.
 **What it is not.** One measured stream, one class of spells; the shuffle removes every kind of order at once and does
 not say which kind carried the excess.
 
+
+### Run 6: predictions (25 Dec 2026, Tom: "yes", to the drift test; written and committed before the run)
+
+Run 5 found the humidity's excess of misses over its law in the order of its steps (gone when shuffled, H4) and not in
+the temperature's spells of size (H1 killed). The reading to test: the humidity drifts one way for hours, so its steps
+carry the sign of the last; the stream then sits off-centre in the slot it is held in and leaves it sooner than a first
+passage from the middle, which the law takes. If so the excess is in the order of the steps' signs, not their sizes.
+Three surrogates of the humidity, each rebuilt from its own 10-minute steps (the first value kept, round the ring) and
+read at cadences of 1, 2, 4 and 8 rows by run 2's cycle, with each surrogate's law from its own first passages by run
+5's rule; three draws each:
+
+- **signs drawn afresh:** each step's size kept in its place, its sign drawn at random; the sizes' order kept, the
+  signs' memory lost;
+- **day blocks:** the steps cut into blocks of 144 (a day), the blocks shuffled; memory within a day kept, across days
+  lost;
+- **hour blocks:** blocks of 6 (an hour), shuffled; memory beyond an hour lost. Reported, not predicted.
+
+The miss rate over the law's, from the mean T, is run 5's measure; on the recorded humidity it was 1.49, 1.94, 2.22,
+3.13, and on fully shuffled steps 0.93 to 1.00. The law's range is MBM X4's, [0.8, 1.6].
+
+- **D1 (the steps run one way).** On the recorded humidity the 10-minute steps' lag-1 correlation is positive, and so is
+  the sum of their correlations over lags 1 to 6 (an hour).
+- **D2 (the signs carry it).** With the signs drawn afresh the miss rate over the law's lies in [0.8, 1.6] at every
+  cadence (mean over the draws).
+- **D3 (the day keeps it).** With day blocks shuffled the miss rate over the law's stays above 1.6 at 20, 40 and 80
+  minutes (mean over the draws), where the recorded humidity's was.
+- **D4 (the depth follows).** With the signs drawn afresh the depth found lies in [n_m − 0.5, n_m + 0.25] at every
+  cadence and draw, and within 0.1 of n_m on average at 80 minutes, where the recorded humidity lay 0.29 below.
+
+Kills: D1, the steps do not run one way, and the reading fails at its start; D2, the excess is in the sizes' order and
+not the signs'; D3, the memory that carries it is longer than a day; D4, the depth does not follow the law when the
+signs lose their memory. The 0.1 in D4 is the shuffled stream's own spread about its law in run 5 (+0.007 to +0.041),
+rounded up. Script `runs/nts/nts6.py`, output `run6.txt`; the same zip.
+
