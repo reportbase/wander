@@ -1432,3 +1432,10 @@ breaks", and the opening of §5 says which passage asks what. The loss by the la
 having been a script's rounding. Why the loss is not quite f²M/12 is put right, with what it is for a width that does
 not change. The grain of dust keeps its steps and not a push. The wall's figures are run again with closer contacts. No
 ruling's main claim, premise or limit moved; no new number (R1698).*
+
+*25 December 2026: R1810 extended, the field's step with rate (Tom: "Add and record"). In "Whether K is too small is
+physics' to say" the field passage's last sentence, which left open whether the depth steps with the rate as a walk's
+would, becomes BYT run 8's finding: at one station with no storm in the span, read at one act in one to thirty seconds,
+the depth steps 0.90 for each tenth of the rate, as a walk made of the field's own steps does, though the field's time
+in a slot does not shrink as a walk's does. C4.35 added; C4.33's last clause points to it. The state page is unchanged:
+no premise, limit or item for Tom moved. No new number (R1698).*
