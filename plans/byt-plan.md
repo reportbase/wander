@@ -554,3 +554,50 @@ the field is told by the field's time in a slot against the cycle's own time at 
 **What it is not.** Two stations, one stretch each; the slower stream is every tenth value, not an average of ten; one
 ratio of rates; a walk is not run beside it, so whether a swing and a walk part in how the depth moves with rate is not
 asked.
+
+
+## Run 7 plan: why Boulder's slower read dropped a whole level (25 Dec 2026, before the run)
+
+*Tom: "Plan the Boulder test". Written before run 6's cycles were looked at past its printed lines; the field's own
+daily ranges, drift and times in a slot were measured on run 5's data first, as below, with no cycle run.*
+
+**The question.** In run 6 the slower read (one act in ten seconds) settled 1.00 lower than one a second at Boulder and
+0.71 at Fredericksburg; the account gave 0.5 and 0.7. Boulder's slower cycle was at 8 or less for 0.236 of its second
+half, Fredericksburg's for 0.047. Two causes were looked for in the field first. The field's slow drift over the second
+half is −22 nT at Boulder and −42 at Fredericksburg, so drift would act the wrong way round. Starting off the slot's
+middle, as the pivot rule leaves the field after a climb, shortens the field's time in a 10-slot by about the same
+factor at both (median 31.6 to 11.8 days at Boulder, 6.9 to 2.2 at Fredericksburg), so it does not part them either.
+What does part them is a storm: Boulder's second half (4 April to 8 July) holds 10 May 2024, a daily range of 993 nT,
+from 506 nT below the median to 488 above; Fredericksburg's (24 August to 31 December) has none larger than 262 nT, from
+175 below to 133 above.
+
+**Worked first.** A slot's half-width at depth n is π·m·2^−(n+1): about ±630 nT at 7, ±315 at 8, ±157 at 9, ±79 at
+10. Boulder's storm day leaves an 8-slot about any pivot within 190 nT of the median, so a cycle at 10 falls one level
+an act until its slot holds the swing: to 7 or less. Fredericksburg's largest days stay inside an 8-slot about a pivot
+within 130 nT of its median. A miss costs a level and a unit, so climbing back from 7 to 10 takes W(7) + W(8) + W(9)
+holds with no miss: 4.84 days at one a second and 48.4 days at one in ten seconds. In Boulder's second half of 95 days
+that is about half the span at the slower rate and a twentieth at one a second: the storm costs the slower read ten
+times the time, and by the law about 11.5 days of it at 8 or less with no further miss, half the 22 measured.
+
+**Measured.** `runs/byt/byt7.py`: run 6's data and treatment, both rates, both stations. In each second half: the
+lowest depth at each rate and the day it is first reached; at Boulder, the window from 10 May for 49 days (48.4
+rounded up), and outside it, the same days at both rates, the mean depth at each rate and the slower read's share at 8
+or less; at one a second, the days from 10 May until the cycle is first back at 10.
+
+**Predictions:**
+
+- **V1 (the storm takes it down).** At Boulder the slower read's lowest depth in the second half is 7 or less and is
+  first reached on 10 May; so is the faster read's.
+- **V2 (outside the storm, Boulder is like Fredericksburg).** Outside the 49 days from 10 May, Boulder's slower read is
+  at 8 or less for less than 0.05 of the time (Fredericksburg's whole second half 0.047; 0.05 is a choice).
+- **V3 (the drop outside the storm).** Outside those days Boulder's drop from one a second to one in ten seconds is at
+  least 0.25 and below 0.83, a walk's: the rate's own drop, as at Fredericksburg, without the storm's cost.
+- **V4 (no such storm at Fredericksburg).** In Fredericksburg's second half neither rate goes below 8.
+- **V5 (the faster read recovers in days).** At one a second Boulder's cycle is back at 10 within 10 days of 10 May
+  (4.84 days with no miss; the factor 2 is a choice).
+
+**Kills.** V1 or V4: the storm is not where the drops are. V2 or V3: outside the storm Boulder still drops further,
+and the cause is something else. V5: the faster read is held down by more than the storm's climb.
+
+**What it cannot show.** One storm, one station; the window is the climb with no miss, and misses during the
+recovery are not counted out; the 49 days leave 46 of Boulder's second half, so V2 and V3 rest on a shorter span.
