@@ -43,7 +43,7 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
 .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
 /* on a narrow screen the ring comes first, then the controls, then every width at once, and the ring with K held last */
 @media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } .duo { display: contents; } h1 { font-size: 25px; } .figure { padding: 10px; } .controls { order: 1; } #cardAll { order: 2; } .duo > :last-child { order: 3; } }
-#all { cursor: pointer; }
+#all { cursor: pointer; -webkit-tap-highlight-color: transparent; }
 .figure svg { display: block; width: 100%; height: auto; }
 .duo .figure { display: flex; flex-direction: column; gap: 14px; }
 .figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
