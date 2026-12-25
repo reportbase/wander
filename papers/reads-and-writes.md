@@ -206,7 +206,7 @@ is worked out, and what is open. The open cells are where to push.
 | **Places wider than home's last step**, or a fixed part of it other than half, f times as wide | The same cycle up to any line under twice the step. By a fixed part it has a loss of about f²/12 of what the move takes for a small f, and somewhat more for a larger: about a tenth at f = 1, where a thing that holds still is told by a bit a read. At twice the step a thing that holds still need never be closed in on. With K the nearest whole number that comes sooner: from f = 1.6 on, K never leaves 2 once it is there. | §5, "K from home's last step", "Half the last step", "A part that is not fixed" (R1854, R1857, R1862); exact, the losses computed | What in the world keeps a next read's places within home's own step. Ripples under a wave are a fixed part of the water's stroke, which is not home's (§5, "Ripples under a wave"; R1855). |
 | **Places as wide as home's steps on the mean** over many reads, and not as the last | No more kept. The loss comes back between a twelfth and a ninth of what the move takes, or a little past, if no move is told by the ones before. A thing that holds still is told far more slowly, and a strict to and fro badly. For a thing that moves it does better than half the last step, bit for bit, by laws where no move is told by the ones before: about a third of the loss for much the same bits a read. Where few places are kept on each side of home it does better still. | §5, "The width by many steps", "Half the last step" (R1856, R1857); computed | None seen. Half the last step suits a thing that holds still and one that moves, where all the places are there. |
 | **The last place alone kept, and nothing stretched** | Homes that go half a slot to and fro, 2K places at most. A thing that holds still on a pair's ring is told to log₂ 2K bits by the second read and no better after. One that moves a sixth of a slot or more a read is told to a width at most twice what the whole record gives. | §5, "What the next read is", "How much of the record is enough" (R1836, R1845); exact | With home's last step kept too, one rule tells either kind as the whole record does, by the widest it can be out (§5, "One rule for the step"; R1847). What in the world takes each step half way to the thing's own move, or stretches a place. A grain of dust makes a step that is always the same (§5, "A grain of dust"; R1846), and a layer that breaks at its middle one that halves (§5, "A layer that breaks"; R1849). |
-| **No sharp answer**, the place a thing is in kept only more often than another | All that is said of the read. For a thing that moves, the same one step, the spread of its moves, where a read tells only the side of home. Of a thing that holds still, no bit at every read: what is left falls as the root of the number of reads, by steps that shrink as one over the act. The stretch soon runs out. The quantization loss is the least a read misses, and no longer all it misses. | §5, "An answer that leans" (R1848); the step exact in the sense given there, the rest computed or classical | How one answer comes to be left when it leans (§15). |
+| **No sharp answer**, the place a thing is in kept only more often than another | All that is said of the read. For a thing that moves, the same one step, the spread of its moves, where a read tells only the side of home. Of a thing that holds still, no bit at every read: what is left falls as the root of the number of reads, by steps that shrink as one over the act. The stretch soon runs out. With places no wider than home's last step home still cannot run away if the lean has a width of its own; if the lean goes with the places it can, and narrower places mend that. The quantization loss is the least a read misses, and no longer all it misses. | §5, "An answer that leans" (R1848), "A lean and the next places"; the step exact in the sense given there, the rest computed or classical | How one answer comes to be left when it leans (§15). |
 | **A place kept in part** | A share of a write, held between the two that met. | §4 (R1750); quantum mechanics put in | How one answer comes to be left. |
 | **The 1 not a length** | How a and b stand, and no amount, total, circle or π. | §6 (R1766); by definition | None seen. |
 | **The 1 a wrong length** | Every amount off by the one factor B*/A. | §6, §9 (R1613); exact | None seen. |
@@ -2330,6 +2330,42 @@ with one in a hundred wrong, the first comes after 99 right ones on the mean. So
 and what would give it need not be known for the rest to stand. Three members' reads were not worked, the streams were
 made for it and are no evidence about the world, and the rule for d · g(d) was not searched for
 (`runs/sharp-reads/check.py`; `plans/sharp-reads.md`).
+
+**A lean and the next places.** If an answer only leans, can home run away with its places taken from its own step? It
+hangs on whether the lean has a width of its own or goes with the places.
+
+*A wrong answer is a right one about another point* (exact). Say the place kept is not the one the thing is in, and
+that the gap between the thing and that place is e. It is then the right place for a point e from the thing. So home
+follows that point, for certain, and the point's moves are the thing's own with e put on at one read and taken off at
+the next. All that "A part that is not fixed" says holds of it. By the first page's clause home's steps are never over
+six times the thing's moves and twice e together, by the mean of the squares, and by the half never over twice that.
+
+*A lean with a width of its own,* the same however narrow the places are. Then e has a size that the places do not
+change, and home cannot run away. The places stop narrowing at about the lean. For a thing that holds still home's
+step comes to 1.5 leans and home is off by 1.1, by the whole step and by the half much alike (computed).
+
+*A lean that goes with the places,* the place next door being kept as often however narrow the places are. Then e
+grows with home's own step, and home can run away. Say the place on either side is kept with the chance p/2 each, so
+that the right one is kept more often than either for p under 2/3. With places as wide as the step, a still thing's
+step shrinks by its mean square only for p up to about 0.50, or 0.38 if the places may be any part of the step and the
+worst is taken (computed). Past that home nearly always still closes in, up to 0.80, but now and then goes so far off
+that no number of moves bounds its steps, only the ring. So the first page's clause, with a place kept "only more
+often than another", is not enough by itself.
+
+*Narrower places mend it* (exact). What a read leaves is e and half a place together. If that is under one place, by
+the mean of the squares and wherever in its place the thing is, then by the half home cannot run away; for places no
+more than F of a step it has to be under 1/(2F) of a place. The argument is that of "Half the last step". With the
+place next door kept as above it is √(¼ + p) of a place at most, so by the half home cannot run away for any p under
+¾, which takes in every case where the right place is kept most often. This is a reason for places narrower than the
+step where an answer leans by places. It is no reason for the half: which part is narrow enough hangs on the lean.
+
+*What no part mends.* One answer in ten kept anywhere on the ring sends home that far off each time, at any part. A
+lean that falls off only as the inverse square of the distance, counted in places, has no mean square but the ring's,
+and at a quarter of the step home's steps were still 6 to 10 times the moves (computed).
+
+Which kind a thing's lean is belongs to the thing and is paint (R1695); nothing in the world was looked for here. The
+streams are no evidence about the world, whether the like is known in signal coding was not looked up, and there is no
+new number (R1698; `runs/leaning-clause/check.py`; `plans/leaning-clause.md`).
 
 **A layer that breaks** (R1849). Something in the world does keep one place of the K sharply, act after act. Take a
 thin stiff layer of rock in softer rock that is slowly drawn out lengthwise. The soft rock drags on the layer all

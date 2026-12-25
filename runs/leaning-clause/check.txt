@@ -1,0 +1,54 @@
+A. The kept place is the right one for another point, e from the thing. So home follows that point, whose moves are
+   m + e' - e, and the bound for a certain answer holds of it: rms step <= C (rms move + 2 rms e), C = 6 by the
+   step, 2 by the half. e is the gap from the thing to the kept place, 0 where that is the one it is in.
+   no part over 1.0: over 56 streams the step came to at most 1.06 of that, where 6 is allowed
+   no part over 0.5: over 56 streams the step came to at most 0.98 of that, where 2 is allowed
+B. A lean with a width of its own, 0.01 of the ring's unit, whatever the places. rms, in leans:
+   lean               places             thing holds still: step, home's miss     moves by 1 lean: step, miss
+   bell               the step              1.52   1.08                         1.88   1.13
+   bell               any up to the step    1.45   1.03                         1.77   1.04
+   bell               half                  1.45   1.03                         1.77   1.03
+   hard ends          the step              1.52   1.07                         1.89   1.13
+   hard ends          any up to the step    1.46   1.03                         1.78   1.04
+   hard ends          half                  1.44   1.02                         1.77   1.03
+C. A lean that goes with the places: the place next door kept with the chance p, half to each side, however
+   narrow the places. The p at which a still thing's mean square step stops shrinking (computed, two grids)
+   places 0.50 of the step: 1.000 1.000    any part up to it, at worst: 1.000 1.000
+   places 0.75 of the step: 0.844 0.850    any part up to it, at worst: 0.783 0.783
+   places 1.00 of the step: 0.502 0.502    any part up to it, at worst: 0.381 0.385
+   places 1.25 of the step: 0.279 0.279    any part up to it, at worst: 0.195 0.191
+   places 1.00 of the step, and not the mean square but the usual still thing (the mean of the log): closed in on up to 0.795 0.795
+   by the half, proved: home's rms miss after a read is at most sqrt(1/4 + p) of a place, under 1 for p under 3/4
+   that miss at the worst spot, p = 2/3: 0.9574, and sqrt(1/4+2/3) = 0.9574
+   (the right place is kept more often than either next door for p under 2/3)
+D. By a bell q places wide. The q at which it stops shrinking; and the q up to which the proof reaches, which is
+   where home's rms miss after a read is 1/(2F) of a place
+   places 0.50 of the step: 1.377 1.377    any part up to it: 1.377 1.377    proved up to 0.94
+   places 0.75 of the step: 0.896 0.896    any part up to it: 0.896 0.896    proved up to 0.58
+   places 1.00 of the step: 0.645 0.645    any part up to it: 0.645 0.645    proved up to none
+   places 1.25 of the step: 0.486 0.486    any part up to it: 0.486 0.486    proved up to none
+E. On the ring, a thing that moves by 0.001: the rms step in moves, and how often K is back at 2
+   the step   sharp                      1.1       1.1    K = 2 at   0.00 reads in 100
+   the step   next door, p = 0.4         2.5       2.7    K = 2 at   0.00 reads in 100
+   the step   next door, p = 0.6        28.3      17.2    K = 2 at   0.00 reads in 100
+   the step   next door, p = 0.9       963.0     973.9    K = 2 at  14.26 reads in 100
+   the step   bell, 1 place            287.2     370.1    K = 2 at   1.50 reads in 100
+   the step   bell, 2 places          1662.0    1660.6    K = 2 at  45.00 reads in 100
+   the step   inverse square            88.5      96.1    K = 2 at   0.10 reads in 100
+   the step   anywhere, 1 in 10        817.8     803.1    K = 2 at  10.52 reads in 100
+   half       sharp                      1.0       1.0    K = 2 at   0.00 reads in 100
+   half       next door, p = 0.4         1.1       1.2    K = 2 at   0.00 reads in 100
+   half       next door, p = 0.6         1.2       1.2    K = 2 at   0.00 reads in 100
+   half       next door, p = 0.9         1.4       1.4    K = 2 at   0.00 reads in 100
+   half       bell, 1 place              1.5       1.5    K = 2 at   0.00 reads in 100
+   half       bell, 2 places           218.6     254.1    K = 2 at   0.00 reads in 100
+   half       inverse square            16.3      16.1    K = 2 at   0.00 reads in 100
+   half       anywhere, 1 in 10        805.3     790.7    K = 2 at   0.00 reads in 100
+   a quarter  sharp                      1.0       1.0    K = 2 at   0.00 reads in 100
+   a quarter  next door, p = 0.4         1.0       1.0    K = 2 at   0.00 reads in 100
+   a quarter  next door, p = 0.6         1.0       1.0    K = 2 at   0.00 reads in 100
+   a quarter  next door, p = 0.9         1.1       1.1    K = 2 at   0.00 reads in 100
+   a quarter  bell, 1 place              1.1       1.1    K = 2 at   0.00 reads in 100
+   a quarter  bell, 2 places             1.4       1.4    K = 2 at   0.00 reads in 100
+   a quarter  inverse square            10.4       6.4    K = 2 at   0.00 reads in 100
+   a quarter  anywhere, 1 in 10        799.5     783.7    K = 2 at   0.00 reads in 100
