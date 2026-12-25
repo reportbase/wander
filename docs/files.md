@@ -12,7 +12,7 @@ checked the J notes (E to H; a minute). Ruled the same day (R1853), with R1845, 
 which another session made at the same time and which agrees. What it adds: ripples follow many strokes and not the
 last; the layer of rock gives places as wide as home's step, though the step does not make them; and a width that
 follows home's steps on the mean over many reads brings back the band of a twelfth to a ninth, but for a strict to and
-fro. A wording is offered and not ruled. Three seconds.
+fro. Ruled the same day (R1856). `more.py` has eight more laws. A few seconds each.
 
 *`plans/find-k.md`, `runs/find-k/check.py` (25 Dec 2026, Tom: "yes, work out the ruling that the write can find K").*
 Takes the place of `plans/j-write.md`'s rule. Make the next read's places as wide as home's last step, and the loss
