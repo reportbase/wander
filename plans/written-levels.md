@@ -370,6 +370,39 @@ ruled.
 
 **Added** (24 Dec 2026, Tom: "Add and record"): the sentence is in §1, recorded under R1754, with C1.11.
 
+## The chain brought up to date an eighth time (25 Dec 2026, after NTS runs 3 and 4)
+
+*Tom: "yes", to updating the chain. What moved since the seventh update, from a share that crosses its nexus
+(`plans/nts-plan.md`, runs 3 and 4): RTM's moved-pivot cycle on b/a, ln(b/a) a walk held about a = b, and the same
+streams read by a cycle whose pivot starts elsewhere. Held, not ruled; no paper text changed.*
+
+| # | Step | What moved |
+| --- | --- | --- |
+| 1 | A read holds the relation space in K even slots and misses J(K) of the whole. | The K = 2 read's edge, the nexus (R1677), is met by a cycle that reads in halvings from the join: near the nexus its kept slot ends exactly there in about one act in eleven to sixteen, and a share crossing it is missed at 0.016 to 0.026 of crossings, against 0.006 or less at a point such as ln(b/a) = −1 (NTS run 3; run 4, Y1). |
+| 6 | Each read is throttled to the least K that keeps the level above holding. | Across the nexus the depth follows the law at every distance from it, on each side, shallowest at a = b where the share moves fastest, by 0.71 to 0.79 bits against the laws' 0.75 (X1, X2); where the pivot starts does not reach it (Y3). |
+
+**The moving parts, now.**
+- **What a cycle has of the nexus is the stage's edge, not the balance.** Started elsewhere, at u(ln(b/a) = 1), the
+  cycle never has the nexus as an edge, and marks its own start instead: crossings of ln(b/a) = 1 are then the ones
+  missed (run 4, Y1, Y2). The mark is where the halvings start, and from the stage's middle, the whole slot's edge at
+  the join, that is the nexus.
+- **The depth is the stream's, the mark the cycle's.** The dip at the nexus is the slope's, the same under either start;
+  the extra misses at a crossing are the halvings'.
+- **Still open.** Why, under the moved start at the coarsest step, crossings of the nexus were still missed more than
+  the control (a reading: the moved grid's coarse edges near ½); why the measured relation sits below its law; whether
+  any measured stream holds a byte.
+- **Thresholds worked first, one statement wrong.** Run 3's thresholds came from the law and held; its plan's "nothing
+  in the cycle marks the nexus" was a statement, not a threshold, and it was wrong. The control that showed it was added
+  after the first run, and run 4 tested the reading with predictions written first.
+
+**What the ruled text would need, if this were ruled** (offered, held; not ruled). *Reads and Writes* §3 "The thumb ends
+at the nexus" says: "and "nearer than a thumb, or farther" is one bit, the K = 2 read, whose single edge is the nexus
+(R1644, R1677)." After it could come: "A cycle that reads in halvings, its first slot the whole with its edge at the
+join, meets that edge again and again: a share crossing the nexus is missed far more often than one crossing another
+place, 0.016 to 0.026 of crossings against 0.006 or less, and a cycle whose first slot's edge is elsewhere marks that
+place instead, at the same depth (`runs/nts/nts3.py`, `nts4.py`)." It would be recorded under R1677. That is Tom's to
+rule; until then the paper stands as ruled.
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous
