@@ -1518,3 +1518,13 @@ a new passage of that name, after "What a beat is for": a kept place pays the qu
 small knocks, where an amount pays at every one. It is said of a record and not of the first page's home, which is an
 amount. C5.61 and Goodall (1948) are added, and a sentence in the open question on what keeps a write. The first page
 is not changed.*
+
+*25 December 2026: two writes, two questions (Tom: "yes, record the ruling and add it to section 5"; R1868). §5 has a
+new passage of that name, after "What keeping a place is for": home and its last step tell where the thing is from
+here, and a record where it is from something that stays, which is put in. C5.62 is added. The list of passages at the
+head of §5 now names this one and the two before it. The first page is not changed.*
+
+*25 December 2026: what gives way when a thing has gone one place (Tom: "yes, look for one"). §5 has a new passage,
+"What gives way", and C5.63 is added. The open question in the first page's row for no beat between reads is answered
+there, and what is left open is the beat. "When the thing has gone a place" no longer gives the dragged block as its
+case, since that goes only part of the way. No new number (R1698).*

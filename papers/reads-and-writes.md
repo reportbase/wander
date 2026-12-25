@@ -212,7 +212,7 @@ is worked out, and what is open. The open cells are where to push.
 | **A place kept, and the next read not taken from it** | A row of reads that stand alone. With their homes set beforehand, n of them tell a thing that holds still on a pair's ring to log₂ nK bits at most, where what is kept, setting each next read, gives a bit a read or more, without end. | §5, "What the next read is" (R1831); exact | What makes a next read start from what was kept, in general. A grain of dust and a layer that breaks each do it by a law of their own (§5; R1846, R1849). |
 | **K not free to change** from read to read | The step fitted in its place. At K = 2, each step half way between the last and the most the thing can move tells it, by the widest it can be out, as well as the whole record does, but that most is put in, or two shares are. | §5, "One rule for the step", "What could fit the step" (R1847, R1852); exact, the shares computed | What holds K where it is, for a thing. |
 | **K free to change, but with a most** | The same cycle while the thing's moves are large beside the narrowest place. Under that the clause cannot be kept, and the loss stops at the quantization loss of the most K. A home that steps less than half a place goes under it, at the price of the row above. | §5, "A most to K", "A part that is not fixed" (R1862); the floor exact, the rest computed | Whether anything goes from the one way to the other. |
-| **No beat between reads**, K held, and the next read when the thing has gone one place from home | Home goes that one place. For a thing that makes no jump the third clause is then kept at every K, a place being as wide as the step, and nothing of the thing's is put in. Home is never a whole place off, its steps are among the K, and the record is the same at any pace. At K = 2 the read comes at the nexus. What is kept is which end of the places next to home the thing has come to, and not which place it is in. A thing that holds still brings no read, and is told to a place and never closer. | §5, "When the thing has gone a place" (R1862, R1788); exact | One rule also closes in on a thing that holds still, but only with a beat (§5, "What a beat is for"; R1866). Open: what in the world gives way just when a thing has gone a place, and keeps the side. |
+| **No beat between reads**, K held, and the next read when the thing has gone one place from home | Home goes that one place. For a thing that makes no jump the third clause is then kept at every K, a place being as wide as the step, and nothing of the thing's is put in. Home is never a whole place off, its steps are among the K, and the record is the same at any pace. At K = 2 the read comes at the nexus. What is kept is which end of the places next to home the thing has come to, and not which place it is in. A thing that holds still brings no read, and is told to a place and never closer. | §5, "When the thing has gone a place" (R1862, R1788); exact | One rule also closes in on a thing that holds still, but only with a beat (§5, "What a beat is for"; R1866). A superconducting ring's count, or a home in a row of like hollows, gives way so, at a reach set by the thing, which is one place at one setting (§5, "What gives way"). Open: what in the world would be the beat. |
 | **Home does not stay between reads**, but takes its last step again | The same cycle, home's new step being its last and a correction. A thing that goes on evenly is told as one that holds still is, by about 0.85 of a bit a read by the half, where a thing that holds still has about a bit and a half if home stays. The next places have to be under ⅔ of the change in home's step, and not only no wider than it, so a ratio is put in. For a thing that moves by chance the loss is twice as large. | `runs/home-goes-on/check.py`, `plans/home-goes-on.md` (R1863); a steady move and the ⅔ exact, the closing in by the half argued, the rest computed | How far home should go on. Nothing in the write says, and which way suits hangs on how far a move is told by the last, which is paint. |
 | **Places wider than home's last step**, or a fixed part of it other than half, f times as wide | The same cycle up to any line under twice the step. By a fixed part it has a loss of about f²/12 of what the move takes for a small f, and somewhat more for a larger: about a tenth at f = 1, where a thing that holds still is told by a bit a read. At twice the step a thing that holds still need never be closed in on. With K the nearest whole number that comes sooner: from f = 1.6 on, K never leaves 2 once it is there. | §5, "K from home's last step", "Half the last step", "A part that is not fixed" (R1854, R1857, R1862); exact, the losses computed | What in the world keeps a next read's places within home's own step. Ripples under a wave are a fixed part of the water's stroke, which is not home's (§5, "Ripples under a wave"; R1855). |
 | **Places as wide as home's steps on the mean** over many reads, and not as the last | No more kept. The loss comes back between a twelfth and a ninth of what the move takes, or a little past, if no move is told by the ones before. A thing that holds still is told far more slowly, and a strict to and fro badly. For a thing that moves it does better than half the last step, bit for bit, by laws where no move is told by the ones before: about a third of the loss for much the same bits a read. Where few places are kept on each side of home it does better still. | §5, "The width by many steps", "Half the last step" (R1856, R1857); computed | None seen. Half the last step suits a thing that holds still and one that moves, where all the places are there. |
@@ -1842,14 +1842,15 @@ series'.
 
 The passages on the write come in two groups. *The rule, worked out,* is in "What the next read is", "How much of the
 record is enough", "The loss is the steps still to come", "K from home's last step", "The width by many steps", "Half
-the last step" and "A part that is not fixed". *What in the world could do a part of it* is in the rest, down to "A
-fall toward a sheet", and they ask two things. What could keep one place of the K, and start the next read from what
-is kept? "A turn gone through again", "A home that is drawn" and "A ridge" find it done once. Two more find it act
-after act: by an answer that leans ("A grain of dust"; "An answer that leans" says what the lean costs) and, of a
-thing that holds still, sharply ("A layer that breaks"; R1713, R1846, R1849). And what could make the next read's
-places, or home's next step, as large as they should be? "Ripples under a wave", "Marks of its own making", "A step
-that grows" and "Home as a wall" each find a part, and "A fall toward a sheet" has the parts of a home that follows a
-thing, but keeps no place of the K. Nothing was found that is all of it (R1855, R1858, R1859, R1861, R1865).
+the last step", "A part that is not fixed", "What a beat is for", "What keeping a place is for" and "Two writes, two
+questions". *What in the world could do a part of it* is in the rest, down to "A fall toward a sheet", and they ask
+two things. What could keep one place of the K, and start the next read from what is kept? "A turn gone through
+again", "A home that is drawn" and "A ridge" find it done once. Two more find it act after act: by an answer that
+leans ("A grain of dust"; "An answer that leans" says what the lean costs) and, of a thing that holds still, sharply
+("A layer that breaks"; R1713, R1846, R1849). And what could make the next read's places, or home's next step, as
+large as they should be? "Ripples under a wave", "Marks of its own making", "A step that grows" and "Home as a wall"
+each find a part, and "A fall toward a sheet" has the parts of a home that follows a thing, but keeps no place of the
+K. Nothing was found that is all of it (R1855, R1858, R1859, R1861, R1865).
 
 **What the next read is** (R1831). It is not the kept place's own two ends. A relation space's two ends lie across
 from each other, K steps apart (§2; R1830), and a kept place's are one step apart. Take them by themselves as a and b,
@@ -2480,10 +2481,10 @@ steadily and four times if by chance. That is paint.
 
 *What it gives up.* A thing that holds still brings no read, so it is told to a place and never closer. A clause has
 been changed too. What is kept is which end of the places next to home the thing has come to, and no longer which
-place it is in, and something has to give way just then. A block dragged by a spring does (below, "A grain of dust").
-If where the thing stands is told with knocks, a tenth of a place does little harm, and at three tenths nearly all the
-acts are the knocks' (computed, at a hundred looks to a step). After a jump the read is the first page's again, with
-all the places there to be kept. One rule can also close in on a still thing, but it needs a beat (the next passage).
+place it is in, and something has to give way just then ("What gives way", below). If where the thing stands is told
+with knocks, a tenth of a place does little harm, and at three tenths nearly all the acts are the knocks' (computed,
+at a hundred looks to a step). After a jump the read is the first page's again, with all the places there to be kept.
+One rule can also close in on a still thing, but it needs a beat (the next passage).
 
 *Known.* A coder that sends a side when its input has gone a fixed step, with no clock, is asynchronous delta
 modulation, of the 1960s. That reads so taken do better than even ones for a thing that goes by chance is Åström and
@@ -2520,11 +2521,62 @@ The loss is larger too, a twentieth to a fifth of what the move takes by the pat
 (computed). What is found is what the beat does there. If a thing at rest is seen with knocks, the places stop
 narrowing at 1.4 to 3 times the knocks' spread, the more the oftener it is looked at (computed).
 
-*What is put in* is a beat, and that a leaving brings a read. What in the world would do either is not said. It was
-worked on a line, for moves small beside the whole round, and K was not held to a whole number. Coders whose steps
-follow their own answers are old, and control by coarse readings has widths that narrow and widen by events. This rule
-was not found stated, on two searches, summaries only, which is thin (R1806). No new number (R1698;
-`runs/one-write/check.py`; `plans/one-write.md`).
+*What is put in* is a beat, and that a leaving brings a read. What in the world would be the beat is not said; for the
+leaving see the next passage. It was worked on a line, for moves small beside the whole round, and K was not held to a
+whole number. Coders whose steps follow their own answers are old, and control by coarse readings has widths that
+narrow and widen by events. This rule was not found stated, on two searches, summaries only, which is thin (R1806). No
+new number (R1698; `runs/one-write/check.py`; `plans/one-write.md`).
+
+**What gives way.** Is there something in the world that holds while a thing goes on, and gives way when it has gone
+one place? Yes: a home held in one of a row of like hollows and tied to the thing. A ring of wire that superconducts
+is a case that has been watched. The flux through it is the thing. Its count of times round is home, and rests at
+whole numbers. As the flux goes on the count holds, then gives way and goes by one, and it does the same on the way
+back. In every ring of four sizes, at every warmth tried, it went by one and never by two (Petković and others 2016).
+
+*How far first.* Call the reach G, the number of places the thing gets from home before home gives way. In the rings G
+is √(R²/3ξ² + 1/6), R being the ring's size and ξ a length set by the wire and its warmth. That is the authors' law,
+and they found the slips where it puts them. So G is one place where R is 1.58 ξ. By their own fits the two larger
+rings pass through that at about a half and two thirds of the warmth where the wire stops superconducting, and the
+smallest is under it at every warmth. So nothing makes G just one place. It is a value passed through as the wire
+warms.
+
+*It need not be just one.* Let home go one place whenever the thing is G places off, G a half or more, and let the
+thing make no jump. The places are w wide. Then (exact):
+
+- *Home is never more than G places off,* and the record is still the same at any pace.
+- *Up to G = 1 home can go nowhere but the next place.* A hollow can hold home only while the thing is within G of it,
+  so when one gives way only the next is there to go to. Past G = 1 there is another, and what decides is how home is
+  slowed.
+- *What home is off by,* in the mean square, is (G² − G + 1/3) w² for a steady thing and (G² + (1 − G)²) w²/6 for one
+  that goes by chance. At G = ½ both are w²/12, which is the quantization loss alone. But there a thing that goes by
+  chance, once at the edge, has home going to and fro without end.
+- *At G = 1 each act tells most.* A thing that goes by chance goes on or turns back alike, so an act leaves a whole
+  bit; at any other G it leaves less. And of all G this one leaves home the least off for as many acts.
+
+So the loss is what home is off by at the least reach, and the rest is what is paid to have fewer acts. For a thing
+that goes by chance one place is the best bargain, and for a steady one a half is.
+
+*Two more of the kind.* A point drawn over a crystal's face by a spring sits in one of its hollows and goes to the
+next. There G is one place when the hollows' depth over the spring's pull is 4.603, and near that, 4.604, is where
+slips of two places are known to begin (Medyanik and others 2006, as a review gives it). The two are one number for
+the reason just given. And the hollows can lie right round, as the like easy directions of a magnet in some crystals
+do. Turn a field round it, and home goes from each to the next, either way round, so K of them come to what lies
+across. With six right round, K is 3, and G is one place when the field is 0.24 of the one that nothing holds against
+(computed; no measurement of single steps was found, and real crystals are more mixed). A block that drags on a table
+is not of this kind. It has no hollows, and goes only part of the way to the thing, two fifths if the hold when it
+moves is four fifths of the hold at rest.
+
+*What is kept* is where home now is, and nothing else. That is enough, since with K held the next read is taken from
+home alone. The sides are not kept one by one, as with the grain (below).
+
+*What it does not show.* The size of a place is the wire's or the crystal's, so it is put in by the thing and is no
+ratio of the read's. The flux and the spring are lines, with no place across; only the magnet's ring has one. Knocks
+spoil the sameness at any pace: a home that is shaken gives way early if it is left long enough, so a rest does leave
+something, and home goes to the nearest hollow and no nearer. The law by which each gives way is its own, and is
+paint. The rings are built. It is a case for a thing that moves, it does not say that the world is made of cycles
+(R1745), and it gives no beat. Jumps at a set reach are well known (play, or hysteresis), and the ring's and the
+spring's laws are the authors' and textbook. Whether what is said of G = 1 is stated somewhere was looked for once and
+not found, which is thin (R1806). No new number (R1698; `runs/gives-way/check.py`; `plans/gives-way.md`).
 
 **What keeping a place is for** (R1867). To keep one of the K costs the quantization loss. What does that buy? Set it
 beside keeping an amount, as a comet keeps every push it is given in its speed. Let what is kept be knocked, a little
@@ -2554,6 +2606,35 @@ be, and the next reads put it right as they would that (exact). So this is a rea
 a write must. How knocks come is paint. The gain is well known in passing signals on: a signal cut to steps can be
 made fresh at each station, and gathers no noise (Goodall 1948). Only the reading of which half does which is ours,
 not searched for, and there is no new number (R1698; `runs/place-or-sum/check.py`; `plans/place-or-sum.md`).
+
+**Two writes, two questions** (R1868). A write can go on from home and its last step, as the first page's does, or
+from every place kept, the record. When home is knocked a little at each act, they turn out to answer different
+questions. Lengths here are in knocks, a knock's spread being 1.
+
+*Where the thing is from here.* Let each place be told from the last home, and home go on from wherever it is. Then a
+knock to home and a move of the thing the other way leave the same record, so nothing made of the kept places can tell
+the two apart (exact). And before a read there is one fresh knock that nothing kept can hold. So of a thing that holds
+still no write is off by less than 1 then, and the first page's is off by 1.0 however long it runs (computed). For
+this question a record adds next to nothing.
+
+*Where the thing is from something that stays.* Let there be a start that is not knocked, and put home to its place
+against that start at each act, one knock off. The first page's write is still off by 1, since its last read is all it
+has. The record of a thing that holds still, at K = 2, is off by 0.63 after ten reads, 0.14 after a hundred and 0.04
+after a thousand, falling as one over the root of the reads (computed).
+
+*What the record asks for.* Something that stays put. Home cannot be it, since home is what goes, and no record tells
+where the whole stands (§10; R1784), so it is brought. It asks also how large the knocks are, for its places have to
+be weighed. Taken each as sure, one place kept wrongly is never put right, and the record stops at 0.69, where the
+first page's write mends such a place in a few reads. And it asks for a slow thing. Its old places go out of date
+("How much of the record is enough"), and once the thing moves about as far at each act as home is knocked, the gain
+is gone.
+
+So the first page's write brings in nothing from outside to follow a thing. What stays would itself have to be kept
+from knocks, and a kept place is one way (R1867); what in the world would be it is not said. This was worked on a
+line, with knocks by a bell, on streams made for it. Averaging coarse answers, and dead reckoning, which gathers its
+errors where a fixed mark does not, are well known, and no source was looked up. Only the reading of which write
+answers what is ours, not searched for, and there is no new number (R1698; `runs/two-writes/check.py`;
+`plans/two-writes.md`).
 
 **A lean and the next places.** If an answer only leans, can home run away with its places taken from its own step? It
 hangs on whether the lean has a width of its own or goes with the places.
@@ -6218,6 +6299,9 @@ order, the map from the records and the checklist of what must survive are in `p
 - Martins, N. C. (2006). Finite gain l_p stabilization is impossible by bit-rate constrained feedback. *Hybrid
   Systems: Computation and Control*, Lecture Notes in Computer Science 3927, 451–459. (Not opened; its result as
   Liberzon and Nešić 2007 and Sharon and Liberzon 2012 give it.)
+- Medyanik, S. N., Liu, W. K., Sung, I.-H. and Carpick, R. W. (2006). Predictions and observations of multiple slip
+  modes in atomic-scale friction. *Physical Review Letters* 97, 136106. (Not opened; as given in Vanossi and others,
+  *Reviews of Modern Physics* 85, 529, 2013, opened as arXiv 1112.3234.)
 - McCullagh, P. (1996). Möbius transformation and Cauchy parameter estimation. *Annals of Statistics* 24(2), 787–808.
 - Mitra, D. (1974). Mathematical analysis of an adaptive quantizer. *Bell System Technical Journal* 53(5), 867–898.
   (The abstract read.)

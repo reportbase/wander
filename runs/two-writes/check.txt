@@ -1,0 +1,18 @@
+Root mean square, in knocks. Reads                                 10       30      100      300     1000
+1. A thing that holds still, home knocked once a read
+   first page, home goes on from where it is: home off the thing, before a read     1.02     1.03     0.99     1.01     1.03
+      where its steps say the thing is, from the start                              3.09     5.44     9.90    17.07    31.07
+   first page, home put back against the start: the same                            1.04     1.04     1.00     1.02     1.04
+   the record, each place taken as sure                                             0.72     0.69     0.69     0.69     0.69   middle one 0.45, worst of a hundred 1.9
+   the record, weighed as a whole                                                   0.63     0.25     0.14     0.07     0.04
+      root of pi/2n                                                                 0.40     0.23     0.13     0.07     0.04
+2. The thing moves by chance, spread a read: (0.03, 0.1, 0.3, 1.0)
+   How far off the thing is told to be, just after a read (read 100 to 300)
+   first page, from where home is:                     ['0.15', '0.15', '0.15', '0.21']
+   first page, by its steps from the start, at read 300: ['17.15', '17.15', '17.15', '17.15']
+   first page put back against the start:              ['1.02', '1.02', '1.02', '1.03']
+   the record weighed as a whole:                      ['0.19', '0.35', '0.60', '1.13']
+3. Nothing knocked, the fifth place kept wrong. Off after reads 5, 6, 8, 10, 20, 40:
+   first page: ['1.21', '0.0836', '0.0452', '0.00805', '4.77e-07', '2.9e-13']
+   the record, each place taken as sure: ['4.17', '3.22', '2.53', '2.36', '2.31', '2.31']
+4. A hundred reads, and then none; home still knocked. Home off the thing after 0, 10, 100, 900 more: ['1.0', '3.3', '9.9', '30.1']

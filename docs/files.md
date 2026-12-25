@@ -22,6 +22,12 @@ is told as a held one, K without end; 1% off that K is about 103, and read twice
 worst there is. So what holds still is a thing and a way of reading it. It says what the page demonstrates and what it does
 not, SWB's mixed answer among it. Nothing in the paper was changed.
 
+*`plans/two-writes.md`, `runs/two-writes/check.py`* (25 Dec 2026, Tom: "yes, compare the two writes"): the first page's write (home and its
+last step) beside one that keeps its record, home knocked at every act. Told from home itself the record gains nothing: a knock to home and
+a move of the thing leave the same record (exact). Told from a start that stays put it closes in as one over the root of the reads, where the
+first page's stays one knock off; but it has to be weighed and not taken as sure, and only for a thing that moves less than the knocks. So
+the record needs something that stays, which is put in. Classical, no source looked up. R1868, in the paper's §5.
+
 *`plans/place-or-sum.md`, `runs/place-or-sum/check.py`* (25 Dec 2026, Tom: "yes, work out place versus sum"): what the write gets from
 keeping one place of the K and not an amount. Small knocks never move a kept place, however many (exact), and a sum gathers every
 one. So the quantization loss is paid once, against something at every knock; the place has to be over about 3½ knocks wide and
@@ -204,6 +210,11 @@ pace. A thing that holds still is told no closer than a place. Six seconds.
 that moves and one that holds still: a read at a beat or a leaving, whichever is first, and the next places as wide as
 home has gone since the last beat. With no beat none can. It is no better read for read than the first page's; what it
 shows is that a beat is for rests alone. Two seconds.
+
+*`plans/gives-way.md`, `runs/gives-way/check.py` (25 Dec 2026, Tom: "yes, look for one").* What in the world gives way
+when a thing has gone one place: a home in a row of like hollows, a superconducting ring's count the case watched. The
+reach G is the thing's and one place at one setting; any G from a half to one does, and one place is where an act
+leaves a whole bit for a thing that goes by chance. Seven seconds.
 
 *`plans/one-rule.md`, `runs/one-rule/check.py`, `runs/one-rule/rests.py` (25 Dec 2026, Tom: "Work out one rule").* One
 rule for the write's places that suits a thing that holds still and one that moves: half as wide as home's last step,
@@ -533,7 +544,9 @@ three bad single seconds; the cycle not run. Script `byt9a.py`, output `run9a.tx
 run; checksums `obs9.sha256`. Run 10 (Tom: "Check the 2024 jumps"; predictions 2bbc7f4): Fredericksburg's
 2024 one-second changes over 20 nT, all 21 clusters local (set against Tucson, Newport and Bay St. Louis), taken out by
 a rule; C1 held, C2 to C5 killed: cleaned, Fredericksburg settles at 10.28 at one act a second and steps 1.22 a tenth of
-the rate, not 0.90; walks read so step 0.63 to 1.00. Script `byt10.py`, output `run10.txt`, reproduced by diff.
+the rate, not 0.90; walks read so step 0.63 to 1.00. Script `byt10.py`, output `run10.txt`, reproduced by diff. `bursts.py` (Tom: "Check run 4's data"): runs 2 to 4's data checked by run 10's line;
+none in runs 2 and 4, one burst at Honolulu in run 3 that leaves its day measure at 10; output `bursts.txt`, reproduced
+by diff.
 
 *`docs/keep-the-case.md` (24 Dec 2026, Tom: "yes, shorten the keep the case section").* The October text of `CLAUDE.md`'s
 "keep the case" section, moved word for word, with a list of what later rulings changed in it. `CLAUDE.md` keeps the
