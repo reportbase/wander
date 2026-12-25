@@ -1471,3 +1471,7 @@ are put right, and the state page follows. Three sources added. No new number (R
 that is not fixed" and "A lean and the next places" cite it: signal coding since 1974, and control by coarse readings
 since 2007. The bound's kind is known; the first page's rule and its numbers were not found, on a thin search. Six
 references are added, C5.50 and C5.52 follow. No claim moved.*
+
+*25 December 2026: K must be free to grow without end (Tom: "Add the papers"; the two control papers were found open
+and read). §5's "A part that is not fixed" has a new passage: home cannot stay within a fixed number of times the
+moves with K held under a most (Martins 2006). C5.55 is added. The two papers do not state the first page's rule.*
