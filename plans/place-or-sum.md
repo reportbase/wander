@@ -1,7 +1,8 @@
 # What keeping a place gives that keeping a sum does not
 
-*Working note, 25 December 2026 (Tom: "is it helpful to our thesis.", then "yes, work out place versus sum"). Exact mathematics and
-sums worked by machine (`runs/place-or-sum/check.py`, 2 seconds). No data, nothing ruled, the paper unchanged.*
+*Working note, 25 December 2026 (Tom: "is it helpful to our thesis.", then "yes, work out place versus sum"). Exact
+mathematics and sums worked by machine (`runs/place-or-sum/check.py`, 2 seconds). No data. Ruled the same day, R1867,
+and in the paper at §5, "What keeping a place is for".*
 
 **The question.** A comet keeps a sum: every push it gets is added on. Mercury keeps one end of two (`plans/loss.md`). The
 paper's write keeps one place of the K. What does the write get from that?
@@ -102,10 +103,20 @@ depth is the handing on's work, and a place adds nothing to it. What the place a
 That sorts the two things the write does. *Moving home, or handing over, is what makes the next read tell something new. Keeping one place of
 the K is what makes it stay told.*
 
+## A limit found in recording it
+
+All this is of a place that stays where it was kept, as in a record. The first page's write does not keep the record,
+only home and its last step (R1847), and home is itself an amount. Nothing puts it back. But only the gap between home
+and the thing is in that write. So a knock to home is just what a move of the thing's the other way would be, and the
+next reads put it right as they would that (200 runs of 60 reads, in fractions, the same record and the same gap in
+all). For that write, then, keeping one of the K tells which way home should go, and it is not what guards home
+against knocks.
+
 ## What it does for the thesis
 
-It gives a reason for a clause that was put in. The paper has the write keep one of the K places and says what that costs, the
-quantization loss. Now it can also say what the cost buys: with small knocks, a loss once in place of one at every act.
+It gives a reason to keep places in a record. The paper has the write keep one of the K places and says what that
+costs, the quantization loss. Now it can also say what the cost buys where the places stay kept: with small knocks, a
+loss once in place of one at every act.
 
 *It is a reason and not a proof.* It does not show that a write must keep a place, or that anything in the world does so because of
 this. For one act, or against large knocks, a sum does as well or better. And how knocks come is paint: nothing here rests on the
@@ -113,13 +124,14 @@ stage's law.
 
 ## Classical
 
-That a signal cut into steps and made fresh at each station does not gather noise, while one passed on as it stands does, is the
-ground of all digital work: Shannon (1948) says it of repeaters, and Oliver, Pierce and Shannon, *The Philosophy of PCM* (1948), is the
-usual source (from a search's summary, not read). Cutting to a place of the K is that step. The 3.46 is worked here and not looked up; it is
-3.4624, close to √12 and not equal to it. What is ours is only the reading: which part of the write does which. No number
-of the series' own (R1698).
+That a signal cut into steps and made fresh at each station does not gather noise, while one passed on as it stands
+does, is the ground of all digital work: Goodall says it plainly of repeaters
+([1948](https://calteches.library.caltech.edu/635/), read in part). (Put right the same day: this named Shannon's 1948
+paper, from a search's summary. Searched, it says nothing of repeaters.) Cutting to a place of the K is that step. The
+3.46 is worked here and not looked up; it is 3.4624, close to √12 and not equal to it. What is ours is only the
+reading: which part of the write does which. No number of the series' own (R1698).
 
-## A wording offered
+## Ruled, 25 December 2026 (R1867; Tom: "yes, record the ruling and add it to section 5")
 
 *Keeping one place of the K costs the quantization loss once. Keeping an amount costs something at every knock.* So a kept place outlasts
 any number of small knocks, if it is wide against them and is settled again at every act; one large knock undoes it. Moving home makes

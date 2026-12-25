@@ -1507,3 +1507,9 @@ page is changed.*
 
 *25 December 2026: a beat is for rests alone (Tom: "yes"; R1866). The tag is added at §5's "What a beat is for" and
 the first page's row, and the open question on a tick has two sentences more. No claim changed.*
+
+*25 December 2026: what keeping a place is for (Tom: "yes, record the ruling and add it to section 5"; R1867). §5 has
+a new passage of that name, after "What a beat is for": a kept place pays the quantization loss once and outlasts
+small knocks, where an amount pays at every one. It is said of a record and not of the first page's home, which is an
+amount. C5.61 and Goodall (1948) are added, and a sentence in the open question on what keeps a write. The first page
+is not changed.*
