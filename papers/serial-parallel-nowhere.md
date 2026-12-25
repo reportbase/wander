@@ -10654,6 +10654,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   right. One step as large as the thing's own move tells it as closely as the whole record by the widest it can be
   out, and on the mean where its moves follow a bell or the answer leans widely. It is the best step in one sense,
   the mean of d · g(d), and at K = 2. On R1804, R1847.
+- **R1852** (25 Dec 2026; Tom, asked whether to record what could fit home's step and add it to §5: "yes"). **The size
+  of a moving thing's own move need not be put in. Two kept places in a row tell it: let the step grow by a share when
+  the side kept is the same as the last, and shrink by a share when it turns. Home then keeps about a seventh farther
+  off than with the best step, for a slow thing and a fast one alike. What is put in is two shares, which have no
+  size. Or home is a thing of the same kind as the one it follows, and has the same step because of that, with its
+  lean put in. Or the thing pushes on the ends of the piece it is in. None of these has been found whole in the world:
+  two atoms on a crystal are the nearest, and their answer comes by shares.** (`plans/fit-step.md`, offered there as
+  R1851, a number taken meanwhile.) On R1845, R1846, R1847 and R1849, whose last open line it answers in part. The
+  first way is classical (Jayant 1970). Computed on made-up streams (`runs/fit-step/check.py`). No new number (R1698).
 - **R1851** (25 Dec 2026; Tom: "if there is a be standard term for j use that instead of j"). **What a read of K
   even places misses, 1 − sinc²(π/2K), is the quantization loss, and no longer J.** It is the standard term for the
   information lost by telling something in slots. J is one of the common letters for the Fisher information, which
@@ -14847,6 +14856,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   heads ("The quantization loss", "The loss in an aggregate", "The loss and the count of facings"), as has "The
   coarse end can be the loss's"; the state page, the claims, `CLAUDE.md`'s short lines and the map follow. No claim
   moved.
+- **R1852 recorded** (25 Dec 2026; Tom: "yes"): *Reads and Writes* §5 "What could fit the step", new, two paragraphs after
+  "One rule for the step"; the first page's step, the end of "A layer that breaks" and the Closing's line on the next read
+  follow; C5.41 new; the state page; both rules files.
 - **R1853 recorded, and R1845, R1846 and R1848 put right** (25 Dec 2026; Tom: "yes, record the halvings ruling and
   correct those three"): *Reads and Writes* the first page, §4's pointer, §5 "The loss is the steps still to come",
   new, and the conditions in "How much of the record is enough", "A grain of dust" and "An answer that leans";
