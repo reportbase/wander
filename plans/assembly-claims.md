@@ -47,7 +47,7 @@ Smaller claims, in the order of the paper.
 | One wording for what the reads do not hold, which of K and the size | §4 | A thin search |
 | A record as the quotient written and the remainder held | §4 | A thin search; the shape is an itinerary (symbolic dynamics) |
 | The finite-K criterion for the two routes and its band | §5, UNQ | Not searched |
-| A second share to hold the crossing, in the join and the nexus | §5, `plans/keeper.md` | One search; the baker's map's second number cited from memory (Rokhlin 1961) |
+| A second share to hold the crossing, in the join and the nexus | §5, `plans/keeper.md` | One search; the baker's map as the least lossless form of the doubling is Rokhlin's (1961, as Bruin and Kalle 2014 give it) |
 | The two ways on from a kept place, one a move and one a stretch | §5, R1831 | Not searched |
 | What a read with no range pays in bits, least at the nexus, and what a bad guess of the known size costs | §5, C5.33 | Not found in fourteen web searches (25 Dec), nor by its name in four papers of Lindstrom's. The formula is Lindstrom's (2019, eq. 17), for any density; only the Cauchy put in was not found |
 | A forking stream as the handover's doubling, the branch the new whole | §5, R1835 | Not found in one search, read as a summary (`plans/ridge.md`) |

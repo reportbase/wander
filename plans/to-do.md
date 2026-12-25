@@ -74,8 +74,7 @@ commit a paper or a book scan; give the file to a session instead.
 Each is cited and checked only through later papers, or by title and pages; no claim is known to be in doubt
 (`plans/references-check.md`).
 
-- [ ] The three least checked: Englert and Bergou 2000 (nothing read), Rokhlin 1961 (one statement from memory, that
-  the second number is the least and the only one), Chebotarev 1926 (title and pages only).
+- [ ] The three least checked: Englert and Bergou 2000 (nothing read), Rokhlin 1961 (as a later paper gives it), Chebotarev 1926 (title and pages only).
 - [ ] Dedekind 1871, Supplement X; Kronecker 1853; Coxeter 1946; Conway and Smith 2003; Eckert 1984; Series 1985;
   Isaksen 2002; Comon 1994; Eckhaus 1965; Néel 1949.
 

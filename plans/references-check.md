@@ -74,12 +74,12 @@ None of these changes a claim of the series.
 | Poincaré 1895 | first and last pages | pages 1–121 are right (often given as 1–123) |
 | Sinai 1970 | abstract | as cited |
 | Kargaev and Zhigljavsky 1997 | Marklof, arXiv | as cited; the law of gaps is Hall's, 1970, which they found again; said in the paper |
-| Rokhlin 1961 | later accounts | volume and pages right; that the second number is the least and the only one was not confirmed and stays from memory |
+| Rokhlin 1961 | later accounts | volume and pages right; confirmed 25 December, in "The last three from memory" below |
 
 ## Left
 
-Not read at all beyond title and pages: Chebotarev 1926 and Dedekind 1871. Resting on memory: Rokhlin 1961's least and
-only extension. The eleven not opened need a library.
+Not read at all beyond title and pages: Chebotarev 1926 and Dedekind 1871. Nothing in *Reads and Writes* rests on memory since
+25 December (below). The eleven not opened need a library.
 
 ## The physics groups
 
@@ -177,3 +177,16 @@ through later papers.
 | Thaler 1983 | Lenci, arXiv | What such a fold does to a law with a total | as cited: maps like Euclid's fold are exact, so a law with a total drains to the ends |
 
 No claim changed.
+
+## The last three from memory
+
+25 December 2026 (Tom: "yes, look up the other sources"). What *Reads and Writes* still said was from memory. All three
+hold, and two are now worded as the source has them.
+
+| Reference | Read | Taken from it | Found |
+| --- | --- | --- | --- |
+| Rokhlin 1961 | H. Bruin and C. Kalle, arXiv:1306.5451, introduction and Definition 1 | What the second number adds | as cited, once put exactly: what is least and alone up to renaming is the two numbers *together*, the "natural extension", and not the second by itself. They give the baker's map as the doubling's own. The paper itself was not opened (Math-Net dropped the connection); they cite its Hungarian printing, *Magyar Tud. Akad. Mat. Fiz. Oszt. Közl.* 14 (1964), 443–474 |
+| Kramers 1940 | §5, a scan at Freiburg | Going by chance between two states | he works out the leaving of one bound state A for another B, over what stands between, at a rate falling as e^(−Q/T); the paper had said going *between* them. Both ways at once he has only as the balance in which none passes on the whole |
+| Two correlated normals | an account ("Ratio distribution", Wikipedia; it was found in no primary source on two searches) and the algebra | α = −2ρ | right, for two of one size and mean 0. X = ρY + √(1 − ρ²)W with W independent of Y, so X/Y is ρ + √(1 − ρ²) times W/Y, which is Cauchy; and (s − ρ)² + 1 − ρ² = 1 − 2ρs + s². The one size had not been said |
+
+No premise and no number changed (R1698).

@@ -1207,3 +1207,9 @@ number (R1698).*
 is known for any density (Lindstrom 2019, eq. 17) and is cited; the Cauchy's own case was not found. "The price of no
 range is log₂ π" is now said of this read only, since other laws pay less at the nexus. C5.33 changed, C5.36 added. No
 ruling and no new number (R1698).*
+
+*25 December 2026: the last three sources cited from memory looked up (Tom: "yes, look up the other sources"). §5: it is
+the two numbers together that are the least lossless form of the doubling (Rokhlin, as Bruin and Kalle 2014 give it,
+added to the references). §4: Kramers has the leaving of one state that holds for another, and not going between them.
+The first page's table: the two correlated normals are of one size. `plans/references-check.md`, last section. No
+premise and no number changed (R1698).*
