@@ -13,9 +13,9 @@ commit a paper or a book scan; give the file to a session instead.
 - [ ] **Send the K note to a specialist** (`papers/k-note.pdf`, two pages since 25 December, for any count, R1841).
   The paper's first page rests on it (R1830), and no mathematician has read it. Ask
   **Rainer Löwen** first (Technische Universität Braunschweig): he wrote a survey of Salzmann's work, on which the
-  note's facts rest, and published on neighbouring planes in April 2025. **Wait for a new note** (25 December): the
-  even count is a line away from a theorem of 1962, and the rest can be argued without the list the present note leans on
-  (`plans/salzmann-1962.md`). *What a reply settles:* whether a step is
+  note's facts rest, and published on neighbouring planes in April 2025. **The note and the message are finished: do not
+  rewrite them** (25 December, Tom: "stop rewriting that letter, you rewrite it constantly"). What was found after them is
+  in `plans/salzmann-1962.md`, for when a reply comes. *What a reply settles:* whether a step is
   wrong, and whether the theorem is known. The long version (`papers/k-note-long.pdf`) and the older
   crossing note need not go with it.
 - [ ] **Get *Compact Projective Planes*** (Salzmann, Betten, Grundhöfer, Hähl, Löwen, Stroppel; de Gruyter 1995), by

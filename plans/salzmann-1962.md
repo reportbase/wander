@@ -125,9 +125,9 @@ it.
 
 ## What it changes
 
-- **The message to Rainer Löwen should wait for a new note.** The present one says that it rests on the list, and
-  asks whether an even count's theorem is known. It is, but for one line. The note should give the even count as a
-  corollary of Satz 5.5, and the general case by the argument above.
+- *The note and the message to Rainer Löwen stay as they are* (Tom: "stop rewriting that letter, you rewrite it
+  constantly"). The note rests on the list, as it says, and it asks whether its statement is known; for an even count
+  the answer is Satz 5.5, but for one line.
 - *Reads and Writes* now cites this paper for the theorem, and gives Salzmann the even count's last step. Its argument
   for R1842 is as it was, by the list.
 
