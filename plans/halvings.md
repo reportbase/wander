@@ -1,5 +1,7 @@
 # J and the halvings
 
+*J here is the quantization loss (R1851).*
+
 *25 December 2026. Tom: "it would be pure poetry if the fish eye distortion is the bridge between the continuous and
 the discrete"; "yes, write up J and the halvings once the check is back". Not ruled. Script:
 `runs/halvings/check.py`.*
@@ -97,9 +99,10 @@ break. It does so by its own law, so it shows a thing that halves, and is no sup
 
 ## A wording offered, not ruled
 
-> J is the steps home has not yet taken. After a read of K, home at the middle of the place kept, each further halving
-> is one bit and one step, and what the read holds, 1 − J, is the product of cos² of every step still to come. Each bit
-> is a whole bit and brings about a quarter of what the last one did, so J is finite though the bits have no end. What
-> is held is a number of the count's over the whole's total squared, so π comes in only with the whole. J is how wide
-> the gap is between the discrete and the continuous, and the cycle is what goes across it. Say this of a sharp read
-> and a thing that holds still. The mathematics is Viète's and Kac's; the reading is ours, on a thin search.
+> The quantization loss is the steps home has not yet taken. After a read of K, home at the middle of the place kept,
+> each further halving is one bit and one step, and what the read holds, one less the loss, is the product of cos² of
+> every step still to come. Each bit is a whole bit and brings about a quarter of what the last one did, so the loss
+> is finite though the bits have no end. What is held is a number of the count's over the whole's total squared, so π
+> comes in only with the whole. The loss is how wide the gap is between the discrete and the continuous, and the cycle
+> is what goes across it. Say this of a sharp read and a thing that holds still. The mathematics is Viète's and Kac's;
+> the reading is ours, on a thin search.

@@ -1,5 +1,7 @@
 # The write can find K by J
 
+*J here is the quantization loss (R1851).*
+
 *25 December 2026. Tom: "the k slots have fish eye distortion J but it's negligible at large K. the idea is that K
 only needs to be as large as when J approaches 0. the write could use this information to figure out k." Not ruled.
 Script: `runs/j-write/check.py`.*
@@ -108,10 +110,11 @@ A second Claude worked each claim out before it read this note. What it found wa
 
 ## A wording offered, not ruled
 
-> K need be only as large as makes J small against what the thing itself blurs between reads. What is held is the
-> shares multiplied, and K has a hand in J alone. For a thing that keeps moving, the write can find such a K from two
-> kept places in a row: more places when the thing has stayed beside home, fewer when it has left. It sets a place's
-> width against the thing's usual move, and J follows: for one law of moving it settles at one part of what the move
-> takes, for a slow thing and a fast one alike. A thing that holds still, told sharply, takes K up without end and J
-> to 0. A thing that mostly rests does so too, though it moves. What is put in is the balance, a share and what
-> counts as beside home, none with a size. That anything in the world does this is not shown.
+> K need be only as large as makes the quantization loss small against what the thing itself blurs between reads. What
+> is held is the shares multiplied, and K has a hand in the loss alone. For a thing that keeps moving, the write can
+> find such a K from two kept places in a row: more places when the thing has stayed beside home, fewer when it has
+> left. It sets a place's width against the thing's usual move, and the loss follows: for one law of moving it settles
+> at one part of what the move takes, for a slow thing and a fast one alike. A thing that holds still, told sharply,
+> takes K up without end and the loss to 0. A thing that mostly rests does so too, though it moves. What is put in is
+> the balance, a share and what counts as beside home, none with a size. That anything in the world does this is not
+> shown.

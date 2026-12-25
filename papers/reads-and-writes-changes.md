@@ -1273,3 +1273,8 @@ against 0.289. No ruling's premise moved, but that a step makes no jump, which w
 field brings the cycle to that depth ten times sooner, at the same pace in acts, and the cycle settles there, not the
 quarter of log₂ 10 deeper that a walk would, reaching one level deeper only for hours (BYT run 4). C4.31 added. The
 state page is unchanged: no premise, limit or item for Tom moved. No new number (R1698).*
+
+*25 December 2026: R1851 (Tom: "if there is a be standard term for j use that instead of j"). J is the quantization
+loss throughout, its standard name. §4's "J, the read's distortion", "J in an aggregate" and "J and the count of
+facings" are now "The quantization loss", "The loss in an aggregate" and "The loss and the count of facings". No
+claim, premise or limit moved.*
