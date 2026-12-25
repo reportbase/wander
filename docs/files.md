@@ -1,3 +1,16 @@
+*`swing.html`, the single vantage added (25 Dec 2026, Tom: "Great demo.  The  thing I'd add is a new animation that shows the
+shv.   Which is one horizon.   When k is low, this should show the fish eye distortion").* Under the swing and the ring, the
+same slots from one vantage, which stands where the swing is. The slots' edges are even spokes from it, turning at one
+pace as the swing goes, and a straight line in front of it meets them: there an edge lies at its slope from the swing,
+the two relations composed, times the distance from the vantage to the line. So the slots widen as they go out. The
+level line through the vantage is the horizon, and it is one: a spoke that goes level at the left comes up at the right.
+The slot at the dot is about 52 units wide at every K, so the vantage stands 52/tan(π/2K) from the line: close with K
+small and far back with K large. The third slot out is 8.9 times the middle one at K = 4, 1.45 at K = 8 and 1.02 at K =
+32. The lens is the same at every K, 1 + s² at the slope s; a small K shows more of it, since the frame then takes in
+more of the turn. The frame cuts the line and the read does not: it holds the whole at every K (R1813). This is the
+chart's stretch and not the quantization loss, which is what a read of K places misses (R1853). On a narrow screen the
+new drawing comes next to the swing, the ring last, and K stays in reach at the top. Nothing in the paper was changed.
+
 *`swing.html` (25 Dec 2026, Tom: "No toolbar this time.    Let's say we have a swing.    Let's draw the k slots that
 correspond to the swing.").* The paper's opening example drawn (*Reads and Writes*, Opening, and §2, "Which pairs a
 third could join"). a is the swing's height, blue, and b its rate, red. On the left the swing hangs over its path, and

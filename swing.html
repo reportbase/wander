@@ -45,6 +45,9 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
 .figure svg { display: block; width: 100%; height: auto; }
 .duo .figure { display: flex; flex-direction: column; justify-content: center; }
 .figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+/* on a narrow screen the single vantage comes next to the swing, the ring last, and K stays in reach */
+@media (max-width: 640px) { .duo { display: contents; } .duo .figure:last-child { order: 1; }
+  .controls { position: sticky; top: 0; z-index: 2; background: var(--bg); padding-block: 8px; margin-block: -8px; } }
 .swing { cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; } .swing.held { cursor: grabbing; }
 </style>
 </head>
@@ -64,6 +67,7 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
     <div class="figure"><svg class="swing" id="swing" viewBox="0 14 560 382" tabindex="0" role="slider" aria-valuemin="6" aria-valuemax="62" aria-label="A swing over its path, the path cut into K slots from each top to the middle. Drag the seat to set how wide it swings; arrow keys do the same"></svg></div>
     <div class="figure"><svg id="ring" viewBox="28 28 344 344" role="img" aria-label="The same slots laid even round a ring: all height at the top of the ring, all rate at its foot. The dot goes round at one pace, once for each crossing of the swing"></svg></div>
   </div>
+  <div class="figure"><svg id="view" role="img" aria-label="The same slots from one vantage, standing where the swing is: even spokes from it, met by a straight line in front of it. The slots widen toward the one horizon, which runs level through the vantage; with K small the vantage is close and they widen fast, with K large it is far back and they are nearly even"></svg></div>
 </main>
 
 <script src="divider.js"></script>
@@ -83,6 +87,15 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   //
   // The ring is a pair's, 1 once right round.  A place on it is the ratio alone, so out on one side and coming in is the place of
   // out on the other and coming in: the swing goes round once a crossing, twice there and back (R1798, the sign no read holds).
+  //
+  // THE SINGLE VANTAGE (the same day, Tom: "a new animation that shows the shv.   Which is one horizon.   When k is low, this
+  // should show the fish eye distortion"), under the two.  The vantage stands where the swing is, and the dot is that place.  Its
+  // spokes are the slots' edges, even, turning at one pace; a straight line in front of it meets them, and there an edge lies at
+  // its slope from the swing, the two relations composed, (aB - bA)/(aA + bB), times P.  So the slots widen as they go out.
+  // The level line through the vantage is the horizon, one: a spoke that goes level at the left is the one that comes up at
+  // the right.  P puts the dot's neighbours a pitch apart whatever K is, P = pitch/tan(pi/2K): with K small the vantage is close
+  // and the slots swell (the fish eye), with K large it is far back and they lie nearly even.  The line is cut by the drawing's
+  // frame, never by the read, which holds the whole at every K (R1813).
   var KS = [2, 4, 8, 16, 32], TIME = 4200, LOW = 6, TOP = 62;           // a swing there and back, in ms; how wide it may be, in degrees
   var $ = function (id) { return document.getElementById(id); }, css = function (v) { return 'var(' + v + ')'; }, f1 = function (x) { return x.toFixed(2); };
   var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches, q = new URLSearchParams(location.search);
@@ -119,7 +132,35 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
       '<g transform="rotate(' + f1(deg) + ' ' + PX + ' ' + PY + ')"><path d="M' + PX + ' ' + PY + 'V' + (PY + L) + '" stroke="' + css('--fg') + '" stroke-width="3"/>' +
       '<rect x="' + (PX - 30) + '" y="' + (PY + L - 5) + '" width="60" height="10" rx="4" fill="' + css('--fg') + '"/></g><circle cx="' + PX + '" cy="' + PY + '" r="7" fill="' + css('--fg') + '"/>' + here(onPath, RP, WP, along);
     var c = onRing(p, RR - WR / 2 - 15);
-    gr[1].innerHTML = '<path d="M200 200L' + f1(c[0]) + ' ' + f1(c[1]) + '" stroke="' + css('--fg') + '" stroke-width="3" stroke-linecap="round"/><circle cx="200" cy="200" r="5" fill="' + css('--fg') + '"/>' + here(onRing, RR, WR, p); }
+    gr[1].innerHTML = '<path d="M200 200L' + f1(c[0]) + ' ' + f1(c[1]) + '" stroke="' + css('--fg') + '" stroke-width="3" stroke-linecap="round"/><circle cx="200" cy="200" r="5" fill="' + css('--fg') + '"/>' + here(onRing, RR, WR, p); look(); }
+
+  // ── THE SINGLE VANTAGE ──
+  var VW = 0, VH = 356, VY = 32, BH = 48, PITCH = 52, view = $('view'), EDGE = [];
+  function reach() { return PITCH / Math.tan(Math.PI / (2 * st.K)); }       // from the vantage to the line
+  function fitView() { VW = view.parentNode.clientWidth < 560 ? 470 : 860; view.setAttribute('viewBox', '0 0 ' + VW + ' ' + f1(Math.min(VH, VY + BH + reach() + 16))); }
+  function pair(p) { return [Math.cos(Math.PI * p), Math.sin(Math.PI * p)]; }
+  function look() {
+    var X = VW / 2, foot = VY + BH, n = 2 * st.K, p = st.u % 1, w = pair(p), P = reach(), V = foot + P, o = [], cuts = [], bar = [];
+    // from the swing: a place's own pair with the swing's, faced forward, since (a, b) and (-a, -b) are one place
+    var from = function (e) { var a = w[0] * e[0] + w[1] * e[1], b = w[0] * e[1] - w[1] * e[0]; return a < 0 ? [-a, -b] : [a, b]; };
+    // the line is every place there is, by its slope from the swing: a's share under the cut and b's over it
+    var top = [], N = VW / 4;
+    for (var i = 0; i <= N; i++) { var x = i * 4, t = (x - X) / P, a = Math.abs(w[0] - w[1] * t), b = Math.abs(w[1] + w[0] * t); top.push(f1(x) + ' ' + f1(VY + BH * b / (a + b))); }
+    o.push('<rect x="0" y="' + VY + '" width="' + VW + '" height="' + BH + '" fill="' + css('--b') + '"/><path d="M0 ' + foot + 'L' + top.join('L') + 'V' + foot + 'Z" fill="' + css('--a') + '"/>');
+    // the spokes, and where each meets the line
+    var rays = '';
+    EDGE.forEach(function (e) { var r = from(e), far = Math.min(P / Math.max(r[0], 1e-9), 4000); rays += 'M' + X + ' ' + f1(V) + 'L' + f1(X + far * r[1]) + ' ' + f1(V - far * r[0]);
+      var x = r[0] > 1e-9 ? X + P * r[1] / r[0] : Infinity; if (x > -4 && x < VW + 4) cuts.push('M' + f1(x) + ' ' + (VY - 2) + 'V' + (foot + 2)); });
+    o.unshift('<path d="' + rays + '" stroke="' + css('--line') + '" stroke-width="1.5" opacity="0.65"/>');
+    o.push('<path d="' + cuts.join('') + '" stroke="' + css('--panel') + '" stroke-width="4"/>');
+    [0.25, 0.75].forEach(function (q) { var r = from(pair(q)), x = r[0] > 1e-9 ? X + P * r[1] / r[0] : Infinity; if (x > -9 && x < VW + 9) o.push(DIVIDER.nexus(x, VY + BH / 2, 9)); });
+    // the slot it is in, the dot, the pointer, the vantage and its one horizon
+    var k = Math.min(n - 1, Math.floor(p * n)); [k, k + 1].forEach(function (j) { var r = from(pair(j / n)); bar.push(X + P * r[1] / Math.max(r[0], 1e-9)); });
+    o.push('<path d="M' + f1(Math.min(X, Math.max(4, bar[0] + 6))) + ' ' + (VY - 13) + 'H' + f1(Math.max(X, Math.min(VW - 4, bar[1] - 6))) + '" stroke="' + css('--fg') + '" stroke-width="7" stroke-linecap="round"/>');
+    o.push('<path d="M0 ' + f1(V) + 'H' + VW + '" stroke="' + css('--line') + '" stroke-width="3"/><path d="M' + X + ' ' + f1(V) + 'V' + (foot + 14) + '" stroke="' + css('--fg') + '" stroke-width="3" stroke-linecap="round"/>' +
+      '<circle cx="' + X + '" cy="' + f1(V) + '" r="7" fill="' + css('--fg') + '"/><circle cx="' + X + '" cy="' + (VY + BH / 2) + '" r="11" fill="' + css('--fg') + '" stroke="' + css('--panel') + '" stroke-width="3"/>');
+    view.innerHTML = o.join(''); }
+  window.addEventListener('resize', function () { fitView(); look(); });
 
   // ── THE BEAT ──
   var last = 0, frame = 0;
@@ -135,7 +176,7 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(function (k) { s.addEventListener(k, function () { if (!st.held) return; st.held = false; s.classList.remove('held'); run(true); }); });
   s.addEventListener('keydown', function (e) { var d = e.key === 'ArrowRight' || e.key === 'ArrowUp' ? 4 : e.key === 'ArrowLeft' || e.key === 'ArrowDown' ? -4 : 0; if (d) { st.wide = Math.max(LOW, Math.min(TOP, st.wide + d)); lay(); move(); e.preventDefault(); } });
 
-  function setK(K) { st.K = K; [].forEach.call($('segK').children, function (b) { b.setAttribute('aria-pressed', String(+b.textContent === K)); }); lay(); move(); }
+  function setK(K) { st.K = K; EDGE = []; for (var i = 0; i < 2 * K; i++) EDGE.push(pair(i / (2 * K))); fitView(); [].forEach.call($('segK').children, function (b) { b.setAttribute('aria-pressed', String(+b.textContent === K)); }); lay(); move(); }
   KS.forEach(function (K) { var b = document.createElement('button'); b.type = 'button'; b.textContent = K; b.addEventListener('click', function () { setK(K); }); $('segK').appendChild(b); });
   $('bPlay').addEventListener('click', function () { run(!st.on); });
   if (q.has('u')) st.u = Math.max(0, +q.get('u') || 0) % 2;
