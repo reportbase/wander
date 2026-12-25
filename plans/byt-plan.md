@@ -994,3 +994,61 @@ the account's depth, holds at both stations.
 
 **Fixed** (25 Dec 2026, Tom: "Fix and record"): C4.32 gives the cleaned figures, 10.05 and 0.210, and run 5b's in a
 clause; the thirteenth chain update has a **Fixed** note. §4 gives no figures and is not changed.
+
+
+## Run 11 plan: why the field's depth steps 1.22 a tenth of the rate (25 Dec 2026, before the run)
+
+*Tom: "Plan the step test". Run 10: cleaned, Fredericksburg's depth steps 1.217 a tenth of the rate over one act in one
+to thirty seconds, against n\*'s 0.782, where n\* is the depth at which the field's mean time between leaves of a
+re-centred slot meets the cycle's time to win back the level below. The cycle is within 0.35 of n\* at one act in 1 to 5
+seconds and falls 0.405, 0.603 and 0.638 below it at 10, 20 and 30. This plan names a cause, found by reading the cycle,
+not the data, and tests it on run 10's data with two controls. The controls are not offered as a new cycle; the cycle in
+the paper is not changed.*
+
+**Worked first, from the cycle.** On a miss run 2's cycle drops a level and keeps its pivot. When it has won back the
+level, it steps deeper and moves the pivot a quarter of the old slot, the new slot's half-width, toward the read value.
+n\* counts leaves of a slot re-centred at each leave, so it holds only where that move centres the value:
+
+- If the value is still where it left, at the edge of the deeper slot, the move puts it at the centre.
+- If it has come back to the pivot, the move puts it at the deeper slot's edge, and it leaves again sooner.
+
+The climb back takes W(n − 1) acts, W(n − 1)·k seconds at one act in k: to win back 9 it takes 22.1 hours at one a second
+and 27.7 days at one in thirty; to win back 10, 3.7 days and 111 days. The field comes back after a storm over days,
+and over a year it stays near its median. A walk does not come back. So, if this is the cause, the slower the read, the
+more often the field has come back before the cycle steps deeper. The move then lands it off-centre, and the cycle falls
+below n\* more the slower it reads: the extra step. With the pivot set on the value at each step deeper, the cycle should
+meet n\*.
+
+**The test.** `runs/byt/byt11.py`: run 10's data and treatment at Boulder and Fredericksburg; the cleaned field and run
+10's walk of its cleaned steps (seed 7); the seven rates. Each is read by three cycles that differ only in the pivot at a
+step deeper:
+
+- **move:** run 2's cycle, as run 10. It is to give run 10's figures to the third decimal; if it does not, the run is
+  void.
+- **centre:** the pivot set on the read value.
+- **stay:** the pivot left where it is. It starts at 0.5, each stream's median share, so this is a slot fixed at the
+  median.
+
+It prints the mean depth over the second half, its slope a tenth of the rate, and, for each, the mean offset of the value
+from the new pivot just after each step to 9 or deeper in the second half, in the new slot's half-widths. The offset is
+printed with no line. For a value held still it follows a tent map, |2f − 1|, from one step to the next; for a moving
+one it was not worked out, and a made-up walk gave 0.77.
+
+**Predictions:**
+
+- **V1 (re-centring gives n\*'s step).** At Fredericksburg the centre cycle's slope on the cleaned field is within 0.15
+  of n\*'s 0.782 (run 9's Z4 line, a choice).
+- **V2 (re-centring gives n\*'s depth).** At Fredericksburg the centre cycle on the cleaned field is within 0.35 of n\*
+  at each of the seven rates (run 10's C3 line, a choice).
+- **V3 (the field comes back; a walk does not).** At both stations, at one act in 10, 20 and 30 seconds, the stay cycle
+  is deeper than the move cycle on the field and shallower on the walk (signs, no line).
+
+Boulder is held to V3 only: run 10 had its field 0.32 to 0.39 above n\* at one act in one to three seconds with the move.
+Re-centring is not expected to lower that, so V1 and V2 there would not bear on this cause. Its figures are printed.
+
+**Kills.** V1 or V2: re-centring does not bring the cycle to n\*, and where the move lands the value is not why the field
+steps more than n\*. V3: at slow reads a fixed slot does no better on the field than on its walk, so the field's coming
+back is not there to land off-centre.
+
+**What it cannot show.** One year, two stations, one walk per station. n\* is run 10's, with its interpolation in log. A
+held V1 says the extra step is the cycle's move meeting a field that comes back, not why the field comes back.
