@@ -1230,3 +1230,9 @@ write" is one statement in three clauses, in place of two cases: a thing stands 
 toward the place kept, and each step is half way between the last and the most the thing can move. It is said to stand
 beside the read. §5 "One rule for the step", new; "What each needs", the table's row on the last place alone and the
 open question follow. C5.38 added. What was put in unsaid is now said; no new number (R1698).*
+
+*25 December 2026: R1848 (Tom: "yes", to recording it and putting it on the first page). The first page's write says
+that the place kept may be the thing's for certain or only more often than another, with a paragraph, "An answer may
+lean", and a row in the table. §5 "An answer that leans", new, after the grain of dust: what needs a sharp read and
+what does not. §4 says that J is a sharp read's, and the least. C5.39 added. What is put in for the write asks a
+little less than before; no new number (R1698).*

@@ -40,6 +40,15 @@ def still(a):
         lp+=np.log(np.where(up[:,None],s,1-s)+1e-300)
     p=np.exp(lp-lp.max(1,keepdims=True)); p/=p.sum(1,keepdims=True); out.append(math.sqrt(np.mean((th-(p*x).sum(1))**2))); return out
 
+def halved(a):
+    "R1847's rule, each step half way from the last to m, from a thing anywhere in a slot; rms of d after n reads, in slots"
+    m,w=a; rng=np.random.default_rng(5); N=4000; d=rng.random(N)-.5; s=.25+m/2; out=[]
+    for t in range(1,3001):
+        d=d-s*np.where(rng.random(N)<(1+np.clip(d/w,-1,1))/2,1,-1); s=(s+m)/2
+        if t in (3,10,30,100,300,1000,3000): out.append(math.sqrt(np.mean(d*d)))
+        d=d+m*rng.standard_normal(N)
+    return out
+
 if __name__=="__main__":
     with ProcessPoolExecutor(4) as ex:
         print("A. One fixed step s, a thing that wanders by m. Mean of d g(d), over m, against (s/m + m/s)/2 for any lean at all")
@@ -74,3 +83,8 @@ if __name__=="__main__":
     d=1e-4; fi=(np.cos(ph+d)**2-np.cos(ph-d)**2)**2/(4*d*d)/(c2*(1-c2)); print(f"   photon's law: how finely one answer tells a small turn is the same wherever home stands: {fi[1000:-1000].min():.4f} to {fi[1000:-1000].max():.4f}, but at the ends")
     print("\nE. The handover, digits each wrong with chance q and none put right: digits right in a row before the first wrong one, on the mean")
     for q in (0,.01,.1,.25): print(f"   q = {q}: "+("without end" if q==0 else f"{(1-q)/q:.0f}"))
+    print("\nF. Each step half way from the last to m (R1847), the lean straight and w wide, a slot = 1: rms of d after n reads")
+    print("   m      w      n = 3, 10, 30, 100, 300, 1000, 3000          settled, sqrt(wm)")
+    J=[(.01,1e-9),(.01,.03),(.01,.1),(.01,.5),(0.,1e-9),(0.,.1)]
+    with ProcessPoolExecutor(4) as ex:
+        for (m,w),o in zip(J,ex.map(halved,J)): print(f"   {m:<6g} {w if w>1e-6 else 0:<6g} "+"  ".join(f"{v:.4f}" for v in o)+(f"   {math.sqrt(w*m):.4f}" if m and w>1e-6 else ""))
