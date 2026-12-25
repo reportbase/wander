@@ -1,0 +1,32 @@
+BOU: second half 8197784 acts on, storm acts 11232000 to 11404800; before it 35.12 days, after it 57.76
+   with    half   1/1 10.056, 1/2 9.876, 1/3 9.724, 1/5 9.493, 1/10 9.005, 1/20 8.765, 1/30 8.553; slope 1.073
+   with    before 1/1 10.098, 1/2 10.019, 1/3 9.857, 1/5 9.574, 1/10 9.083, 1/20 9.000, 1/30 8.864; slope 0.936
+   with    after  1/1 10.082, 1/2 9.839, 1/3 9.686, 1/5 9.499, 1/10 8.983, 1/20 8.654, 1/30 8.387; slope 1.177
+   without half   1/1 10.096, 1/2 9.955, 1/3 9.816, 1/5 9.674, 1/10 9.265, 1/20 9.287, 1/30 8.949; slope 0.763
+   without before 1/1 10.098, 1/2 10.019, 1/3 9.857, 1/5 9.574, 1/10 9.083, 1/20 9.000, 1/30 8.864; slope 0.936
+   without after  1/1 10.094, 1/2 9.917, 1/3 9.792, 1/5 9.735, 1/10 9.375, 1/20 9.461, 1/30 9.000; slope 0.657
+   with, 1/1: lowest after the storm's start 7, 0.90 days in; back at 9 after 2.29 days, at 10 after 5.98 days
+   with, 1/2: lowest after the storm's start 7, 0.90 days in; back at 9 after 2.68 days, at 10 after 10.06 days
+   with, 1/3: lowest after the storm's start 7, 0.90 days in; back at 9 after 3.39 days, at 10 after 14.45 days
+   with, 1/5: lowest after the storm's start 7, 0.90 days in; back at 9 after 6.14 days, at 10 after 24.58 days
+   with, 1/10: lowest after the storm's start 7, 0.90 days in; back at 9 after 11.46 days, at 10 after 48.35 days
+   with, 1/20: lowest after the storm's start 7, 0.90 days in; back at 9 after 20.31 days, at 10 after None days
+   with, 1/30: lowest after the storm's start 7, 0.90 days in; back at 9 after 32.63 days, at 10 after None days
+   storm's cost after it (without - with): 1/1 +0.012, 1/2 +0.078, 1/3 +0.106, 1/5 +0.236, 1/10 +0.392, 1/20 +0.807, 1/30 +0.613; slope added after it +0.519, over the half +0.311
+FRD: second half 11161800 acts on, storm acts 15152400 to 15238800; before it 46.19 days, after it 82.00
+   with    half   1/1 10.247, 1/2 10.034, 1/3 10.008, 1/5 9.863, 1/10 9.519, 1/20 8.891, 1/30 9.145; slope 0.891
+   with    before 1/1 10.090, 1/2 9.966, 1/3 9.989, 1/5 9.810, 1/10 9.359, 1/20 8.868, 1/30 9.000; slope 0.892
+   with    after  1/1 10.342, 1/2 10.077, 1/3 10.014, 1/5 9.895, 1/10 9.607, 1/20 8.907, 1/30 9.229; slope 0.892
+   without half   1/1 10.176, 1/2 9.981, 1/3 9.934, 1/5 9.752, 1/10 9.354, 1/20 8.887, 1/30 8.875; slope 0.970
+   without before 1/1 10.090, 1/2 9.966, 1/3 9.989, 1/5 9.810, 1/10 9.359, 1/20 8.868, 1/30 9.000; slope 0.892
+   without after  1/1 10.225, 1/2 9.990, 1/3 9.902, 1/5 9.720, 1/10 9.350, 1/20 8.898, 1/30 8.805; slope 1.014
+   with, 1/1: lowest after the storm's start 9, 0.65 days in; back at 9 after 0.0 days, at 10 after 1.97 days
+   with, 1/2: lowest after the storm's start 9, 0.65 days in; back at 9 after 0.0 days, at 10 after 1.09 days
+   with, 1/3: lowest after the storm's start 9, 0.65 days in; back at 9 after 0.0 days, at 10 after 10.98 days
+   with, 1/5: lowest after the storm's start 9, 0.66 days in; back at 9 after 0.0 days, at 10 after 8.92 days
+   with, 1/10: lowest after the storm's start 9, 0.65 days in; back at 9 after 0.0 days, at 10 after 32.58 days
+   with, 1/20: lowest after the storm's start 8, 0.66 days in; back at 9 after 8.26 days, at 10 after 82.04 days
+   with, 1/30: lowest after the storm's start 9, 0.00 days in; back at 9 after 0.0 days, at 10 after 64.21 days
+   storm's cost after it (without - with): 1/1 -0.117, 1/2 -0.087, 1/3 -0.112, 1/5 -0.176, 1/10 -0.257, 1/20 -0.010, 1/30 -0.425; slope added after it -0.121, over the half -0.079
+with as run 11: True ; before the storm the same both ways: True
+B1 killed B2 killed

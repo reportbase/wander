@@ -1109,3 +1109,124 @@ on 1 to 19 steps a rate. Boulder's field above n\* at the fast rates is not expl
 station once local bursts are taken out". That is the cycle's measure and stands. Run 11 adds that most of the step
 above n\*, at that station, comes from where the cycle sets its pivot when it steps deeper, not from the field alone.
 Nothing is changed here.
+
+## Run 12 plan: how much of Boulder's step is its storm (25 Dec 2026, before the run)
+
+*Tom: "Plan the Boulder step". Run 11: with the pivot set on the value at each step deeper ("centre"), Fredericksburg's
+cleaned field steps 0.891 a tenth of the rate, near n\*'s 0.782, but Boulder's steps 1.073 against its n\*'s 0.806, its
+10 May storm in the span. This plan asks how much of Boulder's 0.27 above n\* is the storm, by taking the storm out.
+The centre cycle is run 11's control, not a new cycle; the paper's cycle is not changed.*
+
+**Worked first, on the field alone and from the law; no cycle run** (scratch, not committed).
+- *Where the storm is.* Boulder's second half runs from 4 April to 8 July 2024. The only days in it that a 10-slot does
+  not hold are 10 May (none finer than an 8-slot holds it) and 11 May (none finer than a 7-slot). Before it, 24 March, in
+  the first half, is the only one (a 9-slot). Fredericksburg's second half (24 August to 31 December) has one, 10 October
+  (a 9-slot).
+- *n\* by part.* Over the 35.12 days before 10 May Boulder's n\* is 10.527 at one act a second down to 9.172 at one in
+  thirty, slope 0.891; over the 59.76 days from it, 9.461 to 8.257, slope 0.806. The field after the storm is a level
+  shallower at every rate (1.07 at one a second, 0.92 at one in thirty): the parts differ nearly alike at every rate, so
+  the parting adds little to the step. Their mean weighted by days steps 0.838; run 11's centre depths lie +0.20 to +0.25
+  above it at one act in 1 to 3 seconds and −0.12 to −0.02 at 10 to 30.
+- *Why a split alone cannot answer.* A mean over the half is the days-weighted mean of the means over its parts, so the
+  slopes of the parts average to 1.073 (0.370 of the part before, 0.630 of the part after) whatever the cause. So the
+  storm is taken out instead.
+- *The fastest climb back* (run 2's rule, every act a hold, from depth 7 and credit 7): 9,960 acts to 8, 89,642 to 9,
+  408,369 to 10, 1,683,282 to 11. At one act a second that is 0.1, 1.0, 4.7 and 19.5 days; at one in thirty 3.5, 31.1,
+  141.8 and 584.5 days. The part after the storm is 59.76 days, so at one act in thirty the cycle cannot be back at 10
+  in the span.
+- *The law's least cost.* Let the cycle sit at 7 through 10 and 11 May, then climb as fast as the rule allows, never
+  above the part's n\*. Below n\* that costs the mean over the 59.76 days 0.138, 0.142, 0.133, 0.146, 0.182, 0.221 and 0.234
+  at one act in 1, 2, 3, 5, 10, 20 and 30 seconds. That adds 0.072 to the slope after the storm, and 0.046 to the slope
+  over the half.
+- *Misses in the climb cost more.* Run 7: the move cycle took 8.14 days to be back at 10 at one a second, where the
+  fastest climb takes 4.84, and spent about twice the climb's days at 8 or less at one in ten seconds. The upper line is
+  2.5 times the least cost, a choice above run 7's 1.7 and 1.9.
+
+**The test.** `runs/byt/byt12.py`, on run 5's files (run 10's data and treatment): the centre cycle at one act in 1, 2,
+3, 5, 10, 20 and 30 seconds, on the field as it is ("with") and on the field with its storm days taken out ("without";
+Boulder 10 and 11 May, Fredericksburg 10 October). Taking them out joins the field at 00:00 of the first day out to 00:00
+of the day after the last, shifted to meet, so no step is made at the join. Printed for each: the mean depth over the
+second half, over the part before the storm and over the part after, with slopes a tenth of the rate; the storm's cost
+after it (without − with), and the slope it adds after it and over the half; with the storm, the lowest depth after it
+and the days to be back at 9 and at 10.
+
+**Checks** (not predictions): "with" gives run 11's centre depths over the half to the third decimal; before the storm
+the depths are the same both ways, act for act.
+
+**Predictions:**
+- **B1 (the storm costs the climb back).** At Boulder the storm adds between 0.072 and 0.180 to the slope over the part
+  after it: one to 2.5 times the law's least cost.
+- **B2 (the storm is not most of the step).** At Boulder, with the storm taken out, the centre cycle's slope over the
+  half is between 0.958 and 1.027: 1.073 less one to 2.5 times the law's 0.046. That leaves it at least 0.15 above n\*'s
+  0.806.
+
+**Printed, not predicted:** Fredericksburg's figures. How far its cycle drops in its 10 October storm was not worked
+out. If it drops to 8 at every rate, the law's least cost would add 0.284 to the slope after it and 0.183 over the half,
+more than its whole 0.109 above n\*. So its drop is a question for the run, not a line.
+
+**Kills.** B1: the storm costs the slope after it less than the fastest climb back allows, or more than 2.5 times it.
+B2 below 0.958: the storm is a larger part of Boulder's step than its climb back gives. B2 above 1.027: taking it out
+moves the step less than the law's least cost.
+
+**Thresholds.** The least cost, 0.072 and 0.046, is worked from the law, on the field's n\* by part. The upper factor
+2.5 is a choice, above run 7's 1.7 and 1.9. Taking the cycle's level after the storm as the part's n\* is an
+approximation, and so is setting the storm at 7 for both days: run 11's centre cycle sits 0.2 to 0.6 above n\* at
+Boulder.
+
+**What it is not.** One storm at one station; the centre cycle is a control; the join removes two days and the field
+after it is shifted, the field's own later course unchanged.
+
+### Run 12 (25 Dec 2026)
+
+`python3 -I runs/byt/byt12.py <dir> | diff - runs/byt/run12.txt`, reproduced by diff, on run 5's files. Both checks
+passed: with the storm, the depths over the half are run 11's to the third decimal, and before the storm they are the
+same both ways, act for act. **B1 and B2 were killed, the other way from the plan. The storm is all of Boulder's step
+above n\*, not a small part of it. With 10 and 11 May taken out, Boulder's centre cycle steps 0.763 a tenth of the rate,
+not 1.073, below n\*'s 0.806.**
+
+| Boulder, centre cycle, mean depth | k = 1 | 2 | 3 | 5 | 10 | 20 | 30 | slope a tenth |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| n\* over the half (run 10) | 9.592 | 9.310 | 9.145 | 8.952 | 8.733 | 8.515 | 8.388 | 0.806 |
+| half, with the storm | 10.056 | 9.876 | 9.724 | 9.493 | 9.005 | 8.765 | 8.553 | 1.073 |
+| half, without it | 10.096 | 9.955 | 9.816 | 9.674 | 9.265 | 9.287 | 8.949 | 0.763 |
+| before the storm (both) | 10.098 | 10.019 | 9.857 | 9.574 | 9.083 | 9.000 | 8.864 | 0.936 |
+| after it, with | 10.082 | 9.839 | 9.686 | 9.499 | 8.983 | 8.654 | 8.387 | 1.177 |
+| after it, without | 10.094 | 9.917 | 9.792 | 9.735 | 9.375 | 9.461 | 9.000 | 0.657 |
+
+- **B1 killed.** The storm adds 0.519 to the slope after it, against one to 2.5 times the law's least cost, 0.072 to
+  0.180. Its cost to the mean after it is 0.012 at one act a second, rising to 0.807 and 0.613 at one in 20 and 30.
+- **B2 killed.** Without the storm the slope over the half is 0.763, against 0.958 to 1.027; the storm adds 0.311 to it.
+
+**Why the line was wrong, worked after the run.** The climb itself was near the fastest the rule allows. At every rate
+the cycle fell to 7, 0.90 days into 10 May. It was back at 9 after 2.29 days at one act a second (fastest 1.0) and 32.63
+at one in thirty (fastest 31.1), and back at 10 after 5.98, 10.06, 14.45, 24.58 and 48.35 days at one in 1 to 10 seconds
+(fastest 4.7, 9.5, 14.2, 23.6, 47.3). At one in 20 and 30 it was not back at 10 in the span. What the plan got wrong was
+the level the cycle climbs back to. It took that level as the part's n\*, which the plan named as an approximation.
+Without the storm the cycle sits 0.6 to 1.1 above n\* after it (9.461 against 8.392 at one in twenty seconds), so it has
+more to win back. With that level, seen after, the fastest climb from 7 at 0.90 days costs 0.093 to 0.822 and adds 0.438
+to the slope after the storm, against the 0.519 measured. The threshold was worked from the law on a level that was not
+worked: say so.
+
+**Fredericksburg, printed and not predicted.** Its cycle fell only to 9 in the 10 October storm, and to 8 at one in
+twenty seconds. Taking that one day out does not lower its step: it steps 0.970 over the half without it, against 0.891
+with it. The differences after it run −0.010 to −0.425: taking a storm out could only raise the depths after it if its
+climb were all, and instead they fell. They are the cycle's later course taking another path once one day is gone, so a
+with-and-without comparison carries noise of up to about 0.4 a rate and 0.1 in a slope. Boulder's 0.311 over the half is
+about four times Fredericksburg's 0.079.
+
+**What it shows.** Boulder's step above n\* is its storm. At every rate the storm sends the cycle down to 7, and the
+climb back takes the cycle's own time, ten times as long at a tenth of the rate, as run 7 found with the moving pivot.
+With the storm's two days taken out, Boulder's centre cycle steps 0.76 against n\*'s 0.81. Fredericksburg's, whose storm
+cost it about a level, steps 0.89 with it and 0.97 without, the difference the path's noise, against n\*'s 0.78. So with
+the pivot set on the value and Boulder's storm out, Boulder steps under what its times in a slot give and Fredericksburg
+0.11 to 0.19 above.
+
+**What it is not.** One storm at one station. The control cycle, not the paper's. n\* over the half was not recomputed
+without the storm days. Taking a day out changes the cycle's later path, and at Fredericksburg that moved the means by up
+to 0.43.
+
+**What it bears on, for Tom.** *Reads and Writes* §4 now says of the cycle with the pivot set on the value, "though at
+the other station it still steps 1.07 against 0.81 (`runs/byt/byt11.py`)". Run 12 finds that 1.07 is the storm's climb
+back: without the storm's two days it is 0.76. The clause could become: "and at the other station 1.07, which is the
+climb back from its storm: with the storm's two days taken out it steps 0.76 (`runs/byt/byt11.py`, `runs/byt/byt12.py`)".
+That would extend C4.35 and be recorded under R1810. It is Tom's to rule; until then the paper stands as it is.
