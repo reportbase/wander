@@ -30,7 +30,7 @@ clauses are cut, so no count is claimed.
 | 2 | No gap. | Relation spaces with holes. Of the places got by square roots alone, every read has the steps for K = 2, 3, 4, 5, 6 and 8, and none for 7 or 9. Of all the roots of whole-number equations, every K has its steps, and π's place is still missing. | No. |
 | 3a | Any two places have at least one read between them. | A torus with reads in three directions has all the rest, and no mixture (`plans/near-places.md`). | No, but it is enough said of near places. |
 | 3b | And no more than one. | A ball with opposite places kept as two. Two opposite places have endlessly many reads between them, and every read out of a home has the same place across, so a, b and c cannot each lie across from the others. | No. |
-| 4 | Reads join without a jump, and cross without one: where two cross, any two near them cross near by. | On the ordinary closed surface, none: it comes out. Without the last part there can be a fourth member, and the places are no surface ("The surface", at the end). | Only by a swap ("One number or two"). |
+| 4 | Reads join without a jump, and cross without one: where two cross, any two near them cross near by. | On the ordinary closed surface, none: it comes out. Without the last part there can be a fourth member, and the places are no surface ("The surface", at the end; R1844). | Only by a swap ("One number or two"). |
 | 5 | With a third, the side of home counts. | It follows (R1827). | Yes. |
 | 6 | One move of the whole takes reads to reads, and each place of a read to its next. | Moves that keep the weight alone: near places fly apart (the first page's table). | No. |
 | 7 | K is finite. | The relation space with no slot (the first page's table). | No. |
@@ -151,6 +151,8 @@ number as not put in; R1837 says that part with more care and stands. That "some
 next clause is not ruled.
 
 ## The surface
+
+Ruled 25 December 2026 (R1844; Tom: "yes, record the ruling").
 
 25 December 2026 (Tom: "yes, add it to the first page"). A cold reading of §2 found that its arguments take the places
 of three members to be a surface and that the first page never says so. Asked before adding it whether it has to be

@@ -43,8 +43,8 @@ is in the sections named.
 
 1. *A third is possible.* There is relation a and relation b, and every way they stand, without a gap, told by one
    number, b/a (§2, "One number"; R1837). Any two places have one read between them (§2, "One read between any two";
-   R1840), and reads join and cross without a jump: where two cross, any two near them cross near by. No read holds a
-   third; one only has to be possible (§2; R1739, R1742, R1817, R1826).
+   R1840), and reads join and cross without a jump: where two cross, any two near them cross near by (R1844). No read
+   holds a third; one only has to be possible (§2; R1739, R1742, R1817, R1826).
 2. *K places.* Each read has a finite number K of places of its own, 2 or more, that hold it whole. One move of the
    whole relation space, which takes reads to reads, takes every place of the read to its next. From any home, K steps
    come to another place, the one that lies *across*, and K more come home. Moves carry a read's places along (§2,
@@ -60,7 +60,8 @@ both leaves room for a third (§2, "Which pairs a third could join").
 **What follows for the read.**
 
 - *A surface.* Two numbers tell the places near any one, so the places of a, b and c are a surface, in one piece and
-  with no edge. This comes from one number to a read and from how reads cross, and is not put in (§2, "One number").
+  with no edge. This comes from one number to a read and from how reads cross, and is not put in (§2, "One number";
+  R1844).
 - *What lies across.* It is one place on each read, where the K steps end, and it changes without a jump from read to
   read. Everything across from a home is itself a relation space, read as any other is. And any two reads, each
   carried on until it comes home, cross in one place (§2, "One number", "The K places in place of the clause"; R1828,
@@ -127,7 +128,7 @@ is worked out, and what is open. The open cells are where to push.
 | **K places that do not end at what lies across**, so that a home has more than one place across on a read, or, for a pair alone, a ring closed by more than a renaming | 1/(1 + αs + s²), α above −2. Each has K like places and its median at the nexus. α = 2 is two buckets, flat on the chord; above 2 is a boost. | §2, "One premise in place of two"; §3, "A renaming in place of the peak"; exact | With three members alike, α is their reach ℓ apart: 2 cos ℓ on a stage bent like a ball, 2 on a flat one, 2 cosh ℓ on one bent like a saddle (§2, "One premise in place of two"). α is also twice how far a and b are the same stuff (§3, "What α is"). That K places on every read give the rest for the whole relation space rests on two theorems of Salzmann's and an argument between them that no mathematician has read (§2, "The K places in place of the clause", "Crossing names the ratios"). With K places that hold them on some reads and not on others there is one more kind, a band with a half twist: three members alike are on it for α between −2 and −1, its closed reads keep the Cauchy, and its open ones have no K places that hold them (§2, "The read on the twisted band"). A kept place's own two ends, read as a pair, are such: α is √2 at K = 2 and nears 2 as K grows (§5, "What the next read is"). Open: what else between 0 and 2 would be. Between −2 and 2 it is the positive side of the ratio of two correlated normals, α = −2ρ (classical, from memory), so a paint can have it. |
 | **Moves that keep the weight alone**, and need not take reads to reads | Each read between members still has its K places, the K steps still change only the names, and the even weight can still be kept everywhere. Nearness goes: near places fly apart. | §2, "What a move has to keep"; computed at K = 2 | Whether steps that do take reads to reads, on the reads between members alone, could do so on some other plane of reads, if nothing were said of what lies across. With it said, or with a step on every read, none can (§2, "Crossing names the ratios", "What carrying the places along is for"). |
 | **Two numbers to say how a and b stand**, and not one | A read like the surface of a ball: its places are no ring, and home does not cut it in two, so there is no side to count. One step can still come to what lies across, but there are no K places for K of 2 or more, since some place is always home after two goes. | §2, "One number" (R1837); exact, classical | Nothing here. All the states of a spin take two numbers; with the phase held they are rings of one, and a and b stand on many (§13; R1839). |
-| **Crossing reads that near ones can pass by**, so that there can be a fourth member | Two reads need not cross, and it takes three numbers to tell a place. Each read still has its K places, and the Cauchy is still the density on it. | §2, "One number"; exact, classical | None seen. No read is changed by it, and a, b and c among themselves stand as before. |
+| **Crossing reads that near ones can pass by**, so that there can be a fourth member | Two reads need not cross, and it takes three numbers to tell a place. Each read still has its K places, and the Cauchy is still the density on it. | §2, "One number" (R1844); exact, classical | None seen. No read is changed by it, and a, b and c among themselves stand as before. |
 | **No read between most places**, near ones among them | Reads in three directions only, on a ring of rings. Each has its K places at every K, and a, b and c can each lie across from the others. What lies across from a home is three places and no read; no mixture, no Cauchy. | §2, "One read between any two" (R1840); exact | None seen. Said of near places alone the clause gives all the rest, by an argument no mathematician has read. |
 | **No side counted**, with three members | The triangle of a, b and c with none negative. It has no K places alike, and two reads need not cross in it. Each pair can still be read by itself, by mixture and the change of names, and keeps its Cauchy; that no place is preferred, nearness and mixture no longer come out. | §2, "Which side each stands on"; exact | None seen. |
 | **Places not all alike** | Any density the exchange keeps. The nexus is still its median. | §2 (R1686); exact | What sets one, if a thing has it. |
@@ -651,7 +652,7 @@ reads that cross at a place, and pick another place on each, p and q. Every plac
 out of p and a read out of q cross. The read out of p is told by where it meets the second read, and the read out of q
 by where it meets the first. So two numbers tell the places near any one, with no place left at an edge, and the reads
 out of one home join the whole in one piece. Were there a fourth member, reads near two that cross could pass each
-other by, as lines in space do; so it is in how reads cross that the three members are said to be all. Argued;
+other by, as lines in space do; so it is in how reads cross that the three members are said to be all (R1844). Argued;
 classical in kind (the stable planes of Salzmann and Löwen, from memory).
 
 Nor is it one more thing put in that a read closes into a ring. On an open line of places a move that brings every
