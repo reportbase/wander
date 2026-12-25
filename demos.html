@@ -14,7 +14,8 @@
     Reads and Writes come first, each under the claim it shows: what the first page puts in, what follows from it, and
     then claims further in by section. A new demo goes under its claim, or under a new one with a line in the list at the
     top; one that shows a second claim is linked there, not repeated. Which part of a claim each takes away is in
-    plans/claim-demos.md. The older pages keep the order they had, and their words.
+    plans/claim-demos.md, and since the same day (Tom, asked whether to list them with a link working and a link broken:
+    "yes, list the claim demos in the paper's order") the list at the top opens each both ways. Keep the two in step. The older pages keep the order they had, and their words.
     -->
     <style>
     :root {
@@ -51,6 +52,25 @@
     .claims { border-block: 1px solid var(--line); padding: 12px 0; margin: 0 0 8px; font-size: 12.5px; line-height: 1.9 }
     .claims p { margin: 0 0 6px }
     .claims span { color: var(--dim); display: block }
+    .claims table { width: 100%; border-collapse: collapse; margin: 0 0 14px; line-height: 1.5 }
+    .claims th, .claims td { text-align: left; vertical-align: top; font-weight: 400; padding: 5px 14px 5px 0 }
+    .claims thead th, .claims .sort th, .claims .none { color: var(--dim) }
+    .claims .sort th { padding-top: 16px }
+    .claims tr:not(.sort) + tr { border-top: 1px solid var(--line) }
+    .claims th[scope=row] { width: 40% }
+    .claims th[scope=row] a { color: var(--bright) }
+    .claims td:nth-child(2) { width: 27% }
+    .claims table a { display: block; margin: 0; text-decoration: none }
+    .claims table a:hover, .claims table a:focus-visible { text-decoration: underline }
+    @media (max-width: 640px) {
+        .claims table, .claims thead, .claims tbody { display: block }
+        .claims tr { display: grid; grid-template-columns: 1fr 1fr; padding: 7px 0 }
+        .claims th, .claims td, .claims .sort th { padding: 3px 12px 3px 0 }
+        .claims .sort { padding-top: 14px }
+        .claims thead th:first-child { display: none }
+        .claims .sort th, .claims th[scope=row] { grid-column: 1 / -1; width: auto }
+        .claims td:nth-child(2) { width: auto }
+    }
     .part, .card { scroll-margin-top: 14px }
     .phys { color: var(--dim); font-size: 13px; margin: 0 0 8px }
     .phys b { color: var(--gold); font-weight: 400 }
@@ -75,12 +95,42 @@
 
     <h2 class="part" id="claims"><i>Reads and Writes</i>, claim by claim</h2>
     <p class="lede">The paper’s first page puts in four things and says what follows from them. Its demos come in that order here, and then those
-    for claims further in, by section. Each shows what a claim says, and many have a button that takes a part of it away. A demo shows a
-    claim. It is never evidence for one.</p>
+    for claims further in, by section. The list opens each one working, and then with a part of the claim taken away, where there is a
+    way to do that. A demo shows a claim. It is never evidence for one.</p>
     <nav class="claims" aria-label="The claims">
-        <p><span>Put in</span><a href="#a-third">A third is possible</a><a href="#k-places">K places, all alike</a><a href="#the-write">The write</a><a href="#a-length">The 1 is a length</a></p>
-        <p><span>What follows on the first page</span><a href="#they-cross">Any two reads cross in one place</a><a href="#no-place">No place is preferred</a><a href="#no-member">No member is preferred, and neither has a size</a><a href="#the-nexus">The nexus</a><a href="#a-ring">The K places are a ring</a><a href="#one-density">One density and no other</a><a href="#the-bit">The bit</a><a href="#the-loss">The quantization loss</a><a href="#the-paint">The rest is paint</a></p>
-        <p><span>Further in</span><a href="#the-count">No one read tells how many facings a thing has</a><a href="#no-n">No N is asked</a><a href="#in-levels">How fine the parts have to be</a><a href="#next-read">What sets the next read, and what keeping a place is for</a><a href="#the-cycle">The cycle, running</a><a href="#the-primes">Rings along a row, and primes</a><a href="#a-spin">A spin’s two ways to stand</a></p>
+        <table>
+            <thead><tr><th scope="col">The claim</th><th scope="col">Working</th><th scope="col">Broken, by</th></tr></thead>
+            <tbody>
+                <tr class="sort"><th colspan="3" scope="colgroup">Put in</th></tr>
+                <tr><th scope="row"><a href="#a-third">A third is possible</a></th><td><a href="two-swings.html">Two swings</a></td><td><a href="two-swings.html?pull=cube">a pull not in proportion</a></td></tr>
+                <tr><th scope="row"><a href="#k-places">K places, all alike</a></th><td><a href="swing.html">A swing’s K slots</a></td><td><a href="swing.html?cut=path">places cut by the path</a></td></tr>
+                <tr><th scope="row"><a href="#the-write">The write</a></th><td><a href="follow.html?thing=still">Home follows a thing</a></td><td><a href="follow.html?thing=still&amp;wide=2">places twice as wide as the step</a></td></tr>
+                <tr><th scope="row"><a href="#a-length">The 1 is a length</a></th><td><a href="read-back.html?length=given">Drawn, and read back</a></td><td><a href="read-back.html?length=wrong">the length given wrong</a></td></tr>
+            </tbody>
+            <tbody>
+                <tr class="sort"><th colspan="3" scope="colgroup">What follows on the first page</th></tr>
+                <tr><th scope="row"><a href="#they-cross">Any two reads cross in one place</a></th><td><a href="reads-cross.html?count=both">Two reads, carried on</a></td><td><a href="reads-cross.html">keeping to where none is negative</a></td></tr>
+                <tr><th scope="row"><a href="#no-place">No place is preferred</a></th><td><a href="any-centre.html">Any centre</a></td><td class="none">nothing yet</td></tr>
+                <tr><th scope="row"><a href="#no-member">No member is preferred, and neither has a size</a></th><td><a href="tipping.html">Which way it tips</a></td><td class="none">nothing yet</td></tr>
+                <tr><th scope="row"><a href="#the-nexus">The nexus</a></th><td><a href="plank.html">The thumb, driven</a></td><td class="none">nothing yet</td></tr>
+                <tr><th scope="row"><a href="#a-ring">The K places are a ring</a></th><td><a href="join.html">The join</a></td><td class="none">nothing yet</td></tr>
+                <tr><th scope="row"><a href="#one-density">One density and no other</a></th><td><a href="swing.html?K=16">A swing’s K slots</a></td><td><a href="any-centre.html?rule=buckets">a and b as two buckets</a><a href="swing.html?cut=wave&amp;K=16">a cut right at K = 8, wrong at 16</a></td></tr>
+                <tr><th scope="row"><a href="#the-bit">The bit</a></th><td><a href="swing-byte.html">A byte from a swing</a></td><td><a href="swing-byte.html?waits=even">the same wait every time</a></td></tr>
+                <tr><th scope="row"><a href="#the-loss">The quantization loss</a></th><td><a href="steps-to-come.html">The steps still to come</a></td><td><a href="steps-to-come.html?cut=tenth">places cut at a tenth</a></td></tr>
+                <tr><th scope="row"><a href="#the-paint">The rest is paint</a></th><td><a href="compare.html">Two rings, compared</a></td><td class="none">no paint, whatever it is</td></tr>
+            </tbody>
+            <tbody>
+                <tr class="sort"><th colspan="3" scope="colgroup">Further in</th></tr>
+                <tr><th scope="row"><a href="#the-count">No one read tells how many facings a thing has</a></th><td><a href="count-facings.html?n=3">Reads kept together</a></td><td><a href="count-facings.html?n=3&amp;reads=last">only the last one kept</a></td></tr>
+                <tr><th scope="row"><a href="#no-n">No N is asked</a></th><td><a href="two-toolbars.html">Two toolbars</a></td><td class="none">the array beside it, which asks</td></tr>
+                <tr><th scope="row"><a href="#in-levels">How fine the parts have to be</a></th><td><a href="snap-path.html?m=256&amp;K=8">256 turns, by the rule</a></td><td><a href="snap-path.html?m=256&amp;K=8&amp;snap=16">each snapped at 16</a></td></tr>
+                <tr><th scope="row"><a href="#next-read">What sets the next read</a></th><td><a href="handover.html">A place laid over the whole</a></td><td><a href="handover.html?n=4&amp;t=4:37&amp;way=last&amp;go=0">the stretch left out</a></td></tr>
+                <tr><th scope="row"><a href="#keep-place">What keeping a place is for</a></th><td><a href="keep-place.html">A place kept</a></td><td><a href="keep-place.html?back=16">settled every 16th knock</a></td></tr>
+                <tr><th scope="row"><a href="#the-cycle">The cycle, running</a></th><td><a href="browse-cycle.html">Browsing a stream</a></td><td><a href="browse-cycle.html?written=0">the writes not written</a></td></tr>
+                <tr><th scope="row"><a href="#the-primes">Rings along a row, and primes</a></th><td><a href="prime-turn.html?p=5&amp;x=2&amp;turn=1&amp;go=0">5, turned a quarter</a></td><td><a href="prime-turn.html?p=7&amp;x=2&amp;turn=1&amp;go=0">7, which has no quarter turn</a></td></tr>
+                <tr><th scope="row"><a href="#a-spin">A spin’s two ways to stand</a></th><td><a href="many-rings.html?hold=held">The phase held</a></td><td><a href="many-rings.html">the phase let go</a></td></tr>
+            </tbody>
+        </table>
         <p><span>Then</span><a href="#pages">The world and the lab</a><a href="#geometry">The geometry, the older pages</a><a href="#physics">The physics correspondence</a><a href="#sketches">Gameplay sketches</a></p>
     </nav>
 
@@ -215,6 +265,7 @@
         <p>One bar, a and b, and one divider that moves both. The read of it drawn three ways: on a ring, by distance from its centre, and counted by slots. Move the centre
         anywhere and the peak goes with it, while the K slots stay even. Under the two buckets' rule the slots are even
         too, but no centre has a peak. The account is <i>Reads and Writes</i> §3, "The read by itself".</p>
+        <p class="try">Try: <a href="any-centre.html">the relation</a><a href="any-centre.html?rule=buckets">two buckets</a></p>
     </section>
 
     <div class="claim" id="no-member">

@@ -2,7 +2,7 @@
 
 25 December 2026. Tom, of `swing-byte.html`: "this is a really good demo.   we need show the claims of the paper with demos like this."
 
-The pages were listed by page and never by claim. (Since the same day `demos.html` has them by claim too, in this order; Tom, asked whether to put them so: "yes, put the demos in order by claim".) This lists the claims of the paper's first page ("The model on one page") and
+The pages were listed by page and never by claim. (Since the same day `demos.html` has them by claim too, in this order; Tom, asked whether to put them so: "yes, put the demos in order by claim"; and, asked in another session whether to open each working and broken from a list at the top: "yes, list the claim demos in the paper's order". That list and the tables below are to be kept in step.) This lists the claims of the paper's first page ("The model on one page") and
 what shows each. A demo shows what a claim says and what goes when a part of it is taken away. It is never evidence, and no ruling.
 
 ## What that demo has that most do not
@@ -26,12 +26,12 @@ holds: title, controls and figures, no text.
 | **Put in 3.** The write: a place kept, home gone to its middle, the next places no wider than that step | `follow.html`; `no-end.html` for a slider | yes: the places twice as wide as the step; K held |
 | **Put in 4.** The 1 is a length | `read-back.html` | yes: the length not given, or given wrong; the two moved without the drawing |
 | What lies across; any two reads cross in one place | `reads-cross.html` | yes: none negative, the triangle alone |
-| No place is preferred | `any-centre.html` | yes: the two buckets' rule |
+| No place is preferred | `any-centre.html` | no. This said "yes: the two buckets' rule" until later the same day. Two buckets look the same from every centre too (§3), so they break the density and not this |
 | No member is preferred, and neither has a size | `tipping.html`, `plank.html`, both sides made ten times as large | no |
 | The nexus | `plank.html`: gravity finds it, or two gases do | no |
 | Mixture | `two-swings.html` | yes |
 | The turn, and the ring the K places make | `join.html` | no |
-| The density, and no other | `any-centre.html`, `swing.html` | yes: a cut that is right at some K and at no others |
+| The density, and no other | `any-centre.html`, `swing.html` | yes: a and b as two buckets, whose density has no peak at its centre; a cut that is right at some K and at no others |
 | The bit | `swing-byte.html` | yes: the same wait every time; home off the middle |
 | The quantization loss | `steps-to-come.html` (`nested-levels.html` and `snap-path.html` use it) | yes: places not cut in the middle |
 | The rest is paint | `join.html`, `k-chord.html`, `compare.html`: the paint swapped, the places the same | the claim is that nothing breaks |
