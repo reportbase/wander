@@ -1,3 +1,12 @@
+*`read-back.html`, draw it, and read it back (25 Dec 2026, Tom: "yes, build the draw it and read it back demo").* The first of the five in `plans/claim-demos.md`, for
+the fourth thing put in, that the 1 is a length, and for what no record tells (R1784, R1786, R1766). A line is drawn by finger or mouse, over two vantages, each with the other for its home, so
+nothing outside the two is used. Each keeps, for every point, which of its 2K places right round the point is in. From those alone the drawing is had back beside it, in lengths between the two. Drag either
+of the two, or let it run: it is moved, turned, resized or seen in a mirror, and read again there it leaves the very bits that were kept, shown under each. Move the two and not the drawing, and the bits that differ are struck
+through. Give the length and one size is left; give it wrong and every distance is off by the one factor, the shape as it was: the lower figure has the distances between points together, on one straight line. At a small K
+the drawing comes back rough. A place is found by halvings of a pair, with no angle. The plan had said "how each piece stands to the one before"; two vantages were taken instead, since they are the paper's own case.
+`runs/read-back/check.py` has the count of what is left free, four, and how near a drawing comes back. Params `draw` (fish, boat), `K` (4, 8, 16, 64, 256), `length` (given, wrong), `wrong` (the factor), `mirror=1`, `moves=two`, `go=0`; hook
+`window.__back`. No text on it, no ruling, and nothing in the paper was changed.
+
 *`two-swings.html`, two swings make a swing, and `plans/claim-demos.md` (25 Dec 2026, Tom, of `swing-byte.html`: "this is a really good demo.   we need show
 the claims of the paper with demos like this.").* The plan lists the paper's first page claim by claim, what page shows each, and whether that page can be made to
 break when a part of the claim is taken away; five to make are named, in order. The page is the first made, before those five, for the first thing put in, which nothing

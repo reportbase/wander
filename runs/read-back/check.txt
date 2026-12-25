@@ -1,0 +1,19 @@
+1. What the shares leave free: every place unknown, the two vantages' with them
+   points 1: 4, 2: 4, 5: 4, 20: 4, 60: 4   (place two, turn one, size one)
+2. How many of the places kept change, K = 256
+   moved: 0.0000
+   turned: 0.0000
+   made 1000 times larger: 0.0000
+   in a mirror, the two and their way round with it: 0.0000
+   the two alone, turned by 5 degrees about their middle: 0.9994
+   one of the two alone, a tenth of the length to the side: 0.9942
+3. How near it comes back, the length between the two being 1
+   K =   4: off by 0.2871 in the middle case, 0.8685 at 95 in 100; never crossing 0.0000
+   K =   8: off by 0.1287 in the middle case, 0.4795 at 95 in 100; never crossing 0.0000
+   K =  16: off by 0.0627 in the middle case, 0.2211 at 95 in 100; never crossing 0.0000
+   K =  64: off by 0.0154 in the middle case, 0.0532 at 95 in 100; never crossing 0.0000
+   K = 256: off by 0.0040 in the middle case, 0.0133 at 95 in 100; never crossing 0.0000
+4. Every distance against the same one read back, K = 256: the one factor, and how far any is from it
+   the length given as 1 of what it is: factor 0.9998, 95 in 100 within 0.0166 of it
+   the length given as 0.7 of what it is: factor 0.6999, 95 in 100 within 0.0166 of it
+   the length given as 1.5 of what it is: factor 1.4998, 95 in 100 within 0.0166 of it
