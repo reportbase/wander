@@ -1,0 +1,57 @@
+FKP run 1: the found K panel against the demo's search; the whole's K 8; 40,000 acts, five seeds
+q 0.2 16 (depth 1)
+   own limit: searched [37]  found [39.4]  ratio [1.064]  whole missed: searched 0.199 found 0.200
+q 0.2 64 (depth 1)
+   own limit: searched [73]  found [77.1]  ratio [1.056]  whole missed: searched 0.199 found 0.200
+q 0.2 256 (depth 1)
+   own limit: searched [141]  found [154.9]  ratio [1.098]  whole missed: searched 0.195 found 0.200
+q 0.2 4x4 (depth 2)
+   own limit: searched [45, 19]  found [49.7, 20.5]  ratio [1.105, 1.082]  whole missed: searched 0.260 found 0.253
+   whole held: searched one factor [55, 23]  found handed [74.5, 25.3]  q_h 0.1614 law 0.1631 ratio 0.990  whole missed 0.200  parts: handed over one factor 1.35
+q 0.2 8x8 (depth 2)
+   own limit: searched [91, 28]  found [96.2, 28.5]  ratio [1.057, 1.017]  whole missed: searched 0.259 found 0.254
+   whole held: searched one factor [119, 37]  found handed [143.0, 34.8]  q_h 0.1609 law 0.1631 ratio 0.986  whole missed 0.200  parts: handed over one factor 1.20
+q 0.2 16x16 (depth 2)
+   own limit: searched [167, 37]  found [185.8, 39.2]  ratio [1.113, 1.058]  whole missed: searched 0.268 found 0.258
+   whole held: searched one factor [229, 51]  found handed [279.5, 48.2]  q_h 0.1593 law 0.1631 ratio 0.976  whole missed 0.200  parts: handed over one factor 1.22
+q 0.2 4^3 (depth 3)
+   own limit: searched [107, 45, 19]  found [119.9, 50.4, 20.5]  ratio [1.121, 1.120, 1.080]  whole missed: searched 0.289 found 0.286
+   whole held: searched one factor [161, 68, 29]  found handed [247.2, 82.4, 26.7]  q_h 0.1532 law 0.1551 ratio 0.987  whole missed 0.200  parts: handed over one factor 1.54
+q 0.2 2^4 (depth 4)
+   own limit: searched [65, 39, 24, 14]  found [82.6, 48.4, 27.4, 15.1]  ratio [1.270, 1.241, 1.140, 1.077]  whole missed: searched 0.309 found 0.300
+   whole held: searched one factor [114, 68, 42, 25]  found handed [226.4, 103.5, 46.6, 20.1]  q_h 0.1508 law 0.1526 ratio 0.988  whole missed 0.200  parts: handed over one factor 1.99
+q 0.2 4^4 (depth 4)
+   own limit: searched [256, 107, 45, 19]  found [286.3, 121.8, 51.1, 20.8]  ratio [1.118, 1.138, 1.135, 1.093]  whole missed: searched 0.312 found 0.305
+   whole held: searched one factor [402, 168, 71, 30]  found handed [775.7, 257.5, 84.8, 27.1]  q_h 0.1512 law 0.1526 ratio 0.991  whole missed 0.200  parts: handed over one factor 1.93
+q 0.2 2^6 (depth 6)
+   own limit: searched [178, 106, 65, 39, 24, 14]  found [234.7, 139.6, 81.9, 47.6, 27.2, 15.2]  ratio [1.318, 1.317, 1.260, 1.220, 1.132, 1.082]  whole missed: searched 0.334 found 0.325
+   whole held: searched one factor [312, 186, 114, 68, 42, 25]  found handed [1073.2, 495.8, 227.6, 103.8, 46.2, 20.1]  q_h 0.1503 law 0.1512 ratio 0.994  whole missed 0.200  parts: handed over one factor 3.44
+q 0.2 2^8 (depth 8)
+   own limit: searched [490, 277, 178, 106, 65, 39, 24, 14]  found [670.0, 400.3, 238.9, 141.7, 83.3, 48.5, 27.6, 15.2]  ratio [1.367, 1.445, 1.342, 1.336, 1.281, 1.243, 1.150, 1.088]  whole missed: searched 0.348 found 0.331
+   whole held: searched one factor [862, 488, 313, 187, 114, 69, 42, 25]  found handed [5330.5, 2449.6, 1124.2, 514.2, 233.6, 105.6, 46.9, 20.1]  q_h 0.1485 law 0.1510 ratio 0.984  whole missed 0.200  parts: handed over one factor 6.18
+q 0.1 16 (depth 1)
+   own limit: searched [74]  found [78.6]  ratio [1.062]  whole missed: searched 0.096 found 0.100
+q 0.1 64 (depth 1)
+   own limit: searched [147]  found [153.5]  ratio [1.044]  whole missed: searched 0.095 found 0.100
+q 0.1 256 (depth 1)
+   own limit: searched [322]  found [307.0]  ratio [0.953]  whole missed: searched 0.087 found 0.100
+q 0.1 4x4 (depth 2)
+   own limit: searched [171, 37]  found [199.7, 41.3]  ratio [1.168, 1.116]  whole missed: searched 0.114 found 0.107
+   whole held: searched one factor [226, 49]  found handed [227.7, 43.9]  q_h 0.0925 law 0.0927 ratio 0.997  whole missed 0.100  parts: handed over one factor 1.01
+q 0.1 8x8 (depth 2)
+   own limit: searched [365, 58]  found [386.2, 57.4]  ratio [1.058, 0.990]  whole missed: searched 0.106 found 0.108
+   whole held: searched one factor [369, 59]  found handed [442.3, 61.3]  q_h 0.0918 law 0.0927 ratio 0.990  whole missed 0.100  parts: handed over one factor 1.20
+q 0.1 16x16 (depth 2)
+   own limit: searched [674, 74]  found [735.9, 77.5]  ratio [1.092, 1.047]  whole missed: searched 0.115 found 0.108
+   whole held: searched one factor [728, 80]  found handed [855.6, 84.2]  q_h 0.0920 law 0.0927 ratio 0.992  whole missed 0.100  parts: handed over one factor 1.18
+q 0.1 4^3 (depth 3)
+   own limit: searched [835, 171, 37]  found [928.7, 196.1, 40.4]  ratio [1.112, 1.147, 1.091]  whole missed: searched 0.121 found 0.110
+   whole held: searched one factor [1102, 226, 49]  found handed [1212.9, 236.4, 44.9]  q_h 0.0906 law 0.0919 ratio 0.986  whole missed 0.100  parts: handed over one factor 1.10
+q 0.1 2^4 (depth 4)
+   own limit: searched [923, 287, 86, 25]  found [1218.5, 359.3, 106.1, 30.2]  ratio [1.320, 1.252, 1.234, 1.209]  whole missed: searched 0.121 found 0.110
+   whole held: searched one factor [1495, 465, 139, 41]  found handed [1787.7, 483.9, 130.1, 33.6]  q_h 0.0903 law 0.0917 ratio 0.984  whole missed 0.100  parts: handed over one factor 1.20
+q 0.1 4^4 (depth 4)
+   own limit: searched [3708, 835, 171, 37]  found [4386.8, 935.0, 197.8, 41.1]  ratio [1.183, 1.120, 1.157, 1.111]  whole missed: searched 0.113 found 0.110
+   whole held: searched one factor [4895, 1102, 226, 49]  found handed [6020.2, 1191.5, 234.3, 45.1]  q_h 0.0915 law 0.0917 ratio 0.997  whole missed 0.100  parts: handed over one factor 1.23
+
+verdict: O1 killed, O2 held, H1 held, H2 held, H3 held, H4 held

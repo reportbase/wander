@@ -14066,6 +14066,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **FKP: the found K panel** (25 Dec 2026; Tom: "return to the demo"; "Plan the found K panel"; predictions e43305d;
+  `plans/fkp-plan.md`): `nested-levels.html` has a third panel in which every level finds its own K by its own count
+  (CFK's staircase), nothing outside the nest. O2 and H1 to H4 held, O1 killed: the found K sits a few percent above the
+  demo's searched K at each level, compounding down the nest. With one criterion handed down from the whole's count the
+  whole holds at q exactly; the criterion is the composition law's, set by q and depth alone, and a deep nest so held
+  needs finer parts than one factor gives (about 3.4 times at six levels of pairs, at a fifth missed). Held with R1809;
+  nothing in the paper changes.
 - **BYT run 11: why the field steps 1.22 a tenth of the rate** (25 Dec 2026; Tom: "Plan the step test"; predictions
   2c882e7; `plans/byt-plan.md`): V1 held, V2 and V3 killed. With the pivot set on the value at each step deeper,
   Fredericksburg's cleaned field steps 0.891 a tenth of the rate, not 1.217, near n*'s 0.782, and is within 0.08 of n*
