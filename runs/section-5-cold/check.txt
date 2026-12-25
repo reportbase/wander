@@ -1,0 +1,9 @@
+1. A thing that moves evenly by up to 1 either way (root mean square 0.577), just after a read
+   a step as large as the most it can move: 0.577 off (root mean square), 1.00 at the widest seen
+   a step as large as its root mean square: 0.394 off (root mean square), 3.03 at the widest seen
+2. Two things that lean to each other by shares: mean of d^2 over wm, home hopping r of the thing's hop
+   r = 1: 0.500, r = 0.414: 0.414 ; if only home leans: r = 1: 1.000, r = 0.414: 1.415
+3. The step told, 1.26 before a read, is 0.77 after; the pushed piece, 0.32 after, is 1.05 before
+4. A bell of spread 17.6 steps lies beyond 18 for 0.31 of the time
+5. Two buckets, share s/(1 + s), under a handover of their own: the share is doubled, less one past the nexus
+   0.2: 0.3333 0.3333;   0.7: 0.8235 0.8235;   1.5: 0.2000 0.2000;   6.0: 0.7143 0.7143;
