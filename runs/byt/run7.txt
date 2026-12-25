@@ -1,0 +1,10 @@
+BOU: stretch 2024-01-01 to 2024-07-08, second half from 2024-04-04
+   1/s  : 2nd half lowest depth 7, first on 2024-05-10; mean 9.912; at 8 or less 0.0281
+   1/10s: 2nd half lowest depth 7, first on 2024-05-10; mean 8.914; at 8 or less 0.2356
+   window 2024-05-10 to 2024-06-27; outside it in the second half: 45.9 days
+   outside: mean 1/s 10.059, 1/10s 9.393, drop 0.666; 1/10s at 8 or less 0.0000
+   1/s from 10 May: first below 10 after 0.73 days, back at 10 after 8.14 days
+FRD: stretch 2024-04-17 to 2024-12-31, second half from 2024-08-24
+   1/s  : 2nd half lowest depth 8, first on 2024-09-08; mean 9.869; at 8 or less 0.0146
+   1/10s: 2nd half lowest depth 8, first on 2024-10-10; mean 9.158; at 8 or less 0.0473
+V1 held V2 held V3 held V4 held V5 held

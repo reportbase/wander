@@ -300,7 +300,10 @@ committed, checked against `obs5.sha256`; T1 to T4 held: read once a second for 
 set by its own time to win back a level, not at the day's 11. Scripts `byt5.py` (as planned, `run5.txt`) and `byt5b.py`
 (corrected, `run5b.txt`), both reproduced by diff. Run 6 (Tom: "Plan the rate test"; predictions 3d479b2): run 5's stretches read at one act a second
 and at one in ten seconds; U1 to U3 held: on one span the slower read settles lower, by 1.00 and 0.71, near 9, its
-cycle's measure. Script `byt6.py`, output `run6.txt`, reproduced by diff.
+cycle's measure. Script `byt6.py`, output `run6.txt`, reproduced by diff. Run 7 (Tom: "Plan the Boulder test"; predictions b57fd24): V1 to V5
+held: Boulder's further drop is the 10 May 2024 storm's, which took both rates to 7, the slower read needing ten times
+as long to climb back; outside it Boulder drops 0.67, as Fredericksburg's 0.71. Script `byt7.py`, output `run7.txt`,
+reproduced by diff.
 
 *`docs/keep-the-case.md` (24 Dec 2026, Tom: "yes, shorten the keep the case section").* The October text of `CLAUDE.md`'s
 "keep the case" section, moved word for word, with a list of what later rulings changed in it. `CLAUDE.md` keeps the

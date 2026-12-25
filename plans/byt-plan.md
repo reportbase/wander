@@ -602,3 +602,37 @@ and the cause is something else. V5: the faster read is held down by more than t
 
 **What it cannot show.** One storm, one station; the window is the climb with no miss, and misses during the
 recovery are not counted out; the 49 days leave 46 of Boulder's second half, so V2 and V3 rest on a shorter span.
+
+### Run 7 (25 Dec 2026)
+
+`python3 -I runs/byt/byt7.py <dir> | diff - runs/byt/run7.txt`, reproduced by diff, on run 5's files. **V1 to V5 held.
+Boulder's further drop is the 10 May storm's: it took both rates down to 7, and the slower read needed ten times as
+long to climb back. Outside the storm's 49 days Boulder's slower read was never at 8 or less and dropped 0.67 below one
+a second, as Fredericksburg's 0.71.**
+
+| | Boulder 1/s | Boulder 1/10 s | Fredericksburg 1/s | Fredericksburg 1/10 s |
+| --- | --- | --- | --- | --- |
+| lowest depth in the 2nd half, first on | 7, 10 May | 7, 10 May | 8, 8 September | 8, 10 October |
+| 2nd half mean | 9.912 | 8.914 | 9.869 | 9.158 |
+| at 8 or less | 0.028 | 0.236 | 0.015 | 0.047 |
+| outside 10 May to 27 June (45.9 days): mean | 10.059 | 9.393 | — | — |
+| outside it: at 8 or less | — | 0 | — | — |
+
+- **V1 held.** Both rates first reached their lowest, 7, on 10 May.
+- **V2 held.** Outside the 49 days from 10 May the slower read was at 8 or less for none of the time, against 0.05.
+- **V3 held.** Outside them the drop is 0.666, in [0.25, 0.83), beside Fredericksburg's whole second half's 0.711.
+- **V4 held.** Neither rate went below 8 in Fredericksburg's second half.
+- **V5 held.** At one a second the cycle left 10 0.73 days into 10 May and was back at 10 after 8.14 days, against
+  10.
+
+**Seen after, not predicted.** All of the slower read's 22 days at 8 or less fall in the storm's 49 days; the law with
+no miss gives 11.5 of them, so about as many again came from misses during the climb back, not looked at. The faster
+read took 8.14 days to be back at 10 where the law with no miss gives 4.84.
+
+**What it shows.** A storm costs the cycle levels at once, down to the same depth at either rate; winning them back
+takes the cycle's own time, ten times as long at a tenth of the rate. So a stream's depth at a rate carries its storms
+in it, as long as the climb back lasts: outside the storm the two stations drop alike from one rate to the other, by
+0.67 and 0.71.
+
+**What it is not.** One storm at one station; the window is the climb with no miss; Boulder's span outside it is 46
+days.
