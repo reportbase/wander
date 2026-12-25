@@ -129,3 +129,46 @@ leaves the byte's slot often enough for its law to set the depth within the week
 field's whole size, as run 1 put it at the pressure's, and a stage chosen otherwise gives other depths. That the main
 field is steady against its daily swing is classical.
 
+
+### Run 2 (25 Dec 2026)
+
+`python3 -I runs/byt/byt2.py <dir> | diff - runs/byt/run2.txt` (11 s), reproduced by diff; the 35 files' sha256 are in
+`runs/byt/obs2.sha256`. **Y4, Y6, Y7 held; Y5 killed at Sitka. A measured stream holds a byte: the Earth's field at
+middle and low latitudes, where in a week it never left a byte's slot and the cycle's depth was set by how long it had
+written.**
+
+| station | range in the week (nT) | ± nT at a byte | first at 8 | first at 9 | first at 10 | 2nd half at 8 or more | end | starts never leaving 8 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BOU (seen) | 182.7 | 314 | 32,348 | 132,838 | 557,141 | 1.000 | 9 | 1.000 |
+| FRD | 161.6 | 308 | 47,882 | 167,450 | 586,026 | 1.000 | 9 | 1.000 |
+| HON | 139.2 | 211 | 35,613 | 115,293 | 541,118 | 1.000 | 9 | 1.000 |
+| SIT | 1,510.6 | 337 | 26,631 | 252,558 | never | 0.912 | 9 | 0.548 |
+| CMO (not predicted) | 1,374.0 | 345 | 38,838 | 166,851 | never | 0.831 | 8 | 0.260 |
+
+The no-miss climb: 26,538, 106,218, 424,947 acts to depths 8, 9, 10.
+
+- **Y4 held.** All four reached 8 by act 47,882, inside 53,076; Sitka at 26,631, within 93 acts of the no-miss act.
+- **Y5 killed at Sitka.** FRD and HON held 8 or more in every act of the second half; Sitka in 91.2%. Its F ranged over
+  1,511 nT in the week, 1,345 within one hour of the storm: the plan took Sitka for a quiet station and it is not,
+  sitting under the auroral zone's edge in a storm. Its three drops in the second half (hours 110, 115, 144) each took
+  it below 8 for hours.
+- **Y6 held.** FRD, HON and SIT all ended at 9; BOU, FRD and HON had reached 10 and fallen back by one.
+- **Y7 held,** at Sitka barely (0.548). At FRD and HON no start left a byte's slot in the week.
+
+**Seen after, not predicted.** A drop costs hours, not acts. A miss takes one level and one unit of credit; at depth 7 a
+unit takes about 20,000 holds to win back, so Sitka spent 31.8 hours below 8 after first reaching it, from 13 drops in
+the week (one of them in the first climb), and College 34.0 from 13. Sitka had 20 hours, and College 41, in which F
+ranged over more than the half-width of a slot at depth 9; which hours the drops fell in was not looked at.
+
+**What it shows.** A measured stream holds a byte: the Earth's field read once a second at Fredericksburg, Honolulu and
+Boulder, against its own size, held 8 or more through the week's second half, the storm of 1 January in the first. There
+the stream sets no depth within the record: the cycle climbs at the no-miss pace, slowed a little, and its depth at the
+end is the record's, 9, as the climb allows. Under the auroral zone the stream moves more than a byte's slot in an hour
+and the cycle loses the byte for a day and more in the week. So whether a measured stream holds a byte is, as R1810 has
+it, the stream's and the place's: here latitude.
+
+**What it is not.** One week, five stations; the stage is the field's whole size, the share against its week's median,
+and a stage set otherwise gives other depths; the depth reached is the record's, so a longer record would read deeper at
+the quiet stations, and how deep the field itself goes is not found. That the main field is steady against its daily
+swing, and storms strongest near the auroral zone, is classical.
+
