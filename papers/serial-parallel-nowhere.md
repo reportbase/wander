@@ -15311,6 +15311,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1868 recorded** (25 Dec 2026; Tom: "yes, record the ruling and add it to section 5"): *Reads and Writes* §5 "Two
   writes, two questions" new, after "What keeping a place is for", and three passages named in the section's list;
   C5.62; the state page; both rules files; `plans/two-writes.md`.
+- **The four crossings in the paper** (25 Dec 2026; Tom: "yes, add the four-crossing result to section 5"): *Reads and Writes* §5
+  "A swing read so" has a part on the dying down, from the look made for essay 68 (`runs/swb/both-sides.txt`), after the fact and no test.
+  Past 90 degrees the gain is not the keeping's, waits set beforehand missing by no more. C5.64; the state page's limits. No ruling.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

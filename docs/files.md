@@ -20,7 +20,8 @@ reader and not of the reads. New for it, `runs/swb/both_sides.py` (output `both-
 on swings already read. With the last two halved keeping beats waits set beforehand on all thirty rods, where by the last crossing it did
 on 11. With the change of the round taken to go on, four crossings and no degrees, the wide arm's miss falls from 26.6 places of 512 to
 13.8 past 90 degrees and from 4.9 to 0.6 from 45 to 20, and it is worse where the times are rough. The account is at the end of
-`plans/swb-plan.md`. No ruling, and nothing in the paper was changed.
+`plans/swb-plan.md`. No ruling. The four crossings are in the paper since the same day (Tom: "yes, add the four-crossing result to
+section 5"): §5 "A swing read so", *The dying down*, C5.64.
 
 *Essay 67, Always one move behind (25 Dec 2026, Tom: "write an essay about what learned and what this demo demonstrates").*
 `papers/essays/67-always-one-move-behind.md`, on `essays.html` and in the essays' README. What `swing.html` taught: the

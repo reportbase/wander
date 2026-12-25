@@ -1533,3 +1533,7 @@ case, since that goes only part of the way. No new number (R1698).*
 Fredericksburg's local bursts taken out (C4.36): the cycle there settles at a mean of 10.05, not 9.69, and is at 11 or
 more 0.210 of the time, not 0.121; Boulder's are unchanged. C4.32 gives the cleaned figures and keeps run 5b's in a
 clause. The paper's text is not changed: §4 gives no figures, and "near 10" holds at both stations.*
+
+*25 December 2026: a swing's dying down allowed for from its last four crossings, marked as found after the fact (Tom:
+"yes, add the four-crossing result to section 5"). §5 "A swing read so" has a new part, "The dying down", with a table,
+and "What it leaves out" is shorter. C5.64 is added. The first page is not changed and nothing is ruled.*

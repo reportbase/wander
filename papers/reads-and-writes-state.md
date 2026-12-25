@@ -56,7 +56,7 @@ Before taking a number, check it is free: `grep -c '\*\*R1234\*\*' papers/serial
 - **Its reader** is an AI model that evaluates it or iterates on it (23 Dec 2026, Tom: "ai is the audience so they can
   evaluate and iterate on it."). The paper's "For the reader" says so at the top, and the claims page serves the
   evaluator. Every part's claims are on it: the opening's and
-  Part I's 196 rows, Parts II and III's and the Closing's 130.
+  Part I's 197 rows, Parts II and III's and the Closing's 130.
 - **Its last stock-take** is `plans/stock-take-4-dec-2026.md` (23 Dec 2026).
 
 ## What is put in
@@ -125,8 +125,9 @@ Each was looked for and is kept as a limit, not closed.
   that side lasted the last time round the limit goes, on the same recordings, opened before (C5.59). Tried beforehand on
   swings nobody had opened, a bridge deck on springs, that is killed in part (SWB run 6): the limit moves out past a
   tenth and does not go, since a swing that dies down has its long side longer still the next time round. §5's sentence that
-  the reads ask only for how long each side lasts is too strong, and its new wording waits for Tom. No whole byte has
-  been had from a measured swing.
+  the reads ask only for how long each side lasts is too strong, and its new wording waits for Tom. A wide swing's dying
+  down costs more, and can mostly be allowed for from its last four crossings, but only where the times are not rough, and
+  that was found after the fact (C5.64). No measured swing has given a whole byte even half the time.
 - A facing is bookkeeping (R1817). No read holds how many facings there are or how they are packaged: kept reads tell
   the count, at least n of them, only as finely as the loss allows, K growing as √n to tell it (R1808), and none tell
   the packaging, which is in the key kept with them (R1807, R1823).

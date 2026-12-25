@@ -769,6 +769,10 @@ helped there, but most from 45 to 20, and in still air it cost the narrow swings
 
 **What is left.** Run 1's arm has been read many times here, so its last column is no finding. Said beforehand, it would go to a swing from past 90 degrees that nobody has opened.
 
+**In the paper** (the same day; Tom: "yes, add the four-crossing result to section 5"): *Reads and Writes* §5 "A swing read so", *The dying down*, C5.64, marked as after
+the fact. The paper gives one thing the table above leaves out. Waits set beforehand that allow for the change in the same way miss by 12.9, 4.4, 3.9, 4.1 and 4.0
+on the wide arm, widest first, where the kept miss by 13.8, 2.5, 0.6, 1.0 and 1.8. So past 90 degrees the change helps both alike, and it is below 90 that keeping pays.
+
 ### Run 6, run (25 December 2026; Tom: "yes"; `runs/swb/run6.txt`)
 
 The second deck was fetched after the plan was merged and its md5 is the archive's (sha256 b740a17acc63f55e54f55eb8596b71b1dcafbe555694ed35c2540061be26f7a1). The script ran as merged. Nothing is void.
