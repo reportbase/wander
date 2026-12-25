@@ -10636,6 +10636,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1838** (25 Dec 2026; Tom, of the wording offered: "yes, record the ruling and change the first page"). **That
+  the side of home counts, with a third, follows from the K places and is not put in.** The first page said it
+  twice, in the first of its four things and in what follows; R1827 had already ruled that it follows, and
+  `plans/clauses.md` listed it as one of two claims that can come off. The wording offered had more: "How a and b
+  stand is one number, and a read is a ring of places. This is not one more thing put in. It comes from K being 2 or
+  more, where reads join and cross without a jump and every read closes on itself. With K = 1 it could take two
+  numbers." R1837, recorded from another session before this was written, says that part otherwise and with more
+  care, that the one number is put in, so it stands and this part is not recorded. Refines R1827. No new number
+  (R1698).
 - **R1837** (25 Dec 2026; Tom, of the wording offered: "yes, record the ruling and add it to the first page"). **One
   number, b/a, tells how a and b stand. This is put in, and the first page had used it without saying so. A read's
   places then close into a ring, which the K steps give. K of 2 or more gives the one number only where a read is
@@ -14470,6 +14479,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1837 recorded** (25 Dec 2026; Tom: "yes, record the ruling and add it to the first page"): *Reads and Writes*'
   first page, the first of its four things, "The ratio" and a row of its table; §2 "One number", new; a reference;
   C0.4, C0.5 and C2.28; the state page's first premise, a limit and what comes out.
+- **R1838 recorded** (25 Dec 2026; Tom: "yes, record the ruling and change the first page"): *Reads and Writes*'
+  first page, a sentence off the first of its four things and "The sides" reworded; the state page's list of what
+  comes out.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

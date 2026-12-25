@@ -1100,3 +1100,7 @@ first page says, inside the first of its four things, that one number, b/a, tell
 without saying so. §2 "One number", new, says what goes without it, that the K steps then close a read into a ring,
 and how far K of 2 or more goes toward it. A row of the first page's table, C2.28, a reference; C0.4 and C0.5 changed.
 No result changed and no new number (R1698).*
+
+*25 December 2026: R1838 (Tom, of the wording offered: "yes, record the ruling and change the first page"). That the
+side of home counts, with a third, comes off the first of the first page's four things. It was already in what
+follows, from the K places (R1827). No claim, result or number changed (R1698).*
