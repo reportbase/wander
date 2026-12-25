@@ -1,0 +1,20 @@
+Off before a read, in spreads of the move, at a spread of (1, 4, 16, 64)
+Kept for good
+  kept                            2.60    1.85    2.08    2.92
+Part of what is kept lost each read; the thing stays within a quarter of the farthest home can go, 1/k^2
+  lost 0.003, within 27778        2.47    1.78    2.05    2.91
+  lost 0.01, within 2500          2.36    1.74    2.06    2.92
+  lost 0.03, within 278           2.22    1.69    1.91    1.98
+  lost 0.1, within 25             1.94    1.36    0.93    0.78
+The wall presses back as it goes
+  back by 0.001 a step            2.58    1.85    2.08    2.94
+  back by 0.01 a step             2.46    1.78    2.09    3.11
+  back by 0.1 a step              1.87    1.62    2.58    6.19
+  back by 1 a step                1.53    3.42   11.14   21.58
+Each arrival stays where it fell and pulls alike from any distance
+  the last 1                     26.18   26.76   26.91   26.94
+  the last 3                     20.55   25.24   26.52   26.85
+  the last 10                     2.26   12.14   22.39   25.76
+  the last 30                     3.49    3.62    4.94   17.66
+  the last 100                    6.11    6.19    6.36    6.75
+  the last 1200                  16.84   16.89   17.00   17.21
