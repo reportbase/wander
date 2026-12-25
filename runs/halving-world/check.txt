@@ -1,0 +1,17 @@
+1. A rod that breaks at the middle of each piece, against R1847's rule with m = 0 (exact, 1,000 grains, 12 acts)
+   the piece's middle is home by the rule at every act: True
+2. Where the pull is greatest, held along its length by a drag of like size everywhere (a tent), or bending by its own weight
+   drag: greatest at 0.5 of the piece; a half has 0.5 of the whole's
+   own weight: greatest at 0.5 of the piece; a half has 0.25 of the whole's
+3. Breaks off the middle: a rod with flaws. Bits an act tells of a grain, and how long the piece with the grain is after 12 acts
+   strength spread, modulus  3: held by a drag 0.956 bits an act; pulled alike all along 0.722
+   strength spread, modulus 10: held by a drag 0.992 bits an act; pulled alike all along 0.703
+   strength spread, modulus 50: held by a drag 0.999 bits an act; pulled alike all along 0.728
+   a break anywhere alike: 0.721 = 1/(2 ln 2)
+4. Two like things sharing, one at s and one held at m, come to (s + m)/2: the rule's step
+    1/4, 5/32, 7/64, 11/128, 19/256, 35/512 -> 1/16
+5. A piece that grows by m at each end between acts and splits at its middle holds a thing that moves at most m (exact)
+   m = 1/64: held True; width after a split 0.0313, 2m = 0.0312
+   m = 1/5: held True; width after a split 0.4000, 2m = 0.4000
+6. The rod's breaks and the read's edges are not the same places after the first: shares of b at K = 4
+   rod 1/4, 1/2, 3/4; read 0.2929, 1/2, 0.7071

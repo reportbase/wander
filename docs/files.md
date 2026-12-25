@@ -62,6 +62,10 @@ tries it on cases. Build: `pdflatex` twice, in `papers/`; change the two togethe
 streams").* How many of a read's K slots a and b can land in when they come in n whole parts between them: 4 of 8 for
 3 parts, all 8 from 11. For §3 "Where a stream comes in parts" (R1843).
 
+*`plans/halving-world.md`, `runs/halving-world/check.py` (25 Dec 2026, Tom: "yes, look for something that takes steps
+like this").* A layer of rock that breaks at the middle of each piece keeps one of two sharply, act after act, with steps
+that halve; for a thing that moves, none found. A wording is offered; not ruled.
+
 *`plans/one-step.md`, `runs/one-step/check.py` (25 Dec 2026, Tom: "yes, run the stock-take of the first page").* The
 first page read cold by a Claude new to it: what holds, the weakest link (the write), ten smaller findings with a
 repair for each (not yet acted on), and one rule for home's step that serves a thing that moves and one that holds still
