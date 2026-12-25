@@ -80,7 +80,7 @@ I find this the most useful thing on the page. It need not be known how far off 
 bad one costs a tap or two.
 
 This is a known kind of sum. A weight laid over things gives each one a length in bits, and the dial's lengths are what
-the Cauchy gives. What the page adds is that they can be counted on the screen: over some hundreds of times at random,
+the Cauchy gives. What the page adds is that they can be counted on the screen: over 1,700 times at random,
 the bits kept and the bits the density calls for differed by less than a hundredth of a bit.
 
 ## The row says nothing by itself
