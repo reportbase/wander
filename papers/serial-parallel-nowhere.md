@@ -10643,6 +10643,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1845** (25 Dec 2026; Tom, of the wording offered: "yes, record the ruling and simplify the first page"). **Of a
+  thing that moves between reads the whole record is not needed. Home goes one step toward the kept place at each
+  read, the step as large as the thing's own move, and that tells it as closely as the whole record would. The
+  record or the stretch is the price of a thing that holds still, where the step has to halve at every act. The
+  step's size is the stream's, and is put in. Where the thing moves half a slot or more between reads, a cycle gains
+  nothing over reads that stand alone.** Refines R1836, which was worked out of a thing that holds still. Exact in
+  the worst case; for a thing that wanders, computed. The whole record needs the step's number too. That anything in
+  the world makes such a step is not shown. `plans/moving-record.md`, `runs/moving-record/check.py`. No new number
+  (R1698).
 - **R1844** (25 Dec 2026; Tom, of the wording offered: "yes, record the ruling"). **That the places of three members
   are a surface need not be put in. It comes out of one number to a read and of how reads cross: where two cross, any
   two near them cross near by. Without that last part there can be a fourth member, and no read is changed by it.
@@ -14656,7 +14665,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   takes log₂(π/(2ab·f)) bits to a part f of itself, least at the nexus; a code that counts doublings says how large a
   thing is in fewer (Elias). No ruling, no new number (R1698). Searched for the same day (Tom: "yes, search for whether
   it's already published"): the formula is Lindstrom's for any density (2019, eq. 17); the Cauchy's case was not found; the
-  1.65 is this read's price and not the least there is (C5.35).
+  1.65 is this read's price and not the least there is (C5.36).
 - **The note for a specialist, two pages** (25 Dec 2026; Tom: "yes", to rewriting the note for Rainer Löwen round a
   shorter argument; `papers/k-note.pdf`, `plans/odd-count.md` "Shorter still"): if reads close, as a finite
   count makes them, and every read has a move of the whole that keeps it and leaves none of its places where it was, the
@@ -14690,6 +14699,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   uses are Salzmann's (1969, 1.3); and that the clause on crossing keeps out the lines of space is said by Löwen and
   Stroppel (2023). R1844's "classical in kind … not looked up" is so put right. Löwen's Theorem 1 (a read takes 1, 2, 4
   or 8 numbers), cited for R1837 from a survey, was read too. `plans/clauses.md` "The surface".
+- **R1845 recorded** (25 Dec 2026; Tom: "yes, record the ruling and simplify the first page"): the first page's "Put
+  in for the write" now says a step of home's, always the same for a thing that moves and halving for one that holds
+  still, with the stretch in its place; the row "The last place alone kept"; §5 "How much of the record is enough",
+  new; the open question on the next read; C0.4 reworded, C5.35 new; the state page.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
