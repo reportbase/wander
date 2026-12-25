@@ -156,6 +156,7 @@ ruling stands. A new rule goes at the top of its group in both files: here in a 
 in full. The short lines use the current words; a line kept from before 20 Dec 2026 has h, v, H, V, "heat" and "sweep".
 
 ### The sweep, the read and Ω
+- With a third possible, any count of 3 or more places right round every read, odd or even, gives the ordinary relation space and the Cauchy. The even count makes the place across one of the read's own, so a read can leave a bit and K is whole. A pair alone still needs it. Say "argued"; the first page keeps its words. (R1841)
 - That any two places have a read between them is put in: a torus with reads in three directions has all the rest, and no mixture. It is enough to say it of near places, the K places closing every read and no two places having more than one. Say a clause made smaller, never saved, and "argued"; the first page keeps its plain words. (R1840)
 - With a third, the side of home each member stands on counts because the K places alike give it: say it with what follows, never among the things put in. (R1838, on R1827)
 - One number, b/a, tells how a and b stand: put in, inside the first of the four things. With it the K steps close a read into a ring, so never put the ring in as well. K of 2 or more gives the one number only for reads taken to close up and need finitely many. Where two are needed, as for quantum amplitudes, the whole is not a relation space of this kind. (R1837)

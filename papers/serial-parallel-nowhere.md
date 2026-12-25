@@ -10643,6 +10643,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1841** (25 Dec 2026; Tom: "yes", asked "Shall I record this ruling and add the passage to section 2?"). **That
+  the count of places right round a read is even need not be put in, where a third is possible. Any count of 3 or
+  more on every read, odd or even, gives the ordinary relation space, the turns, the Cauchy, and one place across
+  from every home. What the even count gives is that the place across is one of the read's own places, so that a
+  read can leave a bit and K is a whole number. Argued, not proved.** Worked out from "yes, work out what an odd
+  count leaves" (`plans/odd-count.md`, `runs/odd-count/check.py`), left open by `plans/clauses.md` (9). For a pair
+  with no third the even count is still needed. The argument is shorter than R1830's and covers every count but 2; a
+  second Claude found no step false. Refines R1830. One web search; no new number (R1698).
 - **R1840** (25 Dec 2026; Tom, of the wording offered: "yes, record the ruling and add it to section 2"). **That any
   two places have a read between them has to be put in. Without it there is a relation space with every read's K
   places, and a, b and c each across from the others, in which most pairs of places have no read, and which has no
@@ -14589,6 +14597,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   bits by the handover, least at A = d, and there 1.65 more than an even list that knew the range; a known thing out by
   r either way adds log₂((r + 1/r)/2). It is the code length the density gives, classical. A kept row says nothing
   without its key (R1784), and where home is now the key has that moment in it. No ruling, no new number (R1698).
+- **R1841 recorded** (25 Dec 2026; Tom: "yes"): *Reads and Writes* §2 "What the even count is for", new; C2.30; the
+  rules files. The first page keeps its words.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

@@ -821,6 +821,28 @@ argument on paper, read for a break by a second Claude and by no mathematician. 
 stated; planes other than the ordinary one can have what lies across be a read for every home, so that by itself would
 not do (`plans/k-for-across.md`, `papers/k-note.pdf` in standard terms, `runs/k-for-across/check.py`).
 
+*What the even count is for* (R1841). K steps to what lies across and K more home make 2K places right round, an even
+count. Where a third is possible the stage does not need it to be even. Let every read have a count of places of its
+own, 3 or more, odd or even, with one move of the whole taking each place to the next and moves carrying a read's
+places along. The relation space is then the ordinary one, the moves are the turns, the weight is the Cauchy, and
+every home has one place across from it on every read. With an odd count no step from home lands on that place: it
+lies half way between two of the read's own. With three places right round, a step takes a to b, b to b − a, and that
+home; between a and b the law is 1/(1 + s + s²), which is the Cauchy named by two places that do not lie across from
+each other, and across from a is −2, half way between b and b − a (exact). So what the even count gives is that the
+place across is one of the read's own places. That is what lets a read leave a bit, home or across, and what makes K,
+half the count, a whole number. For a pair with no third the even count is still needed: with an odd one nothing lies
+across, and any rule its steps keep will do.
+
+The argument, in short. A step brings its read home after a finite count, so every read closes and any two cross.
+Small moves sort the reads into lots that can be counted off. No lot is one read, since every read through some place
+would then be kept, too many to count. No lot is a line of reads: the step of one of them, taken twice, would keep all
+the rest, and yet it keeps no place of its own read and so no other read. So there is one lot, any read can be carried
+to any other, and by Salzmann's theorem crossing names the ratios. Moves that stretch a read are shut out, since a
+stretch keeps two of its places, and steps of 3 or more keep no set of one or two. It is shorter than the argument
+above and covers every count but 2, which that one covers. An argument on paper, read for a break by a second Claude,
+who found no step false, and by no mathematician; one web search did not find it stated (`plans/odd-count.md`,
+`runs/odd-count/check.py`).
+
 *One number* (R1837). The first premise has one thing more in it, which the passages above used: one number, b/a,
 tells how a and b stand, with all a and all b among its values. Above it stands as a read being a line of places in
 one piece, and the relation space of three members a surface. It has to be said. There is another relation space, in
