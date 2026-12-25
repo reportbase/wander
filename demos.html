@@ -10,6 +10,11 @@
     demos.html: every page of wander, with a line on what each shows (7 October 2026, at Tom's "can you create a html
     page that has links to all the demos in wanderer and a description"). A plain list, no script. Add a card here
     when a page is added.
+    Since 25 December 2026 (Tom, asked whether to put them so: "yes, put the demos in order by claim") the demos of
+    Reads and Writes come first, each under the claim it shows: what the first page puts in, what follows from it, and
+    then claims further in by section. A new demo goes under its claim, or under a new one with a line in the list at the
+    top; one that shows a second claim is linked there, not repeated. Which part of a claim each takes away is in
+    plans/claim-demos.md. The older pages keep the order they had, and their words.
     -->
     <style>
     :root {
@@ -36,6 +41,17 @@
     .tag { color: var(--gold); font-size: 12px; margin: 0 0 6px }
     .try { color: var(--dim); font-size: 12.5px; margin: 0 }
     .try a { color: var(--teal); margin-right: 10px; white-space: nowrap; display: inline-block }
+    .part { color: var(--bright); font-size: 27px; margin: 34px 0 6px }
+    .kind { font: 500 12.5px/1.4 'DM Mono', ui-monospace, monospace; color: var(--dim); letter-spacing: 0.08em; text-transform: uppercase; margin: 30px 0 0 }
+    .claim { margin: 22px 0 10px; padding-left: 12px; border-left: 2px solid var(--gold); scroll-margin-top: 14px }
+    .claim h2 { color: var(--bright); margin: 0 0 2px }
+    .claim p { margin: 0; max-width: 74ch }
+    .claim .also { color: var(--dim); font-size: 12.5px; margin-top: 4px }
+    .also a, .claims a { color: var(--teal); margin-right: 14px; display: inline-block }
+    .claims { border-block: 1px solid var(--line); padding: 12px 0; margin: 0 0 8px; font-size: 12.5px; line-height: 1.9 }
+    .claims p { margin: 0 0 6px }
+    .claims span { color: var(--dim); display: block }
+    .part, .card { scroll-margin-top: 14px }
     .phys { color: var(--dim); font-size: 13px; margin: 0 0 8px }
     .phys b { color: var(--gold); font-weight: 400 }
     .phys a { color: var(--teal) }
@@ -48,14 +64,454 @@
 <main>
     <h1>Wander demos</h1>
     <p class="lede">Wander is a world of solids you fly through, and a lab that compares what can be recovered from
-    arriving signals against known physics. These are its pages: the world, the lab, the demos of the geometry (one
-    standpoint, a read's directions and their heat given by where it stands, and what arrives painting them), three on the physics
-    correspondence, and gameplay sketches. The essays that explain the geometry, in order, are on
+    arriving signals against known physics. These are its pages. First come the demos of the paper
+    <a style="color:var(--teal)" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md"><i>Reads and Writes</i></a>, in the order of its claims. After
+    them are the world, the lab, the older demos of the geometry, three on the physics correspondence, and gameplay sketches. The essays that explain the geometry, in order, are on
     <a style="color:var(--teal)" href="essays.html">their own page</a>. The known physics the demos
     touch, sorted by the two tests, is in <a style="color:var(--teal)" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes-physics.md"><i>Reads and Writes in Physics</i></a>; a
     card says where (<span style="color:var(--gold)">in physics</span>). The shortest way in: the view held whole is the
     mean, what a history of writes can carry; one standpoint is the median, what one moment can compute
     (<a style="color:var(--teal)" href="essays.html#e37">essay 37</a>).</p>
+
+    <h2 class="part" id="claims"><i>Reads and Writes</i>, claim by claim</h2>
+    <p class="lede">The paper’s first page puts in four things and says what follows from them. Its demos come in that order here, and then those
+    for claims further in, by section. Each shows what a claim says, and many have a button that takes a part of it away. A demo shows a
+    claim. It is never evidence for one.</p>
+    <nav class="claims" aria-label="The claims">
+        <p><span>Put in</span><a href="#a-third">A third is possible</a><a href="#k-places">K places, all alike</a><a href="#the-write">The write</a><a href="#a-length">The 1 is a length</a></p>
+        <p><span>What follows on the first page</span><a href="#they-cross">Any two reads cross in one place</a><a href="#no-place">No place is preferred</a><a href="#no-member">No member is preferred, and neither has a size</a><a href="#the-nexus">The nexus</a><a href="#a-ring">The K places are a ring</a><a href="#one-density">One density and no other</a><a href="#the-bit">The bit</a><a href="#the-loss">The quantization loss</a><a href="#the-paint">The rest is paint</a></p>
+        <p><span>Further in</span><a href="#the-count">No one read tells how many facings a thing has</a><a href="#no-n">No N is asked</a><a href="#in-levels">How fine the parts have to be</a><a href="#next-read">What sets the next read, and what keeping a place is for</a><a href="#the-cycle">The cycle, running</a><a href="#the-primes">Rings along a row, and primes</a><a href="#a-spin">A spin’s two ways to stand</a></p>
+        <p><span>Then</span><a href="#pages">The world and the lab</a><a href="#geometry">The geometry, the older pages</a><a href="#physics">The physics correspondence</a><a href="#sketches">Gameplay sketches</a></p>
+    </nav>
+
+    <h2 class="kind">Put in</h2>
+
+    <div class="claim" id="a-third">
+        <h2>A third is possible</h2>
+        <p>Of a pair alone, with its names free to change places, it comes to mixture: every mixture of a and b is again a way they stand. §2.</p>
+    </div>
+
+    <section class="card" id="two-swings">
+        <div class="tag">a demo: what a mixture is</div>
+        <h2><a href="two-swings.html">Two swings make a swing</a></h2>
+        <p>Two swings alike, a quarter of the way round apart: the blue one all height at the start, the red one all rate. Take a
+        share of each and lay the two end to end. Beside their sum a third swing is let go as they stood, and left alone. Where a swing's pull grows in
+        proportion to its height the sum stays on it for good, whatever the shares and however wide they go. With a real swing's
+        pull it drifts off, slowly when narrow and soon when wide, and with a pull that grows as the cube it is off within a crossing. The squares try every
+        share at once: full where the two are still a swing. The account is <i>Reads and Writes</i>, its first page and §2.</p>
+        <p class="try">Try: <a href="two-swings.html?b=0.25">three parts to one</a><a href="two-swings.html?pull=real&amp;wide=10">a real swing, narrow</a><a href="two-swings.html?pull=real&amp;wide=90">a real swing, wide</a><a href="two-swings.html?pull=cube">the cube</a></p>
+    </section>
+
+    <section class="card" id="relation-space">
+        <div class="tag">a demo: the relation space and one look</div>
+        <h2><a href="relation-space.html">A relation space</a></h2>
+        <p>Two relations, a in blue and b in red, every place one way the two stand, drawn as a fixed hemisphere; a look from
+        a pivot holds K places across one hemisphere and is turned at the pivot. The page carries no text: the account is
+        <i>Reads and Writes</i> §1 to §3 and §6.</p>
+    </section>
+
+    <div class="claim" id="k-places">
+        <h2>K places, all alike</h2>
+        <p>Every read has K places of its own that hold it whole. One step takes each to the next, and places alike weigh alike. §3.</p>
+    </div>
+
+    <section class="card" id="swing">
+        <div class="tag">a demo: relation space in a swing</div>
+        <h2><a href="swing.html">The K slots of a swing</a></h2>
+        <p>A swing is all height at a top and all rate through the middle. Its path is cut into the K slots that run from
+        one to the other, narrow at a top and wide in the middle, and the swing spends the same time in each. Beside it
+        the same slots stand even round a ring. Pull the seat out and let go: the slots on the path go with it, and the
+        ring does not change. Below, the same slots from one vantage, with one horizon: with K small they swell toward it
+        as through a fisheye lens, and with K large they are nearly even. Cut the places another way and the swing is longer in some
+        than in others: a cut can be right at K = 2, 4 and 8 and wrong at 16, and of all those tried only the step's is right at every K. Set home to follow
+        the swing and the write runs too: the slot it is in is kept, home goes there, and K comes from how often it is
+        read. Hold the seat and K grows until the fisheye is gone. The account is <i>Reads and Writes</i>, its Opening, §2 and §5.</p>
+        <p class="try">Try: <a href="swing.html?K=2">K = 2</a><a href="swing.html?K=4">K = 4</a><a href="swing.html?K=32">K = 32</a><a href="swing.html?cut=path">cut by the path</a><a href="swing.html?cut=wave">right at K = 8</a><a href="swing.html?cut=wave&amp;K=16">and wrong at 16</a><a href="swing.html?K=least">the least fisheye</a><a href="swing.html?home=follows">home follows the swing</a><a href="swing.html?home=follows&amp;reads=4">read 4 times a crossing</a></p>
+    </section>
+
+    <section class="card" id="k-capacity">
+        <div class="tag">a demo: K, the capacity to read</div>
+        <h2><a href="k-capacity.html">K, the capacity to read</a></h2>
+        <p>The same relation space with K pointers in the look, K equal arcs across one hemisphere, turned one slot at a
+        time, and the look laid flat as a row of slots. The account is <i>Reads and Writes</i> §3 and §6.</p>
+    </section>
+
+    <section class="card" id="k-chord">
+        <div class="tag">a demo: K on a straight relation space</div>
+        <h2><a href="k-chord.html">K on a straight relation space</a></h2>
+        <p>The relation space laid straight as the chord a + b = 1, the look's K pointers on it, a cut shot on the same
+        shares, a record kept once round, and the paint swapped for ten fruit or a million things with the read unchanged.
+        The account is <i>Reads and Writes</i> §1, §2, §6 and §14.</p>
+    </section>
+
+    <div class="claim" id="the-write">
+        <h2>The write</h2>
+        <p>One place of the K is kept, home goes to its middle, and the next read’s places are no wider than the step home has just taken. §4 and §5.</p>
+    </div>
+
+    <section class="card" id="follow">
+        <div class="tag">a demo: the write, running</div>
+        <h2><a href="follow.html">Home follows a thing</a></h2>
+        <p>One thing on a ring, still or moving, or dragged by hand, and home following it two ways at once. On the
+        left each next read's places are half as wide as the step home has just taken, so K climbs while the thing
+        rests and drops when it moves; on the right K is held. Under each ring are the reads so far: the place kept
+        with the thing in it, and K, a line for each doubling. Make the places as wide as the step and it still closes in, more slowly.
+        Make them twice as wide and it breaks: K never grows again, and home goes to and fro about a thing that never moves. The
+        lowest figure tries seventeen widths at once. The account is <i>Reads and Writes</i>, its first page and §5, "Half the
+        last step" and "A part that is not fixed".</p>
+        <p class="try">Try: <a href="follow.html?thing=still">a thing that holds still</a><a href="follow.html?thing=still&amp;wide=2">the write broken</a><a href="follow.html?thing=small">small moves</a><a href="follow.html?thing=large">large moves</a><a href="follow.html?K=2">K held at 2</a></p>
+    </section>
+
+    <section class="card" id="no-end">
+        <div class="tag">a demo: the cycle put to a use</div>
+        <h2><a href="no-end.html">A slider with no end</a></h2>
+        <p>Choose an amount of any size against one known thing, with no largest amount given: tap one of K places, and
+        the next read is taken from what was kept. Both ways to the next read are shown, by a move, which needs the whole
+        record or home's last step with it, and by the handover, which stretches the last place over the ring. An ordinary slider stands below. The
+        account is <i>Reads and Writes</i> §5.</p>
+        <p class="try">Try: <a href="no-end.html?B=1000000">a million</a><a href="no-end.html?B=0.004">0.004</a><a href="no-end.html?B=250&amp;K=2">K = 2</a><a href="no-end.html?B=1e100&amp;K=16">1e100</a></p>
+    </section>
+
+    <div class="claim" id="a-length">
+        <h2>The 1 is a length</h2>
+        <p>Put in for size. Without it there is no amount, and with it wrong every amount is off by one factor. §6.</p>
+    </div>
+
+    <section class="card" id="read-back">
+        <div class="tag">a demo: what a record cannot tell</div>
+        <h2><a href="read-back.html">Draw it, and read it back</a></h2>
+        <p>Draw something. Two vantages under it, each with the other for its home, keep for every point which of
+        their places it is in, and nothing else. From that alone it is drawn again beside it. Move it, turn it, make it larger or see
+        it in a mirror, the two with it, and it leaves the very same bits, so nothing kept can say which of all these it was. Move the two
+        alone and the bits change. Give the length between the two and it has one size; give a wrong one and every distance is off by the same factor,
+        the shape as it was. With few places it comes back rough. The account is <i>Reads and Writes</i>, §6 and §11.</p>
+        <p class="try">Try: <a href="read-back.html?length=given">the length given</a><a href="read-back.html?length=wrong&amp;mirror=1">given wrong, in a mirror</a><a href="read-back.html?moves=two">the two alone</a><a href="read-back.html?draw=boat&amp;K=16">a boat, K = 16</a></p>
+    </section>
+
+    <h2 class="kind">What follows on the first page</h2>
+
+    <div class="claim" id="they-cross">
+        <h2>Any two reads cross in one place</h2>
+        <p>Each is carried on until it comes home. §2.</p>
+    </div>
+
+    <section class="card" id="reads-cross">
+        <div class="tag">a demo: with a third, any two reads cross in one place</div>
+        <h2><a href="reads-cross.html">Two reads cross once</a></h2>
+        <p>Three members at the corners of a triangle, and two reads across it that you can drag. Inside the triangle, where none of the three is negative, two reads can miss each other. Count both sides
+        of home and each runs on past the triangle and comes home the other way, and then any two cross, in one place. Beside it is the same as one vantage faces it, half a ball, where
+        even two that run alongside for good on the flat drawing meet at a place like any other. The squares try twelve reads against each other. The account is <i>Reads and Writes</i>, its first page and §2.</p>
+        <p class="try">Try: <a href="reads-cross.html">two that miss</a><a href="reads-cross.html?count=both">carried on</a><a href="reads-cross.html?count=both&amp;reads=4,5">two alongside</a></p>
+    </section>
+
+    <div class="claim" id="no-place">
+        <h2>No place is preferred</h2>
+        <p>Any place can be home, and any place across. §2 and §3.</p>
+    </div>
+
+    <section class="card" id="any-centre">
+        <div class="tag">a demo: the read by itself</div>
+        <h2><a href="any-centre.html">Any centre</a></h2>
+        <p>One bar, a and b, and one divider that moves both. The read of it drawn three ways: on a ring, by distance from its centre, and counted by slots. Move the centre
+        anywhere and the peak goes with it, while the K slots stay even. Under the two buckets' rule the slots are even
+        too, but no centre has a peak. The account is <i>Reads and Writes</i> §3, "The read by itself".</p>
+    </section>
+
+    <div class="claim" id="no-member">
+        <h2>No member is preferred, and neither has a size</h2>
+        <p>Only how a and b stand is told, and a strength only against another. §2 and §5a.</p>
+        <p class="also">Also shown by: <a href="#plank">The thumb, driven</a></p>
+    </div>
+
+    <section class="card" id="tipping">
+        <div class="tag">a demo: which way it tips</div>
+        <h2><a href="tipping.html">Which way it tips</a></h2>
+        <p>Two strengths on a beam, the pivot moved half a step each time toward the side that is down. The record is a
+        bit a move and reads back to the share. The same pair scaled alike, counted as lots, leaves the same record bit
+        for bit: a strength is told only against another. The account is R1709.</p>
+    </section>
+
+    <div class="claim" id="the-nexus">
+        <h2>The nexus</h2>
+        <p>Where a and b are equal, the one place that changing their names leaves where it was. §1 and §5a.</p>
+    </div>
+
+    <section class="card" id="plank">
+        <div class="tag">a demo: gravity moves the thumb</div>
+        <h2><a href="plank.html">The thumb, driven</a></h2>
+        <p>A plank lies across a round log with a and b hung from its ends. The place where it touches the log is the thumb.
+        The heavier side goes down, the plank rolls, and the thumb comes to rest where the two are level. Make both ten
+        times as large and nothing changes. Let them vary and the thumb follows, a little behind.
+        Beside it is the read counted in that thumb: a ring of K even slots that stands still, the thumb always half way
+        round, while the marks on the plank show where the slots' edges fall. Change the plank for a gas tube and a and b push the divider themselves, with the read left as it was.
+        A second pair, c and d, has a plank or a tube
+        of its own, and the ring says which slot of the first thumb its thumb falls in: any of the four can move it to another slot, either pair ten
+        times as large does not. The account is <i>Reads and Writes</i> §5a, "A plank on a log" and "What it is for".</p>
+    </section>
+
+    <section class="card" id="apex">
+        <div class="tag">a demo: one apex</div>
+        <h2><a href="apex.html">One apex</a></h2>
+        <p>A place in the relation space and the place the exchange takes it to, on the chord and drawn on a circle.
+        One place, where a and b are equal, stays where it is. Closed into a circle, the loop runs on past all b into
+        a&nbsp;=&nbsp;&minus;b, where the mirror leaves a second place unmoved: why the relation space is not put on a
+        circle. The account is <i>Reads and Writes</i> §1, and R1731.</p>
+    </section>
+
+    <div class="claim" id="a-ring">
+        <h2>The K places are a ring</h2>
+        <p>With all a and all b taken as one place, the join, the first comes again after the last. §3 and §5.</p>
+    </div>
+
+    <section class="card" id="join">
+        <div class="tag">a demo: the join</div>
+        <h2><a href="join.html">The join</a></h2>
+        <p>K places joined last to first, a paint of any length laid onto them one thing at a time, two rings stepped
+        together under two paints (numbers, fruit, a mix, colours). The places, the wrapping and the crossings of the join
+        are the same in both; only what shows up at each place differs. The account is <i>Reads and Writes</i> §5.</p>
+    </section>
+
+    <div class="claim" id="one-density">
+        <h2>One density and no other</h2>
+        <p>The Cauchy, 1/(1 + s²), whichever K is used, since places alike weigh alike. §2.</p>
+        <p class="also">Shown by: <a href="#swing">The K slots of a swing</a><a href="#any-centre">Any centre</a></p>
+    </div>
+
+    <div class="claim" id="the-bit">
+        <h2>The bit</h2>
+        <p>One read leaves which of its K places was kept. At K = 2 that is one bit, and eight such reads make a byte. §3 and §5.</p>
+    </div>
+
+    <section class="card" id="swing-byte">
+        <div class="tag">a demo: a byte in eight reads</div>
+        <h2><a href="swing-byte.html">A byte from a swing</a></h2>
+        <p>Nothing touches the swing, and home stays where it is. Eight reads ask which of K = 2 places it is
+        in. Let each place kept set the wait to the next read, and home cuts what is left in half every time: eight reads
+        leave one place of 256, a byte. Let the waits always be the same, and eight reads leave sixteen of the 256 and get
+        no further. So it is the keeping that makes the byte, and not the going round. Put in a number, or press its
+        bits, and the eight sweeps that find it are drawn beforehand, a row each, for the swing to follow; a larger number is
+        swept a byte at a time. Two measured swings stand beside it, an arm dying down from 142 degrees (Kaheman and others 2022,
+        <a href="https://doi.org/10.5281/zenodo.6633719">Zenodo 6633719</a>) and a string seen by a camera (de Souza, Maia and de Andrade 2025, <a href="https://doi.org/10.5281/zenodo.15569631">Zenodo 15569631</a>), both CC BY 4.0. There the pace has to be told by the
+        crossings just gone, and the bits that come out wrong are struck through. A slider under the swing shows its a and b as one bar, a + b = 1. On the made swing, drag home off the middle and the byte goes wrong; tell its pace by
+        the last two crossings, one for each side of home, and it comes back; let it die down and part of it goes again. The account is <i>Reads and Writes</i> §5.</p>
+        <p class="try">Try: <a href="swing-byte.html?number=87">sweep 87</a><a href="swing-byte.html?number=1000">sweep 1000, two bytes</a><a href="swing-byte.html?waits=even">the same wait every time</a><a href="swing-byte.html?number=179&amp;home=0.05">home off the middle</a><a href="swing-byte.html?number=179&amp;home=0.05&amp;pace=sides">put right by side</a><a href="swing-byte.html?number=179&amp;home=0.05&amp;pace=sides&amp;dies=1">and dying down</a><a href="swing-byte.html?swing=arm">a measured arm</a><a href="swing-byte.html?swing=arm&amp;pace=change">the same, allowing for its dying down</a><a href="swing-byte.html?swing=string&amp;pace=sides">a measured string</a></p>
+    </section>
+
+    <section class="card" id="byte-synthesis">
+        <div class="tag">a demo: a byte as a synthesis of reads</div>
+        <h2><a href="byte-synthesis.html">A byte from eight reads</a></h2>
+        <p>One read at K = 2 leaves one bit, which side of the corner. Eight reads put together write a byte, two ways. By parallax
+        the paint stays put and the pivot moves, each new corner the middle in heat of the slot kept so far (255 corners,
+        a square root each, the same for every value). By the handover the corner stays at s = 1 and the paint moves by
+        the doubling map, rational, no root. Both name the same of 256 equal-heat slots, bit for bit (BYS).</p>
+        <p class="try">Try: <a href="byte-synthesis.html?s=0.7&amp;play=1">s = 0.7</a><a href="byte-synthesis.html?s=1&amp;play=1">the corner itself</a><a href="byte-synthesis.html?s=40&amp;play=1">far out</a></p>
+    </section>
+
+    <div class="claim" id="the-loss">
+        <h2>The quantization loss</h2>
+        <p>Move the nexus a little. A read of K places misses a share of what the whole tells of that, and a smaller share the larger K is. §4 and §5.</p>
+    </div>
+
+    <section class="card" id="steps-to-come">
+        <div class="tag">a demo: the quantization loss</div>
+        <h2><a href="steps-to-come.html">The steps still to come</a></h2>
+        <p>What does a read of K places miss? Only what further reads would bring. A thing stands on a ring, home points to the middle of the place it is in, and each read cuts that place in two. The dark gap between the ring and the
+        straight lines across its places is what is missed: plain at K = 2, hard to see by K = 8. The bars at the side take what is left and draw it out to full width, again and again, and it is the same picture every time, three quarters brought and a
+        quarter still to come. Drag the thing round the ring, or cut the places somewhere other than the middle and see less brought by each read. The account is <i>Reads and Writes</i>, §5.</p>
+        <p class="try">Try: <a href="steps-to-come.html?K=2&amp;go=0">K = 2</a><a href="steps-to-come.html?K=8&amp;go=0">K = 8</a><a href="steps-to-come.html?cut=third">cut at a third</a><a href="steps-to-come.html?cut=tenth">cut at a tenth</a></p>
+    </section>
+
+    <div class="claim" id="the-paint">
+        <h2>The rest is paint</h2>
+        <p>What shows up in the K places says nothing of any line above. §2 and §4.</p>
+        <p class="also">Also shown by: <a href="#join">The join</a><a href="#k-chord">K on a straight relation space</a></p>
+    </div>
+
+    <section class="card" id="compare">
+        <div class="tag">a demo: two rings, compared</div>
+        <h2><a href="compare.html">Two rings, compared</a></h2>
+        <p>Two pivots a link apart, each laying a ring of K pointers of equal weight across the hemisphere it faces. A
+        thing falls under one pointer of each; the two pointers compared give its place, where the two slots cross,
+        without asking what the thing is. The account is <i>Reads and Writes</i> §4, and R1708.</p>
+    </section>
+
+    <section class="card" id="members">
+        <div class="tag">a demo: members and the paint</div>
+        <h2><a href="members.html">Members and the paint</a></h2>
+        <p>A relation space of one member to eight, its places laid flat on a polygon, and one pair's K slots of equal
+        weight beside it. What the count changes (the total, how often one member is the greatest, one member's share)
+        moves; what the pair's slots hold stays even. With the third member held by its share of the whole the slots
+        tilt; held by its part of the direction they do not. The account is <i>Reads and Writes</i> §1 and §2, and MEM.</p>
+    </section>
+
+    <h2 class="kind">Further in</h2>
+
+    <div class="claim" id="the-count">
+        <h2>No one read tells how many facings a thing has</h2>
+        <p>Reads kept together do. §2.</p>
+    </div>
+
+    <section class="card" id="count-facings">
+        <div class="tag">a demo: what no read holds</div>
+        <h2><a href="count-facings.html">Kept reads tell the count</a></h2>
+        <p>How many facings has a thing? No one read can say: a dial on a thing of 2 is the same as a dial on a thing of 20. Here are six dials on one thing, dark where a read could still fall. Turn one, and another, and keep what they say. With 3 facings two can be put where you like, and then the other four are told. With 4 it takes three. Keep only the last read
+        and nothing is ever told past two. Package the members another way and no dial moves at all. The account is <i>Reads and Writes</i>, §2.</p>
+        <p class="try">Try: <a href="count-facings.html?n=3&amp;go=0">3 facings</a><a href="count-facings.html?n=5&amp;kept=4&amp;go=0">5, four kept</a><a href="count-facings.html?n=20&amp;kept=5&amp;go=0">20, five kept</a><a href="count-facings.html?n=3&amp;reads=last">only the last kept</a><a href="count-facings.html?n=4&amp;kept=3&amp;K=4&amp;go=0">a small K</a></p>
+    </section>
+
+    <div class="claim" id="no-n">
+        <h2>No N is asked</h2>
+        <p>A read holds the whole at every K, and never asks how long the list is. §4.</p>
+    </div>
+
+    <section class="card" id="two-toolbars">
+        <div class="tag">a demo: an array and a relation space</div>
+        <h2><a href="two-toolbars.html">Two toolbars: an array and a relation space</a></h2>
+        <p>The same K buttons over two things: the games ring over an array of N, N known, and a bar of K even slots
+        over a relation space that never asks how long its list is. The account is <i>Reads and Writes</i> §4.</p>
+        <p class="try">Try: <a href="two-toolbars.html?N=22">N = 22</a><a href="two-toolbars.html?N=1000">N = 1,000</a><a href="two-toolbars.html?end=7&amp;c=3">a list of 7</a><a href="two-toolbars.html?K=5">K = 5</a></p>
+    </section>
+
+    <div class="claim" id="in-levels">
+        <h2>How fine the parts have to be</h2>
+        <p>If a thing is written in levels, the parts are read finer than the whole. That things are written so is held, not ruled. §4.</p>
+    </div>
+
+    <section class="card" id="nested-levels">
+        <div class="tag">a demo: written levels</div>
+        <h2><a href="nested-levels.html">Levels written: K handed down</a></h2>
+        <p>The same parts read into one whole two ways: written once, and written in levels, each level read into the one
+        above at the least K that keeps it in its slot. K is handed down from the whole to the parts, and the misses of
+        the levels add up in the whole. Beside them, the same levels each find their own K from their own count, nothing
+        outside the nest, each to its own limit or with one criterion handed down from the whole's count. A working figure for a proposal held, not a ruling; the account is
+        <i>Reads and Writes</i> §4.</p>
+        <p class="try">Try: <a href="nested-levels.html?N=64&amp;pack=3">2⁶</a><a href="nested-levels.html?N=64&amp;pack=2&amp;mode=whole">the whole held</a><a href="nested-levels.html?N=256&amp;pack=1">16 · 16</a><a href="nested-levels.html?N=16&amp;pack=1&amp;K=4">16 parts at K = 4</a></p>
+    </section>
+
+    <section class="card" id="snap-path">
+        <div class="tag">a demo: snapped headings</div>
+        <h2><a href="snap-path.html">Snapped headings: how fine the parts</a></h2>
+        <p>A path of m segments drawn with every turn snapped to one of K directions, and whether it still ends facing
+        the right slot of the heading's K. Snapped by the rule, about 1.16√m times the heading's K, it misses about a
+        fifth of the time at every length; snapped at a fixed K it drifts. A working figure for a proposal held, not a
+        ruling; the account is <code>plans/written-levels.md</code>.</p>
+        <p class="try">Try: <a href="snap-path.html?m=256&amp;K=8&amp;snap=16">256 turns at 16</a><a href="snap-path.html?m=256&amp;K=8">256 by the rule</a><a href="snap-path.html?m=4&amp;K=16">4 turns, heading at 16</a></p>
+    </section>
+
+    <div class="claim" id="next-read">
+        <h2>What sets the next read, and what keeping a place is for</h2>
+        <p>The next read is taken from what is kept, by a move or by the handover. A kept place outlasts small knocks. §5.</p>
+        <p class="also">Also shown by: <a href="#no-end">A slider with no end</a><a href="#byte-synthesis">A byte from eight reads</a></p>
+    </div>
+
+    <section class="card" id="handover">
+        <div class="tag">a demo: the handover</div>
+        <h2><a href="handover.html">A place laid over the whole</a></h2>
+        <p>An hour hand by itself tells the whole time. Say which of the twelve places it is in, lay that place over the whole dial again, and the hand in it is the minute hand. Do it twice more and it tells seconds. Each read needs only the last place kept. Take the stretch away, and only move to the place kept, and the clock loses its minute hand: it can tell half an hour and never less. Let the hand go on and the stretch has a price, since each dial
+        goes twelve times as fast as the last, and what was kept is soon out of date, the finest first. The account is <i>Reads and Writes</i>, §5.</p>
+        <p class="try">Try: <a href="handover.html">your own time</a><a href="handover.html?n=4&amp;t=4:37&amp;way=last&amp;go=0">without the stretch</a><a href="handover.html?n=6&amp;t=4:37&amp;way=all&amp;go=0">all the places kept</a><a href="handover.html?n=6&amp;t=4:37&amp;going=1&amp;go=0">the hand going</a><a href="handover.html?n=6&amp;t=4:37&amp;K=2&amp;go=0">K = 2</a></p>
+    </section>
+
+    <section class="card" id="keep-place">
+        <div class="tag">a demo: what keeping a place is for</div>
+        <h2><a href="keep-place.html">A place kept, an amount kept</a></h2>
+        <p>Press anywhere and twenty-five needles turn to point there, twice over. The ones on the left have clicks round them and the ones on the right have none. Then both
+        are knocked, the same knock to the same needle, thousands of times. With clicks each settles back into its place after a knock, and as long as no knock is over half a place
+        they still point where you pressed at the end. Without, they have soon forgotten. The line has how much is still told: the clicks cost a little at the start, once, and the rest
+        pay at every knock. Settle them only now and then, make the places narrow, or let one knock in a hundred be large, and the clicks are no help. The account is <i>Reads and Writes</i>, §5.</p>
+        <p class="try">Try: <a href="keep-place.html?K=2">four wide places</a><a href="keep-place.html?K=16">thirty-two narrow ones</a><a href="keep-place.html?back=16">settled every 16th</a><a href="keep-place.html?knocks=rare">one in 100 large</a></p>
+    </section>
+
+    <section class="card" id="reels">
+        <div class="tag">a demo: a step and its reverse</div>
+        <h2><a href="reels.html">Two reels</a></h2>
+        <p>Two rings of K slots, each drawn as a reel. A step out winds the first K times round while the second unwinds into
+        K slots, and a step in runs it back; under them the slots pass across the join as a tape. Take the second ring away
+        and a step in opens onto K places with nothing to say which. Below, the Cauchy drawn in and let out, equal at the
+        nexus. The account is <i>Reads and Writes</i> §5 and essay 61.</p>
+    </section>
+
+    <div class="claim" id="the-cycle">
+        <h2>The cycle, running</h2>
+        <p>On a stream, a list with no end and a pool table. §4 and §5, and §14 for the table.</p>
+        <p class="also">Also shown by: <a href="#follow">Home follows a thing</a></p>
+    </div>
+
+    <section class="card" id="read-write">
+        <div class="tag">a demo: the read–write cycle on a stream</div>
+        <h2><a href="read-write.html">The read–write cycle, running</a></h2>
+        <p>A stream with no end goes through the cycle one value at a time. Each value is read against the pivot on K
+        equal-heat slots, fixed from K alone; the reads are synthesized into a write, one slot kept, which is the record
+        and moves the pivot by the slot it kept. Beside it, the double vantage's routes: the carried mean, a log filter and
+        the exact median of everything. On drifting, jumping, skewed and heavy-tailed paint, the page shows what each one
+        holds, pays and gets wrong.</p>
+        <p class="try">Try: <a href="read-write.html?paint=jump">a jump of ×100</a><a href="read-write.html?paint=heavy&amp;K=2">heavy tails, one bit</a><a href="read-write.html?paint=steady&amp;K=256">a steady stream, a byte</a></p>
+    </section>
+
+    <section class="card" id="browse-cycle">
+        <div class="tag">a demo: the read is a browser of a continuous stream</div>
+        <h2><a href="browse-cycle.html">The read–write cycle, browsing a stream</a></h2>
+        <p>A stream with no end, structured at every scale, is never cut into values or counted. Each act lays all of it,
+        both ways out to the horizon, on the density map about the pivot and holds it in K slots equal in heat. The play
+        picks one slot, the write. The kept slot's middle becomes the next pivot and the old pivot its picked point, so a
+        slot near home zooms in, one by a corner walks, and a far one zooms out as much as its mirror zooms in. The record
+        of writes is the browse's address, and every act costs K, wherever the browse has gone. The read is drawn as a dial,
+        K equal ticks placed by (2s, 1 − s²)/(1 + s²): no angle, no π, no trigonometric call anywhere in the read, checked on its code. It runs by itself: the write is a balance, two
+        equal-heat spans a fair beam tipping toward more paint, by two routes to the same slot: K − 1 beams in a tree, all tipping
+        at once, or log₂ K reads at K = 2 with the kept half handed over onto the whole face by ½(s − 1/s). An act is sums, a few
+        comparisons and one move. The cycle is closed: each write takes the paint over a quarter of the next read about its
+        pivot (the share that frees the browse most at every K, KSW), so the next read holds a stream that carries the write, and the browse keeps going with nothing outside changing. The read never
+        reads a record of writes; the stream is the record.</p>
+        <p class="try">Try: <a href="browse-cycle.html">the balance, running by itself</a><a href="browse-cycle.html?written=0">the writes not written</a><a href="browse-cycle.html?mark=slot&amp;K=64">a write taking only its slot, at K = 64</a><a href="browse-cycle.html?change=1">a stream that changes on its own</a><a href="browse-cycle.html?play=any">any slot</a><a href="browse-cycle.html?play=bright">the brightest</a><a href="browse-cycle.html?play=you&amp;K=8">you pick</a><a href="browse-cycle.html?play=any&amp;flow=1">the stream flowing</a></p>
+    </section>
+
+    <section class="card" id="pool-cycle">
+        <div class="tag">a demo: the read–write cycle</div>
+        <h2><a href="pool-cycle.html">The read–write cycle, on the pool table</a></h2>
+        <p>The pool engine replayed with its cycles shown. Each contact is one: the two balls read each other and touch at
+        h + v = 1 (the read), then their motions change (the write). Between contacts nothing is read; the balls roll on
+        their curves. A strip under the table is the clock, a mark a cycle: the break is 84 of them in 4.5 seconds. Switch
+        to the fixed tick and the same break asks 130,560 pair questions.</p>
+        <p class="try">Try: <a href="pool-cycle.html?shot=cannon">the cannon</a><a href="pool-cycle.html?mode=tick">the fixed tick</a></p>
+    </section>
+
+    <div class="claim" id="the-primes">
+        <h2>Rings along a row, and primes</h2>
+        <p>A prime is a place no shorter ring lands on, and some primes come from one relation. §5 and §6a.</p>
+    </div>
+
+    <section class="card" id="sieve">
+        <div class="tag">a demo: rings along a row</div>
+        <h2><a href="sieve.html">Rings along a row</a></h2>
+        <p>A ring begins at a place nothing has landed on and is rolled along the row, marking where its join comes
+        round. The places no shorter ring lands on are where new rings begin. Swap what the places hold (fruit, colours,
+        fruit shuffled) and the marks fall on the same places. The account is <i>Reads and Writes</i> §5.</p>
+    </section>
+
+    <section class="card" id="prime-turn">
+        <div class="tag">a demo: prime ratios</div>
+        <h2><a href="prime-turn.html">Which primes turn a quarter</a></h2>
+        <p>Why does 5 come from one relation, 1² + 2², and 7 from none? Put a counter in every row of a board, each so many squares on from the last, and turn them all a quarter round home. At 5 they can land in the holes they left. At 7 they never do, whatever the step: press Play and it tries them all. The ring beside it shows why. Two equal strides have to
+        end half way round, so there has to be a place a quarter of the way round, and 7 has six places. The rows below hold every step of every prime to 61. The account is <i>Reads and Writes</i>, §6a.</p>
+        <p class="try">Try: <a href="prime-turn.html?p=5&amp;x=2&amp;go=0">5</a><a href="prime-turn.html?p=7&amp;x=2&amp;turn=1&amp;go=0">7, turned</a><a href="prime-turn.html?p=13&amp;x=5&amp;go=0">13</a><a href="prime-turn.html?p=2&amp;go=0">2, the nexus</a></p>
+    </section>
+
+    <div class="claim" id="a-spin">
+        <h2>A spin’s two ways to stand</h2>
+        <p>Quantum mechanics is put in. §13.</p>
+    </div>
+
+    <section class="card" id="many-rings">
+        <div class="tag">a demo: a spin's a and b</div>
+        <h2><a href="many-rings.html">One home, many rings</a></h2>
+        <p>Two ways for a spin to stand, a dark dot and a grey one, on the ball of all of them, home at the top. The first two bars say how each stands to home and the third how they stand to each
+        other. Hold the phase and both are on one ring, and the third bar follows from the other two. Let it go and the dark dot is carried round from ring to ring: its own bar never moves, and the third goes anywhere
+        between two marks. So the sizes do not say which ring. Quantum mechanics is put in. The account is <i>Reads and Writes</i>, §13.</p>
+        <p class="try">Try: <a href="many-rings.html">let go</a><a href="many-rings.html?hold=held">held</a><a href="many-rings.html?p=0.5&amp;q=0.5">both at a = b</a></p>
+    </section>
+
+    <h2 class="part" id="pages">The world and the lab</h2>
+    <p class="lede">The world the older pages were made for, and every experiment run in it.</p>
 
     <section class="card" id="world">
         <div class="tag">the world</div>
@@ -73,6 +529,10 @@
         and keeps the result, killed or not. Run one from its card, or all of them at once and read the full report.</p>
         <p class="try">Try: <a href="labs.html">the cards</a><a href="labs.html?lab=all">run every lab</a><a href="labs.html?lab=BAL">run BAL</a></p>
     </section>
+
+    <h2 class="part" id="geometry">The geometry, the older pages</h2>
+    <p class="lede">Made before 14 December 2026, and in the words of then: h and v for a and b, heat for the weight, sweep for the relation space,
+    and corner for the nexus.</p>
 
     <section class="card" id="sweep">
         <div class="tag">a demo: the sweep</div>
@@ -402,321 +862,6 @@
         the horizon at the screen's corners. Each pixel is a slot, so the read holds K whatever N; drag and the tile under
         your finger stays under it, pinch or scroll to set H. Nothing wraps: the illusion of browsing K of N.</p>
         <p class="try">Try: <a href="flashlight-browse.html?N=10">ten by ten</a><a href="flashlight-browse.html?H=12">H = 12</a></p>
-    </section>
-
-    <section class="card" id="pool-cycle">
-        <div class="tag">a demo: the read–write cycle</div>
-        <h2><a href="pool-cycle.html">The read–write cycle, on the pool table</a></h2>
-        <p>The pool engine replayed with its cycles shown. Each contact is one: the two balls read each other and touch at
-        h + v = 1 (the read), then their motions change (the write). Between contacts nothing is read; the balls roll on
-        their curves. A strip under the table is the clock, a mark a cycle: the break is 84 of them in 4.5 seconds. Switch
-        to the fixed tick and the same break asks 130,560 pair questions.</p>
-        <p class="try">Try: <a href="pool-cycle.html?shot=cannon">the cannon</a><a href="pool-cycle.html?mode=tick">the fixed tick</a></p>
-    </section>
-
-    <section class="card" id="browse-cycle">
-        <div class="tag">a demo: the read is a browser of a continuous stream</div>
-        <h2><a href="browse-cycle.html">The read–write cycle, browsing a stream</a></h2>
-        <p>A stream with no end, structured at every scale, is never cut into values or counted. Each act lays all of it,
-        both ways out to the horizon, on the density map about the pivot and holds it in K slots equal in heat. The play
-        picks one slot, the write. The kept slot's middle becomes the next pivot and the old pivot its picked point, so a
-        slot near home zooms in, one by a corner walks, and a far one zooms out as much as its mirror zooms in. The record
-        of writes is the browse's address, and every act costs K, wherever the browse has gone. The read is drawn as a dial,
-        K equal ticks placed by (2s, 1 − s²)/(1 + s²): no angle, no π, no trigonometric call anywhere in the read, checked on its code. It runs by itself: the write is a balance, two
-        equal-heat spans a fair beam tipping toward more paint, by two routes to the same slot: K − 1 beams in a tree, all tipping
-        at once, or log₂ K reads at K = 2 with the kept half handed over onto the whole face by ½(s − 1/s). An act is sums, a few
-        comparisons and one move. The cycle is closed: each write takes the paint over a quarter of the next read about its
-        pivot (the share that frees the browse most at every K, KSW), so the next read holds a stream that carries the write, and the browse keeps going with nothing outside changing. The read never
-        reads a record of writes; the stream is the record.</p>
-        <p class="try">Try: <a href="browse-cycle.html">the balance, running by itself</a><a href="browse-cycle.html?written=0">the writes not written</a><a href="browse-cycle.html?mark=slot&amp;K=64">a write taking only its slot, at K = 64</a><a href="browse-cycle.html?change=1">a stream that changes on its own</a><a href="browse-cycle.html?play=any">any slot</a><a href="browse-cycle.html?play=bright">the brightest</a><a href="browse-cycle.html?play=you&amp;K=8">you pick</a><a href="browse-cycle.html?play=any&amp;flow=1">the stream flowing</a></p>
-    </section>
-
-    <section class="card" id="relation-space">
-        <div class="tag">a demo: the relation space and one look</div>
-        <h2><a href="relation-space.html">A relation space</a></h2>
-        <p>Two relations, a in blue and b in red, every place one way the two stand, drawn as a fixed hemisphere; a look from
-        a pivot holds K places across one hemisphere and is turned at the pivot. The page carries no text: the account is
-        <i>Reads and Writes</i> §1 to §3 and §6.</p>
-    </section>
-
-    <section class="card" id="k-capacity">
-        <div class="tag">a demo: K, the capacity to read</div>
-        <h2><a href="k-capacity.html">K, the capacity to read</a></h2>
-        <p>The same relation space with K pointers in the look, K equal arcs across one hemisphere, turned one slot at a
-        time, and the look laid flat as a row of slots. The account is <i>Reads and Writes</i> §3 and §6.</p>
-    </section>
-
-    <section class="card" id="k-chord">
-        <div class="tag">a demo: K on a straight relation space</div>
-        <h2><a href="k-chord.html">K on a straight relation space</a></h2>
-        <p>The relation space laid straight as the chord a + b = 1, the look's K pointers on it, a cut shot on the same
-        shares, a record kept once round, and the paint swapped for ten fruit or a million things with the read unchanged.
-        The account is <i>Reads and Writes</i> §1, §2, §6 and §14.</p>
-    </section>
-
-    <section class="card" id="two-toolbars">
-        <div class="tag">a demo: an array and a relation space</div>
-        <h2><a href="two-toolbars.html">Two toolbars: an array and a relation space</a></h2>
-        <p>The same K buttons over two things: the games ring over an array of N, N known, and a bar of K even slots
-        over a relation space that never asks how long its list is. The account is <i>Reads and Writes</i> §4.</p>
-        <p class="try">Try: <a href="two-toolbars.html?N=22">N = 22</a><a href="two-toolbars.html?N=1000">N = 1,000</a><a href="two-toolbars.html?end=7&amp;c=3">a list of 7</a><a href="two-toolbars.html?K=5">K = 5</a></p>
-    </section>
-
-    <section class="card" id="no-end">
-        <div class="tag">a demo: the cycle put to a use</div>
-        <h2><a href="no-end.html">A slider with no end</a></h2>
-        <p>Choose an amount of any size against one known thing, with no largest amount given: tap one of K places, and
-        the next read is taken from what was kept. Both ways to the next read are shown, by a move, which needs the whole
-        record or home's last step with it, and by the handover, which stretches the last place over the ring. An ordinary slider stands below. The
-        account is <i>Reads and Writes</i> §5.</p>
-        <p class="try">Try: <a href="no-end.html?B=1000000">a million</a><a href="no-end.html?B=0.004">0.004</a><a href="no-end.html?B=250&amp;K=2">K = 2</a><a href="no-end.html?B=1e100&amp;K=16">1e100</a></p>
-    </section>
-
-    <section class="card" id="follow">
-        <div class="tag">a demo: the write, running</div>
-        <h2><a href="follow.html">Home follows a thing</a></h2>
-        <p>One thing on a ring, still or moving, or dragged by hand, and home following it two ways at once. On the
-        left each next read's places are half as wide as the step home has just taken, so K climbs while the thing
-        rests and drops when it moves; on the right K is held. Under each ring are the reads so far: the place kept
-        with the thing in it, and K, a line for each doubling. Make the places as wide as the step and it still closes in, more slowly.
-        Make them twice as wide and it breaks: K never grows again, and home goes to and fro about a thing that never moves. The
-        lowest figure tries seventeen widths at once. The account is <i>Reads and Writes</i>, its first page and §5, "Half the
-        last step" and "A part that is not fixed".</p>
-        <p class="try">Try: <a href="follow.html?thing=still">a thing that holds still</a><a href="follow.html?thing=still&amp;wide=2">the write broken</a><a href="follow.html?thing=small">small moves</a><a href="follow.html?thing=large">large moves</a><a href="follow.html?K=2">K held at 2</a></p>
-    </section>
-
-    <section class="card" id="swing">
-        <div class="tag">a demo: relation space in a swing</div>
-        <h2><a href="swing.html">The K slots of a swing</a></h2>
-        <p>A swing is all height at a top and all rate through the middle. Its path is cut into the K slots that run from
-        one to the other, narrow at a top and wide in the middle, and the swing spends the same time in each. Beside it
-        the same slots stand even round a ring. Pull the seat out and let go: the slots on the path go with it, and the
-        ring does not change. Below, the same slots from one vantage, with one horizon: with K small they swell toward it
-        as through a fisheye lens, and with K large they are nearly even. Cut the places another way and the swing is longer in some
-        than in others: a cut can be right at K = 2, 4 and 8 and wrong at 16, and of all those tried only the step's is right at every K. Set home to follow
-        the swing and the write runs too: the slot it is in is kept, home goes there, and K comes from how often it is
-        read. Hold the seat and K grows until the fisheye is gone. The account is <i>Reads and Writes</i>, its Opening, §2 and §5.</p>
-        <p class="try">Try: <a href="swing.html?K=2">K = 2</a><a href="swing.html?K=4">K = 4</a><a href="swing.html?K=32">K = 32</a><a href="swing.html?cut=path">cut by the path</a><a href="swing.html?cut=wave">right at K = 8</a><a href="swing.html?cut=wave&amp;K=16">and wrong at 16</a><a href="swing.html?K=least">the least fisheye</a><a href="swing.html?home=follows">home follows the swing</a><a href="swing.html?home=follows&amp;reads=4">read 4 times a crossing</a></p>
-    </section>
-
-    <section class="card" id="read-back">
-        <div class="tag">a demo: what a record cannot tell</div>
-        <h2><a href="read-back.html">Draw it, and read it back</a></h2>
-        <p>Draw something. Two vantages under it, each with the other for its home, keep for every point which of
-        their places it is in, and nothing else. From that alone it is drawn again beside it. Move it, turn it, make it larger or see
-        it in a mirror, the two with it, and it leaves the very same bits, so nothing kept can say which of all these it was. Move the two
-        alone and the bits change. Give the length between the two and it has one size; give a wrong one and every distance is off by the same factor,
-        the shape as it was. With few places it comes back rough. The account is <i>Reads and Writes</i>, §6 and §11.</p>
-        <p class="try">Try: <a href="read-back.html?length=given">the length given</a><a href="read-back.html?length=wrong&amp;mirror=1">given wrong, in a mirror</a><a href="read-back.html?moves=two">the two alone</a><a href="read-back.html?draw=boat&amp;K=16">a boat, K = 16</a></p>
-    </section>
-
-    <section class="card" id="handover">
-        <div class="tag">a demo: the handover</div>
-        <h2><a href="handover.html">A place laid over the whole</a></h2>
-        <p>An hour hand by itself tells the whole time. Say which of the twelve places it is in, lay that place over the whole dial again, and the hand in it is the minute hand. Do it twice more and it tells seconds. Each read needs only the last place kept. Take the stretch away, and only move to the place kept, and the clock loses its minute hand: it can tell half an hour and never less. Let the hand go on and the stretch has a price, since each dial
-        goes twelve times as fast as the last, and what was kept is soon out of date, the finest first. The account is <i>Reads and Writes</i>, §5.</p>
-        <p class="try">Try: <a href="handover.html">your own time</a><a href="handover.html?n=4&amp;t=4:37&amp;way=last&amp;go=0">without the stretch</a><a href="handover.html?n=6&amp;t=4:37&amp;way=all&amp;go=0">all the places kept</a><a href="handover.html?n=6&amp;t=4:37&amp;going=1&amp;go=0">the hand going</a><a href="handover.html?n=6&amp;t=4:37&amp;K=2&amp;go=0">K = 2</a></p>
-    </section>
-
-    <section class="card" id="prime-turn">
-        <div class="tag">a demo: prime ratios</div>
-        <h2><a href="prime-turn.html">Which primes turn a quarter</a></h2>
-        <p>Why does 5 come from one relation, 1² + 2², and 7 from none? Put a counter in every row of a board, each so many squares on from the last, and turn them all a quarter round home. At 5 they can land in the holes they left. At 7 they never do, whatever the step: press Play and it tries them all. The ring beside it shows why. Two equal strides have to
-        end half way round, so there has to be a place a quarter of the way round, and 7 has six places. The rows below hold every step of every prime to 61. The account is <i>Reads and Writes</i>, §6a.</p>
-        <p class="try">Try: <a href="prime-turn.html?p=5&amp;x=2&amp;go=0">5</a><a href="prime-turn.html?p=7&amp;x=2&amp;turn=1&amp;go=0">7, turned</a><a href="prime-turn.html?p=13&amp;x=5&amp;go=0">13</a><a href="prime-turn.html?p=2&amp;go=0">2, the nexus</a></p>
-    </section>
-
-    <section class="card" id="count-facings">
-        <div class="tag">a demo: what no read holds</div>
-        <h2><a href="count-facings.html">Kept reads tell the count</a></h2>
-        <p>How many facings has a thing? No one read can say: a dial on a thing of 2 is the same as a dial on a thing of 20. Here are six dials on one thing, dark where a read could still fall. Turn one, and another, and keep what they say. With 3 facings two can be put where you like, and then the other four are told. With 4 it takes three. Keep only the last read
-        and nothing is ever told past two. Package the members another way and no dial moves at all. The account is <i>Reads and Writes</i>, §2.</p>
-        <p class="try">Try: <a href="count-facings.html?n=3&amp;go=0">3 facings</a><a href="count-facings.html?n=5&amp;kept=4&amp;go=0">5, four kept</a><a href="count-facings.html?n=20&amp;kept=5&amp;go=0">20, five kept</a><a href="count-facings.html?n=3&amp;reads=last">only the last kept</a><a href="count-facings.html?n=4&amp;kept=3&amp;K=4&amp;go=0">a small K</a></p>
-    </section>
-
-    <section class="card" id="steps-to-come">
-        <div class="tag">a demo: the quantization loss</div>
-        <h2><a href="steps-to-come.html">The steps still to come</a></h2>
-        <p>What does a read of K places miss? Only what further reads would bring. A thing stands on a ring, home points to the middle of the place it is in, and each read cuts that place in two. The dark gap between the ring and the
-        straight lines across its places is what is missed: plain at K = 2, hard to see by K = 8. The bars at the side take what is left and draw it out to full width, again and again, and it is the same picture every time, three quarters brought and a
-        quarter still to come. Drag the thing round the ring, or cut the places somewhere other than the middle and see less brought by each read. The account is <i>Reads and Writes</i>, §5.</p>
-        <p class="try">Try: <a href="steps-to-come.html?K=2&amp;go=0">K = 2</a><a href="steps-to-come.html?K=8&amp;go=0">K = 8</a><a href="steps-to-come.html?cut=third">cut at a third</a><a href="steps-to-come.html?cut=tenth">cut at a tenth</a></p>
-    </section>
-
-    <section class="card" id="keep-place">
-        <div class="tag">a demo: what keeping a place is for</div>
-        <h2><a href="keep-place.html">A place kept, an amount kept</a></h2>
-        <p>Press anywhere and twenty-five needles turn to point there, twice over. The ones on the left have clicks round them and the ones on the right have none. Then both
-        are knocked, the same knock to the same needle, thousands of times. With clicks each settles back into its place after a knock, and as long as no knock is over half a place
-        they still point where you pressed at the end. Without, they have soon forgotten. The line has how much is still told: the clicks cost a little at the start, once, and the rest
-        pay at every knock. Settle them only now and then, make the places narrow, or let one knock in a hundred be large, and the clicks are no help. The account is <i>Reads and Writes</i>, §5.</p>
-        <p class="try">Try: <a href="keep-place.html?K=2">four wide places</a><a href="keep-place.html?K=16">thirty-two narrow ones</a><a href="keep-place.html?back=16">settled every 16th</a><a href="keep-place.html?knocks=rare">one in 100 large</a></p>
-    </section>
-
-    <section class="card" id="reads-cross">
-        <div class="tag">a demo: with a third, any two reads cross in one place</div>
-        <h2><a href="reads-cross.html">Two reads cross once</a></h2>
-        <p>Three members at the corners of a triangle, and two reads across it that you can drag. Inside the triangle, where none of the three is negative, two reads can miss each other. Count both sides
-        of home and each runs on past the triangle and comes home the other way, and then any two cross, in one place. Beside it is the same as one vantage faces it, half a ball, where
-        even two that run alongside for good on the flat drawing meet at a place like any other. The squares try twelve reads against each other. The account is <i>Reads and Writes</i>, its first page and §2.</p>
-        <p class="try">Try: <a href="reads-cross.html">two that miss</a><a href="reads-cross.html?count=both">carried on</a><a href="reads-cross.html?count=both&amp;reads=4,5">two alongside</a></p>
-    </section>
-
-    <section class="card" id="many-rings">
-        <div class="tag">a demo: a spin's a and b</div>
-        <h2><a href="many-rings.html">One home, many rings</a></h2>
-        <p>Two ways for a spin to stand, a dark dot and a grey one, on the ball of all of them, home at the top. The first two bars say how each stands to home and the third how they stand to each
-        other. Hold the phase and both are on one ring, and the third bar follows from the other two. Let it go and the dark dot is carried round from ring to ring: its own bar never moves, and the third goes anywhere
-        between two marks. So the sizes do not say which ring. Quantum mechanics is put in. The account is <i>Reads and Writes</i>, §13.</p>
-        <p class="try">Try: <a href="many-rings.html">let go</a><a href="many-rings.html?hold=held">held</a><a href="many-rings.html?p=0.5&amp;q=0.5">both at a = b</a></p>
-    </section>
-
-    <section class="card" id="two-swings">
-        <div class="tag">a demo: what a mixture is</div>
-        <h2><a href="two-swings.html">Two swings make a swing</a></h2>
-        <p>Two swings alike, a quarter of the way round apart: the blue one all height at the start, the red one all rate. Take a
-        share of each and lay the two end to end. Beside their sum a third swing is let go as they stood, and left alone. Where a swing's pull grows in
-        proportion to its height the sum stays on it for good, whatever the shares and however wide they go. With a real swing's
-        pull it drifts off, slowly when narrow and soon when wide, and with a pull that grows as the cube it is off within a crossing. The squares try every
-        share at once: full where the two are still a swing. The account is <i>Reads and Writes</i>, its first page and §2.</p>
-        <p class="try">Try: <a href="two-swings.html?b=0.25">three parts to one</a><a href="two-swings.html?pull=real&amp;wide=10">a real swing, narrow</a><a href="two-swings.html?pull=real&amp;wide=90">a real swing, wide</a><a href="two-swings.html?pull=cube">the cube</a></p>
-    </section>
-
-    <section class="card" id="swing-byte">
-        <div class="tag">a demo: a byte in eight reads</div>
-        <h2><a href="swing-byte.html">A byte from a swing</a></h2>
-        <p>Nothing touches the swing, and home stays where it is. Eight reads ask which of K = 2 places it is
-        in. Let each place kept set the wait to the next read, and home cuts what is left in half every time: eight reads
-        leave one place of 256, a byte. Let the waits always be the same, and eight reads leave sixteen of the 256 and get
-        no further. So it is the keeping that makes the byte, and not the going round. Put in a number, or press its
-        bits, and the eight sweeps that find it are drawn beforehand, a row each, for the swing to follow; a larger number is
-        swept a byte at a time. Two measured swings stand beside it, an arm dying down from 142 degrees (Kaheman and others 2022,
-        <a href="https://doi.org/10.5281/zenodo.6633719">Zenodo 6633719</a>) and a string seen by a camera (de Souza, Maia and de Andrade 2025, <a href="https://doi.org/10.5281/zenodo.15569631">Zenodo 15569631</a>), both CC BY 4.0. There the pace has to be told by the
-        crossings just gone, and the bits that come out wrong are struck through. A slider under the swing shows its a and b as one bar, a + b = 1. On the made swing, drag home off the middle and the byte goes wrong; tell its pace by
-        the last two crossings, one for each side of home, and it comes back; let it die down and part of it goes again. The account is <i>Reads and Writes</i> §5.</p>
-        <p class="try">Try: <a href="swing-byte.html?number=87">sweep 87</a><a href="swing-byte.html?number=1000">sweep 1000, two bytes</a><a href="swing-byte.html?waits=even">the same wait every time</a><a href="swing-byte.html?number=179&amp;home=0.05">home off the middle</a><a href="swing-byte.html?number=179&amp;home=0.05&amp;pace=sides">put right by side</a><a href="swing-byte.html?number=179&amp;home=0.05&amp;pace=sides&amp;dies=1">and dying down</a><a href="swing-byte.html?swing=arm">a measured arm</a><a href="swing-byte.html?swing=arm&amp;pace=change">the same, allowing for its dying down</a><a href="swing-byte.html?swing=string&amp;pace=sides">a measured string</a></p>
-    </section>
-
-    <section class="card" id="snap-path">
-        <div class="tag">a demo: snapped headings</div>
-        <h2><a href="snap-path.html">Snapped headings: how fine the parts</a></h2>
-        <p>A path of m segments drawn with every turn snapped to one of K directions, and whether it still ends facing
-        the right slot of the heading's K. Snapped by the rule, about 1.16√m times the heading's K, it misses about a
-        fifth of the time at every length; snapped at a fixed K it drifts. A working figure for a proposal held, not a
-        ruling; the account is <code>plans/written-levels.md</code>.</p>
-        <p class="try">Try: <a href="snap-path.html?m=256&amp;K=8&amp;snap=16">256 turns at 16</a><a href="snap-path.html?m=256&amp;K=8">256 by the rule</a><a href="snap-path.html?m=4&amp;K=16">4 turns, heading at 16</a></p>
-    </section>
-
-    <section class="card" id="nested-levels">
-        <div class="tag">a demo: written levels</div>
-        <h2><a href="nested-levels.html">Levels written: K handed down</a></h2>
-        <p>The same parts read into one whole two ways: written once, and written in levels, each level read into the one
-        above at the least K that keeps it in its slot. K is handed down from the whole to the parts, and the misses of
-        the levels add up in the whole. Beside them, the same levels each find their own K from their own count, nothing
-        outside the nest, each to its own limit or with one criterion handed down from the whole's count. A working figure for a proposal held, not a ruling; the account is
-        <i>Reads and Writes</i> §4.</p>
-        <p class="try">Try: <a href="nested-levels.html?N=64&amp;pack=3">2⁶</a><a href="nested-levels.html?N=64&amp;pack=2&amp;mode=whole">the whole held</a><a href="nested-levels.html?N=256&amp;pack=1">16 · 16</a><a href="nested-levels.html?N=16&amp;pack=1&amp;K=4">16 parts at K = 4</a></p>
-    </section>
-
-    <section class="card" id="members">
-        <div class="tag">a demo: members and the paint</div>
-        <h2><a href="members.html">Members and the paint</a></h2>
-        <p>A relation space of one member to eight, its places laid flat on a polygon, and one pair's K slots of equal
-        weight beside it. What the count changes (the total, how often one member is the greatest, one member's share)
-        moves; what the pair's slots hold stays even. With the third member held by its share of the whole the slots
-        tilt; held by its part of the direction they do not. The account is <i>Reads and Writes</i> §1 and §2, and MEM.</p>
-    </section>
-
-    <section class="card" id="join">
-        <div class="tag">a demo: the join</div>
-        <h2><a href="join.html">The join</a></h2>
-        <p>K places joined last to first, a paint of any length laid onto them one thing at a time, two rings stepped
-        together under two paints (numbers, fruit, a mix, colours). The places, the wrapping and the crossings of the join
-        are the same in both; only what shows up at each place differs. The account is <i>Reads and Writes</i> §5.</p>
-    </section>
-
-    <section class="card" id="any-centre">
-        <div class="tag">a demo: the read by itself</div>
-        <h2><a href="any-centre.html">Any centre</a></h2>
-        <p>One bar, a and b, and one divider that moves both. The read of it drawn three ways: on a ring, by distance from its centre, and counted by slots. Move the centre
-        anywhere and the peak goes with it, while the K slots stay even. Under the two buckets' rule the slots are even
-        too, but no centre has a peak. The account is <i>Reads and Writes</i> §3, "The read by itself".</p>
-    </section>
-
-    <section class="card" id="plank">
-        <div class="tag">a demo: gravity moves the thumb</div>
-        <h2><a href="plank.html">The thumb, driven</a></h2>
-        <p>A plank lies across a round log with a and b hung from its ends. The place where it touches the log is the thumb.
-        The heavier side goes down, the plank rolls, and the thumb comes to rest where the two are level. Make both ten
-        times as large and nothing changes. Let them vary and the thumb follows, a little behind.
-        Beside it is the read counted in that thumb: a ring of K even slots that stands still, the thumb always half way
-        round, while the marks on the plank show where the slots' edges fall. Change the plank for a gas tube and a and b push the divider themselves, with the read left as it was.
-        A second pair, c and d, has a plank or a tube
-        of its own, and the ring says which slot of the first thumb its thumb falls in: any of the four can move it to another slot, either pair ten
-        times as large does not. The account is <i>Reads and Writes</i> §5a, "A plank on a log" and "What it is for".</p>
-    </section>
-
-    <section class="card" id="reels">
-        <div class="tag">a demo: a step and its reverse</div>
-        <h2><a href="reels.html">Two reels</a></h2>
-        <p>Two rings of K slots, each drawn as a reel. A step out winds the first K times round while the second unwinds into
-        K slots, and a step in runs it back; under them the slots pass across the join as a tape. Take the second ring away
-        and a step in opens onto K places with nothing to say which. Below, the Cauchy drawn in and let out, equal at the
-        nexus. The account is <i>Reads and Writes</i> §5 and essay 61.</p>
-    </section>
-
-    <section class="card" id="sieve">
-        <div class="tag">a demo: rings along a row</div>
-        <h2><a href="sieve.html">Rings along a row</a></h2>
-        <p>A ring begins at a place nothing has landed on and is rolled along the row, marking where its join comes
-        round. The places no shorter ring lands on are where new rings begin. Swap what the places hold (fruit, colours,
-        fruit shuffled) and the marks fall on the same places. The account is <i>Reads and Writes</i> §5.</p>
-    </section>
-
-    <section class="card" id="apex">
-        <div class="tag">a demo: one apex</div>
-        <h2><a href="apex.html">One apex</a></h2>
-        <p>A place in the relation space and the place the exchange takes it to, on the chord and drawn on a circle.
-        One place, where a and b are equal, stays where it is. Closed into a circle, the loop runs on past all b into
-        a&nbsp;=&nbsp;&minus;b, where the mirror leaves a second place unmoved: why the relation space is not put on a
-        circle. The account is <i>Reads and Writes</i> §1, and R1731.</p>
-    </section>
-
-    <section class="card" id="compare">
-        <div class="tag">a demo: two rings, compared</div>
-        <h2><a href="compare.html">Two rings, compared</a></h2>
-        <p>Two pivots a link apart, each laying a ring of K pointers of equal weight across the hemisphere it faces. A
-        thing falls under one pointer of each; the two pointers compared give its place, where the two slots cross,
-        without asking what the thing is. The account is <i>Reads and Writes</i> §4, and R1708.</p>
-    </section>
-
-    <section class="card" id="tipping">
-        <div class="tag">a demo: which way it tips</div>
-        <h2><a href="tipping.html">Which way it tips</a></h2>
-        <p>Two strengths on a beam, the pivot moved half a step each time toward the side that is down. The record is a
-        bit a move and reads back to the share. The same pair scaled alike, counted as lots, leaves the same record bit
-        for bit: a strength is told only against another. The account is R1709.</p>
-    </section>
-
-    <section class="card" id="read-write">
-        <div class="tag">a demo: the read–write cycle on a stream</div>
-        <h2><a href="read-write.html">The read–write cycle, running</a></h2>
-        <p>A stream with no end goes through the cycle one value at a time. Each value is read against the pivot on K
-        equal-heat slots, fixed from K alone; the reads are synthesized into a write, one slot kept, which is the record
-        and moves the pivot by the slot it kept. Beside it, the double vantage's routes: the carried mean, a log filter and
-        the exact median of everything. On drifting, jumping, skewed and heavy-tailed paint, the page shows what each one
-        holds, pays and gets wrong.</p>
-        <p class="try">Try: <a href="read-write.html?paint=jump">a jump of ×100</a><a href="read-write.html?paint=heavy&amp;K=2">heavy tails, one bit</a><a href="read-write.html?paint=steady&amp;K=256">a steady stream, a byte</a></p>
-    </section>
-
-    <section class="card" id="byte-synthesis">
-        <div class="tag">a demo: a byte as a synthesis of reads</div>
-        <h2><a href="byte-synthesis.html">A byte from eight reads</a></h2>
-        <p>One read writes one bit, which side of the corner. Eight reads put together write a byte, two ways. By parallax
-        the paint stays put and the pivot moves, each new corner the middle in heat of the slot kept so far (255 corners,
-        a square root each, the same for every value). By the handover the corner stays at s = 1 and the paint moves by
-        the doubling map, rational, no root. Both name the same of 256 equal-heat slots, bit for bit (BYS).</p>
-        <p class="try">Try: <a href="byte-synthesis.html?s=0.7&amp;play=1">s = 0.7</a><a href="byte-synthesis.html?s=1&amp;play=1">the corner itself</a><a href="byte-synthesis.html?s=40&amp;play=1">far out</a></p>
     </section>
 
     <section class="card" id="ttc">
@@ -1376,7 +1521,7 @@
         <p class="try">Try: <a href="levels.html">one-pixel grain</a><a href="levels.html?g=8">a coarse grain</a><a href="levels.html?s=1000">a thing at 1,000</a><a href="levels.html?shape=16&amp;lod=4">a larger shape, a deeper level of detail</a><a href="levels.html?lod=0">detail only to the corner</a><a href="levels.html?depth=1">the depth, measured from the corner</a><a href="levels.html?body=asteroid-grey">an asteroid</a><a href="levels.html?body=planet-terra&amp;relief=64">Terra, relief ×64</a></p>
     </section>
 
-    <h2 style="margin:26px 0 4px">The physics correspondence</h2>
+    <h2 class="part" id="physics">The physics correspondence</h2>
     <p class="lede">The labs take results known from the dual hemispherical vantage and show they also come out from a standpoint that
     holds only what arrives. These three pages explain one line of that, the inverse square: the same signal, caught in a
     smaller share, and the observer's grain deciding how the loss shows. The known physics behind them, and much besides, is
@@ -1414,7 +1559,7 @@
         <p class="try">Try: <a href="sky.html?L=0.25">a young sky</a><a href="sky.html?L=1">one free path</a><a href="sky.html?always=1">always been</a></p>
     </section>
 
-    <h2 style="margin:26px 0 4px">Gameplay sketches</h2>
+    <h2 class="part" id="sketches">Gameplay sketches</h2>
     <p class="lede">Small pages, each trying one mechanic that comes out of the physics, so that each can be explored and
     changed on its own before anything goes into the flying page.</p>
 
