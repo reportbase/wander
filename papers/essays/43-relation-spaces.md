@@ -69,13 +69,20 @@ Each line names the pair, its home and horizon, its corner, and where the series
 | a vector's two components (a galaxy's e₁, e₂) | along one axis / along the other | equal components | FWD, ISO: about three million KiDS galaxies carry the turn's weight, quartiles within 0.6% |
 | a ball's direction on the pool table, strike to rest | along one rail / along the other | the diagonal | the pool engine holds directions as pairs (R1604) |
 | an oscillation's height and rate | at the top, at rest / at the middle, fastest | an eighth of a cycle past the top | a swing's phase |
-| a spin's two amplitudes, \|α\| and \|β\| | up / down | the equator, \|β/α\| = 1 | R1626; Born's weight is the heat at one slope (R1558) |
-| polarization, Ex and Ey | along x / along y | the diagonal | a direction of the field |
-| an interferometer's two outputs | all in one port / all in the other | balanced | amplitudes, split and recombined |
+| a spin's two amplitudes, the phase between them held | up / down | equal, on the equator | R1626, R1839; Born's weight is the heat at one slope (R1558) |
+| light polarized along a line, Ex and Ey | along x / along y | the diagonal | a direction of the field |
+| an interferometer's two outputs, the phase between them held | all in one port / all in the other | balanced | amplitudes, split and recombined |
 
 In every row the two are anchored and turned: rotating the frame, advancing the phase, rotating the state each moves
 along the same relation space, and each composes by the same law. The weight on it is the same in every row; what
 lands on it is not (R1560).
+
+The phase matters in the last three rows (R1839). A spin's states, all together, take two numbers, how much of one end
+there is to the other and the phase between them. Hold the phase and they are one ring, home, corner and horizon, as
+in every other row. Let it go and there is a ring for each phase, all with the same two ends, and the sizes of the
+amplitudes do not say which ring a state is on. So the sizes alone do not compose by the turn: two steps of 1 end at
+home or at the horizon on one ring, and anywhere between them off it. Every superposition is all the rings together,
+never one relation space.
 
 ## 4. What it is not
 
