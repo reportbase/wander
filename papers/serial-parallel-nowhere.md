@@ -13970,6 +13970,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **BYT run 8: does the field step with the rate as a walk would?** (25 Dec 2026; Tom: "Plan the walk test";
+  predictions 6676ece; `plans/byt-plan.md`): Y1 and Y4 held, Y2 and Y3 killed. Read at one act in 1 to 30 seconds, a
+  walk made of the field's own shuffled steps steps by its law (0.81 and 0.90 a tenth of the rate); the field at
+  Fredericksburg steps 0.90, as its walk does, with no staircase where its median time in a slot put one; Y3 missed its
+  line by 0.005. Boulder's field steps 1.27 with its storm, no line set.
 - **R1810 rewritten: §4's field passage as one account** (25 Dec 2026; Tom: "Rule and record", of the rewrite drafted
   after "What do you think" and "Draft the rewrite"): the four sentences on the Earth's field added to §4 that day are
   replaced by one passage, the depth the field's and the rate's together, with the storm as a clause; withdrawn: the
