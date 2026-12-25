@@ -10643,6 +10643,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1846** (25 Dec 2026; Tom, of the wording offered: "yes, record the ruling and add the grain to section 5").
+  **Something in the world makes such a step: a thing that gains and loses in equal parts, where what it has gained
+  makes the next of its kind less likely. A grain of dust in space is one, met by electrons and ions. It keeps one
+  of two at each arrival, goes one step, always the same, toward where the two come alike, and keeps nothing else.
+  Its answer comes by shares and is not a sharp read; one step the size of the thing's own move still does as well
+  as the whole record. What keeps one place of the K sharply, act after act, stays open.** Answers what R1845 left
+  open, for an answer by shares. The grain's law is paint and no support for the stage. `plans/world-step.md`,
+  `runs/world-step/check.py`. No new number (R1698).
 - **R1845** (25 Dec 2026; Tom, of the wording offered: "yes, record the ruling and simplify the first page"). **Of a
   thing that moves between reads the whole record is not needed. Home goes one step toward the kept place at each
   read, the step as large as the thing's own move, and that tells it as closely as the whole record would. The
@@ -14706,6 +14714,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **The last three sources from memory looked up** (25 Dec 2026; Tom: "yes, look up the other sources"): Rokhlin 1961,
   Kramers 1940 and the ratio of two correlated normals. All hold; the first two are worded as the source has them, and
   the third now says "of one size" (`plans/references-check.md`, its last section).
+- **R1846 recorded** (25 Dec 2026; Tom: "yes, record the ruling and add the grain to section 5"): *Reads and Writes*
+  §5 "A grain of dust", new; "How much of the record is enough", the open question on the next read and the first
+  page's row "The last place alone kept" point to it; C5.37 new; the state page; R1845's line in the rules files.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
