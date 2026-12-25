@@ -1123,3 +1123,8 @@ measured result changed and no new number (R1698).*
 half-wave plate in one way, and says what another meeting gives ("The meeting counts too", new; the fourth party in a
 paragraph of its own). Found in reading over the check behind R1839 (Tom: "yes"). C15.28 added. No ruling, no measured
 point changed, no new number (R1698).*
+
+*25 December 2026: R1840 (Tom, of the wording offered: "yes, record the ruling and add it to section 2"). §2 "One read
+between any two", new: that any two places have at least one read has to be put in, and it is enough said of near
+places. A row of the first page's table and a pointer there; C2.29 added. No result changed and no new number
+(R1698).*

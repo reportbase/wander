@@ -42,8 +42,9 @@ is in the sections named.
 **Put in for the read.** Two things (R1819, R1826 to R1830).
 
 1. *A third is possible.* There is relation a and relation b, and every way they stand, without a gap, told by one
-   number, b/a (§2, "One number"; R1837). Any two places have one read between them, and reads join and cross without
-   a jump. No read holds a third; one only has to be possible (§2; R1739, R1742, R1817, R1826).
+   number, b/a (§2, "One number"; R1837). Any two places have one read between them (§2, "One read between any two";
+   R1840), and reads join and cross without a jump. No read holds a third; one only has to be possible (§2; R1739,
+   R1742, R1817, R1826).
 2. *K places.* Each read has a finite number K of places of its own, 2 or more, that hold it whole. One move of the
    whole relation space, which takes reads to reads, takes every place of the read to its next. From any home, K steps
    come to another place, the one that lies *across*, and K more come home. Moves carry a read's places along (§2,
@@ -124,6 +125,7 @@ is worked out, and what is open. The open cells are where to push.
 | **K places that do not end at what lies across**, so that a home has more than one place across on a read, or, for a pair alone, a ring closed by more than a renaming | 1/(1 + αs + s²), α above −2. Each has K like places and its median at the nexus. α = 2 is two buckets, flat on the chord; above 2 is a boost. | §2, "One premise in place of two"; §3, "A renaming in place of the peak"; exact | With three members alike, α is their reach ℓ apart: 2 cos ℓ on a stage bent like a ball, 2 on a flat one, 2 cosh ℓ on one bent like a saddle (§2, "One premise in place of two"). α is also twice how far a and b are the same stuff (§3, "What α is"). That K places on every read give the rest for the whole relation space rests on two theorems of Salzmann's and an argument between them that no mathematician has read (§2, "The K places in place of the clause", "Crossing names the ratios"). With K places that hold them on some reads and not on others there is one more kind, a band with a half twist: three members alike are on it for α between −2 and −1, its closed reads keep the Cauchy, and its open ones have no K places that hold them (§2, "The read on the twisted band"). A kept place's own two ends, read as a pair, are such: α is √2 at K = 2 and nears 2 as K grows (§5, "What the next read is"). Open: what else between 0 and 2 would be. Between −2 and 2 it is the positive side of the ratio of two correlated normals, α = −2ρ (classical, from memory), so a paint can have it. |
 | **Moves that keep the weight alone**, and need not take reads to reads | Each read between members still has its K places, the K steps still change only the names, and the even weight can still be kept everywhere. Nearness goes: near places fly apart. | §2, "What a move has to keep"; computed at K = 2 | Whether steps that do take reads to reads could do so on some other plane of reads, if nothing were said of what lies across. With it said, none can (§2, "Crossing names the ratios"). |
 | **Two numbers to say how a and b stand**, and not one | A read like the surface of a ball: its places are no ring, and home does not cut it in two, so there is no side to count. One step can still come to what lies across, but there are no K places for K of 2 or more, since some place is always home after two goes. | §2, "One number" (R1837); exact, classical | Nothing here. All the states of a spin take two numbers; with the phase held they are rings of one, and a and b stand on many (§13; R1839). |
+| **No read between most places**, near ones among them | Reads in three directions only, on a ring of rings. Each has its K places at every K, and a, b and c can each lie across from the others. What lies across from a home is three places and no read; no mixture, no Cauchy. | §2, "One read between any two" (R1840); exact | None seen. Said of near places alone the clause gives all the rest, by an argument no mathematician has read. |
 | **No side counted**, with three members | The triangle of a, b and c with none negative. It has no K places alike, and two reads need not cross in it. Each pair can still be read by itself, by mixture and the change of names, and keeps its Cauchy; that no place is preferred, nearness and mixture no longer come out. | §2, "Which side each stands on"; exact | None seen. |
 | **Places not all alike** | Any density the exchange keeps. The nexus is still its median. | §2 (R1686); exact | What sets one, if a thing has it. |
 | **One K only**, no other and no cycle, of a pair alone | The K edges, and nothing between them. A density can agree with the Cauchy at K = 2, 4 and 8 and part from it at 3, 5 and 16. | `runs/one-page/drop.py`; exact | None seen: that a third is possible closes it (§2, "One premise in place of two"), and so does the cycle repeating by the handover (§5). |
@@ -844,6 +846,28 @@ in it besides their sizes, and is not a relation space of this kind. Hold the ph
 its K places; so a spin's a and b stand on many rings, and the sizes alone do not say which (§13; R1839). Checked on
 random places (`plans/clauses.md`, `runs/clauses/check.py`). The pieces are classical; that K of 2 or more is what
 leaves the ratio one number was not searched for.
+
+*One read between any two* (R1840). That any two places have one read between them says two things. That there is
+never more than one is needed for a, b and c each to lie across from the others: on a ball with opposite places told
+apart, two such places have endlessly many. That there is always at least one has to be put in too. Take a ring of
+rings (in standard words, a torus), and let its reads be the rings in three directions only: along the one, along the
+other, and along both at once. Every read is a ring told by one number and has its K places for every K, each step a
+shift of the whole. No two places have more than one read. A third is possible, a, b and c can each lie across from
+the others, and no place or member is preferred. But from a home only three reads go out, and most places have none
+with it. What lies across from a home is three places and not a read, two reads in one direction never cross, and
+there is no mixture and no Cauchy.
+
+It is enough to say it of near places. Let every place have some room round it in which any two places have a read
+between them, and let no two places anywhere have more than one. The K places close every read into a ring. Then the
+places a home is joined to leave no edge out, since the reads that go out from it hold all their limits; and each of
+them has room round it that is joined as well, since the reads of the home and those of a place near by cross, and
+tell two numbers. The places are in one piece, so they are all joined to it. This takes the relation space of three
+members to be a surface with no edge, and crossing without a jump to say that where two reads cross, reads near them
+cross near by. Both parts are used: a flat stage with a bite taken out of it has open reads, and places either side of
+the bite with none between them. It is a clause made smaller and not one saved, so the first page keeps its plain
+words. The example is exact; the argument is on paper, read for a break by a second Claude, who found a gap in one
+step, since mended, and by no mathematician. Two web searches did not find it stated (`plans/near-places.md`,
+`runs/near-places/check.py`).
 
 **One function, two uses.** The classical Cauchy is the baseline: every fact and number here agrees with it, and a
 statement that did not would be a fault (R1699). Classical statistics takes the Cauchy as a write, the law of a record:
