@@ -2246,7 +2246,7 @@ each then tell 6 bits at most, and n bits need 2ⁿ/4 goes or more. With what is
 reads of one go do it. For sixteen bits that is 15 reads and 15 goes, against 16,384 goes with homes spread
 beforehand, or 15 reads and 32,767 goes with the waits doubled. So waiting saves reads, and only what is kept, setting
 the next home, saves both. The home has then to be placed as finely as the thing is to be told. What could place it,
-though no finer than one read, is the next passage's (R1833).
+though no finer than one read, is in "A home that is drawn", below (R1833).
 
 *The stretch in the world.* A thing that meets its like is related with itself, (a, b) going to (a² − b², 2ab).
 Machines built on that do the doubling at every cycle, near enough, whether or not anything is kept (Kuznetsov 2005,
@@ -2256,6 +2256,51 @@ stretch is uneven, so the even weight is not kept.
 
 *Fair bits do not show what is read.* Let each act of such a machine be knocked by about e. Its first place is told to
 a little short of log₂ 1/e bits, and every later act still leaves a fair bit, but of the knocks and not of the thing.
+
+**A swing read so** (R1832, R1836, R1864). What a kept place saves can be tried on a measured thing. A swing's height
+and rate go round the read's ring once a crossing of its middle, so home can stay at the middle of the path, and
+waiting does the turning. Take K = 2 and eight reads, and let each wait be a crossing and as much more or less as
+brings the middle of what the kept places leave to home. On a made swing that never dies down, its pace known, that
+leaves one place of 512 right round. With the waits set beforehand, whatever they are, no more than 32 can be told
+apart (exact; `runs/swing-byte/check.py`). So the swing turns by itself, and it is the keeping that tells it so
+finely.
+
+*The pace.* A measured swing gives no pace, so one has to be taken from its own crossings, and every wait is reckoned
+by it. If home is a little off the middle, crossings go long and short by turns, and a pace taken from the last one
+carries that into every wait after. Over two crossings, there and back, the long and the short cancel. That was
+foretold of thirteen string pendulums seen by a camera, none swinging over 19 degrees, with home where an app had put
+it (de Souza, Maia and de Andrade 2025), and it stands. By the pace of one crossing the middle miss is 28 places of
+the 512, there and back 5.5, and over three crossings 13, which is a longer timing but an odd one.
+
+*Home.* With the pace taken there and back, keeping tells the place more closely than waits set beforehand by the same
+pace, but only while home is nearly right. The middle miss, in places of 512, home's error given as a part of how wide
+it swings to a side; the crane's pace is by the last there-and-back, the pendulums' by the last five:
+
+| The swing | Home off by | Kept | Set beforehand |
+| --- | --- | --- | --- |
+| A load under a crane, six reads, 8 to 20 degrees | about 1/350 | 1.5 | 5.5 |
+| | 1/20, on purpose | 6.7 | 6.2 |
+| The same, 3 to 8 degrees | about 1/250 | 3.7 | 5.9 |
+| | 1/20, on purpose | 7.4 | 7.0 |
+| String pendulums, eight reads | under 1/20, seven of them | 2.8 | 4.4 |
+| | more, to about 1/5, six of them | 8.3 | 7.4 |
+
+The crane is AlSaibie, Alfares and Alhazza's (2026). That keeping does better with home right was foretold of its
+narrower swings, and of the thirteen pendulums taken together, where it stands at 0.82 of the other's miss. The split
+of the pendulums by how far home is off was made after the fact. But a perfect swing, its pace known, gives the same
+limit: at eight reads keeping stops doing better with home 4 to 5 hundredths off, and at six the two are nearly level
+from there to a tenth (computed; `runs/swb/home_off.py`). And with home put right, by a line known only from the whole
+swing, keeping does better in all twelve of the pendulums that have room for the reads. So it is home that sets the
+limit, and not the camera. Each wait set by a kept place is reckoned from home, so a home that is off comes back at
+every read. The pace asks for no middle, and the reads do.
+
+*What it leaves out.* No measured swing has given a whole byte. Its pace changes as it dies down: one read from 142
+degrees down (Kaheman and others 2022), by the pace of its last crossing, has the first 3 bits of 8 right at least
+half the time while it swings past 90 degrees, and the first 6 from 20 degrees to 8. No other from past 90 has been
+read. The reads were made afterward on recordings and are bookkeeping about them, not writes (R1746), and what in the
+world would set a wait by the place kept is not said. The usual account of a clock and an uneven beat gives every
+figure here. So none of it speaks for the series over that account, and no number is the series' own (R1698;
+`plans/swb-plan.md`).
 
 **A home that is drawn** (R1833). What keeps a place and what puts the next home there can be one thing, though only
 as finely as one read and with no jump. Say home is where something stands that yields to a push toward the thing, as
@@ -6054,6 +6099,8 @@ order, the map from the records and the checklist of what must survive are in `p
   systems. *Proceedings of the 41st IEEE Conference on Decision and Control*. (A search's summary only.)
 - Aldajani, M. A. and Sayed, A. H. (2001). A stable adaptive structure for delta modulation with improved performance.
   *Proceedings of ICASSP 2001*, 2621–2624. (Read.)
+- AlSaibie, A., Alfares, M. and Alhazza, K. (2026). *Experimental data: nonlinearity-compensating shapers for a damped
+  overhead crane*. Zenodo, doi:10.5281/zenodo.23877854. (The data read.)
 - Andersen, K. H., Abel, M., Krug, J., Ellegaard, C., Søndergaard, L. R. and Udesen, J. (2002). Pattern dynamics of
   vortex ripples in sand: nonlinear modeling and experimental validation. arXiv:cond-mat/0201529. (Read in part.)
 - Auradou, H., Drazer, G., Boschan, A., Hulin, J. P. and Koplik, J. (2006). Flow channeling in a single fracture
@@ -6066,6 +6113,8 @@ order, the map from the records and the checklist of what must survive are in `p
   rings with two order parameters. *Physical Review Letters* 97, 237002. (Opened as arXiv cond-mat/0608287.)
 - Chin, W., Jung, P. and Markowsky, G. (2019). A note on invariance of the Cauchy and related distributions
   (arXiv:1908.04006).
+- de Souza, M. P. M., Maia, J. G. and de Andrade, L. N. (2025). Pendulum Tracker – SimuFísica: a web-based tool for
+  real-time measurement of oscillatory motion. arXiv:2506.07301. (Read; the data, doi:10.5281/zenodo.15569631.)
 - Elias, P. (1975). Universal codeword sets and representations of the integers. *IEEE Transactions on Information
   Theory* 21(2), 194–203. (Not opened.)
 - Fort, E., Eddi, A., Boudaoud, A., Moukhtar, J. and Couder, Y. (2010). Path-memory induced quantization of classical
@@ -6081,6 +6130,8 @@ order, the map from the records and the checklist of what must survive are in `p
   109(9), 796–805. (The paper not opened; volume and pages checked, its result as later papers give it.)
 - Jones, O. D. and Shen, Y. (2004). Estimating the Hurst index of a self-similar process via the crossing tree. *IEEE
   Signal Processing Letters* 11(4), 416–419. (As a later paper gives it.)
+- Kaheman, K., Fasel, U., Bramburger, J. J., Strom, B., Kutz, J. N. and Brunton, S. L. (2022). The experimental
+  multi-arm pendulum on a cart. arXiv:2205.06231. (The data read, doi:10.5281/zenodo.6633719.)
 - Kieffer, J. C. (1982). Stochastic stability for feedback quantization schemes. *IEEE Transactions on Information
   Theory* 28(2), 248–254. (The abstract read.)
 - Lange, L. (1885). Ueber das Beharrungsgesetz. *Berichte der Königlich Sächsischen Gesellschaft der Wissenschaften,

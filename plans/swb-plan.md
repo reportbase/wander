@@ -588,3 +588,7 @@ first one merged. This is the one thing the second had that it does not.
 other. Keeping then misses less than waits set beforehand in all twelve that have room, 2.3 against 4.3 places of 512. The five of them that
 had lost from the app's zero all win. So what cost them was home and not the camera, as the perfect swing had said. The even line is known only from the
 whole swing, so this is a floor and no way of reading.
+
+**In the paper** (25 December 2026; Tom: "yes, add the passage to section 5"): *Reads and Writes* §5 "A swing read so", C5.58 and
+C5.59, from runs 1, 3 and 5. Its crane figures are for the swings that could be read both ways (34 and 44), so the narrower ones miss by 3.7 and 7.4
+and not run 5's 3.4 and 7.3, which are over all 66.
