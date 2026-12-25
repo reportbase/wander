@@ -114,7 +114,8 @@ it is exact or classical.
 2. *A next read.* Home goes a step toward that place for the next read. So there is a cycle. The step is home's, and
    not one of the K.
 3. *The step.* Each step is half way between the last step and the most the thing can move between reads. That most is
-   the thing's, and is put in with it.
+   the thing's, and is put in with it. Two shares, which have no size, can stand in its place, at some cost (§5, "What
+   could fit the step"; R1852).
 
 Say first that the place it is in is kept for certain. For a thing that holds still, then, the steps halve, and each
 further read of a pair leaves one bit, whatever K is. For one that moves they settle at its own move. Home and its
@@ -1846,12 +1847,13 @@ from one that moves.
 places leave the thing within a width W, with home at the middle. The next middle is W/4 away, and W goes to W/2 + 2m.
 So the step s is W/4, and the next one is (s + m)/2: *each step is half way between the last step and the most the
 thing can move*. After a first read, which leaves one slot with home put at its middle, the first step is (1 + 2m)/4.
-Where m is nothing the steps halve, and where it is not they settle at m. By this rule home stands at the middle of all
-the record tells, at every read (exact, for m up to a half). It is as quick as the record, too: at m = 1/1024 it comes
-within 3m in 10 reads after the first, where a fixed step may take 512 to come up with the thing. So home and its last step hold what
-is needed, and the record can be dropped with nothing stretched. The last step is what says which act it is (R1836). m
-is put in as before. For a thing that wanders with no most, the rule comes to the one step above. It is close to
-searching by halves, and was not searched for (`runs/one-step/check.py`, on streams made for it; `plans/one-step.md`).
+Where m is nothing the steps halve, and where it is not they settle at m. By this rule home stands at the middle of
+all the record tells, at every read (exact, for m up to a half). It is as quick as the record, too: at m = 1/1024 it
+comes within 3m in 10 reads after the first, where a fixed step may take 512 to come up with the thing. So home and
+its last step hold what is needed, and the record can be dropped with nothing stretched. The last step is what says
+which act it is (R1836). m is put in as before, though it can be fitted (below; R1852). For a thing that wanders with
+no most, the rule comes to the one step above. It is close to searching by halves, and was not searched for
+(`runs/one-step/check.py`, on streams made for it; `plans/one-step.md`).
 
 *What it costs, and what is not shown.* The size of the step is one number, the stream's. The whole record needs it
 too, to say how far old places are out of date. From the first kept place a fixed step may take 1/(2m) reads to come
@@ -1861,6 +1863,32 @@ nothing of the next read. What in the world makes such a step is in "A grain of 
 fixed step is the up-and-down method (Dixon and Mood 1948) and delta modulation; that it equals the whole record was
 not found stated, on one search (`runs/moving-record/check.py`; `plans/moving-record.md`). The streams were made for
 it and are no evidence about the world.
+
+*What could fit the step* (R1852). How large the thing's move is need not be put in. For the step to be right for a
+slow thing and a fast one alike, home can have no step size of its own. So either its step changes by shares of
+itself, or its size comes from the thing. *Two kept places in a row* can tell it. If the thing outruns home, home
+keeps finding it on the same side, and if the steps are too large, the side turns each time. So let the step grow by a
+share when the side is the same as the last, and shrink by a share when it turns. Up by 1.33 and down to 0.7, home
+keeps 1.44 of the thing's moves off, where the best step, told, keeps 1.26, and that is so for a move of 1/16 of a
+slot and of 1/4096 (computed, at K = 2). Let the move grow sixteen times, and home is settled again in about forty
+reads. What is kept is one thing more, the last side. What is put in is the two shares, which have no size, and up
+times down has to be under one, or home may run away. For a thing that holds still the same rule closes in without
+end, but by 0.13 of a bit a read on the mean, and unevenly, where halving leaves one. This is adaptive delta
+modulation (Jayant 1970, as described in Dandach, Dasgupta and Anderson 2011, read in part), and nothing in the world,
+not made by people and not living, was found that does it.
+
+*Or the thing gives the size.* Say home is a thing of the same kind as the one it follows. If the one goes by hops of
+m, so does its like, and the step is right because the two are alike. With an answer by shares ("A grain of dust",
+below) that is the best such a home can do. How strongly it leans to the thing is still put in, and it keeps no closer
+than that gives. Two atoms of one kind on the face of a crystal are the case to think of: both hop by the crystal's
+own spacing, and such pairs do act on each other at a distance (Fink and Ehrlich 1992, the abstract). That their hops
+lean by it is expected, and was not looked up. Or say each read parts a piece at its middle and keeps the half the
+thing is in, and between reads the thing pushes along any end it meets. The piece then always holds the thing and
+settles at about 0.59 of its move, with nothing told and no shares put in, and its middle is 0.32 of a move from the
+thing, where sides alone, by the step m, give 0.77 (computed). It does better because it is more than a read: a pushed
+end keeps how far the thing has gone. Nothing was found that parts a piece at its middle again and again with the
+thing loose in it. The streams were made for it and are no evidence about the world (`runs/fit-step/check.py`;
+`plans/fit-step.md`).
 
 **A turn gone through again** (R1832). No move stretches a place, but a turn can be gone through more than once. Say
 something turns by t at each go, alike every time, and begins at a known home. After K goes it stands at t ⊕ t ⊕ … ⊕
@@ -2017,7 +2045,8 @@ reading as a cycle was not searched for (`runs/halving-world/check.py`, on layer
 *For a thing that moves* none is found, though each half of the rule is met by itself. Two like things that share
 evenly, one holding s and one m, come to (s + m)/2, which is the step. And a piece that grows by m at each end between
 acts, and parts at its middle, settles at the rule's widths and always holds a thing that moves by no more than m
-(exact). What would make a piece grow by just as much as the thing in it can move is not known.
+(exact). The thing itself could make it grow, by pushing on the ends ("What could fit the step", above; R1852), but
+nothing was found where that and the parting go together.
 
 What keeps a place in general stays open (R1713). The passages before the grain were checked in fractions, in symbols
 and by simulation (`runs/next-read/check.py`, `runs/stretch/check.py`, `runs/next-home/check.py`, `runs/ridge/check.py`,
@@ -5305,12 +5334,13 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
 - *What makes the next read start from what is kept* (§5; R1831, R1836, R1845), by a step of home's, each half way
   between the last and the most the thing can move (R1847), or by the handover, which is a stretch. A thing that gains
   and loses in equal parts makes a step that is always the same, as a grain of dust in space does, by an answer that
-  comes by shares (R1846). A layer of rock that breaks at its middle does it sharply, one of two kept, for
-  a thing that holds still, until its pieces are too short to break (R1849). What would take each step half way to the
-  own move of a thing that moves is not known, though a sharp answer is not wanted there (R1848). A cycle needs it as much as the keeping. One thing can do
-  both, a home that is drawn to the thing (§5; R1833), but only as deep as one read, and with no place of the K kept
-  at each act. Something falling from a ridge keeps one of the K, but once, and it has to be set there finely (§5;
-  R1835).
+  comes by shares (R1846). A layer of rock that breaks at its middle does it sharply, one of two kept, for a thing
+  that holds still, until its pieces are too short to break (R1849). A thing that moves can have its own move told by
+  two kept places in a row, or give it by being of home's kind or by pushing on the ends of its piece, but none of
+  these was found whole in the world (R1852). A sharp answer is not wanted there (R1848). A cycle needs such a step as
+  much as the keeping. One thing can do both, a home that is drawn to the thing (§5; R1833), but only as deep as one read, and
+  with no place of the K kept at each act. Something falling from a ridge keeps one of the K, but once, and it has to
+  be set there finely (§5; R1835).
 - *What sets K for a thing* (R1659), *and what would set a tick* (§15; R1698). Until one of them is named, by routes
   physics does not already tie for K (R1802, R1805), the cycle predicts nothing of its own. The second is two questions
   (§11; R1788). What makes acts even is a part that comes back, or many meetings counted, and nothing in a cycle; what

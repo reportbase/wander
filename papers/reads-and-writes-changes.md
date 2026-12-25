@@ -1278,3 +1278,9 @@ state page is unchanged: no premise, limit or item for Tom moved. No new number 
 loss throughout, its standard name. §4's "J, the read's distortion", "J in an aggregate" and "J and the count of
 facings" are now "The quantization loss", "The loss in an aggregate" and "The loss and the count of facings". No
 claim, premise or limit moved.*
+
+*25 December 2026: R1852 (Tom: "yes"). §5 "What could fit the step", new, two paragraphs: a moving thing's own move
+need not be put in as a size, since two kept places in a row can fit the step, or home can be of the thing's kind, or
+the thing can push on the ends of its piece. The first page names the two shares that can stand in its place; the end
+of "A layer that breaks" and the Closing's line on the next read follow. C5.41 added. A swap of one thing put in for
+another, not a saving; no new number (R1698).*

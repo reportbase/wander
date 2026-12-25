@@ -90,14 +90,15 @@ does not close up or give way, and nothing is loose in it.
   there the answer leans.
 - No number here is new (R1698), and that this is a way to think of two atoms as a cycle was not searched for (R1806).
 
-## A wording offered as R1851
+## Ruled: R1852
+
+25 December 2026 (Tom: "yes"). R1851 was taken meanwhile by another ruling.
 
 > The size of a moving thing's own move need not be put in. Two kept places in a row tell it: let the step grow by a
 > share when the side kept is the same as the last, and shrink by a share when it turns. Home then keeps about a
 > seventh farther off than with the best step, for a slow thing and a fast one alike. What is put in is two shares,
-> which have no size. Or home is a thing of the same kind as the one it follows, and has the same step because of that,
-> with its lean put in. Or the thing pushes on the ends of the piece it is in. Never say that any of these has been found
+> which have no size. Or home is a thing of the same kind as the one it follows, and has the same step because of
+> that, with its lean put in. Or the thing pushes on the ends of the piece it is in. None of these has been found
 > whole in the world: two atoms on a crystal are the nearest, and their answer comes by shares.
 
-It would go in §5 after "One rule for the step" (R1847), and R1849's last line, that what makes a piece grow is not
-known, would point to the third.
+It is in *Reads and Writes* §5, "What could fit the step", after "One rule for the step".
