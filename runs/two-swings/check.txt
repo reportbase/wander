@@ -1,0 +1,24 @@
+How far the sum has left the third swing at most, as a part of how wide that swing goes, by crossings 1, 2, 4, 8, 12
+  the pull            wide    a : b
+  in proportion       60°   0.75 : 0.25   0.000  0.000  0.000  0.000  0.000
+  in proportion       60°   0.50 : 0.50   0.000  0.000  0.000  0.000  0.000
+  as a real swing's   10°   0.75 : 0.25   0.001  0.003  0.008  0.017  0.026
+  as a real swing's   10°   0.50 : 0.50   0.003  0.005  0.011  0.023  0.035
+  as a real swing's   30°   0.75 : 0.25   0.013  0.031  0.071  0.153  0.234
+  as a real swing's   30°   0.50 : 0.50   0.023  0.049  0.103  0.212  0.320
+  as a real swing's   60°   0.75 : 0.25   0.052  0.128  0.296  0.620  0.868
+  as a real swing's   60°   0.50 : 0.50   0.097  0.206  0.428  0.753  1.155
+  as a real swing's   90°   0.75 : 0.25   0.122  0.308  0.663  1.260  1.688
+  as a real swing's   90°   0.50 : 0.50   0.237  0.489  0.780  1.634  1.992
+  as the cube         60°   0.75 : 0.25   0.481  1.045  1.934  1.133  1.440
+  as the cube         60°   0.50 : 0.50   0.649  1.298  1.759  0.331  1.778
+
+The page's figure: shares kept on, all 17 shares and 12 crossings together (1 is every square full)
+  even   10°  1.0000
+  even   90°  1.0000
+  real   10°  0.9883
+  real   30°  0.8938
+  real   60°  0.5960
+  real   90°  0.3554
+  cube   10°  0.2596
+  cube   90°  0.2596

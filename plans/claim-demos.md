@@ -1,0 +1,77 @@
+# The paper's claims, shown
+
+25 December 2026. Tom, of `swing-byte.html`: "this is a really good demo.   we need show the claims of the paper with demos like this."
+
+The pages were listed by page and never by claim. This lists the claims of the paper's first page ("The model on one page") and
+what shows each. A demo shows what a claim says and what goes when a part of it is taken away. It is never evidence, and no ruling.
+
+## What that demo has that most do not
+
+1. It is of something everyone knows, a swing.
+2. Something of yours goes in, a number.
+3. It comes out right or wrong, and you see which at a glance.
+4. One button takes away one thing the claim rests on, and it breaks as the paper says it would.
+5. A figure tries every case at once, all 256, and not only the one you put in.
+
+Most of the others draw a state truly, with nothing at stake. The paper has the list of things to take away already: the first
+page's table, "To explore it, drop one thing". So a claim's demo is a row or two of that table with a button. The standing rule
+holds: title, controls and figures, no text.
+
+## The first page, claim by claim
+
+| The claim | What shows it | Does it break when a part is taken away? |
+| --- | --- | --- |
+| **Put in 1.** A third is possible; of a pair, every mixture of a and b is again a way they stand | `two-swings.html`, new today | yes: a pull that is not in proportion |
+| **Put in 2.** K places, alike, on every read | `swing.html`, `k-capacity.html`, `k-chord.html` | no. **To make, 3** |
+| **Put in 3.** The write: a place kept, home gone to its middle, the next places no wider than that step | `follow.html`; `no-end.html` for a slider | in part: K held beside it. The step rule itself cannot be broken there. **To make, 2** |
+| **Put in 4.** The 1 is a length | nothing in Part I | **To make, 1** |
+| What lies across; any two reads cross in one place | nothing | **To make, 5** |
+| No place is preferred | `any-centre.html` | yes: the two buckets' rule |
+| No member is preferred, and neither has a size | `tipping.html`, `plank.html`, both sides made ten times as large | no |
+| The nexus | `plank.html`: gravity finds it, or two gases do | no |
+| Mixture | `two-swings.html` | yes |
+| The turn, and the ring the K places make | `join.html` | no |
+| The density, and no other | `any-centre.html`, `swing.html` | in part: with "To make, 3" |
+| The bit | `swing-byte.html` | yes: the same wait every time; home off the middle |
+| The quantization loss | nothing by itself (`nested-levels.html` and `snap-path.html` use it) | **To make, 4** |
+| The rest is paint | `join.html`, `k-chord.html`, `compare.html`: the paint swapped, the places the same | the claim is that nothing breaks |
+
+## To make, in the order proposed
+
+1. **Draw it, and read it back** (put in 4; R1784, R1786, R1766, R1613). You draw a path. Only how each piece stands to the one
+   before is kept. It comes back, but turned any way, in any place, at any size and in either of a mirror's two, and all of them leave the same
+   record. Give the 1 a length and it has one size; give it a wrong one and every amount is off by the same factor, with the shape as
+   it was. Taken away: the length; the key.
+2. **The write, broken** (put in 3; R1857, R1860, R1862), a control on `follow.html`: the next places half as wide as home's last
+   step, as wide, or twice as wide. At twice a thing that holds still need never be closed in on, and with K the nearest whole
+   number it stays at 2 from about 1.6 on.
+3. **Places cut another way** (put in 2; R1850), a control on `swing.html`: the K places cut even along the path, or by a density that agrees with the
+   Cauchy at some K and not at others, with a count of how long the swing is in each. Only the one cut keeps them level at every K.
+4. **What a coarse read misses** (R1804, R1853): two reads of one nexus moved a little, one of K places and one of far more, and how many
+   more looks the coarse one needs to tell it as well: 1.23 times as many at K = 2, by the loss of 0.189.
+5. **Two reads cross once** (R1827, R1830): three members, each across from the others, any two reads carried on until they come
+   home, and the one place they cross; with the part where none is negative alone, two reads need not cross.
+
+## 1. Two swings make a swing (`two-swings.html`)
+
+**What it shows.** Two swings alike, a quarter of the way round apart: the blue one let go from its top, all height, the red one
+sent through the middle, all rate. The slider takes a share of each, a + b = 1. The two parts are laid end to end from the middle, and where the
+red one ends is their sum. A third swing is let go once with the height and the rate the sum had then, and left alone.
+
+- **Its pull in proportion to its height:** the sum stays on the third swing for good, whatever the shares and however wide. Exact,
+  and classical (superposition).
+- **As a real swing's:** the sum leaves it, slowly while the swing is narrow and quickly when it is wide. Half and half, by the
+  twelfth crossing it is off by 0.035 of the third swing's own width at 10 degrees, 0.32 at 30, and 1.16 at 60.
+- **As the cube of its height:** it leaves within the first crossing, by 0.65, and the width changes nothing. It comes near again at times, for a
+  crossing, as two paces of their own will.
+
+The squares try 17 shares over 12 crossings: a square is as full as the sum is still on the third swing. All of them are full in
+proportion. Together they are 0.988, 0.894, 0.596 and 0.355 full for a real swing at 10, 30, 60 and 90 degrees, and 0.260 for the cube at any width.
+All a and all b are swings by themselves, so the first row and the last stay full.
+
+**What it does not show.** How a swing moves is its own affair, the paint's (R1636, R1695), and a read lays its places over any of
+the three. So this shows what mixture is, and a pair without it. It says nothing for or against mixture in a read (the paper's §2, "Which pairs
+a third could join"; C2.20; `plans/swing-third.md`).
+
+**Checked.** `runs/two-swings/check.py` works the same from the known formulas (elliptic functions) where the page goes by steps. The sixty
+distances and eight totals printed are alike to every place printed. `npm test` was not run.
