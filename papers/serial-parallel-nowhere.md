@@ -15282,6 +15282,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   out falls from 6.7 and 7.3 to 1.8 and 3.6. Killed in part: home moved once, 8 of 12, the middle itself wandering by a degree
   or more; moved afresh before each byte, 12 of 12, after the fact. The one unopened swing is void by a hair (home off by 0.059,
   0.06 wanted). Clockmakers put a clock in beat so. No ruling, nothing in the paper, no new number.
+- **SWB run 6, a bridge deck in a wind tunnel** (25 Dec 2026; Tom: "yes, look for new recordings and plan the test", then "yes" to running it;
+  `plans/swb-plan.md`, `runs/swb/run6.txt`). Waits by how long each side of home lasted, said beforehand of sixty swings nobody had opened (Martínez-López and others, Zenodo
+  20377039). V2 killed by a hair: home a fifth off still costs 1.75 times the miss of home not off, 1.7 at most foretold. V1, V3, V4, V5 stand: it is 0.30 of the miss with the sides taken
+  alike, and keeping does better on 19 of 20 with home out to a tenth and 10 of 20 at a fifth. After the fact: a swing that dies down has its long side longer still the next time. §5's "the reads ask for no middle" is too strong; new
+  wording put to Tom. No ruling, no new number.
 - **What the reads ask of home, corrected in the paper** (25 Dec 2026; Tom: "yes, make the correction to section 5"). *Reads and Writes*
   §5 "A swing read so" ended on the pace asking for no middle and the reads needing one. That is so only of a reader that takes both
   sides of home to last alike; it now says the reads ask only for how long each side lasts. C5.59 and the state page follow. No

@@ -768,3 +768,46 @@ helped there, but most from 45 to 20, and in still air it cost the narrow swings
 - *Each reader takes something to be the same next time,* every crossing, every round, each side, or how the round changes, and no place kept says which will be.
 
 **What is left.** Run 1's arm has been read many times here, so its last column is no finding. Said beforehand, it would go to a swing from past 90 degrees that nobody has opened.
+
+### Run 6, run (25 December 2026; Tom: "yes"; `runs/swb/run6.txt`)
+
+The second deck was fetched after the plan was merged and its md5 is the archive's (sha256 b740a17acc63f55e54f55eb8596b71b1dcafbe555694ed35c2540061be26f7a1). The script ran as merged. Nothing is void.
+
+**V2 is killed, by a hair. The other four stand.**
+
+| | Asked | Found | |
+| --- | --- | --- | --- |
+| V1, both sides taken alike, home off by a fifth against not off | at least 1.8 | 4.84 | stands |
+| the same, kept against set beforehand | over 1 | 1.34 | |
+| V2, by the long and the short, home off by a fifth against not off | at most 1.7 | **1.75** | **killed** |
+| the same, against both sides taken alike | at most 0.6 | 0.30 | |
+| V3, by the long and the short, kept against set beforehand, the three homes put off | under 1 | 0.75 | stands |
+| V4, in the wind, by the long and the short against alike | at most 0.8 | 0.62 | stands |
+| V5, in the wind, home far off against near | at least 1.2 | 1.34 | stands |
+
+The miss in the calm, in places of 512, over the twenty swings:
+
+| Home put off by | Kept, both sides alike | Kept, by the long and the short | Beforehand, by the long and the short | Swings on which keeping wins, of 20 |
+| --- | --- | --- | --- | --- |
+| 0 | 4.0 | 3.4 | 5.1 | 18 |
+| 1/20 | 6.5 | 3.4 | 5.3 | 19 |
+| 1/10 | 9.9 | 4.1 | 6.2 | 19 |
+| 1/5 | 19.5 | 5.9 | 6.3 | 10 |
+
+*What it says.* Going by the long and the short takes away most of what a home that is off costs, and the limit moves from a twentieth of the width out past a tenth. It does not take the limit away. At a fifth
+keeping has next to nothing left over waits set beforehand. So "the reads ask for no middle, only for how long each side lasts" is too strong, and the plan says it comes out.
+
+**After the fact** (`run6_after.py`, `run6_after.txt`; both decks are opened by now, so none of this is a prediction met).
+- *Why.* On a swing that loses nothing, home a fifth off costs nothing, 0.2 places of 512 against 0.3. Let it only die down, with nothing else wrong, and it costs more the faster it dies: 2.1 places at 1 hundredth of the width a crossing, 6.3 at 3.5,
+  11.3 at 10. The width falls and home's distance off does not, so the long side is longer still the next time round. V5 said that of the wind, and the plan did not see that it holds in the calm too. The decks go the same way: the slowest to die down, the twist at the lowest speed, goes from 2.4 to 3.3, and the
+  fastest, the bounce at the next, from 5.6 to 11.2.
+- *How near it was.* With the twenty swings drawn again at random the ratio is between 1.55 and 1.96 nine times in ten, and over 1.7 in 57 of 100. So on which side of 1.7 it fell is chance. That it is over 1 is not. The first deck gives 1.28 to 1.81.
+- *What was wrong with the sizing.* The made swings said 0.98 to 1.22. They were rougher than the deck, 7.2 places with home not off against its 3.4, and roughness hid what home costs. The first deck's 1.52 showed it, and the line was put past that and not asked about.
+- *"Not off"* is half way between the last two tops. As a swing dies down that is itself a little off where it comes to rest, by half of what it loses in a crossing.
+
+**Put to Tom, and not in the paper yet.** In §5 "A swing read so" the last sentence of *Home*, "So the reads ask for no middle, only for how long each side lasts", comes out, and this goes in:
+
+> That is whole only for a swing that loses nothing. As one dies down, its long side is longer still the next time round. Said beforehand of a bridge deck let go on springs, the second of two (Martínez-López and others 2026), it was killed in part. With home off by a fifth the miss is 0.30 of
+> what it is with the two sides taken alike, but it is still 1.75 times the miss with home not off, and 1.7 at most was foretold. So the limit moves out, from a twentieth of the width to past a tenth, and does not go.
+
+C5.59 would follow. Whether a reader that also lets each round change as the last one did ("Four readers", above) does better is not said here: both decks are now opened, so they cannot test it.
