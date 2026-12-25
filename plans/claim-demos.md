@@ -2,7 +2,7 @@
 
 25 December 2026. Tom, of `swing-byte.html`: "this is a really good demo.   we need show the claims of the paper with demos like this."
 
-The pages were listed by page and never by claim. This lists the claims of the paper's first page ("The model on one page") and
+The pages were listed by page and never by claim. (Since the same day `demos.html` has them by claim too, in this order; Tom, asked whether to put them so: "yes, put the demos in order by claim".) This lists the claims of the paper's first page ("The model on one page") and
 what shows each. A demo shows what a claim says and what goes when a part of it is taken away. It is never evidence, and no ruling.
 
 ## What that demo has that most do not

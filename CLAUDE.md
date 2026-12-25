@@ -150,7 +150,7 @@ In brief (each in full in `docs/files.md`):
 - `flight.html`: **the corner in flight**
 - `pool-engine.js`: **the pool engine, shared with the games page**
 - `swarm-engine.js`: **the swarm engine, shared with the games page** (Shepherd; VSK's flock held as pairs)
-- `demos.html`: **the list of pages**
+- `demos.html`: **the list of pages**, the demos of *Reads and Writes* first and in the order of its claims (25 Dec 2026; Tom: "yes, put the demos in order by claim"); a new demo's card goes under the claim it shows
 - `essays.html`: **the essays' own page**
 - `papers/`: **the master copies of the owner's papers**
 - `runs/`: **every test's scripts and outputs, one folder a code**
