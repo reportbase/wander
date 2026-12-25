@@ -23,8 +23,10 @@ from the ones before, or home would have been put elsewhere. So the squares of i
 thing's moves do. And home keeps within some distance of the thing for good, so over many reads the two go equally
 far.
 
-At K = 2 one of two is kept, and with home alone kept a step is one size to either side. So that size is m, which is
-R1848's rule, and R1845's and R1846's under it. The rule did not need the lean, and it did not need K.
+At K = 2 one of two is kept, and with home alone kept a step is one size to either side. Such a home is not at the
+mean of all that is known, so its step does not follow from the above, and any fixed step settles. That m is its best
+size, in the sense of making the mean of d·g(d) least, is R1848's own rule. The mean square did not need the lean, and
+it did not need K.
 
 Computed at one sharp and sixteen leaning reads, m a tenth of the lean's width: 1.000 m each time, to a thousandth.
 
@@ -67,7 +69,8 @@ larger K takes away J and nothing else. By one photon's law at K = 2 the half th
 is 8/π² times π²/16.
 
 **J does not set home's step.** The step's mean square is m² whatever J is. J can only tell how far off home then
-stands, and weakly: of a thing that moves, how far off goes as the fourth root of what the answer fails to keep.
+stands, and weakly: of a thing that moves, how far off goes as one over the fourth root of what the answer keeps, for
+moves small against the lean.
 
 **In one case it is just J.** Say the answer leans as the Cauchy, and K places either side of home are laid evenly in
 that lean's own weight. Then what they miss is J, exactly, at every K. So home stands farther off by 5.4% at K = 2,
@@ -76,8 +79,9 @@ that lean's own weight. Then what they miss is J, exactly, at every K. So home s
 
 **In general it is not J.** J is of one read, with the thing as likely anywhere. In a cycle home is already near the
 thing, so what counts is how the lean falls close by home. By the side alone a bell misses 0.36, where J at K = 2 is
-0.19. A sharp read of a thing that moves half a slot or less keeps only the two slots next to home, so there J costs
-the cycle nothing past K = 2.
+0.19. A sharp read of a thing that moves half a slot or less keeps only the two slots next to home, so a home that
+sets its steps for itself gets nothing from a K past 2. (A home that goes to the middle of the place kept does: there
+the place's width is the step, `plans/j-write.md`.)
 
 ## What it does to R1848
 

@@ -35,11 +35,12 @@ that wanders by m between reads,
 > the mean of d · g(d) is (s + m²/s)/2, whatever the lean.
 
 The proof is one line. The square of d changes by −2s·d·g(d) + s² + m² on the mean, and in the long run by nothing. So
-the best step is s = m for every lean there is, and there the mean is m. R1845's rule for sharp reads and R1846's for
-answers by shares are this one rule.
+the step that makes this mean least is s = m for every lean there is, and there the mean is m. (That is one sense of
+best. By the mean square of d the best step is 1.05 m for a bell's move and 1.4 m for a thing that jumps one read in
+ten; checked 25 December 2026.) R1845's rule for sharp reads and R1846's for answers by shares are this one rule.
 
-And one step of m does as well as the whole record at every lean tried, from sharp to an answer that leans over thirty
-times the thing's own move:
+And one step of m does as well as the whole record, for a thing whose moves follow a bell, at every lean tried, from
+sharp to an answer that leans over thirty times the thing's own move:
 
 | How wide the lean is, in m | One step | The whole record |
 | --- | --- | --- |

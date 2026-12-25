@@ -1,0 +1,32 @@
+A. held at K = held at 2K x cos^2(home's step), the step pi/4K, from the middle of a place to the middle of either half
+   K = 2: held 0.810569   one halving 0.810569   all the steps still to come 0.810569
+   K = 3: held 0.911891   one halving 0.911891   all the steps still to come 0.911891
+   K = 4: held 0.949641   one halving 0.949641   all the steps still to come 0.949641
+   K = 8: held 0.987215   one halving 0.987215   all the steps still to come 0.987215
+B. held x pi^2, a number had with roots alone, on its way to pi^2 = 9.869604
+   K =  2: 8.000000  8
+   K =  3: 9.000000  9
+   K =  4: 9.372583  32 - 16*sqrt(2)
+   K =  6: 9.646171  72 - 36*sqrt(3)
+   K =  8: 9.743420  
+   K = 16: 9.837936  
+C. fine reads: J against the sum of the squares of the steps still to come, and the part of J the next halving takes
+   K =  2: J 0.1894305   sum 0.2056168   next halving takes 0.7342
+   K =  4: J 0.0503588   sum 0.0514042   next halving takes 0.7461
+   K = 16: J 0.0032086   sum 0.0032128   next halving takes 0.7498
+   K = 64: J 0.0002008   sum 0.0002008   next halving takes 0.7500
+D. the sides still untold are even and say nothing of each other: a million places, K = 2, the first six halvings
+   largest correlation of two sides 0.0033   means of cos: 'where in the place' 0.90030, its product 0.90032
+E. K = 2, home alone, one step s = m toward the side told, a bell's move m: missed before the next read, over M; and home at the middle of the place kept
+   m = 0.2: a step of m 1.568   middle of the place, K = 2: 5.64   K without end 1
+   m = 0.02: a step of m 1.590   middle of the place, K = 2: 474.48   K without end 1
+F. a thing that jumps by 0.2 one read in ten and else rests, K found with shares 1.5 up and down: K after 50, 100, 200 reads
+   ['3.3e+07', '3.7e+14', '2.6e+27']
+G. the balance of plans/j-write.md for small shares, J over M, by the law of moving (the root of its mean square 1)
+   bell               one place either side as beside home: width 0.688 J/M 0.0394   two: 0.0096
+   one size           one place either side as beside home: width 1.000 J/M 0.0833   two: 0.0208
+   even               one place either side as beside home: width 0.866 J/M 0.0625   two: 0.0156
+   falling off alike  one place either side as beside home: width 0.505 J/M 0.0213   two: 0.0051
+H. K = 2, sharp, one step s: the mean of d^2 against s, over that at s = m
+   a bell's move          0.9: 1.022  1: 1.000  1.05: 0.998  1.1: 1.001  1.2: 1.018  1.4: 1.088  1.6: 1.193
+   jumps one read in ten  0.9: 1.064  1: 1.000  1.05: 0.976  1.1: 0.956  1.2: 0.928  1.4: 0.907  1.6: 0.919
