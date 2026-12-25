@@ -13954,6 +13954,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The chain brought up to date a fifteenth time** (25 Dec 2026; Tom: "Update the chain"; `plans/written-levels.md`):
+  after BYT run 7; step 6 moved (a storm costs the cycle levels at once and the climb back takes the cycle's own time,
+  ten times as long at a tenth of the rate; outside a storm two stations drop alike, 0.67 and 0.71); a sentence offered
+  for *Reads and Writes* §4 "Whether K is too small is physics' to say", under R1810; held, not ruled; no paper text
+  changed.
 - **BYT run 7: why Boulder's slower read dropped a whole level** (25 Dec 2026; Tom: "Plan the Boulder test";
   predictions b57fd24; `plans/byt-plan.md`): V1 to V5 held. The 10 May 2024 storm, a daily range of 993 nT, took both
   rates at Boulder down to 7; the slower read needed ten times as long to climb back, and all its time at 8 or less
