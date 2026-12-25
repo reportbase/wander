@@ -1,3 +1,10 @@
+*`follow.html`, the write broken (25 Dec 2026, Tom, asked whether to build it next: "yes").* The second of the five in `plans/claim-demos.md`, for the third thing put in, whose clause is that the
+next read's places are no wider than the step home has just taken (R1862). The page had the half alone. Now the places can be half as wide as that step, as wide, or twice as wide. As wide still closes in, more slowly.
+At twice K never grows again, and home goes to and fro by half a place about a thing that never moves. Under the rings a figure tries seventeen widths at once, from a quarter of the step to two and a quarter, over 24 reads of the thing
+chosen: a square is as full as home is near the thing, twelve halvings filling it, and a press on a row takes its width. It breaks between 1.5 and 1.625 and not at 2, since K is the nearest whole number (the paper's
+1.6). On a ring K is 2 at the least, so home is not seen to run away without end: K falls, to 2 once a move is large enough, and never grows. The buttons that hid either ring are gone. On a phone the ring comes first, then the controls. `runs/write-broken/check.py` has the still
+thing's figure in whole fractions. Params as before and `wide` (0.25 to 2.25 by eighths); hook `window.__follow` has `setWidth`, `setThing`, `every`. No text on it, no ruling, and nothing in the paper was changed.
+
 *`steps-to-come.html`, the steps still to come (25 Dec 2026, Tom: "continue making demos for the harder to understand claims and concepts of the papers.").* The quantization loss, which no page showed by itself (R1804, R1853; the fourth in
 `plans/claim-demos.md`). A thing stands on a ring cut into 2K places, and each read cuts the place kept in the middle. Three figures of the one number. On the ring a straight line lies across each place, and the dark gap between the lines and the ring is the loss: the lines
 together against the ring, squared, is what is held. At the side the whole is a bar, what is left of it is drawn out to full width under it, and so on down: each read brings about three quarters of what was left, and the picture is the same however far
