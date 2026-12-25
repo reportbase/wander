@@ -93,3 +93,41 @@ shared handed criterion does not cost a deep nest finer parts than one factor do
 The series' own model; the staircase steps, the start at K = 2, the cap at 2²⁰ and the whole's K are put in; q is
 chosen, as in the demo. That a nest of cycles can find its Ks from its own counts says nothing of whether a thing does
 (R1809). Error budgets adding in quadrature and up-and-down staircases are classical (Levitt 1971; CFK).
+
+## Run 1 (25 Dec 2026)
+
+`node runs/fkp/check.mjs | diff - runs/fkp/run1.txt` (50 s), reproduced by diff. The first try stopped before any
+setting ran (the ES import did not find the installed Playwright); the script was made to load it by `require` and
+committed, and this is its first output. **O2 and H1 to H4 held; O1 was killed. Each level of the nest finds its own K
+from its own count, nothing outside the nest, and the whole misses what the search's does. When the criterion is handed
+down from the whole's count, the whole holds at q exactly, at the law's criterion, which depends only on depth.**
+
+- **O1 killed.** The found K runs 0.95 to 1.45 times the searched, more the deeper the level. Split up (seen after,
+  from the printed numbers): the top level is 0.95 to 1.21 times the searched, and each step down, found over searched,
+  is 0.95 to 1.09, 1.03 on the mean over 34 steps. The staircase sits a few percent above the least K at every level,
+  as CFK run 1's did, and down a nest of D levels that compounds. The line, 10% at every level, was set from CFK run 1's
+  single level and was not worked through the compounding: a threshold not worked out from the law, recorded so. Where
+  the top level runs farthest above, 1.11 to 1.21 at q = 0.1 with pairs or fours, the staircase's bias at a small K was
+  not worked either.
+- **O2 held.** The found whole missed 0.253 to 0.331 at q = 0.2 and 0.107 to 0.110 at q = 0.1, within 0.017 of the
+  searched panel's 0.259 to 0.348 and 0.106 to 0.121.
+- **H1 held.** In the handed mode the whole missed 0.200 at q = 0.2 and 0.100 at q = 0.1 at every nest.
+- **H2 held.** The handed criterion was 0.976 to 0.997 times the law's (0.1485 to 0.1614 at q = 0.2; 0.0903 to 0.0925
+  at q = 0.1).
+- **H3 held.** The depth-2 nests 4·4, 8·8 and 16·16 handed down 0.1614, 0.1609, 0.1593 at q = 0.2 and 0.0925, 0.0918,
+  0.0920 at q = 0.1, within 2%. The depth-4 nests 2⁴ and 4⁴: 0.1508 and 0.1512, 0.0903 and 0.0915.
+- **H4 held.** At q = 0.2 the handed parts' K over the searched one-factor parts' K was 1.20 to 1.35 at depth 2, 1.54 at
+  3, 1.99 and 1.93 at 4, 3.44 at 6 and 6.18 at 8. That is above the law's 2.54 and 4.31 at the deep end, since the
+  staircase's few percent compound there too. At q = 0.1 it was 1.01 to 1.23.
+
+**What it shows.** In the demo's nest every level can find its K by its own count, with no search and no exact values:
+the levels settle where the search puts them to within a few percent a level, and the whole misses what it does. With
+one criterion handed down from the whole's count, the whole holds at its allowed misses with nothing else chosen. The
+criterion handed is the composition law's, set by q and the number of levels alone, not by how the parts are split. And
+a shared criterion makes every level the same ratio to the one above, so a deep nest pays at its parts: at a fifth
+missed, six levels of pairs need parts about 3.4 times finer than scaling every level by one factor, eight levels about
+6.
+
+**What it is not.** The series' own model; the staircase steps, the start at K = 2 and the cap are put in; q is chosen.
+That a nest of cycles finds its Ks from its own counts says nothing of whether a thing does (R1809). Error budgets in
+quadrature and staircases are classical; the panel is a demonstration, never evidence.
