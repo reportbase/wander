@@ -218,3 +218,10 @@ fault). Q4: the cycle holds deeper than the field's own depth.
 is a choice, and another gives another depth; the daily swing is classical, and that it sets the depth is its reading
 here.
 
+
+**Amended before the run** (25 Dec 2026, after the data were fetched and their flags counted, before any exit time or
+cycle was computed). Honolulu's adjusted F is flagged 99999 from 11 February to the month's end (1,538,852 values);
+taking the one before would make 17 days of one value. So Honolulu is read over 1 to 10 February only, 864,000 values,
+none flagged; its predictions stand, Q3's writing limit there 10 (depth 11 needs 1,699,859 acts). Boulder and
+Fredericksburg are flagged for 67,265 and 67,273 values, all on 25 February, about 18.7 hours; the plan's rule stands
+for them, and the run reports how the flat stretch bears on the results.
