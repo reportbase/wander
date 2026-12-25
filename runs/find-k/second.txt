@@ -1,0 +1,37 @@
+A. The loss over the move's mean square M; a twelfth is 0.0833, a ninth 0.1111; and missed before the next read, over M; the bits the place kept has at most (places past 60 taken together)
+   a bell                             0.1013 +- 0.0001   missed 1.103   bits 2.99   median K 2.04e+03, largest median 2.12e+03
+   rests 90                           0.1120 +- 0.0002   missed 1.279   bits 1.72   median K 6.5e+04, largest median 8.21e+04
+   rests 93                           0.1128 +- 0.0003   missed 1.295   bits 1.54   median K 4.19e+05, largest median 5.91e+05
+   falls off alike, resting 7 in 10   0.1131 +- 0.0001   missed 1.228   bits 2.70   median K 5.61e+03, largest median 6.01e+03
+   +10 one in 11, else -1             0.1158 +- 0.0001   missed 1.176   bits 2.49   median K 4.1e+03, largest median 4.18e+03
+   3 in 100 twenty times larger       0.1220 +- 0.0002   missed 1.235   bits 2.82   median K 5.68e+03, largest median 5.91e+03
+   to and fro                         0.0686 +- 0.0001   missed 0.931   bits 2.49   median K 2e+03, largest median 2.58e+03
+   one way, 1 then 3                  0.0775 +- 0.0000   missed 0.795   bits 1.72   median K 1.91e+03, largest median 2.76e+03
+   + + - and three rests              0.1633 +- 0.0012   missed 1.298   bits 2.54   median K 1.19e+03, largest median 1.06e+04
+   rests 99                           0.1277 +- 0.0007   missed 1.334   bits 0.93   median K 4.34e+22, largest median 3.23e+23
+
+B. Places f times the step: the loss over M, and f^2/(12(1 - f^2/4))
+   f = 0.5   a bell     0.0217 +- 0.0000   0.0222
+   f = 0.5   rests 90   0.0229 +- 0.0001   0.0222
+   f = 0.75  a bell     0.0518 +- 0.0000   0.0545
+   f = 0.75  rests 90   0.0616 +- 0.0002   0.0545
+
+C. K held at 100,000: missed over M, and bits at most (places past 60 taken together)
+   a bell     0.999   5.76
+   rests 90   0.997   1.68
+
+D. f of 1.6 and 1.7, begun at K = 2, and at K = 1,000 with home already near the thing: median K
+   f = 1.6 from 2: 2
+   f = 1.6 from 1000: 910
+   f = 1.7 from 2: 2
+   f = 1.7 from 1000: 782
+
+E. A thing that holds still: the bits each read leaves on the mean, right round, the side of home among them, by the K begun with
+   K = 2: [2.0, 1.0, 0.5, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+   K = 3: [2.58, 1.0, 0.33, 0.87, 0.83, 0.97, 0.96, 0.99, 0.99]
+   K = 4: [3.0, 1.0, 0.25, 0.48, 0.92, 1.0, 1.0, 1.0, 1.0]
+   K = 8: [4.0, 1.0, 0.12, 0.22, 0.34, 0.93, 1.0, 1.0, 1.0]
+
+F. A move of half a place: the step's mean square in places squared, the thing even over one of the next read's places, and over two of them (as after a step of half a place)
+   over 1: 0.2500
+   over 2: 0.7500

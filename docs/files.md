@@ -10,9 +10,10 @@ checked the J notes (E to H; a minute). Ruled the same day (R1853), with R1845, 
 
 *`plans/find-k.md`, `runs/find-k/check.py` (25 Dec 2026, Tom: "yes, work out the ruling that the write can find K").*
 Takes the place of `plans/j-write.md`'s rule. Make the next read's places as wide as home's last step, and the loss
-settles between a twelfth and a ninth of what the thing's move takes, whatever the law of its moves, and goes to 0 for
-a thing that holds still. Home and its last step are all that is kept. Ruled the same day (R1854), and on the first
-page. Five seconds; its output is beside it.
+settles, on the mean, at about a tenth of what the thing's move takes, if no move is told by the ones before, and goes
+to 0 for a thing that holds still. Home and its last step are all that is kept. Ruled the same day (R1854), and on the
+first page. Five seconds; its output is beside it. A second Claude checked it from scratch the same day, and its
+account was put right (`runs/find-k/second.py`).
 
 *`plans/j-write.md`, `runs/j-write/check.py` (25 Dec 2026, Tom: "the write could use this information to figure out k").*
 K need be only so large that J is small against what the thing's own move or lean takes, and the write can find that K
