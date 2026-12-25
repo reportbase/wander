@@ -1455,3 +1455,10 @@ files. No new number (R1698).*
 page's second clause for the write says so, and that it favours a thing that holds still. Its table has a row for a
 home that takes its last step again, worked out in `plans/home-goes-on.md`. C5.53 is added and the state page follows.
 The write is as it was: what is said now was in it before and not named. No new number (R1698).*
+
+*25 December 2026: §5, "A fall toward a sheet" (Tom, asked whether to record it and correct the fourth root: "yes";
+R1864). A body pulled by a flat sheet that takes a share of its speed at each passage has the growing step, the push
+kept and the answer that turns, together, and is no cycle, since no place of the K is kept. In "A step that grows"
+home is off, far out, by the third root of σ and not the fourth, which had been read off runs too short. "Home as a
+wall", the opening of §5 and the open question on what starts the next read follow. C5.54 is added, C5.48 and C5.51
+are put right, and the state page follows. Three sources added. No new number (R1698).*

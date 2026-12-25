@@ -45,9 +45,10 @@ Off just before a read, in spreads of the thing's move, σ. The unit is the firs
 - **A wide range from one size.** From a σ of 1 to one of 64 home is never more than 3.2 σ off, by any of four ways of
   moving. A single step does well only where it fits. Past that it is off by about 0.7 σ, in σ, so the last three
   figures of its row are by that rule, the runs being too short to settle.
-- **It is not free of size.** Past the best place home is off by about the fourth root of σ, in σ. The reason is that the
-  steps grow by *adding* and not by shares: to go a distance D takes the root of D reads. So sixteen times the σ makes
-  it about twice as far off, in σ.
+- **It is not free of size.** Far past the best place home is off by about the third root of σ, in σ. The reason is
+  that the steps grow by *adding* and not by shares: to go a distance D takes the root of D reads. So eight times the
+  σ makes it about twice as far off, in σ. (Put right the same day, R1864: this said the fourth root, and sixteen
+  times, read off runs too short; `plans/two-parts.md`.)
 - **It needs strong contacts as well as weak.** Once the strongest has let go the steps stop growing. At a σ of 64 the
   strongest has to hold against about 16 pushes, and stronger ones add nothing.
 - **For a thing that holds still it does not close in.** Home goes to and fro by the first small step. That end has the
