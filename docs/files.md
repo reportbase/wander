@@ -63,7 +63,8 @@ move's correction ruled, R1836, the one number, R1837 (25 Dec), with §2 "One nu
 first page, R1838; the rest not ruled).* What fails without each. Two can come off, the side of home and "something
 keeps one place". One was used and not said, that one number tells how a and b stand; K of 2 or more gives it where
 reads are closed up. And R1831's move was worded wrongly: the next home is at the middle of what all the kept places
-leave together, not of the last one. `runs/clauses/check.py`.
+leave together, not of the last one. "The surface" (25 Dec): that the places of three members are a surface comes out
+of one number to a read and of how reads cross, and the first page says so. `runs/clauses/check.py`.
 
 *`plans/ridge.md` (24 Dec 2026, Tom: "yes", to look at whether a ridge could keep one place of the K; ruled the same
 day, R1835, in §5).* Something set just on a ridge and pushed toward the thing keeps one place of the K, once and with a

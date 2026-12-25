@@ -1166,3 +1166,9 @@ K steps (R1829's); members at other angles than the quarter turn can be alike, a
 is still open in the table's row for moves that keep the weight alone; and "One place across" says where the stage is
 another and where only the members' names are. The wordings Tom ruled stand. No premise and no number changed
 (R1698).*
+
+*25 December 2026: the first page says that the places of a, b and c are a surface (Tom: "yes, add it to the first
+page"). It stands with what follows and not with what is put in, since it comes out of one number to a read and of how
+reads cross; the first of the four things now says what crossing without a jump is, that any two reads near two that
+cross do so near by. The table gains a row for that part dropped, a fourth member. The argument is in §2 "One number"
+and `plans/clauses.md` "The surface". C2.32 added. No ruling and no new number (R1698).*

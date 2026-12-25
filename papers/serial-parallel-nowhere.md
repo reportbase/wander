@@ -14633,6 +14633,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **§2's passages on the read tightened** (25 Dec 2026; Tom: "yes, read section 2 cold and tighten it"): thirteen passages
   given one head and one order, with four statements put right beside R1829, R1830, R1841 and R1842; the wordings ruled
   stand (`papers/reads-and-writes-changes.md`, its last note).
+- **The surface on the first page** (25 Dec 2026; Tom: "yes, add it to the first page"): that the places of three
+  members are a surface comes out of one number to a read and of how reads cross, so it is said with what follows
+  (`plans/clauses.md` "The surface", C2.32).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
