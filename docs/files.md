@@ -42,7 +42,8 @@ tries it on cases. Build: `pdflatex` twice, in `papers/`; change the two togethe
 *`plans/odd-count.md` (25 Dec 2026, Tom: "yes, work out what an odd count leaves"; ruled the same day, R1841, in §2
 "What the even count is for").* Any count of 3 or more places right round every read, odd or even, leaves only the
 ordinary relation space, with one place across from every home; the even count makes that place one of the read's own.
-`runs/odd-count/check.py`.
+`runs/odd-count/check.py`. *Reads and Writes* §2's thirteen passages on the read were read cold and tightened the same
+day, under the head "What the two things put in do".
 
 *`plans/near-places.md` (25 Dec 2026, Tom: "yes, work out whether that clause has to be put in"; ruled the same day,
 R1840, in §2 "One read between any two").* That any two places have at least one read between them cannot go: a torus
