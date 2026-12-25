@@ -1,0 +1,20 @@
+G1. In fractions, the body's speed is the plain mean of its hits, no time entering: 100 of 100
+    Off by, after hits                                          10      100     1000    10000
+    like hits                                               0.2984   0.0981   0.0313   0.0101
+                                              foretold      0.3015   0.0995   0.0316   0.0100
+G2. as they are met                                         0.2567   0.0838   0.0254
+                                              foretold      0.2462   0.0812   0.0258
+G3. only the side, push 1.25                                0.3920   0.1259   0.0400   0.0125
+                                              foretold      0.3963   0.1253   0.0396   0.0125
+    a quarter of that push                                  0.6976   0.4461   0.2668   0.1544
+    four times that push                                    0.6035   0.1922   0.0590   0.0190
+G4. only the side, from 64 off: where it is                61.4685  58.7395  55.8704  52.9862
+                                              foretold     61.1141  58.2283  55.3424  52.4566
+G5. unlike hits, sizes as broken rock, no largest           0.5591   0.4758   0.4572   0.4461
+                                              foretold      0.4082   0.4082   0.4082   0.4082
+G6. a swarm that moves, r = 0.1                             0.3510   0.5815   1.8370   5.7103
+                                              foretold      0.1826   0.5774   1.8257   5.7735
+G7. a body kept at W hits' weight. W, still, foretold 1/sqrt(2W), and with r = 0.1:
+      5  0.302  0.316  0.338
+     10  0.218  0.224  0.308
+     20  0.157  0.158  0.351
