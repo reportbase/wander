@@ -1,0 +1,80 @@
+== sim
+left over on the two opened swings, degrees: [0.46, 0.33]
+  made as wide as dados-sala-esfera-37.3cm.txt, with its noise: scatter of a crossing 2.6 places
+  made as wide as dados-sala-cadeado-44.2cm.txt, with its noise: scatter of a crossing 4.0 places
+24 whole samples of thirteen made swings; long and short by, scatter of a crossing, in places: 9.2 (1.2 to 29.4) 3.6 (2.2 to 6.1)
+  kept, by one crossing                      miss 22.3 (15.2 to 30.7)  bits held 3 (2 to 3)   first b right: 1.00 0.89 0.60 0.30 0.14 0.07 0.03 0.02
+  kept, there and back                       miss 7.0 (5.5 to 8.1)  bits held 4 (3 to 4)   first b right: 1.00 0.92 0.82 0.54 0.33 0.17 0.09 0.04
+  kept, by three crossings                   miss 10.1 (6.7 to 14.5)  bits held 4 (3 to 4)   first b right: 1.00 0.93 0.78 0.51 0.27 0.13 0.06 0.03
+  kept, by five there-and-backs              miss 4.5 (3.2 to 6.0)  bits held 4 (3 to 5)   first b right: 1.00 0.92 0.84 0.61 0.43 0.24 0.13 0.07
+  beforehand, by five there-and-backs        miss 5.5 (4.8 to 6.3)  bits held 4 (4 to 4)   first b right: 1.00 0.97 0.89 0.68 0.33 0.18 0.09 0.05
+  kept, by one crossing, middle put right    miss 10.9 (9.1 to 11.6)  bits held 4 (3 to 4)   first b right: 1.00 0.95 0.80 0.52 0.27 0.13 0.06 0.03
+  kept, there and back, middle put right     miss 6.4 (4.9 to 6.9)  bits held 4 (4 to 4)   first b right: 1.00 0.96 0.87 0.66 0.39 0.20 0.10 0.05
+  there and back over one crossing: 0.32 (0.26 to 0.42)
+  three over there and back: 1.43 (1.05 to 1.79)
+  one crossing, middle put right over not: 0.49 (0.36 to 0.67)
+  there and back, middle put right over not: 0.92 (0.78 to 0.99)
+  by five, kept over beforehand: 0.82 (0.67 to 0.96)
+  by five, first five bits right, kept: 0.43 (0.34 to 0.54)
+  and beforehand: 0.33 (0.29 to 0.38)
+  swings where there and back misses less: 1.00 (1.00 to 1.00)
+the plan's predictions on these, stand of 24 {'S1': 24, 'S2': 24, 'S3': 24, 'S4': 24, 'S5': 24}
+
+== sim right
+left over on the two opened swings, degrees: [0.46, 0.33]
+24 whole samples of thirteen made swings, the zero right; long and short by, scatter of a crossing, in places: 0.3 (0.0 to 1.2) 3.4 (2.1 to 5.9)
+  kept, by one crossing                      miss 10.8 (9.2 to 11.6)  bits held 4 (3 to 4)   first b right: 1.00 0.95 0.80 0.52 0.26 0.13 0.06 0.03
+  kept, there and back                       miss 6.3 (4.9 to 6.9)  bits held 4 (4 to 4)   first b right: 1.00 0.96 0.87 0.66 0.39 0.20 0.10 0.05
+  kept, by three crossings                   miss 5.2 (4.3 to 5.8)  bits held 4 (4 to 5)   first b right: 1.00 0.97 0.88 0.70 0.44 0.24 0.12 0.06
+  kept, by five there-and-backs              miss 3.1 (2.5 to 3.6)  bits held 5 (5 to 5)   first b right: 1.00 0.97 0.90 0.77 0.55 0.33 0.18 0.09
+  beforehand, by five there-and-backs        miss 4.6 (4.3 to 4.9)  bits held 4 (4 to 4)   first b right: 1.00 0.97 0.91 0.79 0.38 0.22 0.11 0.05
+  kept, by one crossing, middle put right    miss 10.9 (9.1 to 11.6)  bits held 4 (3 to 4)   first b right: 1.00 0.95 0.80 0.52 0.27 0.13 0.06 0.03
+  kept, there and back, middle put right     miss 6.4 (4.9 to 6.9)  bits held 4 (4 to 4)   first b right: 1.00 0.96 0.87 0.66 0.39 0.20 0.10 0.05
+  there and back over one crossing: 0.58 (0.54 to 0.62)
+  three over there and back: 0.82 (0.76 to 0.88)
+  one crossing, middle put right over not: 1.00 (0.97 to 1.03)
+  there and back, middle put right over not: 1.00 (0.99 to 1.01)
+  by five, kept over beforehand: 0.67 (0.58 to 0.73)
+  by five, first five bits right, kept: 0.55 (0.51 to 0.64)
+  and beforehand: 0.38 (0.36 to 0.40)
+  swings where there and back misses less: 1.00 (1.00 to 1.00)
+the plan's predictions on these, stand of 24 {'S1': 0, 'S2': 0, 'S3': 24, 'S4': 0, 'S5': 24}
+
+== sim loud
+left over on the two opened swings, degrees: [0.46, 0.33]
+24 whole samples of thirteen made swings, twice the noise; long and short by, scatter of a crossing, in places: 9.3 (1.2 to 29.7) 7.1 (4.2 to 11.8)
+  kept, by one crossing                      miss 23.5 (18.6 to 30.6)  bits held 3 (2 to 3)   first b right: 1.00 0.86 0.54 0.27 0.13 0.06 0.03 0.02
+  kept, there and back                       miss 10.6 (8.7 to 11.5)  bits held 3 (3 to 4)   first b right: 1.00 0.90 0.72 0.44 0.24 0.12 0.06 0.03
+  kept, by three crossings                   miss 12.0 (8.8 to 15.1)  bits held 3 (3 to 4)   first b right: 1.00 0.90 0.71 0.42 0.22 0.11 0.06 0.03
+  kept, by five there-and-backs              miss 6.7 (4.9 to 7.9)  bits held 4 (3 to 4)   first b right: 1.00 0.91 0.78 0.51 0.32 0.17 0.09 0.05
+  beforehand, by five there-and-backs        miss 7.0 (5.9 to 7.7)  bits held 4 (4 to 4)   first b right: 1.00 0.94 0.81 0.56 0.28 0.15 0.07 0.04
+  kept, by one crossing, middle put right    miss 16.6 (14.0 to 17.9)  bits held 3 (3 to 3)   first b right: 1.00 0.90 0.65 0.36 0.18 0.08 0.04 0.02
+  kept, there and back, middle put right     miss 10.4 (8.2 to 11.3)  bits held 3 (3 to 4)   first b right: 1.00 0.93 0.75 0.48 0.25 0.12 0.06 0.03
+  there and back over one crossing: 0.44 (0.38 to 0.54)
+  three over there and back: 1.13 (0.91 to 1.32)
+  one crossing, middle put right over not: 0.71 (0.55 to 0.85)
+  there and back, middle put right over not: 0.99 (0.93 to 1.02)
+  by five, kept over beforehand: 0.94 (0.84 to 1.02)
+  by five, first five bits right, kept: 0.32 (0.27 to 0.40)
+  and beforehand: 0.28 (0.24 to 0.31)
+  swings where there and back misses less: 1.00 (1.00 to 1.00)
+the plan's predictions on these, stand of 24 {'S1': 22, 'S2': 20, 'S3': 21, 'S4': 22, 'S5': 19}
+
+== seen
+dados-sala-esfera-37.3cm.txt         widest 21.9, narrowest 18.1 deg, 35 crossings; long and short by 11.9 places, middle put right 2.7; scatter 1.8; miss 31.1, 5.0, 13.4, 4.1, 5.1
+dados-sala-cadeado-44.2cm.txt        widest 14.9, narrowest 12.7 deg, 35 crossings; long and short by 5.9 places, middle put right 1.0; scatter 3.9; miss 23.6, 3.7, 8.5, 2.5, 4.5
+  kept, by one crossing                      miss 26.4  bits held 3   first b right: 1.00 0.94 0.60 0.20 0.08 0.05 0.02 0.01
+  kept, there and back                       miss 4.2  bits held 4   first b right: 1.00 0.94 0.89 0.62 0.47 0.22 0.13 0.08
+  kept, by three crossings                   miss 10.5  bits held 4   first b right: 1.00 0.97 0.85 0.58 0.25 0.11 0.05 0.03
+  kept, by five there-and-backs              miss 3.2  bits held 5   first b right: 1.00 0.95 0.91 0.67 0.56 0.29 0.15 0.08
+  beforehand, by five there-and-backs        miss 4.7  bits held 4   first b right: 1.00 0.98 0.92 0.75 0.36 0.20 0.11 0.07
+  kept, by one crossing, middle put right    miss 7.6  bits held 4   first b right: 1.00 0.99 0.92 0.69 0.40 0.15 0.09 0.05
+  kept, there and back, middle put right     miss 2.9  bits held 5   first b right: 1.00 0.99 0.95 0.83 0.64 0.34 0.20 0.10
+  there and back over one crossing: 0.16
+  three over there and back: 2.51
+  one crossing, middle put right over not: 0.29
+  there and back, middle put right over not: 0.69
+  by five, kept over beforehand: 0.68
+  by five, first five bits right, kept: 0.56
+  and beforehand: 0.36
+  swings where there and back misses less: 1.00

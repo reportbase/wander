@@ -15193,6 +15193,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   0.18 degrees in still air and 0.40 at most, so crossings go long and short by turns, and a pace from the last one spoils
   every wait after. A there-and-back cancels it: 0.9 to 5.2 of 512, against 3.6 to 7.1 as planned. An account of the failure
   and no prediction met. No ruling, nothing in the paper, no new number.
+- **SWB run 3 planned** (25 Dec 2026; Tom: "yes"; `plans/swb-plan.md`, `runs/swb/run3.py`). The there-and-back rule, said
+  beforehand and put to thirteen string pendulums seen by a camera, not yet fetched (Zenodo 15569631). Home is at the app's own
+  zero, which on the two swings opened is off by 0.2 and 0.9 degrees. S1: there and back the miss is at most half that by one
+  crossing. S2: three crossings do worse than two, being odd. S3: by five there-and-backs keeping beats waits set
+  beforehand. S4: it needs no middle known. S5: 3 to 11 places of 512. With the zero made right S1, S2 and S4 fail in all 24
+  made samples. The usual account gives every number. Not run; no ruling.
 - **R1865 recorded** (25 Dec 2026; Tom: "yes"): *Reads and Writes* §5 "A fall toward a sheet" new, after "Home as a
   wall"; the opening of §5, "A step that grows" (the third root) and "Home as a wall" follow it, and so does the open
   question on what starts the next read; C5.54 new, C5.48 and C5.51 put right; the state page; both rules files.
