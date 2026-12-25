@@ -10643,6 +10643,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1840** (25 Dec 2026; Tom, of the wording offered: "yes, record the ruling and add it to section 2"). **That any
+  two places have a read between them has to be put in. Without it there is a relation space with every read's K
+  places, and a, b and c each across from the others, in which most pairs of places have no read, and which has no
+  mixture and no Cauchy. It is enough to ask it of places near each other: the K places close every read, and with
+  no two places having more than one read, any two places then have one. Argued, not proved.** Worked out from "yes,
+  work out whether that clause has to be put in" (`plans/near-places.md`, `runs/near-places/check.py`), the one
+  clause `plans/clauses.md` had not looked at. The example is a torus with its reads the rings of three directions.
+  The argument takes the places to be a surface with no edge, and crossing to last when reads are moved a little. A
+  second Claude broke none of it and found a gap in one step, mended. Refines R1830. Two web searches; no new number
+  (R1698).
 - **R1839** (25 Dec 2026; Tom, asked whether to record the wording offered and correct the passages: "yes, record the
   ruling and correct both papers"). **How one pure state of a spin stands to one other is one number, t, whatever the
   phases, and Born's weight is 1/(1 + t²) at it. All its states together take two. From a home, a and b stand on many
@@ -14530,6 +14540,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   has the rest of the first page's two things for the read, and no mixture. It is enough said of places near each
   other, since the K places close every read. A wording is offered, not ruled; the paper unchanged; no new number
   (R1698).
+- **R1840 recorded** (25 Dec 2026; Tom: "yes, record the ruling and add it to section 2"): *Reads and Writes* §2
+  "One read between any two", new; the first page, a pointer and a row of its table; C2.29; the state page's first
+  premise.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

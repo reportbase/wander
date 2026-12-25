@@ -92,12 +92,14 @@ which close hold their limits together, which wanted step 1. It did not say that
 reads of h are told apart by one number. It gave the ball as a case where the result fails. It did not say what a go
 is.
 
-## Offered, not ruled
+## Ruled, 25 December 2026 (R1840)
+
+Tom, of the wording offered: "yes, record the ruling and add it to section 2".
 
 > That any two places have a read between them has to be put in. Without it there is a relation space with every
 > read's K places, and a, b and c each across from the others, in which most pairs of places have no read, and which
 > has no mixture and no Cauchy. It is enough to ask it of places near each other: the K places close every read, and
 > with no two places having more than one read, any two places then have one. Argued, not proved.
 
-The first page would keep its plain words, "any two places have one read between them", and its table would gain a
-row. §2 would say what is enough.
+The first page keeps its plain words, "any two places have one read between them", and its table has gained a row. §2
+"One read between any two" says what is enough.
