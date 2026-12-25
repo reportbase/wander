@@ -1450,3 +1450,8 @@ page's clauses are unchanged, and a sentence for them is offered in `plans/leani
 sentences"). Home still cannot run away if the lean has a width of its own; if the lean goes with the places it can,
 and the places have then to be narrower than the step. The three clauses are unchanged. R1862 carries it in both rules
 files. No new number (R1698).*
+
+*25 December 2026: home stays between reads, and that is put in (Tom: "Add both to the paper"; R1863). The first
+page's second clause for the write says so, and that it favours a thing that holds still. Its table has a row for a
+home that takes its last step again, worked out in `plans/home-goes-on.md`. C5.53 is added and the state page follows.
+The write is as it was: what is said now was in it before and not named. No new number (R1698).*

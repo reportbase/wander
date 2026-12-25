@@ -10643,6 +10643,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1863** (25 Dec 2026; Tom, asked whether to add to the paper the sentence that home staying put is put in, and a
+  row for a home that goes on: "Add both to the paper"). **Home stays where it has gone until the next read. That is
+  put in too, and it favours a thing that holds still.** The read prefers no place (R1824), and the write does. A home
+  that takes its last step again, and is then put right by the kept place, tells a thing that goes on evenly as it
+  tells one that holds still. It needs places under ⅔ of the change in its step, so a ratio, where R1862 has only a
+  comparison; it closes in at about 0.85 of a bit a read against a bit and a half; and it loses twice as much on moves
+  by chance. So the first page keeps its write. `plans/home-goes-on.md`, `runs/home-goes-on/check.py`. No new number
+  (R1698).
 - **R1862** (25 Dec 2026; Tom, asked whether to change the first page's third clause to "no wider than the step home
   has just taken": "Change the clause"). **The next read's places are no wider than the step home has just taken.**
   It takes the place of R1860's "a fixed part of the step". It is a comparison with no ratio to pick, and how much
@@ -15133,6 +15141,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1862 recorded** (25 Dec 2026): *Reads and Writes*, the first page's third clause for the write, the paragraphs
   under it and its table; §5, "Half the last step" and "A part that is not fixed"; the state page; both rules files;
   `plans/any-part.md`.
+- **R1863 recorded** (25 Dec 2026): *Reads and Writes*, a sentence in the first page's second clause for the write and
+  a row in its table; C5.53 new; the state page; both rules files; `plans/home-goes-on.md`. No passage in §5: the
+  working is the plan's.
 - **R1854, R1857, R1859 and R1861, their accounts put right** (25 Dec 2026; Tom: "Read section 5 cold"): the loss by
   the last step is 0.086 to 0.122 of the move's mean square, 0.145 having been a script's rounding; f²/12 is exact only
   where the thing is even over its place whichever place was kept, and for a width that does not change and wide moves
