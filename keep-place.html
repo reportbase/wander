@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A place kept, an amount kept</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 5, "What keeping a
+   place is for", and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+#kept, #sum { cursor: crosshair; touch-action: none; user-select: none; -webkit-user-select: none; }
+#line { cursor: ew-resize; touch-action: pan-y; } .grid { cursor: pointer; touch-action: manipulation; }
+/* on a narrow screen the needles come first, still side by side, then the controls */
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 10px; } .duo { gap: 10px; }
+  .controls { order: 1; } .late { order: 2; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>A place kept, an amount kept</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="ctl"><span id="lk">K</span><div class="seg" id="segK" role="group" aria-labelledby="lk"><button type="button" data-v="2">2</button><button type="button" data-v="4">4</button><button type="button" data-v="8">8</button><button type="button" data-v="16">16</button></div></div>
+    <div class="ctl"><span id="lb">Put back</span><div class="seg" id="segB" role="group" aria-labelledby="lb"><button type="button" data-v="1">Every knock</button><button type="button" data-v="4">Every 4th</button><button type="button" data-v="16">Every 16th</button><button type="button" data-v="0">Never</button></div></div>
+    <div class="ctl"><span id="ln">Knocks</span><div class="seg" id="segN" role="group" aria-labelledby="ln"><button type="button" data-v="even">None over a size</button><button type="button" data-v="bell">By a bell</button><button type="button" data-v="rare">One in 100 large</button></div></div>
+    <div class="ctl"><span id="lg">Play</span><div class="seg" role="group" aria-labelledby="lg"><button type="button" id="bPlay">Stop</button></div></div>
+  </div>
+
+  <div class="duo">
+    <div class="figure"><svg id="kept" viewBox="0 0 400 400" role="img" aria-label="Twenty-five needles with clicks round them, set to point at the dot and then knocked again and again. After a knock each goes back to the middle of the place it is in. Press anywhere to set them all to point there"></svg></div>
+    <div class="figure"><svg id="sum" viewBox="0 0 400 400" role="img" aria-label="The same twenty-five needles without clicks, given the same knocks. Each stays where the knocks leave it"></svg></div>
+  </div>
+  <div class="figure late"><svg id="line" tabindex="0" role="slider" aria-valuemin="0" aria-valuemax="65536" aria-valuenow="0" aria-label="How much is still told of where the needles were set, all of it at the top and nothing at the foot, against how many knocks there have been, each mark four times the last. The broad line is the needles with clicks, the thin one those without. Drag along it to go to a number of knocks"></svg></div>
+  <div class="duo late">
+    <div class="figure"><svg id="gKept" class="grid" role="img" aria-label="With clicks: a row for each size of knock, small at the top, and a column for each number of knocks. A square is as full as what is still told. Press a row to take its size"></svg></div>
+    <div class="figure"><svg id="gSum" class="grid" role="img" aria-label="Without clicks: the same rows and columns"></svg></div>
+  </div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // A PLACE KEPT, AN AMOUNT KEPT (25 Dec 2026, Tom: "continue making demos for the harder to understand claims and concepts of the
+  // papers.").  R1867: to keep one of the K costs the quantization loss once; to keep an amount costs something at every knock.
+  // Twenty-five needles are set to point at a spot, which you choose.  On the left each has clicks round it, 2K places right round (K, and
+  // the one across from each), so it is set to the middle of the place the spot is in: that is the loss, paid at the start and once.  On the
+  // right are the same needles without clicks, set exactly.  Then both are knocked, the same knock to the same needle, again and again.  On the left a needle goes
+  // back to the middle of the place it is in after each knock.  On the right it stays where it is put.
+  //   Every knock under half a place: the left ones never change, however many there are (exact).  The right ones wander off.
+  //   One knock over half a place, and that needle has gone for good.  By a bell some always are, more of them the narrower the places.
+  //   Put back only now and then: between two puttings back the knocks add up, as an amount's do.
+  //   One knock in a hundred that sends a needle anywhere: the left ones gain next to nothing.
+  // It is said of a record, whose places stay as they were kept.  How knocks come is paint.  That a signal cut to steps can be made fresh at each station
+  // is known (Goodall 1948); a demonstration, never evidence that a write must keep a place, or that anything in the world does.
+  //
+  // WHAT IS STILL TOLD.  With d the angle between where a needle was set and where it is, over needles set every way round, the share still told is
+  // (the mean of cos d) squared: 1 where nothing is off, 0 where nothing is left.  At the start that is sinc²(π/2K) on the left, all but the quantization loss,
+  // and 1 on the right.  The lines and the squares are worked out from that and not from the twenty-five; runs/keep-place/check.py has the same another way.
+  var $ = function (id) { return document.getElementById(id); }, css = function (v) { return 'var(' + v + ')'; }, f1 = function (x) { return x.toFixed(1); }, TAU = 2 * Math.PI;
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches, q = new URLSearchParams(location.search);
+  var SIZES = [], i; for (i = 0; i < 12; i++) SIZES.push(Math.pow(2, -8 + i / 2));   // the largest knock, as a part of once round; by a bell, one of the same mean square
+  var COLS = 9, END = Math.pow(4, COLS - 1), LARGE = 0.01, ROOT3 = Math.sqrt(3);
+  var st = { K: 4, back: 1, kind: 'even', row: 6, spot: [292, 96], n: 0, t: -0.6, on: false };
+
+  // ── WHAT IS STILL TOLD, worked out ──
+  function sinc(x) { return x === 0 ? 1 : Math.sin(x) / x; }
+  // the mean of cos(k d) after one knock
+  function wave(kind, s, k) { var v = kind === 'bell' ? Math.exp(-0.5 * Math.pow(TAU * k * s / ROOT3, 2)) : sinc(TAU * k * s); return kind === 'rare' ? (1 - LARGE) * v : v; }
+  // the mean of cos over which place a needle is in, after m knocks from a middle and a putting back.  Where m of the largest cannot leave the place it is 1
+  // (less the large ones); else the knocks' waves, summed over those the places let through.
+  function stay(kind, s, K, m) { var P = 2 * K, far = kind === 'rare' ? Math.pow(1 - LARGE, m) : 1; if (kind !== 'bell' && m * s <= 0.5 / P) return far;
+    if (kind !== 'bell' && m === 1) { var o = 0; for (var j = -K; j <= K; j++) { var lo = Math.max(-s, (j - 0.5) / P), hi = Math.min(s, (j + 0.5) / P); if (hi > lo) o += (hi - lo) / (2 * s) * Math.cos(TAU * j / P); } return far * o; }
+    var sum = 0, most = kind === 'bell' ? Math.ceil(1.6 / s / P) + 1 : 4000; for (var l = -most; l <= most; l++) { var k = 1 + P * l; sum += sinc(Math.PI * k / P) * Math.pow(wave(kind, s, k), m); } return sum; }
+  function told(who, kind, s, K, back, n) { if (who === 'sum') return Math.pow(wave(kind, s, 1), 2 * n); var c = sinc(Math.PI / (2 * K)); if (!back) return Math.pow(c * Math.pow(wave(kind, s, 1), n), 2);
+    return Math.pow(c * Math.pow(stay(kind, s, K, back), Math.floor(n / back)) * Math.pow(wave(kind, s, 1), n % back), 2); }
+
+  // ── THE TWENTY-FIVE, knocked ──
+  var SIDE = 5, M = SIDE * SIDE, GAP = 80, set = new Float64Array(M), L = new Float64Array(M), R = new Float64Array(M), seed = 0;
+  function rnd() { seed ^= seed << 13; seed ^= seed >>> 17; seed ^= seed << 5; return (seed >>> 0) / 4294967296; }
+  function mid(i) { return [GAP / 2 + GAP * (i % SIDE), GAP / 2 + GAP * Math.floor(i / SIDE)]; }
+  function home(x) { var P = 2 * st.K; return Math.round(x * P) / P; }                                   // the middle of the place it is in
+  function aim() { seed = 20261225; st.n = 0; for (var i = 0; i < M; i++) { var c = mid(i); set[i] = Math.atan2(st.spot[0] - c[0], c[1] - st.spot[1]) / TAU; R[i] = set[i]; L[i] = home(set[i]); } }
+  function knock() { var s = SIZES[st.row]; if (st.kind === 'rare' && rnd() < LARGE) return rnd(); if (st.kind === 'bell') return s / ROOT3 * Math.sqrt(-2 * Math.log(1 - rnd())) * Math.cos(TAU * rnd()); return s * (2 * rnd() - 1); }
+  function go(n) { if (n < st.n) aim(); while (st.n < n) { st.n++; var b = st.back && st.n % st.back === 0; for (var i = 0; i < M; i++) { var d = knock(); L[i] += d; R[i] += d; if (b) L[i] = home(L[i]); } } }
+
+  // ── THE NEEDLES: a rim, with a notch between any two places where there are clicks ──
+  function rim(cx, cy, r, P) { if (!P) return '<circle cx="' + cx + '" cy="' + cy + '" r="' + r + '" fill="' + css('--faint') + '"/>';
+    var o = '', half = Math.PI / P, deep = Math.min(0.3, 1.4 / P + 0.1); for (var j = 0; j < P; j++) { var a = (j - 0.5) / P * TAU, b = a + 2 * half, m = a + half, w = half * 0.42;
+      var p = function (t, rr) { return f1(cx + rr * Math.sin(t)) + ' ' + f1(cy - rr * Math.cos(t)); }; o += (j ? 'L' : 'M') + p(a, r * (1 - deep)) + 'L' + p(a + w, r) + 'A' + r + ' ' + r + ' 0 0 1 ' + p(b - w, r); }
+    return '<path d="' + o + 'Z" fill="' + css('--faint') + '"/>'; }
+  function needles(id, at, P) { var o = '', x = st.spot; for (var i = 0; i < M; i++) { var c = mid(i), t = at[i] * 360;
+      o += rim(c[0], c[1], 35, P) + '<g transform="rotate(' + f1(t) + ' ' + c[0] + ' ' + c[1] + ')"><path d="M' + c[0] + ' ' + (c[1] + 9) + 'V' + (c[1] - 26) + '" stroke="' + css('--fg') + '" stroke-width="4" stroke-linecap="round"/><path d="M' + c[0] + ' ' + (c[1] - 32) + 'l6.5 13h-13Z" fill="' + css('--fg') + '"/></g>'; }
+    $(id).innerHTML = o + '<circle cx="' + f1(x[0]) + '" cy="' + f1(x[1]) + '" r="11" fill="' + css('--fg') + '" stroke="' + css('--panel') + '" stroke-width="4"/>'; }
+  function draw() { needles('kept', L, 2 * st.K); needles('sum', R, 0); now(); }
+
+  // ── HOW MUCH IS STILL TOLD: against the number of knocks, each mark four times the last ──
+  var W = 860, H = 190, LEFT = 58, TOP = 14, C = $('line'); C.innerHTML = '<g></g><g></g>';
+  function X(n) { return n < 1 ? LEFT + 30 * n : LEFT + 30 + (W - LEFT - 50) * Math.log(n) / Math.log(END); }
+  function Y(v) { return TOP + (H - TOP - 26) * (1 - v); }
+  function plot(who, w, ink) { var s = SIZES[st.row], o = ['M' + f1(X(0)) + ' ' + f1(Y(told(who, st.kind, s, st.K, st.back, 0)))], seen = 0; for (var p = 0; p <= 260; p++) { var n = Math.round(Math.pow(END, p / 260)); if (n !== seen) { seen = n; o.push(f1(X(n)) + ' ' + f1(Y(told(who, st.kind, s, st.K, st.back, n)))); } }
+    return '<path d="' + o.join('L') + '" fill="none" stroke="' + css(ink) + '" stroke-width="' + w + '" stroke-linejoin="round" stroke-linecap="round"/>'; }
+  function icon(x, y, P) { return rim(x, y, 14, P) + '<path d="M' + x + ' ' + (y + 5) + 'v-14" stroke="' + css('--fg') + '" stroke-width="3" stroke-linecap="round"/>'; }
+  function chart() { W = C.parentNode.clientWidth < 560 ? 420 : 860; H = W > 500 ? 190 : 170; C.setAttribute('viewBox', '0 0 ' + W + ' ' + H); var o = '<path d="M' + X(0) + ' ' + Y(1) + 'V' + Y(0) + 'H' + (W - 20) + '" fill="none" stroke="' + css('--hair') + '" stroke-width="2"/>';
+    for (var c = 0; c < COLS; c++) o += '<path d="M' + f1(X(Math.pow(4, c))) + ' ' + Y(0) + 'v7" stroke="' + css('--line') + '" stroke-width="2"/>';
+    var y = Y(told('kept', st.kind, SIZES[st.row], st.K, st.back, 0)), z = Y(1); if (y - z < 32) { z = y - 32; if (z < 14) { z = 14; y = 46; } }
+    o += plot('sum', 2.5, '--line') + plot('kept', 6, '--fg') + icon(20, y, 2 * st.K) + icon(20, z, 0); C.firstChild.innerHTML = o; now(); }
+  function now() { var x = X(st.n), s = SIZES[st.row], o = '<path d="M' + f1(x) + ' ' + TOP + 'V' + Y(0) + '" stroke="' + css('--line') + '" stroke-width="1.5"/>';
+    [['sum', 6, '--line'], ['kept', 8, '--fg']].forEach(function (v) { o += '<circle cx="' + f1(x) + '" cy="' + f1(Y(told(v[0], st.kind, s, st.K, st.back, st.n))) + '" r="' + v[1] + '" fill="' + css(v[2]) + '" stroke="' + css('--panel') + '" stroke-width="2"/>'; }); C.lastChild.innerHTML = o; C.setAttribute('aria-valuenow', st.n); }
+
+  // ── EVERY SIZE OF KNOCK, AND EVERY NUMBER OF THEM ──
+  var CELL = 26, G = 6, EDGE = 46;
+  function slice(x, y, r, s) { if (s >= 0.5) return ''; var a = TAU * s; return '<path d="M' + x + ' ' + y + 'L' + f1(x - r * Math.sin(a)) + ' ' + f1(y - r * Math.cos(a)) + 'A' + r + ' ' + r + ' 0 ' + (s > 0.25 ? 1 : 0) + ' 1 ' + f1(x + r * Math.sin(a)) + ' ' + f1(y - r * Math.cos(a)) + 'Z" fill="' + css('--fg') + '" stroke="' + css('--fg') + '" stroke-width="1"/>'; }
+  function table(id, who, P) { var o = '', w = EDGE + COLS * (CELL + G); $(id).setAttribute('viewBox', '0 0 ' + w + ' ' + (SIZES.length * (CELL + G) + 2));
+    SIZES.forEach(function (s, r) { var y = 1 + r * (CELL + G); if (r === st.row) o += '<rect x="0" y="' + (y - 2) + '" width="' + w + '" height="' + (CELL + 4) + '" rx="5" fill="none" stroke="' + css('--fg') + '" stroke-width="2"/>'; o += rim(20, y + CELL / 2, 12.5, P) + slice(20, y + CELL / 2, 11, s);
+      for (var c = 0; c < COLS; c++) { var h = (CELL - 4) * told(who, st.kind, s, st.K, st.back, Math.pow(4, c)), x = EDGE + c * (CELL + G); o += '<rect x="' + x + '" y="' + (y + 2) + '" width="' + (CELL - 2) + '" height="' + (CELL - 4) + '" fill="' + css('--faint') + '"/><rect x="' + x + '" y="' + f1(y + CELL - 2 - h) + '" width="' + (CELL - 2) + '" height="' + f1(h) + '" fill="' + css('--fg') + '"/>'; } });
+    $(id).innerHTML = o; }
+
+  // ── THE CONTROLS ──
+  function press(id, v) { Array.prototype.forEach.call($(id).querySelectorAll('button'), function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === String(v))); }); }
+  function all(o) { for (var k in o) st[k] = o[k]; press('segK', st.K); press('segB', st.back); press('segN', st.kind); aim(); if (!st.on) go(count(st.t)); table('gKept', 'kept', 2 * st.K); table('gSum', 'sum', 0); chart(); draw(); }
+  function count(t) { return t < 0 ? 0 : Math.min(END, Math.floor(Math.pow(4, t))); }
+  function again() { st.t = -0.6; if (!st.on) run(true); }
+  var last = 0; function tock(t) { if (!st.on) return; if (last) { st.t += Math.min(60, t - last) / 1300; if (st.t > COLS + 0.6) { st.t = -0.6; aim(); } var n = count(st.t); if (n !== st.n) { go(n); draw(); } } last = t; requestAnimationFrame(tock); }
+  function run(yes) { st.on = yes; last = 0; $('bPlay').textContent = yes ? 'Stop' : 'Play'; if (yes) requestAnimationFrame(tock); }
+  $('segK').addEventListener('click', function (e) { var v = +e.target.dataset.v; if (v) { again(); all({ K: v }); } });
+  $('segB').addEventListener('click', function (e) { var v = e.target.dataset.v; if (v) { again(); all({ back: +v }); } });
+  $('segN').addEventListener('click', function (e) { var v = e.target.dataset.v; if (v) { again(); all({ kind: v }); } });
+  $('bPlay').addEventListener('click', function () { run(!st.on); });
+  ['gKept', 'gSum'].forEach(function (id) { $(id).addEventListener('click', function (e) { var m = this.getScreenCTM(), r = Math.floor((e.clientY - m.f) / m.d / (CELL + G)); if (r >= 0 && r < SIZES.length) { again(); all({ row: r }); } }); });
+  // the spot: pressed or dragged on either set, both point at it, and the knocks begin again when it is let go
+  ['kept', 'sum'].forEach(function (id) { var S = $(id), held = false, was = false;
+    var put = function (e) { var m = S.getScreenCTM(), x = (e.clientX - m.e) / m.a, y = (e.clientY - m.f) / m.d; st.spot = [Math.max(12, Math.min(388, x)), Math.max(12, Math.min(388, y))]; st.t = -0.6; aim(); draw(); };
+    S.addEventListener('pointerdown', function (e) { held = true; was = st.on; if (was) run(false); try { S.setPointerCapture(e.pointerId); } catch (_) {} e.preventDefault(); put(e); });
+    S.addEventListener('pointermove', function (e) { if (held) put(e); });
+    ['pointerup', 'pointercancel'].forEach(function (k) { S.addEventListener(k, function () { if (held) { held = false; if (!calm) run(true); } }); }); });
+  // along the line: a number of knocks
+  (function () { var held = false, to = function (e) { var m = C.getScreenCTM(), x = (e.clientX - m.e) / m.a; walk(x < LEFT + 15 ? -0.6 : Math.max(0, (x - LEFT - 30) / (W - LEFT - 50)) * (COLS - 1)); };
+    C.addEventListener('pointerdown', function (e) { held = true; try { C.setPointerCapture(e.pointerId); } catch (_) {} e.preventDefault(); to(e); }); C.addEventListener('pointermove', function (e) { if (held) to(e); });
+    ['pointerup', 'pointercancel'].forEach(function (k) { C.addEventListener(k, function () { held = false; }); });
+    C.addEventListener('keydown', function (e) { var d = { ArrowRight: 0.25, ArrowUp: 0.25, ArrowLeft: -0.25, ArrowDown: -0.25 }[e.key]; if (d) { walk(Math.max(-0.25, st.t < 0 && d > 0 ? 0 : st.t + d)); e.preventDefault(); } }); })();
+  function walk(t) { if (st.on) run(false); st.t = Math.min(COLS - 1, t); go(count(st.t)); draw(); }
+  window.addEventListener('resize', chart);
+
+  var K = +q.get('K'), b = q.get('back'), s = +q.get('size'), n = +q.get('n'), p = (q.get('at') || '').split(',').map(Number);
+  if ([2, 4, 8, 16].indexOf(K) >= 0) st.K = K; if (['1', '4', '16', '0'].indexOf(b) >= 0) st.back = +b; if (['even', 'bell', 'rare'].indexOf(q.get('knocks')) >= 0) st.kind = q.get('knocks');
+  if (s >= 1 && s <= 12) st.row = Math.round(s) - 1; if (p.length === 2 && p[0] >= 0 && p[0] <= 1 && p[1] >= 0 && p[1] <= 1) st.spot = [400 * p[0], 400 * p[1]];
+  if (n >= 1) st.t = Math.min(COLS - 1, Math.log(n + 1e-9) / Math.log(4));
+  all({}); run(!calm && q.get('go') !== '0');
+  window.__keep = { state: st, all: all, told: told, sizes: SIZES, walk: walk, run: run, needles: function () { return { set: set, kept: L, sum: R }; } };
+})();
+</script>
+</body>
+</html>
