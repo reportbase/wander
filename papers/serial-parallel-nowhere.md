@@ -10646,11 +10646,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1844** (25 Dec 2026; Tom, of the wording offered: "yes, record the ruling"). **That the places of three members
   are a surface need not be put in. It comes out of one number to a read and of how reads cross: where two cross, any
   two near them cross near by. Without that last part there can be a fourth member, and no read is changed by it.
-  Argued, not proved.** Found when §2 was read cold: its arguments took the surface and the first page never said it.
+  It is classical (Löwen 1983).** The last sentence was "Argued, not proved" until the sources were looked up the same
+  day (Tom: "yes, change the last sentence of R1844"). Found when §2 was read cold: its arguments took the surface and the first page never said it.
   Asked whether it had to be put in, it did not (`plans/clauses.md` "The surface"). What had been left unsaid is what
   crossing without a jump means, and it is there that a, b and c are said to be all the members. Beside R1829 and
-  R1837, and moves neither. Read for a break by a second Claude and by no mathematician. Classical in kind (stable
-  planes, Salzmann and Löwen, from memory, not looked up). No new number (R1698).
+  R1837, and moves neither. In print for places locally compact (Löwen 1983, p. 109; the rooms, Salzmann 1969, 1.3).
+  The argument here does not take that beforehand; it was read for a break by a second Claude and by no mathematician.
+  No new number (R1698).
 - **R1843** (25 Dec 2026; Tom: "maybe its not so much not knowing N but that A and B are continuous streams"; of the
   wording offered, "yes, record the wording and put it in section 4"). **A and B are continuous streams, so there is
   no N in them to know: a count comes only where a stream is cut into parts, or where writes are kept and counted.
