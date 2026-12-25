@@ -30,10 +30,10 @@ lots of one stuff, and the currents and the energies are amounts held to one tot
 relation space needs parts that are anchored, neither to be had without the other, and different, and that compose by
 the turn (R1689, R1692). The four forms sort how parts stand against a whole, not which pairs are relation spaces.
 
-The carpenter's corner is different. The two sides stand square to each other, and it is their squares that add:
-**h² + v² = 1**. Call this the *arc*. It is the form for parts that are one thing's two legs. A thumb held out and turned:
-its reach across and its reach up. A quantum state of two outcomes: its two amplitudes. A moving clock: its speed as a
-share of light's, β, and its slowed rate, 1/γ, with β² + 1/γ² = 1. Energy and momentum, mc²/E and pc/E.
+The carpenter's corner is different. The two sides stand square to each other, and it is their squares that add: **h²
++ v² = 1**. Call this the *arc*. It is the form for parts that are one thing's two legs. A thumb held out and turned:
+its reach across and its reach up. A quantum state of two outcomes: the sizes of its two amplitudes. A moving clock:
+its speed as a share of light's, β, and its slowed rate, 1/γ, with β² + 1/γ² = 1. Energy and momentum, mc²/E and pc/E.
 
 The photographer's polarizer holds both at once. The amplitudes that pass and that are stopped are legs, so they sit on
 the arc. Their intensities are amplitudes squared, so they sit on the chord. One thing, two forms, and squaring takes you
@@ -136,9 +136,9 @@ The DHV takes the angle and pays a transcendental at every point; the SHV keeps 
 
 Under that package sit a lens, a collision, a moving clock, a quantum state, a polarizer, a pane of glass, a lever, a
 deflected α particle, and the four oldest ways of computing π. No one of these is new. A student meets each of them in
-a different course, in a different year, written in a different chart, and is rarely told that they are set in the same
-few forms, or that where the two parts are a relation space, as in the quantum state and the polarizer, one weight lies
-on them.
+a different course, in a different year, written in a different chart, and is rarely told that they are set in the
+same few forms, or that where the two parts are a relation space, as in the polarizer, and in the quantum state with
+the phase between its amplitudes held (R1839), one weight lies on them.
 
 That is the distinction Tom drew: classical does not mean well known. Every piece here is trivial, and every piece has
 been in print for a long time. Barycentric coordinates are Möbius's, from 1827. The rational circle is older than

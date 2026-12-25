@@ -14521,6 +14521,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   as a part of the ring runs out at 54; a read leaves a place, and the number shown for it is the page's choice. What
   keeps a place is brought from outside the page, so it says nothing of that question (R1835). No ruling, no new number
   (R1698).
+- **R1839 in the essays** (25 Dec 2026; Tom: "yes, check the essays"). Every passage on a quantum state in the essays
+  read against it. After 1 and 33, put right by another session, four more: 2, 41 and 43, which gave a spin's a and b
+  with no word of the phase, and 55, which said of every later read what holds at the pivots on one ring. The others
+  compare two states at a time, keep to one ring, or name the phase, and stand. No result and no number changed.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

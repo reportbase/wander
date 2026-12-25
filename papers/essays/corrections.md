@@ -34,9 +34,13 @@ put right; if one turns up again, the paper's side stands):
   one bit at K = 2; log₂ K reads at K = 2 leave the same slot (R1821, changing R1660).
 - *The corner is the thumb itself* (42, 43). The thumb is the gap from the pivot to the picked point, and the read's unit;
   the corner, or nexus, is where it ends (R1822, narrowing R1677).
-- *Every superposition of two states is one relation space* (1, 33). Found after the sixty were read, and put right in
-  the bodies on 25 December 2026. With the phase free it is many, a ring for each phase, all sharing the two ends; one
-  is had with the phase held (R1839).
+- *Every superposition of two states is one relation space* (1, 33), *or a spin's a and b are the two sizes alone*
+  (41, 43; a qubit's state said with no phase, 2). Found after the sixty were read, and put right in the bodies on 25
+  December 2026. With the phase free it is many, a ring for each phase, all sharing the two ends; one is had with the
+  phase held (R1839).
+- *No read of a record met often enough gives anything back, and telling and giving back are both full only at the
+  ends* (55). True of the pivots on the ring through the third party's two states, and not off it (R1839; the paper's
+  §15 "Off that ring"). Put right the same day.
 - *What a write is, said as settled*, or as needing a mass (1, 6, 16, 42). The wording is provisional, and no mass is
   needed (R1713, R1463).
 

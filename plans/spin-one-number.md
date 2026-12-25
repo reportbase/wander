@@ -101,7 +101,8 @@ opened for this. Kobayashi and others (2011) measured fringes moved in an eraser
   complex, and an experiment followed (Li and others 2022). Hoffreumon and Woods (2026, a preprint) answer that it does so only
   on an assumption no experiment can test. All from abstracts. A spin held to one ring does not do for two parties (above), so this is
   not a way back to one ring.
-- **The essays were not read for this.** Those written before R1837 may carry the same wording.
+- **The essays** were searched for it afterwards, on 25 December 2026, and every passage on a quantum state read.
+  Essays 1, 2, 33, 41, 43 and 55 were put right (`papers/essays/corrections.md`).
 
 ## Ruled, 25 December 2026 (R1839)
 
