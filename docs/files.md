@@ -10,6 +10,13 @@ told and the swing at its own, so a miss is seen as the two parting, and a wrong
 bits a byte begun there has right; a press on it starts there. `?swing=arm&pace=change&from=70`. `runs/swb/page-check.mjs` holds the page's reader to the run's: the middle miss is the same in all twelve
 settings. The made swing's 512 bytes and waits are as they were. Put right on the way: home's edge lit at a read had stayed lit. No text on it, no ruling; `plans/swing-byte.md`, "Two measured swings".
 
+*`plans/growing-body.md`, `runs/growing-body/check.py`, `after.py`* (25 Dec 2026, Tom: "yes, test the growing body"): does a body that
+grows by what hits it weigh its own record? Seven predictions first; six held and one missed (unlike hits settle at 0.41 far more slowly than
+foretold). Its step goes as 1/n by count with nobody averaging, but it keeps no place, only home and its weight. Found afterwards: the next
+step from the last alone, s/(1 + s), does as well as the whole record weighed for a still thing, so the record need not be kept; the price is
+following. A few great hits spoil it, as with planets' spins. Classical (Robbins and Monro 1951). A wording is offered, no ruling; the paper
+is unchanged.
+
 *`swing-byte.html`, a number put in (25 Dec 2026, Tom: "it would be interesting to enter a number or byte and the animation
 shows how to sweep that number").* A box for a number, its bits beside it to press, and a drawing of the eight sweeps. A row is
 one crossing laid straight with home in its middle. The thin line is how far the swing goes on before that read, out at the
