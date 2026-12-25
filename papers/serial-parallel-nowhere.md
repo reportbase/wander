@@ -14561,6 +14561,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   read. What lies across comes out, though no step lands on it. A shorter argument than R1830's, read for a break by
   a second Claude and by no mathematician. A wording is offered, not ruled; the paper unchanged; no new number
   (R1698).
+- **Essay 65, The calendar with no last page** (25 Dec 2026; Tom: "write an essay on what the calendar dial taught";
+  `papers/essays/65-the-calendar-with-no-last-page.md`; the page `endless.html` in `reportbase/calendar`, Tom: "yes,
+  build the calendar dial"). The dial's two ends, (0, −1) and (0, 1), add to nothing, so its middle, home, is put in; as
+  a ratio they are one place. A thing at distance d told to a fineness w against a known A takes log₂(π(A² + d²)/(Aw))
+  bits by the handover, least at A = d, and there 1.65 more than an even list that knew the range; a known thing out by
+  r either way adds log₂((r + 1/r)/2). It is the code length the density gives, classical. A kept row says nothing
+  without its key (R1784), and where home is now the key has that moment in it. No ruling, no new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
