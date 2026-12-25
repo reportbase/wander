@@ -10643,6 +10643,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1854** (25 Dec 2026; Tom, of the wording offered: "yes, record the ruling and put it on the first page"). **The
+  write can find K from home's last step. Make each next read's places as wide as that step. For a thing that holds
+  still K then doubles at every read, and the quantization loss goes to 0. For a thing that moves, the move sets the
+  step, and the loss settles at about a tenth of what the move takes, a slow thing or a fast one, however its moves
+  are spread. Home and its last step are all that is kept, and nothing of the thing's is put in. What is put in is
+  that a place is as wide as the step, which is a ratio, and that K may change from read to read with all its places
+  there. A narrower place makes the loss smaller, and how small is enough is not the loss's to say. That anything in
+  the world does this is not shown. The mathematics is known in signal coding.** It takes the place of the first
+  page's third clause for the write, in which the most the thing can move was put in. That is now for where K stays
+  as it is (R1847, R1852). On R1853, R1810.
 - **R1853** (25 Dec 2026; Tom, of the wording offered: "yes, record the halvings ruling and correct those three").
   **The quantization loss is the steps home has not yet taken. After a read of K, home at the middle of the place
   kept, each further halving is one bit and one step, and what the read holds, one less the loss, is the product of
@@ -14869,6 +14879,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   new, and the conditions in "How much of the record is enough", "A grain of dust" and "An answer that leans";
   claims C5.35, C5.39 and C5.42; `runs/moving-record/jumps.py`, new. The faults were found by a second Claude that
   worked the claims from scratch. R1846 needed only its own condition said.
+- **R1854 recorded** (25 Dec 2026; Tom: "yes, record the ruling and put it on the first page"): *Reads and Writes*
+  the first page, the write's second and third clauses and what follows from them, and two rows of the table; §5 "K
+  from home's last step", new; a line in §4 "Which K a read uses" and in the open questions; C5.43; the state page;
+  both rules files; Jayant 1973 in the references.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

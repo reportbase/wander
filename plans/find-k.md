@@ -1,7 +1,7 @@
 # The write can find K from home's last step
 
 *25 December 2026. Tom: "the write could use this information to figure out k"; then "yes, work out the ruling that
-the write can find K". Not ruled. Script: `runs/find-k/check.py` (five seconds). It takes the place of the rule in
+the write can find K". Ruled (R1854). Script: `runs/find-k/check.py` (five seconds). It takes the place of the rule in
 `plans/j-write.md`, which ran away for a thing that mostly rests.*
 
 **In short: it can, and with nothing of the thing's put in.** The rule is one line: *make the next read's places as
@@ -92,7 +92,7 @@ It also gives Tom's words of 24 December a plain meaning, that with K and the lo
 free parameter, it's a closed mechanism": the thing's move sets the step, the step sets K, K sets the loss, and the
 loss is held to one part of the move. The one part is the choice that is left.
 
-## A wording offered, not ruled
+## Ruled, 25 December 2026 (R1854)
 
 > The write can find K from home's last step. Make each next read's places as wide as that step. For a thing that
 > holds still K then doubles at every read, and the quantization loss goes to 0. For a thing that moves, the move sets
