@@ -49,7 +49,9 @@ a crossing and 1/32, the best there is, eight reads leave 16 of the 256, one row
 reads whose waits are set beforehand have 32 edges right round between them. So the byte comes of the keeping and not of
 the going round. Pick any of the 256 and the next eight reads begin there. Checked in the page: 256 of 256 by the place
 kept, 16 left every time by even waits, and the drawn swing on its line in 5,376 drawings. A demonstration, never evidence;
-the pace is put in, steady and known. Account `plans/swing-byte.md`, check `runs/swing-byte/check.py`. Params `waits=even`,
+the pace is put in, steady and known. Account `plans/swing-byte.md`, check `runs/swing-byte/check.py`; how it scales is there too
+(`runs/swing-byte/scale.py`): more swings are easy, and each bit more from one place asks for a pace known a little more than twice
+as well, 1 part in 31,000 for 8 bits and in 2.6 trillion for 32. Params `waits=even`,
 `byte` (0 to 255), `go=0`; hook `window.__byte`. No text on it, and nothing in the paper was changed.
 
 *`swing.html`, the write added (25 Dec 2026, Tom: "This may be our thesis in one demo", then, of the write being what the page
