@@ -13781,6 +13781,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **BYT run 2, the Earth's field at one second: Y4, Y6, Y7 held, Y5 killed at Sitka** (25 Dec 2026; Tom: "yes", to
+  planning a search for a stream sampled finely enough to hold a byte; `plans/byt-plan.md`, `runs/byt/byt2.py`,
+  `run2.txt`, `obs2.sha256`; predictions committed first, 161a80f; the data from `geomag.usgs.gov`, a host allowed for
+  it in a new personal environment Tom approved): a measured stream holds a byte; the field's total intensity at
+  Fredericksburg, Honolulu and Boulder, a week of one-second values against its own size, never left a byte's slot (±211
+  to ±314 nT) through the storm of 1 January, and the cycle's depth was set by how long it had written, 9 at the week's
+  end; at Sitka and College, under the auroral zone's edge, the field moved 1,374 to 1,511 nT and the cycle lost the
+  byte for 32 to 34 hours; held, not ruled.
 - **BYT run 1, a measured stream that holds a byte: Y1, Y2, Y3 held** (25 Dec 2026; Tom: "yes", to planning the search
   for a measured stream that holds a byte; `plans/byt-plan.md`, `runs/byt/byt.py`, `run1.txt`; predictions committed
   first, d3deb2d): a byte needs a stream moving less than 6 × 10⁻⁶ of its stage per act; no stream in the Jena file
