@@ -1363,3 +1363,9 @@ own making": a thing held by contacts of many strengths, under a push that adds 
 way and start small on a turn, Rayleigh's law. What gives the push toward the thing, and keeps it, is put in. The open
 question on what starts the next read points to it. C5.48 and one reference are new. No premise moved; no new number
 (R1698).*
+
+*25 December 2026: R1857 checked from scratch by a second Claude (Tom: "Check R1857"). The first page and the ruling
+stand. §5 "Half the last step": the exact part now asks that no move be told by the ones before; 13.8 M is about 18 M,
+the first having come from a least width in the script; moves fitted to the places do worse than the patterns tried;
+the smaller loss is wholly paid for in bits; and "It cannot run away" is new, with a bound that is exact. In "K from
+home's last step" 5.4 M is about 5.7 M, for the same cause. C5.46 follows. No premise moved; no new number (R1698).*

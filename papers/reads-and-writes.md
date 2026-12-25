@@ -1999,7 +1999,7 @@ takes.
 *What is put in.* That a place is as wide as the step. It is a ratio and has no size, but it is a choice: with places
 half as wide the loss is about a fifth of it, 0.022 of M for a bell, and how small is enough is not the loss's to say
 (R1810). And K has to be free to change with all its places there. With four either side of home and no more, a thing
-that rests nine in ten misses 5.4 M. The K found is the cycle's, on that thing, and not the thing's own.
+that rests nine in ten misses about 5.7 M. The K found is the cycle's, on that thing, and not the thing's own.
 
 *What is known.* That the next width is the last one times a number set by the place just kept is known in signal
 coding (Jayant 1973), and so is that such a width settles where each value is not told by the ones before (Goodman and
@@ -2061,7 +2061,7 @@ them. There is no new number (R1698; `runs/ripples/check.py`; `runs/ripples/more
 
 **Half the last step** (R1857). *Make the next read's places half as wide as home's last step.* That is "K from home's
 last step" with its one ratio ½ and not 1. No more is kept, home and its last step, and there is no mean and no T.
-With a step of d, K is 2π/d, twice as large. It suits a thing that holds still and one that moves.
+With a step of d, K is 2π/d, twice as large for the same step. It suits a thing that holds still and one that moves.
 
 *A thing that holds still* is, after the first read, always in one of the four places nearest home. Each read leaves
 about a bit and a half, where the ratio 1 gives one (exact for the first eleven reads from K = 2: 17.3 bits against
@@ -2069,32 +2069,47 @@ about a bit and a half, where the ratio 1 gives one (exact for the first eleven 
 
 *A thing that moves* is told at a loss that hardly asks how its moves are spread. Under twelve laws where no move is
 told by the ones before it came out from 0.0213 to 0.0234 of M, so about a forty-fifth, with the largest 1.10 times
-the least. By the ratio 1 that is 1.41 times, and by the mean of ten steps 1.12. Some of the laws rest for 99 reads in
-100, and those were run again with nothing rounded but K. Just before the next read the thing is missed by 1.02 to
-1.07 M. When the move grew sixteen times the width was right to 2 in 100 one read after. Of 400 patterns gone through
-over and over the loss was 0.015 to 0.033 of M, though one was missed by 1.5 M before a read (computed).
+the least. By the ratio 1 that is 1.41 times, and by the mean of ten steps 1.12. Under 600 more laws, picked at random
+with a mean of zero, it was 0.0207 to 0.0232. Some of the twelve rest for 99 reads in 100, and those were run again
+with nothing rounded but K. Just before the next read the thing is missed by 1.02 to 1.07 M. When the move grew
+sixteen times the width was right to about 2 in 100 one read after. Of 400 patterns drawn at random and gone through
+over and over the loss was 0.015 to 0.033 of M. Moves fitted to the places do worse, a to and fro with a loss of 0.078
+M, missed by 2.15 M before a read (computed).
 
-*Why.* Say the thing is spread evenly over the place it is kept in, with home at the middle. What home misses just
-before a read is, on the mean, the square of the step it takes and the loss together. It is also M and the loss
-together, since the move has been added to what the last read left. So in the long run the step's square is M, on the
-mean, and with places f times as wide the loss is f²M/12, whatever the law (exact, where the spread is even): M/12 at
-the ratio 1 and M/48 at ½. The spread is not quite even, and it comes nearer to it the narrower the places are beside
-the moves. The loss runs up to 46 in 100 over at the ratio 1, up to 12 in 100 at ½ and 4 at ¼ (computed, and not
-proved to go so).
+*Why.* Say no move is told by the ones before, and that at every read the thing is spread evenly over the place it is
+kept in, with home at the middle. What home misses just before a read is, on the mean, the square of the step it takes
+and the loss together. It is also M and the loss together, since the move has been added to what the last read left.
+So in the long run the step's square is M, on the mean, and with places f times as wide the loss is f²M/12, whatever
+the law of such moves (exact, where the spread is even at every read): M/12 at the ratio 1 and M/48 at ½. The spread
+is not quite even, and it comes nearer to it the narrower the places are beside the moves. Under the laws run the loss
+goes up to 46 in 100 over at the ratio 1, to about 12 in 100 at ½ and 4 at ¼ (computed, and not proved to go so).
 
-*What it costs.* K is twice as large and a read leaves more bits, so the smaller loss is paid for. And all the places
-have to be there, as the first page has them: the place kept lay up to 133 from home. Where they are few the mean of
+*It cannot run away* (exact, for moves small beside the ring and K not made whole). What a read leaves is at most half
+a place, and the place was f of a step wide, so at ½ it is at most a quarter of the step before. The next step is the
+move with what was left before it and after it, so on the mean, by squares, home's steps are at most 1/(1 − f) times
+the moves, twice at ½. So whatever the moves are, chosen against it or not, the loss is between M/108 and M/12, and
+the thing is missed by no more than 2¼ M before a read. Where the moves have a mean of zero and none is told by the
+ones before, the loss is between M/72 and M/24, and the miss no more than 1⅛ M. At the ratio 1 the same argument gives
+no bound at all. So a ratio under 1 has a reason, though not ½ over another.
+
+*What it costs.* The smaller loss is wholly paid for. By a bell's moves K is nearly three times as large on the mean
+as at the ratio 1, and a read leaves 3.8 bits and not 2.6. One width kept all along that leaves 3.8 bits loses a third
+as much, and so does the mean of ten steps with its places made narrow enough. So the rule does not miss least for its
+bits. What it has is that nothing of the thing's is told to it, and that a thing that holds still is told as well
+(computed). And all the places have to be there, as the first page has them. By laws that do not rest the place kept
+was within 133 of home 999 reads in 1,000, and for a thing that rests there is no most. Where they are few the mean of
 many steps does better for a thing that moves. With four on each side a bell's moves are missed by 1.57 M, and by the
-mean of ten steps 1.10 M; for a thing that rests nine reads in ten it is 13.8 M and 1.5 M. With only two places kept
-on each side home's longest step is a place and a half, so the next places are always narrower, and a thing that moves
-is lost. With an answer that leans, a thing that holds still is told until the loss is about a twenty-third of what
-the lean takes.
+mean of ten steps 1.10 M; for a thing that rests nine reads in ten it is about 18 M and 1.5 M, and the first grows
+without end the more it rests. With only two places kept on each side home's longest step is a place and a half, so
+the next places are always narrower, and a thing that moves is lost. With an answer that leans, a thing that holds
+still is told until the loss is about a twenty-third of what the lean takes, though home itself stays off by about the
+whole lean at every read.
 
 *What is put in* is the ½, a choice as the 1 was. A smaller ratio gives a smaller loss at a larger K, and no ratio is
 best. How small is enough is not the loss's to say (R1810). A width made from the last value given is known in signal
 coding, as in "K from home's last step", and the half is not claimed to be ours. The streams were made for it and are
 no evidence about the world, nothing was found in the world that does it (R1855), and there is no new number (R1698;
-`runs/one-rule/check.py`; `runs/one-rule/rests.py`; `plans/one-rule.md`).
+`runs/one-rule/check.py`; `runs/one-rule/rests.py`; `runs/one-rule/second.py`; `plans/one-rule.md`).
 
 **Marks of its own making** (R1858). In the passages before, a place is kept in one thing and a width follows a step
 in another. Say home's own move makes the places. It goes from one place to the next and leaves a trough as long as

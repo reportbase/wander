@@ -1,0 +1,25 @@
+A. Four places kept on each side of home, a thing that rests and then moves by a bell: missed before a read over M, give or take
+   rests 90 in 100, places 1/1 of the step: 5.67 +- 0.08
+   rests 90 in 100, places 1/2 of the step: 18.27 +- 0.25
+   rests 90 in 100, the mean of ten steps: 1.48 +- 0.01
+   rests 99 in 100, places 1/1 of the step: 54.46 +- 1.49
+   rests 99 in 100, places 1/2 of the step: 190.30 +- 5.46
+   rests 99 in 100, the mean of ten steps: 9.84 +- 0.13
+
+B. Moves chosen against the rule: loss over M, missed over M, and the least and most move over the root mean square
+   to and fro, fitted to the places, f = 0.5: 0.0775 2.1512 0.5850 1.5598
+   to and fro, fitted to the places, f = 1: 0.5000 2.2498 0.0000 1.7114
+   two moves over and over, f = 0.5: missed at most 1.52, with a loss of 0.0334
+
+C. A bell's moves: bits a read, loss over M, 1/width on the mean, missed over M
+   the last step times 1: 2.61  0.1010  1.79  1.099
+   the last step times 0.5: 3.80  0.0218  5.06  1.021
+   one width all along, 0.7: 2.62  0.0408  1.43  1.041
+   one width all along, 0.3: 3.79  0.0075  3.33  1.007
+   the mean of ten steps times 0.72: 2.56  0.0473  1.38  1.047
+   the mean of ten steps times 0.3: 3.82  0.0076  3.44  1.008
+
+D. 600 laws of four sizes, of mean zero, no move told by the ones before: loss over M, least and most; missed over M, least and most
+   f = 1: 0.0867 to 0.1260; 1.048 to 1.331
+   f = 0.5: 0.0207 to 0.0232; 1.009 to 1.066
+   proved at 1/2: the loss between M/72 = 0.0139 and M/24 = 0.0417, the miss no more than 9/8; for any moves at all M/108 = 0.0093, M/12 = 0.0833 and 9/4

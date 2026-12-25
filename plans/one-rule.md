@@ -34,7 +34,7 @@ gone through over and over.
 - **An answer that leans** is no trouble. For a thing that holds still the places stop at some width beside the lean,
   and the loss is then 0.044 of the lean's square, where the ratio 1 gives 0.19.
 - **Long rests were checked with nothing rounded but K,** since the places narrow past what a machine's figures hold.
-  The loss came out 0.0226 to 0.0233.
+  The loss came out 0.0228 to 0.0235.
 
 ## Why
 
@@ -55,8 +55,8 @@ computed and not proved.
 - **All of them have to be there.** By the three laws without rests the place kept was within 133 of home 999 reads in
   1,000. At the ratio 1 it was 30, and by the mean of ten 6. R1854 has all the places there to be kept, so this is
   nothing new put in. Where they are few the mean does better, run before it was ruled: with 4 on each side a bell's
-  moves are missed by 1.57 M and by the mean of ten by 1.10 M, and a thing that rests nine reads in ten by 13.8 M and
-  1.49 M. With only two places kept on each side home's longest step is a place and a half, so the next places are
+  moves are missed by 1.57 M and by the mean of ten by 1.10 M, and a thing that rests nine reads in ten by about 18 M
+  and 1.5 M. With only two places kept on each side home's longest step is a place and a half, so the next places are
   always narrower, and a thing that moves is lost.
 - **The ½ is a choice,** as the 1 was. At ¾ and at ¼ the rule works too, and the smaller the ratio the smaller the
   loss, with no best one. How small a loss is enough is not the read's to say (R1810).
@@ -77,6 +77,30 @@ stays true as it stands, and its *tenth* would be about a forty-fifth.
 A step size made from the last one is classical in signal coding (Jayant 1973, not opened). A ratio of its own to set
 is what every such coder has, and no claim is made that this one is new. There is no new number (R1698). The streams
 were made for this and are no evidence about the world, and nothing in the world was looked for that does it (R1855).
+
+## What the second check found
+
+The same day a second Claude checked this from scratch, without reading the scripts or this note until it had its own
+answers (Tom: "Check R1857"). The rule and the ruling stand. What was wrong is put right above and in the paper, and
+what it found was run here again in `runs/one-rule/second.py` (half a minute).
+
+- **The exact part needs a condition the paper had left out:** no move told by the ones before, as well as an even
+  spread at every read.
+- **13.8 M was wrong.** `check.py` let no width go under 1e-9, and with few places kept a resting thing's places have
+  to narrow further and then come back. In whole numbers it is about 18 M, and at 99 rests in 100 about 190 M. The
+  same cause made R1854's 5.4 M, which is about 5.7 M.
+- **`rests.py` counted its jumps from the first read and the loss only from the 500th,** so its figures were 0.8 in
+  100 low.
+- **Worse moves than the 400 patterns.** A to and fro whose moves are fitted to the places has a loss of 0.0775 M and
+  is missed by 2.15 M. It has to know the places, so it is a thing that works against the rule.
+- **It cannot run away.** What a read leaves is at most fD/2, by root mean squares, where D is the step's. The step is
+  the move, with what was left before added and what is left after taken off. So D is at most √M + fD, which is √M/(1
+  − f). At ½ the loss is then M/12 at most and M/108 at least, and the miss 9/4 M at most, for any moves. If the moves
+  have a mean of zero and none is told by the ones before, D² is at most M/(1 − f), and the loss is between M/72 and
+  M/24. This is for small moves, with K not made whole.
+- **The smaller loss is wholly paid for.** By a bell the ratio ½ leaves 3.80 bits a read and loses 0.0218 M. One width
+  kept all along loses 0.0075 M at 3.79 bits. At the ratio 1 it is 2.61 bits and 0.101 M, against 0.041 M. So the rule
+  is for not having to be told the size of the moves, and not for the fewest bits.
 
 ## Ruled, 25 December 2026 (R1857; Tom: "Record the ruling")
 
