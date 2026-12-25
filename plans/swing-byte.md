@@ -112,6 +112,32 @@ What the runs on measured swings found is on the page now, beside the made one. 
 Under the swing is one bar of one length, a in blue and b in red, cut where the swing stands: a/(a + b) of it blue, from how far out the swing is and how fast it goes, each as a part of its own most. More of one is less of the other, and
 nothing is added. The swing drives it, and it can be taken hold of, which moves the swing and begins the eight reads again. *Checked:* over four crossings the blue is a/(a + b) to within the drawing's rounding.
 
+## A made swing that is not perfect (25 December 2026; Tom: "return to the demo", then "yes, add all three to the byte demo")
+
+What the measured swings taught (`plans/swb-plan.md`) comes of two things the made one had not: home off the middle, and dying down. Now each
+can be put in by hand on the made swing, one at a time, and the page's three paces go for it too. How many of the 256 come back right
+(`runs/swing-byte/uneven.py`, about a second):
+
+| Home off, as a part of the width | Lost a crossing | By the last crossing | By the last two, by side | By the last four, changing |
+| --- | --- | --- | --- | --- |
+| 0 | none, or a hundredth | 256 | 256 | 256 |
+| 0.02 | none | 2 | 256 | 256 |
+| 0.02 | a hundredth | 2 | 227 | 217 |
+| 0.05 | none | 2 | 256 | 256 |
+| 0.05 | a hundredth | 2 | 132 | 132 |
+| 0.10 | none | 2 | 256 | 256 |
+| 0.10 | a hundredth | 2 | 78.5 | 82 |
+
+Each place is tried four ways, on either side of home, going out and coming back, and each counts a quarter. The width is what it is as the
+byte begins; as the swing dies down home is farther off for how wide it is, so 0.05 at full width is 0.10 at half.
+
+- *By side* puts right all that home does by itself, wherever it is, and not what dying down adds: the long side is longer still the next time
+  round. That is SWB run 6's finding shown on a made swing, and no evidence for it.
+- *The last four* are no better here. What they allow for is the whole round growing shorter, and this swing's round does not.
+- *The last two halved*, both sides alike, is not on the page: 15.5 of 256 with home off by 0.05, and 9 by 0.10.
+- *Put in:* the pace is the same at any width, as a thing's on springs is and a wide pendulum's is not, so that nothing else goes wrong. At half
+  its width the swing is drawn out again.
+
 ## What is left
 
 A measured swing, whose pace drifts as it dies down. PDM run 2 read one (an encoder on a pendulum's arm, 1 kHz, 149
