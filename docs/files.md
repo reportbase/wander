@@ -1,3 +1,9 @@
+*`plans/sharp-reads.md`, `runs/sharp-reads/check.py` (25 Dec 2026, Tom: "yes, work out whether the paper needs sharp
+reads").* It does not, but for a thing that holds still told without end, and for the handover. One rule covers sharp
+reads and reads that lean: the mean of d · g(d) is (s + m²/s)/2, least at s = m, and one step of m does as well as the
+whole record at six leans. J is the least a read of K places can miss. Not ruled; a wording is offered. About thirty
+seconds; its output is beside it.
+
 *`plans/world-step.md`, `runs/world-step/check.py` (25 Dec 2026, Tom: "yes, look for things that make a step like
 that").* What in the world makes R1845's step. A grain of dust in space does, catching electrons and ions one at a time:
 one of two kept at each arrival, a step always the same, toward where the two come alike. Its answer comes by shares,

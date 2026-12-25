@@ -1,0 +1,36 @@
+A. One fixed step s, a thing that wanders by m. Mean of d g(d), over m, against (s/m + m/s)/2 for any lean at all
+   sharp      w =  1 m: s = 0.5 m 1.248 (1.250), s = 1 m 0.999 (1.000), s = 2 m 1.250 (1.250)
+   straight   w =  3 m: s = 0.5 m 1.250 (1.250), s = 1 m 1.002 (1.000), s = 2 m 1.250 (1.250)
+   tanh       w =  3 m: s = 0.5 m 1.249 (1.250), s = 1 m 1.000 (1.000), s = 2 m 1.250 (1.250)
+   error law  w =  3 m: s = 0.5 m 1.249 (1.250), s = 1 m 1.000 (1.000), s = 2 m 1.250 (1.250)
+   error law  w = 30 m: s = 0.5 m 1.244 (1.250), s = 1 m 0.996 (1.000), s = 2 m 1.245 (1.250)
+
+B. One fixed step of m against the whole record: how far home is from the thing (rms, in m)
+   sharp                  one step 1.260   whole record 1.259 +- 0.003
+   leaning, w = 0.3 m     one step 1.323   whole record 1.325 +- 0.006
+   leaning, w = 1 m       one step 1.554   whole record 1.561 +- 0.005
+   leaning, w = 3 m       one step 2.107   whole record 2.113 +- 0.010
+   leaning, w = 10 m      one step 3.387   whole record 3.393 +- 0.017
+   leaning, w = 30 m      one step 5.608   whole record 5.593 +- 0.042
+
+C. A thing that holds still, home at the middle of all that is known. What is left (rms, in slots) after n reads
+   edge blurred over   n = 1, 2, 4, 6, 8, 16, 32 (0.00002 is the grid)
+   0                 0.14170  0.07259  0.01785  0.00450  0.00115  0.00002  0.00002
+   0.01              0.14182  0.07283  0.01858  0.00723  0.00473  0.00266  0.00180
+   0.1               0.14612  0.08634  0.04813  0.03703  0.03238  0.02392  0.01686
+   0.5               0.23707  0.21442  0.18004  0.15002  0.13738  0.11114  0.08083
+
+D. K = 2 on a pair's ring, the even weight. What one read tells of the thing, and what it misses (J)
+   sharp: 1 bit, J = 0.1894. By a^2/(a^2 + b^2), one photon's law: 0.4427 bit (1/ln 2 - 1 = 0.4427), J = 0.5000
+   K places from home to across, 2K right round, all leaning alike: the share kept is |mean of e^(iu) in a place|^2
+   K = 2: sharp J = 0.1894 (1 - sinc^2(pi/2K) = 0.1894), the least of any lean; the least of 300 drawn 0.98
+   K = 3: sharp J = 0.0881 (1 - sinc^2(pi/2K) = 0.0881), the least of any lean; the least of 300 drawn 0.97
+   K = 4: sharp J = 0.0504 (1 - sinc^2(pi/2K) = 0.0504), the least of any lean; the least of 300 drawn 0.96
+   K = 8: sharp J = 0.0128 (1 - sinc^2(pi/2K) = 0.0128), the least of any lean; the least of 300 drawn 0.90
+   photon's law: how finely one answer tells a small turn is the same wherever home stands: 4.0000 to 4.0000, but at the ends
+
+E. The handover, digits each wrong with chance q and none put right: digits right in a row before the first wrong one, on the mean
+   q = 0: without end
+   q = 0.01: 99
+   q = 0.1: 9
+   q = 0.25: 3
