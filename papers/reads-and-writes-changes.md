@@ -1418,3 +1418,9 @@ is where K stays at 2. The first page is unchanged. No premise moved; no new num
 home is a wall and what comes from the thing stays on the side it fell and pulls, the wall tells the side and keeps
 the pushes. The crest of an ice sheet has nearly this, and nothing was found with all the parts. The open question on
 what starts the next read points to it. C5.51 and one reference are new. No premise moved; no new number (R1698).*
+
+*25 December 2026: the third clause for the write is a comparison (Tom: "Change the clause"; R1862). The next read's
+places are "no wider than the step home has just taken", where they were a fixed part of it. The bound under it now
+holds for moves of any size and with K a whole number, so "for moves small beside the whole and before K is made a
+whole number" is taken out. The half is the example the numbers are by. §5, the table and the state page follow. The
+clause asks less, and is still put in. No new number (R1698).*

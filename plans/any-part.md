@@ -54,7 +54,7 @@ there is only the most it can be. On streams, with any part up to the whole step
 it came to 0.019 to 0.031 M, and at the widest allowed to 0.046 to 0.101 M. Narrower places lose less and cost a larger
 K, as before.
 
-## What this offers the first page (Tom's to rule on)
+## What this offers the first page (ruled, R1862)
 
 The plainest line is the step itself, and it needs no ratio, only a comparison:
 
@@ -70,3 +70,8 @@ within the step is put in.
 That anything in the world does it (R1855). That the bound is new: a width that follows the last value given is known
 in signal coding, whose proofs that such a rule does not run away were not looked up. The streams are no evidence about
 the world, and there is no new number (R1698).
+
+## Ruled, 25 December 2026
+
+Tom, asked whether to change the first page's third clause to "no wider than the step home has just taken": "Change
+the clause". It is R1862, and the clause is the one above.

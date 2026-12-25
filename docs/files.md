@@ -72,7 +72,7 @@ checked the J notes (E to H; a minute). Ruled the same day (R1853), with R1845, 
 *`plans/any-part.md`, `runs/any-part/check.py` (25 Dec 2026, Tom: "Work it out").* Whether the next read's places have
 to be a fixed part of home's last step. They do not: any part, another at every read, if none is over one line under
 2, with the argument, the worst moves and parts together can do, and why K stays at 2 from a ratio of 1.6. It offers
-the first page "no wider than the step home has just taken". Six seconds.
+the first page "no wider than the step home has just taken", its clause since R1862. Six seconds.
 
 *`plans/one-rule.md`, `runs/one-rule/check.py`, `runs/one-rule/rests.py` (25 Dec 2026, Tom: "Work out one rule").* One
 rule for the write's places that suits a thing that holds still and one that moves: half as wide as home's last step,

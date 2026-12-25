@@ -107,21 +107,23 @@ it is exact or classical.
 - *The rest is paint.* Whatever shows up in the K places says nothing of any line above (§2; R1695, R1705).
 
 **Put in for the write.** One thing, in three clauses, and it stands beside the read and does not follow from it
-(R1847; §4, §5, "Half the last step"; R1746, R1831, R1836, R1854, R1857, R1860).
+(R1847; §4, §5, "A part that is not fixed"; R1746, R1831, R1836, R1854, R1857, R1862).
 
 1. *A thing.* Something in the world stands at a place on the read, and at each read one place of the K is kept, the
    one it is in, for certain or only more often than another.
 2. *A next read.* For the next read home goes to the middle of that place. So there is a cycle. The step it takes is
    home's, and not one of the K.
-3. *Its places.* The next read's places are a fixed part of the step home has just taken, half of it say. So K may
-   change from one read to the next. It is the nearest whole number, 2 at least, and all its places are there to be
-   kept.
+3. *Its places.* The next read's places are no wider than the step home has just taken. So K may change from one read
+   to the next. It is a whole number, 2 at least and large enough for that, and all its places are there to be kept.
 
-Say first that the place it is in is kept for certain, and take the half, as all the numbers here do. After the first
-read a thing that holds still is always in one of the four places nearest home, two on each side. So each step is half
-a place or a place and a half, K grows at every read, and each further read of a pair leaves about a bit and a half. A
-read's quantization loss is what halving the place again and again would still bring (§5, "The loss is the steps still
-to come"; R1853), and here it goes to 0. Those halvings are not the steps home takes here.
+Say first that the place it is in is kept for certain. Then a thing that holds still is closed in on, by at least a
+half every two reads (exact; §5, "A part that is not fixed"). How fast, and at what loss, hangs on how narrow the
+places are, and the numbers here are for one example: places half as wide as the step, K being the nearest whole
+number. After the first read a thing that holds still is always in one of the four places nearest home, two on each
+side. So each step is half a place or a place and a half, K grows at every read, and each further read of a pair
+leaves about a bit and a half. A read's quantization loss is what halving the place again and again would still bring
+(§5, "The loss is the steps still to come"; R1853), and here it goes to 0. Those halvings are not the steps home takes
+here.
 
 For a thing that moves, the move sets the step, the step sets K, and K sets the loss. *What the move takes* is its
 mean square, once right round being 2π, which for a small move is the share it takes from what is held. The loss
@@ -130,22 +132,24 @@ settles, on the mean, at about a forty-fifth of that. That number is mostly the 
 the moves are, or how they are spread, if no move is told by the ones before and their spread is no more than about a
 third of the way to what lies across (computed; §5, "Half the last step").
 
-Nor can it run away. What a read leaves is at most half a place, so with places half as wide as the step it is at most
-a quarter of that step. The next step is then the move and at most two such quarters, and home's steps are never more
-than twice the thing's moves, by the mean of their squares, whatever the moves are. So the loss is never over a
-twelfth of what the move takes. That is exact, for moves small beside the whole and before K is made a whole number.
-Any ratio under 2 has a bound too, a looser one the larger the ratio. At 2 there is none, and even a thing that holds
-still need never be closed in on (§5, "Half the last step").
+Nor can home run away, whatever the thing's moves are, large or small. By the third clause alone home's steps are
+never more than six times the moves, by the mean of their squares (exact), and the worst found was about three times
+(computed). By the half it is plain to see. What a read leaves is at most half a place, so at most a quarter of the
+step before. The next step is then the move and at most two such quarters, and home's steps are never more than twice
+the moves. So the loss is never over a twelfth of what the move takes (exact, where K is the least whole number that
+is large enough). The line need not be the step itself. Any line under twice the step serves, a worse one the nearer
+it is to twice. At twice there is no bound, and even a thing that holds still need never be closed in on (§5, "Half
+the last step", "A part that is not fixed").
 
 The loss is of a thing as likely anywhere in its place, and home can be off by more. After a jump the next places are
 wide and home is at the edge between two, so the next read takes home off the thing by a quarter of the jump. Where a
 few moves are much larger than the rest home is off, after a read, by as much as a fifteenth of what the move takes
 (§5).
 
-Nothing of the thing's is put in, and home and its last step are all that is kept. That a place is a fixed part of the
-step is put in. The part is a ratio and has no size. Any under 2 keeps home from running away, and nothing here picks
-one, so the half is an example and not a premise (R1860). How small a loss is enough is not the read's to say, nor the
-loss's (R1810).
+Nothing of the thing's is put in, and home and its last step are all that is kept. That the places are no wider than
+the step is put in. It is a comparison. It has no size, and no ratio has to be picked for it. How much narrower they
+are, and whether by the same part at every read, is left open, so the half is an example and not a premise (R1862).
+How small a loss is enough is not the read's to say, nor the loss's (R1810).
 
 *Where K has to stay as it is*, at 2 say, the step is fitted in its place: each step half way between the last step
 and the most the thing can move between reads (§5, "One rule for the step"; R1847). Then that most is put in, and it
@@ -199,7 +203,7 @@ is worked out, and what is open. The open cells are where to push.
 | **Nothing keeps a place** | Reads, with no record, no order and no cycle. | §4, §5; by definition | What does the keeping in general (R1713). |
 | **A place kept, and the next read not taken from it** | A row of reads that stand alone. With their homes set beforehand, n of them tell a thing that holds still on a pair's ring to log₂ nK bits at most, where what is kept, setting each next read, gives a bit a read or more, without end. | §5, "What the next read is" (R1831); exact | What makes a next read start from what was kept, in general. A grain of dust and a layer that breaks each do it by a law of their own (§5; R1846, R1849). |
 | **K not free to change** from read to read | The step fitted in its place. At K = 2, each step half way between the last and the most the thing can move tells it, by the widest it can be out, as well as the whole record does, but that most is put in, or two shares are. | §5, "One rule for the step", "What could fit the step" (R1847, R1852); exact, the shares computed | What holds K where it is, for a thing. |
-| **Places another part of home's last step** than half, f times as wide | The same cycle, with a loss of about f²/12 of what the move takes for a small f, and somewhat more for a larger: about a tenth at f = 1, where a thing that holds still is told by a bit a read. For any f under 2 it cannot run away whatever the moves (for small moves, K not made whole). From f = 1.6 on, K never leaves 2 once it is there. | §5, "K from home's last step", "Half the last step" (R1854, R1857); computed | What in the world makes a next read's places a part of home's own step. Ripples under a wave are a fixed part of the water's stroke, which is not home's (§5, "Ripples under a wave"; R1855). |
+| **Places wider than home's last step**, or a fixed part of it other than half, f times as wide | The same cycle up to any line under twice the step. By a fixed part it has a loss of about f²/12 of what the move takes for a small f, and somewhat more for a larger: about a tenth at f = 1, where a thing that holds still is told by a bit a read. At twice the step a thing that holds still need never be closed in on. With K the nearest whole number that comes sooner: from f = 1.6 on, K never leaves 2 once it is there. | §5, "K from home's last step", "Half the last step", "A part that is not fixed" (R1854, R1857, R1862); exact, the losses computed | What in the world keeps a next read's places within home's own step. Ripples under a wave are a fixed part of the water's stroke, which is not home's (§5, "Ripples under a wave"; R1855). |
 | **Places as wide as home's steps on the mean** over many reads, and not as the last | No more kept. The loss comes back between a twelfth and a ninth of what the move takes, or a little past, if no move is told by the ones before. A thing that holds still is told far more slowly, and a strict to and fro badly. For a thing that moves it does better than half the last step, bit for bit, by laws where no move is told by the ones before: about a third of the loss for much the same bits a read. Where few places are kept on each side of home it does better still. | §5, "The width by many steps", "Half the last step" (R1856, R1857); computed | None seen. Half the last step suits a thing that holds still and one that moves, where all the places are there. |
 | **The last place alone kept, and nothing stretched** | Homes that go half a slot to and fro, 2K places at most. A thing that holds still on a pair's ring is told to log₂ 2K bits by the second read and no better after. One that moves a sixth of a slot or more a read is told to a width at most twice what the whole record gives. | §5, "What the next read is", "How much of the record is enough" (R1836, R1845); exact | With home's last step kept too, one rule tells either kind as the whole record does, by the widest it can be out (§5, "One rule for the step"; R1847). What in the world takes each step half way to the thing's own move, or stretches a place. A grain of dust makes a step that is always the same (§5, "A grain of dust"; R1846), and a layer that breaks at its middle one that halves (§5, "A layer that breaks"; R1849). |
 | **No sharp answer**, the place a thing is in kept only more often than another | All that is said of the read. For a thing that moves, the same one step, the spread of its moves, where a read tells only the side of home. Of a thing that holds still, no bit at every read: what is left falls as the root of the number of reads, by steps that shrink as one over the act. The stretch soon runs out. The quantization loss is the least a read misses, and no longer all it misses. | §5, "An answer that leans" (R1848); the step exact in the sense given there, the rest computed or classical | How one answer comes to be left when it leans (§15). |
@@ -2083,7 +2087,7 @@ coding, and was not looked up beyond one search. The streams were made for it an
 Ripples do the like with the water's strokes, which are not home's (R1855), and nothing is claimed of the stage from
 them. There is no new number (R1698; `runs/ripples/check.py`; `runs/ripples/more.py`; `plans/ripples.md`).
 
-**Half the last step** (R1857, R1860). *Make the next read's places half as wide as home's last step.* That is "K from
+**Half the last step** (R1857, R1862). *Make the next read's places half as wide as home's last step.* That is "K from
 home's last step" with its one ratio ½ and not 1. No more is kept, home and its last step, and there is no mean and no
 T. With a step of d, K is 2π/d, twice as large for the same step. It suits a thing that holds still and one that
 moves.
@@ -2173,17 +2177,17 @@ the next places are always narrower, and a thing that moves is lost. With an ans
 still is told until the loss is about a twenty-third of what the lean takes, though home itself stays off by about the
 whole lean at every read.
 
-*What is put in* is that a place is a fixed part of the step. The ½ is an example of one, as the 1 was, and the first
-page asks for no one of them (R1860). A smaller ratio gives a smaller loss at a larger K, and no ratio is best. How
-small is enough is not the loss's to say (R1810). A width made from the last value given is known in signal coding, as
-in "K from home's last step", and the half is not claimed to be ours. The streams were made for it and are no evidence
-about the world, nothing was found in the world that does it (R1855), and there is no new number (R1698;
-`runs/one-rule/check.py`; `runs/one-rule/rests.py`; `runs/one-rule/second.py`; `runs/one-rule/bound.py`;
-`runs/one-rule/samebits.py`; `plans/one-rule.md`).
+*What is put in* is the ½, an example, as the 1 was. The first page asks only that the places be no wider than the
+step (R1862). A smaller ratio gives a smaller loss at a larger K, and no ratio is best. How small is enough is not the
+loss's to say (R1810). A width made from the last value given is known in signal coding, as in "K from home's last
+step", and the half is not claimed to be ours. The streams were made for it and are no evidence about the world,
+nothing was found in the world that does it (R1855), and there is no new number (R1698; `runs/one-rule/check.py`;
+`runs/one-rule/rests.py`; `runs/one-rule/second.py`; `runs/one-rule/bound.py`; `runs/one-rule/samebits.py`;
+`plans/one-rule.md`).
 
-**A part that is not fixed.** The part need not be the same at every read. Let the next places be any part of home's
-last step, another each time, so long as none is over one line F, itself under 2. Then a thing that holds still is
-closed in on, and home cannot run away from one that moves.
+**A part that is not fixed** (R1862). The part need not be the same at every read. Let the next places be any part of
+home's last step, another each time, so long as none is over one line F, itself under 2. Then a thing that holds still
+is closed in on, and home cannot run away from one that moves.
 
 *Why* (exact). Let d be home's last step and x how far off the thing is. Take the largest of d, 1½ x and 1½ (d − x). A
 read of a thing that holds still never makes it larger. If home steps to the middle of the first place its step is at
@@ -2202,10 +2206,11 @@ loss is then never over M/12, for moves of any size (exact).
 
 *What it takes and what it leaves.* It is not enough that each part is under 2. Parts that creep up to 2 can leave a
 still thing not closed in on, so there has to be one line under 2 that none passes. The plainest is the step itself:
-*places no wider than the step home has just taken*. That is a comparison and no ratio, and by it a thing that holds
-still is closed in on by at least a half every two reads. What is lost is a number for the loss, which hangs on how
-narrow the places are. The forty-fifth is by the half. That the places are kept within the step is still put in, and
-nothing was found in the world that does it (R1855; `runs/any-part/check.py`; `plans/any-part.md`).
+*places no wider than the step home has just taken*, and that is the first page's clause. It is a comparison and no
+ratio, and by it a thing that holds still is closed in on by at least a half every two reads. What is lost is a number
+for the loss, which hangs on how narrow the places are. The forty-fifth is by the half. That the places are kept
+within the step is still put in, and nothing was found in the world that does it (R1855, R1862;
+`runs/any-part/check.py`; `plans/any-part.md`).
 
 **Marks of its own making** (R1858). In the passages before, a place is kept in one thing and a width follows a step
 in another. Say home's own move makes the places. It goes from one place to the next and leaves a trough as long as
@@ -5752,16 +5757,16 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
   thing that holds still, until its pieces are too short to break (R1849). A thing that moves can have its own move
   told by two kept places in a row, or give it by being of home's kind or by pushing on the ends of its piece, but
   none of these was found whole in the world (R1852). Where K may change none of that is needed, if the next read's
-  places are a fixed part of home's last step, half say (R1854, R1857, R1860). Ripples under a wave have a width that
-  is a fixed part of the water's stroke, but the stroke is the wave's; nothing was found where such a step is home's,
-  going to a place kept (R1855). Marks of home's own making close the loop for a thing that holds still, and for one
-  that moves they need a step that grows over new ground and marks that fade (§5; R1858). Such a step is given by a
-  thing held by contacts of many strengths, if like pushes toward the thing are added up, and a home that is a wall,
-  with what comes from the thing staying on its side, would give and keep those, but nothing in the world was found
-  that is all of it (§5; R1859, R1861). A sharp answer is not wanted there (R1848). A cycle needs such a step as much
-  as the keeping. One thing can do both, a home that is drawn to the thing (§5; R1833), but only as deep as one read,
-  and with no place of the K kept at each act. Something falling from a ridge keeps one of the K, but once, and it has
-  to be set there finely (§5; R1835).
+  places are no wider than home's last step (R1854, R1857, R1862). Ripples under a wave have a width that is a fixed
+  part of the water's stroke, but the stroke is the wave's; nothing was found where such a step is home's, going to a
+  place kept (R1855). Marks of home's own making close the loop for a thing that holds still, and for one that moves
+  they need a step that grows over new ground and marks that fade (§5; R1858). Such a step is given by a thing held by
+  contacts of many strengths, if like pushes toward the thing are added up, and a home that is a wall, with what comes
+  from the thing staying on its side, would give and keep those, but nothing in the world was found that is all of it
+  (§5; R1859, R1861). A sharp answer is not wanted there (R1848). A cycle needs such a step as much as the keeping.
+  One thing can do both, a home that is drawn to the thing (§5; R1833), but only as deep as one read, and with no
+  place of the K kept at each act. Something falling from a ridge keeps one of the K, but once, and it has to be set
+  there finely (§5; R1835).
 - *What sets K for a thing* (R1659), *and what would set a tick* (§15; R1698). Until one of them is named, by routes
   physics does not already tie for K (R1802, R1805), the cycle predicts nothing of its own. The second is two questions
   (§11; R1788). What makes acts even is a part that comes back, or many meetings counted, and nothing in a cycle; what

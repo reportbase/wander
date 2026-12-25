@@ -10643,6 +10643,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1862** (25 Dec 2026; Tom, asked whether to change the first page's third clause to "no wider than the step home
+  has just taken": "Change the clause"). **The next read's places are no wider than the step home has just taken.**
+  It takes the place of R1860's "a fixed part of the step". It is a comparison with no ratio to pick, and how much
+  narrower the places are is open. A thing that holds still is closed in on by at least a half every two reads, and
+  home cannot run away from one that moves, whatever its moves and with K a whole number (`plans/any-part.md`,
+  `runs/any-part/check.py`). The half stays as the example the numbers are by. That the places are kept within the
+  step is still put in.
 - **R1861** (25 Dec 2026; Tom, of the wording offered: "Record the wall"). **If home is a wall, and what comes from
   the thing stays on the side it fell, then the side is told by the wall itself and the pushes are kept by it, and
   nothing more has to be put in for either. What arrives has to pull, or the thing has to take; what only presses
@@ -15110,6 +15117,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1861 recorded** (25 Dec 2026; Tom: "Record the wall"): *Reads and Writes* §5 "Home as a wall" new, after "A step
   that grows"; the open question on what starts the next read points to it; C5.51 new; the state page; the rules
   files.
+- **R1862 recorded** (25 Dec 2026): *Reads and Writes*, the first page's third clause for the write, the paragraphs
+  under it and its table; §5, "Half the last step" and "A part that is not fixed"; the state page; both rules files;
+  `plans/any-part.md`.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
