@@ -86,7 +86,9 @@ E is the contrast a later read of the third party gives back, and I what it tell
 - One of these, square to the ring, tells nothing and gives back all the contrast. Each half is turned from the
   unsorted fringe, one each way, by the phase whose cosine is a. At the midline the halves are half a period apart instead.
 - The unsorted pair is as the meeting left it, and each half stands on the arc, at every read.
-- For a third party of purity p the read square to the ring gives back p and not all; the midline still gives all.
+- For a third party of purity p, met by a wave plate in one way as in ERA, the read square to the ring gives back p
+  and not all; the midline still gives all. With each way turning it instead the two reads change places ("Found
+  since").
 
 Schwindt, Kwiat and Englert's analyser turned on the ring, and the series' predictions were made for it, so the measured
 points are not touched. This is likely in the papers §15 already cites (Englert and Bergou 2000), which were not
@@ -122,3 +124,13 @@ given as between the two and not from the unsorted fringe; the range of ratios w
 horizon; real amplitudes taken for one ring; and "a ring for each phase, all sharing up and down", though the slots of
 QND lie on a ring with neither. It also found that the draft named neither R1626 nor R1837's own sentence, that it
 used "read" two ways, and that some checks could not fail. Each was checked and mended.
+
+## Found since
+
+25 December 2026, read over by another session (Tom: "yes", to checking the spin passages, asked there as well). The
+§15 results were worked again by hand and stand but for one: what is given back by a mixed third party was said for
+every meeting and holds for ERA's, a half-wave plate in one way. Where each way turns the third party, one on and one
+back by as much, the pair's contrast is a and not p·a, the read square to the ring gives back all at every purity, and
+the midline the greater of a and p (`runs/spin-one-number/mixed.py`, exact, 400 cases). §15 now names the meeting.
+ERA's plan had named its own, so its record and the measured points are untouched. The other passages were not worked
+again.

@@ -4415,17 +4415,26 @@ a²w² or D²c² (Englert 1996; Björk and Karlsson 1998; Englert and Bergou 200
 **Off that ring** (R1839). A pure third party can be read with nothing lost at every share of telling, and not at the
 ends alone: E² + I² = 1 at every read whose two answers come evenly, on the ring or off it, from D told to nothing
 told and everything given back. At that last, the read square to the ring, the halves are not half a period apart:
-each is turned from the unsorted fringe, one each way, by the phase whose cosine is a. For a third party of purity p
-that read gives back p and not all. The unsorted pair is as the meeting left it, and each half of a pure one is on the
-arc, at every read (exact, `runs/spin-one-number/check.py`; likely in the papers just cited, which were not opened for
-it).
+each is turned from the unsorted fringe, one each way, by the phase whose cosine is a. That is for a pure one; for a
+mixed one it depends on how the two were met (below). The unsorted pair is as the meeting left it, and each half of a
+pure one is on the arc, at every read (exact, `runs/spin-one-number/check.py`; likely in the papers just cited, which
+were not opened for it).
 
-**A mixed third party, and a fourth.** A third party of purity p is sorted as well as a pure one: the pair's contrast
-is V_u = p·a, I = p·D·w, the halves V_u ⊞ c and V_u ⊟ c, at full contrast at the midline for every p, p = 0 included,
-where the third party tells nothing of the way at any pivot. A record met again, by a fourth party at overlap G on the
-third's corner slots, gives back less: G multiplies the pivot's c, and once G ≤ a no pivot on that ring gives anything
-back. The read square to it still does, for a pure third party at any G above 0: it gives back √(a² + G²D²), 0.721 at
-a = 0.6 and G = 0.5.
+**A mixed third party.** Take a meeting that puts a half-wave plate in one of the two ways, as the experiment below
+does. A third party of purity p is then sorted as well as a pure one: the pair's contrast is V_u = p·a, I = p·D·w, the
+halves V_u ⊞ c and V_u ⊟ c, at full contrast at the midline for every p, p = 0 included, where the third party tells
+nothing of the way at any pivot. The read square to the ring gives back p.
+
+**The meeting counts too.** Let each way turn the third party instead, one on and the other back by as much, about the
+axis square to the ring. The overlap a of a pure one is the same, and so is what is told, p·D at the most. But the two
+reads change places. The pair's contrast is a at every purity; the read square to the ring gives back everything at
+every purity; and the midline gives back only the greater of a and p. So for a mixed third party a and p do not say
+which later read gives the contrast back, and the meeting has to be named. For a pure one both reads give back all, by
+either meeting (exact, `runs/spin-one-number/mixed.py`; not searched for).
+
+**A fourth party.** A record met again, by a fourth party at overlap G on the third's corner slots, gives back less: G
+multiplies the pivot's c, and once G ≤ a no pivot on that ring gives anything back. The read square to it still does,
+for a pure third party at any G above 0: it gives back √(a² + G²D²), 0.721 at a = 0.6 and G = 0.5.
 
 **One photon and its polarization.** On the measurements, the points taken from the e-prints' own figure files as
 coordinates, every predicted contrast times the empty interferometer's stated 0.98, and nothing fitted but the chart of
