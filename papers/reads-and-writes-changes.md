@@ -1445,3 +1445,8 @@ answer only leans and the next places are no wider than its last step. Not if th
 goes with the places it can, and narrower places mend that. The first page's table and the state page say so, C5.52 is
 added, and the state page's "for small moves" is taken out of the bound, as R1862 did on the first page. The first
 page's clauses are unchanged, and a sentence for them is offered in `plans/leaning-clause.md`. No new number (R1698).*
+
+*25 December 2026: home stays between reads, and that is put in (Tom: "Add both to the paper"; R1863). The first
+page's second clause for the write says so, and that it favours a thing that holds still. Its table has a row for a
+home that takes its last step again, worked out in `plans/home-goes-on.md`. C5.53 is added and the state page follows.
+The write is as it was: what is said now was in it before and not named. No new number (R1698).*

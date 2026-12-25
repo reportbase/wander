@@ -1,13 +1,13 @@
 # What if home goes on between reads?
 
 *25 December 2026 (Claude; Tom, asked whether to work out the write where home goes on as it last went: "Work it
-out"). Exact mathematics and streams made for it, so no predictions were written. Not ruled, and the paper was not
-changed. `runs/home-goes-on/check.py`, eight seconds.*
+out"). Exact mathematics and streams made for it, so no predictions were written. Ruled the same day (R1863).
+`runs/home-goes-on/check.py`, eight seconds.*
 
 **The answer.** It works, and then a thing that goes round steadily is told exactly as a thing that holds still is.
 But it costs the plain comparison of R1862: places no wider than the change in home's step are too wide, and a ratio
 under ⅔ has to be put in. It closes in more slowly, and for a thing that moves by chance it loses twice as much. So it
-is no better write. It shows that something is put in on the first page and not said: home stays where it is between
+is no better write. It shows something that was put in on the first page and not said: home stays where it is between
 reads.
 
 ## What came up
@@ -82,7 +82,7 @@ Going on begins to pay when each move is told by the last to a little over a hal
   read both its place and its going have to change, by the same amount. A home that is only pushed toward the thing
   goes to and fro past it without end (exact). Nothing in the world was looked for.
 
-## What this offers the paper (Tom's to rule on)
+## What this offers the paper (ruled, R1863)
 
 I would keep the first page's write. It needs only a comparison, it is the faster for a thing that holds still, and it
 loses half as much on moves by chance. What is missing there is a sentence in the second clause:
@@ -103,3 +103,9 @@ follow the last value are Goodman and Gersho's (1974), and Goldstein and Liu (19
 searches, summaries only and no paper read; the ⅔ and the ⅚ were not found stated, and were not looked for further.
 Answers that lean (`plans/leaning-clause.md`) and three members were not worked. The streams are no evidence about the
 world, and there is no new number (R1698).
+
+## Ruled, 25 December 2026
+
+Tom, asked whether to add the sentence and the row to the paper: "Add both to the paper". It is R1863. The sentence is
+in the first page's second clause for the write, as above, and the row is in the table under it. The first page keeps
+its write.

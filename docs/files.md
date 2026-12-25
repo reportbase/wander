@@ -88,7 +88,8 @@ home does not stay between reads but takes its last step again. A thing that goe
 one that holds still. It takes a ratio under ⅔ of the change in home's step where the first page needs only a comparison,
 closes in at about 0.85 of a bit a read against 1½, and loses twice as much on moves by chance. By the half the largest
 of three misses shrinks to ⅚ every three reads at the worst (argued). It came from `swing.html`, whose home is always one
-move behind. Not ruled, and the paper was not changed; no new number (R1698).
+move behind. Ruled the same day (R1863): the first page says that home stays put between reads and that this is put in,
+and its table has a row for a home that goes on. No new number (R1698).
 
 *`plans/any-part.md`, `runs/any-part/check.py` (25 Dec 2026, Tom: "Work it out").* Whether the next read's places have
 to be a fixed part of home's last step. They do not: any part, another at every read, if none is over one line under
