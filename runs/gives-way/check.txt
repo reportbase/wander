@@ -1,0 +1,39 @@
+A. One place at a time, given way to at a reach of G places
+   G     off^2 steady  off^2 chance   (walked)   acts undone (walked)  bit an act   chance, act for act
+  0.500     0.0833       0.0833        -         1.000   (-)         0.000        no end of acts
+  0.625     0.0990       0.0885      0.0894      0.800  (0.801)       0.722        0.3542
+  0.750     0.1458       0.1042      0.1052      0.667  (0.669)       0.918        0.2083
+  1.000     0.3333       0.1667      0.1673      0.500  (0.496)       1.000        0.1667
+  1.250     0.6458       0.2708      0.2716      0.400  (0.399)       0.971        0.1806
+  1.500     1.0833       0.4167      0.4105      0.333  (0.338)       0.918        0.2083
+  2.000     2.3333       0.8333      0.8234      0.250  (0.263)       0.811        0.2778
+  at G = 1/2 both are 1/12, the quantization loss alone (exact)
+  chance, act for act, (1 + u^2)/(12u) with u = 2G - 1: least at G = 1 where it is 1/6
+
+B. A superconducting ring: G = sqrt((R/xi)^2/3 + 1/6), in flux quanta (Petkovic 2016, eq. 2, the middle count)
+  G = 1/2 at R/xi = 0.5000;  G = 1 at R/xi = 1.5811 (the root of 5/2)
+  R = 288 nm: G = 0.70, 0.55, 0.44 at 0.4, 0.6, 0.8 of that warmth; under 1 at every warmth
+  R = 406 nm: G = 0.93, 0.68, 0.48 at 0.4, 0.6, 0.8 of that warmth; G = 1 at 0.35 of the warmth where the wire stops superconducting
+  R = 538 nm: G = 1.16, 0.81, 0.52 at 0.4, 0.6, 0.8 of that warmth; G = 1 at 0.49 of the warmth where the wire stops superconducting
+  R = 780 nm: G = 1.76, 1.19, 0.66 at 0.4, 0.6, 0.8 of that warmth; G = 1 at 0.67 of the warmth where the wire stops superconducting
+
+C. A home in a row of like hollows, tied to the thing by a spring (Prandtl, Tomlinson); e = depth over spring
+  G = 1/2 at e = 1;  G = 1 at e = 4.6033;  G at e = 2, 3, 6, 10: 0.609, 0.754, 1.218, 1.850
+  e = 1.5: gives way at 0.544 of a place, and could then rest at [1]
+  e = 3: gives way at 0.754 of a place, and could then rest at [1]
+  e = 4.5: gives way at 0.984 of a place, and could then rest at [1]
+  e = 4.7: gives way at 1.015 of a place, and could then rest at [1, 2]
+  e = 8: gives way at 1.533 of a place, and could then rest at [1, 2, 3]
+
+D. A magnet with m like easy directions right round, in a field that turns; h = the field, 1 where nothing holds
+  m = 4: G runs from 1.250 at h = 1/4 to 0.500 at h = 1;  G = 1 at h = 0.2722; under h = 1/m it never gives way
+  m = 6: G runs from 1.750 at h = 1/6 to 0.500 at h = 1;  G = 1 at h = 0.2392; under h = 1/m it never gives way
+  m = 8: G runs from 2.250 at h = 1/8 to 0.500 at h = 1;  G = 1 at h = 0.2292; under h = 1/m it never gives way
+  m = 6, h = 0.8: reach 0.517;  turned twice round: steps [1] x 12, given way at 0.525 to 0.525;  the other way: [-1] x 12
+  m = 6, h = 0.5: reach 0.613;  turned twice round: steps [1] x 12, given way at 0.617 to 0.617;  the other way: [-1] x 12
+  m = 4, h = 0.6: reach 0.569;  turned twice round: steps [1] x 8, given way at 0.572 to 0.572;  the other way: [-1] x 8
+
+E. A block on a spring: gives way at S/k, S the hold at rest, and goes 2(S - M)/k with no drag, M the hold moving
+  M = 1/2 S: it goes 1 of the way to the thing
+  M = 4/5 S: it goes 2/5 of the way to the thing
+  M = 9/10 S: it goes 1/5 of the way to the thing

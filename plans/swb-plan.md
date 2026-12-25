@@ -679,6 +679,65 @@ alike. One that knows how long each lasts may stand anywhere the thing passes. I
 *The paper* (the same day; Tom: "yes, make the correction to section 5"). §5 "A swing read so" and C5.59, merged while this was worked out, said that the pace asks for no
 middle and the reads do. They now say that the reads ask only for how long each side of home lasts, and that the limit is of a reader that takes the two alike.
 
+### Run 6, planned (25 December 2026; Tom: "yes, look for new recordings and plan the test"; written and pushed before the second deck was fetched. Not run.)
+
+**The question.** A reader whose home is off the middle can set its waits by how long each side of home lasted the last time round. On swings opened before, that took the limit of a twentieth
+away. *Does it on swings nobody here has seen?*
+
+**The data.** Guillermo Martínez-López and others' free-vibration tests of a bridge deck (University of Genoa wind tunnel; Zenodo 20377039, CC BY 4.0). A length of deck, 1.7 m of it, hangs on springs across the
+tunnel. It is pulled by a string or twisted by hand, let go, and left to swing for 15 seconds while lasers read it 2,000 times a second. Each way of letting go is done five times at each speed
+of the fan. There are two decks of different shape on the same springs. **The second deck is the test:** sixty swings, 30 bounces and 30 twists, at the six lowest speeds that both have. It has not
+been fetched. Its md5 is the archive's, in `runs/swb/run6.py`, which will not run on anything else.
+
+**Why this one.** The lasers read next to nought where the deck rests with the wind at its lowest, and more wind lifts and turns it. So home is off by itself, by a line nobody chose afterward, and by more the harder it blows. At the two calmest
+speeds it is off by a twentieth or so at most, and there it can be put off on purpose by as much as is wanted. It is no pendulum: a thing on springs, passing home some three times a second in a bounce and five in a twist. **What it cannot do:** it is no wide swing. Its twists are 1 to 4 degrees, and a thing on
+springs keeps its pace at any width, so how a wide swing does is still not tested. And in wind it dies down fast, 7 to 30 hundredths of its width at every crossing.
+
+**What has been opened.** The first deck, whole (`1_RigidDeck_SectionA.zip`, sha256 e6a3326e61024563db8d40f1b58fe9bb5640963277a3a1e5261d15823ba67a73): its widths, losses, resting places and crossings, and its bytes too. It set how the runs are read and
+helped to size what is said, so it is no evidence.
+
+**The reads** are the ones of "The reader's own middle", untouched.
+- *In the calm*, eight reads, waits by the last five there-and-backs. Home is put off the middle by 0, 1/20, 1/10 and 1/5 of the width, to either side. The first deck showed why five: a round there differs from the next by up to ten places, and by one round alone keeping did no
+  better than waits set beforehand.
+- *In the wind*, six reads, waits by the last there-and-back alone, since there is room for no more. Home is the lasers' own nought.
+
+**Sized** on 24 whole samples of sixty made swings, a thing on a spring pushed about at random, its losses, its wind and its resting place fitted to the first deck, the resting place then varied by half. The miss, in places of 512:
+
+| | Kept, both sides alike | Kept, by the long and the short | Beforehand, alike | Beforehand, by the long and the short | The first deck, the same four |
+| --- | --- | --- | --- | --- | --- |
+| Calm, not off | 7.6 | 7.2 | 7.9 | 7.6 | 5.7, 4.3, 5.9, 5.6 |
+| Calm, off by 1/20 | 8.2 | 7.3 | 8.8 | 8.3 | 7.1, 4.8, 6.7, 5.8 |
+| Calm, off by 1/10 | 10.5 | 7.3 | 10.8 | 8.6 | 10.2, 5.3, 9.1, 6.4 |
+| Calm, off by 1/5 | 19.0 | 8.1 | 15.2 | 8.7 | 19.7, 6.6, 14.6, 6.8 |
+| Wind, off by 0.05 to 0.15 | 9.4 | 8.5 | 9.5 | 9.3 | 10.7, 8.7, 11.3, 9.9 |
+| Wind, off by 0.15 to 0.3 | 20.1 | 11.8 | 16.9 | 12.7 | 21.5, 12.2, 17.5, 12.8 |
+| Wind, off by 0.3 to 0.6 | 30.5 | 15.7 | 24.9 | 16.1 | 28.5, 15.5, 24.2, 13.2 |
+
+**The predictions**, over the second deck's sixty:
+- **V1, the limit is there.** With both sides taken alike, home off by a fifth, the kept byte in the calm misses by at least 1.8 times what it does with home not off, and by more than waits set beforehand. *Made: 2.1 to 2.8 times, and 1.18 to 1.32 of the other's.*
+- **V2, and it goes.** By the long and the short, a home off by a fifth misses by at most 1.7 times what one not off does, and by at most 0.6 of what it does with both sides taken alike. *Made: 0.98 to 1.22, and 0.40 to 0.48. The first deck: 1.52 and 0.34.*
+- **V3, keeping pays with home off.** By the long and the short, over the three homes put off, the kept byte misses by less than waits set beforehand. *Made: 0.82 to 0.95 of it.*
+- **V4, where the wind puts home.** With home off by 0.15 to 0.6 of the width, going by the long and the short misses by at most 0.8 of what taking them alike does. *Made: 0.47 to 0.64.*
+- **V5, what the rule cannot do.** The width falls while the byte is read and the resting place does not, so what was long is longer the next time round. In the wind the miss by the long and the short is therefore at least
+  1.2 times as great with home off by 0.3 to 0.6 as with it off by 0.05 to 0.15. *Made: 1.32 to 2.65.*
+
+*Killed, each by itself, if it is not so.* `run6.py` prints which. **V2 is the one the paper's sentence hangs on**, that the reads ask for no middle, only for how long each side lasts. If it is killed, that sentence comes out.
+
+**Nothing is said** of whether keeping beats waits set beforehand in the wind. With one round to go by the made ones fall on both sides.
+
+**They can fail.** Let the resting place itself wander, by a seventh of the width or so in two rounds, and V1 and V2 are killed in all 24 samples, V4 and V5 in about ten. With rounds twice as uneven V1 is killed in 18 and V2 in 13. V3 is the weak one: it stands in
+19 and 24 of the 24 even so. `runs/swb/run6-sim.txt`.
+
+**Void:** V1 to V3 with under 12 calm swings read, V4 with under 8 swings in its part, V5 with under 4 in either of its. A byte is read only where the deck passes home all through it, with every round
+as long as the deck's own to a fifth, and where it still has a quarter of its first width.
+
+**What kind of run it is (R1864).** A measure of what the reads need, with a kill the hypothesis could fail. The usual account of a clock and an uneven beat gives all of it, so if it stands it is no evidence for the
+series over that account, and there is no number of the series' own (R1698).
+
+**Looked at and passed over.** The Damped Pendulum set of run 2: all of it has been opened. A phone on a pendulum let go at 15 and 30 degrees (Mendeley bmr7n5w7ks) and a ship model rolling (Mendeley 2stvkyngj9), both CC BY 4.0 and neither opened: their files
+come only through a browser. A 7 mg mirror on a silica fibre (Zenodo 21769964): read ten times a second, under four to a swing, and it loses next to nothing, so it would only say the arithmetic again. Eight string pendulums filmed for five swings each (Zenodo 22760051): too short.
+No free swing from past 90 degrees was found.
+
 ### Four readers (25 December 2026; Tom: "write an essay on what the pendulum runs taught"; a look and no test, on swings all read before; `runs/swb/both_sides.py`, `runs/swb/both-sides.txt`)
 
 *What was asked.* Run 2's thirty rods and run 1's wide arm had never been read with the two sides of home kept apart. And can the dying down be allowed for from

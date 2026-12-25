@@ -153,9 +153,11 @@ That is a reading of these runs and not a ruling.
 - *Anything of the series' own.* A clockmaker sets a clock in beat by ear, by making tick and tock the same. All of
   this is that, put in terms of places kept.
 - *A whole byte.* Seven bits of the eight is the nearest any measured swing has come.
-- *A wide swing nobody had opened.* There is only the one from past 90 degrees, and it has now been read many times.
-  The table above was made after the fact on swings already read, so its last row is something to be foretold
-  elsewhere and not something found.
+- *That the last two readers hold on swings nobody has opened.* The table above was made after the fact, on swings
+  already read. Another session has said beforehand what the third should do on a bridge deck hung in a wind tunnel,
+  where the wind itself moves home off, and it has not been run as I write. The fourth is still to be foretold
+  somewhere. It wants a wide swing, and there is only the one from past 90 degrees, which has now been read many
+  times.
 - *A write.* The places were kept by a program, afterward, on recordings. That is bookkeeping about a swing (R1746).
   What in the world would set a wait by a place kept is not said by any of it.
 

@@ -88,7 +88,10 @@ The reader's own middle (the same day; Tom: "yes, work it out"; `own_home.py`, `
 outputs): the sum of a long crossing and a short one gives the pace and their difference gives home, with no size and no angle. Either the waits
 go by the long and the short, or home goes to where the thing stands a quarter of the difference after it enters its long side, exact for a
 swing that loses nothing. On swings opened before, the waits put right bring the twentieth out from 6.7 and 7.3 to 1.8 and 3.6 on the crane, and win on
-12 of 12 pendulums; home moved once is killed in part, the middle there wandering by a degree. `swb.py sim 0` to `sim 3` sizes it on a made pendulum, twenty seconds each at most (`sim.txt` is the four): 3 bits held
+12 of 12 pendulums; home moved once is killed in part, the middle there wandering by a degree.
+Run 6 (planned the same day, not run; Tom: "yes, look for new recordings and plan the test"; `run6.py`, `run6-sim.txt`): the same rule on swings nobody here has opened, a bridge deck let go on springs in a wind tunnel
+(Martínez-López and others, Zenodo 20377039, CC BY 4.0). The first deck was opened to size it and the second is the test. The wind puts home off by itself, and in the calm it is put off on purpose. It needs `h5py`.
+`swb.py sim 0` to `sim 3` sizes it on a made pendulum, twenty seconds each at most (`sim.txt` is the four): 3 bits held
 past 90 degrees, 4 to 45, 5 to 20, 6 to 8, 7 below, and all 8 at any width where the swing never dies down, so it is the
 drift that costs. `swb.py run X.csv` reads a recording and prints which of the five predictions stand; `extract.py` takes
 the angle out of the `.mat`.
@@ -216,6 +219,11 @@ pace. A thing that holds still is told no closer than a place. Six seconds.
 that moves and one that holds still: a read at a beat or a leaving, whichever is first, and the next places as wide as
 home has gone since the last beat. With no beat none can. It is no better read for read than the first page's; what it
 shows is that a beat is for rests alone. Two seconds.
+
+*`plans/gives-way.md`, `runs/gives-way/check.py` (25 Dec 2026, Tom: "yes, look for one").* What in the world gives way
+when a thing has gone one place: a home in a row of like hollows, a superconducting ring's count the case watched. The
+reach G is the thing's and one place at one setting; any G from a half to one does, and one place is where an act
+leaves a whole bit for a thing that goes by chance. Seven seconds.
 
 *`plans/one-rule.md`, `runs/one-rule/check.py`, `runs/one-rule/rests.py` (25 Dec 2026, Tom: "Work out one rule").* One
 rule for the write's places that suits a thing that holds still and one that moves: half as wide as home's last step,
