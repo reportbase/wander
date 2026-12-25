@@ -1,0 +1,44 @@
+losses fitted to the first trials (rub, with the rate, with its square), by length then rate of dying down
+   [(0.00014, 0.0, 0.00486), (0.0, 0.00639, 0.00184), (0.00029, 0.00488, 0.01455)]
+   [(0.00045, 0.0, 0.0), (0.0006, 0.0, 0.01805), (0.00058, 0.0, 0.03394)]
+   [(0.00062, 0.0, 0.0), (0.0004, 0.0, 0.02789), (0.0, 0.00889, 0.02145)]
+   [(0.0, 0.0, 0.00676), (0.00056, 0.0, 0.02679), (0.00094, 0.0, 0.03051)]
+   [(0.00012, 0.0, 0.00482), (0.00091, 0.0, 0.01558), (0.0, 0.00742, 0.03523)]
+24 whole samples of thirty made swings
+20-45 deg, still air
+   kept                           miss  1.36 (1.15 to 1.83)  bits held 6 (6 to 6)   first b right: 1.00 1.00 0.99 0.97 0.90 0.74 0.44 0.20
+   beforehand                     miss  4.03 (3.96 to 4.09)  bits held 4 (4 to 4)   first b right: 1.00 0.99 0.97 0.94 0.45 0.25 0.12 0.06
+   kept, put right for the width  miss  1.18 (0.99 to 1.55)  bits held 6 (6 to 7)   first b right: 1.00 1.00 0.99 0.97 0.91 0.77 0.49 0.23
+   home goes on                   a byte or more at 0.87 (0.77 to 0.90) of reads, off before a read by 0.58
+20-45 deg, small baffle
+   kept                           miss  3.43 (2.81 to 3.86)  bits held 5 (5 to 6)   first b right: 1.00 1.00 0.98 0.93 0.78 0.43 0.15 0.05
+   beforehand                     miss  4.32 (4.16 to 4.51)  bits held 4 (4 to 4)   first b right: 1.00 0.98 0.93 0.84 0.35 0.22 0.11 0.06
+   kept, put right for the width  miss  2.62 (2.14 to 2.95)  bits held 6 (6 to 6)   first b right: 1.00 1.00 0.99 0.96 0.85 0.56 0.23 0.08
+   home goes on                   a byte or more at 0.72 (0.59 to 0.81) of reads, off before a read by 0.80
+20-45 deg, large baffle
+   kept                           miss  4.72 (4.15 to 5.14)  bits held 5 (5 to 5)   first b right: 1.00 1.00 0.97 0.90 0.66 0.28 0.08 0.02
+   beforehand                     miss  4.86 (4.62 to 5.34)  bits held 4 (4 to 4)   first b right: 1.00 0.97 0.90 0.76 0.29 0.19 0.10 0.05
+   kept, put right for the width  miss  3.51 (3.07 to 3.93)  bits held 5 (5 to 5)   first b right: 1.00 1.00 0.99 0.94 0.78 0.43 0.15 0.05
+   home goes on                   a byte or more at 0.55 (0.32 to 0.68) of reads, off before a read by 1.11
+8-20 deg, still air
+   kept                           miss  1.27 (0.77 to 3.32)  bits held 6 (5 to 7)   first b right: 1.00 1.00 0.99 0.96 0.89 0.72 0.44 0.21
+   beforehand                     miss  4.02 (3.91 to 4.23)  bits held 4 (4 to 4)   first b right: 1.00 0.99 0.97 0.94 0.46 0.25 0.12 0.06
+   kept, put right for the width  miss  1.25 (0.77 to 3.30)  bits held 6 (5 to 7)   first b right: 1.00 1.00 0.99 0.96 0.89 0.73 0.45 0.22
+   home goes on                   a byte or more at 0.85 (0.73 to 0.97) of reads, off before a read by 0.85
+8-20 deg, small baffle
+   kept                           miss  1.68 (1.41 to 1.95)  bits held 6 (6 to 6)   first b right: 1.00 1.00 0.98 0.95 0.86 0.65 0.35 0.16
+   beforehand                     miss  4.05 (3.99 to 4.13)  bits held 4 (4 to 4)   first b right: 1.00 0.99 0.97 0.92 0.44 0.25 0.12 0.06
+   kept, put right for the width  miss  1.53 (1.25 to 1.82)  bits held 6 (6 to 6)   first b right: 1.00 1.00 0.98 0.95 0.87 0.67 0.38 0.18
+   home goes on                   a byte or more at 0.82 (0.78 to 0.92) of reads, off before a read by 0.87
+8-20 deg, large baffle
+   kept                           miss  1.96 (1.83 to 2.12)  bits held 6 (6 to 6)   first b right: 1.00 1.00 0.98 0.94 0.83 0.60 0.30 0.14
+   beforehand                     miss  4.08 (4.00 to 4.17)  bits held 4 (4 to 4)   first b right: 1.00 0.99 0.96 0.90 0.43 0.24 0.12 0.06
+   kept, put right for the width  miss  1.74 (1.64 to 1.94)  bits held 6 (6 to 6)   first b right: 1.00 0.99 0.98 0.94 0.84 0.62 0.34 0.15
+   home goes on                   a byte or more at 0.77 (0.72 to 0.82) of reads, off before a read by 1.08
+lost, of thirty: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+large baffle over still air, 20-45: 3.45 (2.51 to 4.25)
+small baffle over still air, 20-45: 2.54 (1.77 to 3.04)
+put right over not, large baffle, 20-45: 0.75 (0.74 to 0.78)
+put right over not, still air, 8-20: 0.98 (0.89 to 1.00)
+large baffle, 20-45 over 8-20: 2.43 (2.12 to 2.76)
+bits kept less beforehand, least of six: 1.00 (1.00 to 1.00)

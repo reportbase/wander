@@ -195,3 +195,52 @@ same to the last figure with and without.
 
 **What is left.** A free swing from wide to small that nobody here has opened. This archive has no other with one arm
 and a still cart. The predictions and the script can go to another as they are, its length asked first.
+
+### Run 2, planned (25 December 2026; Tom: "yes, find another swing"; written and pushed before the thirty swings were opened)
+
+**The data.** Enze Xu and others' Damped Pendulum Dataset (William & Mary; `github.com/EnzeXu/Damped_Pendulum_Dataset` at
+cbf8267, Apache 2.0; their paper, *Identifying Invariant Physical Dynamics Across Multiple Environments*, TMLR 2026).
+A rod pendulum of five lengths, 0.236 to 0.607 m, in still air, with a small paper baffle and with a large one, three
+trials of each, 45 swings. Each is a minute, read 100 times a second in steps of 0.18 degrees. The raw files are taken, over
+the minute the authors keep.
+
+**Why this one.** The archives were searched for a free swing of one arm from wide to small. No other was found that is
+measured, open and long enough. It is a different pendulum, a different sensor and different people, and it has what
+the first had not: the same width at three rates of dying down. **What it cannot do:** it starts at 44 degrees at most, so the wider
+half of run 1's table is not tested. Under 8 degrees one step of its sensor is over four places of 512, so nothing is said there.
+
+**What has been opened.** The first trials alone, and of them only the widths of the swings, the clock and the sensor's
+step. The second and third trials, thirty swings, have not been opened. (sha256 of the thirty files end to end, by length, then
+damping, the second trials first: e46bd9efe6f3c555e4e3a8f0131a373b962f3de76eab7eea8df5b3b6e7b095ec. Of the fifteen first trials: ad3f198ce081088004439edf207e4315b79ad4179a599f7e7637a767501d99a0.)
+
+**What is the same and what is not.** The reads are run 1's, out of `swb.py`, untouched. B1 to B5 cannot go over with
+their numbers, which were set for the other arm's losses, so Q1 to Q5 take their place. A crossing is found by a line through 9
+readings, 80 ms, where run 1 had 17 of 1 ms. `runs/swb/run2.py`, `runs/swb/run2-sim.txt`.
+
+**Sized** on 24 whole samples of thirty made swings. Their losses are fitted to the first trials' widths and varied by a
+seventh, each is let go from 16 to 44 degrees, and the sensor is made with its own steps. The miss of the kept byte, in places of 512:
+
+| Width | Still air | Small baffle | Large baffle |
+| --- | --- | --- | --- |
+| 20 to 45 degrees | 1.4 (1.2 to 1.8) | 3.4 (2.8 to 3.9) | 4.7 (4.2 to 5.1) |
+| 8 to 20 | 1.3 (0.8 to 3.3) | 1.7 (1.4 to 2.0) | 2.0 (1.8 to 2.1) |
+
+**The predictions**, over the thirty swings together:
+- **Q1, the miss.** From 20 to 45 degrees: 0.9 to 2.2 in still air, 2.2 to 4.7 with the small baffle, 3.3 to 6.2 with the
+  large. From 8 to 20: 0.6 to 4.0, 1.1 to 2.4 and 1.4 to 2.6. Those are the made runs, a fifth wider. *Killed, each by itself,
+  outside its band.*
+- **Q2, it is the dying down that costs.** At the same width, 20 to 45 degrees, the miss goes up from still air to the small
+  baffle to the large, and the last is at least twice the first. *Killed if not.*
+- **Q3, keeping pays.** The kept byte holds more bits than waits set beforehand in every one of the six. *Killed if in any it
+  does not.*
+- **Q4, and only the dying down is put right by the width.** Put right for the width, the miss is under 0.9 of what it was with
+  the large baffle from 20 to 45 degrees, and over 0.85 of it in still air from 8 to 20, where there is little to put right.
+  *Killed if either fails.*
+- **Q5, home going on.** None of the thirty is lost, and K is 256 or more at half the reads or more in five of the six. With
+  the large baffle from 20 to 45 degrees the made runs fall on both sides of a half, so nothing is said there. *Killed
+  if one is lost, or if any of the five is under a half.*
+- **Void:** a cell with under 144 bytes, six crossings' worth.
+
+**What kind of run it is (R1864).** A measure of what a record keeps and loses on a real thing. Q2 and Q3 are the ones that ask
+something of the mechanism: that keeping the place makes the byte, and that what it loses is lost to the pace changing. The usual
+account of a clock that drifts gives the same numbers, so if all of it stands it is no evidence for the series over that account.
