@@ -1,3 +1,11 @@
+*`swing-byte.html`, two measured swings (25 Dec 2026, Tom: "return to the demo").* Beside the made swing, whose pace is known, are an arm
+let go from 142 degrees that dies down to 2 (Kaheman and others 2022, Zenodo 6633719) and a string of 57.3 cm seen by a camera (de Souza, Maia and de Andrade 2025, Zenodo 15569631), the one of
+SWB run 3's thirteen nearest their middle miss by every reader; both CC BY 4.0. The page carries only how long each crossing lasted and how far out it went, printed by
+`runs/swb/page.py`. The reader is told its pace by the last crossing, the last two by side, or the last four, each round changing as the last one did. The dark line goes at the pace
+told and the swing at its own, so a miss is seen as the two parting, and a wrong bit is struck through. A new figure is the whole recording, a column a crossing: how far out it went, and how many
+bits a byte begun there has right; a press on it starts there. `?swing=arm&pace=change&from=70`. `runs/swb/page-check.mjs` holds the page's reader to the run's: the middle miss is the same in all twelve
+settings. The made swing's 512 bytes and waits are as they were. Put right on the way: home's edge lit at a read had stayed lit. No text on it, no ruling; `plans/swing-byte.md`, "Two measured swings".
+
 *`plans/growing-body.md`, `runs/growing-body/check.py`, `after.py`* (25 Dec 2026, Tom: "yes, test the growing body"): does a body that
 grows by what hits it weigh its own record? Seven predictions first; six held and one missed (unlike hits settle at 0.41 far more slowly than
 foretold). Its step goes as 1/n by count with nobody averaging, but it keeps no place, only home and its weight. Found afterwards: the next
