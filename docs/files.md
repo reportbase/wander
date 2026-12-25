@@ -68,7 +68,7 @@ that halve; for a thing that moves, none found. Ruled (R1849; §5 "A layer that 
 
 *`plans/one-step.md`, `runs/one-step/check.py` (25 Dec 2026, Tom: "yes, run the stock-take of the first page").* The
 first page read cold by a Claude new to it (`runs/carrying/check.py`, R1850, two of its findings): what holds, the weakest link (the write), ten smaller findings with a
-repair for each (not yet acted on), and one rule for home's step that serves a thing that moves and one that holds still
+repair for each (all acted on the same day), and one rule for home's step that serves a thing that moves and one that holds still
 (ruled, R1847; §5 "One rule for the step").
 
 *`plans/salzmann-1962.md` (25 Dec 2026, Tom: "yes, read Salzmann 1962 and check our argument").* The paper R1829, R1830

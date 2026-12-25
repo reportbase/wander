@@ -14801,6 +14801,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1850 recorded** (25 Dec 2026; Tom: "yes, fix both clauses"): *Reads and Writes*'s first page, the K places' clauses,
   the density and two rows of the table, new; §2 "Two clauses for the weight", new, and three passages put right; C2.33
   new, C2.27, C2.31, C0.4; the state page; both rules files.
+- **The first page's last seven findings** (25 Dec 2026; Tom: "yes, fix all seven findings"): the two senses of *read* and
+  *place* said; one number, with b/a crossing's; a step takes a place to the next one along and makes no jump; at the
+  head of "What follows", that no mathematician has read the main argument; J is of a small move of the nexus. And
+  R1845's "gains nothing" from half a slot on is put right: it is of the widest, and on the mean a cycle still gains,
+  0.197 of a slot against 0.289 (`runs/moving-record/average.py`).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

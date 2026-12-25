@@ -1,0 +1,5 @@
+a read alone, home left where it is:   0.288 (1/root 12 = 0.289), widest 0.500
+one step of 0.500, put at home:         0.289, widest 0.500
+one step of 0.289, put at home:         0.197, widest 1.218
+one step of 0.200, put at home:         0.247, widest 1.910
+the whole record, put at its mean:     0.197
