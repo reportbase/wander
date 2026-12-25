@@ -1144,3 +1144,7 @@ count makes the place across one of the read's own. C2.30 added. No result chang
 takes to tell a thing with no range given, least at the nexus and 1.65 over a list whose range was known, and little
 more for a known size badly chosen. C5.33 and C5.34 added, two references. No ruling, no result changed and no new number
 (R1698).*
+
+*25 December 2026: §2 "The K places in place of the clause" and C2.27 point to `papers/k-note-long.pdf`, the note's new
+name, and to the two-page argument now in `papers/k-note.pdf` (Tom: "yes", to rewriting the note for a specialist). No
+premise and no result changed. No new number (R1698).*

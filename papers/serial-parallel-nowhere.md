@@ -14613,6 +14613,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   range costs", new, from essay 65; C5.33, C5.34; `runs/no-range/check.py`. By a move or the handover a thing at s
   takes log₂(π/(2ab·f)) bits to a part f of itself, least at the nexus; a code that counts doublings says how large a
   thing is in fewer (Elias). No ruling, no new number (R1698).
+- **The note for a specialist, two pages** (25 Dec 2026; Tom: "yes", to rewriting the note for Rainer Löwen round a
+  shorter argument; `papers/k-note.pdf`, `plans/odd-count.md` "Shorter still"): if reads close, as a finite
+  count makes them, and every read has a move of the whole that keeps it and leaves none of its places where it was, the
+  relation space is the ordinary one, by Salzmann's list of the planes with many moves. Moves carrying a read's places
+  along are for the turns and the Cauchy.
+  Read for a break by two Claudes and by no mathematician. The four pages, which do not use the list, are now
+  `papers/k-note-long.pdf`. Not ruled, no premise changed, no new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

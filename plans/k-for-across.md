@@ -112,12 +112,13 @@ orbit has exactly 2K_M points, and put ι_M for σ_M to the power K_M on M. Supp
 and all M. *Then P is the real projective plane, and G is a conjugate of SO(3).* Only ι_M is used, so K_M may differ
 from line to line.
 
-**The note.** `papers/k-note.tex` and `papers/k-note.pdf`, three pages, for a specialist to check (Tom: "yes, write
+**The note.** `papers/k-note-long.tex` and `papers/k-note-long.pdf` (`k-note` until 25 December), three pages, for a specialist to check (Tom: "yes, write
 the note for a specialist"): theorem, facts used, proof and three questions. It asks only for the pairing on each
 line, induced by a move. Another Claude, briefed to break it and not shown this plan, found no step wrong and no
 counterexample. It put right the reason given for one classical fact and a remark that claimed more than its example
 shows. No mathematician has read it. On 25 December a second theorem was added, for any count of 3 or more, odd or
-even (`plans/odd-count.md`); the note is four pages now.
+even (`plans/odd-count.md`); the note is four pages now. The one to send
+is `papers/k-note.pdf`, two pages (`plans/odd-count.md`, "Shorter still").
 
 **A second proof.** The same day another session, not knowing of the note, proved the same theorem in standard terms
 for the crossing note. Steps 1 to 4 came out alike; the ending went by limits of reflections, as R1829's does, and a

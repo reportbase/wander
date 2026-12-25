@@ -38,7 +38,7 @@ clauses are cut, so no count is claimed.
 | 9 | K steps come to *another* place, and K *more* come home: the count right round is even. | An odd count, three places right round for one. No step comes to what lies across, and neighbours have the law 1/(1 + s + s²). | With a third, yes for the stage: any count of 3 or more on every read leaves only the ordinary relation space, and what lies across comes out (`plans/odd-count.md`). It is what makes what lies across one of the read's own places. |
 | 10 | The K places hold the read whole. | Three members 60 degrees apart have K like places between each two, which do not end at what lies across (`plans/k-for-across.md`). | No. |
 | 11 | They are on *every* read. | The twisted band (§2, "The read on the twisted band"). | No. |
-| 12 | Moves carry a read's places along. | Any choice of places, read by read, will do, and what lies across from a home is not a read (`plans/k-for-across.md`). | No. |
+| 12 | Moves carry a read's places along. | Any choice of places, read by read, will do, and what lies across from a home is not a read (`plans/k-for-across.md`). The relation space is still the ordinary one, by Salzmann's list of planes (`plans/odd-count.md`, "Shorter still"). | No: the turns and the Cauchy need it. The ratios do not. |
 | 13 | Something keeps one place of the K. | It is inside the next. | Yes. |
 | 14 | The next read is taken from it. | Reads that stand alone (§5, "What the next read is"). | No, and by a move it has to say more ("The write"). |
 | 15 | By the handover alone: the kept place is stretched. | The move. | Where the move is used. |

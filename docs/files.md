@@ -145,12 +145,17 @@ by diff.
 rule in today's letters: a and b are relations with no size, A and B sizes, and a conclusion that crosses names its
 bridge. No ruling changed.
 
-*`papers/k-note.tex`, `papers/k-note.pdf` (24 Dec 2026, Tom: "yes, write the note for a specialist").* R1830's
+*`papers/k-note.tex`, `papers/k-note.pdf` (25 Dec 2026, Tom: "yes", to rewriting the note round a shorter argument).*
+R1830 and R1841 in standard terms, the one to send (`plans/to-do.md`). Two pages, seven steps, two questions: a
+collineation on every line with no fixed point there gives the real projective plane, by Salzmann's list of planes;
+with a finite count and naturality the moves are SO(3). Build: `pdflatex` twice, in `papers/`.
+
+*`papers/k-note-long.tex`, `papers/k-note-long.pdf` (24 Dec 2026, Tom: "yes, write the note for a specialist"; `k-note`
+until 25 Dec).* The long version, which does not use the list of planes. R1830's
 argument in standard terms: a natural pairing without fixed points on every line, induced by a collineation, gives the
 real projective plane and SO(3). Since 25 Dec 2026 (Tom: "yes, add the new
 argument to the note") a second theorem too, R1841's: any count of 3 or more on every line, odd or even. Four pages,
-four questions. The one to send
-(`plans/to-do.md`); `papers/crossing-note.pdf` is the older one. Build: `pdflatex` twice, in `papers/`.
+four questions. `papers/crossing-note.pdf` is the older one. Build: `pdflatex` twice, in `papers/`.
 
 *`docs/rules.md` (24 Dec 2026, Tom: "yes, shorten the rules file").* The standing rules for new writing in full, moved
 word for word from `CLAUDE.md`, which every session loads and which had grown from 39 KB to 272 KB in two weeks.
