@@ -1659,7 +1659,9 @@ depth ten times sooner, at the same pace in acts, and the cycle settles there, n
 walk would; it reaches one level deeper only for hours (`runs/byt/byt4.py`). Which depth the cycle settles at is told by
 its own time to win back the level below, not by the day: read once a second over half a year and more, the field holds
 it near 10, a level shallower than at ten a second, though the two rates were read in different months
-(`runs/byt/byt5b.py`). Of five physical systems looked at, two find their own count of places, a turning ring of fluid
+(`runs/byt/byt5b.py`). Read on one span ten times less often, the same field holds the cycle lower by 0.7 to 1.0 of a
+level, so the depth the cycle settles at is the field's and the rate's together, never the field's alone
+(`runs/byt/byt6.py`). Of five physical systems looked at, two find their own count of places, a turning ring of fluid
 and a crystal's faces, and by different laws (`plans/own-k.md`). A sheet of small magnets is told by heat how fine a K
 it can hold, one over the spread as in the first model, but is handed its K by the crystal; a magnetic grain is handed
 its own; and a flow trapped round a ring keeps the times round and not a K. The point is a band in the ring of fluid: up
