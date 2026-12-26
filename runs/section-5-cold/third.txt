@@ -1,0 +1,21 @@
+1. A thing that moves evenly by up to m either way, K = 2: home off it just after a read, root mean square, in m
+   the whole record, home at the middle of all it allows: 0.577; at its best guess, the mean: 0.393
+2. A step that grows by 1.33 and shrinks to 0.7, a thing that holds still: bits a read on the mean, over reads
+   10 to 40: 0.130; 40 to 80: 0.167; 80 to 160: 0.179; 160 to 240: 0.182
+3. Places that do not change, as wide as the root of home's mean square step (ratio 1): the loss, in M, and how even the thing lies
+   a bell               loss 0.0999 (1/12 = 0.0833, 1/10, 1/9 = 0.1111); all places together, any tenth off even by 0.003; next to home, its mean place -0.043 of a place, - toward home
+   evenly up to a most  loss 0.0992 (1/12 = 0.0833, 1/10, 1/9 = 0.1111); all places together, any tenth off even by 0.002; next to home, its mean place +0.000 of a place, - toward home
+   rests nine in ten    loss 0.1097 (1/12 = 0.0833, 1/10, 1/9 = 0.1111); all places together, any tenth off even by 0.006; next to home, its mean place -0.243 of a place, - toward home
+4. A thing that goes to and fro by the same, turn about: the loss, and home off after a read by the mean of the squares, in M
+   as wide as the last step        loss 0.0687   off 0.1021
+   half as wide                    loss 0.0204   off 0.0240
+   the mean of 10 steps            loss 0.2687   off 0.6961
+   the mean of 30 steps            loss 0.3111   off 0.8893
+   half the mean of 10             loss 0.0342   off 0.0889
+   three tenths of the mean of 10  loss 0.0125   off 0.0322
+5. D over mu^2 for a lognormal paint with its median at e^mu, K = 8, mu = 0.1, by its spread
+   spread 0.5: 7.50; spread 1: 1.93; spread 2: 0.45
+6. At K = 2 home's shortest step is half a place, pi/4, so by f of it K is asked to be 4/f at most: under 2.5, and so 2, from f = 1.6; f = 1.5: 2.67, f = 1.6: 2.50, f = 1.7: 2.35, f = 2: 2.00
+7. From ten reads to a hundred the record comes 4.5 times closer, from a hundred to a thousand 3.5 ; one over the root is 3.16
+8. The two places next to home of K = 8 laid on both sides of home reach 0.4142 = root 2 - 1; laid on one side, 0.1989
+9. The loss as steps: with right round 2 pi, K = 2: cos^2(pi/8) = 0.85355 ; 1/(1 + t^2) at t = root 2 - 1: 0.85355

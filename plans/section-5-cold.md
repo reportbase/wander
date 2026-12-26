@@ -68,7 +68,7 @@ changed, and all the repairs are made.
 
 26 December 2026 (Tom: "read section 5 cold"), after R1854 to R1880 had put new passages into §5 from more than one
 session. Another Claude new to the work read the first page (lines 36 to 230) and every line of §5 (2036 to 3236), and
-worked the numbers again with scripts of its own. Nothing in the paper is changed yet. "Checked" says what this session
+worked the numbers again with scripts of its own. All of it is repaired since ("What was done", below). "Checked" says what this session
 confirmed against the paper and the scripts before listing it; "the reader's" marks a point taken on the reader's work
 alone.
 
@@ -97,3 +97,27 @@ the half; the leaning answers; when the thing has gone a place, 4 and 2 times; w
 2 − 1/ln 2; only the Cauchy, the band; what no range costs; the sieve; the handover's identities; a turn gone through
 again; a home that is drawn; what a row takes; the octant; and every pointer it checked. Its scripts:
 `/tmp/claude-0/s/356135799370/scratchpad/cold5/` (not kept).
+
+### What was done
+
+The same day (Tom, asked whether to make them: "yes, make the section 5 repairs"), by the session that had made §3 and
+§4's. Every row was looked at again first, and the figures marked the reader's were worked by a script of this
+repository's, `runs/section-5-cold/third.py` (`third.txt`). All the rows are repaired. Four are not quite as offered:
+
+- *"The width by many steps".* The sentence was right and the row was not. "Spread evenly over its place" means two
+  things in two passages. Evenly over all the places together is enough for the band of a twelfth to a ninth, and a
+  width that does not change keeps that (exact). Evenly in each place by itself is what *Why* asks for its M/12, and a
+  fixed width does not give that: next to home a thing that rests nine reads in ten lies a quarter of a place toward
+  home on the mean. So M/10 is inside the band, and the paper now says which is which. The three laws tried gave
+  0.0999, 0.0992 and 0.1097 of M.
+- *"How much a write takes".* The two statements on K = 8 are of two marks, and both stand. Run 4's six shares lie
+  evenly about the pivot, and none frees K = 8 (KSR). Run 1's write takes its own slot, to one side of the pivot, 0.24
+  of the next read, and did (811 to 971 acts, against 1,957 to 1,995). *Freed* is defined by run 4's Y3: at most half
+  the acts at rest that there are with no writes. And its own slot's share falls as 1/K and is not 1/K.
+- *A strict to and fro.* Its column in the table now gives both measures at every width, worked again: the loss, and
+  home off after a read. The mean of 10 steps gives 0.27 of M, and a third is what a longer mean comes near.
+- *The first page's "about three times"* is in §5 now, as 3.1, with 1.9 by the half, from `runs/any-part/check.py`.
+
+The reader's figures all came out as it had them: the record 0.577 and 0.393 m (it had 0.580 and 0.399); 0.13 of a bit
+over reads 10 to 40 and 0.18 after; D over μ² 7.50, 1.93 and 0.45 at spreads ½, 1 and 2. Nothing in the paper that
+was called exact was found wrong. No ruling is changed, no premise is moved, and there is no new number (R1698).

@@ -15694,6 +15694,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   comes first of the passages on K, and the runs on the wind, the humidity and the Earth's field (R1810) are in §15, "How deep
   a cycle settles on a stream". Four places where two rulings disagree (R1540 and R1707; R1822 and R1847; R1876 and R1812;
   R1679 and R1847) wait on Tom, a wording drafted for each. No premise is moved, and there is no new number (R1698).
+- **Section 5 read cold a third time** (26 Dec 2026; Tom: "read section 5 cold"; "yes, make the section 5 repairs"; no
+  ruling). *Reads and Writes* §5, two lines of the first page, and six claim rows, listed in `plans/section-5-cold.md`. "What
+  the vantage has" is brought to R1878: the Cauchy comes with the ring and its steps. The figures of R1845 given on the mean are
+  the record's best guess, and those by the widest its middle. R1862's "when the thing has gone a place" changes two clauses of
+  the first page and not one. KSW's *freed* is defined, and K = 8 is freed by run 1's mark and by none of run 4's. No premise is
+  moved, and there is no new number (R1698).
 - **R1877 recorded** (26 Dec 2026; Tom: "yes, record that there is no tick and correct the sections"): *Reads and Writes* §4
   "Whether K is too small is physics' to say" has it as "There is no tick", after "What K is". The opening, §5 "One cycle,
   not a world of cycles", §15 "The tick's bound", §16 "The cycle's own claims" and the Closing's open questions no longer

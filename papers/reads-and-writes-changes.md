@@ -1774,3 +1774,11 @@ and C4.1 changed. No premise is moved.*
 *26 December 2026: §3's "The Cauchy is the read's mechanism, said as a weight" names the page that shows it, `mechanism.html` (Tom,
 asked whether to name it there: "yes, name the page in section 3"). C5.19 gains R1850, whose two clauses its chain has named since
 R1878. No claim and no premise is moved.*
+
+*26 December 2026: §5 read cold a third time, and the repairs made (Tom: "read section 5 cold"; "yes, make the section 5
+repairs"; `plans/section-5-cold.md`, "What was done"). "What the vantage has" has the Cauchy come with the ring and its steps,
+where the K places had made it (R1878). The whole record is used in two ways, home at the middle of all it allows or at its best
+guess, and each figure says which. "Spread evenly over its place" meant two things in two passages, told apart in "The width by
+many steps". *Freed* is defined in "How much a write takes", and what is said of K = 8 is said of the mark it is true of. When
+the thing has gone a place, two of the first page's clauses are changed and not one. "The join" says when the K are one ring. The
+guide goes in the section's order. C5.35, C5.41, C5.45, C5.50, C5.52 and C5.57 are changed. No premise is moved.*
