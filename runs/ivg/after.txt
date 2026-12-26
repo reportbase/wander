@@ -1,0 +1,10 @@
+No lumps. Two things after which the first page's write goes, 4 seeds of 20,000 acts.
+road between reads     spread   the two misses go together   agree to 1% of a place   miss of how they stand   said before
+the same for both      0        +0.01                          2%                     0.0243                   0.0295
+the same for both      0.25     +0.21                         13%                     0.0275                   0.0304
+the same for both      0.5      +0.57                         43%                     0.0202                   0.0334
+the same for both      0.75     +0.65                         30%                     0.0218                   0.0391
+each its own           0        -0.22                          2%                     0.0276                   0.0295
+each its own           0.25     +0.00                          1%                     0.0310                   0.0304
+each its own           0.5      +0.00                          1%                     0.0320                   0.0334
+each its own           0.75     +0.00                          1%                     0.0375                   0.0391
