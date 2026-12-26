@@ -1,0 +1,24 @@
+1. A place on the line is wider than the one straight ahead by its swelling, exactly 1 + s s', s and s' its edges,
+   s' one step on from s, s' = (s + t)/(1 - s t). In fractions:
+   3000 places and steps by chance: wrong in 0.
+2. The swelling taken out, every place is as wide as the one straight ahead, t = tan(pi/2K), and the K places from
+   home to what lies across add to K t. Against pi/2, beside what four edges show, the quantization loss and pi^2/12K^2:
+       K    K t over pi/2   four edges     loss         pi^2/12K^2
+        2        0.27324          0.5     0.189431     0.205617
+        3       0.102658        0.125    0.0881093    0.0913852
+        4      0.0547862    0.0606602    0.0503588    0.0514042
+        8      0.0130524     0.013365    0.0127852     0.012851
+       16      0.0032252   0.00324401   0.00320864   0.00321276
+       32    0.000803965   0.00080513   0.000802932   0.00080319
+       64    0.000200846   0.000200919   0.000200781   0.000200798
+     1024     7.84366e-7   7.84368e-7   7.84365e-7   7.84366e-7
+   For a fine read the excess is pi^2/12K^2 and then pi^4/120K^4: what is left after the first, times K^4,
+   K 64: 0.8119404, K 1024: 0.8117432, K 1048576: 0.81174243; pi^4/120 = 0.81174243.
+3. The straight lines across the places of the circle drawn whole add to K sin(pi/2K), under pi/2. Their total over
+   pi/2, squared, less what a read of K keeps, 1 - the loss:
+   K 2: 0 to 35 places, K 3: 0 to 35 places, K 8: 0 to 35 places, K 64: 0 to 35 places
+   and the two sums from either side, K sin(pi/2K) < pi/2 < K tan(pi/2K): K 2: True, K 3: True, K 8: True, K 64: True, K 1024: True
+4. The widths themselves, swelling and all, from home to the last edge before the horizon, which is endless:
+   K 2: 1.0, and the last place is endless
+   K 8: 5.02734, and the last place is endless
+   K 64: 40.7355, and the last place is endless

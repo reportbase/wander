@@ -3700,6 +3700,19 @@ against a finer read (R1804). The pieces are classical (Menger's curvature; the 
 1995); the contrast was not found in two searches. **Checked** (`runs/read-alone/closes.py`; `two-vantages.html` shows
 it).
 
+**The swelling added round.** On the line each place is wider than the one straight ahead by its swelling, exactly 1 + s
+s′, s and s′ its two edges, and the places' widths added up from home to what lies across have no total, the last being
+endless. Taken out place by place, the swelling leaves every place as wide as the one straight ahead, t, the slope of
+one step, so the K places from home to what lies across add to K t. As K grows, K t falls to π/2, the relation space's
+total from home to the horizon (R1603), always from above: by 27% at K = 2, 1.3% at K = 8 and 0.08% at K = 32, and for a
+fine read by π²/(12K²), the same as the quantization loss (§3) and as what four edges show (above). The three are
+different things and part where K is small. The straight lines across the places of the circle drawn whole add to K
+sin(π/2K), less than π/2, and their total over π/2, squared, is what a read of K keeps, one less the quantization loss,
+at every K. So the swelling taken out counts more than the circle and the straight lines less, one from each side.
+Adding round is a record's, as coming home is, and π/2 is reached only as a total, at no K (R1607, R1814). These are
+Archimedes' polygons outside and inside the circle, the inside one Viète's (R1853); the reading was not searched for.
+**Checked** (`runs/read-alone/round.py`).
+
 **K and N relation spaces.** The single vantage is the **K relation space**: everything from K alone, at a cost that
 is the same whatever N (§3); it has the median, the nexus, ratios and the bit, and no total, mean, scale or place. The
 dual vantage is the **N relation space**: the whole, counted or declared (B = A, with π where N is endless); it has

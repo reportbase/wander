@@ -14088,6 +14088,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **"The swelling added round" added to §6** (26 Dec 2026; Tom: "if you added up the fish eye distortion of a given k
+  all the way around the circle I wonder if that connects to the circle"; "Add it to the paper"; no ruling; C6.8;
+  `runs/read-alone/round.py`): the swelling of each place on the line is exactly 1 + s s′; added as it is it has no
+  total, and taken out place by place the K places to what lies across add to K tan(π/2K), which falls to π/2 from above
+  by π²/(12K²) for a fine read, the same as the quantization loss and what four edges show. The straight lines across
+  add to K sin(π/2K) from below, and their total over π/2, squared, is what a read of K keeps, at every K. Archimedes'
+  two polygons, the inner Viète's; the adding a record's and π/2 a total (R1607, R1814); the reading not searched for.
+  No new number (R1698).
 - **"By its curve, or by its coming home" put right** (26 Dec 2026; Tom: "seems to me this is a writes concern, not the
   reads"; "Make the five changes"; no ruling): §6's passage and C6.7 gave the single vantage the curve shown by four
   edges and the ring known by its coming home. Both need places kept and compared, a record of writes: a read is one act
