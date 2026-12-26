@@ -65,8 +65,18 @@ holds still the next read is that finer one. By the whole step its two places be
 kept. Seen from the old home they are unlike, by the fisheye. Seen from the new home they are alike, since home has gone to the
 middle of them. So as long as a next read is to come, the fisheye of this one has not stopped mattering.
 
-**The third way asks the same thing.** A hit, home going only to a place beside it, is just when the clause cannot be kept with
-K as it is. A miss is when it can. Hits and misses move K by one, and the step says how far to move it.
+**The third way asks nearly the same thing** (put right the same day; it said "the same thing"). T6 counts a hit whenever home goes
+only to a place beside it, and as T6 has it that is exact: a hit is just when the clause cannot be kept with K as it is, a miss when
+it can. §5a's test is narrower. There a write *holds* when it lands in the place just kept, and with home gone to the middle of that
+place it reaches half a place each side of home, where the two places beside home reach a whole one. So with K as it was:
+
+| How far the thing is from home, in places | Holds and misses (§5a) | Home's step, by the third clause |
+| --- | --- | --- |
+| Under a half | a hold: K goes up by one | half a place: K has to grow |
+| From a half to a whole one | a miss: K goes down by one | half a place: K has to grow |
+| Over a whole one | a miss: K goes down by one | a place and a half or more: K is enough as it is |
+
+They part in the middle row. Which of them is right is no question of the stage's (R1874, below).
 
 **The first look, again.** At a step of a hundredth of the thumb the write asks for 158 places and a hundredth of fisheye for 12. Both
 are R1870's count, for two different lines: the step's own fisheye there is 0.00005.
@@ -97,3 +107,7 @@ are R1870's count, for two different lines: the step's own fisheye there is 0.00
 Tom, of the passage above: "yes, record the ruling and add the passage to section 5". It is R1871, and §5 "The two ways to K are one"
 (C5.66). One sentence was made exact on the way in. "The next read's places cut the place just kept in two" holds by places as wide as
 the step (T7), and not by every narrower rule, so the paper says which. T6, on hits and misses, was not in the passage and is not ruled.
+
+Later the same day Tom, asked whether to add a sentence on hits and misses to §5a: "how k is found is the paints concern." So no
+sentence is added, and which way to a K a thing follows is not relation space's to say. Of the wording then offered: "yes,
+record the ruling and make the four edits". It is R1874 (§4, "Whether K is too small is physics' to say"; C4.17).

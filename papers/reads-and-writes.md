@@ -1388,13 +1388,14 @@ on a straight line, and it is there at every K. K is the first count at which th
 too small to matter. How it falls as K grows is relation space's: the outer half of that place, alike in weight with
 the inner half, is wider than it by √(1 + t²) − 1, t the slope of one step. That is 8.2% at K = 4, 2.0% at 8 and 0.12%
 at 32, and for a fine read π²/(8K²), half as much again as the quantization loss. The scale, and what is too small to
-matter, are physics' (R1810); in a cycle home's last step says it (§5, "The two ways to K are one"; R1871). If a tenth
-is too small to matter K is 4, if a hundredth 12, and if a thousandth 36. Where what matters is an amount, the scale K
-divides comes in, and K goes as the cube root of how many times that amount the scale is: 10 at a thousand times and
-99 at a million. A larger K hides the fisheye there and never takes it out of the ring. Half way round to the horizon
-a place is about twice as wide as the one next to home at every K, and the fisheye in it falls only as 1/K. Of the
-last two places before the endless one the outer is nearly three times as wide as the inner, however large K is. But
-any place can be home (§2; R1824), and the fisheye next to it is then the same.
+matter, are physics' (R1810). In a cycle home's last step says it (§5, "The two ways to K are one"; R1871), and that
+is the paint's side too, as any way of finding K is (§4; R1874). If a tenth is too small to matter K is 4, if a
+hundredth 12, and if a thousandth 36. Where what matters is an amount, the scale K divides comes in, and K goes as the
+cube root of how many times that amount the scale is: 10 at a thousand times and 99 at a million. A larger K hides the
+fisheye there and never takes it out of the ring. Half way round to the horizon a place is about twice as wide as the
+one next to home at every K, and the fisheye in it falls only as 1/K. Of the last two places before the endless one
+the outer is nearly three times as wide as the inner, however large K is. But any place can be home (§2; R1824), and
+the fisheye next to it is then the same.
 
 Three things go with it. *The first* is part of what K is said to be, since every larger K passes too; what would stop
 a thing there is not said (R1811). *Its halves* are a choice of measure: held against the next place over, the same
@@ -1816,37 +1817,45 @@ slots are discrete, and nothing in relation space holds one against the other. I
 misses, the quantization loss, the same for everything read at that K; it cannot say that the loss is too much, or
 enough. Saying so takes a test, whether a write holds or an aggregate does, and a test is something that happens in the
 world. So the K at which a thing holds is that thing's. A read's K is then the first count at which the fisheye next to
-home is too small to matter (§3; R1870). It is expected, and not shown, that it differs widely from one physical system
-to another (Tom: "it probably very different for different physical systems. each one finds that point itself,
-probably."), that some systems find their own K and others are handed it, and that the point may be a band that depends
-on the past. In the series' own models K is found, from the count of its own writes, and goes as one over the streams'
-jitter in one (§5a) and about as one over the root of their drift in another (`plans/owj-plan.md`), so with the test
-and the disturbance changed the law K follows changes too. Built bit by bit against a moving stream the K the cycle
-holds goes the same way (`runs/mby/mby.py`); on a measured one, the wind's direction at Jena, it is set by the stream's
-own times to leave a slot, written over its spells (`runs/mbm/mbm.py`, `mbm3.py`): the cycle's K on the wind, not the
-wind's. On the relative humidity there the spells are of where the stream stands: dry air leaves a slot four to nine
-times sooner than humid, and the law written over thirds of the humidity's own share meets the cycle at acts of 10 to
-40 minutes, where one mean time to leave over all starts, set long by the humid ones, puts it 0.14 to 0.29 bits too
-deep (`runs/nts/nts5.py` to `nts7.py`). A measured stream holds a byte: the Earth's field, read once a second against
-its own size at middle and low latitudes, does not leave a byte's slot in a week, a storm included, and there the
-cycle's depth is set by how long it has written, 9 bits in the week; near the auroral zone the field moves more than a
-byte's slot within an hour and the cycle loses the byte for a day and more (`runs/byt/byt2.py`). How deep the cycle
-settles on the field is set by how long the field stays in a slot against the cycle's own time to win back the level
-below, which goes as one over the read rate, so the depth is the field's and the rate's together, never the field's
-alone: at two middle-latitude stations about 11 bits read ten times a second, 10 once a second and 9 once in ten
-seconds, the last two over the same months of 2024 and the first in another month, where a day's measure gives 11 and
-names no rate (`runs/byt/byt3.py`, `runs/byt/byt4.py`, `runs/byt/byt5b.py`, `runs/byt/byt6.py`). A storm takes the
-cycle down several levels at once, and it climbs back at its own pace, ten times as slowly at a tenth of the rate
+home is too small to matter (§3; R1870).
+
+*How K is found is the paint's too* (R1874; Tom: "how k is found is the paints concern."). The stage says what a read
+of K places holds and what it misses, at every K, and nothing of which K a read has or how it came by it. The fisheye
+held against home's last step (§5), holds and misses (§5a) and a count handed over (§4; R1811) are all ways the paint
+can come to a K. That the first is one rule with the fisheye's own is arithmetic (§5, "The two ways to K are one").
+Which of them a thing follows is not relation space's to say.
+
+It is expected, and not shown, that the K at which a thing holds differs widely from one physical system to another
+(Tom: "it probably very different for different physical systems. each one finds that point itself, probably."), that
+some systems find their own K and others are handed it, and that the point may be a band that depends on the past. In
+the series' own models K is found, from the count of its own writes, and goes as one over the streams' jitter in one
+(§5a) and about as one over the root of their drift in another (`plans/owj-plan.md`), so with the test and the
+disturbance changed the law K follows changes too. Built bit by bit against a moving stream the K the cycle holds goes
+the same way (`runs/mby/mby.py`); on a measured one, the wind's direction at Jena, it is set by the stream's own times
+to leave a slot, written over its spells (`runs/mbm/mbm.py`, `mbm3.py`): the cycle's K on the wind, not the wind's. On
+the relative humidity there the spells are of where the stream stands: dry air leaves a slot four to nine times sooner
+than humid, and the law written over thirds of the humidity's own share meets the cycle at acts of 10 to 40 minutes,
+where one mean time to leave over all starts, set long by the humid ones, puts it 0.14 to 0.29 bits too deep
+(`runs/nts/nts5.py` to `nts7.py`). A measured stream holds a byte: the Earth's field, read once a second against its
+own size at middle and low latitudes, does not leave a byte's slot in a week, a storm included, and there the cycle's
+depth is set by how long it has written, 9 bits in the week; near the auroral zone the field moves more than a byte's
+slot within an hour and the cycle loses the byte for a day and more (`runs/byt/byt2.py`). How deep the cycle settles
+on the field is set by how long the field stays in a slot against the cycle's own time to win back the level below,
+which goes as one over the read rate, so the depth is the field's and the rate's together, never the field's alone: at
+two middle-latitude stations about 11 bits read ten times a second, 10 once a second and 9 once in ten seconds, the
+last two over the same months of 2024 and the first in another month, where a day's measure gives 11 and names no rate
+(`runs/byt/byt3.py`, `runs/byt/byt4.py`, `runs/byt/byt5b.py`, `runs/byt/byt6.py`). A storm takes the cycle down
+several levels at once, and it climbs back at its own pace, ten times as slowly at a tenth of the rate
 (`runs/byt/byt7.py`). Read at one act in one to thirty seconds, the depth steps 1.22 for each tenth of the rate at one
 station once local bursts are taken out, and 1.27 at another with a storm in the span; a walk read so steps 0.6 to 1.0
 from one step set to the next, so no one walk measures the step (`runs/byt/byt10.py`). Most of the 1.22 is where the
 cycle puts its pivot on a step deeper: set on the value instead, the field steps 0.89, near what its times in a slot
-give (0.78), and at the other station 1.07, which is the climb back from its storm: with the storm's two days taken out
-it steps 0.76 (`runs/byt/byt11.py`, `runs/byt/byt12.py`). Of five physical systems looked at, two find their own count
-of places, a turning ring of fluid and a crystal's faces, and by different laws (`plans/own-k.md`). A sheet of small
-magnets is told by heat how fine a K it can hold, one over the spread as in the first model, but is handed its K by the
-crystal; a magnetic grain is handed its own; and a flow trapped round a ring keeps the times round and not a K. The
-point is a band in the ring of fluid: up to five counts of waves are steady at one setting, and which one it has
+give (0.78), and at the other station 1.07, which is the climb back from its storm: with the storm's two days taken
+out it steps 0.76 (`runs/byt/byt11.py`, `runs/byt/byt12.py`). Of five physical systems looked at, two find their own
+count of places, a turning ring of fluid and a crystal's faces, and by different laws (`plans/own-k.md`). A sheet of
+small magnets is told by heat how fine a K it can hold, one over the spread as in the first model, but is handed its K
+by the crystal; a magnetic grain is handed its own; and a flow trapped round a ring keeps the times round and not a K.
+The point is a band in the ring of fluid: up to five counts of waves are steady at one setting, and which one it has
 depends on how it got there (von Larcher and Egbers 2005). All of it is known physics read in these terms.
 
 *What makes a K found and not handed* (R1811). The two differ in what K is. A handed K is a whole number already in
@@ -2283,11 +2292,12 @@ six and the two were not found stated, on eight searches, with one paper read an
 (R1806).
 
 **The two ways to K are one** (R1871). A read's K is the first count at which the fisheye next to home is too small to
-matter (§3; R1870), and that leaves open what matters. The write says it. Places no wider than the step home has just
-taken are places whose fisheye, next to home, is no more than that step's own, however the fisheye is measured
-(exact). So the least K the clause allows is that first count, and for a small step what is too small to matter is an
-eighth of the step's square, once right round being 2π. Held against a share that stays put instead, K has a most ("A
-most to K", below); held against the step's length and not its square, K stops as well.
+matter (§3; R1870), and that leaves open what matters. The write says it, on the paint's side: the stage settles no K
+(§4; R1874). Places no wider than the step home has just taken are places whose fisheye, next to home, is no more than
+that step's own, however the fisheye is measured (exact). So the least K the clause allows is that first count, and
+for a small step what is too small to matter is an eighth of the step's square, once right round being 2π. Held
+against a share that stays put instead, K has a most ("A most to K", below); held against the step's length and not
+its square, K stops as well.
 
 For a thing that holds still the fisheye never stops mattering. By places as wide as the step, the next read's two
 places beside home are the two halves of the place just kept, unlike as seen from the old home and alike from the new
