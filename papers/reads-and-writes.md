@@ -1363,6 +1363,22 @@ the dual vantage, s_j = tan(jπ/2K), and only home and the nexus are rational (N
 they run from about π/(2K) to 2K/π thumbs, centred on the nexus on a logarithmic scale (R1629): the reach spans a
 factor (2K/π)², and the step at the nexus is about π/K. At K = 256 the edges run from about thumb/163 to 163 × thumb.
 
+**The stretch tells K.** Laid on a straight line, the K places swell toward the horizon, and as much at every K. Any
+four edges in a row tell K exactly, with no home, no size and no count of the rest. Edges evenly spaced tell none. It is
+the K a read has, and not the K a thing should have (R1796, R1810). The swelling is 1 + s² at the slope s, §2's density
+turned over, so half way round to the horizon a place is twice as wide as the one straight ahead (2.02 at K = 8). A
+drawing that keeps the middle place one width at every K moves in as K grows, and only leaves the swelling out of the
+picture (`swing.html` shows both). What tells K is the edges' cross-ratio, (e₃ − e₁)(e₄ − e₂)/((e₃ − e₂)(e₄ − e₁)). It
+is 4/(3 − t²), t the slope of one step, tan(π/2K) as the dual vantage writes it: 2 at K = 2, 1.351 at K = 8, and 4/3
+where the edges are even, which no K gives. It is the same wherever on the ring the four are and on whatever straight
+line, the chord a + b = 1 among them. Three edges tell nothing, and four have no other number that a change of line
+leaves alone; so from a few places on a line and nothing else there is no other way to K. With more known there are
+others: the places counted right round, or one step where home and the thumb are known; and in the write K comes from
+home's last step (§5). The swelling is a poor gauge of a large K: to tell K from K + 1, four edges have to be
+placed to about one part in 900 of a place's width at K = 8, and one in 55,000 at K = 32. That a cross-ratio is the same
+on every line is classical (Möbius 1827); that it tells a read's K was not found in three searches. **Checked**
+(`runs/read-alone/stretch.py`).
+
 **Equal slots carry the most.** Slots of equal weight carry the most bits per slot, the quantile quantizer's classical
 result. **Measured** (BIT run 1, on LIGO's strain and KiDS's galaxy shapes, K = 2 to 64): the Cauchy's slots, fixed
 from K alone, came within 3·10⁻⁵ to 2.6·10⁻⁴ bits of log₂ K; the chord's equal steps, rational and π-free, fell short
@@ -6666,6 +6682,7 @@ order, the map from the records and the checklist of what must survive are in `p
 - Mermin, N. D. (1968). Crystalline order in two dimensions. *Physical Review* 176, 250–254. (Not read.)
 - Mikkola, S. and Tanikawa, K. (1999). Explicit symplectic algorithms for time-transformed Hamiltonians. *Celestial
   Mechanics and Dynamical Astronomy* 74, 287–295.
+- Möbius, A. F. (1827). *Der barycentrische Calcul.* Barth, Leipzig. (Not opened.)
 - Néel, L. (1949). Théorie du traînage magnétique des ferromagnétiques en grains fins avec application aux terres
   cuites. *Annales de Géophysique* 5, 99–136. (Not opened; pages checked, its law as later accounts give it.)
 - Nereson, N. A., Hindmarsh, R. C. A. and Raymond, C. F. (1998). Sensitivity of the divide position at Siple Dome,

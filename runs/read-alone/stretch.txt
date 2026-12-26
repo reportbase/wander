@@ -4,16 +4,17 @@
    The old view of swing.html kept the middle place 52 wide in a frame of 860. The share of the way round that the frame held:
    K = 2: 0.92   K = 4: 0.82   K = 8: 0.65   K = 16: 0.44   K = 32: 0.25   K = 93: 0.088   the still view: 0.8 at every K
 
-2. Four edges in a row, on any straight line, tell K. With d = pi/2K,
-   (e3 - e1)(e4 - e2) / ((e3 - e2)(e4 - e1)) = 4 cos^2 d / (4 cos^2 d - 1), wherever they are on the ring, from wherever they are seen.
+2. Four edges in a row, on any straight line, tell K. With t the slope of one step, each edge the last with t composed, e -> (e + t)/(1 - e t),
+   (e3 - e1)(e4 - e2) / ((e3 - e2)(e4 - e1)) = 4/(3 - t^2), wherever they are on the ring, from wherever they are seen; t is tan(pi/2K).
+   In fractions, with no angle and no root: 1521 pairs of a first edge and a step, off in 0 of them.
    Tried from 300 places each, the line moved, turned, tilted and resized by chance (a map (p x + q)/(r x + s)):
-   K =  2   the number         2.0   off by at most 3.0e-48   K had back to 2.0e-48
-   K =  3   the number         1.5   off by at most 1.0e-48   K had back to 6.0e-48
-   K =  4   the number  1.41421356   off by at most 8.0e-49   K had back to 2.0e-47
-   K =  8   the number   1.3511533   off by at most 2.0e-48   K had back to 4.0e-46
-   K = 16   the number  1.33765868   off by at most 8.0e-49   K had back to 2.0e-45
-   K = 32   the number  1.33440684   off by at most 5.0e-48   K had back to 8.0e-44
-   K = 93   the number  1.33346016   off by at most 4.0e-48   K had back to 1.0e-42
+   K =  2   the number         2.0   off by under 1e-40: True   K had back to 1e-38: True
+   K =  3   the number         1.5   off by under 1e-40: True   K had back to 1e-38: True
+   K =  4   the number  1.41421356   off by under 1e-40: True   K had back to 1e-38: True
+   K =  8   the number   1.3511533   off by under 1e-40: True   K had back to 1e-38: True
+   K = 16   the number  1.33765868   off by under 1e-40: True   K had back to 1e-38: True
+   K = 32   the number  1.33440684   off by under 1e-40: True   K had back to 1e-38: True
+   K = 93   the number  1.33346016   off by under 1e-40: True   K had back to 1e-38: True
    The chord a + b = 1 is one of these lines, b/(a + b) being such a map of b/a. So it is the same number there.
 
 3. Even marks give 4/3, and that is no K at all.
@@ -22,6 +23,6 @@
    K = 4: 1 part in 1.1e+2   K = 8: 1 part in 9.2e+2   K = 16: 1 part in 7.1e+3   K = 32: 1 part in 5.5e+4   K = 93: 1 part in 1.3e+6
 
 4. Fewer than four tell nothing of K. Any three marks on a line can be taken to any other three by such a map:
-   three edges of K = 4 laid on three of K = 93, off by 2.0e-32
+   three edges of K = 4 laid on three of K = 93, off by under 1e-25: True
 
 The pieces are classical: the cross-ratio of four lines through a point is the same on any line across them, and it is all that four have.

@@ -47,7 +47,7 @@ concepts of the papers."):
 | A spin's many rings (§13, R1839) | `many-rings.html` | yes: the phase let go |
 | Why some primes have a prime ratio and others none (§6a, R1776) | `prime-turn.html` | yes: a prime with no quarter turn. Turned half way, all come back |
 | What no read can tell of its facings (§2, R1807) | `count-facings.html` | yes: only the last read kept; a small K |
-| The straight line's stretch is there at every K (§2, the density, 1/(1 + s²), read as widths) | `swing.html`, its single vantage | yes, seemingly: the view moved in, a small piece of the line held |
+| The straight line's stretch is there at every K (§3, "The stretch tells K") | `swing.html`, its single vantage | yes, seemingly: the view moved in, a small piece of the line held |
 | What the handover does, and what it costs (§5, R1831, R1832, R1836) | `handover.html` | yes: the place only carried, not stretched; the thing going on |
 
 ## To make, in the order proposed
@@ -353,9 +353,9 @@ Gold stays on a = b, which turning over still leaves where it is: what has left 
 
 **To take away.** Let the view move in as K grows. The line slides out past the frame in sight, and what is left looks even. That is the first version, with its "Least fisheye" button.
 
-**What the stretch tells of K** (`runs/read-alone/stretch.py`, output `stretch.txt`). Tom's second sentence, checked. Four edges in a row on a straight line are enough to tell K. Their cross-ratio, (e₃ − e₁)(e₄ − e₂)/((e₃ − e₂)(e₄ − e₁)), is 4cos²d/(4cos²d − 1) with d = π/2K, wherever on the ring they are and from wherever they are seen, on the chord a + b = 1 as well.
+**What the stretch tells of K** (`runs/read-alone/stretch.py`, output `stretch.txt`). Tom's second sentence, checked. Four edges in a row on a straight line are enough to tell K. Their cross-ratio, (e₃ − e₁)(e₄ − e₂)/((e₃ − e₂)(e₄ − e₁)), is 4/(3 − t²) with t the slope of one step, tan(π/2K), wherever on the ring they are and from wherever they are seen, on the chord a + b = 1 as well.
 No home, no size and no count of the rest is asked. Even marks give 4/3, which is no K at all, so it is the unevenness alone that tells it. Three edges tell nothing, and four have no other number of their own that a change of standpoint leaves alone. So, of a few places seen on a straight line and nothing else known, "the only way" holds, and it is exact.
 It is not the only way there is. The K places can be counted right round until they come home; one place is enough if home and the thumb are known; and in the write K comes from home's last step (R1854, R1862). And it tells the K a read has. It does not say which K a thing should have (R1796, R1810).
-It gets hard to use: the unevenness is about π²/9K² of the number, and to tell K from K + 1 the edges have to be placed to about one part in 900 of a place's width at K = 8 and one in 55,000 at 32. The pieces are classical (four lines through a point have one cross-ratio on every line across them). Nothing of this is in the paper: it is put to Tom.
+It gets hard to use: the unevenness is about π²/9K² of the number, and to tell K from K + 1 the edges have to be placed to about one part in 900 of a place's width at K = 8 and one in 55,000 at 32. The pieces are classical (four lines through a point have one cross-ratio on every line across them). It is in the paper since the same day (Tom: "yes, add the passage to the paper"): §3, "The stretch tells K", C3.19. Three searches found the pieces and not that they tell a read's K.
 
 **Checked.** On the page, K had back from four drawn edges at K = 3, 4 and 8 to 0.01, and at 93 not at all, the drawing being to a hundredth of a unit. Both views, the going between them, home at a top and home following, held and let go, the four cuts, at 1000, 390 and 320 px, light and dark, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
