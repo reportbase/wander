@@ -63,16 +63,16 @@ canvas:focus-visible { outline: 2px solid var(--fg); }
     <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
   </header>
 
-  <div class="figure"><canvas id="win" tabindex="0" role="slider" aria-label="A drawing on a straight wall with no ends, seen from in front of it. Drag it, or press the arrows, to turn. To either side it draws in to a point at the horizon, and past the horizon its other side comes in" aria-valuemin="0" aria-valuemax="180" aria-valuenow="0"></canvas></div>
+  <div class="figure"><canvas id="win" tabindex="0" role="slider" aria-label="A drawing with no ends, the same size all along it, and under it the places of a read as they lie on it, wider as they go out. Drag it to go along it. The arrows go a place at a time: K places from home is the join, where the far right of the drawing meets the far left" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"></canvas></div>
 
   <div class="under">
     <div class="controls">
       <div class="pair"><div class="ctl" id="cK"><span id="lk">K <b id="kv"></b></span><input class="range" id="K" type="range" min="2" max="60" step="1" aria-labelledby="lk"></div><div class="ctl" id="cN"><span id="ln">No fisheye in a place</span><div class="seg" role="group" aria-labelledby="ln"><button type="button" id="bNone"></button></div></div></div>
       <div class="ctl"><span id="lc">The line</span><div class="seg" id="segC" role="group" aria-labelledby="lc"><button type="button" data-v="0">Straight</button><button type="button" data-v="1">Joined</button></div></div>
       <div class="ctl"><span id="lp">The drawing</span><div class="seg" role="group" aria-labelledby="lp"><button type="button" id="bLess">Smaller</button><button type="button" id="bMore">Larger</button><button type="button" id="bElse">Elsewhere</button></div></div>
-      <div class="ctl"><span id="lg">Go round</span><div class="seg" role="group" aria-labelledby="lg"><button type="button" id="bGo">Go</button><button type="button" id="bJoin">To the join</button><button type="button" id="bHome">Home</button></div></div>
+      <div class="ctl"><span id="lg">Go round</span><div class="seg" role="group" aria-labelledby="lg"><button type="button" id="bGo">Go</button><button type="button" id="bStep">One place</button><button type="button" id="bJoin">To the join</button><button type="button" id="bHome">Home</button></div></div>
     </div>
-    <div class="figure"><canvas id="band" role="img" aria-label="The whole line and its places, the part that is seen lit. Straight, it runs off to both sides and its places widen as they go. Joined, it is a ring of even places, and the drawing draws in to a point where its two far sides meet"></canvas></div>
+    <div class="figure"><canvas id="band" role="img" aria-label="The places alone, the part that is in view dark. Straight, they widen as they go off to both sides, with the drawing on them as it is. Joined, they are a ring of even places"></canvas></div>
   </div>
 </main>
 
@@ -81,21 +81,21 @@ canvas:focus-visible { outline: 2px solid var(--fg); }
   'use strict';
   // A DRAWING WITH NO ENDS (26 Dec 2026, Tom: "what if the drawing was continuous, with no known size.  it's amazing that the same math would apply.    it would still join at infininity.", then
   // "yes, build the drawing with no ends"; Reads and Writes, section 5, "A paint on the stage" and "What crosses the join"; plans/claim-demos.md, section 19).
-  // The drawing is on a straight wall that never ends, and is made as it is come to: nothing here has a length of it, or an end.  The one who looks stands before it, and home is straight ahead.
-  // A way off home meets the wall at a slope x, in distances from it, whatever that distance is.  K even steps from home come to the horizon, where x has no end, and K more come home from the other side.
-  //   So the places are 2K, their edges the slopes tan(j pi/2K), and nothing of the drawing is in them.  The far sides are two neighbours, at every K.
-  // BOTH FAR SIDES ARE THE RIGHT WAY UP (the same day, Tom: "they are joined inverted to each other one side is upside down").  One read faces the half in front of it, and both far sides are upright from
-  //   there; the window lays that half out as the ring it is, each place faced in its turn, so K places past the join it is home and all is as it was.  The first build let the looker turn right round past
-  //   the horizon, and a way back through the looker meets the wall with up for down.  The places say neither: a line has no up, and at the join the drawing has no height.
-  // K FROM NO FISHEYE, as in all-round.html: each place is faced at its middle and drawn flat, 2uf wide, u = tan(pi/4K), and K is the first at which the swelling of all 2K, f(4K u - pi), is under
-  //   one pixel.  f is the window's, which shows a third of a whole turn; the wall has no part in it.  What still curves at that K is the straight wall going away to either side, and no K takes it out.
+  // THE DRAWING IS NEVER DISTORTED (the same day, Tom: "the image itself is distorted.   the play is unchanged by the read, and should not be distorted.").  It is on a straight line that never ends, made as
+  //   it is come to, and the window shows it flat, at one size all along.  Nothing the read does is done to it.  (The first two builds showed it as seen from one spot, narrowing and bending as it went out.)
+  // THE PLACES ARE THE READ'S and lie on it as they are: K from home to the horizon and K home again, their edges the slopes tan(j pi/2K) in distances from home's spot, f pixels each here.  So they swell as
+  //   they go out, 1 + s^2, at every K, and the last on each side has no end.  Nothing of the drawing is in them.
+  // TWO WAYS TO GO.  Along the drawing by its own lengths, by a drag, and the horizon is never come to.  Or a place at a time, by tangents added, and K steps come to it: there the far right of the drawing and
+  //   the far left are neighbours, and one place more is on the far left.  There is no last stretch to show at the join, so the page shows one FAR away on either side; FAR is the page's own number.
+  // K FROM NO FISHEYE, as in all-round.html: each place is faced at its middle and drawn flat, 2uf wide, u = tan(pi/4K), and K is the first at which the swelling inside the places, all 2K of them,
+  //   f(4K u - pi), is under one pixel.  f is the window's; the drawing has no part in it, and looks the same at every K.
   // THE LINE JOINED.  w = x/(1 - i c x) keeps home where it is and takes the straight line, c = 0, to a ring, and it is one for the smallest c there is: the far point is i/c.  At c = 1 the 2K places
-  //   are even.  The drawing stands on it at the size the map gives, 1/(1 + c^2 x^2), so shapes keep their shape and go to nothing at the join.
+  //   are even.  Only the places are bent.  The drawing is on them while the line is straight, and is not put on the ring, which could not hold it without squeezing it.
   // The drawing is made up.  Nothing here is evidence about the world.
   var $ = function (id) { return document.getElementById(id); }, PI = Math.PI, TAU = 2 * PI, q = new URLSearchParams(location.search);
   var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var st = { K: 0, auto: true, at: 0, c: 1, go: false, to: null, size: 1, x: 0 };                                   // at: which way it faces, 0 home, a quarter the join, and at a half it is home again; c: how far the line is bent; size, x: the drawing's own
-  var win = $('win'), band = $('band'), W = 0, H = 0, f = 0, U = 0, wall = null, model = null, col = {}, dpr = 1, UP = 0.56;
+  var st = { K: 0, auto: true, s: 0, turn: 0, c: 1, go: false, wait: 0, move: null, bend: null, size: 1, x: 0 };          // s: the slope the window's middle is at, FAR at the join; turn: the same as shown on the places; c: how far the line is bent; size, x: the drawing's own
+  var win = $('win'), band = $('band'), W = 0, H = 0, f = 0, U = 0, small = null, tiles = {}, old = document.createElement('canvas'), col = {}, dpr = 1, UP = 0.56, FAR = 1e6;
 
   // ── K, FROM NO FISHEYE ──
   function half(K) { return Math.tan(PI / (4 * K)); }                                                               // u, half a place's slope as seen when it is faced
@@ -130,9 +130,10 @@ canvas:focus-visible { outline: 2px solid var(--fg); }
     for (j = 0, k = 0; j < h; j++) { var Y = (yb - j - 0.5) / sy, a, b, e, ink; if (Y >= -0.135) { var t = Math.min(1, Math.max(0, Y) / 0.62); a = t < 0.42 ? 0 : 1; e = t < 0.42 ? t / 0.42 : (t - 0.42) / 0.58; b = a + 1; ink = smooth((Y - 0.5) / 2); } else { a = 3; b = 4; e = Math.min(1, (-0.135 - Y) / 0.3); ink = smooth((-Y - 0.3) / 1.6); }
       for (i = 0; i < n; i++) { var A = cols[i][a], B = cols[i][b], dot = (Math.imul(i * 7919 + j * 104729, 1540483477) >>> 24) / 256 - 0.5; for (var z = 0; z < 3; z++) { var v = A[z] + (B[z] - A[z]) * e; D[k++] = v + (INK[z] - v) * ink + dot; } D[k++] = 255; } }
     sg.putImageData(im, 0, 0); g.drawImage(sky, 0, 0, w, h);
-    g.setTransform(sx, 0, 0, sy, -X0 * sx, yb);                                                                     // from here on in the drawing's own sizes, down being more
+    ['fillRect', 'rect', 'arc', 'moveTo', 'lineTo', 'ellipse', 'roundRect'].forEach(function (name) { var was = g[name]; if (was) g[name] = function (x) { arguments[0] = x - X0; return was.apply(g, arguments); }; });      // a canvas keeps short numbers, so a place far along the drawing is taken from this picture's own left edge
+    g.setTransform(sx, 0, 0, sy, 0, yb);                                                                     // from here on in the drawing's own sizes, down being more
     function fine(size) { return size * sx > 0.45; }                                                                // is a thing this wide worth drawing one by one
-    function along(name) { var G = g.createLinearGradient(X0, 0, X1, 0), m = Math.min(160, Math.max(2, Math.round(w / 4))); for (var i = 0; i <= m; i++) { var X = X0 + (X1 - X0) * i / m; G.addColorStop(i / m, rgb(mean(function (x) { return hour(name, x); }, X, (X1 - X0) / m))); } return G; }
+    function along(name) { var G = g.createLinearGradient(0, 0, X1 - X0, 0), m = Math.min(160, Math.max(2, Math.round(w / 4))); for (var i = 0; i <= m; i++) { var X = X0 + (X1 - X0) * i / m; G.addColorStop(i / m, rgb(mean(function (x) { return hour(name, x); }, X, (X1 - X0) / m))); } return G; }
     function cells(size, key, share, fn) { for (var i = Math.floor(X0 / size) - 1; i <= Math.ceil(X1 / size); i++) if (rnd(i, key) < share) fn((i + 0.5) * size, i, function (k) { return rnd(i, key + 100 * k); }); }
     function disc(X, Y, r) { g.beginPath(); g.arc(X, -Y, r, 0, TAU); g.fill(); }
     function night(X) { return shares(day(X))[0]; }
@@ -163,95 +164,91 @@ canvas:focus-visible { outline: 2px solid var(--fg); }
     return c;
   }
 
-  // ── SHEETS, EACH FOR TWICE AS FAR ──  the farther off, the smaller it is seen, so a sheet twice as long needs fewer pixels, and a dozen do for all of it: past the last, what is left on either side,
-  //   and it has no end, is under a pixel wide.  Seen from the looker's place it is cos^2 as wide and cos as tall; on the model the map makes it as much smaller both ways.
-  function sheets(most, reach, along, up, high, low) { var S = [], z = st.size; for (var n = 0; n <= most; n++) { var R = reach * Math.pow(2, n) * 1.03, w = Math.max(4, Math.ceil(2 * R * along(n))), sx = w / (2 * R), sy = up(n), yb = high(n) * sy, h = Math.max(2, Math.ceil(yb + low(n) * sy)); S.push({ R: R, sx: sx, sy: sy, h: h, yb: yb, w: w, pic: sheet(w, h, st.x - R / z, sx * z, sy * z, yb) }); } return S; }
-  var STAND = [0.42, 0.24], TALL = 0.66, TILT = 0.8, S1 = Math.sin(TILT), C1 = Math.cos(TILT), FOOT = 0.055;       // how much of the wall the model shows, up and down from the eye, and how it is looked down on
-  function make() { var high = H - Math.round(14 * dpr), up = function (n) { return 1.03 * Math.pow(2, n + 1) * UP * high / f; };
-    wall = sheets(Math.ceil(Math.log(f) / Math.LN2), 2, function (n) { return f / Math.pow(4, n); }, function (n) { return f / Math.pow(2, n); }, up, up);
-    var u = function (n) { return U / Math.pow(4, n); }; model = sheets(5, 4, u, u, function () { return STAND[0]; }, function () { return STAND[1]; }); wash(); }
-  function wash() { model.forEach(function (s) { [['dim', 0.55], ['back', 0.84]].forEach(function (k) { var c = document.createElement('canvas'), g = c.getContext('2d'); c.width = s.w; c.height = s.h; g.drawImage(s.pic, 0, 0); g.globalAlpha = k[1]; g.fillStyle = col.panel; g.fillRect(0, 0, s.w, s.h); s[k[0]] = c; }); }); }
-  function strip(S, n, xa, xb) { S = S[Math.max(0, Math.min(S.length - 1, n))]; var a = Math.max(0, Math.min(S.w - 0.02, (xa + S.R) * S.sx)), b = Math.max(a + 0.02, Math.min(S.w, (xb + S.R) * S.sx)); return { S: S, a: a, w: b - a }; }
-
-  // ── WHAT IS SEEN ──
-  function deckOf(K) { var u = half(K), w = 2 * u * f, T = 4 * K * w; return { K: K, n: 4 * K, u: u, w: w, T: T, q: st.at * T }; }                         // the flat places of a whole turn, 4K; the ring is half of them, 2K, and the window comes round every half
-  function way(p, d) { var j = Math.floor(p / d.w), t = (p / d.w - j - 0.5) * 2 * d.u; return { a: (j + 0.5) / d.n * TAU + Math.atan(t), t: Math.sqrt(1 + t * t) }; }        // the way out that p along them looks, and how much taller the flat place shows it
-  function slope(a) { var c = Math.cos(a), s = Math.sin(a); return Math.abs(c) < 1e-9 ? 1e9 : s / c; }                                                // where on the wall that way out meets it, the half in front coming round again past the join
+  // ── THE DRAWING, AS IT IS ──  in pieces of one size, each painted when it is first come to
+  var TILE = 512;
+  function high() { return H - Math.round(14 * dpr); }
+  function tile(n) { var k = st.size * f; if (!tiles[n]) { if (Object.keys(tiles).length > 24) tiles = {}; tiles[n] = sheet(TILE, high(), n * TILE / k, k, k, UP * high()); } return tiles[n]; }
+  function edge(j) { return j >= st.K ? FAR : j <= -st.K ? -FAR : Math.tan(j * PI / (2 * st.K)); }                 // the places' edges, j of them from home
   function seen() {
-    var g = win.getContext('2d'), d = deckOf(st.K), bar = Math.round(14 * dpr), high = H - bar, y0 = UP * high, from = d.q - W / 2, step = dpr > 1.4 ? 2 : 1, cuts = [0, W], i, k; g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = rgb(INK); g.fillRect(0, 0, W, H); g.imageSmoothingQuality = 'high';
-    for (i = Math.floor(from / d.w); i * d.w - from < W + d.w; i++) cuts.push(Math.round(i * d.w - from)); for (i = 0; i < W; i += step) cuts.push(i); cuts = cuts.filter(function (x) { return x >= 0 && x <= W; }).sort(function (a, b) { return a - b; });
-    g.save(); g.beginPath(); g.rect(0, 0, W, high); g.clip();
-    for (i = 0; i + 1 < cuts.length; i++) { var x0 = cuts[i], x1 = cuts[i + 1]; if (x1 <= x0) continue; var m = way(from + (x0 + x1) / 2, d), c = Math.cos(m.a), xm = slope(m.a), xa = slope(way(from + x0, d).a), xb = slope(way(from + x1, d).a); if (xa > xm) xa = -1e9; if (xb < xm) xb = 1e9;      // a step on which the join falls keeps to the side its middle is on
-      var P = strip(wall, Math.floor(-Math.log(Math.max(1e-9, Math.abs(c))) / Math.LN2), xa, xb), tall = f * Math.abs(c) * m.t / P.S.sy; g.setTransform(1, 0, 0, 1, 0, y0); g.drawImage(P.S.pic, P.a, 0, P.w, P.S.h, x0, -P.S.yb * tall, x1 - x0, P.S.h * tall); }
-    g.restore(); g.setTransform(1, 0, 0, 1, 0, 0);
-    for (i = Math.floor(from / d.w); i * d.w - from < W; i++) { var a = Math.max(0, Math.round(i * d.w - from)), b = Math.min(W, Math.round((i + 1) * d.w - from)); if (b > a) { g.fillStyle = i & 1 ? col.odd : col.even; g.fillRect(a, high, b - a, bar); } }
-    for (k = Math.floor(from / d.T * 4) - 1; k * d.T / 4 - from < W + 9 * dpr; k++) sign(g, k * d.T / 4 - from, high + 1 * dpr, bar - 1 * dpr, k & 1);
+    var g = win.getContext('2d'), h = high(), mid = Math.round(W / 2), E = Math.round(FAR * f), px = Math.round(st.s * f), o = Math.round(st.x * st.size * f), j, k;
+    function run(a, b, off) { a = Math.max(0, a); b = Math.min(W, b); if (b <= a) return; g.save(); g.beginPath(); g.rect(a, 0, b - a, h); g.clip(); var first = px - mid + off + o; for (var n = Math.floor((first + a) / TILE); n * TILE - first < b; n++) g.drawImage(tile(n), n * TILE - first, 0); g.restore(); }
+    var right = E - px + mid, left = -E - px + mid; run(Math.max(0, left), Math.min(W, right), 0); run(right, W, -2 * E); run(0, left, 2 * E);                                                  // past the far right is the far left
+    for (k = -1; k <= 1; k++) { for (j = -st.K; j < st.K; j++) { var a = Math.max(0, Math.round(edge(j) * f) - px + mid + 2 * E * k), b = Math.min(W, Math.round(edge(j + 1) * f) - px + mid + 2 * E * k); if (b > a) { g.fillStyle = j & 1 ? col.odd : col.even; g.fillRect(a, h, b - a, H - h); } } }
+    for (k = -1; k <= 1; k++) { [0, E].forEach(function (p, join) { var x = p - px + mid + 2 * E * k; if (x > -9 * dpr && x < W + 9 * dpr) sign(g, x, h + dpr, H - h - dpr, join); }); }
+    if (st.move && st.move.fade) { g.globalAlpha = 1 - smooth(st.move.u); g.drawImage(old, 0, 0); g.globalAlpha = 1; }
   }
-  function sign(g, x, y, h, join) { g.fillStyle = col.fg; g.beginPath(); if (join) { g.moveTo(x, y); g.lineTo(x + 6 * dpr, y + h); g.lineTo(x - 6 * dpr, y + h); } else g.arc(x, y + h / 2, 3.2 * dpr, 0, TAU); g.fill(); }        // a point up at the join, a dot at home
+  function sign(g, x, y, h, join) { g.fillStyle = col.fg; g.beginPath(); if (join) { g.moveTo(x, y); g.lineTo(x + h / 2, y + h); g.lineTo(x - h / 2, y + h); } else g.arc(x, y + h / 2, h / 4, 0, TAU); g.fill(); }        // a point up at the join, a dot at home
 
-  // ── THE WHOLE OF IT, STRAIGHT OR JOINED ──
-  function smaller(x, c) { return 1 / (1 + c * c * x * x); }
+  // ── THE PLACES, STRAIGHT OR JOINED ──
+  var S1 = Math.sin(0.8), BAND = 0.16, STAND = [0.42, 0.24];                                                      // how they are looked down on, how tall they stand, and how much of the drawing is shown on them
+  function make() { tiles = {}; var u = band.width / 4.6, z = st.size; small = sheet(band.width, Math.ceil((STAND[0] + STAND[1]) * u), st.x - band.width / 2 / (u * z), u * z, u * z, STAND[0] * u); }
   function ring() {
-    var g = band.getContext('2d'), Wb = band.width, Hb = band.height, d = deckOf(st.K), c = st.c, U0 = Wb / 4.6, u = Math.max(U0, U * c), t0 = smooth(c * U / U0), mid = (1 - t0) * 0.5 * u + t0 * Math.max(0.5 * U, 0.5 * U0), n = 2 * st.K, m = Math.max(1, Math.ceil(PI * U / 1.3 / n)), foot = FOOT * U, i, j, parts = [];
-    var a0 = way(d.q - W / 2, d).a, a1 = way(d.q + W / 2, d).a, f0 = st.at * TAU; f0 -= PI * Math.round(f0 / PI); var rot = 2 * f0 * smooth((c - 0.6) / 0.4), cs = Math.cos(rot), sn = Math.sin(rot), cy = Hb / 2 + (TALL * C1 * u * (1 - 0.12 * t0) - foot) / 2, R = c > 0 ? 0.5 / c : 0;
-    function put(X, Z) { if (rot) { var z = Z - R, x = X * cs + z * sn; z = -X * sn + z * cs; X = x; Z = z + R; } return [Wb / 2 + X * u, cy + (Z * u - mid) * S1, Z]; }                       // home at the back until it is joined, then the way that is faced
-    function spot(a) { var co = Math.cos(a), si = Math.sin(a), q = co * co + c * c * si * si; return q < 1e-12 ? [Wb / 2 + (si < 0 ? -1e5 : 1e5), put(0, 0)[1], 0] : put(si * co / q, c * si * si / q); }
-    function lit(a) { for (var k = -3; k <= 4; k++) if (a + k * PI > a0 && a + k * PI < a1) return true; return false; }
-    g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = col.panel; g.fillRect(0, 0, Wb, Hb); g.imageSmoothingQuality = 'high';
-    var show = Math.max(0, 1 - c / 0.25); if (show > 0) { g.globalAlpha = show; g.fillStyle = col.look; for (var k = -2; k <= 2; k++) { var b0 = Math.max(a0, k * PI - PI / 2), b1 = Math.min(a1, k * PI + PI / 2); if (b1 <= b0) continue; var L = put(0, 1), e; g.beginPath(); g.moveTo(L[0], L[1]); for (i = 0; i <= 60; i++) { var a = b0 + (b1 - b0) * i / 60 - k * PI, far = 1 / Math.max(0.12, Math.cos(a)); e = put(far * Math.sin(a), 1 - far * Math.cos(a)); g.lineTo(e[0], e[1]); } g.fill(); } g.globalAlpha = 1; }
-    for (i = -st.K; i < st.K; i++) { var ends = []; for (j = 0; j <= m; j++) ends.push((i + j / m) * PI / n); [a0, a1].forEach(function (a) { a -= PI * Math.round(a / PI); if (a > ends[0] + 1e-6 && a < ends[ends.length - 1] - 1e-6) ends.push(a); }); ends.sort(function (a, b) { return a - b; });
-      for (j = 0; j + 1 < ends.length; j++) { var A = spot(ends[j]), B = spot(ends[j + 1]); if (Math.max(A[0], B[0]) < -2 || Math.min(A[0], B[0]) > Wb + 2 || Math.min(A[1], B[1]) > Hb + TALL * u) continue; parts.push({ i: i, a: ends[j], b: ends[j + 1], A: A, B: B, z: A[2] + B[2] }); } }
-    parts.sort(function (p, q) { return p.z - q.z; });
-    var back = parts.filter(function (p) { return p.B[0] >= p.A[0]; }), front = parts.filter(function (p) { return p.B[0] < p.A[0]; });
-    function slice(p) { var mida = (p.a + p.b) / 2, x = slope(mida), s = smaller(x, c), dx = p.B[0] - p.A[0], xa = p.a <= -PI / 2 + 1e-9 ? -1e9 : slope(p.a), xb = p.b >= PI / 2 - 1e-9 ? 1e9 : slope(p.b), lvl = Math.max(Math.floor(Math.log(1 / s) / Math.log(4)), Math.ceil(Math.log(Math.abs(x) / 4) / Math.LN2)), P = strip(model, lvl, xa, xb), h = TALL * s * u * C1, lap = Math.min(1, 1.3 / Math.max(0.01, Math.abs(dx)));
-      g.setTransform(dx, p.B[1] - p.A[1], 0, 1, p.A[0], p.A[1]); if (h > 0.4) g.drawImage(dx < 0 ? P.S.back : lit(mida) ? P.S.pic : P.S.dim, P.a, 0, P.w, P.S.h, 0, -h, 1 + lap, h); g.fillStyle = p.i & 1 ? col.odd : col.even; g.fillRect(0, 0, 1 + lap, foot); }
-    function mark(a, join) { var p = spot(a); g.setTransform(1, 0, 0, 1, 0, 0); sign(g, p[0], p[1] + foot * 0.12, foot * 0.8, join); return p; }
-    var H0 = spot(0), J0 = c > 0 ? spot(PI / 2) : null, half2 = 0.5 / Math.max(c, 1e-6); back.forEach(slice); if (H0[2] <= half2) mark(0, 0); if (J0 && J0[2] <= half2) mark(PI / 2, 1); front.forEach(slice); if (H0[2] > half2) mark(0, 0); if (J0 && J0[2] > half2) mark(PI / 2, 1);
-    g.setTransform(1, 0, 0, 1, 0, 0); if (show > 0) { var L = put(0, 1); g.globalAlpha = show; g.fillStyle = col.fg; g.beginPath(); g.arc(L[0], L[1], 4 * dpr, 0, TAU); g.fill(); g.globalAlpha = 1; }
+    var g = band.getContext('2d'), Wb = band.width, Hb = band.height, c = st.c, U0 = Wb / 4.6, u = Math.max(U0, U * c), t = smooth(c * U / U0), h = BAND * U0 * (1 - t) + BAND * U * t, n = 2 * st.K, R = c > 0 ? 0.5 / c : 0, i, k;
+    var turn = st.turn - PI * Math.round(st.turn / PI), rot = 2 * turn * smooth((c - 0.6) / 0.4), cs = Math.cos(rot), sn = Math.sin(rot), flat = smooth((c - 0.7) / 0.3), tall = (STAND[0] + STAND[1]) * U0;
+    var y0 = (1 - t) * ((Hb - tall - h - S1 * U0) / 2 + tall + h) + t * ((Hb - h - S1 * U) / 2 + h);
+    function put(X, Z) { if (rot) { var z = Z - R, x = X * cs + z * sn; z = -X * sn + z * cs; X = x; Z = z + R; } return [Wb / 2 + X * u, y0 + Z * u * S1]; }                             // home at the back until it is joined, then the way that is gone
+    function arc(a) { var co = Math.cos(a), si = Math.sin(a), q = co * co + c * c * si * si; var P = q < 1e-20 ? [si < 0 ? -1e6 : 1e6, y0] : put(si * co / q, c * si * si / q); P[0] = Math.max(-1e6, Math.min(1e6, P[0])); return P; }
+    function at(a) { a -= PI * Math.round(a / PI); var P = arc(a); if (!flat) return P; var j = Math.min(st.K - 1, Math.floor(a * n / PI + 1e-9)), A = arc(j * PI / n), B = arc((j + 1) * PI / n), v = a * n / PI - j; return [0, 1].map(function (m) { return P[m] * (1 - flat) + flat * (A[m] + (B[m] - A[m]) * v); }); }      // joined, each place is flat
+    var strips = []; function lay(a, b, m, fill, low, tallness) { var pts = [], was = null, i; for (i = 0; i <= m; i++) { var P = at(Math.min(b - 1e-9, Math.max(a + 1e-9, a + (b - a) * i / m))), Q = pts[pts.length - 1]; if (Q) { var back = P[0] >= Q[0]; if (was !== null && back !== was) { strips.push({ pts: pts, back: was, fill: fill, low: low, tall: tallness }); pts = [Q]; } was = back; } pts.push(P); } strips.push({ pts: pts, back: was, fill: fill, low: low, tall: tallness }); }      // a stretch of the places, cut where it turns from its inside to its outside
+    function paint(p) { g.fillStyle = g.strokeStyle = p.fill; g.lineWidth = 0.5; g.beginPath(); p.pts.forEach(function (P, i) { g[i ? 'lineTo' : 'moveTo'](P[0], P[1] - p.low); }); p.pts.slice().reverse().forEach(function (P) { g.lineTo(P[0], P[1] - p.low - p.tall); }); g.closePath(); g.fill(); g.stroke(); }
+    g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = col.panel; g.fillRect(0, 0, Wb, Hb);
+    var half2 = W / 2 / f, lo = st.turn - swung(st.s - half2, st.s), hi = st.turn + swung(st.s, st.s + half2), least = 2.5 * dpr / U; if (hi - lo < 2 * least) { lo = st.turn - least; hi = st.turn + least; }                       // the part in view, never too thin to be seen
+    var show = Math.max(0, 1 - c / 0.12); if (show > 0) { g.globalAlpha = show; g.drawImage(small, 0, Math.round(y0 - h - tall)); var L = put(0, 1); [-1, 0, 1].forEach(function (k) { var a = Math.max(lo, k * PI - PI / 2), b = Math.min(hi, k * PI + PI / 2); if (b <= a) return; var far = function (q) { q -= k * PI; q = Math.max(-1.5707, Math.min(1.5707, q)); return put(Math.tan(q), 0); }; var A = far(a), B = far(b); g.fillStyle = col.look; g.beginPath(); g.moveTo(L[0], L[1]); g.lineTo(A[0], A[1]); g.lineTo(B[0], B[1]); g.fill(); }); g.fillStyle = col.fg; g.beginPath(); g.arc(L[0], L[1], 4 * dpr, 0, TAU); g.fill(); g.globalAlpha = 1; }
+    var m = flat >= 1 ? 1 : 24; for (i = -st.K; i < st.K; i++) lay(i * PI / n, (i + 1) * PI / n, m, i & 1 ? col.odd : col.even, 0, h);
+    lo -= PI * Math.floor((hi + PI / 2) / PI); hi -= PI * Math.floor((hi + PI / 2) / PI); [[lo, Math.min(hi, -PI / 2)], [Math.max(lo, -PI / 2), hi]].forEach(function (p) { if (p[1] - p[0] > 1e-7) for (i = Math.floor(p[0] * n / PI + 1e-6); i * PI / n < p[1] - 1e-6; i++) { var a = Math.max(p[0], i * PI / n), b = Math.min(p[1], (i + 1) * PI / n); if (b > a) lay(a, b, m, col.fg, h * 0.66, h * 0.34); } });
+    function mark(a, join, back) { var A = at(a - 1e-4), B = at(a + 1e-4), P = at(a); if (Math.abs(a) > 1.5) { A = at(PI / 2 - 1e-3); B = at(-PI / 2 + 1e-3); if (c <= 0) return; } if ((B[0] >= A[0]) !== back) return; sign(g, P[0], P[1] - h * 0.52, h * 0.38, join); }
+    [true, false].forEach(function (back) { strips.forEach(function (p) { if (p.back === back) paint(p); }); mark(0, 0, back); mark(PI / 2, 1, back); });
   }
+  function swung(a, b) { function phi(s) { return s > FAR ? PI + Math.atan(s - 2 * FAR) : s < -FAR ? Math.atan(s + 2 * FAR) - PI : Math.atan(s); } return phi(b) - phi(a); }                      // how much of the turn lies between two slopes
 
   // ── DRAWING ──
   function size(again) {
     var D = Math.min(3, window.devicePixelRatio || 1), w = Math.round(win.clientWidth * D), h = Math.round(win.clientHeight * D); if (!w || !h) return; dpr = D;
-    var s = getComputedStyle(document.documentElement), was = col.panel; ['panel', 'fg', 'even', 'odd'].forEach(function (k) { col[k] = s.getPropertyValue('--' + k).trim(); }); col.look = 'rgba(138,145,157,0.26)';
-    var bw = Math.round(band.clientWidth * D), bh = Math.round(band.clientHeight * D), u = 0.9 * bh / (S1 + TALL * C1 + FOOT); if (band.width !== bw || band.height !== bh) { band.width = bw; band.height = bh; }
-    if (again === true || w !== W || h !== H || u !== U || !wall) { win.width = W = w; win.height = H = h; f = 3 * W / TAU; U = u; make(); } else if (was !== col.panel) wash();
+    var s = getComputedStyle(document.documentElement); ['panel', 'fg', 'even', 'odd'].forEach(function (k) { col[k] = s.getPropertyValue('--' + k).trim(); }); col.look = 'rgba(138,145,157,0.26)';
+    var bw = Math.round(band.clientWidth * D), bh = Math.round(band.clientHeight * D), u = Math.min(0.8 * bw, 0.86 * bh / (S1 + BAND)); if (band.width !== bw || band.height !== bh) { band.width = bw; band.height = bh; }
+    if (again === true || w !== W || h !== H || u !== U || !small) { win.width = old.width = W = w; win.height = old.height = H = h; f = 3 * W / TAU; U = u; make(); }
     if (st.auto) st.K = none(); draw();
   }
   function press(id, v) { Array.prototype.forEach.call($(id).children, function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === String(v))); }); }
   function draw() {
-    if (!wall) return; st.at = ((st.at % 0.5) + 0.5) % 0.5; seen(); ring(); var K = none(); $('kv').textContent = st.K; $('K').value = st.K; $('bNone').textContent = K; $('bNone').setAttribute('aria-label', 'The first K with no fisheye to be seen in any place: ' + K); $('bNone').setAttribute('aria-pressed', String(st.K === K));
-    press('segC', st.to ? st.to.c : st.c); $('bGo').textContent = st.go ? 'Stop' : 'Go'; $('bLess').disabled = st.size < 0.2; $('bMore').disabled = st.size > 5; win.setAttribute('aria-valuenow', Math.round(st.at * 360) % 180);
+    if (!small) return; if (!st.move) st.turn = Math.atan(st.s); seen(); ring(); var K = none(), n = Math.round(((st.turn / PI) % 1 + 1) % 1 * 2 * st.K) % (2 * st.K); $('kv').textContent = st.K; $('K').value = st.K; $('bNone').textContent = K; $('bNone').setAttribute('aria-label', 'The first K with no fisheye to be seen in any place: ' + K); $('bNone').setAttribute('aria-pressed', String(st.K === K));
+    press('segC', st.bend ? st.bend.c : st.c); $('bGo').textContent = st.go ? 'Stop' : 'Go'; $('bLess').disabled = st.size < 0.2; $('bMore').disabled = st.size > 5; win.setAttribute('aria-valuemax', 2 * st.K); win.setAttribute('aria-valuenow', n); win.setAttribute('aria-valuetext', n === 0 ? 'home' : n === st.K ? 'the join' : n + ' of ' + 2 * st.K + ' places round');
   }
 
   // ── GOING ──
   var last = 0, on = false;
   function begin() { if (!on) { on = true; last = 0; requestAnimationFrame(frame); } }
-  function frame(t) { var dt = last ? Math.min(0.05, (t - last) / 1000) : 0; last = t;
-    if (st.to) { var o = st.to; o.u = Math.min(1, o.u + dt / o.s); var e = smooth(o.u); st.c = o.c0 + (o.c - o.c0) * e; if (o.a !== null) st.at = o.a * e; if (o.u >= 1) { st.c = o.c; st.to = null; if (o.then) st.go = true; } }
-    if (st.go) st.at += dt / 45; draw();
-    if (st.to || st.go) requestAnimationFrame(frame); else on = false; }
-  function bend(c) { if (calm) { st.c = c; st.to = null; draw(); return; } st.to = { c: c, c0: st.c, a: null, u: 0, s: 3.5 }; begin(); draw(); }
-  function still() { st.go = false; if (st.to && st.to.a !== null) { st.to.a = null; st.to.then = false; } }                    // a hand on it stops the turning; the line goes on bending
-  function turn(by) { still(); st.at += by; draw(); }
+  function frame(t) { var dt = last ? Math.min(0.05, (t - last) / 1000) : 0; last = t; var o = st.move, b = st.bend;
+    if (b) { b.u = Math.min(1, b.u + dt / b.s); st.c = b.c0 + (b.c - b.c0) * smooth(b.u); if (b.u >= 1) { st.c = b.c; st.bend = null; if (b.then) st.go = true; } }
+    if (o) { o.u = Math.min(1, o.u + dt / 0.6); var e = smooth(o.u); if (!o.fade) st.s = o.s0 + (o.s1 - o.s0) * e; st.turn = o.t0 + (o.t1 - o.t0) * e; if (o.u >= 1) { st.s = o.s1; st.move = null; } }
+    else if (st.go) { st.wait += dt; if (st.wait > 0.3) { st.wait = 0; step(1); } }
+    draw(); if (st.move || st.bend || st.go) requestAnimationFrame(frame); else on = false; }
+  function to(s, way) {                                                                                             // to a slope: along the drawing where that is near, and by one picture giving way to the other where it is far
+    settle(); var t0 = Math.atan(st.s), t1 = Math.atan(s), near = Math.abs(s - st.s) * f <= 1.2 * W; if (way) { while ((t1 - t0) * way < 1e-9) t1 += way * PI; } else t1 -= PI * Math.round((t1 - t0) / PI); if (Math.abs(t1 - Math.atan(s)) > 1) near = false;
+    if (calm) { st.s = s; draw(); return; } if (!near) { var g = old.getContext('2d'); g.drawImage(win, 0, 0); } st.move = { s0: st.s, s1: s, t0: t0, t1: near ? Math.atan(s) : t1, u: 0, fade: !near }; if (!near) st.s = s; begin(); }
+  function settle() { if (st.move) { st.s = st.move.s1; st.move = null; } }
+  function step(way) { settle(); var at = st.s >= FAR ? st.K : Math.atan(st.s) * 2 * st.K / PI, j = way > 0 ? Math.floor(at + 1e-6) + 1 : Math.ceil(at - 1e-6) - 1; if (j > st.K) j -= 2 * st.K; if (j <= -st.K) j += 2 * st.K; to(edge(j), way); }
+  function still() { st.go = false; st.wait = 0; if (st.bend) st.bend.then = false; }                               // a hand on it stops the going; the line goes on bending
+  function along(d) { still(); settle(); st.s += d / f; if (st.s > FAR) st.s -= 2 * FAR; if (st.s <= -FAR) st.s += 2 * FAR; draw(); }
+  function bend(c, s, then) { if (calm) { st.c = c; st.bend = null; draw(); return; } st.bend = { c: c, c0: st.c, u: 0, s: s || 3.5, then: !!then }; begin(); draw(); }
   $('K').addEventListener('input', function () { st.auto = false; st.K = +this.value; draw(); });
   $('bNone').addEventListener('click', function () { st.auto = true; st.K = none(); draw(); });
-  $('segC').addEventListener('click', function (e) { var v = e.target.dataset.v; if (v === undefined || +v === (st.to ? st.to.c : st.c)) return; if (st.to && st.to.then) { st.go = true; } bend(+v); });
+  $('segC').addEventListener('click', function (e) { var v = e.target.dataset.v; if (v === undefined || +v === (st.bend ? st.bend.c : st.c)) return; bend(+v, 0, st.bend && st.bend.then); });
   $('bLess').addEventListener('click', function () { st.size /= 1.5; size(true); }); $('bMore').addEventListener('click', function () { st.size *= 1.5; size(true); });                              // the drawing's own: no place moves
   $('bElse').addEventListener('click', function () { st.x += (Math.random() < 0.5 ? -1 : 1) * (40 + 400 * Math.random()); size(true); });                                            // somewhere else along it, how far is not said
-  $('bGo').addEventListener('click', function () { var g = !st.go; still(); st.go = g; if (g) begin(); draw(); });
-  $('bJoin').addEventListener('click', function () { still(); st.at = 0.25; draw(); }); $('bHome').addEventListener('click', function () { still(); st.at = 0; draw(); });
-  function pan(el, by) { var id = null, x = 0; el.addEventListener('pointerdown', function (e) { if (id !== null || e.button) return; id = e.pointerId; x = e.clientX; el.setPointerCapture(id); el.classList.add('held'); still(); draw(); }); el.addEventListener('pointermove', function (e) { if (e.pointerId !== id) return; var d = e.clientX - x; x = e.clientX; turn(-by(d * dpr)); }); ['pointerup', 'pointercancel'].forEach(function (n) { el.addEventListener(n, function (e) { if (e.pointerId === id) { id = null; el.classList.remove('held'); } }); });
-    el.addEventListener('wheel', function (e) { var d = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.shiftKey ? e.deltaY : 0; if (!d) return; e.preventDefault(); turn(by(d * dpr)); }, { passive: false }); }
-  pan(win, function (d) { return d / deckOf(st.K).T; }); pan(band, function (d) { return d / (TAU * U); });
-  win.addEventListener('keydown', function (e) { var s = { ArrowLeft: -1 / 72, ArrowRight: 1 / 72, PageUp: -1 / 6, PageDown: 1 / 6 }[e.key]; if (s) { e.preventDefault(); turn(s); } else if (e.key === 'Home') { e.preventDefault(); still(); st.at = 0; draw(); } });
+  $('bGo').addEventListener('click', function () { var g = !st.go; still(); st.go = g; if (g) { st.wait = 1; begin(); } draw(); });
+  $('bStep').addEventListener('click', function () { still(); step(1); }); $('bJoin').addEventListener('click', function () { still(); to(FAR); }); $('bHome').addEventListener('click', function () { still(); to(0); });
+  function pan(el, by) { var id = null, x = 0; el.addEventListener('pointerdown', function (e) { if (id !== null || e.button) return; id = e.pointerId; x = e.clientX; el.setPointerCapture(id); el.classList.add('held'); still(); draw(); }); el.addEventListener('pointermove', function (e) { if (e.pointerId !== id) return; var d = e.clientX - x; x = e.clientX; by(-d * dpr); }); ['pointerup', 'pointercancel'].forEach(function (n) { el.addEventListener(n, function (e) { if (e.pointerId === id) { id = null; el.classList.remove('held'); } }); });
+    el.addEventListener('wheel', function (e) { var d = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.shiftKey ? e.deltaY : 0; if (!d) return; e.preventDefault(); by(d * dpr); }, { passive: false }); }
+  var kept = 0; pan(win, along); pan(band, function (d) { still(); kept += d / U * 2 * st.K / PI; if (Math.abs(kept) >= 1) { step(kept > 0 ? 1 : -1); kept = 0; } });                  // the drawing goes by its own lengths, the places by whole places
+  win.addEventListener('keydown', function (e) { var way = { ArrowLeft: -1, ArrowRight: 1 }[e.key], far = { PageUp: -0.8, PageDown: 0.8 }[e.key]; if (way) { e.preventDefault(); if (e.repeat && st.move) return; still(); step(way); } else if (far) { e.preventDefault(); still(); to(Math.max(-FAR + 9, Math.min(FAR, st.s + far * W / f))); } else if (e.key === 'Home') { e.preventDefault(); still(); to(0); } });
   window.addEventListener('resize', size); if (window.matchMedia) window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', size);
 
-  // ── THE ADDRESS ──  K, at (degrees from home, 90 the join), line=straight, size, x (where along it home is), go=0
-  if (q.get('K')) { st.auto = false; st.K = Math.max(2, Math.min(60, Math.round(+q.get('K')) || 8)); } if (q.get('at')) st.at = (+q.get('at') || 0) / 360; if (q.get('size')) st.size = Math.max(0.2, Math.min(5, +q.get('size') || 1)); if (q.get('x')) st.x = +q.get('x') || 0;
-  var bare = !['K', 'at', 'line'].some(function (k) { return q.has(k); }); if (q.get('line') === 'straight') st.c = 0; else if (bare) { if (calm || q.get('go') === '0') st.at = 50 / 360; else { st.c = 0; st.to = { c: 1, c0: 0, a: 0.25, u: -0.12, s: 7, then: true }; } }
-  size(); if (st.to) begin();
-  window.__endless = { state: st, none: none, swell: swell, deck: function () { return deckOf(st.K); }, way: way, slope: slope, size: size, draw: draw, f: function () { return f; }, sheets: function () { return wall; } };
+  // ── THE ADDRESS ──  K, at (degrees round from home, 90 the join), line=straight, size, x (where along it home is), go=0
+  if (q.get('K')) { st.auto = false; st.K = Math.max(2, Math.min(60, Math.round(+q.get('K')) || 8)); } if (q.get('at')) { var deg = ((+q.get('at') || 0) % 180 + 180) % 180; st.s = Math.abs(deg - 90) < 1e-3 ? FAR : Math.tan(deg * PI / 180); } if (q.get('size')) st.size = Math.max(0.2, Math.min(5, +q.get('size') || 1)); if (q.get('x')) st.x = +q.get('x') || 0;
+  var bare = !['K', 'at', 'line'].some(function (k) { return q.has(k); }) && q.get('go') !== '0' && !calm; if (q.get('line') === 'straight' || bare) st.c = 0;
+  size(); if (bare) { bend(1, 5, true); st.bend.u = -0.15; }
+  window.__endless = { state: st, none: none, swell: swell, edge: edge, step: step, size: size, draw: draw, f: function () { return f; }, far: FAR };
 })();
 </script>
 </body>
