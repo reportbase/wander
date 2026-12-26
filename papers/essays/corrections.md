@@ -11,6 +11,9 @@ put right; if one turns up again, the paper's side stands):
 - *A pull is one read* (33, 38, and any that say "a read of a payload"). Found after the sixty were read, and left
   in the bodies. A pull is the reads of two vantages at the place, back to back, taken together; the payload is as
   R1632 has it (R1774).
+- *The read declares its thumb the median, or that the nexus stands for where the thing lies* (2, 4, 14, 42; put right
+  on 26 December). It declares nothing beside what the first page puts in. The median is a result, and the middle of the
+  kept place stands for where the thing is (R1885).
 - *Things read* (1, 12, 22, 26, 30, 33, 37, 38, 39). No thing reads; a thing is a write, and what is read is a relation
   space (R1679, R1684).
 - *The read is continuous* (1, 4, 12, 16, 17, 26, 35, 37, 42). The read is one act, a ring of K places; the map it lies
@@ -81,8 +84,6 @@ December. Gaps in the numbering are items already put right.
 3. low, A, l.661, 734-736. "no read holds the horizon"; "need the horizon reached, which no read does". Paper: a read runs from
    home to the horizon, its last slot reaching it; what those three need is the horizon *declared*, or a completion (§3
    "Throttled to K"; §5; §11 "Four identities"). Fix: "declared" for "reached".
-4. low, A, l.515-531. "declares the thumb the median". Paper: that the nexus is the stage's median is a result; what is declared
-   is that it stands for where the thing read lies (§6; R1743, R1718). l.528 says this second thing. Fix: make l.522-525 say it.
 5. low, A, l.824-827. π/2 and 2/π are "available from one length pointed ... None of it needs a second length", against the
    essay's own l.315-318 (the DHV's, "made with V known") and §7 (a completion; B = A declared). Fix: drop that sentence.
 6. low, D, l.65-66 ("leaves to the observer"), l.616-618 ("choosing H, the size of the thumb"). The 20 December note corrects
@@ -108,7 +109,6 @@ December. Gaps in the numbering are items already put right.
 5. low, A/D, l.335-336, 350, 377, 397-403, 429-430, 440. The observer "chooses", "sets", "aims" H. Paper: neither measured nor
    chosen; nothing picks (§3, §7; R1701). The essay has no 20 December note. That the best thumb puts the thing read on the
    corner stands, as a "should" (Closing, Open questions). Fix: reword l.377 and l.440, or add the note.
-6. low, A, l.105-107. "it declares the thumb the median": as essay 2 item 4 (R1743).
 7. **C.** No *Reads and Writes* section is cited. Nothing wrong.
 
 ## 05 Three parties

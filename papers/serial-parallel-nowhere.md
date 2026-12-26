@@ -10643,6 +10643,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1885** (26 Dec 2026; Tom: "yes", asked whether to make the 24 repairs to §6 and §6a and to record the wording
+  drafted with them). **What stands for where a thing is, is the middle of the place that was kept, and that is put in
+  with the write. The nexus is the stage's median, which is a result, and it does not stand for the thing. So the single
+  vantage declares nothing beside what the first page puts in. The dual vantage declares one thing more, that the 1 is a
+  length.** R1743 had the single vantage declare that the nexus stands for where the thing read lies. The first page
+  puts in four things, and that is not one of them. There home goes to the middle of the place that was kept (R1847,
+  R1882), and at K = 2, as at every even K, the nexus is an edge between two places and the middle of none. So the
+  declaration was a fifth thing put in, or did nothing, and it did nothing. It changes R1743 and the single vantage's
+  half of R1580 and R1578. That a point is selected at all is still forced (R1703), that the nexus is the stage's median
+  is still a result (R1718), and neither vantage is clean still (R1580): the single rests on what is put in for the read
+  and for the write, and the dual on B = A besides. No premise moves. No new number (R1698).
 - **R1884** (26 Dec 2026; Tom: "yes, make the repairs and draft the four wordings"; asked whether to record the four and
   put them in the paper: "yes"). **"Thing" is said in two senses. A thing stands at a place on the read, holds still or
   moves, and a write is kept of where it is. And a thing with a size is itself a write, since its size is what no read
@@ -15687,6 +15698,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   point of the shape. C3.26, C3.27 and C4.39 new, C3.15 and C4.1 changed; the state page's 4b is gone; both rules files,
   with R1540's, R1822's and R1679's rules marked; the physics paper's "A read is laid on the heat map", two pages' notes
   and the essays' corrections.
+- **R1885 recorded, and sections 6 and 6a read cold** (26 Dec 2026; Tom: "yes" to reading them, and "yes" to the repairs
+  and the ruling). *Reads and Writes* §6, §6a, a paragraph of §3, two lines each of §9 and §15b and a row of the first
+  page: 24 repairs, listed in `plans/section-6-cold.md`. One exact line lacked a condition. The crossings of the join
+  tell the sign (R1798) only where the steps all go one way round and each is under a quarter turn, or go either way and
+  each is under an eighth; its script had drawn steps of one way only. A thumb of t is now said one way, the nexus at s
+  = t, so R1787's fraction thumbs have their exact points at s = ±t (its script has them at t·s = ±1, one of b counted
+  as t of a). "Every amount off by B*/A" is every length, and R1613's "least at the median" is said of the guess of B*
+  and not of the cost. The single vantage *has* the K relation space (R1719), and the counted whole is a record's
+  (R1814). C6.1, C6.7, C6.8, C6a.12, C6a.22 and C9.6 changed; the state page; both rules files, with R1743's, R1580's,
+  R1613's, R1674's, R1787's and R1798's rules put right; the physics paper §1.3 and four more places; essays 2, 4, 14,
+  42 and 43 and their corrections; the notes of `two-points.html`, `faces.html`, `levels.html` and `demos.html`. No
+  premise moves.
 - **Sections 3 and 4 read cold** (26 Dec 2026; Tom: "yes, read sections 3 and 4 cold"; "yes, make the repairs and draft the
   four wordings"; no ruling). *Reads and Writes* §3, §4 and a sentence of §5: 29 repairs, listed in
   `plans/section-3-4-cold.md`. One number was wrong by a factor of two, R1802's 75% choice, 3.29√n and not 1.65√n; that every

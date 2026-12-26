@@ -1782,3 +1782,12 @@ guess, and each figure says which. "Spread evenly over its place" meant two thin
 many steps". *Freed* is defined in "How much a write takes", and what is said of K = 8 is said of the mark it is true of. When
 the thing has gone a place, two of the first page's clauses are changed and not one. "The join" says when the K are one ring. The
 guide goes in the section's order. C5.35, C5.41, C5.45, C5.50, C5.52 and C5.57 are changed. No premise is moved.*
+
+*26 December 2026: §6 and §6a read cold, 24 repairs made, and R1885 recorded (Tom: "yes" to each;
+`plans/section-6-cold.md`). The single vantage declares nothing beside what the first page puts in, and the middle of
+the kept place stands for where a thing is, not the nexus (§6 "Sizes or none", §3 "Nothing picks a point"). The
+crossings of the join tell the sign on a condition §6a had not given. A thumb of t has its nexus at s = t in §6a and
+§15b as on the first page. A wrong B* is one factor in every length, its square in an area and its cube in a volume. The
+single vantage has the K relation space and is not it, and the whole that is counted is a record's. The polygons of "The
+swelling added round" are named, and the squared one is what is kept. "After a jump" says what a gear is. C6.1, C6.7,
+C6.8, C6a.12, C6a.22 and C9.6 are changed. No premise is moved.*
