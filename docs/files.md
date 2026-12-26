@@ -1,3 +1,9 @@
+*`papers/reads-and-writes.md` §6a and §15b (26 Dec 2026, Tom: "yes, move most of section 6a to Part III").* The primes
+changed no premise (R1800), and the section was 435 lines of Part I. §6a keeps why K is a whole number and what naming its
+edges costs, the four exact points, the sign no read sees, and what the primes changed; all the rest is §15b, "The primes in
+the same terms", between §15a and §16. A new thing about a prime goes to §15b, with its claim row there. A pointer to one of
+those passages as "§6a" in a plan, an essay or a dated note is from before.
+
 *`papers/reads-and-writes.md` §5 and §15a (26 Dec 2026, Tom: "yes, cut section 5 and move those passages to Part III").*
 §5 had gone from 533 lines to 1,611 in three days (`plans/stock-take-5-dec-2026.md`). The eight passages on what in the
 world does a part of the write are §15a now, in Part III, and §5 keeps the write's rule, worked out. A new thing found in

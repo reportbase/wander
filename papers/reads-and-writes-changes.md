@@ -1657,3 +1657,12 @@ The first page is not changed and nothing new is ruled.*
 whether section 5 should name it: "yes, name the page in section 5"). One sentence, which says what the page shows and
 that the drawing need not match at the join. No claim is added or changed: the page shows C5.7, whose row stands. The
 first page is not changed and nothing new is ruled.*
+
+*26 December 2026: most of §6a moved to Part III (Tom, asked of the primes by name: "yes, move most of section 6a to Part
+III"). It was the last of what the fifth stock-take asked (`plans/stock-take-5-dec-2026.md`). The primes changed no premise
+(R1800), and the section's own opening let a reader pass over it. §6a keeps "What the composition forces of K", "Why there
+are four exact points", "The sign no read sees" and "What the primes changed". The new §15b, "The primes in the same terms",
+has the ten classical results, the density at a prime, why the prime ratios are as they are, and what changes with three
+members and more. The passages are as they were, but for their pointers and three lines that listed what was in the section.
+Two openings are new. C6a.2 to C6a.11, C6a.13 to C6a.15 and C6a.17 to C6a.21 are under §15b with the numbers they had. On the
+first page one pointer is changed. No claim, premise, limit or ruling is moved.*

@@ -52,13 +52,14 @@ Before taking a number, check it is free: `grep -c '\*\*R1234\*\*' papers/serial
 - **What it is.** Part I (§1 to §6a) is relation space and the core ideas (R1683); Part II is geometry, a and b
   completed; Part III is a and b in other stuff, with the runs on measured data. The world-of-cycles hypothesis is a
   separate one (R1745), stated in §15. What in the world does a part of the write is §15a,
-  and the measured swings are in §15, both moved there from §5 on 26 Dec 2026.
+  and the measured swings are in §15, both moved there from §5 on 26 Dec 2026. The primes are §15b, moved the same day from
+  §6a, which keeps what the whole numbers say of K, the four exact points, the sign and what the primes changed.
 - **Its claims and their searches** are on one page, `plans/assembly-claims.md`. Add a new "not found" there when it is
   recorded, with its search, in the paper's own words for depth.
 - **Its reader** is an AI model that evaluates it or iterates on it (23 Dec 2026, Tom: "ai is the audience so they can
   evaluate and iterate on it."). The paper's "For the reader" says so at the top, and the claims page serves the
   evaluator. Every part's claims are on it: the opening's and
-  Part I's 193 rows, Parts II and III's and the Closing's 141.
+  Part I's 175 rows, Parts II and III's and the Closing's 159.
 - **Its last stock-take** is `plans/stock-take-5-dec-2026.md` (26 Dec 2026).
 
 ## What is put in
