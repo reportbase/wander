@@ -1598,3 +1598,10 @@ read is one act and steps nothing (R1643), going round is a record (R1814), and 
 against a finer read (R1804). A read has the ring whole, closed by the join (R1704, R1830), and shows none of the curve.
 C6.7 changed to say so; every figure stands. The descriptions of `two-vantages.html` changed with it; the page did not.
 The first page is not changed and nothing new is ruled.*
+
+*26 December 2026: "The swelling added round" added to §6, after "By its curve, or by its coming home" (Tom: "if you
+added up the fish eye distortion of a given k all the way around the circle I wonder if that connects to the circle",
+then, of what was worked out, "Add it to the paper"). Each place's swelling is exactly 1 + s s′; taken out, the K places
+to what lies across add to K tan(π/2K), falling to π/2 from above by π²/(12K²) for a fine read, as the loss and four
+edges do; the straight lines across add to K sin(π/2K), their total over π/2 squared being what a read keeps. The adding
+is a record's and π/2 a total. C6.8 is new. The first page is not changed and nothing new is ruled.*
