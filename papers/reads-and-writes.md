@@ -195,7 +195,7 @@ is worked out, and what is open. The open cells are where to push.
 | --- | --- | --- | --- |
 | **No third possible** | A pair with its K places and without mixture, since one with both leaves room for a third. A swing whose pull grows as the cube of its height lacks mixture alone. | §2, "Which pairs a third could join"; exact | What else in the world moves so: its play and not the read's. |
 | **No mixture**, for a pair | Any increasing rule that keeps the exchange, with a density for each, the lemniscate's among them. With three members, the powers s^k alone, one stage under other names. | §2, "What the first premise comes out of"; exact, classical | Things that move by another rule: a swing whose pull is not in proportion does (§2, "Which pairs a third could join"). That is their play and not the read's. What else does is not looked for. |
-| **One name preferred** | A thumb of t: the nexus's edge moves to s = t, and swapping the names no longer keeps the law. The exact points are four, six or two, by t² (R1787). | §2, "Its thumb is 1"; §6a; exact | Nothing by itself: what moves a thumb is amounts, the paint's (§5a). |
+| **One name preferred** | A thumb of t: the nexus's edge moves to s = t, and swapping the names no longer keeps the law. The exact points are four, six or two, by t² (R1787). | §2, "Its thumb is 1"; §6a, §15b; exact | Nothing by itself: what moves a thumb is amounts, the paint's (§5a). |
 | **K places on some reads between members and not on others**, so that c can stand apart from a and b | How c stands to the other two follows any law at all. With the read about c still having its K places, for every K, the pair a, b keeps its Cauchy, the same at every share of c. With no read having them and only the names alike, the pair keeps its nexus as median and nothing else. | §2, "If some place were preferred"; exact | None seen: no read of the pair could tell that c stands apart. |
 | **K places that do not end at what lies across**, so that a home has more than one place across on a read, or, for a pair alone, a ring closed by more than a renaming | 1/(1 + αs + s²), α above −2. Each has K like places and its median at the nexus. α = 2 is two buckets, flat on the chord; above 2 is a boost. | §2, "One premise in place of two"; §3, "A renaming in place of the peak"; exact | With three members alike, α is their reach ℓ apart: 2 cos ℓ on a stage bent like a ball, 2 on a flat one, 2 cosh ℓ on one bent like a saddle (§2, "One premise in place of two"). α is also twice how far a and b are the same stuff (§3, "What α is"). With K places that hold them on some reads and not on others there is one more kind, a band with a half twist: three members alike are on it for α between −2 and −1, its closed reads keep the Cauchy, and its open ones have no K places that hold them (§2, "The read on the twisted band"). A kept place's own two ends, read as a pair, are such: α is √2 at K = 2 and nears 2 as K grows (§5, "What the next read is"). Open: what else between 0 and 2 would be. Between −2 and 2 it is the positive side of the ratio of two normals of one size and mean 0, correlated by ρ, with α = −2ρ, so a paint can have it (classical: it is ρ + √(1 − ρ²) times the ratio of two independent ones, which is Cauchy). |
 | **What lies across chosen read by read**, and not taken along by the steps | The ordinary relation space still, with crossing naming its ratios, and K places on each read. But the steps of two reads can together stretch a third, which draws its places toward one, and then there is no weight they keep: no density, no median, no quantization loss. | §2, "What carrying the places along is for" (R1842, R1850); argued, the stretch exact | None seen. |
@@ -491,10 +491,10 @@ is, so a pair's closing does not say what its thumb is. Three pairs' closing doe
 c and a a thumb each and go round from a to b to c to a: a comes back as the product of the three thumbs, and unless
 that is 1 it comes back different every time and the turns never close. So two of the thumbs fix the third, which is
 §1's rule for ratios said of thumbs; and if the three are one thumb, t³ = 1 and so t = 1, and the three pairs' nexuses
-meet at a = b = c. Thumbs of 1.01 each do not close. Closing alone does not make it 1, since 2, 3 and 1/6 close too, the
-same relation space with each member told in a unit of its own; that none has a unit is the relation's, as above. Which
-thumbs give exact points, and why thumb 1 gives four, is in §6a (R1787). Checked in fractions (`plans/closing-thumb.md`,
-`runs/closing-thumb/check.py`).
+meet at a = b = c. Thumbs of 1.01 each do not close. Closing alone does not make it 1, since 2, 3 and 1/6 close too,
+the same relation space with each member told in a unit of its own; that none has a unit is the relation's, as above.
+Why thumb 1 gives four exact points is in §6a (R1785), and which thumbs give any others in §15b (R1787). Checked in
+fractions (`plans/closing-thumb.md`, `runs/closing-thumb/check.py`).
 
 **The weight.** A read weights the ways a and b can stand by one law. In the ratio s = b/a it is
 
@@ -649,12 +649,12 @@ recombination of two parts; it has roots in it. A fraction composed with itself 
 edge of two equal slots, is √(√2 − 1), of degree 4, where relating's is the fraction 1.
 
 What the first premise gives is what a count can name: fractions that compose to fractions, the nexus at a fraction,
-the K = 2 read exact (§3) and the prime ratios (§6a). A law that is a ratio of polynomials is (s + t + αst)/(1 + βst),
+the K = 2 read exact (§3) and the prime ratios (§15b). A law that is a ratio of polynomials is (s + t + αst)/(1 + βst),
 a recombination of the two parts, and it is adding, scaling or relating as α² + 4β is zero, above zero or below it;
 only when it is below is there no ratio that composing leaves where it was. Negative ratios have to be counted here.
 With α = 2 and β = −1, b gains what a loses: that law reaches both ends and leaves only the ratio −1 where it was,
-which is no way a and b can stand. What rules it out among a and b themselves is that its density has no peak (§3,
-"The read by itself").
+which is no way a and b can stand. What rules it out among a and b themselves is that its density has no peak (§3, "The
+read by itself").
 
 The pair, then, is not the Cauchy's alone; the pair together with the fractions is. Each piece is classical (Fagnano
 1718; Euler; Abel 1827; Fermat; Coleman and McGuinness 1991 for the ratio law's form and its three kinds, cited and
@@ -1107,7 +1107,7 @@ of b and c has its middle at 1.73, each of the three is the greatest a third of 
 round sphere however they were packaged. Whole against whole narrows about the nexus as the packages grow, half of all
 ratios from 0.58 to 1.73 for two against two and from 0.92 to 1.09 for sixty-four against sixty-four; large things told
 so look settled against each other, which is averaging. So packaging adds; reads taken one inside another multiply, and
-there the primes split them (§6a, R1795).
+there the primes split them (§15b, R1795).
 
 *A package that counts as one* is made so from outside relation space, and a read does it, all that lies across from its
 home standing as one. The thumb between packages is then 1, whole stands to whole as a stands to b, and the Cauchy is
@@ -1319,10 +1319,11 @@ where the thumb is, or of what lies on each side of it, the place meant is the t
 
 **One read leaves log₂ K bits.** A read is one act and has all of K (§10; R1780), so what it leaves is which of its K
 places was kept, log₂ K bits (R1821). At K = 2 that is one bit, which side of the nexus. The same slot can be had by
-log₂ K reads at K = 2, a bit each, where K is a power of two (§4, §5); for another K by reads of its factors, one inside
-the last (§6a). A byte is one read of 256 slots or eight reads of two. The two differ in how many acts they take and in
-what each act needs held, 256 slots or 2, and not in the slot. The bits are the length of the record. How much of them
-is news about the paint is less wherever the paint leans ("The capacity is spent two ways", below). (Changes R1660.)
+log₂ K reads at K = 2, a bit each, where K is a power of two (§4, §5); for another K by reads of its factors, one
+inside the last (§15b). A byte is one read of 256 slots or eight reads of two. The two differ in how many acts they
+take and in what each act needs held, 256 slots or 2, and not in the slot. The bits are the length of the record. How
+much of them is news about the paint is less wherever the paint leans ("The capacity is spent two ways", below).
+(Changes R1660.)
 
 **N is never read, only K.** N, how many things lie out there, never enters a read, and nor does how much there is.
 The reason is not that N is hidden. A and B are continuous streams, so there is no N in them to know: a count comes
@@ -2074,10 +2075,10 @@ step whose side is not told keeps its cosine, and bits that say nothing of each 
 write meet here. Each further bit is a whole bit, and each brings about a quarter of what the last one did. The bits
 have no end, and what they bring adds up to the loss. For a fine read the loss is the sum of the squares of the steps.
 
-*The count over the whole.* What is held is also (K sin(π/2K))² over (π/2)², the total squared: 2 over it at K = 2,
-9/4 over it at K = 3, and from either by square roots at each doubling. The top is the count's, and the bottom is the
-same for every K. In a writer's drawing the top is Archimedes' polygon and the bottom the circle (§6a). So the loss is
-how wide the gap is between the discrete and the continuous, and the cycle is what goes across it, a bit at a time and
+*The count over the whole.* What is held is also (K sin(π/2K))² over (π/2)², the total squared: 2 over it at K = 2, 9/4
+over it at K = 3, and from either by square roots at each doubling. The top is the count's, and the bottom is the same
+for every K. In a writer's drawing the top is Archimedes' polygon and the bottom the circle (§15b). So the loss is how
+wide the gap is between the discrete and the continuous, and the cycle is what goes across it, a bit at a time and
 never to the end. Whether this is what the join does (R1704, R1714) is not shown.
 
 *Its limits.* All this is of a sharp read, a thing that holds still, and a small shift of the nexus; a finer pattern
@@ -2710,15 +2711,15 @@ rational square, and 4,000 ratios were read and written back exactly. The read's
 (Lévy; Kawada–Itô); a writer's sum tends to the Gaussian as 1/√n; the thumb sets the pace, fastest at the median.
 
 **The join.** K places are a ring when a step on from the last is the first. That one step is all that closes it, the
-same whether the ring has two places, the p + 1 of a prime (§6a) or the line's continuum, and it is there before
+same whether the ring has two places, the p + 1 of a prime (§15b) or the line's continuum, and it is there before
 anything is in the places and before number. A finite capacity with no last place must close: step from any place to
 its next and go on, and with finitely many places, each with a next, the steps come back to a place already had; where
-no two places share a next, they come back to the one begun from. Finite, here, takes no number: a collection is
-finite when it cannot be matched one to one with a part of itself (Dedekind 1888). Both halves are in hand: the
-capacity is finite (R1702), and the horizon is a place and no edge, relating two ratios always giving a ratio (R1630).
-So the join is the stage's, all of it, and no paint enters it (R1704). Number comes after, and takes a mark: the
-counting numbers begin at a first that nothing leads to (Peano 1889), and a ring has a first once it is cut at a
-marked place, its home, but it has a last as well ("What a row takes", below).
+no two places share a next, they come back to the one begun from. Finite, here, takes no number: a collection is finite
+when it cannot be matched one to one with a part of itself (Dedekind 1888). Both halves are in hand: the capacity is
+finite (R1702), and the horizon is a place and no edge, relating two ratios always giving a ratio (R1630). So the join
+is the stage's, all of it, and no paint enters it (R1704). Number comes after, and takes a mark: the counting numbers
+begin at a first that nothing leads to (Peano 1889), and a ring has a first once it is cut at a marked place, its home,
+but it has a last as well ("What a row takes", below).
 
 **Ring and circle.** A ring is closed from inside, by the join, with no total. A circle is closed from outside, by a
 total, π or N, and is the dual vantage's (R1711). Closed by the join, a step from all b to all a through no place
@@ -2908,9 +2909,9 @@ none of them can make one.
 
 A read alone cannot tell its orientation. Read with home all b, the same paint falls in slot K − 1 − j where it fell in
 j, and a paint mirrored and read the other way round leaves the very same record. Two reads of one paint tell whether
-their orientations are the same or opposite, and not which: it is told only against another, as a strength (R1709) and a
-ratio (R1758) are, and it is what R1759 has to match between two pairs. At the prime 2 it has nothing to hold, since
-there −1 = 1 and the exchange is a turn (§6a; R1782). Checked in fractions, the mirrored record in floats
+their orientations are the same or opposite, and not which: it is told only against another, as a strength (R1709) and
+a ratio (R1758) are, and it is what R1759 has to match between two pairs. At the prime 2 it has nothing to hold, since
+there −1 = 1 and the exchange is a turn (§15b; R1782). Checked in fractions, the mirrored record in floats
 (`plans/orientation.md`, `runs/orientation/check.py`); the pieces are classical, and the reading was not searched for.
 
 **Where it was given** (R1771). By itself, nowhere. Since nothing a read or a record holds can tell it, a read's
@@ -2985,9 +2986,9 @@ numbers and by quadrature (`plans/pair-three-parties.md`); each piece is classic
 with itself falls evenly about its direction: Rains 2003), the reading the series'; the 0.55730 bits were searched for
 and not found stated.
 
-What the primes ask of three members and more is in §6a ("With three members and more"): the renaming of the members as
-a turn, where composition stops, and how a prime splits (R1791 to R1794, R1797). With it is the sign of a relation,
-which no read sees (R1798).
+What the primes ask of three members and more is in §15b ("With three members and more"): the renaming of the members
+as a turn, where composition stops, and how a prime splits (R1791 to R1794, R1797). The sign of a relation, which no
+read sees, is in §6a (R1798).
 
 **What the vantage has.** One hemisphere faced has a home and a horizon: the direction faced and the one across it. (In
 space a whole ring of directions lies across, and home with each is a read of its own; §10, R1772. What is said here is
@@ -3399,11 +3400,12 @@ swapped is the paint: the relation space is the same in each (R1728).
 
 ## 6a. Whole numbers in the same terms
 
-What a whole number, a fraction and a prime are in the terms of §2, §3 and §5. It stands last in Part I because it
-uses the join, and a reader can pass over it to Part II. How a ring rolled along a row gives divisibility and the
-primes is §5's ("What the rings write", "The tie"); here the whole numbers come from the composition of ratios. The
-section takes what the composition forces of K, ten classical results said in these terms, the density where size is
-taken at a prime, why the prime ratios are as they are, and what changes with three members and more.
+What a whole number and a fraction are in the terms of §2, §3 and §5. It stands last in Part I because it uses the
+join, and a reader can pass over it to Part II. How a ring rolled along a row gives divisibility and the primes is §5's
+("What the rings write", "The tie"); here the whole numbers come from the composition of ratios. The section takes what
+the composition forces of K, why there are four exact points, the sign no read sees, and what the primes changed. The
+primes themselves, with the classical results said in these terms, the density where size is taken at a prime and what
+changes with three members and more, are §15b's.
 
 **What the composition forces of K.** Which K a read is laid in is not forced (§3), and the primes do not pick it (§4,
 R1796). That a throttle is a whole number is forced, and by the same two premises as the density and the pair (§2). A
@@ -3429,402 +3431,45 @@ question, the normality of an arctangent's digits.
 Every fact here is classical; the reading, the whole numbers as throttles and φ(K) as what a calibration costs, is the
 series' and was not searched for (`plans/calibrated-capacity.md`).
 
-**Five classical results in these terms.** Each was worked once, and none is a result of the series; what the reading
-adds is the roles (`plans/calibrated-capacity.md`).
-
-*Fractions factor one way under relating.* Every fraction is, in one way only, one of the four exact points (home,
-the nexus, the horizon, the nexus mirrored; why four, below, R1785) composed with whole multiples of prime ratios, one
-for each prime that is a sum of two squares: 1/2 for 5, 2/3 for 13, 1/4 for 17, 2/5 for 29 (Fermat; Gauss 1832; Tan
-1996; exact on 1,960 ratios). The sums of two squares weigh a and b alike, which is the thumb at 1 (§2, "Its thumb is
-1"): with one of a counted as t of b, relating would be (s + u)/(1 − t²su), the ratio that composes with itself to the
-horizon s = 1/t and not a = b, and the sums a² + t²b² (checked in fractions). So 1/3 is the nexus less 1/2, 1/5 the
-nexus less 2/3, and Machin's identity (§11) is the one prime ratio 2/3 cancelling (Størmer 1897).
-
-*Euler's product for φ is the price list of passes.* The first pass at a prime p costs p − 1, each later pass at p
-costs p, a root of that degree, and passes at different primes multiply: at 2 the first pass is free and each later
-one a square root, which is the handover (found so for sixteen K to 30).
-
-*Fermat's little theorem is how soon an edge comes back.* Under the K-fold an edge of M slots returns after as many
-passes as K's order among the remainders of M, never more than φ(M): at K = 2, three passes for M = 7, five for 31,
-seven for 127. For how many primes the handover visits every edge is Artin's conjecture, open; of the 9,591 odd primes
-below 100,000 it does for 3,603, a share 0.3757 against Artin's 0.3740 (Hooley 1967).
-
-*Archimedes' polygons are the calibration.* K times the first slot's width is a quarter of the 2K-sided polygon drawn
-round the circle; by the handover's square roots alone it closes on the total by a factor of 4 a pass and reaches it
-at no K (Archimedes; Viète 1593).
-
-*The total knows the primes.* Half the total is a product over the odd primes, p/(p − 1) for each that gives a prime
-ratio and p/(p + 1) for each that gives none; that its value is π/4 is the same fact as the factoring being of one
-kind (Dirichlet 1839), so the one number a read lacks is fixed by the arithmetic of what counts can name.
-
-**Five more, the same way** (`plans/calibrated-capacity.md` §7). These are classical too, and none is a result of the
-series.
-
-*Quadratic reciprocity is two throttles on each other's edges.* For an odd q, call the ratios the q-fold sends home
-q's edges. The q-fold is the ratio composed with each of them and multiplied out, [q](s) = s · Π (f ⊕ s)(f ⊖ s) over
-q's positive edges f, which themselves multiply to √q. Whether q is a square among the remainders of a prime p is the
-sign of the q-fold on p's positive edges (Gauss's lemma), so it is a product over every pair of an edge of p and an
-edge of q. With the two changed about, relating keeps its value and taking back changes its sign, one sign a pair, and
-that is the law (Eisenstein 1845, who has it in sines and remarks that tangents spare a constant; so for the 240 pairs
-of odd primes below 60).
-
-*In three members a direction and a turn part.* With two members a pair is both, and the arithmetic above is the
-arithmetic of pairs. With three, a direction of whole parts is a triple and a turn a quadruple: every whole number is
-the norm, the sum of the squares, of a turn (Lagrange 1770; Jacobi 1828 for how many), those of the form 4^a(8b + 7) are
-the norm of no direction (Legendre 1798), and turns do not commute. With the renaming of the members as a turn of norm
-1, the half point, turns factor one way and hold the sixth turn (below, R1791).
-
-*Farey neighbours are a unit fraction apart.* Two fractions p/q and p′/q′ differ under relating by (p′q − pq′)/(qq′ +
-pp′), and neighbours among the fractions to a height N by 1/(qq′ + pp′), whose weight is the slot between them. So
-counting lays slots too, about 3N²/π² in the near field, with no root and not from the map. Held against the map they
-fall short of equal slots by a lean that tends to 0.42154 bits whatever N: 0.39051 the count's own, (ln(3/π²) +
-12ζ(3)/π²)/ln 2 (from the even spread of neighbours' heights, whose law of gaps is Hall's, 1970, found again by Kargaev
-and Zhigljavsky 1997; the constant was searched for and not found stated), and the chord's 0.03104 (§3), the chord being
-the slope taken from the nexus.
-
-*The total can be counted.* The pairs of whole parts to height R, over R², close on half the total (0.78539814 at R =
-10⁵), a third route beside declaring it and laying it; how fast is Gauss's circle problem, open (Hardy 1915; Huxley
-2003).
-
-*The lemniscate reaches its end and has no fractions.* It is worked in §2, "What each premise gives". So the pair and
-the whole-number throttle are any composition's that reaches its end, and the fractions, with the prime ratios and the
-nexus at a fraction, are relating's.
-
-**The same density at a prime.** The identity that makes the density the weight relating leaves unchanged is algebra,
-so it holds however size is taken, so long as size respects multiplying. Take size at a prime p, a number small as p
-divides it more often (Hensel 1897): the weight relating leaves unchanged is ds/|1 + s²| again, with that size. What it
-is like turns on whether −1 is a square at p.
-
-*Where −1 is not a square* (3, 7, 11, …), relating leaves no ratio where it was, the total is proper, (p + 1)/p, and
-the p + 1 classes of ratios by their remainders are equal slots, with p more in each at every further pass: slots named
-by fractions at no cost, where on the line only K = 2 is (above).
-
-*Where it is* (5, 13, 17, …), two ratios are left where they were, the w = (1 + is)/(1 − is) of §5 is a number there
-and turns relating into scaling, and there is no total: every shell about a fixed ratio holds (p − 1)/p. Those are the
-primes with a prime ratio, and the prime ratio is the fraction whose composing is one step of that scaling at its own
-prime and moves no shell at any other, so a fraction's factoring into prime ratios is its shell at each.
-
-*Every ratio is an edge.* At p the (p + 1)-fold, or the (p − 1)-fold, sends every ratio home. The handover there is
-two-to-one and lands on half the ratios only, and after as many passes as 2 divides p ± 1 it loses nothing more, so the
-cycle of §5, a fair which on every pass, is had with size taken on the line and not at a prime.
-
-*The total over the primes.* The product for half the total is the weights multiplied: π for all slopes, 2 at the prime
-2, and for each odd prime its total or one shell come to 8, a whole number (Dirichlet 1839: the four exact points, and
-fractions factoring one way).
-
-*What is painted at a prime* is numbers by their remainders, and the primes are an even paint there, as their prime
-ratios are on the line (Dirichlet 1837; Hecke 1918, 1920; GPD): how fast that paint's lean falls away is the open
-question about the primes, and it is the paint's, never the stage's (R1699).
-
-*A prime is a K.* The whole numbers are browsed K at a time by their remainders: K equal slots, fixed from K alone
-however far the numbers go, and a ring, the first slot joined to the last, on which slots are added and multiplied
-with no count of how many times round (Gauss 1801); that count, where it is kept, is what the next act browses, a
-digit an act. The join and its crossings are the ones the line has at the horizon (§5, "What crosses the join"; the
-slot by signs, R1697, R1700).
-
-*None of this needs numbers.* A ring of K places holding fruit closes the same way, and the numbers are a paint on the
-ring as the fruit would be.
-
-*A browse of K* is its primes' browses, side by side and one after another, in one way: a ring of six places is a ring
-of two and a ring of three turned together, so which K split is the rings' own.
-
-*Packaging adds and the cycle multiplies* (R1795). Members packaged as one member of another add: m members in a package
-that is one of n make m + n − 1, and n − 1 relations of two however they are packaged (§2), so the primes have nothing
-to say of it. Reads taken one inside another multiply. A read of K₁ slots whose kept slot is laid out as a whole, which
-is the relation related with itself K₁ times, then read in K₂ slots, is a read of K₁K₂ slots, for any factoring, and the
-order goes into the record as digits: (7, 5) is in slot 2 of 6, recorded (0, 2) read two then three and (1, 0) read
-three then two. The same read is had in no order exactly when the parts share no factor, as a browse of six is browses
-of two and three turned together (above): K₁ slots of the relation related with itself K₂ times, and K₂ slots of it
-related K₁ times, each give the slot's remainder, and together the slot, one way. The finest split in no order is into
-K's prime powers, one way; a prime power can be had only in order, so a byte is eight reads of two, each of the next
-fold. The cost of laying the edges exactly splits the same way, φ(K) the product of its prime powers' costs. A read is
-still one act (R1780): in no order means across acts taken in any order, never at once. Checked exactly in pairs, the
-slot counted as crossings (§5, "What crosses the join"), with no angle: 400 relations, K = 2 to 60, every factoring
-(`runs/prime-share/packaging.py`). This is classical (the Chinese remainder theorem; Gauss 1801); the reading is the
-series'.
-
-*A prime needs no number either.* On a row it is a place no shorter ring lands on (§5, "The tie"; R1715). By itself it
-is a ring of places on which every turning other than none takes one place through every place, so fruit of several
-kinds, unless all one kind, looks different under every turning, which counted is Fermat's theorem (Golomb 1956). The
-stage at p is the browse p at a time carried on without end, where no whole number is far.
-
-*What a capacity costs, at the primes.* The ratios at p are a ring too, of p + 1 or p − 1, its size found from inside
-by composing until home returns. The edges of K slots, which cost φ(K) on the line, are remainders at p exactly when 2K
-divides that count, and that is so at 1/φ(K) of the primes (K = 2 to 16, the primes below five million), the primes
-falling evenly in φ(K) of a browse's K slots: what a capacity costs on the line is how rare the primes are at which its
-edges are remainders, and K = 2 is free on the line and at every odd prime.
-
-*What it stands on.* The account at a prime was checked for the odd primes below 200, by exact count
-(`plans/stage-at-a-prime.md`). Every piece is classical. No relation space and nothing read is shown at a prime
-(R1692); what is shown is the density's form where size is a prime's.
-
-**Why the prime ratios are as they are.** The same arithmetic, one relation at a time: what a prime ratio is, which
-primes have one, the horizon and the nexus at a prime, the primes 2 and 3, why there are four exact points, which thumbs
-give any, what turns count each prime, which laws past the quadratic a ring tells, and what the primes changed. Each
-piece is classical and named where it is used; what the series adds is the reading (R1775 to R1779, R1781, R1782, R1785,
-R1787, R1789, R1790, R1799, R1800).
-
-*A prime ratio is one relation.* A relation in lowest terms is two others composed, neither an exact point, exactly when
-its **norm**, a² + b², with its 2s taken out, is not a prime (8,706 relations below 120, every divisor tried). (Earlier
-rulings and the scripts call the norm a length. A length proper is an amount, and relation space has none; §1.) So a
-prime ratio is one relation that is not two composed, and its prime is that relation held against its own mirror: (a, b)
-related to (b, a), the exchange (§5), lands on the horizon carrying a² + b² (R1775). 2 is the nexus, its own mirror.
-Each of 5, 13, 17, … comes from one relation, read the same from either end, 1/2 and 2 for 5, 2/3 and 3/2 for 13 (all
-4,783 below 100,000). Each of 3, 7, 11, … comes from none (all 4,808), and is a whole number on home with no prime
-ratio. Which primes split is not the relation's but the arithmetic's, whether −1 is a square at p (above). All of it is
-classical: the norm, the Gaussian primes (Gauss 1832), and the ratios' free group with one generator for each prime 4k +
-1 (Eckert 1984, with the doubled angle; Tan 1996). The reading was not found in four searches.
-
-*Why 3, 7, 11 have no prime ratio.* Their ring of turnings holds no quarter turn (R1776). On the line, relating by the
-horizon is a quarter turn: twice, it turns home round. At p a quarter turn is a turning x with x·x = −1, and the p − 1
-turnings run in one cycle ("A prime is a K", above). Every odd prime has the half turn, −1, but a cycle of p − 1 steps
-quarters only when 4 divides p − 1; for 3, 7, 11, 19, 23, p − 1 is twice an odd number, and the cycle halves but does
-not quarter. A prime has a prime ratio exactly when it has a quarter turn (all 9,591 odd primes below 100,000). Where it
-does, the prime ratio taken at its own prime is the quarter turn: 1/2 is 3 at 5, and 3·3 = −1 there; 2/3 is 5 at 13, and
-5·5 = −1 there. Read from the other end it is the quarter turn the other way round, so the two prime ratios of a prime
-are the two senses of one turn (R1770). Back again, the quarter turn alone gives the ratio, by Euclid on (p, x) stopped
-below √p (all 4,783 primes 4k + 1 below 100,000). The two ratios relating leaves in place at 4k + 1 ("Where it is",
-above) are the quarter turns; at 4k + 3 there are none, and the total is proper. One expression does both jobs: 1 + s²
-is the denominator of the stage's weight (§2, and at a prime, above), and its zeros at p are the quarter turns, so where
-p splits the weight has two places it is not finite, and where p does not split it is finite everywhere (classical: the
-norm a² + b² is a²(1 + s²); a reading, not a result). A thumb t changes none of it: some a² + t² is a multiple of p for
-the same primes. Classical: Euler's criterion, Gauss's primitive roots (1801), the ratio from √−1 (Serret 1848; Hermite
-1848; Brillhart 1972).
-
-*Why the quarter turn is the horizon.* Because relating has no other (R1777). Relating home with the horizon again and
-again gives (1, 0), (0, 1), (−1, 0), (0, −1) and home. Relating multiplies the norm, so a turn that changes no norm has
-a² + b² = 1, and of the four such relations only the horizon, either way round, squares to home turned round. It keeps
-the sense; the exchange is the horizon with b turned round, and reverses it (§5). A prime's ring is relating with that
-prime's relation counted as nothing: c + di goes to c + d·x at p, x = b/a, keeping every product and sum, and the
-horizon is carried along and lands on the prime ratio, the quarter turn there (3 at 5, 5 at 13, 13 at 17; all 609 primes
-4k + 1 below 10,000). Counted at the mirror (a, −b), it lands on −x, the quarter turn the other way round. At 3, 7, 11
-no relation short of p counts as nothing, so there is no such ring of p places and the horizon lands only on the ring of
-p² places, which stays whole, every relation but nothing having an inverse; at 4k + 1 that ring breaks, the relation and
-its mirror both nothing (all primes below 200). On ratios, which forget the sense, the horizon goes half way round, s to
-−1/s, and twice brings a ratio home; the quarter turn is a relation's. Classical: a Gaussian prime counted as nothing
-gives the ring of p places, an inert prime a whole ring of p² (Gauss 1832; Dedekind 1871).
-
-*Why the nexus is the eighth turn.* Because it halves the quarter turn from home to the horizon (R1778). Relating home
-with the nexus again and again gives (1, 0), (1, 1), (0, 2), (−2, 2), (−4, 0), … and (16, 0) at the eighth: twice it is
-the horizon. On ratios, which forget the sense, the same step goes a quarter of the way round, 0, 1, ∞, −1 and home
-again, so the four exact points are its round. And it is the stage's middle: the stage runs the quarter turn from home
-to the horizon, half its weight lies below the nexus, and relating any ratio below the nexus by the nexus moves it on by
-half the weight exactly (10,000 ratios, to rounding). Its price is a norm. No relation in whole numbers is an eighth
-turn of norm 1, which would need a = b = 1/√2, and the nexus's norm is 2. So 2 is the nexus twice, turned back a quarter
-("Why 2 comes from the nexus", below). At a prime 4k + 1 the nexus is 1 + x, and (1 + x)(1 + x) = 2x, the eighth turn at
-norm 2 still (every such prime below 100,000). The root of its norm, √2, is there at p exactly when 2 is a square there,
-p = 8k ± 1 (all 9,591 odd primes below 100,000), and a true eighth turn is there exactly when 8 divides p − 1 (all below
-20,000): 17 has both, 7 the square only, 5 and 13 neither. So the horizon answers to 4 and the nexus to 8. Classical: 2
-is a square at p = 8k ± 1 (Euler; Gauss 1801), 2 = −i(1 + i)², the one prime that ramifies, and the stage's weight is
-even in angle.
-
-*Why 2 comes from the nexus.* Because at 2 turning round is nothing (R1781). There −1 = 1, so every relation is its own
-mirror, and the quarter turn's two senses meet. Where the horizon lands at a prime is a zero of 1 + s² (above): two at
-5, 13, 17, none at 3, 7, 11, and at 2 one, counted twice, s = 1, the nexus, since 1 + s² is (1 + s)² there. So both
-senses land together, on the nexus, and 2 reads the same from either end where 5 does not. Counted as nothing at 2, c +
-di goes to c + d, keeping every product and sum: the nexus and its mirror go to 0, and the horizon to 1, home, the
-quarter turn no turn since the half turn is none. On the line the nexus is the one relation that is its own mirror up to
-a turn, (1, −1) being (1, 1) turned back a quarter, so 2 is one relation twice: of the 610 primes below 10,000 that come
-from a relation, 2 alone has its mirror a turn of itself. And 2 enters a norm in lowest terms once at most: the nexus
-divides (a, b) exactly when a and b are both odd, exactly when a² + b² is even, and a² + b² is never a multiple of 4
-(all 54,635 such relations with a, b below 300). At 2 the four exact points are three, 0, 1 and ∞, the nexus mirrored
-the nexus itself. Classical: 2 is the one prime that ramifies, 2 = −i(1 + i)².
-
-*Why the orientation has nothing to hold at 2.* Because it is a sign, same or opposite, and at 2 the two signs are one,
-−1 = 1 (R1782). The exchange turns the sense round and relating keeps it (§5). At every odd prime below 200 the exchange
-is no relating, so turn and mirror stay two classes and the orientation survives as turn against mirror, positivity
-meaning nothing at a prime. At 2 the exchange is the horizon's quarter turn, (0, 1): every mirror is a turn, all six
-invertible 2 × 2 tables there have determinant 1, and on the ratios at 2, 0, 1 and ∞, the exchange s to 1/s and the
-horizon s to −1/s are one map. A ring of places has a reversal that is a turn only when it has 1 or 2 places (every ring
-up to 200), so a ring of 2 places run backward is the same ring run on. This is the prime 2, not K = 2: a read with two
-slots has home marked, below the nexus or above, and the reverse read moves every ratio but the nexus to the other slot,
-so it still holds its orientation. Classical: in characteristic 2 a determinant's sign is trivial and a reflection is a
-rotation.
-
-*Why 2 is a square at 8k ± 1.* Because the line counts eight turns (R1779). The root of the nexus's norm, √2, is the
-eighth turn and the eighth turn back added together. Turn the nexus p times and add its mirror turned p times: in whole
-numbers the result is +2^((p+1)/2), the root kept, when p = 8k ± 1, and −2^((p+1)/2), the root turned round, when p = 8k
-± 3 (every odd p below 2,000, prime or not). At a prime the p-fold keeps exactly the values of the ring of p places
-(Fermat, above). The ring of p² places always holds an eighth turn z, and z + 1/z squares to 2; the p-fold keeps z + 1/z
-exactly when it carries z to itself or back, p = 8k ± 1, the line's own count. So 2 is a square at p exactly then (all
-1,228 odd primes below 10,000). Where the horizon is at p, it is one step shorter: 2 is the nexus twice over the
-horizon, (1 + x)²/x, a square exactly when the quarter turn halves into an eighth turn, p = 8k + 1 (all 4,783 primes 4k
-+ 1 below 100,000). Doubling counts it too: double each of 1 … (p − 1)/2 at p, and the number carried past the middle is
-even exactly when 2 is a square (Gauss's lemma; all 9,591 odd primes below 100,000). Classical: the second supplement
-(Gauss 1801, art. 112–116), Gauss's lemma (Gauss 1808), and √2 as the eighth turn and its reverse under the p-fold.
-
-*Why 3 is not counted the way 2 is.* Because the line has no twelfth turn (R1789); three members hold the sixth turn it
-lacks (below, R1791). Whether 3 is a square at p is two questions, whether p has the quarter turn and whether it has the
-sixth turn, a turning y with y·y − y + 1 = 0; 3 is a square exactly when the two answers are the same, both or neither,
-p = 12k ± 1 (all 9,590 primes from 5 below 100,000: 12k + 1 both, 12k + 11 neither, 12k + 5 and 12k + 7 one each). The
-line answers the first, since the quarter turn is the horizon (above), and not the second: no relation is a sixth or a
-twelfth turn at any norm, every relation with |a|, |b| up to 60 whose 12-fold lands on home or home turned round doing
-so already at the 4-fold, an eighth turn (all 480). At a prime both are there: the ring of p² places holds a twelfth
-turn z, z + 1/z squares to 3, and the p-fold keeps it exactly when p = 12k ± 1 (all 1,227 primes from 5 below 10,000),
-the step that for 2 had a form on the line, the nexus turned p times, and for 3 has none. So 2 is counted by the line
-alone and 3 at the prime: the line's eighth turns count −1, 2 and −2 (8k + 1, 8k + 3 for −2; all 9,590), and of what 3
-needs they share only −1, the horizon. Reciprocity says it the same way: 3 at p is p at 3, turned round by the horizon
-at p. 3 has no prime ratio itself (above), and nothing here makes it one. Classical: the first supplement and the law
-for 3 (Gauss 1801), √3 as the twelfth turn and its reverse.
-
-*Why there are four exact points.* Because only the nexus is its own mirror up to a turn (R1785). An exact point is a
+**Why there are four exact points** (R1785). Because only the nexus is its own mirror up to a turn. An exact point is a
 ratio that relating by itself brings home. Of every ratio b/a in lowest terms with a and |b| up to 60, the horizon
 included (4,408), related by itself up to 60 times, four come home: home at once, the horizon after 2, the nexus either
 way round after 4. A ratio comes home exactly when its norm a² + b² is 1 or 2. Every other ratio has a prime 4k + 1 in
-its norm, a relation whose mirror is another relation and no turn of it (above), so its powers never line up with its
-mirror's: for 1/2, 2/3, 1/3, 3/4 and 5/12, none of the first 60 does. So the ratios that come home are made of the nexus
-and turns alone, the eighth turns. The count is the thumb's. With a thumb t, relating is (s + u)/(1 − t²su) (above): at
-t² = 2 only home and the horizon come home; at t² = 3 six do, ±1 and ±1/3 with them, the ratio 1 a sixth turn of a
-relation after 3 steps. The thumb is 1 (§2, "Its thumb is 1"), and with it the count is four. Classical: the only
-rational tangents of rational parts of a turn are 0 and ±1 (Niven 1956), here by Gaussian factoring.
+its norm, a relation whose mirror is another relation and no turn of it (§15b, "A prime ratio is one relation"), so its
+powers never line up with its mirror's: for 1/2, 2/3, 1/3, 3/4 and 5/12, none of the first 60 does. So the ratios that
+come home are made of the nexus and turns alone, the eighth turns (§15b, R1778). The count is the thumb's. With a thumb
+t, relating is (s + u)/(1 − t²su) (§15b, "Fractions factor one way under relating"): at t² = 2 only home and the
+horizon come home; at t² = 3 six do, ±1 and ±1/3 with them, the ratio 1 a sixth turn of a relation after 3 steps. The
+thumb is 1 (§2, "Its thumb is 1"), and with it the count is four; which thumbs give any others is §15b's (R1787).
+Classical: the only rational tangents of rational parts of a turn are 0 and ±1 (Niven 1956), here by Gaussian factoring
+(`runs/prime-share/exact-points.py`).
 
-*Which thumbs give exact points.* The thumb's square class decides (R1787). With every ratio b/a with a and |b| up to 40
-related by itself up to 30 times: a thumb that is a fraction gives four exact points, at its own nexus, t·s = ±1 (t² =
-1, 4, 1/4, 9/4), the stage of thumb 1 told in other units; a thumb of √3 times a fraction gives six, the sixth and
-twelfth turns (t² = 3, 12, 27, 1/3, 4/3, 3/4, 1/12); every other thumb gives two, home and the horizon (t² = 2, 5, 6, 7,
-2/3). Over 225 thumbs t² = p/q, p to 30 and q to 12, there is no exception, and the only steps home are 1, 2, 3, 4 and
-6, so no thumb gives a turn of any other order. Naming a as b turns t into 1/t (§2, "Its thumb is 1") and keeps the
-count, since t² and 1/t² share a square class: the six-point stages come in pairs the naming swaps, √3 and 1/√3, and the
-one thumb it leaves where it is is 1. So the series' four exact points are those of the one stage that has no unit and
-that the naming leaves alone. Classical: only the Gaussian and the Eisenstein fields have roots of unity beyond ±1, and
-a rational turn has order 1, 2, 3, 4 or 6 (Niven 1956; the crystallographic restriction).
-
-*What a relation space needs to count each prime.* That prime's turns (R1790). With z a q-th turn, add the turns z^a
-with + where a is a square at q and − where it is not: in whole numbers the sum squares to ±q, + for q = 4k + 1 (q = 3,
-5, 7, 11, 13), as z + 1/z for the eighth turn squares to 2 (above). At a prime p the p-fold sends z to z^p, and keeps
-the sum exactly when ±q is a square at p, exactly when p is a square at q, which is reciprocity (each of the five, all
-1,227 odd primes below 10,000). The line's whole relations hold the eighth turns only: of every relation with |a|, |b|
-up to 40, the 320 whose 8-, 12-, 20-, 28-, 44- or 52-fold is real are the same 320, already real at the 4-fold. So the
-line counts 2 and the horizon alone. The stage holds every prime's turns, as the edges of its slots, the ratios the
-q-fold sends home, laid at the cost q − 1 (above); the polynomial they solve has q for its constant term, so q's
-positive edges multiply to √q, as in reciprocity read on the edges ("Five more", above). So the stage counts every
-prime, each at the price of laying its slots, and 2 alone is counted free, by a whole relation. The chain is relating,
-the K-folds, the edges of K slots, each prime's root as its turns summed or its edges multiplied, and reciprocity as the
-p-fold keeping it: the primes' quadratic laws come from the turns, and the turns from relating. It is how primes are
-counted, not made; a prime itself is a K-fold that does not factor. Past the quadratic the turns still count every law
-that commutes, and no more (below, R1799). Classical: Gauss's sums (Gauss 1811), Eisenstein's edges (Eisenstein 1845),
-Kronecker–Weber (Kronecker 1853; Weber 1886).
-
-*Past the quadratic* (R1799). The turns still count every law that commutes. Sum a prime q's turns in k groups rather
-than two, by which k-th powers at q the exponents are (Gauss's periods): the sums solve a polynomial in whole numbers,
-and at p the p-fold keeps each sum exactly when p is a k-th power at q, so the polynomial splits there exactly then
-(cubes at 7 to 43, fourth powers at 5 to 41, fifth powers at 11 to 41, every prime below 20,000 but one or two at which
-a root repeats). Such a law is told by a prime's place on one ring, its remainder, and every law a ring tells is one of
-these, which is Kronecker–Weber: a cubic whose discriminant is a square splits by the remainder at 7, 9, 13 or 19, and
-one whose discriminant is not by none of the rings up to 400. A law that does not commute is told by no ring. x³ − 2
-splits at p exactly when p is a norm a² + 27b² (all 4,784 primes 3k + 1 below 100,000; at 3k + 2 never), and 7, 13 and
-31 stand at one place on the ring of three, only 31 = 2² + 27 a norm. A thumb's norms, p = a² + nb², are a ring's law
-exactly at Euler's idoneal n, 11 the first that is not (n to 100, on the ring of 4n places); that p divides some a² + n
-is a ring's law at every n (R1776), and the thumb's square class does not decide it, 3 and 12 told and 27 not (R1787).
-So what a relation space needs to count the laws that commute is the turns, as for the quadratic (above); the rest ask
-how a prime is a norm, counted, and that is the Langlands program, open classically. That the three-member relations do
-not commute (below, R1792) is another matter and not this one. Classical: the periods (Gauss 1801), Kronecker–Weber
-(Kronecker 1853; Weber 1886), the density of each law (Chebotarev 1926), the idoneal numbers and x³ − 2 (Euler; Gauss;
-both in Cox 1989), the program (Langlands 1970); the reading is the series' (`runs/prime-share/beyond.py`).
-
-The checks are in `runs/prime-share/` (`check.py`, `no-share.py`, `horizon.py`, `nexus.py`, `two-nexus.py`,
-`orientation-two.py`, `two.py`, `three.py`, `turns.py`, `exact-points.py`, `thumbs.py`), and the searches and counts in
-`plans/prime-share.md`. Only the first reading was searched for; the rest are readings of results the books have.
-
-**With three members and more.** What the primes ask for once there are more members than two: the renaming of the
-members as a turn, how far composition goes, how a prime splits at three, and what of it no read sees. That the cycle
-stays a pair's there, and why, is §5's ("With three members the cycle is still a pair's").
-
-*Three members have a nexus of their own* (R1791). With three members the renaming a to b to c is a turn, about the
-triple nexus, where with two the renaming a ↔ b is a mirror (§5). A renaming that prefers no member changes no norm, so
-it is the turn (½; ½, ½, ½), of norm 1: it carries a's leg to b's, b's to c's and c's to a's, three of it turn home
-round and six bring it home. In whole parts the nearest is (1; 1, 1, 1), all four parts alike as a = b in the pair's
-nexus, renaming the same way at norm 4 = 2·2. The primes ask for the half point too. In two members the farthest point
-from a whole relation, (½, ½), lies at norm ½, so a relation divided by another always leaves a shorter remainder; in
-four parts the farthest, (½, ½, ½, ½), lies at norm 1, and (1; 1, 1, 1) divided by 2 leaves none shorter (of 20,000
-random divisions, 2 fail in whole parts and none with the half points). About the renaming axis, a + b·u with u·u = −3,
-whole parts factor 4 two ways, 2·2 and (1 + u)(1 − u); with the half point, 1 + u is 2 times the renaming turn, and
-there is one way. With it the turns of norm 1 are 24, not 8, and every odd prime p is the norm of 24(p + 1) turns (all
-below 200), 3, 7 and 11 among them, which on the line come from no relation (above). And the renaming is a sixth turn,
-the turn the line lacks: three members hold both of the turns 3 needs, the quarter turn about a leg and the sixth about
-the renaming axis, where the line holds one (above, R1789; all 9,590 primes from 5 below 100,000). So the half point the
-primes ask for is the one the premises give. Classical: the Lipschitz and Hurwitz quaternions (Lipschitz 1886; Hurwitz
-1896, 1919) and Jacobi's count (Jacobi 1828); the reading, the renaming as a turn of norm 1 because it prefers no
-member, is the series' (`runs/pair-three-parties/half-point.py`).
-
-*Composition stops at eight* (R1792). Relations that compose keeping the norm have 1, 2, 4 or 8 parts and no other, and
-each doubling gives something up: on 2,000 random whole relations of each size, 4 parts no longer commute, 8 no longer
-bracket freely though x(xy) = (xx)y still holds, and at 16 the norm itself is lost, two relations of norm 2 composing to
-nothing. At eight the primes ask for half points again: whole octets have 16 turns of norm 1, and closed with one half
-point they have 240, the half points on 14 sets of four parts; whole octets fail to divide with a shorter remainder (184
-of 5,000 random divisions) and with the half points none fails; every odd prime p is the norm of 240(1 + p³) turns (all
-below 50), where four parts gave 24(p + 1). But there the renaming of the seven members, e_i to e_(i+1) in the triads
-e_i e_(i+1) = e_(i+3), keeps every composition and is no relation in it: it has order 7, and the 240 turns have orders
-1, 2, 3, 4 and 6 only (R1787), none of them carrying each e_i to e_(i+1). Classical: Hurwitz 1898 for the four sizes,
-the integral octaves (Dickson 1923, who counts three systems of them where there are seven, below; Coxeter 1946); the
-reading is the series' (`runs/pair-three-parties/eight.py`).
-
-*At eight the half points prefer a member* (R1793). The whole octets close to 240 turns of norm 1 in seven ways, and the
-renaming carries each to the next in one cycle, leaving none where it was; no two can be had together, and what all
-seven share is the all-alike half point (½, …, ½), at norm 2. The order the renaming leaves alone, the whole octets with
-that half point, has 16 turns of norm 1, and there division fails at the farthest points, as with whole quadruples: (1,
-1, 1, 1, 0, 0, 0, 0) by 2 leaves a remainder of norm 4. So at three members the premises give the half point and at
-eight they forbid it: the primes' clean order at eight is a choice of one member's way in seven. Classical: the integral
-octaves, seven of them about the whole octets (Coxeter 1946; Conway and Smith 2003); the reading is the series'
-(`runs/pair-three-parties/gap-eight.py`).
-
-*Why three* (R1794). Three is the one count of members at which the renaming of the members is a turn and the turns are
-relations. The renaming a to b to … to a, as a table on the legs, keeps the sense exactly when the count is odd (2 to 9
-members, by its determinant). The turns compose as relations, a sphere that keeps the norm, only where their free
-directions, n(n − 1)/2, match a composing sphere's, 0, 1 or 3, the 7 of eight parts left out because it does not bracket
-freely (above): at two members and three, and checked at three on 500 random whole quadruples, each a turn of the legs
-and composing as they compose. So three alone has a nexus the premises give (above): at two the renaming is a mirror,
-from four on the turns are not relations (the directions of four compose, §5, their turns do not), and at seven the
-renaming is no relation. As two alone keeps the stage under the handover (§5), three alone has the nexus as a turn.
-Three renamings bring every leg home and the relation turned round (above), as a full round about a leg does: the sign
-by which (a, b) and (−a, −b) are one ratio on the line (§5), kept by a turn and not seen by a read (below, R1798). This
-says why three in the series, not why space has three dimensions. Classical: the turns of three by their half angles
-(Rodrigues 1840), the quadruples and their product (Hamilton 1843), the composing sizes (Hurwitz 1898); the reading is
-the series' (`runs/pair-three-parties/why-three.py`).
-
-*How a prime splits at three members* (R1797). Every prime splits there. Up to a turn of norm 1 taken after it, each odd
-prime p is a norm in p + 1 ways (all below 50, out of its 24(p + 1) turns, above), and 2 in one way, which holds the
-three pairs' nexuses, (1; 1, 0, 0), (1; 0, 1, 0) and (1; 0, 0, 1): 2 comes from the nexus here as on the line (above).
-On the line 2 splits once, a prime 4k + 1 twice, a relation and its mirror, and a prime 4k + 3 not at all. The p + 1
-ways are the p + 1 classes of ratios by their remainders at p (above, "The same density at a prime"): taken at p, a
-three-member relation is a table of two rows and two columns, one of norm p sends every pair onto one line, and that
-line is a ratio at p, home and the horizon included; each way names one ratio and the ways name them all. A split prime
-is a turn of the three-member directions in whole numbers over p, keeping the norm and not mirroring, 12(p + 1) of them;
-(1; 1, 1, 0) turns the legs to (1/3, 2/3, 2/3), (2/3, 1/3, −2/3) and (−2/3, 2/3, −1/3). On the line a turn over p comes
-only at the primes 4k + 1. That a read tells such a turn apart is not shown. A norm factors one way once the order of
-its primes is chosen, and the other order gives other factors: (1; 1, 1, 0)(1; 2, 0, 0) = (−1; 3, 1, −2) is (−3/2; −1/2,
-1/2, −1/2) then (1/2; −3/2, 1/2, 3/2) with 3 first, and (−2; 0, 0, 1) then (0; −1, −1, 1) with 5 first (seven orders
-checked, from 3·5 to 13·5, each one way). That is reading in order (above, R1795), at three members; a whole number is
-not one way, every way of 3 dividing 3 itself. Classical: the primes of the three-member relations and their factoring
-in order (Hurwitz 1919: p + 1 for an odd p, one for 2, and one factoring for each order of the primes; Conway and Smith
-2003, not opened); the reading is the series' (`runs/pair-three-parties/primes.py`).
-
-*The sign no read sees* (R1798). It is the record's. On the line a read holds a place on the ring, and the ring is the
-circle folded by the quarter turn (§5, R1735), so a relation shares its place with itself turned by any whole number of
-quarter turns: (a, b) and (−a, −b), two quarter turns apart, are one place. No read tells them apart, nor does relating,
-nor a record of places: over 368 relations the place and the slot of every K to 16 are the same, the place of a product
-is the same whichever sign each part has, and eight relatings with each step's sign at random read the same places. The
-crossings of the join tell it (§5, "What crosses the join"), counted while each step turns less than a quarter: the
-relation is its place turned on by the crossings, and it is the negative exactly when they come to 2 or 3 past a
-multiple of 4 (2,000 records, none wrong); (3, 4) related with itself four times is (−527, −336), after two crossings. A
-step of a quarter turn or more loses the count, (1, 1) and its quarter turn leaving one place. At three members the
-directions' turn is the same for a relation and its negative (2,400 relations), so no read of the directions tells them
-apart: a half turn about a leg twice, or the renaming three times (above), brings the directions home and the relation
-turned round, and twice as many bring it back. A record of the directions tells it, if each step turns them less than a
-half turn and is taken the near way: the sign read back from the directions alone, with no root, is the relation's in
-1,000 records; with half turns allowed, (0; 1, 0, 0) twice and (0; 1, 0, 0) then (0; −1, 0, 0) turn the directions alike
-and end at −1 and +1. The stage never has the sign, its parts never being negative (R240). So the sign is kept where the
-whole turns are, in the record of how a relation got where it is (R1704), and never in where it is. Classical: the turns
-of three as quadruples cover the directions' turns twice (the half angle, Rodrigues 1840; the quadruples, Hamilton 1843,
-who does not yet turn a direction with one), and a path of small steps lifts one way; the reading is the series'
-(`runs/unseen-sign/check.py`).
+**The sign no read sees** (R1798). It is the record's. On the line a read holds a place on the ring, and the ring is
+the circle folded by the quarter turn (§5, R1735), so a relation shares its place with itself turned by any whole
+number of quarter turns: (a, b) and (−a, −b), two quarter turns apart, are one place. No read tells them apart, nor
+does relating, nor a record of places: over 368 relations the place and the slot of every K to 16 are the same, the
+place of a product is the same whichever sign each part has, and eight relatings with each step's sign at random read
+the same places. The crossings of the join tell it (§5, "What crosses the join"), counted while each step turns less
+than a quarter: the relation is its place turned on by the crossings, and it is the negative exactly when they come to
+2 or 3 past a multiple of 4 (2,000 records, none wrong); (3, 4) related with itself four times is (−527, −336), after
+two crossings. A step of a quarter turn or more loses the count, (1, 1) and its quarter turn leaving one place. At
+three members the directions' turn is the same for a relation and its negative (2,400 relations), so no read of the
+directions tells them apart: a half turn about a leg twice, or the renaming of the members three times (§15b, R1791),
+brings the directions home and the relation turned round, and twice as many bring it back. A record of the directions
+tells it, if each step turns them less than a half turn and is taken the near way: the sign read back from the
+directions alone, with no root, is the relation's in 1,000 records; with half turns allowed, (0; 1, 0, 0) twice and (0;
+1, 0, 0) then (0; −1, 0, 0) turn the directions alike and end at −1 and +1. The stage never has the sign, its parts
+never being negative (R240). So the sign is kept where the whole turns are, in the record of how a relation got where
+it is (R1704), and never in where it is. Classical: the turns of three as quadruples cover the directions' turns twice
+(the half angle, Rodrigues 1840; the quadruples, Hamilton 1843, who does not yet turn a direction with one), and a path
+of small steps lifts one way; the reading is the series' (`runs/unseen-sign/check.py`).
 
 **What the primes changed** (R1800). No premise. Tested against the primes over R1775 to R1799, no premise was added,
 withdrawn or moved. What changed is what the premises were seen to hold: three members have the nexus as a turn, the
-renaming at norm 1 (above, R1791, R1794); the slot is told with no angle at every K, not only at 2ⁿ (above, R1795; §4,
+renaming at norm 1 (§15b, R1791, R1794); the slot is told with no angle at every K, not only at 2ⁿ (§15b, R1795; §4,
 R1796); and the sign is the record's (above, R1798). Five limits are recorded and kept, none closed: 3 on the line
-(above, R1789), the half points at eight (above, R1793), which K a read uses (§4, R1796), a read telling a three-member
-turn apart (above, R1797), and the laws that do not commute (above, R1799). The stage, the linear rule, the thumb at 1,
+(§15b, R1789), the half points at eight (§15b, R1793), which K a read uses (§4, R1796), a read telling a three-member
+turn apart (§15b, R1797), and the laws that do not commute (§15b, R1799). The stage, the linear rule, the thumb at 1,
 the handover and the pair were left as they were. Where the premises reach the primes they agree with the classical
 results, and that agreement is about the mathematics, not the world (R1652). The primes are counted, not made (R1790),
 so they give the series no origin of its own and no new number (R1698). Every check of the arc, twenty, reproduces
@@ -4601,12 +4246,13 @@ along an axis and the reach across it. It meets buckets and boosts beside them, 
 and it puts through the read's machinery much that is not claimed to be one: two detectors' ratio, the slots of a
 stream, a cluster's members against its field.
 
-The part goes in six sections: directions in data (§12); spin, light and a pull (§13); the engines (§14); the cycle
-put to work (§15); what in the world does a part of the write (§15a); and what it all comes to (§16). Each section
-names what plays a and b, what is the stage and what the paint, and what was checked, and points to *Reads and Writes
-in Physics* (`papers/reads-and-writes-physics.md`) and the runs file (`papers/reads-and-writes-runs.md`) for the
-run-by-run record. Every number is a reproduction of a known result (R1598) unless it says otherwise. "Write" is the
-working wording here as in Part II, provisional until what does the keeping is known (§4; R1713, R1746).
+The part goes in seven sections: directions in data (§12); spin, light and a pull (§13); the engines (§14); the cycle
+put to work (§15); what in the world does a part of the write (§15a); the primes, with a and b whole numbers, which is
+arithmetic and no physics (§15b); and what it all comes to (§16). Each section names what plays a and b, what is the
+stage and what the paint, and what was checked, and points to *Reads and Writes in Physics*
+(`papers/reads-and-writes-physics.md`) and the runs file (`papers/reads-and-writes-runs.md`) for the run-by-run record.
+Every number is a reproduction of a known result (R1598) unless it says otherwise. "Write" is the working wording here
+as in Part II, provisional until what does the keeping is known (§4; R1713, R1746).
 
 ## 12. Directions in data
 
@@ -6042,6 +5688,376 @@ home of the first page's table (R1863). So the three parts are enough to follow 
 write. What is not found is still something that comes act by act and keeps one place of the K, for a thing that
 moves. This rests on eight searches and no paper read whole, which is thin. The mechanics is classical
 (`runs/two-parts/check.py`; `plans/two-parts.md`).
+
+## 15b. The primes in the same terms
+
+a and b are whole numbers here, and nothing is measured: it is exact arithmetic, and no physics. §6a has what is needed
+of it. The K-fold is a relation related with itself K times, its edges are the ratios it sends to the join, and laying
+them exactly costs Euler's φ(K). This section takes that arithmetic to the primes: ten classical results said in these
+terms, the density where size is taken at a prime, why the prime ratios are as they are, and what changes with three
+members and more. The results are classical, but for one constant that was searched for and not found stated (the lean
+of the Farey neighbours), and what the series adds is the reading. The primes changed no premise (§6a, "What the primes
+changed"; R1800), and agreement with number theory is about the mathematics and never about the world (R1652).
+
+**Five classical results in these terms.** Each was worked once, and none is a result of the series; what the reading
+adds is the roles (`plans/calibrated-capacity.md`).
+
+*Fractions factor one way under relating.* Every fraction is, in one way only, one of the four exact points (home, the
+nexus, the horizon, the nexus mirrored; why four, §6a, R1785) composed with whole multiples of prime ratios, one for
+each prime that is a sum of two squares: 1/2 for 5, 2/3 for 13, 1/4 for 17, 2/5 for 29 (Fermat; Gauss 1832; Tan 1996;
+exact on 1,960 ratios). The sums of two squares weigh a and b alike, which is the thumb at 1 (§2, "Its thumb is 1"):
+with one of a counted as t of b, relating would be (s + u)/(1 − t²su), the ratio that composes with itself to the
+horizon s = 1/t and not a = b, and the sums a² + t²b² (checked in fractions). So 1/3 is the nexus less 1/2, 1/5 the
+nexus less 2/3, and Machin's identity (§11) is the one prime ratio 2/3 cancelling (Størmer 1897).
+
+*Euler's product for φ is the price list of passes.* The first pass at a prime p costs p − 1, each later pass at p
+costs p, a root of that degree, and passes at different primes multiply: at 2 the first pass is free and each later
+one a square root, which is the handover (found so for sixteen K to 30).
+
+*Fermat's little theorem is how soon an edge comes back.* Under the K-fold an edge of M slots returns after as many
+passes as K's order among the remainders of M, never more than φ(M): at K = 2, three passes for M = 7, five for 31,
+seven for 127. For how many primes the handover visits every edge is Artin's conjecture, open; of the 9,591 odd primes
+below 100,000 it does for 3,603, a share 0.3757 against Artin's 0.3740 (Hooley 1967).
+
+*Archimedes' polygons are the calibration.* K times the first slot's width is a quarter of the 2K-sided polygon drawn
+round the circle; by the handover's square roots alone it closes on the total by a factor of 4 a pass and reaches it
+at no K (Archimedes; Viète 1593).
+
+*The total knows the primes.* Half the total is a product over the odd primes, p/(p − 1) for each that gives a prime
+ratio and p/(p + 1) for each that gives none; that its value is π/4 is the same fact as the factoring being of one
+kind (Dirichlet 1839), so the one number a read lacks is fixed by the arithmetic of what counts can name.
+
+**Five more, the same way** (`plans/calibrated-capacity.md` §7). These are classical too, and none is a result of the
+series.
+
+*Quadratic reciprocity is two throttles on each other's edges.* For an odd q, call the ratios the q-fold sends home
+q's edges. The q-fold is the ratio composed with each of them and multiplied out, [q](s) = s · Π (f ⊕ s)(f ⊖ s) over
+q's positive edges f, which themselves multiply to √q. Whether q is a square among the remainders of a prime p is the
+sign of the q-fold on p's positive edges (Gauss's lemma), so it is a product over every pair of an edge of p and an
+edge of q. With the two changed about, relating keeps its value and taking back changes its sign, one sign a pair, and
+that is the law (Eisenstein 1845, who has it in sines and remarks that tangents spare a constant; so for the 240 pairs
+of odd primes below 60).
+
+*In three members a direction and a turn part.* With two members a pair is both, and the arithmetic above is the
+arithmetic of pairs. With three, a direction of whole parts is a triple and a turn a quadruple: every whole number is
+the norm, the sum of the squares, of a turn (Lagrange 1770; Jacobi 1828 for how many), those of the form 4^a(8b + 7) are
+the norm of no direction (Legendre 1798), and turns do not commute. With the renaming of the members as a turn of norm
+1, the half point, turns factor one way and hold the sixth turn (below, R1791).
+
+*Farey neighbours are a unit fraction apart.* Two fractions p/q and p′/q′ differ under relating by (p′q − pq′)/(qq′ +
+pp′), and neighbours among the fractions to a height N by 1/(qq′ + pp′), whose weight is the slot between them. So
+counting lays slots too, about 3N²/π² in the near field, with no root and not from the map. Held against the map they
+fall short of equal slots by a lean that tends to 0.42154 bits whatever N: 0.39051 the count's own, (ln(3/π²) +
+12ζ(3)/π²)/ln 2 (from the even spread of neighbours' heights, whose law of gaps is Hall's, 1970, found again by Kargaev
+and Zhigljavsky 1997; the constant was searched for and not found stated), and the chord's 0.03104 (§3), the chord being
+the slope taken from the nexus.
+
+*The total can be counted.* The pairs of whole parts to height R, over R², close on half the total (0.78539814 at R =
+10⁵), a third route beside declaring it and laying it; how fast is Gauss's circle problem, open (Hardy 1915; Huxley
+2003).
+
+*The lemniscate reaches its end and has no fractions.* It is worked in §2, "What each premise gives". So the pair and
+the whole-number throttle are any composition's that reaches its end, and the fractions, with the prime ratios and the
+nexus at a fraction, are relating's.
+
+**The same density at a prime.** The identity that makes the density the weight relating leaves unchanged is algebra,
+so it holds however size is taken, so long as size respects multiplying. Take size at a prime p, a number small as p
+divides it more often (Hensel 1897): the weight relating leaves unchanged is ds/|1 + s²| again, with that size. What it
+is like turns on whether −1 is a square at p.
+
+*Where −1 is not a square* (3, 7, 11, …), relating leaves no ratio where it was, the total is proper, (p + 1)/p, and
+the p + 1 classes of ratios by their remainders are equal slots, with p more in each at every further pass: slots named
+by fractions at no cost, where on the line only K = 2 is (§6a).
+
+*Where it is* (5, 13, 17, …), two ratios are left where they were, the w = (1 + is)/(1 − is) of §5 is a number there
+and turns relating into scaling, and there is no total: every shell about a fixed ratio holds (p − 1)/p. Those are the
+primes with a prime ratio, and the prime ratio is the fraction whose composing is one step of that scaling at its own
+prime and moves no shell at any other, so a fraction's factoring into prime ratios is its shell at each.
+
+*Every ratio is an edge.* At p the (p + 1)-fold, or the (p − 1)-fold, sends every ratio home. The handover there is
+two-to-one and lands on half the ratios only, and after as many passes as 2 divides p ± 1 it loses nothing more, so the
+cycle of §5, a fair which on every pass, is had with size taken on the line and not at a prime.
+
+*The total over the primes.* The product for half the total is the weights multiplied: π for all slopes, 2 at the prime
+2, and for each odd prime its total or one shell come to 8, a whole number (Dirichlet 1839: the four exact points, and
+fractions factoring one way).
+
+*What is painted at a prime* is numbers by their remainders, and the primes are an even paint there, as their prime
+ratios are on the line (Dirichlet 1837; Hecke 1918, 1920; GPD): how fast that paint's lean falls away is the open
+question about the primes, and it is the paint's, never the stage's (R1699).
+
+*A prime is a K.* The whole numbers are browsed K at a time by their remainders: K equal slots, fixed from K alone
+however far the numbers go, and a ring, the first slot joined to the last, on which slots are added and multiplied
+with no count of how many times round (Gauss 1801); that count, where it is kept, is what the next act browses, a
+digit an act. The join and its crossings are the ones the line has at the horizon (§5, "What crosses the join"; the
+slot by signs, R1697, R1700).
+
+*None of this needs numbers.* A ring of K places holding fruit closes the same way, and the numbers are a paint on the
+ring as the fruit would be.
+
+*A browse of K* is its primes' browses, side by side and one after another, in one way: a ring of six places is a ring
+of two and a ring of three turned together, so which K split is the rings' own.
+
+*Packaging adds and the cycle multiplies* (R1795). Members packaged as one member of another add: m members in a package
+that is one of n make m + n − 1, and n − 1 relations of two however they are packaged (§2), so the primes have nothing
+to say of it. Reads taken one inside another multiply. A read of K₁ slots whose kept slot is laid out as a whole, which
+is the relation related with itself K₁ times, then read in K₂ slots, is a read of K₁K₂ slots, for any factoring, and the
+order goes into the record as digits: (7, 5) is in slot 2 of 6, recorded (0, 2) read two then three and (1, 0) read
+three then two. The same read is had in no order exactly when the parts share no factor, as a browse of six is browses
+of two and three turned together (above): K₁ slots of the relation related with itself K₂ times, and K₂ slots of it
+related K₁ times, each give the slot's remainder, and together the slot, one way. The finest split in no order is into
+K's prime powers, one way; a prime power can be had only in order, so a byte is eight reads of two, each of the next
+fold. The cost of laying the edges exactly splits the same way, φ(K) the product of its prime powers' costs. A read is
+still one act (R1780): in no order means across acts taken in any order, never at once. Checked exactly in pairs, the
+slot counted as crossings (§5, "What crosses the join"), with no angle: 400 relations, K = 2 to 60, every factoring
+(`runs/prime-share/packaging.py`). This is classical (the Chinese remainder theorem; Gauss 1801); the reading is the
+series'.
+
+*A prime needs no number either.* On a row it is a place no shorter ring lands on (§5, "The tie"; R1715). By itself it
+is a ring of places on which every turning other than none takes one place through every place, so fruit of several
+kinds, unless all one kind, looks different under every turning, which counted is Fermat's theorem (Golomb 1956). The
+stage at p is the browse p at a time carried on without end, where no whole number is far.
+
+*What a capacity costs, at the primes.* The ratios at p are a ring too, of p + 1 or p − 1, its size found from inside
+by composing until home returns. The edges of K slots, which cost φ(K) on the line, are remainders at p exactly when 2K
+divides that count, and that is so at 1/φ(K) of the primes (K = 2 to 16, the primes below five million), the primes
+falling evenly in φ(K) of a browse's K slots: what a capacity costs on the line is how rare the primes are at which its
+edges are remainders, and K = 2 is free on the line and at every odd prime.
+
+*What it stands on.* The account at a prime was checked for the odd primes below 200, by exact count
+(`plans/stage-at-a-prime.md`). Every piece is classical. No relation space and nothing read is shown at a prime
+(R1692); what is shown is the density's form where size is a prime's.
+
+**Why the prime ratios are as they are.** The same arithmetic, one relation at a time: what a prime ratio is, which
+primes have one, the horizon and the nexus at a prime, the primes 2 and 3, which thumbs give exact points, what turns
+count each prime, and which laws past the quadratic a ring tells. Each piece is classical and named where it is used;
+what the series adds is the reading (R1775 to R1779, R1781, R1782, R1787, R1789, R1790, R1799). Why there are four
+exact points is §6a's (R1785).
+
+*A prime ratio is one relation.* A relation in lowest terms is two others composed, neither an exact point, exactly when
+its **norm**, a² + b², with its 2s taken out, is not a prime (8,706 relations below 120, every divisor tried). (Earlier
+rulings and the scripts call the norm a length. A length proper is an amount, and relation space has none; §1.) So a
+prime ratio is one relation that is not two composed, and its prime is that relation held against its own mirror: (a, b)
+related to (b, a), the exchange (§5), lands on the horizon carrying a² + b² (R1775). 2 is the nexus, its own mirror.
+Each of 5, 13, 17, … comes from one relation, read the same from either end, 1/2 and 2 for 5, 2/3 and 3/2 for 13 (all
+4,783 below 100,000). Each of 3, 7, 11, … comes from none (all 4,808), and is a whole number on home with no prime
+ratio. Which primes split is not the relation's but the arithmetic's, whether −1 is a square at p (above). All of it is
+classical: the norm, the Gaussian primes (Gauss 1832), and the ratios' free group with one generator for each prime 4k +
+1 (Eckert 1984, with the doubled angle; Tan 1996). The reading was not found in four searches.
+
+*Why 3, 7, 11 have no prime ratio.* Their ring of turnings holds no quarter turn (R1776). On the line, relating by the
+horizon is a quarter turn: twice, it turns home round. At p a quarter turn is a turning x with x·x = −1, and the p − 1
+turnings run in one cycle ("A prime is a K", above). Every odd prime has the half turn, −1, but a cycle of p − 1 steps
+quarters only when 4 divides p − 1; for 3, 7, 11, 19, 23, p − 1 is twice an odd number, and the cycle halves but does
+not quarter. A prime has a prime ratio exactly when it has a quarter turn (all 9,591 odd primes below 100,000). Where it
+does, the prime ratio taken at its own prime is the quarter turn: 1/2 is 3 at 5, and 3·3 = −1 there; 2/3 is 5 at 13, and
+5·5 = −1 there. Read from the other end it is the quarter turn the other way round, so the two prime ratios of a prime
+are the two senses of one turn (R1770). Back again, the quarter turn alone gives the ratio, by Euclid on (p, x) stopped
+below √p (all 4,783 primes 4k + 1 below 100,000). The two ratios relating leaves in place at 4k + 1 ("Where it is",
+above) are the quarter turns; at 4k + 3 there are none, and the total is proper. One expression does both jobs: 1 + s²
+is the denominator of the stage's weight (§2, and at a prime, above), and its zeros at p are the quarter turns, so where
+p splits the weight has two places it is not finite, and where p does not split it is finite everywhere (classical: the
+norm a² + b² is a²(1 + s²); a reading, not a result). A thumb t changes none of it: some a² + t² is a multiple of p for
+the same primes. Classical: Euler's criterion, Gauss's primitive roots (1801), the ratio from √−1 (Serret 1848; Hermite
+1848; Brillhart 1972).
+
+*Why the quarter turn is the horizon.* Because relating has no other (R1777). Relating home with the horizon again and
+again gives (1, 0), (0, 1), (−1, 0), (0, −1) and home. Relating multiplies the norm, so a turn that changes no norm has
+a² + b² = 1, and of the four such relations only the horizon, either way round, squares to home turned round. It keeps
+the sense; the exchange is the horizon with b turned round, and reverses it (§5). A prime's ring is relating with that
+prime's relation counted as nothing: c + di goes to c + d·x at p, x = b/a, keeping every product and sum, and the
+horizon is carried along and lands on the prime ratio, the quarter turn there (3 at 5, 5 at 13, 13 at 17; all 609 primes
+4k + 1 below 10,000). Counted at the mirror (a, −b), it lands on −x, the quarter turn the other way round. At 3, 7, 11
+no relation short of p counts as nothing, so there is no such ring of p places and the horizon lands only on the ring of
+p² places, which stays whole, every relation but nothing having an inverse; at 4k + 1 that ring breaks, the relation and
+its mirror both nothing (all primes below 200). On ratios, which forget the sense, the horizon goes half way round, s to
+−1/s, and twice brings a ratio home; the quarter turn is a relation's. Classical: a Gaussian prime counted as nothing
+gives the ring of p places, an inert prime a whole ring of p² (Gauss 1832; Dedekind 1871).
+
+*Why the nexus is the eighth turn.* Because it halves the quarter turn from home to the horizon (R1778). Relating home
+with the nexus again and again gives (1, 0), (1, 1), (0, 2), (−2, 2), (−4, 0), … and (16, 0) at the eighth: twice it is
+the horizon. On ratios, which forget the sense, the same step goes a quarter of the way round, 0, 1, ∞, −1 and home
+again, so the four exact points are its round. And it is the stage's middle: the stage runs the quarter turn from home
+to the horizon, half its weight lies below the nexus, and relating any ratio below the nexus by the nexus moves it on by
+half the weight exactly (10,000 ratios, to rounding). Its price is a norm. No relation in whole numbers is an eighth
+turn of norm 1, which would need a = b = 1/√2, and the nexus's norm is 2. So 2 is the nexus twice, turned back a quarter
+("Why 2 comes from the nexus", below). At a prime 4k + 1 the nexus is 1 + x, and (1 + x)(1 + x) = 2x, the eighth turn at
+norm 2 still (every such prime below 100,000). The root of its norm, √2, is there at p exactly when 2 is a square there,
+p = 8k ± 1 (all 9,591 odd primes below 100,000), and a true eighth turn is there exactly when 8 divides p − 1 (all below
+20,000): 17 has both, 7 the square only, 5 and 13 neither. So the horizon answers to 4 and the nexus to 8. Classical: 2
+is a square at p = 8k ± 1 (Euler; Gauss 1801), 2 = −i(1 + i)², the one prime that ramifies, and the stage's weight is
+even in angle.
+
+*Why 2 comes from the nexus.* Because at 2 turning round is nothing (R1781). There −1 = 1, so every relation is its own
+mirror, and the quarter turn's two senses meet. Where the horizon lands at a prime is a zero of 1 + s² (above): two at
+5, 13, 17, none at 3, 7, 11, and at 2 one, counted twice, s = 1, the nexus, since 1 + s² is (1 + s)² there. So both
+senses land together, on the nexus, and 2 reads the same from either end where 5 does not. Counted as nothing at 2, c +
+di goes to c + d, keeping every product and sum: the nexus and its mirror go to 0, and the horizon to 1, home, the
+quarter turn no turn since the half turn is none. On the line the nexus is the one relation that is its own mirror up to
+a turn, (1, −1) being (1, 1) turned back a quarter, so 2 is one relation twice: of the 610 primes below 10,000 that come
+from a relation, 2 alone has its mirror a turn of itself. And 2 enters a norm in lowest terms once at most: the nexus
+divides (a, b) exactly when a and b are both odd, exactly when a² + b² is even, and a² + b² is never a multiple of 4
+(all 54,635 such relations with a, b below 300). At 2 the four exact points are three, 0, 1 and ∞, the nexus mirrored
+the nexus itself. Classical: 2 is the one prime that ramifies, 2 = −i(1 + i)².
+
+*Why the orientation has nothing to hold at 2.* Because it is a sign, same or opposite, and at 2 the two signs are one,
+−1 = 1 (R1782). The exchange turns the sense round and relating keeps it (§5). At every odd prime below 200 the exchange
+is no relating, so turn and mirror stay two classes and the orientation survives as turn against mirror, positivity
+meaning nothing at a prime. At 2 the exchange is the horizon's quarter turn, (0, 1): every mirror is a turn, all six
+invertible 2 × 2 tables there have determinant 1, and on the ratios at 2, 0, 1 and ∞, the exchange s to 1/s and the
+horizon s to −1/s are one map. A ring of places has a reversal that is a turn only when it has 1 or 2 places (every ring
+up to 200), so a ring of 2 places run backward is the same ring run on. This is the prime 2, not K = 2: a read with two
+slots has home marked, below the nexus or above, and the reverse read moves every ratio but the nexus to the other slot,
+so it still holds its orientation. Classical: in characteristic 2 a determinant's sign is trivial and a reflection is a
+rotation.
+
+*Why 2 is a square at 8k ± 1.* Because the line counts eight turns (R1779). The root of the nexus's norm, √2, is the
+eighth turn and the eighth turn back added together. Turn the nexus p times and add its mirror turned p times: in whole
+numbers the result is +2^((p+1)/2), the root kept, when p = 8k ± 1, and −2^((p+1)/2), the root turned round, when p = 8k
+± 3 (every odd p below 2,000, prime or not). At a prime the p-fold keeps exactly the values of the ring of p places
+(Fermat, above). The ring of p² places always holds an eighth turn z, and z + 1/z squares to 2; the p-fold keeps z + 1/z
+exactly when it carries z to itself or back, p = 8k ± 1, the line's own count. So 2 is a square at p exactly then (all
+1,228 odd primes below 10,000). Where the horizon is at p, it is one step shorter: 2 is the nexus twice over the
+horizon, (1 + x)²/x, a square exactly when the quarter turn halves into an eighth turn, p = 8k + 1 (all 4,783 primes 4k
++ 1 below 100,000). Doubling counts it too: double each of 1 … (p − 1)/2 at p, and the number carried past the middle is
+even exactly when 2 is a square (Gauss's lemma; all 9,591 odd primes below 100,000). Classical: the second supplement
+(Gauss 1801, art. 112–116), Gauss's lemma (Gauss 1808), and √2 as the eighth turn and its reverse under the p-fold.
+
+*Why 3 is not counted the way 2 is.* Because the line has no twelfth turn (R1789); three members hold the sixth turn it
+lacks (below, R1791). Whether 3 is a square at p is two questions, whether p has the quarter turn and whether it has the
+sixth turn, a turning y with y·y − y + 1 = 0; 3 is a square exactly when the two answers are the same, both or neither,
+p = 12k ± 1 (all 9,590 primes from 5 below 100,000: 12k + 1 both, 12k + 11 neither, 12k + 5 and 12k + 7 one each). The
+line answers the first, since the quarter turn is the horizon (above), and not the second: no relation is a sixth or a
+twelfth turn at any norm, every relation with |a|, |b| up to 60 whose 12-fold lands on home or home turned round doing
+so already at the 4-fold, an eighth turn (all 480). At a prime both are there: the ring of p² places holds a twelfth
+turn z, z + 1/z squares to 3, and the p-fold keeps it exactly when p = 12k ± 1 (all 1,227 primes from 5 below 10,000),
+the step that for 2 had a form on the line, the nexus turned p times, and for 3 has none. So 2 is counted by the line
+alone and 3 at the prime: the line's eighth turns count −1, 2 and −2 (8k + 1, 8k + 3 for −2; all 9,590), and of what 3
+needs they share only −1, the horizon. Reciprocity says it the same way: 3 at p is p at 3, turned round by the horizon
+at p. 3 has no prime ratio itself (above), and nothing here makes it one. Classical: the first supplement and the law
+for 3 (Gauss 1801), √3 as the twelfth turn and its reverse.
+
+*Which thumbs give exact points.* The thumb's square class decides (R1787). With every ratio b/a with a and |b| up to 40
+related by itself up to 30 times: a thumb that is a fraction gives four exact points, at its own nexus, t·s = ±1 (t² =
+1, 4, 1/4, 9/4), the stage of thumb 1 told in other units; a thumb of √3 times a fraction gives six, the sixth and
+twelfth turns (t² = 3, 12, 27, 1/3, 4/3, 3/4, 1/12); every other thumb gives two, home and the horizon (t² = 2, 5, 6, 7,
+2/3). Over 225 thumbs t² = p/q, p to 30 and q to 12, there is no exception, and the only steps home are 1, 2, 3, 4 and
+6, so no thumb gives a turn of any other order. Naming a as b turns t into 1/t (§2, "Its thumb is 1") and keeps the
+count, since t² and 1/t² share a square class: the six-point stages come in pairs the naming swaps, √3 and 1/√3, and the
+one thumb it leaves where it is is 1. So the series' four exact points are those of the one stage that has no unit and
+that the naming leaves alone. Classical: only the Gaussian and the Eisenstein fields have roots of unity beyond ±1, and
+a rational turn has order 1, 2, 3, 4 or 6 (Niven 1956; the crystallographic restriction).
+
+*What a relation space needs to count each prime.* That prime's turns (R1790). With z a q-th turn, add the turns z^a
+with + where a is a square at q and − where it is not: in whole numbers the sum squares to ±q, + for q = 4k + 1 (q = 3,
+5, 7, 11, 13), as z + 1/z for the eighth turn squares to 2 (above). At a prime p the p-fold sends z to z^p, and keeps
+the sum exactly when ±q is a square at p, exactly when p is a square at q, which is reciprocity (each of the five, all
+1,227 odd primes below 10,000). The line's whole relations hold the eighth turns only: of every relation with |a|, |b|
+up to 40, the 320 whose 8-, 12-, 20-, 28-, 44- or 52-fold is real are the same 320, already real at the 4-fold. So the
+line counts 2 and the horizon alone. The stage holds every prime's turns, as the edges of its slots, the ratios the
+q-fold sends home, laid at the cost q − 1 (above); the polynomial they solve has q for its constant term, so q's
+positive edges multiply to √q, as in reciprocity read on the edges ("Five more", above). So the stage counts every
+prime, each at the price of laying its slots, and 2 alone is counted free, by a whole relation. The chain is relating,
+the K-folds, the edges of K slots, each prime's root as its turns summed or its edges multiplied, and reciprocity as the
+p-fold keeping it: the primes' quadratic laws come from the turns, and the turns from relating. It is how primes are
+counted, not made; a prime itself is a K-fold that does not factor. Past the quadratic the turns still count every law
+that commutes, and no more (below, R1799). Classical: Gauss's sums (Gauss 1811), Eisenstein's edges (Eisenstein 1845),
+Kronecker–Weber (Kronecker 1853; Weber 1886).
+
+*Past the quadratic* (R1799). The turns still count every law that commutes. Sum a prime q's turns in k groups rather
+than two, by which k-th powers at q the exponents are (Gauss's periods): the sums solve a polynomial in whole numbers,
+and at p the p-fold keeps each sum exactly when p is a k-th power at q, so the polynomial splits there exactly then
+(cubes at 7 to 43, fourth powers at 5 to 41, fifth powers at 11 to 41, every prime below 20,000 but one or two at which
+a root repeats). Such a law is told by a prime's place on one ring, its remainder, and every law a ring tells is one of
+these, which is Kronecker–Weber: a cubic whose discriminant is a square splits by the remainder at 7, 9, 13 or 19, and
+one whose discriminant is not by none of the rings up to 400. A law that does not commute is told by no ring. x³ − 2
+splits at p exactly when p is a norm a² + 27b² (all 4,784 primes 3k + 1 below 100,000; at 3k + 2 never), and 7, 13 and
+31 stand at one place on the ring of three, only 31 = 2² + 27 a norm. A thumb's norms, p = a² + nb², are a ring's law
+exactly at Euler's idoneal n, 11 the first that is not (n to 100, on the ring of 4n places); that p divides some a² + n
+is a ring's law at every n (R1776), and the thumb's square class does not decide it, 3 and 12 told and 27 not (R1787).
+So what a relation space needs to count the laws that commute is the turns, as for the quadratic (above); the rest ask
+how a prime is a norm, counted, and that is the Langlands program, open classically. That the three-member relations do
+not commute (below, R1792) is another matter and not this one. Classical: the periods (Gauss 1801), Kronecker–Weber
+(Kronecker 1853; Weber 1886), the density of each law (Chebotarev 1926), the idoneal numbers and x³ − 2 (Euler; Gauss;
+both in Cox 1989), the program (Langlands 1970); the reading is the series' (`runs/prime-share/beyond.py`).
+
+The checks are in `runs/prime-share/` (`check.py`, `no-share.py`, `horizon.py`, `nexus.py`, `two-nexus.py`,
+`orientation-two.py`, `two.py`, `three.py`, `turns.py`, `thumbs.py`), and the searches and counts in
+`plans/prime-share.md`. Only the first reading was searched for; the rest are readings of results the books have.
+
+**With three members and more.** What the primes ask for once there are more members than two: the renaming of the
+members as a turn, how far composition goes, and how a prime splits at three. The sign of a relation, which no read
+sees, is §6a's (R1798). That the cycle stays a pair's there, and why, is §5's ("With three members the cycle is still a
+pair's").
+
+*Three members have a nexus of their own* (R1791). With three members the renaming a to b to c is a turn, about the
+triple nexus, where with two the renaming a ↔ b is a mirror (§5). A renaming that prefers no member changes no norm, so
+it is the turn (½; ½, ½, ½), of norm 1: it carries a's leg to b's, b's to c's and c's to a's, three of it turn home
+round and six bring it home. In whole parts the nearest is (1; 1, 1, 1), all four parts alike as a = b in the pair's
+nexus, renaming the same way at norm 4 = 2·2. The primes ask for the half point too. In two members the farthest point
+from a whole relation, (½, ½), lies at norm ½, so a relation divided by another always leaves a shorter remainder; in
+four parts the farthest, (½, ½, ½, ½), lies at norm 1, and (1; 1, 1, 1) divided by 2 leaves none shorter (of 20,000
+random divisions, 2 fail in whole parts and none with the half points). About the renaming axis, a + b·u with u·u = −3,
+whole parts factor 4 two ways, 2·2 and (1 + u)(1 − u); with the half point, 1 + u is 2 times the renaming turn, and
+there is one way. With it the turns of norm 1 are 24, not 8, and every odd prime p is the norm of 24(p + 1) turns (all
+below 200), 3, 7 and 11 among them, which on the line come from no relation (above). And the renaming is a sixth turn,
+the turn the line lacks: three members hold both of the turns 3 needs, the quarter turn about a leg and the sixth about
+the renaming axis, where the line holds one (above, R1789; all 9,590 primes from 5 below 100,000). So the half point the
+primes ask for is the one the premises give. Classical: the Lipschitz and Hurwitz quaternions (Lipschitz 1886; Hurwitz
+1896, 1919) and Jacobi's count (Jacobi 1828); the reading, the renaming as a turn of norm 1 because it prefers no
+member, is the series' (`runs/pair-three-parties/half-point.py`).
+
+*Composition stops at eight* (R1792). Relations that compose keeping the norm have 1, 2, 4 or 8 parts and no other, and
+each doubling gives something up: on 2,000 random whole relations of each size, 4 parts no longer commute, 8 no longer
+bracket freely though x(xy) = (xx)y still holds, and at 16 the norm itself is lost, two relations of norm 2 composing to
+nothing. At eight the primes ask for half points again: whole octets have 16 turns of norm 1, and closed with one half
+point they have 240, the half points on 14 sets of four parts; whole octets fail to divide with a shorter remainder (184
+of 5,000 random divisions) and with the half points none fails; every odd prime p is the norm of 240(1 + p³) turns (all
+below 50), where four parts gave 24(p + 1). But there the renaming of the seven members, e_i to e_(i+1) in the triads
+e_i e_(i+1) = e_(i+3), keeps every composition and is no relation in it: it has order 7, and the 240 turns have orders
+1, 2, 3, 4 and 6 only (R1787), none of them carrying each e_i to e_(i+1). Classical: Hurwitz 1898 for the four sizes,
+the integral octaves (Dickson 1923, who counts three systems of them where there are seven, below; Coxeter 1946); the
+reading is the series' (`runs/pair-three-parties/eight.py`).
+
+*At eight the half points prefer a member* (R1793). The whole octets close to 240 turns of norm 1 in seven ways, and the
+renaming carries each to the next in one cycle, leaving none where it was; no two can be had together, and what all
+seven share is the all-alike half point (½, …, ½), at norm 2. The order the renaming leaves alone, the whole octets with
+that half point, has 16 turns of norm 1, and there division fails at the farthest points, as with whole quadruples: (1,
+1, 1, 1, 0, 0, 0, 0) by 2 leaves a remainder of norm 4. So at three members the premises give the half point and at
+eight they forbid it: the primes' clean order at eight is a choice of one member's way in seven. Classical: the integral
+octaves, seven of them about the whole octets (Coxeter 1946; Conway and Smith 2003); the reading is the series'
+(`runs/pair-three-parties/gap-eight.py`).
+
+*Why three* (R1794). Three is the one count of members at which the renaming of the members is a turn and the turns are
+relations. The renaming a to b to … to a, as a table on the legs, keeps the sense exactly when the count is odd (2 to 9
+members, by its determinant). The turns compose as relations, a sphere that keeps the norm, only where their free
+directions, n(n − 1)/2, match a composing sphere's, 0, 1 or 3, the 7 of eight parts left out because it does not
+bracket freely (above): at two members and three, and checked at three on 500 random whole quadruples, each a turn of
+the legs and composing as they compose. So three alone has a nexus the premises give (above): at two the renaming is a
+mirror, from four on the turns are not relations (the directions of four compose, §5, their turns do not), and at seven
+the renaming is no relation. As two alone keeps the stage under the handover (§5), three alone has the nexus as a turn.
+Three renamings bring every leg home and the relation turned round (above), as a full round about a leg does: the sign
+by which (a, b) and (−a, −b) are one ratio on the line (§5), kept by a turn and not seen by a read (§6a, R1798). This
+says why three in the series, not why space has three dimensions. Classical: the turns of three by their half angles
+(Rodrigues 1840), the quadruples and their product (Hamilton 1843), the composing sizes (Hurwitz 1898); the reading is
+the series' (`runs/pair-three-parties/why-three.py`).
+
+*How a prime splits at three members* (R1797). Every prime splits there. Up to a turn of norm 1 taken after it, each odd
+prime p is a norm in p + 1 ways (all below 50, out of its 24(p + 1) turns, above), and 2 in one way, which holds the
+three pairs' nexuses, (1; 1, 0, 0), (1; 0, 1, 0) and (1; 0, 0, 1): 2 comes from the nexus here as on the line (above).
+On the line 2 splits once, a prime 4k + 1 twice, a relation and its mirror, and a prime 4k + 3 not at all. The p + 1
+ways are the p + 1 classes of ratios by their remainders at p (above, "The same density at a prime"): taken at p, a
+three-member relation is a table of two rows and two columns, one of norm p sends every pair onto one line, and that
+line is a ratio at p, home and the horizon included; each way names one ratio and the ways name them all. A split prime
+is a turn of the three-member directions in whole numbers over p, keeping the norm and not mirroring, 12(p + 1) of them;
+(1; 1, 1, 0) turns the legs to (1/3, 2/3, 2/3), (2/3, 1/3, −2/3) and (−2/3, 2/3, −1/3). On the line a turn over p comes
+only at the primes 4k + 1. That a read tells such a turn apart is not shown. A norm factors one way once the order of
+its primes is chosen, and the other order gives other factors: (1; 1, 1, 0)(1; 2, 0, 0) = (−1; 3, 1, −2) is (−3/2; −1/2,
+1/2, −1/2) then (1/2; −3/2, 1/2, 3/2) with 3 first, and (−2; 0, 0, 1) then (0; −1, −1, 1) with 5 first (seven orders
+checked, from 3·5 to 13·5, each one way). That is reading in order (above, R1795), at three members; a whole number is
+not one way, every way of 3 dividing 3 itself. Classical: the primes of the three-member relations and their factoring
+in order (Hurwitz 1919: p + 1 for an odd p, one for 2, and one factoring for each order of the primes; Conway and Smith
+2003, not opened); the reading is the series' (`runs/pair-three-parties/primes.py`).
 
 ## 16. The ground checked
 

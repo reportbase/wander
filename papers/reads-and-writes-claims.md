@@ -100,7 +100,8 @@ Each row: the claim in brief, its kind, its check or source, how hard a "not fou
 where it is (§, and the paragraph's head as the map gives it). Three-letter codes are runs: the plan is
 `plans/xxx-plan.md`, the scripts `runs/xxx/`, and the record `papers/reads-and-writes-runs.md`; a G-number is a check
 of GEN. Part III's rows give a run's result in brief, and its kills are in the paper and the runs file. IDs run C0 to
-C16 by section, then CL for the Closing. The eight rows of §15a and three of §15's, on the swing, keep the C5 numbers they had while they stood in §5.
+C16 by section, then CL for the Closing. A row that has moved keeps the number
+it had: the eight of §15a and three of §15's, on the swing, are C5's, and the eighteen of §15b are C6a's.
 
 ### Opening
 
@@ -315,32 +316,14 @@ C16 by section, then CL for the Closing. The eight rows of §15a and three of §
 
 ### §6a. Whole numbers in the same terms
 
-C6a.17 to C6a.22 were C5.13 to C5.18 until 24 December 2026, when their passages moved from §5; the old numbers are not
-used again.
+C6a.2 to C6a.11, C6a.13 to C6a.15 and C6a.17 to C6a.21 are under §15b, where their passages have been since 26 December
+2026. C6a.17 to C6a.22 were C5.13 to C5.18 until 24 December 2026; the old numbers are not used again.
 
 | ID | Claim | Kind | Check or source | Searched | Rulings | Where |
 | --- | --- | --- | --- | --- | --- | --- |
 | C6a.1 | The composition forces K to be a whole number of 2 or more: a map of the relation space to itself that respects the composition is a K-fold, and the K-fold after the L-fold is the KL-fold. | classical | the circle's endomorphisms; exact in pairs on 33,744 cases | | R1796 | §6a "What the composition forces of K" |
-| C6a.2 | Ten classical results restated in the read's terms (factoring under relating, Euler's φ, Fermat's little theorem, Archimedes' polygons, reciprocity, Farey neighbours and others). | classical | `plans/calibrated-capacity.md` | | | §6a "Five classical results in these terms" |
-| C6a.3 | Packaging adds and the cycle multiplies: reads one inside another are a read of K₁K₂; in no order exactly when the parts share no factor. | exact | `runs/prime-share/packaging.py` | | R1795 | §6a "Packaging adds and the cycle multiplies" |
-| C6a.4 | A prime ratio is one relation that is not two composed, and its prime is a² + b². | exact | `runs/prime-share/check.py` | thin | R1775 | §6a "A prime ratio is one relation" |
-| C6a.5 | 3, 7, 11, … have no prime ratio because their ring of turnings holds no quarter turn. | exact | `runs/prime-share/no-share.py` | | R1776 | §6a "Why 3, 7, 11 have no prime ratio" |
-| C6a.6 | The quarter turn at a prime is the horizon. | exact | `runs/prime-share/horizon.py` | | R1777 | §6a "Why the quarter turn is the horizon" |
-| C6a.7 | The nexus is the eighth turn, and its norm is 2. | exact | `runs/prime-share/nexus.py` | | R1778 | §6a "Why the nexus is the eighth turn" |
-| C6a.8 | 2 comes from the nexus: at 2, −1 = 1 and every relation is its own mirror. | exact | `runs/prime-share/two-nexus.py` | | R1781 | §6a "Why 2 comes from the nexus" |
-| C6a.9 | At the prime 2 the orientation has nothing to hold (not at K = 2). | exact | `runs/prime-share/orientation-two.py` | | R1782 | §6a "Why the orientation has nothing to hold at 2" |
-| C6a.10 | 2 is a square at p = 8k ± 1 because the root of the nexus's norm is the eighth turn and its inverse added. | exact | `runs/prime-share/two.py` | | R1779 | §6a "Why 2 is a square at 8k ± 1" |
-| C6a.11 | 3 is not counted the way 2 is: it needs the sixth turn, which the line does not have. | limit | `runs/prime-share/three.py` | | R1789 | §6a "Why 3 is not counted the way 2 is" |
 | C6a.12 | There are four exact points because only the nexus is its own mirror up to a turn. | exact | `runs/prime-share/exact-points.py` | | R1785 | §6a "Why there are four exact points" |
-| C6a.13 | Which thumbs give exact points is set by the thumb's square class: four, six or two. | exact | `runs/prime-share/thumbs.py` | | R1787 | §6a "Which thumbs give exact points" |
-| C6a.14 | What a relation space needs to count each prime is that prime's turns; the quadratic laws come from the turns. | exact | `runs/prime-share/turns.py` | | R1790 | §6a "What a relation space needs to count each prime" |
-| C6a.15 | Past the quadratic the turns count every law that commutes; a law that does not commute is told by no ring. | limit | `runs/prime-share/beyond.py` | | R1799 | §6a "Past the quadratic" |
 | C6a.16 | The primes changed no premise: what changed is what the premises were seen to hold; they give no number (R1698). | limit | `runs/prime-guidepost/reproduce.sh` | | R1800 | §6a "What the primes changed" |
-| C6a.17 | At three members the renaming a → b → c is the turn (½; ½, ½, ½), a nexus at norm 1; with it division leaves a shorter remainder and turns factor one way. | exact | `runs/pair-three-parties/half-point.py` | | R1791 | §6a "Three members have a nexus of their own" |
-| C6a.18 | Composition keeping the norm stops at 1, 2, 4, 8 parts. | exact | `runs/pair-three-parties/eight.py` | | R1792 | §6a "Composition stops at eight" |
-| C6a.19 | At eight the half points cannot be had without preferring a member: seven ways, carried each to the next by the renaming. | limit | `runs/pair-three-parties/gap-eight.py` | | R1793 | §6a "At eight the half points prefer a member" |
-| C6a.20 | Three is the one count of members at which the renaming is a turn and the turns are relations. Not why space has three dimensions. | exact | `runs/pair-three-parties/why-three.py` | | R1794 | §6a "Why three" |
-| C6a.21 | At three members each odd prime p splits p + 1 ways, 2 one way. | exact | `runs/pair-three-parties/primes.py` | | R1797 | §6a "How a prime splits at three members" |
 | C6a.22 | The sign is no read's; it is the record's, two crossings of the join. | exact | `runs/unseen-sign/check.py` | | R1798 | §6a "The sign no read sees" |
 
 ### §7. Two points
@@ -519,6 +502,29 @@ used again.
 | C5.51 | If home is a wall and what comes from the thing stays on the side it fell and pulls, the wall tells the side and keeps the pushes added up (argued). Held by many small contacts, home follows as closely with one part in 100 lost each read as with none, and can go no farther than 1/λ² first steps with a share λ lost (computed). The crest of an ice sheet has nearly this, without a growing step or an answer that turns. | reading | `runs/what-pushes/check.py`, `plans/what-pushes.md`; the ice, Nereson and others 1998 | thin | R1861, R1859, R1846 | §15a "Home as a wall" |
 | C5.54 | A body pulled alike at any distance by a flat sheet goes 1, 3, 5, 7 from rest, its speed keeps the pulls added up, and the pull turns when it has passed. If the sheet leaves q of its speed at each passage it goes out q² as far after each, and a sheet going on evenly is the same as one at rest. One that moves by chance it follows (computed), off by about the third root of the spread far out (argued). It keeps no place of the K and has no separate reads, so it is no cycle. Stars and black holes passing through discs of gas are nearly this, but their pull grows with height. | exact | `runs/two-parts/check.py`, `plans/two-parts.md`; the mechanics classical; the loss, Vokrouhlický and Karas 1998 and Whitehead and others 2025 | thin | R1865, R1861, R1859, R1863 | §15a "A fall toward a sheet" |
 | C5.63 | Let home go one place whenever the thing is G places off, G a half or more. For a path with no jump home is never more than G places off and the record is the same at any pace. A home in a row of like hollows can go nowhere but the next while G is at most 1. What home is off by is (G² − G + 1/3)w² for a steady thing and (G² + (1 − G)²)w²/6 by chance, both the quantization loss w²/12 at G = ½; by chance an act leaves a whole bit only at G = 1, where home is least off for as many acts. A superconducting ring has G = 1 at R = 1.58 ξ, by the published law. | exact | `runs/gives-way/check.py`, `plans/gives-way.md` | none | R1862, R1866 | §15a "What gives way" |
+
+### §15b. The primes in the same terms
+
+| ID | Claim | Kind | Check or source | Searched | Rulings | Where |
+| --- | --- | --- | --- | --- | --- | --- |
+| C6a.2 | Ten classical results restated in the read's terms (factoring under relating, Euler's φ, Fermat's little theorem, Archimedes' polygons, reciprocity, Farey neighbours and others). | classical | `plans/calibrated-capacity.md` | | | §15b "Five classical results in these terms" |
+| C6a.3 | Packaging adds and the cycle multiplies: reads one inside another are a read of K₁K₂; in no order exactly when the parts share no factor. | exact | `runs/prime-share/packaging.py` | | R1795 | §15b "Packaging adds and the cycle multiplies" |
+| C6a.4 | A prime ratio is one relation that is not two composed, and its prime is a² + b². | exact | `runs/prime-share/check.py` | thin | R1775 | §15b "A prime ratio is one relation" |
+| C6a.5 | 3, 7, 11, … have no prime ratio because their ring of turnings holds no quarter turn. | exact | `runs/prime-share/no-share.py` | | R1776 | §15b "Why 3, 7, 11 have no prime ratio" |
+| C6a.6 | The quarter turn at a prime is the horizon. | exact | `runs/prime-share/horizon.py` | | R1777 | §15b "Why the quarter turn is the horizon" |
+| C6a.7 | The nexus is the eighth turn, and its norm is 2. | exact | `runs/prime-share/nexus.py` | | R1778 | §15b "Why the nexus is the eighth turn" |
+| C6a.8 | 2 comes from the nexus: at 2, −1 = 1 and every relation is its own mirror. | exact | `runs/prime-share/two-nexus.py` | | R1781 | §15b "Why 2 comes from the nexus" |
+| C6a.9 | At the prime 2 the orientation has nothing to hold (not at K = 2). | exact | `runs/prime-share/orientation-two.py` | | R1782 | §15b "Why the orientation has nothing to hold at 2" |
+| C6a.10 | 2 is a square at p = 8k ± 1 because the root of the nexus's norm is the eighth turn and its inverse added. | exact | `runs/prime-share/two.py` | | R1779 | §15b "Why 2 is a square at 8k ± 1" |
+| C6a.11 | 3 is not counted the way 2 is: it needs the sixth turn, which the line does not have. | limit | `runs/prime-share/three.py` | | R1789 | §15b "Why 3 is not counted the way 2 is" |
+| C6a.13 | Which thumbs give exact points is set by the thumb's square class: four, six or two. | exact | `runs/prime-share/thumbs.py` | | R1787 | §15b "Which thumbs give exact points" |
+| C6a.14 | What a relation space needs to count each prime is that prime's turns; the quadratic laws come from the turns. | exact | `runs/prime-share/turns.py` | | R1790 | §15b "What a relation space needs to count each prime" |
+| C6a.15 | Past the quadratic the turns count every law that commutes; a law that does not commute is told by no ring. | limit | `runs/prime-share/beyond.py` | | R1799 | §15b "Past the quadratic" |
+| C6a.17 | At three members the renaming a → b → c is the turn (½; ½, ½, ½), a nexus at norm 1; with it division leaves a shorter remainder and turns factor one way. | exact | `runs/pair-three-parties/half-point.py` | | R1791 | §15b "Three members have a nexus of their own" |
+| C6a.18 | Composition keeping the norm stops at 1, 2, 4, 8 parts. | exact | `runs/pair-three-parties/eight.py` | | R1792 | §15b "Composition stops at eight" |
+| C6a.19 | At eight the half points cannot be had without preferring a member: seven ways, carried each to the next by the renaming. | limit | `runs/pair-three-parties/gap-eight.py` | | R1793 | §15b "At eight the half points prefer a member" |
+| C6a.20 | Three is the one count of members at which the renaming is a turn and the turns are relations. Not why space has three dimensions. | exact | `runs/pair-three-parties/why-three.py` | | R1794 | §15b "Why three" |
+| C6a.21 | At three members each odd prime p splits p + 1 ways, 2 one way. | exact | `runs/pair-three-parties/primes.py` | | R1797 | §15b "How a prime splits at three members" |
 
 ### §16. The ground checked
 

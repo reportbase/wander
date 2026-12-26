@@ -45,7 +45,7 @@ concepts of the papers."):
 | --- | --- | --- |
 | What keeping a place is for (§5, R1867) | `keep-place.html` | yes: settled now and then; knocks over half a place; one large in 100 |
 | A spin's many rings (§13, R1839) | `many-rings.html` | yes: the phase let go |
-| Why some primes have a prime ratio and others none (§6a, R1776) | `prime-turn.html` | yes: a prime with no quarter turn. Turned half way, all come back |
+| Why some primes have a prime ratio and others none (§15b, R1776) | `prime-turn.html` | yes: a prime with no quarter turn. Turned half way, all come back |
 | What no read can tell of its facings (§2, R1807) | `count-facings.html` | yes: only the last read kept; a small K |
 | The straight line's stretch is there at every K (§3, "The stretch tells K") | `swing.html`, its single vantage | yes, seemingly: the view moved in, a small piece of the line held |
 | Four edges tell K, and the last is joined to the first at any count (§3, "Joined at any count") | `four-edges.html` | yes: steps even, or doubling; an edge moved by hand; the last only called next to the first |
