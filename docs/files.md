@@ -700,7 +700,11 @@ moved, set on the value, or left, at each step deeper; V1 held, V2 and V3 killed
 Boulder step"; predictions 480a441): the centre cycle with Boulder's 10 and 11 May storm, and Fredericksburg's 10
 October, taken out and the field joined; B1 and B2 killed the other way: the storm is all of Boulder's step above n*,
 which without it steps 0.763, not 1.073; the plan's line took the cycle's level after the storm as n*, and the cycle
-sits 0.6 to 1.1 above it. Script `byt12.py`, output `run12.txt`, reproduced by diff.
+sits 0.6 to 1.1 above it. Script `byt12.py`, output `run12.txt`, reproduced by diff. Run 12b (Tom: "Recompute n star";
+predictions 1843185): n* on run 12's field with and without the storm days, the field alone; N1 and N2 held: Boulder's
+n* without the storm steps 0.695, its centre cycle's 0.763 within 0.07 of it; the two days were most of n*, its leaves
+at depths 9 and 10 falling from 24 and 70 to 1 and 4, so n* there is a thin measure. Script `byt12b.py`, output
+`run12b.txt`, reproduced by diff.
 
 *`docs/keep-the-case.md` (24 Dec 2026, Tom: "yes, shorten the keep the case section").* The October text of `CLAUDE.md`'s
 "keep the case" section, moved word for word, with a list of what later rulings changed in it. `CLAUDE.md` keeps the

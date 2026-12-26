@@ -14088,6 +14088,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **BYT run 12b: n* without the storm** (26 Dec 2026; Tom: "Recompute n star"; predictions 1843185;
+  `plans/byt-plan.md`): N1 and N2 held. Without its 10 and 11 May storm, Boulder's n* steps 0.695 a tenth of the rate,
+  and its centre cycle's 0.763 is 0.068 above it: like with like, the cycle steps about as n* does. But the two days
+  were most of n*: without them it rises about a level at every rate, and its leaves at depths 9 and 10 over 95 days
+  fall from 24 and 70 to 1 and 4. So n* at these depths is a thin measure, set by a few events. Nothing in the paper
+  changes.
 - **R1810: a storm's climb back added to the rule** (26 Dec 2026; Tom: "yes"; `plans/written-levels.md`): CLAUDE.md's
   R1810 line and the full rule in `docs/rules.md` say that a depth over a span with a storm in it carries the storm as
   long as the cycle's climb back lasts, longer at a slower rate, so a step with the rate over such a span is never given

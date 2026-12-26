@@ -1,0 +1,8 @@
+BOU with    n* 1/1 9.592, 1/2 9.310, 1/3 9.145, 1/5 8.952, 1/10 8.733, 1/20 8.515, 1/30 8.388; slope 0.806; leaves at 6 to 13 1 1 4 24 70 222 704 1877
+BOU without n* 1/1 10.459, 1/2 10.286, 1/3 10.185, 1/5 10.057, 1/10 9.833, 1/20 9.583, 1/30 9.437; slope 0.695; leaves at 6 to 13 1 1 1 1 4 55 298 904
+FRD with    n* 1/1 10.298, 1/2 10.090, 1/3 9.962, 1/5 9.783, 1/10 9.540, 1/20 9.297, 1/30 9.155; slope 0.782; leaves at 6 to 13 1 1 1 3 13 90 437 1238
+FRD without n* 1/1 10.426, 1/2 10.242, 1/3 10.134, 1/5 9.998, 1/10 9.790, 1/20 9.582, 1/30 9.460; slope 0.657; leaves at 6 to 13 1 1 1 1 7 75 378 1099
+with as run 10: True
+BOU: centre cycle without the storm 0.763 against n* without it 0.695; difference +0.068
+FRD: centre cycle without the storm 0.970 against n* without it 0.657; difference +0.313
+N1 held N2 held
