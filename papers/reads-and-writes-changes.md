@@ -1718,3 +1718,7 @@ is left to physics there, and the third clause for the write stands as put in.*
 found: the inside polygon's ratio, squared, is the known loss of a phase told in even places, the polygon not drawn
 there; the outside polygon tied to the loss, and the two on either side of it, not found. C6.8's search is now thin, and
 `plans/assembly-claims.md` has its row. No claim, premise or ruling is moved.*
+
+*26 December 2026: R1875 added to §4 "Whether K is too small is physics' to say", after R1874 (Tom: "k must be found.
+discreteness would not be continuous if was not."; of the wording offered, "yes, record that K must be found in section 4").
+C4.37 is new. No premise is moved, and the first page is not changed.*

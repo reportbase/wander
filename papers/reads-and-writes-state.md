@@ -118,7 +118,8 @@ Each was looked for and is kept as a limit, not closed.
 - K's routes check consistency and give no number (R1802); a K named before its data predicts only by two routes
   physics does not already tie (R1805); any K works and nothing in a relation is a size (R1803). A
   read's K is the first count at which the fisheye next to home is too small to matter, and what matters is physics'
-  (R1870); in a cycle home's last step says it (R1871). How K is found is the paint's (R1874). How strong the squeeze is on a line is only the scale, and what
+  (R1870); in a cycle home's last step says it (R1871). That K must be found, for a read's places to pass for
+  continuous, follows from the stage (R1875), and how it is found is the paint's (R1874). How strong the squeeze is on a line is only the scale, and what
   it may be in the world is open (R1873).
 - Where two numbers tell how two things stand, as with quantum mechanics' amplitudes, the whole of it is not a
   relation space of this kind (R1837). All of a spin's states together are such a whole; with the phase held a and b
