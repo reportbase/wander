@@ -1,0 +1,21 @@
+1. The weight, per unit of s, twice (1 + s)^2 / (1 + s^2)^2 over 2 pi
+   it is 1 + cos 2 pi(p - 1/4): True
+   which is twice the read's own density told from the nexus, 2/(1 + t^2): True
+   the names swapped, s to 1/s, leave it as it is: True ; so its median from home to all b is still the nexus: True
+2. Which recombinations of a and b leave a weight as it is.  (a, b) goes to (x a + y b, z a + v b)
+   the even weight, 1/(a^2 + b^2):                      a whole line of them, one for every step 
+   two buckets, 1/(a + b)^2:                            a whole line of them, one for every step 
+   one place preferred, (a + b)^2/(a^2 + b^2)^2:        only these
+      as they stand  [(-1, 0, 0, -1), (1, 0, 0, 1)]
+      turned over    [(0, -1, -1, 0), (0, 1, 1, 0)]
+   that is, nothing done, and a and b swapped, each with both signs turned or not, which is the same place.  Neither takes the nexus to another place.
+3. The density seen from a centre, d of the way round from the nexus: 2 cos^2(pi(f - d)) cos^2(pi f), f from the centre
+   it is (cos pi(2f - d) + cos pi d)^2/2: True
+   so its peak is at f = d/2, half way between the centre and the nexus, and as high as 2 cos^4(pi d/2): [2.0, 1.8507, 1.4571, 0.9559, 0.5] at d = 0, 1/8, 1/4, 3/8, 1/2
+   at d = 1/2, the nexus across, it has two peaks alike, f = 1/4 and -1/4; the relation's own is 1 at the centre from every one
+4. K slots of equal weight, the centre in the middle of one.  How much of the ring the centre's own slot takes, times K (1 for the relation):
+   K =  2: 0.529 from the nexus  1.453 from home  1.471 from the nexus mirrored
+   K =  8: 0.502 from the nexus  1.103 from home  3.497 from the nexus mirrored
+   K = 16: 0.500 from the nexus  1.020 from home  5.484 from the nexus mirrored
+5. Half the weight on from the centre, against what lies across, half the ring on; the gap, in parts of the ring: -0.000 from the nexus  -0.204 from home  +0.204 from all b  +0.000 from the nexus mirrored
+6. The page's slots at 144 settings against these, farthest apart: 2.2e-14

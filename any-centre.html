@@ -96,10 +96,21 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   // changed", then "blue and red are irrelevant.   they are place holders for any two realtions.").  Every place is one
   // whole, a + b = 1, and its ratio is which place it is, so the places are a band of one height everywhere, and the
   // density, which is the read's alone, is a line clear of it with no colour under it.  No paint is drawn on this page.
+  //
+  // ONE PLACE PREFERRED (25 Dec 2026; Tom: "yes, add the preferred place to Any centre"; plans/claim-demos.md, section 13;
+  // runs/read-alone/preferred.py).  What is taken away is that places alike weigh alike: LEAN is how much of the even weight a
+  // place has, most at the nexus and none across from it.  It is the read's own density squared, told from the nexus, so no
+  // number is chosen; which place, and that law and not another, are.  The nexus because the names swapped then change
+  // nothing, so no name is preferred with it; it is a = b as ever, and no peak makes it so (R1752).  No recombination of a and
+  // b takes that place to another and keeps the weight, which is what preferred says; the two buckets have one for every step.
+  // The peak then stands half way between the centre and that place, and the K slots, still 1/K of the weight each and laid
+  // from the centre, are not one width on the ring and do not end at what lies across.
   var RULES = {
     turn: { u: function (f) { return Math.tan(Math.PI * f); }, f: function (u) { return Math.atan(u) / Math.PI; }, w: function (u) { return 1 / (1 + u * u); }, top: 1 },
     buckets: { u: function (f) { return 2 * f / (1 - 2 * f); }, f: function (u) { return u / (1 + u) / 2; }, w: function (u) { return 1 / ((1 + u) * (1 + u)); }, top: 4 }
   };
+  RULES.place = { u: RULES.turn.u, f: RULES.turn.f, w: RULES.turn.w, top: 2 };
+  var BEST = 0.25;
   var KS = [2, 3, 5, 8, 12, 16], N = 240;
   var state = { c: 0, K: 8, rule: 'turn', play: false };
   var css = function (v) { return getComputedStyle(document.documentElement).getPropertyValue(v).trim(); };
@@ -109,11 +120,22 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   // where the divider stands at a place, which is b's share, on the chord a + b = 1: |s|/(1 + |s|), s the place's share seen from home.  The buckets' rule has
   // no other side of home: past all b it begins again at all a.
   function share(p) { if (state.rule === 'buckets') return wrap(2 * p); var a = Math.abs(Math.cos(Math.PI * p)), b = Math.abs(Math.sin(Math.PI * p)); return b / (a + b); }
+  function leans() { return state.rule === 'place'; }
+  function lean(p) { return leans() ? 1 + Math.cos(2 * Math.PI * (p - BEST)) : 1; }
+  // the weight up to a place, once round being 1, and the place a weight comes to, by halving
+  function upTo(p) { return leans() ? p + Math.sin(2 * Math.PI * (p - BEST)) / (2 * Math.PI) : p; }
+  function back(m) { if (!leans()) return m; var lo = m - 0.2, hi = m + 0.2; for (var i = 0; i < 44; i++) { var q = (lo + hi) / 2; if (upTo(q) < m) lo = q; else hi = q; } return (lo + hi) / 2; }
+  function near(f) { return wrap(f + 0.5) - 0.5; }
+  // the density at f from the centre, per unit of the share seen from there; and f counted in weight, as the slots are
+  function dens(f) { return RULES[state.rule].w(RULES[state.rule].u(f)) * lean(state.c + f); }
+  function counted(f) { return leans() ? near(upTo(state.c + f) - upTo(state.c)) : f; }
   function piece(d, v) { var c = css(v); return '<path d="' + d + 'Z" fill="' + c + '" stroke="' + c + '" stroke-width="0.7"/>'; }
   function knob(x, y) { return '<circle cx="' + x + '" cy="' + y + '" r="9" fill="' + css('--panel') + '" stroke="' + css('--fg') + '" stroke-width="3"/>'; }
   // the K slots' edges, the centre always in the middle of a slot; with K odd one edge is at the join, with K even the
   // far slot lies across it
-  function edges() { var o = [], K = state.K; for (var j = 1; (j - 0.5) / K < 0.5 - 1e-9; j++) o.push(-(j - 0.5) / K, (j - 0.5) / K); if (K % 2) o.push(-0.5); return o.sort(function (a, b) { return a - b; }); }
+  function edges() { return leans() ? cuts().map(function (g) { return near(back(upTo(state.c) + g) - state.c); }).sort(function (a, b) { return a - b; }) : cuts(); }
+  // the same edges counted in weight, where they are even under every rule
+  function cuts() { var o = [], K = state.K; for (var j = 1; (j - 0.5) / K < 0.5 - 1e-9; j++) o.push(-(j - 0.5) / K, (j - 0.5) / K); if (K % 2) o.push(-0.5); return o.sort(function (a, b) { return a - b; }); }
 
   // THE NEXUS, a = b, is on either side of home, a quarter of the way round each way: one way of standing met twice, as
   // every other is here.  It is the divider at the middle of its bar, known with no density: the peak goes past it.
@@ -122,7 +144,7 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   function ring() {
     var R = RULES[state.rule], S = 400, m = 200, r0 = 78, thick = 34, tall = 66, o = [], i, ln = '';
     var at = function (p, r) { var a = -Math.PI / 2 + 2 * Math.PI * p; return f1(m + r * Math.cos(a)) + ' ' + f1(m + r * Math.sin(a)); };
-    var rad = function (f) { return r0 + thick + 8 + tall * R.w(R.u(Math.max(-0.4999, Math.min(0.4999, f)))) / R.top; };
+    var rad = function (f) { return r0 + thick + 8 + tall * dens(Math.max(-0.4999, Math.min(0.4999, f))) / R.top; };
     for (i = 0; i < N; i++) { var f = i / N - 0.5, g = (i + 1) / N - 0.5, k = 1 - share(state.c + (f + g) / 2), P = state.c + f, Q = state.c + g, rf = r0 + thick, mf = r0 + thick * k; ln += (i ? 'L' : 'M') + at(P, rad(f)) + (i === N - 1 ? 'L' + at(Q, rad(g)) : '');
       o.push(piece('M' + at(P, r0) + 'L' + at(P, mf) + 'L' + at(Q, mf) + 'L' + at(Q, r0), '--a'), piece('M' + at(P, mf) + 'L' + at(P, rf) + 'L' + at(Q, rf) + 'L' + at(Q, mf), '--b')); }
     edges().forEach(function (e) { var far = Math.abs(e) > 0.4999; if (!far) o.push('<path d="M' + at(state.c + e, r0 - 4) + 'L' + at(state.c + e, r0 + thick + 4) + '" stroke="' + css('--panel') + '" stroke-width="3.5"/><path d="M' + at(state.c + e, r0 + thick + 4) + 'L' + at(state.c + e, rad(e)) + '" stroke="' + css('--line') + '" stroke-width="1.5"/>'); });
@@ -137,7 +159,7 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   var LINE = { W: 560, H: 380, X: 3.6 };
   function line() {
     var R = RULES[state.rule], W = LINE.W, H = LINE.H, X = LINE.X, foot = H - 40, thick = 54, base = foot - thick - 10, high = base - 20, o = [], i, pts = '';
-    var px = function (u) { return W / 2 + u / X * (W / 2); }, py = function (u) { return base - high * R.w(u) / R.top; };
+    var px = function (u) { return W / 2 + u / X * (W / 2); }, py = function (u) { return base - high * (leans() ? dens(R.f(u)) : R.w(u)) / R.top; };
     var lo = Math.max(-0.5 + 1e-6, R.f(-X)), hi = Math.min(0.5 - 1e-6, R.f(X)); if (state.rule === 'buckets') lo = -0.5;
     for (i = 0; i < N; i++) { var f = lo + (hi - lo) * i / N, g = lo + (hi - lo) * (i + 1) / N, u = R.u(f), v = R.u(g), k = 1 - share(state.c + (f + g) / 2), X0 = f1(px(u)) + ' ', X1 = f1(px(v)) + ' ', top = foot - thick, mu = f1(foot - thick * k);
       o.push(piece('M' + X0 + foot + 'L' + X0 + mu + 'L' + X1 + mu + 'L' + X1 + foot, '--a'), piece('M' + X0 + mu + 'L' + X0 + top + 'L' + X1 + top + 'L' + X1 + mu, '--b'));
@@ -153,11 +175,12 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
 
   function even() {
     var W = $('even').parentNode.clientWidth < 560 ? 420 : 860, H = 102, x0 = 8, x1 = W - 8, o = [], i, px = function (f) { return x0 + (f + 0.5) * (x1 - x0); };
-    for (i = 0; i < N; i++) { var A = f1(px(i / N - 0.5)) + ' ', B = f1(px((i + 1) / N - 0.5)) + ' ', y = f1(14 + 54 * share(state.c + (i + 0.5) / N - 0.5));
+    for (i = 0; i < N; i++) { var A = f1(px(i / N - 0.5)) + ' ', B = f1(px((i + 1) / N - 0.5)) + ' ', y = f1(14 + 54 * share(leans() ? back(upTo(state.c) + (i + 0.5) / N - 0.5) : state.c + (i + 0.5) / N - 0.5));
       o.push(piece('M' + A + 68 + 'L' + A + y + 'L' + B + y + 'L' + B + 68, '--a'), piece('M' + A + y + 'L' + A + 14 + 'L' + B + 14 + 'L' + B + y, '--b')); }
-    edges().forEach(function (e) { if (Math.abs(e) < 0.4999) o.push('<path d="M' + f1(px(e)) + ' 10V72" stroke="' + css('--panel') + '" stroke-width="4"/>'); });
-    [x0, x1].forEach(function (x) { o.push('<path d="M' + x + ' 8V74" stroke="' + css('--join') + '" stroke-width="4" stroke-linecap="round"/>'); });
-    nexuses().forEach(function (e) { o.push(DIVIDER.nexus(px(e), 41, 9)); });
+    cuts().forEach(function (e) { if (Math.abs(e) < 0.4999) o.push('<path d="M' + f1(px(e)) + ' 10V72" stroke="' + css('--panel') + '" stroke-width="4"/>'); });
+    // what lies across the centre: at both ends, where half the weight lies either way, and else wherever it is in the count
+    var ac = counted(-0.5); (Math.abs(ac) > 0.499 ? [x0, x1] : [f1(px(ac))]).forEach(function (x) { o.push('<path d="M' + x + ' 8V74" stroke="' + css('--join') + '" stroke-width="4" stroke-linecap="round"/>'); });
+    nexuses().forEach(function (e) { o.push(DIVIDER.nexus(px(counted(e)), 41, 9)); });
     o.push('<path d="M' + W / 2 + ' 14V86" stroke="' + css('--fg') + '" stroke-width="3"/>' + knob(W / 2, 88));
     var svg = $('even'); svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.innerHTML = o.join('');
   }
@@ -174,6 +197,12 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   (function () { var el = $('pair'), on = false; el.addEventListener('pointerdown', function (e) { stop(); on = true; el.setPointerCapture(e.pointerId); divide(e); });
     el.addEventListener('pointermove', function (e) { if (on) divide(e); }); ['pointerup', 'pointercancel'].forEach(function (k) { el.addEventListener(k, function () { on = false; }); }); })();
 
+  // what is said of the figures to a reader who does not see them, under this rule
+  var SAID = { ring: 'The places on a ring, one place given more of the weight: the density a line outside it, its peak held half way back from the centre to that place, and K slots of one weight that are not one width',
+    line: 'The same read by distance from the centre: the peak off the centre unless the centre is at the preferred place, every slot the same area under the line',
+    even: 'The same read counted by slots: K even slots, what lies across the centre off their end' }, was = {};
+  function say() { Object.keys(SAID).forEach(function (id) { was[id] = was[id] || $(id).getAttribute('aria-label'); $(id).setAttribute('aria-label', leans() ? SAID[id] : was[id]); }); }
+
   function draw() { pair(); ring(); line(); even(); $('c').value = wrap(state.c); }
 
   // ── A DRAG KEEPS THE PLACE UNDER THE FINGER: on the ring the centre goes with it, on the other two the places do. ──
@@ -183,13 +212,13 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
     var u = (2 * x - 1) * LINE.X; if (state.rule === 'buckets') u = Math.max(-0.499, u); return -RULES[state.rule].f(u); }
   ['ring', 'line', 'even'].forEach(function (id) { var el = $(id), on = false, last = 0;
     el.addEventListener('pointerdown', function (e) { stop(); on = true; last = where(id, e); el.setPointerCapture(e.pointerId); });
-    el.addEventListener('pointermove', function (e) { if (!on) return; var n = where(id, e), step = n - last; if (id === 'ring') step -= Math.round(step); last = n; state.c = wrap(state.c + step); draw(); });
+    el.addEventListener('pointermove', function (e) { if (!on) return; var n = where(id, e), step = n - last; if (id === 'ring') step -= Math.round(step); last = n; state.c = wrap(id === 'even' ? back(upTo(state.c) + step) : state.c + step); draw(); });
     ['pointerup', 'pointercancel'].forEach(function (k) { el.addEventListener(k, function () { on = false; }); }); });
 
   var raf = 0;
   function halt() { cancelAnimationFrame(raf); }
   function stop() { halt(); if (state.play) { state.play = false; buttons(); } }
-  function next() { stop(); var from = state.c, to = from + 1 / state.K, t0 = 0; if (calm) { state.c = wrap(to); draw(); return; }
+  function next() { stop(); var from = state.c, to = back(upTo(from) + 1 / state.K), t0 = 0; if (calm) { state.c = wrap(to); draw(); return; }
     var tick = function (t) { t0 = t0 || t; var k = Math.min(1, (t - t0) / 600); state.c = wrap(from + (to - from) * k * k * (3 - 2 * k)); draw(); if (k < 1) raf = requestAnimationFrame(tick); }; raf = requestAnimationFrame(tick); }
   function play() { var t0 = 0, tick = function (t) { if (!state.play) return; state.c = wrap(state.c + (t0 ? Math.min(60, t - t0) : 0) / 12000); t0 = t; draw(); raf = requestAnimationFrame(tick); }; raf = requestAnimationFrame(tick); }
 
@@ -200,18 +229,19 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   }
   function buttons() {
     seg('segK', KS.map(function (v) { return [v, v]; }), function () { return state.K; }, function (v) { state.K = +v; });
-    seg('segR', [['turn', 'Relation'], ['buckets', 'Two buckets']], function () { return state.rule; }, function (v) { state.rule = v; });
-    $('bPlay').textContent = state.play ? 'Pause' : 'Play'; $('bPlay').setAttribute('aria-pressed', String(state.play));
+    seg('segR', [['turn', 'Relation'], ['buckets', 'Two buckets'], ['place', 'One place preferred']], function () { return state.rule; }, function (v) { state.rule = v; });
+    say(); $('bPlay').textContent = state.play ? 'Pause' : 'Play'; $('bPlay').setAttribute('aria-pressed', String(state.play));
   }
   $('bNext').onclick = next;
   $('bPlay').onclick = function () { if (state.play) { stop(); return; } halt(); state.play = true; buttons(); play(); };
   $('c').oninput = function () { var v = +this.value; stop(); halt(); state.c = v; draw(); };
   if (window.matchMedia) window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', draw);
   var rt = 0; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(draw, 120); });
-  // ?rule=buckets opens it on the two buckets, for the list of claims at the top of demos.html (25 Dec 2026)
-  if (new URLSearchParams(location.search).get('rule') === 'buckets') state.rule = 'buckets';
-  window.__centre = { state: state, share: share, rules: RULES, edges: edges };
-  buttons(); draw();
+  // ?rule=buckets and ?rule=place open it on those rules, and ?play=1 with the centre going round, for the list of claims at the top of
+  // demos.html (25 Dec 2026); where less motion is asked for it opens still
+  var ask = new URLSearchParams(location.search), rule = ask.get('rule'); if (rule === 'buckets' || rule === 'place') state.rule = rule;
+  window.__centre = { state: state, share: share, rules: RULES, edges: edges, dens: dens, draw: draw };
+  buttons(); draw(); if (ask.get('play') === '1' && !calm) $('bPlay').click();
 })();
 </script>
 </body>
