@@ -27,7 +27,7 @@ testing against, and it holds only as long as they are tested against and not ai
 
 | What | Premises | What the primes say | Ruling | Check |
 |---|---|---|---|---|
-| Whole numbers | forced: the K-folds of a relation are whole | agree | §6a, "What the composition forces of K" | §6a (33,744 cases) |
+| Whole numbers | put in, in saying a count K; between one whole K and the next no map keeps the composition | agree | R1879; §6a, "What the composition allows of K" | §6a (33,744 cases); `runs/read-alone/whole.py` |
 | Thumb 1 | forced: naming a as b turns t into 1/t, and only 1 stays put | agree: fractions factor one way, four exact points | R1761, R1785, R1787 | `runs/prime-share/exact-points.py`, `thumbs.py` |
 | Prime shares | forced: a prime share is one relation that is not two composed | agree: the Gaussian primes | R1775 | `runs/prime-share/check.py` |
 | Which primes split | forced: the quarter turn is the horizon, and a prime splits where its ring holds it, 4 \| p − 1 | agree | R1776, R1777 | `no-share.py`, `horizon.py` |

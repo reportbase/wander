@@ -1743,3 +1743,12 @@ cycle's or a way for it to predict something: the opening's "Where it stands", �
 "The tick's bound", §16 "The cycle's own claims" and the Closing's open questions. They now have K alone. The measured limits
 in §15 stand, as limits on a tick that physics puts in. C4.38 is new, C0.2 and C16.9 changed. No premise is moved, and the
 first page is not changed.*
+
+*26 December 2026: three places in Part I put right, by R1878, R1879 and R1880 (Tom: "yes, draft a wording for each of
+the three places"; "the cauchy is component of a large mechanism. it can't be pulled out as a stand alone part. it is
+the mechanism."; of the wordings, "yes"). §3 gains "The Cauchy is the read's mechanism, said as a weight", and there,
+in §5 "From the single vantage" and in the Closing the Cauchy comes with the ring and its steps, where the cycle
+repeating had made it; the chain names the two clauses of R1850 it had left out. §6a "What the composition forces of K"
+is "What the composition allows of K", a count K being put in, and "and make no jump" is put back. §5 "The ends and
+infinity" has home come with the orientation and not the chart. C3.25 and C5.67 are new, C5.19 and C6a.1 changed. No
+premise is moved.*

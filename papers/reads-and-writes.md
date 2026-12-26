@@ -1304,10 +1304,32 @@ edges, and at K = 2 the one edge is the nexus. The thumb needs the slots: nothin
 three are what a single vantage is, which is why they come together (R1703). The map needs both, and they need it:
 equal shares of the whole are laid about a unit, so many of them, and without the map the slots have no equal shares
 and the nexus no exchange to fix it. The pattern is §5's, a bit and its relation space each implying the other (R1645).
-Capacity alone does not make the map the Cauchy, since any density can be cut into K equal shares; the cycle repeating
-by the handover does, the kept slot laid over the whole again, and the Cauchy is the one map the same after it (§5;
-CBU; Chin, Jung and Markowsky 2019). That is §2's premise stated as the cycle's. The package is the reading of
+Capacity alone does not say which map, since any density can be cut into K equal shares. With a third possible the K
+places of every read have the Cauchy at any one K (§2; R1830, R1850). A pair with no third has it at every K, or by the
+cycle repeating with the handover, the kept slot laid over the whole again, the Cauchy being the one map the same after
+it (§5; CBU; Chin, Jung and Markowsky 2019). That is §2's premise stated as the cycle's. The package is the reading of
 classical quantization.
+
+**The Cauchy is the read's mechanism, said as a weight** (R1878; Tom: "the cauchy is component of a large mechanism. it
+can't be pulled out as a stand alone part. it is the mechanism."). The Cauchy is not one part of the read, made by
+another part. The ratio, the join, the K places, the steps, the nexus and what lies across come with it, all together
+and none first. Pulled out, as a curve on a line with two ends, no step leaves it as it was. Joined, and read as b/a,
+its steps are relations composed. It does not say which K, where home is, or what is kept.
+
+*What comes back from the weight.* Take the weight and nothing else, and make the two ends of its line one place. The
+moves that keep it, make no jump and turn nothing round are the steps along it, one for each share of the whole. That
+much is so of any law. What only the Cauchy has, from whatever home and by whatever thumb, is that its steps keep
+crossings, so that a place on it can be read as the ratio b/a. Counted from home by a thumb of 1, each step is then a
+relation composed, s to (s + t)/(1 − st). K of them, each a K-th of the way, end at the horizon at every K, and half
+the weight lies each side of the nexus. Of the normal law, the logistic and two buckets, tried beside it, none has
+steps that keep crossings, and that no other law's do is classical (§2, "Where the weight comes from"). With the join
+cut the steps go: a move of the open line that keeps the order and the weight below each place moves nothing, and that
+is so of every law with some weight all along (`runs/read-alone/whole.py`).
+
+*What it is not.* It is the read's mechanism and not the whole cycle's: K has to be found (§4; R1875), home comes with
+the orientation (§5; R1880), and keeping a place is the write's. §5a's mechanism is another, what drives a thumb. And
+saying it takes away nothing put in. That a third is possible, the K places, and that places alike weigh alike are put
+in as before (R1850, R1695). Leave out the last and the steps still stand, with no weight for them to keep.
 
 **The thumb ends at the nexus.** The single vantage gives neither member a size (§6), and its one reference is the
 thumb. Laid from home it ends at the nexus, a = b, s = 1, which is the stage's median (R1580, R1822): half the weight
@@ -2739,11 +2761,13 @@ transcendental call, the tie at an edge named (a value on an edge goes up), matc
 4 bits deeper in float64 than the arctangent, its depth the first steps' rounding carried (CBU run 3). The nexus's turn
 carries Bayes–Laplace's uniform prior to the posit's Pareto, and only the Cauchy survives the carry.
 
-**The ends and infinity.** In the ratio's chart home has the greatest density and the horizon none, and a write's old
-nexus lands on one of the two, on the horizon when the half next to home is kept and on home when the other is; the
-exchange swaps the two ends, so which is home is the chart's choice (on the chord both ends weigh 1 and the nexus 2).
-Through the pair a read of capacity K meets infinity, the last slot's far edge, reached in K equal steps and met again
-every cycle (R1648).
+**The ends and infinity.** With home written as 0, the ratio's chart gives home the greatest density and the horizon
+none, and a write's old nexus lands on one of the two, on the horizon when the half next to home is kept and on home
+when the other is. Which end is home comes with the orientation, the direction a read faces, and no chart chooses it
+(R1880, R1744). A chart chooses only which end is written as 0. In the ratio's chart the density is greatest there, and
+that does not make it home: on the chord the two ends weigh the same, 1 each, and the nexus 2. The exchange swaps how
+the ends are written, and moves no home. The relation space prefers neither end (R1739). Through the pair a read of
+capacity K meets infinity, the last slot's far edge, reached in K equal steps and met again every cycle (R1648).
 
 **The handover.** After a write keeps a half, that half is laid over the whole relation space again, a stretch and one
 of the two ways on (R1831). The focused half, from home to the nexus, is laid by s ↦ 2s/(1 − s²): home stays home and
@@ -3130,16 +3154,20 @@ marked for what it stands on.
   shown.
 - **The arithmetic** (shown, in whole numbers). A ring rolled along a row lands where it divides, which gives
   divisibility, the primes, the common measure and a number's digits.
-- **The map.** K equal shares need a map, and the cycle repeating makes it the Cauchy (R1702, R1686).
+- **The map.** K equal shares need a map, and the Cauchy comes with the ring and its steps, neither made by the other
+  (§3, "The Cauchy is the read's mechanism, said as a weight"; R1878). With a third possible the K places of every read
+  have it at any one K; a pair with no third has it at every K, or by the cycle repeating with the handover (§2; R1686,
+  R1702, R1830, R1850).
 
-So the Cauchy comes out of a premise about a vantage with the two things named next, and the arithmetic of whole
-numbers uses nothing more, *again* being already in the saying of them (R1716, R1834). The order is the reverse of the
-classical one: the ring first, from the capacity, and the whole numbers after. That they are had as the record of
-times round is the first conjecture above. The chain puts in what the vantage does not give: that a third is possible,
-and that the K places of every read are alike, one move taking each to its next, K steps ending at what lies across
-and K more coming home (§2; R1819, R1830). From these come that neither a nor b is preferred, which puts the thumb at
-1 (§2; R1761, R1763), and that a and b recombine linearly (R1686, R1741, R1742). The relation space is not put in,
-since the vantage has it (R1719).
+So the Cauchy comes with a premise about a vantage and the two things named next, and the arithmetic of whole numbers
+uses nothing more, *again* being already in the saying of them (R1716, R1834). The order is the reverse of the
+classical one: the ring first, from the capacity, and the whole numbers after. It is the order of the argument, and not
+of how one part is made by another (R1702, R1878). That the whole numbers are had as the record of times round is the
+first conjecture above. The chain puts in what the vantage does not give: that a third is possible, and that the K
+places of every read are alike, one move taking each to its next, K steps ending at what lies across and K more coming
+home, the steps taking what lies across along with the reads, and places alike weighing alike (§2; R1819, R1830,
+R1850). From these come that neither a nor b is preferred, which puts the thumb at 1 (§2; R1761, R1763), and that a and
+b recombine linearly (R1686, R1741, R1742). The relation space is not put in, since the vantage has it (R1719).
 
 Every piece is classical. The two derived together from one premise were searched for and not found, on a thin search
 (some thirty web searches, two papers read, no book). The nearest are the Cauchy as a Brownian particle's first exit
@@ -3515,18 +3543,22 @@ swapped is the paint: the relation space is the same in each (R1728).
 
 What a whole number and a fraction are in the terms of §2, §3 and §5. It stands last in Part I because it uses the
 join, and a reader can pass over it to Part II. How a ring rolled along a row gives divisibility and the primes is §5's
-("What the rings write", "The tie"); here the whole numbers come from the composition of ratios. The section takes what
-the composition forces of K, why there are four exact points, the sign no read sees, and what the primes changed. The
-primes themselves, with the classical results said in these terms, the density where size is taken at a prime and what
-changes with three members and more, are §15b's.
+("What the rings write", "The tie"); here the whole numbers are met in the composition of ratios. The section takes
+what the composition allows of K, why there are four exact points, the sign no read sees, and what the primes changed.
+The primes themselves, with the classical results said in these terms, the density where size is taken at a prime and
+what changes with three members and more, are §15b's.
 
-**What the composition forces of K.** Which K a read is laid in is not forced (§3), and the primes do not pick it (§4,
-R1796). That a throttle is a whole number is forced, and by the same two premises as the density and the pair (§2). A
-map of the relation space to itself that respects the composition is a relation composed with itself K times, K a whole
-number (classical: the circle's endomorphisms); under adding and under scaling any factor will do, and no count is
-singled out. So a discrete count comes out of a continuous composition, whether or not anything flows. The K-fold
-composed with the L-fold is the (K + L)-fold, and one after the other is the KL-fold: the whole numbers, with their sum
-and their product, are the throttles of a relation space (exact in pairs on 33,744 cases).
+**What the composition allows of K** (R1879). That there is a count K is put in, and so is that what lies across is one
+of the places (§2; R1830, R1841). Which K a read is laid in is the paint's (§4; R1874), and the primes do not pick it
+(§4, R1796). What the composition adds is that nothing between one whole K and the next will do. Up to a mirror, the
+only maps of the relation space to itself that keep the composition and make no jump are a relation composed with
+itself K times, with K whole (classical: the circle's endomorphisms; at K = 0 every place goes home). A factor between
+two whole ones tears the ring at the join, and misses there by a part of a round (`runs/read-alone/whole.py`); under
+adding and under scaling any factor will do, and no count is singled out. So a continuous composition singles out
+separate maps, one for each whole number, whether or not anything flows. Saying this uses the whole numbers already, so
+they do not come out of it (§5, "What a row takes"; R1834), and the composition stands on what the density and the pair
+stand on (§2). The K-fold composed with the L-fold is the (K + L)-fold, and one after the other is the KL-fold: the
+throttles of a relation space add and multiply as the whole numbers do (exact in pairs on 33,744 cases).
 
 The 1-fold holds nothing back and leaves nothing; the least that throttles is 2, the pair. The ratios that the K-fold
 sends to the join, home or the horizon, are the edges of K slots, and laying them exactly costs Euler's φ(K), the
@@ -6323,16 +6355,17 @@ configuration (§2; R1732, R1769).
 
 Then comes a chain from one premise, the single vantage (§5; R1716, R1719). Its finite capacity closes into a ring by
 the join, from inside, with no total and no N (R1704, R1711). The ring rolled along a row gives the arithmetic of whole
-numbers (§6a), and K equal shares of it, repeated, give the Cauchy. The order is the reverse of the classical one, which
-takes the circle as given or builds it from the whole numbers already had (R1717). The chain is not from nothing, and §5
-names what it puts in, a third possible and K places on every read (R1819, R1830). Every piece is classical; as an
-assembly and a derivation it is new, on a thin search (R1806).
+numbers (§5, §6a), and the Cauchy comes with its K places and their steps, all together and none first: it is the
+read's mechanism, said as a weight (§3; R1878). The order is the reverse of the classical one, which takes the circle
+as given or builds it from the whole numbers already had (R1717). The chain is not from nothing, and §5 names what it
+puts in, a third possible and K places on every read (R1819, R1830). Every piece is classical; as an assembly and a
+derivation it is new, on a thin search (R1806).
 
-The read has a mechanism besides (§5a; R1756): any a and b that something acts on alike, tied so that a + b = 1, a
-thumb driven by which way they tip to where they are level, and the ring of K counted in it, with no size known. The
-level sets the unit, for reading other things against a and b (R1758), and the nexus is where relation space and the
-physical world meet (R1765). Driving to level is not ours, but the assembly was not found, on a thin search. Neither
-the chain nor the mechanism gives a new number (R1698).
+There is a mechanism besides, for driving the thumb (§5a; R1756): any a and b that something acts on alike, tied so
+that a + b = 1, a thumb driven by which way they tip to where they are level, and the ring of K counted in it, with no
+size known. The level sets the unit, for reading other things against a and b (R1758), and the nexus is where relation
+space and the physical world meet (R1765). Driving to level is not ours, but the assembly was not found, on a thin
+search. Neither the chain nor the mechanism gives a new number (R1698).
 
 **One prediction, and small results.** One physical prediction is registered, Ω_m = 1/π, its derivation not accepted:
 0.3183 against Planck's 0.3153 ± 0.0073 (0.4σ) and DESI DR2's 0.2975 ± 0.0086 (2.4σ below). Against DESI and the CMB

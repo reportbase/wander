@@ -10643,6 +10643,39 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1880** (26 Dec 2026; Tom: "yes, draft a wording for each of the three places"; of the wording offered: "yes").
+  **Which end is home comes with the orientation, the direction a read faces, and no chart chooses it. A chart chooses
+  only which end is written as 0. In the ratio's chart the density is greatest there, and that does not make it home.
+  On the chord the two ends weigh the same. The exchange swaps how the ends are written, and moves no home. The
+  relation space prefers neither end.** The third of three places in *Reads and Writes* Part I where a line and a later
+  ruling did not agree. §5 "The ends and infinity" had it from R1648 that which end is home is the chart's choice,
+  where everywhere else the orientation gives it. Corrects that clause of R1648 and leaves the rest. On R1739, R1744,
+  R1770 and R1771. No premise moves. No new number (R1698).
+- **R1879** (26 Dec 2026; Tom: "yes, draft a wording for each of the three places"; of the wording offered: "yes").
+  **That there is a count K is put in, and so is that what lies across is one of the places. What the composition adds
+  is that nothing between one whole K and the next will do. Up to a mirror, the only maps of the relation space to
+  itself that keep the composition and make no jump are a relation composed with itself K times, with K whole. Saying
+  this uses the whole numbers already, so they do not come out of it.** The second of the three. §6a had a whole K as
+  "forced", where the first page puts a count K in and says the whole numbers do not follow. "And make no jump" was in
+  the plan the passage came from (`plans/calibrated-capacity.md`) and had been lost from the paper; without it the
+  statement is false. Classical: the circle's endomorphisms. In fractions, whole K keeps the composition at 2,000 pairs
+  of 2,000 and 3/2, 5/2 and 7/3 miss wherever a pair goes past the join (`runs/read-alone/whole.py`). Refines what §6a
+  said beside R1796; on R1830, R1834 and R1841. No premise moves. No new number (R1698).
+- **R1878** (26 Dec 2026; Tom, of a first wording by Claude, that the cycle is not what makes the map the Cauchy and
+  the K places of every read do: "the cauchy is component of a large mechanism. it can't be pulled out as a stand alone
+  part . it is the mechanism."; of the wording then offered: "yes"). **The Cauchy is not one part of the read, made by
+  another part. It is the read's mechanism, said as a weight. The ratio, the join, the K places, the steps, the nexus
+  and what lies across come with it, all together and none first. Pulled out, as a curve on a line with two ends, no
+  step leaves it as it was. Joined, and read as b/a, its steps are relations composed. It does not say which K, where
+  home is, or what is kept.** The first of the three. §3 and §5 had the cycle repeating make the map the Cauchy, a
+  pair's route, and the first wording put another part in its place. Checked: a law's weight with the ends of its line
+  joined has a step for each share of the whole, whatever the law, and of four laws tried only the Cauchy's steps keep
+  crossings; they are s to (s + t)/(1 − st), and K of them come to the horizon at K = 2 to 40; with the join cut, a
+  move that keeps the order and the weight below each place moves nothing (`runs/read-alone/whole.py`). That no other
+  law has such steps is classical. Two limits, told and not objected to: it is the read's mechanism and not the whole
+  cycle's, and nothing put in is saved, so that places alike weighed alike is still a clause (R1850) and the weight a
+  premise (R1695). A pair with no third needs every K, or the cycle repeating, as before. Extends R1702; on R1686,
+  R1706, R1756 and R1830. The reading was not searched for. No new number (R1698).
 - **R1877** (26 Dec 2026; Tom, of R1876's K: "is this the tick., that some people refer to,?"; told that K is not one: "they
   re can't be a tick, on our framing, its just a threshold small enough too not be noticed by the physics"; of the wording
   offered: "yes, record that there is no tick and correct the sections"). **There is no tick in this framing. What is read is
@@ -15611,6 +15644,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1873 recorded** (26 Dec 2026; Tom: "yes, record the squeeze ruling and make those additions"): *Reads and Writes* §3
   "The squeeze completes the stage", new, with IVG's result and the shorter proof in it, C3.23 and C3.24. The first page's
   "Left to physics" names when the next read comes, which IVG had found missing.
+- **R1878, R1879 and R1880 recorded** (26 Dec 2026; Tom: "yes"): *Reads and Writes* §3 gains "The Cauchy is the read's
+  mechanism, said as a weight", and the last lines of "Capacity, thumb and map, one package" and §5's chain and the
+  Closing no longer have one part make another; §6a's passage is "What the composition allows of K"; §5 "The ends and
+  infinity" has home from the orientation. C3.25 and C5.67 new, C5.19 and C6a.1 changed; the state page's 4b is gone,
+  all its places settled; both rules files, with R1648's and R1702's rules put right; the essays' corrections;
+  `runs/read-alone/whole.py` new.
 - **R1877 recorded** (26 Dec 2026; Tom: "yes, record that there is no tick and correct the sections"): *Reads and Writes* §4
   "Whether K is too small is physics' to say" has it as "There is no tick", after "What K is". The opening, §5 "One cycle,
   not a world of cycles", §15 "The tick's bound", §16 "The cycle's own claims" and the Closing's open questions no longer

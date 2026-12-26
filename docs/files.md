@@ -30,6 +30,14 @@ that keeps the K places alike. The fourth was killed at one number of twelve: tw
 better than said, since over one road they miss together (`after.txt`). `shows(co)` gives how far what lies across is
 off half way for a made-up pull; `follow(th)` is the first page's write after any row of places.
 
+*`runs/read-alone/whole.py`, the Cauchy as the read's mechanism, and which K keep the composition (26 Dec 2026, Tom:
+"it can't be pulled out as a stand alone part . it is the mechanism."; "yes").* The check of R1878 and R1879 (output
+`whole.txt`, under a second; §3 "The Cauchy is the read's mechanism, said as a weight", C3.25; §6a "What the
+composition allows of K", C6a.1). A law's weight and nothing else, its line's ends joined: whether its steps keep
+crossings, for four laws; the Cauchy's own step in fractions; the join cut, one place to each share, so that nothing
+moves; and a factor K on the way round, whole and between, as a map that keeps the composition. R1880, which end is
+home, needed no check.
+
 *`runs/read-alone/squeeze.py`, the squeeze that completes the stage (26 Dec 2026, Tom: "just see something that is needed
 to complete the stage."; "yes, record the squeeze ruling and make those additions").* The check of R1873 (output
 `squeeze.txt`, about 1 s; §3 "The squeeze completes the stage", C3.23, C3.24). The step on a line at strengths over, at and
