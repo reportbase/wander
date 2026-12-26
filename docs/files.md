@@ -7,12 +7,14 @@ doublings, under a line for what is too small to matter. `first(line)` is the on
 fisheye, or it stays put (`?line=0.01`), and then K stops. `?step=` is home's last step as a part of once round, `?go=0` begins at
 rest; `window.__fisheye` has `state`, `first`, `eye`, `matters`, `read` and `jump`. No text on it.
 
-*`plans/k-two-ways.md` and `runs/k-two-ways/check.py`, the two ways to K (26 Dec 2026, Tom: "yes, work out how the two ways to K
-stand").* Mathematics, and streams made for it. The fisheye next to home too small to matter (R1870) and places no wider than
-home's last step (R1862) are one rule: the first leaves open what matters, and the second fills it with the step's own
-fisheye, an eighth of the step's square for a small step. A share that stays put, or one that falls only as the step does,
-stops K, and a thing that holds still is then told no closer. Hits and misses (R1809) ask the same thing. Seven lines written
-first; two were killed on a number, K being whole, and are marked so. Ruled the same day (R1871; §5 "The two ways to K are one", C5.66).
+*`plans/k-two-ways.md` and `runs/k-two-ways/check.py`, the two ways to K (26 Dec 2026, Tom: "yes, work out how the two
+ways to K stand").* Mathematics, and streams made for it. The fisheye next to home too small to matter (R1870) and
+places no wider than home's last step (R1862) are one rule: the first leaves open what matters, and the second fills it
+with the step's own fisheye, an eighth of the step's square for a small step. A share that stays put, or one that falls
+only as the step does, stops K, and a thing that holds still is then told no closer. Holds and misses (§5a, R1809) ask
+nearly the same thing and part from it where the thing is between half a place and a whole one from home (put right the
+same day). How K is found is the paint's (R1874). Seven lines written first; two were killed on a number, K being whole,
+and are marked so. Ruled the same day (R1871; §5 "The two ways to K are one", C5.66).
 
 *`plans/ivg-plan.md`, `runs/ivg/ivg.py`, `after.py`, an invented gravity played on the stage (26 Dec 2026, Tom: "we
 could invent our own physics, just some arbitrary rules, it should be possible, because it's the paint, not the

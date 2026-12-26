@@ -1706,3 +1706,9 @@ when the next read comes too, which IVG found missing. No premise is moved.*
 *26 December 2026: §5's "The two ways to K are one" names the page that shows it, `fisheye.html` (Tom, asked whether to name
 the page in section 5: "yes"). One sentence, which says what the page shows. No claim is added or changed: the page shows
 C3.22 and C5.66, whose rows stand. The first page is not changed and nothing new is ruled.*
+
+*26 December 2026: R1874 added to §4 "Whether K is too small is physics' to say" (Tom: "how k is found is the paints
+concern."; of the wording offered, "yes, record the ruling and make the four edits"). §3 "K is when the fisheye stops
+mattering" and §5 "The two ways to K are one" now say that home's last step, where it says what matters, is on the paint's
+side. C4.17 is widened, and C3.22 and C5.66 point to it. No premise is moved, and the first page is not changed: which K holds
+is left to physics there, and the third clause for the write stands as put in.*

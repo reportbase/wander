@@ -10643,6 +10643,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1874** (26 Dec 2026; Tom, asked whether to add a sentence to §5a on how hits and misses stand to the other two ways
+  to K: "how k is found is the paints concern."; of the wording offered: "yes, record the ruling and make the four edits").
+  **How K is found is the paint's concern. The stage says what a read of K places holds and what it misses, at every K. It
+  says nothing of which K a read has, or how it came by it. The fisheye held against home's last step, holds and misses,
+  and a count handed over are all ways the paint can come to a K. How the fisheye next to home falls as K grows is still
+  the stage's; where it stops mattering is the paint's.** R1796 and R1810 had it that which K holds is the thing's; this
+  adds how it is come by. So which of the three ways a thing follows is not relation space's to say, and the sentence on
+  hits and misses is not written. R1871's sameness stands as arithmetic, and the first page's third clause for the write (R1862) stands as put
+  in beside the read. Refines R1796, R1810, R1870 and R1871. No premise moves. No new number (R1698).
 - **R1873** (26 Dec 2026; Tom: "there is kind of a forced squeezing here, when physics meets geometry, or the play is
   drawn on the stage."; "right, physics is left open ended in our framing, just see something that is needed to complete
   the stage."; of the wording offered: "yes, record the squeeze ruling and make those additions"). **The squeeze
@@ -15563,6 +15572,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1873 recorded** (26 Dec 2026; Tom: "yes, record the squeeze ruling and make those additions"): *Reads and Writes* §3
   "The squeeze completes the stage", new, with IVG's result and the shorter proof in it, C3.23 and C3.24. The first page's
   "Left to physics" names when the next read comes, which IVG had found missing.
+- **R1874 recorded** (26 Dec 2026; Tom: "yes, record the ruling and make the four edits"): *Reads and Writes* §4 "Whether K is
+  too small is physics' to say" has it; §3 "K is when the fisheye stops mattering" and §5 "The two ways to K are one" say that
+  home's last step is the paint's side; the state page's 4b is one shorter; and `plans/k-two-ways.md` is put right. It had said
+  that hits and misses ask the same thing as home's step. §5a's test is narrower, and the two part where the thing is between
+  half a place and a whole one from home.
 - **The two ways to K** (26 Dec 2026; Tom: "yes, work out how the two ways to K stand"; `plans/k-two-ways.md`,
   `runs/k-two-ways/check.py`; ruled the same day, R1871). R1870's K, the first at which the
   fisheye next to home is too small to matter, and the write's, places no wider than home's last step (R1862), are one rule

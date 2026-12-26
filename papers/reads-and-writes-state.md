@@ -118,7 +118,7 @@ Each was looked for and is kept as a limit, not closed.
 - K's routes check consistency and give no number (R1802); a K named before its data predicts only by two routes
   physics does not already tie (R1805); any K works and nothing in a relation is a size (R1803). A
   read's K is the first count at which the fisheye next to home is too small to matter, and what matters is physics'
-  (R1870); in a cycle home's last step says it (R1871). How strong the squeeze is on a line is only the scale, and what
+  (R1870); in a cycle home's last step says it (R1871). How K is found is the paint's (R1874). How strong the squeeze is on a line is only the scale, and what
   it may be in the world is open (R1873).
 - Where two numbers tell how two things stand, as with quantum mechanics' amplitudes, the whole of it is not a
   relation space of this kind (R1837). All of a spin's states together are such a whole; with the phase held a and b
@@ -175,8 +175,8 @@ Held, not ruled:
    timing found is long enough to tell, and the words found ("irregular", "non-periodic") lean against a clock
    (`plans/baf-plan.md`).
 4a. The words used two ways in Part I are all ruled (R1820 to R1823, R1825), and Parts II and III use them so.
-4b. Four places in Part I where a line and a later ruling, or two passages, do not say quite the same. Found on reading
-   Part I through (26 Dec 2026) and left as they stand:
+4b. Three places in Part I where a line and a later ruling, or two passages, do not say quite the same. Found on reading
+   Part I through (26 Dec 2026) and left as they stand (a fourth, on the ways K is found, is settled by R1874):
    - §5 "From the single vantage", *The map*: "the cycle repeating makes it the Cauchy". That is a pair's route (R1702).
      With a third possible the K places of every read do it at one K, with no cycle (R1830), and the two clauses this
      takes (R1850) are not named in the chain.
@@ -185,10 +185,6 @@ Held, not ruled:
      not follow (R1830, R1834).
    - §5 "The ends and infinity": which end is home is "the chart's choice" (R1648). Elsewhere the orientation gives home
      (R1744, R1770).
-   - K is found by hits and misses too (§5a "It calibrates itself"; §4, R1809), and no passage says how that stands to
-     home's last step (R1862) and the fisheye next to home (R1870), which are one rule since R1871. Worked out in
-     `plans/k-two-ways.md` (T6) and not ruled: a hit, home going only to a place beside it, is just when the clause cannot
-     be kept with K as it is, and a miss is when it can.
 
 ## Open questions
 
