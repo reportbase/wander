@@ -33,11 +33,13 @@ commit a paper or a book scan; give the file to a session instead.
   site turns away a script). Löwen 1976, "Vierdimensionale stabile Ebenen", *Geometriae Dedicata* 5, 239–294. *What they
   settle:* where it is proved that near a place the places are those of two reads side by side.
 
-- [ ] **A swing of our own**, if wanted. A wide one is what is left of SWB (its run 3 has been run). Two searches found no open
-  recording of a free swing that is wide, slow to die down and finely timed. A phone hung flat on two strings, let go as wide as
-  is safe and left alone for three minutes, with an app that saves its raw gyroscope (phyphox does), would be better than any
-  found. Export the file and give it to a session. *What it settles:* how much of a byte outlasts a wide swing
-  (`plans/swb-plan.md`).
+- [ ] **A swing of our own**, if wanted. A wide one is what is left of SWB, and its run 7 is written down and waiting
+  (`plans/swb-plan.md`, "Run 7, planned"). On the phone, open https://reportbase.github.io/wander/phone-swing.html. Hang the
+  phone flat in two loops of string, one round each end, tied so that it cannot slip out, half a metre of string or more,
+  over something soft. Press Record, draw it back as wide as is safe (60 to 80 degrees is best), let go without a push, and
+  leave it for two or three minutes. Do it three times on the same strings, press Save, and give the file to a session. If
+  one hit something, say which. *What it settles:* whether the last four crossings are enough to follow a wide swing as it
+  dies down.
 
 ## People to ask
 
