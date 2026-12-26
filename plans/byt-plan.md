@@ -1295,3 +1295,5 @@ n\* says little more than the leaves at those depths over the span, and should b
 **What it bears on, for Tom.** §4 gives Fredericksburg's centre step as "near what its times in a slot give (0.78)",
 which rests on 3 leaves at 9 and 13 at 10. Nothing in the paper compares Boulder's 0.76 with n\*. No change is offered
 to the paper here; if one is wanted, the 0.78 could carry its leaf count.
+
+**Left** (26 Dec 2026, Tom: "Leave the paper"): §4 keeps its 0.78 without a leaf count; the count stays in this record.
