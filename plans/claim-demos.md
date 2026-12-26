@@ -50,6 +50,7 @@ concepts of the papers."):
 | The straight line's stretch is there at every K (§3, "The stretch tells K") | `swing.html`, its single vantage | yes, seemingly: the view moved in, a small piece of the line held |
 | Four edges tell K, and the last is joined to the first at any count (§3, "Joined at any count") | `four-edges.html` | yes: steps even, or doubling; an edge moved by hand; the last only called next to the first |
 | What the handover does, and what it costs (§5, R1831, R1832, R1836) | `handover.html` | yes: the place only carried, not stretched; the thing going on |
+| K is the first count at which the fisheye next to home is too small to matter, and home's last step says what that is (§3, R1870; §5, "The two ways to K are one", R1871) | `fisheye.html` | yes: the line staying put, and K stops |
 | An endless drawing is joined at the horizon, with no length asked of it (§5, "The join is the horizon and home at once", "A paint on the stage") | `endless.html` | no: no drawing breaks it, however long, and no K |
 | The dual vantage knows a circle by its curve, a record of the single vantage's places a ring by its coming home (§6) | `two-vantages.html` | yes: the curve taken away |
 | The swelling, taken out of every place and added all the way round, falls to nothing as K grows and is never nothing (§6) | `all-round.html` | yes: a small K, where the places lap over at the join; one flat look, where no K helps |
@@ -471,3 +472,23 @@ page is unchanged; its descriptions say so.
 **What it does not show.** That the drawing matches at the join: the places are joined, and what lies on either side is as far apart as can be. How long the drawing is, or where along it one stands, which no read tells. Which K a thing should have (R1796, R1810). Going round is a record's; one read has all of it at once (R1814). The last place on each side holds an endless stretch of the drawing: it is held, and not resolved (R1648).
 
 **Checked, as it is now.** On the page, for every K from 2 to 60: every pixel of the drawing the same, and the same with the line straight or joined; moved 200 pixels along, the same pixels 200 along; the edges against tangent addition, off by no more than 2·10⁻¹⁴, and each of the 911 that fall in the window seen on the ruler. At K of 2, 3, 8, 18 and 60: the join after K steps, the far left next, home after 2K, and as many back. Through Smaller, Larger and Elsewhere, K and every pixel of the ruler as they were. Opened by itself, dragged, by keys, wheel and touch, the figure dragged, every button, the window made narrower, with motion turned down, light and dark, at 1040, 390 and 320 px, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 20. The fisheye next to home (`fisheye.html`)
+
+26 December. Tom, asked whether to build a page that shows the fisheye next to home and K coming from home's last step: "yes, build the fisheye page". The passages are §3's "K is when the fisheye stops mattering" (C3.22, R1870) and §5's "The two ways to K are one" (C5.66, R1871). No page showed either.
+
+**What it shows.** Three things, one above the other. The whole straight line, home in the middle, with the read's places along it. The places next to home, looked at closer, and home's last step above them; each is cut into two halves alike in weight, and what the outer half has over the inner is dark. That is the fisheye. And every count from 2 up with the fisheye it has next to home, a line across for what is too small to matter, what is over the line dark. K is the first count with none.
+
+**The swelling stays.** Tom, before: "the fish eye distortion is always present with the ring". So the whole line is always there and stays put, and its places swell as much at every K. The part looked at closer is marked on it. Nothing in the closer look is stretched, it is only larger, and the fisheye is said of the place next to home and of no other. In the lower figure it goes on down for ever and is never nothing.
+
+**One rule on the page.** `first(line)` is the least K whose fisheye next to home is no more than the line, and there is no other rule for K. Home's last step gives the line its own fisheye, or the line stays put.
+
+**A read.** The place the thing is in is kept, home goes to its middle, and the line goes to where that step says. As home goes there the kept place's two halves, unlike from the old home, come out alike, and by home's last step they are then the next read's two places beside home (T7 of `plans/k-two-ways.md`).
+
+**To take away.** Let the line stay put. K stops, at 4 for a tenth and 12 for a hundredth, each step is half a place, and a thing that holds still is told no closer. A line set by hand is R1870 by itself: say what is too small to matter, and K follows.
+
+**What is put in.** That what matters is held against home's own step, a comparison (R1862). How the halves are chosen, a choice of measure (R1870). The places here are as wide as the step at the most, with K the least that does, where `follow.html` has half the step for its example. When the thing jumps, and that it otherwise holds still.
+
+**What it does not show.** That a read sees its own fisheye: the drawing shows it, and of reads only a finer one tells it (R1804, R1872). That relation space gives K, or which K a thing should have: the step comes of how the thing moves. That any premise is saved. Anything in the world that does this (R1855). The lower figure goes by doublings both ways, so how much is dark there is to be read against the line and not as an amount.
+
+**Checked.** On the page: K at a tenth, a hundredth, a thousandth and a ten-thousandth is 4, 12, 36 and 112, as `runs/read-alone/matters.py` has it. For 20,000 steps the page's K is the least with places no wider than the step, none off. The fisheye is the two halves' own to 2 parts in 10¹⁶. For a thing that holds still K goes 2, 4, 8 and on to 2,048, doubling at each read; with a hundredth staying put it is 12 at each of eight reads, and each step half a place. Dragging both figures, both sliders, the keys, every button, touch, a phone's window at 390 and 320, a window made narrower, reduced motion, light and dark, and 26 seconds by itself, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
