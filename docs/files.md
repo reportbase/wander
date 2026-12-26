@@ -1,3 +1,10 @@
+*`papers/reads-and-writes.md` §5 and §15a (26 Dec 2026, Tom: "yes, cut section 5 and move those passages to Part III").*
+§5 had gone from 533 lines to 1,611 in three days (`plans/stock-take-5-dec-2026.md`). The eight passages on what in the
+world does a part of the write are §15a now, in Part III, and §5 keeps the write's rule, worked out. A new thing found in
+the world goes to §15a, with its claim row there; a new part of the rule goes to §5. What is said once at the head of each
+(streams made for it, no new number, paint) is not said again in a passage. A pointer to one of the eight as "§5" in a
+plan, an essay or a dated note is from before.
+
 *`all-round.html`, all the way round (26 Dec 2026, Tom: "can you create a 360 degree drawing that shows the beginning and ends of the drawing connecting and let the viewer pan the full 360. the viewer can only see about 1/3 of the image at a time. derive the k based on no fish eye distortion.").* `plans/claim-demos.md`, section 18; C6.8.
 The drawing is a strip L = 3W pixels long, W the window's width in the screen's own pixels, painted once for the size and laid round at f = L/2π. Everything in it comes round to where it began (whole numbers of waves, 36 arches), and what stands across the join is painted at both ends. The strip has `PAD` pixels of each end laid past the other, so that no piece has to be cut there.
 `none()` is the K from no fisheye: the first at which `swell(K)` = f(8K tan(π/4K) − 2π) is under 1. It follows the window's size until K is moved by hand (`st.auto`). The drawings are `PLAYS`, a painter each with the words the window is described by: `viaduct`, `street`, `planets`, `card`. The button (`#bPlay`; Tom, the same day: "just as a button to show different drawings or plays.") raises `st.play` and calls `size()`, which paints the strip again and touches nothing else. A painter is given (g, L, high, y0, f) and what `tools()` shares; it must come round at x = 1 to where it was at 0, draw what stands across the join with `round()`, and fill the strip well above and below the window, since one flat look sees more of it. Never let K or the places ask anything of a drawing.
@@ -567,7 +574,7 @@ same day as R1852.*
 
 *`plans/halving-world.md`, `runs/halving-world/check.py` (25 Dec 2026, Tom: "yes, look for something that takes steps
 like this").* A layer of rock that breaks at the middle of each piece keeps one of two sharply, act after act, with steps
-that halve; for a thing that moves, none found. Ruled (R1849; §5 "A layer that breaks").
+that halve; for a thing that moves, none found. Ruled (R1849; §15a "A layer that breaks").
 
 *`plans/one-step.md`, `runs/one-step/check.py` (25 Dec 2026, Tom: "yes, run the stock-take of the first page").* The
 first page read cold by a Claude new to it (`runs/carrying/check.py`, R1850, two of its findings): what holds, the weakest link (the write), ten smaller findings with a
