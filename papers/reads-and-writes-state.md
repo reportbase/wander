@@ -58,7 +58,7 @@ Before taking a number, check it is free: `grep -c '\*\*R1234\*\*' papers/serial
   evaluate and iterate on it."). The paper's "For the reader" says so at the top, and the claims page serves the
   evaluator. Every part's claims are on it: the opening's and
   Part I's 204 rows, Parts II and III's and the Closing's 130.
-- **Its last stock-take** is `plans/stock-take-4-dec-2026.md` (23 Dec 2026).
+- **Its last stock-take** is `plans/stock-take-5-dec-2026.md` (26 Dec 2026).
 
 ## What is put in
 

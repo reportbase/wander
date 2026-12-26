@@ -2160,6 +2160,15 @@ None is a result (R1698); only J has had repeated searches; seven wordings were 
 choice: search the chain and the mechanism more deeply, give the K and N separation a search, settle one set of words
 and keep new "not found" claims here. No new rule.
 
+**`plans/stock-take-5-dec-2026.md`** (26 Dec 2026; Tom: "yes, write the fifth stock-take"). What the 65 rulings after
+R1804 (R1805 to R1869) gained. What is put in is on one page and was tested clause by clause: several premises became
+results, by asking K places of every read and so by asking more, and five clauses that had been used unsaid are listed.
+That rests on the K note's argument, and what stays if it fails is named. The write's rule needs nothing of the thing's;
+nothing in the world does all of it. Still no number and no evidence for the cycle. The cost is §5, from 533 lines to
+1,611. Offered, Tom's choice: four lines of work to stop (the search for a thing that does the whole write, the depth of
+measured streams, more levels in our own model, WSC), then send the K note, then read §5 whole and cut it. No new rule,
+the paper unchanged.
+
 **`plans/stock-take-4-dec-2026.md`** (23 Dec 2026; Tom: "Stock take", of two options Claude offered). The fourth
 stock-take: what the 106 rulings after R1698 (R1699 to R1804) gained, sorted as the third was. Nothing offered as
 evidence for the cycle, R1698 kept; the premises fewer and named; the limits catalogued; candidate assemblies not found
