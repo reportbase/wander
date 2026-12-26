@@ -137,3 +137,105 @@ nest of cycles carries a shock in its criterion says nothing of whether a thing 
 
 **In the chain** (26 Dec 2026, Tom: "Update the chain"): `plans/written-levels.md`, the nineteenth update, steps 7 and 9;
 a sentence for §4 offered there, added the same day (Tom: "Add and record").
+
+## Run 2: why the law runs fast (planned 26 Dec 2026)
+
+Tom: "Work out why the law runs fast". Run 1 found every level coming back later than the mean field gives, 6% to 40%
+with each level to its own limit and 17% to 94% handed. The law takes a level's miss chance to be the composition
+law's, p = E[min(1, |S|·K_above/π)]: the lumping errors uniform and independent, and the slot's edge at a random place.
+Two things in the act could break that, and they are told apart here.
+
+**The lattice (worked first).** Above the parts, a level's input is the wrapped sum of the lumped values below it, so it
+lies on the lower level's grid, π/K below apart. Where the K's are small, as just after the shock, the errors are then
+neither even nor independent, and the edges are not at random places. Worked in fractions: with every level of 4·4 at
+K = 2, the parts' lumps are ±π/4, their sums of four wrap to −π/2 or 0, and at K = 2 both lump with the same error,
++π/4. Four such errors add to π, which wraps to nothing, so the top misses 0 times in 16 of the 16 inputs, against the
+law's 0.836. A level waiting on the grid below it climbs late, and the law knows no grid. Settled, the K's are large
+and not in whole ratios, so the grid hardly shows, as FKP found (the staircase a few percent above the law).
+
+**The spread.** The law follows each level's mean log₂ K; the run has 400 seeds, each its own path, and the top steps
+a whole +0.25 or −0.0625 an act. The miss chance is flat at 1 for small K and falls after, so a spread of paths can
+move the mean slower or faster than the mean path; which, and by how much, was not worked out.
+
+**The test** (`runs/shn/shn2.py`; 4,000 acts settled, 3,000 after the shock, 400 seeds; the five nests and two modes of
+run 1). Three arms on the same shock, and one tally:
+- **A, the act**, as run 1 (`shock()`, a new seed).
+- **B, the law with each seed's noise**: each group's miss drawn with the law's p at that seed's own K and K above, and
+  the whole's with the law's w. The spread kept, the grid taken away.
+- **D, the act dithered**: each value lumped as lump(x + δ) − δ, δ even over one place and new for every value and act
+  (subtractive dither, classical: Roberts 1962; Schuchman 1964), which makes the errors even and independent of the
+  input. The act's own noise kept, the grid taken away.
+- **The tally**: in arm A, over acts 0 to 100 after the shock, each level's misses against the law's p summed over the
+  same groups at the same K and K above.
+
+## Predictions, run 2
+
+- **G1 (the worked case).** The act at fixed K, every level of 4·4 at 2: the top misses 0 in 400,000 draws (worked in
+  fractions; edges a symmetry fixes, R1644, could give ties in floating point, and then the count is said).
+- **G2 (the grid lowers the miss chance).** In arm A's tally the levels above the parts miss less often than the law
+  gives at the same K's, at every nest, the parts' own level within 10% of it (the line a choice).
+- **G3 (without the grid, the law).** With each level to its own limit, arms B and D bring every level back within 10%
+  of the law's T90 (the line a choice; run 1's gaps were 6% to 40%).
+- **G4 (the handed mode too).** Arms B and D bring the parts back within 15% of the law's time in the handed mode (the
+  line a choice; run 1's gaps there were up to 94%).
+- **G5 (the act as in run 1).** Arm A's T90s are within 10% of run 1's at every level (the line a choice: a new seed and
+  a shorter settling).
+
+**Kills.** G2: the grid does not lower the miss chance after the shock. G3 or G4 with B outside and D inside: the spread
+matters. G3 or G4 with D outside: something in the act other than the grid and the spread.
+
+**What it cannot show.** The series' own model, as run 1. Dither is put in to take the grid away and is not proposed for
+the cycle. Why the run is slow says nothing of a thing (R1809).
+
+## Run 2 (26 Dec 2026)
+
+`python3 -I -u runs/shn/shn2.py > runs/shn/run2.txt` (13 minutes; plan a677945 and script pushed before the run), reproduced by diff.
+**G1, G2, G3 and G5 held; G4 was killed, by arm B at one nest. The law runs fast because of the grid. Above the parts,
+each level's input lies on the grid of the level below, and while the K's are small the lumping errors are neither even
+nor independent. Then a level misses less often than the law gives at the same K's, and climbs late. Take the grid
+away, by drawing the law's own miss chance at each seed's K's (B) or by dithering the act (D), and every level comes
+back with the law.**
+
+| nest | T90 over the law's, own limit: A (the act) | B | D | tally: levels above the parts, misses over the law's |
+| --- | --- | --- | --- | --- |
+| 4·4 | 1.13 to 1.25 | 1.08 | 1.02 to 1.04 | 0.840 |
+| 4³ | 1.11 to 1.25 | 0.99 to 1.02 | 0.99 to 1.02 | 0.79 to 0.92 |
+| 2⁴ | 1.07 to 1.31 | 0.92 to 0.99 | 0.94 to 0.97 | 0.73 to 0.93 |
+| 2⁶ | 1.07 to 1.31 | 0.91 to 1.02 | 0.91 to 1.01 | 0.64 to 0.89 |
+| 2⁸ | 1.22 to 1.40 | 1.01 to 1.06 | 0.98 to 1.02 | 0.58 to 0.83 |
+
+- **G1 held.** With every level of 4·4 at K = 2 the top missed 0 times in 400,000 draws, as worked in fractions (the
+  law: 0.836). The inputs above the parts were −π/2 and 0 alone. No ties flipped in floating point.
+- **G2 held.** Over acts 0 to 100 after the shock, each to its own limit, the parts' own level missed 0.96 to 1.01 of the
+  law's chance, and every level above them missed 0.58 to 0.92 of it, least in the middle of the deep nests.
+- **G3 held.** With each level to its own limit, B brought every level back within 9% of the law's T90 and D within 9%;
+  the act, A, came back 7% to 40% late, as in run 1.
+- **G4 killed.** In the handed mode D brought the parts back within 6% of the law's time at every nest, and B within 6%
+  at four. At 2⁴, B's parts came back in 552 acts against the law's 461 (1.20; the line was 15%). The plan said a
+  kill with B outside and D inside would mean the spread matters. At the same nest B's every T90 was within 6% of the
+  law's and its criterion back within 3%, while its parts' "back" (within 0.15 for 300 acts) came late. Whether that is
+  the spread or the measure's own noise on one nest of 400 seeds was not settled. A new run with its own prediction would
+  settle it, more seeds or several draws of B.
+- **G5 held.** Arm A's T90s were within 10% of run 1's at every level, in both modes.
+
+**Seen after, not predicted.**
+- *The handed mode's T90s are the grid's too.* There A's T90s ran 17% to 97% over the law's, most at the top of the deep
+  nests; B's and D's were within 9%.
+- *The grid also raises where the levels settle.* Settled, each to its own limit, the act's parts sat 0.11 to 0.25 in
+  log₂ K above D's (8% to 19% in K), and D's 0.11 to 0.21 above the law's. B's settled with D's. So FKP's "a few percent
+  above the law at each level" is two things of about the same size: the grid, and the noise of single acts, which B
+  and D both keep. It is not the staircase's own rule.
+- *The handed mode's parts back hardly moved.* A's parts came back 0.97 to 1.12 of the law's time; the criterion's
+  slow climb sets that time, and the grid adds little to it.
+
+**What it shows.** The mean-field law assumes each level's lumping errors are even, independent and fall at random
+against the edges of the level above. In the nest they are not: a level's input is the wrapped sum of the lumped values
+below it, so it sits on that level's grid. Where the K's are small, after a shock, the grid lines up with the edges and
+the errors pile up together. At every level at K = 2 in 4·4 the four errors are all +π/4, add to a whole π, and wrap to
+nothing: the top cannot miss. A level then climbs only as fast as the grid below it fills in, and the deeper the nest
+the more levels wait. Dither takes the grid away and the law is had back. The spread of the seeds' paths, which the law
+also leaves out, moved the times by under a tenth here, with one measure at one nest unsettled (G4).
+
+**What it is not.** The series' own model. Dither is put in to take the grid away and is not proposed for the cycle;
+that a lumped sum sits on its grid is classical in quantization (Widrow 1956; Sripad and Snyder 1977, on when the
+errors are even and independent; Schuchman 1964, dither). That the nest climbs late says nothing of a thing (R1809).

@@ -1,0 +1,52 @@
+Part 1 (G1): the act at fixed K, every level of 4x4 at 2, 400,000 draws
+  the top missed 0 times; the inputs above the parts, in turns of pi: -0.5, 0
+Part 2: run 1's shock; q 0.2, the whole's K 8; 400 seeds; settled 4000 acts, followed 3000; arms A (the act), B (the law, each seed's noise), D (the act dithered), and the law
+  4x4         level law: settled log2 K [5.44, 4.21] whole 0.259; T90 [89, 51]; parts over +0.00, back 89
+  4x4         level A  : settled log2 K [5.66, 4.37] whole 0.253; T90 [101, 64]; parts over +0.08, back 101
+  4x4         level B  : settled log2 K [5.57, 4.29] whole 0.255; T90 [96, 55]; parts over +0.05, back 96
+  4x4         level D  : settled log2 K [5.55, 4.28] whole 0.259; T90 [91, 53]; parts over +0.05, back 91
+  4x4         whole law: settled log2 K [5.99, 4.49] whole 0.200; T90 [50, 34]; parts over +1.92, back 359; q_h lowest 0.0394, back 302
+  4x4         whole A  : settled log2 K [6.21, 4.65] whole 0.200; T90 [59, 44]; parts over +2.19, back 396; q_h lowest 0.0272, back 347
+  4x4         whole B  : settled log2 K [6.15, 4.58] whole 0.200; T90 [52, 36]; parts over +1.85, back 379; q_h lowest 0.0363, back 307
+  4x4         whole D  : settled log2 K [6.15, 4.60] whole 0.200; T90 [53, 36]; parts over +1.84, back 362; q_h lowest 0.0387, back 308
+  4x4x4       level law: settled log2 K [6.68, 5.44, 4.21] whole 0.296; T90 [122, 89, 51]; parts over +0.00, back 122
+  4x4x4       level A  : settled log2 K [6.92, 5.67, 4.37] whole 0.285; T90 [136, 102, 64]; parts over +0.04, back 136
+  4x4x4       level B  : settled log2 K [6.81, 5.56, 4.29] whole 0.289; T90 [123, 88, 52]; parts over +0.05, back 123
+  4x4x4       level D  : settled log2 K [6.80, 5.56, 4.28] whole 0.292; T90 [121, 91, 51]; parts over +0.05, back 121
+  4x4x4       whole law: settled log2 K [7.70, 6.14, 4.56] whole 0.200; T90 [66, 51, 35]; parts over +3.39, back 439; q_h lowest 0.0191, back 367
+  4x4x4       whole A  : settled log2 K [7.94, 6.36, 4.73] whole 0.200; T90 [77, 62, 46]; parts over +3.75, back 478; q_h lowest 0.0121, back 409
+  4x4x4       whole B  : settled log2 K [7.90, 6.29, 4.66] whole 0.200; T90 [69, 53, 37]; parts over +3.24, back 448; q_h lowest 0.0181, back 376
+  4x4x4       whole D  : settled log2 K [7.88, 6.29, 4.67] whole 0.200; T90 [69, 53, 37]; parts over +3.24, back 448; q_h lowest 0.0192, back 373
+  2x2x2x2     level law: settled log2 K [5.96, 5.23, 4.49, 3.75] whole 0.313; T90 [152, 124, 88, 54]; parts over +0.00, back 152
+  2x2x2x2     level A  : settled log2 K [6.36, 5.59, 4.78, 3.93] whole 0.301; T90 [179, 152, 115, 58]; parts over +0.04, back 179
+  2x2x2x2     level B  : settled log2 K [6.15, 5.39, 4.61, 3.80] whole 0.304; T90 [143, 114, 87, 50]; parts over +0.05, back 143
+  2x2x2x2     level D  : settled log2 K [6.14, 5.38, 4.60, 3.80] whole 0.309; T90 [148, 117, 83, 51]; parts over +0.05, back 148
+  2x2x2x2     whole law: settled log2 K [7.37, 6.28, 5.19, 4.13] whole 0.200; T90 [77, 63, 49, 34]; parts over +4.14, back 461; q_h lowest 0.0170, back 378
+  2x2x2x2     whole A  : settled log2 K [7.80, 6.67, 5.52, 4.32] whole 0.200; T90 [96, 83, 68, 52]; parts over +4.94, back 517; q_h lowest 0.0077, back 450
+  2x2x2x2     whole B  : settled log2 K [7.65, 6.52, 5.37, 4.19] whole 0.200; T90 [81, 66, 51, 35]; parts over +4.04, back 552; q_h lowest 0.0153, back 386
+  2x2x2x2     whole D  : settled log2 K [7.64, 6.51, 5.37, 4.20] whole 0.200; T90 [81, 66, 51, 35]; parts over +3.90, back 478; q_h lowest 0.0167, back 385
+  2x2x2x2x2x2 level law: settled log2 K [7.43, 6.69, 5.96, 5.23, 4.49, 3.75] whole 0.338; T90 [209, 180, 152, 124, 88, 54]; parts over +0.00, back 209
+  2x2x2x2x2x2 level A  : settled log2 K [7.88, 7.13, 6.36, 5.58, 4.77, 3.92] whole 0.323; T90 [255, 226, 198, 155, 115, 58]; parts over +0.05, back 255
+  2x2x2x2x2x2 level B  : settled log2 K [7.64, 6.89, 6.14, 5.38, 4.60, 3.80] whole 0.327; T90 [209, 184, 151, 121, 86, 49]; parts over +0.07, back 209
+  2x2x2x2x2x2 level D  : settled log2 K [7.63, 6.88, 6.13, 5.37, 4.60, 3.80] whole 0.330; T90 [211, 181, 151, 116, 84, 49]; parts over +0.05, back 211
+  2x2x2x2x2x2 whole law: settled log2 K [9.63, 8.53, 7.42, 6.31, 5.23, 4.13] whole 0.200; T90 [104, 91, 77, 63, 49, 34]; parts over +6.68, back 635; q_h lowest 0.0066, back 447
+  2x2x2x2x2x2 whole A  : settled log2 K [10.10, 8.98, 7.86, 6.72, 5.55, 4.34] whole 0.200; T90 [134, 121, 107, 93, 78, 61]; parts over +6.72, back 618; q_h lowest 0.0051, back 485
+  2x2x2x2x2x2 whole B  : settled log2 K [9.99, 8.86, 7.72, 6.57, 5.40, 4.20] whole 0.200; T90 [108, 94, 80, 66, 51, 35]; parts over +6.23, back 662; q_h lowest 0.0069, back 448
+  2x2x2x2x2x2 whole D  : settled log2 K [9.95, 8.83, 7.70, 6.56, 5.40, 4.22] whole 0.200; T90 [108, 94, 80, 66, 51, 35]; parts over +6.22, back 594; q_h lowest 0.0075, back 448
+  2x2x2x2x2x2x2x2 level law: settled log2 K [8.91, 8.17, 7.43, 6.69, 5.96, 5.23, 4.49, 3.75] whole 0.350; T90 [267, 239, 209, 180, 152, 124, 88, 54]; parts over +0.00, back 267
+  2x2x2x2x2x2x2x2 level A  : settled log2 K [9.37, 8.63, 7.88, 7.13, 6.37, 5.59, 4.78, 3.92] whole 0.332; T90 [325, 297, 270, 242, 213, 166, 117, 68]; parts over +0.03, back 325
+  2x2x2x2x2x2x2x2 level B  : settled log2 K [9.15, 8.40, 7.66, 6.91, 6.16, 5.39, 4.61, 3.81] whole 0.333; T90 [274, 244, 216, 188, 156, 125, 92, 57]; parts over +0.02, back 274
+  2x2x2x2x2x2x2x2 level D  : settled log2 K [9.12, 8.37, 7.63, 6.88, 6.13, 5.38, 4.60, 3.80] whole 0.340; T90 [266, 237, 207, 178, 153, 122, 90, 54]; parts over +0.04, back 266
+  2x2x2x2x2x2x2x2 whole law: settled log2 K [11.86, 10.75, 9.65, 8.54, 7.43, 6.33, 5.23, 4.13] whole 0.200; T90 [132, 118, 104, 90, 76, 63, 48, 34]; parts over +7.95, back 748; q_h lowest 0.0050, back 474
+  2x2x2x2x2x2x2x2 whole A  : settled log2 K [12.35, 11.24, 10.12, 9.00, 7.87, 6.72, 5.55, 4.33] whole 0.200; T90 [170, 157, 143, 130, 116, 101, 86, 67]; parts over +7.30, back 740; q_h lowest 0.0050, back 505
+  2x2x2x2x2x2x2x2 whole B  : settled log2 K [12.24, 11.12, 9.99, 8.86, 7.72, 6.57, 5.40, 4.21] whole 0.200; T90 [136, 122, 108, 94, 80, 65, 51, 35]; parts over +7.30, back 763; q_h lowest 0.0051, back 466
+  2x2x2x2x2x2x2x2 whole D  : settled log2 K [12.21, 11.09, 9.97, 8.84, 7.71, 6.57, 5.41, 4.22] whole 0.200; T90 [136, 122, 108, 95, 81, 66, 52, 36]; parts over +7.39, back 779; q_h lowest 0.0052, back 473
+Tally, arm A, each to its own limit, acts 0-100 after the shock: misses over the law's at the same K's, parts first
+  4x4         1.010, 0.840
+  4x4x4       1.009, 0.916, 0.790
+  2x2x2x2     0.972, 0.806, 0.731, 0.927
+  2x2x2x2x2x2 0.962, 0.790, 0.638, 0.666, 0.669, 0.888
+  2x2x2x2x2x2x2x2 0.965, 0.790, 0.661, 0.612, 0.582, 0.600, 0.666, 0.826
+  own limit, T90 over the law's, by level (parts first): 4x4 1.13,1.25/1.08,1.08/1.02,1.04; 4x4x4 1.11,1.15,1.25/1.01,0.99,1.02/0.99,1.02,1.00; 2x2x2x2 1.18,1.23,1.31,1.07/0.94,0.92,0.99,0.93/0.97,0.94,0.94,0.94; 2x2x2x2x2x2 1.22,1.26,1.30,1.25,1.31,1.07/1.00,1.02,0.99,0.98,0.98,0.91/1.01,1.01,0.99,0.94,0.95,0.91; 2x2x2x2x2x2x2x2 1.22,1.24,1.29,1.34,1.40,1.34,1.33,1.26/1.03,1.02,1.03,1.04,1.03,1.01,1.05,1.06/1.00,0.99,0.99,0.99,1.01,0.98,1.02,1.00  (A/B/D)
+  handed, parts back over the law's: 4x4 1.10/1.06/1.01; 4x4x4 1.09/1.02/1.02; 2x2x2x2 1.12/1.20/1.04; 2x2x2x2x2x2 0.97/1.04/0.94; 2x2x2x2x2x2x2x2 0.99/1.02/1.04  (A/B/D)
+  G1 held G2 held G3 held G4 killed G5 held
