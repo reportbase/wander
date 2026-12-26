@@ -1,3 +1,12 @@
+*`plans/ivg-plan.md`, an invented gravity played on the stage (26 Dec 2026, Tom: "we could invent our own physics, just some
+arbitrary rules, it should be possible, because it's the paint, not the stage."; "yes, write the plan for the invented
+gravity").* IVG, planned and not run. Two things let go together on a road: the gap is b, how much it opens for a step of
+road is a, empty road shifts b/a, and what is there shifts a/b. Four lines: how much has to be there for them to meet
+again; what no such pull can change; whether an uneven pull can hide in the K places (worked by hand, no; the line that
+could fail); and what a record tells of it with a beat, without one, and with a second thing in its place. The ring is the
+stage's and closes whatever is played; what may not come round is the thing. A made-up world is no evidence about the
+world, and the plan says so. It also found that the first page's "Left to physics" does not name when the next read comes.
+
 *`runs/read-alone/matters.py`, when the fisheye stops mattering (26 Dec 2026, Tom: "relation space does not give K. k is
 when the fish eye distortion is small enough not to matter.").* The check of R1870 (output `matters.txt`; §3 "K is when
 the fisheye stops mattering", C3.22). `eye(K)` is the fisheye in the place next to home, the outer half over the inner

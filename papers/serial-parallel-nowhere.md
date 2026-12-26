@@ -15500,6 +15500,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   is when the fisheye stops mattering", new, C3.22. The two lines that said the swelling does not tell the K a thing
   should have, in §3 "The stretch tells K" and §6 "By its curve, or by its coming home", now point to it, as does §4
   "Whether K is too small is physics' to say".
+- **IVG plan** (26 Dec 2026; Tom: "we could invent our own physics, just some arbitrary rules, it should be possible,
+  because it's the paint, not the stage."; "yes, write the plan for the invented gravity"; `plans/ivg-plan.md`; no ruling,
+  not run). It comes from the squeeze (Tom: "there is kind of a forced squeezing here, when physics meets geometry, or the
+  play is drawn on the stage."; "right, physics is left open ended in our framing, just see something that is needed to
+  complete the stage."). An invented pull that draws two things together in proportion to the gap between them: empty road
+  shifts b/a, what is there shifts a/b. Predicted: which worlds bring them home again (the line for what thins as the
+  square of the road is ¼), that no such pull changes how four things stand, that no uneven one keeps K places alike, for a
+  pair by a hand working and with three by Pries 2009, and that two things read together tell what is there with no beat.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
