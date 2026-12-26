@@ -13,5 +13,9 @@ a place preferred: no such law
 a wave of 8: no such law
    the names swapped change nothing: True;  half the weight at the nexus: True;  steps that take any place on to any other: False
    densest at the centre from every centre: False;  on past the last place, only the names change: False;  the relation's K places weigh alike, K = 2 to 32, at: 2, 4, 8
+two buckets: at no other K to 5000 does the first place weigh 1/K: True
+a name preferred: at no other K to 5000 does the first place weigh 1/K: True
+a place preferred: at no other K to 5000 does the first place weigh 1/K: True
+a wave of 8: at no other K to 5000 does the first place weigh 1/K: True
 the join cut: the relation's law, so the names, the nexus and the K places at every K stand as they were; but the first place has none before it and the
    last none after, so the steps stop at the ends, a centre there has one side, and nothing goes on past the last place

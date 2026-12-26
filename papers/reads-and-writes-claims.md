@@ -187,6 +187,7 @@ C16 by section, then CL for the Closing.
 | C3.15 | The thumb is the gap between the pivot and the picked point, and the read's unit; laid from home it ends at the nexus, the stage's median, so the nexus is a place and not the thumb itself. | def | | | R1633, R1757, R1822 (changing R1677) | §3 "The thumb ends at the nexus" |
 | C3.16 | A cycle that reads in halvings from the join meets the nexus, the K = 2 read's edge, as an edge of its kept slot: a share crossing it is missed in 0.016 to 0.026 of crossings against 0.006 or less at another place; a cycle whose first slot's edge is elsewhere marks that place instead, at the same depth. | measured | `plans/nts-plan.md` | none | R1677 | §3 "The thumb ends at the nexus" |
 | C3.17 | A and B that come in n whole parts between them stand in n + 1 ways, so they can land in only some of a read's slots where n is small: at K = 8, 3 parts in 4 slots, 7 in 6, 11 or more in all 8. | exact | `runs/no-count/check.py` | none | R1843 | §3 "Where a stream comes in parts" |
+| C3.18 | For a pair by itself the read's statements come apart: two buckets, a preferred name, a preferred place, a wave of 8 and a cut join, each held against the same six, break no one of them alone and no two the same. The nexus keeps half the weight on each side in four of the five; at K = 2 three of the four other laws have K like places, and at every K none has. | exact | `runs/read-alone/breaks.py` | none | R1751, R1761, R1824 | §3 "What breaks with what" |
 
 ### §4. Things are writes
 
