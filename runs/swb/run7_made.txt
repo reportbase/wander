@@ -1,0 +1,85 @@
+8 made phones on strings of 1.19 1.73 1.47 0.68 0.76 1.68 0.50 1.56 m, let go from 60 to 80 degrees, three minutes.  The miss in places of 512, the middle one of the eight (bits held)
+                                the last crossing          the last two               the last four              beforehand, by the two     beforehand, by the four 
+45-90 degrees
+  a perfect sensor                9.5 (4)                   11.1 (4)                    4.2 (5)                   10.2 (4)                    5.3 (4)               
+  60 a second, as the timer       8.6 (4)                    9.6 (4)                    9.5 (4)                    9.5 (4)                    8.8 (4)               
+  50                              9.3 (4)                   10.9 (4)                    5.7 (5)                   10.0 (4)                    5.8 (4)               
+  100                             9.5 (4)                   11.0 (4)                    5.6 (5)                   10.1 (4)                    5.4 (4)               
+  200                             9.6 (4)                   11.0 (4)                    5.2 (5)                   10.0 (4)                    5.5 (4)               
+  60, with its own times          9.6 (4)                   11.1 (4)                    4.8 (5)                   10.0 (4)                    5.5 (4)               
+20-45 degrees
+  a perfect sensor                3.4 (5)                    3.9 (5)                    0.7 (7)                    4.7 (4)                    4.0 (4)               
+  60 a second, as the timer       4.2 (5)                    4.6 (5)                    6.6 (4)                    5.2 (4)                    6.1 (4)               
+  50                              4.0 (5)                    4.0 (5)                    3.9 (5)                    4.7 (4)                    4.7 (4)               
+  100                             3.8 (5)                    4.1 (5)                    3.4 (5)                    4.7 (4)                    4.3 (4)               
+  200                             3.4 (5)                    3.9 (5)                    1.6 (6)                    4.7 (4)                    4.1 (4)               
+  60, with its own times          3.4 (5)                    3.9 (5)                    1.1 (6)                    4.7 (4)                    4.0 (4)               
+8-20 degrees
+  a perfect sensor                1.0 (7)                    1.1 (7)                    0.3 (8)                    4.0 (4)                    4.0 (5)               
+  60 a second, as the timer       2.3 (6)                    2.4 (5)                    4.8 (5)                    4.6 (4)                    5.9 (4)               
+  50                              1.9 (6)                    1.2 (6)                    3.2 (5)                    4.0 (4)                    4.4 (4)               
+  100                             1.9 (6)                    1.2 (6)                    3.0 (5)                    4.0 (4)                    4.1 (4)               
+  200                             1.0 (7)                    1.1 (7)                    1.3 (6)                    4.0 (4)                    3.9 (4)               
+  60, with its own times          1.0 (7)                    1.1 (7)                    1.0 (7)                    4.0 (4)                    4.0 (4)               
+how far a crossing is told from where the perfect one has it, one crossing against the next, in ms:
+  60 a second, as the timer      4.45 3.70 3.38 3.59 3.46 3.68 1.86 4.50
+  50                             4.18 2.25 2.90 1.93 1.92 2.25 1.10 1.11
+  100                            4.40 2.44 2.39 1.57 1.60 2.34 0.78 1.25
+  200                            4.28 2.54 2.53 1.04 0.36 2.58 0.84 0.49
+  60, with its own times         4.03 2.30 2.33 0.88 0.26 2.40 0.59 0.28
+
+
+as made: 20 hung up, on strings of 0.5 to 1.9 m, let go three times each.  The miss, places of 512: the middle one of them, the least and the most
+  45-90 degrees, 18 of them;  crossings there 22 a time
+    the last crossing            9.3  (5.7 to 14.1)   bits held 4   the whole byte right 0.01
+    the last two                10.5  (6.5 to 16.7)   bits held 4   the whole byte right 0.01
+    the last four                4.3  (0.8 to 7.5)   bits held 5   the whole byte right 0.06
+    beforehand, by the two       9.4  (5.9 to 15.1)   bits held 3   the whole byte right 0.03
+    beforehand, by the four      5.1  (4.1 to 6.8)   bits held 4   the whole byte right 0.05
+  20-45 degrees, 20 of them;  crossings there 70 a time
+    the last crossing            3.4  (2.6 to 5.7)   bits held 5   the whole byte right 0.05
+    the last two                 3.7  (2.9 to 6.3)   bits held 5   the whole byte right 0.03
+    the last four                2.7  (0.4 to 5.7)   bits held 6   the whole byte right 0.11
+    beforehand, by the two       4.7  (4.2 to 6.1)   bits held 4   the whole byte right 0.06
+    beforehand, by the four      4.5  (4.0 to 6.0)   bits held 4   the whole byte right 0.05
+  8-20 degrees, 7 of them;  crossings there 0 a time
+    the last crossing            1.4  (1.3 to 2.5)   bits held 6   the whole byte right 0.16
+    the last two                 1.5  (1.4 to 1.9)   bits held 6   the whole byte right 0.14
+    the last four                1.4  (0.8 to 3.8)   bits held 6   the whole byte right 0.20
+    beforehand, by the two       4.1  (3.8 to 4.3)   bits held 4   the whole byte right 0.07
+    beforehand, by the four      4.3  (3.9 to 4.7)   bits held 4   the whole byte right 0.06
+  G1  0.42 (0.12 to 1.09)   stands in 17, killed in 1, void in 2   (the last four miss less than the last crossing alone, 45 to 90 degrees)
+  G2  0.56 (0.42 to 1.02)   stands in 17, killed in 1, void in 2   (so do waits set beforehand by the last four, against the last two, 45 to 90)
+  G3  0.80 (0.69 to 1.03)   stands in 18, killed in 2, void in 0   (waits set by the place kept miss less than waits set beforehand, both by the last two, 20 to 45)
+
+pushed about: at every moment a draught, so that a crossing changes by chance about as much as it does by dying down: 20 hung up, on strings of 0.5 to 1.8 m, let go three times each.  The miss, places of 512: the middle one of them, the least and the most
+  45-90 degrees, 18 of them;  crossings there 21 a time
+    the last crossing           10.4  (9.0 to 12.8)   bits held 4   the whole byte right 0.03
+    the last two                 9.7  (8.1 to 12.4)   bits held 4   the whole byte right 0.03
+    the last four               15.0  (13.5 to 16.9)   bits held 3   the whole byte right 0.02
+    beforehand, by the two       9.1  (7.6 to 11.1)   bits held 3   the whole byte right 0.03
+    beforehand, by the four     14.2  (12.2 to 18.0)   bits held 3   the whole byte right 0.02
+  20-45 degrees, 20 of them;  crossings there 56 a time
+    the last crossing           11.5  (10.5 to 13.0)   bits held 4   the whole byte right 0.03
+    the last two                 9.8  (8.9 to 11.9)   bits held 4   the whole byte right 0.03
+    the last four               17.8  (15.5 to 20.2)   bits held 3   the whole byte right 0.02
+    beforehand, by the two       9.1  (8.2 to 11.0)   bits held 3   the whole byte right 0.03
+    beforehand, by the four     18.6  (15.8 to 21.1)   bits held 2   the whole byte right 0.02
+  8-20 degrees, 11 of them;  crossings there 0 a time
+    the last crossing           13.8  (10.8 to 19.2)   bits held 3   the whole byte right 0.02
+    the last two                13.4  (9.9 to 14.6)   bits held 3   the whole byte right 0.03
+    the last four               23.0  (18.5 to 25.0)   bits held 3   the whole byte right 0.02
+    beforehand, by the two      14.3  (10.2 to 16.8)   bits held 3   the whole byte right 0.02
+    beforehand, by the four     24.8  (19.9 to 27.0)   bits held 2   the whole byte right 0.01
+  G1  1.41 (1.21 to 1.75)   stands in 0, killed in 18, void in 2   (the last four miss less than the last crossing alone, 45 to 90 degrees)
+  G2  1.57 (1.29 to 2.02)   stands in 0, killed in 18, void in 2   (so do waits set beforehand by the last four, against the last two, 45 to 90)
+  G3  1.07 (1.02 to 1.12)   stands in 0, killed in 20, void in 0   (waits set by the place kept miss less than waits set beforehand, both by the last two, 20 to 45)
+
+60 a second, as the timer: 14 hung up, on strings of 0.5 to 2.0 m, let go three times each
+  G1 0.77 (0.45 to 0.95), stands in 13 of 13
+  G2 0.81 (0.45 to 1.00), stands in 13 of 13
+  G3 0.83 (0.72 to 1.17), stands in 12 of 14
+60, with its own times: 14 hung up, on strings of 0.5 to 2.0 m, let go three times each
+  G1 0.40 (0.16 to 0.54), stands in 13 of 13
+  G2 0.61 (0.34 to 0.80), stands in 13 of 13
+  G3 0.83 (0.70 to 1.19), stands in 12 of 14

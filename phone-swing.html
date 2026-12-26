@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A phone on strings</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages; gold marks the nexus alone. The page carries no text: the account is the
+   paper's, its section 5, and plans/swb-plan.md, run 7, has what it is for (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden], button[hidden], .figure[hidden] { display: none; }
+.ctl > span { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+#stage { display: flex; flex-direction: column; gap: 16px; } #swing { max-width: 660px; margin: 0 auto; } #bits { max-width: 560px; margin: 0 auto; }
+#run { cursor: pointer; touch-action: manipulation; } #stop { display: none; }
+/* on a narrow screen the swing comes first, then what records it */
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 10px; } .controls { order: 2; } #runs { order: 3; } #stage { gap: 10px; } }
+/* while it records: the swing, the eight squares as large as they go, and what stops it */
+body.live header, body.live .controls, body.live #runs { display: none; } body.live main { min-height: calc(100vh - 60px); min-height: calc(100dvh - 60px); justify-content: center; }
+body.live #stop { display: block; align-self: center; font: 500 16px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--line); border-radius: 9px; padding: 14px 26px; cursor: pointer; }
+body.live #stop:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>A phone on strings</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="ctl"><span id="lr">This phone</span><div class="seg" role="group" aria-labelledby="lr"><button type="button" id="bRec">Record</button><button type="button" id="bSave" disabled>Save</button><button type="button" id="bOpen">Open</button><input id="file" type="file" accept=".json,application/json,text/plain" hidden></div></div>
+    <div class="ctl"><span id="ls">The swing</span><div class="seg" id="segS" role="group" aria-labelledby="ls"></div></div>
+    <div class="ctl"><span id="lg">Play</span><div class="seg" role="group" aria-labelledby="lg"><button type="button" id="bPlay">Stop</button></div></div>
+    <div class="ctl"><span id="lp">Its pace, told by</span><div class="seg" id="segP" role="group" aria-labelledby="lp"><button type="button" data-v="last">The last crossing</button><button type="button" data-v="sides">The last two, by side</button><button type="button" data-v="change">The last four, changing</button></div></div>
+    <div class="ctl"><span id="lw">Wait to the next read</span><div class="seg" id="segW" role="group" aria-labelledby="lw"><button type="button" data-v="kept">Set by the place kept</button><button type="button" data-v="even">Always the same</button></div></div>
+  </div>
+
+  <div class="figure" id="stage">
+    <svg id="swing" viewBox="0 6 600 336" role="img" aria-label="A phone lying in two loops of string, one round each end, hung from a bar and swinging over its path. Home, the open circle, is the middle of the path. The dark line is where the phone could be, by what has been kept so far; each read cuts it at home and one side is kept"></svg>
+    <svg id="bits" role="img" aria-label="The eight bits, as they are read: a full square is a 1, an open one a 0, a pale one is not told yet, and one struck through is not what the recording has"></svg>
+    <button type="button" id="stop">Stop</button>
+  </div>
+  <div class="figure" id="runs"><svg id="run" tabindex="0" role="slider" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0" aria-label="The whole recording, a column for each crossing, from the first to the last. Above, how far out the phone went. Below, how many of the eight bits a byte begun there has right, the first at the top. Pick a crossing and the next eight reads begin there; arrow keys do too"></svg></div>
+</main>
+
+<script src="divider.js"></script>
+<script>
+(function () {
+  'use strict';
+  // A PHONE ON STRINGS (26 Dec 2026, Tom, asked whether to build the page that records their phone swinging: "yes").
+  // The phone lies in two loops of string, one round each end, hung as the seat of a swing, and it is the thing that swings.  Its own gyroscope
+  // says how fast it turns, about sixty times a second, and that is all the page has.  It is let go, left alone, and the page stops by itself when
+  // it is caught or has all but died down.  Nothing leaves the phone: what was recorded is kept in this browser, and Save makes a file of it.
+  //
+  // The reads are swing-byte.html's, as they stand there: home at the middle, a read asks which side of home it is on, eight reads are a byte, and
+  // the wait to the next is set by the place kept.  Its pace is told by the crossings just gone.  A bit that is not what the recording has, held
+  // whole, is struck through.  While it records the page reads a few crossings behind, since a crossing is only told once the next top is in.
+  //
+  // What it is for: a swing of a phone let go from past 45 degrees is the recording nobody had, and what the last four crossings are worth there
+  // was foretold before any was made (plans/swb-plan.md, "Run 7"; runs/swb/run7.py, which works a recording out as work() does here and reads the
+  // file).  The bits are bookkeeping about a swing: no write in the world (R1746), and what a swing shows here is evidence of nothing by itself.
+  var $ = function (id) { return document.getElementById(id); }, css = function (v) { return 'var(' + v + ')'; }, f1 = function (x) { return x.toFixed(2); }, q = new URLSearchParams(location.search);
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var ALL = 512, READS = 8, FIRST = 5, REST = 1.4, BEHIND = 3.2, LONGEST = 200000, LEAST = 12, KEEP = 'tangent.phoneSwing.v1';      // places right round; reads a byte; the first crossing with four sure ones before it; the pause after a byte, and how far behind it reads while it records, in crossings
+  var wrap = function (x) { return x - Math.floor(x + 0.5); }, one = function (x) { return x - Math.floor(x); };
+  var median = function (v) { v = v.slice().sort(function (a, b) { return a - b; }); var n = v.length; return n % 2 ? v[n >> 1] : (v[n / 2 - 1] + v[n / 2]) / 2; };
+
+  // ── A RECORDING WORKED OUT: g has the times t in ms and three rates x, y, z in degrees a second ──
+  function line(xs, ys, x) { if (x <= xs[0]) return ys[0]; var n = xs.length - 1; if (x >= xs[n]) return ys[n]; var lo = 0, hi = n; while (hi - lo > 1) { var m = (lo + hi) >> 1; if (xs[m] <= x) lo = m; else hi = m; } return ys[lo] + (ys[hi] - ys[lo]) * (x - xs[lo]) / (xs[hi] - xs[lo]); }
+  // the axis it turns about most, over the readings from the time a to the time b
+  function axis(g, a, b) { var C = [0, 0, 0, 0, 0, 0], v = [1, 1, 1]; for (var i = 0; i < g.t.length; i++) if (g.t[i] >= a && g.t[i] <= b) { var x = g.x[i], y = g.y[i], z = g.z[i]; C[0] += x * x; C[1] += x * y; C[2] += x * z; C[3] += y * y; C[4] += y * z; C[5] += z * z; }
+    for (i = 0; i < 60; i++) { v = [C[0] * v[0] + C[1] * v[1] + C[2] * v[2], C[1] * v[0] + C[3] * v[1] + C[4] * v[2], C[2] * v[0] + C[4] * v[1] + C[5] * v[2]]; var n = Math.sqrt(v[0] * v[0] + v[1] * v[1] + v[2] * v[2]) || 1; v = [v[0] / n, v[1] / n, v[2] / n]; } return v; }
+  // the angle added up, and the tops, where the rate changes side; a turn that goes less than a fifth as far as one beside it is a shake at a top
+  function lobes(t, w) { var X = [0], z = [], x = []; for (var i = 1; i < t.length; i++) X.push(X[i - 1] + (w[i] + w[i - 1]) / 2 * (t[i] - t[i - 1]) / 1000);
+    for (i = 0; i + 1 < t.length; i++) if ((w[i] < 0) !== (w[i + 1] < 0)) { var f = w[i] / (w[i] - w[i + 1]), d = t[i + 1] - t[i]; z.push(t[i] + f * d); x.push(X[i] + w[i] * f * d / 2000); }
+    while (z.length > 3) { var best = -1, least = Infinity; for (i = 0; i + 1 < z.length; i++) { var s = Math.abs(x[i + 1] - x[i]), near = Math.max(i ? Math.abs(x[i] - x[i - 1]) : 0, i + 2 < x.length ? Math.abs(x[i + 2] - x[i + 1]) : 0); if (s < 0.2 * Math.max(near, 1e-9) && s < least) { least = s; best = i; } }
+      if (best < 0) break; z.splice(best, 2); x.splice(best, 2); }
+    return { X: X, z: z, x: x }; }
+  // the swing itself: the most turns in a row that each go nearly as far as the one before.  What was before it was let go, and after it was caught, is not
+  function runOf(x) { var best = [0, 0], from = 0; for (var k = 0; k + 1 < x.length; k++) { var s = Math.abs(x[k + 1] - x[k]), p = k ? Math.abs(x[k] - x[k - 1]) : 0; if (k && !(s > 0.7 * p && s < 1.1 * p)) from = k; if (k - from > best[1] - best[0]) best = [from, k]; } return [best[0], best[1] + 1]; }
+  function cubic(e, y) { var M = [], i, j, k, c = 1 / Math.max.apply(0, e.map(Math.abs)); for (i = 0; i < 4; i++) { M.push([0, 0, 0, 0, 0]); for (k = 0; k < e.length; k++) { for (j = 0; j < 4; j++) M[i][j] += Math.pow(e[k] * c, i + j); M[i][4] += y[k] * Math.pow(e[k] * c, i); } }
+    for (i = 0; i < 4; i++) { var p = i; for (j = i + 1; j < 4; j++) if (Math.abs(M[j][i]) > Math.abs(M[p][i])) p = j; var h = M[i]; M[i] = M[p]; M[p] = h; for (j = 0; j < 4; j++) if (j !== i) { var r = M[j][i] / M[i][i]; for (k = i; k < 5; k++) M[j][k] -= r * M[i][k]; } }
+    return M.map(function (m, i) { return m[4] / m[i] * Math.pow(c, i); }); }
+  function work(g) {
+    if (g.t.length < 60) return null; var a = g.t[0], b = g.t[g.t.length - 1], L, r, z, x, i, j;
+    for (var twice = 0; twice < 2; twice++) { var v = axis(g, a, b); L = lobes(g.t, g.t.map(function (_, i) { return g.x[i] * v[0] + g.y[i] * v[1] + g.z[i] * v[2]; })); if (L.z.length < 6) return null; r = runOf(L.x); z = L.z.slice(r[0], r[1] + 1); x = L.x.slice(r[0], r[1] + 1); if (z.length < 6) return null; a = z[0]; b = z[z.length - 1]; }
+    // home, half way between the tops all along: what the rate's own nought is off by makes it drift
+    var m = [], mid = []; for (i = 1; i + 1 < x.length; i++) m.push((x[i] + (x[i - 1] + x[i + 1]) / 2) / 2); m.forEach(function (_, i) { mid.push(median(m.slice(Math.max(0, i - 4), i + 5))); }); var zi = z.slice(1, -1), home = function (t) { return line(zi, mid, t); };
+    var W = Math.max(55, median(z.slice(1).map(function (v, i) { return v - z[i]; })) / 10), c = [], top = [], k = 0, T = g.t;
+    for (j = 0; j + 1 < z.length; j++) { var s = x[j + 1] > x[j] ? 1 : -1, last = -1; while (k < T.length && T[k] <= z[j]) k++; for (i = k; i < T.length && T[i] < z[j + 1]; i++) if (s * (L.X[i] - home(T[i])) < 0) last = i;
+      if (last < 0 || last + 1 >= T.length) { c = []; top = []; continue; }
+      var y0 = L.X[last] - home(T[last]), y1 = L.X[last + 1] - home(T[last + 1]), at = T[last] - y0 * (T[last + 1] - T[last]) / (y1 - y0), es = [], ys = []; for (i = last; i >= 0 && at - T[i] < W; i--) { es.push(T[i] - at); ys.push(L.X[i] - home(T[i])); } for (i = last + 1; i < T.length && T[i] - at < W; i++) { es.push(T[i] - at); ys.push(L.X[i] - home(T[i])); }
+      var e = 0; if (es.length > 4) { var p = cubic(es, ys); for (i = 0; i < 4; i++) e -= (p[0] + e * (p[1] + e * (p[2] + e * p[3]))) / (p[1] + e * (2 * p[2] + 3 * e * p[3])); } c.push(at + e); top.push(Math.abs(x[j + 1] - home(z[j + 1]))); }
+    if (c.length < 3) return null; var D = c.slice(1).map(function (v, i) { return v - c[i]; });
+    return { c: c, D: D, top: top.slice(0, D.length), end: z[z.length - 1], first: FIRST, last: D.length - 14,
+      at: function (t) { var lo = 0, hi = D.length - 1; while (lo < hi) { var m = (lo + hi + 1) >> 1; if (c[m] <= t) lo = m; else hi = m - 1; } return 0.5 + lo + (t - c[lo]) / D[lo]; },
+      when: function (x) { var i = Math.max(0, Math.min(D.length - 1, Math.floor(x - 0.5))); return c[i] + (x - 0.5 - i) * D[i]; },
+      wide: function (i) { i = Math.max(0, Math.min(D.length - 1, i)); var o = [top[Math.max(0, i - 1)], top[i]]; return i % 2 ? [o[1], o[0]] : o; } }; }
+
+  // A MADE PHONE, to have something to look at where there is none: 1 m of string, let go from 70 degrees, its air as a phone's edge and four strings have it
+  function made() { var g = { how: 'made', t: [], x: [], y: [], z: [] }, a = 70 * Math.PI / 180, w = 0, h = 1 / 240, f = function (a, w) { return -9.81 * Math.sin(a) - 0.0022 * w - 0.0085 * Math.abs(w) * w; };
+    for (var i = 0; i < 240 * 170; i++) { if (i % 4 === 0) { g.t.push(i * h * 1000); g.x.push(w * 180 / Math.PI); g.y.push(0); g.z.push(0); } var k1 = f(a, w), k2 = f(a + h / 2 * w, w + h / 2 * k1), k3 = f(a + h / 2 * w + h * h / 4 * k1, w + h / 2 * k2), k4 = f(a + h * w + h * h / 2 * k2, w + h * k3); a += h * w + h * h / 6 * (k1 + k2 + k3); w += h / 6 * (k1 + 2 * k2 + 2 * k3 + k4); } return g; }
+
+  // ── THE PACE TOLD, THE READ AND THE WAIT: swing-byte.html's own, times in ms ──
+  var st = { t: 0, x: 0, on: false, mode: 'kept', next: 0, lo: 0, hi: 1, n: 0, rows: [], done: false, from: FIRST, pace: 'change', which: 0 }, swing = null;
+  function long(i) { return swing.D[i]; }
+  function told(i) { var a = long(i - 2), b = long(i - 1), r = (a + b) / (long(i - 4) + long(i - 3)); return st.pace === 'last' ? [b, b, 1] : st.pace === 'sides' ? [a, b, 1] : [a * r, b * r, r]; }
+  function clock(w, m) { var n = Math.floor(m), s = 0; for (var k = 0; k <= n; k++) s += (k < n ? 1 : m - n) * w[k % 2] * Math.pow(w[2], k >> 1); return s; }
+  function unclock(w, t) { if (w[0] === w[1] && w[2] === 1) return t / w[0]; for (var k = 0; k < 400; k++) { var d = w[k % 2] * Math.pow(w[2], k >> 1); if (t < d) return k + t / d; t -= d; } return k; }
+  // lo to hi: where it was at the first read, by all that has been kept, 0 to 1 from home round to home.  After the first read only the side of home is asked
+  function read(s, t) {
+    var x = swing.at(t), u = one(x - 0.5), k = Math.min(3, Math.floor(u * 4)), n = s.n, w = s.w, m, gone = t - s.t0;
+    if (n === 0) { s.t0 = t; s.i = Math.floor(x - 0.5); s.lo = k / 4; s.hi = (k + 1) / 4; s.gone = gone = 0; }
+    else { m = (s.lo + s.hi) / 2;
+      if (st.mode === 'kept') { if ((Math.floor(x - 0.5) - s.i - Math.round(m + s.gone)) % 2 === 0) s.lo = m; else s.hi = m; }
+      else { for (var j = Math.max(0, n - 1), best = null; j < n + 3; j++) { var a = (clock(w, j + k / 4) - gone) / w[0], b = (clock(w, j + k / 4 + 0.25) - gone) / w[0], off = Math.abs((a + b) / 2 - m); if (!best || off < best[2]) best = [a, b, off]; }
+        a = Math.max(s.lo, best[0]); b = Math.min(s.hi, best[1]); if (b > a) { s.lo = a; s.hi = b; } } }               // a read that leaves nothing is passed over
+    s.n++; s.rows.push(x); m = (s.lo + s.hi) / 2;
+    if (st.mode === 'even') s.next = s.t0 + s.n * (1 + 1 / 32) * (w[0] + w[1]) / 2;
+    else { s.gone += 1 + wrap(-(m + s.gone)); s.next = s.t0 + clock(w, Math.round(m + s.gone)) - m * w[0]; } }
+  function eight(i, u) { var s = { n: 0, lo: 0, hi: 1, rows: [], w: told(i), next: swing.when(i + 0.5 + u) }; while (s.n < READS) read(s, s.next); return s; }
+  // the next eight begin anywhere, once four sure crossings are behind them
+  function begin() { var c = Math.floor(Math.random() * ALL), u = (c + 0.2 + 0.6 * Math.random()) / ALL, x = st.x + 0.35; x += one(u + 0.5 - x); if (x < st.from + 0.5) x += Math.ceil(st.from + 0.5 - x);
+    if (!live && x > swing.last + 1.5) { st.x = st.from + 0.2; st.t = swing.when(st.x); x = st.from + 0.5 + u; }          // the recording is over, and begins again
+    st.n = 0; st.lo = 0; st.hi = 1; st.rows = []; st.done = false; st.was = c & 255; st.w = told(Math.floor(x - 0.5)); st.next = swing.when(x); }
+  function could() { var o = []; for (var c = Math.floor(st.lo * ALL + 1e-6); c < st.hi * ALL - 1e-6; c++) { var p = c & 255; if (o.indexOf(p) < 0) o.push(p); if (o.length === 256) break; } return o; }
+  function bits() { var all = could(), o = []; for (var b = 7; b >= 0; b--) { var ones = all.filter(function (p) { return p >> b & 1; }).length; o.push(ones === all.length ? 1 : ones ? null : 0); } return o; }
+
+  // ── THE PHONE ON ITS PATH.  Its near edge is in the drawing's plane and its far one set back, so that the two loops are seen ──
+  var PX = 270, PY = 34, L = 196, RP = L + 44, WP = 34, FAR = [54, -15], HALF = 26, OUT = [70, 70];
+  function far(p) { p -= 2 * Math.floor(p / 2); if (p > 1) p = 2 - p; return p < 0.5 ? OUT[0] * Math.cos(Math.PI * p) : -OUT[1] * Math.cos(Math.PI * (1 - p)); }      // in degrees, to the left
+  function hang(deg, r) { var t = -Math.PI / 180 * deg; return [PX + r * Math.sin(t), PY + r * Math.cos(t)]; }
+  function onPath(p, r) { return hang(far(p), r); }
+  var ROUND = (function () { var o = [], n = 240; for (var i = 0; i <= n; i++) { var a = Math.abs(Math.cos(Math.PI * i / n)), b = Math.abs(Math.sin(Math.PI * i / n)); o.push([i / n, b / (a + b)]); } return o; })();
+  function P(z) { return f1(z[0]) + ' ' + f1(z[1]); }
+  function path() { var o = DIVIDER.band(onPath, ROUND, RP, WP), big = Math.max(1.5, Math.min(9, Math.min(OUT[0], OUT[1]) * Math.PI / 180 * RP * 0.18));
+    [0.25, 0.5, 0.75].forEach(function (p) { o += '<path d="M' + P(onPath(p, RP - WP / 2 - 2)) + 'L' + P(onPath(p, RP + WP / 2 + 2)) + '" stroke="' + css('--panel') + '" stroke-width="' + f1(4 * big / 9) + '"/>'; }); [0.25, 0.75].forEach(function (p) { var z = onPath(p, RP); o += DIVIDER.nexus(z[0], z[1], big); }); return o; }
+  function arc(a, b, r) { var n = Math.max(2, Math.ceil((b - a) * 120)), o = []; for (var i = 0; i <= n; i++) o.push(P(onPath(a + (b - a) * i / n, r))); return '<path d="M' + o.join('L') + '" fill="none" stroke="' + css('--fg') + '" stroke-width="8" stroke-linecap="' + (b - a > 0.02 ? 'butt' : 'round') + '" stroke-linejoin="round"/>'; }
+  function flash() { var since = st.n ? st.x - st.rows[st.n - 1] : 9; return since > 0.4 ? '' : '<path d="M' + P(onPath(0.5, RP - WP / 2 - 2)) + 'L' + P(onPath(0.5, RP + WP / 2 + 2)) + '" stroke="' + css('--fg') + '" stroke-width="6" opacity="' + f1(1 - since / 0.4) + '"/>'; }
+  function open(z) { return '<circle cx="' + f1(z[0]) + '" cy="' + f1(z[1]) + '" r="8" fill="' + css('--panel') + '" stroke="' + css('--fg') + '" stroke-width="3"/>'; }
+  function full(z) { return '<circle cx="' + f1(z[0]) + '" cy="' + f1(z[1]) + '" r="11" fill="' + css('--fg') + '" stroke="' + css('--panel') + '" stroke-width="3"/>'; }
+  function phone(deg, ghost) { var t = -Math.PI / 180 * deg, v = [Math.cos(t), -Math.sin(t)], m = hang(deg, L), at = function (h, d) { return [m[0] + h * v[0] + d * FAR[0], m[1] + h * v[1] + d * FAR[1]]; }, bar = function (d) { return [PX + d * FAR[0], PY + d * FAR[1]]; }, o = '', H = HALF;
+    var loop = function (d) { return '<path d="M' + P(at(-H, d)) + 'L' + P(bar(d)) + 'L' + P(at(H, d)) + '" fill="none" stroke="' + css('--fg') + '" stroke-width="2.2" stroke-linejoin="round"/>'; }, face = function (h, a, b, look) { return '<path d="M' + P(at(-h, a)) + 'L' + P(at(h, a)) + 'L' + P(at(h, b)) + 'L' + P(at(-h, b)) + 'Z" ' + look + ' stroke-linejoin="round"/>'; };
+    o = loop(0.88) + face(H, -0.12, 1.12, 'fill="' + css('--fg') + '" stroke="' + css('--fg') + '" stroke-width="7"') + face(H - 3, -0.02, 1.02, 'fill="' + css('--panel') + '" stroke="' + css('--panel') + '" stroke-width="2"') +
+      '<path d="M' + P(at(-H - 3, 0.12)) + 'L' + P(at(H + 3, 0.12)) + 'M' + P(at(-H - 3, 0.88)) + 'L' + P(at(H + 3, 0.88)) + '" stroke="' + css('--fg') + '" stroke-width="2.2"/>' + loop(0.12);
+    return ghost ? '<g opacity="0.22">' + o + '</g>' : o; }
+  function bar() { return '<path d="M' + f1(PX - 0.45 * FAR[0]) + ' ' + f1(PY - 0.45 * FAR[1]) + 'L' + f1(PX + 1.45 * FAR[0]) + ' ' + f1(PY + 1.45 * FAR[1]) + '" stroke="' + css('--line') + '" stroke-width="10" stroke-linecap="round"/>'; }
+  // held and about to be let go: where a recording waits until there is a swing
+  function waiting() { OUT = [66, 66]; var o = '<path d="M' + Array.from({ length: 41 }, function (_, i) { return P(hang(50 - i * 2.75, RP)); }).join('L') + '" fill="none" stroke="' + css('--line') + '" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round"/>', e = hang(-60, RP), t = Math.PI / 3; o += '<path d="M' + f1(e[0] - 14 * Math.cos(t - 0.5)) + ' ' + f1(e[1] + 14 * Math.sin(t - 0.5)) + 'L' + P(e) + 'L' + f1(e[0] - 14 * Math.cos(t + 0.5)) + ' ' + f1(e[1] + 14 * Math.sin(t + 0.5)) + '" fill="none" stroke="' + css('--line') + '" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>';
+    $('swing').innerHTML = o + phone(0, true) + phone(66) + bar(); }
+  function draw() { if (!swing) { waiting(); return; }
+    var i = Math.floor(st.x - 0.5), p = one(st.x) + (Math.floor(st.x) % 2 ? 1 : 0), deg, from = st.n ? st.i + 0.5 : 0, now = function (p) { return from + unclock(st.w, p * st.w[0] + st.t - st.t0); }, a = st.n ? now(st.lo) : 0, b = st.n ? now(st.hi) : 1; OUT = swing.wide(i); deg = far(p);
+    $('swing').innerHTML = path() + arc(a, b, RP + WP / 2 + 11) + flash() + open(onPath(0.5, RP + WP / 2 + 11)) + phone(deg) + bar() + full(hang(deg, RP)); runMark(); }
+
+  // ── THE EIGHT BITS, the first the largest ──
+  function square(x, y, w, kind, bad) { var s = w / 9; return (kind === 1 ? '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + w + '" rx="' + f1(w / 7) + '" fill="' + css('--fg') + '"/>' : kind === 0 ? '<rect x="' + f1(x + s / 2) + '" y="' + f1(y + s / 2) + '" width="' + f1(w - s) + '" height="' + f1(w - s) + '" rx="' + f1(w / 9) + '" fill="none" stroke="' + css('--fg') + '" stroke-width="' + f1(s) + '"/>' :
+    '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + w + '" rx="' + f1(w / 7) + '" fill="' + css('--faint') + '"/>') + (bad ? '<path d="M' + f1(x + w * 0.24) + ' ' + f1(y + w * 0.76) + 'L' + f1(x + w * 0.76) + ' ' + f1(y + w * 0.24) + '" stroke="' + css(kind ? '--panel' : '--fg') + '" stroke-width="' + f1(w / 7) + '" stroke-linecap="round"/>' : ''); }
+  function table() { var b = swing && st.n ? bits() : [], over = live && window.innerWidth < 700 ? 4 : 8, o = ''; for (var k = 0; k < 8; k++) o += square((k % over) * 70, Math.floor(k / over) * 70, 60, b[k] == null ? null : b[k], b[k] != null && b[k] !== (st.was >> (7 - k) & 1)); $('bits').setAttribute('viewBox', '0 0 ' + (over * 70 - 10) + ' ' + (over === 4 ? 130 : 60)); $('bits').innerHTML = o; }
+
+  // ── THE RECORDING: how far out each crossing went, and how many bits a byte begun there has right ──
+  var RUN = $('run'), VW = 860, RT = 78, RB = 9, held = [], TRY = 24; RUN.innerHTML = '<g shape-rendering="crispEdges"></g><g></g>';
+  function right(i) { var n = [0, 0, 0, 0, 0, 0, 0, 0]; for (var k = 0; k < TRY; k++) { var u = (k + 0.5) / TRY, s = eight(i, u), g = one((s.lo + s.hi) / 2); for (var b = 0; b < 8; b++) if (Math.floor(u * (4 << b)) === Math.floor(g * (4 << b))) n[b]++; } return n; }
+  function layRun() { if (!swing || live) return; VW = $('runs').clientWidth < 560 ? 420 : 860; var N = swing.D.length, W = VW - 24, w = W / N, y = RT + 10, o = '', way = '', X = function (i) { return f1(12 + i * w); }, most = Math.max.apply(0, swing.top);
+    var all = swing.D.map(function (d, i) { return i < swing.first || i > swing.last ? null : right(i); });
+    held = all.map(function (n, i) { if (!n) return null; var near = all.slice(Math.max(0, i - 2), i + 3).filter(Boolean), o = 0; for (var b = 0; b < 8; b++) if (2 * near.reduce(function (t, m) { return t + m[b]; }, 0) >= near.length * TRY) o = b + 1; return o; });
+    swing.top.forEach(function (d, i) { way += (i ? 'H' + X(i) + 'V' : 'M' + X(0) + ' ' + RT + 'V') + f1(RT - (RT - 6) * d / most); }); o += '<path d="' + way + 'H' + X(N) + 'V' + RT + 'Z" fill="' + css('--line') + '" opacity="0.45"/><rect x="12" y="' + y + '" width="' + W + '" height="' + 8 * RB + '" fill="' + css('--faint') + '"/>';
+    for (var i = 0; i < N; i++) if (held[i]) o += '<rect x="' + X(i) + '" y="' + y + '" width="' + f1(w + 0.4) + '" height="' + held[i] * RB + '" fill="' + css('--fg') + '"/>';
+    for (i = 1; i < 8; i++) o += '<path d="M12 ' + (y + i * RB) + 'h' + W + '" stroke="' + css('--panel') + '" stroke-width="1.6"/>';
+    RUN.setAttribute('viewBox', '0 0 ' + VW + ' ' + (y + 8 * RB + 4)); RUN.setAttribute('aria-valuemin', swing.first); RUN.setAttribute('aria-valuemax', swing.last); RUN.firstChild.innerHTML = o; runMark(); }
+  function runMark() { if (live) return; var x = f1(12 + Math.max(0, Math.min(swing.D.length, st.x - 0.5)) * (VW - 24) / swing.D.length), m = 'M' + x + ' 4V' + (RT + 10 + 8 * RB + 2); RUN.lastChild.innerHTML = '<path d="' + m + '" stroke="' + css('--panel') + '" stroke-width="5"/><path d="' + m + '" stroke="' + css('--fg') + '" stroke-width="2"/><circle cx="' + x + '" cy="' + (RT + 5) + '" r="6" fill="' + css('--fg') + '" stroke="' + css('--panel') + '" stroke-width="2"/>'; RUN.setAttribute('aria-valuenow', Math.floor(st.x - 0.5)); }
+  function start(i) { st.from = Math.max(swing.first, Math.min(swing.last, i)); st.x = st.from + 0.2; st.t = swing.when(st.x); begin(); table(); draw(); }
+
+  // ── THE BEAT ──
+  var last = 0, frame = 0;
+  function on(ms) { st.t += ms; var saw = false; while (st.next <= st.t) { if (st.done) begin(); else { read(st, st.next); if (st.n === READS) { st.done = true; st.next = swing.when(st.rows[READS - 1] + REST); } } saw = true; } st.x = swing.at(st.t); if (saw) table(); draw(); }
+  function go(now) { frame = 0; if (!st.on) return; var ms = last ? Math.min(80, now - last) : 0; last = now; if (live) follow(ms); else on(ms); if (st.on) frame = requestAnimationFrame(go); }
+  function run(yes) { st.on = yes; last = 0; $('bPlay').textContent = yes ? 'Stop' : 'Swing'; if (yes && !frame) frame = requestAnimationFrame(go); }
+
+  // ── RECORDING ──
+  var live = null, takes = [], MADE = null;
+  function take(t, x, y, z) { var g = live && live.g; if (!g || !isFinite(x + y + z) || x === null) return; var n = g.t.length; if (n && t <= g.t[n - 1]) return; g.t.push(t); g.x.push(x); g.y.push(y); g.z.push(z); }
+  // the swing as far as it is known; and is it over?
+  function look() { var g = live.g, now = g.t[g.t.length - 1], s = work(g); live.looked = now;
+    if (s && s.D.length >= 7 && Math.max.apply(0, s.top) > 12) { var same = swing && Math.abs(swing.c[1] - s.c[1]) < 50; swing = s; swing.last = Infinity; if (!same) { st.from = FIRST; st.x = s.D.length - BEHIND; st.t = s.when(st.x); begin(); }
+      // caught and held still, or all but died down.  One in the hand and carried about is not still, and Stop is there for that
+      var n = s.D.length, wait = median(s.D.slice(-9)), most = 0; for (var i = g.t.length - 1; i >= 0 && now - g.t[i] < 2 * wait; i--) most = Math.max(most, Math.abs(g.x[i]), Math.abs(g.y[i]), Math.abs(g.z[i]));
+      if (n > 9 && (now - s.end > 3 * wait && most < 20 || now - s.end < 2 * wait && s.top[n - 1] < 6 || now - s.c[0] > LONGEST)) return false; }
+    return now - g.t[0] < 2 * LONGEST; }
+  // it reads a few crossings behind, and waits where it has come too near
+  function follow(ms) { var g = live.g, n = g.t.length; if (n && g.t[n - 1] - (live.looked || 0) > 250 && !look()) { finish(); return; } if (!swing) { draw(); return; }
+    var end = swing.D.length + 0.5, x = swing.at(st.t + ms); if (x < end - BEHIND + 1) { if (x < end - 2 * BEHIND) { st.x = end - BEHIND; st.t = swing.when(st.x); begin(); } on(ms); } else draw(); }
+  function listen() { var heard = function () { return live && live.g.t.length > 3; }, G = null;
+    var event = function (e) { var r = e.rotationRate; if (r && r.alpha !== null) take(e.timeStamp, r.alpha, r.beta, r.gamma); };
+    var byEvent = function () { if (live && !heard()) { if (G) try { G.stop(); } catch (_) {} G = null; live.g.how = 'event'; window.addEventListener('devicemotion', event); } };
+    // Chrome on Android has the reading's own time, which is better; where that is not to be had, the event every phone sends
+    if ('Gyroscope' in window) try { G = new window.Gyroscope({ frequency: 60 }); live.g.how = 'gyroscope'; G.onreading = function () { var k = 180 / Math.PI; take(G.timestamp, G.x * k, G.y * k, G.z * k); }; G.onerror = byEvent; G.start(); } catch (_) { G = null; }
+    if (G) setTimeout(byEvent, 1200); else byEvent();
+    return function () { if (G) try { G.stop(); } catch (_) {} window.removeEventListener('devicemotion', event); }; }
+  function record(fed) { live = { g: { how: 'event', t: [], x: [], y: [], z: [] }, looked: 0 }; swing = null; document.body.classList.add('live'); window.scrollTo(0, 0); table(); draw(); if (!fed) live.off = listen(); run(true); st.n = 0;
+    if (navigator.wakeLock) navigator.wakeLock.request('screen').then(function (l) { if (live) live.lock = l; else l.release(); }, function () {});
+    if (!fed) setTimeout(function () { if (live && live.g.t.length < 4) { finish(); $('bRec').textContent = 'No motion here'; } }, 3500); }
+  function finish() { var g = live.g, s = work(g); if (live.off) live.off(); if (live.lock) live.lock.release(); live = null; document.body.classList.remove('live');
+    if (s && s.D.length >= LEAST) { var a = s.c[0] - 10000, b = s.end + 3000, k = [], t0; g.t.forEach(function (t, i) { if (t >= a && t <= b) k.push(i); }); t0 = g.t[k[0]]; var cut = { how: g.how, t: k.map(function (i) { return +(g.t[i] - t0).toFixed(1); }) }; ['x', 'y', 'z'].forEach(function (c) { cut[c] = k.map(function (i) { return +g[c][i].toFixed(2); }); }); takes.push(cut); store(); pick(takes.length); }
+    else pick(st.which); }
+  function store() { try { localStorage.setItem(KEEP, text()); } catch (_) {} }
+  function text() { return JSON.stringify({ page: 'phone-swing', form: 1, swings: takes }); }
+  // a file is a stranger's: rows of one length, of finite numbers, and a reading no later than the one before it is dropped
+  function sound(g) { if (!g || !['t', 'x', 'y', 'z'].every(function (k) { return Array.isArray(g[k]) && g[k].length === g.t.length && g[k].every(function (v) { return typeof v === 'number' && isFinite(v); }); }) || g.t.length < 60 || g.t.length > 200000) return null;
+    var o = { how: g.how === 'gyroscope' ? 'gyroscope' : 'event', t: [], x: [], y: [], z: [] }, last = -Infinity; g.t.forEach(function (t, i) { if (t > last) { last = t; ['t', 'x', 'y', 'z'].forEach(function (k) { o[k].push(g[k][i]); }); } }); return o; }
+  function load(s) { var d; try { d = JSON.parse(s); } catch (_) { return false; } if (!d || d.page !== 'phone-swing' || !Array.isArray(d.swings)) return false; var got = d.swings.map(sound).filter(Boolean); got = got.filter(function (g) { var w = work(g); return w && w.D.length >= LEAST; }); if (!got.length) return false; takes = got; return true; }
+  function buttons() { var o = '<button type="button" data-v="0">Made</button>'; takes.forEach(function (_, i) { o += '<button type="button" data-v="' + (i + 1) + '">Yours, ' + (i + 1) + '</button>'; }); $('segS').innerHTML = o; press('segS', String(st.which)); $('bSave').disabled = !takes.length; }
+  function pick(n) { st.which = n; swing = work(n ? takes[n - 1] : MADE || (MADE = made())); buttons(); if (swing.last < swing.first) swing.last = swing.first; layRun(); start(swing.first); }
+  function press(id, v) { [].forEach.call($(id).children, function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === v)); }); }
+
+  $('bRec').addEventListener('click', function () { var M = window.DeviceMotionEvent, b = this; b.textContent = 'Record';
+    if (M && M.requestPermission) M.requestPermission().then(function (a) { if (a === 'granted') record(); else b.textContent = 'Motion not allowed'; }, function () { b.textContent = 'Motion not allowed'; }); else record(); });
+  $('stop').addEventListener('click', function () { if (live) finish(); });
+  $('bSave').addEventListener('click', function () { var u = URL.createObjectURL(new Blob([text()], { type: 'application/json' })), a = document.createElement('a'); a.href = u; a.download = 'phone-swing.json'; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(u); }, 60000); });
+  $('bOpen').addEventListener('click', function () { $('file').click(); });
+  $('file').addEventListener('change', function () { var f = this.files[0], b = $('bOpen'); this.value = ''; if (!f) return; f.text().then(function (s) { if (load(s)) { b.textContent = 'Open'; store(); pick(1); if (!st.on) run(true); } else b.textContent = 'Not a swing'; }); });
+  $('bPlay').addEventListener('click', function () { run(!st.on); });
+  $('segS').addEventListener('click', function (e) { var v = e.target.dataset.v; if (v) { pick(+v); if (!st.on) run(true); } });
+  $('segP').addEventListener('click', function (e) { var v = e.target.dataset.v; if (v) { st.pace = v; press('segP', v); layRun(); start(st.from); if (!st.on) run(true); } });
+  $('segW').addEventListener('click', function (e) { var v = e.target.dataset.v; if (v) { st.mode = v; press('segW', v); layRun(); start(st.from); if (!st.on) run(true); } });
+  RUN.addEventListener('click', function (e) { var m = this.getScreenCTM(); start(Math.floor(((e.clientX - m.e) / m.a - 12) / (VW - 24) * swing.D.length)); if (!st.on) run(true); });
+  RUN.addEventListener('keydown', function (e) { var d = { ArrowRight: 1, ArrowLeft: -1, ArrowUp: 10, ArrowDown: -10 }[e.key]; if (d) { start(st.from + d); e.preventDefault(); } });
+  window.addEventListener('resize', function () { layRun(); table(); if (swing) draw(); });
+
+  if (['last', 'sides', 'change'].indexOf(q.get('pace')) >= 0) st.pace = q.get('pace'); if (q.get('waits') === 'even') st.mode = 'even';
+  press('segP', st.pace); press('segW', st.mode); try { var kept = localStorage.getItem(KEEP); if (kept) load(kept); } catch (_) {}
+  pick(takes.length ? 1 : 0); if (+q.get('from')) start(+q.get('from')); while (st.n !== 5) on(20); on(120);          // it opens with a byte part way
+  run(!calm && q.get('go') !== '0');
+  window.__phone = { state: st, work: work, load: load, pick: pick, start: start, on: on, run: run, eight: eight, record: record, take: take, follow: follow, finish: finish, swing: function () { return swing; }, held: function () { return held; }, takes: function () { return takes; }, live: function () { return live; }, text: text };
+})();
+</script>
+</body>
+</html>

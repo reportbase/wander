@@ -817,3 +817,56 @@ keeping has next to nothing left over waits set beforehand. So "the reads ask fo
 C5.59 would follow. Whether a reader that also lets each round change as the last one did ("Four readers", above) does better is not said here: both decks are now opened, so they cannot test it.
 
 *In the paper* (the same day; Tom: "yes, replace the sentence in section 5"): the sentence is replaced with the wording above, as it stands, and C5.59 and the state page follow.
+
+### Run 7, planned (26 December 2026; Tom, asked whether to build the page that records their phone swinging: "yes"; written and pushed before any phone was swung. Not run.)
+
+Kind: a measure of what the reads need, and no number of the series' own (R1698, R1864). It takes up what "Four readers" left: a wide swing nobody has opened. A phone is its own gyroscope. `phone-swing.html`
+records it as it swings, reads bytes off it, and saves a file; `runs/swb/run7.py` reads the file.
+
+**The recording.** The phone lies flat in two loops of string, one round each end, hung as the seat of a swing from two hooks or a bar, half a metre of string or more. It is drawn back 60 to 80 degrees, less if that is not safe, let go without a push, and left
+alone for two or three minutes. Three times, on the same strings. Every swing in the file counts but one of fewer than twenty crossings, which is named and set aside. If one hit something, Tom says so before the file is opened. The strings go slack past
+90 degrees, so the band over 90 of the wide arm cannot be had this way.
+
+**Is a browser fine enough?** This was asked first (`run7.py gate`, `run7_made.txt`). By the browsers' own source, read that day, a timer sixty times a second hands over the last reading the sensor had, so a reading is late by up to one of the sensor's steps (Chromium's
+`device_sensor_event_pump`, WebKit's `WebCoreMotionManager`), and the rate is rounded to a tenth of a degree a second (Chromium's `platform_sensor_util`; the W3C's *Device Orientation and Motion* asks it of all). Chrome on Android also gives the reading's own time, and the page takes that where it can. On eight made phones, the miss in places
+of 512 by the last four crossings, the middle one of the eight:
+
+| | 45 to 90 degrees | 20 to 45 | 8 to 20 |
+| --- | --- | --- | --- |
+| a perfect sensor | 4.2 | 0.7 | 0.3 |
+| with the reading's own time | 4.8 | 1.1 | 1.0 |
+| 200 readings a second under the timer | 5.2 | 1.6 | 1.3 |
+| 50 or 100 | 5.7, 5.6 | 3.9, 3.4 | 3.2, 3.0 |
+| 60, as many as the timer | 9.5 | 6.6 | 4.8 |
+
+So it is fine enough over 45 degrees for all but perhaps the last, and below that the last four are lost in the roughness on most phones. The predictions keep to what that leaves.
+
+**Predictions.** Each is a ratio of two misses, to be under 1, over all the swings together.
+
+| | |
+| --- | --- |
+| G1 | From 45 to 90 degrees, with each wait set by the place kept, the last four crossings (each round changing as the last one did) miss less than the last crossing alone. |
+| G2 | There too, waits set beforehand miss less by the last four than by the last two. |
+| G3 | From 20 to 45 degrees, waits set by the place kept miss less than waits set beforehand, both by the last two crossings. |
+
+A ratio of 1 or more kills it. Fewer than eight crossings in the band is a void. The rest is told and not judged: the bits held, the whole byte, the band from 8 to 20.
+
+*Sized* (`run7.py sim`) on twenty who hang one up, on strings of half a metre to two, let go three times from 60 to 80 degrees, with the phone carried and turned over beforehand, held, twisting and swaying a little, and caught at the end. The five kinds of sensor are taken in turn.
+
+| | As made | Pushed about by a draught |
+| --- | --- | --- |
+| G1 | 0.42 (0.12 to 1.09), stands in 17 of 18 | 1.41, killed in 18 of 18 |
+| G2 | 0.56 (0.42 to 1.02), stands in 17 of 18 | 1.57, killed in 18 of 18 |
+| G3 | 0.80 (0.69 to 1.03), stands in 18 of 20 | 1.07, killed in 20 of 20 |
+
+On the roughest sensor alone (`run7_worst.py`) the three stand in 13 of 13, 13 of 13 and 12 of 14.
+
+*What would kill it.* G1 and G2 fail where a crossing changes by chance about as much as it does by dying down: a draught, a push, strings that slip. Then the last round's change says nothing of the next one's. G3 fails there as well, since what is kept is carried from read to read by a pace that does not last.
+So a kill says that the last four crossings are no way to allow for a wide swing's dying down in the world, or that keeping pays only on swings nothing disturbs.
+
+*What it cannot show.* That the swing reads or writes, or anything of the stage. That a swing's change goes on as it did is the swing's own, put in. The bits are bookkeeping about a recording (R1746).
+
+*What is put in.* Home half way between the tops, all along the recording, which also takes away what the sensor's nought is off by. The axis is the one it turns about most. The swing itself is the longest row of turns each 0.7 to 1.1 as far as the one before. A crossing is told by a cubic through the readings within a tenth of a crossing,
+or 55 ms if that is more. The page does the same, and on three made recordings the two agree to 10⁻¹¹ ms.
+
+*To run it:* `python3 -W ignore -I runs/swb/run7.py run FILE`. It prints the file's sha256. The recording is Tom's, and goes into the repository only if they say so.
