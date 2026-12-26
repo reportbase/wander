@@ -181,9 +181,10 @@ Held, not ruled:
      not follow (R1830, R1834).
    - §5 "The ends and infinity": which end is home is "the chart's choice" (R1648). Elsewhere the orientation gives home
      (R1744, R1770).
-   - K is found two ways, by hits and misses (§5a "It calibrates itself"; §4, R1809) and by home's last step (§5, R1854,
-     R1862). No passage says how the two stand to each other. R1870 since says what a read's K is, the first at which
-     the fisheye next to home is too small to matter, and not whether either way of finding it comes to that.
+   - K is found by hits and misses (§5a "It calibrates itself"; §4, R1809), by home's last step (§5, R1854, R1862), and is
+     said to be the first at which the fisheye next to home is too small to matter (§3, R1870). No passage says how these
+     stand to each other. Worked out on 26 Dec 2026 (`plans/k-two-ways.md`): one rule, home's last step being what says how
+     much fisheye matters. A passage for §5 is offered there and waits on Tom.
 
 ## Open questions
 
