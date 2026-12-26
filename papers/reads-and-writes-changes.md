@@ -1683,3 +1683,9 @@ its curve, or by its coming home", had said the swelling does not tell the K a t
 once physics says how much matters. A sentence in §4 "Whether K is too small is physics' to say" and the opening of §3
 name it. C3.22 is new and C3.19 changed. No premise is moved, and the first page is not changed: which K holds is still
 left to physics there.*
+
+*26 December 2026: R1871 added to §5 as "The two ways to K are one", after "A part that is not fixed" (Tom: "yes, work
+out how the two ways to K stand"; of the wording offered, "yes, record the ruling and add the passage to section 5").
+§3 "K is when the fisheye stops mattering" and §5's opening point to it. C5.66 is new and C3.22 names it. No premise
+is moved, and the first page is not changed. How hits and misses (§5a) stand to the two is worked out in
+`plans/k-two-ways.md` and left on the state page.*

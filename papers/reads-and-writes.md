@@ -1388,13 +1388,13 @@ on a straight line, and it is there at every K. K is the first count at which th
 too small to matter. How it falls as K grows is relation space's: the outer half of that place, alike in weight with
 the inner half, is wider than it by √(1 + t²) − 1, t the slope of one step. That is 8.2% at K = 4, 2.0% at 8 and 0.12%
 at 32, and for a fine read π²/(8K²), half as much again as the quantization loss. The scale, and what is too small to
-matter, are physics' (R1810). If a tenth is too small to matter K is 4, if a hundredth 12, and if a thousandth 36.
-Where what matters is an amount, the scale K divides comes in, and K goes as the cube root of how many times that
-amount the scale is: 10 at a thousand times and 99 at a million. A larger K hides the fisheye there and never takes it
-out of the ring. Half way round to the horizon a place is about twice as wide as the one next to home at every K, and
-the fisheye in it falls only as 1/K. Of the last two places before the endless one the outer is nearly three times as
-wide as the inner, however large K is. But any place can be home (§2; R1824), and the fisheye next to it is then the
-same.
+matter, are physics' (R1810); in a cycle home's last step says it (§5, "The two ways to K are one"; R1871). If a tenth
+is too small to matter K is 4, if a hundredth 12, and if a thousandth 36. Where what matters is an amount, the scale K
+divides comes in, and K goes as the cube root of how many times that amount the scale is: 10 at a thousand times and
+99 at a million. A larger K hides the fisheye there and never takes it out of the ring. Half way round to the horizon
+a place is about twice as wide as the one next to home at every K, and the fisheye in it falls only as 1/K. Of the
+last two places before the endless one the outer is nearly three times as wide as the inner, however large K is. But
+any place can be home (§2; R1824), and the fisheye next to it is then the same.
 
 Three things go with it. *The first* is part of what K is said to be, since every larger K passes too; what would stop
 a thing there is not said (R1811). *Its halves* are a choice of measure: held against the next place over, the same
@@ -1957,12 +1957,12 @@ series'.
 
 The passages on the write give its rule, worked out. "What the next read is", "How much of the record is enough" and
 "The loss is the steps still to come" say what the next read needs and what further reads bring. "K from home's last
-step", "Half the last step", "A part that is not fixed" and "The width by many steps" say how wide its places are. "A
-most to K", "An answer that leans" and "A lean and the next places" say what is lost where K has a most, or where a
-place is not kept for certain. "When the thing has gone a place" and "What a beat is for" say when the read comes, and
-"What keeping a place is for" and "Two writes, two questions" what a kept place and a kept record are good for. "A
-turn gone through again" stretches with no move, and "A home that is drawn" and "A ridge" find a place kept, or the
-next home put there, once.
+step", "Half the last step", "A part that is not fixed" and "The width by many steps" say how wide its places are, and
+"The two ways to K are one" what that has to do with the fisheye. "A most to K", "An answer that leans" and "A lean
+and the next places" say what is lost where K has a most, or where a place is not kept for certain. "When the thing
+has gone a place" and "What a beat is for" say when the read comes, and "What keeping a place is for" and "Two writes,
+two questions" what a kept place and a kept record are good for. "A turn gone through again" stretches with no move,
+and "A home that is drawn" and "A ridge" find a place kept, or the next home put there, once.
 
 What in the world does any of it act after act is §15a's question. A grain of dust and a layer of rock each keep one
 place of the K and start the next read from it, the grain by an answer that leans and the layer sharply, of a thing
@@ -2243,6 +2243,21 @@ are and with none of them known, by finitely many places whose width, or width a
 forth between widening and narrowing. Neither paper has the rule by the last step alone. It, the line at 2, and the
 six and the two were not found stated, on eight searches, with one paper read and those two in part, which is thin
 (R1806).
+
+**The two ways to K are one** (R1871). A read's K is the first count at which the fisheye next to home is too small to
+matter (§3; R1870), and that leaves open what matters. The write says it. Places no wider than the step home has just
+taken are places whose fisheye, next to home, is no more than that step's own, however the fisheye is measured
+(exact). So the least K the clause allows is that first count, and for a small step what is too small to matter is an
+eighth of the step's square, once right round being 2π. Held against a share that stays put instead, K has a most ("A
+most to K", below); held against the step's length and not its square, K stops as well.
+
+For a thing that holds still the fisheye never stops mattering. By places as wide as the step, the next read's two
+places beside home are the two halves of the place just kept, unlike as seen from the old home and alike from the new
+(exact). For a thing that moves the fisheye settles, by the half, at about a thirtieth of what the move takes
+(computed). The step comes of the thing's moves, so what matters is still the world's (R1810), and that the places are
+held against it is still put in. Every K has one fisheye next to home, so any rule for K can be said in its words;
+what is found is what it may be held against. The reading was not searched for (`runs/k-two-ways/check.py`;
+`plans/k-two-ways.md`).
 
 **The width by many steps** (R1856, R1857). The places can follow home's steps over many reads, as ripples in sand
 follow the water's strokes (§15a): at each read the square of their width goes a part 1/T of the way to the square of

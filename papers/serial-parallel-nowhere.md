@@ -10643,6 +10643,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1871** (26 Dec 2026; Tom: "yes, work out how the two ways to K stand"; of the wording offered: "yes, record the
+  ruling and add the passage to section 5"). **The two ways to K are one. A read's K is the first count at which the
+  fisheye next to home is too small to matter, and that leaves open what matters. The write says it: places no wider
+  than the step home has just taken are places whose fisheye, next to home, is no more than that step's own.** Exact,
+  by any measure of the fisheye. For a small step what is too small to matter is an eighth of the step's square. A
+  share that stays put, or a part of the step's length, stops K. What matters is still the world's, the step coming of
+  the thing's moves, and the comparison is still put in. Refines R1870 and R1862; on R1810, R1854 and R1857. The
+  reading not searched for. `runs/k-two-ways/check.py`, `plans/k-two-ways.md`. No new number (R1698).
 - **R1870** (26 Dec 2026; Tom: "relation space does not give K. k is when the fish eye distortion is small enough not
   to matter."; of the wording offered: "yes, record the ruling and change those two lines"). **Relation space does not
   give K. K is the first count at which the fisheye, in the place next to home, is too small to matter. How the fisheye
@@ -15500,6 +15508,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   is when the fisheye stops mattering", new, C3.22. The two lines that said the swelling does not tell the K a thing
   should have, in §3 "The stretch tells K" and §6 "By its curve, or by its coming home", now point to it, as does §4
   "Whether K is too small is physics' to say".
+- **R1871 recorded** (26 Dec 2026; Tom: "yes, record the ruling and add the passage to section 5"): *Reads and Writes*
+  §5 "The two ways to K are one", new, after "A part that is not fixed", C5.66. §3 "K is when the fisheye stops
+  mattering" and §5's opening point to it. The sentence on a thing that holds still was made exact against the wording
+  offered: the next places are the kept place's two halves by places as wide as the step, and not by every narrower
+  rule.
 - **IVG plan** (26 Dec 2026; Tom: "we could invent our own physics, just some arbitrary rules, it should be possible,
   because it's the paint, not the stage."; "yes, write the plan for the invented gravity"; `plans/ivg-plan.md`; no ruling,
   not run). It comes from the squeeze (Tom: "there is kind of a forced squeezing here, when physics meets geometry, or the
@@ -15516,7 +15529,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   together with no beat known were told to 0.0265 where 0.039 was said, since over one road they miss together. With no
   beat known they missed by a half to under a third of what one thing did. Made up, so no evidence about the world.
 - **The two ways to K** (26 Dec 2026; Tom: "yes, work out how the two ways to K stand"; `plans/k-two-ways.md`,
-  `runs/k-two-ways/check.py`; no ruling yet, a passage for *Reads and Writes* §5 offered). R1870's K, the first at which the
+  `runs/k-two-ways/check.py`; ruled the same day, R1871). R1870's K, the first at which the
   fisheye next to home is too small to matter, and the write's, places no wider than home's last step (R1862), are one rule
   with a blank and what fills it: what matters is the fisheye across that step, an eighth of its square for a small step
   (exact). A line that stays put is a most to K; one that falls only as the step's length stops K too. Two of seven lines
