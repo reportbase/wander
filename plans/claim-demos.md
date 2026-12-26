@@ -27,7 +27,7 @@ holds: title, controls and figures, no text.
 | **Put in 4.** The 1 is a length | `read-back.html` | yes: the length not given, or given wrong; the two moved without the drawing |
 | What lies across; any two reads cross in one place | `reads-cross.html` | yes: none negative, the triangle alone |
 | No place is preferred | `any-centre.html` | no. This said "yes: the two buckets' rule" until later the same day. Two buckets look the same from every centre too (§3), so they break the density and not this |
-| No member is preferred, and neither has a size | `tipping.html`, `plank.html`, both sides made ten times as large | yes, on `tipping.html`: one a counted as two b |
+| No member is preferred, and neither has a size | `on-its-side.html`; `tipping.html`, `plank.html`, both sides made ten times as large | yes, on `on-its-side.html` and `tipping.html`: one a counted as two b |
 | The nexus | `plank.html`: gravity finds it, or two gases do | yes: what acts on both acting twice as hard on a |
 | Mixture | `two-swings.html` | yes |
 | The turn, and the ring the K places make | `join.html` | yes, the ring: the join cut |
@@ -302,3 +302,23 @@ Arrows show how hard it acts on one of each, and stand there from the start.
 
 **Checked.** `runs/read-alone/unequal.py`, in symbols and fractions: the plank's motion with unlike pulls, where it and the wall rest and that they come back there, and the 144 pairs of piles from 1 to 12. The pages against it: names swapped and one a as one b, 144 records of 144 alike; one a as two b, none alike, and each beam within 3 parts in 100,000 of its share. The plank and the tube, 32 settings, at rest within 10⁻¹⁴
 of theirs. The cut ring stops at K at each of 7 K and 4 paint lengths. With nothing taken away the beams and the rings are drawn as they were. `npm test` was not run.
+
+## 13. Turned on its side (`on-its-side.html`)
+
+25 December (Tom, asked whether to build a demo where one name, a or b, is preferred: "yes"). Section 12's button on `tipping.html` was merged between the asking and the yes. It takes the same part away, with two beams. This has what that leaves out, by the list at the top: something everyone knows, the K places, and every case at once.
+
+**What it shows.** A screen turned on its side is the same screen, and its width and height have changed names. a is how wide it stands and b how high, and a read of K leaves which of its places, from all a to all b, the shape is in. The visitor's own screen stands in a corner, its far corner to drag. Beside it is every shape there is, laid straight twice, standing and on its side, with a line from each cut to its fellow.
+With one a counted as one b the lines are upright, and the place it is in standing, counted from all a, is the place it is in on its side, counted from all b. That is the first page's "naming a as b changes nothing". Drag the corner straight out from home and nothing changes either: no size is asked.
+
+**To take away: that neither name is preferred.** Count one a as t of b, a thumb of t. The cuts are then at b/a = t tan(jπ/2K), and turned over at 1/t of that. The lines lean, and most shapes are in one place standing and in another on their side. At one a as two b, 0.41 of all shapes are told unlike at K = 2, 0.87 at K = 8 and 0.94 at K = 16. The square, a = b, is no longer on the middle cut, and is told as mostly a both ways.
+Gold stays on a = b, which turning over still leaves where it is: what has left it is the read's middle cut.
+
+**What stands.** The K places. They are as many, and alike under a step of their own, s → (s + te)/(1 − se/t) with e = tan(π/2K), and still no size is asked. What goes with a preferred name is that changing the names changes nothing, and with it that the nexus is the read's middle. So no screen left standing tells it: it takes the turn.
+
+**Why only one way to count does.** The K − 1 inner cuts multiply to t^(K − 1), as tan x tan(π/2 − x) = 1, and turned over to 1/t^(K − 1). If every shape is told alike the two sets of cuts are one set, so t = 1, at any K of 2 or more. The lower figure tries 17 ways to count, from a quarter of a b to four, at ten K from 2 to 16: full in the one column, at every K, and nowhere else.
+
+**What is put in.** That a side of a screen is told by the same rule across as up; measuring across in one unit and up in another is a thumb of their ratio. The figure's share counts shapes evenly round the turn, which is the page's choice; that a square is full or not does not hang on it.
+
+**What it does not show.** Why no member is preferred: that comes out of what is put in for the read, by an argument (R1830). A screen's sides are amounts, and a picture of a and b, not a relation space found in the world.
+
+**Checked.** `runs/on-its-side/check.py`, to 60 places: the products, the step, and the share of shapes told alike in all 170 cases, got from the overlap of the places. The page agrees with it to 7 parts in 10¹⁶. On the page itself, 3,990 shapes at one a as one b are all told alike, and none changes place when made 37 times as large. Mouse, keys and touch in a phone's window work, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
