@@ -48,11 +48,12 @@ canvas:focus-visible { outline: 2px solid var(--fg); }
 #band { aspect-ratio: 640 / 330; }
 .under { display: grid; grid-template-columns: minmax(0, 330px) minmax(0, 1fr); gap: 18px 22px; align-items: center; }
 .pair { display: flex; gap: 18px; align-items: flex-end; }
-.controls { flex-direction: column; align-items: flex-start; gap: 16px; }
+.controls { gap: 16px 24px; }
 /* on a narrow screen the drawing comes first, then K, then the ring */
 @media (max-width: 760px) { body { padding-top: 14px; } main { gap: 12px; } h1 { font-size: 24px; } .figure { border-radius: 10px; }
   #win { aspect-ratio: 10 / 7; } #band { aspect-ratio: 10 / 7.4; }
-  .under { grid-template-columns: minmax(0, 1fr); gap: 12px; } .controls { display: contents; } .under > .figure { order: 1; } .ctl { order: 2; } .pair { order: 0; justify-content: space-between; } #cK { flex: 1; } #cK .range { width: 100%; } }
+  .under { grid-template-columns: minmax(0, 1fr) auto; gap: 12px 18px; } .under > .figure, .ctl { grid-column: 1 / -1; } .controls { display: contents; } .under > .figure { order: 1; } .ctl { order: 2; } #cP { order: 0; grid-column: auto; align-self: end; } .pair { order: 0; justify-content: space-between; } #cK { flex: 1; } #cK .range { width: 100%; } }
+@media (max-width: 359px) { .pair, #cP { grid-column: 1 / -1; } }
 </style>
 </head>
 <body>
@@ -62,13 +63,14 @@ canvas:focus-visible { outline: 2px solid var(--fg); }
     <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
   </header>
 
-  <div class="figure"><canvas id="win" tabindex="0" role="slider" aria-label="A third of a drawing that goes all the way round, seen from its middle. Drag it, or press the arrows, to turn. Its end meets its beginning in the moon, and the train crosses there" aria-valuemin="0" aria-valuemax="360" aria-valuenow="0"></canvas></div>
+  <div class="figure"><canvas id="win" tabindex="0" role="slider" aria-valuemin="0" aria-valuemax="360" aria-valuenow="0"></canvas></div>
 
   <div class="under">
     <div class="controls">
       <div class="pair"><div class="ctl" id="cK"><span id="lk">K <b id="kv"></b></span><input class="range" id="K" type="range" min="2" max="60" step="1" aria-labelledby="lk"></div><div class="ctl" id="cN"><span id="ln">No fisheye</span><div class="seg" role="group" aria-labelledby="ln"><button type="button" id="bNone"></button></div></div></div>
       <div class="ctl"><span id="lf">The fisheye</span><div class="seg" id="segF" role="group" aria-labelledby="lf"><button type="button" data-v="look">Across the look</button><button type="button" data-v="place">In each place</button><button type="button" data-v="join">At the join</button></div></div>
       <div class="ctl"><span id="le">The two ends</span><div class="seg" id="segE" role="group" aria-labelledby="le"><button type="button" data-v="0">Apart</button><button type="button" data-v="1">Joined</button></div></div>
+      <div class="ctl" id="cP"><span id="lp">The drawing</span><div class="seg" role="group" aria-labelledby="lp"><button type="button" id="bPlay">Another</button></div></div>
       <div class="ctl"><span id="lg">Go round</span><div class="seg" role="group" aria-labelledby="lg"><button type="button" id="bGo">Go</button><button type="button" id="bJoin">To the join</button></div></div>
     </div>
     <div class="figure"><canvas id="band" role="img" aria-label="The whole drawing as a band of flat places round the one who looks, the third that is seen lit. With the ends apart it lies open; joined, it is a ring"></canvas></div>
@@ -88,10 +90,12 @@ canvas:focus-visible { outline: 2px solid var(--fg); }
   //     f(8K tan(pi/4K) - 2 pi), which is C6.8's sum for places faced at their middles.
   // K FROM NO FISHEYE.  The first K at which all of it together, right round, is under one pixel of this screen: then none can be seen in any place, and the two ends meet.  The pixel is the
   //   screen's and is put in; which K a thing has is not said here.  A larger window has a larger K, as the root of its width.
-  // The drawing itself is made up.  Nothing here is evidence about the world.
+  // ANOTHER DRAWING (the same day, Tom: "and the image could be swapped out, the stage does not change", "just as a button to show different drawings or plays."; R1636, R1732).  The drawing is the
+  //   play: the button puts another in its place, and nothing else is touched.  K, the places, the gap and the ring are worked out from the window's size alone and ask nothing of what is drawn.
+  // The drawings are made up.  Nothing here is evidence about the world.
   var $ = function (id) { return document.getElementById(id); }, TAU = 2 * Math.PI, q = new URLSearchParams(location.search);
   var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var st = { K: 0, auto: true, fish: 'place', at: 0, c: 1, go: false, to: null };                                 // at: which way it faces, 0 at the join and round to 1; c: how much of a whole turn the band is bent through
+  var st = { K: 0, auto: true, fish: 'place', at: 0, c: 1, go: false, to: null, play: 0 };                                 // at: which way it faces, 0 at the join and round to 1; c: how much of a whole turn the band is bent through
   var win = $('win'), band = $('band'), W = 0, H = 0, f = 0, L = 0, flat = 0, strip = null, small = null, col = {}, dpr = 1, PAD = 8;
 
   // ── K, FROM NO FISHEYE ──
@@ -104,7 +108,8 @@ canvas:focus-visible { outline: 2px solid var(--fg); }
     top: ['#11152a', '#4b5b87', '#76aab1', '#363060'], mid: ['#1e2646', '#bd8d97', '#b0d2cd', '#a2566c'], low: ['#46507a', '#f4d2b2', '#f0f1e2', '#f0a87f'],
     far: ['#323c62', '#97879a', '#9bbab6', '#85506d'], near: ['#212a4b', '#6d6683', '#668f8a', '#5b3a59'], bank: ['#141a31', '#454868', '#3c6562', '#382742'],
     water: ['#27305a', '#d3aaa2', '#add0cb', '#c07a72'], deep: ['#131830', '#7d7391', '#5f938f', '#5a3a5c'], stone: ['#8f96b4', '#e2c4b0', '#e3dac6', '#d59a84'], shade: ['#4d5579', '#a98a8b', '#a39c8c', '#8a5566'],
-    cloud: ['#2b3458', '#f7dfca', '#fbfaf2', '#f6c3a2'], wall: ['#59608a', '#e9cdb8', '#f3ecdc', '#dda18a'], roof: ['#2a3054', '#8a5f69', '#a8604f', '#6b3a4e'], lit: ['#ffe6b0', '#ffe9c4', '#5c7f86', '#ffdca0'] };
+    cloud: ['#2b3458', '#f7dfca', '#fbfaf2', '#f6c3a2'], wall: ['#59608a', '#e9cdb8', '#f3ecdc', '#dda18a'], roof: ['#2a3054', '#8a5f69', '#a8604f', '#6b3a4e'], lit: ['#ffe6b0', '#ffe9c4', '#5c7f86', '#ffdca0'],
+    skyT: ['#8797b4', '#93b9d6', '#6fa9cf', '#b58f9c'], skyL: ['#dfe5ec', '#f3dfe0', '#dcecec', '#f6d3ac'], leaf: ['#eef3f7', '#e9a9b8', '#5f9a68', '#cf7c48'], road: ['#eef2f6', '#c9c6c4', '#cdc4b4', '#c8b19d'], roadD: ['#c3ccda', '#9d9ba6', '#a59b92', '#9c8480'], kerb: ['#ffffff', '#e2dfdb', '#e6dfd2', '#dccab8'] };   // the last six a year: winter, spring, summer, autumn
   function hex(h) { return [1, 3, 5].map(function (i) { return parseInt(h.substr(i, 2), 16); }); }
   Object.keys(HOURS).forEach(function (k) { HOURS[k] = HOURS[k].map(hex); });
   function shares(x) { var c = Math.cos(TAU * x), s = Math.sin(TAU * x); return [c > 0 ? c * c : 0, s > 0 ? s * s : 0, c < 0 ? c * c : 0, s < 0 ? s * s : 0]; }
@@ -113,11 +118,19 @@ canvas:focus-visible { outline: 2px solid var(--fg); }
   function peak(n, p, x) { return 1 - Math.abs(Math.sin(Math.PI * (n * x + p))); }
   function chance(n) { var a = n | 0; return function () { a = (a + 0x6d2b79f5) | 0; var t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 
-  function paint(g, L, high, y0, f) {
-    var X = function (x) { return x * L; }, Y = function (v) { return y0 - v * f; }, i, r = chance(7);
+  function tools(g, L, y0, f) {                                                                                     // what the drawings share
+    function X(x) { return x * L; }
+    function Y(v) { return y0 - v * f; }
     function along(name, a) { var G = g.createLinearGradient(0, 0, L, 0); for (var i = 0; i <= 48; i++) G.addColorStop(i / 48, rgb(hour(name, i / 48), a)); return G; }
     function round(fn) { [-1, 0, 1].forEach(function (k) { g.save(); g.translate(k * L, 0); fn(); g.restore(); }); }              // what stands across the join is drawn at both ends
     function disc(x, v, rad) { g.beginPath(); g.arc(X(x), Y(v), rad * f, 0, TAU); g.fill(); }
+    function wash(n, m, v0, v1, fn) { var c = document.createElement('canvas'), k = 0; c.width = n; c.height = m; var h = c.getContext('2d'), im = h.createImageData(n, m), dots = chance(3); for (var j = 0; j < m; j++) for (var i = 0; i < n; i++) { var o = fn((i + 0.5) / n, v0 + (v1 - v0) * (j + 0.5) / m), grain = dots() - 0.5; for (var b = 0; b < 3; b++) im.data[k++] = o[b] + grain; im.data[k++] = 255; } h.putImageData(im, 0, 0); g.drawImage(c, 0, 0, n, m, 0, Y(v0), L, (v0 - v1) * f); }
+    return { X: X, Y: Y, along: along, round: round, disc: disc, wash: wash };
+  }
+  function mix(a, b, t) { return [0, 1, 2].map(function (i) { return a[i] + (b[i] - a[i]) * t; }); }
+
+  function viaduct(g, L, high, y0, f) {
+    var T = tools(g, L, y0, f), X = T.X, Y = T.Y, along = T.along, round = T.round, disc = T.disc, i, r = chance(7);
     // the sky
     var sky = document.createElement('canvas'), n = 1440, m = 256; sky.width = n; sky.height = m; var sg = sky.getContext('2d'), im = sg.createImageData(n, m), top = y0 / f, k = 0, dots = chance(3), at = []; for (i = 0; i < n; i++) at.push(['low', 'mid', 'top'].map(function (w) { return hour(w, (i + 0.5) / n); }));
     for (var j = 0; j < m; j++) for (i = 0; i < n; i++) { var v = top * (1 - (j + 0.5) / m), t = Math.min(1, v / 0.62), A = at[i][0], B = at[i][1], C = at[i][2], e = Math.min(1, t / 0.42), d = Math.max(0, (t - 0.42) / 0.58), grain = dots() - 0.5;
@@ -161,6 +174,71 @@ canvas:focus-visible { outline: 2px solid var(--fg); }
       g.fillStyle = '#6d4f49'; g.fillRect(cx - R * 0.2, cy + R * 1.5, R * 0.4, R * 0.28); g.fillStyle = a; g.beginPath(); g.arc(cx, cy, R, 0, TAU); g.fill(); g.fillStyle = b; g.beginPath(); g.ellipse(cx, cy, R * 0.72, R, 0, 0, TAU); g.fill(); g.fillStyle = a; g.beginPath(); g.ellipse(cx, cy, R * 0.32, R, 0, 0, TAU); g.fill(); }
     [[0.205, 0.33, 0.05, '#7d5a78', '#f3dcc4'], [0.345, 0.32, 0.07, '#c96f58', '#f5e6cf'], [0.42, 0.29, 0.042, '#3f7672', '#e9efe0'], [0.565, 0.27, 0.06, '#d49a6a', '#fbf4e4'], [0.69, 0.35, 0.05, '#4c5f86', '#f3cdb0'], [0.79, 0.3, 0.064, '#a94f55', '#f2c39c']].forEach(function (b) { balloon.apply(null, b); });
   }
+
+  // A street through the year: winter at the join, summer half way round.
+  function street(g, L, high, y0, f) {
+    var T = tools(g, L, y0, f), X = T.X, Y = T.Y, round = T.round, disc = T.disc, r = chance(11), i, top = y0 / f, ground = -0.15, N = 32;
+    T.wash(720, 200, top, ground, function (x, v) { return mix(hour('skyL', x), hour('skyT', x), Math.min(1, Math.max(0, v / 0.62))); });
+    g.fillStyle = 'rgba(255,253,240,0.30)'; disc(0.5, 0.47, 0.1); g.fillStyle = '#fffdf0'; disc(0.5, 0.47, 0.062);
+    var wide = [], sum = 0, tint = ['#c98f74', '#e6d3b3', '#7fa09a', '#d9b48f', '#a9707a', '#dfe2d8', '#8e9bb8', '#c7a9a4'].map(hex), at = 0;
+    for (i = 0; i < N; i++) { wide.push(0.8 + 0.5 * r()); sum += wide[i]; } wide = wide.map(function (w) { return w / sum; }); at = -wide[0] / 2;
+    wide.forEach(function (w, n) { var x0 = at, x = at + w / 2, y = (x + 1) % 1, tall = 0.27 + 0.13 * r(), kind = Math.floor(r() * 3), c = tint[(n * 3 + Math.floor(r() * 2)) % tint.length], cold = shares(y)[0], cols = w * L / f > 0.2 ? 3 : 2, rows = tall > 0.34 ? 4 : 3, lit = r(); at += w;
+      var W1 = w * L, left = X(x0), roof = Y(ground + tall), rh = 0.075 * f, snow = 'rgba(247,250,252,' + (0.95 * cold).toFixed(3) + ')', dark = rgb(mix(c, [58, 48, 66], 0.62));
+      function gable(d) { g.beginPath(); if (kind === 0) { g.moveTo(left - 0.004 * f, roof + d); g.lineTo(left + W1 / 2, roof - rh * 1.25 + d); g.lineTo(left + W1 + 0.004 * f, roof + d); } else if (kind === 1) { g.moveTo(left, roof + d); g.lineTo(left + 0.03 * f, roof - rh + d); g.lineTo(left + W1 - 0.03 * f, roof - rh + d); g.lineTo(left + W1, roof + d); } else { g.rect(left - 0.004 * f, roof - 0.02 * f + d, W1 + 0.008 * f, 0.02 * f); } g.closePath(); }
+      round(function () { g.fillStyle = dark; g.fillRect(left + W1 * 0.68, roof - rh * 1.35, 0.028 * f, rh * 1.35); gable(0); g.fill(); if (cold > 0.03) { g.save(); gable(0); g.clip(); g.fillStyle = snow; g.fillRect(left - f, roof - rh * 1.4, 3 * f, kind === 2 ? rh * 1.25 : rh * 1.02); g.restore(); }
+        g.fillStyle = rgb(c); g.fillRect(left, roof, W1 + 0.6, tall * f); g.fillStyle = 'rgba(50,40,60,0.10)'; g.fillRect(left, roof, 0.006 * f, tall * f); g.fillStyle = 'rgba(255,255,255,0.25)'; g.fillRect(left, roof + 0.004 * f, W1, 0.006 * f);
+        for (var a = 0; a < rows; a++) for (var b = 0; b < cols; b++) { var ww = 0.034 * f, wh = 0.044 * f, cx = left + W1 * (b + 0.5) / cols, cy = roof + 0.03 * f + a * 0.076 * f, door = a === rows - 1 && b === (n % cols); if (cy + wh > Y(ground) - 0.004 * f && !door) continue; g.fillStyle = 'rgba(255,255,255,0.75)'; g.fillRect(cx - ww / 2 - 0.004 * f, (door ? Y(ground + 0.085) : cy) - 0.004 * f, ww + 0.008 * f, (door ? 0.085 * f : wh) + 0.008 * f); if (door) { g.fillStyle = dark; g.fillRect(cx - ww / 2, Y(ground + 0.085), ww, 0.085 * f); continue; }
+          g.fillStyle = rgb(mix(hex('#5f7c88'), hex('#ffdf9c'), Math.min(1, cold * 1.2 * (((lit * 97 + a * 5 + b * 3) % 3 | 0) > 0 ? 1 : 0)))); g.fillRect(cx - ww / 2, cy, ww, wh); g.fillStyle = 'rgba(255,255,255,0.75)'; g.fillRect(cx - 0.0015 * f, cy, 0.003 * f, wh); } }); });
+    T.wash(720, 60, ground, y0 / f - high / f, function (x, v) { return mix(hour('road', x), hour('roadD', x), Math.min(1, (ground - v) / 0.35)); });
+    g.fillStyle = T.along('kerb'); g.fillRect(0, Y(ground), L, 0.02 * f); g.fillStyle = 'rgba(60,55,75,0.35)'; g.fillRect(0, Y(ground - 0.02), L, 0.004 * f); g.fillRect(0, Y(-0.232), L, 0.004 * f); g.fillRect(0, Y(-0.262), L, 0.005 * f);
+    for (i = 0; i < 48; i++) { g.fillStyle = 'rgba(255,255,255,0.45)'; g.fillRect(X((i + 0.28) / 48), Y(-0.385), L / 48 * 0.44, 0.012 * f); }
+    // trees and lamps, evenly all round
+    for (i = 0; i < 24; i++) (function (x, n) { round(function () { var c = X(x), b = Y(ground - 0.008); if (n % 2) { g.fillStyle = '#4a4458'; g.fillRect(c - 0.003 * f, b - 0.2 * f, 0.006 * f, 0.2 * f); g.beginPath(); g.arc(c, b - 0.205 * f, 0.013 * f, 0, TAU); g.fillStyle = '#ffe9b8'; g.fill(); } else { g.fillStyle = '#6b5148'; g.fillRect(c - 0.006 * f, b - 0.12 * f, 0.012 * f, 0.12 * f); g.fillStyle = rgb(hour('leaf', x)); [[0, 0.17, 0.052], [-0.034, 0.14, 0.036], [0.036, 0.142, 0.034]].forEach(function (d) { g.beginPath(); g.arc(c + d[0] * f, b - d[1] * f, d[2] * f, 0, TAU); g.fill(); }); g.fillStyle = 'rgba(255,255,255,0.16)'; g.beginPath(); g.arc(c - 0.014 * f, b - 0.184 * f, 0.026 * f, 0, TAU); g.fill(); } }); })((i + 0.5) / 24, i);
+    // the tram, standing across the join
+    round(function () { for (var i = -1; i <= 1; i++) { var len = 0.26, c = i * 0.266 * f, x0 = c - len * f / 2, y = Y(-0.095); g.fillStyle = '#c4685a'; g.beginPath(); if (g.roundRect) g.roundRect(x0, y, len * f, 0.135 * f, [i < 0 ? 0.03 * f : 0.006 * f, i > 0 ? 0.03 * f : 0.006 * f, 0.006 * f, 0.006 * f]); else g.rect(x0, y, len * f, 0.135 * f); g.fill(); g.fillStyle = '#f3ead8'; g.fillRect(x0, y + 0.078 * f, len * f, 0.012 * f); g.fillStyle = '#ffe3a6'; for (var w = 0; w < 6; w++) g.fillRect(x0 + (0.016 + w * 0.0388) * f, y + 0.02 * f, 0.031 * f, 0.045 * f); g.fillStyle = '#2b2a3c'; [-0.085, -0.055, 0.055, 0.085].forEach(function (d) { g.beginPath(); g.arc(c + d * f, Y(-0.234), 0.014 * f, 0, TAU); g.fill(); }); } });
+    // snow, and leaves coming down
+    for (i = 0; i < 1500; i++) { var x = r(), v = -0.4 + r() * (top + 0.4), big = r(), s = shares(x), wet = r(); if (wet < s[0] * 0.9) { g.fillStyle = 'rgba(255,255,255,' + (0.5 + 0.5 * big).toFixed(2) + ')'; disc(x, v, 0.0022 + 0.0035 * big); } else if (wet > 1 - s[3] * 0.10) { g.fillStyle = big < 0.5 ? '#c9774c' : '#d9a05c'; disc(x, v * 0.8, 0.006); } }
+  }
+
+  // Planets over a moon: one with rings at the join.
+  function planets(g, L, high, y0, f) {
+    var T = tools(g, L, y0, f), X = T.X, Y = T.Y, round = T.round, disc = T.disc, r = chance(5), i, top = y0 / f, low = (y0 - high) / f, A = hex('#2f7078'), B = hex('#80507f'), deep = hex('#10122a'), S = Math.sin;
+    T.wash(960, 220, top, low, function (x, v) { var h = 0.24 + 0.12 * S(TAU * (2 * x + 0.3)) + 0.05 * S(TAU * (5 * x)), a = (v - h) / 0.2, b = Math.exp(-a * a) * (0.62 + 0.24 * S(TAU * (3 * x + 0.1)) + 0.14 * S(TAU * (7 * x + 3 * v))); return mix(deep, mix(A, B, 0.5 + 0.5 * Math.cos(TAU * (x + 0.06))), 0.8 * b); });
+    for (i = 0; i < 1300; i++) { var sx = r(), sv = -0.15 + r() * (top + 0.15), big = r(); g.fillStyle = 'rgba(255,250,238,' + (0.3 + 0.7 * big).toFixed(2) + ')'; disc(sx, sv, 0.001 + 0.0026 * big * big * big); }
+    function planet(x, v, R, c, o) { round(function () { var cx = X(x), cy = Y(v), q = R * f; c = c.map ? c : hex(c);
+      function hoop(from) { if (!o.ring) return; [[1.95, 0.10, 0.85], [1.7, 0.16, 0.6], [1.45, 0.07, 0.75]].forEach(function (h) { g.strokeStyle = rgb(hex(o.ring), h[2]); g.lineWidth = h[1] * q; g.beginPath(); g.ellipse(cx, cy, h[0] * q, h[0] * q * 0.24, -0.22, from, from + Math.PI); g.stroke(); }); }
+      hoop(Math.PI); g.save(); g.beginPath(); g.arc(cx, cy, q, 0, TAU); g.fillStyle = rgb(c); g.fill(); g.clip();
+      (o.bands || []).forEach(function (b) { g.fillStyle = b[2]; g.beginPath(); g.ellipse(cx, cy + b[0] * q, q * 1.3, b[1] * q, -0.12, 0, TAU); g.fill(); }); (o.pits || []).forEach(function (b) { g.fillStyle = 'rgba(40,30,60,0.22)'; g.beginPath(); g.arc(cx + b[0] * q, cy + b[1] * q, b[2] * q, 0, TAU); g.fill(); });
+      g.fillStyle = 'rgba(12,12,36,0.42)'; g.beginPath(); g.rect(cx - 2 * q, cy - 2 * q, 4 * q, 4 * q); g.arc(cx - 0.3 * q, cy - 0.22 * q, 1.06 * q, 0, TAU, true); g.fill(); g.restore(); hoop(0); }); }
+    var pits = [[-0.4, -0.3, 0.2], [0.2, -0.5, 0.12], [0.1, 0.15, 0.26], [-0.45, 0.4, 0.13], [0.55, 0.05, 0.1], [0.3, 0.6, 0.15]];
+    planet(0, 0.25, 0.125, '#e3c39a', { ring: '#d9b9a0', bands: [[-0.45, 0.13, 'rgba(190,120,90,0.45)'], [0.08, 0.1, 'rgba(255,245,225,0.5)'], [0.42, 0.15, 'rgba(190,120,90,0.4)']] });
+    planet(0.1, 0.4, 0.034, '#b9c3cf', { pits: pits }); planet(0.215, 0.2, 0.17, '#cf8a6c', { bands: [[-0.62, 0.12, 'rgba(250,225,195,0.55)'], [-0.2, 0.1, 'rgba(140,70,70,0.45)'], [0.1, 0.12, 'rgba(250,225,195,0.5)'], [0.5, 0.17, 'rgba(140,70,70,0.4)']] });
+    planet(0.302, 0.36, 0.046, '#8fc0b4', { bands: [[0.1, 0.2, 'rgba(255,255,255,0.3)']] }); planet(0.4, 0.27, 0.085, '#8a78a8', { pits: pits }); planet(0.5, 0.34, 0.1, '#7fb6ae', { ring: '#bfe0d6', bands: [[-0.2, 0.16, 'rgba(255,255,255,0.35)'], [0.4, 0.13, 'rgba(40,90,110,0.35)']] });
+    planet(0.6, 0.17, 0.05, '#d8a7a0', { pits: pits }); planet(0.71, 0.27, 0.15, '#6f86b4', { bands: [[-0.5, 0.1, 'rgba(255,255,255,0.35)'], [-0.05, 0.16, 'rgba(60,60,110,0.4)'], [0.45, 0.1, 'rgba(255,255,255,0.28)']] }); planet(0.79, 0.4, 0.03, '#e8e0cc', { pits: pits }); planet(0.885, 0.2, 0.06, '#c9727f', { bands: [[0, 0.16, 'rgba(255,235,220,0.4)']] });
+    // the moon that is stood on, with a line of posts run straight round it
+    function land(c, fn) { g.fillStyle = c; g.beginPath(); g.moveTo(0, Y(low) + 9); for (var i = 0; i <= 1440; i++) g.lineTo(X(i / 1440), Y(fn(i / 1440))); g.lineTo(L, Y(low) + 9); g.fill(); }
+    land('#4a4a70', function (x) { return -0.1 + 0.075 * Math.pow(peak(8, 0.3, x), 1.3) + 0.02 * peak(29, 0.2, x); }); land('#6f6d92', function (x) { return -0.14 + 0.022 * S(TAU * (4 * x + 0.2)) + 0.01 * S(TAU * (11 * x)); });
+    for (i = 0; i < 150; i++) (function (x, d, w) { round(function () { var cy = Y(-0.2 - d), a = w * f, b = a * (0.16 + d * 0.5); g.fillStyle = 'rgba(30,28,66,0.30)'; g.beginPath(); g.ellipse(X(x), cy, a, b, 0, 0, TAU); g.fill(); g.fillStyle = 'rgba(200,196,224,0.35)'; g.beginPath(); g.ellipse(X(x) + a * 0.06, cy + b * 0.3, a * 0.86, b * 0.78, 0, 0, TAU); g.fill(); }); })(r(), 0.75 * r() * r(), 0.018 + 0.05 * r());
+    [0.045, 0.3, 0.37, 0.56, 0.655, 0.93].forEach(function (x, n) { var R = (0.05 + 0.016 * (n % 3)) * f, c = X(x), b = Y(-0.165); g.fillStyle = '#c9cfe0'; g.beginPath(); g.arc(c, b, R, Math.PI, 0); g.fill(); g.fillStyle = 'rgba(60,60,110,0.30)'; g.beginPath(); g.arc(c, b, R, -Math.PI / 2.6, 0); g.lineTo(c, b); g.fill(); g.fillStyle = '#ffdf9c'; for (var k = -1; k <= 1; k++) g.fillRect(c + k * R * 0.42 - R * 0.11, b - R * 0.42, R * 0.22, R * 0.2); });
+    g.fillStyle = '#d8dced'; g.fillRect(0, Y(-0.235), L, 0.005 * f); g.fillRect(0, Y(-0.262), L, 0.005 * f); for (i = -1; i <= 96; i++) { g.fillRect(X(i / 96) - 0.0035 * f, Y(-0.222), 0.007 * f, 0.075 * f); }
+    round(function () { var c = X(0), y = Y(-0.225); g.fillStyle = '#e9e6dc'; g.beginPath(); g.moveTo(c - 0.17 * f, y); g.lineTo(c - 0.17 * f, y - 0.055 * f); g.lineTo(c + 0.1 * f, y - 0.055 * f); g.quadraticCurveTo(c + 0.17 * f, y - 0.05 * f, c + 0.19 * f, y); g.fill(); g.fillStyle = '#c4685a'; g.fillRect(c - 0.17 * f, y - 0.016 * f, 0.345 * f, 0.008 * f); g.fillStyle = '#3f7672'; for (var k = 0; k < 6; k++) g.fillRect(c + (-0.15 + k * 0.045) * f, y - 0.043 * f, 0.03 * f, 0.019 * f); });
+  }
+
+  // A test card, of circles and squares: 96 squares round, a large circle every sixth of the way, one of them on the join.
+  function card(g, L, high, y0, f) {
+    var T = tools(g, L, y0, f), X = T.X, Y = T.Y, round = T.round, s = L / 96, c = Y(0.1), i, k, ink = '#262a38', tint = ['#7d5a78', '#3f8f8b', '#c98b6b', '#4c5f86', '#7fa36b', '#c9727f'];
+    g.fillStyle = '#8f95a3'; g.fillRect(0, 0, L, high); g.fillStyle = '#9ca2af'; for (i = 0; i < 96; i++) for (k = -Math.ceil(c / s); c + k * s < high; k++) if ((i + k) & 1) g.fillRect(i * s, c + k * s, s + 0.4, s + 0.4);
+    g.fillStyle = 'rgba(255,255,255,0.8)'; for (i = 0; i <= 96; i++) g.fillRect(i * s - 0.0015 * f, 0, 0.003 * f, high); for (k = -Math.ceil(c / s); c + k * s < high; k++) g.fillRect(0, c + k * s - 0.0015 * f, L, 0.003 * f);
+    function dot(x, y, R, fill) { g.fillStyle = fill; g.beginPath(); g.arc(x, y, R, 0, TAU); g.fill(); }
+    function star(x, y, R, a, b, n) { dot(x, y, R, a); g.fillStyle = b; for (var k = 0; k < n; k++) { g.beginPath(); g.moveTo(x, y); g.arc(x, y, R, k * TAU / n, (k + 0.5) * TAU / n); g.fill(); } }
+    round(function () { for (var n = 0; n < 6; n++) { var x = n * L / 6, R = 5 * s, a = tint[n], half = x + L / 12; dot(x, c, R, '#f4f2ea');
+        if (n % 2 === 0) { for (var k = 0; k < 5; k++) { dot(x, c, R - (k + 0.12) * s, a); dot(x, c, R - (k + 0.56) * s, '#f4f2ea'); } dot(x, c, 0.44 * s, ink); g.fillStyle = ink; g.fillRect(x - R, c - 0.002 * f, 2 * R, 0.004 * f); g.fillRect(x - 0.002 * f, c - R, 0.004 * f, 2 * R); }
+        else { g.save(); g.beginPath(); g.arc(x, c, R - 0.12 * s, 0, TAU); g.clip(); for (k = 0; k < 6; k++) { g.fillStyle = tint[k]; g.fillRect(x + (k * 5 / 3 - 5) * s, c - R, 5 / 3 * s + 0.6, R - s); } for (k = 0; k < 10; k++) { var w = Math.round(20 + k * 25); g.fillStyle = 'rgb(' + w + ',' + w + ',' + w + ')'; g.fillRect(x + (k - 5) * s, c + s, s + 0.6, 1.5 * s); } g.fillStyle = ink; g.fillRect(x - R, c - s, 2 * R, 2 * s); g.fillStyle = '#f4f2ea'; for (k = 0; k < 20; k++) g.fillRect(x + (k / 2 - 5) * s, c - 0.6 * s, 0.25 * s, 1.2 * s); g.fillStyle = a; g.fillRect(x - R, c + 2.5 * s, 2 * R, R); g.restore(); }
+        star(half, c - 3 * s, 2 * s, '#f4f2ea', ink, 24); star(half, c + 3 * s, 2 * s, '#f4f2ea', a, 24); g.fillStyle = a; g.fillRect(half - s, c - s, 2 * s, 2 * s); g.fillStyle = '#f4f2ea'; g.fillRect(half - s / 2, c - s / 2, s, s); } });
+  }
+
+  // THE PLAYS ON IT, in the order the button brings them, and what of each stands across the join
+  var PLAYS = [[viaduct, 'a viaduct from night to day and back', 'the moon and the train'], [street, 'a street through the year', 'a tram in the snow'], [planets, 'planets over a moon', 'a planet with rings'], [card, 'a test card of circles and squares', 'a large circle']];
 
   // ── WHAT IS SEEN ──
   function deckOf(K) { var u = half(K), w = 2 * u * f, T = 4 * K * w, c = st.c, D = c >= 1 ? 0 : (c < 1e-4 ? TAU : 2 / c * Math.sin(Math.PI * (1 - c))) * f; return { K: K, n: 4 * K, u: u, w: w, T: T, E: T - L, D: D, q: st.at * (T + D) - D / 2 }; }   // D: how far apart the two ends stand
@@ -221,7 +299,7 @@ canvas:focus-visible { outline: 2px solid var(--fg); }
     var D = Math.min(3, window.devicePixelRatio || 1), w = Math.round(win.clientWidth * D), h = Math.round(win.clientHeight * D); if (!w || !h) return; dpr = D;
     var s = getComputedStyle(document.documentElement), was = col.panel; ['panel', 'fg', 'hair', 'even', 'odd', 'line'].forEach(function (k) { col[k] = s.getPropertyValue('--' + k).trim(); }); col.look = 'rgba(138,145,157,0.20)';
     var bw = Math.round(band.clientWidth * D), bh = Math.round(band.clientHeight * D); if (band.width !== bw || band.height !== bh) { band.width = bw; band.height = bh; }
-    if (w !== W || h !== H || !strip) { win.width = W = w; win.height = H = h; L = 3 * W; f = L / TAU; flat = W / 2 / Math.tan(L / 6 / f); var high = H - Math.round(14 * D), more = f / flat; strip = document.createElement('canvas'); strip.width = L + 2 * PAD; strip.y0 = Math.ceil(0.62 * high * more) + 2; strip.height = strip.y0 + Math.ceil(0.38 * high * more) + 2; var sg = strip.getContext('2d'); sg.save(); sg.beginPath(); sg.rect(PAD, 0, L, strip.height); sg.clip(); sg.translate(PAD, 0); paint(sg, L, strip.height, strip.y0, f); sg.restore(); sg.drawImage(strip, L, 0, PAD, strip.height, 0, 0, PAD, strip.height); sg.drawImage(strip, PAD, 0, PAD, strip.height, L + PAD, 0, PAD, strip.height); was = null; strip.high = high; }
+    if (w !== W || h !== H || !strip || strip.play !== st.play) { win.width = W = w; win.height = H = h; L = 3 * W; f = L / TAU; flat = W / 2 / Math.tan(L / 6 / f); var high = H - Math.round(14 * D), more = f / flat; strip = document.createElement('canvas'); strip.width = L + 2 * PAD; strip.y0 = Math.ceil(0.62 * high * more) + 2; strip.height = strip.y0 + Math.ceil(0.38 * high * more) + 2; var sg = strip.getContext('2d'); sg.save(); sg.beginPath(); sg.rect(PAD, 0, L, strip.height); sg.clip(); sg.translate(PAD, 0); PLAYS[st.play][0](sg, L, strip.height, strip.y0, f); sg.restore(); sg.drawImage(strip, L, 0, PAD, strip.height, 0, 0, PAD, strip.height); sg.drawImage(strip, PAD, 0, PAD, strip.height, L + PAD, 0, PAD, strip.height); was = null; strip.high = high; strip.play = st.play; win.setAttribute('aria-label', 'A third of a drawing that goes all the way round, seen from its middle: ' + PLAYS[st.play][1] + '. Drag it, or press the arrows, to turn. Its end meets its beginning in ' + PLAYS[st.play][2]); }
     if (was !== col.panel) { var sw = Math.min(L, Math.round(1500 * Math.min(D, 2))), k = sw / L, sh = Math.round(strip.high * k), make = function (wash) { var c = document.createElement('canvas'); c.width = sw; c.height = sh; var g = c.getContext('2d'); g.imageSmoothingQuality = 'high'; g.drawImage(strip, PAD, strip.y0 - 0.62 * strip.high, L, strip.high, 0, 0, sw, sh); if (wash) { g.globalAlpha = wash; g.fillStyle = col.panel; g.fillRect(0, 0, sw, sh); } return c; };
       small = { w: sw, h: sh, tall: strip.high / f, up: 0.62 * strip.high / f, full: make(0), dim: make(0.5), back: make(0.84) }; }
     if (st.auto) st.K = none(); draw();
@@ -246,6 +324,7 @@ canvas:focus-visible { outline: 2px solid var(--fg); }
   $('bNone').addEventListener('click', function () { st.auto = true; st.K = none(); if (st.fish === 'look') st.fish = 'place'; draw(); });
   $('segF').addEventListener('click', function (e) { var v = e.target.dataset.v; if (!v) return; st.fish = v; if (v === 'look') { if (st.to) still(); st.c = 1; } draw(); });
   $('segE').addEventListener('click', function (e) { var v = e.target.dataset.v; if (v === undefined) return; if (+v === (st.to ? st.to.c : st.c)) return; ends(+v); });
+  $('bPlay').addEventListener('click', function () { st.play = (st.play + 1) % PLAYS.length; size(); });                                            // the play alone: it does not stop what is going
   $('bGo').addEventListener('click', function () { var g = !st.go; still(); st.go = g; if (g) begin(); draw(); });
   $('bJoin').addEventListener('click', function () { still(); st.at = 0; draw(); });
   function pan(el, by) { var id = null, x = 0; el.addEventListener('pointerdown', function (e) { if (id !== null || e.button) return; id = e.pointerId; x = e.clientX; el.setPointerCapture(id); el.classList.add('held'); still(); draw(); }); el.addEventListener('pointermove', function (e) { if (e.pointerId !== id) return; var d = e.clientX - x; x = e.clientX; turn(-by(d * dpr)); }); ['pointerup', 'pointercancel'].forEach(function (n) { el.addEventListener(n, function (e) { if (e.pointerId === id) { id = null; el.classList.remove('held'); } }); });
@@ -254,8 +333,8 @@ canvas:focus-visible { outline: 2px solid var(--fg); }
   win.addEventListener('keydown', function (e) { var s = { ArrowLeft: -1 / 72, ArrowRight: 1 / 72, PageUp: -1 / 6, PageDown: 1 / 6 }[e.key]; if (s) { e.preventDefault(); turn(s); } else if (e.key === 'Home') { e.preventDefault(); still(); st.at = 0; draw(); } });
   window.addEventListener('resize', size); if (window.matchMedia) window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', size);
 
-  // ── THE ADDRESS ──  K, fisheye=look|place|join, at (degrees from the join), ends=apart, go=0
-  if (q.get('K')) { st.auto = false; st.K = Math.max(2, Math.min(60, Math.round(+q.get('K')) || 8)); } if (/^(look|place|join)$/.test(q.get('fisheye') || '')) st.fish = q.get('fisheye'); if (q.get('at')) st.at = (+q.get('at') || 0) / 360;
+  // ── THE ADDRESS ──  K, fisheye=look|place|join, at (degrees from the join), ends=apart, go=0, play (1 to 4, which drawing)
+  if (q.get('K')) { st.auto = false; st.K = Math.max(2, Math.min(60, Math.round(+q.get('K')) || 8)); } if (/^(look|place|join)$/.test(q.get('fisheye') || '')) st.fish = q.get('fisheye'); if (q.get('play')) st.play = Math.max(1, Math.min(PLAYS.length, Math.round(+q.get('play')) || 1)) - 1; if (q.get('at')) st.at = (+q.get('at') || 0) / 360;
   var bare = !['K', 'fisheye', 'at', 'ends'].some(function (k) { return q.has(k); });
   if (q.get('ends') === 'apart') { st.c = 0; if (!q.get('at')) st.at = 0.5; } else if (bare && !calm && q.get('go') !== '0') { st.c = 0; st.at = 0.5; }
   size(); if (bare && !calm && q.get('go') !== '0') ends(1, true);
