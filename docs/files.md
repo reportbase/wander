@@ -647,6 +647,11 @@ quite f²M/12 is put right (`runs/section-5-cold/second.py`). Read cold a third 
 the section 5 repairs"): twenty-five places, all repaired, the figures behind them in `runs/section-5-cold/third.py`; among them the
 whole record's two uses, *freed*, and what "spread evenly over its place" means in each passage.*
 
+*`plans/section-6-cold.md`, `runs/section-6-cold/check.py` (26 Dec 2026, Tom, asked whether to read §6 and §6a cold: "yes"):
+the two vantages and the whole numbers read by a Claude new to them and by the one that wrote part of them. 24 repairs, none made
+yet, and one point for Tom, whether the single vantage declares anything beside what the first page puts in (R1743). One exact
+line lacks a condition: the join's crossings tell the sign only where the steps all go one way round, or each is under an eighth.*
+
 *`plans/two-atoms.md`, `runs/two-atoms/check.py` (25 Dec 2026, Tom: "yes, look up the two atoms"): whether two atoms on a
 crystal hop toward each other, for R1852's second way. By Knorr and others 2002, copper atoms on copper hop by whole
 spacings, so the step is alike; but the pull goes up and down with distance and is a push close in, so the hops lean

@@ -1,0 +1,33 @@
+1. A thumb of t, said two ways. By the first page the nexus goes to s = t, so a turn x has s = t tan x and relating is (s + u)/(1 - s u/t^2).
+   By 6a and 15b relating is (s + u)/(1 - t^2 s u), so s = tan(x)/t and the nexus is at s = 1/t. The exact points, b/a to 12 (the horizon left out):
+   t^2 = 3    nexus at t: -3/1, -1/1, 0/1, 1/1, 3/1    nexus at 1/t: -1/1, -1/3, 0/1, 1/3, 1/1
+   t^2 = 1/3  nexus at t: -1/1, -1/3, 0/1, 1/3, 1/1    nexus at 1/t: -3/1, -1/1, 0/1, 1/1, 3/1
+   t^2 = 2    nexus at t: 0/1                          nexus at 1/t: 0/1
+   The count is the same either way, since t^2 and 1/t^2 are the same fraction times a square; the points are not.
+2. The straight lines across the places, their total over pi/2, squared: what a read of K keeps, or what it misses?
+   K =  2: squared 0.810569, what a phase told in 2K even places right round keeps 0.810569, what it misses 0.189431
+   K =  3: squared 0.911891, what a phase told in 2K even places right round keeps 0.911891, what it misses 0.0881093
+   K =  8: squared 0.987215, what a phase told in 2K even places right round keeps 0.987215, what it misses 0.0127852
+   K = 32: squared 0.999197, what a phase told in 2K even places right round keeps 0.999197, what it misses 0.000802932
+3. A place half way round to the horizon over the one straight ahead, each faced at its middle: K 2: 2.4142, K 4: 2.0824, K 8: 2.0196, K 32: 2.0012
+   and the K tan(pi/2K) of the next passage takes the place that starts straight ahead, one step wide: K 2: 1.0 against 0.82843, K 4: 0.41421 against 0.39782, K 8: 0.19891 against 0.19698, K 32: 0.049127 against 0.049097
+4. A wrong B*, f times too large or too small: what it costs each amount is the factor f, the same at every place, so it is least nowhere.
+   What is least at a median is the guess: known only to lie between lo and hi, the guess with the least worst factor is their middle by ratio.
+   between 1 and 9: guess 3.0, worst factor 3.0; the plain middle 5 has 5.0
+   (The turn told is off by most at the nexus, not least: f = 1.1 at s = 0.1, 1, 10: 0.009891, 0.04758, 0.009009)
+5. One among N by reads of K: by the handover ceil(log N / log K), and by moves, one bit a read once the first is had, at K = 8:
+   N = 10, K = 8: 2 by the handover; 2 by moves
+   N = 1000000, K = 8: 7 by the handover; 18 by moves
+   N = 1000000, K = 64: 4 by the handover; 15 by moves
+6. The page K on a straight relation space: its K pointers are one look, each 1/(2K) of the whole weight, so its 2K finds once round are the places of a read of 2K: at K = 8, 16.
+7. An address in digits of the nexus, half of the way to the horizon: base 2 0.1 and base 3 0.111111..., without end, so an odd K does not finish it either.
+8. Is the sign told by the crossings of the join, "counted while each step turns less than a quarter"? Two records with the same places:
+   steps [(1, 3), (2, 1), (1, 3), (2, 1)]: ends at (-48, -14), places 3, 1/7, 11/2, 7/24
+   steps [(1, 3), (1, -2), (1, 3), (1, -2)]: ends at (48, 14), places 3, 1/7, 11/2, 7/24
+   the sign read back from the places alone, wrong in: 0 of 4000 where every step goes one way and is under a quarter;
+   0 of 4000 where steps go either way and each is under an eighth; 2847 of 4000 where they go either way and each is under a quarter.
+9. Which circle has straight lines adding to K sin(pi/2K)? The unit circle about the vantage has K places from home to across, and the lines across them add to
+   2K sin(pi/4K). K sin(pi/2K) is a quarter of the 2K-sided polygon inside that circle, a side to every two places, as K tan(pi/2K) is a quarter of the one outside.
+   K = 2: over pi/2 and squared, the first 0.94964, the second 0.81057, what a read keeps 0.81057
+   K = 8: over pi/2 and squared, the first 0.99679, the second 0.98721, what a read keeps 0.98721
+   all-round.html faces each place at its middle, so its sum is over by 5.48% at K = 2, 0.323% at K = 8 where the passage has 27.3%, 1.31%
