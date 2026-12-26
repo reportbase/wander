@@ -137,3 +137,52 @@ nest of cycles carries a shock in its criterion says nothing of whether a thing 
 
 **In the chain** (26 Dec 2026, Tom: "Update the chain"): `plans/written-levels.md`, the nineteenth update, steps 7 and 9;
 a sentence for §4 offered there, added the same day (Tom: "Add and record").
+
+## Run 2: why the law runs fast (planned 26 Dec 2026)
+
+Tom: "Work out why the law runs fast". Run 1 found every level coming back later than the mean field gives, 6% to 40%
+with each level to its own limit and 17% to 94% handed. The law takes a level's miss chance to be the composition
+law's, p = E[min(1, |S|·K_above/π)]: the lumping errors uniform and independent, and the slot's edge at a random place.
+Two things in the act could break that, and they are told apart here.
+
+**The lattice (worked first).** Above the parts, a level's input is the wrapped sum of the lumped values below it, so it
+lies on the lower level's grid, π/K below apart. Where the K's are small, as just after the shock, the errors are then
+neither even nor independent, and the edges are not at random places. Worked in fractions: with every level of 4·4 at
+K = 2, the parts' lumps are ±π/4, their sums of four wrap to −π/2 or 0, and at K = 2 both lump with the same error,
++π/4. Four such errors add to π, which wraps to nothing, so the top misses 0 times in 16 of the 16 inputs, against the
+law's 0.836. A level waiting on the grid below it climbs late, and the law knows no grid. Settled, the K's are large
+and not in whole ratios, so the grid hardly shows, as FKP found (the staircase a few percent above the law).
+
+**The spread.** The law follows each level's mean log₂ K; the run has 400 seeds, each its own path, and the top steps
+a whole +0.25 or −0.0625 an act. The miss chance is flat at 1 for small K and falls after, so a spread of paths can
+move the mean slower or faster than the mean path; which, and by how much, was not worked out.
+
+**The test** (`runs/shn/shn2.py`; 4,000 acts settled, 3,000 after the shock, 400 seeds; the five nests and two modes of
+run 1). Three arms on the same shock, and one tally:
+- **A, the act**, as run 1 (`shock()`, a new seed).
+- **B, the law with each seed's noise**: each group's miss drawn with the law's p at that seed's own K and K above, and
+  the whole's with the law's w. The spread kept, the grid taken away.
+- **D, the act dithered**: each value lumped as lump(x + δ) − δ, δ even over one place and new for every value and act
+  (subtractive dither, classical: Roberts 1962; Schuchman 1964), which makes the errors even and independent of the
+  input. The act's own noise kept, the grid taken away.
+- **The tally**: in arm A, over acts 0 to 100 after the shock, each level's misses against the law's p summed over the
+  same groups at the same K and K above.
+
+## Predictions, run 2
+
+- **G1 (the worked case).** The act at fixed K, every level of 4·4 at 2: the top misses 0 in 400,000 draws (worked in
+  fractions; edges a symmetry fixes, R1644, could give ties in floating point, and then the count is said).
+- **G2 (the grid lowers the miss chance).** In arm A's tally the levels above the parts miss less often than the law
+  gives at the same K's, at every nest, the parts' own level within 10% of it (the line a choice).
+- **G3 (without the grid, the law).** With each level to its own limit, arms B and D bring every level back within 10%
+  of the law's T90 (the line a choice; run 1's gaps were 6% to 40%).
+- **G4 (the handed mode too).** Arms B and D bring the parts back within 15% of the law's time in the handed mode (the
+  line a choice; run 1's gaps there were up to 94%).
+- **G5 (the act as in run 1).** Arm A's T90s are within 10% of run 1's at every level (the line a choice: a new seed and
+  a shorter settling).
+
+**Kills.** G2: the grid does not lower the miss chance after the shock. G3 or G4 with B outside and D inside: the spread
+matters. G3 or G4 with D outside: something in the act other than the grid and the spread.
+
+**What it cannot show.** The series' own model, as run 1. Dither is put in to take the grid away and is not proposed for
+the cycle. Why the run is slow says nothing of a thing (R1809).
