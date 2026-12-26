@@ -10643,6 +10643,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1876** (26 Dec 2026; Tom: "can k=2 wrap around?  no"; "the first and last items must join with no fish eye
+  distortion in the front horizon."; "k is the first size that the fish eye distortion is below the paints threshold that
+  the difference between discreteness and continuity can be detected"; of the wording offered: "yes, record the definition
+  and put it in sections 3 and 4"). **K is the first count at which the fisheye next to home is below the paint's
+  threshold: from there on, whether the places are discrete or continuous makes no difference in the paint. The fisheye
+  falls at every step of K and is never nothing, so each threshold gives one K, and with no threshold there is none. The
+  first and last places join at every K, so the joining does not say which. At K = 2 they join with a fisheye of 41%.** It
+  says what "too small to matter" is in R1870, and gives R1874 and R1875 their reason: the threshold is the paint's, and
+  without one no K would ever do. Three changes to Tom's words, told and not objected to: "count" for "size", "next to
+  home", and "makes a difference in the paint" for "detected", so that nobody has to be looking. It is said of a K that is
+  found and not of one handed over (R1811). R1875's line on the ring closing at every K is taken out. The least count of
+  levels that meets a limit on the error is how a quantizer is sized in textbooks (from memory); held to the fisheye next
+  to home it was not searched for. On R1707, R1804 and R1810. No premise moves. No new number (R1698).
 - **R1875** (26 Dec 2026; Tom: "k must be found.   discreteness would not be continuous if was not."; of the wording
   offered: "yes, record that K must be found in section 4"). **K must be found. A read's places are discrete and what it
   reads is continuous, and at no K is the difference nothing. They pass for continuous only where the difference is too
@@ -15587,6 +15600,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1873 recorded** (26 Dec 2026; Tom: "yes, record the squeeze ruling and make those additions"): *Reads and Writes* §3
   "The squeeze completes the stage", new, with IVG's result and the shorter proof in it, C3.23 and C3.24. The first page's
   "Left to physics" names when the next read comes, which IVG had found missing.
+- **R1876 recorded** (26 Dec 2026; Tom: "yes, record the definition and put it in sections 3 and 4"): *Reads and Writes* §4
+  "Whether K is too small is physics' to say" has it as "What K is", and §3 "K is when the fisheye stops mattering" says
+  the paint's threshold; C3.22 and C4.37 changed; the state page; both rules files; `runs/read-alone/matters.py` checks that
+  each threshold gives one K.
 - **R1875 recorded** (26 Dec 2026; Tom: "yes, record that K must be found in section 4"): *Reads and Writes* §4 "Whether K is too
   small is physics' to say", after R1874's paragraph; C4.37 new; the state page; both rules files.
 - **R1874 recorded** (26 Dec 2026; Tom: "yes, record the ruling and make the four edits"): *Reads and Writes* §4 "Whether K is

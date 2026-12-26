@@ -1385,13 +1385,14 @@ read's K was not found in three searches. **Checked** (`runs/read-alone/stretch.
 **K is when the fisheye stops mattering** (R1870). Relation space does not give K. It gives how the places lie at each
 K, and every K holds the whole (§4; R1796, R1803). The *fisheye* is the swelling as one place shows it, the ring seen
 on a straight line, and it is there at every K. K is the first count at which the fisheye in the place next to home is
-too small to matter. How it falls as K grows is relation space's: the outer half of that place, alike in weight with
-the inner half, is wider than it by √(1 + t²) − 1, t the slope of one step. That is 8.2% at K = 4, 2.0% at 8 and 0.12%
-at 32, and for a fine read π²/(8K²), half as much again as the quantization loss. The scale, and what is too small to
-matter, are physics' (R1810). In a cycle home's last step says it (§5, "The two ways to K are one"; R1871), and that
-is the paint's side too, as any way of finding K is (§4; R1874). If a tenth is too small to matter K is 4, if a
-hundredth 12, and if a thousandth 36. Where what matters is an amount, the scale K divides comes in, and K goes as the
-cube root of how many times that amount the scale is: 10 at a thousand times and 99 at a million. A larger K hides the
+below the paint's threshold, past which whether the places are discrete or continuous makes no difference in the paint
+(§4, "What K is"; R1876). How the fisheye falls as K grows is relation space's: the outer half of that place,
+alike in weight with the inner half, is wider than it by √(1 + t²) − 1, t the slope of one step. That is 8.2% at K = 4,
+2.0% at 8 and 0.12% at 32, and for a fine read π²/(8K²), half as much again as the quantization loss. The scale and the
+threshold are physics' (R1810). In a cycle home's last step sets the threshold (§5, "The two ways to K are one";
+R1871), and that is the paint's side too, as any way of finding K is (§4; R1874). With the threshold at a tenth K is 4,
+at a hundredth 12, and at a thousandth 36. Where it is an amount, the scale K divides comes in, and K goes as the cube
+root of how many times that amount the scale is: 10 at a thousand times and 99 at a million. A larger K hides the
 fisheye there and never takes it out of the ring. Half way round to the horizon a place is about twice as wide as the
 one next to home at every K, and the fisheye in it falls only as 1/K. Of the last two places before the endless one
 the outer is nearly three times as wide as the inner, however large K is. But any place can be home (§2; R1824), and
@@ -1816,8 +1817,15 @@ or logic itself.", geometry there being relation space's own and not Part II's).
 slots are discrete, and nothing in relation space holds one against the other. It fixes how much a read of K slots
 misses, the quantization loss, the same for everything read at that K; it cannot say that the loss is too much, or
 enough. Saying so takes a test, whether a write holds or an aggregate does, and a test is something that happens in the
-world. So the K at which a thing holds is that thing's. A read's K is then the first count at which the fisheye next to
-home is too small to matter (§3; R1870).
+world. So the K at which a thing holds is that thing's.
+
+*What K is* (R1876; Tom: "k is the first size that the fish eye distortion is below the paints threshold that the
+difference between discreteness and continuity can be detected"). K is the first count at which the fisheye next to home
+is below the paint's threshold: from there on, whether the places are discrete or continuous makes no difference in the
+paint. The fisheye falls at every step of K and is never nothing (§3), so each threshold gives one K, and with no
+threshold there is none. Nobody has to be looking: an aggregate that holds or comes apart is a difference in the paint.
+The first and last places join at every K (§5; R1707), so the joining does not say which K. At K = 2 they join with a
+fisheye of 41%. This is a K that is found; one handed over as a count is not come by so (R1811).
 
 *How K is found is the paint's too* (R1874; Tom: "how k is found is the paints concern."). The stage says what a read
 of K places holds and what it misses, at every K, and nothing of which K a read has or how it came by it. The fisheye
@@ -1827,12 +1835,11 @@ Which of them a thing follows is not relation space's to say.
 
 *K must be found* (R1875; Tom: "k must be found. discreteness would not be continuous if was not."). A read's places
 are discrete and what it reads is continuous, and at no K is the difference nothing: the quantization loss is 19% at K
-= 2, 5% at 4 and 0.6% at 12, and the fisheye next to home 41%, 8% and 0.9%. The places pass for continuous only where
-the difference is too small to matter, and relation space does not say where that is. So that K must be found follows
-from the stage, and how it is found is the paint's. A count handed over is not found, and its steps may show. The
-join's is another sense of continuous: the ring of places closes at every K, found or not (§5; R1707). And all this is
-said of one read. With K held at 2 a cycle can still close in on a thing that holds still, by smaller and smaller
-steps, and what is fitted there is the step (§5, "One rule for the step"; R1847).
+= 2, 5% at 4 and 0.6% at 12, and the fisheye next to home 41%, 8% and 0.9%. The places pass for continuous only below
+the paint's threshold, and relation space does not say where that is. So that K must be found follows from the stage,
+and how it is found is the paint's. A count handed over is not found, and its steps may show. All this is said of one
+read. With K held at 2 a cycle can still close in on a thing that holds still, by smaller and smaller steps, and what
+is fitted there is the step (§5, "One rule for the step"; R1847).
 
 It is expected, and not shown, that the K at which a thing holds differs widely from one physical system to another
 (Tom: "it probably very different for different physical systems. each one finds that point itself, probably."), that
