@@ -14088,6 +14088,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The chain's eighteenth update put right** (26 Dec 2026; Tom: "Do both"; `plans/written-levels.md`): its "the cycle
+  sits 0.6 to 1.1 above n*" was against n* with the storm days in, and against n* without them the cycle sits below it
+  at both stations; its first open item, n* with the storm in, is answered by run 12b, with the caution that n* at these
+  depths rests on a few leaves. Nothing ruled changes.
 - **BYT run 12b: n* without the storm** (26 Dec 2026; Tom: "Recompute n star"; predictions 1843185;
   `plans/byt-plan.md`): N1 and N2 held. Without its 10 and 11 May storm, Boulder's n* steps 0.695 a tenth of the rate,
   and its centre cycle's 0.763 is 0.068 above it: like with like, the cycle steps about as n* does. But the two days

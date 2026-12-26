@@ -794,6 +794,15 @@ Tom's to rule; until then the rule stands as it is.
 **Added** (26 Dec 2026, Tom: "yes"): the clause in CLAUDE.md's R1810 line and in the full rule in `docs/rules.md`,
 recorded under R1810; §4 not changed.
 
+**Put right** (26 Dec 2026, after BYT run 12b; Tom: "Do both"): two statements above were n\* lowered by the storm, not
+the cycle's. "It sits 0.6 to 1.1 above" n\* was against n\* with the storm days in; against n\* without them Boulder's
+cycle sits 0.30 to 0.57 below at every rate, and Fredericksburg's 0.20 to 0.70 below. And the first item under "Still
+open" is answered: without the storm Boulder's n\* steps 0.695 and its centre cycle 0.763, like with like (run 12b, N1
+and N2 held). Run 12b also showed that n\* at these depths is a thin measure: Boulder's leaves at depths 9 and 10 over
+95 days fall from 24 and 70 to 1 and 4 without the two days, so a step set against n\* should be given with its count of
+leaves. "What is left of the step is near what the field's times in a slot give" stands, with that caution.
+Fredericksburg's gap is 0.31 without its day, not 0.11, within the path noise run 12 found. Nothing ruled changes.
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous
