@@ -1652,3 +1652,8 @@ level coarse is undone top first, a steady time a level, where each level finds 
 from the whole's count, the criterion carries it, the parts climbing past where they settled and coming back two to four
 times as late (SHN run 1, `runs/shn/shn.py`). C4.16 extended and the state page's line with it; recorded under R1809.
 The first page is not changed and nothing new is ruled.*
+
+*26 December 2026: §5's "A paint on the stage" names the page that shows an endless paint, `endless.html` (Tom, asked
+whether section 5 should name it: "yes, name the page in section 5"). One sentence, which says what the page shows and
+that the drawing need not match at the join. No claim is added or changed: the page shows C5.7, whose row stands. The
+first page is not changed and nothing new is ruled.*

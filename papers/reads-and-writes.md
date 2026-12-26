@@ -2749,6 +2749,8 @@ shows what an endless row repeating every N shows. N is had from inside in one w
 until it comes round again, which takes a record: the size of the paint is never read, it is counted, and what is
 counted is crossings of the join (R1607). The games page's toolbar ring is the example, K the buttons shown (R1574);
 `two-toolbars.html` sets one beside a bar over a relation space, which never asks N (§4, "Two distortions").
+`endless.html` shows an endless paint, a drawing given no length: at every K its two far sides lie in the two places
+beside the join, and need not match there, since what is joined is the places (R1704).
 
 **What crosses the join.** The join is where going round is registered. A step across it is one whole turn, the whole
 numbers that count turns are the ring's own, and anything wrapped K at a time is n = qK + r, r the place and q the
