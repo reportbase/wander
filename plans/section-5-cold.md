@@ -63,3 +63,37 @@ changed, and all the repairs are made.
 | s, d and T | s was a place's width once, d the step in three passages and the distance in the rest, T a ratio and a count of reads. | s the step, d the distance, w a width, T a count of reads, t the ratio. |
 | "Marks of its own making" | "The ratio 1 at K = 2" contradicts a K that doubles; sand's 0.625 was never said; an "after a read" and a "before a read" of one case stood side by side unjoined. | Reworded, each. |
 | Order | The rule and the search in the world took turns, and the grain and the layer were used 150 lines before they were told. | The rule first, then the world: the ripples, the marks, the growing step and the wall now follow the layer. The opening of §5 says which passage asks what. |
+
+## Read cold a third time
+
+26 December 2026 (Tom: "read section 5 cold"), after R1854 to R1880 had put new passages into §5 from more than one
+session. Another Claude new to the work read the first page (lines 36 to 230) and every line of §5 (2036 to 3236), and
+worked the numbers again with scripts of its own. Nothing in the paper is changed yet. "Checked" says what this session
+confirmed against the paper and the scripts before listing it; "the reader's" marks a point taken on the reader's work
+alone.
+
+| Where | What is wrong | Repair offered | Checked |
+| --- | --- | --- | --- |
+| "What the vantage has" | "The capacity gives the rest … so the map the ring lies evenly on is the Cauchy", by the turn being "densest at its centre". R1878 (the same day) says never that the K places make the map: it comes with them. The chain just below was put right by R1878 and this passage was not. | Say the Cauchy comes with the ring and its steps, as "The map" does, and give "densest at its centre" as §3's picture. | Read against "The map" and R1878 |
+| "How much of the record is enough", "One rule for the step" | "The whole record" is two estimates. In "One rule" home stands at the middle of all the record tells (exact), which leaves 0.577 m for even moves; in "No one step is best both ways" "a step of σ leaves it 0.394 m, as the whole record does", which is the record's best guess by mean square. `runs/section-5-cold/check.py` computes the two steps, not the record. | Say which use of the record each figure is: the middle of what it allows, or its best guess. | The check script read; the reader's simulation 0.580 m and 0.399 m |
+| "The width by many steps" against "Half the last step", *Why* | "A width that hardly changes mends what broke the band of a twelfth to a ninth, since a thing spread evenly over its place then stays so (exact)". *Why* gives M/10, not M/12, for places that do not change, and the table's own row for the mean of 10 steps gives 0.099 to 0.113. The evenness held is over all places together, not within the place kept. | Say the width gives only the evenness over all places, and that the loss is then about M/10. | Both passages and the table read |
+| "When the thing has gone a place" | Home "goes that one place", to an edge, and "its step is one of the K steps". The first page's clause 2 has home go to the middle of the place, its step "not one of the K". The passage names only the kept clause as changed. | Say clause 2 is changed too, here and in the first page's row. | Both read |
+| "What could fit the step" | "Closes in without end, but by 0.13 of a bit a read on the mean": `runs/fit-step/check.py` measures it between reads 10 and 40. Further on it is about 0.18. | Say "over reads 10 to 40", or give 0.18. | The script read; the reader's j.py run again here: 0.182, 0.181 |
+| "The join"; the chain's "The ring (shown)" | Stepping on from a place comes back to it, but that shows each orbit closes, not that one ring goes through all K places. | Add that every place is reached from home, or say "each orbit is a ring". | Read |
+| "Two writes, two questions" | 0.63, 0.14, 0.04 after 10, 100, 1,000 reads, "falling as one over the root": 4.5 times from 10 to 100. | "Falling, in the end, as one over the root". | Arithmetic |
+| "What the world gives two reads" | "D is about 1.9μ²" for a lognormal paint, with no spread given; D depends on it (the reader: 1.93μ² at spread 1, 7.5μ² at ½, 0.45μ² at 2). | Give the spread, 1. | Read; the figures the reader's |
+| First page, "Nor can home run away" | "The worst found was about three times (computed)" points to §5, where no such figure is. | Put it in §5 or drop it. | grep |
+| "With three members the cycle is still a pair's" | t² to 1 is given for three members, and the rule after it gives t^(n − 2), t at n = 3; t² is for turns of three members, directions of four. | Say which. | The reader's |
+| "The cycle closed, with no ledger" | Slopes ±(√2 − 1) for K = 8's two slots by home hold with slots laid on both sides of home, which "The same on both sides of home" limits to the passages before. | Say the page lays them on both sides. | The reader's; tan(π/8), tan(π/16) |
+| "How much a write takes" | "Freed" is not defined, and the K = 8 statements do not square. | Define it by a count of acts. | The reader's |
+| "From the single vantage", the premise; "What the vantage has" | "No size" is put in there; the first page gets it from no member being preferred. | Say which. | The reader's |
+| The first conjecture | Used for times round held only as a record (the chain, "What a row takes"); stated as the join connecting reads and writes. | Point to "A second ratio", where the two are tied. | The reader's |
+| Smaller | Two angle measures in "The loss is the steps still to come" and "Ring and circle"; why K never leaves 2 from 1.6 (round(4/f)); "in four alike, exactly" in "What the next read is"; "a strict to and fro" undefined, its column mixing two measures; "never over six times … and by the half never over twice that"; 1.09 to 1.24 M explained only two passages on; "the fortieth" doubling's interval; the continuum given a "last" and "next"; the opening guide's order; "an eighth of the step's square" with no pointer to §3; s, σ, r, e, w, q each for two or more things. | One line each. | The reader's |
+
+**What held** (the reader worked them again): the loss as the steps still to come (8/π², π²/(12K²)); M/12 to M/9 and
+f²M/(12 − 2f²); after a jump, M/15 and 11/480; the part that is not fixed (6, 2, 1¼, 1.6); a most to K; the width by
+many steps' bits; bell moves at 1.257σ and 0.766σ; uniform moves at 0.577 m and 0.394 m; a still thing at 1.52 bits by
+the half; the leaning answers; when the thing has gone a place, 4 and 2 times; what keeping a place is for; the springs;
+2 − 1/ln 2; only the Cauchy, the band; what no range costs; the sieve; the handover's identities; a turn gone through
+again; a home that is drawn; what a row takes; the octant; and every pointer it checked. Its scripts:
+`/tmp/claude-0/s/356135799370/scratchpad/cold5/` (not kept).
