@@ -97,7 +97,8 @@ open items and premises).
   Viète's and Kac's.
 - **Claims that can be seen, and broken, on a page.** Nineteen new pages, most of them listed by claim
   (`plans/claim-demos.md`).
-- **Checks that rerun.** The paper cites 124 scripts, and one command reruns them all in about seven minutes.
+- **Checks that rerun.** One command reruns the 129 scripts the paper and its claims cite. All 129 gave the same output
+  again on the day of this page, in eight and a half minutes.
 
 ## What was not gained
 
@@ -112,13 +113,13 @@ open items and premises).
 
 ## What the stretch cost
 
-- **Length.** The paper went from 4,590 lines to 7,053, and Part I from 2,018 to 3,972. §5 alone went from 533 to 1,611.
-  It is now larger than either Part II (761) or the read's two sections, §2 and §3, together (1,063). Its first
+- **Length.** The paper went from 4,590 lines to 7,055, and Part I from 2,018 to 3,974. §5 alone went from 533 to 1,611.
+  It is now larger than either Part II (761) or the read's two sections, §2 and §3, together (1,065). Its first
   thousand lines are nearly all new, passage laid on passage as each question came up. The passages on the write were
   read cold twice on 25 December, the second time with §5 at 1,198 lines, and it has grown by 413 since.
 - **The write's rule took eight rulings** (R1831, R1836, R1847, R1854, R1857, R1860, R1862, R1863). Two
   of the rulings on the write were wrong as first said and corrected within a day: R1831 by R1836, and R1868 by R1869.
-- **Several sessions on one paper at once.** Main took 380 commits in the stretch.
+- **Several sessions on one paper at once.** Main took 381 commits in the stretch.
 
 ## What to stop
 
