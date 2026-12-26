@@ -1,0 +1,29 @@
+Part 1: the page's found() carried to Python, against FKP run 1 (40,000 acts, seeds 1000s + depth)
+  4x4 whole held: [74.5, 25.3] 0.1614 0.200  run 1: [74.5, 25.3] 0.1614 0.200  same: True
+  2x2x2x2 whole held: [226.4, 103.5, 46.6, 20.1] 0.1508 0.200  run 1: [226.4, 103.5, 46.6, 20.1] 0.1508 0.200  same: True
+Part 2: the shock; q 0.2, the whole's K 8; 400 seeds; settled 8000 acts, then every level's K set to 2, followed 6000
+  T90: acts until the mean log2 K is within 0.15 of its settled value, parts first; over: the parts' highest mean log2 K above settled (at act)
+  back: acts until the mean stays within 0.15 for 300 acts (parts' log2 K; the criterion's log2 q_h); whole missed in acts 0-100, 100-300, 300-1000, 1000-3000, 3000-6000
+  4x4         level law: settled log2 K [5.44, 4.21] whole 0.259; T90 [89, 51]; parts over +0.00 (act 2036), back 89; whole missed 0.453 0.260 0.259 0.259 0.259
+  4x4         level run: settled log2 K [5.66, 4.37] whole 0.252; T90 [100, 66]; parts over +0.06 (act 1558), back 100; whole missed 0.499 0.254 0.253 0.253 0.253
+  4x4         whole law: settled log2 K [5.99, 4.49] whole 0.200; T90 [50, 34]; parts over +1.92 (act 152), back 359; q_h 0.1657, lowest 0.0394, back 302; whole missed 0.327 0.130 0.202 0.200 0.200
+  4x4         whole run: settled log2 K [6.20, 4.66] whole 0.200; T90 [59, 43]; parts over +2.19 (act 170), back 386; q_h 0.1624, lowest 0.0265, back 336; whole missed 0.375 0.106 0.202 0.200 0.200
+  4x4x4       level law: settled log2 K [6.68, 5.44, 4.21] whole 0.296; T90 [122, 89, 51]; parts over +0.00 (act 1741), back 122; whole missed 0.577 0.299 0.296 0.296 0.296
+  4x4x4       level run: settled log2 K [6.91, 5.66, 4.36] whole 0.286; T90 [129, 95, 64]; parts over +0.05 (act 5063), back 129; whole missed 0.632 0.290 0.285 0.285 0.285
+  4x4x4       whole law: settled log2 K [7.70, 6.14, 4.56] whole 0.200; T90 [66, 51, 35]; parts over +3.39 (act 204), back 438; q_h 0.1576, lowest 0.0191, back 367; whole missed 0.409 0.082 0.204 0.200 0.200
+  4x4x4       whole run: settled log2 K [7.95, 6.36, 4.74] whole 0.200; T90 [77, 63, 47]; parts over +3.80 (act 231), back 487; q_h 0.1534, lowest 0.0120, back 413; whole missed 0.469 0.066 0.200 0.200 0.200
+  2x2x2x2     level law: settled log2 K [5.96, 5.23, 4.49, 3.75] whole 0.313; T90 [152, 124, 88, 54]; parts over +0.00 (act 4134), back 152; whole missed 0.624 0.321 0.313 0.313 0.313
+  2x2x2x2     level run: settled log2 K [6.36, 5.58, 4.77, 3.92] whole 0.302; T90 [179, 151, 122, 62]; parts over +0.07 (act 4498), back 179; whole missed 0.759 0.325 0.303 0.300 0.301
+  2x2x2x2     whole law: settled log2 K [7.37, 6.28, 5.19, 4.13] whole 0.200; T90 [77, 63, 49, 34]; parts over +4.14 (act 223), back 461; q_h 0.1565, lowest 0.0170, back 378; whole missed 0.424 0.074 0.204 0.200 0.200
+  2x2x2x2     whole run: settled log2 K [7.80, 6.68, 5.52, 4.32] whole 0.200; T90 [95, 81, 67, 50]; parts over +4.94 (act 273), back 539; q_h 0.1512, lowest 0.0079, back 446; whole missed 0.529 0.055 0.196 0.200 0.200
+  2x2x2x2x2x2 level law: settled log2 K [7.43, 6.69, 5.96, 5.23, 4.49, 3.75] whole 0.338; T90 [209, 180, 152, 124, 88, 54]; parts over +0.00 (act 2281), back 209; whole missed 0.779 0.360 0.338 0.338 0.338
+  2x2x2x2x2x2 level run: settled log2 K [7.88, 7.13, 6.37, 5.59, 4.78, 3.93] whole 0.323; T90 [257, 232, 202, 168, 123, 62]; parts over +0.04 (act 5750), back 257; whole missed 0.873 0.449 0.323 0.323 0.322
+  2x2x2x2x2x2 whole law: settled log2 K [9.63, 8.53, 7.42, 6.31, 5.23, 4.13] whole 0.200; T90 [104, 91, 77, 63, 49, 34]; parts over +6.68 (act 297), back 638; q_h 0.1551, lowest 0.0066, back 448; whole missed 0.543 0.045 0.195 0.200 0.200
+  2x2x2x2x2x2 whole run: settled log2 K [10.11, 8.99, 7.87, 6.72, 5.56, 4.34] whole 0.200; T90 [134, 121, 108, 94, 79, 61]; parts over +6.67 (act 331), back 626; q_h 0.1495, lowest 0.0051, back 488; whole missed 0.703 0.052 0.188 0.200 0.200
+  2x2x2x2x2x2x2x2 level law: settled log2 K [8.91, 8.17, 7.43, 6.69, 5.96, 5.23, 4.49, 3.75] whole 0.350; T90 [267, 239, 209, 180, 152, 124, 88, 54]; parts over +0.00 (act 2980), back 267; whole missed 0.888 0.401 0.350 0.350 0.350
+  2x2x2x2x2x2x2x2 level run: settled log2 K [9.36, 8.62, 7.88, 7.13, 6.36, 5.58, 4.77, 3.92] whole 0.333; T90 [320, 292, 265, 239, 209, 166, 117, 68]; parts over +0.05 (act 1635), back 320; whole missed 0.874 0.600 0.331 0.333 0.333
+  2x2x2x2x2x2x2x2 whole law: settled log2 K [11.86, 10.75, 9.65, 8.54, 7.43, 6.33, 5.23, 4.13] whole 0.200; T90 [132, 118, 104, 90, 77, 63, 49, 34]; parts over +7.95 (act 335), back 747; q_h 0.1549, lowest 0.0050, back 474; whole missed 0.659 0.042 0.190 0.200 0.200
+  2x2x2x2x2x2x2x2 whole run: settled log2 K [12.35, 11.23, 10.11, 8.99, 7.86, 6.72, 5.56, 4.34] whole 0.200; T90 [170, 156, 143, 129, 116, 101, 86, 66]; parts over +7.28 (act 359), back 779; q_h 0.1495, lowest 0.0050, back 502; whole missed 0.820 0.072 0.185 0.200 0.200
+  own limit: parts' T90 depth 8 over depth 4 1.79; top's T90 by depth 2: 66, 3: 64, 4: 62, 6: 62, 8: 68
+  handed: parts' overshoot by depth 2: +2.19, 3: +3.80, 4: +4.94, 6: +6.67, 8: +7.28; parts back, handed over own limit 2: 3.86, 3: 3.78, 4: 3.01, 6: 2.44, 8: 2.43
+  S1 held S2 held S3 held S4 held S5 held

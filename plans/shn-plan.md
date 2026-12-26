@@ -82,3 +82,55 @@ The series' own model; the staircase's steps, the criterion's steps and floor, t
 once, the criterion left) and the whole's K are put in; q is chosen. That a nest of cycles carries a shock in its
 criterion says nothing of whether a thing does (R1809). First-order cascades, staircases and loops with a slow outer
 setting overshooting are classical (control theory; Levitt 1971); what is asked is only what the found nest does.
+
+## Run 1 (26 Dec 2026)
+
+`python3 -I runs/shn/shn.py | diff - runs/shn/run1.txt` (21 minutes), reproduced by diff. Part 1: the page's `found()`
+carried to Python gave FKP run 1's printed values for 4·4 and 2⁴ in the handed mode, digit for digit. **S1 to S5 held.
+With each level to its own limit, a shock to the nest is gone in a fixed time a level, top first: the parts of eight
+levels of pairs are back after 320 acts, against 179 for four. With one criterion handed down from the whole's count,
+the shock is carried by the criterion. The shock pushes it to between a sixth and a thirtieth of where it settled, and
+at six and eight levels to its floor. The parts then climb 2.2 to 7.3 doublings too fine and hold the whole far below its
+share. They come back 2.4 to 3.9 times as late as with each level to its own limit.**
+
+| nest | parts' T90, own limit (law) | parts over, handed (law) | whole missed, acts 100–300, handed (law) | q_h lowest (law) | q_h back (law) | parts back: handed, own limit |
+| --- | --- | --- | --- | --- | --- | --- |
+| 4·4 | 100 (89) | +2.19 (+1.92) | 0.106 (0.130) | 0.0265 (0.0394) | 336 (302) | 386, 100 |
+| 4³ | 129 (122) | +3.80 (+3.39) | 0.066 (0.082) | 0.0120 (0.0191) | 413 (367) | 487, 129 |
+| 2⁴ | 179 (152) | +4.94 (+4.14) | 0.055 (0.074) | 0.0079 (0.0170) | 446 (378) | 539, 179 |
+| 2⁶ | 257 (209) | +6.67 (+6.68) | 0.052 (0.045) | 0.0051 (0.0066) | 488 (448) | 626, 257 |
+| 2⁸ | 320 (267) | +7.28 (+7.95) | 0.072 (0.042) | 0.0050 (0.0050) | 502 (474) | 779, 320 |
+
+- **S1 held.** With each level to its own limit, the parts' T90 at depth 8 over depth 4 was 1.79 (law 1.76). The top
+  came back in 62 to 68 acts at every depth, and each level below it 25 to 61 acts after the one above.
+- **S2 held, at its edge.** Every level came back later than the law gives, by 6% to 40%. The largest, 40% (123 acts
+  against 88), was the second level from the top in 2⁶, against a line of 40%.
+- **S3 held.** The parts overshot by 2.19 at depth 2 rising to 7.28 at depth 8, more than twice as far.
+- **S4 held.** Over acts 100 to 300 the whole missed 0.106 at depth 2 and 0.052 to 0.072 deeper.
+- **S5 held.** The parts came back 2.43 to 3.86 times as late as with each level to its own limit, and the criterion in
+  1.06 to 1.18 times the law's time.
+
+**Seen after, not predicted.**
+- *The law runs fast.* Every level, in both modes, came back later than the mean field gives: 6% to 40% with each to its
+  own limit, and 17% to 94% in the handed mode, most at the top of the deep nests. Why was not worked out. The
+  ordering, the steady time a level and the criterion's times are the law's.
+- *The floor binds.* At depths 6 and 8 the criterion went to its floor, 0.005, which is put in (0.0051 and 0.0050).
+  There the overshoot is set by the floor as much as by the shock: at depth 8 it was 7.28 against the law's 7.95, and
+  the whole missed 0.072 over acts 100 to 300, more than the law's 0.042.
+- *Once back, the whole holds at its share.* From act 300 to 1,000 the whole missed 0.185 to 0.202 in the handed mode,
+  and 0.200 from act 1,000 on. The criterion is back within 336 to 502 acts and the parts within 386 to 779: the
+  carrying is over, not a lasting change.
+
+**What it shows.** In a nest whose levels each find their K from their own count, a shock that knocks every level coarse
+is undone top first, since each level aims at the K of the one above. Each level adds a steady time, about 30 acts here
+and up to 61 just below the top, not a factor: this staircase moves log₂ K at a steady rate, where BYT's cycle wins a
+level with credits that take about four times as long a level. When the criterion is handed down from the whole's count,
+the shock is carried by the criterion. It is pushed low while the whole misses, and a low criterion takes the levels
+down slowly and up as fast as ever, so they climb past where they settled. The whole is then held far better than its
+share until the criterion has climbed back, at most 0.025 in log₂ an act. So a nest that holds its whole at a share by
+one handed criterion pays for a shock twice, in the misses during the shock and in parts held too fine after it, and the
+deeper the nest the more.
+
+**What it is not.** The series' own model; the staircase's steps, the criterion's steps and floor, the start and the
+shock are put in; q is chosen. A slow outer setting that overshoots after a disturbance is classical in control. That a
+nest of cycles carries a shock in its criterion says nothing of whether a thing does (R1809).

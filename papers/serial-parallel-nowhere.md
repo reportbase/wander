@@ -14088,6 +14088,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **SHN: a shock through the nest** (26 Dec 2026; Tom: "Do both"; predictions e949599; `plans/shn-plan.md`): the levels
+  demo's found panel carried to Python, settled, then every level's K knocked to 2 at once. S1 to S5 held. With each
+  level to its own limit the nest comes back top first, each level a steady time after the one above (about 30 acts), so
+  eight levels of pairs take 1.79 times as long as four, not a factor a level as BYT's cycle's climb does. With one
+  criterion handed down from the whole's count, the criterion carries the shock: pushed low while the whole misses (to
+  its floor at six and eight levels), it lets the parts climb 2.2 to 7.3 doublings too fine and hold the whole far below
+  its share, and the parts come back 2.4 to 3.9 times as late. Synthetic, on the series' own model; held with R1809;
+  nothing in the paper changes.
 - **The chain's eighteenth update put right** (26 Dec 2026; Tom: "Do both"; `plans/written-levels.md`): its "the cycle
   sits 0.6 to 1.1 above n*" was against n* with the storm days in, and against n* without them the cycle sits below it
   at both stations; its first open item, n* with the storm in, is answered by run 12b, with the caution that n* at these
