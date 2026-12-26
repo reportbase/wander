@@ -3,7 +3,7 @@ stand").* Mathematics, and streams made for it. The fisheye next to home too sma
 home's last step (R1862) are one rule: the first leaves open what matters, and the second fills it with the step's own
 fisheye, an eighth of the step's square for a small step. A share that stays put, or one that falls only as the step does,
 stops K, and a thing that holds still is then told no closer. Hits and misses (R1809) ask the same thing. Seven lines written
-first; two were killed on a number, K being whole, and are marked so. A passage for section 5 is offered there and not ruled.
+first; two were killed on a number, K being whole, and are marked so. Ruled the same day (R1871; §5 "The two ways to K are one", C5.66).
 
 *`plans/ivg-plan.md`, `runs/ivg/ivg.py`, `after.py`, an invented gravity played on the stage (26 Dec 2026, Tom: "we
 could invent our own physics, just some arbitrary rules, it should be possible, because it's the paint, not the

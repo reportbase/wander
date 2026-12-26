@@ -10659,6 +10659,26 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   That a pair's pull has to be even has a proof in a few lines, written in *Reads and Writes* §3, and was then found
   known in other words (Alonso and Benítez 1997; Balestro, Martini and Teixeira 2019). On R1824, R1830 and R1870.
   `runs/read-alone/squeeze.py`. No new number (R1698).
+- **R1872** (26 Dec 2026; Tom, of §6's passage: "seems to me this is a writes concern, not the reads."; then "Draft the
+  rule", and of the wording offered, "Rule and record"; offered as R1871, which another session took first). **What a
+  read holds and what kept places tell are kept apart. A read holds its K places at once and leaves which was kept, and
+  nothing more: it steps, counts and compares nothing, names none of its edges and shows none of the curve. Whatever is
+  told from places side by side is a record's, since only kept places can be set beside each other.** A record's are:
+  the places laid on a straight line and their swelling; four edges held, their cross-ratio and the K and vantage they
+  tell; going on from them by the same step; counting round until the first comes back; adding the places round; coming
+  home; the join's crossings and the relation's sign; what is left of the curve, told only against a finer read. Say
+  "kept places tell" or "a record tells", never "a read tells K" or that a read steps, counts, goes round or compares.
+  The six passages it covers were put right the same day before it was ruled (§3 three, §5a one, §6 two); a search of
+  the paper found no other. Draws together R1643, R1796 and R1814, each of which held a piece. A wording rule: no
+  premise moves, no mathematics changes. No new number (R1698).
+- **R1871** (26 Dec 2026; Tom: "yes, work out how the two ways to K stand"; of the wording offered: "yes, record the
+  ruling and add the passage to section 5"). **The two ways to K are one. A read's K is the first count at which the
+  fisheye next to home is too small to matter, and that leaves open what matters. The write says it: places no wider
+  than the step home has just taken are places whose fisheye, next to home, is no more than that step's own.** Exact,
+  by any measure of the fisheye. For a small step what is too small to matter is an eighth of the step's square. A
+  share that stays put, or a part of the step's length, stops K. What matters is still the world's, the step coming of
+  the thing's moves, and the comparison is still put in. Refines R1870 and R1862; on R1810, R1854 and R1857. The
+  reading not searched for. `runs/k-two-ways/check.py`, `plans/k-two-ways.md`. No new number (R1698).
 - **R1870** (26 Dec 2026; Tom: "relation space does not give K. k is when the fish eye distortion is small enough not
   to matter."; of the wording offered: "yes, record the ruling and change those two lines"). **Relation space does not
   give K. K is the first count at which the fisheye, in the place next to home, is too small to matter. How the fisheye
@@ -14121,6 +14141,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **R1872 recorded** (26 Dec 2026; Tom: "Draft the rule", then "Rule and record"): what a read holds and what kept
+  places tell, kept apart in one rule, at the top of the read rules in `CLAUDE.md` and `docs/rules.md`. The paper's text
+  is not changed, its six passages already saying it; their claim rows (C3.19, C3.20, C3.21, C5a.8, C6.7, C6.8) name
+  R1872, and the state page says it where the paper stands.
 - **SHN run 2: why the law runs fast** (26 Dec 2026; Tom: "Work out why the law runs fast"; predictions a677945;
   `plans/shn-plan.md`, `runs/shn/shn2.py`, `run2.txt`; no ruling). G1, G2, G3 and G5 held; G4 killed. The grid: above
   the parts a level's input lies on the grid of the lumped values below it, and while the K's are small its errors are
@@ -15516,6 +15540,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   is when the fisheye stops mattering", new, C3.22. The two lines that said the swelling does not tell the K a thing
   should have, in §3 "The stretch tells K" and §6 "By its curve, or by its coming home", now point to it, as does §4
   "Whether K is too small is physics' to say".
+- **R1871 recorded** (26 Dec 2026; Tom: "yes, record the ruling and add the passage to section 5"): *Reads and Writes*
+  §5 "The two ways to K are one", new, after "A part that is not fixed", C5.66. §3 "K is when the fisheye stops
+  mattering" and §5's opening point to it. The sentence on a thing that holds still was made exact against the wording
+  offered: the next places are the kept place's two halves by places as wide as the step, and not by every narrower
+  rule.
 - **IVG plan** (26 Dec 2026; Tom: "we could invent our own physics, just some arbitrary rules, it should be possible,
   because it's the paint, not the stage."; "yes, write the plan for the invented gravity"; `plans/ivg-plan.md`; no ruling,
   not run). It comes from the squeeze (Tom: "there is kind of a forced squeezing here, when physics meets geometry, or the
@@ -15535,7 +15564,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   "The squeeze completes the stage", new, with IVG's result and the shorter proof in it, C3.23 and C3.24. The first page's
   "Left to physics" names when the next read comes, which IVG had found missing.
 - **The two ways to K** (26 Dec 2026; Tom: "yes, work out how the two ways to K stand"; `plans/k-two-ways.md`,
-  `runs/k-two-ways/check.py`; no ruling yet, a passage for *Reads and Writes* §5 offered). R1870's K, the first at which the
+  `runs/k-two-ways/check.py`; ruled the same day, R1871). R1870's K, the first at which the
   fisheye next to home is too small to matter, and the write's, places no wider than home's last step (R1862), are one rule
   with a blank and what fills it: what matters is the fisheye across that step, an eighth of its square for a small step
   (exact). A line that stays put is a most to K; one that falls only as the step's length stops K too. Two of seven lines
