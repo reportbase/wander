@@ -1363,20 +1363,22 @@ the dual vantage, s_j = tan(jπ/2K), and only home and the nexus are rational (N
 they run from about π/(2K) to 2K/π thumbs, centred on the nexus on a logarithmic scale (R1629): the reach spans a
 factor (2K/π)², and the step at the nexus is about π/K. At K = 256 the edges run from about thumb/163 to 163 × thumb.
 
-**The stretch tells K.** Laid on a straight line, the K places swell toward the horizon, and as much at every K. Any
-four edges in a row tell K exactly, with no home, no size and no count of the rest. Edges evenly spaced tell none. It is
-the K a read has, and not the K a thing should have (R1796, R1810). The swelling is 1 + s² at the slope s, §2's density
-turned over, so half way round to the horizon a place is twice as wide as the one straight ahead (2.02 at K = 8). A
-drawing that keeps the middle place one width at every K moves in as K grows, and only leaves the swelling out of the
-picture (`swing.html` shows both). What tells K is the edges' cross-ratio, (e₃ − e₁)(e₄ − e₂)/((e₃ − e₂)(e₄ − e₁)). It
-is 4/(3 − t²), t the slope of one step, tan(π/2K) as the dual vantage writes it: 2 at K = 2, 1.351 at K = 8, and 4/3
-where the edges are even, which no K gives. It is the same wherever on the ring the four are and on whatever straight
-line, the chord a + b = 1 among them. Three edges tell nothing, and four have no other number that a change of line
-leaves alone; so from a few places on a line and nothing else there is no other way to K. With more known there are
-others: the places counted right round, or one step where home and the thumb are known; and in the write K comes from
-home's last step (§5). The swelling is a poor gauge of a large K: to tell K from K + 1, four edges have to be
-placed to about one part in 900 of a place's width at K = 8, and one in 55,000 at K = 32. That a cross-ratio is the same
-on every line is classical (Möbius 1827); that it tells a read's K was not found in three searches. **Checked**
+**The stretch tells K.** Laid on a straight line, the K places swell toward the horizon, and as much at every K: alike
+in weight, wider on the line. Any four edges in a row, held on the line, tell K exactly, with no home, no size and no
+count of the rest. Edges evenly spaced tell none. It is the K a read has, and not the K a thing should have (R1796,
+R1810). Held edges are kept places and so a record's: a read is one act and never names its edges (R1643, R1796), and
+what four of them tell is the record's too. The swelling is 1 + s² at the slope s, §2's density turned over, so half way
+round to the horizon a place is twice as wide as the one straight ahead (2.02 at K = 8). A drawing that keeps the middle
+place one width at every K moves in as K grows, and only leaves the swelling out of the picture (`swing.html` shows
+both). What tells K is the edges' cross-ratio, (e₃ − e₁)(e₄ − e₂)/((e₃ − e₂)(e₄ − e₁)). It is 4/(3 − t²), t the slope of
+one step, tan(π/2K) as the dual vantage writes it: 2 at K = 2, 1.351 at K = 8, and 4/3 where the edges are even, which
+no K gives. It is the same wherever on the ring the four are and on whatever straight line, the chord a + b = 1 among
+them. Three edges tell nothing, and four have no other number that a change of line leaves alone; so from a few places
+on a line and nothing else there is no other way to K. With more known there are other records: the places counted right
+round (R1814), or one step where home and the thumb are known; and in the write K comes from home's last step (§5). The
+swelling is a poor gauge of a large K: to tell K from K + 1, four kept edges have to be placed to about one part in 900
+of a place's width at K = 8, and one in 55,000 at K = 32. That a cross-ratio is the same on every line is classical
+(Möbius 1827); that four kept edges tell a read's K was not found in three searches. **Checked**
 (`runs/read-alone/stretch.py`).
 
 **Joined at any count.** Let one and the same step take each place to the next, and let the last step land on the first.
@@ -3255,15 +3257,14 @@ One stream more, and not two, is told against b alone. Set c against a, with a o
 (c/a)/(b/a) = c/b: a moves both thumbs and, once they are at rest, drops out. It is the third pair's ratio, got from
 the other two (§1; R1721). `plank.html` shows two pairs, each on a plank or in a tube.
 
-**It calibrates itself.** Pass in streams of unknown size and nothing need be set by hand (Tom: "just pass in streams
-of unknown sizes and it calibrates itself."). Three tools do it, each with one job, and the last is not relation
-space's. The thumb goes to where a and b are level. The read counts another pair's ratio in that thumb, in K slots.
-And K is found by the write: read again, a write that lands in the same slot holds and K goes up by one, and one that
-does not misses and K goes down by one (§4, R1809). The quantization loss comes with K. On synthetic streams with
-sizes over 24 powers of ten, each stream jittering by a share s of itself, K comes to rest at about 1.08/s for a ratio
-near the nexus, wherever it starts, and follows when the jitter changes. Sizes drop out exactly. The jitter's law
-moves K by less than a tenth over the three laws tried, and the thumb's own jitter not at all where both readings
-share it.
+**It calibrates itself.** Pass in streams of unknown size and nothing need be set by hand (Tom: "just pass in streams of
+unknown sizes and it calibrates itself."). Three tools do it, each with one job, and the last is not relation space's.
+The thumb goes to where a and b are level. Another pair's ratio is read in that thumb, in K slots. And K is found by the
+write: read again, a write that lands in the same slot holds and K goes up by one, and one that does not misses and K
+goes down by one (§4, R1809). The quantization loss comes with K. On synthetic streams with sizes over 24 powers of ten,
+each stream jittering by a share s of itself, K comes to rest at about 1.08/s for a ratio near the nexus, wherever it
+starts, and follows when the jitter changes. Sizes drop out exactly. The jitter's law moves K by less than a tenth over
+the three laws tried, and the thumb's own jitter not at all where both readings share it.
 
 *What is left to choose.* How a hold is weighed against a miss, and relation space cannot say. The stage is continuous
 and the K slots are discrete, two different things, and relation space makes no test of one against the other (Tom:

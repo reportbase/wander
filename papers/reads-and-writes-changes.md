@@ -1614,6 +1614,15 @@ round are a record's, and so is the vantage they tell: a read is one act, has it
 edges (R1643, R1796, R1814). C3.20 and C3.21 changed to say so; every figure and the mathematics stand. The descriptions
 of `four-edges.html` changed with them; the page did not. The first page is not changed and nothing new is ruled.*
 
+*26 December 2026: §3's "The stretch tells K" and §5a's "It calibrates itself" put right (Tom, of §6's passage: "seems
+to me this is a writes concern, not the reads"; of the six changes offered after a search of the paper, "Make the six
+changes"). Four edges on a line were said to tell K with no one holding them; held edges are kept places and so a
+record's, and so is the K they tell, and counting the places right round is a record too, since a read is one act and
+never names its edges (R1643, R1796, R1814). The places are said to be alike in weight and wider on the line, so the
+swelling is the line's widths, not a curve the read shows (§6). In §5a the read no longer counts a ratio: the ratio is
+read in the thumb (R1757). C3.19 changed to say so; every figure and the mathematics stand, and `swing.html` is
+unchanged. The first page is not changed and nothing new is ruled.*
+
 *26 December 2026: §5 cut, and what was found in the world moved to Part III (Tom, of the stock-take's second offer:
 "yes, cut section 5 and move those passages to Part III"). §15a, "The write in the world, in part", is new, between §15
 and §16, so no section number changes. It holds eight passages of §5 in a new order, their words kept but for pointers

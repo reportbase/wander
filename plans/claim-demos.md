@@ -50,6 +50,7 @@ concepts of the papers."):
 | The straight line's stretch is there at every K (§3, "The stretch tells K") | `swing.html`, its single vantage | yes, seemingly: the view moved in, a small piece of the line held |
 | Four edges tell K, and the last is joined to the first at any count (§3, "Joined at any count") | `four-edges.html` | yes: steps even, or doubling; an edge moved by hand; the last only called next to the first |
 | What the handover does, and what it costs (§5, R1831, R1832, R1836) | `handover.html` | yes: the place only carried, not stretched; the thing going on |
+| An endless drawing is joined at the horizon, with no length asked of it (§5, "The join is the horizon and home at once", "A paint on the stage") | `endless.html` | no: no drawing breaks it, however long, and no K |
 | The dual vantage knows a circle by its curve, a record of the single vantage's places a ring by its coming home (§6) | `two-vantages.html` | yes: the curve taken away |
 | The swelling, taken out of every place and added all the way round, falls to nothing as K grows and is never nothing (§6) | `all-round.html` | yes: a small K, where the ends stand apart; one flat look, where no K helps |
 
@@ -363,6 +364,11 @@ It gets hard to use: the unevenness is about π²/9K² of the number, and to tel
 
 **Checked.** On the page, K had back from four drawn edges at K = 3, 4 and 8 to 0.01, and at 93 not at all, the drawing being to a hundredth of a unit. Both views, the going between them, home at a top and home following, held and let go, the four cuts, at 1000, 390 and 320 px, light and dark, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
 
+**Put right the same day** (Tom, of §6's passage: "seems to me this is a writes concern, not the reads"; of this
+section's and the paper's, "Make the six changes"): the four edges are held on the line, kept places and so a record's,
+and so is the K they tell; counting the places right round is a record too. A read is one act and never names its
+edges (R1643, R1796, R1814). The places are alike in weight and wider on the line. The mathematics and the page stand.
+
 ## 16. Four edges of a ring (`four-edges.html`)
 
 26 December. Tom, of "The stretch tells K": "you can prove this at any N, by showing the first and last items are joined at any N." Then, of the passage and the page offered: "yes, add the passage and build the demo".
@@ -437,3 +443,25 @@ page is unchanged; its descriptions say so.
 **What it does not show.** Which K a thing should have (R1796, R1810): this one is the screen's. Nor that K makes the fisheye less on one line; it only cuts it finer. Going round is a record's (R1814).
 
 **Checked.** `runs/read-alone/round.py` for the claim. On the page, in windows 288, 998, 1074 and 1996 pixels wide: at the K found no column at the join was ever blank, at one K less one was, at K = 4 and K = 2 as many as the sum says. At the K found no point was off by more than 0.17 of a pixel across or 0.22 up. Opened by itself, turned by drag, keys, wheel and touch, every button pressed, the window made narrower, with motion turned down, light and dark, at 1040, 390 and 320 px, with no errors and nothing off the side. With the other drawings, in four windows (one with the ends a gap apart, one a flat look): K, the count and width of the places, the gap's width and where it stands, the way faced and every pixel of the ruler under the window were the same through all four and back, and the first drawing came back as it was. The button pressed while the band closes and while it goes round stopped neither. `npm test` was not run, nor a real phone.
+
+## 19. A drawing with no ends (`endless.html`)
+
+26 December. Tom, of section 18's page: "what if the drawing was continuous, with no known size. it's amazing that the same math would apply. it would still join at infininity.", then "yes, build the drawing with no ends". The passages it shows are §5's "The join is the horizon and home at once" (C5.7, R1736) and "A paint on the stage"; no page showed an endless paint having both its far sides at the horizon.
+
+**What it shows.** A made-up drawing on a straight wall, a viaduct through night and day, with no beginning, no end and no repeat: each stretch of it is made from chance numbers of its own when it is asked for. The looker stands before the wall. The window shows a third of a whole turn, as section 18's does. Turning, the drawing draws in to a point at the horizon and its other side comes in. The figure beneath has the whole line on its places, straight or joined.
+
+**No length.** A way off home meets the wall at a slope x, how far along in distances from the wall, and x is a ratio whatever that distance is. The edges are tan(jπ/2K), and nothing of the drawing is in them. K steps come to the horizon, where x has no end, and K more come home from the other side. That is so of every K, and of a drawing of any size, so none is asked for (R1630, R1843).
+
+**Turned over.** Past the horizon a way out is a way back through the looker, on the same line, so what is shown is the wall upside down. The read's ring is half a turn round, 2K places. The second time round the drawing is the right way up again. The ring holds each place once and does not say which time it is: that is two crossings of the join, the record's (R1798). The page shows both rounds as 4K places in the window, a dot at home and a point at the join.
+
+**The line, joined.** w = x/(1 − icx) leaves home where it is and takes the straight line, c = 0, to a ring for every other c, however small, with the far place at i/c. So the join does not come about as the line is bent: it comes in from far away. At c = 1 the 2K places are even. The drawing stands on it at the size the map gives, 1/(1 + c²x²), so shapes keep their shape and go to nothing at the join. That a line with one point more is a ring is classical, and the paper's ring is these places and no circle (R1731); the bending is a picture of it.
+
+**K, from no fisheye.** Section 18's rule, over the ring's half turn in place of a whole one: the first K at which the swelling of all 2K places, f(4K tan(π/4K) − π), is under one pixel. It is 18 on a window 998 pixels wide, where the drawing with ends needs 25, and 25 at 1996. The screen gives f and the pixel, and the drawing nothing. The straight wall still curves in the window as it goes away to the sides, and no K takes that out, so the button says "No fisheye in a place".
+
+**To take away.** Nothing: no drawing breaks it, however long, and no K. The buttons under "The drawing" make it smaller or larger or go elsewhere along it, and no place moves.
+
+**What is put in.** The pixel, which is the screen's. That the wall is straight and endless. The drawing.
+
+**What it does not show.** That the drawing matches at the join: the places are joined, and what lies on either side is as far apart as can be. How long the drawing is, or where along it one stands, which no read tells. Which K a thing should have (R1796, R1810). Going round is a record's; one read has all of it at once (R1814). The last place on each side holds an endless stretch of the drawing in a width that goes to nothing: it is held, and not resolved (R1648).
+
+**Checked.** On the page, for every K from 2 to 60: the edges against K steps of tangent addition from home, off by no more than 6·10⁻¹³; the horizon after K places and at no other, home after 2K, the right way up after 4K and not after 2K. In windows 286, 998, 1068 and 1996 pixels wide: the K found (10, 18, 19, 25) had its sum under a pixel and one less did not; what lies past the last piece of the drawing that is drawn is under half a pixel wide; half a turn on, the picture was the first one upside down, pixel for pixel at two of the widths and but for the edges of things at the other two. Through 15 presses of Smaller, Larger and Elsewhere, K, the places, the way faced and every pixel of the ruler stayed as they were. Opened by itself, turned by drag, keys, wheel and touch, the figure beneath dragged, every button pressed, the window made narrower, with motion turned down, light and dark, at 1040, 390 and 320 px, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
