@@ -1566,3 +1566,9 @@ section 3"). Five changes to a pair's read, each held against the same six state
 stands in four of the five, and at K = 2 three of the four other laws pass, so a check of either is a weak check of the
 rest. C3.18 is new (`runs/read-alone/breaks.py`, made for essay 69). The first page is not changed and nothing new is
 ruled.*
+
+*26 December 2026: "The stretch tells K" added to §3, after "Where the slots fall" (Tom: "yes, add the passage to the
+paper", of a passage offered after "the fish eye is the only known way that k could be derivred"). The swelling of the K
+places on a straight line is the same at every K, and four edges in a row tell K by their cross-ratio, 4/(3 − t²) with t
+the slope of one step. The "only" is kept to where nothing but a few places on a line is known, with the other ways to K
+named. C3.19 is new and one reference is added. The first page is not changed and nothing new is ruled.*
