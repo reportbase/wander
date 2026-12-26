@@ -20,7 +20,7 @@ better than said, since over one road they miss together (`after.txt`). `shows(c
 off half way for a made-up pull; `follow(th)` is the first page's write after any row of places.
 
 *`runs/read-alone/squeeze.py`, the squeeze that completes the stage (26 Dec 2026, Tom: "just see something that is needed
-to complete the stage."; "yes, record the squeeze ruling and make those additions").* The check of R1871 (output
+to complete the stage."; "yes, record the squeeze ruling and make those additions").* The check of R1873 (output
 `squeeze.txt`, about 1 s; §3 "The squeeze completes the stage", C3.23, C3.24). The step on a line at strengths over, at and
 under 0; its strength as only the scale, in fractions; that K places ending at what lies across leave it no other form;
 half the places within one scale; and, for a pair on a road, the gap half way on, which is the same from everywhere only

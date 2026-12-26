@@ -115,7 +115,7 @@ Each was looked for and is kept as a limit, not closed.
 - K's routes check consistency and give no number (R1802); a K named before its data predicts only by two routes
   physics does not already tie (R1805); any K works and nothing in a relation is a size (R1803). A
   read's K is the first count at which the fisheye next to home is too small to matter, and what matters is physics'
-  (R1870). How strong the squeeze is on a line is only the scale, and what it may be in the world is open (R1871).
+  (R1870). How strong the squeeze is on a line is only the scale, and what it may be in the world is open (R1873).
 - Where two numbers tell how two things stand, as with quantum mechanics' amplitudes, the whole of it is not a
   relation space of this kind (R1837). All of a spin's states together are such a whole; with the phase held a and b
   stand there on many rings, one number each (R1839).

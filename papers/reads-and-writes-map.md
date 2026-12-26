@@ -167,7 +167,7 @@ Each bold head, and each italic head under it, with what it cites and, in bracke
 - 1362: Where the slots fall — R1629
 - 1367: The stretch tells K — R1643, R1796, R1814, R1870 — `runs/read-alone/stretch.py`; `swing.html` — [C3.19]
 - 1385: K is when the fisheye stops mattering — R1796, R1803, R1804, R1810, R1811, R1824, R1870 — `runs/read-alone/matters.py` — [C3.22]
-- 1406: The squeeze completes the stage — R1871 — [C3.23, C3.24]
+- 1406: The squeeze completes the stage — R1873 — [C3.23, C3.24]
   - 1419: An uneven one is the play's — R1824 — `runs/ivg/ivg.py`; `runs/read-alone/squeeze.py`; `plans/ivg-plan.md`
 - 1442: Joined at any count — R1643, R1730, R1814 — `runs/read-alone/joined.py`; `four-edges.html` — [C3.20]
 - 1457: Four edges tell where the vantage stands — R1643, R1674, R1796 — `runs/read-alone/stands.py` — [C3.21]
@@ -1063,7 +1063,7 @@ read again.
 - R1868: 2509 (5, Two writes, two questions)
 - R1869: 2530 (5, The start need not stay put)
 - R1870: 1367 (3, The stretch tells K); 1385 (3, K is when the fisheye stops mattering); 1811 (4, Whether K is too small is physics' to say); 3314 (6, By its curve, or by its coming home)
-- R1871: 1406 (3, The squeeze completes the stage)
+- R1873: 1406 (3, The squeeze completes the stage)
 
 ## Runs the paper cites
 

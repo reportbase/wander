@@ -10643,7 +10643,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
-- **R1871** (26 Dec 2026; Tom: "there is kind of a forced squeezing here, when physics meets geometry, or the play is
+- **R1873** (26 Dec 2026; Tom: "there is kind of a forced squeezing here, when physics meets geometry, or the play is
   drawn on the stage."; "right, physics is left open ended in our framing, just see something that is needed to complete
   the stage."; of the wording offered: "yes, record the squeeze ruling and make those additions"). **The squeeze
   completes the stage. The stage's places are alike, and on a straight line equal steps never reach the horizon.
@@ -15531,7 +15531,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   no room for a gravity, and any unevenness is the play's. G4 was killed at one number of twelve: two things read
   together with no beat known were told to 0.0265 where 0.039 was said, since over one road they miss together. With no
   beat known they missed by a half to under a third of what one thing did. Made up, so no evidence about the world.
-- **R1871 recorded** (26 Dec 2026; Tom: "yes, record the squeeze ruling and make those additions"): *Reads and Writes* §3
+- **R1873 recorded** (26 Dec 2026; Tom: "yes, record the squeeze ruling and make those additions"): *Reads and Writes* §3
   "The squeeze completes the stage", new, with IVG's result and the shorter proof in it, C3.23 and C3.24. The first page's
   "Left to physics" names when the next read comes, which IVG had found missing.
 - **The two ways to K** (26 Dec 2026; Tom: "yes, work out how the two ways to K stand"; `plans/k-two-ways.md`,

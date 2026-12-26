@@ -1,4 +1,4 @@
-# The squeeze completes the stage, and an uneven one is the play's (*Reads and Writes* section 3, C3.23, C3.24, R1871;
+# The squeeze completes the stage, and an uneven one is the play's (*Reads and Writes* section 3, C3.23, C3.24, R1873;
 # 26 Dec 2026, Tom: "just see something that is needed to complete the stage."). Mathematics; needs mpmath and sympy.
 #   python3 -I runs/read-alone/squeeze.py | diff - runs/read-alone/squeeze.txt
 # The invented gravity that goes with it is runs/ivg/ivg.py.

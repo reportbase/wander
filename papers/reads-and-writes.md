@@ -1403,7 +1403,7 @@ read tells them (R1804). All this is of a read's K, and not of a count that stan
 crystal's six directions do (R1811). The pieces are classical, and the reading was not searched for. **Checked**
 (`runs/read-alone/matters.py`).
 
-**The squeeze completes the stage** (R1871). The stage's places are alike, and on a straight line equal steps never
+**The squeeze completes the stage** (R1873). The stage's places are alike, and on a straight line equal steps never
 reach the horizon. Squeezed, however lightly, they reach it and come home. The squeeze is in the step: from s the next
 place is (s + t)/(1 − c·s·t), where t is the step next to home and c is how strong the squeeze is. At c = 0 the steps
 are even and never arrive, and under 0 they stay short of a place they never pass. Over 0 they arrive, however small c

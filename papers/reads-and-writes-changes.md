@@ -1684,7 +1684,7 @@ once physics says how much matters. A sentence in §4 "Whether K is too small is
 name it. C3.22 is new and C3.19 changed. No premise is moved, and the first page is not changed: which K holds is still
 left to physics there.*
 
-*26 December 2026: R1871 added to §3 as "The squeeze completes the stage", after "K is when the fisheye stops mattering"
+*26 December 2026: R1873 added to §3 as "The squeeze completes the stage", after "K is when the fisheye stops mattering"
 (Tom: "there is kind of a forced squeezing here, when physics meets geometry, or the play is drawn on the stage."; "just
 see something that is needed to complete the stage."; of the wording offered, "yes, record the squeeze ruling and make those
 additions"). It has the made-up gravity of `plans/ivg-plan.md` in it, with a shorter proof that a pair's pull has to be even
