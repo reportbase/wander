@@ -1,3 +1,10 @@
+*`papers/reads-and-writes.md` §5 and §15a (26 Dec 2026, Tom: "yes, cut section 5 and move those passages to Part III").*
+§5 had gone from 533 lines to 1,611 in three days (`plans/stock-take-5-dec-2026.md`). The eight passages on what in the
+world does a part of the write are §15a now, in Part III, and §5 keeps the write's rule, worked out. A new thing found in
+the world goes to §15a, with its claim row there; a new part of the rule goes to §5. What is said once at the head of each
+(streams made for it, no new number, paint) is not said again in a passage. A pointer to one of the eight as "§5" in a
+plan, an essay or a dated note is from before.
+
 *`endless.html`, a drawing with no ends (26 Dec 2026, Tom: "what if the drawing was continuous, with no known size. it's amazing that the same math would apply. it would still join at infininity.", then "yes, build the drawing with no ends").* `plans/claim-demos.md`, section 19; C5.7, §5's "A paint on the stage".
 The looker stands at distance 1 from the wall, and no length is anywhere: `st.at` is the part of a whole turn off home (¼ and ¾ the join, ½ home upside down), `way(p, d)` the way out seen a distance p along the faced places, and `slope(a)` where on the wall that is, sin over cos, ahead and behind alike. Seen from there the wall is cos² as wide and cos as tall, and a negative cos turns it over: never add a separate flip.
 `none()` is the first K at which `swell(K)` = f(4K tan(π/4K) − π) is under 1, over the ring's 2K places; the drawing's size and place have no part in it. Keep it so.
@@ -573,7 +580,7 @@ same day as R1852.*
 
 *`plans/halving-world.md`, `runs/halving-world/check.py` (25 Dec 2026, Tom: "yes, look for something that takes steps
 like this").* A layer of rock that breaks at the middle of each piece keeps one of two sharply, act after act, with steps
-that halve; for a thing that moves, none found. Ruled (R1849; §5 "A layer that breaks").
+that halve; for a thing that moves, none found. Ruled (R1849; §15a "A layer that breaks").
 
 *`plans/one-step.md`, `runs/one-step/check.py` (25 Dec 2026, Tom: "yes, run the stock-take of the first page").* The
 first page read cold by a Claude new to it (`runs/carrying/check.py`, R1850, two of its findings): what holds, the weakest link (the write), ten smaller findings with a

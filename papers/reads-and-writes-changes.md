@@ -1622,3 +1622,19 @@ never names its edges (R1643, R1796, R1814). The places are said to be alike in 
 swelling is the line's widths, not a curve the read shows (§6). In §5a the read no longer counts a ratio: the ratio is
 read in the thumb (R1757). C3.19 changed to say so; every figure and the mathematics stand, and `swing.html` is
 unchanged. The first page is not changed and nothing new is ruled.*
+
+*26 December 2026: §5 cut, and what was found in the world moved to Part III (Tom, of the stock-take's second offer:
+"yes, cut section 5 and move those passages to Part III"). §15a, "The write in the world, in part", is new, between §15
+and §16, so no section number changes. It holds eight passages of §5 in a new order, their words kept but for pointers
+and for what is now said once at its head (paint, no world of cycles, no evidence, no new number): "A grain of dust",
+"A layer that breaks", "What gives way", "Ripples under a wave", "Marks of its own making", "A step that grows", "Home as
+a wall" and "A fall toward a sheet". What stays in §5 is in a new order too: what the next read is and needs, the loss,
+how wide its places are, what is lost where K has a most or an answer leans, when the read comes, what a kept place and a
+kept record are good for, and what tries or does a part of it once. "K from home's last step", "Half the last step", "The
+width by many steps" (with a table of the rules side by side) and "A most to K" are shorter, and so are "How much of the
+record is enough", "The sky word" and the two passages on the browse, whose runs are in `plans/ksw-plan.md`,
+`plans/lbr-plan.md` and `plans/trv-plan.md`. "No new number" and "no evidence about the world" are said once, at the head
+of the passages on the write. No claim, premise, limit or ruling is moved, and every ruling, script, plan and source §5
+cited is still cited. The eight claim rows are under §15a with the numbers they had (C5.37, C5.40, C5.44, C5.47, C5.48,
+C5.51, C5.54, C5.63), and C5.49's place is "The width by many steps". The first page's pointers changed and nothing else
+in it.*
