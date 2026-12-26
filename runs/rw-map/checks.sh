@@ -11,7 +11,7 @@
 #
 # Four run at a time (JOBS=2 for another number), the slowest first (26 Dec 2026, Tom, asked whether to change it so:
 # "yes"). Until then all of them were started at once, and at 124 they swamped a machine of four cores. So run, the 124
-# took 9 minutes there, and one of them, runs/facings-write/aggregate.py, 8 of the 9.
+# took 401 seconds there, the longest of them 205.
 cd "$(dirname "$0")/../.."
 if [ $# -gt 0 ]; then
   src=$(for id in "$@"; do grep -E "^\| $id \|" papers/reads-and-writes-claims.md ||
@@ -21,9 +21,10 @@ else
 fi
 # The slow ones, slowest first, begun before the rest so that none is left running alone at the end. A name that is no
 # longer cited does nothing here, and a new slow check only ends the run a little later until it is added.
-slow="runs/facings-write/aggregate.py runs/pair-three-parties/primes.py runs/pbc/pbc.py runs/what-pushes/check.py
-runs/uts/uts.py runs/two-parts/check.py runs/sharp-reads/check.py runs/place-across/check.py runs/one-rule/second.py
-runs/one-rule/samebits.py runs/world-step/check.py runs/next-read/check.py"
+slow="runs/pair-three-parties/primes.py runs/pbc/pbc.py runs/sharp-reads/check.py runs/what-pushes/check.py
+runs/place-across/check.py runs/two-parts/check.py runs/one-rule/second.py runs/moving-record/check.py
+runs/world-step/check.py runs/one-rule/samebits.py runs/prime-share/thumbs.py runs/next-read/check.py
+runs/even-acts/check.py runs/halvings/check.py runs/uts/uts.py"
 cited=$(printf '%s\n' "$src" | grep -o '`runs/[^`]*\.py`' | tr -d '`' | sort -u |
   while read -r f; do [ -f "$f" ] && [ -f "${f%.py}.txt" ] && echo "$f"; done)
 mapfile -t runs < <((for f in $slow; do grep -Fx "$f" <<< "$cited"; done
