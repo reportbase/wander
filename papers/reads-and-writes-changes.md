@@ -1689,3 +1689,9 @@ out how the two ways to K stand"; of the wording offered, "yes, record the rulin
 §3 "K is when the fisheye stops mattering" and §5's opening point to it. C5.66 is new and C3.22 names it. No premise
 is moved, and the first page is not changed. How hits and misses (§5a) stand to the two is worked out in
 `plans/k-two-ways.md` and left on the state page.*
+
+*26 December 2026: R1872 ruled (Tom: "Draft the rule"; "Rule and record"): what a read holds and what kept places tell
+are kept apart, a read leaving only which of its K places was kept, and laying places on a line, holding edges, going
+on, counting or adding round and coming home all a record's. The paper's text is not changed: the six passages it
+covers, in §3, §5a and §6, were put right earlier the same day. Their claim rows name it. No premise, limit or claim is
+moved.*
