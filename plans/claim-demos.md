@@ -50,6 +50,7 @@ concepts of the papers."):
 | The straight line's stretch is there at every K (§3, "The stretch tells K") | `swing.html`, its single vantage | yes, seemingly: the view moved in, a small piece of the line held |
 | Four edges tell K, and the last is joined to the first at any count (§3, "Joined at any count") | `four-edges.html` | yes: steps even, or doubling; an edge moved by hand; the last only called next to the first |
 | What the handover does, and what it costs (§5, R1831, R1832, R1836) | `handover.html` | yes: the place only carried, not stretched; the thing going on |
+| The dual vantage knows a circle by its curve, the single vantage a ring by its coming home (§6) | `two-vantages.html` | yes: the curve taken away |
 
 ## To make, in the order proposed
 
@@ -376,3 +377,19 @@ It gets hard to use: the unevenness is about π²/9K² of the number, and to tel
 **What it does not show.** Which K a thing should have (R1796, R1810). Nor that the count can be had from edges read by eye: at 48 places, K = 24, they have to be placed to about one part in 23,000 of a place's width to tell it from 25 (section 15's reckoning).
 
 **Checked.** `runs/read-alone/joined.py`: the three kinds in fractions, for N = 3 to 120, and the run from four edges at 4 to 200, 997 and 1000. On the page, every count from 5 to 48, 20 times each at a place, tilt and size got by chance, came home after exactly that many, and from the vantage every step was the same to 4 parts in 10¹³. The four kinds, the four edges dragged both ways, the line slid, keys and touch, at 1000, 390 and 320 px, light and dark, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 17. Two vantages close a ring (`two-vantages.html`)
+
+26 December. Tom, of section 16's page and the paper's passages on it: "this may offer a more specific contrast of shv and dhv. in shv, the fisheye is the circles curviture, but you never see it because a correctly derived k collapses the circularity to zero. yet the first and last items join." The contrast went into §6 as "By its curve, or by its coming home" (C6.7), with one part put otherwise: K makes the curve too little to tell, never nothing. Then, of the page offered: "yes, build the side-by-side demo".
+
+**What it shows.** One ring of 2K places, closed twice at once, a step at a time. On the left the dual vantage's circle: three marks with their lengths give its middle and its radius, which stay as they are while K changes, and the bends at the marks are laid side by side until they fill one whole turn. On the right the single vantage and its line, the places alike from where it stands and swelling along the line as much at every K. Over the line the same four edges are laid so that the first three are even, and the fourth stands past the even place by 2t²/(1 − t²) of a place, t one step: a whole place at K = 3, 0.08 at K = 8, 0.003 at K = 40. Under it the places laid, closing into a ring when the last lands on the first. It goes through K = 8, 4, 12, 3, 20, 6 and 40 by itself; K moved by hand shows both closed.
+
+**What each has that the other has not.** The length declared can be changed on the left, and the circle and its radius change with it, the bends and the whole right side not at all. "Look closer" on the right puts a glass on the fourth edge whose power grows as K², so what is left stays in sight at every K. That it does is the square of the step, seen.
+
+**To take away.** The curve. The three marks are then on a straight line, with no middle, no radius and no bend. The fourth edge stands on the even place at any power of the glass. Neither comes home. So the little that is left at a large K is what brings the last place to the first.
+
+**What is put in.** On the left, lengths, and that every side and every bend is as the first. On the right, that a step takes mixtures to mixtures and is the same each time. The two are given the same K by the page.
+
+**What it does not show.** Which K is right (R1796, R1810). Nor that either vantage is the better one: they close the same ring (R1710).
+
+**Checked.** `runs/read-alone/closes.py` for the claim. On the page, every K from 3 to 40 at three lengths: both sides came home after exactly 2K, the circle to 4·10⁻¹¹ of a pixel, the radius and the fourth edge as the formulas give them to 3 parts in 10¹³; with the curve away none came home in 240 steps. Played by itself, by keys, by touch and with motion turned down, at 1000, 390 and 320 px, light and dark, with no errors and nothing off the side. `npm test` was not run, nor a real phone.

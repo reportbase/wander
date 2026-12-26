@@ -1588,4 +1588,5 @@ specific contrast of shv and dhv. in shv, the fisheye is the circles curviture, 
 derived k collapses the circularity to zero. yet the first and last items join.", then, of the wording offered, "yes, add
 the contrast to section 6"). One part was put otherwise than said: what four edges show of the curve falls with K and is
 never nothing, since steps with no curve are even and never come home; and which K is right is the thing's to settle.
-C6.7 is new. The first page is not changed and nothing new is ruled.*
+C6.7 is new, and `two-vantages.html` shows it (the same day, "yes, build the side-by-side demo"). The first page is not
+changed and nothing new is ruled.*
