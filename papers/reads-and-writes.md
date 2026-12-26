@@ -1243,6 +1243,38 @@ whole relation space it is a third possible and the K places of every read, and 
 could show it (R1695). Checked in symbols and in fractions; the pieces are classical, and that the peak picks the turn
 was not searched for (`plans/read-alone.md`).
 
+**What breaks with what.** The facts above are said one after another, and it is easy to take them for one. For a pair
+by itself they come apart. Below, five things are changed one at a time, and each is held against the same six
+statements. The K places in the table are the relation's own, the K equal parts of the way from home to the horizon.
+Two buckets have K like places too, laid elsewhere ("What α is", above), and so does the pair with a name preferred.
+
+| Changed | The law, per unit of s | The names swapped, nothing changes | Half the weight on each side of the nexus | Steps that recombine a and b, and keep the weight, take any place to any other | Densest at the centre, wherever the centre is | The K places weigh alike | Past the last place, only the names change |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Two buckets for the relation | 1/(1 + s)² | yes | yes | yes | **no** | **at K = 2 only** | **no** |
+| One a counted as two b | 1/(1 + s²/4) | **no** | **no** | yes | yes | **at no K** | **no** |
+| One place, the nexus, given more of the weight | (1 + s)²/(1 + s²)² | yes | yes | **no** | **no** | **at K = 2 only** | **no** |
+| A wave of 8 laid on the law | the Cauchy's, times a wave | yes | yes | **no** | **no** | **at K = 2, 4 and 8 only** | **no** |
+| The join cut | the Cauchy's | yes | yes | **not past the ends** | **not at the ends**, which have one side | yes | **nothing goes past** |
+
+The relation's own law, joined, keeps all six. No row loses one thing alone, and no two rows are alike.
+
+- *No place preferred and no member preferred are two statements.* Where a third is possible both come out of the K
+  places (the first page). In a pair either can go without the other: the second row prefers a name and no place, and
+  the third a place and no name.
+- *The nexus says least of the law.* Half the weight lies on each side of it in four rows of the five, as it does under
+  every weight the exchange keeps (§2, "The nexus is the stage's median"). The K = 2 read's one edge is the nexus, so
+  three of the four other laws pass there.
+- *The last statement goes in every row.* It has to. That K steps change nothing but the names is what is put in for a
+  pair, with mixture (the first page), and those two leave the relation's law and no other. The K places at every K
+  leave no other either, but one K does not show it: the wave passes at 8.
+
+So a check that finds the nexus where it should be, or that is made at one K, is a weak check of the rest. This is said
+of a pair alone. With a third possible one K is enough (§2, "One premise in place of two"), and the wave has no room.
+It says which statements go together, and not why any of them holds, nor anything of the world (R1695). Exact
+(`runs/read-alone/breaks.py`, every K tried to 32, and to 5,000 by the first place alone); the laws are classical, and
+the table was not searched for. The pages that show each row are `any-centre.html`, `tipping.html`, `swing.html` and
+`join.html`; what else can be dropped is in the first page's table.
+
 **Nothing picks a point.** A thing faces, and the single vantage inherently forces a selected point (R1701, R1703):
 one vantage holds one hemisphere, no size and a finite capacity, and the forcing is the vantage's, never a thing's.
 The direction faced is the orientation, and it sets which end is home, all a, and which the horizon, all b (R1744). In

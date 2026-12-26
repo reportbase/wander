@@ -37,7 +37,8 @@ from the centre, so the read's own peak still pulls.
 ## Going round the house
 
 Those two mistakes are one mistake. I had pressed a button and looked at one light. So for this essay I took five of
-the breaks, all of a pair by itself, and went round the same six claims with each.
+the breaks, all of a pair by itself, and went round the same six claims with each. The K places here are the
+relation's own; two buckets have K like places too, but elsewhere.
 
 | Broken by | The names swapped, nothing changes | Half the weight on each side of the nexus | Any place can be taken to any other | Densest at the centre, from every centre | The K places weigh alike | Past the last place, only the names change |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -142,7 +143,7 @@ someone will take it one day as a sign that everything is on.
 b; the plank, the beams and the preferred place are `runs/read-alone/unequal.py` and `preferred.py`, the wave
 `runs/cut-places/check.py`. That a law with the same places at every K is the relation's is in the plan's section 10.
 *Reads and Writes*, "The model on one page", §2 "One premise in place of two" and "If some place were preferred", §3
-"The read by itself" and "A renaming in place of the peak", §5a. The pages: `any-centre.html`, `tipping.html`,
+"The read by itself", "A renaming in place of the peak" and "What breaks with what", which has the table, §5a. The pages: `any-centre.html`, `tipping.html`,
 `plank.html`, `join.html`, `swing.html`, `two-swings.html`, `read-back.html`, `follow.html`; `demos.html` lists them,
 each opened working and broken. The rulings are R1652, R1695, R1698, R1704, R1709, R1751, R1761, R1804, R1824 and
 R1850 in `papers/serial-parallel-nowhere.md`.
