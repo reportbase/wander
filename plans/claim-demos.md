@@ -26,7 +26,7 @@ holds: title, controls and figures, no text.
 | **Put in 3.** The write: a place kept, home gone to its middle, the next places no wider than that step | `follow.html`; `no-end.html` for a slider | yes: the places twice as wide as the step; K held |
 | **Put in 4.** The 1 is a length | `read-back.html` | yes: the length not given, or given wrong; the two moved without the drawing |
 | What lies across; any two reads cross in one place | `reads-cross.html` | yes: none negative, the triangle alone |
-| No place is preferred | `any-centre.html` | yes: one place given more of the weight than the rest. The two buckets do not break it, though this row said so at first: they look the same from every centre too (§3), and break the density |
+| No place is preferred | `any-centre.html` | yes: one place given more of the weight than the rest. The two buckets do not break it, though this row said so at first: they look the same from every centre too (§3), and break the density. The cut on `join.html` breaks it as well, since a cut ring has a first place and a last |
 | No member is preferred, and neither has a size | `on-its-side.html`; `tipping.html`, `plank.html`, both sides made ten times as large | yes, on `on-its-side.html` and `tipping.html`: one a counted as two b |
 | The nexus | `plank.html`: gravity finds it, or two gases do | yes: what acts on both acting twice as hard on a |
 | Mixture | `two-swings.html` | yes |
@@ -35,6 +35,8 @@ holds: title, controls and figures, no text.
 | The bit | `swing-byte.html` | yes: the same wait every time; home off the middle |
 | The quantization loss | `steps-to-come.html` (`nested-levels.html` and `snap-path.html` use it) | yes: places not cut in the middle |
 | The rest is paint | `join.html`, `k-chord.html`, `compare.html`: the paint swapped, the places the same | the claim is that nothing breaks |
+
+Which other claims each of five breaks takes with it, and which it leaves: `runs/read-alone/breaks.py`, made for essay 69. No break takes one claim alone, and the nexus stands in four of the five.
 
 Off the first page, but hard to follow from the words (added 25 December, Tom: "continue making demos for the harder to understand claims and
 concepts of the papers."):
@@ -330,7 +332,7 @@ With one a counted as one b the lines are upright, and the place it is in standi
 **To take away: that neither name is preferred.** Count one a as t of b, a thumb of t. The cuts are then at b/a = t tan(jπ/2K), and turned over at 1/t of that. The lines lean, and most shapes are in one place standing and in another on their side. At one a as two b, 0.41 of all shapes are told unlike at K = 2, 0.87 at K = 8 and 0.94 at K = 16. The square, a = b, is no longer on the middle cut, and is told as mostly a both ways.
 Gold stays on a = b, which turning over still leaves where it is: what has left it is the read's middle cut.
 
-**What stands.** The K places. They are as many, and alike under a step of their own, s → (s + te)/(1 − se/t) with e = tan(π/2K), and still no size is asked. What goes with a preferred name is that changing the names changes nothing, and with it that the nexus is the read's middle. So no screen left standing tells it: it takes the turn.
+**What stands.** The K places, laid by that same way of counting. They are as many, and alike under a step of their own, s → (s + te)/(1 − se/t) with e = tan(π/2K), and still no size is asked. The K places laid by one a as one b are another matter: with a name preferred they no longer weigh alike (essay 69, `runs/read-alone/breaks.py`). What goes with a preferred name is that changing the names changes nothing, and with it that the nexus is the read's middle. So no screen left standing tells it: it takes the turn.
 
 **Why only one way to count does.** The K − 1 inner cuts multiply to t^(K − 1), as tan x tan(π/2 − x) = 1, and turned over to 1/t^(K − 1). If every shape is told alike the two sets of cuts are one set, so t = 1, at any K of 2 or more. The lower figure tries 17 ways to count, from a quarter of a b to four, at ten K from 2 to 16: full in the one column, at every K, and nowhere else.
 
