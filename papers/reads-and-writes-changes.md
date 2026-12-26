@@ -1606,3 +1606,10 @@ to what lies across add to K tan(π/2K), falling to π/2 from above by π²/(12K
 edges do; the straight lines across add to K sin(π/2K), their total over π/2 squared being what a read keeps. The adding
 is a record's and π/2 a total. C6.8 is new, and `all-round.html` shows it (the same day, "can you create
 a 360 degree drawing"). The first page is not changed and nothing new is ruled.*
+
+*26 December 2026: §3's "Joined at any count" and "Four edges tell where the vantage stands" put right (Tom, of §6's
+passage: "seems to me this is a writes concern, not the reads"; of the five changes offered here, "Make the five
+changes"). Four edges held at places on a line, going on from them by the same step and counting until the first comes
+round are a record's, and so is the vantage they tell: a read is one act, has its places at once and never names its
+edges (R1643, R1796, R1814). C3.20 and C3.21 changed to say so; every figure and the mathematics stand. The descriptions
+of `four-edges.html` changed with them; the page did not. The first page is not changed and nothing new is ruled.*

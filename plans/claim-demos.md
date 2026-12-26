@@ -367,13 +367,22 @@ It gets hard to use: the unevenness is about π²/9K² of the number, and to tel
 
 26 December. Tom, of "The stretch tells K": "you can prove this at any N, by showing the first and last items are joined at any N." Then, of the passage and the page offered: "yes, add the passage and build the demo".
 
-**The argument.** A step that takes every mixture to a mixture is one of three kinds on a line: even, a doubling or its like, or a turn. Only a turn ever comes home. So if every step is the same and the last lands on the first, at any N of 3 or more, the step is a turn and the places swell as a ring's do. It proves section 15's claim with no formula: from four edges, go on by the same step, and count until the first comes round. N is the ring's own count, 2K in a read. How many things a stream holds is not in it.
+**The argument.** A step that takes every mixture to a mixture is one of three kinds on a line: even, a doubling or its
+like, or a turn. Only a turn ever comes home. So if every step is the same and the last lands on the first, at any N of
+3 or more, the step is a turn and the places swell as a ring's do. It proves section 15's claim with no formula: a
+record that holds four edges can go on by the same step, and count until the first comes round; the read has its places
+at once and never names its edges (R1643, R1796, R1814). N is the ring's own count, 2K in a read. How many things a
+stream holds is not in it.
 
 **What it shows.** A straight line with four edges, the first in blue. The step is worked out from the four and nothing else, and each next edge is laid by it: out past one end of the line, in at the other, and onto the first. Under it a row grows by a place a step, and closes into a ring when that happens, with what lies across in red where the count is even. It plays through 12, 7, 16, 5, 24, 9 and 40 by itself, each from another place and on another tilt. The vantage can be drawn in: the one place from which the steps are all alike, had from the same four. That is in the paper too since the same day (Tom: "yes, add the vantage to section 3"): §3, "Four edges tell where the vantage stands", C3.21, `runs/read-alone/stands.py`. There are two such places, one on each side of the line, and the page draws one. Even steps and doublings have none, and with those chosen the page draws nothing.
 
 **To take away.** Even steps run on without end, and so do doublings; tilted, both look uneven too, so it is not the unevenness that tells. An edge moved by hand misses the first, and the run goes on. Or the joining alone is kept: even places, the last called next to the first. The row closes, with one place unlike the rest, and nothing swells.
 
 **What is put in.** That a step takes mixtures to mixtures, and that every step is the same. The first is the linear rule (§2); without it nothing carries the four's step on.
+
+**Put right the same day** (Tom, of §6's passage: "seems to me this is a writes concern, not the reads"; of this
+section's, "Make the five changes"): the four edges held on the line, the rest laid from them and the count are a
+record's, and so is the vantage had from them. The page is unchanged; its descriptions say so.
 
 **What it does not show.** Which K a thing should have (R1796, R1810). Nor that the count can be had from edges read by eye: at 48 places, K = 24, they have to be placed to about one part in 23,000 of a place's width to tell it from 25 (section 15's reckoning).
 
