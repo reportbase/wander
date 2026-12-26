@@ -1712,3 +1712,9 @@ concern."; of the wording offered, "yes, record the ruling and make the four edi
 mattering" and §5 "The two ways to K are one" now say that home's last step, where it says what matters, is on the paint's
 side. C4.17 is widened, and C3.22 and C5.66 point to it. No premise is moved, and the first page is not changed: which K holds
 is left to physics there, and the third clause for the write stands as put in.*
+
+*26 December 2026: §6 "The swelling added round" searched (Tom: "yes"; then "Add and record";
+`plans/swelling-search.md`, fourteen web searches). Its last line, "the reading was not searched for", now says what was
+found: the inside polygon's ratio, squared, is the known loss of a phase told in even places, the polygon not drawn
+there; the outside polygon tied to the loss, and the two on either side of it, not found. C6.8's search is now thin, and
+`plans/assembly-claims.md` has its row. No claim, premise or ruling is moved.*
