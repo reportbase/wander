@@ -1675,3 +1675,11 @@ a pull's faces to §13, the end of the passages laid on both sides of home, and 
 "(Changes R1660.)" in §3, and in §6 "One look, and once round" the words R1814 put right, which SPN keeps.
 Four places that touch a claim were left as they stand and are listed for Tom in the state page ("Left for Tom", 4b). The
 first page is not changed. No claim, premise, limit or ruling is moved.*
+
+*26 December 2026: R1870 added to §3 as "K is when the fisheye stops mattering", after "The stretch tells K" (Tom:
+"relation space does not give K. k is when the fish eye distortion is small enough not to matter."; of the wording
+offered, "yes, record the ruling and change those two lines"). The two lines, in "The stretch tells K" and in §6 "By
+its curve, or by its coming home", had said the swelling does not tell the K a thing should have; they now say it does
+once physics says how much matters. A sentence in §4 "Whether K is too small is physics' to say" and the opening of §3
+name it. C3.22 is new and C3.19 changed. No premise is moved, and the first page is not changed: which K holds is still
+left to physics there.*
