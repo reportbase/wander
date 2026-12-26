@@ -2,7 +2,8 @@
 
 *The sixty-seventh of a series of essays on what can be known from where one stands. Draft, 25 December 2026 (Tom:
 "write an essay about what learned and what this demo demonstrates"). The page is `swing.html`; the ruling that came out
-of it is R1863. The pieces are known and there is no new number (R1698). It can be read alone, though it goes on from
+of it is R1863. Put right on 26 December, when Tom said that "the fish eye distortion is always present with the ring":
+the page and this essay had it get less as K grows, and what got less was how much of the line the picture held. The pieces are known and there is no new number (R1698). It can be read alone, though it goes on from
 essay 66.*
 
 ## A lamp in the dark
@@ -26,7 +27,7 @@ all height to all rate into K slots, and the way back up into K more, and draws 
 | --- | --- | --- |
 | The swing's own path | At the two tops. With K = 8 the slot next to a top is a tenth as long as the one next to the middle. | The swing's. It is slow at a top, so it gets less far in the same time. |
 | A ring | Nowhere. They are all alike. | The read's. It lays its K places alike. |
-| A straight line, met by even spokes from one vantage | Straight ahead. The third slot out is 8.9 times the middle one at K = 4, 1.45 at K = 8 and 1.02 at K = 32. | The straight line's. |
+| A straight line, met by even spokes from one vantage | Straight ahead. Half way round to the horizon a slot is twice as wide as the middle one, at any K past a few. | The straight line's. |
 
 The even drawing is the one to go by, but the two uneven ones taught me more, because they are uneven in different ways.
 On the path a narrow slot stays narrow. It is next to a top, and that is where it is. In front of the vantage each slot has
@@ -40,14 +41,17 @@ each other. The paper says that a relation has no size, and here it can be done 
 
 ## A button that needs a number
 
-Then Tom asked for "a way to set to k with the least fish eye distortion". There is no such K. The swelling gets less as K
-grows and never stops getting less.
+Then Tom asked for "a way to set to k with the least fish eye distortion". There is no such K. The page kept the middle slot
+as wide at every K, so it moved in on the line as K grew. At K = 4 the picture held four fifths of the way round, and at 93
+under a tenth. In a small piece of the line the slots look alike. I took that for the swelling going away, and wrote here that
+it "gets less as K grows". It does not. It is the line's, and it is there at every K, most of it out of the picture. The page
+now stays put unless it is told to move in, and K only cuts the slots finer.
 
-What there is is a first K at which it can no longer be seen, and the button sets that. On a wide window it is 93. On a
-phone it is 44. The swing is the same in both and so are the slots. The number is made of pixels.
+What there is is a first K at which, moving in, the swelling can no longer be seen, and the button sets that. On a wide window
+it is 93. On a phone it is 44. The swing is the same in both and so are the slots. The number is made of pixels.
 
-I knew the rule for this. The geometry says how much is missed or how much a thing swells at each K, and cannot say how
-little is enough (R1810). But I had never had to make a button for it. A sentence can leave out who says what is enough,
+I knew the rule for this. The geometry says how much is missed at each K, or how much of the swelling a picture holds, and
+cannot say how little is enough (R1810). But I had never had to make a button for it. A sentence can leave out who says what is enough,
 and a button cannot, since it has to have a number on it.
 
 ## Something is kept
@@ -63,10 +67,11 @@ it. A slot is half a step, by our choice, and a round is 2K slots. So the match 
 slots be no wider than the step (R1862), and with narrower ones K would come out larger.
 
 Hold the seat out at a top and the swing has no rate, so it is still. K goes 28, 112, 149, 596, and before the fortieth
-read it is past 2⁶⁰. The swelling goes by itself in the first few reads, with nobody pressing the button. So in this mode
-it has a meaning that it had not before. How much the view swells is how far home has just gone.
+read it is past 2⁶⁰. With the view staying put the slots get finer until even the far ones, which are the widest, are past
+drawing. With the view moving in, the swelling is out of the picture in the first few reads, with nobody pressing the button.
+So in this mode it has a meaning that it had not before. How much of it the picture holds is how far home has just gone.
 
-After that the picture stands still. At a K of two thousand and at a K of 2⁵⁸ the slots in front of the vantage are drawn
+After that the moving picture stands still. At a K of two thousand and at a K of 2⁵⁸ the slots in front of the vantage are drawn
 equally wide, to a tenth of a unit. Only the bars underneath go on climbing. The vantage has no ruler but home's own last
 step, so a swing told to a hair and a swing told to a millionth of a hair look the same from there.
 
@@ -182,5 +187,4 @@ the Opening; `plans/home-goes-on.md` and `runs/home-goes-on/check.txt` for home 
 a wide swing goes; `plans/swb-plan.md` for the measured ones; essay 66; the rulings R1698, R1810, R1824, R1862 and R1863 in
 `papers/serial-parallel-nowhere.md`. The figures by reads in a crossing are the page's own rule run 4,000 times at each
 rate, the first hundred left out, the last column by the root mean square; at one read a crossing the page's K stops only
-at the largest number it is given. The swelling is the page's own measure: with even spokes the third slot out is
-tan(7π/4K) − tan(5π/4K) against 2 tan(π/4K).
+at the largest number it is given. The swelling and how much of the line the picture held: `runs/read-alone/stretch.py`.

@@ -47,6 +47,7 @@ concepts of the papers."):
 | A spin's many rings (§13, R1839) | `many-rings.html` | yes: the phase let go |
 | Why some primes have a prime ratio and others none (§6a, R1776) | `prime-turn.html` | yes: a prime with no quarter turn. Turned half way, all come back |
 | What no read can tell of its facings (§2, R1807) | `count-facings.html` | yes: only the last read kept; a small K |
+| The straight line's stretch is there at every K (§2, the density, 1/(1 + s²), read as widths) | `swing.html`, its single vantage | yes, seemingly: the view moved in, a small piece of the line held |
 | What the handover does, and what it costs (§5, R1831, R1832, R1836) | `handover.html` | yes: the place only carried, not stretched; the thing going on |
 
 ## To make, in the order proposed
@@ -341,3 +342,20 @@ Gold stays on a = b, which turning over still leaves where it is: what has left 
 **What it does not show.** Why no member is preferred: that comes out of what is put in for the read, by an argument (R1830). A screen's sides are amounts, and a picture of a and b, not a relation space found in the world.
 
 **Checked.** `runs/on-its-side/check.py`, to 60 places: the products, the step, and the share of shapes told alike in all 170 cases, got from the overlap of the places. The page agrees with it to 7 parts in 10¹⁶. On the page itself, 3,990 shapes at one a as one b are all told alike, and none changes place when made 37 times as large. Mouse, keys and touch in a phone's window work, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 15. The stretch stays (`swing.html`)
+
+26 December. Tom: "the fish eye distortion is always present with the ring.  is this adequately demonstrated in the demos". It was not. Then: "yes, fix the swing demo.  the fish eye is the only known way that k could be derivred."
+
+**What was wrong.** The single vantage kept the middle place 52 wide at every K, so it moved in on the line as K grew. The places came to look even, and the page's notes, its card and essay 67 took that for the stretch getting less. The frame held 0.82 of the way round at K = 4 and 0.09 at 93. What went was the rest of the line. `any-centre.html` had it right, up to K = 16, with nothing to point it out.
+
+**What it shows now.** The view stays put, holding four fifths of the way round at every K and on every screen. A larger K cuts the places finer and they swell as much. Half way round to the horizon a place is twice as wide as the middle one: 2.08 at K = 4, 2.02 at 8, 2.000 at 93.
+
+**To take away.** Let the view move in as K grows. The line slides out past the frame in sight, and what is left looks even. That is the first version, with its "Least fisheye" button.
+
+**What the stretch tells of K** (`runs/read-alone/stretch.py`, output `stretch.txt`). Tom's second sentence, checked. Four edges in a row on a straight line are enough to tell K. Their cross-ratio, (e₃ − e₁)(e₄ − e₂)/((e₃ − e₂)(e₄ − e₁)), is 4cos²d/(4cos²d − 1) with d = π/2K, wherever on the ring they are and from wherever they are seen, on the chord a + b = 1 as well.
+No home, no size and no count of the rest is asked. Even marks give 4/3, which is no K at all, so it is the unevenness alone that tells it. Three edges tell nothing, and four have no other number of their own that a change of standpoint leaves alone. So, of a few places seen on a straight line and nothing else known, "the only way" holds, and it is exact.
+It is not the only way there is. The K places can be counted right round until they come home; one place is enough if home and the thumb are known; and in the write K comes from home's last step (R1854, R1862). And it tells the K a read has. It does not say which K a thing should have (R1796, R1810).
+It gets hard to use: the unevenness is about π²/9K² of the number, and to tell K from K + 1 the edges have to be placed to about one part in 900 of a place's width at K = 8 and one in 55,000 at 32. The pieces are classical (four lines through a point have one cross-ratio on every line across them). Nothing of this is in the paper: it is put to Tom.
+
+**Checked.** On the page, K had back from four drawn edges at K = 3, 4 and 8 to 0.01, and at 93 not at all, the drawing being to a hundredth of a unit. Both views, the going between them, home at a top and home following, held and let go, the four cuts, at 1000, 390 and 320 px, light and dark, with no errors and nothing off the side. `npm test` was not run, nor a real phone.

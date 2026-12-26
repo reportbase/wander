@@ -51,6 +51,7 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   main:not(.writing) .controls { top: -70px; } #cReads { order: 1; } }
 /* the cut and K in a row of their own, which on a narrow screen is what stays in reach */
 .line { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: flex-end; flex-basis: 100%; min-width: 0; }
+#fView .line { margin-bottom: 14px; }
 .off { display: none !important; }
 #every { cursor: pointer; -webkit-tap-highlight-color: transparent; }
 .swing { cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; } .swing.held { cursor: grabbing; }
@@ -72,7 +73,6 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
     <div class="line" id="cCut">
       <div class="ctl"><span id="lc">Places cut even by</span><div class="seg" id="segC" role="group" aria-labelledby="lc"><button type="button" data-v="step">Step</button><button type="button" data-v="path">Path</button><button type="button" data-v="share">Share</button><button type="button" data-v="wave">Wave</button></div></div>
       <div class="ctl"><span id="lk">K</span><div class="seg" id="segK" role="group" aria-labelledby="lk"></div></div>
-      <div class="ctl"><span id="lf">Least fisheye</span><div class="seg" role="group" aria-labelledby="lf"><button type="button" id="bLeast" aria-pressed="false"></button></div></div>
     </div>
   </div>
 
@@ -80,9 +80,14 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
     <div class="figure"><svg class="swing" id="swing" viewBox="0 14 560 382" tabindex="0" role="slider" aria-valuemin="6" aria-valuemax="62" aria-label="A swing over its path, the path cut into K slots from each top to the middle. Drag the seat to set how wide it swings; arrow keys do the same"></svg></div>
     <div class="figure"><svg id="ring" viewBox="28 28 344 344" role="img" aria-label="The same slots laid even round a ring: all height at the top of the ring, all rate at its foot. The dot goes round at one pace, once for each crossing of the swing"></svg></div>
   </div>
+  <div class="figure" id="fView">
+    <div class="line">
+      <div class="ctl"><span id="lv">The view</span><div class="seg" id="segV" role="group" aria-labelledby="lv"><button type="button" data-v="0">Stays put</button><button type="button" data-v="1">Moves in as K grows</button></div></div>
+      <div class="ctl off" id="cLeast"><span id="lf">Least fisheye</span><div class="seg" role="group" aria-labelledby="lf"><button type="button" id="bLeast" aria-pressed="false"></button></div></div>
+    </div>
+    <svg id="view" role="img"></svg></div>
   <div class="figure" id="fTimes"><svg id="times" role="img" aria-label="How long the swing is in each place, a bar for each from the left top to the right: dark for this crossing, pale for the one before. The line is an even share. Cut by the step every bar stops at the line; cut another way some pass it and some fall short"></svg></div>
   <div class="figure" id="fEvery"><svg id="every" tabindex="0" role="slider" aria-valuemin="2" aria-valuemax="32" aria-label="Every K from 2 to 32, a column for each, under nineteen ways to cut the places, a row for each: by the step, by the path, by the share, and by a law with a wave laid on, of 1 to 16 waves round the ring. A dark square is level, the swing as long in each place as in any other; a pale one is filled as far as its shortest time goes into its longest. A press takes that cut and that K; so do the arrow keys"></svg></div>
-  <div class="figure"><svg id="view" role="img" aria-label="The same slots from one vantage, standing where the swing is: even spokes from it, met by a straight line in front of it. The slots widen toward the one horizon, which runs level through the vantage; with K small the vantage is close and they widen fast, with K large it is far back and they are nearly even"></svg></div>
   <div class="figure off" id="fPast"><svg id="past" role="img" aria-label="K at each read, the newest at the right, a line for each doubling"></svg></div>
 </main>
 
@@ -109,12 +114,18 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   // spokes are the slots' edges, even, turning at one pace; a straight line in front of it meets them, and there an edge lies at
   // its slope from the swing, the two relations composed, (aB - bA)/(aA + bB), times P.  So the slots widen as they go out.
   // The level line through the vantage is the horizon, one: a spoke that goes level at the left is the one that comes up at
-  // the right.  P puts the dot's neighbours a pitch apart whatever K is, P = pitch/tan(pi/2K): with K small the vantage is close
-  // and the slots swell (the fish eye), with K large it is far back and they lie nearly even.  The line is cut by the drawing's
-  // frame, never by the read, which holds the whole at every K (R1813).
+  // the right.  The line is cut by the drawing's frame, never by the read, which holds the whole at every K (R1813).
   //
-  // LEAST FISHEYE (the same day, Tom: "Add a way to set to k with the least fish eye distortion").  The swelling falls with K and
-  // never comes to an end, so there is no K that has the least; there is a first K at which it is not to be seen, and that is the
+  // THE VIEW STAYS PUT (26 Dec 2026, Tom: "the fish eye distortion is always present with the ring", then "yes, fix the swing
+  // demo").  Until then P = pitch/tan(pi/2K) at every K, the dot's neighbours a pitch apart, and the swelling seemed to go as K
+  // grew.  That is a zoom, and what went was the rest of the line: the frame holds four fifths of the way round at K = 4 and a
+  // tenth at 93.  The straight line's stretch is 1 + s^2 at the slope s, and there is no K in it.  So now P is the frame's own and
+  // the frame holds four fifths of the way round always: a larger K cuts the places finer, and they swell as they did.  The zoom
+  // is the other button, and going from one to the other is done in sight, so that it is seen to be one drawing.
+  //
+  // LEAST FISHEYE (25 Dec, Tom: "Add a way to set to k with the least fish eye distortion").  It is the zoom's: with the view moving
+  // in, what is left of the stretch in the frame falls with K and never comes to an end, so there is no K that has the least; there
+  // is a first K at which it is not to be seen there, and that is the
   // one the button names and sets.  At the frame's edge, at the slope s, a slot is 1 + s^2 times the middle one; the button's K is
   // the smallest at which that is under one pixel more.  It is the screen's, so a phone has a smaller one, and it moves with the
   // window.  It is about the picture and not the read: any K holds the whole.
@@ -125,8 +136,8 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   // of that place, and the next read's places are half as wide as the step home has just taken.  Home and that step are all that
   // is kept.  So K is no longer put anywhere: it comes to about as many as the reads in a crossing, since a crossing is one and a
   // place half a step (the half is an example and no premise, R1860).  Hold the seat out and the swing has no rate, so it stands
-  // still at all height; home closes in on it and K grows at every read, with no end but the number format's, and the fish eye
-  // goes; let go, and the first read brings K back.
+  // still at all height; home closes in on it and K grows at every read, with no end but the number format's: the places get
+  // finer until the far ones too, which are the widest, are past drawing.  Let go, and the first read brings K back.
   //
   // Here the single vantage stands at home, since a read is taken from home (R1815), and the swing goes out from it between reads.
   // An open circle is home on all three drawings, and the full dot the swing.  On the path the slots are those of the crossing
@@ -149,7 +160,7 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   var $ = function (id) { return document.getElementById(id); }, css = function (v) { return 'var(' + v + ')'; }, f1 = function (x) { return x.toFixed(2); };
   var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches, q = new URLSearchParams(location.search);
   // u: how far on the swing is, 1 a crossing: 0 the left top, 1 the right top, 2 the left again
-  var st = { K: 8, wide: 52, u: 0.31, on: false, held: false, cut: 'step', wave: 8 }, E = [];   // E: the places' edges, from home round to home, the swing's pace the measure
+  var st = { K: 8, wide: 52, u: 0.31, on: false, held: false, cut: 'step', wave: 8, close: false }, E = [];   // E: the places' edges, from home round to home, the swing's pace the measure
 
   // ── THE TWO LAYOUTS: a place p, 0 to 1 from home round to home, on the swing's path and on the ring ──
   var PX = 280, PY = 34, L = 262, RP = L + 40, WP = 36, C = 200, RR = 122, WR = 52;
@@ -195,8 +206,17 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
 
   // ── THE SINGLE VANTAGE ──
   var VW = 0, VH = 356, VY = 32, BH = 48, PITCH = 52, view = $('view'), EDGE = [];
-  function reach() { return PITCH / Math.tan(Math.PI / (2 * st.K)); }       // from the vantage to the line
-  function fitView() { VW = view.parentNode.clientWidth < 560 ? 470 : 860; view.setAttribute('viewBox', '0 0 ' + VW + ' ' + f1(st.write ? LOWER : Math.min(VH, VY + BH + reach() + 16))); }
+  // from the vantage to the line: where the view stays put, so that the frame holds SHOWN of the way round; where it moves in, so
+  // that the middle slot is a pitch wide.  near: how far it has gone from the one to the other, 0 to 1
+  var SHOWN = 0.8, near = 0, going = 0;
+  function put() { return VW / 2 / Math.tan(SHOWN * Math.PI / 2); }
+  function close(K) { return PITCH / Math.tan(Math.PI / (2 * K)); }
+  function mix(a, b) { return a + (b - a) * near; }
+  function reach() { return Math.exp(mix(Math.log(put()), Math.log(close(st.K)))); }
+  function tall() { return mix(VY + BH + put() + 16, st.write ? LOWER : Math.min(VH, VY + BH + close(st.K) + 16)); }
+  function fitView() { VW = view.parentNode.clientWidth < 620 ? 470 : 860; view.setAttribute('viewBox', '0 0 ' + VW + ' ' + f1(tall())); }
+  // the ink an edge has room for, slot being how wide the narrower place beside it is drawn; under a hair's breadth it is not drawn
+  function ink(slot, most) { var w = Math.min(most, 0.34 * slot); return w < 0.3 ? 0 : w; }
   function pair(p) { return [Math.cos(Math.PI * p), Math.sin(Math.PI * p)]; }
   function look() {
     var X = VW / 2, foot = VY + BH, p = st.u % 1, w = pair(p), P = reach(), V = foot + P, o = [], cuts = [], bar = [];
@@ -208,21 +228,23 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
     o.push('<rect x="0" y="' + VY + '" width="' + VW + '" height="' + BH + '" fill="' + css('--b') + '"/><path d="M0 ' + foot + 'L' + top.join('L') + 'V' + foot + 'Z" fill="' + css('--a') + '"/>');
     // the spokes, and where each meets the line
     var rays = '';
-    EDGE.forEach(function (e) { var r = from(e), far = Math.min(P / Math.max(r[0], 1e-9), 4000); rays += 'M' + X + ' ' + f1(V) + 'L' + f1(X + far * r[1]) + ' ' + f1(V - far * r[0]);
-      var x = r[0] > 1e-9 ? X + P * r[1] / r[0] : Infinity; if (x > -4 && x < VW + 4) cuts.push('M' + f1(x) + ' ' + (VY - 2) + 'V' + (foot + 2)); });
-    o.unshift('<path d="' + rays + '" stroke="' + css('--line') + '" stroke-width="1.5" opacity="0.65"/>');
-    o.push('<path d="' + cuts.join('') + '" stroke="' + css('--panel') + '" stroke-width="4"/>');
+    EDGE.forEach(function (e, i) { var r = from(e), far = Math.min(P / Math.max(r[0], 1e-9), 4000), turn = Math.PI * Math.min(E[i + 1] - E[i], i ? E[i] - E[i - 1] : 1 - E[2 * st.K - 1]), out = Math.min(far, X / Math.max(Math.abs(r[1]), 1e-9)), wide = ink(turn * out, 1.5);
+      if (wide) rays += '<path d="M' + X + ' ' + f1(V) + 'L' + f1(X + far * r[1]) + ' ' + f1(V - far * r[0]) + '" stroke-width="' + f1(wide) + '"/>';
+      var x = r[0] > 1e-9 ? X + P * r[1] / r[0] : Infinity; if (x > -4 && x < VW + 4 && (wide = ink(turn * P / r[0] / r[0], 4))) cuts.push('<path d="M' + f1(x) + ' ' + (VY - 2) + 'V' + (foot + 2) + '" stroke-width="' + f1(wide) + '"/>'); });
+    o.unshift('<g stroke="' + css('--line') + '" opacity="0.65">' + rays + '</g>');
+    o.push('<g stroke="' + css('--panel') + '">' + cuts.join('') + '</g>');
     [0.25, 0.75].forEach(function (q) { var r = from(pair(q)), x = r[0] > 1e-9 ? X + P * r[1] / r[0] : Infinity; if (x > -9 && x < VW + 9) o.push(DIVIDER.nexus(x, VY + BH / 2, 9)); });
     // the slot it is in, the dot, the pointer, the vantage and its one horizon
     var k = slot(p); [k, k + 1].forEach(function (j) { var r = from(pair(E[j])); bar.push(X + P * r[1] / Math.max(r[0], 1e-9)); });
-    o.push('<path d="M' + f1(Math.min(X, Math.max(4, bar[0] + 6))) + ' ' + (VY - 13) + 'H' + f1(Math.max(X, Math.min(VW - 4, bar[1] - 6))) + '" stroke="' + css('--fg') + '" stroke-width="7" stroke-linecap="round"/>');
+    var inset = Math.min(6, (bar[1] - bar[0]) / 2), dot = Math.max(5, Math.min(11, 0.21 * (bar[1] - bar[0])));
+    o.push('<path d="M' + f1(Math.min(X, Math.max(4, bar[0] + inset))) + ' ' + (VY - 13) + 'H' + f1(Math.max(X, Math.min(VW - 4, bar[1] - inset)) + 0.1) + '" stroke="' + css('--fg') + '" stroke-width="7" stroke-linecap="round"/>');
     o.push('<path d="M0 ' + f1(V) + 'H' + VW + '" stroke="' + css('--line') + '" stroke-width="3"/><path d="M' + X + ' ' + f1(V) + 'V' + (foot + 14) + '" stroke="' + css('--fg') + '" stroke-width="3" stroke-linecap="round"/>' +
-      '<circle cx="' + X + '" cy="' + f1(V) + '" r="7" fill="' + css('--fg') + '"/><circle cx="' + X + '" cy="' + (VY + BH / 2) + '" r="11" fill="' + css('--fg') + '" stroke="' + css('--panel') + '" stroke-width="3"/>');
+      '<circle cx="' + X + '" cy="' + f1(V) + '" r="7" fill="' + css('--fg') + '"/><circle cx="' + X + '" cy="' + (VY + BH / 2) + '" r="' + f1(dot) + '" fill="' + css('--fg') + '" stroke="' + css('--panel') + '" stroke-width="' + (dot < 8 ? 2 : 3) + '"/>');
     view.innerHTML = o.join(''); }
   // the first K whose slots, out to the frame's edge, are all within a pixel of the middle one: PITCH * s * s < 1 px, s = VW / 2P
   function least() { var px = view.getBoundingClientRect().width / VW || 1; return Math.ceil(Math.PI / 2 / Math.atan(2 * PITCH / (VW * Math.sqrt(PITCH * px)))); }
   function named() { var K = least(); $('bLeast').textContent = K; $('bLeast').setAttribute('aria-label', 'Least fisheye: K = ' + K); return K; }
-  window.addEventListener('resize', function () { fitView(); var K = named(); if (st.least && K !== st.K) setK(K, true); else move(); if (st.write) drawPast(); else drawEvery(); });
+  window.addEventListener('resize', function () { fitView(); var K = named(); if (st.least && st.close && K !== st.K) setK(K, true); else move(); if (st.write) drawPast(); else drawEvery(); });
 
   // ── HOW LONG THE SWING IS IN EACH ──
   // along: where it is on the path; there: whether it is on its way from the left top.  Its pace is one, so time is how far round it has gone
@@ -299,19 +321,20 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
 
   // the single vantage, at home. Every place is told from the vantage, never from a top, so it stays as fine as the places are
   function lookHome(h, on, dim) {
-    var w = way, v = w.was || { K: w.K, i: 0, step: 0 }, X = VW / 2, foot = VY + BH, B = LOWER, far = function (K) { return Math.log(PITCH / Math.tan(Math.PI / (2 * K))); };
-    var P = Math.exp(far(v.K) + (far(w.K) - far(v.K)) * on), V = foot + P, at = function (off) { return X + P * Math.tan(Math.PI * wrap(off)); }, o = [], top = [], q = pair(h);
+    var w = way, v = w.was || { K: w.K, i: 0, step: 0 }, X = VW / 2, foot = VY + BH, B = tall(), far = function (K) { return Math.log(close(K)); };
+    var P = Math.exp(mix(Math.log(put()), far(v.K) + (far(w.K) - far(v.K)) * on)), V = foot + P, at = function (off) { return X + P * Math.tan(Math.PI * wrap(off)); }, o = [], top = [], q = pair(h);
     for (var i = 0; i <= VW / 4; i++) { var x = i * 4, t = (x - X) / P, a = Math.abs(q[0] - q[1] * t), b = Math.abs(q[1] + q[0] * t); top.push(f1(x) + ' ' + f1(VY + BH * b / (a + b))); }
     o.push('<rect x="0" y="' + VY + '" width="' + VW + '" height="' + BH + '" fill="' + css('--b') + '"/><path d="M0 ' + foot + 'L' + top.join('L') + 'V' + foot + 'Z" fill="' + css('--a') + '"/>');
     // the old places going and the new ones coming: by is where their home lies from the vantage
-    [[v.K, -v.step * on, 1 - on], [w.K, v.step * (1 - on), on]].forEach(function (s) { var K = s[0], by = s[1], mid = Math.round(-by * 2 * K), m = Math.min(K, 64), wide = Math.min(4, 0.34 * P * Math.tan(Math.PI / (2 * K))), rays = '', cuts = '';
-      if (s[2] <= 0 || wide < 0.3 || Math.abs(mid) > 1e9) return;
-      for (var i = mid - m; i <= mid + m; i++) { var off = wrap(i / (2 * K) + by), x = X + P * Math.tan(Math.PI * off);
-        if (V > B) { if (Math.abs(x - X) < 2 * VW || P < 4000) rays += 'M' + f1(X + (Math.max(-9e4, Math.min(9e4, x - X))) * (1 - (B - foot) / P)) + ' ' + B + 'L' + f1(Math.max(-9e4, Math.min(9e4, x))) + ' ' + foot; }
-        else { var len = Math.min(P / Math.max(Math.cos(Math.PI * off), 1e-9), 4000); rays += 'M' + X + ' ' + f1(V) + 'L' + f1(X + len * Math.sin(Math.PI * off)) + ' ' + f1(V - len * Math.cos(Math.PI * off)); }
-        if (x > -4 && x < VW + 4) cuts += 'M' + f1(x) + ' ' + (VY - 2) + 'V' + (foot + 2); }
-      o.unshift('<path d="' + rays + '" stroke="' + css('--line') + '" stroke-width="1.5" opacity="' + f1(0.65 * s[2]) + '"/>');
-      o.push('<path d="' + cuts + '" stroke="' + css('--panel') + '" stroke-width="' + f1(wide) + '" opacity="' + f1(s[2]) + '"/>'); });
+    [[v.K, -v.step * on, 1 - on], [w.K, v.step * (1 - on), on]].forEach(function (s) { var K = s[0], by = s[1], mid = Math.round(-by * 2 * K), m = near === 1 ? Math.min(K, 64) : K < 3000 ? K : 1000, turn = Math.PI / (2 * K), rays = '', cuts = '', wide;
+      // the widest place in the frame is the one at its edge: where that has no room for an edge, none has
+      if (s[2] <= 0 || !ink(turn * (P + X * X / P), 4) || Math.abs(mid) > 1e9) return;
+      for (var i = mid - m; i <= mid + m; i++) { var off = wrap(i / (2 * K) + by), t = Math.tan(Math.PI * off), c = Math.max(Math.cos(Math.PI * off), 1e-9), n = Math.sin(Math.PI * off), x = X + P * t;
+        if (V > B) { if ((Math.abs(x - X) < 2 * VW || P < 4000) && (wide = ink(turn * P / c, 1.5))) rays += '<path d="M' + f1(X + (Math.max(-9e4, Math.min(9e4, x - X))) * (1 - (B - foot) / P)) + ' ' + f1(B) + 'L' + f1(Math.max(-9e4, Math.min(9e4, x))) + ' ' + foot + '" stroke-width="' + f1(wide) + '"/>'; }
+        else { var len = Math.min(P / c, 4000); if ((wide = ink(turn * Math.min(len, X / Math.max(Math.abs(n), 1e-9)), 1.5))) rays += '<path d="M' + X + ' ' + f1(V) + 'L' + f1(X + len * n) + ' ' + f1(V - len * c) + '" stroke-width="' + f1(wide) + '"/>'; }
+        if (x > -4 && x < VW + 4 && (wide = ink(turn * P * (1 + t * t), 4))) cuts += '<path d="M' + f1(x) + ' ' + (VY - 2) + 'V' + (foot + 2) + '" stroke-width="' + f1(wide) + '"/>'; }
+      o.unshift('<g stroke="' + css('--line') + '" opacity="' + f1(0.65 * s[2]) + '">' + rays + '</g>');
+      o.push('<g stroke="' + css('--panel') + '" opacity="' + f1(s[2]) + '">' + cuts + '</g>'); });
     [0.25, 0.75].forEach(function (g) { var x = at(g - h); if (x > -9 && x < VW + 9) o.push(DIVIDER.nexus(x, VY + BH / 2, 9)); });
     if (w.was) { var lo = v.i / (2 * v.K) - v.step * on, x0 = X + P * Math.tan(Math.PI * Math.max(-0.5, lo)), x1 = X + P * Math.tan(Math.PI * Math.min(0.5, lo + 1 / (2 * v.K))), c = Math.min(x1 - x0, 12) / 2;
       if (x1 > 0 && x0 < VW) o.push('<path d="M' + f1(Math.max(4, x0 + c)) + ' ' + (VY - 13) + 'H' + f1(Math.max(4, Math.min(VW - 4, x1 - c)) + 0.1) + '" stroke="' + css('--fg') + '" stroke-width="7" stroke-linecap="round" opacity="' + f1(dim) + '"/>');
@@ -331,14 +354,15 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   function press(seg, v) { [].forEach.call(seg.children, function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === String(v))); }); }
   function setReads(n) { st.reads = n; press($('segR'), n); }
   function hold(on) { st.want = on; if (!on) st.hold = false; $('bHold').textContent = on ? 'Let go' : 'Hold'; }
-  var SAID = ['swing', 'ring', 'view'].map(function (id) { return $(id).getAttribute('aria-label'); }), SAYS = [
+  var SAID = ['swing', 'ring'].map(function (id) { return $(id).getAttribute('aria-label'); }), SAYS = [
     'A swing over its path, the path cut into K slots about home, which goes to the middle of the slot the swing is in at each read. Drag the seat to hold it out; arrow keys set how wide it swings',
-    'The same slots even round a ring, from home, the open circle. At each read the slot the swing is in is kept, home goes to its middle, and the next slots are half as wide as that step',
-    'The same slots from one vantage, which stands at home: even spokes met by a straight line, widening toward the one horizon. The swing goes out from home between reads. Held still, the slots come to lie even'];
+    'The same slots even round a ring, from home, the open circle. At each read the slot the swing is in is kept, home goes to its middle, and the next slots are half as wide as that step'];
+  function sayView() { view.setAttribute('aria-label', 'The same slots from one vantage, ' + (st.write ? 'which stands at home' : 'standing where the swing is') + ': even spokes from it, met by a straight line in front of it. The slots widen toward the one horizon, which runs level through the vantage. ' +
+    (st.close ? 'The view moves in as K grows, so that the middle slot is always as wide: with K large it holds a small part of the line, where they are nearly even' : 'The view stays put: a larger K cuts the slots finer, and they widen toward the horizon as much')); }
   // it begins from what is there to be seen: home at the top the swing came from, and K as it was put
   function write(on) { st.write = on; document.querySelector('main').classList.toggle('writing', on); way = on ? { d: st.u % 1, at: st.u, K: st.K, t: 0, was: null, past: [] } : null; if (on) way.d = wrap(way.d); hold(false); press($('segH'), on ? 1 : 0);
     [['cReads', on], ['cCut', !on], ['fTimes', !on], ['fEvery', !on], ['bHold', on], ['fPast', on]].forEach(function (c) { $(c[0]).classList.toggle('off', !c[1]); });
-    ['swing', 'ring', 'view'].forEach(function (id, i) { $(id).setAttribute('aria-label', (on ? SAYS : SAID)[i]); }); fitView(); lay(); if (on) drawPast(); else drawEvery(); move(); }
+    ['swing', 'ring'].forEach(function (id, i) { $(id).setAttribute('aria-label', (on ? SAYS : SAID)[i]); }); $('cLeast').classList.toggle('off', on || !st.close); sayView(); fitView(); lay(); if (on) drawPast(); else drawEvery(); move(); }
 
   // ── THE BEAT ──
   var last = 0, frame = 0;
@@ -355,22 +379,27 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   s.addEventListener('keydown', function (e) { var d = e.key === 'ArrowRight' || e.key === 'ArrowUp' ? 4 : e.key === 'ArrowLeft' || e.key === 'ArrowDown' ? -4 : 0; if (d) { st.wide = Math.max(LOW, Math.min(TOP, st.wide + d)); lay(); move(); e.preventDefault(); } });
 
   function setK(K, least) { st.K = K; st.least = !!least; E = edges(K, st.cut, st.wave); EDGE = E.slice(0, -1).map(pair); fitView(); drawEvery(); [].forEach.call($('segK').children, function (b) { b.setAttribute('aria-pressed', String(!least && +b.textContent === K)); }); $('bLeast').setAttribute('aria-pressed', String(!!least)); lay(); move(); }
+  // the view goes in or comes back in sight: one drawing, more of it or less
+  function setView(on, now) { st.close = on; press($('segV'), on ? 1 : 0); $('cLeast').classList.toggle('off', on ? !!st.write : true); sayView(); cancelAnimationFrame(going);
+    var from = near, to = on ? 1 : 0, t0 = 0, step = function (t) { t0 = t0 || t; var g = now || calm ? 1 : Math.min(1, (t - t0) / 900); near = from + (to - from) * g * g * (3 - 2 * g); if (g === 1) near = to; fitView(); move(); if (g < 1) going = requestAnimationFrame(step); };
+    if (now || calm) step(1); else going = requestAnimationFrame(step); }
   // the least fisheye is a K for even spokes, so it is there for the step's cut alone
   function setCut(cut, K) { st.cut = cut; press($('segC'), cut); $('bLeast').disabled = cut !== 'step'; setK(K || (st.least && cut !== 'step' ? MOSTK : st.K), st.least && !K && cut === 'step'); }
   [].forEach.call($('segC').children, function (b) { b.addEventListener('click', function () { setCut(b.dataset.v); }); });
   KS.forEach(function (K) { var b = document.createElement('button'); b.type = 'button'; b.textContent = K; b.addEventListener('click', function () { setK(K); }); $('segK').appendChild(b); });
   $('bLeast').addEventListener('click', function () { setK(named(), true); });
+  [].forEach.call($('segV').children, function (b) { b.addEventListener('click', function () { setView(b.dataset.v === '1'); }); });
   [].forEach.call($('segH').children, function (b) { b.addEventListener('click', function () { write(b.dataset.v === '1'); }); });
   READS.forEach(function (n) { var b = document.createElement('button'); b.type = 'button'; b.dataset.v = b.textContent = n; b.addEventListener('click', function () { setReads(n); }); $('segR').appendChild(b); });
   $('bHold').addEventListener('click', function () { hold(!st.want); if (!st.on) run(true); });
   $('bPlay').addEventListener('click', function () { run(!st.on); });
   if (q.has('u')) st.u = Math.max(0, +q.get('u') || 0) % 2;
   var K0 = Math.round(+q.get('K')), m0 = Math.round(+q.get('wave')); if (m0 >= 1 && m0 <= WAVES) st.wave = m0;
-  fitView(); setCut(['path', 'share', 'wave'].indexOf(q.get('cut')) >= 0 ? q.get('cut') : 'step', K0 >= 2 && K0 <= MOSTK ? K0 : 8); named(); if (q.get('K') === 'least' && st.cut === 'step') setK(named(), true); setReads(READS.indexOf(+q.get('reads')) >= 0 ? +q.get('reads') : 8);
+  fitView(); setCut(['path', 'share', 'wave'].indexOf(q.get('cut')) >= 0 ? q.get('cut') : 'step', K0 >= 2 && K0 <= MOSTK ? K0 : 8); named(); var L0 = q.get('K') === 'least' && st.cut === 'step'; setView(L0 || q.get('view') === 'in', true); if (L0) setK(named(), true); setReads(READS.indexOf(+q.get('reads')) >= 0 ? +q.get('reads') : 8);
   // opened on the write, it opens part way through, so that the first look shows what has been going on
   if (q.get('home') === 'follows') { write(true); for (var r = 0; r < 70; r++) { st.u = (st.u + 1 / st.reads) % 2; read(); } way.t = 0.6; drawPast(); move(); } else write(false);
   run(!calm && q.get('go') !== '0');
-  window.__swing = { state: st, lean: lean, setK: setK, setCut: setCut, take: take, edges: edges, every: function () { return EVERY; }, least: least, run: run, write: write, setReads: setReads, hold: hold, read: read, way: function () { return way; }, draw: function () { lay(); move(); } };
+  window.__swing = { state: st, lean: lean, setK: setK, setCut: setCut, take: take, edges: edges, every: function () { return EVERY; }, least: least, setView: setView, near: function () { return near; }, run: run, write: write, setReads: setReads, hold: hold, read: read, way: function () { return way; }, draw: function () { lay(); move(); } };
 })();
 </script>
 </body>
