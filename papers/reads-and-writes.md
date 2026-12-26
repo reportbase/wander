@@ -1825,6 +1825,15 @@ held against home's last step (§5), holds and misses (§5a) and a count handed 
 can come to a K. That the first is one rule with the fisheye's own is arithmetic (§5, "The two ways to K are one").
 Which of them a thing follows is not relation space's to say.
 
+*K must be found* (R1875; Tom: "k must be found. discreteness would not be continuous if was not."). A read's places
+are discrete and what it reads is continuous, and at no K is the difference nothing: the quantization loss is 19% at K
+= 2, 5% at 4 and 0.6% at 12, and the fisheye next to home 41%, 8% and 0.9%. The places pass for continuous only where
+the difference is too small to matter, and relation space does not say where that is. So that K must be found follows
+from the stage, and how it is found is the paint's. A count handed over is not found, and its steps may show. The
+join's is another sense of continuous: the ring of places closes at every K, found or not (§5; R1707). And all this is
+said of one read. With K held at 2 a cycle can still close in on a thing that holds still, by smaller and smaller
+steps, and what is fitted there is the step (§5, "One rule for the step"; R1847).
+
 It is expected, and not shown, that the K at which a thing holds differs widely from one physical system to another
 (Tom: "it probably very different for different physical systems. each one finds that point itself, probably."), that
 some systems find their own K and others are handed it, and that the point may be a band that depends on the past. In

@@ -10643,6 +10643,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1875** (26 Dec 2026; Tom: "k must be found.   discreteness would not be continuous if was not."; of the wording
+  offered: "yes, record that K must be found in section 4"). **K must be found. A read's places are discrete and what it
+  reads is continuous, and at no K is the difference nothing. They pass for continuous only where the difference is too
+  small to matter, and relation space does not say where that is. So that K must be found follows from the stage, and how
+  it is found is the paint's. A count handed over is not found, and its steps may show.** The other half of R1874. Two
+  limits go with it: the ring of places closes at every K, found or not, which is another sense of continuous (R1707); and
+  it is said of one read, since with K held a cycle can close in on a still thing by its steps (R1847). It sorts with
+  R1811's found and handed. On R1707, R1804, R1811, R1870 and R1874. No premise moves. No new number (R1698).
 - **R1874** (26 Dec 2026; Tom, asked whether to add a sentence to §5a on how hits and misses stand to the other two ways
   to K: "how k is found is the paints concern."; of the wording offered: "yes, record the ruling and make the four edits").
   **How K is found is the paint's concern. The stage says what a read of K places holds and what it misses, at every K. It
@@ -15579,6 +15587,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1873 recorded** (26 Dec 2026; Tom: "yes, record the squeeze ruling and make those additions"): *Reads and Writes* §3
   "The squeeze completes the stage", new, with IVG's result and the shorter proof in it, C3.23 and C3.24. The first page's
   "Left to physics" names when the next read comes, which IVG had found missing.
+- **R1875 recorded** (26 Dec 2026; Tom: "yes, record that K must be found in section 4"): *Reads and Writes* §4 "Whether K is too
+  small is physics' to say", after R1874's paragraph; C4.37 new; the state page; both rules files.
 - **R1874 recorded** (26 Dec 2026; Tom: "yes, record the ruling and make the four edits"): *Reads and Writes* §4 "Whether K is
   too small is physics' to say" has it; §3 "K is when the fisheye stops mattering" and §5 "The two ways to K are one" say that
   home's last step is the paint's side; the state page's 4b is one shorter; and `plans/k-two-ways.md` is put right. It had said
