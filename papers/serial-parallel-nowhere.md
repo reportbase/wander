@@ -15448,6 +15448,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   no ruling). *Reads and Writes* §15a, "The write in the world, in part", is new and holds eight passages of §5: the grain,
   the layer, what gives way, the ripples, the marks, the growing step, the wall and the fall toward a sheet. What stays is
   shorter and in the order of the first page's clauses. A ruling's "§5" for one of the eight, before this date, is §15a.
+- **The swing passage moved to §15** (26 Dec 2026; Tom: "yes, move the swing passage to section 15"; no ruling). *Reads and
+  Writes* "A swing read so" stands in §15 after the solar wind, with C5.58, C5.59 and C5.64; it was put in §5 at Tom's word
+  on 25 December. An entry's "§5" for it, before this date, is §15.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

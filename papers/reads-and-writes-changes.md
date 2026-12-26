@@ -1638,3 +1638,10 @@ of the passages on the write. No claim, premise, limit or ruling is moved, and e
 cited is still cited. The eight claim rows are under §15a with the numbers they had (C5.37, C5.40, C5.44, C5.47, C5.48,
 C5.51, C5.54, C5.63), and C5.49's place is "The width by many steps". The first page's pointers changed and nothing else
 in it.*
+
+*26 December 2026: "A swing read so" moved from §5 to §15 (Tom, asked of this passage by name: "yes, move the swing
+passage to section 15"). It is a run on measured swings (SWB), and stands with what a cycle keeps of a stream, after
+"The same write, against a mean carried". Its first lines now give the result first, as §15's long passages do; every
+other word, both tables and every figure are as they were. §5's "A turn gone through again" points to it, and §15's
+opening names the code. C5.58, C5.59 and C5.64 are under §15 with the numbers they had. The first page is not changed
+and nothing new is ruled.*
