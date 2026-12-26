@@ -11326,6 +11326,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   the other station it still steps 1.07 against 0.81 (`runs/byt/byt11.py`)." becomes "and at the other station 1.07,
   which is the climb back from its storm: with the storm's two days taken out it steps 0.76 (`runs/byt/byt11.py`,
   `runs/byt/byt12.py`)." (C4.35 extended). The rule's lines are not changed. No new number (R1698).
+  Extended 26 Dec 2026 (Tom: "yes", of the clause offered in the chain's eighteenth update): CLAUDE.md's R1810 line and
+  the full rule add "A depth over a span with a storm in it carries the storm as long as the cycle's climb back lasts,
+  longer at a slower rate: never give a step with the rate over such a span as the stream's alone." (BYT run 12:
+  Boulder's 1.07 with the pivot set on the value is the climb back from its 10 and 11 May storm, 0.76 without it). §4
+  already says so and is not changed. No new number (R1698).
 - **R1809** (24 Dec 2026; Tom: "what if every relation space needs a reader that writes it.  every read is throttled to
   a k so that j is not distorted more than allowed by the aggregation.", offered 23 Dec and held; of the split offered
   after the chain was brought up to date, "split it"; of the wording offered, "Add and record"). Ruled as a conditional.
@@ -14083,6 +14088,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **R1810: a storm's climb back added to the rule** (26 Dec 2026; Tom: "yes"; `plans/written-levels.md`): CLAUDE.md's
+  R1810 line and the full rule in `docs/rules.md` say that a depth over a span with a storm in it carries the storm as
+  long as the cycle's climb back lasts, longer at a slower rate, so a step with the rate over such a span is never given
+  as the stream's alone (BYT run 12). No paper text changed. No new R number; no new number (R1698).
 - **The chain brought up to date an eighteenth time** (25 Dec 2026; Tom: "Update the chain"; `plans/written-levels.md`):
   after BYT run 12; step 6 moved (Boulder's 1.07 with the pivot set on the value is all its storm's climb back, 0.763
   without it; with a walk's law, the local bursts, the pivot's place and the storm out, what is left of the step is near

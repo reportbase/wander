@@ -791,6 +791,9 @@ with a storm in it carries the storm as long as the cycle's climb back lasts, lo
 with the rate over such a span as the stream's alone." It would be recorded under R1810, with the full rule. That is
 Tom's to rule; until then the rule stands as it is.
 
+**Added** (26 Dec 2026, Tom: "yes"): the clause in CLAUDE.md's R1810 line and in the full rule in `docs/rules.md`,
+recorded under R1810; §4 not changed.
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous
