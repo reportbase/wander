@@ -179,8 +179,8 @@ For most of a day I had been listening to it limp and writing down the average.
 
 *Sources.* `plans/swb-plan.md`, all of it, and its outputs in `runs/swb/`; the table is `runs/swb/both_sides.py` and
 `runs/swb/both-sides.txt`, made for this essay, eight reads each, the reader's own column of waits set beforehand
-beside it there; `plans/swing-byte.md` and `swing-byte.html` for the page; *Reads and Writes* §5, "A swing read so"
-and "A turn gone through again"; essay 67 for the row of homes. The recordings are Kaheman and others' (2022), Xu and
+beside it there; `plans/swing-byte.md` and `swing-byte.html` for the page; *Reads and Writes* §15, "A swing read so",
+and §5, "A turn gone through again"; essay 67 for the row of homes. The recordings are Kaheman and others' (2022), Xu and
 others' (the Damped Pendulum Dataset, 2026), de Souza, Maia and de Andrade's (2025), and AlSaibie, Alfares and
 Alhazza's (2026), each with its licence and checksum in the plan. The long against the short, for a small steady swing
 with home off by e of its width to a side: (π + 2 arcsin e)/(π − 2 arcsin e). What is said of clocks on shelves is

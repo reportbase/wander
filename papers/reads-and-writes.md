@@ -1932,16 +1932,16 @@ step", "Half the last step", "A part that is not fixed" and "The width by many s
 most to K", "An answer that leans" and "A lean and the next places" say what is lost where K has a most, or where a
 place is not kept for certain. "When the thing has gone a place" and "What a beat is for" say when the read comes, and
 "What keeping a place is for" and "Two writes, two questions" what a kept place and a kept record are good for. "A
-turn gone through again" stretches with no move, "A swing read so" tries the keeping on measured swings, and "A home
-that is drawn" and "A ridge" find a place kept, or the next home put there, once.
+turn gone through again" stretches with no move, and "A home that is drawn" and "A ridge" find a place kept, or the
+next home put there, once.
 
 What in the world does any of it act after act is §15a's question. A grain of dust and a layer of rock each keep one
 place of the K and start the next read from it, the grain by an answer that leans and the layer sharply, of a thing
 that holds still (R1713, R1846, R1849). Other cases each have a part of what would make the next places, or home's
 next step, as large as they should be, and nothing was found that is all of it (R1855, R1858, R1859, R1861, R1865).
 
-Two things hold of all these passages and are not said again in each. But for the measured swings, the streams their
-figures were worked on were made for them, and are no evidence about the world. And there is no new number (R1698).
+Two things hold of all these passages and are not said again in each. The streams their figures were worked on were
+made for them, and are no evidence about the world. And there is no new number (R1698).
 
 **What the next read is** (R1831). It is not the kept place's own two ends. A relation space's two ends lie across
 from each other, K steps apart (§2; R1830), and a kept place's are one step apart. Take them by themselves as a and b,
@@ -2508,8 +2508,9 @@ from a fresh start, tell at most as many parts as 2K times all their goes togeth
 each then tell 6 bits at most, and n bits need 2ⁿ/4 goes or more. With what is kept setting each next home, n − 1
 reads of one go do it. For sixteen bits that is 15 reads and 15 goes, against 16,384 goes with homes spread
 beforehand, or 15 reads and 32,767 goes with the waits doubled. So waiting saves reads, and only what is kept, setting
-the next home, saves both. The home has then to be placed as finely as the thing is to be told. What could place it,
-though no finer than one read, is in "A home that is drawn", below (R1833).
+the next home, saves both. Measured swings are read so in §15, "A swing read so". The home has then to be placed as
+finely as the thing is to be told. What could place it, though no finer than one read, is in "A home that is drawn",
+below (R1833).
 
 *The stretch in the world.* A thing that meets its like is related with itself, (a, b) going to (a² − b², 2ab).
 Machines built on that do the doubling at every cycle, near enough, whether or not anything is kept (Kuznetsov 2005,
@@ -2519,83 +2520,6 @@ stretch is uneven, so the even weight is not kept.
 
 *Fair bits do not show what is read.* Let each act of such a machine be knocked by about e. Its first place is told to
 a little short of log₂ 1/e bits, and every later act still leaves a fair bit, but of the knocks and not of the thing.
-
-**A swing read so** (R1832, R1836, R1864). What a kept place saves can be tried on a measured thing. A swing's height
-and rate go round the read's ring once a crossing of its middle, so home can stay at the middle of the path, and
-waiting does the turning. Take K = 2 and eight reads, and let each wait be a crossing and as much more or less as
-brings the middle of what the kept places leave to home. On a made swing that never dies down, its pace known, that
-leaves one place of 512 right round. With the waits set beforehand, whatever they are, no more than 32 can be told
-apart (exact; `runs/swing-byte/check.py`). So the swing turns by itself, and it is the keeping that tells it so
-finely.
-
-*The pace.* A measured swing gives no pace, so one has to be taken from its own crossings, and every wait is reckoned
-by it. If home is a little off the middle, crossings go long and short by turns, and a pace taken from the last one
-carries that into every wait after. Over two crossings, there and back, the long and the short cancel. That was
-foretold of thirteen string pendulums seen by a camera, none swinging over 19 degrees, with home where an app had put
-it (de Souza, Maia and de Andrade 2025), and it stands. By the pace of one crossing the middle miss is 28 places of
-the 512, there and back 5.5, and over three crossings 13, which is a longer timing but an odd one.
-
-*Home.* With the pace taken there and back, keeping tells the place more closely than waits set beforehand by the same
-pace, but only while home is nearly right. The middle miss, in places of 512, home's error given as a part of how wide
-it swings to a side; the crane's pace is by the last there-and-back, the pendulums' by the last five:
-
-| The swing | Home off by | Kept | Set beforehand |
-| --- | --- | --- | --- |
-| A load under a crane, six reads, 8 to 20 degrees | about 1/350 | 1.5 | 5.5 |
-| | 1/20, on purpose | 6.7 | 6.2 |
-| The same, 3 to 8 degrees | about 1/250 | 3.7 | 5.9 |
-| | 1/20, on purpose | 7.4 | 7.0 |
-| String pendulums, eight reads | under 1/20, seven of them | 2.8 | 4.4 |
-| | more, to about 1/5, six of them | 8.3 | 7.4 |
-
-The crane is AlSaibie, Alfares and Alhazza's (2026). That keeping does better with home right was foretold of its
-narrower swings, and of the thirteen pendulums taken together, where it stands at 0.82 of the other's miss. The split
-of the pendulums by how far home is off was made after the fact. But a perfect swing, its pace known, gives the same
-limit: at eight reads keeping stops doing better with home 4 to 5 hundredths off, and at six the two are nearly level
-from there to a tenth (computed; `runs/swb/home_off.py`). And with home put right, by a line known only from the whole
-swing, keeping does better in all twelve of the pendulums that have room for the reads. So it is home that sets the
-limit, and not the camera. Each wait set by a kept place is reckoned from home, so a home that is off comes back at
-every read.
-
-The pace asks for no middle. The reads do only if the reader takes both sides of home to last alike. With home off the
-middle one crossing is long and the next short, and the reader can keep how long each lasted the last time round and
-set its waits by that. On the same recordings, read again, keeping then does better on all twelve pendulums with room,
-and a home a twentieth out costs the crane's reads next to nothing (`runs/swb/own_home_seen.py`; a perfect swing,
-computed, `runs/swb/own_home.py`). That is whole only for a swing that loses nothing. As one dies down, its long side
-is longer still the next time round. Said beforehand of a bridge deck let go on springs, the second of two
-(Martínez-López and others 2026), it was killed in part. With home off by a fifth the miss is 0.30 of what it is with
-the two sides taken alike, but it is still 1.75 times the miss with home not off, and 1.7 at most was foretold. So the
-limit moves out, from a twentieth of the width to past a tenth, and does not go.
-
-*The dying down.* A wide swing's pace changes as it dies down. One read from 142 degrees down (Kaheman and others
-2022), by the pace of its last crossing, has the first 3 bits of 8 right at least half the time while it swings past
-90 degrees, and the first 6 from 20 degrees to 8. The long and the short kept apart are no help with that. But a
-reader can also take the next round to change as the last one changed from the one before. That asks for its last four
-crossings and for no width. The middle miss by each way, in places of 512, eight reads, and last by waits set
-beforehand that allow for the change in the same way:
-
-| The swing | By the last crossing | By the long and the short | And how the round changed | Set beforehand, by the same |
-| --- | --- | --- | --- | --- |
-| The wide one, past 90 degrees | 26.6 | 30.7 | 13.8 | 12.9 |
-| 90 to 45 | 11.4 | 12.7 | 2.5 | 4.4 |
-| 45 to 20 | 4.9 | 5.4 | 0.6 | 3.9 |
-| 20 to 8 | 1.8 | 2.4 | 1.0 | 4.1 |
-| 8 to 2 | 2.3 | 1.4 | 1.8 | 4.0 |
-| The string pendulums | 27.8 | 3.4 | 8.7 | 8.8 |
-
-So from 90 degrees down to 20 most of what the dying down costs can be had back from four crossings. From 45 to 20 the
-first 7 bits are then right at least half the time, and the whole byte 0.44 of the time. Past 90 it halves the miss,
-but waits set beforehand then miss by no more, so little of that is the keeping's. And where the times are rough
-beside the change, as the camera's are, it does worse than the long and the short alone. This was found after the
-fact, on swings all read before, so it is no test (`runs/swb/both-sides.txt`). Each of these ways takes something to
-be the same next time: every crossing, each side of home, or how the round changes. No place kept says which, so it is
-put in.
-
-*What it leaves out.* No measured swing has given a whole byte even half the time, and no other from past 90 degrees
-has been read. The reads were made afterward on recordings and are bookkeeping about them, not writes (R1746), and
-what in the world would set a wait by the place kept is not said. The usual account of a clock and an uneven beat
-gives every figure here. So none of it speaks for the series over that account, and no number is the series' own
-(R1698; `plans/swb-plan.md`).
 
 **A home that is drawn** (R1833). What keeps a place and what puts the next home there can be one thing, though only
 as finely as one read and with no jump. Say home is where something stands that yields to a push toward the thing, as
@@ -5164,13 +5088,13 @@ settled (DVB to DVJ).
 ## 15. The cycle, measured
 
 The runs here put the cycle to work, in five groups: when a write lands and what it takes (TCK, ZNO, DCH, QND, ERA,
-HND, SFT); what a pass holds and forgets (OBP); what a cycle keeps of a turn or a stream (KSC, SWN, and the beam's
-loops); streams and catalogues read by address, pairs and votes; and the cycle on whole numbers (GPD to EUC). Each
-long passage gives its result first.
+HND, SFT); what a pass holds and forgets (OBP); what a cycle keeps of a turn or a stream (KSC, SWN, SWB, and the
+beam's loops); streams and catalogues read by address, pairs and votes; and the cycle on whole numbers (GPD to EUC).
+Each long passage gives its result first.
 
 Two kinds of run are here, and "write" is said of both. In ZNO's measured plays, DCH, QND, ERA, HND and SFT something
 in the world keeps what a meeting left, so a write is one by §4's wording (R1746). Where a list or a stream already
-recorded is put through the cycle, as in OBP, KSC, SWN, PBY and the beam's loops, what is called a write is
+recorded is put through the cycle, as in OBP, KSC, SWN, SWB, PBY and the beam's loops, what is called a write is
 bookkeeping about the data: the mathematics of what a write would have to keep.
 
 One thing is said here for all of them: no data settle the stage (R1695). Where slots are even in the writer's turn,
@@ -5592,6 +5516,84 @@ bits an act, and still keeps part of its start (KSC run 9).
 **The same write, against a mean carried** (SWN). On a measured stream, the solar wind's density, the one-bit write
 keeps the thumb at the stream's median by a count, half the hours above it, where a mean carried at the same rate has
 43% above it (SWN run 1, R1605).
+
+**A swing read so** (SWB; R1832, R1836, R1864). Keeping tells where a swing is more closely than waits set beforehand
+do, but only while home is nearly right. This is what a kept place saves (§5, "A turn gone through again"), tried on a
+measured thing. A swing's height and rate go round the read's ring once a crossing of its middle, so home can stay at
+the middle of the path, and waiting does the turning. Take K = 2 and eight reads, and let each wait be a crossing and
+as much more or less as brings the middle of what the kept places leave to home. On a made swing that never dies down,
+its pace known, that leaves one place of 512 right round. With the waits set beforehand, whatever they are, no more
+than 32 can be told apart (exact; `runs/swing-byte/check.py`). So the swing turns by itself, and it is the keeping
+that tells it so finely.
+
+*The pace.* A measured swing gives no pace, so one has to be taken from its own crossings, and every wait is reckoned
+by it. If home is a little off the middle, crossings go long and short by turns, and a pace taken from the last one
+carries that into every wait after. Over two crossings, there and back, the long and the short cancel. That was
+foretold of thirteen string pendulums seen by a camera, none swinging over 19 degrees, with home where an app had put
+it (de Souza, Maia and de Andrade 2025), and it stands. By the pace of one crossing the middle miss is 28 places of
+the 512, there and back 5.5, and over three crossings 13, which is a longer timing but an odd one.
+
+*Home.* With the pace taken there and back, keeping tells the place more closely than waits set beforehand by the same
+pace, but only while home is nearly right. The middle miss, in places of 512, home's error given as a part of how wide
+it swings to a side; the crane's pace is by the last there-and-back, the pendulums' by the last five:
+
+| The swing | Home off by | Kept | Set beforehand |
+| --- | --- | --- | --- |
+| A load under a crane, six reads, 8 to 20 degrees | about 1/350 | 1.5 | 5.5 |
+| | 1/20, on purpose | 6.7 | 6.2 |
+| The same, 3 to 8 degrees | about 1/250 | 3.7 | 5.9 |
+| | 1/20, on purpose | 7.4 | 7.0 |
+| String pendulums, eight reads | under 1/20, seven of them | 2.8 | 4.4 |
+| | more, to about 1/5, six of them | 8.3 | 7.4 |
+
+The crane is AlSaibie, Alfares and Alhazza's (2026). That keeping does better with home right was foretold of its
+narrower swings, and of the thirteen pendulums taken together, where it stands at 0.82 of the other's miss. The split
+of the pendulums by how far home is off was made after the fact. But a perfect swing, its pace known, gives the same
+limit: at eight reads keeping stops doing better with home 4 to 5 hundredths off, and at six the two are nearly level
+from there to a tenth (computed; `runs/swb/home_off.py`). And with home put right, by a line known only from the whole
+swing, keeping does better in all twelve of the pendulums that have room for the reads. So it is home that sets the
+limit, and not the camera. Each wait set by a kept place is reckoned from home, so a home that is off comes back at
+every read.
+
+The pace asks for no middle. The reads do only if the reader takes both sides of home to last alike. With home off the
+middle one crossing is long and the next short, and the reader can keep how long each lasted the last time round and
+set its waits by that. On the same recordings, read again, keeping then does better on all twelve pendulums with room,
+and a home a twentieth out costs the crane's reads next to nothing (`runs/swb/own_home_seen.py`; a perfect swing,
+computed, `runs/swb/own_home.py`). That is whole only for a swing that loses nothing. As one dies down, its long side
+is longer still the next time round. Said beforehand of a bridge deck let go on springs, the second of two
+(Martínez-López and others 2026), it was killed in part. With home off by a fifth the miss is 0.30 of what it is with
+the two sides taken alike, but it is still 1.75 times the miss with home not off, and 1.7 at most was foretold. So the
+limit moves out, from a twentieth of the width to past a tenth, and does not go.
+
+*The dying down.* A wide swing's pace changes as it dies down. One read from 142 degrees down (Kaheman and others
+2022), by the pace of its last crossing, has the first 3 bits of 8 right at least half the time while it swings past
+90 degrees, and the first 6 from 20 degrees to 8. The long and the short kept apart are no help with that. But a
+reader can also take the next round to change as the last one changed from the one before. That asks for its last four
+crossings and for no width. The middle miss by each way, in places of 512, eight reads, and last by waits set
+beforehand that allow for the change in the same way:
+
+| The swing | By the last crossing | By the long and the short | And how the round changed | Set beforehand, by the same |
+| --- | --- | --- | --- | --- |
+| The wide one, past 90 degrees | 26.6 | 30.7 | 13.8 | 12.9 |
+| 90 to 45 | 11.4 | 12.7 | 2.5 | 4.4 |
+| 45 to 20 | 4.9 | 5.4 | 0.6 | 3.9 |
+| 20 to 8 | 1.8 | 2.4 | 1.0 | 4.1 |
+| 8 to 2 | 2.3 | 1.4 | 1.8 | 4.0 |
+| The string pendulums | 27.8 | 3.4 | 8.7 | 8.8 |
+
+So from 90 degrees down to 20 most of what the dying down costs can be had back from four crossings. From 45 to 20 the
+first 7 bits are then right at least half the time, and the whole byte 0.44 of the time. Past 90 it halves the miss,
+but waits set beforehand then miss by no more, so little of that is the keeping's. And where the times are rough
+beside the change, as the camera's are, it does worse than the long and the short alone. This was found after the
+fact, on swings all read before, so it is no test (`runs/swb/both-sides.txt`). Each of these ways takes something to
+be the same next time: every crossing, each side of home, or how the round changes. No place kept says which, so it is
+put in.
+
+*What it leaves out.* No measured swing has given a whole byte even half the time, and no other from past 90 degrees
+has been read. The reads were made afterward on recordings and are bookkeeping about them, not writes (R1746), and
+what in the world would set a wait by the place kept is not said. The usual account of a clock and an uneven beat
+gives every figure here. So none of it speaks for the series over that account, and no number is the series' own
+(R1698; `plans/swb-plan.md`).
 
 **The lean read from how a reading is taken** (FDD, FDC, GRC). Whitened LIGO H over L as a ratio of totals of d squared
 samples has law F(d, d): the Cauchy at d = 0, Jeffreys at 1, Bayes–Laplace at 2, d = 3 leaning least (0.0167 bits) and
