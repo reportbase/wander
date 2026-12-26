@@ -14088,6 +14088,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **§3's four edges put right** (26 Dec 2026; Tom: "Make the five changes", after the same fix to §6; no ruling):
+  "Joined at any count" counted K by going on from four edges until the first comes round, and "Four edges tell where
+  the vantage stands" gave "a read's vantage and its K together" from four edges on a line. Holding four edges at
+  places, going on and counting are a record's, and so is what they tell: a read is one act, has its places at once and
+  never names its edges (R1643, R1796, R1814). The Apollonius circles, the crossing and every figure stand. C3.20, C3.21
+  and `four-edges.html`'s descriptions say so; the page is unchanged. No new number (R1698).
 - **"The swelling added round" added to §6** (26 Dec 2026; Tom: "if you added up the fish eye distortion of a given k
   all the way around the circle I wonder if that connects to the circle"; "Add it to the paper"; no ruling; C6.8;
   `runs/read-alone/round.py`): the swelling of each place on the line is exactly 1 + s s′; added as it is it has no

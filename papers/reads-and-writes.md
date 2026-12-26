@@ -1381,9 +1381,10 @@ on every line is classical (Möbius 1827); that it tells a read's K was not foun
 
 **Joined at any count.** Let one and the same step take each place to the next, and let the last step land on the first.
 Then the places swell on a straight line as a ring's do, whatever the count. Even steps never come back, nor do
-doublings; only a turn does. And the count needs no formula: from any four edges in a row, go on by the same step, out
-past the end of the line and in at the other, and count until the first comes round. In a read that is 2K: K out to what
-lies across, and K home. The joining by itself is not enough: a row of even marks whose last is only called next to its
+doublings; only a turn does. And the count needs no formula: a record that holds any four edges in a row can go on by
+the same step, out past the end of the line and in at the other, and count until the first comes round. In a read that
+is 2K: K out to what lies across, and K home. The going on and the counting are the record's; the read has its places at
+once (R1643, R1814). The joining by itself is not enough: a row of even marks whose last is only called next to its
 first has one step unlike the rest. A step here takes every mixture to a mixture, as a read's does (§2), and a line has
 only three kinds of it. Their fours have one number each, wherever the four begin: 4/3 for even steps, under it for
 doublings and their like (9/7 for 1, 2, 4, 8), and over it for a turn. A turn comes home after N steps at certain steps
@@ -1396,16 +1397,17 @@ kinds, and that a step which comes home is a turn, are classical; the use made o
 **Four edges tell where the vantage stands.** Two places side by side on a line look alike only from where the distances
 to their two outer edges are as the two widths, and those places make a circle (Apollonius's). Three places in a row
 give two such circles. For the edges of a ring the two cross, once on each side of the line, and from either crossing
-every later step looks the same. So the four that tell K tell the vantage's place with it: the spot on the line straight
-ahead of it, and how far off the line it stands, all but which side it is on. Even steps have two straight lines in
-place of the circles, which never cross, and doublings have one circle inside the other. So what never comes home has no
-place off the line from which its steps look alike. Three things are not told. The spot straight ahead is the line's and
-not the read's home, since any place can be home. The distance comes in the widths on the line, and is a length only
-where the line is measured, so nothing is sized by it (R1674). And the place goes with the line, as K does not: the same
-four in a picture of the line tell the same K and another vantage. It is told as well as K is and no better: the vantage
-is out by the share of its distance off the line that K is out by of itself. The circles are classical; that four edges
-give a read's vantage and its K together was not found in two searches. **Checked** (`runs/read-alone/stands.py`): in
-fractions, on 3,000 vantages and lines got by chance.
+every later step looks the same. So four edges held on the line, kept places and so a record's, tell the vantage's place
+with K: the spot on the line straight ahead of it, and how far off the line it stands, all but which side it is on. Even
+steps have two straight lines in place of the circles, which never cross, and doublings have one circle inside the
+other. So what never comes home has no place off the line from which its steps look alike. A read is one act and never
+names its edges (R1643, R1796); the edges are a record's, and so is what they tell. Three things are not told. The spot
+straight ahead is the line's and not the read's home, since any place can be home. The distance comes in the widths on
+the line, and is a length only where the line is measured, so nothing is sized by it (R1674). And the place goes with
+the line, as K does not: the same four in a picture of the line tell the same K and another vantage. It is told as well
+as K is and no better: the vantage is out by the share of its distance off the line that K is out by of itself. The
+circles are classical; that four kept edges give a read's vantage and its K together was not found in two searches.
+**Checked** (`runs/read-alone/stands.py`): in fractions, on 3,000 vantages and lines got by chance.
 
 **Equal slots carry the most.** Slots of equal weight carry the most bits per slot, the quantile quantizer's classical
 result. **Measured** (BIT run 1, on LIGO's strain and KiDS's galaxy shapes, K = 2 to 64): the Cauchy's slots, fixed
