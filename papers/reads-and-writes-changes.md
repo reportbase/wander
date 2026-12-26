@@ -1582,3 +1582,10 @@ from four edges by going on. C3.20 is new. The first page is not changed and not
 the vantage to section 3"). The four edges that tell K also tell the vantage's place, all but the side of the line,
 where two circles of Apollonius cross; what never comes home has none. It sizes nothing and is not the read's home.
 C3.21 is new. The first page is not changed and nothing new is ruled.*
+
+*26 December 2026: "By its curve, or by its coming home" added to §6, after "Sizes or none" (Tom: "this may offer a more
+specific contrast of shv and dhv. in shv, the fisheye is the circles curviture, but you never see it because a correctly
+derived k collapses the circularity to zero. yet the first and last items join.", then, of the wording offered, "yes, add
+the contrast to section 6"). One part was put otherwise than said: what four edges show of the curve falls with K and is
+never nothing, since steps with no curve are even and never come home; and which K is right is the thing's to settle.
+C6.7 is new. The first page is not changed and nothing new is ruled.*

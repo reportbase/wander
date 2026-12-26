@@ -60,6 +60,7 @@ Smaller claims, in the order of the paper.
 | The whole numbers as throttles, φ(K) as what a calibration costs | §6a | Not searched |
 | The Farey lean's constant, (ln(3/π²) + 12ζ(3)/π²)/ln 2 = 0.39051 bits | §6a | Searched for and not found stated |
 | The rest of the prime readings (R1776 to R1799) | §6a | Only the first reading (R1775) was searched for |
+| The dual vantage knows a circle by its curve, the single vantage a ring by its coming home | §6, C6.7 | Two searches (26 Dec), read as summaries: four near points on a line feel a change only by the square of the step (Ovsienko and Tabachnikov 1995); not the contrast |
 | Declared and named: the dual vantage declares the length alone | §6, R1786 | Not searched |
 | The steps from what lies across to every place reached, so that Salzmann's theorem holds | §2, R1829 | A thin search: six web searches, one paper read in part, no book (`plans/crossing-source.md`) |
 | The ordinary relation space from K places on every read, from any count of 3 or more, and from a move on every read that keeps none of its places | §2, R1830, R1841, R1842 | A thin search: five web searches in all; Salzmann's list read as two later surveys give it (`papers/k-note.pdf`). For an even count only the step from the K places to an axis is claimed: the rest is Salzmann 1962, 5.5 (`plans/salzmann-1962.md`) |

@@ -3653,9 +3653,9 @@ another's ring (`plans/resolver-and-thumb.md`, `runs/read-alone/resolver.py`, in
 
 ## 6. The two vantages
 
-The section says what each vantage gives a and b and what it declares; what each then has, K or N; what B = A costs
-and what it buys; where each is the route to take; and that the two need not agree. It ends with two readings from the
-pages.
+The section says what each vantage gives a and b and what it declares; by what each knows that a ring closes; what
+each then has, K or N; what B = A costs and what it buys; where each is the route to take; and that the two need not
+agree. It ends with two readings from the pages.
 
 **Sizes or none.** The two vantages differ on one question: does the relation get sizes? (R1674, R1681)
 
@@ -3676,6 +3676,25 @@ vantage completes it into geometry held whole: A and B, breadths placed on a and
 with sizes, the circle, angles, a total and π (R1633, R1694). Neither is the thing it holds (R1642). Neither vantage is
 clean: each rests on a declaration, the nexus standing for where the thing read lies, or B = A. Only a completed shape
 held whole, both sizes and N known, declares nothing (R1578).
+
+**By its curve, or by its coming home.** In the dual vantage the curve has a size, one over the radius, which no count
+makes smaller, and the circle closes because its bends add up to a whole turn. In the single vantage the curve has no
+size. From the vantage every place looks alike, and on a line four edges show less of it the larger K is, yet the last
+place still lands on the first. The dual vantage knows the circle by its curve; the single vantage knows the ring by its
+coming home.
+
+Three marks on the circle, with their lengths, give the dual vantage its one over the radius at any count, and as right
+as the length it declared. The single vantage has no lengths, so it takes four edges, and what they show is how far
+their one number (§3) stands over 4/3, the number of even steps. That is t²/(3 − t²), t the slope of one step: 1.34% at
+K = 8 and 0.08% at K = 32. For a fine read it is π²/(12K²), as the quantization loss is, though the two are different
+things and part where K is small (0.5 against 0.189 at K = 2). It is never nothing. Steps that show nothing are even
+ones, however the line is tilted, and even steps never come home (§3), so the little that is left is what brings the
+last place to the first. Nor is the whole line any straighter for a larger K: a place half way round to the horizon is
+still twice as wide as the one straight ahead. The curve can go out of sight and the ring still close, because what four
+edges show goes as the square of the step. All the places' showing, added together, falls away as K grows, while K of
+the steps themselves always reach what lies across. How little is too little to tell is not geometry's to say, nor is
+the K a thing should have (R1796, R1810). The pieces are classical (Menger's curvature; the Schwarzian, Ovsienko and
+Tabachnikov 1995); the contrast was not found in two searches. **Checked** (`runs/read-alone/closes.py`).
 
 **K and N relation spaces.** The single vantage is the **K relation space**: everything from K alone, at a cost that
 is the same whatever N (§3); it has the median, the nexus, ratios and the bit, and no total, mean, scale or place. The
@@ -6724,6 +6743,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Nienhuis, J. H., Perron, J. T., Kao, J. C. T. and Myrow, P. M. (2014). Wavelength selection and symmetry breaking in
   orbital wave ripples. *Journal of Geophysical Research: Earth Surface* 119, 2239–2257. (Read in part.)
 - Niven, I. (1956). *Irrational Numbers.* Carus Mathematical Monographs 11. Mathematical Association of America.
+- Ovsienko, V. and Tabachnikov, S. (1995). Sturm theory, Ghys theorem on zeroes of the Schwarzian derivative and
+  flattening of Legendrian curves. arXiv dg-ga/9510007. (Read at the passage used, p. 6.)
 - Peano, G. (1889). *Arithmetices principia, nova methodo exposita.* Turin: Bocca.
 - Poincaré, H. (1895). Analysis situs. *Journal de l'École Polytechnique* (2) 1, 1–121.
 - Poincaré, H. (1902). *La Science et l'hypothèse.* Paris. (1908). *Science et méthode.* Paris.
