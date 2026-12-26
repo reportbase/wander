@@ -286,8 +286,8 @@ none is claimed. Each "new" is a claim to test and to push further (R1806).
 **Where it stands.** Where a claim was checked, the run is named; where it is a reading, it is called one (R1530). Every
 claim of the cycle checked so far is an identity of its construction, a reproduction, or a simple model that a
 laboratory's own theory betters. So it stands as a complete π-free reformulation, adequate wherever it has been taken,
-that as stated predicts nothing of its own. It would predict something once its tick is tied to something it names, or a
-thing's K is named before its data by two routes physics does not already tie (§4, §5, §16; R1698, R1802, R1805).
+that as stated predicts nothing of its own. It would predict something once a thing's K is named before its data by two
+routes physics does not already tie (§4, §5, §16; R1698, R1802, R1805). It has no tick to tie to anything (§4; R1877).
 
 ---
 
@@ -1829,6 +1829,13 @@ threshold there is none. Nobody has to be looking: an aggregate that holds or co
 The first and last places join at every K (§5; R1707), so the joining does not say which K. At K = 2 they join with a
 fisheye of 41%. This is a K that is found; one handed over as a count is not come by so (R1811).
 
+*There is no tick* (R1877; Tom: "there can't be a tick, on our framing, its just a threshold small enough to not be
+noticed by the physics"). What is read is continuous, which is put in (§3; R1843); a read is one act and takes no time
+(§3; R1540); and nothing sets reads an even time apart (§11; R1788). What looks like a smallest step is K's places, with
+the fisheye next to home below the paint's threshold. This says what the framing holds, and not that the world has been
+found to have no tick: steps finer than the threshold would show in nothing. A tick is an amount physics may put in, and
+what is measured is a limit on it (§15, "The tick's bound").
+
 *How K is found is the paint's too* (R1874; Tom: "how k is found is the paints concern."). The stage says what a read
 of K places holds and what it misses, at every K, and nothing of which K a read has or how it came by it. The fisheye
 held against home's last step (§5), holds and misses (§5a) and a count handed over (§4; R1811) are all ways the paint
@@ -3196,9 +3203,8 @@ is its play, not the read's. The cycle is not a search, and it is not offered as
 **One cycle, not a world of cycles.** This is one read–write cycle, stated operationally. Whether the world is made of
 such cycles is a separate hypothesis (R1745): nothing the paper claims of relation space, the read, the stage or the
 cycle rests on it. §15 states it, with what was measured. Time, where it enters, is counted in cycles, between acts,
-where the writes are (R1620). That hypothesis's handle is a tick, and it fixes none; measured orbits only bound it
-(§15; TCK). Until the tick is tied to something the cycle names, the world of cycles is a reading, and no run is
-planned on it (R1698).
+where the writes are (R1620), and nothing sets the acts an even time apart, so the cycle has no tick (§4; R1877). The
+world of cycles is a reading, and no run is planned on it (R1698).
 
 ## 5a. A mechanism
 
@@ -4865,14 +4871,14 @@ the cycle at its limit (R807, R1239). It is a separate hypothesis and not the pa
 the one cycle of §5 stand without it. Nor is it a result. It fails where a write has no read behind it (R1319); a
 nucleus decaying is the open case (R1435).
 
-**The tick's bound** (TCK) is the hypothesis's handle. A finite tick turns the periapsis back by C(e)·(2πh/P)² an orbit
-(C = −1.81 at Mercury's eccentricity, −3.95 at ½), so Mercury puts any tick under 3·10⁻⁷ of its orbit (2.4 s) and the
-double pulsar under 0.05 s. Reads from the retarded place are excluded, and on the binary pulsars the aimed read fails
+**The tick's bound** (TCK). The cycle has no tick (§4; R1877), so this is a limit on any that a law of motion might be
+given. A finite tick turns the periapsis back by C(e)·(2πh/P)² an orbit (C = −1.81 at Mercury's eccentricity, −3.95 at
+½), so Mercury puts any tick under 3·10⁻⁷ of its orbit (2.4 s) and the double pulsar under 0.05 s. Reads from the retarded place are excluded, and on the binary pulsars the aimed read fails
 too (π(4μ/M)(v/c)³ an orbit, 1.2·10⁸ times the double pulsar's allowance), so only the present read, Newton's, passes
 (R1503, R1506). One shared tick is the dual vantage's (ENG, PEB); late reads at the speed of light break angular
 momentum by 4π(μ/M)(v_rel/c) an orbit, aimed reads lose only third order (RWC runs 3 and 4; Laplace 1805; in general
 relativity aberration is cancelled by velocity terms, Carlip 2000); a clock per pair keeps momentum exactly. Open: a
-first read, what sets a tick, whether the limit is reached.
+first read, whether the limit is reached.
 
 **The hypothesis's neighbours** (checked on 24 December 2026, `plans/references-check.md`). The nearest is Whitehead's
 *Process and Reality* (1929): "The many become one, and are increased by one" (p. 32), each new thing the togetherness
@@ -6288,16 +6294,16 @@ tested so far is an identity of the construction (no call, cost from K alone, th
 curvatures), a reproduction (QND to SWN on measured plays, and all above), or a simple model of the cycle meeting a
 laboratory whose own theory does better (DCH, ZNO).
 
-The claims the classical account does not make are a tick, its acts taken to be even (R1788), and a physical K, both
-free numbers: measured orbits bound the tick (§15; TCK), and nothing names its size.
+The one claim the classical account does not make is a physical K, a free number. A tick is not among them: the cycle has
+none (§4; R1877), and measured orbits bound any that is put in (§15; TCK).
 
 So the read–write cycle stands as a complete π-free reformulation, adequate wherever it has been taken, that as stated
 predicts nothing of its own. Two numbers named elsewhere are not the cycle's: ACT's K ≈ 4.807·N (§13) was worked out
 ahead from the classical pull of a row of masses, so the classical account gives it too, and Ω_m = 1/π is a registered
 prediction whose derivation is not accepted (the closing).
 
-It becomes testable when the tick is tied to something it names, or a thing's K is named before its data by two routes
-physics does not already tie (R1802, R1805); ACT's K, named ahead, shows that naming ahead is not enough. Until then no
+It becomes testable when a thing's K is named before its data by two routes physics does not already tie (R1802,
+R1805); ACT's K, named ahead, shows that naming ahead is not enough. Until then no
 run is planned on it.
 
 ---
@@ -6370,12 +6376,11 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
   cycle needs such a step as much as the keeping. One thing can do both, a home that is drawn to the thing (§5;
   R1833), but only as deep as one read, and with no place of the K kept at each act. Something falling from a ridge
   keeps one of the K, but once, and it has to be set there finely (§5; R1835).
-- *What sets K for a thing* (R1659), *and what would set a tick* (§15; R1698). Until one of them is named, by routes
-  physics does not already tie for K (R1802, R1805), the cycle predicts nothing of its own. The second is two
-  questions (§11; R1788). What makes acts even is a part that comes back, or many meetings counted, and nothing in a
-  cycle; what would be that part is not known, nor how long each act is. The write asks less than a tick: a beat is
-  wanted for rests alone, and need not be even (§5, "What a beat is for"; R1866). What in the world would be that beat
-  is not known either.
+- *What sets K for a thing* (R1659). Until it is named, by routes physics does not already tie (R1802, R1805), the cycle
+  predicts nothing of its own.
+- *What gives the beat.* The cycle has no tick (§4; R1877) and the write asks for none: a beat is wanted for rests alone,
+  and need not be even (§5, "What a beat is for"; R1866). What in the world would be that beat is not known. What makes
+  acts even, where they are, is a part that comes back or many meetings counted, and nothing in a cycle (§11; R1788).
 - *What sets which place lies across* from one act to the next, for a thing in the world. It is in neither the
   relation space nor the record (§10; R1739, R1783).
 - *Which laws of the world are not the same in a mirror.* Two reads are told how they face by a paint, or a law of

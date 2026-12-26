@@ -24,6 +24,8 @@ put right; if one turns up again, the paper's side stands):
 - *The two vantages must agree* (16, 22, 27, 28, 37, 40). They have agreed, case by case, and need not (R1710).
 - *Data can support the Cauchy as the stage* (1, 3, 33, 38, 40, 42). The weight is a premise; no data settle it, and
   what a stream does is paint (R1695).
+- *The cycle has a tick, a free number* (42, 49 to 56, in their notes of 20 December). It has none (R1877). What TCK and ZNO
+  measured limits a tick that physics puts in; the one free number is K.
 - *A facing is the relation space* (31, 42, 43). A facing is a member as kept reads count it (R1823); the relation space is
   every way relation a and relation b stand (R1733, R1817). An essay that says facings force the thumb to be 1 has the
   reason wrong: a and b have no size and neither is preferred.
