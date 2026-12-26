@@ -1256,3 +1256,42 @@ n\* is run 10's to the third decimal at both stations.
 **Printed, not predicted:** Fredericksburg's n\* without its 10 October day, against its centre cycle's 0.970.
 
 **Thresholds.** N1's direction is worked from how the storm's leaves fall; N2's 0.15 is a choice, run 11's V1 line.
+
+### Run 12b (26 Dec 2026)
+
+`python3 -I runs/byt/byt12b.py <dir> | diff - runs/byt/run12b.txt`, reproduced by diff; the field alone. The check
+passed: with the storm days, n\* is run 10's to the third decimal at both stations. **N1 and N2 held. Without its storm,
+Boulder's n\* steps 0.695 a tenth of the rate, and its centre cycle's 0.763 is 0.068 above it. But the two days were
+most of n\*: without them it rises about a level at every rate, and the leaves it rests on at depths 9 and 10 fall from
+24 and 70 to 1 and 4.**
+
+| n\* over the second half | k = 1 | 2 | 3 | 5 | 10 | 20 | 30 | slope a tenth | leaves at 9, 10, 11 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Boulder, with the storm (run 10) | 9.592 | 9.310 | 9.145 | 8.952 | 8.733 | 8.515 | 8.388 | 0.806 | 24, 70, 222 |
+| Boulder, without it | 10.459 | 10.286 | 10.185 | 10.057 | 9.833 | 9.583 | 9.437 | 0.695 | 1, 4, 55 |
+| Fredericksburg, with (run 10) | 10.298 | 10.090 | 9.962 | 9.783 | 9.540 | 9.297 | 9.155 | 0.782 | 3, 13, 90 |
+| Fredericksburg, without 10 October | 10.426 | 10.242 | 10.134 | 9.998 | 9.790 | 9.582 | 9.460 | 0.657 | 1, 7, 75 |
+
+The measure floors a count of leaves at 1, as runs 10 and 11 did, so a 1 in the table may be none.
+
+- **N1 held.** Boulder's n\* without the storm steps 0.695, below 0.806.
+- **N2 held.** The centre cycle without the storm, 0.763, is 0.068 above it, within 0.15.
+
+**Seen after, not predicted.**
+- *n\* rests on a few events.* At the depths that set it at these rates, Boulder's leaves over 95 days are 24 at 9 and 70
+  at 10 with the storm, and 1 and 4 without. Two days carry nearly all of them. Fredericksburg's one day carries 2 of 3
+  at 9 and 6 of 13 at 10. Where n\* falls between 9 and 10 it is set by one to a few dozen leaves, and a day or two
+  moves it by a level.
+- *The cycle's level against it.* Without the storm, Boulder's centre cycle sits 0.30 to 0.57 below n\* at every rate,
+  not 0.6 to 1.1 above, as against n\* with the storm (run 12). Fredericksburg's sits 0.20 to 0.70 below its n\* without
+  its day. So "above n\*" in runs 11 and 12 was n\* lowered by the storms' leaves.
+- *Fredericksburg's step.* Its centre cycle without its day steps 0.970, against n\*'s 0.657 without it, 0.31 above. With
+  the day in, 0.891 against 0.782, 0.11 above. Its cycle's two figures differ by the path's noise (run 12).
+
+**What it shows.** Like with like, Boulder's cycle steps about as n\* does, 0.76 against 0.70. But n\* at these depths
+is a thin measure: its leaves at 9 and 10 come in a few events, and a storm of two days decides it. So a step set against
+n\* says little more than the leaves at those depths over the span, and should be given with their count.
+
+**What it bears on, for Tom.** §4 gives Fredericksburg's centre step as "near what its times in a slot give (0.78)",
+which rests on 3 leaves at 9 and 13 at 10. Nothing in the paper compares Boulder's 0.76 with n\*. No change is offered
+to the paper here; if one is wanted, the 0.78 could carry its leaf count.
