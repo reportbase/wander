@@ -1683,3 +1683,9 @@ its curve, or by its coming home", had said the swelling does not tell the K a t
 once physics says how much matters. A sentence in §4 "Whether K is too small is physics' to say" and the opening of §3
 name it. C3.22 is new and C3.19 changed. No premise is moved, and the first page is not changed: which K holds is still
 left to physics there.*
+
+*26 December 2026: R1871 ruled (Tom: "Draft the rule"; "Rule and record"): what a read holds and what kept places tell
+are kept apart, a read leaving only which of its K places was kept, and laying places on a line, holding edges, going
+on, counting or adding round and coming home all a record's. The paper's text is not changed: the six passages it
+covers, in §3, §5a and §6, were put right earlier the same day. Their claim rows name R1871. No premise, limit or claim
+is moved.*

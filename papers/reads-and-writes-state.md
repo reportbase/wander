@@ -60,6 +60,9 @@ Before taking a number, check it is free: `grep -c '\*\*R1234\*\*' papers/serial
   evaluate and iterate on it."). The paper's "For the reader" says so at the top, and the claims page serves the
   evaluator. Every part's claims are on it: the opening's and
   Part I's 176 rows, Parts II and III's and the Closing's 159.
+- **Reads and records** are kept apart throughout (R1871): a read holds its K places at once and leaves which was kept;
+  whatever is told from places side by side (laid on a line, four edges, going on, counting or adding round, coming
+  home) is a record's. An iteration that writes "a read tells" of any of these undoes it.
 - **Its last stock-take** is `plans/stock-take-5-dec-2026.md` (26 Dec 2026).
 
 ## What is put in

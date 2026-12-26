@@ -10643,6 +10643,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1871** (26 Dec 2026; Tom, of §6's passage: "seems to me this is a writes concern, not the reads."; then "Draft the
+  rule", and of the wording offered, "Rule and record"). **What a read holds and what kept places tell are kept apart. A
+  read holds its K places at once and leaves which was kept, and nothing more: it steps, counts and compares nothing,
+  names none of its edges and shows none of the curve. Whatever is told from places side by side is a record's, since
+  only kept places can be set beside each other.** A record's are: the places laid on a straight line and their
+  swelling; four edges held, their cross-ratio and the K and vantage they tell; going on from them by the same step;
+  counting round until the first comes back; adding the places round; coming home; the join's crossings and the
+  relation's sign; what is left of the curve, told only against a finer read. Say "kept places tell" or "a record
+  tells", never "a read tells K" or that a read steps, counts, goes round or compares. The six passages it covers were
+  put right the same day before it was ruled (§3 three, §5a one, §6 two); a search of the paper found no other. Draws
+  together R1643, R1796 and R1814, each of which held a piece. A wording rule: no premise moves, no mathematics changes.
+  No new number (R1698).
 - **R1870** (26 Dec 2026; Tom: "relation space does not give K. k is when the fish eye distortion is small enough not
   to matter."; of the wording offered: "yes, record the ruling and change those two lines"). **Relation space does not
   give K. K is the first count at which the fisheye, in the place next to home, is too small to matter. How the fisheye
@@ -14105,6 +14117,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **R1871 recorded** (26 Dec 2026; Tom: "Draft the rule", then "Rule and record"): what a read holds and what kept
+  places tell, kept apart in one rule, at the top of the read rules in `CLAUDE.md` and `docs/rules.md`. The paper's text
+  is not changed, its six passages already saying it; their claim rows (C3.19, C3.20, C3.21, C5a.8, C6.7, C6.8) name
+  R1871, and the state page says it where the paper stands.
 - **SHN run 2: why the law runs fast** (26 Dec 2026; Tom: "Work out why the law runs fast"; predictions a677945;
   `plans/shn-plan.md`, `runs/shn/shn2.py`, `run2.txt`; no ruling). G1, G2, G3 and G5 held; G4 killed. The grid: above
   the parts a level's input lies on the grid of the lumped values below it, and while the K's are small its errors are
