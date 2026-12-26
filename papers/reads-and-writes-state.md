@@ -169,6 +169,18 @@ Held, not ruled:
    timing found is long enough to tell, and the words found ("irregular", "non-periodic") lean against a clock
    (`plans/baf-plan.md`).
 4a. The words used two ways in Part I are all ruled (R1820 to R1823, R1825), and Parts II and III use them so.
+4b. Four places in Part I where a line and a later ruling, or two passages, do not say quite the same. Found on reading
+   Part I through (26 Dec 2026) and left as they stand:
+   - §5 "From the single vantage", *The map*: "the cycle repeating makes it the Cauchy". That is a pair's route (R1702).
+     With a third possible the K places of every read do it at one K, with no cycle (R1830), and the two clauses this
+     takes (R1850) are not named in the chain.
+   - §6a "What the composition forces of K" and C6a.1: a whole K is "forced", by §2's two older premises, linear
+     recombination and every way of standing reached. On the first page a count K is put in, and the whole numbers do
+     not follow (R1830, R1834).
+   - §5 "The ends and infinity": which end is home is "the chart's choice" (R1648). Elsewhere the orientation gives home
+     (R1744, R1770).
+   - K is found two ways, by hits and misses (§5a "It calibrates itself"; §4, R1809) and by home's last step (§5, R1854,
+     R1862). No passage says how the two stand to each other.
 
 ## Open questions
 

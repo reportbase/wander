@@ -15473,6 +15473,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   is a whole number and what naming its edges costs, the four exact points (R1785), the sign (R1798) and what the primes
   changed (R1800). An entry's "§6a" for R1775 to R1779, R1781, R1782, R1787, R1789 to R1795, R1797 or R1799, before this date,
   is §15b.
+- **Part I read through** (26 Dec 2026; Tom: "yes, read Part I and fix the small faults"; no ruling). *Reads and Writes*
+  Part I, in its order after the cuts: openings, pointers and unclear lines put right, two lines of history taken out. Four
+  places that touch a claim were left and listed in the state page, 4b (R1702 against R1830 and R1850; §6a's "forced"
+  against R1834; R1648 against R1744; the two ways K is found).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

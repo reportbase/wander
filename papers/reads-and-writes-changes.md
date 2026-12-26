@@ -1666,3 +1666,12 @@ has the ten classical results, the density at a prime, why the prime ratios are 
 members and more. The passages are as they were, but for their pointers and three lines that listed what was in the section.
 Two openings are new. C6a.2 to C6a.11, C6a.13 to C6a.15 and C6a.17 to C6a.21 are under §15b with the numbers they had. On the
 first page one pointer is changed. No claim, premise, limit or ruling is moved.*
+
+*26 December 2026: Part I read through once in its new order and its small faults put right (Tom: "yes, read Part I and fix
+the small faults"). Twenty-one paragraphs changed. The openings of §2, §3, §5 and §6 now name all their parts. Seven
+pointers are put right: the composition of ratios to §2, the scaling of a and b to §1, what no record tells to §11 (twice),
+a pull's faces to §13, the end of the passages laid on both sides of home, and a count of passages that was one short. In
+§5 "The cycle as a system" the symbols c₁ and the handover's double are said in words. Two lines of history left the body:
+"(Changes R1660.)" in §3, and in §6 "One look, and once round" the words R1814 put right, which SPN keeps.
+Four places that touch a claim were left as they stand and are listed for Tom in the state page ("Left for Tom", 4b). The
+first page is not changed. No claim, premise, limit or ruling is moved.*
