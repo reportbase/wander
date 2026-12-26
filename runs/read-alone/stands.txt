@@ -1,0 +1,21 @@
+1. A vantage anywhere, a line anywhere across its reads, and four reads each the last with one step t composed. In fractions:
+   3000 by chance. The four give the place on the line nearest the vantage and how far off the line it stands, the side left open: wrong in 0.
+   And every later step looks the same from there, past the end of the line too: not so in 0.
+
+2. Even steps and doublings have no such place.
+   Even 0 1 2 3: two lines straight across, which never cross: None
+   Doublings 1 2 4 8: rings of 2 and 4 round nought, one inside the other: None
+   The same doublings as shares, 2^k/(2^k + 8): the distance squared comes less than nothing: -1/4
+
+3. It goes with the line, and K does not.
+   Four edges seen from (0, 1), and the same four in a picture of the line: the one number True   the place told (Fraction(0, 1), Fraction(1, 1)) and (Fraction(2, 5), Fraction(16, 25))
+   Slid by 7 and made 3 times as large: (Fraction(7, 1), Fraction(9, 1)) which is slid by 7 and 3 times as far
+
+4. It is told as well as K is, and no better: put one of the four out by a billionth of a place, and the vantage is out by the share of its distance off the line that K is of itself.
+   K =  4, times what the edges are out by, in places: straight ahead 12.3 and 15.3   half way round 6.96 and 8.61   three quarters 5.64 and 6.8
+   K =  8, times what the edges are out by, in places: straight ahead 51.2 and 54.0   half way round 36.8 and 38.8   three quarters 28.0 and 29.5
+   K = 16, times what the edges are out by, in places: straight ahead 207.0 and 210.0   half way round 173.0 and 175.0   three quarters 142.0 and 144.0
+   K = 32, times what the edges are out by, in places: straight ahead 829.0 and 832.0   half way round 755.0 and 758.0   three quarters 672.0 and 674.0
+   K = 93, times what the edges are out by, in places: straight ahead 7.01e+3 and 7.01e+3   half way round 6.78e+3 and 6.78e+3   three quarters 6.48e+3 and 6.48e+3
+
+Classical: the places from which two lengths side by side on a line look alike (Apollonius).

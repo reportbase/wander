@@ -45,6 +45,7 @@ Smaller claims, in the order of the paper.
 | The derivation of the Cauchy from the thumb | §2 | Searched for and not found stated (`plans/far-end-twice.md`) |
 | That the peak picks the turn | §3, R1751 | Not searched |
 | Four edges in a row on a straight line tell a read's K, by 4/(3 − t²) | §3, C3.19 | Three searches (26 Dec), read as summaries: the pieces found (four lines' cross-ratio the same on any line), not that it tells K |
+| The four edges that tell a read's K tell its vantage's place too, all but the side of the line | §3, C3.21 | Two searches (26 Dec), read as summaries: the circle from which two lengths side by side look alike found (Apollonius), not the two crossed for a vantage |
 | One wording for what the reads do not hold, which of K and the size | §4 | A thin search |
 | A record as the quotient written and the remainder held | §4 | A thin search; the shape is an itinerary (symbolic dynamics) |
 | The finite-K criterion for the two routes and its band | §5, UNQ | Not searched |

@@ -1577,3 +1577,8 @@ named. C3.19 is new and one reference is added. The first page is not changed an
 showing the first and last items are joined at any N.", then, of the passage offered, "yes, add the passage and build the
 demo"). Where every step is the same and the last lands on the first, the step is a turn, at any N, and the N is counted
 from four edges by going on. C3.20 is new. The first page is not changed and nothing new is ruled.*
+
+*26 December 2026: "Four edges tell where the vantage stands" added to §3, after "Joined at any count" (Tom: "yes, add
+the vantage to section 3"). The four edges that tell K also tell the vantage's place, all but the side of the line,
+where two circles of Apollonius cross; what never comes home has none. It sizes nothing and is not the read's home.
+C3.21 is new. The first page is not changed and nothing new is ruled.*
