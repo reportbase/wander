@@ -4,9 +4,9 @@
 (7a540254). A Claude that had not seen the work read the first page and then §6 and §6a straight through. I read them too, though
 I had written two passages of §6, and neither saw the other's list first. Each point below was then checked in the paper, in the
 rulings or by calculation (`runs/section-6-cold/check.py`, its parts named in brackets). Line numbers are the paper's as it stood.
-**Nothing in the paper is changed yet.** One point is for Tom to settle, with a wording drafted. The other 24 are repairs.
+One point was for Tom to settle, with a wording drafted. The other 24 are repairs. All of it is done since ("What was done", below).
 
-## For Tom to settle (1)
+## For Tom to settle (1), ruled as R1885
 
 **T1. §6 "Sizes or none", 3418 and 3432; §3, 1307 (R1743, R1580).** Section 6 says the single vantage makes one declaration, "that
 the nexus, the stage's median, stands for where the thing read lies". The first page puts in four things and this is not among
@@ -74,3 +74,22 @@ The three bodies. The recovery and the sky figures, against their plans. The twe
 **Not checked:** the citations; that a thing was "not found" in a search; and the figures from measured data against the data.
 
 No repair moves a premise, and there is no new number (R1698).
+
+## What was done
+
+The same day (Tom, asked whether to make the 24 repairs and record the wording as a ruling too: "yes"). The wording is R1885, as it
+stands above. It is in §6 "Sizes or none" and §3 "Nothing picks a point". The physics paper (§1.3 and two more places), essays 2, 4,
+14 and 42, and the notes of `two-points.html`, `faces.html`, `levels.html` and `demos.html` had said the older thing and are put
+right.
+
+All 24 rows are repaired. Three are worth a word.
+
+- *Row 1, the sign.* The condition is given both ways, and the four places that end at either sign are in the text. The rule of
+  R1798 has the condition too.
+- *Row 14, a thumb of t.* Turned to the first page's way in §6a and §15b: relating is (s + u)/(1 − su/t²), the sums are t²a² + b²,
+  and the exact points of a thumb that is a fraction are at s = ±t. Worked again in fractions at t² = 2, 3, 4, 1/4 and 9/4, and the
+  sums multiply (500 cases). `runs/prime-share/thumbs.py` has the names the other way, one of b counted as t of a, and is left as
+  it was run. Its counts are the same.
+- *Row 23, after a jump.* Kept in §6 and said for a reader new to it, against the runs' own account in the physics paper.
+
+The rules of R1613 and R1674 have "every length" where they had amounts. No premise is moved, and there is no new number (R1698).

@@ -143,7 +143,7 @@ The two vantages part at the same place:
   h = 1/(1 + s), and its thumb, laid from home, ends at the corner, the stage's median (R1580, R1822). It reads the relation space, with the π-free
   part of geometry: a pivot and a picked point, slopes, the chord, tangent addition (R1600).
 - **The double vantage** (the DHV) gives h a size H and v a size V and declares them equal. It completes the relation
-  space into geometry held whole: a total 2H, a mean, the circle, π. Every amount is off by V*/H until a bridge
+  space into geometry held whole: a total 2H, a mean, the circle, π. Every length is off by V*/H until a bridge
   supplies the true size (R1613).
 
 Neither vantage is the thing it holds (R1642): the single vantage reads the relation space, the double vantage

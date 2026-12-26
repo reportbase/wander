@@ -309,16 +309,17 @@ It is exact only for the exact V, itself a limit: a real bridge knows V to a tol
 to its last digit, a kind to its scatter), and the classical formula holds to that precision. Physics' formulas with π
 in them stand where they are; this paper marks, where it matters, which bridge brought the V that lets π in.
 
-Before any bridge, each vantage stands on a declaration (*Reads and Writes*, R1577–R1580). The DHV declares V = H:
+Before any bridge, say what each vantage stands on (*Reads and Writes*, R1577–R1580, R1885). The DHV declares V = H:
 that declaration, not a measurement, makes the unit circle, and with it the angle, the trigonometric functions and π.
-The read declares nothing of V; it knows only its thumb, and declares that the thumb stands for where the thing read
-lies. That the thumb is the stage's median, one thumb halving every direction's heat in distance whatever H is, is a
-result of the exchange (R1718, R1743), and it lays the near field in proportion and the far field in ratios. Neither
-declaration is clean: V = H stands in for the other party's true breadth V\*, the median for wherever the thing read
-lies. A bridge is what replaces a declaration with an amount, to the bridge's precision: the distance the median stood
-in for, the breadth V = H stood in for. Only a completed shape held whole, its V and H both known, declares nothing;
-its size in a unit still needs a unit carried in. So a physics formula with an angle in it carries V = H inside it,
-and where a bridge has set V that declaration is replaced by the bridge's amount.
+The read declares nothing of V, and nothing beside what is put in for a read and a write. That its thumb is the stage's
+median, one thumb halving every direction's heat in distance whatever H is, is a result of the exchange (R1718), and it
+lays the near field in proportion and the far field in ratios. It does not stand for where the thing is: the middle of
+the place that was kept does. Neither vantage is clean: V = H stands in for the other party's true breadth V\*, and the
+middle of the kept place for wherever in it the thing lies. A bridge is what replaces these with an amount, to the
+bridge's precision: the distance the kept place stood in for, the breadth V = H stood in for. Only a completed shape
+held whole, its V and H both known, declares nothing; its size in a unit still needs a unit carried in. So a physics
+formula with an angle in it carries V = H inside it, and where a bridge has set V that declaration is replaced by the
+bridge's amount.
 
 Two inverses run through what follows, and they are kept apart (*Reads and Writes*, R1591–R1593). Calculus inverts
 operations: the derivative of ∫₀ˢ f is f(s) for every f, the fundamental theorem. The identities invert numbers: s ×
@@ -380,12 +381,12 @@ read costs is set by K and not by N, how many things there are. What is continuo
 **The read.** A read is taken from one standpoint, a *pivot*. It has that pivot and a picked point, nothing more
 (R1633), the point forced by the single vantage, nothing picking it (R1701, R1703): the gap between them is the thumb,
 the read's one 1; it picks no H (a picked H would imply a missing V) and holds no V. A reading is a direction met from
-the pivot, [h : v], h and v each a share of the thumb between 0 and 1, charted as the ratio v/h. Neither share can
-pass 1, so every relation turns over at one point, v = h, the *corner*, the one reading the reciprocal x ↦ 1/x leaves
-where it is. At one end is *home*, v/h = 0, the direction faced; at the other the *horizon*, [0 : 1], which no slope
-reaches and the pair does, in K equal steps (R1736). V, the other party's breadth, never enters a read: every reading
-is a ratio of the thumb's own shares. In V's place the read has its one declaration, that the thumb stands for where
-the thing read lies (R1578, R1743, §1.3).
+the pivot, [h : v], h and v each a share of the thumb between 0 and 1, charted as the ratio v/h. Neither share can pass
+1, so every relation turns over at one point, v = h, the *corner*, the one reading the reciprocal x ↦ 1/x leaves where
+it is. At one end is *home*, v/h = 0, the direction faced; at the other the *horizon*, [0 : 1], which no slope reaches
+and the pair does, in K equal steps (R1736). V, the other party's breadth, never enters a read: every reading is a ratio
+of the thumb's own shares. Nothing is put in V's place. What stands for where the thing is, is the middle of the place
+that was kept (R1885, §1.3).
 
 **The heat.** Turned uniformly, the thumb's readings follow the Cauchy law: on the relation space from h to v, normalized over the DHV's quarter turn, the density in v/h is
 (2/π)/(1 + (v/h)²), its median at the corner, its quartiles √2 − 1 and √2 + 1, and no mean, since the horizon carries a
@@ -3009,9 +3010,9 @@ V, declares them equal, and only there does the relation become the amounts this
 
 The two vantages on a and b (R1674, R1681). With N unknown, the SHV sizes neither relation and reads how a and b stand,
 the chord's a = 1/(1 + s), every value held in K slots, half the heat each side of the corner whatever N; the DHV gives
-a and b sizes and declares them equal, V = H, to get a whole: a total, scale, a mean and π, every amount off by V*/H
-until a bridge. That is the K and N relation spaces of §13.1 in one picture, and it says where V = H enters: only
-where the relation is turned into amounts, which is where this paper's bridges are needed.
+a and b sizes and declares them equal, V = H, to get a whole: a total, scale, a mean and π, every length off by V*/H
+until a bridge. That is the K and N relation spaces of §13.1 in one picture, and it says where V = H enters: only where
+the relation is turned into amounts, which is where this paper's bridges are needed.
 
 The thumb ends at the corner (R1677, R1822). In the SHV neither relation has a size, and the thumb is the gap from the
 pivot to the picked point, the read's unit. Laid from home it ends at the corner a = b, s = 1, the stage's median: no
@@ -3700,40 +3701,38 @@ value or receptor density in levels against the heat's sech u.
 
 *Searched a fifth time, 11 December: the thumb as the synthesis bridge* (Tom: "the question is how does a shape form,
 who synthesized it.", "it's the synthesis bridge how do multiple shv reads combine into shapes that can be held by the
-dhv", "right, but for the dhv to hold a shape, it must assume v = h. and for the shv to do anything, it must assign
-his thumb to h. you see the connection?", "has any said this so cleanly. the pieces, sure, but together as a
-mechanism", then "yes, run the search"). The reading searched for, ruled the same day as the central premise of the
-papers (R1631): one declaration does three jobs (since revised: the single vantage forces the point, and what it
-declares is that the point stands for where the thing read lies; only the DHV declares the point itself; R1703,
-R1743). A read's thumb, the gap from its pivot to the point picked (written H only by a writer, R1633), starts it (the
-median at the thumb, the corner, the cull); the thumb carried from pivot to pivot lets the pivots' sweeps set into one
-figure; and V = H, by which the DHV holds a figure, is the same declaration made for the other party and every pivot
-at once. The figure is then exact in thumbs, off from amounts by one factor, V*/H (R1613). Six searches, read as their
-summaries give them.
-- **Weyl's gauge of length (1918).** The nearest mechanism. In a purely infinitesimal geometry a unit of length must be
-  chosen at each point before any length is had; only ratios at a point carry content; a length connection carries the
-  unit to the neighbouring point, and lengths at distant points compare only along a path, path-independently only when
-  the length curvature vanishes; physics must not depend on the local choice, as a gauge system is as necessary as a
-  coordinate system. The local unit, its being chosen, its transport and the comparison along a chain are all there. Not
-  there: a reader, the unit as the median of what is read, the Cauchy, a corner, and the holding of a figure as the
-  same declaration. Weyl's purpose was a unified field; the scale gauge was set aside after 1929 for the phase.
-- **Free mobility (Helmholtz; the Helmholtz–Lie problem).** A geometry with figures that can be compared needs a rigid
-  body carried anywhere unchanged, read as a fact, a convention or a precondition of measurement: the thumb carried,
-  as the condition of holding a figure. No reader, no median, no Cauchy.
-- **Coordinative definitions (Reichenbach; Poincaré).** The unit of length is fixed by convention, which is what makes
-  an empirical choice of geometry possible; the unit is any observer's choice, made common for comparison. The
-  declaration without its mechanism: nothing on what the choice does for one reader or how views join.
-- **Monocular mapping (SLAM).** From directions alone a map is had only up to a similarity: seven freedoms, the rigid
-  six and one scale (Sim(3)); the scale is unobservable, must be carried from keyframe to keyframe, and drifts, so a
-  loop can come home at another scale (Strasdat, Montiel and Davison 2010; Engel, Schöps and Cremers 2014); it is fixed
-  by anchoring one distance. The carrying and the single factor, in engineering: the join of many views up to one
-  factor, its error, its fix. No unit tied to the reader's median, no Cauchy.
-- **Eye height as the unit (Sedgwick's horizon ratio; body-scaled perception).** The observer's own height is the
-  unit in which the ground's objects are sized: an object's height over eye height is read from where the horizon cuts
-  it, at any distance (Sedgwick 1973), and body-scaled work takes eye height, arm and hand as the units of perceived
-  space. The thumb as the reader's unit, in perception. No carrying between standpoints into one figure, no Cauchy.
-- **A unit at the median of a Cauchy.** Statistics has the median as the robust estimate of a Cauchy's location and
-  median-based scale estimates equivariant to units; no source ties an observer's unit to the median of what it reads.
+dhv", "right, but for the dhv to hold a shape, it must assume v = h. and for the shv to do anything, it must assign his
+thumb to h. you see the connection?", "has any said this so cleanly. the pieces, sure, but together as a mechanism",
+then "yes, run the search"). The reading searched for, ruled the same day as the central premise of the papers (R1631):
+one declaration does three jobs (since revised: the single vantage forces the point and declares nothing of it, and only
+the DHV declares, that the 1 is a length; R1703, R1766, R1885). A read's thumb, the gap from its pivot to the point
+picked (written H only by a writer, R1633), starts it (the median at the thumb, the corner, the cull); the thumb carried
+from pivot to pivot lets the pivots' sweeps set into one figure; and V = H, by which the DHV holds a figure, is the same
+declaration made for the other party and every pivot at once. The figure is then exact in thumbs, off from amounts by
+one factor, V*/H (R1613). Six searches, read as their summaries give them. - **Weyl's gauge of length (1918).** The
+nearest mechanism. In a purely infinitesimal geometry a unit of length must be chosen at each point before any length is
+had; only ratios at a point carry content; a length connection carries the unit to the neighbouring point, and lengths
+at distant points compare only along a path, path-independently only when the length curvature vanishes; physics must
+not depend on the local choice, as a gauge system is as necessary as a coordinate system. The local unit, its being
+chosen, its transport and the comparison along a chain are all there. Not there: a reader, the unit as the median of
+what is read, the Cauchy, a corner, and the holding of a figure as the same declaration. Weyl's purpose was a unified
+field; the scale gauge was set aside after 1929 for the phase. - **Free mobility (Helmholtz; the Helmholtz–Lie
+problem).** A geometry with figures that can be compared needs a rigid body carried anywhere unchanged, read as a fact,
+a convention or a precondition of measurement: the thumb carried, as the condition of holding a figure. No reader, no
+median, no Cauchy. - **Coordinative definitions (Reichenbach; Poincaré).** The unit of length is fixed by convention,
+which is what makes an empirical choice of geometry possible; the unit is any observer's choice, made common for
+comparison. The declaration without its mechanism: nothing on what the choice does for one reader or how views join. -
+**Monocular mapping (SLAM).** From directions alone a map is had only up to a similarity: seven freedoms, the rigid six
+and one scale (Sim(3)); the scale is unobservable, must be carried from keyframe to keyframe, and drifts, so a loop can
+come home at another scale (Strasdat, Montiel and Davison 2010; Engel, Schöps and Cremers 2014); it is fixed by
+anchoring one distance. The carrying and the single factor, in engineering: the join of many views up to one factor, its
+error, its fix. No unit tied to the reader's median, no Cauchy. - **Eye height as the unit (Sedgwick's horizon ratio;
+body-scaled perception).** The observer's own height is the unit in which the ground's objects are sized: an object's
+height over eye height is read from where the horizon cuts it, at any distance (Sedgwick 1973), and body-scaled work
+takes eye height, arm and hand as the units of perceived space. The thumb as the reader's unit, in perception. No
+carrying between standpoints into one figure, no Cauchy. - **A unit at the median of a Cauchy.** Statistics has the
+median as the robust estimate of a Cauchy's location and median-based scale estimates equivariant to units; no source
+ties an observer's unit to the median of what it reads.
 
 What the fifth search shows: each piece is stated, several well known. The local unit chosen and carried is Weyl's;
 the carried rigid unit as the condition of figures is Helmholtz's; the unit as convention is Poincaré's and

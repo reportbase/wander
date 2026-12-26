@@ -648,9 +648,10 @@ the section 5 repairs"): twenty-five places, all repaired, the figures behind th
 whole record's two uses, *freed*, and what "spread evenly over its place" means in each passage.*
 
 *`plans/section-6-cold.md`, `runs/section-6-cold/check.py` (26 Dec 2026, Tom, asked whether to read §6 and §6a cold: "yes"):
-the two vantages and the whole numbers read by a Claude new to them and by the one that wrote part of them. 24 repairs, none made
-yet, and one point for Tom, whether the single vantage declares anything beside what the first page puts in (R1743). One exact
-line lacks a condition: the join's crossings tell the sign only where the steps all go one way round, or each is under an eighth.*
+the two vantages and the whole numbers read by a Claude new to them and by the one that wrote part of them. 24 repairs, all made
+the same day, and one point for Tom, ruled as R1885 (Tom, of both: "yes"): the single vantage declares nothing beside what the first
+page puts in. One exact line lacked a condition: the join's crossings tell the sign only where the steps all go one way round, or
+each is under an eighth.*
 
 *`plans/two-atoms.md`, `runs/two-atoms/check.py` (25 Dec 2026, Tom: "yes, look up the two atoms"): whether two atoms on a
 crystal hop toward each other, for R1852's second way. By Knorr and others 2002, copper atoms on copper hop by whole

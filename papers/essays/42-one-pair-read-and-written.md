@@ -251,9 +251,9 @@ The two vantages part on one question: does the relation have sizes? The single 
 only at how they stand, from all a to all b; half of what it can hold falls where b is the less, half where it is the
 more, and the line between is the corner; none of that cares how much there is. The double vantage wants the whole, so
 it gives a a size, the thumb, and declares b the same size. Now there is a total, a middle, a circle, a mean, and π; and
-if b was really more than a thumb's worth, every amount it gives is off by the same factor, until something from outside
-tells it the true size. Neither is free of a guess: one lets the middle, where its thumb ends, stand for where the thing
-read lies (R1743), the other says that its thumb is a length (R1766).
+if b was really more than a thumb's worth, every length it gives is off by the same factor, until something from outside
+tells it the true size. Neither is free of a guess: one lets the middle of the place that was kept stand for where the
+thing is, which is put in with the write (R1885), the other says that its thumb is a length (R1766).
 
 Then Tom put the point in one line: "the geometry that creates is a cauchy destiny heat map.  which allows the read to
 be throttled to readers capacity, named K"; and, "yes.   point is N is never read, only  k." However much water there

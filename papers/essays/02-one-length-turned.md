@@ -514,7 +514,7 @@ times so many metres or the area as so many square metres, or say how large anot
 are amounts, and an amount needs a unit carried in. A read has every part of circular mathematics except the parts that state a
 size.
 
-### Two declarations, and the one case with none
+### One declaration, and the case with none
 
 Trigonometry begins with a declaration. A read holds the thumb and no V, so it has nothing to give a number to. The DHV's
 first act is to give V one, and the number it gives is H: it declares V equal to H. That declaration, and nothing a read
@@ -523,16 +523,16 @@ arctangent and π are all defined on that circle. With V declared anything else 
 read a stretched turn. The declaration is a convention, not a measurement: it sizes nothing, and a V measured later says
 only how far the drawn circle stands from the other party's true breadth.
 
-A read makes a declaration of its own, and it is not about V. It knows only its thumb, and declares the thumb the median:
-one thumb splits every direction's heat in distance in half, whatever H is. That one declaration lays both of the read's
-spaces, the near field in proportion and the far field in ratios (the fourth essay). So there are two declarations, one
-each: the DHV's of V = H, which gives the unit circle and trigonometry, and the read's of its median, which gives the near
-and far fields.
+A read declares nothing (R1885). It knows only its thumb, and that one thumb splits every direction's heat in distance
+in half, whatever H is, is a result of the exchange. It lays both of the read's spaces, the near field in proportion and
+the far field in ratios (the fourth essay). It does not say where the thing is. What stands for that is the middle of
+the place that was kept, which is put in with the write. So there is one declaration, the DHV's of V = H, which gives
+the unit circle and trigonometry.
 
-Neither is clean. Each stands in for something not known: the DHV's V = H for the other party's true breadth, the read's
-median for wherever the thing read actually lies. The one case that declares nothing is a completed shape held whole,
-an apple in the hand, turned, with V and H both known: its proportion is its own, had and not declared. Even then its
-size in metres needs a unit carried in.
+Neither vantage is clean. In each something stands in for what is not known: V = H for the other party's true breadth,
+the middle of the kept place for wherever in it the thing lies. The one whole that needs neither is a completed shape
+held whole, an apple in the hand, turned, with V and H both known: its proportion is its own, had and not declared. Even
+then its size in metres needs a unit carried in.
 
 ### Euler's formula, the dual hemispherical vantage's notation for the read's turn
 
