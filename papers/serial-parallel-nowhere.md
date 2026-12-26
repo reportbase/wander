@@ -15508,6 +15508,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   shifts b/a, what is there shifts a/b. Predicted: which worlds bring them home again (the line for what thins as the
   square of the road is ¼), that no such pull changes how four things stand, that no uneven one keeps K places alike, for a
   pair by a hand working and with three by Pries 2009, and that two things read together tell what is there with no beat.
+- **IVG run 1** (26 Dec 2026; Tom: "yes, run the invented gravity test"; `plans/ivg-plan.md`, `runs/ivg/`; no ruling, no new
+  number, R1698). G1, G2 and G3 held: which worlds bring two things home again; four things' cross-ratio the same at
+  16,000 checks in fractions; and no uneven pull, of 2,000 made up and ten pushed by a search, that keeps both the way
+  home and its middle, while with three every read missed home by 2πe·sin i. So in a world of these rules the stage has
+  no room for a gravity, and any unevenness is the play's. G4 was killed at one number of twelve: two things read
+  together with no beat known were told to 0.0265 where 0.039 was said, since over one road they miss together. With no
+  beat known they missed by a half to under a third of what one thing did. Made up, so no evidence about the world.
 - **The two ways to K** (26 Dec 2026; Tom: "yes, work out how the two ways to K stand"; `plans/k-two-ways.md`,
   `runs/k-two-ways/check.py`; no ruling yet, a passage for *Reads and Writes* §5 offered). R1870's K, the first at which the
   fisheye next to home is too small to matter, and the write's, places no wider than home's last step (R1862), are one rule

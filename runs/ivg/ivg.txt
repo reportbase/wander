@@ -1,0 +1,66 @@
+G1. HOW MUCH HAS TO BE THERE FOR A THING TO COME HOME
+   p = 0, g = 1.0: across             walked 1.5707963        worked out 1.5707963        off by 1.1e-09
+   p = 0, g = 1.0: home               walked 3.1415927        worked out 3.1415927        off by 1.1e-09
+   p = 0, g = 0.04: across            walked 7.8539816        worked out 7.8539816        off by 1.1e-09
+   p = 0, g = 0.04: home              walked 15.707963        worked out 15.707963        off by 1.1e-09
+   p = 1, g = 1.0: across             walked 3.5637494        worked out 3.5637501        off by 2.0e-07
+   p = 1, g = 1.0: home               walked 6.8744517        worked out 6.8744526        off by 1.3e-07
+   p = 1, g = 0.1: across             walked 17.4952          worked out 17.495202        off by 1.3e-07
+   p = 1, g = 0.1: home               walked 41.653724        worked out 41.653726        off by 4.1e-08
+   p = 1, g = 0.01: across            walked 148.1364         worked out 148.13642        off by 1.1e-07
+   p = 1, g = 0.01: home              walked 372.94411        worked out 372.94412        off by 2.2e-08
+   p = 2, g = 0.5: across             walked 111.3178         worked out 111.31778        off by 1.9e-07
+   p = 2, g = 0.5: home               walked 535.4918         worked out 535.49166        off by 2.6e-07
+   p = 2, g = 0.3: across             walked 192710.63        worked out 192710.19        off by 2.3e-06
+   p = 2, g = 0.3: home               walked 1263797.9        worked out 1263794.8        off by 2.5e-06
+   p = 2, g = 0.255: across           walked 2.7061946e+18    worked out 2.7060048e+18    off by 7.0e-05
+   p = 2, g = 0.255: home             walked 1.9734494e+19    worked out 1.9733106e+19    off by 7.0e-05
+   the line, 2% to either side of it (home, or never by a bound; and where the thing is when the walk stops)
+   p = 2    line 0.25000   over: home at u = 1.97345e+19  under: never, in the last of the K places at K = 2, 8, 32 and three scales: True
+   p = 2.5  line 1.64841   over: home at u = 1129.22      under: never, in the last of the K places at K = 2, 8, 32 and three scales: True
+   p = 3    line 3.67049   over: home at u = 298.09       under: never, in the last of the K places at K = 2, 8, 32 and three scales: True
+   p = 4    line 9.86960   over: home at u = 101.497      under: never, in the last of the K places at K = 2, 8, 32 and three scales: True
+   p = 5    line 18.95627  over: home at u = 59.2151      under: never, in the last of the K places at K = 2, 8, 32 and three scales: True
+   one lump, 2,000 in fractions: 1/D + 1/D' = G and home only if GD is over 1; wrong in 0
+   G1 HELD
+G2. WHAT NO SUCH GRAVITY CAN CHANGE
+   four things, 200 worlds of 40 lumps: the cross-ratio changed in 0 of 16,000; 13,499 comings home, out of turn 0
+   an even spread after 40 lumps: by its own home and thumb the eighths are off by at most 0.0e+00; by the stage's they hold [1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+   an even spread after 40 lumps: by its own home and thumb the eighths are off by at most 0.0e+00; by the stage's they hold [1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+   an even spread after 40 lumps: by its own home and thumb the eighths are off by at most 0.0e+00; by the stage's they hold [1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+   a pull that goes as the cube of the gap: two pairs with one b/a part by 3Gb², wrong in 0 of 200; four things' cross-ratio changed in 185 of 185
+   G2 HELD
+G3. CAN A GRAVITY HIDE IN THE STAGE?  a pair
+   the pull made to hide goes from 0.1057 to 2.6400, 25.0 times; from 400 homes, home after pi of road, off by at most 2.6e-09
+   what lies across is off half way by up to 0.4089 by f (worked out 0.4089), 0.3868 as road, 2.08 of the sixteen places at K = 8
+   a small wave, 2 to a round: what lies across is off by 0.33332 of its height (worked out 0.33333)
+   a small wave, 3 to a round: what lies across is off by 0.16666 of its height (worked out 0.16667)
+   a small wave, 4 to a round: what lies across is off by 0.13333 of its height (worked out 0.13333)
+   a small wave, 5 to a round: what lies across is off by 0.10000 of its height (worked out 0.10000)
+   2,000 made-up pulls uneven by 0.010 to 1.000: home after pi off by at most 1.3e-06; off half way over unevenness: least 0.0989, middle 0.1810, most 0.3333
+   of the 996 uneven by under 0.1 the least is 0.1000
+   ten of them pushed to show less: 0.0958, 0.0960, 0.0964, 0.0999, 0.1000, 0.1000, 0.1000, 0.1000, 0.1000, 0.1000; the least walked again by the two rules 0.0962, uneven by 1.000, home off by 2.4e-09
+   G3, a pair: HELD
+G3. CAN A GRAVITY HIDE IN THE STAGE?  a, b and c
+   e = 0.1   degrees a lap misses home by, at least theta: walked (worked out)  10: 6.2513 (6.2513), 30: 18.0000 (18.0000), 60: 31.1769 (31.1769), 80: 35.4531 (35.4531)
+   e = 0.02  degrees a lap misses home by, at least theta: walked (worked out)  10: 1.2503 (1.2503), 30: 3.6000 (3.6000), 60: 6.2354 (6.2354), 80: 7.0906 (7.0906)
+   e = -0.05 degrees a lap misses home by, at least theta: walked (worked out)  10: -3.1257 (-3.1257), 30: -9.0000 (-9.0000), 60: -15.5885 (-15.5885), 80: -17.7265 (-17.7265)
+   more at one place and less at its opposite, e = 0.1 and 0.3: a lap misses home by at most 8.0e-12
+   e = 0.1 even: squeeze 1.20000 at the place, 0.82645 at the rim, 1.20000 opposite; in all 4.000000000 pi
+   e = 0.1 odd : squeeze 1.20000 at the place, 1.00000 at the rim, 0.80000 opposite; in all 4.000000000 pi
+   e = 0.3 even: squeeze 1.60000 at the place, 0.59172 at the rim, 1.60000 opposite; in all 4.000000000 pi
+   e = 0.3 odd : squeeze 1.60000 at the place, 1.00000 at the rim, 0.40000 opposite; in all 4.000000000 pi
+   G3, a, b and c: HELD
+G4. WHAT A RECORD TELLS OF WHAT IS THERE, WITH A BEAT AND WITHOUT
+   miss, root mean square over all acts, five seeds of 20,000 acts: found (said before)
+   spread   one thing, beat known   one thing, not known    two things, not known   two over one   the loss over the move
+   0        0.0186 (0.0209) 0.89   0.0186 (0.0209) 0.89   0.0256 (0.0295) 0.87   1.38           0.0215
+            not predicted: of the lumps, 19% move the two against each other by over twice the miss; acts with no lump that do, 5.3%
+   0.25     0.0222 (0.0215) 1.03   0.0339 (0.0333) 1.02   0.0298 (0.0304) 0.98   0.88           0.0218
+            not predicted: of the lumps, 15% move the two against each other by over twice the miss; acts with no lump that do, 6.0%
+   0.5      0.0228 (0.0236) 0.97   0.0579 (0.0583) 0.99   0.0289 (0.0334) 0.86   0.50           0.0217
+            not predicted: of the lumps, 33% move the two against each other by over twice the miss; acts with no lump that do, 6.7%
+   0.75     0.0269 (0.0276) 0.97   0.0901 (0.0912) 0.99   0.0265 (0.0391) 0.68   0.29           0.0216
+            not predicted: of the lumps, 32% move the two against each other by over twice the miss; acts with no lump that do, 5.8%
+   the bound, half of the two places kept: broken 0 times
+   G4 KILLED: spread 0.75, two

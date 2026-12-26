@@ -5,14 +5,19 @@ fisheye, an eighth of the step's square for a small step. A share that stays put
 stops K, and a thing that holds still is then told no closer. Hits and misses (R1809) ask the same thing. Seven lines written
 first; two were killed on a number, K being whole, and are marked so. A passage for section 5 is offered there and not ruled.
 
-*`plans/ivg-plan.md`, an invented gravity played on the stage (26 Dec 2026, Tom: "we could invent our own physics, just some
-arbitrary rules, it should be possible, because it's the paint, not the stage."; "yes, write the plan for the invented
-gravity").* IVG, planned and not run. Two things let go together on a road: the gap is b, how much it opens for a step of
-road is a, empty road shifts b/a, and what is there shifts a/b. Four lines: how much has to be there for them to meet
-again; what no such pull can change; whether an uneven pull can hide in the K places (worked by hand, no; the line that
-could fail); and what a record tells of it with a beat, without one, and with a second thing in its place. The ring is the
-stage's and closes whatever is played; what may not come round is the thing. A made-up world is no evidence about the
-world, and the plan says so. It also found that the first page's "Left to physics" does not name when the next read comes.
+*`plans/ivg-plan.md`, `runs/ivg/ivg.py`, `after.py`, an invented gravity played on the stage (26 Dec 2026, Tom: "we
+could invent our own physics, just some arbitrary rules, it should be possible, because it's the paint, not the
+stage."; "yes, write the plan for the invented gravity"; "yes, run the invented gravity test").* IVG. Two things let
+go together on a road: the gap is b, how much it opens for a step of road is a, empty road shifts b/a, and what is
+there shifts a/b. Four lines: how much has to be there for them to meet again; what no such pull can change; whether
+an uneven pull can hide in the K places (worked by hand, no; the line that could fail); and what a record tells of it
+with a beat, without one, and with a second thing in its place. The ring is the stage's and closes whatever is played;
+what may not come round is the thing. A made-up world is no evidence about the world, and the plan says so. It also
+found that the first page's "Left to physics" does not name when the next read comes. Run 1 (the same day; `ivg.txt`,
+49 s, predictions first at 640394d9): three of the four lines held, the third among them, so no uneven pull was found
+that keeps the K places alike. The fourth was killed at one number of twelve: two things read together were told
+better than said, since over one road they miss together (`after.txt`). `shows(co)` gives how far what lies across is
+off half way for a made-up pull; `follow(th)` is the first page's write after any row of places.
 
 *`runs/read-alone/matters.py`, when the fisheye stops mattering (26 Dec 2026, Tom: "relation space does not give K. k is
 when the fish eye distortion is small enough not to matter.").* The check of R1870 (output `matters.txt`; §3 "K is when

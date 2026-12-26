@@ -198,3 +198,61 @@ a fixed way home and its middle half way, was not searched for.
 two rules alone and is held against the classical forms. G2 is in fractions. G3 walks the pair by the same two rules, and
 the straight ways by the surface's own equation. The plan is committed first and nothing above this line is changed
 after. No page, no data, and nothing in *Reads and Writes* changed by the plan.
+
+## Run 1, 26 December 2026
+
+`runs/ivg/ivg.py`, output `runs/ivg/ivg.txt`, 49 s. The plan was committed first (640394d9). The first form of the script
+took 68 s; its slow search was split into parts that run side by side, and it was run again with every number the same.
+**G1, G2 and G3 held. G4 was killed at one number of its twelve.**
+
+- *G1 held.* Every place at which a thing comes across or home is within 1 part in 10,000 of the classical one, from a
+  world filled evenly to one where home is 2 × 10¹⁹ of road away. For what thins out by p = 2, 2.5, 3, 4 and 5 a world 2%
+  over its line brings the two together again and one 2% under never does. A thing that never comes home ends in the last
+  of the K places. One lump, in fractions: 1/D + 1/D′ = G in all of 2,000.
+- *G2 held.* The cross-ratio of four things was the same fraction at all 16,000 checks, and 13,499 comings home were all
+  in turn. The even spread was walked in 3 of the 200 worlds, in whole numbers. Its eighths were exact by its own home
+  and thumb. By the stage's it had all gone into one eighth, so the paint was squeezed hard and the stage not at all. A
+  pull by the cube of the gap changed the cross-ratio in all of 185.
+- *G3 held, for a pair.* The pull made to hide, twenty-five times as strong at one place as at another, brought two
+  things home after π of road from each of 400 places, to 3 parts in 10⁹. What lies across was off half way by up to
+  0.4089, two of the sixteen places at K = 8. The four small waves showed as said. Of 2,000 made-up pulls the least that
+  showed was 0.099 of the unevenness, and 0.100 for the slight ones. The search got it down to 0.096, for one uneven by
+  1. So none was found that keeps both. The 1/20 that would have killed it is a line for five waves: a finer unevenness
+  shows less, as 1/(2n), which was said beforehand and is no way round the hand working.
+- *G3 held, for a, b and c.* Every read missed home by 2πe·sin i to four places in degrees. More at one place and less at
+  its opposite: every read came home, to 10⁻¹¹. The squeeze added over the surface was 4π for all four.
+- *G4 killed.* Eleven of the twelve numbers were within 15% of what was said. The twelfth, two things read together at a
+  spread of ¾, came to 0.0265 where 0.039 was said, so they were told better than they should have been. The bound was
+  never broken. With the beat not known, two things missed by half as much as one at a spread of ½, and by under a third
+  at ¾.
+
+| Spread | One thing, beat known | One thing, not known | Two things, not known |
+| --- | --- | --- | --- |
+| 0 | 0.0186 | 0.0186 | 0.0256 |
+| ¼ | 0.0222 | 0.0339 | 0.0298 |
+| ½ | 0.0228 | 0.0579 | 0.0289 |
+| ¾ | 0.0269 | 0.0901 | 0.0265 |
+
+*Why it was killed, seen after* (`runs/ivg/after.py`, `after.txt`). The number took the two things' misses to have nothing
+to do with each other. They have: both go over the same road. A short stretch of road makes the next places narrow, which
+brings the two homes to nearly the same spot in their two places, and they go on together until an edge falls between
+them. So on an uneven road their misses go together (0.57 and 0.65, where 1 is wholly and 0 not at all), and what they
+share drops out of how the two stand. With each thing on a road of its own the misses have nothing to do with each other,
+and the number comes to 0.0375, near the 0.039 said. The prediction was wrong and not the write.
+
+*Not predicted, and worth as little.* These lumps are small beside the places. One in seven to one in three moves the two
+against each other by over twice the miss, where 5% to 7% of acts with no lump do. A single lump is mostly not told.
+
+**What it says.**
+
+1. *The stage has no room for a gravity.* Where the K places are alike, K steps out and K home, what is there is even. An
+   uneven pull breaks that, for two members and for three. So gravity, in a world of these rules, is the play's.
+2. *The squeeze is what an even world does.* A world filled evenly plays the stage's own step, and its strength is only
+   the scale. An empty one never comes home.
+3. *A pair and three differ.* For a pair an uneven pull is uneven only against lengths of road. With a, b and c it shows
+   with no length at all.
+4. *When the next read comes* has to be put in, or a second thing read with the first stands in its place.
+
+All of it is worked out from rules we made up, and none of it is evidence about the world, about gravity, or for the
+stage. The pieces are classical. No new number (R1698), and no ruling. The hand working of G3 for a pair has still not
+been searched for.
