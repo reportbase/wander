@@ -1,0 +1,24 @@
+1. The dual vantage: three marks on a circle, with their lengths, give the curve's size, one over the radius, however fine the count. In fractions, squared:
+   3000 circles, places and steps by chance, a step from a half to a four-hundredth as a half-slope: wrong in 0.
+   And it closes because its bends add up. Each corner's bend from the marks, all of them together, in whole turns: 5 corners 1.0, 16 corners 1.0, 64 corners 1.0
+
+2. The single vantage, from where it stands: each place is the last with one step composed, so every one looks the same, at every K, K = 2 among them (stands.py, joined.py).
+
+3. The single vantage, on a line, no length known: what four edges in a row show is how far their one number stands over 4/3, the even one. It is t^2/(3 - t^2), t one step.
+   In fractions, 3000 by chance: wrong in 0.
+      K   four edges show   the quantization loss   one over the other   all 2K places' together   K steps got from it, home to across, over a quarter turn
+      2               0.5                 0.18943               2.6395                        2.0   1.0
+      3             0.125                0.088109               1.4187                       0.75   1.0
+      4           0.06066                0.050359               1.2046                    0.48528   1.0
+      8          0.013365                0.012785               1.0454                    0.21384   1.0
+     16          0.003244               0.0032086                1.011                    0.10381   1.0
+     32        0.00080513              0.00080293               1.0027                   0.051528   1.0
+     64        0.00020092              0.00020078               1.0007                   0.025718   1.0
+   1000         8.2247e-7               8.2247e-7                  1.0                  0.0016449   1.0
+   For a fine read both are x^2/3, x = pi/2K, which is pi^2/(12 K^2). Their next parts: 0.333333 and -0.0444444 of x^4.
+
+4. Never nothing: t^2/(3 - t^2) is nought only where t is, and one of the K steps from home to across never is. Even steps show nought, and never come home (joined.py).
+
+5. The whole line swells as much at every K: a place half way round to the horizon over the one straight ahead, K = 4, 16, 64, 1000: 2.08239, 2.00484, 2.0003, 2.0
+
+Classical: the curve of three points (Menger), the bends of a closed figure adding to a whole turn, and that a number of four near points feels a change only by the square of the step (the Schwarzian).
