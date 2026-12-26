@@ -13,6 +13,11 @@ a place preferred: no such law
 a wave of 8: no such law
    the names swapped change nothing: True;  half the weight at the nexus: True;  steps that take any place on to any other: False
    densest at the centre from every centre: False;  on past the last place, only the names change: False;  the relation's K places weigh alike, K = 2 to 32, at: 2, 4, 8
+the relation: a turn by one K-th of the way keeps the law, K = 2 to 32, at: every one
+two buckets: a turn by one K-th of the way keeps the law, K = 2 to 32, at: none
+a name preferred: a turn by one K-th of the way keeps the law, K = 2 to 32, at: none
+a place preferred: a turn by one K-th of the way keeps the law, K = 2 to 32, at: none
+a wave of 8: a turn by one K-th of the way keeps the law, K = 2 to 32, at: 2, 4
 two buckets: at no other K to 5000 does the first place weigh 1/K: True
 a name preferred: at no other K to 5000 does the first place weigh 1/K: True
 a place preferred: at no other K to 5000 does the first place weigh 1/K: True

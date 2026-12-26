@@ -15,7 +15,8 @@ print(f"{'n':>7} {'entropy 2^H':>12} {'one sd apart':>13} {'75% choice':>11}")
 for n in (16, 64, 256, 1024, 4096, 16384):
     ent = 2 ** H(n) / sqrt(n)
     sd = pi                    # the split's spread is sqrt(n)/2 over a step of the turn; slots one sd apart: pi*sqrt(n)
-    ch = pi / (2 * sqrt(2) * z75)   # a 75% two-way choice needs a step of 2*sqrt(2)*z75/sqrt(n) = 1.908/sqrt(n)
+    ch = pi / (sqrt(2) * z75)       # a 75% two-way choice needs a step of the turn of z75/sqrt(2n), sqrt(2)*z75 = 0.954 of the spread
+    # (put right 26 Dec 2026: it had 2*sqrt(2)*z75/sqrt(n) = 1.908/sqrt(n), KMS's step in ln of the ratio, which is twice the turn's)
     print(f"{n:>7} {ent:>12.4f} {sd:>13.4f} {ch:>11.4f}")
-print(f"limits: sqrt(pi e / 2) = {sqrt(pi*e/2):.4f}, pi = {pi:.4f}, pi / (2 sqrt 2 z_0.75) = {pi/(2*sqrt(2)*z75):.4f}")
-print(f"the 75% step constant 2 sqrt(2) z_0.75 = {2*sqrt(2)*z75:.4f} (kms-plan.md: 1.908)")
+print(f"limits: sqrt(pi e / 2) = {sqrt(pi*e/2):.4f}, pi = {pi:.4f}, pi / (sqrt 2 z_0.75) = {pi/(sqrt(2)*z75):.4f}")
+print(f"the 75% step in ln of the ratio, 2 sqrt(2) z_0.75 = {2*sqrt(2)*z75:.4f} (kms-plan.md: 1.908), in turns half of it")

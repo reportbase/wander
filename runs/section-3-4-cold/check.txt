@@ -1,0 +1,17 @@
+1. two counts of n parts, a slot of the turn apart about the nexus: how often the larger count is the right one
+   n = 256: K = 1.65 sqrt n right 0.9113, K = 3.14 sqrt n right 0.7602, K = 3.29 sqrt n right 0.7499
+   n = 1024: K = 1.65 sqrt n right 0.9113, K = 3.14 sqrt n right 0.7602, K = 3.29 sqrt n right 0.7500
+   n = 4096: K = 1.65 sqrt n right 0.9113, K = 3.14 sqrt n right 0.7602, K = 3.29 sqrt n right 0.7500
+   three times in four at K = 3.2935 sqrt n, which is pi/(sqrt 2 z_0.75); the 1.6468 given before is half of it
+2. the wave of 8 laid on the law, 1 + cos(16x)/2: the turns by one K-th of the way that keep it
+   K = 2 to 64, at: [2, 4] ; a whole quarter turn keeps it: True
+3. m lumped parts read at their own K: how often the whole falls in another slot
+   K = 8: m = 2: 0.50, m = 3: 0.33, m = 4: 0.55, m = 5: 0.45, m = 6: 0.58, m = 7: 0.52, m = 8: 0.62, m = 9: 0.57, m = 16: 0.70, m = 64: 0.83
+   K = 64: m = 2: 0.50, m = 3: 0.33, m = 4: 0.55, m = 5: 0.45, m = 6: 0.58, m = 7: 0.52, m = 8: 0.62, m = 9: 0.57, m = 16: 0.70, m = 64: 0.84
+4. an array of N on a bar K buttons wide, laid by tangents: the spacing at the bar's ends over the middle's, 1 + (pi K/2N)^2
+   K = 21, N = 22: 3.2482
+   K = 21, N = 1000: 1.0011
+5. K = log2 n: n times the loss, n = 1000000: 2069, n = 1048576: 2154
+6. the stage's halves under 2/(1 + s)^3: shares 3/4 and 1/4, so 0.811 of a bit; the paint's own halves, 1
+7. the Cauchy per unit of the chord: 1 at home, 2.0 at the nexus; per unit of s: 1 at home, 0.5 at the nexus
+8. slots slid by a relation t of j K-ths of the way land on slots; t composed K times is j quarter turns, so home or the horizon, both met: ['home', 'the horizon']

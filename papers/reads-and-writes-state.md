@@ -52,7 +52,8 @@ Before taking a number, check it is free: `grep -c '\*\*R1234\*\*' papers/serial
 - **What it is.** Part I (§1 to §6a) is relation space and the core ideas (R1683); Part II is geometry, a and b
   completed; Part III is a and b in other stuff, with the runs on measured data. The world-of-cycles hypothesis is a
   separate one (R1745), stated in §15. What in the world does a part of the write is §15a,
-  and the measured swings are in §15, both moved there from §5 on 26 Dec 2026. The primes are §15b, moved the same day from
+  and the measured swings are in §15, both moved there from §5 on 26 Dec 2026, as the depths a cycle settles at on measured
+  streams were from §4. The primes are §15b, moved the same day from
   §6a, which keeps what the whole numbers say of K, the four exact points, the sign and what the primes changed.
 - **Its claims and their searches** are on one page, `plans/assembly-claims.md`. Add a new "not found" there when it is
   recorded, with its search, in the paper's own words for depth.
@@ -180,6 +181,10 @@ Held, not ruled:
 4a. The words used two ways in Part I are all ruled (R1820 to R1823, R1825), and Parts II and III use them so.
    "Mechanism" has two uses, both named where they stand: the read's, which the Cauchy is, said as a weight (R1878),
    and §5a's, which drives a thumb (R1756).
+4b. Four places where two rulings disagree, found when §3 and §4 were read cold, a wording drafted for each and none ruled
+   (`plans/section-3-4-cold.md`): whether a read is the density map or is laid on it (R1540, R1707); whether a write moves
+   home to the nexus or to the middle of the kept place (R1822, R1847); one K to a threshold, and a band of several counts
+   (R1876, R1812); and "thing", which is a write and is also what a write is kept of (R1679, R1847).
 
 ## Open questions
 

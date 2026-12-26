@@ -33,6 +33,9 @@ for n, w in LAW.items():
     print(f"{n}: {law}\n   the names swapped change nothing: {names};  half the weight at the nexus: {half};  steps that take any place on to any other: {steps}")
     print(f"   densest at the centre from every centre: {peak};  on past the last place, only the names change: {only};  the relation's K places weigh alike, K = 2 to 32, at: "
           + ("every one" if len(level) == 31 else ", ".join(map(str, level)) or "none"))
+for n, w in LAW.items():
+    keep = [K for K in range(2, 33) if zero(w.subs(x, x + sp.pi/(2*K)) - w)]
+    print(f"{n}: a turn by one K-th of the way keeps the law, K = 2 to 32, at: " + ("every one" if len(keep) == 31 else ", ".join(map(str, keep)) or "none"))
 # past K = 32 by the first place alone: for every K to 5000 but those named above, it does not weigh 1/K
 from math import tan, sin, cos, atan, pi
 F = {'two buckets': lambda v: sin(v)/(sin(v) + cos(v)), 'a name preferred': lambda v: atan(tan(v)/2)/(pi/2),
