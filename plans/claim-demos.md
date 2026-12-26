@@ -26,7 +26,7 @@ holds: title, controls and figures, no text.
 | **Put in 3.** The write: a place kept, home gone to its middle, the next places no wider than that step | `follow.html`; `no-end.html` for a slider | yes: the places twice as wide as the step; K held |
 | **Put in 4.** The 1 is a length | `read-back.html` | yes: the length not given, or given wrong; the two moved without the drawing |
 | What lies across; any two reads cross in one place | `reads-cross.html` | yes: none negative, the triangle alone |
-| No place is preferred | `any-centre.html` | yes: one place given more of the weight than the rest. The two buckets do not break it, though this row said so at first: they look the same from every centre too (§3), and break the density |
+| No place is preferred | `any-centre.html` | yes: one place given more of the weight than the rest. The two buckets do not break it, though this row said so at first: they look the same from every centre too (§3), and break the density. The cut on `join.html` breaks it as well, since a cut ring has a first place and a last |
 | No member is preferred, and neither has a size | `tipping.html`, `plank.html`, both sides made ten times as large | yes, on `tipping.html`: one a counted as two b |
 | The nexus | `plank.html`: gravity finds it, or two gases do | yes: what acts on both acting twice as hard on a |
 | Mixture | `two-swings.html` | yes |
@@ -35,6 +35,8 @@ holds: title, controls and figures, no text.
 | The bit | `swing-byte.html` | yes: the same wait every time; home off the middle |
 | The quantization loss | `steps-to-come.html` (`nested-levels.html` and `snap-path.html` use it) | yes: places not cut in the middle |
 | The rest is paint | `join.html`, `k-chord.html`, `compare.html`: the paint swapped, the places the same | the claim is that nothing breaks |
+
+Which other claims each of five breaks takes with it, and which it leaves: `runs/read-alone/breaks.py`, made for essay 69. No break takes one claim alone, and the nexus stands in four of the five.
 
 Off the first page, but hard to follow from the words (added 25 December, Tom: "continue making demos for the harder to understand claims and
 concepts of the papers."):

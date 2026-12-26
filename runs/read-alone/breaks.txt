@@ -1,0 +1,17 @@
+the relation: 1/(1 + 0 s + 1 s^2)
+   the names swapped change nothing: True;  half the weight at the nexus: True;  steps that take any place on to any other: True
+   densest at the centre from every centre: True;  on past the last place, only the names change: True;  the relation's K places weigh alike, K = 2 to 32, at: every one
+two buckets: 1/(1 + 2 s + 1 s^2)
+   the names swapped change nothing: True;  half the weight at the nexus: True;  steps that take any place on to any other: True
+   densest at the centre from every centre: False;  on past the last place, only the names change: False;  the relation's K places weigh alike, K = 2 to 32, at: 2
+a name preferred: 1/(1 + 0 s + 1/4 s^2)
+   the names swapped change nothing: False;  half the weight at the nexus: False;  steps that take any place on to any other: True
+   densest at the centre from every centre: True;  on past the last place, only the names change: False;  the relation's K places weigh alike, K = 2 to 32, at: none
+a place preferred: no such law
+   the names swapped change nothing: True;  half the weight at the nexus: True;  steps that take any place on to any other: False
+   densest at the centre from every centre: False;  on past the last place, only the names change: False;  the relation's K places weigh alike, K = 2 to 32, at: 2
+a wave of 8: no such law
+   the names swapped change nothing: True;  half the weight at the nexus: True;  steps that take any place on to any other: False
+   densest at the centre from every centre: False;  on past the last place, only the names change: False;  the relation's K places weigh alike, K = 2 to 32, at: 2, 4, 8
+the join cut: the relation's law, so the names, the nexus and the K places at every K stand as they were; but the first place has none before it and the
+   last none after, so the steps stop at the ends, a centre there has one side, and nothing goes on past the last place
