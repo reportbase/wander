@@ -647,6 +647,12 @@ quite f²M/12 is put right (`runs/section-5-cold/second.py`). Read cold a third 
 the section 5 repairs"): twenty-five places, all repaired, the figures behind them in `runs/section-5-cold/third.py`; among them the
 whole record's two uses, *freed*, and what "spread evenly over its place" means in each passage.*
 
+*`plans/section-1-5a-cold.md`, `runs/section-1-5a-cold/check.py` (26 Dec 2026, Tom, asked whether to read §1 and §5a cold:
+"yes"): the definition and the mechanism read by a Claude new to them and by the one that keeps the paper. 32 repairs, none
+made yet, and one point for Tom, whether the beam sets the next read (R1654) or, as later rulings have it, only drives the
+thumb. One exact line lacks a condition: two things pushing on what divides them level it at the share only where each push
+goes as its amount and once as its room.*
+
 *`plans/section-6-cold.md`, `runs/section-6-cold/check.py` (26 Dec 2026, Tom, asked whether to read §6 and §6a cold: "yes"):
 the two vantages and the whole numbers read by a Claude new to them and by the one that wrote part of them. 24 repairs, all made
 the same day, and one point for Tom, ruled as R1885 (Tom, of both: "yes"): the single vantage declares nothing beside what the first
