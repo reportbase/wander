@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The fisheye next to home</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 5, "The two ways to K are one",
+   and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --even: #eceef2; --odd: #cdd2da;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --a: #2a5cff; --b: #ff3228;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --even: #252932; --odd: #414855;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --a: #5b82ff; --b: #ff5a50; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --even: #252932; --odd: #414855;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --a: #5b82ff; --b: #ff5a50; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 1000px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl b { font-weight: 600; font-size: 13px; letter-spacing: 0; color: var(--fg); margin-left: 4px; font-variant-numeric: tabular-nums; }
+.ctl > span { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; }
+.seg button:hover { border-color: var(--line); }
+.seg button:disabled { opacity: 0.45; cursor: default; }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:focus-visible, .about:focus-visible, .range:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.range { width: 150px; height: 33px; margin: 0; accent-color: var(--on); cursor: pointer; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; min-width: 0; overflow: hidden; }
+svg { display: block; width: 100%; user-select: none; -webkit-user-select: none; touch-action: pan-y; -webkit-tap-highlight-color: transparent; }
+svg * { pointer-events: none; }
+svg:focus-visible { outline: 2px solid var(--fg); outline-offset: -3px; border-radius: 12px; }
+#look, #counts { cursor: ew-resize; }
+.controls { gap: 16px 24px; }
+/* on a narrow screen the look comes first, then the controls, then the counts */
+@media (max-width: 760px) { body { padding-top: 14px; } main { gap: 12px; } h1 { font-size: 24px; } .figure { border-radius: 10px; }
+  #cardLook { order: 1; } .controls { order: 2; gap: 12px 18px; } #cardCounts { order: 3; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>The fisheye next to home</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="ctl"><span id="lm">What is too small to matter</span><div class="seg" id="segM" role="group" aria-labelledby="lm">
+      <button type="button" data-m="step">Home’s last step says</button><button type="button" data-m="put">Stays put</button></div></div>
+    <div class="ctl"><span id="lr">Reads, K <b id="oK">2</b></span><div class="seg" role="group" aria-labelledby="lr">
+      <button type="button" id="bPlay">Go on</button><button type="button" id="bOne">One read</button><button type="button" id="bJump">The thing jumps</button></div></div>
+    <div class="ctl"><span id="ls">Home’s last step</span><input class="range" id="rStep" type="range" min="0" max="1000" step="1" aria-labelledby="ls"></div>
+    <div class="ctl"><span id="lt">Too small to matter</span><input class="range" id="rLine" type="range" min="0" max="1000" step="1" aria-labelledby="lt"></div>
+  </div>
+
+  <div class="figure" id="cardLook"><svg id="look" tabindex="0" role="slider" aria-valuemin="0" aria-valuemax="1000" aria-label="A straight line with home in the middle and the read’s places along it, and under it the places next to home, larger, with home’s last step above them. Each is cut into two halves alike in weight; what the outer half has over the inner is dark. Arrow keys change home’s last step"></svg></div>
+  <div class="figure" id="cardCounts"><svg id="counts" tabindex="0" role="slider" aria-valuemin="0" aria-valuemax="1000" aria-label="Every count from 2 up, and how much fisheye it has next to home, by doublings. The line is what is too small to matter: what is over it is dark, and K is the first count with none over it. Arrow keys move the line, which then stays put"></svg></div>
+</main>
+
+<script src="divider.js"></script>
+<script>
+(function () {
+  'use strict';
+  // THE FISHEYE NEXT TO HOME (26 Dec 2026, Tom, asked whether to build a page of the ruling that the two ways to K are one: "yes, build the fisheye page";
+  // Reads and Writes section 3, "K is when the fisheye stops mattering", R1870, and section 5, "The two ways to K are one", R1871).
+  //
+  // A read's K is the first count at which the fisheye in the place next to home is too small to matter.  That leaves open what matters, and the write says it:
+  // no more than the fisheye across the step home has just taken.  So there is one rule here, first(), and two things to hold it against: the step's own fisheye, or a
+  // line that stays put.  Held against the step, K goes on growing for a thing that holds still.  Held against a line that stays put, K stops, and home goes to
+  // and fro about the thing by half a place and comes no closer.
+  //
+  // The fisheye is how much wider the outer half of a place is than the inner, the two alike in weight, less 1: what is drawn dark.  It is said of the place next to
+  // home and of no other.  Along the whole line the places swell as much at every K, and the upper line shows that: a larger K only cuts it finer.
+  // The lower part of the first figure is that line looked at closer, and nothing in it is stretched.
+  //
+  // Places are counted right round, 1 the whole way, so a place is 1/2K, and a place p along from home is drawn on the line at S(p).  That is the drawing's.
+  var R = 3.3, PR = Math.atan(R) / Math.PI, FULL = 1024, MOST = Math.pow(2, 24), DMIN = 1 / 2048, DMAX = 0.42, LMIN = 1.2e-6, LMAX = 0.42;
+  var $ = function (id) { return document.getElementById(id); }, f1 = function (x) { return x.toFixed(2); };
+  var S = function (p) { return Math.tan(Math.PI * p); }, S2 = function (p) { return p >= 0.5 ? 1e9 : p <= -0.5 ? -1e9 : S(p); };
+  var eye = function (p) { var s = S(p); return s * s / (1 + Math.sqrt(1 + s * s)); };                        // the outer half over the inner, less 1
+  var lg = Math.log2, q = new URLSearchParams(location.search), num = function (k, d) { var v = parseFloat(q.get(k)); return isFinite(v) ? v : d; };
+  var clamp = function (x, a, b) { return Math.max(a, Math.min(b, x)); }, ease = function (t) { t = clamp(t, 0, 1); return t * t * (3 - 2 * t); };
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // ── THE RULE ──  the first count at which the fisheye next to home is no more than what matters
+  function first(line) { var ok = function (K) { return eye(1 / (2 * K)) <= line * (1 + 1e-9); }, hi = 2, lo;
+    while (!ok(hi) && hi < MOST) hi *= 2; if (hi === 2) return 2; lo = hi / 2; while (hi - lo > 1) { var m = (lo + hi) / 2 | 0; if (ok(m)) hi = m; else lo = m; } return hi; }
+
+  // how: what says what matters; line: where it stays when it stays put; step: home's last, + when home went to the right; x: from home to the thing
+  var st = { how: 'step', line: 0.01, step: 0.25, x: 0.17, K: 2, on: !calm };
+  if (q.has('line')) { st.how = 'put'; st.line = clamp(num('line', 0.01), LMIN, LMAX); }
+  if (q.has('step')) st.step = clamp(num('step', 0.25), DMIN, DMAX);
+  if (q.has('go')) st.on = q.get('go') !== '0';
+  function matters() { return st.how === 'step' ? eye(Math.abs(st.step)) : st.line; }
+  function keep() { st.K = first(matters()); var w = 1 / (2 * st.K); if (Math.abs(st.x) > w) st.x = (st.x < 0 ? -1 : 1) * w * (0.15 + 0.7 * Math.random()); }
+
+  // ── ONE READ ──  the place the thing is in is kept, home goes to its middle, and that step says the next K, or the line does
+  var go = null, went = 0;
+  function read(x1) { var x = x1 == null ? st.x : x1, w = 1 / (2 * st.K), j = Math.floor(x / w), step = (j + 0.5) * w;
+    var was = { K: st.K, step: st.step, x: st.x, x1: x, j: j, line: matters(), G: reach(st.K, st.step) };
+    st.step = step; st.x = x - step + (Math.random() - 0.5) * w * Math.pow(2, -30); st.K = first(matters());   // the thing's place has no last digit, and a number here has
+    was.G1 = reach(st.K, st.step); was.line1 = matters(); went++; go = calm ? null : { was: was, t0: performance.now() }; }
+  function jump() { read((Math.random() < 0.5 ? -1 : 1) * (0.2 + 0.2 * Math.random())); went = 0; }
+
+  // ── THE DRAWING ──
+  var look = $('look'), counts = $('counts'), W = 0, H = 0, H2 = 0, c = function (v) { return 'var(--' + v + ')'; };
+  function reach(K, step) { var t = S(1 / (2 * K)); return 1.14 * Math.max(t, Math.min(S(Math.abs(step)), 2.4 * t)); }            // how far out the closer look goes
+  var rect = function (a, b, y, h, fill, more) { return '<rect x="' + f1(Math.min(a, b)) + '" y="' + f1(y) + '" width="' + f1(Math.abs(b - a)) + '" height="' + f1(h) + '" fill="' + fill + '"' + (more || '') + '/>'; };
+  var line = function (d, col, w, more) { return '<path d="' + d + '" fill="none" stroke="' + col + '" stroke-width="' + w + '"' + (more || '') + '/>'; };
+  // a stretch of the line in its two halves alike in weight, from a by m to b, a the end next to home; the inner half laid once more past the middle, and what is over, dark
+  function halves(X, a, m, b, y, h, show) { var x0 = X(a), x1 = X(m), x2 = X(b), over = x1 + (x1 - x0), o = '';
+    o += rect(x0, x1, y, h, c('even')) + rect(x1, x2, y, h, c('odd'));
+    if (Math.abs(x2 - x1) > Math.abs(x1 - x0)) o += rect(over, x2, y, h, c('fg'));
+    o += line('M' + f1(x1) + ' ' + f1(y) + 'v' + h, c('panel'), 2) + rect(x0, x2, y, h, 'none', ' stroke="' + c('line') + '" stroke-width="1.2"');
+    return show < 1 ? '<g opacity="' + f1(show) + '">' + o + '</g>' : o; }
+  function home(x, y, solid) { return '<path d="M' + f1(x) + ' ' + f1(y) + 'l7 11h-14Z" fill="' + (solid ? c('fg') : c('panel')) + '" stroke="' + c('fg') + '" stroke-width="1.6" stroke-linejoin="round"/>'; }
+  var dot = function (x, y) { return '<circle cx="' + f1(x) + '" cy="' + f1(y) + '" r="5.5" fill="' + c('fg') + '" stroke="' + c('panel') + '" stroke-width="2"/>'; };
+
+  // the K places along the whole line, as seen from h
+  function strip(X, K, h, y, tall, show) { if (show <= 0) return ''; var o = '', w = 1 / (2 * K), a = X(-R), b = X(R);
+    if (K <= 1500) { var j0 = Math.floor((h - PR) / w), j1 = Math.ceil((h + PR) / w); for (var j = j0; j < j1; j++) if (j & 1) { var l = clamp(X(clamp(S2(j * w - h), -R, R)), a, b), r = clamp(X(clamp(S2((j + 1) * w - h), -R, R)), a, b); o += 'M' + f1(l) + ' ' + y + 'H' + f1(r) + 'v' + tall + 'H' + f1(l) + 'Z'; } }
+    return rect(a, b, y, tall, c('even'), ' opacity="' + f1(show) + '"') + (o ? '<path d="' + o + '" fill="' + c('odd') + '" opacity="' + f1(show) + '"/>' : rect(a, b, y, tall, c('odd'), ' opacity="' + f1(show / 2) + '"')); }
+
+  function drawLook(t) {
+    var w = go && go.was, K = st.K, o = [], pad = 14, mid = W / 2;
+    var kept = w ? ease(t / 0.2) : 0, move = w ? ease((t - 0.2) / 0.42) : 1, come = w ? ease((t - 0.66) / 0.34) : 1;
+    var h = w ? (w.j + 0.5) / (2 * w.K) * move : 0;                                        // how far home has gone, of this read's step
+    var G = w ? Math.exp(Math.log(w.G) + (Math.log(w.G1) - Math.log(w.G)) * (w.j === 0 || w.j === -1 ? come : ease((t - 0.2) / 0.8))) : reach(K, st.step);
+    var u = (W - 2 * pad) / 2, X = function (s) { return mid + s / R * u; }, Z = function (s) { return mid + s / G * u; };
+    var narrow = W < 520, y0 = narrow ? 38 : 44, tall = narrow ? 22 : 26, top = y0 + tall + (narrow ? 40 : 46), yS = top + 20, hS = narrow ? 34 : 42, yP = yS + hS + 14, hP = narrow ? 64 : 84;
+    var step = w && come < 1 ? null : st.step, thing = w ? w.x + (w.x1 - w.x) * kept - h : st.x;
+    // the whole line, and the part of it that is looked at closer
+    if (w) o.push(strip(X, w.K, h, y0, tall, 1 - come));
+    o.push(strip(X, K, 0, y0, tall, w ? come : 1));
+    [-0.25, 0.25].forEach(function (p) { var s = S2(p - h); if (Math.abs(s) < R) o.push(DIVIDER.nexus(X(s), y0 + tall / 2, 6)); });
+    var gl = Math.min(G, R);
+    o.push('<path d="M' + f1(X(-gl)) + ' ' + (y0 + tall + 3) + 'L' + f1(Z(-gl)) + ' ' + top + 'H' + f1(Z(gl)) + 'L' + f1(X(gl)) + ' ' + (y0 + tall + 3) + 'Z" fill="' + c('even') + '" opacity=".6"/>', line('M' + f1(X(-gl)) + ' ' + (y0 + tall + 3) + 'H' + f1(X(gl)), c('fg'), 2));
+    // home's step, above the whole line and above the places looked at closer, from the old home to home
+    var old = step == null ? -h : -step, os = S2(old);
+    if (Math.abs(os) > 0) { var ox = clamp(X(os), 4, W - 4); o.push(line('M' + f1(ox) + ' ' + (y0 - 12) + 'H' + f1(mid), c('fg'), 3), home(ox, y0 - 17, false)); }
+    o.push(home(mid, y0 - 17, true)); if (Math.abs(S2(thing)) < R) o.push(dot(X(S2(thing)), y0 + tall / 2));
+    var clip = '<clipPath id="near"><rect x="' + pad + '" y="' + top + '" width="' + (W - 2 * pad) + '" height="' + (H - top) + '"/></clipPath>'; o.push(clip, '<g clip-path="url(#near)">');
+    if (Math.abs(os) > 0) { var m = old / 2; o.push(halves(Z, 0, S2(m), clamp(os, -9 * G, 9 * G), yS, hS, 1), line('M' + f1(Z(clamp(os, -9 * G, 9 * G))) + ' ' + yS + 'v' + (hP + hS + 14), c('line'), 1, ' stroke-dasharray="3 4"')); }
+    // the two places next to home, and what is seen of the next ones out
+    function places(k, back, show, keepJ) { if (show <= 0) return; var v = 1 / (2 * k), g = [];
+      var at = Math.floor(back / v), far = function (p) { return p <= -0.5 || p >= 0.5 ? (p < 0 ? -9 : 9) * G : clamp(S2(p), -9 * G, 9 * G); };
+      for (var j = at - 3; j <= at + 3; j++) { if (j === 0 || j === -1 || j === keepJ) continue; var a = far(j * v - back), b = far((j + 1) * v - back);
+        if (Math.min(Math.abs(a), Math.abs(b)) < G) g.push(rect(Z(a), Z(b), yP + hP * 0.3, hP * 0.7, c('even'), ' stroke="' + c('hair') + '" stroke-width="1.2" opacity="' + f1(1 - 0.6 * (keepJ != null ? kept : 0)) + '"')); }
+      [-1, 0].concat(keepJ == null || keepJ === 0 || keepJ === -1 ? [] : [keepJ]).forEach(function (j) { var a = j < 0 ? j + 1 : j, b = j < 0 ? j : j + 1, dim = keepJ == null || keepJ === j ? 1 : 1 - 0.65 * kept;
+        if (Math.max(Math.abs(a), Math.abs(b)) * v < 0.5 + 1e-12 && Math.abs((a + b) / 2 * v - back) < 0.45) g.push(halves(Z, far(a * v - back), far((a + b) / 2 * v - back), far(b * v - back), yP, hP, dim)); });
+      o.push(show < 1 ? '<g opacity="' + f1(show) + '">' + g.join('') + '</g>' : g.join('')); }
+    if (w) places(w.K, h, 1 - come, w.j);
+    places(K, 0, w ? come : 1, null);
+    o.push('</g>', line('M' + mid + ' ' + (top + 6) + 'V' + (yP + hP + 8), c('fg'), 1.6), home(mid, yP + hP + 9, true));
+    if (Math.abs(S2(old)) < G) o.push(home(Z(S2(old)), yP + hP + 9, false)); if (Math.abs(S2(thing)) < G) o.push(dot(Z(S2(thing)), yP + hP / 2));
+    look.innerHTML = o.join('');
+  }
+
+  // every count from 2 up, by doublings both ways: the bar's height is the fisheye next to home at that count, and what of it is over the line is dark
+  var shown = { line: 0, E: 10, K: 2 };
+  function drawCounts() { var pad = 14, top = 16, bot = 26, E = shown.E, w = W - 2 * pad, h = H2 - top - bot, L = shown.line, F0 = lg(0.55), F1 = 0.303 - 2 * E - 0.6;
+    var X = function (k) { return pad + (lg(k) - 1) / (E - 1) * w; }, Y = function (f) { return top + clamp((F0 - lg(f)) / (F0 - F1), 0, 1) * h; }, fy = function (k) { return Y(eye(1 / (2 * k))); }, base = top + h, o = [], y = Y(L);
+    var cap = 'M' + f1(X(2)) + ' ' + f1(base), k, last = Math.pow(2, E), fine = 48;
+    for (k = 2; k < Math.min(fine, last); k++) cap += 'V' + f1(fy(k)) + 'H' + f1(X(k + 1));
+    for (var e = lg(fine); e <= E + 1e-9; e += 0.05) cap += 'L' + f1(X(Math.pow(2, e))) + ' ' + f1(fy(Math.pow(2, e)));
+    cap += 'L' + f1(X(last)) + ' ' + f1(fy(last)) + 'V' + f1(base) + 'Z';
+    o.push('<clipPath id="over"><rect x="0" y="0" width="' + W + '" height="' + f1(y) + '"/></clipPath><path d="' + cap + '" fill="' + c('odd') + '"/><path d="' + cap + '" fill="' + c('fg') + '" clip-path="url(#over)"/>');
+    for (k = 3; k < 25; k++) if (X(k + 1) - X(k) > 5) o.push(line('M' + f1(X(k)) + ' ' + f1(fy(k - 1)) + 'V' + f1(base), c('panel'), 1.5));
+    var K = shown.K, x0 = X(K), x1 = Math.max(X(K + 1), x0 + 2); if (x0 < W) o.push(rect(x0, x1, fy(K), base - fy(K), c('panel'), ' stroke="' + c('fg') + '" stroke-width="' + (x1 - x0 > 8 ? 2 : 1.2) + '"'));
+    o.push(line('M' + pad + ' ' + f1(y) + 'H' + (W - pad), c('fg'), 1.6), '<circle cx="' + (W - pad - 5) + '" cy="' + f1(y) + '" r="6" fill="' + (st.how === 'put' ? c('fg') : c('panel')) + '" stroke="' + c('fg') + '" stroke-width="2"/>');
+    o.push(home((x0 + x1) / 2, base + 5, true)); counts.innerHTML = o.join('');
+  }
+
+  // ── RUNNING ──
+  var BEAT = 1700, REST = 550, next = 0, ask = 0;
+  function words() { $('oK').textContent = shown.K; var s = lg(Math.abs(st.step) / DMIN) / lg(DMAX / DMIN) * 1000, l = lg(shown.line / LMIN) / lg(LMAX / LMIN) * 1000;
+    $('rStep').value = Math.round(clamp(s, 0, 1000)); $('rLine').value = Math.round(clamp(l, 0, 1000)); look.setAttribute('aria-valuenow', $('rStep').value); counts.setAttribute('aria-valuenow', $('rLine').value);
+    look.setAttribute('aria-valuetext', 'K ' + shown.K); counts.setAttribute('aria-valuetext', 'K ' + shown.K); $('bPlay').textContent = st.on ? 'Stop' : 'Go on'; $('bPlay').setAttribute('aria-pressed', st.on);
+    [].forEach.call(document.querySelectorAll('#segM button'), function (b) { b.setAttribute('aria-pressed', b.dataset.m === st.how); }); }
+  function tick(now) { ask = 0; var t = 1, more = st.on;
+    if (go) { t = (now - go.t0) / BEAT; if (t >= 1) { go = null; next = now + REST; t = 1; } else more = true; }
+    else if (st.on && now >= next) { if (st.how === 'step' ? st.K >= FULL / 2 : went >= 9) jump(); else read(); if (go) t = 0; else next = now + 900; }
+    var k = go && t < 0.66 ? go.was.K : st.K;                                                          // the new K comes with the new places, after home has gone
+    // the line and the frame go to where they are now, after home has
+    var L = go ? go.was.line * Math.pow(go.was.line1 / go.was.line, ease((t - 0.66) / 0.34)) : matters(), E = Math.max(10, lg(st.K) + 1); shown.line = L; shown.K = k;
+    shown.E += (E - shown.E) * (calm ? 1 : 0.12); if (Math.abs(E - shown.E) > 0.004) more = true; else shown.E = E;
+    drawLook(t); drawCounts(); words(); if (more) run(); }
+  function run() { if (!ask) ask = requestAnimationFrame(tick); }
+  function size() { var r = $('cardLook').clientWidth; if (!r || r === W) return; W = r; var narrow = W < 520; H = narrow ? 258 : 306; H2 = narrow ? 190 : 230;
+    look.setAttribute('viewBox', '0 0 ' + W + ' ' + H); look.style.height = H + 'px'; counts.setAttribute('viewBox', '0 0 ' + W + ' ' + H2); counts.style.height = H2 + 'px'; run(); }
+  function hand() { go = null; next = performance.now() + 1500; keep(); run(); }
+  function setStep(p) { st.step = (st.step < 0 ? -1 : 1) * clamp(Math.abs(p), DMIN, DMAX); hand(); }
+  function setLine(f) { st.how = 'put'; st.line = clamp(f, LMIN, LMAX); went = 0; hand(); }
+
+  $('segM').addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; if (b.dataset.m === 'put' && st.how === 'step') st.line = matters(); st.how = b.dataset.m; went = 0; hand(); });
+  $('bPlay').addEventListener('click', function () { st.on = !st.on; next = 0; run(); });
+  $('bOne').addEventListener('click', function () { st.on = false; go = null; if (st.K >= MOST) jump(); else read(); run(); });
+  $('bJump').addEventListener('click', function () { go = null; jump(); run(); });
+  $('rStep').addEventListener('input', function () { st.on = false; setStep(DMIN * Math.pow(DMAX / DMIN, this.value / 1000)); });
+  $('rLine').addEventListener('input', function () { setLine(LMIN * Math.pow(LMAX / LMIN, this.value / 1000)); });
+  // a finger on the line puts the old home there; a finger on the counts puts the line where that count is the first under it
+  function drag(el, put) { var on = false; el.addEventListener('pointerdown', function (e) { on = true; try { el.setPointerCapture(e.pointerId); } catch (_) {} put(e.clientX - el.getBoundingClientRect().left); });
+    el.addEventListener('pointermove', function (e) { if (on) put(e.clientX - el.getBoundingClientRect().left); }); ['pointerup', 'pointercancel'].forEach(function (k) { el.addEventListener(k, function () { on = false; }); }); }
+  drag(look, function (x) { var s = (x - W / 2) / ((W - 28) / 2) * R; st.on = false; st.step = s > 0 ? -1 : 1; setStep(Math.atan(Math.abs(s)) / Math.PI); });
+  drag(counts, function (x) { var k = Math.floor(Math.pow(2, 1 + (x - 14) / (W - 28) * (shown.E - 1)) + 1e-6); setLine(eye(1 / (2 * Math.max(2, k)))); });
+  look.addEventListener('keydown', function (e) { var d = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1 }[e.key]; if (d) { e.preventDefault(); st.on = false; setStep(Math.abs(st.step) * Math.pow(1.12, d)); } });
+  counts.addEventListener('keydown', function (e) { var d = { ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1, ArrowDown: 1 }[e.key]; if (d) { e.preventDefault(); setLine(eye(1 / (2 * clamp(st.K + d, 2, FULL)))); } });
+  if (window.ResizeObserver) new ResizeObserver(size).observe($('cardLook')); window.addEventListener('resize', size);
+  st.K = first(matters()); keep(); shown.K = st.K; shown.line = matters(); words(); shown.E = Math.max(10, lg(st.K) + 1); next = performance.now() + 1200; size();
+  window.__fisheye = { state: st, first: first, eye: eye, S: S, matters: matters, read: function () { read(); go = null; run(); }, jump: function () { jump(); go = null; run(); } };
+})();
+</script>
+</body>
+</html>

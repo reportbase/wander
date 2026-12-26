@@ -1,3 +1,11 @@
+*`fisheye.html`, the fisheye next to home (26 Dec 2026, Tom, asked whether to build a page that shows it and K coming from home's
+last step: "yes, build the fisheye page").* `plans/claim-demos.md`, section 20; C3.22 and C5.66 (R1870, R1871). The whole straight
+line, its places swelling as much at every K; the places next to home looked at closer, with home's last step above them, each cut in
+two halves alike in weight and what the outer has over the inner dark; and every count from 2 up with its fisheye next to home, by
+doublings, under a line for what is too small to matter. `first(line)` is the one rule for K: the line is home's last step's own
+fisheye, or it stays put (`?line=0.01`), and then K stops. `?step=` is home's last step as a part of once round, `?go=0` begins at
+rest; `window.__fisheye` has `state`, `first`, `eye`, `matters`, `read` and `jump`. No text on it.
+
 *`plans/k-two-ways.md` and `runs/k-two-ways/check.py`, the two ways to K (26 Dec 2026, Tom: "yes, work out how the two ways to K
 stand").* Mathematics, and streams made for it. The fisheye next to home too small to matter (R1870) and places no wider than
 home's last step (R1862) are one rule: the first leaves open what matters, and the second fills it with the step's own
