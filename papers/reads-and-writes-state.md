@@ -18,7 +18,7 @@ follows and where it stops come first; a new number is welcome and not the measu
 3. Read `papers/reads-and-writes-map.md` for the section and paragraph that the work touches, and read those lines of
    the paper by offset, never the whole paper. The map gives every place a ruling is used.
 4. For a ruling's own words, search SPN (`papers/serial-parallel-nowhere.md`) for `**R1234**`.
-5. Before and after changing anything a check stands behind, run `runs/rw-map/checks.sh` (about ten minutes on four
+5. Before and after changing anything a check stands behind, run `runs/rw-map/checks.sh` (about seven minutes on four
    cores, so in the background; given claim IDs it reruns only theirs).
 
 ## Recording a ruling in the paper
