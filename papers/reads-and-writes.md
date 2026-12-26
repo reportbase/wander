@@ -1339,6 +1339,12 @@ steps that keep crossings, and that no other law's do is classical (§2, "Where 
 cut the steps go: a move of the open line that keeps the order and the weight below each place moves nothing, and that
 is so of every law with some weight all along (`runs/read-alone/whole.py`).
 
+`mechanism.html` shows it. A weight on a line, with a spoke to the edge of each place, is rolled up along its spokes
+into a ring. At a step the places go on by their weight, and the spokes turn as one piece, which is relations composed.
+Under the Cauchy no spoke leaves its edge, at any K from 2 to 32. With the ends apart the last place has nowhere to go.
+A bell curve or two buckets goes round too, and at every K but 2 its spokes slip off the edges. The page counts from
+home by a thumb of 1, so a Cauchy laid by another thumb would be shown slipping, though its steps keep crossings.
+
 *What it is not.* It is the read's mechanism and not the whole cycle's: K has to be found (§4; R1875), home comes with
 the orientation (§5; R1880), and keeping a place is the write's. §5a's mechanism is another, what drives a thumb. And
 saying it takes away nothing put in. That a third is possible, the K places, and that places alike weigh alike are put

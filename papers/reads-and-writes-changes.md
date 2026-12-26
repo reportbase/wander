@@ -1770,3 +1770,7 @@ and not the thumb (§3 "Nothing picks a point"). A threshold gives the least K, 
 "What K is"). "Thing" has two senses, said on the first page and at §4 "A thing is a write". The opening, §5 "The cycle
 closed, with no ledger" and §9 "A chain of pivots" have a line each in keeping. C3.26, C3.27 and C4.39 are new, C3.15
 and C4.1 changed. No premise is moved.*
+
+*26 December 2026: §3's "The Cauchy is the read's mechanism, said as a weight" names the page that shows it, `mechanism.html` (Tom,
+asked whether to name it there: "yes, name the page in section 3"). C5.19 gains R1850, whose two clauses its chain has named since
+R1878. No claim and no premise is moved.*

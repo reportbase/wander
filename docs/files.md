@@ -6,7 +6,7 @@ settles on a stream", with C4.25 and C4.28 to C4.36.*
 
 *`mechanism.html`, the read's mechanism (26 Dec 2026, Tom: "the cauchy is component of a large mechanism. it can't be pulled out as a
 stand alone part .  it is the mechanism."; asked whether to build a page that shows it: "yes").* `plans/claim-demos.md`, section 21;
-C3.25 (R1878). A weight along a line, cut into places alike in weight, K from home to what lies across and K more back, with a spoke to
+C3.25 (R1878). *Reads and Writes* §3 names it (the same day, Tom, asked whether it should: "yes, name the page in section 3"). A weight along a line, cut into places alike in weight, K from home to what lies across and K more back, with a spoke to
 each edge from one point. The line, the half ring and the ring are one drawing, rolled up along the spokes, so no spoke moves as the ends come
 together. At a step the places go on by their weight and the spokes turn as one piece, s to (s + t)/(1 − st) with t where home has gone; what is
 between a spoke and its edge is dark. `?ends=apart`, `near` or `joined`; `?law=cauchy`, `bell`, `buckets` or `own`; `?K=` 2 to 32; `?step=` so
