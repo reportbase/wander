@@ -321,7 +321,7 @@ C16 by section, then CL for the Closing.
 | C6.4 | The median is the read's, the mean the dual vantage's. | reading | | | R1580, R1605 | §6 "The median is the read's, the mean the dual vantage's" |
 | C6.5 | The two vantages are different and need not agree. | reading | | | R1615, R1710 | §6 "The two are different, and need not agree" |
 | C6.6 | The dual vantage holds the whole as the declared circle; the full turn and its record are a separate way to the whole, counted, with nothing declared. | reading | | | R1607, R1667, R1711, R1766, R1814 | §6 "One look, and once round" |
-| C6.7 | The dual vantage knows a circle by its curve, one over the radius at any count, its bends adding to a whole turn; the single vantage knows a ring by its coming home, since what four edges show of the curve falls as π²/(12K²), is never nothing, and adds to less and less, while K steps always reach what lies across. | reading | `runs/read-alone/closes.py`; `two-vantages.html` | thin | R1766, R1796, R1810 | §6 "By its curve, or by its coming home" |
+| C6.7 | The dual vantage knows a circle by its curve, one over the radius at any count, its bends adding to a whole turn; a record of the single vantage's places knows a ring by its coming home, since what four kept edges show of the curve falls as π²/(12K²), is never nothing, and adds to less and less, while K steps always reach what lies across; a read shows none of the curve, its ring closed by the join. | reading | `runs/read-alone/closes.py`; `two-vantages.html` | thin | R1643, R1704, R1766, R1796, R1810, R1814 | §6 "By its curve, or by its coming home" |
 
 ### §6a. Whole numbers in the same terms
 

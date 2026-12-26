@@ -3679,23 +3679,26 @@ held whole, both sizes and N known, declares nothing (R1578).
 
 **By its curve, or by its coming home.** In the dual vantage the curve has a size, one over the radius, which no count
 makes smaller, and the circle closes because its bends add up to a whole turn. In the single vantage the curve has no
-size. From the vantage every place looks alike, and on a line four edges show less of it the larger K is, yet the last
-place still lands on the first. The dual vantage knows the circle by its curve; the single vantage knows the ring by its
-coming home.
+size, and a read shows none of it: its K places are given at once, alike from the vantage, their ring closed by the join
+(§3; R1704, R1830). The curve is shown only by places kept, a record of writes. Laid one at a time, four kept edges show
+less of it the larger K is, yet the last place still lands on the first. The dual vantage knows the circle by its curve,
+declared; a record knows the ring by its coming home; a read has the ring whole and tells neither.
 
 Three marks on the circle, with their lengths, give the dual vantage its one over the radius at any count, and as right
-as the length it declared. The single vantage has no lengths, so it takes four edges, and what they show is how far
-their one number (§3) stands over 4/3, the number of even steps. That is t²/(3 − t²), t the slope of one step: 1.34% at
-K = 8 and 0.08% at K = 32. For a fine read it is π²/(12K²), as the quantization loss is, though the two are different
-things and part where K is small (0.5 against 0.189 at K = 2). It is never nothing. Steps that show nothing are even
-ones, however the line is tilted, and even steps never come home (§3), so the little that is left is what brings the
-last place to the first. Nor is the whole line any straighter for a larger K: a place half way round to the horizon is
-still twice as wide as the one straight ahead. The curve can go out of sight and the ring still close, because what four
-edges show goes as the square of the step. All the places' showing, added together, falls away as K grows, while K of
-the steps themselves always reach what lies across. How little is too little to tell is not geometry's to say, nor is
-the K a thing should have (R1796, R1810). The pieces are classical (Menger's curvature; the Schwarzian, Ovsienko and
-Tabachnikov 1995); the contrast was not found in two searches. **Checked** (`runs/read-alone/closes.py`;
-`two-vantages.html` shows it).
+as the length it declared. The single vantage has no lengths, so a record of its places takes four edges, and what they
+show is how far their one number (§3) stands over 4/3, the number of even steps. That is t²/(3 − t²), t the slope of one
+step: 1.34% at K = 8 and 0.08% at K = 32. For a fine read it is π²/(12K²), as the quantization loss is, though the two
+are different things and part where K is small (0.5 against 0.189 at K = 2). It is never nothing. Steps that show
+nothing are even ones, however the line is tilted, and even steps never come home (§3), so the little that is left is
+what brings the last place to the first. Nor is the whole line any straighter for a larger K: a place half way round to
+the horizon is still twice as wide as the one straight ahead. The curve can go out of sight and the ring still close,
+because what four edges show goes as the square of the step. All the places' showing, added together, falls away as K
+grows, while K of the steps themselves always reach what lies across. How little is too little to tell is not geometry's
+to say, nor is the K a thing should have (R1796, R1810). A read is one act and steps nothing (R1643); going round and
+keeping what is found is a record ("One look, and once round" below; R1814), and what is left of the curve is told only
+against a finer read (R1804). The pieces are classical (Menger's curvature; the Schwarzian, Ovsienko and Tabachnikov
+1995); the contrast was not found in two searches. **Checked** (`runs/read-alone/closes.py`; `two-vantages.html` shows
+it).
 
 **K and N relation spaces.** The single vantage is the **K relation space**: everything from K alone, at a cost that
 is the same whatever N (§3); it has the median, the nexus, ratios and the bit, and no total, mean, scale or place. The
