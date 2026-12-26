@@ -1164,8 +1164,8 @@ Reynolds 1983). The assembly is the series', not searched.
 The section goes in six parts: what a read is, held in K slots that close into a ring; the read by itself, with nothing
 said of what is read, and what breaks when one thing in it is changed; what the single vantage forces, a point, a
 capacity and a map together, and what one read leaves; N, which is never read; where the slots fall on a line, and what
-four of their edges, kept, tell; and what K slots hold, and what they are calibrated against. It ends with a drawing of
-a look.
+four of their edges, kept, tell, and which K a read has; and what K slots hold, and what they are calibrated against.
+It ends with a drawing of a look.
 
 **What a read is.** A read holds a relation space whole: every way a and b stand, from home to the horizon, with the
 density over it, at once (R1540, R1584). It is one act, discrete, with no duration; what is continuous is the map it
@@ -1366,21 +1366,42 @@ factor (2K/π)², and the step at the nexus is about π/K. At K = 256 the edges 
 
 **The stretch tells K.** Laid on a straight line, the K places swell toward the horizon, and as much at every K: alike
 in weight, wider on the line. Any four edges in a row, held on the line, tell K exactly, with no home, no size and no
-count of the rest. Edges evenly spaced tell none. It is the K a read has, and not the K a thing should have (R1796,
-R1810). Held edges are kept places and so a record's: a read is one act and never names its edges (R1643, R1796), and
-what four of them tell is the record's too. The swelling is 1 + s² at the slope s, §2's density turned over, so half way
-round to the horizon a place is twice as wide as the one straight ahead (2.02 at K = 8). A drawing that keeps the middle
-place one width at every K moves in as K grows, and only leaves the swelling out of the picture (`swing.html` shows
-both). What tells K is the edges' cross-ratio, (e₃ − e₁)(e₄ − e₂)/((e₃ − e₂)(e₄ − e₁)). It is 4/(3 − t²), t the slope of
-one step, tan(π/2K) as the dual vantage writes it: 2 at K = 2, 1.351 at K = 8, and 4/3 where the edges are even, which
-no K gives. It is the same wherever on the ring the four are and on whatever straight line, the chord a + b = 1 among
-them. Three edges tell nothing, and four have no other number that a change of line leaves alone; so from a few places
-on a line and nothing else there is no other way to K. With more known there are other records: the places counted right
-round (R1814), or one step where home and the thumb are known; and in the write K comes from home's last step (§5). The
-swelling is a poor gauge of a large K: to tell K from K + 1, four kept edges have to be placed to about one part in 900
-of a place's width at K = 8, and one in 55,000 at K = 32. That a cross-ratio is the same on every line is classical
-(Möbius 1827); that four kept edges tell a read's K was not found in three searches. **Checked**
-(`runs/read-alone/stretch.py`).
+count of the rest. Edges evenly spaced tell none. It is the K a read has. Which K that is comes from the swelling too,
+once physics says how much of it matters (the next passage; R1870). Held edges are kept places and so a record's: a
+read is one act and never names its edges (R1643, R1796), and what four of them tell is the record's too. The swelling
+is 1 + s² at the slope s, §2's density turned over, so half way round to the horizon a place is twice as wide as the
+one straight ahead (2.02 at K = 8). A drawing that keeps the middle place one width at every K moves in as K grows, and
+only leaves the swelling out of the picture (`swing.html` shows both). What tells K is the edges' cross-ratio, (e₃ −
+e₁)(e₄ − e₂)/((e₃ − e₂)(e₄ − e₁)). It is 4/(3 − t²), t the slope of one step, tan(π/2K) as the dual vantage writes it:
+2 at K = 2, 1.351 at K = 8, and 4/3 where the edges are even, which no K gives. It is the same wherever on the ring the
+four are and on whatever straight line, the chord a + b = 1 among them. Three edges tell nothing, and four have no
+other number that a change of line leaves alone; so from a few places on a line and nothing else there is no other way
+to K. With more known there are other records: the places counted right round (R1814), or one step where home and the
+thumb are known; and in the write K comes from home's last step (§5). The swelling is a poor gauge of a large K: to
+tell K from K + 1, four kept edges have to be placed to about one part in 900 of a place's width at K = 8, and one in
+55,000 at K = 32. That a cross-ratio is the same on every line is classical (Möbius 1827); that four kept edges tell a
+read's K was not found in three searches. **Checked** (`runs/read-alone/stretch.py`).
+
+**K is when the fisheye stops mattering** (R1870). Relation space does not give K. It gives how the places lie at each
+K, and every K holds the whole (§4; R1796, R1803). The *fisheye* is the swelling as one place shows it, the ring seen
+on a straight line, and it is there at every K. K is the first count at which the fisheye in the place next to home is
+too small to matter. How it falls as K grows is relation space's: the outer half of that place, alike in weight with
+the inner half, is wider than it by √(1 + t²) − 1, t the slope of one step. That is 8.2% at K = 4, 2.0% at 8 and 0.12%
+at 32, and for a fine read π²/(8K²), half as much again as the quantization loss. The scale, and what is too small to
+matter, are physics' (R1810). If a tenth is too small to matter K is 4, if a hundredth 12, and if a thousandth 36.
+Where what matters is an amount, the scale K divides comes in, and K goes as the cube root of how many times that
+amount the scale is: 10 at a thousand times and 99 at a million. A larger K hides the fisheye there and never takes it
+out of the ring. Half way round to the horizon a place is about twice as wide as the one next to home at every K, and
+the fisheye in it falls only as 1/K. Of the last two places before the endless one the outer is nearly three times as
+wide as the inner, however large K is. But any place can be home (§2; R1824), and the fisheye next to it is then the
+same.
+
+Three things go with it. *The first* is part of what K is said to be, since every larger K passes too; what would stop
+a thing there is not said (R1811). *Its halves* are a choice of measure: held against the next place over, the same
+share takes twice the K. And no read sees its own fisheye. The two halves are places of a read of 2K, so only a finer
+read tells them (R1804). All this is of a read's K, and not of a count that stands in a thing's law already, as a
+crystal's six directions do (R1811). The pieces are classical, and the reading was not searched for. **Checked**
+(`runs/read-alone/matters.py`).
 
 **Joined at any count.** Let one and the same step take each place to the next, and let the last step land on the first.
 Then the places swell on a straight line as a ring's do, whatever the count. Even steps never come back, nor do
@@ -1752,42 +1773,43 @@ pieces are classical (the variance of a mix with unit weights; a 1/n share found
 assembly is not searched.
 
 **Whether K is too small is physics' to say** (R1810). Relation space makes no test (Tom: "geometry can't do any tests
-or logic itself.", geometry there being relation space's own and not Part II's). The stage is continuous and the K slots
-are discrete, and nothing in relation space holds one against the other. It fixes how much a read of K slots misses, the
-quantization loss, the same for everything read at that K; it cannot say that the loss is too much, or enough. Saying so
-takes a test, whether a write holds or an aggregate does, and a test is something that happens in the world. So the K at
-which a thing holds is that thing's. It is expected, and not shown, that it differs widely from one physical system to
-another (Tom: "it probably very different for different physical systems. each one finds that point itself, probably."),
-that some systems find their own K and others are handed it, and that the point may be a band that depends on the past.
-In the series' own models K is found, from the count of its own writes, and goes as one over the streams' jitter in one
-(§5a) and about as one over the root of their drift in another (`plans/owj-plan.md`), so with the test and the
-disturbance changed the law K follows changes too. Built bit by bit against a moving stream the K the cycle holds goes
-the same way (`runs/mby/mby.py`); on a measured one, the wind's direction at Jena, it is set by the stream's own times
-to leave a slot, written over its spells (`runs/mbm/mbm.py`, `mbm3.py`): the cycle's K on the wind, not the wind's. On
-the relative humidity there the spells are of where the stream stands: dry air leaves a slot four to nine times sooner
-than humid, and the law written over thirds of the humidity's own share meets the cycle at acts of 10 to 40 minutes,
-where one mean time to leave over all starts, set long by the humid ones, puts it 0.14 to 0.29 bits too deep
-(`runs/nts/nts5.py` to `nts7.py`). A measured stream holds a byte: the Earth's field, read once a second against its own
-size at middle and low latitudes, does not leave a byte's slot in a week, a storm included, and there the cycle's depth
-is set by how long it has written, 9 bits in the week; near the auroral zone the field moves more than a byte's slot
-within an hour and the cycle loses the byte for a day and more (`runs/byt/byt2.py`). How deep the cycle settles on the
-field is set by how long the field stays in a slot against the cycle's own time to win back the level below, which goes
-as one over the read rate, so the depth is the field's and the rate's together, never the field's alone: at two
-middle-latitude stations about 11 bits read ten times a second, 10 once a second and 9 once in ten seconds, the last two
-over the same months of 2024 and the first in another month, where a day's measure gives 11 and names no rate
-(`runs/byt/byt3.py`, `runs/byt/byt4.py`, `runs/byt/byt5b.py`, `runs/byt/byt6.py`). A storm takes the cycle down several
-levels at once, and it climbs back at its own pace, ten times as slowly at a tenth of the rate (`runs/byt/byt7.py`).
-Read at one act in one to thirty seconds, the depth steps 1.22 for each tenth of the rate at one station once local
-bursts are taken out, and 1.27 at another with a storm in the span; a walk read so steps 0.6 to 1.0 from one step set to
-the next, so no one walk measures the step (`runs/byt/byt10.py`). Most of the 1.22 is where the cycle puts its pivot on
-a step deeper: set on the value instead, the field steps 0.89, near what its times in a slot give (0.78), and at the
-other station 1.07, which is the climb back from its storm: with the storm's two days taken out it steps 0.76
-(`runs/byt/byt11.py`, `runs/byt/byt12.py`). Of five physical systems looked at, two find their own count of places, a
-turning ring of fluid and a crystal's faces, and by different laws (`plans/own-k.md`). A sheet of small magnets is told
-by heat how fine a K it can hold, one over the spread as in the first model, but is handed its K by the crystal; a
-magnetic grain is handed its own; and a flow trapped round a ring keeps the times round and not a K. The point is a band
-in the ring of fluid: up to five counts of waves are steady at one setting, and which one it has depends on how it got
-there (von Larcher and Egbers 2005). All of it is known physics read in these terms.
+or logic itself.", geometry there being relation space's own and not Part II's). The stage is continuous and the K
+slots are discrete, and nothing in relation space holds one against the other. It fixes how much a read of K slots
+misses, the quantization loss, the same for everything read at that K; it cannot say that the loss is too much, or
+enough. Saying so takes a test, whether a write holds or an aggregate does, and a test is something that happens in the
+world. So the K at which a thing holds is that thing's. A read's K is then the first count at which the fisheye next to
+home is too small to matter (§3; R1870). It is expected, and not shown, that it differs widely from one physical system
+to another (Tom: "it probably very different for different physical systems. each one finds that point itself,
+probably."), that some systems find their own K and others are handed it, and that the point may be a band that depends
+on the past. In the series' own models K is found, from the count of its own writes, and goes as one over the streams'
+jitter in one (§5a) and about as one over the root of their drift in another (`plans/owj-plan.md`), so with the test
+and the disturbance changed the law K follows changes too. Built bit by bit against a moving stream the K the cycle
+holds goes the same way (`runs/mby/mby.py`); on a measured one, the wind's direction at Jena, it is set by the stream's
+own times to leave a slot, written over its spells (`runs/mbm/mbm.py`, `mbm3.py`): the cycle's K on the wind, not the
+wind's. On the relative humidity there the spells are of where the stream stands: dry air leaves a slot four to nine
+times sooner than humid, and the law written over thirds of the humidity's own share meets the cycle at acts of 10 to
+40 minutes, where one mean time to leave over all starts, set long by the humid ones, puts it 0.14 to 0.29 bits too
+deep (`runs/nts/nts5.py` to `nts7.py`). A measured stream holds a byte: the Earth's field, read once a second against
+its own size at middle and low latitudes, does not leave a byte's slot in a week, a storm included, and there the
+cycle's depth is set by how long it has written, 9 bits in the week; near the auroral zone the field moves more than a
+byte's slot within an hour and the cycle loses the byte for a day and more (`runs/byt/byt2.py`). How deep the cycle
+settles on the field is set by how long the field stays in a slot against the cycle's own time to win back the level
+below, which goes as one over the read rate, so the depth is the field's and the rate's together, never the field's
+alone: at two middle-latitude stations about 11 bits read ten times a second, 10 once a second and 9 once in ten
+seconds, the last two over the same months of 2024 and the first in another month, where a day's measure gives 11 and
+names no rate (`runs/byt/byt3.py`, `runs/byt/byt4.py`, `runs/byt/byt5b.py`, `runs/byt/byt6.py`). A storm takes the
+cycle down several levels at once, and it climbs back at its own pace, ten times as slowly at a tenth of the rate
+(`runs/byt/byt7.py`). Read at one act in one to thirty seconds, the depth steps 1.22 for each tenth of the rate at one
+station once local bursts are taken out, and 1.27 at another with a storm in the span; a walk read so steps 0.6 to 1.0
+from one step set to the next, so no one walk measures the step (`runs/byt/byt10.py`). Most of the 1.22 is where the
+cycle puts its pivot on a step deeper: set on the value instead, the field steps 0.89, near what its times in a slot
+give (0.78), and at the other station 1.07, which is the climb back from its storm: with the storm's two days taken out
+it steps 0.76 (`runs/byt/byt11.py`, `runs/byt/byt12.py`). Of five physical systems looked at, two find their own count
+of places, a turning ring of fluid and a crystal's faces, and by different laws (`plans/own-k.md`). A sheet of small
+magnets is told by heat how fine a K it can hold, one over the spread as in the first model, but is handed its K by the
+crystal; a magnetic grain is handed its own; and a flow trapped round a ring keeps the times round and not a K. The
+point is a band in the ring of fluid: up to five counts of waves are steady at one setting, and which one it has
+depends on how it got there (von Larcher and Egbers 2005). All of it is known physics read in these terms.
 
 *What makes a K found and not handed* (R1811). The two differ in what K is. A handed K is a whole number already in
 the law, as a crystal favours six directions: change the heat or the size and it stays six, held or washed out. A
@@ -3262,19 +3284,19 @@ declared; a record knows the ring by its coming home; a read has the ring whole 
 
 Three marks on the circle, with their lengths, give the dual vantage its one over the radius at any count, and as right
 as the length it declared. The single vantage has no lengths, so a record of its places takes four edges, and what they
-show is how far their one number (§3) stands over 4/3, the number of even steps. That is t²/(3 − t²), t the slope of one
-step: 1.34% at K = 8 and 0.08% at K = 32. For a fine read it is π²/(12K²), as the quantization loss is, though the two
-are different things and part where K is small (0.5 against 0.189 at K = 2). It is never nothing. Steps that show
+show is how far their one number (§3) stands over 4/3, the number of even steps. That is t²/(3 − t²), t the slope of
+one step: 1.34% at K = 8 and 0.08% at K = 32. For a fine read it is π²/(12K²), as the quantization loss is, though the
+two are different things and part where K is small (0.5 against 0.189 at K = 2). It is never nothing. Steps that show
 nothing are even ones, however the line is tilted, and even steps never come home (§3), so the little that is left is
 what brings the last place to the first. Nor is the whole line any straighter for a larger K: a place half way round to
 the horizon is still twice as wide as the one straight ahead. The curve can go out of sight and the ring still close,
 because what four edges show goes as the square of the step. All the places' showing, added together, falls away as K
-grows, while K of the steps themselves always reach what lies across. How little is too little to tell is not geometry's
-to say, nor is the K a thing should have (R1796, R1810). A read is one act and steps nothing (R1643); going round and
-keeping what is found is a record ("One look, and once round" below; R1814), and what is left of the curve is told only
-against a finer read (R1804). The pieces are classical (Menger's curvature; the Schwarzian, Ovsienko and Tabachnikov
-1995); the contrast was not found in two searches. **Checked** (`runs/read-alone/closes.py`; `two-vantages.html` shows
-it).
+grows, while K of the steps themselves always reach what lies across. How little is too little to matter is physics' to
+say (R1810), and with that said K is told, by the swelling next to home (§3, "K is when the fisheye stops mattering";
+R1870). A read is one act and steps nothing (R1643); going round and keeping what is found is a record ("One look, and
+once round" below; R1814), and what is left of the curve is told only against a finer read (R1804). The pieces are
+classical (Menger's curvature; the Schwarzian, Ovsienko and Tabachnikov 1995); the contrast was not found in two
+searches. **Checked** (`runs/read-alone/closes.py`; `two-vantages.html` shows it).
 
 **The swelling added round.** On the line each place is wider than the one straight ahead by its swelling, exactly 1 + s
 s′, s and s′ its two edges, and the places' widths added up from home to what lies across have no total, the last being

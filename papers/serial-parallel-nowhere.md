@@ -10643,6 +10643,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1870** (26 Dec 2026; Tom: "relation space does not give K. k is when the fish eye distortion is small enough not
+  to matter."; of the wording offered: "yes, record the ruling and change those two lines"). **Relation space does not
+  give K. K is the first count at which the fisheye, in the place next to home, is too small to matter. How the fisheye
+  falls as K grows is relation space's. The scale, and what is too small to matter, are physics'. A larger K hides the
+  fisheye there and never takes it out of the ring.** The fisheye is measured by the two halves of that place, alike in
+  weight, the outer wider by √(1 + t²) − 1, t the slope of one step: a tenth gives K = 4, a hundredth 12, a thousandth
+  36. "The first" is part of the definition. Of a read's K, not of a count in a thing's law (R1811). Two wordings
+  offered before it were Tom's to correct: one had relation space give the count, one had the fisheye tell when K is
+  too small and not which K it is. A misfit at the join, where the scale over a step is not whole, was left out as a
+  separate point. Refines R1661, R1796, R1803 and R1810. Pieces classical, the reading not searched for.
+  `runs/read-alone/matters.py`. No new number (R1698).
 - **R1869** (25 Dec 2026; Tom, of the wording offered: "yes, record the ruling and correct section 5"). **What a
   record is told from need not stay put. It has only to be knocked less than home, and the record comes as close as
   the root of how much less. A thing is knocked less by weight, by a hold, or by being one of many tied together in a
@@ -15485,6 +15496,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   Part I, in its order after the cuts: openings, pointers and unclear lines put right, two lines of history taken out. Four
   places that touch a claim were left and listed in the state page, 4b (R1702 against R1830 and R1850; §6a's "forced"
   against R1834; R1648 against R1744; the two ways K is found).
+- **R1870 recorded** (26 Dec 2026; Tom: "yes, record the ruling and change those two lines"): *Reads and Writes* §3 "K
+  is when the fisheye stops mattering", new, C3.22. The two lines that said the swelling does not tell the K a thing
+  should have, in §3 "The stretch tells K" and §6 "By its curve, or by its coming home", now point to it, as does §4
+  "Whether K is too small is physics' to say".
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

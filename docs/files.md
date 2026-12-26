@@ -1,3 +1,10 @@
+*`runs/read-alone/matters.py`, when the fisheye stops mattering (26 Dec 2026, Tom: "relation space does not give K. k is
+when the fish eye distortion is small enough not to matter.").* The check of R1870 (output `matters.txt`; §3 "K is when
+the fisheye stops mattering", C3.22). `eye(K)` is the fisheye in the place next to home, the outer half over the inner
+less 1; `first(f, e)` the first K at which a measure is no more than e. By halves and by the next place over give K one
+to two, so name the measure with the number. `all-round.html` finds another K, the first at which the whole round is
+under one pixel: that is its own measure, with the screen's pixel for what matters.
+
 *`papers/reads-and-writes.md` §6a and §15b (26 Dec 2026, Tom: "yes, move most of section 6a to Part III").* The primes
 changed no premise (R1800), and the section was 435 lines of Part I. §6a keeps why K is a whole number and what naming its
 edges costs, the four exact points, the sign no read sees, and what the primes changed; all the rest is §15b, "The primes in

@@ -59,7 +59,7 @@ Before taking a number, check it is free: `grep -c '\*\*R1234\*\*' papers/serial
 - **Its reader** is an AI model that evaluates it or iterates on it (23 Dec 2026, Tom: "ai is the audience so they can
   evaluate and iterate on it."). The paper's "For the reader" says so at the top, and the claims page serves the
   evaluator. Every part's claims are on it: the opening's and
-  Part I's 175 rows, Parts II and III's and the Closing's 159.
+  Part I's 176 rows, Parts II and III's and the Closing's 159.
 - **Its last stock-take** is `plans/stock-take-5-dec-2026.md` (26 Dec 2026).
 
 ## What is put in
@@ -113,7 +113,9 @@ Each was looked for and is kept as a limit, not closed.
 - The primes: 3 on the line, the half points at eight, which K a read uses, a read telling a three-member turn apart,
   the laws that do not commute (R1800).
 - K's routes check consistency and give no number (R1802); a K named before its data predicts only by two routes
-  physics does not already tie (R1805); any K works and nothing in a relation is a size (R1803).
+  physics does not already tie (R1805); any K works and nothing in a relation is a size (R1803). A
+  read's K is the first count at which the fisheye next to home is too small to matter, and what matters is physics'
+  (R1870).
 - Where two numbers tell how two things stand, as with quantum mechanics' amplitudes, the whole of it is not a
   relation space of this kind (R1837). All of a spin's states together are such a whole; with the phase held a and b
   stand there on many rings, one number each (R1839).
@@ -180,7 +182,8 @@ Held, not ruled:
    - §5 "The ends and infinity": which end is home is "the chart's choice" (R1648). Elsewhere the orientation gives home
      (R1744, R1770).
    - K is found two ways, by hits and misses (§5a "It calibrates itself"; §4, R1809) and by home's last step (§5, R1854,
-     R1862). No passage says how the two stand to each other.
+     R1862). No passage says how the two stand to each other. R1870 since says what a read's K is, the first at which
+     the fisheye next to home is too small to matter, and not whether either way of finding it comes to that.
 
 ## Open questions
 

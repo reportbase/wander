@@ -1,0 +1,32 @@
+1. The place next to home runs from 0 to t. Cut it into two halves alike in weight, at u, two steps of u making t.
+   The outer half over the inner, squared, against 1 + t^2, in fractions:
+   3000 places by chance: wrong in 0.
+2. The fisheye there, sqrt(1 + t^2) - 1; the second place over the first, less 1; and the quantization loss:
+       K     fisheye      2nd over 1st   pi^2/8K^2    loss         fisheye/loss
+        2      0.41421      endless      0.30843      0.18943     2.1866
+        3       0.1547          1.0      0.13708     0.088109     1.7558
+        4     0.082392      0.41421     0.077106     0.050359     1.6361
+        8     0.019591     0.082392     0.019277     0.012785     1.5323
+       16    0.0048386     0.019591    0.0048191    0.0032086      1.508
+       32     0.001206    0.0048386    0.0012048   0.00080293      1.502
+       64   0.00030127     0.001206    0.0003012   0.00020078     1.5005
+     1024    1.1765e-6    4.7062e-6    1.1765e-6    7.8437e-7        1.5
+   The second place over the first at 2K is the two halves at K: K 2: the same, K 3: the same, K 8: the same, K 100: the same
+3. The first K at which it is no more than a share given beforehand, by halves and by the next place over:
+       0.1: K =   4 (0.0824, and 0.155 at one K less);  by the next place K = 8
+      0.01: K =  12 (0.00863, and 0.0103 at one K less);  by the next place K = 23
+     0.001: K =  36 (0.000953, and 0.00101 at one K less);  by the next place K = 71
+    0.0001: K = 112 (9.84e-5, and 0.0001 at one K less);  by the next place K = 223
+4. Where what matters is an amount, the scale comes in. The outer half is wider by the scale times t - 2u, about
+   pi^3/32K^3. The first K, the scale being so many times what matters:
+   100: K = 5, 1000: K = 10, 10000: K = 22, 100000: K = 46, 1000000: K = 99
+   K 8: (t - 2u) K^3 = 0.987935, K 64: (t - 2u) K^3 = 0.969238, K 1024: (t - 2u) K^3 = 0.968947; pi^3/32 = 0.968946
+5. Farther out. The place that begins at the nexus over the first; its own two halves, less 1; the same times K; and the
+   last two places before the endless one, the outer over the inner:
+   K    4:  3.4142      0.8478    3.391    2.4142
+   K    8:  2.4966      0.2728    2.182    2.8478
+   K   32:  2.1033     0.05293    1.694    2.9904
+   K  256:  2.0123    0.006193    1.585    2.9998
+   K 1024:  2.0031    0.001538    1.574       3.0
+6. Any place can be home. Turned so that its near edge is home, a place runs from 0 to t again. In fractions:
+   3000 places and steps by chance: wrong in 0.
