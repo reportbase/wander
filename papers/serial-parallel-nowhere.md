@@ -14088,6 +14088,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **§3's stretch and §5a's thumb put right** (26 Dec 2026; Tom: "Make the six changes", after a search of the paper
+  for passages that give the read what only kept places tell; no ruling): "The stretch tells K" had four edges on a line
+  tell K with no one holding them, and "the places counted right round" as another way. Both are a record's: held edges
+  are kept places, and a read is one act and never names its edges (R1643, R1796, R1814). The places are alike in weight
+  and wider on the line. "It calibrates itself" no longer has the read count a ratio: it is read in the thumb (R1757).
+  The rest of the paper was found to keep the two apart. C3.19 and `plans/claim-demos.md` section 15 say so; every figure
+  stands. No new number (R1698).
 - **§3's four edges put right** (26 Dec 2026; Tom: "Make the five changes", after the same fix to §6; no ruling):
   "Joined at any count" counted K by going on from four edges until the first comes round, and "Four edges tell where
   the vantage stands" gave "a read's vantage and its K together" from four edges on a line. Holding four edges at

@@ -363,6 +363,11 @@ It gets hard to use: the unevenness is about π²/9K² of the number, and to tel
 
 **Checked.** On the page, K had back from four drawn edges at K = 3, 4 and 8 to 0.01, and at 93 not at all, the drawing being to a hundredth of a unit. Both views, the going between them, home at a top and home following, held and let go, the four cuts, at 1000, 390 and 320 px, light and dark, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
 
+**Put right the same day** (Tom, of §6's passage: "seems to me this is a writes concern, not the reads"; of this
+section's and the paper's, "Make the six changes"): the four edges are held on the line, kept places and so a record's,
+and so is the K they tell; counting the places right round is a record too. A read is one act and never names its
+edges (R1643, R1796, R1814). The places are alike in weight and wider on the line. The mathematics and the page stand.
+
 ## 16. Four edges of a ring (`four-edges.html`)
 
 26 December. Tom, of "The stretch tells K": "you can prove this at any N, by showing the first and last items are joined at any N." Then, of the passage and the page offered: "yes, add the passage and build the demo".

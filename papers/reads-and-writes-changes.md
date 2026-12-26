@@ -1613,3 +1613,12 @@ changes"). Four edges held at places on a line, going on from them by the same s
 round are a record's, and so is the vantage they tell: a read is one act, has its places at once and never names its
 edges (R1643, R1796, R1814). C3.20 and C3.21 changed to say so; every figure and the mathematics stand. The descriptions
 of `four-edges.html` changed with them; the page did not. The first page is not changed and nothing new is ruled.*
+
+*26 December 2026: §3's "The stretch tells K" and §5a's "It calibrates itself" put right (Tom, of §6's passage: "seems
+to me this is a writes concern, not the reads"; of the six changes offered after a search of the paper, "Make the six
+changes"). Four edges on a line were said to tell K with no one holding them; held edges are kept places and so a
+record's, and so is the K they tell, and counting the places right round is a record too, since a read is one act and
+never names its edges (R1643, R1796, R1814). The places are said to be alike in weight and wider on the line, so the
+swelling is the line's widths, not a curve the read shows (§6). In §5a the read no longer counts a ratio: the ratio is
+read in the thumb (R1757). C3.19 changed to say so; every figure and the mathematics stand, and `swing.html` is
+unchanged. The first page is not changed and nothing new is ruled.*
