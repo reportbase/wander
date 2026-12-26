@@ -63,7 +63,7 @@ canvas:focus-visible { outline: 2px solid var(--fg); }
     <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
   </header>
 
-  <div class="figure"><canvas id="win" tabindex="0" role="slider" aria-label="A drawing on a straight wall with no ends, seen from in front of it. Drag it, or press the arrows, to turn. To either side it draws in to a point at the horizon, and past the horizon its other side comes in, upside down" aria-valuemin="0" aria-valuemax="360" aria-valuenow="0"></canvas></div>
+  <div class="figure"><canvas id="win" tabindex="0" role="slider" aria-label="A drawing on a straight wall with no ends, seen from in front of it. Drag it, or press the arrows, to turn. To either side it draws in to a point at the horizon, and past the horizon its other side comes in" aria-valuemin="0" aria-valuemax="180" aria-valuenow="0"></canvas></div>
 
   <div class="under">
     <div class="controls">
@@ -84,8 +84,9 @@ canvas:focus-visible { outline: 2px solid var(--fg); }
   // The drawing is on a straight wall that never ends, and is made as it is come to: nothing here has a length of it, or an end.  The one who looks stands before it, and home is straight ahead.
   // A way off home meets the wall at a slope x, in distances from it, whatever that distance is.  K even steps from home come to the horizon, where x has no end, and K more come home from the other side.
   //   So the places are 2K, their edges the slopes tan(j pi/2K), and nothing of the drawing is in them.  The far sides are two neighbours, at every K.
-  // PAST THE HORIZON a way out is the same line as a way back through the looker, so what is seen is the wall's other side turned over: up is down.  Once round the ring of places is half a turn;
-  //   the second time round it is the right way up again.  The ring holds each place once and does not say which time it is: that is two crossings of the join, which a record keeps.
+  // BOTH FAR SIDES ARE THE RIGHT WAY UP (the same day, Tom: "they are joined inverted to each other one side is upside down").  One read faces the half in front of it, and both far sides are upright from
+  //   there; the window lays that half out as the ring it is, each place faced in its turn, so K places past the join it is home and all is as it was.  The first build let the looker turn right round past
+  //   the horizon, and a way back through the looker meets the wall with up for down.  The places say neither: a line has no up, and at the join the drawing has no height.
   // K FROM NO FISHEYE, as in all-round.html: each place is faced at its middle and drawn flat, 2uf wide, u = tan(pi/4K), and K is the first at which the swelling of all 2K, f(4K u - pi), is under
   //   one pixel.  f is the window's, which shows a third of a whole turn; the wall has no part in it.  What still curves at that K is the straight wall going away to either side, and no K takes it out.
   // THE LINE JOINED.  w = x/(1 - i c x) keeps home where it is and takes the straight line, c = 0, to a ring, and it is one for the smallest c there is: the far point is i/c.  At c = 1 the 2K places
@@ -93,7 +94,7 @@ canvas:focus-visible { outline: 2px solid var(--fg); }
   // The drawing is made up.  Nothing here is evidence about the world.
   var $ = function (id) { return document.getElementById(id); }, PI = Math.PI, TAU = 2 * PI, q = new URLSearchParams(location.search);
   var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var st = { K: 0, auto: true, at: 0, c: 1, go: false, to: null, size: 1, x: 0 };                                   // at: which way it faces, 0 home, a quarter the join, a half home turned over; c: how far the line is bent; size, x: the drawing's own
+  var st = { K: 0, auto: true, at: 0, c: 1, go: false, to: null, size: 1, x: 0 };                                   // at: which way it faces, 0 home, a quarter the join, and at a half it is home again; c: how far the line is bent; size, x: the drawing's own
   var win = $('win'), band = $('band'), W = 0, H = 0, f = 0, U = 0, wall = null, model = null, col = {}, dpr = 1, UP = 0.56;
 
   // ── K, FROM NO FISHEYE ──
@@ -173,15 +174,15 @@ canvas:focus-visible { outline: 2px solid var(--fg); }
   function strip(S, n, xa, xb) { S = S[Math.max(0, Math.min(S.length - 1, n))]; var a = Math.max(0, Math.min(S.w - 0.02, (xa + S.R) * S.sx)), b = Math.max(a + 0.02, Math.min(S.w, (xb + S.R) * S.sx)); return { S: S, a: a, w: b - a }; }
 
   // ── WHAT IS SEEN ──
-  function deckOf(K) { var u = half(K), w = 2 * u * f, T = 4 * K * w; return { K: K, n: 4 * K, u: u, w: w, T: T, q: st.at * T }; }                         // a whole turn of flat places, which is twice the ring of 2K
+  function deckOf(K) { var u = half(K), w = 2 * u * f, T = 4 * K * w; return { K: K, n: 4 * K, u: u, w: w, T: T, q: st.at * T }; }                         // the flat places of a whole turn, 4K; the ring is half of them, 2K, and the window comes round every half
   function way(p, d) { var j = Math.floor(p / d.w), t = (p / d.w - j - 0.5) * 2 * d.u; return { a: (j + 0.5) / d.n * TAU + Math.atan(t), t: Math.sqrt(1 + t * t) }; }        // the way out that p along them looks, and how much taller the flat place shows it
-  function slope(a) { var c = Math.cos(a), s = Math.sin(a); return Math.abs(c) < 1e-9 ? 1e9 : s / c; }                                                // where on the wall that way out meets it, ahead or behind being one line
+  function slope(a) { var c = Math.cos(a), s = Math.sin(a); return Math.abs(c) < 1e-9 ? 1e9 : s / c; }                                                // where on the wall that way out meets it, the half in front coming round again past the join
   function seen() {
     var g = win.getContext('2d'), d = deckOf(st.K), bar = Math.round(14 * dpr), high = H - bar, y0 = UP * high, from = d.q - W / 2, step = dpr > 1.4 ? 2 : 1, cuts = [0, W], i, k; g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = rgb(INK); g.fillRect(0, 0, W, H); g.imageSmoothingQuality = 'high';
     for (i = Math.floor(from / d.w); i * d.w - from < W + d.w; i++) cuts.push(Math.round(i * d.w - from)); for (i = 0; i < W; i += step) cuts.push(i); cuts = cuts.filter(function (x) { return x >= 0 && x <= W; }).sort(function (a, b) { return a - b; });
     g.save(); g.beginPath(); g.rect(0, 0, W, high); g.clip();
     for (i = 0; i + 1 < cuts.length; i++) { var x0 = cuts[i], x1 = cuts[i + 1]; if (x1 <= x0) continue; var m = way(from + (x0 + x1) / 2, d), c = Math.cos(m.a), xm = slope(m.a), xa = slope(way(from + x0, d).a), xb = slope(way(from + x1, d).a); if (xa > xm) xa = -1e9; if (xb < xm) xb = 1e9;      // a step on which the join falls keeps to the side its middle is on
-      var P = strip(wall, Math.floor(-Math.log(Math.max(1e-9, Math.abs(c))) / Math.LN2), xa, xb), tall = f * c * m.t / P.S.sy; g.setTransform(1, 0, 0, c < 0 ? -1 : 1, 0, y0); tall = Math.abs(tall); g.drawImage(P.S.pic, P.a, 0, P.w, P.S.h, x0, -P.S.yb * tall, x1 - x0, P.S.h * tall); }
+      var P = strip(wall, Math.floor(-Math.log(Math.max(1e-9, Math.abs(c))) / Math.LN2), xa, xb), tall = f * Math.abs(c) * m.t / P.S.sy; g.setTransform(1, 0, 0, 1, 0, y0); g.drawImage(P.S.pic, P.a, 0, P.w, P.S.h, x0, -P.S.yb * tall, x1 - x0, P.S.h * tall); }
     g.restore(); g.setTransform(1, 0, 0, 1, 0, 0);
     for (i = Math.floor(from / d.w); i * d.w - from < W; i++) { var a = Math.max(0, Math.round(i * d.w - from)), b = Math.min(W, Math.round((i + 1) * d.w - from)); if (b > a) { g.fillStyle = i & 1 ? col.odd : col.even; g.fillRect(a, high, b - a, bar); } }
     for (k = Math.floor(from / d.T * 4) - 1; k * d.T / 4 - from < W + 9 * dpr; k++) sign(g, k * d.T / 4 - from, high + 1 * dpr, bar - 1 * dpr, k & 1);
@@ -197,7 +198,7 @@ canvas:focus-visible { outline: 2px solid var(--fg); }
     function spot(a) { var co = Math.cos(a), si = Math.sin(a), q = co * co + c * c * si * si; return q < 1e-12 ? [Wb / 2 + (si < 0 ? -1e5 : 1e5), put(0, 0)[1], 0] : put(si * co / q, c * si * si / q); }
     function lit(a) { for (var k = -3; k <= 4; k++) if (a + k * PI > a0 && a + k * PI < a1) return true; return false; }
     g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = col.panel; g.fillRect(0, 0, Wb, Hb); g.imageSmoothingQuality = 'high';
-    var show = Math.max(0, 1 - c / 0.25); if (show > 0) { g.globalAlpha = show; [0, PI].forEach(function (o, k) { g.fillStyle = k ? col.look2 : col.look; g.beginPath(); var L = put(0, 1), e; g.moveTo(L[0], L[1]); for (var i = 0; i <= 60; i++) { var a = a0 + (a1 - a0) * i / 60 + o, co = Math.cos(a), far = co > 0.12 ? 1 / co : co > 0 || !k ? 8 : 0; e = put(far * Math.sin(a), 1 - far * co); g.lineTo(e[0], e[1]); } g.fill(); }); g.globalAlpha = 1; }
+    var show = Math.max(0, 1 - c / 0.25); if (show > 0) { g.globalAlpha = show; g.fillStyle = col.look; for (var k = -2; k <= 2; k++) { var b0 = Math.max(a0, k * PI - PI / 2), b1 = Math.min(a1, k * PI + PI / 2); if (b1 <= b0) continue; var L = put(0, 1), e; g.beginPath(); g.moveTo(L[0], L[1]); for (i = 0; i <= 60; i++) { var a = b0 + (b1 - b0) * i / 60 - k * PI, far = 1 / Math.max(0.12, Math.cos(a)); e = put(far * Math.sin(a), 1 - far * Math.cos(a)); g.lineTo(e[0], e[1]); } g.fill(); } g.globalAlpha = 1; }
     for (i = -st.K; i < st.K; i++) { var ends = []; for (j = 0; j <= m; j++) ends.push((i + j / m) * PI / n); [a0, a1].forEach(function (a) { a -= PI * Math.round(a / PI); if (a > ends[0] + 1e-6 && a < ends[ends.length - 1] - 1e-6) ends.push(a); }); ends.sort(function (a, b) { return a - b; });
       for (j = 0; j + 1 < ends.length; j++) { var A = spot(ends[j]), B = spot(ends[j + 1]); if (Math.max(A[0], B[0]) < -2 || Math.min(A[0], B[0]) > Wb + 2 || Math.min(A[1], B[1]) > Hb + TALL * u) continue; parts.push({ i: i, a: ends[j], b: ends[j + 1], A: A, B: B, z: A[2] + B[2] }); } }
     parts.sort(function (p, q) { return p.z - q.z; });
@@ -212,15 +213,15 @@ canvas:focus-visible { outline: 2px solid var(--fg); }
   // ── DRAWING ──
   function size(again) {
     var D = Math.min(3, window.devicePixelRatio || 1), w = Math.round(win.clientWidth * D), h = Math.round(win.clientHeight * D); if (!w || !h) return; dpr = D;
-    var s = getComputedStyle(document.documentElement), was = col.panel; ['panel', 'fg', 'even', 'odd'].forEach(function (k) { col[k] = s.getPropertyValue('--' + k).trim(); }); col.look = 'rgba(138,145,157,0.26)'; col.look2 = 'rgba(138,145,157,0.13)';
+    var s = getComputedStyle(document.documentElement), was = col.panel; ['panel', 'fg', 'even', 'odd'].forEach(function (k) { col[k] = s.getPropertyValue('--' + k).trim(); }); col.look = 'rgba(138,145,157,0.26)';
     var bw = Math.round(band.clientWidth * D), bh = Math.round(band.clientHeight * D), u = 0.9 * bh / (S1 + TALL * C1 + FOOT); if (band.width !== bw || band.height !== bh) { band.width = bw; band.height = bh; }
     if (again === true || w !== W || h !== H || u !== U || !wall) { win.width = W = w; win.height = H = h; f = 3 * W / TAU; U = u; make(); } else if (was !== col.panel) wash();
     if (st.auto) st.K = none(); draw();
   }
   function press(id, v) { Array.prototype.forEach.call($(id).children, function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === String(v))); }); }
   function draw() {
-    if (!wall) return; st.at = ((st.at % 1) + 1) % 1; seen(); ring(); var K = none(); $('kv').textContent = st.K; $('K').value = st.K; $('bNone').textContent = K; $('bNone').setAttribute('aria-label', 'The first K with no fisheye to be seen in any place: ' + K); $('bNone').setAttribute('aria-pressed', String(st.K === K));
-    press('segC', st.to ? st.to.c : st.c); $('bGo').textContent = st.go ? 'Stop' : 'Go'; $('bLess').disabled = st.size < 0.2; $('bMore').disabled = st.size > 5; win.setAttribute('aria-valuenow', Math.round(st.at * 360) % 360);
+    if (!wall) return; st.at = ((st.at % 0.5) + 0.5) % 0.5; seen(); ring(); var K = none(); $('kv').textContent = st.K; $('K').value = st.K; $('bNone').textContent = K; $('bNone').setAttribute('aria-label', 'The first K with no fisheye to be seen in any place: ' + K); $('bNone').setAttribute('aria-pressed', String(st.K === K));
+    press('segC', st.to ? st.to.c : st.c); $('bGo').textContent = st.go ? 'Stop' : 'Go'; $('bLess').disabled = st.size < 0.2; $('bMore').disabled = st.size > 5; win.setAttribute('aria-valuenow', Math.round(st.at * 360) % 180);
   }
 
   // ── GOING ──
