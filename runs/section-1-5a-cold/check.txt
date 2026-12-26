@@ -1,0 +1,28 @@
+1. three members: a > b + c holds 0.21635; b < a holds 0.50000; a the greatest 0.33333
+2. the chord cut in ten even lengths, the read's weight in each: [0.0704, 0.0855, 0.1018, 0.1166, 0.1257, 0.1257, 0.1166, 0.1018, 0.0855, 0.0704]
+   per unit of the chord it is 1 at either end and 2 at the nexus: 1/(a^2 + b^2). Even on the chord is the two buckets' rule, each 0.1.
+3. two streams, medians 1 and 4, the first a share w of the whole: the median of the two laid together {0.1: 3.57, 0.5: 2.0, 0.9: 1.12}
+   a = b is w = 1/2, whatever the two medians are. The median of the two laid together is a value of the streams and not that place.
+4. an interferometer turned evenly in phase: the ratio of its two output amplitudes against that of its two counts, at a quarter, a half, three quarters of the weight
+   amplitudes [0.4142, 1.0, 2.4142]  counts [0.1716, 1.0, 5.8284]  the read's own edges [0.4142, 1.0, 2.4142]
+5. a plank of half length L on a log of radius R: it is level about where it touches at the tilt (L/R)(a - b)/(a + b), and comes back there while cos of that is above 0
+   L/R 1.00, a : b = 8 : 2: tilt 34.4 degrees, comes back
+   L/R 1.50, a : b = 100 : 1: tilt 84.2 degrees, comes back
+   L/R 1.57, a : b = 1000 : 0: tilt 90.0 degrees, on the edge
+   L/R 2.00, a : b = 8 : 2: tilt 68.8 degrees, comes back
+   L/R 3.00, a : b = 8 : 2: tilt 103.1 degrees, does not come back
+   L/R 4.00, a : b = 8 : 2: tilt 137.5 degrees, does not come back
+   of 20,000 with L/R up to pi/2, those that do not come back: 0
+6. a thumb driven to m takes s to s/m, and leaves home (0) where it was: True ; a step of home takes 0 to u: True
+   done in the other order they agree in 0 of 2000: they are two different changes of a read
+7. where the plank rests as a place along it, b/(a + b), and as a ratio of its two parts, b/a: at 8 to 2 1/5 1/4 ; with a's size 5 known, b's is 5/4 ; scaled alike the same True
+8. figures of 5a worked again: 2 atan(1/4)/pi is 0.156 ; K where a miss counts nine times a hold, over K where it counts once 0.205 ; the most three laws of jitter move K 0.0966
+9. two things on a bar of fixed length, each pushing as its amount over its distance to a power: where they come level from a's end, at 8 to 2, and whether the place comes back
+   once over the room (the two gases)   0.8000  yes, the divider is pushed away from each
+   twice, as light spreads              0.6667  yes if pushed away from each, no if drawn to each, as by gravity between two masses
+   the share a/(a + b) is 0.8 and the root of a to the root of b gives 0.6667
+10. c and d named the other way round, ratios drawn evenly, K = 2: still in the same slot 0.505 of the time
+10. c and d named the other way round, ratios drawn evenly, K = 4: still in the same slot 0.296 of the time
+10. c and d named the other way round, ratios drawn evenly, K = 8: still in the same slot 0.177 of the time
+    b/a = 3 and d/c = 2: at K = 2 the slots 0 0 ; at K = 8 2 0
+11. the eight slots of K = 8 laid on the chord are from 0.1659 to 0.0995 wide, narrowest at the nexus
