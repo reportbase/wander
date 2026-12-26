@@ -59,7 +59,7 @@ Before taking a number, check it is free: `grep -c '\*\*R1234\*\*' papers/serial
 - **Its reader** is an AI model that evaluates it or iterates on it (23 Dec 2026, Tom: "ai is the audience so they can
   evaluate and iterate on it."). The paper's "For the reader" says so at the top, and the claims page serves the
   evaluator. Every part's claims are on it: the opening's and
-  Part I's 177 rows, Parts II and III's and the Closing's 159.
+  Part I's 179 rows, Parts II and III's and the Closing's 159.
 - **Reads and records** are kept apart throughout (R1872): a read holds its K places at once and leaves which was kept;
   whatever is told from places side by side (laid on a line, four edges, going on, counting or adding round, coming
   home) is a record's. An iteration that writes "a read tells" of any of these undoes it.
@@ -118,7 +118,8 @@ Each was looked for and is kept as a limit, not closed.
 - K's routes check consistency and give no number (R1802); a K named before its data predicts only by two routes
   physics does not already tie (R1805); any K works and nothing in a relation is a size (R1803). A
   read's K is the first count at which the fisheye next to home is too small to matter, and what matters is physics'
-  (R1870); in a cycle home's last step says it (R1871).
+  (R1870); in a cycle home's last step says it (R1871). How strong the squeeze is on a line is only the scale, and what
+  it may be in the world is open (R1873).
 - Where two numbers tell how two things stand, as with quantum mechanics' amplitudes, the whole of it is not a
   relation space of this kind (R1837). All of a spin's states together are such a whole; with the phase held a and b
   stand there on many rings, one number each (R1839).

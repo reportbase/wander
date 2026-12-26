@@ -19,6 +19,13 @@ that keeps the K places alike. The fourth was killed at one number of twelve: tw
 better than said, since over one road they miss together (`after.txt`). `shows(co)` gives how far what lies across is
 off half way for a made-up pull; `follow(th)` is the first page's write after any row of places.
 
+*`runs/read-alone/squeeze.py`, the squeeze that completes the stage (26 Dec 2026, Tom: "just see something that is needed
+to complete the stage."; "yes, record the squeeze ruling and make those additions").* The check of R1873 (output
+`squeeze.txt`, about 1 s; §3 "The squeeze completes the stage", C3.23, C3.24). The step on a line at strengths over, at and
+under 0; its strength as only the scale, in fractions; that K places ending at what lies across leave it no other form;
+half the places within one scale; and, for a pair on a road, the gap half way on, which is the same from everywhere only
+where the pull is even. The pulls themselves are `runs/ivg/ivg.py`'s.
+
 *`runs/read-alone/matters.py`, when the fisheye stops mattering (26 Dec 2026, Tom: "relation space does not give K. k is
 when the fish eye distortion is small enough not to matter.").* The check of R1870 (output `matters.txt`; §3 "K is when
 the fisheye stops mattering", C3.22). `eye(K)` is the fisheye in the place next to home, the outer half over the inner

@@ -1695,3 +1695,10 @@ are kept apart, a read leaving only which of its K places was kept, and laying p
 on, counting or adding round and coming home all a record's. The paper's text is not changed: the six passages it
 covers, in §3, §5a and §6, were put right earlier the same day. Their claim rows name it. No premise, limit or claim is
 moved.*
+
+*26 December 2026: R1873 added to §3 as "The squeeze completes the stage", after "K is when the fisheye stops mattering"
+(Tom: "there is kind of a forced squeezing here, when physics meets geometry, or the play is drawn on the stage."; "just
+see something that is needed to complete the stage."; of the wording offered, "yes, record the squeeze ruling and make those
+additions"). It has the made-up gravity of `plans/ivg-plan.md` in it, with a shorter proof that a pair's pull has to be even
+and where that is already known. C3.23 and C3.24 are new, and four references. The first page's "Left to physics" now names
+when the next read comes too, which IVG found missing. No premise is moved.*

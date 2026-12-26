@@ -256,3 +256,21 @@ against each other by over twice the miss, where 5% to 7% of acts with no lump d
 All of it is worked out from rules we made up, and none of it is evidence about the world, about gravity, or for the
 stage. The pieces are classical. No new number (R1698), and no ruling. The hand working of G3 for a pair has still not
 been searched for.
+
+## After run 1: a shorter proof for a pair, and where it is known (26 December 2026)
+
+*The proof.* Take the two gaps that start from (0, 1) and (1, 0), as one pair of numbers g(x), so that g × g′ = 1 all along
+the road. Any two let go together at x have the gap g(x) × g(y) at y. Coming home after π from everywhere is g(x + π) =
+−g(x). What lies across being half way is g(x) × g′(x + π/2) = 0, from every x. Put D(x) = g(x) × g(x + π/2), the gap half
+way on. Then D′ = g′(x) × g(x + π/2) + g(x) × g′(x + π/2). The second part is 0 as it stands. The first is the same
+statement made from x + π/2, since g′(x + π) = −g′(x). So D is the same everywhere. As g′(x + π/2) lies along g(x), it is
+−g(x)/D, and going on another half way, g″ = −g/D². The pull is 1/D² everywhere. It asks nothing of the pull's sign, and it
+needs no small unevenness, as the hand working in the plan did. `runs/read-alone/squeeze.py` shows D even for the even pull
+and from 0.833 to 1.25 for the one made to hide.
+
+*Where it is known.* A second quick search led to Balestro, Martini and Teixeira 2019 (arXiv 1809.02975, section 5 read).
+Their Theorem 5.3 has it for a pull that is nowhere 0, as a statement about plane norms: where the quarter of the way
+round is the same from everywhere, the norm is the ordinary one. They take it from Alonso and Benítez 1997 (not opened):
+of all smooth round outlines with a centre, only an ellipse is cut into four equal parts by every two of its diameters that
+lie across from each other. So "has still
+not been searched for", at the end of run 1, no longer holds, and the result is not ours.
