@@ -648,10 +648,10 @@ the section 5 repairs"): twenty-five places, all repaired, the figures behind th
 whole record's two uses, *freed*, and what "spread evenly over its place" means in each passage.*
 
 *`plans/section-1-5a-cold.md`, `runs/section-1-5a-cold/check.py` (26 Dec 2026, Tom, asked whether to read §1 and §5a cold:
-"yes"): the definition and the mechanism read by a Claude new to them and by the one that keeps the paper. 32 repairs, none
-made yet, and one point for Tom, whether the beam sets the next read (R1654) or, as later rulings have it, only drives the
-thumb. One exact line lacks a condition: two things pushing on what divides them level it at the share only where each push
-goes as its amount and once as its room.*
+"yes"): the definition and the mechanism read by a Claude new to them and by the one that keeps the paper. 32 repairs, all
+made the same day, and one point for Tom, ruled as R1886 (Tom, of both: "yes"): the beam, the plank and the wall drive the
+thumb, and none of them sets the next read. One exact line lacked a condition: two things pushing on what divides them level
+it at the share only where each push goes as its amount and once as its arm or against its room.*
 
 *`plans/section-6-cold.md`, `runs/section-6-cold/check.py` (26 Dec 2026, Tom, asked whether to read §6 and §6a cold: "yes"):
 the two vantages and the whole numbers read by a Claude new to them and by the one that wrote part of them. 24 repairs, all made

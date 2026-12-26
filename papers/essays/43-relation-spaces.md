@@ -65,13 +65,12 @@ Each line names the pair, its home and horizon, its corner, and where the series
 | h and v as | Home / horizon | The corner | Where it is met |
 | --- | --- | --- | --- |
 | run and rise of a slope | flat / sheer | one-for-one | the chart itself; `ring.html` |
-| an object's size against its distance | all size / all distance | the thumb | the cull, edges at H·tan(jπ/2K) (R1629) |
-| a vector's two components (a galaxy's e₁, e₂) | along one axis / along the other | equal components | FWD, ISO: about three million KiDS galaxies carry the turn's weight, quartiles within 0.6% |
+| a vector's two components (a galaxy's e₁, e₂) | along one axis / along the other | equal components | ISO: about three million KiDS galaxies carry the turn's weight, quartiles within 0.6% |
 | a ball's direction on the pool table, strike to rest | along one rail / along the other | the diagonal | the pool engine holds directions as pairs (R1604) |
-| an oscillation's height and rate | at the top, at rest / at the middle, fastest | an eighth of a cycle past the top | a swing's phase |
+| a swing's height and rate, each as a part of its greatest, its pull in proportion | at the top, at rest / at the middle, fastest | an eighth of a cycle past the top | a swing's phase |
 | a spin's two amplitudes, the phase between them held | up / down | equal, on the equator | R1626, R1839; Born's weight is the heat at one slope (R1558) |
 | light polarized along a line, Ex and Ey | along x / along y | the diagonal | a direction of the field |
-| an interferometer's two outputs, the phase between them held | all in one port / all in the other | balanced | amplitudes, split and recombined |
+| an interferometer's two output amplitudes, the phase between them held | all in one port / all in the other | balanced | amplitudes, split and recombined |
 
 In every row the two are anchored and turned: rotating the frame, advancing the phase, rotating the state each moves
 along the same relation space, and each composes by the same law. The weight on it is the same in every row; what
@@ -109,12 +108,14 @@ event's time and place, a particle's energy and momentum (the boost), a free par
 shear). They have maps of their own, and in three parties the boost keeps a curvature of −1, not +1 (CRV run 1). They
 are not relation spaces (R1692).
 
-**Not one quantity.** A temperature, a mass, a count: a relation needs two parties, and a single number is a write's
-record, a thing.
+**Not one quantity.** A temperature, a mass, a count: a relation needs two members, and one quantity alone has nothing
+to stand against.
+
+**Not a size against a distance.** A thing has its size whatever its distance, so the two are not anchored. They are two
+lengths, told against each other.
 
 **Not a split of two totals.** Two counts each summed, then shared out, arrive as totals, not as one relation's two
-sides, and carry a different weight, the sum share's, not the turn's (FWD, ISO; ISO's shuffle reproduces Arnold and
-Brockett 1992). Telling the two apart in data is a measurement, and the series has made it.
+sides, and carry a different weight, the sum share's, not the turn's (FWD). Telling the two apart in data is a measurement, and the series has made it.
 
 **Not one facing.** A facing is a member, and the relation space is every way its facings stand relative to each other,
 not any one of them (R1679, R1733). One facing alone, full or empty, measures a quarter turn, π/2, the double vantage's

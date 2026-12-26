@@ -10643,6 +10643,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1886** (26 Dec 2026; Tom: "yes", asked whether to make the 32 repairs to §1 and §5a and to record the wording
+  drafted with them). **The beam, the plank and the wall are ways to drive the thumb. Where they come level is where
+  the thumb ends, and home stays where it was. So none of them sets the next read. That is the write's: home goes to
+  the middle of the place that was kept, which is put in.** R1654 had the beam as a candidate for how the next act is
+  set, its write moving the pivot toward level. It is older than the rulings that part the thumb from home: the thumb
+  is the unit and not the centre (R1757), the plank and the wall drive it and never home (R1833), and home goes to the
+  middle of the kept place (R1847, R1882). The two are different changes of a read: a thumb driven to m takes s to s/m
+  and leaves home alone, a step of home takes home to another place, and in 2,000 of 2,000 draws the two did not come
+  to the same when done in the other order (`runs/section-1-5a-cold/check.py`). It changes the first clause of R1654
+  and R1753's line on it. The beam stays a picture, its tilt the bit of a K = 2 read, its step rule its one choice,
+  and what tips it need not be gravity (R1655). The balance whose support slides is a bismar; a steelyard's stands
+  still. What in the world does the write's part, in general, is open. No premise moves. No new number (R1698).
 - **R1885** (26 Dec 2026; Tom: "yes", asked whether to make the 24 repairs to §6 and §6a and to record the wording
   drafted with them). **What stands for where a thing is, is the middle of the place that was kept, and that is put in
   with the write. The nexus is the stage's median, which is a result, and it does not stand for the thing. So the single
@@ -15710,6 +15722,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   R1613's, R1674's, R1787's and R1798's rules put right; the physics paper §1.3 and four more places; essays 2, 4, 14,
   42 and 43 and their corrections; the notes of `two-points.html`, `faces.html`, `levels.html` and `demos.html`. No
   premise moves.
+- **R1886 recorded, and sections 1 and 5a read cold** (26 Dec 2026; Tom: "yes" to reading them, and "yes" to the
+  repairs and the ruling). *Reads and Writes* §1, §5a, two paragraphs of §5 and one of §8: 32 repairs, listed in
+  `plans/section-1-5a-cold.md`. Three exact lines lacked a condition. R1756's "plug in any two" holds where each push
+  goes as its amount and once as its arm or against its room; R1755's plank has a rest only where the tilt it needs is
+  under a right angle; and R1759's c and d named the other way round are in another place, not always in another slot.
+  The definition is an anchored pair, different and composed by the turn, and not a + b = 1 alone (R1692). The chord
+  is drawn even and the read's weight is not even on it. An object's size against its distance is out of §1's table
+  and essay 43's, the pair not being anchored; ISO, and not FWD, is the vector's row, and an interferometer's row is
+  its amplitudes. That there is a relation space is put in, once (R1719). The run SCM's staircase is no write and
+  leaves home where it is (R1746, R1874). C1.1, C1.5, C1.6, C1.7, C1.11, C5a.2, C5a.3, C5a.8 and C5a.9 changed, C5a.10
+  new; both rules files, with R1654's, R1692's, R1752's, R1753's, R1755's, R1756's, R1758's, R1759's and R1768's rules
+  put right; essay 43. No premise moves.
 - **Sections 3 and 4 read cold** (26 Dec 2026; Tom: "yes, read sections 3 and 4 cold"; "yes, make the repairs and draft the
   four wordings"; no ruling). *Reads and Writes* §3, §4 and a sentence of §5: 29 repairs, listed in
   `plans/section-3-4-cold.md`. One number was wrong by a factor of two, R1802's 75% choice, 3.29√n and not 1.65√n; that every
