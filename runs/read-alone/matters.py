@@ -1,5 +1,5 @@
 # K is when the fisheye stops mattering (*Reads and Writes* section 3, C3.22, R1870; 26 Dec 2026, Tom: "relation space
-# does not give K.  k is when the fish eye distortion is small enough not to matter."). Mathematics; needs mpmath.
+# does not give K.  k is when the fish eye distortion is small enough not to matter."; part 7 is R1876's). Mathematics; needs mpmath.
 #   python3 -I runs/read-alone/matters.py | diff - runs/read-alone/matters.txt
 from fractions import Fraction as F
 import random
@@ -60,3 +60,12 @@ while n < 3000:
     if s * t == 1: continue
     n += 1; off += add(add(s, t), -s) != t
 print(f'   {n} places and steps by chance: wrong in {off}.')
+
+print('7. One K for each threshold (R1876). The fisheye next to home and the quantization loss both fall at every step of K:')
+top = 2000; e = [eye(K) for K in range(2, top + 1)]; l = [1 - (sin(pi / (2 * K)) / (pi / (2 * K))) ** 2 for K in range(2, top + 1)]
+print(f'   K = 2 to {top}: the fisheye rises or stays in {sum(b >= a for a, b in zip(e, e[1:]))}, the loss in {sum(b >= a for a, b in zip(l, l[1:]))}, and at nothing in {sum(x <= 0 for x in e + l)}.')
+bad = 0
+for _ in range(500):
+    y = mpf(10) ** random.uniform(-5.5, -0.4); under = [x < y for x in e]; k = under.index(True)
+    bad += not all(under[k:]) or any(under[:k])
+print(f'   500 thresholds by chance: a K past the first that is not under it, or one before it that is, in {bad}.')

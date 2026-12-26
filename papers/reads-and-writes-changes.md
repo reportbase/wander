@@ -1722,3 +1722,12 @@ there; the outside polygon tied to the loss, and the two on either side of it, n
 *26 December 2026: R1875 added to §4 "Whether K is too small is physics' to say", after R1874 (Tom: "k must be found.
 discreteness would not be continuous if was not."; of the wording offered, "yes, record that K must be found in section 4").
 C4.37 is new. No premise is moved, and the first page is not changed.*
+
+*26 December 2026: R1876, what K is, put in §3 "K is when the fisheye stops mattering" and in §4 "Whether K is too small is
+physics' to say" (Tom: "k is the first size that the fish eye distortion is below the paints threshold that the difference
+between discreteness and continuity can be detected"; of the wording offered, "yes, record the definition and put it in
+sections 3 and 4"). "Too small to matter" is now "below the paint's threshold" in those two sections. The sentence put in
+the same day with R1875, that the ring of places closes at every K, found or not, is taken out: K is found by the fisheye
+and the join does not say which, which came of Tom's "can k=2 wrap around? no" and "the first and last items must join with
+no fish eye distortion in the front horizon." C3.22 and C4.37 are changed. No premise is moved, and the first page is not
+changed.*

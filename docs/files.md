@@ -42,7 +42,9 @@ when the fish eye distortion is small enough not to matter.").* The check of R18
 the fisheye stops mattering", C3.22). `eye(K)` is the fisheye in the place next to home, the outer half over the inner
 less 1; `first(f, e)` the first K at which a measure is no more than e. By halves and by the next place over give K one
 to two, so name the measure with the number. `all-round.html` finds another K, the first at which the whole round is
-under one pixel: that is its own measure, with the screen's pixel for what matters.
+under one pixel: that is its own measure, with the screen's pixel for what matters. Its seventh part (the same day, R1876,
+which says "below the paint's threshold" for "too small to matter") checks that the fisheye and the quantization loss fall
+at every step of K, so that each threshold gives one K.
 
 *`papers/reads-and-writes.md` §6a and §15b (26 Dec 2026, Tom: "yes, move most of section 6a to Part III").* The primes
 changed no premise (R1800), and the section was 435 lines of Part I. §6a keeps why K is a whole number and what naming its

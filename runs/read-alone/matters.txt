@@ -30,3 +30,6 @@
    K 1024:  2.0031    0.001538    1.574       3.0
 6. Any place can be home. Turned so that its near edge is home, a place runs from 0 to t again. In fractions:
    3000 places and steps by chance: wrong in 0.
+7. One K for each threshold (R1876). The fisheye next to home and the quantization loss both fall at every step of K:
+   K = 2 to 2000: the fisheye rises or stays in 0, the loss in 0, and at nothing in 0.
+   500 thresholds by chance: a K past the first that is not under it, or one before it that is, in 0.
