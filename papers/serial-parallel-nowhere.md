@@ -14088,6 +14088,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The chain brought up to date a nineteenth time** (26 Dec 2026; Tom: "Update the chain"; `plans/written-levels.md`):
+  after SHN run 1; step 7 moved (with each level to its own limit a shock is undone top first, a level adding a time,
+  not a factor, 1.79 from four levels to eight) and step 9 (handed one criterion, the criterion carries the shock, the
+  parts climbing 2.2 to 7.3 doublings too fine and back 2.4 to 3.9 times as late); open: why the mean-field law runs
+  fast, and how much of the deep nests' overshoot is the floor's; a sentence offered for §4, held, not ruled; no paper
+  text changed. No new number (R1698).
 - **§3's stretch and §5a's thumb put right** (26 Dec 2026; Tom: "Make the six changes", after a search of the paper
   for passages that give the read what only kept places tell; no ruling): "The stretch tells K" had four edges on a line
   tell K with no one holding them, and "the places counted right round" as another way. Both are a record's: held edges

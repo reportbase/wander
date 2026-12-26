@@ -803,6 +803,39 @@ and N2 held). Run 12b also showed that n\* at these depths is a thin measure: Bo
 leaves. "What is left of the step is near what the field's times in a slot give" stands, with that caution.
 Fredericksburg's gap is 0.31 without its day, not 0.11, within the path noise run 12 found. Nothing ruled changes.
 
+## The chain brought up to date a nineteenth time (26 Dec 2026, after SHN run 1)
+
+*Tom: "Update the chain". What moved since the eighteenth update: what a shock does to the found nest
+(`plans/shn-plan.md`, run 1; `runs/shn/shn.py`), every level of five nests knocked to K = 2 at once and followed, in
+both of the found panel's modes. Held, not ruled; no paper text changed. Synthetic data on the series' own model.*
+
+| # | Step | What moved |
+| --- | --- | --- |
+| 7 | K is handed down: about 1.16√m times the K above, a level. | With each level to its own limit, a shock that knocks every level to 2 is undone top first, since each level counts against the one above: the top is back in 62 to 68 acts and each level below 25 to 61 acts after the one above. A level adds a time, not a factor: the parts of eight levels of pairs are back in 320 acts against 179 for four, 1.79 times (the law's 1.76), where BYT's cycle takes about four times as long for each level deeper. |
+| 9 | Each level throttled to its own limit, the whole holds less often (0.20 to 0.32). | Handed one criterion from the whole's count, the criterion carries the shock. Pushed to between a sixth and a thirtieth of where it settled while the whole misses, and to its floor at six and eight levels, it lets the parts climb 2.2 to 7.3 doublings too fine; the whole then misses 0.05 to 0.11 over acts 100 to 300, far under its 0.2. The parts come back 2.4 to 3.9 times as late as with each level to its own limit (386 to 779 acts), and the criterion within 336 to 502. From act 1,000 on the whole misses 0.200 again: the carrying ends. |
+
+**The moving parts, now.**
+- **Which way K flows, after a shock.** The parts' K still bounds the levels above, and the criterion still flows down.
+  What a shock shows is the order of the climb back: top first, each level a steady time after the one above, because
+  each level's count is against the level above's K. That is the order of the counts, not a third direction.
+- **A handed criterion pays for a shock twice.** Once in the misses during the shock and once in parts held too fine
+  after it, the more the deeper the nest. Holding the whole at its share by one criterion is bought with that.
+- **Two climbs, two laws.** The found staircase moves log₂ K at a steady rate, so depth adds time; BYT's cycle wins a
+  level with credits of 1/W(n), W about quadrupling, so depth multiplies it. Both are rules put in, and which a thing
+  would have, if any, is not said (R1809).
+- **Still open.** Why the mean-field law runs fast: every level came back later than it gives, 6% to 40% with each level
+  to its own limit and 17% to 94% handed, most at the top of the deep nests. How much of the deep nests' overshoot is the
+  floor's (0.005, put in; reached at six and eight levels). What in a thing, if anything, does what the found panel does.
+- **Thresholds.** S1's band (1.4 to 2.5) and the 40% lines of S2 and S5 were choices, said so in the plan; the law's
+  figures under them were worked from the composition law before the run. S2 held at its edge, 40% at one level.
+
+**What the ruled text would need, if this were ruled** (offered, held; not ruled). *Reads and Writes* §4 "If a thing is
+written in levels", after "(`nested-levels.html`, `runs/fkp/check.mjs`).", could add: "A shock that knocks every level
+coarse is undone top first, each level a steady time after the one above, where each finds its own limit; held by one
+criterion from the whole's count, the criterion carries the shock: pushed low while the whole misses, it lets the parts
+climb past where they settled, and they come back two to four times as late (`runs/shn/shn.py`)." It would take C4.16
+extended and be recorded under R1809. That is Tom's to rule; until then the paper stands as ruled.
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous
