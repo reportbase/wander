@@ -136,4 +136,4 @@ shock are put in; q is chosen. A slow outer setting that overshoots after a dist
 nest of cycles carries a shock in its criterion says nothing of whether a thing does (R1809).
 
 **In the chain** (26 Dec 2026, Tom: "Update the chain"): `plans/written-levels.md`, the nineteenth update, steps 7 and 9;
-a sentence for §4 offered there, held, not ruled.
+a sentence for §4 offered there, added the same day (Tom: "Add and record").

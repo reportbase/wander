@@ -1645,3 +1645,10 @@ passage to section 15"). It is a run on measured swings (SWB), and stands with w
 other word, both tables and every figure are as they were. §5's "A turn gone through again" points to it, and §15's
 opening names the code. C5.58, C5.59 and C5.64 are under §15 with the numbers they had. The first page is not changed
 and nothing new is ruled.*
+
+*26 December 2026: a sentence added to §4's "If a thing is written in levels", after the found nest's criterion (Tom:
+"Update the chain", then, of the sentence offered in its nineteenth update, "Add and record"). A shock that knocks every
+level coarse is undone top first, a steady time a level, where each level finds its own limit; held by one criterion
+from the whole's count, the criterion carries it, the parts climbing past where they settled and coming back two to four
+times as late (SHN run 1, `runs/shn/shn.py`). C4.16 extended and the state page's line with it; recorded under R1809.
+The first page is not changed and nothing new is ruled.*

@@ -836,6 +836,9 @@ criterion from the whole's count, the criterion carries the shock: pushed low wh
 climb past where they settled, and they come back two to four times as late (`runs/shn/shn.py`)." It would take C4.16
 extended and be recorded under R1809. That is Tom's to rule; until then the paper stands as ruled.
 
+**Added** (26 Dec 2026, Tom: "Add and record"): the sentence in §4 as offered; C4.16 extended and the state page's
+line with it; recorded under R1809.
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous
