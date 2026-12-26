@@ -399,7 +399,7 @@ Each bold head, and each italic head under it, with what it cites and, in bracke
 
 - 3660: Sizes or none — R1578, R1580, R1600, R1613, R1633, R1642, R1674, R1681, R1694, R1743, R1761, R1766 — [C6.1]
 - 3680: By its curve, or by its coming home — R1643, R1704, R1796, R1804, R1810, R1814, R1830 — `runs/read-alone/closes.py`; `two-vantages.html` — [C6.7]
-- 3703: The swelling added round — R1603, R1607, R1814, R1853 — `runs/read-alone/round.py` — [C6.8]
+- 3703: The swelling added round — R1603, R1607, R1814, R1853 — `runs/read-alone/round.py`; `all-round.html` — [C6.8]
 - 3716: K and N relation spaces — R215, R1613, R1633, R1658, R1666, R1728, R1764, R1766, R1768, R1769, R1806 — `plans/kn-search.md` — [C6.2]
 - 3743: Declared and named — R1709, R1773, R1784, R1786 — `runs/eight/check.py`; `plans/eight.md` — [C6.3]
 - 3759: What the dual vantage reconciles, and what it costs — R1625, R1634, R1636, R1641

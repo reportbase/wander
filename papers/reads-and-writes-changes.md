@@ -1604,4 +1604,5 @@ added up the fish eye distortion of a given k all the way around the circle I wo
 then, of what was worked out, "Add it to the paper"). Each place's swelling is exactly 1 + s s′; taken out, the K places
 to what lies across add to K tan(π/2K), falling to π/2 from above by π²/(12K²) for a fine read, as the loss and four
 edges do; the straight lines across add to K sin(π/2K), their total over π/2 squared being what a read keeps. The adding
-is a record's and π/2 a total. C6.8 is new. The first page is not changed and nothing new is ruled.*
+is a record's and π/2 a total. C6.8 is new, and `all-round.html` shows it (the same day, "can you create
+a 360 degree drawing"). The first page is not changed and nothing new is ruled.*
