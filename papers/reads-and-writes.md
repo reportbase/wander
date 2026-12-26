@@ -1393,6 +1393,20 @@ kinds, and that a step which comes home is a turn, are classical; the use made o
 **Checked** (`runs/read-alone/joined.py`): in fractions for N = 3 to 120, and by going on from four edges for N = 4 to
 200, 997 and 1000 (`four-edges.html` shows it).
 
+**Four edges tell where the vantage stands.** Two places side by side on a line look alike only from where the distances
+to their two outer edges are as the two widths, and those places make a circle (Apollonius's). Three places in a row
+give two such circles. For the edges of a ring the two cross, once on each side of the line, and from either crossing
+every later step looks the same. So the four that tell K tell the vantage's place with it: the spot on the line straight
+ahead of it, and how far off the line it stands, all but which side it is on. Even steps have two straight lines in
+place of the circles, which never cross, and doublings have one circle inside the other. So what never comes home has no
+place off the line from which its steps look alike. Three things are not told. The spot straight ahead is the line's and
+not the read's home, since any place can be home. The distance comes in the widths on the line, and is a length only
+where the line is measured, so nothing is sized by it (R1674). And the place goes with the line, as K does not: the same
+four in a picture of the line tell the same K and another vantage. It is told as well as K is and no better: the vantage
+is out by the share of its distance off the line that K is out by of itself. The circles are classical; that four edges
+give a read's vantage and its K together was not found in two searches. **Checked** (`runs/read-alone/stands.py`): in
+fractions, on 3,000 vantages and lines got by chance.
+
 **Equal slots carry the most.** Slots of equal weight carry the most bits per slot, the quantile quantizer's classical
 result. **Measured** (BIT run 1, on LIGO's strain and KiDS's galaxy shapes, K = 2 to 64): the Cauchy's slots, fixed
 from K alone, came within 3·10⁻⁵ to 2.6·10⁻⁴ bits of log₂ K; the chord's equal steps, rational and π-free, fell short
