@@ -1762,3 +1762,11 @@ the read's mechanism", are one, with the first inside the second. "What K is" co
 measured on the wind, the humidity and the Earth's field moved to §15, "How deep a cycle settles on a stream". The squeeze's c
 is κ. The first page's row "One K only" says whose handover is meant. C3.7, C3.23, C4.9, C4.12 and C4.15 are changed, and
 C4.25 and C4.28 to C4.36 point to §15. No premise is moved.*
+
+*26 December 2026: the four places in §3 and §4 where two rulings disagreed, settled by R1881 to R1884 (Tom, asked
+whether to record the four wordings and put them in the paper: "yes"). A read is laid on the density map and is not the
+map (§3 "What a read is"). After a write home goes to the middle of the kept place, and the gap it goes is home's step
+and not the thumb (§3 "Nothing picks a point"). A threshold gives the least K, and a thing may keep a larger one (§4
+"What K is"). "Thing" has two senses, said on the first page and at §4 "A thing is a write". The opening, §5 "The cycle
+closed, with no ledger" and §9 "A chain of pivots" have a line each in keeping. C3.26, C3.27 and C4.39 are new, C3.15
+and C4.1 changed. No premise is moved.*

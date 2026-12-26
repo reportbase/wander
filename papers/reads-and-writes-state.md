@@ -178,13 +178,9 @@ Held, not ruled:
    its close ends does so and never rests, which R1812 now says too. Open: which the fluid's rings are; no published
    timing found is long enough to tell, and the words found ("irregular", "non-periodic") lean against a clock
    (`plans/baf-plan.md`).
-4a. The words used two ways in Part I are all ruled (R1820 to R1823, R1825), and Parts II and III use them so.
+4a. The words used two ways in Part I are all ruled (R1820 to R1823, R1825, R1884), and Parts II and III use them so.
    "Mechanism" has two uses, both named where they stand: the read's, which the Cauchy is, said as a weight (R1878),
    and §5a's, which drives a thumb (R1756).
-4b. Four places where two rulings disagree, found when §3 and §4 were read cold, a wording drafted for each and none ruled
-   (`plans/section-3-4-cold.md`): whether a read is the density map or is laid on it (R1540, R1707); whether a write moves
-   home to the nexus or to the middle of the kept place (R1822, R1847); one K to a threshold, and a band of several counts
-   (R1876, R1812); and "thing", which is a write and is also what a write is kept of (R1679, R1847).
 
 ## Open questions
 

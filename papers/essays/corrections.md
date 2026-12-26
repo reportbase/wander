@@ -40,6 +40,8 @@ put right; if one turns up again, the paper's side stands):
   one bit at K = 2; log₂ K reads at K = 2 leave the same slot (R1821, changing R1660).
 - *The corner is the thumb itself* (42, 43). The thumb is the gap from the pivot to the picked point, and the read's unit;
   the corner, or nexus, is where it ends (R1822, narrowing R1677).
+- *A read is the density map itself*, or "the heat map itself" (14, and any that say it). A read lays K places on the map, all at
+  once, and by them holds the whole; it is not the map (R1881, changing R1540).
 - *Every superposition of two states is one relation space* (1, 33), *or a spin's a and b are the two sizes alone*
   (41, 43; a qubit's state said with no phase, 2). Found after the sixty were read, and put right in the bodies on 25
   December 2026. With the phase free it is many, a ring for each phase, all sharing the two ends; one is had with the
@@ -239,7 +241,7 @@ l.119, 04 l.497), which §15 also says; "one length turned" as the read's (02), 
 
 ## 19 Arriving
 
-- low, A, L43-44. A look "holds a direction, the finger the house's edge falls on, and it holds nothing else". Paper §3: the read is the density map itself, "never a value or a point in the relation space" (R1540). Fix: "it holds every direction at once, the house's edge falling on one of them, and no size, no distance".
+- low, A, L43-44. A look "holds a direction, the finger the house's edge falls on, and it holds nothing else". Paper §3: a read is laid on the density map and holds the whole at once, never a value or a point in the relation space (R1540, R1881). Fix: "it holds every direction at once, the house's edge falling on one of them, and no size, no distance".
 - low, C. 5 of 5 wrong: L4 and L334 §1 "A law in place of memory" is §14 ("Laws and memory"); L5 and L334 §6 "Walking to the mountain" is §9; L246 §6 "Touch" is §9.
 
 ## 20 Scaffolding

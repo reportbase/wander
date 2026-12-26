@@ -403,8 +403,8 @@ parts is an address or a slot, the play. So it is observation's unit, smallest a
 map over every value between 0 and 1, whose own symmetry fixes the corner, the near field's border. Its ends are a
 bit's 0 and 1; the bit is the write's unit, the sweep the read's (*Reads and Writes* §3, §5). [reading]
 
-**The read is the heat map, and synchronous.** (R1539–R1542.) A read is the whole map, the heat at every reading at
-once, not one value on it; arctan, which turns the map into one number accumulated from home, is the DHV's. The same
+**A read is laid on the heat map, and synchronous.** (R1539–R1542, R1881.) A read holds the whole at once by its K
+places, the map being the weight they share, and it is not one value on the map; arctan, which turns the map into one number accumulated from home, is the DHV's. The same
 heat looks different by what it is counted per: per unit of v/h it is highest at home, per unit of ln(v/h) it is hv =
 ½·sech(ln(v/h)), highest at the corner (in space h·v·v₂, highest on the thumbs' diagonal). In computing terms the read
 is one frame: the heat its fixed layout, the paint landing in every slot at once, with no order inside it, no stored
@@ -416,7 +416,7 @@ how a standpoint works, not what the world computes.
 **A point is the geometric index** (*Reads and Writes*, R1596). An array is points with an index on each, and a point
 is an index drawn. In physics the array is the instrument's: a detector's pixels, a spectrometer's channels, a
 telescope's grid on the sky. Each is an address in the heat map's layout, the slot where a count meets the map, and
-the paint is what the count records there. The read is the map, given whole, not any one slot and not a pass through
+the paint is what the count records there. The read is laid on the map and holds the whole, not any one slot and not a pass through
 them; so a reading is never the pixel's index, and the grid is laid by the instrument, not by the read. A finite grid
 reaches the horizon only where the heat places its slots (K, not N; *Reads and Writes* R1575).
 

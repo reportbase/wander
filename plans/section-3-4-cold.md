@@ -4,9 +4,9 @@
 sections 3 and 4 straight through. I read them too, though I had written part of them. Each point below was then checked in
 the paper, in the rulings or by a short calculation (`runs/section-3-4-cold/check.py`). Line numbers are the paper's before the
 repairs. All 29 repairs were made the same day (Tom: "yes, make the repairs and draft the four wordings"). The four at the head
-of the list wait on Tom, with a wording drafted for each at the end.
+of the list have a wording each at the end, and were ruled the same day (R1881 to R1884; Tom: "yes").
 
-## For Tom to settle (4)
+## Settled by Tom (4)
 
 | | Where | The two things said | What I would say |
 | --- | --- | --- | --- |
@@ -74,9 +74,10 @@ in the two sections is there.
 
 Not checked: the figures from measured data, and the citations.
 
-## Four wordings, drafted for Tom
+## Four wordings
 
-Nothing here is ruled. Each says what the passage would say, and what it would change.
+Drafted for Tom, and ruled as they stand here the same day (Tom, asked whether to record them and put them in the paper: "yes").
+T1 is R1881, T2 is R1882, T3 is R1883 and T4 is R1884. Each says what the passage says now, and what it changes.
 
 **T1. What a read is.** *"A read lays K places from home to the horizon, all at once, and by them it holds the whole. The density
 map is the weight they share. A read is laid on the map, and is not the map."*

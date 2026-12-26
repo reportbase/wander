@@ -10643,6 +10643,36 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1884** (26 Dec 2026; Tom: "yes, make the repairs and draft the four wordings"; asked whether to record the four and
+  put them in the paper: "yes"). **"Thing" is said in two senses. A thing stands at a place on the read, holds still or
+  moves, and a write is kept of where it is. And a thing with a size is itself a write, since its size is what no read
+  holds. Where nothing is said, the first is meant.** The last of four places in *Reads and Writes* §3 and §4 where two
+  rulings did not agree (`plans/section-3-4-cold.md`). R1679 has a thing as a write, and R1847 has a thing standing at a
+  place and a write kept of where it is; §4 used both. It names the two senses and changes neither ruling. On R1679,
+  R1746, R1847 and R1713. No premise moves. No new number (R1698).
+- **R1883** (26 Dec 2026; Tom: "yes, make the repairs and draft the four wordings"; asked whether to record the four and
+  put them in the paper: "yes"). **Each threshold gives one K, the least whose places pass for continuous. A thing may
+  keep a larger one. What holds it there is not the threshold, and where it could keep any of several, its past says
+  which.** The third. R1876 has one K to a threshold, and R1811 and R1812 a found K that can rest at any of several
+  counts by its past, up to five in a turning ring of fluid. It keeps both and says how they stand. Not shown: that each
+  of those counts is past the ring's threshold. On R1876, R1810, R1811 and R1812. No premise moves. No new number
+  (R1698).
+- **R1882** (26 Dec 2026; Tom: "yes, make the repairs and draft the four wordings"; asked whether to record the four and
+  put them in the paper: "yes"). **After a write, home goes to the middle of the place that was kept. The thumb is the
+  read's unit, and does not say where home goes. Only by the handover, which is put in, does the old nexus become an end
+  of the next read.** The second. The rule of R1822 had the gap a write leaves between the old pivot and the new as the
+  thumb, the picked point becoming the pivot, which puts the next home at the nexus. The first page puts it at the
+  middle of the kept place (R1847), and at K = 2 the nexus is an end of that place. The gap is home's step. By the
+  handover the old nexus becomes the next read's horizon where the near half was kept, and its home where the far half
+  was. Changes that clause of R1822 and leaves the rest. On R1831, R1836 and R1847. No premise moves. No new number
+  (R1698).
+- **R1881** (26 Dec 2026; Tom: "yes, make the repairs and draft the four wordings"; asked whether to record the four and
+  put them in the paper: "yes"). **A read lays K places from home to the horizon, all at once, and by them it holds the
+  whole. The density map is the weight they share. A read is laid on the map, and is not the map.** The first. R1540 had
+  it that the read is the heat map itself, in Tom's words of 7 December: "It's the read. The shv is this heat density
+  map. Its not one value on the sweep, as arctan conflates". R1707 and R1872 have since made a read a ring of K places
+  on a continuous map, and the paper said both. Tom was told that this changes R1540. What stands of it, and of R1541:
+  all at once, never a sequence, never one value or point. On R1707, R1872. No premise moves. No new number (R1698).
 - **R1880** (26 Dec 2026; Tom: "yes, draft a wording for each of the three places"; of the wording offered: "yes").
   **Which end is home comes with the orientation, the direction a read faces, and no chart chooses it. A chart chooses
   only which end is written as 0. In the ratio's chart the density is greatest there, and that does not make it home.
@@ -15650,6 +15680,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   infinity" has home from the orientation. C3.25 and C5.67 new, C5.19 and C6a.1 changed; the state page's 4b is gone,
   all its places settled; both rules files, with R1648's and R1702's rules put right; the essays' corrections;
   `runs/read-alone/whole.py` new.
+- **R1881 to R1884 recorded** (26 Dec 2026; Tom: "yes"): *Reads and Writes* §3 "What a read is" and "Nothing picks a
+  point", §4 "A thing is a write" and "What K is", and the first page's paragraph on words used in two senses have the
+  four wordings. Smaller lines follow them: the opening's two on a thing as a write, §5 "The cycle closed, with no
+  ledger", whose page lays the next thumb as long as home's step, and §9 "A chain of pivots", whose next pivot is a
+  point of the shape. C3.26, C3.27 and C4.39 new, C3.15 and C4.1 changed; the state page's 4b is gone; both rules files,
+  with R1540's, R1822's and R1679's rules marked; the physics paper's "A read is laid on the heat map", two pages' notes
+  and the essays' corrections.
 - **Sections 3 and 4 read cold** (26 Dec 2026; Tom: "yes, read sections 3 and 4 cold"; "yes, make the repairs and draft the
   four wordings"; no ruling). *Reads and Writes* §3, §4 and a sentence of §5: 29 repairs, listed in
   `plans/section-3-4-cold.md`. One number was wrong by a factor of two, R1802's 75% choice, 3.29√n and not 1.65√n; that every
