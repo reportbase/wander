@@ -4,6 +4,15 @@ part of them. 29 repairs, all made, one of a number (R1802's 75% choice, 3.29√
 disagreed, ruled the same day (R1881 to R1884). `check.txt` has the figures behind the repairs. The runs on measured streams went from §4 to §15, "How deep a cycle
 settles on a stream", with C4.25 and C4.28 to C4.36.*
 
+*`mechanism.html`, the read's mechanism (26 Dec 2026, Tom: "the cauchy is component of a large mechanism. it can't be pulled out as a
+stand alone part .  it is the mechanism."; asked whether to build a page that shows it: "yes").* `plans/claim-demos.md`, section 21;
+C3.25 (R1878). A weight along a line, cut into places alike in weight, K from home to what lies across and K more back, with a spoke to
+each edge from one point. The line, the half ring and the ring are one drawing, rolled up along the spokes, so no spoke moves as the ends come
+together. At a step the places go on by their weight and the spokes turn as one piece, s to (s + t)/(1 − st) with t where home has gone; what is
+between a spoke and its edge is dark. `?ends=apart`, `near` or `joined`; `?law=cauchy`, `bell`, `buckets` or `own`; `?K=` 2 to 32; `?step=` so
+many steps on; `?go=0` begins at rest. A law is its weight against the Cauchy's in 4,096 steps round the ring. `window.__mechanism` has
+`state`, `worst(K, joined)`, `Q`, `edges`, `turnOf`, `take`, `weights` and `step`. No text on it.
+
 *`fisheye.html`, the fisheye next to home (26 Dec 2026, Tom, asked whether to build a page that shows it and K coming from home's
 last step: "yes, build the fisheye page").* `plans/claim-demos.md`, section 20; C3.22 and C5.66 (R1870, R1871). *Reads and
 Writes* §5, "The two ways to K are one", names it (the same day, Tom, asked whether it should: "yes"). The whole straight
