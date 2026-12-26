@@ -24,6 +24,10 @@ put right; if one turns up again, the paper's side stands):
 - *The two vantages must agree* (16, 22, 27, 28, 37, 40). They have agreed, case by case, and need not (R1710).
 - *Data can support the Cauchy as the stage* (1, 3, 33, 38, 40, 42). The weight is a premise; no data settle it, and
   what a stream does is paint (R1695).
+- *The cycle repeating makes the map the Cauchy* (2, 13, 17, 26, 31, 33, 35, 37, 39, 41, 42, 43, 54, in their notes of
+  20 December). No part makes another: the Cauchy is the read's mechanism, said as a weight (R1878). With a third
+  possible the K places of every read have it at one K (R1830); a pair with no third has it at every K, or by the
+  cycle.
 - *The cycle has a tick, a free number* (42, 49 to 56, in their notes of 20 December). It has none (R1877). What TCK and ZNO
   measured limits a tick that physics puts in; the one free number is K.
 - *A facing is the relation space* (31, 42, 43). A facing is a member as kept reads count it (R1823); the relation space is

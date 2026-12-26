@@ -1,0 +1,22 @@
+1. steps that keep the weight, the ends joined: do they keep crossings?
+   the Cauchy        kept in all 2000
+   the normal law    not kept, off by up to 6.2 times
+   the logistic law  not kept, off by up to 4.7 times
+   two buckets       not kept, off by up to 2.2 times
+2. the Cauchy's own step
+   across, then across again, is home, and across goes along with every step: 299 of 299, in fractions
+   K steps from home end at the horizon, K = 2 to 40: True
+3. the join cut: a move that keeps the order and the weight below each place
+   the Cauchy        one place to each share: True
+   the normal law    one place to each share: True
+   the logistic law  one place to each share: True
+   two buckets       one place to each share: True
+4. a factor K on the way round, as a map that keeps the composition
+   K = 1    kept at 2000 of 2000 pairs
+   K = 2    kept at 2000 of 2000 pairs
+   K = 3    kept at 2000 of 2000 pairs
+   K = 7    kept at 2000 of 2000 pairs
+   K = -1   kept at 2000 of 2000 pairs
+   K = 3/2  kept at 997 of 2000 pairs, missed by 1/2 of a round
+   K = 5/2  kept at 997 of 2000 pairs, missed by 1/2 of a round
+   K = 7/3  kept at 997 of 2000 pairs, missed by 2/3 of a round

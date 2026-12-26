@@ -44,7 +44,7 @@ second exactly where k divides n. So:
 - *the common measure* of two is the largest ring inside both, and their least common multiple the smallest that holds
   both;
 - *a sum and a product* are had from throttles. The K-fold related with the L-fold is the (K + L)-fold, and one after
-  the other is the KL-fold (§6a, "What the composition forces of K").
+  the other is the KL-fold (§6a, "What the composition allows of K").
 
 A read of K places has 2K right round. K divides L exactly where 2K divides 2L, so the same is said of reads.
 
