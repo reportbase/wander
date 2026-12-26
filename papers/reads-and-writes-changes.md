@@ -1731,3 +1731,7 @@ the same day with R1875, that the ring of places closes at every K, found or not
 and the join does not say which, which came of Tom's "can k=2 wrap around? no" and "the first and last items must join with
 no fish eye distortion in the front horizon." C3.22 and C4.37 are changed. No premise is moved, and the first page is not
 changed.*
+
+*26 December 2026: the first page's "Left to physics" says what K holds, by R1876: the first count at which the fisheye next
+to home is below the paint's threshold, unless it is handed over (Tom: "yes, add it to the first page"). It is still left to
+physics. No premise, claim or ruling is moved.*

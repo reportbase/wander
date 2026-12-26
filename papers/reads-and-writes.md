@@ -180,8 +180,10 @@ they do not lie across from each other (§5, "What the next read is").
 **Put in for size.** One thing: the 1 is a length (§6; R1766). Then there are amounts, a total, the circle and π,
 which are geometry's (Part II).
 
-**Left to physics.** What a and b are, which K holds, where the thing stands and so which place is kept, what keeps it,
-and when the next read comes (§4; §5, "When the thing has gone a place", "What a beat is for"; Part III).
+**Left to physics.** What a and b are, which K holds (the first count at which the fisheye next to home is below the
+paint's threshold, unless it is handed over; §3, §4, "What K is"; R1876), where the thing stands and so which place is
+kept, what keeps it, and when the next read comes (§4; §5, "When the thing has gone a place", "What a beat is for"; Part
+III).
 
 **Used in saying the four, and not derived from them.** A step taken *again*, as often as you like. "A finite number
 K" says it of places and "the next read" says it of acts. "Without a gap", said in full, speaks of every collection of

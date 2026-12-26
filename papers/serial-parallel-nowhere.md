@@ -15603,7 +15603,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1876 recorded** (26 Dec 2026; Tom: "yes, record the definition and put it in sections 3 and 4"): *Reads and Writes* §4
   "Whether K is too small is physics' to say" has it as "What K is", and §3 "K is when the fisheye stops mattering" says
   the paint's threshold; C3.22 and C4.37 changed; the state page; both rules files; `runs/read-alone/matters.py` checks that
-  each threshold gives one K.
+  each threshold gives one K. The first page's "Left to physics" says it too (the same day; Tom: "yes, add it to the first
+  page").
 - **R1875 recorded** (26 Dec 2026; Tom: "yes, record that K must be found in section 4"): *Reads and Writes* §4 "Whether K is too
   small is physics' to say", after R1874's paragraph; C4.37 new; the state page; both rules files.
 - **R1874 recorded** (26 Dec 2026; Tom: "yes, record the ruling and make the four edits"): *Reads and Writes* §4 "Whether K is
