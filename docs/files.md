@@ -643,7 +643,9 @@ passages on the write read by a Claude new to them. The algebra holds; m is used
 the spread of its moves, and thirteen smaller points, two of them about the world (the grain, the layer), with a
 repair for each (all made the same day; Tom: "yes, fix them all"). Read cold a second time the same day (Tom: "Read
 section 5 cold"): the passages now go the rule first and the world after, 0.145 is 0.122, and the reason the loss is not
-quite f²M/12 is put right (`runs/section-5-cold/second.py`).*
+quite f²M/12 is put right (`runs/section-5-cold/second.py`). Read cold a third time on 26 Dec (Tom: "read section 5 cold"; "yes, make
+the section 5 repairs"): twenty-five places, all repaired, the figures behind them in `runs/section-5-cold/third.py`; among them the
+whole record's two uses, *freed*, and what "spread evenly over its place" means in each passage.*
 
 *`plans/two-atoms.md`, `runs/two-atoms/check.py` (25 Dec 2026, Tom: "yes, look up the two atoms"): whether two atoms on a
 crystal hop toward each other, for R1852's second way. By Knorr and others 2002, copper atoms on copper hop by whole
