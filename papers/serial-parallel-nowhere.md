@@ -14088,6 +14088,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **"By its curve, or by its coming home" put right** (26 Dec 2026; Tom: "seems to me this is a writes concern, not the
+  reads"; "Make the five changes"; no ruling): §6's passage and C6.7 gave the single vantage the curve shown by four
+  edges and the ring known by its coming home. Both need places kept and compared, a record of writes: a read is one act
+  and steps nothing (R1643), going round and keeping is a record (R1814), and the quantization loss is noticed only
+  against a finer read (R1804). The read has the ring whole by the join (R1704, R1830) and shows none of the curve. The
+  figures stand; C6.7, the demo's card, its CLAUDE.md line, `plans/claim-demos.md` and `docs/files.md` say so. No new
+  number (R1698).
 - **SHN: a shock through the nest** (26 Dec 2026; Tom: "Do both"; predictions e949599; `plans/shn-plan.md`): the levels
   demo's found panel carried to Python, settled, then every level's K knocked to 2 at once. S1 to S5 held. With each
   level to its own limit the nest comes back top first, each level a steady time after the one above (about 30 acts), so

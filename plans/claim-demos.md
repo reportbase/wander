@@ -50,7 +50,7 @@ concepts of the papers."):
 | The straight line's stretch is there at every K (§3, "The stretch tells K") | `swing.html`, its single vantage | yes, seemingly: the view moved in, a small piece of the line held |
 | Four edges tell K, and the last is joined to the first at any count (§3, "Joined at any count") | `four-edges.html` | yes: steps even, or doubling; an edge moved by hand; the last only called next to the first |
 | What the handover does, and what it costs (§5, R1831, R1832, R1836) | `handover.html` | yes: the place only carried, not stretched; the thing going on |
-| The dual vantage knows a circle by its curve, the single vantage a ring by its coming home (§6) | `two-vantages.html` | yes: the curve taken away |
+| The dual vantage knows a circle by its curve, a record of the single vantage's places a ring by its coming home (§6) | `two-vantages.html` | yes: the curve taken away |
 
 ## To make, in the order proposed
 
@@ -382,13 +382,25 @@ It gets hard to use: the unevenness is about π²/9K² of the number, and to tel
 
 26 December. Tom, of section 16's page and the paper's passages on it: "this may offer a more specific contrast of shv and dhv. in shv, the fisheye is the circles curviture, but you never see it because a correctly derived k collapses the circularity to zero. yet the first and last items join." The contrast went into §6 as "By its curve, or by its coming home" (C6.7), with one part put otherwise: K makes the curve too little to tell, never nothing. Then, of the page offered: "yes, build the side-by-side demo".
 
-**What it shows.** One ring of 2K places, closed twice at once, a step at a time. On the left the dual vantage's circle: three marks with their lengths give its middle and its radius, which stay as they are while K changes, and the bends at the marks are laid side by side until they fill one whole turn. On the right the single vantage and its line, the places alike from where it stands and swelling along the line as much at every K. Over the line the same four edges are laid so that the first three are even, and the fourth stands past the even place by 2t²/(1 − t²) of a place, t one step: a whole place at K = 3, 0.08 at K = 8, 0.003 at K = 40. Under it the places laid, closing into a ring when the last lands on the first. It goes through K = 8, 4, 12, 3, 20, 6 and 40 by itself; K moved by hand shows both closed.
+**What it shows.** One ring of 2K places, closed twice at once, a step at a time. On the left the dual vantage's circle:
+three marks with their lengths give its middle and its radius, which stay as they are while K changes, and the bends at
+the marks are laid side by side until they fill one whole turn. On the right the single vantage and its line, the places
+alike from where it stands and swelling along the line as much at every K, kept one at a time: a record of writes, since
+one read shows none of the curve, its ring closed by the join (R1643, R1704, R1814). Over the line the same four kept
+edges are laid so that the first three are even, and the fourth stands past the even place by 2t²/(1 − t²) of a place, t
+one step: a whole place at K = 3, 0.08 at K = 8, 0.003 at K = 40. Under it the places laid, closing into a ring when the
+last lands on the first. It goes through K = 8, 4, 12, 3, 20, 6 and 40 by itself; K moved by hand shows both closed.
 
 **What each has that the other has not.** The length declared can be changed on the left, and the circle and its radius change with it, the bends and the whole right side not at all. "Look closer" on the right puts a glass on the fourth edge whose power grows as K², so what is left stays in sight at every K. That it does is the square of the step, seen.
 
 **To take away.** The curve. The three marks are then on a straight line, with no middle, no radius and no bend. The fourth edge stands on the even place at any power of the glass. Neither comes home. So the little that is left at a large K is what brings the last place to the first.
 
 **What is put in.** On the left, lengths, and that every side and every bend is as the first. On the right, that a step takes mixtures to mixtures and is the same each time. The two are given the same K by the page.
+
+**Put right the same day** (Tom: "seems to me this is a writes concern, not the reads"; "Make the five changes"): the
+right side was first given to the single vantage as what it shows. A read is one act and steps nothing; going round a
+place at a time and comparing four kept edges is a record of writes, and the read has the ring whole by the join. The
+page is unchanged; its descriptions say so.
 
 **What it does not show.** Which K is right (R1796, R1810). Nor that either vantage is the better one: they close the same ring (R1710).
 

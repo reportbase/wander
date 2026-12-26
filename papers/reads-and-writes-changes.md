@@ -1590,3 +1590,11 @@ the contrast to section 6"). One part was put otherwise than said: what four edg
 never nothing, since steps with no curve are even and never come home; and which K is right is the thing's to settle.
 C6.7 is new, and `two-vantages.html` shows it (the same day, "yes, build the side-by-side demo"). The first page is not
 changed and nothing new is ruled.*
+
+*26 December 2026: "By its curve, or by its coming home" in §6 put right (Tom: "seems to me this is a writes concern,
+not the reads"; of the five changes offered, "Make the five changes"). What four edges show of the curve, and the ring's
+coming home a place at a time, were given to the single vantage; they are a record's, places kept and compared, since a
+read is one act and steps nothing (R1643), going round is a record (R1814), and what is left of the curve is told only
+against a finer read (R1804). A read has the ring whole, closed by the join (R1704, R1830), and shows none of the curve.
+C6.7 changed to say so; every figure stands. The descriptions of `two-vantages.html` changed with it; the page did not.
+The first page is not changed and nothing new is ruled.*
