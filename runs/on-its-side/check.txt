@@ -1,0 +1,7 @@
+1. the cuts multiply to t^(K-1): worst 1.9e-60 ; turned over they are themselves in 10 of 170 cases, thumb 1 in 10
+2. a step of its own takes each cut to the next and the last to all b: worst 1.2e-60
+3. all shapes told alike in 10 of 170 cases, one for each K, at thumb 1
+    one a as two b : share told alike K=2 0.590, K=3 0.358, K=4 0.260, K=5 0.205, K=6 0.170, K=7 0.145, K=8 0.126, K=10 0.101, K=12 0.084, K=16 0.063
+    one a as four b : share told alike K=2 0.312, K=3 0.183, K=4 0.131, K=5 0.103, K=6 0.085, K=7 0.073, K=8 0.063, K=10 0.050, K=12 0.042, K=16 0.031
+    one a as 1.19 b : share told alike K=2 0.890, K=3 0.809, K=4 0.734, K=5 0.661, K=6 0.589, K=7 0.518, K=8 0.446, K=10 0.322, K=12 0.259, K=16 0.190
+    thumb t and 1/t alike: True

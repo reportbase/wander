@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Turned on its side</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, its first page and section 2, "Its thumb is 1",
+   and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#fan, #fold { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; } #fan { touch-action: none; cursor: grab; } #fold { touch-action: pan-y; cursor: ew-resize; }
+#every { cursor: pointer; touch-action: pan-y; -webkit-tap-highlight-color: transparent; }
+/* on a narrow screen the card and the two strips come first, then the controls */
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 10px; } .duo { display: contents; }
+  .controls { order: 1; } .late { order: 2; } #fan { max-height: 300px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Turned on its side</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lc">Counted</span><div class="seg" id="segC" role="group" aria-labelledby="lc"><button type="button" data-v="1">One a as one b</button><button type="button" data-v="2">One a as two b</button><button type="button" data-v="4">One a as four b</button></div></div>
+      <div class="ctl"><span id="lk">K</span><div class="seg" id="segK" role="group" aria-labelledby="lk"><button type="button" data-v="2">2</button><button type="button" data-v="3">3</button><button type="button" data-v="4">4</button><button type="button" data-v="8">8</button><button type="button" data-v="16">16</button></div></div>
+    </div>
+    <div class="line">
+      <div class="ctl"><span id="lt">Turn</span><div class="seg" role="group" aria-labelledby="lt"><button type="button" id="bTurn">On its side</button><button type="button" id="bPlay">Play</button></div></div>
+      <div class="ctl"><span id="ls">Shape</span><div class="seg" id="segS" role="group" aria-labelledby="ls"><button type="button" data-v="screen">Your screen</button><button type="button" data-v="paper">Paper</button><button type="button" data-v="square">A square</button></div></div>
+    </div>
+  </div>
+
+  <div class="duo">
+    <div class="figure"><svg id="fan" viewBox="0 0 360 360" tabindex="0" role="group" aria-label="A screen standing in a corner, a its width along the foot and b its height up the side, and the K places its far corner can be in, from all a to all b. The same screen on its side is drawn dashed. The place each is in is shaded, and gold marks where a and b are equal. Drag the far corner to make any shape; the arrows change its width and height, Enter turns it"></svg></div>
+    <div class="figure"><svg id="fold" viewBox="0 0 400 360" role="img" aria-label="Every shape there is, from all a to all b, twice: above as it stands, and below turned on its side, where a and b change names. Each strip is cut into its K places, with lines from each cut to its fellow. The line down through both is the one screen, and the place it is in is bright on each. Drag it along"></svg></div>
+  </div>
+  <div class="figure late"><svg id="every" role="img" aria-label="Seventeen ways to count one a, from a quarter of a b to four, across, and K from 2 to 16, down. Each square is filled by the share of all shapes that are told the same standing and on their side. Press one to try it"></svg></div>
+</main>
+
+<script src="divider.js"></script>
+<script>
+(function () {
+  'use strict';
+  // TURNED ON ITS SIDE (25 Dec 2026, Tom, asked of a demo where one name, a or b, is preferred: "yes"; plans/claim-demos.md, section 14).
+  // The first page's "No member is preferred": naming a as b changes nothing, so one of a counts as one of b (section 2, "Its thumb is 1"; R1761, R1817, R1830).
+  // Of something known: a screen turned on its side is the same screen, and what was its width is its height.  a is how wide it stands and b how high, so the turn changes the two names and nothing else.
+  // A read of K leaves which of its K places the shape is in, from all a to all b.  Told alike: the place it is in standing, counted from all a, is the place it is in on its side, counted from all b.
+  // The one thing to take away: that neither name is preferred.  Count one a as t of b, a thumb of t.  The K places are then at b/a = t tan(j pi/2K), as alike under a step of their own as before and as many,
+  //   and still no size is asked.  But the turned ones are at 1/t of that, and the same screen is in one place standing and in another on its side.
+  // Why only t = 1 does for every shape, at any K of 2 or more: the K - 1 inner cuts multiply to t^(K - 1), since tan x and tan(pi/2 - x) multiply to 1, and turned over they multiply to 1/t^(K - 1).
+  // The nexus, a = b, is gold and stays where it is: turning it over leaves it.  What leaves it is the read's middle cut.
+  // A place is told by signs, b against a cut's share of a, with no angle worked out.  The share in the lower figure counts shapes evenly round the turn, which is the page's choice: that a square is full or not does not hang on it.
+  // A side of a card is an amount, and only how the two stand is used: drag the corner straight out from home and nothing changes.  A demonstration, never evidence.
+  var $ = function (id) { return document.getElementById(id); }, css = function (v) { return 'var(' + v + ')'; }, f1 = function (x) { return x.toFixed(1); }, D = DIVIDER;
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches, q = new URLSearchParams(location.search);
+  var KS = [2, 3, 4, 5, 6, 7, 8, 10, 12, 16], TS = []; for (var i = -8; i <= 8; i++) TS.push(Math.pow(2, i / 4));
+  function screenShape() { var w = window.screen && screen.width || 9, h = window.screen && screen.height || 16; return Math.max(w, h) / Math.min(w, h); }
+  var SHAPES = { screen: Math.min(5, screenShape()), paper: Math.SQRT2, square: 1 }, BIG = 262, LEAST = 14, MOST = 316;
+  // w and h: the card as it stands at first; u: how far it is turned on its side, 0 to 1; to: where it is turning to
+  var st = { K: 8, t: 1, shape: 'screen', w: 0, h: 0, u: 0, to: 0, play: false, wait: 0, glide: null, tour: 0 };
+  function size(r) { return r >= 1 ? [BIG / r, BIG] : [BIG, BIG * r]; }                 // a card of b/a = r, its longer side always as long
+
+  // ── THE PLACES ──
+  function cut(j, K, t) { return t * Math.tan(j * Math.PI / (2 * K)); }                 // the b/a of cut j, 0 at all a; the last, all b, has none
+  // where a card a wide and b high is: twice the cuts it is past, and one more where it lies on a cut, so 0 to 2(K - 1)
+  function at(a, b, K, t) { var n = 0; for (var j = 1; j < K; j++) { var d = b - a * cut(j, K, t), e = 1e-9 * (a + b); n += d > e ? 2 : d < -e ? 0 : 1; } return n; }
+  function alike(a, b, K, t) { return at(a, b, K, t) + at(b, a, K, t) === 2 * (K - 1); }
+  function places(n) { return n % 2 ? [(n - 1) / 2, (n + 1) / 2] : [n / 2]; }          // the place it is in, or the two it lies between
+  // the share of all shapes, even round the turn, told alike: between the cuts, theirs and the turned ones, nothing changes
+  function share(K, t) { var c = [0, 1], j, s = 0; for (j = 1; j < K; j++) { var x = Math.atan(cut(j, K, t)) * 2 / Math.PI; c.push(x, 1 - x); } c.sort(function (x, y) { return x - y; });
+    for (j = 1; j < c.length; j++) { var w = c[j] - c[j - 1], m = (c[j] + c[j - 1]) * Math.PI / 4; if (w > 1e-12 && alike(Math.cos(m), Math.sin(m), K, t)) s += w; } return s; }
+
+  // ── THE CARD IN ITS CORNER ──
+  var F = $('fan'), OX = 24, OY = 336, R = 324;
+  function ray(s) { return s <= 1 ? [OX + R, OY - R * s] : [OX + R / s, OY - R]; }
+  function wedge(j) { var K = st.K, p = j === 0 ? [OX + R, OY] : ray(cut(j, K, st.t)), r = j === K - 1 ? [OX, OY - R] : ray(cut(j + 1, K, st.t)), over = p[0] === OX + R && r[1] === OY - R && !(r[0] === OX + R) && !(p[1] === OY - R);
+    return 'M' + OX + ' ' + OY + 'L' + f1(p[0]) + ' ' + f1(p[1]) + (over ? 'L' + (OX + R) + ' ' + (OY - R) : '') + 'L' + f1(r[0]) + ' ' + f1(r[1]) + 'Z'; }
+  function now() { var on = st.u > 0.5; return on ? [st.h, st.w] : [st.w, st.h]; }
+  function drawFan() { var K = st.K, n = now(), s = '', j, w = st.w, h = st.h;
+    places(at(n[1], n[0], K, st.t)).forEach(function (k) { s += '<path d="' + wedge(k) + '" fill="' + css('--faint') + '"/>'; });
+    places(at(n[0], n[1], K, st.t)).forEach(function (k) { s += '<path d="' + wedge(k) + '" fill="' + css('--line') + '" opacity="0.55"/>'; });
+    for (j = 1; j < K; j++) { var p = ray(cut(j, K, st.t)); s += '<path d="M' + OX + ' ' + OY + 'L' + f1(p[0]) + ' ' + f1(p[1]) + '" stroke="' + css('--line') + '" stroke-width="1.3"/>'; }
+    s += '<path d="M' + OX + ' ' + (OY - R) + 'V' + OY + 'H' + (OX + R) + '" fill="none" stroke="' + css('--join') + '" stroke-width="1.5"/>';
+    s += '<path d="M' + OX + ' ' + OY + 'L' + (OX + R) + ' ' + (OY - R) + '" stroke="var(--nexus, #e8a500)" stroke-width="2.4" stroke-dasharray="2 7" stroke-linecap="round"/>' + D.nexus(OX + R - 9, OY - R + 9, 8);
+    // the same card on its other side, dashed
+    s += '<rect x="' + OX + '" y="' + f1(OY - n[0]) + '" width="' + f1(n[1]) + '" height="' + f1(n[0]) + '" fill="none" stroke="' + css('--join') + '" stroke-width="1.6" stroke-dasharray="6 6"/><circle cx="' + f1(OX + n[1]) + '" cy="' + f1(OY - n[0]) + '" r="5" fill="' + css('--panel') + '" stroke="' + css('--join') + '" stroke-width="2"/>';
+    // the card, turned by u and kept in the corner while it turns
+    var th = st.u * Math.PI / 2, c = Math.cos(th), z = Math.sin(th), r = Math.min(16, 0.12 * Math.min(w, h) + 4), nw = Math.min(56, w * 0.36);
+    s += '<g transform="translate(' + f1(OX + h * z) + ' ' + OY + ') rotate(' + f1(-90 * st.u) + ')"><rect x="0" y="' + f1(-h) + '" width="' + f1(w) + '" height="' + f1(h) + '" rx="' + f1(r) + '" fill="' + css('--panel') + '" fill-opacity="0.78" stroke="' + css('--fg') + '" stroke-width="3"/>' +
+      '<path d="M' + f1(w / 2 - nw / 2) + ' ' + f1(-h + Math.min(13, h * 0.12)) + 'h' + f1(nw) + '" stroke="' + css('--fg') + '" stroke-width="4" stroke-linecap="round"/></g>';
+    // how wide it stands, a, and how high, b
+    var a = w * c + h * z, b = h * c + w * z; if (st.u > 0 && st.u < 1) { a = w + (h - w) * st.u; b = h + (w - h) * st.u; }
+    s += '<path d="M' + OX + ' ' + (OY + 7) + 'h' + f1(a) + '" stroke="' + css('--a') + '" stroke-width="9"/><path d="M' + (OX - 7) + ' ' + OY + 'v' + f1(-b) + '" stroke="' + css('--b') + '" stroke-width="9"/>';
+    if (st.u === 0 || st.u === 1) s += '<circle cx="' + f1(OX + n[0]) + '" cy="' + f1(OY - n[1]) + '" r="10" fill="' + css('--panel') + '" stroke="' + css('--fg') + '" stroke-width="3"/>';
+    F.innerHTML = s; }
+
+  // ── EVERY SHAPE, STANDING AND ON ITS SIDE ──
+  var G = $('fold'), FL = 14, FW = 372, T1 = 82, T2 = 222, H = 56;
+  function X(s) { return FL + FW * s / (1 + s); }                                      // the relation space laid straight, b's share across
+  function mini(x, y, a, b, on) { var k = 40 / Math.max(a, b), w = Math.max(3, a * k), h = Math.max(3, b * k); x = Math.max(FL + w / 2, Math.min(FL + FW - w / 2, x));
+    return '<rect x="' + f1(x - w / 2) + '" y="' + f1(y - h / 2) + '" width="' + f1(w) + '" height="' + f1(h) + '" rx="3" fill="' + css('--panel') + '" stroke="' + css(on ? '--fg' : '--join') + '" stroke-width="' + (on ? 2.6 : 1.8) + '"/>'; }
+  function drawFold() { var K = st.K, t = st.t, x = X(st.h / st.w), s = '', j, on = st.u > 0.5;
+    function row(y, n, edge, lo, hi) { var o = D.strip(FL, y, FW, H, lo, hi), lit = places(n);
+      for (var k = 0; k < K; k++) { var p = edge(k), r = edge(k + 1), l = Math.min(p, r), w = Math.abs(r - p); if (lit.indexOf(k) < 0) o += '<rect x="' + f1(l - 0.8) + '" y="' + (y - 0.8) + '" width="' + f1(w + 1.6) + '" height="' + (H + 1.6) + '" fill="' + css('--panel') + '" opacity="0.72"/>'; }
+      for (k = 1; k < K; k++) o += '<path d="M' + f1(edge(k)) + ' ' + y + 'v' + H + '" stroke="' + css('--panel') + '" stroke-width="' + (K > 8 ? 2.4 : 4) + '"/>'; return o; }
+    var up = function (k) { return k >= K ? FL + FW : X(cut(k, K, t)); }, down = function (k) { return k <= 0 ? FL + FW : k >= K ? FL : X(1 / cut(k, K, t)); };
+    // the place above, joined to its fellow below, the one as far from all b as it is from all a
+    places(at(st.w, st.h, K, t)).forEach(function (k) { s += '<path d="M' + f1(up(k)) + ' ' + (T1 + H) + 'H' + f1(up(k + 1)) + 'L' + f1(down(K - k - 1)) + ' ' + T2 + 'H' + f1(down(K - k)) + 'Z" fill="' + css('--line') + '" opacity="0.45"/>'; });
+    for (j = 1; j < K; j++) s += '<path d="M' + f1(up(j)) + ' ' + (T1 + H) + 'L' + f1(down(K - j)) + ' ' + T2 + '" stroke="' + css('--line') + '" stroke-width="1.4"/>';
+    s += row(T1, at(st.w, st.h, K, t), up, 0, 1) + row(T2, at(st.h, st.w, K, t), down, 1, 0);
+    s += D.nexus(FL + FW / 2, T1 + H / 2, 7) + D.nexus(FL + FW / 2, T2 + H / 2, 7);
+    s += '<path d="M' + f1(x) + ' ' + (T1 - 8) + 'V' + (T2 + H + 8) + '" stroke="' + css('--fg') + '" stroke-width="3" stroke-linecap="round"/>' + mini(x, T1 - 34, st.w, st.h, !on) + mini(x, T2 + H + 34, st.h, st.w, on);
+    G.innerHTML = s; }
+
+  // ── EVERY K AND EVERY WAY TO COUNT ──
+  var E = $('every'), EG = { w: 860, l: 74, c: 45, h: 24, top: 44 };
+  function drawEvery() { var small = E.parentNode.clientWidth < 560; EG = small ? { w: 420, l: 30, c: 22.6, h: 22, top: 34 } : { w: 860, l: 74, c: 45, h: 24, top: 44 }; var bottom = EG.top + KS.length * EG.h; E.setAttribute('viewBox', '0 0 ' + EG.w + ' ' + (bottom + 6));
+    var s = '', gap = small ? 2 : 3, cw = EG.c - gap, ch = EG.h - gap, bw = small ? 9 : 14, bh = EG.top - 14;
+    TS.forEach(function (t, i) { var x = EG.l + i * EG.c, m = x + cw / 2, d = bh * t / (1 + t);
+      s += '<rect x="' + f1(m - bw / 2) + '" y="4" width="' + bw + '" height="' + f1(d) + '" fill="' + css('--b') + '"/><rect x="' + f1(m - bw / 2) + '" y="' + f1(4 + d) + '" width="' + bw + '" height="' + f1(bh - d) + '" fill="' + css('--a') + '"/>'; if (t === 1) s += D.nexus(m, 4 + bh / 2, small ? 5 : 6);
+      KS.forEach(function (K, k) { var y = EG.top + k * EG.h, v = share(K, t), full = v > 1 - 1e-9; s += '<rect x="' + f1(x) + '" y="' + y + '" width="' + f1(cw) + '" height="' + ch + '" rx="2" fill="' + css('--faint') + '"/>' + (v > 1e-9 ? '<rect x="' + f1(x) + '" y="' + f1(y + ch * (1 - v)) + '" width="' + f1(cw) + '" height="' + f1(ch * v) + '" rx="' + (full ? 2 : 0) + '" fill="' + css(full ? '--fg' : '--line') + '"/>' : '');
+        if (K === st.K && Math.abs(t - st.t) < 1e-9) s += '<rect x="' + f1(x - 2.5) + '" y="' + (y - 2.5) + '" width="' + f1(cw + 5) + '" height="' + (ch + 5) + '" rx="4" fill="none" stroke="' + css('--panel') + '" stroke-width="5"/><rect x="' + f1(x - 2.5) + '" y="' + (y - 2.5) + '" width="' + f1(cw + 5) + '" height="' + (ch + 5) + '" rx="4" fill="none" stroke="' + css('--fg') + '" stroke-width="2.4"/>'; }); });
+    KS.forEach(function (K, k) { var y = EG.top + k * EG.h + ch / 2 - 4, w = EG.l - (small ? 8 : 18); for (var j = 0; j < K; j++) s += '<rect x="' + (2 + w * j / K).toFixed(2) + '" y="' + f1(y) + '" width="' + Math.max(0.7, w / K - (K > 8 ? 0.8 : 1.6)).toFixed(2) + '" height="8" fill="' + css(K === st.K ? '--fg' : '--line') + '"/>'; });
+    E.innerHTML = s; }
+
+  function live() { drawFan(); drawFold(); }
+  function show() { var set = function (id, v) { Array.prototype.forEach.call($(id).querySelectorAll('[data-v]'), function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === String(v))); }); }; set('segC', st.t); set('segK', st.K); set('segS', st.shape); $('bTurn').textContent = st.to ? 'Stand it up' : 'On its side'; $('bPlay').textContent = st.play ? 'Stop' : 'Play'; live(); drawEvery(); }
+
+  // ── TURNING ──
+  var going = false, last = 0; function begin() { if (!going) { going = true; last = 0; requestAnimationFrame(tock); } }
+  function ease(x) { return x * x * (3 - 2 * x); }
+  var turn = null;                                                                       // a turn under way: from, to, how far in time
+  function turnTo(v) { st.to = v; if (calm) { st.u = v; turn = null; } else { turn = { from: st.u, t: 0 }; begin(); } }
+  var TOUR = ['screen', 'paper', 'square', 2.6, 'screen', 1.16, 4.2, 'paper'];
+  function onward() { if (st.to === 0 && st.wait >= 0 && st.tour % 3 === 2) { var s = TOUR[Math.floor(st.tour / 3 + 1) % TOUR.length]; var z = size(typeof s === 'string' ? SHAPES[s] : s); st.shape = typeof s === 'string' ? s : 'own'; st.glide = { from: [st.w, st.h], to: z, t: 0 }; } else turnTo(st.to ? 0 : 1); st.tour++; }
+  function tock(t) { var d = last ? Math.min(60, t - last) : 0; last = t;
+    if (turn) { turn.t = Math.min(1, turn.t + d / 1000); st.u = turn.from + (st.to - turn.from) * ease(turn.t); if (turn.t === 1) { st.u = st.to; turn = null; } }
+    else if (st.glide) { var g = st.glide; g.t = Math.min(1, g.t + d / 700); var k = ease(g.t); st.w = g.from[0] + (g.to[0] - g.from[0]) * k; st.h = g.from[1] + (g.to[1] - g.from[1]) * k; if (g.t === 1) st.glide = null; }
+    else if (st.play) { st.wait += d; if (st.wait > 850) { st.wait = 0; onward(); show(); } }
+    live(); if (turn || st.glide || st.play) requestAnimationFrame(tock); else { going = false; show(); } }
+  function run(yes) { st.play = yes; st.wait = 0; if (yes) { st.tour = st.to ? 1 : 0; begin(); } show(); }
+  function halt() { st.play = false; st.glide = null; if (turn) { turn = null; st.u = st.to; } }
+  function shape(v) { halt(); st.shape = v; var z = size(SHAPES[v]); if (calm) { st.w = z[0]; st.h = z[1]; } else { st.glide = { from: [st.w, st.h], to: z, t: 0 }; begin(); } show(); }
+  function own(a, b) { a = Math.max(LEAST, Math.min(MOST, a)); b = Math.max(LEAST, Math.min(MOST, b)); st.shape = 'own'; if (st.u) { st.w = b; st.h = a; } else { st.w = a; st.h = b; } }
+
+  $('segC').addEventListener('click', function (e) { var v = +e.target.dataset.v; if (v) { st.t = v; show(); } });
+  $('segK').addEventListener('click', function (e) { var v = +e.target.dataset.v; if (v) { st.K = v; show(); } });
+  $('segS').addEventListener('click', function (e) { var v = e.target.dataset.v; if (v) shape(v); });
+  $('bTurn').addEventListener('click', function () { halt(); turnTo(st.to ? 0 : 1); show(); });
+  $('bPlay').addEventListener('click', function () { if (st.play) halt(); run(!st.play && this.textContent === 'Play'); });
+  function to(svg, e) { var m = svg.getScreenCTM(); return [(e.clientX - m.e) / m.a, (e.clientY - m.f) / m.d]; }
+  // a finger on the strips may be scrolling the page, so there a touch moves nothing until it goes across or is lifted
+  function drag(svg, move, soft) { var held = null, wait = null;
+    svg.addEventListener('pointerdown', function (e) { var P = to(svg, e); wait = soft && e.pointerType === 'touch' ? P : null; if (!wait) { halt(); held = move(P, null); show(); } try { svg.setPointerCapture(e.pointerId); } catch (_) {} if (!wait) e.preventDefault(); if (svg.tabIndex >= 0) svg.focus({ preventScroll: true }); });
+    svg.addEventListener('pointermove', function (e) { var P = to(svg, e); if (wait) { if (Math.abs(P[0] - wait[0]) > Math.max(6, Math.abs(P[1] - wait[1]))) { wait = null; halt(); held = move(P, null); show(); } } else if (held) { move(P, held); live(); } });
+    svg.addEventListener('pointerup', function (e) { if (wait) { halt(); move(to(svg, e), null); } if (wait || held) { wait = held = null; show(); } });
+    svg.addEventListener('pointercancel', function () { if (wait || held) { wait = held = null; show(); } }); }
+  // the far corner, held where it is taken; a press elsewhere brings it there
+  drag(F, function (P, h) { if (!h) { var n = now(), dx = OX + n[0] - P[0], dy = OY - n[1] - P[1]; h = dx * dx + dy * dy < 900 ? [dx, dy] : [0, 0]; } own(P[0] + h[0] - OX, OY - P[1] - h[1]); return h; });
+  // along the strips: the shape alone, the longer side as long as before
+  drag(G, function (P, h) { var x = Math.max(0.045, Math.min(0.955, (P[0] - FL) / FW)), z = size(x / (1 - x)); st.shape = 'own'; st.w = z[0]; st.h = z[1]; return h || [0, 0]; }, true);
+  F.addEventListener('keydown', function (e) { var n = now(), by = { ArrowRight: [6, 0], ArrowLeft: [-6, 0], ArrowUp: [0, 6], ArrowDown: [0, -6] }[e.key]; if (by) { e.preventDefault(); halt(); own(n[0] + by[0], n[1] + by[1]); show(); } else if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); halt(); turnTo(st.to ? 0 : 1); show(); } });
+  E.addEventListener('click', function (e) { var P = to(E, e), i = Math.floor((P[0] - EG.l) / EG.c), k = Math.floor((P[1] - EG.top) / EG.h); if (i >= 0 && i < TS.length && k >= 0 && k < KS.length) { st.t = TS[i]; st.K = KS[k]; show(); } });
+  window.addEventListener('resize', drawEvery);
+
+  var K = +q.get('K'), t = +q.get('count'), r = +q.get('s'), v = q.get('shape'); if (KS.indexOf(K) >= 0) st.K = K; if (t >= 0.25 && t <= 4) st.t = t; if (SHAPES[v]) st.shape = v;
+  var z = size(SHAPES[st.shape]); if (r >= 0.05 && r <= 20) { st.shape = 'own'; z = size(r); } st.w = z[0]; st.h = z[1]; if (q.get('side') === '1') st.u = st.to = 1; show(); if (!calm && q.get('go') !== '0') run(true);
+  window.__side = { state: st, at: at, alike: alike, share: share, cut: cut, KS: KS, TS: TS, own: own, shape: shape, turnTo: turnTo, run: run, halt: halt, show: show };
+})();
+</script>
+</body>
+</html>
