@@ -122,6 +122,7 @@
             <tbody>
                 <tr class="sort"><th colspan="3" scope="colgroup">Further in</th></tr>
                 <tr><th scope="row"><a href="#the-count">No one read tells how many facings a thing has</a></th><td><a href="count-facings.html?n=3">Reads kept together</a></td><td><a href="count-facings.html?n=3&amp;reads=last">only the last one kept</a></td></tr>
+                <tr><th scope="row"><a href="#four-tell">Four edges tell K, at any count</a></th><td><a href="four-edges.html">Four edges of a ring</a></td><td><a href="four-edges.html?step=even">every step even</a><a href="four-edges.html?step=called&amp;n=12">the last only called next to the first</a></td></tr>
                 <tr><th scope="row"><a href="#no-n">No N is asked</a></th><td><a href="two-toolbars.html">Two toolbars</a></td><td class="none">the array beside it, which asks</td></tr>
                 <tr><th scope="row"><a href="#in-levels">How fine the parts have to be</a></th><td><a href="snap-path.html?m=256&amp;K=8">256 turns, by the rule</a></td><td><a href="snap-path.html?m=256&amp;K=8&amp;snap=16">each snapped at 16</a></td></tr>
                 <tr><th scope="row"><a href="#next-read">What sets the next read</a></th><td><a href="handover.html">A place laid over the whole</a></td><td><a href="handover.html?n=4&amp;t=4:37&amp;way=last&amp;go=0">the stretch left out</a></td></tr>
@@ -442,6 +443,22 @@
         <p>How many facings has a thing? No one read can say: a dial on a thing of 2 is the same as a dial on a thing of 20. Here are six dials on one thing, dark where a read could still fall. Turn one, and another, and keep what they say. With 3 facings two can be put where you like, and then the other four are told. With 4 it takes three. Keep only the last read
         and nothing is ever told past two. Package the members another way and no dial moves at all. The account is <i>Reads and Writes</i>, §2.</p>
         <p class="try">Try: <a href="count-facings.html?n=3&amp;go=0">3 facings</a><a href="count-facings.html?n=5&amp;kept=4&amp;go=0">5, four kept</a><a href="count-facings.html?n=20&amp;kept=5&amp;go=0">20, five kept</a><a href="count-facings.html?n=3&amp;reads=last">only the last kept</a><a href="count-facings.html?n=4&amp;kept=3&amp;K=4&amp;go=0">a small K</a></p>
+    </section>
+
+    <div class="claim" id="four-tell">
+        <h2>Four edges tell K, at any count</h2>
+        <p>On a straight line a ring’s places swell, and any four edges in a row have the whole of it: go on by the same step and the last lands on the first. §3.</p>
+    </div>
+
+    <section class="card" id="four-edges">
+        <div class="tag">a demo: the count, from four edges</div>
+        <h2><a href="four-edges.html">Four edges of a ring</a></h2>
+        <p>Four edges stand on a straight line, and nothing else is known: no home, no size, no count. One step takes each to the next. Go on by it,
+        and the edges run out past one end of the line, come in at the other, and the last lands on the first. The row beneath closes into a ring, and what it holds
+        is the count. It does so for any count, wherever on the ring the four are and however the line is tilted. Then take that away. Even steps run
+        on and never land, and so do doublings. Move one edge by hand and the run misses the first. Or lay even places and only call the last next to the first: that closes
+        too, with one place unlike the rest. The place all this is seen from can be drawn in, and it too is had from the four. The account is <i>Reads and Writes</i>, §3, “The stretch tells K” and “Joined at any count”.</p>
+        <p class="try">Try: <a href="four-edges.html?n=5">5 places</a><a href="four-edges.html?n=48">48 places</a><a href="four-edges.html?n=16&amp;tilt=0.8&amp;seen=1">16, tilted, and where they are seen from</a><a href="four-edges.html?step=even&amp;tilt=0.8">even steps, tilted</a><a href="four-edges.html?step=doubling">doublings</a><a href="four-edges.html?step=called&amp;n=12">called next to the first</a></p>
     </section>
 
     <div class="claim" id="no-n">

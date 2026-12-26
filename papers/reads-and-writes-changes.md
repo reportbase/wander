@@ -1572,3 +1572,8 @@ paper", of a passage offered after "the fish eye is the only known way that k co
 places on a straight line is the same at every K, and four edges in a row tell K by their cross-ratio, 4/(3 − t²) with t
 the slope of one step. The "only" is kept to where nothing but a few places on a line is known, with the other ways to K
 named. C3.19 is new and one reference is added. The first page is not changed and nothing new is ruled.*
+
+*26 December 2026: "Joined at any count" added to §3, after "The stretch tells K" (Tom: "you can prove this at any N, by
+showing the first and last items are joined at any N.", then, of the passage offered, "yes, add the passage and build the
+demo"). Where every step is the same and the last lands on the first, the step is a turn, at any N, and the N is counted
+from four edges by going on. C3.20 is new. The first page is not changed and nothing new is ruled.*

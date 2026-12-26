@@ -1379,6 +1379,20 @@ placed to about one part in 900 of a place's width at K = 8, and one in 55,000 a
 on every line is classical (Möbius 1827); that it tells a read's K was not found in three searches. **Checked**
 (`runs/read-alone/stretch.py`).
 
+**Joined at any count.** Let one and the same step take each place to the next, and let the last step land on the first.
+Then the places swell on a straight line as a ring's do, whatever the count. Even steps never come back, nor do
+doublings; only a turn does. And the count needs no formula: from any four edges in a row, go on by the same step, out
+past the end of the line and in at the other, and count until the first comes round. In a read that is 2K: K out to what
+lies across, and K home. The joining by itself is not enough: a row of even marks whose last is only called next to its
+first has one step unlike the rest. A step here takes every mixture to a mixture, as a read's does (§2), and a line has
+only three kinds of it. Their fours have one number each, wherever the four begin: 4/3 for even steps, under it for
+doublings and their like (9/7 for 1, 2, 4, 8), and over it for a turn. A turn comes home after N steps at certain steps
+only, and the K places are one of these, the one that does so the first time round. What is counted is the places laid.
+How many things a stream holds never enters, and the edges are the same whatever that number is (R1730). The three
+kinds, and that a step which comes home is a turn, are classical; the use made of them here was not searched for.
+**Checked** (`runs/read-alone/joined.py`): in fractions for N = 3 to 120, and by going on from four edges for N = 4 to
+200, 997 and 1000 (`four-edges.html` shows it).
+
 **Equal slots carry the most.** Slots of equal weight carry the most bits per slot, the quantile quantizer's classical
 result. **Measured** (BIT run 1, on LIGO's strain and KiDS's galaxy shapes, K = 2 to 64): the Cauchy's slots, fixed
 from K alone, came within 3·10⁻⁵ to 2.6·10⁻⁴ bits of log₂ K; the chord's equal steps, rational and π-free, fell short
