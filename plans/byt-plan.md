@@ -1232,3 +1232,27 @@ climb back from its storm: with the storm's two days taken out it steps 0.76 (`r
 That would extend C4.35 and be recorded under R1810. It is Tom's to rule; until then the paper stands as it is.
 
 **Added** (25 Dec 2026, Tom: "Add and record"): the clause in §4 as offered, with C4.35 extended; recorded under R1810.
+
+## Run 12b plan: n\* without the storm (26 Dec 2026, before the run)
+
+*Tom: "Recompute n star". Run 12 set Boulder's centre cycle without its storm (slope 0.763) against n\* over the
+half with the storm days in (0.806), which is not quite like with like. This recomputes n\* on run 12's "without"
+field, the field alone and no cycle run, at both stations.*
+
+**Worked first.** n\* at a rate is where the field's mean time between leaves meets the cycle's time to win back the
+level below. The storm adds leaves at every level, and most of all at the coarse levels, since few days leave a coarse
+slot at all: 10 and 11 May are two of the three days in Boulder's whole span that a 10-slot does not hold. Taking them
+out lengthens the mean time between leaves most at the coarse levels, which set n\* at the slow rates. So n\* should
+rise more at one act in thirty seconds than at one a second, and its slope should fall.
+
+**The test.** `runs/byt/byt12b.py`: n\* over the second half by date, as runs 10 and 11 work it, on run 12's field with
+and without the storm days, with the leaves counted at depths 6 to 13. Check (not a prediction): with the storm days,
+n\* is run 10's to the third decimal at both stations.
+
+**Predictions:**
+- **N1.** Without the storm, Boulder's n\* steps less than 0.806 a tenth of the rate.
+- **N2.** Boulder's centre cycle without the storm (0.763, run 12) is within 0.15 of that n\*'s slope.
+
+**Printed, not predicted:** Fredericksburg's n\* without its 10 October day, against its centre cycle's 0.970.
+
+**Thresholds.** N1's direction is worked from how the storm's leaves fall; N2's 0.15 is a choice, run 11's V1 line.
