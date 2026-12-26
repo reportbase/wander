@@ -1735,3 +1735,11 @@ changed.*
 *26 December 2026: the first page's "Left to physics" says what K holds, by R1876: the first count at which the fisheye next
 to home is below the paint's threshold, unless it is handed over (Tom: "yes, add it to the first page"). It is still left to
 physics. No premise, claim or ruling is moved.*
+
+*26 December 2026: R1877, that the framing has no tick, put in §4 "Whether K is too small is physics' to say" after "What K
+is" (Tom: "they re can't be a tick, on our framing, its just a threshold small enough too not be noticed by the physics"; of
+the wording offered, "yes, record that there is no tick and correct the sections"). Five places had a tick as a claim of the
+cycle's or a way for it to predict something: the opening's "Where it stands", §5 "One cycle, not a world of cycles", §15
+"The tick's bound", §16 "The cycle's own claims" and the Closing's open questions. They now have K alone. The measured limits
+in §15 stand, as limits on a tick that physics puts in. C4.38 is new, C0.2 and C16.9 changed. No premise is moved, and the
+first page is not changed.*

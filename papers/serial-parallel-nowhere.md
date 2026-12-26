@@ -10643,6 +10643,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1877** (26 Dec 2026; Tom, of R1876's K: "is this the tick., that some people refer to,?"; told that K is not one: "they
+  re can't be a tick, on our framing, its just a threshold small enough too not be noticed by the physics"; of the wording
+  offered: "yes, record that there is no tick and correct the sections"). **There is no tick in this framing. What is read is
+  continuous, which is put in; a read is one act and takes no time; and nothing sets reads an even time apart. What looks
+  like a smallest step is K's places, with the fisheye next to home below the paint's threshold. This says what the framing
+  holds, and not that the world has been found to have no tick.** Steps finer than the threshold would show in nothing, and
+  that the streams are continuous is put in. So a tick is an amount physics may put in, as a smallest size is (R1803), and
+  what TCK measured is a limit on one. It takes away one of the two ways the cycle was said to come to a number of its own
+  (R1698, stock-take 3), tying its tick to something named; a K named before its data is left (R1805). Quoted in the paper
+  as "there can't be a tick", the typing put right. Refines R1698, R1745 and R1788; on R1540, R1843, R1866 and R1876. No
+  premise moves. No new number.
 - **R1876** (26 Dec 2026; Tom: "can k=2 wrap around?  no"; "the first and last items must join with no fish eye
   distortion in the front horizon."; "k is the first size that the fish eye distortion is below the paints threshold that
   the difference between discreteness and continuity can be detected"; of the wording offered: "yes, record the definition
@@ -15600,6 +15611,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1873 recorded** (26 Dec 2026; Tom: "yes, record the squeeze ruling and make those additions"): *Reads and Writes* §3
   "The squeeze completes the stage", new, with IVG's result and the shorter proof in it, C3.23 and C3.24. The first page's
   "Left to physics" names when the next read comes, which IVG had found missing.
+- **R1877 recorded** (26 Dec 2026; Tom: "yes, record that there is no tick and correct the sections"): *Reads and Writes* §4
+  "Whether K is too small is physics' to say" has it as "There is no tick", after "What K is". The opening, §5 "One cycle,
+  not a world of cycles", §15 "The tick's bound", §16 "The cycle's own claims" and the Closing's open questions no longer
+  have a tick as a claim or a handle. C4.38 new, C0.2 and C16.9 changed; the state page; both rules files, R1698's and R1745's rules put right.
 - **R1876 recorded** (26 Dec 2026; Tom: "yes, record the definition and put it in sections 3 and 4"): *Reads and Writes* §4
   "Whether K is too small is physics' to say" has it as "What K is", and §3 "K is when the fisheye stops mattering" says
   the paint's threshold; C3.22 and C4.37 changed; the state page; both rules files; `runs/read-alone/matters.py` checks that

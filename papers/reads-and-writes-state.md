@@ -110,7 +110,8 @@ Each was looked for and is kept as a limit, not closed.
 
 - No record tells the whole's place, turn, size or handedness, seven numbers and a bit (R1784); the dual vantage
   declares only the length (R1786).
-- A record tells time's order and nothing of its spacing (R1788).
+- A record tells time's order and nothing of its spacing (R1788). The framing has no tick, which is not a finding that the
+  world has none (R1877).
 - A read's orientation is no fact by itself, only same or opposite against another (R1771).
 - What sets which place lies across is in neither the relation space nor the record (R1783).
 - The primes: 3 on the line, the half points at eight, which K a read uses, a read telling a three-member turn apart,
@@ -191,5 +192,6 @@ Held, not ruled:
 ## Open questions
 
 The paper's own list is the Closing's "Open questions" (the map gives its line); the first are of relation space,
-the read and the write, and the later ones were left by the runs. The handles for a number of the series' own are two
-(R1698): tie the tick to something the hypothesis names, or name a thing's K before its data.
+the read and the write, and the later ones were left by the runs. The handle for a number of the series' own is one: name
+a thing's K before its data, by two routes physics does not already tie (R1698, R1805). Tying a tick to something was the
+other until R1877, by which the framing has none.
