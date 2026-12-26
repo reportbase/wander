@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Two vantages close a ring</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 6, "By its curve, or by its coming home",
+   and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --even: #eceef2; --odd: #cdd2da;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --a: #2a5cff; --b: #ff3228;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --even: #252932; --odd: #414855;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --a: #5b82ff; --b: #ff5a50; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --even: #252932; --odd: #414855;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --a: #5b82ff; --b: #ff5a50; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl b { font-weight: 600; font-size: 13px; letter-spacing: 0; color: var(--fg); margin-left: 4px; font-variant-numeric: tabular-nums; }
+.ctl > span { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:focus-visible, .about:focus-visible, .range:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.range { width: 170px; height: 33px; margin: 0; accent-color: var(--on); cursor: pointer; }
+.range:disabled { opacity: 0.4; cursor: default; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.figure svg { display: block; width: 100%; height: auto; overflow: hidden; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.bar { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: flex-end; }
+#K { width: 240px; }
+.two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; align-items: start; }
+.side { display: grid; gap: 14px; min-width: 0; }
+.side > .ctl { min-height: 58px; }
+/* on a narrow screen K and then the figures come first, the circle with its dial beside it, and the other controls last */
+@media (max-width: 640px) { body { padding-top: 14px; } main { gap: 12px; } h1 { font-size: 24px; } .figure { padding: 8px; border-radius: 10px; }
+  .bar { display: contents; } #more { order: 1; } #first .ctl, .side > .ctl { flex-direction: row; align-items: center; justify-content: space-between; gap: 12px; width: 100%; min-height: 0; }
+  #first { display: block; } #K { width: 62%; } .side > .ctl .range { width: 32%; flex: none; } .side > .ctl > span { letter-spacing: 0.05em; } .side .seg { flex: none; } .two { grid-template-columns: minmax(0, 1fr); gap: 14px; } .side { gap: 8px; }
+  #dual { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); } #dual .ctl { grid-column: 1 / -1; } #dual .figure:last-child { align-self: stretch; display: grid; align-items: center; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Two vantages close a ring</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="bar">
+    <div class="controls" id="first"><div class="ctl"><span id="lk">K <b id="kv">8</b></span><input class="range" id="K" type="range" min="3" max="40" step="1" value="8" aria-labelledby="lk"></div></div>
+    <div class="controls" id="more">
+      <div class="ctl"><span id="lg">Go round</span><div class="seg" role="group" aria-labelledby="lg"><button type="button" id="bGo">Stop</button><button type="button" id="bOne">One step</button></div></div>
+      <div class="ctl"><span id="lc">The curve</span><div class="seg" id="segC" role="group" aria-labelledby="lc"><button type="button" data-v="1">There</button><button type="button" data-v="0">Taken away</button></div></div>
+    </div>
+  </div>
+
+  <div class="two">
+    <div class="side" id="dual">
+      <div class="ctl"><span id="ll">The dual vantage: its length</span><input class="range" id="len" type="range" min="0.6" max="1.3" step="0.01" value="1" aria-labelledby="ll"></div>
+      <div class="figure"><svg id="circle" role="img" aria-label="Marks set round a circle. Three of them, with their lengths, give the middle and the radius, which stay as they are at every K and change with the length declared. At each mark the way on bends"></svg></div>
+      <div class="figure"><svg id="bends" role="img" aria-label="All the bends laid side by side. When the last mark meets the first they fill one whole turn, at every K. With the curve taken away there are none"></svg></div>
+    </div>
+    <div class="side" id="single">
+      <div class="ctl"><span id="lz">The single vantage: look closer</span><div class="seg" id="segZ" role="group" aria-labelledby="lz"><button type="button" data-v="0">Off</button><button type="button" data-v="1">On</button></div></div>
+      <div class="figure"><svg id="line" role="img" aria-label="A straight line seen from one vantage, its places all alike from there and wider along the line the farther out, as much at every K. Above it four edges in a row, laid so that the first three are even. The fourth stands past the even place, by less the larger K is, and never by nothing unless the curve is taken away"></svg></div>
+      <div class="figure"><svg id="row" role="img" aria-label="The places laid one after another by the same step. When the last lands on the first the row closes into a ring, at every K. With the curve taken away it runs on"></svg></div>
+    </div>
+  </div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // TWO VANTAGES CLOSE A RING (26 Dec 2026, Tom: "this may offer a more specific contrast of shv and dhv.  in shv, the fisheye is the circles curviture, but you never see it because a
+  // correctly derived k collapses the circularity to zero.  yet the first and last items join.", then "yes, add the contrast to section 6" and "yes, build the side-by-side demo"; Reads and
+  // Writes, section 6, "By its curve, or by its coming home", C6.7; plans/claim-demos.md, section 17).
+  // One ring of 2K places, K out to what lies across and K home, closed two ways at once.
+  // The dual vantage has lengths.  Three marks give it the curve's size, one over the radius, the same at every K and as right as the length declared, and the circle closes because the bends at
+  //   its marks add up to a whole turn.  Every mark after the third is laid from the three alone: as long a side, and as much of a bend.  See ring().
+  // The single vantage has none.  From where it stands its places are all alike, and on a line they swell as much at every K.  Four edges in a row, laid so that three of them are even, show the
+  //   curve by how far the fourth stands from the even place: 2t^2/(1 - t^2) of a place, t one step, which falls as the square of the step.  Then it goes on by the step it has from the four, and
+  //   the last lands on the first.  "Look closer" makes that part larger by the square of K, so it stays in sight.
+  // The curve taken away: the marks are on a straight line and the edges are even.  The fourth stands on the even place however closely looked at, no radius and no bend, and neither comes home.
+  // Which K is right is not said here, nor is anything evidence about the world.  The pieces are classical.
+  var $ = function (id) { return document.getElementById(id); }, css = function (v) { return 'var(' + v + ')'; }, f1 = function (x) { return (Math.max(-9999, Math.min(9999, x))).toFixed(1); };
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches, q = new URLSearchParams(location.search);
+  var st = { K: 8, curve: 1, len: 1, near: 0, on: false, u: 0, wait: 0, bend: 0, tour: false };                                                  // u: how far through the step being made; bend: how far the row has closed
+  var run = null, M = null, TOUR = [8, 4, 12, 3, 20, 6, 40], MOST = 240, W = 400;
+
+  // ── THE SINGLE VANTAGE: THE STEP, FROM FOUR EDGES ──  as on four-edges.html: a mark is held as how much of the first edge and of the second is in it, so the end of the line is one like any other
+  function step(e) { var p = (e[1] - e[2]) / (e[1] - e[0]), r = 1 - p, w = -r * (e[2] - e[3]) / (p * (e[1] - e[3])), d = Math.sqrt(-w * p); return { p: p / d, r: r / d, w: w / d }; }
+  function next(c) { return [M.p * c[1], M.w * c[0] + M.r * c[1]]; }
+  function number(e) { return (e[2] - e[0]) * (e[3] - e[1]) / ((e[2] - e[1]) * (e[3] - e[0])); }
+  function shown(e) { return 2 / (2 - number(e)) - 3; }                                                                                            // three laid on 0, 1 and 2: how far the fourth is past 3
+
+  // ── THE DUAL VANTAGE: THE CIRCLE, FROM THREE MARKS ──  their places in lengths; each side after is as long as the last and bent from it by as much
+  var R0 = 96, CX = 200, CY = 140;
+  function ring(p) { var a = [p[1][0] - p[0][0], p[1][1] - p[0][1]], b = [p[2][0] - p[1][0], p[2][1] - p[1][1]], n = a[0] * a[0] + a[1] * a[1], t = [(a[0] * b[0] + a[1] * b[1]) / n, (a[0] * b[1] - a[1] * b[0]) / n];
+    var c = [p[2][0] - p[0][0], p[2][1] - p[0][1]], two = a[0] * c[1] - a[1] * c[0], l = function (v) { return Math.sqrt(v[0] * v[0] + v[1] * v[1]); }, out = { side: a, turn: t, radius: null };
+    if (Math.abs(two) > 1e-9 * n) { var A = n, C = c[0] * c[0] + c[1] * c[1]; out.radius = l(a) * l(b) * l(c) / (2 * Math.abs(two)); out.mid = [p[0][0] + (c[1] * A - a[1] * C) / (2 * two), p[0][1] + (a[0] * C - c[0] * A) / (2 * two)]; }
+    return out; }
+  function by(v, t) { return [v[0] * t[0] - v[1] * t[1], v[0] * t[1] + v[1] * t[0]]; }
+
+  function fresh() { var w = Math.PI / 2 / st.K, e = [], p = [], i, r = R0 * st.len, s;
+    for (i = 0; i < 4; i++) e.push(st.curve ? Math.tan((i - 1.5) * w) : (i - 1.5) * 2 * Math.tan(w / 2));
+    for (i = 0; i < 3; i++) p.push(st.curve ? [CX - r * Math.sin(2 * w * i), CY - r * Math.cos(2 * w * i)] : [40 + 2 * r * Math.sin(w) * i, CY]);
+    M = step(e); s = ring(p); run = { e: e, at: [[1, 0]], p: p, v: [s.side, by(s.side, s.turn)], ring: s, done: 0, home: false }; for (i = 0; i < 3; i++) land(); st.u = 0; st.wait = 0; st.bend = 0; }
+  function land() { if (run.home) return; var n = run.done, c = next(run.at[n]); run.at.push(c); run.done = ++n; if (run.v.length <= n) run.v.push(by(run.v[n - 1], run.ring.turn));
+    if (run.p.length <= n) run.p.push([run.p[n - 1][0] + run.v[n - 1][0], run.p[n - 1][1] + run.v[n - 1][1]]);
+    if (Math.abs(c[1]) < 1e-7 * Math.abs(c[0])) { run.home = true; run.at[n] = [c[0], 0]; } }                                                      // told by the last edge standing on the first, and by nothing else
+  function all() { fresh(); while (!run.home && run.done < MOST) land(); st.bend = 1; }
+
+  function narrow() { return window.innerWidth <= 640; }
+  function path(d, c, w, more) { return '<path d="' + d + '" fill="none" stroke="' + css(c) + '" stroke-width="' + w + '"' + (more || '') + '/>'; }
+  function dot(x, y, r, c, more) { return '<circle cx="' + f1(x) + '" cy="' + f1(y) + '" r="' + f1(r) + '" fill="' + css(c) + '"' + (more || '') + '/>'; }
+  function off(x, y) { var d = x > 0 ? 1 : -1, ex = d > 0 ? W - 12 : 12; return path('M' + (ex - 5 * d) + ' ' + f1(y - 8) + 'l' + 9 * d + ' 8l' + -9 * d + ' 8', '--fg', 3, ' stroke-linecap="round" stroke-linejoin="round"'); }
+  function flash(x, y) { var g = Math.min(1, st.bend * 1.6); return run.home && g < 1 ? '<circle cx="' + f1(x) + '" cy="' + f1(y) + '" r="' + f1(8 + 28 * g) + '" fill="none" stroke="' + css('--a') + '" stroke-width="3" opacity="' + (1 - g).toFixed(2) + '"/>' : ''; }
+  // a slice between two ways to face, each a pair of length 1, going round as the marks do
+  function slice(x, y, r, a, b, k) { return '<path d="M' + f1(x) + ' ' + f1(y) + 'L' + (x + r * a[0]).toFixed(2) + ' ' + (y + r * a[1]).toFixed(2) + 'A' + f1(r) + ' ' + f1(r) + ' 0 0 0 ' + (x + r * b[0]).toFixed(2) + ' ' + (y + r * b[1]).toFixed(2) + 'Z" fill="' + css('--fg') + '" opacity="' + (k % 2 ? 0.62 : 0.34) + '"/>'; }
+  function part(a, b, s) { if (s >= 1) return b; var v = [a[0] + (b[0] - a[0]) * s, a[1] + (b[1] - a[1]) * s], l = Math.sqrt(v[0] * v[0] + v[1] * v[1]); return [v[0] / l, v[1] / l]; }
+  var TURN = 0.3;                                                                                                                                  // the first part of a step is the bend, and the rest goes along the side
+  function bent() { return run.done - 1 + (st.u > 0 ? Math.min(1, st.u / TURN) : 0) + (run.home ? Math.min(1, st.bend * 3) : 0); }
+
+  function drawCircle() { var C = $('circle'), o = '', p = run.p, n = run.done, i, g = run.ring, L = Math.sqrt(g.side[0] * g.side[0] + g.side[1] * g.side[1]), d = '', b = bent(), one = function (v) { return [v[0] / L, v[1] / L]; };
+    C.setAttribute('viewBox', narrow() ? '66 6 268 268' : '0 0 400 280');
+    if (g.radius) o += '<circle cx="' + f1(g.mid[0]) + '" cy="' + f1(g.mid[1]) + '" r="' + f1(g.radius) + '" fill="none" stroke="' + css('--hair') + '" stroke-width="2"/>';
+    if (g.radius) for (i = 1; i <= Math.ceil(b - 1e-9) && i <= n; i++) { var s = Math.min(1, b - i + 1), x = one(run.v[i - 1]), y = one(run.v[i]); if (s > 0) o += slice(p[i][0], p[i][1], Math.min(30, L * 0.6), x, part(x, y, s), i); }
+    for (i = 0; i <= n; i++) if (p[i][0] < W + 60) d += (i ? 'L' : 'M') + p[i][0].toFixed(2) + ' ' + p[i][1].toFixed(2);
+    var u = Math.max(0, (st.u - TURN) / (1 - TURN)), z = [p[n][0] + run.v[n][0] * u, p[n][1] + run.v[n][1] * u]; if (st.u > TURN && !run.home) d += 'L' + z[0].toFixed(2) + ' ' + z[1].toFixed(2);
+    o += path(d, '--line', 2, ' stroke-linejoin="round"');
+    var r = Math.max(1.3, Math.min(4, L * 0.16)); for (i = 3; i <= n; i++) if (!(run.home && i === n) && p[i][0] < W + 9) o += dot(p[i][0], p[i][1], r, '--line');
+    // the three marks with their lengths, and what they give: the middle and the radius
+    o += path('M' + p[0][0].toFixed(2) + ' ' + p[0][1].toFixed(2) + 'L' + p[1][0].toFixed(2) + ' ' + p[1][1].toFixed(2) + 'L' + p[2][0].toFixed(2) + ' ' + p[2][1].toFixed(2), '--fg', 4, ' stroke-linejoin="round"');
+    if (g.radius) o += path('M' + f1(g.mid[0]) + ' ' + f1(g.mid[1]) + 'L' + f1(p[1][0]) + ' ' + f1(p[1][1]), '--fg', 2.6) + dot(g.mid[0], g.mid[1], 5, '--fg');
+    r = Math.max(3, Math.min(7, L * 0.3)); o += dot(p[2][0], p[2][1], r, '--fg') + dot(p[1][0], p[1][1], r, '--fg');
+    if (run.home) o += dot(p[n / 2][0], p[n / 2][1], 7, '--b'); o += dot(p[0][0], p[0][1], Math.max(5, r), '--a') + flash(p[0][0], p[0][1]);
+    if ((st.u > 0 || n > 3) && !run.home) o += z[0] > W - 6 ? off(1, CY) : dot(z[0], z[1], 6.5, '--fg', ' stroke="' + css('--panel') + '" stroke-width="2"');
+    C.innerHTML = o; }
+
+  function drawBends() { var B = $('bends'), o = '', b = bent(), t = run.ring.turn, a = [0, -1], i, r = 58, X = 200, Y = 75; B.setAttribute('viewBox', narrow() ? '132 7 136 136' : '0 0 400 150');
+    o += '<circle cx="' + X + '" cy="' + Y + '" r="' + r + '" fill="none" stroke="' + css('--line') + '" stroke-width="1.6"/>';
+    if (run.ring.radius) for (i = 1; i <= Math.ceil(b - 1e-9); i++) { var c = by(a, t); o += slice(X, Y, r, a, part(a, c, Math.min(1, b - i + 1)), i); a = c; }
+    o += path('M' + X + ' ' + Y + 'V' + (Y - r - 5), '--a', 3.5); B.innerHTML = o; }
+
+  var LY = 158, H = 98, SY = 46, U = 76, X1 = 48, BAR = 13;
+  function pair(c) { return [c[0] * run.e[0] + c[1] * run.e[1], c[0] + c[1]]; }
+  function px(P) { return W / 2 + H * P[0] / (Math.abs(P[1]) < 1e-12 ? 1e-12 : P[1]); }
+  function tick(x, h, c, w, more) { return path('M' + x.toFixed(2) + ' ' + f1(LY - h) + 'V' + f1(LY + h), c, w, more); }
+  function drawLine() { var L = $('line'), o = '', a = run.at, n = run.done, i, x, y, P = a.map(pair), K = st.K, thin = Math.max(0.8, Math.min(1.6, 12 / K)); L.setAttribute('viewBox', '0 0 400 280');
+    var ray = function (x2, w, c, op) { var dx = x2 - W / 2, l = Math.sqrt(dx * dx + H * H), k = 30 / l, m = Math.min(1, 3000 / l); return path('M' + (W / 2 + dx * k).toFixed(2) + ' ' + (LY + H - H * k).toFixed(2) + 'L' + f1(W / 2 + dx * m) + ' ' + f1(LY + H - H * m), c, w, ' opacity="' + op + '"'); };
+    if (st.curve) for (i = 0; i < n + (run.home ? 0 : 1); i++) o += ray(px(P[i]), thin, '--line', 0.8);
+    for (i = 0; i < n; i++) { x = px(P[i]); y = px(P[i + 1]); var c = css(i % 2 ? '--even' : '--odd'), rect = function (u, v) { u = Math.max(-5, u); v = Math.min(W + 5, v); return v > u ? '<rect x="' + u.toFixed(2) + '" y="' + (LY - BAR) + '" width="' + (v - u).toFixed(2) + '" height="' + 2 * BAR + '" fill="' + c + '"/>' : ''; };
+      o += P[i][1] * P[i + 1][1] > 0 ? rect(x, y) : rect(x, W + 5) + rect(-5, y); }
+    o += path('M0 ' + LY + 'H' + W, '--line', 1.4); for (i = 4; i <= n; i++) { x = px(P[i]); if (x > -4 && x < W + 4 && !(run.home && i === n)) o += tick(x, BAR, '--line', thin); }
+    // the four, and above them the same four laid so that the first three are even: where the fourth would be if the step were even, and where it is
+    var gap = px(P[2]) - px(P[1]), wide = Math.max(1.4, Math.min(3.2, gap * 0.3)), far = shown(run.e), T = [0, 1, 2, 3 + far].map(function (v) { return X1 + U * v; }), E = X1 + 3 * U, top = SY + 17, col = function (k) { return k ? '--fg' : '--a'; };
+    for (i = 0; i < 4; i++) o += path('M' + px(P[i]).toFixed(2) + ' ' + (LY - BAR - 7) + 'L' + T[i].toFixed(2) + ' ' + (top + 1), i ? '--line' : '--a', 1.3, ' opacity="0.8"');
+    for (i = 3; i >= 0; i--) o += tick(px(P[i]), BAR + 7, col(i), i ? wide : Math.max(2.4, wide * 1.3));
+    if (run.home) { x = px(P[n / 2]); if (x > -4 && x < W + 4) o += tick(x, BAR + 7, '--b', 4); }                                                     // what lies across: at K = 3 it is the fourth of them
+    o += '<rect x="' + X1 + '" y="' + (SY - 10) + '" width="' + U + '" height="20" fill="' + css('--odd') + '"/><rect x="' + (X1 + U) + '" y="' + (SY - 10) + '" width="' + U + '" height="20" fill="' + css('--even') + '"/><rect x="' + (X1 + 2 * U) + '" y="' + (SY - 10) + '" width="' + U + '" height="20" fill="' + css('--odd') + '"/>';
+    function fourth(k, y0, y1) { var z = E + far * U * k; return '<rect x="' + E + '" y="' + (SY - 10) + '" width="' + Math.max(0, far * U * k).toFixed(2) + '" height="20" fill="' + css('--fg') + '" opacity="0.45"/>' + path('M' + E + ' ' + y0 + 'V' + y1, '--line', 2, ' stroke-dasharray="4 4"') + path('M' + z.toFixed(2) + ' ' + y0 + 'V' + y1, '--fg', 3.2); }
+    o += fourth(1, SY - 17, top); for (i = 0; i < 3; i++) o += path('M' + T[i] + ' ' + (SY - 17) + 'V' + top, col(i), i ? 3.2 : 4.5);
+    if (st.near) { var big = Math.max(1, K * K * 0.047); o += '<clipPath id="glass"><circle cx="' + E + '" cy="' + SY + '" r="40"/></clipPath><circle cx="' + E + '" cy="' + SY + '" r="40" fill="' + css('--panel') + '"/><g clip-path="url(#glass)"><rect x="' + (E - 45) + '" y="' + (SY - 10) + '" width="45" height="20" fill="' + css('--odd') + '"/>' + fourth(big, SY - 45, SY + 45) + '</g><circle cx="' + E + '" cy="' + SY + '" r="40" fill="none" stroke="' + css('--fg') + '" stroke-width="2.5"/>'; }
+    // the step being made
+    if (st.u > 0 && !run.home) { var s = st.u * st.u * (3 - 2 * st.u), up = 4 * s * (1 - s), c1 = next(a[n]), pt = pair([a[n][0] * (1 - s) + c1[0] * s, a[n][1] * (1 - s) + c1[1] * s]); x = px(pt); if (st.curve) o += ray(x, 2.6, '--fg', 1); o += x > 5 && x < W - 5 ? dot(x, LY - BAR - 2 - up * 14, 5.5, '--fg', ' stroke="' + css('--panel') + '" stroke-width="2"') : off(x, LY - BAR - 16); }
+    o += flash(px(P[0]), LY); if (st.curve) o += path('M' + (W / 2 - 30) + ' ' + (LY + H) + 'a30 30 0 0 1 60 0', '--fg', 2) + dot(W / 2, LY + H, 5.5, '--fg');
+    L.innerHTML = o; }
+
+  // a row of places, all alike, that closes when the last lands on the first: four-edges.html's, smaller
+  var HI = 150;
+  function drawRow() { var R = $('row'), n = run.done, w = Math.min(20, (W - 24) / Math.max(n, 12)), least = 4, from = 0, o = '', TH = 11; if (w < least) { from = Math.ceil(n - (W - 24) / least); w = least; }
+    var b = st.bend * st.bend * (3 - 2 * st.bend), rad = 54, wide = w + (2 * Math.PI * rad / n - w) * b, turn = b * 2 * Math.PI / (n * wide), y0 = HI / 2 + rad * b;
+    function at(j, out) { var s = (j - (n + from) / 2) * wide, g = turn * s, x, y; if (turn < 1e-7) { x = s; y = 0; } else { x = Math.sin(g) / turn; y = -(1 - Math.cos(g)) / turn; } return (W / 2 + x + Math.sin(g) * out).toFixed(2) + ' ' + (y0 + y + Math.cos(g) * out).toFixed(2); }
+    R.setAttribute('viewBox', '0 0 ' + W + ' ' + HI);
+    for (var j = from; j < n; j++) { var m = Math.max(1, Math.round(4 * b * 12 / n)), pa = 'M' + at(j, -TH), pb = '', i; for (i = 1; i <= m; i++) pa += 'L' + at(j + i / m, -TH); for (i = m; i >= 0; i--) pb += 'L' + at(j + i / m, TH); o += '<path d="' + pa + pb + 'Z" fill="' + css(j % 2 ? '--even' : '--odd') + '"/>'; }
+    for (j = from; j <= n; j++) if (!(j === n && st.bend >= 1)) o += path('M' + at(j, -TH) + 'L' + at(j, TH), j < 4 && j ? '--fg' : '--line', j < 4 ? Math.max(1.4, Math.min(2.6, wide * 0.25)) : Math.max(0.7, Math.min(1.4, wide * 0.15)));
+    if (run.home) o += path('M' + at(n / 2, -TH - 5) + 'L' + at(n / 2, TH + 5), '--b', 4, ' opacity="' + b.toFixed(2) + '"');
+    if (!from) o += path('M' + at(0, -TH - 5) + 'L' + at(0, TH + 5), '--a', 4);
+    if (st.u > 0 && !run.home) o += '<path d="M' + at(n, -TH) + 'L' + at(n + st.u, -TH) + 'L' + at(n + st.u, TH) + 'L' + at(n, TH) + 'Z" fill="' + css(n % 2 ? '--even' : '--odd') + '"/>';
+    R.innerHTML = o; }
+
+  // ── THE CONTROLS ──
+  function press(id, v) { Array.prototype.forEach.call($(id).children, function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === String(v))); }); }
+  function figures() { drawCircle(); drawBends(); drawLine(); drawRow(); }
+  function draw() { figures(); press('segC', st.curve); press('segZ', st.near); $('K').value = st.K; $('kv').textContent = st.K; $('len').value = st.len; $('bGo').textContent = st.on ? 'Stop' : 'Go'; }
+  function go(yes) { st.on = yes; st.wait = 0; if (yes && (run.home || run.done >= MOST)) fresh(); draw(); begin(); }
+  function pace() { return Math.max(80, Math.min(620, 3400 / st.K)) * (st.curve ? 1 : Math.max(0.35, 1 - run.done / 60)); }
+  var going = false, last = 0;
+  function begin() { if (!going) { going = true; last = 0; requestAnimationFrame(tock); } }
+  function tock(t) { var d = last ? Math.min(60, t - last) : 0, was = st.on, k = st.K; last = t; var more = false;
+    if (run.home) { if (st.bend < 1) { st.bend = calm ? 1 : Math.min(1, st.bend + d / 1100); more = true; }
+      else if (st.on && st.tour) { st.wait += d; more = true; if (st.wait > 2400) { st.K = TOUR[(TOUR.indexOf(st.K) + 1) % TOUR.length]; fresh(); } }
+      else st.on = false; }
+    else if (st.on || st.u > 0) { more = true; if (st.on && !st.u && run.done === 3 && st.wait < 800) st.wait += d; else { st.u += calm ? 1 : d / pace(); if (st.u >= 1) { st.u = 0; land(); if (run.done >= MOST) st.on = false; } } }
+    if (st.on !== was || st.K !== k) draw(); else figures();
+    if (more || st.on) requestAnimationFrame(tock); else going = false; }
+  // K moved by hand shows both closed at once, and Go goes round again
+  $('K').addEventListener('input', function () { st.tour = false; st.K = +this.value; if (st.curve) { st.on = false; all(); draw(); } else { fresh(); go(true); } });
+  $('len').addEventListener('input', function () { st.len = +this.value; var n = run.done, h = run.home, b = st.bend, u = st.u, w = st.wait; fresh(); while (run.done < n) land(); if (h !== run.home) all(); st.bend = b; st.u = u; st.wait = w; draw(); });
+  $('segC').addEventListener('click', function (e) { var v = e.target.dataset.v; if (!v) return; st.tour = false; st.curve = +v; fresh(); go(true); });
+  $('segZ').addEventListener('click', function (e) { var v = e.target.dataset.v; if (!v) return; st.near = +v; draw(); });
+  $('bGo').addEventListener('click', function () { st.tour = false; go(!st.on); });
+  $('bOne').addEventListener('click', function () { st.tour = false; st.on = false; if (run.home || run.done >= MOST) fresh(); if (st.u === 0) { if (calm) land(); else st.u = 0.001; } draw(); begin(); });
+  window.addEventListener('resize', draw);
+
+  var k0 = Math.round(+q.get('K')); if (k0 >= 3 && k0 <= 40) st.K = k0; st.curve = q.get('curve') === 'none' ? 0 : 1; st.near = q.get('near') === '1' ? 1 : 0; if (q.has('len')) st.len = Math.max(0.6, Math.min(1.3, +q.get('len') || 1));
+  st.tour = !q.has('K') && !q.has('curve') && !calm; if (calm || q.get('go') === '0') all(); else fresh(); draw(); if (!calm && q.get('go') !== '0') go(true);
+  window.__pair = { state: st, run: function () { return run; }, fresh: fresh, all: all, go: go, land: land, step: step, number: number, shown: function () { return shown(run.e); }, bends: bent, draw: draw };
+})();
+</script>
+</body>
+</html>

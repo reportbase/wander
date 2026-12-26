@@ -3694,7 +3694,8 @@ still twice as wide as the one straight ahead. The curve can go out of sight and
 edges show goes as the square of the step. All the places' showing, added together, falls away as K grows, while K of
 the steps themselves always reach what lies across. How little is too little to tell is not geometry's to say, nor is
 the K a thing should have (R1796, R1810). The pieces are classical (Menger's curvature; the Schwarzian, Ovsienko and
-Tabachnikov 1995); the contrast was not found in two searches. **Checked** (`runs/read-alone/closes.py`).
+Tabachnikov 1995); the contrast was not found in two searches. **Checked** (`runs/read-alone/closes.py`;
+`two-vantages.html` shows it).
 
 **K and N relation spaces.** The single vantage is the **K relation space**: everything from K alone, at a cost that
 is the same whatever N (§3); it has the median, the nexus, ratios and the bit, and no total, mean, scale or place. The
