@@ -11,7 +11,7 @@
 #
 # Four run at a time (JOBS=2 for another number), the slowest first (26 Dec 2026, Tom, asked whether to change it so:
 # "yes"). Until then all of them were started at once, and at 124 they swamped a machine of four cores. So run, the 124
-# took 9 minutes there, and one of them, runs/facings-write/aggregate.py, 8 of the 9.
+# took 401 seconds there, the longest of them 205.
 cd "$(dirname "$0")/../.."
 if [ $# -gt 0 ]; then
   src=$(for id in "$@"; do grep -E "^\| $id \|" papers/reads-and-writes-claims.md ||
