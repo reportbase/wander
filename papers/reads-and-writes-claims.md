@@ -13,8 +13,8 @@ number of its own (C0.2). It lays the ground for a new theory and does not claim
 not a test of a new theory against data: it tests the ground. It asks four things, in order of cost:
 
 1. **Do the checks reproduce?** `bash runs/rw-map/checks.sh` reruns every cited script with a saved output and prints
-   SAME, DIFF or FAIL (about two minutes; numpy, scipy and sympy). `bash runs/rw-map/checks.sh C4.7 C6a.3` reruns only
-   the scripts those claims cite. A DIFF or a FAIL is a finding.
+   SAME, DIFF or FAIL for each as it ends (about ten minutes on four cores; numpy, scipy and sympy). `bash
+   runs/rw-map/checks.sh C4.7 C6a.3` reruns only the scripts those claims cite. A DIFF or a FAIL is a finding.
 2. **Is each classical claim the classical result?** The paper uses its own words for standard things. The table of
    terms below gives each in standard words. If a claim marked `classical` or `exact` is false once translated, that is a
    finding.
