@@ -2135,7 +2135,7 @@ installed). Not run by it: `runs/vsk/engine-check.mjs` (node, three steps) and t
 (`runs/cnb`, `runs/eng`, `runs/two/two_thumbs.py`). Since the claims page (later the same day): `build.py` also checks
 each row of `papers/reads-and-writes-claims.md` and lists each paragraph's claims on the map; `checks.sh` reads the
 claims' runs as well as the paper's, and given claim IDs (`bash runs/rw-map/checks.sh C4.7 C6a.3`) reruns only theirs.
-43 of 43 then reproduced.
+43 of 43 then reproduced. Since 26 December 2026 (Tom, asked whether to change it so: "yes") `checks.sh` runs four at a time, the slowest first, and prints each as it ends with its seconds; those not SAME are named again after the count. Started all at once, the 124 there were by then swamped a machine of four cores. Now 124 of 124 reproduce there in 561 seconds, 470 of them one script's, `runs/facings-write/aggregate.py`. One, `runs/facings-write/check.py`, prints a ratio of two rounding errors, which changes with the number of threads numpy is given, so leave that as it is.
 
 **`plans/assembly-claims.md`** (23 Dec 2026; Tom: "1 than 2", stock-take 4's second recommendation). What the series
 claims as its own, on one page: six main assemblies (the frame, the K and N relation spaces, the chain from the single
