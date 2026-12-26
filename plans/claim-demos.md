@@ -51,6 +51,7 @@ concepts of the papers."):
 | Four edges tell K, and the last is joined to the first at any count (§3, "Joined at any count") | `four-edges.html` | yes: steps even, or doubling; an edge moved by hand; the last only called next to the first |
 | What the handover does, and what it costs (§5, R1831, R1832, R1836) | `handover.html` | yes: the place only carried, not stretched; the thing going on |
 | The dual vantage knows a circle by its curve, a record of the single vantage's places a ring by its coming home (§6) | `two-vantages.html` | yes: the curve taken away |
+| The swelling, taken out of every place and added all the way round, falls to nothing as K grows and is never nothing (§6) | `all-round.html` | yes: a small K, where the ends stand apart; one flat look, where no K helps |
 
 ## To make, in the order proposed
 
@@ -414,3 +415,23 @@ page is unchanged; its descriptions say so.
 **What it does not show.** Which K is right (R1796, R1810). Nor that either vantage is the better one: they close the same ring (R1710).
 
 **Checked.** `runs/read-alone/closes.py` for the claim. On the page, every K from 3 to 40 at three lengths: both sides came home after exactly 2K, the circle to 4·10⁻¹¹ of a pixel, the radius and the fourth edge as the formulas give them to 3 parts in 10¹³; with the curve away none came home in 240 steps. Played by itself, by keys, by touch and with motion turned down, at 1000, 390 and 320 px, light and dark, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 18. All the way round (`all-round.html`)
+
+26 December. Tom: "can you create a 360 degree drawing that shows the beginning and ends of the drawing connecting and let the viewer pan the full 360. the viewer can only see about 1/3 of the image at a time. derive the k based on no fish eye distortion." The passage it shows, "The swelling added round" (C6.8), had no demo.
+
+**What it shows.** A made-up drawing, night to day and back, round the one who looks. The window shows a third of it and turns by a drag, the arrows or by itself. Under it the whole drawing is a band, the third that is seen lit. The drawing's two ends each have half the moon, half a carriage of the train and half an arch. The page opens with the ends apart and bends the band until they meet.
+
+**The places.** The band is flat places, K to a quarter turn, so K from straight ahead to the horizon and 4K all the way round. Once round the drawing is twice round the ring of a read, what is ahead and what is behind being on one line. The window's third is the window's, never a read's: a read has its whole ring.
+
+**Where the fisheye is.** It can be put in three places. *Across the look*: the whole third on one flat pane, 1 + s² as wide a slope s off, four times at the sides, the same at every K. *In each place*: each place faced in its turn, so what is left is the swelling inside one place, 1 + u² at its edges, u = tan(π/4K). *At the join*: taken out of the places, so that the drawing is even everywhere. A flat place is then wider than its part of the drawing, and all the places together are longer than the drawing by f(8K tan(π/4K) − 2π), f the drawing's distance in pixels. That is the gap between the ends. It is C6.8's sum with places faced at their middles, which is C6.8's at twice the count.
+
+**K, from no fisheye.** The first K at which that sum is under one pixel. Then no pixel falls wholly in the gap, so the ends meet, and no place can show any either. For a drawing L pixels long it is close to π√(L/48): 14 on a window 288 pixels wide, 25 at 998, 36 at 1996. This is a strict way to say "none": at that K no point is more than a quarter of a pixel from its even place, and a smaller K would do if only that were asked.
+
+**To take away.** A large enough K: at K = 2 the train bends at every place, or the ends stand a twentieth of the way round apart. And the facing of each place: across one flat look no K helps.
+
+**What is put in.** The pixel, which is the screen's. That a place is faced at its middle. That the distance is the same all round.
+
+**What it does not show.** Which K a thing should have (R1796, R1810): this one is the screen's. Nor that K makes the fisheye less on one line; it only cuts it finer. Going round is a record's (R1814).
+
+**Checked.** `runs/read-alone/round.py` for the claim. On the page, in windows 288, 998, 1074 and 1996 pixels wide: at the K found no column at the join was ever blank, at one K less one was, at K = 4 and K = 2 as many as the sum says. At the K found no point was off by more than 0.17 of a pixel across or 0.22 up. Opened by itself, turned by drag, keys, wheel and touch, every button pressed, the window made narrower, with motion turned down, light and dark, at 1040, 390 and 320 px, with no errors and nothing off the side. `npm test` was not run, nor a real phone.

@@ -3713,7 +3713,7 @@ sin(π/2K), less than π/2, and their total over π/2, squared, is what a read o
 at every K. So the swelling taken out counts more than the circle and the straight lines less, one from each side.
 Adding round is a record's, as coming home is, and π/2 is reached only as a total, at no K (R1607, R1814). These are
 Archimedes' polygons outside and inside the circle, the inside one Viète's (R1853); the reading was not searched for.
-**Checked** (`runs/read-alone/round.py`).
+**Checked** (`runs/read-alone/round.py`; `all-round.html` shows it, each place faced at its middle).
 
 **K and N relation spaces.** The single vantage is the **K relation space**: everything from K alone, at a cost that
 is the same whatever N (§3); it has the median, the nexus, ratios and the bit, and no total, mean, scale or place. The
