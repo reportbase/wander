@@ -173,6 +173,7 @@ ruling stands. A new rule goes at the top of its group in both files: here in a 
 in full. The short lines use the current words; a line kept from before 20 Dec 2026 has h, v, H, V, "heat" and "sweep".
 
 ### The sweep, the read and Ω
+- The beam, the plank and the wall drive the thumb: where they come level is where the thumb ends, and home stays where it was. So none of them sets the next read. That is the write's: home goes to the middle of the kept place, which is put in. (R1886, changing R1654)
 - Each threshold gives one K, the least whose places pass for continuous. A thing may keep a larger one: what holds it there is not the threshold, and where it could keep any of several its past says which. Never say a thing must have the least, nor that the threshold keeps a larger one. (R1883, on R1876, R1812)
 - After a write home goes to the middle of the place that was kept, and the gap from the old home to the new is home's step, never the thumb, which does not say where home goes. Only by the handover, which is put in, does the old nexus become an end of the next read. (R1882, changing a clause of R1822)
 - A read lays K places from home to the horizon, all at once, and by them holds the whole; the density map is the weight they share. Say "laid on the map", never "the read is the map". (R1881, changing R1540)
@@ -259,7 +260,7 @@ in full. The short lines use the current words; a line kept from before 20 Dec 2
 - Two pairs can be read against each other with "no size, no unit and no driver in common". Never "nothing in common": which member is home has to be matched. (R1759)
 - The mechanism tells nothing of a and b by itself: a share is told in slots only against another share. Never claim the driving to level as ours (the tracking resolver converter has it), nor say that converter has the read's ring. (R1758)
 - The thumb is the read's unit, not its centre, which is home: say the read is counted in the thumb, never that it stands about the thumb or that its peak follows it. (R1757)
-- The whole assembly is one mechanism: any two continuous things that something acts on alike, tied so that a + b = 1. Say what acts on both and what ties them; never tie it to gravity; name the tracking resolver converter with it. (R1756)
+- The whole assembly is one mechanism: any two continuous things that something acts on alike, tied so that a + b = 1, each push going as its amount and once as its arm or against its room. Say what acts on both and what ties them; never tie it to gravity; name the tracking resolver converter with it. (R1756)
 - The read forces a thumb, and something outside it, such as gravity, drives the thumb to where the two are level, with no size known. Never say every thumb is driven so, nor that it must be gravity; friction, no slipping and a weightless plank are put in. (R1755)
 - Bringing two streams together makes a new nexus, which neither had and their medians do not give. Say of which two parts a nexus is; a stream's median stays the paint's. A cycle on their share holds it deeper than either against a fixed unit as far as the two move together: never say a relation is steadier than its parts in general. (R1754)
 - The nexus is a balance: two streams of unknown size are level only where a = b. Say what acts on both alike; gravity is one play among others. (R1753)
@@ -322,7 +323,7 @@ in full. The short lines use the current words; a line kept from before 20 Dec 2
 - Changed by R1821: a read leaves one bit at K = 2 only. A byte can still be a synthesis of eight reads, of another kind than the dual vantage's, which completes the whole. (R1660)
 - Knowing K is the connection to physics: a count both sides name, with no unit. It is measured only where routes sharing no premise agree on one thing; one route is a reading. (R1659)
 - K is what the read is held in; the two points have no K. K = 2 is the one compression the pair holds exactly, inner edges past it costing π or a root. (R1657)
-- The balance beam is a candidate for how the next act is set: a picture, not something shown to be so. Its step rule is its one choice; what tips it need not be gravity. *The Balance* is a retired bench: re-run it before citing. (R1654, R1655)
+- The balance beam is a picture of how a thumb can be driven, never of how the next act is set (R1886). Its step rule is its one choice; what tips it need not be gravity. *The Balance* is a retired bench: re-run it before citing. (R1654, R1655)
 - The thesis in one sentence: the stage is fixed, focused to the nexus and diffuse past it, holding endless paint K at a time; a write keeps one slot, and the handover lays it over the whole again, the next act on the same stage. The cull does not create the bit. (R1653)
 - The bit, the number system and the Cauchy are one structure: the arithmetic is exact under every law, and the Cauchy is the one law it leaves unchanged. Say this moves the premise, not removes it; a reproduction, the assembly ours. (R1649)
 - The two ends are not alike in the slope chart; which is home is the orientation's (R1880). Never "rotation" of a read; K is slots, log₂ K bits; the horizon is reached, never resolved. (R1648)

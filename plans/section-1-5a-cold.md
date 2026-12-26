@@ -3,10 +3,11 @@
 26 December 2026 (Tom, asked whether to read them cold: "yes"). *Reads and Writes* as it stood after R1885 (a066c782). A
 Claude that had not seen the work read the first page and then §1 and §5a straight through. I read them too, and neither
 saw the other's list first. Each point below was then checked in the paper, in the rulings or by calculation
-(`runs/section-1-5a-cold/check.py`, its parts named in brackets). Line numbers are the paper's as it stood. **Nothing in
-the paper is changed yet.** One point is for Tom to settle, with a wording drafted. The other 32 are repairs.
+(`runs/section-1-5a-cold/check.py`, its parts named in brackets). Line numbers are the paper's as it stood. One point
+was for Tom to settle, with a wording drafted. The other 32 are repairs. All of it is done since ("What was done",
+below).
 
-## For Tom to settle (1)
+## For Tom to settle (1), ruled as R1886
 
 **T1. §5a "The balance beam", 3308; §5's guide, 2058 (R1654).** Section 5a says the beam is a candidate for "how the
 next act is set", since its write "moves the pivot toward level". Section 5 says of §5a that it holds "a mechanism that
@@ -85,3 +86,23 @@ that relation space makes no test, and that how a K is found is the paint's.
 
 *Not checked:* the citations (Ward, Dixon and Mood, Levitt, Leibniz, Kant and Rovelli), and the Jena depths against the
 data, which were read from the runs' record.
+
+## What was done
+
+The same day (Tom, asked whether to make the 32 repairs and record that the beam, the plank and the wall only drive the
+thumb: "yes"). The wording is R1886, as it stands above, in §5a "None of them sets the next read". §5's guide says the
+same of §5a.
+
+All 32 rows are repaired. Four are worth a word.
+
+- *Row 1, "plug in any two".* The condition is in the passage, in C5a.3 and in R1756's rule. The plank and the tube both
+  keep it.
+- *Row 12, natural or made.* R1752 had said that only natural relation spaces say something about the things related.
+  R1756, which is later, is followed, and R1752's rule says so.
+- *Row 15, size against distance.* It is in §1's "Not relation spaces" now, and §8 has the two as lengths told against
+  each other. Nothing §8 finds of the split at one thumb is changed.
+- *Row 22, the calibration.* It had pointed to §4 and R1809, whose rule goes the other way about. It is a staircase that
+  leaves home where it is, one of the paint's ways to a K. The run and its eight predictions stand as they were.
+
+The rules of R1654, R1692, R1752, R1753, R1755, R1756, R1758, R1759 and R1768 are put right, and essay 43. No premise is
+moved, and there is no new number (R1698).

@@ -303,20 +303,23 @@ frame, the chord, they add to one,
 
   a + b = 1.
 
-Nothing else is in the definition. What follows from it is taken a point at a time.
+Nothing else is in the equation. What a and b must be for it to be a relation space is the test two paragraphs on, and
+what follows from it is taken a point at a time.
 
 *What a relation is* (R1825). A relation is a and b together: how the two stand. "Relation a" and "relation b" name its
 two members, and neither is a relation by itself; "unit relations" is another name for the two. Written in numbers a
-relation is (a, b), and that has a norm, a² + b², and a sign (§6a); the ratio b/a has neither. So "a relation has no
-size" (§4) is said of how the two stand, which (3, 4) and (6, 8) share, and the norm is the written pair's.
+relation is (a, b), and that has a norm, a² + b², and a sign of its own, (a, b) against (−a, −b) (§6a; R1820). The ratio
+b/a has neither, being the same for both. So "a relation has no size" (§4) is said of how the two stand, which (3, 4)
+and (6, 8) share, and the norm is the written pair's.
 
 *More of a is less of b, by what they are.* a and b are not two of anything. They are the two sides of one relation, so
 a place with more of a is a place with less of b, with no total fixed from outside. Nothing is added or taken away: the
 relation space is every such place at once, and "more" and "less" compare two of them (R1721). This is the test that
 separates a relation space from its imitations: **does more of a mean less of b because of what a and b are?** If that
-has to be arranged from outside, there are two things, not one relation. What makes it so is that a and b are
-**anchored**, neither to be had without the other, and **different**, not two lots of the same stuff (R1689), and that
-they compose by the turn and not by another law ("Not relation spaces", below; R1692).
+has to be arranged from outside, there are two things, and not one relation by itself (tied from outside they can be
+read as one, "Natural or made", below). What makes it so is that a and b are **anchored**, neither to be had without the
+other, and **different**, not two lots of the same stuff (R1689), and that they compose by the turn and not by another
+law ("Not relation spaces", below; R1692).
 
 *Two ends and a middle.* All a is **home**, all b is the **horizon**, and a = b is the **nexus**, where the two are
 equal. Between them every split is one way the two can stand, and all of them at once are the relation space. There is
@@ -324,34 +327,37 @@ no index into it: no place in it is looked up, and none is reached before anothe
 rulings call the relation space the sweep and the nexus the corner, and write a, b, A and B as h, v, H and V; they are
 the same things (R1720, R1722, R1724).
 
-*The exchange.* Swapping a and b turns home into the horizon and the horizon into home, and leaves the nexus where it
-is. Written as the **ratio** s = b/a, which runs from 0 at home without end toward the horizon, the exchange is s ↔ 1/s,
-and of all the ratios only the nexus, s = 1, is its own inverse. (Joined into a ring, the relation space has a second
-place the exchange leaves where it is, the join, where all b meets all a; one of the two is empty there; §5, R1735.)
-Because the exchange is a symmetry of the definition, neither end is preferred: nothing in the relation space says which
-end is home. The orientation does, the direction a read faces (R1744). (In this paper a *ratio* is b/a, and a *share* is
-a part of a whole, from 0 to 1: b/(a + b), or a part of the weight. Earlier rulings, the plans and the pages say "share"
-for the ratio as well; R1820.)
+*The exchange.* Swapping a and b changes how the two ends are written: what was all a is now all b. It moves no home
+(§5; R1880), and it leaves the nexus where it is. Written as the **ratio** s = b/a, which runs from 0 at home without
+end toward the horizon, the exchange is s ↔ 1/s, and of all the ratios only the nexus, s = 1, is its own inverse.
+(Joined into a ring, the relation space has a second place the exchange leaves where it is, the join, where all b meets
+all a; one of the two is empty there; §5, R1735.) Because the exchange is a symmetry of the definition, neither end is
+preferred: nothing in the relation space says which end is home. The orientation does, the direction a read faces
+(R1744). (In this paper a *ratio* is b/a, and a *share* is a part of a whole, from 0 to 1: b/(a + b), or a part of the
+weight. Earlier rulings, the plans and the pages say "share" for the ratio as well; R1820.)
 
-*No circle.* The relation space cannot be put on a circle: a circle requires two apexes (R1731). The exchange leaves
-unmoved exactly the ratios with s² = 1, s = 1 and s = −1; with a and b never negative only a = b is here, the one
-nexus. A closed loop of ratios runs past the horizon into the negative ones and meets a = −b, a second place the
-exchange fixes (classically, an involution of the projective line with a fixed point has two). A circle drawn on the
-relation space as a diameter meets a = b again on its way back past all b, and its round counts the relation space
-twice.
+*No circle.* The relation space cannot be put on a circle: a circle requires two apexes, two places that the exchange
+leaves where they are (R1731). The exchange leaves unmoved exactly the ratios with s² = 1, s = 1 and s = −1; with a and
+b never negative only a = b is here, the one nexus. A closed loop of ratios runs past the horizon into the negative ones
+and meets a = −b, a second place the exchange fixes (classically, an involution of the projective line with a fixed
+point has two). A circle drawn on the relation space as a diameter meets a = b again on its way back past all b, and its
+round counts the relation space twice.
 
 *No size.* Nothing in a relation space is a length, a volume or an amount. How much there is of either member never
 enters; only how a stands to b. How much there is of a or b is never negative, and a pair's two parts are its only
 coordinates (R240). With three members a place says one thing more, which side of home each stands on, and a negative
 part says that and never an amount (R1827; §2, "Which side each stands on").
 
-*Laid straight.* Drawn as its own frame, the chord a + b = 1 with b's share standing that far from all a, the relation
-space is even: no place is favoured, which is the definition's symmetry and nothing more. Two things are not in the
-equation. The weight a read lays on it is §2's, the turn's premise. And the anchoring is the test above: two pools with
-a fixed total satisfy a + b = 1 as well, and are buckets (R1689). So a relation space is a + b = 1 for an anchored
-pair, and the nexus follows from the exchange once a and b are named alike. *K on a straight relation space* draws it
-so, with the chord through the pivot. The chord is what is read, not where it is read from: a read is taken from home,
-one end of the chord, and which end that is comes with the orientation (R1744, R1815).
+*Laid straight.* Drawn as its own frame, it is the chord a + b = 1, with b's share standing that far from all a. Drawn
+so, neither end is favoured, which is the definition's symmetry and nothing more. Two things are not in the equation.
+One is the weight a read lays on it. That comes of the K places, places alike weighing alike (§2; R1850), and it is not
+even along the chord: it is twice as dense at the nexus as at the ends. That no place is preferred is a result as well
+(§2; R1824), and does not mean even along the chord. The other is the test above: two pools with a fixed total satisfy a
++ b = 1 as well, and are buckets (R1689). So a relation space is a + b = 1 for a pair that is anchored, different and
+composed by the turn, and the nexus follows from the exchange once one of a counts as one of b (R1761). *K on a straight
+relation space* draws it so, with the chord through that page's pivot, which there is the chord's middle. The chord is
+what is read, not where it is read from: a read is taken from home, one end of the chord, and which end that is comes
+with the orientation (R1744, R1815).
 
 **What it is not.** Three pictures have been tried and each fails in a way that teaches.
 
@@ -362,26 +368,28 @@ one end of the chord, and which end that is comes with the orientation (R1744, R
   containers are two things, and "filling one empties the other" has to be imposed by fixing a total. A container is a
   fair picture of a thing with an amount, a write (§4), and never of a relation (R1681).
 - *Facings.* A relation space is every way relation a and relation b stand relative to each other, and it is not put
-  together out of facings. A facing is bookkeeping: a member, a or b, as kept reads count it, full or empty (R1817,
-  R1733). Counted alone it measures a quarter turn, π/2, the dual vantage's name for it (R1637, R1679; §6). The
-  direction faced is another thing, the **orientation**, and it is the orientation that gives home (R1624, R1744).
+  together out of facings. A facing is bookkeeping: a member, a or b, as kept reads count it, all there or not there at
+  all ("full or empty"; R1817, R1733). Counted alone it measures a quarter turn, π/2, the dual vantage's name for it
+  (R1637, R1679; §2, "The shape, member by member"). The direction faced is another thing, the **orientation**, and it
+  is the orientation that gives home (R1624, R1744).
 
 **The relation space is what is read.** It is the set of all possible ways relation a and relation b stand relative to
-each other (R1684). A thing with a size is itself a write (§4); a write leaves which place was kept, at K = 2 a bit,
-which of two ends; and two ends named are a relation space, every way they stand (R1645, R1679). The next read is taken
-from the place kept (§5; R1831). What the series is about is this, in its plainest form: what a read holds is a relation
-space. It is not a separate premise: the single vantage, forced, has a relation space (§5; R1719). The classical echoes
-are Leibniz's space as relations, Kant's space given before experience and Rovelli's relational quantum mechanics
-(R1672). What the series adds is that one specific structure follows from two members, with what is put in named, that a
-third is possible and that every read has K places of its own, from which it comes that the two recombine linearly and
-that neither is preferred (§2, §3, §5; R1716, R1719, R1761, R1830). It is the same for every pair.
+each other (R1684). A thing with a size is itself a write (§4). A read leaves which of its K places was kept, at K = 2
+one bit. The bit's two values, named, are two ends, and every way they can stand is a relation space (R1645, R1679). For
+the next read home goes to the middle of the place that was kept (§5; R1831, R1882). What the series is about is this,
+in its plainest form: what a read holds is a relation space. The first page puts it in, as a, b and every way they
+stand. It is also what a single vantage has, so it is not put in a second time (§5; R1719). The classical echoes are
+Leibniz's space as relations, Kant's space given before experience and Rovelli's relational quantum mechanics (R1672).
+What the series adds is that one specific structure follows from two members, with what is put in named, that a third is
+possible and that every read has K places of its own, from which it comes that the two recombine linearly and that
+neither is preferred (§2, §3, §5; R1716, R1719, R1761, R1830). It is the same for every pair.
 
 **One relation space, and prior to geometry.** Relation spaces are rare: one has been identified (R1692), and a and b
 are that one (R1724). Whatever two things are anchored to each other, different, and composed by the turn are a and b,
 whatever they are made of; none is an analogy to them or a relation space of its own (R1693). What differs between them
 is the paint, what the direction is a direction of (a galaxy's shape, a swing's phase, a quantum state; R1636). Nothing
-above mentions a point, a plane or an angle. Geometry is a and b as directions from a point, completed: given a size,
-the 1 between them made a length A (B = A; R1766), it has distances, the circle, angles, totals and π, none of which the
+above needs a point, a plane or an angle. Geometry is a and b as directions from a point, completed: given a size, the 1
+between them made a length A (B = A; R1766), it has distances, the circle, angles, totals and π, none of which the
 relation space has (R1694). It is where the structure was first seen and is the clearest to draw, and Part II works it
 out; but the structure belongs to the relation space, and geometry is not a relation space of its own (R1682, R1694).
 Pictures of it, circles, a baker's dough, a beam, are aids to conceiving it, never the thing.
@@ -391,44 +399,49 @@ Pictures of it, circles, a baker's dough, a beam, are aids to conceiving it, nev
 | a and b as | home / horizon | nexus |
 | --- | --- | --- |
 | run and rise of a slope (geometry's, Part II) | flat / sheer | one-for-one |
-| an object's size against its distance | all size / all distance | the thumb |
-| a vector's two components (FWD, ISO) | along one axis / the other | equal components |
-| an oscillation's height and rate | at rest at the top / passing the middle | halfway in phase |
+| a vector's two components (galaxies' shapes, §12 "The turn goes with isotropy, not normality") | along one axis / the other | equal components |
+| a swing's height and rate, each as a part of its greatest, where the pull is in proportion (R1819) | at rest at the top / passing the middle | halfway in phase |
 | a spin's two amplitudes, the phase between them held (R1626, R1839) | up / down | equal, on the equator |
 | light polarized along a line, Ex and Ey | along x / along y | the diagonal |
-| an interferometer's two outputs, the phase between them held | all in one port / the other | balanced |
+| an interferometer's two output amplitudes, the phase between them held | all in one port / the other | balanced |
 
-**Not relation spaces.** Buckets: two separate amounts, each with its own size, that change alone (two ingredients, the
-loads on a balance beam, signal against noise, two detectors, heads against tails as counts), even where a conserved
-total makes more of one less of the other (R1681); the beam's tilt reads a − b on the chord (R1654), but its loads are
-buckets. Anchored pairs under another law, the boost (an event's time and place, energy and momentum) and the shear (a
-free particle's place and momentum) (R1692). One quantity alone (a temperature, a mass; a single number is a record, a
-thing). A split of two totals, which arrives as totals and carries a different weight, the sum share's (FWD, ISO; Part
-III). Essay 43 gives examples at length.
+**Not relation spaces.** Buckets, by themselves: two separate amounts, each with its own size, that change alone (two
+ingredients, the loads on a balance beam, signal against noise, two detectors, heads against tails as counts), even
+where a conserved total makes more of one less of the other (R1681); the beam's tilt reads a − b on the chord (R1654),
+but its loads are buckets. Anchored pairs under another law, the boost (an event's time and place, energy and momentum)
+and the shear (a free particle's place and momentum) (R1692). One quantity alone (a temperature, a mass, a count), which
+has nothing to stand against. An object's size against its distance, since it has its size whatever its distance: two
+lengths, told against each other (§8). A split of two totals, which arrives as totals and carries a different weight,
+the sum share's, even along the chord, with its quarter marks at 1/3 and 3 where the turn's are at 0.414 and 2.414 (§12,
+"A direction from two parts carries the turn's weight"). Essay 43 gives examples at length.
 
-**Natural or made.** The read is a mechanism: it works the same on any two continuous things held to a + b = 1
-(R1752). That relation space may be natural, as it is for a and b above, where more of one already is less of the
-other; or it may be made, by something outside the two that forces the sum, as a scroll bar does with two colours. Two
-buckets are not a relation space by themselves (R1681), and a conserved total does not make them a natural one
-(R1689); tied by such a third thing they can be read as a made one. The mechanism gives the same home, horizon, nexus,
-density and K slots either way. What differs is what they tell. In a natural one a = b is a fact about the two things;
-in a made one it is where the third thing puts half. Natural ones are rare, and only they say something about the
-things related.
+**Natural or made.** The read works the same on any two continuous things held to a + b = 1 (R1752). That relation space
+may be natural, as it is for a and b above, where more of one already is less of the other; or it may be made, by
+something outside the two that forces the sum, as a scroll bar does with two colours. Two buckets are not a relation
+space by themselves (R1681), and a conserved total does not make them a natural one (R1689); tied by such a third thing
+they can be read as a made one. The read gives the same home, horizon, nexus, density and K slots either way. What
+differs is what they tell. In a natural one a = b is a fact about the two by themselves. In a made one it says how the
+two compare there, under the third thing, and nothing of whether they were related before (§5a; R1756). Natural ones are
+rare.
 
 **A new nexus.** A stream's own median is the nexus of the two parts a cut makes of it: what lies below the cut and what
 lies above are one whole, a made relation space, equal where the cut stands at the median (R1754). Bringing two streams
 together into a relation space creates a new nexus, a = b, which neither had, since one alone has nothing to be equal
-to; and their own medians do not give it. Two streams with medians 1 and 4, each falling as the half-Cauchy and laid
-together, have a median of 3.57, 2.00 or 1.12 as the first is a tenth, a half or nine tenths of the whole: how the two
-stand to each other is a third fact, in neither. The pieces are classical (`runs/read-alone/two.py`; essay 62). A cycle
-reading that third fact, the share of the two, holds it at the depth the share's own movement gives, as on one stream,
-and so holds it deeper than either stream read against a fixed unit as far as the two move together: on the series'
-model, with a part shared ten times their own, by 1.0 to 1.7 bits; at Jena, the relative humidity deeper than the
-saturation pressure by less than a tenth of a bit, and shallower than the actual vapour pressure, which moves less by
-itself than the temperature the share carries (`runs/nts/nts.py`, `nts2.py`).
+to; and their own medians do not give it, since a median says nothing of how much there is. For the same reason they do
+not give the median of the two laid together. Two streams with medians 1 and 4, each falling as the half-Cauchy, have
+one of 3.57, 2.00 or 1.12 as the first is a tenth, a half or nine tenths of the whole. How the two stand to each other
+is a third fact, in neither. The pieces are classical (`runs/read-alone/two.py`; essay 62). A cycle can read that third
+fact, how the one stands to the other, act after act (§5). Its depth is how many bits of it the cycle holds. On the
+series' model that depth is what the ratio's own movement gives, as on one stream. So the cycle holds the ratio deeper
+than either stream read against a fixed unit, as far as the two move together: by 1.0 to 1.7 bits with a part shared ten
+times their own. At Jena, read every 10 to 80 minutes, the relative humidity, which is the ratio of two vapour
+pressures, is held deeper than the saturation pressure by less than a tenth of a bit, and shallower than the actual
+vapour pressure, which moves less by itself than the temperature the ratio carries. It is also held 0.14 to 0.29 of a
+bit short of what its own movement gives, which the two pressures are not, because its pace differs with where it
+stands, quicker in dry air than in humid (`runs/nts/nts.py`, `nts2.py`; `plans/nts-plan.md`, run 7).
 
-**More than two.** Three points give a relation space of three: relation a, relation b and relation c, its three
-**members** (R1823), and every way the three can stand, given at once (R1721). In its own frame it is the triangle,
+**More than two.** Three members make a relation space of three: relation a, relation b and relation c, its **members**
+(R1823), and every way the three can stand, given at once (R1721). In its own frame it is the triangle,
 
   a + b + c = 1,
 
@@ -439,11 +452,12 @@ two ratios to say: of the three pairs' ratios one is the product of the other tw
 three are a pair with its own nexus, the lines a = b, b = c and a = c, which meet at a = b = c. The even measure is the
 two-dimensional Cauchy, on the triangle db dc/(a² + b² + c²)^(3/2): each pair's nexus halves it, and the near field,
 where a is the greatest, is a third (R220, R221). One against the other two is not a pair of that kind: no place is both
-its nexus and its median (a greater than b + c holds 0.21635 of the weight). The composition of ratios (§2) and the
-handover, the step that lays the half a write keeps over the whole again (§5), leave the stage, the read's weight (§2),
-as it was only when there are two members, so the cycle is still a pair's (§5). With n other members the same, once per
-member, the near field 1/(n + 1) (R225). Drawn as directions they are the same three (§10). How many members a relation
-space has, and so its freedoms, its weight and its total, belongs to the shape held whole (§2; R1732, R1769).
+its nexus and its median (a greater than b + c holds 0.21635 of the weight). Two members alone have both a composition
+of one place with another (§2) and a handover, the step that lays the half a read keeps over the whole again, that
+leaves the stage, the read's weight, as it was (§5). So a cycle by the handover is a pair's. The first page's cycle, by
+a step of home, goes along one read, and a read is a pair whatever the members (§5). With n other members the same, once
+per member, the near field 1/(n + 1) (R225). Drawn as directions they are the same three (§10). How many members a
+relation space has, and so its freedoms, its weight and its total, belongs to the shape held whole (§2; R1732, R1769).
 
 ## 2. The weight on a relation space
 
@@ -2052,11 +2066,11 @@ mechanism is proposed (R1671).
 ## 5. The cycle
 
 The section goes in six parts: the cycle, a bit and the relation space it implies, and how the next read is taken from
-what is kept; the handover worked out, its arithmetic, and the law that it leaves unchanged; the ring its K places
-make, and what whole numbers take; what closes when there are three members, and a read's orientation, which is carried
-and never made; how the ring and the map follow from the single vantage; and the cycle run. How the next act is set is
-not shown in general. A mechanism that could set it has a section of its own (§5a), and what was found in the world
-that does a part of it is in §15a.
+what is kept; the handover worked out, its arithmetic, and the law that it leaves unchanged; the ring its K places make,
+and what whole numbers take; what closes when there are three members, and a read's orientation, which is carried and
+never made; how the ring and the map follow from the single vantage; and the cycle run. What sets the next read is the
+write, and that is put in. What in the world does it, in general, is not known, and what was found that does a part of
+it is in §15a. A mechanism that drives the thumb, and so does not set the next read, has a section of its own (§5a).
 
 **A bit and its relation space imply each other.** A write leaves which place was kept, a bit at K = 2, and the next
 read is taken from it (R1831). A bit's two values, named, are two ends, and every way those relate is a relation space
@@ -3198,14 +3212,15 @@ marked for what it stands on.
   R1702, R1830, R1850).
 
 So the Cauchy comes with a premise about a vantage and the two things named next, and the arithmetic of whole numbers
-uses nothing more, *again* being already in the saying of them (R1716, R1834). The order is the reverse of the
-classical one: the ring first, from the capacity, and the whole numbers after. It is the order of the argument, and not
-of how one part is made by another (R1702, R1878). That the whole numbers are had as the record of times round is the
-first conjecture above. The chain puts in what the vantage does not give: that a third is possible, and that the K
-places of every read are alike, one move taking each to its next, K steps ending at what lies across and K more coming
-home, the steps taking what lies across along with the reads, and places alike weighing alike (§2; R1819, R1830,
-R1850). From these come that neither a nor b is preferred, which puts the thumb at 1 (§2; R1761, R1763), and that a and
-b recombine linearly (R1686, R1741, R1742). The relation space is not put in, since the vantage has it (R1719).
+uses nothing more, *again* being already in the saying of them (R1716, R1834). The order is the reverse of the classical
+one: the ring first, from the capacity, and the whole numbers after. It is the order of the argument, and not of how one
+part is made by another (R1702, R1878). That the whole numbers are had as the record of times round is the first
+conjecture above. The chain puts in what the vantage does not give: that a third is possible, and that the K places of
+every read are alike, one move taking each to its next, K steps ending at what lies across and K more coming home, the
+steps taking what lies across along with the reads, and places alike weighing alike (§2; R1819, R1830, R1850). From
+these come that neither a nor b is preferred, which puts the thumb at 1 (§2; R1761, R1763), and that a and b recombine
+linearly (R1686, R1741, R1742). The relation space is not put in a second time. The first page has it as a, b and every
+way they stand, and the vantage has it (R1719).
 
 Every piece is classical. The two derived together from one premise were searched for and not found, on a thin search
 (some thirty web searches, two papers read, no book). The nearest are the Cauchy as a Brownian particle's first exit
@@ -3279,17 +3294,17 @@ world of cycles is a reading, and no run is planned on it (R1698).
 
 ## 5a. A mechanism
 
-A read is whole by itself (§3), and where its thumb goes is not the read's to say (R1701). This section gives one
-thing that says it: a mechanism that drives the thumb to the nexus. It comes to the mechanism by way of a balance
-beam, says what it is for, and says what was found of it. Neither the read nor the cycle rests on it.
+A read is whole by itself (§3), and where its thumb goes is not the read's to say (R1701). This section gives one thing
+that says it: a mechanism that drives the thumb to the nexus. It comes to the mechanism by way of a balance beam, says
+what it does not set and what it is for, and says what was found of it. Neither the read nor the cycle rests on it.
 
-**The nexus is a balance** (R1753). Set two streams of unknown size against each other, on a beam with its pivot in
-the middle. They are level only where a = b, and which way they tip says which is the greater. Neither size is known
-or needed: make both ten times as large and nothing changes. So the nexus is found with no amount, no total and no
-density. The beam is also a third thing that ties the two (§1, "Natural or made"): with the pivot moved until the beam
-is level, its place divides the beam's fixed length between them, and that length is what makes a + b = 1. What
-compares them must act on both alike, as gravity does on weight; two streams of different kinds need something else
-that acts on both. The lever's law is classical, and the reading is the series' (`tipping.html`).
+**The nexus is a balance** (R1753). Set two streams of unknown size against each other, on a beam with its support in
+the middle. They are level only where a = b, and which way they tip says which is the greater. Neither size is known or
+needed: make both ten times as large and nothing changes. So the nexus is found with no amount, no total and no density.
+The beam is also a third thing that ties the two (§1, "Natural or made"): with the support moved until the beam is
+level, its place divides the beam's fixed length between them, and that length is what makes a + b = 1. What compares
+them must act on both alike, as gravity does on weight; two streams of different kinds need something else that acts on
+both. The lever's law is classical, and the reading is the series' (`tipping.html`).
 
 **Where relation space and the world meet** (R1765). Relation space makes no choices, so it can meet the world only at a
 place that both can find without being told (Tom: "that's why the Nexus is so remarkable, it's the hook into physical
@@ -3299,47 +3314,59 @@ more than that: to say that a is three of b takes something to count in, and to 
 The exchange leaves the join unmoved as well (§5), but there one of the two is empty and there is nothing to set against
 the other; so of the two places the nexus is the one a balance can settle on.
 
-It carries a ratio and never a length: where the pivot stands when the two are level is how a stands to b, and a size
-takes something carried from place to place (§9). Something has to act on both alike, which relation space cannot
-supply; that is the world's half of the meeting, and why there is a pull is not said (§13). K is called the connection
-to physics as well (§4), and the two do different work: the nexus is where the two sides meet, and K is how finely.
-The lever's law and the exchange are classical, and the reading is the series'.
+It carries a ratio and never a length: where the support stands when the two are level is how a stands to b, shown as a
+place along the beam, and a size takes something carried from place to place (§9). Something has to act on both alike,
+which relation space cannot supply; that is the world's half of the meeting, and why there is a pull is not said (§13).
+K is called the connection to physics as well (§4), and the two do different work: the nexus is where the two sides
+meet, and K is how finely. The lever's law and the exchange are classical, and the reading is the series'.
 
-**The balance beam.** How the next act is set is not shown in general (§5); one candidate is a beam (R1654, R1655). Its
-reading, (A − B)/(A + B), is a − b on the chord, level at the nexus, and its tilt is the bit of a K = 2 read; the write
-moves the pivot toward level by that bit, as a steelyard is levelled, with no quotient formed. Its one choice is the
-step rule (halve, fixed, a gear), measured in BTL. What tips it need not be gravity: the tilt is the sign of a − b for
-any two members. *The Balance* is a retired bench, to be re-run before it is cited.
+**The balance beam.** A beam is a picture of how a thumb can be driven (R1654, R1655). Its reading, (A − B)/(A + B), is
+a − b on the chord, level at the nexus. Its tilt is the sign of that and no more, the bit of a K = 2 read. The support
+is moved toward level by that bit, as a bismar's is, the balance whose support slides, and no quotient is formed. Its
+one choice is the step rule, to halve the step, to keep it or to gear it (§15, "The beam, measured"). What tips it need
+not be gravity: the tilt is the sign of a − b for any two members. *The Balance* (`papers/archive/the-balance.md`), an
+earlier paper on it, is retired, and its numbers are to be run again before one is cited.
 
 **A plank on a log.** The step rule need not be chosen (Tom: "without knowing anything about the size of a and b, we
 know their combined Nexus with the help of gravity. with that we drive the thumb"; R1755). Lay a thin plank across a
 round log and let a and b pull on its ends. It touches the log in one place, and the thumb, laid from a's end, ends
 there. The heavier side goes down, the plank rolls, and the place it touches at moves toward the heavier side until the
-two pulls about it are equal. Rolling without slipping, it rests at the share b/(a + b) from a's end, exactly, and the
-rest is stable at any tilt under a right angle; both loads k times as large make the same motion (in symbols,
-`runs/read-alone/plank.py`; `plank.html` shows it). So the read forces a thumb, and something outside it, here gravity,
-drives the thumb's end to the nexus, by which way the two tip and without either size.
+two turn it equally. Rolling without slipping, it rests at the share b/(a + b) from a's end, exactly and stably, so long
+as the tilt it needs there is under a right angle. It always is where half the plank is no longer than 1.57 times the
+log's radius; a longer one can slide off (`runs/section-1-5a-cold/check.py`). Both loads k times as large make the same
+motion (in symbols, `runs/read-alone/plank.py`; `plank.html` shows it). So the read forces a thumb, and something
+outside it, here gravity, drives the thumb's end to the nexus, by which way the two tip and without either size.
 
-The place on the plank is their share; the nexus is that they are equal about it. The read is counted in the thumb
-(R1757, below): beside the plank the page draws its ring of K, which stands still, the thumb half way round at every
-moment, and marks on the plank where the slots' edges fall, which go with the thumb. The plank needs friction to come
-to rest, it lags behind streams that change, and a plank with a weight of its own rests nearer the middle. It is one
-thing in the world that drives a thumb so, and not a showing that every thumb is driven. The rocking plank is
-classical, the reading the series'.
+With the support in the middle, level means that a = b. With the support free, it moves to where the two balance about
+it. That place is their share, and counted in the thumb that ends there the two are equal, which is the nexus. The read
+is counted in the thumb (R1757, below): beside the plank the page draws its ring of K, which stands still, the thumb
+half way round at every moment, and marks on the plank where the slots' edges fall, which go with the thumb. The plank
+needs friction to come to rest, it lags behind streams that change, and a plank with a weight of its own rests nearer
+the middle. It is one thing in the world that drives a thumb so, and not a showing that every thumb is driven. The
+rocking plank is classical, the reading the series'.
 
 **One mechanism.** The whole assembly is one mechanism (Tom: "this assembly seems like a mechanism, just plug in a and
 b"; R1756). Plug in any two continuous things that something acts on alike, tied so that a + b = 1, and all goes as on
-the plank: only a and b change, and the mechanism does not. What acts on both can change as well. Seal a gas on each
-side of a wall that slides in a tube, both at one temperature. The harder push moves the wall until the two pushes are
-equal, and the wall then cuts the tube as a is to b, exactly and stably, with no gravity in it (the ideal gas law;
-`runs/read-alone/tube.py`). That is the one bar and the one divider of the demos as a thing, its divider moved by a
-and b themselves. The plank and the wall rest opposite ways round, the plank touching toward the heavier side and the
-wall standing away from the greater amount, so home must be matched in going from one to the other. `plank.html` has
-both drivers and matches it: changing the one for the other when all is at rest leaves the share and the read as they
-were.
+the plank, on one condition: that the push of each goes as its amount, and once as its arm, as there, or once against
+its room, as in the tube below, and that a divider that is off is brought back. Then only a and b change, and the
+mechanism does not. Two whose pushes fall as the square of the distance, as light spreads, come level somewhere else,
+for eight parts to two at 0.667 of the way and not at 0.8 (`runs/section-1-5a-cold/check.py`). What acts on both can
+change as well. Seal a gas on each side of a wall that slides in a tube, both at one temperature. The harder push moves
+the wall until the two pushes are equal, and the wall then cuts the tube as a is to b, exactly and stably, with no
+gravity in it (the ideal gas law; `runs/read-alone/tube.py`). That is the bar cut by a divider that the demos draw, as a
+thing, its divider moved by a and b themselves. The plank and the wall rest opposite ways round, the plank touching
+toward the heavier side and the wall standing away from the greater amount, so home must be matched in going from one to
+the other. `plank.html` has both drivers and matches it: changing the one for the other when all is at rest leaves the
+share and the read as they were.
 
-The plank and the tube both make the relation space (R1752), so what they give is how a and b compare there, and says
+The plank and the tube both make the relation space (R1752), so what they give is how a and b compare there, and it says
 nothing of whether they were related before.
+
+**None of them sets the next read** (R1886). The beam, the plank and the wall are ways to drive the thumb. Where they
+come level is where the thumb ends, and home stays where it was. So none of them sets the next read. That is the
+write's: home goes to the middle of the place that was kept, which is put in (§5; R1847, R1882). They are two different
+changes of a read. A thumb driven to m takes every ratio s to s/m and leaves home alone; a step of home takes home to
+another place; and the two, done in the other order, do not come to the same (`runs/section-1-5a-cold/check.py`).
 
 **The thumb is the unit.** The thumb is the read's unit, and not its centre (R1757). What drives it says how a stands to
 b, one number, and leaves the two ends alone, all a and all b; and a linear recombination that keeps both ends is a
@@ -3354,45 +3381,47 @@ them. Any place can still be home (§3); two streams do not say which (`plans/ce
 
 **What it is for.** The level sets the unit, and by itself the mechanism tells nothing more (R1758). Its own ring says
 nothing of a and b, the thumb being half way round it whatever they are; what they did is in where the thumb went, a
-size and not one of K. The ring is for reading other things against them. A ratio, like a strength, is told in slots
-only against another. Where the thumb went is still worth having: where a's size is known and both amounts can be set on
-one beam, the place it rests at gives b's size against it, B*/A, so the mechanism is one of the bridges of §6 and §9
-(R1768). That is a place on the beam, an amount, and never one of K.
+place along the beam and not one of K. The ring is for reading other things against them. A ratio, like a strength, is
+told in slots only against another. Where the thumb went is still worth having: with both amounts set on one beam, the
+place it rests at gives B*/A, and where a's size is known it gives b's. So the mechanism is one of the bridges of §6 and
+§9 (R1768).
 
-Take two more streams, c and d, and give them a mechanism of their own, with a thumb of its own. That thumb rests
-where c and d are level, and its place falls in one of the K slots of the first thumb's ring: the slot of d/c counted
-in b/a, which is (d/c)/(b/a). Now any of the four, changed by itself, moves it. So c and d can go to another slot when
-b changes, though neither of them has changed. Either pair made ten times as large, with the other left alone, leaves
-it where it was, so the two pairs need no size and no unit in common. Nor need the same thing act on both pairs:
-gravity can drive the one thumb and two gases the other. Only the ratio is carried across (R1759). What must be
-matched is which of each pair is home, since c and d named the other way round put c/d in place of d/c, and that is
+Take two more streams, c and d, and give them a mechanism of their own, with a thumb of its own. That thumb rests where
+c and d are level, and its place falls in one of the K slots of the first thumb's ring: the slot of d/c counted in b/a,
+which is (d/c)/(b/a). Now any of the four, changed by itself, moves it. So c and d can go to another slot when b
+changes, though neither of them has changed. Either pair made ten times as large, with the other left alone, leaves it
+where it was, so the two pairs need no size and no unit in common. Nor need the same thing act on both pairs: gravity
+can drive the one thumb and two gases the other. Only the ratio is carried across (R1759). What must be matched is which
+of each pair is home, since c and d named the other way round put c/d in place of d/c, and that is another place, often
 another slot. The slot says how the two ratios stand to each other, and that is all there is to tell.
 
 One stream more, and not two, is told against b alone. Set c against a, with a on both planks, and its slot is that of
 (c/a)/(b/a) = c/b: a moves both thumbs and, once they are at rest, drops out. It is the third pair's ratio, got from
 the other two (§1; R1721). `plank.html` shows two pairs, each on a plank or in a tube.
 
-**It calibrates itself.** Pass in streams of unknown size and nothing need be set by hand (Tom: "just pass in streams of
-unknown sizes and it calibrates itself."). Three tools do it, each with one job, and the last is not relation space's.
-The thumb goes to where a and b are level. Another pair's ratio is read in that thumb, in K slots. And K is found by the
-write: read again, a write that lands in the same slot holds and K goes up by one, and one that does not misses and K
-goes down by one (§4, R1809). The quantization loss comes with K. On synthetic streams with sizes over 24 powers of ten,
-each stream jittering by a share s of itself, K comes to rest at about 1.08/s for a ratio near the nexus, wherever it
-starts, and follows when the jitter changes. Sizes drop out exactly. The jitter's law moves K by less than a tenth over
-the three laws tried, and the thumb's own jitter not at all where both readings share it.
+**It calibrates itself.** Pass in streams of unknown size and one thing alone need be set by hand, said below (Tom:
+"just pass in streams of unknown sizes and it calibrates itself."). Three tools do it, each with one job, and only the
+second is relation space's. Something outside drives the thumb to where a and b are level. Another pair's ratio is read
+in that thumb, in K slots. And K is found by reading the same ratio again: where the second reading falls in the slot
+that was kept, the slot holds and K goes up by one, and where it does not, it misses and K goes down by one. That is one
+of the paint's ways to a K (§4; R1874). It is not the first page's, since home stays where it is throughout. The
+quantization loss comes with K. On synthetic streams with sizes over 24 powers of ten, each stream jittering by a share
+j of itself, K comes to rest at about 1.08/j for a ratio near the nexus, wherever it starts, and follows when the jitter
+changes. Sizes drop out exactly. The jitter's law moves K by less than a tenth over the three laws tried, and the
+thumb's own jitter not at all where both readings share it.
 
 *What is left to choose.* How a hold is weighed against a miss, and relation space cannot say. The stage is continuous
 and the K slots are discrete, two different things, and relation space makes no test of one against the other (Tom:
 "geometry can't do any tests or logic itself."). How much a read of K slots misses is fixed by K; whether that is too
 much is nothing relation space can tell (§4; R1810). A hold or a miss is a test, so it is physics' to make, and in the
-run the script makes it in physics' place. Counted the same, no number is put in, and K rests where half the writes
+run the script makes it in physics' place. Counted the same, no number is put in, and K rests where half the kept slots
 miss. A miss counted nine times a hold takes K down to a fifth. The thumb's 1 is no support for counting them the same:
 that is relation space's, which prefers neither a nor b (§2), and this is not. So the mechanism closes only with physics
 in it. K is then found and not made best: a finer one would keep up to 0.22 bits more. And the tools must be kept apart.
 Let K also set the size of the thumb's steps, and in half the sets K ran far past where it should rest, since a thumb
-still far from level puts everything in an end slot, where every write holds. All of it follows from the premises, on
-streams made for it, and is no evidence about the world. The rule for K is classical, a staircase (Dixon and Mood 1948;
-Levitt 1971); the closed assembly was not searched (`runs/scm/scm.py`, eight predictions written first, all held;
+still far from level puts everything in an end slot, where every kept slot holds. All of it follows from the premises,
+on streams made for it, and is no evidence about the world. The rule for K is classical, a staircase (Dixon and Mood
+1948; Levitt 1971); the closed assembly was not searched (`runs/scm/scm.py`, eight predictions written first, all held;
 `plans/scm-plan.md`).
 
 **What was found of it.** The parts are old, and a thin search (twenty web searches, few of the papers opened;
@@ -3905,12 +3934,13 @@ Two things are kept apart here: the split of distance at one thumb, which the th
 paint, which is whatever arrives.
 
 **Near and far.** In Part I the near field and the far field are the two sides of the nexus in a ratio, b below a and b
-above it (§2). Here the pair is another one, an object's size against its distance (§1's table), with x = d/A in place
-of s and the thumb where the two are equal. The split is at one thumb on every direction. In the near field a thing
-reads as d/A, in proportion; in the far field as A/d, in ratios: one in two, one in four, one in eight (R1116, R1117).
-The density in distance, (1/π)·sech(ln(d/A)), splits half and half at the thumb: sech is 0.8 at two thumbs, 0.47 at
-four, 0.25 at eight, and the share beyond is 0.295, 0.156, 0.079. Laid by address count the far field runs 1 + ln(d/A);
-laid in place, 2 − A/d. The Cauchy of directions has no length in it, and so no near and far of this kind: the split in
+above it (§2). Here two lengths are told against each other, a thing's size A and its distance d. They are no pair of a
+relation space, since a thing has its size whatever its distance (§1, "Not relation spaces"). Written x = d/A, in place
+of s, they are equal one thumb off. The split is at one thumb on every direction. In the near field a thing reads as
+d/A, in proportion; in the far field as A/d, in ratios: one in two, one in four, one in eight (R1116, R1117). The
+density in distance, (1/π)·sech(ln(d/A)), splits half and half at the thumb: sech is 0.8 at two thumbs, 0.47 at four,
+0.25 at eight, and the share beyond is 0.295, 0.156, 0.079. Laid by address count the far field runs 1 + ln(d/A); laid
+in place, 2 − A/d. The Cauchy of directions has no length in it, and so no near and far of this kind: the split in
 distance is an overlay the thumb lays on it, and its law is a chart chosen (R703). Counted per doubling of distance, the
 read is finest at the point picked, the focus at the corner (R500, R701); another selected point moves the split, no law
 moving with it (R1107). Per ln s the density is ab = ½·sech(ln s), a and b the arc's shares, the same at s and 1/s.

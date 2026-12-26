@@ -1791,3 +1791,13 @@ crossings of the join tell the sign on a condition §6a had not given. A thumb o
 single vantage has the K relation space and is not it, and the whole that is counted is a record's. The polygons of "The
 swelling added round" are named, and the squared one is what is kept. "After a jump" says what a gear is. C6.1, C6.7,
 C6.8, C6a.12, C6a.22 and C9.6 are changed. No premise is moved.*
+
+*26 December 2026: §1 and §5a read cold, 32 repairs made, and R1886 recorded (Tom: "yes" to each;
+`plans/section-1-5a-cold.md`). The beam, the plank and the wall drive the thumb, and none of them sets the next read
+(§5a "None of them sets the next read", new; §5's guide). "Plug in any two" has its condition, and so has the plank's
+rest. A relation space is a + b = 1 for a pair that is anchored, different and composed by the turn. The read's weight
+is not even along the chord. An object's size against its distance leaves §1's table, and §8 says what that pair is. The
+humidity's cycle at Jena is said to fall short of its own movement's depth, and at what rate it was read. That there is
+a relation space is put in, once. The calibration's staircase leaves home where it is, so it is not the first page's way
+to a K. C1.1, C1.5, C1.6, C1.7, C1.11, C5a.2, C5a.3, C5a.8 and C5a.9 are changed and C5a.10 is new. No premise is
+moved.*
