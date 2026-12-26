@@ -2295,7 +2295,8 @@ places beside home are the two halves of the place just kept, unlike as seen fro
 (computed). The step comes of the thing's moves, so what matters is still the world's (R1810), and that the places are
 held against it is still put in. Every K has one fisheye next to home, so any rule for K can be said in its words;
 what is found is what it may be held against. The reading was not searched for (`runs/k-two-ways/check.py`;
-`plans/k-two-ways.md`).
+`plans/k-two-ways.md`). `fisheye.html` shows it for a thing that holds still: held against home's last step K doubles at
+each read, and held against a share that stays put K stops.
 
 **The width by many steps** (R1856, R1857). The places can follow home's steps over many reads, as ripples in sand
 follow the water's strokes (§15a): at each read the square of their width goes a part 1/T of the way to the square of

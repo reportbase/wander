@@ -1702,3 +1702,7 @@ see something that is needed to complete the stage."; of the wording offered, "y
 additions"). It has the made-up gravity of `plans/ivg-plan.md` in it, with a shorter proof that a pair's pull has to be even
 and where that is already known. C3.23 and C3.24 are new, and four references. The first page's "Left to physics" now names
 when the next read comes too, which IVG found missing. No premise is moved.*
+
+*26 December 2026: §5's "The two ways to K are one" names the page that shows it, `fisheye.html` (Tom, asked whether to name
+the page in section 5: "yes"). One sentence, which says what the page shows. No claim is added or changed: the page shows
+C3.22 and C5.66, whose rows stand. The first page is not changed and nothing new is ruled.*
