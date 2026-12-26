@@ -1,7 +1,7 @@
 *`plans/section-3-4-cold.md`, `runs/section-3-4-cold/check.py` (26 Dec 2026, Tom: "yes, read sections 3 and 4 cold"; "yes, make
 the repairs and draft the four wordings"): §3 and §4 of *Reads and Writes* read by a Claude new to them and by the one who wrote
-part of them. 29 repairs, all made, one of a number (R1802's 75% choice, 3.29√n), and four wordings drafted where two rulings
-disagree. `check.txt` has the figures behind the repairs. The runs on measured streams went from §4 to §15, "How deep a cycle
+part of them. 29 repairs, all made, one of a number (R1802's 75% choice, 3.29√n), and four wordings where two rulings
+disagreed, ruled the same day (R1881 to R1884). `check.txt` has the figures behind the repairs. The runs on measured streams went from §4 to §15, "How deep a cycle
 settles on a stream", with C4.25 and C4.28 to C4.36.*
 
 *`fisheye.html`, the fisheye next to home (26 Dec 2026, Tom, asked whether to build a page that shows it and K coming from home's

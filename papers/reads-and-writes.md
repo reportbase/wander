@@ -39,9 +39,11 @@ Part I rests on four things put in: two for the read, one for the write and one 
 clauses, and the table under this page drops some of the clauses one at a time. What each is, and where it is argued,
 is in the sections named.
 
-Two words are used in two senses each. A *read* is a line of places, and it is also the act that lays K slots along
+Three words are used in two senses each. A *read* is a line of places, and it is also the act that lays K slots along
 such a line, from a home. A *place* is one point of the line, and of the K it is also the slot that starts there. What
-is said of weight, of the bit and of the write is said of slots and acts, and the rest of lines and points.
+is said of weight, of the bit and of the write is said of slots and acts, and the rest of lines and points. A *thing*
+stands at a place on the read, holds still or moves, and a write is kept of where it is. And a thing with a size is
+itself a write, since its size is what no read holds. Where nothing is said, the first is meant (R1884; §4).
 
 **Put in for the read.** Two things (R1819, R1826 to R1830, R1850).
 
@@ -236,18 +238,18 @@ changes, and they are not two lots of one stuff. Every way the two can stand, fr
 this paper calls a relation space. How large the swing is does not enter, where its pull grows in proportion to its
 height, as it nearly does in a small one (§2).
 
-**In the paper's words.** The first page says what is put in and what follows. Here are the words it leaves out. a and
-b are the two parts of the one relation a read has, home and what lies across. a and b are its *members*. How many
-members there are is told by kept reads and is not in a read; as those reads count it, a member is a *facing* (§2;
-R1764, R1817). a and b are *anchored*, neither to be had without the other; *different*, not two lots of the same
-stuff (R1689); and *composed by the turn* (§2). Only one relation space has been identified, and whatever two things
-are so related are a and b themselves in other stuff: a swing's height and rate, a direction's two components, a
-spin's two amplitudes with the phase held (R1692, R1693, R1839). That one of a counts as one of b is the read's unit,
-the **thumb** (R1761). The law a read lays on a relation space, always the same, is the **stage**, and no data settle
-it (R1695). Whatever shows up there is the **paint**: where the swing is found, and how often, is the swing's affair
-(§2). A **write** is what the reads do not hold, kept in the world whether or not anyone knows it. A thing is a write;
-a stone is one, and no thing reads (§4; R1746). What does the keeping in general is not known, and what rests on it is
-provisional (R1713).
+**In the paper's words.** The first page says what is put in and what follows. Here are the words it leaves out. a and b
+are the two parts of the one relation a read has, home and what lies across. a and b are its *members*. How many members
+there are is told by kept reads and is not in a read; as those reads count it, a member is a *facing* (§2; R1764,
+R1817). a and b are *anchored*, neither to be had without the other; *different*, not two lots of the same stuff
+(R1689); and *composed by the turn* (§2). Only one relation space has been identified, and whatever two things are so
+related are a and b themselves in other stuff: a swing's height and rate, a direction's two components, a spin's two
+amplitudes with the phase held (R1692, R1693, R1839). That one of a counts as one of b is the read's unit, the **thumb**
+(R1761). The law a read lays on a relation space, always the same, is the **stage**, and no data settle it (R1695).
+Whatever shows up there is the **paint**: where the swing is found, and how often, is the swing's affair (§2). A
+**write** is what the reads do not hold, kept in the world whether or not anyone knows it. A thing with a size is itself
+a write; a stone is one, and no thing reads (§4; R1746, R1884). What does the keeping in general is not known, and what
+rests on it is provisional (R1713).
 
 **Two vantages** (§6). The **single vantage** (the SHV, single hemispherical vantage) faces one hemisphere, gives a
 and b no size, and reads how they stand. The **dual vantage** (the DHV, dual hemispherical vantage) holds both
@@ -365,14 +367,14 @@ one end of the chord, and which end that is comes with the orientation (R1744, R
   direction faced is another thing, the **orientation**, and it is the orientation that gives home (R1624, R1744).
 
 **The relation space is what is read.** It is the set of all possible ways relation a and relation b stand relative to
-each other (R1684). A thing is a write (§4); a write leaves which place was kept, at K = 2 a bit, which of two ends; and
-two ends named are a relation space, every way they stand (R1645, R1679). The next read is taken from the place kept
-(§5; R1831). What the series is about is this, in its plainest form: what a read holds is a relation space. It is not a
-separate premise: the single vantage, forced, has a relation space (§5; R1719). The classical echoes are Leibniz's space
-as relations, Kant's space given before experience and Rovelli's relational quantum mechanics (R1672). What the series
-adds is that one specific structure follows from two members, with what is put in named, that a third is possible and
-that every read has K places of its own, from which it comes that the two recombine linearly and that neither is
-preferred (§2, §3, §5; R1716, R1719, R1761, R1830). It is the same for every pair.
+each other (R1684). A thing with a size is itself a write (§4); a write leaves which place was kept, at K = 2 a bit,
+which of two ends; and two ends named are a relation space, every way they stand (R1645, R1679). The next read is taken
+from the place kept (§5; R1831). What the series is about is this, in its plainest form: what a read holds is a relation
+space. It is not a separate premise: the single vantage, forced, has a relation space (§5; R1719). The classical echoes
+are Leibniz's space as relations, Kant's space given before experience and Rovelli's relational quantum mechanics
+(R1672). What the series adds is that one specific structure follows from two members, with what is put in named, that a
+third is possible and that every read has K places of its own, from which it comes that the two recombine linearly and
+that neither is preferred (§2, §3, §5; R1716, R1719, R1761, R1830). It is the same for every pair.
 
 **One relation space, and prior to geometry.** Relation spaces are rare: one has been identified (R1692), and a and b
 are that one (R1724). Whatever two things are anchored to each other, different, and composed by the turn are a and b,
@@ -1169,12 +1171,13 @@ capacity and a map together, and what one read leaves; N, which is never read; w
 four of their edges, kept, tell, which K a read has, and what the squeeze on that line is; and what K slots hold, and
 what they are calibrated against. It ends with a drawing of a look.
 
-**What a read is.** A read holds a relation space whole: every way a and b stand, from home to the horizon, with the
-density over it, at once (R1540, R1584). It is one act, discrete, with no duration; what is continuous is the map it
-holds, never the act (R1620). It is synchronous: whatever arrives lands in every slot of the layout in one frame, not
-in a sequence or a lookup (R1541). It is the density map itself, never a value or a point in the relation space: the
-arctangent, which turns a ratio into an angle, conflates the two (R1540). The relation space is not walked, run,
-covered or indexed; nothing in a read goes some way toward the horizon (R1584, R1546).
+**What a read is.** A read lays K places from home to the horizon, all at once, and by them it holds the whole: every
+way a and b stand (R1881, R1584). The density map is the weight they share. A read is laid on the map, and is not the
+map. Nor is it a value or a point in the relation space, which is what the arctangent, turning a ratio into an angle,
+makes of it (R1540). It is one act, discrete, with no duration; what is continuous is the map it is laid on, never the
+act (R1620). It is synchronous: whatever arrives lands in every slot of the layout in one frame, not in a sequence or a
+lookup (R1541). The relation space is not walked, run, covered or indexed; nothing in a read goes some way toward the
+horizon (R1584, R1546).
 
 **The relation space is the unit.** It is given whole and is indivisible: no part of it is that relation space, for a
 piece loses home or the horizon, and with them the exchange that fixes the nexus (R1643). The K slots laid on it are
@@ -1293,11 +1296,13 @@ R1847). Which slot is kept is the play's: the write's tip comes from outside (R1
 
 The thumb is the gap between the pivot, where a read is taken from, and the picked point, and it is the read's unit,
 what the read is counted in (§5a, §7; R1822, R1757). As a ratio it is 1, one of a counting as one of b (§2; R1761), so
-laid from home it ends at the nexus, the selected point. When a write moves the pivot to the picked point, the thumb is
-the gap it leaves between the old pivot and the new. Nothing picks it. The single vantage forces it (R1701, R1703), so
-it is never a choice, and never a length the read holds; it is the Cauchy's scale parameter only where amounts are laid
-on. "Take any point; from it pick another" (§7) describes the outcome, never an act. Classical: a finite-state system on
-a continuous input must quantize, and which cell is kept is the input's.
+laid from home it ends at the nexus, the selected point. After a write, home goes to the middle of the place that was
+kept (the first page; R1847, R1882), and the thumb does not say where home goes: the gap from the old home to the new is
+home's step. Only by the handover, which is put in, does the old nexus become an end of the next read (§5, "The
+handover"). Nothing picks the thumb. The single vantage forces it (R1701, R1703), so it is never a choice, and never a
+length the read holds; it is the Cauchy's scale parameter only where amounts are laid on. "Take any point; from it pick
+another" (§7) describes the outcome, never an act. Classical: a finite-state system on a continuous input must quantize,
+and which cell is kept is the input's.
 
 What the single vantage declares is another thing: that this point, the nexus, stands for where the thing read lies
 (§6; R1743). The dual vantage declares that the thumb is a length, B = A, and draws it as a radius (§6, §7; R1766).
@@ -1613,10 +1618,13 @@ record writes build; K, what it is and what read and write share in it; the quan
 misses, and what it comes to in an aggregate; and where a thing's K comes from. It ends on how things aggregate, which
 is not known.
 
-**A thing is a write.** A relation space is continuous and read; a thing is discrete and written: the slot kept, the bit
-left, and the record those build. The smallest slot kept whole is one bit (R1679); how much of it is kept can be less
-(below; R1750). No thing reads, and the structure of §1–§3 does not come from things. Carrying a thing into the read, as
-if it read or owned the relation space, is the confusion this division keeps out.
+**A thing is a write.** "Thing" is said in two senses (R1884). A thing stands at a place on the read, holds still or
+moves, and a write is kept of where it is. And a thing with a size is itself a write, since its size is what no read
+holds. Where nothing is said, the first is meant. This passage, the section's title and its last passage, on how things
+aggregate, mean the second. A relation space is continuous and read; a thing is discrete and written: the slot kept, the
+bit left, and the record those build. The smallest slot kept whole is one bit (R1679); how much of it is kept can be
+less (below; R1750). No thing reads, and the structure of §1–§3 does not come from things. Carrying a thing into the
+read, as if it read or owned the relation space, is the confusion this division keeps out.
 
 **What counts as a write.** A write is what the reads do not hold, kept in the world whether or not anyone knows it
 (R1746). A stone is one: a thing with a size is a write, whether or not it is measured (R896). What living things do,
@@ -1732,10 +1740,13 @@ search.
 **What K is** (R1876; Tom: "k is the first size that the fish eye distortion is below the paints threshold that the
 difference between discreteness and continuity can be detected"). K is the first count at which the fisheye next to home
 is below the paint's threshold: from there on, whether the places are discrete or continuous makes no difference in the
-paint. The fisheye falls at every step of K and is never nothing (§3), so each threshold gives one K, and with no
-threshold there is none. Nobody has to be looking: an aggregate that holds or comes apart is a difference in the paint.
-The first and last places join at every K (§5; R1707), so the joining does not say which K. At K = 2 they join with a
-fisheye of 41%. This is a K that is found; one handed over as a count is not come by so (below; R1811).
+paint. The fisheye falls at every step of K and is never nothing (§3), so each threshold gives one K, the least whose
+places pass for continuous, and with no threshold there is none. A thing may keep a larger one. What holds it there is
+not the threshold, and where it could keep any of several, its past says which (R1883; "Point and band are one thing",
+below). That each count a ring of fluid can keep is past its threshold is not shown. Nobody has to be looking: an
+aggregate that holds or comes apart is a difference in the paint. The first and last places join at every K (§5; R1707),
+so the joining does not say which K. At K = 2 they join with a fisheye of 41%. This is a K that is found; one handed
+over as a count is not come by so (below; R1811).
 
 **K, where read and write meet.** K is the slots a write keeps one of (R1679): the count both sides name, how finely a
 read is laid and how many parts a write has. It is unitless, so it crosses from the read to the write with no B = A and
@@ -3182,7 +3193,8 @@ the write:
 - the K slots are laid once, from K;
 - the paint lands in them;
 - the beams tip, and that is the write;
-- the kept slot's middle becomes the next pivot, and the old pivot the picked point, on the next read's nexus;
+- the kept slot's middle becomes the next pivot, and the page lays the next thumb as long as that step, so the old pivot
+  stands on the next read's nexus;
 - the write is written into the stream, taking the paint over a quarter of the next read about its pivot: its slopes
   from −(√2 − 1) to √2 − 1, the K = 8 face's two slots by home, a root and no angle.
 
@@ -3909,11 +3921,12 @@ exact in fractions at 3600/7, 18000/7 and 900000/7 (WLK). Touch and a count of s
 (`slide-rule.html`). A sharp turn read in a few terms overshoots by about 9% (Wilbraham 1848, Gibbs 1899); on 73
 outlines, turns, counts and corners as text ranked with ρ 0.85, 0.55, 0.59 and 0.00 by kind (TXT).
 
-**A chain of pivots** (R1387–R1390). Take the picked point as the next pivot, the next point selected as the first
-was, forced by the single vantage (R1703): the whole of §7 repeats there, the same stage on a new pivot (R1107).
-Moving the pivot is the write; a new pick from the same pivot moves none and is a new relation space (R1168, R1328). A
-**shape** is a chain of pivots: the relation space at each is the read's, continuous and scale-free, ending on the
-next pivot as a direction; the link between them, with a size and no face, is the write.
+**A chain of pivots** (R1387–R1390). The next pivot here is a point of the shape, and not the middle of a kept place,
+where a cycle's home goes (R1882). Take the picked point as the next pivot, the next point selected as the first was,
+forced by the single vantage (R1703): the whole of §7 repeats there, the same stage on a new pivot (R1107). Moving the
+pivot is the write; a new pick from the same pivot moves none and is a new relation space (R1168, R1328). A **shape** is
+a chain of pivots: the relation space at each is the read's, continuous and scale-free, ending on the next pivot as a
+direction; the link between them, with a size and no face, is the write.
 
 Every link is s from its near end and 1/s from its far end. The unit circle is at each pivot, never round the whole
 shape; the one-pivot round is a chain of one. For a closed chain the interior is the near field, the exterior the far,

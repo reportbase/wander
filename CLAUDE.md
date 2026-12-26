@@ -172,6 +172,9 @@ ruling stands. A new rule goes at the top of its group in both files: here in a 
 in full. The short lines use the current words; a line kept from before 20 Dec 2026 has h, v, H, V, "heat" and "sweep".
 
 ### The sweep, the read and Ω
+- Each threshold gives one K, the least whose places pass for continuous. A thing may keep a larger one: what holds it there is not the threshold, and where it could keep any of several its past says which. Never say a thing must have the least, nor that the threshold keeps a larger one. (R1883, on R1876, R1812)
+- After a write home goes to the middle of the place that was kept, and the gap from the old home to the new is home's step, never the thumb, which does not say where home goes. Only by the handover, which is put in, does the old nexus become an end of the next read. (R1882, changing a clause of R1822)
+- A read lays K places from home to the horizon, all at once, and by them holds the whole; the density map is the weight they share. Say "laid on the map", never "the read is the map". (R1881, changing R1540)
 - Which end is home comes with the orientation, and no chart chooses it: a chart chooses only which end is written as 0. In the ratio's chart the density is greatest there, and that does not make it home; on the chord the two ends weigh the same. The exchange swaps how the ends are written and moves no home. (R1880, correcting R1648)
 - That there is a count K is put in, and what lies across is one of the places. The composition adds that nothing between one whole K and the next will do: up to a mirror, the only maps that keep it and make no jump are the K-folds, K whole. Say "allows", never "forces"; the whole numbers are used in saying it and do not come out of it. (R1879, on R1796, R1834)
 - The Cauchy is the read's mechanism, said as a weight: the ratio, the join, the K places, the steps, the nexus and what lies across come with it, all together and none first. Pulled out, as a curve on a line with two ends, no step leaves it as it was. Never say the cycle or the K places make the map the Cauchy: it "comes with" them. Say the read's, not the cycle's; nothing put in is saved. (R1878, extending R1702)
@@ -198,7 +201,7 @@ in full. The short lines use the current words; a line kept from before 20 Dec 2
 - How much there is of a, b or c is never negative. Never say that of every place of three members: there a negative part says which side of home the place stands on and nothing more, and the triangle with none negative is one of four. Say "any two reads, each carried on until it comes home, cross in one place". (R1827)
 - Say the moves take reads to reads and make no jump, not that they keep nearness: with no member preferred, nearness then comes out. A swap of one premise for another, not a saving. Moves that keep only the weight are not enough: "alike in weight" is never "alike". (R1826)
 - That no place is preferred is a result, not put in: it holds where every read between the members has its K places alike by a move that takes reads to reads. That no member is preferred, put in here, is itself a result since R1830. (R1824)
-- The thumb is the gap from the pivot to the picked point, the read's unit; laid from home it ends at the nexus. Never call the thumb itself the median or the corner. (R1822, changing R1677)
+- The thumb is the gap from the pivot to the picked point, the read's unit; laid from home it ends at the nexus. Never call the thumb itself the median or the corner. (R1822, changing R1677; its clause on the gap a write leaves changed by R1882)
 - One read of K slots leaves log₂ K bits, one bit at K = 2; log₂ K reads at K = 2 give the same slot. Say "leaves which of its K places was kept"; never "one read, one bit" without K = 2. (R1821, changing R1660)
 - A third possible and K places on every read (R1830) give mixture, the change of names and the Cauchy; for a pair alone the first is the same premise as mixture with the change of names. Never say a premise was saved, nor "from nothing". A swing's own rule is its play, not the read's. (R1819; "no place is preferred" is R1824's result)
 - For a fine read the least that can be missed is π²/(12K²), and the Cauchy is the law that has it, alone but for a thumb and a power. Say "a fine read" every time; never that the Cauchy is there because it misses least, that anything seeks it, or that it is evidence about the world. (R1818)
@@ -300,7 +303,7 @@ in full. The short lines use the current words; a line kept from before 20 Dec 2
 - The relation space is what is read. The claim is about the read, not existence: never say everything that exists has one, nor that nothing exists without one. (R1684)
 - The order is relation space, then geometry, then physics. The density, nexus, exchange, K slots and bit are the relation space's, stated in a and b, never "the stage's geometry"; "take any point, pick another" is geometry's way in. (R1682)
 - Relation a and relation b, never buckets: more of a is less of b, with nothing added. Buckets are containers with sizes of their own that never relate, so never picture relation space as buckets. (R1681)
-- A thing is a write (provisional, R1713); the relation space is what is read. Never put a thing in the read, or say a thing reads or owns the relation space. (R1679)
+- A thing with a size is itself a write (provisional, R1713; the second sense of "thing", R1884); the relation space is what is read. Never put a thing in the read, or say a thing reads or owns the relation space. (R1679)
 - The river and the reservoir picture the effect only: N the flowing water, K the reservoir, the whole river held at every K. Never a volume, never filling over time, never a spillway or a valve. (R1678)
 - The nexus has no unit, needs no B = A, is left unmoved by the exchange and is the K = 2 read's edge, which a cycle of halvings from the join meets again and again: say it marks the stage's edge, never the two amounts' balance. (R1677; its "the corner is the thumb" narrowed by R1822)
 - Say throttled, not truncated: K even slots hold the whole at every K. N is never read; it enters only counted or declared. (R1675)
@@ -347,7 +350,7 @@ in full. The short lines use the current words; a line kept from before 20 Dec 2
 - Never assign Ω to the write and 1/Ω to the read. (R1042)
 - Never say "the trace", and never take the picked point for the relation space itself. (R1590; its "sweep" is "relation space" since R1720)
 - Never say the relation space or Ω runs, goes, reaches, walks, travels or covers the arc, or that a read has gone some way toward the horizon. Real walks (strides counted) are writes. (R1584, R1546)
-- The read is the density map, one frame given at once: never a value or a point on it, a sequence or a lookup. Synchronous in arrival, not in the world's events. (R1540, R1541)
+- A read is one frame given at once, laid on the density map (R1881): never a value or a point on it, a sequence or a lookup. Synchronous in arrival, not in the world's events. (R1540, R1541)
 - A point is the geometric index: keep the array as the play laid on the density map and its index as an address, a slot in the layout; never take the point or the index for the read. Never say an actor indexes or only lands. (R1596, R1458)
 - For shapes: put the shape in the organization of sweeps, never in the sweep. (R1520)
 - Never say a read synthesizes or holds a law; name the way of synthesis, make no statement about what does the synthesizing. (R1332, R1346)
@@ -464,6 +467,7 @@ in full. The short lines use the current words; a line kept from before 20 Dec 2
 - Say "finite first moment", never "bounded", for when a mean settles. (R1461)
 
 ### Wording
+- "Thing" has two senses: a thing stands at a place on the read, holds still or moves, and a write is kept of where it is; and a thing with a size is itself a write, its size being what no read holds. Where nothing is said the first is meant, so say when it is the second. (R1884, on R1679, R1847)
 - Say "quantization loss" ("the loss" once named) for the share a read of K places misses, 1 − sinc²(π/2K), never J, which in statistics is often the information itself; what is kept is the "quantization efficiency". It is a share of information, never of the relation space: a read still holds the whole. Older texts keep J. (R1851, on R1804)
 - A relation is a and b together. "Relation a" and "relation b" name its two members; say "member" where one side alone is meant. Written (a, b) it has a norm and a sign; the ratio b/a has neither. (R1825)
 - a, b and c are members, never parties; "party" is a thing in the world that meets another. A record is what the world keeps; reads kept together are "kept reads". (R1823)
