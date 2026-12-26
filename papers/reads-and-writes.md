@@ -1893,14 +1893,17 @@ is put in, and each level below finds its own from the count of the level above 
 handed down being the whole setting its middles' K. In a nest of cycles of any depth, the whole's share put in, one
 criterion moved by the whole's own count holds the whole at that share; it is the one the composition gives, set by the
 share and the number of levels alone, and a nest so held needs its parts finer than scaling every level by one factor
-(`nested-levels.html`, `runs/fkp/check.mjs`). The whole's criterion can be the whole's own quantization loss, so that no
-number is chosen: the nest then holds its whole at the loss at K₃ (`runs/cfk/cfk3.py`), and the parts' K a whole needs
-grows as the cube of the whole's K, K₁ > 0.230 √(m₁m₂) K₃/loss(K₃); below that the whole misses at its parts' own
-lumping, about 0.230 √(m₁m₂) K₃/K₁ (`runs/cfk/cfk4.py`). That a write may miss as often as its read misses of the whole
-is a premise with no number in it. One count cannot set both the whole's K and its middles' criterion: handed by the
-count, the nest rests where its start leaves it (`runs/cfk/cfk5.py`, `cfk6.py`). Taking at each level the loss of the
-level above as its criterion determines the nest with no number chosen, the whole's K the fifth root of the parts' over
-two written levels and the eleventh over three (`runs/cfk/cfk6.py`, `cfk7.py`). The √m needs the writes' errors
+(`nested-levels.html`, `runs/fkp/check.mjs`). A shock that knocks every level coarse is undone top first, each level a
+steady time after the one above, where each finds its own limit; held by one criterion from the whole's count, the
+criterion carries the shock: pushed low while the whole misses, it lets the parts climb past where they settled, and
+they come back two to four times as late (`runs/shn/shn.py`). The whole's criterion can be the whole's own quantization
+loss, so that no number is chosen: the nest then holds its whole at the loss at K₃ (`runs/cfk/cfk3.py`), and the parts'
+K a whole needs grows as the cube of the whole's K, K₁ > 0.230 √(m₁m₂) K₃/loss(K₃); below that the whole misses at its
+parts' own lumping, about 0.230 √(m₁m₂) K₃/K₁ (`runs/cfk/cfk4.py`). That a write may miss as often as its read misses of
+the whole is a premise with no number in it. One count cannot set both the whole's K and its middles' criterion: handed
+by the count, the nest rests where its start leaves it (`runs/cfk/cfk5.py`, `cfk6.py`). Taking at each level the loss of
+the level above as its criterion determines the nest with no number chosen, the whole's K the fifth root of the parts'
+over two written levels and the eleventh over three (`runs/cfk/cfk6.py`, `cfk7.py`). The √m needs the writes' errors
 independent, not the parts: parts alike to within a slot write the same error, and K must then grow as m. Whether a
 thing's parts are so is physics'. That a cycle settles at the coarsest K that holds is its rule's, an economy put in.
 Whether things are written in levels at all is not said here; it is held, not ruled (R1809), and how things aggregate

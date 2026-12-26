@@ -11361,6 +11361,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   one factor (`nested-levels.html`, `runs/fkp/check.mjs`)." (FKP run 1; C4.16 extended; the state page's line says it).
   "The whole's share put in" was added to the sentence offered, so that the nest is not read as giving its own share. No
   new R number; no new number (R1698).
+  Extended 26 Dec 2026 (Tom: "Add and record", of the sentence offered in the chain's nineteenth update): after
+  "(`nested-levels.html`, `runs/fkp/check.mjs`)." comes "A shock that knocks every level coarse is undone top first,
+  each level a steady time after the one above, where each finds its own limit; held by one criterion from the whole's
+  count, the criterion carries the shock: pushed low while the whole misses, it lets the parts climb past where they
+  settled, and they come back two to four times as late (`runs/shn/shn.py`)." (SHN run 1; C4.16 extended; the state
+  page's line says it). No new R number; no new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -14088,6 +14094,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **SHN's sentence added to §4** (26 Dec 2026; Tom: "Add and record"; R1809): *Reads and Writes* §4 "If a thing is
+  written in levels" says a shock to the nest is undone top first, a steady time a level, where each level finds its own
+  limit, and that a criterion handed down from the whole's count carries it, the parts climbing too fine and coming back
+  two to four times as late; C4.16 extended, the state page's line with it; the chain's nineteenth update has a note.
+  No new number (R1698).
 - **The chain brought up to date a nineteenth time** (26 Dec 2026; Tom: "Update the chain"; `plans/written-levels.md`):
   after SHN run 1; step 7 moved (with each level to its own limit a shock is undone top first, a level adding a time,
   not a factor, 1.79 from four levels to eight) and step 9 (handed one criterion, the criterion carries the shock, the
