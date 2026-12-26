@@ -24,7 +24,7 @@ fi
 slow="runs/pair-three-parties/primes.py runs/pbc/pbc.py runs/sharp-reads/check.py runs/what-pushes/check.py
 runs/place-across/check.py runs/two-parts/check.py runs/one-rule/second.py runs/moving-record/check.py
 runs/world-step/check.py runs/one-rule/samebits.py runs/prime-share/thumbs.py runs/next-read/check.py
-runs/even-acts/check.py runs/halvings/check.py runs/uts/uts.py"
+runs/even-acts/check.py runs/halvings/check.py runs/uts/uts.py runs/ivg/ivg.py"
 cited=$(printf '%s\n' "$src" | grep -o '`runs/[^`]*\.py`' | tr -d '`' | sort -u |
   while read -r f; do [ -f "$f" ] && [ -f "${f%.py}.txt" ] && echo "$f"; done)
 mapfile -t runs < <((for f in $slow; do grep -Fx "$f" <<< "$cited"; done

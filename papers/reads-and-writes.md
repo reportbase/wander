@@ -180,8 +180,8 @@ they do not lie across from each other (§5, "What the next read is").
 **Put in for size.** One thing: the 1 is a length (§6; R1766). Then there are amounts, a total, the circle and π,
 which are geometry's (Part II).
 
-**Left to physics.** What a and b are, which K holds, where the thing stands and so which place is kept, and what keeps
-it (§4, Part III).
+**Left to physics.** What a and b are, which K holds, where the thing stands and so which place is kept, what keeps it,
+and when the next read comes (§4; §5, "When the thing has gone a place", "What a beat is for"; Part III).
 
 **Used in saying the four, and not derived from them.** A step taken *again*, as often as you like. "A finite number
 K" says it of places and "the next read" says it of acts. "Without a gap", said in full, speaks of every collection of
@@ -1164,8 +1164,8 @@ Reynolds 1983). The assembly is the series', not searched.
 The section goes in six parts: what a read is, held in K slots that close into a ring; the read by itself, with nothing
 said of what is read, and what breaks when one thing in it is changed; what the single vantage forces, a point, a
 capacity and a map together, and what one read leaves; N, which is never read; where the slots fall on a line, and what
-four of their edges, kept, tell, and which K a read has; and what K slots hold, and what they are calibrated against.
-It ends with a drawing of a look.
+four of their edges, kept, tell, which K a read has, and what the squeeze on that line is; and what K slots hold, and
+what they are calibrated against. It ends with a drawing of a look.
 
 **What a read is.** A read holds a relation space whole: every way a and b stand, from home to the horizon, with the
 density over it, at once (R1540, R1584). It is one act, discrete, with no duration; what is continuous is the map it
@@ -1402,6 +1402,42 @@ share takes twice the K. And no read sees its own fisheye. The two halves are pl
 read tells them (R1804). All this is of a read's K, and not of a count that stands in a thing's law already, as a
 crystal's six directions do (R1811). The pieces are classical, and the reading was not searched for. **Checked**
 (`runs/read-alone/matters.py`).
+
+**The squeeze completes the stage** (R1871). The stage's places are alike, and on a straight line equal steps never
+reach the horizon. Squeezed, however lightly, they reach it and come home. The squeeze is in the step: from s the next
+place is (s + t)/(1 − c·s·t), where t is the step next to home and c is how strong the squeeze is. At c = 0 the steps
+are even and never arrive, and under 0 they stay short of a place they never pass. Over 0 they arrive, however small c
+is: the step of K = 8 is at the horizon at step 8 for c = 1, and at it or past it by step 16 for ¼ and by 79 for a
+hundredth. (Whether they land on it, and on home, is the next passage's.) The squeeze is not added. It comes with K
+places that end at what lies across and come home after as many more, since no other step that takes mixtures to
+mixtures does that (exact). How strong it is on a line is only the scale, which is physics': at c = r² the step is the
+stage's own, with the line counted in lengths of 1/r (exact). By it a play with no end is held whole. Half the stage
+holds the play out to one scale, and the other half holds all the rest, with the nexus between them. The play is not
+changed (§5, "A paint on the stage"), and one that goes round as the places do, as a wheel does, is not squeezed at
+all. The fisheye is this squeeze seen in one place.
+
+*An uneven one is the play's.* The stage's squeeze is even everywhere, since any place can be home (§2; R1824), so one
+that is stronger in some places than in others is always the play's. An even one may be the play's too, and no read
+tells it from the stage's. Whether an uneven one could hide, the places still seeming alike, was tried in a made-up
+world (IVG). Two things are let go together on a road. The gap between them is b, and how much it opens for a step of
+road is a. Empty road adds to b/a, and what is there takes from a/b, which draws the two together. Home is where they
+meet, and what lies across is where the gap stops opening. Let any two come home after the same length of road,
+wherever they are let go, and let what lies across be half way. Then the pull is the same everywhere (exact). From
+each place take the gap half way on of two let go there. As the place is moved that gap changes by two parts, and each
+is 0 because what lies across is half way, once on the way out and once on the way home. So it is the same from
+everywhere. How much the gap between any two opens is then a fixed number of times what it was half way back, with the
+sign turned, and a pull that does this is even. Coming home is not enough by itself. A pull twenty-five times as
+strong at one place as at another brought every two home after one length, and what lay across was then off half way
+by up to two of the sixteen places at K = 8. None of 2,000 made-up pulls hid, nor any of the ten that came nearest
+when a search pushed them. With a, b and c no half way need be asked for. If every read comes home, what is there is
+even, for anything smooth (Pries 2009; Green 1963 where all come home after one length and none crosses itself).
+
+That a pair's pull has to be even is known in other words, for a pull that is nowhere 0: of all smooth round outlines
+with a centre, only an ellipse is cut into four equal parts by every two of its diameters that lie across from each
+other (Alonso and Benítez 1997, as given by Balestro, Martini and Teixeira 2019, Theorem 5.3). This use of it was not
+found in two quick searches. The world is one we made up, and is no evidence about ours, about gravity or for the
+stage. What the squeeze may be in the world is left open. **Checked** (`runs/read-alone/squeeze.py`;
+`runs/ivg/ivg.py`, `plans/ivg-plan.md`).
 
 **Joined at any count.** Let one and the same step take each place to the next, and let the last step land on the first.
 Then the places swell on a straight line as a ring's do, whatever the count. Even steps never come back, nor do
@@ -7014,3 +7050,13 @@ checked on 24 December 2026 (`plans/references-check.md`).*
 
 *Added with §15's neighbours, 24 December 2026; each read at the passage used except where marked
 (`plans/references-check.md`).*
+
+- Alonso, J. and Benítez, C. (1997). Area orthogonality in normed linear spaces. *Archiv der Mathematik* 68(1), 70–76.
+  (Not opened; as Balestro, Martini and Teixeira give it.)
+- Balestro, V., Martini, H. and Teixeira, R. (2019). A new geometric view on Sturm–Liouville eigenvalue problems.
+  *Monatshefte für Mathematik* 190, 213–236. (Section 5 read, in arXiv 1809.02975.)
+- Green, L. W. (1963). Auf Wiedersehensflächen. *Annals of Mathematics* 78(2), 289–299. (Not opened; as Pries gives it.)
+- Pries, C. (2009). Geodesics closed on the projective plane. *Geometric and Functional Analysis* 18(5), 1774–1785.
+  (Abstract and introduction read, in arXiv 0710.0951.)
+
+*Added with §3's squeeze, 26 December 2026.*

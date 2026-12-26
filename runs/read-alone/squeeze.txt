@@ -1,0 +1,15 @@
+1. The step next to home at K = 8, taken again and again on a line: s to (s + t)/(1 - c s t), c the strength of the squeeze.
+   c = 1.0     at the horizon by step 8
+   c = 0.25    at the horizon by step 16
+   c = 0.01    at the horizon by step 79
+   c = 0.0001  at the horizon by step 790
+   c = 0.0     never: after 20,000 steps at 3978.25, still going
+   c = -0.25   never: after 20,000 steps at 2.0, short of 2.0
+   c = -1.0    never: after 20,000 steps at 1.0, short of 1.0
+2. c = r^2 is the stage's own step with the line counted in lengths of 1/r: wrong in 0 of 3,000, in fractions.
+3. A step whose K-th power takes home to what lies across and that back to home goes with that power; so [{r: q*v/u, w: p}] 
+   that is, s to (s + t)/(1 - c s t) with t = q/p and c = -(v/u); c is over 0, since at 0 and under it no power takes home to the horizon (1).
+4. Half of the K places lie within one scale of home, the edge between the halves: K = 2: 1.0, K = 4: 1.0, K = 8: 1.0, K = 32: 1.0
+5. A road that brings every two home after a length pi. The gap half way on from each place, and what its opening is there:
+   even   what is there from 1.000 to 1.000; home missed by 8e-08; the gap half way on from 1.0000 to 1.0000; its opening at most 0.0000
+   uneven what is there from 0.106 to 2.640; home missed by 1e-07; the gap half way on from 0.8333 to 1.2500; its opening at most 0.4334

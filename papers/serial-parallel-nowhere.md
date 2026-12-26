@@ -10643,6 +10643,22 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1871** (26 Dec 2026; Tom: "there is kind of a forced squeezing here, when physics meets geometry, or the play is
+  drawn on the stage."; "right, physics is left open ended in our framing, just see something that is needed to complete
+  the stage."; of the wording offered: "yes, record the squeeze ruling and make those additions"). **The squeeze
+  completes the stage. The stage's places are alike, and on a straight line equal steps never reach the horizon.
+  Squeezed, however lightly, they reach it and come home. The squeeze is not added: it comes with K places that end at
+  what lies across. How strong it is on a line is only the scale, which is physics'. By it a play with no end is held
+  whole: half the stage holds the play out to one scale, and the other half holds all the rest. The play is not changed.
+  The fisheye is this squeeze seen in one place. The stage's squeeze is even everywhere, so an uneven one is always the
+  play's. What it may be in the world is left open.** The squeeze is c in the step s to (s + t)/(1 − c·s·t): none at
+  c = 0, short of the horizon under 0, and at c = r² the stage's own step with the line counted in 1/r. Tom had also
+  said it "may be something more profound such as gravity or something else", and an earlier wording that had it a law
+  on physics was set aside by his "left open ended". The line on an uneven one came out of IVG run 1, a world made up
+  for it, which is no evidence about ours. An even one may be the play's too, and no read tells it from the stage's.
+  That a pair's pull has to be even has a proof in a few lines, written in *Reads and Writes* §3, and was then found
+  known in other words (Alonso and Benítez 1997; Balestro, Martini and Teixeira 2019). On R1824, R1830 and R1870.
+  `runs/read-alone/squeeze.py`. No new number (R1698).
 - **R1870** (26 Dec 2026; Tom: "relation space does not give K. k is when the fish eye distortion is small enough not
   to matter."; of the wording offered: "yes, record the ruling and change those two lines"). **Relation space does not
   give K. K is the first count at which the fisheye, in the place next to home, is too small to matter. How the fisheye
@@ -15515,6 +15531,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   no room for a gravity, and any unevenness is the play's. G4 was killed at one number of twelve: two things read
   together with no beat known were told to 0.0265 where 0.039 was said, since over one road they miss together. With no
   beat known they missed by a half to under a third of what one thing did. Made up, so no evidence about the world.
+- **R1871 recorded** (26 Dec 2026; Tom: "yes, record the squeeze ruling and make those additions"): *Reads and Writes* §3
+  "The squeeze completes the stage", new, with IVG's result and the shorter proof in it, C3.23 and C3.24. The first page's
+  "Left to physics" names when the next read comes, which IVG had found missing.
 - **The two ways to K** (26 Dec 2026; Tom: "yes, work out how the two ways to K stand"; `plans/k-two-ways.md`,
   `runs/k-two-ways/check.py`; no ruling yet, a passage for *Reads and Writes* §5 offered). R1870's K, the first at which the
   fisheye next to home is too small to matter, and the write's, places no wider than home's last step (R1862), are one rule
