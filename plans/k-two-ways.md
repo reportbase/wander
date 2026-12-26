@@ -2,7 +2,7 @@
 
 *26 December 2026. Tom: "yes, work out how the two ways to K stand". Mathematics, and streams made for it; no evidence about
 the world (R1864's kinds: an identity, and a measure of what is lost). The lines below were worked by hand and written before
-the script. Nothing here is ruled.*
+the script. Ruled the same day (R1871): the end has what went into the paper.*
 
 **The two ways.** R1870 (§3): a read's K is the first count at which the fisheye in the place next to home is too small to matter.
 The write (first page, clause 3; §5, R1854, R1862): the next read's places are no wider than the step home has just taken.
@@ -80,7 +80,7 @@ are R1870's count, for two different lines: the step's own fisheye there is 0.00
 - "The first" is still part of what K is said to be. The clause lets K be larger.
 - It names no number of the series' own (R1698). The pieces are arithmetic; the reading was not searched for.
 
-## Offered for §5, after "A part that is not fixed" (not ruled)
+## Offered for §5, after "A part that is not fixed" (ruled, below)
 
 > **The two ways to K are one.** A read's K is the first count at which the fisheye next to home is too small to matter (§3;
 > R1870), and that leaves open what matters. The write says it. Places no wider than the step home has just taken are places whose
@@ -91,3 +91,9 @@ are R1870's count, for two different lines: the step's own fisheye there is 0.00
 > places cut the place just kept in two. For one that moves it settles, by the half, at about a thirtieth of what the move takes.
 > The step comes of the thing's moves, so what matters is still the world's, and that the places are held against it is
 > still put in.
+
+## Ruled, 26 December 2026
+
+Tom, of the passage above: "yes, record the ruling and add the passage to section 5". It is R1871, and §5 "The two ways to K are one"
+(C5.66). One sentence was made exact on the way in. "The next read's places cut the place just kept in two" holds by places as wide as
+the step (T7), and not by every narrower rule, so the paper says which. T6, on hits and misses, was not in the passage and is not ruled.
