@@ -15515,6 +15515,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   no room for a gravity, and any unevenness is the play's. G4 was killed at one number of twelve: two things read
   together with no beat known were told to 0.0265 where 0.039 was said, since over one road they miss together. With no
   beat known they missed by a half to under a third of what one thing did. Made up, so no evidence about the world.
+- **The two ways to K** (26 Dec 2026; Tom: "yes, work out how the two ways to K stand"; `plans/k-two-ways.md`,
+  `runs/k-two-ways/check.py`; no ruling yet, a passage for *Reads and Writes* §5 offered). R1870's K, the first at which the
+  fisheye next to home is too small to matter, and the write's, places no wider than home's last step (R1862), are one rule
+  with a blank and what fills it: what matters is the fisheye across that step, an eighth of its square for a small step
+  (exact). A line that stays put is a most to K; one that falls only as the step's length stops K too. Two of seven lines
+  written first were killed on a number, K being whole.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

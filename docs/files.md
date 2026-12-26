@@ -1,3 +1,10 @@
+*`plans/k-two-ways.md` and `runs/k-two-ways/check.py`, the two ways to K (26 Dec 2026, Tom: "yes, work out how the two ways to K
+stand").* Mathematics, and streams made for it. The fisheye next to home too small to matter (R1870) and places no wider than
+home's last step (R1862) are one rule: the first leaves open what matters, and the second fills it with the step's own
+fisheye, an eighth of the step's square for a small step. A share that stays put, or one that falls only as the step does,
+stops K, and a thing that holds still is then told no closer. Hits and misses (R1809) ask the same thing. Seven lines written
+first; two were killed on a number, K being whole, and are marked so. A passage for section 5 is offered there and not ruled.
+
 *`plans/ivg-plan.md`, `runs/ivg/ivg.py`, `after.py`, an invented gravity played on the stage (26 Dec 2026, Tom: "we
 could invent our own physics, just some arbitrary rules, it should be possible, because it's the paint, not the
 stage."; "yes, write the plan for the invented gravity"; "yes, run the invented gravity test").* IVG. Two things let

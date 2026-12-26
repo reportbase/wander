@@ -1,0 +1,34 @@
+T1, T2. The least K by the clause, and the first at which the fisheye next to home is no more than the last step's own
+   4000 steps from 0.002 to 3 thumbs: cases where they differ, by each measure of the fisheye: {'halves': 0, 'next over': 0, 'amount': 0}
+   step   K by the clause   fisheye there   the last step's own   K if a hundredth is too small to matter
+   0.5         4              0.082               0.12                 12
+   0.1        16             0.0048              0.005                 12
+   0.01      158            4.9e-05              5e-05                 12
+   0.001    1571              5e-07              5e-07                 12
+
+T3, T4. A thing that holds still: K read by read, and where it stops
+   places no wider than the step                      K [2, 2, 4, 8, 16, 32, 64] at read 60: 1e+12, a place 3.14e-12   loss 0
+   than half of it                                    K [2, 3, 12, 44, 172, 256, 1024] at read 60: 1e+12, a place 3.14e-12   loss 0
+   a fixed share, a tenth                             K [2, 4, 4, 4, 4, 4, 4] at read 60: 4, a place 0.785   loss 0.0504, over the share 0.50, over the fisheye at that K 0.611
+   a hundredth                                        K [2, 12, 12, 12, 12, 12, 12] at read 60: 12, a place 0.262   loss 0.0057, over the share 0.57, over the fisheye at that K 0.660
+   the share no more than the step                    K [2, 2, 2, 2, 2, 2, 2] at read 60: 2, a place 1.57 (4c = 4)  loss 0.189
+   than a twentieth of it                             K [2, 4, 8, 12, 14, 15, 16] at read 60: 16, a place 0.196 (4c = 0.2)  loss 0.00321
+   the amount no more than the step's length          K [2, 2, 2, 2, 2, 2, 2] at read 60: 2, a place 1.57 (root 8c = 2.83)  loss 0.189
+   than a hundredth of it                             K [2, 4, 8, 10, 11, 12, 12] at read 60: 12, a place 0.262 (root 8c = 0.283)  loss 0.0057
+   the share no more than 0.49 of the step's square   K [2, 2, 3, 4, 5, 6, 7] at read 60: 60, a place 0.0524   loss 0.000225
+   than an eighth of it                               K [2, 2, 5, 11, 23, 47, 95] at read 60: 1e+12, a place 3.14e-12   loss 0
+   than 0.51 of it                                    K [2, 2, 3, 4, 5, 6, 7] at read 60: 8, a place 0.393   loss 0.0128
+
+T5. A thing that moves by 0.02, no move told by the ones before: the fisheye next to home over the move's mean square M
+   places no wider than 0.5 of the step, bell           fisheye / M 0.0324 (said 0.032 to 0.035)   loss / M 0.0216   the two 1.500   fisheye over the step's square 0.0311
+   places no wider than 0.5 of the step, one size       fisheye / M 0.0318 (said 0.032 to 0.035)   loss / M 0.0212   the two 1.500   fisheye over the step's square 0.0312
+   places no wider than 0.5 of the step, rests 9 in 10  fisheye / M 0.0337 (said 0.032 to 0.035)   loss / M 0.0224   the two 1.501   fisheye over the step's square 0.0308
+   places no wider than 1 of the step, bell           fisheye / M 0.1502 (said 0.13 to 0.18)   loss / M 0.1001   the two 1.500   fisheye over the step's square 0.1241
+   places no wider than 1 of the step, one size       fisheye / M 0.1292 (said 0.13 to 0.18)   loss / M 0.0861   the two 1.500   fisheye over the step's square 0.1244
+   places no wider than 1 of the step, rests 9 in 10  fisheye / M 0.1622 (said 0.13 to 0.18)   loss / M 0.1080   the two 1.502   fisheye over the step's square 0.1221
+
+T6. Home goes j places and a half: can the clause be kept with K as it is?
+   j = 0 no, every other yes; cases off in 2000: 0.   The least K after K = 60 and j = 0 to 5: [120, 40, 24, 18, 14, 11]
+
+T7. A kept place, its two halves, from the old home and from the new, in fractions
+   3000 places by chance: from the new home the edges are at -u and u in all but 0; next to the old home the outer is wider by the fisheye in all but 0.
