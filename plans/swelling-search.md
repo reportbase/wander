@@ -68,3 +68,6 @@ In §6 "The swelling added round", for "the reading was not searched for": "the 
 of a phase told in even places, known in antenna arrays (R1851), though no source found draws the polygon; the outside
 one tied to the loss, and the two on either side of it, were not found on a thin search (`plans/swelling-search.md`)."
 C6.8's "Searched" would read "thin", and `plans/assembly-claims.md` would gain a row.
+
+**Added** the same day (Tom: "Add and record"), as offered: the line in §6, C6.8's "Searched" now "thin", and a row on
+`plans/assembly-claims.md`.

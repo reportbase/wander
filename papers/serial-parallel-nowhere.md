@@ -14150,6 +14150,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The swelling added round searched** (26 Dec 2026; Tom: "yes", then "Add and record"; `plans/swelling-search.md`; no
+  ruling). Fourteen web searches, summaries only. *Reads and Writes* §6 "The swelling added round" (C6.8): the read's
+  loss is the known loss of a phase told in 2K even places (phased arrays, R1851), and that it is the inscribed
+  polygon's ratio squared is one line, chord over arc, no source drawing the polygon; nearest, the quantization
+  coefficient of an inscribed m-gon, (1/3)m² sin²(π/m) (arXiv 2008.02681). The outside polygon, K tan(π/2K), tied to the
+  loss, and the two bracketing it, not found. The paper's "not searched for" replaced by what was found; C6.8 thin. No
+  new number (R1698).
 - **R1872 recorded** (26 Dec 2026; Tom: "Draft the rule", then "Rule and record"): what a read holds and what kept
   places tell, kept apart in one rule, at the top of the read rules in `CLAUDE.md` and `docs/rules.md`. The paper's text
   is not changed, its six passages already saying it; their claim rows (C3.19, C3.20, C3.21, C5a.8, C6.7, C6.8) name
