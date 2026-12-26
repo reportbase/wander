@@ -45,8 +45,8 @@ that first.
 23 December 2026. Tom: "Test K two routes"; "Add and record". `runs/which-k/criteria.py`, exact, under a second.
 
 The pair offered under R1801 (2.07√n against 3.14√n) is two criteria, not two routes: for n parts, K/√n is
-√(πe/2) = 2.0664 by entropy, π with neighbours a standard deviation apart, π/(2√2 z₀.₇₅) = 1.6468 by a 75% two-way
-choice, n = 16 to 16,384. The SiPM note (SPN, 16 Dec) already said the constant is the criterion's. Reread: KMS run 1
+√(πe/2) = 2.0664 by entropy, π with neighbours a standard deviation apart, π/(√2 z₀.₇₅) = 3.2935 by a 75% two-way
+choice (put right 26 December 2026; it had half that, `plans/section-3-4-cold.md`), n = 16 to 16,384. The SiPM note (SPN, 16 Dec) already said the constant is the criterion's. Reread: KMS run 1
 (the counting limit, to 0.71%) and FPK (the Airy function exactly the stage's heat, finesse as K; the clean cavity
 textbook optics, closed 17 Dec).
 

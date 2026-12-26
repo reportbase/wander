@@ -1752,3 +1752,13 @@ repeating had made it; the chain names the two clauses of R1850 it had left out.
 is "What the composition allows of K", a count K being put in, and "and make no jump" is put back. §5 "The ends and
 infinity" has home come with the orientation and not the chart. C3.25 and C5.67 are new, C5.19 and C6a.1 changed. No
 premise is moved.*
+
+*26 December 2026: §3 and §4 read cold, and 29 repairs made (Tom: "yes, read sections 3 and 4 cold"; "yes, make the repairs and
+draft the four wordings"; `plans/section-3-4-cold.md`). Seven were older words a later ruling had changed, among them "the
+premises force K" (R1879), "one of the two ways" the cycle could predict (R1877), and a slot kept because slots leave nothing
+unheld (R1847). One was a number: K by a two-way choice right three times in four is 3.29√n and not 1.65√n. Others had said a
+thing of the Cauchy that any law has. §3's two passages on what comes together, "Capacity, thumb and map" and "The Cauchy is
+the read's mechanism", are one, with the first inside the second. "What K is" comes first of §4's passages on K. What was
+measured on the wind, the humidity and the Earth's field moved to §15, "How deep a cycle settles on a stream". The squeeze's c
+is κ. The first page's row "One K only" says whose handover is meant. C3.7, C3.23, C4.9, C4.12 and C4.15 are changed, and
+C4.25 and C4.28 to C4.36 point to §15. No premise is moved.*

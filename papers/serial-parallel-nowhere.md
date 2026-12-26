@@ -10534,8 +10534,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   routes give no number of the series' own. Geometry names no K (R1801), so each route takes it from physics, and where
   two routes agree the law tying them is physics' own: the counting limit (KMS), the Airy function (FPK). Where their
   constants differ, the difference is the criterion for telling two counts apart, not the world: for n parts K is about
-  2.07√n by entropy, 3.14√n a standard deviation apart, and 1.65√n by a 75% choice. So K's routes check consistency and
-  do not predict. A number of the series' own would need two routes to one thing's K that physics does not already tie
+  2.07√n by entropy, 3.14√n a standard deviation apart, and 1.65√n by a 75% choice [3.29√n, put right 26 Dec 2026]. So
+  K's routes check consistency and do not predict. A number of the series' own would need two routes to one thing's K that physics does not already tie
   and whose tie hangs on no criterion; none is known. R1698 stands." Checked: the √n coefficient by three criteria,
   exact (`runs/which-k/criteria.py`); KMS run 1 and FPK reread. Refines R1659, R1801, R1698, R1796. No new number
   (R1698).
@@ -15650,6 +15650,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   infinity" has home from the orientation. C3.25 and C5.67 new, C5.19 and C6a.1 changed; the state page's 4b is gone,
   all its places settled; both rules files, with R1648's and R1702's rules put right; the essays' corrections;
   `runs/read-alone/whole.py` new.
+- **Sections 3 and 4 read cold** (26 Dec 2026; Tom: "yes, read sections 3 and 4 cold"; "yes, make the repairs and draft the
+  four wordings"; no ruling). *Reads and Writes* §3, §4 and a sentence of §5: 29 repairs, listed in
+  `plans/section-3-4-cold.md`. One number was wrong by a factor of two, R1802's 75% choice, 3.29√n and not 1.65√n; that every
+  criterion gives √n stands. The rules of R1608, R1630, R1701, R1751, R1796 and R1802 have the repaired words. "What K is"
+  comes first of the passages on K, and the runs on the wind, the humidity and the Earth's field (R1810) are in §15, "How deep
+  a cycle settles on a stream". Four places where two rulings disagree (R1540 and R1707; R1822 and R1847; R1876 and R1812;
+  R1679 and R1847) wait on Tom, a wording drafted for each. No premise is moved, and there is no new number (R1698).
 - **R1877 recorded** (26 Dec 2026; Tom: "yes, record that there is no tick and correct the sections"): *Reads and Writes* §4
   "Whether K is too small is physics' to say" has it as "There is no tick", after "What K is". The opening, §5 "One cycle,
   not a world of cycles", §15 "The tick's bound", §16 "The cycle's own claims" and the Closing's open questions no longer
