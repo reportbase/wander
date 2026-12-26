@@ -48,6 +48,7 @@ concepts of the papers."):
 | Why some primes have a prime ratio and others none (§6a, R1776) | `prime-turn.html` | yes: a prime with no quarter turn. Turned half way, all come back |
 | What no read can tell of its facings (§2, R1807) | `count-facings.html` | yes: only the last read kept; a small K |
 | The straight line's stretch is there at every K (§3, "The stretch tells K") | `swing.html`, its single vantage | yes, seemingly: the view moved in, a small piece of the line held |
+| Four edges tell K, and the last is joined to the first at any count (§3, "Joined at any count") | `four-edges.html` | yes: steps even, or doubling; an edge moved by hand; the last only called next to the first |
 | What the handover does, and what it costs (§5, R1831, R1832, R1836) | `handover.html` | yes: the place only carried, not stretched; the thing going on |
 
 ## To make, in the order proposed
@@ -359,3 +360,19 @@ It is not the only way there is. The K places can be counted right round until t
 It gets hard to use: the unevenness is about π²/9K² of the number, and to tell K from K + 1 the edges have to be placed to about one part in 900 of a place's width at K = 8 and one in 55,000 at 32. The pieces are classical (four lines through a point have one cross-ratio on every line across them). It is in the paper since the same day (Tom: "yes, add the passage to the paper"): §3, "The stretch tells K", C3.19. Three searches found the pieces and not that they tell a read's K.
 
 **Checked.** On the page, K had back from four drawn edges at K = 3, 4 and 8 to 0.01, and at 93 not at all, the drawing being to a hundredth of a unit. Both views, the going between them, home at a top and home following, held and let go, the four cuts, at 1000, 390 and 320 px, light and dark, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 16. Four edges of a ring (`four-edges.html`)
+
+26 December. Tom, of "The stretch tells K": "you can prove this at any N, by showing the first and last items are joined at any N." Then, of the passage and the page offered: "yes, add the passage and build the demo".
+
+**The argument.** A step that takes every mixture to a mixture is one of three kinds on a line: even, a doubling or its like, or a turn. Only a turn ever comes home. So if every step is the same and the last lands on the first, at any N of 3 or more, the step is a turn and the places swell as a ring's do. It proves section 15's claim with no formula: from four edges, go on by the same step, and count until the first comes round. N is the ring's own count, 2K in a read. How many things a stream holds is not in it.
+
+**What it shows.** A straight line with four edges, the first in blue. The step is worked out from the four and nothing else, and each next edge is laid by it: out past one end of the line, in at the other, and onto the first. Under it a row grows by a place a step, and closes into a ring when that happens, with what lies across in red where the count is even. It plays through 12, 7, 16, 5, 24, 9 and 40 by itself, each from another place and on another tilt. The vantage can be drawn in: the one place from which the steps are all alike, had from the same four.
+
+**To take away.** Even steps run on without end, and so do doublings; tilted, both look uneven too, so it is not the unevenness that tells. An edge moved by hand misses the first, and the run goes on. Or the joining alone is kept: even places, the last called next to the first. The row closes, with one place unlike the rest, and nothing swells.
+
+**What is put in.** That a step takes mixtures to mixtures, and that every step is the same. The first is the linear rule (§2); without it nothing carries the four's step on.
+
+**What it does not show.** Which K a thing should have (R1796, R1810). Nor that the count can be had from edges read by eye: at 48 places, K = 24, they have to be placed to about one part in 23,000 of a place's width to tell it from 25 (section 15's reckoning).
+
+**Checked.** `runs/read-alone/joined.py`: the three kinds in fractions, for N = 3 to 120, and the run from four edges at 4 to 200, 997 and 1000. On the page, every count from 5 to 48, 20 times each at a place, tilt and size got by chance, came home after exactly that many, and from the vantage every step was the same to 4 parts in 10¹³. The four kinds, the four edges dragged both ways, the line slid, keys and touch, at 1000, 390 and 320 px, light and dark, with no errors and nothing off the side. `npm test` was not run, nor a real phone.

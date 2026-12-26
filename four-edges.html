@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Four edges of a ring</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 3, "The stretch tells K" and "Joined at
+   any count", and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --even: #eceef2; --odd: #cdd2da;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --a: #2a5cff; --b: #ff3228;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --even: #252932; --odd: #414855;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --a: #5b82ff; --b: #ff5a50; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --even: #252932; --odd: #414855;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --a: #5b82ff; --b: #ff5a50; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl b { font-weight: 600; font-size: 13px; letter-spacing: 0; color: var(--fg); margin-left: 4px; font-variant-numeric: tabular-nums; }
+.ctl > span { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:focus-visible, .about:focus-visible, .range:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.range { width: 170px; height: 33px; margin: 0; accent-color: var(--on); cursor: pointer; }
+.range:disabled { opacity: 0.4; cursor: default; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.figure svg { display: block; width: 100%; height: auto; overflow: hidden; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+#line { touch-action: pan-y; cursor: pointer; user-select: none; -webkit-user-select: none; }
+/* on a narrow screen the line comes first, then what it lays, then the controls */
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 10px; } .controls { order: 1; } .range { width: 140px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Four edges of a ring</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="ctl"><span id="lk">The step</span><div class="seg" id="segK" role="group" aria-labelledby="lk">
+      <button type="button" data-v="turn">A turn</button><button type="button" data-v="even">Even</button><button type="button" data-v="doubling">Doubling</button><button type="button" data-v="called">Even, last called next to first</button></div></div>
+    <div class="ctl"><span id="lg">Go on by it</span><div class="seg" role="group" aria-labelledby="lg"><button type="button" id="bGo">Stop</button><button type="button" id="bOne">One step</button><button type="button" id="bFour">Another four</button></div></div>
+    <div class="ctl"><span id="ln">Places in the ring <b id="nv">12</b></span><input class="range" id="n" type="range" min="5" max="48" step="1" value="12" aria-labelledby="ln"></div>
+    <div class="ctl"><span id="lt">Tilt the line</span><input class="range" id="tilt" type="range" min="-1" max="1" step="0.01" value="0" aria-labelledby="lt"></div>
+    <div class="ctl"><span id="lz">Its size</span><input class="range" id="size" type="range" min="0.6" max="1.4" step="0.01" value="1" aria-labelledby="lz"></div>
+    <div class="ctl"><span id="lv">The vantage</span><div class="seg" id="segV" role="group" aria-labelledby="lv"><button type="button" data-v="0">Hidden</button><button type="button" data-v="1">Shown</button></div></div>
+  </div>
+
+  <div class="figure"><svg id="line" tabindex="0" role="group" aria-label="A straight line with four edges in a row on it, which can be dragged. From them alone each next edge is laid by the same step. A turn's go out past one end of the line, come in at the other, and land on the first. Even edges, and doublings, never come back"></svg></div>
+  <div class="figure"><svg id="row" role="img" aria-label="The places laid so far, in a row. When the last lands on the first by the same step as all the rest, the row closes into a ring. When the last is only called next to the first, the ring has one place unlike the others"></svg></div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // FOUR EDGES OF A RING (26 Dec 2026, Tom: "you can prove this at any N, by showing the first and last items are joined at any N.", then "yes, add the passage
+  // and build the demo"; Reads and Writes, section 3, "The stretch tells K" and "Joined at any count", C3.19 and C3.20; plans/claim-demos.md, section 16).
+  // Four edges stand on a straight line.  One step takes each to the next, and the four are enough to have it: the step that takes the first to the second, the second to the third and the
+  //   third to the fourth, mixtures to mixtures.  Everything after comes from it alone, with no N and no K asked, no home and no size.  See step().
+  // There are three kinds.  A turn goes out past the end of the line, comes in at the other and, if it is one of a ring's, lands on the first: then the row under it closes, and what it holds is
+  //   the count, 2K in a read, half of it out to what lies across.  Even steps and doublings never come back, however the line is tilted, though a tilt makes them look uneven too.
+  // To take away: move an edge by hand, and the run misses the first, or never comes back.  And joining by saying so: even places, the last called next to the first.  They close into a ring as well,
+  //   with one place unlike the rest, and no swelling on the line.
+  // Where a turn is seen from, the vantage, is had from the four too: the one place, on either side of the line, from where its places are all alike.  It is drawn only when asked for.
+  // Nothing here is evidence about the world.  The pieces are classical.
+  var $ = function (id) { return document.getElementById(id); }, css = function (v) { return 'var(' + v + ')'; }, f1 = function (x) { return (Math.max(-9999, Math.min(9999, x))).toFixed(1); };
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches, q = new URLSearchParams(location.search);
+  var st = { kind: 'turn', N: 12, four: [], tilt: 0, size: 1, slide: 0, seen: 0, open: 0, on: false, u: 0, wait: 0, bend: 0, tour: false };   // u: how far through the step being made; bend: how far the row has closed
+  var run = { at: [], done: 0, home: false }, M = null, REACH = 2.3, NARROW = 1.3;                                                              // half the frame, in thumbs for a ring and in the four's own unit for the others
+  function pick(a, b) { return a + (b - a) * Math.random(); }
+
+  // ── THE STEP, FROM THE FOUR ──  A mark is held as how much of the first edge and of the second there is in it, [c0, c1], so that the end of the line is a mark like any other.
+  //   The first goes to the second, times w, and the second to the third, p of the first and r of the second.  That the third goes to the fourth sets w.
+  function step(e) { var p = (e[1] - e[2]) / (e[1] - e[0]), r = 1 - p, w = -r * (e[2] - e[3]) / (p * (e[1] - e[3])), d = Math.sqrt(-w * p);
+    return { p: p / d, r: r / d, w: w / d }; }
+  function next(c) { return [M.p * c[1], M.w * c[0] + M.r * c[1]]; }
+  function number(e) { return (e[2] - e[0]) * (e[3] - e[1]) / ((e[2] - e[1]) * (e[3] - e[0])); }                                                 // over 4/3 for a turn, 4/3 for even steps, under it for doublings
+  // where every place of a turn looks alike from: the marks the step leaves alone, which are off the line, one on each side
+  function vantage() { var D = 4 - M.r * M.r; if (D <= 1e-9) return null; var a = st.four[0], b = st.four[1], lr = M.r / 2, li = Math.sqrt(D) / 2, t = tau();
+    var xr = M.p * (a - st.mid) + lr * (b - st.mid), xi = li * (b - st.mid), yr = M.p + lr + t * xr, yi = li + t * xi, m = yr * yr + yi * yi; return { x: X0() + S() * (st.mid + (xr * yr + xi * yi) / m), h: Math.abs(S() * (xi * yr - xr * yi) / m) }; }
+
+  // ── THE LINE, AS IT IS SEEN ──  tilted, slid and resized: none of the three changes the count
+  var L = $('line'), R = $('row'), W = 860, LY = 76, BAR = 17;
+  function narrow() { return L.parentNode.clientWidth < 560; }
+  function S() { return W / 2 / (st.kind === 'turn' || st.kind === 'hand' ? (st.reach || REACH) : NARROW) * st.size; }
+  function X0() { return W / 2 + st.slide * W; }
+  function tau() { var room = 0.96 * W / 2 / S() - Math.abs(st.mid); return st.tilt * Math.min(0.72 / Math.max(st.far, 0.7), Math.max(0, 1 / st.far - 1 / room)); }                                                                                             // about the middle of the four, and never so far that one of them is off the end
+  function pair(c) { var y = c[0] + c[1], x = c[0] * st.four[0] + c[1] * st.four[1] - st.mid * y; return [x, y + tau() * x]; }
+  function px(P) { return X0() + S() * (st.mid + P[0] / (Math.abs(P[1]) < 1e-12 ? 1e-12 : P[1])); }
+  function back(x) { var s = (x - X0()) / S() - st.mid; return st.mid + s / Math.max(0.1, 1 - tau() * s); }
+
+  // ── LAYING THEM ──
+  function fresh(yes) { M = step(st.four); var a = [[1, 0]]; for (var i = 0; i < 3; i++) a.push(next(a[i])); run = { at: a, done: 3, home: false, past: false }; st.u = 0; st.wait = 0; st.bend = 0; if (yes !== false) draw(); }
+  function called() { return st.kind === 'called' && run.done === st.N - 1; }
+  function land() { if (run.home) return; var n = run.done, c;
+    if (called()) { run.at.push([1, 0]); run.done++; run.home = true; run.said = true; return; }
+    c = next(run.at[n]); run.at.push(c); run.done++; if (c[1] <= 1e-9) run.past = true;                                                            // as much of the second edge as there was of none: past the first, once round
+    if (Math.abs(c[1]) < 1e-7 * Math.abs(c[0])) { run.home = true; run.at[run.done] = [c[0], 0]; } }
+  function four(kind, N, u) { st.kind = kind; st.N = N; st.reach = REACH; st.slide = 0; var e = [], w = Math.PI / N, i;
+    if (kind === 'turn') { if (u === undefined) { var hi = 1.05 - 3 * w, lo = -1.05; u = 3 * w > 1.5 ? -1.5 * w : pick(lo, hi); } for (i = 0; i < 4; i++) e.push(Math.tan(u + i * w)); }
+    else if (kind === 'even') for (i = 0; i < 4; i++) e.push(-1.05 + 0.25 * i);
+    else if (kind === 'doubling') for (i = 0; i < 4; i++) e.push(-1.15 + 2.3 * Math.pow(2, i) / (Math.pow(2, i) + 8));
+    else for (i = 0; i < 4; i++) e.push(-0.8 + 1.6 * i / (N - 1));
+    st.four = e; st.mid = kind === 'called' ? 0 : (e[0] + e[3]) / 2; st.far = kind === 'called' ? 0.8 : (e[3] - e[0]) / 2; fresh(false); }
+
+  function tick(x, h, colour, w, o) { return '<path d="M' + f1(x) + ' ' + f1(LY - h) + 'V' + f1(LY + h) + '" stroke="' + css(colour) + '" stroke-width="' + w + '"' + (o ? ' opacity="' + o + '"' : '') + '/>'; }
+  function drawLine() { W = narrow() ? 420 : 860; var o = '', a = run.at, n = run.done, i, x, y, P = a.map(pair), V = st.open > 0 ? vantage() : null, Q = null, deep = V && !run.said ? Math.max(70, Math.min(W * 0.42, V.h)) : W / 2 / REACH;
+    L.setAttribute('viewBox', '0 0 ' + W + ' ' + f1(120 + Math.max(0, LY + deep + 18 - 120) * st.open));
+    if (V && !run.said) { var vy = LY + V.h, ray = function (x2, w, c, op) { var dx = x2 - V.x, l = Math.sqrt(dx * dx + V.h * V.h), k = 40 / l; return '<path d="M' + f1(V.x + dx * k) + ' ' + f1(vy - V.h * k) + 'L' + f1(V.x + dx * Math.min(1, 3000 / l)) + ' ' + f1(vy - V.h * Math.min(1, 3000 / l)) + '" stroke="' + css(c) + '" stroke-width="' + w + '" opacity="' + op + '"/>'; };
+      for (i = 0; i <= n; i++) if (n - i < 90) o += ray(px(P[i]), 1.3, '--line', 0.8); Q = ray; }
+    // the places, from each edge to the next, until the first is passed: one that holds the end of the line goes out at one side and comes in at the other
+    var last = 0; for (i = 0; i < n; i++) { if (i && a[i][1] <= 1e-9 && !(run.home && i === n - 1)) break; last = i; } if (run.said) last = n - 2;
+    for (i = 0; i <= last && i < n; i++) { if (run.past && !run.home && a[i + 1][1] <= 0) break; x = px(P[i]); y = px(P[i + 1]); var c = css(i % 2 ? '--even' : '--odd'), rect = function (u, v) { u = Math.max(-5, u); v = Math.min(W + 5, v); return v > u ? '<rect x="' + f1(u) + '" y="' + (LY - BAR) + '" width="' + f1(v - u) + '" height="' + 2 * BAR + '" fill="' + c + '"/>' : ''; };
+      o += P[i][1] * P[i + 1][1] > 0 ? rect(x, y) : rect(x, W + 5) + rect(-5, y); }
+    o += '<path d="M0 ' + LY + 'H' + W + '" stroke="' + css('--line') + '" stroke-width="1.6"/>';
+    for (i = 4; i <= n; i++) { x = px(P[i]); if (x > -4 && x < W + 4 && !(run.home && i === n)) o += tick(x, BAR, '--line', 2, run.past ? Math.max(0.12, 1 - (n - i) / 60).toFixed(2) : 0); }
+    if (run.home && !run.said && n % 2 === 0) { x = px(P[n / 2]); o += tick(x, BAR + 8, '--b', 5); }                                                // what lies across from the first, half of the count on
+    var gap = 1e9; for (i = 0; i < 3; i++) gap = Math.min(gap, px(P[i + 1]) - px(P[i])); var r = Math.max(3.2, Math.min(9, gap * 0.42));
+    for (i = 3; i >= 0; i--) { x = px(P[i]); var k = i ? '--fg' : '--a'; o += tick(x, BAR + 8, k, i ? 3.5 : 5) + '<circle cx="' + f1(x) + '" cy="' + f1(LY + BAR + 8 + r) + '" r="' + f1(r) + '" fill="' + css(k) + '"/>'; }
+    if (run.home) { x = px(P[0]); if (run.said) { var z = px(P[n - 1]), m = (x + z) / 2; o += '<path d="M' + f1(z) + ' ' + (LY - BAR - 3) + 'C' + f1(z - 20) + ' 8 ' + f1(x + 20) + ' 8 ' + f1(x) + ' ' + (LY - BAR - 9) + '" fill="none" stroke="' + css('--fg') + '" stroke-width="2.2" stroke-dasharray="5 6"/>'; }
+      var g = Math.min(1, st.bend * 1.6); if (g < 1) o += '<circle cx="' + f1(x) + '" cy="' + LY + '" r="' + f1(10 + 34 * g) + '" fill="none" stroke="' + css('--a') + '" stroke-width="3" opacity="' + (1 - g).toFixed(2) + '"/>'; }
+    // the step being made
+    if (st.u > 0 && !run.home) { var s = st.u * st.u * (3 - 2 * st.u), up = 4 * s * (1 - s), pt, z0, z1; if (called()) { z0 = px(P[n]); z1 = px(P[0]); x = z0 + (z1 - z0) * s; y = LY - BAR - 3 - up * 48; } else { var c1 = next(a[n]); pt = pair([a[n][0] * (1 - s) + c1[0] * s, a[n][1] * (1 - s) + c1[1] * s]); x = px(pt); y = LY - BAR - 3 - up * 22; if (Q) o += Q(x, 3, '--fg', 1); }
+      if (x > 5 && x < W - 5) o += '<circle cx="' + f1(x) + '" cy="' + f1(y) + '" r="6.5" fill="' + css('--fg') + '" stroke="' + css('--panel') + '" stroke-width="2"/>';
+      else { var d = x > 0 ? 1 : -1, ex = d > 0 ? W - 12 : 12; o += '<path d="M' + (ex - 5 * d) + ' ' + (LY - BAR - 21) + 'l' + 9 * d + ' 8l' + -9 * d + ' 8" fill="none" stroke="' + css('--fg') + '" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>'; } }
+    if (V && !run.said) o += '<path d="M' + f1(V.x - 40) + ' ' + f1(LY + V.h) + 'a40 40 0 0 1 80 0" fill="none" stroke="' + css('--fg') + '" stroke-width="2"/><circle cx="' + f1(V.x) + '" cy="' + f1(LY + V.h) + '" r="6" fill="' + css('--fg') + '"/>';
+    L.innerHTML = o; }
+
+  // ── WHAT IT LAYS ──  a row of places, all alike, that closes when the last lands on the first
+  var HI = 206;
+  function drawRow() { var n = run.done, w = Math.min(30, (W - 40) / Math.max(n, 12)), least = 6, from = 0, o = '', TH = 16; if (w < least) { from = Math.ceil(n - (W - 40) / least); w = least; }
+    var b = st.bend * st.bend * (3 - 2 * st.bend), rad = 72, wide = w + (2 * Math.PI * rad / n - w) * b, turn = b * 2 * Math.PI / (n * wide), y0 = HI / 2 + rad * b;
+    function at(j, out) { var s = (j - (n + from) / 2) * wide, g = turn * s, x, y; if (turn < 1e-7) { x = s; y = 0; } else { x = Math.sin(g) / turn; y = -(1 - Math.cos(g)) / turn; } return f1(W / 2 + x + Math.sin(g) * out) + ' ' + f1(y0 + y + Math.cos(g) * out); }
+    R.setAttribute('viewBox', '0 0 ' + W + ' ' + HI);
+    for (var j = from; j < n; j++) { var odd = run.said && j === n - 1, m = Math.max(1, Math.round(4 * b * 12 / n)), pa = 'M' + at(j, -TH), pb = '', i; for (i = 1; i <= m; i++) pa += 'L' + at(j + i / m, -TH); for (i = m; i >= 0; i--) pb += 'L' + at(j + i / m, TH);
+      o += '<path d="' + pa + pb + 'Z" ' + (odd ? 'fill="none" stroke="' + css('--fg') + '" stroke-width="2.2" stroke-dasharray="5 5"' : 'fill="' + css(j % 2 ? '--even' : '--odd') + '"') + '/>'; }
+    for (j = from; j <= n; j++) if (!(j === n && st.bend >= 1)) o += '<path d="M' + at(j, -TH) + 'L' + at(j, TH) + '" stroke="' + css(j < 4 && j ? '--fg' : '--line') + '" stroke-width="' + (j < 4 ? 3 : 1.6) + '"/>';
+    if (run.home && !run.said && n % 2 === 0) o += '<path d="M' + at(n / 2, -TH - 7) + 'L' + at(n / 2, TH + 7) + '" stroke="' + css('--b') + '" stroke-width="5" opacity="' + b.toFixed(2) + '"/>';
+    if (!from) o += '<path d="M' + at(0, -TH - 7) + 'L' + at(0, TH + 7) + '" stroke="' + css('--a') + '" stroke-width="5"/>';
+    if (st.u > 0 && !run.home) o += '<path d="M' + at(n, -TH) + 'L' + at(n + st.u, -TH) + 'L' + at(n + st.u, TH) + 'L' + at(n, TH) + 'Z" ' + (called() ? 'fill="none" stroke="' + css('--fg') + '" stroke-width="2.2" stroke-dasharray="5 5"' : 'fill="' + css(n % 2 ? '--even' : '--odd') + '"') + '/>';
+    R.innerHTML = o; }
+
+  // ── THE CONTROLS ──
+  function press(id, v) { Array.prototype.forEach.call($(id).children, function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === String(v))); }); }
+  function draw() { drawLine(); drawRow(); press('segK', st.kind); press('segV', st.seen); var n = $('n'); n.value = st.N; n.disabled = st.kind !== 'turn' && st.kind !== 'called'; $('nv').textContent = n.disabled ? '' : st.N; $('tilt').value = st.tilt; $('size').value = st.size; $('bGo').textContent = st.on ? 'Stop' : 'Go'; }
+  function go(yes) { st.on = yes; st.wait = 0; if (yes && run.home) fresh(false); draw(); begin(); }
+  function pace() { return st.kind === 'turn' || st.kind === 'called' ? Math.max(110, Math.min(560, 6400 / st.N)) : Math.max(120, 520 - 12 * run.done); }
+  var going = false, last = 0, MOST = 400, TOUR = [12, 7, 16, 5, 24, 9, 40];
+  function begin() { if (!going) { going = true; last = 0; requestAnimationFrame(tock); } }
+  function tock(t) { var d = last ? Math.min(60, t - last) : 0; last = t; var more = false;
+    if (st.open !== st.seen) { st.open = calm ? st.seen : st.open < st.seen ? Math.min(st.seen, st.open + d / 500) : Math.max(st.seen, st.open - d / 500); more = st.open !== st.seen; }
+    if (run.home) { if (st.bend < 1) { st.bend = calm ? 1 : Math.min(1, st.bend + d / 1100); more = true; }
+      else if (st.on && st.tour) { st.wait += d; more = true; if (st.wait > 2600) { st.tilt = Math.round(pick(-0.8, 0.8) * 100) / 100; four('turn', TOUR[(TOUR.indexOf(st.N) + 1) % TOUR.length]); } }
+      else if (st.on) st.on = false; }
+    else if (st.on || st.u > 0) { more = true; if (st.on && !st.u && run.done === 3 && st.wait < 700) st.wait += d; else { st.u += calm ? 1 : d / pace(); if (st.u >= 1) { st.u = 0; land(); if (run.done >= MOST) st.on = false; } } }
+    if (st.on !== ($('bGo').textContent === 'Stop') || $('n').value !== String(st.N)) draw(); else { drawLine(); drawRow(); }
+    if (more || st.on || st.open !== st.seen || (run.home && st.bend < 1)) requestAnimationFrame(tock); else going = false; }
+  function hand() { st.tour = false; }
+  $('segK').addEventListener('click', function (e) { var v = e.target.dataset.v; if (!v) return; hand(); if (v !== st.kind) st.tilt = 0; four(v, st.N, v === 'turn' && st.N >= 9 ? -0.1 : undefined); go(true); });
+  $('bGo').addEventListener('click', function () { hand(); go(!st.on); });
+  $('bOne').addEventListener('click', function () { hand(); st.on = false; if (run.home) fresh(false); if (st.u === 0) { if (calm) land(); else st.u = 0.001; } draw(); begin(); });
+  $('bFour').addEventListener('click', function () { hand(); var k = st.kind === 'hand' ? 'turn' : st.kind; st.tilt = Math.round(pick(-0.9, 0.9) * 100) / 100; st.size = Math.round(pick(0.75, k === 'turn' ? 1.2 : 1) * 100) / 100; four(k, st.N); go(true); });
+  $('n').addEventListener('input', function () { hand(); var on = st.on || run.home; four(st.kind, +this.value, st.kind === 'turn' && +this.value >= 9 ? -0.1 : undefined); st.on = on; draw(); begin(); });
+  $('tilt').addEventListener('input', function () { hand(); st.tilt = +this.value; draw(); }); $('size').addEventListener('input', function () { hand(); st.size = +this.value; draw(); });
+  $('segV').addEventListener('click', function (e) { var v = e.target.dataset.v; if (v) { st.seen = +v; draw(); begin(); } });
+
+  // drag one of the four, or the line itself
+  L.addEventListener('mousedown', function (e) { e.preventDefault(); });
+  var held = null;
+  function sx(e) { var m = L.getScreenCTM(); return (e.clientX - m.e) / m.a; }
+  function sy(e) { var m = L.getScreenCTM(); return (e.clientY - m.f) / m.d; }
+  L.addEventListener('pointerdown', function (e) { var x = sx(e), k = -1, near = narrow() ? 26 : 20, i; if (sy(e) > LY + 60) return; for (i = 0; i < 4; i++) { var d = Math.abs(px(pair(run.at[i])) - x); if (d < near) { near = d; k = i; } }
+    held = { k: k, x: x, slide: st.slide, on: st.on || run.home, moved: false }; try { L.setPointerCapture(e.pointerId); } catch (_) {} });
+  L.addEventListener('pointermove', function (e) { if (!held) return; var x = sx(e), i = held.k; if (!held.moved && Math.abs(x - held.x) < 3) return; held.moved = true; hand();
+    if (i < 0) { st.slide = Math.max(-0.45, Math.min(0.45, held.slide + (x - held.x) / W)); draw(); return; }
+    var p = function (j) { return px(pair([1 - (st.four[j] - st.four[0]) / (st.four[1] - st.four[0]), (st.four[j] - st.four[0]) / (st.four[1] - st.four[0])])); };
+    x = Math.max(i ? p(i - 1) + 5 : 6, Math.min(i < 3 ? p(i + 1) - 5 : W - 6, x)); if (st.kind !== 'hand') { if (st.kind !== 'turn') { st.reach = NARROW; } st.kind = 'hand'; } st.four[i] = back(x); st.on = false; fresh(); });
+  ['pointerup', 'pointercancel'].forEach(function (k) { L.addEventListener(k, function () { if (held && held.moved && held.k >= 0) go(true); held = null; }); });
+  L.addEventListener('keydown', function (e) { if (e.key === 'ArrowRight') $('bOne').click(); else if (e.key === 'ArrowLeft' || e.key === 'Home') { hand(); st.on = false; fresh(); } else if (e.key === ' ' || e.key === 'Enter') $('bGo').click(); else return; e.preventDefault(); });
+  window.addEventListener('resize', draw);
+
+  var kind = q.get('step'), N = Math.round(+q.get('n')); if (['turn', 'even', 'doubling', 'called'].indexOf(kind) < 0) kind = 'turn'; if (!(N >= 5 && N <= 48)) N = 12;
+  if (q.has('tilt')) st.tilt = Math.max(-1, Math.min(1, +q.get('tilt') || 0)); if (q.has('size')) st.size = Math.max(0.6, Math.min(1.4, +q.get('size') || 1)); st.seen = st.open = q.get('seen') === '1' ? 1 : 0;
+  st.tour = !q.has('step') && !q.has('n') && !calm; four(kind, N, kind === 'turn' && N >= 9 ? (q.has('from') ? +q.get('from') || 0 : -0.1) : undefined); draw(); if (q.get('go') !== '0' && !calm) go(true);
+  window.__four = { state: st, run: function () { return run; }, step: step, number: number, four: four, go: go, land: land, fresh: fresh, vantage: vantage, at: function (i) { return px(pair(run.at[i])); }, draw: draw, move: function () { return M; } };
+})();
+</script>
+</body>
+</html>

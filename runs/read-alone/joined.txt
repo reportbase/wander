@@ -1,0 +1,20 @@
+1. Four in a row under one step have one number, x/(x - 1) with x = (p + s)^2/(ps - qr), whichever mark they begin at.
+   In fractions, 3000 steps and marks by chance: off in 0.
+   Even marks 0 1 2 3: 4/3   doublings 1 2 4 8: 9/7   and a turn has more than 4/3.
+
+2. Only a turn comes home, at any N.
+   N steps are M times u(N) less u(N - 1), with u(1) = 1, u(0) = 0 and each the last times (p + s) less the one before times (ps - qr). So they are no move only where u(N) = 0.
+   At x = 4, even steps, u(N) is N, and past x = 4, doublings and their like, it is more: never 0. Below x = 4, the turns, every way it can be 0 is found:
+   N = 3 to 120, in fractions: as many changes of sign between x = 0 and 4 as there can be zeros, so all are there: True   none at 4, nor at three places past it: True
+
+3. The count, from four edges alone: go on by the one number, each next mark the one that gives the last three the same, till the first comes round.
+   Rings of 4 to 200 places, of 997 and of 1000, each from a place and on a line got by chance: wrong at []
+   Even marks, 5000 steps: None   doublings, 1000 steps: None
+   A read of K = 2 to 64 comes home after 2K and not before, so K steps end at another place and K more come home: True
+
+4. Joined is not enough by itself.
+   8 even marks, the last called next to the first: the fours have the numbers 36/35 (1 times), 4/3 (5 times), 12/5 (2 times); one step for all has one
+   93 even marks, the last called next to the first: the fours have the numbers 8281/8280 (1 times), 4/3 (90 times), 91/45 (2 times); one step for all has one
+   And a turn can come home after more than one time round: steps of 2/7 of it join after 7 with the number 2.80194 against 1.44504 for 7 places once round.
+
+Classical: the three kinds of step on a line, and that one which comes home after N goes is a turn by some N-th parts of the way round.
