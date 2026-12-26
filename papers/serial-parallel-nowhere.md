@@ -15508,6 +15508,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   shifts b/a, what is there shifts a/b. Predicted: which worlds bring them home again (the line for what thins as the
   square of the road is ¼), that no such pull changes how four things stand, that no uneven one keeps K places alike, for a
   pair by a hand working and with three by Pries 2009, and that two things read together tell what is there with no beat.
+- **IVG run 1** (26 Dec 2026; Tom: "yes, run the invented gravity test"; `plans/ivg-plan.md`, `runs/ivg/`; no ruling, no new
+  number, R1698). G1, G2 and G3 held: which worlds bring two things home again; four things' cross-ratio the same at
+  16,000 checks in fractions; and no uneven pull, of 2,000 made up and ten pushed by a search, that keeps both the way
+  home and its middle, while with three every read missed home by 2πe·sin i. So in a world of these rules the stage has
+  no room for a gravity, and any unevenness is the play's. G4 was killed at one number of twelve: two things read
+  together with no beat known were told to 0.0265 where 0.039 was said, since over one road they miss together. With no
+  beat known they missed by a half to under a third of what one thing did. Made up, so no evidence about the world.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
