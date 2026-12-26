@@ -14094,6 +14094,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **SHN run 2: why the law runs fast** (26 Dec 2026; Tom: "Work out why the law runs fast"; predictions a677945;
+  `plans/shn-plan.md`, `runs/shn/shn2.py`, `run2.txt`; no ruling). G1, G2, G3 and G5 held; G4 killed. The grid: above
+  the parts a level's input lies on the grid of the lumped values below it, and while the K's are small its errors are
+  neither even nor independent, so it misses 0.58 to 0.92 of the law's chance and climbs late; with every level of 4·4
+  at K = 2 the top cannot miss (0 in 16, in fractions; 0 in 400,000 draws). The law's own chance drawn at each seed's
+  K's, or the act dithered, comes back with the law within 9%. G4: the law-drawn arm's parts back at 2⁴ came 1.20 of
+  the law's against a 15% line, the dithered arm within 6%; the spread or the measure's noise, not settled. Seen after:
+  the grid also raises the settled K, 8% to 19% at the parts. The series' own model. No new number (R1698).
 - **SHN's sentence added to §4** (26 Dec 2026; Tom: "Add and record"; R1809): *Reads and Writes* §4 "If a thing is
   written in levels" says a shock to the nest is undone top first, a steady time a level, where each level finds its own
   limit, and that a criterion handed down from the whole's count carries it, the parts climbing too fine and coming back

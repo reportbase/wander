@@ -839,6 +839,13 @@ extended and be recorded under R1809. That is Tom's to rule; until then the pape
 **Added** (26 Dec 2026, Tom: "Add and record"): the sentence in §4 as offered; C4.16 extended and the state page's
 line with it; recorded under R1809.
 
+**Answered** (26 Dec 2026, SHN run 2; Tom: "Work out why the law runs fast"): the first item under "Still open" is
+the grid. Above the parts a level's input lies on the grid of the lumped values below it, and while the K's are small
+its errors are not even and independent, so it misses less often than the law gives and climbs late. With the grid
+taken away, by the law's miss chance drawn at each seed's K's or by dither, every level comes back with the law. The
+grid also accounts for about half of the few percent the seventeenth update's "staircase sits a few percent high" found,
+the noise of single acts the rest. One measure at one nest was left unsettled (G4, `plans/shn-plan.md`).
+
 ## Refinements since, held with it
 
 **The whole is the one** (Tom: "so discreteness is maximum a 1 and minimum at the limit.   that is a continuous
