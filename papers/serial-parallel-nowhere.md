@@ -15468,6 +15468,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **The swing passage moved to §15** (26 Dec 2026; Tom: "yes, move the swing passage to section 15"; no ruling). *Reads and
   Writes* "A swing read so" stands in §15 after the solar wind, with C5.58, C5.59 and C5.64; it was put in §5 at Tom's word
   on 25 December. An entry's "§5" for it, before this date, is §15.
+- **Most of §6a moved to Part III** (26 Dec 2026; Tom: "yes, move most of section 6a to Part III"; no ruling). *Reads and
+  Writes* §15b, "The primes in the same terms", is new, between §15a and §16, with eighteen of the C6a claims. §6a keeps why K
+  is a whole number and what naming its edges costs, the four exact points (R1785), the sign (R1798) and what the primes
+  changed (R1800). An entry's "§6a" for R1775 to R1779, R1781, R1782, R1787, R1789 to R1795, R1797 or R1799, before this date,
+  is §15b.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
