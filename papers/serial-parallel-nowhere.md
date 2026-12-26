@@ -15430,6 +15430,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1869 recorded** (25 Dec 2026; Tom: "yes, record the ruling and correct section 5"): *Reads and Writes* §5 "Two
   writes, two questions" corrected and three paragraphs longer; C5.62 reworded and C5.65 new; three references; the
   state page; both rules files, R1868's line too; `plans/what-stays.md`.
+- **Stock-take 5** (26 Dec 2026; Tom: "yes, write the fifth stock-take"; `plans/stock-take-5-dec-2026.md`; no new rule,
+  the paper unchanged). What R1805 to R1869 gained. With three members several premises became results, by asking K
+  places of every read (R1830), so the list is shorter and no weaker; for a pair nothing was dropped (R1819). Five clauses
+  used and not said are listed (R1837, R1844, R1850, R1863, R1866). The K note's argument carries the first page, and what
+  stays without it is named (R1741, R1742, R1751). No number of the series' own and no evidence for the cycle. Costs named:
+  the pace, §5 at 1,611 lines from 533, eight rulings on the write's rule. Offered: four lines to stop, then
+  the K note sent, then §5 read whole and cut.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
