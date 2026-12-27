@@ -426,8 +426,8 @@ chart's stretch and not the quantization loss, which is what a read of K places 
 new drawing comes next to the swing, the ring last, and K stays in reach at the top. Nothing in the paper was changed.
 
 *`swing.html` (25 Dec 2026, Tom: "No toolbar this time.    Let's say we have a swing.    Let's draw the k slots that
-correspond to the swing.").* The paper's opening example drawn (*Reads and Writes*, Opening, and §2, "Which pairs a
-third could join"). a is the swing's height, blue, and b its rate, red. On the left the swing hangs over its path, and
+correspond to the swing.").* The paper's opening example then, drawn (*Reads and Writes*, its Opening until 27 Dec 2026,
+now §1's table, and §2, "Which pairs a third could join"). a is the swing's height, blue, and b its rate, red. On the left the swing hangs over its path, and
 the path is cut into its slots: K from a top, home, to the middle, what lies across, and K more on to the other top,
 home again. On the right are the same slots as the read has them, all alike, round a ring. The slot the swing is in is
 marked on both, and the nexus in gold. "Height" is the paper's word for how far out the swing is along its path, not how

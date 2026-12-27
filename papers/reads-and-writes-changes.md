@@ -1839,3 +1839,7 @@ the complete relation space all at once. There's no adding and subtracting."). T
 two places it is met. "Two things" is the wording's, and the lines after it say that they are the two sides of one
 relation, as §1 does. Nothing is ruled and no claim or premise is moved: that it is given at once, and that nothing in
 it is added or taken, stood already (R1643, R1720, R1721).*
+
+*27 December 2026, later: the swing is out of the Opening (Tom: "remove the swing,"), as an example, in the list of what
+a and b are met in, and as the paint's example, which is now the slopes found on some land. The slope stays. The swing
+keeps its row in §1's table, §2's "Which pairs a third could join" and §15's measured swings. No claim is changed.*
