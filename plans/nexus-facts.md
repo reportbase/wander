@@ -108,9 +108,10 @@ stand one thumb off, one to each side. And from a, the nexus and its mirror stan
 each of the two pairs is the other's nexuses. A writer has a name for the second pair: the total, a + b, and the
 difference, b − a. Nothing in the relation space prefers either pair (R1894).
 
-**It is the one home that prefers no name.** Change the names round, b for a and a for b, and a home at a is a home at
-b. Only two places are left as they were, the nexus and its mirror, and they are one read's two ends. So a pair with
-neither name preferred, and a read that has to have a home, can both be had at once, there and nowhere else.
+**It is the one home that prefers no name.** Write the names the other way round, b for a and a for b, and what was a
+home at a is called a home at b. Only two places are called as they were, the nexus and its mirror, and they are one
+read's two ends. So a pair with neither name preferred, and a read that has to have a home, can both be had at once,
+there and nowhere else.
 
 **What it costs is the name.** A read's orientation says two things, which place is home and which way round the ring
 runs from there (R1897). With home at a member, home has the name. With home at the nexus home says nothing of it, and
@@ -177,5 +178,6 @@ use to tell a side and how far (a radar that compares two beams), and did not fi
 ## What went into the paper
 
 Four passages, 27 December 2026: §2 "Two facts at one place", "Comparing is the ratio told from the nexus" and "The
-nexus with three", and §5a "A plate for three", with claims C2.38, C2.39, C2.40 and C5a.11. Left out of it: the knot,
-the pieces of Part III where ab turns up again, and what is open. No ruling is recorded.
+nexus with three", and §5a "A plate for three", with claims C2.38, C2.39, C2.40 and C5a.11. A fifth the same day (Tom:
+"yes"), §2 "A read whose home is the nexus", claim C2.43. Left out of it: the knot, the pieces of Part III where ab
+turns up again, and what is open. No ruling is recorded.
