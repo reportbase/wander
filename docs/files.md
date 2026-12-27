@@ -1,9 +1,9 @@
 *`plans/why-k-places.md`, `runs/why-k-places/check.py` (27 Dec 2026, Tom: "go back to the read"):* why every read should
-have its K places, which the Closing of *Reads and Writes* lists as open. Because no place is preferred: where a third is
+have its K places, which the Closing of *Reads and Writes* listed as open. Because no place is preferred: where a third is
 possible and reads close, the first page's K places with their two clauses, and moves that keep a weight taking any place to
 any other, are one premise said two ways (argued). By the second every K comes out, and what lies across too, as the one
-other place on a read that home marks (exact). The stage gives every K and picks none. A swap, and no premise is saved. A
-wording is offered, no ruling; the paper is unchanged.
+other place on a read that home marks (exact). The stage gives every K and picks none. A swap, and no premise is saved.
+R1904 (27 Dec 2026), in §2, "Why every read has its K places", C2.44.
 
 *`plans/clause-forced.md`, `runs/clause-forced/check.py` (27 Dec 2026, Tom, asked whether to work out whether the read
 itself forces the write's third clause: "yes"):* it does not. All that is put in for the read is said of one read, and K

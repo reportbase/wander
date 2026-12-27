@@ -1030,6 +1030,28 @@ and a weight that every turn keeps is the even one, 1/(1 + s²), alone (classica
 third is possible; a pair alone, with one K and no cycle, has more (the first page's table)
 (`runs/carrying/check.py`).
 
+*Why every read has its K places* (R1904). Because no place is preferred. K places on every read give that no place is
+preferred (above, and next), and it holds the other way round too. Where a third is possible and reads close, put in
+only this: moves that keep a weight take any place to any other. Nothing is said of K, nor of what lies across. Both
+come out, and so does the Cauchy. So the K places with their two clauses and this are one premise said two ways. It is
+a swap, and no premise is saved.
+
+The argument, in short. Reads close, so any two cross, and moves take any place to any other: by Salzmann's theorem
+(1962, 4.3) this is the ordinary relation space. A run of moves that stretched without end would draw nearly every
+place toward one read or one place, and a weight they kept would lie wholly there (Furstenberg 1976). But this weight
+lies everywhere, since any place can be taken to any other. So no such runs are among the moves, and they are turns
+(classical), all of them, and the weight is the even one. The turns that keep a home and a read through it keep one
+other place on that read and no more (exact). That is what lies across, and every turn takes it along. Then for every
+K from 2 up some turn has its K-th step there and its 2K-th home.
+
+So the stage gives every K and picks none: a uniform ring can be cut in any count of like places, and the count comes
+in with the read. Without the weight home marks nothing on its read, since some move keeps both and takes any other
+place there to any other (exact). The first page keeps the K places, which are said of a read and ask for less, one K
+on each. What this adds is a reason for them: a and b have no size and nothing marks a place, and that every place is
+like every other is, said of a read, that its K places are alike. It is a reason to hold that no place is preferred,
+and no proof. A pair by itself needs more, as before. Argued; not searched for (`plans/why-k-places.md`,
+`runs/why-k-places/check.py`).
+
 *If some place were preferred* (R1824). That no place is preferred is a result, and it takes K places on the reads
 between members only. Where crossing names the ratios, let a, b and c each lie across from the others with none
 preferred, and let only the reads between them have K places alike, 2 or more, each reached from the last by a move. A
@@ -6989,8 +7011,9 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
 - *Why a shape held whole has the members it has.* No read can put the question (§2; R1732, R1764).
 - *Why a pair is the same pair with or without a third* (§2; R1742). For a pair by itself linear recombination, and so
   the Cauchy, follows from it or is put in. Where a third is possible and every read has its K places, it comes out
-  (R1819, R1829, R1830), and why every read should have them is open too. That argument needs a third to be possible,
-  though no read holds one (R1817), since a pair alone does not force the rule (§2).
+  (R1819, R1829, R1830), and every read has them because no place is preferred (§2, "Why every read has its K places";
+  R1904), which is held and not shown. All of that needs a third to be possible, though no read holds one (R1817),
+  since a pair alone does not force the rule (§2).
 - *Whether the join is what connects.* Two conjectures: that it connects reads and writes, and that it connects the
   discrete and the continuous (§5; R1704, R1714). The first holds for slots, counts and contacts and not for a size
   left uncounted or a part kept (R1746, R1748, R1750); half of the second is shown.
@@ -7276,6 +7299,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Euler, L. (1778). De repraesentatione superficiei sphaericae super plano. *Acta Academiae Scientiarum Imperialis
   Petropolitanae* 1777, I, 107–132.
 - Farias, R. C. and Brossier, J.-M. (2013). Optimal scalar quantization for parameter estimation. arXiv:1310.6945.
+- Furstenberg, H. (1976). A note on Borel's density theorem. *Proceedings of the American Mathematical Society* 55,
+  209–212. (From memory; not opened.)
 - Gauss, C. F. (1801). *Disquisitiones Arithmeticae*, Section VII. Leipzig: Fleischer.
 - Gauss, C. F. (1808). Theorematis arithmetici demonstratio nova. *Commentationes Societatis Regiae Scientiarum
   Gottingensis* 16. (Read in his *Werke* II.)
