@@ -183,6 +183,8 @@ Held, not ruled:
 4a. The words used two ways in Part I are all ruled (R1820 to R1823, R1825, R1884), and Parts II and III use them so.
    "Mechanism" has two uses, both named where they stand: the read's, which the Cauchy is, said as a weight (R1878),
    and §5a's, which drives a thumb (R1756).
+5. What to cut from §5, which is a third of Part I: the list is `plans/section-5-cuts.md` (27 Dec 2026), moves to Part
+   III first, then one passage in place of the four on how wide the next places are.
 
 ## Open questions
 

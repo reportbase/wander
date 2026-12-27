@@ -1,3 +1,9 @@
+*`plans/section-5-cuts.md` (27 Dec 2026, Tom: "List section 5 cuts"): what could be cut from §5 of *Reads and Writes*, read whole
+for it at 1,241 lines. Nothing need be thrown away: about 120 lines could move to Part III with their words, about 125 come off by
+joining passages that say a thing twice (the largest, one passage for the four on how wide the next places are), and about 60 by
+shortening side results. The passages on whole numbers could go to §6a, which saves nothing in Part I. Each has what points to it and
+its claim rows. A list for Tom to choose from: the paper is unchanged, and there is no new rule.*
+
 *`runs/slope-and-swing/check.py` (27 Dec 2026, Tom: "Contrast and compare swings and geometry as types of relation
 spaces"):* the check under §1's "A slope and a swing, side by side" (C1.12). By symbols, a slope tilted on and a swing
 let go from a top put two ways of standing together by one rule, with the slope's length and the swing's width and pace
