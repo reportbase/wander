@@ -2,7 +2,8 @@
 
 *27 December 2026 (Claude; Tom, asked whether to look for a reason that one number, without a gap, tells how a and b
 stand: "yes, look for a reason for the one number"). `runs/why-one-number/check.py`, ten seconds. Exact mathematics
-and an argument, so no predictions were written. No ruling, and the paper is unchanged.*
+and an argument, so no predictions were written. Ruled the same day, R1915, and in §2, "Why one number should tell
+it".*
 
 **The answer.** There is a reason for the one number and only half a reason for the gaps.
 
@@ -84,7 +85,7 @@ So two things put in for the read are left with no reason: that there is no gap,
   quantities (Hölder 1901) are from memory, not opened, and the use of them here was not searched for.
 - No new number (R1698).
 
-## A wording offered
+## Ruled, 27 December 2026 (R1915; Tom, asked whether to record the reason for the one number as a ruling and add it to section 2: "yes")
 
 *One number tells how a and b stand because how they stand is how much there is of the one to the other, with nothing
 added. How much is told by more, less or level, and that needs no size. So the ways to stand on one side of home are

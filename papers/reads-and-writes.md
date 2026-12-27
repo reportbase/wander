@@ -940,6 +940,31 @@ in it besides their sizes, and is not a relation space of this kind. Hold the ph
 its K places; so a spin's a and b stand on many rings, and the sizes alone do not say which (§13; R1839). Checked on
 random places (`plans/clauses.md`, `runs/clauses/check.py`).
 
+*Why one number should tell it* (R1915). Because how a and b stand is how much there is of the one to the other, with
+nothing added (R1681). How much is told by more, less or level, as a balance tells it, and that needs no size. So of
+two ways to stand, on one side of home, one has more of b to a, or the two are the same way, and the ways on a side
+are in a row, from all a to all b. From a place part of the way along there are two ways to go. Where no place is
+preferred there are two from home as well, so the whole is two such rows and closes into a ring.
+
+What stands in a row and is told by reads is told by one number. Reads at K of 2, 4, 8 and on leave a row of bits, and
+two ways that no read tells apart, however large K is, are not two (R1684). So each way has bits of its own, and they
+keep the order (classical: Cantor 1895). That the number is b/a comes from crossing (below).
+
+The amplitudes of quantum mechanics fail it at the first step. Turn the phase of b and leave a as it was: how much
+there is of either has not changed, and how they stand has (exact). So the phase is something added. Nor is there some
+other more and less there. A quarter turn of the phase keeps home and what lies across and is home after four goes,
+and if one go went to more, four would. In standard words, a space in one piece has such an order only if two of its
+points cannot change places without meeting (classical: Eilenberg 1941), and on a surface they can. Two buckets pass,
+since how much is in the one to how much is in the other is one number too. What tells a relation from them is the K
+places (§3).
+
+*Without a gap* has no reason here. The fractions alone have a home, a nexus and more and less, but no place half way
+from home to the nexus, which takes the root of 2. So the K places fill some gaps. They never fill all, since the
+places of every K can be counted off in a row and the whole cannot (classical: Cantor). It stays put in, and in the
+read's words it says that every endless row of kept places, each within the last, closes on a place. The one number
+has a reason and no proof: that how the two stand is how much, with nothing added, is held. No premise is saved.
+Argued; not searched for (`plans/why-one-number.md`, `runs/why-one-number/check.py`).
+
 *One read between any two* (R1840). This says two things. That there is never more than one is needed for a, b and c
 each to lie across from the others: on a ball with opposite places told apart, two opposite places have endlessly many
 reads between them. That there is always at least one has to be put in too. Take a ring of rings (in standard words, a
@@ -7297,6 +7322,8 @@ order, the map from the records and the checklist of what must survive are in `p
   (arXiv:1908.04006).
 - de Souza, M. P. M., Maia, J. G. and de Andrade, L. N. (2025). Pendulum Tracker – SimuFísica: a web-based tool for
   real-time measurement of oscillatory motion. arXiv:2506.07301. (Read; the data, doi:10.5281/zenodo.15569631.)
+- Eilenberg, S. (1941). Ordered topological spaces. *American Journal of Mathematics* 63, 39–45. (Not read; cited for
+  the theorem.)
 - Elias, P. (1975). Universal codeword sets and representations of the integers. *IEEE Transactions on Information
   Theory* 21(2), 194–203. (Not opened.)
 - Fort, E., Eddi, A., Boudaoud, A., Moukhtar, J. and Couder, Y. (2010). Path-memory induced quantization of classical
@@ -7418,6 +7445,8 @@ order, the map from the records and the checklist of what must survive are in `p
   Supplément, tome 4. Imprimerie Royale, Paris.
 - Buckingham, E. (1914). On physically similar systems; illustrations of the use of dimensional equations. *Physical
   Review* 4, 345–376.
+- Cantor, G. (1895). Beiträge zur Begründung der transfiniten Mengenlehre. *Mathematische Annalen* 46, 481–512. (Not
+  read; cited for the order of the line.)
 - Carter, F. W., Khaire, T., Novosad, V. and Chang, C. L. (2016). scraps: an open-source Python-based analysis package
   for analyzing and plotting superconducting resonator data. *IEEE Transactions on Applied Superconductivity*. Data:
   Zenodo 10.5281/zenodo.61575.
