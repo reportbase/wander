@@ -2287,6 +2287,12 @@ That passage is now "Why there should be no gap", after "Why one number should t
 counts seven. New claim C2.51, C2.49 changed, new check `runs/why-no-gap/check.py`, and Hilbert 1900, Steinhaus 1920
 and Solovay 1970 in the references. The first page is as it was.*
 
+*27 December 2026, and after that: §10 and §11 read cold, and repaired (Tom: "Repair and record"; R1922;
+`plans/section-10-11-cold.md`). §11's "What no record tells" now gives the rule for the place across as in the key only
+where no record tells it, and §10's R1919 paragraph says the rules not caught in a hundred acts were not caught in that
+time. Four repairs: "under the handover" where the next place is even (§10), "kept reads tell" twice (§11), the small
+loop's letters (§10), and Niven's values said of slopes (§11). C11.3 changed. The first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

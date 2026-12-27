@@ -4617,11 +4617,11 @@ the reading was not searched for. **Checked** (`runs/sharing-k/check.py`; `plans
 *What sets the place across.* Nothing in relation space does, and under the handover no record can tell what did
 (R1783). Relating, the exchange, the handover and reading back past the horizon all leave the third member's share as it
 was, so only a roll about home can bring another place across. The kept slot could set the roll: slot j can point at the
-place across j/K of the way round. But nothing says it must. After an act the next place is even over the whole, so any
-rule that does not look at the paint gives the same log₂ K bits and the same records; eight rules, ten acts each on a
-million places, could not be told apart. A rule that turns the place across to where the thing lies shows at once, near
-being kept for 0.293 of the weight and not half. The first page puts no rule in: its write holds on any line, and its
-numbers are for the same one, which is no roll at all (R1910).
+place across j/K of the way round. But nothing says it must. Under the handover the next place after an act is even over
+the whole, so any rule that does not look at the paint gives the same log₂ K bits and the same records; eight rules, ten
+acts each on a million places, could not be told apart. A rule that turns the place across to where the thing lies shows
+at once, near being kept for 0.293 of the weight and not half. The first page puts no rule in: its write holds on any
+line, and its numbers are for the same one, which is no roll at all (R1910).
 
 That no record tells the rule is the handover's, which lays the kept place over the whole again, so that every record
 fits every rule (R1919). By the first page's write it holds only for a thing that moves. For a thing that holds still
@@ -4629,9 +4629,9 @@ each kept place lies inside the last, and read under a wrong rule they stop doin
 wrong rules for most things, an eighth roll for every thing by the seventh act, and a second vantage, its place and
 facing given, caught the rest. For a thing that moves, with nothing of its move put in and one read a vantage an act,
 the places need not nest. One record then caught no wrong rule but one that put home behind the vantage, and two
-vantages caught the others on under half to about two thirds of paths in a hundred acts, the rest never. So the rule is
-kept with the record where the thing may move. Where it holds still, which is put in and which no record tells, kept
-places tell most of it (`runs/across-told/check.py`; `runs/across-moving/check.py`).
+vantages caught the others on under half to about two thirds of paths in a hundred acts, and the rest not in that time.
+So the rule is kept with the record where the thing may move. Where it holds still, which is put in and which no record
+tells, kept places tell most of it (`runs/across-told/check.py`; `runs/across-moving/check.py`).
 
 Where it is not told, what set the place across has to be kept with the record if the record is to place a direction:
 the same record under two rules is two places. In this it is like the orientation (§5; R1771). What a rule does change
@@ -4724,11 +4724,11 @@ Descartes's 4π (R1522). A regular sphere is the record of one mechanism repeate
 
 **Turns of space by their half-slopes** (R1486; RGC). g = n̂·tan(θ/2) (Rodrigues 1840; Gibbs 1901); composition
 R(g₂)R(g₁) = R((g₁ + g₂ + g₂ × g₁)/(1 − g₁·g₂)), the plane's tangent addition plus one term, exact in fractions. The two
-orders differ by exactly 2(g₂ × g₁)/(1 − g₁·g₂); a small loop at ε returns turned by 2ε²(g₂ × g₁). Two quarter turns
-give (1, 1, −1) and (1, 1, 1) in the two orders, each a 120° turn, 120° apart (EUL). The horizon is the half turn, where
-the composition fails exactly at g₁·g₂ = 1 and unit quaternions take over (Cayley 1846). In one plane turns commute; in
-two, a loop comes back turned, but where both are half turns about axes square to each other (`runs/rgc/two-orders.py`).
-`book-turns.html` shows the two orders and the loop.
+orders differ by exactly 2(g₂ × g₁)/(1 − g₁·g₂); a small loop, g₁ then g₂ then each undone, returns turned by about 2(g₂
+× g₁). Two quarter turns give (1, 1, −1) and (1, 1, 1) in the two orders, each a 120° turn, 120° apart (EUL). The
+horizon is the half turn, where the composition fails exactly at g₁·g₂ = 1 and unit quaternions take over (Cayley 1846).
+In one plane turns commute; in two, a loop comes back turned, but where both are half turns about axes square to each
+other (`runs/rgc/two-orders.py`). `book-turns.html` shows the two orders and the loop.
 
 **Three loops.** A turn and a scaling close. Two turns leave cos(Θ/2) = 1 − 2·sin²(α/2)·sin²(β/2)·sin²φ, about αβ·sin φ
 (1.741° at 10° and 10°, against 1.745°), bounded. A turn and an unequal stretch, B = cA, leave cosh ζ = 1 +
@@ -4821,29 +4821,30 @@ three, one and a bit; in the plane two, one, one and a bit.
 There is no more of this kind. Two vantages in space, standing apart, in no special place and turned anyhow, reading the
 same five things or more, leave exactly seven numbers free, and more vantages or more things leave the same seven. In
 the plane it takes three vantages to come down to four. The count is classical, bundle adjustment's (Triggs et al.
-2000). So everything a record never tells is of the whole, and how things stand to each other is told by more reads, as
-finely as their slots go, so long as they are reads of the same things (§5; R1771). One vantage leaves each thing's
-distance free, and so do two at one place. In space a second standing apart gives them, in thumbs (§9); in the plane a
-third does, or the second where each reads the other. Reads, from one home or many, tell how many facings there are,
-which no one read can: n facings take at least n reads, told only as finely as their quantization loss allows (§2;
-R1764, R1807).
+2000). So everything a record never tells is of the whole, and how things stand to each other is told by more reads
+kept, as finely as their slots go, so long as they are reads of the same things (§5; R1771). One vantage leaves each
+thing's distance free, and so do two at one place. In space a second standing apart gives them, in thumbs (§9); in the
+plane a third does, or the second where each reads the other. Kept reads, from one home or many, tell how many facings
+there are, which no one read can: n facings take at least n reads, told only as finely as their quantization loss allows
+(§2; R1764, R1807).
 
 A record needs its key as well. One record under two keys is two places, so the key is kept with it: K, since one act at
 K = 4 keeps the very slot that two acts at K = 2 toward the same place keep; which way the next read is taken, with K
 free its first K and its ratio, since a record read by another way loses its thing, and with the paint free the handover
-makes every record (§5; R1896, R1903); the rule for the place across (§10; R1783); and which thing in one record is
-which in another (R1708). What the thing is, how much there is, a strength by itself and how long the acts took are no
-record's to tell, being the paint's or an amount (R1705, R1675, R1709). That the first kind is complete is shown. The
-key is complete for a thing that holds still on a pair's ring, by sorting every input of an act. It is complete too for
-one record of a thing that moves, read by the first page's write: the record and its key place the thing at every act,
-and how it moves is the paint. Which acts of two records go together is told by three vantages in the plane or two in
-space, as finely as the places go; with two in the plane it is kept with the records. With K held the key holds what
-fits the step, the most the thing can move or the two shares that can stand in for it (§5, "What could fit the step"):
-the record is not read without it and none tells it. So with K free nothing of the move is kept, and with K held that
-much is; the shares have no size, so they read a thing of any speed. The sorting is a reading, not searched for.
-**Checked** (`runs/untold/check.py`; `plans/untold.md`; `runs/key-complete/check.py`; `plans/key-complete.md`;
-`runs/key-moving/check.py`; `plans/key-moving.md`; `runs/key-held/check.py`; `plans/key-held.md`;
-`runs/key-shares/check.py`; `plans/key-shares.md`).
+makes every record (§5; R1896, R1903); the rule for the place across, where no record tells it: under the handover, and
+for a thing that moves, while for one that holds still, read by the first page's write, kept places tell most of it
+(§10; R1783, R1919, R1922); and which thing in one record is which in another (R1708). What the thing is, how much there
+is, a strength by itself and how long the acts took are no record's to tell, being the paint's or an amount (R1705,
+R1675, R1709). That the first kind is complete is shown. The key is complete for a thing that holds still on a pair's
+ring, by sorting every input of an act. It is complete too for one record of a thing that moves, read by the first
+page's write: the record and its key place the thing at every act, and how it moves is the paint. Which acts of two
+records go together is told by three vantages in the plane or two in space, as finely as the places go; with two in the
+plane it is kept with the records. With K held the key holds what fits the step, the most the thing can move or the two
+shares that can stand in for it (§5, "What could fit the step"): the record is not read without it and none tells it. So
+with K free nothing of the move is kept, and with K held that much is; the shares have no size, so they read a thing of
+any speed. The sorting is a reading, not searched for. **Checked** (`runs/untold/check.py`; `plans/untold.md`;
+`runs/key-complete/check.py`; `plans/key-complete.md`; `runs/key-moving/check.py`; `plans/key-moving.md`;
+`runs/key-held/check.py`; `plans/key-held.md`; `runs/key-shares/check.py`; `plans/key-shares.md`).
 
 **What no record tells about time** (R1788). A record has an order. Each act begins from what the ones before it kept,
 by a move of home or by the handover (§5; R1831, R1882), so which came first is told. How far apart the acts were is
@@ -4958,11 +4959,11 @@ ratio is read geometry's, halving a turn, (√(1 + s²) − 1)/s, the dual vanta
 square roots only (Wantzel 1837). A transcendental is reached as a value only through a limit, though it may have a
 finite exact definition (tan 1, Ω = 2·arctan 1); a read meets tan 1 whole and does not make it.
 
-Ω completes the relation space: Ω/2 = 1 − 1/3 + 1/5 − … (Madhava, Gregory, Leibniz); Machin's 1/5 composed four times
-by ⊕ is 120/119, taken back by 1/239 to exactly 1, the corner, rational; Viète's 1/Ω is a product of nested roots. e
-completes the scale: a read reads one in eight as a ratio; ln 2 is a series. Three grades: free, a square root, a
-limit. Counted, Ω comes as fractions (11/7, 355/226); Niven (1956): the rational shares with rational angles are 0, ½
-and 1 only.
+Ω completes the relation space: Ω/2 = 1 − 1/3 + 1/5 − … (Madhava, Gregory, Leibniz); Machin's 1/5 composed four times by
+⊕ is 120/119, taken back by 1/239 to exactly 1, the corner, rational; Viète's 1/Ω is a product of nested roots. e
+completes the scale: a read reads one in eight as a ratio; ln 2 is a series. Three grades: free, a square root, a limit.
+Counted, Ω comes as fractions (11/7, 355/226); Niven (1956): the rational slopes at rational angles are 0 and 1 only,
+and the horizon.
 
 **Euler's formula as a count of reads** (ELM). n reads [1 : θ/n] composed by ⊕ give (1 + iθ/n)ⁿ, exact at every n and
 rational when θ/n is, tending to e^(iθ). At finite n the turn falls short by θ − n·arctan(θ/n), about θ³/(3n²), and the

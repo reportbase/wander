@@ -8,6 +8,13 @@ calculation (`runs/section-10-11-cold/check.py`, its parts named in brackets). L
 Two points are for Tom to settle, with wordings drafted. Four are repairs. Nothing in the paper was changed by the
 reading.
 
+## What was done
+
+The same day (Tom: "Repair and record"). T1's and T2's wordings are recorded as R1922 and stand in the paper; T2's has
+", while for one that holds still" in place of the drafted semicolon, so as to sit in §11's list, and C11.3 takes the
+same. The four repairs are made as written. The rest of this page is as it was written before that, and its line numbers
+are the old ones.
+
 ## For Tom to settle (2)
 
 **T1. "The rest never"** (R1919; 4608). The R1919 paragraph says of a moving thing that two vantages caught the wrong
