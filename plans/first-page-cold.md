@@ -5,8 +5,8 @@ read the first page cold"). *Reads and Writes*, "The model on one page", as it s
 parts of it had been cut that day, from about 7,100 words to 6,000. A Claude that had no part in the work was given
 the page alone. It was not wholly cold: this repository's CLAUDE.md was loaded with it, so a fresher reader may
 stumble more. I read the page too, and wrote my list before I saw the other. Each point was then checked in the paper,
-and against the page as it was before the cuts (5dee0c46). Line numbers are the paper's as it stood. Nothing is
-changed yet.
+and against the page as it was before the cuts (5dee0c46). Line numbers are the paper's as it stood. Nothing was
+changed then.
 
 **What holds.** No result falls and no premise is touched. The other reader checked by calculation the loss at K = 2
 and how it falls, K doubling for a still thing, the tenth for a moving one, and the correlated normals of row 218, and
@@ -73,3 +73,9 @@ that it is put in, and it belongs to the second. That a thing with a size is its
 the first says which sense is meant, the second what a write is. "Places alike not weighed alike" and "Places not all
 alike" (220, 226) are two things, and each row says which. "More than two facings" (243): a facing is explained at
 195, and its section says the rest.
+
+## Made
+
+27 December 2026, the same day (Tom: "yes, make the repairs and put in the three wordings"). All 24 repairs and the
+three wordings are on the first page, which is about 6,300 words. Repair 4 has its first sentence only, the second
+being its reason. The bit of T1 is on the state page too.
