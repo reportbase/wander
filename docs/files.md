@@ -102,6 +102,15 @@ patches: a pair, three members by which way they lean, and three at once. New fo
 `runs/k-for-three/check.py`: a read to each pair leaves (K² + 1)/2 kinds of place for an odd K and as many for the even K
 after it, never over 24 of a kind, with slivers where three edges all but meet. No ruling, and nothing in the paper changed.
 
+*`two-dials.html`, two dials (27 Dec 2026, Tom, asked whether to build two dials that show the cycle multiplying where
+packaging only adds: "yes").* `plans/claim-demos.md`, section 28; §15b's "Packaging adds and the cycle multiplies",
+C6a.3 (R1795). A big wheel with K₁K₂ places and a hand, and a chain to small wheels with dials of K₁ and K₂. `how` is
+`free`, in no order, or `order`, one inside the other; `folds` is how often each dial goes round to the big wheel's
+once, `read` a dial's place off its own hand, `kept` the same counted off, and `fits` the places of the big ring that
+leave the dials as they are. Under it the ring laid straight, a table of the first's places by the second's, a package
+of the same two counts with one row alone opened, and every two counts from 2 to 9. `?k1=&k2=` 2 to 9, `?read=inside`,
+`?kept=one` or `two`, `?at=` a place, `?go=0`. `window.__dials`. No text on it.
+
 *`round-three.html`, round three scales (27 Dec 2026, Tom: "the demos are really useful.   let's create more for the
 complicated claims of the paper.").* `plans/claim-demos.md`, section 25; §2's "Closing agrees", C2.3. One of three pages
 made together for claims that had none. Three scales are the sides of a triangle, each with a pivot `x` of the way along

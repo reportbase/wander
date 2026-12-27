@@ -6737,7 +6737,8 @@ two, each of the next fold. The cost of laying the edges exactly splits the same
 powers' costs. A read is still one act (R1780): in no order means across acts taken in any order, never at once. Checked
 exactly in pairs, the slot counted as crossings (§5, "What crosses the join"), with no angle: 400 relations, K = 2 to
 60, every factoring (`runs/prime-share/packaging.py`). This is classical (the Chinese remainder theorem; Gauss 1801);
-the reading is the series'.
+the reading is the series'. `two-dials.html` shows both: two dials on a chain whose places tell a third, in no order or
+one inside the other, beside a package opened in one of its members alone.
 
 *A prime needs no number either.* On a row it is a place no shorter ring lands on (§5, "The tie"; R1715). By itself it
 is a ring of places on which every turning other than none takes one place through every place, so fruit of several
@@ -7290,7 +7291,8 @@ Pages that show what the paper says, with no text of their own: *A relation spac
 capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-chord.html`), for §1 to §3 and §6;
 `apex.html` for §1, `members.html`, `round-three.html`, `nexus-home.html` and `places-for-three.html` for §2;
 `compare.html` and `tipping.html` for §4 and §5a; `join.html`, `sieve.html`, `reels.html` and `which-way-round.html` for
-§5; `any-centre.html` for §3; `plank.html` and `plate.html` for §5a; `tune-by-order.html` for §11.
+§5; `any-centre.html` for §3; `plank.html` and `plate.html` for §5a; `tune-by-order.html` for §11; `two-dials.html` for
+§15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and
