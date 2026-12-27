@@ -1,5 +1,5 @@
 *How far a home is from the nexus (27 Dec 2026, Tom, asked whether to add essay 72's two facts to section 2 and correct
-its line on the cost: "yes").* `papers/reads-and-writes.md` §2, a new passage of that name, claim C2.46, and "A read
+its line on the cost: "yes").* `papers/reads-and-writes.md` §2, a new passage of that name, claim C2.47, and "A read
 whose home is the nexus" put right, C2.43: with the names not given, the same half of the answers is left from a as from
 the nexus at an even K, so a home there costs nothing more. Section 11 of `runs/nexus-facts/check.py`. No ruling.
 
@@ -16,7 +16,8 @@ places should have a read between them: "yes, look for a reason for the read bet
 not hang on how much of a there is. Hold b : c and let a run, and that is a read out of a; every other place has one b : c,
 so a has one read with it and no more (exact). Nothing marks a as the only home, so any two places have one, and where no
 place is preferred it is enough to ask the clause of one home. For reads out of a, b and c it gives that they cross without
-a jump too. A reason and no proof, and no premise is saved. A wording is offered, no ruling; the paper is unchanged.
+a jump too. A reason and no proof, and no premise is saved. R1907 (27 Dec 2026), in §2, "Why any two places should have a
+read between them", C2.46.
 
 *`plans/why-a-third.md`, `runs/why-a-third/check.py` (27 Dec 2026, Tom, asked whether to look for a reason why a third
 should be possible: "yes, look for a reason for the third"):* why the other thing put in for the read should hold. Because a

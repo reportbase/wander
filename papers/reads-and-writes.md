@@ -950,6 +950,28 @@ close is needed: a flat stage with a bite taken out of it has open reads, and pl
 between them. It is a clause made smaller and not one saved, so the first page keeps its plain words. Argued; two web
 searches did not find it stated (`plans/near-places.md`, `runs/near-places/check.py`).
 
+*Why any two places should have a read between them* (R1907). Because how b and c stand does not hang on how much of a
+there is. Take home at a. A place is one way a, b and c stand, so every other place has one b : c. Hold that as it is
+and let a run through every value: that is a read out of a, and it goes through the place. There is one such read for
+each b : c, so a has one read with every other place and never two (exact). Both halves of the clause come at once.
+The ring of rings above fails here: from a home most of its places have no b : c, and are not ways that a, b and c
+stand. And two opposite places of a ball have the same a : b : c, so they are one place.
+
+That is said from a, b and c. Nothing marks them as the only homes, a and b having no size (R1904). Where no place is
+preferred, moves that take reads to reads carry any place to any other, and what a has every place has. So there it is
+enough to ask the clause of one home. Without that it is not enough: let the only reads be those out of a, b and c,
+and each of the three has a read with every place, while most other places have none between them. The K places by
+themselves bring more such homes, since a step takes a to the next place along, reads and all. In the ordinary
+relation space at K = 2 they are 3, 9, 21, 45 and on, as near as one likes to any place. That they reach every home
+with nothing else said is not shown.
+
+It gives a part of how reads cross as well. A place is told by b : c and c : a together, so a read out of a and a read
+out of b, other than the one that joins the two, cross in one place, and near reads cross near by. For two homes that
+stand to each other in some other way that is not shown, and stays put in. It is a reason and no proof. That to hold b
+: c and let a run *is* a read is what it rests on, and that is held. It is R1741's two conditions met from another
+side, with nothing said of shares, and no premise is saved. Argued; not searched for (`plans/why-one-read.md`,
+`runs/why-one-read/check.py`).
+
 *Crossing names the ratios* (R1829). That reads crossing name the ratios need not be put in. Not every continuous
 plane of reads is of that kind, but by a theorem of Salzmann's (1962, 4.3) one is, if its moves carry any place to
 any other. So it has to be shown, with no use of the ratios, that they do. This passage shows it, and so do "The K
@@ -1249,9 +1271,10 @@ It is a reason and no proof. A pair alone can also name its places by counting s
 and no third, but it makes a and b two lots of one stuff, which they are not (§1), and carried on right round it does
 not come home. So crossing is not the one way with no size: of the ways looked at it alone keeps a and b different and
 comes home. And it is a reason for a pair's ratio only. That any two places have a read between them, and that reads
-join and cross without a jump, stay put in. It is the reason the K places have as well: with no size nothing marks a
-place, so places are alike, and there is no size to divide by, so ratios are told by crossing. No premise is saved.
-Argued; not searched for (`plans/why-a-third.md`, `runs/why-a-third/check.py`).
+join and cross without a jump, stay put in, with a reason of their own ("Why any two places should have a read between
+them", above). It is the reason the K places have as well: with no size nothing marks a place, so places are alike,
+and there is no size to divide by, so ratios are told by crossing. No premise is saved. Argued; not searched for
+(`plans/why-a-third.md`, `runs/why-a-third/check.py`).
 
 **One function, two uses.** The classical Cauchy is the baseline: every fact and number here agrees with it, and a
 statement that did not would be a fault (R1699). Classical statistics takes the Cauchy as a write, the law of a record:
