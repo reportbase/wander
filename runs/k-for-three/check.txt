@@ -67,3 +67,22 @@
    (1, 1, 5) : b/a, c/b, a/c 1 5 1/5 multiply to 1 ; handed over 0 12/5 -12/5 multiply to 0
    (3, 5, 7) : b/a, c/b, a/c 5/3 7/5 3/7 multiply to 1 ; handed over 8/15 12/35 -20/21 multiply to -128/735
    three relations of three members multiply to 1; handed over they do not, so they are no longer three members standing together
+
+8. Kinds of place, one read to each pair at K, kept together: places met from one another by renaming a, b and c and by the sides
+   K  in the whole  kinds  (k² + 1)/2  most of one kind  two at random alike  largest over smallest  largest over the even share  nearest miss: slopes multiply to
+   1            4       1           1                 4                1.000                      1                        1.000  
+   2           24       1           1                24                1.000                      1                        1.000  
+   3           76       5           5                24                0.252                 7.7821                        2.092                     1.732051 
+   4          120       5           5                24                0.200                  2.788                        1.668                     2.414214 
+   5          244      13          13                24                0.087                 16.096                        2.516                     1.376382 
+   6          312      13          13                24                0.077                 18.297                        2.086                     1.244017 
+   7          508      25          25                24                0.044                 3499.6                        2.726                     1.016082 
+   8          600      25          25                24                0.040                 64.162                        2.343                     1.077856 
+   9          868      41          41                24                0.026                 47.168                        2.851                     1.091911 
+  10          984      41          41                24                0.024                 381.45                        2.514                     1.035992 
+  11         1324      61          61                24                0.017              1.489e+06                        2.933                     1.000453 
+  12         1464      61          61                24                0.016                 352.57                        2.636                     1.019815 
+  16         2712     113         113                24                0.009                 1151.9                        2.796                     1.007984 
+  24         6360     265         265                24                0.004                  13932                        2.965                     1.002295 
+   k is K or, for an even K, one less.  A renaming round keeps the middle place and a swap the K places its line goes through, for an odd K; for an even K
+   those lines are edges and none is kept.  So of six ways to rename, the kinds are (3K² - 3K + 1 + 3K + 2)/6 and (3K² - 6K + 6)/6, given the counts above.
