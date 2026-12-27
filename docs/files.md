@@ -7,6 +7,11 @@ weight said of endless rows of slots, rules out every gapped space that a rule c
 standard words (Hilbert's completeness, 1900). A reason and no proof, no premise saved. A wording is offered and the
 paper is unchanged.
 
+*`plans/open-cells.md` (27 Dec 2026, Tom, asked whether to go through the open cells of the first page's table: "ok").
+The 31 rows sorted: 13 with nothing open, 2 of mathematics, 16 of the world or physics. Three are picked: one write
+for a K that has a most, the weight as a count of places, and a cell the paper already has a case for. Two quick
+trials, no runs; the paper is unchanged.*
+
 *`plans/first-page-cold.md` (27 Dec 2026, Tom, asked whether to have a Claude that had not seen the work read the
 shortened first page: "yes, read the first page cold"). The first page of *Reads and Writes* after that day's cuts,
 read by that Claude and by me, apart. No result falls. Three points for Tom, each with a wording (which of two places
