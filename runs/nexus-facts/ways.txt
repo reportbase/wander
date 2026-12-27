@@ -1,0 +1,7 @@
+straight there             rests at 2.000000 : 6.000000 : 4.000000  tilted 11.0  turned 0.2
+by a                       rests at 2.000000 : 6.000000 : 4.000000  tilted 11.1  turned -0.4
+by c                       rests at 2.000000 : 6.000000 : 4.000000  tilted 11.7  turned 1.7
+once round, a b c          rests at 2.000000 : 6.000000 : 4.000000  tilted 12.7  turned -3.9
+once round, c b a          rests at 2.000000 : 6.000000 : 4.000000  tilted 11.5  turned 5.3
+three times round, a b c   rests at 2.000000 : 6.000000 : 4.000000  tilted 12.7  turned -20.4
+three times round, c b a   rests at 2.000000 : 6.000000 : 4.000000  tilted 11.2  turned 21.8

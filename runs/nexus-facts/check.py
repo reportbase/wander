@@ -132,3 +132,11 @@ ok = [n for n in range(2, 10001) if abs(F(2, n) - 1) in (F(0), F(1, 2), F(1))]
 print('   n up to 10,000:', ok, '; n = 2 half way (every even K), n = 4 two thirds of the way (K = 3, 6, 9, ...),',
       'and no other at any K')
 for n in (2, 3, 4, 5): print('     n =', n, ': slope sqrt(%d),' % (n - 1), round(atan(sqrt(n - 1)) / (pi / 2), 6), 'of the way')
+print('9. What the plate can tell of its own faults (made for essay 70)')
+f_ = sp.symbols('f', positive=True); part = lambda *v: [q / sum(v) for q in v]
+once = part(f_ * A3, B3, C3)                # f times too hard: move every weight round one corner, and count the shares back
+for name, moved in (('on whatever stands at one corner', part(f_ * C3, A3, B3)), ('on a itself, wherever it stands', part(C3, f_ * A3, B3))):
+    off = [sp.simplify(p - q) for p, q in zip(once, (moved[1], moved[2], moved[0]))]
+    print('   acting f times as hard', name, ': the weights moved round one corner give the same shares:',
+          'at any f' if all(o == 0 for o in off) else 'only at f = ' + str(sp.solve(off, f_)[0][0]),
+          '; and all three ten times as large, at any f')
