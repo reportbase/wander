@@ -2252,6 +2252,14 @@ with too few bars lit and with too many, apart after a short wait and together a
 how many looks must fail together. C4.21 has its check, `runs/pob/heater.py`. No ruling is made and no premise is
 moved.*
 
+*27 December 2026, the same day: R1919 (Tom: "Look at the place across", "Write the plan", "Run the check", "Plan the
+moving case", "Run the check", "Draft the wording", then "Rule and record"). §10's "What sets the place across" said no
+record can tell what set the place across; that is the handover's. A new paragraph says that by the first page's write a
+still thing's kept places nest, so one record tells most of the rule and a second vantage the rest, and that for a
+moving thing neither does reliably, so there the rule is kept with the record. The section's first sentence and the next
+paragraph's are narrowed to match, and its checks gain `runs/across-told/check.py` and `runs/across-moving/check.py`.
+C10.6 changed; the Closing's open question and the state page's limit are narrowed. No premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

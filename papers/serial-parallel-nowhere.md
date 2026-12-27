@@ -10645,6 +10645,20 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1919** (27 Dec 2026; Tom: "Look at the place across", "Write the plan", "Run the check", "Plan the moving case",
+  "Run the check", "Draft the wording", then "Rule and record"). **That no record tells the rule for the place across is
+  the handover's. By the first page's write a still thing's kept places nest, so one record tells most of the rule and a
+  second vantage, its place and facing given, the rest. A moving thing's need not, and one record or two vantages leave
+  the rule open on many paths, so there it is kept with the record. That the thing holds still is put in. Never say a
+  record tells the rule without saying the thing holds still, nor that two vantages tell it for a thing that moves.**
+  Refines R1783, whose "no record can tell what set it" was found under the handover; on R1903, R1905 and R1910. In
+  space with two vantages whose places and facings were given: for a still thing one record caught most wrong rules for
+  most things (an eighth roll for all by act 7, one radian for 0.80, a roll from outside for 0.93, never rolled for all
+  by act 5) and a second vantage the rest; for a moving thing, with nothing of the move put in, one record caught none
+  of three wrong rules and two vantages caught them on 0.43 to 0.68 of paths in a hundred acts, a fourth reading, never
+  rolled, putting home behind the vantage. Three predictions of the moving case and one of the still case were killed,
+  and are recorded so. Made-up places and moves, never evidence about the world. No premise moves; no new number
+  (R1698). `plans/across-told.md`, `runs/across-told/check.py`; `plans/across-moving.md`, `runs/across-moving/check.py`.
 - **R1918** (27 Dec 2026; Tom: "yes, read section 2 cold"; asked whether to settle both points of the cold reading as
   worded, put the six passages together and make the 18 repairs: "yes, settle both and make the 18 repairs"). **What
   is put in for the read can be said in one sentence and five things beside it. How a, b and c stand is how much there
@@ -14834,20 +14848,21 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   for one that moves two things keep one place at each act, neither with places that narrow. Thirty repairs are listed
   and none made.
 - **Is the rule for the place across told for a thing that moves** (27 Dec 2026; Tom: "Plan the moving case", then "Run
-  the check"; `plans/across-moving.md`, `runs/across-moving/check.py`; no ruling yet). The still case's set-up with the
-  thing moving and nothing of the move put in. Three wrong rules were never caught by one record and were caught by two
-  vantages on only 0.43 to 0.68 of paths in a hundred acts, where at least 0.95 was foretold; a fourth, never rolled,
-  put home behind the vantage and one record caught it, where none was foretold. So for a moving thing, one read a
-  vantage an act, the rule is kept with the record, as R1783 and R1903 have it; for a still thing two vantages told it.
-  Made-up places and moves, never evidence about the world.
+  the check"; `plans/across-moving.md`, `runs/across-moving/check.py`; ruled as R1919, and *Reads and Writes* §10 says
+  so). The still case's set-up with the thing moving and nothing of the move put in. Three wrong rules were never caught
+  by one record and were caught by two vantages on only 0.43 to 0.68 of paths in a hundred acts, where at least 0.95 was
+  foretold; a fourth, never rolled, put home behind the vantage and one record caught it, where none was foretold. So
+  for a moving thing, one read a vantage an act, the rule is kept with the record, as R1783 and R1903 have it; for a
+  still thing two vantages told it. Made-up places and moves, never evidence about the world.
 - **Is the rule for the place across told by a second vantage** (27 Dec 2026; Tom: "Look at the place across", "Write
-  the plan", then "Run the check"; `plans/across-told.md`, `runs/across-told/check.py`; no ruling yet). R1783 says no
-  record tells which rule set the place across, so it is kept with the record (R1903). In space, with two vantages whose
-  places and facings were given and a thing that holds still read by the first page's write, a wrong rule was caught for
-  every thing and the right one never. One prediction was killed: a record read as never rolled was caught first, not
-  least. And one record by itself caught most wrong rules, because that write's kept places nest for a still thing;
-  R1783's records were the handover's, which fit every rule. A moving thing's record, and the handover, are argued to
-  leave every rule open, and were not run. Made-up places, never evidence about the world.
+  the plan", then "Run the check"; `plans/across-told.md`, `runs/across-told/check.py`; ruled as R1919, and *Reads and
+  Writes* §10 says so). R1783 says no record tells which rule set the place across, so it is kept with the record
+  (R1903). In space, with two vantages whose places and facings were given and a thing that holds still read by the
+  first page's write, a wrong rule was caught for every thing and the right one never. One prediction was killed: a
+  record read as never rolled was caught first, not least. And one record by itself caught most wrong rules, because
+  that write's kept places nest for a still thing; R1783's records were the handover's, which fit every rule. A moving
+  thing's record, and the handover, are argued to leave every rule open, and were not run. Made-up places, never
+  evidence about the world.
 - **Do the two shares go in the key** (27 Dec 2026; Tom: "Plan the two shares", then "yes" to the run, "Draft the
   ruling" and "Rule and record"; `plans/key-shares.md`, `runs/key-shares/check.py`; ruled as R1913, and *Reads and
   Writes* §11 says so). R1909 put m in the key for the move with K held; R1852 says two shares can stand in for m. Read

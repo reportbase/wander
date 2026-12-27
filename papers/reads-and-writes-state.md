@@ -121,7 +121,9 @@ Each was looked for and is kept as a limit, not closed.
   world has none (R1877).
 - Which way round a read runs, one of the two things its orientation says (R1897), is no fact by itself, only same or
   opposite against another (R1771).
-- What sets which place lies across is in neither the relation space nor the record (R1783).
+- What sets which place lies across is not in the relation space, and for a thing that moves, or under the handover, not
+  in the record either; for a thing that holds still, read by the first page's write, kept places tell most of it
+  (R1783, R1919).
 - The primes: 3 on the line, the half points at eight, which K a read uses, a read telling a three-member turn apart,
   the laws that do not commute (R1800).
 - K's routes check consistency and give no number (R1802); a K named before its data predicts only by two routes

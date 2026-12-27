@@ -4572,19 +4572,29 @@ So the ring of reads is all there at once in the relation space, and a vantage h
 what one act holds is put in, and which place lies across in a given act is taken up next. The pieces are classical;
 the reading was not searched for. **Checked** (`runs/sharing-k/check.py`; `plans/sharing-k.md`).
 
-*What sets the place across.* Nothing in relation space does, and no record can tell what did (R1783). Relating, the
-exchange, the handover and reading back past the horizon all leave the third member's share as it was, so only a roll
-about home can bring another place across. The kept slot could set the roll: slot j can point at the place across j/K
-of the way round. But nothing says it must. After an act the next place is even over the whole, so any rule that does
-not look at the paint gives the same log₂ K bits and the same records; eight rules, ten acts each on a million places,
-could not be told apart. A rule that turns the place across to where the thing lies shows at once, near being kept for
-0.293 of the weight and not half. The first page puts no rule in: its write holds on any line, and its numbers are for
-the same one, which is no roll at all (R1910).
+*What sets the place across.* Nothing in relation space does, and under the handover no record can tell what did
+(R1783). Relating, the exchange, the handover and reading back past the horizon all leave the third member's share as it
+was, so only a roll about home can bring another place across. The kept slot could set the roll: slot j can point at the
+place across j/K of the way round. But nothing says it must. After an act the next place is even over the whole, so any
+rule that does not look at the paint gives the same log₂ K bits and the same records; eight rules, ten acts each on a
+million places, could not be told apart. A rule that turns the place across to where the thing lies shows at once, near
+being kept for 0.293 of the weight and not half. The first page puts no rule in: its write holds on any line, and its
+numbers are for the same one, which is no roll at all (R1910).
 
-So what set the place across is not in the record, and has to be kept with it if the record is to place a direction: the
-same record under two rules is two places. In this it is like the orientation (§5; R1771). What a rule does change is
-how the narrowing divides between a direction's two ways. Never rolled, one way gets none of it. At K = 2 a quarter roll
-every act, which puts the axis across, gives the narrower way 0.491 of it, nearly the even half and the most of the
+That no record tells the rule is the handover's, which lays the kept place over the whole again, so that every record
+fits every rule (R1919). By the first page's write it holds only for a thing that moves. For a thing that holds still
+each kept place lies inside the last, and read under a wrong rule they stop doing so: in space one record caught most
+wrong rules for most things, an eighth roll for every thing by the seventh act, and a second vantage, its place and
+facing given, caught the rest. For a thing that moves, with nothing of its move put in and one read a vantage an act,
+the places need not nest. One record then caught no wrong rule but one that put home behind the vantage, and two
+vantages caught the others on under half to about two thirds of paths in a hundred acts, the rest never. So the rule is
+kept with the record where the thing may move. Where it holds still, which is put in and which no record tells, kept
+places tell most of it (`runs/across-told/check.py`; `runs/across-moving/check.py`).
+
+Where it is not told, what set the place across has to be kept with the record if the record is to place a direction:
+the same record under two rules is two places. In this it is like the orientation (§5; R1771). What a rule does change
+is how the narrowing divides between a direction's two ways. Never rolled, one way gets none of it. At K = 2 a quarter
+roll every act, which puts the axis across, gives the narrower way 0.491 of it, nearly the even half and the most of the
 fixed rolls tried; rolled at random from outside it gets 0.376. That makes the quarter roll the best of those tried for
 placing a direction, the two thumbs crossed taken in turn, and not a thing the read asks for. Where a thing spins about
 home, the roll from one act to the next is its spin times the wait between them. Even waits make it a fixed roll, and
@@ -4597,7 +4607,8 @@ the record, turning in step with the acts: a scanning radar's reference, a spinn
 crystal grown about a screw dislocation turns each layer from the last by a set small part, and it is no cycle: no place
 is kept (`runs/what-rolls/spin.py`; seven searches, summaries only). The pieces are classical; the reading was not
 searched for. **Checked** (`runs/place-across/check.py`; `plans/place-across.md`; `runs/what-rolls/spin.py`;
-`plans/what-rolls.md`; `runs/beat-across/beat.py`; `plans/beat-across.md`).
+`plans/what-rolls.md`; `runs/beat-across/beat.py`; `plans/beat-across.md`; `runs/across-told/check.py`;
+`plans/across-told.md`; `runs/across-moving/check.py`; `plans/across-moving.md`).
 
 *The first page's write on a line that turns* (R1910). That write takes its places from home's last step. A thing off
 the line looks still along it, so home's step could shrink, and the places narrow, while home is far off the other
@@ -7269,8 +7280,9 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
 - *What gives the beat.* The cycle has no tick (§4; R1877) and the write asks for none: a beat is wanted for rests alone,
   and need not be even (§5, "What a beat is for"; R1866). What in the world would be that beat is not known. What makes
   acts even, where they are, is a part that comes back or many meetings counted, and nothing in a cycle (§11; R1788).
-- *What sets which place lies across* from one act to the next, for a thing in the world. It is in neither the
-  relation space nor the record (§10; R1739, R1783).
+- *What sets which place lies across* from one act to the next, for a thing in the world. It is not in the relation
+  space, and for a thing that moves not in the record either; for one that holds still, read by the first page's write,
+  kept places tell most of it (§10; R1739, R1783, R1919).
 - *Which laws of the world are not the same in a mirror.* Two reads are told how they face by a paint, or a law of
   paint, that is not the same in a mirror, and by nothing in a cycle (§5; R1744, R1770, R1771, R1773). Which laws are
   so is physics' question, and is not worked.
