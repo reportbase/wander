@@ -1847,3 +1847,7 @@ keeps its row in §1's table, §2's "Which pairs a third could join" and §15's 
 *27 December 2026, later still: the swing is out of §1 (Tom: "remove the swing from section 1's table too"): its row in
 the table, and "a swing's phase" among what a direction is a direction of. §2 "Which pairs a third could join" says
 what the row said, which end is which and that each is a part of its greatest. No claim is changed.*
+
+*27 December 2026, and last: the swing is off the first page (Tom: "remove the swing from the first page's table too").
+The rows "No third possible" and "No mixture" say that there is such a pair, and point to §2's "Which pairs a third
+could join" for it, where the swing is worked. What each row says is left, and how sure, is as it was.*
