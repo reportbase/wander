@@ -10645,6 +10645,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1913** (27 Dec 2026; Tom: "Plan the two shares", "yes" to the run, "Draft the ruling", then "Rule and record";
+  drafted as R1912, which was taken meanwhile). **With K held, what goes in the key in place of the most the thing can
+  move is whatever the write puts in to fit its step: m, or the two shares by which the step grows when the side kept
+  repeats and shrinks when it turns. Read with the right shares home is the writer's at every read; with one share wrong
+  the step drifts from it a little every read and home is lost. The handover makes every record, so no record tells the
+  shares. They have no size, so one pair reads a thing of any speed, where m has to be at least the move. Which is put
+  in is the write's choice; either way it is kept with the record. Never say the shares are told, nor that either is the
+  thing's.** Refines R1909, which put m in the key; on R1852, whose two shares stand in for m, and R1903. Read with the
+  right shares home was the writer's at every read; with one share wrong the step drifted about ±0.06 a read on the log
+  and home was lost; the handover makes every record of sides (exact); one pair of shares followed things of three
+  speeds at 1.44 moves. Checked on a line with a bell's moves, not on the pair's ring. Made-up places and moves, never
+  evidence about the world. No premise moves; no new number (R1698). `plans/key-shares.md`, `runs/key-shares/check.py`.
 - **R1912** (27 Dec 2026; Tom, asked whether to add three sentences on a lean to the first page and record the
   condition: "yes, add it and record the ruling"). **Whatever line the next read is along, home cannot run away, by
   moves not told by the ones before, while what a read leaves is under a third of the last step's square, for a
@@ -14566,6 +14578,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The physics paper read cold, its §6.4.2** (27 Dec 2026; Tom, asked whether to read it next: "yes";
+  `plans/physics-cold-5.md`, `runs/physics-cold/fifth.py`; no ruling). *Reads and Writes in Physics* §6.4.2, lines 1245
+  to 1470, checked sentence by sentence by a Claude that had not seen the work and by me: forty-nine repairs. The
+  figures and the runs' verdicts hold. What is wrong is what some are said to show. The double pulsar does not show a
+  payload to be summed as it arrives: the term for the delay belongs to the coordinates, and in the standard
+  post-Newtonian ones the same motion comes out, exactly, with every sum taken at one moment. For a mass at rest
+  Cassini's link chooses the rule from sum to metric and not the paint, which is one in all three. A ball's radius
+  takes one strength inside and one outside. A spin's weight would differ by twice its Newtonian energy from one way to
+  the other. The table's first column mixes one read with one vantage's reads (R1772). The rest is conditions dropped,
+  letters used twice, history in the body, and the same account given in §13.4. Nothing in the paper is changed yet. No
+  premise moves; no new number.
 - **The physics paper's §6.4.1 repaired** (27 Dec 2026; Tom, asked whether to make the repairs and record the wording:
   "yes"; `plans/physics-cold-4.md`, "What was done"; R1908). *Reads and Writes in Physics*, the opening of §6.4 and
   §6.4.1, all forty-one. Newton's present pull adds nothing to the pulsar's period and by itself does not pass, having
@@ -14701,13 +14724,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   R1855 and R1865: the layer that breaks at its middle does all of the write's rule for a thing that holds still, and
   for one that moves two things keep one place at each act, neither with places that narrow. Thirty repairs are listed
   and none made.
-- **Do the two shares go in the key** (27 Dec 2026; Tom: "Plan the two shares", then "yes" to the run;
-  `plans/key-shares.md`, `runs/key-shares/check.py`; no ruling). R1909 put m in the key for the move with K held; R1852
-  says two shares can stand in for m. Read with the right shares home was the writer's at every read; with one wrong the
-  step drifted about ±0.06 a read on the log and home was lost. The handover makes every record of sides, so none tells
-  the shares. One pair of shares followed things of three speeds equally well, where m has to be at least the move. So
-  the key holds m or the two shares, whichever the write puts in. Made-up places and moves, never evidence about the
-  world.
+- **Do the two shares go in the key** (27 Dec 2026; Tom: "Plan the two shares", then "yes" to the run, "Draft the
+  ruling" and "Rule and record"; `plans/key-shares.md`, `runs/key-shares/check.py`; ruled as R1913, and *Reads and
+  Writes* §11 says so). R1909 put m in the key for the move with K held; R1852 says two shares can stand in for m. Read
+  with the right shares home was the writer's at every read; with one wrong the step drifted about ±0.06 a read on the
+  log and home was lost. The handover makes every record of sides, so none tells the shares. One pair of shares followed
+  things of three speeds equally well, where m has to be at least the move. So the key holds m or the two shares,
+  whichever the write puts in. Made-up places and moves, never evidence about the world.
 - **Is the key complete for the move with K held** (27 Dec 2026; Tom: "Plan the held move", then "yes" to the run, "yes"
   to drafting the ruling and "Rule and record"; `plans/key-held.md`, `runs/key-held/check.py`; ruled as R1909, and
   *Reads and Writes* §11 says so). R1905 left the move with K held open. There m, the most the thing can move between

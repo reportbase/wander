@@ -1,0 +1,57 @@
+A. by itself, the thing as likely anywhere: what a read misses in all, counted out, and 1 - sinc^2(pi/2K) (1 - p(1 - cos(pi/K)))^2, next door kept with the chance p
+   K = 2   p = 0, 1/12, 0.2, 0.5:   0.18943 0.18943   0.31890 0.31890   0.48124 0.48124   0.79736 0.79736
+   K = 3   p = 0, 1/12, 0.2, 0.5:   0.08811 0.08811   0.16252 0.16252   0.26137 0.26137   0.48706 0.48706
+   K = 4   p = 0, 1/12, 0.2, 0.5:   0.05036 0.05036   0.09615 0.09615   0.15836 0.15836   0.30814 0.30814
+   K = 8   p = 0, 1/12, 0.2, 0.5:   0.01279 0.01279   0.02527 0.02527   0.04262 0.04262   0.08650 0.08650
+   K = 32  p = 0, 1/12, 0.2, 0.5:   0.00080 0.00080   0.00160 0.00160   0.00273 0.00273   0.00561 0.00561
+   for a small place w: w**2*(12*p + 1)/12  the quantization loss alone: w**2/12
+   R1912, q^2 < 1/(3F^2) - 1/4, said by what is missed: the lean's part over the quantization loss, 12 q^2, under -3 + 4/F**2 ; at F = 1, 3/4, 1/2, 1/4: [1, 37/9, 13, 61]
+   by one photon's law at K = 2 the whole miss is 0.5: kept 8/pi^2 times pi^2/16 = 0.5000; the lean's share by itself misses 0.3831
+B. in the cycle, a bell's moves, mean square 1 along the line (one line) or 1 in all (quarter turns); F the places in home's last steps.
+   the quantization loss w^2/12; the lean's part, q^2 w^2 or its own width squared; the two together; and how far off home is along the line after a read, mean square
+   one line  sharp               F 1.00   loss 0.101   lean 0.000   together 0.101   home off 0.103   step^2 1.22
+   one line  sharp               F 0.75   loss 0.052   lean 0.000   together 0.052   home off 0.052   step^2 1.11
+   one line  sharp               F 0.50   loss 0.022   lean 0.000   together 0.022   home off 0.022   step^2 1.04
+   one line  sharp               F 0.25   loss 0.005   lean 0.000   together 0.005   home off 0.005   step^2 1.01
+   one line  next door, 1 in 20  F 1.00   loss 0.115   lean 0.069   together 0.184   home off 0.187   step^2 1.38
+   one line  next door, 1 in 20  F 0.75   loss 0.055   lean 0.033   together 0.088   home off 0.089   step^2 1.18
+   one line  next door, 1 in 20  F 0.50   loss 0.022   lean 0.013   together 0.036   home off 0.036   step^2 1.07
+   one line  next door, 1 in 20  F 0.25   loss 0.005   lean 0.003   together 0.008   home off 0.008   step^2 1.02
+   one line  next door, 1 in 5   F 1.00   loss 0.189   lean 0.454   together 0.644   home off 0.646   step^2 2.27
+   one line  next door, 1 in 5   F 0.75   loss 0.069   lean 0.166   together 0.235   home off 0.235   step^2 1.47
+   one line  next door, 1 in 5   F 0.50   loss 0.024   lean 0.058   together 0.083   home off 0.083   step^2 1.17
+   one line  next door, 1 in 5   F 0.25   loss 0.005   lean 0.013   together 0.018   home off 0.018   step^2 1.04
+   one line  own width, 1 move   F 1.00   loss 0.296   lean 1.000   together 1.296   home off 1.278   step^2 3.56
+   one line  own width, 1 move   F 0.75   loss 0.155   lean 1.000   together 1.155   home off 1.153   step^2 3.30
+   one line  own width, 1 move   F 0.50   loss 0.065   lean 1.000   together 1.065   home off 1.066   step^2 3.13
+   one line  own width, 1 move   F 0.25   loss 0.016   lean 1.000   together 1.016   home off 1.017   step^2 3.04
+   one line  own width, 3 moves  F 1.00   loss 1.823   lean 9.000   together 10.823   home off 10.504   step^2 21.88
+   one line  own width, 3 moves  F 0.75   loss 0.978   lean 9.000   together 9.978   home off 9.953   step^2 20.86
+   one line  own width, 3 moves  F 0.50   loss 0.414   lean 9.000   together 9.414   home off 9.426   step^2 19.86
+   one line  own width, 3 moves  F 0.25   loss 0.100   lean 9.000   together 9.100   home off 9.105   step^2 19.22
+   quarter   sharp               F 1.00   loss 0.101   lean 0.000   together 0.101   home off 0.104   step^2 1.22
+   quarter   sharp               F 0.75   loss 0.052   lean 0.000   together 0.052   home off 0.052   step^2 1.10
+   quarter   sharp               F 0.50   loss 0.022   lean 0.000   together 0.022   home off 0.022   step^2 1.04
+   quarter   sharp               F 0.25   loss 0.005   lean 0.000   together 0.005   home off 0.005   step^2 1.01
+   quarter   next door, 1 in 20  F 1.00   loss 0.116   lean 0.070   together 0.186   home off 0.189   step^2 1.39
+   quarter   next door, 1 in 20  F 0.75   loss 0.055   lean 0.033   together 0.088   home off 0.088   step^2 1.18
+   quarter   next door, 1 in 20  F 0.50   loss 0.022   lean 0.013   together 0.036   home off 0.036   step^2 1.07
+   quarter   next door, 1 in 20  F 0.25   loss 0.005   lean 0.003   together 0.008   home off 0.008   step^2 1.02
+   quarter   next door, 1 in 5   F 1.00   loss 0.203   lean 0.487   together 0.690   home off 0.699   step^2 2.44
+   quarter   next door, 1 in 5   F 0.75   loss 0.069   lean 0.166   together 0.235   home off 0.235   step^2 1.47
+   quarter   next door, 1 in 5   F 0.50   loss 0.024   lean 0.058   together 0.083   home off 0.083   step^2 1.17
+   quarter   next door, 1 in 5   F 0.25   loss 0.005   lean 0.013   together 0.018   home off 0.018   step^2 1.04
+   quarter   own width, 1 move   F 1.00   loss 0.304   lean 1.000   together 1.304   home off 1.317   step^2 3.65
+   quarter   own width, 1 move   F 0.75   loss 0.155   lean 1.000   together 1.155   home off 1.156   step^2 3.31
+   quarter   own width, 1 move   F 0.50   loss 0.065   lean 1.000   together 1.065   home off 1.065   step^2 3.13
+   quarter   own width, 1 move   F 0.25   loss 0.016   lean 1.000   together 1.016   home off 1.015   step^2 3.03
+   quarter   own width, 3 moves  F 1.00   loss 1.924   lean 9.000   together 10.924   home off 10.995   step^2 23.09
+   quarter   own width, 3 moves  F 0.75   loss 0.983   lean 9.000   together 9.983   home off 9.985   step^2 20.96
+   quarter   own width, 3 moves  F 0.50   loss 0.413   lean 9.000   together 9.413   home off 9.408   step^2 19.81
+   quarter   own width, 3 moves  F 0.25   loss 0.100   lean 9.000   together 9.100   home off 9.098   step^2 19.19
+C. a thing that holds still, one line: doublings of K a read (the mean of the log); next door kept with the chance p
+   p = 0.000   F 1.00: 1.00  F 0.50: 1.53  F 0.25: 2.05
+   p = 0.083   F 1.00: 0.86  F 0.50: 1.38  F 0.25: 1.91
+   p = 0.200   F 1.00: 0.68  F 0.50: 1.20  F 0.25: 1.74
+   p = 0.400   F 1.00: 0.41  F 0.50: 0.96  F 0.25: 1.50
+   p = 0.667   F 1.00: 0.12  F 0.50: 0.69  F 0.25: 1.24

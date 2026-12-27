@@ -2139,23 +2139,24 @@ the world has one, is an amount physics inserts, as the parts that set K are (ab
 the series names no K and no smallest size: what it says, it says at every K and every scale, and where it has content
 of its own it is there.
 
-**The quantization loss** (R1804, R1851). What a read of K even slots misses of the whole is 1 − sinc²(π/2K) (§3, "What
-K slots hold of the whole"): greatest at K = 2, 1 − 8/π² = 0.189, falling as π²/(12K²), each bit taking three quarters
-of what is left, and 0 only in the limit. It is the steps home has still to take (§5, "The loss is the steps still to
-come"; R1853). *Quantization loss* is the standard name for this, the information lost by telling something in slots and
-not exactly; here it is given as a share. Some fields give it in decibels, or give what is kept, the quantization
-efficiency. This is a sharp read's. No read of the same K places, all leaning alike, misses less, and one that leans
-misses more: a half by one photon's law at K = 2 (R1848). Its leading term is the variance of a relation lumped into its
-slot: on the stage the turn is even, so the lumping is an error even over one slot of the turn, and its variance is
-(π/K)²/12 (Bennett 1948; Widrow 1956; that the loss falls exponentially in bits, Farias and Brossier 2013). Before the
-limit the discrete and the continuous are nonetheless exactly the same, at the slot edges: each edge is exactly the
-quantile j/K of the map at every K, the nexus first, at K = 2, and only between the edges does the loss lie. And no read
-notices its own loss: it stays below one of the read's slots at every K, 38% of a slot at K = 2 and 4% at K = 21,
-falling as 0.82/K (a share of information set against a share of weight, so a reading). The loss is noticed only against
-a finer read, one whose slots fall inside the coarser read's; how much finer counts as noticing is a criterion, the
-comparer's, never the read's or the relation space's. The loss is the same for every assembly of facings, each being one
-relation to a read (§2, "One relation"; R1807), and what an assembly costs is paid in kept reads, which tell the count
-of facings only as finely as the loss allows.
+**The quantization loss** (R1804, R1851). What a read of K even slots misses of the whole is 1 − sinc²(π/2K) (§3,
+"What K slots hold of the whole"): greatest at K = 2, 1 − 8/π² = 0.189, falling as π²/(12K²), each bit taking three
+quarters of what is left, and 0 only in the limit. It is the steps home has still to take (§5, "The loss is the steps
+still to come"; R1853). *Quantization loss* is the standard name for this, the information lost by telling something
+in slots and not exactly; here it is given as a share. Some fields give it in decibels, or give what is kept, the
+quantization efficiency. This is a sharp read's. No read of the same K places, all leaning alike, misses less, and one
+that leans misses more: a half by one photon's law at K = 2 (R1848). What more is the lean's own part (§5, "A lean and
+the next places"). Its leading term is the variance of a relation lumped into its slot: on the stage the turn is even,
+so the lumping is an error even over one slot of the turn, and its variance is (π/K)²/12 (Bennett 1948; Widrow 1956;
+that the loss falls exponentially in bits, Farias and Brossier 2013). Before the limit the discrete and the continuous
+are nonetheless exactly the same, at the slot edges: each edge is exactly the quantile j/K of the map at every K, the
+nexus first, at K = 2, and only between the edges does the loss lie. And no read notices its own loss: it stays below
+one of the read's slots at every K, 38% of a slot at K = 2 and 4% at K = 21, falling as 0.82/K (a share of information
+set against a share of weight, so a reading). The loss is noticed only against a finer read, one whose slots fall
+inside the coarser read's; how much finer counts as noticing is a criterion, the comparer's, never the read's or the
+relation space's. The loss is the same for every assembly of facings, each being one relation to a read (§2, "One
+relation"; R1807), and what an assembly costs is paid in kept reads, which tell the count of facings only as finely as
+the loss allows.
 
 *Two distortions.* A toolbar over an array of N does what the read does, very differently (`two-toolbars.html`). There K
 is the bar's width over a button's, each item stands at its own turn, exact, and what lies past the bar's ends is not
@@ -2851,6 +2852,20 @@ as the step any chance of next door is taken, on any lines and so on one line to
 most often, 0.6 of a step is narrow enough. A lean with a width of its own cannot make home run away on any lines
 (exact). The loss, the least a read misses, stays about a tenth of the whole move while the lean is small, 0.116 of it
 with next door kept once in twenty (computed; `runs/lean-turned/check.py`; `plans/lean-turned.md`).
+
+*What a leaning read misses* is two parts. Let the lean be alike at every place and to either side, and the thing as
+likely anywhere. A read then keeps what a sharp one keeps, sinc²(π/2K), times the square of the mean of cos(jπ/K), j
+being how many places over the kept one is (exact). The first is the stage's and the second the lean's. For a fine
+read what they miss adds: w²/12, the quantization loss, and q²w², q² being the mean square of the fault in places. In
+the cycle the two together are just how far off home is after a read, by the mean of the squares, within three in a
+hundred (computed). With next door kept once in twenty, by places as wide as the step and by quarter turns, they are
+0.116 and 0.070 of the whole move, 0.186 in all, where a sharp answer misses 0.101. By the half it is 0.036 in all. A
+lean with a width of its own misses its own square, whatever the places are, so there narrower ones bring little.
+
+So the condition can be said by what is missed (exact, for small places). By places as wide as home's last step, home
+cannot run away on any lines while the lean misses less than the quantization loss. By the half the lean may miss 13
+times as much as the loss there. The two parts are ordinary (Bennett 1948; Widrow 1956), and the condition said so was
+not searched for (`runs/lean-loss/check.py`; `plans/lean-loss.md`).
 
 *What no part mends.* One answer in ten kept anywhere on the ring sends home that far off each time, at any part. A
 lean that falls off only as the inverse square of the distance, counted in places, has no mean square but the ring's,
@@ -4661,8 +4676,8 @@ Pair-keeping algorithms (Bresenham, atan2, rational turns, the median, inverse d
 where their angle forms misrounded, drifted, lost the side or overflowed; CORDIC's gain, the DFT's roots of unity and
 the mean are completions (ALG, 15 of 16, the sixteenth's successor not killed).
 
-**What no record tells** (R1784, R1903, R1905, R1909). Some numbers belong to no read and to no record of reads. Move
-everything, vantages and all, turn it, make it a thousand times larger or see it in a mirror, and every read is the
+**What no record tells** (R1784, R1903, R1905, R1909, R1913). Some numbers belong to no read and to no record of reads.
+Move everything, vantages and all, turn it, make it a thousand times larger or see it in a mirror, and every read is the
 same. So no record tells where the whole stands, which way it is turned, how large it is, which is the thumb's length
 (R1635), or which of a mirror's two it is, which is the orientation's bit (R1771). In space that is three numbers,
 three, one and a bit; in the plane two, one, one and a bit.
@@ -4686,11 +4701,13 @@ record's to tell, being the paint's or an amount (R1705, R1675, R1709). That the
 key is complete for a thing that holds still on a pair's ring, by sorting every input of an act. It is complete too for
 one record of a thing that moves, read by the first page's write: the record and its key place the thing at every act,
 and how it moves is the paint. Which acts of two records go together is told by three vantages in the plane or two in
-space, as finely as the places go; with two in the plane it is kept with the records. With K held the key holds one
-number more, the most the thing can move: the record is not read without it and none tells it, so with K free nothing of
-the move is kept, and with K held that much is. The sorting is a reading, not searched for. **Checked**
-(`runs/untold/check.py`; `plans/untold.md`; `runs/key-complete/check.py`; `plans/key-complete.md`;
-`runs/key-moving/check.py`; `plans/key-moving.md`; `runs/key-held/check.py`; `plans/key-held.md`).
+space, as finely as the places go; with two in the plane it is kept with the records. With K held the key holds what
+fits the step, the most the thing can move or the two shares that can stand in for it (§5, "What could fit the step"):
+the record is not read without it and none tells it. So with K free nothing of the move is kept, and with K held that
+much is; the shares have no size, so they read a thing of any speed. The sorting is a reading, not searched for.
+**Checked** (`runs/untold/check.py`; `plans/untold.md`; `runs/key-complete/check.py`; `plans/key-complete.md`;
+`runs/key-moving/check.py`; `plans/key-moving.md`; `runs/key-held/check.py`; `plans/key-held.md`;
+`runs/key-shares/check.py`; `plans/key-shares.md`).
 
 **What no record tells about time** (R1788). A record has an order. Each act begins from what the ones before it kept,
 by a move of home or by the handover (§5; R1831, R1882), so which came first is told. How far apart the acts were is

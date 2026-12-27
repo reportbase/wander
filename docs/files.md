@@ -1,3 +1,16 @@
+*`plans/lean-loss.md`, `runs/lean-loss/check.py` (27 Dec 2026, Tom, asked whether to work out how much a leaning read
+misses in all: "yes, work out how much a leaning read misses"):* two parts, the quantization loss and the lean's own,
+which multiply in what is kept and, for a fine read, add in what is missed. In the cycle the two together are how far
+off home is after a read. R1912's condition by places as wide as the step is that the lean misses less than the
+quantization loss. In §5, "A lean and the next places", C5.86. No ruling.
+
+*`plans/why-one-number.md`, `runs/why-one-number/check.py` (27 Dec 2026, Tom, asked whether to look for a reason that one
+number, without a gap, tells how a and b stand: "yes, look for a reason for the one number"):* how they stand is how much
+there is of the one to the other, with nothing added (R1681), and that is told by more, less or level, with no size; so the
+ways on one side of home are in a row, and two that no read tells apart are one. The amplitudes of quantum mechanics fail
+it, the phase changing how the two stand and not how much there is of either. Without a gap has no reason: the K places fill
+some gaps and never all. A reason and no proof, no premise saved. A wording is offered, no ruling; the paper is unchanged.
+
 *`plans/lean-turned.md`, `runs/lean-turned/check.py` (27 Dec 2026, Tom, asked whether to work out what a leaning
 answer does when the line turns: "yes, work out the lean"):* one condition for any lines. Home cannot run away while
 what a read leaves along its line is, by the mean square, under a third of the last step's square, for a lean alike to
@@ -927,6 +940,14 @@ paper, and the two lists put together. Forty-four repairs, made the same day, mo
 thing or without the condition it holds under (KAL's slots, Mercator's formula, the least error along a link, what a
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
+
+*`plans/physics-cold-5.md`, `runs/physics-cold/fifth.py` (27 Dec 2026, Tom, asked whether to read it next: "yes"; no
+ruling):* the fifth part of the cold reading of *Reads and Writes in Physics*, its §6.4.2, read geometry reading gravity
+and the two densities. Forty-nine repairs, with drafts for seven passages. The script's twenty-one parts work out what
+the points rest on; part 19 is the one to know, that the term for the delay of arrival in the two-body equations is the
+harmonic coordinates' own, so the pulsar's 17.8σ is against leaving it out and not against sums taken at one moment, as
+TWB read it. Checked: the arithmetic by the script, the three measured papers' figures in the papers. Not checked: the
+page numbers of the classical sources. Nothing in the paper is changed.
 
 *The physics paper's §6.4.1 repaired (27 Dec 2026, Tom, asked whether to make the repairs and record the wording for a
 sheet's pull: "yes"; R1908).* `papers/reads-and-writes-physics.md`: the opening of §6.4 and §6.4.1 are written anew with
