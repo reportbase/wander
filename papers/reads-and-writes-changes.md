@@ -2121,6 +2121,12 @@ of that name after "Why any two places should have a read between them", whose l
 any two homes was not shown and now points to it. New claim C2.48, new check `runs/crossing-homes/check.py`, Brouwer
 1912 in the references. The first page is as it was.*
 
+*27 December 2026, the same day: a lean on lines that turn (Tom, asked whether to work it out: "yes, work out the
+lean"). §5, "A lean and the next places", has two new paragraphs with one condition for any lines, C5.85, and §10
+points to them. By the half it now takes any chance of the place next door, where the argument had stopped at ¾. The
+first page is not changed: its "about half the reads" is for the same line, as its numbers are. No premise is moved
+(`plans/lean-turned.md`).*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
