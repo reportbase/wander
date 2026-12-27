@@ -1,0 +1,7 @@
+A. 864 places beside a, on 48 reads out of a, one for each b : c; off their read 0
+B. places told by b/c and a/c together: most to one pair of ratios 1
+C. ring of rings, 101 by 101: a home has a read with 300 of 10200 places, and none with 9900
+D. reads out of a, b and c alone: every place has one with each of the three; of 20000 pairs of others 1515 have one
+   K = 1: homes that every place has a read with, after 0 to 6 goes, and the farthest of 200 places from one, in quarter turns [(3, 0.579), (3, 0.579), (3, 0.579), (3, 0.579), (3, 0.579), (3, 0.579), (3, 0.579)]
+   K = 2: homes that every place has a read with, after 0 to 6 goes, and the farthest of 200 places from one, in quarter turns [(3, 0.585), (9, 0.358), (21, 0.257), (45, 0.191), (93, 0.17), (189, 0.098), (381, 0.093)]
+   K = 3: homes that every place has a read with, after 0 to 6 goes, and the farthest of 200 places from one, in quarter turns [(3, 0.588), (15, 0.394), (65, 0.181), (309, 0.116), (1237, 0.056), (5077, 0.035), (21085, 0.025)]
