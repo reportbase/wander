@@ -2293,6 +2293,12 @@ where no record tells it, and §10's R1919 paragraph says the rules not caught i
 time. Four repairs: "under the handover" where the next place is even (§10), "kept reads tell" twice (§11), the small
 loop's letters (§10), and Niven's values said of slopes (§11). C11.3 changed. The first page is as it was.*
 
+*27 December 2026, the same day: `globe-dots.html` for §10's "Two thumbs crossed", C10.3 (Tom, asked whether to build a
+page of dots scattered on a globe, where two even turns crowd them at the poles and an even height does not: "yes"). §10
+gains a paragraph that gives its case, dots on a globe, and one thing more: a spread can have b less than a half the
+time and each of three the most a third of it, and still not be even. C10.3 has one more check, `runs/swp/globe.py`. No
+ruling is made and no premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

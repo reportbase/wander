@@ -65,6 +65,7 @@ concepts of the papers."):
 | A record tells the order of its acts and nothing of their spacing (§11, C11.4, C11.14, R1788) | `tune-by-order.html` | yes: the wheel taken away; its rounds not counted; the wheel slowing |
 | Packaging adds and the cycle multiplies; two reads go in no order only where their counts share no factor (§15b, C6a.3, R1795) | `two-dials.html` | yes: two counts that share a factor, read in no order; one of the two not looked at |
 | Two turns of space, in the two orders, end apart, and a loop of them comes back turned (§10, C10.10, R1486) | `book-turns.html` | yes: both turns about one line. Two half turns about square lines agree as well |
+| Two even turns, one after the other, do not spread directions evenly; a turn and a height do, or three amounts together (§10, C10.3, C10.1) | `globe-dots.html` | yes: two turns; three amounts each even |
 | A median and no mean (§2, "There is no mean", C2.6; §6, C6.4, R1605) | `spinner.html` | yes: the wall cut, and there is an average. How far out, it says where the cut was |
 | An amount needs a unit carried in, and one bridge puts every length right (§9, "The zero: a unit carried in", C9.6; §6, R1613, R1766, R1768) | `coin-photo.html` | yes: no coin, and a size declared; the coin held nearer the camera |
 | Point and band are one thing, told by the wait against how many failures must come together (§4, C4.21, C4.24, R1812) | `two-heaters.html` | yes: a longer wait; fewer looks to fail together; bars so large that no whole count is right |
@@ -792,3 +793,23 @@ page is unchanged; its descriptions say so.
 **What is put in.** The platform, and how much it rolls; how large the jolts are, that they fall by a bell, and that the record is weighed by them; that the other train stands still, somewhere about the platform's middle.
 
 **Checked.** `runs/two-writes/trains.py`: 400 rides of 100 looks in whole numbers, and 240 records weighed whole for each platform. The page: 36 drags for each platform, the two windows as drawn the same in all with it hidden or on wheels and in none with it seen; its lines the check's; 300 of its own runs for each of five platforms, within 7 in 100 of the lines; every button, press, drag and key, a play from the start, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 35. A globe and its dots (`globe-dots.html`)
+
+27 December. Tom, asked whether to build a page of dots scattered on a globe, where two even turns crowd them at the poles and an even height does not: "yes". The passages are §10's "Two thumbs crossed" and "Three members" (C10.3, C10.1).
+
+**What it shows.** Each dot is put on by an even turn round the globe and an even turn from pole to pole. The flat sheet beside the globe has the dots evenly on it, and the globe has them piled at its poles.
+
+**Made even.** The second number is taken as the height and not as a turn. The sheet and its dots do not change, the lines on the globe slide toward the middle, and the dots are even. Slices of a globe alike in height are alike in area (Archimedes).
+
+**The patch.** An eighth of the sheet each way, to drag about, holding the same share of the dots wherever it is. By two turns it has 1.56 times the even share of the globe's area at the middle and 0.30 at a pole. By a turn and a height it has the even share everywhere.
+
+**The other way, all at once.** An amount of a, of b and of c, and only how they stand kept. By a bell, the same for all three, the dots are even. With each amount even between two ends they fill a box, whose corners show on the globe: 2.72 times as thick at a corner as an even spread, and 0.52 square to a face.
+
+**Every way at once.** The four laid flat with their areas kept, each with its dots counted in eight slices alike in area, and a bar of how often a, c and b are the most. Two turns have b the most 0.535 of the time, a and c 0.233 each. The other three have a third each. So the bar alone does not catch the box, and the slices do.
+
+**What it does not show.** One read: the globe is held whole, from outside, and it takes two reads to place a direction (R1772). Nor why space has three dimensions.
+
+**What is put in.** That the numbers are even or fall by a bell, and that none hangs on another. Nothing in the relation space turns; the turning is the globe's.
+
+**Checked.** `runs/swp/globe.py`: the shares and the thickness worked out, and four million dots each way. The page: 300,000 of its own dots each way, the slices and the shares within 0.004 of the check's; the patch's area measured on the globe at eight places; every button, press, drag and key, a play from the start, a switch while the dots fall, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.

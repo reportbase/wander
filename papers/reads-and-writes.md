@@ -4575,6 +4575,15 @@ angle piles directions up (b < a for 0.343 of readings, not ½; near field 0.233
 even, Haar's measure (SWP). A linear map gives an elliptical Cauchy, the standpoint 5 numbers in space against the
 plane's m + iγ.
 
+*A globe and its dots* shows it (`globe-dots.html`, worked out in `runs/swp/globe.py`). Put a dot on a globe by two even
+turns, one round and one from pole to pole, and the dots lie thickest at the poles: at the middle they are 2/π as thick
+as an even spread has them, and at a pole they thicken without end. Take the height evenly and not the turn, and they
+are even everywhere. Three amounts taken together, each by the same bell, and only how they stand kept, are even too.
+Three amounts each even between two ends are not: the corners of their box show, 2.72 times as thick there against 0.52
+square to a face. Yet b is less than a half the time in that spread, and each of the three is the most a third of it. So
+the half and the thirds are needed for an even spread and are not enough. The dots are the play, and the globe is held
+whole.
+
 **The wedge is the dual vantage's; one vantage has the hemisphere's density.** The hemisphere is four wedges, one with
 no leg turned round and one for each leg turned against the other two, and with three members it takes the four for a
 read's K places to be alike (§2, "Which side each stands on"; R1827). The wedge with its faces and edges is drawn whole
@@ -7409,8 +7418,8 @@ capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-c
 `apex.html` for §1, `members.html`, `round-three.html`, `spinner.html`, `nexus-home.html` and `places-for-three.html`
 for §2; `compare.html` and `tipping.html` for §4 and §5a; `two-heaters.html` for §4; `join.html`, `sieve.html`,
 `reels.html`, `which-way-round.html` and `two-trains.html` for §5; `any-centre.html` for §3; `plank.html` and
-`plate.html` for §5a; `coin-photo.html` for §9; `book-turns.html` for §10; `tune-by-order.html` for §11;
-`two-dials.html` for §15b.
+`plate.html` for §5a; `coin-photo.html` for §9; `book-turns.html` and `globe-dots.html` for §10; `tune-by-order.html`
+for §11; `two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and
