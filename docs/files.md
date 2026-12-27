@@ -748,6 +748,16 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*`plans/section-5-cold-4.md`, `runs/section-5-cold/fourth.py` (27 Dec 2026, Tom: "Read section 5 cold"): the whole of
+§5 read for the fourth time, now that it is cut (`plans/section-5-cuts.md`), by a Claude new to it and by the one that
+keeps the paper. The cut broke no pointer, and nearly every figure came out again. Two points for Tom, each with a
+wording drafted: "What the next read is" counts two ways to take the next read and the first page's own write is a
+third, and "orientation" is said both of the direction faced, which every write moves, and of which way round the ring
+runs, which nothing in a cycle changes. Thirty-five repairs listed, sixteen of them a condition that a sentence has
+lost: the bound on a most to K, "never over twice" and the ¾ for a lean want K the least whole number large enough and
+not the nearest (exact; 1.335 against a bound of 1.186), and a sum of relations goes to the Cauchy as the largest
+|c_k|ⁿ and not as |c₁|ⁿ. The paper was not changed by the reading. The check's output is beside it, in four seconds.*
+
 *`plans/section-15a-cold.md`, `runs/section-15a-cold/check.py` (27 Dec 2026, Tom: "Read section 15a cold"): the write
 in the world, with the five passages that came into it from §5 the day before, read straight through by a Claude new to
 it and by the one that keeps the paper, and its cited papers looked up by a third. One point for Tom, with a wording

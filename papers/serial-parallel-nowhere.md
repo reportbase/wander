@@ -14366,6 +14366,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **Section 5 read cold a fourth time** (27 Dec 2026; Tom: "Read section 5 cold"; `plans/section-5-cold-4.md`,
+  `runs/section-5-cold/fourth.py`; no ruling). *Reads and Writes* §5 after its cut, read by a Claude new to it and by
+  the one that keeps the paper; the paper not changed. Two points for Tom, each with a wording drafted: whether the
+  next read is taken in two ways or three, the first page's own write being neither of the two that R1831 and R1836
+  name; and that "orientation" is said of the direction faced, which every write moves (R1744), and of which way round
+  the ring runs, which nothing in a cycle changes (R1770). Thirty-five repairs listed: three sentences called exact
+  want K the least whole number large enough, two on the mean distance want moves not told by the ones before, the two
+  routes agree for every paint only where each slot is handed on by its middle, and the read's sum goes to the Cauchy
+  as its largest |c_k|ⁿ. No premise moves; no new number.
 - **R1895 recorded, and §15a's 30 repairs made** (27 Dec 2026; Tom: "Repair and record both";
   `plans/section-15a-cold.md`). *Reads and Writes* §15a now opens with "What was found, and what was not", R1895's
   words. Fourteen figures or statements have their condition: on a round top the ridge goes right three times in four

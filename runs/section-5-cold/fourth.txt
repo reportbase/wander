@@ -1,0 +1,60 @@
+
+1. A FIXED STEP, K = 2: the mean distance before a read against (s/σ + σ/s)/2, in σ, the step σ, the thing always in the slots next to home
+  no move told by the ones before                mean distance 0.999   (the sentence gives 1.000)
+  each move leans the way of the last, by 0.5    mean distance 1.339   (the sentence gives 1.000)
+  each leans the other way, by 0.5               mean distance 0.878   (the sentence gives 1.000)
+
+2. ONE JUMP OF 1 AND A REST, places half as wide as the step: the losses, by which side home stood on before it
+  home a hair past the thing: losses 0.02292, home's own misses 0.06667, off after each read ['1/4', '1/16', '1/64', '1/256']
+  home a hair short of the thing: losses 0.02292, home's own misses 0.06667, off after each read ['1/4', '1/16', '1/64', '1/256']
+  11/480 = 0.02292 and 1/15 = 0.06667, whichever side home stood on: right as they stand
+
+3. THE READ'S SUM: c_k is the mean of w^2k, w = (1 + is)/(1 - is); the sum is even when every |c_k|^n is nothing
+  half the ratios near the nexus and half near home: |c1| 0.0214, |c2| 0.9612, so by |c1|^n the sum would be even at once, and by |c2|^n it is not after ten: 0.67
+  lognormal, spread 1                                  |c1| at the median 0.211; least 0.210, at 1.00 of the median
+  exponential                                          |c1| at the median 0.125; least 0.119, at 1.08 of the median
+  even from 0 to 1                                     |c1| at the median 0.414; least 0.407, at 0.86 of the median
+  even from 0 to 1, or 100 times that, half and half   |c1| at the median 0.457; least 0.276, at 0.56 of the median
+  a writer's sum of 1,000 of the Cauchy's own ratios, over root n: middle size 32.1, and it grows as root n; no Gaussian
+
+4. THE NUMBER SYSTEM: the exchange s -> 1/s as an act on w = (1 + is)/(1 - is), and on w up to sign
+  w(1/s) against 1/w(s), the negation where home, w = 1, is zero: [2. 2. 2. 2.]
+  w(1/s) against -1/w(s):                                        [0. 0. 0. 0.]
+  the nexus is w = 1j: order 4 as w, order 2 when w and -w are one place, which is the ring
+
+5. THE SIEVE'S COUNTS over 3,000 places
+  rings begun 430, crossings written past the place each was begun on 6416
+
+6. FIGURES WORKED AGAIN, and right
+  held at K = 2: 0.8106, 8/pi^2 0.8106; at K = 3 9/4 over (pi/2)^2 0.9119, 0.9119
+  an amount knocked by a hundredth of a round, bits after 1, 10 and 1,000 knocks: [4.6, 2.94, 0.03]
+  eight places put back at each act: 3.00 bits after 1,000, 2.994 after a million; at every fifth, 0.95; thirty-two 0.02
+  no range: 1.651, out by 2, 10, 1,000: [0.32, 2.34, 8.97]; far out the posit's 0.349 more, the buckets' 0.651 less; 2^40 to 2^41 takes 41.7
+  goes for sixteen bits: 2^16/4 = 16384, waits doubled 32767
+  three members' weight inside the nexus 0.18169; its which 0.55730 bits
+  D over the square of the lean, spread 1.0: 1.93  D over the square of the lean, spread 0.5: 7.50  D over the square of the lean, spread 2.0: 0.45
+  1/3, 1/6 of w^2 over w^2/12: 4.0 2.0 ; (1/2 + m) under 4m from m = 0.16666666666666666
+
+7. K THE NEAREST WHOLE NUMBER, by the half, against K the least that is large enough: moves of +60 and -75 degrees, once
+   right round being 360, turn about, each a hair more
+  K the nearest , the worst of 1078 starts: the places' width 1.335 against the bound (r + 2 root(r^2 + 3w^2))/3 = 1.186; home's steps 2.10 times the moves, against 2
+  K the least   , the worst of 1078 starts: the places' width 0.690 against the bound (r + 2 root(r^2 + 3w^2))/3 = 1.186; home's steps 1.29 times the moves, against 2
+  a lean by places: with K the nearest the line is 5/8 of a step, so root(1/4 + p) has to be under 4/5: p under 0.39, and not 3/4
+
+8. TWO ROUTES BY ANOTHER LAW, the chord's, K = 8 laid on both sides of home: a thing at 0.37
+  held whole it is in slot 5; by its own signs in slot 4; by the signs of its slot's middle in slot 5
+  every slot's middle comes to its own slot at K = 8: True  at K = 32: False
+
+9. WHERE A THING LIES IN ITS PLACE before a read, by a bell's moves, places w wide that do not change
+  w = 0.25 of the moves' spread: toward home, in parts of a place, every half spread out: ['-0.002', '-0.012', '-0.023', '-0.034', '-0.041']; of the step's extra square the two places by home give 0.003
+  w = 0.5 of the moves' spread: toward home, in parts of a place, every half spread out: ['-0.010', '-0.030', '-0.050', '-0.071', '-0.090']; of the step's extra square the two places by home give 0.023
+
+10. TWO READS OF PAINTS THAT LEAN, n draws each, n D = 4.8, K = 8: guesses wrong, by how nearer is measured
+  spread 0.5, n = 1024: squares 0.232, squares over the two counts together 0.189
+  spread 1.0, n = 996: squares 0.234, squares over the two counts together 0.196
+  spread 2.0, n = 1064: squares 0.155, squares over the two counts together 0.199
+
+11. SMALLER
+  a far first read: K = 8, the farthest place kept, a step of 2.945, so the next K is 2
+  one weight fraction laid on one side of home and on both, K = 128: the same slot 2000 times of 2000
+  the eighth turn takes the law 1/(2(1 + |s|)^2), a share as likely anywhere, to 1/(4 s^2) past the nexus: at 2.7, 0.03429 and 0.03429
