@@ -3521,10 +3521,11 @@ another's ring (`plans/resolver-and-thumb.md`, `runs/read-alone/resolver.py`, in
 
 ## 6. The two vantages
 
-The section says what each vantage gives a and b and what it declares; what the nexus is to each; how a ring is known to
-close, by the dual vantage and by a record, and what the places' widths add up to round it; what each then has, K or N;
-what B = A costs, and what the dual vantage declares and what it only names; where each is the route to take; whose the
-median is, and whose the mean; and that the two need not agree. It ends with two readings from the pages.
+The section says what each vantage gives a and b and what it declares; what the nexus is to each, and how each meets the
+paint; how a ring is known to close, by the dual vantage and by a record, and what the places' widths add up to round
+it; what each then has, K or N; what B = A costs, and what the dual vantage declares and what it only names; where each
+is the route to take; whose the median is, and whose the mean; and that the two need not agree. It ends with two
+readings from the pages.
 
 **Sizes or none.** The two vantages differ on one question: does the relation get sizes? (R1674, R1681)
 
@@ -3568,6 +3569,24 @@ has its two weights. There a = b is a fact of theirs, to either vantage, and the
 (§5a; R1765). So the nexus is special where something has set a apart from b. A vantage does it by facing, and some
 things do it by what they are. The dual vantage by itself does not. (A reading, not searched; that a turn leaves a
 circle as it was is classical.)
+
+**A way to meet the paint, built in.** The single vantage has one, the nexus. That something in the world stands at a
+place on the read is put in (the first page). Where on the read to tell it from is not. A vantage that faces has a home,
+and with home it has a nexus. At K = 2 the nexus is the edge between the read's two places, so a thing is on home's side
+of it or on the far side, and which of the two is what is kept, one bit. No size and no unit has entered, and nothing is
+given but the facing and the count. At every even K the nexus is an edge so. At an odd K it lies inside a place, and
+other edges tell. The nexus gives the meeting, and K how finely (§5a, "Where relation space and the world meet"; R1765).
+
+The dual vantage has none built in. Draw two axes on it, and a thing is on one side or the other of the line half way
+between them, with no size asked there either. But the axes are names, put on it. What it brings to the paint of its own
+is the length it declares, for amounts, and that can be wrong until a bridge puts it right ("B = A and B*", below;
+R1613, R1766). So the one vantage meets the paint by a middle it has, and the other by a length it declares.
+
+The nexus is where the paint is told, and not where the paint is. A thing can stand at any place, the paint's own median
+need not lie at the nexus (R1718), and the nexus does not stand for the thing (R1885). Nor does what is told there say
+anything of the stage (R1705). A balance is the same meeting out in the world: two weights tip to one side or the other,
+and level is the nexus. It takes something that acts on both alike, which is the world's half (§5a). (A reading, not
+searched.)
 
 **By its curve, or by its coming home.** In the dual vantage the curve has a size, one over the radius, which no count
 makes smaller, and the circle closes because its bends add up to a whole turn. In the single vantage the curve has no

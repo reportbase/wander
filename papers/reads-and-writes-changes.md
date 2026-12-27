@@ -1891,3 +1891,8 @@ itself. New claim C6.10, a reading. No ruling is recorded and no premise is move
 
 *27 December 2026, later still: what the nexus is to each vantage is ruled as R1894 (Tom: "Record the ruling on the
 nexus"), in the words §6's passage has. The passage and C6.10 now name it. No premise is moved.*
+
+*27 December 2026, and last: §6 says how each vantage meets the paint (Tom: "Shv has a built in way to meet the paint,
+the nexus.", then "Adding it to the paper."). The new passage, "A way to meet the paint, built in", follows the one on
+the nexus. It adds that the nexus is an edge at an even K only, that K says how finely, and that the nexus is where the
+paint is told and not where it is. New claim C6.11, a reading. No ruling is recorded and no premise is moved.*
