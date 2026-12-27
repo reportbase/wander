@@ -2175,6 +2175,10 @@ the one sentence as a ruling and add it to section 2: "yes, record the ruling an
 New claim C2.50, new check `runs/one-sentence/check.py`, and Helmholtz 1868 and Lie 1890, which §2 already named, in
 the references. The first page is as it was.*
 
+*27 December 2026, the same day: `next-door.html` shows a leaning answer (Tom: "yes, build the demo page"), and §5's
+"A lean and the next places" names it and says that home runs away by the mean of the squares before the middling run
+does (`plans/claim-demos.md`, section 29). No premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

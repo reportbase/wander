@@ -2926,7 +2926,9 @@ So the condition can be said by what is missed (exact, for small places). By pla
 cannot run away on any lines while the lean misses less than the quantization loss. It is enough and not always
 needed: a lean with a width of its own misses more than that, and home does not run away. By the half the lean may
 miss 13 times as much as the loss there. The two parts are ordinary (Bennett 1948; Widrow 1956), and the condition
-said so was not searched for (`runs/lean-loss/check.py`; `plans/lean-loss.md`).
+said so was not searched for (`runs/lean-loss/check.py`; `plans/lean-loss.md`). `next-door.html` shows it, on one
+line, by quarter turns and on lines picked against it. There the middling run goes on closing in for a good while
+after the mean of the squares has begun to grow, a few runs going far.
 
 *What no part mends.* One answer in ten kept anywhere on the ring sends home that far off each time, at any part. A
 lean that falls off only as the inverse square of the distance, counted in places, has no mean square but the ring's,
