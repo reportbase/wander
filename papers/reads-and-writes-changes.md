@@ -2245,6 +2245,13 @@ how sure it is are as they were. What is left out is mostly figures, which are i
 for a home that does not stay between reads, in `plans/home-goes-on.md`. The row on no sharp answer now says that a
 read misses the quantization loss and the lean's own part together, and points to R1914. No premise is moved.*
 
+*27 December 2026, the same day: `two-heaters.html` for §4's "Point and band are one thing", C4.21 and C4.24 (Tom, asked
+whether to build a page on how a thing seems able to rest anywhere within a range, and goes to one place if it is
+watched for longer: "yes, build the point and band page"). §4 gains a paragraph that gives its case: two heaters begun
+with too few bars lit and with too many, apart after a short wait and together after a longer one, how much longer by
+how many looks must fail together. C4.21 has its check, `runs/pob/heater.py`. No ruling is made and no premise is
+moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

@@ -67,6 +67,7 @@ concepts of the papers."):
 | Two turns of space, in the two orders, end apart, and a loop of them comes back turned (§10, C10.10, R1486) | `book-turns.html` | yes: both turns about one line. Two half turns about square lines agree as well |
 | A median and no mean (§2, "There is no mean", C2.6; §6, C6.4, R1605) | `spinner.html` | yes: the wall cut, and there is an average. How far out, it says where the cut was |
 | An amount needs a unit carried in, and one bridge puts every length right (§9, "The zero: a unit carried in", C9.6; §6, R1613, R1766, R1768) | `coin-photo.html` | yes: no coin, and a size declared; the coin held nearer the camera |
+| Point and band are one thing, told by the wait against how many failures must come together (§4, C4.21, C4.24, R1812) | `two-heaters.html` | yes: a longer wait; fewer looks to fail together; bars so large that no whole count is right |
 
 ## To make, in the order proposed
 
@@ -748,3 +749,23 @@ page is unchanged; its descriptions say so.
 **What is put in.** That the camera is straight above and the things are flat. Seen aslant there is no one factor, and a thing with height has a top nearer the camera, which is why a stamp stands where a die was first drawn.
 
 **Checked.** `runs/coin/check.py`, in fractions: 26,400 lengths and 400 areas for a coin at 400 heights, each off by the one factor, and with any one thing known the rest right. On the page, the size measured off the drawn photo against 1 − u for 273 photos, to 0.00004; every drag, press, key and button; each of the four things pulled until all fit; a photo opened, its ring laid, and a coin of 180 pixels drawn as wide as the ring held to it; a file that is no picture; reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone, nor a real photo with a real coin.
+
+## 33. Two heaters, left alone (`two-heaters.html`)
+
+27 December. Tom, asked whether to build a page on how a thing seems able to rest anywhere within a range, and goes to one place if it is watched for longer: "yes, build the point and band page". The passage is §4's "Point and band are one thing" (C4.21, C4.24; R1812).
+
+**What it shows.** Two rooms alike, each with a heater of twenty bars. One is begun with 5 lit and one with 15. Every hour each takes 25 looks at its thermometer, which draughts shake. More than half of them too cold, and a bar goes on; more than half too hot, and one goes off. After a day one has about 8 lit and the other about 12, and each looks as if it could stay there. After a year both have ten. Nothing has changed but the wait.
+
+**The shape behind the lines.** How long each count lasts, on the mean, before a bar goes on or off: longest in the middle, and less the farther out. The band at a wait is what of it is longer than the wait.
+
+**What sets how long.** How many looks must fail together. With 150 an hour, 0.40 of the band is left after a century, and with 10 none after a month. Strong draughts shorten it and light ones lengthen it, but many looks under strong draughts still outlast few under light ones, so the shaking alone does not say which it will be.
+
+**Every case.** Two maps, for light and strong draughts, of every wait and every number of looks, the greener the more of the band is left. A line runs where a quarter is left. It is nearly straight, the logarithm of the wait going up by 0.118 for each look more under strong draughts and 0.260 under light, against the paper's D at two counts off the middle, 0.114 and 0.255.
+
+**What is taken away.** That a whole count stands in the band. With four large bars the band's ends are 0.83 of a count apart. In a room that wants two, both heaters come to two within hours and rest there at any wait. In a room that wants two and a half nothing rests: a bar goes on or off in 0.79 of the hours, and in 0.97 with 150 looks, so the more must fail together the more exactly it goes back and forth.
+
+**What it does not show.** A read's K: the count is of bars. Nor that things in the world do this: the heaters are made up, and for a thing in the world its looks, its shaking and its wait have to be found (R1812).
+
+**What is put in.** That a bar goes on or off only when more than half of an hour's looks fail, one at a time; that no look hangs on the one before; that the draughts fall by a bell curve; and that the range neither too cold nor too hot is as wide as it is.
+
+**Checked.** `runs/pob/heater.py`, worked out from the hour's chances. The page's chances against it for 620, to 0.00005 of each; its maps at 90 places; 400 pairs left a month, 0.140 of the band left against 0.14. Every button, bars pressed and dragged, the line dragged, presses on the figures, the keys, a run played to a century and back to a day, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
