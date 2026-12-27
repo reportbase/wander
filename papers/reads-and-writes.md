@@ -388,7 +388,7 @@ neither is preferred (§2, §3, §5; R1716, R1719, R1761, R1830). It is the same
 **One relation space, and prior to geometry.** Relation spaces are rare: one has been identified (R1692), and a and b
 are that one (R1724). Whatever two things are anchored to each other, different, and composed by the turn are a and b,
 whatever they are made of; none is an analogy to them or a relation space of its own (R1693). What differs between them
-is the paint, what the direction is a direction of (a galaxy's shape, a swing's phase, a quantum state; R1636). Nothing
+is the paint, what the direction is a direction of (a galaxy's shape, a quantum state; R1636). Nothing
 above needs a point, a plane or an angle. Geometry is a and b as directions from a point, completed: given a size, the 1
 between them made a length A (B = A; R1766), it has distances, the circle, angles, totals and π, none of which the
 relation space has (R1694). It is where the structure was first seen and is the clearest to draw, and Part II works it
@@ -401,7 +401,6 @@ Pictures of it, circles, a baker's dough, a beam, are aids to conceiving it, nev
 | --- | --- | --- |
 | run and rise of a slope (geometry's, Part II) | flat / sheer | one-for-one |
 | a vector's two components (galaxies' shapes, §12 "The turn goes with isotropy, not normality") | along one axis / the other | equal components |
-| a swing's height and rate, each as a part of its greatest, where the pull is in proportion (R1819) | at rest at the top / passing the middle | halfway in phase |
 | a spin's two amplitudes, the phase between them held (R1626, R1839) | up / down | equal, on the equator |
 | light polarized along a line, Ex and Ey | along x / along y | the diagonal |
 | an interferometer's two output amplitudes, the phase between them held | all in one port / the other | balanced |
@@ -1063,15 +1062,16 @@ is a turn by one K-th of a quarter round, and a turn of two can always stand bes
 lacks mixture or the change of names. Given the change of names, then, mixture and a possible third come to the same
 for a pair (R1819; `plans/swing-third.md`).
 
-The swing shows both kinds. Where its pull grows in proportion to its height, height and rate turn evenly into each
-other. A third could join them, though the swing has none: a magnet's pointing, turned about one direction, has this
-very pair across it, each part the other's rate, with the third part beside them. Where the pull grows as the cube of
-the height, take the height now and the height a quarter round on. Neither is preferred, K places are alike in time, the
-nexus is the median, and a quarter round changes nothing but the names. But the heights add by the lemniscate's rule
-("What each premise gives", above), with its edges at 0.168, 0.365 and 0.624, and no third could join. A pendulum has
-the first only as its swing gets small. By its height, the angle, it goes off the other way from the cube: the edge a
-quarter of the way is 0.414 where the pull is in proportion, 0.365 for the cube, and 0.432 for a pendulum swinging 90
-degrees each way. By its rate it goes toward the cube, meets it there at 90 degrees, and goes past
+A swing shows both kinds. At a top it is at rest, all height and no rate, and through the middle it is all rate and no
+height. Where its pull grows in proportion to its height, height and rate, each as a part of its greatest, turn evenly
+into each other. A third could join them, though the swing has none: a magnet's pointing, turned about one direction,
+has this very pair across it, each part the other's rate, with the third part beside them. Where the pull grows as the
+cube of the height, take the height now and the height a quarter round on. Neither is preferred, K places are alike in
+time, the nexus is the median, and a quarter round changes nothing but the names. But the heights add by the
+lemniscate's rule ("What each premise gives", above), with its edges at 0.168, 0.365 and 0.624, and no third could join.
+A pendulum has the first only as its swing gets small. By its height, the angle, it goes off the other way from the
+cube: the edge a quarter of the way is 0.414 where the pull is in proportion, 0.365 for the cube, and 0.432 for a
+pendulum swinging 90 degrees each way. By its rate it goes toward the cube, meets it there at 90 degrees, and goes past
 (`runs/section-2-cold/check.py`). How a thing moves is its play and not the stage (R1636, R1695), and a read lays K
 equal places over the cubic swing too, in which its time falls unevenly, as paint may. So the swings say nothing for or
 against mixture in the read; they show that the other premises do not bring it with them (`runs/swing-third/check.py`).
