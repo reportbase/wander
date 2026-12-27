@@ -2324,6 +2324,12 @@ in, more slowly, and how far off the places are when the order of the questions 
 Salzmann's theorems use it, and the reason in §2 starts from "any place can be home" and uses places at every K, which
 the page has only after them. So the reason cannot stand in the clause's place there.*
 
+*27 December 2026, the same day: `train-stops.html` for §5's "What a beat is for", C5.60 (Tom, asked whether to build a
+page about a train that only needs a clock when it stops: "yes, build the train page"). §5 gains a paragraph with the
+case, and one thing that follows and was not said: a clock that goes only while the thing does is no beat, since a rest
+leaves nothing in its list either. C5.60 has one more check, `runs/one-write/train.py`. No ruling is made and no premise
+is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

@@ -159,6 +159,20 @@ mean of the squares and in the middling run. Running away is of the mean, and th
 `?p=` 0 to 1 or `blur`, `?wide=1` or `0.5`, `?line=one`, `quarter` or `against`, `?thing=still`, `?go=0`.
 `window.__door`. No text on it.
 
+*`train-stops.html`, a train and its stops (27 Dec 2026, Tom, asked whether to build a page about a train that only
+needs a clock when it stops: "yes, build the train page").* `plans/claim-demos.md`, section 37; §5's "What a beat is
+for" (C5.60). A train on a line of nine stations, home a mark on the line and a flag one place either side of it; a read
+comes when the train is at a flag, or at a strike of the clock. Under the line the same through a glass as strong as the
+flags allow. Then the run, when across and where up, beside the same way gone evenly with its stops left out; under each
+what is kept of it, a step across an entry, arrows at the flags and dots at the strikes, green where the other list has
+no such entry (the longest run of like entries, kept in order). Last, how wide the places are over a stop of any length,
+for a clock that strikes every beat, every second, fourth and eighth, unevenly, and never. The write with a clock is
+R1866's, as `runs/one-write/check.py` has it; with none the places stay a station wide ("When the thing has gone a
+place"). Drag the train and it is yours: time goes on from the first touch, 24 beats of half a second. `?clock=` 1, 2,
+4, 8, uneven, wheels, none; `?train=` on, while, good; `?rest=` beats; `?go=0`. `window.__stops` (`state`, `way`, `cut`,
+`evenly`, `reads`, `parts`, `longest`, `work`, `draw`, `play`, `now`). Its check is `runs/one-write/train.py`. No text
+on it.
+
 *`find-star.html`, a star by either-or questions (27 Dec 2026, Tom, asked whether to build a page about finding a star
 by two questions in turn: "yes, build the star page").* `plans/claim-demos.md`, section 36; §10's "One K, and a ring of
 reads" (C10.5) and "What sets the place across". A quarter of the sky laid flat with its areas kept, north (a, home) at
