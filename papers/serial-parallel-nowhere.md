@@ -10644,6 +10644,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1893** (27 Dec 2026; Tom, of the wording offered: "Repair and record both"). **Sharpness is a limit. It is wanted
+  only where every read of a thing that holds still is to leave all its bits, and by the handover. An answer that
+  leans tells such a thing without end as well, more slowly.** Changes a clause of R1848, which had it wanted "only of
+  a thing that holds still and is to be told without end". *Reads and Writes* itself has an answer that leans tell
+  such a thing without end, two ways: by steps that shrink as one over the act, what is left falling as the root of
+  the number of reads, and by home's last step, while the place next door is kept in up to about half the reads. What
+  such an answer cannot do is leave all the bits a read can. The handover needs a sharp one, a wrong digit once
+  stretched never being put right. Found when the first page was read cold (`plans/opening-claims-cold.md`, T1). No
+  result moves and no premise. No new number (R1698).
 - **R1892** (27 Dec 2026; Tom: "yes", of the same question). **A prime ratio is one relation that is not two composed,
   nothing being taken out of what the two give. Beside home and the horizon, which are turns themselves, the nexus is
   the one relation that is its own mirror up to a turn.** The first is R1775's wording and the second R1781's and
@@ -11045,12 +11054,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   a thing that holds still what R1833, R1835 and R1846 left open; beside R1848, by which sharpness is wanted only
   there. The place of new cracks is the plain account's (Price, Kelly and Tyson); reading it as a cycle was not
   searched for. `plans/halving-world.md`, `runs/halving-world/check.py`. No new number (R1698).
-- **R1848** (25 Dec 2026; Tom, of the wording offered: "yes", to recording it and putting it on the first page).
-  **The paper needs no sharp read. An answer may lean, the place a thing stands in being kept more often and not
-  always. The K places, the even weight, the nexus and all that follows for the read say nothing of how sharply a
-  place is kept, so long as the lean is alike at every place. And home's one step, as large as the thing's own move,
-  is the best step however the answer leans. Sharpness is a limit. It is wanted only of a thing that holds still and
-  is to be told without end, and by the handover.** One rule covers R1845's sharp reads and R1846's answers by
+- **R1848** (25 Dec 2026; Tom, of the wording offered: "yes", to recording it and putting it on the first page). **The
+  paper needs no sharp read. An answer may lean, the place a thing stands in being kept more often and not always. The
+  K places, the even weight, the nexus and all that follows for the read say nothing of how sharply a place is kept,
+  so long as the lean is alike at every place. And home's one step, as large as the thing's own move, is the best step
+  however the answer leans. Sharpness is a limit. It is wanted only of a thing that holds still and is to be told
+  without end, and by the handover.** (Reworded by R1893.) One rule covers R1845's sharp reads and R1846's answers by
   shares. R1847's rule settles where it should for an answer that leans and halves too fast for a thing that holds
   still. J is the least a read of K places can miss. `plans/sharp-reads.md`, `runs/sharp-reads/check.py`. No new
   number (R1698).
@@ -15799,14 +15808,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   leaves home where it is (R1746, R1874). C1.1, C1.5, C1.6, C1.7, C1.11, C5a.2, C5a.3, C5a.8 and C5a.9 changed, C5a.10
   new; both rules files, with R1654's, R1692's, R1752's, R1753's, R1755's, R1756's, R1758's, R1759's and R1768's rules
   put right; essay 43. No premise moves.
-- **The Opening and the claims page read cold** (27 Dec 2026; Tom: "yes, read the Opening and the claims page cold").
-  The first page and the Opening of *Reads and Writes*, and the claims page's head and 348 rows, read by four readers
-  apart, three of them new to it, each point then checked: `plans/opening-claims-cold.md`,
-  `runs/opening-claims-cold/check.py`. A hundred and five repairs listed, and one wording drafted, on what a sharp
-  answer is wanted for (R1848); nothing changed yet. The first page's table has one case the wrong way round, places
-  as wide as the mean of home's steps losing nearly five times what half the last step loses and not a third. The
-  claims page translates the quantization loss as the information about a location, where it is the nexus's; marks as
-  `measured` eleven rows with no measured data; and has no kind for what is argued. No premise moves.
+- **R1893 recorded, and the Opening and the claims page read cold** (27 Dec 2026; Tom: "yes, read the Opening and the
+  claims page cold"; of the 105 repairs and the wording drafted: "Repair and record both"). The first page and the
+  Opening of *Reads and Writes*, and the claims page's head and 348 rows, read by four readers apart, three of them
+  new to it, each point then checked: `plans/opening-claims-cold.md`, `runs/opening-claims-cold/check.py`. A hundred
+  and five repairs made, and one wording recorded, on what a sharp answer is wanted for (R1893, of R1848). The first
+  page's table had one case the wrong way round, places as wide as the mean of home's steps losing nearly five times
+  what half the last step loses and not a third. The claims page translated the quantization loss as the information
+  about a location, where it is the nexus's; marked as `measured` eleven rows with no measured data; and had no kind
+  for what is argued, which is now one, `argued`, with six rows. Twenty-six rows are new, 374 in all. No premise
+  moves.
 - **R1891 and R1892 recorded, and Part III read cold** (27 Dec 2026; Tom: "yes, read Part III cold"; of the 68 repairs
   and the two wordings, "yes"). §12 to the Closing of *Reads and Writes* read by three readers apart, two of them new
   to it, each point then checked: `plans/part-3-cold.md`, `runs/part-3-cold/check.py`. Most of what was wrong was a

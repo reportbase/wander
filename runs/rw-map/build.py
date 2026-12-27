@@ -26,7 +26,7 @@ PLAN = re.compile(r"`(plans/[^`]+)`")
 PAGE = re.compile(r"`([a-z0-9-]+\.html)`")
 CLAIMS = "papers/reads-and-writes-claims.md"
 SPN = "papers/serial-parallel-nowhere.md"
-KINDS = {"def", "premise", "exact", "classical", "measured", "reading", "limit", "open"}
+KINDS = {"def", "premise", "exact", "argued", "classical", "measured", "reading", "limit", "open"}
 WHERE = re.compile(r'^(?:§(\w+)|(Opening|Closing|The model on one page)) "([^"]+)"$')
 
 

@@ -1,0 +1,31 @@
+C4.12, an array of N laid by one tangent, x = tan(πk/N): the spacing at the ends of a bar that shows K at the middle's spacing, over the middle's
+   K = 8, N = 50: 1.063165, 1 + (πK/2N)² = 1.063165
+   K = 8, N = 500: 1.000632, 1 + (πK/2N)² = 1.000632
+   K = 16, N = 50: 1.252662, 1 + (πK/2N)² = 1.252662
+C2.36, K slots of equal weight on the chord: the widest over the narrowest, in shares
+   K = 8: 1.67
+   K = 16: 1.82
+   K = 64: 1.95
+C3.28, the first edge and the last, in thumbs
+   K = 8: 0.198912 and 5.027; π/2K = 0.196350, 2K/π = 5.093
+   K = 256: 0.006136 and 162.973; π/2K = 0.006136, 2K/π = 162.975
+C3.30, log₂ K = the bits the kept slot carries + the paint's lean, for shares spread evenly (density 1/(1 + s)²)
+   K = 2: 1.0000 + 0.0000 = 1.0000
+   K = 4: 1.9787 + 0.0213 = 2.0000
+   K = 8: 2.9707 + 0.0293 = 3.0000
+   K = 16: 3.9685 + 0.0315 = 4.0000
+   and as K grows (ln(π/2) + π/2 − 2)/ln 2 = 0.0323
+C3.31, a calibration (m, c) under g = (px + q)/(rx + s): the density's form at g(x) for the pivot and thumb g(m + ic)
+   the largest difference under 1e-25: True
+C3.32, a thing d thumbs out is told to within a thumb by K = (π/2)(1 + d²) slots: the slot's width there
+   d = 3: K = 15.7, 3.97 bits, width 1.024
+   d = 10: K = 158.7, 7.31 bits, width 1.002
+   d = 100: K = 15709.5, 13.94 bits, width 1.000
+C5.71, three members: the two that a handover lands together carry weights as t² to 1; what is told of which, the mean over the pair's density
+   0.55730 bits, 2 − 1/ln 2 = 0.55730
+   t's own weight t²/(1 + t²)² and 1/t's, (1/t²)/(1 + 1/t²)², counted per unit of t, added, against 1/(1 + t²): ['True', 'True', 'True']
+C6a.23, neighbours among the fractions from 0 to 1 to a height N, laid as slots: how far their bits fall short of equal slots'
+   N = 100: 3044 slots, 3N²/π² = 3040; 0.40514 by the map, 0.37597 by length
+   N = 400: 48678 slots, 3N²/π² = 48634; 0.41742 by the map, 0.38691 by length
+   N = 1600: 778232 slots, 3N²/π² = 778147; 0.42051 by the map, 0.38961 by length
+   the count's own (ln(3/π²) + 12ζ(3)/π²)/ln 2 = 0.39051, the chord's (4G/π − ln π)/ln 2 = 0.03104, together 0.42154

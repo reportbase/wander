@@ -7,8 +7,9 @@ the first page and then a share each: one the first page, the Opening, the claim
 the rows of §5 to §11, one those of §12 to the Closing. Each row was held against the paragraph it names. I read all
 of it too, and none of us saw another's list first. Each point below was then checked in the paper, in the rulings, in
 the run or plan it quotes, or by calculation (`runs/opening-claims-cold/check.py`, its parts named in brackets). Line
-numbers are the paper's as it stood. **Nothing has been changed yet.** One point is for Tom to settle, with a wording
-drafted. The other 105 are repairs, and none of them moves a result.
+numbers are the paper's as it stood. One point was for Tom to settle, with a wording drafted; it is
+ruled as R1893. The other 105 are repairs, and none of them moves a result. All are made ("What was done", below).
+The tables say what was found, as it stood.
 
 Most of the rows at fault lost a condition when a paragraph was cut to a line, or fell behind a ruling of the last
 week. What matters most is where the claims page misleads the reader it is for. An evaluator is told to turn the terms
@@ -17,7 +18,7 @@ translated (22), and the kinds send the evaluator to the wrong rows for what is 
 argued (25), and to data that were never measured (26). On the first page the worst is a case in the table that says
 the reverse of what §5 found (1).
 
-## For Tom to settle (1)
+## For Tom to settle (1), ruled as R1893
 
 **T1. What a sharp answer is wanted for, 173, 2512 and C5.39 (R1848).** The rule has it wanted "only of a thing that
 holds still and is to be told without end, and by the handover". But an answer that leans tells such a thing without
@@ -207,3 +208,28 @@ paper's.
 *Not checked.* No source was looked up outside the repository, and every "not found on a search" is taken as said. No
 measured data were fetched. The arguments behind C2.23 to C2.32 were not gone through again, only what the rows say of
 them. The pages the rows name were not opened in a browser. `npm test` was not run, no page being changed.
+
+## What was done
+
+27 December 2026 (Tom, asked whether to make the 105 repairs and record the wording on sharp answers as a ruling:
+"Repair and record both"). The repairs are made, and T1 is recorded as R1893, in the wording above; the rule of R1848
+says so. In the paper "In the paper's words" now stands above the first page's table, and the lines the paper shared
+with a row are put right with it: §3 on what tells the slot, §4 on aggregates (one letter, m), §5 on what closes into
+a ring, §7, §8, §9, §11, §12, §15, §16 and the Closing.
+
+The claims page has 374 rows, 26 of them new: C2.35 to C2.37, C3.28 to C3.32, C4.40 to C4.45, C5.69 to C5.77, C6.9,
+C6a.23 and C14.12. C4.16 is now three (C4.16, C4.40, C4.41). The kind `argued` has six rows, and
+`runs/rw-map/build.py` knows it. Fifteen rows have been added to the terms table. `runs/ofs/mobius.py` has its output
+saved beside it, and `runs/opening-claims-cold/new_rows.py` works out what the new rows say where the paper gave no
+script.
+
+A few came out other than the tables have them. C6.1 is marked `premise` too, since it states the fourth of the things
+put in, that the 1 is a length (24). C2.23 is one of the six marked `argued`, and C2.29 is not: it states what is put
+in, and says itself that the rest of it is an argument (25). The two constants searched for and not found, 0.55730 and
+0.39051 bits (96, 102), are marked "not recorded", the paper giving no depth. C4.12 is given a script (82).
+
+The check's part [2] counts the claims page as it stands, so its saved output no longer has the counts quoted above
+(348 rows, 185 blanks, twenty-eight cases).
+
+*Not checked.* What the plan's list above says was not checked still is not. `npm test` was not run, no page being
+changed.
