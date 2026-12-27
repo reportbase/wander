@@ -72,3 +72,12 @@ more so where the line turns, and still picks no width.
 - A lean that reaches anywhere on the ring is mended by no width, as before.
 - The count V is ordinary, and the condition was not searched for.
 - Which lean a thing has, and what turns its line, are the thing's.
+
+## Ruled, 27 December 2026 (R1912; Tom: "yes, add it and record the ruling")
+
+*Whatever line the next read is along, home cannot run away, by moves not told by the ones before, while what a read
+leaves is under a third of the last step's square, for a lean alike to either side. What a read leaves is how far home
+then is from the thing along that line, by the mean of its squares, at the worst place the thing can be in. A sharp
+answer by places as wide as the step leaves a quarter, so a lean has only what lies between. The place next door may
+be kept in one read of twelve where the lines may lie anyhow, about two in five by quarter turns, and with any chance
+by places half as wide as the step.*
