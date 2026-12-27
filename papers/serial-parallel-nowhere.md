@@ -14662,6 +14662,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The physics paper read cold, its §6.5 to §6.8** (27 Dec 2026; Tom, asked whether to read them next: "yes", then
+  "proceed"; `plans/physics-cold-8.md`, `runs/physics-cold/eighth.py`; no ruling). *Reads and Writes in Physics*, lines
+  1714 to 1823, checked sentence by sentence by two Claudes that had not seen the work and by me: 45 repairs. Nearly
+  every figure comes out as the runs have it. Four sentences are wrong. ABR's floor is a quarter of R_s times the
+  breaking's square, not that square. The loss and the film add outright in the amplitude, where the plan and the paper
+  have them in quadrature. The film moves the dip's place, by more than the loss does, and the place tests the index
+  and not κ; a wording refining R1502 is offered for Tom. And a turn held whole has no gimbal lock whatever its chart,
+  the exponential as much as the Cayley step. "Corner" stands there for three things. Two killed predictions of ABR are
+  not told, and the flybys check a published table and not gravity. Nothing in the paper is changed yet. No run's
+  verdict moves; no premise moves; no new number.
 - **The physics paper's §6.4.4 repaired** (27 Dec 2026; Tom, asked whether to make the repairs and record the wording:
   "yes, make the 27 repairs and record the ruling"; `plans/physics-cold-7.md`, "What was done"; R1920). *Reads and
   Writes in Physics*, all 27; the section is written anew. A neighbour moves a curve's width as it moves its height.
