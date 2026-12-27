@@ -1909,3 +1909,14 @@ moved.*
 *27 December 2026, and after that: `plate.html` shows §5a's "A plate for three" (Tom: "Build plate demo"). The passage
 names it, and says what a plate with a weight of its own would do: rest nearer its middle, less so the larger the three
 are. No ruling is recorded and no premise is moved.*
+
+*27 December 2026, and after that: §5 is cut from 1,241 lines to 1,083 (Tom: "List section 5 cuts", then "Make moves and
+join four"; `plans/section-5-cuts.md`). Moved with their words: to §15a "A home that is drawn", "A ridge", "The stretch
+in the world", "What a record is told from" and "A size from the thing"; to §15 "The browse, run on a page", "How much a
+write takes" and "Where the browse goes is the stream's"; to §10 "The sky word, read by the closure". Four passages on
+how wide the next read's places are, "K from home's last step", "Half the last step", "A part that is not fixed" and
+"The width by many steps", are one, under the first name, which begins with the first page's clause and its bound and
+says each thing once. Pointers to "A part that is not fixed" go to it. Claims C5.78 and C5.79 are parts of C5.41 and
+C5.65 that went with their passages. One bound is said more exactly: by the half with K made the nearest whole number
+home's steps are within 2⅔ of the moves, not twice, and 2.1 is met (`runs/any-part/nearest.py`; C5.50). No ruling is
+recorded, and no premise is changed.*

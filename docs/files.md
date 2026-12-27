@@ -7,11 +7,14 @@ balance there, and one bar; beneath, every way to share nine among three. Two pa
 `?times=10`, `?acts=2`, `?plate=heavy`, `?vary=1`. `window.__plate` has `state`, `one`, `many`, `body`, `step`, `loads`, `shares`,
 `level`, `rest`, `settle` and `put`. No text on it.
 
-*`plans/section-5-cuts.md` (27 Dec 2026, Tom: "List section 5 cuts"): what could be cut from §5 of *Reads and Writes*, read whole
-for it at 1,241 lines. Nothing need be thrown away: about 120 lines could move to Part III with their words, about 125 come off by
-joining passages that say a thing twice (the largest, one passage for the four on how wide the next places are), and about 60 by
-shortening side results. The passages on whole numbers could go to §6a, which saves nothing in Part I. Each has what points to it and
-its claim rows. A list for Tom to choose from: the paper is unchanged, and there is no new rule.*
+*`plans/section-5-cuts.md` (27 Dec 2026, Tom: "List section 5 cuts"): what could be cut from §5 of *Reads and Writes*,
+read whole for it at 1,241 lines. Nothing need be thrown away: about 120 lines could move to Part III with their words,
+about 125 come off by joining passages that say a thing twice (the largest, one passage for the four on how wide the
+next places are), and about 60 by shortening side results. The passages on whole numbers could go to §6a, which saves
+nothing in Part I. Each has what points to it and its claim rows. Tom chose the moves and the joining of the four the
+same day ("Make moves and join four"): §5 is 1,083 lines, the cases from the world are in §15a, the browse's runs in
+§15 and the sky word in §10, and "K from home's last step" is the one passage, 140 lines from 163. No new rule; one
+bound is said more exactly. The rest of the list waits for Tom.*
 
 *`plans/nexus-facts.md`, `runs/nexus-facts/check.py` (27 Dec 2026, Tom: "Gather the nexus facts"):* everything *Reads
 and Writes* says the nexus does, side by side, and what each follows from. Two facts and one use: *equal* (the swap
@@ -495,9 +498,11 @@ move behind. Ruled the same day (R1863): the first page says that home stays put
 and its table has a row for a home that goes on. No new number (R1698).
 
 *`plans/any-part.md`, `runs/any-part/check.py` (25 Dec 2026, Tom: "Work it out").* Whether the next read's places have
-to be a fixed part of home's last step. They do not: any part, another at every read, if none is over one line under
-2, with the argument, the worst moves and parts together can do, and why K stays at 2 from a ratio of 1.6. It offers
-the first page "no wider than the step home has just taken", its clause since R1862. Six seconds.
+to be a fixed part of home's last step. They do not: any part, another at every read, if none is over one line under 2,
+with the argument, the worst moves and parts together can do, and why K stays at 2 from a ratio of 1.6. It offers the
+first page "no wider than the step home has just taken", its clause since R1862. Six seconds. `nearest.py` (27 Dec
+2026) is the half with K made the nearest whole number, where home's steps can pass twice the moves; the bound is then
+2⅔ (exact).
 
 *`plans/leaning-clause.md`, `runs/leaning-clause/check.py` (25 Dec 2026, Tom: "Work out the lean").* Whether home can
 run away under R1862's clause when an answer only leans. A wrong answer is a right one about another point, so not if

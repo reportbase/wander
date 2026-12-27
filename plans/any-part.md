@@ -74,3 +74,12 @@ That anything in the world does it (R1855). That the bound is new: bounds of the
 
 Tom, asked whether to change the first page's third clause to "no wider than the step home has just taken": "Change
 the clause". It is R1862, and the clause is the one above.
+
+## The half with K made the nearest whole number, 27 December 2026
+
+`runs/any-part/nearest.py` (output beside it). The nearest whole number can give places up to 1¼ times as wide as was
+asked, so by the half F is ⅝ and the bound on home's steps is 1/(1 − ⅝) = 2⅔ times the moves, not twice. Twice is
+passed: moves of 5/12 and −1/3 of half the way round, turn about, take K 3, 2, 3, 2 and home's steps to 2.1 times the
+moves (exact). With K the least whole number that is large enough twice holds, as the first page has it. A second reader
+found this while comparing the joined "K from home's last step" with the four passages it took the place of; the old
+"Half the last step" had the condition "K not made whole" and the joined passage had dropped it.
