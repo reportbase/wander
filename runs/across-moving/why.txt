@@ -1,0 +1,6 @@
+the second record's kept places, on the mean, +0.026 of a place to one side of home (0 if alike to either side)
+a quarter roll every act           home faces the way the vantage faces, at the last act, by cos: median +0.992, behind (under 0) on 0.000 of paths; share of acts caught with both, by path: none 1.000, under 0.1 0.000, 0.1 or more 0.000
+an eighth roll every act           home faces the way the vantage faces, at the last act, by cos: median +0.253, behind (under 0) on 0.000 of paths; share of acts caught with both, by path: none 0.575, under 0.1 0.125, 0.1 or more 0.300
+one radian every act               home faces the way the vantage faces, at the last act, by cos: median +0.573, behind (under 0) on 0.000 of paths; share of acts caught with both, by path: none 0.325, under 0.1 0.600, 0.1 or more 0.075
+never rolled                       home faces the way the vantage faces, at the last act, by cos: median -0.243, behind (under 0) on 0.900 of paths; share of acts caught with both, by path: none 0.100, under 0.1 0.000, 0.1 or more 0.900
+rolled from outside, drawn afresh  home faces the way the vantage faces, at the last act, by cos: median +0.776, behind (under 0) on 0.050 of paths; share of acts caught with both, by path: none 0.325, under 0.1 0.500, 0.1 or more 0.175

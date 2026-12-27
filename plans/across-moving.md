@@ -42,3 +42,39 @@ run.
 **Not taken up.** A most the thing can move, or two shares (R1909, R1913), with K held or put in by the reader, which
 would bind acts together again. Vantages whose places or facings are not given, and which acts go together, here given.
 The handover in place of the first page's write.
+
+## Results (27 December 2026; Tom: "Run the check")
+
+Output `runs/across-moving/check.txt`, a minute. `runs/across-moving/why.py`, written after the run and marked so, finds
+where each reading puts home and how the catches fall across paths (`why.txt`; its roll from outside is drawn afresh, so
+that row is not the same draw as `check.py`'s).
+
+| the second record read with | acts caught by the record alone | acts caught with both | paths with an act caught |
+| --- | --- | --- | --- |
+| a quarter roll every act (right) | 0 | 0 | 0 |
+| an eighth roll every act | 0 | 0.140 | 0.425 |
+| one radian every act | 0 | 0.041 | 0.675 |
+| never rolled | 0.900 | 0.900 | 0.900 |
+| rolled from outside, drawn afresh | 0 | 0.062 | 0.675 |
+
+- **Held:** the right rule was never caught. Three wrong rules (an eighth roll, one radian, a roll from outside) were
+  never caught by one record alone, and with both vantages were caught at 0.04 to 0.14 of acts, inside 0.02 to 0.6.
+- **Killed: paths caught.** Those three were caught on only 0.43 to 0.68 of paths in a hundred acts, not at least 0.95.
+  The catches fall on some paths and not others: an eighth roll was never caught on 0.575 of paths and caught at a tenth
+  of acts or more on 0.300. The plan took the acts as if each were drawn afresh; they are not.
+- **Killed: never rolled.** It was caught by one record alone, at 0.90 of acts, and so with both at 0.90, over the band.
+  Read never rolled, the record put home behind the vantage on 0.90 of paths by the last act, and a place about a home
+  behind holds nothing in front. The plan's reason that home stays in front was wrong as said: the wrong readings put
+  home far off, by the last act at a median cosine of 0.25 with the way the vantage faces for an eighth roll, 0.57 for
+  one radian and 0.78 for a roll from outside, against 0.99 for the right one. They stayed in front, and so held a
+  point; that is all the in-front test asks. The kept places leant +0.026 of a place to one side, so the drift is not a
+  lean.
+
+**So.** For a thing that moves, with nothing of the move put in and one read a vantage an act, the rule for the place
+across is not told reliably by one record or by two vantages: a wrong rule that keeps home in front went uncaught by
+both on a third to more than half of the paths in a hundred acts. So there it is kept with the record, as R1783 and
+R1903 have it. One record catches a reading that puts home behind the vantage, and that is all. For a thing that holds
+still the same two vantages caught every wrong rule (`plans/across-told.md`). Which acts go together, by contrast, was
+told by two vantages in space on every path (R1905); there each vantage read the thing on two of a pair's rings an act,
+so its place was narrow both ways, where here it is narrow one way. No R number is taken. Made-up places and moves,
+never evidence about the world.
