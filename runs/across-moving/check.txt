@@ -1,0 +1,7 @@
+40 paths, each thing about ten thumbs off moving by a bell of 0.02 thumbs each way an act; 50 acts to settle and 100 kept
+Both records written with a quarter roll every act; the second read under each rule
+   a quarter roll every act           acts caught by the record alone 0.0000 (foretold never); with both 0.0000 (foretold never); paths with an act caught 0.0000 (foretold 0)
+   an eighth roll every act           acts caught by the record alone 0.0000 (foretold never); with both 0.1400 (foretold 0.02 to 0.6); paths with an act caught 0.4250 (foretold at least 0.95)
+   one radian every act               acts caught by the record alone 0.0000 (foretold never); with both 0.0407 (foretold 0.02 to 0.6); paths with an act caught 0.6750 (foretold at least 0.95)
+   never rolled                       acts caught by the record alone 0.9000 (foretold never); with both 0.9000 (foretold 0.02 to 0.6); paths with an act caught 0.9000 (foretold at least 0.95)
+   rolled from outside, drawn afresh  acts caught by the record alone 0.0000 (foretold never); with both 0.0615 (foretold 0.02 to 0.6); paths with an act caught 0.6750 (foretold at least 0.95)

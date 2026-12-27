@@ -172,3 +172,11 @@ the small phase turn is all that is left, and the whole segment's ratio leaves x
 So E1's and E3's kills are explained, not repaired: judged on a whole segment the law fails wherever the ends cancel,
 and that is a property of a real survey too. Classical in its parts (Poisson summation, end corrections of the
 midpoint rule).
+
+*27 December 2026, from the physics paper's cold reading (`plans/physics-cold-6.md`, `runs/physics-cold/sixth.py`): E4's
+words on ACT's places, "no such resonance exists", were checked on x/sinh x for a real x, and the x of the law is
+complex. The row's error at a read's own places does have a peak, a low one: at most 2.3 to 8.8 times the smear's in
+five of ACT's six layouts, and hardly over it in the deeper one (part 14). E4 itself was of the even stations and
+stands. The even stations' law wants the rods nearer the line than the standpoint is: read from 0.7 up over rods 1 deep,
+row and smear have one error to a part in a thousand. Dampney's stand-ins are point masses on a plane, for which
+ripple × condition² does not settle at ½ but grows (part 8).*

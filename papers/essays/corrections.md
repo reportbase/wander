@@ -53,6 +53,9 @@ put right; if one turns up again, the paper's side stands):
   the corner, or nexus, is where it ends (R1822, narrowing R1677).
 - *A read is the density map itself*, or "the heat map itself" (14, and any that say it). A read lays K places on the map, all at
   once, and by them holds the whole; it is not the map (R1881, changing R1540).
+- *A pull at a place is added with no π* (33, 39; put right on 27 December). Two sums are told apart: the pull at a
+  place, over the directions there, and Gauss's total, over a closed surface. What is told with no π is the second, all
+  or none (R1917). The rows of masses in 33 and 17 are rows of long rods seen end on.
 - *Every superposition of two states is one relation space* (1, 33), *or a spin's a and b are the two sizes alone*
   (41, 43; a qubit's state said with no phase, 2). Found after the sixty were read, and put right in the bodies on 25
   December 2026. With the phase free it is many, a ring for each phase, all sharing the two ends; one is had with the

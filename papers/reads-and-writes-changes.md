@@ -2215,6 +2215,13 @@ negative has no K places alike by itself and that four such make the hemisphere 
 quantization loss comes from, and the reminders that the surface, the sides and the ratio are not put in, which their
 being in the list says. No premise is moved.*
 
+*27 December 2026, the same day: §13's list of gravity's figures, §16 and the closing's small results in step with the
+physics paper's §6.4.3 as repaired (`plans/physics-cold-6.md`; R1917). What GSH has with no π is Gauss's total through a
+closed surface, and not the pull at a place. The rows that part from their smear are rows of rods seen end on, in C13.6
+and CL.3 too. Marks pass for a continuum where their ripple is too small to be told, and not "past the corner". The
+half-plane distance is what the bound hangs on for two given shares, and the 20% to 29% is of the pairs tried. No
+premise is moved.*
+
 *27 December 2026, the same day: `coin-photo.html` for §9's "The zero: a unit carried in", C9.6, and §6's "B = A and
 B\*" (Tom, asked whether to build a photo with a coin in it, where one measured thing gives every size: "yes, build the
 coin photo"). §9 gains a passage that names the page and gives its case: one known width gives every size in a
@@ -2415,3 +2422,19 @@ the masses kept, and both bounds at two errors. In step with later rulings: a lo
 Letters are said, and those used for several things are changed. The passage on fingers is folded into the one before
 it. §13.4 keeps what each route needs and the runs that go one hemisphere at a time, and points to §6.4.2 for the
 figures. Three references are added, and "Code and data" has the section's plans. No run's verdict is changed.*
+
+*27 December 2026: §6.4.3 read cold and its 50 repairs made (Tom, asked whether to make them and record the wording on
+the two sums: "yes, make the 50 repairs and record the ruling"; `plans/physics-cold-6.md`; R1917). Put right: the pull
+at a place is a sum over the directions there and Gauss's total one over a closed surface, and what is had with no π is
+the second, where the paper took them for one; all and none both end at a positive number, and what tells them apart is
+the going round; a cap ends at half only where its rim goes round the mass; the rows of "point masses" are rows of rods
+seen end on, and masses in space part from their smear by another law; the bound on that parting was killed for having
+row and smear alike too long and not for parting them too soon; the gap that halves at each doubling is in the places
+for each rod; a read's own places have a low peak of the kind even stations have, where the paper had none; Dampney's
+stand-ins are point masses on a plane, for which the two faults are not one exponential; blurs add as one only where
+each is a Cauchy; and the total of two overlapping lines does not survive every method. Conditions put back: a body on
+one side of the plane and the part of its pull square to it, one end of a row plainly farther off than the other, rods
+nearer the line than the standpoint, a row that repeats at known places, and shares that are given. The width is a
+length, had as a ratio against a counted step. What failed in ACT, ACS and SEP is told in words. Letters are said. The
+section is six passages, and its title has "Gauss's total with no π" for "the joins with no π". §1.1 points to it for
+the ripple. Six references are added, and "Code and data" has the section's plans. No run's verdict is changed.*

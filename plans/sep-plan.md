@@ -290,3 +290,8 @@ X-ray lines failed by their shape), and a transmission Mössbauer spectrum, the 
 17432699), counts a steady beam with the lines as small dips in it, so its noise is the even-channel case of run 4, not
 the counted one. A data run could test only the premises (that real lines are Lorentzians and counts Poisson), not the
 reading, which since R1281 is a restatement of classical results and needs no measurement.
+
+*27 December 2026, from the physics paper's cold reading (`plans/physics-cold-6.md`, `runs/physics-cold/sixth.py`):
+above d ≈ 1.4 the doublets' ratios run from 0.41 to 0.59 in run 6's output, where the text has 0.43. And the 0.6 to 4%
+of the channels even in the turn is of pairs near the standpoint: one carried off by three half-widths has its bound
+moved by a factor of three (part 12). The verdicts stand.*

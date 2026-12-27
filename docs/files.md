@@ -384,6 +384,14 @@ and every wrong one was caught for every thing. "Never rolled", foretold to be c
 which is put in; with the handover (R1783) or a moving thing they need not. `why.py`, written after the run, finds the
 act each fails at. Output in `check.txt` and `why.txt`, six seconds.
 
+*`runs/across-moving/check.py`, is the rule for the place across told for a thing that moves (27 Dec 2026, Tom: "Plan
+the moving case", then "Run the check"):* `runs/across-told/check.py`'s set-up with the thing moving by a bell of 0.02
+thumbs an act and nothing of the move put in, each act tested alone. The right rule was never caught; three wrong ones
+were never caught by one record and by both vantages on only 0.43 to 0.68 of paths in a hundred acts (killed: at least
+0.95 foretold), the catches falling on some paths and not others. Read never rolled, home went behind the vantage on
+0.90 of paths and one record caught it (killed). So for a moving thing the rule is kept with the record. `why.py`,
+written after the run, finds where each reading puts home. Output in `check.txt` and `why.txt`, about a minute.
+
 *`runs/read-alone/whole.py`, the Cauchy as the read's mechanism, and which K keep the composition (26 Dec 2026, Tom:
 "it can't be pulled out as a stand alone part . it is the mechanism."; "yes").* The check of R1878 and R1879 (output
 `whole.txt`, under a second; §3 "The Cauchy is the read's mechanism, said as a weight", C3.25; §6a "What the
@@ -1014,6 +1022,14 @@ paper, and the two lists put together. Forty-four repairs, made the same day, mo
 thing or without the condition it holds under (KAL's slots, Mercator's formula, the least error along a link, what a
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
+
+*The physics paper's §6.4.3 repaired (27 Dec 2026, Tom, asked whether to make the repairs and record the wording: "yes,
+make the 50 repairs and record the ruling"; R1917).* `papers/reads-and-writes-physics.md`: §6.4.3 is written anew with
+all fifty, its title now "One curve, Gauss's total with no π, and the fine read". R1917 is the rule that comes of it,
+that the pull at a place and Gauss's total are two sums. *Reads and Writes* §13, §16 and the closing, claims C13.6 and
+CL.3, essays 17, 33 and 39 with their corrections list, and the plans of GSH, ACT, ACS and SEP have the lines that go
+with them. What was done otherwise than listed is in `plans/physics-cold-6.md`, "What was done". The rest of the paper,
+from §6.4.4, is still to be read.
 
 *`plans/physics-cold-6.md`, `runs/physics-cold/sixth.py` (27 Dec 2026, Tom, asked whether to read it next: "yes, read
 section 6.4.3 cold"; no ruling):* the sixth part of the cold reading of *Reads and Writes in Physics*, its §6.4.3: one

@@ -154,3 +154,9 @@ My expectation, stated before: all pass; the joins add mass by mass, so a body a
 
 As expected, a body adds nothing new: the joins add mass by mass, each mass's ending "all", "none" or "half" by where it
 sits, and the flux counts the masses inside.
+
+*27 December 2026, from the physics paper's cold reading (`plans/physics-cold-6.md`, `runs/physics-cold/sixth.py`): what
+the runs join with no π is Gauss's total through a closed surface, all or none for each mass, and not the pull at a
+place, which is a sum over the directions there (R1917). So "4πG is the DHV's name for the first ending", in "What the
+two runs show", is of that total alone. A cap ends at half where its rim goes round the mass in the plane through it, as
+the runs' caps do; beside the mass it ends at none. The runs and their verdicts stand.*
