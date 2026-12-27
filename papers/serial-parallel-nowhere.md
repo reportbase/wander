@@ -15823,6 +15823,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   leaves home where it is (R1746, R1874). C1.1, C1.5, C1.6, C1.7, C1.11, C5a.2, C5a.3, C5a.8 and C5a.9 changed, C5a.10
   new; both rules files, with R1654's, R1692's, R1752's, R1753's, R1755's, R1756's, R1758's, R1759's and R1768's rules
   put right; essay 43. No premise moves.
+- **§5's moves made and its four width passages joined** (27 Dec 2026; Tom: "List section 5 cuts", then "Make moves
+  and join four"; no new rule). *Reads and Writes* §5 goes from 1,241 lines to 1,083. What keeps a place once, the
+  doubling met in the world, what a record could be told from and a step's size had from the thing are in §15a; the
+  browse's runs in §15; the sky word in §10. "K from home's last step" is one passage for R1854, R1857, R1862 and
+  R1856, and begins with the first page's clause. C5.25, C5.26, C5.29, C5.30, C5.74 and C5.75 moved, C5.78 and C5.79
+  new, out of C5.41 and C5.65. `plans/section-5-cuts.md`. No premise moves.
 - **R1894 recorded** (27 Dec 2026; Tom: "Record the ruling on the nexus"). What the nexus is to each vantage, from the
   passage put into *Reads and Writes* §6 the same day, "The nexus, to each vantage". C6.10 carries it; both rules files.
   The same day §1 had a slope and a swing set side by side (C1.12), which is where it came from: the swing names its own

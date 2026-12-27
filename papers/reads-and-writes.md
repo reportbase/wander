@@ -2365,16 +2365,17 @@ can leave the largest as it was only by a step near 1½ d or by one onto the thi
 every two reads take it to F/2 of itself or less, or to a half where that is more; by the clause, to a half. A move adds
 at most 1½ times itself. So, by the mean of the squares, home's steps are never over 3/(1 − F/2) times the moves, F/2
 being taken as a half where it is less: six times by the clause. Where F is under 1 they are never over 1/(1 − F) times,
-twice by the half, since what a read leaves is at most half a place, F/2 of a step, and the next step is the move with
+twice where F is ½, since what a read leaves is at most half a place, F/2 of a step, and the next step is the move with
 what was left before it and after it. The worst that a search on a grid found was 3.1 times and 1.9 (computed). Nothing
 in this asks that the moves be small. At twice the step there is no bound, and the places need not narrow even for a
 thing that holds still.
 
 *It has to be one line.* It is not enough that each part is under 2, since parts that creep up to 2 can leave a still
 thing not closed in on. And K is a whole number. Made the nearest one, it gives places at most 1¼ times as wide as was
-asked, so the bound holds for a ratio under 1.6. From 1.6 on K never leaves 2 once it is there: home's shortest step is
-then half a place, a part f of it asks for a K of 4/f, and that is no more than 2½ and is made 2. If K is the least
-whole number that is large enough, the places are never wider than asked.
+asked, so the bound holds for a ratio under 1.6, and by the half, so made, it is 2⅔ and not twice: there are moves, turn
+about, that take home's steps to 2.1 times them (exact). From 1.6 on K never leaves 2 once it is there: home's shortest
+step is then half a place, a part f of it asks for a K of 4/f, and that is no more than 2½ and is made 2. If K is the
+least whole number that is large enough, the places are never wider than asked.
 
 *K must be free to grow without end.* With K held under some most, home cannot be kept within a fixed number of times
 the moves, for moves of any size. It is known in control, where a fixed most of bits a reading rules out such a bound
@@ -2397,22 +2398,22 @@ law of such moves: M/12 at the ratio 1 and M/48 at ½ (exact, where the spread i
 In the places nearest home the thing lies more toward home's side, and so home's steps are a little longer than the
 moves. For places that do not change, and moves wide against them, the loss is f²M/(12 − 2f²): M/10 and M/46, which is
 about what a bell's moves gave (exact; `runs/section-5-cold/second.py`). So the clause gives no number for the loss,
-which hangs on how narrow the places are. The numbers below are by examples.
+which hangs on how narrow the places are. The numbers from here on are by examples.
 
 *Half the last step* (R1857) is the first page's example, K being the whole number nearest to 2π/s. It is no premise: a
 smaller ratio gives a smaller loss at a larger K, no ratio is best, and how small is enough is not the loss's to say
-(R1810). It is one rule for a thing that holds still and for one that moves. A thing that holds still is, after the
-first read, always in one of the four places nearest home, and each read leaves about a bit and a half (exact for the
-first eleven reads from K = 2). One that moves is told at a loss of about a forty-fifth of M, and that hardly asks how
-its moves are spread, if none is told by the ones before. Against M it is much the same as long as the spread of a move,
-when one is made, is no more than a third of the way to what lies across; but M is the share taken from what is held
-only for a small move, and against the share the loss is more, a twenty-eighth for a bell's moves of that spread, and
-about a thirtieth for moves by the Cauchy itself, however slow the thing. When the move grew sixteen times the width was
-right to about 2 in 100 one read after. Moves fitted to the places do worse, a to and fro so fitted with a loss of 0.078
-M, missed by 2.15 M before a read (computed; `runs/write-cold/check.py`). Whatever the moves are, chosen against it or
-not, the loss is between M/108 and M/12, and where they have a mean of zero and none is told by the ones before, between
-M/72 and M/24 (exact, for moves small beside the ring and K not made whole). With K the least whole number that is large
-enough it is never over M/12, for moves of any size (exact).
+(R1810). A thing that holds still is, after the first read, always in one of the four places nearest home, and each read
+leaves about a bit and a half (exact for the first eleven reads from K = 2). One that moves is told at a loss of about a
+forty-fifth of M, and that hardly asks how its moves are spread, if none is told by the ones before. Against M it is
+much the same as long as the spread of a move, when one is made, is no more than a third of the way to what lies across;
+but M is the share taken from what is held only for a small move, and against the share the loss is more, a
+twenty-eighth for a bell's moves of that spread, and about a thirtieth for moves by the Cauchy itself, however slow the
+thing. When the move grew sixteen times the width was right to about 2 in 100 one read after. Moves fitted to the places
+do worse, a to and fro so fitted with a loss of 0.078 M, missed by 2.15 M before a read (computed;
+`runs/write-cold/check.py`). Whatever the moves are, chosen against it or not, the loss is between M/108 and M/12, and
+where they have a mean of zero and none is told by the ones before, between M/72 and M/24 (exact, for moves small beside
+the ring and K not made whole). With K the least whole number that is large enough it is never over M/12, for moves of
+any size (exact).
 
 *Home can be farther off than the loss.* The loss is what a read misses of a thing as likely anywhere in its place.
 Where a few moves are much larger than the rest home is off, after a read, by more. Let a thing jump by J, once, and
@@ -2420,30 +2421,31 @@ then rest. The step was J, so the next places are J/2 wide and home is the edge 
 one of them, J/4 off the thing, though it had stood on it, and then is J/16 off, and J/64. So for a thing that rests for
 long home's own misses come to M/15 and the losses to 11/480 of M, about a third as much (exact).
 
-*What the half costs.* The smaller loss is wholly paid for in bits, and for a thing that moves other widths do better
-for the same bits (the table, below). And all the places have to be there. With four on each side of home a bell's moves
-are missed by 1.57 M before a read, and a thing that rests nine reads in ten by about 18 M. With only two on each side
-home's longest step is a place and a half, so the next places are always narrower, and a thing that moves is lost
+*What the half costs.* Its loss, smaller than the ratio 1's (next), is wholly paid for in bits, and for a thing that
+moves other widths do better for the same bits (the table, below). With only four places on each side of home a bell's
+moves are missed by 1.57 M before a read, and a thing that rests nine reads in ten by about 18 M. With only two on each
+side home's longest step is a place and a half, so the next places are always narrower, and a thing that moves is lost
 (computed).
 
-*As wide as the step.* The ratio 1 is the simplest to follow. After the first read a thing that holds still is always in
-one of the two places beside home, whose middles are half a place off. So each step is half a place, K doubles, and each
-read leaves one bit, but for a few near the start (exact). Then this is "One rule for the step" with nothing moving.
-Were a thing that moves as likely anywhere in a place of the next read, the step's mean square would be M and up to a
-quarter of a place's square more, p(1 − p) with p a part of a place (exact; the classical dither, Gray and Neuhoff
-1998), and the loss would be on the mean between M/12 and M/9. The rule does not quite meet that: after a step of half a
-place the next places are half as wide, and the thing is spread over two of them and not one. So the loss was run and
-not proved, and no ceiling is shown; moves that keep a pattern gave 0.07 to 0.16 of M (computed). For a thing that
-mostly rests the mean says little, since nearly all the loss is in the few reads after a jump.
+*As wide as the step.* The ratio 1, with K made the nearest whole number, is the simplest to follow. After the first
+read a thing that holds still is always in one of the two places beside home, whose middles are half a place off. So
+each step is half a place, K doubles, and each read leaves one bit, but for a few near the start (exact). Then this is
+"One rule for the step" with nothing moving. Were a thing that moves as likely anywhere in a place of the next read, the
+step's mean square would be M and up to a quarter of a place's square more, p(1 − p) with p a part of a place (exact;
+the classical dither, Gray and Neuhoff 1998), and the loss would be on the mean between M/12 and M/9. The rule does not
+quite meet that: after a step of half a place the next places are half as wide, and the thing is spread over two of them
+and not one. So the loss was run and not proved (the table, below), and no ceiling is shown; moves that keep a pattern
+gave 0.07 to 0.16 of M (computed). For a thing that mostly rests the mean says little, since nearly all the loss is in
+the few reads after a jump.
 
 *The width by many steps* (R1856, R1857). The places can follow home's steps over many reads, as ripples in sand follow
-the water's strokes (§15a): at each read the square of their width goes a part 1/T of the way to the square of the last
-step. The width is then a mean over some T reads, with no more kept, and T = 1 is the ratio 1. A width that hardly
-changes mends what broke that ratio's band of a twelfth to a ninth: a thing spread evenly over its place, all the places
-taken together, then stays so, whatever its moves are (exact). That is less than "What is lost" asks for, an even spread
-in each place by itself, so the loss is inside the band and not at its foot: M/10 for moves wide against the places. The
-rules side by side, no move being told by the ones before but in the to and fro; the first was run under fourteen laws,
-the second under twelve and the third under eleven:
+the water's strokes, which are not home's (§15a): at each read the square of their width goes a part 1/T of the way to
+the square of the last step. The width is then a mean over some T reads, with no more kept, and T = 1 is the ratio 1. A
+width that hardly changes mends what broke that ratio's band of a twelfth to a ninth: a thing spread evenly over its
+place, all the places taken together, then stays so, whatever its moves are (exact). That is less than "What is lost"
+asks for, an even spread in each place by itself, so the loss is inside the band and not at its foot: M/10 for moves
+wide against the places. The rules side by side, no move being told by the ones before but in the to and fro; the first
+was run under fourteen laws, the second under twelve and the third under eleven:
 
 | The next places | A thing that holds still, bits a read | The loss, in M | Missed before a read, in M | A strict to and fro: the loss, and home off after a read, in M | Bits a read, a bell's moves |
 | --- | --- | --- | --- | --- | --- |
@@ -2464,26 +2466,29 @@ bits a read for a bell's, and without end the more a thing rests (exact). What s
 is one rule for both kinds, with nothing of the thing's told and no T to choose (`runs/one-rule/samebits.py`).
 
 *What such a rule is for.* Where no move is told by the ones before, no rule can miss less than about M just before the
-next read: what is missed then is M and what the last read left. A K held large enough misses M and no more, at more
-bits a read. So none of these is the rule that misses least. Each finds a K fit for the thing with nothing told, and the
-K found is the cycle's, on that thing, and not the thing's own.
+next read: what is missed then is M and what the last read left, which is about the loss, or more after a jump. A K held
+large enough misses M and no more, at more bits a read. So none of these is the rule that misses least. A rule by the
+last step finds a K fit for the thing with nothing told, and the K found is the cycle's, on that thing, and not the
+thing's own.
 
 *What is known beforehand.* That the next width is the last one times a number set by the place just kept is known in
-signal coding (Jayant 1973, the abstract read), and it is proved there that a width set so settles and does not run
-away: on the mean, for values not told by the ones before (Goodman and Gersho 1974, the abstract read; Mitra 1974 for
-four levels), and for some kinds of values that hang on each other (Kieffer 1982). Setting it by a running mean is
-likely known there too, and was not looked up beyond one search. For a reading of one side only, with a step that grows
-or shrinks by a factor, there is a bound for any input that has a most, given for factors under 2 with a random error
-put in for the working (Aldajani and Sayed 2001); that 2 is of the step's growth and not of this passage's line. Nearest
-is control by coarse readings. There how far off a thing is stays within bounds set by its knocks alone, whatever they
-are and with none of them known, by finitely many places whose width, or width and middle, are set again as it goes,
+signal coding (Jayant 1973, the abstract read), and this rule is that, the number being how many places home went. So is
+it known there that such a width settles where each value is not told by the ones before (Goodman and Gersho 1974, the
+abstract read), and that it does not run away: on the mean, for such values (Goodman and Gersho; Mitra 1974 for four
+levels), and for some kinds of values that hang on each other (Kieffer 1982). Setting it by a running mean is likely
+known there too, and was not looked up beyond one search. For a reading of one side only, with a step that grows or
+shrinks by a factor, there is a bound for any input that has a most, given for factors under 2 with a random error put
+in for the working (Aldajani and Sayed 2001); that 2 is of the step's growth and not of this passage's line. Nearest is
+control by coarse readings. There how far off a thing is stays within bounds set by its knocks alone, whatever they are
+and with none of them known, by finitely many places whose width, or width and middle, are set again as it goes,
 widening and narrowing by turns (Liberzon and Nešić 2007; Sharon and Liberzon 2012). So a bound of this kind is not
 ours, nor is the half claimed to be. Neither paper has the rule by the last step alone. It, the line at 2, and the six
 and the two were not found stated, on eight searches, with one paper read and those two in part; nor was a width told by
 how many places home went, with a loss at one part of the move, on five searches of summaries. Both are thin (R1806;
 `runs/find-k/check.py`, `runs/find-k/second.py`, `runs/one-rule/check.py`, `runs/one-rule/rests.py`,
-`runs/one-rule/second.py`, `runs/one-rule/bound.py`, `runs/any-part/check.py`, `runs/ripples/check.py`,
-`runs/ripples/more.py`; `plans/find-k.md`, `plans/one-rule.md`, `plans/any-part.md`, `plans/ripples.md`).
+`runs/one-rule/second.py`, `runs/one-rule/bound.py`, `runs/any-part/check.py`, `runs/any-part/nearest.py`,
+`runs/ripples/check.py`, `runs/ripples/more.py`; `plans/find-k.md`, `plans/one-rule.md`, `plans/any-part.md`,
+`plans/ripples.md`).
 
 **The two ways to K are one** (R1871). A read's K is the first count at which the fisheye next to home is too small to
 matter (§3; R1870), and that leaves open what matters. The write says it, on the paint's side: the stage settles no K

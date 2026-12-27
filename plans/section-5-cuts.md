@@ -1,7 +1,8 @@
 # What could be cut from section 5 of *Reads and Writes*
 
-*27 December 2026 (Claude; Tom: "List section 5 cuts"). An internal working list (R1203). The paper is unchanged, and
-nothing here is done until Tom chooses. Section 5 was read whole for it. Lengths are lines of the paper as it stands
+*27 December 2026 (Claude; Tom: "List section 5 cuts"). An internal working list (R1203). Tom chose the moves (A) and the
+joining of the four width passages (B1) the same day; "What was done" is at the end. The rest waits for Tom. Section 5
+was read whole for it. Lengths are lines of the paper as it stands
 at R1894. What a passage would come to is an estimate where it has to be rewritten, and exact where it only moves.*
 
 ## In short
@@ -96,3 +97,29 @@ it. C5.27, C5.28, C5.76 and C5.77 would follow.
 | D. Whole numbers to §6a | 68 | 0 |
 
 The paper as a whole would be shorter by about 190 lines, since what is moved is kept.
+
+## What was done
+
+*27 December 2026 (Tom: "Make moves and join four").* A1 to A6 and B1 were made. Section 5 went from 1,241 lines to
+1,083, and Part I by as much. No ruling and no premise changed, and every script, plan and ruling that the
+paper cited it still cites (compared by script, sentence by sentence outside the joined passage).
+
+- **The moves.** To §15a: "A home that is drawn", "A ridge", "The stretch in the world", "What a record is told from"
+  (the two parts of "Two writes, two questions") and "A size from the thing" (the two parts of "What could fit the
+  step"). To §15: "The browse, run on a page", with "How much a write takes" and "Where the browse goes is the
+  stream's". To §10: the sky word. Their words were kept, but for what had to change for them to stand where they now
+  are. The paragraph that named the scripts of several passages was divided among them.
+- **The joined passage** kept the name "K from home's last step", since most pointers have it, with "Half the last
+  step" and "The width by many steps" as parts of it. It begins with the first page's clause and its bound. It came to
+  140 lines from 163, and not to the 100 estimated: what was said twice was less than it looked, and the rest is
+  arguments, conditions and figures.
+- **The claim rows.** Six moved with their passages. C5.41 and C5.65 were each part §5's and part a case, and are now
+  two rows each, the cases C5.78 and C5.79.
+- A second reader, comparing the old four with the new one, found one fault and some small losses, all put back.
+  "Twice by the half" had lost its condition: with K made the nearest whole number the bound is 2⅔, and moves were
+  found that take home's steps to 2.1 times them (`runs/any-part/nearest.py`, exact; C5.50 says it now). The strokes
+  of the ripples are said again not to be home's, our rule is said again to be a case of Jayant's, and "with nothing
+  told" is said again of the rules by the last step alone. All the other bounds, losses and figures were worked again
+  by that reader and hold.
+
+Of the list there remain B2 to B5, C and D, about 170 lines by the estimates above, which ran high for B1.
