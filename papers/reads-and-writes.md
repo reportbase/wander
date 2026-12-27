@@ -4246,12 +4246,15 @@ fixed rolls tried; rolled at random from outside it gets 0.376. That makes the q
 placing a direction, the two thumbs crossed taken in turn, and not a thing the read asks for. Where a thing spins about
 home, the roll from one act to the next is its spin times the wait between them. Even waits make it a fixed roll, and
 the quarter roll needs them even and a quarter turn long. Waits spread over more than a half turn make it the roll from
-outside, 0.376. Nothing in this framing sets the acts an even time apart (§4; R1877). Where something in the world sets
-the roll, what was found keeps it beside the record, turning in step with the acts: a scanning radar's reference, a
-spinning craft's clock started by the sun. A crystal grown about a screw dislocation turns each layer from the last by a
-set small part, and it is no cycle: no place is kept (`runs/what-rolls/spin.py`; seven searches, summaries only). The
-pieces are classical; the reading was not searched for. **Checked** (`runs/place-across/check.py`;
-`plans/place-across.md`; `runs/what-rolls/spin.py`; `plans/what-rolls.md`).
+outside, 0.376. Nothing in this framing sets the acts an even time apart (§4; R1877). Where the reads come when the
+thing has gone a place (§5, "What a beat is for"), the waits are the thing's own. One that goes on steadily gives the
+quarter roll; one that wanders, whose waits spread by two thirds at any size, gives 0.400, and on a fast spin the roll
+from outside (`runs/beat-across/beat.py`). Where something in the world sets the roll, what was found keeps it beside
+the record, turning in step with the acts: a scanning radar's reference, a spinning craft's clock started by the sun. A
+crystal grown about a screw dislocation turns each layer from the last by a set small part, and it is no cycle: no place
+is kept (`runs/what-rolls/spin.py`; seven searches, summaries only). The pieces are classical; the reading was not
+searched for. **Checked** (`runs/place-across/check.py`; `plans/place-across.md`; `runs/what-rolls/spin.py`;
+`plans/what-rolls.md`; `runs/beat-across/beat.py`; `plans/beat-across.md`).
 
 A screen of half-width slope 1.2 on a 16:9 window takes about 1.78 of the 2π in front, some 28% of directions and
 weight; no flat screen reaches the horizon (`sky-city.html`). An equal-area disc reads as a ball and gives the read a
