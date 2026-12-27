@@ -4856,18 +4856,19 @@ is flat in the near field and falls as 1/s² in the far, the exchange making the
 The paint per direction does not carry the law (the radiance theorem); the law is in the count of directions.
 
 An even emitter on a flat receiver is the (D − 1)-dimensional Cauchy of scale d, ½·c_D·d/(d² + r²)^(D/2), c_D =
-Γ(D/2)/π^(D/2); its height is the inverse square only at D = 3, the receiver catching exactly half: the cos³ law, a
-lens adding the fourth cosine. On its axis a Lambertian disc gives E/(πL) = 1/(1 + s²), so E(s) + E(1/s) = πL, half
-each at the corner (ISX, exact at 50 digits); the log slope is −2s²/(1 + s²), σ(s) + σ(1/s) = −2; only at D = 3 does
-the disc's share keep its exchange and its half at one radius (ISD, D = 2 to 5). A payload summed with no face counts
-plain solid angle, (1 − cos α)/2, and keeps the falloff, (a/d)²/4, but loses the corner: the falloff belongs to every
-read, the corner to a face (R1345, R1632).
+Γ(D/2)/π^(D/2); its height is the inverse square only at D = 3, the receiver catching exactly half: the cos³ law, a lens
+adding the fourth cosine. On its axis a Lambertian disc gives E/(πL) = 1/(1 + s²), so E(s) + E(1/s) = πL, half each at
+the corner (ISX, exact at 50 digits); the log slope is −2s²/(1 + s²), σ(s) + σ(1/s) = −2; only at D = 3 does the disc's
+share keep its exchange and its half at one radius (ISD, D = 2 to 5). A payload summed with no face counts plain solid
+angle, (1 − cos α)/2, and keeps the falloff, (a/d)²/4, but loses the corner: the falloff is in both counts, the corner
+only in the one with a face (R1345, R1632).
 
 Paired sources (PRX, exact at 40 digits): E(d) + E(c²/d) = πL exactly when the law of ln ρ over the turn is symmetric
 about ln c, where ρ is how far the outline lies from the foot of the axis, right round, and c is its middle value, the
-mean by ratios. On Hipparcos, G0–G5 dwarfs fall as d^(−2.02) (83 stars) and K0 giants as d^(−1.93) (533); counts by
-light go as S^(−1.23), not 1.5, and a count by flux needs no distance. The order Cauchy, inverse square, gravity or
-light is one of need, and the last step, the inverse square carrying an amount, is a premise (R1343, R1344).
+mean by ratios. On Hipparcos, G0–G5 dwarfs fall as d^(−2.02 ± 0.16) (83 stars) and K0 giants as d^(−1.93 ± 0.15) (533, a
+fifth of them too faint for the catalogue to be complete); counts by light go as S^(−1.23), not 1.5, and a count by flux
+needs no distance. The order Cauchy, inverse square, gravity or light is one of need, and the last step, the inverse
+square carrying an amount, is a premise (R1343, R1344).
 
 The thin lens and Brewster's angle are the same ratio: x·x′ = f² is s · 1/s = 1, f/u + f/v = 1 is a + b = 1, r_p = 0
 where the slopes multiply to 1, and r_s = (1 − n²)/(1 + n²) = a² − b² of [1 : n] (BLS, RWX).
