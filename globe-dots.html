@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A globe and its dots</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 10, "Two thumbs
+   crossed", and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --c: #12924b;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --c: #35cf87; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --c: #35cf87; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#ball, #side, #all { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; } .grab { touch-action: none; cursor: grab; } #all { cursor: pointer; }
+#ball:focus:not(:focus-visible), #side:focus:not(:focus-visible), #all:focus:not(:focus-visible) { outline: none; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 8px; } .duo { gap: 10px; grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>A globe and its dots</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegW">Each dot by</span><div class="seg" id="segW" role="group" aria-labelledby="lsegW"><button type="button" data-v="turns">Two turns</button><button type="button" data-v="height">A turn and a height</button><button type="button" data-v="bell">Three amounts, by a bell</button><button type="button" data-v="box">Three amounts, each even</button></div></div>
+    </div>
+    <div class="line">
+      <div class="ctl"><span id="lsegN">Dots</span><div class="seg" id="segN" role="group" aria-labelledby="lsegN"><button type="button" data-v="100">100</button><button type="button" data-v="1000">1,000</button><button type="button" data-v="5000">5,000</button><button type="button" id="bAgain">Again</button></div></div>
+    </div>
+  </div>
+
+  <div class="duo">
+    <div class="figure"><svg id="ball" viewBox="0 0 360 320" tabindex="0" role="group" aria-label="A globe with its dots, blue, green or red by which of a, c and b is the most there. Drag it to turn it, or use the arrow keys."><g id="globe"></g><rect class="grab" x="0" y="0" width="360" height="320" fill="transparent"/></svg></div>
+    <div class="figure"><svg id="side" viewBox="0 0 360 320" tabindex="0" role="group" aria-label="The same dots on a flat sheet, one number across and one up, with a patch to drag or to move by the arrow keys; under it, how much of the globe the patch lies on, against the even share, which is dashed. With three amounts: the amounts themselves, before each is pushed out or in to the globe."><defs><clipPath id="cutS"><rect x="14" y="12" width="332" height="196"/></clipPath></defs><g></g><rect class="grab" x="0" y="0" width="360" height="320" fill="transparent"/></svg></div>
+  </div>
+  <div class="figure"><svg id="all" tabindex="0" role="group" aria-label="All four ways: each globe laid flat with its areas kept, darker where the dots lie thicker; beside it the dots in each of eight slices, against the even share, which is dashed; under it how often a, c and b is the most, against thirds. Press one to take it, or use the arrow keys."></svg></div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // A GLOBE AND ITS DOTS (27 Dec 2026, Tom, asked whether to build a page of dots scattered on a globe, where two even turns crowd them at the poles and an even height does not: "yes"; plans/claim-demos.md, section 35).
+  // The paper's section 10, "Two thumbs crossed" and "Three members" (C10.3, C10.1); runs/swp/globe.py.
+  //
+  // A DOT ON A GLOBE takes two numbers, and each can be as even as you like without the dots being evenly spread. TWO TURNS: right round by an even turn, and from pole to pole by an even turn. The dots lie evenly on the sheet beside the globe, crowd at the poles of the globe, and thin out round its middle.
+  // A TURN AND A HEIGHT: the same sheet and the same dots, with its second number the height along the axis and not a turn. Now they are even on the globe too, since slices of a globe alike in height are alike in area (Archimedes).
+  // THE PATCH on the sheet always holds the same share of the dots. Drag it and see how much of the globe it lies on: under it, against the outline, which is the even share.
+  // THREE AMOUNTS AT ONCE, of a, of b and of c, and only how they stand to each other kept, is the other way: every amount pushed out or in along its own line to the globe. By a bell, the same for all three, the dots are even. With each amount even between two ends the amounts fill a box, and the box's corners show on the globe, though each of the three is still the most a third of the time.
+  // THE FOUR TOGETHER: each globe laid flat with its areas kept, the darker the thicker the dots lie, with the dots in eight slices beside it and how often a, c and b is the most under it, against thirds. b lies along the axis, so two turns, one after the other, favour it.
+  // The globe is held whole, from outside, which is the dual vantage's. The turning is the globe's: nothing in the relation space moves. Put in: that the numbers are even, or fall by a bell, and that none hangs on another. A demonstration, never evidence.
+  var $ = function (id) { return document.getElementById(id); }, f1 = function (x) { return x.toFixed(1); }, q = new URLSearchParams(location.search);
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches, still = calm || q.get('go') === '0';
+  var FG = 'var(--fg)', LINE = 'var(--line)', FAINT = 'var(--faint)', HAIR = 'var(--hair)', PANEL = 'var(--panel)', MUTED = 'var(--muted)', INK = ['var(--a)', 'var(--c)', 'var(--b)'];
+  var PI = Math.PI, WAYS = ['turns', 'height', 'bell', 'box'], CUT = 8, st = { way: 'turns', dots: 1000, shown: 0, seed: 3, yaw: 0.5, tilt: 0.62, px: 0.56, py: 0.86, morph: 0, play: 0, slide: 0 };      // morph: 0 with the second number a turn, 1 with it a height
+
+  // ── THE DOTS: a, c and b of each, by each way ──
+  function rng(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; var t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  function up(v, m) { return (1 - m) * PI * (v - 0.5) + m * Math.asin(2 * v - 1); }                        // the latitude the sheet's second number stands for
+  function onGlobe(u, v, m) { var f = up(v, m), c = Math.cos(f); return [c * Math.cos(2 * PI * u), c * Math.sin(2 * PI * u), Math.sin(f)]; }
+  function toGlobe(p) { var r = Math.hypot(p[0], p[1], p[2]) || 1; return [p[0] / r, p[1] / r, p[2] / r]; }
+  function most(p) { var a = Math.abs(p[0]), c = Math.abs(p[1]), b = Math.abs(p[2]); return a >= c && a >= b ? 0 : c >= b ? 1 : 2; }
+  var MANY = 5000, D = null;
+  function make() { var r = rng(st.seed * 7919 + 13), g = function () { return Math.sqrt(-2 * Math.log(1 - r())) * Math.cos(2 * PI * r()); }; D = { sheet: [], bell: [], box: [], on: { turns: [], height: [], bell: [], box: [] } }; for (var i = 0; i < MANY; i++) { var u = r(), v = r(), n = [g(), g(), g()], x = [2 * r() - 1, 2 * r() - 1, 2 * r() - 1]; D.sheet.push([u, v]); D.bell.push(n); D.box.push(x); D.on.turns.push(onGlobe(u, v, 0)); D.on.height.push(onGlobe(u, v, 1)); D.on.bell.push(toGlobe(n)); D.on.box.push(toGlobe(x)); } }
+  function sheet() { return st.way === 'turns' || st.way === 'height'; }
+
+  // ── THE GLOBE ──
+  var CX = 180, CY = 160, R = 142;
+  function seen(p, k) { var y = st.yaw, t = st.tilt, x = p[0] * Math.cos(y) + p[1] * Math.sin(y), d = -p[0] * Math.sin(y) + p[1] * Math.cos(y), s = Math.sin(t), c = Math.cos(t); return [CX - d * k * -1, CY - (p[2] * c - x * s) * k, x * c + p[2] * s]; }      // across, down, and how near
+  function dotsPath(P, n, k, hide) { var d = ['', '', ''], back = ''; for (var i = 0; i < n; i++) { var s = seen(P[i], k); var m = 'M' + s[0].toFixed(1) + ' ' + s[1].toFixed(1) + 'h.01'; if (hide && s[2] < 0) continue; d[most(P[i])] += m; } return d; }
+  function thick(n) { return n > 2000 ? 2.4 : n > 400 ? 3.6 : 6; }
+  function inked(d, w) { return d.map(function (p, i) { return p ? '<path d="' + p + '" stroke="' + INK[i] + '" stroke-width="' + w + '" stroke-linecap="round" fill="none"/>' : ''; }).join(''); }
+  function line(f, from, to, k) { var d = '', on = false; for (var i = 0; i <= 48; i++) { var s = seen(f(from + (to - from) * i / 48), k); if (s[2] < 0) { on = false; continue; } d += (on ? 'L' : 'M') + f1(s[0]) + ' ' + f1(s[1]); on = true; } return d; }
+  function patch() { var h = 0.5 / CUT, y = Math.max(h, Math.min(1 - h, st.py)); return { u0: st.px - h, u1: st.px + h, v0: y - h, v1: y + h, u: st.px, v: y }; }
+  function drawGlobe() { var P = [], n = st.shown, s = '<circle cx="' + CX + '" cy="' + CY + '" r="' + R + '" fill="' + FAINT + '" opacity="0.6"/>', m = st.morph, i; if (sheet()) { P = m === 0 ? D.on.turns : m === 1 ? D.on.height : D.sheet.slice(0, n).map(function (p) { return onGlobe(p[0], p[1], m); }); var g = ''; for (i = 0; i < CUT; i++) { g += line(function (v) { return onGlobe(i / CUT, v, 0); }, 0, 1, R); if (i) g += line(function (u) { return onGlobe(u, i / CUT, m); }, 0, 1, R); } s += '<path d="' + g + '" fill="none" stroke="' + LINE + '" stroke-width="1" opacity="0.7"/>';
+      var p = patch(), e = [], N = 12, front = true; for (i = 0; i <= N; i++) e.push([p.u0 + (p.u1 - p.u0) * i / N, p.v0]); for (i = 0; i <= N; i++) e.push([p.u1, p.v0 + (p.v1 - p.v0) * i / N]); for (i = N; i >= 0; i--) e.push([p.u0 + (p.u1 - p.u0) * i / N, p.v1]); for (i = N; i >= 0; i--) e.push([p.u0, p.v0 + (p.v1 - p.v0) * i / N]); var o = e.map(function (a) { var z = seen(onGlobe(a[0], a[1], m), R); if (z[2] < -0.02) front = false; return f1(z[0]) + ' ' + f1(z[1]); }).join('L'); if (front) s += '<path d="M' + o + 'Z" fill="' + FG + '" fill-opacity="0.16" stroke="' + FG + '" stroke-width="2.6" stroke-linejoin="round"/>'; }
+    else P = D.on[st.way];
+    s += inked(dotsPath(P, n, R, true), thick(n)); s += '<circle cx="' + CX + '" cy="' + CY + '" r="' + R + '" fill="none" stroke="' + LINE + '" stroke-width="2"/>' + pins(R + 11);
+    $('globe').innerHTML = s; }
+  function pins(k) { var s = ''; [[1, 0, 0], [0, 1, 0], [0, 0, 1], [-1, 0, 0], [0, -1, 0], [0, 0, -1]].forEach(function (p, i) { var a = seen(p, k - 11), b = seen(p, k + 5), hid = b[2] < 0 && Math.hypot(b[0] - CX, b[1] - CY) < R; if (!hid) s += '<path d="M' + f1(a[0]) + ' ' + f1(a[1]) + 'L' + f1(b[0]) + ' ' + f1(b[1]) + '" stroke="' + INK[i % 3] + '" stroke-width="5" stroke-linecap="round"/>'; }); return s; }
+
+  // ── THE SHEET the two numbers are put on, or the three amounts before they are pushed out to the globe ──
+  var SX = 16, SY = 14, SW = 328, SH = 192;
+  function drawSide() { var n = st.shown, s = '', i; if (sheet()) { s += '<rect x="' + SX + '" y="' + SY + '" width="' + SW + '" height="' + SH + '" fill="' + FAINT + '" opacity="0.6"/>'; var d = ['', '', ''], g = ''; for (i = 0; i < n; i++) { var p = D.sheet[i]; d[most(st.morph === 1 ? D.on.height[i] : st.morph === 0 ? D.on.turns[i] : onGlobe(p[0], p[1], st.morph))] += 'M' + f1(SX + p[0] * SW) + ' ' + f1(SY + (1 - p[1]) * SH) + 'h.01'; } for (i = 0; i <= CUT; i++) g += 'M' + f1(SX + i / CUT * SW) + ' ' + SY + 'v' + SH + 'M' + SX + ' ' + f1(SY + i / CUT * SH) + 'h' + SW; s += '<path d="' + g + '" stroke="' + LINE + '" stroke-width="1" opacity="0.7"/>';
+      var a = patch(), w = SW / CUT, h = SH / CUT; s += '<g clip-path="url(#cutS)">'; [-1, 0, 1].forEach(function (k) { s += '<rect x="' + f1(SX + (a.u0 + k) * SW) + '" y="' + f1(SY + (1 - a.v1) * SH) + '" width="' + w + '" height="' + h + '" fill="' + FG + '" fill-opacity="0.16" stroke="' + FG + '" stroke-width="2.6"/>'; }); s += '</g>' + inked(d, thick(n) * 0.9);
+      var e = 66, r = e * Math.sqrt(share()), y = 264; s += '<rect x="' + f1(CX - r / 2) + '" y="' + f1(y - r / 2) + '" width="' + f1(r) + '" height="' + f1(r) + '" fill="' + FG + '" fill-opacity="0.3"/><rect x="' + (CX - e / 2) + '" y="' + (y - e / 2) + '" width="' + e + '" height="' + e + '" fill="none" stroke="' + FG + '" stroke-width="2" stroke-dasharray="4 4"/>'; }
+    else { var box = st.way === 'box', k = box ? 76 : 44, P = D[st.way]; if (box) { var c = [-1, 1], L = ''; c.forEach(function (x) { c.forEach(function (y) { [[x, y, -1, x, y, 1], [x, -1, y, x, 1, y], [-1, x, y, 1, x, y]].forEach(function (z) { var A = seen([z[0], z[1], z[2]], k), B = seen([z[3], z[4], z[5]], k); L += 'M' + f1(A[0]) + ' ' + f1(A[1]) + 'L' + f1(B[0]) + ' ' + f1(B[1]); }); }); }); s += '<path d="' + L + '" stroke="' + LINE + '" stroke-width="1.6"/>'; }
+      s += inked(dotsPath(P, n, k, false), thick(n) * 0.9) + pins(box ? k + 26 : 128); }
+    $('side').children[1].innerHTML = s; var gr = $('side').lastElementChild; gr.setAttribute('height', sheet() ? 218 : 320); }
+  function share() { var p = patch(); return (Math.sin(up(p.v1, st.morph)) - Math.sin(up(p.v0, st.morph))) / 2 * CUT; }                    // how much of the globe the patch lies on, the even share being 1
+
+  // ── ALL FOUR ──
+  function dense(way, p) { return way === 'turns' ? 2 / PI / Math.max(1e-9, Math.hypot(p[0], p[1])) : way === 'box' ? PI / 6 / Math.pow(Math.max(Math.abs(p[0]), Math.abs(p[1]), Math.abs(p[2])), 3) : 1; }      // how thick the dots lie, the even spread being 1
+  var SLICE = { turns: null, box: null }; (function () { var t = [], b = []; for (var i = 0; i < CUT; i++) { var z0 = -1 + 2 * i / CUT, z1 = z0 + 2 / CUT, s = 0; t.push((Math.asin(z1) - Math.asin(z0)) / PI); for (var j = 0; j < 40; j++) for (var k = 0; k < 160; k++) { var z = z0 + (j + 0.5) / 40 * 2 / CUT, r = Math.sqrt(1 - z * z), a = 2 * PI * (k + 0.5) / 160; s += dense('box', [r * Math.cos(a), r * Math.sin(a), z]) / 6400; } b.push(s / CUT); } SLICE.turns = t; SLICE.box = b; })();
+  var G = null;
+  function counts(way, n) { var s = [], m = [0, 0, 0], P = D.on[way]; for (var i = 0; i < CUT; i++) s.push(0); for (i = 0; i < n; i++) { s[Math.min(CUT - 1, Math.floor((P[i][2] + 1) / 2 * CUT))]++; m[most(P[i])]++; } return { slices: s, most: m }; }
+  function drawAll() { var wide = $('all').clientWidth >= 560, W = wide ? 832 : 360, across = wide ? 4 : 2, gap = wide ? 20 : 18, w = (W - 12 - gap * (across - 1)) / across, mw = w * 0.7, mh = wide ? 112 : 96, bh = 15, H = (mh + bh + 34) * (4 / across) + 4, n = Math.max(1, st.shown), s = ''; G = { w: w + gap, h: mh + bh + 34, across: across };
+    WAYS.forEach(function (way, i) { var x = 6 + (i % across) * (w + gap), y = 10 + Math.floor(i / across) * (mh + bh + 34), on = way === st.way, P = D.on[way], c = counts(way, st.shown), d = ['', '', ''], j, k; if (on) s += '<rect x="' + f1(x - 6) + '" y="' + (y - 8) + '" width="' + f1(w + 12) + '" height="' + (mh + bh + 28) + '" rx="8" fill="none" stroke="' + FG + '" stroke-width="2.4"/>';
+      var cols = way === 'box' ? 36 : 1, rows = way === 'box' ? 18 : 32; for (j = 0; j < rows; j++) for (k = 0; k < cols; k++) { var z = 1 - 2 * (j + 0.5) / rows, r = Math.sqrt(1 - z * z), a = 2 * PI * (k + 0.5) / cols, e = dense(way, [r * Math.cos(a), r * Math.sin(a), z]); s += '<rect x="' + (x + k * mw / cols).toFixed(2) + '" y="' + (y + j * mh / rows).toFixed(2) + '" width="' + (mw / cols).toFixed(2) + '" height="' + (mh / rows).toFixed(2) + '" fill="' + MUTED + '" fill-opacity="' + Math.min(0.85, 0.22 * e).toFixed(3) + '" shape-rendering="crispEdges"/>'; }
+      var step = Math.max(1, Math.ceil(st.shown / 1500)); for (j = 0; j < st.shown; j += step) { var p = P[j], u = Math.atan2(p[1], p[0]) / 2 / PI; d[most(p)] += 'M' + f1(x + (u < 0 ? u + 1 : u) * mw) + ' ' + f1(y + (1 - p[2]) / 2 * mh) + 'h.01'; } s += inked(d, st.shown > 400 ? 1.8 : 3);
+      var bx = x + mw + 6, bw = w - mw - 6, most1 = 2.2 / CUT, sh = mh / CUT; for (j = 0; j < CUT; j++) { var yy = y + mh - (j + 1) * sh; s += '<rect x="' + f1(bx) + '" y="' + f1(yy + 0.8) + '" width="' + f1(Math.min(bw, c.slices[j] / n / most1 * bw)) + '" height="' + f1(sh - 1.6) + '" fill="' + LINE + '"/>'; var law = SLICE[way] ? SLICE[way][j] : 1 / CUT; s += '<path d="M' + f1(bx + law / most1 * bw) + ' ' + f1(yy + 0.8) + 'v' + f1(sh - 1.6) + '" stroke="' + FG + '" stroke-width="2.2"/>'; } s += '<path d="M' + f1(bx + bw / most1 / CUT) + ' ' + (y - 3) + 'v' + (mh + 6) + '" stroke="' + FG + '" stroke-width="1.2" stroke-dasharray="2 3"/><path d="M' + f1(bx) + ' ' + y + 'v' + mh + '" stroke="' + LINE + '" stroke-width="1.4"/>';
+      var bx0 = x, y1 = y + mh + 10; c.most.forEach(function (v, i) { var l = v / n * w; s += '<rect x="' + f1(bx0) + '" y="' + y1 + '" width="' + f1(l) + '" height="' + bh + '" fill="' + INK[i] + '"/>'; bx0 += l; }); [1, 2].forEach(function (k) { s += '<path d="M' + f1(x + w * k / 3) + ' ' + (y1 - 4) + 'v' + (bh + 8) + '" stroke="' + PANEL + '" stroke-width="4.5"/><path d="M' + f1(x + w * k / 3) + ' ' + (y1 - 4) + 'v' + (bh + 8) + '" stroke="' + FG + '" stroke-width="2"/>'; }); });
+    $('all').setAttribute('viewBox', '0 0 ' + W + ' ' + H); $('all').innerHTML = s; }
+
+  // ── ALL OF IT ──
+  function press(id, v) { [].forEach.call($(id).children, function (b) { if (b.dataset.v) b.setAttribute('aria-pressed', String(b.dataset.v === String(v))); }); }
+  function marks() { press('segW', st.way); press('segN', st.dots); }
+  function two() { drawGlobe(); drawSide(); }
+  function draw() { two(); drawAll(); }
+  function facing() { return 2 * PI * st.px; }
+  function rain() { var me = ++st.play, t0 = 0, last = 0, yaw = st.yaw; if (still) { st.shown = st.dots; draw(); return; } st.shown = 0; requestAnimationFrame(function go(now) { if (me !== st.play) return; if (!t0) t0 = now; var x = Math.min(1, (now - t0) / 4200); st.shown = Math.max(1, Math.round(st.dots * x * x)); if (!st.held) st.yaw = yaw + 0.9 * (1 - Math.cos(PI * x)) / 2; two(); if (x === 1 || now - last > 200) { last = now; drawAll(); } if (x < 1) requestAnimationFrame(go); }); }
+  function way(w) { if (w === st.way) return; var was = sheet(); st.way = w; marks(); var to = w === 'height' ? 1 : 0, from = st.morph, me = ++st.slide; if (!sheet() || !was || still) { if (sheet()) st.morph = to; draw(); return; } var t0 = 0; drawAll(); requestAnimationFrame(function go(now) { if (me !== st.slide) return; if (!t0) t0 = now; var x = Math.min(1, (now - t0) / 900); st.morph = x === 1 ? to : from + (to - from) * (1 - Math.cos(PI * x)) / 2; two(); if (x < 1) requestAnimationFrame(go); }); }
+  $('segW').onclick = function (e) { var v = e.target.dataset.v; if (v) way(v); };
+  $('segN').onclick = function (e) { var v = +e.target.dataset.v; if (v) { st.dots = v; marks(); rain(); } };
+  $('bAgain').onclick = function () { st.seed = st.seed % 99991 + 1; make(); rain(); };
+  function spot(svg, e) { var b = svg.getBoundingClientRect(), v = svg.viewBox.baseVal; return [(e.clientX - b.left) * v.width / b.width, (e.clientY - b.top) * v.height / b.height]; }
+  function turn(dx, dy) { st.yaw -= dx / R; st.tilt = Math.max(-PI / 2, Math.min(PI / 2, st.tilt + dy / R)); if (sheet()) drawGlobe(); else two(); }
+  function move(u, v) { var h = 0.5 / CUT; st.px = ((u % 1) + 1) % 1; st.py = Math.max(h, Math.min(1 - h, v)); st.yaw = facing() ; two(); }      // the globe is turned so that the patch is in front
+  function hand(svg, g, down, go) { var last = null; g.addEventListener('pointerdown', function (e) { e.preventDefault(); last = spot(svg, e); st.held = true; svg.focus({ preventScroll: true }); g.setPointerCapture(e.pointerId); down(last); }); g.addEventListener('pointermove', function (e) { if (!last) return; var p = spot(svg, e); go(p, p[0] - last[0], p[1] - last[1]); last = p; }); function up() { last = null; st.held = false; } g.addEventListener('pointerup', up); g.addEventListener('pointercancel', up); }
+  function lay(p) { move((p[0] - SX) / SW, 1 - (p[1] - SY) / SH); }
+  hand($('ball'), $('ball').lastElementChild, function () {}, function (p, dx, dy) { turn(dx, dy); });
+  hand($('side'), $('side').lastElementChild, function (p) { if (sheet()) lay(p); }, function (p, dx, dy) { if (sheet()) lay(p); else turn(dx, dy); });
+  var KEYS = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] };
+  $('ball').onkeydown = function (e) { var k = KEYS[e.key]; if (!k) return; e.preventDefault(); turn(k[0] * 14, k[1] * 14); };
+  $('side').onkeydown = function (e) { var k = KEYS[e.key]; if (!k) return; e.preventDefault(); if (sheet()) move(st.px + k[0] / 32, st.py - k[1] / 32); else turn(k[0] * 14, k[1] * 14); };
+  $('all').onclick = function (e) { var p = spot(this, e), i = Math.floor(p[0] / G.w) + G.across * Math.floor(p[1] / G.h); if (WAYS[i]) way(WAYS[i]); };
+  $('all').onkeydown = function (e) { var k = KEYS[e.key]; if (!k) return; e.preventDefault(); way(WAYS[(WAYS.indexOf(st.way) + k[0] + k[1] + 4) % 4]); };
+  window.addEventListener('resize', drawAll);
+
+  window.__globe = { state: st, ways: WAYS, dots: function () { return D; }, counts: counts, dense: dense, slices: SLICE, share: share, seen: seen, on: onGlobe, make: make, draw: draw };
+  var w0 = q.get('way'), n0 = parseInt(q.get('dots'), 10), s0 = parseInt(q.get('seed'), 10), p0 = (q.get('patch') || '').split(',').map(parseFloat);
+  if (WAYS.indexOf(w0) >= 0) st.way = w0; if (n0 >= 1 && n0 <= MANY) st.dots = n0; if (s0 > 0) st.seed = s0; if (p0.length === 2 && p0[0] >= 0 && p0[0] <= 1 && p0[1] >= 0 && p0[1] <= 1) { st.px = p0[0]; st.py = p0[1]; } st.morph = st.way === 'height' ? 1 : 0; st.yaw = facing() - (still ? 0 : 0.9);
+  marks(); make(); rain();
+})();
+</script>
+</body>
+</html>

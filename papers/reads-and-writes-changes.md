@@ -2298,6 +2298,12 @@ first page's open cells: "proceed"; `plans/one-write-most.md`). One rule that is
 moves are large beside the narrowest place and a step by shares where they are small. One of its five checks failed
 and is said. C5.87. The first page is not changed.*
 
+*27 December 2026, the same day: `globe-dots.html` for §10's "Two thumbs crossed", C10.3 (Tom, asked whether to build a
+page of dots scattered on a globe, where two even turns crowd them at the poles and an even height does not: "yes"). §10
+gains a paragraph that gives its case, dots on a globe, and one thing more: a spread can have b less than a half the
+time and each of three the most a third of it, and still not be even. C10.3 has one more check, `runs/swp/globe.py`. No
+ruling is made and no premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

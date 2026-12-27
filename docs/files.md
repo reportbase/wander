@@ -153,6 +153,19 @@ mean of the squares and in the middling run. Running away is of the mean, and th
 `?p=` 0 to 1 or `blur`, `?wide=1` or `0.5`, `?line=one`, `quarter` or `against`, `?thing=still`, `?go=0`.
 `window.__door`. No text on it.
 
+*`globe-dots.html`, a globe and its dots (27 Dec 2026, Tom, asked whether to build a page of dots scattered on a globe,
+where two even turns crowd them at the poles and an even height does not: "yes").* `plans/claim-demos.md`, section 35;
+§10's "Two thumbs crossed" and "Three members" (C10.3, C10.1). Dots by one of four ways: two even turns; a turn and an
+even height; three amounts by a bell, and only how they stand kept; three amounts each even between two ends. A globe to
+turn, each dot blue, green or red by which of a, c and b is the most, with b along the axis; beside it the sheet the two
+numbers are put on, with a patch to drag, an eighth by an eighth, and the area it has on the globe filled in a dashed
+square, which is the even share; for the two ways by amounts the sheet is the cloud of the amounts themselves. Under
+them all four globes laid flat with their areas kept, shaded by how thick the dots lie, with the dots counted in eight
+slices alike in area and a bar of how often a, c and b are the most. `?way=` turns, height, bell or box, `?dots=` 1 to
+5000, `?seed=`, `?patch=` two numbers from 0 to 1, `?go=0`. `window.__globe` (`state`, `ways`, `dots`, `counts`,
+`dense`, `slices`, `share`, `seen`, `on`, `make`, `draw`). Its check is `runs/swp/globe.py`. `sphere-cube.html?step=7`
+has the same thing over the wedge. No text on it.
+
 *`two-trains.html`, two trains (27 Dec 2026, Tom, asked whether to build a page of two trains side by side, where
 nothing seen through the window says which of them moved and the platform does: "yes, build the two trains page").*
 `plans/claim-demos.md`, section 34; §5's "Two writes, two questions" (C5.62, C5.65, R1868, R1869). Two rides side by
