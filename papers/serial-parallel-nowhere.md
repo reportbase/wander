@@ -14821,6 +14821,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   R1855 and R1865: the layer that breaks at its middle does all of the write's rule for a thing that holds still, and
   for one that moves two things keep one place at each act, neither with places that narrow. Thirty repairs are listed
   and none made.
+- **Is the rule for the place across told for a thing that moves** (27 Dec 2026; Tom: "Plan the moving case", then "Run
+  the check"; `plans/across-moving.md`, `runs/across-moving/check.py`; no ruling yet). The still case's set-up with the
+  thing moving and nothing of the move put in. Three wrong rules were never caught by one record and were caught by two
+  vantages on only 0.43 to 0.68 of paths in a hundred acts, where at least 0.95 was foretold; a fourth, never rolled,
+  put home behind the vantage and one record caught it, where none was foretold. So for a moving thing, one read a
+  vantage an act, the rule is kept with the record, as R1783 and R1903 have it; for a still thing two vantages told it.
+  Made-up places and moves, never evidence about the world.
 - **Is the rule for the place across told by a second vantage** (27 Dec 2026; Tom: "Look at the place across", "Write
   the plan", then "Run the check"; `plans/across-told.md`, `runs/across-told/check.py`; no ruling yet). R1783 says no
   record tells which rule set the place across, so it is kept with the record (R1903). In space, with two vantages whose

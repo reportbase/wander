@@ -372,6 +372,14 @@ and every wrong one was caught for every thing. "Never rolled", foretold to be c
 which is put in; with the handover (R1783) or a moving thing they need not. `why.py`, written after the run, finds the
 act each fails at. Output in `check.txt` and `why.txt`, six seconds.
 
+*`runs/across-moving/check.py`, is the rule for the place across told for a thing that moves (27 Dec 2026, Tom: "Plan
+the moving case", then "Run the check"):* `runs/across-told/check.py`'s set-up with the thing moving by a bell of 0.02
+thumbs an act and nothing of the move put in, each act tested alone. The right rule was never caught; three wrong ones
+were never caught by one record and by both vantages on only 0.43 to 0.68 of paths in a hundred acts (killed: at least
+0.95 foretold), the catches falling on some paths and not others. Read never rolled, home went behind the vantage on
+0.90 of paths and one record caught it (killed). So for a moving thing the rule is kept with the record. `why.py`,
+written after the run, finds where each reading puts home. Output in `check.txt` and `why.txt`, about a minute.
+
 *`runs/read-alone/whole.py`, the Cauchy as the read's mechanism, and which K keep the composition (26 Dec 2026, Tom:
 "it can't be pulled out as a stand alone part . it is the mechanism."; "yes").* The check of R1878 and R1879 (output
 `whole.txt`, under a second; §3 "The Cauchy is the read's mechanism, said as a weight", C3.25; §6a "What the
