@@ -1844,13 +1844,13 @@ photon is read and one of two answers is left, and how one comes to be left is n
 **Reads are synthesized into writes.** A write, where it is a slot kept, one of K, holds log₂ K bits. One read of K
 slots can leave it, and so can log₂ K reads at K = 2 put together, a bit each: a byte, a write of 256 slots, is one
 read of 256 or a synthesis of eight (R1664, R1821). Two ways of synthesis give the same write bit for bit (BYS run 1):
-the **pivot moved**, each new read laid at the nexus of the half kept so far, as parallax moves a standpoint; and the
-**paint moved**, the handover laying the kept slot over the whole relation space again (§5). The first is a move and
-the second a stretch, put in where it is used (R1831). Against a moving stream they part. With the same reads and the
-same count the pivot moved holds deeper, on the first-passage law, and its misses come less in bursts, while the fixed
-slots of the paint moved are left and entered again at their edges; what the pivot moved gives up is the address, its
-write the record of its moves (`runs/rtm/rtm.py`; on the wind at Jena by a tenth of a bit, `rtm2.py`). The way is
-named, and nothing is said about what does the synthesizing (R1332).
+the **pivot moved**, each new read taken from the middle of what the kept places leave so far (R1836), as parallax
+moves a standpoint; and the **paint moved**, the handover laying the kept slot over the whole relation space again
+(§5). The first is a move and the second a stretch, put in where it is used (R1831). Against a moving stream they
+part. With the same reads and the same count the pivot moved holds deeper, on the first-passage law, and its misses
+come less in bursts, while the fixed slots of the paint moved are left and entered again at their edges; what the
+pivot moved gives up is the address, its write the record of its moves (`runs/rtm/rtm.py`; on the wind at Jena by a
+tenth of a bit, `rtm2.py`). The way is named, and nothing is said about what does the synthesizing (R1332).
 
 **Three kinds of synthesis.** A write: one slot kept of K, a place among K slots, with no total. Parallax or a carried
 link: a scale, in thumbs. The dual vantage: every read joined into one figure with B = A declared, the whole, π at the
@@ -4877,8 +4877,8 @@ complex ones give 1/(π(1 + |ζ|²)²) (Fubini–Study), weights uniform; only t
 
 On a plane, name the law (R1564): counted plainly a³, the 2D Cauchy, half within √3 and no exchange; through a face
 a⁴, Born's weight squared, half within the corner and s ↔ 1/s exact; a complex phase does what a face does (PFL).
-Arctan replaced by slopes and a count of quarter turns agrees to 10⁻⁴⁰ with no trig call: CHSH = 82/29 at slopes 0, 1
-| ±2/5, and exactly 2√2 at √2 − 1 (QSL).
+Arctan replaced by slopes and a count of quarter turns agrees to 10⁻⁴⁰ with no trig call: CHSH = 82/29 at slopes
+0, 1 | ±2/5, and exactly 2√2 at √2 − 1 (QSL).
 
 **Spin in data.** The duality relation V² + P² ≤ 1, V here the visibility and P how well the path is told, has V ≤ 2ab =
 sech(ln(b/a)) and P = |a² − b²| (Greenberger and Yasin 1988; Englert 1996): on single photons 2ab = 0.997 and 1.000

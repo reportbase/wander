@@ -1993,6 +1993,11 @@ two questions" no longer says that what does the weighing of a record in the wor
 leans" says that a step that shrinks as one over the act needs no count kept. New claim C5.83 and two references. No
 premise is moved.*
 
+*27 December 2026, and after that: two small repairs from the re-reading (Tom: "yes"). §4 "Reads are synthesized into
+writes" said that by the pivot moved each new read is laid at the nexus of the half kept; it is taken from the middle
+of what the kept places leave so far (R1836), since a kept half's ends do not lie across from each other. In §13 a
+line no longer begins with a bar, which a page can show as a table. No claim is changed.*
+
 *27 December 2026, and after that: why the write's third clause has its line at one step (Tom: "yes, record the ruling
 and put it on the first page"; R1900; `plans/clause-forced.md`). The first page says that the clause is the same as
 two places or more, the fewest any read has, within home's last step, so that the next read is a read of what was
