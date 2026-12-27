@@ -7,6 +7,13 @@ endless rows of slots, rules out every gapped space that a rule can lay out and 
 (Hilbert's completeness, 1900). A reason and no proof, no premise saved. R1921 (27 Dec 2026), in §2, "Why there should be no
 gap", C2.51.
 
+*`plans/one-write-most.md`, `runs/one-write-most/check.py` (27 Dec 2026, Tom, of the first pick in
+`plans/open-cells.md`: "proceed"). One write for a K that has a most: the first page's, but beside home, once home's
+step is down to the narrowest place, it steps by shares. The floor goes, home is never off by more than a narrowest
+place after a rest, and from two places on it is the first page's write. Four of five predictions held; between, it is
+up to twice as far off for a strict to and fro. In §5, "One write under a most" (C5.87). A wording for the first page
+is offered and not made.*
+
 *`plans/open-cells.md` (27 Dec 2026, Tom, asked whether to go through the open cells of the first page's table: "ok").
 The 31 rows sorted: 13 with nothing open, 2 of mathematics, 16 of the world or physics. Three are picked: one write
 for a K that has a most, the weight as a count of places, and a cell the paper already has a case for. Two quick

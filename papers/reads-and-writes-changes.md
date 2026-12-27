@@ -2293,6 +2293,11 @@ where no record tells it, and §10's R1919 paragraph says the rules not caught i
 time. Four repairs: "under the handover" where the next place is even (§10), "kept reads tell" twice (§11), the small
 loop's letters (§10), and Niven's values said of slopes (§11). C11.3 changed. The first page is as it was.*
 
+*27 December 2026, the same day: §5 gains "One write under a most", after "A most to K" (Tom, of the picks from the
+first page's open cells: "proceed"; `plans/one-write-most.md`). One rule that is the first page's write where the
+moves are large beside the narrowest place and a step by shares where they are small. One of its five checks failed
+and is said. C5.87. The first page is not changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

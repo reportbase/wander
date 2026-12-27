@@ -1,0 +1,79 @@
+bell, most K 2: mean square miss after a read over the move's mean square
+   r/w    middle    shares  one rule
+  0.01   831.290     1.084     1.076
+   0.1     8.335     1.079     1.080
+bell, most K 4: mean square miss after a read over the move's mean square
+   r/w    middle    shares  one rule
+  0.01   830.974     1.084     1.076
+   0.1     8.336     1.079     1.080
+   0.3     0.934     1.081     0.772
+   0.5     0.356     1.081     0.390
+bell, most K 64: mean square miss after a read over the move's mean square
+   r/w    middle    shares  one rule
+  0.01   831.054     1.084     1.076
+   0.1     8.335     1.079     1.081
+   0.3     0.939     1.081     0.778
+   0.5     0.370     1.079     0.404
+     1     0.143     1.079     0.149
+     2     0.102     1.079     0.102
+     4     0.094     1.078     0.094
+     8     0.086     1.084     0.086
+bell, most K 1024: mean square miss after a read over the move's mean square
+   r/w    middle    shares  one rule
+  0.01   831.065     1.084     1.076
+   0.1     8.335     1.079     1.081
+   0.3     0.939     1.081     0.779
+   0.5     0.371     1.079     0.405
+     1     0.146     1.079     0.151
+     2     0.107     1.079     0.107
+     4     0.103     1.078     0.103
+     8     0.102     1.082     0.102
+rests 9 in 10, most K 1024: mean square miss after a read over the move's mean square
+   r/w    middle    shares  one rule
+  0.01   831.052     3.843     3.851
+   0.1     8.343     3.832     3.208
+   0.3     1.017     3.873     0.669
+   0.5     0.479     3.831     0.338
+     1     0.290     3.852     0.253
+     2     0.263     3.859     0.255
+     4     0.264     3.810     0.262
+     8     0.264     3.815     0.264
+steady, most K 1024: mean square miss after a read over the move's mean square
+   r/w    middle    shares  one rule
+  0.01   833.333     1.304     1.320
+   0.1     8.317     1.271     1.298
+   0.3     0.925     1.334     0.787
+   0.5     0.402     1.290     0.509
+     1     0.071     1.270     0.071
+     2     0.068     1.291     0.068
+     4     0.064     1.345     0.064
+     8     0.061     1.413     0.061
+to and fro, most K 1024: mean square miss after a read over the move's mean square
+   r/w    middle    shares  one rule
+  0.01   833.390     0.308     0.541
+   0.1     8.107     0.441     0.304
+   0.3     0.831     0.570     0.778
+   0.5     0.274     0.352     0.394
+     1     0.122     0.430     0.243
+     2     0.111     0.317     0.111
+     4     0.104     0.355     0.104
+     8     0.100     0.414     0.100
+ten on, ten back, most K 1024: mean square miss after a read over the move's mean square
+   r/w    middle    shares  one rule
+  0.01   833.479     1.188     1.174
+   0.1     8.317     1.179     1.188
+   0.3     0.925     1.191     0.714
+   0.5     0.402     1.184     0.372
+     1     0.071     1.181     0.071
+     2     0.064     1.230     0.064
+     4     0.069     1.201     0.069
+     8     0.073     1.198     0.073
+after a rest, then a steady move of w/10: the worst miss, in w
+  rest   10    0.500    0.651    0.463
+  rest   40    0.500    2.893    0.999
+  rest  160    0.500    8.451    1.000
+  rest  640    0.500    9.742    1.000
+a thing that holds still: bits of home's miss won a read, reads 40 to 200, by the median
+  0.182
+300 laws of move, each its own mix of sizes, a way preferred and runs: rms step over rms move + w, early and late; and the bound by hand
+  largest 1.15 early, 1.13 late; largest miss over max(w, half the place kept) 1.0000
