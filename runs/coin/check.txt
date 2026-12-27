@@ -1,0 +1,12 @@
+1. 400 photographs, the coin from the table (u = 0) to 19/20 of the way up to the camera
+   every length comes out 1 - u of itself: wrong in 0 of 26400. every area (1 - u)^2: wrong in 0 of 400
+   how two of the things stand to each other is right whatever u is: wrong in 0 of 400, so nothing among them shows it
+   a cube told by its edge: (1 - u)^3. a coin a quarter of the way up: length 3/4, area 9/16, volume 27/64
+2. Any one of the things, known, does as the coin does: with one length measured the rest are right
+   wrong in 0 of 400
+3. What is put in: a camera not straight above gives no one factor. The table tilted by a slope g = 1/4, lengths across it told by a coin at its middle
+   at    -1 a short length comes out 0.852 of itself
+   at  -1/2 a short length comes out 0.922 of itself
+   at   1/2 a short length comes out 1.089 of itself
+   at     1 a short length comes out 1.190 of itself
+4. The camera moved away with the coin where it is, a quarter up: D times 1, 2, 4, 8 leaves 3/4, 7/8, 15/16, 31/32

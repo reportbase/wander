@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A coin in a photo</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 9, "The zero: a unit carried in",
+   and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+.stack { display: flex; flex-direction: column; gap: 22px; min-width: 0; } .stack[hidden] { display: none; }
+#side, #out, #every, #mine, #life { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; } .grab { touch-action: none; cursor: grab; } #every { cursor: pointer; }
+#side:focus:not(:focus-visible), #out:focus:not(:focus-visible), #mine:focus:not(:focus-visible), #life:focus:not(:focus-visible) { outline: none; } #life { touch-action: none; cursor: move; } #mine { max-height: 70vh; }
+@media (max-width: 640px) { body { padding-top: 16px; } main, .stack { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 10px; } .duo { gap: 10px; } .duo.top { grid-template-columns: minmax(0, 1fr); gap: 14px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>A coin in a photo</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegC">The coin</span><div class="seg" id="segC" role="group" aria-labelledby="lsegC"><button type="button" data-v="table">On the table</button><button type="button" data-v="held">Held nearer</button><button type="button" data-v="none">No coin</button></div></div>
+      <div class="ctl"><span id="lsegD">The camera</span><div class="seg" id="segD" role="group" aria-labelledby="lsegD"><button type="button" data-v="near">Near</button><button type="button" data-v="far">Far</button></div></div>
+      <div class="ctl"><span id="lsegP">The photo</span><div class="seg" id="segP" role="group" aria-labelledby="lsegP"><button type="button" data-v="table">This table</button><button type="button" data-v="mine">Your own</button></div></div>
+    </div>
+  </div>
+  <input type="file" id="file" accept="image/*" hidden>
+
+  <div id="table" class="stack">
+  <div class="duo top">
+    <div class="figure"><svg id="photo" viewBox="0 0 360 252" role="img" aria-label="A photo taken from straight above a table: a coin, in blue, with a key, a leaf, a stamp and a pencil round it. A coin nearer the camera comes out larger in it."></svg></div>
+    <div class="figure"><svg id="side" viewBox="0 0 360 252" tabindex="0" role="group" aria-label="The same from the side: the camera above the table, the coin, and the piece of the table the coin covers in the photo. Drag the coin up or down, or the camera; or use the up and down arrows, with shift for the camera."><g id="sideD"></g><circle id="gCam" class="grab" r="30" fill="transparent"/><circle id="gCoin" class="grab" r="26" fill="transparent"/></svg></div>
+  </div>
+  <div class="figure"><svg id="out" tabindex="0" role="group" aria-label="The coin, the key, the leaf, the stamp and the pencil at their true size, dark, and over each in green the size the photo gives it. With no coin, pull any green one until it fits and all the rest fit with it; or use the arrow keys."><g id="outD"></g><g id="gOut" class="grab"></g></svg></div>
+  <div class="duo">
+    <div class="figure"><svg id="jars" viewBox="0 0 360 264" role="img" aria-label="Three jars, for a length, an area and a volume, filled to what the photo gives. The dashed line is where they are right. The area is off by the square of what the length is off by, the volume by its cube."></svg></div>
+    <div class="figure"><svg id="every" viewBox="0 0 360 264" role="img" aria-label="Every factor a length can be off by, from a third to three times, by doublings, and what it does to a length, an area and a volume: three lines that meet where all are right. Press anywhere to set it."></svg></div>
+  </div>
+  </div>
+
+  <div id="own" class="stack" hidden>
+  <div class="figure"><svg id="mine" tabindex="0" role="group" aria-label="Your photo, with a ring to lay on the coin in it. Drag the ring, and its rim to the coin's edge; or use the arrow keys, with shift for its size."><g id="mineD"></g><g id="mineR"></g><circle id="gMove" class="grab" fill="transparent"/><circle id="gRim" class="grab" fill="transparent"/></svg></div>
+  <div class="figure"><svg id="life" tabindex="0" role="group" aria-label="Your photo at the size of life. Hold a coin like the one in it to the screen and draw the ring to fit it; then what was photographed is as large as it is. Drag to move about."><g id="lifeD"></g><g id="lifeR"></g><circle id="gRing" class="grab" r="26" fill="transparent"/></svg></div>
+  </div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // A COIN IN A PHOTO (27 Dec 2026, Tom, asked whether to build a photo with a coin in it, where one measured thing gives every size: "yes, build the coin photo"; plans/claim-demos.md, section 32).
+  // The paper's section 9, "The zero: a unit carried in" (C9.6), and section 6, "B = A and B*" (R1613, R1766, R1768); runs/coin/check.py.
+  //
+  // THE PHOTO is taken from straight above a table. It tells how the things on it stand to each other and no size: a table twice as large with the camera twice as far off leaves the same photo.
+  // THE COIN, in blue, is a, and its size A is known. Read each thing against it, b/a, and it has a size: B = A (b/a). The coin is a bridge, an amount carried in.
+  // AT TRUE SIZE stand the things themselves, dark, and over each, in green, the size the photo gives it. With the coin on the table they fit.
+  // TAKEN AWAY, two ways. No coin: a size is declared, and every green line is off by the one factor. Pull any one of them until it fits and all the rest fit with it, so any one known thing does. The coin held nearer the camera: it comes out larger in the photo, and everything told by it comes out small, each length 1 - u of itself for a coin a share u of the way up. How the things stand to each other is right all the while, so nothing among them shows it.
+  // HOW MUCH: a length is off by the factor, an area by its square, a volume by its cube.
+  // YOUR OWN PHOTO: put the ring on the coin in it, hold a coin like it to the screen and draw the other ring to fit, and what was photographed is on the screen at its true size. Lay the thing itself on it. The photo stays on the device and nothing is sent.
+  // Put in: that the camera is straight above, and that the things lie flat; seen aslant there is no one factor. A demonstration, never evidence.
+  var $ = function (id) { return document.getElementById(id); }, f1 = function (x) { return x.toFixed(1); }, PI = Math.PI, q = new URLSearchParams(location.search);
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var FG = 'var(--fg)', OVER = 'var(--over)', LINE = 'var(--line)', FAINT = 'var(--faint)', HAIR = 'var(--hair)', PANEL = 'var(--panel)', A = 'var(--a)';
+  var NEAR = 1.28, FAR = 2.5, LIFT = 0.6, R = 0.1, st = { coin: 'table', D: 1.6, u: 0, guess: 0.7, mine: false, move: 0 };         // D the camera's height, u how much of the way up to it the coin is, R half the coin's width
+
+  // ── THE THINGS, each drawn once from its lower left corner, a unit being ten coins' half-widths ──
+  function ell(x, y, a, b) { return 'M' + (x - a) + ' ' + y + 'a' + a + ' ' + b + ' 0 1 0 ' + 2 * a + ' 0a' + a + ' ' + b + ' 0 1 0 ' + -2 * a + ' 0Z'; }
+  function stamp() { var p = 'M0 0', i; for (i = 0; i < 4; i++) p += 'h.022a.013 .013 0 0 1 .026 0h.012'; for (i = 0; i < 5; i++) p += 'v-.017a.013 .013 0 0 1 0 -.026v-.017'; for (i = 0; i < 4; i++) p += 'h-.012a.013 .013 0 0 1 -.026 0h-.022'; for (i = 0; i < 5; i++) p += 'v.017a.013 .013 0 0 1 0 .026v.017'; return p + 'Z'; }                // flat, as all of them are: a die has a top, nearer the camera than the table, and would come out large
+  var THINGS = [
+    { id: 'pencil', w: 1.1, h: 0.075, grip: 0.5, at: [-0.02, 0.47, 5], out: 'M0 -.014Q0 -.075 .02 -.075H.93L1.1 -.0375L.93 0H.02Q0 0 0 -.014Z', in: 'M.07 -.075V0M.11 -.075V0M.93 -.075L.915 -.05L.93 -.025L.915 0M1.055 -.047V-.028M.11 -.025H.915M.11 -.05H.915' },
+    { id: 'key', w: 0.52, h: 0.2, grip: 0.5, at: [0.5, -0.36, 28], out: 'M.1 0A.1 .1 0 1 1 .187 -.15L.195 -.125H.5L.52 -.1L.5 -.078H.47V-.03H.44V-.055H.415V-.02H.38V-.078H.195L.187 -.05A.1 .1 0 0 1 .1 0Z', in: ell(0.075, -0.1, 0.036, 0.036) + 'M.21 -.102H.48' },
+    { id: 'leaf', w: 0.56, h: 0.3, at: [-0.62, -0.2, -16], out: 'M0 -.05Q.05 -.075 .09 -.095C.1 -.24 .24 -.32 .56 -.27C.52 -.06 .32 .03 .12 -.075Q.06 -.055 .008 -.025Z', in: 'M.1 -.085Q.3 -.16 .5 -.25M.19 -.12L.21 -.21M.3 -.165L.34 -.255M.22 -.13L.31 -.075M.33 -.175L.42 -.125' },
+    { id: 'stamp', w: 0.24, h: 0.3, at: [0.5, 0.12, 14], out: stamp(), in: 'M.045 -.045V-.255H.195V-.045ZM.045 -.1L.09 -.165L.125 -.12L.15 -.15L.195 -.095' + ell(0.15, -0.205, 0.02, 0.02) }];
+  function thing(t, k, fill, edge, w) { var s = '<path d="' + t.out + '" fill="' + fill + '" stroke="' + edge + '" stroke-width="' + (w / k).toFixed(5) + '" stroke-linejoin="round"/>'; if (t.in) s += '<path d="' + t.in + '" fill="none" stroke="' + edge + '" stroke-width="' + (w * 0.6 / k).toFixed(5) + '" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>'; return s; }
+  function coin(x, y, r, id) { var s = '<circle ' + (id ? 'id="' + id + '" ' : '') + 'cx="' + f1(x) + '" cy="' + f1(y) + '" r="' + r.toFixed(3) + '" fill="' + A + '"/><circle cx="' + f1(x) + '" cy="' + f1(y) + '" r="' + f1(r * 0.8) + '" fill="none" stroke="#fff" stroke-width="' + f1(Math.max(0.8, r * 0.07)) + '" opacity="0.8"/>', p = ''; for (var i = 0; i < 10; i++) { var a = i * PI / 5, k = i % 2 ? 0.22 : 0.52; p += (i ? 'L' : 'M') + f1(x + Math.sin(a) * r * k) + ' ' + f1(y - Math.cos(a) * r * k); } return s + '<path d="' + p + 'Z" fill="#fff" opacity="0.85"/>'; }
+
+  // ── WHAT THE PHOTO HAS, and the size it gives ──
+  var CX = 0.0, CY = 0.06, C = 230;                                                                                                       // where the coin is on the table, and how large the camera draws a thing one unit wide one unit off
+  function drawn() { return { thing: C / st.D, coin: C / (st.D * (1 - st.u)) }; }                                                       // how large a unit comes out in the photo, on the table and where the coin is
+  function told() { if (st.coin === 'none') return st.guess; var p = drawn(), wide = 2 * R * p.coin; return p.thing * (2 * R / wide); }     // a thing against the coin, times the coin's own size
+  function drawPhoto() { var W = 360, H = 252, p = drawn(), s = '<defs><clipPath id="pc"><rect x="9" y="9" width="342" height="234" rx="2"/></clipPath></defs><rect x="0.5" y="0.5" width="359" height="251" rx="5" fill="' + PANEL + '" stroke="' + HAIR + '"/><g clip-path="url(#pc)"><rect x="9" y="9" width="342" height="234" fill="' + FAINT + '"/><g transform="translate(180 126)">';
+    var k = p.thing; for (var i = -6; i <= 6; i++) s += '<path d="M-200 ' + f1((i + 0.5) * 0.36 * k) + 'H200" stroke="' + HAIR + '" stroke-width="1.6"/>';
+    THINGS.forEach(function (t) { s += '<g transform="translate(' + f1(t.at[0] * k) + ' ' + f1(t.at[1] * k) + ') rotate(' + t.at[2] + ') scale(' + k.toFixed(3) + ') translate(' + -t.w / 2 + ' ' + t.h / 2 + ')">' + thing(t, k, PANEL, FG, 1.5) + '</g>'; });
+    if (st.coin !== 'none') { var x = CX * p.coin, y = CY * p.coin, up = st.u * 26; if (up > 0.5) s += '<circle cx="' + f1(x + up * 0.55) + '" cy="' + f1(y + up) + '" r="' + f1(R * p.coin) + '" fill="#000" opacity="0.14"/>'; s += coin(x, y, R * p.coin); }
+    $('photo').innerHTML = s + '</g></g>'; }
+
+  // ── FROM THE SIDE: the camera, the table, and how much of the table the coin covers ──
+  var SC = 77, SY = 236;
+  function drawSide() { var W = 360, x0 = 180, cy = SY - st.D * SC, h = st.u * st.D, s = '', half = 171 / C * st.D * SC, on = st.coin !== 'none';
+    s += '<path d="M' + x0 + ' ' + f1(cy) + 'L' + f1(x0 - half) + ' ' + SY + 'H' + f1(x0 + half) + 'Z" fill="' + FAINT + '" opacity="0.75"/>';
+    if (on) { var c = x0 + CX * SC, y = SY - h * SC, r = R * SC, k = 1 / (1 - st.u); s += '<path d="M' + x0 + ' ' + f1(cy) + 'L' + f1(c + -r * k) + ' ' + SY + 'H' + f1(c + r * k) + 'Z" fill="' + A + '" opacity="0.17"/><path d="M' + x0 + ' ' + f1(cy) + 'L' + f1(c - r * k) + ' ' + SY + 'M' + x0 + ' ' + f1(cy) + 'L' + f1(c + r * k) + ' ' + SY + '" stroke="' + A + '" stroke-width="1.3" stroke-dasharray="4 4"/>'; }
+    s += '<path d="M10 ' + SY + 'H350" stroke="' + FG + '" stroke-width="4" stroke-linecap="round"/>';
+    THINGS.forEach(function (t) { var a = t.at[2] * PI / 180, w = (Math.abs(Math.cos(a)) * t.w + Math.abs(Math.sin(a)) * t.h) * SC, tall = 3; if (t.id === 'pencil') return; s += '<rect x="' + f1(x0 + t.at[0] * SC - w / 2) + '" y="' + f1(SY - 2 - tall) + '" width="' + f1(w) + '" height="' + f1(tall) + '" rx="1.5" fill="' + PANEL + '" stroke="' + LINE + '" stroke-width="1.4"/>'; });
+    if (on) s += (h > 0.02 ? '<path d="M' + f1(c) + ' ' + SY + 'V' + f1(y) + '" stroke="' + A + '" stroke-width="1.4" opacity="0.6"/>' : '') + '<path d="M' + f1(c - r) + ' ' + f1(y - 4) + 'H' + f1(c + r) + '" stroke="' + A + '" stroke-width="7" stroke-linecap="round"/>' + arrows(c, y - 23, A);
+    s += '<path d="M' + f1(x0 - 9) + ' ' + f1(cy - 9) + 'L' + f1(x0 - 14) + ' ' + f1(cy + 1) + 'H' + f1(x0 + 14) + 'L' + f1(x0 + 9) + ' ' + f1(cy - 9) + 'Z" fill="' + FG + '"/><rect x="' + (x0 - 21) + '" y="' + f1(cy - 28) + '" width="42" height="21" rx="4" fill="' + FG + '"/>' + arrows(x0 + 34, cy - 17, FG); $('sideD').innerHTML = s;
+    var g = $('gCam'), b = $('gCoin'); g.setAttribute('cx', x0); g.setAttribute('cy', f1(cy - 16)); b.setAttribute('cx', on ? c : -99); b.setAttribute('cy', on ? f1(y - 4) : -99); }
+  function arrows(x, y, ink) { return '<path d="M' + f1(x - 4) + ' ' + f1(y - 4) + 'l4 -5l4 5M' + f1(x - 4) + ' ' + f1(y + 4) + 'l4 5l4 -5" fill="none" stroke="' + ink + '" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>'; }
+
+  // ── AT TRUE SIZE: the things themselves, and over them the size the photo gives ──
+  var MOST = 1.7, LEAST = 0.35, O = null;
+  function drawOut() { var wide = $('out').clientWidth >= 560, W = wide ? 832 : 360, k = wide ? 292 : 130, m = wide ? 26 : 10, s = '', f = told(), low = wide ? 176 : 82, base = low + (wide ? 58 : 34), H = base + 16, free = st.coin === 'none', x = m, rest = [THINGS[1], THINGS[2], THINGS[3]], need = 2 * R * k + rest.reduce(function (n, t) { return n + t.w * MOST * k; }, 0), gap = (W - 2 * m - need) / 3, spots = []; O = { W: W, H: H, k: k, spots: spots };
+    s += coin(x + R * k, low - R * k, R * k); if (free) s = '<circle cx="' + f1(x + R * k) + '" cy="' + f1(low - R * k) + '" r="' + f1(R * k) + '" fill="none" stroke="' + LINE + '" stroke-width="1.6" stroke-dasharray="4 4"/>'; x += 2 * R * k + gap;
+    rest.forEach(function (t) { spots.push([t, x, low]); x += t.w * MOST * k + gap; }); spots.push([THINGS[0], m, base]);
+    spots.forEach(function (p) { s += '<g transform="translate(' + f1(p[1]) + ' ' + p[2] + ') scale(' + k + ')">' + thing(p[0], k, FAINT, FG, wide ? 2.2 : 1.5) + '</g>'; });
+    spots.forEach(function (p) { var t = p[0], K = k * f; s += '<g transform="translate(' + f1(p[1]) + ' ' + p[2] + ') scale(' + K.toFixed(3) + ')"><path d="' + t.out + '" fill="' + OVER + '" fill-opacity="0.13" stroke="' + OVER + '" stroke-width="' + ((wide ? 3 : 2.2) / K).toFixed(5) + '" stroke-linejoin="round"/></g>'; if (free) s += '<circle cx="' + f1(p[1] + t.w * K) + '" cy="' + f1(p[2] - t.h * (t.grip || 1) * K) + '" r="' + (wide ? 8 : 6) + '" fill="' + OVER + '" stroke="' + PANEL + '" stroke-width="2.5"/>'; });
+    $('out').setAttribute('viewBox', '0 0 ' + W + ' ' + H); $('outD').innerHTML = s; var g = $('gOut'); g.innerHTML = free ? spots.map(function (p, i) { return '<circle data-i="' + i + '" cx="' + f1(p[1] + p[0].w * k * f) + '" cy="' + f1(p[2] - p[0].h * (p[0].grip || 1) * k * f) + '" r="' + (wide ? 26 : 20) + '" fill="transparent"/>'; }).join('') : ''; }
+
+  // ── HOW MUCH OF A LENGTH, AN AREA AND A VOLUME: three jars, filled to what the photo gives, the line where they are right ──
+  function mark(i, x, y, r, ink) { if (i === 0) return '<path d="M' + (x - r) + ' ' + y + 'h' + 2 * r + '" stroke="' + ink + '" stroke-width="3" stroke-linecap="round"/>'; if (i === 1) return '<rect x="' + (x - r) + '" y="' + (y - r) + '" width="' + 2 * r + '" height="' + 2 * r + '" fill="' + ink + '" fill-opacity="0.18" stroke="' + ink + '" stroke-width="2"/>'; var a = r * 0.87, b = r * 0.5; return '<path d="M' + x + ' ' + f1(y - r) + 'L' + f1(x + a) + ' ' + f1(y - b) + 'V' + f1(y + b) + 'L' + x + ' ' + f1(y + r) + 'L' + f1(x - a) + ' ' + f1(y + b) + 'V' + f1(y - b) + 'ZM' + x + ' ' + y + 'V' + f1(y + r) + 'M' + x + ' ' + y + 'L' + f1(x + a) + ' ' + f1(y - b) + 'M' + x + ' ' + y + 'L' + f1(x - a) + ' ' + f1(y - b) + '" fill="' + ink + '" fill-opacity="0.18" stroke="' + ink + '" stroke-width="2" stroke-linejoin="round"/>'; }
+  function drawJars() { var f = told(), y1 = 214, one = 104, top = 16, s = ''; [0, 1, 2].forEach(function (i) { var x = 68 + i * 112, v = Math.pow(f, i + 1), h = v * one, past = h > y1 - top; h = Math.min(h, y1 - top); s += '<rect x="' + (x - 34) + '" y="' + f1(y1 - h) + '" width="68" height="' + f1(h) + '" rx="3" fill="' + OVER + '" opacity="0.8"/>' + (past ? '<path d="M' + (x - 9) + ' 32l9 -9l9 9" fill="none" stroke="' + PANEL + '" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>' : '') + '<path d="M' + (x - 38) + ' ' + (y1 - one) + 'V' + y1 + 'H' + (x + 38) + 'V' + (y1 - one) + '" fill="none" stroke="' + LINE + '" stroke-width="2"/>' + mark(i, x, 242, 13, FG); });
+    $('jars').innerHTML = s + '<path d="M16 ' + (y1 - one) + 'H344" stroke="' + FG + '" stroke-width="2.6" stroke-dasharray="7 5"/>'; }
+
+  // ── EVERY FACTOR, by doublings: a length, an area and a volume ──
+  var EX = 170, EW = 116, EY = 134;                                                                                                       // where a thing comes out as it is, and how far a doubling is
+  function drawEvery() { var f = told(), l = Math.log2(f), s = '<defs><clipPath id="ec"><rect x="14" y="14" width="332" height="226"/></clipPath></defs>', U = 26;
+    if (st.coin !== 'none') s += '<rect x="' + f1(EX + Math.log2(1 - LIFT) * EW) + '" y="14" width="' + f1(-Math.log2(1 - LIFT) * EW) + '" height="226" rx="6" fill="' + A + '" opacity="0.09"/>';
+    for (var i = -1; i <= 1; i++) s += '<path d="M' + (EX + i * EW) + ' 250v8" stroke="' + LINE + '" stroke-width="1.5"/>'; s += '<path d="M14 ' + EY + 'H346" stroke="' + FG + '" stroke-width="2.6" stroke-dasharray="7 5"/><path d="M' + EX + ' 14V240" stroke="' + HAIR + '" stroke-width="1.5"/><g clip-path="url(#ec)">';
+    [0, 1, 2].forEach(function (p) { s += '<path d="M' + (EX - 2 * EW) + ' ' + (EY + 2 * U * (p + 1)) + 'L' + (EX + 2 * EW) + ' ' + (EY - 2 * U * (p + 1)) + '" stroke="' + OVER + '" stroke-width="' + (1.6 + p * 0.9) + '" opacity="0.65"/>'; });
+    s += '<path d="M' + f1(EX + l * EW) + ' 14V240" stroke="' + (st.coin === 'none' ? OVER : A) + '" stroke-width="2"/>'; [0, 1, 2].forEach(function (p) { s += '<circle cx="' + f1(EX + l * EW) + '" cy="' + f1(EY - l * U * (p + 1)) + '" r="5.4" fill="' + OVER + '" stroke="' + PANEL + '" stroke-width="2"/>'; }); s += '</g>';
+    $('every').innerHTML = s + '<g>' + mark(0, 334, 82, 8, FG) + mark(1, 333, 44, 7, FG) + mark(2, 284, 30, 10, FG) + '</g>'; }
+
+  function marks() { [].forEach.call($('segC').children, function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === st.coin)); }); [].forEach.call($('segP').children, function (b) { b.setAttribute('aria-pressed', String((b.dataset.v === 'mine') === st.mine)); }); $('segD').parentNode.hidden = $('segC').parentNode.hidden = $('table').hidden = st.mine; $('own').hidden = !st.mine; }
+  function draw() { drawPhoto(); drawSide(); drawOut(); drawJars(); drawEvery(); }
+  function show() { marks(); if (st.mine) drawMine(); else draw(); }
+
+  // ── MOVES ──
+  function stop() { st.move++; }
+  function glide(to, ms, after) { var me = ++st.move, from = {}, t0 = 0; Object.keys(to).forEach(function (k) { from[k] = st[k]; }); if (calm || q.get('go') === '0') { Object.keys(to).forEach(function (k) { st[k] = to[k]; }); draw(); if (after) after(); return; }
+    requestAnimationFrame(function go(t) { if (me !== st.move) return; if (!t0) t0 = t; var x = Math.min(1, (t - t0) / ms), e = x * x * (3 - 2 * x); Object.keys(to).forEach(function (k) { st[k] = from[k] + (to[k] - from[k]) * e; }); draw(); if (x < 1) requestAnimationFrame(go); else if (after) after(); }); }
+  function breathe() { var me = ++st.move, t0 = 0; if (calm || q.get('go') === '0') { st.guess = 0.7; draw(); return; } requestAnimationFrame(function go(t) { if (me !== st.move) return; if (!t0) t0 = t; var x = Math.min(1, (t - t0) / 5200); st.guess = Math.exp(0.5 * Math.sin(x * 3 * PI) * (1 - x) + Math.log(0.7) * x * x); draw(); if (x < 1) requestAnimationFrame(go); }); }   // no size fits the photo better than another. it comes to rest on a wrong one
+  function setCoin(c) { stop(); st.coin = c; marks(); if (c === 'none') { st.u = 0; breathe(); } else glide({ u: c === 'held' ? 0.4 : 0 }, 800); }
+  function height(u) { st.u = Math.max(0, Math.min(LIFT, u)); if (st.u < 0.015) st.u = 0; st.coin = st.u ? 'held' : 'table'; }
+  function size(f) { st.guess = Math.max(LEAST, Math.min(MOST, f)); if (Math.abs(st.guess - 1) < 0.02) st.guess = 1; }
+
+  // ── HANDS ──
+  function at(svg, e) { var b = svg.getBoundingClientRect(), v = svg.viewBox.baseVal; return [(e.clientX - b.left) * v.width / b.width, (e.clientY - b.top) * v.height / b.height]; }
+  function grip(el, svg, down, move) { var held = null; el.addEventListener('pointerdown', function (e) { e.preventDefault(); stop(); svg.focus({ preventScroll: true }); held = down(at(svg, e), e) || {}; el.setPointerCapture(e.pointerId); }); el.addEventListener('pointermove', function (e) { if (held) move(at(svg, e), held); }); el.addEventListener('pointerup', function () { held = null; }); el.addEventListener('pointercancel', function () { held = null; }); }
+  grip($('gCam'), $('side'), function (p) { return { d: p[1] - (SY - st.D * SC) }; }, function (p, h) { var hh = st.u; st.D = Math.max(NEAR, Math.min(FAR, (SY - (p[1] - h.d)) / SC)); st.u = hh; draw(); });
+  grip($('gCoin'), $('side'), function (p) { return { d: p[1] - (SY - st.u * st.D * SC) }; }, function (p, h) { height((SY - (p[1] - h.d)) / SC / st.D); marks(); draw(); });
+  grip($('gOut'), $('out'), function (p, e) { var s = O.spots[+(e.target.dataset.i || 0)]; return { s: s, off: p[0] - (s[1] + s[0].w * O.k * st.guess) }; }, function (p, h) { size((p[0] - h.off - h.s[1]) / (h.s[0].w * O.k)); draw(); });
+  $('side').onkeydown = function (e) { var d = e.key === 'ArrowUp' ? 1 : e.key === 'ArrowDown' ? -1 : 0; if (!d) return; e.preventDefault(); stop(); if (e.shiftKey || st.coin === 'none') st.D = Math.max(NEAR, Math.min(FAR, st.D + d * 0.05)); else height(st.u + d * 0.025); marks(); draw(); };
+  $('out').onkeydown = function (e) { var d = e.key === 'ArrowRight' || e.key === 'ArrowUp' ? 1 : e.key === 'ArrowLeft' || e.key === 'ArrowDown' ? -1 : 0; if (!d || st.coin !== 'none') return; e.preventDefault(); stop(); size(st.guess * Math.pow(1.03, d)); draw(); };
+  $('every').onclick = function (e) { var f = Math.pow(2, (at(this, e)[0] - EX) / EW); stop(); if (st.coin === 'none') size(f); else height(1 - f); marks(); draw(); };
+  $('segC').onclick = function (e) { var v = e.target.dataset.v; if (v) setCoin(v); };
+  $('segD').onclick = function (e) { var v = e.target.dataset.v; if (v) { var g = st.guess, u = st.u; glide({ D: v === 'far' ? FAR : NEAR }, 900); } };
+
+  // ── YOUR OWN PHOTO, and your own coin ──
+  var M = { src: null, w: 0, h: 0, x: 0, y: 0, r: 0, ring: 52, px: 0, py: 0 };
+  function drawMine() { if (!M.src) return; var k = M.w / 832 * ($('mine').clientWidth < 560 ? 832 / 360 : 1), s = '<image href="' + M.src + '" width="' + M.w + '" height="' + M.h + '"/>'; $('mine').setAttribute('viewBox', '0 0 ' + M.w + ' ' + M.h); if (!$('mineD').firstChild || M.fresh) $('mineD').innerHTML = s; M.fresh = false;
+    $('mineR').innerHTML = '<circle cx="' + f1(M.x) + '" cy="' + f1(M.y) + '" r="' + f1(M.r) + '" fill="' + A + '" fill-opacity="0.12" stroke="#fff" stroke-width="' + f1(6 * k) + '"/><circle cx="' + f1(M.x) + '" cy="' + f1(M.y) + '" r="' + f1(M.r) + '" fill="none" stroke="' + A + '" stroke-width="' + f1(3 * k) + '"/><circle cx="' + f1(M.x + M.r) + '" cy="' + f1(M.y) + '" r="' + f1(9 * k) + '" fill="' + A + '" stroke="#fff" stroke-width="' + f1(3 * k) + '"/>';
+    $('gMove').setAttribute('cx', f1(M.x)); $('gMove').setAttribute('cy', f1(M.y)); $('gMove').setAttribute('r', f1(Math.max(M.r, 22 * k))); $('gRim').setAttribute('cx', f1(M.x + M.r)); $('gRim').setAttribute('cy', f1(M.y)); $('gRim').setAttribute('r', f1(24 * k)); drawLife(); }
+  function drawLife() { var W = $('life').clientWidth, H = Math.round(Math.min(560, Math.max(320, W * 0.75))), g = M.ring / M.r, cx = M.ring + 18, cy = M.ring + 18, x = W / 2 - M.w * g / 2 + M.px, y = H / 2 - M.h * g / 2 + M.py; $('life').setAttribute('viewBox', '0 0 ' + W + ' ' + H); $('life').style.height = H + 'px';
+    if (!$('lifeD').firstChild || $('lifeD').dataset.n !== String(M.n)) { $('lifeD').innerHTML = '<image href="' + M.src + '" width="' + M.w + '" height="' + M.h + '"/>'; $('lifeD').dataset.n = M.n; } $('lifeD').firstChild.setAttribute('transform', 'translate(' + f1(x) + ' ' + f1(y) + ') scale(' + g.toFixed(5) + ')');
+    $('lifeR').innerHTML = '<circle cx="' + cx + '" cy="' + cy + '" r="' + (M.ring + 9) + '" fill="' + PANEL + '" opacity="0.94"/><circle cx="' + cx + '" cy="' + cy + '" r="' + M.ring + '" fill="' + A + '" fill-opacity="0.12" stroke="' + A + '" stroke-width="2.5"/><circle cx="' + f1(cx + M.ring * 0.7071) + '" cy="' + f1(cy + M.ring * 0.7071) + '" r="9" fill="' + A + '" stroke="' + PANEL + '" stroke-width="3"/>';
+    var h = $('gRing'); h.setAttribute('cx', f1(cx + M.ring * 0.7071)); h.setAttribute('cy', f1(cy + M.ring * 0.7071)); }
+  function open(img) { var k = Math.min(1, 1600 / Math.max(img.naturalWidth, img.naturalHeight)), c = document.createElement('canvas'); c.width = Math.max(1, Math.round(img.naturalWidth * k)); c.height = Math.max(1, Math.round(img.naturalHeight * k)); c.getContext('2d').drawImage(img, 0, 0, c.width, c.height); M.src = c.toDataURL('image/jpeg', 0.9); M.w = c.width; M.h = c.height; M.x = M.w / 2; M.y = M.h / 2; M.r = Math.min(M.w, M.h) * 0.12; M.px = M.py = 0; M.fresh = true; M.n = (M.n || 0) + 1; stop(); st.mine = true; show(); }
+  $('segP').onclick = function (e) { var v = e.target.dataset.v; if (v === 'mine') { if (M.src && !st.mine) { st.mine = true; show(); } else { $('file').value = ''; $('file').click(); } } else if (v) { st.mine = false; show(); } };
+  $('file').onchange = function () { var f = this.files && this.files[0]; if (!f) return; var u = URL.createObjectURL(f), i = new Image(); i.onload = function () { open(i); URL.revokeObjectURL(u); }; i.onerror = function () { URL.revokeObjectURL(u); }; i.src = u; };
+  grip($('gMove'), $('mine'), function (p) { return { x: p[0] - M.x, y: p[1] - M.y }; }, function (p, h) { M.x = Math.max(0, Math.min(M.w, p[0] - h.x)); M.y = Math.max(0, Math.min(M.h, p[1] - h.y)); drawMine(); });
+  grip($('gRim'), $('mine'), function (p) { return { o: p[0] - M.x - M.r }; }, function (p, h) { M.r = Math.max(M.w * 0.008, Math.min(M.w / 2, p[0] - M.x - h.o)); drawMine(); });
+  grip($('gRing'), $('life'), function (p) { return { o: (p[0] + p[1]) / 2 }; }, function (p, h) { var m = (p[0] + p[1]) / 2; M.ring = Math.max(18, Math.min(140, M.ring + (m - h.o) / 1.7071)); h.o = m; drawLife(); });
+  (function () { var held = null, el = $('life'); el.addEventListener('pointerdown', function (e) { if (e.target === $('gRing')) return; held = [e.clientX - M.px, e.clientY - M.py]; el.setPointerCapture(e.pointerId); }); el.addEventListener('pointermove', function (e) { if (!held) return; M.px = e.clientX - held[0]; M.py = e.clientY - held[1]; drawLife(); }); el.addEventListener('pointerup', function () { held = null; }); el.addEventListener('pointercancel', function () { held = null; }); })();
+  $('mine').onkeydown = function (e) { var s = M.w * 0.004, m = { ArrowLeft: [-s, 0], ArrowRight: [s, 0], ArrowUp: [0, -s], ArrowDown: [0, s] }[e.key]; if (m) { e.preventDefault(); if (e.shiftKey) M.r = Math.max(M.w * 0.008, M.r + m[0] - m[1]); else { M.x += m[0]; M.y += m[1]; } drawMine(); } };
+  $('life').onkeydown = function (e) { var d = { ArrowUp: 1, ArrowRight: 1, ArrowDown: -1, ArrowLeft: -1 }[e.key]; if (d) { e.preventDefault(); M.ring = Math.max(18, Math.min(140, M.ring + d * 0.5)); drawLife(); } };
+
+  window.addEventListener('resize', show);
+  window.__coin = { state: st, mine: M, told: told, drawn: drawn, things: THINGS, height: function (u) { stop(); height(u); show(); }, size: function (f) { stop(); st.coin = 'none'; st.u = 0; size(f); show(); }, show: show };
+  var c0 = q.get('coin'); if (c0 === 'held' || c0 === 'none') st.coin = c0; if (q.get('camera') === 'far') st.D = FAR; if (q.get('camera') === 'near') st.D = NEAR;
+  var u0 = parseFloat(q.get('up')), s0 = parseFloat(q.get('size')); if (st.coin === 'held') st.u = 0.4; if (u0 >= 0) height(u0); if (s0 > 0) { st.coin = 'none'; st.u = 0; size(s0); }
+  show(); if (q.get('go') !== '0' && !calm) { if (st.coin === 'none' && !(s0 > 0)) breathe(); else if (st.coin === 'table') { st.u = 0.5; glide({ u: 0 }, 1500); } else if (st.coin === 'held') { var h1 = st.u; st.u = 0; glide({ u: h1 }, 1300); } }
+})();
+</script>
+</body>
+</html>
