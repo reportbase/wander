@@ -66,3 +66,22 @@ wording goes to Tom after the run.
 **Not taken up.** The move with K held for a thing that moves, where the most it can move is put in (R1847): by R1903's
 reason that number would be in the key too, since its records are strings the handover makes. Vantages whose places are
 not given, for a thing that moves.
+
+## Results (27 December 2026, Tom: "yes")
+
+Run as written, two minutes; output `runs/key-moving/check.txt`. Every prediction held.
+
+*Part 1.* Read from the record and its key alone, the place held the thing at 1.0000 of acts for all four laws. Ratio ½
+against 1: the same record through act 2 for 0.7500 of things, through act 12 for none. Every record of the 10,000
+worked exactly is the handover's of a place that holds still, at K = 192, the least that holds all their places: by act
+12 a moving thing's record has places up to 192 from home.
+
+*Part 2.* Paired right: never caught, in all three set-ups. The plane with two vantages: never caught at any shift, on
+every path. The plane with three: ±1 caught at 0.443 and 0.441 of acts, ±2 at 0.573 and 0.569, every path caught at
+every wrong shift. Space with two: ±1 at 0.603 and 0.603, ±2 at 0.722 and 0.724, every path caught.
+
+**What it comes to.** For one record of a thing that moves, read by the first page's write, R1903's key is enough, and
+the move is the paint: the record holds which place the thing was in at every act without it. Which acts of two records
+go together is told by more reads: by three vantages in the plane or two in space, as finely as the places go. With two
+in the plane nothing tells it, and it would have to be kept with the records. The vantages' places and facing were given
+here. The move with K held, and vantages not given, are still open. No wording is made; that goes to Tom.
