@@ -1,0 +1,6 @@
+A. by the turns home marks one other place on its read, the place across: 7979 places tried, 0 against
+B. by all the moves home marks no other place on its read: 2000 tried, 0 against
+C. K from 2 to 40, a read through two places drawn: K steps to the place across and 2K home, 0 against
+D. a turn: the share of the weight not near one place, after 0, 10, 40, 160 goes: [0.899, 0.9, 0.9, 0.899]
+D. a stretch: the share of the weight not near one place, after 0, 10, 40, 160 goes: [0.899, 0.211, 0.001, 0.0]
+D. a shear: the share of the weight not near one place, after 0, 10, 40, 160 goes: [0.899, 0.717, 0.021, 0.001]
