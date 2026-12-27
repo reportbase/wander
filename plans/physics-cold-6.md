@@ -8,7 +8,7 @@ what they lean on. My list was made first and was not shown to it. Each point be
 the rulings, in the runs' own plans and outputs, or by calculation (`runs/physics-cold/sixth.py`, its parts named in
 brackets). Line numbers are the paper's as it stood. There are 50 repairs. One of them touches a ruling's words (R1301),
 and a wording for it is offered below; one puts right a finding that R1310 records. Nothing in the paper was changed by
-the reading.
+the reading. The repairs were made the same day, below.
 
 **In short.** Most of the figures were worked again, and they come out as the runs have them. What is wrong is what some
 of them are said to be figures of. Four matter most. The section takes two sums for one: the pull at a place, which is
@@ -18,6 +18,34 @@ space the law of parting that the section gives is not the law (row 16). It says
 as even stations do. They do, less sharply: the check was made on a real number where the law's is complex (row 17). And
 it says that the total of two overlapping lines "survives every method", where the second of two methods lost it, and
 with it four predictions of five, which the section does not say (rows 28 and 29).
+
+## What was done
+
+27 December 2026 (Tom, asked whether to make them and record the wording: "yes, make the 50 repairs and record the
+ruling"). All 50 are made as listed below, the six passages as drafted, and the wording is R1917. With these
+differences.
+
+- Row 1: the spread that a height is the total over is said, 2πd² for the point's and πd for the rod's.
+- Rows 4 and 5: what falls freely does not feel "the part of a pull that is the same from place to place", where the
+  draft had "alike all round"; and that the π comes in with the counting against the whole round is said once more, with
+  R1917.
+- Row 17: "in five of the six layouts the row's error is at most 2 to 9 times the smear's, and in the deeper one hardly
+  over it".
+- Row 41: that K here is twice the count from home to the horizon is said in the passage; and the stretch is given by
+  its two ends' distances from the foot, since x is wanted for the law.
+- Row 43: the height a pull is met at is h in both passages, and no letter b.
+- Row 44: six entries are added, Oliveira and others (2026) being the sixth, as its abstract alone. Ethanol's source is
+  named in the text, as DEN's and the other data are.
+- The section's title is "One curve, Gauss's total with no π, and the fine read".
+
+The lines of "Seen on the way" are put right too: *Reads and Writes* §13, §16 and the closing, with claims C13.6 and
+CL.3 and a change note; essays 17, 33 and 39, the essays' own list and `papers/essays/corrections.md`; a note beside
+R1301 and R1310; and a dated note at the end of `plans/gsh-plan.md`, `plans/act-plan.md`, `plans/acs-plan.md` and
+`plans/sep-plan.md`.
+
+Checked: each figure of the new section against the script's output or the runs'; every ruling named before is still
+named, but for four that hold up nothing now said (R1065, R1206, R1229, R1240); the map and the claims page. `npm test`
+was not run, since no page is touched.
 
 ## Repairs: said as so, and not so as it stands (31)
 
@@ -42,8 +70,8 @@ with it four predictions of five, which the section does not say (rows 28 and 29
 | 17 | 1556 to 1557, 1566 | At one station a mass the row resonates, "which the read's own spacing never does". It does, less sharply. ACS checked x/sinh x for a real x, and the x of the law is complex. The row's error is up to 2.3 times the smear's in the first layout, 2.9 to 8.8 times in four of the others, and hardly over it in the deeper one [14]. | As drafted below, with a dated note in `plans/acs-plan.md`. |
 | 18 | 1555 to 1561 | "1,234 times" what is not said (the smear's error), and it is for 64 rods: 605 for 32, 1,862 for 96 [9]. "Each end within 0.13%" is the left end's, at the finer spacing, up to x = 2.7 and after the correction; the right end's is 0.16%, the coarser spacing's 0.63%, and before the correction an end strays by up to 3.9% and 7.7%. "End by end it holds everywhere": as far as was tried. "Hardly the size" is so of ends far from the foot; under the read it is the size that is changed [9]. "Within a twelfth" is 0.085, a little more than one. | As drafted below. |
 | 19 | 1555 to 1557 | That the rods are nearer the line than the standpoint is, 1 against 4, is not said. Read from 0.7 up, row and smear have one error to a part in a thousand, at one station a rod too: they do not part, and nothing resonates [14]. | As drafted below. |
-| 20 | 1561 to 1564 | Dampney's window is put in terms of "a row of sources", and his are point masses on a plane, as his abstract says. For a row the ripple times the square of the condition does settle at ½. For a square grid of point masses it is 3.4, 167 and 1.5·10⁶ at depths of 1, 2.5 and 6 spacings [8]. So "the two ends of one exponential" is a row's, not his. And cosh(πu) is exact only for a row without end, or one closed on itself with an even count: with 5 to the round it is 9.63 where cosh gives 11.59 [8]. | As drafted below. |
-| 21 | 1551 to 1552, 1563 | "Dampney 1969's 2.5 to 6 station spacings deep." His abstract, which is all that was read, gives no figure: the depth is to be "within certain limits relative to the station spacing". The figures came by way of a search's snippet, and a review has him at two to six. "Too shallow" and "too deep" stand in quotation marks as his, and are not known to be. | "within limits set by the station spacing (his abstract); 2.5 to 6 spacings, as he is quoted". The quotation marks out. |
+| 20 | 1561 to 1564 | Dampney's window is put in terms of "a row of sources", and Dampney's are point masses on a plane, as the abstract says. For a row the ripple times the square of the condition does settle at ½. For a square grid of point masses it is 3.4, 167 and 1.5·10⁶ at depths of 1, 2.5 and 6 spacings [8]. So "the two ends of one exponential" is a row's, not Dampney's. And cosh(πu) is exact only for a row without end, or one closed on itself with an even count: with 5 to the round it is 9.63 where cosh gives 11.59 [8]. | As drafted below. |
+| 21 | 1551 to 1552, 1563 | "Dampney 1969's 2.5 to 6 station spacings deep." The abstract, which is all that was read, gives no figure: the depth is to be "within certain limits relative to the station spacing". The figures came by way of a search's snippet, and a review has two to six. "Too shallow" and "too deep" stand in quotation marks as Dampney's, and are not known to be. | "within limits set by the station spacing (Dampney's abstract); 2.5 to 6 spacings, as the paper is quoted". The quotation marks out. |
 | 22 | 1566 to 1569 | "On a finite survey the law holds where its ends do not cancel, a property of surveys." The stations ran without end. The ends are the row of matter's, and no finite survey was tried. "Untested: a measured evenly spaced profile with an independently known depth": §6.4.4 has one (DEN), too deep for its stations to show a ripple. | "for a finite row"; and what is untested, the law of parting, with DEN named. |
 | 23 | 1573 to 1574 | "Past one write a thumb a read cannot tell its writes from a continuum." It hangs on how fine a ripple can be told. One part in a hundred is lost at 0.84 a thumb, one in a thousand at 1.21, one in a million at 2.3 [10]. §1.1 has it with the figures (157 to 160). | As drafted below. |
 | 24 | 1576 to 1578 | "The total mass always comes back." To within the noise, for a row that repeats without end, at known places. §6.4.4's 100 m window keeps about half (1621). "The arrangement fails near u ≈ ln(1/σ)/π": foretold at 4.40 and 2.20, found at 5.0 and 2.75 [10]. "Masses told apart go as e^(−πu)": what goes so is how much of a difference between one mass and the next is left. | As drafted below. |
@@ -70,9 +98,9 @@ with it four predictions of five, which the section does not say (rows 28 and 29
 > another shape leaves that curve by no more than about the square of its breadth over its depth. Each piece is textbook
 > gravity prospecting, stated apart: the excess mass by Gauss's law with no assumption on shape or density (Hammer 1945;
 > Blakely 1995, §3.4, eq. 3.25), the half-width depth rules (Blakely's ch. 10, about 1.3 half-widths to a ball's
-> centre), a ball's peak, and upward continuation (his §12.1, after Henderson and Zietz 1949). He names Cauchy only for
-> the Cauchy–Riemann conditions. That they are one curve's width, total and height was not found stated there, nor in
-> course notes or an encyclopedia's account (one search, 29 November 2026). [exact: GRV, FCL]
+> centre), a ball's peak, and upward continuation (Blakely's §12.1, after Henderson and Zietz 1949). Blakely names
+> Cauchy only for the Cauchy–Riemann conditions. That they are one curve's width, total and height was not found stated
+> there, nor in course notes or an encyclopedia's account (one search, 29 November 2026). [exact: GRV, FCL]
 
 **Rows 4, 5, 6, 7, 8, 9, 10, 11, 32, 34 and 42**, lines 1521 to 1537:
 
@@ -132,9 +160,9 @@ A wording for the ruling of row 4, Tom's to approve or change, refining R1301:
 > The mechanism is in print, the midpoint rule by Poisson summation (Trefethen and Weideman 2014, whose own example, a
 > Lorentzian summed at even steps, is a row of rods met at a height). Geophysics holds the question as rules of thumb:
 > Dampney's stand-in masses, to lie "within certain limits relative to the station spacing" (1969, the abstract), 2.5 to
-> 6 spacings deep as he is quoted; Uieda and others' ratio of distance to size (2016). The closed form was not found in
-> two searches, mostly at snippet depth; Oliveira and others (2026), which may have it, is known by its abstract alone
-> (`plans/act-literature.md`). [exact: ACT]
+> 6 spacings deep as the paper is quoted; Uieda and others' ratio of distance to size (2016). The closed form was not
+> found in two searches, mostly at snippet depth; Oliveira and others (2026), which may have it, is known by its
+> abstract alone (`plans/act-literature.md`). [exact: ACT]
 
 **Rows 17, 18, 19, 20, 22, 34, 41, 46 and 50**, lines 1555 to 1569:
 
@@ -156,13 +184,13 @@ A wording for the ruling of row 4, Tom's to approve or change, refining R1301:
 > of 1/sinh(2πu) of its mean, and the table that fits the rods to the stations' readings has a condition number of
 > cosh(πu), for a row without end. The first times the square of the second settles at ½. So for a row the two faults,
 > too shallow to pass for a sheet and too deep for the fit to bear any noise, are the two ends of one exponential:
-> 3·10⁻⁷ and 1.3·10³ at u = 2.5, 8·10⁻¹⁷ and 7.7·10⁷ at u = 6. His own stand-ins are point masses on a plane, and there
-> it is not so: on a square grid the product grows, 3.4 at u = 1 and 1.5·10⁶ at 6. On either, the ripple at 2.5 spacings
-> is far under what a survey can tell, so it is not what sets his lower limit (his reasons not read). The ripple is in
-> print (Feynman, Leighton and Sands 1964, §7-5; Chapman, Hewett and Trefethen 2015); the product, and the law in
-> stations to a rod, were not found. The law of parting is untested on a measured profile. The one here on even stations
-> over a depth known from plans (DEN, §6.4.4) lies too deep for its stations to show anything of it, its half-ripple
-> 2·10⁻⁹. [exact: ACS]
+> 3·10⁻⁷ and 1.3·10³ at u = 2.5, 8·10⁻¹⁷ and 7.7·10⁷ at u = 6. Dampney's own stand-ins are point masses on a plane, and
+> there it is not so: on a square grid the product grows, 3.4 at u = 1 and 1.5·10⁶ at 6. On either, the ripple at 2.5
+> spacings is far under what a survey can tell, so it is not what sets the lower limit (Dampney's reasons not read). The
+> ripple is in print (Feynman, Leighton and Sands 1964, §7-5; Chapman, Hewett and Trefethen 2015); the product, and the
+> law in stations to a rod, were not found. The law of parting is untested on a measured profile. The one here on even
+> stations over a depth known from plans (DEN, §6.4.4) lies too deep for its stations to show anything of it, its
+> half-ripple 2·10⁻⁹. [exact: ACS]
 
 **Rows 23, 24, 25, 31, 35, 38, 39, 43 and 49**, lines 1571 to 1588:
 

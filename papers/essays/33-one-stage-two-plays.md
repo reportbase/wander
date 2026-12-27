@@ -479,19 +479,20 @@ matter between the plane and the reader puts the reading 100% off in the case wo
 Afterwards, not predicted: what lies on a layer's own side is read as its mirror in the plane. Classical throughout: the
 Poisson kernel's semigroup, geophysics' upward continuation, Kelvin's images.
 
-The plane's matter need not be smooth. Tom, the next day: "seems to me you can have a SHV sweep of a DHV sweep. in
-other words a continuous read heat sweeping a discrete write heat." Lay the read's weight over writes standing at the
-whole numbers and the sum is exact (CDW, Poisson summation): sinh(2πH)/(cosh(2πH) − cos(2πf)), the wrapped Cauchy, a
-smooth value with a ripple of about 2e^(−2πH) on it. At one write a thumb the ripple is four parts in a thousand, at
-eight thumbs three parts in 10²². Past one write a thumb the read cannot tell its writes from a continuum. A row of
-masses s apart at depth d is the same with u = (a + d)/s: an equal row's ripple is exactly 2/sinh(2πu), and masses that
-differ are told apart only as e^(−πu). Pulled back out (Tom: "do they pull out the payload?", "we use this for
-gravity"), the total mass always comes back and the arrangement goes near u ≈ ln(1/σ)/π, σ the reading's error: the old
-fact that one field fits many arrangements, read as the writes' discreteness falling below the read's reach.
-`gravity-ring.html`'s row shows it. A search afterwards found the equation and its uses classical (upward continuation
-fades each wavelength as e^(−kh); the half-plane's harmonic measure of an interval is the angle it subtends over π),
-and did not find the continuation kernel named as a look's law, nor the sorting of a read, on a continuous map, over
-discrete writes; the numbers are others', the sorting ours (*Reads and Writes* §7, "Writes the read takes for a
+The plane's matter need not be smooth. Tom, the next day: "seems to me you can have a SHV sweep of a DHV sweep. in other
+words a continuous read heat sweeping a discrete write heat." Lay the read's weight over writes standing at the whole
+numbers and the sum is exact (CDW, Poisson summation): sinh(2πH)/(cosh(2πH) − cos(2πf)), the wrapped Cauchy, a smooth
+value with a ripple of about 2e^(−2πH) on it. At one write a thumb the ripple is four parts in a thousand, at eight
+writes a thumb three parts in 10²². So the writes pass for a continuum where a ripple of that size is too small to be
+told: at 0.84 a thumb for one part in a hundred, at 2.3 for one in a million. A row of long rods, seen end on, s apart
+at depth d is the same with u = (a + d)/s: an equal row's ripple is exactly 2/sinh(2πu), and a difference between one
+rod and the next reaches the line only as e^(−πu). Pulled back out (Tom: "do they pull out the payload?", "we use this
+for gravity"), the total mass came back at every depth tried and the arrangement goes near u ≈ ln(1/σ)/π, σ the
+reading's error: the old fact that one field fits many arrangements, read as the writes' discreteness falling below the
+read's reach. `gravity-ring.html`'s row shows it. A search afterwards found the equation and its uses classical (upward
+continuation fades each wavelength as e^(−kh); the half-plane's harmonic measure of an interval is the angle it subtends
+over π), and did not find the continuation kernel named as a look's law, nor the sorting of a read, on a continuous map,
+over discrete writes; the numbers are others', the sorting ours (*Reads and Writes* §7, "Writes the read takes for a
 continuum").
 
 How deep does it go? Tom: "human continuous reads a continuous tellisicope read of a discrete write." As deep as you like,
@@ -541,19 +542,21 @@ its shrinking size alone the read has half the ticks since the rock was let go, 
 any steady pull. The landing, a dent and a sound, is the write. Gravity is in the paint, the law by which the rock's
 directions change.
 
-And the whole pull, round about, needs no π. Tom: "Gravity has a way of adding the mass from all directions, from your
-perspective"; "it knows this in real time, it does not use pi to calculate it. That is our dhv explanation."; "unlike
-observation, you don't have a vantage to gravity. It's surrounds you continuously"; and "It feels like there must be a
-simplification like we did with ehulers identity, without pi and e." There is. A mass sends its pull through a patch in
-proportion to the share of directions the patch fills, and a triangle's share comes with a half-slope given by its
-corners and their distances (Van Oosterom and Strackee, 1983): with whole corners at whole distances, a pair of whole
-numbers. Join the triangles of a surface by multiplying their pairs and the join ends one of three ways: around the mass
-it comes home after passing the horizon once, a positive number, all of the pull; not around it, home with no pass,
-none; a cap whose rim lies in a plane through the mass, a negative number, half, Euler's −1. That is Gauss's law with no
-4π in it, and the 4πG is the dual vantage's name for "all". Checked exactly (GSH): 400 tetrahedra, 20 caps, Newton's
-field integrated with no π giving the angle the pair names. The pieces are classical; setting Gauss's law beside Euler's
-identity, one join coming home and one reaching the horizon, is ours. It says how to state the sum, not how gravity
-does it.
+And the total of a pull, over a surface closed round the masses, needs no π. Tom: "Gravity has a way of adding the mass
+from all directions, from your perspective"; "it knows this in real time, it does not use pi to calculate it. That is
+our dhv explanation."; "unlike observation, you don't have a vantage to gravity. It's surrounds you continuously"; and
+"It feels like there must be a simplification like we did with ehulers identity, without pi and e." There is, for that
+total. It is not the pull at a place, which is a sum over the directions there and comes to three numbers, but a sum
+over a surface, which no place does (R1917). A mass sends its pull through a patch in proportion to the share of
+directions the patch fills, as seen from the mass, and a triangle's share comes with a half-slope given by its corners
+and their distances (Van Oosterom and Strackee, 1983): with whole corners at whole distances, a pair of whole numbers.
+Join the triangles of a surface by multiplying their pairs and the product ends one of three ways: around the mass at a
+positive number after the pair has gone once round, all of the pull; not around it at a positive number without having
+gone round, none; over a cap whose rim goes round the mass in a plane through it at a negative number, half, Euler's −1.
+That is Gauss's law with no 4π in it. The 4π comes in where the directions are counted against the whole round. Checked
+exactly (GSH): 400 tetrahedra, 20 caps, Newton's field integrated with no π giving the angle the pair names. The pieces
+are classical; setting Gauss's law beside Euler's identity, once round and half round, is a reading. It says how to
+state the total, not how gravity does it.
 
 Curvature has the same twin (RGH, RG3; R1533, R1534). In Regge's discrete geometry a vertex of flat triangles carries
 its curvature as a deficit, 2π less its corners; kept as half-slopes multiplied round the vertex, the deficit, its
@@ -563,28 +566,30 @@ slice's curvature −r_s/(2r³) at second order. In tetrahedra the deficit sits 
 one root, the edge's own length. π returns with the deficit as an angle and with Regge's action, the part that makes
 it gravity rather than geometry.
 
-Three checks followed (R1302). On real ground, the Březno tunnel's profiles: the curve's area gives the tunnel's
-missing mass, 71 and 61 tonnes a metre against 75 to 97 from its size and the clay, roughly right; but a survey a
-hundred metres wide, its trend taken from its ends, keeps only about half the area, and how much depends on the depth,
-so on real ground the depth has to be brought in. On a fine read: a smooth smear of mass and a row of separate masses
-look alike until the read has places enough, about 4.8 places for every mass (ACT: 9, 27 and 66 for 4, 8 and 16,
-climbing to 4.81 per mass as the row grows, the midpoint rule's aliasing in closed form), so discreteness acts only on
-a read fine enough to see it. And the 4.8 is not fixed: it is set by where the read stands and where the matter ends.
-Worked out from the far end of the row alone, it was predicted for six different layouts, from 2.5 to 38 places a mass,
-and each came out within half a percent. The arithmetic behind it is the textbook midpoint rule; surveyors of gravity
-have long had rules of thumb for when point masses can stand in for a body (equivalent sources a few station spacings
-deep); the threshold in closed form was not found in one search. It is the first number in this essay worked out ahead
-rather than recovered, and it was worked out from the classical pull of a row of masses, not from the framing. A real
-survey does not stand at the read's places but on stations spaced evenly along the ground (ACS). There the same law
-turns from a hyperbolic sine to an ordinary one: the row and the smear part at about 0.6 stations for every mass, and
-at exactly one station per mass the row resonates, reading a thousand times worse than the smear, which the read's own
-places never do. The law belongs to each end of the row; a whole survey adds the two ends, and where they cancel it can
-stray as far as it likes. And the surveyors' rule of thumb for how deep to put their stand-in masses turns out to be
-one curve: too shallow and the stand-ins ripple between stations by 1/sinh(2πu), too deep and fitting them is
-ill-conditioned by cosh(πu), and the one is the other squared, near enough. Put together: when a read sees a row as
-pieces is a matter of layout, not of counting; even spacing buys a resonance; a finite survey keeps the law only where
-its two ends do not cancel; and the surveyors' lower bound has some reason other than discreteness. None of it has yet
-been looked for in a measured profile.
+Three checks followed (R1302). On real ground, the Březno tunnel's profiles: the curve's area gives the tunnel's missing
+mass, 71 and 61 tonnes a metre against 75 to 97 from its size and the clay, roughly right; but a survey a hundred metres
+wide, its trend taken from its ends, keeps only about half the area, and how much depends on the depth, so on real
+ground the depth has to be brought in. On a fine read: a smooth smear of mass and a row of separate rods, seen end on,
+look alike until the read has places enough, about 4.8 places for every rod (ACT: 9, 27 and 66 for 4, 8 and 16, climbing
+to 4.81 a rod as the row grows, the midpoint rule's aliasing in closed form), so discreteness acts only on a read fine
+enough to see it. And the 4.8 is not fixed: it is set by where the read stands and where the matter ends. Worked out
+from the far end of the row alone, it was predicted for six different layouts, from 2.5 to 38 places a rod, and each
+came out within half a percent. For point masses in space it is another law, the smear's error falling only as 1/K⁴. The
+arithmetic behind it is the textbook midpoint rule; surveyors of gravity have long had rules of thumb for when point
+masses can stand in for a body (equivalent sources a few station spacings deep); the threshold in closed form was not
+found in one search. It is the first number in this essay worked out ahead rather than recovered, and it was worked out
+from the classical pull of a row of rods, not from the framing. A real survey does not stand at the read's places but on
+stations spaced evenly along the ground (ACS). There the same law turns from a hyperbolic sine to an ordinary one: the
+row and the smear part at about 0.6 stations for every rod, and at exactly one station a rod the row resonates, reading
+a thousand times worse than the smear. At the read's own places there is a peak of the kind too, a low one, a few times
+the smear's. The law belongs to each end of the row; a whole row adds its two ends, and where they cancel it can stray
+as far as it likes. And the surveyors' rule of thumb for how deep to put their stand-in masses can be set beside a row
+of rods, where it is one curve: too shallow and the rods ripple between stations by 1/sinh(2πu), too deep and fitting
+them is ill-conditioned by cosh(πu), and the one is the other squared, near enough. (Their own stand-ins are point
+masses on a plane, and there the two are not one curve.) Put together: how many places a rod it takes to see a row as
+pieces is a matter of layout; even spacing buys a sharp resonance; a finite row keeps the law only where its two ends do
+not cancel; and the surveyors' lower bound has some reason other than discreteness. None of it has yet been looked for
+in a measured profile.
 
 A measured profile did test the other half of the curve (DEN). Over the Birmingham tunnel, the gradiometer's curve had
 given its depth from its width, with no mass and no G. Its height, once the depth is read, gives the missing mass along
@@ -621,8 +626,8 @@ stay recorded as killed.
   a fixed subdivision of nearly edge-on triangles was too coarse (2·10⁻⁸ against 10⁻¹⁰). Run 2 put both right.
 - In OCD, Claude guessed that the survey's window would move with the depth by 15%. It moves by 36%: on a finite survey
   the depth has to be brought in.
-- In ACT, Claude guessed that a row of masses reads like a smear while the read has no more places than masses. They part
-  sooner; the parting point, worked out in run 2, is 4.8 places a mass.
+- In ACT, Claude guessed that a row of rods reads like a smear while the read has no more places than rods. They part
+  sooner; the parting point, worked out in run 2, is 4.8 places a rod.
 - In ACS, Claude guessed the even stations' law would hold on the whole segment; it fails where the two ends cancel,
   and holds end by end (run 3). A loop in Claude's code stepped past its own bracket and was run again.
 - In DEN, Claude set the tunnel's mass from the plans against a curve that carries the whole site's; it read 49% short,

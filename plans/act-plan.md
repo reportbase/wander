@@ -177,3 +177,9 @@ at x = κ·L·u′/2. A deeper mass, a higher reader, a shorter or longer segmen
 parts from its smear where the formula says, to 0.1–0.4% at 256 masses. Discreteness becomes visible to the read at a
 number of places per piece fixed by where the read stands and where the matter ends, nothing else. Classical (the
 midpoint rule's aliasing, Poisson summation); the reading ours.
+
+*27 December 2026, from the physics paper's cold reading (`plans/physics-cold-6.md`, `runs/physics-cold/sixth.py`): the
+masses here lay the line's own Cauchy each, so they are long thin rods seen end on, as `plans/gar-plan.md` says. For
+point masses in space the smear's error along the line over them falls as 1/K⁴, and with 64 of them row and smear have
+not parted by K = 308. And the law wants one end plainly farther off than the other: from −4 to 4 the ends cancel, and
+the two are first apart at K = 23 with 64, 128 or 256 rods. The runs and their verdicts stand.*
