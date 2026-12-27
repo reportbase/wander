@@ -14268,6 +14268,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **What the middle of a place is** (27 Dec 2026; Tom: "back to the cycle", then "yes" to the definition offered; no
+  ruling). The first page's write, R1882 and R1885 send home to the middle of the kept place, and no passage said which
+  middle. *Reads and Writes* §5 "What the next read is" now says it is the one point that stands to the place's two ends
+  alike: the middle of its weight and half its turn, taken by the exchange to its mirror's middle; the middle of the two
+  ratios lies farther out and is not there for the place ending at the horizon (√2 − 1 and √2 + 1 at K = 2; C5.68,
+  `runs/place-middle/check.py`, exact). Classical, the angle's bisector said in ratios. No figure moved; no new number.
 - **The swelling added round searched** (26 Dec 2026; Tom: "yes", then "Add and record"; `plans/swelling-search.md`; no
   ruling). Fourteen web searches, summaries only. *Reads and Writes* §6 "The swelling added round" (C6.8): the read's
   loss is the known loss of a phase told in 2K even places (phased arrays, R1851), and that it is the inscribed

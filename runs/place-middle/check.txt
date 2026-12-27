@@ -1,0 +1,10 @@
+1. K = 2 and K = 4, exact: the place, the point that stands to its two ends alike, half its turn, the middle of its two ratios
+   K = 2, place 1: alike to both ends -1 + sqrt(2) = 0.414214; the ratios' middle 1/2
+   K = 2, place 2: alike to both ends 1 + sqrt(2) = 2.414214; the ratios' middle none
+   K = 4, place 1: alike to both ends sqrt(2 - sqrt(2))*(-2*sqrt(sqrt(2) + 2) - sqrt(2)*sqrt(sqrt(2) + 2) + 2*sqrt(2) + 4)/2 = 0.198912; the ratios' middle -1/2 + sqrt(2)/2
+   K = 4, place 2: alike to both ends sqrt(sqrt(2) + 2)*(-2*sqrt(2) - 2*sqrt(2 - sqrt(2)) + sqrt(2)*sqrt(2 - sqrt(2)) + 4)/2 = 0.668179; the ratios' middle sqrt(2)/2
+   K = 4, place 3: alike to both ends sqrt(sqrt(2) + 2)*(-2*sqrt(2) - sqrt(2)*sqrt(2 - sqrt(2)) + 2*sqrt(2 - sqrt(2)) + 4)/2 = 1.496606; the ratios' middle sqrt(2)/2 + 1
+   K = 4, place 4: alike to both ends sqrt(2 - sqrt(2))*(sqrt(2)*sqrt(sqrt(2) + 2) + 2*sqrt(2) + 2*sqrt(sqrt(2) + 2) + 4)/2 = 5.027339; the ratios' middle none
+2. That point is the middle of the place's weight 1/(1 + s^2), and the exchange s -> 1/s takes it to the middle of the place's mirror; K = 2 to 16, every place
+   the two halves' weights differ by at most 7.8e-16; 1/middle against the mirror's middle, at most 3.3e-15 apart
+   the ratios' middle lies past it, toward the horizon, in every place with two ends: by 0.0012 to 0.1656 of the place's width

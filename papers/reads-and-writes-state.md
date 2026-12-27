@@ -68,13 +68,14 @@ Before taking a number, check it is free: `grep -c '\*\*R1234\*\*' papers/serial
 
 ## What is put in
 
-The paper's first page, "The model on one page", has it as four things, two of them the read's: a third possible, and
-K places on every read (R1819, R1830), a, b and c being named so that each lies across from the others; the write's is
-that a thing stands at a place on the read, the place of the K it is in is kept, home goes to its middle and stays
-there until the next read, and that read's places are no wider than that step (R1831, R1836, R1847, R1854, R1857,
-R1862, R1863). It stands beside the read and does not follow from it. Where each of the eight premises listed before that page went is in
-`plans/one-page-model.md`, and how mixture and the change of names came out in `plans/possible-third.md`. Under it is
-a table of what is left when each is dropped, with what is open. A change to a premise changes that page too.
+The paper's first page, "The model on one page", has it as four things, two of them the read's: a third possible, and K
+places on every read (R1819, R1830), a, b and c being named so that each lies across from the others; the write's is
+that a thing stands at a place on the read, the place of the K it is in is kept, home goes to its middle (the one point
+that stands to its two ends alike) and stays there until the next read, and that read's places are no wider than that
+step (R1831, R1836, R1847, R1854, R1857, R1862, R1863). It stands beside the read and does not follow from it. Where
+each of the eight premises listed before that page went is in `plans/one-page-model.md`, and how mixture and the change
+of names came out in `plans/possible-third.md`. Under it is a table of what is left when each is dropped, with what is
+open. A change to a premise changes that page too.
 
 Named wherever a chain is stated; never "from nothing" (R1716).
 
