@@ -1950,3 +1950,20 @@ references. No ruling is recorded and no premise is moved.*
 
 *27 December 2026, and after that: `places-for-three.html` shows §2's "K is a read's, and not three members' at once"
 (Tom: "Build the page"), and the passage names it. No ruling is recorded and no premise is moved.*
+
+*27 December 2026, and after that: §5's 35 repairs made, and R1896 and R1897 recorded (Tom, asked whether to make them
+and record both wordings: "yes"; `plans/section-5-cold-4.md`). "What the next read is" has three ways to take the next
+read and not two, one of them put in: with K held, by a move; with K free, by a move, which is the first page's write;
+and by the handover. "The orientation is carried, never made" says that an orientation is two things, the direction
+faced, which a write moves, and which way round the ring runs, which nothing in a cycle changes, and that the exchange
+is a mirror as a move of the places and moves no home as another way to write the ends. Conditions put back: K the least
+whole number that is large enough, for the bound on a most to K, for twice and for ¾ in the lean, and on the first page
+for twice; moves not told by the ones before, for the two mean distances; each slot handed on at its middle, for the two
+routes at one K; the largest |c_k|ⁿ and not the first, for the sum of relations; places past the first, for the primes;
+2 or 3 dividing K, for records that nest; laws with a density, for the handover's one law; a paint not the same in a
+mirror, for two reads of it; and from the third read on, for K's growing. The eighth turn is said to leave the Cauchy as
+it is alone among the four laws tried, and not among all. A step across the join is a quarter turn, the paint's size is
+the crossings and what is left over, and the world's state is its writes provisionally. "A bit and its relation space
+imply each other" stands after the section's guides, and three things told twice are told once. Claims C5.10, C5.12,
+C5.22, C5.31, C5.32, C5.35, C5.39, C5.49, C5.52, C5.56, C5.57, C5.67, C5.72, C5.76 and C5.77 are changed and C5.81 is
+new. No premise is moved.*

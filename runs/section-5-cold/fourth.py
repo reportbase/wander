@@ -256,3 +256,12 @@ for u in rng.random(2000):
 print(f"  one weight fraction laid on one side of home and on both, K = 128: the same slot {same} times of 2000")
 print(f"  the eighth turn takes the law 1/(2(1 + |s|)^2), a share as likely anywhere, to 1/(4 s^2) past the nexus: at {y}, "
       f"{0.5 / (1 + g) ** 2 * 2 / (y + 1) ** 2:.5f} and {1 / 4 / y ** 2:.5f}")
+
+# ------------------------------------------------------------------ 12, added with the repairs
+head("12. THE FOUR PLACES NEAREST HOME, places by the half and K made the nearest whole number")
+bad = 0
+for K in range(2, 400):
+    for k in range(K):  # the kept place is the k-th from home, so the step is k + 1/2 places, and the next K is 2 pi over it
+        K2 = max(2, math.floor(F(2 * K) / F(2 * k + 1, 2) + F(1, 2)))
+        bad += F(1, 2 * K) > F(2, K2)  # half the kept place against two of the next read's, once half round being 1
+print(f"  a thing that holds still is outside them after a read in {bad} cases of all first places kept, K = 2 to 399")

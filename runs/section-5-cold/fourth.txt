@@ -58,3 +58,6 @@
   a far first read: K = 8, the farthest place kept, a step of 2.945, so the next K is 2
   one weight fraction laid on one side of home and on both, K = 128: the same slot 2000 times of 2000
   the eighth turn takes the law 1/(2(1 + |s|)^2), a share as likely anywhere, to 1/(4 s^2) past the nexus: at 2.7, 0.03429 and 0.03429
+
+12. THE FOUR PLACES NEAREST HOME, places by the half and K made the nearest whole number
+  a thing that holds still is outside them after a read in 0 cases of all first places kept, K = 2 to 399

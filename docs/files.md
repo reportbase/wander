@@ -763,7 +763,10 @@ third, and "orientation" is said both of the direction faced, which every write 
 runs, which nothing in a cycle changes. Thirty-five repairs listed, sixteen of them a condition that a sentence has
 lost: the bound on a most to K, "never over twice" and the ¾ for a lean want K the least whole number large enough and
 not the nearest (exact; 1.335 against a bound of 1.186), and a sum of relations goes to the Cauchy as the largest
-|c_k|ⁿ and not as |c₁|ⁿ. The paper was not changed by the reading. The check's output is beside it, in four seconds.*
+|c_k|ⁿ and not as |c₁|ⁿ. The check's output is beside it, in four seconds. The repairs were made the same day and the
+two wordings ruled as R1896 and R1897 (Tom: "yes"): there are three ways to take the next read, with K held, with K
+free, and by the handover, and one of them is put in; and an orientation says which place is home, which a write moves,
+and which way round the ring runs, which it does not.*
 
 *`plans/section-15a-cold.md`, `runs/section-15a-cold/check.py` (27 Dec 2026, Tom: "Read section 15a cold"): the write
 in the world, with the five passages that came into it from §5 the day before, read straight through by a Claude new to
