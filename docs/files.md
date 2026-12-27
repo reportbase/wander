@@ -7,6 +7,12 @@ weight said of endless rows of slots, rules out every gapped space that a rule c
 standard words (Hilbert's completeness, 1900). A reason and no proof, no premise saved. A wording is offered and the
 paper is unchanged.
 
+*`plans/first-page-cold.md` (27 Dec 2026, Tom, asked whether to have a Claude that had not seen the work read the
+shortened first page: "yes, read the first page cold"). The first page of *Reads and Writes* after that day's cuts,
+read by that Claude and by me, apart. No result falls. Three points for Tom, each with a wording (which of two places
+home goes to, why a and b have no size, whether anchored and different put anything in), seven sentences the cuts
+broke and 17 older repairs. Nothing changed yet.*
+
 *`plans/reasons-cold.md`, `runs/reasons-cold/check.py` (27 Dec 2026, Tom, asked whether to read section 2's six new passages
 cold and list what to fix: "yes, read section 2 cold"):* the passages of R1904, R1906, R1907, R1911, R1915 and R1916, read
 by two Claudes apart. No result falls. Two points are for Tom: that the one sentence uses five things beside it and not
