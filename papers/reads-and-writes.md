@@ -4217,13 +4217,20 @@ not look at the paint gives the same log₂ K bits and the same records; eight r
 could not be told apart. A rule that turns the place across to where the thing lies shows at once, near being kept for
 0.293 of the weight and not half.
 
-So what set the place across is not in the record, and has to be kept with it if the record is to place a direction:
-the same record under two rules is two places. In this it is like the orientation (§5; R1771). What a rule does change
-is how the narrowing divides between a direction's two ways. Never rolled, one way gets none of it. At K = 2 a quarter
-roll every act, which puts the axis across, gives the narrower way 0.491 of it, nearly the even half and the most of
-the fixed rolls tried; rolled at random from outside it gets 0.376. That makes the quarter roll the best of those
-tried for placing a direction, the two thumbs crossed taken in turn, and not a thing the read asks for. The pieces are
-classical; the reading was not searched for. **Checked** (`runs/place-across/check.py`; `plans/place-across.md`).
+So what set the place across is not in the record, and has to be kept with it if the record is to place a direction: the
+same record under two rules is two places. In this it is like the orientation (§5; R1771). What a rule does change is
+how the narrowing divides between a direction's two ways. Never rolled, one way gets none of it. At K = 2 a quarter roll
+every act, which puts the axis across, gives the narrower way 0.491 of it, nearly the even half and the most of the
+fixed rolls tried; rolled at random from outside it gets 0.376. That makes the quarter roll the best of those tried for
+placing a direction, the two thumbs crossed taken in turn, and not a thing the read asks for. Where a thing spins about
+home, the roll from one act to the next is its spin times the wait between them. Even waits make it a fixed roll, and
+the quarter roll needs them even and a quarter turn long. Waits spread over more than a half turn make it the roll from
+outside, 0.376. Nothing in this framing sets the acts an even time apart (§4; R1877). Where something in the world sets
+the roll, what was found keeps it beside the record, turning in step with the acts: a scanning radar's reference, a
+spinning craft's clock started by the sun. A crystal grown about a screw dislocation turns each layer from the last by a
+set small part, and it is no cycle: no place is kept (`runs/what-rolls/spin.py`; seven searches, summaries only). The
+pieces are classical; the reading was not searched for. **Checked** (`runs/place-across/check.py`;
+`plans/place-across.md`; `runs/what-rolls/spin.py`; `plans/what-rolls.md`).
 
 A screen of half-width slope 1.2 on a 16:9 window takes about 1.78 of the 2π in front, some 28% of directions and
 weight; no flat screen reaches the horizon (`sky-city.html`). An equal-area disc reads as a ball and gives the read a

@@ -14381,13 +14381,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   R1855 and R1865: the layer that breaks at its middle does all of the write's rule for a thing that holds still, and
   for one that moves two things keep one place at each act, neither with places that narrow. Thirty repairs are listed
   and none made.
-- **What rolls the place across** (27 Dec 2026; Tom: "back to the cycle", then "yes" to the plan and to the run;
-  `plans/what-rolls.md`, `runs/what-rolls/spin.py`; no ruling). A thing that spins about home rolls the place across by
-  its spin times the wait: even waits give a fixed roll, the quarter's 0.491 needing waits a quarter turn long; waits
-  spread over more than a half turn give the roll from outside's 0.376. Five predictions written first, all held;
-  records chance's under all (R1783). Seven searches: a conical scan's reference and a spinning craft's sun clock keep
-  the roll beside what is measured (held); a crystal about a screw dislocation rolls each layer by a set small part
-  (Eshelby twist), against the prediction that nothing not made by people would be found, and it is no cycle.
+- **What rolls the place across** (27 Dec 2026; Tom: "back to the cycle", then "yes" to the plan and to the run, then
+  "Add and record"; `plans/what-rolls.md`, `runs/what-rolls/spin.py`; no ruling). A thing that spins about home rolls
+  the place across by its spin times the wait: even waits give a fixed roll, the quarter's 0.491 needing waits a quarter
+  turn long; waits spread over more than a half turn give the roll from outside's 0.376. Five predictions written first,
+  all held; records chance's under all (R1783). Seven searches: a conical scan's reference and a spinning craft's sun
+  clock keep the roll beside what is measured (held); a crystal about a screw dislocation rolls each layer by a set
+  small part (Eshelby twist), against the prediction that nothing not made by people would be found, and it is no cycle.
+  Tom: "Draft the line", then "Add and record": *Reads and Writes* §10 "What sets the place across" says so (C10.14).
 - **What the middle of a place is** (27 Dec 2026; Tom: "back to the cycle", then "yes" to the definition offered; no
   ruling). The first page's write, R1882 and R1885 send home to the middle of the kept place, and no passage said which
   middle. *Reads and Writes* §5 "What the next read is" now says it is the one point that stands to the place's two ends
