@@ -1,3 +1,12 @@
+*`plans/why-no-gap.md`, `runs/why-no-gap/check.py` (27 Dec 2026, Tom, asked whether to look for a reason why there is no
+gap: "yes, look for a reason why there is no gap"):* there is one. The relation space is every way a, b and c can stand;
+a gap is a way that every read allows and that is yet left out, and only something besides a, b and c could say which
+are left out. With R1915's half, a way to stand is what reads could tell of it, no less and no more. No read can show
+whether there is a gap, the Cauchy's shares do not hang on it, and it gives no fourth member. A second reason, from the
+weight said of endless rows of slots, rules out every gapped space that a rule can lay out and stops there. Classical in
+standard words (Hilbert's completeness, 1900). A reason and no proof, no premise saved. A wording is offered and the
+paper is unchanged.
+
 *`plans/reasons-cold.md`, `runs/reasons-cold/check.py` (27 Dec 2026, Tom, asked whether to read section 2's six new passages
 cold and list what to fix: "yes, read section 2 cold"):* the passages of R1904, R1906, R1907, R1911, R1915 and R1916, read
 by two Claudes apart. No result falls. Two points are for Tom: that the one sentence uses five things beside it and not
