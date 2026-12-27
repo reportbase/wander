@@ -7846,7 +7846,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   against a quadrature to 10⁻¹⁰; the offset ball by the shell theorem and a Monte Carlo within its noise. Same day, §5's
   toolbar sentence notes games' heading and tilt rings were taken out (reportbase/games#405). **Never say the Cauchy culls
   a pull through evenly filled space, or that opposite directions cancel there by themselves; distance alone culls a pull
-  only over a sheet or round a bounded cluster.**
+  only over a sheet or round a bounded cluster.** (The last clause refined by R1908: over a sheet, only the part of
+  the pull square to it.)
 - **R1594** (8 Dec 2026; Tom: "Can you shorten the paper by creating a part 2?"): ***Reads and Writes* is split in two files**: §6 to §12 (across, the zero, in space,
   which numbers belong to whom, the worked example, cases in data, the open questions) moved word for word to *Reads and
   Writes, Part 2* (`papers/reads-and-writes-part-2.md`); Part 1 (`papers/readers-and-writers.md`) keeps the opening
@@ -10644,6 +10645,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1908** (27 Dec 2026; Tom, asked whether to make the 41 repairs to section 6.4.1 of the physics paper and record
+  the new wording for a sheet's pull as a ruling: "yes"). **Distance alone culls a pull round a bounded cluster, and
+  over a sheet only the part of it square to the sheet. The sum of the magnitudes over a sheet grows without end,
+  slowly, as the logarithm of how far it reaches.** Refines R1576, whose last line had distance alone cull a pull "only
+  over a sheet or round a bounded cluster". The sheet had been added up by its part square to it,
+  2πGσ(1 − d/√(d² + R²)), and evenly filled space by its magnitudes; by magnitudes the sheet has no limit either,
+  πGσ·ln(1 + R²/d²). R1576's other lines stand. Exact and classical, and no new number. No premise moves.
+  `plans/physics-cold-4.md`, row 7; `runs/physics-cold/fourth.py`, part 15; *Reads and Writes in Physics* §6.4.1,
+  *Reads and Writes* §13.
 - **R1907** (27 Dec 2026; Tom: "yes, look for a reason for the read between them"; asked whether to record it as a
   ruling and add it to section 2: "yes"). **Any two places should have one read between them because how b and c stand
   does not hang on how much of a there is. Hold b : c and let a run, and that is a read out of a. Every other place
@@ -14506,6 +14516,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The physics paper's §6.4.1 repaired** (27 Dec 2026; Tom, asked whether to make the repairs and record the wording:
+  "yes"; `plans/physics-cold-4.md`, "What was done"; R1908). *Reads and Writes in Physics*, the opening of §6.4 and
+  §6.4.1, all forty-one. Newton's present pull adds nothing to the pulsar's period and by itself does not pass, having
+  no decay; CLK's even tick turns the ellipse back by 2.4·10⁻² rad an orbit; the energy's band goes as the step, and as
+  its square only with the write in two halves; an orbit's own clock keeps the ellipse short of the limit, so what is
+  left over is an even tick's; the bounds on a tick say what they rest on. That a pull is not a look is told once. The
+  failed predictions of RWC, CLK, CLM, GRV and TCK are told. Eight references are added. *Reads and Writes* §11, §13 and
+  §15 and claim C15.2 have the same three sentences put right, essay 38 one of them, and CLK's plan a dated note. No
+  run was made, and no run's verdict is changed. No premise moves; no new number.
 - **The physics paper read cold, its §6.4.1** (27 Dec 2026; Tom, asked whether to read it next: "yes, read section
   6.4.1 cold"; `plans/physics-cold-4.md`, `runs/physics-cold/fourth.py`; no ruling). *Reads and Writes in Physics*,
   lines 1051 to 1225, a pull on the same stage and the read–write cycle a pull plays, read by a Claude new to it and by
@@ -17544,6 +17563,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   on e (0.1%). Claude's reading, not ruled: the take must point at the partner's present place beyond what a
   reconstruction from the record gives; the present take (Newton's) is the one that passes. Classical (Laplace, Carlip
   2000, no dipole radiation); no new physics.
+  (27 Dec 2026: that sentence is out of both papers. Newton's present pull adds nothing to the period, and by itself it
+  does not pass, since it gives no decay, where the double pulsar's is measured; `plans/physics-cold-4.md`, row 1.)
 - **R1505** (5 Dec 2026; Tom: "1 then 2"): TCK run 2 predicted: the tick's precession coefficient in closed form,
   C(e) = (π/8)(1/G⁴ − 5/G⁶), G² = 1 − e², from the leapfrog's modified Hamiltonian averaged over the orbit
   (⟨W⟩ = 1/(16G⁵) − 1/(48G³)); derived after run 1's numbers were seen, so D1 is not blind; D2 (e = 0.9 at finer h)

@@ -1050,178 +1050,197 @@ exponents. A count by light is a count, and it was had with no distance.
 
 ### 6.4 A pull on the same stage [exact, data]
 
-The account is told in three layers, in this order (*Reads and Writes* §13; R1313, R1314). (1) *Write geometry alone*:
-bodies with mass, size and shape in their places, the pull at each place summed over every direction with its column
-(both hemispheres, no facing, no point picked), and the bodies moving by it, which is more writing. Orbits, falls and
-tides happen here with no look anywhere, a read at every place, its payload summed (R1435, R1632). It needs the masses
-and G and is complete with no one reading it; its play is the universe itself. (2) *Read geometry reading it*: one
-vantage, with a face, a point taken and another picked, one hemisphere in front, the size divided out (R1039). It adds
-nothing to the bodies and reads what write geometry holds, as paint; its play is write geometry. A plumb line, a bent
-ray, a gradiometer: each is a body whose own pull is read. (3) *The observer's bookkeeping*: names (whose mass this
-is), units, amounts carried in (G in SI, a plan's area). This is where a reading of gravity most often goes wrong with
-every number right (DEN, 6.4.4). The DHV is none of the three: a synthesis of single-vantage reads, after them and
-from them, with nothing to do with write geometry. Read geometry needs writes to read, so without writes there is heat
-and no paint (R1127); write geometry needs no one to read it afterwards (R1317, R1435). "Stage" below, where a look
-and a pull share it, is the geometry both have; the face is the read's alone. The run-by-run record is in
-`papers/reads-and-writes-runs.md`, §1.
+The account is told in three layers, in this order (R1313, R1314). (1) *Write geometry alone*: bodies with mass, size
+and shape in their places, the pull at each place summed over every direction with its column, the mass met along it
+(both hemispheres, facing no one way, no point picked), and the bodies moving by it, which is more writing. Orbits,
+falls and tides happen here with no look anywhere: at every place there are the reads of two vantages, back to back,
+their payloads summed (R1435, R1632, R1774). It needs the masses and G and is complete with no one reading it; its play
+is the universe itself. (2) *Read geometry reading it*: one vantage, with a face, a point taken and another picked, one
+hemisphere in front, the size divided out (R1039). It adds nothing to the bodies and reads what write geometry holds, as
+paint; its play is write geometry. A plumb line, a bent ray, a gradiometer: by each the pull on it is read. (3) *The
+observer's bookkeeping*: names (whose mass this is), units, amounts carried in (G in SI, a plan's area). This is where a
+reading of gravity can go wrong with every number right (DEN, §6.4.4). The DHV is none of the three: it is a synthesis
+of single-vantage reads, after them and from them. It is no part of write geometry, though it is what gives a mass a
+centre, a size and a place (§6.4.2). Read geometry needs writes to read, so without writes there is heat and no paint
+(R1127); write geometry needs no one to read it afterwards (R1317, R1435). "Stage" below, where a look and a pull share
+it, is the geometry both have; the face is the read's alone. Each run's record is its plan ("Code and data"), and the
+longer account this one was made from is `papers/archive/rw/rw-gravity-record.md`.
 
 #### 6.4.1 Write geometry and the read–write cycle
 
-*A write's own heat: the pull.* Simplify a write to a point with one amount, its mass, at one moment, pulls adding as
-Newton has them; left out are shape, change (which reaches others at light's speed and carries energy), strong fields,
-where pulls do not simply add, and light, which pulls too and is no write. Its pull leaves it evenly over every
-direction, GM/d² at every distance and never zero, so like the read's heat it has no edge. Through a plane d off it
-lands as GM·d/(d² + r²)^(3/2), 2πGM times the two-dimensional Cauchy of scale d, the read's heat in space with the
-write at the standpoint: half the pull crosses any plane, half of that within √3·d of the foot, and the inverse square
-is that law's height at the foot. The amount through every surface round the write is the same (Gauss's law, physics,
-not geometry), so what thins with distance is the share: 1/d² the share, M with G the amount. Seen the other way, the
-pull at a place is a fixed weight over directions times the mass met along each, its column; above a sheet it is 2πG
-times the sheet's Cauchy-weighted density, a ripple fading as e^(−kh). So the second test passes (change the mass and
-no direction or weight moves); under the first the weight keeps its form at every size while the pull, an amount,
-moves. One write's heat does not alter another's, which is why pulls add piece by piece; another write enters only as
-what is met along a direction. A thing with a border carries its own near and far: inside a uniform ball the pull
-grows in proportion to the distance from the centre, outside it falls as 1/x² in the ball's radii, strongest at the
-surface, though not by the exact exchange (x against 1/x²). [exact: GRV, FCL]
+*Gravity's density: the pull of a write* (R1234). Simplify a write to a point with one amount, its mass, at one moment,
+pulls adding as Newton has them (1687); left out are shape, change (which reaches others at light's speed and carries
+energy), strong fields, where pulls do not simply add, and light, which pulls too and is no write. Its pull leaves it
+evenly over every direction, GM/d² at a distance d and never zero, so like the read's heat it has no edge. Through a
+plane d off it lands as GM·d/(d² + r²)^(3/2), r measured in the plane from the foot. That is 2πGM times the
+two-dimensional Cauchy of scale d, the read's heat in space with the write at the standpoint: half the pull crosses any
+plane, half of that within √3·d of the foot, and the inverse square is that law's height at the foot. The amount through
+every surface round the write is the same (Gauss's law, physics, not geometry), so what thins with distance is the
+share: 1/d² the share, M with G the amount. Seen the other way, the pull at a place is a fixed weight over directions
+times the column along each. At a height d above a sheet it is 2πG times the sheet's Cauchy-weighted density, a ripple
+in that density fading as e^(−kd), k its wave number. So the second test passes: change the mass and no direction or
+weight moves. Under the first, a change of units, the weight does not move, and the pull's number does. Gravity's
+density about one write does not alter another's, which is why pulls add piece by piece; another write enters only as
+what is met along a direction. A thing with a border carries its own near and far: inside a uniform ball the pull grows
+in proportion to the distance from the centre, outside it falls as 1/x², x that distance in the ball's radii, strongest
+at the surface, though not by the exact exchange (x against 1/x²). [exact: GRV, FCL]
 
-*Where distance alone culls a pull, and where it does not* (R1576). The weight over directions has the stage's form
-(R1240); whether the pull's total is finite is the paint's, the mass met along each direction. Three cases. Over a sheet
-d away the weight totals: the sheet within R of the foot gives 2πGσ·(1 − d/√(d² + R²)) of the pull, finite at every R and
-tending to 2πGσ, half of it within √3·d and the rest falling off as d/R. Around a bounded cluster the total is finite at
-every distance, its mass held by fewer directions as it recedes. In space filled evenly with density ρ, distance alone does
-not cull: a shell from r to r + dr holds 4πρr²dr of mass, and each piece pulls Gρ·dr per unit of solid angle, so every
-shell gives the same total of magnitudes, 4πGρ·dr, and the totals grow without bound with R. The vector sum then has no
-value until a way of summing is chosen: a uniform ball of any radius whose centre lies c from the taker pulls it
-(4π/3)Gρ·c toward that centre (Newton's shell theorem, the taker inside), so the same even space summed over balls centred
-at different places gives any answer, and zero only for the ball centred on the taker (Seeliger 1895; Newtonian cosmology
-sets the even background aside instead, Jeans's "swindle"). Opposite directions cancel only under that last choice. An
-N-body code culls by the same share: Barnes and Hut (1986) open a cell of size s at distance D only when s/D exceeds a set
-θ, and otherwise take its mass at its centre, an angular test whose error shrinks as θ does. That is an engineering cull
-of the same shape, not why gravity takes as it does (R1240). [exact, 8 Dec: the sheet's partial total against a
-quadrature at d = 1, R = 10, agreeing to 10⁻¹⁰; the offset ball by the shell theorem, and a Monte Carlo of 4×10⁵ points at
-R = 10, c = 2 and −3, within its noise of about ±1 on 8.4 and 12.6] [known: Seeliger; Barnes and Hut]
+*Where distance alone culls a pull, and where it does not* (R1576, R1908). The weight over directions has the stage's
+form (R1240); whether the pull's total is finite is the paint's, the mass met along each direction. Three cases. Over a
+sheet d away, σ its mass on unit area, the part of the pull square to it totals: what lies within R of the foot gives
+2πGσ·(1 − d/√(d² + R²)), finite at every R and tending to 2πGσ, half of it within √3·d and what lies past R falling off
+as d/R. The magnitudes there grow without end, slowly, as the logarithm of R; so over a sheet distance alone culls only
+that part. Around a bounded cluster the total is finite at every distance, its mass held by fewer directions as it
+recedes. In space filled evenly with density ρ, distance alone does not cull: a shell from r to r + dr holds 4πρr²dr of
+mass, and each piece pulls Gρ·dr per unit of solid angle, so every shell gives the same total of magnitudes, 4πGρ·dr,
+and the totals grow without bound with R. The vector sum then has no value until a way of summing is chosen: a uniform
+ball of any radius whose centre lies p off the place pulls there by (4π/3)Gρ·p toward that centre (Newton's shell
+theorem, the place inside). So the same even space summed over balls centred at different places gives any answer, and
+nothing for a region the same on both sides of the place, such as a ball centred on it (Seeliger 1895). Jeans, asking
+when an even gas gathers, set the even background aside, his "swindle" (Jeans 1902). An N-body code culls by the same
+share: Barnes and Hut (1986) open a cell of size w at a distance ℓ only when w/ℓ exceeds a set θ, and otherwise take its
+mass at its centre of mass, an angular test whose error shrinks as θ does. That is an engineering cull of the same
+shape, not why gravity pulls as it does (R1240). [exact: the shell theorem; the sheet's total,
+`runs/physics-cold/fourth.py`]
 
-The two heats are alike, not the same. A read takes one hemisphere, its fineness is no amount, and its slopes have no
-mean; a pull takes every direction, its strength is the write's amount, and it is a sum of amounts, as paint is. So a
-pull is not a look: it is the reads of two vantages at the place, back to back, taken together, with a payload that is
-a sum of amounts (R1632, R1774). Given a facing for a moment, a pull's two halves subtract to the pull along that
-facing, where a read's two halves add to all there is (FCL run 6).
+*A pull is not a look* (R1183, R1632, R1774). The two densities are alike, not the same, and §6.4.2's table sets them
+apart. A look is one vantage's reads, taken together (R1772): one hemisphere in front, its fineness no amount, its
+slopes with no mean. Along each direction it meets the first thing there, once, with no distance, and with light that
+surface's radiance, an amount, as its paint. A pull is the reads of two vantages at the place, back to back, taken
+together: every direction, and along each the whole column. It is a sum of amounts, as paint is, its strength is the
+writes' amount, and at a place it comes to three numbers whatever the scene. The front for a look, the depth for a pull.
+The form appears on a plane; at the point the pull is a sum. A direction faced gives the pull's part along it, the
+difference of its two halves, where a look and the look the other way add to all there is (FCL run 6). The pull's own
+direction needs none faced: it is in the three numbers, and a plumb line hangs along it. [exact: FCL]
 
-*One stage, even from a point* (R1184, R1343). The Cauchy is the law of anything spread evenly over directions from
-one point, laid on a plane at one height. Granted that the weight is the even turn's, which is a premise (§2; R1695),
-it takes little to state: one length turned evenly, its slope s landing with weight ds/(1 + s²), no V, no unit, no
-amount; the circle's equation divided by its length. A look is even by that premise; a point mass's pull because the
-same total crosses every surface round it (that the total is kept, and the count of dimensions, are physics), and that
-evenness met on a plane d away is the 2D Cauchy, times 2πGM. Light or sound from a point is the same. So the stage is
-the law of a standpoint's directions, not of anything in them, and the "different reasons" of the two densities
-(6.4.2) are one reason at root, evenness from a point, with two plays on it. What differs is what each takes along a
-direction: a look the first thing met, once, no distance (with light, the radiance of that first surface), over one
-hemisphere, no amount; a pull everything along it, the column, an amount, over both hemispheres, summed at a place to
-three numbers whatever the scene. The front for a look, the depth for a pull. The form appears on the plane; at the
-point the pull is a sum.
+*One stage, even from a point* (R1184, R1343). The Cauchy is the law of anything spread evenly over directions from one
+point, laid on a plane at one height. Granted that the weight is the even turn's, which is a premise (§2; R1695), it
+takes little to state: one length turned evenly, its slope s landing with weight ds/(1 + s²), no V, no unit, no amount,
+the 1 + s² being the circle's h² + v² = 1 divided through by h². A look is even by that premise; a point mass's pull
+because nothing about a point prefers a direction (that its total is kept, and the count of dimensions, are physics),
+and that evenness, met on a plane, is the 2D Cauchy. Light or sound sent alike every way from a point lands so too. So
+the stage is the law of a standpoint's directions, not of anything in them, and the "different reasons" of the two
+densities (§6.4.2) are one reason at root, evenness from a point, with two plays on it.
 
-The connection is a shared stage, not a mechanism: the Cauchy says how an even spread lands, not why mass pulls. Where
-a pull, light from a source, a resonance's phase, diffusion's landings or an orbit's anomaly fall as the Cauchy, that
-is a play painting evenly about a point, and it is shown so only where the point and what is even can be named apart
-from the curve (R719); it says nothing of the stage (R1695). The stage fixes the heat, never the payload (R1197): a
-point and a shell of one mass pull alike outside it. One standpoint has from a pull only M/d², never M or d, as a read
-never has V; two pulls a counted step apart place the source in steps, and the mass then needs G. The pull is not a
-synthesis: a read focused on its place rather than a direction (R1319), joining no facings, keeping nothing, a
-faceless sum (R1240). A law of gravity is one (Gauss's law, the field at every place at once, Newton's continuous
-motion as the cycle's limit), by its way (R1332, R1346), continuous or discrete by how it is held (R1334). GRV was
-exact at 50 digits, one clause killed by my guess (how many of a cube shell's opposite columns differ). Ease of
-derivation persuades and is not evidence that the world is arranged by the stage, which stays the world-of-cycles
-hypothesis's question (R1229). Say that a pull read at a place, laid on a plane, has the stage's form, never that
-gravity uses the Cauchy (R1343). [exact: GRV]
+The connection is a shared stage, not a mechanism: the Cauchy says how an even spread lands, not why mass pulls. Where a
+pull, light from a source, a resonance's phase or diffusion's landings fall as the Cauchy, that is a play painting
+evenly about a point, and it is shown so only where the point and what is even can be named apart from the curve (R719);
+it says nothing of the stage (R1695). The stage fixes the heat, never the payload (R1197): a point and a shell of one
+mass pull alike outside it. One standpoint has from a pull only GM/d² and a direction, never M or d, as a read never has
+V; two pulls a counted step apart place the source in steps, and the mass then needs G. The pull at a place is no
+synthesis: it joins no directions faced and keeps nothing (R1240, R1319). A law of gravity is one, over every place at
+once (Gauss's law, the field, Newton's continuous motion as the cycle's limit; R1332, R1346), continuous or discrete by
+how it is held (R1334). A pull read at a place, laid on a plane, has the stage's form (R1343). Ease of derivation
+persuades and is not evidence that the world is arranged by the stage, which stays the world-of-cycles hypothesis's
+question (R1229). [exact: GRV, at 50 digits]
 
 *Cauchy, then the inverse square, then gravity* (R1228, R1344). Three steps, each adding one thing; an order of need,
 not of time or cause.
-- **The Cauchy** is the stage, from one length turned: no amount, no unit, in any number of thumbs.
-- **The inverse square** is its height in space. Uniform directions from a point land on a flat surface d away as the
-  (D − 1)-dimensional Cauchy ½·c_D·d/(d² + r²)^(D/2), c_D = Γ(D/2)/π^(D/2), shares unmoved by scaling, height
-  c_D/(2d^(D−1)) falling as 1/d² only at D = 3 (ISD, exact at D = 2 to 5; §6.1). Read as a share, (Δ/d)², it is still
-  a read (R977). A disc's Lambert share (1 + s²)^(−(D−1)/2), s = d/a, has the exchange E(s) + E(1/s) = 1 and its half
-  at s = 1 only at D = 3; per thumb the corner is at 1 in every dimension, in radius at d only in the plane (√3·d in
-  space). The inverse square looks like a baseline because space is where it and the share's corner coincide; as a law
-  it is the D = 3 member of the stage's family.
-- **Gravity**, like light (LGS), is the inverse square carrying an amount: mass with G (light a luminosity), summed at
-  a place over both hemispheres, each direction weighed by its column (CLM). Given, not derived. The premise is
-  shared: what a direction carries does not depend on how far along it its source lies (for light the brightness
-  theorem, radiance unchanged along a ray in a vacuum; for gravity a direction's pull is its column wherever the
-  matter sits), and each is equivalent to the inverse square, 1/r^(D−1) in D dimensions and no other power. So the
-  inverse square is the one law under which a pull, like a read, holds no distance along a direction; the geometry
-  does not supply it, so the chain places gravity without explaining it. The third step branches, light beside
-  gravity.
+- **The Cauchy** is the stage, from one length turned: no amount, no unit, in any number of dimensions.
+- **The inverse square** is its height in space. In D dimensions an even spread from a point lands on a flat surface d
+  away as half the (D − 1)-dimensional Cauchy of scale d, ½·c_D·d/(d² + r²)^(D/2), c_D = Γ(D/2)/π^(D/2), the other half
+  going the other way. Its shares are unmoved by scaling, and its height, c_D/(2d^(D−1)), falls as 1/d² only at D = 3
+  (ISD, exact at D = 2 to 5; §6.1). Read as a share, (Δ/d)², Δ the source's half-breadth, it is still a read (R977). A
+  disc of radius a, each direction counted by the receiver's cosine, has the share E = (1 + s²)^(−(D−1)/2), s = d/a,
+  with the exchange E(s) + E(1/s) = 1 and its half at s = 1 only at D = 3. Of the landings themselves, half lie within d
+  of the foot along one line across, in every dimension; by distance from the foot that is so only in the plane (in
+  space it is √3·d). The inverse square looks like a baseline because space is where it and the share's corner coincide;
+  as a law it is the D = 3 member of the stage's family.
+- **Gravity**, like light (LGS), is the inverse square carrying an amount: mass with G (light a luminosity), summed at a
+  place over both hemispheres, each direction weighed by its column (CLM). That an even spread thins so is geometry;
+  that a pull is such a spread is given, not derived. The premise is shared: what a direction carries does not depend on
+  how far along it its source lies (for light the brightness theorem, radiance unchanged along a ray in a vacuum; for
+  gravity a direction's pull is its column wherever the matter sits), and each is equivalent to the inverse square,
+  1/r^(D−1) in D dimensions and no other power. So the inverse square is the one law under which a pull, like a read,
+  holds no distance along a direction. The third step branches, light beside gravity, and the chain places gravity
+  without explaining it.
 
-Summing the directions gives the rest with no field equation solved. With D = π(R/d)², the cosine-weighted share a
-ball fills (its projected solid angle, the read's own cosine weight, an inverse square in a ratio of lengths), a
-ball's light is B·D and its pull Gρ(4R/3)·D at every distance outside, a cube's not (COS, LGS). A shell pulls from
-outside as its mass at its centre and from inside not at all, since a chord meets a sphere at equal angles at its two
-ends, so opposite directions carry equal columns (CLM): Newton's shell theorems (*Principia* I, Propositions 70, 71),
-the inside one the shorter route and the one that uses the premise whole; the outside theorem alone would allow a
-force growing as r. One ball's pull over its light, Gρ(4R/3)/B, is a mass-to-light ratio with no distance in it; a
+Summing the directions gives the rest with no field equation solved. A ball of radius R and density ρ, its centre d
+away, fills the solid angle D₀ = π(R/d)², each direction counted by the receiver's cosine, an inverse square in a ratio
+of lengths. Its light is B·D₀, B its brightness, and its pull Gρ(4R/3)·D₀, at every distance outside (COS, LGS). A
+cube's light is B times its own D₀ too, and its pull is no fixed amount times it. A shell pulls from outside as its mass
+at its centre and from inside not at all, since a chord meets a sphere at equal angles at its two ends, so opposite
+directions carry equal columns (CLM): Newton's shell theorems (1687, book I, Propositions 70 and 71), the inside one the
+shorter route and the one that uses the premise whole; the outside theorem alone would allow a force growing as r.
+Inside a cube's shell opposite columns need not be equal: 12 of 40 pairs differed, where half or more were foretold
+(GRV). One ball's pull over its light, Gρ(4R/3)/B, is 4πG times its mass-to-light ratio, with no distance in it; a
 face-on cube's moves 76% between half a side and twenty sides off, and an absorbing medium breaks light's half of the
-premise while gravity's stands. [exact: CLM, LGS, COS, ISD]
+premise while gravity's stands. Two sums made as a check on CLM's shell missed the closeness foretold, by their own
+arithmetic; the theorem is by algebra. [exact: CLM, LGS, COS, GRV, ISD]
 
-*A write is read with its faces cancelled* (R1286, R1345, R1632). A write is faceless (R1039, R1316) and its read is focused on its place (R1319), both hemispheres at once (R1240): the reads of two vantages there, back to back (R1774).
-- **It sums; it joins nothing.** Joining facings is a synthesis (R1332); a write adds every direction and keeps only
-  totals, a pull's three numbers and its moments from afar (FCL). So it is not the DHV (R1286).
-- **It keeps the inverse square and loses the corner** (§6.1, "A payload summed with no face"). A face weights what
-  arrives by the cosine (Lambert), which gives a disc's share its exchange and its half at s = 1 (ISX, ISD Q5); with no
-  face there is no complementary pair, no near and far split and no median at 1. The share of the sky times the source's
-  amount (R1088) is how a write's payload is summed.
-- **Direction comes back only by taking a facing**, through the sign of F(n) − F(−n) (FCL run 6).
+*A write is read with its faces cancelled* (R1286, R1345, R1632). A write is faceless (R1039, R1240, R1316, R1319), and
+two things follow for its pull.
+- **It sums; it joins nothing.** Joining directions faced is a synthesis (R1332); a write adds every direction and keeps
+  only totals, a pull's three numbers and its moments from afar (FCL). So it is not the DHV (R1286).
+- **It keeps the inverse square, and the corner only where the column is alike in every direction.** A face weights what
+  arrives by the cosine (Lambert), which gives a disc's share its exchange and its half at s = 1 (ISX, ISD Q5). A flat
+  sheet's pull is summed with no face and loses both, its column growing toward the rim. Where the column is alike in
+  every direction the pull keeps them: a round patch of radius a at a distance d pulls by G times that column times
+  π/(1 + s²), s = d/a (GRV V7). The share of the sky, counted plainly, has neither (§6.1, "A payload summed with no
+  face"), and times the source's amount (R1088) it is how a write's payload is summed.
 
-The heat map is the read's alone, and single-vantage by definition: a point taken, another picked, and 1/(1 + s²)
-about the look. A thing has none. The pull about a mass laid on a plane, or the ripple a row of writes leaves under a
-read (CDW), has the stage's form, but what is laid there is paint, an amount. It has no point picked, so no vantage
-and no facing, and it is still not the DHV. And a read is not of a thing: one heat over the whole hemisphere in front
-(R700, R701), the same however many things are there (R1107), each landing as paint. The point picked is where the
-look falls; the read is focused there (R1319), its grain finest there, its heat still over the hemisphere. A read of
-everything would be both hemispheres from no standpoint, the DHV, which is no read.
+The heat map is the read's alone, and single-vantage by definition: a point taken, another picked, and 1/(1 + s²) about
+the direction faced. A thing has none. The pull about a mass laid on a plane, or the ripple a row of writes leaves under
+a read (CDW), has the stage's form, but what is laid there is paint, an amount. No point is picked in it, so it has no
+one vantage and faces no one way, and it is still not the DHV. And a read is not of a thing: one vantage's reads, taken
+together, have one heat over the whole hemisphere in front (R700, R701, R1772), the same however many things are there
+(R1107), each landing as paint. The read is centred on the direction faced, its grain finest there, and the point picked
+lies one thumb off (R1889). Both hemispheres at once, from no standpoint, are the DHV's, which is no read.
 
-*The read–write cycle, played by a pull* (R1314, R1316–R1318, R1435, R1632). What a write is stands here in the
-working wording, provisional (R1713). The DHV comes after reads, from reads (R1239); write geometry needs no later
-reader (R1313). A read has a face: one standpoint, one hemisphere, now (R651). The world keeps what a read met only by
-writing it: a body pulled moves (a read written), a stone struck is cratered, a leaf turned to the light grows, each a
-change of state with a size met by every later read (R1174). Once made a write is past (R644): it has lost the face it
-was read with. But writes are what reads stand on and take in: a body's place is a standpoint a read is taken from,
-the writes about it the paint, and the writes gathered are what the next read, faced again, focuses on (R1316). There
-is no write without a read first (R1317, R1435, R1632): what is written is that read recorded (R1065), and the body
-itself does not read (R1679). Each requires the other in turn (R1128); whether the cycle has a first term is open.
-Claude's precisions, not ruled: not every read leaves a write (R1048's temporary writes aside); the face goes and the
-write's own geometry stays; the cycle is R900's read, keep, read, keep, told of the world; and orbits with no look
-anywhere are reads of the pull written.
+*The read–write cycle, played by a pull* (R1314, R1316–R1318, R1435, R1632). What a write is stands here in the working
+wording, provisional (R1713). The DHV comes after reads, from reads (R1239); write geometry needs no later reader
+(R1313). A read has a face: one standpoint, one way faced, now (R651). The world keeps what a read met only by writing
+it: a body pulled moves (a read written), a stone struck is cratered, each a change of state with a size met by every
+later read (R1174). Once made a write is past (R644): it has lost the face it was read with. But writes are what reads
+stand on and meet: a body's place is a standpoint a read is taken from, the writes about it the paint, and the writes
+gathered are what the next read, faced again, is given (R1316). There is no write without a read first (R1317, R1435,
+R1632): what is written is that read recorded (R1065), and the body itself does not read (R1679). Each requires the
+other in turn (R1128); whether the cycle has a first term is open. Three things more: not every read leaves a write; the
+face goes and the write's own geometry stays; and orbits with no look anywhere are reads of the pull, written. [reading]
 
 Gravity plays that cycle, read, write, read, write, at its limit (R1318). At each body's place the pull of the others'
-current writes is read, and only the body's velocity changes by it, along the lines to its sources; then comes the
-write, the body put down a step along its own velocity; and the pull is read again. This is Hamiltonian splitting, a
-symplectic integrator's step. Each finite cycle is a law of its own: at every step size it keeps momentum and angular
-momentum exactly, the kicks being equal and opposite along the lines between bodies. What no finite cycle keeps the
-limit adds: the energy wanders in a band (no drift over 10⁴ orbits, shrinking as the step squared) and the orbit
-closes turned, a precession per orbit in the step squared. Newton's closed ellipse is the limit (R807, R1239), as
-e^(iπ) = −1 is the limit of (1 + iπ/n)ⁿ (R900). For one oscillator the finite cycle is an exact turn with cos φ = 1 −
-(ωh)²/2, a fraction, the angle ωh the DHV's. Read-then-write and write-then-read are one cycle begun half a cycle
-apart, exactly, so no first term can be observed inside it; the cycle passes the scale test (lengths × k, masses × k³,
-velocities × k). The pull is its read half, not a look (R1183). Not shown: that the world steps. [exact, float64: RWC
-runs 1–2]
+current writes is read, and only the body's velocity changes by it, along the lines to its sources. Then comes the
+write, the body put down a step along its own velocity, and the pull is read again. This is Hamiltonian splitting, a
+symplectic integrator's step, and each finite cycle is a law of its own. At every step size it keeps momentum and
+angular momentum exactly, the kicks being equal and opposite along the lines between bodies. With an even tick h two
+things are left over. The energy stays in a band while the steps are fine, and the band shrinks as h, or as h² where
+each read stands between two half writes; that second cycle was run for 10⁴ orbits with no drift. And the ellipse turns,
+by an angle an orbit that goes as h², so it does not close. Newton's closed ellipse is the limit (R807, R1239, R1348),
+as e^(iπ) = −1 is the limit of (1 + iπ/n)ⁿ. For one oscillator of rate ω the finite cycle is an exact turn while ωh < 2,
+by an angle φ with cos φ = 1 − (ωh)²/2, a fraction where (ωh)² is one. Read-then-write and write-then-read are one cycle
+begun half a cycle apart, exactly, so no first term can be observed inside it. The cycle keeps its form when the world
+is made larger and its times are not (lengths × k, masses × k³, velocities × k, the tick as it was). Not shown: that the
+world steps. Six predictions of these two runs failed, by how I had set or coded them; that the turn goes as h² in the
+cycle as it is described was one, and came out once a sign of mine was put right after the run. [float64: RWC runs 1–2]
 
-Stepped by the orbit's own clock (the logarithmic Hamiltonian), a Kepler ellipse at e = 0.88 keeps its shape to
-rounding (the pericentre turned 10⁻¹⁴ rad in 1000 orbits), where a fixed tick turns it 1.4·10⁻³ rad an orbit and a
-tick set naively by the place drifts in energy; the orbit's clock parts from the seconds' by 0.11 in 6283. The clock
-that keeps the shape is not the one that counts seconds. [float64: CLK]
+The ellipse can be kept short of the limit. Stepped by the orbit's own clock (the logarithmic Hamiltonian; Mikkola and
+Tanikawa 1999, Preto and Tremaine 1999), an orbit of eccentricity 0.88 keeps its shape to rounding, and its energy to
+1.02·10⁻¹² of itself, just over the 10⁻¹² foretold. At 400 steps an orbit its pericentre turned 10⁻¹⁴ rad in 1,000
+orbits, where an even tick of as many steps turns it back by 2.4·10⁻² rad every orbit. A tick set naively by the place
+drifts in energy. The orbit's clock parts from the seconds' by 1.8·10⁻⁵ of the time: the clock that keeps the shape is
+not the one that counts seconds. [float64: CLK]
 
-*Reads and Writes* keeps as a separate hypothesis that the world is such cycles (R1320, R1484): one read–write cycle
-on one stage, played two ways (dynamics with no single face, faced observation; two cycles until R1632), continuous
-laws their limit for a write that adds an amount (a write that keeps a slot has another limit; ZNO, *Reads and Writes*
-§15); reads kept as writes build RWC's ellipse, closed only in the limit (R1348). Its one handle on data is a bound on
-a tick. Late reads break angular momentum secularly at 4π(μ/M)(v_rel/c) an orbit, and momentum for unequal masses;
-reads aimed where the partner is carried are third order; per-body clocks keep the laws only paired (RWC run 3); with
-a clock per pair and the time common, momentum and angular momentum stay exact and the figure-eight breaks at coarse
-unequal steps (run 4). On measured orbits (TCK) the cycle's periapsis regresses C(e)·(2πh/P)² an orbit, C(e) =
-(π/8)(1/G⁴ − 5/G⁶), G² = 1 − e²: Mercury puts any tick under 3.1·10⁻⁷ of its orbit (2.4 s), the double pulsar under
-0.051 s. Reads from the retarded place are excluded; on the binary pulsars the aimed read fails too (π(4μ/M)(v/c)³ an
-orbit in the period, 1.2·10⁸ times the double pulsar's allowance), so only the present read, Newton's, passes (R1506).
-The nearest precedent is Whitehead's process philosophy. [exact: RWC runs 3–4; data: TCK]
+*Reads and Writes* keeps as a separate hypothesis that the world is such cycles (R1320, R1484, R1745): one read–write
+cycle on one stage, played two ways (dynamics with no single face, faced observation), continuous laws their limit for a
+write that adds an amount (a write that keeps a slot has another limit; ZNO, *Reads and Writes* §15). The cycle has no
+tick (R1877), so what data give is a limit on any even tick that a law of motion might be given. On measured orbits
+(TCK) a leapfrog's tick h turns the periapsis by C(e)·(2πh/P)² an orbit, P the period, e the eccentricity and
+C(e) = (π/8)(1/γ⁴ − 5/γ⁶), γ² = 1 − e², which is under nought at every e: backward. What is left of the measured advance
+beyond general relativity's, at one error, puts h under 3.1·10⁻⁷ of Mercury's orbit (2.4 s by the ephemeris INPOP10a,
+Fienga and others 2011; 4.5 s by INPOP15a, Fienga and others 2016) and under 0.051 s for the double pulsar (Kramer and
+others 2021).
+
+Where the pull is read from is held by data too (RWC run 3, told in full in §12.2; TCK runs 1 and 3; R1503, R1506). Read
+from the place the partner had a light-time ago, it adds 4π(μ/M)(v/c) of itself to the angular momentum every orbit near
+a circle, μ the reduced mass, M the whole mass, v the relative speed and c light's (Laplace 1805), and the planets'
+orbits exclude that. Read from where the partner's velocity would have carried it, it lengthens the period by
+π(4μ/M)(v/c)³ of itself an orbit, 1.2·10⁸ times what the double pulsar leaves beyond general relativity's decay; with
+the partner's acceleration carried too, 6·10⁷ times, the other way. Of the reads tried only the present one adds nothing
+there, and it does not pass by itself: it is Newton's, which has no decay, where the pulsar's is measured to one part in
+16,000. General relativity's late field, with its velocity terms, gives that decay (§13.4). Four predictions of RWC's
+runs 3 and 4 failed (§12.2), and three clauses of TCK's: two at an eccentricity of 0.9, where the steps or the orbits
+followed were too few, and that carrying the acceleration would gain an order. The nearest precedent for the hypothesis
+is Whitehead (1929). [float64: RWC runs 3–4; data: TCK]
 
 #### 6.4.2 Read geometry reading gravity, and the two densities
 
@@ -1610,7 +1629,7 @@ lossless line is tangent addition on the reactance, a quarter-wave line the exch
 carried in. A pendulum and a Kepler orbit make the bounce's move instead: T·√(g/ℓ) depends on the amplitude alone and
 T·√(GM/a³) = 2π, so a counted period gives the length or the axis once g or GM is carried in. **Checked** (RWX,
 `plans/rwx-plan.md`, each case computed from its own physics, nothing killed; BLS, exact fractions, no angle, no π,
-its record in `papers/reads-and-writes-runs.md`, §7); the sorting a reading, and not blind (a case chosen by someone
+its record in `plans/bls-plan.md`); the sorting a reading, and not blind (a case chosen by someone
 else could need a fourth kind).
 
 **On a real surface the exchange breaks, and the dip shows where** (ABR, `plans/abr-plan.md`, R1490, R1501, R1502). An
@@ -2677,23 +2696,25 @@ It changes no physics. It sorts, and the sort gives four working rules.
   4.6 mGal, correlation 0.994, the law at the heights' difference still best against no carrying (6.2), the Gaussian
   (5.7) and half or twice the difference (5.0, 4.9). The 4 mGal predicted was not reached (killed). The model added
   little (8.1 to 8.0); the terrain's own pull, which the plane law cannot carry, was run 1's miss.
-- **The cycle without a shared tick, for later consideration** (RWC run 3, R1464; [exact], not counted as support; `plans/rwc-plan.md`, `runs/rwc/rwc3.mjs`).
-  RWC's runs 1–2 keep momentum and angular momentum exactly, but they step every body on one tick and take each pull from
-  the partner's present place, both the DHV's. Run 3 took them away one at a time on two bodies. Taken late (the
-  partner's place a light time back), angular momentum grows by 4π(μ/M)(v_rel/c) an orbit, secularly (Laplace's 1805
-  result), and momentum breaks at first order for unequal masses or a drifting pair, the net force
-  (Gm₁m₂/(r²c))·[3(r̂·(v₁ + v₂))r̂ − (v₁ + v₂)]. Aimed where the partner is carried by its velocity, the losses fall to
-  third order (angular momentum, (π/3)(v_rel/c)³ for equal masses) and second or third (momentum, ((m₂ − m₁)/M)(v_rel/c)²
-  for unequal masses), as a moving source's field carries them (MVM; Carlip 2000 for general relativity). A clock per
-  body keeps both laws only when the kicks are paired, and paired the pair's ticks are a shared clock again; the energy
-  band survived a never-repeating schedule. Every number is classical. What it says about the world-of-cycles hypothesis, read
-  plainly: the cycle's exact laws, as RWC has them, belong to the present read and a common time, so a cycle of late reads with no common time does not yet keep them; whether a read carrying more (the acceleration, or EIH's velocity terms)
-  or something in the space between closes the budget is open. *Reads and Writes* §15 carries the short form. Darwin's and
-  EIH's direct interactions keep momentum to first post-Newtonian order at equal coordinate times, and Wheeler–Feynman's
-  with advanced reads, so a field is not shown to be needed. Run 4 (R1466) gave three bodies on the figure-eight a clock per
-  pair, never ticking together: momentum and angular momentum stay exact, and the energy keeps a first-order band once the
-  steps are fine, but every impulse is still taken with all bodies drifted to one moment, and unequal clocks broke the orbit
-  at steps a shared tick survives.
+- **The cycle without a shared tick, for later consideration** (RWC run 3, R1464; [exact], not counted as support;
+  `plans/rwc-plan.md`, `runs/rwc/rwc3.mjs`). RWC's runs 1–2 keep momentum and angular momentum exactly, but they step
+  every body on one tick and take each pull from the partner's present place, both the DHV's. Run 3 took them away one
+  at a time on two bodies. Taken late (the partner's place a light time back), angular momentum grows by
+  4π(μ/M)(v_rel/c) an orbit, secularly (Laplace's 1805 result), and momentum breaks at first order for unequal masses or
+  a drifting pair, the net force (Gm₁m₂/(r²c))·[3(r̂·(v₁ + v₂))r̂ − (v₁ + v₂)]. Aimed where the partner is carried by
+  its velocity, the losses fall to third order (angular momentum, (π/3)(v_rel/c)³ for equal masses) and second or third
+  (momentum, ((m₂ − m₁)/M)(v_rel/c)² for unequal masses), as a moving source's field carries them (MVM; Carlip 2000 for
+  general relativity). A clock per body keeps both laws only when the kicks are paired, and paired the pair's ticks are
+  a shared clock again; the energy band survived a never-repeating schedule. Every number is classical. What it says
+  about the world-of-cycles hypothesis, read plainly: the cycle's exact laws, as RWC has them, belong to the present
+  read and a common time, so a cycle of late reads with no common time does not yet keep them; whether a read carrying
+  more (the acceleration, or EIH's velocity terms) or something in the space between closes the budget is open. *Reads
+  and Writes* §15 carries the short form. Darwin's and EIH's direct interactions keep momentum to first post-Newtonian
+  order at equal coordinate times, and Wheeler–Feynman's with advanced reads, so a field is not shown to be needed. Run
+  4 (R1466) gave three bodies on the figure-eight, equal masses chasing one another round one path (Chenciner and
+  Montgomery 2000), a clock per pair, never ticking together: momentum and angular momentum stay exact, and the energy
+  keeps a first-order band once the steps are fine, but every impulse is still taken with all bodies drifted to one
+  moment, and unequal clocks broke the orbit at steps a shared tick survives.
 
 ### 12.3 Five reproductions, read together [data]
 
@@ -3786,8 +3807,9 @@ usual physics (stock-take 2). None could; each is held as a reading, named here 
 ## Code and data
 
 The checks and measurements cited are in the repository that holds this paper (reportbase/wander), each with its plan
-written before it was run and its runs recorded as they came out, the killed ones too. The run-by-run record behind *Reads and Writes*' accounts of gravity, the chain of pivots and the completions is
-`papers/reads-and-writes-runs.md` (R1418). By section:
+written before it was run and its runs recorded as they came out, the killed ones too. The later runs of *Reads and
+Writes*, from its §73 on, are told one by one in `papers/reads-and-writes-runs.md` (R1418); for the rest the plan is the
+record. By section:
 
 - §1: a continuous read over discrete writes, `plans/cdw-plan.md`, `runs/cdw/`; a shape as a chain of pivots,
   `plans/chn-plan.md`, `runs/chn/`; a shape rolling, `plans/rll-plan.md`, `runs/rll/`.
@@ -3812,12 +3834,13 @@ written before it was run and its runs recorded as they came out, the killed one
   `plans/gcn-plan.md`, the Hipparcos stars from the HYG database v3.8 (astronexus, CC BY-SA 2.5), their slopes' errors
   `runs/physics-cold/third.py`; gravity on the stage, `plans/grv-plan.md`, `plans/fcl-plan.md`, `plans/gdi-plan.md`,
   `plans/mvm-plan.md`, `plans/ldl-plan.md`, `plans/acc-plan.md`, `plans/cos-plan.md`, `plans/clm-plan.md`,
-  `plans/lgs-plan.md`, `plans/lns-plan.md`, `plans/kpl-plan.md`, with their `runs/`; the full account as it stood in the
-  old *Reads and Writes*'s §7, `papers/archive/rw/rw-gravity-record.md`; one share elsewhere, `plans/isx-plan.md`,
-  `plans/prx-plan.md`, `plans/rwx-plan.md`, `plans/bls-plan.md`, `plans/abr-plan.md`.
+  `plans/lgs-plan.md`, `plans/lns-plan.md`, `plans/kpl-plan.md`, `plans/den-plan.md`, with their `runs/`; the full
+  account as it stood in the old *Reads and Writes*'s §7, `papers/archive/rw/rw-gravity-record.md`; one share
+  elsewhere, `plans/isx-plan.md`, `plans/prx-plan.md`, `plans/rwx-plan.md`, `plans/bls-plan.md`, `plans/abr-plan.md`.
 - §6.4: the read–write tick bounded by measured orbits (Mercury's perihelion, the double pulsar, late reads against
   the ephemerides), `plans/tck-plan.md`, `runs/tck/`; gravity as a read–write cycle, `plans/rwc-plan.md`, `runs/rwc/`;
-  one Cauchy reading another, `plans/crc-plan.md`, `runs/crc/`.
+  the limit for a write that keeps a slot, `plans/zno-plan.md`, `runs/zno/`; one Cauchy reading another,
+  `plans/crc-plan.md`, `runs/crc/`; the section's figures worked again, `runs/physics-cold/fourth.py`.
 - §6.6: Rutherford's scattering in half-slopes, `plans/rut-plan.md`, `runs/rut/`.
 - §7: parallax as a sum of reads, `plans/pxs-plan.md`, `runs/pxs/`, after `plans/tri-plan.md`; parallax from the corner,
   `plans/pxc-plan.md`, `runs/pxc/`; the ladder, `plans/lth-plan.md`, `plans/ltr-plan.md`; many standpoints,
@@ -3885,6 +3908,8 @@ Bailer-Jones, C. A. L., Rybizki, J., Fouesneau, M., Demleitner, M. and Andrae, R
 parallaxes. V. Geometric and photogeometric distances to 1.47 billion stars in Gaia Early Data Release 3. *Astronomical
 Journal* 161, 147.
 
+Barnes, J. and Hut, P. (1986). A hierarchical O(N log N) force-calculation algorithm. *Nature* 324, 446–449.
+
 Bartlett, S. D., Rudolph, T. and Spekkens, R. W. (2007). Reference frames, superselection rules, and quantum information.
 *Reviews of Modern Physics* 79, 555.
 
@@ -3936,6 +3961,9 @@ Bullock, J. M., Mallada González, L., Tamme, R., Götzenberger, L., White, S. M
 Carter, F. W., Khaire, T. S., Novosad, V. and Chang, C. L. (2017). scraps: an open-source Python-based analysis package
 for analyzing and plotting superconducting resonator data. *IEEE Transactions on Applied Superconductivity* 27(4). Data
 (2016): Zenodo 10.5281/zenodo.61575.
+
+Chenciner, A. and Montgomery, R. (2000). A remarkable periodic solution of the three-body problem in the case of equal
+masses. *Annals of Mathematics* 152, 881–901.
 
 Chin, W., Jung, P. and Markowsky, G. (2019). A note on invariance of the Cauchy and related distributions. arXiv:1908.04006.
 
@@ -4038,6 +4066,14 @@ Fama, E. F. (1965). The behavior of stock-market prices. *The Journal of Busines
 Feller, W. (1971). *An Introduction to Probability Theory and Its Applications*, vol. II, 2nd ed. New York: Wiley.
 
 Feynman, R. P. (1969). Very high-energy collisions of hadrons. *Physical Review Letters* 23, 1415–1417.
+
+Fienga, A., Laskar, J., Kuchynka, P., Manche, H., Desvignes, G., Gastineau, M., Cognard, I. and Theureau, G. (2011). The
+INPOP10a planetary ephemeris and its applications in fundamental physics. *Celestial Mechanics and Dynamical Astronomy*
+111, 363–385. (Its figure for Mercury taken from Iorio, arXiv:1612.03783, Table 1.)
+
+Fienga, A., Laskar, J., Manche, H. and Gastineau, M. (2016). Tests of GR with INPOP15a planetary ephemerides:
+estimations of possible supplementary advances of perihelia for Mercury and Saturn. arXiv:1601.00947. (Its figure for
+Mercury from the same table.)
 
 Flamm, L. (1916). Beiträge zur Einsteinschen Gravitationstheorie. *Physikalische Zeitschrift* 17, 448–454.
 
@@ -4157,6 +4193,9 @@ Jakob, M. and Bergou, J. A. (2007). Complementarity and entanglement in bipartit
 Jaynes, E. T. (1976). Confidence intervals vs Bayesian intervals. In *Foundations of Probability Theory, Statistical
 Inference, and Statistical Theories of Science*, vol. II, ed. W. L. Harper and C. A. Hooker, Reidel, Dordrecht, 175–257.
 
+Jeans, J. H. (1902). The stability of a spherical nebula. *Philosophical Transactions of the Royal Society A* 199, 1–53.
+(Not opened.)
+
 Johnson, M. D. et al. (2020). Universal interferometric signatures of a black hole's photon ring. *Science
 Advances* 6, eaaz1310.
 
@@ -4248,6 +4287,8 @@ Möbius, A. F. (1827). *Der barycentrische Calcul*. Leipzig: J. A. Barth.
 
 Nagel, T. (1986). *The View from Nowhere*. Oxford University Press, New York.
 
+Newton, I. (1687). *Philosophiæ Naturalis Principia Mathematica.* London.
+
 Niven, I. (1956). *Irrational Numbers.* Carus Mathematical Monographs 11. Mathematical Association of America.
 
 Nordström, G. (1913). Zur Theorie der Gravitation vom Standpunkt des Relativitätsprinzips. *Annalen der Physik* 42, 533–554.
@@ -4326,6 +4367,8 @@ Secrest, N., von Hausegger, S., Rameez, M., Mohayaee, R. and Sarkar, S. (2022). 
 model. *Astrophysical Journal Letters* 937, L31. (The abstract only.)
 
 Sedgwick, H. A. (1973). *The Visible Horizon: A Potential Source of Visual Information for the Perception of Size and Distance.* Doctoral dissertation, Cornell University.
+
+Seeliger, H. (1895). Ueber das Newton'sche Gravitationsgesetz. *Astronomische Nachrichten* 137, 129–136. (Not opened.)
 
 Sivia, D. S. and Skilling, J. (2006). *Data Analysis: A Bayesian Tutorial*, 2nd ed. Oxford University Press.
 
@@ -4413,6 +4456,8 @@ Weyl, H. (1929). Elektron und Gravitation. I. *Zeitschrift für Physik* 56, 330�
 
 Wheeler, J. A. and Feynman, R. P. (1945). Interaction with the absorber as the mechanism of radiation. *Reviews of
 Modern Physics* 17, 157–181.
+
+Whitehead, A. N. (1929). *Process and Reality: An Essay in Cosmology*. Macmillan. (Opened at p. 32.)
 
 Wiener, T. F. (1962). *Theoretical Analysis of Gimballess Inertial Reference Equipment Using Delta-Modulated Instruments*. Sc.D. thesis, Massachusetts Institute of Technology.
 

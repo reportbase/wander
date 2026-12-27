@@ -170,9 +170,9 @@ state (ρ), on the same stage (Born's weight is the heat at one slope; R1557, R1
 there.
 
 **What it does not make cheap.** A read's fineness is K whatever N: it holds a few addresses however much is out there
-(R1575). A sum over parts has no such cull. Distance culls a pull only over a sheet or round a bounded cluster, never
-through evenly filled space (R1576). So reads all the way down does not make gravity cheap to sum; every part still
-counts.
+(R1575). A sum over parts has no such cull. Distance alone culls a pull round a bounded cluster, and over a sheet only
+the part of it square to the sheet, never through evenly filled space (R1576, R1908). So reads all the way down does not
+make gravity cheap to sum; every part still counts.
 
 **Where the facelessness comes from.** Tom turned the descent the other way up: "Each discrete thing concists of
 discrete things.  That's were the no facing comes from.." A composite sums its parts' faces until they cancel, so the

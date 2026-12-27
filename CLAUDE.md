@@ -416,6 +416,7 @@ in full. The short lines use the current words; a line kept from before 20 Dec 2
 - Never say a faceless read: a read is always faced, and where faces cancel it is the payload that does. (R1106, R1632; a facing is a member since R1744)
 
 ### The stage and the paint
+- Distance alone culls a pull round a bounded cluster, and over a sheet only the part of it square to the sheet: the sum of the magnitudes over a sheet grows without end, slowly, as the logarithm of how far it reaches. Never say it culls a pull over a sheet without "the part square to it". (R1908, refining R1576)
 - What a configuration changes is the stage's and never the paint's, and the paint is the same under every one. It does not go the other way: a pair's law, its nexus and its thumb stay the same too, and are the stage's. What is the stage's asks nothing of what is pointed at. (R1888, correcting R1732)
 - How one pure state of a spin stands to one other is one number, whatever the phases; all its states together take two. So its a and b, the two amplitudes with the phase held, stand on many rings, one a phase, sharing home and the one place across. The sizes |α| and |β| never say which ring. Never call every superposition one relation space, nor the sizes alone one. (R1839)
 - How many facings there are belongs to the shape held whole, K to the read. Never say the read sets how many members there are, or can tell it. (R1769)
