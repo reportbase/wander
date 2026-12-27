@@ -2,7 +2,7 @@
 
 *27 December 2026 (Claude; Tom, asked whether to work out whether one sentence can stand for all that is put in for
 the read: "yes, work out the one sentence"). `runs/one-sentence/check.py`, two seconds. Exact mathematics and an
-argument, so no predictions were written. No ruling, and the paper is unchanged.*
+argument, so no predictions were written. Ruled the same day, R1916, and in §2, "One sentence for most of it".*
 
 **The answer.** One sentence stands for most of it, and three things stay outside.
 
@@ -113,9 +113,10 @@ thing to put in, and the sentence is the shorter thing to say.
 - "How much" is held, as in R1915, and not shown.
 - No new number (R1698).
 
-## A wording offered
+## Ruled, 27 December 2026 (R1916; Tom, asked whether to record the one sentence as a ruling and add it to section 2: "yes, record the ruling and add it to section 2")
 
-*What is put in for the read can be said in one sentence and three things beside it. How a, b and c stand is how much there is of each to the others, with nothing added, and any way they can stand can be home. Beside it: there is no
+*What is put in for the read can be said in one sentence and three things beside it. How a, b and c stand is how much
+there is of each to the others, with nothing added, and any way they can stand can be home. Beside it: there is no
 gap, a third is possible and no fourth, and a read has a finite number K of places. The sentence has two halves and
 neither gives the other: amounts alone have ends that no other place can be carried to, and amplitudes have a phase
 added. It is a swap and no premise is saved. It is shorter to say than the first page's two things and asks for more,

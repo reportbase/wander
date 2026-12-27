@@ -1333,6 +1333,39 @@ between them", "Why reads should cross without a jump", above). It is the reason
 size nothing marks a place, so places are alike, and there is no size to divide by, so ratios are told by crossing. No
 premise is saved. Argued; not searched for (`plans/why-a-third.md`, `runs/why-a-third/check.py`).
 
+*One sentence for most of it* (R1916). The reasons above are of one kind: a, b and c have no size, and how they stand
+is all there is. So what is put in for the read can be said in one sentence and three things beside it. *How a, b and
+c stand is how much there is of each to the others, with nothing added, and any way they can stand can be home.*
+Beside it: there is no gap, a third is possible and no fourth, and a read has a finite number K of places, 2 or more.
+
+The sentence has two halves, and neither gives the other. Amounts a : b, neither of them negative, have nothing added,
+but all a and all b are ends, and scaling the one or the other leaves both where they are, so no other place can be
+home there. Amplitudes can have any way to stand as home, but a phase is added (both exact). With the two together no
+place is an end, so home has two sides, and a place is told by how much and by which side. The side is no more than
+that: it does not change a little at a time while how much stays as it is, as a phase does.
+
+For a pair, the first half gives one number and the second closes it into a ring. What lies across is the place with
+none of home there, and a move that keeps how much there is of each place at each takes it along, which was put in as
+a clause (R1850). A move that keeps home and its sides moves nothing, so the moves that do not swap the sides are the
+turns (classical), and for every K from 2 up one of them has its K-th step at what lies across. The weight they keep
+is the even one, the Cauchy.
+
+For three, with a read between any two places (R1907), the places are those of directions, each with the one opposite,
+and the moves are the turns of space (classical in kind: Helmholtz 1868; Lie 1890). The reads then come out with no
+need of Salzmann's theorem. Half a turn about what lies across from two places keeps every place of the straight read
+through them and moves every other but its own axis (exact), and it takes the one read through the two to itself. If
+that read left the straight one, two such half turns, one after the other, would turn it about a place on it by any
+amount, and it would hold a whole ring round that place and the place besides, which no one read does. So reads join
+and cross without a jump, any two cross in one place, and crossing names the ratio.
+
+The three beside it do not come out. Four members have the sentence too, and so does a pair alone (exact). The ring
+has places at every K and picks none, so that a read has some one K is its own. And numbers with every root of a sum
+of squares, and no more, have the sentence and a gap: K places at 2, 4 and 8, and none at 7 (classical). It is a swap,
+and no premise is saved. The sentence is shorter to say than the first page's two things and asks for more, since it
+says that *any* place can be home, where they say it of the K places of a read. So the first page keeps its words.
+Argued: the half turns are in short form, and that how the members stand is how much is held. Not searched for, and
+most of what is said of three is likely to be known (`plans/one-sentence.md`, `runs/one-sentence/check.py`).
+
 **One function, two uses.** The classical Cauchy is the baseline: every fact and number here agrees with it, and a
 statement that did not would be a fault (R1699). Classical statistics takes the Cauchy as a write, the law of a record:
 where draws land, each an amount in a unit, counted against a declared total with π in it, the centre and the scale
@@ -7639,6 +7672,8 @@ order, the map from the records and the checklist of what must survive are in `p
   *IEEE Transactions on Automatic Control* 52(5), 767–781. (Read in part, on the first author's page: the rules and
   the results, not the proofs.)
 - Lie, S. (1880). Theorie der Transformationsgruppen I. *Mathematische Annalen* 16, 441–528.
+- Lie, S. (1890). Über die Grundlagen der Geometrie. *Berichte über die Verhandlungen der Königlich Sächsischen
+  Gesellschaft der Wissenschaften zu Leipzig* 42, 284–321 and 355–418. (Not opened.)
 - Lindemann, F. (1882). Ueber die Zahl π. *Mathematische Annalen* 20, 213–225.
 - Liouville, J. (1850). Extension au cas des trois dimensions de la question du tracé géographique. Note VI in
   G. Monge, *Application de l'analyse à la géométrie*, 5th ed., Paris, 609–616.
@@ -7871,6 +7906,8 @@ the runs are in the physics paper and the plans.*
   Letters* 75, 3783–3787. (Abstract only.)
 - Gallis, M. R. and Fleming, G. N. (1990). Environmental and spontaneous localization. *Physical Review A* 42, 38–48.
   (Not opened; as Tegmark gives it.)
+- Helmholtz, H. von (1868). Über die Thatsachen, die der Geometrie zum Grunde liegen. *Nachrichten von der Königl.
+  Gesellschaft der Wissenschaften zu Göttingen* 9, 193–221. (Not opened.)
 - Helstrom, C. W. (1976). *Quantum Detection and Estimation Theory*. Academic Press. (Not opened; the best read
   of two states as Fuchs's thesis, arXiv:quant-ph/9601020, gives it.)
 - Hornberger, K., Uttenthaler, S., Brezger, B., Hackermüller, L., Arndt, M. and Zeilinger, A. (2003). Collisional

@@ -10645,6 +10645,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1916** (27 Dec 2026; Tom: "yes, work out the one sentence"; asked whether to record the one sentence as a ruling
+  and add it to section 2: "yes, record the ruling and add it to section 2"). **What is put in for the read can be
+  said in one sentence and three things beside it. How a, b and c stand is how much there is of each to the others,
+  with nothing added, and any way they can stand can be home. Beside it: there is no gap, a third is possible and no
+  fourth, and a read has a finite number K of places. The sentence has two halves and neither gives the other: amounts
+  alone have ends that no other place can be carried to, and amplitudes have a phase added. It is a swap and no
+  premise is saved. It is shorter to say than the first page's two things and asks for more, so the first page keeps
+  its words.** On R1904 and R1915, and what R1906, R1907 and R1911 have in common. No premise moves on the first page.
+  Argued, the halves, the half turns and the four members exact. Not searched for, and no new number (R1698).
+  `plans/one-sentence.md`, `runs/one-sentence/check.py`.
 - **R1915** (27 Dec 2026; Tom: "yes, look for a reason for the one number"; asked whether to record the reason for the
   one number as a ruling and add it to section 2: "yes"). **One number tells how a and b stand because how they stand
   is how much there is of the one to the other, with nothing added. How much is told by more, less or level, and that
@@ -14673,6 +14683,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   gives, not 2.6 × 10⁻⁴ (EBD's recorded verdict stands as it was fixed); and the phase no purity moves stands where
   the loop encloses a quarter of the sphere, not a hemisphere (BWL's figures are as they were). No run was made. No
   premise moves; no new number.
+- **R1916 recorded** (27 Dec 2026; Tom, asked whether to record the one sentence as a ruling and add it to section 2:
+  "yes, record the ruling and add it to section 2"): *Reads and Writes* §2 has "One sentence for most of it"; C2.50 is
+  new; both rules files; the state page; `plans/one-sentence.md`.
 - **R1915 recorded** (27 Dec 2026; Tom, asked whether to record the reason for the one number as a ruling and add it
   to section 2: "yes"): *Reads and Writes* §2 has "Why one number should tell it"; C2.49 is new; both rules files; the
   state page; `plans/why-one-number.md`.
