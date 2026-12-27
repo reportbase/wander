@@ -58,8 +58,9 @@ and a button cannot, since it has to have a number on it.
 
 Up to here the page was a read and nothing more. Home stood at a top, K stood where a hand had put it, and nothing was
 kept from one moment to the next. Tom said that it "may be our thesis in one demo". It was about half of it, so the
-write was added. At each read the slot the swing is in is kept, and home goes to the middle of it. Then the slots are cut
-again, half as wide as the step home has just taken.
+write was added. At each read the slot the swing is in is kept, and home goes to the middle of it. Then the slots are
+cut again, half as wide as the step home has just taken. (The paper's first page has them as wide as the step since 27
+December, R1898; the page keeps the half.)
 
 Now nobody sets K. Read the swing 4, 8 or 16 times in a crossing and K comes to about 4, 8 or 16. That looks like a law and
 is none. A crossing is once round the ring, so home's step is about an eighth of a round when there are eight reads in
