@@ -4,6 +4,7 @@ evidence of nothing about the world. Run: python3 -I runs/nexus-facts/check.py""
 from fractions import Fraction as F
 from itertools import permutations
 from math import acos, atan, log, pi, sqrt
+import math
 import sympy as sp
 from mpmath import mp, mpf, ellipfun, ellipk, findroot
 
@@ -162,3 +163,22 @@ p_, q_, k_ = sp.symbols('p q k', positive=True); u = sp.symbols('u', real=True)
 shapes = sp.solve(sp.expand((p_ - k_ * u) * u - (-k_ + q_ * u)), u)        # x -> (p x - k y, q y - k x), a shape (1, u) kept
 print('   two things joined, each pulled back by its own p or q and by the other through k: the two shapes kept multiply to', sp.simplify(shapes[0] * shapes[1]),
       ', so they lie across; handed over each is', *{sp.simplify((v - 1 / v) / 2) for v in shapes}, '; alike, p = q, they are at', *sorted(sp.simplify(v.subs(q_, p_)) for v in shapes))
+print('11. The names taken off, and the two changed over (made for essay 72)')
+print('   answers left when an answer and what the swap of names makes of it are taken as one:')
+for K in range(1, 9):
+    M = 8 * K; parts = range(1, M, 2)      # as above: a at 0, the nexus at 2K, b at 4K; the swap takes x to 4K - x
+    say = lambda x, h: (((x - h) % M) < M // 2, min((x - h) % M, (h - x) % M) // 4)
+    sets = {n: {frozenset((say(x, h), say((4 * K - x) % M, h))) for x in parts} for n, h in (('a', 0), ('n', 2 * K))}
+    cut = lambda h: {frozenset(x for x in parts if frozenset((say(x, h), say((4 * K - x) % M, h))) == s) for s in sets['a' if h == 0 else 'n']}
+    print('     K =', K, ': from a', len(sets['a']), ', from the nexus', len(sets['n']), ', of 2K =', 2 * K, '; the same parts of the ring:', cut(0) == cut(2 * K))
+s_, h_, l_ = sp.symbols('s h l', positive=True)
+at = lambda v, h: (v - h) / (1 + v * h); both = lambda t, r: sp.factor(sp.simplify((t + r) / (1 - t * r)))
+print('   home a step off, at h, the two changed over: s and 1/s told from it relate to', both(at(s_, h_), at(1 / s_, h_)), ', whatever s is; at h = 1, the nexus:', both(at(s_, 1), at(1 / s_, 1)))
+print('   one side counted l times, told from the nexus: they relate to', both(at(l_ * s_, 1), at(l_ / s_, 1)), ', which goes with s; as ratios from a they are l*s and l/s, their product', sp.simplify(l_ * s_ * l_ / s_), 'and their quotient', sp.simplify(l_ * s_ / (l_ / s_)))
+off_ = F(21, 20); tell = lambda v: F(v - 1, v + 1); rel = lambda t, r: (t + r) / (1 - t * r)
+deg = lambda t: math.degrees(math.atan(float(t)))      # the hanger's tilt, a writer's
+print('   a side counted', off_, 'times, the hanger\'s tilt before and after the two are changed over, and the two tilts together, in degrees:')
+for v in (F(1), F(2), F(5), F(20)):
+    t1, t2 = tell(off_ * v), tell(off_ / v); print(f'     s = {v}: {deg(t1):+.2f} and {deg(t2):+.2f}, together {deg(rel(t1, t2)):.2f}')
+hoff = sp.solve(sp.Eq((1 - h_**2) / (2 * h_), sp.Rational(*(lambda q: (q.numerator, q.denominator))(rel(tell(off_), tell(off_))))), h_)
+print('   the home that is as far off for two that are level: h =', *hoff, '; for it the two together are the same at every s')

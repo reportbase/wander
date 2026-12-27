@@ -1,3 +1,11 @@
+*Essay 72, The coat hanger, seen from behind (27 Dec 2026, Tom, asked whether to write an essay on what the nexus as a
+home and its page taught: "yes, write the essay on the nexus as home").* `papers/essays/72-the-coat-hanger-from-behind.md`,
+on `essays.html` and in the essays' README. New for it, section 11 of `runs/nexus-facts/check.py`: with the names not
+given, half the answers are left from either home at an even K and the same half, so a home at the nexus costs nothing
+more than one at a, and only puts the names in one bit; and two reads kept, the two changed over between them, leave
+twice the way from home to the nexus, whatever the two are, with no size known (Gauss's double weighing). §2 still says
+"What it costs is the name". No ruling, and nothing in the paper changed.
+
 *`plans/why-a-third.md`, `runs/why-a-third/check.py` (27 Dec 2026, Tom, asked whether to look for a reason why a third
 should be possible: "yes, look for a reason for the third"):* why the other thing put in for the read should hold. Because a
 and b have no size: their ratio is then told by reads crossing and not by dividing amounts, and a pair alone has nothing to
