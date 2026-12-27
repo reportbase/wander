@@ -1,3 +1,10 @@
+*`plans/reasons-cold.md`, `runs/reasons-cold/check.py` (27 Dec 2026, Tom, asked whether to read section 2's six new passages
+cold and list what to fix: "yes, read section 2 cold"):* the passages of R1904, R1906, R1907, R1911, R1915 and R1916, read
+by two Claudes apart. No result falls. Two points are for Tom: that the one sentence uses five things beside it and not
+three, and that the reasons go round in a ring until it is said where they start, with the six put together, the sentence
+first. Eighteen repairs, three of them steps to mend (amplitudes and order, twice; where a kept weight can lie). Nothing in
+the paper is changed yet.
+
 *`plans/one-sentence.md`, `runs/one-sentence/check.py` (27 Dec 2026, Tom, asked whether to work out whether one sentence can
 stand for all that is put in for the read: "yes, work out the one sentence"):* for most of it. "How a, b and c stand is how
 much there is of each to the others, with nothing added, and any way they can stand can be home." It has two halves, and
