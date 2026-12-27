@@ -38,3 +38,6 @@
      n = 3 : slope sqrt(2), 0.608173 of the way
      n = 4 : slope sqrt(3), 0.666667 of the way
      n = 5 : slope sqrt(4), 0.704833 of the way
+9. What the plate can tell of its own faults (made for essay 70)
+   acting f times as hard on whatever stands at one corner : the weights moved round one corner give the same shares: only at f = 1 ; and all three ten times as large, at any f
+   acting f times as hard on a itself, wherever it stands : the weights moved round one corner give the same shares: at any f ; and all three ten times as large, at any f

@@ -1,3 +1,12 @@
+*Essay 70, The stone between two villages (27 Dec 2026, Tom: "Write nexus essay").*
+`papers/essays/70-the-stone-between-two-villages.md`, on `essays.html` and in the essays' README. What
+`plans/nexus-facts.md` and `plate.html` taught: equal and half way are at one place for a pair, a balance goes by the
+one and a read by the other, and three members show it. New for it, both beside the nexus facts: section 9 of
+`runs/nexus-facts/check.py`, which of the plate's faults it can tell at rest (its own weight, by making the three ten
+times as large; a corner pulled too hard, by moving the weights round; a pulled too hard, by neither), and `ways.cjs`
+with `ways.txt`, the same three weights come to by seven ways, at one place to six figures and the plate turned by up to
+22 degrees. No ruling, and nothing in the paper changed.
+
 *`plate.html`, a plate for three (27 Dec 2026, Tom: "Build plate demo").* `plans/claim-demos.md`, section 22; §5a's passage of that
 name, C5a.11. A three-cornered plate with a, b and c on its corners, rolling without slipping on a fixed ball by its own motion with
 a friction, to rest where it tips no way, the three shares. The plate is cut into three from the place it touches, each piece the
