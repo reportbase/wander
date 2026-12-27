@@ -1,0 +1,23 @@
+A. A thing that holds still, begun at K = 2: bits each read leaves; home's steps as parts of the place; the K's at the end
+   part 1, K the first: 2.000 1.000 0.500 1.000 1.000 1.000 1.000 1.000 1.000 | steps ['1/2', '3/2'] ['1/2'] ['1/2'] | K [512, 1024]
+   part 1, K the nearest: 2.000 1.000 0.500 1.000 1.000 1.000 1.000 1.000 1.000 | steps ['1/2', '3/2'] ['1/2'] ['1/2'] | K [512, 1024]
+   part 1/2, K the first: 2.000 1.500 1.542 1.601 1.524 1.536 1.525 1.527 1.526 | steps ['1/2', '3/2'] ['1/2', '3/2'] ['1/2', '3/2'] | K [2448, 6544, 6688, 6715]
+B. The loss of a read of K against home's own steps after the next one, pi/4K, pi/8K, ...: 1 - the product of their cos^2
+   K = 2: 0.189430530861  1 - sinc^2 0.189430530861
+   K = 4: 0.050358796448  1 - sinc^2 0.050358796448
+   K = 64: 0.000200781488  1 - sinc^2 0.000200781488
+C. One jump J, then rest: over J^2, the losses together and home's misses after a read together
+   part 1: 0.11111 0.33333
+   part 1/2: 0.02292 0.06667
+D. Twelve laws, K the first count, no move told by the ones before, over M: loss; missed before a read; after it; home's mean square step
+   part 1, root mean square move 0.003: 0.0864 to 0.1213; 1.0882 to 1.3281; 0.0876 to 0.3254; 1.0380 to 1.4605
+   part 1, root mean square move 0.3: 0.0184 to 0.1028; 0.3495 to 1.1964; 0.0309 to 0.1971; 0.3468 to 1.4128
+   part 1, root mean square move 1: 0.0017 to 0.0773; 0.0375 to 1.2105; 0.0049 to 0.1174; 0.0376 to 1.1810
+   part 0.5, root mean square move 0.003: 0.0212 to 0.0236; 1.0208 to 1.0677; 0.0208 to 0.0654; 1.0193 to 1.1352
+   part 0.5, root mean square move 0.3: 0.0056 to 0.0219; 0.3253 to 1.0488; 0.0066 to 0.0500; 0.3265 to 1.1125
+   part 0.5, root mean square move 1: 0.0005 to 0.0190; 0.0341 to 1.0337; 0.0014 to 0.0248; 0.0349 to 1.0518
+E. Moves of mean zero, none told by the ones before, small beside the ring: a ceiling over any such law
+   part 1: home's mean square step at most 6.000 M, the loss at most 0.5000 M  (A 0.1667, B 0.6667)
+   part 0.75: home's mean square step at most 3.459 M, the loss at most 0.1622 M  (A 0.2109, B 0.0000)
+   part 0.5: home's mean square step at most 1.939 M, the loss at most 0.0404 M  (A 0.2344, B 0.0000)
+   part 1 in whole numbers, V = s^2/6 + x^2 - 2 s|x|/3 less home's step squared over 6: never grows by a read, and at the place's near edge j falls by 2j(j - 1)/3: True
