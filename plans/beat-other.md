@@ -66,3 +66,32 @@ that one cycle reads two things is put in. A clock would be the case of a B decl
 of a tick's two declarations (R1788). Worked on a line, K not held whole for A.
 
 **Run:** `python3 -I runs/beat-other/check.py`, about a few minutes; output in `runs/beat-other/check.txt`.
+
+## Results (27 December 2026, Tom: "Run the check")
+
+Run as merged, about 16 seconds; output in `runs/beat-other/check.txt`. **Every prediction held and no kill was met.**
+
+- **P1, P2, P3 held exactly.** B left 60 times and A's place was 1/2⁶⁰ of the first, home within one place. Both resting
+  left the same record both ways. With no beat of its own B left 5, 11 and 15 times by 2⁴, 2¹⁰ and 2¹⁴, and A was told
+  5, 11 and 15 bits.
+
+- **P4a held:** 0.83 beats a unit, at the middle of the band foretold. A's loss, 0.215 of its mean square move a unit,
+  against 0.180 under an even outside beat at that rate.
+
+- **P4b, reported:** with each the other's beat, 8.48 beats a unit, ten times P4a's, and a loss of 0.374, against 0.017
+  under an even outside beat at that rate. So the beats come bunched: a leaving narrows the other's places, which brings
+  it more leavings, which narrow the first's. At the same rate even beats lose some twenty times less. That each is the
+  other's beat does not tell A better than one beaten by a B with K held; it tells it worse, while giving far more
+  beats.
+
+- **P5 held:** with B resting nine units in ten, A's loss 0.693, above P4b's 0.374. **P6 held:** with A resting, 6.52
+  beats a unit, below P4b's 8.48; A's loss 0.019, about as under even beats (0.021), since a resting A needs few.
+
+- **The bounds held in every case:** A's home at most 0.99999 of a place off (to full precision, printed by a one-line
+  call to the script's `paths` after the run, not kept as a script); A's widest place at most 1.72 times the most it
+  covered between two beats, against the bound of 6.
+
+**What it shows.** Within the framing a second thing read by the same cycle can be the beat: a still thing is told a bit
+at each of its leavings, a rest of both leaves nothing, and the beats need not be even. What it costs is the second
+thing's own going on, and, where each beats the other, beats that come bunched and a loss far above even beats at the
+same rate. Nothing here says what in the world is that second thing, nor that anything reads two things.
