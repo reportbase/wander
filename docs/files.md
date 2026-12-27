@@ -729,6 +729,16 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*`plans/section-15a-cold.md`, `runs/section-15a-cold/check.py` (27 Dec 2026, Tom: "Read section 15a cold"): the write
+in the world, with the five passages that came into it from §5 the day before, read straight through by a Claude new to
+it and by the one that keeps the paper, and its cited papers looked up by a third. One point for Tom, with a wording
+drafted: for a thing that holds still the layer of rock does all of the write's rule and not the keeping alone, its
+pieces being just as wide as home's last step at every act (exact), and for a thing that moves two things do keep one
+place at each act, the grain by an answer that leans and a home in a row of hollows sharply, with K held. Thirty
+repairs listed, fourteen of them figures or statements that want a condition: the ridge's 70 and 24 in a hundred are 75
+and 25 on a round top, a block's far parts come to 0.51 and not 0.50, a steady thing gets nothing for a longer reach.
+The paper was not changed by the reading. The check's output is beside it, in seventeen seconds.*
+
 *`plans/opening-claims-cold.md`, `runs/opening-claims-cold/check.py`, `runs/opening-claims-cold/new_rows.py` (27 Dec
 2026, Tom, asked whether to read them cold: "yes, read the Opening and the claims page cold"): the first page and the
 Opening of *Reads and Writes*, and the claims page's head and its 348 rows, each row held against its paragraph, by
