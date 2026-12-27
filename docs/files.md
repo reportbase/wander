@@ -150,6 +150,13 @@ once in steps of 10⁻³ (the edge moved out by 0.5826 of a step's spread, allow
 noise the share falls with the waits' spread; wandering, 0.3996, and with a fast spin the roll from outside. Six
 predictions in `plans/beat-across.md`, all held; output in `beat.txt`, about half a minute.
 
+*`runs/key-complete/check.py`, is the record's key complete (27 Dec 2026, Tom: "Back to the cycle", then "yes" to the
+key, to the plan and to the run):* a pair's ring, 2K places right round, a million still things read twelve times by
+each of R1896's three ways, the records written as places counted from home. A record read by the wrong way loses its
+thing (0.75, ½ and ¼ at the second act, and nearly every one by the twelfth); records of things spread evenly tell the
+way, and with the paint free the handover makes every record, so the way is not told. Every prediction in
+`plans/key-complete.md` held; output in `check.txt`, about fifteen seconds.
+
 *`runs/read-alone/whole.py`, the Cauchy as the read's mechanism, and which K keep the composition (26 Dec 2026, Tom:
 "it can't be pulled out as a stand alone part . it is the mechanism."; "yes").* The check of R1878 and R1879 (output
 `whole.txt`, under a second; §3 "The Cauchy is the read's mechanism, said as a weight", C3.25; §6a "What the

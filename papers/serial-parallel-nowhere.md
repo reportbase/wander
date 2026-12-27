@@ -14463,6 +14463,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   R1855 and R1865: the layer that breaks at its middle does all of the write's rule for a thing that holds still, and
   for one that moves two things keep one place at each act, neither with places that narrow. Thirty repairs are listed
   and none made.
+- **Is the key complete** (27 Dec 2026; Tom: "Back to the cycle", then "yes" to the key, to the plan and to the run;
+  `plans/key-complete.md`, `runs/key-complete/check.py`; no ruling). R1784's key is K, the rule for the place across and
+  which thing is which, and it was not shown complete. Which of R1896's three ways took the next read is needed to read
+  a record: read by the wrong way, nearly every still thing's record loses it by the twelfth act. Records of things
+  spread evenly tell the way; with the paint free the handover makes every record, so none tells it, and it is kept with
+  the record, as R1783's rule is, though that rule is not told even with the paint known. So the key is short by one:
+  which way the next read is taken, with K free its first K and ratio. Made-up places, never evidence about the world. A
+  thing that moves, and which acts of two records go together, stay open.
 - **When the beat is the thing's own** (27 Dec 2026; Tom: "Back to the cycle", then "Yes" to the plan and "yes" to the
   run, then "Add and record"; `plans/beat-across.md`, `runs/beat-across/beat.py`; no ruling). Reads brought by the
   thing's leaving a place (R1866), the place across rolled by a spin times the wait (C10.14): a thing going on steadily
