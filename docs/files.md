@@ -36,6 +36,15 @@ patches: a pair, three members by which way they lean, and three at once. New fo
 `runs/k-for-three/check.py`: a read to each pair leaves (K² + 1)/2 kinds of place for an odd K and as many for the even K
 after it, never over 24 of a kind, with slivers where three edges all but meet. No ruling, and nothing in the paper changed.
 
+*`nexus-home.html`, home at the nexus (27 Dec 2026, Tom, asked whether to build a page that shows the same read from a
+and from the nexus: "yes").* `plans/claim-demos.md`, section 24; §2's "A read whose home is the nexus", C2.43. The thing
+read is a coat hanger with square arms, a ball and a box on its ends, so its slope is (b − a)/(a + b). a is what hangs
+at the left, so to look from behind changes the names. Two reads, `kept(home, a, b, K, way)`, by one rule of ratios and
+a sign: from a on (a, b), from the nexus on (a + b, b − a); `says` is what the places kept tell, which is the more and
+whether both weigh. Drawn on one ring in two tracks, laid straight each from its own home, and at every K from 2 to 9.
+The lesser is the one that lifts, so the hanger never goes over the top. `?K=` 2 to 9, `?a=&b=`, `?behind=1`, `?way=0`,
+`?go=0`. `window.__home` has `state`, `kept`, `says`, `pair`, `told`, `own`, `look`, `halt` and `show`. No text on it.
+
 *`places-for-three.html`, places for three (27 Dec 2026, Tom: "Build the page").* `plans/claim-demos.md`, section 23; §2's
 "K is a read's, and not three members' at once", C2.41. A ball for every way a, b and c can stand, opposite places one,
 cut three ways: `pairs`, a read to each pair at K; `lean`, 2K places about a = b = c; `once`, the nine counts of places

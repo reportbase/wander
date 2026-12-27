@@ -179,5 +179,5 @@ use to tell a side and how far (a radar that compares two beams), and did not fi
 
 Four passages, 27 December 2026: §2 "Two facts at one place", "Comparing is the ratio told from the nexus" and "The
 nexus with three", and §5a "A plate for three", with claims C2.38, C2.39, C2.40 and C5a.11. A fifth the same day (Tom:
-"yes"), §2 "A read whose home is the nexus", claim C2.43. Left out of it: the knot, the pieces of Part III where ab
+"yes"), §2 "A read whose home is the nexus", claim C2.43, shown by `nexus-home.html`. Left out of it: the knot, the pieces of Part III where ab
 turns up again, and what is open. No ruling is recorded.
