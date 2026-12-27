@@ -1658,7 +1658,7 @@ Newton's own proof (Proposition 70; R1229). Outside the shell it is no shorter t
 and so, for light, is an even spread from a point landing as the Cauchy. Setting them on one stage beside the read was
 not found in two searches, one round each and mostly at snippet depth (`plans/fcl-literature.md`, `plans/clm-plan.md`).
 
-*Whose curve it is* (R1315, R1919). On measured ground a curve is drawn by everything near it. Its width tells how deep
+*Whose curve it is* (R1315, R1920). On measured ground a curve is drawn by everything near it. Its width tells how deep
 a rod is, and its height, with that depth, how much mass there is (§6.4.3). A neighbour moves both. Beside a rod one
 deep, a second as deep, with three tenths of its mass, moves the depth read by 20%, 36% and 13% from 1, 1.5 and 3 to the
 side, and the mass by 41%, 47% and 5%. Only what is the same all along the line moves neither, where a constant is
@@ -1746,7 +1746,7 @@ independent bulk tables, the dip's place follows from n and κ alone to a fifth 
 its depth is two to three times the bare surface's, and one native oxide of 4.56 nm, the same at every wavelength,
 accounts for it. The place reads the material; the depth reads everything on the surface at once, here the loss and the
 film's d/λ added in quadrature, and names the loss only once the film is taken out, as a curve over buried mass names
-one body only once the others are (§6.4.4, R1919). There the width is moved by the others too, where here the place is
+one body only once the others are (§6.4.4, R1920). There the width is moved by the others too, where here the place is
 not. Both κ and d/λ are ratios unmoved by scaling; what tells them apart is which feature depends on which. [data: ABR]
 
 ### 6.6 A deflection in half-slopes [exact, data]

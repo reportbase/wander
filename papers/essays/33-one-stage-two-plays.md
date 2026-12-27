@@ -602,7 +602,7 @@ walls and ground and all, read the same way, gives 4,400, within half an error o
 other bodies move the depth read by 14% and the mass read by 46%. And no density comes out of the curve at all: divide
 in the tunnel's area and it reads 900 kg a cubic metre, half the soil's. Put as a rule: a neighbour moves a curve's
 width as it moves its height, so neither the depth nor the mass read from a curve is one body's until the others are
-known and taken out (R1919, refining R1315). And for a body of 27 masses the join ends all, none or half mass by mass,
+known and taken out (R1920, refining R1315). And for a body of 27 masses the join ends all, none or half mass by mass,
 and counts the ones inside.
 
 ## 17. What was killed

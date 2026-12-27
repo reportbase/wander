@@ -503,7 +503,7 @@ nothing else, and from it, summing the directions, come Newton's shell theorems 
 of the sky, their ratio free of distance (CLM, LGS, exact; essay 33 §15). The near and far of this essay is a look's;
 the premise is why a pull has none of its own along a direction, and only the amount. Read on a curve, a pull's width
 tells how deep the mass is and its height, with that depth, how much there is. Neighbours move both, so neither is one
-body's until the others are taken out (DEN, R1919; essay 33 §16). And gravity in time is a read and a write in turn,
+body's until the others are taken out (DEN, R1920; essay 33 §16). And gravity in time is a read and a write in turn,
 each body reading the pull of the others' writes at its place and moving by it: every finite step of that cycle keeps
 momentum and angular momentum exactly, and Newton's motion is its limit (RWC, exact; essay 33 §19).
 

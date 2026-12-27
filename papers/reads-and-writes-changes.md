@@ -2261,8 +2261,16 @@ so the write keeps the bit that tells them apart; a and b have no size, since a 
 and the steps take a to b; and *anchored*, *different* and *composed by the turn* put in nothing more. The page is
 about 6,300 words. No premise is moved: the bit was in §5's workings, and is now said.*
 
+*27 December 2026, the same day: R1919 (Tom: "Look at the place across", "Write the plan", "Run the check", "Plan the
+moving case", "Run the check", "Draft the wording", then "Rule and record"). §10's "What sets the place across" said no
+record can tell what set the place across; that is the handover's. A new paragraph says that by the first page's write a
+still thing's kept places nest, so one record tells most of the rule and a second vantage the rest, and that for a
+moving thing neither does reliably, so there the rule is kept with the record. The section's first sentence and the next
+paragraph's are narrowed to match, and its checks gain `runs/across-told/check.py` and `runs/across-moving/check.py`.
+C10.6 changed; the Closing's open question and the state page's limit are narrowed. No premise is moved.*
+
 *27 December 2026, the same day: §13's tunnels in step with the physics paper's §6.4.4 as repaired
-(`plans/physics-cold-7.md`; R1919). The values at Březno were seen before the predictions were written, the instrument
+(`plans/physics-cold-7.md`; R1920). The values at Březno were seen before the predictions were written, the instrument
 at Birmingham is a gradiometer, the −7,454 is of a tunnel with no wall, and the Březno masses are set against each of
 the clay's measured densities. A neighbour moves a curve's width as it moves its height. No premise is moved, and no
 claim's row changes.*
@@ -2478,7 +2486,7 @@ section is six passages, and its title has "Gauss's total with no π" for "the j
 the ripple. Six references are added, and "Code and data" has the section's plans. No run's verdict is changed.*
 
 *27 December 2026: §6.4.4 read cold and its 27 repairs made (Tom, asked whether to make them and record the wording on a
-curve's width and height: "yes, make the 27 repairs and record the ruling"; `plans/physics-cold-7.md`; R1919). Put
+curve's width and height: "yes, make the 27 repairs and record the ruling"; `plans/physics-cold-7.md`; R1920). Put
 right: a neighbour moves a curve's width as it moves its height, where the paper had the width unmoved by it and,
 nineteen lines on, moved 14%; a fit over 8 m of road does not hold the whole site's mass; the 14% and the 46% are of two
 computed curves and not of the readings; the −7,454 is the authors' model's tunnel, with no wall round it; the Březno

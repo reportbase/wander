@@ -1051,8 +1051,8 @@ second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "y
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
 *The physics paper's §6.4.4 repaired (27 Dec 2026, Tom, asked whether to make the repairs and record the wording: "yes,
-make the 27 repairs and record the ruling"; R1919).* `papers/reads-and-writes-physics.md`: §6.4.4 is written anew with
-all 27, and has a passage of its own on whose curve it is. R1919 is the rule that comes of it, that a neighbour moves a
+make the 27 repairs and record the ruling"; R1920).* `papers/reads-and-writes-physics.md`: §6.4.4 is written anew with
+all 27, and has a passage of its own on whose curve it is. R1920 is the rule that comes of it, that a neighbour moves a
 curve's width as it moves its height. *Reads and Writes* §13, essays 4 and 33 with the corrections list,
 `papers/physics.md`, and the plans of DEN, OCD and ABR have the lines that go with them. What was done otherwise than
 listed is in `plans/physics-cold-7.md`, "What was done". The rest of the paper, from §6.5, is still to be read.

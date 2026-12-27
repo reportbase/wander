@@ -23,7 +23,7 @@ ft (rows 9 and 10).
 ## What was done
 
 27 December 2026 (Tom, asked whether to make them and record the wording: "yes, make the 27 repairs and record the
-ruling"). All 27 are made as listed below, the section as drafted, and the wording is R1919. With these differences.
+ruling"). All 27 are made as listed below, the section as drafted, and the wording is R1920. With these differences.
 
 - The draft had "the data cannot tell the neighbours from a wall". That rested on DEN's lined figure, which row 4 has as
   wrong. In its place: the wall would account for about a third of what is short, (7,454 − 6,320)/(7,454 − 3,778).

@@ -55,7 +55,7 @@ put right; if one turns up again, the paper's side stands):
   once, and by them holds the whole; it is not the map (R1881, changing R1540).
 - *A curve's width is unmoved by the neighbours, and its height holds the whole site's mass* (4, 33; put right on 27
   December). A neighbour moves both, and neither the depth nor the mass is one body's until the others are taken out
-  (R1919).
+  (R1920).
 - *A pull at a place is added with no π* (33, 39; put right on 27 December). Two sums are told apart: the pull at a
   place, over the directions there, and Gauss's total, over a closed surface. What is told with no π is the second, all
   or none (R1917). The rows of masses in 33 and 17 are rows of long rods seen end on.
