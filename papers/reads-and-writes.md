@@ -651,6 +651,29 @@ wholly different. The 2 that comes from the nexus (§15b) is here as well: told 
 a² + b² doubled, and told so twice it is (2b, −2a), the pair again, a quarter turn on, times 2. Exact, and classical,
 the Cayley transform; what is the series' is the reading (`runs/nexus-facts/check.py`).
 
+**A read whose home is the nexus.** What lies across from it is then the nexus mirrored, where b/a is −1, and a and b
+stand one thumb off, one to each side. From a, the nexus and its mirror stand one thumb off in the same way. So each two
+are the nexuses of the other, and relation space prefers neither (R1894). This is the one read that prefers no name.
+Write the names the other way round, and what was a home at a is called a home at b. Only the nexus and its mirror are
+called as they were, and they are one read's two ends. What it costs is the name. With home at a member, home has it.
+With home at the nexus, all that the names change is which way round the ring runs from there, the bit that nothing in a
+cycle gives (R1770, R1897). So from there a read tells how unlike two are, and which is the more only where a way round
+is given from outside. A beam's is the side it is taken from: from behind it, the heavy pan is on the other hand.
+
+Two answers change places with the home. From a, the side of home says whether a and b are of one sign, and the one edge
+of a K = 2 read says which is the greater. From the nexus the side says which is the greater, and the edge whether they
+are of one sign. So what is a read's bit from a member is a side of home from the nexus. Level is an answer there, too.
+From a, at an even K, the nexus is an edge, and no place says that two are level. From the nexus the place next to home
+says it, the closer the larger K. From a only an odd K has such a place, its middle one. At an even K the places are the
+very same from both homes, and at an odd K each is cut in half by the other's edges.
+
+The handover's s ↦ ½(s − 1/s) is the slope told from the nexus, related to itself. That is why, laid on both sides of
+home, a cycle at K = 2 has home at the old nexus every time (§5, "The same on both sides of home"). In the world, two
+like things joined, each pulling the other alike, have two shapes that they keep as they go, together and against each
+other. Those are the nexus and its mirror, as they have to be where changing the names changes nothing (classical, the
+axes of a symmetric form). It is not said that any read takes home there, nor that it is the better home. Exact
+(`runs/nexus-facts/check.py`, section 10; `plans/nexus-facts.md`). The reading was not found on one short web search.
+
 **Four ways two parts fill a whole.** The chord, a + b = 1, is how two parts stand end to end, and it is the relation
 space's own frame. Three other forms are set by other ways of standing: the arc, a² + b² = 1, for one thing's two legs
 at a square, geometry's; the square, max(a, b) = 1, capped, a chart and no law's; the exchange, x · 1/x = 1, a ratio
