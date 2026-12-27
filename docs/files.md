@@ -3,7 +3,7 @@ answer does when the line turns: "yes, work out the lean"):* one condition for a
 what a read leaves along its line is, by the mean square, under a third of the last step's square, for a lean alike to
 either side. A sharp answer by places as wide as the step leaves a quarter, so the place next door may be kept in one
 read of twelve on lines that may lie anyhow, about two in five by quarter turns, and at any chance by places half as
-wide. In §5, "A lean and the next places", C5.85. No ruling.
+wide. In §5, "A lean and the next places", C5.85. R1912 (27 Dec 2026), on the first page.
 
 *`plans/turned-line.md`, `runs/turned-line/check.py` (27 Dec 2026, Tom, asked whether to work out what the first
 page's write does when the next read is taken along another line: "yes, work it out"):* one count, e² + ⅜ s², falls at

@@ -2127,6 +2127,11 @@ points to them. By the half it now takes any chance of the place next door, wher
 first page is not changed: its "about half the reads" is for the same line, as its numbers are. No premise is moved
 (`plans/lean-turned.md`).*
 
+*27 December 2026, the same day: the lean's one condition is ruled (Tom: "yes, add it and record the ruling"; R1912).
+The first page's paragraph on an answer that leans says that its "about half the reads" is on one line, and gives the
+chances where the line turns and by places half as wide. The table's row on no sharp answer follows, and §5 is tagged.
+No premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

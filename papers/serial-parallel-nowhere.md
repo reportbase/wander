@@ -10645,6 +10645,20 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1912** (27 Dec 2026; Tom, asked whether to add three sentences on a lean to the first page and record the
+  condition: "yes, add it and record the ruling"). **Whatever line the next read is along, home cannot run away, by
+  moves not told by the ones before, while what a read leaves is under a third of the last step's square, for a
+  lean alike to either side. What a read leaves is how far home then is from the thing along that line, by the mean
+  of its squares, at the worst place the thing can be in. A sharp answer by places as wide as the step leaves a
+  quarter, so a lean has only what lies between. The place next door may be kept in one read of twelve where the
+  lines may lie anyhow, about two in five by quarter turns, and with any chance by places half as wide as the
+  step.** With e home's distance from the thing, s its last step and places F of s wide, e² + ½ s² changes, in
+  squares of a place, by at most 3/2 (¼ + q²) − 1/(2F²), q² being the mean square of the fault in places; for any
+  lean, by at most twice what the read leaves less 1/(2F²) (exact, steps small beside the ring). The count falls at
+  a chance of 0.08 and grows at 0.09 by lines picked against it. By quarter turns a still thing's mean square step
+  shrinks up to 0.42, by lines drawn by chance 0.44, on one line 0.50 (computed). By the half home's steps are
+  within √26 times the moves at any chance. Refines R1848, R1862, R1910. Not searched for. No new number (R1698).
+  `plans/lean-turned.md`, `runs/lean-turned/check.py`; first page, §5, C5.85.
 - **R1911** (27 Dec 2026; Tom: "yes, work out whether it holds from any two homes"; asked whether to record the
   crossing from any two homes as a ruling and add it to section 2: "yes"). **Reads should cross without a jump, from
   any homes, because how a, b and c stand is all there is to a place. That is two numbers. With one read between any
@@ -14606,6 +14620,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   gives, not 2.6 × 10⁻⁴ (EBD's recorded verdict stands as it was fixed); and the phase no purity moves stands where
   the loop encloses a quarter of the sphere, not a hemisphere (BWL's figures are as they were). No run was made. No
   premise moves; no new number.
+- **R1912 recorded** (27 Dec 2026; Tom: "yes, add it and record the ruling"): *Reads and Writes*, first page, "An
+  answer may lean" and the table's row on no sharp answer; §5, "A lean and the next places"; the state page, C5.85,
+  `docs/rules.md` and `CLAUDE.md`.
 - **R1911 recorded** (27 Dec 2026; Tom, asked whether to record the crossing from any two homes as a ruling and add it
   to section 2: "yes"): *Reads and Writes* §2 has "Why reads should cross without a jump", and two passages there
   point to it; C2.48 is new; both rules files; the state page; `plans/crossing-homes.md`.
