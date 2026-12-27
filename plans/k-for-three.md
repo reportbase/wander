@@ -144,4 +144,4 @@ are these 24. (Classical, from memory; no source was opened.)
   one relation and not to three, did not find it stated, and that is a thin search.
 
 Added to the paper the same day (Tom: "Add K for three"): §2 "K is a read's, and not three members' at once", with claim
-C2.41. No premise is moved and no ruling is recorded.
+C2.41. No premise is moved and no ruling is recorded. `places-for-three.html` shows it (`plans/claim-demos.md`, section 23).

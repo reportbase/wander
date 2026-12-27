@@ -1947,3 +1947,6 @@ three" (Tom: "Explore K for three", then "Add K for three"; `plans/k-for-three.m
 three members, a read to each pair gives such places at K = 1 and 2 alone, and what goes by *half way* is a pair's where
 what goes by *equal* is for any count. New claim C2.41, new check `runs/k-for-three/check.py`, and Klein (1884) in the
 references. No ruling is recorded and no premise is moved.*
+
+*27 December 2026, and after that: `places-for-three.html` shows §2's "K is a read's, and not three members' at once"
+(Tom: "Build the page"), and the passage names it. No ruling is recorded and no premise is moved.*

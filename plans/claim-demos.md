@@ -47,6 +47,7 @@ concepts of the papers."):
 | A spin's many rings (§13, R1839) | `many-rings.html` | yes: the phase let go |
 | Why some primes have a prime ratio and others none (§15b, R1776) | `prime-turn.html` | yes: a prime with no quarter turn. Turned half way, all come back |
 | What no read can tell of its facings (§2, R1807) | `count-facings.html` | yes: only the last read kept; a small K |
+| K is a read's, and not three members' at once (§2, C2.41) | `places-for-three.html` | yes: K past 2, where a pair's places are still alike and the three's are not. That it breaks there is the claim |
 | The straight line's stretch is there at every K (§3, "The stretch tells K") | `swing.html`, its single vantage | yes, seemingly: the view moved in, a small piece of the line held |
 | Four edges tell K, and the last is joined to the first at any count (§3, "Joined at any count") | `four-edges.html` | yes: steps even, or doubling; an edge moved by hand; the last only called next to the first |
 | What the handover does, and what it costs (§5, R1831, R1832, R1836) | `handover.html` | yes: the place only carried, not stretched; the thing going on |
@@ -530,3 +531,21 @@ page is unchanged; its descriptions say so.
 **What it does not show.** That a read tells three at once: a read has one relation (§2). Any reason there are three. That the way the plate has turned on the ball is told by the shares: that hangs on the way it was rolled as well, and the place on the plate does not.
 
 **Checked.** The page's own rolling, by itself: with no friction the energy holds, better in step with finer steps. The twenty-eight at rest within 5 parts in 10¹² of their shares, at one and at ten times the size and with either part taken away, and ten times as large the way rolled is the same to the last figure. The pieces are the shares by area. Sixty-four changes from one set of weights to another settle within two and a half seconds, tilted by 34 degrees at the most. Twenty minutes varying, it does not walk off the ball or turn round on it. Pressing, dragging, the keys, every button, touch, reduced motion, light and dark, a phone's window at 390 and 320 and a window made narrower, with no errors and nothing off the side. That it is stable is `runs/nexus-facts/check.py`'s. `npm test` was not run, nor a real phone.
+
+## 23. Places for three (`places-for-three.html`)
+
+27 December. Tom, asked whether to build a page showing the 24 alike places of three members, and how they stop being alike past K = 2: "Build the page". The passage is §2's "K is a read's, and not three members' at once" (C2.41), from `plans/k-for-three.md`.
+
+**What it shows.** A pair's places are all alike at any K, and three members' at once are not. The ball is every way a, b and c can stand, opposite places being one, so the half that faces you has every place once. It is cut by a read to each pair at K, and the three reads are kept together. The ring beside it is a pair's own, cut at the same K.
+
+**How alike is tried.** By moves of the whole that take the cut to itself, which is how the paper says it (R1826). A copy of the cut turns until one place lies on another, middle on middle and longest edge along longest edge. Where the places are alike the copy lands line on line and is not seen again. On the ring it always does. On the ball it does at K = 1, with four places, and at K = 2, with twenty-four. Past that it lands only when the two places happen to be of one kind, which no more than 24 ever are: at most 24 of the 76 at K = 3 and of the 600 at K = 8.
+
+**All of them at once.** One figure has all the places laid on one another, one shape or a tangle. One has K from 1 to 8 for the triangle with none negative, each place shaded by its weight, a step darker for each doubling. At K = 3 the largest place has 7.8 times the weight of the smallest, at K = 4 2.8, and at K = 7 3,500, where three edges pass very near one place and miss.
+
+**Two other ways to tell three.** *Which way they lean*, one number about a = b = c: its places are alike at any K, but each runs from all equal to all equal again, so how far from equal the three are is not told. *All at once*, the nine counts there are, 3, 4, 6, 10, 12, 15, 24, 30 and 60. The sets of 10, 15, 30 and 60 have edges that mix all three, so no reads of a, b and c two at a time give them.
+
+**What is put in.** That alike is by a turn of the whole. That there are only nine is Klein's (1884) and is not worked out on the page. The nine sets are each one example: the count is what is settled, and a set of twelve, say, can be drawn otherwise. The shapes laid together and the small triangles are on a flat map that keeps weight and not shape (Lambert's).
+
+**What it does not show.** That anything moves in how three members stand: the turning only tries whether two places are alike. That a read tells three at once: each read here has one pair, and the cut is the reads kept together. Any reason there are three.
+
+**Checked.** The page's own places against `runs/k-for-three/check.txt`: 4, 24, 76, 120, 244, 312 and 600 at K = 1 to 6 and 8, their weights adding to the whole within a part in 10⁹, largest over smallest as there. K = 7, which that output leaves out, was worked with the same script's own cutting: 127 in the triangle and 3,499.6. Every place turned on to every other: at K = 1 and 2, for the leaning at K = 1 to 8 and for all nine counts none misses, by 8 parts in 10⁸ at the most. From K = 3 to 8, one place turned on to each in turn lands on 24 and misses all the rest. Pressing and dragging, the keys, every button, touch, reduced motion, light and dark, and windows of 390 and 320, with no errors and nothing off the side. `npm test` was not run, nor a real phone.

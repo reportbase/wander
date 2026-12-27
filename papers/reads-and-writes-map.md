@@ -144,7 +144,7 @@ Each bold head, and each italic head under it, with what it cites and, in bracke
 - 1187: The shape, member by member — [C2.35]
   - 1192: The weight and the total
   - 1197: The nexus with three — `runs/nexus-facts/check.py` — [C2.40]
-  - 1208: K is a read's, and not three members' at once — R1826 — `runs/k-for-three/check.py`; `plans/k-for-three.md` — [C2.41]
+  - 1208: K is a read's, and not three members' at once — R1826 — `runs/k-for-three/check.py`; `plans/k-for-three.md`; `places-for-three.html` — [C2.41]
   - 1229: Counted by facings — R1733
   - 1232: The count makes the shape
   - 1236: A member added

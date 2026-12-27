@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Places for three</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages; gold marks where members are equal. The page carries no text: the account
+   is the paper's (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --c: #12924b;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: flex-end; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl > span { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: 1.25fr 1fr; gap: 22px; }
+@media (max-width: 760px) { .duo { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 640px) { h1 { font-size: 25px; } .figure { padding: 10px; } }
+.figure svg { display: block; width: 100%; height: auto; }
+.stack { display: grid; gap: 22px; grid-template-rows: auto 1fr; min-width: 0; }
+.stack > .figure, .duo > .figure { display: grid; align-items: center; }
+#ball { touch-action: pan-y; cursor: grab; } #ball:active { cursor: grabbing; }
+#ring, #ks g, #sets g { cursor: pointer; }
+#ks g:focus-visible, #sets g:focus-visible { outline: 2px solid var(--fg); outline-offset: 1px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Places for three</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="ctl"><span id="lk">K</span><div class="seg" id="segK" role="group" aria-labelledby="lk"></div></div>
+    <div class="ctl"><span id="lt">Three told</span><div class="seg" id="segT" role="group" aria-labelledby="lt"></div></div>
+    <div class="ctl"><span id="lm">One place onto another</span><div class="seg" role="group" aria-labelledby="lm"><button type="button" id="bTurn">Turn</button><button type="button" id="bPlay">Keep turning</button></div></div>
+  </div>
+
+  <div class="duo">
+    <div class="figure"><svg id="ball" role="img"></svg></div>
+    <div class="stack">
+      <div class="figure"><svg id="ring" role="img"></svg></div>
+      <div class="figure"><svg id="laid" role="img"></svg></div>
+    </div>
+  </div>
+  <div class="figure"><svg id="ks" role="group" aria-label="The triangle with none negative, cut by a read to each pair at K from 1 to 8"></svg></div>
+  <div class="figure"><svg id="sets" role="group" aria-label="The nine counts of places that are all alike for three members at once: 3, 4, 6, 10, 12, 15, 24, 30 and 60"></svg></div>
+</main>
+
+<script src="divider.js"></script>
+<script>
+(function () {
+  // (27 Dec 2026, Tom: "Build the page", asked for one that shows the 24 alike places of three members and how they stop
+  // being alike past K = 2; Reads and Writes section 2, "K is a read's, and not three members' at once"; C2.41.)
+  //
+  // THE BALL is every way three members stand, all there at once.  A way is a : b : c, so x and -x on it are one place, and the
+  // half that faces you has every place once.  THE RING is a pair's, home in blue and what lies across in red, K places from the
+  // one to the other and K more home.  Neither moves.  What turns is a copy of the cut, laid over it.
+  //
+  // ALIKE is by a turn of the whole that takes the cut to itself (R1826).  So the page tries it: the copy turns until the place
+  // that was picked lies on the one picked next.  Where the places are alike the copy lands on the cut, line on line, and is not
+  // seen again.  On the ring that is so at every K.  On the ball it is so for a read to each pair at K = 1 and 2, and past that
+  // two places in general have no such turn, and the lines stand apart.  A mirror needs no rule of its own: x and -x being one
+  // place, every mirror of the ball is a turn.
+  //
+  // THREE WAYS THREE ARE TOLD.  "A pair at a time": a read to each pair, K places each, kept together; the lines of one read go
+  // through the member it leaves out.  "Which way they lean": one number about a = b = c, 2K places, a, b and c alike in them, and
+  // how far from equal is not told, so each place runs from gold to gold.  "All at once": the nine counts there are of places all
+  // alike that do not touch one same place, sixty at most.  They are the places nearest each copy of one place, the copies being
+  // those its mirrors give: the nine mirrors of a = 0 and a = b and their like, or the fifteen of the golden set (Klein 1884).
+  // (runs/k-for-three/check.py has the counts, and why there are no others.)
+  var H = Math.SQRT1_2, PHI = (1 + Math.sqrt(5)) / 2, EPS = 1e-9;
+  var dot = function (p, q) { return p[0] * q[0] + p[1] * q[1] + p[2] * q[2]; };
+  var cross = function (p, q) { return [p[1] * q[2] - p[2] * q[1], p[2] * q[0] - p[0] * q[2], p[0] * q[1] - p[1] * q[0]]; };
+  var mix = function (p, s, q, t) { return [p[0] * s + q[0] * t, p[1] * s + q[1] * t, p[2] * s + q[2] * t]; };
+  var unit = function (p) { var n = Math.sqrt(dot(p, p)); return [p[0] / n, p[1] / n, p[2] / n]; };
+  var neg = function (p) { return [-p[0], -p[1], -p[2]]; };
+  var sum = function (list) { return list.reduce(function (s, p) { return mix(s, 1, p, 1); }, [0, 0, 0]); };
+  var NAME = ['a', 'b', 'c'], INK = ['var(--a)', 'var(--b)', 'var(--c)'], E = [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ALL = unit([1, 1, 1]);
+
+  // the part of a place on one side of a read
+  function side(poly, l) { var out = [];
+    poly.forEach(function (p, i) { var q = poly[(i + 1) % poly.length], d = dot(l, p), e = dot(l, q);
+      if (d >= -EPS) out.push(p); if ((d > EPS && e < -EPS) || (d < -EPS && e > EPS)) out.push(unit(mix(p, e / (e - d), q, -d / (e - d)))); });
+    return out.length > 2 ? out : null; }
+  function cut(polys, l) { var out = [];
+    polys.forEach(function (p) { [l, neg(l)].forEach(function (m) { if (p.some(function (v) { return dot(m, v) > EPS; })) { var q = side(p, m); if (q) out.push(q); } }); }); return out; }
+
+  // a read to each pair: the triangle with none negative, cut from each corner at K - 1 slopes; the other three are its mirrors
+  function pairs(K) { var ps = [E.slice()];
+    for (var j = 1; j < K; j++) { var s = Math.sin(j * Math.PI / 2 / K), c = Math.cos(j * Math.PI / 2 / K); ps = cut(cut(cut(ps, [s, -c, 0]), [0, s, -c]), [-c, 0, s]); }
+    var out = []; [[1, 1, 1], [-1, 1, 1], [1, -1, 1], [1, 1, -1]].forEach(function (g) { ps.forEach(function (p) { out.push(p.map(function (v) { return [v[0] * g[0], v[1] * g[1], v[2] * g[2]]; })); }); });
+    return out; }
+  // one number about a = b = c, from a's direction round
+  function lean(K) { var u = unit([2, -1, -1]), v = unit([0, 1, -1]), out = [], at = function (j) { var t = j * Math.PI / 2 / K; return mix(u, Math.cos(t), v, Math.sin(t)); };
+    for (var j = 0; j < 2 * K; j++) out.push([ALL, at(j), neg(ALL), at(j + 1)]); return out; }
+  // all alike: one place under the mirrors, its copies, and what is nearest each
+  var CUBE = [[1, 0, 0], [0, 1, 0], [0, 0, 1], [1, 1, 0], [1, -1, 0], [0, 1, 1], [0, 1, -1], [1, 0, 1], [-1, 0, 1]].map(unit), GOLD = E.slice();
+  [1, -1].forEach(function (s) { [1, -1].forEach(function (t) { var g = [1, s * PHI, t / PHI]; [0, 1, 2].forEach(function (k) { GOLD.push(unit([g[k], g[(k + 1) % 3], g[(k + 2) % 3]])); }); }); });
+  var COUNTS = [3, 4, 6, 10, 12, 15, 24, 30, 60];
+  var angle = function (p, i) { var n = p.length, o = p[i], x = cross(o, p[(i + 1) % n]), y = cross(o, p[(i + n - 1) % n]); return Math.atan2(Math.sqrt(dot(cross(x, y), cross(x, y))), dot(x, y)); };
+  function once(n) { var lines = [3, 4, 6, 12, 24].indexOf(n) < 0 ? GOLD : CUBE, one = [E.slice()];
+    lines.forEach(function (l) { one = cut(one, l); });
+    var v = one[0].slice().sort(function (p, q) { return angle(one[0], one[0].indexOf(p)) - angle(one[0], one[0].indexOf(q)); });        // its three ends: many reads meet at the first, three at the next, two at the last
+    var seed = unit({ 3: v[0], 4: v[1], 6: v[2], 12: mix(v[0], 1, v[1], 1), 24: sum(v), 10: v[1], 15: v[2], 30: mix(v[0], 1, v[1], 1), 60: sum(v) }[n]), all = [seed];
+    for (var i = 0; i < all.length; i++) lines.forEach(function (l) { var q = mix(all[i], 1, l, -2 * dot(all[i], l)); if (!all.some(function (r) { return Math.abs(dot(r, q)) > 1 - 1e-7; })) all.push(q); });
+    return all.map(function (p) { var x = unit(cross(p, Math.abs(p[0]) < 0.6 ? E[0] : E[1])), y = cross(p, x), w = [x, y, neg(x), neg(y)].map(function (e) { return unit(mix(p, 0.12, e, 1)); });
+      all.forEach(function (q) { if (q !== p) [1, -1].forEach(function (s) { w = side(w, mix(p, 1, q, -s)) || w; }); }); return w; }); }
+
+  // what a place is, by itself: its weight (its angles past a flat one's, Girard), its middle, and its way round, longest edge first
+  function place(poly) {
+    var p = poly.filter(function (v, i) { var a = poly[(i + poly.length - 1) % poly.length]; return dot(mix(v, 1, a, -1), mix(v, 1, a, -1)) > 1e-14; }), n = p.length;
+    var w = p.reduce(function (s, _, i) { return s + angle(p, i); }, 0) - (n - 2) * Math.PI, mid = sum(p);
+    var c = dot(mid, mid) > 1e-6 && n > 2 && Math.abs(dot(p[0], p[2 % n]) + 1) > 1e-9 ? unit(mid) : unit(mix(p[1], 1, p[3 % n], 1));       // a place that runs from gold to gold has its middle on the read across
+    if (dot(cross(p[0], p[1]), c) < 0) p = p.slice().reverse();
+    var tag = function (s, d) { var out = []; for (var i = 0; i < n; i++) { var k = ((s + d * i) % n + n) % n, q = ((k + d) % n + n) % n; out.push(Math.round(Math.acos(Math.max(-1, Math.min(1, dot(p[k], p[q])))) * 1e6), Math.round(angle(p, k) * 1e6)); } return out; };
+    var best = null, ways = [];
+    for (var s = 0; s < n; s++) [1, -1].forEach(function (d) { var t = tag(s, d), k = 0; if (best) while (k < t.length && Math.abs(t[k] - best[k]) < 3) k++;
+      if (best && k === t.length) ways.push([s, d]); else if (!best || t[k] > best[k]) { best = t; ways = [[s, d]]; } });
+    return { p: p, w: w, c: c, tag: best, frames: ways.map(function (g) { var v = p[g[0]], x = unit(mix(v, 1, c, -dot(v, c))), y = cross(c, x); return [x, g[1] > 0 ? y : neg(y), c]; }),
+      in: p.map(function (v, i) { return cross(v, p[(i + 1) % n]); }) }; }
+  // the turns that lay one place on another, middle on middle and longest edge along longest edge; of those there are, the least
+  function onto(A, B) { var best = null, F = A.frames[0];
+    B.frames.forEach(function (G) { var M = [0, 1, 2].map(function (r) { return [0, 1, 2].map(function (s) { return G[0][r] * F[0][s] + G[1][r] * F[1][s] + G[2][r] * F[2][s]; }); });
+      if (dot(cross(M[0], M[1]), M[2]) < 0) M = M.map(neg); var t = M[0][0] + M[1][1] + M[2][2]; if (!best || t > best.t) best = { t: t, M: M }; });
+    var M = best.M, th = Math.acos(Math.max(-1, Math.min(1, (best.t - 1) / 2))), ax = [M[2][1] - M[1][2], M[0][2] - M[2][0], M[1][0] - M[0][1]];
+    if (dot(ax, ax) < 1e-9) { var D = [0, 1, 2].map(function (k) { return [M[k][0] + (k === 0), M[k][1] + (k === 1), M[k][2] + (k === 2)]; }); ax = D.sort(function (p, q) { return dot(q, q) - dot(p, p); })[0]; }
+    return { M: M, ax: unit(ax), th: th }; }
+  function turn(ax, t) { var c = Math.cos(t), s = Math.sin(t); return function (v) { var k = dot(ax, v) * (1 - c), x = cross(ax, v); return [v[0] * c + x[0] * s + ax[0] * k, v[1] * c + x[1] * s + ax[1] * k, v[2] * c + x[2] * s + ax[2] * k]; }; }
+
+  var state = { told: 'pairs', K: 2, n: 60, yaw: 0.62, lift: 0.5, at: 0, was: 0, ringAt: 0, ringWas: 0, go: 1, play: false };
+  var $ = function (id) { return document.getElementById(id); }, f1 = function (x) { return x.toFixed(1); }, f2 = function (x) { return x.toFixed(2); };
+  var calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var kept = {}, cells, even, move;
+  function make(told, k) { var id = told + k; return kept[id] || (kept[id] = (told === 'pairs' ? pairs(k) : told === 'lean' ? lean(k) : once(k)).map(place)); }
+  // a place's tone is its weight against the even share, a step darker for each doubling, so places alike in weight are one tone
+  function tone(w) { return Math.max(0.05, Math.min(0.8, 0.3 + 0.14 * Math.log2(w))); }
+  function fresh() { cells = make(state.told, state.told === 'once' ? state.n : state.K); even = 2 * Math.PI / cells.length; var best = -2;
+    cells.forEach(function (d, i) { var v = Math.abs(dot(d.c, unit([1.5, 1, 1.15]))); if (v > best + 1e-9) { best = v; state.at = i; } }); state.was = state.at; state.ringAt = state.ringWas = 0; state.go = 1; move = null; }
+
+  // ── THE BALL ──
+  var S = 250, OX = 270, OY = 270, view;
+  function look() { var cl = Math.cos(state.lift), sl = Math.sin(state.lift), cy = Math.cos(state.yaw), sy = Math.sin(state.yaw), f = [cl * cy, cl * sy, sl], r = [-sy, cy, 0]; view = { f: f, r: r, u: cross(f, r) }; }
+  function arc(p, q, put, first) { var t = Math.acos(Math.max(-1, Math.min(1, dot(p, q)))), n = Math.max(1, Math.ceil(t / 0.09)), s = Math.sin(t), out = first ? 'M' + put(p) : '';
+    for (var i = 1; i <= n; i++) out += 'L' + put(t < 1e-6 ? q : mix(p, Math.sin(t * (1 - i / n)) / s, q, Math.sin(t * i / n) / s)); return out; }
+  function outline(p, put) { return p.map(function (v, i) { return arc(v, p[(i + 1) % p.length], put, i === 0); }).join('') + 'Z'; }
+  function seen(p, V, s, turned) { var both = '';                              // a place on the half that faces you, whichever of its two ends is there
+    [1, -1].forEach(function (g) { var q = p.map(function (v) { v = turned ? turned(v) : v; return g > 0 ? v : neg(v); }); if (!q.some(function (v) { return dot(V.f, v) > 1e-6; })) return;
+      q = side(q, V.f); if (q) both += outline(q, function (v) { return f1(s.x + s.r * dot(V.r, v)) + ' ' + f1(s.y - s.r * dot(V.u, v)); }); }); return both; }
+  function mark(v, k, s, V, size) { return [1, -1].map(function (g) { var q = g > 0 ? v : neg(v), d = dot(V.f, q); if (d < 0.02) return ''; var x = s.x + s.r * dot(V.r, q), y = s.y - s.r * dot(V.u, q);
+    return k < 0 ? DIVIDER.nexus(x, y, size) : '<circle cx="' + f1(x) + '" cy="' + f1(y) + '" r="' + size + '" fill="' + INK[k] + '" stroke="var(--panel)" stroke-width="' + (size > 5 ? 2 : 1) + '"/>'; }).join(''); }
+  var EQUAL = [[1, 1, 0], [0, 1, 1], [1, 0, 1], [1, 1, 1]].map(unit);
+  function ball() {
+    look(); var s = { x: OX, y: OY, r: S }, o = ['<circle cx="' + OX + '" cy="' + OY + '" r="' + S + '" fill="var(--panel)"/>'], thin = cells.length > 200 ? 0.6 : 1;
+    cells.forEach(function (d, i) { var h = seen(d.p, view, s); if (h) o.push('<path d="' + h + '" fill="var(--line)" fill-opacity="' + f2(tone(d.w / even)) + '" stroke="var(--panel)" stroke-width="' + 1.6 * thin + '" stroke-linejoin="round"/>'); });
+    cells.forEach(function (d) { var h = seen(d.p, view, s); if (h) o.push('<path d="' + h + '" fill="none" stroke="var(--line)" stroke-width="' + 0.8 * thin + '" stroke-linejoin="round"/>'); });
+    // the copy, turned as far as it has gone, with the place that was picked on it
+    if (move) { var T = turn(move.ax, move.th * state.go), h = cells.map(function (d) { return seen(d.p, view, s, T); }).join('');
+      o.push('<path d="' + seen(cells[state.was].p, view, s, T) + '" fill="var(--fg)" fill-opacity="0.5"/>');
+      o.push('<path d="' + h + '" fill="none" stroke="var(--fg)" stroke-width="' + 1.5 * thin + '" stroke-linejoin="round"/>'); }
+    else o.push('<path d="' + seen(cells[state.at].p, view, s) + '" fill="var(--fg)" fill-opacity="0.5"/>');
+    o.push('<path d="' + seen(cells[state.at].p, view, s) + '" fill="none" stroke="var(--fg)" stroke-width="3.4" stroke-linejoin="round"/>');
+    o.push('<circle cx="' + OX + '" cy="' + OY + '" r="' + S + '" fill="none" stroke="var(--line)" stroke-width="1.6"/>');
+    EQUAL.forEach(function (v) { o.push(mark(v, -1, s, view, 11)); }); E.forEach(function (v, k) { o.push(mark(v, k, s, view, 9)); });
+    $('ball').setAttribute('viewBox', '0 0 540 540'); $('ball').innerHTML = o.join(''); }
+
+  // ── THE RING ── a pair's 2K places; the copy goes round by whole places, and lands
+  var RX = 160, RY = 118, R1 = 98, R0 = 64;
+  function sector(t0, t1, r0, r1) { var P = function (t, r) { return f2(RX - r * Math.cos(t)) + ' ' + f2(RY - r * Math.sin(t)); }, big = t1 - t0 > Math.PI ? 1 : 0;
+    return 'M' + P(t0, r1) + 'A' + r1 + ' ' + r1 + ' 0 ' + big + ' 1 ' + P(t1, r1) + 'L' + P(t1, r0) + 'A' + r0 + ' ' + r0 + ' 0 ' + big + ' 0 ' + P(t0, r0) + 'Z'; }
+  function ring() { var K = state.K, d = Math.PI / K, o = [], i, all = '';
+    for (i = 0; i < 2 * K; i++) o.push('<path d="' + sector(i * d, (i + 1) * d, R0, R1) + '" fill="var(--line)" fill-opacity="0.3" stroke="var(--line)" stroke-width="0.8"/>');
+    var by = state.ringAt - state.ringWas; if (by > K) by -= 2 * K; if (by < -K) by += 2 * K; var t = by * d * state.go;
+    o.push('<path d="' + sector(state.ringWas * d + t, (state.ringWas + 1) * d + t, R0, R1) + '" fill="var(--fg)" fill-opacity="0.5"/>');
+    if (by) { for (i = 0; i < 2 * K; i++) all += sector(i * d + t, (i + 1) * d + t, R0, R1); o.push('<path d="' + all + '" fill="none" stroke="var(--fg)" stroke-width="1.5"/>'); }
+    o.push('<path d="' + sector(state.ringAt * d, (state.ringAt + 1) * d, R0, R1) + '" fill="none" stroke="var(--fg)" stroke-width="3.4" stroke-linejoin="round"/>');
+    var m = (R0 + R1) / 2; o.push(DIVIDER.nexus(RX, RY - m, 10)); [[-1, 0], [1, 1]].forEach(function (g) { o.push('<circle cx="' + (RX + g[0] * m) + '" cy="' + RY + '" r="8" fill="' + INK[g[1]] + '" stroke="var(--panel)" stroke-width="2"/>'); });
+    $('ring').setAttribute('viewBox', '0 0 320 236'); $('ring').innerHTML = o.join(''); }
+
+  // ── LAID ON ONE ANOTHER ── every place of the pair's at the left, every one of the three's at the right, each by its middle and its
+  // longest edge.  Alike, they are one shape however many there are.  On this flat map a place keeps its weight (Lambert).
+  function laid() { var o = [], some = state.told === 'pairs' ? cells.slice(0, cells.length / 4) : cells, far = 0;
+    var flat = some.map(function (d) { var F = d.frames[0], pts = []; d.p.forEach(function (v, i) { arc(v, d.p[(i + 1) % d.p.length], function (q) { var r = Math.sqrt(2 / (1 + Math.max(-0.99, dot(q, d.c)))), p = [r * dot(q, F[0]), r * dot(q, F[1])]; pts.push(p); return ''; }, i === 0); }); return { pts: pts }; });
+    flat.forEach(function (d) { d.pts.forEach(function (p) { far = Math.max(far, Math.abs(p[0]) / 1.25, Math.abs(p[1])); }); });
+    var k = 82 / far, op = Math.max(0.35, Math.min(1, 14 / some.length));
+    var shape = flat.map(function (d) { return 'M' + d.pts.map(function (p) { return f2(212 + k * p[0]) + ' ' + f2(96 - k * p[1]); }).join('L') + 'Z'; });
+    o.push('<g opacity="0.3">' + shape.map(function (d) { return '<path d="' + d + '" fill="var(--line)"/>'; }).join('') + '</g>', '<g fill="none" stroke="var(--fg)" stroke-width="1.3" stroke-linejoin="round" stroke-opacity="' + f2(op) + '">' + shape.map(function (d) { return '<path d="' + d + '"/>'; }).join('') + '</g>');
+    var h = Math.PI / 2 / state.K, r1 = 98, r0 = 64, X = function (t, r) { return f2(62 + r * Math.sin(t)) + ' ' + f2(96 + (r0 + r1) / 2 - r * Math.cos(t)); }, q = Math.min(1, 52 / (r1 * Math.sin(Math.min(h, Math.PI / 2))));
+    o.push('<g transform="translate(' + f2(62 * (1 - q)) + ' ' + f2(96 * (1 - q)) + ') scale(' + f2(q) + ')"><path d="M' + X(-h, r1) + 'A98 98 0 0 1 ' + X(h, r1) + 'L' + X(h, r0) + 'A64 64 0 0 0 ' + X(-h, r0) + 'Z" fill="var(--line)" fill-opacity="0.3" stroke="var(--fg)" stroke-width="1.3" stroke-linejoin="round"/></g>');
+    $('laid').setAttribute('viewBox', '0 0 320 192'); $('laid').innerHTML = o.join(''); }
+
+  // ── EVERY K FROM 1 TO 8 ── the triangle with none negative, on the flat map that keeps weight, seen from a = b = c
+  var LX = unit([-1, 1, 0]), LY = unit([-1, -1, 2]);
+  function lambert(x, y, r) { return function (v) { var q = r * Math.sqrt(2 / (1 + dot(v, ALL))); return f2(x + q * dot(v, LX)) + ' ' + f2(y - q * dot(v, LY)); }; }
+  function pick(g, on) { return on ? '<rect x="' + g[0] + '" y="' + g[1] + '" width="' + g[2] + '" height="' + g[3] + '" rx="7" fill="none" stroke="var(--fg)" stroke-width="1.8"/>' : ''; }
+  var colsK = 0, colsN = 0;
+  function ks() { var n = colsK = $('ks').clientWidth < 560 ? 4 : 8, w = 104, o = [];
+    for (var K = 1; K <= 8; K++) { var x = w * ((K - 1) % n), y = 96 * Math.floor((K - 1) / n), list = make('pairs', K), some = list.slice(0, list.length / 4), put = lambert(x + w / 2, y + 56, 46);
+      o.push('<g data-k="' + K + '" role="button" tabindex="0" aria-label="K = ' + K + '"><rect x="' + x + '" y="' + y + '" width="' + w + '" height="96" fill="transparent"/>' + some.map(function (d) { return '<path d="' + outline(d.p, put) + '" fill="var(--line)" fill-opacity="' + f2(tone(d.w * list.length / 2 / Math.PI)) + '" stroke="var(--panel)" stroke-width="' + (K > 5 ? 0.5 : 0.9) + '" stroke-linejoin="round"/>'; }).join('') +
+        '<path d="' + outline(E, put) + '" fill="none" stroke="var(--line)" stroke-width="1.2"/>' + pick([x + 2, y + 2, w - 4, 92], state.told === 'pairs' && K === state.K) + '</g>'); }
+    $('ks').setAttribute('viewBox', '0 0 ' + w * n + ' ' + 96 * Math.ceil(8 / n)); $('ks').innerHTML = o.join(''); }
+  // ── THE NINE ── every count of places all alike for three at once that do not touch one same place
+  function sets() { var n = colsN = $('sets').clientWidth < 560 ? 5 : 9, w = 92, o = [], f = [Math.cos(0.42) * Math.cos(0.42), Math.cos(0.42) * Math.sin(0.42), Math.sin(0.42)], r = [-Math.sin(0.42), Math.cos(0.42), 0], V = { f: f, r: r, u: cross(f, r) };
+    COUNTS.forEach(function (c, i) { var x = w * (i % n), y = w * Math.floor(i / n), s = { x: x + w / 2, y: y + w / 2, r: 38 };
+      o.push('<g data-n="' + c + '" role="button" tabindex="0" aria-label="' + c + ' places"><rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + w + '" fill="transparent"/><circle cx="' + s.x + '" cy="' + s.y + '" r="38" fill="var(--line)" fill-opacity="0.3" stroke="var(--line)" stroke-width="1"/><path d="' + make('once', c).map(function (d) { return seen(d.p, V, s); }).join('') + '" fill="none" stroke="var(--fg)" stroke-width="' + (c > 24 ? 0.8 : 1.1) + '" stroke-linejoin="round"/>' +
+        E.map(function (v, k) { return mark(v, k, s, V, 3); }).join('') + pick([x + 2, y + 2, w - 4, w - 4], state.told === 'once' && c === state.n) + '</g>'); });
+    $('sets').setAttribute('viewBox', '0 0 ' + w * n + ' ' + w * Math.ceil(9 / n)); $('sets').innerHTML = o.join(''); }
+
+  function draw() { ball(); ring(); }
+  // ── THE TURN ──
+  var raf = 0, last = 0, wait = 0, TIME = 1.3, REST = 1.1;
+  function begin(i, j) { if (i !== null) { state.was = state.at; state.at = i; move = i === state.was ? null : onto(cells[state.was], cells[i]); } else { state.was = state.at; move = null; }
+    state.ringWas = state.ringAt; if (j !== null) state.ringAt = j; state.go = calm ? 1 : 0; wait = 0; label(); draw(); run(); }
+  function next() { var near = cells.map(function (d, i) { return i; }).filter(function (i) { return i !== state.at && Math.abs(dot(cells[i].c, view.f)) > 0.45; }), i = near[Math.floor(Math.random() * near.length)], j = Math.floor(Math.random() * (2 * state.K - 1)); if (j >= state.ringAt) j++; begin(i === undefined ? null : i, j); }
+  var soft = function (t) { return t * t * (3 - 2 * t); }, clock = 1;
+  function tick(now) { var dt = last ? Math.min(0.05, (now - last) / 1000) : 0; last = now;
+    if (state.go < 1) { clock = Math.min(1, (clock >= 1 ? 0 : clock) + dt / TIME); state.go = soft(clock); if (clock >= 1) state.go = 1; draw(); }
+    else if (state.play) { wait += dt; if (wait > (calm ? 1.6 : REST)) { next(); } }
+    if (state.go >= 1 && !state.play) { raf = 0; return; } raf = requestAnimationFrame(tick); }
+  function run() { if (state.go < 1) clock = 0; if (!raf && (state.go < 1 || state.play)) { last = 0; raf = requestAnimationFrame(tick); } }
+
+  // two places are alike when nothing of their edges and angles tells them apart; the turn above is the test, this only words it for a reader of the page
+  function alike(list) { return list.every(function (d) { return d.tag.length === list[0].tag.length && d.tag.every(function (v, i) { return Math.abs(v - list[0].tag[i]) < 3; }); }); }
+  function label() { var same = alike(cells);
+    $('ball').setAttribute('aria-label', 'A ball for every way a in blue, b in red and c in green can stand, opposite places being one, cut into ' + cells.length + ' places' + (same ? ', all alike: a copy of the cut turned to lay one place on another lands on it' : ', not all alike: a copy of the cut turned to lay one place on another in general does not land on it'));
+    $('ring').setAttribute('aria-label', 'A pair\u2019s ring of ' + 2 * state.K + ' places, all alike');
+    $('laid').setAttribute('aria-label', 'All the places laid on one another: a pair\u2019s are one shape, and the three\u2019s are ' + (same ? 'one shape' : 'many')); }
+  function seg(id, list, now, set) { $(id).innerHTML = ''; list.forEach(function (d) { var b = document.createElement('button'); b.type = 'button'; b.textContent = d[1]; b.setAttribute('aria-pressed', String(now === d[0])); b.onclick = function () { set(d[0]); show(); }; $(id).appendChild(b); }); }
+  function show() { seg('segK', [1, 2, 3, 4, 5, 6, 7, 8].map(function (k) { return [k, String(k)]; }), state.K, function (k) { state.K = k; });
+    seg('segT', [['pairs', 'A pair at a time'], ['lean', 'Which way they lean'], ['once', 'All at once']], state.told, function (t) { state.told = t; });
+    fresh(); label(); draw(); laid(); ks(); sets(); run(); }
+  function play(on) { state.play = on; $('bPlay').textContent = on ? 'Hold it' : 'Keep turning'; $('bPlay').setAttribute('aria-pressed', String(on)); wait = REST; run(); }
+  $('bTurn').onclick = function () { if (state.play) play(false); next(); };
+  $('bPlay').onclick = function () { play(!state.play); };
+
+  // drag the ball to look from elsewhere; press a place, there or on the ring, and the copy turns to lay the last one on it
+  var from = null;
+  function where(e, el, w) { var r = el.getBoundingClientRect(), k = w / r.width; return [(e.clientX - r.left) * k, (e.clientY - r.top) * k]; }
+  $('ball').addEventListener('pointerdown', function (e) { from = [e.clientX, e.clientY, state.yaw, state.lift, false]; try { this.setPointerCapture(e.pointerId); } catch (_) {} });
+  $('ball').addEventListener('pointermove', function (e) { if (!from) return; var x = e.clientX - from[0], y = e.clientY - from[1]; if (!from[4] && Math.sqrt(x * x + y * y) < 6) return; from[4] = true;
+    state.yaw = from[2] - x * 0.007; if (e.pointerType !== 'touch') state.lift = Math.max(-1.5, Math.min(1.5, from[3] + y * 0.007)); ball(); });
+  $('ball').addEventListener('pointerup', function (e) { var tap = from && !from[4]; from = null; if (!tap) return; var p = where(e, this, 540), x = (p[0] - OX) / S, y = (OY - p[1]) / S, q = 1 - x * x - y * y; if (q < 0) return;
+    var v = mix(mix(view.r, x, view.u, y), 1, view.f, Math.sqrt(q)), i = cells.findIndex(function (d) { return [1, -1].some(function (g) { return d.in.every(function (l) { return g * dot(l, v) >= -1e-9; }); }); }); if (i >= 0) { if (state.play) play(false); begin(i, null); } });
+  $('ball').addEventListener('pointercancel', function () { from = null; });
+  $('ring').addEventListener('click', function (e) { var p = where(e, this, 320), t = Math.atan2(RY - p[1], RX - p[0]); if (state.play) play(false); begin(null, Math.floor((t + 2 * Math.PI) % (2 * Math.PI) / (Math.PI / state.K)) % (2 * state.K)); });
+  function choose(id, f) { var go = function (e) { var g = e.target.closest('g[data-k],g[data-n]'); if (g) { e.preventDefault(); f(g.dataset); show(); } };
+    $(id).addEventListener('click', go); $(id).addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { go(e); } }); }
+  choose('ks', function (d) { state.told = 'pairs'; state.K = +d.k; });
+  choose('sets', function (d) { state.told = 'once'; state.n = +d.n; });
+  window.addEventListener('resize', function () { if (($('ks').clientWidth < 560 ? 4 : 8) !== colsK) ks(); if (($('sets').clientWidth < 560 ? 5 : 9) !== colsN) sets(); });
+
+  window.__places = { state: state, make: make, onto: onto, alike: alike, begin: begin, cells: function () { return cells; }, move: function () { return move; } };
+  // a card on demos.html can open the page as it wants it: ?K=3&told=lean&n=60&turn=1
+  var ask = new URLSearchParams(location.search), k = +ask.get('K'), n = +ask.get('n');
+  if (k >= 1 && k <= 8 && k === Math.floor(k)) state.K = k; if (['pairs', 'lean', 'once'].indexOf(ask.get('told')) >= 0) state.told = ask.get('told'); if (COUNTS.indexOf(n) >= 0) { state.n = n; state.told = 'once'; }
+  look(); show(); if (ask.get('turn') === '1') play(true);
+})();
+</script>
+</body>
+</html>
