@@ -101,6 +101,30 @@ patches: a pair, three members by which way they lean, and three at once. New fo
 `runs/k-for-three/check.py`: a read to each pair leaves (K² + 1)/2 kinds of place for an odd K and as many for the even K
 after it, never over 24 of a kind, with slivers where three edges all but meet. No ruling, and nothing in the paper changed.
 
+*`round-three.html`, round three scales (27 Dec 2026, Tom: "the demos are really useful.   let's create more for the
+complicated claims of the paper.").* `plans/claim-demos.md`, section 25; §2's "Closing agrees", C2.3. One of three pages
+made together for claims that had none. Three scales are the sides of a triangle, each with a pivot `x` of the way along
+from the first pile and a thumb x/(1 − x). `round()` is their product, what a comes back as, and `gap()` the three
+places where two of the lines from the corners cross, one place where the product is 1 (Ceva's theorem). `mode` is
+`own`, `told` (two tell the third) or `one`. `?mode=`, `?set=true`, `unit` (2, 3, 1/6) or `off` (1.2 each), `?go=0`.
+`window.__round` has `state`, `set`, `thumbs`, `round`, `closes`, `gap`, `piles`, `mode`, `preset`, `halt`, `show` and
+`place`. No text on it.
+
+*`which-way-round.html`, which way round (27 Dec 2026, the same request).* `plans/claim-demos.md`, section 26; §5's
+passages on a read's orientation, C5.10 to C5.12. A letter on a glass door and two that look at it, each from one face.
+`ring(L, n, w, h)` is how much of a drawing falls in each of n places right round, seen with the sense w and home h
+places on; `best` turns one record to where it fits another, `other` runs it the other way round, and `told()` is 1 for
+one face, −1 for opposite faces and 0 for nothing told. The letters are the page's own, in `LET`, so that those that are
+their own mirror are so exactly. `?on=` a letter, `?n=` 4, 8, 12 or 24, `?two=1` for both on one face, `?go=0`.
+`window.__way`. No text on it.
+
+*`tune-by-order.html`, a tune by its order (27 Dec 2026, the same request).* `plans/claim-demos.md`, section 27; §11's
+"What no record tells about time" and "The spacing given back", C11.4 and C11.14. A tune had back from the order of its
+notes alone, laid evenly at a pace the visitor sets, or with the place of a hand on a wheel of K kept with each note.
+`kept` and `back` are the record and the tune had from it. It sounds only when asked, by the browser's own oscillators.
+`?tune=knock`, `bells` or `own`, `?keep=none`, `even` or `slow`, `?K=` 4, 8, 16 or 32, `?rounds=0`. `window.__tune`. No
+text on it.
+
 *`nexus-home.html`, home at the nexus (27 Dec 2026, Tom, asked whether to build a page that shows the same read from a
 and from the nexus: "yes").* `plans/claim-demos.md`, section 24; §2's "A read whose home is the nexus", C2.43. The thing
 read is a coat hanger with square arms, a ball and a box on its ends, so its slope is (b − a)/(a + b). a is what hangs

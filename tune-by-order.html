@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A tune by its order</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 11, "What no record
+   tells about time" and "The spacing given back", and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#spaces { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; touch-action: pan-x; cursor: ns-resize; } #every { cursor: pointer; }
+#pad { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; align-items: end; height: 118px; } #padbox[hidden] { display: none; }
+#pad button { border: 0; border-radius: 9px; background: var(--on); opacity: 0.82; cursor: pointer; touch-action: none; -webkit-tap-highlight-color: transparent; } #pad button.hit { opacity: 0.4; } #pad button:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+#pad button:nth-child(1) { height: 44%; } #pad button:nth-child(2) { height: 58%; } #pad button:nth-child(3) { height: 72%; } #pad button:nth-child(4) { height: 86%; } #pad button:nth-child(5) { height: 100%; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 10px; } .duo { grid-template-columns: minmax(0, 1fr); gap: 14px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>A tune by its order</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegT">The tune</span><div class="seg" id="segT" role="group" aria-labelledby="lsegT"><button type="button" data-v="knock">A knock</button><button type="button" data-v="bells">Bells</button><button type="button" data-v="own">Yours</button></div></div>
+      <div class="ctl"><span id="lsegW">Kept with each note</span><div class="seg" id="segW" role="group" aria-labelledby="lsegW"><button type="button" data-v="none">Its place in the order</button><button type="button" data-v="even">A wheel, even</button><button type="button" data-v="slow">A wheel that slows</button></div></div>
+    </div>
+    <div class="line">
+      <div class="ctl"><span id="lsegK">Places on the wheel</span><div class="seg" id="segK" role="group" aria-labelledby="lsegK"><button type="button" data-v="4">4</button><button type="button" data-v="8">8</button><button type="button" data-v="16">16</button><button type="button" data-v="32">32</button></div></div>
+      <div class="ctl"><span id="lsegR">Its rounds</span><div class="seg" id="segR" role="group" aria-labelledby="lsegR"><button type="button" data-v="1">Counted</button><button type="button" data-v="0">Not counted</button></div></div>
+      <div class="ctl"><span id="lp">Play</span><div class="seg" role="group" aria-labelledby="lp"><button type="button" id="bWas">As it was</button><button type="button" id="bBack">From what was kept</button></div></div>
+    </div>
+  </div>
+
+  <div class="figure" id="padbox" hidden><div id="pad" role="group" aria-label="Five bars to tap a tune on. Tapping starts a new one after a rest."><button type="button" data-n="0"></button><button type="button" data-n="1"></button><button type="button" data-n="2"></button><button type="button" data-n="3"></button><button type="button" data-n="4"></button></div></div>
+  <div class="figure"><svg id="score" role="img" aria-label="Above, the tune as it was, a mark a note, higher for a higher one, laid along by when it came. Below, the same notes laid from what was kept. A thread joins each note to itself: upright where it came back in its time."></svg></div>
+  <div class="duo">
+    <div class="figure"><svg id="wheel" viewBox="0 0 360 340" role="img" aria-label="The wheel, cut into its places, each lit by the notes that came while the hand was in it. With no wheel kept, only the row of notes in their order."></svg></div>
+    <div class="figure"><svg id="spaces" viewBox="0 0 360 340" tabindex="0" role="group" aria-label="Every space between one note and the next, as it was across and as it came back up. On the slanting line it came back as it was. With the order alone they all lie on one level, and dragging sets how high: how long each is said to be."></svg></div>
+  </div>
+  <div class="figure"><svg id="many" role="img" aria-label="Four ways the same notes could have been spaced, and under each what is kept of it by the order alone. What is kept is the same for all four."></svg></div>
+  <div class="figure"><svg id="every" role="img" aria-label="Every count of places from 2 to 64, and how far off the notes come back, by the mean square, with the wheel even and its rounds counted. The line is one round over the count times the root of twelve."></svg></div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // A TUNE BY ITS ORDER (27 Dec 2026, Tom: "the demos are really useful.   let's create more for the complicated claims of the paper."; plans/claim-demos.md, section 27).
+  // The paper's section 11, "What no record tells about time" (C11.4, R1788) and "The spacing given back, on a synthetic stream" (C11.14), and runs/untold-time/check.py, runs/uts/uts.py.
+  // A record has an order, and nothing of how far apart its acts were. Space them any other way and the record is the same.
+  //
+  // THE THING is a tune: which notes, and when. What is kept of it by the order alone is the row of notes. To play it from that, two things have to be said that nothing kept says: that the notes come evenly, and how long each space is (three tenths of a second to begin with).
+  //   So the notes come right and the tune does not. The second of the two is the visitor's to set, by dragging the level the spaces lie on.
+  // THE WHEEL is a second thing kept with it, a hand going round, read in K even places as each note comes, with its rounds counted. The spaces come back, each note as finely as the wheel has places: to one round over K root twelve, by the mean square, wherever the notes fall.
+  // Three parts to take away. The wheel: the order is left. Its rounds not counted: a space of a round or more is short by whole rounds. Its evenness: a wheel that slows bends the whole tune, and nothing kept shows it.
+  // Put in: the notes, their times, the wheel's round (six tenths of a second, a choice), and that the first note starts it. Which note comes is kept whole. A demonstration, never evidence.
+  var $ = function (id) { return document.getElementById(id); }, f1 = function (x) { return x.toFixed(1); }, PI = Math.PI;
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches, q = new URLSearchParams(location.search);
+  var KS = [4, 8, 16, 32], ROUND = 0.6, SLOW = 0.16;
+  // each note is [when, in seconds, which step of the scale]
+  function beat(list, b) { return list.map(function (n) { return [n[0] * b, n[1]]; }); }
+  var TUNES = {
+    knock: beat([[0, 4], [1, 1], [1.5, 1], [2, 2], [3, 1], [5, 3], [6, 4]], 0.42),                             // the knock everyone knows, seven notes and one long wait
+    bells: beat([[0, 2], [1, 2], [2, 2], [4, 2], [5, 2], [6, 2], [8, 2], [9, 4], [10, 0], [11.5, 1], [12, 2]], 0.34),   // Pierpont 1857
+    own: [] };
+  var HZ = { knock: [523.25, 392, 440, 493.88, 523.25], bells: [523.25, 587.33, 659.25, 698.46, 783.99], own: [392, 440, 523.25, 587.33, 659.25] };
+  var st = { tune: 'knock', keep: 'none', K: 16, count: 1, gap: 0.3, play: null, at: 0, mine: 0 };
+  function notes() { return TUNES[st.tune]; }
+
+  // ── WHAT IS KEPT, AND THE TUNE HAD BACK FROM IT ──
+  // the hand: how many rounds it has gone after t seconds. The one that slows loses the same share of its pace each second
+  function gone(t) { return (st.keep === 'slow' ? (1 - Math.exp(-SLOW * t)) / SLOW : t) / ROUND; }
+  function kept(N, K, count) { return N.map(function (n, i) { var g = gone(n[0]) + 0.5 / K, r = Math.floor(g), j = Math.floor((g - r) * K + 1e-9); if (j >= K) { j -= K; r++; } return { i: i, step: n[1], place: j, round: count ? r : null }; }); }
+  function back(N, K, count) { if (st.keep === 'none') return N.map(function (_, i) { return i * st.gap; });
+    var rec = kept(N, K, count), r = 0, was = -1; return rec.map(function (k) { if (count) r = k.round; else { if (k.place < was) r++; was = k.place; } return (r + k.place / K) * ROUND; }); }
+  function had() { return back(notes(), st.K, st.count); }
+
+  // ── THE TWO LINES ──
+  var S = $('score'), INK = 'var(--fg)';
+  function drawScore() { var N = notes(), B = had(), wide = S.clientWidth >= 560, w = wide ? 832 : 360, H = 250, l = 20, r = w - 20, long = Math.max(0.8, N.length ? N[N.length - 1][0] : 1, B.length ? Math.min(2.2 * (N.length ? N[N.length - 1][0] : 1), B[B.length - 1]) : 1) * 1.04, x = function (t) { return l + (r - l) * t / long; }, y = function (s, base) { return base - s * 11; }, s = '', A = 78, C = 216;
+    s += '<path d="M' + l + ' ' + (A + 14) + 'H' + r + 'M' + l + ' ' + (C + 14) + 'H' + r + '" stroke="var(--hair)" stroke-width="2"/>';
+    N.forEach(function (n, i) { var a = x(n[0]), b = x(B[i]), off = Math.abs(B[i] - n[0]), ok = off < 0.045; if (b > w + 60) return; s += '<path d="M' + f1(a) + ' ' + (A + 14) + 'L' + f1(b) + ' ' + (C - 52) + '" stroke="' + (ok ? 'var(--fg)' : 'var(--over)') + '" stroke-width="' + (ok ? 2.2 : 2.8) + '"/>'; });
+    N.forEach(function (n, i) { [[x(n[0]), A, 'was'], [x(B[i]), C, 'back']].forEach(function (p) { if (p[0] > w + 60) return; var hit = st.play && st.play.what === p[2] && st.play.lit === i; s += '<path d="M' + f1(p[0]) + ' ' + f1(y(n[1], p[1])) + 'V' + (p[1] + 14) + '" stroke="' + INK + '" stroke-width="2.4"/><circle cx="' + f1(p[0]) + '" cy="' + f1(y(n[1], p[1])) + '" r="' + (hit ? 12 : 8) + '" fill="' + (hit ? 'var(--over)' : INK) + '"/>'; }); });
+    if (st.play) { var X = x(st.at), Y = st.play.what === 'was' ? A : C; s += '<path d="M' + f1(X) + ' ' + (Y - 54) + 'V' + (Y + 14) + '" stroke="var(--line)" stroke-width="2"/>'; }
+    S.setAttribute('viewBox', '0 0 ' + w + ' ' + H); S.innerHTML = s; }
+
+  // ── THE WHEEL, or with none the row ──
+  function drawWheel() { var N = notes(), K = st.K, cx = 180, cy = 170, R = 142, r0 = 84, s = '', i, at = function (r, t) { return f1(cx + r * Math.sin(t)) + ' ' + f1(cy - r * Math.cos(t)); };
+    if (st.keep === 'none') { var n = N.length, cols = n <= 8 ? Math.max(1, n) : Math.ceil(n / Math.ceil(n / 8)), p = Math.min(52, 320 / cols); N.forEach(function (k, i) { var row = Math.floor(i / cols), rows = Math.ceil(n / cols), inrow = Math.min(cols, n - row * cols), x = cx + (i % cols - (inrow - 1) / 2) * p, y = cy + (row - (rows - 1) / 2) * 86; if (i % cols) s += '<path d="M' + f1(x - p + 15) + ' ' + f1(y + 24) + 'H' + f1(x - 15) + '" stroke="var(--line)" stroke-width="2"/>'; s += '<path d="M' + f1(x) + ' ' + f1(y + 24 - 10 * k[1] - 8) + 'V' + f1(y + 24) + '" stroke="var(--fg)" stroke-width="2.4"/><circle cx="' + f1(x) + '" cy="' + f1(y + 16 - 10 * k[1]) + '" r="8" fill="var(--fg)"/>'; }); $('wheel').innerHTML = s; return; }
+    var rec = kept(N, K, st.count), most = 0, by = {}; rec.forEach(function (k) { (by[k.place] = by[k.place] || []).push(k); most = Math.max(most, by[k.place].length); });
+    for (i = 0; i < K; i++) { var a = 2 * PI * (i - 0.5) / K, b = 2 * PI * (i + 0.5) / K; s += '<path d="M' + at(r0, a) + 'L' + at(R, a) + 'A' + R + ' ' + R + ' 0 0 1 ' + at(R, b) + 'L' + at(r0, b) + 'A' + r0 + ' ' + r0 + ' 0 0 0 ' + at(r0, a) + 'Z" fill="' + (by[i] ? 'var(--fg)' : 'var(--faint)') + '" fill-opacity="' + (by[i] ? 0.35 + 0.6 * by[i].length / most : 1) + '" stroke="var(--panel)" stroke-width="2"/>'; }
+    var t = st.play && st.play.what === 'was' ? st.at : 0, h = 2 * PI * gone(t); s += '<path d="M' + cx + ' ' + cy + 'L' + at(R + 10, h) + '" stroke="var(--fg)" stroke-width="5" stroke-linecap="round"/><circle cx="' + cx + '" cy="' + cy + '" r="8" fill="var(--fg)"/>';
+    // the rounds, a dot for each gone, where they are counted
+    if (st.count) { var last = rec.length ? rec[rec.length - 1].round : 0; for (i = 0; i <= last && i < 12; i++) s += '<circle cx="' + f1(cx + (i - Math.min(last, 11) / 2) * 13) + '" cy="' + (cy + 42) + '" r="4.2" fill="' + (gone(t) >= i ? 'var(--fg)' : 'none') + '" stroke="var(--fg)" stroke-width="1.6"/>'; }
+    $('wheel').innerHTML = s; }
+
+  // ── EVERY SPACE, as it was and as it came back ──
+  var P = $('spaces'), GL = 34, GB = 306, GT = 18, TOP = 1.4;
+  function drawSpaces() { var N = notes(), B = had(), s = '', big = TOP, i; for (i = 1; i < N.length; i++) big = Math.max(big, N[i][0] - N[i - 1][0], Math.min(4, B[i] - B[i - 1])); big *= 1.05; TOPS = big;
+    var x = function (t) { return GL + (GB - GT) * t / big; }, y = function (t) { return GB - (GB - GT) * t / big; };
+    s += '<path d="M' + GL + ' ' + GT + 'V' + GB + 'H' + f1(x(big)) + '" fill="none" stroke="var(--hair)" stroke-width="2"/><path d="M' + GL + ' ' + GB + 'L' + f1(x(big)) + ' ' + GT + '" stroke="var(--line)" stroke-width="2"/>';
+    if (st.keep === 'none') s += '<path d="M' + GL + ' ' + f1(y(st.gap)) + 'H' + f1(x(big)) + '" stroke="var(--over)" stroke-width="2" stroke-dasharray="5 5"/><circle cx="' + GL + '" cy="' + f1(y(st.gap)) + '" r="10" fill="var(--panel)" stroke="var(--fg)" stroke-width="3"/>';
+    for (i = 1; i < N.length; i++) { var a = N[i][0] - N[i - 1][0], b = B[i] - B[i - 1]; s += '<circle cx="' + f1(x(a)) + '" cy="' + f1(y(Math.min(b, big))) + '" r="7" fill="' + (Math.abs(a - b) < 0.09 ? 'var(--fg)' : 'var(--over)') + '" fill-opacity="0.75"/>'; }
+    P.innerHTML = s; }
+  var TOPS = TOP;
+
+  // ── FOUR SPACINGS, ONE ROW KEPT ──
+  function warps() { var N = notes(), L = N.length ? N[N.length - 1][0] || 1 : 1; return [function (u) { return u; }, function (u) { return u * u * u * 0.8 + 0.2 * u; }, function (u) { return Math.log(1 + 6 * u) / Math.log(7); }, function (u) { return u + 0.9 * Math.sin(2 * PI * 2 * u) / (4 * PI); }].map(function (g) { return N.map(function (n) { return g(n[0] / L); }); }); }
+  function drawMany() { var svg = $('many'), N = notes(), wide = svg.clientWidth >= 560, w = wide ? 832 : 360, cols = wide ? 4 : 2, pw = w / cols, ph = 132, s = '';
+    warps().forEach(function (g, k) { var x0 = pw * (k % cols) + 14, y0 = ph * Math.floor(k / cols), W = pw - 28; s += '<path d="M' + f1(x0) + ' ' + (y0 + 60) + 'h' + f1(W) + '" stroke="var(--hair)" stroke-width="2"/>';
+      N.forEach(function (n, i) { var x = x0 + W * (0.03 + 0.94 * g[i]), m = N.length, e = x0 + W * (m > 1 ? 0.5 + (i - (m - 1) / 2) * Math.min(0.94 / (m - 1), 0.12) : 0.5); s += '<path d="M' + f1(x) + ' ' + f1(y0 + 50 - 8 * n[1]) + 'V' + (y0 + 60) + '" stroke="var(--fg)" stroke-width="2"/><circle cx="' + f1(x) + '" cy="' + f1(y0 + 50 - 8 * n[1]) + '" r="5" fill="var(--fg)"/><circle cx="' + f1(e) + '" cy="' + f1(y0 + 116 - 7 * n[1]) + '" r="4.6" fill="var(--over)"/>'; }); });
+    svg.setAttribute('viewBox', '0 0 ' + w + ' ' + ph * 4 / cols); svg.innerHTML = s; }
+
+  // ── EVERY K: a long run of notes spaced anyhow, the wheel even and its rounds counted ──
+  var MISS = null;
+  function misses() { if (MISS) return MISS; var seed = 7, rnd = function () { seed = (seed * 16807) % 2147483647; return seed / 2147483647; }, t = 0, T = [], i; for (i = 0; i < 3000; i++) { t += 0.05 + 1.9 * rnd() * rnd(); T.push(t); }
+    MISS = []; for (var K = 2; K <= 64; K++) { var d = 0; T.forEach(function (u) { var g = u / ROUND, b = Math.floor(g * K + 0.5) / K; d += (g - b) * (g - b); }); MISS.push([K, Math.sqrt(d / T.length)]); } return MISS; }
+  function drawEvery() { var svg = $('every'), wide = svg.clientWidth >= 560, w = wide ? 832 : 360, H = 220, M = misses(), l = 18, r = w - 18, top = 1 / (2 * Math.sqrt(12)), bw = (r - l) / 63, y = function (v) { return 196 - 176 * v / top; }, s = '', p = [];
+    M.forEach(function (m) { var x = l + bw * (m[0] - 2), now = m[0] === st.K && st.keep !== 'none'; s += '<rect x="' + f1(x + bw * 0.12) + '" y="' + f1(y(m[1])) + '" width="' + f1(bw * 0.76) + '" height="' + f1(196 - y(m[1])) + '" fill="var(--fg)" fill-opacity="' + (now ? 1 : 0.3) + '"/>'; if (KS.indexOf(m[0]) >= 0) s += '<path d="M' + f1(x + bw / 2) + ' 202v8" stroke="var(--fg)" stroke-width="' + (now ? 4 : 2) + '"/>'; });
+    for (var k = 2; k <= 64; k += 0.5) p.push(f1(l + bw * (k - 1.5)) + ' ' + f1(y(1 / (k * Math.sqrt(12))))); s += '<path d="M' + p.join('L') + '" fill="none" stroke="var(--over)" stroke-width="2.6"/>'; svg.setAttribute('viewBox', '0 0 ' + w + ' ' + H); svg.innerHTML = s; }
+
+  // ── SOUND, only when asked for ──
+  var ear = null;
+  function sound() { if (!ear) { var A = window.AudioContext || window.webkitAudioContext; try { ear = A ? new A() : null; } catch (_) { ear = null; } } if (ear && ear.state === 'suspended') ear.resume(); return ear; }
+  function ring(step, when) { var c = sound(); if (!c) return; var o = c.createOscillator(), g = c.createGain(); o.type = 'triangle'; o.frequency.value = HZ[st.tune][step]; g.gain.setValueAtTime(0.0001, when); g.gain.exponentialRampToValueAtTime(0.22, when + 0.008); g.gain.exponentialRampToValueAtTime(0.0001, when + 0.32); o.connect(g).connect(c.destination); o.start(when); o.stop(when + 0.34); (st.out = st.out || []).push(o); }
+  function halt() { st.play = null; (st.out || []).forEach(function (o) { try { o.stop(); } catch (_) {} }); st.out = []; }
+  function start(what) { halt(); var T = what === 'was' ? notes().map(function (n) { return n[0]; }) : had(); if (!T.length) return; var c = sound(), t0 = c ? c.currentTime + 0.08 : 0; notes().forEach(function (n, i) { ring(n[1], t0 + T[i]); }); st.play = { what: what, T: T, from: null, lit: -1 }; st.at = 0; requestAnimationFrame(tick); show(); }
+  function tick(now) { var p = st.play; if (!p) return; if (p.from == null) p.from = now + 80; st.at = Math.max(0, (now - p.from) / 1000); p.lit = -1; p.T.forEach(function (t, i) { if (st.at >= t && st.at < t + 0.24) p.lit = i; });
+    if (st.at > p.T[p.T.length - 1] + 0.5) { st.play = null; st.at = 0; show(); return; } drawScore(); if (p.what === 'was') drawWheel(); requestAnimationFrame(tick); }
+
+  // ── THE HAND AND THE BUTTONS ──
+  function press(id, v) { Array.prototype.forEach.call($(id).children, function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === String(v))); }); }
+  function show() { $('padbox').hidden = st.tune !== 'own'; drawScore(); drawWheel(); drawSpaces(); drawMany(); drawEvery(); press('segT', st.tune); press('segW', st.keep); press('segK', st.K); press('segR', st.count); ['segK', 'segR'].forEach(function (id) { Array.prototype.forEach.call($(id).children, function (b) { b.disabled = st.keep === 'none'; }); });
+    $('bWas').setAttribute('aria-pressed', String(!!st.play && st.play.what === 'was')); $('bBack').setAttribute('aria-pressed', String(!!st.play && st.play.what === 'back')); }
+  function pick(t) { halt(); st.tune = t; if (t === 'own' && !TUNES.own.length) TUNES.own = TUNES.knock.map(function (n) { return n.slice(); }); st.mine = 0; show(); }
+  $('segT').addEventListener('click', function (e) { if (e.target.dataset.v) pick(e.target.dataset.v); });
+  $('segW').addEventListener('click', function (e) { if (e.target.dataset.v) { halt(); st.keep = e.target.dataset.v; show(); } });
+  $('segK').addEventListener('click', function (e) { if (e.target.dataset.v) { halt(); st.K = +e.target.dataset.v; show(); } });
+  $('segR').addEventListener('click', function (e) { if (e.target.dataset.v) { halt(); st.count = +e.target.dataset.v; show(); } });
+  $('bWas').addEventListener('click', function () { var on = st.play && st.play.what === 'was'; if (on) { halt(); show(); } else start('was'); });
+  $('bBack').addEventListener('click', function () { var on = st.play && st.play.what === 'back'; if (on) { halt(); show(); } else start('back'); });
+  // a tap is a note at the moment it comes. The first after a rest of two seconds and a half begins a new tune, and thirty-two is the most
+  function tap(n, now) { if (st.play) halt(); var N = TUNES.own; if (!st.mine || now - st.mine - (N.length ? N[N.length - 1][0] * 1000 : 0) > 2500 || N.length >= 32) { TUNES.own = N = []; st.mine = now; } N.push([(now - st.mine) / 1000, n]); var c = sound(); if (c) ring(n, c.currentTime); show(); }
+  Array.prototype.forEach.call($('pad').children, function (b) { b.addEventListener('pointerdown', function (e) { e.preventDefault(); b.classList.add('hit'); tap(+b.dataset.n, e.timeStamp || performance.now()); }); ['pointerup', 'pointercancel', 'pointerleave'].forEach(function (k) { b.addEventListener(k, function () { b.classList.remove('hit'); }); });
+    b.addEventListener('keydown', function (e) { if ((e.key === ' ' || e.key === 'Enter') && !e.repeat) { e.preventDefault(); tap(+b.dataset.n, e.timeStamp || performance.now()); } }); });
+  window.addEventListener('keydown', function (e) { if (st.tune === 'own' && !e.repeat && !e.metaKey && !e.ctrlKey && !e.altKey && '12345'.indexOf(e.key) >= 0) tap(+e.key - 1, e.timeStamp || performance.now()); });
+  function level(e) { var m = P.getScreenCTM(), y = (e.clientY - m.f) / m.d; st.gap = Math.max(0.05, Math.min(1.4, (GB - y) / (GB - GT) * TOPS)); halt(); show(); }
+  var held = false; P.addEventListener('pointerdown', function (e) { if (st.keep !== 'none') return; e.preventDefault(); held = true; try { P.setPointerCapture(e.pointerId); } catch (_) {} level(e); });
+  P.addEventListener('pointermove', function (e) { if (held) level(e); }); ['pointerup', 'pointercancel'].forEach(function (k) { P.addEventListener(k, function () { held = false; }); });
+  P.addEventListener('keydown', function (e) { var d = { ArrowUp: 0.02, ArrowDown: -0.02 }[e.key]; if (d && st.keep === 'none') { e.preventDefault(); st.gap = Math.max(0.05, Math.min(1.4, st.gap + d)); halt(); show(); } });
+  $('every').addEventListener('click', function (e) { var m = this.getScreenCTM(), x = (e.clientX - m.e) / m.a, w = this.viewBox.baseVal.width, k = 2 + 63 * (x - 18) / (w - 36), best = KS.reduce(function (a, b) { return Math.abs(b - k) < Math.abs(a - k) ? b : a; }); if (st.keep === 'none') st.keep = 'even'; st.K = best; show(); });
+  window.addEventListener('resize', show);
+  if (TUNES[q.get('tune')]) st.tune = q.get('tune'); if (st.tune === 'own') TUNES.own = TUNES.knock.map(function (n) { return n.slice(); }); if (['none', 'even', 'slow'].indexOf(q.get('keep')) >= 0) st.keep = q.get('keep'); if (KS.indexOf(+q.get('K')) >= 0) st.K = +q.get('K'); if (q.get('rounds') === '0') st.count = 0; show();
+  window.__tune = { state: st, TUNES: TUNES, notes: notes, had: had, kept: kept, back: back, misses: misses, warps: warps, pick: pick, tap: tap, show: show, halt: halt, ROUND: ROUND };
+})();
+</script>
+</body>
+</html>

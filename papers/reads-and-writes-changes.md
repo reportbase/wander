@@ -2142,6 +2142,14 @@ how much a leaning read misses"). §5, "A lean and the next places", has two new
 on the quantization loss points to them. The figures given before for a lean were the quantization loss alone, as they
 said. No premise is moved (`plans/lean-loss.md`).*
 
+*27 December 2026, the same day: three pages for claims that had none (Tom: "the demos are really useful.   let's create
+more for the complicated claims of the paper."). `round-three.html` for §2's "Closing agrees", C2.3;
+`which-way-round.html` for §5's "The orientation is carried, never made" to "What the world gives two reads", C5.10 to
+C5.12; `tune-by-order.html` for §11's "What no record tells about time" and "The spacing given back", C11.4 and C11.14.
+Each passage names its page. "Closing agrees" and C2.3 say as well that on a triangle the lines through the three level
+places meet just where the product of the thumbs is 1, which is Ceva's theorem (section 8 of
+`runs/closing-thumb/check.py`, exact). No premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

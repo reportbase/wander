@@ -59,6 +59,9 @@ concepts of the papers."):
 | A balance tells three members at once, with no size known (§5a, "A plate for three", C5a.11; §2, "The nexus with three") | `plate.html` | yes: a acted on twice as hard; the plate given a weight of its own |
 | The dual vantage knows a circle by its curve, a record of the single vantage's places a ring by its coming home (§6) | `two-vantages.html` | yes: the curve taken away |
 | The swelling, taken out of every place and added all the way round, falls to nothing as K grows and is never nothing (§6) | `all-round.html` | yes: a small K, where the places lap over at the join; one flat look, where no K helps |
+| Three pairs close where the product of their thumbs is 1, and one thumb for all three is 1 (§2, "Closing agrees", C2.3) | `round-three.html` | yes: one pivot for all three, anywhere but the middle. With a pivot each, two of them tell the third |
+| Which way round a read runs is told only between two, by something that is not its own mirror (§5, C5.10 to C5.12, R1770, R1771, R1773) | `which-way-round.html` | yes: a letter that is its own mirror; four places right round |
+| A record tells the order of its acts and nothing of their spacing (§11, C11.4, C11.14, R1788) | `tune-by-order.html` | yes: the wheel taken away; its rounds not counted; the wheel slowing |
 
 ## To make, in the order proposed
 
@@ -584,3 +587,53 @@ page is unchanged; its descriptions say so.
 *What it does not show.* That a hanger, or a read, sets two reads against each other: it is two kept, one from before and one from after. A fault that goes with one of the things wherever it hangs is not told by changing them over, and the page offers none. That from K places the home is told to within one place, which is C2.47's and is not drawn as such.
 
 *Checked.* Against section 11 of `runs/nexus-facts/check.txt`, with one side counting 21/20 times: the tilts before and after and the two together at s = 1, 2, 5 and 20, all twelve the same to a hundredth of a degree, and the mark off leaving 2.79 at each. Against (1 − h²)/2h and s(l² − 1)/(l(1 + s²)) at five values of l and 180 pairs each, to rounding; the hanger in balance at each, to rounding; from the other side nothing left with either fault. The buttons, dragging on the hanger with each fault and changed over, dragging along the pairs, a tap on a phone's screen, the keys, reduced motion, light and dark, and windows of 390 and 320, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 25. Round three scales (`round-three.html`)
+
+27 December. Tom: "the demos are really useful.   let's create more for the complicated claims of the paper." This page and the next two are for claims that had none. The passage is §2's "Closing agrees" (C2.3; R1760, R1761).
+
+**What it shows.** Three scales make the sides of a triangle, a to b, b to c and c to a, each with a pivot of its own. With the pivot x of the way along from the first pile, the two are level where the second is t = x/(1 − x) of the first, so t is that pair's thumb. A pile of a is levelled with b, that b with c, and that c with what a comes back as, the product of the three thumbs. At the corner a the pile that set out is the left half and the one that came back is the right. The line from each corner goes through the pivot across from it, and the three meet in one place just where the product is 1. That is Ceva's theorem, and where one set of three piles keeps all three scales level at once. The stairs beside it go round five times, by shares, so a step is as tall wherever it stands.
+
+**What is taken away.** That the pivots are three. *Each its own* leaves all three free. *Two tell the third* keeps the product at 1 whatever is dragged, and the place where the lines meet goes about. *One for all three* closes in the middle and nowhere else, which is the claim: closing does not make the thumb 1, since 2, 3 and 1/6 close as well, and its being shared does.
+
+**Every case.** Every place for the first two pivots from a fifth to four fifths of the way along, with the third where it is: the darker, the farther a is from coming back the same, and a line where it does. Beside it, one pivot for all three from end to end.
+
+**What is put in.** The scales, that they are level, and that a pile is moved whole from one to the next. That none of a, b and c is preferred is what asks for one thumb, and the page does not show why.
+
+**What it does not show.** That a read goes round, or that anything in the relation space moves. What goes round is a pile, and what is dragged a pivot.
+
+**Checked.** Section 8 of `runs/closing-thumb/check.py`, exact in fractions: 2,000 triples whose product is 1 meet in one place, the place where piles of 1, x and xy balance, and 2,000 whose product is not do not; with one thumb for all three they meet at 1 alone. The page: 1, 1, 1 and 2, 3, 1/6 close, and 2, 3, 1/5, 2, 2, 2 and 1.01 each do not, coming back as 1.2, 8 and 1.030301, as in that check's section 2. Over 4,000 triples that close, the lines miss each other by 10⁻¹³ of the drawing's units at the most, and with the product 1.05 by 2.5 or more, for thumbs up to about twice either way. In 4,000 drags with two telling the third none was left open. The buttons, dragging on the triangle and on both figures of every case, reduced motion, light and dark, and windows of 390 and 320, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 26. Which way round (`which-way-round.html`)
+
+27 December, the same request. The passages are §5's "The orientation is carried, never made", "Where it was given" and "What the world gives two reads" (C5.10, C5.11, C5.12; R1770, R1771, R1773, R1897).
+
+**What it shows.** A letter on a glass door, and two that look at it, each from one face or the other, each with its own way up. Each keeps how much of the letter falls in each of its places right round the middle, home first. The second's record is laid on the first's, turned to where it fits best, once as it was kept and once run the other way round. What does not fit is green. With a letter that is not its own mirror one of the two fits and the other does not, so the two tell whether they are on one face or on opposite faces.
+
+**Two things that change nothing of it.** The second's head turned, which moves its home and not which way its ring runs. And the glass turned with both sent to its other face: the records are then the same as they were, so the eight ways the three can stand go two and two, and nothing kept says which of the two it is. So how the two stand to each other is told, and which way either runs is not.
+
+**What is taken away.** That the letter is not its own mirror. An A or an H fits both ways and tells nothing, at any number of places. Every letter is drawn, those that tell dark: with 8, 12 or 24 places right round they are F, G, J, L, N, P, Q, R, S and Z. With 4 only F, G, J, L, P and R do. The four amounts kept of an N, a Q, an S or a Z are the same in a mirror, so four places are too few to hold how those lean.
+
+**What is put in.** That both look at the one drawing, and that each stands before its middle. The letters are made of straight and round pieces for the page, so that the ones that are their own mirror are so exactly. How much is in a place is kept as an amount, not as a yes or no.
+
+**What it does not show.** Paints that only follow one law, which tell it slowly (the passage's lognormal). Nor a cycle: that no write turns the ring round is said by the head's turning and is not run.
+
+**Checked.** In the page: all 26 letters at 4, 8, 12 and 24 places, the eight ways each. The two of each pair leave the same records, no two pairs do where the letter tells, and what the two records say together is right each time: one face or opposite where the letter tells, and nothing where it does not. Turning the second's head through every place changes none of it. Drawing on the glass, dragging the head round, every button, a click on the eight ways and on the letters, reduced motion, light and dark, and windows of 390 and 320, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 27. A tune by its order (`tune-by-order.html`)
+
+27 December, the same request. The passages are §11's "What no record tells about time" and "The spacing given back, on a synthetic stream" (C11.4, C11.14; R1788).
+
+**What it shows.** A tune as it was, and under it the same tune had back from what was kept, a thread from each note to itself. With the order alone kept every note is right and the tune is not. To lay the notes at all, two things are declared: that they come evenly, and how long each space is. The first is the level all the spaces lie on in the figure beside, and the second is how high it is, which the visitor drags. Both tunes can be heard, and the visitor can tap one.
+
+**The second thing kept.** A hand going round a wheel of K places, and with each note the place it is in and how many rounds it has gone. The tune comes back, each note to the nearest of the wheel's places.
+
+**What is taken away.** The wheel, and the order is left. The count of its rounds: a wait of a round or more is short by a round, one in the knock and two in the bells. Its evenness: a wheel that loses about a seventh of its pace each second brings the tune back quicker and quicker, and nothing kept shows it.
+
+**Every case.** Four spacings of the same notes, of which the order keeps the same row. And every K from 2 to 64: how far off the notes come back by the mean square, on 3,000 notes spaced anyhow, against a round over K√12.
+
+**What is put in.** The notes and their times, the wheel's round (six tenths of a second), and that the first note starts the wheel. Which note it was is kept whole.
+
+**What it does not show.** The clock, which is itself a second thing declared even and given a pace. Nor a law put in, the other way the passage has to get spacing back.
+
+**Checked.** The four spacings leave one row. At K = 2, 4, 8, 16, 32 and 64 the miss is within 1.1% of a round over K√12. In both tunes no note is off by more than half a place at any K the page offers. With the rounds not counted the waits that are lost are lost by one round exactly. The buttons, setting the pace, playing and stopping, tapping a tune with the pads and the keys, reduced motion, light and dark, and windows of 390 and 320, with no errors and nothing off the side. Whether it sounds right was not heard. `npm test` was not run, nor a real phone.

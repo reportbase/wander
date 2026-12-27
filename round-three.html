@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Round three scales</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 2, "Closing agrees",
+   and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --c: #12924b;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --c: #2fbf71; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --c: #2fbf71; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#tri, #every, #all { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; } #tri { touch-action: none; cursor: grab; } #every, #all { touch-action: pan-y; cursor: crosshair; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 10px; } .duo { grid-template-columns: minmax(0, 1fr); gap: 14px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Round three scales</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegM">The three pivots</span><div class="seg" id="segM" role="group" aria-labelledby="lsegM"><button type="button" data-v="own">Each its own</button><button type="button" data-v="told">Two tell the third</button><button type="button" data-v="one">One for all three</button></div></div>
+      <div class="ctl"><span id="lsegP">Set them</span><div class="seg" id="segP" role="group" aria-labelledby="lsegP"><button type="button" data-v="true">True</button><button type="button" data-v="unit">2, 3, 1/6</button><button type="button" data-v="off">A little off</button></div></div>
+      <div class="ctl"><span id="lp">The pivots</span><div class="seg" role="group" aria-labelledby="lp"><button type="button" id="bPlay">Play</button></div></div>
+    </div>
+  </div>
+
+  <div class="duo">
+    <div class="figure"><svg id="tri" viewBox="0 0 360 340" tabindex="0" role="group" aria-label="Three scales make the sides of a triangle, a, b and c at its corners, each scale with a pivot of its own that can be dragged along it. From each corner a line goes through the pivot across from it. The three lines meet in one place, or leave a small triangle between them. At the corner a stands the pile that set out, its left half, and the pile that came round, its right half."></svg></div>
+    <div class="figure"><svg id="stair" viewBox="0 0 360 340" role="img" aria-label="Going round and round. Each step is a pile, a, b, c and a again, as high as how much of it there is. The line across is the pile that set out. If the three close, every a comes back to the line."></svg></div>
+  </div>
+  <div class="figure"><svg id="scales" role="img" aria-label="The three scales one after another, each level: a against b, b against c, and c against what a comes back as. Under the last pile is an outline of the a that set out."></svg></div>
+  <div class="duo">
+    <div class="figure"><svg id="every" viewBox="0 0 360 340" role="img" aria-label="Every way to set the first two pivots, with the third where it is. The darker a square, the farther a is from coming back as it was. The curve is where it does. The gold point is all three in the middle."></svg></div>
+    <div class="figure"><svg id="all" viewBox="0 0 360 340" role="img" aria-label="One pivot for all three, from one end of the scale to the other. The curve is what a comes back as. It crosses the line of coming back the same once only, with the pivot in the middle."></svg></div>
+  </div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // ROUND THREE SCALES (27 Dec 2026, Tom: "the demos are really useful.   let's create more for the complicated claims of the paper."; plans/claim-demos.md, section 25).
+  // The paper's section 2, "Closing agrees" (C2.3, R1760, R1761), and runs/closing-thumb/check.py.
+  // Three pairs, a and b, b and c, c and a, and a thumb for each: how much of the second is level with one of the first. Go round the three and a comes back as the product of the three thumbs.
+  //
+  // THE THING is a scale with its pivot off the middle. With the pivot x of the way along from the first pile, x to 1 - x is the thumb, t = x/(1 - x), and the two are level where the second is t of the first.
+  //   The three scales are the three sides of a triangle. The line from each corner goes through the pivot of the side across from it, and the three lines meet in one place just where t1 t2 t3 = 1 (Ceva 1678).
+  //   That is where one set of three piles keeps all three scales level at once. With every pivot in the middle it is where a = b = c.
+  // What can be taken away: that the pivots are three. Each its own, two of them tell the third, and 2, 3 and 1/6 close as well as 1, 1 and 1: the same three with each told in a unit of its own.
+  //   With one for all three t t t = 1, so the lines meet at t = 1 and nowhere else. Closing by itself does not make the thumb 1. That it is shared does, and that none of a, b and c is preferred.
+  // Put in: the scales, their being level, and that a pile is moved whole from one to the next. How a scale tips is the play's.
+  // Nothing in the relation space moves. What is dragged is a pivot, and what goes round is a pile. A demonstration, never evidence.
+  var $ = function (id) { return document.getElementById(id); }, f1 = function (x) { return x.toFixed(1); }, GOLD = 'var(--nexus, #e8a500)', COL = ['var(--a)', 'var(--b)', 'var(--c)'];
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches, q = new URLSearchParams(location.search);
+  var LO = 0.2, HI = 0.8, MOST = Math.log(4);                                        // a pivot goes no nearer an end than a fifth, so a thumb is from 1/4 to 4
+  // x: where each pivot is, as a part of its scale from the pile that is brought; mode: each its own, two tell the third, one for all three
+  var st = { x: [0.5, 0.5, 0.5], mode: 'own', play: false, t: 0, last: 0, glide: null };
+  function thumb(x) { return x / (1 - x); } function place(t) { return t / (1 + t); } function clamp(x) { return Math.max(LO, Math.min(HI, x)); }
+  function thumbs() { return st.x.map(thumb); }
+  function round() { var t = thumbs(); return t[0] * t[1] * t[2]; }                                     // what one of a comes back as
+  function closes() { return Math.abs(Math.log(round())) < 1e-9; }
+  // set pivot i, and the others as the three are tied
+  function set(i, x) { x = clamp(x); if (Math.abs(x - 0.5) < 0.006) x = 0.5; var X = st.x;
+    if (st.mode === 'one') { X[0] = X[1] = X[2] = x; return; }
+    if (st.mode === 'own') { X[i] = x; return; }
+    // two tell the third: the one after the one held gives way, and where it would go past the end of its scale the one held stops
+    var j = (i + 1) % 3, k = (i + 2) % 3, tk = thumb(X[k]), t = Math.max(0.25 / tk, Math.min(4 / tk, thumb(x))); t = Math.max(0.25, Math.min(4, t)); X[i] = place(t); X[j] = place(1 / (t * tk)); }
+
+  // ── THE TRIANGLE ──
+  var T = $('tri'), P = [[46, 282], [314, 282], [180, 50]];                                            // a, b, c
+  function on(A, B, x) { return [A[0] + (B[0] - A[0]) * x, A[1] + (B[1] - A[1]) * x]; }
+  function meet(A, B, C, E) { var ux = B[0] - A[0], uy = B[1] - A[1], vx = E[0] - C[0], vy = E[1] - C[1], d = ux * vy - uy * vx, s = ((C[0] - A[0]) * vy - (C[1] - A[1]) * vx) / d; return [A[0] + ux * s, A[1] + uy * s]; }
+  function pivots() { return [on(P[0], P[1], st.x[0]), on(P[1], P[2], st.x[1]), on(P[2], P[0], st.x[2])]; }
+  function gap() { var M = pivots(), L = [[P[2], M[0]], [P[0], M[1]], [P[1], M[2]]]; return [0, 1, 2].map(function (i) { var u = L[i], v = L[(i + 1) % 3]; return meet(u[0], u[1], v[0], v[1]); }); }
+  function piles() { var t = thumbs(), v = [1, t[0], t[0] * t[1], round()]; return v; }                       // a, b, c, and a come back
+  function half(x, y, r, side) { return 'M' + f1(x) + ' ' + f1(y - r) + 'A' + f1(r) + ' ' + f1(r) + ' 0 0 ' + (side < 0 ? 0 : 1) + ' ' + f1(x) + ' ' + f1(y + r) + 'Z'; }
+  function drawTri() {
+    var M = pivots(), G = gap(), v = piles(), most = Math.max.apply(null, v), R = 30, r = v.map(function (m) { return Math.max(2.5, R * Math.sqrt(m / most)); }), s = '', i;
+    for (i = 0; i < 3; i++) s += '<path d="M' + P[i].map(f1) + 'L' + P[(i + 1) % 3].map(f1) + '" stroke="var(--line)" stroke-width="5" stroke-linecap="round"/>';
+    [[2, 0], [0, 1], [1, 2]].forEach(function (e) { s += '<path d="M' + P[e[0]].map(f1) + 'L' + M[e[1]].map(f1) + '" stroke="' + COL[e[0]] + '" stroke-width="2.4"/>'; });
+    if (closes()) s += '<circle cx="' + f1(G[0][0]) + '" cy="' + f1(G[0][1]) + '" r="8" fill="' + GOLD + '" stroke="var(--panel)" stroke-width="2.5"/>';
+    else s += '<path d="M' + G.map(function (g) { return g.map(f1); }).join('L') + 'Z" fill="var(--fg)" stroke="var(--fg)" stroke-width="1.5" stroke-linejoin="round"/>';
+    // the piles: at a the one that set out, its left half, and the one that came round, its right half
+    s += '<path d="' + half(P[0][0], P[0][1], r[0], -1) + '" fill="' + COL[0] + '"/><path d="' + half(P[0][0], P[0][1], r[3], 1) + '" fill="' + COL[0] + '" fill-opacity="0.62"/>';
+    for (i = 1; i < 3; i++) s += '<circle cx="' + P[i][0] + '" cy="' + P[i][1] + '" r="' + f1(r[i]) + '" fill="' + COL[i] + '"/>';
+    ['a', 'b', 'c'].forEach(function (n, k) { var y = k === 2 ? P[2][1] - r[2] - 9 : P[k][1] + Math.max(r[k], k ? 0 : r[3]) + 17; s += '<text x="' + P[k][0] + '" y="' + f1(y) + '" text-anchor="middle" style="font:600 16px/1 var(--display)" fill="' + COL[k] + '">' + n + '</text>'; });
+    M.forEach(function (m) { s += '<circle cx="' + f1(m[0]) + '" cy="' + f1(m[1]) + '" r="11" fill="var(--panel)" stroke="var(--fg)" stroke-width="3"/><circle cx="' + f1(m[0]) + '" cy="' + f1(m[1]) + '" r="4.5" fill="' + GOLD + '"/>'; });
+    T.innerHTML = s; }
+
+  // ── THE THREE SCALES, ONE AFTER ANOTHER ──
+  var S = $('scales');
+  function drawScales() { var wide = S.clientWidth >= 560, W = wide ? 832 : 360, H = wide ? 190 : 420, v = piles(), most = Math.max.apply(null, v), R = wide ? 38 : 32, s = '', i;
+    var w = wide ? 184 : 220;
+    for (i = 0; i < 3; i++) { var x0 = wide ? 48 + i * 276 : 70, y = wide ? 118 : 98 + i * 136, px = x0 + w * st.x[i], a = v[i], b = v[i + 1], ra = Math.max(2.5, R * Math.sqrt(a / most)), rb = Math.max(2.5, R * Math.sqrt(b / most));
+      s += '<path d="M' + f1(px) + ' ' + (y + 5) + 'l16 30h-32z" fill="var(--faint)" stroke="var(--fg)" stroke-width="2" stroke-linejoin="round"/><path d="M' + (x0 - 14) + ' ' + y + 'h' + (w + 28) + '" stroke="var(--fg)" stroke-width="6" stroke-linecap="round"/>' +
+        '<path d="M' + f1(x0 + w / 2) + ' ' + (y + 8) + 'v7" stroke="var(--line)" stroke-width="2"/><circle cx="' + f1(px) + '" cy="' + y + '" r="4.5" fill="' + GOLD + '"/>' +
+        '<circle cx="' + x0 + '" cy="' + f1(y - 3 - ra) + '" r="' + f1(ra) + '" fill="' + COL[i] + '"/><circle cx="' + (x0 + w) + '" cy="' + f1(y - 3 - rb) + '" r="' + f1(rb) + '" fill="' + COL[(i + 1) % 3] + '"' + (i === 2 ? ' fill-opacity="0.62"' : '') + '/>';
+      if (i === 2) { var r0 = Math.max(2.5, R * Math.sqrt(v[0] / most)); s += '<circle cx="' + (x0 + w) + '" cy="' + f1(y - 3 - r0) + '" r="' + f1(r0) + '" fill="none" stroke="var(--fg)" stroke-width="2" stroke-dasharray="' + (closes() ? 'none' : '4 4') + '"/>'; } }
+    S.setAttribute('viewBox', '0 0 ' + W + ' ' + H); S.innerHTML = s; }
+
+  // ── ROUND AND ROUND: every step as high as the pile, by shares, so a step is as tall wherever it stands ──
+  var ST = $('stair'), ROUNDS = 5;
+  function drawStair() { var t = thumbs().map(Math.log), n = 3 * ROUNDS + 1, l = 16, w = 328 / n, y0 = 170, at = 0, s = '', i, y, far = 0;
+    for (i = 0; i < n; i++) { far = Math.max(far, Math.abs(at)); at += t[i % 3]; } at = 0; var k = Math.min(150 / (3 * MOST), 150 / (far || 1));
+    for (i = 0; i < n; i++) { y = y0 - k * at; var yy = y; s += '<rect x="' + f1(l + i * w + 1) + '" y="' + f1(Math.min(y0, yy)) + '" width="' + f1(w - 2) + '" height="' + f1(Math.max(1, Math.abs(yy - y0))) + '" fill="' + COL[i % 3] + '" fill-opacity="' + (i % 3 ? 0.34 : 0.5) + '"/>' +
+        '<path d="M' + f1(l + i * w) + ' ' + f1(yy) + 'h' + f1(w) + '" stroke="' + COL[i % 3] + '" stroke-width="' + (i % 3 ? 3 : 6) + '"/>'; at += t[i % 3]; }
+    s += '<path d="M8 ' + y0 + 'H352" stroke="var(--fg)" stroke-width="1.6" stroke-dasharray="5 5"/>'; ST.innerHTML = s; }
+
+  // ── EVERY CASE ──
+  var E = $('every'), A = $('all'), L = 40, B = 300, N = 25;                                               // the square both are drawn in, from L to B across and from B up to L less 20
+  function off(l) { return Math.min(1, Math.abs(l) / (3 * MOST)); }
+  function ink(l) { var o = off(l); return o < 1e-9 ? 0 : 0.08 + 0.72 * Math.sqrt(o); }
+  function xy(x1, x2) { return [L + (B - L + 20) * (x1 - LO) / (HI - LO), B - (B - 20) * (x2 - LO) / (HI - LO)]; }
+  function drawEvery() { var t3 = Math.log(thumb(st.x[2])), s = '', i, j, d = (HI - LO) / N, p = [], w = (B - L + 20) / N, h = (B - 20) / N;
+    for (i = 0; i < N; i++) for (j = 0; j < N; j++) { var x1 = LO + d * (i + 0.5), x2 = LO + d * (j + 0.5), c = xy(x1, x2), o = ink(Math.log(thumb(x1) * thumb(x2)) + t3); if (o) s += '<rect x="' + f1(c[0] - w / 2 + 0.4) + '" y="' + f1(c[1] - h / 2 + 0.4) + '" width="' + f1(w - 0.8) + '" height="' + f1(h - 0.8) + '" fill="var(--fg)" fill-opacity="' + o.toFixed(3) + '"/>'; }
+    for (i = 0; i <= 120; i++) { var u = LO + (HI - LO) * i / 120, v = place(1 / (thumb(u) * Math.exp(t3))); if (v >= LO && v <= HI) p.push(xy(u, v).map(f1)); }
+    if (p.length > 1) s += '<path d="M' + p.join('L') + '" fill="none" stroke="var(--panel)" stroke-width="7"/><path d="M' + p.join('L') + '" fill="none" stroke="var(--fg)" stroke-width="2.6"/>';
+    var m = xy(0.5, 0.5), n = xy(st.x[0], st.x[1]); if (Math.abs(t3) < 1e-9) s += '<circle cx="' + f1(m[0]) + '" cy="' + f1(m[1]) + '" r="6" fill="' + GOLD + '"/>';
+    s += '<circle cx="' + f1(n[0]) + '" cy="' + f1(n[1]) + '" r="8" fill="none" stroke="var(--panel)" stroke-width="6"/><circle cx="' + f1(n[0]) + '" cy="' + f1(n[1]) + '" r="8" fill="none" stroke="var(--fg)" stroke-width="3"/>';
+    s += '<path d="M' + L + ' 324H' + f1(n[0]) + '" stroke="var(--a)" stroke-width="5"/><path d="M' + f1(n[0]) + ' 324H' + (B + 20) + '" stroke="var(--b)" stroke-width="5"/><path d="M20 ' + B + 'V' + f1(n[1]) + '" stroke="var(--b)" stroke-width="5"/><path d="M20 ' + f1(n[1]) + 'V20" stroke="var(--c)" stroke-width="5"/>';
+    E.innerHTML = s; }
+  function drawAll() { var s = '', p = [], i, y = function (l) { return 160 - 140 * l / (3 * MOST); }, x = function (u) { return L + (B - L + 20) * (u - LO) / (HI - LO); }, one = st.mode === 'one', u = st.x[0];
+    for (i = 0; i <= 60; i++) { var v = LO + (HI - LO) * i / 60, l = 3 * Math.log(thumb(v)); p.push([f1(x(v)), f1(y(l))]); if (i < 60) { v += (HI - LO) / 120; l = 3 * Math.log(thumb(v)); s += '<rect x="' + f1(x(v) - 2) + '" y="' + f1(Math.min(160, y(l))) + '" width="4" height="' + f1(Math.abs(y(l) - 160)) + '" fill="var(--a)" fill-opacity="0.3"/>'; } }
+    s += '<path d="M' + p.join('L') + '" fill="none" stroke="var(--a)" stroke-width="3"/><path d="M' + L + ' 160H' + (B + 20) + '" stroke="var(--fg)" stroke-width="1.6" stroke-dasharray="5 5"/><circle cx="' + f1(x(0.5)) + '" cy="160" r="7" fill="' + GOLD + '" stroke="var(--panel)" stroke-width="2"/>';
+    s += '<path d="M' + L + ' 324H' + (B + 20) + '" stroke="var(--line)" stroke-width="5" stroke-linecap="round"/>';
+    if (one) s += '<circle cx="' + f1(x(u)) + '" cy="' + f1(y(3 * Math.log(thumb(u)))) + '" r="8" fill="none" stroke="var(--fg)" stroke-width="3"/>';
+    (one ? [0] : [0, 1, 2]).forEach(function (k) { s += '<circle cx="' + f1(x(st.x[k])) + '" cy="324" r="8" fill="var(--panel)" stroke="var(--fg)" stroke-width="3"/><circle cx="' + f1(x(st.x[k])) + '" cy="324" r="3.4" fill="' + GOLD + '"/>'; });
+    A.innerHTML = s; }
+
+  // ── THE HAND, THE BUTTONS AND THE PLAY ──
+  function press(id, v) { Array.prototype.forEach.call($(id).children, function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === v)); }); }
+  function named() { var t = thumbs(), is = function (a, b, c) { return Math.abs(t[0] - a) + Math.abs(t[1] - b) + Math.abs(t[2] - c) < 1e-6; }; return is(1, 1, 1) ? 'true' : is(2, 3, 1 / 6) ? 'unit' : is(1.2, 1.2, 1.2) ? 'off' : ''; }
+  function show() { drawTri(); drawScales(); drawStair(); drawEvery(); drawAll(); press('segM', st.mode); press('segP', named()); $('bPlay').setAttribute('aria-pressed', String(st.play)); }
+  function halt() { st.play = false; st.glide = null; }
+  function go(X) { if (calm) { st.x = X.slice(); return; } st.glide = { from: st.x.slice(), to: X.slice(), t: 0 }; begin(); }
+  var ticking = false;
+  function begin() { if (!ticking) { ticking = true; st.last = 0; requestAnimationFrame(tick); } }
+  function tick(now) { var dt = st.last ? Math.min(0.05, (now - st.last) / 1000) : 0; st.last = now;
+    if (st.glide) { var g = st.glide; g.t = Math.min(1, g.t + dt / 0.7); var e = g.t * g.t * (3 - 2 * g.t); st.x = g.from.map(function (x, i) { return x + (g.to[i] - x) * e; }); if (g.t >= 1) { st.x = g.to; st.glide = null; } }
+    else if (st.play) { st.t += dt; var w = function (a, p) { return 0.5 + 0.22 * Math.sin(a * st.t + p); };
+      if (st.mode === 'one') set(0, w(0.9, 0)); else if (st.mode === 'own') { st.x = [w(0.7, 0), w(0.53, 2), w(0.41, 4)]; } else { st.x[2] = place(Math.exp(0.7 * Math.sin(0.41 * st.t))); set(0, place(Math.exp(0.6 * Math.sin(0.7 * st.t + 1)))); } }
+    show(); if (st.glide || st.play) requestAnimationFrame(tick); else ticking = false; }
+  function mode(m) { halt(); st.mode = m; if (m === 'told') { var t = thumbs(), k = Math.exp(-Math.log(round()) / 3); go(t.map(function (v) { return place(Math.max(0.25, Math.min(4, v * k))); })); if (calm) settle(); } else if (m === 'one') { var g = Math.exp(Math.log(round()) / 3); if (Math.abs(g - 1) < 1e-9) g = 1.6; g = place(g); go([g, g, g]); } show(); }
+  function settle() { if (st.mode === 'told') set(1, st.x[1]); }                                        // the last one told by the other two, to the last place
+  var SETS = { 'true': [0.5, 0.5, 0.5], unit: [2 / 3, 3 / 4, 1 / 7], off: [6 / 11, 6 / 11, 6 / 11] };
+  function preset(n) { halt(); if (n === 'unit' && st.mode === 'one') st.mode = 'own'; if (n === 'off' && st.mode === 'told') st.mode = 'own'; go(SETS[n]); show(); }
+  $('segM').addEventListener('click', function (e) { if (e.target.dataset.v) mode(e.target.dataset.v); });
+  $('segP').addEventListener('click', function (e) { if (e.target.dataset.v) preset(e.target.dataset.v); });
+  $('bPlay').addEventListener('click', function () { var p = st.play; halt(); st.play = !p; if (st.play) begin(); show(); });
+  function to(svg, e) { var m = svg.getScreenCTM(); return [(e.clientX - m.e) / m.a, (e.clientY - m.f) / m.d]; }
+  function drag(svg, move, soft) { var held = null, wait = null;
+    svg.addEventListener('pointerdown', function (e) { var Q = to(svg, e); wait = soft && e.pointerType === 'touch' ? Q : null; if (!wait) { halt(); held = move(Q, null); show(); } try { svg.setPointerCapture(e.pointerId); } catch (_) {} if (!wait) e.preventDefault(); if (svg.tabIndex >= 0) svg.focus({ preventScroll: true }); });
+    svg.addEventListener('pointermove', function (e) { var Q = to(svg, e); if (wait) { if (Math.abs(Q[0] - wait[0]) > Math.max(6, Math.abs(Q[1] - wait[1]))) { wait = null; halt(); held = move(Q, null); show(); } } else if (held) { held = move(Q, held) || held; show(); } });
+    svg.addEventListener('pointerup', function (e) { if (wait) { halt(); move(to(svg, e), null); } if (wait || held) { wait = held = null; show(); } });
+    svg.addEventListener('pointercancel', function () { if (wait || held) { wait = held = null; show(); } }); }
+  function along(i, Q) { var U = P[i], V = P[(i + 1) % 3], dx = V[0] - U[0], dy = V[1] - U[1]; return ((Q[0] - U[0]) * dx + (Q[1] - U[1]) * dy) / (dx * dx + dy * dy); }
+  drag(T, function (Q, h) { if (!h) { var M = pivots(), best = 0; M.forEach(function (m, i) { if (Math.hypot(m[0] - Q[0], m[1] - Q[1]) < Math.hypot(M[best][0] - Q[0], M[best][1] - Q[1])) best = i; }); if (Math.hypot(M[best][0] - Q[0], M[best][1] - Q[1]) > 46) return null; h = { i: best, d: st.x[best] - along(best, Q) }; st.sel = best; } set(h.i, along(h.i, Q) + h.d); return h; });
+  drag(E, function (Q) { var x1 = LO + (HI - LO) * (Q[0] - L) / (B - L + 20), x2 = LO + (HI - LO) * (B - Q[1]) / (B - 20); if (st.mode === 'one') st.mode = 'own'; if (st.mode === 'told') { set(0, x1); } else { set(0, x1); set(1, x2); } return true; }, true);
+  drag(A, function (Q) { st.mode = 'one'; set(0, LO + (HI - LO) * (Q[0] - L) / (B - L + 20)); return true; }, true);
+  T.addEventListener('keydown', function (e) { var by = { ArrowRight: 0.02, ArrowUp: 0.02, ArrowLeft: -0.02, ArrowDown: -0.02 }[e.key], i = st.sel || 0; if (by) { e.preventDefault(); halt(); set(i, st.x[i] + by); show(); } else if ('abc'.indexOf(e.key) >= 0) st.sel = 'abc'.indexOf(e.key); });
+  window.addEventListener('resize', show);
+  if (['own', 'told', 'one'].indexOf(q.get('mode')) >= 0) st.mode = q.get('mode');
+  if (SETS[q.get('set')]) st.x = SETS[q.get('set')].slice(); else if (st.mode === 'one') st.x = [0.6, 0.6, 0.6]; else if (st.mode === 'told') { st.x = [0.62, 0.45, 0.5]; set(1, 0.45); }
+  show(); if (!calm && q.get('go') !== '0') { st.play = true; begin(); show(); }
+  window.__round = { state: st, set: set, thumbs: thumbs, round: round, closes: closes, gap: gap, piles: piles, mode: mode, preset: preset, halt: halt, show: show, place: place };
+})();
+</script>
+</body>
+</html>

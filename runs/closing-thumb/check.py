@@ -131,3 +131,38 @@ for n in (2, 3, 4, 8, 20):
     u = np.abs(rng.standard_normal(n - 1))
     u /= np.linalg.norm(u)
     print('  ', n, 'facings: toward one place', q(u @ X[1:] / X[0]), ' totalled', q(np.sqrt((X[1:] ** 2).sum(0)) / X[0]))
+
+print('8. ON A TRIANGLE: the line from each corner through the level place of the side across from it')
+CORNER = ((F(0), F(0)), (F(1), F(0)), (F(0), F(1)))
+
+
+def lines(x, y, z):
+    """the three lines, each as the numbers of p X + q Y + r = 0; the level place of a thumb t is t/(1 + t) of the way along"""
+    out = []
+    for i, t in enumerate((x, y, z)):
+        A, B, C = CORNER[i], CORNER[(i + 1) % 3], CORNER[(i + 2) % 3]
+        M = tuple(A[k] + (B[k] - A[k]) * t / (1 + t) for k in (0, 1))
+        out.append((M[1] - C[1], C[0] - M[0], M[0] * C[1] - C[0] * M[1]))
+    return out
+
+
+def together(L):
+    (a, b, c), (d, e, f), (g, h, i) = L
+    return a * (e * i - f * h) - b * (d * i - f * g) + c * (d * h - e * g) == 0
+
+
+for t in ((1, 1, 1), (2, 3, F(1, 6)), (2, 3, F(1, 5)), (F(101, 100),) * 3):
+    print('  ', [str(F(v)) for v in t], 'the three lines meet in one place:', together(lines(*map(F, t))))
+bad = off = 0
+for _ in range(2000):
+    x, y = F(rnd.randint(1, 40), rnd.randint(1, 40)), F(rnd.randint(1, 40), rnd.randint(1, 40))
+    z = 1 / (x * y)
+    L = lines(x, y, z)
+    bad += not together(L)
+    whole = 1 + x + x * y                                # the piles 1, x and x y, each at its corner
+    X, Y = x / whole, x * y / whole
+    off += any(u * X + v * Y + w != 0 for u, v, w in L)
+    bad += together(lines(x, y, z * F(rnd.randint(2, 9))))
+print('   2,000 triples whose product is 1, and as many whose is not: wrong', bad, '; the meeting place not where the piles 1, x and xy balance,', off)
+wrong = sum(together(lines(*(F(n, 60),) * 3)) != (n == 60) for n in range(1, 241))
+print('   one thumb for all three, from 1/60 to 4 by sixtieths: they meet at 1 alone, wrong', wrong)

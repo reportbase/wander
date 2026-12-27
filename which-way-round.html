@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Which way round</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 5, "The orientation is
+   carried, never made" to "What the world gives two reads", and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+.trio { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+#one, #two { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; touch-action: none; } #one { cursor: crosshair; } #two { cursor: grab; } #ways, #abc { cursor: pointer; touch-action: pan-y; -webkit-tap-highlight-color: transparent; }
+.trio svg { max-width: 330px; margin: 0 auto; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 10px; } .trio { gap: 10px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Which way round</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="ls">On the glass</span><div class="seg" id="segS" role="group" aria-labelledby="ls"></div></div>
+    </div>
+    <div class="line">
+      <div class="ctl"><span id="lsegK">Places right round</span><div class="seg" id="segK" role="group" aria-labelledby="lsegK"><button type="button" data-v="4">4</button><button type="button" data-v="8">8</button><button type="button" data-v="12">12</button><button type="button" data-v="24">24</button></div></div>
+      <div class="ctl"><span id="lw">Go round to the other face</span><div class="seg" role="group" aria-labelledby="lw"><button type="button" id="b1">The first</button><button type="button" id="b2">The second</button><button type="button" id="bG">Turn the glass</button></div></div>
+      <div class="ctl"><span id="lp">The second</span><div class="seg" role="group" aria-labelledby="lp"><button type="button" id="bPlay">Turn its head</button></div></div>
+    </div>
+  </div>
+
+  <div class="figure"><svg id="door" viewBox="0 0 832 300" role="img" aria-label="A pane of glass seen from above and a little to one side, with the drawing on it, and the first and the second looking at it, each from one face or the other."></svg></div>
+  <div class="trio">
+    <div class="figure"><svg id="one" viewBox="0 0 260 260" tabindex="0" role="group" aria-label="The glass as the first sees it, with its places right round. Draw on it. Each place holds as much of the drawing as falls in it, and that is all that is kept."></svg></div>
+    <div class="figure"><svg id="two" viewBox="0 0 260 260" tabindex="0" role="group" aria-label="The same glass as the second sees it, from its own face and its own way up. Drag round it to turn its head."></svg></div>
+  </div>
+  <div class="trio">
+    <div class="figure"><svg id="fit" viewBox="0 0 260 260" role="img" aria-label="What the second kept laid on what the first kept, turned to where it lies best. What does not fit is green."></svg></div>
+    <div class="figure"><svg id="mir" viewBox="0 0 260 260" role="img" aria-label="The same with what the second kept run the other way round, turned to where it lies best. What does not fit is green."></svg></div>
+  </div>
+  <div class="figure"><svg id="ways" role="img" aria-label="The eight ways the glass, the first and the second can stand, two and two: each two leave the very same two records, so nothing kept says which of the two it is. The one now is outlined, with its twin."></svg></div>
+  <div class="figure"><svg id="abc" role="img" aria-label="Every letter. Dark ones are not the same in a mirror, and tell whether the two are on one face or on opposite faces. Pale ones are their own mirror, and tell nothing."></svg></div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // WHICH WAY ROUND (27 Dec 2026, Tom: "the demos are really useful.   let's create more for the complicated claims of the paper."; plans/claim-demos.md, section 26).
+  // The paper's section 5, "The orientation is carried, never made", "Where it was given" and "What the world gives two reads" (C5.10, C5.11, C5.12; R1770, R1771, R1773, R1897), and runs/orientation/.
+  // A read's orientation says two things: the way it faces, which place is home, and which way round its ring runs from there. The second is one bit, and it is what this page is of.
+  //
+  // THE THING is a sign on a glass door. Two look at it, each from one face or the other, and each keeps only how much of the drawing falls in each of its places right round the middle, home first.
+  // Turning a head moves home and leaves the ring running as it did. Going round to the other face runs it the other way. So one's record can be laid on the other's by turning alone, where they stand on one face, and only the other way round where they do not.
+  // What tells them so is the drawing. One that is its own mirror, up to a turn, fits both ways, and tells nothing at any K: that is the one part to take away.
+  // Neither record by itself says which face it was kept from. Turn the glass and send both round it, and both records are the same, bit for bit: the eight ways stand two and two.
+  // Put in: which drawing is in view, the same for both, and that each stands before the middle of it. What is drawn is the paint, and how it leans is the world's.
+  // The letters are made of straight pieces here, so that the ones that are their own mirror are so exactly. A demonstration, never evidence.
+  var $ = function (id) { return document.getElementById(id); }, f1 = function (x) { return x.toFixed(1); }, PI = Math.PI;
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches, q = new URLSearchParams(location.search);
+  // the letters, on a square from -1 to 1, up being up. A round part is a run of short pieces about its own middle, the same on both sides of it
+  function arc(cx, cy, rx, ry, from, to, n) { var p = []; for (var i = 0; i <= n; i++) { var t = (from + (to - from) * i / n) * PI / 180; p.push([cx + rx * Math.sin(t), cy + ry * Math.cos(t)]); } return p; }
+  var LET = {
+    A: [[[-0.6, -0.8], [0, 0.8], [0.6, -0.8]], [[-0.36, -0.16], [0.36, -0.16]]],
+    B: [[[-0.45, 0.8], [-0.45, -0.8]], [[-0.45, 0.8], [0.05, 0.8]].concat(arc(0.05, 0.4, 0.4, 0.4, 0, 180, 12)).concat([[-0.45, 0]]), [[-0.45, -0.8], [0.05, -0.8]].concat(arc(0.05, -0.4, 0.4, 0.4, 180, 0, 12)).concat([[-0.45, 0]])],
+    C: [arc(0.1, 0, 0.7, 0.8, 140, 400, 28)],
+    D: [[[-0.5, 0.8], [-0.5, -0.8]], [[-0.5, 0.8]].concat(arc(-0.1, 0, 0.65, 0.8, 0, 180, 20)).concat([[-0.5, -0.8]])],
+    E: [[[0.5, 0.8], [-0.45, 0.8], [-0.45, -0.8], [0.5, -0.8]], [[-0.45, 0], [0.35, 0]]],
+    F: [[[0.5, 0.8], [-0.45, 0.8], [-0.45, -0.8]], [[-0.45, 0.05], [0.35, 0.05]]],
+    G: [arc(0.05, 0, 0.7, 0.8, 40, -250, 28), [[0.71, -0.27], [0.71, -0.05], [0.15, -0.05]]],
+    H: [[[-0.55, 0.8], [-0.55, -0.8]], [[0.55, 0.8], [0.55, -0.8]], [[-0.55, 0], [0.55, 0]]],
+    I: [[[0, 0.8], [0, -0.8]]],
+    J: [[[0.35, 0.8], [0.35, -0.4]].concat(arc(-0.05, -0.4, 0.4, 0.4, 90, 260, 12))],
+    K: [[[-0.5, 0.8], [-0.5, -0.8]], [[0.5, 0.8], [-0.5, 0], [0.5, -0.8]]],
+    L: [[[-0.4, 0.8], [-0.4, -0.8], [0.5, -0.8]]],
+    M: [[[-0.65, -0.8], [-0.65, 0.8], [0, -0.1], [0.65, 0.8], [0.65, -0.8]]],
+    N: [[[-0.55, -0.8], [-0.55, 0.8], [0.55, -0.8], [0.55, 0.8]]],
+    O: [arc(0, 0, 0.7, 0.8, 0, 360, 48)],
+    P: [[[-0.45, -0.8], [-0.45, 0.8], [0.05, 0.8]].concat(arc(0.05, 0.36, 0.44, 0.44, 0, 180, 12)).concat([[-0.45, -0.08]])],
+    Q: [arc(0, 0, 0.7, 0.8, 0, 360, 48), [[0.2, -0.35], [0.7, -0.9]]],
+    R: [[[-0.45, -0.8], [-0.45, 0.8], [0.05, 0.8]].concat(arc(0.05, 0.38, 0.42, 0.42, 0, 180, 12)).concat([[-0.45, -0.04]]), [[0.02, -0.04], [0.5, -0.8]]],
+    S: [arc(0, 0.4, 0.5, 0.4, 65, -180, 18).concat(arc(0, -0.4, 0.5, 0.4, 0, 245, 18))],
+    T: [[[-0.6, 0.8], [0.6, 0.8]], [[0, 0.8], [0, -0.8]]],
+    U: [[[-0.5, 0.8], [-0.5, -0.3]].concat(arc(0, -0.3, 0.5, 0.5, 270, 90, 20)).concat([[0.5, -0.3], [0.5, 0.8]])],
+    V: [[[-0.6, 0.8], [0, -0.8], [0.6, 0.8]]],
+    W: [[[-0.75, 0.8], [-0.4, -0.8], [0, 0.35], [0.4, -0.8], [0.75, 0.8]]],
+    X: [[[-0.55, 0.8], [0.55, -0.8]], [[0.55, 0.8], [-0.55, -0.8]]],
+    Y: [[[-0.55, 0.8], [0, 0], [0.55, 0.8]], [[0, 0], [0, -0.8]]],
+    Z: [[[-0.5, 0.8], [0.5, 0.8], [-0.5, -0.8], [0.5, -0.8]]] };
+  var ABC = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
+  // kind: the letter, or 'own'; n: places right round, twice K; f1, f2: the face each looks from, 1 the front; g: the glass, 1 as it was hung; head: the second's home, in places
+  var st = { kind: 'F', own: [], n: 24, one: 1, two: -1, g: 1, head: 3, play: false, face: [1, -1, 1], last: 0 };
+  function lines() { return st.kind === 'own' ? st.own : LET[st.kind]; }
+
+  // ── WHAT IS KEPT ──
+  // how much of the drawing falls in each of n places right round its middle, as one sees it whose sense is w (1 as drawn, -1 from the other face) and whose home is h places on.
+  // Every piece is cut finely, the same from both of its ends, so that a drawing and its mirror are cut alike
+  function ring(L, n, w, h) { var out = [], i; for (i = 0; i < n; i++) out.push(0);
+    L.forEach(function (p) { for (var k = 1; k < p.length; k++) { var a = p[k - 1], b = p[k], len = Math.hypot(b[0] - a[0], b[1] - a[1]), m = Math.max(2, Math.ceil(len / 0.004 - 1e-6)); m += m % 2;
+      for (var j = 0; j < m; j++) { var u = (j + 0.5) / m, x = w * (a[0] + (b[0] - a[0]) * u), y = a[1] + (b[1] - a[1]) * u; if (Math.abs(x) + Math.abs(y) < 1e-9) continue;   // the middle itself is in no direction
+        var t = Math.atan2(x, y) / (2 * PI) * n, e = Math.round(t), c = len / m;
+        // a piece on an edge between two places is half in each
+        if (Math.abs(t - e) < 1e-7) { out[((e % n) + n) % n] += c / 2; out[(((e - 1) % n) + n) % n] += c / 2; } else { var s = Math.floor(t); out[((s % n) + n) % n] += c; } } } });
+    var r = []; for (i = 0; i < n; i++) r.push(out[(((i + h) % n) + n) % n]); return r; }
+  function sees(who) { return ring(lines(), st.n, (who === 1 ? st.one : st.two) * st.g, who === 1 ? 0 : st.head); }
+  function other(r) { return r.map(function (_, i) { return r[r.length - 1 - i]; }); }                    // the same record run the other way round
+  function best(a, b) { var n = a.length, sum = a.reduce(function (s, x) { return s + x; }, 0), top = null; for (var h = 0; h < n; h++) { var d = 0; for (var i = 0; i < n; i++) d += Math.abs(a[i] - b[(i + h) % n]); if (!top || d < top.d - 1e-12) top = { h: h, d: d }; }
+    top.off = sum ? top.d / (2 * sum) : 0; top.r = a.map(function (_, i) { return b[(i + top.h) % n]; }); return top; }
+  function fits(m) { return m.off < 1e-6; }
+  // what the two records say together: 1 one face, -1 opposite faces, 0 nothing told, null where neither way fits (it never does not)
+  function told() { var a = sees(1), b = sees(2), s = fits(best(a, b)), m = fits(best(a, other(b))); return s && m ? 0 : s ? 1 : m ? -1 : null; }
+  function tells(L, n) { var a = ring(L, n, 1, 0); return !fits(best(a, ring(L, n, -1, 0))); }
+
+  // ── A RING, DRAWN: a petal a place, as long as what it holds ──
+  var C = 130, R0 = 58, R1 = 120;
+  function petal(i, n, r0, r1) { var a = 2 * PI * i / n, b = 2 * PI * (i + 1) / n, big = b - a > PI ? 1 : 0, p = function (r, t) { return f1(C + r * Math.sin(t)) + ' ' + f1(C - r * Math.cos(t)); }; return 'M' + p(r0, a) + 'L' + p(r1, a) + 'A' + f1(r1) + ' ' + f1(r1) + ' 0 ' + big + ' 1 ' + p(r1, b) + 'L' + p(r0, b) + 'A' + f1(r0) + ' ' + f1(r0) + ' 0 ' + big + ' 0 ' + p(r0, a) + 'Z'; }
+  function long(v, top) { return R0 + (R1 - R0 - 4) * Math.sqrt(top ? v / top : 0); }
+  function petals(r, top, fill, more) { return r.map(function (v, i) { return v > 1e-9 ? '<path d="' + petal(i, r.length, R0, long(v, top)) + '" fill="' + fill + '"' + (more || '') + '/>' : ''; }).join(''); }
+  function rim(n) { var s = '<circle cx="' + C + '" cy="' + C + '" r="' + R0 + '" fill="none" stroke="var(--line)" stroke-width="1.6"/>'; for (var i = 0; i < n; i++) { var t = 2 * PI * i / n; s += '<path d="M' + f1(C + R0 * Math.sin(t)) + ' ' + f1(C - R0 * Math.cos(t)) + 'L' + f1(C + (R1 - 2) * Math.sin(t)) + ' ' + f1(C - (R1 - 2) * Math.cos(t)) + '" stroke="var(--hair)" stroke-width="1"/>'; } return s; }
+  function homeMark() { return '<path d="M' + C + ' ' + (C - R0 + 3) + 'l7 13h-14z" fill="var(--fg)"/>'; }
+  function draw(L, k, turn, w) { return L.map(function (p) { return '<path d="M' + p.map(function (v) { var x = w * v[0], y = v[1], c = Math.cos(turn), s = Math.sin(turn); return f1(C + k * (x * c - y * s)) + ' ' + f1(C - k * (x * s + y * c)); }).join('L') + '" fill="none" stroke="var(--fg)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>'; }).join(''); }
+  function drawRings() { var a = sees(1), b = sees(2), top = Math.max.apply(null, a) || 1, n = st.n, turn = 2 * PI * st.head / n;
+    $('one').innerHTML = rim(n) + petals(a, top, 'var(--fg)', ' fill-opacity="0.72"') + homeMark() + draw(lines(), 40, 0, st.one * st.g);
+    $('two').innerHTML = rim(n) + petals(b, top, 'var(--fg)', ' fill-opacity="0.72"') + homeMark() + draw(lines(), 40, turn, st.two * st.g);
+    [['fit', best(a, b), 1], ['mir', best(a, other(b)), -1]].forEach(function (m) { var r = m[1].r, s = rim(n), i, ok = fits(m[1]);
+      for (i = 0; i < n; i++) { var lo = long(Math.min(a[i], r[i]), top), hi = long(Math.max(a[i], r[i]), top); if (Math.min(a[i], r[i]) > 1e-9) s += '<path d="' + petal(i, n, R0, lo) + '" fill="var(--fg)" fill-opacity="' + (ok ? 0.85 : 0.26) + '"/>'; if (hi - lo > 0.05) s += '<path d="' + petal(i, n, lo, hi) + '" fill="var(--over)"/>'; }
+      // which way round the second is laid: an arrow round the middle, the one way or the other
+      var w = m[2]; s += '<path d="M' + f1(C - w * 26) + ' ' + (C + 15) + 'A30 30 0 1 ' + (w > 0 ? 1 : 0) + ' ' + f1(C + w * 26) + ' ' + (C + 15) + '" fill="none" stroke="var(--fg)" stroke-width="5" stroke-linecap="round"/><path d="M' + f1(C + w * 26) + ' ' + (C + 31) + 'l' + f1(-w * 13) + ' -16h' + f1(w * 24) + 'z" fill="var(--fg)"/>';
+      if (ok) s += '<circle cx="' + C + '" cy="' + C + '" r="9" fill="var(--fg)"/>'; $(m[0]).innerHTML = s; $(m[0]).parentNode.style.borderColor = ok ? 'var(--fg)' : ''; }); }
+
+  // ── THE DOOR: the pane from a little to one side, the first and the second on its faces ──
+  function box(x, y, name, face, c) { var d = face; return '<g transform="translate(' + f1(x) + ' ' + y + ')"><path d="M' + f1(-20 * d) + ' -13h' + f1(26 * d) + 'v26h' + f1(-26 * d) + 'zM' + f1(6 * d) + ' -7l' + f1(12 * d) + ' -7v28l' + f1(-12 * d) + ' -7z" fill="' + c + '" stroke="' + c + '" stroke-width="4" stroke-linejoin="round"/><path d="M-6 17l-13 40M0 17v42M4 17l13 40" stroke="' + c + '" stroke-width="3.4" stroke-linecap="round"/><text x="0" y="-26" text-anchor="middle" style="font:600 16px/1 var(--display)" fill="' + c + '">' + name + '</text></g>'; }
+  function drawDoor() { var s = '', X = 416, Y = 150, sx = 62, sy = -26, hgt = 104, f = st.face, g = f[2];
+    // the pane runs from near left to far right; a point u across and v up it
+    var at = function (u, v) { return [X + sx * u, Y + sy * u - hgt * v]; }, pane = 'M' + [at(-1.05, -1.05), at(1.05, -1.05), at(1.05, 1.05), at(-1.05, 1.05)].map(function (p) { return p.map(f1); }).join('L') + 'Z';
+    var who = [1, 2].map(function (k) { var d = f[k - 1]; return { d: d, k: k, x: X - d * 235 + (k === 1 ? -d * 34 : d * 34), y: k === 1 ? 176 : 118 }; });
+    // their lines of sight end at the middle of the glass
+    who.forEach(function (o) { s += '<path d="M' + f1(o.x + 26 * (o.d < 0 ? -1 : 1)) + ' ' + o.y + 'L' + X + ' ' + Y + '" stroke="var(--line)" stroke-width="1.6" stroke-dasharray="4 6"/>'; });
+    s += '<path d="' + pane + '" fill="var(--faint)" fill-opacity="0.75" stroke="var(--line)" stroke-width="3" stroke-linejoin="round"/>';
+    s += lines().map(function (p) { return '<path d="M' + p.map(function (v) { return at(g * v[0] * 0.82, v[1] * 0.82).map(f1); }).join('L') + '" fill="none" stroke="var(--fg)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>'; }).join('');
+    who.forEach(function (o) { s += box(o.x, o.y, o.k, Math.abs(o.d) < 0.12 ? 0.12 * (o.d < 0 ? -1 : 1) : o.d, o.k === 1 ? 'var(--fg)' : 'var(--line)'); });
+    $('door').setAttribute('viewBox', $('door').clientWidth < 560 ? '112 0 608 300' : '0 0 832 300'); $('door').innerHTML = s; }
+
+  // ── EVERY WAY THE THREE CAN STAND, two and two ──
+  var W = $('ways'), WG = {}, ALL = [];
+  // each two of the list: the sense each sees with, one * g and two * g, is the same for both
+  [[1, 1], [1, -1], [-1, 1], [-1, -1]].forEach(function (w) { [1, -1].forEach(function (g) { ALL.push([w[0] * g, w[1] * g, g]); }); });
+  function drawWays() { var wide = W.clientWidth >= 560, w = wide ? 832 : 360, cols = wide ? 4 : 2, pw = w / cols, ph = 118, s = ''; WG = { cols: cols, pw: pw, ph: ph };
+    for (var t = 0; t < 4; t++) { var x = pw * (t % cols), y = ph * Math.floor(t / cols), now = [0, 1].some(function (k) { var a = ALL[2 * t + k]; return a[0] === st.one && a[1] === st.two && a[2] === st.g; });
+      s += '<rect x="' + f1(x + 5) + '" y="' + (y + 5) + '" width="' + f1(pw - 10) + '" height="' + (ph - 10) + '" rx="10" fill="var(--faint)" fill-opacity="' + (now ? 1 : 0.35) + '"/>';
+      for (var k = 0; k < 2; k++) { var a = ALL[2 * t + k], cx = x + pw * (wide ? 0.27 + 0.46 * k : 0.25 + 0.5 * k), cy = y + ph / 2, me = a[0] === st.one && a[1] === st.two && a[2] === st.g;
+        s += '<g opacity="' + (now ? 1 : 0.55) + '"><path d="M' + f1(cx) + ' ' + (cy - 34) + 'v68" stroke="var(--fg)" stroke-width="3.4" stroke-linecap="round"/><path d="M' + f1(cx) + ' ' + (cy - 32) + 'l' + (a[2] > 0 ? 13 : -13) + ' 8l' + (a[2] > 0 ? -13 : 13) + ' 8z" fill="var(--fg)"/>';
+        [[a[0], -4, 'var(--fg)', 1], [a[1], 22, 'var(--line)', 2]].forEach(function (o) { var X = cx - o[0] * (wide ? 27 : 22); s += '<path d="M' + f1(X + o[0] * 13) + ' ' + (cy + o[1]) + 'l' + (-o[0] * 13) + ' -9v18z" fill="' + o[2] + '"/><text x="' + f1(X - o[0] * 10) + '" y="' + (cy + o[1] + 5) + '" text-anchor="middle" style="font:600 13px/1 var(--display)" fill="' + o[2] + '">' + o[3] + '</text>'; });
+        s += '</g>'; if (me) s += '<rect x="' + f1(cx - pw * (wide ? 0.215 : 0.235)) + '" y="' + (cy - 46) + '" width="' + f1(pw * (wide ? 0.43 : 0.47)) + '" height="92" rx="8" fill="none" stroke="var(--fg)" stroke-width="2.6"/>'; } }
+    W.setAttribute('viewBox', '0 0 ' + w + ' ' + (ph * 4 / cols)); W.innerHTML = s; }
+
+  // ── EVERY LETTER ──
+  var Z = $('abc'), ZG = {}, TOLD = {};
+  function letterTells(k) { var id = k + st.n; if (!(id in TOLD)) TOLD[id] = tells(LET[k], st.n); return TOLD[id]; }
+  function drawAbc() { var wide = Z.clientWidth >= 560, w = wide ? 832 : 360, cols = wide ? 13 : 7, p = w / cols, s = ''; ZG = { cols: cols, p: p };
+    ABC.forEach(function (k, i) { var x = p * (i % cols), y = p * Math.floor(i / cols), t = letterTells(k), r = (p - 6) / 2, cx = x + p / 2, cy = y + p / 2;
+      s += '<rect x="' + f1(x + 3) + '" y="' + f1(y + 3) + '" width="' + f1(p - 6) + '" height="' + f1(p - 6) + '" rx="8" fill="' + (t ? 'var(--on)' : 'var(--faint)') + '"' + '/>' + (k === st.kind ? '<rect x="' + f1(x + 1.5) + '" y="' + f1(y + 1.5) + '" width="' + f1(p - 3) + '" height="' + f1(p - 3) + '" rx="9.5" fill="none" stroke="var(--fg)" stroke-width="3"/><rect x="' + f1(x + 4) + '" y="' + f1(y + 4) + '" width="' + f1(p - 8) + '" height="' + f1(p - 8) + '" rx="7" fill="none" stroke="var(--panel)" stroke-width="2"/>' : '');
+      s += LET[k].map(function (l) { return '<path d="M' + l.map(function (v) { return f1(cx + v[0] * r * 0.62) + ' ' + f1(cy - v[1] * r * 0.62); }).join('L') + '" fill="none" stroke="' + (t ? 'var(--on-fg)' : 'var(--muted)') + '" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>'; }).join(''); });
+    Z.setAttribute('viewBox', '0 0 ' + w + ' ' + f1(p * Math.ceil(26 / cols))); Z.innerHTML = s; }
+
+  // ── THE HAND, THE BUTTONS AND THE PLAY ──
+  function press(id, v) { Array.prototype.forEach.call($(id).children, function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === String(v))); }); }
+  function show() { drawDoor(); drawRings(); drawWays(); drawAbc(); press('segS', st.kind); press('segK', st.n); $('b1').setAttribute('aria-pressed', String(st.one < 0)); $('b2').setAttribute('aria-pressed', String(st.two < 0)); $('bG').setAttribute('aria-pressed', String(st.g < 0)); $('bPlay').setAttribute('aria-pressed', String(st.play)); }
+  var ticking = false;
+  function begin() { if (calm) { st.face = [st.one, st.two, st.g]; return; } if (!ticking) { ticking = true; st.last = 0; requestAnimationFrame(tick); } }
+  function tick(now) { var dt = st.last ? Math.min(0.05, (now - st.last) / 1000) : 0, busy = false, to = [st.one, st.two, st.g]; st.last = now;
+    st.face = st.face.map(function (f, i) { var d = to[i] - f; if (Math.abs(d) < 1e-6) return to[i]; busy = true; var s = Math.sign(d) * dt * 3.2; return Math.abs(s) >= Math.abs(d) ? to[i] : f + s; });
+    if (st.play) { st.wait = (st.wait || 0) + dt; if (st.wait > 0.35 * 24 / st.n) { st.wait = 0; st.head = (st.head + 1) % st.n; show(); } busy = true; }
+    drawDoor(); if (busy) requestAnimationFrame(tick); else ticking = false; }
+  $('segS').innerHTML = ['F', 'R', 'A', 'H'].map(function (k) { return '<button type="button" data-v="' + k + '">' + k + '</button>'; }).join('') + '<button type="button" data-v="own">Yours</button><button type="button" id="bClear">Clear</button>';
+  $('segS').addEventListener('click', function (e) { if (e.target.id === 'bClear') { st.kind = 'own'; st.own = []; } else if (e.target.dataset.v) { if (e.target.dataset.v === 'own' && !st.own.length) st.own = LET[st.kind === 'own' ? 'F' : st.kind].map(function (p) { return p.slice(); }); st.kind = e.target.dataset.v; } show(); });
+  $('segK').addEventListener('click', function (e) { var v = +e.target.dataset.v; if (v) { st.head = Math.round(st.head * v / st.n) % v; st.n = v; show(); } });
+  $('b1').addEventListener('click', function () { st.one = -st.one; begin(); show(); });
+  $('b2').addEventListener('click', function () { st.two = -st.two; begin(); show(); });
+  $('bG').addEventListener('click', function () { st.g = -st.g; begin(); show(); });
+  $('bPlay').addEventListener('click', function () { if (calm) { st.head = (st.head + 1) % st.n; show(); return; } st.play = !st.play; begin(); show(); });
+  function to(svg, e) { var m = svg.getScreenCTM(); return [(e.clientX - m.e) / m.a, (e.clientY - m.f) / m.d]; }
+  // drawn on the first's glass, as the first sees it: the first line drawn clears a letter
+  var pen = null, O = $('one'), U = $('two'), hold = null;
+  function spot(e) { var P = to(O, e), w = st.one * st.g, x = (P[0] - C) / 40, y = (C - P[1]) / 40, r = Math.hypot(x, y); if (r > 1.35) { x *= 1.35 / r; y *= 1.35 / r; } return [w * x, y]; }
+  O.addEventListener('pointerdown', function (e) { e.preventDefault(); try { O.setPointerCapture(e.pointerId); } catch (_) {} if (st.kind !== 'own') { st.kind = 'own'; st.own = []; } pen = [spot(e)]; st.own.push(pen); });
+  O.addEventListener('pointermove', function (e) { if (!pen) return; var p = spot(e), l = pen[pen.length - 1]; if (Math.hypot(p[0] - l[0], p[1] - l[1]) > 0.04) { pen.push(p); show(); } });
+  ['pointerup', 'pointercancel'].forEach(function (k) { O.addEventListener(k, function () { if (pen && pen.length < 2) st.own.pop(); pen = null; show(); }); });
+  U.addEventListener('pointerdown', function (e) { e.preventDefault(); st.play = false; try { U.setPointerCapture(e.pointerId); } catch (_) {} var P = to(U, e); hold = { a: Math.atan2(P[0] - C, C - P[1]), h: st.head, d: 0 }; });
+  U.addEventListener('pointermove', function (e) { if (!hold) return; var P = to(U, e), a = Math.atan2(P[0] - C, C - P[1]), d = a - hold.a; d -= 2 * PI * Math.round(d / (2 * PI)); hold.d += d; hold.a = a; st.head = (((hold.h - Math.round(hold.d / (2 * PI) * st.n)) % st.n) + st.n) % st.n; show(); });
+  ['pointerup', 'pointercancel'].forEach(function (k) { U.addEventListener(k, function () { hold = null; }); });
+  U.addEventListener('keydown', function (e) { var d = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1 }[e.key]; if (d) { e.preventDefault(); st.play = false; st.head = (st.head + d + st.n) % st.n; show(); } });
+  W.addEventListener('click', function (e) { var P = to(W, e), t = Math.floor(P[0] / WG.pw) + WG.cols * Math.floor(P[1] / WG.ph), k = (P[0] % WG.pw) > WG.pw / 2 ? 1 : 0, a = ALL[2 * t + k]; if (a) { st.one = a[0]; st.two = a[1]; st.g = a[2]; begin(); show(); } });
+  Z.addEventListener('click', function (e) { var P = to(Z, e), k = ABC[Math.floor(P[0] / ZG.p) + ZG.cols * Math.floor(P[1] / ZG.p)]; if (k) { st.kind = k; show(); } });
+  window.addEventListener('resize', show);
+  if (LET[q.get('on')]) st.kind = q.get('on'); if ([4, 8, 12, 24].indexOf(+q.get('n')) >= 0) { st.n = +q.get('n'); st.head = 1; } if (q.get('two') === '1') st.two = 1; st.face = [st.one, st.two, st.g];
+  show(); if (!calm && q.get('go') !== '0') { st.play = true; begin(); show(); }
+  window.__way = { state: st, ring: ring, sees: sees, best: best, other: other, fits: fits, told: told, tells: tells, LET: LET, ALL: ALL, show: show };
+})();
+</script>
+</body>
+</html>
