@@ -2318,6 +2318,12 @@ gives its case at K = 2, a star in a quarter of the sky, and two things more: up
 in, more slowly, and how far off the places are when the order of the questions is lost. C10.5 has one more check,
 `runs/sharing-k/star.py`. No ruling is made and no premise is moved.*
 
+*27 December 2026, and after that: a pointer on the first page (Tom, asked whether to add a pointer to the new section
+2 passage beside "without a gap": "yes, add the pointer"). The first of the two things now sends the reader from
+"without a gap" to §2, "Why there should be no gap" (R1921). The clause itself stays put in: "A surface" and
+Salzmann's theorems use it, and the reason in §2 starts from "any place can be home" and uses places at every K, which
+the page has only after them. So the reason cannot stand in the clause's place there.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

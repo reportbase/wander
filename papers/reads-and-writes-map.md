@@ -10,7 +10,7 @@ is used is in `papers/reads-and-writes-state.md`; the claims, by kind and check,
 | --- | --- | --- | --- |
 | 1–6 | **Reads and Writes** | 2 | 0 |
 | 7–35 | For the reader | 0 | 3 |
-| 36–258 | The model on one page | 13 | 72 |
+| 36–258 | The model on one page | 13 | 73 |
 | 259–313 | Opening | 5 | 22 |
 | 314–315 | **Part I. Relation space** | 0 | 0 |
 | 316–504 | 1. Relation a and relation b | 20 | 52 |
@@ -54,7 +54,7 @@ Each bold head, and each italic head under it, with what it cites and, in bracke
 
 ### The model on one page (line 36)
 
-- 50: Put in for the read — R1702, R1739, R1742, R1817, R1819, R1826, R1829, R1830, R1837, R1840, R1844, R1850 — [C0.4]
+- 50: Put in for the read — R1702, R1739, R1742, R1817, R1819, R1826, R1829, R1830, R1837, R1840, R1844, R1850, R1921 — [C0.4]
 - 69: Said of a pair alone,
 - 73: What follows for the read — R1695, R1704, R1705, R1736, R1739, R1761, R1804, R1819, R1821, R1824, R1826, R1827, R1828, R1829, R1830, R1838, R1844
 - 113: Put in for the write — R1746, R1783, R1831, R1836, R1847, R1854, R1857, R1862, R1863, R1898, R1903, R1910
@@ -1161,7 +1161,7 @@ read again.
 - R1918: 1209 (2, Why these things are worth putting in); 1219 (2, One sentence for most of it); 7342 (Closing, Open questions)
 - R1919: 4661 (10, What sets the place across); 4859 (11, What no record tells); 7342 (Closing, Open questions)
 - R1920: 5310 (13, A pull)
-- R1921: 1286 (2, Why there should be no gap)
+- R1921: 50 (The model on one page, Put in for the read); 1286 (2, Why there should be no gap)
 - R1922: 4859 (11, What no record tells)
 
 ## Runs the paper cites
