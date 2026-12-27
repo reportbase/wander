@@ -2188,6 +2188,12 @@ said there and in C10.10, with an exact check, `runs/rgc/two-orders.py`: 246,016
 *27 December 2026, the same day: the first page's paragraph on an answer that leans says what running away is said of,
 the mean of the squares over many runs (Tom: "yes, add the sentence to the first page"). No premise is moved.*
 
+*27 December 2026, the same day: the first page's paragraph on an answer that leans is shorter, about 245 words for
+350, in three paragraphs (Tom: "yes, put the shorter version on the first page"). Left to §5 are the figures for one
+line and for quarter turns, the one step that serves where K stays at 2, and that the steps have to shrink more slowly
+than by halves for a thing that holds still; the first page's table keeps all of these but the quarter turns. No
+premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

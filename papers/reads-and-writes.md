@@ -183,21 +183,19 @@ is the thing's, or two shares, which have no size, stand in its place at some co
 thing is on the same side again, and shrinks by the other when it is not (§5, "What could fit the step"; R1852). That
 is for a place kept for certain.
 
-*An answer may lean*, the place a thing is in being kept only more often than any other (§5, "An answer that leans";
-R1848, R1893). Nothing said of the read asks how sharply a place is kept, so long as the lean is alike at every place.
-What a lean does to the third clause hangs on whether it has a width of its own or goes with the places (§5, "A lean
-and the next places"). If it has a width of its own, the places stop narrowing when they are about as wide as the
-lean, and home still cannot run away. If it goes with the places, the place next door being kept as often however
-narrow they are, the clause still serves while that is in up to about half the reads, and past that home can run away.
-That is on one line. Where the line turns there is less room: about two reads in five by quarter turns, and one in
-twelve where the lines may lie anyhow. By places half as wide as the step, any chance of it is taken (R1912). What a
-leaning read misses is the quantization loss and the lean's own part together, and by places as wide as home's last
-step home cannot run away, on any line, while the lean's part is the smaller (R1914). Running away is said of the mean
-of the squares over many runs: just past the limit most runs still close in, and a few go far. Some leans no narrowing
-mends. Where K stays at 2, and a read tells only which side of home a thing is on, one step as large as the spread of
-the thing's moves still serves, and for a thing that holds still the steps have to shrink more slowly than by halves.
-Sharpness is a limit. It is wanted only where every read of a thing that holds still is to leave all its bits, and by
-the stretch (the next paragraph). An answer that leans tells such a thing without end as well, more slowly.
+*An answer may lean*, the place a thing is in being kept only more often than any other (§5, "An answer that leans"
+and "A lean and the next places"; R1848, R1893). Nothing said of the read asks how sharply a place is kept, so long as
+the lean is alike at every place. A read then misses the quantization loss and the lean's own part together (R1914).
+
+For the write it matters which kind of lean it is. One with a width of its own only stops the places narrowing, and
+home cannot run away. One that goes with the places keeps the place next door as often however narrow they are, and by
+it home can run away. By places as wide as the step it cannot, on any line, while the lean's part is the smaller,
+which is next door in under one read of twelve; on one line, or by quarter turns, there is more room. By places half
+as wide any chance of next door is taken (R1912). Some leans no narrowing mends.
+
+Running away is said of the mean of the squares over many runs: just past the limit most runs still close in, and a
+few go far. A sharp answer is wanted only where every read of a thing that holds still is to leave all its bits, and
+by the stretch (the next paragraph). Without one such a thing is still told without end, more slowly.
 
 *The stretch in place of the step.* The last kept place can be laid over the whole again, the *handover*, and each
 read then leaves log₂ K bits. The places before it can be dropped. This needs a stretch, which no move is, and of a
