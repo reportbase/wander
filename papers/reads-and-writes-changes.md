@@ -1973,3 +1973,9 @@ the crossings and what is left over, and the world's state is its writes provisi
 imply each other" stands after the section's guides, and three things told twice are told once. Claims C5.10, C5.12,
 C5.22, C5.31, C5.32, C5.35, C5.39, C5.49, C5.52, C5.56, C5.57, C5.67, C5.72, C5.76 and C5.77 are changed and C5.81 is
 new. No premise is moved.*
+
+*27 December 2026, and after that: the first page's example is K at the first count that keeps the write's third
+clause, its places as wide as home's last step, and no longer places half as wide (Tom: "yes, record the ruling and
+put it on the first page"; R1898; `plans/first-count.md`). §5 has "As wide as the step" first, with a ceiling for its
+loss, and "Half the last step" after it as the narrower case; what home misses after a jump is given by both. New
+claim C5.82, new check `runs/first-count/check.py`; C5.46 and C5.66 are changed. No premise is moved.*

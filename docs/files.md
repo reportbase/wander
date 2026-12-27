@@ -260,6 +260,12 @@ Beside it the p − 1 steps in one ring: two strides have to end half way round,
 **`count-facings.html`, kept reads tell the count** (R1807, on R1764, R1808, R1817). Six reads of one thing, a dial each, dark where a read could still fall given the reads kept. With n facings n − 1 dials can be put where you like, and then the rest are told; a thing of 20 is never told in six. Inside, the members, which no read has, and a way of packaging them: package them another way and no dial moves. Below, every count against none to five
 reads kept, a staircase. To take away: that the reads are kept (only the last), and a large K. The homes were picked among 240 draws so that no two of the six reads are nearly one; "Elsewhere" takes them as they come. Params `n` (2 to 6, 20), `K` (2 to 64), `kept` (0 to 6), `reads=last`, `homes`, `go=0`; hook `window.__count`.
 
+*`follow.html`, as wide as the step (27 Dec 2026, R1898).* The page opens with the next places as wide as home's last
+step, as the first page now has it, and half as wide is the second choice. K is the least whole number that is large
+enough and not the nearest, so the figure of seventeen widths breaks at twice the step, where the paper's line is, and
+not from 1.625 on. `swing.html` keeps its places half as wide, the narrower case, by which K comes to about the reads
+in a crossing.
+
 *`follow.html`, the write broken (25 Dec 2026, Tom, asked whether to build it next: "yes").* The second of the five in `plans/claim-demos.md`, for the third thing put in, whose clause is that the
 next read's places are no wider than the step home has just taken (R1862). The page had the half alone. Now the places can be half as wide as that step, as wide, or twice as wide. As wide still closes in, more slowly.
 At twice K never grows again, and home goes to and fro by half a place about a thing that never moves. Under the rings a figure tries seventeen widths at once, from a quarter of the step to two and a quarter, over 24 reads of the thing
@@ -550,7 +556,7 @@ page's example can be K at the first count that keeps the third clause, its plac
 places half as wide. It can: it is what R1871 and R1876 already say K is, a still thing's steps are then the halvings the
 quantization loss is made of, and a moving thing's loss is about a tenth and not a forty-fifth. A new exact ceiling at the
 step itself: by small moves of mean zero, none told by the ones before, home's mean square step is at most 6 times the
-moves' and the loss at most half. Offered, not ruled; the paper is not changed.
+moves' and the loss at most half. Ruled the same day (R1898) and on the first page, with §5, C5.82 and `follow.html`.
 
 *`plans/any-part.md`, `runs/any-part/check.py` (25 Dec 2026, Tom: "Work it out").* Whether the next read's places have
 to be a fixed part of home's last step. They do not: any part, another at every read, if none is over one line under 2,

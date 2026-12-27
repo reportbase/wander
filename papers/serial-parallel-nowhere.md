@@ -10644,6 +10644,20 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1898** (27 Dec 2026; Tom, of the wording drafted in `plans/first-count.md`: "yes, record the ruling and put
+  it on the first page"). **The first page's example is K at the first count that keeps the write's third clause,
+  so its places are as wide as the step home has just taken. That is what K is, where home's last step says what
+  is small enough. A thing that holds still is then told by one bit a read, K doubles, and home's steps are the
+  halvings the quantization loss is made of. For one that moves the loss is about a tenth of what the move takes.
+  A larger K keeps the clause too, loses less and leaves more.** Changes the example of R1857 and R1860, whose
+  numbers by the half stand in §5; on R1862, R1871 and R1876. Found when the paper was re-read: it said that
+  nothing picks the half, and also that K is the first count at which the fisheye next to home is small enough,
+  which asks for half as many places. "Small enough" has to mean "no more than" the step's own, not "below" it.
+  New with it is a ceiling, exact: by moves small beside the ring, of mean zero and none told by the ones before,
+  home's mean square step is at most 6 times the moves', so the loss at most half (`runs/first-count/check.py`);
+  not searched for. The price is a loss four to five times as large as by the half, and home up to a third of a
+  move's mean square off, not a fifteenth, where a few moves are much larger than the rest. No premise moves. No
+  new number (R1698).
 - **R1897** (27 Dec 2026; Tom, of the wording offered, asked whether to make the 35 repairs to section 5 and record
   both wordings: "yes"). **A read's orientation says two things. One is the direction faced, which place is home, and
   a write moves that. The other is which way round the ring runs from there. That is one bit, and nothing in a cycle
@@ -14389,6 +14403,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **R1898 recorded** (27 Dec 2026; Tom: "yes, record the ruling and put it on the first page";
+  `plans/first-count.md`). *Reads and Writes*: the first page's numbers are by K at the first count, its places as
+  wide as home's last step; §5 has "As wide as the step" before "Half the last step", and a ceiling for its loss.
+  C5.82 new, C5.46 and C5.66 changed; both rules files; the state page; essays 66 and 67; `follow.html`, which
+  opens so and takes K as the least whole number that is large enough. No premise moves; no new number.
 - **R1896 and R1897 recorded, and §5's 35 repairs made** (27 Dec 2026; Tom, asked whether to make them and record both
   wordings: "yes"; `plans/section-5-cold-4.md`). *Reads and Writes* §5: the next read is taken in one of three ways,
   and a read's orientation says two things. Sixteen sentences have the condition they had lost, among them K as the

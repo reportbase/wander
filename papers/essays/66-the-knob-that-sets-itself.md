@@ -1,10 +1,10 @@
 # The knob that sets itself: what following a thing taught
 
 *The sixty-sixth of a series of essays on what can be known from where one stands. Draft, 25 December 2026 (Tom:
-"Write an essay on what you learned"). The page is `follow.html`; the ruling it puts to use is R1854. Later that day
-the paper's first page and the page itself went to places half as wide as the step (R1857); this was written by the
-ratio 1, and its figures are by that. The pieces are known and there is no new number (R1698). It can be read alone,
-though it follows essays 64 and 65.*
+"Write an essay on what you learned"). The page is `follow.html`; the ruling it puts to use is R1854. It is written by
+places as wide as the step. For two days the paper's first page and the page itself had places half as wide (R1857),
+and since 27 December they are as wide again (R1898). The pieces are known and there is no new number (R1698). It can
+be read alone, though it follows essays 64 and 65.*
 
 ## Two knobs
 
@@ -61,8 +61,8 @@ The cure that comes to mind is to make home the middle of a place, so that it co
 be kept in home's own place, the step would be nothing, and the next places would be as wide as nothing. The rule lives
 on being a little off. It cannot stand on a thing and go on telling where it is.
 
-A ruling made later the same day (R1857) makes the places half as wide as the step. Home still leaves, by a quarter
-and not a half, and the third comes down to a fifteenth. It does not come to nothing at any ratio.
+With places half as wide as the step (R1857) home still leaves, by a quarter and not a half, and the third comes down
+to a fifteenth. It does not come to nothing at any ratio.
 
 ## The other ring
 
