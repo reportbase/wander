@@ -917,6 +917,14 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*`plans/physics-cold-5.md`, `runs/physics-cold/fifth.py` (27 Dec 2026, Tom, asked whether to read it next: "yes"; no
+ruling):* the fifth part of the cold reading of *Reads and Writes in Physics*, its §6.4.2, read geometry reading gravity
+and the two densities. Forty-nine repairs, with drafts for seven passages. The script's twenty-one parts work out what
+the points rest on; part 19 is the one to know, that the term for the delay of arrival in the two-body equations is the
+harmonic coordinates' own, so the pulsar's 17.8σ is against leaving it out and not against sums taken at one moment, as
+TWB read it. Checked: the arithmetic by the script, the three measured papers' figures in the papers. Not checked: the
+page numbers of the classical sources. Nothing in the paper is changed.
+
 *The physics paper's §6.4.1 repaired (27 Dec 2026, Tom, asked whether to make the repairs and record the wording for a
 sheet's pull: "yes"; R1908).* `papers/reads-and-writes-physics.md`: the opening of §6.4 and §6.4.1 are written anew with
 all forty-one. That a pull is not a look has a paragraph of its own and is told there only; the read–write cycle, the

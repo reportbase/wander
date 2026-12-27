@@ -1,0 +1,98 @@
+
+1. WHERE TWO PULLS CANCEL: rho = sqrt(mu) IS OF THE ONE PLACE BETWEEN TWO POINT MASSES AT REST
+    masses 4 : 1, a unit apart. On the line between, the pulls 9.000000 and 9.000000, distances' ratio 2.0000 = root of 4
+    outside, where the distances' ratio is 2 as well: 1.0000 and 1.0000, the same way, so they add
+
+2. A BALL'S RADIUS FROM PULL STRENGTHS: ONE INSIDE AND ONE OUTSIDE; TWO INSIDE GIVE ONLY THE DISTANCES' RATIO
+    radius 1.0: at 0.3 and 0.6 inside, ratio 2.0000; at 3 and 6 outside, ratio 4.0000; 0.6 inside against 3 outside, ratio 5.4000
+    radius 2.0: at 0.3 and 0.6 inside, ratio 2.0000; at 3 and 6 outside, ratio 4.0000; 0.6 inside against 3 outside, ratio 0.6750
+
+3. ONE PULL'S STRENGTH GIVES GM ONLY WITH A DISTANCE; IN STEPS IT GIVES GM/step^2
+    the Earth: g = 9.8203 m/s^2 at R = 6371 km gives GM = 3.9860e+14; with R put twice as large, 1.5944e+15
+
+4. TWO IMAGES: A POINT LENS'S PRODUCT IS -1 AT EVERY PLACE; AN ISOTHERMAL SPHERE'S IS NOT, AND PAST ITS RING IT HAS ONE IMAGE
+    source 0.2 off: point lens 1.1050, -0.9050, product -1.0000, brightness ratio over (distances' ratio)^2 1.000000; isothermal 1.20, -0.80, product -0.96, mean distance 1.00
+    source 0.7 off: point lens 1.4095, -0.7095, product -1.0000, brightness ratio over (distances' ratio)^2 1.000000; isothermal 1.70, -0.30, product -0.51, mean distance 1.00
+    source 1.5 off: point lens 2.0000, -0.5000, product -1.0000, brightness ratio over (distances' ratio)^2 1.000000; isothermal 2.50, one image only
+
+5. THE POINT LENS'S DELAY: ITS EXTRA PATH 1/2 (q - 1/q) IS NEVER LESS THAN ITS SHAPIRO PART ln q; AN ISOTHERMAL SPHERE'S IS ALL THE SECOND
+    q = 1.0: path 0.0000, Shapiro 0.0000, together 0.0000
+    q = 1.2: path 0.1833, Shapiro 0.1823, together 0.3657
+    q = 2.0: path 0.7500, Shapiro 0.6931, together 1.4431
+    q = 5.0: path 2.4000, Shapiro 1.6094, together 4.0094
+    isothermal, images at beta + 1 and beta - 1: difference of paths 0, of potentials 2*beta
+
+6. THE RATIO THAT SAYS HOW FAR A SLOW MOTION'S LOOK AND PULL PART
+    an even motion: v/c and (v/c)^2, no acceleration in it; an accelerating mass: a r/c^2. All are ratios with no unit.
+    larger lengths alone (times kept): v/c x k, a r/c^2 x k^2; lengths and times together: v/c x 1, a r/c^2 x 1
+
+7. THE ROCK, SEEN FROM STRAIGHT ABOVE: y/ydot = t/2 ONLY FROM THE PLACE IT WAS LET GO; AND IT IS GOING AWAY
+    vantage 0.0 m above the hand: distance over its rate at 0.2 s and 0.4 s: 0.100, 0.200 s   (t/2)
+    vantage 0.5 m above the hand: distance over its rate at 0.2 s and 0.4 s: 0.355, 0.327 s   (g and the height are in it)
+    vantage 1.6 m above the hand: distance over its rate at 0.2 s and 0.4 s: 0.915, 0.608 s   (g and the height are in it)
+    a thing going away has no contact to come: y/ydot is how long ago it would have left at the pace it has now
+
+8. THE READS SUMMED FOR NEWTON'S PULL, AND THE SUM THAT GIVES THE FIELD T/|x - x'|: NOT THE SAME WAY
+    columns times directions: 0.465421, Newton's M/D^2 = 0.465421
+    columns alone, summed the same way with no direction: 0.476289; it is neither M/D^2 nor M/D = 1.396263
+    each length of a column weighed by its distance: 1.396263 = M/D
+
+9. THE FLUX OF A PULL IS INWARD: OUTWARD IT IS -4 pi M, AND THE DIVERGENCE -4 pi rho
+    a ball of radius 1 and density 1: -4 pi M = -52.638, TOY's -52.640 +- 0.077; 'its flux is 4 pi times the mass inside' has the other sign
+
+10. THE 6 pi OF THE ADVANCE: THREE TIMES M/p OF A TURN, THE TURN 2 pi
+    M/p = 2.662482e-08; 3 M/p of a turn x 2 pi = 5.018660e-07 rad an orbit, 42.98'' a century
+    with beta = -1/4: x 17/12 = 60.89''; beta's room: 0.53 of its errors, beta = -1/4 16025
+    -|grad U|^2/(8 pi) as mass adds M^2/(4 r^2) (check 0); g_00 = -1 + 2U + M^2/(2r^2), so -2 beta = 1/2; beta = 1 needs -M^2/r^2, four times it the other way
+
+11. CASSINI, AND THE DOUBLE PULSAR
+    gamma = 1: 0.91 errors off; gamma = 0: 4.348e+04; gamma = -1: 8.696e+04
+    eta = 0.249702; advance 16.8994 deg/yr by these masses; x (1 - 8 eta/3) = 5.65, x (1 + eta/6) = 17.60
+    decay to leading order -1.247810e-12; measured -1.247782e-12: 0.99998 of it; of general relativity's with its next orders, -1.247827e-12: 0.999964
+
+12. HOW MANY FACES A SPIN-1 AND A SPIN-2 FACE NEED: A SET THAT IS A SPHERICAL 2- AND 4-DESIGN
+    a pair            spin 1/2 0.0e+00   spin 1 7.5e-01   spin 2 2.2e+00   spin 3 3.4e+00
+    three in a plane  spin 1/2 5.9e-16   spin 1 3.7e-01   spin 2 1.4e+00   spin 3 2.2e+00
+    four in a plane   spin 1/2 3.3e-16   spin 1 3.7e-01   spin 2 1.1e+00   spin 3 1.7e+00
+    tetrahedron       spin 1/2 4.4e-16   spin 1 6.7e-16   spin 2 5.5e-01   spin 3 1.3e+00
+    octahedron        spin 1/2 3.0e-16   spin 1 5.6e-16   spin 2 6.9e-02   spin 3 4.0e-01
+    cube              spin 1/2 4.4e-16   spin 1 6.7e-16   spin 2 4.6e-02   spin 3 2.7e-01
+    icosahedron       spin 1/2 5.9e-16   spin 1 4.4e-16   spin 2 1.1e-15   spin 3 5.2e-03
+    every set here is balanced; spin 1 needs four or more, the tetrahedron the fewest; spin 2 twelve or more, the icosahedron the fewest
+
+13. THE SPIN'S ENERGY: 5.04e-3 eV IS THE PART TO EACH SIDE; TURNED ROUND, IT COSTS TWICE THAT
+    a face's weight 1/2 (1 + cos), its mean set to Newton's: -mc^2 Phi (1 + cos), from 0 to twice; toward against away 1.008e-02 eV (electron, Sun), 1.31 eV (nucleon, Earth, 0.65 to each side)
+    orders excluded: 19.2 (the Sun), 20.5 (the Earth), 20.9 (the galactic centre)
+
+14. WHAT THE TABLE'S FIRST COLUMN MIXES: ONE READ'S FIGURES AND ONE VANTAGE'S
+    one read's density 1/(1 + s^2): total 1.570796 = pi/2, half of it by s = 1: 0.5000
+    one vantage's, (1 + s^2 + s2^2)^(-3/2): total 6.283185 = 2 pi, half of it by distance 1: 0.2929, by sqrt 3: 0.5000
+
+15. HOW A PULL MOVES WHEN THE WORLD IS MADE k TIMES LARGER: x k AT ONE DENSITY, x 1/k^2 WITH THE MASSES KEPT
+    k = 2: at one density 2.0000, masses kept 0.2500
+    k = 3: at one density 3.0000, masses kept 0.1111
+
+16. WHAT A BENT RAY SHOWS: THE PULL ACROSS IT, SUMMED ALL ALONG IT, AND TWICE THAT; A PLUMB LINE'S IS AT ONE PLACE
+    a point mass at distance b: the pull across, summed along the whole ray, 2.0000 M/b; within b of the nearest point 0.707 of it; the bend is twice the sum, 4M/b
+    a column alike all round the line of sight: only what lies inside bends the ray. Not alike round it:
+    a whole ring of radius 2, the ray at 0.5: -0.0000; half of that ring: +0.3119 (of its mass, in units of 1/r)
+
+17. A CAUCHY READING A CAUCHY: THE THREE MISSES ARE ONE MADE CASE'S, NOT SIZES OF THE RULE
+    depth 0.25: the median of the painted pulls against the pull at the reader: off by 93%
+    depth 1.0: the median of the painted pulls against the pull at the reader: off by 50%
+    depth 4.0: the median of the painted pulls against the pull at the reader: off by 21%
+
+18. A MASS AT REST FOR THE MOMENT AND SPEEDING UP: WHERE ITS LIGHT, A CHARGE'S PULL AND ITS GRAVITY POINT, FROM ITS PLACE NOW
+    30 degrees off the motion's line: the look 0.5000, a charge's pull 0.5000, gravity 3.5002, all in a T^2 from its place now; gravity past its light's place by 3.0002
+    90 degrees off the motion's line: the look 0.5000, a charge's pull 0.5000, gravity 3.5000, all in a T^2 from its place now; gravity past its light's place by 3.0000
+
+19. THE TERM FOR THE DELAY OF ARRIVAL BELONGS TO THE COORDINATES: THE SAME PULL WITH EVERY SUM TAKEN AT ONE MOMENT
+    harmonic (with the delay's term) less standard (every sum at one moment, g_0j = -(7/2)V - W/2): greatest difference in the pull 0, in fractions, at three made places
+    so leaving the term out of the harmonic form is no form of general relativity, and that is what 17.8 errors refuse
+
+20. CRC'S TWO OTHER MISSES, FROM THE RUN'S OWN PRINTED PULLS: THE LARGEST PART, AS THE RUN HAS IT, AND THE WHOLE
+    a mass between: largest part off by 0.8151 of the pull; |R - g|/|g|, as the plan said it, 0.9970
+    a mass above: largest part off by 0.9598 of the pull; |R - g|/|g|, as the plan said it, 1.0912
+
+21. A MASS AT REST: THE SUM IS THE SAME FOR ALL THREE PAINTS, AND THE RULE FROM SUM TO METRIC IS WHAT DIFFERS
+    four times the sum: 4M/r in 00 and nothing else; the trace put back: h_00 = 2*M/r, h_11 = 2*M/r
