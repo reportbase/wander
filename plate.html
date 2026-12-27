@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A plate for three</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages; gold marks where the three are level. The page carries no text: the account
+   is the paper's (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --c: #12924b;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: flex-end; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl > span { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: 1.25fr 1fr; gap: 22px; }
+@media (max-width: 760px) { .duo { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 640px) { h1 { font-size: 25px; } .figure { padding: 10px; } }
+.figure svg { display: block; width: 100%; height: auto; }
+.range { width: 190px; max-width: 100%; height: 34px; margin: 0; accent-color: var(--on); }
+.sliders { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px 20px; }
+.sliders .range { width: 100%; }
+.stack { display: grid; gap: 22px; grid-template-rows: 1fr auto; min-width: 0; }
+.stack > .figure, .duo > .figure { display: grid; align-items: center; }
+#ball { touch-action: pan-y; cursor: grab; } #ball:active { cursor: grabbing; }
+#flat { touch-action: none; cursor: crosshair; }
+#cases g { cursor: pointer; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>A plate for three</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="ctl"><span id="lw">Weights</span><div class="seg" role="group" aria-labelledby="lw"><button type="button" id="bEven">All equal</button><button type="button" id="bPlay">Let them vary</button></div></div>
+    <div class="ctl"><span id="lt">All three times</span><div class="seg" id="segT" role="group" aria-labelledby="lt"></div></div>
+    <div class="ctl"><span id="lq">What acts on them</span><div class="seg" id="segP" role="group" aria-labelledby="lq"></div></div>
+    <div class="ctl"><span id="lh">The plate</span><div class="seg" id="segH" role="group" aria-labelledby="lh"></div></div>
+  </div>
+  <div class="sliders">
+    <div class="ctl"><span id="la" style="text-transform:none">a</span><input class="range" id="a" type="range" min="1" max="9" step="0.05" value="2" aria-labelledby="la" style="accent-color:var(--a)"></div>
+    <div class="ctl"><span id="lb" style="text-transform:none">b</span><input class="range" id="b" type="range" min="1" max="9" step="0.05" value="6" aria-labelledby="lb" style="accent-color:var(--b)"></div>
+    <div class="ctl"><span id="lc" style="text-transform:none">c</span><input class="range" id="c" type="range" min="1" max="9" step="0.05" value="4" aria-labelledby="lc" style="accent-color:var(--c)"></div>
+  </div>
+
+  <div class="duo">
+    <div class="figure"><svg id="ball" role="img"></svg></div>
+    <div class="stack">
+      <div class="figure"><svg id="flat" role="img" aria-label="The same plate laid flat, cut into three from the place it touches the ball: the piece across from each corner is that one's share. The gold mark is where the three are level, with the place on each side where that side's two are level, and the dark line is the way the plate has rolled. Press anywhere on it for the three that balance there"></svg></div>
+      <div class="figure"><svg id="bar" role="img" aria-label="One bar cut in two places, a in blue, b in red and c in green, as the plate is cut now. The gold marks are where the cuts stand when the plate is at rest where the three are level"></svg></div>
+    </div>
+  </div>
+  <div class="figure"><svg id="cases" role="img" aria-label="Twenty-eight plates, one for every way to share nine among the three in whole parts, each rolled from its middle. A plate that comes to rest on its gold mark has told its three"></svg></div>
+</main>
+
+<script src="divider.js"></script>
+<script>
+(function () {
+  'use strict';
+  // A PLATE FOR THREE (Tom, 27 Dec 2026: "Build plate demo"; Reads and Writes, section 5a, "A plate for three").  What a plank
+  // on a log does for two members (plank.html), a plate on a ball does for three.  a, b and c stand on the corners of a
+  // three-cornered plate, the plate lies on a round ball, and it touches the ball at one place.  Where the weight is it goes
+  // down, the plate rolls, and it comes to rest where it tips no way.  That place on the plate is the shares of a, b and c,
+  // at any size.  Nobody moves it there and no step is chosen.
+  //
+  // THE ROLLING.  Lengths are in the plate's middle to its corner.  R is the ball's radius, e the plate's own axes as they
+  // stand (two along it and the third, n, square to it), c the place on the plate that touches, w how it turns.  The ball
+  // stands still and the plate does not slip, so what touches is at rest: a load at u on the plate, r = u - c from there,
+  // goes at w x r, and the place that touches goes over the plate at V = R w x n.  About that place, over the loads m,
+  //   sum m r x (w' x r) = - sum m r x (w x (w x r) - w x V) - sum m r x (g up),  less a friction, K w.
+  // It rests where the loads' middle is plumb with the place that touches.  Both lie in the plate, so there they are one
+  // place, the shares.  Every term has the loads once, so all three ten times as large is the same motion.
+  // (runs/nexus-facts/check.py for the rest and that it is stable; with K = 0 the energy here holds as the steps get finer.)
+  var R = 1.5, G = 8, K = 11, DT = 1 / 240, H3 = Math.sqrt(3) / 2;
+  var CORNER = [[-H3, -0.5], [H3, -0.5], [0, 1]], INK = ['var(--a)', 'var(--b)', 'var(--c)'], NAME = ['a', 'b', 'c'];
+  // ── TWO PARTS TO TAKE AWAY.  What acts on the three acts on all alike: let it act twice as hard on a, and the plate rests as
+  // surely, at the shares of 2a, b and c, off the gold and at any size.  And the plate weighs nothing: give it a weight of its
+  // own, HEAVY, and it rests nearer its middle than the three are, less so when they are ten times as large, so the size is in
+  // what it tells.  A flat three-cornered plate is, to its rolling, a third of its weight on the middle of each side (exact).
+  var MID = [[H3 / 2, 0.25], [-H3 / 2, 0.25], [0, -0.5]], HEAVY = 9;
+  var state = { m: [2, 6, 4], times: 1, acts: 1, heavy: false, vary: false, t: 0, yaw: -0.25, lift: 0.88 };
+  var $ = function (id) { return document.getElementById(id); }, f1 = function (x) { return x.toFixed(1); };
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function cross(p, q) { return [p[1] * q[2] - p[2] * q[1], p[2] * q[0] - p[0] * q[2], p[0] * q[1] - p[1] * q[0]]; }
+  function dot(p, q) { return p[0] * q[0] + p[1] * q[1] + p[2] * q[2]; }
+  function sum(p, q, k) { return [p[0] + k * q[0], p[1] + k * q[1], p[2] + k * q[2]]; }
+  function unit(p) { var l = Math.sqrt(dot(p, p)); return [p[0] / l, p[1] / l, p[2] / l]; }
+  function body() { return { c: [0, 0], w: [0, 0, 0], e: [[1, 0, 0], [0, 1, 0], [0, 0, 1]] }; }
+  // each load: where on the plate, how much there is to move, and how much is pulled on
+  function loads(m) { var o = m.map(function (v, i) { v *= state.times; return [CORNER[i], v, i === 0 ? v * state.acts : v]; });
+    if (state.heavy) MID.forEach(function (u) { o.push([u, HEAVY / 3, HEAVY / 3]); }); return o; }
+  function step(q, list, dt, k) {
+    var e = q.e, n = e[2], w = q.w, wV = cross(w, cross(w, n)).map(function (v) { return R * v; }), I = [0, 0, 0, 0, 0, 0], T = [0, 0, 0];
+    list.forEach(function (l) { var r = sum(sum([0, 0, 0], e[0], l[0][0] - q.c[0]), e[1], l[0][1] - q.c[1]), m = l[1], s = dot(r, r), v = cross(w, cross(w, r));
+      I[0] += m * (s - r[0] * r[0]); I[1] += m * (s - r[1] * r[1]); I[2] += m * (s - r[2] * r[2]); I[3] -= m * r[0] * r[1]; I[4] -= m * r[0] * r[2]; I[5] -= m * r[1] * r[2];
+      T = sum(T, cross(r, [-m * (v[0] - wV[0]), -m * (v[1] - wV[1]), -m * (v[2] - wV[2]) - l[2] * G]), 1); });
+    var A = [I[0], I[3], I[4]], B = [I[3], I[1], I[5]], C = [I[4], I[5], I[2]], BC = cross(B, C), CA = cross(C, A), AB = cross(A, B), d = dot(A, BC);
+    w = q.w = w.map(function (v, i) { return v + dt * ((BC[i] * T[0] + CA[i] * T[1] + AB[i] * T[2]) / d - k * v); });
+    var V = cross(w, n), g = Math.sqrt(dot(w, w));
+    q.c = [q.c[0] + R * dt * dot(V, e[0]), q.c[1] + R * dt * dot(V, e[1])];
+    if (g > 1e-12) { var u = unit(w), cs = Math.cos(g * dt), sn = Math.sin(g * dt), t = e.map(function (v) { return sum(sum([cs * v[0], cs * v[1], cs * v[2]], cross(u, v), sn), u, dot(u, v) * (1 - cs)); });
+      n = unit(t[2]); var x = unit(sum(t[0], n, -dot(t[0], n))); q.e = [x, cross(n, x), n]; }
+    // it is caught at the edge if it would roll off
+    var p = shares(q.c), least = Math.min.apply(0, p); if (least < 0.01) { p = p.map(function (v) { return Math.max(0.01, v); }); var all = p[0] + p[1] + p[2]; q.c = place(p.map(function (v) { return v / all; })); q.w = [0, 0, 0]; } }
+  // a place on the plate as the three pieces it cuts the plate into, each a part of the whole; and the place of three shares
+  function shares(c) { return CORNER.map(function (u) { return 1 / 3 + 2 / 3 * (u[0] * c[0] + u[1] * c[1]); }); }
+  function place(p) { return [0, 1].map(function (k) { return p[0] * CORNER[0][k] + p[1] * CORNER[1][k] + p[2] * CORNER[2][k]; }); }
+  // where the three are level, which is the gold's; and where it comes to rest, the same place while no part is taken away
+  function level(m) { var s = m[0] + m[1] + m[2]; return place([m[0] / s, m[1] / s, m[2] / s]); }
+  function rest(m) { var M = 0, x = 0, y = 0; loads(m).forEach(function (l) { M += l[2]; x += l[2] * l[0][0]; y += l[2] * l[0][1]; }); return [x / M, y / M]; }
+  function still(q, m) { var z = rest(m); return Math.hypot(q.c[0] - z[0], q.c[1] - z[1]) < 4e-4 && dot(q.w, q.w) < 1e-6; }
+
+  var one = body(), past = [], many = [];
+  for (var i = 7; i >= 1; i--) for (var j = 8 - i; j >= 1; j--) many.push({ m: [i, j, 9 - i - j], q: body() });
+
+  // ── WHAT IS DRAWN.  The plate is cut into three from the place that touches, and the piece across from a corner is that
+  // one's share: all the plate is one, and a + b + c = 1.  So the three colours are never mixed, as no page's two are. ──
+  function pieces(P, c) { return [0, 1, 2].map(function (k) { return '<path d="M' + P(c) + 'L' + P(CORNER[(k + 1) % 3]) + 'L' + P(CORNER[(k + 2) % 3]) + 'Z" fill="' + INK[k] + '" stroke="' + INK[k] + '" stroke-width="0.6"/>'; }).join(''); }
+  function touch(x, y, r) { return '<circle cx="' + f1(x) + '" cy="' + f1(y) + '" r="' + r + '" fill="var(--panel)" stroke="var(--fg)" stroke-width="' + (r > 4 ? 3 : 1.6) + '"/>'; }
+  var W = 700, H = 690, S = 188;
+  function ball() {
+    var cy = Math.cos(state.yaw), sy = Math.sin(state.yaw), up = Math.sin(state.lift), fl = Math.cos(state.lift), o = [], ox = W / 2, oy = H - 8 - S * R;
+    var see = function (p) { var x = cy * p[0] - sy * p[1], y = sy * p[0] + cy * p[1]; return [ox + S * x, oy - S * (up * y + fl * p[2])]; };
+    var toward = function (p) { return fl * -(sy * p[0] + cy * p[1]) + up * p[2]; };
+    var q = one, n = q.e[2], at = function (u, h) { return see(sum(sum(sum([0, 0, 0], n, R + (h || 0)), q.e[0], u[0] - q.c[0]), q.e[1], u[1] - q.c[1])); };
+    var P = function (u) { var p = at(u, 0.035); return f1(p[0]) + ' ' + f1(p[1]); }, Q = function (u) { var p = at(u, 0); return f1(p[0]) + ' ' + f1(p[1]); };
+    // the ball, with rings and spokes about its top to show how far down it the plate has rolled
+    o.push('<circle cx="' + ox + '" cy="' + f1(oy) + '" r="' + f1(S * R) + '" fill="var(--faint)" stroke="var(--line)" stroke-width="2"/>');
+    var line = function (f) { var d = '', on = false; for (var i = 0; i <= 72; i++) { var p = f(i / 72), v = toward(p) > 0; if (v) { var s = see(p); d += (on ? 'L' : 'M') + f1(s[0]) + ' ' + f1(s[1]); } on = v; } return d; };
+    var net = ''; [0.3, 0.6, 0.9, 1.2].forEach(function (t) { net += line(function (k) { var g = 2 * Math.PI * k; return [R * Math.sin(t) * Math.cos(g), R * Math.sin(t) * Math.sin(g), R * Math.cos(t)]; }); });
+    for (var g = 0; g < 12; g++) net += line(function (k) { var t = 1.5 * k; return [R * Math.sin(t) * Math.cos(g * Math.PI / 6), R * Math.sin(t) * Math.sin(g * Math.PI / 6), R * Math.cos(t)]; });
+    o.push('<path d="' + net + '" fill="none" stroke="var(--hair)" stroke-width="1.5"/>');
+    var edge = 'M' + CORNER.map(Q).join('L') + 'Z';
+    o.push('<path d="' + edge + '" fill="var(--line)" stroke="var(--line)" stroke-width="5" stroke-linejoin="round"/>', pieces(P, q.c));
+    // where the three are level, and where the plate touches, each on the plate
+    var z = at(level(state.m), 0.035), t = at(q.c, 0.035);
+    o.push('<path d="' + [0, 1, 2].map(function (k) { return 'M' + P(q.c) + 'L' + P(CORNER[k]); }).join('') + '" stroke="var(--panel)" stroke-width="2.5"/>');
+    o.push(DIVIDER.nexus(z[0], z[1], 15), touch(t[0], t[1], 7));
+    // the three on their corners, the farthest first, each as large as there is of it, with how hard what acts acts on one of each
+    [0, 1, 2].map(function (k) { return [k, at(CORNER[k])]; }).sort(function (p, r) { return p[1][1] - r[1][1]; }).forEach(function (d) {
+      var r = 11 * Math.cbrt(state.m[d[0]] * state.times), l = 24 * (d[0] === 0 ? state.acts : 1), x = d[1][0], y = d[1][1];
+      o.push('<path d="M' + f1(x) + ' ' + f1(y + r + 6) + 'v' + l + 'm-6 -7l6 7l6 -7" fill="none" stroke="var(--panel)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M' + f1(x) + ' ' + f1(y + r + 6) + 'v' + l + 'm-6 -7l6 7l6 -7" fill="none" stroke="var(--fg)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>');
+      o.push('<circle cx="' + f1(x) + '" cy="' + f1(y) + '" r="' + f1(r) + '" fill="' + INK[d[0]] + '" stroke="var(--panel)" stroke-width="2.5"/><circle cx="' + f1(x - 0.32 * r) + '" cy="' + f1(y - 0.36 * r) + '" r="' + f1(0.2 * r) + '" fill="#fff" opacity="0.55"/>'); });
+    $('ball').setAttribute('viewBox', '0 0 ' + W + ' ' + H); $('ball').innerHTML = o.join(''); }
+
+  // the plate laid flat, with the place each side's two are level at: the line to it from the corner across passes the gold
+  var FS = 150, FX = 160, FY = 176, FP = function (u) { return [FX + FS * u[0], FY - FS * u[1]]; }, fp = function (u) { var p = FP(u); return f1(p[0]) + ' ' + f1(p[1]); };
+  function flat() {
+    var m = state.m, z = level(m), o = [pieces(fp, one.c)], gold = FP(z), t = FP(one.c);
+    o.push('<path d="M' + CORNER.map(fp).join('L') + 'Z" fill="none" stroke="var(--line)" stroke-width="2" stroke-linejoin="round"/>');
+    [0, 1, 2].forEach(function (k) { var i = (k + 1) % 3, j = (k + 2) % 3, s = m[i] + m[j], p = [0, 1].map(function (h) { return (m[i] * CORNER[i][h] + m[j] * CORNER[j][h]) / s; }), y = FP(p);
+      o.push('<path d="M' + fp(CORNER[k]) + 'L' + fp(p) + '" stroke="var(--nexus, #e8a500)" stroke-width="2" opacity="0.9"/>', DIVIDER.nexus(y[0], y[1], 7)); });
+    if (past.length > 1) o.push('<path d="M' + past.map(fp).join('L') + '" fill="none" stroke="var(--panel)" stroke-width="5" stroke-linejoin="round"/><path d="M' + past.map(fp).join('L') + '" fill="none" stroke="var(--fg)" stroke-width="2.2" stroke-linejoin="round"/>');
+    CORNER.forEach(function (u, k) { var p = FP(u); o.push('<circle cx="' + f1(p[0]) + '" cy="' + f1(p[1]) + '" r="' + f1(5 * Math.cbrt(m[k] * state.times)) + '" fill="' + INK[k] + '" stroke="var(--panel)" stroke-width="2"/>'); });
+    o.push(DIVIDER.nexus(gold[0], gold[1], 12), touch(t[0], t[1], 6));
+    $('flat').setAttribute('viewBox', '0 0 320 276'); $('flat').innerHTML = o.join(''); }
+
+  // the same three pieces laid end to end in one bar
+  function bar() {
+    var s = shares(one.c), g = shares(level(state.m)), x = 12, w = 276, o = [];
+    s.forEach(function (v, k) { o.push('<rect x="' + f1(x) + '" y="14" width="' + f1(w * v) + '" height="24" fill="' + INK[k] + '"/>'); x += w * v; });
+    [s[0], s[0] + s[1]].forEach(function (v) { o.push('<path d="M' + f1(12 + w * v) + ' 9V43" stroke="var(--fg)" stroke-width="3" stroke-linecap="round"/>'); });
+    [g[0], g[0] + g[1]].forEach(function (v) { o.push(DIVIDER.nexus(12 + w * v, 50, 7)); });
+    $('bar').setAttribute('viewBox', '0 0 300 60'); $('bar').innerHTML = o.join(''); }
+
+  // every way to share nine among three in whole parts, all rolled at once
+  var cols = 0;
+  function cases() {
+    var n = $('cases').clientWidth < 560 ? 7 : 14, w = 60, h = 58, o = []; cols = n;
+    many.forEach(function (d, i) { var x = w * (i % n) + w / 2, y = h * Math.floor(i / n) + 36, X = function (u) { return [x + 27 * u[0], y - 27 * u[1]]; }, P = function (u) { var p = X(u); return p[0].toFixed(2) + ' ' + p[1].toFixed(2); }, g = X(level(d.m)), t = X(d.q.c);
+      o.push('<g data-i="' + i + '">' + pieces(P, d.q.c) + '<path d="M' + P(level(d.m)) + 'L' + P(d.q.c) + '" stroke="var(--fg)" stroke-width="1.6"/>' + '<path class="nexus" d="M' + f1(g[0]) + ' ' + f1(g[1] - 5) + 'l5 5l-5 5l-5 -5Z" fill="var(--nexus, #e8a500)" stroke="var(--panel)" stroke-width="0.8"/>' + touch(t[0], t[1], 2.3) + '</g>'); });
+    $('cases').setAttribute('viewBox', '0 0 ' + w * n + ' ' + h * Math.ceil(many.length / n)); $('cases').innerHTML = o.join(''); }
+
+  function draw() { ball(); flat(); bar(); }
+
+  // ── IT RUNS WHILE IT MOVES and stops when all are at rest. ──
+  var raf = 0, last = 0, owed = 0, busy = true, row = 0;
+  function rolled(d) { if (still(d.q, d.m)) return false; step(d.q, loads(d.m), DT, K); return true; }
+  function tick(now) {
+    var dt = Math.min(0.05, last ? (now - last) / 1000 : 0); last = now; owed += dt; var moves = false;
+    while (owed >= DT) { owed -= DT;
+      if (state.vary) { state.t += DT; state.m = [5 + 3.8 * Math.sin(0.61 * state.t + 3.7), 5 + 3.8 * Math.sin(0.43 * state.t + 0.4), 5 + 3.8 * Math.sin(0.52 * state.t + 2)]; }
+      if (rolled({ q: one, m: state.m })) { moves = true; row += DT; if (row > 1 / 40) { row = 0; past.push(one.c); if (past.length > 200) past.shift(); } }
+      if (busy) { var b = false; many.forEach(function (d) { b = rolled(d) || b; }); busy = b; if (!b) cases(); } }
+    if (state.vary) NAME.forEach(function (k, i) { $(k).value = state.m[i]; });
+    draw(); if (busy) cases();
+    if (!moves && !busy && !state.vary && dt) { raf = 0; return; }
+    raf = requestAnimationFrame(tick); }
+  // with motion turned down it is rolled out of sight and shown at rest
+  function settle(d) { for (var i = 0; i < 240 * 30 && rolled(d); i++); }
+  function run() { if (calm && !state.vary) { settle({ q: one, m: state.m }); if (busy) many.forEach(settle); busy = false; past = []; draw(); cases(); return; }
+    if (!raf) { last = 0; raf = requestAnimationFrame(tick); } }
+
+  function label() { $('ball').setAttribute('aria-label', 'A three-cornered plate lying on a round ball, with a in blue, b in red and c in green on its corners. It rolls until it tips no way, and the dot is where it touches the ball. ' +
+    (state.acts === 1 && !state.heavy ? 'It comes to rest on the gold mark, where the three are level' : 'It comes to rest off the gold mark, ' + (state.acts === 1 ? 'since the plate has a weight of its own' : 'since a is acted on twice as hard as b and c'))); }
+  function seg(id, list, now, set) { $(id).innerHTML = ''; list.forEach(function (d) { var b = document.createElement('button'); b.type = 'button'; b.textContent = d[1]; b.setAttribute('aria-pressed', String(now === d[0]));
+    b.onclick = function () { set(d[0]); busy = true; buttons(); draw(); run(); }; $(id).appendChild(b); }); }
+  function buttons() {
+    seg('segT', [[1, '\u00d71'], [10, '\u00d710']], state.times, function (k) { state.times = k; });
+    seg('segP', [[1, 'Alike'], [2, 'Twice on a']], state.acts, function (n) { state.acts = n; });
+    seg('segH', [[false, 'Weighs nothing'], [true, 'Has a weight']], state.heavy, function (h) { state.heavy = h; });
+    $('bPlay').textContent = state.vary ? 'Hold them' : 'Let them vary'; $('bPlay').setAttribute('aria-pressed', String(state.vary)); label(); }
+  function put(m) { if (state.vary) { state.vary = false; buttons(); } state.m = m; NAME.forEach(function (k, i) { $(k).value = m[i]; }); draw(); run(); }
+  NAME.forEach(function (k, i) { $(k).oninput = function () { var m = state.m.slice(); m[i] = +this.value; put(m); }; });
+  $('bEven').onclick = function () { put([5, 5, 5]); };
+  $('bPlay').onclick = function () { state.vary = !state.vary; buttons(); run(); };
+
+  // press on the flat plate: the three that balance there, none under a ninth of the largest
+  var on = false;
+  function aim(e) { var r = $('flat').getBoundingClientRect(), k = 320 / r.width, p = shares([((e.clientX - r.left) * k - FX) / FS, (FY - (e.clientY - r.top) * k) / FS]);
+    p = p.map(function (v) { return Math.max(1e-6, v); }); var t = Math.max.apply(0, p); put(p.map(function (v) { return Math.max(1, 9 * v / t); })); }
+  $('flat').addEventListener('pointerdown', function (e) { on = true; e.preventDefault(); try { this.setPointerCapture(e.pointerId); } catch (_) {} aim(e); });
+  $('flat').addEventListener('pointermove', function (e) { if (on) aim(e); });
+  ['pointerup', 'pointercancel'].forEach(function (k) { $('flat').addEventListener(k, function () { on = false; }); });
+  // drag the ball to look from elsewhere
+  var from = null;
+  $('ball').addEventListener('pointerdown', function (e) { from = [e.clientX, e.clientY, state.yaw, state.lift]; try { this.setPointerCapture(e.pointerId); } catch (_) {} });
+  $('ball').addEventListener('pointermove', function (e) { if (!from) return; state.yaw = from[2] + (e.clientX - from[0]) * 0.008; if (e.pointerType !== 'touch') state.lift = Math.max(0.6, Math.min(1.5, from[3] + (e.clientY - from[1]) * 0.006)); ball(); });
+  ['pointerup', 'pointercancel'].forEach(function (k) { $('ball').addEventListener(k, function () { from = null; }); });
+  $('cases').addEventListener('click', function (e) { var g = e.target.closest('g'); if (g) put(many[+g.dataset.i].m.slice()); });
+  window.addEventListener('resize', function () { if (($('cases').clientWidth < 560 ? 7 : 14) !== cols) cases(); });
+
+  window.__plate = { state: state, one: one, many: many, body: body, step: step, loads: loads, shares: shares, level: level, rest: rest, settle: settle, put: put, R: R, G: G, K: K };
+  // a card on demos.html can open the page as it wants it: ?a=5&b=5&c=5&times=10&acts=2&plate=heavy&vary=1
+  var ask = new URLSearchParams(location.search);
+  NAME.forEach(function (k, i) { var v = +ask.get(k); if (v >= 1 && v <= 9) { state.m[i] = v; $(k).value = v; } });
+  if (ask.get('times') === '10') state.times = 10; if (ask.get('acts') === '2') state.acts = 2; if (ask.get('plate') === 'heavy') state.heavy = true; if (ask.get('vary') === '1') state.vary = true;
+  buttons(); draw(); cases(); run();
+})();
+</script>
+</body>
+</html>
