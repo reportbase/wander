@@ -1,0 +1,75 @@
+
+[1] a step taken again and again: does it land on the corner or the horizon?
+  rational steps p/q, q up to 24, that land on home, the corner or the horizon within 12: {'1': ('the horizon', 2)}
+  the step √2 − 1 is not rational: twice 1.000000, three times its turn is 0.750000 of a quarter turn
+  the step 1/√3 is not rational: twice 1.732051, three times its turn is 1.000000 of a quarter turn
+  the direction of slope 1, taken eight times, (1 + i)^8 = (16+0j) which is home again
+
+[2] Mercator's chart against a chart drawn at another scale north than east
+  at 60° north Mercator draws east and north alike, 2.000 and 2.000 times, so a course keeps its bearing: c = 1
+  tan ψ′ = tan ψ/c at c = 2 and ψ = 45° draws a course at 26.57°, not 45°
+  area drawn at 70° north: 8.5 times
+  area drawn at 72° north: 10.5 times
+  area drawn at 75° north: 14.9 times
+  Africa's 30.4 million km² over Greenland's 2.17: 14.0
+
+[3] slots: what each way of laying them does (KAL's own output, in brief)
+  at K = 512: the even slots' error 0.00834, the least there is 0.00427, ratio 1.95; (ln K)/K is 0.0122, 2.18/K is 0.00426
+
+[4] two density maps laid over each other: one peak or two?
+  centres 1.0 widths apart: 1 peak(s)
+  centres 1.15 widths apart: 1 peak(s)
+  centres 1.16 widths apart: 2 peak(s)
+  centres 2.0 widths apart: 2 peak(s)
+  the change comes at 2/√3 = 1.1547 widths
+
+[5] is it the value 1 at t = 0 that marks the Cauchy's transform?
+  Cauchy: the transform at t = 0 is 1.000000000
+  Gaussian: the transform at t = 0 is 1.000000000
+  sech: the transform at t = 0 is 1.000000000
+  so every density has it; what the Cauchy alone has among these is one pure e^(izt) at every t > 0
+
+[6] the frame's two bounds
+  N = 4: 0.500000 and 1.000000
+  N = 8: 0.500000 and 1.000000
+  N = 16: 0.500000 and 1.000000
+  N = 32: 0.500000 and 1.000000
+  a frame is called tight when the two are equal
+
+[7] how far off: reads taken every way round, and reads ahead only
+  every way round: quartiles [-0.501  0.5  ] ; P(|d| > D)·D at D = 10, 100: [0.319, 0.325] (settles: a tail of 1/d², the Cauchy's)
+  ahead only: P(d > D)·D² at D = 10, 50: [0.2, 0.206] (settles at 2/π² = 0.203: a tail of 1/d³)
+
+[8] the least error along a link, both reads a step ε off in turn
+  over the link's middle, k = distance in half-links: [(0.25, 2.125, 2.125), (0.5, 1.25, 1.25), (1, 1.0, 1.0), (2, 1.25, 1.25), (4, 2.125, 2.125)]
+  on the circle on the link, where s₁·s₂ = 1, away from the middle: [(0.5, 1.0), (0.3, 1.175), (0.1, 2.134), (0.02, 4.951)]
+
+[9] numbers left free by two vantages in space
+  5 things: standing apart 7, at one place 11
+  8 things: standing apart 7, at one place 14
+  20 things: standing apart 7, at one place 26
+
+[10] a Möbius map of the screen's law in two dimensions
+  the screen's law (1 + r²)^(−3/2)/2π under r ↦ 1/r becomes 1/(2π·r·(1 + r²)^(3/2)); near home: [1.57, 15.91, 159.15] against the screen's 0.16
+
+[11] every doubling given its share of the density
+  all of them, without end either way, come to 4.5324 times the middle one; π/ln 2 = 4.5324
+
+[12] marks on a sphere, all alike under its turns
+  7 turns about one axis and the half turns across it: 14 marks in one orbit
+  100 turns about one axis and the half turns across it: 200 marks in one orbit
+
+[13] the cube of dots, twelve a side, read from one near its middle (heat-cube.html)
+  thumb between 4.583 and 4.690 dots: 436 nearer, 1291 farther; the nearer hold 0.250 of the dots' weight by distance, not half
+  along one direction without end each side of a thumb holds 0.5
+
+[14] a turn and an unequal stretch: where does the loop close?
+  turn 0.3000, stretch 2.0: off home by 2.8e-01
+  turn 1.0000, stretch 2.0: off home by 7.1e-01
+  turn 3.1416, stretch 2.0: off home by 1.2e-16
+  turn 3.1416, stretch 7.0: off home by 7.3e-16
+  turn 0.3000, stretch 1.0: off home by 4.6e-17
+
+[15] things that pull on each other: is a pace that slows told from a whole that shrinks?
+  a pull falling as the distance to the power 2: t to t/(1 + ct), all distances over 1 + ct, misses the law's own motion by 3.3e-01
+  a pull falling as the distance to the power 3: t to t/(1 + ct), all distances over 1 + ct, misses the law's own motion by 1.2e-12
