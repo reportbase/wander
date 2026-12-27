@@ -6,9 +6,10 @@ reason for the third"). It is the other of the two things the first page puts in
 ruling, and the paper is unchanged.*
 
 **The answer.** Because a and b have no size. What is read is the ratio b/a. With sizes it would be one amount over
-another. Without them it can only be told by how places stand to each other, that is by reads that join and cross, and
-a pair alone has nothing to cross. So a ratio told with no size needs a third to be possible. It is a reason and no
-proof, and no premise is saved.
+another. Without them it has to be told by how places stand to each other. A pair alone could only count its steps,
+which makes a and b two lots of one stuff (section 3). Reads that join and cross tell it and keep a and b different,
+and a pair alone has nothing to cross. So a ratio told with no size, of two that are different, asks for a third to be
+possible. It is a reason and no proof, and no premise is saved.
 
 It is the reason R1904 gives for the K places as well. *Nothing marks a place*, so its places are alike. *No size to
 divide by*, so its ratios are told by crossing. So the two things put in for the read have one reason between them: a
@@ -77,8 +78,8 @@ R1844). The reason above does not reach those.
 ## A wording offered
 
 *Why a third is possible: because a and b have no size. Their ratio is then no amount over another, and has to be told
-by how places stand to each other, by reads that cross, and a pair alone has nothing to cross. Every pair with its
-places alike has the same ring, and only the names of its places are free. A third can always join the places, and
+by how places stand to each other. Reads that cross tell it, and a pair alone has nothing to cross. Every pair with
+its places alike has the same ring, and only the names of its places are free. A third can always join the places, and
 crossing then names them in one way, the same whichever third it is. So a pair is the same pair with or without a
 third. It is a reason and no proof, since a pair could also count its steps, which would make a and b two lots of one
 stuff. It is the reason the K places have as well, and no premise is saved. Argued.*
