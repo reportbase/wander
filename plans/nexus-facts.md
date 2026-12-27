@@ -5,7 +5,8 @@
 the lines of Parts II and III that say "the corner", which is the nexus drawn. What they say it does is set side by side
 here, and sorted by what each follows from. Exact mathematics by `runs/nexus-facts/check.py` (output beside it, a few
 lines computed). Every piece is classical, the assembly was not searched for, nothing was foretold, nothing here is
-evidence about the world, and there is no new number (R1698). The paper is not changed.
+evidence about the world, and there is no new number (R1698). The findings went into the paper the same day (Tom: "Add
+nexus findings"); the last section says where.
 
 ## In short
 
@@ -89,7 +90,8 @@ the 2 by which totals and differences, taken twice, give back what they began wi
 - **The world can meet three at once.** Put a weight at each corner of a light three-cornered plate and hold it up at
   one point. It tips no way at one point only, and that point's place on the plate is the shares of a, b and c, with no
   size known (Möbius 1827). All equal, it is the plate's middle. This is §5a's plank for three, and the plate is the
-  triangle a + b + c = 1. The paper has the beam and the plank for two, and nothing for three.
+  triangle a + b + c = 1. Until this note the paper had the beam and the plank for two, and nothing for three. Laid on a
+  ball the plate rests there and nowhere else, stably, as the plank does on its log.
 - **A knot does it in part.** Three strings pull on one knot, and where it rests the angles between them tell the three
   pulls against each other, three equal angles being a = b = c (classical). It rests only where no pull is more than the
   other two together, 0.351 of the weight, with a = b = c in the middle of it. Outside that the strongest string wins.
@@ -108,9 +110,8 @@ way for four, an edge at K = 3, and an edge of no read for any other count (Nive
 3. **Whether the two facts can be found apart in the world**, a pair whose level is not its half way. One name preferred
    does it, and amounts move a thumb (§5a); which measured thing shows it is not known.
 
-## What could go into the paper
+## What went into the paper
 
-The two facts and why they are one place (§2, beside "The nexus is the stage's median", with a line in §5a at "Where
-relation space and the world meet"); that comparing is a read with the nexus as home, and the chord what is seen from
-there (§2, "Charts"); what goes on and what stops with three members (§2, "The shape, member by member"); and the plate,
-the plank for three (§5a).
+Four passages, 27 December 2026: §2 "Two facts at one place", "Comparing is the ratio told from the nexus" and "The
+nexus with three", and §5a "A plate for three", with claims C2.38, C2.39, C2.40 and C5a.11. Left out of it: the knot,
+the pieces of Part III where ab turns up again, and what is open. No ruling is recorded.

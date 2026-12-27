@@ -1896,3 +1896,12 @@ nexus"), in the words §6's passage has. The passage and C6.10 now name it. No p
 the nexus.", then "Adding it to the paper."). The new passage, "A way to meet the paint, built in", follows the one on
 the nexus. It adds that the nexus is an edge at an even K only, that K says how finely, and that the nexus is where the
 paint is told and not where it is. New claim C6.11, a reading. No ruling is recorded and no premise is moved.*
+
+*27 December 2026, after that: what the nexus does is sorted (Tom: "Gather the nexus facts", then "Add nexus findings").
+§2 has three new passages. "Two facts at one place" says that what the nexus does follows from its being where a and b
+are equal and its being half way from home, which are one place for a pair because neither name is preferred. "Comparing
+is the ratio told from the nexus" says that the difference over the total is a ratio with the nexus for home, and the
+chord's density the one law seen so. "The nexus with three" says which of the two goes on. §5a has "A plate for three",
+the plank's match for three members, and a line in "Where relation space and the world meet". New claims C2.38 to C2.40
+and C5a.11, one more row of terms, new check `runs/nexus-facts/check.py`. No ruling is recorded and no premise is
+moved.*

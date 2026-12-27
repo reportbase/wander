@@ -5,7 +5,8 @@ from it and the chord is what is seen from there, for the Cauchy alone among the
 the two facts are one place because neither name is preferred, which is why a balance's tip and a read's bit agree. With
 three members equal and comparing go on (the shares are the slopes told from a = b = c) and half way stops; a plate with
 a weight at each corner, held at one point, tells three at once, as §5a's plank tells two. Exact, classical, not
-searched; the paper is not changed.
+searched. In the paper since the same day (Tom: "Add nexus findings"): §2 "Two facts at one place", "Comparing is the
+ratio told from the nexus", "The nexus with three", and §5a "A plate for three" (C2.38 to C2.40, C5a.11).
 
 *`runs/slope-and-swing/check.py` (27 Dec 2026, Tom: "Contrast and compare swings and geometry as types of relation
 spaces"):* the check under §1's "A slope and a swing, side by side" (C1.12). By symbols, a slope tilted on and a swing
