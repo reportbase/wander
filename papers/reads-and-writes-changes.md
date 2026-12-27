@@ -2304,6 +2304,10 @@ gains a paragraph that gives its case, dots on a globe, and one thing more: a sp
 time and each of three the most a third of it, and still not be even. C10.3 has one more check, `runs/swp/globe.py`. No
 ruling is made and no premise is moved.*
 
+*27 December 2026, the same day: one figure in §13 (Tom, of the physics paper's §6.5 to §6.8: "yes, make the 45 repairs
+and record the ruling"; `plans/physics-cold-8.md`). Gold's counts lie within 0.89 to 1.28 of Rutherford's law, where the
+paper had 0.90 to 1.29. No claim changes.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
@@ -2527,3 +2531,17 @@ ft for 24, that the first fit at Birmingham was a mirror solution, two killed pr
 is 2.1 errors where the depth moves with it. S2's orbit is two sentences and a pointer to §4.5, where the gap to the
 paper's orbit is said by its parts. §1.3, §6.4.1 and §6.5 are in step, and §6.4.3 has three profiles over a known depth
 where it had one. Two references are added, and "Code and data" has OCD's plan. No run's verdict is changed.*
+
+*27 December 2026: §6.5 to §6.8 read cold and their 45 repairs made (Tom, asked whether to make them and record the
+wording on an absorbing surface: "yes, make the 45 repairs and record the ruling"; `plans/physics-cold-8.md`; R1923).
+Put right: the crossover and the best point are one pair's part and product with one corner, where the paper had two
+charts whose corners were two places; the floor on an absorbing surface is a quarter of R_s times the breaking's square;
+the loss and the film add outright and not in quadrature; the film moves the dip's place, by more than the loss; the
+place is no test of κ; the Smith chart's map, and its quarter wave on a pure reactance; that it is not body rates that
+free a chart of gimbal lock, nor any gain of the rational ones; that MRPs fail at a full turn and not at a half; the
+shortest flight's 8,798 steps; the turn's weight on the cosine's chord, which has a root. Told now: two killed
+predictions on the wafer; that its film was fitted to the floors it accounts for, with its index put in; that the flybys
+check a published table; the law's own power, −3.86, at the angles where the counts' is fitted; that a largest Euler
+error fell on a flight not near the corner; the dip in the middle of the plateau; and that the one test tying the
+plateau's end to the beams was killed. §7.2 has a pointer where it told §6.5 again. Two rows of §13.2 are in step, six
+references are added, and "Code and data" has DRN and RAP. No run's verdict is changed.*

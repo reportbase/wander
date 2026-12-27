@@ -108,3 +108,6 @@ direction is filled: neither evenly on the sphere nor evenly in the turn, but ev
   not the fragmentation region near the beam, and the prediction placed limiting fragmentation there. Not corrected for
   the participants (about 1%) or for ALICE's systematic errors (about 4–5% a bin), which the window did not allow for
   either. A test of limiting fragmentation needs data nearer the beams (η − y_beam > −2); none at both energies was used.
+
+*27 December 2026 (`plans/physics-cold-8.md`): the turn's weight for each unit of h on this chord is 1/√(hv), not
+1/(2√(hv)). The fits had a scale of their own and do not change.*

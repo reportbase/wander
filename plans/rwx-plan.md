@@ -75,3 +75,6 @@ someone else could need a fourth type. Post hoc, what the two charts say: the sa
 share into its complement; it is a stationary best point (matching, equal masses, the same index, resonance) when its
 chart is the sinh of the level, where the exchange is s ↔ −s and leaves the share unchanged. Which chart a situation
 uses is set by whether its pair is read directly (ωRC, d/a) or through the ratio's level (½ ln k, ln(ω/ω₀)).
+
+*27 December 2026 (`plans/physics-cold-8.md`): R4 foretold that the driven circuit's share is unmoved under scaling, and
+the script never tried it. It holds by the formula, whose s has no size, and is no test that was passed.*

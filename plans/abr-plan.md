@@ -249,3 +249,11 @@ use; not a test of the framing, which no outcome here could have gone against (R
 own run, and is no lesson of the gravity curve's: there a neighbour moves the width as it moves the height (R1920,
 refining R1315). What the two have alike is that one body, or one part of the loss, is named only once the others are
 taken out.*
+
+*27 December 2026, from the cold reading of the physics paper (`plans/physics-cold-8.md`,
+`runs/physics-cold/eighth-ge.py`; R1923). Three things above do not hold. The film's part and the loss's do not add in
+quadrature: near the dip both are in one phase, and together they are 0.996 to 1.000 of their sum. The place is not
+untouched by what lies near: the film moves it 0.06° in the middle case and 0.24° at most, more than the loss does, so
+the note of this date above, on "a feature's where", is wrong of this dip. And κ over the 160 scored wavelengths runs
+from 0.011 to 0.103, not 0.013 to 0.13; with κ left out the place is met as well or better, so B1 tests n and not κ. No
+verdict changes.*

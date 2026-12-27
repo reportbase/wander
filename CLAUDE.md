@@ -455,6 +455,7 @@ in full. The short lines use the current words; a line kept from before 20 Dec 2
 - Take examples that are cleanly Cauchy-based; do not use the heart. (R1346)
 
 ### Gravity
+- What lies on an absorbing surface moves the dip's place as well as its floor: the place is nearly the index's alone and tells nothing of a small loss, and the floor holds loss and film together, added outright in the amplitude, naming neither until the other is known. Never say the place reads the loss, that the film leaves it unmoved, or that the two add in quadrature. (R1923, refining R1502)
 - A curve over buried mass is drawn by everything near it: a neighbour moves its width as it moves its height, so neither the depth nor the mass read from it is one body's until the others are known and taken out. Never say the width is unmoved by the neighbours, nor that the curve holds the whole site's mass. (R1920, refining R1315)
 - Two sums are told apart: the pull at a place, over the directions there, and Gauss's total, over a closed surface, each mass's share in it all or none of the directions seen from the mass. All or none is told with no π; π comes in where the directions are counted against the whole round. Never say 4πG is an account of the pull at a place. (R1917, refining R1301)
 - A pull at a place is the reads of two vantages there, back to back, taken together. Say "a pull is reads" or "a pull read at a place", never "a pull is a read"; it is not yet the dual vantage, and its payload is never called that. (R1774)
