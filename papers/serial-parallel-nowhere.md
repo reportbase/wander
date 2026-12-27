@@ -14578,6 +14578,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The physics paper read cold, its §6.4.2** (27 Dec 2026; Tom, asked whether to read it next: "yes";
+  `plans/physics-cold-5.md`, `runs/physics-cold/fifth.py`; no ruling). *Reads and Writes in Physics* §6.4.2, lines 1245
+  to 1470, checked sentence by sentence by a Claude that had not seen the work and by me: forty-nine repairs. The
+  figures and the runs' verdicts hold. What is wrong is what some are said to show. The double pulsar does not show a
+  payload to be summed as it arrives: the term for the delay belongs to the coordinates, and in the standard
+  post-Newtonian ones the same motion comes out, exactly, with every sum taken at one moment. For a mass at rest
+  Cassini's link chooses the rule from sum to metric and not the paint, which is one in all three. A ball's radius
+  takes one strength inside and one outside. A spin's weight would differ by twice its Newtonian energy from one way to
+  the other. The table's first column mixes one read with one vantage's reads (R1772). The rest is conditions dropped,
+  letters used twice, history in the body, and the same account given in §13.4. Nothing in the paper is changed yet. No
+  premise moves; no new number.
 - **The physics paper's §6.4.1 repaired** (27 Dec 2026; Tom, asked whether to make the repairs and record the wording:
   "yes"; `plans/physics-cold-4.md`, "What was done"; R1908). *Reads and Writes in Physics*, the opening of §6.4 and
   §6.4.1, all forty-one. Newton's present pull adds nothing to the pulsar's period and by itself does not pass, having
