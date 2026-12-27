@@ -10645,6 +10645,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1921** (27 Dec 2026; Tom: "yes, look for a reason why there is no gap"; asked whether to record the reason for no
+  gap as a ruling and add it to section 2: "yes"). **There should be no gap, because the relation space is every way
+  a, b and c can stand. A gap is a way that every read allows and that is yet left out, so something besides a, b and
+  c would have to say which are left out. Two ways that no read tells apart are one, and a way that no read rules out
+  is one: a way to stand is what reads could tell of it. No read can show whether there is a gap, and the Cauchy's
+  shares do not hang on it. It says nothing of a fourth member, which is no way for three to stand. It is a reason and
+  no proof, and no premise is saved.** Changes R1915's clause that the gap has no reason; on R1684. Held: "can stand"
+  means "ruled out by no read". No premise moves on the first page. Argued; classical in standard words (Hilbert
+  1900). Not searched for, and no new number (R1698). `plans/why-no-gap.md`, `runs/why-no-gap/check.py`.
 - **R1920** (27 Dec 2026; Tom, asked whether to make the 27 repairs to §6.4.4 of the physics paper and record the
   wording on a curve's width and height: "yes, make the 27 repairs and record the ruling"). **On measured ground a
   curve is drawn by everything near it, and a neighbour moves its width as it moves its height. Only what is the same
@@ -14775,6 +14784,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   gives, not 2.6 × 10⁻⁴ (EBD's recorded verdict stands as it was fixed); and the phase no purity moves stands where
   the loop encloses a quarter of the sphere, not a hemisphere (BWL's figures are as they were). No run was made. No
   premise moves; no new number.
+- **R1921 recorded** (27 Dec 2026; Tom, asked whether to record the reason for no gap as a ruling and add it to
+  section 2: "yes"): *Reads and Writes* §2 has "Why there should be no gap" in place of the passage that said no
+  reason was had; C2.51 is new and C2.49 changed; both rules files, with R1915's lines; the state page;
+  `plans/why-no-gap.md`.
 - **R1918 recorded, and the 18 repairs made** (27 Dec 2026; Tom, asked whether to settle both points of the cold
   reading as worded, put the six passages together and make the 18 repairs: "yes, settle both and make the 18
   repairs"): *Reads and Writes* §2 has the six passages of R1904, R1906, R1907, R1911, R1915 and R1916 in one place,

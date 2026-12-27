@@ -2,7 +2,7 @@
 
 *27 December 2026 (Claude; Tom, asked whether to look for a reason why there is no gap: "yes, look for a reason why
 there is no gap"). `runs/why-no-gap/check.py`, a few seconds. Exact mathematics and an argument, so no predictions
-were written. The paper is unchanged; a wording is offered at the end.*
+were written. Ruled the same day, R1921, and in §2, "Why there should be no gap".*
 
 **The answer.** There is a reason, and it is in what the relation space already is: *every* way a and b can stand
 (R1673, R1684). Reads tell a way to stand by a row of kept places, each within the last. A gap is such a row with no way
@@ -100,10 +100,10 @@ and no premise is saved.
   found stated was not searched for.
 - No new number (R1698).
 
-## A wording offered
+## Ruled, 27 December 2026 (R1921; Tom, asked whether to record the reason for no gap as a ruling and add it to section 2: "yes")
 
 *There should be no gap, because the relation space is every way a, b and c can stand. A gap is a way that every read
-allows and that is yet left out, so something besides a, b and c would have to say which are left out. Two ways that no
-read tells apart are one, and a way that no read rules out is one: a way to stand is what reads could tell of it. No
-read can show whether there is a gap, and the Cauchy's shares do not hang on it. It says nothing of a fourth member,
-which is no way for three to stand. It is a reason and no proof, and no premise is saved. Argued.*
+allows and that is yet left out, so something besides a, b and c would have to say which are left out. Two ways that
+no read tells apart are one, and a way that no read rules out is one: a way to stand is what reads could tell of it.
+No read can show whether there is a gap, and the Cauchy's shares do not hang on it. It says nothing of a fourth
+member, which is no way for three to stand. It is a reason and no proof, and no premise is saved. Argued.*

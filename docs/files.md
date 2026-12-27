@@ -1,11 +1,11 @@
 *`plans/why-no-gap.md`, `runs/why-no-gap/check.py` (27 Dec 2026, Tom, asked whether to look for a reason why there is no
-gap: "yes, look for a reason why there is no gap"):* there is one. The relation space is every way a, b and c can stand;
-a gap is a way that every read allows and that is yet left out, and only something besides a, b and c could say which
-are left out. With R1915's half, a way to stand is what reads could tell of it, no less and no more. No read can show
-whether there is a gap, the Cauchy's shares do not hang on it, and it gives no fourth member. A second reason, from the
-weight said of endless rows of slots, rules out every gapped space that a rule can lay out and stops there. Classical in
-standard words (Hilbert's completeness, 1900). A reason and no proof, no premise saved. A wording is offered and the
-paper is unchanged.
+gap: "yes, look for a reason why there is no gap"):* there is one. The relation space is every way a, b and c can stand; a
+gap is a way that every read allows and that is yet left out, and only something besides a, b and c could say which are left
+out. With R1915's half, a way to stand is what reads could tell of it, no less and no more. No read can show whether there
+is a gap, the Cauchy's shares do not hang on it, and it gives no fourth member. A second reason, from the weight said of
+endless rows of slots, rules out every gapped space that a rule can lay out and stops there. Classical in standard words
+(Hilbert's completeness, 1900). A reason and no proof, no premise saved. R1921 (27 Dec 2026), in §2, "Why there should be no
+gap", C2.51.
 
 *`plans/first-page-cold.md` (27 Dec 2026, Tom, asked whether to have a Claude that had not seen the work read the
 shortened first page: "yes, read the first page cold"). The first page of *Reads and Writes* after that day's cuts,

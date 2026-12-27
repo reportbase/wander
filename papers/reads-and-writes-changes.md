@@ -2281,6 +2281,12 @@ the platform does: "yes, build the two trains page"). §5 gains a paragraph that
 whose moves changed over leave one record; a platform seen, by which they part; and a platform that rolls, with which
 they do not. Both claims have one more check, `runs/two-writes/trains.py`. No ruling is made and no premise is moved.*
 
+*27 December 2026, and after that: why there should be no gap (Tom, asked whether to record the reason for no gap as a
+ruling and add it to section 2: "yes"; R1921; `plans/why-no-gap.md`). §2 had said that "without a gap" has no reason.
+That passage is now "Why there should be no gap", after "Why one number should tell it", and the block's opening
+counts seven. New claim C2.51, C2.49 changed, new check `runs/why-no-gap/check.py`, and Hilbert 1900, Steinhaus 1920
+and Solovay 1970 in the references. The first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
