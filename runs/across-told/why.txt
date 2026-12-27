@@ -1,0 +1,5 @@
+places kept, all acts:  {-3: 1, -2: 723, -1: 2279, 0: 1525, 1: 272}
+an eighth roll every act           first act with no point, acts 1-12: [np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(34), np.int64(365), np.int64(1), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0)]; never: 0
+one radian every act               first act with no point, acts 1-12: [np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(34), np.int64(161), np.int64(1), np.int64(0), np.int64(1), np.int64(39), np.int64(59), np.int64(26)]; never: 79
+never rolled                       first act with no point, acts 1-12: [np.int64(0), np.int64(0), np.int64(366), np.int64(0), np.int64(34), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0)]; never: 0
+rolled from outside, drawn afresh  first act with no point, acts 1-12: [np.int64(0), np.int64(0), np.int64(0), np.int64(34), np.int64(83), np.int64(68), np.int64(62), np.int64(40), np.int64(28), np.int64(16), np.int64(13), np.int64(20)]; never: 36

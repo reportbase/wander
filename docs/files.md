@@ -363,6 +363,15 @@ home was the writer's exactly; with one share wrong the step drifted about ±0.0
 moves off or far more. Every record of sides is the handover's of a still place (exact, fractions). The same shares kept
 1.44 moves off at three speeds. Every prediction in `plans/key-shares.md` held; output in `check.txt`, six seconds.
 
+*`runs/across-told/check.py`, is the rule for the place across told by a second vantage (27 Dec 2026, Tom: "Look at the
+place across", "Write the plan", then "Run the check"):* two vantages in space, places and facings given, each keeping a
+record of a still thing by the first page's write, the place across rolled a quarter turn every act; the second record
+read under its own rule and four wrong ones, and caught where the cells share no point. The right rule was never caught
+and every wrong one was caught for every thing. "Never rolled", foretold to be caught least, was caught for all by act
+5: killed. One record by itself caught most wrong rules, since the write's places nest for a thing that holds still,
+which is put in; with the handover (R1783) or a moving thing they need not. `why.py`, written after the run, finds the
+act each fails at. Output in `check.txt` and `why.txt`, six seconds.
+
 *`runs/read-alone/whole.py`, the Cauchy as the read's mechanism, and which K keep the composition (26 Dec 2026, Tom:
 "it can't be pulled out as a stand alone part . it is the mechanism."; "yes").* The check of R1878 and R1879 (output
 `whole.txt`, under a second; §3 "The Cauchy is the read's mechanism, said as a weight", C3.25; §6a "What the
