@@ -2586,15 +2586,16 @@ of more places can take steps of more than one size. So the sharp read's step an
 bell's moves one step of σ does as well as the whole record at each of six leans, from sharp to one thirty times σ wide
 (computed). What a wide lean costs is that home stands farther off, and that it takes longer to come there.
 
-*What does need it* (R1893). That every read of a thing that holds still leave all its bits, and the handover. An answer
-that leans tells such a thing without end as well, more slowly. There the steps of "One rule for the step" halve faster
-than answers that lean can put home right, and it stops short, 0.04 of a slot off with an edge blurred over a tenth
-(computed). The step has to shrink as one over the act instead, and what is left falls as the root of the number of
-reads (Robbins and Monro 1951). With places no wider than home's last step it goes on being closed in on by itself,
-while the place next door is kept in up to about half the reads (the next passage). The handover needs a sharp answer,
-since a wrong digit, once stretched, is never put right: with one in a hundred wrong, the first comes after 99 right
-ones on the mean. So sharpness is a limit, as a point is, and what would give it need not be known for the rest to
-stand. Three members' reads were not worked, and the rule for d · g(d) was not searched for
+*What does need it* (R1893). That every read of a thing that holds still leave all its bits, and the handover. An
+answer that leans tells such a thing without end as well, more slowly. There the steps of "One rule for the step"
+halve faster than answers that lean can put home right, and it stops short, 0.04 of a slot off with an edge blurred
+over a tenth (computed). The step has to shrink as one over the act instead, and what is left falls as the root of the
+number of reads (Robbins and Monro 1951). No count has to be kept for that: a step of s, as a share of the first push,
+is followed by one of s/(1 + s) (exact; R1898). With places no wider than home's last step it goes on being closed in
+on by itself, while the place next door is kept in up to about half the reads (the next passage). The handover needs a
+sharp answer, since a wrong digit, once stretched, is never put right: with one in a hundred wrong, the first comes
+after 99 right ones on the mean. So sharpness is a limit, as a point is, and what would give it need not be known for
+the rest to stand. Three members' reads were not worked, and the rule for d · g(d) was not searched for
 (`runs/sharp-reads/check.py`; `plans/sharp-reads.md`).
 
 **A lean and the next places.** If an answer only leans, can home run away with its places taken from its own step? It
@@ -2773,11 +2774,12 @@ record say whether its start has moved. It takes something else to tell that. Wh
 in §15a, "What a record is told from".
 
 So the first page's write brings in nothing from outside to follow a thing. A record tells where the thing is from a
-start, as well as its start is steadier than home, and it brings that start in. What does the weighing of a record in
-the world was not found. This was worked on a line, with knocks by a bell. Averaging coarse answers, and dead
-reckoning, which gathers its errors where a fixed mark does not, are well known, and no source was looked up for them.
-Only the reading of which write answers what is ours, not searched for (`runs/two-writes/check.py`,
-`runs/what-stays/check.py`; `plans/two-writes.md`, `plans/what-stays.md`).
+start, as well as its start is steadier than home, and it brings that start in. A record can also be weighed without
+being kept, of a thing that holds still, where home is not itself knocked by as much at every act. A body that grows
+by what hits it does that by its weight (§15a, "A body that grows"; R1898). This was worked on a line, with knocks by
+a bell. Averaging coarse answers, and dead reckoning, which gathers its errors where a fixed mark does not, are well
+known, and no source was looked up for them. Only the reading of which write answers what is ours, not searched for
+(`runs/two-writes/check.py`, `runs/what-stays/check.py`; `plans/two-writes.md`, `plans/what-stays.md`).
 
 **A turn gone through again** (R1832). No move stretches a place, but a turn can be gone through more than once. Say
 something turns by t at each go, alike every time, and begins at a known home. After K goes it stands at t ⊕ t ⊕ … ⊕ t,
@@ -5893,16 +5895,17 @@ A place is kept, home goes to its middle and stays there, and the next read's pl
 is the rule of the write, and §5 works it out. This section asks what in the world does any of it, and what does all of
 it.
 
-It asks three things. What keeps one place of the K, act after act, and starts the next read from what is kept? "A grain
-of dust" does, by an answer that leans (§5, "An answer that leans", says what the lean costs), and "A layer that breaks"
-does, sharply, of a thing that holds still (R1713, R1846, R1849). Two more come near it. "A home that is drawn" brings
-home to the thing with no jump, and keeps no place of the K, and "A ridge" keeps one with a jump, once. What holds while
-a thing goes on, and gives way when it has gone one place? "What gives way" finds one, a home held in a row of like
-hollows. And what makes the next read's places, or home's next step, as large as they should be? "A size from the
-thing", "Ripples under a wave", "Marks of its own making", "A step that grows" and "Home as a wall" each find a part,
-and "A fall toward a sheet" has the parts of a home that follows a thing, but keeps no place of the K. Last come two
-passages that serve other parts of §5: what stretches a kept place, as the handover would ("The stretch in the world"),
-and what a record could be told from ("What a record is told from").
+It asks three things. What keeps one place of the K, act after act, and starts the next read from what is kept? "A
+grain of dust" does, by an answer that leans (§5, "An answer that leans", says what the lean costs), and "A layer that
+breaks" does, sharply, of a thing that holds still (R1713, R1846, R1849). Two more come near it. "A home that is
+drawn" brings home to the thing with no jump, and keeps no place of the K, and "A ridge" keeps one with a jump, once.
+What holds while a thing goes on, and gives way when it has gone one place? "What gives way" finds one, a home held in
+a row of like hollows. And what makes the next read's places, or home's next step, as large as they should be? "A size
+from the thing", "Ripples under a wave", "Marks of its own making", "A step that grows" and "Home as a wall" each find
+a part, and "A fall toward a sheet" has the parts of a home that follows a thing, but keeps no place of the K. Last
+come three passages that serve other parts of §5: what stretches a kept place, as the handover would ("The stretch in
+the world"), what a record could be told from ("What a record is told from"), and what weighs one without keeping it
+("A body that grows").
 
 Four things hold of every passage here, and are not said again in each. The law a case goes by is its own: it is paint,
 and no support for the stage (R1695). No case shows that the world is made of cycles (R1745), or that a thing finds its
@@ -6279,6 +6282,28 @@ no flow sets the next. The warning is the hot place under Hawaii. It was taken t
 could be told from the chain of volcanoes it made. The lavas' own magnetism then said that it had most likely gone south
 itself (Tarduno and others 2003; the abstract read, and some dispute how much). The chain alone could not say so
 (`runs/what-stays/check.py`, `runs/section-15a-cold/check.py`; `plans/what-stays.md`).
+
+**A body that grows** (R1898). A record can be weighed without being kept. Let a body take in everything that hits it,
+and let the thing told be the middle speed of what comes, which holds still. Home is the body's own speed. Each hit
+moves it by less as its weight grows. Say it begins as heavy as one hit. Then at the nth of n like hits its step is
+1/(n + 1) of the gap, by the number of hits and not by the time, and its speed is the plain mean of them all and its
+first (exact). Nobody averages. Nothing is left in it of any one hit: the same hits in another order give the same
+body (exact).
+
+*Home and its last step do as well.* Where each hit tells only the side it came from, a K of 2, let the first push be
+1.25 of a knock, which is put in, and let a step of s, as a share of that push, be followed by one of s/(1 + s). That
+is ½, ⅓, ¼ and so on, with no count kept. After a thousand reads home is then 0.040 of a knock off, and the whole
+record weighed is 0.040 off too (computed). So the record is one way to tell a still thing ever more closely, and not
+the only one (§5, "Two writes, two questions").
+
+*Its limits.* The longer it has gone on the slower it is to follow: once the thing moves it falls behind without end,
+and from far off it hardly comes there. The knock here is in each hit. Where home is itself knocked in its speed by as
+much at every act, it wanders off, 18 knocks after a thousand (computed), and a start knocked less than home is needed
+after all (R1868, R1869). And hits of all sizes spoil it, since a few great ones hold most of the weight, as a
+planet's spin may be by chance for that reason (Dones and Tremaine 1993, as told by Visser and others 2020). It keeps
+no place of the K, so it is no cycle, and what is not found is what it was (R1895). The mechanics and the shrinking
+step are classical (Robbins and Monro 1951; `runs/growing-body/check.py`, `runs/growing-body/after.py`;
+`plans/growing-body.md`).
 
 ## 15b. The primes in the same terms
 
@@ -7152,6 +7177,8 @@ order, the map from the records and the checklist of what must survive are in `p
   Königlichen Preußischen Akademie der Wissenschaften zu Berlin* 48, 45–71.
 - Dirichlet, P. G. L. (1839). Recherches sur diverses applications de l'analyse infinitésimale à la théorie des
   nombres. *Journal für die reine und angewandte Mathematik* 19, 324–369.
+- Dones, L. and Tremaine, S. (1993). On the origin of planetary spins. *Icarus* 103(1), 67–92. (Not opened; as told by
+  Visser and others 2020.)
 - Eckert, E. J. (1984). The group of primitive Pythagorean triangles. *Mathematics Magazine* 57(1), 22–27. (The paper
   not opened; volume and pages checked, its result as Krylov and Kulzer, arXiv:1107.2860, give it.)
 - Eckhaus, W. (1965). *Studies in Non-Linear Stability Theory.* New York: Springer. (Not opened; the band as later
@@ -7412,6 +7439,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Van Oosterom, A. and Strackee, J. (1983). The solid angle of a plane triangle. *IEEE Transactions on Biomedical
   Engineering* BME-30(2), 125–126.
 - Viète, F. (1593). *Variorum de rebus mathematicis responsorum liber VIII.* Tours.
+- Visser, R. G., Ormel, C. W., Dominik, C. and Ida, S. (2020). Spinning up planetary bodies by pebble accretion.
+  *Icarus* 335, 113380. https://arxiv.org/abs/1907.04368 (The introduction only.)
 - Vokrouhlický, D. and Karas, V. (1998). Stellar dynamics in a galactic centre surrounded by a massive accretion disc.
   I. Newtonian description. *Monthly Notices of the Royal Astronomical Society*.
   https://arxiv.org/abs/astro-ph/9805011 (Searched for the loss at a passage.)

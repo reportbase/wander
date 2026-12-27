@@ -1973,3 +1973,9 @@ the crossings and what is left over, and the world's state is its writes provisi
 imply each other" stands after the section's guides, and three things told twice are told once. Claims C5.10, C5.12,
 C5.22, C5.31, C5.32, C5.35, C5.39, C5.49, C5.52, C5.56, C5.57, C5.67, C5.72, C5.76 and C5.77 are changed and C5.81 is
 new. No premise is moved.*
+
+*27 December 2026, and after that: a record can be weighed without being kept (Tom: "yes, record the ruling and
+correct section 5"; R1898; `plans/growing-body.md`). §15a has a last passage, "A body that grows". In §5 "Two writes,
+two questions" no longer says that what does the weighing of a record in the world was not found, and "An answer that
+leans" says that a step that shrinks as one over the act needs no count kept. New claim C5.82 and two references. No
+premise is moved.*

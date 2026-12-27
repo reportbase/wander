@@ -10644,6 +10644,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1898** (27 Dec 2026; Tom, asked whether to record the growing body as a ruling, add it to section 15a and correct
+  section 5: "yes, record the ruling and correct section 5"). **A record can be weighed without being kept. For a
+  thing that holds still, home and its last step tell it as closely as the whole record, if a step s is followed by
+  s/(1 + s) and home is not knocked as much at every act. A body that grows by what hits it does this by its weight,
+  with nobody averaging. It keeps no place, so it is no cycle, and the longer it has gone on the slower it is to
+  follow.** On R1868, R1869 and R1893. Changes what was said beside R1869, that nothing in the world was found that
+  weighs a record; leaves R1895 as it is. Told only the side, the size of the first push is put in. Six of seven
+  predictions held and one missed. Classical (Robbins and Monro 1951), and no new number (R1698).
+  `plans/growing-body.md`, `runs/growing-body/check.py`, `after.py`.
 - **R1897** (27 Dec 2026; Tom, of the wording offered, asked whether to make the 35 repairs to section 5 and record
   both wordings: "yes"). **A read's orientation says two things. One is the direction faced, which place is home, and
   a write moves that. The other is which way round the ring runs from there. That is one bit, and nothing in a cycle
@@ -14389,6 +14398,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **R1898 recorded** (27 Dec 2026; Tom: "yes, record the ruling and correct section 5"): *Reads and Writes* §15a has a
+  last passage, "A body that grows"; §5 "Two writes, two questions" no longer says that what weighs a record in the
+  world was not found, and "An answer that leans" says that the shrinking step needs no count; C5.82 is new; two
+  references; both rules files, R1869's line in the long one too; `plans/growing-body.md`.
 - **R1896 and R1897 recorded, and §5's 35 repairs made** (27 Dec 2026; Tom, asked whether to make them and record both
   wordings: "yes"; `plans/section-5-cold-4.md`). *Reads and Writes* §5: the next read is taken in one of three ways,
   and a read's orientation says two things. Sixteen sentences have the condition they had lost, among them K as the
