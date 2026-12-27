@@ -3,8 +3,8 @@ should be possible: "yes, look for a reason for the third"):* why the other thin
 and b have no size: their ratio is then told by reads crossing and not by dividing amounts, and a pair alone has nothing to
 cross. Every pair with its places alike has one and the same ring, only the names of its places being free; a third can
 always join the places, and crossing names them alike whichever third it is (300 rings in fractions), so a pair is the same
-with or without one (R1742, open in the Closing). A reason and no proof: counted steps name a pair's places too, as two lots
-of one stuff. No premise is saved. A wording is offered, no ruling; the paper is unchanged.
+with or without one (R1742, open in the Closing until then). A reason and no proof: counted steps name a pair's places too,
+as two lots of one stuff. No premise is saved. R1906 (27 Dec 2026), in §2, "Why a third should be possible", C2.45.
 
 *`plans/why-k-places.md`, `runs/why-k-places/check.py` (27 Dec 2026, Tom: "go back to the read"):* why every read should
 have its K places, which the Closing of *Reads and Writes* listed as open. Because no place is preferred: where a third is

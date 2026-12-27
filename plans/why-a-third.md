@@ -2,8 +2,8 @@
 
 *27 December 2026 (Claude; Tom, asked whether to look for a reason why a third should be possible: "yes, look for a
 reason for the third"). It is the other of the two things the first page puts in for the read.
-`runs/why-a-third/check.py`, under a second. Exact mathematics and an argument, so no predictions were written. No
-ruling, and the paper is unchanged.*
+`runs/why-a-third/check.py`, under a second. Exact mathematics and an argument, so no predictions were written. Ruled
+the same day, R1906, and in §2, "Why a third should be possible".*
 
 **The answer.** Because a and b have no size. What is read is the ratio b/a. With sizes it would be one amount over
 another. Without them it has to be told by how places stand to each other. A pair alone could only count its steps,
@@ -37,7 +37,7 @@ of every such pair is the same ring, and pairs differ in the names alone.**
    helping places drawn at random, two steps are named by one step related with itself: 300 rings in fractions, none
    against (check A). So nothing about the third gets into the pair, and it need only be possible.
 
-This says why the pair is the same with a third or without (R1742), which the Closing lists as open. The names any
+This says why the pair is the same with a third or without (R1742), which the Closing listed as open. The names any
 third would give are the pair's already, fixed by its ring. They want only something to be told by.
 
 And the Cauchy, for a pair, is then two things said together: *places alike, and named by crossing*.
@@ -75,7 +75,7 @@ R1844). The reason above does not reach those.
 - That what is read is a ratio of a to b at all, told by one number, is put in (R1837).
 - No new number (R1698).
 
-## A wording offered
+## Ruled, 27 December 2026 (R1906; Tom: "yes, record the ruling and add it to section 2")
 
 *Why a third is possible: because a and b have no size. Their ratio is then no amount over another, and has to be told
 by how places stand to each other. Reads that cross tell it, and a pair alone has nothing to cross. Every pair with

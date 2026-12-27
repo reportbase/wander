@@ -2037,6 +2037,12 @@ range is not complete. No claim, premise or limit is moved.*
 build a page that shows the same read from a and from the nexus: "yes"; `plans/claim-demos.md`, section 24). The passage
 and the list of pages name it. No claim changed and no premise moves.*
 
+*27 December 2026, and after that: why a third should be possible (Tom: "yes, record the ruling and add it to section
+2"; R1906; `plans/why-a-third.md`). §2 has a new passage, "Why a third should be possible", after "Which pairs a third
+could join". The Closing's question of why a pair is the same pair with or without a third is answered, and the item
+now asks whether a third has to be possible. New claim C2.45, new check `runs/why-a-third/check.py`. The first page is
+as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
