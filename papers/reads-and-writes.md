@@ -6594,8 +6594,8 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
 - *Whether the join is what connects.* Two conjectures: that it connects reads and writes, and that it connects the
   discrete and the continuous (§5; R1704, R1714). The first holds for slots, counts and contacts and not for a size
   left uncounted or a part kept (R1746, R1748, R1750); half of the second is shown.
-- *How things aggregate*, faces cancelling or giving a collective face: physics, no mechanism proposed (R1671). With
-  it goes what makes some things count as one where no read has set a home (§2; R1763, R1764).
+- *How things aggregate*, faces cancelling or giving a collective face: physics, no mechanism proposed (R1671). With it
+  goes what makes some things count as one (§2; R1763, R1764).
 - *A test of the first kind*: a different number for the same question, the data choosing. None yet.
 - *Joinings with no gap.* Orders (R792) and maps between reads (R825, R826) are different structures: an order has no
   cycle, a map has an inverse and can cycle, and two quarter turns of space joined in the two orders land 120° apart.
