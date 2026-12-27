@@ -15762,6 +15762,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   leaves home where it is (R1746, R1874). C1.1, C1.5, C1.6, C1.7, C1.11, C5a.2, C5a.3, C5a.8 and C5a.9 changed, C5a.10
   new; both rules files, with R1654's, R1692's, R1752's, R1753's, R1755's, R1756's, R1758's, R1759's and R1768's rules
   put right; essay 43. No premise moves.
+- **Part II read cold** (27 Dec 2026; Tom: "yes, read Part II cold"; no new ruling yet). §7 to §11 of *Reads and
+  Writes* read by two readers apart, each point then checked: `plans/part-2-cold.md`, `runs/part-2-cold/check.py`. 44
+  repairs, none made yet, and two wordings offered. One would change a clause of R1590, by which the picked point is
+  the density map's centre: Part I has it at the nexus (R1631, R1703, R1743, R1822) and the centre at home (R1744,
+  R1757). The other would change "every link told by s and 1/s" (R1389), since a link read as one slope from its far end
+  is −s, and 1/z is the pair's (CHN). The paper is unchanged.
 - **R1887 and R1888 recorded, and section 2 read cold** (27 Dec 2026; Tom: "yes, read section 2 cold"; "yes, make the
   repairs and record both rulings"). *Reads and Writes* §2, a line each of the first page, §3 and §15: 39 repairs,
   listed in `plans/section-2-cold.md`. A finite total from home to the horizon does not mean a pair is left, as two
