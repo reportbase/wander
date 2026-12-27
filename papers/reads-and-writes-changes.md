@@ -2275,6 +2275,12 @@ at Birmingham is a gradiometer, the −7,454 is of a tunnel with no wall, and th
 the clay's measured densities. A neighbour moves a curve's width as it moves its height. No premise is moved, and no
 claim's row changes.*
 
+*27 December 2026, the same day: `two-trains.html` for §5's "Two writes, two questions", C5.62 and C5.65 (Tom, asked
+whether to build a page of two trains side by side, where nothing seen through the window says which of them moved and
+the platform does: "yes, build the two trains page"). §5 gains a paragraph that gives its case: two trains side by side,
+whose moves changed over leave one record; a platform seen, by which they part; and a platform that rolls, with which
+they do not. Both claims have one more check, `runs/two-writes/trains.py`. No ruling is made and no premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
