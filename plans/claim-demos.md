@@ -673,7 +673,7 @@ page is unchanged; its descriptions say so.
 
 **Every case.** Twenty-five chances from never to always on the three kinds of line. A bar is how much a place grows a read, by the mean of the squares (for lines picked against it, by the count |e|² + ½ s²), and a small line is the middling run. They are worked out on the page, on 1,500 runs each, thinned at each read by the squares of their steps.
 
-**What it taught.** *Running away is said by the mean of the squares, and the middling run goes on closing in past it.* With a thing that holds still and places as wide as the step, the mean grows from about 0.50, 0.42 and 1/12, as `runs/lean-turned/check.py` has it. The middling run grows only from about 0.8, 0.7 and 0.2 (on the page's own numbers, to about 0.04). Between the two most runs close in and a few go far. R1912 and R1914 are of the mean of the squares, and say so in §5; the first page says "run away" and no more.
+**What it taught.** *Running away is said by the mean of the squares, and the middling run goes on closing in past it.* With a thing that holds still and places as wide as the step, the mean grows from about 0.50, 0.42 and 1/12, as `runs/lean-turned/check.py` has it. The middling run grows only from about 0.8, 0.7 and 0.2 (on the page's own numbers, to about 0.04). Between the two most runs close in and a few go far. R1912 and R1914 are of the mean of the squares, and say so in §5, and since the same day on the first page (Tom: "yes, add the sentence to the first page").
 
 *On lines picked against it, by the half, home is left behind.* Its steps shrink and it cannot run away, but a thing that moves goes from it. That is R1910's: a line that does not serve leaves home away from the thing.
 

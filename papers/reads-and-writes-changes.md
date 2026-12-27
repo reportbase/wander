@@ -2185,6 +2185,9 @@ names it. It said that turns in two planes come back turned, with no exception, 
 showed one: two half turns about axes square to each other come to the same in either order. It is classical, and is now
 said there and in C10.10, with an exact check, `runs/rgc/two-orders.py`: 246,016 pairs of turns about 62 lines.*
 
+*27 December 2026, the same day: the first page's paragraph on an answer that leans says what running away is said of,
+the mean of the squares over many runs (Tom: "yes, add the sentence to the first page"). No premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
