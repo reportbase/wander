@@ -5,13 +5,14 @@ after R1890 (65fdc523). Two Claudes that had not seen the work read the first pa
 one §12 to §14, §16 and the Closing, the other §15, §15a and §15b. I read all of it too, and none of us saw another's
 list first. Each point below was then checked in the paper, in the rulings, in the run or plan it quotes, or by
 calculation (`runs/part-3-cold/check.py`, its parts named in brackets). Line numbers are the paper's as it stood. Two
-points are for Tom to settle, with a wording drafted for each. The other 68 are repairs. The paper is unchanged.
+points were for Tom to settle, with a wording drafted for each, and are ruled now. The other 68 are repairs, all made
+on 27 December ("What was done", at the end).
 
 Most of what is wrong is of the kind found in Part II, and there is more of it. Part III was cut down from the run
 records, and in the cutting a result lost the condition it held under, or a kill went untold. One run that went
 against the read is listed as a win for it (37). §15a, the newest section, has no point in the list.
 
-## For Tom to settle (2)
+## For Tom to settle (2), ruled as R1891 and R1892
 
 **T1. "A thumb t changes none of it", 6210 (R1776).** The rule says a thumb of t splits the same primes as the thumb
 1, those 4k + 1. That is so for a thumb that is a fraction, and the run behind it tried only whole numbers. It is not
@@ -145,3 +146,21 @@ R1642 and R1694; and that Dickson counts three orders where there are seven (§1
 data were fetched. DVB to DVJ's 335 of 358, ZNO's and ORB's proofs, and the prime counts to 100,000 were read at their
 scripts and not counted again. COS, LGS and some of §13's figures were checked at the physics paper and not past it.
 `npm test` was not run, no page being changed.
+
+## What was done
+
+27 December 2026 (Tom, asked whether to make the 68 repairs and record both wordings as rulings: "yes"). The repairs
+are made, and T1 and T2 are recorded as R1891 and R1892, in the wordings above; the rules of R1775, R1776, R1781 and
+R1785 say so. Among the claims C6a.4, C6a.12, C12.2, C12.4, C13.6, C15.6, C15.15, C15.16, C15.17, C16.6 and C16.9 are
+changed, and none is new; CL.3 needed no change, since it names ACT and no figure. §12's first passage has a new
+heading, "A ratio of two channels carries the turn's weight", and §1's list names it so. Put right with them: essay 53
+and the essays' README, the physics paper's §9 and §13.5, and the first three stock-takes, with a dated note at each
+row that had KNV as a win or GCP's rate at every error.
+
+A few repairs came out other than the table has them. The figure of the least tick for a bit (45) is not in the
+physics paper; the passage says it in words, a quarter turn of the state's phase, and points to `plans/zno-plan.md`.
+What MEM hangs on (33) is in §2 and not §3. KNV's figures (37) now stand with the runs the carried route matched or
+won. For FDD (26) the order of the leans is given whole, with d = 1, and that 2 and 4 lean alike is said of four slots
+only. For the primes' edges (30) the passage says that its M slots go right round, where a read's also has the edges
+between. CMU's and POL's scripts and lists are under `plans/` (68). And OBP's law with no density that a pass leaves
+as it is (22) is named there, from §5.

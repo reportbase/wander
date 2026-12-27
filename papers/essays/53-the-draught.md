@@ -126,7 +126,7 @@ The plan was written before any number of the paper was read; its title page had
 of it was declared. The predictions were formulas in the paper's stated numbers. The bands were sized by simulating
 whole samples of 2,000 sequences at those numbers, before the paper's picture was opened (R1668).
 
-The paper's contrast is 0.674. A read there holds 0.176 bits. Three bits need 17 reads at least, and the experiment
+The paper's contrast is 0.674. A read there holds 0.176 bits. Three bits need 18 reads at least, and the experiment
 used 110, six times that. On simulated sequences the record holds 1.14 bits after 10 reads, 2.35 after 50 and 2.74
 after 110.
 

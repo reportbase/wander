@@ -21,10 +21,10 @@ which the read has won, and to aim the next runs there.
 
 | Run | What | The read | The carried route |
 | --- | --- | --- | --- |
-| SPX | one star's distance from its own parallax | the interval ϖ ± kσ through the exchange holds the truth at its nominal rate at every fractional error (65.6 to 69.3 % against 68.3 %), declaring nothing | a declared prior's interval holds 25 to 52 % at f ≥ 1, missing toward the prior |
+| SPX | one star's distance from its own parallax | the interval ϖ ± kσ through the exchange holds the truth at its nominal rate at every fractional error from 0.2 up (65.6 to 69.3 % against 68.3 %), declaring nothing | a declared prior's interval holds 25 to 52 % at f ≥ 1, missing toward the prior |
 | SPX, cluster | one cluster's distance from noisy parallaxes | the median parallax, the same at every f, no declaration | a per-star mean with a prior: where the parallax is weak the prior sets the answer (4.6 kpc against 2.4) |
 | HMD | H₀ from 583 published values | the median 68, unmoved when any large method group is dropped | the inverse-variance mean 66.4 trusts every quoted σ; one entry quoted at σ 0.03 takes it to 20 |
-| KNV | 172 PDG quantities scored against later values | the order interval holds in 0.599 of cases (nominal 0.683) | the weighted mean's 1σ interval holds in 0.471, 14 % beyond 3σ |
+| KNV (no win: put right on 27 December 2026, `plans/part-3-cold.md`) | 172 PDG quantities scored against later values | the order interval holds in 0.599 of cases (nominal 0.821), as far short as the other, and the prediction that it would hold was killed | the weighted mean's 1σ interval holds in 0.471 (nominal 0.683), 14 % beyond 3σ |
 | CPV | a cluster's convergent point with field stars mixed in | votes, one bit a star: 0.74° off at a tenth of field stars, breaking at a quarter | least squares moves 17.65° at a tenth |
 | CBU, HPX | slots and grid words from slopes | no transcendental call; 3 to 4 bits deeper than the float64 arctangent; the root-free sky word 4 bits deeper at edges with no call | the arctangent a slope; HEALPix 2.34 calls a vector |
 | DRN, PSV, VSK | a drone's attitude, a pool shot, a flock's step | no root or trigonometric call a step, agreeing 10³ to 10⁴ times below the gyro's error | four, thirteen and three calls |
@@ -53,7 +53,7 @@ decay, by reads summed in slopes). The GPD line reproduced Hecke, Rudnick and Wa
 The read has won in three kinds of situation, and only there:
 
 1. **When the carried route must declare something it does not know.** A prior on distance (SPX), the quoted σ of
-   every value (HMD, KNV's intervals). The read declares nothing, so a wrong declaration cannot move it. This is the
+   every value (HMD; KNV's intervals stood here until 27 December, and are no win). The read declares nothing, so a wrong declaration cannot move it. This is the
    largest win, and the clearest: it is where the read's having no total (R1607) pays.
 2. **When the sample is contaminated.** Field stars among cluster members (CPV), stray entries among published values
    (HMD). The median and the votes have bounded influence and the mean does not. This is classical robustness, a

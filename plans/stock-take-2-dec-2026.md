@@ -18,7 +18,7 @@ and which open questions could any test still decide?
 
 | Run | What | The read | The carried route |
 | --- | --- | --- | --- |
-| GCP | one star's distance from its parallax, 32 globular clusters, 175,368 members | its interval holds 66.6 to 69.3% at every fractional error, misses even | the prior's finite interval: 51.6%, 28.6%, 6.7% at f 1–2, 2–5, past 5, short in all 27 far clusters |
+| GCP | one star's distance from its parallax, 32 globular clusters, 175,368 members | its interval holds 66.6 to 69.3% at every fractional error above a half, misses even (65.3% from 0.2 to 0.5 and 53.5% below 0.2; put right on 27 December 2026, `plans/part-3-cold.md`) | the prior's finite interval: 51.6%, 28.6%, 6.7% at f 1–2, 2–5, past 5, short in all 27 far clusters |
 | CCV | contested constants (G, the proton radius, the neutron lifetime), each next value from the earlier | the order interval holds 0.848 against its nominal 0.751 | the weighted mean's 0.370, Birge-scaled 0.478; the order 3.5 to 9.3 times as wide |
 | EXM, tail | exoplanet masses missed by more than 3σ (20 planets) | the median nearer in 14 | the weighted mean, its quoted σ failing in the tail |
 | DSV, foreground | a dwarf galaxy's dispersion with about a tenth foreground | the quartiles 7 to 10% off | the likelihood 66 to 73% high |

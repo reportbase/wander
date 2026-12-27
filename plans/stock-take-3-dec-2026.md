@@ -64,7 +64,7 @@ The thesis (R1598) is met here many times over. Each row is a known result reach
 | THP | Thomas's ½ by two routes |
 | EUC | Euclid's algorithm as a fold (Stern–Brocot, Minkowski) |
 | CRV | Gauss–Bonnet, local and additive |
-| Earlier (stock-takes 1 and 2) | The read's wins on contamination and on unchecked declarations (SPX, HMD, KNV, CPV, GCP, CCV, DSV): classical robustness, measured |
+| Earlier (stock-takes 1 and 2) | The read's wins on contamination and on unchecked declarations (SPX, HMD, CPV, GCP, CCV, DSV; KNV stood here and is no win, put right on 27 December 2026, `plans/part-3-cold.md`): classical robustness, measured |
 
 **What they are worth.** They show that the framing is *adequate*: nothing tried so far has been out of its reach.
 They do not show that it is *right*. By R1652 this is expected. The two vantages share their premises, so agreement
