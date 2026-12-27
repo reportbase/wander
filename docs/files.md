@@ -1032,6 +1032,15 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*`plans/physics-cold-7.md`, `runs/physics-cold/seventh.py` (27 Dec 2026, Tom, asked whether to read it next: "yes, read
+section 6.4.4 cold"; no ruling):* the seventh part of the cold reading of *Reads and Writes in Physics*, its §6.4.4:
+what is taken as given, and the runs on measured ground, Březno, Birmingham and S2. Twenty-seven repairs, the section
+drafted anew, and one wording for Tom, refining R1315. The script's eight parts (3 s) fit the measured values again.
+Part 5 is the one to know, that a neighbour moves a curve's width as it moves its height; and part 3, that DEN's line
+with the depth held at 2.0 m came of a stuck search. Checked: the fits by the script; Stray and others' article and
+Blecha and Mašín's preprint. Not checked: the site model's column, whose file could not be had. Nothing in the paper is
+changed.
+
 *The physics paper's §6.4.3 repaired (27 Dec 2026, Tom, asked whether to make the repairs and record the wording: "yes,
 make the 50 repairs and record the ruling"; R1917).* `papers/reads-and-writes-physics.md`: §6.4.3 is written anew with
 all fifty, its title now "One curve, Gauss's total with no π, and the fine read". R1917 is the rule that comes of it,
