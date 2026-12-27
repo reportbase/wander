@@ -2,7 +2,7 @@
 misses in all: "yes, work out how much a leaning read misses"):* two parts, the quantization loss and the lean's own,
 which multiply in what is kept and, for a fine read, add in what is missed. In the cycle the two together are how far
 off home is after a read. R1912's condition by places as wide as the step is that the lean misses less than the
-quantization loss. In §5, "A lean and the next places", C5.86. No ruling.
+quantization loss. In §5, "A lean and the next places", C5.86. R1914 (27 Dec 2026), on the first page.
 
 *`plans/why-one-number.md`, `runs/why-one-number/check.py` (27 Dec 2026, Tom, asked whether to look for a reason that one
 number, without a gap, tells how a and b stand: "yes, look for a reason for the one number"):* how they stand is how much
