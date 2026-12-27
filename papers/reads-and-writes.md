@@ -5212,22 +5212,24 @@ The passages sit in four homes (R1485; physics §6.4.1–6.4.4):
   gives Peters and Mathews' f(e) exactly, B1913+16 at 0.99829 of it (−1.0σ) and the double pulsar at 0.999977 (−0.4σ)
   (GWR). Both roads stop where the tensor and the second-order source are put in rather than derived, short of strong
   fields.
-- *Bookkeeping and measured ground.* Overlapping Cauchys pulled apart, each a standpoint m + iγ, the difficulty a
-  function of their half-plane distance alone where the noise is the paint's own count, and with the same noise in every
-  channel parting from that by 20% to 29% (SEP); a row of stations' twin x/sin x (ACS); past the corner a read cannot
-  tell discrete writes from a continuum, the ripple about 2e^(−2πA) (CDW). Tunnels from gravity: Březno's depths 18.9 ±
-  2.3 m and 13.6 ± 1.8 m against 16.25 and 17.25 m (FCL run 11); 1.64 ± 0.39 m against 2.0 m on Stray et al.'s quantum
-  gravimeter (FCL runs 13 and 14); the mass line −3,778 ± 1,434 kg/m against −7,454, killed at 2.6σ and within half an
-  error of the site model's −4,377 (DEN); the curve's total gives the missing mass, 71 and 61 t/m against 75–97 (OCD).
-  The whole pull with no π, by half-slope pairs joined by multiplying (Van Oosterom and Strackee 1983), to 5.6·10⁻¹⁵
-  (GSH). A smear and a row of N masses part at a K in proportion to N, 4.807·N for the layout tried first and from 2.5·N
-  to 38·N over six, each foretold within 0.4%. It is where |x/sinh x − 1| = 1 for the complex number x = (K/N)·ℓ·u/2,
-  with ℓ the row's length and u the rate, at the row's slower end, of ln q along it, q the factor by which the read's
-  error falls with each place more. These are the first numbers here worked out ahead rather than recovered, and they
-  come from the classical pull (§16); the closed form was not found in a snippet-depth search (ACT; Trefethen and
-  Weideman 2014). S2 about Sgr A\* gives 8.6 kpc, within 4% of the published distance, and 4.6·10⁶ suns, within 4% of
-  what the published S2 orbit implies there and 8% above the 4.28·10⁶ published from all the stars, the period in the
-  observer's years from the reads alone (KPL; Gillessen et al. 2017).
+- *Bookkeeping and measured ground.* Overlapping Cauchys pulled apart, each a point m + iγ as a standpoint is: how
+  closely two given shares can be told hangs on their half-plane distance alone where the noise is the paint's own
+  count, and with the same noise in every channel pairs at one distance were 20% to 29% apart (SEP); a row of stations'
+  twin x/sin x (ACS); marks one step apart pass for a continuum once their ripple, about 2e^(−2πA) either way for a
+  thumb of A steps, is too small to be told (CDW). Tunnels from gravity: Březno's depths 18.9 ± 2.3 m and 13.6 ± 1.8 m
+  against 16.25 and 17.25 m (FCL run 11); 1.64 ± 0.39 m against 2.0 m on Stray et al.'s quantum gravimeter (FCL runs 13
+  and 14); the mass line −3,778 ± 1,434 kg/m against −7,454, killed at 2.6σ and within half an error of the site model's
+  −4,377 (DEN); the curve's total gives the missing mass, 71 and 61 t/m against 75–97 (OCD). Gauss's total with no π,
+  whether a mass lies inside a closed surface told by half-slope pairs joined by multiplying (Van Oosterom and Strackee
+  1983), to 5.6·10⁻¹⁵; it is a sum over the surface, and not the one the pull at a place is, over the directions there
+  (GSH; R1917). A smear and a row of N like rods seen end on part at a K in proportion to N, 4.807·N for the layout
+  tried first and from 2.5·N to 38·N over six, each foretold within 0.4%. It is where |x/sinh x − 1| = 1 for the complex
+  number x = (K/N)·ℓ·u/2, with ℓ the row's length and u the rate, at the row's slower end, of ln q along it, q the
+  factor by which the read's error falls with each place more. These are the first numbers here worked out ahead rather
+  than recovered, and they come from the classical pull (§16); the closed form was not found in a snippet-depth search
+  (ACT; Trefethen and Weideman 2014). S2 about Sgr A\* gives 8.6 kpc, within 4% of the published distance, and 4.6·10⁶
+  suns, within 4% of what the published S2 orbit implies there and 8% above the 4.28·10⁶ published from all the stars,
+  the period in the observer's years from the reads alone (KPL; Gillessen et al. 2017).
 
 *Two vantages, checked.* A ball lying across the plane between two opposite vantages gives each of them half its pull,
 with sideways parts that cancel, and the two halves add to Newton's M/D² (SHF, to 10⁻¹⁶). Which way the two face makes
@@ -7138,8 +7140,8 @@ none (§4; R1877), and measured orbits bound any that is put in (§15; TCK).
 
 So the read–write cycle stands as a complete π-free reformulation, adequate wherever it has been taken, that as stated
 predicts nothing of its own. Two numbers named elsewhere are not the cycle's: ACT's K, 4.807·N for its first layout
-(§13), was worked out ahead from the classical pull of a row of masses, so the classical account gives it too, and Ω_m =
-1/π is a registered prediction whose derivation is not accepted (the closing).
+(§13), was worked out ahead from the classical pull of a row of rods, so the classical account gives it too, and
+Ω_m = 1/π is a registered prediction whose derivation is not accepted (the closing).
 
 It becomes testable when a thing's K is named before its data by two routes physics does not already tie and whose tie
 hangs on no criterion (R1802, R1805); ACT's K, named ahead, shows that naming ahead is not enough.
@@ -7179,11 +7181,11 @@ together, 0.3027 ± 0.0036 in flat ΛCDM, it is 4.3σ off. It is to be killed if
 with Euclid and Roman, and today's best combination is already past that (physics §12.2).
 
 Small results not found in print, each from one snippet-depth search and so unconfirmed: the K, in proportion to N, at
-which a row of N masses parts from its smear, 4.807·N for the layout tried first (ACT); that a source's light pairs at
-two distances where the law of ln ρ is symmetric about ln c, ρ its outline's distance from the foot (PRX, §13); the
-linear term ln(1 + 1/√2)·k in the Grassmannian corner probability (GRS); the orbit as a wrapped-Cauchy stage times the
-payload r/a (ORB); the Cauchy as the only law on slopes unchanged by tangent addition of one fixed rational slope other
-than 0 and ±1 (Niven; Weyl and Kronecker's unique ergodicity; the Cayley map; four searches, 17 December).
+which a row of N rods, seen end on, parts from its smear, 4.807·N for the layout tried first (ACT); that a source's
+light pairs at two distances where the law of ln ρ is symmetric about ln c, ρ its outline's distance from the foot (PRX,
+§13); the linear term ln(1 + 1/√2)·k in the Grassmannian corner probability (GRS); the orbit as a wrapped-Cauchy stage
+times the payload r/a (ORB); the Cauchy as the only law on slopes unchanged by tangent addition of one fixed rational
+slope other than 0 and ±1 (Niven; Weyl and Kronecker's unique ergodicity; the Cayley map; four searches, 17 December).
 
 **Searched for.** On 10 and 11 December 2026, on the web, read as the searches' summaries and no paper read whole
 (physics §13.4), so thin. The assembly was not found stated for: the π-free path, in eleven searches (Wildberger,

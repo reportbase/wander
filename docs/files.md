@@ -1003,6 +1003,14 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*The physics paper's §6.4.3 repaired (27 Dec 2026, Tom, asked whether to make the repairs and record the wording: "yes,
+make the 50 repairs and record the ruling"; R1917).* `papers/reads-and-writes-physics.md`: §6.4.3 is written anew with
+all fifty, its title now "One curve, Gauss's total with no π, and the fine read". R1917 is the rule that comes of it,
+that the pull at a place and Gauss's total are two sums. *Reads and Writes* §13, §16 and the closing, claims C13.6 and
+CL.3, essays 17, 33 and 39 with their corrections list, and the plans of GSH, ACT, ACS and SEP have the lines that go
+with them. What was done otherwise than listed is in `plans/physics-cold-6.md`, "What was done". The rest of the paper,
+from §6.4.4, is still to be read.
+
 *`plans/physics-cold-6.md`, `runs/physics-cold/sixth.py` (27 Dec 2026, Tom, asked whether to read it next: "yes, read
 section 6.4.3 cold"; no ruling):* the sixth part of the cold reading of *Reads and Writes in Physics*, its §6.4.3: one
 curve, Gauss's total with no π, the fine read, a survey's stations, what passes for a continuum, and overlapping lines.
