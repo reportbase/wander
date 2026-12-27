@@ -532,10 +532,10 @@ sentence of R1848. `j.py` beside it (Tom: "what about j"): what a leaning read k
 and J does not set the step. Not ruled; a wording is offered. About fifty seconds; its output is beside it.
 
 *`plans/sharp-reads.md`, `runs/sharp-reads/check.py` (25 Dec 2026, Tom: "yes, work out whether the paper needs sharp
-reads").* It does not, but for a thing that holds still told without end, and for the handover. One rule covers sharp
-reads and reads that lean: the mean of d · g(d) is (s + m²/s)/2, least at s = m, and one step of m does as well as the
-whole record at six leans. J is the least a read of K places can miss. Ruled the same day (R1848). About forty
-seconds; its output is beside it.
+reads").* It does not, but where every read of a thing that holds still is to leave all its bits (so said since R1893),
+and for the handover. One rule covers sharp reads and reads that lean: the mean of d · g(d) is (s + m²/s)/2, least at s
+= m, and one step of m does as well as the whole record at six leans. J is the least a read of K places can miss. Ruled
+the same day (R1848). About forty seconds; its output is beside it.
 
 *`plans/world-step.md`, `runs/world-step/check.py` (25 Dec 2026, Tom: "yes, look for things that make a step like
 that").* What in the world makes R1845's step. A grain of dust in space does, catching electrons and ions one at a time:
@@ -678,13 +678,16 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
-*`plans/opening-claims-cold.md`, `runs/opening-claims-cold/check.py` (27 Dec 2026, Tom, asked whether to read them
-cold: "yes, read the Opening and the claims page cold"): the first page and the Opening of *Reads and Writes*, and the
-claims page's head and its 348 rows, each row held against its paragraph, by three Claudes new to them, a share each,
-and by the one that keeps the paper, and the lists put together. A hundred and five repairs and one wording for Tom, on
-what a sharp answer is wanted for (R1848); none made yet. Most are a row that lost its condition, and the ones that
-matter most are where the claims page misleads an evaluator: a term translated so that its formula is false, and kinds
-that send the reader to the wrong check.*
+*`plans/opening-claims-cold.md`, `runs/opening-claims-cold/check.py`, `runs/opening-claims-cold/new_rows.py` (27 Dec
+2026, Tom, asked whether to read them cold: "yes, read the Opening and the claims page cold"): the first page and the
+Opening of *Reads and Writes*, and the claims page's head and its 348 rows, each row held against its paragraph, by
+three Claudes new to them, a share each, and by the one that keeps the paper, and the lists put together. A hundred and
+five repairs and one wording for Tom, on what a sharp answer is wanted for; the repairs made and the wording recorded
+as R1893 the same day (Tom: "Repair and record both"). Most were a row that had lost its condition, and the ones that
+mattered most were where the claims page misled an evaluator: a term translated so that its formula is false, and kinds
+that sent the reader to the wrong check. It has a kind `argued` since, for what rests on an argument on paper, and 374
+rows. `new_rows.py` works out what the added rows say where the paper gave no script.
+`runs/opening-claims-cold/check.py` counts the claims page as it stands, so its part [2] changes when a row is added.*
 
 *`plans/part-3-cold.md`, `runs/part-3-cold/check.py` (27 Dec 2026, Tom, asked whether to read Part III cold: "yes, read
 Part III cold"): a and b in other stuff, §12 to the Closing, read straight through by two Claudes new to it, half each,

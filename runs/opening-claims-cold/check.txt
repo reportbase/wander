@@ -10,11 +10,11 @@ cross-ratio of four edges at K = 7: 1.356896, 4/(3 − t²) = 1.356896
 
 [2] THE PAGES' OWN COUNTS
 cases in the first page's table: 30
-claim rows: 348 {'reading': 54, 'limit': 17, 'def': 16, 'classical': 44, 'exact': 150, 'measured': 57, 'premise': 3, 'open': 7}
-rows of kind premise: ['C2.4', 'C2.12', 'C7.5']
-blank under Searched: 185, of them classical 34; by kind {'reading': 27, 'limit': 11, 'def': 16, 'classical': 34, 'premise': 2, 'measured': 30, 'exact': 60, 'open': 5}
+claim rows: 374 {'reading': 56, 'limit': 17, 'def': 17, 'classical': 41, 'exact': 173, 'measured': 49, 'premise': 7, 'argued': 6, 'open': 8}
+rows of kind premise: ['C2.12', 'C2.28', 'C2.29', 'C2.33', 'C3.27', 'C6.1', 'C7.5']
+blank under Searched: 169, of them classical 37; by kind {'limit': 10, 'def': 17, 'classical': 37, 'exact': 71, 'measured': 24, 'premise': 3, 'open': 7}
 rows under one section whose place is in another: ['C4.25', 'C4.28', 'C4.29', 'C4.30', 'C4.31', 'C4.32', 'C4.33', 'C4.34', 'C4.35', 'C4.36', 'C5.53']
-C0.5 says: twenty-eight cases
+C0.5 says: thirty cases
 
 [3] THE ROWS
 C9.2, parallax from the ends of a link, both reads off by the same small turn e; k in half-links from its middle

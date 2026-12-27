@@ -1862,3 +1862,17 @@ WRI, CRS, XTL and FDD. §15b has R1891 and R1892, and says which edges come back
 the runs the carried route matched or won, and gives SPX, GCP, DSV and EXM where they held. The Closing starts its chain
 from the vantage and what the first page puts in. C6a.4, C6a.12, C12.2, C12.4, C13.6, C15.6, C15.15, C15.16, C15.17,
 C16.6 and C16.9 are changed. No premise is moved.*
+
+*27 December 2026: the Opening and the claims page read cold, 105 repairs made, and R1893 recorded (Tom: "Repair and
+record both"; `plans/opening-claims-cold.md`). The first page says what a place is once there is a third, which four
+things are argued, when an answer may lean, and that a thing may keep a larger K than its threshold gives; its table has
+places three tenths of the mean of home's steps, and not as wide as that mean, do better than half the last step. "In
+the paper's words" is moved from the Opening to above that table, with home, the chord, the exchange, kept reads, a
+pair's ring and a beat added. The Opening has the mechanism's condition, says which sections need no point and no
+length, and names the one physical prediction registered. "And whose tie hangs on no criterion" is added wherever a K
+named before its data is spoken of. Put right in a line each: the slot told by signs at any K, a capacity that closes,
+the exact points of whole-number half-slopes, the cull's span, the error of parallax as a share of the depth, what
+degree past two was looked for, the three paints mixed evenly, the calm swings and the windy, the clusters that were
+blind, and the order turns factor in. The claims page has a kind `argued`, fifteen more rows of terms, 26 new rows
+(C2.35 to C2.37, C3.28 to C3.32, C4.40 to C4.45, C5.69 to C5.77, C6.9, C6a.23, C14.12) and 106 changed, with 32 more in
+the column Searched alone. No premise is moved and no result.*
