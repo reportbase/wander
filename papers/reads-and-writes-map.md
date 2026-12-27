@@ -10,7 +10,7 @@ is used is in `papers/reads-and-writes-state.md`; the claims, by kind and check,
 | --- | --- | --- | --- |
 | 1–6 | **Reads and Writes** | 2 | 0 |
 | 7–35 | For the reader | 0 | 3 |
-| 36–247 | The model on one page | 13 | 73 |
+| 36–247 | The model on one page | 13 | 72 |
 | 248–302 | Opening | 5 | 22 |
 | 303–304 | **Part I. Relation space** | 0 | 0 |
 | 305–493 | 1. Relation a and relation b | 20 | 52 |
@@ -66,7 +66,7 @@ Each bold head, and each italic head under it, with what it cites and, in bracke
 - 179: Left to physics — R1871, R1876, R1883
 - 188: Used in saying the four, and not derived from them — R1834
 - 192: In the paper's words — R1689, R1692, R1693, R1695, R1713, R1746, R1761, R1764, R1817, R1823, R1839, R1881, R1884
-- 208: To explore it, drop one thing — R1613, R1686, R1707, R1713, R1732, R1750, R1764, R1766, R1783, R1787, R1788, R1804, R1807, R1831, R1834, R1836, R1837, R1839, R1840, R1842, R1844, R1845, R1846, R1847, R1848, R1849, R1850, R1852, R1854, R1855, R1856, R1857, R1862, R1863, R1866, R1893, R1895, R1898, R1910, R1912 — `runs/home-goes-on/check.py`; `runs/one-page/drop.py`; `plans/home-goes-on.md`; `plans/one-rule.md` — [C0.5, C5.53]
+- 208: To explore it, drop one thing — R1613, R1686, R1707, R1713, R1732, R1750, R1764, R1766, R1783, R1787, R1788, R1804, R1807, R1831, R1834, R1836, R1837, R1839, R1840, R1842, R1844, R1845, R1846, R1847, R1848, R1849, R1850, R1852, R1854, R1856, R1857, R1862, R1863, R1866, R1893, R1895, R1898, R1910, R1912, R1914 — `runs/home-goes-on/check.py`; `runs/one-page/drop.py`; `plans/home-goes-on.md`; `plans/one-rule.md` — [C0.5, C5.53]
 
 ### Opening (line 248)
 
@@ -1092,7 +1092,7 @@ read again.
 - R1852: 150 (The model on one page, Where K is not free to grow); 208 (The model on one page, To explore it, drop one thing); 2553 (5, One rule for the step); 2573 (5, What could fit the step); 2825 (5, The floor is home's and not K's); 6338 (15a, For a thing that moves); 6448 (15a, A size from the thing); 7231 (Closing, Open questions)
 - R1853: 128 (The model on one page, A thing that holds still); 2204 (4, The quantization loss); 2587 (5, The loss is the steps still to come); 3860 (6, The swelling added round)
 - R1854: 109 (The model on one page, Put in for the write); 208 (The model on one page, To explore it, drop one thing); 2155 (4, Which K a read uses); 2492 (5, With K free, by a move); 2620 (5, K from home's last step); 7231 (Closing, Open questions)
-- R1855: 208 (The model on one page, To explore it, drop one thing); 2620 (5, K from home's last step); 6468 (15a, Ripples under a wave); 7231 (Closing, Open questions)
+- R1855: 2620 (5, K from home's last step); 6468 (15a, Ripples under a wave); 7231 (Closing, Open questions)
 - R1856: 208 (The model on one page, To explore it, drop one thing); 2739 (5, The width by many steps)
 - R1857: 109 (The model on one page, Put in for the write); 208 (The model on one page, To explore it, drop one thing); 2155 (4, Which K a read uses); 2711 (5, Half the last step); 2739 (5, The width by many steps); 7231 (Closing, Open questions)
 - R1858: 6494 (15a, Marks of its own making); 7231 (Closing, Open questions)
@@ -1148,7 +1148,7 @@ read again.
 - R1911: 1301 (2, Why reads should cross without a jump)
 - R1912: 150 (The model on one page, Where K is not free to grow); 208 (The model on one page, To explore it, drop one thing); 2903 (5, On any line, one condition)
 - R1913: 4753 (11, What no record tells)
-- R1914: 150 (The model on one page, Where K is not free to grow); 2918 (5, What a leaning read misses)
+- R1914: 150 (The model on one page, Where K is not free to grow); 208 (The model on one page, To explore it, drop one thing); 2918 (5, What a leaning read misses)
 - R1915: 1251 (2, Why one number should tell it); 1322 (2, Why every read has its K places)
 - R1916: 1207 (2, One sentence for most of it)
 - R1917: 5203 (13, A pull)

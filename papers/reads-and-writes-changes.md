@@ -2239,6 +2239,12 @@ photograph taken from straight above, and a coin held nearer the camera makes ev
 which nothing in the photograph shows. C9.6 has it and its check, `runs/coin/check.py`. It is the geometry of a camera,
 and classical. No ruling is made and no premise is moved.*
 
+*27 December 2026, the same day: the eight longest rows of the first page's table are shorter, about 1,330 words for
+1,650 (Tom: "yes, put the shorter rows in the table"). No row goes, and what is dropped, where it is worked out and
+how sure it is are as they were. What is left out is mostly figures, which are in the sections the rows point to or,
+for a home that does not stay between reads, in `plans/home-goes-on.md`. The row on no sharp answer now says that a
+read misses the quantization loss and the lean's own part together, and points to R1914. No premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
