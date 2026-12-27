@@ -1,3 +1,12 @@
+*`plans/one-sentence.md`, `runs/one-sentence/check.py` (27 Dec 2026, Tom, asked whether to work out whether one sentence can
+stand for all that is put in for the read: "yes, work out the one sentence"):* for most of it. "How a, b and c stand is how
+much there is of each to the others, with nothing added, and any way they can stand can be home." It has two halves, and
+neither gives the other: amounts alone have ends no other place can be carried to, and amplitudes have a phase added.
+Together they give one number to a pair, places alike at every K, what lies across, which weight, and how reads cross, the
+reads by a short argument with half turns in place of Salzmann's theorem. Outside it stay that there is no gap, how many
+members there can be, and that a read has a finite K. A swap, shorter to say than the first page and asking for more; no
+premise saved. A wording is offered, no ruling; the paper is unchanged.
+
 *`plans/lean-loss.md`, `runs/lean-loss/check.py` (27 Dec 2026, Tom, asked whether to work out how much a leaning read
 misses in all: "yes, work out how much a leaning read misses"):* two parts, the quantization loss and the lean's own,
 which multiply in what is kept and, for a fine read, add in what is missed. In the cycle the two together are how far
