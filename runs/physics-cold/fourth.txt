@@ -1,0 +1,87 @@
+
+1. THE ENERGY'S BAND: IN THE STEP FOR READ THEN WRITE, IN THE STEP SQUARED ONLY WITH THE WRITE IN TWO HALVES
+  e = 0.5, 20 orbits; the most the energy is off by
+    read, then write                 P/400 1.197e-02  P/800 5.725e-03  P/1600 2.799e-03   ratios 2.09, 2.05
+    write, then read                 P/400 1.197e-02  P/800 5.725e-03  P/1600 2.799e-03   ratios 2.09, 2.05
+    half a write, read, half a write P/400 7.914e-05  P/800 1.980e-05  P/1600 4.950e-06   ratios 4.00, 4.00
+
+2. THE BAND IS NOT THERE AT EVERY STEP; THE ANGULAR MOMENTUM IS KEPT AT EVERY STEP
+    P/200  energy off by up to 3.159e-04 (it is -0.5), farthest     1.50 (Newton's 1.5), angular momentum off 2.6e-14
+    P/50   energy off by up to 4.829e-03 (it is -0.5), farthest     1.52 (Newton's 1.5), angular momentum off 1.2e-14
+    P/20   energy off by up to 2.264e-02 (it is -0.5), farthest     1.60 (Newton's 1.5), angular momentum off 9.7e-15
+    P/10   energy off by up to 6.750e-01 (it is -0.5), farthest   417.96 (Newton's 1.5), angular momentum off 5.4e-14
+    P/6    energy off by up to 6.524e-01 (it is -0.5), farthest   695.59 (Newton's 1.5), angular momentum off 9.9e-13
+
+3. ONE OSCILLATOR: A TURN ONLY WHILE THE STEP IS UNDER 2/omega
+    omega h = 0.5: 1 - (omega h)^2/2 = +0.8750  a turn
+    omega h = 1.0: 1 - (omega h)^2/2 = +0.5000  a turn
+    omega h = 1.99: 1 - (omega h)^2/2 = -0.9801  a turn
+    omega h = 2.0: 1 - (omega h)^2/2 = -1.0000  no turn
+    omega h = 2.1: 1 - (omega h)^2/2 = -1.2050  no turn
+
+4. NEWTON'S PULL FROM THE PRESENT PLACE, ALONE, LEAVES THE ORBIT NO DECAY; THE DOUBLE PULSAR'S DECAYS
+    measured -1.247752e-12 +- 7.9e-17 (Kramer et al. 2021), general relativity -1.247827e-12, Newton's 0
+    off Newton's by 15794 of its errors, 5265 times the allowance (three errors) TCK used
+    off general relativity's by 0.95
+
+5. TCK'S BOUNDS ON A TICK ARE AT ONE ERROR; ITS ALLOWANCE ON THE AIMED READ IS AT THREE
+    C(e) = (pi/8)(1/G^4 - 5/G^6): -1.5708 at 0, -1.8070 at Mercury's, -3.9561 at 1/2: never above 0
+    Mercury        at 1 error(s): h/P < 3.13e-07, h < 2.382 s
+    Mercury        at 3 error(s): h/P < 5.43e-07, h < 4.126 s
+    double pulsar  at 1 error(s): h/P < 5.81e-06, h < 0.051 s
+    double pulsar  at 3 error(s): h/P < 1.01e-05, h < 0.089 s
+
+6. A CUBE'S LIGHT IS B TIMES ITS OWN D AT EVERY DISTANCE; IT IS THE PULL THAT IS NO FIXED AMOUNT TIMES D
+     0.5 sides off: D 1.740840, light over B D = 1 (each direction met has the brightness B), pull over D 0.5417
+       2 sides off: D 0.230837, light over B D = 1 (each direction met has the brightness B), pull over D 0.6919
+      20 sides off: D 0.002498, light over B D = 1 (each direction met has the brightness B), pull over D 0.9526
+    pull over D moves by 76%;  D of a ball, pi (R/d)^2, is an angle: its share of the hemisphere is (R/d)^2
+
+7. THE SAME TOTAL THROUGH EVERY SURFACE DOES NOT MAKE IT EVEN OVER DIRECTIONS
+    a push of (1 + 0 cos)/r^2 from a point: through every ball round it 4.000 pi; ahead 1, behind 1
+    a push of (1 + 1 cos)/r^2 from a point: through every ball round it 4.000 pi; ahead 2, behind 0
+
+8. OPPOSITE DIRECTIONS CANCEL IN ANY REGION ALIKE ON BOTH SIDES OF THE PLACE, NOT ONLY IN A BALL
+    a box 6 by 2 by 1 centred on the place     pull along its length -0.000
+    the same box, its centre 0.4 along         pull along its length +0.151
+
+9. A PULL ADDED UP FROM POINTS THROWN AT RANDOM ROUND THE PLACE HAS NO STANDARD ERROR
+    the mean of the square of one point's pull, points nearer than r0 left out: (4 pi/3)(1/r0 - 1/R), without end as r0 -> 0
+    a ball of 10, its centre +2 off, 400,000 points, 60 throws: median +8.45 (exact +8.378), middle two thirds +-1.09, farthest 14.19
+    a ball of 10, its centre -3 off, 400,000 points, 60 throws: median -12.55 (exact -12.566), middle two thirds +-0.65, farthest 5.88
+
+10. PULL OVER LIGHT IS 4 PI G TIMES THE MASS-TO-LIGHT RATIO
+    G rho (4R/3)/B = 0.622222;  M/L = 0.049515;  4 pi G M/L = 0.622222
+
+11. THE EVEN SPREAD ON A FLAT RECEIVER: HALF THE CAUCHY, AND WHERE ITS HALVES ARE
+    D = 2: total 0.500000, height at the foot times d^1 0.159155, half within 1.0000 d of the foot
+    D = 3: total 0.500000, height at the foot times d^2 0.079577, half within 1.7321 d of the foot
+    D = 4: total 0.500000, height at the foot times d^3 0.050661, half within 2.2644 d of the foot
+    D = 5: total 0.500000, height at the foot times d^4 0.037995, half within 2.7002 d of the foot
+
+12. READS FROM THE RETARDED PLACE: LAPLACE'S GAIN IS A SHARE OF THE ANGULAR MOMENTUM (equal masses)
+    4 pi (mu/M)(v/c) = 1.57080e-02 at v/c = 0.005 (RWC run 3: Delta L 3.92706e-3 with L 0.25: 1.57082e-02)
+
+13. THE FIXED TICK'S TURN IN CLK: THE LAST ANGLE, WRAPPED TO HALF A TURN, WAS DIVIDED BY 1,000 ORBITS
+    e = 0.88, 400 steps an orbit, 1,000 orbits: last angle +1.3679 (CLK's 1.368); the whole turn -23.765, -2.38e-02 an orbit
+      800 steps an orbit: -8.968e-03 an orbit; C(e)(2 pi h/P)^2 = -1.007e-02
+     1600 steps an orbit: -2.452e-03 an orbit; C(e)(2 pi h/P)^2 = -2.518e-03
+     3200 steps an orbit: -6.230e-04 an orbit; C(e)(2 pi h/P)^2 = -6.295e-04
+      400 steps an orbit: C(e)(2 pi h/P)^2 = -4.029e-02
+
+14. A CYCLE WHOSE STEP FOLLOWS THE ORBIT KEEPS ITS ENERGY AND ITS AXIS AT ANY NUMBER OF STEPS
+    e = 0.88, 10 steps an orbit, 100 orbits: energy off by 4.6e-14, axis turned by 1.4e-14
+    e = 0.88, 40 steps an orbit, 100 orbits: energy off by 2.2e-14, axis turned by 5.4e-15
+
+15. OVER A SHEET THE PULL SQUARE TO IT HAS A LIMIT; THE SUM OF THE MAGNITUDES HAS NONE
+    G sigma = 1, d = 1, R = 1e+01: square to it 5.6580, magnitudes 14.5
+    G sigma = 1, d = 1, R = 1e+04: square to it 6.2826, magnitudes 57.9
+    G sigma = 1, d = 1, R = 1e+08: square to it 6.2832, magnitudes 115.7
+
+16. LATE AND AIMED READS: WHAT IS SAID OF THE MOMENTUM FOR UNEQUAL MASSES (RWC run 3's own figures)
+    aimed by velocity, masses 1 : 3, as v/c doubles: 1.25e-05, 5.00e-05, 2.00e-04: x4.0, x4.0: second order
+
+17. A CAP OF EVEN PULL ABOUT THE PLACE, NO FACE IN IT, PULLS BY pi/(1 + s^2)
+    edge at s = 0.5: 2.513274, pi/(1+s^2) = 2.513274
+    edge at s = 1: 1.570796, pi/(1+s^2) = 1.570796
+    edge at s = 2: 0.628319, pi/(1+s^2) = 0.628319

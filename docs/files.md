@@ -6,6 +6,14 @@ more than one at a, and only puts the names in one bit; and two reads kept, the 
 twice the way from home to the nexus, whatever the two are, with no size known (Gauss's double weighing). §2 still says
 "What it costs is the name". No ruling, and nothing in the paper changed.
 
+*`plans/why-one-read.md`, `runs/why-one-read/check.py` (27 Dec 2026, Tom, asked whether to look for a reason why any two
+places should have a read between them: "yes, look for a reason for the read between them"):* because how b and c stand does
+not hang on how much of a there is. Hold b : c and let a run, and that is a read out of a; every other place has one b : c,
+so a has one read with it and no more (exact). Nothing marks a as the only home, so any two places have one, and where no
+place is preferred it is enough to ask the clause of one home. For reads out of a, b and c it gives that they cross without
+a jump too. A reason and no proof, and no premise is saved. A wording is offered, no ruling; the paper is unchanged.
+
+
 *`plans/why-a-third.md`, `runs/why-a-third/check.py` (27 Dec 2026, Tom, asked whether to look for a reason why a third
 should be possible: "yes, look for a reason for the third"):* why the other thing put in for the read should hold. Because a
 and b have no size: their ratio is then told by reads crossing and not by dividing amounts, and a pair alone has nothing to
@@ -213,6 +221,13 @@ read from two or three vantages, each with its own record, one record shifted by
 kept places share no point (a linear check, scipy): never caught with two vantages in the plane; caught at about half
 the acts with three in the plane and with two in space, on every path. Every prediction in `plans/key-moving.md` held;
 output in `check.txt`, about two minutes.
+
+*`runs/key-held/check.py`, is the key complete for the move with K held (27 Dec 2026, Tom: "Plan the held move", then
+"yes" to the run):* a pair's ring at K = 2, things moving at most 1/32 of a place an act under three laws with a most,
+written with home at the middle of what the kept places leave, widened by m = 1/16 after each act (R1847). Read with the
+right m the kept places held every thing at every act; with m = 1/32 or 1/8 none at every act. Two writers first part at
+act 3, for |m − m′| of things. Every record is the handover's of a still place (exact, fractions). A writer whose m is
+under the thing's move loses it. Every prediction in `plans/key-held.md` held; output in `check.txt`, twenty seconds.
 
 *`runs/read-alone/whole.py`, the Cauchy as the read's mechanism, and which K keep the composition (26 Dec 2026, Tom:
 "it can't be pulled out as a stand alone part . it is the mechanism."; "yes").* The check of R1878 and R1879 (output
@@ -844,6 +859,17 @@ paper, and the two lists put together. Forty-four repairs, made the same day, mo
 thing or without the condition it holds under (KAL's slots, Mercator's formula, the least error along a link, what a
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
+
+*`plans/physics-cold-4.md`, `runs/physics-cold/fourth.py` (27 Dec 2026, Tom, asked whether to read it next: "yes, read
+section 6.4.1 cold"): §6.4's opening and §6.4.1 of *Reads and Writes in Physics* (lines 1051 to 1225), read as its
+earlier parts were. The paper not changed. Forty-one repairs listed, one with a wording for Tom to rule on (R1576's
+sheet); every formula was worked again and is right. Newton's pull from the present place gives no decay, so it does not
+pass the double pulsar by itself; a fixed tick's turn of the axis in CLK is 2.4·10⁻² rad an orbit, backward, the run
+having divided a wrapped angle; the energy's band goes as the step unless the write is taken in two halves; an orbit's
+own clock keeps the ellipse at any number of steps, so what is left over is an even tick's; a pull has its direction
+with nothing faced; and the text still has a pull as one read, a thing with a heat of its own and a handle on a tick,
+against R1774, R1234 and R1877. The two paragraphs on the cycle are drafted whole. The check's output is beside it, in 9
+seconds (it needs numpy and scipy).*
 
 *The physics paper's §6.1 to §6.3 repaired (27 Dec 2026, Tom, asked whether to make them: "yes").*
 `papers/reads-and-writes-physics.md`: §6.1 counts each direction by the receiver's cosine and says its letters, and has

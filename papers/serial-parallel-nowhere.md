@@ -14497,6 +14497,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The physics paper read cold, its §6.4.1** (27 Dec 2026; Tom, asked whether to read it next: "yes, read section
+  6.4.1 cold"; `plans/physics-cold-4.md`, `runs/physics-cold/fourth.py`; no ruling). *Reads and Writes in Physics*,
+  lines 1051 to 1225, a pull on the same stage and the read–write cycle a pull plays, read by a Claude new to it and by
+  the one that keeps the paper; the paper not changed. Forty-one repairs listed, one with a wording for Tom to rule on:
+  over a sheet distance culls only the part of the pull square to it, the magnitudes growing as a logarithm (R1576).
+  Every formula was worked again and stands. The three that matter most: Newton's pull from the present place does not
+  "pass" the double pulsar, since it has no decay, and the measured one is 15,794 of its errors from none; CLK's fixed
+  tick turns the orbit's axis 2.4·10⁻² rad an orbit, backward, and not 1.4·10⁻³, which was a wrapped angle divided by
+  1,000 orbits (its verdict stands); and the energy's band shrinks as the step for the cycle described, as its square
+  only with the write in two halves. No run was made; no premise moves; no new number.
 - **The physics paper's §6.1 to §6.3 repaired** (27 Dec 2026; Tom, asked whether to make them: "yes";
   `plans/physics-cold-3.md`, "What was done"; no ruling). *Reads and Writes in Physics*, §6.1 to §6.3, with the lines
   of §6.4.1 and §11 they reach: all thirty-one. The corner is said to be the receiver's cosine's; Kelvin's image stands
@@ -14600,6 +14610,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   R1855 and R1865: the layer that breaks at its middle does all of the write's rule for a thing that holds still, and
   for one that moves two things keep one place at each act, neither with places that narrow. Thirty repairs are listed
   and none made.
+- **Is the key complete for the move with K held** (27 Dec 2026; Tom: "Plan the held move", then "yes" to the run;
+  `plans/key-held.md`, `runs/key-held/check.py`; no ruling). R1905 left the move with K held open. There m, the most the
+  thing can move between acts, is put in (R1847). Read with the right m the record's kept places held a moving thing at
+  every act; with m half or twice as large, none at every act, under all three laws with a most. Two writers with
+  different m first write different records at act 3, for |m − m′| of things. The handover makes every such record, so
+  none tells m. An m under the thing's move loses it. So with K held one number of the move goes in the key; with K free
+  none. Made-up places and moves, never evidence about the world.
 - **Is the key complete for a thing that moves** (27 Dec 2026; Tom: "Plan the moving case", then "yes" to the run, to
   drafting the ruling and to recording it; `plans/key-moving.md`, `runs/key-moving/check.py`; ruled as R1905, and *Reads
   and Writes* §11 says so). R1903 left the moving case open. Read by the first page's write, one record of a thing that

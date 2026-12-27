@@ -2043,6 +2043,24 @@ could join". The Closing's question of why a pair is the same pair with or witho
 now asks whether a third has to be possible. New claim C2.45, new check `runs/why-a-third/check.py`. The first page is
 as it was.*
 
+*27 December 2026: the first page read cold after R1898 and R1900, and its repairs (Tom: "yes, read the first page
+cold"; "yes, make the repairs"). "A read of what was kept" now says what is meant, home and its last step, and not the
+kept place, by which K would never come down for a thing that moves. The loss of about a tenth has back its condition,
+moves small beside the ring. A home's miss of a third is a mean square. "Handed over" is no longer said of a K, since
+the handover is the stretch. The first read's home and K are said to be any. What is exact after the argued step is so
+once that step is granted. *Record* is said before the table uses it. That crossing names the ratios is said once. Two
+rows of the table that measured themselves against the half say so, or no longer do. No premise, number or ruling is
+changed.*
+
+*27 December 2026, the same day: the first page's second pass, from a Claude that had not seen the work (Tom: "yes,
+make the repairs"). K is the first count at which the fisheye next to home is no more than the paint's threshold, and
+not below it, here and in §4's "What K is", since the first count's own case is the two being equal (R1898). What
+falls by a half every two reads is one bound on home's step and on how far home is off, and either may rise at first.
+The reads near the start that leave nothing new are up to about log₂ of the first K, here and in §5. The six and the
+two are of the long run. A place is π/K where once right round is 2π. A read has its places at every K. "Line" is a
+read's, and a width has a limit. Vantage, paint, the two shares, a lean and the half are said where first used. That
+the next read runs along the same line is not said, and is left for Tom. No number or ruling is changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
