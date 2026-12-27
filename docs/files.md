@@ -1088,6 +1088,14 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*`plans/physics-cold-8.md`, `runs/physics-cold/eighth.py`, `runs/physics-cold/eighth-ge.py` (27 Dec 2026, Tom, asked
+whether to read them next: "yes", then "proceed"; no ruling): the physics paper's §6.5 to §6.8 read cold, by two
+Claudes that had not seen the work and by the one that keeps it. Forty-five repairs, three passages drafted, and a
+wording for Tom that refines R1502. Four sentences are wrong: an absorbing surface's floor is not the breaking squared;
+the loss and the film add outright and not in quadrature; the film does move the dip's place; and it is not body rates
+that free a chart of gimbal lock. The second script takes a directory with the wafer's data, which are not kept here.
+Nothing in the paper is changed by it. From §7 the paper is still to be read.*
+
 *The physics paper's §6.4.4 repaired (27 Dec 2026, Tom, asked whether to make the repairs and record the wording: "yes,
 make the 27 repairs and record the ruling"; R1920).* `papers/reads-and-writes-physics.md`: §6.4.4 is written anew with
 all 27, and has a passage of its own on whose curve it is. R1920 is the rule that comes of it, that a neighbour moves a

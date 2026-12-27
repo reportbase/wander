@@ -1,0 +1,25 @@
+lam kap  |loss only floor(rho) film-only floor both | sum  quad | place(cross): real-index arctan n, bare, +film, meas
+  665 0.1029 | 0.0532 0.0651 0.1178 | 0.1182 0.0840 | 79.116 79.176 78.939 78.984 | Rp place bare 79.168 film 78.898
+  725 0.0750 | 0.0390 0.0560 0.0947 | 0.0950 0.0682 | 78.471 78.505 78.336 78.339 | Rp place bare 78.500 film 78.305
+  785 0.0604 | 0.0315 0.0496 0.0809 | 0.0811 0.0588 | 78.038 78.062 77.931 77.923 | Rp place bare 78.058 film 77.906
+  845 0.0519 | 0.0272 0.0448 0.0718 | 0.0719 0.0524 | 77.731 77.748 77.642 77.645 | Rp place bare 77.745 film 77.621
+  905 0.0460 | 0.0241 0.0409 0.0650 | 0.0651 0.0475 | 77.509 77.523 77.434 77.438 | Rp place bare 77.520 film 77.416
+  965 0.0413 | 0.0217 0.0378 0.0594 | 0.0595 0.0436 | 77.344 77.356 77.280 77.290 | Rp place bare 77.354 film 77.264
+ 1025 0.0371 | 0.0195 0.0352 0.0546 | 0.0547 0.0402 | 77.218 77.228 77.163 77.174 | Rp place bare 77.226 film 77.149
+ 1085 0.0332 | 0.0174 0.0330 0.0503 | 0.0504 0.0373 | 77.121 77.128 77.072 77.087 | Rp place bare 77.127 film 77.060
+ 1145 0.0280 | 0.0147 0.0310 0.0457 | 0.0457 0.0343 | 77.041 77.046 76.999 77.014 | Rp place bare 77.045 film 76.989
+ 1205 0.0247 | 0.0130 0.0292 0.0422 | 0.0422 0.0320 | 76.951 76.955 76.914 76.933 | Rp place bare 76.954 film 76.906
+ 1265 0.0220 | 0.0116 0.0277 0.0392 | 0.0393 0.0300 | 76.885 76.888 76.852 76.861 | Rp place bare 76.887 film 76.845
+ 1325 0.0195 | 0.0103 0.0263 0.0366 | 0.0366 0.0282 | 76.829 76.832 76.800 76.813 | Rp place bare 76.831 film 76.794
+ 1455 0.0147 | 0.0078 0.0238 0.0315 | 0.0315 0.0250 | 76.743 76.744 76.720 76.750 | Rp place bare 76.744 film 76.715
+ 1515 0.0124 | 0.0066 0.0228 0.0294 | 0.0294 0.0237 | 76.741 76.742 76.721 76.708 | Rp place bare 76.742 film 76.717
+both/sum  range 0.9959133597752792 0.9996990769539642
+both/quad range 1.2144248723559719 1.4013425307629304
+n scored 160 665.0 1530.0 kappa 0.010846454010529567 0.10287142674016148 vertex n 152 705.0 1530.0
+shift of crossing by kappa (deg): median 0.0082 max 0.0598  by film: median -0.0593 max -0.0197 min -0.2363
+meas-bare median -0.046 worst -0.192  meas-arctan n: median -0.038 worst -0.137  meas-film median 0.012 worst 0.044
+Rp place shift by film: median -0.070 range -0.269 -0.024  |rho| min shift by film median -0.060
+kappa shift in Rp place: median 0.0067 max 0.0517
+meas/bare |rho| floor median 2.89 range 2.42-4.97; squared median 8.33 range 5.84-24.72
+film/bare Rp floor (power) ratio model: median 8.13 range 4.89 24.49
+spread of arctan n over scored: 76.73-79.12

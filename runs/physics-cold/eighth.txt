@@ -1,0 +1,33 @@
+1. Two charts: where the best point is
+   4k/(1+k)^2 - 1/(1+u^2) = 0 ; u at k=1: 0 ; k where u=1: 2*sqrt(2) + 3
+   lens, 2+s+1/s: least at s = [1] ; the same at s and 1/s: True
+2. An absorbing surface: the breaking, the floor, and what joins them
+   n=1.5: breaking/kappa 1.44444, floor/kappa^2 0.0771605, floor/breaking^2 0.0369823 = R_s/4 0.0369822, shift/kappa^2 0.0833334
+   n=2.0: breaking/kappa 1.25, floor/kappa^2 0.140625, floor/breaking^2 0.09 = R_s/4 0.09, shift/kappa^2 0.5
+   n=3.5: breaking/kappa 1.08163, floor/kappa^2 0.21085, floor/breaking^2 0.180224 = R_s/4 0.180224, shift/kappa^2 1.46429
+   n=4.0: breaking/kappa 1.0625, floor/kappa^2 0.219727, floor/breaking^2 0.194637 = R_s/4 0.194637, shift/kappa^2 1.75
+3. The scattering counts: 15 deg over 150 deg, silver 4748, gold 3988
+4. The Cayley step and the half turn
+   (I-A)^-1(I+A) = I+2(A+A^2)/(1+|a|^2): True
+   tan(theta/4) at a half turn 1, at a full turn no value; tan(theta/2) at a half turn no value
+5. Euler angles near their corner: error with an offset over the error with none (runs/drn/gimbal.txt)
+   outdoor_45_1       pitch 85.69  4.84e-13 -> 2.71e-05  x 5.6e+07
+   outdoor_forward_3  pitch 89.51  1.40e-12 -> 1.43e-06  x 1.0e+06
+   indoor_forward_7   pitch 89.92  1.48e-10 -> 2.46e-05  x 1.7e+05
+   indoor_45_9        pitch 89.71  5.47e-12 -> 3.12e-07  x 5.7e+04
+   indoor_forward_7   pitch 89.69  1.48e-10 -> 4.26e-06  x 2.9e+04
+   indoor_45_14       pitch 89.36  8.08e-12 -> 1.41e-07  x 1.7e+04
+6. Three laws on the detector chord
+   turn, dtheta/dh = 1/sqrt(h v): True (a root, not rational); sech 1.8 = 0.322, sech^2 = 0.104
+   the boost weight between two places h1, h2: a logarithm, (1/2)ln(h(1-h)^-1); check True
+   ALICE 5.02 pp, density at 1.5 over at 0.1: 1.084; at 3.375 over at 0.1: 1.031
+7. The loss and a film on the dip, |r_p/r_s| at its least (index 1.60, 4.56 nm; made-up round values near germanium's)
+   800 nm: loss 0.0389, film 0.0484, both 0.0871; their sum 0.0873, root of squares 0.0621
+   1000 nm: loss 0.0153, film 0.0365, both 0.0517; their sum 0.0518, root of squares 0.0396
+   1200 nm: loss 0.0110, film 0.0294, both 0.0403; their sum 0.0404, root of squares 0.0314
+   1500 nm: loss 0.0069, film 0.0228, both 0.0297; their sum 0.0297, root of squares 0.0238
+8. Rutherford: the law's own free power of s at 30, 22.5 and 15 degrees: -3.86
+   gold, quotient over its median: 0.8946 to 1.2850
+9. The product and the part: 4hv at h+v=1, k=v/h, less 4k/(1+k)^2 = 0 ; the matched load has 1/2 of what the source gives
+   light: (z-1)/(z+1) at the wave impedance z=1/n, less (1-n)/(1+n) = 0
+10. Drone: the fewest steps 8798 ; one Cayley step at 10 rad/s and 2 ms is off by 6.7e-07 rad
