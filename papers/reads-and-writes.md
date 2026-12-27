@@ -192,9 +192,10 @@ narrow they are, the clause still serves while that is in up to about half the r
 That is on one line. Where the line turns there is less room: about two reads in five by quarter turns, and one in
 twelve where the lines may lie anyhow. By places half as wide as the step, any chance of it is taken (R1912). What a
 leaning read misses is the quantization loss and the lean's own part together, and by places as wide as home's last
-step home cannot run away, on any line, while the lean's part is the smaller (R1914). Some leans no narrowing mends.
-Where K stays at 2, and a read tells only which side of home a thing is on, one step as large as the spread of the
-thing's moves still serves, and for a thing that holds still the steps have to shrink more slowly than by halves.
+step home cannot run away, on any line, while the lean's part is the smaller (R1914). Running away is said of the mean
+of the squares over many runs: just past the limit most runs still close in, and a few go far. Some leans no narrowing
+mends. Where K stays at 2, and a read tells only which side of home a thing is on, one step as large as the spread of
+the thing's moves still serves, and for a thing that holds still the steps have to shrink more slowly than by halves.
 Sharpness is a limit. It is wanted only where every read of a thing that holds still is to leave all its bits, and by
 the stretch (the next paragraph). An answer that leans tells such a thing without end as well, more slowly.
 
