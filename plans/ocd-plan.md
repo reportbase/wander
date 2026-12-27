@@ -76,3 +76,10 @@ line; a 100 m profile with its ends used for the regional keeps half the total, 
 With the built depth supplied, the total gives the missing mass to 5% (P1) and 19% (P2) of the independent figure, and
 then the height follows to about 10%. So in data the three numbers of R1300's curve are not independent: the width is
 needed to correct the total. Hammer's method is used on surveys much wider than the anomaly for that reason.
+
+*27 December 2026, from the physics paper's cold reading (`plans/physics-cold-7.md`, `runs/physics-cold/seventh.py`,
+part 2): the clay was measured three ways, and the "up to about 150 kg/m³" is the gap between the two lower ones, not
+from the highest. At the tunnel's level, read by eye off the source's Figure 3, they are about 1,720 kg/m³ (logged in
+the borehole, which the authors take for the nearest), 1,860 (by water content) and 2,170 (by weighing, which they take
+for too high), and make 61 to 68, 70 to 77 and 89 to 97 t/m. So the 71 and 61 come to what the log makes. O1's verdict
+stands: it was not killed by the range it was set, and would not be by the log's.*

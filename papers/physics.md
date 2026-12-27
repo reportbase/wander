@@ -348,13 +348,14 @@ Then (SPN R440; Tom: "proceed with recommended changes") a real-data test of the
 
 ### 2.1 On real data
 
-- **A buried tunnel's depth, and S2's orbit** (FCL run 11, KPL runs 2–6, 24–25 November). The Březno railway tunnel's two
-  gravity profiles (Blecha and Mašín, read from a figure, predictions after the values were seen) fitted with the
+- **A buried tunnel's depth, and S2's orbit** (FCL run 11, KPL runs 2–6, 24–25 November). The Březno railway tunnel's
+  two gravity profiles (Blecha and Mašín, read from a figure, predictions after the values were seen) fitted with the
   Cauchy's curve give its depth from the profile's width alone, no density: 18.9 ± 2.3 m and 13.6 ± 1.8 m against
   mid-heights 16.25 and 17.25 m. S2 about Sgr A* (Gillessen et al. 2017, VizieR J/ApJ/837/30): its 145 places give the
-  clock (16.1 of the observer's years) and the shape (e 0.869–0.880), the size only as an angle; its 44 radial velocities,
-  amounts, give the distance (8.6 kpc) and the mass (4.6·10⁶ suns) within 4% of the paper's; a 1–3% gap to the paper's
-  orbit stays, not the frame, the amounts or the light's travel time.
+  clock (16.1 of the observer's years) and the shape (e 0.869–0.880), the size only as an angle; its 44 radial
+  velocities, amounts, give the distance (8.6 kpc) and the mass (4.6·10⁶ suns) within 4% of the paper's; a gap to the
+  paper's orbit stays, half a percent in the shape once the dates are in and 2% in the size, not the frame, the amounts
+  or the light's travel time.
 
 - **Two levels of light per level of distance** (MAG, `plans/mag-plan.md`). On the Hipparcos stars, with distance from
   parallax and kind from the spectrum:

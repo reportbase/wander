@@ -496,16 +496,16 @@ amount changes with distance, so the clean split is the ball's. And a ball hidde
 share and its whole weight to the pull: the share counts a direction once, the pull sums all along it (COS, exact;
 `../../plans/cos-plan.md`; essay 33 §14).
 
-That clean split rests on one premise, which light and gravity share: what a direction carries does not depend on how far
-along it its source lies. For light it is the brightness theorem, a surface as bright per direction near as far; for
+That clean split rests on one premise, which light and gravity share: what a direction carries does not depend on how
+far along it its source lies. For light it is the brightness theorem, a surface as bright per direction near as far; for
 gravity it is that a direction's pull is the matter along it, wherever that matter sits. Each is the inverse square and
 nothing else, and from it, summing the directions, come Newton's shell theorems and a ball's light and pull on one share
-of the sky, their ratio free of distance (CLM, LGS, exact; essay 33 §15). The near and far of this essay is a look's; the
-premise is why a pull has none of its own along a direction, and only the amount. Read on a curve, the split is the same one: a pull's width
-reads where the mass is, unmoved by its neighbours, and its height reads how much, of everything in view, so a mass
-read from a curve is the whole site's until the other bodies are taken out (DEN, R1315; essay 33 §16). And gravity in time is a read and a write in turn, each body reading the pull of the others' writes at its place and moving by it:
-every finite step of that cycle keeps momentum and angular momentum exactly, and Newton's motion is its limit (RWC,
-exact; essay 33 §19).
+of the sky, their ratio free of distance (CLM, LGS, exact; essay 33 §15). The near and far of this essay is a look's;
+the premise is why a pull has none of its own along a direction, and only the amount. Read on a curve, a pull's width
+tells how deep the mass is and its height, with that depth, how much there is. Neighbours move both, so neither is one
+body's until the others are taken out (DEN, R1920; essay 33 §16). And gravity in time is a read and a write in turn,
+each body reading the pull of the others' writes at its place and moving by it: every finite step of that cycle keeps
+momentum and angular momentum exactly, and Newton's motion is its limit (RWC, exact; essay 33 §19).
 
 Near and far also say which dimension the inverse square belongs to. Spread evenly from a point and laid on a flat
 surface, directions land as the Cauchy of that dimension, its height falling as 1/d^(D−1): the inverse square only at

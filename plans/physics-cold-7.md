@@ -8,7 +8,7 @@ what they lean on. My list was made first and was not shown to it. Each point be
 the rulings, in the runs' own plans and outputs, in the two sources that are open, or by calculation
 (`runs/physics-cold/seventh.py`, its parts named in brackets). Line numbers are the paper's as it stood. There are 27
 repairs. One of them touches a ruling's words (R1315), and a wording for it is offered below. Nothing in the paper was
-changed by the reading.
+changed by the reading. The repairs were made the same day, below.
 
 **In short.** The figures come out as the runs have them, all but one, which is a rounding. What is wrong is what is
 said of them. Four matter most. The section says that a curve's width tells where a thing is "unmoved by the
@@ -19,6 +19,25 @@ density", where the authors measured that density three ways. The one they take 
 run's 71 and 61 are at it and not short of it (row 6). And it does not say that at Březno the predictions were written
 with the values already seen, nor that over the one other site where the rule was tried, a cave 24 ft down, it reads 7
 ft (rows 9 and 10).
+
+## What was done
+
+27 December 2026 (Tom, asked whether to make them and record the wording: "yes, make the 27 repairs and record the
+ruling"). All 27 are made as listed below, the section as drafted, and the wording is R1920. With these differences.
+
+- The draft had "the data cannot tell the neighbours from a wall". That rested on DEN's lined figure, which row 4 has as
+  wrong. In its place: the wall would account for about a third of what is short, (7,454 − 6,320)/(7,454 − 3,778).
+- §6.4.3 said that "the one profile here on even stations over a depth known from plans" lies too deep for its stations
+  to show anything. There are three, with Březno's two, and all lie too deep, their half-ripples under 10⁻⁷.
+- The passage on Březno's depths says that the values, and not the half-width, were read from the figure and fitted.
+
+The lines of "Seen on the way" are put right too: §1.3, §4.5, §6.4.1 and §6.5 of the paper; *Reads and Writes* §13, with
+a change note; essays 4 and 33 and `papers/essays/corrections.md`; `papers/physics.md`; a note beside R1302, R1311 and
+R1315; and a dated note at the end of `plans/den-plan.md`, `plans/ocd-plan.md` and `plans/abr-plan.md`.
+
+Checked: each figure of the new section against the script's output or the runs'; the two new references by Crossref and
+OpenAlex; every ruling named before is still named, but for R1435, which R1632 replaces; the map and the claims page.
+`npm test` was not run, since no page is touched.
 
 ## Repairs: said as so, and not so as it stands (14)
 

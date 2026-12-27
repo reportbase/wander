@@ -2269,6 +2269,12 @@ moving thing neither does reliably, so there the rule is kept with the record. T
 paragraph's are narrowed to match, and its checks gain `runs/across-told/check.py` and `runs/across-moving/check.py`.
 C10.6 changed; the Closing's open question and the state page's limit are narrowed. No premise is moved.*
 
+*27 December 2026, the same day: §13's tunnels in step with the physics paper's §6.4.4 as repaired
+(`plans/physics-cold-7.md`; R1920). The values at Březno were seen before the predictions were written, the instrument
+at Birmingham is a gradiometer, the −7,454 is of a tunnel with no wall, and the Březno masses are set against each of
+the clay's measured densities. A neighbour moves a curve's width as it moves its height. No premise is moved, and no
+claim's row changes.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
@@ -2478,3 +2484,17 @@ nearer the line than the standpoint, a row that repeats at known places, and sha
 length, had as a ratio against a counted step. What failed in ACT, ACS and SEP is told in words. Letters are said. The
 section is six passages, and its title has "Gauss's total with no π" for "the joins with no π". §1.1 points to it for
 the ripple. Six references are added, and "Code and data" has the section's plans. No run's verdict is changed.*
+
+*27 December 2026: §6.4.4 read cold and its 27 repairs made (Tom, asked whether to make them and record the wording on a
+curve's width and height: "yes, make the 27 repairs and record the ruling"; `plans/physics-cold-7.md`; R1920). Put
+right: a neighbour moves a curve's width as it moves its height, where the paper had the width unmoved by it and,
+nineteen lines on, moved 14%; a fit over 8 m of road does not hold the whole site's mass; the 14% and the 46% are of two
+computed curves and not of the readings; the −7,454 is the authors' model's tunnel, with no wall round it; the Březno
+masses are set against what each of the clay's three measured densities makes, where the paper's range began at one that
+no one had measured; 71 and 61 t/m come only with the built depth put in; the first depth is 1.1 of its errors off and
+not 1.2; and the inside of a shell from a chord's two ends is Newton's own proof. Told now: that the Březno values had
+been seen before the predictions were written, that a ball's curve fits as well, that over Medford Cave the rule gives 7
+ft for 24, that the first fit at Birmingham was a mirror solution, two killed predictions, and that the kill of the mass
+is 2.1 errors where the depth moves with it. S2's orbit is two sentences and a pointer to §4.5, where the gap to the
+paper's orbit is said by its parts. §1.3, §6.4.1 and §6.5 are in step, and §6.4.3 has three profiles over a known depth
+where it had one. Two references are added, and "Code and data" has OCD's plan. No run's verdict is changed.*

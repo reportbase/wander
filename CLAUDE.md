@@ -451,6 +451,7 @@ in full. The short lines use the current words; a line kept from before 20 Dec 2
 - Take examples that are cleanly Cauchy-based; do not use the heart. (R1346)
 
 ### Gravity
+- A curve over buried mass is drawn by everything near it: a neighbour moves its width as it moves its height, so neither the depth nor the mass read from it is one body's until the others are known and taken out. Never say the width is unmoved by the neighbours, nor that the curve holds the whole site's mass. (R1920, refining R1315)
 - Two sums are told apart: the pull at a place, over the directions there, and Gauss's total, over a closed surface, each mass's share in it all or none of the directions seen from the mass. All or none is told with no π; π comes in where the directions are counted against the whole round. Never say 4πG is an account of the pull at a place. (R1917, refining R1301)
 - A pull at a place is the reads of two vantages there, back to back, taken together. Say "a pull is reads" or "a pull read at a place", never "a pull is a read"; it is not yet the dual vantage, and its payload is never called that. (R1774)
 - The read is the stage to various plays: never say "take". There is one read–write cycle, played as dynamics or as faced observation; a pull's amount, sum and move under scaling are its payload's. Never say gravity is a read. (R1632)

@@ -53,6 +53,9 @@ put right; if one turns up again, the paper's side stands):
   the corner, or nexus, is where it ends (R1822, narrowing R1677).
 - *A read is the density map itself*, or "the heat map itself" (14, and any that say it). A read lays K places on the map, all at
   once, and by them holds the whole; it is not the map (R1881, changing R1540).
+- *A curve's width is unmoved by the neighbours, and its height holds the whole site's mass* (4, 33; put right on 27
+  December). A neighbour moves both, and neither the depth nor the mass is one body's until the others are taken out
+  (R1920).
 - *A pull at a place is added with no π* (33, 39; put right on 27 December). Two sums are told apart: the pull at a
   place, over the directions there, and Gauss's total, over a closed surface. What is told with no π is the second, all
   or none (R1917). The rows of masses in 33 and 17 are rows of long rods seen end on.
@@ -393,7 +396,6 @@ Writes* cited.
 
 ## 33 One stage, three plays
 
-- low, B, l.265 "about 12% off" and l.270 "to about an eighth". 15.6 against 16.75 is 7% short (plans/fcl-plan.md l.908: 6.8%); 12 and 13% are the two profiles' own error sizes. Fix: "about 7% short, within its error".
 - C: 3 wrong. l.481 §7 "Writes the read takes for a continuum" and l.836 §7 "A write's own heat: the pull" (both now only in the physics paper, §6.4); l.836 "Gravity on the stage, in one account" (in neither; §13 has the pull). Also l.653 "now opens on it as its central hypothesis": the paper opens on relation space, the hypothesis is in §15.
 
 ## 34 The Tangent Bridge, in brief
