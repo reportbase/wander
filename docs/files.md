@@ -213,6 +213,13 @@ kept places share no point (a linear check, scipy): never caught with two vantag
 the acts with three in the plane and with two in space, on every path. Every prediction in `plans/key-moving.md` held;
 output in `check.txt`, about two minutes.
 
+*`runs/key-held/check.py`, is the key complete for the move with K held (27 Dec 2026, Tom: "Plan the held move", then
+"yes" to the run):* a pair's ring at K = 2, things moving at most 1/32 of a place an act under three laws with a most,
+written with home at the middle of what the kept places leave, widened by m = 1/16 after each act (R1847). Read with the
+right m the kept places held every thing at every act; with m = 1/32 or 1/8 none at every act. Two writers first part at
+act 3, for |m − m′| of things. Every record is the handover's of a still place (exact, fractions). A writer whose m is
+under the thing's move loses it. Every prediction in `plans/key-held.md` held; output in `check.txt`, twenty seconds.
+
 *`runs/read-alone/whole.py`, the Cauchy as the read's mechanism, and which K keep the composition (26 Dec 2026, Tom:
 "it can't be pulled out as a stand alone part . it is the mechanism."; "yes").* The check of R1878 and R1879 (output
 `whole.txt`, under a second; §3 "The Cauchy is the read's mechanism, said as a weight", C3.25; §6a "What the

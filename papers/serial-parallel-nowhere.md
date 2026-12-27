@@ -14600,6 +14600,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   R1855 and R1865: the layer that breaks at its middle does all of the write's rule for a thing that holds still, and
   for one that moves two things keep one place at each act, neither with places that narrow. Thirty repairs are listed
   and none made.
+- **Is the key complete for the move with K held** (27 Dec 2026; Tom: "Plan the held move", then "yes" to the run;
+  `plans/key-held.md`, `runs/key-held/check.py`; no ruling). R1905 left the move with K held open. There m, the most the
+  thing can move between acts, is put in (R1847). Read with the right m the record's kept places held a moving thing at
+  every act; with m half or twice as large, none at every act, under all three laws with a most. Two writers with
+  different m first write different records at act 3, for |m − m′| of things. The handover makes every such record, so
+  none tells m. An m under the thing's move loses it. So with K held one number of the move goes in the key; with K free
+  none. Made-up places and moves, never evidence about the world.
 - **Is the key complete for a thing that moves** (27 Dec 2026; Tom: "Plan the moving case", then "yes" to the run, to
   drafting the ruling and to recording it; `plans/key-moving.md`, `runs/key-moving/check.py`; ruled as R1905, and *Reads
   and Writes* §11 says so). R1903 left the moving case open. Read by the first page's write, one record of a thing that
