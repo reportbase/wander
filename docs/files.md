@@ -95,6 +95,12 @@ is the middle of the place's weight and the exchange takes it to the mirror's mi
 lies farther out in every place with two ends. Behind C5.68 and §5 "What the next read is"; output in `check.txt`, a few
 seconds.
 
+*`runs/what-rolls/spin.py`, what rolls the place across for a thing that spins (27 Dec 2026, Tom: "back to the cycle",
+then "yes" to the plan and to the run):* `runs/place-across/check.py`'s act at K = 2 with the place across rolled about
+home between acts by a spin times the wait. Even waits give the fixed roll; waits spread over more than a half turn give
+the roll from outside (0.376); a quarter turn on the mean with jitter falls between. Records chance's under all. Five
+predictions in `plans/what-rolls.md`, all held; output in `spin.txt`, about eleven seconds.
+
 *`runs/read-alone/whole.py`, the Cauchy as the read's mechanism, and which K keep the composition (26 Dec 2026, Tom:
 "it can't be pulled out as a stand alone part . it is the mechanism."; "yes").* The check of R1878 and R1879 (output
 `whole.txt`, under a second; §3 "The Cauchy is the read's mechanism, said as a weight", C3.25; §6a "What the
