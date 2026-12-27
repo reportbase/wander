@@ -678,6 +678,14 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*`plans/opening-claims-cold.md`, `runs/opening-claims-cold/check.py` (27 Dec 2026, Tom, asked whether to read them
+cold: "yes, read the Opening and the claims page cold"): the first page and the Opening of *Reads and Writes*, and the
+claims page's head and its 348 rows, each row held against its paragraph, by three Claudes new to them, a share each,
+and by the one that keeps the paper, and the lists put together. A hundred and five repairs and one wording for Tom, on
+what a sharp answer is wanted for (R1848); none made yet. Most are a row that lost its condition, and the ones that
+matter most are where the claims page misleads an evaluator: a term translated so that its formula is false, and kinds
+that send the reader to the wrong check.*
+
 *`plans/part-3-cold.md`, `runs/part-3-cold/check.py` (27 Dec 2026, Tom, asked whether to read Part III cold: "yes, read
 Part III cold"): a and b in other stuff, §12 to the Closing, read straight through by two Claudes new to it, half each,
 and by the one that keeps the paper, and the three lists put together. Sixty-eight repairs, made the same day, most of

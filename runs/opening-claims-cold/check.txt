@@ -1,0 +1,45 @@
+[1] THE FIRST PAGE
+loss at K = 2: 0.1894; K² times the loss at K = 200: 0.8225, against π²/12 = 0.8225
+still thing, half the step: 1.472 bits a read (2 bits after a half step, 0.415 after a step and a half)
+½²/12 = 1/48; the bound by the half: steps at most 2 moves, so the loss at most (2·½)²/12 = 1/12
+one jump and a long rest, home's miss after each read: 1/16 + 1/256 + … = 0.066667 = 1/15
+moving by a bell, half the step (drawn): loss = 0.0214 of what the move takes = 1/46.7
+fisheye next to home under a tenth, a hundredth, a thousandth from K = [4, 12, 36]
+a kept place's two ends, α = 2 cos ℓ, ℓ = π/2K: 1.4142 at K = 2 (√2), 1.9904 at 16
+cross-ratio of four edges at K = 7: 1.356896, 4/(3 − t²) = 1.356896
+
+[2] THE PAGES' OWN COUNTS
+cases in the first page's table: 30
+claim rows: 348 {'reading': 54, 'limit': 17, 'def': 16, 'classical': 44, 'exact': 150, 'measured': 57, 'premise': 3, 'open': 7}
+rows of kind premise: ['C2.4', 'C2.12', 'C7.5']
+blank under Searched: 185, of them classical 34; by kind {'reading': 27, 'limit': 11, 'def': 16, 'classical': 34, 'premise': 2, 'measured': 30, 'exact': 60, 'open': 5}
+rows under one section whose place is in another: ['C4.25', 'C4.28', 'C4.29', 'C4.30', 'C4.31', 'C4.32', 'C4.33', 'C4.34', 'C4.35', 'C4.36', 'C5.53']
+C0.5 says: twenty-eight cases
+
+[3] THE ROWS
+C9.2, parallax from the ends of a link, both reads off by the same small turn e; k in half-links from its middle
+   k = 0.1: the depth off by 1.010 e, which is 10.100 e of itself; (k + 1/k) = 10.100
+   k = 0.5: the depth off by 1.250 e, which is 2.500 e of itself; (k + 1/k) = 2.500
+   k = 1: the depth off by 2.000 e, which is 2.000 e of itself; (k + 1/k) = 2.000
+   k = 2: the depth off by 5.000 e, which is 2.500 e of itself; (k + 1/k) = 2.500
+   k = 4: the depth off by 17.000 e, which is 4.250 e of itself; (k + 1/k) = 4.250
+C8.3, the cull's span, last edge over first: K = 2: 1.000, (2K/π)² = 1.621, K = 3: 3.000, (2K/π)² = 3.648, K = 8: 25.274, (2K/π)² = 25.938, K = 128: 6639.518, (2K/π)² = 6640.185
+C10.11, there and back about two axes, a thirty-sixth of a round each (10°): left turned by 1.741°, so two turns do not close
+C5.5, 1 → 2 → 3 → 2: every place has a next and none is last; the steps from 1 come back to 2, not to 1
+C5.50, the most left after two reads, by the line F on the part: max(F/2, 1/2) = F = 0.5: 0.5, F = 1: 0.5, F = 1.5: 0.75, F = 1.9: 0.95
+C7.8, half-slopes n/m up to 12 that relating by themselves brings home: ['-1', '0', '1']
+C11.7, monomials in three to degree 6: 84, of even degree 50
+
+[4] THE TERMS, AND FOUR CASES
+the quantization loss: the share kept of where the nexus sits, sinc²(π/2K), and of a Cauchy's centre
+   K = 2: 1 - loss = 0.8106; the nexus 0.8106; the centre 0.8106
+   K = 3: 1 - loss = 0.9119; the nexus 0.9119; the centre 0.6839
+   K = 4: 1 - loss = 0.9496; the nexus 0.9496; the centre 0.8106
+   K = 8: 1 - loss = 0.9872; the nexus 0.9872; the centre 0.9496
+the whole's total by members: 2: 1.5708, 3: 1.5708, 4: 1.2337, 5: 0.8225 (π/2 = 1.5708 at two and at three)
+a thumb of √2 - 1, t² no fraction: the ratio 1 related with itself comes home after 8 steps, so t² has to be a fraction
+C1.7, streams of medians 1 and 4 falling as the half-Cauchy, the first a tenth, a half, nine tenths: 3.57, 2.00, 1.12
+C1.7, streams of medians 1 and 4 as exponentials, the first a tenth, a half, nine tenths: 3.50, 1.86, 1.11
+places as wide as the mean of ten steps, a bell's moves (drawn): loss 0.0995 of what the move takes
+places half the mean of ten steps, a bell's moves (drawn): loss 0.0217 of what the move takes
+places three tenths of the mean of ten steps, a bell's moves (drawn): loss 0.0076 of what the move takes
