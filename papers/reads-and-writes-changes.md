@@ -2179,6 +2179,12 @@ the references. The first page is as it was.*
 "A lean and the next places" names it and says that home runs away by the mean of the squares before the middling run
 does (`plans/claim-demos.md`, section 29). No premise is moved.*
 
+*27 December 2026, the same day: `book-turns.html` for §10's "Turns of space by their half-slopes", C10.10 (Tom, asked
+whether to build a book turned two ways, one after the other, in either order: "yes, build the book turns"). The passage
+names it. It said that turns in two planes come back turned, with no exception, and the page's figure of every two turns
+showed one: two half turns about axes square to each other come to the same in either order. It is classical, and is now
+said there and in C10.10, with an exact check, `runs/rgc/two-orders.py`: 246,016 pairs of turns about 62 lines.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

@@ -4651,11 +4651,12 @@ number; and a hexagon near-tiling carries exactly 12 pentagons (Euler, V − E +
 Descartes's 4π (R1522). A regular sphere is the record of one mechanism repeated. A **reading**.
 
 **Turns of space by their half-slopes** (R1486; RGC). g = n̂·tan(θ/2) (Rodrigues 1840; Gibbs 1901); composition
-R(g₂)R(g₁) = R((g₁ + g₂ + g₂ × g₁)/(1 − g₁·g₂)), the plane's tangent addition plus one term, exact in fractions. The
-two orders differ by exactly 2(g₂ × g₁)/(1 − g₁·g₂); a small loop at ε returns turned by 2ε²(g₂ × g₁). Two quarter
-turns give (1, 1, −1) and (1, 1, 1) in the two orders, each a 120° turn, 120° apart (EUL). The horizon is the half
-turn, where the composition fails exactly at g₁·g₂ = 1 and unit quaternions take over (Cayley 1846). In one plane turns
-commute; in two, a loop comes back turned.
+R(g₂)R(g₁) = R((g₁ + g₂ + g₂ × g₁)/(1 − g₁·g₂)), the plane's tangent addition plus one term, exact in fractions. The two
+orders differ by exactly 2(g₂ × g₁)/(1 − g₁·g₂); a small loop at ε returns turned by 2ε²(g₂ × g₁). Two quarter turns
+give (1, 1, −1) and (1, 1, 1) in the two orders, each a 120° turn, 120° apart (EUL). The horizon is the half turn, where
+the composition fails exactly at g₁·g₂ = 1 and unit quaternions take over (Cayley 1846). In one plane turns commute; in
+two, a loop comes back turned, but where both are half turns about axes square to each other (`runs/rgc/two-orders.py`).
+`book-turns.html` shows the two orders and the loop.
 
 **Three loops.** A turn and a scaling close. Two turns leave cos(Θ/2) = 1 − 2·sin²(α/2)·sin²(β/2)·sin²φ, about αβ·sin φ
 (1.741° at 10° and 10°, against 1.745°), bounded. A turn and an unequal stretch, B = cA, leave cosh ζ = 1 +
@@ -7327,8 +7328,8 @@ Pages that show what the paper says, with no text of their own: *A relation spac
 capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-chord.html`), for §1 to §3 and §6;
 `apex.html` for §1, `members.html`, `round-three.html`, `nexus-home.html` and `places-for-three.html` for §2;
 `compare.html` and `tipping.html` for §4 and §5a; `join.html`, `sieve.html`, `reels.html` and `which-way-round.html` for
-§5; `any-centre.html` for §3; `plank.html` and `plate.html` for §5a; `tune-by-order.html` for §11; `two-dials.html` for
-§15b.
+§5; `any-centre.html` for §3; `plank.html` and `plate.html` for §5a; `book-turns.html` for §10; `tune-by-order.html` for
+§11; `two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and

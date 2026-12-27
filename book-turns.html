@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A book turned twice</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 10, "Turns of space by their half-slopes",
+   and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b; --cover: #8a5638; --spine: #6b4129; --page: #f3ead9; --edge: #4a2c1b;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --cover: #a56a47; --spine: #83502f; --page: #f3ead9; --edge: #2b1a10; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --cover: #a56a47; --spine: #83502f; --page: #f3ead9; --edge: #2b1a10; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#books, #lines, #amounts { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; } #books { touch-action: pan-y; cursor: grab; } #lines, #amounts { cursor: pointer; }
+#segM button, #segN button { min-width: 46px; padding: 9px 0; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 10px; } .duo { gap: 10px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>A book turned twice</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegA">First turn, about the line</span><div class="seg" id="segA" role="group" aria-labelledby="lsegA"><button type="button" data-v="upright">Upright</button><button type="button" data-v="across">Across</button><button type="button" data-v="toward">Toward you</button></div></div>
+      <div class="ctl"><span id="lsegM">By</span><div class="seg" id="segM" role="group" aria-labelledby="lsegM"><button type="button" data-v="1">1/16</button><button type="button" data-v="2">1/8</button><button type="button" data-v="4">1/4</button><button type="button" data-v="6">3/8</button><button type="button" data-v="8">1/2</button></div></div>
+    </div>
+    <div class="line">
+      <div class="ctl"><span id="lsegB">Second turn, about the line</span><div class="seg" id="segB" role="group" aria-labelledby="lsegB"><button type="button" data-v="upright">Upright</button><button type="button" data-v="across">Across</button><button type="button" data-v="toward">Toward you</button></div></div>
+      <div class="ctl"><span id="lsegN">By</span><div class="seg" id="segN" role="group" aria-labelledby="lsegN"><button type="button" data-v="1">1/16</button><button type="button" data-v="2">1/8</button><button type="button" data-v="4">1/4</button><button type="button" data-v="6">3/8</button><button type="button" data-v="8">1/2</button></div></div>
+      <div class="ctl"><span id="lp">Both</span><div class="seg" role="group" aria-labelledby="lp"><button type="button" id="bSame" aria-pressed="false">On one line</button><button type="button" id="bPlay">Play</button></div></div>
+    </div>
+  </div>
+
+  <div class="figure"><svg id="books" tabindex="0" role="group" aria-label="Two books, alike, given the same two turns. The one on the left takes the first and then the second, the one on the right the second and then the first. Under each it stands as it was, after one turn and after both, with a mark to drag along. The wedge between them, green, is the one turn that would bring either book to the other; where the two face alike it is a dark disc. Drag a book to look from another side."></svg></div>
+  <div class="figure"><svg id="loop" role="img" aria-label="One book given the first turn, the second, the first taken back and the second taken back. How it stood at the start is drawn over it in green, and the wedge is the turn it is left with."></svg></div>
+  <div class="figure"><svg id="small" role="img" aria-label="The same two turns, and then both halved, again and again. Each book has taken them in one order, and the other order's is drawn over it in green. Round each wedge are the two turns. As they halve, the wedge between the orders goes to about a quarter each time."></svg></div>
+  <div class="duo">
+    <div class="figure"><svg id="lines" viewBox="0 0 360 340" role="img" aria-label="Every two lines, the first turn's down and the second's across, with how far apart the two orders end. About one line they end alike."></svg></div>
+    <div class="figure"><svg id="amounts" viewBox="0 0 360 340" role="img" aria-label="Every two turns about the two lines, either way round, from a half turn to none to a half turn, the first's down and the second's across. The greener, the farther apart the two orders end. Dark where they end alike: where either turn is none, and at the corners, where both are half turns."></svg></div>
+  </div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // A BOOK TURNED TWICE (27 Dec 2026, Tom, asked whether to build a book turned two ways, one after the other, in either order: "yes, build the book turns"; plans/claim-demos.md, section 30).
+  // The paper's section 10, "Turns of space by their half-slopes" (C10.10, R1486), and runs/rgc/rgc.py; the two orders at every turn drawn here, runs/rgc/two-orders.py.
+  //
+  // TWO BOOKS stand alike and are given the same two turns. One takes the first and then the second, the other the second and then the first. They end facing differently, and the green wedge between them is the one turn that would bring either to the other.
+  // THE LOOP: the first turn, the second, the first taken back, the second taken back. The book comes back turned, by just as much as the two orders are apart, since the two are one question.
+  // SMALL TURNS: the same two turns, halved again and again. What is left between the orders goes as the two turns multiplied, so it is about a quarter at each halving: a small enough pair has next to no order.
+  // TAKEN AWAY: that the two lines differ. About one line the turns are a ring's steps, and in either order they come to the same place. Every turn against every turn is in the last figure, and there one more pair agrees: two half turns.
+  // A turn is held as its half-slope, g = n tan(half the turn), and composed by Rodrigues's law. At the half turn g has no number, so the pair (1, g) is held instead, brought to norm 1, which is a unit quaternion (Cayley 1846).
+  // Put in: that the book is stiff, that the lines are the room's and stay where they are, and that they are square to each other. By the book's own lines the two orders change places.
+  // The turns are the book's, a play in the room. Nothing in a relation space is turned here. A demonstration, never evidence.
+  var $ = function (id) { return document.getElementById(id); }, f1 = function (x) { return x.toFixed(1); }, TAU = 2 * Math.PI, HALF = 8;
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches, q = new URLSearchParams(location.search);
+  var FG = 'var(--fg)', OVER = 'var(--over)', LINE = 'var(--line)', FAINT = 'var(--faint)', HAIR = 'var(--hair)', PANEL = 'var(--panel)';
+  var LINES = { upright: [0, -1, 0], across: [-1, 0, 0], toward: [0, 0, -1] }, NAMES = ['upright', 'across', 'toward'];
+  var st = { l1: 'upright', l2: 'across', k1: 4, k2: 4, p: 2, run: false, last: 0, yaw: 0.5, pitch: 0.36, was: 'across' };                          // turns in sixteenths of a whole one, either way
+
+  // ── TURNS ──
+  function turn(line, k) { var h = Math.PI * k / 16, n = LINES[line], c = Math.abs(k) === HALF ? 0 : Math.cos(h), s = Math.sin(h); return [c, n[0] * s, n[1] * s, n[2] * s]; }
+  function then(a, b) { return [b[0] * a[0] - b[1] * a[1] - b[2] * a[2] - b[3] * a[3], b[0] * a[1] + b[1] * a[0] + b[2] * a[3] - b[3] * a[2], b[0] * a[2] + b[2] * a[0] + b[3] * a[1] - b[1] * a[3], b[0] * a[3] + b[3] * a[0] + b[1] * a[2] - b[2] * a[1]]; }   // a, and then b
+  function back(a) { return [a[0], -a[1], -a[2], -a[3]]; }
+  function apart(a, b) { var d = then(a, back(b)); return 2 * Math.atan2(Math.hypot(d[1], d[2], d[3]), Math.abs(d[0])); }                               // the one turn between two ways of facing, the near way round
+  function put(r, v) { var w = r[0], x = r[1], y = r[2], z = r[3], a = 2 * (y * v[2] - z * v[1]), b = 2 * (z * v[0] - x * v[2]), c = 2 * (x * v[1] - y * v[0]); return [v[0] + w * a + y * c - z * b, v[1] + w * b + z * a - x * c, v[2] + w * c + x * b - y * a]; }
+  function ends(l1, k1, l2, k2) { var a = turn(l1, k1), b = turn(l2, k2); return [then(a, b), then(b, a)]; }
+  function gap(l1, k1, l2, k2) { var e = ends(l1, k1, l2, k2), g = apart(e[0], e[1]); return g < 1e-9 ? 0 : g; }
+  function loop(l1, k1, l2, k2) { var a = turn(l1, k1), b = turn(l2, k2), s = [[1, 0, 0, 0]]; [a, b, back(a), back(b)].forEach(function (t) { s.push(then(s[s.length - 1], t)); }); return s; }
+  function part(l, k, u) { u = Math.max(0, Math.min(1, u)); return turn(l, k * u * u * (3 - 2 * u)); }
+  function facing(side, p) { var one = side ? ['l2', 'k2'] : ['l1', 'k1'], two = side ? ['l1', 'k1'] : ['l2', 'k2']; return then(part(st[one[0]], st[one[1]], p), part(st[two[0]], st[two[1]], p - 1)); }
+
+  // ── LOOKING ON ──
+  function cam(v) { var c = Math.cos(st.yaw), s = Math.sin(st.yaw), x = v[0] * c + v[2] * s, z = v[2] * c - v[0] * s, C = Math.cos(st.pitch), S = Math.sin(st.pitch); return [x, v[1] * C - z * S, v[1] * S + z * C]; }
+  function flat(v, o, m) { var p = cam(v), d = 10 / (10 - p[2]); return [o[0] + p[0] * m * d, o[1] - p[1] * m * d]; }
+  function D(P, open) { return 'M' + P.map(function (p) { return f1(p[0]) + ' ' + f1(p[1]); }).join('L') + (open ? '' : 'Z'); }
+  function area(P) { var a = 0; for (var i = 0; i < P.length; i++) { var n = P[(i + 1) % P.length]; a += P[i][0] * n[1] - n[0] * P[i][1]; } return a; }
+
+  // ── THE BOOK: front, back, spine, and three sides of pages ──
+  var X = 0.76, Y = 1.05, Z = 0.2, moon = [];
+  for (var i = 0; i < 20; i++) moon.push([0.34 + 0.2 * Math.cos(TAU * i / 20), 0.62 + 0.145 * Math.sin(TAU * i / 20)]);
+  var BOAT = [[[-0.72, -0.5], [0.66, -0.5], [0.4, -0.78], [-0.5, -0.78]], [[-0.12, -0.42], [-0.12, 0.42], [0.6, -0.42]], [[-0.22, -0.42], [-0.22, 0.2], [-0.62, -0.42]], moon], CODE = [[[-0.62, -0.78], [-0.1, -0.78], [-0.1, -0.56], [-0.62, -0.56]]];
+  var FACES = [
+    { n: [0, 0, 1], at: function (u, v) { return [u * X, v * Y, Z]; }, fill: '--cover', art: BOAT },
+    { n: [0, 0, -1], at: function (u, v) { return [-u * X, v * Y, -Z]; }, fill: '--cover', art: CODE },
+    { n: [-1, 0, 0], at: function (u, v) { return [-X, v * Y, u * Z]; }, fill: '--spine', art: [[[-1, 0.62], [1, 0.62], [1, 0.7], [-1, 0.7]], [[-1, -0.7], [1, -0.7], [1, -0.62], [-1, -0.62]]] },
+    { n: [1, 0, 0], at: function (u, v) { return [X, v * Y, -u * Z]; }, fill: '--spine', page: [-0.72, 0.72, -1, 1] },
+    { n: [0, 1, 0], at: function (u, v) { return [u * X, Y, -v * Z]; }, fill: '--spine', page: [-0.94, 1, -0.72, 0.72] },
+    { n: [0, -1, 0], at: function (u, v) { return [u * X, -Y, v * Z]; }, fill: '--spine', page: [-0.94, 1, -0.72, 0.72] }];
+  function rect(a, b, c, d) { return [[a, c], [b, c], [b, d], [a, d]]; }
+  function book(r, o, m, only) { var s = ''; FACES.forEach(function (F, k) { var to = function (p) { return flat(put(r, F.at(p[0], p[1])), o, m); }, P = rect(-1, 1, -1, 1).map(to); if (area(P) > -0.01) return;
+      if (only) { s += '<path d="' + D(P) + (F.art && k < 2 ? F.art.map(function (a) { return D(a.map(to)); }).join('') : '') + '"/>'; return; }
+      var n = cam(put(r, F.n)), l = Math.max(0, (-0.35 * n[0] + 0.62 * n[1] + 0.7 * n[2])), d = D(P);
+      s += '<path d="' + d + '" fill="var(' + F.fill + ')"/>'; if (F.page) s += '<path d="' + D(rect.apply(null, F.page).map(to)) + '" fill="var(--page)"/>'; if (F.art) s += '<path d="' + F.art.map(function (a) { return D(a.map(to)); }).join('') + '" fill="var(--page)"/>';
+      s += '<path d="' + d + '" fill="#000" fill-opacity="' + (0.42 * (1 - Math.min(1, l))).toFixed(3) + '" stroke="var(--edge)" stroke-width="0.8" stroke-linejoin="round"/>'; });
+    return only ? '<g fill="none" stroke="' + OVER + '" stroke-width="' + only + '" stroke-linejoin="round">' + s + '</g>' : s; }
+
+  // ── A LINE WITH A TURN ABOUT IT, and the wedge that says how far apart two books are ──
+  function about(line, k, o, m, ink, reach) { var n = LINES[line], a = line === 'toward' ? [0, 1, 0] : [0, 0, 1], b = [n[1] * a[2] - n[2] * a[1], n[2] * a[0] - n[0] * a[2], n[0] * a[1] - n[1] * a[0]], w = Math.min(3.4, Math.max(1.1, m * 0.09)), far = reach || 1.3, on = function (t) { return flat([0, 1, 2].map(function (i) { return 0.8 * (a[i] * Math.cos(t) + b[i] * Math.sin(t)); }), o, m); }, P = [], all = [], T = TAU * k / 16, i;
+    for (i = 0; i < 48; i++) all.push(on(TAU * i / 48)); for (i = 0; i <= 24; i++) P.push(on(T * i / 24));
+    var s = '<path d="' + D(all) + '" fill="none" stroke="' + LINE + '" stroke-opacity="0.4" stroke-width="' + f1(w * 0.6) + '"/><path d="' + D([flat(n.map(function (v) { return -v * far; }), o, m), flat(n.map(function (v) { return v * far; }), o, m)], 1) + '" stroke="' + LINE + '" stroke-width="' + f1(w * 0.8) + '" stroke-linecap="round" fill="none"/>';
+    if (!k) return s; var e = P[24], g = on(T - Math.sign(k) * 0.42), dx = e[0] - g[0], dy = e[1] - g[1], d = Math.hypot(dx, dy) || 1, h = Math.min(26, m * 0.4); dx *= h / d; dy *= h / d; P = P.slice(0, 24);
+    return s + '<path d="' + D(P, 1) + '" fill="none" stroke="' + ink + '" stroke-width="' + f1(w * 1.6) + '" stroke-linecap="round" stroke-linejoin="round"/><path d="' + D([[e[0] + dx * 0.4, e[1] + dy * 0.4], [e[0] - dx * 0.6 - dy * 0.55, e[1] - dy * 0.6 + dx * 0.55], [e[0] - dx * 0.6 + dy * 0.55, e[1] - dy * 0.6 - dx * 0.55]]) + '" fill="' + ink + '"/>'; }
+  function wedge(o, r, t, fill) { if (!t) return ''; var s = Math.abs(t) > Math.PI + 1e-9 ? 1 : 0; return '<path d="M' + f1(o[0]) + ' ' + f1(o[1]) + 'V' + f1(o[1] - r) + 'A' + r + ' ' + r + ' 0 ' + s + ' ' + (t > 0 ? 1 : 0) + ' ' + f1(o[0] + r * Math.sin(t)) + ' ' + f1(o[1] - r * Math.cos(t)) + 'Z" fill="' + fill + '"/>'; }
+  function dial(o, r, g) { return '<circle cx="' + f1(o[0]) + '" cy="' + f1(o[1]) + '" r="' + r + '" fill="' + (g ? FAINT : FG) + '"/>' + (g ? wedge(o, r, g, OVER) : ''); }
+
+  // ── THE TWO BOOKS ──
+  var BG = null;
+  function drawBooks() { var wide = $('books').clientWidth >= 560, W = wide ? 832 : 360, H = wide ? 432 : 252, m = wide ? 98 : 46, sm = wide ? 28 : 14.5, gm = wide ? 21 : 10.5, dx = wide ? 126 : 60, y = wide ? 154 : 84, ys = wide ? 362 : 208, s = '', k; BG = { W: W, H: H, x: [], dx: dx, ys: ys, top: ys - sm * 1.7 };
+    var g = gap(st.l1, st.k1, st.l2, st.k2), now = apart(facing(0, st.p), facing(1, st.p)), T = [[[st.l1, st.k1], [st.l2, st.k2]], [[st.l2, st.k2], [st.l1, st.k1]]];
+    for (k = 0; k < 2; k++) { var x = W * (0.25 + 0.5 * k), step = st.p < 1 ? 0 : 1; BG.x.push(x);
+      if (st.p > 0 && st.p < 2) s += '<g opacity="0.9">' + about(T[k][step][0], T[k][step][1], [x, y], m * 1.62, LINE, 0.92) + '</g>';
+      s += book(facing(k, st.p), [x, y], m);
+      [0, 1, 2].forEach(function (j) { s += book(facing(k, j), [x + (j - 1) * dx, ys], sm); }); [0, 1].forEach(function (j) { s += about(T[k][j][0], T[k][j][1], [x + (j - 0.5) * dx, ys], gm, FG); });
+      var px = x + (st.p - 1) * dx, py = ys - sm * 1.62; s += '<path d="M' + f1(px - 6) + ' ' + f1(py - 9) + 'h12l-6 9z" fill="' + FG + '"/>'; }
+    var o = [W / 2, y], r = wide ? 40 : 19; s += st.p >= 2 ? dial(o, r, g) : '<circle cx="' + o[0] + '" cy="' + o[1] + '" r="' + r + '" fill="' + FAINT + '"/>' + wedge(o, r, now < 1e-6 ? 0 : now, OVER);
+    s += '<path d="M' + W / 2 + ' ' + (ys - sm * 1.5) + 'V' + (ys + sm * 1.5) + '" stroke="' + HAIR + '" stroke-width="1.5"/>';
+    $('books').setAttribute('viewBox', '0 0 ' + W + ' ' + H); $('books').innerHTML = s; }
+
+  // ── THERE AND BACK: the first, the second, the first taken back, the second taken back ──
+  function drawLoop() { var wide = $('loop').clientWidth >= 560, W = wide ? 832 : 360, H = wide ? 208 : 112, m = wide ? 42 : 16.5, gm = wide ? 21 : 9.5, x0 = wide ? 72 : 32, dx = (W - 2 * x0) / 4, y = wide ? 68 : 32, S = loop(st.l1, st.k1, st.l2, st.k2), g = gap(st.l1, st.k1, st.l2, st.k2), T = [[st.l1, st.k1], [st.l2, st.k2], [st.l1, -st.k1], [st.l2, -st.k2]], s = '', yb = H - (wide ? 40 : 22), top = y + m * 1.45;
+    s += '<path d="M' + x0 + ' ' + f1(top) + 'V' + yb + 'H' + (W - x0) + 'V' + f1(top) + '" fill="none" stroke="' + (g ? OVER : FG) + '" stroke-width="' + (wide ? 2 : 1.4) + '" stroke-linejoin="round"' + (g ? ' stroke-dasharray="' + (wide ? '6 5' : '4 3.5') + '"' : '') + '/>';
+    S.forEach(function (r, i) { s += book(r, [x0 + i * dx, y], m); }); if (g) s += book([1, 0, 0, 0], [x0 + 4 * dx, y], m, wide ? 1.8 : 1.1);
+    T.forEach(function (t, i) { s += about(t[0], t[1], [x0 + (i + 0.5) * dx, y], gm, i < 2 ? FG : LINE); });
+    s += '<circle cx="' + W / 2 + '" cy="' + yb + '" r="' + (wide ? 33 : 19) + '" fill="' + PANEL + '"/>' + dial([W / 2, yb], wide ? 27 : 15, g);
+    $('loop').setAttribute('viewBox', '0 0 ' + W + ' ' + H); $('loop').innerHTML = s; }
+
+  // ── BOTH TURNS HALVED, AND HALVED AGAIN ──
+  function drawSmall() { var wide = $('small').clientWidth >= 560, W = wide ? 832 : 360, H = wide ? 236 : 128, N = 6, m = wide ? 42 : 18.5, dx = W / N, y = wide ? 66 : 33, r = wide ? 27 : 14, yd = H - (wide ? 46 : 26), s = '', o = wide ? 5 : 3;
+    for (var j = 0; j < N; j++) { var x = dx * (j + 0.5), a = st.k1 / Math.pow(2, j), b = st.k2 / Math.pow(2, j), e = ends(st.l1, a, st.l2, b), g = gap(st.l1, a, st.l2, b), c = [x, yd];
+      s += book(e[0], [x, y], m); if (g) s += book(e[1], [x, y], m, wide ? 1.8 : 1.1);
+      [[a, r + 2.6 * o], [b, r + 1.3 * o]].forEach(function (t) { s += '<circle cx="' + f1(x) + '" cy="' + yd + '" r="' + f1(t[1]) + '" fill="none" stroke="' + FAINT + '" stroke-width="' + f1(o * 0.8) + '"/>'; var w = TAU * t[0] / 16; if (w) s += '<path d="M' + f1(x) + ' ' + f1(yd - t[1]) + 'A' + f1(t[1]) + ' ' + f1(t[1]) + ' 0 0 ' + (w > 0 ? 1 : 0) + ' ' + (x + t[1] * Math.sin(w)).toFixed(2) + ' ' + (yd - t[1] * Math.cos(w)).toFixed(2) + '" fill="none" stroke="' + FG + '" stroke-width="' + f1(o * 0.8) + '"/>'; });
+      s += dial(c, r, g); }
+    $('small').setAttribute('viewBox', '0 0 ' + W + ' ' + H); $('small').innerHTML = s; }
+
+  // ── EVERY TWO LINES, AND EVERY TWO TURNS ──
+  var LG = { x: 84, y: 64, w: 88 }, AG = { x: 48, y: 34, w: 17.6 };
+  function drawLines() { var s = '', i, j; for (i = 0; i < 3; i++) { s += about(NAMES[i], st.k2, [LG.x + LG.w * (i + 0.5), 32], 21, FG) + about(NAMES[i], st.k1, [40, LG.y + LG.w * (i + 0.5)], 21, FG);
+      for (j = 0; j < 3; j++) { var x = LG.x + LG.w * j, y = LG.y + LG.w * i, on = NAMES[i] === st.l1 && NAMES[j] === st.l2; s += '<rect x="' + (x + 3) + '" y="' + (y + 3) + '" width="' + (LG.w - 6) + '" height="' + (LG.w - 6) + '" rx="10" fill="' + (on ? HAIR : 'transparent') + '" stroke="' + (on ? FG : HAIR) + '" stroke-width="' + (on ? 2 : 1.2) + '"/>' + dial([x + LG.w / 2, y + LG.w / 2], 27, gap(NAMES[i], st.k1, NAMES[j], st.k2)); } } $('lines').innerHTML = s; }
+  function drawAll() { var s = '', n = 2 * HALF + 1, i, j, w = AG.w; for (i = 0; i < n; i++) for (j = 0; j < n; j++) { var g = gap(st.l1, i - HALF, st.l2, j - HALF); s += '<rect x="' + f1(AG.x + j * w) + '" y="' + f1(AG.y + i * w) + '" width="' + f1(w - 1.6) + '" height="' + f1(w - 1.6) + '" rx="2.5" fill="' + (g ? OVER : FG) + '"' + (g ? ' fill-opacity="' + (0.1 + 0.9 * g / Math.PI).toFixed(3) + '"' : '') + '/>'; }
+    [-8, -4, 0, 4, 8].forEach(function (k) { var u = (k + HALF + 0.5) * w - 0.8, t = TAU * k / 16; [[AG.x + u, 16], [24, AG.y + u]].forEach(function (o) { s += '<circle cx="' + f1(o[0]) + '" cy="' + f1(o[1]) + '" r="9" fill="' + FAINT + '"/>' + wedge(o, 9, t, LINE); }); });
+    s += '<rect x="' + f1(AG.x + (st.k2 + HALF) * w - 1.8) + '" y="' + f1(AG.y + (st.k1 + HALF) * w - 1.8) + '" width="' + f1(w + 2) + '" height="' + f1(w + 2) + '" rx="4" fill="none" stroke="' + PANEL + '" stroke-width="5"/><rect x="' + f1(AG.x + (st.k2 + HALF) * w - 1.8) + '" y="' + f1(AG.y + (st.k1 + HALF) * w - 1.8) + '" width="' + f1(w + 2) + '" height="' + f1(w + 2) + '" rx="4" fill="none" stroke="' + FG + '" stroke-width="2.4"/>'; $('amounts').innerHTML = s; }
+
+  // ── CONTROLS ──
+  function marks() { [['segA', 'l1'], ['segB', 'l2'], ['segM', 'k1'], ['segN', 'k2']].forEach(function (p) { [].forEach.call($(p[0]).children, function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === String(p[1][0] === 'k' ? Math.abs(st[p[1]]) : st[p[1]]))); }); }); $('bSame').setAttribute('aria-pressed', String(st.l1 === st.l2)); $('bPlay').setAttribute('aria-pressed', String(st.run)); }
+  function still() { marks(); drawLoop(); drawSmall(); drawLines(); drawAll(); }
+  function show() { still(); drawBooks(); }
+  function go() { st.run = !calm; st.p = calm ? 2 : 0; st.last = 0; show(); if (st.run) requestAnimationFrame(tick); }
+  function tick(t) { if (!st.run) return; if (st.last) st.p = Math.min(2, st.p + Math.min(60, t - st.last) / 1500); st.last = t; if (st.p >= 2) { st.run = false; marks(); } drawBooks(); if (st.run) requestAnimationFrame(tick); }
+  function set(l1, k1, l2, k2) { if (l2 !== l1) st.was = l2; st.l1 = l1; st.k1 = k1; st.l2 = l2; st.k2 = k2; go(); }
+  $('segA').onclick = function (e) { var v = e.target.dataset.v; if (v) set(v, st.k1, st.l2, st.k2); };
+  $('segB').onclick = function (e) { var v = e.target.dataset.v; if (v) set(st.l1, st.k1, v, st.k2); };
+  $('segM').onclick = function (e) { var v = +e.target.dataset.v; if (v) set(st.l1, v, st.l2, st.k2); };
+  $('segN').onclick = function (e) { var v = +e.target.dataset.v; if (v) set(st.l1, st.k1, st.l2, v); };
+  $('bSame').onclick = function () { set(st.l1, st.k1, st.l1 !== st.l2 ? st.l1 : st.was !== st.l1 ? st.was : NAMES[(NAMES.indexOf(st.l1) + 1) % 3], st.k2); };
+  $('bPlay').onclick = function () { if (st.run) { st.run = false; marks(); } else go(); };
+  function at(svg, e, w, h) { var b = svg.getBoundingClientRect(); return [(e.clientX - b.left) * w / b.width, (e.clientY - b.top) * h / b.height]; }
+  var hold = null, due = 0; function all() { if (!due) due = requestAnimationFrame(function () { due = 0; show(); }); }
+  function along(p) { var k = hold.side; st.run = false; st.p = Math.max(0, Math.min(2, (p[0] - BG.x[k]) / BG.dx + 1)); marks(); drawBooks(); }
+  $('books').onpointerdown = function (e) { var p = at(this, e, BG.W, BG.H); hold = { strip: p[1] > BG.top - 12, side: p[0] < BG.W / 2 ? 0 : 1, x: e.clientX, y: e.clientY, yaw: st.yaw, pitch: st.pitch }; this.setPointerCapture(e.pointerId); if (hold.strip) along(p); };
+  $('books').onpointermove = function (e) { if (!hold) return; if (hold.strip) return along(at(this, e, BG.W, BG.H)); st.yaw = hold.yaw + (e.clientX - hold.x) * 0.009; if (e.pointerType !== 'touch') st.pitch = Math.max(-1.3, Math.min(1.3, hold.pitch + (e.clientY - hold.y) * 0.009)); all(); };
+  $('books').onpointerup = $('books').onpointercancel = function () { hold = null; };
+  $('books').onkeydown = function (e) { var d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (!d) return; e.preventDefault(); st.run = false; st.p = Math.max(0, Math.min(2, st.p + d * 0.25)); marks(); drawBooks(); };
+  $('lines').onclick = function (e) { var p = at(this, e, 360, 340), j = Math.floor((p[0] - LG.x) / LG.w), i = Math.floor((p[1] - LG.y) / LG.w); if (NAMES[i] && NAMES[j]) set(NAMES[i], st.k1, NAMES[j], st.k2); };
+  $('amounts').onclick = function (e) { var p = at(this, e, 360, 340), j = Math.floor((p[0] - AG.x) / AG.w), i = Math.floor((p[1] - AG.y) / AG.w), n = 2 * HALF; if (i >= 0 && j >= 0 && i <= n && j <= n) set(st.l1, i - HALF, st.l2, j - HALF); };
+  window.addEventListener('resize', show);
+
+  if (LINES[q.get('first')]) st.l1 = q.get('first'); if (LINES[q.get('second')]) st.l2 = q.get('second'); if (st.l1 !== st.l2) st.was = st.l2;
+  [['by', 'k1'], ['then', 'k2']].forEach(function (p) { var v = parseInt(q.get(p[0]), 10); if (v >= -HALF && v <= HALF) st[p[1]] = v; });
+  window.__book = { state: st, turn: turn, then: then, put: put, apart: apart, ends: ends, gap: gap, loop: loop, facing: facing, lines: NAMES, set: set, show: show };
+  var p0 = parseFloat(q.get('at')); if (q.get('go') === '0' || calm) { st.p = p0 >= 0 && p0 <= 2 ? p0 : 2; show(); } else go();
+})();
+</script>
+</body>
+</html>

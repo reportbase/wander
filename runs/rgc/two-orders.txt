@@ -1,0 +1,12 @@
+pairs of turns 246016 about 62 lines; the two orders the same in 62488
+the same just for one line, no turn, or two half turns about lines square to each other: wrong in 0 ; pairs of the last kind 516
+two quarter turns about square lines: x then y (Fraction(1, 1), Fraction(1, 1), Fraction(1, 1), Fraction(-1, 1))  y then x (Fraction(1, 1), Fraction(1, 1), Fraction(1, 1), Fraction(1, 1))  the turn between (Fraction(2, 1), Fraction(-2, 1), Fraction(2, 1), Fraction(-2, 1)) = 120.0 degrees
+  each 90.0 degrees: apart 120.0 
+  each 45.0 degrees: apart 33.68423  of the last 0.2807
+  each 22.5 degrees: apart 8.72487  of the last 0.2590
+  each 11.25 degrees: apart 2.20188  of the last 0.2524
+  each 5.625 degrees: apart 0.55179  of the last 0.2506
+  each 2.8125 degrees: apart 0.13803  of the last 0.2502
+  each 1.40625 degrees: apart 0.03451  of the last 0.2500
+  each 0.703125 degrees: apart 0.00863  of the last 0.2500
+a half turn and a quarter, about square lines: apart 180.0 degrees
