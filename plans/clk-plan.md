@@ -97,6 +97,10 @@ arithmetic; they are listed to be shown exactly, and so marked in the record.
   k = 1; k₁₃ = k₁₂·k₂₃ gives velocity addition; the twins' T(k + 1/k) ≥ 2T.
 - **L1 not killed.** The fixed tick keeps the energy in a band (the same largest error, 0.31, to 100 and to 1000 orbits;
   at e = 0.88 and 400 steps an orbit the pericentre passage is coarse) and turns the pericentre 1.37·10⁻³ rad an orbit.
+  *(Added 27 December 2026: that figure is wrong. The script took the pericentre's last angle, which is known only to a
+  whole turn, and divided it by the 1,000 orbits. Followed all the way the pericentre turned −23.77 rad, −2.4·10⁻² rad
+  an orbit, backward (`runs/physics-cold/fourth.py`, part 13). The verdict stands, since what was foretold was a nonzero
+  turn every orbit. L2's angle did not pass a whole turn and is right.)*
 - **L2 not killed.** A step set from the current place (Δt ∝ r^(3/2), 376 an orbit) drifts: the largest energy error
   grows 10.9 times from 100 to 1000 orbits.
 - **L3 killed narrowly by my bound.** The orbit's own clock (the logarithmic Hamiltonian) keeps the shape: the pericentre

@@ -6,6 +6,14 @@ turns a still thing is closed in on both ways. Places may be up to 2/√3 of the
 allows up to twice. In §10, "The first page's write on a line that turns", C10.16 and C10.17, and a row of the first
 page's table. No ruling.
 
+*`plans/crossing-homes.md`, `runs/crossing-homes/check.py` (27 Dec 2026, Tom, asked whether to work out whether reads
+crossing without a jump holds from any two homes: "yes, work out whether it holds from any two homes"):* it does. A place is
+told by b : c and c : a, two numbers, and two numbers leave near reads no room to pass each other by; so near reads cross
+near by whatever the homes, and reads that close all cross (argued, on Brouwer's theorem). It takes a, b and c to be all the
+members: with a fourth it fails, so it is R1844 the other way round, one statement said two ways, and no premise is saved.
+The reason is that how a, b and c stand is all there is to a place. Why there is no fourth is in no read. A wording is
+offered, no ruling; the paper is unchanged.
+
 *How far a home is from the nexus (27 Dec 2026, Tom, asked whether to add essay 72's two facts to section 2 and correct
 its line on the cost: "yes").* `papers/reads-and-writes.md` §2, a new passage of that name, claim C2.47, and "A read
 whose home is the nexus" put right, C2.43: with the names not given, the same half of the answers is left from a as from
@@ -872,6 +880,14 @@ paper, and the two lists put together. Forty-four repairs, made the same day, mo
 thing or without the condition it holds under (KAL's slots, Mercator's formula, the least error along a link, what a
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
+
+*The physics paper's §6.4.1 repaired (27 Dec 2026, Tom, asked whether to make the repairs and record the wording for a
+sheet's pull: "yes"; R1908).* `papers/reads-and-writes-physics.md`: the opening of §6.4 and §6.4.1 are written anew with
+all forty-one. That a pull is not a look has a paragraph of its own and is told there only; the read–write cycle, the
+orbit's own clock, the bounds on a tick and the late and aimed reads are the page's drafts, with the runs' failed
+predictions in words. *Reads and Writes* §11, §13 and §15, claim C15.2, essay 38 and `plans/clk-plan.md` have the lines
+that go with them. What was done otherwise than listed is in `plans/physics-cold-4.md`, "What was done". The rest of the
+paper, from §6.4.2, is still to be read.
 
 *`plans/physics-cold-4.md`, `runs/physics-cold/fourth.py` (27 Dec 2026, Tom, asked whether to read it next: "yes, read
 section 6.4.1 cold"): §6.4's opening and §6.4.1 of *Reads and Writes in Physics* (lines 1051 to 1225), read as its

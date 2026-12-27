@@ -9,7 +9,7 @@ list first. Each point below was then checked in the paper, in the rulings, in t
 (`runs/physics-cold/fourth.py`, its parts named in brackets). Line numbers are the paper's as it stood. There are 41
 repairs. One of them, row 7, changes the words of a ruling (R1576), and its wording is offered below for Tom to rule
 on; the others are settled by the paper, by a ruling already there, or by calculation. Nothing in the paper was
-changed by the reading.
+changed by the reading. The repairs were made the same day, below.
 
 **In short.** The formulas hold: each was worked again and is right. What is wrong is mostly what is said of them.
 Three matter most. The part ends by saying that of the ways to read a pull "only the present read, Newton's, passes"
@@ -18,6 +18,34 @@ part in 16,000. It says that a fixed tick turns an orbit's axis by 1.4·10⁻³ 
 angle by the orbits, and the turn is 2.4·10⁻², backward. And it says that the energy's error, in the cycle it
 describes, shrinks as the step squared; that is so where the write is taken in two halves, as it was in the run, and
 not of the cycle as it is described.
+
+## What was done
+
+27 December 2026 (Tom, asked whether to make them and record the wording as a ruling: "yes"). All 41 are made as
+listed below, with these differences, and the wording is R1908 (R1907 was taken meanwhile).
+
+- Rows 1 and 41: the decay by general relativity's late field is told in §13.4 (GWR), and the text points there, not
+  to §6.4.2. TCK's first run is named with its third, since it is the first that excludes the late read, on the
+  planets' orbits.
+- Row 7: Newtonian cosmology is not named, since what the paper had it do was wrong and nothing leans on it. A cell's
+  size is w and its distance ℓ, and p is how far the ball's centre lies off, so that s, D and c keep one meaning each.
+- Row 10: the corner that stays where the column is alike in every direction is told under "A write is read with its
+  faces cancelled", with the flat sheet, and not in the one telling of row 39.
+- Row 21: "back to back" is said in the opening and once more where a pull is told from a look.
+- Rows 35 and 38: the figure-eight is no longer named in §6.4.1, and §12.2 says what it is, with the paper cited.
+- Row 36: the archive's file is the longer account and not the record run by run, which its own first lines leave to
+  the runs file's §1. That part is no longer in the runs file, so the text says that each run's plan is its record.
+  The two pointers seen on the way (lines 1613 and 3790) are put right the same way.
+- Row 38: ORB is not added to "Code and data", its one use having gone with row 12. The figures for Mercury are from
+  Iorio's table (arXiv:1612.03783), as TCK has them, which the two Fienga entries say. The second of them is given by
+  its arXiv number (1601.00947), its volume being of 2017.
+
+The lines of "Seen on the way" are put right too: *Reads and Writes* §11, §13 and §15, with claim C15.2 and a change
+note; `plans/clk-plan.md`, a dated note under L1; essay 38; and SPN's R1506 and R1576, each with a line pointing here.
+Checked: every figure in the section before and after, so that the only ones gone are 1.4·10⁻³ and "0.11 in 6283",
+said now as a share of the time, and what the two checks taken out had given (the quadrature's, and the points thrown
+at random); every ruling named before is still named but R900 and R1048; the map and the claims page. `npm test` was
+not run, since no page is touched.
 
 ## The wording offered
 

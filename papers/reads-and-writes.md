@@ -4802,8 +4802,8 @@ demonstrated unity, not a principle.
 
 A step passing the same weight each time, its slope t a fraction other than 1, never lands on the corner or the horizon
 (Niven), and is past the horizon after ⌈(π/2)/arctan t⌉ steps (CLK); Kepler's orbit at e = 0.88 clocked by weight held
-its pericentre to 1.2·10⁻¹⁴ rad in 1,000 orbits against a fixed tick's 1.4·10⁻³ an orbit (Bondi 1964; Mikkola–Tanikawa
-1999; Preto–Tremaine 1999).
+its pericentre to 1.2·10⁻¹⁴ rad in 1,000 orbits where an even tick of as many steps turns it back by 2.4·10⁻² rad an
+orbit (Bondi 1964; Mikkola–Tanikawa 1999; Preto–Tremaine 1999).
 
 Completions sort by the degree under the root: the read sits at degree two, √(1 + s²); eleven runs found no elementary
 form past it (WOS, CPL, ARC, SEC, PND, PDM, DEG, RPT, RGZ, TPG, TPS; Liouville, Abel, Schneider), though DEG has one for
@@ -5078,11 +5078,11 @@ of derivation persuades and is not evidence (R1240, R1343). It is **a way to thi
 
 The passages sit in four homes (R1485; physics §6.4.1–6.4.4):
 
-- *Write geometry and the cycle.* A point mass laid on a plane is 2πGM × the 2D Cauchy of scale d: half the pull
-  crosses any plane, half of that within √3·d (GRV, FCL). Distance culls a pull only over a sheet or round a bounded
-  cluster, not through evenly filled space (R1576; Seeliger 1895). A read's halves add, a pull's subtract. Read,
-  write, read is a symplectic splitting: momentum and angular momentum exact at every step, energy in a band over 10⁴
-  orbits, Newton's ellipse the limit (RWC runs 1 and 2).
+- *Write geometry and the cycle.* A point mass laid on a plane is 2πGM × the 2D Cauchy of scale d: half the pull crosses
+  any plane, half of that within √3·d (GRV, FCL). Distance alone culls a pull round a bounded cluster, and over a sheet
+  only the part of it square to the sheet, never through evenly filled space (R1576, R1908; Seeliger 1895). A read's
+  halves add, a pull's subtract. Read, write, read is a symplectic splitting: momentum and angular momentum exact at
+  every step, energy in a band over 10⁴ orbits, Newton's ellipse the limit (RWC runs 1 and 2).
 - *Read geometry reading gravity.* Faced parts summed give Newton's field and Poisson's equation with no inverse square
   put in (GEQ, exact; TOY's flux −52.640 ± 0.077 against −4πM = −52.638), the 4π a declared total. Tensor paint gives
   linearized general relativity, the post-Newtonian γ = 1 and a bend of 4M/b, rational with no π, 0.9σ from Cassini's γ
@@ -5358,11 +5358,13 @@ the one cycle of §5 stand without it. Nor is it a result. It fails where a writ
 nucleus decaying is the open case (R1435).
 
 **The tick's bound** (TCK). The cycle has no tick (§4; R1877), so this is a limit on any that a law of motion might be
-given. A finite tick h turns the periapsis by C(e)·(2πh/P)² an orbit, backward, P the period and e the eccentricity (C =
-−1.81 at Mercury's, −3.95 at ½), so Mercury puts any tick under 3·10⁻⁷ of its orbit (2.4 s) and the double pulsar under
-0.05 s. Reads from the retarded place are excluded, and on the binary pulsars the aimed read fails too. With it the
-period would lengthen by π(4μ/M)(v/c)³ of itself an orbit, μ the reduced mass, M the whole mass and v the speed of one
-body past the other, 1.2·10⁸ times what the double pulsar allows. So only the present read, Newton's, passes (R1503,
+given. A finite tick h turns the periapsis by C(e)·(2πh/P)² an orbit, backward, P the period and e the eccentricity
+(C = −1.81 at Mercury's, −3.95 at ½), so, at one error, Mercury puts any tick under 3·10⁻⁷ of its orbit (2.4 s) and the
+double pulsar under 0.05 s. Reads from the retarded place are excluded, and on the binary pulsars the aimed read fails
+too. With it the period would lengthen by π(4μ/M)(v/c)³ of itself an orbit, μ the reduced mass, M the whole mass and v
+the speed of one body past the other, 1.2·10⁸ times what the double pulsar allows. Of the reads tried only the present
+one, Newton's, adds nothing there. By itself it does not pass either, since it gives the orbit no decay, and the
+pulsar's is measured to one part in 16,000; general relativity's late field gives that decay (physics §13.4; R1503,
 R1506). One shared tick is the dual vantage's (ENG, PEB); late reads at the speed of light add 4π(μ/M)(v/c) of itself to
 the angular momentum an orbit, and aimed reads add to it at third order only (RWC runs 3 and 4; Laplace 1805; in general
 relativity aberration is cancelled by velocity terms, Carlip 2000); a clock per pair keeps momentum exactly. Open: a

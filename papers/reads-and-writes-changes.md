@@ -2080,6 +2080,14 @@ bit. New passage "How far a home is from the nexus": two reads, the two things p
 leave twice the gap from the home to the nexus. C2.43 is added to and C2.47 is new, both on section 11 of
 `runs/nexus-facts/check.py`. No premise is moved and no ruling is recorded.*
 
+*27 December 2026, and after that: three sentences on a pull and an orbit put right, §11, §13 and §15 (Tom, asked
+whether to make the repairs to the physics paper's §6.4.1 and record the wording for a sheet's pull: "yes";
+`plans/physics-cold-4.md`). An even tick turns CLK's ellipse back by 2.4·10⁻² rad an orbit, where the paper had
+1.4·10⁻³, a wrapped angle divided by the orbits. Over a sheet distance alone culls only the part of the pull square to
+it (R1908, refining R1576). Newton's present pull adds nothing to a pulsar's period and by itself does not pass, since
+it gives no decay, where the paper had it as the one that passes; the bounds on a tick are said to be at one error.
+C15.2 changed. No premise or limit is moved.*
+
 *27 December 2026, the same day: the first page's write on a line that turns (Tom, asked whether to work it out: "yes,
 work it out"). §10 has a new passage of that name after "What sets the place across", with C10.16 and C10.17, and the
 first page's table has a row for the next read along another line, its thirty-first. The worry was that home's step
@@ -2251,3 +2259,20 @@ moves, read by the first page's write, and that which acts of two records go tog
 plane or two in space (Tom: "Plan the moving case", "yes" to the run, "yes" to drafting the ruling and "yes" to
 recording it; drafted as R1904, recorded as R1905 since R1904 was taken meanwhile; `plans/key-moving.md`). C11.3
 changed. No premise moves.*
+
+*27 December 2026: the opening of §6.4 and §6.4.1 read cold and their 41 repairs made (Tom, asked whether to make them:
+"yes"; `plans/physics-cold-4.md`). Put right: Newton's pull from the present place adds nothing to the double pulsar's
+period and by itself does not pass, since it has no decay, where the paper had it as the one that passes; an even tick
+turns CLK's ellipse back by 2.4·10⁻² rad an orbit, not 1.4·10⁻³, which was a wrapped angle divided by the orbits; the
+energy's band goes as the step in the cycle described, and as its square only with the write in two halves; an orbit
+stepped by its own clock is a finite cycle that keeps its ellipse, so what is left over is an even tick's; a point
+mass's pull is even because nothing about a point prefers a direction, not because its total is kept; a pull has its
+direction with nothing faced; a ball's π(R/d)² is a solid angle; and over a sheet distance alone culls only the part of
+the pull square to it (R1908). An orbit's anomaly is no longer an example of an even spread, nor a leaf of a write. The
+bounds on a tick say that they are a leapfrog's, at one error, on what is left beyond general relativity, with the newer
+table's figure for Mercury beside the older one's. In step with later rulings: a pull at a place is the reads of two
+vantages, back to back (R1774), a thing has no heat of its own (R1234), a read is centred on the direction faced
+(R1889), the cycle has no tick (R1877), and the first test is a change of units (R1902). That a pull is not a look is
+told once. Letters are said, and those used twice are changed. What failed in RWC, CLK, CLM, GRV and TCK is said in
+words. The two dead pointers to the runs file, in "Code and data" and under BLS, are put right, eight references are
+added, and §12.2 says what the figure-eight is. No run's verdict is changed.*
