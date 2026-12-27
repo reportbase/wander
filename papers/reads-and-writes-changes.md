@@ -2015,6 +2015,13 @@ moves.*
 It is for three dimensions and more; on the sphere it is so of the one-to-one maps of the whole, by complex analysis.
 Found in reading the physics paper cold (`plans/physics-cold-2.md`, row 6). No claim changed and no premise moves.*
 
+*27 December 2026, a read whose home is the nexus (Tom, asked whether to add it to section 2: "yes";
+`plans/nexus-facts.md`, the second item it had left open). §2 has a passage of that name after "Comparing is the ratio
+told from the nexus": the one read that prefers no name, what that costs, the two answers that change places with the
+home, level as an answer, the same places at an even K, the handover as the slope told from there and doubled, and two
+like things joined. New claim C2.43, on section 10 of `runs/nexus-facts/check.py`. No premise is moved and no ruling is
+recorded.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
