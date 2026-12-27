@@ -5,8 +5,16 @@ passages came into §15a from §5 (`plans/section-5-cuts.md`). A Claude that had
 the passages of §5 that §15a leans on, and then §15a straight through. I read it too, and neither saw the other's list
 first. A third looked up the papers the section cites. Each point below was then checked in the paper, in the rulings,
 or by calculation (`runs/section-15a-cold/check.py`, its parts named in brackets). Line numbers are the paper's as it
-stood. One point is for Tom to settle, with a wording drafted. The other 30 are repairs. Nothing in the paper has been
-changed.
+stood. One point is for Tom to settle, with a wording drafted. The other 30 are repairs. Nothing in the paper was
+changed by the reading.
+
+## What was done
+
+The same day (Tom: "Repair and record both"). T1's wording is recorded as R1895 and stands in the paper as "What was
+found, and what was not", the first passage of §15a. The 30 repairs are made, and with them the first page's table,
+§5's "What the next read is" and "K from home's last step", the Closing's open question, ten claim rows (C5.80 new),
+the rules of R1835, R1849, R1854, R1855, R1862, R1865 and R1871, and essays 64 to 66. Row 5 was cut to a line and a
+half, and not to one. The rest of this page is as it was written before that, and its line numbers are the old ones.
 
 ## For Tom to settle (1)
 

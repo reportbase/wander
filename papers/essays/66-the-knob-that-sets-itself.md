@@ -112,9 +112,9 @@ no row of such reads would. A finer read would not mend that. Only reading more 
 - *What keeps the place.* On the slider and the calendar a hand did it. Here no hand is seen, and the question is only
   better hidden: the program holds the gap between home and the thing, and works out from it which place to keep. For a
   thing that holds still one case in the world is known, a layer of rock that breaks at its middle (R1849). For one that
-  moves none has been found.
-- *That anything makes its places so.* Ripples in sand are a fixed part of the water's stroke, but the stroke is the
-  wave's and no home takes it (R1855).
+  moves nothing has been found that does all of the write's rule (R1895).
+- *That anything that follows a moving thing makes its places so.* Ripples in sand are a fixed part of the water's
+  stroke, but the stroke is the wave's and no home takes it (R1855).
 - *That the world goes this way.* The thing and its moves are made up. That the page gives the paper's figures checks
   the page.
 - *That it is new.* A width made from the last one is old in the coding of signals, and the paper names where (Jayant

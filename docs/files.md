@@ -746,7 +746,8 @@ pieces being just as wide as home's last step at every act (exact), and for a th
 place at each act, the grain by an answer that leans and a home in a row of hollows sharply, with K held. Thirty
 repairs listed, fourteen of them figures or statements that want a condition: the ridge's 70 and 24 in a hundred are 75
 and 25 on a round top, a block's far parts come to 0.51 and not 0.50, a steady thing gets nothing for a longer reach.
-The paper was not changed by the reading. The check's output is beside it, in seventeen seconds.*
+All were made the same day and the wording recorded as R1895 (Tom: "Repair and record both"). The check's output is
+beside it, in seventeen seconds.*
 
 *`plans/opening-claims-cold.md`, `runs/opening-claims-cold/check.py`, `runs/opening-claims-cold/new_rows.py` (27 Dec
 2026, Tom, asked whether to read them cold: "yes, read the Opening and the claims page cold"): the first page and the
