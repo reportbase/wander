@@ -1,0 +1,49 @@
+1. A meeting is a turn of three members about the way that leaves the third party at home
+   2000 of 2000 pairs: (a, b, 0) goes to (a, bo, bk), a the axis; one of the four ways the two things stand is empty
+   however large the third party and however many of them, how many members are there? (float)
+   a thing with 2 ways: never more than 3 members, 1 of them new
+   a thing with 3 ways: never more than 6 members, 3 of them new
+   a thing with 4 ways: never more than 10 members, 6 of them new
+2. What each two of the three say
+   2000 of 2000: a with b, 2ab the pattern the pair still shows; b with c, c/b how far the third was turned;
+   a with c, 2ac what is kept between the two things; and (2ab)^2 + (2ac)^2 + (2a^2 - 1)^2 = 1, the place at twice
+   the turn from home a (Jakob and Bergou's relation, V^2 + C^2 + P^2 = 1)
+2b. Everything the pair does, alone or with one third party that stays, is a turn of (pattern, kept, lean)
+   2000 of 2000 on the round of three squares; the pair's own turning turns pattern and lean and leaves what is kept: 2000;
+   a meeting turns pattern into kept and leaves the lean: 2000; the third's own turning changes none: 2000;
+   the pair's turn first or the meeting first, two different places: 2000
+   two meetings with the same third: pattern -168/625, kept 576/625; with two fresh ones: pattern 216/625, kept squared 313344/390625, no turn
+3. From the pair's side: b and c are one package
+   2000 of 2000: the shares of the two ways are as before; only kept reads of the pattern, 2ab short of its most, tell
+   and naming it the other way, the third party's home where way b leaves it, a and c are the package:
+   2000 of 2000: another place, with the same pattern and the same kept between the two. Which member is whose is the key's
+4. Reading the third party afterwards
+   2000 of 2000: found at home, the pair's ratio b/a is o times what it was, a stretch, which no turn of the pair is;
+   found turned, the pair is at b. The first has chance 1 - c^2, the second c^2
+5. The same third party again, or a fresh one each time
+   K   steps    the same one, turned on    fresh ones    fresh ones needed for the pattern to fall to a half
+   2   2        0.0000                     0.5000        2.0
+   4   4        0.0000                     0.7286        8.8
+   8   8        0.0000                     0.8562        35.7
+   16  16       0.0000                     0.9257        143.6
+   64  64       0.0000                     0.9809        2301.1
+   the same one after 2K steps: the whole pattern again, turned round: True
+   turned back by the same turn, it is as if it had not been: True
+   five fresh ones: still three members, a^2 + b^2 + c^2 = 1 ; the pattern is 248832/371293 of what it was
+6. What the third fixes: read the pair first or the third party first, the chances are to be the same
+   s^2/(1 + s^2), Born's     with the turn's stretch, off by up to 4.9e-15; with a stretch of its own, that stretch the same from every s
+   s/(1 + s), lots pooled    with the turn's stretch, off by up to 4.1e-01; with a stretch of its own, that stretch the same from every s
+   s^4/(1 + s^4)             with the turn's stretch, off by up to 5.0e-01; with a stretch of its own, that stretch the same from every s
+   (2/pi) arctan s           with the turn's stretch, off by up to 4.8e-01; with a stretch of its own, that stretch differs with s by up to 0.07
+   1 - 2^(-s)                with the turn's stretch, off by up to 4.4e+01; with a stretch of its own, that stretch differs with s by up to 0.53
+   (float). A power has a stretch of its own, (1 + t^p)^(-1/p), and s^(p/2) for s makes it Born's: one law, renamed
+7. On the side: the loss of a read of K places is what fresh thirds would take, one for each step still to come
+   K = 2   pattern squared left by the thirds 0.810569469139   what the read holds 0.810569469139
+   K = 3   pattern squared left by the thirds 0.911890652781   what the read holds 0.911890652781
+   K = 8   pattern squared left by the thirds 0.987214830767   what the read holds 0.987214830767
+   K = 32  pattern squared left by the thirds 0.999197067539   what the read holds 0.999197067539
+8. On the side: a pair met by others like it
+   K = 2: K alike, read once together, give the K-fold turn with chance 1 in 2, the same at every place: 200 of 200
+   K = 3: K alike, read once together, give the K-fold turn with chance 1 in 4, the same at every place: 200 of 200
+   K = 4: K alike, read once together, give the K-fold turn with chance 1 in 8, the same at every place: 200 of 200
+   K = 5: K alike, read once together, give the K-fold turn with chance 1 in 16, the same at every place: 200 of 200
