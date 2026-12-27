@@ -4,20 +4,21 @@
 after R1888 (f3fa2ba1). A Claude that had not seen the work read the first page and then Part II, the geometry in §7
 to §11, straight through. I read them too, and neither saw the other's list first. Each point below was then checked
 in the paper, in the rulings, in the run it quotes, or by calculation (`runs/part-2-cold/check.py`, its parts named in
-brackets). Line numbers are the paper's as it stood. Two points are for Tom to settle, with a wording drafted for
-each. The other 44 are repairs, and none of them needs a ruling. Nothing in the paper has been changed yet.
+brackets). Line numbers are the paper's as it stood. Two points were for Tom to settle, with a wording drafted for
+each, and are ruled now. The other 44 are repairs, all made on 27 December ("What was done", at the end).
 
 Most of what is wrong is of one kind. Part II was cut down from longer records, and in the cutting a result was joined
 to the wrong thing, or lost the condition it held under. The geometry itself holds.
 
-## For Tom to settle (2)
+## For Tom to settle (2), ruled as R1889 and R1890
 
 **T1. Where the picked point is, 3779, 3797 and 4216 (R1590).** Part I puts it at the nexus: the thumb, "laid from
-home it ends at the nexus, the selected point" (1340; R1631, R1703, R1743, R1822). Part II puts it at home. The
-density map is "centred on the pick" (3779), and in §10 three surfaces, the screen among them, are "touching at the
-pick", which is straight in front. The map is centred at home, and home is given by the orientation (R1744, R1757), so
-the pick cannot be both. Part I stands where a later part conflicts with it, and four rulings later than R1590 agree
-with Part I. What would change is R1590's clause that the picked point is the map's centre.
+home it ends at the nexus, the selected point" (1340; R1703, R1743, R1822). Part II puts it at home. The density map
+is "centred on the pick" (3779), and in §10 three surfaces, the screen among them, are "touching at the pick", which
+is straight in front. The map is centred at home, and home is given by the orientation (R1744, R1757), so the pick
+cannot be both. Part I stands where a later part conflicts with it, and three rulings later than R1590 agree with Part
+I (this said four, and one of them, R1631, says only that the gap is the thumb). What would change is R1590's clause
+that the picked point is the map's centre.
 
 *A wording, if that is right:* "The picked point is the nexus, where the thumb laid from home ends. The density map is
 centred at home, the direction faced, and not on the picked point." In §10 the three surfaces then touch "at the point
@@ -114,3 +115,14 @@ a length is written (R1766), and Part II keeps to it.
 *Not checked.* The sources and their dates, and every "not found on a search". The proof behind OFS 3(g). The Tangent
 Bridge's own figures, which are draw's. HLX, TWG, THP, TLP and MNY beyond their plans, and CRV, ALG, PWL, FAB, WOS and
 its ten fellows, TWK's runs 15 to 17 and POL's 8 and 9. `npm test` was not run, no page being changed.
+
+## What was done
+
+27 December 2026 (Tom, asked whether to make the 44 repairs and record both wordings as rulings: "yes"). The repairs
+are made, and T1 and T2 are recorded as R1889 and R1890, in the wordings above. Among the claims C7.1, C7.5, C7.13,
+C8.3, C8.4, C9.1, C9.2, C9.4, C10.7, C10.11, C11.1 and C11.10 are changed, and none is new. "Where K goes" is a
+paragraph of its own in §8. Essays 17, 18, 26 and 34 had the same lines and are put right, and so are
+`two-points.html`, `euler.html`, the physics paper's §6.2 and §13.3, and the rules of R1590 and R1788. A few repairs
+came out a little other than the table has them: 17 and 13 name this script, 21 says also that two vantages at one
+place give no distance, and 22 says what a pull that falls as the cube leaves. Not done: `tb_algebra.md` and
+`tb_spectral.md` in the draw repository still say "tight" (23).

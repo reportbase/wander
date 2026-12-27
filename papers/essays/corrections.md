@@ -40,6 +40,10 @@ put right; if one turns up again, the paper's side stands):
   a pair's law, its nexus and its thumb, which are the stage's (R1888).
 - *The turn is the one way to recombine a and b that reaches its ends* (57; put right on 27 December). Its kind has two
   numbers free, and all b lying across from all a sets the second (R1887).
+- *The density map is centred on the picked point* (26; put right on 27 December). It is centred at home, and the picked point
+  is the nexus (R1889).
+- *A link reads s from one end and 1/s from the other* (26; put right on 27 December). Walked back the pair is turned over, and
+  as one slope it is −s (R1890).
 - *The read sets how many members there are* (59, 60). The number belongs to the shape held whole, and no read can
   tell it; K is the read's (R1769). The heading both cite, "Configured by the read", is now "The shape, member by
   member" in the paper's §2.

@@ -214,7 +214,8 @@ dims them.
 It is also why a sum of Cauchys is a Cauchy: a relay of standpoints, each one height above the last, lands as one turn from
 the total height (the SUM run). The heights add, and the map stays a map of directions. Nothing has to be reconciled,
 because a heat map has no boundary: combining shapes means working out where their edges meet, combining heat maps means
-adding heat. Two maps laid over each other add too, but their sum is two peaks, a heat map and not one Cauchy.
+adding heat. Two maps laid over each other add too, but their sum is a heat map and not one
+Cauchy, with two peaks where the centres are more than 1.155 widths apart.
 
 A wall need not be smooth either. If it is a row of posts one apart, the map laid over them sums exactly to the wrapped
 Cauchy, sinh(2πd)/(cosh(2πd) − cos(2πy)), and the posts are left as a ripple of about 2e^(−2πd): from one post-spacing

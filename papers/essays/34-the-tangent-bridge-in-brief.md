@@ -140,7 +140,7 @@ divisor, the turn's own total. The series has said the same of 2/π since R438: 
 the DHV's count of the whole.
 
 The logarithm itself belongs to the norm, not the recovery (spectral companion, §19). In energy the reconstruction is a
-tight frame with bounds ½ and 1 at every N, so L² recovery carries no logarithm at all. The ½ is exact: for N = 2 the
+frame with bounds ½ and 1 at every even N, so L² recovery carries no logarithm at all. The ½ is exact: for N = 2 the
 Gram matrix of the two kernels, with the turn's π divided out, is the rational matrix with 3/4 on the diagonal and 1/4
 off it, eigenvalues 1 and ½, and the same spectrum holds at every depth tested. That ½ turns up five times in the
 papers: the top mode's half weight in the kernel, the Nyquist mode split evenly when frequencies fold, the one frame

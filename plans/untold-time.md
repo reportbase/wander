@@ -8,7 +8,7 @@ at the end is ruled, R1788. Script and output: `runs/untold-time/`.*
 **What was expected, and was wrong.** Two more numbers, a start and a pace. That is what is left once the acts are
 known to be evenly spaced, and a record does not say that they are.
 
-**1. A record has an order and nothing more.** Each act opens on the slot the last one kept, so which came first is in
+**1. A record has an order and nothing more.** Each act begins from what the ones before it kept, so which came first is in
 the record. How far apart two acts were is not: space the same acts any other way and the record is the same. So what
 is untold is no number or two but the whole spacing, one number for every act.
 

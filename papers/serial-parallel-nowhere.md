@@ -10440,7 +10440,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   wording: "A record tells of time the order of its acts, and nothing of how they are spaced. What spaces them is
   something else that repeats, or a law put in, and even then a start and a pace are left. The start can only be
   named. A pace can be declared, and can be wrong, because the world has rates of its own. So a tick is two
-  declarations: that the acts are even, and how long each one is." Each act opens on the slot the last one kept, so
+  declarations: that the acts are even, and how long each one is." Each act opens on the slot the last one kept (by
+  the handover; by a move, on what the acts before it kept, R1831), so
   the order is told; any other spacing of the same acts gives the same record. Two things that repeat, their rounds
   ending in one record, tell the ratio of their rates by order alone, with no clock and no law. With the acts' times
   unknown beside places, motions and masses, the count left free from two or three vantages: things moving anyhow,
@@ -10643,6 +10644,23 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1890** (27 Dec 2026; Tom: "yes", of the same question). **Each link is told by the read that ends on it. Walked
+  back, the pair is turned over, z to 1/z. As one slope it changes sign, s to −s, and it is 1/s only where a and b
+  change names.** R1387 had every link "told by s and 1/s", and R1389 carried it into *Reads and Writes* §9 as "s from
+  its near end and 1/s from its far end". CHN, run the same day, found otherwise: told from the other end the slope is
+  −s on 12 of 12 links and 1/s on none, and the reciprocal belongs to the pair, z and 1/z (K5). The paper said the
+  second in "Checked" and the first eight lines above it. 1/s is the exchange, a change of names, and not a walk back.
+  What stands of the two rulings: a shape is a chain of pivots, the link has a size and no face, and the unit circle
+  is at each pivot. An identity of the pair. No premise moves. No new number (R1698).
+- **R1889** (27 Dec 2026; Tom: "yes", asked whether to make the 44 repairs to Part II and to record both wordings
+  drafted with them). **The picked point is the nexus, where the thumb laid from home ends. The density map is centred
+  at home, the direction faced, and not on the picked point.** R1590 had the pick as the map's centre. Three rulings
+  since have the selected point at the nexus, where the thumb laid from home ends (R1703, R1743, R1822), and the
+  density is greatest at home, which the orientation gives (R1744, R1757, R1880). So the picked point cannot be the
+  centre, and Part I stands where Part II conflicts with it (R1683). What R1590 was for stands: what is had is the
+  whole relation space, with its density map on it (R1881), and never one point in it. The point one thumb straight in
+  front of the pivot, where the screen, the thumb's sphere and the near sphere touch, is at home and is not the picked
+  point. No premise moves. No new number (R1698).
 - **R1888** (27 Dec 2026; Tom: the same words, of the same question). **What a configuration changes is the stage's
   and never the paint's, and the paint is the same under every configuration. It does not go the other way. A pair's
   law, its nexus and its thumb are the same under every count and every K too, and they are the stage's. What is the
@@ -15762,12 +15780,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   leaves home where it is (R1746, R1874). C1.1, C1.5, C1.6, C1.7, C1.11, C5a.2, C5a.3, C5a.8 and C5a.9 changed, C5a.10
   new; both rules files, with R1654's, R1692's, R1752's, R1753's, R1755's, R1756's, R1758's, R1759's and R1768's rules
   put right; essay 43. No premise moves.
-- **Part II read cold** (27 Dec 2026; Tom: "yes, read Part II cold"; no new ruling yet). §7 to §11 of *Reads and
-  Writes* read by two readers apart, each point then checked: `plans/part-2-cold.md`, `runs/part-2-cold/check.py`. 44
-  repairs, none made yet, and two wordings offered. One would change a clause of R1590, by which the picked point is
-  the density map's centre: Part I has it at the nexus (R1631, R1703, R1743, R1822) and the centre at home (R1744,
-  R1757). The other would change "every link told by s and 1/s" (R1389), since a link read as one slope from its far end
-  is −s, and 1/z is the pair's (CHN). The paper is unchanged.
+- **R1889 and R1890 recorded, and Part II read cold** (27 Dec 2026; Tom: "yes, read Part II cold"; of the 44 repairs
+  and the two wordings, "yes"). §7 to §11 of *Reads and Writes* read by two readers apart, each point then checked:
+  `plans/part-2-cold.md`, `runs/part-2-cold/check.py`. Most of what was wrong was a result joined to the wrong thing,
+  or without its condition: KAL's slots, Mercator's chart, where a link's error is least, the parallax depth's two
+  tails, what a second vantage gives, a rational step that lands on the horizon. A read was said to compose and order,
+  which is read geometry's (R1872), and one vantage's many reads in a room were called a read (R1772). Twelve claim
+  rows changed, none new; essays 17, 18, 26 and 34; `two-points.html` and `euler.html`. No premise moves.
 - **R1887 and R1888 recorded, and section 2 read cold** (27 Dec 2026; Tom: "yes, read section 2 cold"; "yes, make the
   repairs and record both rulings"). *Reads and Writes* §2, a line each of the first page, §3 and §15: 39 repairs,
   listed in `plans/section-2-cold.md`. A finite total from home to the horizon does not mean a pair is left, as two

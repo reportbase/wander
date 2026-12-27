@@ -1008,15 +1008,16 @@ unprojected solid angle, the switch moves off s = 1 and is not symmetric. The co
 share of the directions.
 
 The near field and the far field have their own surfaces, both set by one pick. Pick a point one thumb H along the look
-from a standpoint P. The flat screen through it square to the look is the far field's (the read's Cauchy lies on it,
+from a standpoint P. (It is called the pick in this section. It is at home, and the picked point of *Reads and Writes*
+§7 is the nexus; R1889.) The flat screen through it square to the look is the far field's (the read's Cauchy lies on it,
 d ≥ H on every ray); the sphere through P and the pick with the thumb as its diameter is the near field's (d ≤ H).
 Inversion in the ball of radius H about P carries either onto the other: the pick stays, P and the horizon trade places,
 and on each ray the distances multiply to H². That inversion is Kelvin's, the one behind the method of images for a
 grounded sphere and the reason a point charge's potential outside a ball is that of its image inside; here it is the
 pick's own map, set with nothing else chosen. In one sweep the read's even turn lands evenly round the sphere's circle;
 in space the read's law per unit of the sphere's area is its even law times √(1 + s²)/2, so the points invert exactly
-and the measure does not (SCI, `plans/sci-plan.md`, `runs/sci/sci.py`). [exact; classical: Kelvin 1845, the
-Riemann sphere]
+and the measure does not (SCI, `plans/sci-plan.md`, `runs/sci/sci.py`). [exact; classical: Kelvin 1845, the Riemann
+sphere]
 
 Which vantage holds which (R1511). The screen's Cauchy is the single vantage's, open to a horizon it never reaches. The
 sphere held whole, closed and even, is the dual vantage's synthesis; the sphere about the standpoint (every direction,
@@ -3356,7 +3357,7 @@ weird", then "yes, record it"). A reading, not a result. Held against the ruling
 calls weird is the read's Cauchy met by a vantage that expects a held whole. Born's rule, probability as amplitude
 squared, is the stage's heat at one slope, 1/(1 + t²) with t = |β/α| (R1557, R1626), the even turn's weight; the rule
 is moved to the stage's premise, not removed (R1686). Superposition, a state "in two places", is, with the phase held,
-the pick giving the whole sweep, the density map about it, never a point (R1590), and two outcomes named imply every
+the whole sweep with its density map on it, never a point (R1590, R1889), and two outcomes named imply every
 superposition between them as a bit implies its sweep (R1645), at every phase many sweeps and not one (R1839); asking
 which point reads a sweep as a value (R1540). No definite value before measurement is the read having a median and no
 mean (R1605): a value is had by carrying a total, which needs a V. Collapse is the read–write cycle's write (the
