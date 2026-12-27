@@ -3,8 +3,8 @@
 A place is a, b, c up to a common factor.  A line through the places is a read, kept here as the three numbers (p, q, r) with
 p a + q b + r c = 0.  "Alike" is by a move of the whole that takes reads to reads and the set of places to itself."""
 from fractions import Fraction as F
-from itertools import combinations, permutations, product
-from math import acos, atan2, cos, factorial, log2, pi, sin, sqrt, tan
+from itertools import combinations, combinations_with_replacement, permutations, product
+from math import acos, atan2, cos, factorial, log, log2, pi, sin, sqrt, tan
 
 class Q5:                                                  # x + y√5, exact
     def __init__(s, x, y=0): s.x, s.y = F(x), F(y)
@@ -199,3 +199,14 @@ for a, b, c in ((1, 2, 3), (2, 6, 4), (1, 1, 5), (3, 5, 7)):
     r = [F(b, a), F(c, b), F(a, c)]; h = [(x - 1 / x) / 2 for x in r]
     print('  ', (a, b, c), ': b/a, c/b, a/c', *map(str, r), 'multiply to', r[0] * r[1] * r[2], '; handed over', *map(str, h), 'multiply to', h[0] * h[1] * h[2])
 print('   three relations of three members multiply to 1; handed over they do not, so they are no longer three members standing together')
+
+print('\n8. Kinds of place, one read to each pair at K, kept together: places met from one another by renaming a, b and c and by the sides')
+print('   K  in the whole  kinds  (k² + 1)/2  most of one kind  two at random alike  largest over smallest  largest over the even share  nearest miss: slopes multiply to')
+for K in list(range(1, 13)) + [16, 24]:
+    ps = cells(K); A = [area(p) for p in ps]; even = sum(A) / len(A); t = [tan(j * pi / 2 / K) for j in range(1, K)]; kinds = {}
+    for p, x in zip(ps, A): kinds.setdefault((len(p), round(x / even, 6), tuple(round(v, 6) for v in sorted(unit(tuple(map(sum, zip(*p))))))), []).append(p)
+    size = [4 * len(v) for v in kinds.values()]; k = K if K % 2 else K - 1
+    miss = min(((abs(log(x * y * z)), x * y * z) for x, y, z in combinations_with_replacement(t, 3) if x * y * z - 1 > 1e-9), default=(0, 0))[1]
+    print('  %2d %12d %7d %11d %17d %20.3f %22.5g %28.3f' % (K, 4 * len(ps), len(kinds), (k * k + 1) // 2, max(size), sum(x * x for x in size) / (4 * len(ps)) ** 2, max(A) / min(A), max(A) / even), '%28.6f' % miss if miss else '', '' if len(kinds) == (k * k + 1) // 2 and max(size) <= 24 else ' !!')
+print('   k is K or, for an even K, one less.  A renaming round keeps the middle place and a swap the K places its line goes through, for an odd K; for an even K')
+print('   those lines are edges and none is kept.  So of six ways to rename, the kinds are (3K² - 3K + 1 + 3K + 2)/6 and (3K² - 6K + 6)/6, given the counts above.')

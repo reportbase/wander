@@ -1,3 +1,10 @@
+*Essay 71, The beach ball and the football (27 Dec 2026, Tom, asked whether to write an essay on what K for three and its
+page taught: "yes").* `papers/essays/71-the-beach-ball-and-the-football.md`, on `essays.html` and in the essays' README. A
+cake can be cut for any number, a beach ball made of any number of strips, and a football not sewn from a hundred alike
+patches: a pair, three members by which way they lean, and three at once. New for it, section 8 of
+`runs/k-for-three/check.py`: a read to each pair leaves (K² + 1)/2 kinds of place for an odd K and as many for the even K
+after it, never over 24 of a kind, with slivers where three edges all but meet. No ruling, and nothing in the paper changed.
+
 *`places-for-three.html`, places for three (27 Dec 2026, Tom: "Build the page").* `plans/claim-demos.md`, section 23; §2's
 "K is a read's, and not three members' at once", C2.41. A ball for every way a, b and c can stand, opposite places one,
 cut three ways: `pairs`, a read to each pair at K; `lean`, 2K places about a = b = c; `once`, the nine counts of places

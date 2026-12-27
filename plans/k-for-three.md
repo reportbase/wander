@@ -145,3 +145,13 @@ are these 24. (Classical, from memory; no source was opened.)
 
 Added to the paper the same day (Tom: "Add K for three"): §2 "K is a read's, and not three members' at once", with claim
 C2.41. No premise is moved and no ruling is recorded. `places-for-three.html` shows it (`plans/claim-demos.md`, section 23).
+
+**The kinds of place**, counted for essay 71 the same day (Tom, asked whether to write it: "yes"; section 8 of the
+check). Places are of one kind when a renaming of a, b and c with their sides takes one to the other. There are 24 such
+ways, so never more than 24 places of a kind. A read to each pair leaves one kind at K = 1 and 2, five at 3 and 4,
+thirteen at 5 and 6, twenty-five at 7 and 8: (K² + 1)/2 for an odd K, and as many for the even K after it. That follows
+from the counts of places above, so it is exact as far as they were tried. A larger K gives more kinds of place and never
+more of one. Two places at random are of one kind one time in four at K = 3 and one in twenty-five at K = 8. The largest
+place was never over 3.2 times the even share at the K tried, up to 32, and what makes the largest so many times the smallest is
+slivers, where three edges all but meet: their slopes multiply to 1.016 at K = 7 and to 1.0005 at K = 11, where the
+largest is 1.5 million times the smallest. Not searched for.
