@@ -424,6 +424,15 @@ home between acts by a spin times the wait. Even waits give the fixed roll; wait
 the roll from outside (0.376); a quarter turn on the mean with jitter falls between. Records chance's under all. Five
 predictions in `plans/what-rolls.md`, all held; output in `spin.txt`, about eleven seconds.
 
+*`plans/beat-other.md`, `runs/beat-other/check.py`, can another thing's leavings be the beat (27 Dec 2026, Tom: "Look at
+the beat", then "yes" to writing the plan for the beat as another thing's leaving):* one cycle reads two things on a
+line; A by R1866's rule (`runs/one-write/check.py`'s `Home`, used as it is), its beats B's leavings; B with K held, or
+by R1866's rule with A's leavings its beats. Exact in fractions: a still A told a bit at each of B's leavings; both
+resting leaves the same record; B with no beat of its own leaves k + 1 times by 2ᵏ, so A is told as the log of B's
+distance. By chance, 100 paths: B's rate with K held, about 0.83 a unit; A's home within a place and its places within
+six times the most covered between beats, under each the other's beat and either resting nine units in ten. Asks what in
+the framing can be a beat, never what in the world gives one. Plan merged before the run.
+
 *`runs/beat-across/beat.py`, when the thing's own moves bring the reads, does that beat set the place across (27 Dec
 2026, Tom: "Back to the cycle", then "Yes" to the plan and "yes" to the run):* `runs/what-rolls/spin.py`'s act, the
 roll a spin times the wait, the waits a thing's on a line, a read each time it has gone a place, drawn from tables made
