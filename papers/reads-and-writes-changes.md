@@ -2208,6 +2208,13 @@ marks falls just as one does; on a line that is cut there is an average, and of 
 cut; cut nearer than about 3.4 thumbs the average is the better of the two. All classical, with a check,
 `runs/no-mean/check.py`. No premise is moved.*
 
+*27 December 2026, the same day: the first page's list of what follows for the read is shorter, about 640 words for
+850 (Tom: "yes, put the shorter list on the first page"). Every result stays, and so does what is argued and what is
+exact. Left to §2 are that what lies across changes without a jump from read to read, that the triangle with none
+negative has no K places alike by itself and that four such make the hemisphere a vantage faces, where the π in the
+quantization loss comes from, and the reminders that the surface, the sides and the ratio are not put in, which their
+being in the list says. No premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
