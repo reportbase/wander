@@ -2094,6 +2094,17 @@ first page's table has a row for the next read along another line, its thirty-fi
 would shrink while home was off the other way; that is so only of a line that never turns. No premise is changed
 (`plans/turned-line.md`).*
 
+*27 December 2026, and after that: §11 "What no record tells" says the key is complete for one record of a thing that
+moves, read by the first page's write, and that which acts of two records go together is told by three vantages in the
+plane or two in space (Tom: "Plan the moving case", "yes" to the run, "yes" to drafting the ruling and "yes" to
+recording it; drafted as R1904, recorded as R1905 since R1904 was taken meanwhile; `plans/key-moving.md`). C11.3
+changed. No premise moves.*
+
+*27 December 2026, and after that: §11 "What no record tells" says that with K held the key holds one number more, the
+most the thing can move, which no record tells (Tom: "Plan the held move", "yes" to the run, "yes" to drafting the
+ruling, then "Rule and record"; drafted as R1907, recorded as R1909 since R1907 and R1908 were taken meanwhile;
+`plans/key-held.md`). C11.3 changed. No premise moves.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
@@ -2253,12 +2264,6 @@ vantage's reads taken together (R1772). Near and far by distance along a ray are
 light's. Letters are said. §6.3 is written anew, with §11's lines on the giants. The height's third telling is cut from
 §6.1, and the plain count's second from §6.4.1. Two references are added, and ISD and the star table have their place in
 "Code and data". No run's figure is changed.*
-
-*27 December 2026, and after that: §11 "What no record tells" says the key is complete for one record of a thing that
-moves, read by the first page's write, and that which acts of two records go together is told by three vantages in the
-plane or two in space (Tom: "Plan the moving case", "yes" to the run, "yes" to drafting the ruling and "yes" to
-recording it; drafted as R1904, recorded as R1905 since R1904 was taken meanwhile; `plans/key-moving.md`). C11.3
-changed. No premise moves.*
 
 *27 December 2026: the opening of §6.4 and §6.4.1 read cold and their 41 repairs made (Tom, asked whether to make them:
 "yes"; `plans/physics-cold-4.md`). Put right: Newton's pull from the present place adds nothing to the double pulsar's
