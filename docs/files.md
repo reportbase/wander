@@ -89,6 +89,15 @@ a sign: from a on (a, b), from the nexus on (a + b, b − a); `says` is what the
 whether both weigh. Drawn on one ring in two tracks, laid straight each from its own home, and at every K from 2 to 9.
 The lesser is the one that lifts, so the hanger never goes over the top. `?K=` 2 to 9, `?a=&b=`, `?behind=1`, `?way=0`,
 `?go=0`. `window.__home` has `state`, `kept`, `says`, `pair`, `told`, `own`, `look`, `halt` and `show`. No text on it.
+The same day it was given the two changed over and a hanger with a fault (Tom, asked whether to add them: "yes, add it
+to the page"; §2's "How far a home is from the nexus", C2.47). **Change over** puts the ball where the box hung and the
+box where the ball did, and the hanger stays as it is; that is not going round behind it, which carries a fault along.
+The fault is the mark its foot is told from, a step off level, or one notch farther in, so that the other side counts
+`l` = 1½ times. Both are made to be out by the same where the two are level. Three rows set three looks at the one
+hanger against each other, as it hangs, changed over, and from its other side, each read laid over to the other side of
+home; what is left is green. Under them what is left for every way the two can stand: nothing, or the same for all, or
+most at level and falling. `?hanger=mark` or `notch`, `?over=1`. `window.__home` has `change`, `tilt`, `mark`, `level`,
+`reading` and `left` too.
 
 *`places-for-three.html`, places for three (27 Dec 2026, Tom: "Build the page").* `plans/claim-demos.md`, section 23; §2's
 "K is a read's, and not three members' at once", C2.41. A ball for every way a, b and c can stand, opposite places one,

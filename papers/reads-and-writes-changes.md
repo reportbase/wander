@@ -2094,6 +2094,10 @@ first page's table has a row for the next read along another line, its thirty-fi
 would shrink while home was off the other way; that is so only of a line that never turns. No premise is changed
 (`plans/turned-line.md`).*
 
+*27 December 2026, and after that: `nexus-home.html` shows §2's "How far a home is from the nexus", C2.47, as well (Tom,
+asked whether to add a button to change the ball and the box over and a hanger that can be made faulty: "yes, add it to
+the page"). The passage names it. Nothing else in the paper is changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

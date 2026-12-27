@@ -114,7 +114,7 @@ Each bold head, and each italic head under it, with what it cites and, in bracke
 - 643: On shares the density is mild — `relation-space.html` — [C2.36]
 - 652: Comparing is the ratio told from the nexus — `runs/nexus-facts/check.py` — [C2.39]
 - 667: A read whose home is the nexus — R1770, R1894, R1897 — `runs/nexus-facts/check.py`; `plans/nexus-facts.md`; `nexus-home.html` — [C2.43]
-- 697: How far a home is from the nexus — `runs/nexus-facts/check.py` — [C2.47]
+- 697: How far a home is from the nexus — `runs/nexus-facts/check.py`; `nexus-home.html` — [C2.47]
 - 714: Four ways two parts fill a whole — R1617, R1618
 - 720: What it rests on — R1645, R1646, R1686, R1850
 - 740: Where the weight comes from — R1686, R1887 — `runs/section-2-cold/check.py`; `plans/cauchy-own-terms.md` — [C2.8]
