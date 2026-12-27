@@ -503,9 +503,10 @@ relation space has, and so its freedoms, its weight and its total, belongs to th
 ## 2. The weight on a relation space
 
 The section begins from the one relation a read has, and then says what is put in to give it a weight. It goes in four
-parts: the one relation, its thumb and its weight, with what is plain of the weight (the nexus its median, no mean, its
-total, its charts); where the weight comes from, and what each part of the two things the first page puts in does there;
-the one function's two uses; and what more members add, which is the shape held whole and nothing to a read.
+parts: the one relation, its thumb and its weight, with what is plain of the weight (the nexus its median, and the two
+facts met there; no mean; its total; its charts; and what comparing is); where the weight comes from, and what each part
+of the two things the first page puts in does there; the one function's two uses; and what more members add, which is
+the shape held whole and nothing to a read.
 
 **One relation.** A read has a home and what lies across from it, and that is one relation, however many facings there
 are (R1764). It has nothing else (R1817). Read from home toward any one place across, it is the same Cauchy with its
@@ -581,6 +582,18 @@ The nexus is not the place of greatest density (R1752). That a and b are equal i
 idea of what the paint is. Where the density is greatest depends on the chart: at home per unit of the ratio, at the
 nexus per unit of the chord, nowhere in the angle's chart, where it is flat.
 
+**Two facts at one place.** What the nexus does, here and in the sections to come, follows from two facts. It is where a
+and b are *equal*, the place that swapping the names leaves where it is (§1). And it is *half way*, by weight, from home
+to what lies across. The first asks for no read, no weight and no K, and from it come the median above and the balance
+that is level there (§5a). The second is a read's, and from it come the one edge of a K = 2 read, the end of the thumb
+(§3), the place the handover lays on an end of the next read (§5) and the eighth turn (§15b).
+
+For a pair the two are at one place, and the reason is that neither a nor b is preferred. Count one of a as two of b and
+they part: half way is then at s = 2, and swapping the names still leaves s = 1. So which way a balance tips, and which
+place a K = 2 read keeps, are one bit for as long as neither name is preferred. With three members the two facts part
+whatever is preferred ("The nexus with three", below). Exact, and every piece is classical (`runs/nexus-facts/check.py`;
+the nexus's jobs side by side, and what each follows from, in `plans/nexus-facts.md`).
+
 **There is no mean.** The density falls off as 1/s² toward the horizon, too slowly for the ratio to have an average:
 the integral of s against the density grows without bound. A mean needs a finite first moment, and the Cauchy has none
 (Poisson 1824). The median is the read's statistic; the mean, where one is wanted, is carried, and needs a total (§6).
@@ -617,6 +630,21 @@ half of it. Drawn instead on a semicircle at r·(b² − a², 2ab)/(a² + b²), 
 (classical), equal arc is equal weight with no angle computed: the arc from home is 2·arctan(b/a), whose step is 2·ds/(1
 + s²). Laying shares evenly round a semicircle would need cos πx at every point, the dual vantage's price. The page
 `relation-space.html` draws both, the hemisphere and the chord.
+
+**Comparing is the ratio told from the nexus.** Any place can be home (§3), and so can the nexus. With home there, the
+ratio s = b/a is (s − 1)/(1 + s), which is (b − a)/(a + b): the difference over the total, the way two amounts are most
+often compared, as in the contrast of a pattern or a beam's reading (§5a). From there 3 is ½, and ⅓ is −½. So a ratio
+and a comparison are one relation space, told with home at a member or with home where the members are equal. Nothing in
+it is added or taken away. The total and the difference are only how the number is had from two amounts.
+
+It is also why the chord favours neither end. A share of b, less a half and doubled, is that same number, x, and the
+density per unit of share is 2/(1 + x²): the one law again, its home at the nexus and the two members a thumb off on
+either side. So "1 at both ends and 2 at the nexus" is not a second fact beside "densest at home". This holds for the
+turn alone. Among the laws that recombine a and b with neither name preferred, α the overlap (§3, "What α is"), a ratio
+told from the nexus is (s − 1)/(s + 1 + α), and that is the difference over the total only at α = 0, where a and b are
+wholly different. The 2 that comes from the nexus (§15b) is here as well: told from it, (a, b) is (a + b, b − a), with
+a² + b² doubled, and told so twice it is (2b, −2a), the pair again, a quarter turn on, times 2. Exact, and classical,
+the Cayley transform; what is the series' is the reading (`runs/nexus-facts/check.py`).
 
 **Four ways two parts fill a whole.** The chord, a + b = 1, is how two parts stand end to end, and it is the relation
 space's own frame. Three other forms are set by other ways of standing: the arc, a² + b² = 1, for one thing's two legs
@@ -1166,6 +1194,17 @@ way n shares stand that total 1, n − 1 freedoms (classically the simplex).
 squares: 1 where one member is full and the rest empty, greatest at the nexus where all are equal, 2 for two and 3√3 for
 three. Its total is the all-positive share of the sphere of n directions, 2π^(n/2)/Γ(n/2)/2ⁿ: π/2 for two, π/2 again for
 three (an octant, 4π/8), π²/8 for four, π²/12 for five.
+
+*The nexus with three.* Of the two facts met at a pair's nexus ("Two facts at one place", above), *equal* goes on and
+*half way* stops. a = b = c is the one place that the renaming a to b to c leaves. Comparing goes on there: told from
+it, the three slopes are √3·(share − ⅓), one for each member, so to compare three things is to read their shares. But
+nothing single lies across from a member. The read from a that goes through a = b = c has the nexus of b and c for its
+horizon, and a = b = c is 0.608 of the way there by weight. It is an edge of no read from a member, at any K, so no read
+tells a bit at it. A read meets three members pair by pair, each pair at a nexus of its own, and three reads at K = 2,
+one to a pair, leave six answers and not eight, one for each order of a, b and c. With n members the place where all are
+equal is at a slope of √(n − 1) from a member. That is half way for two and two thirds of the way for four, an edge at K
+= 3, and for any other n it is an edge of no read (Niven). A balance can tell three at once (§5a, "A plate for three").
+Exact (`runs/nexus-facts/check.py`).
 
 *Counted by facings.* This is another count, of pieces laid side by side at π/2 each and not of members (R1733). One is
 π/2, two π, four 2π, eight 4π, the sphere held whole, and the count stops there because the next orthant is π²/8.
@@ -3378,7 +3417,8 @@ world of cycles is a reading, and no run is planned on it (R1698).
 
 A read is whole by itself (§3), and where its thumb goes is not the read's to say (R1701). This section gives one thing
 that says it: a mechanism that drives the thumb to the nexus. It comes to the mechanism by way of a balance beam, says
-what it does not set and what it is for, and says what was found of it. Neither the read nor the cycle rests on it.
+how a plate does for three members what a plank does for two, says what it does not set and what it is for, and says
+what was found of it. Neither the read nor the cycle rests on it.
 
 **The nexus is a balance** (R1753). Set two streams of unknown size against each other, on a beam with its support in
 the middle. They are level only where a = b, and which way they tip says which is the greater. Neither size is known or
@@ -3391,10 +3431,11 @@ both. The lever's law is classical, and the reading is the series' (`tipping.htm
 **Where relation space and the world meet** (R1765). Relation space makes no choices, so it can meet the world only at a
 place that both can find without being told (Tom: "that's why the Nexus is so remarkable, it's the hook into physical
 space"). The nexus is that place. Relation space singles it out: exchange a and b and it stays where it is, with no
-size, unit or direction. And a balance finds it, by which way the two tip, with no size known. Any other place takes
-more than that: to say that a is three of b takes something to count in, and to say that they are level takes nothing.
-The exchange leaves the join unmoved as well (§5), but there one of the two is empty and there is nothing to set against
-the other; so of the two places the nexus is the one a balance can settle on.
+size, unit or direction. And a balance finds it, by which way the two tip, with no size known. What it finds is where
+the two are equal, and the one edge of the simplest read is half way from home; for a pair these are one place (§2, "Two
+facts at one place"). Any other place takes more than that: to say that a is three of b takes something to count in, and
+to say that they are level takes nothing. The exchange leaves the join unmoved as well (§5), but there one of the two is
+empty and there is nothing to set against the other; so of the two places the nexus is the one a balance can settle on.
 
 It carries a ratio and never a length: where the support stands when the two are level is how a stands to b, shown as a
 place along the beam, and a size takes something carried from place to place (§9). Something has to act on both alike,
@@ -3426,6 +3467,16 @@ half way round at every moment, and marks on the plank where the slots' edges fa
 needs friction to come to rest, it lags behind streams that change, and a plank with a weight of its own rests nearer
 the middle. It is one thing in the world that drives a thumb so, and not a showing that every thumb is driven. The
 rocking plank is classical, the reading the series'.
+
+**A plate for three.** What the plank does for two members, a plate does for three. Put a, b and c as weights at the
+corners of a light three-cornered plate and hold it up at one point. It tips no way at one point only, and where that
+point is on the plate is how the three stand, their shares, with no size known. All equal, it is the plate's middle
+(classical: Möbius 1827). The plate is the triangle a + b + c = 1 (§1), as the plank is the chord. Laid on a ball, and
+not held at a point, it rests with that place on the ball and no other, and stably, as the plank does on its log, if it
+does not slip and the tilt it needs is under a right angle. So a balance tells three at once, where a read has one
+relation and takes them pair by pair (§2, "The nexus with three"). What it gives is two ratios and no size, and
+something must act on all three alike. That the plate has no weight of its own is put in, as for the plank. Exact
+(`runs/nexus-facts/check.py`); the reading is the series', and was not searched for.
 
 **One mechanism.** The whole assembly is one mechanism (Tom: "this assembly seems like a mechanism, just plug in a and
 b"; R1756). Plug in any two continuous things that something acts on alike, tied so that a + b = 1, and all goes as on
@@ -6231,7 +6282,7 @@ counting lays slots too, about 3N²/π² in the near field, with no root and not
 fall short of equal slots by a lean that tends to 0.42154 bits whatever N: 0.39051 the count's own, (ln(3/π²) +
 12ζ(3)/π²)/ln 2 (from the even spread of neighbours' heights, whose law of gaps is Hall's, 1970, found again by Kargaev
 and Zhigljavsky 1997; the constant was searched for and not found stated), and the chord's 0.03104 (§3), the chord being
-the slope taken from the nexus.
+the slope taken from the nexus (§2, "Comparing is the ratio told from the nexus").
 
 *The total can be counted.* The pairs of whole parts to height R, over R², close on half the total (0.78539814 at R =
 10⁵), a third route beside declaring it and laying it; how fast is Gauss's circle problem, open (Hardy 1915; Huxley

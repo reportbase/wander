@@ -97,6 +97,16 @@ print('   the plate tips no way at one point only, the shares laid on it:',
       '; the same at ten times the size:', all(sp.simplify(at[q].subs({A3: 10 * A3, B3: 10 * B3, C3: 10 * C3},
                                                simultaneous=True) - at[q]) == 0 for q in (x3, y3)),
       '; all equal, the middle:', [at[q].subs({A3: 1, B3: 1, C3: 1}) for q in (x3, y3)])
+# On a ball of radius R and not on a point: the plate, of no weight and no thickness, rolls with no slipping. It rests
+# only where its loads' middle is plumb with the place it touches at; both lie in the plate, so they are one place unless
+# the plate stands upright. Then, at tilt T, roll it e from there in any direction (ph) and ask how high the middle is.
+R_, e, ph = sp.symbols('R e phi', positive=True); T_ = sp.symbols('T', real=True)
+n = sp.Matrix([sp.sin(T_), 0, sp.cos(T_)])
+d = sp.cos(ph) * sp.Matrix([sp.cos(T_), 0, -sp.sin(T_)]) + sp.sin(ph) * sp.Matrix([0, 1, 0])
+n1, d1 = n * sp.cos(e / R_) + d * sp.sin(e / R_), d * sp.cos(e / R_) - n * sp.sin(e / R_)
+high = sp.series((R_ * n1 - e * d1)[2], e, 0, 3).removeO()
+print('   on a ball it rests there by itself: rolled e off, any way, its loads rise by',
+      sp.simplify(high - R_ * sp.cos(T_)), ', more than nothing for any tilt under a right angle')
 def told(p_, q_, r_):                       # the knot at rest: the pulls close into a triangle, its corners tell them
     ang = lambda o, u, v: acos((u * u + v * v - o * o) / (2 * u * v))
     return [pi - ang(p_, q_, r_), pi - ang(q_, p_, r_), pi - ang(r_, p_, q_)]
