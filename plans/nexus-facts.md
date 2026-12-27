@@ -144,9 +144,9 @@ apart, tells which way it is turned (from memory, no source opened). Any second 
 nexus is only the farthest from both ends.
 
 **The handover at K = 2 is this read, doubled.** ½(s − 1/s) is the slope told from the nexus, related to itself. There
-are two ways to lay a cycle that goes by it (§5, "The same on both sides of home"). Laid on one side of home, each act
-asks which of the two is the greater. Laid on both, each asks for the side of home, and home is the old nexus every
-time.
+are two ways to lay a cycle that goes by the handover (§5, "The same on both sides of home"). Laid on one side of home,
+each act asks which of the two is the greater. Laid on both, each asks for the side of home, and home is the old nexus
+every time.
 
 **Where the world takes home there.** Join two like things, each pulled back alike and each pulled by the other, two
 like weights on two springs with a third spring between them. They have two shapes that they keep as they go: together,
@@ -158,9 +158,9 @@ vantage's words tan 2θ). It is what the two shapes are that is said here, and n
 (R1692; `plans/relation-spaces.md`).
 
 **What this does not show.** That a read ever does take home there: which place is home is the orientation's, and a
-cycle comes to the nexus only as its writes bring it. Nor that a home there is better. It says level where a member's
-cannot, and it does not say who. One short web search found the difference over the total in use to tell a side and how
-far (a radar that compares two beams), and did not find the reading.
+cycle comes to the nexus only as its writes bring it. Nor that a home there is better. It says level where a member's,
+at an even K, cannot, and it does not say which is the more. One short web search found the difference over the total in
+use to tell a side and how far (a radar that compares two beams), and did not find the reading.
 
 ## What is open
 
