@@ -2094,6 +2094,23 @@ first page's table has a row for the next read along another line, its thirty-fi
 would shrink while home was off the other way; that is so only of a line that never turns. No premise is changed
 (`plans/turned-line.md`).*
 
+*27 December 2026, and after that: §11 "What no record tells" says the key is complete for one record of a thing that
+moves, read by the first page's write, and that which acts of two records go together is told by three vantages in the
+plane or two in space (Tom: "Plan the moving case", "yes" to the run, "yes" to drafting the ruling and "yes" to
+recording it; drafted as R1904, recorded as R1905 since R1904 was taken meanwhile; `plans/key-moving.md`). C11.3
+changed. No premise moves.*
+
+*27 December 2026, and after that: §11 "What no record tells" says that with K held the key holds one number more, the
+most the thing can move, which no record tells (Tom: "Plan the held move", "yes" to the run, "yes" to drafting the
+ruling, then "Rule and record"; drafted as R1907, recorded as R1909 since R1907 and R1908 were taken meanwhile;
+`plans/key-held.md`). C11.3 changed. No premise moves.*
+
+*27 December 2026, the same day: no line is put in (Tom: "yes, change the sentence and record the ruling"; R1910). The
+first page's second clause had said that the next read is taken along the same line and that this is put in. Worked
+out, the write holds on any line, so the sentence now says that, that the page's numbers are for the same line, and
+that with a third the line has to turn for home to come near a thing off it. §10, the state page, C0.4, C10.16 and
+C10.17 follow. One thing put in is taken away again; no figure is changed.*
+
 *27 December 2026, and after that: `nexus-home.html` shows §2's "How far a home is from the nexus", C2.47, as well (Tom,
 asked whether to add a button to change the ball and the box over and a hanger that can be made faulty: "yes, add it to
 the page"). The passage names it. Nothing else in the paper is changed.*
@@ -2257,12 +2274,6 @@ vantage's reads taken together (R1772). Near and far by distance along a ray are
 light's. Letters are said. §6.3 is written anew, with §11's lines on the giants. The height's third telling is cut from
 §6.1, and the plain count's second from §6.4.1. Two references are added, and ISD and the star table have their place in
 "Code and data". No run's figure is changed.*
-
-*27 December 2026, and after that: §11 "What no record tells" says the key is complete for one record of a thing that
-moves, read by the first page's write, and that which acts of two records go together is told by three vantages in the
-plane or two in space (Tom: "Plan the moving case", "yes" to the run, "yes" to drafting the ruling and "yes" to
-recording it; drafted as R1904, recorded as R1905 since R1904 was taken meanwhile; `plans/key-moving.md`). C11.3
-changed. No premise moves.*
 
 *27 December 2026: the opening of §6.4 and §6.4.1 read cold and their 41 repairs made (Tom, asked whether to make them:
 "yes"; `plans/physics-cold-4.md`). Put right: Newton's pull from the present place adds nothing to the double pulsar's

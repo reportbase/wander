@@ -10645,6 +10645,33 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1910** (27 Dec 2026; Tom, asked whether to change the first page's sentence on the next read's line and record
+  it: "yes, change the sentence and record the ruling"). **Nothing in relation space sets which line the next read
+  is taken along, and the first page's write holds on any. Home's distance from the thing squared, with ⅜ of its
+  last step squared, falls at every read whatever the line, so home cannot run away from moves not told by the ones
+  before, and the loss is about a tenth of what the whole move takes. So no line is put in. With a third possible,
+  the line has to turn for home to come near a thing that is off it: on a line that never turns home comes to stand
+  straight across from the thing, and no record says so.** It takes back the sentence added the same day, that the
+  same line is put in. With e home's distance from the thing and s its last step, e² + ⅜ s² falls at every read by
+  at least an eighth of the new step's square, on any line (exact, steps small beside the ring). Runs: the loss
+  0.098 to 0.112 of the whole move; quarter turns close in on a still thing both ways, at 0.63 doublings of K a
+  read; 20,000 things anywhere on the whole space closed in on from the start. The places' limit on lines that may
+  lie anyhow is under 2/√3 of the step. Not known: what in the world turns the line; a lean. Lines taken in turn
+  are old (Kaczmarz 1937); the rest not searched for. Refines R1783, R1862, R1898. No new number (R1698).
+  `plans/turned-line.md`, `runs/turned-line/check.py`; first page, §10.
+- **R1909** (27 Dec 2026; Tom: "Plan the held move", "yes" to the run, "yes" to drafting the ruling, then "Rule and
+  record"; drafted as R1907, which with R1908 was taken meanwhile). **With K held, the most the thing can move between
+  acts, m, is kept with the record as part of its key. Read with the right m, the kept places hold a moving thing at
+  every act; with another, they do not, and the two first differ at the third act. The handover makes every such record,
+  so no record tells m. The m put in must be at least the thing's most move, or the thing is lost. So with K free
+  nothing of the move is kept with the record, and with K held one number of it is: which way the next read is taken
+  decides it, not the thing. Never say m is told by the records, nor that this holds for moves with no most.** Refines
+  R1903 and R1905, which left the move with K held open; on R1847, whose rule puts m in, and R1896. Read with the right
+  m the kept places held every thing at every act under three laws with a most; with half or twice the m none at every
+  act; two writers first part at the third act, for |m − m′| of things; the handover makes every record (exact); an m
+  under the move loses the thing. Laws with no most, and the two shares that can stand in for m (R1852), are not tried.
+  Made-up places and moves, never evidence about the world. No premise moves; no new number (R1698).
+  `plans/key-held.md`, `runs/key-held/check.py`.
 - **R1908** (27 Dec 2026; Tom, asked whether to make the 41 repairs to section 6.4.1 of the physics paper and record
   the new wording for a sheet's pull as a ruling: "yes"). **Distance alone culls a pull round a bounded cluster, and
   over a sheet only the part of it square to the sheet. The sum of the magnitudes over a sheet grows without end,
@@ -14570,6 +14597,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   gives, not 2.6 × 10⁻⁴ (EBD's recorded verdict stands as it was fixed); and the phase no purity moves stands where
   the loop encloses a quarter of the sphere, not a hemisphere (BWL's figures are as they were). No run was made. No
   premise moves; no new number.
+- **R1910 recorded** (27 Dec 2026; Tom: "yes, change the sentence and record the ruling"): *Reads and Writes*,
+  first page, the write's second clause no longer puts in the same line; §10, "What sets the place across" and "The
+  first page's write on a line that turns", the state page, C0.4, C10.16, C10.17, `docs/rules.md` and `CLAUDE.md`
+  follow. No figure is changed.
 - **R1907 recorded** (27 Dec 2026; Tom, asked whether to record it as a ruling and add it to section 2: "yes"): *Reads
   and Writes* §2 has "Why any two places should have a read between them"; C2.46 is new; both rules files; the state
   page; `plans/why-one-read.md`.
@@ -14641,13 +14672,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   R1855 and R1865: the layer that breaks at its middle does all of the write's rule for a thing that holds still, and
   for one that moves two things keep one place at each act, neither with places that narrow. Thirty repairs are listed
   and none made.
-- **Is the key complete for the move with K held** (27 Dec 2026; Tom: "Plan the held move", then "yes" to the run;
-  `plans/key-held.md`, `runs/key-held/check.py`; no ruling). R1905 left the move with K held open. There m, the most the
-  thing can move between acts, is put in (R1847). Read with the right m the record's kept places held a moving thing at
-  every act; with m half or twice as large, none at every act, under all three laws with a most. Two writers with
-  different m first write different records at act 3, for |m − m′| of things. The handover makes every such record, so
-  none tells m. An m under the thing's move loses it. So with K held one number of the move goes in the key; with K free
-  none. Made-up places and moves, never evidence about the world.
+- **Is the key complete for the move with K held** (27 Dec 2026; Tom: "Plan the held move", then "yes" to the run, "yes"
+  to drafting the ruling and "Rule and record"; `plans/key-held.md`, `runs/key-held/check.py`; ruled as R1909, and
+  *Reads and Writes* §11 says so). R1905 left the move with K held open. There m, the most the thing can move between
+  acts, is put in (R1847). Read with the right m the record's kept places held a moving thing at every act; with m half
+  or twice as large, none at every act, under all three laws with a most. Two writers with different m first write
+  different records at act 3, for |m − m′| of things. The handover makes every such record, so none tells m. An m under
+  the thing's move loses it. So with K held one number of the move goes in the key; with K free none. Made-up places and
+  moves, never evidence about the world.
 - **Is the key complete for a thing that moves** (27 Dec 2026; Tom: "Plan the moving case", then "yes" to the run, to
   drafting the ruling and to recording it; `plans/key-moving.md`, `runs/key-moving/check.py`; ruled as R1905, and *Reads
   and Writes* §11 says so). R1903 left the moving case open. Read by the first page's write, one record of a thing that

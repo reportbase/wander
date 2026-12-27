@@ -4,7 +4,7 @@ every read whatever the line, so home cannot run away, and the loss is about a t
 line is turned. Only a line that never turns leaves home across from the thing, with no record saying so. By quarter
 turns a still thing is closed in on both ways. Places may be up to 2/√3 of the step on any lines, where one line
 allows up to twice. In §10, "The first page's write on a line that turns", C10.16 and C10.17, and a row of the first
-page's table. No ruling.
+page's table. R1910 (27 Dec 2026): no line is put in, and the first page says so.
 
 *`plans/crossing-homes.md`, `runs/crossing-homes/check.py` (27 Dec 2026, Tom, asked whether to work out whether reads
 crossing without a jump holds from any two homes: "yes, work out whether it holds from any two homes"):* it does. A place is

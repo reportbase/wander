@@ -6,10 +6,10 @@ data and no new number of the series' own (R1698). Checked in `runs/turned-line/
 
 ## The question
 
-The first page puts in that the next read is taken along the same line, since nothing in relation space sets it
-(R1783). With a third possible many lines pass through each home. The worry was that a thing off the line looks still
-along it, so that home's step shrinks and the places narrow while home is far off the other way. The write's third
-clause sets the places by that step.
+The first page put in, when this was asked, that the next read is taken along the same line, since nothing in relation
+space sets it (R1783). With a third possible many lines pass through each home. The worry was that a thing off the
+line looks still along it, so that home's step shrinks and the places narrow while home is far off the other way. The
+write's third clause sets the places by that step.
 
 **What would have gone against it.** Home running away, or a thing that holds still never closed in on, once the line
 turns; or a loss that grows with how the line is turned.
@@ -65,3 +65,11 @@ across from the thing. For a pair alone there is one line, and the question does
 - Closing in on a place by lines through it taken in turn is old (Kaczmarz 1937, from memory). The count V is
   ordinary, and neither it nor the 2/√3 was searched for.
 - What in the world turns the line is open, as before (`plans/what-rolls.md`).
+
+## Ruled, 27 December 2026 (R1910; Tom: "yes, change the sentence and record the ruling")
+
+*Nothing in relation space sets which line the next read is taken along, and the first page's write holds on any.
+Home's distance from the thing squared, with ⅜ of its last step squared, falls at every read whatever the line, so
+home cannot run away from moves not told by the ones before, and the loss is about a tenth of what the whole move
+takes. So no line is put in. With a third possible, the line has to turn for home to come near a thing that is off it:
+on a line that never turns home comes to stand straight across from the thing, and no record says so.*
