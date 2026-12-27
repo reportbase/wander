@@ -1,0 +1,6 @@
+A. bent reads, two homes anywhere: 20000 pairs of reads, 0 that do not cross in exactly one place
+   both reads nudged by 1/100: the crossing goes at most 2.0686
+   both reads nudged by 1/1000: the crossing goes at most 0.2142
+   both reads nudged by 1/10000: the crossing goes at most 0.0215
+B. a fourth member: reads px and qy, y within 1/1000 of x: 3000 of 3000 do not cross at all
+C. rings of one size, two that touch, one nudged by 1/1000: 999 of 2000 do not cross
