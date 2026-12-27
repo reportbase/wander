@@ -1,3 +1,12 @@
+*`plans/two-thirds.md`, `runs/two-thirds/check.py` (27 Dec 2026, Tom: "explore whether the two kinds of third are connected"):* the
+third member, c in a + b + c = 1, set beside the third party, a thing that meets a pair (R1823). Exact, quantum mechanics put in. A
+meeting makes the two things together three members, a, b and *b with the other thing changed*, one new member however many are met;
+the pattern, what is kept and the lean are three directions, the pair's own turning and a meeting turns about two of them; no single
+read of the pair tells of either; and each kind fixes the pair's weight up to a power, which the turn closes. They part on the keeping
+(the same third party turned back undoes it), on one answer left (untouched), and where a pair has no room for a third (R1819). Not
+ruled, the paper not changed; a wording is offered at its end. On the side: the quantization loss as the pattern left by a fresh third
+party for each step still to come.
+
 *`plans/section-3-4-cold.md`, `runs/section-3-4-cold/check.py` (26 Dec 2026, Tom: "yes, read sections 3 and 4 cold"; "yes, make
 the repairs and draft the four wordings"): §3 and §4 of *Reads and Writes* read by a Claude new to them and by the one who wrote
 part of them. 29 repairs, all made, one of a number (R1802's 75% choice, 3.29√n), and four wordings where two rulings
