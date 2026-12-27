@@ -79,15 +79,15 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   'use strict';
   // HOME FOLLOWS A THING (25 Dec 2026, Tom: "what we can do in the mean time is show  it working in software", then "Build the
   // page").  The slider with no end is for a thing that holds still.  Here the thing moves, and the write is the first page's as
-  // it stands since R1857, in three clauses: something stands at a place on the read and the place of the K it is in is kept;
-  // home goes to the middle of that place; and the next read's places are half as wide as the step home has just taken.  Home and
+  // it stands since R1898, in three clauses: something stands at a place on the read and the place of the K it is in is kept;
+  // home goes to the middle of that place; and the next read's places are as wide as the step home has just taken, K being the least that does.  Home and
   // its last step are all that is kept, and nothing of the thing's is told to it: not how it moves, nor how far.
   //
   // THE WRITE, BROKEN (the same day; Tom: "we need show the claims of the paper with demos like this.", and "yes" to this one; plans/claim-demos.md, 7).
-  // The half is an example.  The clause is that the places are no wider than the step (R1862), and any line under twice the step serves.  So the width can be
-  // changed: as wide as the step, and it still closes in, more slowly; twice as wide, and it is broken: K never grows again, and home goes to and fro about a
-  // thing that never moves.  The lower figure tries seventeen widths at once, from a quarter of the step to two and a quarter, on the thing chosen.  K is the nearest whole number,
-  // which gives places up to 1.25 times as wide as asked, so it breaks from 1.6 on and not from 2 (the paper, "K from home's last step").  On a ring K is 2 at
+  // The clause is that the places are no wider than the step (R1862), and any line under twice the step serves.  So the width can be
+  // changed: half as wide as the step, and it closes in faster; twice as wide, and it is broken: K never grows again, and home goes to and fro about a
+  // thing that never moves.  The lower figure tries seventeen widths at once, from a quarter of the step to two and a quarter, on the thing chosen.  K is the least whole
+  // number that is large enough, so it breaks at twice the step and not before (the paper, "K from home's last step").  On a ring K is 2 at
   // the least, so home cannot be seen to run away without end: what is seen is K falling, to 2 once a move is large enough, and never growing.
   //
   // Beside it the same thing, at the same reads, with K held: home goes to the middle of the place kept there too, and that is
@@ -101,8 +101,8 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var q = new URLSearchParams(location.search);
   var wrap = function (x) { return x - Math.floor(x + 0.5); };          // to within half a round either way
-  var WIDTHS = [[0.5, 'Half as wide'], [1, 'As wide'], [2, 'Twice as wide']];
-  var state = { thing: 'rest', f: 0.5, T: 0.3, at: 0.3, held: 8, on: false, hand: false };   // T: where the thing is; at: where it was at the last read
+  var WIDTHS = [[1, 'As wide'], [0.5, 'Half as wide'], [2, 'Twice as wide']];
+  var state = { thing: 'rest', f: 1, T: 0.3, at: 0.3, held: 8, on: false, hand: false };   // T: where the thing is; at: where it was at the last read
   var ways = [way(), way()];
   // d: from home to the thing, held by itself so that it stays as fine as the places are; h: home, for the drawing; past: the reads
   function way() { return { d: 0, h: 0, K: 2, past: [], was: null }; }
@@ -117,7 +117,7 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
     // the thing's place has no last digit, and a number here has: finer ones are drawn as the places come to need them
     w.d = d - step + (Math.random() - 0.5) * s * Math.pow(2, -30);
     w.h = w.h + step;
-    if (f) w.K = Math.min(MOST, Math.max(2, Math.round(1 / (2 * f * Math.abs(step)))));
+    if (f) w.K = Math.min(MOST, Math.max(2, Math.ceil((1 - 1e-9) / (2 * f * Math.abs(step)))));
     return i; }
   function bell(m) { return m * Math.sqrt(-2 * Math.log(1 - Math.random())) * Math.cos(2 * Math.PI * Math.random()); }
   function next() { return state.thing === 'small' ? bell(1 / 60) : state.thing === 'large' ? bell(1 / 14) : state.thing === 'rest' ? (Math.random() < 0.1 ? bell(1 / 6) : 0) : 0; }
@@ -219,7 +219,7 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   $('all').addEventListener('keydown', function (e) { var d = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key]; if (d) { setWidth(Math.max(width(0), Math.min(width(ROWS - 1), state.f + d / 8))); e.preventDefault(); } });
   window.addEventListener('resize', drawAll);
 
-  var f0 = +q.get('wide'); f0 = f0 ? width(Math.max(0, Math.min(ROWS - 1, Math.round((f0 - 0.25) * 8)))) : 0.5;
+  var f0 = +q.get('wide'); f0 = f0 ? width(Math.max(0, Math.min(ROWS - 1, Math.round((f0 - 0.25) * 8)))) : 1;
   setWidth(f0); setThing(THINGS.some(function (t) { return t[0] === q.get('thing'); }) ? q.get('thing') : 'rest');
   state.held = KS.indexOf(+q.get('K')) >= 0 ? +q.get('K') : 8; press($('segK'), state.held); again();
   // it opens part way through, so that the first look shows what has been going on

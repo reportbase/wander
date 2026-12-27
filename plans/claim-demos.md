@@ -224,6 +224,9 @@ With a thing that moves the same rows are part full or empty.
 the tenth. Past that the page draws a still thing's finer digits at random, as it always has. For moves by a bell the page's loss is 0.0217 of what the move takes at the half and 0.1014 at the whole step, as
 `runs/any-part/check.txt` has it. `npm test` was not run.
 
+*Since 27 December 2026 (R1898)* the page opens with places as wide as the step, and K is the least whole number that is large enough. So the rows of the lower figure break at twice the
+step and not from 1.625 on. What is above is of the page as it was.
+
 ## 8. Which primes turn a quarter (`prime-turn.html`)
 
 **What it shows.** A board with a counter in every row, each x squares on from the one below, counted round after p. The counters are turned a quarter round home.

@@ -2,7 +2,7 @@
 
 *27 December 2026 (Claude; Tom, asked whether to work out changing the first page's example to places as wide as the
 step: "yes, work out the change"). Exact mathematics and streams made for it, so no predictions were written.
-`runs/first-count/check.py`, six seconds. Offered, not ruled: the paper is not changed.*
+`runs/first-count/check.py`, six seconds. Ruled the same day, R1898: see the end.*
 
 **The point.** The first page's numbers are by an example, places half as wide as home's last step, and it says that
 nothing picks the half (R1860). But the paper has since said what K is: the first count at which the fisheye next to
@@ -117,3 +117,9 @@ before) would go to §5, "Half the last step", where it is wanted.
 
 No number of the series' own (R1698). The streams are no evidence about the world. That anything has its K so is not
 claimed, but for the layer of rock, for a thing that holds still.
+
+## Ruled, 27 December 2026
+
+Tom, of the wording above: "yes, record the ruling and put it on the first page". It is R1898. The first page's text
+went in as offered but for small words, and §5, the table, the claims (C5.82), the state page, both rules files,
+essays 66 and 67 and `follow.html` follow it. `swing.html` keeps its places half as wide.

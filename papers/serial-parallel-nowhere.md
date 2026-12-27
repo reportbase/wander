@@ -10653,6 +10653,20 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   weighs a record; leaves R1895 as it is. Told only the side, the size of the first push is put in. Six of seven
   predictions held and one missed. Classical (Robbins and Monro 1951), and no new number (R1698).
   `plans/growing-body.md`, `runs/growing-body/check.py`, `after.py`.
+- **R1898** (27 Dec 2026; Tom, of the wording drafted in `plans/first-count.md`: "yes, record the ruling and put
+  it on the first page"). **The first page's example is K at the first count that keeps the write's third clause,
+  so its places are as wide as the step home has just taken. That is what K is, where home's last step says what
+  is small enough. A thing that holds still is then told by one bit a read, K doubles, and home's steps are the
+  halvings the quantization loss is made of. For one that moves the loss is about a tenth of what the move takes.
+  A larger K keeps the clause too, loses less and leaves more.** Changes the example of R1857 and R1860, whose
+  numbers by the half stand in §5; on R1862, R1871 and R1876. Found when the paper was re-read: it said that
+  nothing picks the half, and also that K is the first count at which the fisheye next to home is small enough,
+  which asks for half as many places. "Small enough" has to mean "no more than" the step's own, not "below" it.
+  New with it is a ceiling, exact: by moves small beside the ring, of mean zero and none told by the ones before,
+  home's mean square step is at most 6 times the moves', so the loss at most half (`runs/first-count/check.py`);
+  not searched for. The price is a loss four to five times as large as by the half, and home up to a third of a
+  move's mean square off, not a fifteenth, where a few moves are much larger than the rest. No premise moves. No
+  new number (R1698).
 - **R1897** (27 Dec 2026; Tom, of the wording offered, asked whether to make the 35 repairs to section 5 and record
   both wordings: "yes"). **A read's orientation says two things. One is the direction faced, which place is home, and
   a write moves that. The other is which way round the ring runs from there. That is one bit, and nothing in a cycle
@@ -14400,8 +14414,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   made and no run's record changed.
 - **R1899 recorded** (27 Dec 2026; Tom: "yes, record the ruling and correct section 5"): *Reads and Writes* §15a has a
   last passage, "A body that grows"; §5 "Two writes, two questions" no longer says that what weighs a record in the
-  world was not found, and "An answer that leans" says that the shrinking step needs no count; C5.82 is new; two
+  world was not found, and "An answer that leans" says that the shrinking step needs no count; C5.83 is new; two
   references; both rules files, R1869's line in the long one too; `plans/growing-body.md`.
+- **R1898 recorded** (27 Dec 2026; Tom: "yes, record the ruling and put it on the first page";
+  `plans/first-count.md`). *Reads and Writes*: the first page's numbers are by K at the first count, its places as
+  wide as home's last step; §5 has "As wide as the step" before "Half the last step", and a ceiling for its loss.
+  C5.82 new, C5.46 and C5.66 changed; both rules files; the state page; essays 66 and 67; `follow.html`, which
+  opens so and takes K as the least whole number that is large enough. No premise moves; no new number.
 - **R1896 and R1897 recorded, and §5's 35 repairs made** (27 Dec 2026; Tom, asked whether to make them and record both
   wordings: "yes"; `plans/section-5-cold-4.md`). *Reads and Writes* §5: the next read is taken in one of three ways,
   and a read's orientation says two things. Sixteen sentences have the condition they had lost, among them K as the
