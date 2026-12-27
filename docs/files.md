@@ -851,6 +851,17 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*`plans/physics-cold-4.md`, `runs/physics-cold/fourth.py` (27 Dec 2026, Tom, asked whether to read it next: "yes, read
+section 6.4.1 cold"): §6.4's opening and §6.4.1 of *Reads and Writes in Physics* (lines 1051 to 1225), read as its
+earlier parts were. The paper not changed. Forty-one repairs listed, one with a wording for Tom to rule on (R1576's
+sheet); every formula was worked again and is right. Newton's pull from the present place gives no decay, so it does not
+pass the double pulsar by itself; a fixed tick's turn of the axis in CLK is 2.4·10⁻² rad an orbit, backward, the run
+having divided a wrapped angle; the energy's band goes as the step unless the write is taken in two halves; an orbit's
+own clock keeps the ellipse at any number of steps, so what is left over is an even tick's; a pull has its direction
+with nothing faced; and the text still has a pull as one read, a thing with a heat of its own and a handle on a tick,
+against R1774, R1234 and R1877. The two paragraphs on the cycle are drafted whole. The check's output is beside it, in 9
+seconds (it needs numpy and scipy).*
+
 *The physics paper's §6.1 to §6.3 repaired (27 Dec 2026, Tom, asked whether to make them: "yes").*
 `papers/reads-and-writes-physics.md`: §6.1 counts each direction by the receiver's cosine and says its letters, and has
 the ISR run's failed prediction in words; §6.2 asks two things of a source, where its count is a half and where its
