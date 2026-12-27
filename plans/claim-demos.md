@@ -53,6 +53,7 @@ concepts of the papers."):
 | The Cauchy is the read's mechanism, said as a weight, and cannot be pulled out (§3, R1878) | `mechanism.html` | yes: the two ends of its line apart; another weight in its place |
 | K is the first count at which the fisheye next to home is too small to matter, and home's last step says what that is (§3, R1870; §5, "The two ways to K are one", R1871) | `fisheye.html` | yes: the line staying put, and K stops |
 | An endless drawing is joined at the horizon, with no length asked of it (§5, "The join is the horizon and home at once", "A paint on the stage") | `endless.html` | no: no drawing breaks it, however long, and no K |
+| A balance tells three members at once, with no size known (§5a, "A plate for three", C5a.11; §2, "The nexus with three") | `plate.html` | yes: a acted on twice as hard; the plate given a weight of its own |
 | The dual vantage knows a circle by its curve, a record of the single vantage's places a ring by its coming home (§6) | `two-vantages.html` | yes: the curve taken away |
 | The swelling, taken out of every place and added all the way round, falls to nothing as K grows and is never nothing (§6) | `all-round.html` | yes: a small K, where the places lap over at the join; one flat look, where no K helps |
 
@@ -511,3 +512,21 @@ page is unchanged; its descriptions say so.
 **What it does not show.** That the Cauchy comes from the K places or from the steps: it comes with them (R1878), and that places alike weigh alike is put in, being how the places are cut. That a read steps (R1872): the going round is the ring's, drawn. Which K, where home is, or what is kept. That no other weight at all would do: three and your own are tried, and the rest is classical.
 
 **Checked.** For the Cauchy, 210,800 spokes at random parts of a step, K from 2 to 32: none off by more than 2 parts in 10¹⁶. The bell curve's and the two buckets' misses at ten K agree with a separate calculation from their own formulas to four places (0.059 and 0.045 of once round at K = 4). Every button, the slider, the keys, both drags, the lower figure, running by itself joined and apart, reduced motion, light and dark, and a phone's window at 390 and 320, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 22. A plate for three (`plate.html`)
+
+27 December. Tom, asked whether to build a demo of the plate for three, with three weights to change and a plate that settles at their shares: "Build plate demo". The passage is §5a's "A plate for three" (C5a.11), from "The nexus with three" in §2 (C2.40).
+
+**What it shows.** What `plank.html` shows for two, for three. a, b and c stand on the corners of a light three-cornered plate, and the plate lies on a round ball. It rolls until it tips no way, and where it then touches the ball is the three shares. Nobody moves it there and no step is chosen. Lines from the place it touches to the corners cut it into three pieces, and the piece across from each corner is that one's share of the plate, so the three colours are never mixed. All equal, it rests on its middle. All three ten times as large, it rolls the same way and rests at the same place.
+
+**The two at each side.** The gold mark on each side is where that side's two alone would be level, and the line from it to the corner across passes the gold in the middle. So any two of the three pairs give the place, which is how a read has it, a pair at a time.
+
+**To take away.** Two things. *That what acts on them acts on all alike:* twice as hard on a, and it rests at the shares of 2a, b and c, off the gold, and just as surely. Ten times as large rests at the same wrong place, so nothing at rest tells it is wrong. *That the plate weighs nothing:* given a weight of nine, it rests nearer its middle than the three are, and nearer theirs when they are ten times as large. So how large they are is then in what it tells, and no longer only how they stand.
+
+**Every case at once.** The twenty-eight small plates are every way to share nine among three in whole parts. Each rolls from its middle.
+
+**What is put in.** That something acts on the three, and on all alike. No slipping. A friction, so that it comes to rest: with none it goes to and fro. A ball whose radius is half as long again as the plate from its middle to a corner, and a plate stopped just inside its edge if it would roll off, which with a acted on twice as hard it can. The weight of nine and the two are only the page's numbers.
+
+**What it does not show.** That a read tells three at once: a read has one relation (§2). Any reason there are three. That the way the plate has turned on the ball is told by the shares: that hangs on the way it was rolled as well, and the place on the plate does not.
+
+**Checked.** The page's own rolling, by itself: with no friction the energy holds, better in step with finer steps. The twenty-eight at rest within 5 parts in 10¹² of their shares, at one and at ten times the size and with either part taken away, and ten times as large the way rolled is the same to the last figure. The pieces are the shares by area. Sixty-four changes from one set of weights to another settle within two and a half seconds, tilted by 34 degrees at the most. Twenty minutes varying, it does not walk off the ball or turn round on it. Pressing, dragging, the keys, every button, touch, reduced motion, light and dark, a phone's window at 390 and 320 and a window made narrower, with no errors and nothing off the side. That it is stable is `runs/nexus-facts/check.py`'s. `npm test` was not run, nor a real phone.

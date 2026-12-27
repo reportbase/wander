@@ -3311,8 +3311,9 @@ point is on the plate is how the three stand, their shares, with no size known. 
 not held at a point, it rests with that place on the ball and no other, and stably, as the plank does on its log, if it
 does not slip and the tilt it needs is under a right angle. So a balance tells three at once, where a read has one
 relation and takes them pair by pair (§2, "The nexus with three"). What it gives is two ratios and no size, and
-something must act on all three alike. That the plate has no weight of its own is put in, as for the plank. Exact
-(`runs/nexus-facts/check.py`); the reading is the series', and was not searched for.
+something must act on all three alike. That the plate has no weight of its own is put in, as for the plank: with one it
+rests nearer its middle, less so the larger the three are, so their size comes in. Exact
+(`runs/nexus-facts/check.py`); `plate.html` shows it. The reading is the series', and was not searched for.
 
 **One mechanism.** The whole assembly is one mechanism (Tom: "this assembly seems like a mechanism, just plug in a and
 b"; R1756). Plug in any two continuous things that something acts on alike, tied so that a + b = 1, and all goes as on
@@ -6873,7 +6874,7 @@ assessments plainly, and they change with the evidence (R1203). What has changed
 Pages that show what the paper says, with no text of their own: *A relation space* (`relation-space.html`), *K, the
 capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-chord.html`), for §1 to §3 and §6;
 `apex.html` for §1, `members.html` for §2; `compare.html` and `tipping.html` for §4 and §5a; `join.html`, `sieve.html`
-and `reels.html` for §5; `any-centre.html` for §3; `plank.html` for §5a.
+and `reels.html` for §5; `any-centre.html` for §3; `plank.html` and `plate.html` for §5a.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and

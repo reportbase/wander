@@ -1,3 +1,12 @@
+*`plate.html`, a plate for three (27 Dec 2026, Tom: "Build plate demo").* `plans/claim-demos.md`, section 22; §5a's passage of that
+name, C5a.11. A three-cornered plate with a, b and c on its corners, rolling without slipping on a fixed ball by its own motion with
+a friction, to rest where it tips no way, the three shares. The plate is cut into three from the place it touches, each piece the
+share of the corner across, and the colours are never mixed. Beside it the plate laid flat, which can be pressed for the three that
+balance there, and one bar; beneath, every way to share nine among three. Two parts to take away: `acts` twice as hard on a, and
+`heavy`, a plate with a weight of nine (to its rolling, a third on the middle of each side). `?a=`, `?b=`, `?c=` 1 to 9,
+`?times=10`, `?acts=2`, `?plate=heavy`, `?vary=1`. `window.__plate` has `state`, `one`, `many`, `body`, `step`, `loads`, `shares`,
+`level`, `rest`, `settle` and `put`. No text on it.
+
 *`plans/section-5-cuts.md` (27 Dec 2026, Tom: "List section 5 cuts"): what could be cut from §5 of *Reads and Writes*, read whole
 for it at 1,241 lines. Nothing need be thrown away: about 120 lines could move to Part III with their words, about 125 come off by
 joining passages that say a thing twice (the largest, one passage for the four on how wide the next places are), and about 60 by
