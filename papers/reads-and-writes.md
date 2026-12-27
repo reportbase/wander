@@ -3521,10 +3521,10 @@ another's ring (`plans/resolver-and-thumb.md`, `runs/read-alone/resolver.py`, in
 
 ## 6. The two vantages
 
-The section says what each vantage gives a and b and what it declares; how a ring is known to close, by the dual vantage
-and by a record, and what the places' widths add up to round it; what each then has, K or N; what B = A costs, and what
-the dual vantage declares and what it only names; where each is the route to take; whose the median is, and whose the
-mean; and that the two need not agree. It ends with two readings from the pages.
+The section says what each vantage gives a and b and what it declares; what the nexus is to each; how a ring is known to
+close, by the dual vantage and by a record, and what the places' widths add up to round it; what each then has, K or N;
+what B = A costs, and what the dual vantage declares and what it only names; where each is the route to take; whose the
+median is, and whose the mean; and that the two need not agree. It ends with two readings from the pages.
 
 **Sizes or none.** The two vantages differ on one question: does the relation get sizes? (R1674, R1681)
 
@@ -3547,6 +3547,27 @@ the circle, angles, a total and π (R1633, R1694). Neither is the thing it holds
 single rests on what is put in, for the read and for the write, and the dual on B = A besides. Two wholes declare no
 size: a completed shape held whole, both sizes and N known (R1578), and one counted round, find by find, by a record
 ("One look, and once round" below; R1607).
+
+**The nexus, to each vantage.** The relation space is uniform: no place in it is preferred, and any place can be home
+with its K places alike (§2; R1824). Uniform is said of that, and not of how its weight lies along the chord or a line
+(§1, "Laid straight").
+
+- The **single vantage** gives it a preferred place, and the first one is home, the way it faces. What lies across comes
+  with home, and so does the nexus, half way between them. With home elsewhere the nexus is elsewhere: home at a slope
+  of ⅓ has its nexus at (⅓ + 1)/(1 − ⅓) = 2. So every place is the nexus of some home, and no place is the nexus by
+  itself. It is special to the read that has it. The Cauchy is the same even weight laid along a line from one home,
+  crowded near home and thin far out, so the unevenness is the vantage's and not the relation space's.
+- To the **dual vantage** the nexus is nothing special. It holds the whole and faces no one way, and the whole turned
+  about its centre is as it was ("Declared and named", below). So it has no home, and nothing to be half way from. Two
+  axes can be drawn on it and the line half way between them marked, but those are names, and the axes could have been
+  drawn any other way round.
+
+Something besides a vantage can mark a nexus: the stuff, where it sets a apart from b itself. On a page any direction
+can be called flat. In a swing height is height and rate is rate (§1, "A slope and a swing, side by side"), and a beam
+has its two weights. There a = b is a fact of theirs, to either vantage, and the beam settles at it with no choice made
+(§5a; R1765). So the nexus is special where something has set a apart from b. A vantage does it by facing, and some
+things do it by what they are. The dual vantage by itself does not. (A reading, not searched; that a turn leaves a
+circle as it was is classical.)
 
 **By its curve, or by its coming home.** In the dual vantage the curve has a size, one over the radius, which no count
 makes smaller, and the circle closes because its bends add up to a whole turn. In the single vantage the curve has no
