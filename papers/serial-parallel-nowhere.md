@@ -10644,6 +10644,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1906** (27 Dec 2026; Tom: "yes, look for a reason for the third"; asked whether to record this as a ruling and
+  add it to section 2: "yes, record the ruling and add it to section 2"). **A third should be possible because a and b
+  have no size. Their ratio is then no amount over another, and has to be told by how places stand to each other.
+  Reads that cross tell it, and a pair alone has nothing to cross. Every pair with its places alike has the same ring,
+  and only the names of its places are free. A third can always join the places, and crossing then names them in one
+  way, the same whichever third it is. So a pair is the same pair with or without a third. It is a reason and no
+  proof, since a pair could also count its steps, which would make a and b two lots of one stuff. It is the reason the
+  K places have as well, and no premise is saved.** Answers the Closing's open question of why a pair is the same pair
+  with or without a third (R1742), and leaves open whether a third has to be possible. On R1819, whose "a pair that no
+  third could join" is said of the names and not of the places, and beside R1904. Argued, on von Staudt and the ring
+  its weight lays even. No premise moves on the first page. Not searched for, and no new number (R1698).
+  `plans/why-a-third.md`, `runs/why-a-third/check.py`.
 - **R1905** (27 Dec 2026; Tom: "Plan the moving case", "yes" to the run, "yes" to drafting the ruling, then "yes" to
   recording it; drafted as R1904, which was taken meanwhile). **For a thing that moves, read by the first page's write,
   R1903's key is enough for one record. Read from the record and its key alone, each kept place holds the thing at its
@@ -14520,6 +14532,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   gives, not 2.6 × 10⁻⁴ (EBD's recorded verdict stands as it was fixed); and the phase no purity moves stands where
   the loop encloses a quarter of the sphere, not a hemisphere (BWL's figures are as they were). No run was made. No
   premise moves; no new number.
+- **R1906 recorded** (27 Dec 2026; Tom: "yes, record the ruling and add it to section 2"): *Reads and Writes* §2 has
+  "Why a third should be possible"; the Closing's item on a pair with or without a third now asks whether a third has
+  to be possible; C2.45 is new; both rules files; the state page; `plans/why-a-third.md`.
 - **R1904 recorded** (27 Dec 2026; Tom: "yes, record the ruling and add it to section 2"): *Reads and Writes* §2 has
   "Why every read has its K places"; the Closing no longer lists that as open; C2.44 is new; both rules files; the
   state page; `plans/why-k-places.md`.

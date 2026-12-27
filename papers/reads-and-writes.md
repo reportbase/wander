@@ -1201,6 +1201,29 @@ pendulum swinging 90 degrees each way. By its rate it goes toward the cube, meet
 equal places over the cubic swing too, in which its time falls unevenly, as paint may. So the swings say nothing for or
 against mixture in the read; they show that the other premises do not bring it with them (`runs/swing-third/check.py`).
 
+*Why a third should be possible* (R1906). Because a and b have no size. What is read is the ratio b/a. With sizes it
+would be one amount over another. Without them it has to be told by how places stand to each other. Reads that cross
+tell it, and a pair alone has nothing to cross.
+
+Take a pair whose places are alike at every K and weigh alike. By itself it has its ring, its steps, home, what lies
+across and the nexus. What it does not have is the names, which place is b/a = ½ for one: any increasing rule that the
+exchange keeps would do. So every such pair has the same ring, and pairs differ in the names alone. A third can always
+join the places, since the ring is that of any read. Crossing then names them, home 0 and the nexus 1, and in one way
+whichever third it is (300 rings in fractions, the third put anywhere; the naming is von Staudt's). So nothing of the
+third gets into the pair, which is the same pair with or without one, as R1742 has it. For a pair, then, the Cauchy is
+two things said together: its places are alike, and they are named by crossing.
+
+The cubic swing's *places*, just above, are on that ring too, and a third could join them. What no third could do is
+give them the names its heights have, which are one amount over another, B over A, and not b/a.
+
+It is a reason and no proof. A pair alone can also name its places by counting steps, j to K − j. That needs no size
+and no third, but it makes a and b two lots of one stuff, which they are not (§1), and carried on right round it does
+not come home. So crossing is not the one way with no size: of the ways looked at it alone keeps a and b different and
+comes home. And it is a reason for a pair's ratio only. That any two places have a read between them, and that reads
+join and cross without a jump, stay put in. It is the reason the K places have as well: with no size nothing marks a
+place, so places are alike, and there is no size to divide by, so ratios are told by crossing. No premise is saved.
+Argued; not searched for (`plans/why-a-third.md`, `runs/why-a-third/check.py`).
+
 **One function, two uses.** The classical Cauchy is the baseline: every fact and number here agrees with it, and a
 statement that did not would be a fault (R1699). Classical statistics takes the Cauchy as a write, the law of a record:
 where draws land, each an amount in a unit, counted against a declared total with π in it, the centre and the scale
@@ -7019,11 +7042,13 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
   paint, that is not the same in a mirror, and by nothing in a cycle (§5; R1744, R1770, R1771, R1773). Which laws are
   so is physics' question, and is not worked.
 - *Why a shape held whole has the members it has.* No read can put the question (§2; R1732, R1764).
-- *Why a pair is the same pair with or without a third* (§2; R1742). For a pair by itself linear recombination, and so
-  the Cauchy, follows from it or is put in. Where a third is possible and every read has its K places, it comes out
-  (R1819, R1829, R1830), and every read has them because no place is preferred (§2, "Why every read has its K places";
-  R1904), which is held and not shown. All of that needs a third to be possible, though no read holds one (R1817),
-  since a pair alone does not force the rule (§2).
+- *Whether a third has to be possible* (§2; R1742, R1906). A pair is the same pair with or without a third, since
+  every pair with its places alike has the same ring, and crossing names the places alike whichever third it is (§2,
+  "Why a third should be possible"). With a third possible and K places on every read, linear recombination, and so
+  the Cauchy, comes out (R1819, R1829, R1830), and every read has its K places because no place is preferred (§2, "Why
+  every read has its K places"; R1904), which is held and not shown. That a third is possible has a reason too, that a
+  and b have no size, and no proof: a pair alone could count its steps, and does not force the rule. No read holds a
+  third (R1817).
 - *Whether the join is what connects.* Two conjectures: that it connects reads and writes, and that it connects the
   discrete and the continuous (§5; R1704, R1714). The first holds for slots, counts and contacts and not for a size
   left uncounted or a part kept (R1746, R1748, R1750); half of the second is shown.
