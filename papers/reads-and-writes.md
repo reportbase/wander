@@ -156,9 +156,12 @@ moves are much larger than the rest home is off, after a read, by as much as a t
 can be farther off than the loss").
 
 Nothing of the thing's is put in, and home and its last step are all that is kept. That the places are no wider than
-the step is put in. It is a comparison. It has no size, and no ratio has to be picked for it. How much narrower they
-are, and whether by the same part at every read, is left open: the first count is only the widest the clause allows
-(R1862, R1898). How small a loss is enough is not the read's to say, nor the loss's (R1810).
+the step is put in. It is a comparison. It has no size, and no ratio has to be picked for it. The line stands at one
+step because of the read (R1900). A thing that holds still is within that step of home, to either side, and the clause
+says just that the next read has at least two places there (exact). Two is the fewest any read has. So what is put in
+is that the next read is a read of what was kept. How much narrower the places are, and whether by the same part at
+every read, is left open: the first count is only the widest the clause allows (R1862, R1898). How small a loss is
+enough is not the read's to say, nor the loss's (R1810).
 
 *The third clause takes K to have no most.* If K has one, the places stop narrowing at π/K for the most K, and once
 home's step is under that the clause cannot be kept. A thing that holds still is then told to half a place and never
@@ -2402,6 +2405,22 @@ at every read. So long as none is over one line F, itself under 2, a thing that 
 cannot run away from one that moves. That the places are kept so is put in. In the world a layer of rock that breaks has
 them just as wide as that step, for a thing that holds still, and nothing was found that keeps them so for one that
 moves (§15a; R1855, R1895).
+
+*Why one step* (R1900). The read by itself does not ask for the clause. All that is put in for the read is said of one
+read, and with K held all of it stands and the clause is broken, a step beside home being half a place (exact). But
+the clause can be said by the read. Home's last step tells that a thing that holds still is within that step of home,
+to either side, and it is off by just that where it was at the end of a place beside home. Home is an edge between
+places. So the next read has two places or more within the step, one or more to each side, just where a place is no
+wider than the step (exact), and two is the fewest any read has. The clause then says that the next read is a read of
+what was kept, which is home and its last step, and not only one laid over the whole. That is put in, and no premise
+is saved.
+
+*The two lines.* A line under twice the step closes in on such a thing as well. The line at one step is where a read
+of it stops bringing a whole bit. With places f steps wide, f from 1 to 2, a read brings log₂(2/f) of a bit, some of
+the side it leaves being told already, and at twice the step it brings nothing (exact). With narrower places it brings
+a bit or more, on the mean (computed). For a thing that moves, it is the step and not the kept place that the next
+read is held against, and so K can come down again. If two places had to lie within the kept place, K would at least
+double at every read and never come down (`runs/clause-forced/check.py`; `plans/clause-forced.md`).
 
 *Why* (exact). Let s be home's last step and d how far off the thing is. Take the largest of s, 1½ d and 1½ (s − d). A
 read of a thing that holds still never makes it larger. If home steps to the middle of the first place its step is at

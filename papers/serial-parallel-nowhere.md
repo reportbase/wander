@@ -10644,6 +10644,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1900** (27 Dec 2026; Tom, asked whether to record this as a ruling and put it on the first page: "yes, record the
+  ruling and put it on the first page"). **That the next read's places are no wider than home's last step does not
+  follow from the read. It says that the next read is a read of what was kept: home's last step tells that a still
+  thing is within that step of home, to either side, and the next read has at least two places there, the fewest any
+  read has. So the line at one step is no ratio picked. Just up to it does a read of a still thing bring a whole bit
+  or more, on the mean. That the next read is of what was kept is put in, and no premise is saved.** On R1862, whose
+  comparison had no reason given for its line; on R1795 and R1898. No premise moves: the clause is the same clause,
+  said otherwise. For a thing that holds still and a place kept for certain; a lean was not worked. Not searched for,
+  and no new number (R1698). `plans/clause-forced.md`, `runs/clause-forced/check.py`.
 - **R1899** (27 Dec 2026; Tom, asked whether to record the growing body as a ruling, add it to section 15a and correct
   section 5: "yes, record the ruling and correct section 5"). **A record can be weighed without being kept. For a
   thing that holds still, home and its last step tell it as closely as the whole record, if a step s is followed by
@@ -14421,6 +14430,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   would refine R788 and R896 for physics). Forty-seven repairs listed, among them the abstract's "a mass speeding up
   pulls toward a place seven times as far along its acceleration as the look points", which is so of a mass at rest
   for the moment. No premise moves; no new number.
+- **R1900 recorded** (27 Dec 2026; Tom: "yes, record the ruling and put it on the first page"): *Reads and Writes*,
+  the first page says why the line is at one step; §5 "K from home's last step" has "Why one step" and "The two
+  lines"; C5.84 is new; both rules files; the state page; `plans/clause-forced.md`.
 - **R1899 recorded** (27 Dec 2026; Tom: "yes, record the ruling and correct section 5"): *Reads and Writes* §15a has a
   last passage, "A body that grows"; §5 "Two writes, two questions" no longer says that what weighs a record in the
   world was not found, and "An answer that leans" says that the shrinking step needs no count; C5.83 is new; two

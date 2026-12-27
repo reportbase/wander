@@ -1997,3 +1997,9 @@ premise is moved.*
 writes" said that by the pivot moved each new read is laid at the nexus of the half kept; it is taken from the middle
 of what the kept places leave so far (R1836), since a kept half's ends do not lie across from each other. In §13 a
 line no longer begins with a bar, which a page can show as a table. No claim is changed.*
+
+*27 December 2026, and after that: why the write's third clause has its line at one step (Tom: "yes, record the ruling
+and put it on the first page"; R1900; `plans/clause-forced.md`). The first page says that the clause is the same as
+two places or more, the fewest any read has, within home's last step, so that the next read is a read of what was
+kept. §5 "K from home's last step" has two paragraphs more, "Why one step" and "The two lines". New claim C5.84, new
+check `runs/clause-forced/check.py`. The clause is as it was, and no premise is moved.*
