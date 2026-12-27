@@ -1,0 +1,22 @@
+B0. The tables: wander mean wait 1.0372 (1, its edge moved by the step) within 1%; harmonics within 0.02 of the exact 0.349 and 0.642
+   wander: mean 1.0352, var/mean^2 0.665 (exact 2/3), harmonic 0.3485 (exact 0.3491): held
+   drift, sigma^2/v = 0.1: harmonic 0.6446 (exact 0.6423): held
+   drift, sigma^2/v = 0.01: harmonic 0.9521, var/mean^2 0.010
+   drift, sigma^2/v = 0.3: harmonic 0.4321, var/mean^2 0.293
+   drift, sigma^2/v = 1.0: harmonic 0.3629, var/mean^2 0.589
+B1. Going on steadily: the quarter roll, within 0.002 of 0.4914
+   0.4913 +- 0.0001: held
+B2. Going on with noise, a quarter on the mean: shares fall as sigma^2/v grows; at 0.01 within 0.01 of 0.4914
+   sigma^2/v = 0.01: 0.4834 +- 0.0001
+   sigma^2/v = 0.1: 0.4538 +- 0.0002
+   sigma^2/v = 0.3: 0.4292 +- 0.0002
+   sigma^2/v = 1.0: 0.4066 +- 0.0002
+   falling: held; first: held
+B3. Wandering, a quarter on the mean: between 0.3757 and 0.4526
+   0.3996 +- 0.0002: held
+B4. Wandering, spin 4 pi a mean wait: within 0.01 of 0.3757
+   0.3748 +- 0.0003: held
+B5. Records: ten acts, a million places, chi2 on 1023 within 843 to 1203
+   steady, a quarter      1008: held
+   wander, a quarter      1033: held
+   wander, 4 pi            950: held

@@ -136,6 +136,13 @@ home between acts by a spin times the wait. Even waits give the fixed roll; wait
 the roll from outside (0.376); a quarter turn on the mean with jitter falls between. Records chance's under all. Five
 predictions in `plans/what-rolls.md`, all held; output in `spin.txt`, about eleven seconds.
 
+*`runs/beat-across/beat.py`, when the thing's own moves bring the reads, does that beat set the place across (27 Dec
+2026, Tom: "Back to the cycle", then "Yes" to the plan and "yes" to the run):* `runs/what-rolls/spin.py`'s act, the
+roll a spin times the wait, the waits a thing's on a line, a read each time it has gone a place, drawn from tables made
+once in steps of 10⁻³ (the edge moved out by 0.5826 of a step's spread, allowed for). Steady: the quarter roll; with
+noise the share falls with the waits' spread; wandering, 0.3996, and with a fast spin the roll from outside. Six
+predictions in `plans/beat-across.md`, all held; output in `beat.txt`, about half a minute.
+
 *`runs/read-alone/whole.py`, the Cauchy as the read's mechanism, and which K keep the composition (26 Dec 2026, Tom:
 "it can't be pulled out as a stand alone part . it is the mechanism."; "yes").* The check of R1878 and R1879 (output
 `whole.txt`, under a second; §3 "The Cauchy is the read's mechanism, said as a weight", C3.25; §6a "What the
