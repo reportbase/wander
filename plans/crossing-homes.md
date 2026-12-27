@@ -2,8 +2,8 @@
 
 *27 December 2026 (Claude; Tom, asked whether to work out whether crossing without a jump holds from any two homes:
 "yes, work out whether it holds from any two homes"). R1907 had it for reads out of a, b and c, and left the rest put
-in. `runs/crossing-homes/check.py`, two seconds. Exact mathematics and an argument, so no predictions were written. No
-ruling, and the paper is unchanged.*
+in. `runs/crossing-homes/check.py`, two seconds. Exact mathematics and an argument, so no predictions were written.
+Ruled the same day, R1911, and in §2, "Why reads should cross without a jump".*
 
 **The answer.** Yes. A place is told by two ratios, b : c and c : a, so two numbers tell every place, and two numbers
 leave no room for near reads to pass each other by. Any two reads then cross in one place, and near reads near by,
@@ -78,7 +78,7 @@ Still put in with no reason given: that what is read is a relation of a and b to
 - The scripts show cases. They do not prove it.
 - No new number (R1698).
 
-## A wording offered
+## Ruled, 27 December 2026 (R1911; Tom, asked whether to record the crossing from any two homes as a ruling and add it to section 2: "yes")
 
 *Reads out of any two homes cross in one place, and near reads near by. It need not be put in by itself: a place is
 told by how a, b and c stand, which is two numbers, and with one read between any two places, joined without a jump,

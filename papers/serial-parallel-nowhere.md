@@ -10645,6 +10645,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1911** (27 Dec 2026; Tom: "yes, work out whether it holds from any two homes"; asked whether to record the
+  crossing from any two homes as a ruling and add it to section 2: "yes"). **Reads should cross without a jump, from
+  any homes, because how a, b and c stand is all there is to a place. That is two numbers. With one read between any
+  two places, joined without a jump, two numbers leave near reads no room to pass each other by, and reads that close
+  all cross in one place. It takes a, b and c to be all the members, and with a fourth it fails. So how reads cross,
+  and that there is no fourth, are one statement said two ways. It is a swap, and no premise is saved. Why there is no
+  fourth is in no read.** The way back from R1844, and it closes what R1907 left open. No premise moves on the first
+  page. Argued, on Brouwer's theorem. Not searched for, and no new number (R1698). `plans/crossing-homes.md`,
+  `runs/crossing-homes/check.py`.
 - **R1910** (27 Dec 2026; Tom, asked whether to change the first page's sentence on the next read's line and record
   it: "yes, change the sentence and record the ruling"). **Nothing in relation space sets which line the next read
   is taken along, and the first page's write holds on any. Home's distance from the thing squared, with ⅜ of its
@@ -14597,6 +14606,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   gives, not 2.6 × 10⁻⁴ (EBD's recorded verdict stands as it was fixed); and the phase no purity moves stands where
   the loop encloses a quarter of the sphere, not a hemisphere (BWL's figures are as they were). No run was made. No
   premise moves; no new number.
+- **R1911 recorded** (27 Dec 2026; Tom, asked whether to record the crossing from any two homes as a ruling and add it
+  to section 2: "yes"): *Reads and Writes* §2 has "Why reads should cross without a jump", and two passages there
+  point to it; C2.48 is new; both rules files; the state page; `plans/crossing-homes.md`.
 - **R1910 recorded** (27 Dec 2026; Tom: "yes, change the sentence and record the ruling"): *Reads and Writes*,
   first page, the write's second clause no longer puts in the same line; §10, "What sets the place across" and "The
   first page's write on a line that turns", the state page, C0.4, C10.16, C10.17, `docs/rules.md` and `CLAUDE.md`
