@@ -1,0 +1,13 @@
+1. Exact, in fractions
+   P1. A still, B on evenly to 60 places with K held: B left 60 times, A's place 1/2^60 of the first, A's home within one place: True
+   P2. B's leavings A's beats: both resting 50 steps in every 7 leaves the same record: True
+   P2. each the other's beat: both resting 50 steps in every 7 leaves the same record: True
+   P3. A still, B on evenly to 2^4  with no beat of its own: B left 5 times, A told 5 bits (foretold 5)
+   P3. A still, B on evenly to 2^10 with no beat of its own: B left 11 times, A told 11 bits (foretold 11)
+   P3. A still, B on evenly to 2^14 with no beat of its own: B left 15 times, A told 15 bits (foretold 15)
+
+2. Moves by chance, 100 paths of 500 units, the last half kept; A's worst place off, its widest place over the most it covered between two beats, beats a unit, its loss over its mean square move a unit
+   P4a. B by chance, K held           off 1.000  widest/most-between-beats 1.55  beats a unit 0.83  loss 0.2154  even outside beat at that rate 0.1798
+   P4b. each the other's beat         off 1.000  widest/most-between-beats 1.72  beats a unit 8.48  loss 0.3741  even outside beat at that rate 0.0166
+   P5.  B rests nine units in ten     off 1.000  widest/most-between-beats 1.70  beats a unit 5.57  loss 0.6927  even outside beat at that rate 0.0257
+   P6.  A rests nine units in ten     off 1.000  widest/most-between-beats 1.58  beats a unit 6.52  loss 0.0192  even outside beat at that rate 0.0210
