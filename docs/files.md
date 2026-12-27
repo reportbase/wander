@@ -1,10 +1,15 @@
+*How far a home is from the nexus (27 Dec 2026, Tom, asked whether to add essay 72's two facts to section 2 and correct
+its line on the cost: "yes").* `papers/reads-and-writes.md` §2, a new passage of that name, claim C2.46, and "A read
+whose home is the nexus" put right, C2.43: with the names not given, the same half of the answers is left from a as from
+the nexus at an even K, so a home there costs nothing more. Section 11 of `runs/nexus-facts/check.py`. No ruling.
+
 *Essay 72, The coat hanger, seen from behind (27 Dec 2026, Tom, asked whether to write an essay on what the nexus as a
 home and its page taught: "yes, write the essay on the nexus as home").* `papers/essays/72-the-coat-hanger-from-behind.md`,
 on `essays.html` and in the essays' README. New for it, section 11 of `runs/nexus-facts/check.py`: with the names not
 given, half the answers are left from either home at an even K and the same half, so a home at the nexus costs nothing
 more than one at a, and only puts the names in one bit; and two reads kept, the two changed over between them, leave
-twice the way from home to the nexus, whatever the two are, with no size known (Gauss's double weighing). §2 still says
-"What it costs is the name". No ruling, and nothing in the paper changed.
+twice the way from home to the nexus, whatever the two are, with no size known (Gauss's double weighing). Both went into
+the paper the same day (above). No ruling.
 
 *`plans/why-one-read.md`, `runs/why-one-read/check.py` (27 Dec 2026, Tom, asked whether to look for a reason why any two
 places should have a read between them: "yes, look for a reason for the read between them"):* because how b and c stand does

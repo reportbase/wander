@@ -52,8 +52,8 @@ There is no other home like that, but for the place across from this one, which 
 
 ## I had the cost wrong
 
-I first wrote that a home at the nexus *costs* the name, and the paper still has it so. It reads well: you gain a home
-that prefers nobody, and pay by not knowing which is the more.
+I first wrote that a home at the nexus *costs* the name, and the paper said so too until this essay was written. It
+reads well: you gain a home that prefers nobody, and pay by not knowing which is the more.
 
 It is no price, or not one that a home at a escapes. Suppose nobody tells you the names. Then each answer has to be
 taken as one with what it turns into when the names are changed over. I counted what is left:
@@ -117,8 +117,8 @@ behind, what is left over is the hanger's.
 It comes out simply. Take the two tilts together, one on top of the other. From the nexus they undo each other, whatever
 the two things are. From a home that is a little off the nexus, they leave twice what it is off by, whatever the two
 things are. No weight was known, and nothing was ever level. That is true from any home, a too: what is left is always
-twice the way from that home to the nexus. It is only from the nexus that it is nothing. It takes two reads, kept
-together. No one read tells where its own home is.
+twice the way from that home to the nexus. It is nothing only from the nexus, and from the place across from it, the
+other end of the same read. It takes two reads, kept together. No one read tells where its own home is.
 
 So changing the two over asks one thing of a home, how far it is from *equal*. And *equal* needed nobody to say where it
 is. Weighers have long caught a false balance so, and the way of doing it goes by Gauss's name.
@@ -184,10 +184,10 @@ change places.
 
 ---
 
-*Sources.* *Reads and Writes* §2, "Comparing is the ratio told from the nexus" and "A read whose home is the nexus", and
-`plans/nexus-facts.md`. `runs/nexus-facts/check.py` with its `check.txt`: section 10 for the read from the nexus and,
-made for this essay, section 11, the answers left without the names, the two changed over and the two faults. The
-degrees are the hanger's tilt and a writer's; a read has slopes. `plans/claim-demos.md`, section 24, for the page. That
-Gauss's name goes with changing the two loads over is from one web search, no source opened. Essay 70 for *equal*, *half
-way* and the plate's faults. The rulings are R1698, R1765, R1770, R1771, R1882, R1894 and R1897 in
-`papers/serial-parallel-nowhere.md`.
+*Sources.* *Reads and Writes* §2, "Comparing is the ratio told from the nexus", "A read whose home is the nexus" and,
+put in from this essay, "How far a home is from the nexus", and `plans/nexus-facts.md`. `runs/nexus-facts/check.py` with
+its `check.txt`: section 10 for the read from the nexus and, made for this essay, section 11, the answers left without
+the names, the two changed over and the two faults. The degrees are the hanger's tilt and a writer's; a read has slopes.
+`plans/claim-demos.md`, section 24, for the page. That Gauss's name goes with changing the two loads over is from one
+web search, no source opened. Essay 70 for *equal*, *half way* and the plate's faults. The rulings are R1698, R1765,
+R1770, R1771, R1882, R1894 and R1897 in `papers/serial-parallel-nowhere.md`.

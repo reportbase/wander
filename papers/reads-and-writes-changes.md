@@ -2061,6 +2061,14 @@ two are of the long run. A place is π/K where once right round is 2π. A read h
 read's, and a width has a limit. Vantage, paint, the two shares, a lean and the half are said where first used. That
 the next read runs along the same line is not said, and is left for Tom. No number or ruling is changed.*
 
+*27 December 2026, and after that: what a home at the nexus costs, and how a home is told against it (Tom, asked whether
+to add the two facts to section 2 and correct its line on the cost: "yes"; found in writing essay 72). §2's "A read
+whose home is the nexus" said "What it costs is the name", as if a home at a paid nothing. It now says that the same
+half of the answers is left from either home when the names are not given, and that the nexus only puts the names in one
+bit. New passage "How far a home is from the nexus": two reads, the two things put in each other's place between them,
+leave twice the gap from the home to the nexus. C2.43 is added to and C2.46 is new, both on section 11 of
+`runs/nexus-facts/check.py`. No premise is moved and no ruling is recorded.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
