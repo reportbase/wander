@@ -21,8 +21,9 @@ Call the known thing a and the other b. What is told is one number, b/a, how b s
 places, and between them they hold every way the two can stand, from all a to all b (R1813). The amount called for lies
 in one of the K, however large it is. Keep that place, and take the next read from what is kept.
 
-The page shows both ways of taking it, on one record. *By a move*, the ring stays as it was, and home goes to the middle
-of what all the kept places leave together. *By the handover*, the last kept place is laid over the whole ring again.
+The page shows two ways of taking it, on one record. (There is a third, by which K may change; it is essay 66's.) *By a
+move*, the ring stays as it was, and home goes to the middle of what all the kept places leave together. *By the
+handover*, the last kept place is laid over the whole ring again.
 
 Take K = 8 and an amount 250 times the known one. By the handover it is told in 4 reads, and by a move in 10. The
 handover leaves three bits at every read. The move leaves three at the first and one at each after it (R1831).

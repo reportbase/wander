@@ -10644,6 +10644,29 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1897** (27 Dec 2026; Tom, of the wording offered, asked whether to make the 35 repairs to section 5 and record
+  both wordings: "yes"). **A read's orientation says two things. One is the direction faced, which place is home, and
+  a write moves that. The other is which way round the ring runs from there. That is one bit, and nothing in a cycle
+  gives it or changes it: only a mirror turns it round. The exchange, taken as another way to write the two ends,
+  moves no home. Taken as a move of the places it is a mirror.** Refines R1744, R1770 and R1880. Found when §5 was
+  read cold a fourth time (`plans/section-5-cold-4.md`, T2): one passage had the orientation as the direction faced,
+  which every write moves, and another as a bit that no cycle changes, and the exchange "moves no home" in the one and
+  "turns it round" in the other. The two senses meet at the join, whose sides are home and the horizon (R1736): with
+  its place given, to say which side is home is to say which way round. What no record tells, and is no fact by
+  itself, is the bit (R1771, R1782). Not searched. No premise moves. No new number (R1698).
+- **R1896** (27 Dec 2026; Tom, of the wording offered, asked whether to make the 35 repairs to section 5 and record
+  both wordings: "yes"). **What is kept sets the next read, and it can do so in three ways. One of them has to be put
+  in. With K held, by a move: home goes to the middle of what all the kept places leave together, and each further
+  read of a pair leaves one bit. That takes the whole record, or home's last step in its place. With K free, by a
+  move: home goes to the middle of the last kept place, and the next places are no wider than the step it has just
+  taken. That is the first page's write, and home and its last step are all it keeps. By the handover: the last kept
+  place is laid over the whole again, which is a stretch and no move, and each read leaves log₂ K bits.** Refines
+  R1831 and R1836, which named two ways and were ruled before the write with K free was (R1854, R1862, R1882). Found
+  when §5 was read cold a fourth time (`plans/section-5-cold-4.md`, T1). What is put in is as it was. Home's last step
+  stands in for the record since each step is then half the last (R1847). At K = 2 the first way and the third leave
+  the same record of a thing that holds still, and the second leaves about a bit and a half a read by its example. A
+  home that is drawn (R1833), and one that goes a place when the thing has (R1862), are none of the three. No premise
+  moves. No new number (R1698).
 - **R1895** (27 Dec 2026; Tom, of the wording offered: "Repair and record both"). **For a thing that holds still,
   something in the world does all of the write's rule: a layer that breaks at its middle. The piece is the place kept,
   home goes to its middle, and the next places are just as wide as that step, act after act, until the pieces are too
@@ -14366,6 +14389,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **R1896 and R1897 recorded, and §5's 35 repairs made** (27 Dec 2026; Tom, asked whether to make them and record both
+  wordings: "yes"; `plans/section-5-cold-4.md`). *Reads and Writes* §5: the next read is taken in one of three ways,
+  and a read's orientation says two things. Sixteen sentences have the condition they had lost, among them K as the
+  least whole number that is large enough (the bound on a most to K, twice and ¾ for a lean, and the first page's
+  twice), moves not told by the ones before, each slot handed on by its middle, the largest |c_k|ⁿ, and "past the
+  first" of a prime's place. One more came out in the mending: the eighth turn leaves many laws as they are, and it is
+  of the four tried that the Cauchy alone goes to itself (CBU run 3). C5.10, C5.12, C5.22, C5.31, C5.32, C5.35, C5.39,
+  C5.49, C5.52, C5.56, C5.57, C5.67, C5.72, C5.76 and C5.77 changed, C5.81 new; both rules files; essay 64. No premise
+  moves; no new number.
 - **Section 5 read cold a fourth time** (27 Dec 2026; Tom: "Read section 5 cold"; `plans/section-5-cold-4.md`,
   `runs/section-5-cold/fourth.py`; no ruling). *Reads and Writes* §5 after its cut, read by a Claude new to it and by
   the one that keeps the paper; the paper not changed. Two points for Tom, each with a wording drafted: whether the

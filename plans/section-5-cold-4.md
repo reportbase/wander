@@ -12,6 +12,23 @@ wording drafted. The other 35 are repairs. Nothing in the paper was changed by t
 figure worked again came out as printed. Most of the faults are a condition that a sentence has lost. Several are
 in sentences called exact.
 
+## What was done
+
+The same day (Tom, asked whether to make the 35 repairs and record both wordings: "yes"). T1's wording is recorded as
+R1896 and T2's as R1897, and both stand in the paper, in "What the next read is" and "The orientation is carried,
+never made". The 35 repairs are made, and with them the first page's write, one line of §15a and one of the Closing,
+fifteen claim rows and a new one (C5.81), the rules of R1744, R1770, R1831, R1836 and R1880, and essay 64.
+
+Where a repair went another way than its row says. Row 5: only two thumbs were tried on that record, its median and
+one 18.7 times off, so the passage says how many terms each took, four and twenty-four, and not that one is fastest.
+Row 26: the second sentence claimed too much as well. Many laws are left as they are by the eighth turn, and it is of
+the four tried that the Cauchy alone goes to itself, so it says that. Row 30: what is halved is a beam's length, not
+the ratio's own. Row 33: the four places nearest home hold for every K, by a line of arithmetic, and the check tries K
+from 2 to 399 (`fourth.py`, part 12). Row 35: that only a record holds the times round stays, in a line each, in the
+conjecture and where it is used, and one of the four went.
+
+The rest of this page is as it was written before that, and its line numbers are the old ones.
+
 ## For Tom to settle (2)
 
 **T1. How the next read is taken: two ways, or three** (R1831, R1836; 2238, 2250, 2267). "What the next read is" says

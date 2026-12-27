@@ -74,10 +74,11 @@ The paper's first page, "The model on one page", has it as four things, two of t
 places on every read (R1819, R1830), a, b and c being named so that each lies across from the others; the write's is
 that a thing stands at a place on the read, the place of the K it is in is kept, home goes to its middle (the one point
 that stands to its two ends alike) and stays there until the next read, and that read's places are no wider than that
-step (R1831, R1836, R1847, R1854, R1857, R1862, R1863). It stands beside the read and does not follow from it. Where
-each of the eight premises listed before that page went is in `plans/one-page-model.md`, and how mixture and the change
-of names came out in `plans/possible-third.md`. Under it is a table of what is left when each is dropped, with what is
-open. A change to a premise changes that page too.
+step (R1831, R1836, R1847, R1854, R1857, R1862, R1863). That is one of the three ways the next read can be taken, and
+one of them has to be put in (R1896; §5, "What the next read is"). It stands beside the read and does not follow from
+it. Where each of the eight premises listed before that page went is in `plans/one-page-model.md`, and how mixture and
+the change of names came out in `plans/possible-third.md`. Under it is a table of what is left when each is dropped,
+with what is open. A change to a premise changes that page too.
 
 Named wherever a chain is stated; never "from nothing" (R1716).
 
@@ -116,7 +117,8 @@ Each was looked for and is kept as a limit, not closed.
   declares only the length (R1786).
 - A record tells time's order and nothing of its spacing (R1788). The framing has no tick, which is not a finding that the
   world has none (R1877).
-- A read's orientation is no fact by itself, only same or opposite against another (R1771).
+- Which way round a read runs, one of the two things its orientation says (R1897), is no fact by itself, only same or
+  opposite against another (R1771).
 - What sets which place lies across is in neither the relation space nor the record (R1783).
 - The primes: 3 on the line, the half points at eight, which K a read uses, a read telling a three-member turn apart,
   the laws that do not commute (R1800).
