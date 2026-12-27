@@ -45,3 +45,22 @@ of the write's; either way it is kept with the record. No R number is taken; a w
 
 **Not taken up.** Home a thing of the same kind as the one it follows, and the thing pushing on its piece's ends
 (R1852's other two ways). Moves with no most under m's rule. Which acts of two records go together with K held.
+
+## Results (27 December 2026, Tom: "yes")
+
+Run as written, six seconds; output `runs/key-shares/check.txt`. Every prediction held.
+
+*Part 1.* The side kept was the same as the last for 0.5557 of reads (foretold 0.5557). The writer kept 1.44 moves off.
+Read with the right shares, home was the writer's at every read, exactly. Read with 1.5 or 0.8 in place of 1.33 or 0.7,
+the step grew by 0.067 and 0.059 a read on the log and home went 7·10¹³ and 9·10¹² moves off; with 1.2 or 0.6 it shrank
+by 0.057 and 0.069 a read, home stopped, and the thing walked 18.5 and 19.4 moves off.
+
+*Part 2.* Every one of the 10,000 records of sides, over its first 40 reads, is the handover's of a place that holds
+still: 1.0000.
+
+*Part 3.* The same shares kept 1.44 moves off a thing moving by 1/16, 1/256 and 1/4096.
+
+**What it comes to.** With K held and the step fitted by shares, the key holds the two shares in m's place, with the
+start step and home: the record is not read without them and none tells them. They have no size, so one key reads a
+thing of any speed, where m has to be at least the move. Which is put in is the write's choice; either way it is kept
+with the record. No wording is made; that goes to Tom.

@@ -14672,6 +14672,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   R1855 and R1865: the layer that breaks at its middle does all of the write's rule for a thing that holds still, and
   for one that moves two things keep one place at each act, neither with places that narrow. Thirty repairs are listed
   and none made.
+- **Do the two shares go in the key** (27 Dec 2026; Tom: "Plan the two shares", then "yes" to the run;
+  `plans/key-shares.md`, `runs/key-shares/check.py`; no ruling). R1909 put m in the key for the move with K held; R1852
+  says two shares can stand in for m. Read with the right shares home was the writer's at every read; with one wrong the
+  step drifted about ±0.06 a read on the log and home was lost. The handover makes every record of sides, so none tells
+  the shares. One pair of shares followed things of three speeds equally well, where m has to be at least the move. So
+  the key holds m or the two shares, whichever the write puts in. Made-up places and moves, never evidence about the
+  world.
 - **Is the key complete for the move with K held** (27 Dec 2026; Tom: "Plan the held move", then "yes" to the run, "yes"
   to drafting the ruling and "Rule and record"; `plans/key-held.md`, `runs/key-held/check.py`; ruled as R1909, and
   *Reads and Writes* §11 says so). R1905 left the move with K held open. There m, the most the thing can move between

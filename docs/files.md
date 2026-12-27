@@ -259,6 +259,13 @@ right m the kept places held every thing at every act; with m = 1/32 or 1/8 none
 act 3, for |m − m′| of things. Every record is the handover's of a still place (exact, fractions). A writer whose m is
 under the thing's move loses it. Every prediction in `plans/key-held.md` held; output in `check.txt`, twenty seconds.
 
+*`runs/key-shares/check.py`, do the two shares that stand in for m go in the key (27 Dec 2026, Tom: "Plan the two
+shares", then "yes" to the run):* R1852's rule as `runs/fit-step/check.py` has it, on a line at K = 2, the step growing
+by 1.33 when the side repeats and shrinking by 0.7 when it turns, things moving by a bell. Read with the right shares
+home was the writer's exactly; with one share wrong the step drifted about ±0.06 a read on the log and home was lost, 18
+moves off or far more. Every record of sides is the handover's of a still place (exact, fractions). The same shares kept
+1.44 moves off at three speeds. Every prediction in `plans/key-shares.md` held; output in `check.txt`, six seconds.
+
 *`runs/read-alone/whole.py`, the Cauchy as the read's mechanism, and which K keep the composition (26 Dec 2026, Tom:
 "it can't be pulled out as a stand alone part . it is the mechanism."; "yes").* The check of R1878 and R1879 (output
 `whole.txt`, under a second; §3 "The Cauchy is the read's mechanism, said as a weight", C3.25; §6a "What the

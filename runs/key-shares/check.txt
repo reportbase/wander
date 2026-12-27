@@ -1,0 +1,14 @@
+1. NEEDED. Written with shares 1.33 and 0.7; a thing moving by a bell of 0.003906; 20,000 things, 500 reads; home's distance from it, root mean square over reads 250 to 500, in moves
+   the side kept the same as the last, reads 250 to 500: 0.5557   (foretold 0.5557 +- 0.01)
+   the writer: 1.44 moves   (foretold 1.45 +- 0.05)
+   read with 1.33 and 0.7: 1.44 moves; homes the writer's exactly: True; the step drifts by +0.0000 a read on the log   (foretold the writer's homes, exactly)
+   read with 1.5 and 0.7: 7.02e+13 moves; homes the writer's exactly: False; the step drifts by +0.0668 a read on the log   (foretold over 1000 moves)
+   read with 1.2 and 0.7: 18.5 moves; homes the writer's exactly: False; the step drifts by -0.0572 a read on the log   (foretold over 10 moves)
+   read with 1.33 and 0.6: 19.4 moves; homes the writer's exactly: False; the step drifts by -0.0685 a read on the log   (foretold over 10 moves)
+   read with 1.33 and 0.8: 8.96e+12 moves; homes the writer's exactly: False; the step drifts by +0.0593 a read on the log   (foretold over 1000 moves)
+2. TOLD, THE PAINT AND THE MOVES FREE
+   every record of sides (10,000, the first 40 reads, exact) is the handover's at K = 2 of some place that holds still: share 1.0000   (foretold 1.0000)
+3. THE SHARES HAVE NO SIZE. The same shares, things of three speeds; home's distance in moves
+   m = 1/16   : 1.44   (foretold 1.45 +- 0.05)
+   m = 1/256  : 1.44   (foretold 1.45 +- 0.05)
+   m = 1/4096 : 1.44   (foretold 1.45 +- 0.05)
