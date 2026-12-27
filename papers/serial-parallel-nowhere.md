@@ -15780,6 +15780,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   leaves home where it is (R1746, R1874). C1.1, C1.5, C1.6, C1.7, C1.11, C5a.2, C5a.3, C5a.8 and C5a.9 changed, C5a.10
   new; both rules files, with R1654's, R1692's, R1752's, R1753's, R1755's, R1756's, R1758's, R1759's and R1768's rules
   put right; essay 43. No premise moves.
+- **Part III read cold** (27 Dec 2026; Tom: "yes, read Part III cold"). §12 to the Closing of *Reads and Writes* read
+  by three readers apart, two of them new to it, each point then checked: `plans/part-3-cold.md`,
+  `runs/part-3-cold/check.py`. Sixty-eight repairs, not made yet, and two wordings for Tom, on R1776's thumb (true of
+  a fraction, not of √3) and on R1775's, R1781's and R1785's. Most of what is wrong is a result without its condition
+  or a kill untold: ACT's 4.807·N is one layout's, LDL's mass needs a delay counted, the 17 reads are 18, the primes'
+  edges come back only at some places, and KNV, listed as a win for the read, was a kill. No new ruling yet; the paper
+  is unchanged.
 - **R1889 and R1890 recorded, and Part II read cold** (27 Dec 2026; Tom: "yes, read Part II cold"; of the 44 repairs
   and the two wordings, "yes"). §7 to §11 of *Reads and Writes* read by two readers apart, each point then checked:
   `plans/part-2-cold.md`, `runs/part-2-cold/check.py`. Most of what was wrong was a result joined to the wrong thing,

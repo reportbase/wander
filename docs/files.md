@@ -678,6 +678,14 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*`plans/part-3-cold.md`, `runs/part-3-cold/check.py` (27 Dec 2026, Tom, asked whether to read Part III cold: "yes,
+read Part III cold"): a and b in other stuff, §12 to the Closing, read straight through by two Claudes new to it, half
+each, and by the one that keeps the paper, and the three lists put together. Sixty-eight repairs and two points for
+Tom, none made yet: the paper is as it was. Most are a result that lost its condition, or a kill that went untold,
+when the part was cut down from the run records. One run that went against the read (KNV) is listed as a win for it.
+The two points are wordings on the primes: which thumbs split the same primes (R1776), and that a prime ratio is one
+relation not two composed only with nothing taken out (R1775).*
+
 *`plans/section-1-5a-cold.md`, `runs/section-1-5a-cold/check.py` (26 Dec 2026, Tom, asked whether to read §1 and §5a cold:
 "yes"): the definition and the mechanism read by a Claude new to them and by the one that keeps the paper. 32 repairs, all
 made the same day, and one point for Tom, ruled as R1886 (Tom, of both: "yes"): the beam, the plank and the wall drive the
