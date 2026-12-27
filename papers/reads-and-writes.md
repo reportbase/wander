@@ -415,10 +415,36 @@ Pictures of it, circles, a baker's dough, a beam, are aids to conceiving it, nev
 | a and b as | home / horizon | nexus |
 | --- | --- | --- |
 | run and rise of a slope (geometry's, Part II) | flat / sheer | one-for-one |
+| a swing's height and rate, each as a part of its greatest, where the pull is in proportion (R1819) | at rest at the top / passing the middle | halfway in phase |
 | a vector's two components (galaxies' shapes, §12 "The turn goes with isotropy, not normality") | along one axis / the other | equal components |
 | a spin's two amplitudes, the phase between them held (R1626, R1839) | up / down | equal, on the equator |
 | light polarized along a line, Ex and Ey | along x / along y | the diagonal |
 | an interferometer's two output amplitudes, the phase between them held | all in one port / the other | balanced |
+
+**A slope and a swing, side by side.** The first two rows are the one relation space met twice, and not two of a kind
+(R1693). Set beside each other they show what is the relation space's and what is only the stuff's.
+
+*What is the same.* Each has its two ends and its nexus, and in each two ways of standing go together by one rule. Tilt
+a slope of ½ on by a slope of ⅓, and it is a slope of 1: (½ + ⅓)/(1 − ½·⅓) = 1. Let a swing go from a top. After one
+time its rate stands to its height as ½, each as a part of its greatest, and after another, shorter, as ⅓. After the two
+times together they are equal. It is so for any two, however long the slope, however wide the swing and whatever its
+pace (exact, classical; `runs/slope-and-swing/check.py`). That one rule is why the two are the same relation space and
+do not only look alike.
+
+*What is not the same.*
+
+| | A slope | A swing |
+| --- | --- | --- |
+| Beside the relation space it has | lengths, which make it geometry | time: it goes from one way of standing to another, in order and at a pace |
+| What a and b are | once given sizes, two lengths, told against each other as they are | two kinds of thing, each taken first as a part of its own greatest |
+| What a² + b² is | the length of the slant, squared (Pythagoras) | in proportion to the swing's energy, which a law of motion keeps |
+| A third | space has one beside run and rise | it has none, though one could join (§2, "Which pairs a third could join") |
+| How far the one rule holds | on a flat page, exactly | only where the pull is in proportion to the height, which a pendulum nears as its swing gets small |
+
+*What can be carried over.* What is said only of how a and b stand is true of both. What asks what a and b are stays
+with its own stuff: a slope has no pace, and there is no distance from height to rate. So nothing moves in the relation
+space because a swing moves, and nothing in it has a length because a slope has one. Geometry can be pictured as a
+swing, and a swing as geometry, but neither is a kind of the other. Each is a and b with something more.
 
 **Not relation spaces.** Buckets, by themselves: two separate amounts, each with its own size, that change alone (two
 ingredients, the loads on a balance beam, signal against noise, two detectors, heads against tails as counts), even
