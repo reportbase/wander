@@ -154,8 +154,9 @@ that all are, every one has to be tried, and on the page's own places every one 
 - *That nothing else could be sewn.* Alike here is by a turn that puts seams on seams. Patches can be of one shape, or
   of one size and many shapes, with no such turn, and then there are other counts. Those were not gone into.
 - *Why there should be three of anything,* or that K = 1 and 2 are met in the world more than other counts.
-- *What the kinds are for.* The count is exact for the K at which the patches have been counted, up to 60, and it is
-  only a count. It was not searched for.
+- *What the kinds are for.* The count is exact at every K, and it is only a count. Two short searches did not find it.
+  They did find the same ball flattened, a triangle with its corners cut evenly, whose patches somebody had counted and
+  not sorted.
 - *Anything new.* The nine counts are Klein's (1884), the angles Girard's (1629), three seams meeting Ceva's, and hue is
   everybody's. That a free K belongs to one relation and not to three was not found stated on two short searches.
 

@@ -210,3 +210,23 @@ for K in list(range(1, 13)) + [16, 24]:
     print('  %2d %12d %7d %11d %17d %20.3f %22.5g %28.3f' % (K, 4 * len(ps), len(kinds), (k * k + 1) // 2, max(size), sum(x * x for x in size) / (4 * len(ps)) ** 2, max(A) / min(A), max(A) / even), '%28.6f' % miss if miss else '', '' if len(kinds) == (k * k + 1) // 2 and max(size) <= 24 else ' !!')
 print('   k is K or, for an even K, one less.  A renaming round keeps the middle place and a swap the K places its line goes through, for an odd K; for an even K')
 print('   those lines are edges and none is kept.  So of six ways to rename, the kinds are (3K² - 3K + 1 + 3K + 2)/6 and (3K² - 6K + 6)/6, given the counts above.')
+
+print('\n9. Three edges meet, one from each read, only where one slope is 1 and the other two are s and 1/s, at every K')
+err = 0
+for i in range(1, 40):
+    for j in range(1, 40):
+        for k in range(1, 40):
+            x, y, z = i * pi / 81, j * pi / 83, k * pi / 85; S = x + y + z
+            err = max(err, abs(cos(x) * cos(y) * cos(z) - sin(x) * sin(y) * sin(z) - sqrt(2) / 4 * (cos(S - pi / 4) + sum(cos(S - 2 * u + pi / 4) for u in (x, y, z)))))
+print('   tan x tan y tan z = 1 is four cosines adding to nothing, of e = x + y + z - π/4 and f, g, h = x + y + z - 2x + π/4 and so on, f + g + h = e + π; widest miss of the identity under 1e-14:', err < 1e-14)
+for N in (30, 42):                                         # the angles as multiples of π/N; x is then a multiple of π/(4N), counted in those
+    c = [cos(j * pi / N) for j in range(2 * N)]; n = 0; other = set()
+    for f, g, h in combinations_with_replacement(range(2 * N), 3):
+        e = (f + g + h - N) % (2 * N)
+        if abs(c[e] + c[f] + c[g] + c[h]) < 1e-12:
+            n += 1; xs = [(2 * (e - u) + N) % (4 * N) for u in (f, g, h)]
+            if all(0 < x < 2 * N for x in xs) and N not in xs: other.add(tuple(xs))
+    print('   all four multiples of π/%d:' % N, n, 'ways to nothing; with three slopes over 0 and none of them 1:', len(other) or 'none')
+print('   Conway and Jones (1976, Theorem 7): the cosines cancel two and two, or are a zero and three a third of the round apart, or are all multiples of π/30 or π/42.')
+print('   Two and two leaves a slope of 1; with f + g + h = e + π the zero and three are multiples of π/6, so in the thirty; and the rest is tried above.')
+print('   So 3K - 5 meetings for an even K and none for an odd one hold at every K, and with them the counts of sections 2 and 8.')
