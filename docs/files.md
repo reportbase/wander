@@ -1,3 +1,9 @@
+*`plans/lean-loss.md`, `runs/lean-loss/check.py` (27 Dec 2026, Tom, asked whether to work out how much a leaning read
+misses in all: "yes, work out how much a leaning read misses"):* two parts, the quantization loss and the lean's own,
+which multiply in what is kept and, for a fine read, add in what is missed. In the cycle the two together are how far
+off home is after a read. R1912's condition by places as wide as the step is that the lean misses less than the
+quantization loss. In §5, "A lean and the next places", C5.86. No ruling.
+
 *`plans/lean-turned.md`, `runs/lean-turned/check.py` (27 Dec 2026, Tom, asked whether to work out what a leaning
 answer does when the line turns: "yes, work out the lean"):* one condition for any lines. Home cannot run away while
 what a read leaves along its line is, by the mean square, under a third of the last step's square, for a lean alike to

@@ -2132,6 +2132,11 @@ The first page's paragraph on an answer that leans says that its "about half the
 chances where the line turns and by places half as wide. The table's row on no sharp answer follows, and §5 is tagged.
 No premise is moved.*
 
+*27 December 2026, the same day: what a leaning read misses in all (Tom, asked whether to work it out: "yes, work out
+how much a leaning read misses"). §5, "A lean and the next places", has two new paragraphs and C5.86, and §4's passage
+on the quantization loss points to them. The figures given before for a lean were the quantization loss alone, as they
+said. No premise is moved (`plans/lean-loss.md`).*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
