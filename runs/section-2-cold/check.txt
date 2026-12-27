@@ -1,0 +1,61 @@
+Section 2, read cold: the points that a calculation settles
+
+1. Recombining, repeatable, no ratio left where it was, neither name preferred: is that the Cauchy alone?
+   s + t + st over 1 - st: repeats in any grouping, 0 failures in 2979 (exact); its test alpha^2 + 4 beta = -3, below zero
+   its weight 1/(1 + s + s^2) is kept by the exchange: True
+   the horizon composed with itself: this law -1 ; the turn 0
+   it leaves a pair too, s and s with -2: True ; and its fractions stay fractions
+
+2. Does a proper total between the two ends mean a pair is left?
+   two buckets, 1/(1 + s)^2: home to the horizon totals 1 ; composed with itself, s goes to -2*s/(s - 1) , one to one: no pair
+   right round, negative ratios counted, its total has no bound (at -1)
+
+3. The lemniscate's nexus, and its fractions, in the ratio
+   total 1.311029; its height at the nexus 0.643594, the turn's 0.707107: neither a fraction
+   its ratio at the nexus 1.0 ; edges at K = 8 [0.168, 0.365, 0.624, 1.0]
+   height 1/2 with itself: the lemniscate 4 sqrt(15)/17, the turn sqrt(3)/2 : neither a fraction
+   ratio s with itself, squared, is 4s^2((1 + s^2)^2 + 4s^2)/((1 - s^2)^2 (1 + s^2)^2) (exact): True
+   ratio 1/2 with itself, squared: 656/225 = (4 sqrt(41)/15)^2; the turn gives 4/3
+   ratios p/q whose double is a fraction (p^4 + 6p^2q^2 + q^4 a square), p and q under 500: 0
+
+4. A pendulum's edge a quarter of the way: the turn's 0.4142, the cube's 0.3646
+    10 degrees each way: by its angle 0.4144, by the sine of half its angle, the older run's, 0.4148, by its rate 0.4137
+    30 degrees each way: by its angle 0.4159, by the sine of half its angle, the older run's, 0.4193, by its rate 0.4091
+    60 degrees each way: by its angle 0.4215, by the sine of half its angle, the older run's, 0.4354, by its rate 0.3933
+    90 degrees each way: by its angle 0.4324, by the sine of half its angle, the older run's, 0.4657, by its rate 0.3646
+   150 degrees each way: by its angle 0.4975, by the sine of half its angle, the older run's, 0.6132, by its rate 0.2398
+
+5. The chord
+   its total by 20 points, off by 2e-16 ; the arc halved, by 40, off by 0.0215 which is 0.0137 of it
+   doublings of b/a: each takes of the one before [0.8, 0.67, 0.59, 0.55, 0.52, 0.51]
+   per unit of ln s the density is 1/(2*cosh(x)) ; half as high at ln s = 1.317 ; Jeffreys's, in the log-odds of its own share, at 2.634
+
+6. The one that lands on T(s): does an uneven weight always lean?
+   a weight the exchange does not keep, its median at the nexus: 0.785398 0.785398 ; which of the two, over all, is even; at one place 0.576
+
+7. Members in directions: are they independent of one another?
+   a's part against c's, correlation -0.453 ; b/a against c's part -0.001
+
+8. Three alike on the ball, alpha = 2 cos l
+   60 degrees: alpha +1; of a read's round (180 degrees) 1/3, of the relation's own whole round 1/6
+   90 degrees: alpha +0; of a read's round (180 degrees) 1/2, of the relation's own whole round 1/4
+   120 degrees: alpha -1; of a read's round (180 degrees) 2/3, of the relation's own whole round 1/3
+
+9. The pair, with the signs kept and read back
+   signs kept: 1/2 and -2 land on 4/3 4/3 ; 3 and -1/3 on -3/4 -3/4
+   read back: -2 is 1/2 ; 1/2 and 3 land on 4/3 4/3 : another pair, a nexus apart, and the same bit
+
+10. K places on the read about c alone, for one K: is the pair's law the Cauchy?
+   even weight times 1 + cos(8 angle)/2, kept by the K = 2 step: an eighth of it ends at 0.141, the Cauchy's at 0.199
+
+11. K slots on the chord, the widest to the narrowest
+   a read of K = 8: 1.67
+   a read of K = 16: 1.82
+   a read of K = 64: 1.95
+   a look of half: at the nexus, K = 8, 1.13; K = 16, centred on the join 1.59, 14 degrees off it 1.85
+
+12. Numbers of the section found right
+   middles for 3, 4 and 20 facings [1.732, 2.264, 6.339]
+   half of all ratios, 2 against 2 and 64 against 64 [[0.58, 1.73], [0.92, 1.09]]
+   b and c packaged as one: a the greatest 0.535 , b and c 0.233
+   totals for 2, 3, 4 and 5 members over pi/2 [1.0, 1.0, 0.785398, 0.523599]
