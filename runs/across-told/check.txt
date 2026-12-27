@@ -1,0 +1,6 @@
+Both records written with a quarter roll every act; 400 things about ten thumbs off; 12 acts each
+   the second record read with a quarter roll every act          : caught with both 0.0000   (foretold never (exact)); by itself 0.0000   (shown, not foretold)
+   the second record read with an eighth roll every act          : caught with both 1.0000   (foretold 0.75 to 1); by itself 1.0000   (shown, not foretold)
+   the second record read with one radian every act              : caught with both 1.0000   (foretold 0.75 to 1); by itself 0.8025   (shown, not foretold)
+   the second record read with never rolled                      : caught with both 1.0000   (foretold fewer than the least of the three that narrow both ways, 0.3 to 0.9); by itself 1.0000   (shown, not foretold)
+   the second record read with rolled from outside, drawn afresh : caught with both 1.0000   (foretold 0.75 to 1); by itself 0.9325   (shown, not foretold)

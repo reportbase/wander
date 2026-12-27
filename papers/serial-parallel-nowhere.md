@@ -14784,6 +14784,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   R1855 and R1865: the layer that breaks at its middle does all of the write's rule for a thing that holds still, and
   for one that moves two things keep one place at each act, neither with places that narrow. Thirty repairs are listed
   and none made.
+- **Is the rule for the place across told by a second vantage** (27 Dec 2026; Tom: "Look at the place across", "Write
+  the plan", then "Run the check"; `plans/across-told.md`, `runs/across-told/check.py`; no ruling yet). R1783 says no
+  record tells which rule set the place across, so it is kept with the record (R1903). In space, with two vantages whose
+  places and facings were given and a thing that holds still read by the first page's write, a wrong rule was caught for
+  every thing and the right one never. One prediction was killed: a record read as never rolled was caught first, not
+  least. And one record by itself caught most wrong rules, because that write's kept places nest for a still thing;
+  R1783's records were the handover's, which fit every rule. A moving thing's record, and the handover, are argued to
+  leave every rule open, and were not run. Made-up places, never evidence about the world.
 - **Do the two shares go in the key** (27 Dec 2026; Tom: "Plan the two shares", then "yes" to the run, "Draft the
   ruling" and "Rule and record"; `plans/key-shares.md`, `runs/key-shares/check.py`; ruled as R1913, and *Reads and
   Writes* §11 says so). R1909 put m in the key for the move with K held; R1852 says two shares can stand in for m. Read
