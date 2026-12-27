@@ -126,6 +126,16 @@ mean of the squares and in the middling run. Running away is of the mean, and th
 `?p=` 0 to 1 or `blur`, `?wide=1` or `0.5`, `?line=one`, `quarter` or `against`, `?thing=still`, `?go=0`.
 `window.__door`. No text on it.
 
+*`spinner.html`, a spinner and a long wall (27 Dec 2026, Tom, asked whether to build a spinner and a long wall, where
+the middle mark settles and the average never does: "yes, build the spinner").* `plans/claim-demos.md`, section 31; §2's
+"There is no mean" (C2.6) and §6's "The median is the read's, the mean the dual vantage's" (C6.4, R1605). A spinner one
+thumb from a straight wall, flicked or spun, leaves a mark where the line it stops along meets the wall. The middle of
+the marks and their average stand under the wall, and beside each other by doublings of the spins, over other people's.
+The last figure has twelve walls, from one thumb each way to no end. A place is held as s = tan of the direction, in
+thumbs; the marks are kept in order, so the middle is exact. `?wall=` 0 (no end) or 1, 2, 4 to 1024, `?take=out`, `?n=`
+marks to begin with `?go=0`, `?seed=`. `window.__spinner` (`state`, `add`, `some`, `middle`, `average`, `crowd`,
+`walls`, `wall`, `show`). Its check is `runs/no-mean/check.py`. No text on it.
+
 *`book-turns.html`, a book turned twice (27 Dec 2026, Tom, asked whether to build a book turned two ways, one after the
 other, in either order: "yes, build the book turns").* `plans/claim-demos.md`, section 30; §10's "Turns of space by
 their half-slopes", C10.10 (R1486). Two books given the same two turns, one in each order, with a wedge for the one turn

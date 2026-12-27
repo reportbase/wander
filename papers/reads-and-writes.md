@@ -603,6 +603,13 @@ the integral of s against the density grows without bound. A mean needs a finite
 (Poisson 1824). The median is the read's statistic; the mean, where one is wanted, is carried, and needs a total (§6).
 The sample median estimates the Cauchy's centre with asymptotic efficiency 8/π² (classical).
 
+So a paint that falls by this law is not settled by averaging. With both sides of home counted, and no mark told by the
+ones before, the average of any number of marks falls just as one mark does, while their median closes in on home. Cut
+the line at L thumbs on each side and there is an average. But the average of how far out they are is then about (2/π)
+ln L, so it says where the line was cut, while their median goes to one thumb, the nexus, as the cut goes out. Cut
+nearer than about 3.4 thumbs, the average of the marks is the better of the two at finding home. All of this is
+classical (`runs/no-mean/check.py`). `spinner.html` shows it, with a spinner one thumb from a straight wall.
+
 **The total is a completion.** On the chord the weight integrated from all a to all b,
 
   ∫₀¹ da/(a² + b²),
@@ -7304,10 +7311,10 @@ assessments plainly, and they change with the evidence (R1203). What has changed
 
 Pages that show what the paper says, with no text of their own: *A relation space* (`relation-space.html`), *K, the
 capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-chord.html`), for §1 to §3 and §6;
-`apex.html` for §1, `members.html`, `round-three.html`, `nexus-home.html` and `places-for-three.html` for §2;
-`compare.html` and `tipping.html` for §4 and §5a; `join.html`, `sieve.html`, `reels.html` and `which-way-round.html` for
-§5; `any-centre.html` for §3; `plank.html` and `plate.html` for §5a; `book-turns.html` for §10; `tune-by-order.html` for
-§11; `two-dials.html` for §15b.
+`apex.html` for §1, `members.html`, `round-three.html`, `spinner.html`, `nexus-home.html` and `places-for-three.html`
+for §2; `compare.html` and `tipping.html` for §4 and §5a; `join.html`, `sieve.html`, `reels.html` and
+`which-way-round.html` for §5; `any-centre.html` for §3; `plank.html` and `plate.html` for §5a; `book-turns.html` for
+§10; `tune-by-order.html` for §11; `two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and

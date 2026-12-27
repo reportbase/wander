@@ -65,6 +65,7 @@ concepts of the papers."):
 | A record tells the order of its acts and nothing of their spacing (§11, C11.4, C11.14, R1788) | `tune-by-order.html` | yes: the wheel taken away; its rounds not counted; the wheel slowing |
 | Packaging adds and the cycle multiplies; two reads go in no order only where their counts share no factor (§15b, C6a.3, R1795) | `two-dials.html` | yes: two counts that share a factor, read in no order; one of the two not looked at |
 | Two turns of space, in the two orders, end apart, and a loop of them comes back turned (§10, C10.10, R1486) | `book-turns.html` | yes: both turns about one line. Two half turns about square lines agree as well |
+| A median and no mean (§2, "There is no mean", C2.6; §6, C6.4, R1605) | `spinner.html` | yes: the wall cut, and there is an average. How far out, it says where the cut was |
 
 ## To make, in the order proposed
 
@@ -704,3 +705,23 @@ page is unchanged; its descriptions say so.
 **What it does not show.** Anything turned in a relation space. The turns are the book's, in the room, and the book is a play. Nor why space has three dimensions. Nor lines that are not square to each other: there small turns end less far apart, and two half turns do not agree.
 
 **Checked.** For every two lines and every two turns drawn, 2,601 in all: the gap against matrices worked separately, against the loop's own turn, and against 1 − 2 sin² sin², with the dark cells just where the rule has them. Every button, *Play* stopped part way, the mark dragged from one end to the other, a book dragged, the keys, both grids pressed, taps on a phone's screen, reduced motion, light and dark, and windows of 390 and 320, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 31. A spinner and a long wall (`spinner.html`)
+
+27 December. Tom, asked whether to build a spinner in front of a long wall, where the middle mark settles and the average never does: "yes, build the spinner". The passages are §2's "There is no mean" (C2.6) and §6's "The median is the read's, the mean the dual vantage's" (C6.4; R1605).
+
+**What it shows.** A spinner stands one thumb from a straight wall. The line it stops along meets the wall in one place and leaves a mark. The middle of the marks, with as many on one side as on the other, settles straight in front. Their average does not settle at all: that of a thousand spins falls just as one spin does.
+
+**Against other people's.** Under the wall both are drawn as the spins go on, by doublings, with half of six hundred people in a band. The middle's band closes in, to a sixtieth of a thumb after 4,096 spins. The average's stays a thumb each way from the first spin to the last.
+
+**How far out.** Taken whichever side they fell, the middle of the marks comes to one thumb, where the mark is as far along the wall as the spinner stands from it, a = b, in gold. The average goes on out, by 0.44 of a thumb at each doubling.
+
+**What is taken away.** That the wall has no end. Cut it anywhere and there is an average for it to settle at. How far out, that average goes with the end of the wall, about (2/π) ln L, so it says where the wall was cut. That is §6's point: a mean needs a whole that is declared, and here the end of the wall declares it.
+
+**Every wall.** Twelve, from one that ends a thumb each way, doubling, to one with no end, with where a thousand spins put the two for half of a thousand people.
+
+**What it does not show.** That the middle is the better on every wall. On one cut nearer than about 3.4 thumbs the average finds straight in front better, and the page shows it at the short walls. Nor the stage's median: the marks are paint, and their middle comes to the nexus because the spinner favours no direction. The nexus is the stage's median with no spinner at all (R1718).
+
+**What is put in.** That every direction is as likely as any other, for the spins the page draws; a flick by hand is what it is. That a spin past the end of a wall leaves no mark and is not counted.
+
+**Checked.** The middle and the average against their own working out for ten cases of a thousand marks; the bands against 0.6745 (π/2)/√n for the middle and one thumb for the average; the twelve walls against their formulas, both ways of taking the marks; one doubling, 0.445 on the page against (2/π) ln 2 = 0.4413. Every button, a flick, a spinner set down gently, a tap, the keys, a wall pressed in the last figure, play to its end, taps on a phone's screen, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
