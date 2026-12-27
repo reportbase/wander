@@ -781,6 +781,17 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*`plans/physics-cold-1.md`, `runs/physics-cold/first.py` (27 Dec 2026, Tom: "yes, read the physics paper cold"): the
+opening of *Reads and Writes in Physics* and its §1 to §3 (lines 1 to 590), read by a Claude new to it and by the one
+that keeps the paper; the rest is to follow a part at a time, a page each. The paper not changed. Two points for Tom,
+each with a wording drafted: the front matter is 107 lines of the paper's history, some of it since ruled otherwise,
+with a third of a page to stand in its place; and the first test, "scale the world", is not the change of units it
+names, and lets a mass or a lifetime through as no amount. Forty-seven repairs listed, about half a condition that a
+sentence has lost: a mass speeding up is seen behind where it is and pulls ahead, so the abstract's "seven times as far
+along its acceleration as the look points" is of a mass at rest for the moment (computed for a charge; the 7/2 is
+§6.4.2's); an extent is had from two slopes and not from their ratio; the density's gradient per ln s; the turn that
+leaves the map as it was, with both sides of home counted. The check's output is beside it, in two seconds.*
+
 *`plans/section-5-cold-4.md`, `runs/section-5-cold/fourth.py` (27 Dec 2026, Tom: "Read section 5 cold"): the whole of
 §5 read for the fourth time, now that it is cut (`plans/section-5-cuts.md`), by a Claude new to it and by the one that
 keeps the paper. The cut broke no pointer, and nearly every figure came out again. Two points for Tom, each with a
