@@ -62,6 +62,7 @@ concepts of the papers."):
 | Three pairs close where the product of their thumbs is 1, and one thumb for all three is 1 (§2, "Closing agrees", C2.3) | `round-three.html` | yes: one pivot for all three, anywhere but the middle. With a pivot each, two of them tell the third |
 | Which way round a read runs is told only between two, by something that is not its own mirror (§5, C5.10 to C5.12, R1770, R1771, R1773) | `which-way-round.html` | yes: a letter that is its own mirror; four places right round |
 | A record tells the order of its acts and nothing of their spacing (§11, C11.4, C11.14, R1788) | `tune-by-order.html` | yes: the wheel taken away; its rounds not counted; the wheel slowing |
+| Packaging adds and the cycle multiplies; two reads go in no order only where their counts share no factor (§15b, C6a.3, R1795) | `two-dials.html` | yes: two counts that share a factor, read in no order; one of the two not looked at |
 
 ## To make, in the order proposed
 
@@ -637,3 +638,23 @@ page is unchanged; its descriptions say so.
 **What it does not show.** The clock, which is itself a second thing declared even and given a pace. Nor a law put in, the other way the passage has to get spacing back.
 
 **Checked.** The four spacings leave one row. At K = 2, 4, 8, 16, 32 and 64 the miss is within 1.1% of a round over K√12. In both tunes no note is off by more than half a place at any K the page offers. With the rounds not counted the waits that are lost are lost by one round exactly. The buttons, setting the pace, playing and stopping, tapping a tune with the pads and the keys, reduced motion, light and dark, and windows of 390 and 320, with no errors and nothing off the side. Whether it sounds right was not heard. `npm test` was not run, nor a real phone.
+
+## 28. Two dials (`two-dials.html`)
+
+27 December. Tom, asked whether to build two dials that show the cycle multiplying where packaging only adds: "yes". The passage is §15b's "Packaging adds and the cycle multiplies" (C6a.3; R1795), with §2's "Packaging is a way of writing" (R1762) for its first half.
+
+**What it shows.** A big wheel with a hand and K₁K₂ places round it, and small wheels driven from it by a chain, each with a dial that keeps which one of its places its hand is in. *In no order* the first dial has K₁ places on a wheel that goes K₂ times to the big one's once, and the second K₂ places on one that goes K₁ times. Each keeps what is left of the big hand's place counted off by its own number, and neither waits for the other. *One inside the other*, the first read is of the big wheel itself, and the place it kept is laid over a whole round, which is the wheel gone round K₁ times, and read in K₂. The second dial is the same one both ways. It is the first that differs, going once or K₂ times.
+
+**Why it holds.** The big ring is laid straight under the machine, with where each small hand would be at every place. The two kept rows are met together in one column, or in as many as the largest factor the two counts share. The table says it again: in no order the hand goes through it aslant and meets every cell or misses some, and one inside the other it goes row by row and misses none.
+
+**Adding.** Beside the table, at the same size, K₁ members in a package, one of them a package of K₂. One row alone is opened, where a read's kept place might be any and so every row is. So there are K₁ + K₂ − 1 members, and K₁K₂ places. These are members and those are places: the picture sets the two counts side by side and does not make one of the other.
+
+**What is taken away.** That the two counts share no factor: with 4 and 6, 12 of the 24 cells are never met, the other 12 are met twice, and two places always fit. Or one of the two is not looked at, and as many fit as the other has places. One inside the other, the second alone says where in the first's place the hand is, and not in which. *Swap* changes over the two counts: in no order the same two things are kept, and one inside the other they are not, since the order goes into the record as digits do.
+
+**Every case.** Every two counts from 2 to 9, both ways, each square cut into as many pieces as places fit.
+
+**What is put in.** The chain. A place that is only held is not stretched so (R1832), and here a wheel gone round K₁ times from a known start does it. That both small wheels start from one home. That a hand is told sharply to be in one place.
+
+**What it does not show.** That two reads are ever taken at once: the dials go together because the chain does, and "in no order" means across acts taken in any order (R1780). Nor that the primes say how members are packaged; they do not. Nor the finest split, into K's prime powers, which takes more than two dials.
+
+**Checked.** The page's own numbers, for every two counts from 2 to 9 and every place, 1,936 in all: each dial's place read off its own hand is the one counted off, near both edges and in the middle; the places that fit are as many as the largest shared factor where the two are read in no order, and one alone where they are read one inside the other; and with one dial looked at, K₂ or K₁. (7, 5) at 6 is in place 2, kept as (0, 2) read two then three and (1, 0) read three then two, as in `runs/prime-share/packaging.txt`. At 9 and 6, 36 of 54 cells are never met. A small dial taken once round moves the big hand by its share. Every button, dragging the big hand and a small one, the row, the table, the squares, the keys, a tap on a phone's screen, reduced motion, light and dark, and windows of 390 and 320, with no errors and nothing off the side. `npm test` was not run, nor a real phone.

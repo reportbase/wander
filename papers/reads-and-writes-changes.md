@@ -2159,6 +2159,10 @@ reason for the one number as a ruling and add it to section 2: "yes"; R1915; `pl
 passage, "Why one number should tell it", after "One number". New claim C2.49, new check
 `runs/why-one-number/check.py`, Cantor 1895 and Eilenberg 1941 in the references. The first page is as it was.*
 
+*27 December 2026, the same day: `two-dials.html` for §15b's "Packaging adds and the cycle multiplies", C6a.3 (Tom,
+asked whether to build two dials that show the cycle multiplying where packaging only adds: "yes"). The passage names
+it. Nothing else in the paper is changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

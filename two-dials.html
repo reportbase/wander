@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Two dials</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 15b, "Packaging adds and the
+   cycle multiplies", and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#gear, #row, #table, #every { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; } #gear { touch-action: none; cursor: grab; } #row, #table, #every { touch-action: pan-y; cursor: pointer; }
+#seg1 button, #seg2 button { min-width: 38px; padding: 9px 0; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 10px; } .duo { gap: 10px; } #seg1 button, #seg2 button { min-width: 34px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Two dials</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lseg1">Places on the first</span><div class="seg" id="seg1" role="group" aria-labelledby="lseg1"><button type="button" data-v="2">2</button><button type="button" data-v="3">3</button><button type="button" data-v="4">4</button><button type="button" data-v="5">5</button><button type="button" data-v="6">6</button><button type="button" data-v="7">7</button><button type="button" data-v="8">8</button><button type="button" data-v="9">9</button></div></div>
+      <div class="ctl"><span id="lseg2">Places on the second</span><div class="seg" id="seg2" role="group" aria-labelledby="lseg2"><button type="button" data-v="2">2</button><button type="button" data-v="3">3</button><button type="button" data-v="4">4</button><button type="button" data-v="5">5</button><button type="button" data-v="6">6</button><button type="button" data-v="7">7</button><button type="button" data-v="8">8</button><button type="button" data-v="9">9</button></div></div>
+    </div>
+    <div class="line">
+      <div class="ctl"><span id="lsegH">How they are read</span><div class="seg" id="segH" role="group" aria-labelledby="lsegH"><button type="button" data-v="free">In no order</button><button type="button" data-v="order">One inside the other</button></div></div>
+      <div class="ctl"><span id="lsegL">Look at</span><div class="seg" id="segL" role="group" aria-labelledby="lsegL"><button type="button" data-v="both">Both</button><button type="button" data-v="one">The first</button><button type="button" data-v="two">The second</button></div></div>
+      <div class="ctl"><span id="lp">The two</span><div class="seg" role="group" aria-labelledby="lp"><button type="button" id="bSwap">Swap</button><button type="button" id="bPlay">Play</button></div></div>
+    </div>
+  </div>
+
+  <div class="figure"><svg id="gear" tabindex="0" role="group" aria-label="A big wheel with a hand and a ring of places round it, and small wheels driven from it by a chain, each with a dial of its own. Drag any hand. Each dial keeps the one place its hand is in, dark. On the big ring the place the hand is in is dark, and any other place that would leave the dials just the same is green."></svg></div>
+  <div class="figure"><svg id="row" role="img" aria-label="The big ring laid out straight. Above it, for every place of it, where the first dial's hand would be and where the second's would be. The places kept run across. A place of the big ring fits where both are met."></svg></div>
+  <div class="duo">
+    <div class="figure"><svg id="table" viewBox="0 0 360 340" role="img" aria-label="A table with the first dial's places down and the second's across. Every place of the big ring stands in one cell. Cells that no place comes to are dashed and green. The place now is dark, and any that share its cell are green."></svg></div>
+    <div class="figure"><svg id="pack" viewBox="0 0 360 340" role="img" aria-label="As many members as the first dial has places, in one package, and one of them a package of as many as the second has. One row alone is opened, so the counts add, less one."></svg></div>
+  </div>
+  <div class="figure"><svg id="every" role="img" aria-label="Every two counts from 2 to 9, the first's down and the second's across: read in no order on the left, and one inside the other on the right. A square all dark has the one place told. A square cut in pieces has that many places that fit."></svg></div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // TWO DIALS (27 Dec 2026, Tom, asked whether to build two dials that show the cycle multiplying where packaging only adds: "yes"; plans/claim-demos.md, section 28).
+  // The paper's section 15b, "Packaging adds and the cycle multiplies", and section 2, "Packaging is a way of writing" (C6a.3, R1795, R1762), and runs/prime-share/packaging.py.
+  //
+  // THE MACHINE is a bicycle's: a big wheel with a hand, and a chain to a small wheel. A ring of K1 K2 places lies round the big wheel, and which of them its hand is in is what is to be told, from two reads, one of K1 places and one of K2.
+  // ONE INSIDE THE OTHER: the first read is of the big wheel itself. Then the place it kept is laid over a whole round, which is the big wheel gone round K1 times, and read in K2. The two places kept tell the one place, whatever K1 and K2 are.
+  // IN NO ORDER: neither waits for the other. The first is of a wheel that goes K2 times to the big one's once, the second of one that goes K1 times. Each keeps what is left over when the place is counted off by K1, or by K2.
+  // The two together tell the place just when K1 and K2 share no factor (the Chinese remainder theorem). Where they do share one, as many places fit as the largest they share, and that is the part to take away. Or one of the two is not looked at.
+  // THE TABLE has the first's places down and the second's across. One inside the other every row of it is opened. In no order the hand goes through it aslant, and meets every cell or misses some.
+  // PACKAGING is beside it, at the same size: K1 members, one of them a package of K2. One row alone is opened, so there are K1 + K2 - 1 of them. Those are members, and not places.
+  // Put in: the chain, which takes a small wheel round so many times to the big one's once. A place that is only held is not stretched so (R1832). And that both wheels start from one home.
+  // The dials go together because the chain does. Each read is still one act, and "in no order" means across acts taken in any order, never at once (R1780). A demonstration, never evidence.
+  var $ = function (id) { return document.getElementById(id); }, f1 = function (x) { return x.toFixed(1); }, TAU = 2 * Math.PI, LO = 2, HI = 9;
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches, q = new URLSearchParams(location.search);
+  var FG = 'var(--fg)', OVER = 'var(--over)', LINE = 'var(--line)', FAINT = 'var(--faint)', HAIR = 'var(--hair)', PANEL = 'var(--panel)';
+  var st = { k1: 3, k2: 4, how: 'free', keep: 'both', t: 0, play: false, last: 0 };
+
+  // ── WHAT IS KEPT, AND WHAT FITS IT ──
+  function gcd(a, b) { return b ? gcd(b, a % b) : a; }
+  function folds(how, k1, k2) { return [how === 'free' ? k2 : 1, k1]; }                                  // how often each dial goes round to the big wheel's once
+  function place() { return Math.min(st.k1 * st.k2 - 1, Math.floor(st.t * st.k1 * st.k2 + 1e-9)); }
+  function kept(j, how, k1, k2) { return [how === 'free' ? j % k1 : Math.floor(j / k2), j % k2]; }
+  function read(t, how, k1, k2) { var F = folds(how, k1, k2); return [k1, k2].map(function (k, i) { var u = t * F[i]; return Math.min(k - 1, Math.floor((u - Math.floor(u)) * k + 1e-9)); }); }   // the same, off the dials' own hands
+  function fits(j, how, keep, k1, k2) { var P = kept(j, how, k1, k2), out = []; for (var i = 0; i < k1 * k2; i++) { var Q = kept(i, how, k1, k2); if ((keep === 'two' || Q[0] === P[0]) && (keep === 'one' || Q[1] === P[1])) out.push(i); } return out; }
+  function now() { return fits(place(), st.how, st.keep, st.k1, st.k2); }
+
+  // ── THE MACHINE ──
+  function ring(c, r0, r1, n, fill, line) { var s = '', gap = Math.min(0.012, 0.12 / n) * TAU / 2; for (var i = 0; i < n; i++) { var a = TAU * i / n + gap, b = TAU * (i + 1) / n - gap, big = b - a > Math.PI ? 1 : 0, p = function (r, t) { return f1(c[0] + r * Math.sin(t)) + ' ' + f1(c[1] - r * Math.cos(t)); };
+      s += '<path d="M' + p(r0, a) + 'L' + p(r1, a) + 'A' + r1 + ' ' + r1 + ' 0 ' + big + ' 1 ' + p(r1, b) + 'L' + p(r0, b) + 'A' + r0 + ' ' + r0 + ' 0 ' + big + ' 0 ' + p(r0, a) + 'Z" fill="' + fill(i) + '"' + (line || '') + '/>'; } return s; }
+  function hand(c, r, t, w) { var a = TAU * t; return '<line x1="' + f1(c[0]) + '" y1="' + f1(c[1]) + '" x2="' + f1(c[0] + r * Math.sin(a)) + '" y2="' + f1(c[1] - r * Math.cos(a)) + '" stroke="' + FG + '" stroke-width="' + w + '" stroke-linecap="round"/><circle cx="' + f1(c[0]) + '" cy="' + f1(c[1]) + '" r="' + (w + 2) + '" fill="' + FG + '"/>'; }
+  function home(c, r) { return '<path d="M' + f1(c[0] - 6) + ' ' + f1(c[1] - r - 11) + 'h12l-6 9z" fill="' + FG + '"/>'; }
+  function chain(C, R, c, r) { var dx = c[0] - C[0], dy = c[1] - C[1], d = Math.hypot(dx, dy), b = Math.atan2(dy, dx), a = Math.acos((R - r) / d), p = function (o, k, t) { return f1(o[0] + k * Math.cos(t)) + ' ' + f1(o[1] + k * Math.sin(t)); };
+    var D = 'M' + p(C, R, b + a) + 'L' + p(c, r, b + a) + 'A' + f1(r) + ' ' + f1(r) + ' 0 0 0 ' + p(c, r, b - a) + 'L' + p(C, R, b - a) + 'A' + R + ' ' + R + ' 0 1 0 ' + p(C, R, b + a), L = 2 * Math.sqrt(d * d - (R - r) * (R - r)) + 2 * a * r + (TAU - 2 * a) * R, link = L / Math.round(L / 10);
+    return '<path d="' + D + '" fill="none" stroke="' + LINE + '" stroke-width="1.6"/><path d="' + D + '" fill="none" stroke="' + LINE + '" stroke-width="5.4" stroke-linecap="round" stroke-dasharray="0 ' + link.toFixed(4) + '" stroke-dashoffset="' + (R * TAU * st.t % link).toFixed(3) + '"/>'; }
+  var MG = null;
+  function layout() { var wide = $('gear').clientWidth >= 560, free = st.how === 'free', R = wide ? 104 : 84, G = { R: R, a: R + 8, b: R + (wide ? 44 : 36), r0: R / 2 + 8, r1: R / 2 + (wide ? 36 : 29) };
+    if (wide) { G.box = [832, 332]; G.C = free ? [416, 172] : [270, 172]; G.c = free ? [[116, 172], [716, 172]] : [null, [620, 172]]; }
+    else { G.box = [360, 432]; G.C = [180, 140]; G.c = free ? [[82, 353], [278, 353]] : [null, [180, 353]]; } return G; }
+  function drawGear() { var G = MG = layout(), K = st.k1 * st.k2, F = folds(st.how, st.k1, st.k2), P = read(st.t, st.how, st.k1, st.k2), N = now(), j = place(), k = [st.k1, st.k2], see = [st.keep !== 'two', st.keep !== 'one'], s = '';
+    s += ring(G.C, G.a, G.b, K, function (i) { return i === j && N.length ? FG : N.indexOf(i) >= 0 ? OVER : FAINT; });
+    s += '<circle cx="' + G.C[0] + '" cy="' + G.C[1] + '" r="' + G.R + '" fill="' + PANEL + '" stroke="' + HAIR + '"/>';
+    if (st.how === 'order') s += '<g opacity="' + (see[0] ? 1 : 0.3) + '">' + ring(G.C, G.R * 0.58, G.R * 0.9, st.k1, function (i) { return see[0] && i === P[0] ? FG : HAIR; }) + '</g>';
+    [0, 1].forEach(function (i) { var c = G.c[i], r = G.R / F[i]; if (!c) return;
+      s += '<g opacity="' + (see[i] ? 1 : 0.3) + '">' + ring(c, G.r0, G.r1, k[i], function (n) { return see[i] && n === P[i] ? FG : HAIR; }) + home(c, G.r1) + '</g>' + chain(G.C, G.R, c, r) + '<circle cx="' + c[0] + '" cy="' + c[1] + '" r="' + f1(r) + '" fill="' + PANEL + '" stroke="' + HAIR + '"/>' + hand(c, G.r0 - 3, st.t * F[i], 3); });
+    s += home(G.C, G.b) + hand(G.C, G.b - 4, st.t, 4);
+    $('gear').setAttribute('viewBox', '0 0 ' + G.box.join(' ')); $('gear').innerHTML = s; }
+
+  // ── THE BIG WHEEL'S RING LAID STRAIGHT, with where each dial is at every place of it ──
+  var SG = null;
+  function drawRow() { var wide = $('row').clientWidth >= 560, W = wide ? 832 : 360, H = wide ? 212 : 190, K = st.k1 * st.k2, x0 = 6, w = (W - 12) / K, h = Math.min(15, (H - 74) / (st.k1 + st.k2)), P = kept(place(), st.how, st.k1, st.k2), N = now(), j = place(), see = [st.keep !== 'two', st.keep !== 'one'], k = [st.k1, st.k2], pad = Math.min(1.5, w * 0.1), s = '';
+    SG = { x0: x0, w: w, K: K }; var tot = (st.k1 + st.k2) * h + 12, y0 = 18 + (H - 74 + 12 - tot) / 2, top = [y0, y0 + st.k1 * h + 12], base = H - 30;
+    N.forEach(function (i) { s += '<rect x="' + f1(x0 + i * w) + '" y="' + f1(y0 - 4) + '" width="' + f1(w) + '" height="' + f1(base - y0 + 4) + '" fill="' + (i === j ? FG : OVER) + '" opacity="0.14"/>'; });
+    [0, 1].forEach(function (g) { if (see[g]) s += '<rect x="' + x0 + '" y="' + f1(top[g] + (k[g] - 1 - P[g]) * h) + '" width="' + f1(W - 12) + '" height="' + f1(h) + '" fill="' + FAINT + '"/>';
+      for (var i = 0; i < K; i++) { var p = kept(i, st.how, st.k1, st.k2)[g], on = see[g] && p === P[g]; s += '<rect x="' + f1(x0 + i * w + pad) + '" y="' + f1(top[g] + (k[g] - 1 - p) * h + 1) + '" width="' + f1(Math.max(1, w - 2 * pad)) + '" height="' + f1(Math.max(1.5, h - 2)) + '" rx="1.5" fill="' + (on ? FG : LINE) + '" opacity="' + (on ? 1 : see[g] ? 0.38 : 0.14) + '"/>'; } });
+    for (var i = 0; i < K; i++) s += '<rect x="' + f1(x0 + i * w + pad) + '" y="' + base + '" width="' + f1(Math.max(1, w - 2 * pad)) + '" height="22" rx="2" fill="' + (i === j ? FG : N.indexOf(i) >= 0 ? OVER : FAINT) + '"/>';
+    var x = x0 + st.t * K * w; s += '<path d="M' + f1(x - 6) + ' 2h12l-6 9z" fill="' + FG + '"/>';
+    $('row').setAttribute('viewBox', '0 0 ' + W + ' ' + H); $('row').innerHTML = s; }
+
+  // ── THE TABLE, every row of it opened, AND A PACKAGE, one row of it alone ──
+  function cell() { var c = Math.min(58, 312 / Math.max(st.k1, st.k2)); return { c: c, x: 180 - st.k2 * c / 2, y: 170 - st.k1 * c / 2 }; }
+  function drawTable() { var g = cell(), c = g.c, K = st.k1 * st.k2, N = now(), j = place(), at = {}, s = '', r, m;
+    for (var i = 0; i < K; i++) { var P = kept(i, st.how, st.k1, st.k2), key = P[0] + ',' + P[1]; (at[key] = at[key] || []).push(i); }
+    for (r = 0; r < st.k1; r++) for (m = 0; m < st.k2; m++) { var X = g.x + m * c, Y = g.y + r * c, A = at[r + ',' + m];
+      if (!A) { s += '<rect x="' + f1(X + 2.5) + '" y="' + f1(Y + 2.5) + '" width="' + f1(c - 5) + '" height="' + f1(c - 5) + '" rx="3" fill="none" stroke="' + OVER + '" stroke-width="1.3" stroke-dasharray="3 3"/>'; continue; }
+      var hit = N.indexOf(A[0]) >= 0; A.sort(function (a, b) { return (b === j) - (a === j) || a - b; });
+      A.forEach(function (i, n) { var w = (c - 3) / A.length; s += '<rect x="' + f1(X + 1.5 + n * w) + '" y="' + f1(Y + 1.5) + '" width="' + f1(w - (A.length > 1 ? 1 : 0)) + '" height="' + f1(c - 3) + '" rx="' + (A.length > 1 ? 1 : 3) + '" fill="' + (i === j ? FG : hit ? OVER : HAIR) + '"/>'; }); }
+    s += '<path d="'; for (i = 0; i < K; i++) { P = kept(i, st.how, st.k1, st.k2); var a = st.how === 'free' ? 1 : 0, u = g.x + P[1] * c, v = g.y + P[0] * c + (a ? 0 : c / 2); s += 'M' + f1(u + (a ? c * 0.18 : 0)) + ' ' + f1(v + (a ? c * 0.18 : 0)) + 'l' + f1(c * (a ? 0.64 : 1)) + ' ' + f1(a ? c * 0.64 : 0); }
+    s += '" fill="none" stroke="' + PANEL + '" stroke-width="' + f1(Math.max(1, c * 0.05)) + '" opacity="0.75"/>';
+    $('table').innerHTML = s; }
+  function drawPack() { var g = cell(), c = g.c, s = '', x = g.x, y = g.y, X = x + st.k2 * c, Y = y + st.k1 * c, b = Y - c, e = 7, ball = function (u, v) { return '<circle cx="' + f1(u + c / 2) + '" cy="' + f1(v + c / 2) + '" r="' + f1(c * 0.33) + '" fill="' + LINE + '"/>'; };
+    s += '<path d="M' + f1(x - e) + ' ' + f1(y - e) + 'H' + f1(x + c + e) + 'V' + f1(b - e) + 'H' + f1(X + e) + 'V' + f1(Y + e) + 'H' + f1(x - e) + 'Z" fill="none" stroke="' + LINE + '" stroke-width="2" stroke-linejoin="round"/>';
+    for (var r = 0; r < st.k1 - 1; r++) s += ball(x, y + r * c);
+    s += '<rect x="' + f1(x) + '" y="' + f1(b) + '" width="' + f1(X - x) + '" height="' + f1(c) + '" rx="' + f1(Math.min(9, c / 3)) + '" fill="' + FAINT + '" stroke="' + FG + '" stroke-width="2"/>';
+    for (var m = 0; m < st.k2; m++) s += ball(x + m * c, b);
+    $('pack').innerHTML = s; }
+
+  // ── EVERY TWO COUNTS, both ways ──
+  var EG = null;
+  function drawEvery() { var wide = $('every').clientWidth >= 560, W = wide ? 832 : 360, c = wide ? 31 : 18, n = HI - LO + 1, side = n * c, H = side + (wide ? 34 : 24), gap = (W - 2 * side) / 3, s = ''; EG = { c: c, x: [gap, 2 * gap + side], y: wide ? 26 : 18, side: side };
+    ['free', 'order'].forEach(function (how, g) { var x0 = EG.x[g], y0 = EG.y;
+      for (var a = LO; a <= HI; a++) { var l = (c - 5) * a / HI; s += '<rect x="' + f1(x0 + (a - LO) * c + (c - l) / 2) + '" y="' + f1(y0 - 7) + '" width="' + f1(l) + '" height="3" fill="' + LINE + '"/><rect x="' + f1(x0 - 7) + '" y="' + f1(y0 + (a - LO) * c + (c - l) / 2) + '" width="3" height="' + f1(l) + '" fill="' + LINE + '"/>';
+        for (var b = LO; b <= HI; b++) { var m = fits(0, how, st.keep, a, b).length, X = x0 + (b - LO) * c + 2, Y = y0 + (a - LO) * c + 2, w = (c - 4) / m; for (var i = 0; i < m; i++) s += '<rect x="' + f1(X + i * w) + '" y="' + f1(Y) + '" width="' + f1(w - (m > 1 ? Math.min(1, w * 0.3) : 0)) + '" height="' + f1(c - 4) + '" fill="' + (i ? OVER : FG) + '"/>';
+          if (st.how === how && st.k1 === a && st.k2 === b) s += '<rect x="' + f1(X - 2.5) + '" y="' + f1(Y - 2.5) + '" width="' + f1(c + 1) + '" height="' + f1(c + 1) + '" rx="3" fill="none" stroke="' + PANEL + '" stroke-width="4"/><rect x="' + f1(X - 3) + '" y="' + f1(Y - 3) + '" width="' + f1(c + 2) + '" height="' + f1(c + 2) + '" rx="4" fill="none" stroke="' + FG + '" stroke-width="2.4"/>'; } } });
+    $('every').setAttribute('viewBox', '0 0 ' + W + ' ' + H); $('every').innerHTML = s; }
+
+  // ── THE HAND, THE BUTTONS AND THE PLAY ──
+  function press(id, v) { Array.prototype.forEach.call($(id).children, function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === String(v))); }); }
+  function moving() { drawGear(); drawRow(); drawTable(); }
+  function show() { moving(); drawPack(); drawEvery(); press('seg1', st.k1); press('seg2', st.k2); press('segH', st.how); press('segL', st.keep); $('bPlay').setAttribute('aria-pressed', String(st.play)); }
+  var ticking = false, was = -1;
+  function begin() { if (!ticking) { ticking = true; st.last = 0; requestAnimationFrame(tick); } }
+  function tick(at) { var dt = st.last ? Math.min(0.05, (at - st.last) / 1000) : 0; st.last = at; if (!st.play) { ticking = false; return; }
+    st.t = (st.t + dt / Math.max(11, Math.min(46, st.k1 * st.k2 * 0.95))) % 1; var j = place(); drawGear(); drawRow(); if (j !== was) { was = j; drawTable(); } requestAnimationFrame(tick); }
+  function halt() { st.play = false; }
+  function middle(j) { var K = st.k1 * st.k2; st.t = (((j % K) + K) % K + 0.5) / K; }
+  function counts(a, b) { st.k1 = Math.max(LO, Math.min(HI, a)); st.k2 = Math.max(LO, Math.min(HI, b)); }
+  function swap() { counts(st.k2, st.k1); st.keep = { both: 'both', one: 'two', two: 'one' }[st.keep]; }
+  $('seg1').addEventListener('click', function (e) { if (e.target.dataset.v) { counts(+e.target.dataset.v, st.k2); show(); } });
+  $('seg2').addEventListener('click', function (e) { if (e.target.dataset.v) { counts(st.k1, +e.target.dataset.v); show(); } });
+  $('segH').addEventListener('click', function (e) { if (e.target.dataset.v) { st.how = e.target.dataset.v; show(); } });
+  $('segL').addEventListener('click', function (e) { if (e.target.dataset.v) { st.keep = e.target.dataset.v; show(); } });
+  $('bSwap').addEventListener('click', function () { swap(); show(); });
+  $('bPlay').addEventListener('click', function () { if (calm) { middle(place() + 1); show(); return; } st.play = !st.play; if (st.play) begin(); show(); });
+  function to(svg, e) { var m = svg.getScreenCTM(); return [(e.clientX - m.e) / m.a, (e.clientY - m.f) / m.d]; }
+  var hold = null, M = $('gear');
+  function turnOf(c, Q) { return Math.atan2(Q[0] - c[0], c[1] - Q[1]) / TAU; }
+  M.addEventListener('pointerdown', function (e) { var Q = to(M, e), F = folds(st.how, st.k1, st.k2), near = null; [[MG.C, 1, MG.b + 14]].concat(MG.c.map(function (c, i) { return [c, F[i], MG.r1 + 14]; })).forEach(function (w) { if (w[0] && Math.hypot(Q[0] - w[0][0], Q[1] - w[0][1]) < w[2]) near = w; });
+    if (!near) return; e.preventDefault(); halt(); try { M.setPointerCapture(e.pointerId); } catch (_) {} var a = turnOf(near[0], Q); hold = { c: near[0], f: near[1], a: a }; var u = st.t * near[1], d = a - u; st.t += (d - Math.round(d)) / near[1]; st.t -= Math.floor(st.t); M.focus({ preventScroll: true }); show(); });
+  M.addEventListener('pointermove', function (e) { if (!hold) return; var a = turnOf(hold.c, to(M, e)), d = a - hold.a; d -= Math.round(d); hold.a = a; st.t += d / hold.f; st.t -= Math.floor(st.t); moving(); });
+  ['pointerup', 'pointercancel'].forEach(function (k) { M.addEventListener(k, function () { hold = null; }); });
+  M.addEventListener('keydown', function (e) { var d = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1 }[e.key]; if (d) { e.preventDefault(); halt(); middle(place() + d); show(); } });
+  var R = $('row'), slide = false;
+  function along(e) { halt(); st.t = Math.max(0, Math.min(0.99999, (to(R, e)[0] - SG.x0) / (SG.w * SG.K))); show(); }
+  R.addEventListener('pointerdown', function (e) { if (e.pointerType === 'touch') return; slide = true; try { R.setPointerCapture(e.pointerId); } catch (_) {} along(e); });
+  R.addEventListener('pointermove', function (e) { if (slide) along(e); }); ['pointerup', 'pointercancel'].forEach(function (k) { R.addEventListener(k, function () { slide = false; }); }); R.addEventListener('click', along);
+  $('table').addEventListener('click', function (e) { var Q = to(this, e), g = cell(), m = Math.floor((Q[0] - g.x) / g.c), r = Math.floor((Q[1] - g.y) / g.c), K = st.k1 * st.k2, j = place(); if (r < 0 || m < 0 || r >= st.k1 || m >= st.k2) return;
+    for (var d = 0; d < K; d++) { var i = (j + d) % K, P = kept(i, st.how, st.k1, st.k2); if (P[0] === r && P[1] === m) { halt(); middle(i); show(); return; } } });
+  $('every').addEventListener('click', function (e) { var Q = to(this, e), g = Q[0] < (EG.x[0] + EG.side + EG.x[1]) / 2 ? 0 : 1, b = Math.floor((Q[0] - EG.x[g]) / EG.c), a = Math.floor((Q[1] - EG.y) / EG.c); if (a < 0 || b < 0 || a > HI - LO || b > HI - LO) return; st.how = ['free', 'order'][g]; counts(a + LO, b + LO); show(); });
+  window.addEventListener('resize', show);
+  if (q.get('read') === 'inside') st.how = 'order'; if (['one', 'two'].indexOf(q.get('kept')) >= 0) st.keep = q.get('kept');
+  counts(Math.round(+q.get('k1')) || 3, Math.round(+q.get('k2')) || 4); middle(q.get('at') ? Math.round(+q.get('at')) || 0 : Math.floor(st.k1 * st.k2 * 0.6));
+  show(); if (!calm && q.get('go') !== '0') { st.play = true; begin(); show(); }
+  window.__dials = { state: st, place: place, kept: kept, read: read, fits: fits, folds: folds, now: now, gcd: gcd, counts: counts, middle: middle, swap: swap, halt: halt, show: show };
+})();
+</script>
+</body>
+</html>
