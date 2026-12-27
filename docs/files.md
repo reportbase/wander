@@ -1,9 +1,12 @@
-*`plans/clause-forced.md`, `runs/clause-forced/check.py` (27 Dec 2026, Tom, asked whether to work out whether the read itself
-forces the write's third clause: "yes"):* it does not. All that is put in for the read is said of one read, and K held keeps
-every line of it and breaks the clause. But the clause is the same as this: the next read has at least two places within home's
-last step, and two is the fewest any read has (exact). So the line at one step has a reason. Up to it a read of a still thing
-brings a whole bit or more on the mean, over it log₂(2/f), and at twice nothing. What is put in is that the next read is a read of what was kept; no premise is saved. R1900 (27 Dec 2026), on the first
-page and in §5, C5.84.
+*`plans/clause-forced.md`, `runs/clause-forced/check.py` (27 Dec 2026, Tom, asked whether to work out whether the read
+itself forces the write's third clause: "yes"):* it does not. All that is put in for the read is said of one read, and K
+held keeps every line of it and breaks the clause. But the clause is the same as this: the next read has at least two places
+within home's last step, and two is the fewest any read has (exact). So the line at one step has a reason. Up to it a read
+of a still thing brings a whole bit or more on the mean, over it log₂(2/f), and at twice nothing. What is put in is that the
+next read is a read of what was kept; no premise is saved. R1900 (27 Dec 2026), on the first page and in §5, C5.84. Then
+`runs/clause-forced/two.py` (Tom: "yes, add it to the note"): the write's second and third clauses are one for a thing that
+holds still, the least read of the kept place having its home at the middle and twice the K, and not for one that moves,
+where held to the kept place K would never come down. The write keeps its three clauses; no ruling, the paper unchanged.
 
 *The kinds of place in §2 (27 Dec 2026, Tom, asked whether to add the count of kinds to section 2: "yes").*
 `papers/reads-and-writes.md` §2, a paragraph after "K is a read's, and not three members' at once", claim C2.42: a read

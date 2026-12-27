@@ -56,6 +56,31 @@ next places wide. That is how K comes down again. If the next read were asked to
 within the *step*, K would double at every read and never come down. It would lose less and leave more bits without
 end. So the step, and not the kept place, is what lets K follow a thing. That it is the step is still put in.
 
+## 5. Are the second and third clauses one?
+
+*Added 27 December 2026 (Tom, asked whether to add this to the note as a short check: "yes, add it to the note").
+`runs/clause-forced/two.py`, one second. No ruling, and the paper is unchanged.*
+
+**For a thing that holds still, yes.** Ask for the least read of the kept place: two places inside it, one to each
+side of home, and K as small as it can be. In a place 1/K wide that K is 2K, with home at the middle, and every other
+home asks for a larger one (exact; check F, 99,238 other homes). So home at the middle, places as wide as the step,
+and the K doubling all come out of the one sentence. That K is the least is put in, in place of the middle.
+
+**For a thing that moves, no.** It may be found in a place far from home, where the step is long and the kept place no
+wider than before. By the step the next K comes down: from 8 it goes to 16, 6, 4, 3, 2, 2, 2, 2 as the place kept is
+the first, the second and on to the eighth (check G). By the kept place it is 16 for all of them, and K at least
+doubles at every read (exact). In 300 made things that move by chance, over 24 reads from K = 4, the step brought K
+down at 2,947 reads of 7,200 and ended it between 18 and 608; the kept place never brought it down (check H). So the
+third clause has to be held to the step. And the step is not there until home has gone to the middle, which is the
+second clause. The third needs the second, and does not replace it.
+
+**A plainer way to say the third.** *The next read's two nearest places reach no farther than the last home was out*,
+out by the gap from it to the middle of the place kept. Out by a little, the next read looks closely; out by a lot, it
+looks wide. It is the same clause, for a thing that holds still and for one that moves. "A read of what was kept" has
+to be taken as home and its last step, as §5 of the paper has it, and not as the kept place.
+
+So the write keeps its three clauses.
+
 ## Limits
 
 - "The next read is a read of what was kept" is put in. It joins two reads, and nothing said of one read can give it.

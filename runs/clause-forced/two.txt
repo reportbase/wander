@@ -1,0 +1,4 @@
+F. the least K is 2K, with home at the middle and nowhere else: 99238 other homes, 0 against
+G. K = 8, the j-th place kept: the next K by the step, and by the kept place
+   [(1, 16, 16), (2, 6, 16), (3, 4, 16), (4, 3, 16), (5, 2, 16), (6, 2, 16), (7, 2, 16), (8, 2, 16)]
+H. 300 things, 24 reads: by the step K came down at 2947 of 7200 reads, and ended from 18 to 608; by the kept place it doubled at 7200 of 7200, to 67,108,864
