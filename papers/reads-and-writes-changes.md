@@ -1876,3 +1876,9 @@ degree past two was looked for, the three paints mixed evenly, the calm swings a
 blind, and the order turns factor in. The claims page has a kind `argued`, fifteen more rows of terms, 26 new rows
 (C2.35 to C2.37, C3.28 to C3.32, C4.40 to C4.45, C5.69 to C5.77, C6.9, C6a.23, C14.12) and 106 changed, with 32 more in
 the column Searched alone. No premise is moved and no result.*
+
+*27 December 2026: the swing is back, in §1 (Tom: "Restore this back to the paper. Contrast and compare swings and
+geometry as types of relation spaces"). Its row in "a and b in different stuff" is as it was, and after that table a new
+passage, "A slope and a swing, side by side", says what the two share, where they part and what can be carried from one
+to the other. It says one relation space met twice, and not two types, as R1693 has it. The Opening and the first page
+stay without the swing. New claim C1.12, new check `runs/slope-and-swing/check.py`. No premise is moved.*

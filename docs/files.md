@@ -1,3 +1,9 @@
+*`runs/slope-and-swing/check.py` (27 Dec 2026, Tom: "Contrast and compare swings and geometry as types of relation
+spaces"):* the check under §1's "A slope and a swing, side by side" (C1.12). By symbols, a slope tilted on and a swing
+let go from a top put two ways of standing together by one rule, with the slope's length and the swing's width and pace
+gone from it; what a² + b² is in each; and, computed, that a swing whose pull grows as the cube does not keep the rule.
+Classical, and no evidence about the world. Its output is beside it.
+
 *`plans/two-thirds.md`, `runs/two-thirds/check.py` (27 Dec 2026, Tom: "explore whether the two kinds of third are connected"):* the
 third member, c in a + b + c = 1, set beside the third party, a thing that meets a pair (R1823). Exact, quantum mechanics put in. A
 meeting makes the two things together three members, a, b and *b with the other thing changed*, one new member however many are met;
