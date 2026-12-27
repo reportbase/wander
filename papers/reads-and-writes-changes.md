@@ -2005,6 +2005,16 @@ two places or more, the fewest any read has, within home's last step, so that th
 kept. §5 "K from home's last step" has two paragraphs more, "Why one step" and "The two lines". New claim C5.84, new
 check `runs/clause-forced/check.py`. The clause is as it was, and no premise is moved.*
 
+*27 December 2026, and after that: §11 "What no record tells" adds the way the next read is taken to the key (Tom:
+"Draft the ruling", then "Rule and record"; R1903; `plans/key-complete.md`). A record read by another way loses its
+thing, and with the paint free the handover makes every record, so the way is kept with the record. The key is now said
+complete for a thing that holds still on a pair's ring, and not shown for one that moves. C11.3 changed. No premise
+moves.*
+
+*27 December 2026, and after that: §10 "Two boosts along one axis" no longer gives Liouville's theorem for the sphere.
+It is for three dimensions and more; on the sphere it is so of the one-to-one maps of the whole, by complex analysis.
+Found in reading the physics paper cold (`plans/physics-cold-2.md`, row 6). No claim changed and no premise moves.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
@@ -2136,8 +2146,16 @@ ripple under half a percent at one spacing, where the paper had "cannot tell". W
 once in full, in §1.3 or §2. The dictionary says what "none" means, and eleven runs have their line in "Code and data".
 No result, number or figure of the paper's runs is changed.*
 
-*27 December 2026, and after that: §11 "What no record tells" adds the way the next read is taken to the key (Tom:
-"Draft the ruling", then "Rule and record"; R1903; `plans/key-complete.md`). A record read by another way loses its
-thing, and with the paint free the handover makes every record, so the way is kept with the record. The key is now said
-complete for a thing that holds still on a pair's ring, and not shown for one that moves. C11.3 changed. No premise
-moves.*
+*27 December 2026: §4 and §5 read cold and their 46 repairs made (Tom, asked whether to make them: "yes, make the 46
+repairs"; `plans/physics-cold-2.md`). Put right: the loop of two quarter turns and back leaves 120°, and the octant's
+90° is of a direction carried along its sides; the quasars' excess has been found again by others and is not seen in two
+other samples, and the odds against its colour slices are said with both errors; the quarter turn that no purity moves
+is where a loop encloses a quarter of the sphere, here and in §8.5 and §11; Γ and 1/τ are both twice the height γ; a
+boost keeps the shapes of small figures of stars and not their sizes; Möbius maps of the sphere are complex analysis's
+and not Liouville's; what joins place to time is an amount, not always a speed; √(36V²) can be rational with no rational
+coordinates; hydrogen's 1.0018 is the electron's moment less the proton's motion. Conditions put back: a straight course
+at a steady speed, a boost along the motion, both sides of home, a slope other than 1 or −1, the tick's length beside
+the pull. The rapidity and the rotation of two boosts are coordinates of a map between looks, said once. What failed in
+the resonance and the star's runs is said in words, not by its label. §4.4 gives Carter et al. as 2017, and S2's shape
+without the dates as 0.869, 0.879 being with them. The four later loops are told in §8.5 and §11 only. Twelve references
+are added, and §4 and §5 have the lines they lacked in "Code and data". No run's figure is changed.*

@@ -813,6 +813,15 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*The physics paper's §4 and §5 repaired (27 Dec 2026, Tom, asked whether to make them: "yes, make the 46 repairs").*
+`papers/reads-and-writes-physics.md`: §4.1 says when time to contact is one; §4.2 has the three kinds of composition as
+one rule and leaves the rest to §2; §4.3 has Γ and 1/τ as twice the standpoint's height; §4.4 and §4.5 say in words what
+failed; §5.2 has the quasars with both errors and with who else finds the excess and who does not; §5.3 has the premise
+as conformality, with Möbius's maps by complex analysis; §5.4 has the octant's own loop, and leaves the four later runs
+on a spin's loop to §8.5 and §11; §5.5 says that the units settle what is an amount and another route parts the rest.
+§8.5 and §11 say "a quarter of the sphere" where they had the hemisphere. What was done otherwise than listed is in
+`plans/physics-cold-2.md`, "What was done". The rest of the paper, from §6, is still to be read.
+
 *`plans/physics-cold-2.md`, `runs/physics-cold/second.py` (27 Dec 2026, Tom, asked whether to read them next: "yes"):
 §4 and §5 of *Reads and Writes in Physics* (lines 519 to 874), read as its first part was, by a Claude new to it and by
 the one that keeps the paper. The paper not changed. Forty-six repairs listed and none needs a ruling. The loop of two

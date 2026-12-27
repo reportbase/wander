@@ -4387,8 +4387,8 @@ when repeated: they close only at c = 1 or a half turn (BRL).
 
 Two boosts along one axis add rapidities; along two, Thomas–Wigner, tan(Θ/2) = pq·sin φ/(1 + pq·cos φ), p and q the
 half-slopes of the two boosts, inferred from three stars with no frequency or distance, its small loop ε²·sin φ, of
-curvature −1 against the turns' +1 (TWG, to 10⁻⁵⁸; Thomas 1926, Wigner 1939; Liouville for the premise that
-angle-keeping maps of the sky are Möbius).
+curvature −1 against the turns' +1 (TWG, to 10⁻⁵⁸; Thomas 1926, Wigner 1939). That a one-to-one angle-keeping map of the
+whole sky is Möbius is classical complex analysis; Liouville's theorem (1850) is for three dimensions and more.
 
 Held as pairs at rational half-slopes, two boosts leave the turn 1 + q p̄ in fractions, and Thomas's step is exact in
 slopes, tan(Θ/2)/t = (1 − γ)/(1 + γt²), t the half-slope of the step, its ½ the limit of γ²/(γ + 1); the angle route

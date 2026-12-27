@@ -500,7 +500,7 @@ physics is a source's spread or a phase's turn, that is the play's paint in the 
 |---|---|---|---|
 | a reading over its own rate, x/ẋ, x = S/d | time to contact, d/u (Lee's τ) | unmoved by scaling; counted in the observer's own ticks | a clock, for seconds |
 | ωτ, a bearing's rate times τ | how close a thing will pass, as a share of its distance: ωτ/√(1 + (ωτ)²) | unmoved by scaling and by the clock | none |
-| two shares of one circle in the unit E | E² = (pc)² + (mc²)²: β = pc/E, 1/γ = mc²/E | unmoved by scaling | c |
+| the two sides of one circle in the unit E | E² = (pc)² + (mc²)²: β = pc/E, 1/γ = mc²/E | unmoved by scaling | c |
 | a pair's geometric mean, fixed when the pair is multiplied by k and 1/k | rest mass, from E + pc and E − pc | unmoved by a boost | c |
 | the logarithm of a direction's stereographic coordinate | pseudorapidity; a boost along the axis adds the rapidity, for a massless particle | none | none |
 | a Möbius map of directions | aberration | unmoved by what arrives | none |
@@ -521,44 +521,52 @@ physics is a source's spread or a phase's turn, that is the play's paint in the 
 ### 4.1 Motion, from reads [exact]
 
 A thing of half-size S at distance d closes at speed u. A read gives x = S/d, the pair's v/h; the observer holds its own
-clock, in ticks.
+clock, in ticks. The first three below are for a thing on a straight course at a steady speed, except where braking is
+named.
 
-- **Time to contact is the reading over its rate**, x/ẋ = d/u, at every distance, before and past the corner, with none
-  of S, d or u known (Lee 1976). Read from the angle arctan x instead (the dual hemispherical vantage's chart), the same ratio gives d/u times
-  arctan(x)(1 + x²)/x: right far off, too long by π/2 at the corner, and worse past it. So the exact carrier is the ratio.
-- **A rate joins reads, so τ is held by no single read**: it is a count of the observer's own ticks, unmoved by scaling, with the earlier look kept. Two looks a tick apart give it exactly:
-  x₁/(x₂ − x₁) is the time to contact at the second look, x₂/(x₂ − x₁) one tick earlier. Seconds are carried in with a
-  clock, an amount. Scale-free too is τ̇, the rate at which τ itself changes: under steady braking τ̇ + 1 = d/(2s), s the
-  stopping distance, so Lee's critical τ̇ = −½ is stopping distance equal to distance, the pair (s, d) at its corner.
+- **Time to contact is the reading over its rate**, τ = x/ẋ = d/u, at every distance, before and past the corner, with
+  none of S, d or u known (Lee 1976). A thing that speeds up comes sooner than τ says, and one that slows comes later,
+  or never. Read from the angle arctan x instead (the dual hemispherical vantage's chart), the same ratio gives d/u
+  times arctan(x)(1 + x²)/x: right far off, too long by a factor of π/2 at the corner, and worse past it. So the exact
+  carrier is the ratio.
+- **A rate joins reads, so τ is held by no single read**: it is an extent, so many of the observer's own ticks, whole or
+  not, unmoved by scaling, with the earlier look kept. Two looks a tick apart give it exactly: x₁/(x₂ − x₁) is the time
+  to contact at the second look, x₂/(x₂ − x₁) one tick earlier. Seconds are carried in with a clock, an amount.
+  Scale-free too is τ̇, the rate at which τ itself changes: under steady braking τ̇ + 1 = d/(2s), s here the stopping
+  distance, so Lee's critical τ̇ = −½ is stopping distance equal to distance, the pair (s, d) at its corner.
 - **How close it will pass.** With ω the bearing's rate, the closest approach as a share of the present distance is
   ωτ/√(1 + (ωτ)²). The clock enters ω and τ oppositely and leaves ωτ, so this needs nothing carried in; a bearing that
-  holds still is a collision, as navigators know.
+  holds still while the distance shrinks is a collision, as navigators know.
 - **One stream is one relation.** A thing coming nearer and one growing at the matching rate give the same stream of
   readings. A neighbour at the same depth, read in the same moment, separates them.
-- **A bounce gives its size.** A ball bouncing to height A every P ticks under one pull has g = 8A/P². Scale the world
-  and the observer by k: its directions at the top and at the foot of the bounce are the same fractions, and so is its
-  height in its own breadths. Under the same pull the scaled ball takes √k times the ticks. The pull is an amount in a
-  unit, so a bounce's ticks, counted, give its size, A = gP²/8: Galileo's law of fall, the distance as the square of
-  the time, where the unit enters motion (`sky-city.html`, the slopes unchanged and the ticks doubled at k = 4).
-- **The clock is a synthesis.** A clock's one job is to bridge the continuous and the discrete (R1498). One look, one
-  sweep from the standpoint to what it picks, holds no time; what joins the looks is a clock. What counts time on the
-  read's side is the cycles, between acts, since a read has no duration (R1620); a record of them gives their order
-  and not how they are spaced (R1788). One rational slope composed with itself comes to the corner or the horizon
-  exactly only when it is 1 (Niven). A dial, a law, an equation and a system's own cycle are other clocks, other
-  syntheses; the coordinate time t is the completed one, the DHV's. [exact: CLK]
+- **A bounce gives its size.** A ball bouncing to height A every P ticks under one pull has g = 8A/P². Make the ball,
+  its bounce and the observer k times as large: its directions at the top and at the foot of the bounce are the same
+  fractions, and so is its height in its own breadths. Under the same pull the larger ball takes √k times the ticks. So
+  a bounce's ticks, counted, give its size, A = gP²/8, with the pull and the length of a tick carried in, both amounts:
+  Galileo's law of fall, the distance as the square of the time, where the units enter motion (`sky-city.html`, the
+  slopes unchanged and the ticks doubled at k = 4).
+- **The clock is a synthesis.** A clock's one job is to bridge the continuous and the discrete (R1498). One look holds
+  no time; what joins the looks is a clock. What counts time on the read's side is the cycles, between acts, since a
+  read has no duration (R1620); a record of them gives their order and not how they are spaced (R1788). A clock that
+  steps by one and the same slope each time, a fraction other than 1 or −1, never lands exactly on the corner or the
+  horizon (Niven 1956) [exact: CLK]. A dial, a law, an equation and a system's own cycle can each be a clock, each its
+  own synthesis; the coordinate time t is the completed one, the DHV's.
 
 The corners of motion come in two kinds. A quantity unchanged when its pair swaps, f(k) = f(1/k), is stationary at the
-corner: a launch's range at a fixed speed, (2U²/g)·k/(1 + k²), longest at 45° with complementary launches equal; the
-energy a head-on elastic collision passes to a ball at rest, 4k/(1 + k)², all of it at equal masses; a baseline's
-conditioning, 2k/(1 + k²). A quantity whose sign flips when its pair swaps changes regime there: braking, above. All of
-this is known kinematics. The sort settles which reading carries each result exactly, and what is carried in.
+corner if it is smooth there: a launch's range at a fixed speed U, (2U²/g)·k/(1 + k²), k the launch's slope, longest at
+45° with complementary launches equal; the energy a head-on elastic collision passes to a ball at rest, 4k/(1 + k)², k
+the two masses' ratio, all of it at equal masses; how surely two stations tell a distance for the same error in their
+bearings, 2k/(1 + k²), k half their baseline over the distance, surest for a thing half a baseline off. A quantity whose
+sign flips when its pair swaps changes regime there: braking, above. All of this is known kinematics. The sort settles
+which reading carries each result exactly, and what is carried in.
 
 ### 4.2 Special relativity as one circle [exact]
 
 Divide E² = (pc)² + (mc²)² by E². It is the unit circle of the pair (pc, mc²), both read in the one unit E, with c the
-bridge. Its two shares are v = pc/E = β and h = mc²/E = 1/γ, the moving clock's rate: a clock runs at the rest share
-of its energy, and the reading v/h is the celerity γβ. The circle is a form, the arc, and not a relation space: under
-a change of frame energy and momentum compose by a boost and not by the turn (R1692). So home, horizon and corner name
+bridge. Its two sides are v = pc/E = β and h = mc²/E = 1/γ (sides and not shares: they add to 1.41 at the corner, and it
+is their squares that add to 1). The second is the moving clock's rate: a clock runs at the ratio of its rest energy to
+its energy, and the reading v/h is the celerity γβ. The circle is a form, the arc, and not a relation space: under a
+change of frame energy and momentum compose by a boost and not by the turn (R1692). So home, horizon and corner name
 places on the arc here, and nothing more.
 
 - **Home** (v = 0) is E = mc²; the **horizon** (h = 0) is E = pc, light, reached by nothing with mass. The **corner** is
@@ -567,39 +575,42 @@ places on the arc here, and nothing more.
   mc² swap, and their relative errors satisfy e_N(x) = e_U(1/x) exactly. Newton's is the better approximation exactly
   inside the corner; at the corner both are √(9/8) − 1 = 6.07% high. This is the precise form of "where relativity
   starts to matter".
-- **Mass is the geometric mean of the light-cone pair.** (E + pc)(E − pc) = (mc²)². A boost with Doppler factor k sends
-  E + pc to (E + pc)/k and E − pc to k(E − pc); the geometric mean does not move, which is why mass is the same for every
-  observer, and boosts compose by multiplying k, which is why rapidities add. Mass is the least value of E over boosts.
+- **Mass is the geometric mean of the light-cone pair.** (E + pc)(E − pc) = (mc²)². A boost along the motion with
+  Doppler factor k sends E + pc to (E + pc)/k and E − pc to k(E − pc). A boost in another direction changes the two
+  otherwise, and their geometric mean does not move under any, which is why mass is the same for every observer. Boosts
+  along one line compose by multiplying k, which is why their rapidities add. Mass is the least value of E over boosts.
 - **γ and γβ are the two parts of k under its reciprocal:** γ = (k + 1/k)/2 is unchanged by k ↦ 1/k and γβ = (k − 1/k)/2
   reverses, so k = γ + γβ and 1/γ = 2k/(1 + k²), the form of a launch's range. Rapidity is asinh of the celerity:
-  proportional near rest, logarithmic far out, never more than 1 − ln 2 nats from the read's own lay of the celerity.
-  Under uniform acceleration a the Doppler factor grows as e^(aτ) in proper time.
+  proportional near rest, logarithmic far out, never more than 1 − ln 2 nats from the rule that joins the two, s up to
+  the corner and 1 + ln s past it, s the celerity. Under uniform acceleration a the Doppler factor grows as e^(aτ/c), τ
+  the proper time.
 
 All of it is standard (Bondi's k-calculus, light-cone coordinates, the two limits). What the sort adds is
 organisation: one circle in one unit, its two ends, the two limits one approximation under the reciprocal, the
 invariant mass a geometric mean. What it does not give: c's value, or why a change of frame is a hyperbolic turn
 rather than a circular one. That sign is the world's.
 
-**Three kinds of composition, one rule [exact].** Velocity addition is the turn's tangent addition with one sign
-changed: s ⊕ a = (s + a)/(1 − κsa), κ = −1 for boosts (s = β), +1 for turns, 0 for Galilean strides, and
-1 + κ(s ⊕ a)² = (1 + κs²)(1 + κa²)/(1 − κsa)² for all three; at κ = −1 it is 1/γ² composing as a product, so γ² − (γβ)² = 1
-is the boost's Pythagoras. Each kind leaves one weight unchanged, ds/(1 + κs²): the angle, the rapidity, ds. Only the
-turn's has a total, so only the turn has an invariant probability (the Cauchy, a median at the corner) and π; on velocities
-no law is unchanged by every boost. The boost's exchange β ↦ −β sends the Doppler factor k to 1/k and fixes rest; the
-light cone β = ±1 is fixed by every boost and reached by none. To first order every kind is Galilean, and the first
-correction κ·sa(s + a) has opposite signs for turns and boosts. (`plans/pyk-plan.md`) [classical] What
-it still does not give is which sign the world has: that is §4.2's "the sign is the world's".
+**Three kinds of composition, one rule [exact].** Velocity addition is the turn's tangent addition with one sign changed
+(§2, "Boosts: the same package with no total"). Write the sign κ, −1 for boosts (s = β), +1 for turns and 0 for Galilean
+strides, and the three are one rule: s ⊕ a = (s + a)/(1 − κsa), and 1 + κ(s ⊕ a)² = (1 + κs²)(1 + κa²)/(1 − κsa)², which
+at κ = −1 says how 1/γ² composes. Each kind leaves one weight unchanged, ds/(1 + κs²): the angle, the rapidity, ds. Only
+the turn's has a total, so only the turn has π and an invariant probability (the Cauchy on both sides of home, each
+side's median its corner); on velocities no law is unchanged by every boost. The boost's exchange β ↦ −β sends the
+Doppler factor k to 1/k and fixes rest, and every boost leaves the light cone, β = ±1, where it is. To first order every
+kind is Galilean, and the first correction κ·sa(s + a) has opposite signs for turns and boosts. (`plans/pyk-plan.md`)
+[classical]
 
 ### 4.3 Time and the standpoint's phasor [exact, data]
 
-The characteristic function of the Cauchy from z = m + iγ is e^(imt − γ|t|): a phasor turning at m and fading at γ.
-Read the other way round, a phase turning at a steady rate and fading, as a two-level atom's dipole does after it is
-excited, has as its spectrum the Cauchy law in frequency, the Lorentzian, its centre the turning rate and its
-half-width the fading rate. So the Lorentzian is the paint of a phase that turns evenly and fades: it has the stage's
-form, and is no evidence for the stage (R1695). The line's width Γ and the decay time τ are one quantity, the height γ
-of the point z, had two ways: in frequency, by sweeping a probe across the line, and in time, by watching the excited
-state empty. Their product is 1 (Weisskopf and Wigner 1930). Checked [exact]: the transform of the Cauchy is the
-phasor to 10⁻⁴⁶, the damped phasor's power spectrum the Lorentzian to 10⁻⁶⁰.
+The characteristic function of the Cauchy from z = m + iγ is e^(imt − γ|t|): a phasor turning at m and fading at γ. Read
+the other way round, a phase turning at a steady rate and fading, as a two-level atom's dipole does after it is excited,
+has as its spectrum the Cauchy law in frequency, the Lorentzian, its centre the turning rate and its half-width the
+fading rate. So the Lorentzian is the paint of a phase that turns evenly and fades: it has the stage's form, and is no
+evidence for the stage (R1695). The line's full width at half its height, Γ, and 1/τ, the rate at which the excited
+state empties, are both twice the height γ of the point z, the state emptying as the square of what fades. So they are
+one quantity had two ways: in frequency, by sweeping a probe across the line, and in time, by watching the excited state
+empty. Hence Γτ = 1 (Weisskopf and Wigner 1930). Checked [exact]: the transform of the Cauchy is the phasor to 10⁻⁴⁶,
+the damped phasor's power spectrum the Lorentzian to 10⁻⁶⁰.
 
 On one transition the two measurements were made independently. For the sodium D2 line, Oates, Vogel and Hall (1996)
 measured the natural width by spectroscopy on cold atoms, Γ/2π = 9.802 MHz, equivalent to 16.237(35) ns; Volz and
@@ -608,9 +619,9 @@ the phase's turning; its width and the lifetime are amounts, each needing its ow
 Neither is read from a standpoint; that they agree is the line's own physics, Weisskopf and Wigner's.
 
 The same was then tested on four more transitions, with the prediction fixed before the search [data]. Each pair is a
-width measured in frequency or energy against a lifetime measured in time, and the lifetimes run from 10⁻¹⁷ s to 10⁻⁸ s:
-- **The neutral pion.** Its two-photon width from the Primakoff effect (Larin et al. 2020), over its branching ratio,
-  against its decay length (Atherton et al. 1985): Γτ = 1.076 ± 0.037.
+width in frequency or energy against a lifetime in time, and the lifetimes run from 8 × 10⁻¹⁷ s to 1.6 × 10⁻⁸ s:
+- **The neutral pion.** Its two-photon width, worked out from how readily two photons make one (the Primakoff effect;
+  Larin et al. 2020), over its branching ratio, against its decay length (Atherton et al. 1985): Γτ = 1.076 ± 0.037.
 - **Cadmium's ¹P₁ level.** Its line shape (Hofsäss et al. 2023) against beam-foil (Andersen and Sørensen 1973):
   1.19 ± 0.10.
 - **Krypton's 3d core hole.** Its width, 88 ± 4 meV, against an attosecond pump–probe measurement (Drescher et al.
@@ -618,46 +629,57 @@ width measured in frequency or energy against a lifetime measured in time, and t
 - **Dysprosium's 421 nm level.** Its line shape (Lu, Youn and Lev 2011) against time-resolved fluorescence (Curry,
   Den Hartog and Lawler 1997): 0.964 ± 0.055.
 
-With sodium, χ² is 8.43 on five degrees of freedom (p = 0.13). The pion's 2σ is a tension known in the particle data.
-The width and the lifetime agree across eight orders of magnitude of time, and only the standard each needs differs.
+With sodium, χ² is 8.43 on five degrees of freedom (p = 0.13). The pion's and cadmium's are the two that stand off, by
+about two of their errors each, and the pion's is a tension known in the particle data. The width and the lifetime agree
+across eight orders of magnitude of time, and only the standard each needs differs.
 
-The clock itself is hidden in the same way [exact]. A Brownian walker from height h lands on a line as the Cauchy of
-scale h whatever its diffusion constant D; speed the walk up a hundredfold and every passage time shrinks a hundredfold
-while not one landing moves, and the passage times have no mean to settle on (the median of a batch's mean grows in
-proportion to the batch). Order and ratios are free; durations are amounts, and the only constant joining place to time
-is a speed.
+Where a thing lands says nothing of its clock [exact]. A Brownian walker lands on a line as the Cauchy whose scale is
+the distance it started from the line, whatever its diffusion constant, a length squared over a time. Speed the walk up
+a hundredfold and every passage time shrinks a hundredfold while not one landing moves, and the passage times have no
+mean to settle on (the median of a batch's mean grows in proportion to the batch). Order and ratios are free. Durations
+are amounts, and so is what joins place to time: here the diffusion constant, for light its speed, in §4.1 the pull.
 
 ### 4.4 A resonance's width [data]
 
-**A resonance's width.** A driven resonator answers with two readings at each frequency: how strong (the amplitude) and
-how far behind the drive (the phase). Read as a turn, the line is the phase turning a half turn across it, a quarter turn
-within f₀ ± Γ/2, and the amplitude's peak is what that turn carries (R362). If the line is one pole, the width read from
-the amplitude alone and the width read from the phase alone are one width. On a vibrating wire's 217 channels (Lopez et al.
-2025) they agree within their errors on 96%, the phase turning 91.8° across the half-width; on Rieger, Günzler et al.'s
-superconducting resonators (2023), 94 lines at about 117 points a width, to 2.6% at the median, the turn 91.0°, though
-past their own errors of 0.4% on a quarter of them. On Carter et al.'s resonators (2016) they parted by a quarter, the
+A driven resonator answers with two readings at each frequency: how strong (the amplitude) and how far behind the drive
+(the phase). Read as a turn, the line is the phase turning a half turn across it, a quarter turn within f₀ ± Γ/2, f₀ the
+line's middle and Γ its full width, and the amplitude, with its peak, is the paint on that turn (R362). If the line is
+one pole, the width read from the amplitude alone and the width read from the phase alone are one width; the test asked
+that they agree within three of their errors and 2% more. On a vibrating wire's 217 channels (Lopez et al. 2025) they do
+on 96%, the phase turning 91.8° across the width at half height. On Rieger, Günzler et al.'s superconducting resonators
+(2023), 94 lines at about 117 points a width, they agree to 2.6% at the median, the turn 91.0°, though the errors there
+are 0.4% and a quarter of the lines fail the test. On Carter et al.'s resonators (2017) they parted by a quarter, the
 turn 81°, unmoved over 50 dB of power, until the measuring cable's delay was read off the sweep away from the line (37.4
-ns on every recording) and taken out: then 0.2% and 0.1% on two resonators, 4.5% on the third (sampled at the selection's
-floor), and the turn 89.9°. The instrument adds a turn of its own, steady in frequency; it has to be read and removed
-before the line's turn is judged. **Checked** (PHR; runs 1–2 void by their own conditions, R1, R3, R5, R9 and R13 killed,
-each recorded).
+ns, to within 6% on every recording) and taken out: then 0.2% and 0.1% on two resonators, 4.5% on the third, the most
+coarsely measured (about 30 points a width), and the turn 89.9°. The instrument adds a turn of its own, steady in
+frequency; it has to be read and removed before the line's turn is judged.
+
+What failed is recorded with it. The first two runs could judge no measured line, by their own conditions. On a single
+resonator (Ungerer et al. 2023) the two widths are 7% apart where 5% was allowed, though within 1.2 of their errors. The
+wire's lines were at first fitted by one pole worse than was asked, and a better search put that right. More lines than
+the tenth allowed failed the test on Rieger, Günzler et al.'s resonators, and on Carter's before the delay was taken
+out; after it, the median on Carter's was still 4.0% where 3% was allowed, by the third resonator. And on Rieger,
+Günzler et al.'s the delay read off the line came out negative, so it was no cable's, and with it taken out three
+quarters of the sweeps no longer showed a line. [data: PHR]
 
 ### 4.5 An orbit's clock [data]
 
-**An orbit's clock.** A star round an unseen mass is seen as places on the sky, directions with dates. Kepler's laws
-sort what each gives. On S2's 145 places about Sgr A* (Gillessen et al. 2017, 1992–2016), the mean anomaly read from
-place alone runs straight against the observer's dates, so the clock is in the looks and the period comes out in the
-observer's own years, 16.1 of them. Without the dates the places give the shape, e 0.869 to 0.880 against the paper's
-0.884, but only once the focus is given: an unseen focus freed, undated places leave it to wander, and the dates fix
-it. The looks give the size only as an angle (123 mas against 125.5). The velocities along the line of sight, 44
-amounts in km/s, add what no look has: they choose which of two mirror orientations the star took (χ² 320 against
-17,738), and, against the angle a year, give the distance (8.6 kpc) and with it the size in au and the mass (4.6·10⁶
-suns): within 4% of the paper's distance and of the 4.45·10⁶ its S2 elements imply at that distance, and 8% above the
-4.28·10⁶ it quotes, which is from all its stars together. Every place doubled halves the distance and moves nothing
-else. The amounts leave the shape where the looks put it: a gap of 1–3% to the paper's orbit stays, and it is neither
-the frame nor the missing amount nor the light's travel time across the orbit (a few days, moving the fit by a tenth
-of the gap); the paper's joint fit of several stars is untested. **Checked** (KPL runs 2–6; V1, V2, V4, V5, W2, Y1,
-Y2, Z2 and Z3 killed, the first four by my estimator, each recorded).
+A star round an unseen mass is seen as places on the sky, directions with dates. Kepler's laws sort what each gives. On
+S2's 145 places about Sgr A* (Gillessen et al. 2017, 1992–2016), the mean anomaly read from place alone runs straight
+against the observer's dates, so the clock is in the looks and the period comes out in the observer's own years, 16.1 of
+them. Without the dates the places give the shape, e 0.869 against the paper's 0.884 (0.879 with the dates), but only
+once the focus is given: an unseen focus freed, undated places leave it to wander, and the dates fix it. The looks give
+the size only as an angle (123 mas against 125.5). The velocities along the line of sight, 44 amounts in km/s, add what
+no look has: they choose which of two mirror orientations the star took (χ² 320 against 17,738), and, against the angle
+a year, give the distance (8.6 kpc) and with it the size in au and the mass (4.6·10⁶ suns): within 4% of the paper's
+distance and of the 4.45·10⁶ its S2 elements imply at that distance, and 8% above the 4.28·10⁶ it quotes, which is from
+all its stars together. Every place doubled halves the distance and moves nothing else. The amounts leave the shape
+where the looks put it: a gap of 1–3% to the paper's orbit stays, and it is neither the frame, nor the want of the
+velocities, nor the light's travel time across the orbit (a few days, moving the fit by a tenth of the gap); the paper's
+joint fit of several stars is untested. What failed: the first estimator's shape, angles, period and size, by its own
+fault, which a second put right; one angle of the orbit from undated places, 5.6° off where 5° was allowed; and the four
+predictions that freeing the frame, or adding the velocities, would bring the orbit to the paper's. [data: KPL, runs
+2–6]
 
 ## 5. The moving sky
 
@@ -667,210 +689,218 @@ A moving observer's sky is the clearest place in physics where a map of directio
 inside one formula.
 
 - **Aberration is a map of directions.** In the stereographic chart about the line of motion it is z ↦ z/k, k the
-  Doppler factor: a Möbius map of the celestial sphere (Penrose 1959; Terrell 1959). Directions go to directions, angles
-  between nearby stars are kept, and nothing arriving is consulted.
+  Doppler factor straight ahead: a Möbius map of the celestial sphere (Penrose 1959; Terrell 1959). Directions go to
+  directions, the shapes of small figures of stars are kept though not their sizes, and nothing arriving is consulted.
 - **A uniform sky, seen moving, is the spherical Cauchy**, density D²/4π with D the Doppler factor of each direction
-  (Kato and McCullagh 2020): the Möbius family carries the uniform law within itself. No law on the sky is
-  boost-invariant; boosts carry the uniform one within its family. In the read's half-angle slope t (the dual
+  (Kato and McCullagh 2020): the Möbius family carries the uniform law within itself. No law on the sky is left
+  unchanged by every boost; boosts carry the uniform one within its family. In the read's half-angle slope t (the dual
   hemispherical vantage's tan(θ/2), the stereographic coordinate) a boost is t ↦ t/k, k = e^η; on −ln t (the
   pseudorapidity) a uniform sky lies as ½·sech² and a boost slides it by the rapidity η. So the rapidity is had from
   directions alone: from one look, with the sources taken as uniform in their own frame, the slide of the paint's
   median, inferred under that premise, the stage's median staying at the corner (R1595, R1718); against a look before
-  the boost, the paint's two medians joined. Either way the rapidity is the coordinate of a map between the looks, not
-  a read and not a gap in space. No clock, no frequency, no c.
-- **Doppler shift and beaming weight the paint**, moving no direction. Of the D⁴ by which an isotropic sky brightens
-  ahead, D² is the crowding of directions and D² the paint. To state the shift as a speed needs a rest frequency, an amount.
+  the boost, the paint's two medians joined. Either way the rapidity joins two skies, the second one looked at or put in
+  (§5.3), with no clock, no frequency and no c.
+- **Doppler shift and beaming weight the paint**, moving no direction. Of the D⁴ by which an isotropic sky, all its
+  colours together, brightens ahead, D² is the crowding of directions and D² the paint. To state the shift as a speed
+  needs a rest frequency, an amount.
 - **Two more readings of one sky.** A thermal sky, each direction a blackbody at T₀·D: the hottest over the coldest is
   exactly (1 + β)/(1 − β) = k² at every speed, a ratio; a linear dipole fit reads β = 0.6 as 0.67 (Peebles and Wilkinson
-  1968). Radar: two echo times give the Doppler factor as their ratio, t₂/t₁ = k², and the interval as their product,
-  t₁t₂ = τ² (Bondi 1964). A common rescale of both stamps leaves the ratio and moves the product: one pair of stamps, a
-  ratio unmoved by scaling and an amount in the stamps' unit. The two clocks' counts sort as a corner and a mean: the
-  traveller's τ = √(t₁t₂) is their geometric mean, the corner, and the radar time (t₁ + t₂)/2, the coordinate time, is
-  their arithmetic mean, γτ; the two agree only at rest, and the twins' count T(k + 1/k) ≥ 2T. [exact: CLK]
+  1968). Radar: the times t₁ and t₂ at which a pulse is sent to a traveller and comes back, counted from when the two
+  met, give the Doppler factor as their ratio, t₂/t₁ = k², and the interval as their product, t₁t₂ = τ² (Bondi 1964). A
+  common rescale of both stamps leaves the ratio and moves the product: one pair of stamps, a ratio unmoved by scaling
+  and an amount in the stamps' unit. The two clocks sort as a corner and a mean of the two stamps, which are both on the
+  one that stayed: the geometric mean, the corner, is the traveller's count when the pulse arrives, τ = √(t₁t₂), and the
+  arithmetic mean, (t₁ + t₂)/2 = γτ, is the radar time, the coordinate time. The two agree only at rest, and so the
+  twins: a journey of T out and T back by the traveller's clock is T(k + 1/k) ≥ 2T at home. [exact: CLK]
 
 ### 5.2 The quasar dipole [data]
 
-The boost is inferred from directions alone only for a census taken whatever the brightness, and every real census is cut at
-a flux. With no cut a moving observer's census is D²/4π, and its dipole is 2β plus terms in β³: Ellis and Baldwin's 2
-(1984) is the directions'. Cut at a flux limit, it is D^(2 + x(1 + α)), with x the counts' slope at the limit and α the
-sources' spectral index, both read from the same catalogue: still ratios, with no rest frequency and no distance in them,
-but no longer directions alone. The payload has entered.
+The boost is inferred from directions alone only for a census taken whatever the brightness, and every real census is
+cut at a flux. With no cut a moving observer's census is D²/4π, and its dipole is 2β plus terms in β³: Ellis and
+Baldwin's 2 (1984) is the directions'. Cut at a flux limit, it is D^(2 + x(1 + α)), with x the counts' slope at the
+limit and α the sources' spectral index, both read from the same catalogue: still ratios, with no rest frequency and no
+distance in them, but no longer directions alone. The payload has entered.
 
 On Secrest et al.'s CatWISE quasars (2021) the sort sets the number. Per slice the expected dipole is [2 + x(1 + α)]·β,
 5.3 to 6.6 times β, so the paint carries 60–70% of it. Taken as directions alone, the measured 0.018–0.023 would give a
-speed nearly three times too large. With the payload's part divided out, four slices by brightness give one β,
-(3.31 ± 0.27) × 10⁻³, 2.7 times the speed read from the microwave background, as one motion of the observer should: the
-first test passed in a form that could have failed. Slices by colour give 2.3, 2.8 and 4.6 times it, which no motion of
-the observer can do (p = 2.6 × 10⁻⁴), and the direction lies 21–28° from the background's. So part of the dipole belongs
-to what arrives, or to a selection that depends on colour: the second test failed, and says where. The sort does not
-settle where the dipole comes from. It says which part could be the observer's. The residual of 2.7 times the microwave
-background's speed rests on the catalogue's selection, the flux cut and the spectral indices, and has not been reproduced
-independently: a decomposition, not yet an explanation of the discrepancy.
+speed 2.6 to 3.3 times too large, by the slice. With the payload's part divided out, four slices by brightness give one
+β, (3.31 ± 0.27) × 10⁻³, 2.7 times the speed read from the microwave background, as one motion of the observer should:
+the first test passed in a form that could have failed. The amplitudes are by our own estimator, which on the whole
+sample gives 22% more than Secrest et al. publish; by their recipe the whole sample gives 2.1 times. Slices by colour
+give 2.3, 2.8 and 4.6 times it, which no motion of the observer can do. On the errors fixed before the run the odds of
+that are 2.6 × 10⁻⁴, and the second test failed. Leaving out parts of the sky shows those errors to be about 1.7 times
+too small, and with that the odds are about 0.06: a doubt, and not a finding. The direction lies 21–28° from the
+background's. So part of the dipole may belong to what arrives, or to a selection that depends on colour. The sort does
+not settle where the dipole comes from. It says which part could be the observer's. Others find the same excess in this
+catalogue by another method, 2.7 times (Dam, Lewis and Brewer 2023), and one in radio galaxies, less surely (Secrest et
+al. 2022). Two other samples agree with the background's speed (Darling 2022; Mittal, Oayda and Lewis 2024). What makes
+them differ is open.
 
 ### 5.3 Two boosts joined [exact]
 
 Collinear boosts add their rapidities. Read on the sky the reason is plain: a boost along one axis is, in the
-stereographic chart centred on that axis, a multiplication z ↦ k·z, a slide of ln z by the rapidity, and slides along
+stereographic chart centred on that axis, a multiplication z ↦ z/k, a slide of ln z by the rapidity, and slides along
 one line add. A Möbius map fitted to three stars' apparent directions before and after a boost along n by ζ has trace
-2·cosh(ζ/2): the three directions are the evidence, the map is what they fix, and the rapidity is the map's
-coordinate, inferred from its trace with no frequency and no distance (a coordinate of a map between reads, not itself
-a read). Two boosts along n give ζ₁ + ζ₂, and tanh of it is (β₁ + β₂)/(1 + β₁β₂), the velocity law, the tanh of the
-rapidities' sum.
+2·cosh(ζ/2): the three directions are the evidence, the map is what they fix, and the rapidity is the map's coordinate,
+inferred from its trace with no frequency and no distance. It is a coordinate of a map between reads, with no gap in
+space: not itself a read, nor an extent. The same holds of the turns below and in §5.4. Two boosts along n give ζ₁ + ζ₂,
+and tanh of it is (β₁ + β₂)/(1 + β₁β₂), the velocity law.
 
 Boosts along two axes cannot be one slide. Joined, they leave a turn, the Thomas–Wigner rotation (Thomas 1926; Wigner
-1939). Its angle Ω satisfies tan(Ω/2) = ab·sin φ/(1 + ab·cos φ), a = tanh(ζ₁/2), b = tanh(ζ₂/2), φ the angle between the
-boosts, and it equals the area of the velocity triangle in hyperbolic space. The test here was whether this rotation is
-a reading in the paper's sense, and it is:
+1939). Its angle Θ satisfies tan(Θ/2) = pq·sin φ/(1 + pq·cos φ), p = tanh(ζ₁/2) and q = tanh(ζ₂/2) the half-slopes of
+the two boosts, φ the angle between the boosts, and it equals the area of the velocity triangle in hyperbolic space. The
+test here was whether this rotation can be had from directions alone, and it can:
 
 - **From directions alone.** Twelve pairs of boosts (φ from 30° to 135°, rapidities 0.2 to 3), each applied to seeded
-  stars as photon four-momenta; only three stars' directions given, before and after, on the stereographic
-  chart. The fitted Möbius map predicts every other star's direction to 10⁻⁵⁸, and its polar decomposition's rotation
-  equals the half-rapidity formula to 10⁻⁵⁹, the triangle's area to 10⁻⁵⁸.
+  stars as photon four-momenta; only three stars' directions given, before and after, on the stereographic chart. The
+  fitted Möbius map predicts every other star's direction to 10⁻⁵⁸, and its polar decomposition's rotation equals the
+  formula's to 10⁻⁵⁹, the triangle's area to 10⁻⁵⁸.
 - **The same from any stars.** Five different seeded triples agree to 4 × 10⁻⁵⁸.
 - **Absent from any one boost.** One boost's fitted map has no rotation (below 2 × 10⁻⁵⁹ for nine boosts of three sizes
-  and directions), nor has a collinear pair. The rotation belongs to the joining: a map between the looks, with no gap in space, so not an extent.
-- **The small loop.** A loop of boosts by ε along n₁, n₂, back and back leaves a rotation of ε²·sin φ to leading order;
-  so does the same loop of turns, about the opposite axis: the same leftover of joining, with curvature −1 against +1.
-  At the next order they part. The turn loop's leftover is exactly 4·arcsin(sin²(ε/2)·|sin φ|), so ε²·sin φ·(1 − ε²/12),
-  the correction the same at every angle; the boost loop's is ε²·sin φ·(1 + (1/3 + cos φ/4)·ε²), the correction
-  depending on the angle. Both were predicted before the run and held to 10⁻⁹ at fresh angles.
+  and directions), nor has a collinear pair. The rotation belongs to the joining.
+- **The small loop.** A loop of boosts by ε along n₁, n₂, back and back leaves a boost of the order of ε³ and, that
+  taken out, a rotation of ε²·sin φ to leading order; the same loop of turns leaves as large a rotation about the
+  opposite axis: the same leftover of joining, with curvature −1 against +1. At the next order they part. The turn
+  loop's leftover is exactly 4·arcsin(sin²(ε/2)·|sin φ|), so ε²·sin φ·(1 − ε²/12), the correction the same at every
+  angle; the boost loop's is ε²·sin φ·(1 + (1/3 + cos φ/4)·ε²), the correction depending on the angle. Both were
+  predicted before the run and held to 10⁻⁹ at fresh angles.
 
 What this does not do is derive the Lorentz group from reading and writing. The group enters through one premise: that a
-change of standpoint by motion is conformal on the sky, keeping the angles between nearby stars. By Liouville (1850)
-every conformal map of the sphere is Möbius, and the Möbius group of the sphere is the Lorentz group (Penrose and Rindler
-1984). Given that premise, the rest is classical. That is where the correspondence ends, and it is said here so that it
-is not mistaken for more.
+change of standpoint by motion is conformal on the sky, keeping the shapes of small figures of stars though not their
+sizes. Every one-to-one conformal map of the whole sphere that keeps its handedness is Möbius (classical: the maps of
+the Riemann sphere; Liouville's theorem of 1850 is for three dimensions and more), and those maps are the Lorentz
+group's that keep handedness and the direction of time (Penrose and Rindler 1984). Given that premise, the rest is
+classical. That is where the correspondence ends, and it is said here so that it is not mistaken for more.
 
-The premise can be traded for plainer ones, but not removed (SRB, `../plans/srb-plan.md`, runs 1–2, exact). Assume that a
+The premise can be traded for plainer ones, but not removed (SRB, `plans/srb-plan.md`, runs 1–2, exact). Assume that a
 change of standpoint acts on directions alone, chains of them included; that it is fixed by finitely many numbers; that
 the turns are among the changes; and that a motion carries directions from behind toward ahead, a mirror turning it into
 motion backward. The Galilean aberration fails the first: two of its steps of β = 0.3 are no single step once only
-directions are kept (the best one misses by 0.046 rad), though on velocities, the speed carried, they add exactly. A whole
-family of axial sky flows passes the other three, and only its angle-keeping member closes with the turns into a group of
-finite dimension (6, against 15, 42 and more for the rest). By the classification of finite-dimensional Lie algebras of
-vector fields on a surface (González-López, Kamran and Olver 1992), the algebras containing the turns are so(3), so(3, 1)
-and sl(3, ℝ); the last has no motion. So the four premises give conformality on the sky, and with it the Lorentz group.
-Two of them carry the physics: that what no read can hold makes no difference to what is read (the light postulate stated
-for reads; a moving medium breaks it), and that an extent is a finite list of numbers. Neither follows from reading. It is a
-reconstruction from premises about reads and extents, of the kind Ignatowski (1910) and Frank and Rothe (1911) made from
-the relativity principle.
+directions are kept (the best one misses by 0.046 rad), though on velocities, the speed carried, they add exactly. A
+whole family of axial sky flows passes the other three, and of the four of it tried only the angle-keeping one closes
+with the turns into a group of finite dimension (6; the other three reach 15, then 42, and go on growing). By the
+classification of finite-dimensional Lie algebras of vector fields on a surface (González-López, Kamran and Olver 1992,
+read in Sardón's table, 2015), the algebras containing the turns are, near any place, so(3), so(3, 1) and sl(3, ℝ); the
+last has no motion. So the four premises give conformality near each place on the sky and, joined up over all of it, the
+Lorentz group. Two of them carry the physics. One is the first, which as a fact about the world says that what no read
+can hold makes no difference to what is read (the light postulate stated for reads; a moving medium breaks it). The
+other is the second, that finitely many numbers fix a change of standpoint. Neither follows from reading. It is a
+reconstruction from premises about reads and changes of standpoint, of the kind Ignatowski (1910) and Frank and Rothe
+(1911) made from the relativity principle.
 
 ### 5.4 Loops that come home turned [exact, data]
 
 §5.3's leftover is one case of a wider fact. A read is one standpoint at one moment; reads joined end to end round a loop
 are a joining, and what the joining leaves over when the loop closes depends on where it happens.
 
-- **In the plane, nothing.** Turns of the plane commute, so carrying a direction round any closed loop brings it home
-  unturned. Fifty loops laid flat turned by 0, which was guaranteed: flat transport does not change a direction at all.
-- **On the sphere of directions, the area.** Turns of space do not commute, and a direction carried round a closed loop
-  on the sphere (parallel transport, each step as straight as the sphere allows) comes home turned by the solid angle the
-  loop encloses (Gauss 1828; the Gauss–Bonnet theorem). The transport was integrated as a differential equation at 50
-  digits, and the area worked out separately (by the triangle formula of Van Oosterom and Strackee 1983): twelve circles
-  of latitude agreed to 3 × 10⁻⁵⁰, two hundred random geodesic triangles and quadrilaterals to 10⁻⁴⁹. Essay 13's quarter
-  turns about h, then v, then back about each, coming home turned 90°, are the octant's loop: its area is π/2.
+- **In the plane, nothing.** The plane is flat, so carrying a direction round any closed loop brings it home unturned.
+  Fifty loops laid flat turned by 0, which was guaranteed: flat transport does not change a direction at all.
+- **On the sphere of directions, the area.** The sphere is curved, and a direction carried round a closed loop on the
+  sphere (parallel transport, each step as straight as the sphere allows) comes home turned by the solid angle the loop
+  encloses (Gauss 1828; the Gauss–Bonnet theorem). The transport was integrated as a differential equation at 50 digits,
+  and the area worked out separately (by the triangle formula of Van Oosterom and Strackee 1983): twelve circles of
+  latitude agreed to 3 × 10⁻⁵⁰, two hundred random geodesic triangles and quadrilaterals to 10⁻⁴⁹. A direction carried
+  along an octant's three sides, a quarter turn each, comes home turned 90°, the octant's area being π/2. (Quarter turns
+  about h, then v, then back about each are another loop, §5.3's, and leave 120°.)
 - **In velocity space, minus the area.** Boosts joined round a closed loop of velocities leave the Wigner rotation, and it
   equals minus the loop's hyperbolic area (rapidity space has curvature −1 where the sphere has +1). For two hundred
   loops with rapidities from 0.01 to 3 the two agreed to 1.5 × 10⁻⁴⁷, sign included. §5.3's small-loop coefficients are
   this at the leading order; it holds for large loops too.
-- **No amount enters.** The turn is a direction. On spheres of radius 10⁻³, 7 and 10⁶ it is the same (to 10⁻⁴⁹): the
-  radius cancels against the lengths of the loop, as the scale test asks of a reading. A loop out and back along one line
+- **No amount enters.** The turn has no unit. On spheres of radius 10⁻³, 7 and 10⁶ it is the same (to 10⁻⁴⁹): the radius
+  cancels against the lengths of the loop, as it must under a change of the units. A loop out and back along one line
   encloses nothing and turns nothing (5 × 10⁻⁵¹ on the sphere, 2.5 × 10⁻⁴⁹ in velocity space).
 
-So the leftover of joining is a map, a turn between the first look and the last, and its angle is the area the joined
-reads enclose, with no unit and no clock. Nor does it need π to be stated. Built from rational half-slopes along axes with rational
-components (a turn by its half-slope t, a boost by its half-rapidity a, β = 2a/(1 + a²)), each loop's own map, computed in
-fractions, leaves a leftover whose half-slope squared is a fraction equal to its law: two turns with half-slopes 2 and ¾
-about axes whose cosine is 2/3 leave cos(Θ/2) = 17/25; two boosts of half-rapidity 1/5 and 2/3 leave tan²(Θ/2) = 20/2401
-(HLX, `plans/hlx-plan.md`, nothing killed; the rational forms of rotations and boosts are classical). The angle is the
-name of that half-slope; π enters only where the area is written as an angle. A rate
-of turning is another matter. Foucault's pendulum (1851) turns, against the ground, by 360°·sin φ a sidereal day at
-latitude φ: the area the latitude's circle leaves out of the hemisphere, read per turn of the Earth. The degree a day
-carries the sidereal day in, a clock, so it is an amount. Measured rates were sought before any was read; one site met the
-rules fixed beforehand (a pendulum free of the ellipse's precession, decided from its text): Schumacher and Tarbet (2009)
-at Pittsburgh, −9.69 ± 0.09° an hour, which is 357.6 ± 3.3° a sidereal day over sin φ, 0.74 standard errors from 360°.
-One site is too few to count; the test asked for three. Berry's phase in a coiled fibre (§8.4; Tomita and Chiao 1986),
-the same leftover on the sphere of a light ray's directions, could not be reached as numbers. A qubit's could (Leek et
-al. 2007): a superconducting two-level system whose field direction is taken round cones, the phase left after a spin
-echo read against the cone's solid angle. Read from the paper's figure, 192 points over cones from 0.3 to 2.6 sr, both
-directions and one or one and a half loops, follow twice the solid angle (the echo's two loops) with slope 1.013 ± 0.003;
-the loop that undoes itself leaves no turn but an offset of 0.2 rad. The strength of the field and the length of the
-sequence enter nowhere in the comparison. On a second qubit, an NV centre (Zhang et al. 2014), the phase ran a fifth
-above what the solid angle as stated gives: by the experimenters' own account their circuitry bent the field's path
-(§11, BWL). On a third, a phase qubit whose loop was tomographed apart from the phase (Zhang, Wang et al. 2017), the
-loop ran 6–9% inside the designed cone and the phase 4–8% above the designed solid angle (§8.5, §11, BWL). On light
-whose loop is set by a wave plate on a rotation stage (Ericsson et al. 2005), mixtures of measured purity keep phases
-that follow the prediction on average, one line through 113 points with slope 1.0065 ± 0.0025, but scatter about it
-beyond the errors the figure states (§8.5, §11, BWL). On nuclear spins turned by pulses (Du et al. 2003; Ghosh and Kumar
-2005; Du et al. 2007), mixtures follow the prediction where the purity is varied at a fixed loop, in two experiments on
-wide errors and in the third on its stated ±3°, and on the lunes stand at a quarter turn at the hemisphere for every
-purity; where a cone's tilt is varied at a fixed purity they miss it beyond the errors stated, the quarter turn
-included, in a figure whose two panels are titled each with the other's purity (§8.5, §11, BWL).
+So the leftover of joining is a turn between the first look and the last, and its angle is the area the joined reads
+enclose, with no unit and no clock. Nor does it need π to be stated. Built from rational half-slopes along axes with
+rational components (a turn by its half-slope t, a boost by its own, p, β = 2p/(1 + p²)), each joining's own map,
+computed in fractions, leaves a leftover whose half-slope squared is a fraction equal to its law: the loop of two turns
+with half-slopes 2 and ¾ about axes whose cosine is 2/3, there and back, leaves cos(Θ/2) = 17/25; two boosts of
+half-slopes 1/5 and 2/3, joined along lines whose cosine is 2/3 also, leave tan²(Θ/2) = 20/2401 (HLX,
+`plans/hlx-plan.md`, nothing killed; the rational forms of rotations and boosts are classical). The angle is the name of
+that half-slope; π enters only where the area is written as an angle. A rate of turning is another matter. Foucault's
+pendulum (1851) turns, against the ground, by 360°·sin φ a sidereal day at latitude φ: the area the latitude's circle
+leaves out of the hemisphere, read per turn of the Earth. The degree a day carries the sidereal day in, a clock, so it
+is an amount. Measured rates were sought before any was read; one site met the rules fixed beforehand (a pendulum free
+of the ellipse's precession, decided from its text): Schumacher and Tarbet (2009) at Pittsburgh, −9.69 ± 0.09° an hour,
+which is 357.6 ± 3.3° a sidereal day over sin φ, 0.74 standard errors from 360°. One site is too few to count; the test
+asked for three. Berry's phase in a coiled fibre (§8.5; Tomita and Chiao 1986), the same leftover on the sphere of a
+light ray's directions, was not tested: the paper could not be opened, and no other source gave its measured numbers. A
+qubit's was (Leek et al. 2007): a superconducting two-level system whose field direction is taken round cones, the phase
+left after a spin echo read against the cone's solid angle. Read from the paper's figure, 192 points over cones from 0.3
+to 2.6 sr, both directions and one or one and a half loops, follow the solid angle of all the loops run, the echo's too,
+with slope 1.013, ± 0.003 by their own scatter, the figure's axes being good to about 1%; the loop that undoes itself
+leaves no turn but an offset of 0.2 rad. The strength of the field and the length of the sequence enter nowhere in the
+comparison. Four later runs, on measurements of an NV centre, a phase qubit, light and nuclear spins, hold in part and
+miss in part; they are told in §8.5 and §11 (BWL).
 
-In a spectrum the leftover shows as Thomas's half (Thomas 1926). An electron's frame, carried round its orbit, comes home
-turned, and that precession halves the spin–orbit splitting a magnet alone would give. Hydrogen's 2P₃/₂–2P₁/₂ interval is
-10,949.6 MHz on Dirac's value, which contains the half. The measured interval is 10,969.045 ± 0.015 MHz: the 2S₁/₂–2P₃/₂
-interval, 9,911.200(12) MHz (Hagley and Pipkin 1994), plus the Lamb shift, 1,057.845(9) MHz (Lundeen and Pipkin 1981),
-each read from its paper's abstract. Measured over
-Dirac is 1.0018, the rest QED; measured over the interval without the half is 0.501. This is reported, not counted.
+In a spectrum the leftover shows as Thomas's half (Thomas 1926). An electron's frame, carried round its orbit, comes
+home turned, and that precession halves the spin–orbit splitting a magnet alone would give. Hydrogen's 2P₃/₂–2P₁/₂
+interval is 10,949.6 MHz on Dirac's value for a proton that never moves, which contains the half. The measured interval
+is 10,969.045 ± 0.015 MHz: the 2S₁/₂–2P₃/₂ interval, 9,911.200(12) MHz (Hagley and Pipkin 1994), plus the Lamb shift,
+1,057.845(9) MHz (Lundeen and Pipkin 1981), each read from its paper's abstract. Measured over Dirac is 1.0018, the rest
+the electron's own moment (QED), 0.23%, less 0.05% for the proton's motion; measured over the interval without the half
+is 0.501. This is reported, not counted.
 
-None of it is new physics: Gauss, Thomas, Wigner, Foucault and Berry hold every piece. What the sorting adds is where each
-piece falls. The turn comes from the loop alone; the loop is a joining of reads and the turn it leaves a map between looks; a rate of turning in degrees a day needs a
-clock, an amount carried in.
+None of it is new physics: Gauss, Thomas, Wigner, Foucault and Berry hold every piece. What the sorting adds is where
+each piece falls: the turn is the loop's alone, and an amount comes in only with a rate or an interval.
 
-**A Regge hinge, in half-slopes** (RGH). In two-dimensional Regge calculus a vertex's curvature is its deficit, 2π
-less its triangles' corners. Kept as half-slopes, each corner tan(θ/2) = Area/(s(s − c)) is an exact fraction for a
-Heronian triangle, the hinge composes W = ∏(1 + i·tᵢ), and tan(ε/2) = −B/A, with the pair and a count of quarter turns
-carrying the branch at ε = ±π, where −B/A has no value (the 13–14–15 corners: W = (65/42)·i). A closed surface's
-product of −W̄ over its vertices is a positive rational after 2χ quarter turns: Gauss–Bonnet as a count and a sign (a
-13–14–15 disphenoid, a square double pyramid). On Flamm's paraboloid, the Schwarzschild slice, every deficit is
-negative, equals the arccos form to 50 digits, and over its area converges to K = −r_s/(2r³) at second order, the
-deficit per vertex falling as 1/r. π enters with the angle, the total 4π, Regge's action and the mesh's cos and sin.
-[exact: RGH; nothing killed]
+**A Regge hinge, in half-slopes** (RGH). In two-dimensional Regge calculus a vertex's curvature is its deficit, 2π less
+its triangles' corners. Kept as half-slopes, each corner tan(θ/2) = Area/(s(s − c)), s half the way round the triangle
+and c the side across from the corner, is an exact fraction for a Heronian triangle, the hinge composes W = ∏(1 + i·tᵢ)
+= A + iB, and tan(ε/2) = −B/A, with the pair and a count of quarter turns carrying the branch at ε = ±π, where −B/A has
+no value (the 13–14–15 corners: W = (65/42)·i). A closed surface's product of −W̄ over its vertices is a positive
+rational after 2χ quarter turns: Gauss–Bonnet as a count and a sign (a 13–14–15 disphenoid, a square double pyramid). On
+Flamm's paraboloid, the Schwarzschild slice, every deficit is negative, equals the arccos form to 50 digits, and over
+its area converges to K = −r_s/(2r³) at second order, the deficit per vertex falling as 1/r where the mesh's cells grow
+with r. π enters with the angle, the total 4π, Regge's action and the mesh's cos and sin. [exact: RGH; nothing killed]
 
 In three dimensions (RG3) curvature sits on an edge, and each tetrahedron round it gives one factor (e·e)(a·b) −
-(e·a)(e·b) + i·|e|·det(e, a, b) whose argument is its dihedral angle; the product round the edge and a count of
-quarter turns hold the deficit, its sign and its branch. With rational coordinates the one irrational is the edge's
-own length, shared by every tetrahedron round it, so the hinge is exact in Q(√(e·e)) (a flat star round (1, 1, 2): a
-positive rational after four quarter turns; 42 curved mixes to 10⁻⁵⁰); from lengths alone each tetrahedron brings
-√(36V²), rational exactly when it has rational coordinates, a new root otherwise (five regular tetrahedra: the product
-in Q(√2), deficit 2π − 5·arccos(1/3)). [exact: RG3; nothing killed] Prior work: the dihedral as an atan2 pair and
-Mazonka's solid angle as the argument of one product (2012) are in print; their combination for Regge deficits and a
-π-free Gauss–Bonnet was not found at snippet depth (`plans/rgh-literature.md`).
+(e·a)(e·b) + i·|e|·det(e, a, b), e the edge and a and b the tetrahedron's other two from the same end, whose argument is
+its dihedral angle; the product round the edge and a count of quarter turns hold the deficit, its sign and its branch.
+With rational coordinates the one irrational is the edge's own length, shared by every tetrahedron round it, so the
+hinge is exact in Q(√(e·e)) (a flat star round (1, 1, 2): a positive rational after four quarter turns; 42 curved mixes
+to 10⁻⁵⁰); from lengths alone each tetrahedron brings √(36V²), rational whenever it has rational coordinates, and at
+times when it has none, and else a new root (five regular tetrahedra: the product in Q(√2), deficit 2π − 5·arccos(1/3)).
+[exact: RG3; nothing killed] Prior work: the dihedral as an atan2 pair and Mazonka's solid angle as the argument of one
+product (2012) are in print; their combination for Regge deficits and a π-free Gauss–Bonnet was not found in a search
+that read abstracts and not papers (`plans/rgh-literature.md`).
 
 ### 5.5 A black hole: three things in one number [exact, data]
 
 There is read geometry and write geometry. Read geometry is the observer's: directions from one standpoint, no size,
 unmoved by scaling. Write geometry is a thing's own: a shape with a size, moved by scaling, like the observer's own
-strides and units. An apple's roundness is the apple's; it is what makes it an apple. A black hole's spacetime is the
-hole's, curved by its mass (Einstein 1915), fixed by mass and spin (Kerr), with its horizon at 2GM/c² and the edge of
-its shadow at √27·GM/c² (both for no spin); that is what makes it a black hole. Read geometry is the same for the
-apple, the hole and anything else, and is not changed by what is read. A thing's own geometry decides only which of
-the thing lands in which direction, as turning the apple does; light bent by the hole does the same at a distance, and
-the brightness along each ray is unchanged on the way but for the redshift (Etherington 1933). The event horizon is a
-place, a radius from the mass; the read's horizon is a direction, [0 : 1]. They are not to be run together.
+strides and units; put in a unit it is §2's physical geometry. An apple's roundness is the apple's; it is what makes it
+an apple. A black hole's spacetime is the hole's, curved by its mass (Einstein 1915), fixed by mass and spin (Kerr
+1963), with its horizon at 2GM/c² and the edge of its shadow at √27·GM/c² (both for no spin); that is what makes it a
+black hole. Read geometry is the same for the apple, the hole and anything else, and is not changed by what is read. A
+thing's own geometry decides only which of the thing lands in which direction, as turning the apple does; light bent by
+the hole does the same at a distance, and the brightness along each ray is unchanged on the way but for the redshift
+(Etherington 1933). The event horizon is a place, a radius from the mass; the read's horizon is a direction, [0 : 1].
+They are not to be run together.
 
 So a measured number may carry three things: the observer's geometry, the thing's own geometry, and what the thing sends
-(for the hole, the glowing gas about it). The scale test sorts them as the field already does: an image fixes only
-θ_g = GM/(Dc²), and the mass needs the distance carried in (Event Horizon Telescope Collaboration 2019). On the
-collaboration's public M87* visibilities from 2017 and 2018, predictions committed before each fit:
+(for the hole, the glowing gas about it). The change of the units settles only what is an amount, as the field already
+has it: an image fixes θ_g = GM/(dc²), d the distance, and the mass needs the distance carried in (Event Horizon
+Telescope Collaboration 2019). What parts the other two is another route, below. On the collaboration's public M87*
+visibilities from 2017 and 2018, predictions committed before each fit:
 
 - **The observer's geometry, exactly.** A boost acts on the sky as a Möbius map, turning no part of it and scaling a
-  small source by 1/D. The observer's motion changes a 42 μas ring by at most 0.05 μas. This layer comes off before any
-  physics and is negligible here.
+  small source by one over the Doppler factor. The observer's motion changes a 42 μas ring by at most 0.05 μas. This
+  layer comes off before any physics and is negligible here.
 - **The thing's own geometry against what it sends, in our fits.** Signal strengths with a systematic allowance held the
   2017 ring steady to 2.7% (41.8 μas) but put 2018's 7% larger. Closure quantities alone, in which every station's gain
   cancels, split the 2017 days 42 against 47.5 μas. A ring with more structure fitted better and spread the 2017 days by
   a quarter. The more the emission was allowed to vary, the less the size was fixed: the bright ring is where the gas
   shines, shaped by spacetime, not spacetime alone.
-- **What would part them.** Light that went round the hole once more forms thin subrings whose shape is set by the hole's
-  geometry whatever the gas does (Johnson et al. 2020). That is a route test: the same source, another route. The present
-  array does not resolve the subrings.
+- **What would part them.** Light that went round the hole once more, and more, forms ever thinner subrings that close
+  in on a shape set by the hole's geometry, whatever the gas does (Johnson et al. 2020). It is the same source by
+  another route. The present array does not resolve the subrings.
 
 The collaboration's steady diameter (42 ± 3 μas in 2017, 43.3 μas in 2018; Event Horizon Telescope Collaboration 2024)
-rests on more than the data's closures: amplitude calibration, tested pipelines, and a calibration from simulations
-that turns the ring into θ_g. Nothing here says that result is wrong; our fits only show where the emission's
-assumptions enter. Curved spacetime is the hole's own write geometry, not a rival to read geometry: the observer's layer
-came off exactly, and what stayed tangled was two writes, the hole's spacetime and its gas.
+rests on more than the data's closures: amplitude calibration, tested pipelines, and a calibration from simulations that
+turns the ring into θ_g. Nothing here says that result is wrong; our fits only show where the emission's assumptions
+enter. Curved spacetime is the hole's own write geometry, not a rival to read geometry: the observer's layer came off
+exactly, and what stayed tangled was the hole's spacetime and the light of its gas.
 
 ## 6. Light, and a pull on the same stage
 
@@ -1521,10 +1551,10 @@ the site model read the same way (−4,377). The neighbours move the depth 14% a
 whole site's mass, and naming it the tunnel's made it 49% short. A density needs the cross-section carried in. [data:
 DEN]
 
-*S2's orbit about Sgr A** (Gillessen et al. 2017). The places give the clock in the observer's years and the shape,
-the size only as an angle; the radial velocities, amounts, give the distance and the mass (8.6 kpc, 4.6·10⁶ suns),
-within 4% of the paper's; a gap of 1–3% stays, and it is not the frame, the amounts or the light's travel time. [data:
-KPL]
+*S2's orbit about Sgr A** (Gillessen et al. 2017). The places give the clock in the observer's years and the shape, the
+size only as an angle; the radial velocities, amounts, give the distance and the mass (8.6 kpc, 4.6·10⁶ suns), the
+distance within 4% of the paper's and the mass 8% above it (§4.5); a gap of 1–3% stays, and it is not the frame, the
+amounts or the light's travel time. [data: KPL]
 
 ### 6.5 The same share elsewhere, and where it breaks [exact, data]
 
@@ -1990,19 +2020,19 @@ photons in a coiled fibre (Tomita and Chiao 1986) and neutrons in a turning fiel
 sort it: scaling, and changing what is carried, each move only the dynamical phase. The half is the doubled angle
 (the DHV's account): the state at θ has its point at 2θ, so a loop counted on the sphere of states is counted twice.
 
-A loop crosses many of a spin's rings, so it takes both of a state's numbers; on a cone its size is one (R1839). Round
-a cone, the leftover per full turn is a full turn times v² = s²/(1 + s²), s the half-slope of the field's tilt (BWL,
+A loop crosses many of a spin's rings, so it takes both of a state's numbers; on a cone its size is one (R1839). Round a
+cone, the leftover per full turn is a full turn times v² = s²/(1 + s²), s the half-slope of the field's tilt (BWL,
 R1567). That v² is the share of an even spread of complex states inside the loop's cap (Archimedes; PFL) and, for the
-state carried on the cone, measured along the cone's axis, the Born weight of the opposite outcome. The tilt is a
-ratio the experimenters set, a drive's strength over its detuning, so no amount enters. Tested as such, on Leek et
-al.'s qubit (§5) it holds at 1%. A mixture of purity r gives a fringe holding both states' phases, each weighted by
-its click share (Sjöqvist et al. 2000; the reading restates this and changes nothing), so at the hemisphere the phase
-is a quarter turn at every purity and the visibility, over its value with the loop empty, is r: the visibility was met
-on light in all 16 series within 3 errors (Ericsson et al. 2005), and both on nuclear spins from purity 0.13 to 1 (Du
-et al. 2003; Ghosh and Kumar 2005). Elsewhere it failed or was not decided: killed on an NV centre and, point by
-point, on light and on spins whose cone's tilt varied, and passed on a loop tomographed apart from its phase only on
-wide errors. That the loop's leftover and the click share are one number is not shown. The runs, the kills and their
-causes are in §11, "A loop's leftover". [data: BWL, HOL; the share a reading]
+state carried on the cone, measured along the cone's axis, the Born weight of the opposite outcome. The tilt is a ratio
+the experimenters set, a drive's strength over its detuning, so no amount enters. Tested as such, on Leek et al.'s qubit
+(§5) it holds at 1%. A mixture of purity r gives a fringe holding both states' phases, each weighted by its click share
+(Sjöqvist et al. 2000; the reading restates this and changes nothing), so where the loop encloses a quarter of the
+sphere the phase is a quarter turn at every purity and the visibility, over its value with the loop empty, is r: the
+visibility was met on light in all 16 series within 3 errors (Ericsson et al. 2005), and both on nuclear spins from
+purity 0.13 to 1 (Du et al. 2003; Ghosh and Kumar 2005). Elsewhere it failed or was not decided: killed on an NV centre
+and, point by point, on light and on spins whose cone's tilt varied, and passed on a loop tomographed apart from its
+phase only on wide errors. That the loop's leftover and the click share are one number is not shown. The runs, the kills
+and their causes are in §11, "A loop's leftover". [data: BWL, HOL; the share a reading]
 
 ### 8.6 Faraday rotation [data]
 
@@ -2442,8 +2472,9 @@ Predictions are written before the runs, so some fail. The ones that teach most:
   carried by animals. The fat tail there is a mixture over wind speeds, as the literature reads it: amounts, not a
   turn. So a Cauchy-like law shows an evenly turning play only where the turn can be named apart from the law's shape,
   and a fat tail alone is no evidence of one.
-- **The quasar dipole's colours** (§5.2). The colour slices disagree and the direction is 21–28° off: part of the dipole
-  is not the observer's motion. One estimator of mine missed the published amplitude by 22%.
+- **The quasar dipole's colours** (§5.2). The colour slices disagree, by the errors fixed beforehand and much less
+  surely by wider ones, and the direction is 21–28° off: part of the dipole may not be the observer's motion. One
+  estimator of mine missed the published amplitude by 22%.
 - **Star counts.** The disc was predicted to flatten counts toward the poles more than in the plane; both give 1.23. On
   Gaia within 100 pc all four predictions failed: a quality cut on the astrometry removes more near stars than far ones
   and steepened the counts, and a fifth of the G and K colours within 50 pc are white dwarfs. Colour alone is not a kind,
@@ -2464,52 +2495,52 @@ Predictions are written before the runs, so some fail. The ones that teach most:
   45°, A_w·tan φ median 1.155). The paper's own prediction for its finite-strength measurement runs above the bare
   weak value by the same amount: the predictions were set against the wrong curve. The bare reading is the weak limit,
   which this experiment does not reach; the measurement's strength sets the numbers, and the reading cannot supply it.
-- **A loop's leftover** (BWL, R1567–R1570). The phase a spin keeps per full turn round a cone was
-  predicted to be a full turn times v², the share at the half-slope of the field's tilt (§8.5), the tilt the ratio of
-  two frequencies the experimenters set. On Zhang et al.'s NV centre (2014), 100 points read exactly from the arXiv
-  source's vector figure with its own error bars, the phase runs a fifth above it (slope 1.204 ± 0.003; χ² 16,148 on
-  100): killed. The authors give the cause: their microwave circuitry bent the field's path from the stated loop; a
-  simulation of the measured faults with no free parameter shows the same deviation, and one fitted Rabi frequency
-  brings the data onto the prediction. A fitted tilt is not a test: the run says only that the phase is not the share
-  at the tilt as stated, and the reading cannot supply the loop the spin went round. Leek et al.'s qubit (§5) is the
-  one experiment where the share holds as stated, at 1%; a transmon's (Berger et al. 2013) could not be counted, its
-  figure not fixing which multiple of the solid angle it plots. A second run took a phase qubit whose loop was itself
-  tomographed through the turn (Zhang, Wang et al. 2017), read exactly from the arXiv source's vector figures, so the
-  phase could be set against the measured loop's share, the carried state's click share along the cone's axis. The loop
-  as run was 6% and 9% smaller in share than designed, a kill against the design. The phase came within 0.7 and 1.5
-  errors of the measured share, a pass only because the errors registered, half a tick of the figure's axis, are two to
-  five times the data's own scatter; on that scatter the phase sits 12–15% above the measured share (3.3 errors at one
-  tilt's point, 9 and 15 on the line through every pair) and 4–8% above the designed one. The measured loop's offset is
-  there from the turn's first third, not a drift that grows with decay, and the paper gives no error for its tomography.
-  So the loop's leftover and the click share are not shown to be one number: the registered test passes, and the data's
-  scatter parts them, the phase following the designed loop more closely than the measured one. A third run took light,
-  whose loop is set by a half-wave plate on a stage good to 0.01° and whose phases carry stated errors (Ericsson et al.
-  2005): circular polarizations carried round a lune, mixtures of a purity measured apart, and the fringe predicted as
-  the click shares' pair (Sjöqvist et al. 2000; §8.5). Read exactly from the arXiv source's vector figure, 225 points
-  with their bars and the theory bands for the purity, both predictions are killed: the phases give χ² 194 on 113 and
-  the visibilities 167 on 112. The authors' own reduced χ² for the photons, 0.94 to 1.36, is smaller than the 1.07 to
-  3.10 per point their figure gives here, and how theirs was weighted is not stated; the figure's axes and its 60 theory
-  curves read back to the formula. What holds: one line through all 113 phases has slope 1.0065 ± 0.0025 and
-  intercept −0.18° ± 0.15°, and at the hemisphere the visibility over its value with the loop empty is the measured
+- **A loop's leftover** (BWL, R1567–R1570). The phase a spin keeps per full turn round a cone was predicted to be a full
+  turn times v², the share at the half-slope of the field's tilt (§8.5), the tilt the ratio of two frequencies the
+  experimenters set. On Zhang et al.'s NV centre (2014), 100 points read exactly from the arXiv source's vector figure
+  with its own error bars, the phase runs a fifth above it (slope 1.204 ± 0.003; χ² 16,148 on 100): killed. The authors
+  give the cause: their microwave circuitry bent the field's path from the stated loop; a simulation of the measured
+  faults with no free parameter shows the same deviation, and one fitted Rabi frequency brings the data onto the
+  prediction. A fitted tilt is not a test: the run says only that the phase is not the share at the tilt as stated, and
+  the reading cannot supply the loop the spin went round. Leek et al.'s qubit (§5) is the one experiment where the share
+  holds as stated, at 1%; a transmon's (Berger et al. 2013) could not be counted, its figure not fixing which multiple
+  of the solid angle it plots. A second run took a phase qubit whose loop was itself tomographed through the turn
+  (Zhang, Wang et al. 2017), read exactly from the arXiv source's vector figures, so the phase could be set against the
+  measured loop's share, the carried state's click share along the cone's axis. The loop as run was 6% and 9% smaller in
+  share than designed, a kill against the design. The phase came within 0.7 and 1.5 errors of the measured share, a pass
+  only because the errors registered, half a tick of the figure's axis, are two to five times the data's own scatter; on
+  that scatter the phase sits 12–15% above the measured share (3.3 errors at one tilt's point, 9 and 15 on the line
+  through every pair) and 4–8% above the designed one. The measured loop's offset is there from the turn's first third,
+  not a drift that grows with decay, and the paper gives no error for its tomography. So the loop's leftover and the
+  click share are not shown to be one number: the registered test passes, and the data's scatter parts them, the phase
+  following the designed loop more closely than the measured one. A third run took light, whose loop is set by a
+  half-wave plate on a stage good to 0.01° and whose phases carry stated errors (Ericsson et al. 2005): circular
+  polarizations carried round a lune, mixtures of a purity measured apart, and the fringe predicted as the click shares'
+  pair (Sjöqvist et al. 2000; §8.5). Read exactly from the arXiv source's vector figure, 225 points with their bars and
+  the theory bands for the purity, both predictions are killed: the phases give χ² 194 on 113 and the visibilities 167
+  on 112. The authors' own reduced χ² for the photons, 0.94 to 1.36, is smaller than the 1.07 to 3.10 per point their
+  figure gives here, and how theirs was weighted is not stated; the figure's axes and its 60 theory curves read back to
+  the formula. What holds: one line through all 113 phases has slope 1.0065 ± 0.0025 and intercept −0.18° ± 0.15°, and
+  where the loop encloses a quarter of the sphere the visibility over its value with the loop empty is the measured
   purity for all 16 series within 3 errors, the click shares' difference met twice. The misses sit where the phase moves
-  fastest with the stage (small purity near the hemisphere, where one laser point lies 7 errors from the quarter turn no
-  purity can move) and in the quartz visibilities. Whether the stated errors are too small or the loop as run parted
+  fastest with the stage (small purity near that same quarter, where one laser point lies 7 errors from the quarter turn
+  no purity can move) and in the quartz visibilities. Whether the stated errors are too small or the loop as run parted
   from the lune, the figure cannot say. A fourth run took the same pair to nuclear spins turned by radio-frequency
   pulses (Du et al. 2003; Ghosh and Kumar 2005; Du et al. 2007), read exactly from the arXiv sources' vector figures,
   with two tests added: the pair on the loop that each series' own pure point measures, which parts a loop as run from
-  the pair, and the quarter turn at the hemisphere, which no purity moves. On the first two experiments' lunes, on
-  errors of half a tick of the figures' axes, about four times the phases' scatter about the pair, the phases (54) pass
-  on the loop as set and on each series' pure point, and the visibilities (27) on the loop as set; twelve phases at the
-  hemisphere stand at a quarter turn within 1.9° for every purity from 0.13 to 1, and the visibility there is the purity
-  within those errors. The third sets its phase factors as a cone's and states its errors, ±3°. There the phase against
-  the purity at two tilts passes, on the loop as set and on its pure point; the phase against the tilt at two purities
-  fails (χ² 387 on 52), and one of its points, −107.8° at the quarter turn, 5.9 errors from it, fails the hemisphere's
-  test. Those two panels are titled each with the other's purity, as their own curves and the four settings the figure
-  measures twice both show; exchanged, the misses come down to two points 6 errors off, where the phase moves fastest
-  with the tilt, and a tilt 2° to 4° past the setting would carry the pair to them. No pure point stands at those tilts,
-  so whether the loop as run or the pair misses there, the figure cannot say. Put to run 3's figure (its data seen
-  before), the pair on each column's own pure point brings its two phase panels with a pure series to χ² 36.0 on 35 and
-  39.5 on 40, the second 92.6 on the loop as set.
+  the pair, and the quarter turn of a loop round a quarter of the sphere, which no purity moves. On the first two
+  experiments' lunes, on errors of half a tick of the figures' axes, about four times the phases' scatter about the
+  pair, the phases (54) pass on the loop as set and on each series' pure point, and the visibilities (27) on the loop as
+  set; twelve phases of such a loop stand at a quarter turn within 1.9° for every purity from 0.13 to 1, and the
+  visibility there is the purity within those errors. The third sets its phase factors as a cone's and states its
+  errors, ±3°. There the phase against the purity at two tilts passes, on the loop as set and on its pure point; the
+  phase against the tilt at two purities fails (χ² 387 on 52), and one of its points, −107.8° at the quarter turn, 5.9
+  errors from it, fails that quarter turn's test. Those two panels are titled each with the other's purity, as their own
+  curves and the four settings the figure measures twice both show; exchanged, the misses come down to two points 6
+  errors off, where the phase moves fastest with the tilt, and a tilt 2° to 4° past the setting would carry the pair to
+  them. No pure point stands at those tilts, so whether the loop as run or the pair misses there, the figure cannot say.
+  Put to run 3's figure (its data seen before), the pair on each column's own pure point brings its two phase panels
+  with a pure series to χ² 36.0 on 35 and 39.5 on 40, the second 92.6 on the loop as set.
 - **One bit after a jump** (BTL). The 1-bit loop was predicted faster than the log filter after jumps under two decades,
   slower past them, with recovery times from its full step alone. It is never faster at the matched error: 78 and 92
   cycles at one decade against the filter's 77 and 68. The full step holds only far from the target; near it the mean
@@ -3735,11 +3766,15 @@ written before it was run and its runs recorded as they came out, the killed one
   heights, `plans/grh-plan.md`, `runs/grh/`.
 - §4: motion from reads and special relativity in shares, `plans/mot-plan.md`, `runs/mot/`; E² = (pc)² + (mc²)²,
   `plans/emc-plan.md`, `runs/emc/`; time and the standpoint, `plans/tim-plan.md`, `runs/tim/`; the clock (the heat
-  trail, Bondi's two clocks, an orbit's own clock), `plans/clk-plan.md`, `runs/clk/`.
+  trail, Bondi's two clocks, an orbit's own clock), `plans/clk-plan.md`, `runs/clk/`; three kinds of composition,
+  `plans/pyk-plan.md`, `runs/pyk/`; a resonance's width, `plans/phr-plan.md`, `runs/phr/`; a star's orbit,
+  `plans/kpl-plan.md`, `runs/kpl/`.
 - §5: the moving sky, `plans/sra-plan.md`, `plans/srr-plan.md`, `runs/sra/`, `runs/srr/`; the quasar dipole,
-  `plans/ebd-plan.md`, `runs/ebd/`; two boosts joined, `plans/twg-plan.md`, `runs/twg/`; loops that come home turned, `plans/hol-plan.md`,
-  `runs/hol/`; a Regge hinge in half-slopes, `plans/rgh-plan.md`, `runs/rgh/`, in tetrahedra `plans/rg3-plan.md`,
-  `runs/rg3/`, prior work `plans/rgh-literature.md`; a black hole's three layers, `plans/eho-plan.md`, `runs/eho/`, from `plans/discussion-note.md` item 21.
+  `plans/ebd-plan.md`, `runs/ebd/`; two boosts joined, `plans/twg-plan.md`, `runs/twg/`; the Lorentz group from plainer
+  premises, `plans/srb-plan.md`, `runs/srb/`; loops that come home turned, `plans/hol-plan.md`, `runs/hol/`, their
+  leftovers in fractions, `plans/hlx-plan.md`, `runs/hlx/`; a Regge hinge in half-slopes, `plans/rgh-plan.md`,
+  `runs/rgh/`, in tetrahedra `plans/rg3-plan.md`, `runs/rg3/`, prior work `plans/rgh-literature.md`; a black hole's
+  three layers, `plans/eho-plan.md`, `runs/eho/`, from `plans/discussion-note.md` item 21.
 - §6: the inverse square, `plans/isr-plan.md`, `runs/isr/`; the near field, `plans/nrf-plan.md`; the sphere and the
   screen from one pick, `plans/sci-plan.md`, `runs/sci/`, `thumb-sphere.html`; light and number on the stars,
   `plans/mag-plan.md`, `plans/cnt-plan.md`, `plans/gcn-plan.md`; gravity on the stage, `plans/grv-plan.md`,
@@ -3762,7 +3797,7 @@ written before it was run and its runs recorded as they came out, the killed one
   `plans/qsl-plan.md`, `runs/qsl/`; the corner of the Bell settings, `plans/tsr-plan.md`, `runs/tsr/`,
   `plans/tsh-plan.md`, `runs/tsh/`; entanglement as the heat per ratio, `plans/enh-plan.md`, `runs/enh/`; weak values,
   `plans/wvd-plan.md`, `runs/wvd/`; the plane's two laws, `plans/pfl-plan.md`, `runs/pfl/`; Berry's phase as the share,
-  `plans/bwl-plan.md`, `runs/bwl/`; a resonance's width, `plans/phr-plan.md`; Faraday rotation, `plans/frd-plan.md`.
+  `plans/bwl-plan.md`, `runs/bwl/`; Faraday rotation, `plans/frd-plan.md`.
 - §12.3 and §13: the chord in space, `plans/oct-plan.md`, `runs/oct/`.
 - §9: LIGO, `plans/lgo-plan.md`, `runs/lgo/`; which even weight a measured ratio carries, `plans/fwd-plan.md`, `runs/fwd/`; h and v in a tide and in the pole, `plans/kdt-plan.md`, `plans/kdt2-plan.md`, `runs/kdt/`; buckets and one turn seen twice, `plans/bkt-plan.md`, `runs/bkt/`; a read in bits, `plans/bit-plan.md`, `runs/bit/`; one bit a cycle in a loop,
   `plans/btl-plan.md`, `runs/btl/`; K slots a cycle, `plans/btl2-plan.md`, `runs/btl2/`; a gear in the write, `plans/btl3-plan.md`, `runs/btl3/`; the fairer race, `plans/btl4-plan.md`, `runs/btl4/`; K and memory matched, `plans/btl5-plan.md`, `runs/btl5/`. The bit's own cycle: `plans/cbu-plan.md`, `runs/cbu/`; uniqueness and the tie, `plans/cbu2-plan.md`, `runs/cbu2/`; the corner's turn and the reader's depth, `plans/cbu3-plan.md`, `runs/cbu3/`; the next read and the last write, `plans/cbu4-plan.md`, `runs/cbu4/`; bytes and the arithmetic of slopes, `plans/cbu5-plan.md`, `runs/cbu5/`; the number system's shape and what needs a root, `plans/cbu6-plan.md`, `runs/cbu6/`; a word on the plane, `plans/cbu7-plan.md`, `runs/cbu7/`; the Cauchy as a number system, `plans/cns-plan.md`, `runs/cns/`.
@@ -3866,6 +3901,10 @@ Review* 4, 345–376.
 Bullock, J. M., Mallada González, L., Tamme, R., Götzenberger, L., White, S. M., Pärtel, M. and Hooftman, D. A. P.
 (2017). A synthesis of empirical plant dispersal kernels. *Journal of Ecology* 105(1), 6–19.
 
+Carter, F. W., Khaire, T. S., Novosad, V. and Chang, C. L. (2017). scraps: an open-source Python-based analysis package
+for analyzing and plotting superconducting resonator data. *IEEE Transactions on Applied Superconductivity* 27(4). Data
+(2016): Zenodo 10.5281/zenodo.61575.
+
 Chin, W., Jung, P. and Markowsky, G. (2019). A note on invariance of the Cauchy and related distributions. arXiv:1908.04006.
 
 CMS Collaboration (2015). Pseudorapidity distribution of charged hadrons in proton–proton collisions at √s = 13 TeV.
@@ -3888,10 +3927,17 @@ Cook, J. D. (2018). Anatomy of a posit number. Blog post, johndcook.com, 11 Apri
 
 Curry, J. J., Den Hartog, E. A. and Lawler, J. E. (1997). Radiative lifetimes of Dy I and Dy II. *Journal of the Optical Society of America B* 14, 2788.
 
+Dam, L., Lewis, G. F. and Brewer, B. J. (2023). Testing the cosmological principle with CatWISE quasars: a Bayesian
+analysis of the number-count dipole. *Monthly Notices of the Royal Astronomical Society* 525, 231–245. (The abstract
+only.)
+
 Dampney, C. N. G. (1969). The equivalent source technique. *Geophysics* 34(1), 39–53. (The abstract only.)
 
 Damour, T. and Deruelle, N. (1985). General relativistic celestial mechanics of binary systems. I. The post-Newtonian
 motion. *Annales de l'Institut Henri Poincaré, Physique théorique* 43, 107–132.
+
+Darling, J. (2022). The universe is brighter in the direction of our motion: galaxy counts and fluxes are consistent
+with the CMB dipole. *Astrophysical Journal Letters* 931, L14. (The abstract only.)
 
 Darwin, C. G. (1920). The dynamical motions of charged particles. *Philosophical Magazine* 39, 537–551.
 
@@ -3983,6 +4029,9 @@ using NMR. arXiv:quant-ph/0509139.
 
 Gill, R. D. (2023). Optimal statistical analyses of Bell experiments. *AppliedMath* 3(2), 446–460; arXiv:2209.00702.
 
+Gillessen, S., Plewa, P. M., Eisenhauer, F. et al. (2017). An update on monitoring stellar orbits in the Galactic
+Center. *Astrophysical Journal* 837, 30.
+
 Gisin, N. (2021). Indeterminism in physics and intuitionistic mathematics. *Synthese* 199, 13345–13371. (Not
 opened.)
 
@@ -4012,6 +4061,9 @@ Hora, R. B. and Buehler, R. J. (1966). Fiducial theory and invariant estimation.
 Statistics* 37, 643–656. (Not opened.)
 
 Jeffreys, H. (1946). An invariant form for the prior probability in estimation problems. *Proceedings of the Royal Society A* 186, 453–461.
+
+Kerr, R. P. (1963). Gravitational field of a spinning mass as an example of algebraically special metrics. *Physical
+Review Letters* 11, 237–238.
 
 Klebanov, L. B. (2016). No stable distributions in finance, please! arXiv:1601.00566. (Not opened.)
 
@@ -4129,6 +4181,9 @@ Liouville, J. (1850). Extension au cas des trois dimensions de la question du tr
 
 Lloyd, S. and Pagels, H. (1988). Complexity as thermodynamic depth. *Annals of Physics* 188, 186–213.
 
+Lopez et al. (2025). Performance study of the vibrating wire technique to determine longitudinal magnetic field profile
+using scans to high wire harmonic. Data: Zenodo 10.5281/zenodo.15485044.
+
 Lu, M., Youn, S. H. and Lev, B. L. (2011). Spectroscopy of a narrow-line laser-cooling transition in atomic dysprosium. *Physical Review A* 83, 012510.
 
 Lundeen, S. R. and Pipkin, F. M. (1981). Measurement of the Lamb shift in hydrogen, n = 2. *Physical Review Letters* 46,
@@ -4154,9 +4209,14 @@ Mikkola, S. and Tanikawa, K. (1999). Explicit symplectic algorithms for time-tra
 
 Misner, C. W., Thorne, K. S. and Wheeler, J. A. (1973). *Gravitation*. Freeman, San Francisco.
 
+Mittal, V., Oayda, O. T. and Lewis, G. F. (2024). The cosmic dipole in the Quaia sample of quasars: a Bayesian analysis.
+*Monthly Notices of the Royal Astronomical Society* 527, 8497–8510. (The abstract only.)
+
 Möbius, A. F. (1827). *Der barycentrische Calcul*. Leipzig: J. A. Barth.
 
 Nagel, T. (1986). *The View from Nowhere*. Oxford University Press, New York.
+
+Niven, I. (1956). *Irrational Numbers.* Carus Mathematical Monographs 11. Mathematical Association of America.
 
 Nordström, G. (1913). Zur Theorie der Gravitation vom Standpunkt des Relativitätsprinzips. *Annalen der Physik* 42, 533–554.
 
@@ -4204,6 +4264,9 @@ Regge, T. (1961). General relativity without coordinates. *Il Nuovo Cimento* 19,
 Reveliotis, A., Tsakalides, P. and Angelopoulos, A. (2015). Scalar quantization of alpha stable distributed random
 variables. (Read as its abstract gives it.)
 
+Rieger, D., Günzler, S., Spiecker, M., Nambisan, A., Wernsdorfer, W. and Pop, I. M. (2023). Fano interference in
+microwave resonator measurements. arXiv:2209.03036. Data: Zenodo 10.5281/zenodo.7767046.
+
 Robb, A. A. (1911). *Optical Geometry of Motion: A New View of the Theory of Relativity*. Cambridge: W. Heffer.
 
 Rodrigues, O. (1840). Des lois géométriques qui régissent les déplacements d'un système solide dans l'espace. *Journal de
@@ -4211,6 +4274,9 @@ Mathématiques Pures et Appliquées* 5, 380–440.
 
 Rutherford, E. (1911). The scattering of α and β particles by matter and the structure of the atom. *Philosophical
 Magazine* Series 6, 21, 669–688.
+
+Sardón, C. (2015). *Lie systems, Lie symmetries and reciprocal transformations.* PhD thesis. arXiv:1508.00726. (The
+table of its Appendix 1.)
 
 Schaub, H. and Junkins, J. L. (2009). *Analytical Mechanics of Space Systems*, 2nd ed. Reston: AIAA.
 
@@ -4223,6 +4289,9 @@ perception. *Biological Cybernetics* 25, 181–194.
 
 Secrest, N. J. et al. (2021). A test of the cosmological principle with quasars. *Astrophysical Journal Letters* 908,
 L51.
+
+Secrest, N., von Hausegger, S., Rameez, M., Mohayaee, R. and Sarkar, S. (2022). A challenge to the standard cosmological
+model. *Astrophysical Journal Letters* 937, L31. (The abstract only.)
 
 Sedgwick, H. A. (1973). *The Visible Horizon: A Potential Source of Visual Information for the Perception of Size and Distance.* Doctoral dissertation, Cornell University.
 
@@ -4273,6 +4342,9 @@ Tully, R. B. et al. (2023). Cosmicflows-4. *Astrophysical Journal* 944, 94.
 Turyshev, S. G. and Toth, V. T. (2010). The puzzle of the flyby anomaly. *Space Science Reviews* 148, 169–174.
 
 Umeno, K. (1998). Exactly solvable chaos and addition theorems of elliptic functions. arXiv:chao-dyn/9704007, v3.
+
+Ungerer, J. H. et al. (2023). Performance of high impedance resonators in dirty dielectric environments. Data: Zenodo
+10.5281/zenodo.7602079.
 
 Varićak, V. (1910). Anwendung der Lobatschefskijschen Geometrie in der Relativtheorie. *Physikalische Zeitschrift* 11, 93–96.
 
