@@ -1,0 +1,9 @@
+A. how much, and no more: of 20000 moves, 20000 leave all a and all b where they are, so no other place can be home
+B. places alike, and no more: of 20000 ways to stand, 20000 have another with as much of a and of b
+C. 2 members: 1500 of 1500 moves keep how much there is of the one place at the other
+C. 3 members: 1500 of 1500 moves keep how much there is of the one place at the other
+C. 4 members: 1500 of 1500 moves keep how much there is of the one place at the other
+C. 5 members: 1500 of 1500 moves keep how much there is of the one place at the other
+D. three members: of 3000, 3000 keep the places of the straight read, 3000 move the place off it; two such, one after
+   the other, turn about p in 3000
+E. fractions: of 1600 ways a : b, home can be carried to 38, those whose norm is a square
