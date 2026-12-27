@@ -1992,3 +1992,8 @@ correct section 5"; R1899; `plans/growing-body.md`). §15a has a last passage, "
 two questions" no longer says that what does the weighing of a record in the world was not found, and "An answer that
 leans" says that a step that shrinks as one over the act needs no count kept. New claim C5.83 and two references. No
 premise is moved.*
+
+*27 December 2026, and after that: two small repairs from the re-reading (Tom: "yes"). §4 "Reads are synthesized into
+writes" said that by the pivot moved each new read is laid at the nexus of the half kept; it is taken from the middle
+of what the kept places leave so far (R1836), since a kept half's ends do not lie across from each other. In §13 a
+line no longer begins with a bar, which a page can show as a table. No claim is changed.*

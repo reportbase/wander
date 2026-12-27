@@ -16,7 +16,7 @@ is used is in `papers/reads-and-writes-state.md`; the claims, by kind and check,
 | 316–504 | 1. Relation a and relation b | 20 | 52 |
 | 505–1323 | 2. The weight on a relation space | 51 | 65 |
 | 1324–1780 | 3. The read | 31 | 72 |
-| 1781–2210 | 4. Things are writes | 32 | 62 |
+| 1781–2210 | 4. Things are writes | 32 | 63 |
 | 2211–3333 | 5. The cycle | 109 | 122 |
 | 3334–3491 | 5a. A mechanism | 12 | 21 |
 | 3492–3725 | 6. The two vantages | 16 | 60 |
@@ -196,7 +196,7 @@ Each bold head, and each italic head under it, with what it cites and, in bracke
 - 1807: What the reads do not hold — `plans/what-is-a-write.md`
 - 1820: Making a write passes something on; it makes nothing new — R1748, R1749 — `plans/kick.md` — [C4.2]
 - 1832: A write can be kept in part — R1750 — `plans/record-in-part.md` — [C4.3]
-- 1841: Reads are synthesized into writes — R1332, R1664, R1821, R1831 — `runs/rtm/rtm.py` — [C4.4, C4.26]
+- 1841: Reads are synthesized into writes — R1332, R1664, R1821, R1831, R1836 — `runs/rtm/rtm.py` — [C4.4, C4.26]
 - 1852: Three kinds of synthesis — R1667, R1814, R1821 — [C4.42]
 - 1857: Parallax compares pointers — R1708 — `runs/rtm/rtm3.py` — [C4.5, C4.27]
 - 1867: Strengths are told against each other — R1654, R1709 — [C4.6]
@@ -1057,7 +1057,7 @@ read again.
 - R1833: 2827 (5, What a kept place saves); 6019 (15a, A home that is drawn); 6906 (Closing, Open questions)
 - R1834: 201 (The model on one page, Used in saying the four, and not derived from th); 220 (The model on one page, To explore it, drop one thing); 3092 (5, What a row takes); 3269 (5, From the single vantage); 3736 (6a, What the composition allows of K)
 - R1835: 6048 (15a, A ridge); 6906 (Closing, Open questions)
-- R1836: 115 (The model on one page, Put in for the write); 220 (The model on one page, To explore it, drop one thing); 2279 (5, What each needs); 2330 (5, One rule for the step); 2586 (5, The floor is home's and not K's); 5635 (15, A swing read so); 6176 (15a, Coming back, the step halves,); 6906 (Closing, Open questions)
+- R1836: 115 (The model on one page, Put in for the write); 220 (The model on one page, To explore it, drop one thing); 1841 (4, Reads are synthesized into writes); 2279 (5, What each needs); 2330 (5, One rule for the step); 2586 (5, The floor is home's and not K's); 5635 (15, A swing read so); 6176 (15a, Coming back, the step halves,); 6906 (Closing, Open questions)
 - R1837: 49 (The model on one page, Put in for the read); 220 (The model on one page, To explore it, drop one thing); 833 (2, One number)
 - R1838: 72 (The model on one page, What follows for the read)
 - R1839: 205 (The model on one page, In the paper's words); 220 (The model on one page, To explore it, drop one thing); 415 (1, a and b in different stuff); 833 (2, One number); 2242 (5, A bit and its relation space imply each other); 4830 (13, Spin: the stage and the play); 4839 (13, Many rings); 5386 (15, Off that ring)
