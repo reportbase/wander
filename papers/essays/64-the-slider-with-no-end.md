@@ -94,8 +94,8 @@ to put a number to it is something done afterwards by whoever has the record and
   the typed number falls in. Either way the keeping is brought from outside. The first page of *Reads and Writes* says
   that something in the world keeps one place of the K at each read, and what does that in general is open (R1835). For a
   thing that holds still one case has been found since, a stiff layer of rock that breaks at its middle, and each piece at
-  its own middle after, by a law of its own (R1849). For a thing that moves none has been found.
-  The page works because that part was done for it. It cannot help with it.
+  its own middle after, by a law of its own (R1849). It does all of the write's rule (R1895). For a thing that moves
+  nothing has been found that does all of it. The page works because that part was done for it. It cannot help with it.
 - *That the world goes this way.* It shows that the rules can be followed and come out where they should. The 1,220
   amounts that came back right are a check of the page.
 - *That it is new.* Search by halves is old. So is a scale that crowds the far end. Posits, a way for computers to hold

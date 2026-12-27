@@ -10644,6 +10644,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1895** (27 Dec 2026; Tom, of the wording offered: "Repair and record both"). **For a thing that holds still,
+  something in the world does all of the write's rule: a layer that breaks at its middle. The piece is the place kept,
+  home goes to its middle, and the next places are just as wide as that step, act after act, until the pieces are too
+  short to break. For a thing that moves nothing was found that does all of it. A grain of dust keeps one of two at
+  every arrival, by an answer that only leans. A home held in one of a row of like hollows goes on by one when the
+  thing has gone a place, sharply, with K held and no beat. Neither has places that narrow with home's step.** Changes
+  the last clause of R1849 and of R1865, and "nothing found does both" in R1855. Found when §15a was read cold
+  (`plans/section-15a-cold.md`, T1). R1849 took the layer as a case of the keeping alone, and the clause that the next
+  places are no wider than home's step came after it (R1862); held against that clause by exact fractions, a thousand
+  grains and twelve acts each, the layer meets it at every act, the widths being just the step. The hollows are the
+  case of the other rule, with no beat (R1862), and tell the thing no closer than a place. The layer's law stays its
+  own, two lengths of one stuff are no relation space (R1688), and nothing is said of whether the world is made of
+  cycles (R1745). The searches behind it are thin. No premise moves. No new number (R1698).
 - **R1894** (27 Dec 2026; Tom: "Seems to me that a relation space is uniform, no preferred place on it. Shv gives it a
   preferred place, the nexus. In dhv, the nexus is nothing special", then "Add it to the paper", then "Record the ruling
   on the nexus"). **The relation space is uniform, with no place preferred. The single vantage gives it a preferred
@@ -10938,7 +10951,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   on between. Never say that a falling body reads or writes. How closely it follows is computed.** Refines R1861,
   whose "nothing was found that has all the parts" was of eight searches before. Corrects R1859's account: far out the
   contacts are off by the third root of the spread and not the fourth. `plans/two-parts.md`,
-  `runs/two-parts/check.py`. No new number (R1698).
+  `runs/two-parts/check.py`. No new number (R1698). (What is still not found is reworded by R1895.)
 - **R1864** (25 Dec 2026; Tom, asked whether to run SWB as a one-time exception to R1698: "stop the no run rule.
   proceed.    why was that rule started"). **Runs on the read–write cycle no longer wait for a claim with a number of its
   own.** R1698 had stopped them on 19 December, on Claude's recommendation in the third stock-take: eleven codes had been
@@ -11007,15 +11020,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   badly. So the last step suits a thing that holds still, and the mean of many one that moves. That is computed.
   Ripples in sand follow the water's strokes so, over many and not the last, though the strokes are not home's.**
   Beside R1854, whose rule by the last step stands on the first page. On R1853, R1855. `plans/ripples.md`.
-- **R1855** (25 Dec 2026; Tom, of the wording offered: "Record and add it"). **A place as wide as a step is met in
-  the world, though not the whole rule. Sand under waves lies in ripples whose width is a fixed part of the water's
-  stroke, about two thirds, whatever the stroke, over a wide range, and a stroke made smaller cuts each hollow in
-  two. They follow many strokes and not the last. But the stroke is the wave's, and not a step of home's to the
-  place kept, so it is not a cycle. Two rough faces of broken rock have a pattern as wide as they have slipped.
-  Nothing was found that does both. Never say that anything in the world finds its K so.** It answers in part what
-  R1854 left open, and finds the same gap R1849 and R1852 did, each half met and not the two together.
-  `plans/step-wide.md`. ("The water's stroke" was "the water's last stroke" until later the same day; a new crest
-  took some 700 strokes to come up in one tank, Nienhuis and others 2014. Tom: "Record and correct".)
+- **R1855** (25 Dec 2026; Tom, of the wording offered: "Record and add it"). **A place as wide as a step is met in the
+  world, though not the whole rule. Sand under waves lies in ripples whose width is a fixed part of the water's
+  stroke, about two thirds, whatever the stroke, over a wide range, and a stroke made smaller cuts each hollow in two.
+  They follow many strokes and not the last. But the stroke is the wave's, and not a step of home's to the place kept,
+  so it is not a cycle. Two rough faces of broken rock have a pattern as wide as they have slipped. Nothing was found
+  that does both. Never say that anything in the world finds its K so.** ("Nothing was found that does both" is of a
+  thing that moves, by R1895.) It answers in part what R1854 left open, and finds the same gap R1849 and R1852 did,
+  each half met and not the two together. `plans/step-wide.md`. ("The water's stroke" was "the water's last stroke"
+  until later the same day; a new crest took some 700 strokes to come up in one tank, Nienhuis and others 2014. Tom:
+  "Record and correct".)
 - **R1854** (25 Dec 2026; Tom, of the wording offered: "yes, record the ruling and put it on the first page"). **The
   write can find K from home's last step. Make each next read's places as wide as that step. For a thing that holds
   still K then doubles at every read, and the quantization loss goes to 0. For a thing that moves, the move sets the
@@ -11065,10 +11079,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   farthest from both. A stiff layer of rock, drawn out by softer rock, is one. It breaks at its middle, and each piece
   at its own middle after. Any grain of it is then in one piece for certain, the break keeps that, and the next home
   is that piece's middle, so the steps halve with nothing else kept. It runs out at a length too short to break. It is
-  the cycle's keeping on the layer's own law, and not the read's. For a thing that moves none is found.** Answers for
-  a thing that holds still what R1833, R1835 and R1846 left open; beside R1848, by which sharpness is wanted only
-  there. The place of new cracks is the plain account's (Price, Kelly and Tyson); reading it as a cycle was not
-  searched for. `plans/halving-world.md`, `runs/halving-world/check.py`. No new number (R1698).
+  the cycle's keeping on the layer's own law, and not the read's. For a thing that moves none is found.** (The last
+  clause changed by R1895.) Answers for a thing that holds still what R1833, R1835 and R1846 left open; beside R1848,
+  by which sharpness is wanted only there. The place of new cracks is the plain account's (Price, Kelly and Tyson);
+  reading it as a cycle was not searched for. `plans/halving-world.md`, `runs/halving-world/check.py`. No new number
+  (R1698).
 - **R1848** (25 Dec 2026; Tom, of the wording offered: "yes", to recording it and putting it on the first page). **The
   paper needs no sharp read. An answer may lean, the place a thing stands in being kept more often and not always. The
   K places, the even weight, the nexus and all that follows for the read say nothing of how sharply a place is kept,
@@ -14351,6 +14366,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **R1895 recorded, and §15a's 30 repairs made** (27 Dec 2026; Tom: "Repair and record both";
+  `plans/section-15a-cold.md`). *Reads and Writes* §15a now opens with "What was found, and what was not", R1895's
+  words. Fourteen figures or statements have their condition: on a round top the ridge goes right three times in four
+  and once in four, a block's far parts are out by 0.51, a steady thing gets nothing for a longer reach, three of the
+  four rings pass through one place, and the space that shrinks by turns is named as the Mixmaster and goes twice
+  round the other way. The later rulings R1862 and R1893 are brought in, "The stretch in the world" and "What a record
+  is told from" go to the section's end, and eleven references are added. C5.25, C5.29, C5.37, C5.40, C5.44, C5.51,
+  C5.63, C5.78 and C5.79 changed, C5.80 new; both rules files, with R1835's, R1854's, R1862's and R1871's rules put
+  right; essays 64 to 66. No premise moves.
 - **Section 15a read cold** (27 Dec 2026; Tom: "Read section 15a cold"; `plans/section-15a-cold.md`,
   `runs/section-15a-cold/check.py`; no ruling). *Reads and Writes* §15a, with the five passages that came into it from
   §5, read by two readers apart and its citations looked up by a third. One wording is drafted for Tom, on R1849,

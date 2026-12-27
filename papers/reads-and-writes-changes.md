@@ -1920,3 +1920,17 @@ says each thing once. Pointers to "A part that is not fixed" go to it. Claims C5
 C5.65 that went with their passages. One bound is said more exactly: by the half with K made the nearest whole number
 home's steps are within 2⅔ of the moves, not twice, and 2.1 is met (`runs/any-part/nearest.py`; C5.50). No ruling is
 recorded, and no premise is changed.*
+
+*27 December 2026, and after that: §15a read cold, its 30 repairs made, and R1895 recorded (Tom: "Read section 15a
+cold", then "Repair and record both"; `plans/section-15a-cold.md`). The section opens with what was found in the world
+and what was not: for a thing that holds still a layer that breaks at its middle does all of the write's rule, and for
+one that moves nothing found does, though a grain of dust and a home in a row of like hollows each keep one place at
+every act. §5's "What the next read is" and "K from home's last step", the first page's table and the Closing's open
+question say the same. Put right: the ridge goes right three times in four and once in four, on a round top; a wait
+makes up for a weaker push only on flat ground; where a home that is drawn stands tells log₂ 2K bits at most; a block's
+far parts are out by 0.51; a steady thing gets nothing for a longer reach; three of the four rings pass through one
+place; the wall's figures are for a thing within a quarter of its reach; neither paper says what moved the ice's crest;
+and the space that shrinks by turns is the Mixmaster, twice round the other way. The ripples are asked for places no
+wider than the step (R1862). "The stretch in the world" and "What a record is told from" stand at the section's end.
+Eleven references are added, and three that pointed to §1 point to §14. Claims C5.25, C5.29, C5.37, C5.40, C5.44, C5.51,
+C5.63, C5.78 and C5.79 are changed and C5.80 is new. No premise is moved.*
