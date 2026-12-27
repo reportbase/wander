@@ -5,7 +5,7 @@ neither gives the other: amounts alone have ends no other place can be carried t
 Together they give one number to a pair, places alike at every K, what lies across, which weight, and how reads cross, the
 reads by a short argument with half turns in place of Salzmann's theorem. Outside it stay that there is no gap, how many
 members there can be, and that a read has a finite K. A swap, shorter to say than the first page and asking for more; no
-premise saved. A wording is offered, no ruling; the paper is unchanged.
+premise saved. R1916 (27 Dec 2026), in §2, "One sentence for most of it", C2.50.
 
 *`plans/lean-loss.md`, `runs/lean-loss/check.py` (27 Dec 2026, Tom, asked whether to work out how much a leaning read
 misses in all: "yes, work out how much a leaning read misses"):* two parts, the quantization loss and the lean's own,

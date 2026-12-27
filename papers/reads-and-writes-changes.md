@@ -2169,6 +2169,12 @@ harmonic coordinates used, and not a sum "at the moment rather than on arrival".
 directions at the least and spin 2 by twelve, of which the tetrahedron's and the icosahedron's are the fewest and not
 the only ones. No premise is moved.*
 
+*27 December 2026, and after that: one sentence for most of what is put in for the read (Tom, asked whether to record
+the one sentence as a ruling and add it to section 2: "yes, record the ruling and add it to section 2"; R1916;
+`plans/one-sentence.md`). §2 has a new passage, "One sentence for most of it", after "Why a third should be possible".
+New claim C2.50, new check `runs/one-sentence/check.py`, and Helmholtz 1868 and Lie 1890, which §2 already named, in
+the references. The first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
