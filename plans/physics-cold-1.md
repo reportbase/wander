@@ -16,6 +16,29 @@ not ahead. The paper's first test, "scale the world", is not the test it names, 
 through as if it were no amount. And a reader meets 107 lines of the paper's own history before the abstract, part of
 it since ruled otherwise.
 
+## What was done
+
+27 December 2026 (Tom, asked whether to make the 47 repairs and record both wordings: "yes, make the repairs and
+record both wordings"). T1 is ruled as R1901 and T2 as R1902. The 47 repairs are made as listed below, with these
+differences.
+
+- T1: "How it is kept" and the rest stand as drafted. The history, 105 lines, is the last part of
+  `papers/reads-and-writes-changes.md`, word for word, and that file's opening says which part a new note goes in.
+- T2: §1.2 has the draft, with the two sentences on Buckingham's groups (row 23) set inside it. §1.1 says that
+  *scaling* in its table is a change of the units.
+- Row 12: "hardly", with the ripple's size at one spacing and at two, since a ripple under half a percent is still
+  something.
+- Row 23, the rest frequency: §1.3 now says that two bridges give no amount by themselves, a rest frequency, which gives
+  a share of light's speed, and a baseline left in its own length, which gives an extent.
+- Row 26: said in full in §1.3, and in §2, §13.2 and §13.4 as "the 1 declared a length (V = H)". The two lines of
+  §13.1 that say "declares them equal" wait for that part's reading, with the rest that is listed as seen on the way.
+- Row 42: the sentence was made to be followed, and points to §2 and §6.4.1.
+- Row 47: the abstract keeps a short form of each, and §1.3 or §2 has the full one.
+
+Checked: every repair was found at its one place in the text; nothing after §3 changed but the lines named in rows 26
+and 40; the history moved is the same to the letter; `runs/physics-cold/first.py`, whose figures the repairs use, was
+not changed. Not checked: the cited papers were not opened again, and `npm test` was not run.
+
 ## For Tom to settle (2)
 
 **T1. The front matter** (5 to 111). Before the abstract stand 107 lines, 1,905 words, longer than the abstract itself

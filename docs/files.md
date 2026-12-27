@@ -795,6 +795,18 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*The physics paper's opening and §1 to §3 repaired, R1901 and R1902 (27 Dec 2026, Tom, asked whether to make the 47
+repairs and record both wordings: "yes, make the repairs and record both wordings").*
+`papers/reads-and-writes-physics.md`: before the abstract stand three paragraphs, what is new, letters and words, and
+how the paper is kept, with the prediction's standing said there; its history is the last part of
+`papers/reads-and-writes-changes.md`, and a new note on the physics paper goes at the end of that part, one on *Reads
+and Writes* above it. §1.2's first test is "Change the units", each base unit by a factor of its own, and "scaling" in
+that paper means that; making the world larger is another change wherever a law has an amount in it. §1.3 has the full
+account of what the DHV declares, that the 1 is a length, and §2 those of the read, the total, what is a relation space
+and what an extent is; elsewhere they are pointed to. "Code and data" has CDW, CHN, CRC, FRM, FWD, GRH, HYP, RLL, RUT,
+RWC and VGT. What was done otherwise than listed is in `plans/physics-cold-1.md`, "What was done". The rest of the
+paper, from §4, is still to be read.
+
 *`plans/physics-cold-1.md`, `runs/physics-cold/first.py` (27 Dec 2026, Tom: "yes, read the physics paper cold"): the
 opening of *Reads and Writes in Physics* and its §1 to §3 (lines 1 to 590), read by a Claude new to it and by the one
 that keeps the paper; the rest is to follow a part at a time, a page each. The paper not changed. Two points for Tom,
