@@ -1,0 +1,48 @@
+1. Brezno: the depth from the width (FCL run 11), and its errors
+  P1: 18.89 +- 2.33 m against 16.25: +16.2%, +1.13 errors; chi2/dof 1.79, errors made as wide as the scatter 3.11 m, +0.85 of them; mass 78 t/m, depth and mass tied 0.93
+  P2: 13.64 +- 1.81 m against 17.25: -21.0%, -2.00 errors; chi2/dof 1.24, errors made as wide as the scatter 2.01 m, -1.80 of them; mass 49 t/m, depth and mass tied 0.90
+  the two depths 5.3 m apart, 1.8 joint errors, over one tunnel whose own depth there differs by 1.0 m
+2. Brezno: the mass from the total (OCD), and where the depth comes from
+  P1: the area as it stands 36 t/m; share kept 0.502 at the built depth, 0.598 roof, 0.420 floor; mass 71 with the built depth, 81 with the depth of its own width
+  P2: the area as it stands 29 t/m; share kept 0.477 at the built depth, 0.570 roof, 0.399 floor; mass 61 with the built depth, 51 with the depth of its own width
+  missing mass worked out from the size, the lining and the clay, OCD's own range, 1950 to 2170: 1950 to 2170 kg/m3, 75 to 97 t/m
+  missing mass worked out from the size, the lining and the clay, logged in the borehole: 1716 to 1716 kg/m3, 61 to 68 t/m
+  missing mass worked out from the size, the lining and the clay, soil laboratory, by water content: 1856 to 1856 kg/m3, 70 to 77 t/m
+  missing mass worked out from the size, the lining and the clay, rock laboratory, by weighing: 2170 to 2170 kg/m3, 89 to 97 t/m
+  71.4 and 60.9 against the low end 75.2: -5%, -19%
+3. Birmingham: the depth from the gradient (FCL runs 13 and 14)
+  lower sensor to axis 1.639 +- 0.388 m against 2.0: -18%, -0.93 errors; chi2 23.8 on 13; errors as wide as the scatter 0.52 m
+  from the ground 1.14 against 1.5: -24%; half-distance of the crossings 2.08 m, about +0.40
+  the constant fitted +116 +- 9 E: the crossings are of the curve less that. The values as given run -22 to 167 E, told from the station at 0
+  mass -3778 +- 1433 kg/m; depth and mass tied -0.939
+  the depth held at 2.0 (DEN has mass -343 +- 670 and chi2 75.5): mass -5132 +- 676 kg/m, place +0.40, chi2 24.94; -3.44 errors from -7454
+  DEN's own start, one only: place +0.29 m, mass -343, chi2 75.53
+  the mass held at -7454 and all else free: depth 2.38, chi2 28.24, up 4.49: 2.1 errors, not 2.6; 1.6 with errors as wide as the scatter
+  the plans' box in its place, its mass alone free: 0.70 +- 0.09 of the plans', -5248 kg/m, chi2 25.5; at the plans' mass 35.7
+  the article's tunnel, 2 m by 2 m inside with 0.2 m walls (2300 against soil at 1800): -6320 kg/m; DEN's lined figure -4077 puts the wall inside the void; the data +1.8 errors from the first
+  the authors' density with the tunnel's size and the ground put in, -1.80 +- 0.15 g/cm3: -7454 +- 621 kg/m
+4. What the 46% is made of
+  height at the foot, A/(D1 D2): site -113.7 E, tunnel alone -163.1 E, ratio 0.697; D1 D2 ratio 0.780; mass ratio 0.544
+  half-distance of the crossings, sqrt(D1 D2): 2.267 against 2.566, ratio 0.883
+  depth moved -14%, 0.76 of the data's errors
+5. Does a neighbour leave the width alone? One rod at depth 1, another beside it, the sum fitted as one rod and a constant
+  neighbour of 1 of its mass, 0.0 to the side, 3 deep: depth +26%, mass +56%, height +24%
+  neighbour of 0.3 of its mass, 1.0 to the side, 1 deep: depth +20%, mass +41%, height +18%
+  neighbour of 0.3 of its mass, 1.5 to the side, 1 deep: depth +36%, mass +47%, height +9%
+  neighbour of 0.3 of its mass, 3.0 to the side, 1 deep: depth +13%, mass +5%, height -7%
+  neighbour of -0.3 of its mass, 3.0 to the side, 1 deep: depth -3%, mass +3%, height +6%
+  neighbour of 1 of its mass, 6.0 to the side, 1 deep: depth -33%, mass -43%, height -14%
+  neighbour of 0.1 of its mass, 0.0 to the side, 0.3 deep: depth -17%, mass +3%, height +25%
+  neighbour of 100 of its mass, 0.0 to the side, 30 deep: depth +16%, mass +24%, height +7%
+  Birmingham, the tunnel alone: all the mass there -7454 kg/m, read as one rod -8008, depth 2.11
+  Birmingham, with the two walls, 600 kg/m3 over the soil: all the mass there -3805 kg/m, read as one rod -8550, depth 2.17
+6. S2's mass in suns needs no G: a cubed over P squared, in the Sun-Earth distance and years
+  4.612e+06 suns; at 125.5 mas, 8320 pc, 16.0 yr: 4.447e+06; distance +3.7%, mass +3.6% and +7.8%
+  e, places and dates: 0.8796 against 0.8839, -0.5%
+  size, mas: 123.2 against 125.5, -1.8%
+  period: 16.08 against 16.0, +0.5%
+  e, all: 0.8798 against 0.8839, -0.5%
+  size, all: 122.88 against 125.5, -2.1%
+7. Medford's cave, the counter-case (FCL run 11): 7.1 +- 1.6 ft against 24 ft: 0.30 of it
+8. Inside a shell: the chord and Gauss
+  the two ends of 1,000 chords, difference of the slants 7e-16

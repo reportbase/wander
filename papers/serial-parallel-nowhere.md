@@ -14628,6 +14628,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The physics paper read cold, its §6.4.4** (27 Dec 2026; Tom, asked whether to read it next: "yes, read section
+  6.4.4 cold"; `plans/physics-cold-7.md`, `runs/physics-cold/seventh.py`; no ruling). *Reads and Writes in Physics*
+  §6.4.4, lines 1650 to 1684, checked sentence by sentence by a Claude that had not seen the work and by me: 27
+  repairs. The figures come out as the runs have them, all but one, a rounding (1.1 of an error, not 1.2). What is
+  wrong is what is said of them. A curve's width is not "unmoved by the neighbours": they move the depth as well as
+  the mass, and a wording refining R1315 is offered for Tom. A rod's curve fitted over 8 m of line does not hold
+  "the whole site's mass". The clay at Březno was measured three ways, and the density its authors take for the nearest
+  makes 61 to 68 t/m, which is what OCD's 71 and 61 come to, where the paper sets them against 75 to 97. The
+  predictions there were written after the values were seen, and over the one other site tried, Medford Cave, the rule
+  gives 7 ft for 24; the paper says neither. The tunnel at Birmingham has a wall that the 7,450 kg/m leaves out. DEN's
+  line with the depth held at 2.0 m (−343 ± 670 kg/m) came of a stuck search; it is −5,130 ± 680, and no verdict moves.
+  Nothing in the paper is changed yet. No premise moves; no new number.
 - **The physics paper's §6.4.3 repaired** (27 Dec 2026; Tom, asked whether to make the repairs and record the wording:
   "yes, make the 50 repairs and record the ruling"; `plans/physics-cold-6.md`, "What was done"; R1917). *Reads and
   Writes in Physics*, all fifty; the section is written anew. The pull at a place and Gauss's total are two sums. ACT's
