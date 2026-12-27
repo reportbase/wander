@@ -1204,14 +1204,15 @@ pendulum swinging 90 degrees each way. By its rate it goes toward the cube, meet
 equal places over the cubic swing too, in which its time falls unevenly, as paint may. So the swings say nothing for or
 against mixture in the read; they show that the other premises do not bring it with them (`runs/swing-third/check.py`).
 
-**Why these things are worth putting in.** The passages above ask what the things put in give. The six from here to
-"One function, two uses" ask why they are put in, a reason for each and the sentence the reasons have in common. They
-start from one thing held and not shown, which is that sentence (R1918). The first page gets back from what it puts in
-that a and b have no size and that no place is preferred, and there they are results. Here they are where the reasons
-begin. So the reasons say why what is put in is worth holding, and are no derivation of it. Taken for one they would
-go round: the one number uses reads at every K, the K places come by a theorem that has one number to a read in it
-already, and so each would rest on the other. Of all six: each is a reason and no proof, no premise is saved, and each
-is argued, with its exact parts in the script named, and was not searched for.
+**Why these things are worth putting in.** The passages above ask what the things put in give. The seven from here to
+"One function, two uses" ask why they are put in, a reason for each but that there is no fourth member, and the
+sentence the reasons have in common. They start from one thing held and not shown, which is that sentence (R1918). The
+first page gets back from what it puts in that a and b have no size and that no place is preferred, and there they are
+results. Here they are where the reasons begin. So the reasons say why what is put in is worth holding, and are no
+derivation of it. Taken for one they would go round: the one number uses reads at every K, the K places come by a
+theorem that has one number to a read in it already, and so each would rest on the other. Of all seven: each is a
+reason and no proof, no premise is saved, and each is argued, with its exact parts in the script named, and was not
+searched for.
 
 *One sentence for most of it* (R1916, R1918). *How a, b and c stand is how much there is of each to the others, with
 nothing added, and any way they can stand can be home.* "With nothing added" means here that nothing else is needed to
@@ -1280,11 +1281,34 @@ change places without meeting (classical: Eilenberg 1941). There they can. Two b
 one to how much is in the other is one number too. What tells a relation from them is that the K steps end at what
 lies across and come home (§3).
 
-*Without a gap* has no reason here. The fractions alone have a home, a nexus and more and less, but no place half way
-from home to the nexus, which takes the root of 2. So the K places fill some gaps. They never fill all, since the
-places of every K can be counted off in a row and the whole cannot (classical: Cantor). It stays put in, and in the
-read's words it says that every endless row of kept places, each within the last, closes on a place
-(`plans/why-one-number.md`, `runs/why-one-number/check.py`).
+*Why there should be no gap* (R1921). Because the relation space is every way a, b and c can stand (R1684). The
+fractions alone have a home, a nexus and more and less, but no place half way from home to the nexus, which takes the
+root of 2. That is a gap: reads close on it as on any place, by an endless row of kept places, each within the last,
+and nothing stands there. No read rules that way to stand out, and nothing of a, b or c says it is missing. Something
+besides them would have to say which ways are left out. Two ways that no read tells apart are one (above), and this is
+the other half: a way that no read rules out is one. So a way to stand is what reads could tell of it, no less and no
+more.
+
+What is missing can be put in, and nothing is upset. With K places at every K, an endless row of the moves that take
+home to a place has moves in it that close on one, which keeps how much there is of every place at every other as they
+do. So a place put in can be home too. After that nothing more can be put in, since a further way would have to be
+told from those there by some read. In standard words the relation space is then complete, as Hilbert's axiom of
+completeness has it (1900).
+
+No read can show whether there is a gap: the fractions leave every record that the whole does, however many reads are
+kept, and the Cauchy's shares come out by them alone (exact). It gives no fourth member. A fourth is something else
+for a, b and c to stand with, and no way for the three to stand. The K places by themselves give less. They fill some
+gaps and never all, since the places of every K can be counted off in a row and the whole cannot (classical: Cantor).
+
+A second reason, from the weight, stops just short. Say of endless rows too that slots which together weigh less than
+the whole do not hold the whole. Then the places cannot be counted off: shut the first in a slot of a quarter of the
+whole, the next in an eighth, and on, and all are held by slots that weigh a half. Nor can a pair's ring have gaps in
+any way that a rule lays out. Its steps would weigh nothing (classical: Steinhaus 1920), and a ring with gaps whose
+steps cannot be weighed at all takes the axiom of choice to have (classical: Solovay 1970).
+
+What is held, and not shown, is that "can stand" means "is ruled out by no read". One may hold instead that a way
+nobody could finish telling is no way, and no read is against it. So it is a swap for the clause
+(`plans/why-no-gap.md`, `runs/why-no-gap/check.py`).
 
 *Why any two places should have a read between them* (R1907). Because how b and c stand does not hang on how much of a
 there is. Take home at a. A place is one way a, b and c stand, so every other place has one b : c. That is only which
@@ -7655,6 +7679,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Hermite, C. (1848). Note de M. Hermite. *Journal de Mathématiques Pures et Appliquées* 13, 15.
 - Hooley, C. (1967). On Artin's conjecture. *Journal für die reine und angewandte Mathematik* 225, 209–220.
 - Hopf, H. (1935). Über die Drehung der Tangenten und Sehnen ebener Kurven. *Compositio Mathematica* 2, 50–62.
+- Hilbert, D. (1900). Über den Zahlbegriff. *Jahresbericht der Deutschen Mathematiker-Vereinigung* 8, 180–184. (Not
+  opened.)
 - Hölder, O. (1889). Ueber einen Mittelwerthssatz. *Göttinger Nachrichten*, 38–47.
 - Huisman, S. G., van der Veen, R. C. A., Sun, C. and Lohse, D. (2014). Multiple states in highly turbulent
   Taylor–Couette flow. *Nature Communications* 5, 3820. (Opened as arXiv 1604.04410.)
@@ -7822,11 +7848,15 @@ order, the map from the records and the checklist of what must survive are in `p
 - Sinai, Ya. G. (1970). Dynamical systems with elastic reflections. *Russian Mathematical Surveys* 25(2), 137–189.
   (Abstract only.)
 - Snellius, W. (1617). *Eratosthenes Batavus.* Leiden.
+- Solovay, R. M. (1970). A model of set-theory in which every set of reals is Lebesgue measurable. *Annals of
+  Mathematics* 92(1), 1–56. (Not opened.)
 - Srama, R. and others (2011). The cosmic dust analyser onboard Cassini: ten years of discoveries. *CEAS Space Journal*
   2, 3–16. arXiv:1802.04772. (As a search gave it.)
 - Srinivasan, M. V., Zhang, S. W., Chahl, J. S., Barth, E. and Venkatesh, S. (2000). How honeybees make grazing
   landings on flat surfaces. *Biological Cybernetics* 83(3), 171–183.
 - Staudt, K. G. C. von (1847). *Geometrie der Lage.* Nürnberg: Bauer und Raspe.
+- Steinhaus, H. (1920). Sur les distances des points dans les ensembles de mesure positive. *Fundamenta Mathematicae*
+  1, 93–104. (Not opened.)
 - Stevens, S. S. (1946). On the theory of scales of measurement. *Science* 103(2684), 677–680.
 - Stolfi, J. (1991). *Oriented Projective Geometry: A Framework for Geometric Computations.* Academic Press.
 - Størmer, C. (1897). Sur l'application de la théorie des nombres entiers complexes à la solution en nombres rationnels

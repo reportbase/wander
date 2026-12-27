@@ -91,4 +91,5 @@ So two things put in for the read are left with no reason: that there is no gap,
 added. How much is told by more, less or level, and that needs no size. So the ways to stand on one side of home are
 in a row, and two that no read tells apart are one. Where two numbers are needed, as for quantum amplitudes, one of
 them, the phase, changes how the two stand and not how much there is of either. It is a reason and no proof, and no
-premise is saved. That there is no gap has no reason yet: K places fill some gaps and never all. Argued.*
+premise is saved. That there is no gap has no reason yet: K places fill some gaps and never all. Argued.* (A reason
+came later the same day: R1921, `plans/why-no-gap.md`.)
