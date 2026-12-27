@@ -232,11 +232,17 @@ is worked out, and what is open. The open cells are where to push.
 
 ## Opening
 
-Think of a swing. At the top it is all height and no rate; through the middle it is all rate and no height; in between
-it is some of each. Neither can be had without the other, since the rate is the rate at which that same height
-changes, and they are not two lots of one stuff. Every way the two can stand, from all height to all rate, is what
-this paper calls a relation space. How large the swing is does not enter, where its pull grows in proportion to its
-height, as it nearly does in a small one (§2).
+Two things, a and b, neither to be had without the other. The **relation space** is every way they can stand, from all of
+a and none of b, to all of b and none of a, all at once. Nothing moves in it, and nothing is added to the one or taken
+from the other. a and b are not two amounts, each with a size of its own, nor two lots of one stuff. They are the two
+sides of one relation.
+
+It is met in different stuff and is the same in each. The run and rise of a slope stand so: flat is all run, sheer is
+all rise, and every other slope is some of each. A swing's height and rate stand so: at the top it is all height and no
+rate, through the middle all rate and no height, and the rate is the rate at which that same height changes. The swing
+goes from one of these ways to another, and the going is the swing's own. Its relation space is all of them at once. How
+large the swing is does not enter, where its pull grows in proportion to its height, as it nearly does in a small one
+(§2).
 
 **In the paper's words.** The first page says what is put in and what follows. Here are the words it leaves out. a and b
 are the two parts of the one relation a read has, home and what lies across. a and b are its *members*. How many members

@@ -1830,3 +1830,12 @@ its cap, and Thomas's turn, Menger's sides and the exchange of frames have lette
 tangent addition to read geometry, says when two vantages leave seven numbers, and has the steps that land on the
 horizon right. C7.1, C7.5, C7.13, C8.3, C8.4, C9.1, C9.2, C9.4, C10.7, C10.11, C11.1 and C11.10 are changed. No premise
 is moved.*
+
+*27 December 2026: the opening says what a relation space is before any example (Tom: "the relation space is more basic,
+it's just the set all of a to  none of b to all of b to none of a."; of the wording offered, "yes, make that the opening
+of the paper"). It began with a swing, and the swing's motion was taken for the relation space's (Tom: "It's the swing
+metaphor that's confusing. There's no motion in the relation space itself. That's just specific to the swing."; "It's
+the complete relation space all at once. There's no adding and subtracting."). The slope and the swing now follow, as
+two places it is met. "Two things" is the wording's, and the lines after it say that they are the two sides of one
+relation, as §1 does. Nothing is ruled and no claim or premise is moved: that it is given at once, and that nothing in
+it is added or taken, stood already (R1643, R1720, R1721).*
