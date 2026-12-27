@@ -89,8 +89,9 @@ Tom's last word was the reason this matters: "to me this provides a clean reason
 
 Until now the split between stage and paint was a pair of definitions. The stage is the fixed weight a read lays its
 capacity on; the paint is what arrives. The rulings said what each was and that neither says anything about the other
-(R1699, R1705). This gives a test. Change the configuration and see what changes. Whatever changes is the stage.
-Whatever stays the same under every configuration is the paint.
+(R1699, R1705). This gives a test, and it goes one way. Change the configuration and see what changes. Whatever changes
+is the stage's, and never the paint's. The paint stays the same under every configuration, but it is not alone in that:
+a pair's law, its nexus and its thumb stay too, and they are the stage's (R1888).
 
 Two things follow at once. Every total belongs to the configuration, π included: π/2, π, 2π, 4π and π²/8 are all set by
 how many members there are and how they are counted. The series has long said that π enters only at a declared total

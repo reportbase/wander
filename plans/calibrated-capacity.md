@@ -293,7 +293,8 @@ check was first written wrong and is recorded (H).
   10⁻³¹), so it leaves the same pair relating does, and whole numbers throttle it. That agrees with
   `plans/far-end-twice.md`, whose "a line or a circle" it is: a circle in its own arc. What it lacks is a law that is a
   ratio of its parts. Its corner, the edge of two equal slots, is √(√2 − 1), a root of degree 4 (of x⁴ + 2x² − 1) where
-  relating's is the fraction 1; an edge of its three slots has degree 8 (of x⁸ + 6x⁴ − 3) where relating's has 2;
+  relating's is the fraction 1 (put right 27 December 2026: that is a height, and as a height relating's is 1/√2; as a ratio
+  both are 1, `plans/section-2-cold.md`); an edge of its three slots has degree 8 (of x⁸ + 6x⁴ − 3) where relating's has 2;
   neither polynomial factors. And no fraction between its ends stays a fraction when composed with itself: that needs
   q⁴ − p⁴ a square, which happens only at the ends (none for q to 2000; Fermat's descent, in general). So it has no
   addresses in fractions, no prime shares, no free K = 2. The roles of A are changed about: on the circle the a + ib

@@ -106,13 +106,14 @@ weight.
 
 ### Run 2: prediction (Claude's, written after run 1 and before run 2)
 
-A new run, not a fix of run 1's prediction, which stands as killed. The classical fact behind S1 is that the even
-weight on directions is unchanged by turns: given the third member's part of the direction, x₃/|x| with |x| = √(Σxᵢ²),
-what is left of the direction is even on the smaller sphere, so the pair's turn in its own plane is still even. S2′:
-for every n from 3 to 8, with the places split into thirds by x₃/|x|, every K statistic and the median is within its
-N/3 band. Killed if any exceeds 1.25 times its band. Same N, the same bands, a new seed (20261222). If it holds, the
-members are independent of one another in directions and not in shares, and "whatever the others do" is true of their
-directions only.
+A new run, not a fix of run 1's prediction, which stands as killed. The classical fact behind S1 is that the even weight
+on directions is unchanged by turns: given the third member's part of the direction, x₃/|x| with |x| = √(Σxᵢ²), what is
+left of the direction is even on the smaller sphere, so the pair's turn in its own plane is still even. S2′: for every n
+from 3 to 8, with the places split into thirds by x₃/|x|, every K statistic and the median is within its N/3 band.
+Killed if any exceeds 1.25 times its band. Same N, the same bands, a new seed (20261222). If it holds, the members are
+independent of one another in directions and not in shares (put right 27 December 2026: how a pair stands is independent
+of the others' part; the parts themselves are not, their squares totalling 1), and "whatever the others do" is true of
+their directions only.
 
 ### Run 2 (21 Dec 2026): not killed
 

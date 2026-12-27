@@ -1808,3 +1808,14 @@ says: the one point that stands to the place's two ends alike, the middle of its
 middle of its two ratios, which the place ending at the horizon does not have. The first page's clause 2 points to it.
 C5.68 is new (`runs/place-middle/check.py`). No figure moves, since §5's scripts already take this middle; no ruling and
 no premise is moved.*
+
+*27 December 2026: §2 read cold, 39 repairs made, and R1887 and R1888 recorded (Tom: "yes, make the repairs and record
+both rulings"; `plans/section-2-cold.md`). "Where the weight comes from" has two numbers free and not one, the thumb and
+α, and says what sets each; *relating* is the kind and *the turn* the one rule. "The stage is what is configured": what
+a configuration changes is the stage's, and what stays the same is not thereby the paint's. "What each premise gives" is
+told in the ratio, where the lemniscate's nexus is 1. A pair is left where a composition leaves no place where it was,
+negative ratios counted, and not wherever the total from home to the horizon is finite. A pendulum does not lie between
+the two swings. The closing list has that places alike weigh alike among what is put in. The K slots' widths are a
+read's own and no longer a page's look. The first page's row "Places not all alike", §3 "What breaks with what" and
+§15's lemniscate have a line each in keeping. C2.5, C2.8, C2.10, C2.20 and C2.21 are changed and C2.34 is new. No
+premise is moved.*

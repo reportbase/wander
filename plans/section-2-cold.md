@@ -4,10 +4,10 @@
 after R1886 (ef77ccdb). A Claude that had not seen the work read the first page and then §2, "The weight on a relation
 space", straight through. I read them too, and neither saw the other's list first. Each point below was then checked in
 the paper, in the rulings or by calculation (`runs/section-2-cold/check.py`, its parts named in brackets). Line numbers
-are the paper's as it stood. Nothing in the paper is changed yet. Two points are for Tom to settle, with a wording
-drafted for each. The other 39 are repairs.
+are the paper's as it stood. Two points were for Tom to settle, with a wording drafted for each. The other 39 are
+repairs. All of it is done since ("What was done", below).
 
-## For Tom to settle (2)
+## For Tom to settle (2), ruled as R1887 and R1888
 
 **T1. "Where the weight comes from", 604 to 613 (R1686, and one clause of R1751).** The passage says that of the ways to
 recombine a and b only relating, s ⊕ t = (s + t)/(1 − st), reaches every way of standing and leaves no ratio where it
@@ -110,3 +110,14 @@ side and falls to the other.
 "not found on a search". The passages marked "argued" were followed step by step where the K places, the one number and
 the carrying are concerned, with no break found; that is not a proof, and the arguments for near places and for odd
 counts were only read. `npm test` was not run, no page being changed.
+
+## What was done
+
+27 December 2026 (Tom: "yes, make the repairs and record both rulings"). The 39 repairs are made and T1 and T2 are
+recorded as R1887 and R1888, in the wordings above. §2 names two things now where it had one: *relating* is the kind,
+with its two numbers free, and *the turn* is the one rule at α = 0 and thumb 1. Among the claims C2.5, C2.8, C2.10,
+C2.20 and C2.21 are changed and C2.34 is new. Essays 21, 40, 57, 59 and 60 had the same lines and are put right, and so
+are the rules of R1619, R1686, R1732, R1751, R1764 and R1769, and four plans, each with a dated note. Two repairs came
+out a little other than the table has them. The bit of 6 is told with the pair it had been taken for, 1/2 and −2. And
+39's second half says "partly true by definition", as the section's last paragraph does. `runs/swing-third/check.py`
+still prints its old heading, "between, by how wide it swings", over figures that are right.
