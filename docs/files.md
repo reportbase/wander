@@ -8,6 +8,13 @@ next read is a read of what was kept; no premise is saved. R1900 (27 Dec 2026), 
 holds still, the least read of the kept place having its home at the middle and twice the K, and not for one that moves,
 where held to the kept place K would never come down. The write keeps its three clauses; no ruling, the paper unchanged.
 
+*A read whose home is the nexus (27 Dec 2026, Tom: "proceed").* `plans/nexus-facts.md`, the section of that name, and
+section 10 of `runs/nexus-facts/check.py`: the second item that note had left open. The nexus and what lies across from
+it are the one read that prefers neither name, and what it costs is the name, which is then wholly which way round the
+read runs. The side of home and the K = 2 place change what they say; level is an answer there; at an even K the places
+are the same as from a member, at an odd K half a place off; two like things joined have their two kept shapes there.
+Not in the paper, and no ruling.
+
 *The kinds of place in §2 (27 Dec 2026, Tom, asked whether to add the count of kinds to section 2: "yes").*
 `papers/reads-and-writes.md` §2, a paragraph after "K is a read's, and not three members' at once", claim C2.42: a read
 to each pair, kept together, leaves (K² + 1)/2 kinds of place at an odd K and as many at the even K after it. Section 9

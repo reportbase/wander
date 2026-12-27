@@ -140,3 +140,25 @@ for name, moved in (('on whatever stands at one corner', part(f_ * C3, A3, B3)),
     print('   acting f times as hard', name, ': the weights moved round one corner give the same shares:',
           'at any f' if all(o == 0 for o in off) else 'only at f = ' + str(sp.solve(off, f_)[0][0]),
           '; and all three ten times as large, at any f')
+print('10. A read whose home is the nexus (Tom: "proceed")')
+told = lambda p, h: (p[0] * h[0] + p[1] * h[1], p[1] * h[0] - p[0] * h[1])      # (a, b) told with the pair h as home; its slope is second over first
+HA, HN = (1, 0), (1, 1); sgn = lambda x: (x > 0) - (x < 0)
+every = [(a, b) for a in range(-20, 21) for b in range(-20, 21) if (a, b) != (0, 0)]; inside = [(a, b) for a, b in every if a * b and a * a != b * b]
+print('   homes the swap of names leaves, b/a =', *sorted({F(b, a) for a, b in every if a * a == b * b}), '; told from the nexus the swap turns the sign and nothing else:',
+      all((lambda x, y: x[0] * y[1] == -x[1] * y[0])(told((a, b), HN), told((b, a), HN)) for a, b in every))
+print('   told from the nexus a and b are at', *(F(*reversed(told(h, HN))) for h in ((1, 0), (0, 1))), ', and told from a the nexus and what lies across from it are at 1 and -1: each two are the nexuses of the other')
+side = lambda p, h: (lambda x, y: x * y > 0)(*told(p, h)); far = lambda p, h: (lambda x, y: y * y > x * x)(*told(p, h))      # side of home; past the K = 2 edge
+print('   two answers, the side of home and the K = 2 place, over', len(inside), 'pairs:')
+print('     from a:      the side is "a and b of one sign":', all(side(p, HA) == (p[0] * p[1] > 0) for p in inside), '; the place is "b the greater":', all(far(p, HA) == (p[1] ** 2 > p[0] ** 2) for p in inside))
+print('     from the nexus: the side is "b the greater":', all(side(p, HN) == (p[1] ** 2 > p[0] ** 2) for p in inside), '; the place is "a and b of opposite sign":', all(far(p, HN) == (p[0] * p[1] < 0) for p in inside))
+print('   edges right round, home at a and home at the nexus, and places left when each leaves its place of K and not its side:')
+for K in range(1, 9):
+    M = 8 * K; ea = {4 * j for j in range(2 * K)}; en = {(2 * K + 4 * j) % M for j in range(2 * K)}      # M parts right round, 2K to a thumb
+    slot = lambda x, h: min((x - h) % M, (h - x) % M) // 4
+    print('     K =', K, ':', 'the same edges' if ea == en else 'half a place apart, none the same' if not ea & en else 'other', '; told apart', len({(slot(x, 0), slot(x, 2 * K)) for x in range(1, M, 2)}), 'of', len(ea | en))
+hand = all((b * b - a * a) * (x * x - y * y) == 2 * a * b * 2 * x * y for a, b in every for x, y in [told((a, b), HN)])
+print('   the handover ½(s - 1/s) is the slope told from the nexus and doubled:', hand)
+p_, q_, k_ = sp.symbols('p q k', positive=True); u = sp.symbols('u', real=True)
+shapes = sp.solve(sp.expand((p_ - k_ * u) * u - (-k_ + q_ * u)), u)        # x -> (p x - k y, q y - k x), a shape (1, u) kept
+print('   two things joined, each pulled back by its own p or q and by the other through k: the two shapes kept multiply to', sp.simplify(shapes[0] * shapes[1]),
+      ', so they lie across; handed over each is', *{sp.simplify((v - 1 / v) / 2) for v in shapes}, '; alike, p = q, they are at', *sorted(sp.simplify(v.subs(q_, p_)) for v in shapes))

@@ -41,3 +41,20 @@
 9. What the plate can tell of its own faults (made for essay 70)
    acting f times as hard on whatever stands at one corner : the weights moved round one corner give the same shares: only at f = 1 ; and all three ten times as large, at any f
    acting f times as hard on a itself, wherever it stands : the weights moved round one corner give the same shares: at any f ; and all three ten times as large, at any f
+10. A read whose home is the nexus (Tom: "proceed")
+   homes the swap of names leaves, b/a = -1 1 ; told from the nexus the swap turns the sign and nothing else: True
+   told from the nexus a and b are at -1 1 , and told from a the nexus and what lies across from it are at 1 and -1: each two are the nexuses of the other
+   two answers, the side of home and the K = 2 place, over 1520 pairs:
+     from a:      the side is "a and b of one sign": True ; the place is "b the greater": True
+     from the nexus: the side is "b the greater": True ; the place is "a and b of opposite sign": True
+   edges right round, home at a and home at the nexus, and places left when each leaves its place of K and not its side:
+     K = 1 : half a place apart, none the same ; told apart 1 of 4
+     K = 2 : the same edges ; told apart 4 of 4
+     K = 3 : half a place apart, none the same ; told apart 8 of 12
+     K = 4 : the same edges ; told apart 8 of 8
+     K = 5 : half a place apart, none the same ; told apart 16 of 20
+     K = 6 : the same edges ; told apart 12 of 12
+     K = 7 : half a place apart, none the same ; told apart 24 of 28
+     K = 8 : the same edges ; told apart 16 of 16
+   the handover ½(s - 1/s) is the slope told from the nexus and doubled: True
+   two things joined, each pulled back by its own p or q and by the other through k: the two shapes kept multiply to -1 , so they lie across; handed over each is (p - q)/(2*k) ; alike, p = q, they are at -1 1

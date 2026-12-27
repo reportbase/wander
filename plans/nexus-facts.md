@@ -99,16 +99,78 @@ the 2 by which totals and differences, taken twice, give back what they began wi
 The place where all are equal stands at a slope of √(n − 1) from a member. It is half way for two and two thirds of the
 way for four, an edge at K = 3, and an edge of no read for any other count (Niven). Half way is the pair's alone.
 
+## A read whose home is the nexus
+
+(27 December 2026, Tom: "proceed"; the second item this note had left open. Section 10 of the check. Exact.)
+
+Any place can be home, so the nexus can. Its horizon is then the nexus mirrored, where b/a is −1. From there a and b
+stand one thumb off, one to each side. And from a, the nexus and its mirror stand one thumb off, one to each side. So
+each of the two pairs is the other's nexuses. A writer has a name for the second pair: the total, a + b, and the
+difference, b − a. Nothing in the relation space prefers either pair (R1894).
+
+**It is the one home that prefers no name.** Change the names round, b for a and a for b, and a home at a is a home at
+b. Only two places are left as they were, the nexus and its mirror, and they are one read's two ends. So a pair with
+neither name preferred, and a read that has to have a home, can both be had at once, there and nowhere else.
+
+**What it costs is the name.** A read's orientation says two things, which place is home and which way round the ring
+runs from there (R1897). With home at a member, home has the name. With home at the nexus home says nothing of it, and
+all that changes with the names is which way round. That is the bit nothing in a cycle gives (R1770), and it is told
+only by something in common (R1771). So a read from the nexus tells by how much two are unlike, and which of them is the
+more only if a way round is given it from outside. A balance is so. Walk round behind the beam and the heavy pan is on
+the other side.
+
+**Two answers change places.** Take the side of home and the one edge of a K = 2 read.
+
+| home | the side of home says | the K = 2 place says |
+| --- | --- | --- |
+| a | whether a and b are of one sign | which is the greater |
+| the nexus | which is the greater | whether a and b are of one sign |
+
+So from a member *which is greater* is a read's bit, and from the nexus it is a side of home. For two amounts, which are
+never negative, the K = 2 read from the nexus leaves the same place always and brings nothing, and the side brings the
+whole of it. At a larger even K such a pair has K/2 places on each side of the nexus, as many as the K it has from a.
+
+**Level is an answer there.** From a, at an even K, the nexus is an edge. So two that are level, or nearly, fall to one
+side or the other, and no place says that they are level. From the nexus the place next to home says it, at any K, to
+within that place. From a, only an odd K has such a place, the middle one. A read of three places from a has *less*,
+*level* and *more*, level being anything from 1/√3 to √3.
+
+**The same places at an even K, and half a place off at an odd one.** At an even K the edges laid from the nexus are the
+edges laid from a, all of them. The home is another and the places are the same. At an odd K none is the same, and each
+place of one is cut in half by the other. So a read from the nexus after a read from a adds nothing about the place at
+an even K, except for the side of home. If neither leaves its side, the two together still tell it: at K = 2 each leaves
+one bit, and the two say which of the four places right round. That is how a ring with two tracks, a quarter of a period
+apart, tells which way it is turned (from memory, no source opened). Any second home but the one across would do. The
+nexus is only the farthest from both ends.
+
+**The handover at K = 2 is this read, doubled.** ½(s − 1/s) is the slope told from the nexus, related to itself. There
+are two ways to lay a cycle that goes by it (§5, "The same on both sides of home"). Laid on one side of home, each act
+asks which of the two is the greater. Laid on both, each asks for the side of home, and home is the old nexus every
+time.
+
+**Where the world takes home there.** Join two like things, each pulled back alike and each pulled by the other, two
+like weights on two springs with a third spring between them. They have two shapes that they keep as they go: together,
+and against each other. Those are the nexus and its mirror. They have to be, since the two are alike and changing their
+names changes nothing. Pull them back unlike and the two shapes leave the nexus, but they still lie across from each
+other, at every unlikeness. The handover takes both of them to one number, how unlike the two are over twice how
+strongly they are joined, ½(s − 1/s) = (p − q)/2k. All of this is classical (the axes of a symmetric form; in the dual
+vantage's words tan 2θ). It is what the two shapes are that is said here, and not that the swings are a relation space
+(R1692; `plans/relation-spaces.md`).
+
+**What this does not show.** That a read ever does take home there: which place is home is the orientation's, and a
+cycle comes to the nexus only as its writes bring it. Nor that a home there is better. It says level where a member's
+cannot, and it does not say who. One short web search found the difference over the total in use to tell a side and how
+far (a radar that compares two beams), and did not find the reading.
+
 ## What is open
 
 1. **Whether one read can tell what the plate tells.** The plate gives a place on the triangle, two numbers. A read is
    one relation, home and what lies across (R1764), so it takes two reads to say the same. What a K for the whole
    triangle would be, places on the plate and not on a line, was looked at the same day (`plans/k-for-three.md`): there
    is none, places alike for all three at once stopping at sixty, and a K that can be any whole number is a pair's.
-2. **What it is to take home there in the cycle.** §5 has the old nexus become an end of the next read, by the handover.
-   A read whose home is the nexus has a and b one thumb off on either side, so half way from it, either way round,
-   stands a member. What such a read keeps has not been looked at. With three, one number tells which way they lean from
-   a = b = c, at any K, and not how far (`plans/k-for-three.md`, "About a = b = c").
+2. **What it is to take home there in the cycle.** Answered the same day, above ("A read whose home is the nexus"). With
+   three members, one number tells which way they lean from a = b = c, at any K, and not how far (`plans/k-for-three.md`,
+   "About a = b = c").
 3. **Whether the two facts can be found apart in the world**, a pair whose level is not its half way. One name preferred
    does it, and amounts move a thumb (§5a); which measured thing shows it is not known.
 
