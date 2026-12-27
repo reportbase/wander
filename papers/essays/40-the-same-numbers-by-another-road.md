@@ -104,7 +104,7 @@ identities. In the half-slope s of the deflection it takes one line. The velocit
 hodograph), and the half-slope is the ratio of that circle's radius to the speed, so s·b = d/2, where b is the impact
 parameter and d the head-on closest approach. The corner, a 90° deflection, sits at b = d/2, and the count deflected past
 s goes as 1/s², a ratio with no π. For an attracting pull the same line gives s·b = GM/v∞². Geiger and Marsden's 1913
-gold counts stayed within 0.90–1.29 of the law over a factor of 5000 in count (silver's 15° count killed the ±50%
+gold counts stayed within 0.89–1.28 of the law over a factor of 4000 in count (silver's 15° count killed the ±50%
 predicted, the rise the 1913 paper itself reported). Four of five Earth flybys met it within 0.13%, and the corner split
 them as it should: the two bent past 90° have b below GM/v∞². The derivation is not new: Núñez-Yépez and colleagues
 gave it in 1998.

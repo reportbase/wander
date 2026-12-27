@@ -1088,6 +1088,13 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*The physics paper's §6.5 to §6.8 repaired (27 Dec 2026, Tom, asked whether to make the repairs and record the wording:
+"yes, make the 45 repairs and record the ruling"; R1923).* `papers/reads-and-writes-physics.md`: the four sections have
+all 45. R1923 is the rule that comes of it, that what lies on an absorbing surface moves the dip's place as well as its
+floor. *Reads and Writes* §13 and essay 40 have a figure put right, and the plans of ABR, RWX, DRN and RAP a dated note
+each. `plans/to-do.md` asks for Anderson et al. 2008, whose table would say whether Galileo's miss is a copy's slip.
+From §7 the paper is still to be read.
+
 *`plans/physics-cold-8.md`, `runs/physics-cold/eighth.py`, `runs/physics-cold/eighth-ge.py` (27 Dec 2026, Tom, asked
 whether to read them next: "yes", then "proceed"; no ruling): the physics paper's §6.5 to §6.8 read cold, by two
 Claudes that had not seen the work and by the one that keeps it. Forty-five repairs, three passages drafted, and a

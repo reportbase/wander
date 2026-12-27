@@ -1,14 +1,14 @@
 # *Reads and Writes in Physics*, read cold: sections 6.5 to 6.8
 
-27 December 2026 (Tom, asked whether to read them next: "yes", then "proceed").
-`papers/reads-and-writes-physics.md` as it stood at b2f4aba4, lines 1714 to 1823: the same share elsewhere, a deflection
-in half-slopes, a drone's attitude, and the rapidity plateau. What stands before them was read already
-(`plans/physics-cold-1.md` to `plans/physics-cold-7.md`), and §7 on is to follow. Two Claudes that had not seen the work
-read these lines too, one §6.5 and one the rest. My list was made first and was not shown to them. Each point was then
-checked in the paper, in the runs' own plans and outputs, or by calculation (`runs/physics-cold/eighth.py`, its parts
-named in brackets; `runs/physics-cold/eighth-ge.py`, marked [Ge], on the wafer's own data). Line numbers are the paper's
-as it stood. There are 45 repairs. One of them touches a ruling's words (R1502), and a wording for it is offered below.
-Nothing in the paper is changed by the reading.
+27 December 2026 (Tom, asked whether to read them next: "yes", then "proceed"). `papers/reads-and-writes-physics.md` as
+it stood at b2f4aba4, lines 1714 to 1823: the same share elsewhere, a deflection in half-slopes, a drone's attitude, and
+the rapidity plateau. What stands before them was read already (`plans/physics-cold-1.md` to `plans/physics-cold-7.md`),
+and §7 on is to follow. Two Claudes that had not seen the work read these lines too, one §6.5 and one the rest. My list
+was made first and was not shown to them. Each point was then checked in the paper, in the runs' own plans and outputs,
+or by calculation (`runs/physics-cold/eighth.py`, its parts named in brackets; `runs/physics-cold/eighth-ge.py`, marked
+[Ge], on the wafer's own data). Line numbers are the paper's as it stood. There are 45 repairs. One of them touches a
+ruling's words (R1502), and a wording for it is offered below. Nothing in the paper was changed by the reading. The
+repairs were made the same day, below.
 
 **In short.** Nearly every figure comes out as the runs have it. Four sentences are wrong, and not only loose. On an
 absorbing surface the floor is called the exchange's breaking "squared", and by the sentence's own two formulas it is a
@@ -204,3 +204,17 @@ its weight; the three laws' columns; every residual; 0.59 and 0.84; 104/41 and 0
 
 Not checked: the drone flights and the collider tables against their sources (the runs' outputs were read); Anderson et
 al. 2008 and Geiger and Marsden 1913 in the original; the books the paper cites for the MRPs.
+
+## What was done
+
+27 December 2026 (Tom, asked whether to make the 45 repairs and record the wording: "yes, make the 45 repairs and record
+the ruling"). All 45 are made, and the wording is R1923. §6.6 and §6.8 are written through again besides the drafted
+passages, with nothing of theirs left out that the table does not name. Otherwise than listed or drafted:
+
+- Row 42: Newton's lens and Fresnel's and Smith's pieces are not in the list. No record of Smith's article was found to
+  check it by, and the other two are textbook matter. Brewster, Humphreys-Owen, Nunley et al., Aspnes and Studna,
+  Jellison and Solcore's own paper are, each looked up. Azzam and Bashara's book was not found but in a review, and is
+  left out.
+- The places by the two older tables, 0.24° and 0.20°, are in a bracket.
+- What lies outside the lines is done: the dated notes in the plans of ABR, RWX, DRN and RAP, *Reads and Writes* §13
+  with essay 40's same figure, and a line for Anderson et al. in `plans/to-do.md`.

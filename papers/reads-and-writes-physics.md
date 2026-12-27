@@ -1713,114 +1713,165 @@ distance and the mass. [data: KPL]
 
 ### 6.5 The same share elsewhere, and where it breaks [exact, data]
 
-**The same share elsewhere: a crossover and a best point.** The share 1/(1 + s²) turns up in other classical
-situations on two charts. Where the pair is read as a ratio itself, s ↔ 1/s turns the share into its complement and
-the corner is a crossover: an RC divider's low-pass and high-pass shares, 1/(1 + s²) and s²/(1 + s²) with s = ωRC,
-half each at s = 1, the phase's tangent s. Where the pair is read through its level, s = sinh(½ ln k), the exchange k
-↔ 1/k is s ↔ −s and leaves the share unchanged, so the corner is a stationary best point: an elastic collision passing
-energy, a load drawing power from its source and light crossing between two indices at normal incidence all give
-exactly 4k/(1 + k)² = sech²(½ ln k) (equal masses, the matched load, the same index), and a driven series RLC gives
-P/P_max = 1/(1 + s²) with s = 2Q·sinh(ln(ω/ω₀)), unchanged by ω ↔ ω₀²/ω. In each the share is unmoved when the pair is
-scaled together. It is the share's form only: two masses, or a load and its source, are two buckets, not a relation
-space (R1692). The exchange itself, not only the share, turns up three more times (BLS). On the crossover's side, a
-thin lens counted from its focal points in focal lengths puts object and image at s and 1/s (Newton's x·x′ = f²), life
-size at the corner u = v = 2f, where the separation is least; counted from the lens, f/u + f/v = 1 is the sum h + v =
-1, the pool table's contact (§10). Brewster's p-reflection vanishes exactly when the incident and refracted slopes
-multiply to 1, at the rational slope tan θ_B = n: the refracted slope t₁/√(n² + (n² − 1)t₁²) needs a root in general,
-but at t₁ = n the radicand is n⁴. The s-wave's amplitude there, r_s = (1 − n²)/(1 + n²), is h² − v² of [1 : n], Re
-w(n), *Reads and Writes* §11's identities, the whole content of the −1 (its power R_s the square). On the best point's
-side, the normal-incidence amplitude r₀ = (1 − n)/(1 + n) is −Γ(n) on the Smith chart, n ↦ 1/n flips its sign and
-leaves R₀ alone, and the transmittance 1 − R₀ is the 4k/(1 + k)² above. The chart is the Cayley map of w(s): a
-lossless line is tangent addition on the reactance, a quarter-wave line the exchange z ↦ 1/z, Γ ↦ −Γ, Z₀ the unit
-carried in. A pendulum and a Kepler orbit make the bounce's move instead: T·√(g/ℓ) depends on the amplitude alone and
-T·√(GM/a³) = 2π, so a counted period gives the length or the axis once g or GM is carried in. **Checked** (RWX,
-`plans/rwx-plan.md`, each case computed from its own physics, nothing killed; BLS, exact fractions, no angle, no π,
-its record in `plans/bls-plan.md`); the sorting a reading, and not blind (a case chosen by someone
-else could need a fourth kind).
+**The same share elsewhere: a crossover and a best point.** Set two amounts of a kind as parts of one whole, h + v = 1,
+with k = v/h. Two things can be kept of such a pair. One is a part, h = 1/(1 + k). The exchange k ↔ 1/k turns it into
+the other part, and the corner, h = v, is a *crossover*, half each. An RC divider's low-pass and high-pass shares of the
+squared voltage are 1/(1 + s²) and s²/(1 + s²), s = ωRC, k = s². The other is the product, 4hv = 4k/(1 + k)² = sech²(½
+ln k). The exchange leaves it as it was, and the corner is a *best point*. Three cases give it, each worked from its own
+physics: the energy one ball passes to another at rest, head on, k the ratio of the masses; the power a load draws, of
+the most its source can give, k the ratio of the resistances (at the match half of all that is given is still lost in
+the source); and the light that goes straight in between two clear glasses, k the ratio of the indices. A driven series
+circuit has a best point too, with a width of its own: P/P_max = 1/(1 + s²), s = Q(ω/ω₀ − ω₀/ω), unchanged by ω ↔ ω₀²/ω.
+That 4hv can be written as 1/(1 + s²), by s = sinh(½ ln k), shows nothing, since anything between 0 and 1 can be. It is
+a likeness of form only: two masses, or a load and its source, are two buckets, not a relation space (R1692).
 
-**On a real surface the exchange breaks, and the dip shows where** (ABR, `plans/abr-plan.md`, R1490, R1501, R1502). An
-absorbing material, n + ik, breaks t₁t₂ = 1 at first order in κ = k/n (coefficient (n² + 1)/n²): R_p no longer vanishes,
-its floor is that breaking squared, ((n² − 1)/(2n²))²κ², and the angle of least R_p moves only at second order, by
-(n² − 2)/(2n)·κ² in the slope [exact]. On a measured germanium wafer (variable-angle ellipsometry, 665–1530 nm) against
-independent bulk tables, the dip's place follows from n and κ alone to a fifth of a degree across a factor of ten in κ;
-its depth is two to three times the bare surface's, and one native oxide of 4.56 nm, the same at every wavelength,
-accounts for it. The place reads the material; the depth reads everything on the surface at once, here the loss and the
-film's d/λ added in quadrature, and names the loss only once the film is taken out, as a curve over buried mass names
-one body only once the others are (§6.4.4, R1920). There the width is moved by the others too, where here the place is
-not. Both κ and d/λ are ratios unmoved by scaling; what tells them apart is which feature depends on which. [data: ABR]
+In three more cases two quantities multiply to 1 (BLS): the first and the last carry one value to another, and the
+second is a condition, met at one angle. *A thin lens*, object and image counted from its focal points in focal lengths,
+has them at s and 1/s (Newton's x·x′ = f²). It shows both kinds: the image's size against the object's crosses 1 at s =
+1, where each is two focal lengths from the lens, and the distance between them, for a true image, is least there.
+Counted from the lens it is a sum, f/u + f/v = 1, the pool table's contact (§10). *Brewster's angle* (1815): the
+reflection of light swinging in the plane of the rays vanishes, between two unlike clear glasses, just where the slopes
+of the ray in and the ray on, from the upright, multiply to 1. That is at the slope n, the ratio of the indices, where
+the other slope is 1/n; in general it needs a root. The light swinging across the plane is then reflected with the
+amplitude (1 − n²)/(1 + n²). *The Smith chart* of a line without loss draws a load z, told against the line's own Z₀, at
+Γ = (z − 1)/(z + 1). A quarter wave of line takes z to 1/z and Γ to −Γ, and leaves the matched load alone. For a load
+that only stores, z = ix, any length of line is tangent addition on x, and the quarter wave is x ↦ −1/x. Light meeting a
+glass straight on is the load 1/n: it is sent back with the amplitude (1 − n)/(1 + n), crossing nought at n = 1 where
+the power sent back is least. Z₀ is the unit carried in.
+
+A pendulum and a small body's orbit are a third kind, the bounce's move (§4.1). T·√(g/ℓ) hangs on the amplitude alone,
+and T·√(GM/a³) = 2π. So a counted period gives the length, or the orbit's axis, once g or GM and the length of a tick
+are carried in. **Checked** (RWX, `plans/rwx-plan.md`, nothing killed; BLS, `plans/bls-plan.md`, in fractions, with
+three checks killed at first by the script's own miscount and run again). Every formula is classical. The sorting into
+three kinds is a reading, and not blind: a case someone else chose could need a fourth.
+
+**On a surface that absorbs the exchange breaks** (ABR, `plans/abr-plan.md`, R1490, R1501, R1923). With an index n(1 +
+iκ) the refracted slope is a complex number and no direction, and t₁t₂ = 1 cannot be met. That such a dip has a floor is
+classical (Humphreys-Owen 1961). To leading order in κ the product misses 1 by (n² + 1)/n²·κ. The reflection no longer
+vanishes: its floor is that miss squared, times a quarter of the lossless R_s there, ((n² − 1)/(2n²))²κ² in all. The
+angle of the floor moves only at second order, by (n² − 2)/(2n)·κ² in the slope. The floor's form is within 5% up to κ =
+0.1 and fails at a metal's losses. The first and the last of these forms were seen after the run, and not found in print
+in one shallow search. [exact, to leading order]
+
+On a measured germanium wafer (ellipsometry at 75°, 77° and 79°, from the example files of Solcore, Alonso-Álvarez et
+al. 2018) the dip was foretold from bulk tables made by others (Nunley et al. 2016). Its *place*, taken where the phase
+between the two reflections crosses 90°, falls within 0.19° of the bare surface's at 160 wavelengths from 665 to 1530
+nm. That tests n; what κ does to it, 0.06° at most, is too little to be seen. (Against the older table of Aspnes and
+Studna 1983 it is within 0.24°, and of Jellison 1992 within 0.20°.) Its *floor*, the least of |r_p/r_s|, was foretold to
+be the bare surface's within 30%, and to give κ. Both were killed at every wavelength: it stands at 2.4 to 5.0 times the
+bare one (1.9 to 3.2 with both put through the same three angles). A film was then foretold to be the cause, one
+thickness for all. Of index 1.60, put in, and fitted to the floors one wavelength at a time, it comes out 4.2 to 4.7 nm
+at all 152, a native oxide's thickness, and 4.56 nm at all of them meets the floors within 30%. The film's part and the
+loss's add outright in the amplitude, and the film's is the larger. So the floor tells the loss only once the film is
+known. The film moves the place as well, by a quarter of a degree at most, and is most of what the bare surface misses.
+As with a curve over buried mass (§6.4.4, R1920), what lies near moves both, here the one far less than the other. κ and
+d/λ are both ratios, unmoved by scaling. [data: ABR; `runs/physics-cold/eighth-ge.py`]
 
 ### 6.6 A deflection in half-slopes [exact, data]
 
-Rutherford's law is usually reached the long way. Solve the orbit equation for an inverse-square repulsion; read the
-hyperbola's asymptotes, b = (d/2)·cot(θ/2), where d is the head-on closest approach; then dσ = 2πb|db| and
-dΩ = 2π sinθ dθ, and half-angle identities give dσ/dΩ = (d/4)²/sin⁴(θ/2). In the deflection's half-slope s = tan(θ/2) the
-same law takes one cancellation and the exchange. Under the force the velocity runs on a circle of radius R = k/(mvb)
-(Hamilton's hodograph). While the particle is deflected by θ, its position turns through the supplement, whose half-slope
-is 1/s: the supplement is the exchange. The velocity's change is a chord of that circle, 2R/√(1 + s²) seen from the circle
-and 2v·s/√(1 + s²) seen from the two velocities, so the square roots cancel and **s·b = d/2**. The corner, a 90°
-deflection, sits at b = d/2, where the deflection and the position's turn are equal. A beam even in area then puts the
-count past s at N(>s) ∝ 1/s²; between two half-slopes the ratio (s₂/s₁)² needs no π, which enters only with the beam's
-area, a declared total. Per solid angle this is (d/4)²(1 + s²)²/s⁴, the same function as (d/4)²/sin⁴(θ/2). Checked
+Rutherford's law (1911) has a long way in the textbooks. Solve the orbit equation for an inverse-square repulsion; read
+the hyperbola's asymptotes, b = (d/2)·cot(θ/2); then dσ = 2πb|db| and dΩ = 2π sinθ dθ, and half-angle identities give
+dσ/dΩ = (d/4)²/sin⁴(θ/2). A short way, by the impulse, is as well known. In the deflection's half-slope s = tan(θ/2) the
+law takes one cancellation and the exchange. A particle of mass m comes from far off at speed v∞, aimed to pass a fixed
+centre at a distance b, and is pushed off by k/r²; head on it would come no nearer than d = 2k/(mv∞²). Its velocity then
+runs on a circle of radius R = k/(mv∞b), Hamilton's hodograph (1847), and that takes away the orbit. While the particle
+is deflected by θ, the direction to it turns through the supplement, whose half-slope is 1/s: the supplement is the
+exchange. The velocity's change is a chord of that circle, 2R/√(1 + s²) told from the circle and 2v∞·s/√(1 + s²) told
+from the two velocities, so the square roots cancel, s = R/v∞, and **s·b = d/2**. The corner, a 90° deflection, sits at
+b = d/2, where the deflection and the direction's turn are equal.
+
+Let a beam be even in area, each particle meet one centre, and no electrons screen it. Those deflected past s are then
+the ones aimed within b of a centre, so the count past s is N(>s) ∝ 1/s², and between two half-slopes the ratio (s₂/s₁)²
+needs no π, which is that disc's area's, a declared total. With dΩ = 8πs ds/(1 + s²)² the law per solid angle is
+(d/4)²(1 + s²)²/s⁴, the same function as (d/4)²/sin⁴(θ/2), and that is what the half-slopes take away, the trig. Checked
 symbolically, and on Coulomb trajectories integrated in pairs (s·b/(d/2) = 0.9999995 for b from 0.1d to 5d, the
-difference being the start's finite distance) [exact]. On Geiger and Marsden's 1913 counts (Table II, 150° to 15°, about a
-factor of 5000 in count) the quotient by the law stays within 0.90–1.29 of its median for gold and 0.93–1.53 for silver.
-The silver count at 15° kills the ±50% predicted, the rise at small angles the paper itself notes; the free power of s in
-the tail is −3.97 and −4.20 against −4 [data: RUT]. The scattered law is not the stage (the beam is even in area, not in
-turn), and the hodograph is the DHV's circle; what the half-slopes take away is the orbit's solution and the trig. A
-reproduction; the seam is in §13. The derivation is not new: Núñez-Yépez et al. (1998) draw the same hodograph and read
-tan(ξ/2) = R_h/v from one right triangle, the half-slope as a ratio of two legs. For an attractive pull the position
-turns through π + δ, the exchange with a sign, and the same line gives s·b = GM/v∞² [exact]. Four of five Earth flybys in
-Anderson et al.'s table (as reproduced by Turyshev and Toth 2010) meet it within 0.13%; Galileo's row misses by 0.62%
-(a kill of the 0.5% predicted, not chased); and the corner splits the flybys as it should, Rosetta and MESSENGER
-(deflected past 90°) with b below GM/v∞², the other three above it [data: RUT].
+difference being the start's finite distance) [exact]. The derivation is not new: Núñez-Yépez et al. (1998) draw the
+same hodograph and read tan(ξ/2) = R_h/v from one right triangle, the half-slope as a ratio of two legs. The scattered
+law is not the stage (the beam is even in area, not in turn). A reproduction; the seam is in §13.
+
+On Geiger and Marsden's 1913 counts (Table II, 150° to 15°, over which the count grows 4,700 times for silver and 4,000
+for gold), with one scale put in for each foil, the quotient by the law stays within 0.89 to 1.28 of its median for gold
+and 0.93 to 1.53 for silver. That it would stay within a factor of 1.5 was foretold, and silver's count at 15° killed
+it; the rise at small angles is one their own paper notes. The two other predictions held, on the counts' whole span and
+on no trend left in the quotient. Fitted freely at 30°, 22.5° and 15°, the power of s is −3.97 for gold and −4.20 for
+silver, where the law's own, fitted at the same three angles, is −3.86. [data: RUT]
+
+For an attractive pull the direction turns through π + δ, δ the deflection, the exchange with a sign, and the same line
+gives s·b = GM/v∞² [exact]. Of the five Earth flybys that Turyshev and Toth (2010) give from Anderson et al. (2008),
+four keep it within 0.13%, and Galileo's row misses by 0.62%, a kill of the 0.5% foretold. This is a check of a table
+and no new measurement of gravity: its deflections come from hyperbolas fitted to the tracking, and b is worked out from
+the height of closest approach with an Earth radius put in. That the corner then parts the flybys as it should, Rosetta
+and MESSENGER, past 90°, with b below GM/v∞² and the other three above it, follows from the same line. The original
+table was not to be had, and whether Galileo's miss is the copy's is open. [exact, on a published table: RUT]
 
 ### 6.7 A drone's attitude in rational charts [data]
 
-A drone holds its orientation by integrating its gyro. The angle chart's step (the quaternion exponential) calls a sine, a
-cosine and two square roots each step. The rational charts call none: the Cayley step, R ← R·(I − A)⁻¹(I + A) =
-R·(I + 2(A + A²)/(1 + |a|²)), the 3D tangent addition, exactly orthogonal; and the modified Rodrigues parameters, σ = axis ·
-tan(θ/4), with polynomial kinematics and a shadow switch, σ → −σ/|σ|², when |σ| passes 1: the exchange, its surface the half
-turn (the corner). DRN integrated the gyro of sixteen UZH-FPV racing-drone flights (Delmerico et al. 2019; 9,648 to 42,848
-steps at 500 Hz) all four ways, predictions committed first. The rational charts agree with the exponential to 1.4 × 10⁻¹¹
-rad (MRPs, RK4) and 8.9 × 10⁻⁵ rad (one Cayley step) at worst, while the gyro alone is off the ground truth by 1.2 × 10⁻² to
-1.8 × 10⁻¹ rad: the chart is 1,380 to 43,305 times below the sensor. The Cayley matrix, never renormalized, stays orthogonal
-to 6.6 × 10⁻¹⁴; every flight passes a half turn from its start, and the shadow switch fired 88 times with no jump above
-float rounding. Two predictions were killed: the exponential's count (4 calls a step, not 3; the renormalization's root
-miscounted) and the pitch bound (65.2°, not under 60°; gimbal lock at 90° was not reached, so it is untested). A
-reproduction: these charts are spacecraft practice (Rodrigues 1840, Cayley 1846; Wiener 1962; Marandi and Modi 1987;
-Schaub and Junkins 2009). The reading is the series': the attitude is the package in three dimensions (§2, "h, v and 1"),
-the shadow switch the exchange.
+A drone holds its orientation in part by adding up its gyro's readings, taking the turning rate ω as held from each to
+the next. The usual step, the quaternion exponential, turns by |ω|Δt, and calls a sine, a cosine and two square roots
+each time. Two rational charts call none. The Cayley step is R ← R·(I − A)⁻¹(I + A) = R·(I + 2(A + A²)/(1 + |a|²)), with
+a = ωΔt/2 and A the matrix that takes the cross product with a: the 3D tangent addition, exactly orthogonal. It turns by
+twice the angle whose tangent is |a|, so it is off from the exponential by about (|ω|Δt)³/12 a step, and pays that for
+the calls it saves. The modified Rodrigues parameters (MRPs), σ = axis · tan(θ/4), have polynomial kinematics, and a
+shadow switch, σ → −σ/|σ|², when |σ| passes 1. That is the exchange with a sign. The surface it keeps is the half turn,
+each point sent to the one opposite.
 
-Gimbal lock is the angle chart's corner, placed by its reference frame. DRN run 2 turned the frame by ±60° so that
-five flights passed within 1° of Euler pitch ±90° (closest 89.92°). There the Euler angles, integrated by RK4 at
-sixteen transcendental calls a step, lost up to five orders of their own accuracy (1.5 × 10⁻¹⁰ to 2.5 × 10⁻⁵ rad on
-one flight), but did not fail at 500 Hz; the prediction of errors above 10⁻³ rad was killed, as was the count of near
-flights (five, not six). The Cayley step's result was the same at every offset to 4 × 10⁻¹⁷ rad: a rational chart
-integrating body rates has no reference frame to place a corner in, and its one singular surface, the half turn, is
-met by the exchange. Against the MRPs (RK4, 10⁻¹¹), the Euler angles near their corner are about a million times
-worse, and still inside one Cayley step's own 8.9 × 10⁻⁵ (`runs/drn/gimbal.txt`).
+DRN integrated the gyro of sixteen UZH-FPV racing-drone flights (Delmerico et al. 2019; 8,798 to 42,848 steps at 500 Hz)
+by the exponential, the MRPs and the Cayley step, the last as a matrix and as a pair of numbers for a quaternion,
+predictions committed first. Summed over a flight, the MRPs (by RK4, four rates a step) agree with the exponential to
+1.4 × 10⁻¹¹ rad and the Cayley steps to 8.9 × 10⁻⁵ rad at worst. The gyro's own error is far larger: at a flight's end
+the angle turned from the start is off the ground truth's by 1.2 × 10⁻² to 1.8 × 10⁻¹ rad, the least its whole error can
+be. That is 1,380 to 43,305 times the Cayley steps' difference on the same flight, and over 10⁹ times the MRPs'. The
+Cayley matrix, never renormalized, stays orthogonal to 6.6 × 10⁻¹⁴; every flight passes a half turn from its start, and
+the shadow switch fired 88 times with no jump above float rounding. Two predictions were killed: the exponential's count
+(4 calls a step, not 3; the renormalization's root miscounted) and the pitch bound (65.2°, not under 60°). A
+reproduction: these charts are spacecraft practice (Rodrigues 1840, Cayley 1846; Wiener 1962; Marandi and Modi 1987;
+Schaub and Junkins 2009). The reading is the series': tangent addition carried to three dimensions, and the shadow
+switch the exchange. [data: DRN run 1]
+
+*Gimbal lock* (DRN run 2). Three Euler angles fail where the pitch is 90°, and the frame they are told in says where
+that is; run 1's flights came no nearer than 65.2°. With the frame turned by ±60°, five of the flights passed within 1°
+of it by their ground truth, the nearest at 89.92°. The Euler angles, integrated by RK4 at sixteen calls a step, lost
+two to six orders of their accuracy on those, and one of them, at worst, was off by 2.5 × 10⁻⁵ rad where with no turned
+frame it had been off by 1.5 × 10⁻¹⁰. The largest error of all, 2.7 × 10⁻⁵, came on a flight whose ground truth came no
+nearer than 85.7°: the path integrated is the gyro's, which drifts from it by up to ten degrees and may be told in axes
+of its own, so which flights came nearest is not well told. None failed at 500 readings a second. Two predictions were
+killed: errors over 10⁻³ rad, and six near flights. A turn held whole and carried on by the next turn has no such place,
+and its result is the same whatever the frame, by construction. That holds of the exponential as much as of the Cayley
+step, so it is no gain of the rational chart; what that gains is the calls. The MRPs do have a place where they fail, a
+full turn from their frame, and the switch at the half turn keeps them from it. There the exchange does its work: 88
+switches in run 1, and no jump. [data: `runs/drn/gimbal.txt`, `runs/drn/drn.txt`]
 
 ### 6.8 The rapidity plateau on the detector's chord [exact, data]
 
-A particle leaving a collision at polar angle θ from the beam is held by the detector's polar chord, h = (1 − cos
-θ)/2, v = (1 + cos θ)/2, h + v = 1; for a massless particle cos θ is its velocity along the beam, so this is the
-boost's chord (§2, "Boosts"). The experiments' pseudorapidity is η = ½ ln(v/h) = −ln t, t = tan(θ/2) the half-angle
-slope: the logarithm of a slope, the read's address chart for ratios, and dη/dh = −1/(2hv), the boost's weight. Three
-laws could fill that chord, each rational on it: evenly on the sphere (flat in h; sech² η per unit η), evenly in the
-turn (sech η), evenly under boosts (flat in η, 1/(2hv) per unit h). RAP read five HEPData tables, predictions
-committed first. On pp at 5.02, 8 and 13 TeV over |η| ≤ 2 the boost's law fits with a log residual of 0.028 to 0.047,
-the turn's 0.43 to 0.45, the sphere's 0.84 to 0.86; the density at |η| ≈ 1.8 is 1.07 to 1.14 times that at η = 0, not
-0.32 or 0.10. The plateau stops where the beams' energy runs out, not where the weight does: CMS and TOTEM's forward
-density (5.3 < |η| < 6.4, 8 TeV) is 0.59 of the central, ALICE's at 4 < η < 5 (5.02 TeV) 0.84. Between a proton beam
-and a lead beam of one magnetic rigidity the nucleon–nucleon frame is σ = 208/82 = 104/41, the Doppler factor squared,
-rational; its rapidity, ½ ln σ, is the 0.465 the experiments quote. One prediction was killed: limiting fragmentation,
-read as the density against the beam's own σ (η − y_beam, a division in σ), was predicted to agree between central
-Pb–Pb at 2.76 and 5.02 TeV within 12% over the reachable window (η − y_beam from −4.5 to −3.6); it agreed at −4.46
-(1.02) and drifted to 1.15 at −3.71. That window is far from the beams; the data at 5.02 stop at η = 5. A reproduction
-(Feynman 1969; Bjorken 1983; Benecke et al. 1969; the data of ALICE 2013, 2017, 2023, CMS 2015, CMS and TOTEM 2014).
-The reading is the series': the detector's polar direction is filled evenly under boosts, neither on the sphere nor in
-the turn; the experiments already bin it in the log of a half-slope; the weight has no total, so no π; and how many
-particles there are is the beams' energy's, the play's.
+A particle leaving a collision at polar angle θ from the beam is held by the detector's polar chord, h = (1 − cos θ)/2,
+v = (1 + cos θ)/2, h + v = 1; for a massless particle cos θ is its velocity along the beam, so this is the boost's chord
+(§2, "Boosts"). The experiments' pseudorapidity is η = ½ ln(v/h) = −ln t, t = tan(θ/2) the half-angle slope: the
+logarithm of a slope, on which equal ratios are equal steps, and dη/dh = −1/(2hv), the boost's weight. Three laws could
+fill that chord: evenly on the sphere (flat in h; sech² η per unit η), evenly in the polar angle (1/√(hv) per unit h;
+sech η), and evenly under boosts (1/(2hv) per unit h; flat in η). The first and the last are rational on it. The turn's
+has a root, since this is the cosine's chord and not the slope's, on which it is 1/(h² + v²) (§2). [exact]
+
+RAP read five HEPData tables, predictions committed first. On proton–proton collisions at 5.02, 8 and 13 TeV over |η| ≤
+2, each law with one scale fitted, the root mean square of the log residual is 0.028 to 0.047 for the boost's law, 0.43
+to 0.45 for the turn's and 0.84 to 0.86 for the sphere's. The mean density over 1.6 ≤ |η| ≤ 2 is 1.07 to 1.14 times that
+over |η| ≤ 0.4, where the other two want about 0.32 and 0.10. So over |η| ≤ 2, and to within 7 to 14%, the detector's
+polar direction is filled evenly under boosts. What is left is a shallow dip in the middle, which the particles' masses
+are known to make: flat in η is even under boosts only for a particle with none. The plateau stops, and the weight does
+not: CMS and TOTEM's forward density (5.3 < |η| < 6.4, 8 TeV) is 0.59 of the central, ALICE's at 4 < η < 5 (5.02 TeV)
+0.84. That the beams' energy sets where is the known account, and the test of it here was killed.
+
+That test was limiting fragmentation: the density read against the beam's own σ (η − y_beam, a division in σ, y_beam the
+beam's rapidity). In central lead–lead collisions the density at 5.02 TeV was foretold to be within 12% of that at 2.76
+TeV over the reachable window, η − y_beam from −4.5 to −3.6. The four ratios are 1.02, 1.06, 1.10 and 1.15, and the last
+killed it, by 0.03, where the readings are known to 4 or 5% each. They grow toward the beam and do not settle; but the
+window is far from the beams, since the data at 5.02 stop at η = 5. [data: RAP]
+
+Between a proton beam and a lead beam of one magnetic rigidity, at energies far over the masses, the nucleon–nucleon
+frame is σ = 208/82 = 104/41, the Doppler factor squared, rational; its rapidity, ½ ln σ, is the 0.465 the experiments
+quote. That is arithmetic, and no proton–lead data were read. The plateau is a reproduction (Feynman 1969; Bjorken 1983;
+the law whose test was killed is Benecke et al.'s, 1969; the data of ALICE 2013, 2017, 2023, CMS 2015, CMS and TOTEM
+2014). The reading is the series': the experiments already bin the polar direction in the log of a half-slope; the
+weight has no total, and nothing here asks for one; and how many particles there are is the beams' energy's, the play's.
 
 ## 7. Distance
 
@@ -1936,14 +1987,6 @@ hemispherical vantage's; the receiver's own form, paint unchanged and the share 
 
 The disc whose share pairs near and far, with the sources that pair so, is §6.1's (ISX, PRX), and the same share in
 circuits, collisions, lenses and glass, with the pendulum's and Kepler's counted periods, is §6.5's (RWX).
-
-The same share sorts other classical cases on two charts (RWX, `plans/rwx-plan.md`). Read as a ratio, s ↔ 1/s makes a
-crossover: the RC divider's low-pass and high-pass shares 1/(1 + s²) and s²/(1 + s²), s = ωRC, half each at s = 1.
-Read through the level, s = sinh(½ ln k), the exchange leaves the share unchanged and the corner is a stationary best
-point: the elastic collision, the matched load and Fresnel at normal incidence each give 4k/(1 + k)² = sech²(½ ln k),
-and the series RLC 1/(1 + s²) with s = 2Q·sinh(ln(ω/ω₀)). The pendulum (T·√(g/ℓ) a function of the amplitude) and
-Kepler (T·√(GM/a³) = 2π) are the bounce's move: a counted period gives a size once g or GM is carried in. [exact; the
-formulas classical, the sorting a reading, not blind]
 
 ### 7.3 The distance ladder as a tower [data, simulation]
 
@@ -3357,8 +3400,8 @@ The kinds are §13.1's: N for what each route needs, Q for two questions, # for 
 | Reading a stream's tail index in real time | the beam's hold band, widened, its steps one bit a cycle with no call; the pivots' variance, a writer's moment carried in six running sums (no sample stored), gave α within 0.89 to 1.01 of it on five LIGO readings (α ½ to 2), and true where the law's centre was off | an estimator over a stored sample (Hill's, from the largest order statistics): the record kept and sorted; raced in HLR, the six sums against Hill on a top k, two writer's records: the beam's error 0.059, Hill's 0.065 at k = 256, 0.035 at 1024 and 0.034 at 4096 (the beam's band set at 0.031 killed by 4096) | N | TIX, HLR |
 | What a write carries | one bit a read (R1660); a write, the slot kept of K, a synthesis of log₂ K reads (R1664; the same write by parallax or the handover, BYS), on K equal-heat slots placed from K alone, no data needed to set them: log₂ K bits less the paint's contrast with the stage (8.000 bits a byte for the turn's paint, 7.50 for Jeffreys's) | the plug-in entropy of a stored sample in bins, Shannon's; the same numbers, 47 of 47 within tolerance on LIGO and KiDS | N | WRI |
 | A boost | the slope β, the Doppler σ or the light-cone share, rational; boosts multiply σ; no total, so no π | the rapidity added, a logarithm a boost | N | HYP |
-| A drone's attitude, from the gyro | the Cayley step or MRPs: no root or trigonometric call a step, the shadow switch the exchange; agrees with the exponential 10³–10⁴ times below the gyro's error | the quaternion exponential: four calls a step (two roots, a sine, a cosine) | N | DRN |
-| Particles filling the polar direction | the detector's chord h = (1 − cos θ)/2 and η = −ln t, the log of the half-slope; the plateau is the boost's weight 1/(2hv), read in η without conversion; a p–Pb frame is σ = 104/41, the Doppler factor squared | the polar angle θ and the rapidity, a logarithm; the frame shift 0.465 | N | RAP |
+| A drone's attitude, from the gyro | the Cayley step or MRPs: no root or trigonometric call a step, the shadow switch the exchange; agrees with the exponential to 10³–10⁴ times below the gyro's error by the Cayley step, 10⁹ and more by the MRPs | the quaternion exponential: four calls a step (two roots, a sine, a cosine) | N | DRN |
+| Particles filling the polar direction | the detector's chord h = (1 − cos θ)/2 and the boost's weight 1/(2hv) on it, rational, with no total; a p–Pb frame is σ = 104/41, the Doppler factor squared, rational | the polar angle θ, even in it a root on that chord; the rapidity, a logarithm, the experiments' η = −ln t for a massless particle; the frame shift 0.465 | N | RAP |
 | Gravity's equations from reads summed | faced reads summed give Newton's field, Gauss and Poisson exactly; no inverse square put in; π only in the 4π, the total over every facing | Newton by the inverse square, Gauss, Poisson; general relativity's nonlinear part (perihelion, strong field), which a linear sum cannot give | Q, limit | GEQ |
 | Light's full bend from a tensor paint | each read carries T_μν; summed, the linearized metric, γ = 1, deflection 4M/b with no π; a scalar paint gives γ = 0 or −1 | linearized general relativity, Green's function 1/\|x − x′\|; Cassini γ − 1 = (2.1 ± 2.3) × 10⁻⁵ | reproduction | TNS |
 | The field from one hemisphere at a time | each face reads its hemisphere in slopes, measure (1 + \|s\|²)^{−3/2}; Newton from one hemisphere; a reader's coupling 1 + β² (tensor), 1 − β² (Nordström); π only at declared totals | the whole-sphere Green's function, 4π; the massive-particle bend (1 + β²)2M/(bβ²) | N (no whole sphere) | SHF |
@@ -3946,7 +3989,8 @@ record. By section:
   `plans/mvm-plan.md`, `plans/ldl-plan.md`, `plans/acc-plan.md`, `plans/cos-plan.md`, `plans/clm-plan.md`,
   `plans/lgs-plan.md`, `plans/lns-plan.md`, `plans/kpl-plan.md`, `plans/den-plan.md`, with their `runs/`; the full
   account as it stood in the old *Reads and Writes*'s §7, `papers/archive/rw/rw-gravity-record.md`; one share
-  elsewhere, `plans/isx-plan.md`, `plans/prx-plan.md`, `plans/rwx-plan.md`, `plans/bls-plan.md`, `plans/abr-plan.md`.
+  elsewhere, `plans/isx-plan.md`, `plans/prx-plan.md`, `plans/rwx-plan.md`, `plans/bls-plan.md`, `plans/abr-plan.md`,
+  with their `runs/`.
 - §6.4: the read–write tick bounded by measured orbits (Mercury's perihelion, the double pulsar, late reads against the
   ephemerides), `plans/tck-plan.md`, `runs/tck/`; gravity as a read–write cycle, `plans/rwc-plan.md`, `runs/rwc/`; the
   limit for a write that keeps a slot, `plans/zno-plan.md`, `runs/zno/`; one Cauchy reading another,
@@ -3958,7 +4002,9 @@ record. By section:
   `runs/cdw/`; overlapping Cauchys, `plans/sep-plan.md`, `runs/sep/`; a tunnel's mass from a dip's total,
   `plans/ocd-plan.md`, `runs/ocd/`; the figures of §6.4.1 to §6.4.4 worked again, `runs/physics-cold/fourth.py` to
   `runs/physics-cold/seventh.py`.
-- §6.6: Rutherford's scattering in half-slopes, `plans/rut-plan.md`, `runs/rut/`.
+- §6.6 to §6.8: Rutherford's scattering in half-slopes, `plans/rut-plan.md`, `runs/rut/`; a drone's attitude,
+  `plans/drn-plan.md`, `runs/drn/`; the rapidity plateau, `plans/rap-plan.md`, `runs/rap/`; the figures of §6.5 to §6.8
+  worked again, `runs/physics-cold/eighth.py`, `runs/physics-cold/eighth-ge.py`.
 - §7: parallax as a sum of reads, `plans/pxs-plan.md`, `runs/pxs/`, after `plans/tri-plan.md`; parallax from the corner,
   `plans/pxc-plan.md`, `runs/pxc/`; the ladder, `plans/lth-plan.md`, `plans/ltr-plan.md`; many standpoints,
   `plans/stc-plan.md`, `runs/stc/`.
@@ -4003,6 +4049,10 @@ Pb–Pb collisions at √s_NN = 5.02 TeV. *Physics Letters B* 772, 567–577. HE
 ALICE Collaboration (2023). System-size dependence of the charged-particle pseudorapidity density at √s_NN = 5.02 TeV
 for pp, p–Pb, and Pb–Pb collisions. *Physics Letters B* 845, 137730. HEPData ins2070408.
 
+Alonso-Álvarez, D., Wilson, T., Pearce, P., Führer, M., Farrell, D. and Ekins-Daukes, N. (2018). Solcore: a multi-scale,
+Python-based library for modelling solar cells and semiconductor materials. *Journal of Computational Electronics* 17,
+1099–1123.
+
 Arecchi, F. T., Courtens, E., Gilmore, R. and Thomas, H. (1972). Atomic coherent states in quantum optics. *Physical Review A* 6, 2211–2237.
 
 Arnold, B. C. and Brockett, P. L. (1992). On distributions whose component ratios are Cauchy. *The American
@@ -4015,6 +4065,9 @@ observed during spacecraft flybys of Earth. *Physical Review Letters* 100, 09110
 
 Aspden, R. S., Padgett, M. J. and Spalding, G. C. (2016). Video recording true single-photon double-slit interference.
 *American Journal of Physics* 84, 671. Data: University of Glasgow Enlighten, doi:10.5525/gla.researchdata.281.
+
+Aspnes, D. E. and Studna, A. A. (1983). Dielectric functions and optical parameters of Si, Ge, GaP, GaAs, GaSb, InP,
+InAs, and InSb from 1.5 to 6.0 eV. *Physical Review B* 27, 985–1009.
 
 Atherton, H. W. et al. (1985). Direct measurement of the lifetime of the neutral pion. *Physics Letters B* 158, 81–84.
 
@@ -4065,6 +4118,9 @@ Bramon, A., Garbarino, G. and Hiesmayr, B. C. (2004). Quantitative complementari
 *Physical Review A* 69, 022112.
 
 Breit, G. and Wigner, E. (1936). Capture of slow neutrons. *Physical Review* 49, 519–531.
+
+Brewster, D. (1815). On the laws which regulate the polarisation of light by reflexion from transparent bodies.
+*Philosophical Transactions of the Royal Society* 105, 125–159.
 
 Bridgman, P. W. (1922). *Dimensional Analysis.* Yale University Press.
 
@@ -4264,6 +4320,9 @@ Statistics* 37, 643–656. (Not opened.)
 
 Jeffreys, H. (1946). An invariant form for the prior probability in estimation problems. *Proceedings of the Royal Society A* 186, 453–461.
 
+Jellison, G. E. (1992). Optical functions of GaAs, GaP, and Ge determined by two-channel polarization modulation
+ellipsometry. *Optical Materials* 1, 151–160.
+
 Kerr, R. P. (1963). Gravitational field of a spinning mass as an example of algebraically special metrics. *Physical
 Review Letters* 11, 237–238.
 
@@ -4319,6 +4378,9 @@ National Academy of Sciences* 15, 168.
 
 Hughston, L. P., Jozsa, R. and Wootters, W. K. (1993). A complete classification of quantum ensembles having a
 given density matrix. *Physics Letters A* 183, 14–18.
+
+Humphreys-Owen, S. P. F. (1961). Comparison of reflection methods for measuring optical constants without polarimetric
+analysis, and proposal for new methods based on the Brewster angle. *Proceedings of the Physical Society* 77, 949–957.
 
 Ignatowski, W. von (1910). Einige allgemeine Bemerkungen zum Relativitätsprinzip. *Physikalische Zeitschrift* 11,
 972–976.
@@ -4432,6 +4494,10 @@ Newton, I. (1687). *Philosophiæ Naturalis Principia Mathematica.* London.
 Niven, I. (1956). *Irrational Numbers.* Carus Mathematical Monographs 11. Mathematical Association of America.
 
 Nordström, G. (1913). Zur Theorie der Gravitation vom Standpunkt des Relativitätsprinzips. *Annalen der Physik* 42, 533–554.
+
+Nunley, T. N., Fernando, N. S., Samarasingha, N., Moya, J. M., Nelson, C. M., Medina, A. A. and Zollner, S. (2016).
+Optical constants of germanium and thermally grown germanium dioxide from 0.5 to 6.6 eV via a multisample ellipsometry
+investigation. *Journal of Vacuum Science & Technology B* 34, 061205.
 
 Núñez-Yépez, H. N., Guillaumin-España, E. and Gonzalez-Villanueva, A. (1998). Newtonian approach for the
 Kepler-Coulomb problem from the point of view of velocity space. arXiv:physics/9809028.

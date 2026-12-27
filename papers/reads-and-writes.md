@@ -5408,7 +5408,7 @@ hold the motion meanwhile, classically the field; that is not worked here. The m
 is new (R1698).
 
 **Neighbouring cases** (physics §6.5–6.8). Rutherford scattering by the half-slope, s·b = d/2 from Hamilton's hodograph
-and the exchange, within the Geiger–Marsden counts (gold 0.90 to 1.29, silver at 15° killing the ±50% band; RUT); flybys
+and the exchange, within the Geiger–Marsden counts (gold 0.89 to 1.28, silver at 15° killing the ±50% band; RUT); flybys
 four of five within 0.13%, Galileo off by 0.62%. A drone's attitude agrees with the exponential to 8.9·10⁻⁵ rad at worst
 in the Cayley chart and to 1.4·10⁻¹¹ in the modified Rodrigues one, against gyro errors of 10⁻² to 10⁻¹ rad, no root or
 trig call a step, gimbal lock being the angle chart's and not the turn's (DRN). The rapidity plateau on the detector's

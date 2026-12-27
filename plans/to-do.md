@@ -78,6 +78,10 @@ commit a paper or a book scan; give the file to a session instead.
   Mathematical Statistics* 40, 1083–1085, doi:10.1214/aoms/1177697613. Free at Project Euclid, but the page came to a
   session empty; it should open in a browser. *What it settles:* whether a small result listed as not found, the Cauchy as
   the only law unchanged by one fixed rational slope, is a case of his.
+- [ ] **Anderson et al. 2008**, "Anomalous orbital-energy changes observed during spacecraft flybys of Earth", *Physical
+  Review Letters* 100, 091102, doi:10.1103/PhysRevLett.100.091102. Only its table is wanted, and of that the deflection
+  angle in the row for Galileo's first flyby (1990). *What it settles:* a later paper gives 47.46°, and the law wants
+  47.73°. If the original has 47.7°, the one flyby that missed (RUT) was a slip in copying.
 - [ ] **Arnold 1979**, "Some characterizations of the Cauchy distribution", *Australian Journal of Statistics* 21,
   166–169. The nearest paper to the Cauchy note's (b), known only from a search's summary.
 

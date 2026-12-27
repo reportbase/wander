@@ -10645,6 +10645,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1923** (27 Dec 2026; Tom, asked whether to make the 45 repairs to §6.5 to §6.8 of the physics paper and record the
+  wording on an absorbing surface: "yes, make the 45 repairs and record the ruling"). **On an absorbing surface what
+  lies on it moves the dip's place as well as its floor. The place is nearly the index's alone, and tells nothing of so
+  small a loss. The floor holds the loss and the film together, added outright in the amplitude, and names neither
+  until the other is known. Never say that the place reads the loss, that the film leaves it unmoved, or that the two
+  add in quadrature.** Refines R1502, and keeps of it that κ and d/λ are both ratios, unmoved by scaling, and that the
+  floor holds more than the loss. What it takes back is "the place depends on n and κ alone", and R1501's "the place
+  reads the material (κ, a ratio)". On the germanium wafer, by the run's own film, the place moves 0.06° in the middle
+  case and 0.24° at most, where the loss moves it 0.01° and 0.06°. The loss and the film together are 0.996 to 1.000 of
+  their sum, and 1.21 to 1.40 times the root of their squares. With κ left out the bare surface misses the place by
+  less than with it, so the place is no test of κ. It is R1920 over again, in optics: what lies near moves both. No
+  run's verdict changes; no new number (R1698). `plans/physics-cold-8.md`, `runs/physics-cold/eighth-ge.py`.
 - **R1922** (27 Dec 2026; Tom, asked whether to make the four repairs from the cold read of §10 and §11 and record its
   two wordings: "Repair and record"). **A record's key holds the rule for the place across where no record tells it:
   under the handover, and for a thing that moves. For a thing that holds still, read by the first page's write, kept
@@ -14671,6 +14683,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The physics paper's §6.5 to §6.8 repaired** (27 Dec 2026; Tom, asked whether to make the repairs and record the
+  wording: "yes, make the 45 repairs and record the ruling"; `plans/physics-cold-8.md`, "What was done"; R1923). *Reads
+  and Writes in Physics*, all 45. The crossover keeps one part of a pair and the best point the product of both, with
+  one corner. On the absorbing surface the floor is a quarter of R_s times the breaking's square, loss and film add
+  outright, the film moves the place too, and two killed predictions are told. The flybys check a published table, and
+  the counts' fitted power is set against the law's own at the same angles. No gimbal lock is no gain of the rational
+  charts, since any turn held whole has none. That the beams' energy ends the plateau is the known account and not
+  shown here. §7.2 only points to §6.5, §13.2 has two rows in step, and six references are added. *Reads and Writes*
+  §13 and essay 40 have one figure put right, and the plans of ABR, RWX, DRN and RAP carry dated notes. No run's
+  verdict changes; no premise moves; no new number.
 - **The physics paper read cold, its §6.5 to §6.8** (27 Dec 2026; Tom, asked whether to read them next: "yes", then
   "proceed"; `plans/physics-cold-8.md`, `runs/physics-cold/eighth.py`; no ruling). *Reads and Writes in Physics*, lines
   1714 to 1823, checked sentence by sentence by two Claudes that had not seen the work and by me: 45 repairs. Nearly
@@ -17870,6 +17892,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   of two lengths, unmoved by scaling the world (as CNB's β), and so is κ. The place depends on n and κ alone, the depth
   also on d/λ: R1315's lesson (a curve's where reads one thing, its how much everything in view) measured in optics.
   Modest support for the sorting's use; not a test of the framing (R1229). Correction note in `plans/abr-plan.md`.
+  (Refined by R1923: the film moves the place too, and the place tells nothing of so small a κ.)
 - **R1501** (5 Dec 2026; Tom: "Go", to ABR stage 2): the absorbing Brewster dip on measured data (`plans/abr-plan.md`,
   runs 2–3). Solcore's VASE data of a Ge wafer (300–1700 nm at 75°, 77°, 79°) against Nunley's, Aspnes's and Jellison's
   bulk Ge tables, predictions fixed before the data and again before each run. The dip's place, from n and k alone,

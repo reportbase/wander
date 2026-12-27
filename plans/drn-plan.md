@@ -152,3 +152,9 @@ does not show is the textbook failure: at 500 Hz with RK4 the Euler integration 
 below the gyro's error. Against the MRPs, which are RK4 too (1.4 × 10⁻¹¹ at worst in run 1, unchanged by any offset for the
 same reason as Cayley), the Euler angles near the corner are about a million times worse. Two predictions killed (Q2, Q4),
 kept as killed.
+
+*27 December 2026 (`plans/physics-cold-8.md`): two figures above are off. The shortest flight has 8,798 steps and not
+9,648. And the Euler angles lost up to six orders on a flight whose ground truth came within a degree of the corner, and
+nearly eight on one that came no nearer than 85.7°, not "up to five"; by the MRPs they were 3,000 to 2 million times
+worse over the seven near cases. The Cayley steps' result being the same at every offset is by construction, the script
+multiplying by the frame afterward. No verdict changes.*
