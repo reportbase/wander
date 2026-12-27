@@ -111,6 +111,14 @@ patches: a pair, three members by which way they lean, and three at once. New fo
 `runs/k-for-three/check.py`: a read to each pair leaves (K² + 1)/2 kinds of place for an odd K and as many for the even K
 after it, never over 24 of a kind, with slivers where three edges all but meet. No ruling, and nothing in the paper changed.
 
+*`next-door.html`, the place next door (27 Dec 2026, Tom, asked whether to build a page of a leaning answer, after
+"help me understand": "yes, build the demo page").* `plans/claim-demos.md`, section 29; §5's "A lean and the next
+places", C5.85, C5.86 (R1912, R1914). `read` is one read of the write with next door kept by the chance `p`, or a blur
+one move wide; `lineOf` the next line, `against` being the worst there is; `growth` a place's growth a read, by the
+mean of the squares and in the middling run. Running away is of the mean, and the middling run closes in well past it.
+`?p=` 0 to 1 or `blur`, `?wide=1` or `0.5`, `?line=one`, `quarter` or `against`, `?thing=still`, `?go=0`.
+`window.__door`. No text on it.
+
 *`two-dials.html`, two dials (27 Dec 2026, Tom, asked whether to build two dials that show the cycle multiplying where
 packaging only adds: "yes").* `plans/claim-demos.md`, section 28; §15b's "Packaging adds and the cycle multiplies",
 C6a.3 (R1795). A big wheel with K₁K₂ places and a hand, and a chain to small wheels with dials of K₁ and K₂. `how` is

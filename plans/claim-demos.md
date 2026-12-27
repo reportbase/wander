@@ -33,6 +33,7 @@ holds: title, controls and figures, no text.
 | The turn, and the ring the K places make | `join.html` | yes, the ring: the join cut |
 | The density, and no other | `any-centre.html`, `swing.html` | yes: a and b as two buckets, whose density has no peak at its centre; a cut that is right at some K and at no others |
 | The bit | `swing-byte.html` | yes: the same wait every time; home off the middle |
+| An answer may lean | `next-door.html` | yes: next door kept as often as you say; lines picked against it |
 | The quantization loss | `steps-to-come.html` (`nested-levels.html` and `snap-path.html` use it) | yes: places not cut in the middle |
 | The rest is paint | `join.html`, `k-chord.html`, `compare.html`: the paint swapped, the places the same | the claim is that nothing breaks |
 
@@ -658,3 +659,25 @@ page is unchanged; its descriptions say so.
 **What it does not show.** That two reads are ever taken at once: the dials go together because the chain does, and "in no order" means across acts taken in any order (R1780). Nor that the primes say how members are packaged; they do not. Nor the finest split, into K's prime powers, which takes more than two dials.
 
 **Checked.** The page's own numbers, for every two counts from 2 to 9 and every place, 1,936 in all: each dial's place read off its own hand is the one counted off, near both edges and in the middle; the places that fit are as many as the largest shared factor where the two are read in no order, and one alone where they are read one inside the other; and with one dial looked at, K₂ or K₁. (7, 5) at 6 is in place 2, kept as (0, 2) read two then three and (1, 0) read three then two, as in `runs/prime-share/packaging.txt`. At 9 and 6, 36 of 54 cells are never met. A small dial taken once round moves the big hand by its share. Every button, dragging the big hand and a small one, the row, the table, the squares, the keys, a tap on a phone's screen, reduced motion, light and dark, and windows of 390 and 320, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 29. The place next door (`next-door.html`)
+
+27 December. Tom, asked whether to build a page of a leaning answer, after "yes.   help me understand" of R1914: "yes, build the demo page". The passage is §5's "A lean and the next places" (C5.85, C5.86; R1912, R1914).
+
+**What it shows.** The write, with an answer that is sometimes the place next door. Home goes to the middle of what was kept, and the next places are as wide as that step, or half as wide. The place kept is grey when it is right and green when it is not. Under it are the widths of the places, a line a doubling, with 400 other runs behind, eight in ten of them in the band and their mean by the squares a line.
+
+**The two parts.** The quantization loss and the lean's own part are the squares on the short sides of a right-angled triangle, and the two together the one on the long side: a writer's drawing. A frame has what 400 runs missed.
+
+**What is taken away.** The right answer: next door as often as the visitor says, to always. The room a line leaves: the same line, a quarter turn each time, or the line picked against it, on which the thing lies just past the first place, or straight across from home when it is nearer than that. And the lean's going with the places: a blur one move wide in its stead, by which home does not run away.
+
+**Every case.** Twenty-five chances from never to always on the three kinds of line. A bar is how much a place grows a read, by the mean of the squares (for lines picked against it, by the count |e|² + ½ s²), and a small line is the middling run. They are worked out on the page, on 1,500 runs each, thinned at each read by the squares of their steps.
+
+**What it taught.** *Running away is said by the mean of the squares, and the middling run goes on closing in past it.* With a thing that holds still and places as wide as the step, the mean grows from about 0.50, 0.42 and 1/12, as `runs/lean-turned/check.py` has it. The middling run grows only from about 0.8, 0.7 and 0.2 (on the page's own numbers, to about 0.04). Between the two most runs close in and a few go far. R1912 and R1914 are of the mean of the squares, and say so in §5; the first page says "run away" and no more.
+
+*On lines picked against it, by the half, home is left behind.* Its steps shrink and it cannot run away, but a thing that moves goes from it. That is R1910's: a line that does not serve leaves home away from the thing.
+
+**What is put in.** The thing, its moves (a bell, one move long by the mean of the squares), how often next door is kept, and the blur.
+
+**What it does not show.** The ring. It is flat, near home; on a ring K is never under 2, so a place cannot grow without end. Nor which lean anything in the world has.
+
+**Checked.** At all 84 settings the frame's square was within 0.04 of w²/12 + p w², or of w²/12 and the blur's own square, by the square of a place's width, on one line and by quarter turns; on lines picked against it it is ¼ and p, the worst place a thing can be in, to 0.05. The three crossings above. The ball was in view at each of 60 looks at the fastest growing case. Every button, a press on the last figure and its keys, reduced motion, light and dark, and windows of 1,000, 390 and 320, with no errors and nothing off the side. `npm test` was not run, nor a real phone.

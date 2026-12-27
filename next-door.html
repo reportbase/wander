@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The place next door</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages; gold marks the nexus alone. The page carries no text: the account is the
+   paper's, section 5, "A lean and the next places" (Tom, 21 Dec 2026). Green is a wrong answer and what it costs. */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --off: #12915a;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --off: #3ecf8e; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --off: #3ecf8e; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: flex-end; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl > span { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.duo .figure { display: flex; flex-direction: column; gap: 14px; justify-content: center; }
+#all { cursor: pointer; -webkit-tap-highlight-color: transparent; touch-action: pan-y; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 10px; }
+  .duo { display: contents; } .controls { order: 1; } #cardPast { order: 2; } #cardAll { order: 3; } #cardSq { order: 4; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>The place next door</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="ctl"><span id="lp">The place next door is kept</span><div class="seg" id="segP" role="group" aria-labelledby="lp"></div></div>
+    <div class="ctl"><span id="lw">The next places, by home's last step</span><div class="seg" id="segF" role="group" aria-labelledby="lw"></div></div>
+    <div class="ctl"><span id="ll">The next read's line</span><div class="seg" id="segL" role="group" aria-labelledby="ll"></div></div>
+    <div class="ctl"><span id="lt">The thing</span><div class="seg" id="segT" role="group" aria-labelledby="lt"></div></div>
+    <div class="ctl"><span id="lr">Reads</span><div class="seg" role="group" aria-labelledby="lr">
+      <button type="button" id="bPlay">Go on</button><button type="button" id="bOne">One read</button><button type="button" id="bNew">Begin again</button></div></div>
+  </div>
+
+  <div class="duo">
+    <div class="figure"><svg id="plane" viewBox="0 0 400 400" role="img" aria-label="Home in the middle, its places across the line of the read, and the thing, a dot with a ring as wide as one of its moves. The place kept is grey when it is the right one and green when it is the one next door; then home goes to its middle, and the new places are drawn by that step"></svg></div>
+    <div class="figure" id="cardSq"><svg id="squares" viewBox="0 0 400 400" role="img" aria-label="Three squares on a right-angled triangle, by the width of a place, which is the line beneath: grey, the quantization loss; green, the lean's own part; and the two together. The dark frame is how far off home was after a read, measured on 400 runs"></svg></div>
+  </div>
+  <div class="figure" id="cardPast"><svg id="past" role="img" aria-label="The reads so far, a line for each doubling of a place's width, the heavier line one move of the thing: a square a read, green where the place next door was kept. The pale band holds eight in ten of 400 other runs, and the dark line is their mean by the squares"></svg></div>
+  <div class="figure" id="cardAll"><svg id="all" tabindex="0" role="slider" aria-valuemin="0" aria-valuemax="1" aria-label="Every chance of the place next door at once, from never to always, with a row for one line, for quarter turns and for lines picked against it. A bar up is places that grow from read to read by the mean of the squares, and a bar down places that shrink. The small line on each is the middling run. A press takes that chance and that row's line, and the arrow keys change the chance"></svg></div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // THE PLACE NEXT DOOR (27 Dec 2026, Tom: "yes, build the demo page"; asked for after "help me understand", of R1912 and R1914).  An answer that
+  // leans: the place the thing is in is kept, or now and then the one beside it, to either side alike.  Home goes to the middle of whichever was
+  // kept, and the next places are as wide as the step it took.  So a miss makes a step longer, a longer step makes wider places, and wider places
+  // a larger miss.  Whether that dies down or feeds itself is what the page shows (the paper, section 5, "A lean and the next places").
+  //
+  // What a read misses is two parts, by the squares: the quantization loss, w w / 12, and the lean's own, p w w, p being the chance of next door.
+  // By places as wide as the step home cannot run away on any lines while the second is the smaller, p under 1/12.  On one line there is room up to
+  // about a half and by quarter turns two in five; by places half as wide, any chance.  "Runs away" is said by the mean of the squares, over many
+  // runs: the middling run can go on closing in while a few go so far that the mean grows.  So the figures have both.
+  //
+  // A blur has a width of its own, here one move of the thing, which wider places do not make any wider, and home cannot run away by it.
+  //
+  // Flat, near home: on the ring K is never under 2, so there a place cannot grow past a quarter of the way round (as follow.html says).  The
+  // thing, its moves and its answers are made up, and it is evidence of nothing (R1698).
+  var MANY = 400, N = 60, BEAT = 950, BLUR = -1;
+  var CH = [[0, 'Never'], [0.05, '1 in 20'], [1 / 12, '1 in 12'], [0.2, '1 in 5'], [0.5, '1 in 2'], [1, 'Always'], [BLUR, 'A blur instead']];
+  var FS = [[1, 'As wide'], [0.5, 'Half as wide']], LINES = [['one', 'The same'], ['quarter', 'Turned a quarter'], ['against', 'Picked against it']], THINGS = [['moves', 'Moves'], ['still', 'Holds still']];
+  var $ = function (id) { return document.getElementById(id); }, css = function (v) { return 'var(' + v + ')'; }, f1 = function (x) { return x.toFixed(2); };
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var q = new URLSearchParams(location.search);
+  var state = { p: 0.2, f: 1, line: 'quarter', thing: 'moves', on: false };
+  function bell(m) { return m * Math.sqrt(-2 * Math.log(1 - Math.random())) * Math.cos(2 * Math.PI * Math.random()); }
+
+  // ── ONE READ ──
+  // x, y: from home to the thing, in moves of the thing; s: home's last step; a: the line of the last read
+  function run0() { return { x: 0.6 * (Math.random() - 0.5), y: 0, s: 1, a: 0, k: 0 }; }
+  function move(r) { if (state.thing !== 'moves') return [0, 0]; return state.line === 'one' ? [bell(1), 0] : [bell(Math.SQRT1_2), bell(Math.SQRT1_2)]; }
+  // the line: the same, a quarter on from the last, or the one of all lines that is worst for it, on which the thing lies just past the first
+  // place, or straight across from home where it is nearer than that (runs/lean-turned/check.py)
+  function lineOf(r, w, line) { if (line === 'one') return 0; if (line === 'quarter') return r.k % 2 ? Math.PI / 2 : 0;
+    var d = Math.hypot(r.x, r.y), to = Math.atan2(r.y, r.x), side = r.k % 2 ? 1 : -1; return to + side * (d > w ? Math.acos(Math.min(1, w * (1 + 1e-9) / d)) : Math.PI / 2); }
+  function read(r, p, f, line) { var w = f * r.s, a = lineOf(r, w, line), ux = Math.cos(a), uy = Math.sin(a), v = r.x * ux + r.y * uy, z = Math.random();
+    var i = Math.floor((v + (p === BLUR ? bell(1) : 0)) / w), right = Math.floor(v / w), off = p === BLUR ? 0 : z < p / 2 ? 1 : z > 1 - p / 2 ? -1 : 0;
+    i += off; var t = (i + 0.5) * w, left = v - t;
+    // the thing's place has no last digit, and a number here has: finer ones are drawn as the places come to need them
+    r.x -= t * ux + (Math.random() - 0.5) * w * 1e-9 * ux; r.y -= t * uy + (Math.random() - 0.5) * w * 1e-9 * uy; r.s = Math.abs(t); r.a = a; r.k++;
+    return { w: w, a: a, i: i, t: t, wrong: i !== right, left: left }; }
+
+  // ── MANY RUNS ──  the one that is drawn, and 400 others at the same reads
+  var one, crowd, past, miss, last;
+  function rms(a) { var s = 0; a.forEach(function (x) { s += x * x; }); return Math.sqrt(s / a.length); }
+  function others() { var ws = [], l = 0, b = 0, c = 0; crowd.forEach(function (r) { var m = move(r); r.x += m[0]; r.y += m[1]; var o = read(r, state.p, state.f, state.line); ws.push(o.w); l += o.left * o.left / (o.w * o.w); b += o.left * o.left; c += o.w * o.w; });
+    miss.push(state.p === BLUR ? [b, c] : [l, MANY]); if (miss.length > 40) miss.shift();
+    ws.sort(function (x, y) { return x - y; }); return { lo: ws[MANY / 10], hi: ws[MANY - MANY / 10 - 1], rms: rms(ws) }; }
+  function keep(o) { var c = others(); past.push({ w: o.w, wrong: o.wrong, lo: c.lo, hi: c.hi, rms: c.rms }); if (past.length > N) past.shift(); }
+  // so small or so large that the numbers would run out: it begins again, long before anything could be seen of it
+  function spent() { return one.s < 1e-120 || one.s > 1e120 || past[past.length - 1].rms > 1e140; }
+
+  // ── THE PLANE ──
+  var Z = 0;   // how wide the view is, in moves
+  function want(r) { return Math.max(7.2 * state.f * r.s, 2.5 * Math.hypot(r.x, r.y), 1e-150); }
+  // b: the read being drawn, from { x, y } before it; t: 0 the thing has moved, then the place is kept, then home goes and the new places come
+  function drawPlane(b, t) { var o = [], g = b ? Math.min(1, Math.max(0, (t - 0.35) / 0.45)) : 1, e = g * g * (3 - 2 * g), ks = b && b.next !== undefined ? b.next : null;
+    var cx = 0, cy = 0, view = Z, tx = one.x, ty = one.y, next = { w: state.f * one.s, a: lineOf(one, state.f * one.s, state.line) };
+    if (b) { cx = b.t * Math.cos(b.a) * (e - 1); cy = b.t * Math.sin(b.a) * (e - 1); view = Math.exp(Math.log(b.view) + (Math.log(Z) - Math.log(b.view)) * e); }
+    var k = 400 / view, px = function (x) { return 200 + (x - cx) * k; }, py = function (y) { return 200 - (y - cy) * k; };
+    // the places of a read, across its line, home at x0, y0 and an edge there
+    function places(x0, y0, w, a, show) { if (show <= 0 || w * k < 1.5) return; var ux = Math.cos(a), uy = Math.sin(a), n = Math.min(200, Math.ceil(300 / (w * k)) + 1), d = '', far = 600 / k, i;
+      for (i = -n; i <= n; i++) d += 'M' + f1(px(x0 + i * w * ux - far * uy)) + ' ' + f1(py(y0 + i * w * uy + far * ux)) + 'L' + f1(px(x0 + i * w * ux + far * uy)) + ' ' + f1(py(y0 + i * w * uy - far * ux));
+      o.push('<path d="' + d + '" stroke="' + css('--line') + '" stroke-width="1.5" opacity="' + f1(0.75 * show) + '"/>');
+      o.push('<path d="M' + f1(px(x0 - far * ux)) + ' ' + f1(py(y0 - far * uy)) + 'L' + f1(px(x0 + far * ux)) + ' ' + f1(py(y0 + far * uy)) + '" stroke="' + css('--fg') + '" stroke-width="1.5" opacity="' + f1(show) + '"/>'); }
+    if (b) { var ux = Math.cos(b.a), uy = Math.sin(b.a), hx = -b.t * ux, hy = -b.t * uy, far = 600 / k;
+      if (t > 0) { var c = [[b.i, 1], [b.i + 1, 1], [b.i + 1, -1], [b.i, -1]].map(function (z) { return f1(px(hx + z[0] * b.w * ux - z[1] * far * uy)) + ' ' + f1(py(hy + z[0] * b.w * uy + z[1] * far * ux)); });
+        o.push('<path d="M' + c.join('L') + 'Z" fill="' + css(b.wrong ? '--off' : '--line') + '" opacity="' + f1(0.42 * (1 - 0.7 * e)) + '"/>'); }
+      places(hx, hy, b.w, b.a, 1 - e); places(0, 0, next.w, next.a, e);
+      if (e > 0) o.push('<path d="M' + f1(px(hx)) + ' ' + f1(py(hy)) + 'L' + f1(px(cx)) + ' ' + f1(py(cy)) + '" stroke="' + css('--fg') + '" stroke-width="6" stroke-linecap="round" opacity="0.55"/>'); }
+    else places(0, 0, next.w, next.a, 1);
+    if (state.thing === 'moves' && k > 1) o.push('<circle cx="' + f1(px(tx)) + '" cy="' + f1(py(ty)) + '" r="' + f1(Math.min(900, k)) + '" fill="none" stroke="' + css('--fg') + '" stroke-width="1.5" stroke-dasharray="3 5"/>');
+    o.push('<circle cx="' + f1(px(cx)) + '" cy="' + f1(py(cy)) + '" r="10" fill="' + css('--panel') + '" stroke="' + css('--fg') + '" stroke-width="3"/>');
+    o.push('<circle cx="' + f1(px(tx)) + '" cy="' + f1(py(ty)) + '" r="9" fill="' + css('--fg') + '" stroke="' + css('--panel') + '" stroke-width="3"/>');
+    $('plane').innerHTML = o.join(''); }
+
+  // ── WHAT A READ MISSES ──  the squares on the two short sides add to the one on the long side; all by the width of a place
+  function drawSquares() { var m0 = 0, m1 = 0; miss.forEach(function (z) { m0 += z[0]; m1 += z[1]; });
+    var seen = Math.sqrt(m0 / m1), a = Math.sqrt(1 / 12), b = state.p === BLUR ? Math.sqrt(miss.length * MANY / m1) : Math.sqrt(state.p), c = Math.hypot(a, b), m = Math.max(seen, c), o = [];
+    var U = Math.min(300, 360 / (2 * b + a + 0.3 * (m - c)), 330 / (b + 2 * a + (m - c))), W = (2 * b + a) * U, H = (b + 2 * a) * U, X = (400 - W) / 2 + b * U, Y = (372 - H) / 2 + (a + b) * U;
+    a *= U; b *= U; c *= U; m = seen * U;
+    function sq(p, fill, extra) { o.push('<path d="M' + p.map(function (z) { return f1(z[0]) + ' ' + f1(z[1]); }).join('L') + 'Z" fill="' + fill + '"' + (extra || '') + '/>'); }
+    // on the long side, from the foot to the top; the measured one stands about the same middle
+    function on(side) { var ux = a / c, uy = -b / c, nx = b / c, ny = a / c; nx = b / c; ny = -a / c; var mx = X + a / 2 + nx * c / 2, my = Y - b / 2 + ny * c / 2, h = side / 2;
+      ux = -a / c; uy = -b / c; return [[-1, -1], [1, -1], [1, 1], [-1, 1]].map(function (z) { return [mx + h * (z[0] * ux + z[1] * nx), my + h * (z[0] * uy + z[1] * ny)]; }); }
+    sq(on(c), css('--faint'));
+    sq([[X, Y], [X + a, Y], [X + a, Y + a], [X, Y + a]], css('--line'));
+    if (b > 0.5) sq([[X, Y], [X - b, Y], [X - b, Y - b], [X, Y - b]], css('--off'));
+    sq(on(m), 'none', ' stroke="' + css('--fg') + '" stroke-width="2.5"');
+    o.push('<path d="M' + f1(200 - U / 2) + ' 391H' + f1(200 + U / 2) + 'M' + f1(200 - U / 2) + ' 384V398M' + f1(200 + U / 2) + ' 384V398" stroke="' + css('--fg') + '" stroke-width="2" fill="none"/>');
+    $('squares').innerHTML = o.join(''); }
+
+  // ── THE READS SO FAR ──
+  function drawPast() { var slim = $('past').parentNode.clientWidth < 560, X = slim ? 420 : 860, H = slim ? 200 : 230, D = X / N, l = Math.log2, lo = -3, hi = 5, o = [];
+    past.forEach(function (r) { lo = Math.min(lo, l(r.lo), l(r.w)); hi = Math.max(hi, l(r.hi), l(r.w), l(r.rms)); }); lo = Math.floor(lo) - 0.5; hi = Math.ceil(hi) + 0.5;
+    var y = function (w) { return H * (hi - l(w)) / (hi - lo); }, x = function (i) { return X - D * past.length + D * (i + 0.5); }, up = [], dn = [], mid = [], i, gap = H / (hi - lo);
+    if (gap > 5) for (i = Math.ceil(lo); i < hi; i++) o.push('<path d="M0 ' + f1(y(Math.pow(2, i))) + 'H' + X + '" stroke="' + css('--faint') + '" stroke-width="1.5"/>');
+    past.forEach(function (r, i) { up.push(f1(x(i)) + ' ' + f1(y(r.hi))); dn.unshift(f1(x(i)) + ' ' + f1(y(r.lo))); mid.push(f1(x(i)) + ' ' + f1(y(r.rms))); });
+    if (past.length > 1) o.push('<path d="M' + up.concat(dn).join('L') + 'Z" fill="' + css('--hair') + '"/>');
+    if (state.thing === 'moves') o.push('<path d="M0 ' + f1(y(1)) + 'H' + X + '" stroke="' + css('--line') + '" stroke-width="2.5"/>');
+    if (past.length > 1) o.push('<path d="M' + mid.join('L') + '" fill="none" stroke="' + css('--fg') + '" stroke-width="2.5" stroke-linejoin="round"/>');
+    var z = Math.min(9, D - 2); past.forEach(function (r, i) { o.push('<rect x="' + f1(x(i) - z / 2) + '" y="' + f1(y(r.w) - z / 2) + '" width="' + f1(z) + '" height="' + f1(z) + '" rx="1.5" fill="' + css(r.wrong ? '--off' : '--fg') + '" stroke="' + css('--panel') + '" stroke-width="1"/>'); });
+    $('past').setAttribute('viewBox', '0 0 ' + X + ' ' + H); $('past').innerHTML = o.join(''); }
+
+  // ── EVERY CHANCE AT ONCE ──  a thing that holds still, by its last step, so that no size comes in.  By how much a place grows a read: by the mean
+  // of the squares, the many runs thinned at each read by the squares of their steps; and in the middling run, by the mean of the doublings
+  var COLS = 25, RUNS = 1500, GO = 60, SKIP = 20, table = {}, job = 0;
+  function growth(p, f, line) { var a = [], b = [], n, k, sum = 0, mean = 0;
+    // for the lines picked against it the count is |e| |e| + s s / 2, which falls or grows with the step
+    for (n = 0; n < RUNS; n++) { a.push({ x: Math.random() - 0.5, y: line === 'one' ? 0 : Math.random() - 0.5, s: 1, k: n }); b.push({ x: Math.random() - 0.5, y: line === 'one' ? 0 : Math.random() - 0.5, s: 1, k: n }); }
+    for (k = 0; k < GO; k++) { var W = [], all = 0, l = 0, against = line === 'against';
+      a.forEach(function (r) { var v0 = against ? r.x * r.x + r.y * r.y + r.s * r.s / 2 : r.s * r.s; read(r, p, f, line); all += (against ? r.x * r.x + r.y * r.y + r.s * r.s / 2 : r.s * r.s) / v0; W.push(all); });
+      b.forEach(function (r) { read(r, p, f, line); l += Math.log2(r.s); r.x /= r.s; r.y /= r.s; r.s = 1; });
+      if (k >= SKIP) { sum += Math.log2(all / RUNS) / 2; mean += l / RUNS; }
+      var c = [], j = 0, u = Math.random(); for (n = 0; n < RUNS; n++) { while (j < RUNS - 1 && W[j] < (n + u) * all / RUNS) j++; var r = a[j]; c.push({ x: r.x / r.s, y: r.y / r.s, s: 1, k: r.k }); } a = c; }
+    return [sum / (GO - SKIP), mean / (GO - SKIP)]; }
+  function fill() { var f = state.f, id = ++job, todo = []; if (!table[f]) table[f] = { one: [], quarter: [], against: [] };
+    LINES.forEach(function (L) { for (var i = 0; i < COLS; i++) if (!table[f][L[0]][i]) todo.push([L[0], i]); });
+    todo.sort(function (a, b) { return a[1] % 4 - b[1] % 4 || a[1] - b[1]; });
+    (function some() { if (id !== job) return; var t = performance.now(); while (todo.length && performance.now() - t < 14) { var z = todo.shift(); table[f][z[0]][z[1]] = growth(z[1] / (COLS - 1), f, z[0]); } drawEvery(); if (todo.length) setTimeout(some, 16); })(); drawEvery(); }
+  var RH = 84, AW = 860, LEFT = 74;
+  function drawEvery() { var slim = $('all').parentNode.clientWidth < 560, o = [], t = table[state.f]; AW = slim ? 420 : 860; LEFT = slim ? 46 : 74; RH = slim ? 78 : 104; var w = (AW - LEFT) / COLS, low = -1, up = 0.55;
+    if (t) LINES.forEach(function (L) { t[L[0]].forEach(function (g) { if (g) low = Math.min(low, g[0], g[1]); }); }); var u = (RH - 18) / (up - low);
+    LINES.forEach(function (L, n) { var y0 = n * RH + 9 + up * u, on = L[0] === state.line, cx = LEFT * 0.45, cy = (n + 0.5) * RH, k;
+      if (on) o.push('<rect x="1" y="' + (n * RH + 2) + '" width="' + (AW - 2) + '" height="' + (RH - 4) + '" rx="5" fill="none" stroke="' + css('--fg') + '" stroke-width="2"/>');
+      // the row's own picture: the same line, a quarter turn, lines anyhow
+      (L[0] === 'one' ? [0] : L[0] === 'quarter' ? [0, 90] : [12, 63, 101, 158]).forEach(function (d) { o.push('<path d="M' + (cx - 13) + ' ' + f1(cy) + 'h26" stroke="' + css('--fg') + '" stroke-width="2.5" transform="rotate(' + d + ' ' + f1(cx) + ' ' + f1(cy) + ')"/>'); });
+      o.push('<path d="M' + LEFT + ' ' + f1(y0) + 'H' + (AW - 6) + '" stroke="' + css('--line') + '" stroke-width="1.5"/>');
+      for (k = 0; k < COLS; k++) { var g = t && t[L[0]][k]; if (!g) continue; var x = LEFT + k * w, h = u * Math.min(up, g[0]), m = u * Math.min(up, g[1]);
+        o.push('<rect x="' + f1(x + 1) + '" y="' + f1(y0 - Math.max(0, h)) + '" width="' + f1(w - 3) + '" height="' + f1(Math.max(1, Math.abs(h))) + '" fill="' + css(h > 0 ? '--off' : '--line') + '"/><path d="M' + f1(x + 1) + ' ' + f1(y0 - m) + 'h' + f1(w - 3) + '" stroke="' + css('--fg') + '" stroke-width="2"/>'); } });
+    if (state.p !== BLUR) { var X = LEFT + state.p * (COLS - 1) * w + w / 2 - 0.5; o.push('<path d="M' + f1(X) + ' 4V' + (3 * RH - 4) + '" stroke="' + css('--fg') + '" stroke-width="2" stroke-dasharray="2 4"/><path d="M' + f1(X - 7) + ' ' + (3 * RH + 9) + 'h14l-7 -11z" fill="' + css('--fg') + '"/>'); }
+    var s = $('all'); s.setAttribute('viewBox', '0 0 ' + AW + ' ' + (3 * RH + 12)); s.innerHTML = o.join(''); s.setAttribute('aria-valuenow', Math.max(0, state.p).toFixed(2)); }
+
+  // ── THE BEAT ──
+  var act = null, frame = 0;
+  function begin() { if (spent()) start(); act = { t0: 0, m: move(one), x: one.x, y: one.y, b: null, v: Z }; act.far = Math.max(Z, 2.5 * Math.hypot(one.x + act.m[0], one.y + act.m[1])); if (!frame) frame = requestAnimationFrame(go); }
+  function take() { var v = act.far; one.x = act.x + act.m[0]; one.y = act.y + act.m[1]; act.b = read(one, state.p, state.f, state.line); act.b.view = v; Z = want(one); keep(act.b); drawPast(); drawSquares(); }
+  function finish() { if (act) { if (!act.b) take(); act = null; } }
+  function go(now) { frame = 0; if (!act) return; if (!act.t0) act.t0 = now; var t = calm ? 1 : Math.min(1, (now - act.t0) / BEAT), m = Math.min(1, t / 0.25), e = m * m * (3 - 2 * m);
+    if (!act.b) { one.x = act.x + act.m[0] * e; one.y = act.y + act.m[1] * e; Z = act.v + (act.far - act.v) * e; if (m >= 1) take(); }
+    if (act.b) drawPlane(act.b, Math.max(0.01, (t - 0.25) / 0.75)); else drawPlane(null, 1);
+    if (t < 1) frame = requestAnimationFrame(go); else { act = null; if (state.on) { if (calm) setTimeout(function () { if (state.on && !act) begin(); }, BEAT); else begin(); } } }
+  function run(on) { state.on = on; $('bPlay').textContent = on ? 'Stop' : 'Go on'; if (on && !act) begin(); }
+  function start() { one = run0(); crowd = []; past = []; miss = []; for (var i = 0; i < MANY; i++) crowd.push(run0()); one.s = 1; keep(read(one, state.p, state.f, state.line)); }
+  // it opens with its reads so far already made, so that a choice shows at once what comes of it
+  function again() { act = null; start(); for (var i = 1; i < N; i++) { var m = move(one); one.x += m[0]; one.y += m[1]; keep(read(one, state.p, state.f, state.line)); if (spent()) break; } Z = want(one); drawPlane(null, 1); drawPast(); drawSquares(); drawEvery(); if (state.on) begin(); }
+
+  function press(seg, v) { [].forEach.call(seg.children, function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === String(v))); }); }
+  function choice(seg, list, key, then) { list.forEach(function (c) { var b = document.createElement('button'); b.type = 'button'; b.dataset.v = c[0]; b.textContent = c[1]; b.addEventListener('click', function () { set(key, c[0]); }); seg.appendChild(b); }); }
+  var SEG = { p: 'segP', f: 'segF', line: 'segL', thing: 'segT' };
+  function set(key, v) { state[key] = v; press($(SEG[key]), v); again(); if (key === 'f') fill(); }
+  choice($('segP'), CH, 'p'); choice($('segF'), FS, 'f'); choice($('segL'), LINES, 'line'); choice($('segT'), THINGS, 'thing');
+  $('bPlay').addEventListener('click', function () { run(!state.on); });
+  $('bOne').addEventListener('click', function () { if (state.on) run(false); finish(); begin(); });
+  $('bNew').addEventListener('click', again);
+  $('all').addEventListener('click', function (e) { var m = this.getScreenCTM(), x = (e.clientX - m.e) / m.a, y = (e.clientY - m.f) / m.d, w = (AW - LEFT) / COLS;
+    state.line = LINES[Math.max(0, Math.min(2, Math.floor(y / RH)))][0]; press($('segL'), state.line); if (x > LEFT) set('p', Math.max(0, Math.min(COLS - 1, Math.floor((x - LEFT) / w))) / (COLS - 1)); else again(); });
+  $('all').addEventListener('keydown', function (e) { var d = { ArrowUp: 1, ArrowRight: 1, ArrowDown: -1, ArrowLeft: -1 }[e.key]; if (d) { set('p', Math.max(0, Math.min(1, (Math.round(Math.max(0, state.p) * (COLS - 1)) + d) / (COLS - 1)))); e.preventDefault(); } });
+  window.addEventListener('resize', function () { drawPast(); drawEvery(); });
+
+  function asked(key, list, v) { return list.some(function (c) { return String(c[0]) === String(v); }) ? v : state[key]; }
+  var p0 = q.get('p'); if (p0 === 'blur') state.p = BLUR; else if (p0 !== null && isFinite(+p0)) { state.p = Math.max(0, Math.min(1, +p0)); CH.forEach(function (c) { if (Math.abs(c[0] - state.p) < 0.002) state.p = c[0]; }); }
+  state.f = +asked('f', FS, q.get('wide')); state.line = asked('line', LINES, q.get('line')); state.thing = asked('thing', THINGS, q.get('thing'));
+  Object.keys(SEG).forEach(function (k) { press($(SEG[k]), state[k]); });
+  again(); fill(); run(!calm && q.get('go') !== '0');
+  window.__door = { state: state, set: set, growth: growth, read: read, one: function () { return one; }, past: function () { return past; }, miss: function () { return miss; }, table: function () { return table; }, again: again, run: run };
+})();
+</script>
+</body>
+</html>
