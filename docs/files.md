@@ -8,6 +8,13 @@ next read is a read of what was kept; no premise is saved. R1900 (27 Dec 2026), 
 holds still, the least read of the kept place having its home at the middle and twice the K, and not for one that moves,
 where held to the kept place K would never come down. The write keeps its three clauses; no ruling, the paper unchanged.
 
+*A read whose home is the nexus (27 Dec 2026, Tom: "proceed").* `plans/nexus-facts.md`, the section of that name, and
+section 10 of `runs/nexus-facts/check.py`: the second item that note had left open. The nexus and what lies across from
+it are the one read that prefers neither name, and what it costs is the name, which is then wholly which way round the
+read runs. The side of home and the K = 2 place change what they say; level is an answer there; at an even K the places
+are the same as from a member, at an odd K half a place off; two like things joined have their two kept shapes there.
+Not in the paper, and no ruling.
+
 *The kinds of place in §2 (27 Dec 2026, Tom, asked whether to add the count of kinds to section 2: "yes").*
 `papers/reads-and-writes.md` §2, a paragraph after "K is a read's, and not three members' at once", claim C2.42: a read
 to each pair, kept together, leaves (K² + 1)/2 kinds of place at an odd K and as many at the even K after it. Section 9
@@ -166,6 +173,14 @@ each of R1896's three ways, the records written as places counted from home. A r
 thing (0.75, ½ and ¼ at the second act, and nearly every one by the twelfth); records of things spread evenly tell the
 way, and with the paint free the handover makes every record, so the way is not told. Every prediction in
 `plans/key-complete.md` held; output in `check.txt`, about fifteen seconds.
+
+*`runs/key-moving/check.py`, is the key complete for a thing that moves (27 Dec 2026, Tom: "Plan the moving case", then
+"yes" to the run):* one record by the first page's write, four move laws: the record and its key alone place the thing
+at every act, and the handover makes every such record from a still place (exact, in fractions). Then one moving thing
+read from two or three vantages, each with its own record, one record shifted by up to two acts and caught where the
+kept places share no point (a linear check, scipy): never caught with two vantages in the plane; caught at about half
+the acts with three in the plane and with two in space, on every path. Every prediction in `plans/key-moving.md` held;
+output in `check.txt`, about two minutes.
 
 *`runs/read-alone/whole.py`, the Cauchy as the read's mechanism, and which K keep the composition (26 Dec 2026, Tom:
 "it can't be pulled out as a stand alone part . it is the mechanism."; "yes").* The check of R1878 and R1879 (output
