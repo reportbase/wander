@@ -1920,3 +1920,10 @@ says each thing once. Pointers to "A part that is not fixed" go to it. Claims C5
 C5.65 that went with their passages. One bound is said more exactly: by the half with K made the nearest whole number
 home's steps are within 2⅔ of the moves, not twice, and 2.1 is met (`runs/any-part/nearest.py`; C5.50). No ruling is
 recorded, and no premise is changed.*
+
+*27 December 2026, and after that: §10 "What sets the place across" says what rolls the place across for a thing that
+spins about home (Tom: "back to the cycle"; "yes" to the plan and the run; "Draft the line", then "Add and record";
+`plans/what-rolls.md`). The roll is the spin times the wait: even waits give a fixed roll, and waits spread over more
+than a half turn the roll from outside. What was found setting the roll in the world keeps it beside the record; a
+crystal turning each layer by a set part is no cycle. New claim C10.14, new check `runs/what-rolls/spin.py`. No ruling
+is recorded and no premise is moved.*
