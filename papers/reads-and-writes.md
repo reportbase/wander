@@ -4508,11 +4508,11 @@ Pair-keeping algorithms (Bresenham, atan2, rational turns, the median, inverse d
 where their angle forms misrounded, drifted, lost the side or overflowed; CORDIC's gain, the DFT's roots of unity and
 the mean are completions (ALG, 15 of 16, the sixteenth's successor not killed).
 
-**What no record tells** (R1784, R1903). Some numbers belong to no read and to no record of reads. Move everything,
-vantages and all, turn it, make it a thousand times larger or see it in a mirror, and every read is the same. So no
-record tells where the whole stands, which way it is turned, how large it is, which is the thumb's length (R1635), or
-which of a mirror's two it is, which is the orientation's bit (R1771). In space that is three numbers, three, one and a
-bit; in the plane two, one, one and a bit.
+**What no record tells** (R1784, R1903, R1905). Some numbers belong to no read and to no record of reads. Move
+everything, vantages and all, turn it, make it a thousand times larger or see it in a mirror, and every read is the
+same. So no record tells where the whole stands, which way it is turned, how large it is, which is the thumb's length
+(R1635), or which of a mirror's two it is, which is the orientation's bit (R1771). In space that is three numbers,
+three, one and a bit; in the plane two, one, one and a bit.
 
 There is no more of this kind. Two vantages in space, standing apart, in no special place and turned anyhow, reading the
 same five things or more, leave exactly seven numbers free, and more vantages or more things leave the same seven. In
@@ -4530,9 +4530,13 @@ free its first K and its ratio, since a record read by another way loses its thi
 makes every record (§5; R1896, R1903); the rule for the place across (§10; R1783); and which thing in one record is
 which in another (R1708). What the thing is, how much there is, a strength by itself and how long the acts took are no
 record's to tell, being the paint's or an amount (R1705, R1675, R1709). That the first kind is complete is shown. The
-key is complete for a thing that holds still on a pair's ring, by sorting every input of an act; for a thing that moves
-it is not shown. The sorting is a reading, not searched for. **Checked** (`runs/untold/check.py`; `plans/untold.md`;
-`runs/key-complete/check.py`; `plans/key-complete.md`).
+key is complete for a thing that holds still on a pair's ring, by sorting every input of an act. It is complete too for
+one record of a thing that moves, read by the first page's write: the record and its key place the thing at every act,
+and how it moves is the paint. Which acts of two records go together is told by three vantages in the plane or two in
+space, as finely as the places go; with two in the plane it is kept with the records. The move with K held, which puts
+in the most the thing can move, is not shown. The sorting is a reading, not searched for. **Checked**
+(`runs/untold/check.py`; `plans/untold.md`; `runs/key-complete/check.py`; `plans/key-complete.md`;
+`runs/key-moving/check.py`; `plans/key-moving.md`).
 
 **What no record tells about time** (R1788). A record has an order. Each act begins from what the ones before it kept,
 by a move of home or by the handover (§5; R1831, R1882), so which came first is told. How far apart the acts were is

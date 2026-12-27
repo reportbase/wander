@@ -2196,3 +2196,9 @@ vantage's reads taken together (R1772). Near and far by distance along a ray are
 light's. Letters are said. §6.3 is written anew, with §11's lines on the giants. The height's third telling is cut from
 §6.1, and the plain count's second from §6.4.1. Two references are added, and ISD and the star table have their place in
 "Code and data". No run's figure is changed.*
+
+*27 December 2026, and after that: §11 "What no record tells" says the key is complete for one record of a thing that
+moves, read by the first page's write, and that which acts of two records go together is told by three vantages in the
+plane or two in space (Tom: "Plan the moving case", "yes" to the run, "yes" to drafting the ruling and "yes" to
+recording it; drafted as R1904, recorded as R1905 since R1904 was taken meanwhile; `plans/key-moving.md`). C11.3
+changed. No premise moves.*
