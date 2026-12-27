@@ -2,7 +2,7 @@
 
 *25 December 2026. Tom, asked whether to look for what in the world could be the thing that stays put: "yes". Script:
 `runs/what-stays/check.py`, about ten seconds, on streams made for it. No data. Ruled the same day, R1869, and in the
-paper at §5, "Two writes, two questions".*
+paper at §5, "Two writes, two questions". What weighs a record: R1899, `plans/growing-body.md`.*
 
 ## The question
 

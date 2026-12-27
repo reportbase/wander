@@ -1986,3 +1986,9 @@ clause, its places as wide as home's last step, and no longer places half as wid
 put it on the first page"; R1898; `plans/first-count.md`). §5 has "As wide as the step" first, with a ceiling for its
 loss, and "Half the last step" after it as the narrower case; what home misses after a jump is given by both. New
 claim C5.82, new check `runs/first-count/check.py`; C5.46 and C5.66 are changed. No premise is moved.*
+
+*27 December 2026, and after that: a record can be weighed without being kept (Tom: "yes, record the ruling and
+correct section 5"; R1899; `plans/growing-body.md`). §15a has a last passage, "A body that grows". In §5 "Two writes,
+two questions" no longer says that what does the weighing of a record in the world was not found, and "An answer that
+leans" says that a step that shrinks as one over the act needs no count kept. New claim C5.83 and two references. No
+premise is moved.*

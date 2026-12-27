@@ -2,7 +2,7 @@
 
 *25 December 2026. Tom, of whether to put a growing body to the test of weighing a record by itself: "yes, test the growing body". The
 predictions below were written and committed before the script. Scripts: `runs/growing-body/check.py` for them and `after.py` for what was
-looked at afterwards, about ten seconds each. Streams made for it, no data. What was found is below the predictions.*
+looked at afterwards, about ten seconds each. Streams made for it, no data. What was found is below the predictions. Ruled 27 December 2026, R1899, and in the paper at §15a, "A body that grows".*
 
 ## The question
 
@@ -100,7 +100,7 @@ What it does not find is a write. No place of the K is kept, and nothing picks o
   Sacks 1958, seen only in later papers' accounts). The sizes of broken rock are Dohnanyi's (1969). There is no new number (R1698) and no support
   for the stage (R1695): the answers here lean by a bell. It is no support for a world made of cycles either (R1745).
 
-## A wording offered
+## Ruled, 27 December 2026 (R1899; Tom: "yes, record the ruling and correct section 5")
 
 *A record can be weighed without being kept. For a thing that holds still, home and its last step tell it as closely as the whole record, if a step s is
 followed by s/(1 + s) and home is not knocked as much at every act. A body that grows by what hits it does this by its weight, with nobody averaging. It keeps no place, so it is no cycle, and
