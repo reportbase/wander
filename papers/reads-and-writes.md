@@ -2897,7 +2897,7 @@ where the step by shares alone is off by more the longer the rest. Home does not
 tried. The next places are just those of the write with a most, so this rule is that write with home knocked by no
 more than w/2 at a read (exact).
 
-*What it costs.* The two shares are put in, and are in the record's key with the most K (§5; R1913). For moves far
+*What it costs.* The two shares are put in, and are in the record's key with the most K (§11; R1913). For moves far
 under w it is about ten times farther off, by the square, than the write with K free, because only the side is told
 there. Between, with r from about half of w to w, it can be worse than going to the middle: by a tenth for a bell's
 moves, a quarter for a steady one, and twice for a strict to and fro. That was named beforehand as a thing that would
