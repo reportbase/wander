@@ -58,3 +58,21 @@
      K = 8 : the same edges ; told apart 16 of 16
    the handover ½(s - 1/s) is the slope told from the nexus and doubled: True
    two things joined, each pulled back by its own p or q and by the other through k: the two shapes kept multiply to -1 , so they lie across; handed over each is (p - q)/(2*k) ; alike, p = q, they are at -1 1
+11. The names taken off, and the two changed over (made for essay 72)
+   answers left when an answer and what the swap of names makes of it are taken as one:
+     K = 1 : from a 2 , from the nexus 1 , of 2K = 2 ; the same parts of the ring: False
+     K = 2 : from a 2 , from the nexus 2 , of 2K = 4 ; the same parts of the ring: True
+     K = 3 : from a 4 , from the nexus 3 , of 2K = 6 ; the same parts of the ring: False
+     K = 4 : from a 4 , from the nexus 4 , of 2K = 8 ; the same parts of the ring: True
+     K = 5 : from a 6 , from the nexus 5 , of 2K = 10 ; the same parts of the ring: False
+     K = 6 : from a 6 , from the nexus 6 , of 2K = 12 ; the same parts of the ring: True
+     K = 7 : from a 8 , from the nexus 7 , of 2K = 14 ; the same parts of the ring: False
+     K = 8 : from a 8 , from the nexus 8 , of 2K = 16 ; the same parts of the ring: True
+   home a step off, at h, the two changed over: s and 1/s told from it relate to -(h - 1)*(h + 1)/(2*h) , whatever s is; at h = 1, the nexus: 0
+   one side counted l times, told from the nexus: they relate to s*(l - 1)*(l + 1)/(l*(s**2 + 1)) , which goes with s; as ratios from a they are l*s and l/s, their product l**2 and their quotient s**2
+   a side counted 21/20 times, the hanger's tilt before and after the two are changed over, and the two tilts together, in degrees:
+     s = 1: +1.40 and +1.40, together 2.79
+     s = 2: +19.54 and -17.30, together 2.24
+     s = 5: +34.22 and -33.14, together 1.08
+     s = 20: +42.27 and -41.99, together 0.28
+   the home that is as far off for two that are level: h = 20/21 ; for it the two together are the same at every s

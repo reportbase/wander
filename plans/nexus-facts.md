@@ -158,6 +158,16 @@ strongly they are joined, ½(s − 1/s) = (p − q)/2k. All of this is classical
 vantage's words tan 2θ). It is what the two shapes are that is said here, and not that the swings are a relation space
 (R1692; `plans/relation-spaces.md`).
 
+**The names taken off, and the two changed over**, worked out for essay 72 the same day (section 11 of the check). With
+the names not given, an answer is one with what it turns into when they are changed over. At an even K that leaves half
+the answers from either home, and the same half, so home at the nexus costs nothing that home at a does not: it puts the
+names in one bit and leaves the rest free of them. "What it costs is the name", above and in §2, reads as if home at a
+paid nothing. And of two reads kept, the two changed over between them, home at h, what they tell related together is (1 − h²)/2h,
+whatever s is: twice the way from home to the nexus, and nothing from the nexus itself. So a home can be checked against
+*equal* with no size known, where the two can be put in each other's place (Gauss's double weighing). A name counted l
+times leaves s(l² − 1)/(l(1 + s²)) instead, which falls as the two grow unlike, so one pair cannot tell the one fault
+from the other and a second pair, less alike, can.
+
 **What this does not show.** That a read ever does take home there: which place is home is the orientation's, and a
 cycle comes to the nexus only as its writes bring it. Nor that a home there is better. It says level where a member's,
 at an even K, cannot, and it does not say which is the more. One short web search found the difference over the total in
