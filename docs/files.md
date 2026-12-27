@@ -873,6 +873,14 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*The physics paper's §6.4.1 repaired (27 Dec 2026, Tom, asked whether to make the repairs and record the wording for a
+sheet's pull: "yes"; R1908).* `papers/reads-and-writes-physics.md`: the opening of §6.4 and §6.4.1 are written anew with
+all forty-one. That a pull is not a look has a paragraph of its own and is told there only; the read–write cycle, the
+orbit's own clock, the bounds on a tick and the late and aimed reads are the page's drafts, with the runs' failed
+predictions in words. *Reads and Writes* §11, §13 and §15, claim C15.2, essay 38 and `plans/clk-plan.md` have the lines
+that go with them. What was done otherwise than listed is in `plans/physics-cold-4.md`, "What was done". The rest of the
+paper, from §6.4.2, is still to be read.
+
 *`plans/physics-cold-4.md`, `runs/physics-cold/fourth.py` (27 Dec 2026, Tom, asked whether to read it next: "yes, read
 section 6.4.1 cold"): §6.4's opening and §6.4.1 of *Reads and Writes in Physics* (lines 1051 to 1225), read as its
 earlier parts were. The paper not changed. Forty-one repairs listed, one with a wording for Tom to rule on (R1576's
