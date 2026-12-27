@@ -10654,7 +10654,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   reason yet: K places fill some gaps and never all.** On R1681, whose words it rests on, and R1837, which put the one
   number in. No premise moves on the first page. Argued, the parts on amplitudes and on the root of 2 exact. Not
   searched for, and no new number (R1698). `plans/why-one-number.md`, `runs/why-one-number/check.py`.
-- **R1914** (27 Dec 2026; Tom, asked whether to record it as a ruling and add it to the first page: "yes. help me
+- **R1914** (27 Dec 2026; Tom, asked whether to record it as a ruling and add it to the first page: "yes.   help me
   understand"). **What a leaning read misses is the quantization loss and the lean's own part together, and by
   places as wide as home's last step home cannot run away, on any line, while the lean's part is the smaller.**
   What is kept is sinc²(π/2K) times the square of the mean of cos(jπ/K) over the lean, j the places over; for a
@@ -14664,7 +14664,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1915 recorded** (27 Dec 2026; Tom, asked whether to record the reason for the one number as a ruling and add it
   to section 2: "yes"): *Reads and Writes* §2 has "Why one number should tell it"; C2.49 is new; both rules files; the
   state page; `plans/why-one-number.md`.
-- **R1914 recorded** (27 Dec 2026; Tom: "yes. help me understand"): *Reads and Writes*, first page, "An answer may
+- **R1914 recorded** (27 Dec 2026; Tom: "yes.   help me understand"): *Reads and Writes*, first page, "An answer may
   lean"; §5, "A lean and the next places"; the state page, C5.86, `docs/rules.md` and `CLAUDE.md`.
 - **R1912 recorded** (27 Dec 2026; Tom: "yes, add it and record the ruling"): *Reads and Writes*, first page, "An
   answer may lean" and the table's row on no sharp answer; §5, "A lean and the next places"; the state page, C5.85,
