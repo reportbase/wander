@@ -2061,6 +2061,11 @@ two are of the long run. A place is π/K where once right round is 2π. A read h
 read's, and a width has a limit. Vantage, paint, the two shares, a lean and the half are said where first used. That
 the next read runs along the same line is not said, and is left for Tom. No number or ruling is changed.*
 
+*27 December 2026, and after that: why any two places should have a read between them (Tom, asked whether to record it
+as a ruling and add it to section 2: "yes"; R1907; `plans/why-one-read.md`). §2 has a new passage of that name after
+"One read between any two", and "Why a third should be possible" points to it. New claim C2.46, new check
+`runs/why-one-read/check.py`. The first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

@@ -3,7 +3,7 @@
 *27 December 2026 (Claude; Tom, asked whether to look for a reason why any two places should have a read between them:
 "yes, look for a reason for the read between them"). It is a part of the first thing put in for the read, that a third
 is possible. `runs/why-one-read/check.py`, a few seconds. Exact mathematics and an argument, so no predictions were
-written. No ruling, and the paper is unchanged.*
+written. Ruled the same day, R1907, and in §2, "Why any two places should have a read between them".*
 
 **The answer.** Because how b and c stand does not hang on how much of a there is. Take home at a. Any other place has
 some b : c. Hold that as it is and let a run through every value: that is a read out of a, and it goes through the
@@ -76,7 +76,7 @@ The first three are one kind of reason: a relation is of its two and of nothing 
 - Argued. The pieces are classical, from memory (lines through a point of a projective plane, and a plane whose points
   are alike). Not searched for, and no mathematician has read it. No new number (R1698).
 
-## A wording offered
+## Ruled, 27 December 2026 (R1907; Tom, asked whether to record it as a ruling and add it to section 2: "yes")
 
 *Why any two places have one read between them: because how b and c stand does not hang on how much of a there is.
 Hold b : c and let a run, and that is a read out of a. Every other place has one b : c, so a has one read with it and
