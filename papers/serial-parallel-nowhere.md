@@ -14462,6 +14462,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The physics paper read cold, its §6.1 to §6.3** (27 Dec 2026; Tom, asked whether to read them next: "yes, read
+  sections 6.1 to 6.3 cold"; `plans/physics-cold-3.md`, `runs/physics-cold/third.py`; no ruling). *Reads and Writes in
+  Physics*, lines 905 to 1019, the inverse square, the near field and the stars, read by a Claude new to it and by the
+  one that keeps the paper; the paper not changed. Thirty-one repairs listed, and none needs a ruling. Every formula
+  was worked again and stands. The three that matter most: the K0 giants were not taken "where the catalogue is
+  complete", as MAG's own later note says, and the stars' slopes have no errors (−2.02 ± 0.16 and −1.93 ± 0.15); the
+  corner does not hold wherever what is counted is a share of the directions, but with the receiver's cosine; and what
+  Kelvin's image stands for is the charge gathered on the grounded ball, whose potential is nought. The nearby stars'
+  slopes were looked at after GCN's four predictions had failed, which §6.3 does not say. No run was made; no premise
+  moves; no new number.
 - **The physics paper's §4 and §5 repaired** (27 Dec 2026; Tom, asked whether to make them: "yes, make the 46 repairs";
   `plans/physics-cold-2.md`, "What was done"; no ruling). *Reads and Writes in Physics*, §4 and §5, with the lines of
   §3, §6.4.4, §8.5 and §11 they reach: twenty-four sentences have the condition or the word they had lost, ten agree
