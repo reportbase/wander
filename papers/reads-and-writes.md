@@ -72,46 +72,37 @@ both leaves room for a third (§2, "Which pairs a third could join").
 **What follows for the read.** The step from the two things to the ordinary relation space, where any place can be
 carried to any other and the moves are turns, rests on theorems of Salzmann's (1962) and an argument between them that
 no mathematician has read (§2, "The K places in place of the clause", "Crossing names the ratios"). The first four
-below are that step, and are argued. What comes after them is exact or classical once that step is granted.
+below are that step, and are argued. The rest is exact or classical once that step is granted.
 
 - *A surface.* Two numbers tell the places near any one, so the places of a, b and c are a surface, in one piece and
-  with no edge. This comes from one number to a read and from how reads cross, and is not put in (§2, "One number";
-  R1844).
-- *What lies across.* It is one place on each read, where the K steps end, and it changes without a jump from read to
-  read. Everything across from a home is itself a relation space, read as any other is. And any two reads, each
-  carried on until it comes home, cross in one place (§2, "One number", "The K places in place of the clause"; R1828,
-  R1830).
-- *No place is preferred.* The steps carry any place to any other. So any place can be home and any place across, and
-  every read is like every other (§2, "The K places in place of the clause", "Crossing names the ratios"; R1819, R1824,
-  R1829, R1830).
-- *No member is preferred.* The steps carry a, b and c to one another in any order, so any can be home and any of the
-  others across. So neither a nor b has a size, and naming a as b changes nothing (§2; R1739, R1761, R1830).
-- *Nearness.* The steps keep how near two places are, though all that was said is that they make no jump (§2, "What a
-  move has to keep"; R1826).
-- *The sides.* With a third, a place also says which side of home each member stands on. The K places alike give this,
-  and it is not put in. The ways a, b and c stand with none negative have no K places alike by themselves. The steps
-  carry them over four such triangles, the first among them, which are together the hemisphere that one vantage, a
-  standpoint a read is taken from, faces (§2, "Which side each stands on", §6; R1827, R1838).
-- *The ratio.* With no size, all that is left is that one number, and reads crossing make it a ratio, how b stands to
-  a, s = b/a, which need not be put in (§2, "Crossing names the ratios"; R1829). Swapping the names turns s into 1/s
-  and leaves one ratio where it was, a = b, the **nexus**. (On the ring, below, it leaves the join as well.) One of a
-  counts as one of b (§2).
-- *Mixture.* So a read is every mixture of its home and what lies across, all a to all b (§2, "One premise in place of
+  with no edge (§2, "One number"; R1844).
+- *What lies across* is one place on each read, where the K steps end. Everything across from a home is itself a
+  relation space. Any two reads, each carried on until it comes home, cross in one place (§2, "One number", "The K
+  places in place of the clause"; R1828, R1830).
+- *No place is preferred.* Any place can be home and any place across, and every read is like every other (§2, the
+  same passages and "Crossing names the ratios"; R1819, R1824, R1829, R1830).
+- *No member is preferred.* The steps carry a, b and c to one another in any order. So neither a nor b has a size, and
+  naming a as b changes nothing (§2; R1739, R1761, R1830).
+- *Nearness.* The steps keep how near two places are (§2, "What a move has to keep"; R1826).
+- *The sides.* With a third, a place also says which side of home each member stands on (§2, "Which side each stands
+  on"; R1827, R1838).
+- *The ratio.* Reads crossing make the one number a ratio, how b stands to a, s = b/a (§2, "Crossing names the
+  ratios"; R1829). Swapping the names turns s into 1/s and leaves one ratio where it was, a = b, the **nexus**. (On
+  the ring, below, it leaves the join as well.) One of a counts as one of b (§2).
+- *Mixture.* A read is every mixture of its home and what lies across, all a to all b (§2, "One premise in place of
   two").
-- *The turn.* K steps go from all a to all b and change nothing but the names: (a, b) becomes (−b, a), the sign saying
-  only which way round. The steps are turns, and the K places are the K equal parts of a quarter turn. With all a and
-  all b taken as one place, the join, the first comes again after the last, so the K places are a ring. Told apart,
-  they are the 2K right round. So a read has its places at every K, and K can change from one read to the next (§2,
-  §3, §5; R1704, R1736).
-- *The density.* Since places alike weigh alike, there is one density and no other, whichever K is used: 1/(1 + s²),
-  the Cauchy. It gives every K its equal places. Half of it lies each side of the nexus, and it has no mean (§2).
-- *The bit.* At K = 2 the one edge beside the join is the nexus. One read leaves which of its K places was kept, log₂ K
-  bits, and at K = 2 that is one bit (§3; R1821). Which of two places, each across from the other, is one bit more. This
+- *The turn.* K steps take (a, b) to (−b, a), which changes nothing but the names, the sign saying only which way
+  round. So the steps are turns, each a K-th of a quarter turn. With all a and all b taken as one place, the join, the
+  K places are a ring. Told apart, they are the 2K right round. A read has its places at every K, and K can change
+  from one read to the next (§2, §3, §5; R1704, R1736).
+- *The density.* There is one and no other, whichever K is used: 1/(1 + s²), the Cauchy. It gives every K its equal
+  places. Half of it lies each side of the nexus, and it has no mean (§2).
+- *The bit.* One read leaves which of its K places was kept, log₂ K bits. At K = 2 that is one bit, and the one edge
+  beside the join is the nexus (§3; R1821). Which of two places, each across from the other, is one bit more. This
   page leaves that bit out of every count, and §5 says "right round" where it is in.
-- *The quantization loss.* Let what arrives fall as the density does, with its middle a little off the nexus. The whole
-  tells how far off. A read of K places misses a share of what the whole tells of that, 1 − sinc²(π/2K): 0.189 at K = 2
-  and falling as 1/K² (§3, "What K slots hold of the whole"; §4; R1804). The π in it is the total's, a place being the
-  total over K, and no read has it (§2, "The total is a completion").
+- *The quantization loss.* Let what arrives fall as the density does, with its middle a little off the nexus. A read
+  of K places misses a share of what the whole tells of how far off it is, 1 − sinc²(π/2K): 0.189 at K = 2 and falling
+  as 1/K² (§3, "What K slots hold of the whole"; §4; R1804).
 - *The rest is paint.* Whatever shows up in the K places, the *paint*, says nothing of any line above (§2; R1695,
   R1705).
 
