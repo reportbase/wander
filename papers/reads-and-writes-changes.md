@@ -1882,3 +1882,9 @@ geometry as types of relation spaces"). Its row in "a and b in different stuff" 
 passage, "A slope and a swing, side by side", says what the two share, where they part and what can be carried from one
 to the other. It says one relation space met twice, and not two types, as R1693 has it. The Opening and the first page
 stay without the swing. New claim C1.12, new check `runs/slope-and-swing/check.py`. No premise is moved.*
+
+*27 December 2026, later: §6 says what the nexus is to each vantage (Tom: "Seems to me that a relation space is uniform,
+no preferred place on it. Shv gives it a preferred place, the nexus. In dhv, the nexus is nothing special", then "Add it
+to the paper"). The new passage, "The nexus, to each vantage", adds two things to Tom's words: that the first preferred
+place is home, with which the nexus comes, and that some stuff, a swing or a beam's two weights, marks a nexus by
+itself. New claim C6.10, a reading. No ruling is recorded and no premise is moved.*
