@@ -2194,6 +2194,13 @@ line and for quarter turns, the one step that serves where K stays at 2, and tha
 than by halves for a thing that holds still; the first page's table keeps all of these but the quarter turns. No
 premise is moved.*
 
+*27 December 2026, the same day: what the first page says after the write's three clauses is shorter, about 550 words
+for 1,010, in six paragraphs for eight (Tom: "yes, put the shorter write on the first page"). The clauses are as they
+were. Left to §5 are the bound that falls by a half every two reads, the range of the loss and why most of it is a
+place's width, the worst case found for home's steps, the figures for places half as wide as the step, how far off a
+jump leaves home, why the third clause is not said of the kept place, the loss where K has a most, as a formula, and
+how the two shares work. No premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
