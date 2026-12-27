@@ -50,11 +50,11 @@ together. A *step* is one of the K, or it is home's, and then it is called so.
 **Put in for the read.** Two things (R1819, R1826 to R1830, R1850).
 
 1. *A third is possible.* There is relation a and relation b, the two parts of one relation, and every way they stand,
-   without a gap, told by one number (§2, "One number"; R1837). With a third, a place is one way a, b and c stand, and
-   a read is a line of such places, along which one relation runs through every value. All the ways together are the
-   *relation space*. Any two places have one read between them (§2, "One read between any two"; R1840), and reads join
-   and cross without a jump: where two cross, any two near them cross near by (R1844). No read holds a third; one only
-   has to be possible (§2; R1739, R1742, R1817, R1826).
+   without a gap (§2, "Why there should be no gap"; R1921), told by one number (§2, "One number"; R1837). With a
+   third, a place is one way a, b and c stand, and a read is a line of such places, along which one relation runs
+   through every value. All the ways together are the *relation space*. Any two places have one read between them (§2,
+   "One read between any two"; R1840), and reads join and cross without a jump: where two cross, any two near them
+   cross near by (R1844). No read holds a third; one only has to be possible (§2; R1739, R1742, R1817, R1826).
 2. *K places.* Each read has a finite number K of places of its own, 2 or more, that hold it whole. One move of the
    whole relation space, which takes reads to reads and makes no jump, takes every place of the read to the next one
    along. From any home, K steps come to another place, the one that lies *across*, and K more come home. So right
