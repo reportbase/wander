@@ -552,6 +552,13 @@ of three misses shrinks to ⅚ every three reads at the worst (argued). It came 
 move behind. Ruled the same day (R1863): the first page says that home stays put between reads and that this is put in,
 and its table has a row for a home that goes on. No new number (R1698).
 
+*`plans/first-count.md`, `runs/first-count/check.py` (27 Dec 2026, Tom: "yes, work out the change").* Whether the first
+page's example can be K at the first count that keeps the third clause, its places as wide as home's last step, and not
+places half as wide. It can: it is what R1871 and R1876 already say K is, a still thing's steps are then the halvings the
+quantization loss is made of, and a moving thing's loss is about a tenth and not a forty-fifth. A new exact ceiling at the
+step itself: by small moves of mean zero, none told by the ones before, home's mean square step is at most 6 times the
+moves' and the loss at most half. Offered, not ruled; the paper is not changed.
+
 *`plans/any-part.md`, `runs/any-part/check.py` (25 Dec 2026, Tom: "Work it out").* Whether the next read's places have
 to be a fixed part of home's last step. They do not: any part, another at every read, if none is over one line under 2,
 with the argument, the worst moves and parts together can do, and why K stays at 2 from a ratio of 1.6. It offers the
