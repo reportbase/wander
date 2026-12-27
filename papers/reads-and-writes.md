@@ -2881,6 +2881,29 @@ The most is put in, and so is the half. Whether a thing has a most to its K, and
 are, is the thing's. Nothing was found that keeps by the places while its moves are large and by the step when they
 are small. 1/12 is the classical number for an even place (`runs/most-k/check.py`; `plans/most-k.md`).
 
+**One write under a most.** Is there one rule that keeps by the places while the moves are large, and by home's step
+when they are small? Yes, at a price. Take the first page's write up to the most, and add one thing. Where home's last
+step was no more than w, and the place kept is one of the two beside home, home does not go to its middle. It goes
+toward it by its last step, made larger by a share if the side is the same as the last and smaller by a share if it
+has turned, and never past the middle (1.33 and 0.7 here, as in "What could fit the step"). The kept place itself says
+when to change over. So what is kept is home, its last step and the last side.
+
+*What it gives.* The floor goes, at every most tried, a K of 2 among them. With r the root of the moves' mean square,
+home's mean square miss after a read is about 1.08 r² for moves far under w, where going to the middle leaves w²/12
+however little the thing moves. From 2w on it is the first page's write, to within a few hundredths. A thing that
+holds still is told by about 0.18 of a bit a read (computed). And the trouble after a rest is mended. After a read
+home is never farther off than w, or half the place kept if that is more, however long the thing has rested (exact),
+where the step by shares alone is off by more the longer the rest. Home does not run away on any of 300 laws of move
+tried. The next places are just those of the write with a most, so this rule is that write with home knocked by no
+more than w/2 at a read (exact).
+
+*What it costs.* The two shares are put in, and are in the record's key with the most K (§11; R1913). For moves far
+under w it is about ten times farther off, by the square, than the write with K free, because only the side is told
+there. Between, with r from about half of w to w, it can be worse than going to the middle: by a tenth for a bell's
+moves, a quarter for a steady one, and twice for a strict to and fro. That was named beforehand as a thing that would
+count against it. Other shares were not tried, and nothing in the world was found that does this or looked for
+(`runs/one-write-most/check.py`; `plans/one-write-most.md`).
+
 **An answer that leans** (R1848). A grain of dust (§15a) and a photon (§15) both only lean to an answer. So what in
 this paper needs a *sharp* one, the place the thing is in kept for certain? Not the read. A third possible and K
 places alike speak of places and moves, and not of what is kept. So the density, the nexus and the rest stand, so long

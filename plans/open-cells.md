@@ -19,6 +19,8 @@ question.
 
 ## Worth working on
 
+(The first was worked the same day: `plans/one-write-most.md`.)
+
 **1. A K that has a most** (*K free to change, but with a most*). A finite capacity is put in for the read, and a
 thing whose K can grow without end is the special case. Yet the write's third clause fails under a most: a still thing
 is told to half a place and no closer. The cell asks whether anything goes from the one way to the other. That can be
