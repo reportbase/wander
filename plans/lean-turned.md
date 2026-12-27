@@ -55,7 +55,8 @@ The width's part of it, w²/12 a read, is the least that a read misses. With a l
 whole move by quarter turns and by lines drawn by chance, and on one line the same part of the move along it. At p =
 0.2 it is 0.20 and 0.19. By places half the step it is 0.022 to 0.024, near a sharp answer's. With a lean of its own
 width, three times the move, it is about 1.9 by the whole step and 0.41 by the half: more than the move, since the
-lean sets the step. What a leaning read misses beyond that least is not in these.
+lean sets the step. What a leaning read misses beyond that least is not in these: it is in `plans/lean-loss.md`,
+worked out later the same day.
 
 ## What it says
 
