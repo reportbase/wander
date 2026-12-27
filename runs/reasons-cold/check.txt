@@ -1,0 +1,6 @@
+[1] K = 8, edges 1 to 3. the cubic swing, height now over height a quarter round on: [0.168, 0.365, 0.624]  the Cauchy: [0.199, 0.414, 0.668]
+[2] a:b:c to 4a:b:c/4, twenty times from 1:1:1: [1.0, 0.0, 0.0] ; all a and all b stay: True True
+[3] five places with no c: b:c the same for all True , c:a the same True
+[4] on a ring half a round changes 0 and 1/2 over: True True ; on the way they stay half a round apart
+[5] a move that turns a row round, x to -x: home after two goes and after four True True , and it moves 3 True
+[6] slides by 1/7: home after some count up to 10,000? False
