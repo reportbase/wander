@@ -11,7 +11,7 @@ gap", C2.51.
 "yes, work out the weight as a count of places"). The share of a read's K places that lie in a stretch settles, as K
 grows, on the Cauchy's share, with no weight in the argument, and the quantization loss is told by counting too. So
 R1850's second clause, that places alike weigh alike, could be what the word weight means and not a thing put in; its
-first clause is still needed. Offered as a change to R1850 and the first page, and not made.*
+first clause is still needed. Ruled the same day (R1924), on the first page and in §2, "The weight is a count".*
 
 *`plans/one-write-most.md`, `runs/one-write-most/check.py` (27 Dec 2026, Tom, of the first pick in
 `plans/open-cells.md`: "proceed"). One write for a K that has a most: the first page's, but beside home, once home's

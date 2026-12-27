@@ -10645,6 +10645,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1924** (27 Dec 2026; Tom, asked whether to record it as a ruling and change the first page's clause: "yes,
+  record the ruling and change the first page's clause"). **The weight of a stretch of a read is a count: the share
+  of the read's places that lie in it, as K grows. So that places alike weigh alike is not put in; it is what
+  weight means.** The counts at K and at M differ by less than 1/K + 1/M, by the places of KM and with no weight in
+  the argument, and settle on the Cauchy's share (exact). That the steps take what lies across along stays put in
+  (R1850's first clause); without it the count is another. The quantization loss is told by counting as well.
+  Changes R1850's second clause, and R1918's five things are four. A meaning in the place of a premise; what
+  arrives need not fall by it (R1695). Classical in kind (Weyl, Haar), not searched for; no new number (R1698).
+  `plans/weight-count.md`, `runs/weight-count/check.py`; first page, §2, C2.52, C2.33.
 - **R1923** (27 Dec 2026; Tom, asked whether to make the 45 repairs to §6.5 to §6.8 of the physics paper and record the
   wording on an absorbing surface: "yes, make the 45 repairs and record the ruling"). **On an absorbing surface what
   lies on it moves the dip's place as well as its floor. The place is nearly the index's alone, and tells nothing of so
@@ -14833,6 +14842,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   gives, not 2.6 × 10⁻⁴ (EBD's recorded verdict stands as it was fixed); and the phase no purity moves stands where
   the loop encloses a quarter of the sphere, not a hemisphere (BWL's figures are as they were). No run was made. No
   premise moves; no new number.
+- **R1924 recorded** (27 Dec 2026; Tom: "yes, record the ruling and change the first page's clause"): *Reads and
+  Writes*, first page, "K places" and its table; §1, §2, "One clause for the weight" and "The weight is a count",
+  §3 and §5; the state page, C0.4, C2.33, C2.50, C2.52, `docs/rules.md` and `CLAUDE.md`.
 - **R1921 recorded** (27 Dec 2026; Tom, asked whether to record the reason for no gap as a ruling and add it to
   section 2: "yes"): *Reads and Writes* §2 has "Why there should be no gap" in place of the passage that said no
   reason was had; C2.51 is new and C2.49 changed; both rules files, with R1915's lines; the state page;

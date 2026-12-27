@@ -63,7 +63,7 @@ which asks for moves that keep a weight over all places, uses that other weight 
 Haar's; giving a weight as the limit of a count is an old way of making one. What is had here is where the clause can
 go, on no search. No new number (R1698). No mathematician has read it.
 
-## What would change, not made
+## What changes
 
 *R1850, its second clause.* "Places alike weigh alike" would be no longer put in. The weight of a stretch of a read is
 the share of the read's places that lie in it, as K grows, and that places alike weigh alike follows. The first clause
@@ -74,3 +74,8 @@ takes it along with them". It would be: "The weight of a stretch of a read is a 
 that lie in it, as K grows. So places alike weigh alike".
 
 *The table's row "Places alike not weighed alike"* would go, or say: a weight that is not the count is the paint's.
+
+## Ruled, 27 December 2026 (R1924; Tom: "yes, record the ruling and change the first page's clause")
+
+*The weight of a stretch of a read is a count: the share of the read's places that lie in it, as K grows. So that
+places alike weigh alike is not put in; it is what weight means.*
