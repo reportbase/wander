@@ -1,0 +1,23 @@
+1. NEEDED: the share of things whose record, read by the other way, still holds them (the same record by both), through acts 1, 2 and 12
+   H2      against M2     : 1.0000, 0.4999, 0.000001   (foretold 1, 0.5000, < 0.001)
+   H4      against M4     : 1.0000, 0.2496, 0.000000   (foretold 1, 0.2500, < 0.0001)
+   H2      against F2,1/2 : 1.0000, 0.7497, 0.001080   (foretold 1, 0.7500, at most 0.0920)
+   F2,1/2  against F2,1   : 1.0000, 0.7502, 0.000000   (foretold 1, 0.7500, < 0.01)
+   F2,1/2  against F4,1/2 : 0.2497, 0.0620, 0.000000   (foretold 0.2500 at act 1, < 0.01)
+2. TOLD, THE PAINT EVEN AND KNOWN: two samples of a million each, the first four kept places; chi2 against its band, dof +- 5 sqrt(2 dof)
+   H2      against H2     : chi2          306 on   255, band 142 to 368: within
+   M2      against M2     : chi2           48 on    31, band -8 to 70: within
+   F2,1/2  against F2,1/2 : chi2          103 on   111, band 37 to 185: within
+   H2      against M2     : chi2      1556241 on   255, band 142 to 368: beyond
+   H4      against M4     : chi2      1938427 on  4095, band 3643 to 4547: beyond
+   H2      against F2,1/2 : chi2       843642 on   255, band 142 to 368: beyond
+   F2,1/2  against F2,1   : chi2      1492789 on   111, band 37 to 185: beyond
+   F2,1/2  against F4,1/2 : chi2       711094 on   135, band 53 to 217: beyond
+3. TOLD, THE PAINT FREE
+   every record M2      makes is the handover's at K = 2 of some place: share 1.0000   (foretold 1.0000)
+   every record M4      makes is the handover's at K = 4 of some place: share 1.0000   (foretold 1.0000)
+   every record F2,1/2  makes is the handover's at K = 2 of some place: share 1.0000   (foretold 1.0000)
+   every record F2,1    makes is the handover's at K = 2 of some place: share 1.0000   (foretold 1.0000)
+   every record F4,1/2  makes is the handover's at K = 4 of some place: share 1.0000   (foretold 1.0000)
+   records with a step of one and a half places twice running (-2 or 1, then -2 or 1): H2 0.9076 (foretold 0.9080), F2,1/2 0.0000 (foretold 0)
+   records with a place other than the two next to home after the first act: H2 0.9995 (foretold 0.9995), M2 0.0000 (foretold 0)

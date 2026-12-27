@@ -87,3 +87,27 @@ searched.
 **Not taken up.** A thing that moves, where the most it can move is put in beside the move with K held (R1847); which
 acts of two records go together, for a thing that moves; records kept as bits, where the handover and the move with K
 held are the same at K = 2 (R1896). No R number is taken; a wording goes to Tom after the run.
+
+## Results (27 December 2026, Tom: "yes")
+
+Run as written, fifteen seconds; output `runs/key-complete/check.txt`. Every prediction held.
+
+*1. Needed.* The share of things still held through acts 1, 2 and 12: H against M at K = 2, 1.0000, 0.4999, 0.000001; at
+K = 4, 1.0000, 0.2496, 0; H against F (½), 1.0000, 0.7497, 0.0011; F (½) against F (1), 1.0000, 0.7502, 0; first K 2
+against 4, 0.2497 at act 1 and 0 at act 12. The bound of 0.0920 for H against F held with much to spare: the two keep to
+one record far more rarely than that bound allows.
+
+*2. Told, the paint even and known.* One way against itself: chi² 306 on 255, 48 on 31, 103 on 111, all within the band.
+Two ways: 1,556,241 on 255; 1,938,427 on 4,095; 843,642 on 255; 1,492,789 on 111; 711,094 on 135, all far beyond. (A
+warning that numpy prints there comes from empty cells, which are then left out; it changes nothing.)
+
+*3. Told, the paint free.* Every record M or F made is the handover's of some place, share 1.0000 for all five. H's
+records at K = 2 that keep a place one and a half from home twice running, 0.9076 (foretold 0.9080), F's 0; with a place
+other than the two next to home after the first act, 0.9995, M's 0.
+
+**What it comes to.** Which way the next read is taken is needed to read a record, and the records of things spread
+evenly tell it; with the paint free they can rule out a move, never the handover. So, by R1783's reason, it is kept with
+the record, and R1784's key is short by one: which way the next read is taken, with K free its first K and its ratio.
+With it, every input of an act on a pair's ring, for a thing that holds still, is sorted (argued from the three rules,
+not searched). A thing that moves, and which acts of two records go together, are still open. No wording is made; that
+goes to Tom.
