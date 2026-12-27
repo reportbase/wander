@@ -1,5 +1,8 @@
 # Section 5's passages on the write, read cold
 
+The fourth read, of the whole section after the cut of 27 December 2026, has a page of its own:
+`plans/section-5-cold-4.md`.
+
 25 December 2026 (Tom: "yes, read section 5 cold"). A Claude that had not seen the work read the first page and §5
 from its start through "The handover" of *Reads and Writes*, and worked the numbers again. The points below were then
 checked in the paper, by `runs/section-5-cold/check.py`, or by a search. All the repairs below were made the same day
