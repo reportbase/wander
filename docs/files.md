@@ -1,3 +1,11 @@
+*`plans/crossing-homes.md`, `runs/crossing-homes/check.py` (27 Dec 2026, Tom, asked whether to work out whether reads
+crossing without a jump holds from any two homes: "yes, work out whether it holds from any two homes"):* it does. A place is
+told by b : c and c : a, two numbers, and two numbers leave near reads no room to pass each other by; so near reads cross
+near by whatever the homes, and reads that close all cross (argued, on Brouwer's theorem). It takes a, b and c to be all the
+members: with a fourth it fails, so it is R1844 the other way round, one statement said two ways, and no premise is saved.
+The reason is that how a, b and c stand is all there is to a place. Why there is no fourth is in no read. A wording is
+offered, no ruling; the paper is unchanged.
+
 *How far a home is from the nexus (27 Dec 2026, Tom, asked whether to add essay 72's two facts to section 2 and correct
 its line on the cost: "yes").* `papers/reads-and-writes.md` §2, a new passage of that name, claim C2.47, and "A read
 whose home is the nexus" put right, C2.43: with the names not given, the same half of the answers is left from a as from
