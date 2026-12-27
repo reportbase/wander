@@ -35,9 +35,9 @@ is used is in `papers/reads-and-writes-state.md`; the claims, by kind and check,
 | 5991–6406 | 15a. The write in the world, in part | 47 | 29 |
 | 6407–6784 | 15b. The primes in the same terms | 43 | 30 |
 | 6785–6926 | 16. The ground checked | 11 | 33 |
-| 6927–7059 | Closing | 6 | 77 |
-| 7060–7087 | How this paper is kept | 0 | 3 |
-| 7088–7771 | References | 0 | 0 |
+| 6927–7060 | Closing | 6 | 77 |
+| 7061–7088 | How this paper is kept | 0 | 3 |
+| 7089–7772 | References | 0 | 0 |
 
 ## Paragraphs
 
@@ -723,9 +723,9 @@ Each bold head, and each italic head under it, with what it cites and, in bracke
 - 6954: One prediction, and small results
 - 6966: Searched for
 - 6973: Open questions — R792, R824, R825, R826, R827, R1243, R1244, R1659, R1664, R1671, R1704, R1706, R1713, R1714, R1732, R1739, R1742, R1744, R1746, R1748, R1749, R1750, R1763, R1764, R1770, R1771, R1773, R1783, R1788, R1802, R1805, R1817, R1819, R1829, R1830, R1831, R1833, R1835, R1836, R1845, R1846, R1847, R1848, R1849, R1852, R1854, R1855, R1857, R1858, R1859, R1861, R1862, R1865, R1866, R1867, R1877, R1895, R1896, R1904
-- 7050: Code and data — `runs/xxx/`; `plans/cmu/`; `plans/pol/`; `plans/rw-relation-space-outline.md`; `plans/xxx-plan.md`; `approach.html`; `byte-synthesis.html`; `crosshairs.html`; `dial-bridge.html`; `euler.html`; `heat-cube.html`; `read.html`; `ring.html`; `sky-city.html`; `slide-rule.html`; `thumb-sphere.html`; `ttc.html`
+- 7051: Code and data — `runs/xxx/`; `plans/cmu/`; `plans/pol/`; `plans/rw-relation-space-outline.md`; `plans/xxx-plan.md`; `approach.html`; `byte-synthesis.html`; `crosshairs.html`; `dial-bridge.html`; `euler.html`; `heat-cube.html`; `read.html`; `ring.html`; `sky-city.html`; `slide-rule.html`; `thumb-sphere.html`; `ttc.html`
 
-### How this paper is kept (line 7060)
+### How this paper is kept (line 7061)
 
 
 ## Rulings, and where the paper uses them
@@ -1302,7 +1302,7 @@ read again.
 - `runs/world-step/check.py`: lines 6048
 - `runs/write-cold/check.py`: lines 2436, 2536
 - `runs/written-levels/leftover.py`: lines 2224
-- `runs/xxx/`: lines 7050
+- `runs/xxx/`: lines 7051
 
 ## References not opened
 
