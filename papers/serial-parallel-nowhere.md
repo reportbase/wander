@@ -10644,6 +10644,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1907** (27 Dec 2026; Tom: "yes, look for a reason for the read between them"; asked whether to record it as a
+  ruling and add it to section 2: "yes"). **Any two places should have one read between them because how b and c stand
+  does not hang on how much of a there is. Hold b : c and let a run, and that is a read out of a. Every other place
+  has one b : c, so a has one read with it and no more. Nothing marks a as the only home, so any two places have one.
+  It is then enough to ask the clause of one home, where no place is preferred. For reads out of a, b and c it gives
+  as well that they cross without a jump. It is a reason and no proof, and no premise is saved.** On R1840, which put
+  the clause in and cut it to near places, on R1741, whose two conditions it meets from another side, and on R1904. No
+  premise moves on the first page. Argued, the part from one home exact. Not searched for, and no new number (R1698).
+  `plans/why-one-read.md`, `runs/why-one-read/check.py`.
 - **R1906** (27 Dec 2026; Tom: "yes, look for a reason for the third"; asked whether to record this as a ruling and
   add it to section 2: "yes, record the ruling and add it to section 2"). **A third should be possible because a and b
   have no size. Their ratio is then no amount over another, and has to be told by how places stand to each other.
@@ -14542,6 +14551,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   gives, not 2.6 × 10⁻⁴ (EBD's recorded verdict stands as it was fixed); and the phase no purity moves stands where
   the loop encloses a quarter of the sphere, not a hemisphere (BWL's figures are as they were). No run was made. No
   premise moves; no new number.
+- **R1907 recorded** (27 Dec 2026; Tom, asked whether to record it as a ruling and add it to section 2: "yes"): *Reads
+  and Writes* §2 has "Why any two places should have a read between them"; C2.46 is new; both rules files; the state
+  page; `plans/why-one-read.md`.
 - **R1906 recorded** (27 Dec 2026; Tom: "yes, record the ruling and add it to section 2"): *Reads and Writes* §2 has
   "Why a third should be possible"; the Closing's item on a pair with or without a third now asks whether a third has
   to be possible; C2.45 is new; both rules files; the state page; `plans/why-a-third.md`.
