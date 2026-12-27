@@ -1,0 +1,50 @@
+[1] two reads off a link: B/d = 1/s1 + 1/s2, and s1 s2 = 1 is the circle on the link
+  1/s1+1/s2 - 2b/d = 0 ; s1 s2 = 1 at d^2 = [sqrt(b**2 - x**2)]
+[2] first-order relative error of the depth, in units of the read's scale, link = 2 (b = 1), foot at x
+  on the bisector k + 1/k at k=2: 2.5 2.5
+  x=0: least 2.000 at d=1.000; on the circle d=1.000 it is 2.000; sqrt(1+x^2)=1.000
+  x=0.5: least 2.236 at d=1.118; on the circle d=0.866 it is 2.309; sqrt(1+x^2)=1.118
+  x=0.8: least 2.561 at d=1.281; on the circle d=0.600 it is 3.333; sqrt(1+x^2)=1.281
+  x=0.95: least 2.759 at d=1.379; on the circle d=0.312 it is 6.405; sqrt(1+x^2)=1.379
+[3] the exact point D = B/conj(wa+wb): |D|/d on the circle, off the bisector
+  x=0 g=0.1: |D|/d=1.0000, turn/(2 atan g)=1.0000
+  x=0 g=0.3: |D|/d=1.0000, turn/(2 atan g)=1.0000
+  x=0.5 g=0.1: |D|/d=1.0065, turn/(2 atan g)=1.1497
+  x=0.5 g=0.3: |D|/d=1.0493, turn/(2 atan g)=1.1163
+  x=0.8 g=0.1: |D|/d=1.0343, turn/(2 atan g)=1.6293
+  x=0.8 g=0.3: |D|/d=1.2404, turn/(2 atan g)=1.4281
+[4] independent repeats: half-interquartile range of the median and the mean of n reciprocal depths, g=0.1, k=1
+  n=1: mean 0.1980, median 0.1980
+  n=2: mean 0.1989, median 0.1989
+  n=10: mean 0.1965, median 0.0662
+  n=100: mean 0.1970, median 0.0207
+[5] two standpoints each over a quarter turn: tail of d, log-log slope of the share past D (2 means density 1/d^3)
+  slope from D=10 to 40: 1.978
+[6] the band of error under one, cosh(ln k) < 1/eps: its edge k over 1/eps
+  eps 0.1 k eps = 1.995 ; far edge d/(B/eps) = 0.9975
+  eps 0.01 k eps = 1.9999 ; far edge d/(B/eps) = 1.0
+  eps 0.001 k eps = 2.0 ; far edge d/(B/eps) = 1.0
+[7] apex angle: d(ln d)/d(gamma) = 1/sin gamma = cosh ln k; share at or below nought at f=1: 0.1587
+   0
+[8] coverage of plus or minus 1.1 sigma: errors 1.1 times the stated 0.6827 ; as stated 0.7287
+[9] curvature of a circle by three points: 16 Area^2/(a b c)^2 for 3,4,5: 4/25 = (2/5)^2
+[10] spread of a median, groups of 64 over groups of 4, exact Gaussian samples (sqrt rule says 0.25)
+   0.282
+[11] the error of the depth off the bisector: half the scale is k/2 + (1+x^2)/(2k), so least at k = sqrt(1+x^2)
+  difference from k + (1+x^2)/k: 0
+[12] SPX, share reaching no upper bound against the error model, in binomial standard errors (NGC 6397, f 1-2)
+   -3.74
+[13] at sigma = the parallax: median of the inverse over the positive ones, and over all on the plain line, over the truth
+   0.833 0.71
+[14] mean against median, Student t with nu 2.1, samples of 278: spread (interquartile) of each; and the Cauchy
+  nu=2.1 n=30: mean 0.515, median 0.329
+  nu=2.1 n=278: mean 0.202, median 0.112
+  nu=2.1 n=2780: mean 0.072, median 0.037
+  nu=1.0 n=30: mean 2.022, median 0.369
+  nu=1.0 n=278: mean 1.983, median 0.133
+  nu=1.0 n=2780: mean 1.908, median 0.041
+[15] two halves of 278 from one Student t with nu 2.4: how often the fitted nu differ by 0.70 or more
+   0.273
+[16] GCP: clusters judged in G5
+   26
+[17] 47 Tuc without the zero point: median 0.2189 - 0.0228 = 0.1961 mas, 5.1 kpc

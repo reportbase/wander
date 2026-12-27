@@ -1131,6 +1131,12 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*`plans/physics-cold-9.md`, `runs/physics-cold/ninth.py` (27 Dec 2026, Tom, asked whether to read section 7 of the
+physics paper next: "yes, read section 7 cold"): parallax, its error, the five runs on measured distances and the
+ladder, read by two Claudes new to them and by the one that keeps the paper. Forty-nine repairs listed, with six
+passages drafted, none made yet. The script works the section's identities and the readers' points again (numpy, scipy
+and sympy, about 8 s; its last parts draw samples and read `runs/gcp/run1.txt`), output in `ninth.txt`.*
+
 *The physics paper's §6.5 to §6.8 repaired (27 Dec 2026, Tom, asked whether to make the repairs and record the wording:
 "yes, make the 45 repairs and record the ruling"; R1923).* `papers/reads-and-writes-physics.md`: the four sections have
 all 45. R1923 is the rule that comes of it, that what lies on an absorbing surface moves the dip's place as well as its

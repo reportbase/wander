@@ -14683,6 +14683,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The physics paper read cold, its §7** (27 Dec 2026; Tom, asked whether to read it next: "yes, read section 7 cold";
+  `plans/physics-cold-9.md`, `runs/physics-cold/ninth.py`; no ruling). *Reads and Writes in Physics*, lines 1876 to
+  2008, checked sentence by sentence by two Claudes that had not seen the work and by me: 49 repairs. The measured
+  figures are nearly all as the runs have them. The circle on the step is the best place for a depth only straight out
+  from the step's middle; for a thing off to the side the best is farther out. Hubble's slopes, put to Cosmicflows-4,
+  were measured against NED-D. Ten killed predictions of PXS, PXC, PLX, OCB, LTH, LTR and STC are not told. The prior's
+  coverage "7% to 79%" sets unlike errors side by side, and at like ones is 29% against 74%. GCP's 27 far clusters are
+  26. Nothing in the paper is changed yet. No run's verdict moves; no premise moves; no new number.
 - **The physics paper's §6.5 to §6.8 repaired** (27 Dec 2026; Tom, asked whether to make the repairs and record the
   wording: "yes, make the 45 repairs and record the ruling"; `plans/physics-cold-8.md`, "What was done"; R1923). *Reads
   and Writes in Physics*, all 45. The crossover keeps one part of a pair and the best point the product of both, with
