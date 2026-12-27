@@ -14423,13 +14423,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   for one that moves two things keep one place at each act, neither with places that narrow. Thirty repairs are listed
   and none made.
 - **When the beat is the thing's own** (27 Dec 2026; Tom: "Back to the cycle", then "Yes" to the plan and "yes" to the
-  run; `plans/beat-across.md`, `runs/beat-across/beat.py`; no ruling). Reads brought by the thing's leaving a place
-  (R1866), the place across rolled by a spin times the wait (C10.14): a thing going on steadily gives the quarter roll,
-  0.491; with noise the share falls with the waits' spread (0.483 to 0.407); a thing that wanders, its waits spread by
-  two thirds, gives 0.400, and with a fast spin the roll from outside, 0.375. Six predictions written first, all held;
-  records chance's under all. So a beat of the thing's own does not set the place across for a thing that wanders, and
-  R1783's "kept with the record" stands; for one that goes on evenly a beat and a spin would. Made-up moves, never
-  evidence about the world.
+  run, then "Add and record"; `plans/beat-across.md`, `runs/beat-across/beat.py`; no ruling). Reads brought by the
+  thing's leaving a place (R1866), the place across rolled by a spin times the wait (C10.14): a thing going on steadily
+  gives the quarter roll, 0.491; with noise the share falls with the waits' spread (0.483 to 0.407); a thing that
+  wanders, its waits spread by two thirds, gives 0.400, and with a fast spin the roll from outside, 0.375. Six
+  predictions written first, all held; records chance's under all. So a beat of the thing's own does not set the place
+  across for a thing that wanders, and R1783's "kept with the record" stands; for one that goes on evenly a beat and a
+  spin would. Made-up moves, never evidence about the world. Tom: "Draft the line", then "Add and record": *Reads and
+  Writes* §10 "What sets the place across" says so (C10.15).
 - **What rolls the place across** (27 Dec 2026; Tom: "back to the cycle", then "yes" to the plan and to the run, then
   "Add and record"; `plans/what-rolls.md`, `runs/what-rolls/spin.py`; no ruling). A thing that spins about home rolls
   the place across by its spin times the wait: even waits give a fixed roll, the quarter's 0.491 needing waits a quarter

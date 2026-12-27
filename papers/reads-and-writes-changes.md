@@ -1951,6 +1951,12 @@ references. No ruling is recorded and no premise is moved.*
 *27 December 2026, and after that: `places-for-three.html` shows §2's "K is a read's, and not three members' at once"
 (Tom: "Build the page"), and the passage names it. No ruling is recorded and no premise is moved.*
 
+*27 December 2026, and after that: §10 "What sets the place across" says what a thing's own beat does to the roll (Tom:
+"Back to the cycle"; "Yes" to the plan and "yes" to the run; "Draft the line", then "Add and record";
+`plans/beat-across.md`). Where the reads come when the thing has gone a place, a thing going on steadily gives the
+quarter roll, and one that wanders gives 0.400, near the roll from outside. New claim C10.15, new check
+`runs/beat-across/beat.py`. No ruling is recorded and no premise is moved.*
+
 *27 December 2026, and after that: §5's 35 repairs made, and R1896 and R1897 recorded (Tom, asked whether to make them
 and record both wordings: "yes"; `plans/section-5-cold-4.md`). "What the next read is" has three ways to take the next
 read and not two, one of them put in: with K held, by a move; with K free, by a move, which is the first page's write;
