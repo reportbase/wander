@@ -977,6 +977,15 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*`plans/physics-cold-6.md`, `runs/physics-cold/sixth.py` (27 Dec 2026, Tom, asked whether to read it next: "yes, read
+section 6.4.3 cold"; no ruling):* the sixth part of the cold reading of *Reads and Writes in Physics*, its §6.4.3: one
+curve, Gauss's total with no π, the fine read, a survey's stations, what passes for a continuum, and overlapping lines.
+Fifty repairs, with all six passages drafted anew, and one wording for Tom, refining R1301. The script's fourteen parts
+(50 s) work out what the points rest on. Part 7 is the one to know, that ACT's rows are rods seen end on and point
+masses in space do otherwise; and part 14, that a read's own places have a low peak where ACS had them never resonate.
+Checked: the arithmetic by the script; Dampney's and Uieda's abstracts. Not checked: the books. Nothing in the paper is
+changed.
+
 *The physics paper's §6.4.2 repaired (27 Dec 2026, Tom, asked whether to make the repairs, with the cut in §13.4: "yes";
 no new rule).* `papers/reads-and-writes-physics.md`: §6.4.2 is written anew with all forty-nine, its table redrawn, and
 §13.4's "Gravity, reproduced" is cut to what each route needs and to the three runs told nowhere else, with the figures

@@ -14606,6 +14606,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The physics paper read cold, its §6.4.3** (27 Dec 2026; Tom, asked whether to read it next: "yes, read section
+  6.4.3 cold"; `plans/physics-cold-6.md`, `runs/physics-cold/sixth.py`; no ruling). *Reads and Writes in Physics*
+  §6.4.3, lines 1504 to 1602, checked sentence by sentence by a Claude that had not seen the work and by me: fifty
+  repairs. The figures worked again come out as the runs have them. What is wrong is what some of them are said to be
+  figures of. The pull at a place and Gauss's total through a surface are two sums, and what is worked out with no π is
+  the second; a wording refining R1301 is offered for Tom. The rows of "point masses" are rods seen end on, and the law
+  of parting (ACT) is theirs and not that of masses in space. A read's own places do have a peak of the kind that even
+  stations have, a low one, since the law's x is complex: against R1310, which has the read's spacing never resonating.
+  ACT's killed bound is told the wrong way round. The total of two overlapping lines did not survive every method (SEP
+  run 3), and the four predictions killed there are not told. Dampney's stand-ins are masses on a plane, and "two ends
+  of one exponential" is a row's. The rest is conditions dropped, letters not said, five sources missing from the list,
+  and history in the body. Nothing in the paper is changed yet. No premise moves; no new number.
 - **The physics paper's §6.4.2 repaired** (27 Dec 2026; Tom, asked whether to make the repairs, with the cut in §13.4:
   "yes"; `plans/physics-cold-5.md`, "What was done"; no new rule). *Reads and Writes in Physics*, all forty-nine. The
   double pulsar refuses the harmonic form of the two-body equations with one of its terms left out, and does not say

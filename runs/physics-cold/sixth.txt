@@ -1,0 +1,124 @@
+
+1. ONE CURVE: THE WIDTHS ARE OF THE PART OF THE PULL SQUARE TO THE PLANE; THE WHOLE PULL'S ARE OTHERS
+    half-widths, in depths. A line of mass: square part 1.0000, whole pull 1.7321. A point: square part 0.7664 (depth = 1.305 half-widths), whole pull 1.0000
+    totals of the square part: a line of mass per length L, 2GL times 3.141593 = 2 pi G L; a point, GM times 6.283185 = 2 pi GM, half of 4 pi GM
+    height = total over spread: 2 pi G L/(pi c) = 2GL/c, spread pi c; 2 pi GM/(2 pi d^2) = GM/d^2, spread 2 pi d^2
+    mass on both sides of the plane: 3 below and 1 above gives 4 pi G where 4 below gives 8 pi G
+
+2. A HALF-WIDTH IS A LENGTH: ITS NUMBER MOVES WITH THE UNIT (R1902)
+    a depth of 30 m has a half-width of 22.99 m, or 75.44 ft; in steps of 0.75 m, 30.66 steps, whatever the unit
+
+3. SIZE: A BALL SHOWS NONE, FROM ANY PLANE THAT MISSES IT; TWO MASSES DO, BY THE SQUARE OF THEIR SPREAD OVER THE DEPTH
+    two equal masses at +-0.1 of the depth: half-width along them 0.7824, across 0.7702, one point 0.7664
+    two equal masses at +-0.2 of the depth: half-width along them 0.8306, across 0.7816, one point 0.7664
+    two equal masses at +-0.4 of the depth: half-width along them 1.0240, across 0.8255, one point 0.7664
+
+4. TWO SUMS, NOT ONE: THE PULL AT A PLACE, OVER THE DIRECTIONS THERE; AND THE TOTAL THROUGH A SURFACE, OVER THE DIRECTIONS FROM THE MASS
+    a closed surface round the mass: the join ends +1.000000+0e+00i, half-angle +2.0000 pi
+    a closed surface round a place 2 off, not round the mass: the join ends +1.000000+1e-17i, half-angle +0.0000 pi
+    and the pull at that place, 2 off a unit mass, is GM/4, not none: the join is not the sum at the place
+
+5. THE JOIN'S HORIZON: PASSED ONCE BY tan(Omega/4), TWICE BY N/D = tan(Omega/2); AND A RIM IN A PLANE THROUGH THE MASS HAS TO GO ROUND IT
+    once round, Omega = 4 pi: Omega/4 = pi, through pi/2 once; Omega/2 = 2 pi, through pi/2 and 3 pi/2
+    a cap whose rim lies in the mass's plane, round the mass: ends -1.000000+0e+00i, half-angle +1.0000 pi
+    a cap whose rim lies in the mass's plane, beside it: ends +1.000000-1e-17i, half-angle +0.0000 pi
+    run 3's 27 masses, worked again: {'all': 18, 'none': 9, 'half': 0}. The half was a mass put on a face by itself
+
+6. A SMEAR AND A ROW: WHERE THEY PART BY A TENTH, AND WHERE BY THE SMEAR'S WHOLE ERROR (ACT RUN 1'S OUTPUT, AND WORKED AGAIN)
+    N = 4: apart by over a tenth at K = [2, 3, 4] among K up to N; by the whole of the smear's error first at K = 9
+    N = 8: apart by over a tenth at K = [8] among K up to N; by the whole of the smear's error first at K = 27
+    N = 16: apart by over a tenth at K = [] among K up to N; by the whole of the smear's error first at K = 66
+    so the bound foretold them within a tenth up to K = N, and they were a tenth apart EARLIER than that, not later
+    |x/sinh x - 1| = 1 at K = 4.8072 N, x = 4 (K/N) u' complex, u' = 0.0380-0.0998i
+    N = 16: first apart by the smear's own error at K = 71, 4.438 N, against 76.9
+    N = 32: first apart by the smear's own error at K = 149, 4.656 N, against 153.8
+    N = 64: first apart by the smear's own error at K = 303, 4.734 N, against 307.7
+    N = 128: first apart by the smear's own error at K = 611, 4.773 N, against 615.3
+    the six layouts' K over N: 4.81, 6.64, 2.53, 5.10, 11.12, 38.33
+
+7. THE ROWS ARE OF RODS SEEN END ON, NOT OF POINT MASSES IN SPACE
+    u = 0.5: half-ripple over the mean, rods 8.659e-02 = 1/sinh(2 pi u); point masses 2.111e-01, 2.44 times as much (first term 4 pi u K1(2 pi u) = 2.131e-01)
+    u = 1.0: half-ripple over the mean, rods 3.735e-03 = 1/sinh(2 pi u); point masses 1.240e-02, 3.32 times as much (first term 4 pi u K1(2 pi u) = 1.240e-02)
+    u = 2.0: half-ripple over the mean, rods 6.975e-06 = 1/sinh(2 pi u); point masses 3.189e-05, 4.57 times as much (first term 4 pi u K1(2 pi u) = 3.189e-05)
+    u = 2.5: half-ripple over the mean, rods 3.014e-07 = 1/sinh(2 pi u); point masses 1.532e-06, 5.08 times as much (first term 4 pi u K1(2 pi u) = 1.532e-06)
+    run 1's measure of parting, N = 4, 8, 16, 32, 64: rods at K = 9, 27, 66, 139, 284
+    for point masses in space the smear's own error at K = 100, 200, 400 is -4.71e-09, -8.39e-11, -5.23e-12: down by 56.2 and 16.0 at a doubling,
+    a power of K (1/K^4) and not tanh(D/2)^K: their pull falls as the cube of the distance, which is not smooth across the horizon on this line. So the law in K/N is the rods'
+    first K with row and smear apart by the smear's error, over 20 K, point masses, N = 4, 16, 64 (none = not by K = 308): 4, 66, None
+
+8. DAMPNEY'S STAND-INS ARE POINT MASSES ON A PLANE, NOT A ROW: THE TWO WARNINGS ARE THEN NOT EACH OTHER'S SQUARE
+    u = 1.0: a row, half-ripple 3.73e-03, condition 11.6, half-ripple x condition^2 = 0.5019;  a plane grid, 7.47e-03, 21.2, 3.37
+    u = 2.5: a row, half-ripple 3.01e-07, condition 1.29e+03, half-ripple x condition^2 = 0.5000;  a plane grid, 6.03e-07, 1.67e+04, 167
+    u = 6.0: a row, half-ripple 8.48e-17, condition 7.68e+07, half-ripple x condition^2 = 0.5000;  a plane grid, 1.70e-16, 9.44e+10, 1.51e+06
+    the row's condition number is of an unending or closed row with an even number of masses to the period; with an odd number:
+      5 masses to the period, u = 1: 9.6281 against cosh(pi) = 11.5920
+      9 masses to the period, u = 1: 10.9199 against cosh(pi) = 11.5920
+      65 masses to the period, u = 1: 11.5784 against cosh(pi) = 11.5920
+
+9. EVEN STATIONS: x/sin x PARTS AT 0.6034 STATIONS A MASS; THE 1,234 AT ONE STATION A MASS IS ONE CASE'S
+    x/sin x - 1 = 1 at x = 1.8955, 0.6034 stations a mass
+    N = 32, one station a mass: row's error over the smear's 605
+    N = 64, one station a mass: row's error over the smear's 1233
+    N = 96, one station a mass: row's error over the smear's 1862
+    the first-order term i (r'/r)(s/2)(cot x - 1/x), r = the residue at an end e, in layout e + i, height 4:
+      end +0.0 off the foot: r'/r = -0.000-0.133i  (changes the size)
+      end +0.5 off the foot: r'/r = -0.074-0.126i  (changes the size)
+      end -3.0 off the foot: r'/r = +0.255-0.020i  (turns the phase)
+      end +5.0 off the foot: r'/r = -0.247+0.012i  (turns the phase)
+    run 3's own words: F1: worst deviation from x/sin x, s=0.125: 0.0391  s=0.25: 0.0773 -> not killed | F2: worst from first order, s=0.125 (to 2.9): 0.00514  s=0.25: 0.00634 -> not killed
+
+10. WRITES AT THE WHOLE NUMBERS: THE HALF-RIPPLE, AND WHAT 'CANNOT TELL' ASKS
+    1 writes a thumb: half-ripple 3.73e-03, 2exp(-2 pi H) = 3.73e-03
+    2 writes a thumb: half-ripple 6.97e-06, 2exp(-2 pi H) = 6.97e-06
+    8 writes a thumb: half-ripple 2.96e-22, 2exp(-2 pi H) = 2.96e-22
+    a ripple of 0.01 of the mean is what is left at 0.84 writes a thumb
+    a ripple of 0.001 of the mean is what is left at 1.21 writes a thumb
+    a ripple of 1e-06 of the mean is what is left at 2.31 writes a thumb
+    where a row's masses stop being told apart, foretold as ln(1/s)/pi, s the noise as a share of the largest pull:
+      s = 1e-06: ln(1/s)/pi = 4.40, found 5.0, later by 0.60 spacings
+      s = 0.001: ln(1/s)/pi = 2.20, found 2.75, later by 0.55 spacings
+
+11. A CHAIN OF BLURS IS ONE OF HEIGHT h1 + (h2 + h3)/M ONLY WHERE EACH BLUR IS A CAUCHY
+    Cauchys of 0.3, 0.3, 0.3 with a magnification of 10: one of 0.36. Bells of the same: 0.3030, squares adding, not 0.36
+    a round lens at its sharpest passes 0.685, 0.391, 0.037, 0 of a ripple at 0.25, 0.5, 0.9 and 1.1 of its cut-off, where a Cauchy that starts alike passes 0.727, 0.529, 0.318, 0.246: not a Cauchy, and no layer in the run was a measured lens
+
+12. TWO LINES APART: THE BOUND HANGS ON THE HALF-PLANE DISTANCE AND ON THE SHARES
+    distance 1.5, shares 0.5 and 0.5: bound on the share, one count, 3.9206, 3.9206, 3.9206  (widths 1, 2, 4 to 1)
+    distance 1.5, shares 0.25 and 0.75: bound on the share, one count, 3.8627, 3.8627, 3.8627  (widths 1, 2, 4 to 1)
+    distance 1.5, shares 0.1 and 0.9: bound on the share, one count, 3.7645, 3.7645, 3.7645  (widths 1, 2, 4 to 1)
+    distance 3.0, shares 0.5 and 0.5: bound on the share, one count, 0.8767, 0.8767, 0.8767  (widths 1, 2, 4 to 1)
+    distance 3.0, shares 0.25 and 0.75: bound on the share, one count, 0.8227, 0.8227, 0.8227  (widths 1, 2, 4 to 1)
+    distance 3.0, shares 0.1 and 0.9: bound on the share, one count, 0.7245, 0.7245, 0.7245  (widths 1, 2, 4 to 1)
+    noise laid evenly on channels, the same pair with all its lengths made larger (SEP run 4's post hoc output):
+      carried 0: even in the turn 3.96, even in frequency 13.67, counted 3.92
+      carried 0.5: even in the turn 3.73, even in frequency 17.55, counted 3.92
+      carried 1: even in the turn 3.27, even in frequency 22.54, counted 3.92
+      carried 2: even in the turn 2.16, even in frequency 37.16, counted 3.92
+      carried 3: even in the turn 1.33, even in frequency 61.26, counted 3.92
+
+13. THE MEASURED LINES, FROM THE RUNS' OUTPUTS
+    X-ray doublets: all 17, median 0.474; the 14 past 1.4 apart, median 0.467, from 0.410 to 0.591; the 3 nearer, 1.66, 1.39, 0.96
+    with nothing held fixed (run 5): median ratio 0.3285
+    ethanol: N2 M1: CH2/CH3 = 0.6746 (2/3 = 0.6667, off +1.20%)
+    ethanol: N2 M2: CH2/CH3 = 1.1304 (2/3 = 0.6667, off +69.56%)
+    ethanol: N4: methods disagree on single lines by up to 58.651%, on totals by up to 40.257%
+    ethanol: N1: KILLED
+    ethanol: N2: KILLED
+    ethanol: N3: KILLED
+    ethanol: N5: KILLED
+
+14. A READ'S OWN PLACES HAVE A PEAK TOO; THE LAW WANTS ONE END FARTHER OFF; AND THE RODS NEARER THAN THE STANDPOINT
+    row's error over the smear's at a read's own even places, x complex, its largest over K, 32 rods; and |x/sinh x| there:
+      layout 1: 2.31 times at K = 6.62 N, x = 1.01-2.64i, |x/sinh x| = 2.21
+      layout 2: 1.04 times at K = 3.81 N, x = 0.97-1.13i, |x/sinh x| = 1.03
+      layout 3: 3.75 times at K = 3.78 N, x = 0.71-2.85i, |x/sinh x| = 3.55
+      layout 4: 2.95 times at K = 7.41 N, x = 0.85-2.78i, |x/sinh x| = 2.83
+      layout 5: 4.70 times at K = 16.38 N, x = -0.55-2.80i, |x/sinh x| = 4.26
+      layout 6: 8.75 times at K = 55.56 N, x = 0.28-2.75i, |x/sinh x| = 5.86
+    a stretch with its two ends alike, -4 to 4: the law's K is 3.37 N; first apart by the smear's own error at K = 23, 23, 23 for 64, 128, 256 rods (their real parts, which is what is read)
+      and with one end a little farther, -3.9 to 4.1, at K = 212, 445, 892 where the law gives 3.50 N = 224, 448, 896
+    even stations, 32 rods 1 deep, row's error over the smear's at 0.32, 0.64 and 1 station a rod:
+      read from 0.5 up: 1.000, 1.000, 1.000
+      read from 0.7 up: 1.000, 1.000, 0.999
+      read from 1.5 up: 0.948, 2.544, 717.310
+      read from 4 up: 1.190, 2.249, 604.775
