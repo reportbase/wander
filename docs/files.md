@@ -1,3 +1,10 @@
+*The kinds of place in §2 (27 Dec 2026, Tom, asked whether to add the count of kinds to section 2: "yes").*
+`papers/reads-and-writes.md` §2, a paragraph after "K is a read's, and not three members' at once", claim C2.42: a read
+to each pair, kept together, leaves (K² + 1)/2 kinds of place at an odd K and as many at the even K after it. Section 9
+of `runs/k-for-three/check.py` gives where three edges meet for every K, by Conway and Jones (1976). The nearest
+published counts are OEIS A277402 and A092098, of a flat triangle's places and not their kinds (`plans/k-for-three.md`).
+No ruling.
+
 *Essay 71, The beach ball and the football (27 Dec 2026, Tom, asked whether to write an essay on what K for three and its
 page taught: "yes").* `papers/essays/71-the-beach-ball-and-the-football.md`, on `essays.html` and in the essays' README. A
 cake can be cut for any number, a beach ball made of any number of strips, and a football not sewn from a hundred alike

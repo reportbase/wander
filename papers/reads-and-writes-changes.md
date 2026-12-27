@@ -1973,3 +1973,10 @@ the crossings and what is left over, and the world's state is its writes provisi
 imply each other" stands after the section's guides, and three things told twice are told once. Claims C5.10, C5.12,
 C5.22, C5.31, C5.32, C5.35, C5.39, C5.49, C5.52, C5.56, C5.57, C5.67, C5.72, C5.76 and C5.77 are changed and C5.81 is
 new. No premise is moved.*
+
+*27 December 2026, the kinds of place three members' reads leave (Tom, asked whether to add the count of kinds to
+section 2: "yes"). §2 has a paragraph after "K is a read's, and not three members' at once": past K = 2 a read to each
+pair, kept together, leaves (K² + 1)/2 kinds of place at an odd K and as many at the even K after it, never over 24 of a
+kind. It was counted for essay 71 at the K tried; the check's section 9 now gives it for every K, by Conway and Jones's
+theorem, so the counts of places in `plans/k-for-three.md` hold at every K too. New claim C2.42, and Conway and Jones
+(1976) in the references. No premise is moved.*
