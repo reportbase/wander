@@ -46,3 +46,33 @@ on steadily; a thing that wanders gives waits too uneven for any spin to hold th
 is the roll from outside. So where reads come by the thing's leaving a place, what sets the place across would still
 have to be kept beside the record, unless the thing goes on evenly. **What it would not show:** what any thing's waits
 are; that anything reads so; anything of the stage; a thing whose waits depend on its direction.
+
+## Results (27 December 2026, run after the plan was merged)
+
+`python3 -I runs/beat-across/beat.py`, about 34 seconds; output in `runs/beat-across/beat.txt`. **All six held.**
+
+| | prediction | found | |
+| --- | --- | --- | --- |
+| B0 | the tables are the motions said | wandering mean 1.0352 (1.0372 said), spread 0.665 (2/3), harmonic 0.3485 (0.3491); with noise at 0.1, 0.6446 (0.6423) | held |
+| B1 | steady pace: 0.4914 within 0.002 | 0.4913 | held |
+| B2 | with noise, falling; at 0.01 within 0.01 of 0.4914 | 0.4834, 0.4538, 0.4292, 0.4066 | held |
+| B3 | wandering, a quarter on the mean: 0.3757 to 0.4526 | 0.3996 | held |
+| B4 | wandering, 4π a mean wait: within 0.01 of 0.3757 | 0.3748 | held |
+| B5 | records chance's | 1,008, 1,033, 950 | held |
+
+At σ²/v = 1 the harmonic was 0.363, not the inverse Gaussian's 0.399: the thing goes back a place about one time in
+eight, as the plan said it would be a little off.
+
+**B3's choice, looked at after.** Put in order of the harmonic, every share found here and in `plans/what-rolls.md`
+falls in the same order: 0.349 gives 0.3996, 0.363 gives 0.4066, 0.432 gives 0.4292, 0.637 (what-rolls, half jitter)
+gives 0.4526, 0.645 gives 0.4538, 0.952 gives 0.4834, and 1 the quarter's 0.4914. Two families of waits, one order. That
+the share goes with the harmonic is then met on seven cases, not derived, and the share is not a straight line in it.
+
+**What it shows.** Where the thing's own moves bring the reads, a spin about home holds the quarter roll only so far as
+the thing goes on steadily: a spread of a hundredth in its waits costs 0.008 of the share, a tenth costs 0.038, and a
+thing that wanders, whose waits spread by two thirds whatever its size, gives up four fifths of what the quarter roll
+has over the roll from outside (0.3996 against 0.4914 and 0.3757). A fast spin on a wandering thing's waits is the roll
+from outside. The records are chance's under all. So a beat of the thing's own does not set the place across for a
+thing that wanders: what sets it has still to be kept beside the record (R1783); for a thing that goes on evenly the
+beat and a spin would do it. **What it does not show:** what any thing's waits are; that anything reads so; a thing
+whose waits lean with where its direction lies; anything of the stage. A measure of what is kept, on made-up moves.
