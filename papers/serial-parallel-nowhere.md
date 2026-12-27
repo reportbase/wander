@@ -14351,6 +14351,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **Section 15a read cold** (27 Dec 2026; Tom: "Read section 15a cold"; `plans/section-15a-cold.md`,
+  `runs/section-15a-cold/check.py`; no ruling). *Reads and Writes* §15a, with the five passages that came into it from
+  §5, read by two readers apart and its citations looked up by a third. One wording is drafted for Tom, on R1849,
+  R1855 and R1865: the layer that breaks at its middle does all of the write's rule for a thing that holds still, and
+  for one that moves two things keep one place at each act, neither with places that narrow. Thirty repairs are listed
+  and none made.
 - **What rolls the place across** (27 Dec 2026; Tom: "back to the cycle", then "yes" to the plan and to the run;
   `plans/what-rolls.md`, `runs/what-rolls/spin.py`; no ruling). A thing that spins about home rolls the place across by
   its spin times the wait: even waits give a fixed roll, the quarter's 0.491 needing waits a quarter turn long; waits
