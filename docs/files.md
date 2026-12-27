@@ -141,6 +141,19 @@ mean of the squares and in the middling run. Running away is of the mean, and th
 `?p=` 0 to 1 or `blur`, `?wide=1` or `0.5`, `?line=one`, `quarter` or `against`, `?thing=still`, `?go=0`.
 `window.__door`. No text on it.
 
+*`two-trains.html`, two trains (27 Dec 2026, Tom, asked whether to build a page of two trains side by side, where
+nothing seen through the window says which of them moved and the platform does: "yes, build the two trains page").*
+`plans/claim-demos.md`, section 34; §5's "Two writes, two questions" (C5.62, C5.65, R1868, R1869). Two rides side by
+side, each from above and as the window has it, worked from one point behind the window so that the platform, which is
+farther, goes less in it; in the second each train goes as the other went in the first, the other way, and a platform on
+wheels goes by the two moves together. Under them what is kept of the two, one laid on the other, green where they part.
+Then a train jolted before each look, one side of two kept, the record weighed whole on a grid that goes along with it,
+and how far off it is for no platform, a still one and five that roll. The lines of that last figure are worked by a
+bell put in for what the record says after each look, which the check has within an eighth of the record weighed whole.
+`?platform=` hidden, seen or wheels, `?ride=` yours, other or both, `?looks=` 1 to 1000, `?roll=` 0.01 to 1, `?x=` where
+the other train stands, `?seed=`, `?go=0`. `window.__trains` (`state`, `place`, `trace`, `law`, `run`, `make`, `rides`,
+`curves`). Its check is `runs/two-writes/trains.py`. No text on it.
+
 *`two-heaters.html`, two heaters, left alone (27 Dec 2026, Tom, asked whether to build a page on how a thing seems able
 to rest anywhere within a range, and goes to one place if it is watched for longer: "yes, build the point and band
 page").* `plans/claim-demos.md`, section 33; §4's "Point and band are one thing" (C4.21, C4.24, R1812). Two rooms alike,

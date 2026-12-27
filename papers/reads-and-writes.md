@@ -3095,6 +3095,15 @@ be it, since home is what goes, and no record tells where the whole stands (§11
 record say whether its start has moved. It takes something else to tell that. What in the world could be such a start is
 in §15a, "What a record is told from".
 
+*Two trains side by side* make both plain (`two-trains.html`, worked out in `runs/two-writes/trains.py`). Through a
+window of yours, your train gone one way and the other gone the other way leave the same record (exact). With a platform
+seen as well the two rides part, unless both trains went, equally far and opposite ways, which is one ride. With a
+platform that can roll too, every ride has another that leaves the same record, platform and all. Then let your train be
+jolted before each look, the other stand still, and each look keep only which side of yours it is on. After a thousand
+looks with no platform it is known to one jolt where the other train is from here, and to 31 where it was from the
+start. Told from a still platform it is known to 0.04 of a jolt, and from one that rolls a tenth of a jolt at each look
+to 0.36, much as after thirty (computed). The trains are the play, and the platform is brought.
+
 So the first page's write brings in nothing from outside to follow a thing. A record tells where the thing is from a
 start, as well as its start is steadier than home, and it brings that start in. A record can also be weighed without
 being kept, of a thing that holds still, where home is not itself knocked by as much at every act. A body that grows
@@ -7374,8 +7383,9 @@ Pages that show what the paper says, with no text of their own: *A relation spac
 capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-chord.html`), for §1 to §3 and §6;
 `apex.html` for §1, `members.html`, `round-three.html`, `spinner.html`, `nexus-home.html` and `places-for-three.html`
 for §2; `compare.html` and `tipping.html` for §4 and §5a; `two-heaters.html` for §4; `join.html`, `sieve.html`,
-`reels.html` and `which-way-round.html` for §5; `any-centre.html` for §3; `plank.html` and `plate.html` for §5a;
-`coin-photo.html` for §9; `book-turns.html` for §10; `tune-by-order.html` for §11; `two-dials.html` for §15b.
+`reels.html`, `which-way-round.html` and `two-trains.html` for §5; `any-centre.html` for §3; `plank.html` and
+`plate.html` for §5a; `coin-photo.html` for §9; `book-turns.html` for §10; `tune-by-order.html` for §11;
+`two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and

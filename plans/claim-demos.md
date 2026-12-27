@@ -68,6 +68,7 @@ concepts of the papers."):
 | A median and no mean (§2, "There is no mean", C2.6; §6, C6.4, R1605) | `spinner.html` | yes: the wall cut, and there is an average. How far out, it says where the cut was |
 | An amount needs a unit carried in, and one bridge puts every length right (§9, "The zero: a unit carried in", C9.6; §6, R1613, R1766, R1768) | `coin-photo.html` | yes: no coin, and a size declared; the coin held nearer the camera |
 | Point and band are one thing, told by the wait against how many failures must come together (§4, C4.21, C4.24, R1812) | `two-heaters.html` | yes: a longer wait; fewer looks to fail together; bars so large that no whole count is right |
+| A knock to home and a move of the thing leave one record; a start knocked less than home tells them apart, and none tells whether it has moved itself (§5, C5.62, C5.65, R1868, R1869) | `two-trains.html` | yes: the platform hidden; on wheels; rolling as much as the train is jolted |
 
 ## To make, in the order proposed
 
@@ -769,3 +770,25 @@ page is unchanged; its descriptions say so.
 **What is put in.** That a bar goes on or off only when more than half of an hour's looks fail, one at a time; that no look hangs on the one before; that the draughts fall by a bell curve; and that the range neither too cold nor too hot is as wide as it is.
 
 **Checked.** `runs/pob/heater.py`, worked out from the hour's chances. The page's chances against it for 620, to 0.00005 of each; its maps at 90 places; 400 pairs left a month, 0.140 of the band left against 0.14. Every button, bars pressed and dragged, the line dragged, presses on the figures, the keys, a run played to a century and back to a day, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 34. Two trains (`two-trains.html`)
+
+27 December. Tom, asked whether to build a page of two trains side by side, where nothing seen through the window says which of them moved and the platform does: "yes, build the two trains page". The passage is §5's "Two writes, two questions" (C5.62, C5.65; R1868, R1869).
+
+**What it shows.** Two rides, each from above and as your train's window has it. In the first your train goes and the other stands. In the second yours stands and the other goes, the other way. With the platform hidden the two windows are the same at every look. Any train can be dragged, in either ride, and they stay the same. Under them is what is kept of the two rides, one laid on the other: which of the window's 24 places the other train's door was in, look after look.
+
+**With the platform seen** the two part, green where they do. They agree only where both trains have gone equally far and opposite ways, and then the two rides are one.
+
+**With the platform on wheels** it can go as well. In the second ride it goes by the two trains' moves together, and the windows are the same again, platform and all. So a record cannot say whether what it is told from has moved.
+
+**The looks kept.** Your train is jolted before each look, and each look keeps only which side of it the other train stands. With no platform it goes on from wherever it is, by home and its last step. It is then one jolt off the other train at any time, and where the other stood from where it began is lost as the root of the looks, 31 jolts after a thousand. With a still platform it is put back to the middle of what the whole record says, and the record is off by 0.44, 0.13 and 0.04 of a jolt after ten, a hundred and a thousand looks. With one that rolls a tenth of a jolt a look it stops at 0.35.
+
+**Every case.** Seven lines, for no platform, a still one, and five that roll by a hundredth of a jolt a look up to a whole one, from one look to a thousand. A press takes a line. The one that rolls a whole jolt stops at 1.12, which is no better than the train does without it.
+
+**What is taken away.** The platform; that it stands still; and, by the last line, that it is knocked less than home.
+
+**What it does not show.** What in the world could be the platform (§15a). Nor a better write: the two answer two questions (R1868). Nor anything of the Cauchy: it is worked on a line. The trains are the play, and nothing in the relation space goes anywhere.
+
+**What is put in.** The platform, and how much it rolls; how large the jolts are, that they fall by a bell, and that the record is weighed by them; that the other train stands still, somewhere about the platform's middle.
+
+**Checked.** `runs/two-writes/trains.py`: 400 rides of 100 looks in whole numbers, and 240 records weighed whole for each platform. The page: 36 drags for each platform, the two windows as drawn the same in all with it hidden or on wheels and in none with it seen; its lines the check's; 300 of its own runs for each of five platforms, within 7 in 100 of the lines; every button, press, drag and key, a play from the start, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.

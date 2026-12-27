@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Two trains</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 5, "Two writes, two
+   questions", and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#ride0, #ride1, #looks, #fan { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; } .grab { touch-action: pan-y; cursor: grab; } #fan { cursor: pointer; }
+#ride0:focus:not(:focus-visible), #ride1:focus:not(:focus-visible), #looks:focus:not(:focus-visible), #fan:focus:not(:focus-visible) { outline: none; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 8px; } .duo { gap: 10px; grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Two trains</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegP">The platform</span><div class="seg" id="segP" role="group" aria-labelledby="lsegP"><button type="button" data-v="hidden">Hidden</button><button type="button" data-v="seen">Seen</button><button type="button" data-v="wheels">On wheels</button></div></div>
+      <div class="ctl"><span id="lsegR">In the first ride</span><div class="seg" id="segR" role="group" aria-labelledby="lsegR"><button type="button" data-v="yours">Your train goes</button><button type="button" data-v="other">The other goes</button><button type="button" data-v="both">Both go</button></div></div>
+    </div>
+  </div>
+
+  <div class="duo">
+    <div class="figure"><svg id="ride0" viewBox="0 0 360 312" tabindex="0" role="group" aria-label="The first ride. From above: the platform, the other train with its dark door, and your train with its window. Under it, what the window has. Drag either train along; or use the left and right arrows for yours and up and down for the other."><defs><clipPath id="cut0"><rect x="8" y="4" width="344" height="152" rx="6"/></clipPath><clipPath id="pane0"><rect x="20" y="168" width="320" height="136" rx="16"/></clipPath></defs><g></g><g></g><rect class="grab" x="0" y="0" width="360" height="160" fill="transparent"/></svg></div>
+    <div class="figure"><svg id="ride1" viewBox="0 0 360 312" tabindex="0" role="group" aria-label="The second ride, in which each train goes as the other went in the first, the other way. From above: the platform, the other train with its dark door, and your train with its window. Under it, what the window has. Drag either train along; or use the left and right arrows for yours and up and down for the other."><defs><clipPath id="cut1"><rect x="8" y="4" width="344" height="152" rx="6"/></clipPath><clipPath id="pane1"><rect x="20" y="168" width="320" height="136" rx="16"/></clipPath></defs><g></g><g></g><rect class="grab" x="0" y="0" width="360" height="160" fill="transparent"/></svg></div>
+  </div>
+  <div class="figure"><svg id="kept" role="img" aria-label="What is kept of the two rides, one laid on the other: at each look, which of the window's places the other train's door was in, and the platform's clock if it is seen. Green wherever the two rides part."></svg></div>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegN">Looks kept</span><div class="seg" id="segN" role="group" aria-labelledby="lsegN"><button type="button" data-v="10">10</button><button type="button" data-v="100">100</button><button type="button" data-v="1000">1,000</button><button type="button" id="bAgain">Again</button></div></div>
+    </div>
+  </div>
+  <div class="duo">
+    <div class="figure"><svg id="looks" viewBox="0 0 360 252" tabindex="0" role="group" aria-label="Your train is jolted before each look, and each look keeps only which side of it the other train stands: the arrows at the foot. On the platform, in green, is where the record says the other train is. Drag the other train to stand it somewhere else; or use the arrow keys."><defs><clipPath id="cutL"><rect x="8" y="4" width="344" height="210" rx="6"/></clipPath></defs><g></g><rect class="grab" x="0" y="0" width="360" height="215" fill="transparent"/></svg></div>
+    <div class="figure"><svg id="fan" viewBox="0 0 360 252" tabindex="0" role="group" aria-label="How far off the record is as the looks go on, from one to a thousand, for no platform, a still one, and five that roll more and more. The dashed line is one jolt, and the green one is this run. Press a line to take it; or use the arrow keys."></svg></div>
+  </div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // TWO TRAINS (27 Dec 2026, Tom, asked whether to build a page of two trains side by side, where nothing seen through the window says which of them moved and the platform does: "yes, build the two trains page"; plans/claim-demos.md, section 34).
+  // The paper's section 5, "Two writes, two questions" (C5.62, C5.65; R1868, R1869); runs/two-writes/trains.py.
+  //
+  // TWO RIDES, SIDE BY SIDE, each from above and as your train's window has it. In the second each train goes as the other went in the first, the other way. Drag any train, in either.
+  // WITH THE PLATFORM HIDDEN the two windows are the same at every look, so what is kept of them is the same: your train knocked one way and the other gone the other way leave one record. Under the rides the two records lie one on the other, with green wherever they part.
+  // WITH THE PLATFORM SEEN they part, and which train moved is told.
+  // WITH THE PLATFORM ON WHEELS it can go too, and in the second ride it goes along: the windows are the same again, platform and all. So a record cannot say whether what it is told from has moved.
+  // THEN THE LOOKS KEPT. Your train is jolted before every look, and each look keeps only which side of it the other train stands (K = 2). With no platform it goes on from wherever it is, by home and its last step: it is always about one jolt off the other train, and where the other stood from where it began is lost, as the root of the looks. With a platform it is put back each time to the middle of what the whole record says, and the record closes in, look after look. With a platform that rolls a little at each look the record closes in and stops, at about 1.12 times the root of the platform's share of a jolt. Every share is a line of the last figure, and pressing there takes it.
+  // The trains go in the world and are the play: nothing in the relation space moves. Put in: the platform and how much it rolls, how large the jolts are and that they fall by a bell curve, and that the other train stands still, about the platform's middle. A demonstration, never evidence.
+  var $ = function (id) { return document.getElementById(id); }, f1 = function (x) { return x.toFixed(1); }, q = new URLSearchParams(location.search);
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches, still = calm || q.get('go') === '0';
+  var FG = 'var(--fg)', OVER = 'var(--over)', LINE = 'var(--line)', FAINT = 'var(--faint)', HAIR = 'var(--hair)', PANEL = 'var(--panel)', MUTED = 'var(--muted)';
+  var ROLLS = [0, 0.01, 0.03, 0.1, 0.3, 1], MANY = 1000, TOP = Math.log(MANY), FAR = 48, PLACES = 24, KEEP = 120;
+  var st = { platform: 'hidden', ride: 'yours', roll: 0.1, looks: 100, at: 0, seed: 4, x: null, u: 0, v: 0, p: 0, log: [], rideMove: 0, lookMove: 0 };      // u, v, p: how far your train, the other and the platform have gone in the first ride
+
+  // ── THE TWO RIDES ──
+  // the first ride as it goes, and the second: the trains' moves changed over, each the other way, and a platform on wheels gone along
+  function place(side, a) { return side ? { h: -a.v, x: -a.u, p: st.platform === 'wheels' ? a.p - a.u - a.v : 0 } : { h: a.u, x: a.v, p: st.platform === 'wheels' ? a.p : 0 }; }
+  var CX = 180, PT = 136, WALL = 112, HALF = 1.1, D1 = PT - 88, D2 = PT - 32;                    // from above: the point in your train the window is looked through, the wall the window is in, and how far across the other train and the platform's posts are
+  function seen(d, away) { return CX + d / away / HALF * 160; }
+  function kept(d, away) { var c = Math.floor((d / away / HALF + 1) / 2 * PLACES); return c < 0 || c >= PLACES ? null : c; }      // which of the window's places a thing is in at a look, or none if it is out of it
+  function clock(x, y, r) { return '<circle cx="' + f1(x) + '" cy="' + y + '" r="' + r + '" fill="' + PANEL + '" stroke="' + FG + '" stroke-width="' + (r / 5).toFixed(1) + '"/><path d="M' + f1(x) + ' ' + f1(y - r * 0.6) + 'V' + y + 'H' + f1(x + r * 0.45) + '" fill="none" stroke="' + FG + '" stroke-width="' + (r / 5).toFixed(1) + '" stroke-linecap="round"/>'; }
+  function gone(y, d) { if (Math.abs(d) < 3) return ''; var s = d > 0 ? 1 : -1; return '<path d="M' + CX + ' ' + y + 'H' + f1(CX + d - 4 * s) + '" stroke="' + PANEL + '" stroke-width="5"/><path d="M' + CX + ' ' + y + 'H' + f1(CX + d - 4 * s) + 'M' + f1(CX + d - 7 * s) + ' ' + (y - 5) + 'L' + f1(CX + d) + ' ' + y + 'L' + f1(CX + d - 7 * s) + ' ' + (y + 5) + '" fill="none" stroke="' + FG + '" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>'; }
+  function drawRide(side) { var o = place(side, st), s = '', i, x, hid = st.platform === 'hidden', wh = st.platform === 'wheels';
+    s += '<g clip-path="url(#cut' + side + ')">';
+    if (hid) s += '<rect x="8" y="8" width="344" height="42" fill="' + FAINT + '" opacity="0.55"/>';
+    else { s += '<rect x="8" y="8" width="344" height="42" fill="' + FAINT + '"/><path d="M8 49H352" stroke="' + LINE + '" stroke-width="2.5"/>'; for (i = -5; i <= 5; i++) { x = CX + o.p + i * 44; s += i ? '<rect x="' + f1(x - 4) + '" y="28" width="8" height="8" rx="2" fill="' + LINE + '"/>' : clock(x, 32, 9); if (wh) s += '<circle cx="' + f1(x + 22) + '" cy="52" r="4" fill="' + PANEL + '" stroke="' + LINE + '" stroke-width="2"/>'; } if (wh) s += gone(17, o.p); }
+    for (i = -3; i <= 3; i++) { x = CX + o.x + i * 112 - 54; s += '<rect x="' + f1(x) + '" y="62" width="108" height="26" rx="5" fill="' + PANEL + '" stroke="' + LINE + '" stroke-width="2.2"/><rect x="' + f1(x + 48) + '" y="83" width="12" height="5" fill="' + (i ? LINE : FG) + '"/>'; }
+    s += gone(74, o.x); x = CX + o.h; for (i = -3; i <= 3; i++) s += '<rect x="' + f1(x + i * 112 - 54) + '" y="' + WALL + '" width="108" height="30" rx="5" fill="' + FG + '"/>'; s += gone(148, o.h);
+    var w = (PT - WALL) * HALF, r = (PT - 8) * HALF; s += '<path d="M' + f1(x) + ' ' + PT + 'L' + f1(x - r) + ' 8H' + f1(x + r) + 'Z" fill="' + FG + '" opacity="0.07"/><path d="M' + f1(x - w) + ' ' + WALL + 'H' + f1(x + w) + '" stroke="' + PANEL + '" stroke-width="4"/><path d="M' + f1(x) + ' ' + PT + 'L' + f1(x - w) + ' ' + WALL + 'M' + f1(x) + ' ' + PT + 'L' + f1(x + w) + ' ' + WALL + '" stroke="' + PANEL + '" stroke-width="1.4" opacity="0.7"/><circle cx="' + f1(x) + '" cy="' + PT + '" r="3.6" fill="' + PANEL + '"/></g>';
+    $('ride' + side).children[1].innerHTML = s; $('ride' + side).children[2].innerHTML = view(side, o.x - o.h, o.p - o.h, hid, wh); }
+  function view(side, d, e, hid, wh) { var s = '<g clip-path="url(#pane' + side + ')"><rect x="20" y="168" width="320" height="136" fill="' + (hid ? FAINT : HAIR) + '"/>', i, x; if (!hid) { s += '<rect x="20" y="176" width="320" height="9" fill="' + LINE + '"/>'; for (i = -5; i <= 5; i++) { x = seen(e + i * 44, D2); s += '<rect x="' + f1(x - 3.5) + '" y="185" width="7" height="50" fill="' + LINE + '"/>'; if (!i) s += '<path d="M' + f1(x) + ' 185v8" stroke="' + FG + '" stroke-width="3"/>' + clock(x, 205, 13); } }
+    for (i = -2; i <= 2; i++) { x = seen(d + i * 112, D1); var k = 160 / D1 / HALF, w = 108 * k; s += '<rect x="' + f1(x - w / 2) + '" y="228" width="' + f1(w) + '" height="90" rx="12" fill="' + PANEL + '" stroke="' + LINE + '" stroke-width="3"/>'; [-43, -26, 26, 43].forEach(function (c) { s += '<rect x="' + f1(x + (c - 6) * k) + '" y="242" width="' + f1(12 * k) + '" height="28" rx="5" fill="' + FAINT + '"/>'; }); s += '<rect x="' + f1(x - 6 * k) + '" y="240" width="' + f1(12 * k) + '" height="70" rx="4" fill="' + (i ? LINE : FG) + '"/>'; }
+    return s + '</g><rect x="20" y="168" width="320" height="136" rx="16" fill="none" stroke="' + FG + '" stroke-width="5"/>'; }
+
+  // ── WHAT IS KEPT OF THE TWO, one laid on the other ──
+  function trace(side, what) { return st.log.map(function (a) { var o = place(side, a); return what ? kept(o.p - o.h, D2) : kept(o.x - o.h, D1); }); }
+  function drawKept() { var wide = $('kept').clientWidth >= 560, W = wide ? 832 : 360, H = wide ? 168 : 150, x0 = 12, x1 = W - 34, y0 = 10, ch = (H - 20) / PLACES, cw = (x1 - x0) / KEEP, s = '', Y = function (c) { return H - 10 - (c + 0.5) * ch; }, parted = 0; for (var i = 0; i <= PLACES; i += 4) s += '<path d="M' + x0 + ' ' + f1(H - 10 - i * ch) + 'H' + x1 + '" stroke="' + HAIR + '" stroke-width="1"/>';
+    (st.platform === 'hidden' ? [0] : [1, 0]).forEach(function (what) { var A = trace(0, what), B = trace(1, what), run = function (T) { var d = '', last = null; T.forEach(function (c, i) { if (c === null) { last = null; return; } d += (last === null ? 'M' + f1(x0 + i * cw) + ' ' + f1(Y(c)) : 'V' + f1(Y(c))) + 'H' + f1(x0 + (i + 1) * cw); last = c; }); return d; }, dash = what ? ' stroke-dasharray="1.5 5"' : '';
+      A.forEach(function (c, i) { var b = B[i]; if (c === b) return; parted++; var lo = c === null ? (b > PLACES / 2 ? PLACES - 1 : 0) : c, hi = b === null ? (c > PLACES / 2 ? PLACES - 1 : 0) : b; s += '<rect x="' + f1(x0 + i * cw) + '" y="' + f1(Y(Math.max(lo, hi))) + '" width="' + (cw + 0.4).toFixed(2) + '" height="' + f1(Math.abs(hi - lo) * ch) + '" fill="' + OVER + '" opacity="0.45"/>'; });
+      s += '<path d="' + run(A) + '" fill="none" stroke="' + LINE + '" stroke-width="7" stroke-linejoin="round"' + (what ? ' opacity="0.55"' : '') + '/><path d="' + run(B) + '" fill="none" stroke="' + FG + '" stroke-width="' + (what ? 2.6 : 2) + '" stroke-linejoin="round" stroke-linecap="round"' + dash + '/>';
+      [B, A].forEach(function (T, k) { var c = T[T.length - 1]; if (c === undefined || c === null || (k && c === B[B.length - 1])) return; var x = x0 + T.length * cw + 14, y = Y(c); s += what ? clock(x, +f1(y), 8) : '<rect x="' + f1(x - 5) + '" y="' + f1(y - 8) + '" width="10" height="16" rx="2" fill="' + FG + '"/>'; }); });
+    $('kept').setAttribute('viewBox', '0 0 ' + W + ' ' + H); $('kept').innerHTML = s; st.parted = parted; }
+  function clamp(o) { ['u', 'v', 'p'].forEach(function (k) { o[k] = Math.max(-FAR, Math.min(FAR, o[k])); }); return o; }
+  function look() { st.log.push({ u: st.u, v: st.v, p: st.p }); if (st.log.length > KEEP) st.log.shift(); }
+  function rides() { drawRide(0); drawRide(1); drawKept(); }
+  function path(t, a, b) { t *= Math.PI / (KEEP - 1); return 30 * Math.sin(a * t) + 10 * Math.sin(b * t); }
+  function at(t) { var a = path(t, 2.5, 4.5), b = st.ride === 'both'; st.u = st.ride === 'other' ? 0 : b ? -0.62 * a : -a; st.v = st.ride === 'yours' ? 0 : b ? 0.5 * path(t, 3.5, 6.5) : a; clamp(st); }
+  function ride() { var me = ++st.rideMove, t = 0, t0 = 0; st.log = []; st.p = 0; if (still) { for (; t < KEEP; t++) { at(t); look(); } rides(); return; } requestAnimationFrame(function go(now) { if (me !== st.rideMove) return; if (!t0) t0 = now; var n = Math.min(KEEP, Math.floor((now - t0) / 75) + 1); if (n > t) { for (; t < n; t++) { at(t); look(); } rides(); } if (t < KEEP) requestAnimationFrame(go); }); }
+
+  // ── THE LOOKS KEPT ──
+  function rng(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; var t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  function bell(r) { return Math.sqrt(-2 * Math.log(1 - r())) * Math.cos(2 * Math.PI * r()); }
+  function phi(x) { var t = 1 / (1 + 0.3275911 * Math.abs(x) / Math.SQRT2), e = 1 - (((((1.061405429 * t - 1.453152027) * t) + 1.421413741) * t - 0.284496736) * t + 0.254829592) * t * Math.exp(-x * x / 2); return x < 0 ? (1 - e) / 2 : (1 + e) / 2; }
+  var PHI = (function () { var a = new Float64Array(2401); for (var i = 0; i < 2401; i++) a[i] = phi((i - 1200) / 100); return a; })();
+  function side(z) { var i = Math.round(z * 100) + 1200; return i < 0 ? 0 : i > 2400 ? 1 : PHI[i]; }
+  function roll() { return st.platform === 'wheels' ? st.roll : 0; }
+  // how far off the record is by mean square after each look, by a bell put in for what it says; the check has it weighed whole
+  function law(r) { var v = 4, out = []; for (var i = 0; i < MANY; i++) { v += r * r; v -= 2 / Math.PI * v * v / (1 + v); out.push(Math.sqrt(v)); } return out; }
+  var RUN = null;
+  // one run of a thousand looks. x: where the other train stands on the ground. The record is weighed whole, on a grid that goes along with what it says.
+  function run() { var r = rng(st.seed * 7919 + 11), x = 2 * bell(r), i, t; if (st.x !== null) x = st.x; else x = Math.max(-3, Math.min(3, x)); RUN = { x: x, looks: [], bells: [] };
+    if (st.platform === 'hidden') { var home = 0, told = 0, step = 4; for (t = 0; t < MANY; t++) { var from = home, k = bell(r); home += k; var d = x - home, w = Math.max(step, 1e-12), s = w * (Math.floor(d / w) + 0.5); RUN.looks.push({ from: from, at: home, right: d > 0, told: told + s, off: x - told - s, here: d, floor: 0 }); home += s; told += s; step = Math.abs(s); } return; }
+    var R = roll(), wide = R > 0.5 ? 9 : 7, CELL = R >= 0.3 ? 0.1 : R >= 0.1 ? 0.05 : 0.02, N = Math.round(2 * wide / CELL) + 1, p = new Float64Array(N), mid = 0, floor = 0, sum = 0, m = 0; for (i = 0; i < N; i++) { var z = (i - (N - 1) / 2) * CELL; sum += p[i] = Math.exp(-z * z / 8); } for (i = 0; i < N; i++) p[i] /= sum;
+    var c = R * R / 2 / CELL / CELL, ker = [c, 1 - 2 * c, c]; if (c > 0.3) { var reach = Math.ceil(4 * R / CELL), ks = 0; ker = []; for (i = -reach; i <= reach; i++) { ker.push(Math.exp(-i * i * CELL * CELL / 2 / R / R)); ks += ker[ker.length - 1]; } ker = ker.map(function (a) { return a / ks; }); }      // how the platform's roll spreads what the record says
+    for (t = 0; t < MANY; t++) { if (R) { floor += R * bell(r); var o = new Float64Array(N), L = (ker.length - 1) / 2; for (i = 0; i < N; i++) if (p[i] > 1e-12) for (var j = -L; j <= L; j++) { var y = i + j; if (y >= 0 && y < N) o[y] += p[i] * ker[j + L]; } p = o; }
+      var put = mid + m, now = put + bell(r), right = x - floor > now; sum = 0; var a = 0; for (i = 0; i < N; i++) { z = (i - (N - 1) / 2) * CELL; if (p[i] > 1e-14) { p[i] *= side(right ? z - m : m - z); sum += p[i]; a += p[i] * z; } else p[i] = 0; } for (i = 0; i < N; i++) p[i] /= sum; m = a / sum;
+      RUN.looks.push({ from: put + floor, at: now + floor, right: right, told: mid + m + floor, off: x - floor - mid - m, here: x - floor - now, floor: floor });
+      if (t < 60 || t % 10 === 9) RUN.bells[t] = { p: shape(p, N, CELL), mid: mid + floor };
+      if (Math.abs(m) > 1) { var h = Math.round(m / CELL); o = new Float64Array(N); for (i = 0; i < N; i++) if (i + h >= 0 && i + h < N) o[i] = p[i + h]; p = o; mid += h * CELL; m -= h * CELL; } } }
+  function shape(p, N, CELL) { var out = [], top = 0; for (var i = 0; i < N; i++) top = Math.max(top, p[i]); for (i = 0; i < N; i += 2) if (p[i] > top * 0.004) out.push([(i - (N - 1) / 2) * CELL, p[i] / top]); return out; }
+
+  // the platform with what the record says on it, the other train, and yours, put back and jolted
+  var U = 38;
+  function drawLooks() { var n = Math.max(1, Math.round(Math.exp(st.at))), L = RUN.looks[n - 1], hid = st.platform === 'hidden', wh = st.platform === 'wheels', X = function (z) { return CX + z * U; }, s = '<g clip-path="url(#cutL)">', i, x = X(RUN.x);
+    if (hid) s += '<rect x="8" y="8" width="344" height="98" fill="' + FAINT + '" opacity="0.55"/>'; else { var B = null; for (i = n - 1; i >= 0 && !B; i--) B = RUN.bells[i]; var shift = L.floor - RUN.looks[i + 1].floor; s += '<rect x="8" y="84" width="344" height="18" fill="' + FAINT + '"/><path d="M8 101H352" stroke="' + LINE + '" stroke-width="2.5"/>'; var c0 = Math.round(-L.floor / 2); for (i = c0 - 4; i <= c0 + 4; i++) { var px = X(L.floor + i * 2); s += '<rect x="' + f1(px - 3) + '" y="' + (i ? 40 : 26) + '" width="6" height="' + (i ? 44 : 58) + '" fill="' + HAIR + '"/>'; if (!i) s += clock(px, 22, 11); if (wh) s += '<circle cx="' + f1(px + U) + '" cy="105" r="4.5" fill="' + PANEL + '" stroke="' + LINE + '" stroke-width="2"/>'; }
+      var d = '', a = null, z = null; B.p.forEach(function (b) { z = X(B.mid + shift + b[0]); if (a === null) { a = z; d = 'M' + f1(z) + ' 84'; } d += 'L' + z.toFixed(2) + ' ' + f1(84 - 62 * b[1]); }); s += '<path d="' + d + 'L' + f1(z) + ' 84Z" fill="' + OVER + '" opacity="0.38"/><path d="M' + X(L.told).toFixed(2) + ' 84V20" stroke="' + OVER + '" stroke-width="2.4"/>'; }
+    s += '<rect x="' + f1(x - 260) + '" y="118" width="520" height="30" rx="6" fill="' + PANEL + '" stroke="' + LINE + '" stroke-width="2.2"/>'; for (i = -5; i <= 5; i++) s += '<rect x="' + f1(x + i * 48 - 6) + '" y="122" width="12" height="26" rx="2" fill="' + (i ? HAIR : FG) + '"/>'; if (!hid) s += '<path d="M' + f1(x) + ' 118V20" stroke="' + FG + '" stroke-width="1.6" stroke-dasharray="3 4"/>';
+    var y = X(L.at), g = X(L.from); s += '<rect x="' + f1(y - 260) + '" y="168" width="520" height="30" rx="6" fill="' + FG + '"/><path d="M' + f1(y - 13) + ' 168H' + f1(y + 13) + '" stroke="' + PANEL + '" stroke-width="5"/><path d="M' + f1(y) + ' 184V152" stroke="' + FG + '" stroke-width="1.6" stroke-dasharray="3 4"/><path d="M' + f1(g) + ' 205H' + f1(y) + '" stroke="' + MUTED + '" stroke-width="3"/><circle cx="' + f1(g) + '" cy="205" r="4.5" fill="' + PANEL + '" stroke="' + MUTED + '" stroke-width="2.4"/>';
+    var w = L.right ? 1 : -1; s += '<path d="M' + f1(y + 8 * w) + ' 158h' + 14 * w + 'm' + -6 * w + ' -5l' + 6 * w + ' 5l' + -6 * w + ' 5" fill="none" stroke="' + FG + '" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>';
+    var from = Math.max(0, n - 24); for (i = from; i < n; i++) { var k = RUN.looks[i].right ? 1 : -1, cx = 18 + (i - from) * 14.1; s += '<path d="M' + f1(cx + 5 * k) + ' 234l' + -9 * k + ' -7v14Z" fill="' + (i === n - 1 ? FG : LINE) + '"/>'; }
+    $('looks').children[1].innerHTML = s; }
+
+  // how far off, look after look, for every platform at once
+  var LX = 26, LY = 12, LW = 322, LH = 226, LO = Math.log(0.03), HI = Math.log(45);
+  function px(t) { return LX + t / TOP * LW; }
+  function py(e) { return LY + LH - (Math.log(Math.max(0.03, Math.min(45, e))) - LO) / (HI - LO) * LH; }
+  var CURVES = [{ r: -1, off: law(0).map(function (x, i) { return Math.sqrt(i + 1); }) }].concat(ROLLS.map(function (r) { return { r: r, off: law(r) }; }));
+  function mine() { return st.platform === 'hidden' ? -1 : roll(); }
+  function curve(off, upto) { var d = ''; for (var i = 1; i <= upto; i = Math.max(i + 1, Math.round(i * 1.03))) d += (d ? 'L' : 'M') + f1(px(Math.log(i))) + ' ' + f1(py(off[i - 1])); return d; }
+  function drawFan() { var n = Math.max(1, Math.round(Math.exp(st.at))), s = '', me = mine(); [1, 10, 100, 1000].forEach(function (k) { s += '<path d="M' + f1(px(Math.log(k))) + ' ' + LY + 'V' + (LY + LH + 7) + '" stroke="' + HAIR + '" stroke-width="1.4"/>'; }); s += '<path d="M' + LX + ' ' + f1(py(1)) + 'H' + (LX + LW) + '" stroke="' + MUTED + '" stroke-width="1.5" stroke-dasharray="3 5"/>';
+    CURVES.forEach(function (c) { s += '<path d="' + curve(c.off, MANY) + '" fill="none" stroke="' + LINE + '" stroke-width="1.6" opacity="0.8"/>'; });
+    var a = RUN.looks.map(function (l) { return Math.abs(l.off); }); s += '<path d="' + curve(a, n) + '" fill="none" stroke="' + OVER + '" stroke-width="1.6" stroke-linejoin="round" opacity="0.8"/>'; var on = CURVES.filter(function (c) { return c.r === me; })[0], off = on ? on.off : law(me); s += '<path d="' + curve(off, MANY) + '" fill="none" stroke="' + FG + '" stroke-width="3.4" stroke-linecap="round"/><path d="M' + f1(px(st.at)) + ' ' + LY + 'V' + (LY + LH + 7) + '" stroke="' + FG + '" stroke-width="1.4"/><circle cx="' + f1(px(st.at)) + '" cy="' + f1(py(off[n - 1])) + '" r="6.5" fill="' + FG + '" stroke="' + PANEL + '" stroke-width="2.4"/><path d="M' + LX + ' ' + LY + 'V' + (LY + LH) + 'H' + (LX + LW) + '" fill="none" stroke="' + LINE + '" stroke-width="1.5"/>'; $('fan').innerHTML = s; }
+  var when = 0; function looks(force) { var t = Date.now(); drawFan(); if (force || t - when > 90) { when = t; drawLooks(); } }
+  function to(n, from) { var me = ++st.lookMove, a = from === undefined ? st.at : from, b = Math.log(n), t0 = 0, ms = 700 + 1000 * Math.abs(b - a); if (still) { st.at = b; looks(true); return; } requestAnimationFrame(function go(now) { if (me !== st.lookMove) return; if (!t0) t0 = now; var x = Math.min(1, (now - t0) / ms); st.at = a + (b - a) * x; looks(x === 1); if (x < 1) requestAnimationFrame(go); }); }
+
+  // ── ALL OF IT ──
+  function press(id, v) { [].forEach.call($(id).children, function (b) { if (b.dataset.v) b.setAttribute('aria-pressed', String(b.dataset.v === String(v))); }); }
+  function marks() { press('segP', st.platform); press('segR', st.ride); press('segN', st.looks); }
+  function platform(v) { st.platform = v; if (v !== 'wheels') st.p = 0; marks(); rides(); run(); to(st.looks, 0); }
+  $('segP').onclick = function (e) { var v = e.target.dataset.v; if (v) platform(v); };
+  $('segR').onclick = function (e) { var v = e.target.dataset.v; if (v) { st.ride = v; marks(); ride(); } };
+  $('segN').onclick = function (e) { var v = +e.target.dataset.v; if (v) { st.looks = v; marks(); to(v); } };
+  $('bAgain').onclick = function () { st.seed = st.seed % 99991 + 1; st.x = null; run(); to(st.looks, 0); };
+  function spot(svg, e) { var b = svg.getBoundingClientRect(), v = svg.viewBox.baseVal; return [(e.clientX - b.left) * v.width / b.width, (e.clientY - b.top) * v.height / b.height]; }
+  // moving one thing of a ride by d. In the second ride your train's move is the first ride's other train's, the other way.
+  function shove(side, what, d) { if (what === 'p') st.p += d; else if (side) { var was = st.u + st.v; st[what === 'h' ? 'v' : 'u'] -= d; clamp(st); st.p += st.u + st.v - was; } else st[what === 'h' ? 'u' : 'v'] += d; clamp(st); look(); rides(); }
+  [0, 1].forEach(function (side) { var svg = $('ride' + side), g = svg.lastElementChild, held = null, last = 0; g.addEventListener('pointerdown', function (e) { e.preventDefault(); var p = spot(svg, e); held = p[1] > 100 ? 'h' : p[1] > 56 || st.platform !== 'wheels' ? 'x' : 'p'; last = p[0]; st.rideMove++; svg.focus({ preventScroll: true }); g.setPointerCapture(e.pointerId); }); g.addEventListener('pointermove', function (e) { if (!held) return; var x = spot(svg, e)[0]; if (Math.abs(x - last) < 0.8) return; shove(side, held, x - last); last = x; }); function up() { held = null; } g.addEventListener('pointerup', up); g.addEventListener('pointercancel', up);
+    svg.onkeydown = function (e) { var k = { ArrowLeft: ['h', -4], ArrowRight: ['h', 4], ArrowUp: ['x', 4], ArrowDown: ['x', -4] }[e.key]; if (!k) return; e.preventDefault(); st.rideMove++; shove(side, k[0], k[1]); }; });
+  (function () { var svg = $('looks'), g = svg.lastElementChild, held = false, d = 0; function set(z) { st.x = Math.max(-3, Math.min(3, z)); st.lookMove++; run(); st.at = 0; looks(true); } g.addEventListener('pointerdown', function (e) { e.preventDefault(); held = true; d = RUN.x - (spot(svg, e)[0] - CX) / U; if (Math.abs(d) > 0.6) d = 0; set((spot(svg, e)[0] - CX) / U + d); svg.focus({ preventScroll: true }); g.setPointerCapture(e.pointerId); }); g.addEventListener('pointermove', function (e) { if (held) set((spot(svg, e)[0] - CX) / U + d); }); function up() { if (held) { held = false; to(st.looks, 0); } } g.addEventListener('pointerup', up); g.addEventListener('pointercancel', up);
+    svg.onkeydown = function (e) { var k = e.key === 'ArrowLeft' ? -0.25 : e.key === 'ArrowRight' ? 0.25 : 0; if (!k) return; e.preventDefault(); set(RUN.x + k); st.lookMove++; clearTimeout(st.after); st.after = setTimeout(function () { to(st.looks, 0); }, 700); }; })();
+  function pick(r) { if (r < 0) platformKeep('hidden'); else if (!r) platformKeep('seen'); else { st.roll = r; platformKeep('wheels'); } }
+  function platformKeep(v) { st.platform = v; if (v !== 'wheels') st.p = 0; marks(); rides(); run(); }
+  $('fan').addEventListener('click', function (e) { var p = spot(this, e), t = Math.max(0, Math.min(TOP, (p[0] - LX) / LW * TOP)), n = Math.round(Math.exp(t)), best = null, far = 1e9; CURVES.forEach(function (c) { var d = Math.abs(py(c.off[n - 1]) - p[1]); if (d < far) { far = d; best = c.r; } }); st.lookMove++; if (best !== mine()) pick(best); st.at = Math.log(n); st.looks = n; marks(); looks(true); });
+  $('fan').onkeydown = function (e) { var i = CURVES.map(function (c) { return c.r; }).indexOf(mine()), k = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key]; if (!k) return; e.preventDefault(); st.lookMove++; if (k[1]) { var order = [-1, 1, 0.3, 0.1, 0.03, 0.01, 0], j = Math.max(0, Math.min(6, order.indexOf(CURVES[i].r) + k[1])); pick(order[j]); } st.at = Math.max(0, Math.min(TOP, st.at + 0.25 * k[0])); st.looks = Math.round(Math.exp(st.at)); marks(); looks(true); };
+  window.addEventListener('resize', function () { drawKept(); });
+
+  window.__trains = { state: st, place: place, trace: trace, law: law, run: function () { return RUN; }, make: run, rides: rides, curves: CURVES };
+  var p0 = q.get('platform'), r0 = q.get('ride'), n0 = parseInt(q.get('looks'), 10), l0 = parseFloat(q.get('roll')), s0 = parseInt(q.get('seed'), 10), x0 = parseFloat(q.get('x'));
+  if (['hidden', 'seen', 'wheels'].indexOf(p0) >= 0) st.platform = p0; if (['yours', 'other', 'both'].indexOf(r0) >= 0) st.ride = r0; if (n0 >= 1 && n0 <= MANY) st.looks = n0; if (l0 >= 0.01 && l0 <= 1) st.roll = l0; if (s0 > 0) st.seed = s0; if (Math.abs(x0) <= 3) st.x = x0;
+  marks(); ride(); run(); to(st.looks, 0);
+})();
+</script>
+</body>
+</html>
