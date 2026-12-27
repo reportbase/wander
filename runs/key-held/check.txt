@@ -1,0 +1,21 @@
+1. NEEDED. The thing moves at most 0.03125 of a place between acts; the record written with m = 1/16, 100,000 things, 200 acts
+   evenly within the most: the writer held the thing at every act: 1.0000   (foretold 1.0000)
+      read with m = 1/16 : kept places held it at every act 1.0000, at act 200 1.0000   (every act foretold 1.0000)
+      read with m = 1/32 : kept places held it at every act 0.0000, at act 200 0.1913   (every act foretold under 0.01)
+      read with m = 1/8  : kept places held it at every act 0.0000, at act 200 0.3592   (every act foretold under 0.01)
+   the most, either way  : the writer held the thing at every act: 1.0000   (foretold 1.0000)
+      read with m = 1/16 : kept places held it at every act 1.0000, at act 200 1.0000   (every act foretold 1.0000)
+      read with m = 1/32 : kept places held it at every act 0.0000, at act 200 0.1107   (every act foretold under 0.01)
+      read with m = 1/8  : kept places held it at every act 0.0000, at act 200 0.2188   (every act foretold under 0.01)
+   the most, one way     : the writer held the thing at every act: 1.0000   (foretold 1.0000)
+      read with m = 1/16 : kept places held it at every act 1.0000, at act 200 1.0000   (every act foretold 1.0000)
+      read with m = 1/32 : kept places held it at every act 0.0000, at act 200 0.0000   (every act foretold under 0.01)
+      read with m = 1/8  : kept places held it at every act 0.0000, at act 200 0.0000   (every act foretold under 0.01)
+   written with m = 1/16 and with 1/32: the same record through act 2 1.0000 (foretold 1.0000), through act 3 0.9688 (foretold 0.96875 +- 0.004)
+   written with m = 1/16 and with 1/8: the same record through act 2 1.0000 (foretold 1.0000), through act 3 0.9375 (foretold 0.9375 +- 0.004)
+2. TOLD, THE PAINT AND THE MOVES FREE
+   every such record (10,000, the first 40 acts, exact) is the handover's at K = 2 of some place that holds still: share 1.0000   (foretold 1.0000)
+3. THE m PUT IN MUST BE AT LEAST THE MOST THE THING MOVES. The thing moves 1/32 of a place one way each act
+   written with m = 1/16 : lost at some act 0.0000, the first loss by act -   (foretold never)
+   written with m = 1/32 : lost at some act 0.0000, the first loss by act -   (foretold never)
+   written with m = 1/64 : lost at some act 1.0000, the first loss by act 10   (foretold every thing, by act 200)

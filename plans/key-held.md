@@ -48,3 +48,25 @@ is put in, not the thing. No R number is taken; a wording goes to Tom after the 
 
 **Not taken up.** The two shares that can stand in for m (R1852, adaptive steps): by R1903's reason they would be in the
 key in its place. Laws with no most, such as a bell. Which acts of two records go together with K held.
+
+## Results (27 December 2026, Tom: "yes")
+
+Run as written, twenty seconds; output `runs/key-held/check.txt`. Every prediction held.
+
+*Part 1.* The writer, and the record read with the right m, held the thing at every act for 1.0000 of things under all
+three laws. Read with m = 1/32 or 1/8, none of the hundred thousand was held at every act, under any law. At act 200
+alone a wrong m still held the thing for 0.19 and 0.36 of things evenly within the most and 0.11 and 0.22 the most
+either way, the reader's home having wandered back over it, and for none one way. Two writers wrote the same record
+through act 2 for 1.0000 of things, and through act 3 for 0.9688 (m′ = 1/32, foretold 0.96875) and 0.9375 (m′ = 1/8,
+foretold 0.9375).
+
+*Part 2.* Every one of the 10,000 records, over its first 40 acts, is the handover's of a place that holds still:
+1.0000.
+
+*Part 3.* Written with m = 1/16 or 1/32, a thing going 1/32 one way was never lost. With m = 1/64 every thing was lost,
+the last first lost at act 10: the bound in the plan, by act 200, was a sufficient one, and loss comes much sooner.
+
+**What it comes to.** With K held, m, the most the thing can move, goes in the key beside R1903's: the record is not
+read without it, it first shows at the third act, and no record tells it. It must be at least the thing's most move, so
+it is a number about the thing kept with the record. With K free (R1905) nothing of the move is kept. No wording is
+made; that goes to Tom.
