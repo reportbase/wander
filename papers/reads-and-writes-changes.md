@@ -2252,6 +2252,15 @@ with too few bars lit and with too many, apart after a short wait and together a
 how many looks must fail together. C4.21 has its check, `runs/pob/heater.py`. No ruling is made and no premise is
 moved.*
 
+*27 December 2026, the same day: the shortened first page was read cold by a Claude that had no part in it (Tom: "yes,
+read the first page cold"), and 24 repairs and three wordings were made (Tom: "yes, make the repairs and put in the
+three wordings"; `plans/first-page-cold.md`). Seven put back what the day's cuts had broken: why there is one density,
+whose the π in the loss is, why a loss can be set against a mean square, what the limit of twice the step limits, and
+what the two shares, a boost and the half are. The three wordings: home goes to the one of two places the thing is in,
+so the write keeps the bit that tells them apart; a and b have no size, since a size of a's would have to stay with a
+and the steps take a to b; and *anchored*, *different* and *composed by the turn* put in nothing more. The page is
+about 6,300 words. No premise is moved: the bit was in §5's workings, and is now said.*
+
 *27 December 2026, the same day: §13's tunnels in step with the physics paper's §6.4.4 as repaired
 (`plans/physics-cold-7.md`; R1919). The values at Březno were seen before the predictions were written, the instrument
 at Birmingham is a gradiometer, the −7,454 is of a tunnel with no wall, and the Březno masses are set against each of
