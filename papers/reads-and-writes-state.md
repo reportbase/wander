@@ -61,9 +61,9 @@ Before taking a number, check it is free: `grep -c '\*\*R1234\*\*' papers/serial
   recorded, with its search, in the paper's own words for depth.
 - **Its reader** is an AI model that evaluates it or iterates on it (23 Dec 2026, Tom: "ai is the audience so they can
   evaluate and iterate on it."). The paper's "For the reader" says so at the top, and the claims page serves the
-  evaluator. Every part's claims are on it: the opening's and Part I's 210 rows, by the place each names, and Parts II
+  evaluator. Every part's claims are on it: the opening's and Part I's 211 rows, by the place each names, and Parts II
   and III's and the Closing's 183. Since 27 Dec 2026 what rests on an argument on paper has a kind of its own,
-  `argued` (C2.23, C2.25, C2.27 and C2.30 to C2.32): no mathematician has read it.
+  `argued` (C2.23, C2.25, C2.27, C2.30 to C2.32 and C2.44): no mathematician has read it.
 - **Reads and records** are kept apart throughout (R1872): a read holds its K places at once and leaves which was kept;
   whatever is told from places side by side (laid on a line, four edges, going on, counting or adding round, coming
   home) is a record's. An iteration that writes "a read tells" of any of these undoes it.
@@ -102,9 +102,10 @@ What is not put in, and comes out:
 - That a read closes into a ring: one number and the K steps give it (R1837).
 - That each place on a read has one place across from it, changing without a jump, that what lies across is itself a
   relation space, and that any two reads cross in one place (R1828, R1830).
-- That no member is preferred, a, b or c, and no place, as home or across (R1824, R1830). With neither a nor b having a
-  size, one of a counts as one of b, the thumb at 1 (R1761), partly true by definition and not resting on facings
-  (R1817).
+- That no member is preferred, a, b or c, and no place, as home or across (R1824, R1830). With a weight the moves
+  keep, that no place is preferred gives the K places back, at every K, so either could be put in (R1904). With
+  neither a nor b having a size, one of a counts as one of b, the thumb at 1 (R1761), partly true by definition and
+  not resting on facings (R1817).
 - Nearness (R1826), and the side of home each member stands on, with three (R1827, R1838).
 - That crossing names the ratios, by Salzmann's theorem, and with it the linear rule (R1819, R1829). Two earlier ways to
   that rule stand by themselves: for three members, from two conditions (R1741); for a pair, from its being the same

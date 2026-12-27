@@ -10644,6 +10644,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1904** (27 Dec 2026; Tom: "go back to the read"; asked whether to record this as a ruling and add it to section
+  2: "yes, record the ruling and add it to section 2"). **Every read has its K places because no place is preferred.
+  Where a third is possible and reads close, K places on every read, with what lies across carried along and places
+  alike weighing alike, say the same as this: moves that keep a weight take any place to any other. From that every
+  read has its places at every K, and what lies across comes out, as the one other place on a read that home marks. So
+  the stage gives every K and picks none. It is one premise said two ways, and none is saved.** Answers the Closing's
+  open question of why every read should have its K places. On R1824 and R1830, whose converse it is, and on R1850,
+  whose two clauses the weight and the moves replace. Argued, on Salzmann 1962 and two classical facts. No premise
+  moves on the first page. Not searched for, and no new number (R1698). `plans/why-k-places.md`,
+  `runs/why-k-places/check.py`.
 - **R1903** (27 Dec 2026; Tom: "Draft the ruling"; asked to help understand it, then "Rule and record"). **A record says
   nothing without its key, which is kept with it: K; which way the next read is taken, with K free its first K and its
   ratio; the rule for the place across; and which thing is which. The way is needed to read a record. Records of things
@@ -14489,6 +14499,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   gives, not 2.6 × 10⁻⁴ (EBD's recorded verdict stands as it was fixed); and the phase no purity moves stands where
   the loop encloses a quarter of the sphere, not a hemisphere (BWL's figures are as they were). No run was made. No
   premise moves; no new number.
+- **R1904 recorded** (27 Dec 2026; Tom: "yes, record the ruling and add it to section 2"): *Reads and Writes* §2 has
+  "Why every read has its K places"; the Closing no longer lists that as open; C2.44 is new; both rules files; the
+  state page; `plans/why-k-places.md`.
 - **R1901 and R1902 recorded, and the physics paper's first 47 repairs made** (27 Dec 2026; Tom, asked whether to make
   them and record both wordings: "yes, make the repairs and record both wordings"; `plans/physics-cold-1.md`). *Reads
   and Writes in Physics*, its opening and §1 to §3: three paragraphs stand before the abstract and the 105 lines of
