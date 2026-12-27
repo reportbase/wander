@@ -345,11 +345,11 @@ C6a.2 to C6a.11, C6a.13 to C6a.15 and C6a.17 to C6a.21 are under §15b, where th
 
 | ID | Claim | Kind | Check or source | Searched | Rulings | Where |
 | --- | --- | --- | --- | --- | --- | --- |
-| C7.1 | "Take any point; from it pick another" describes the outcome, never an act. The pivot alone has every direction alike, and what is picked is the whole relation space, centred on the pick. | reading | | | R1156, R1590, R1701, R1703 | §7 "Take any point; from it pick another" |
+| C7.1 | "Take any point; from it pick another" describes the outcome, never an act. The pivot alone has every direction alike. The picked point is the nexus, where the thumb laid from home ends; the density map is centred at home, and what is had is the whole relation space, never one point in it. | reading | | | R1156, R1590, R1701, R1703, R1889 | §7 "Take any point; from it pick another" |
 | C7.2 | The thumb is the gap from the pivot to the pick, the one length given. As a ratio it is 1; as a length it is A, a writer's name. It is a reference, not a write. | def | | | R1154, R1633, R1761 | §7 "The thumb" |
 | C7.3 | The orientation gives home. In the plane that settles the pair; in space a whole ring of directions lies across. | def | | | R1744, R1772 | §7 "The orientation gives home" |
 | C7.4 | The arc's shares, a² + b² = 1, are the dual vantage's drawing of a direction (B = A); the read's frame is the chord. Scaling every length moves no reading. | def | GEN G1, G13 | | R1617, R1618, R1766 | §7 "a and b as directions" |
-| C7.5 | The turn keeps the hypotenuse only under a premise, a rigid motion that returns; that is §2's linear rule drawn, moved and not removed. Only the round measure gives the Cauchy. | premise | OFS Proposition 3(g); FRM | | R263, R1686, R1741, R1766 | §7 "The turn, and the premise it carries" |
+| C7.5 | The turn keeps the hypotenuse only under a premise, a rigid motion that returns; that is §2's linear rule drawn with its two free numbers set, the thumb at 1 and α at 0, moved and not removed. Only the round measure gives the Cauchy. | premise | OFS Proposition 3(g); FRM | | R263, R1686, R1741, R1766, R1887 | §7 "The turn, and the premise it carries" |
 | C7.6 | The weight per unit of slope, ds/(1 + s²) = a²·ds, is the cost of laying readings on a line; on a screen of n readings it is a^(n+1). That the lighthouse, the flat screen's cos³ and central projection's Jacobian are one cost is a reading. | classical | G5; GEN run 3 | | R1163, R1170 | §7 "The weight per unit of slope" |
 | C7.7 | The exchange halves the weight at s = 1 with no total; there is a median and no mean; the quartiles are √2 ∓ 1. | classical | G6, G7 | | | §7 "The exchange, the corner, the horizon" |
 | C7.8 | Dividing by the total is the only place a constant enters. Of all rational half-slopes only 0 and 1 come back home. | classical | G8; Niven 1956 | | R1591, R1633, R1639 | §7 "The total and the one constant" |
@@ -357,7 +357,7 @@ C6a.2 to C6a.11, C6a.13 to C6a.15 and C6a.17 to C6a.21 are under §15b, where th
 | C7.10 | Tangent addition leaves the centred map in place, the standpoint i fixed for every t: a turn moves the paint, not the stage. | exact | exact, and two million draws | | R243, R1595 | §7 "Two rotations" |
 | C7.11 | The circle and the Cauchy are one equation in two denominators; trigonometry needs B = A and is the dual vantage's. | classical | | | R1577, R1579, R1614 | §7 "Trigonometry is the dual vantage's" |
 | C7.12 | The Cauchy family sorted by what is held: the thumb (scale 1), two axes (B/A), a line in the world (d, m). The sorting is a reading. | reading | | | R1761 | §7 "The Cauchy family, by what is held" |
-| C7.13 | Every Cauchy is the Poisson kernel of the half-plane seen from z = m + iγ; its routes agree on a flat boundary and part on a curved one; one sample never tells them apart. | classical | CRT; FRG | | | §7 "The routes to a Cauchy" |
+| C7.13 | Every Cauchy is the Poisson kernel of the half-plane seen from z = m + iγ; the even turn and the walk agree on a flat boundary in every dimension and part on a curved one, and a Möbius map keeps the law only on a line; one sample never tells the routes apart. | classical | CRT; FRG | | | §7 "The routes to a Cauchy" |
 | C7.14 | A read has rates exactly; per slope the gradient is steepest at s = 1/√3; a potential needs a total. | classical | | | R1597 | §7 "Gradients" |
 | C7.15 | Euler's plane, ln(z/A): up is the read, across is distance; the thumb's lay of distance is Mercator's Gudermannian. Checked to thirty digits. | exact | `euler.html` | | R1421 | §7 "The plane" |
 | C7.16 | π goes with direction and e with distance, both the dual vantage's. | reading | | | | §7 "π with direction, e with distance" |
@@ -369,8 +369,8 @@ C6a.2 to C6a.11, C6a.13 to C6a.15 and C6a.17 to C6a.21 are under §15b, where th
 | --- | --- | --- | --- | --- | --- | --- |
 | C8.1 | Near and far split at one thumb, the density in distance (1/π)·sech(ln(d/A)); the split is an overlay the thumb lays, its law a chart chosen. | classical | | | R703, R1116, R1117 | §8 "Near and far" |
 | C8.2 | In the 2D Cauchy the share within one thumb of the centre is 1 − 1/√2 = 0.293. | exact | `crosshairs.html`; THM | | | §8 "The crosshairs" |
-| C8.3 | The cull's span is (2K/π)²; slots spent near the corner carry 1 + ½·log₂(K − 1) bits, and slots by the square root of the density place best. One prediction killed by 0.012 bits. | measured | KAL runs 1 and 2 | | R1628, R1661 | §8 "A is a zoom" |
-| C8.4 | A read finds something at every doubling; the walk measured about 4.5 doublings a factor against π/ln 2 ≈ 4.53. | measured | TWK runs 4 and 5 | | R1289 | §8 "Something to read in every doubling" |
+| C8.3 | The cull's span is (2K/π)². Even slots hold the most, log₂ K bits; all but one in the near field hold 1 + ½·log₂(K − 1); slots by the square root of the density err least, and the even slots twice that at K = 512. One prediction killed by 0.012 bits, that half near and half far is always best. | measured | KAL runs 1 and 2 | | R1628, R1661 | §8 "A is a zoom" |
+| C8.4 | A read finds something at every doubling; with each doubling given its share, all together cost about 4.5 times the middle one on the walk, against π/ln 2 ≈ 4.53. | measured | TWK runs 4 and 5 | | R1289 | §8 "Something to read in every doubling" |
 | C8.5 | The density is the read's and the paint what arrives; the payload is recoverable four ways. | classical | EPI | | R1560 | §8 "Density and paint" |
 | C8.6 | Aberration is a Möbius map, the stage unmoved and the paint slid; the rapidity is no read. | classical | | | R827 | §8 "A moving sky" |
 
@@ -378,10 +378,10 @@ C6a.2 to C6a.11, C6a.13 to C6a.15 and C6a.17 to C6a.21 are under §15b, where th
 
 | ID | Claim | Kind | Check or source | Searched | Rulings | Where |
 | --- | --- | --- | --- | --- | --- | --- |
-| C9.1 | Three grades: a read (directions), an extent (two reads held together, unitless), an amount (a unit carried in). | def | | | R896, R1038 | §9 "The room, without a ruler" |
-| C9.2 | Parallax: d/ℓ = s₁s₂/(s₁ + s₂), least error at the link's corner, (k + 1/k)/2 off it; the depth has a 1/d³ tail. | exact | PXS; WLK | | R1426, R1595 | §9 "Parallax: the pivot moved" |
+| C9.1 | Three grades: one vantage's reads (directions), an extent (two vantages' reads held together, unitless), an amount (a unit carried in). | def | | | R896, R1038, R1772 | §9 "The room, without a ruler" |
+| C9.2 | Parallax: d/ℓ = s₁s₂/(s₁ + s₂). Over the link's middle the error is least half a link off, and (k + 1/k)/2 times that a factor k away. The depth is exactly Cauchy with reads every way round, and has a 1/d³ tail with each read a quarter turn. | exact | PXS; WLK; `runs/part-2-cold/check.py` | | R1426, R1595 | §9 "Parallax: the pivot moved" |
 | C9.3 | An extent read a factor k off the corner carries the step's error times cosh(ln k). | exact | TXT; `slide-rule.html` | | | §9 "Extents by degrees" |
-| C9.4 | A shape is a chain of pivots: n pivots are 2n − 4 fractions, unmoved by place, turn and size, and the outline is rebuilt exactly. Several checks are identities by construction. | exact | CHN | | R1387, R1390, R1703 | §9 "A chain of pivots" |
+| C9.4 | A shape is a chain of pivots: n pivots are 2n − 4 fractions, unmoved by place, turn and size, and the outline is rebuilt exactly. Walked back a link's pair is turned over, z to 1/z, and its one slope changes sign. Several checks are identities by construction. | exact | CHN | | R1387, R1390, R1703, R1890 | §9 "A chain of pivots" |
 | C9.5 | The read gives the stage and the writes give the shape: two pivots place what one cannot. | exact | PTB | | R1431, R1520, R1610 | §9 "Irregular shapes are the split's worked example" |
 | C9.6 | An amount needs a unit carried in, by one of physics' bridges; the dual vantage's lengths are off by B\*/A, its areas by the square and volumes by the cube, until a bridge corrects them. | classical | TWK runs 15 to 17 | | R230, R1613, R1768 | §9 "The zero: a unit carried in" |
 | C9.7 | Read from a query, word similarity ranks as cosine does (0.265 and 0.503) and is unmoved by scaling each vector; the prediction that cosine beats Euclidean on both lists was killed. | measured | SHD | | | §9 "Similarity, from one standpoint and from none" |
@@ -397,11 +397,11 @@ C6a.2 to C6a.11, C6a.13 to C6a.15 and C6a.17 to C6a.21 are under §15b, where th
 | C10.4 | The hemisphere's density is one vantage's reads taken together, not averaged: along any line across it is the Cauchy, and its middle is at √3. | exact | `runs/space-read/check.py`; Cramér and Wold 1936 | none | R1772 | §10 "How this stands to §2" |
 | C10.5 | K is not divided among a vantage's reads: divided, it loses 0.0817 bits at 2 × 2, tending to 0.3234; taken in turn it loses nothing. | exact | `runs/sharing-k/check.py` | none | R1780 | §10 "One K, and a ring of reads" |
 | C10.6 | Nothing in relation space sets the place across and no record tells what did; the quarter roll is the best of the fixed rolls tried (0.491). | limit | `runs/place-across/check.py` | none | R1783 | §10 "What sets the place across" |
-| C10.7 | With B unknown one vantage's shape is the cone: the sign and the closing go. | reading | | | | §10 "The sphere without B, and the cone of one vantage" |
+| C10.7 | With no length given the sphere loses its sign and its closing, and the wedge its cap, which leaves the cone. Both are the dual vantage's drawing; one vantage has the hemisphere's density. | reading | | | R1772 | §10 "The sphere without B, and the cone" |
 | C10.8 | Projection from the pivot carries measure to the 2D Cauchy with no π; every total takes π. | classical | SCI; `thumb-sphere.html` | | | §10 "One pick, three surfaces, and where π enters" |
 | C10.9 | A sphere held whole needs a mechanism, and a regular sphere is the record of one mechanism repeated. | reading | BRL; CLK | | R1516, R1521, R1522 | §10 "A sphere needs a mechanism; the Cauchy does not" |
 | C10.10 | Turns of space compose by their half-slopes, exactly in fractions; the two orders differ by 2(g₂ × g₁)/(1 − g₁·g₂). | classical | RGC; EUL | | R1486 | §10 "Turns of space by their half-slopes" |
-| C10.11 | Two turns close, bounded; a turn and an unequal stretch close only at c = 1; Thomas's step is exact in slopes. | exact | BRL; TWG; THP | | | §10 "Three loops" |
+| C10.11 | Two turns close, bounded; a turn and an unequal stretch close only at c = 1 or a half turn; Thomas's step is exact in slopes. | exact | BRL; TWG; THP | | | §10 "Three loops" |
 | C10.12 | In the plane three standpoints' turns multiply to exactly 1; on the sphere they split into own turns and loop leftovers. | exact | TLP; MNY | | | §10 "Gauss–Bonnet, from no standpoint and from one" |
 | C10.13 | The turn's compositions keep curvature +1, the boost's −1, adding and scaling none; a small triangle's excess equals its weighted area. That the curve is the relation's is a reading. | exact | CRV runs 1 to 4 | | R1690, R1692 | §10 "The relation creates the curve" |
 
@@ -409,7 +409,7 @@ C6a.2 to C6a.11, C6a.13 to C6a.15 and C6a.17 to C6a.21 are under §15b, where th
 
 | ID | Claim | Kind | Check or source | Searched | Rulings | Where |
 | --- | --- | --- | --- | --- | --- | --- |
-| C11.1 | Rates, not angles: tangent addition is the read's; tan and arctan are the dual vantage's. | reading | | | R1043, R1584 | §11 "Rates, not angles" |
+| C11.1 | Rates, not angles: tangent addition is read geometry's; tan and arctan are the dual vantage's. | reading | | | R1043, R1584, R1872 | §11 "Rates, not angles" |
 | C11.2 | Run with rational turns: 0 trig calls in 300 steps, 100 of 100 walks retraced exactly. | exact | TWK; PWL; ALG; `thumbs-walk.html`; `sky-city.html` | | | §11 "Run as code" |
 | C11.3 | No record tells the whole's place, turn, size or handedness: seven numbers and a bit in space, and no more of that kind. That the key is complete is not shown. | limit | `runs/untold/check.py` | none | R1784 | §11 "What no record tells" |
 | C11.4 | A record tells time's order and nothing of its spacing; a tick is two declarations. | limit | `runs/untold-time/check.py` | none | R1788 | §11 "What no record tells about time" |
@@ -418,7 +418,7 @@ C6a.2 to C6a.11, C6a.13 to C6a.15 and C6a.17 to C6a.21 are under §15b, where th
 | C11.7 | Of the 84 monomials to degree 6, the 50 of even degree are rational in the slopes and held by the read alone; the odd ones need both hemispheres. | exact | RAH; MSR | | R1772 | §11 "What the read alone holds: what is rational in its slopes" |
 | C11.8 | One length counted makes the rationals, two make square roots, a limit the transcendentals. | classical | Wantzel 1837; Niven 1956 | | | §11 "One length counted makes the rationals; two lengths make square roots; a limit makes the transcendentals" |
 | C11.9 | n reads composed by ⊕ give (1 + iθ/n)ⁿ, exact at every n; e^(iπ) = −1 is the limit, the dual vantage's. | exact | ELM | | | §11 "Euler's formula as a count of reads" |
-| C11.10 | The kernel is the turning rate per unit of reading; its pole's Fourier transform is 1 at t = 0, unique among familiar kernels. That the pole is the standpoint is a reading. | exact | OPL | | | §11 "The Cauchy's constant, from the same turn" |
+| C11.10 | The kernel is the turning rate per unit of reading; its pole's Fourier transform is one phasor at every t from 0 up, alone in that among the kernels tried. That the pole is the standpoint is a reading. | exact | OPL | | | §11 "The Cauchy's constant, from the same turn" |
 | C11.11 | 1 + (s ⊕ t)² = (1 + s²)(1 + t²)/(1 − st)², and with κ the same for boosts and Galilean motion; only the turn has a total. | classical | PYT; PYK | | | §11 "Pythagoras, from no standpoint and from one" |
 | C11.12 | Four identities are each the dual vantage's completion of a rational fact about s ↔ 1/s. | reading | | | R1633, R1639 | §11 "Four identities, one exchange" |
 | C11.13 | Completions sort by the degree under the root; eleven runs found no closed form past degree two. | exact | RLY; WOS; STT; CHS | | R1105, R1114 | §11 "What the one pole carried, and the rest of the count" |

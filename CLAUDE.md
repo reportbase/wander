@@ -173,6 +173,7 @@ ruling stands. A new rule goes at the top of its group in both files: here in a 
 in full. The short lines use the current words; a line kept from before 20 Dec 2026 has h, v, H, V, "heat" and "sweep".
 
 ### The sweep, the read and Ω
+- The picked point is the nexus, where the thumb laid from home ends. The density map is centred at home, the direction faced, and not on the picked point. What is had is the whole relation space, with its map on it, never one point in it. The point straight in front, one thumb off, is at home. (R1889, changing R1590)
 - Relations that recombine a and b and leave no ratio where it was are the turn's kind, not the turn alone. Two numbers are free: a scale, the thumb, 1 because neither is preferred, and α, 0 because all b lies across from all a. With both the weight is the Cauchy. Never say one number is free, nor that only the turn reaches every way of standing. (R1887, correcting R1686)
 - The beam, the plank and the wall drive the thumb: where they come level is where the thumb ends, and home stays where it was. So none of them sets the next read. That is the write's: home goes to the middle of the kept place, which is put in. (R1886, changing R1654)
 - Each threshold gives one K, the least whose places pass for continuous. A thing may keep a larger one: what holds it there is not the threshold, and where it could keep any of several its past says which. Never say a thing must have the least, nor that the threshold keeps a larger one. (R1883, on R1876, R1812)
@@ -361,6 +362,7 @@ in full. The short lines use the current words; a line kept from before 20 Dec 2
 - Never mention the inscribed or central sweep. (R889)
 
 ### The two vantages
+- Each link of a chain of pivots is told by the read that ends on it. Walked back, the pair is turned over, z to 1/z; as one slope it changes sign, s to −s. Never say a link reads 1/s from its far end: that is a change of names. (R1890, correcting R1389)
 - What stands for where a thing is, is the middle of the place that was kept, put in with the write. The nexus is the stage's median, a result, and does not stand for the thing. So the single vantage declares nothing beside what the first page puts in, and the dual one thing more, that the 1 is a length. Never say a read declares its thumb the median. (R1885, changing R1743, R1580)
 - The dual vantage holds the whole as the declared circle. Turning once round and keeping what is found is a record, a separate way to the whole, counted with nothing declared: never call that the dual vantage. (R1814)
 - The dual vantage declares one thing, the length; the place, the turn and the mirror it only names, and a name cannot be wrong. Where that is said, name what is put in: that the world's laws are the same everywhere and every way round. (R1786)

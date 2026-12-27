@@ -305,7 +305,7 @@ facing at all, the discrete, faceless value of one thumb (Tom, R1042). The −1 
 the turn; the readings, multiplied, carry none, as facing V and facing away from V at once leave none.
 
 So which is the read and which the write? Not Ω the write and 1/Ω the read. Both ends belong to the read: it has a
-face, and its one sweep has the pivot pointing (1/Ω) and the sweep itself, centred on the pick (Ω). The write has no face, and what has no
+face, and its one sweep has the pivot pointing (1/Ω) and the sweep itself, centred at home (Ω; R1889). The write has no face, and what has no
 face is what the two ends leave together, 1, one thumb (Tom, R1322). Put the other way round: the sweep and the pivot
 are the read of the write's thumb (Tom, R1323). The thumb is the faceless 1, the reference gap, not itself a write (R1639: a link carried between pivots is a write); read, it parts into two faced
 ends, and s × 1/s = 1 and Ω × 1/Ω = 1, holding whatever s is and whatever the total is, leave the 1 it read: the
@@ -364,7 +364,7 @@ heights added, and the heights only add, so it never closes (RLY, R1356).
 An irregular shape puts the cycle in one picture (Tom, R1387–R1390). The shape is a chain of pivots. The sweep from a
 pivot is the read's: a continuous map, faced, unmoved by scaling. It ends on the next pivot, and the stretch between
 the two is the write: it has a size, and in itself it is 1, never multiplied by Ω and then by 1/Ω. Every link is told
-by s and 1/s, with no Ω as a number in any link (R1524). Each pivot is the next heat and the next corner, so the unit
+by the read that ends on it, its pair turned over when walked back (R1890), with no Ω as a number in any link (R1524). Each pivot is the next heat and the next corner, so the unit
 circle is at each pivot, not round the whole shape; the interior is the near field and the exterior the far. In exact
 arithmetic a polygon is 2n − 4 fractions, unmoved by place, facing and size, and rebuilt exactly from them (CHN;
 several of its checks are identities). A pivot is where a face stands (R1405): its read, faced at the next pivot, holds

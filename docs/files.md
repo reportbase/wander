@@ -664,10 +664,10 @@ the two swings, and the lemniscate's nexus is at the ratio 1 as every pair's is.
 
 *`plans/part-2-cold.md`, `runs/part-2-cold/check.py` (27 Dec 2026, Tom, asked whether to read Part II cold: "yes, read
 Part II cold"): the geometry, §7 to §11, read straight through by a Claude new to it and by the one that keeps the
-paper, and the two lists put together. Forty-four repairs, most of them a result joined to the wrong thing or without
-the condition it holds under (KAL's slots, Mercator's formula, the least error along a link, what a second vantage
-gives), and two wordings for Tom: where the picked point is, at the nexus as Part I has it or at home as R1590 has it,
-and how a link reads from its far end (R1389). The paper is not changed yet.*
+paper, and the two lists put together. Forty-four repairs, made the same day, most of them a result joined to the wrong
+thing or without the condition it holds under (KAL's slots, Mercator's formula, the least error along a link, what a
+second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
+the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
 *`plans/section-1-5a-cold.md`, `runs/section-1-5a-cold/check.py` (26 Dec 2026, Tom, asked whether to read §1 and §5a cold:
 "yes"): the definition and the mechanism read by a Claude new to them and by the one that keeps the paper. 32 repairs, all

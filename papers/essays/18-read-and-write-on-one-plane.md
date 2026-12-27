@@ -243,7 +243,7 @@ Two reads in different directions come home turned, by Ω with cos(Ω/2) = 1 −
 the same turn every time the loop is repeated, so the thing goes round and never grows. A turn with a scaling in two
 unequal lengths, a stretch by c along one axis (the DHV's two axes drawn at V = cH), comes home squeezed: its net
 map has eigenvalues e^(±ζ), cosh ζ = 1 + 2·sin²α·sinh²(½ ln c), about |α·ln c| when small, a squeeze of rapidity ζ up to a
-turn, and it grows by ζ with every loop: 0.4507 a loop at α = 40° and c = 2. It closes only at c = 1. A loop of a turn and
+turn, and it grows by ζ with every loop: 0.4507 a loop at α = 40° and c = 2. It closes only at c = 1 or a half turn. A loop of a turn and
 a scaling is steady exactly when the scaling is in one length, which is the one-length circle said of a loop.
 `euler.html`'s "breaths" view draws the three side by side.
 

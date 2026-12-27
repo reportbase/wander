@@ -1819,3 +1819,14 @@ the two swings. The closing list has that places alike weigh alike among what is
 read's own and no longer a page's look. The first page's row "Places not all alike", §3 "What breaks with what" and
 §15's lemniscate have a line each in keeping. C2.5, C2.8, C2.10, C2.20 and C2.21 are changed and C2.34 is new. No
 premise is moved.*
+
+*27 December 2026: Part II read cold, 44 repairs made, and R1889 and R1890 recorded (Tom: "yes", of both;
+`plans/part-2-cold.md`). §7 has the picked point at the nexus and the density map centred at home. The round drawing is
+§2's premise with both its free numbers set. The routes to a Cauchy agree in every dimension only for the turn and the
+walk. §8's "Where K goes" is a paragraph of its own, with each result given to its own slots, and Mercator's chart is
+the one with c = 1. §9 says where a link's error is least, gives the depth's two tails their conditions, calls a
+corner's notes one vantage's reads, and has a link walked back as its pair turned over. §10's cone is the wedge without
+its cap, and Thomas's turn, Menger's sides and the exchange of frames have letters and words of their own. §11 gives
+tangent addition to read geometry, says when two vantages leave seven numbers, and has the steps that land on the
+horizon right. C7.1, C7.5, C7.13, C8.3, C8.4, C9.1, C9.2, C9.4, C10.7, C10.11, C11.1 and C11.10 are changed. No premise
+is moved.*
