@@ -2105,6 +2105,12 @@ most the thing can move, which no record tells (Tom: "Plan the held move", "yes"
 ruling, then "Rule and record"; drafted as R1907, recorded as R1909 since R1907 and R1908 were taken meanwhile;
 `plans/key-held.md`). C11.3 changed. No premise moves.*
 
+*27 December 2026, the same day: no line is put in (Tom: "yes, change the sentence and record the ruling"; R1910). The
+first page's second clause had said that the next read is taken along the same line and that this is put in. Worked
+out, the write holds on any line, so the sentence now says that, that the page's numbers are for the same line, and
+that with a third the line has to turn for home to come near a thing off it. §10, the state page, C0.4, C10.16 and
+C10.17 follow. One thing put in is taken away again; no figure is changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
