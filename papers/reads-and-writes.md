@@ -1216,6 +1216,19 @@ such reads, kept together, tell three members as finely as one likes, and the pl
 that can be any whole number is had only where one number tells, and that is a reason a read takes three members pair by
 pair.
 
+*Past K = 2 the places left are of many kinds.* Two places are of one kind where a move of the whole that takes the
+reads to themselves takes one to the other. From K = 2 on there are 24 such moves, the renamings of a, b and c with
+their sides, so no kind has more than 24 places at any K. A larger count on each read then gives three members more
+kinds of place, and never more of one kind. There is one kind at K = 1 and 2, five at 3 and 4, thirteen at 5 and 6, and
+(K² + 1)/2 at any odd K, with as many at the even K after it. A pair's read has one kind at every K. The counts hold at
+every K because three edges, one from each read, meet in one place only where one slope is 1 and the other two are s and
+1/s (from a theorem of Conway and Jones on sums of cosines, 1976). Where three all but meet they leave a sliver: the
+largest place is 3,500 times the smallest at K = 7, and 1.5 million times at K = 11. No read is touched by this. Each
+has its K places alike, and the kinds are among what the three leave when they are kept together. Exact, and the largest
+against the smallest computed (`runs/k-for-three/check.py`, sections 8 and 9). The kinds were not found counted on two
+short web searches; the nearest found counts a flat triangle's places, with its angles or its sides cut evenly, and not
+their kinds (OEIS A277402 and A092098).
+
 The reason is in the places. On a pair's read every place is the whole again but for its length. With three members, how
 a place's edges meet settles its weight (by its angles, in geometry: Girard 1629), so none is a smaller copy of the
 whole. The handover needs such a copy, and only for two does it leave the stage as it was (§5, "With three members the
@@ -7150,6 +7163,8 @@ order, the map from the records and the checklist of what must survive are in `p
   25–27.
 - Comon, P. (1994). Independent component analysis, a new concept? *Signal Processing* 36(3), 287–314. (Not opened;
   volume and pages checked, its Theorem 11, at most one Gaussian source, as later papers give it.)
+- Conway, J. H. and Jones, A. J. (1976). Trigonometric Diophantine equations (On vanishing sums of roots of unity).
+  *Acta Arithmetica* 30, 229–240. (Not opened; its Theorem 7 read as Lángi, arXiv:1706.03036, gives it.)
 - Conway, J. H. and Smith, D. A. (2003). *On Quaternions and Octonions.* Natick, MA: A K Peters. (Not opened; the count
   of seven orders as a later paper cites it, and confirmed by the check.)
 - Cover, T. M. and Thomas, J. A. (2006). *Elements of Information Theory*, 2nd ed. Wiley.
