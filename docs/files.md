@@ -820,6 +820,17 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*`plans/physics-cold-3.md`, `runs/physics-cold/third.py` (27 Dec 2026, Tom, asked whether to read them next: "yes, read
+sections 6.1 to 6.3 cold"): §6.1 to §6.3 of *Reads and Writes in Physics* (lines 905 to 1019), read as its earlier parts
+were, by a Claude new to it and by the one that keeps the paper. The paper not changed. Thirty-one repairs listed and
+none needs a ruling; every formula was worked again and is right. The K0 giants' range was not complete, and the slopes
+lack their errors; the corner is the receiver's cosine's and not any share of directions'; an image charge stands for
+the charge gathered on a grounded ball; a source beside the foot mirrors only when its near and far edges pair; two
+discs' reads give the distance only far off; the nearby stars' slopes were looked at after the run's predictions had
+failed; and in space the front hemisphere is a vantage's reads taken together, not one read (R1772). §6.3 and the
+corner's paragraph are drafted whole. The check's output is beside it, in 4 seconds; its last two parts need the star
+tables of `plans/mag-plan.md` and `plans/gcn-plan.md`, which are not committed (it needs numpy and scipy).*
+
 *The physics paper's §4 and §5 repaired (27 Dec 2026, Tom, asked whether to make them: "yes, make the 46 repairs").*
 `papers/reads-and-writes-physics.md`: §4.1 says when time to contact is one; §4.2 has the three kinds of composition as
 one rule and leaves the rest to §2; §4.3 has Γ and 1/τ as twice the standpoint's height; §4.4 and §4.5 say in words what

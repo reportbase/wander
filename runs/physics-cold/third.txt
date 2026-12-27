@@ -1,0 +1,93 @@
+
+1. THE BARE LINE'S PAINT FALLS AS 1/d; A RIBBON'S DOES NOT
+  a bare line, half-length 1, power 1 per length: per unit of angle along it, 1/(4 pi d)
+    d = 1: 0.07958
+    d = 2: 0.03979
+    d = 4: 0.01989
+  a ribbon of breadth 0.001, brightness 1: per unit of angle along it, and per unit of solid angle
+    d = 1: 1.000e-03, 1.000   (the breadth's own angle falls as 1/d)
+    d = 2: 5.000e-04, 1.000   (the breadth's own angle falls as 1/d)
+    d = 4: 2.500e-04, 1.000   (the breadth's own angle falls as 1/d)
+
+2. LIGHT ON A FLAT RECEIVER COUNTS EACH DIRECTION BY ITS COSINE
+  disc of radius 1 at 0.5: plain solid angle 3.47326, by the cosine 2.51327, pi/d^2 12.56637
+  disc of radius 1 at 1: plain solid angle 1.84030, by the cosine 1.57080, pi/d^2 3.14159
+  disc of radius 1 at 3: plain solid angle 0.32243, by the cosine 0.31416, pi/d^2 0.34907
+  disc of radius 1 at 10: plain solid angle 0.03118, by the cosine 0.03110, pi/d^2 0.03142
+
+3. WHICH COUNTS HAVE THEIR CORNER AT d = a: the share there, the slope there, where the slope is half way
+  disc, by the cosine: a^2/(a^2+d^2)              slope at 1 -1.0000, half way -1.0, met at 1.0000
+  disc, plain solid angle: 1 - cos                slope at 1 -1.2071, half way -1.0, met at 0.7862
+  line, all directions alike: arctan(b/d)/d       slope at 1 -1.6366, half way -1.5, met at 0.7185
+  line, on a flat receiver: 1/(d sqrt(d^2+b^2))   slope at 1 -1.5000, half way -1.5, met at 1.0000
+  sphere from its surface: 1/(1+gap)^2            slope at 1 -1.0000, half way -1.0, met at 1.0000
+  shares of the directions in front at 1: the disc's plain 0.2929, by the cosine 0.5000; the line's, of a half turn, 0.5000
+  so a share of directions is not enough: the plain one has 0.2929 at the corner, and its slope is half way elsewhere
+
+4. TWO DISCS FACING: the product gives the distance only far off
+  radii 1 and 2 at 0.5: ratio 4.000000, distance from the product 2.0797, off by 315.9%
+  radii 1 and 2 at 1: ratio 4.000000, distance from the product 2.2882, off by 128.8%
+  radii 1 and 2 at 3: ratio 4.000000, distance from the product 3.7025, off by 23.4%
+  radii 1 and 2 at 10: ratio 4.000000, distance from the product 10.2451, off by 2.5%
+  radii 1 and 2 at 100: ratio 4.000000, distance from the product 100.0250, off by 0.0%
+
+5. A SOURCE WITH THE FOOT OUTSIDE IT: does E(d) = E(c^2/d)?
+  disc, radius 2, centre 3 off: best c 2.236, worst miss 0.00% of its greatest light 0.1273
+  square, side 4, centre 3 off: best c 2.198, worst miss 0.59% of its greatest light 0.1632
+  triangle beside the foot: best c 2.660, worst miss 1.14% of its greatest light 0.0580
+  the disc's tangent length, sqrt(9 - 4) = 2.2361 (its circle drawn with 120 sides)
+
+6. WHICH SHAPES PAIR: the square and the ellipse 1 : 2, foot at the centre
+  square, half-side 1: middle 1.1163, the worst miss with c there 2.45e-04 of pi L, with c moved to make it least 1.27e-04; over the third moment 7.49e-04: 0.327 and 0.169
+  ellipse 1 : 2: middle 1.3333, the worst miss with c there 1.54e-03 of pi L, with c moved to make it least 8.12e-04; over the third moment 5.00e-03: 0.308 and 0.162
+
+7. THE GROUNDED BALL (radius 1, a charge 1 at 2 on the axis; the image -1/2 at 1/2)
+  at 1.5: the charge itself 2.00000, the ball's gathered charge -0.50000, the image -0.50000
+  at 4.0: the charge itself 0.50000, the ball's gathered charge -0.14286, the image -0.14286
+  at 8.0: the charge itself 0.16667, the ball's gathered charge -0.06667, the image -0.06667
+  at 0.3: the charge itself 0.58824, the ball's gathered charge -0.58824, the image -2.50000
+  on the ball the whole is 0: +0.000000; all the gathered charge -0.50000
+
+8. THE SPHERE THROUGH THE STANDPOINT, AND THE THUMB'S SPHERE
+  slope  0.001: even directions over the sphere's even law 0.50000, sqrt(1+s^2)/2 = 0.50000
+  slope    0.5: even directions over the sphere's even law 0.55902, sqrt(1+s^2)/2 = 0.55902
+  slope      1: even directions over the sphere's even law 0.70711, sqrt(1+s^2)/2 = 0.70711
+  slope      3: even directions over the sphere's even law 1.58114, sqrt(1+s^2)/2 = 1.58114
+  slope     30: even directions over the sphere's even law 15.00833, sqrt(1+s^2)/2 = 15.00833
+  a glowing sphere of radius H lights the flat screen that touches it as the two-dimensional Cauchy of scale H:
+    0.5 thumbs across: 2.2479 against pi/(1+r^2)^1.5 = 2.2479
+    1 thumbs across: 1.1107 against pi/(1+r^2)^1.5 = 1.1107
+    2 thumbs across: 0.2810 against pi/(1+r^2)^1.5 = 0.2810
+
+9. ROUND THE LOOK: the share of the front within r thumbs, 1 - 1/sqrt(1+r^2)
+  r = 1.0000: 0.2929
+  r = 1.7321: 0.5000
+
+10. A LAW WITH 4 pi IN IT AND NO SPHERE
+  h/4pi over hbar/2 = 1.0000: the 4 pi of the uncertainty rule is twice a full turn of phase
+
+11. COUNTS BY FLUX: the exponent is unmoved, the count is not
+  even spread without end: slope -1.5000; the same number S in a unit twice as large: N falls to 0.3536 of itself
+  the same spread ending at 20: slope -0.0080 among the faint
+  an even flat layer seen from its middle, one brightness; the exponent by how far the count reaches (half-thicknesses)
+    all round                      0.5: 1.50  1: 1.50  2: 1.09  4: 1.02  8: 1.01
+    within 10 degrees of the plane 0.5: 1.50  1: 1.50  2: 1.50  4: 1.50  8: 1.21
+    past 60 degrees                0.5: 1.50  1: 1.47  2: 0.00  4: 0.00  8: 0.00
+
+12. THE STARS' SLOPES, WITH THEIR ERRORS (4,000 resamplings; HYG v3.8, plans/mag-plan.md, plans/cnt-plan.md)
+  sha256 9e914eb4544c1d8f (the plan's is 9e914eb4544c1d8f)
+  K0 III, 20 to 140 pc: 533 stars, slope -1.927 +- 0.153
+    of them no fainter than V 7.3: 430 stars, slope -1.872 +- 0.085
+  fainter than V 7.3, where the catalogue stops being complete: 103 of 533
+  G0-G5 V within 23 pc: 83 stars, slope -2.021 +- 0.158
+    without the nearest, 1.3 pc off: 82 stars, slope -1.938 +- 0.227
+  counts by light, V 4 to 7.3, plane, |b| < 10: 5608 stars, 1.229 +- 0.025
+  counts by light, V 4 to 7.3, poles, |b| > 60: 1883 stars, 1.227 +- 0.044
+
+13. NUMBER BY DISTANCE, 25 TO 100 PC, ON THE NEARBY STARS (a fresh copy of the plan's table; no RUWE cut)
+  331312 rows
+  G        2.998 +- 0.047;  plane 2.982 +- 0.089, poles 3.033 +- 0.088
+  K        2.959 +- 0.039;  plane 2.979 +- 0.065, poles 2.849 +- 0.066
+  early M  2.933 +- 0.022;  plane 2.927 +- 0.042, poles 2.943 +- 0.054
+  late M   2.928 +- 0.017;  plane 2.926 +- 0.032, poles 2.916 +- 0.037
+  the four  plane 2.937 +- 0.030, poles 2.924 +- 0.023
