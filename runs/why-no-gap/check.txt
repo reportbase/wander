@@ -1,0 +1,10 @@
+A  The ways whose ratio is a fraction: what reads of them leave, and what they lack
+   every record of 10 reads at K = 2, all 1024 of them, is left by some fraction: True
+   100 kept places, each within the last, both ends fractions, close on the root of 2 less 1, which is none: True
+B  The shares are had with the gaps in
+   200 fractions, 12 reads each, sides alone: the share up to each agrees with the Cauchy's to 2.4e-04, a last place being 2.4e-04
+C  Counted off, the places can be shut into slots that weigh less than the whole
+   the first 400 places, slots of 1/4, 1/8, 1/16 and on: in all under one half: True
+   on a ring with no gap they leave 211 pieces bare, 0.500 of the whole, at least one half: True
+D  A move that is no fraction's, had from moves that are
+   four steps of 1/2, 2/5, 5/12, ... miss what lies across by 2.9e-01, 4.9e-02, 8.4e-03, 1.4e-03, 2.5e-04, 4.2e-05
