@@ -2604,7 +2604,7 @@ answer that leans tells such a thing without end as well, more slowly. There the
 halve faster than answers that lean can put home right, and it stops short, 0.04 of a slot off with an edge blurred
 over a tenth (computed). The step has to shrink as one over the act instead, and what is left falls as the root of the
 number of reads (Robbins and Monro 1951). No count has to be kept for that: a step of s, as a share of the first push,
-is followed by one of s/(1 + s) (exact; R1898). With places no wider than home's last step it goes on being closed in
+is followed by one of s/(1 + s) (exact; R1899). With places no wider than home's last step it goes on being closed in
 on by itself, while the place next door is kept in up to about half the reads (the next passage). The handover needs a
 sharp answer, since a wrong digit, once stretched, is never put right: with one in a hundred wrong, the first comes
 after 99 right ones on the mean. So sharpness is a limit, as a point is, and what would give it need not be known for
@@ -2789,7 +2789,7 @@ in §15a, "What a record is told from".
 So the first page's write brings in nothing from outside to follow a thing. A record tells where the thing is from a
 start, as well as its start is steadier than home, and it brings that start in. A record can also be weighed without
 being kept, of a thing that holds still, where home is not itself knocked by as much at every act. A body that grows
-by what hits it does that by its weight (§15a, "A body that grows"; R1898). This was worked on a line, with knocks by
+by what hits it does that by its weight (§15a, "A body that grows"; R1899). This was worked on a line, with knocks by
 a bell. Averaging coarse answers, and dead reckoning, which gathers its errors where a fixed mark does not, are well
 known, and no source was looked up for them. Only the reading of which write answers what is ours, not searched for
 (`runs/two-writes/check.py`, `runs/what-stays/check.py`; `plans/two-writes.md`, `plans/what-stays.md`).
@@ -6296,7 +6296,7 @@ could be told from the chain of volcanoes it made. The lavas' own magnetism then
 itself (Tarduno and others 2003; the abstract read, and some dispute how much). The chain alone could not say so
 (`runs/what-stays/check.py`, `runs/section-15a-cold/check.py`; `plans/what-stays.md`).
 
-**A body that grows** (R1898). A record can be weighed without being kept. Let a body take in everything that hits it,
+**A body that grows** (R1899). A record can be weighed without being kept. Let a body take in everything that hits it,
 and let the thing told be the middle speed of what comes, which holds still. Home is the body's own speed. Each hit
 moves it by less as its weight grows. Say it begins as heavy as one hit. Then at the nth of n like hits its step is
 1/(n + 1) of the gap, by the number of hits and not by the time, and its speed is the plain mean of them all and its

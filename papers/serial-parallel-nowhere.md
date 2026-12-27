@@ -10644,7 +10644,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
-- **R1898** (27 Dec 2026; Tom, asked whether to record the growing body as a ruling, add it to section 15a and correct
+- **R1899** (27 Dec 2026; Tom, asked whether to record the growing body as a ruling, add it to section 15a and correct
   section 5: "yes, record the ruling and correct section 5"). **A record can be weighed without being kept. For a
   thing that holds still, home and its last step tell it as closely as the whole record, if a step s is followed by
   s/(1 + s) and home is not knocked as much at every act. A body that grows by what hits it does this by its weight,
@@ -14398,7 +14398,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
-- **R1898 recorded** (27 Dec 2026; Tom: "yes, record the ruling and correct section 5"): *Reads and Writes* §15a has a
+- **R1899 recorded** (27 Dec 2026; Tom: "yes, record the ruling and correct section 5"): *Reads and Writes* §15a has a
   last passage, "A body that grows"; §5 "Two writes, two questions" no longer says that what weighs a record in the
   world was not found, and "An answer that leans" says that the shrinking step needs no count; C5.82 is new; two
   references; both rules files, R1869's line in the long one too; `plans/growing-body.md`.
