@@ -2,7 +2,7 @@
 
 *27 December 2026 (Claude; Tom: "go back to the read"). The Closing lists this as open: "why every read should have
 them is open too". `runs/why-k-places/check.py`, one second. Exact mathematics and an argument, so no predictions were
-written. No ruling, and the paper is unchanged.*
+written. Ruled the same day, R1904, and in §2, "Why every read has its K places".*
 
 **The answer.** Because no place is preferred. The paper shows one way round: K places on every read give that no
 place is preferred (R1824, R1830). It holds the other way round too. So the two say the same thing, and the K places
@@ -83,7 +83,7 @@ no proof.
   followed.
 - No new number (R1698).
 
-## A wording offered
+## Ruled, 27 December 2026 (R1904; Tom: "yes, record the ruling and add it to section 2")
 
 *Why every read has its K places: because no place is preferred. Where a third is possible and reads close, K places
 on every read, with what lies across carried along and places alike weighing alike, say the same as this: moves that

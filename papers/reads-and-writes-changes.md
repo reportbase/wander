@@ -2022,6 +2022,12 @@ home, level as an answer, the same places at an even K, the handover as the slop
 like things joined. New claim C2.43, on section 10 of `runs/nexus-facts/check.py`. No premise is moved and no ruling is
 recorded.*
 
+*27 December 2026, and after that: why every read has its K places (Tom: "yes, record the ruling and add it to section
+2"; R1904; `plans/why-k-places.md`). §2 has a new passage, "Why every read has its K places", after "Two clauses for
+the weight". The Closing's question of why every read should have them is answered: because no place is preferred,
+which is held. New claim C2.44, new check `runs/why-k-places/check.py`, new reference Furstenberg 1976. The first page
+is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
