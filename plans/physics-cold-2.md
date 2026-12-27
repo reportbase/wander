@@ -17,6 +17,35 @@ samples do not show it; and the odds it gives against its colour slices are on e
 small. And "at the hemisphere", for the place where no purity moves a spin's phase, is half a hemisphere. Most of the
 rest is a condition that a sentence has lost, as in the first reading.
 
+## What was done
+
+27 December 2026 (Tom, asked whether to make them: "yes, make the 46 repairs"). All 46 are made as listed below, with
+these differences.
+
+- Rows 13 and 43 together: γ² − (γβ)² = 1 is in §2 already, as the hyperbola, so §4.2 keeps only what κ = −1 says of
+  1/γ².
+- Row 24, the circle's sides: §3's table had "two shares of one circle" for the same pair, and says "two sides" now.
+- Row 30: §12.1's "scale test" (2575) waits for that part's reading, with the two others in §6 and §10 (1144, 2406).
+- Row 35: the star's shape. In saying what failed it was found that the paper gave e as "0.869 to 0.880" without the
+  dates. Run 3 has 0.869 without them; 0.879 is with the dates and 0.880 with the velocities (KPL, runs 4b and 5). It
+  says so now.
+- Row 36: the two boosts' half-slopes are p and q and the turn Θ, as in *Reads and Writes* §10. The walker has no
+  letters. The tetrahedron's a, b and e are said to be edges from one end.
+- Row 41, the coiled fibre: the run's plan says why it has no numbers. The paper could not be opened, and no other
+  source quoted them.
+- Row 42: twelve references are added, the six, the four of row 2's passage, the table of row 10 and the single
+  resonator of row 35. Carter et al. is 2017, its data 2016. Lopez et al. and Ungerer et al. are given by their
+  datasets.
+- Row 44: "Four later runs, on measurements of an NV centre, a phase qubit, light and nuclear spins": the runs are
+  four, and the last kind has three papers of its own.
+- *Reads and Writes* §10 has row 6's words, with a change note. In the file of changes a note of the same day on
+  *Reads and Writes* stood at the end of the physics paper's part, and is moved above it (R1901).
+
+Checked: each repair was found at its one place in the text, and every figure in §4 and §5 before and after was
+compared, so that the only ones gone are those listed here. The titles and pages of the new references were taken from
+Crossref, arXiv and Zenodo. `papers/physics.md`, the working record, is as it was. Not checked: the new papers beyond
+their abstracts. `npm test` was not run, since no page is touched.
+
 ## Repairs: said as so, and not so as it stands (24)
 
 | | Where | What is wrong | Repair |

@@ -14462,6 +14462,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The physics paper's §4 and §5 repaired** (27 Dec 2026; Tom, asked whether to make them: "yes, make the 46 repairs";
+  `plans/physics-cold-2.md`, "What was done"; no ruling). *Reads and Writes in Physics*, §4 and §5, with the lines of
+  §3, §6.4.4, §8.5 and §11 they reach: twenty-four sentences have the condition or the word they had lost, ten agree
+  with the line they were against, eight can be followed, and what was told twice is told once. The quasars' passage is
+  as drafted, with both errors and the four papers that find the excess or do not. S2's eccentricity without the dates
+  is 0.869 and not "0.869 to 0.880", found in making the repairs. Twelve references and five runs' lines in "Code and
+  data" are added. *Reads and Writes* §10 no longer gives Liouville's theorem for the sphere. No run was made, and no
+  run's figure is changed. No premise moves; no new number.
 - **The physics paper read cold, its §4 and §5** (27 Dec 2026; Tom, asked whether to read them next: "yes";
   `plans/physics-cold-2.md`, `runs/physics-cold/second.py`; no ruling). *Reads and Writes in Physics*, lines 519 to
   874, motion and time and the moving sky, read by a Claude new to it and by the one that keeps the paper; the paper
