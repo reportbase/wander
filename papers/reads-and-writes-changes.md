@@ -1992,3 +1992,9 @@ correct section 5"; R1899; `plans/growing-body.md`). §15a has a last passage, "
 two questions" no longer says that what does the weighing of a record in the world was not found, and "An answer that
 leans" says that a step that shrinks as one over the act needs no count kept. New claim C5.83 and two references. No
 premise is moved.*
+
+*27 December 2026, and after that: why the write's third clause has its line at one step (Tom: "yes, record the ruling
+and put it on the first page"; R1900; `plans/clause-forced.md`). The first page says that the clause is the same as
+two places or more, the fewest any read has, within home's last step, so that the next read is a read of what was
+kept. §5 "K from home's last step" has two paragraphs more, "Why one step" and "The two lines". New claim C5.84, new
+check `runs/clause-forced/check.py`. The clause is as it was, and no premise is moved.*

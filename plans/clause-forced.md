@@ -2,7 +2,8 @@
 
 *27 December 2026 (Claude; Tom, asked whether to work out whether the read itself forces the next places to be no
 wider than home's last step: "yes"). Exact mathematics, and still things made for it, so no predictions were written.
-`runs/clause-forced/check.py`, two seconds. No ruling, and the paper is unchanged.*
+`runs/clause-forced/check.py`, two seconds. Ruled the same day, R1900, and on the first page and in §5, "K from home's
+last step".*
 
 **The answer.** No. The read says nothing of a next read. But the clause is less of a choice than it looked. It says
 the same as this: *the next read has at least two places within reach of home's last step*. Two is the fewest places
@@ -65,7 +66,7 @@ end. So the step, and not the kept place, is what lets K follow a thing. That it
 - That each new cell of a coarser reading lies inside the last is well known in passing signals on. No source was
   looked up, and the reading was not searched for. No new number (R1698).
 
-## A wording offered
+## Ruled, 27 December 2026 (R1900; Tom: "yes, record the ruling and put it on the first page")
 
 *That the next read's places are no wider than home's last step does not follow from the read. It says that the next
 read is a read of what was kept: home's last step tells that a still thing is within that step of home, to either
