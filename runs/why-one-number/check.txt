@@ -1,0 +1,5 @@
+A. two numbers: of 19877 ways, a turn of the phase keeps how much of a and of b in 19877, goes through 4 different
+   ways in 19877, and is home after 4 goes in 19877: so none of the 4 has more of b to a than another
+B. one number: 19726 such moves that move a place, 0 bring it home within 5 goes (none ever can: more stays more)
+C. 3000 pairs of different ways with parts up to 40: all told apart, by K = 2^10 at the latest
+D. half way to the nexus takes the root of 8, a whole number's square: False; so at K = 4 the fractions have a gap
