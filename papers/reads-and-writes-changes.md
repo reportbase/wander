@@ -2232,6 +2232,13 @@ and CL.3 too. Marks pass for a continuum where their ripple is too small to be t
 half-plane distance is what the bound hangs on for two given shares, and the 20% to 29% is of the pairs tried. No
 premise is moved.*
 
+*27 December 2026, the same day: `coin-photo.html` for §9's "The zero: a unit carried in", C9.6, and §6's "B = A and
+B\*" (Tom, asked whether to build a photo with a coin in it, where one measured thing gives every size: "yes, build the
+coin photo"). §9 gains a passage that names the page and gives its case: one known width gives every size in a
+photograph taken from straight above, and a coin held nearer the camera makes every length come out short by one factor,
+which nothing in the photograph shows. C9.6 has it and its check, `runs/coin/check.py`. It is the geometry of a camera,
+and classical. No ruling is made and no premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

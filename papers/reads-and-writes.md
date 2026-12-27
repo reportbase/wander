@@ -4437,6 +4437,13 @@ every length then off by B\*/A, an area by its square and a volume by its cube, 
 side by side on one scene the two came out the same, "0 missing and 0 extra"; the record keeps up with the read (TWK
 runs 15 to 17).
 
+A photograph taken from straight above a table is a plain case. It tells how the things on the table stand to each
+other, and no size. A coin of known width, lying among them, gives them all their sizes, and so would any one of the
+things, were it known. But a bridge serves only what it stands with. Held a share u of the way up to the camera, the
+coin makes every length come out 1 − u of itself, an area (1 − u)² and a volume (1 − u)³. How the things stand to each
+other stays right all the while, so nothing among them shows it. A camera straight above and things lying flat are put
+in: seen aslant there is no one factor (`runs/coin/check.py`). `coin-photo.html` shows it.
+
 **Similarity, from one standpoint and from none** (SHD). An embedding holds every vector in one frame, each coordinate
 an amount on its own axis: the dual vantage, its cosine x·y/(|x||y|) a function of an angle with no standpoint and
 both hemispheres. Read from a query q, a is the part along q and every reading is over that one a: the shared
@@ -7333,8 +7340,8 @@ Pages that show what the paper says, with no text of their own: *A relation spac
 capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-chord.html`), for §1 to §3 and §6;
 `apex.html` for §1, `members.html`, `round-three.html`, `spinner.html`, `nexus-home.html` and `places-for-three.html`
 for §2; `compare.html` and `tipping.html` for §4 and §5a; `join.html`, `sieve.html`, `reels.html` and
-`which-way-round.html` for §5; `any-centre.html` for §3; `plank.html` and `plate.html` for §5a; `book-turns.html` for
-§10; `tune-by-order.html` for §11; `two-dials.html` for §15b.
+`which-way-round.html` for §5; `any-centre.html` for §3; `plank.html` and `plate.html` for §5a; `coin-photo.html` for
+§9; `book-turns.html` for §10; `tune-by-order.html` for §11; `two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and
