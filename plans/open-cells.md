@@ -47,6 +47,8 @@ row. *Its price:* the two shares and the last side, and the shares are then in t
 home running away near the changeover, for some moves; a rest and then a steady move, which "A most to K" already
 finds costly.
 
+(Worked the same day: it is the count; `plans/weight-count.md`.)
+
 **2. The weight as a count of places** (*Places alike not weighed alike*). The cell asks what else could give a read a
 weight. The places might by themselves. A read has places at every K, so the weight of a stretch could be the share of
 the K places that lie in it, as K grows. *Quick trial:* places laid by one step gone again and again, and counted, up

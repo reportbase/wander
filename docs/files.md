@@ -7,6 +7,12 @@ endless rows of slots, rules out every gapped space that a rule can lay out and 
 (Hilbert's completeness, 1900). A reason and no proof, no premise saved. R1921 (27 Dec 2026), in §2, "Why there should be no
 gap", C2.51.
 
+*`plans/weight-count.md`, `runs/weight-count/check.py` (27 Dec 2026, Tom, of the second pick in `plans/open-cells.md`:
+"yes, work out the weight as a count of places"). The share of a read's K places that lie in a stretch settles, as K
+grows, on the Cauchy's share, with no weight in the argument, and the quantization loss is told by counting too. So
+R1850's second clause, that places alike weigh alike, could be what the word weight means and not a thing put in; its
+first clause is still needed. Offered as a change to R1850 and the first page, and not made.*
+
 *`plans/one-write-most.md`, `runs/one-write-most/check.py` (27 Dec 2026, Tom, of the first pick in
 `plans/open-cells.md`: "proceed"). One write for a K that has a most: the first page's, but beside home, once home's
 step is down to the narrowest place, it steps by shares. The floor goes, home is never off by more than a narrowest
