@@ -6786,6 +6786,14 @@ is ½, ⅓, ¼ and so on, with no count kept. After a thousand reads home is the
 record weighed is 0.040 off too (computed). So the record is one way to tell a still thing ever more closely, and not
 the only one (§5, "Two writes, two questions").
 
+*A running guess* sets the two side by side on the same looks (`running-guess.html`, `runs/growing-body/guess.py`). A
+stick's end is told only by whether it is longer or shorter than the guess, each look jolted, the first guess about a
+jolt off. After a thousand looks the guess and its last step are 0.039 of a jolt off, and the whole list of the same
+answers, weighed, is 0.039 off. It is the next step that does it. With each step half the last the guess stops 0.59 off,
+though the list still tells the end to 0.042. With every step the same it is 0.70 off for ever, and does not fall behind
+a stick that grows, as the shrinking step does and the list with it. From eight jolts off the two are not level: after a
+thousand looks the guess is 0.51 off and the list 0.05 (computed).
+
 *Its limits.* The longer it has gone on the slower it is to follow: once the thing moves it falls behind without end,
 and from far off it hardly comes there. The knock here is in each hit. Where home is itself knocked in its speed by as
 much at every act, it wanders off, 18 knocks after a thousand (computed), and a start knocked less than home is needed
@@ -7477,7 +7485,7 @@ capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-c
 for §2; `compare.html` and `tipping.html` for §4 and §5a; `two-heaters.html` for §4; `join.html`, `sieve.html`,
 `reels.html`, `which-way-round.html` and `train-stops.html`, `two-trains.html` for §5; `any-centre.html` for §3;
 `plank.html` and `plate.html` for §5a; `coin-photo.html` for §9; `book-turns.html`, `globe-dots.html` and
-`find-star.html` for §10; `tune-by-order.html` for §11; `two-dials.html` for §15b.
+`find-star.html` for §10; `tune-by-order.html` for §11; `running-guess.html` for §15a; `two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and

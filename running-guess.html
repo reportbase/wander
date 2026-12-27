@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A running guess</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 15a, "A body that
+   grows", and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#bench, #off { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; } #bench { touch-action: pan-y; cursor: grab; } #off { cursor: pointer; }
+#bench:focus:not(:focus-visible), #off:focus:not(:focus-visible) { outline: none; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 8px; } .duo { gap: 8px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>A running guess</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegS">The next step</span><div class="seg" id="segS" role="group" aria-labelledby="lsegS"><button type="button" data-v="less">½, ⅓, ¼ …</button><button type="button" data-v="half">Half the last</button><button type="button" data-v="same">The same</button></div></div>
+      <div class="ctl"><span id="lsegM">What moves</span><div class="seg" id="segM" role="group" aria-labelledby="lsegM"><button type="button" data-v="none">Nothing</button><button type="button" data-v="stick">The stick grows</button><button type="button" data-v="guess">The guess is jolted</button></div></div>
+      <div class="ctl"><span id="lsegN">Looks</span><div class="seg" id="segN" role="group" aria-labelledby="lsegN"><button type="button" data-v="10">10</button><button type="button" data-v="100">100</button><button type="button" data-v="1000">1,000</button><button type="button" id="bAgain">Again</button></div></div>
+    </div>
+  </div>
+
+  <div class="figure"><svg id="bench" tabindex="0" role="group" aria-label="A stick along a rule, and the last looks at its end, each jolted. Above it the running guess, dark; below it, open, the length by the whole list. Drag the stick, or drag above it to set the first guess; or left and right for the stick, up and down for the guess. Under the rule its end through a glass that goes in as the looks go on, green how far off each is."></svg></div>
+  <div class="duo">
+    <div class="figure"><svg id="two" viewBox="0 0 360 200" role="img" aria-label="All that is kept one way: the guess, a place on the rule, and the last step, each line across it ten times the one before."></svg></div>
+    <div class="figure"><svg id="list" viewBox="0 0 360 200" role="img" aria-label="All that is kept the other way: every answer in turn, dark for longer and pale for shorter."></svg></div>
+  </div>
+  <div class="figure"><svg id="off" tabindex="0" role="group" aria-label="How far off, against the number of looks, each line ten times the last both ways: the guess by the next step taken, dark, by the other two, thin, and the whole list, broad and pale. This run's are dots, dark for the guess and open for the list. Press to take a next step and a number of looks, or use the arrow keys."></svg></div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // A RUNNING GUESS (27 Dec 2026, Tom, asked whether to build a page about keeping one running guess in place of the whole list: "yes, build the guess page"; plans/claim-demos.md, section 38).
+  // The paper's section 15a, "A body that grows" (C5.83; R1899, R1868); runs/growing-body/guess.py.
+  //
+  // A stick lies along a rule and its end is looked for. Each look is jolted and tells one thing, whether the stick is longer or shorter than the guess.
+  // KEPT ONE WAY: the guess and the last step it took. It goes on by the next step toward the side told: a step s, as a share of the first push, is followed by s/(1 + s).
+  // KEPT THE OTHER: every answer with the guess it was given to, weighed all together: the likeliest length by a jolt's bell, with a bell eight jolts wide about the first guess.
+  // The two are had from the same looks. Broken by another next step, half the last or the same again, and by what moves: the stick, or the guess itself.
+  // Put in: the first push, 1.25 of a jolt, that jolts fall by a bell, and the next step. The two numbers keep no place, so this is no cycle; it follows ever more slowly,
+  // and the first page's write finds a thing far off and follows one that moves. Never the better write. A demonstration, never evidence.
+  const $ = id => document.getElementById(id), css = n => 'var(--' + n + ')', q = new URLSearchParams(location.search), calm = matchMedia('(prefers-reduced-motion: reduce)').matches, f = v => (Math.round(v * 100) / 100).toString(), clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+  const LAWS = {"at":[1,2,3,5,8,12,20,32,50,80,125,200,320,500,700,1000],"none":{"less":[[0.8103,0.7076,0.6191,0.5299,0.4248,0.3515,0.2737,0.2144,0.1726,0.1399,0.1161,0.0903,0.07,0.0549,0.0472,0.0394],[1.8481,1.4537,1.1388,0.7871,0.5166,0.3957,0.2878,0.2225,0.1765,0.142,0.1172,0.0909,0.0703,0.055,0.0472,0.0394]],"half":[[0.8103,0.712,0.6493,0.606,0.5917,0.5898,0.5897,0.5897,0.5897,0.5897,0.5897,0.5897,0.5897,0.5897,0.5897,0.5897],[1.8481,1.4537,1.1395,0.8158,0.5486,0.4208,0.318,0.2438,0.1972,0.151,0.1227,0.0954,0.0756,0.0599,0.0517,0.0424]],"same":[[0.8103,0.744,0.7044,0.687,0.6861,0.6704,0.6752,0.698,0.6916,0.6897,0.6956,0.6841,0.6907,0.667,0.6986,0.7047],[1.8481,1.4537,1.1283,0.6933,0.4852,0.3834,0.2978,0.234,0.1846,0.1524,0.127,0.0968,0.0752,0.0585,0.051,0.0423]]},"stick":{"less":[[0.8098,0.7047,0.6149,0.5274,0.4293,0.3635,0.2979,0.271,0.3097,0.4322,0.6518,1.05,1.768,3.0249,4.6041,7.1576],[1.8468,1.4475,1.1372,0.7759,0.5188,0.4112,0.3076,0.269,0.3,0.4176,0.6317,1.0155,1.6909,2.8556,4.3315,6.7525]],"half":[[0.8098,0.7098,0.6486,0.6059,0.5952,0.6005,0.6222,0.6717,0.7754,0.9977,1.3871,2.0909,3.2602,5.0412,7.0315,10.0241],[1.8468,1.4475,1.1396,0.8123,0.5603,0.4279,0.3384,0.2863,0.3106,0.4339,0.6709,1.1408,2.04,3.5791,5.4018,8.2281]],"same":[[0.8098,0.74,0.6995,0.6858,0.6785,0.6683,0.6733,0.6767,0.6992,0.6911,0.6884,0.7003,0.6981,0.6697,0.6944,0.7028],[1.8468,1.4475,1.1265,0.6911,0.4835,0.3905,0.3097,0.2763,0.3066,0.4217,0.6309,0.9966,1.5922,2.4866,3.4791,4.9693]]},"guess":{"less":[[0.8385,0.7395,0.7039,0.6731,0.6821,0.7307,0.8828,1.165,1.4601,1.8895,2.4531,3.1851,4.2836,5.5208,6.5684,8.1601],[1.8328,1.46,1.1595,0.8332,0.6991,0.6943,0.832,1.1052,1.3862,1.8094,2.3518,3.0712,4.141,5.3508,6.3825,7.9508]],"half":[[0.8385,0.7549,0.7557,0.8108,0.95,1.1206,1.3971,1.7987,2.2268,2.7463,3.4667,4.271,5.4839,6.8369,7.9166,9.5851],[1.8328,1.46,1.1725,0.8869,0.7468,0.7525,0.8906,1.2015,1.5458,2.0241,2.6558,3.4289,4.5857,5.8918,6.9604,8.6007]],"same":[[0.8385,0.7526,0.7383,0.7104,0.7272,0.7267,0.7186,0.7344,0.7448,0.7414,0.7273,0.7154,0.7317,0.7437,0.7198,0.734],[1.8328,1.46,1.1506,0.78,0.6774,0.6871,0.7853,1.0066,1.2199,1.5423,1.9228,2.4075,3.0928,3.8391,4.4854,5.4133]]}}, N = 1000, C = Math.sqrt(Math.PI / 2), CREEP = .01, JOLT = .3, WIDE = 8, END = 24, num = (k, d, a, b) => q.has(k) && isFinite(+q.get(k)) ? clamp(+q.get(k), a, b) : d, one = (k, d, L) => L.includes(q.get(k)) ? q.get(k) : d;
+  const state = { step: one('step', 'less', ['less', 'half', 'same']), moves: one('moves', 'none', ['none', 'stick', 'guess']), looks: Math.round(num('looks', 1000, 1, N)), stick: num('stick', 9.2, 1, 20), first: num('first', 7.6, 1, 20), seed: Math.round(num('seed', 11, 1, 1e6)), n: 0, going: false };
+  // ── the looks ──
+  function bell(seed) { let s = seed * 7919 % 2147483647 || 1; const u = () => (s = s * 48271 % 2147483647) / 2147483647; for (let i = 0; i < 8; i++) u(); return () => Math.sqrt(-2 * Math.log(u())) * Math.cos(2 * Math.PI * u()); }
+  const next = { less: s => s / (1 + s), half: s => s / 2, same: s => s };
+  function run(o = state) {
+    const r = bell(o.seed), G = [], S = [], L = [], X = [o.stick], T = [o.first], P = [0]; let x = o.stick, g = o.first, J = 0, s = o.step === 'less' ? 1 : .5;
+    for (let i = 0; i < N; i++) {
+      const e = r(), j = r(); if (o.moves === 'stick') x += CREEP; if (o.moves === 'guess') J += JOLT * j;
+      G.push(g); const y = x + e; S.push(y > g + J ? 1 : -1); L.push(y); if (o.step === 'less' || i) s = next[o.step](s); g += C * s * S[i]; X.push(x); T.push(g + J); P.push(J);
+
+    }
+    const steps = []; s = o.step === 'less' ? 1 : .5; for (let i = 0; i < N; i++) { if (o.step === 'less' || i) s = next[o.step](s); steps.push(s); }
+    return { G, S, L, X, T, P, steps, W: new Map() };
+  }
+  // the bell over its share, by the usual fractions of the error function (Abramowitz and Stegun 7.1.26), and by its tail far down
+  function mills(z) { if (z < -5) return -z - 1 / z + 2 / (z * z * z); const a = Math.abs(z) / Math.SQRT2, t = 1 / (1 + .3275911 * a), d = Math.exp(-z * z / 2), k = .5 * d * t * (.254829592 + t * (-.284496736 + t * (1.421413741 + t * (-1.453152027 + t * 1.061405429)))); return d / 2.5066282746 / (z < 0 ? k : 1 - k); }
+  // the whole list weighed after n looks: one peak, so Newton's steps find it
+  function weighed(R, n) {
+    if (!n) return R.G[0]; if (R.W.has(n)) return R.W.get(n); let m = R.G[Math.min(n, N - 1)];
+    for (let k = 0; k < 30; k++) { let d = -(m - R.G[0]) / WIDE ** 2, c = 1 / WIDE ** 2; for (let i = 0; i < n; i++) { const z = R.S[i] * (m - R.G[i]), h = mills(z); d += R.S[i] * h; c += h * (z + h); } const t = clamp(d / c, -2, 2); m += t; if (Math.abs(t) < 1e-8) break; }
+    m += R.P[n]; R.W.set(n, m); return m;
+  }
+  let R = run();
+  // ── drawn ──
+  const wide = el => Math.max(300, Math.min(832, el.clientWidth || 832)); let seen = null;
+  const mark = (x, y, up, on) => `<path d="M${f(x)},${f(y)}l-8,${up ? -14 : 14}h16z" fill="${on ? css('fg') : css('panel')}" stroke="${css('fg')}" stroke-width="2" stroke-linejoin="round"/>`;
+  function bench() {
+    const el = $('bench'), w = wide(el), n = state.n, H = 232, L = 16, X = v => L + v / END * (w - 2 * L), x = R.X[n], g = R.T[n], m = weighed(R, n), y = 62; el.setAttribute('viewBox', `0 0 ${w} ${H}`); seen = { L, w, X }; let s = '';
+    s += `<line x1="${L}" x2="${w - L}" y1="${y + 14}" y2="${y + 14}" stroke="${css('line')}" stroke-width="2"/>`; for (let i = 0; i <= END; i++) s += `<line x1="${f(X(i))}" x2="${f(X(i))}" y1="${y + 14}" y2="${y + (i % 6 ? 20 : 26)}" stroke="${css('line')}" stroke-width="1.5"/>`;
+    s += `<rect x="${L}" y="${y - 12}" width="${f(Math.max(0, X(Math.min(x, END + .3)) - L))}" height="22" rx="3" fill="${css('line')}" opacity="0.55"/>`;
+    for (let i = Math.max(0, n - 60); i < n; i++) s += `<circle cx="${f(clamp(X(R.L[i]), 4, w - 4))}" cy="${f(y - 9 + (i * 7 % 17))}" r="2" fill="${css('fg')}" opacity="${f(.12 + .5 * (i - n + 60) / 60)}"/>`;
+    s += mark(clamp(X(g), 8, w - 8), y - 16, true, true) + mark(clamp(X(m), 8, w - 8), y + 30, false, false);
+    if (n) { const d = R.S[n - 1], c = clamp(X(g), 26, w - 26); s += `<path d="M${f(c + d * 12)},${y - 38}h${d * 12}m${-d * 5},-5l${d * 5},5l${-d * 5},5" fill="none" stroke="${css('fg')}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>`; }
+    // about the stick's end, as large as the looks should let it be: the glass goes in as the root of their number
+    const u = C / Math.sqrt(Math.max(1, n)), gy = 134, gh = 90, half = 3.6 * u, G = v => w / 2 + (v - x) / half * (w / 2 - 8); let z = `<rect x="0" y="${gy}" width="${w}" height="${gh}" fill="${css('bg')}"/><rect x="0" y="${gy + 32}" width="${w / 2}" height="26" fill="${css('line')}" opacity="0.55"/>`;
+    s += `<path d="M${f(clamp(X(x - half), 2, w - 2))},${y + 30} L8,${gy} M${f(clamp(X(x + half), 2, w - 2))},${y + 30} L${w - 8},${gy}" stroke="${css('hair')}" stroke-width="1.5" fill="none"/>`;
+    const lev = Math.floor(Math.log10(half)); for (let k = lev + 1; k >= lev - 1; k--) { const d = Math.pow(10, k); if (d > 1) continue; const a = Math.ceil((x - half) / d), b = Math.floor((x + half) / d); if (b - a > 90) continue; for (let i = a; i <= b; i++) z += `<line x1="${f(G(i * d))}" x2="${f(G(i * d))}" y1="${gy + gh}" y2="${gy + gh - (k > lev ? 22 : k === lev ? 14 : 6)}" stroke="${css('line')}" stroke-width="${k >= lev ? 1.5 : 1}"/>`; }
+    z += `<line x1="${w / 2}" x2="${w / 2}" y1="${gy + 26}" y2="${gy + 64}" stroke="${css('fg')}" stroke-width="2"/>`;
+    const pg = G(g), pm = G(m), away = (p, yy) => { const d = p < 0 ? -1 : 1, c = d < 0 ? 18 : w - 18; return `<path d="M${c - d * 9},${yy - 6}l${d * 9},6l${-d * 9},6" fill="none" stroke="${css('over')}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`; };
+    z += `<rect x="${f(Math.min(clamp(pg, 0, w), w / 2))}" y="${gy + 32}" width="${f(Math.abs(clamp(pg, 0, w) - w / 2))}" height="12" fill="${css('over')}" opacity="0.75"/><rect x="${f(Math.min(clamp(pm, 0, w), w / 2))}" y="${gy + 46}" width="${f(Math.abs(clamp(pm, 0, w) - w / 2))}" height="12" fill="${css('over')}" opacity="0.4"/>`;
+    z += pg < 12 || pg > w - 12 ? away(pg, gy + 20) : mark(pg, gy + 30, true, true); z += pm < 12 || pm > w - 12 ? away(pm, gy + 70) : mark(pm, gy + 60, false, false);
+    el.innerHTML = `<defs><clipPath id="pane"><rect x="8" y="${gy}" width="${w - 16}" height="${gh}" rx="10"/></clipPath></defs>${s}<g clip-path="url(#pane)">${z}</g><rect x="8" y="${gy}" width="${w - 16}" height="${gh}" rx="10" fill="none" stroke="${css('line')}" stroke-width="1.5"/>`;
+  }
+  // the two numbers: the guess on its rule, and the last step, each mark ten times the last
+  function two() {
+    const n = state.n, X = v => 24 + clamp(v, 0, END) / END * 312, step = n ? R.steps[n - 1] * C : 0; let s = mark(180, 30, true, true).replace('M180', 'M180') + `<line x1="24" x2="336" y1="84" y2="84" stroke="${css('line')}" stroke-width="2"/>`;
+    for (let i = 0; i <= END; i += 2) s += `<line x1="${f(X(i))}" x2="${f(X(i))}" y1="84" y2="${i % 6 ? 90 : 96}" stroke="${css('line')}" stroke-width="1.5"/>`; s += `<line x1="${f(X(R.T[n] - R.P[n]))}" x2="${f(X(R.T[n] - R.P[n]))}" y1="58" y2="98" stroke="${css('fg')}" stroke-width="5" stroke-linecap="round"/>`;
+    const Y = v => 24 + clamp((Math.log10(Math.max(v, 1e-12)) + 4) / 5, 0, 1) * 312; for (let k = -4; k <= 1; k++) s += `<line x1="${f(Y(Math.pow(10, k)))}" x2="${f(Y(Math.pow(10, k)))}" y1="140" y2="184" stroke="${css('hair')}" stroke-width="1.5"/>`;
+    s += `<rect x="24" y="150" width="${f(Y(step) - 24)}" height="24" rx="3" fill="${css('fg')}"/><line x1="24" x2="24" y1="140" y2="184" stroke="${css('line')}" stroke-width="2"/>`; $('two').innerHTML = s;
+  }
+  // the list: every answer in turn, an arrow each way, forty to a row
+  function list() { const n = state.n; let a = '', b = ''; for (let i = 0; i < n; i++) { const x = 20 + i % 40 * 8, y = 34 + Math.floor(i / 40) * 6.4, r = R.S[i] > 0; if (r) a += `M${f(x + 1)},${f(y)}v5l5,-2.5z`; else b += `M${f(x + 6)},${f(y)}v5l-5,-2.5z`; } $('list').innerHTML = mark(180, 8, false, false) + `<path d="${a}" fill="${css('fg')}"/><path d="${b}" fill="${css('line')}"/>`; }
+  // how far off, against the looks, each mark ten times the last both ways: the mean run by each next step, the list's, and this run's
+  let plot = null;
+  function off() {
+    const el = $('off'), w = wide(el), H = 236, X = n => 18 + Math.log10(Math.max(1, n)) / 3 * (w - 36), Y = v => 16 + clamp((Math.log10(12) - Math.log10(Math.max(v, 1e-9))) / (Math.log10(12) - Math.log10(.012)), 0, 1) * 204, A = LAWS.at, M = LAWS[state.moves], line = v => 'M' + v.map((o, i) => f(X(A[i])) + ',' + f(Y(o))).join('L'); plot = { X, Y, w, H, M };
+    el.setAttribute('viewBox', `0 0 ${w} ${H}`); let s = ''; for (const v of [10, 1, .1]) s += `<line x1="18" x2="${w - 18}" y1="${f(Y(v))}" y2="${f(Y(v))}" stroke="${css('hair')}"/>`; for (const n of [1, 10, 100, 1000]) s += `<line x1="${f(X(n))}" x2="${f(X(n))}" y1="16" y2="220" stroke="${css('hair')}"/>`;
+    for (const k of ['less', 'half', 'same']) if (k !== state.step) s += `<path d="${line(M[k][0])}" fill="none" stroke="${css('line')}" stroke-width="1.6"/>`;
+    s += `<path d="${line(M[state.step][1])}" fill="none" stroke="${css('fg')}" stroke-width="6" opacity="0.22" stroke-linejoin="round"/><path d="${line(M[state.step][0])}" fill="none" stroke="${css('fg')}" stroke-width="2.6" stroke-linejoin="round"/>`;
+    for (const n of A) if (n <= state.n) { const a = Math.abs(R.T[n] - R.X[n]), b = Math.abs(weighed(R, n) - R.X[n]); s += `<circle cx="${f(X(n))}" cy="${f(Y(b))}" r="4" fill="${css('panel')}" stroke="${css('fg')}" stroke-width="1.8"/><circle cx="${f(X(n))}" cy="${f(Y(a))}" r="3.6" fill="${css('fg')}"/>`; }
+    el.innerHTML = s;
+  }
+  function draw() { bench(); two(); list(); off(); for (const [id, v] of [['segS', state.step], ['segM', state.moves], ['segN', String(state.looks)]]) for (const b of $(id).children) if (b.dataset.v) b.setAttribute('aria-pressed', b.dataset.v === v); }
+  // ── running: slowly at first, then by hundreds ──
+  let raf = 0, was = 0, part = 0;
+  function tick(t) { raf = 0; if (!state.going) return; const dt = clamp(t - was, 0, 100) / 1000; was = Math.max(was, t); part += dt * (3 + state.n * .9); const k = Math.floor(part); part -= k; if (k) { state.n = Math.min(state.looks, state.n + k); if (state.n >= state.looks) state.going = false; draw(); } if (state.going) go(); }
+  const go = () => { if (!raf) raf = requestAnimationFrame(tick); };
+  function play(on = true) { R = run(); if (on && !calm) { state.n = 0; part = 0; state.going = true; was = performance.now(); go(); } else { state.going = false; state.n = state.looks; } draw(); }
+  $('segS').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { state.step = b.dataset.v; play(); } }); $('segM').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { state.moves = b.dataset.v; play(); } });
+  $('segN').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; if (!b.dataset.v) { state.seed++; play(); return; } state.looks = +b.dataset.v; if (state.looks <= state.n) { state.n = state.looks; state.going = false; draw(); } else if (calm) play(); else { state.going = true; was = performance.now(); go(); draw(); } });
+  // the stick's end, or the first guess, by hand; the looks begin again when it is let go
+  let grab = null; const B = $('bench'), at = e => { const b = B.getBoundingClientRect(); return { v: ((e.clientX - b.left) / b.width * seen.w - seen.L) / (seen.w - 2 * seen.L) * END, y: (e.clientY - b.top) / b.width * seen.w }; };
+  const still = () => { state.going = false; state.n = 0; R = run(); draw(); };
+  B.addEventListener('pointerdown', e => { const p = at(e); if (p.y > 118) return; const n = state.n, up = p.y < 48; grab = { id: e.pointerId, k: up ? 'first' : 'stick', d: 0 }; const own = up ? R.T[n] : R.X[n]; if (Math.abs(own - p.v) < 1.6) grab.d = own - p.v; state[grab.k] = clamp(p.v + grab.d, 1, 20); try { B.setPointerCapture(e.pointerId); } catch (_) {} still(); e.preventDefault(); });
+  B.addEventListener('pointermove', e => { if (grab && e.pointerId === grab.id) { state[grab.k] = clamp(at(e).v + grab.d, 1, 20); still(); } }); for (const n of ['pointerup', 'pointercancel']) B.addEventListener(n, () => { if (grab) { grab = null; play(); } });
+  B.addEventListener('keydown', e => { const d = { ArrowRight: ['stick', .5], ArrowLeft: ['stick', -.5], ArrowUp: ['first', .5], ArrowDown: ['first', -.5] }[e.key]; if (!d) return; e.preventDefault(); state[d[0]] = clamp(state[d[0]] + d[1], 1, 20); play(false); });
+  $('off').addEventListener('click', e => { const b = $('off').getBoundingClientRect(), x = (e.clientX - b.left) / b.width * plot.w, y = (e.clientY - b.top) / b.height * plot.H; let i = 0; LAWS.at.forEach((n, k) => { if (Math.abs(plot.X(n) - x) < Math.abs(plot.X(LAWS.at[i]) - x)) i = k; }); let m = 1e9; for (const k of ['less', 'half', 'same']) { const d = Math.abs(plot.Y(plot.M[k][0][i]) - y); if (d < m) { m = d; state.step = k; } } state.looks = LAWS.at[i]; play(false); });
+  $('off').addEventListener('keydown', e => { const K = ['less', 'half', 'same'], A = LAWS.at, k = e.key; if (k === 'ArrowUp' || k === 'ArrowDown') state.step = K[clamp(K.indexOf(state.step) + (k === 'ArrowUp' ? 1 : -1), 0, 2)]; else if (k === 'ArrowLeft' || k === 'ArrowRight') { let i = A.findIndex(n => n >= state.looks); if (i < 0) i = A.length - 1; state.looks = A[clamp(i + (k === 'ArrowRight' ? 1 : -1), 0, A.length - 1)]; } else return; e.preventDefault(); play(false); });
+  let W0 = innerWidth; addEventListener('resize', () => { if (innerWidth !== W0) { W0 = innerWidth; draw(); } });
+  window.__guess = { state, laws: LAWS, run, weighed, draw, play, get R() { return R; } }; play(q.get('go') !== '0');
+})();
+</script>
+</body>
+</html>

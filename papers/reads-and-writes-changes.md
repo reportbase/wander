@@ -2336,6 +2336,12 @@ share of the read's places that lie in it, as K grows. §2 gains "The weight is 
 weight" is "One clause for the weight". §1, §2, §3 and §5 follow, and four things stand beside the one sentence where
 there were five. C2.52 is new; C0.4, C2.33 and C2.50 are changed.*
 
+*27 December 2026, the same day: `running-guess.html` for §15a's "A body that grows", C5.83 (Tom, asked whether to build
+a page about keeping one running guess in place of the whole list: "yes, build the guess page"). §15a gains a paragraph
+that sets the two numbers and the whole list side by side on the same looks, with two other next steps, and one limit:
+from eight knocks off the list is much the closer after a thousand looks. C5.83 says so now and has one more check,
+`runs/growing-body/guess.py`. No ruling is made and no premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

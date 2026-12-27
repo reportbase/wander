@@ -159,6 +159,19 @@ mean of the squares and in the middling run. Running away is of the mean, and th
 `?p=` 0 to 1 or `blur`, `?wide=1` or `0.5`, `?line=one`, `quarter` or `against`, `?thing=still`, `?go=0`.
 `window.__door`. No text on it.
 
+*`running-guess.html`, a running guess (27 Dec 2026, Tom, asked whether to build a page about keeping one running guess
+in place of the whole list: "yes, build the guess page").* `plans/claim-demos.md`, section 38; §15a's "A body that
+grows" (C5.83, R1899). A stick along a rule; each look at its end is jolted by a bell of one unit and tells only whether
+it is longer or shorter than the guess. The guess (dark mark) goes on by a step, the first push 1.25 of a jolt, a step
+of s followed by s/(1 + s), by half, or by the same. The whole list of the answers is weighed beside it (open mark): the
+likeliest length, with a bell eight jolts wide about the first guess, by Newton's steps. Under the rule a glass that
+goes in as the root of the looks; then all that is kept each way, two numbers or up to a thousand arrows; then how far
+off against the looks, each line ten times the last both ways, the mean lines from the check's `--json` and this run's
+dots. What moves: nothing, the stick (0.01 of a jolt longer at each look), or the guess (jolted by 0.3 at each look,
+unseen). `?step=` less, half, same; `?moves=` none, stick, guess; `?looks=` 1 to 1000; `?stick=`, `?first=` 1 to 20;
+`?seed=`; `?go=0`. `window.__guess` (`state`, `laws`, `run`, `weighed`, `draw`, `play`, `R`). Its check is
+`runs/growing-body/guess.py`. No text on it.
+
 *`train-stops.html`, a train and its stops (27 Dec 2026, Tom, asked whether to build a page about a train that only
 needs a clock when it stops: "yes, build the train page").* `plans/claim-demos.md`, section 37; §5's "What a beat is
 for" (C5.60). A train on a line of nine stations, home a mark on the line and a flag one place either side of it; a read
