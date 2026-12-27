@@ -10644,6 +10644,21 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1894** (27 Dec 2026; Tom: "Seems to me that a relation space is uniform, no preferred place on it. Shv gives it a
+  preferred place, the nexus. In dhv, the nexus is nothing special", then "Add it to the paper", then "Record the ruling
+  on the nexus"). **The relation space is uniform, with no place preferred. The single vantage gives it a preferred
+  place, home, the way it faces, and the nexus comes with home, half way to what lies across. So every place is the
+  nexus of some home, and none is the nexus by itself. To the dual vantage, which holds the whole and has no home, the
+  nexus is nothing special. Stuff that sets a apart from b itself, as a swing or a beam's two weights do, marks a nexus
+  to either vantage.** Tom's are the three statements; Claude added, and the paper had before the ruling, that home is
+  the first preferred place and that some stuff marks a nexus by itself. No place preferred is R1824's result. Home at h
+  has its nexus at (h + 1)/(1 − h), so home at ⅓ has it at 2, and a nexus at n belongs to home at (n − 1)/(n + 1). The
+  dual vantage's whole, turned about its centre, is as it was and has no turn to declare (R1786), so it has nothing to
+  be half way from; axes drawn on it are names. Uniform is said of places as homes, and not of how the weight lies along
+  the chord or a line: the Cauchy's crowding near home is the vantage's. Refines R1765, whose nexus found "with no
+  choice made" is a pair's whose a and b are already apart; R1889 and R1880 stand, with the density greatest at home,
+  and so does R1888, a pair's nexus being the same under every configuration. A reading, not searched; the pieces are
+  classical. No premise moves. No new number (R1698).
 - **R1893** (27 Dec 2026; Tom, of the wording offered: "Repair and record both"). **Sharpness is a limit. It is wanted
   only where every read of a thing that holds still is to leave all its bits, and by the handover. An answer that
   leans tells such a thing without end as well, more slowly.** Changes a clause of R1848, which had it wanted "only of
@@ -15808,6 +15823,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   leaves home where it is (R1746, R1874). C1.1, C1.5, C1.6, C1.7, C1.11, C5a.2, C5a.3, C5a.8 and C5a.9 changed, C5a.10
   new; both rules files, with R1654's, R1692's, R1752's, R1753's, R1755's, R1756's, R1758's, R1759's and R1768's rules
   put right; essay 43. No premise moves.
+- **R1894 recorded** (27 Dec 2026; Tom: "Record the ruling on the nexus"). What the nexus is to each vantage, from the
+  passage put into *Reads and Writes* §6 the same day, "The nexus, to each vantage". C6.10 carries it; both rules files.
+  The same day §1 had a slope and a swing set side by side (C1.12), which is where it came from: the swing names its own
+  a and b, and a page does not. No premise moves.
 - **R1893 recorded, and the Opening and the claims page read cold** (27 Dec 2026; Tom: "yes, read the Opening and the
   claims page cold"; of the 105 repairs and the wording drafted: "Repair and record both"). The first page and the
   Opening of *Reads and Writes*, and the claims page's head and 348 rows, read by four readers apart, three of them
