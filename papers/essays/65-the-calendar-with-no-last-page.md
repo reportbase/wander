@@ -122,7 +122,8 @@ the 21st. The dial has no opinion about it. It took me to the place I named, and
 
 - *What keeps the place.* A hand does, here as on the slider. What keeps one place of the K, act after act, where there
   is no hand is open in general (R1835). For a thing that holds still one case is known, a stiff layer of rock that breaks
-  at its middle again and again (R1849); for a thing that moves none has been found.
+  at its middle again and again (R1849). For a thing that moves nothing has been found that does all of the write's rule
+  (R1895).
 - *That time is this way.* The dial is a way to find a date. It says nothing of what time is. That now stands at the top
   was the page's choice, and any other moment would have served.
 - *That it is new.* Codes that spend their first bits on how large a thing is are old, and so are rulers that crowd what
