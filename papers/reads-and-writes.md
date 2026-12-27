@@ -116,10 +116,10 @@ below are that step, and are argued. The rest is exact or classical once that st
 1. *A thing.* Something in the world stands at a place on the read, and at each read one place of the K is kept, the one
    it is in, for certain or only more often than any other.
 2. *A next read.* For the next read home goes to the middle of that place, the one point in it that stands to its two
-   ends alike (§5, "What the next read is"). Each of the K is two places, one across from the other, and home goes to
-   the one of the two the thing is in. So the write keeps the bit that tells them apart, which the page's counts leave
-   out. So there is a cycle. The first read's home and K are any (R1903). The step home takes is its own, and not one
-   of the K. Home stays there until the next read. That is put in too, and it favours a thing that holds still.
+   ends alike (§5, "What the next read is"). So there is a cycle. Each of the K is two places, one across from the
+   other, and home goes to the one of the two the thing is in. So the write keeps the bit that tells them apart, which
+   the page's counts leave out. The first read's home and K are any (R1903). The step home takes is its own, and not
+   one of the K. Home stays there until the next read. That is put in too, and it favours a thing that holds still.
    Nothing in relation space sets which line the next read is taken along (R1783), and the write holds on any (§10;
    R1910). The numbers here are for the same line. With a third possible, the line has to turn for home to come near a
    thing that is off it.
