@@ -2033,6 +2033,10 @@ is as it was.*
 passage had it belong to every read, which holds no distance. The stars' two slopes have their errors, and the giants'
 range is not complete. No claim, premise or limit is moved.*
 
+*27 December 2026, and after that: `nexus-home.html` shows §2's "A read whose home is the nexus" (Tom, asked whether to
+build a page that shows the same read from a and from the nexus: "yes"; `plans/claim-demos.md`, section 24). The passage
+and the list of pages name it. No claim changed and no premise moves.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

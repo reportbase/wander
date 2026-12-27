@@ -672,7 +672,8 @@ home, a cycle at K = 2 has home at the old nexus every time (§5, "The same on b
 like things joined, each pulling the other alike, have two shapes that they keep as they go, together and against each
 other. Those are the nexus and its mirror, as they have to be where changing the names changes nothing (classical, the
 axes of a symmetric form). It is not said that any read takes home there, nor that it is the better home. Exact
-(`runs/nexus-facts/check.py`, section 10; `plans/nexus-facts.md`). The reading was not found on one short web search.
+(`runs/nexus-facts/check.py`, section 10; `plans/nexus-facts.md`). `nexus-home.html` shows the same two things read from
+a and from the nexus. The reading was not found on one short web search.
 
 **Four ways two parts fill a whole.** The chord, a + b = 1, is how two parts stand end to end, and it is the relation
 space's own frame. Three other forms are set by other ways of standing: the arc, a² + b² = 1, for one thing's two legs
@@ -7079,8 +7080,9 @@ assessments plainly, and they change with the evidence (R1203). What has changed
 
 Pages that show what the paper says, with no text of their own: *A relation space* (`relation-space.html`), *K, the
 capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-chord.html`), for §1 to §3 and §6;
-`apex.html` for §1, `members.html` and `places-for-three.html` for §2; `compare.html` and `tipping.html` for §4 and §5a;
-`join.html`, `sieve.html` and `reels.html` for §5; `any-centre.html` for §3; `plank.html` and `plate.html` for §5a.
+`apex.html` for §1, `members.html`, `nexus-home.html` and `places-for-three.html` for §2; `compare.html` and
+`tipping.html` for §4 and §5a; `join.html`, `sieve.html` and `reels.html` for §5; `any-centre.html` for §3; `plank.html`
+and `plate.html` for §5a.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and

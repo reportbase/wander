@@ -47,6 +47,7 @@ concepts of the papers."):
 | A spin's many rings (§13, R1839) | `many-rings.html` | yes: the phase let go |
 | Why some primes have a prime ratio and others none (§15b, R1776) | `prime-turn.html` | yes: a prime with no quarter turn. Turned half way, all come back |
 | What no read can tell of its facings (§2, R1807) | `count-facings.html` | yes: only the last read kept; a small K |
+| A read whose home is the nexus (§2, C2.43) | `nexus-home.html` | yes: which way round not given, and the read from the nexus no longer tells which is the more |
 | K is a read's, and not three members' at once (§2, C2.41) | `places-for-three.html` | yes: K past 2, where a pair's places are still alike and the three's are not. That it breaks there is the claim |
 | The straight line's stretch is there at every K (§3, "The stretch tells K") | `swing.html`, its single vantage | yes, seemingly: the view moved in, a small piece of the line held |
 | Four edges tell K, and the last is joined to the first at any count (§3, "Joined at any count") | `four-edges.html` | yes: steps even, or doubling; an edge moved by hand; the last only called next to the first |
@@ -552,3 +553,21 @@ page is unchanged; its descriptions say so.
 **What it does not show.** That anything moves in how three members stand: the turning only tries whether two places are alike. That a read tells three at once: each read here has one pair, and the cut is the reads kept together. Any reason there are three.
 
 **Checked.** The page's own places against `runs/k-for-three/check.txt`: 4, 24, 76, 120, 244, 312 and 600 at K = 1 to 6 and 8, their weights adding to the whole within a part in 10⁹, largest over smallest as there. K = 7, which that output leaves out, was worked with the same script's own cutting: 127 in the triangle and 3,499.6. Every place turned on to every other: at K = 1 and 2, for the leaning at K = 1 to 8 and for all nine counts none misses, by 8 parts in 10⁸ at the most. From K = 3 to 8, one place turned on to each in turn lands on 24 and misses all the rest. Pressing and dragging, the keys, every button, touch, reduced motion, light and dark, and windows of 390 and 320, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 24. Home at the nexus (`nexus-home.html`)
+
+27 December. Tom, asked whether to build a page that shows the same read from a and from the nexus: "yes". The passage is §2's "A read whose home is the nexus" (C2.43), from `plans/nexus-facts.md`.
+
+**What it shows.** One pair and two reads of it. A coat hanger hangs from a peg with a ball on one end and a box on the other. One read has its home at a and the other at the nexus. Both are on one ring, the whole of how two can stand, which is the same for both and never moves. Below, each is laid straight with its own home in the middle, and at its end is what it tells: which is the more, and whether both weigh or one lifts.
+
+**The names go by the hand.** a is what hangs at your left with the hanger level. Go round behind the hanger and the ball, which was a, is b. The read from a has its home on the other thing now, so its place is counted from the other end, K − 1 − j for j, on the same side. The read from the nexus keeps its home and its place, and only its side is the other one. So one move shows both halves of the passage: what the names do to each read, and the beam seen from behind.
+
+**What is taken away.** Which way round a read runs. Each then keeps a place and not its side. The one from a still tells which is the more, and loses whether both weigh. The one from the nexus still tells whether both weigh, and loses which is the more: the hanger's other look is drawn dashed, and the two cannot be told apart. At an even K the two reads together still leave one place of the 2K.
+
+**Every K.** From 2 to 9, both reads on one line, with level in gold down through them. At an even K the two are cut alike and level is an edge of both. At an odd K they are half a place apart, and level is inside the middle place of the read from a.
+
+**What is put in.** That the hanger's arms stand square to each other. Its slope is then the difference over the total, b sin(45° − f) = a sin(45° + f) being tan f = (b − a)/(a + b), whatever the two weigh. The hanger's own weight is left out. That the lesser of two unlike in sign is the one that lifts: (a, b) and (−a, −b) are one ratio, so the page draws the one of the two that does not turn the hanger over.
+
+**What it does not show.** That a read ever takes home at the nexus, or that a home there is better. That anything in the relation space moves: what moves is the two things and the one who looks. That a hanger is a reason for either home: it is the play's.
+
+**Checked.** The page's own places against section 10 of `runs/nexus-facts/check.txt`: with neither side given the two reads leave 4 answers for 4 places at K = 2, 8 for 8, 12 for 12 and 16 for 16 at K = 4, 6 and 8, and 8 for 12, 16 for 20 and 24 for 28 at K = 3, 5 and 7. Over every two whole numbers from −9 to 9 but nought and two of a size, at K from 2 to 9, 4,608 reads that lie on no edge: nothing told that is not so, at an even K both answers told by both reads, and looking from behind changes each read as said above with no miss. The hanger is in balance to rounding at every degree. Every button, dragging on the hanger, the ring and the two reads, the keys, a tap on a phone's screen, reduced motion, light and dark, and windows of 390 and 320, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
