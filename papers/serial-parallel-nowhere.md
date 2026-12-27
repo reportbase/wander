@@ -10355,8 +10355,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1776** (23 Dec 2026; Tom: "work on why 3, 7, 11 have no share"; then, of the wording Claude offered, "yes"). The
   wording: "3, 7, 11, … have no share because their ring of turnings holds no quarter turn: its p − 1 turnings run in one cycle, which halves but does not quarter when p − 1 is twice an odd number. Where there is a quarter turn, the prime share is it, taken at its own prime, and read from the other end it is the quarter turn the other way round. This is classical (Euler; Gauss; Hermite and Serret 1848); the reading is the series'." Share ⇔ quarter turn ⇔ 4 | p − 1 for all 9,591 odd primes below 10⁵; the prime share at its
   prime squares to −1, the other end is −x; Euclid on (p, x) gives the share back; relating leaves two shares in place
-  at 4k + 1, none at 4k + 3; a thumb splits the same primes. Classical, not searched. Refines R1775, R1770, R1761. No
-  new number (R1698).
+  at 4k + 1, none at 4k + 3; a thumb splits the same primes (one that is a fraction; R1891). Classical, not searched.
+  Refines R1775, R1770, R1761. No new number (R1698).
 - **R1777** (23 Dec 2026; Tom: "work on why the quarter turn is the horizon"; then, of the wording Claude offered,
   "yes"). The wording: "The quarter turn at a prime is the horizon. Relating has one quarter turn, the horizon, and a prime's ring is relating with that prime's relation counted as nothing; the horizon is carried along and lands on the prime share, or, counted at the mirror, on the quarter turn the other way round. At 3, 7, 11 no relation short of p counts as nothing, so the horizon lands only on the ring of p² places, which stays whole. On shares the horizon is a half turn; the quarter turn needs the sense a relation carries. This is classical (Gauss 1832; Dedekind); the reading is the series'." Only ±horizon among the relations of length 1 square to home turned round; the map
   c + di ↦ c + d·x at p keeps products and sums and sends the horizon to the prime share (609 primes 4k + 1 below
@@ -10644,6 +10644,25 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1892** (27 Dec 2026; Tom: "yes", of the same question). **A prime ratio is one relation that is not two composed,
+  nothing being taken out of what the two give. Beside home and the horizon, which are turns themselves, the nexus is
+  the one relation that is its own mirror up to a turn.** The first is R1775's wording and the second R1781's and
+  R1785's, each with the condition it was used under and did not say. 1/3 related with 1/7 is the ratio 1/2, the prime
+  ratio of 5; the relation the two give is (20, 10), which is (2, 1) only when the 10 both share is taken out. The run
+  behind R1775 asked whether one relation divides another, which leaves nothing to take out. Home is its own mirror,
+  and the horizon's mirror is the horizon turned half way round, and both are turns, which bring themselves home; that
+  is why the four exact points are what they are. The paper also had "mirror" for (b, a) in one passage and (a, −b) in
+  the next: the first is the relation with its names exchanged. No result moves. Classical. No premise moves. No new
+  number (R1698).
+- **R1891** (27 Dec 2026; Tom: "yes", asked whether to make the 68 repairs to Part III and to record both wordings
+  drafted with them). **A thumb that is a fraction splits the same primes as the thumb 1, those 4k + 1, apart from any
+  that divide it. A thumb whose square is not the square of a fraction splits others: √3 splits 7, 13 and 19, and not
+  5 or 17.** R1776 had it that a thumb of t splits the same primes, and its run tried t = 2, 3 and 5. For any fraction
+  it is so, since t² is then a square at every prime that does not divide it. For √3 it is not: some a² + 3 is a
+  multiple of p for 7, 13, 19, 31, 37, 43, 61, 67, 73, 79 and 97 below 100, and for no other but 2 and 3. So the
+  thumb's square class decides which primes split, as it decides how many exact points there are (R1787). What R1776
+  says of 3, 7, 11 is said of the thumb 1 and stands. Classical (quadratic residues), not searched. No premise moves.
+  No new number (R1698).
 - **R1890** (27 Dec 2026; Tom: "yes", of the same question). **Each link is told by the read that ends on it. Walked
   back, the pair is turned over, z to 1/z. As one slope it changes sign, s to −s, and it is 1/s only where a and b
   change names.** R1387 had every link "told by s and 1/s", and R1389 carried it into *Reads and Writes* §9 as "s from
@@ -15780,13 +15799,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   leaves home where it is (R1746, R1874). C1.1, C1.5, C1.6, C1.7, C1.11, C5a.2, C5a.3, C5a.8 and C5a.9 changed, C5a.10
   new; both rules files, with R1654's, R1692's, R1752's, R1753's, R1755's, R1756's, R1758's, R1759's and R1768's rules
   put right; essay 43. No premise moves.
-- **Part III read cold** (27 Dec 2026; Tom: "yes, read Part III cold"). §12 to the Closing of *Reads and Writes* read
-  by three readers apart, two of them new to it, each point then checked: `plans/part-3-cold.md`,
-  `runs/part-3-cold/check.py`. Sixty-eight repairs, not made yet, and two wordings for Tom, on R1776's thumb (true of
-  a fraction, not of √3) and on R1775's, R1781's and R1785's. Most of what is wrong is a result without its condition
-  or a kill untold: ACT's 4.807·N is one layout's, LDL's mass needs a delay counted, the 17 reads are 18, the primes'
-  edges come back only at some places, and KNV, listed as a win for the read, was a kill. No new ruling yet; the paper
-  is unchanged.
+- **R1891 and R1892 recorded, and Part III read cold** (27 Dec 2026; Tom: "yes, read Part III cold"; of the 68 repairs
+  and the two wordings, "yes"). §12 to the Closing of *Reads and Writes* read by three readers apart, two of them new
+  to it, each point then checked: `plans/part-3-cold.md`, `runs/part-3-cold/check.py`. Most of what was wrong was a
+  result without its condition, or a kill untold: ACT's 4.807·N is one layout's, LDL's mass needs a delay counted, the
+  17 reads are 18, the primes' edges come back only at some places, and KNV, listed as a win for the read, was none.
+  Eleven claim rows changed, none new; essay 53, the physics paper's §9 and §13.5, and three stock-takes. No premise
+  moves.
 - **R1889 and R1890 recorded, and Part II read cold** (27 Dec 2026; Tom: "yes, read Part II cold"; of the 44 repairs
   and the two wordings, "yes"). §7 to §11 of *Reads and Writes* read by two readers apart, each point then checked:
   `plans/part-2-cold.md`, `runs/part-2-cold/check.py`. Most of what was wrong was a result joined to the wrong thing,

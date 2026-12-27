@@ -2159,19 +2159,20 @@ its ratio showed the map's numbers with no map under it, because its paint, two 
 that way. A reproduction in its pieces; the sort is what was tested, with nothing fitted in B1 and z named a year
 ahead in B2. Like KDT, it sorts paints, not the stage (R1695; `plans/stage-audit.md`).
 
-**Which fair weight (FWD).** Every weight fair to the facings puts the median at the corner and leaves no mean, so the
-corner and the ±1 quartiles above do not say which weight the direction carries (SPN §14, "Burdens of proof", item 3).
-The quartiles of |s| do: the turn's are tan(π/8) = 0.41421 and tan(3π/8) = 2.41421, the sum share ds/(1 + s)²'s are 1/3
-and 3, the line's 1/2 and 2. On two further segments (GPS 1245000000 and 1258000000, predictions committed before the
-fetch), the quartiles of |L1/H1| were 0.41366, 2.41393 and 0.41186, 2.41731: the turn's to within 0.6%, and 17% to 24%
-from the other two. From the same samples, the ratio of two totals, P = (H₁² + H₂²)/(L₁² + L₂²) over disjoint pairs, a
-split rather than a direction, carries the sum share instead: quartiles 0.33370, 3.00487 and 0.33212, 3.05012. Per
-ln s (R1597) both laws are flat at the corner (gradient under 0.013 of the height), and their curvature there tells
-them apart: −0.486 and −0.466 against the turn's −½, −0.243 and −0.236 against the sum share's −¼, with heights 1/π
-and ¼ to 0.6% and 1.2%. So on one instrument the weight follows what is read: a ratio of two channels the turn's,
-a split of two totals the sum share's. The choice stays a choice in the geometry; on data what the reading decides is how the paint falls, never the stage's weight (R1695). A
-normal-noise analysis predicts the same numbers (`plans/fwd-plan.md`, runs 1–2). Per ln s the bins are chosen here; no
-open instrument binned natively in ln s on a fair ratio was found.
+**Which fair weight (FWD).** Every weight the exchange leaves alone has its median at the corner, and any of them with a
+density at home has no mean, so the corner and the ±1 quartiles above do not say which weight the direction carries (SPN
+§14, "Burdens of proof", item 3). The quartiles of |s| do: the turn's are tan(π/8) = 0.41421 and tan(3π/8) = 2.41421,
+the sum share ds/(1 + s)²'s are 1/3 and 3, the line's 1/2 and 2. On two further segments (GPS 1245000000 and 1258000000,
+predictions committed before the fetch), the quartiles of |L1/H1| were 0.41366, 2.41393 and 0.41186, 2.41731: the turn's
+to within 0.6%, and 17% to 24% from the other two. From the same samples, the ratio of two totals, P = (H₁² + H₂²)/(L₁²
++ L₂²) over disjoint pairs, a split rather than a direction, carries the sum share instead: quartiles 0.33370, 3.00487
+and 0.33212, 3.05012. Per ln s (R1597) both laws are flat at the corner (gradient under 0.013 of the height), and their
+curvature there tells them apart: −0.486 and −0.466 against the turn's −½, −0.243 and −0.236 against the sum share's −¼,
+with heights 1/π and ¼ to 0.6% and 1.2%. So on one instrument the weight follows what is read: a ratio of two channels
+the turn's, a split of two totals the sum share's. The choice stays a choice in the geometry; on data what the reading
+decides is how the paint falls, never the stage's weight (R1695). A normal-noise analysis predicts the same numbers
+(`plans/fwd-plan.md`, runs 1–2). Per ln s the bins are chosen here; no open instrument binned natively in ln s on a fair
+ratio was found.
 
 FWD cannot say whether the direction carries the turn because its two parts are normal or because the pair is
 isotropic: a normal pair is both. ISO (`plans/iso-plan.md`) put the question to a pair isotropic in expectation but not
@@ -2716,7 +2717,7 @@ fitted. For each: the result the DHV already has, the SHV's route to it, what wa
 | --- | --- | --- | --- | --- |
 | FWD (§9) | the ratio of two independent normals is Cauchy; of two χ²₂ totals, F(2, 2) | not a direction: two buckets (R1692), whose paint, two centred normals of equal spread, falls as the even turn's numbers do, quartiles tan(π/8), tan(3π/8) and curvature −½ per ln s; a split of two totals gives the sum share's, 1/3, 3 and −¼ | LIGO, two segments: \|L1/H1\| quartiles within 0.6% of the turn's, curvature −0.486 and −0.466; P within 1.7% of the sum share's, −0.243 and −0.236 | none |
 | ISO (§9) | Maxwell's theorem: an isotropic pair with independent parts is normal; and any scale mixture of elliptically symmetric vectors has Cauchy component ratios (Arnold and Brockett 1992) | the turn needs only a pair even over the facings, normal or not | KiDS-450, five patches, about three million galaxies: quartiles within 0.6% of the turn's, curvature −0.50 to −0.53; the shuffle, keeping each part and making them independent, moves 4.0–5.8% toward the sum share | e₁ far from normal (it is within 0.014); SDSS's premise (its angles are not uniform) |
-| GSC (§9) | an even sky's gnomonic slopes are the bivariate Cauchy; star counts rise toward the Galactic plane (Bahcall and Soneira 1980) | the flashlight's share, 1/3 in the near square, is what any sky gives averaged over even foci and turns, by construction; one focus shows the paint | Gaia DR3, 168,766 stars to G 8.95, 4,000 foci: pooled shares within 0.42% of the stage's; per focus 54 times the even sky's spread; near disc 0.366 at \|b\| < 10°, 0.180 beyond 60° | none |
+| GSC (§9) | an even sky's gnomonic slopes are the bivariate Cauchy; star counts rise toward the Galactic plane (Bahcall and Soneira 1980) | the flashlight's share, 1/3 in the near square, is what any sky gives averaged over even foci and turns, by construction; one focus shows the paint | Gaia DR3, 168,766 stars to G 8.95, 4,000 foci: pooled shares within 0.23% of the stage's and the quartiles within 0.42%; per focus 54 times the even sky's spread; near disc 0.366 at \|b\| < 10°, 0.180 beyond 60° | none |
 | VGT (§12.2) | collisional broadening is Lorentzian and linear in pressure; the Voigt lays a Doppler Gaussian over it; Dicke narrowing | the stage is the one fair weight closed under adding scales, so independent fadings stack linearly in width | CO₂ (CRDS, five lines, three temperatures) and CO (FTS, six lines): Lorentzian widths linear through the origin (1.2%; 3.5% with a narrowing term); the Gaussian the thermal Doppler width to 0.4% at 0.2 mbar; CH₄ (FTS, 296 and 198 K): the width within 0.75% of thermal on eight lines and going as √T within 0.7% | the Doppler layer kept apart at 50–100 Torr; at 30 mbar of air with the layer held fixed |
 | GRH (§12.2) | upward continuation by Poisson's integral, a harmonic field's boundary value problem | the kernel Δz dA/(2π r³) is dΩ/2π: the even weight over the hemisphere of directions below the flight point, the stage laid on a plane at the heights' difference | NGS surface gravity to GRAV-D's flight (5.2–7.9 km): 8.1 mGal plain, 4.6 mGal with model and terrain removed and restored, correlation 0.994; Δz beats 0.5 Δz and 2 Δz, the Cauchy beats a Gaussian of the same half-width | the accuracy bounds, 6 and 4 mGal |
 
@@ -3752,19 +3753,20 @@ it and found nothing outside it. The read does better, at a measured size, in th
 
 | Condition | Why the read holds | Measured |
 | --- | --- | --- |
-| The carried route declares what it cannot check (a prior, every quoted σ) | the read declares less, no prior (SPX, GCP) and no σ (HMD, KNV, CCV), so a wrong one cannot move it; what it still assumes is the parallax's error law, or that the values are exchangeable; it has no total to complete (R1607) | SPX; GCP: the read's interval 66.6–69.3% at every fractional error above 0.5 in 32 globular clusters, the prior's 6.7% past f = 5; HMD; KNV's intervals; CCV: 0.848 against 0.751 nominal, the weighted mean 0.370, Birge-scaled 0.478 |
-| The sample is contaminated (field stars, stray entries, foreground) | the median and the votes have bounded influence, the mean none | CPV: 0.74° at a tenth of field stars against least squares' 17.65°; HMD; DSV: the quartiles 7–10% off with a tenth foreground, the likelihood 66–73%; EXM: beyond 3σ the median nearer in 14 of 20 |
+| The carried route declares what it cannot check (a prior, every quoted σ) | the read declares less, no prior (SPX, GCP) and no σ (HMD, CCV), so a wrong one cannot move it; what it still assumes is the parallax's error law, or that the values are exchangeable; it has no total to complete (R1607) | SPX; GCP: the read's interval 66.6–69.3% at every fractional error above 0.5 in 32 globular clusters, the prior's 6.7% past f = 5; HMD; CCV: 0.848 against 0.751 nominal, the weighted mean 0.370, Birge-scaled 0.478 |
+| The sample is contaminated (field stars, stray entries, foreground) | the median and the votes have bounded influence, the mean none | CPV: 0.74° at a tenth of field stars against least squares' 17.65°; HMD; DSV: the quartiles 7–10% off on the two dwarfs with about a tenth foreground, the likelihood 66–73%, and the likelihood nearer on the two with 2 and 3 in a hundred; EXM: beyond 3σ the median nearer in 14 of 20, which does not clear chance (0.058) |
 | The arithmetic is the question | a read's operations close without π or a transcendental call, and the bit cycle without a root (R1602) | CBU, HPX (3 to 4 bits deeper in float64); DRN, PSV, VSK (no call a step); the dial in six rings, every slot exact in integers (GPD, EIS, CLS, RQF, CUB, TRC) |
 
-Where the errors are honest, the sample clean and the law fully specified, the carried route matched or won, as it
-must where the likelihood is efficient by theorem: the bit's price (AUG, CRS, XTL), the point estimate (KNV), the
-exoplanets' core (EXM), a dispersion on clean members (DSV), a prior whose length lies near the truth (OCB: 74–79%
-against the read's 68–71%). The read pays in width where it holds its rate (CCV, 3.5 to 9.3 times). GCP and OCB are
-the cleanest pair: one design, the read's coverage 67–71% in halo and disc alike, the prior's 7% to 79% by where its
-length lies, which one star cannot tell. Each win is classical in its theory (Neyman's intervals and Huber's
-robustness, named and not cited; Wildberger's π-free arithmetic): the series' part is that all three follow from one
-thing, the read's having no total, mean or declared V (the K relation space, R1658). Kind # is empty so far; the
-premises are shared, though the two need not agree (R1652, R1710).
+Where the errors are honest, the sample clean and the law fully specified, the carried route matched or won, as it must
+where the likelihood is efficient by theorem: the bit's price (AUG, CRS, XTL), the point estimate (KNV, where the
+median's own interval fell as far short of its rate as the weighted mean's, 0.599 against 0.821 and 0.471 against
+0.683), the exoplanets' core (EXM), a dispersion on clean members (DSV), a prior whose length lies near the truth (OCB:
+74–79% against the read's 68–71%). The read pays in width where it holds its rate (CCV, 3.5 to 9.3 times). GCP and OCB
+are the cleanest pair: one design, the read's coverage 67–71% in halo and disc alike, the prior's 7% to 79% by where its
+length lies, which one star cannot tell. Each win is classical in its theory (Neyman's intervals and Huber's robustness,
+named and not cited; Wildberger's π-free arithmetic): the series' part is that all three follow from one thing, the
+read's having no total, mean or declared V (the K relation space, R1658). Kind # is empty so far; the premises are
+shared, though the two need not agree (R1652, R1710).
 
 A third stock-take (`plans/stock-take-3-dec-2026.md`, after SWN) asked a narrower question of the cycle's own runs:
 which of them could have failed because the hypothesis was wrong. None could. Each was an identity of the

@@ -505,7 +505,8 @@ nothing of its own (see 49, D). C: 0.
 
 ## 53 The draught
 
-nothing of its own (see 49, D). C: 0.
+- **low, B.** "Three bits need 17 reads at least." At 0.1757 bits a read they need 18, 17 holding 2.99. Put right on 27 December.
+- C: 0.
 
 ## 54 The plain needle
 

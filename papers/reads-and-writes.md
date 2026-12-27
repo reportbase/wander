@@ -413,7 +413,7 @@ and the shear (a free particle's place and momentum) (R1692). One quantity alone
 has nothing to stand against. An object's size against its distance, since it has its size whatever its distance: two
 lengths, told against each other (§8). A split of two totals, which arrives as totals and carries a different weight,
 the sum share's, even along the chord, with its quarter marks at 1/3 and 3 where the turn's are at 0.414 and 2.414 (§12,
-"A direction from two parts carries the turn's weight"). Essay 43 gives examples at length.
+"A ratio of two channels carries the turn's weight"). Essay 43 gives examples at length.
 
 **Natural or made.** The read works the same on any two continuous things held to a + b = 1 (R1752). That relation space
 may be natural, as it is for a and b above, where more of one already is less of the other; or it may be made, by
@@ -3706,18 +3706,19 @@ it is even without end is a classical open question, the normality of an arctang
 Every fact here is classical; the reading, the whole numbers as K-folds and φ(K) as what a calibration costs, is the
 series' and was not searched for (`plans/calibrated-capacity.md`).
 
-**Why there are four exact points** (R1785). Because only the nexus is its own mirror up to a turn. An exact point is a
-ratio that relating by itself brings home. Of every ratio b/a in lowest terms with a and |b| up to 60, the horizon
-included (4,408), related by itself up to 60 times, four come home: home at once, the horizon after 2, the nexus either
-way round after 4. A ratio comes home exactly when its norm a² + b² is 1 or 2. Every other ratio has a prime 4k + 1 in
-its norm, a relation whose mirror is another relation and no turn of it (§15b, "A prime ratio is one relation"), so its
-powers never line up with its mirror's: for 1/2, 2/3, 1/3, 3/4 and 5/12, none of the first 60 does. So the ratios that
-come home are made of the nexus and turns alone, the eighth turns (§15b, R1778). The count is the thumb's. With a thumb
-of t, one of a counted as t of b, the nexus is at s = t and relating is (s + u)/(1 − su/t²) (§15b, "Fractions factor one
-way under relating"): at t² = 2 only home and the horizon come home; at t² = 3 six do, ±1 and ±3 with them, the ratio 3
-a sixth turn of a relation after 3 steps. The thumb is 1 (§2, "Its thumb is 1"), and with it the count is four; which
-thumbs give any others is §15b's (R1787). Classical: the only rational tangents of rational parts of a turn are 0 and ±1
-(Niven 1956), here by Gaussian factoring (`runs/prime-share/exact-points.py`).
+**Why there are four exact points** (R1785). Because, beside home and the horizon, which are turns themselves, the nexus
+is the one relation that is its own mirror up to a turn (R1892). An exact point is a ratio that relating by itself
+brings home. Of every ratio b/a in lowest terms with a and |b| up to 60, the horizon included (4,408), related by itself
+up to 60 times, four come home: home at once, the horizon after 2, the nexus either way round after 4. A ratio comes
+home exactly when its norm a² + b² is 1 or 2. Every other ratio has a prime 4k + 1 in its norm, a relation whose mirror
+is another relation and no turn of it (§15b, "A prime ratio is one relation"), so its powers never line up with its
+mirror's: for 1/2, 2/3, 1/3, 3/4 and 5/12, none of the first 60 does. So the ratios that come home are made of the nexus
+and turns alone, the eighth turns (§15b, R1778). The count is the thumb's. With a thumb of t, one of a counted as t of
+b, the nexus is at s = t and relating is (s + u)/(1 − su/t²) (§15b, "Fractions factor one way under relating"): at t² =
+2 only home and the horizon come home; at t² = 3 six do, ±1 and ±3 with them, the ratio 3 a sixth turn of a relation
+after 3 steps. The thumb is 1 (§2, "Its thumb is 1"), and with it the count is four; which thumbs give any others is
+§15b's (R1787). Classical: the only rational tangents of rational parts of a turn are 0 and ±1 (Niven 1956), here by
+Gaussian factoring (`runs/prime-share/exact-points.py`).
 
 **The sign no read sees** (R1798). It is the record's. On the line a read holds a place on the ring, and the ring is the
 circle folded by the quarter turn (§5, R1735), so a relation shares its place with itself turned by any whole number of
@@ -4585,16 +4586,16 @@ stage's equal-weight slots alike, and a paint that is not even does not. They ar
 galaxy's shape is isotropic, a tide's phase goes evenly in time), kept as such; the read itself is tested where a
 stream is put through K slots, the cycle or the two vantages' routes (§15; `plans/stage-audit.md`).
 
-**A direction from two parts carries the turn's weight** (FWD). Every fair weight puts the median at the corner and
-leaves no mean, so the corner alone does not say which weight a direction carries; the quartiles do. The turn's are
-tan(π/8) = 0.41421 and tan(3π/8) = 2.41421, the sum share's 1/3 and 3, the line's 1/2 and 2. On two LIGO segments,
-with predictions committed before the fetch, |L1/H1| had quartiles 0.41366, 2.41393 and 0.41186, 2.41731: the turn's
-within 0.6%, 17% to 24% from the others. From the same samples a split of two totals, P = (H₁² + H₂²)/(L₁² + L₂²),
-carries the sum share's instead (0.33370, 3.00487 and 0.33212, 3.05012). Per ln s both are flat at the corner, and
-their curvature there parts them: −0.486 and −0.466 against the turn's −½, −0.243 and −0.236 against the sum share's
-−¼. So on one instrument the weight follows what is read, a direction the turn's and a split the sum share's: the
-choice stays a choice in the geometry, and on data what the reading decides is how the paint falls, never the stage's
-weight (R1695).
+**A ratio of two channels carries the turn's weight** (FWD). Every weight the exchange leaves alone has its median at
+the corner, and any of them with a density at home has no mean. So the corner alone does not say which weight a ratio
+carries; the quartiles do. The turn's are tan(π/8) = 0.41421 and tan(3π/8) = 2.41421, the sum share's 1/3 and 3, the
+line's 1/2 and 2. On two LIGO segments, with predictions committed before the fetch, |L1/H1| had quartiles 0.41366,
+2.41393 and 0.41186, 2.41731: the turn's within 0.6%, 17% to 24% from the others. From the same samples a split of two
+totals, P = (H₁² + H₂²)/(L₁² + L₂²), carries the sum share's instead (0.33370, 3.00487 and 0.33212, 3.05012). Per ln s
+both are flat at the corner, and their curvature there parts them: −0.486 and −0.466 against the turn's −½, −0.243 and
+−0.236 against the sum share's −¼. So one instrument gives both: the ratio of its two channels falls as the turn's
+weight, and a split of two totals as the sum share's. In the geometry the weight stays a premise, and what the data
+decide is how the paint falls, never the stage's weight (R1695).
 
 The ratio of two normals predicts the same numbers. LIGO's two detectors are two instruments, each had alone: buckets,
 not a and b (R1692), so this shows the law in a ratio of buckets; the relation space itself is read below, in KiDS's
@@ -4602,12 +4603,12 @@ shapes. Physics §9.
 
 **The turn goes with isotropy, not normality** (ISO). A normal pair is both isotropic and normal, so FWD cannot say
 which carries the turn. On SDSS DR17 shapes the premise failed (the doubled position angle not uniform, Kolmogorov
-distance 0.025 against a bound of 0.01, an instrumental elongation), so nothing was counted there. On KiDS-450's
-lensfit shapes, corrected for the point-spread function (five patches, about three million galaxies; G9 alone 598,791),
-the doubled angle is uniform to 0.0031 and the direction carries the turn: quartiles within 0.6%, curvature per ln s
-−0.50 to −0.53; a shuffle that keeps each part and makes the two independent moves the law 4.0% to 5.8% toward the sum
-share. Reproduced: Arnold and Brockett (1992), any scale mixture of elliptically symmetric pairs has Cauchy ratios.
-Killed: e₁ far from normal (it is within 0.014).
+distance 0.025 against a bound of 0.01, an instrumental elongation), so nothing was counted there. On KiDS-450's lensfit
+shapes, corrected for the point-spread function (five patches, about three million galaxies; G9 alone 598,791), the
+doubled angle is uniform to 0.0031 and the direction carries the turn: quartiles within 0.6%, curvature per ln s −0.50
+to −0.53; a shuffle that keeps each part and makes the two independent moves the law 4.0% to 5.8% toward the sum share.
+Reproduced: Arnold and Brockett (1992), any scale mixture of elliptically symmetric pairs has Cauchy ratios. Killed: e₁
+far from normal (it is within 0.016 on every patch).
 
 **a and b in an oscillation and in the pole** (KDT). Two more plays of a and b, each named from its equations before the
 data. In the tide, a is the M2 height η and b its rate η′/ω: an oscillation's two parts, which the forcing turns into
@@ -4618,11 +4619,11 @@ how high it runs at each place, whether the day's tide is semidiurnal or mixed, 
 basin put there. The hours are a count laid on the map (R1687).
 
 Because the turn goes evenly in time, the paint falls evenly over the map, so the count fills its equal-weight slots
-alike: four slots have their edges at −1, 0 and +1, and on six coasts in 2025 the hours' quartiles land within 0.003
-of those edges and 0.002 of the centre, every statistic inside bands sized from each station's 2024. η itself is far
-from normal (excess kurtosis −1.49, a sine's): the even fill is the turn's, not the paint's shape. The tide's height,
-0.35 m at Newport and 0.95 m at Boston, the mixed tides of the Pacific with M2 under half the variance, move nothing
-on the stage.
+alike: four slots have their edges at −1, 0 and +1, and on six coasts in 2025 the hours' quartiles land within 0.0035 of
+those edges and 0.002 of the centre, every statistic inside bands sized from each station's 2024. η itself is far from
+normal (excess kurtosis −1.49, a sine's): the even fill is the turn's, not the paint's shape. The tide's height, 0.35 m
+at Newport and 0.95 m at Boston, the mixed tides of the Pacific with M2 under half the variance, move nothing on the
+stage.
 
 In the pole, a and b are its place on the crust, x and y, turned by the Chandler wobble, Earth's free nutation; the
 stage is the same map, the paint the wobble's size (about 0.1 arcsecond) and its wandering pace. Over 1990–2015, about
@@ -4652,13 +4653,14 @@ showed the map's numbers with no map under it, because its paint, two centred no
 that way. A reproduction in its pieces (the ratio of independent arcsine laws, a Möbius map carrying a Cauchy to a
 Cauchy, tidal harmonic constants); the sort is what was tested. Physics §9.
 
-**The same law in other roles** (physics §12.3). On Gaia DR3 (GSC, 168,766 stars to G 8.95, 4,000 foci), the pooled
-near share is within 0.42% of the stage's third whatever the paint, while the share at each focus shows the paint (54
-times the even sky's spread; 0.366 at |b| < 10°, 0.180 beyond 60°).
+**The same law in other roles** (physics §12.3). On Gaia DR3 (GSC, 168,766 stars to G 8.95, 4,000 foci), the pooled near
+share is within 0.23% of the stage's third and the quartiles within 0.42%, whatever the paint. The share at each focus
+shows the paint, with 54 times the even sky's spread: the near disc, which holds 0.293 on the stage, holds 0.366 at |b|
+< 10° and 0.180 beyond 60°.
 
 In line widths (VGT, CO₂ by cavity ring-down, CO and CH₄ by FTS), Lorentzian widths are linear in pressure through the
 origin within 1.2%, the Gaussian is the thermal Doppler width to 0.4% at 0.2 mbar, and CH₄'s widths go as √T within
-0.7%; the Doppler layer kept apart at 50–100 Torr was killed, so the thermal spread joins the stage as a separate
+0.7%; the Doppler layer kept apart at 50–100 Torr was killed, so the thermal spread joins the Lorentzian as a separate
 layer only below a few tens of millibars, the clearest boundary found.
 
 In upward continuation of gravity (GRH, NGS surface gravity over Colorado to GRAV-D's flight at 5.2–7.9 km) the kernel
@@ -4676,13 +4678,13 @@ it lays, the amount carried by something else; the standard numbers are right in
 what the law is.
 
 LIGO's heavy tail was a t and one transient, the Cauchy in the ratio L1/H1 (two detectors, buckets: the ratio of two
-normals). Canonical correlation's "shared variance" is a squared cosine of a principal angle between two planes of
-data: amounts cancel to 5·10⁻⁵⁵, and with no association the first pair "shares more than half its variance" in 89% to
-99.95% of datasets (CCA). Fieller's "exclusive" interval for a ratio is one arc of directions through the slope
-chart's infinity, holding the vertical in about a third of random cases (FLR). The half-space's Poisson kernel is held
-as part of gravity's formula where it is the stage and gravity's part the paint (GRV, FCL). The wrapped Cauchy sits in
-Kepler's dE/dν, set by the eccentricity alone, beside the payload r/a (ORB). The same misreading misled the series'
-own earlier work, the turn's 2/π taken for the payload's (CAH).
+normals). Canonical correlation's "shared variance" is a squared cosine of a principal angle between two planes of data:
+amounts cancel to 5·10⁻⁵⁵, and with no association the first pair "shares more than half its variance" in 89% to 99.95%
+of datasets of 5 to 9 samples, with two to four measures a side (CCA). Fieller's "exclusive" interval for a ratio is one
+arc of directions through the slope chart's infinity, holding the vertical in about a third of random cases (FLR). The
+half-space's Poisson kernel is held as part of gravity's formula where it is the stage and gravity's part the paint
+(GRV, FCL). The wrapped Cauchy sits in Kepler's dE/dν, set by the eccentricity alone, beside the payload r/a (ORB). The
+same misreading misled the series' own earlier work, the turn's 2/π taken for the payload's (CAH).
 
 On 30 cases not looked at before, classed blind with predictions first (CMU): 17 a turn or a pole off the line (2
 turns, 15 resonances and line shapes, read as a phase turning and fading, physics §4.4), 4 stable sums, 1 a mixture of
@@ -4696,17 +4698,18 @@ evenly, filling the stage's slots alike (R1695). "Find the z" asks whether a pla
 what is even named apart from the curve; a fat tail alone is no evidence of a turn, since a mixture of amounts makes
 one too (R719).
 
-The rule has sorted where it was tried, the turn named from the apparatus before the data each time: three passes on a
-and b, ambient seismic noise at 1–4 Hz (LIGO's ratio of two detectors, counted here before, is buckets, R1692; SMN,
-the direction of horizontal motion Cauchy at the second moments' z at 8 of 9 station-weeks, unmoved by loudness, while
-the amounts carry kurtosis in the thousands), a tide's height and rate (z = i, named from the forcing's kept form;
-KDT, six coasts), the pole's two coordinates in the Chandler wobble (z = i, from the free nutation; KDT) and one tidal
-constituent at two stations (z from the year before; BKT); one failure predicted and found, two constituents at one
-station, buckets, whose ratio is two independent sines' and not the Cauchy (BKT); and four refusals, where no turn
-could be named and no Cauchy was claimed: seed dispersal (Clark's 2Dt with p = ½ predicted, the median p 0.10 on
-Bullock et al. 2017; physics §11), the microseism band (directional), one-minute wind (the turn below the data's step,
-WND) and the geomagnetic field's changes (preferred directions that move with the disturbance, the undone angle 0.075
-to 0.132 from uniform, GMF).
+The rule has sorted where it was tried, the turn named from the apparatus before the data each time: four passes on a
+and b, ambient seismic noise at 1–4 Hz (LIGO's ratio of two detectors, counted here before, is buckets, R1692; SMN, the
+direction of horizontal motion Cauchy at the second moments' z at 7 of 9 station-weeks by the bound set beforehand and
+at 8 by one of 0.034, unmoved by loudness at 8, while the amounts carry kurtosis in the thousands in both parts at 6;
+two predictions of its first run were killed, both by the microseism band), a tide's height and rate (z = i, named from
+the forcing's kept form; KDT, six coasts), the pole's two coordinates in the Chandler wobble (z = i, from the free
+nutation; KDT) and one tidal constituent at two stations (z from the year before; BKT); one failure predicted and found,
+two constituents at one station, buckets, whose ratio is two independent sines' and not the Cauchy (BKT); and four
+refusals, where no turn could be named and no Cauchy was claimed: seed dispersal (Clark's 2Dt with p = ½ predicted, the
+median p 0.10 on Bullock et al. 2017; physics §11), the microseism band (directional), one-minute wind (the turn below
+the data's step, WND) and the geomagnetic field's changes (preferred directions that move with the disturbance, the
+undone angle 0.075 to 0.132 from uniform, GMF).
 
 The geomagnetic amounts also show the warning: a tail within 0.014 to 0.041 of a Cauchy in shape with no turn anywhere
 (R923, R924, R929, R1233, R1243).
@@ -4718,11 +4721,12 @@ coloured light, mass or the arriving state, is the play, different for each, and
 own geometry, understood in its own terms (R1636). The section takes light, then spin and its measurements, then a
 pull: what it is, how its faces cancel, what it does, and its neighbours.
 
-**Light: the inverse square as density and paint** (physics §6.1–6.3). The two members are the distance d along the axis
-of a lit disc and the disc's reach a across it, an axis and the one across it (R1689); a is a radius in this passage.
-The slope is s = d/a, and the light on the axis is flat in the near field and falls as 1/s² in the far, the exchange
-making the two complements and the corner d = a. The paint per direction does not carry the law (the radiance theorem);
-the law is in the count of directions.
+**Light: the inverse square as density and paint** (physics §6.1–6.3). Take a place on the axis of a lit disc, d away
+from it. The disc's radius is a, which in this passage is no member. The two members are how much of the direction to
+the rim lies along the axis and how much across it, an axis and the one across it (R1689). The lengths d and a
+themselves are told against each other and are no relation space (§1). The slope is s = d/a, and the light on the axis
+is flat in the near field and falls as 1/s² in the far, the exchange making the two complements and the corner d = a.
+The paint per direction does not carry the law (the radiance theorem); the law is in the count of directions.
 
 An even emitter on a flat receiver is the (D − 1)-dimensional Cauchy of scale d, ½·c_D·d/(d² + r²)^(D/2), c_D =
 Γ(D/2)/π^(D/2); its height is the inverse square only at D = 3, the receiver catching exactly half: the cos³ law, a
@@ -4733,22 +4737,22 @@ plain solid angle, (1 − cos α)/2, and keeps the falloff, (a/d)²/4, but loses
 read, the corner to a face (R1345, R1632).
 
 Paired sources (PRX, exact at 40 digits): E(d) + E(c²/d) = πL exactly when the law of ln ρ over the turn is symmetric
-about ln c. On Hipparcos, G0–G5 dwarfs fall as d^(−2.02) (83 stars) and K0 giants as d^(−1.93) (533); counts by light
-go as S^(−1.23), not 1.5, a count by flux being a read and needing no distance. The order Cauchy, inverse square,
-gravity or light is one of need, and the last step, the inverse square carrying an amount, is a premise (R1343,
-R1344).
+about ln c, where ρ is how far the outline lies from the foot of the axis, right round, and c is its middle value, the
+mean by ratios. On Hipparcos, G0–G5 dwarfs fall as d^(−2.02) (83 stars) and K0 giants as d^(−1.93) (533); counts by
+light go as S^(−1.23), not 1.5, and a count by flux needs no distance. The order Cauchy, inverse square, gravity or
+light is one of need, and the last step, the inverse square carrying an amount, is a premise (R1343, R1344).
 
 The thin lens and Brewster's angle are the same ratio: x·x′ = f² is s · 1/s = 1, f/u + f/v = 1 is a + b = 1, r_p = 0
 where the slopes multiply to 1, and r_s = (1 − n²)/(1 + n²) = a² − b² of [1 : n] (BLS, RWX).
 
 **Spin: the stage and the play** (R1626, R1839; physics §8). Here a and b are a spin's two amplitudes with the phase
 between them held, |α|² = 1/(1 + t²) and |β|² = t²/(1 + t²), t = |β/α| = tan(θ/2): two parts of one whole in the arc's
-form, the corner equal amplitudes. The half-angle relation space about an orientation is the stage, density 1/(1 +
-t²): pivot along n (density 1), corner at the equator (½), horizon at the opposite pole. The spin is played on it: its
+form, the corner equal amplitudes. The half-angle relation space about an orientation is the stage, density 1/(1 + t²):
+pivot along n (density 1), corner at the equator (½), horizon at the opposite pole. The spin is played on it: its
 orientation is where the play puts the pivot, never the pivot; precession and measurement are physics on the play;
 taking the state's orientation rather than the measurement's axis for the pivot is a choice, named. The paint is the
-arriving state, met only as ρ; a click, kept by the counter, is a write (§4; R1746), and it records one of the two
-ends the play names (R1643).
+arriving state, met only as its density matrix; a click, kept by the counter, is a write (§4; R1746), and it records one
+of the two ends the play names (R1643).
 
 **Many rings** (R1839). How one pure state of a spin stands to one other is one number, t, whatever the phases, and
 Born's weight is 1/(1 + t²) at it. All its states together take two numbers (§2, "One number"). From a home, a and b
@@ -4761,9 +4765,10 @@ read to each (§10). The statements about spin here take two states at a time, o
 name a phase or a loop. Quantum mechanics is put in. The mathematics is classical and checked
 (`runs/spin-one-number/check.py`, `plans/spin-one-number.md`); the reading was not searched for.
 
-Born's weight is the stage's density at one slope, a² = 1/(1 + |ζ|²); what is not Born's weight is that density
-totalled, the arctangent (R1557, R1558). With the phase held the Bloch point is (2ab, 0, a² − b²), the doubled angle,
-in slopes (1 + is)/(1 − is) (Majorana 1932; Bloch 1946); the reading as pivot, corner and horizon is ours.
+Born's weight is the stage's density at one slope, a² = 1/(1 + |ζ|²), with ζ = β/α, one amplitude over the other; what
+is not Born's weight is that density totalled, the arctangent (R1557, R1558). With the phase held the Bloch point is
+(2ab, 0, a² − b²), the doubled angle, in slopes (1 + is)/(1 − is) (Majorana 1932; Bloch 1946); the reading as pivot,
+corner and horizon is ours.
 
 Checked exactly: the spin-½ weight (1 + n·u)/2 = 1/(1 + t²), averaged over orientations I/2, cancelling exactly on any
 balanced set (SML). Real amplitudes spread evenly give ζ the standard Cauchy and the arcsine law for Born's weights;
@@ -4774,23 +4779,25 @@ a⁴, Born's weight squared, half within the corner and s ↔ 1/s exact; a compl
 Arctan replaced by slopes and a count of quarter turns agrees to 10⁻⁴⁰ with no trig call: CHSH = 82/29 at slopes 0, 1
 | ±2/5, and exactly 2√2 at √2 − 1 (QSL).
 
-**Spin in data.** The duality relation V² + P² ≤ 1, V here the visibility and P how well the path is told, has V ≤ 2ab
-= sech(ln(b/a)) and P = |a² − b²| (Greenberger and Yasin 1988; Englert 1996): on single photons 2ab = 0.997 and 1.000
-against contrasts 0.69 and 0.56 (WVP; Aspden, Padgett and Spalding 2016), on neutrons foils keeping √a and a chopper a
+**Spin in data.** The duality relation V² + P² ≤ 1, V here the visibility and P how well the path is told, has V ≤ 2ab =
+sech(ln(b/a)) and P = |a² − b²| (Greenberger and Yasin 1988; Englert 1996): on single photons 2ab = 0.997 and 1.000
+against contrasts 0.69 and 0.56 (WVP; Aspden, Padgett and Spalding 2016), on neutrons foils keep √a and a chopper a, for
+a of 0.05 and up, the three weakest foils (a under 0.005) falling off it, which killed the prediction for the foils
 (DUO).
 
 A Bell test: the read's share gives E = −v·cos φ; the linear share a total would give needs v = 1.365 ± 0.012 to meet
-Weihs et al.'s S = 2.728 ± 0.024, 30σ past 1, and is killed, while the read's at v = 0.965 gives 2.729; on Dehlinger
-and Mitchell the triangle's third harmonic is excluded at 8.3σ (BNT). No mechanism for the correlations is offered;
-that is Bell's.
+Weihs et al.'s S = 2.728 ± 0.024, 30σ past 1, and is killed, while the read's at v = 0.965 gives 2.729, though that one
+v would serve all four settings was predicted and killed (χ² 40.1 on 3); on Dehlinger and Mitchell the triangle's third
+harmonic is excluded at 8.3σ (BNT). No mechanism for the correlations is offered; that is Bell's.
 
 Concurrence is 2ab = sech(ln s), twice the density per ln s (§8; Wootters 1998), and the Bell maximum 2√(1 + (2ab)²)
 runs from 2 at home to 2√2 at the corner (ENH, exact on 2,000 rational slopes).
 
-Berry's phase per turn round a cone is a full turn × b² (BWL, HOL), the loop crossing many rings: held at 1% on Leek
-et al., killed on an NV centre whose field path bent (slope 1.204 ± 0.003), a line slope of 1.0065 ± 0.0025 on
-Ericsson et al. Faraday rotation from the angle alone gives the rotation measure on 14 of 15 sources, median 0.19σ
-from the full fit, dividing by intensity moving it 10⁻¹⁴ (FRD; Anderson et al. 2016).
+Berry's phase per turn round a cone is a full turn × b² (BWL, HOL), the loop crossing many rings: held at 1% on Leek et
+al., killed on an NV centre whose field path bent (slope 1.204 ± 0.003). On Ericsson et al. the line's slope is 1.0065 ±
+0.0025, 2.6σ from 1, and both predictions were killed (χ² 194 on 113 and 167 on 112). Faraday rotation from the angle
+alone gives the rotation measure on 14 of 15 sources, median 0.19σ from the full fit, dividing by intensity moving it
+10⁻¹⁴ (FRD; Anderson et al. 2016).
 
 **A pull** (R1632, R1774; physics §6.4). A pull at a place is the reads of two vantages there, back to back, taken
 together, with a payload whose parts' orientations cancel. It is reads and not one read: in space a read is home and
@@ -4813,51 +4820,56 @@ The passages sit in four homes (R1485; physics §6.4.1–6.4.4):
   cluster, not through evenly filled space (R1576; Seeliger 1895). A read's halves add, a pull's subtract. Read,
   write, read is a symplectic splitting: momentum and angular momentum exact at every step, energy in a band over 10⁴
   orbits, Newton's ellipse the limit (RWC runs 1 and 2).
-- *Read geometry reading gravity.* Faced parts summed give Newton's field and Poisson's equation with no inverse
-  square put in (GEQ, exact; TOY's flux −52.640 ± 0.077 against −4πM = −52.638), the 4π a declared total. Tensor paint
-  gives linearized general relativity, γ = 1 and a bend of 4M/b, rational with no π, 0.9σ from Cassini's γ − 1 = (2.1
-  ± 2.3)·10⁻⁵ (Bertotti, Iess and Tortora 2003), mass in g₀₀ 4·10⁴σ off and Nordström's scalar 9·10⁴σ (TNS). One
-  hemisphere at a time, density (1 + |s|²)^(−3/2), a ball gives M/D² exactly on the pole and two single vantages added
-  make the whole sphere; a thing crossing at speed β couples as (2M/r)(1 + β²), and light's doubling is 1 + s² at s =
-  1 (SHF). Newton's shell theorems come from a chord's equal angles, only the inside one shorter (CLM). A lens goes by
-  the column, the plane's shell theorem one dimension down (LNS); a ball's light and pull are alike outside at every
-  distance, a cube's not (COS, LGS); the pull at a + b is the pull at a continued up by b (CRC); a moving mass's pull
-  points at its present place where arriving paint points at the retarded one (MVM), the test body keeping the 7/2 of
-  Einstein–Infeld–Hoffmann (ACC); and a mass is read from the profile alone, no distance (LDL). The moving lens bends
-  as (4M/b)γ(1 − v_z) (QFC).
-- *The first nonlinear order.* GR's source gives β = 1 and Mercury's 42.98″ a century, 0.5σ from the ephemerides' β −
-  1 = (−4.1 ± 7.8)·10⁻⁵, where field energy read as mass gives β = −1/4, 16,000σ off (PRH; Gupta 1954, Deser 1970).
-  The Einstein–Infeld–Hoffmann acceleration comes out exactly and the double pulsar's periastron advance at 16.918 ±
-  0.039° a year against 16.899323(13) measured, 0.49σ; without the momentum paint it is 5.65 (865σ off), summed at the
-  moment rather than on arrival 17.62 (17.8σ off) (TWB; Kidder 1995; Kramer et al. 2021). Both used the whole-sphere
-  Green's function; the same orders come out of two pivots' reads in slopes, β = 1 and 42.980577″ with no π in the
-  arithmetic, each pivot's π/4 cancelling in the sum (PSL), and TWB's paints by two pivots to 10⁻⁴⁰, the double pulsar
-  again at +0.49σ (TWP): two routes, one answer (R1651). Radiation by the read route gives Peters and Mathews' f(e)
-  exactly, B1913+16 at 0.99829 of it (−1.0σ) and the double pulsar at 0.999977 (−0.4σ) (GWR). Both roads stop where
+- *Read geometry reading gravity.* Faced parts summed give Newton's field and Poisson's equation with no inverse square
+  put in (GEQ, exact; TOY's flux −52.640 ± 0.077 against −4πM = −52.638), the 4π a declared total. Tensor paint gives
+  linearized general relativity, the post-Newtonian γ = 1 and a bend of 4M/b, rational with no π, 0.9σ from Cassini's γ
+  − 1 = (2.1 ± 2.3)·10⁻⁵ (Bertotti, Iess and Tortora 2003), mass in g₀₀ 4·10⁴σ off and Nordström's scalar 9·10⁴σ (TNS).
+  One hemisphere at a time, density (1 + |s|²)^(−3/2), a ball gives M/D² exactly on the pole and two single vantages
+  added make the whole sphere; a thing crossing at speed v, light's being 1, couples as (2M/r)(1 + v²), and light's
+  doubling is 1 + s² at s = 1 (SHF). Newton's shell theorems come from a chord's equal angles, only the inside one
+  shorter (CLM). A lens goes by the column, the plane's shell theorem one dimension down (LNS); a ball's light and pull
+  are alike outside at every distance, a cube's not (COS, LGS); the pull at height z + y is the pull at z continued up
+  by y (CRC); a moving mass's pull points at its present place where arriving paint points at the retarded one (MVM);
+  the pull of a source that speeds up at a rate g points (7/2)·g·T² ahead of where its light points from, T the light's
+  time, as Einstein, Infeld and Hoffmann's equation has it (ACC); and a point lens's mass, times 1 + z of its redshift
+  z, comes from its two images' delay and brightness ratio, with no distance (LDL). The moving lens bends as (4M/b)(1 −
+  v_z)/√(1 − v²) (QFC).
+- *The first nonlinear order.* GR's source gives the post-Newtonian β = 1 and Mercury's 42.98″ a century, 0.5σ from the
+  ephemerides' β − 1 = (−4.1 ± 7.8)·10⁻⁵, where field energy read as mass gives β = −1/4, 16,000σ off (PRH; Gupta 1954,
+  Deser 1970). The Einstein–Infeld–Hoffmann acceleration comes out exactly and the double pulsar's periastron advance at
+  16.918 ± 0.039° a year against 16.899323(13) measured, 0.49σ; without the momentum paint it is 5.65 (865σ off), summed
+  at the moment rather than on arrival 17.62 (17.8σ off) (TWB; Kidder 1995; Kramer et al. 2021). Both used the
+  whole-sphere Green's function; the same orders come out of two pivots' reads in slopes, β = 1 and 42.980577″ with no π
+  in the result, each pivot's π/4 cancelling in the sum (PSL), and TWB's paints by two pivots to 10⁻⁴⁰, the double
+  pulsar again at +0.49σ (TWP): two routes, one answer (R1651). Radiation by the read route gives Peters and Mathews'
+  f(e) exactly, B1913+16 at 0.99829 of it (−1.0σ) and the double pulsar at 0.999977 (−0.4σ) (GWR). Both roads stop where
   the tensor and the second-order source are put in rather than derived, short of strong fields.
 - *Bookkeeping and measured ground.* Overlapping Cauchys pulled apart, each a standpoint m + iγ, the difficulty a
-  function of their half-plane distance alone (SEP); a row of stations' twin x/sin x (ACS); past the corner a read
-  cannot tell discrete writes from a continuum, the ripple about 2e^(−2πA) (CDW). Tunnels from gravity: Březno's
-  depths 18.9 ± 2.3 m and 13.6 ± 1.8 m against 16.25 and 17.25 m (FCL run 11); 1.64 ± 0.39 m against 2.0 m on Stray et
-  al.'s quantum gravimeter (FCL runs 13 and 14); the mass line −3,778 ± 1,434 kg/m against −7,454, killed at 2.6σ and
-  within half an error of the site model's −4,377 (DEN); the curve's total gives the missing mass, 71 and 61 t/m
-  against 75–97 (OCD). The whole pull with no π, by half-slope pairs joined by multiplying (Van Oosterom and Strackee
-  1983), to 5.6·10⁻¹⁵ (GSH). A smear and a row of N masses part at K = 4.807·N, by |x/sinh x − 1| = 1, within 0.4%
-  across six geometries, the first number here worked out ahead rather than recovered, and from the classical pull
-  (§16), its closed form not found in a snippet-depth search (ACT; Trefethen and Weideman 2014). S2 about Sgr A\*
-  gives 8.6 kpc, within 4% of the published distance, and 4.6·10⁶ suns, within 4% of what the published S2 orbit
-  implies there and 8% above the 4.28·10⁶ published from all the stars, the period in the observer's years from the
-  reads alone (KPL; Gillessen et al. 2017).
+  function of their half-plane distance alone where the noise is the paint's own count, and with the same noise in every
+  channel parting from that by 20% to 29% (SEP); a row of stations' twin x/sin x (ACS); past the corner a read cannot
+  tell discrete writes from a continuum, the ripple about 2e^(−2πA) (CDW). Tunnels from gravity: Březno's depths 18.9 ±
+  2.3 m and 13.6 ± 1.8 m against 16.25 and 17.25 m (FCL run 11); 1.64 ± 0.39 m against 2.0 m on Stray et al.'s quantum
+  gravimeter (FCL runs 13 and 14); the mass line −3,778 ± 1,434 kg/m against −7,454, killed at 2.6σ and within half an
+  error of the site model's −4,377 (DEN); the curve's total gives the missing mass, 71 and 61 t/m against 75–97 (OCD).
+  The whole pull with no π, by half-slope pairs joined by multiplying (Van Oosterom and Strackee 1983), to 5.6·10⁻¹⁵
+  (GSH). A smear and a row of N masses part at a K in proportion to N, 4.807·N for the layout tried first and from 2.5·N
+  to 38·N over six, each foretold within 0.4%. It is where |x/sinh x − 1| = 1 for the complex number x = (K/N)·ℓ·u/2,
+  with ℓ the row's length and u the rate, at the row's slower end, of ln q along it, q the factor by which the read's
+  error falls with each place more. These are the first numbers here worked out ahead rather than recovered, and they
+  come from the classical pull (§16); the closed form was not found in a snippet-depth search (ACT; Trefethen and
+  Weideman 2014). S2 about Sgr A\* gives 8.6 kpc, within 4% of the published distance, and 4.6·10⁶ suns, within 4% of
+  what the published S2 orbit implies there and 8% above the 4.28·10⁶ published from all the stars, the period in the
+  observer's years from the reads alone (KPL; Gillessen et al. 2017).
 
 *Two vantages, checked.* A ball lying across the plane between two opposite vantages gives each of them half its pull,
 with sideways parts that cancel, and the two halves add to Newton's M/D² (SHF, to 10⁻¹⁶). Which way the two face makes
 no difference to the sum, the weight per direction being the same in every direction. No length is declared by taking
 them together, so this is not yet the dual vantage, which declares that the 1 is a length (R1766).
 
-**When faces cancel.** The aggregation law, named where it is used (R1624): the paint along each direction, P(u) = ∫ρ
-dr (or ∫T_μν dr), and the pull Σᵢ ∫ w(nᵢ·u) P(u) u dΩ, faceless when W(u) = Σᵢ w(nᵢ·u) is constant; then ∫ P(u) u dΩ =
-∫ ρ (x − p)/|x − p|³ dV, mass giving Newton and energy and momentum linearized GR. A sum of contributions is never a
-write.
+**When faces cancel.** The aggregation law, named where it is used (R1624): the paint along each direction, P(u) = ∫ρ dr
+(or ∫T_μν dr), ρ the paint in each volume, and the pull Σᵢ ∫ w(nᵢ·u) P(u) u dΩ, faceless when W(u) = Σᵢ w(nᵢ·u) is
+constant; then ∫ P(u) u dΩ = ∫ ρ (x − p)/|x − p|³ dV, mass giving Newton and energy and momentum linearized GR. A sum of
+contributions is never a write.
 
 By Funk–Hecke, W cancels iff Σᵢ Y_ℓ(nᵢ) = 0 for every ℓ ≥ 1 with a nonzero coefficient: the spin-j face ((1 +
 x)/2)^(2j) cancels exactly on a spherical 2j-design (Delsarte, Goethals and Seidel 1977), spin ½ on any balanced set,
@@ -4890,12 +4902,12 @@ energy are kept is put in, and why there is a pull is not said. A pull takes tim
 hold the motion meanwhile, classically the field; that is not worked here. The mechanics is classical, and no number
 is new (R1698).
 
-**Neighbouring cases** (physics §6.5–6.8). Rutherford scattering by the half-slope, s·b = d/2 from Hamilton's
-hodograph and the exchange, within the Geiger–Marsden counts (gold 0.90 to 1.29, silver at 15° killing the ±50% band;
-RUT); flybys four of five within 0.13%, Galileo off by 0.62%. A drone's attitude in Cayley and modified Rodrigues
-charts agrees with the exponential to 1.4·10⁻¹¹ rad against gyro errors of 10⁻² to 10⁻¹ rad, no root or trig call a
-step, gimbal lock being the angle chart's and not the turn's (DRN). The rapidity plateau on the detector's chord fits
-the boost's law with log residual 0.028 to 0.047 against 0.43 for the turn's, the pPb frame 104/41 (RAP).
+**Neighbouring cases** (physics §6.5–6.8). Rutherford scattering by the half-slope, s·b = d/2 from Hamilton's hodograph
+and the exchange, within the Geiger–Marsden counts (gold 0.90 to 1.29, silver at 15° killing the ±50% band; RUT); flybys
+four of five within 0.13%, Galileo off by 0.62%. A drone's attitude agrees with the exponential to 8.9·10⁻⁵ rad at worst
+in the Cayley chart and to 1.4·10⁻¹¹ in the modified Rodrigues one, against gyro errors of 10⁻² to 10⁻¹ rad, no root or
+trig call a step, gimbal lock being the angle chart's and not the turn's (DRN). The rapidity plateau on the detector's
+chord fits the boost's law with log residual 0.028 to 0.047 against 0.43 for the turn's, the pPb frame 104/41 (RAP).
 
 ## 14. The engines
 
@@ -4904,9 +4916,9 @@ flight, the swarm engine, and what an engine keeps.
 
 **The pool engine is the single vantage in code** (R1604). A collision sorts in four steps. Before contact there are
 only reads: from the first ball the second is read as b = r₂/d, and a = r₁/d is told; the product r₁·r₂/d² is shared,
-the ratio b/a = r₂/r₁ is the sizes, and the sum a + b = 1 decides contact, equal balls touching at the corner; all
-three are unmoved by scaling. At contact, a + b = 1 is the last read. The push's direction is a read; its share a read
-only under a carried premise, one material, the mass ratio (b/a)³. Restitution, cloth grip, gravity and speeds are
+the ratio b/a = r₂/r₁ is the sizes, and they touch where the sum a + b = 1, equal balls at the corner; all three are
+unmoved by scaling. The last read before the push is the one at a + b = 1. The push's direction is a read; its share a
+read only under a carried premise, one material, the mass ratio (b/a)³. Restitution, cloth grip, gravity and speeds are
 numbers put in, amounts and ratios of amounts; the write is the push that leaves each ball its new motion, not the
 numbers it is worked from (R1421).
 
@@ -4924,11 +4936,11 @@ motion, and the rate at which they close keeps its size and changes its sign; th
 kick again undoes it. The kick's size is not made by it: each ball changes by twice the closing rate times the
 *other's* share of the mass.
 
-While they touch, how far they are pressed and the rate of pressing are a thing and its rate, a and b (R1692). Their
-ratio starts at home, with nothing pressed; runs out to the join at the deepest press, where the rate is nought; and
-comes back in from the other side to home. A read of the ratio finds nothing changed, and what changed is the times
-round, by one. It is one for any push that only pushes back and loses nothing, since the rate can only fall and so
-passes nought once. A ball rolled at a soft lump comes back, with one crossing, or goes over, with none; stopping
+While they touch, the rate of pressing and how far they are pressed are a and b, a thing's rate and the thing (R1692).
+Their ratio b/a starts at home, with nothing pressed; runs out to the horizon at the deepest press, where the rate is
+nought; and comes back in from the other side to home. A read of the ratio finds nothing changed, and what changed is
+the times round, by one. It is one for any push that only pushes back and loses nothing, since the rate can only fall
+and so passes nought once. A ball rolled at a soft lump comes back, with one crossing, or goes over, with none; stopping
 exactly on top is the tie (R1715).
 
 Put a wall behind the light ball and two kicks, ball then wall, make a turn by the handover of √(m/M); the kicks
@@ -4972,18 +4984,18 @@ full hit is all a, the cue ball stopping; a graze is all b; and the energy is sh
 slope 1, 45° (a half-ball hit is a 30° cut, 3/4 to 1/4). The engine's own cut slope, across over along, is √(b/a).
 
 The split of speed on a full hit, (1 + e)/2 to the object ball and (1 − e)/2 kept by the cue ball, also sums to 1, but
-that 1 is a total kept between two balls: buckets. The three pages `relation-space.html`, `k-capacity.html` and
-`k-chord.html` draw the cut from the centre the turn puts on the relation space, with each of the K places or pointers
-a cut as well, K cuts held at once on the energy's chord. No new number (R1698).
+that 1 is a total kept between two balls: buckets. On three pages, `relation-space.html`, `k-capacity.html` and
+`k-chord.html`, the cut is drawn as a spoke from the turn's centre to the energy's chord, and so is each edge of the K
+places. No new number (R1698).
 
 **Audited** (ENG). Every arithmetic call counted over 60 shots: contact, push direction and mass ratio use no angle and
 no trig function; trig entered once a shot, the aim turned to a direction, 12 or 13 calls whatever the shot did. The
-dual vantage sat in the integrator and in two jobs not predicted, the stop and the order of pairs; both come off:
-with no sweep over all balls the original to the bit on 60 of 60 shots, and with every pair resolved together from the
-tick's start, independent of numbering, 60 of 60 within 10⁻⁹ and all 15 challenges solved, parting only where contacts
-chain within one tick. Four predictions were killed. Since PSV the aim and the white's leaving direction are held as
-pairs, divided once: zero trig calls against 13 a shot, an angle only where a writer writes one, the 15 reference shots
-solved as before and the break moved by 7·10⁻¹¹ of a table.
+dual vantage sat in the integrator and in two jobs not predicted, the stop and the order of pairs; both come off: with
+no sweep over all balls the original to the bit on 60 of 60 shots, and with every pair resolved together from the tick's
+start, independent of numbering, 60 of 60 within 10⁻⁹ and all 15 challenges solved, parting only where contacts chain
+within one tick. Five predictions were killed. Since PSV the aim and the white's leaving direction are held as pairs,
+divided once: zero trig calls against 13 a shot, an angle only where a writer writes one, the 15 reference shots solved
+as before and the break moved by 7·10⁻¹¹ of a table.
 
 **On slopes, and the bridge across its aims** (PEB, runs 1 to 5). With the aim and the cue's tilt held as half-slopes
 and the cut kept as its sine, every shot plays as the angle path does, to 10⁻¹², with no trig call. Held as one shot
@@ -4993,9 +5005,12 @@ first order (×3.6 and ×4.2 for each ×4), the same outcome on 36 of 36 shots: 
 clock".
 
 The table's own edges are of two kinds, contact order changing (rest places linear in the distance to the edge) and a
-graze (√distance on the side where the contact happens, the cut's own √(1 − f²)). With the clipped rules made events,
-160 of 184 pieces were held, most by 6 leaves; of the 24 left, 5 hide a jump the map missed and 19 converge slowly,
-cause not found. Killed: P2, P3, P4, runs 2 and 3's maps, run 5's S2 at 87% against 90%.
+graze (√distance on the side where the contact happens, the cut's own √(1 − f²)). On three maps, a cut, two rails and
+the break, 107 of 284 pieces were held by the bridge, where 90% was foretold (run 4). With the clipped rules made
+events, and the break left out, 160 of 184 were, most by 6 leaves (run 5); of the 24 left, 5 hide a jump the map missed
+and 19 converge slowly, cause not found. Killed: P2, P3 and P4; runs 2 and 3's maps; run 4's Q3 above, its two clauses
+on grazes (Q3a, Q3b) and Q4, that a piece costs more leaves with each contact; run 5's S2, at 87% against 90%, and the
+root's clause of its S3.
 
 **One top** (R1449; PEX, PTA, MJA). The engine's constants are each stated in terms of the one above, a/b · b/c = a/c,
 one amount at the top: every number a ratio of the ball's radius R or the table's pull G, the tick a share of √(R/G).
@@ -5018,44 +5033,43 @@ on 2.04 million collisions the bound 10⁻¹² + 64ε/g² held, the largest erro
 tick 0.96 to 1.07. The one need: a mass not following its size parts from the textbook by exactly 2/1.343 until carried
 in. It does not show the single vantage is the better engine.
 
-**A flight, many writes** (CNB). In a vacuum every shape number is a fraction of the launch slope s: range share 2s/(1
-+ s²), the same at s and 1/s and greatest at the corner; the apex at half range, at slope s/2 from the cannon; the
-landing at −s; g only writes how far and how long. With air the shape depends only on β = v₀²/(gL), L the drag length:
-any (v₀, g, L) with one β flies one shape to 10⁻¹¹, the best slope falls below the corner, and the flat shot of each
-pair carries farther.
+**A flight, many writes** (CNB). In a vacuum every shape number is a fraction of the launch slope s: range share 2s/(1 +
+s²), the same at s and 1/s and greatest at the corner; the apex at half range, at slope s/2 from the cannon; the landing
+at −s; g only writes how far and how long. With air the shape depends only on one more number, v₀²/(gL), v₀ the speed at
+the launch and L the drag length: any (v₀, g, L) that share it fly one shape to 10⁻¹¹, the best slope falls below the
+corner, and the flat shot of each pair carries farther.
 
-A real flight has many writers (gravity, air, wind with height, spin, the surface), each adding a ratio, and one read
-of the path cannot sort which did what. Pool is the clean case, little written between contacts; a flight the
-opposite. A uniform sphere's pull is (4/3)GρR times its cosine-weighted share π(R/d)², exactly as an evenly glowing
-sphere's light. Checked one write at a time (CNB runs 1 and 2, exact).
+A real flight has many writers (gravity, air, wind with height, spin, the surface), each adding a ratio, and one read of
+the path cannot sort which did what. Pool is the clean case, little written between contacts; a flight the opposite.
+Checked one write at a time (CNB runs 1 and 2, exact).
 
-**The swarm engine** (VSK; `swarm-engine.js`). Vicsek et al.'s flock (1995): N points at one speed, each taking the
-mean heading of those within r plus a turn within η/2. The mean heading is the neighbours' pairs added and divided once
-by the length; the noise is a turn (p, q) by tangent addition, drawn even in the sector by rejection against the bound
+**The swarm engine** (VSK; `swarm-engine.js`). Vicsek et al.'s flock (1995): N points at one speed, each taking the mean
+heading of those within r plus a turn within η/2. The mean heading is the neighbours' pairs added and divided once by
+the length; the noise is a turn (p, q) by tangent addition, drawn even in the sector by rejection against the bound
 pair, the writer's, so that evenness in angle is the model's declared law, not the stage's. One step agrees to
 3.3·10⁻¹⁶; the order parameter against noise and density within the seeds' scatter at 16 seeds; zero trig in 3.65·10⁹
-particle-steps against the angle route's 3 a particle-step. The critical exponents were reproduced on neither route (β
-0.16 to 0.20 against 0.45 ± 0.07): the fit's failure, not the vantage's, and not counted against either (Grégoire and
-Chaté 2004 contest continuity). Checked by `runs/vsk/engine-check.mjs` against `vicsek.py`.
+particle-steps against the angle route's 3 a particle-step. The critical exponents were reproduced on neither route (the
+order's, 0.16 to 0.20 against 0.45 ± 0.07): the fit's failure, not the vantage's, and not counted against either
+(Grégoire and Chaté 2004 contest continuity). Checked by `runs/vsk/engine-check.mjs` against `vicsek.py`.
 
-**Laws and memory.** The engines keep a law, not a history. Tangent addition, w(s)·w(1/s) = −1 and Euler's formula
-hold for every pair of steps at once: what steps do is a law, given; which steps were taken is a history, and only
-history needs keeping. A law leaves an empty place (n, or s) that a read fills (which slope, now) or a count (how
-many, so far); it shortens a chain of writes to its least, and the least is one counted step, never zero: "the law
-gives the expression; one write fills its empty place". A law is a synthesis across reads (R1332) and is held where it
-is stated.
+**Laws and memory.** The engines keep a law, not a history. Tangent addition, w(s)·w(1/s) = −1 for the turn's writing
+w(s) = (1 + is)/(1 − is) (§7), and Euler's formula hold for every pair of steps at once: what steps do is a law, given;
+which steps were taken is a history, and only history needs keeping. A law leaves an empty place (n, or s) that a read
+fills (which place) or a count (how many, so far); it shortens a chain of writes to its least, and the least is one
+counted step, never zero: "the law gives the expression; one write fills its empty place". A law is a synthesis across
+reads (R1332) and is held where it is stated.
 
 What is kept is a count laid over writes, held only in things: a number with nothing holding it is nowhere in the
 world. The geometry keeps no memory and no unit; a count keeps memory and no unit; a write both.
 
-Of 125 laws the series states, 23 are chains (the middle denominators cancel) and 10 shared sums, against three
-quarters predicted: the prediction killed, and chains and shared sums are how laws look that relate reads to each
-other, not every law (LWS). Of the same 125, 82 carry π or e; by a rule written first (restatable in slopes and
-shares, fractions and roots only, exact to 10⁻³⁰), 30 are notation, 10 of 11 projections and identities, 20 of 34
-chart laws and 0 of 32 limits; π or e is content only where a limit is taken, where a chart or total is what the law
-states, or in a whole turn as a period (PIE, NTN, HLX). Across eight further lists from Wikipedia, classed blind,
-exact restatement held for 335 of 358 of the chart cases, and the edge between a direction and an amount of turn never
-settled (DVB to DVJ).
+Of 125 laws the series states, 23 are chains (the middle denominators cancel) and 10 shared sums, against three quarters
+predicted: the prediction killed, and chains and shared sums are how laws look that relate reads to each other, not
+every law (LWS). Of the same 125, 82 carry π or e; by a rule written first (restatable in slopes and shares, fractions
+and roots only, exact to 10⁻³⁰), 33 are notation, three of them since HLX: 10 of 11 projections and identities, 20 of 34
+chart laws, 3 of 4 laws of loops, none of 32 limits, and not the one of Kepler's, a whole turn; π or e is content only
+where a limit is taken, where a chart or total is what the law states, or in a whole turn as a period (PIE, NTN, HLX).
+Across eight further lists from Wikipedia, classed blind, exact restatement held for 335 of 358 of the chart cases, and
+the edge between a direction and an amount of turn never settled (DVB to DVJ).
 
 ## 15. The cycle, measured
 
@@ -5080,11 +5094,13 @@ the one cycle of §5 stand without it. Nor is it a result. It fails where a writ
 nucleus decaying is the open case (R1435).
 
 **The tick's bound** (TCK). The cycle has no tick (§4; R1877), so this is a limit on any that a law of motion might be
-given. A finite tick turns the periapsis back by C(e)·(2πh/P)² an orbit (C = −1.81 at Mercury's eccentricity, −3.95 at
-½), so Mercury puts any tick under 3·10⁻⁷ of its orbit (2.4 s) and the double pulsar under 0.05 s. Reads from the retarded place are excluded, and on the binary pulsars the aimed read fails
-too (π(4μ/M)(v/c)³ an orbit, 1.2·10⁸ times the double pulsar's allowance), so only the present read, Newton's, passes
-(R1503, R1506). One shared tick is the dual vantage's (ENG, PEB); late reads at the speed of light break angular
-momentum by 4π(μ/M)(v_rel/c) an orbit, aimed reads lose only third order (RWC runs 3 and 4; Laplace 1805; in general
+given. A finite tick h turns the periapsis by C(e)·(2πh/P)² an orbit, backward, P the period and e the eccentricity (C =
+−1.81 at Mercury's, −3.95 at ½), so Mercury puts any tick under 3·10⁻⁷ of its orbit (2.4 s) and the double pulsar under
+0.05 s. Reads from the retarded place are excluded, and on the binary pulsars the aimed read fails too. With it the
+period would lengthen by π(4μ/M)(v/c)³ of itself an orbit, μ the reduced mass, M the whole mass and v the speed of one
+body past the other, 1.2·10⁸ times what the double pulsar allows. So only the present read, Newton's, passes (R1503,
+R1506). One shared tick is the dual vantage's (ENG, PEB); late reads at the speed of light add 4π(μ/M)(v/c) of itself to
+the angular momentum an orbit, and aimed reads add to it at third order only (RWC runs 3 and 4; Laplace 1805; in general
 relativity aberration is cancelled by velocity terms, Carlip 2000); a clock per pair keeps momentum exactly. Open: a
 first read, whether the limit is reached.
 
@@ -5119,17 +5135,20 @@ functional equation), which a Cauchy map in energy gives (by quadrature to 10⁻
 run 2; run 1's quadrature failed at the shortest tick and is recorded killed) and no map with a least energy can (Paley
 and Wiener 1934; Khalfin 1957). The map is paint, the play's (R1695).
 
-**Three regimes.** Given a threshold E^p and a cutoff Λ, the same map has three regimes: at short ticks the rate is
-h·ΔE², ΔE the spread (0.9999 of it at h = 0.01/Λ); then a plateau, Γ − ln|Z|²/h, Z the pole's residue (within 0.2% at 1
-to 10 lifetimes); and past a crossover t_L, 25 to 55 lifetimes on the four sets, a power law t^(−2(p+1)). To 1% the
-tick does not matter only on a window, from 100·|ln|Z|²| lifetimes (3.5, 0.35 and 0.035 with the line 10, 100 and 1,000
-widths above the threshold) to a few lifetimes short of t_L, wider as the threshold recedes. Two predictions were
-killed there: ln|Z|² is negative at p = 3/2, where the cycle hastens the decay at every tick up to the crossover, by
-4.75 times at its worst (the anti-Zeno effect; Kofman and Kurizki 2000); and the window's top lies 3.3 to 5.9 lifetimes
-under t_L, not within 3, the pole and the background beating.
+**Three regimes.** Given a threshold, from which it rises as E^p, and a cutoff Λ, the same map has three regimes: at
+short ticks the rate is h·ΔE², ΔE the spread (0.9999 of it at h = 0.01/Λ); then a plateau, Γ − ln|Z|²/h, Z the pole's
+residue (within 0.2% at 1 to 10 lifetimes where the line stands 100 of its widths or more above the threshold, and 2% to
+13% off where it stands 10); and past a crossover t_L, 25 to 55 lifetimes on the four sets tried (p = ½ at 10, 100 and
+1,000 widths, and p = 3/2 at 100), a power law t^(−2(p+1)). To 1% the tick does not matter only on a window, from
+100·|ln|Z|²| lifetimes (3.5, 0.35 and 0.035 with the line 10, 100 and 1,000 widths above the threshold) to a few
+lifetimes short of t_L, wider as the threshold recedes. Two predictions were killed there: ln|Z|² is negative at p =
+3/2, where the cycle hastens the decay at every tick up to the crossover, by 4.75 times at its worst (the anti-Zeno
+effect; Kofman and Kurizki 2000); and the window's top lies 3.3 to 5.9 lifetimes under t_L, not within 3, the pole and
+the background beating.
 
-**The least tick for a bit.** The least tick that can write a certain bit is the stage's total in units of ħ/E,
-(π/2)·ħ/E (Margolus and Levitin 1998; held on 1,000 spectra), the corner at half of it.
+**The least tick for a bit.** In the least tick that can write a certain bit, the phase of the state written on, at its
+mean energy above its lowest, goes a quarter turn: the stage's total, from home to the horizon, the corner at half of it
+(Margolus and Levitin 1998; held on 1,000 spectra). The tick in its unit is the run's (`plans/zno-plan.md`).
 
 **An ion that kept its contrast.** On measurements: one pair of a ¹⁷¹Yb⁺ ion's states kept a Ramsey contrast of 0.816
 after 960 s (Wang et al. 2021, the points recovered from the figure's drawing), so keeping writes land on that pair no
@@ -5150,10 +5169,10 @@ everything at the limit. Nothing here finds a tick, or says whether a decay is w
 is classical, a reproduction (R1598) with four clauses killed; the reading, two kinds of write with two limits, is ours
 and was not searched for.
 
-**When a write lands, and how much of one** (DCH). A write lands at a meeting, on no tick, and it is mostly a part of
-one: its size is set by how far the third party met is turned. On measured atoms and molecules the contrast is lost by
-the count of meetings, and the loss starts level. Three predictions were killed, on the apparatus and not on the
-meeting.
+**When a write lands, and how much of one** (DCH). A write lands at a meeting, and no tick is needed to say when; it is
+mostly a part of one: its size is set by how far the third party met is turned. On measured atoms and molecules the
+contrast is lost by the count of meetings, and the loss starts level. Three predictions were killed, on the apparatus
+and not on the meeting.
 
 ZNO found no tick, and a pair that turned about 10¹³ times with at most a fifth of a keeping write landed: a pair's own
 turning does not write. The hypothesis says what does, a write records a read (R1319), and physics has measured it as
@@ -5209,13 +5228,13 @@ exact). A thousand meetings at a = 99/101 leave 2·10⁻⁹ of the contrast, nev
 of one record, 2003). Quantum mechanics is put in, the seven points are one experiment's, and the chord against the arc as the
 test was looked for in two searches and not found, which is thin.
 
-**What follows.** So on these measurements a write lands at a meeting, by the count of meetings and on no tick; its
-size is 1 − a, a share set by the slope at which the third party is left; and it starts level because the kick has a
-variance. ZNO's ion, read so, had at most 0.204 of a whole write's worth land in 960 s, over every meeting in that
-time. Every piece is decoherence theory (Joos and Zeh 1985; Zurek 1991), a reproduction (R1598) with three predictions
-killed. Nothing here says whether a record never read is a write (Chapman et al. 1995 regained the contrast by
-selecting on the photon). By the wording of §4 it is one, kept in the world whether or not anyone reads it (R1746);
-that is the wording's doing and not a measurement's. The reading is ours and was not searched for.
+**What follows.** So on these measurements a write lands at a meeting, by the count of meetings, and no tick is needed
+to say when; its size is 1 − a, a share set by the slope at which the third party is left; and it starts level because
+the kick has a variance. ZNO's ion, read so, had at most 0.204 of a whole write's worth land in 960 s, over every
+meeting in that time. Every piece is decoherence theory (Joos and Zeh 1985; Zurek 1991), a reproduction (R1598) with
+three predictions killed. Nothing here says whether a record never read is a write (Chapman et al. 1995 regained the
+contrast by selecting on the photon). By the wording of §4 it is one, kept in the world whether or not anyone reads it
+(R1746); that is the wording's doing and not a measurement's. The reading is ours and was not searched for.
 
 **One write by many reads** (QND). A write of one slot in eight was synthesized from 110 reads holding 0.176 bits each,
 the pivot moved between them, and it came out as the arithmetic says with nothing fitted. Nothing was killed.
@@ -5235,8 +5254,8 @@ record's gain are two sides of one meeting, and the gain is never the faster.
 
 **What a read holds.** One read holds 0.45 bits at full contrast and c²/(4 ln 2) at small contrast c, the level start
 again; bits do not add (a cycle of four holds 1.40, not 1.80); and the chance that the kept slot is wrong falls, late,
-by the neighbours' overlap a read (0.0834 a read against 0.0792 at full contrast). From a flat start, 100,000 simulated
-sequences keep each slot as often as the paint weights it, within 1.9 standard errors.
+by the neighbours' overlap a read (its logarithm by 0.0834 a read against the overlap's 0.0792, at full contrast). From
+a flat start, 100,000 simulated sequences keep each slot as often as the paint weights it, within 1.9 standard errors.
 
 **The field measured.** On the measurement, at the paper's stated numbers (contrast 0.674, a photon's turn 0.233π, four
 pivots in random order, 110 atoms in 0.0256 s, the cavity's time 0.130 s, a mean of 3.82 photons, 2,000 sequences) and
@@ -5244,9 +5263,10 @@ with nothing fitted: the eight peaks of the paper's histogram, read from its pic
 0.145, 0.098, 0.058, 0.032 against simulated 0.036, 0.089, 0.149, 0.163, 0.142, 0.100, 0.057, 0.032, all eight inside
 the band for 2,000 sequences; the share of sequences that settle is 0.769 against the paper's 0.77; and the kept slots
 follow the paint as it stood at the middle of the reading (a mean of 3.46 against 3.82·e^(−T/2T_c) = 3.461, not blind,
-and the paper's own account). The stream wrote by itself, a photon lost, in half the sequences while it was read.
+and the paper's own account). In the simulation the number of photons changed by itself, by one lost or gained, in half
+the sequences while it was read.
 
-**What the write cost.** A read there holds 0.176 bits, so 3 bits need at least 17 reads and the play used 110; the
+**What the write cost.** A read there holds 0.176 bits, so 3 bits need at least 18 reads and the play used 110; the
 record holds 1.14 bits at 10 reads and 2.74 at 110. The reads a write costs were tested only weakly (the paper's "after
 ~50 atoms" of two sequences against a simulated median of 49). Two predictions could not be tested: the paper draws the
 same slot read again and the stream's own steps down, and states no number for either.
@@ -5277,8 +5297,8 @@ it, wherever the pivot stands. The meeting is the loss; the later read sorts.
 **What one read tells and gives back.** These pivots all lie on one ring, the one through the third party's two states
 (§13). There one read tells I = D·w of the way (the papers' K, a letter kept here for the capacity) and gives back E =
 max(|c|, a) of the contrast, and E² + I² = 1 only at the midline (nothing told, everything given back, as two halves
-half a period apart), at the corner pivot (D told, nothing given back) or when a = 0; between them it falls short by
-a²w² or D²c² (Englert 1996; Björk and Karlsson 1998; Englert and Bergou 2000).
+half a period apart), at the corner pivot (D told, nothing given back) or when a is 0 or 1; between them it falls short
+by a²w² or D²c² (Englert 1996; Björk and Karlsson 1998; Englert and Bergou 2000).
 
 **Off that ring** (R1839). A pure third party can be read with nothing lost at every share of telling, and not at the
 ends alone: E² + I² = 1 at every read whose two answers come evenly, on the ring or off it, from D told to nothing
@@ -5306,12 +5326,16 @@ for a pure third party at any G above 0: it gives back √(a² + G²D²), 0.721 
 
 **One photon and its polarization.** On the measurements, the points taken from the e-prints' own figure files as
 coordinates, every predicted contrast times the empty interferometer's stated 0.98, and nothing fitted but the chart of
-one figure (its axis's origin and sense). Schwindt, Kwiat and Englert (1999), one photon with its polarization the
-third party: the unread pair's contrast follows 0.98·a and I at the corner pivot follows D (rms 0.004 and 0.001, within
-the 1° allowed on a plate's setting); at purity 0.65, V follows 0.98·p·a and I follows p·D (0.010, 0.017); with the
-third party fully mixed I and V stay under 0.052; and one half's contrast, as the pivot is moved, follows |V_u ⊞ c| in
-four series of 80 points (rms 0.005 to 0.012), the settings of no contrast read at −15.67 and +60.70 on the figure's
-axis against −15.68 and +60.68, the fully mixed series at 0.981 and 0.975 at its midline and across it.
+one figure (its axis's origin and sense). Every miss given here allows 1° on a plate's setting; at the settings as
+stated they are given at the end. Schwindt, Kwiat and Englert (1999), one photon with its polarization the third party:
+the unread pair's contrast follows 0.98·a and I at the corner pivot follows D (rms 0.004 and 0.001); at purity 0.65, V
+follows 0.98·p·a and I follows p·D (0.010, 0.017); with the third party fully mixed I and V stay under 0.052; and one
+half's contrast, as the pivot is moved, follows |V_u ⊞ c| in four series of 80 points (rms 0.005 to 0.012), the settings
+of no contrast read at −15.67 and +60.70 on the figure's axis against −15.68 and +60.68, the fully mixed series at 0.981
+and 0.975 at its midline and across it. At the settings as stated the first two misses are 0.019 and 0.006 and the
+others 0.021 to 0.049. One prediction more, I at the pivot τ = tφ against D², held by the allowance alone (0.018, for
+0.034 as stated and a band of 0.030), and in the series with its plate at 10° one point as stated lies outside its band
+(0.153 off, for 0.120).
 
 **A third party read far away.** Ma et al. (2013), the third party a second photon read far away: ten points on the arc
 scaled by the authors' own factors, none farther from it than one of its own bars.
@@ -5353,10 +5377,10 @@ holds no more with the best pivot at each read. The goes doubled stretch no plac
 
 **The chance of a slot.** Off an edge, with the paint a leftover half-slope u from it, the chance that the edge's slot
 is kept is the product of the densities along the handover's orbit, Π 1/(1 + u_j²) with u_(j+1) = u_j ⊕ u_j, equal in
-fractions to U²(1 + u²)/(L²u²(1 + U²)), U the orbit's last (Fejér's kernel in the writer's chart). Over paint even in
-the turn the sharpness, the mean of (1 − u²)/(1 + u²), is exactly N/(N + 1), N = L − 1 the passes, so Holevo's variance
-is (2N + 1)/N², the paper's 2/N + 1/N²: the pair (N, √(2N + 1)) on the hypotenuse N + 1, the deviation a leftover slope
-(R1697).
+fractions to U²(1 + u²)/(L²u²(1 + U²)), U where the orbit stands after the last read (Fejér's kernel in the writer's
+chart). Over paint even in the turn the sharpness, the mean of (1 − u²)/(1 + u²), is exactly N/(N + 1), N = L − 1 the
+passes, so Holevo's variance is (2N + 1)/N², the paper's 2/N + 1/N²: the pair (N, √(2N + 1)) on the hypotenuse N + 1,
+the deviation a leftover slope (R1697).
 
 **Median and mean.** The leftover parts the two measures. The nearest edge is kept in 0.7737 of the records, and the
 median of |u| falls as 1/L (0.2705 of a slot's width), the limit's scaling, from the first; the mean of |u| falls as
@@ -5437,10 +5461,12 @@ arrive whole.
 ln 2 + [ln(1 + (Tⁿs)²) − ln(1 + s²)]/n: under the Cauchy the mean stretch is ln 2 exactly, one bit a pass
 (Kolmogorov–Sinai), checked in fractions, along 10⁷ orbit points (within 3·10⁻⁶), on LIGO (0.229% under) and KiDS
 (0.016% over). Another law leans by its relative entropy to the Cauchy, KL(ν‖μ)/ln 2: Bayes–Laplace 0.0323 bits,
-Jeffreys 0.543, a log-normal matched to the Cauchy's quartiles 0.0409; the lean never rises (data processing), so the
-cycle carries every law to the Cauchy, as sums are carried (CNS). What a pass forgets is H(b₁ | T(s)) = 1 − [KL(ν‖μ) −
-KL(T#ν‖μ)]/ln 2: one whole bit under the Cauchy, 0.972, 0.764 and 0.977 under the rivals; LIGO and KiDS within bias.
-This moves the premise to the law the cycle drives everything to; it does not remove it.
+Jeffreys 0.543, a log-normal matched to the Cauchy's quartiles 0.0409; the lean never rises (data processing), and for a
+law with a density and a finite lean it goes to nothing, as sums are carried (CNS). A law with no density need not go
+there: half at 1/√3 and half at −1/√3 stays so for ever (§5, "With no density asked"). What a pass forgets is H(b₁ |
+T(s)) = 1 − [KL(ν‖μ) − KL(T#ν‖μ)]/ln 2: one whole bit under the Cauchy, 0.972, 0.764 and 0.977 under the rivals; LIGO
+and KiDS within bias. This moves the premise to the law that any density comes to, pass after pass; it does not remove
+it.
 
 **Where letting go costs.** The read keeps nothing (Bennett 1973), and the write with its record, s ↦ (b₁, T(s)), is
 one to one, undone in fractions (CBU run 6, CNS run 2). Only dropping the record, (b₁, T(s)) ↦ T(s), is two to one
@@ -5458,12 +5484,13 @@ a pass needs each of 2ⁿ slots to carry 2⁻ⁿ, the Cauchy alone (Parry 1964; 
 
 **A turn kept through the cycle** (KSC). The step here is §10's, the small turn two boosts leave (THP), taken again and
 again; the question is what the cycle keeps of the whole turn. Kept through the cycle in K slots of the frame's turn,
-the step is held to log₂ K binary digits of a turn and its rounding repeats: nothing is kept until the step reaches
-past the middle of home's slot (K = 256 here), and above it the drift is linear; the count of steps with the one step
-pair keeps the whole exactly in 29 bits (KSC run 1). Laid about the kept frame with the thumb at the step's own scale,
-the slots keep a turn at every K and the drift falls one to three orders at the same K; with the thumb geared by the
-one-bit read, K = 2 and no call, the drift stops at a leftover slope of 0.0026, paid for by a thumb that gains a bit
-each step (KSC run 2).
+the step is held to log₂ K binary digits of a turn and its rounding repeats: nothing is kept until the step reaches past
+the middle of home's slot (K = 256 here), and above it the drift is linear; the count of steps with the one step pair
+keeps the whole exactly in 29 bits (KSC run 1). Laid about the kept frame at the step's own scale (the scale is the
+slope that is counted as the read's 1), the slots keep a turn at every K, and from K = 8 up the drift falls by one to
+three orders at the same K; at K = 2 it falls by half and at 4 to between a quarter and a fifth. With the scale geared
+by the one-bit read, K = 2 and no call, the drift stops at a leftover slope of 0.0026, paid for by a scale that gains a
+bit each step (KSC run 2).
 
 **Memory in the gear.** When the step varies, the count's shortcut is gone and the one-bit cycle follows only with
 memory in its gear: a gear that only converges fails, one that re-opens follows a smooth change but sinks below a jump,
@@ -5471,23 +5498,23 @@ and a floor on its step bounds a jump's lag (a leftover slope of 0.21 here) by g
 
 **No call in the read.** The slots need no call: read by the handover's signs they are the slots the angle route gives
 at every K to 2²⁰, and the kept middle needs only square roots; a gear moved in equal weight is no cheaper than one
-moved in the slope, so the read is free in weight and the thumb's write cheapest in the slope (KSC run 4, HOV's route).
-KSC's errors are leftover slopes, the whole's pair against the kept frame's with whole turns counted, and runs 1 to 3's
-angles are the writer's (R1697); carried again with every transcendental call barred, the whole turn's slots read by
-the handover on the frame's pair, they come out the same in every slot and slope, the whole turns counted only when the
-kept pair keeps its sign (KSC runs 5 and 6).
+moved in the slope, so the read is free in weight and a write of the scale cheapest in the slope (KSC run 4, HOV's
+route). KSC's errors are leftover slopes, the whole's pair against the kept frame's with whole turns counted, and runs 1
+to 3's angles are the writer's (R1697); carried again with every transcendental call barred, the whole turn's slots read
+by the handover on the frame's pair, they come out the same in every slot and slope, the whole turns counted only when
+the kept pair keeps its sign (KSC runs 5 and 6).
 
 **A step at random, a zoom, a period.** With the step drawn at random, a one-bit gear keeps the median and the whole
-drifts from it by the mean's excess; its memory pays only on a play with memory of its own, and a play with none is
-kept only by holding more of each step in the read (KSC run 7). A floor carried as an amount ties the gear to one zoom
-of the play; for a gear with no amount, a ratio floor or the gear in the log of the thumb, a zoom is only a move of its
-start (KSC run 8, R1449, R1635). On a periodic play a gear whose moves up and down undo each other falls into an exact
-cycle and carries its start for ever as which cycle, its record bounded; a ratio floor never repeats, pays about six
-bits an act, and still keeps part of its start (KSC run 9).
+drifts from it by the mean's excess; its memory pays only on a play with memory of its own, and a play with none is kept
+only by holding more of each step in the read (KSC run 7). A floor carried as an amount ties the gear to one zoom of the
+play; for a gear with no amount, a ratio floor or the gear in the log of the scale, a zoom is only a move of its start
+(KSC run 8, R1449, R1635). On a periodic play a gear whose moves up and down undo each other falls into an exact cycle
+and carries its start for ever as which cycle, its record bounded; a ratio floor never repeats, pays about six bits an
+act, and still keeps part of its start (KSC run 9).
 
 **The same write, against a mean carried** (SWN). On a measured stream, the solar wind's density, the one-bit write
-keeps the thumb at the stream's median by a count, half the hours above it, where a mean carried at the same rate has
-43% above it (SWN run 1, R1605).
+keeps home at the stream's median by a count, half the hours above it, where a mean carried at the same rate has 43%
+above it at a rate of a sixteenth and 47.5% at a quarter (SWN run 1, R1605).
 
 **How deep a cycle settles on a stream** (MBY, MBM, NTS, BYT; R1810). The depth is the stream's and the rate's together:
 how long the stream stays in a slot, against how long the cycle takes to win back a level. It is the cycle's K on the
@@ -5498,8 +5525,9 @@ slot, written over its spells (`runs/mbm/mbm.py`, `mbm3.py`).
 
 *The humidity.* On the relative humidity at Jena the spells are of where the stream stands: dry air leaves a slot four
 to nine times sooner than humid, and the law written over thirds of the humidity's own share meets the cycle at acts of
-10 to 40 minutes, where one mean time to leave over all starts, set long by the humid ones, puts it 0.14 to 0.29 bits
-too deep (`runs/nts/nts5.py` to `nts7.py`).
+10 to 40 minutes, where one mean time to leave over all starts, set long by the humid ones, puts it 0.14 to 0.22 bits
+too deep. At 80 minutes the one mean is 0.29 out, and the law by thirds missed there as well, which killed that
+prediction (`runs/nts/nts5.py` to `nts7.py`).
 
 *The Earth's field.* A measured stream holds a byte: the Earth's field, read once a second against its own size at
 middle and low latitudes, does not leave a byte's slot in a week, a storm included, and there the cycle's depth is set
@@ -5515,18 +5543,20 @@ months of 2024 and the first in another month, where a day's measure gives 11 an
 times as slowly at a tenth of the rate (`runs/byt/byt7.py`). Read at one act in one to thirty seconds, the depth steps
 1.22 for each tenth of the rate at one station once local bursts are taken out, and 1.27 at another with a storm in the
 span; a walk read so steps 0.6 to 1.0 from one step set to the next, so no one walk measures the step
-(`runs/byt/byt10.py`). Most of the 1.22 is where the cycle puts its pivot on a step deeper: set on the value instead,
-the field steps 0.89, near what its times in a slot give (0.78), and at the other station 1.07, which is the climb back
-from its storm: with the storm's two days taken out it steps 0.76 (`runs/byt/byt11.py`, `runs/byt/byt12.py`).
+(`runs/byt/byt10.py`). Its times in a slot give 0.78 at the first. Most of what 1.22 has over that is where the cycle
+puts its pivot on a step deeper: set on the value instead, the field steps 0.89, and at the other station 1.07, which is
+the climb back from its storm: with the storm's two days taken out it steps 0.76 (`runs/byt/byt11.py`,
+`runs/byt/byt12.py`).
 
 **A swing read so** (SWB; R1832, R1836, R1864). Keeping tells where a swing is more closely than waits set beforehand
 do, but only while home is nearly right. This is what a kept place saves (§5, "A turn gone through again"), tried on a
 measured thing. A swing's height and rate go round the read's ring once a crossing of its middle, so home can stay at
-the middle of the path, and waiting does the turning. Take K = 2 and eight reads, and let each wait be a crossing and
-as much more or less as brings the middle of what the kept places leave to home. On a made swing that never dies down,
-its pace known, that leaves one place of 512 right round. With the waits set beforehand, whatever they are, no more
-than 32 can be told apart (exact; `runs/swing-byte/check.py`). So the swing turns by itself, and it is the keeping
-that tells it so finely.
+the middle of the path, and waiting does the turning. Take K = 2 and eight reads, and let each wait be a crossing and as
+much more or less as brings the middle of what the kept places leave to home. On a made swing that never dies down, its
+pace known, that leaves one of the 256 places from home to what lies across, and the first read tells which half of the
+ring as well: one place of 512 right round. With the waits set beforehand, whatever they are, no more than 32 of those
+can be told apart (exact; `runs/swing-byte/check.py`). So the swing turns by itself, and it is the keeping that tells it
+so finely.
 
 *The pace.* A measured swing gives no pace, so one has to be taken from its own crossings, and every wait is reckoned
 by it. If home is a little off the middle, crossings go long and short by turns, and a pace taken from the last one
@@ -5557,22 +5587,22 @@ swing, keeping does better in all twelve of the pendulums that have room for the
 limit, and not the camera. Each wait set by a kept place is reckoned from home, so a home that is off comes back at
 every read.
 
-The pace asks for no middle. The reads do only if the reader takes both sides of home to last alike. With home off the
-middle one crossing is long and the next short, and the reader can keep how long each lasted the last time round and
-set its waits by that. On the same recordings, read again, keeping then does better on all twelve pendulums with room,
-and a home a twentieth out costs the crane's reads next to nothing (`runs/swb/own_home_seen.py`; a perfect swing,
-computed, `runs/swb/own_home.py`). That is whole only for a swing that loses nothing. As one dies down, its long side
-is longer still the next time round. Said beforehand of a bridge deck let go on springs, the second of two
-(Martínez-López and others 2026), it was killed in part. With home off by a fifth the miss is 0.30 of what it is with
-the two sides taken alike, but it is still 1.75 times the miss with home not off, and 1.7 at most was foretold. So the
-limit moves out, from a twentieth of the width to past a tenth, and does not go.
+The pace asks for no middle. The reads do only if both sides of home are taken to last alike. With home off the middle
+one crossing is long and the next short, and how long each lasted the last time round can be kept, and the waits set by
+that. On the same recordings, read again, keeping then does better on all twelve pendulums with room, and a home a
+twentieth out costs the crane's reads next to nothing (`runs/swb/own_home_seen.py`; a perfect swing, computed,
+`runs/swb/own_home.py`). That is whole only for a swing that loses nothing. As one dies down, its long side is longer
+still the next time round. Said beforehand of a bridge deck let go on springs, the second of two (Martínez-López and
+others 2026), it was killed in part. With home off by a fifth the miss is 0.30 of what it is with the two sides taken
+alike, but it is still 1.75 times the miss with home not off, and 1.7 at most was foretold. So the limit moves out, from
+a twentieth of the width to past a tenth, and does not go.
 
-*The dying down.* A wide swing's pace changes as it dies down. One read from 142 degrees down (Kaheman and others
-2022), by the pace of its last crossing, has the first 3 bits of 8 right at least half the time while it swings past
-90 degrees, and the first 6 from 20 degrees to 8. The long and the short kept apart are no help with that. But a
-reader can also take the next round to change as the last one changed from the one before. That asks for its last four
-crossings and for no width. The middle miss by each way, in places of 512, eight reads, and last by waits set
-beforehand that allow for the change in the same way:
+*The dying down.* A wide swing's pace changes as it dies down. One read from 142 degrees down (Kaheman and others 2022),
+by the pace of its last crossing, has the first 3 bits of 8 right at least half the time while it swings past 90
+degrees, and the first 6 from 20 degrees to 8. The long and the short kept apart are no help with that. But the next
+round can also be taken to change as the last one changed from the one before. That asks for its last four crossings and
+for no width. The middle miss by each way, in places of 512, eight reads, and last by waits set beforehand that allow
+for the change in the same way:
 
 | The swing | By the last crossing | By the long and the short | And how the round changed | Set beforehand, by the same |
 | --- | --- | --- | --- | --- |
@@ -5598,12 +5628,13 @@ gives every figure here. So none of it speaks for the series over that account, 
 (R1698; `plans/swb-plan.md`).
 
 **The lean read from how a reading is taken** (FDD, FDC, GRC). Whitened LIGO H over L as a ratio of totals of d squared
-samples has law F(d, d): the Cauchy at d = 0, Jeffreys at 1, Bayes–Laplace at 2, d = 3 leaning least (0.0167 bits) and
-d = 2 and 4 sharing their lean exactly. On one segment every prediction held; on the other the order held and the sizes
-missed by 7% to 10% (two kills); the first's under-lean is H1 louder and quieter in stretches, the second's a single
-sample's law (kurtosis 3.24). Gamma-ray burst directions (GBM 4,441, BATSE 1,637): |tan RA| carries the Cauchy, lean
-nothing; |tan δ| leans 0.169 and 0.187 bits against its exposure's 0.170 and 0.184; every prediction held, the largest
-departure 1.76 sd.
+samples has law F(d, d): Jeffreys at 1, Bayes–Laplace at 2, and the ratio itself, not squared, the Cauchy. In all, d = 3
+leans least (0.0167 bits), then 2 (0.032), 4 (0.074) and 1 (0.543); at four slots 2 and 4 lean exactly alike (0.021). On
+one segment every prediction held; on the other the order held and the sizes missed by 7% to 10% at eight levels, and by
+as much as a quarter at the first few (two kills); the first's under-lean is H1 louder and quieter in stretches, the
+second's a single sample's law (kurtosis 3.24). Gamma-ray burst directions (GBM 4,441, BATSE 1,637): |tan RA| carries
+the Cauchy, lean nothing; |tan δ| leans 0.169 and 0.187 bits against its exposure's 0.170 and 0.184; every prediction
+held, the largest departure 1.76 sd.
 
 **A shift and a stretch, one write** (R1665, R1670). A write put together from moved pivots comes out the same by
 either: reading s against tan(3π/8) is shifting the paint by √2 − 1 and reading against 1 (no difference on a million
@@ -5621,18 +5652,20 @@ balance, never place" (ENS run 4).
 
 **A catalogue matched, and a word weighed.** Hipparcos-2 in Gaia DR3 at 2″: the same 1,850 pairs as a k-d tree on the
 sphere held whole, Gaia's published best neighbour for 99.73% (XMT). A word of K slots carries log₂ K less the paint's
-contrast with the stage, 8.000 bits a byte of the turn's paint and 7.50 of Jeffreys's, 47 of 47 within tolerance (WRI),
-the miss lying at the two ends, the corner whole (DGT). Reproductions: a radix tree on the Cauchy's distribution,
-bucket merging, interpolation search, a gnomonic grid match.
+contrast with the stage, 8.000 bits a byte of the turn's paint and 7.50 of Jeffreys's, 47 of 47 within tolerance (WRI;
+another prediction, the faces summed in the order of time, was killed, 15 of 28 numbers out), the miss lying at the two
+ends, the corner whole (DGT). Reproductions: a radix tree on the Cauchy's distribution, bucket merging, interpolation
+search, a gnomonic grid match.
 
 **Clusters, read as pairs.** A cluster's motion is a pair: the bearing scale-free, shared with the field; the speed's
-mode by parallax, the cluster's. The Pleiades: 96% of members at 83% purity, then with a second pivot at its parallax
-99%, tangential speed 31.90 against 32.02 km/s (PLM runs 3 and 4; runs 1 and 2 killed). The route frozen and run blind
-on 37 clusters (BLC, runs 1 to 12): clusters and members reproduced (90% recovery or more in 28 of 31), their edges not
-(purity not reproduced; lost where a second group shares the cone). The Hyades' convergent point from bearings alone,
-0.145° from the mean velocity's, every distance from one bridge (v_r) to 0.7% in the median, 46.32 against 46.43 km/s
-(HYC); by votes, one bit a star, no squares, 0.034° from the least-squares point, and with a tenth field stars 0.74°
-against 17.65° (CPV, both carried off at a quarter).
+mode by parallax, the cluster's. The Pleiades: 96% of members at 83% purity against one published list, then with a
+second pivot at its parallax 89% against the same list and 99% against that list and a later one together, tangential
+speed 31.90 against 32.02 km/s (PLM runs 3 and 4; runs 1 and 2 killed). The route frozen and run blind on 37 clusters
+(BLC, runs 1 to 12): clusters and members reproduced (90% recovery or more in 28 of 31), their edges not (purity not
+reproduced; lost where a second group shares the cone). The Hyades' convergent point from bearings alone, 0.145° from
+the mean velocity's, every distance from one bridge (v_r) to 0.7% in the median, 46.32 against 46.43 km/s (HYC); by
+votes, one bit a star, no squares, 0.034° from the least-squares point, and with a tenth field stars 0.74° against
+17.65° (CPV, both carried off at a quarter).
 
 **One bit an event.** Correlation from comparison bits with pivots at the ratio's quartiles: within 0.0038 of full
 resolution and 0.0006 of Van Vleck's one-bit correlator, no π (OBC). The Z's peak by votes, one bit an event: 90.758
@@ -5640,23 +5673,26 @@ against the Voigt fit's 90.765 GeV, the quartiles' half-width 1.698 against the 
 the PDG's (ZBW, 2,304 CMS dimuons).
 
 **Air showers.** Cosmic rays: a dipole within 0.1 to 0.4σ of Rayleigh, variance ratio 0.80 to 0.83 against 8/π² = 0.811
-(AUG); the spectral index within 1σ in three windows, the ankle at 5.4σ, one read holding about ¾ of the information
-and six all of it, blind 3.296 against 3.31 (CRS); Λ 49.6 ± 4.0 against 47.9 ± 2.9 g/cm² (XTL).
+(AUG); the spectral index within 1σ in three windows, the ankle at 5.4σ. One read holds about ¾ of the information in a
+narrow window and half in the wide one read blind, and six hold all of it; the blind index is 3.267 ± 0.051 by reads and
+3.296 ± 0.037 by the likelihood, against the published 3.31 (CRS; a second knee by reads was killed). Λ is 49.6 ± 4.0
+against 47.9 ± 2.9 g/cm² (XTL; the price of a bit was killed there, 0.530 for 0.480).
 
-**The beam, measured** (R1654). On the beam the reading is x = a − b = (1 − s)/(1 + s), the density over its travel
-1/(1 + x²); the next pick √2 − 1 after bit 0, 1 + √2 after bit 1. Here the step rule is chosen, as it need not be
-where the two are left to tip and drive the thumb (§5a; R1755); halving locks in O(log 1/ε) but follows no jump. A
-lock matched the full record's median within 3% to 9% and followed none of 36 jumps (RTD); a hold band lowered the
-steady error toward √(δ/2), beating the finer move by 0.69 to 0.77 (TOB); gear plus band settled at 0.095 to 0.115 in
-ln and followed 5- and 10-decade jumps in 40 to 66 cycles (BGR).
+**The beam, measured** (R1654). On the beam the reading is x = a − b = (1 − s)/(1 + s), the density over its travel 1/(1
++ x²); and the bench's own rule goes next to √2 − 1 after bit 0 and to 1 + √2 after bit 1. That rule is chosen, and it
+is not the write's (R1886); none is needed where the two are left to tip and drive the thumb (§5a; R1755). On the bench,
+halving locks in O(log 1/ε) but follows no jump. A lock matched the full record's median within 3% to 9% and followed
+none of 36 jumps (RTD); a hold band lowered the steady error toward √(δ/2), and its trade between settling and following
+is 0.69 to 0.77 of a finer move's (TOB); gear plus band settled at 0.095 to 0.115 in ln and followed 5- and 10-decade
+jumps in 40 to 66 cycles (BGR).
 
-The variance of the pivots, carried in six running sums with no sample stored, gave a tail index within 0.89 to 1.01
-of α on every stream, true where the centre was wrong (TIX), and matched Hill's estimator with about 256 kept values
-(HLR).
+The variance of the pivots, carried in six running sums with no sample stored, gave a tail index of 0.89 to 1.01 times α
+on every stream, true where the centre was wrong (TIX), and matched Hill's estimator with about 256 kept values (HLR).
 
-The loop's recovery (BTL runs 1 to 5), all of it the write's (R1699, R1700), is in §6: held scale at 1.013 and 0.993
-of the log filter's error, the turn's rational score 10% tighter (0.909 and 0.901 against √8/π = 0.900), efficiency
-sinc²(π/2K), the one-bit loop's predicted lead at small jumps killed.
+The loop's recovery (BTL runs 1 to 5) is all of it the write's (R1699, R1700), and what it hangs on is in §6 ("After a
+jump"). The runs' own figures: held scale at 1.013 and 0.993 of the log filter's error, the turn's rational score 10%
+tighter (0.909 and 0.901 against √8/π = 0.900), efficiency sinc²(π/2K), the one-bit loop's predicted lead at small jumps
+killed.
 
 **The two laws as Haar measures.** The Cauchy is the circle's Haar measure through the Cayley map, dx/x the ray's; ℂ×
 is ray × circle (Haar 1933; Hecke 1918, 1920; Tate 1950). So doubling keeps both, they combine as a product, and the
@@ -5694,9 +5730,9 @@ nothing.
 is never more for two put together than for the two added; the sum, the length and the larger are norms. Sized by the
 product, which is not one, the counts have no total (the cutoff only caps the logarithms' sum, independent amounts under
 a lid) and the paint never settles: ln s spreads as ln N, the ray's dx/x, more of the count landing in the end slots as
-N grows, while the map's K slots still hold all of it; the paint's quartiles at finite N are ±(½ + c/ln N), the
-lattice's rows giving c = γ − ½ and lowest terms c = γ − ½ − ζ′(2)/ζ(2) (Dirichlet's hyperbola method; a guess from the
-area alone, a smooth stand-in for the count, was killed, this one held blind at N = 10⁸ to 2·10⁻⁵).
+N grows, while the map's K slots still hold all of it; the paint's quartiles at finite N, of ln s over ln N, are ±(½ +
+c/ln N), the lattice's rows giving c = γ − ½ and lowest terms c = γ − ½ − ζ′(2)/ζ(2) (Dirichlet's hyperbola method; a
+guess from the area alone, a smooth stand-in for the count, was killed, this one held blind at N = 10⁸ to 2·10⁻⁵).
 
 **What the size does not touch.** What is the map's alone held without exception: the cull at K = 2, half the points
 each side of the corner, exactly, under all four sizes at every N. The four sizes are R1618's four ways two parts stand
@@ -5735,9 +5771,10 @@ passed through it drains to the ends, the weight between ½ and 2 falling from 1
 Bayes–Laplace and from 0.410 to 0.187 from the Cauchy, where the doubling brings Bayes–Laplace within 10⁻⁸ of the
 Cauchy's 0.409666 in twelve. Its bits are fair only under Minkowski's law, which has no density (Denjoy 1932, 1938;
 Salem 1943). Under a law with a density the n-th bit holds less each pass, 0.918, 0.865, … 0.596 at n = 24 under
-Bayes–Laplace and 0.976, 0.919, … 0.602 under the Cauchy, the shortfall 7.03 bits of 24 and rising where the doubling's
-stops at the lean, 0.0323; and its 2ⁿ slots hold weights from (2/π)·arctan(1/n) at the ends to (2/π)·arctan(1/F₂ₙ) at
-the alternating word, 2·10⁸ to 1 at n = 24.
+Bayes–Laplace and 0.976, 0.919, … 0.602 under the Cauchy, the shortfall 7.03 bits of 24 under Bayes–Laplace and 6.61
+under the Cauchy, and rising, where the doubling's stops at the lean, 0.0323 for Bayes–Laplace and nothing for the
+Cauchy; and its 2ⁿ slots hold weights from (2/π)·arctan(1/n) at the ends to (2/π)·arctan(1/F₂ₙ) at the alternating word,
+2·10⁸ to 1 at n = 24.
 
 **What its record costs.** The record is long: over the fractions with a + b ≤ 3·10⁴ the mean word is 72.6 bits,
 (6/π²)·ln²N to leading order (Yao and Knuth 1975), against the 28.0 that naming one of them needs.
@@ -5756,8 +5793,8 @@ Euclid's alone.
 
 **Against the map.** In the map's terms (R1687): the discrete side's own fold keeps no density map that culls. Its ds/s
 reaches neither end in any number of slots of equal weight, where the Cauchy reaches both in K (R1630); its 2²⁴ slots,
-cut at fractions, hold on the Cauchy density map what about 172,000 slots of equal weight would (24 less the 6.61
-short), the map's own edges being fractions only at home and the corner (Niven); and the cull's cost is fixed from K
+cut at fractions, hold on the Cauchy density map what about 172,000 slots of equal weight would (24 bits less the 6.61
+above), the map's own edges being fractions only at home and the corner (Niven); and the cull's cost is fixed from K
 where Euclid's is set by N.
 
 **What is known.** Every piece is classical (Euclid; Stern 1858; Brocot 1861; Minkowski 1904; Daniels and Parry 1962;
@@ -6065,10 +6102,13 @@ less 2/3, and Machin's identity (§11) is the one prime ratio 2/3 cancelling (St
 costs p, a root of that degree, and passes at different primes multiply: at 2 the first pass is free and each later
 one a square root, which is the handover (found so for sixteen K to 30).
 
-*Fermat's little theorem is how soon an edge comes back.* Under the K-fold an edge of M slots returns after as many
-passes as K's order among the remainders of M, never more than φ(M): at K = 2, three passes for M = 7, five for 31,
-seven for 127. For how many primes the handover visits every edge is Artin's conjecture, open; of the 9,591 odd primes
-below 100,000 it does for 3,603, a share 0.3757 against Artin's 0.3740 (Hooley 1967).
+*Fermat's little theorem is how soon an edge comes back.* Where K and M share no factor, an edge of M slots returns
+under the K-fold after as many passes as K's order among the remainders of M, never more than φ(M): at K = 2, three
+passes for M = 7, five for 31, seven for 127. The M slots here go right round. A read's M slots, from home to the
+horizon, have edges between those as well, and at an even K the edges between go over to the others and do not come
+back, seven of the thirteen at K = 2 and M = 7. For how many primes the handover visits every edge is Artin's
+conjecture, open; of the 9,591 odd primes below 100,000 it does for 3,603, a share 0.3757 against Artin's 0.3740 (Hooley
+1967).
 
 *Archimedes' polygons are the calibration.* K times the first slot's width is a quarter of the 2K-sided polygon drawn
 round the circle; by the handover's square roots alone it closes on the total by a factor of 4 a pass and reaches it
@@ -6150,19 +6190,19 @@ ring as the fruit would be.
 of two and a ring of three turned together, so which K split is the rings' own.
 
 *Packaging adds and the cycle multiplies* (R1795). Members packaged as one member of another add: m members in a package
-that is one of n make m + n − 1, and n − 1 relations of two however they are packaged (§2), so the primes have nothing
-to say of it. Reads taken one inside another multiply. A read of K₁ slots whose kept slot is laid out as a whole, which
-is the relation related with itself K₁ times, then read in K₂ slots, is a read of K₁K₂ slots, for any factoring, and the
-order goes into the record as digits: (7, 5) is in slot 2 of 6, recorded (0, 2) read two then three and (1, 0) read
-three then two. The same read is had in no order exactly when the parts share no factor, as a browse of six is browses
-of two and three turned together (above): K₁ slots of the relation related with itself K₂ times, and K₂ slots of it
-related K₁ times, each give the slot's remainder, and together the slot, one way. The finest split in no order is into
-K's prime powers, one way; a prime power can be had only in order, so a byte is eight reads of two, each of the next
-fold. The cost of laying the edges exactly splits the same way, φ(K) the product of its prime powers' costs. A read is
-still one act (R1780): in no order means across acts taken in any order, never at once. Checked exactly in pairs, the
-slot counted as crossings (§5, "What crosses the join"), with no angle: 400 relations, K = 2 to 60, every factoring
-(`runs/prime-share/packaging.py`). This is classical (the Chinese remainder theorem; Gauss 1801); the reading is the
-series'.
+that is one of n make m + n − 1, and N members always make N − 1 relations of two, however they are packaged (§2), so
+the primes have nothing to say of it. Reads taken one inside another multiply. A read of K₁ slots whose kept slot is
+laid out as a whole, which is the relation related with itself K₁ times, then read in K₂ slots, is a read of K₁K₂ slots,
+for any factoring, and the order goes into the record as digits: (7, 5) is in slot 2 of 6, recorded (0, 2) read two then
+three and (1, 0) read three then two. The same read is had in no order exactly when the parts share no factor, as a
+browse of six is browses of two and three turned together (above): K₁ slots of the relation related with itself K₂
+times, and K₂ slots of it related K₁ times, each give the slot's remainder, and together the slot, one way. The finest
+split in no order is into K's prime powers, one way; a prime power can be had only in order, so a byte is eight reads of
+two, each of the next fold. The cost of laying the edges exactly splits the same way, φ(K) the product of its prime
+powers' costs. A read is still one act (R1780): in no order means across acts taken in any order, never at once. Checked
+exactly in pairs, the slot counted as crossings (§5, "What crosses the join"), with no angle: 400 relations, K = 2 to
+60, every factoring (`runs/prime-share/packaging.py`). This is classical (the Chinese remainder theorem; Gauss 1801);
+the reading is the series'.
 
 *A prime needs no number either.* On a row it is a place no shorter ring lands on (§5, "The tie"; R1715). By itself it
 is a ring of places on which every turning other than none takes one place through every place, so fruit of several
@@ -6188,13 +6228,16 @@ exact points is §6a's (R1785).
 *A prime ratio is one relation.* A relation in lowest terms is two others composed, neither an exact point, exactly when
 its **norm**, a² + b², with its 2s taken out, is not a prime (8,706 relations below 120, every divisor tried). (Earlier
 rulings and the scripts call the norm a length. A length proper is an amount, and relation space has none; §1.) So a
-prime ratio is one relation that is not two composed, and its prime is that relation held against its own mirror: (a, b)
-related to (b, a), the exchange (§5), lands on the horizon carrying a² + b² (R1775). 2 is the nexus, its own mirror.
-Each of 5, 13, 17, … comes from one relation, read the same from either end, 1/2 and 2 for 5, 2/3 and 3/2 for 13 (all
-4,783 below 100,000). Each of 3, 7, 11, … comes from none (all 4,808), and is a whole number on home with no prime
-ratio. Which primes split is not the relation's but the arithmetic's, whether −1 is a square at p (above). All of it is
-classical: the norm, the Gaussian primes (Gauss 1832), and the ratios' free group with one generator for each prime 4k +
-1 (Eckert 1984, with the doubled angle; Tan 1996). The reading was not found in four searches.
+prime ratio is one relation that is not two composed, nothing being taken out of what the two give (R1775, R1892). Where
+something is taken out it can seem to be two: 1/3 related with 1/7 is the ratio 1/2, but the relation they give is (20,
+10), and it is (2, 1) only with the 10 both share taken out. Its prime is that relation held against itself with its
+names exchanged: (a, b) related to (b, a), the exchange (§5), lands on the horizon carrying a² + b² (R1775). 2 is the
+nexus, the same with its names exchanged. Each of 5, 13, 17, … comes from one relation, read the same from either end,
+1/2 and 2 for 5, 2/3 and 3/2 for 13 (all 4,783 below 100,000). Each of 3, 7, 11, … comes from none (all 4,808), and is a
+whole number on home with no prime ratio. Which primes split is not the relation's but the arithmetic's, whether −1 is a
+square at p (above). All of it is classical: the norm, the Gaussian primes (Gauss 1832), and the ratios' free group with
+one generator for each prime 4k + 1 (Eckert 1984, with the doubled angle; Tan 1996). The reading was not found in four
+searches.
 
 *Why 3, 7, 11 have no prime ratio.* Their ring of turnings holds no quarter turn (R1776). On the line, relating by the
 horizon is a quarter turn: twice, it turns home round. At p a quarter turn is a turning x with x·x = −1, and the p − 1
@@ -6208,9 +6251,10 @@ below √p (all 4,783 primes 4k + 1 below 100,000). The two ratios relating leav
 above) are the quarter turns; at 4k + 3 there are none, and the total is proper. One expression does both jobs: 1 + s²
 is the denominator of the stage's weight (§2, and at a prime, above), and its zeros at p are the quarter turns, so where
 p splits the weight has two places it is not finite, and where p does not split it is finite everywhere (classical: the
-norm a² + b² is a²(1 + s²); a reading, not a result). A thumb t changes none of it: some a² + t² is a multiple of p for
-the same primes. Classical: Euler's criterion, Gauss's primitive roots (1801), the ratio from √−1 (Serret 1848; Hermite
-1848; Brillhart 1972).
+norm a² + b² is a²(1 + s²); a reading, not a result). A thumb that is a fraction changes none of it: it splits the same
+primes as the thumb 1, those 4k + 1, apart from any that divide it. A thumb whose square is not the square of a fraction
+splits others: √3 splits 7, 13 and 19, and not 5 or 17 (R1891). Classical: Euler's criterion, Gauss's primitive roots
+(1801), the ratio from √−1 (Serret 1848; Hermite 1848; Brillhart 1972).
 
 *Why the quarter turn is the horizon.* Because relating has no other (R1777). Relating home with the horizon again and
 again gives (1, 0), (0, 1), (−1, 0), (0, −1) and home. Relating multiplies the norm, so a turn that changes no norm has
@@ -6244,12 +6288,13 @@ mirror, and the quarter turn's two senses meet. Where the horizon lands at a pri
 5, 13, 17, none at 3, 7, 11, and at 2 one, counted twice, s = 1, the nexus, since 1 + s² is (1 + s)² there. So both
 senses land together, on the nexus, and 2 reads the same from either end where 5 does not. Counted as nothing at 2, c +
 di goes to c + d, keeping every product and sum: the nexus and its mirror go to 0, and the horizon to 1, home, the
-quarter turn no turn since the half turn is none. On the line the nexus is the one relation that is its own mirror up to
-a turn, (1, −1) being (1, 1) turned back a quarter, so 2 is one relation twice: of the 610 primes below 10,000 that come
-from a relation, 2 alone has its mirror a turn of itself. And 2 enters a norm in lowest terms once at most: the nexus
-divides (a, b) exactly when a and b are both odd, exactly when a² + b² is even, and a² + b² is never a multiple of 4
-(all 54,635 such relations with a, b below 300). At 2 the four exact points are three, 0, 1 and ∞, the nexus mirrored
-the nexus itself. Classical: 2 is the one prime that ramifies, 2 = −i(1 + i)².
+quarter turn no turn since the half turn is none. On the line, beside home and the horizon, which are turns themselves,
+the nexus is the one relation that is its own mirror up to a turn (R1892), (1, −1) being (1, 1) turned back a quarter,
+so 2 is one relation twice: of the 610 primes below 10,000 that come from a relation, 2 alone has its mirror a turn of
+itself. And 2 enters a norm in lowest terms once at most: the nexus divides (a, b) exactly when a and b are both odd,
+exactly when a² + b² is even, and a² + b² is never a multiple of 4 (all 54,635 such relations with a, b below 300). At 2
+the four exact points are three, 0, 1 and ∞, the nexus mirrored the nexus itself. Classical: 2 is the one prime that
+ramifies, 2 = −i(1 + i)².
 
 *Why the orientation has nothing to hold at 2.* Because it is a sign, same or opposite, and at 2 the two signs are one,
 −1 = 1 (R1782). The exchange turns the sense round and relating keeps it (§5). At every odd prime below 200 the exchange
@@ -6401,7 +6446,7 @@ ways are the p + 1 classes of ratios by their remainders at p (above, "The same 
 three-member relation is a table of two rows and two columns, one of norm p sends every pair onto one line, and that
 line is a ratio at p, home and the horizon included; each way names one ratio and the ways name them all. A split prime
 is a turn of the three-member directions in whole numbers over p, keeping the norm and not mirroring, 12(p + 1) of them;
-(1; 1, 1, 0) turns the legs to (1/3, 2/3, 2/3), (2/3, 1/3, −2/3) and (−2/3, 2/3, −1/3). On the line a turn over p comes
+(1; 1, 1, 0) turns the legs to (1/3, 2/3, −2/3), (2/3, 1/3, 2/3) and (2/3, −2/3, −1/3). On the line a turn over p comes
 only at the primes 4k + 1. That a read tells such a turn apart is not shown. A norm factors one way once the order of
 its primes is chosen, and the other order gives other factors: (1; 1, 1, 0)(1; 2, 0, 0) = (−1; 3, 1, −2) is (−3/2; −1/2,
 1/2, −1/2) then (1/2; −3/2, 1/2, 3/2) with 3 first, and (−2; 0, 0, 1) then (0; −1, −1, 1) with 5 first (seven orders
@@ -6437,16 +6482,17 @@ their agreement is about the mathematics, not the universe (R1652), and a known 
 counts by that agreement (R1651).
 
 The split between stage and paint is itself reproduced (MEM): a pair's nexus and its K equal-weight slots come out the
-same for 2 to 8 members, within bands sized first, while the numbers of the shape held whole (1/n, the totals) change
-(R1769), the classical fact the turn-invariance of the even weight on directions (§2).
+same for 2 to 8 members, within bands sized first, where what the others have is left free or only their direction is
+held (with their share held it fails; §2, "Measured"), while the numbers of the shape held whole (1/n, the totals)
+change (R1769), the classical fact the turn-invariance of the even weight on directions (§2).
 
 **The π-free core, exact.** Tangent addition leaves 1/(1 + s²) unchanged and the small turn leaves only C/(1 + s²) with
 C free; on the plane C(1 + s₁² + s₂²)^(−3/2); only the total fixes C, the one step with π (RCP; the free constant as π's
 one door was not found stated in two searches, read as snippets). On the line (SHX): the quarter point √2 − 1, the
 equal-weight test rational, the near field ⅓ by an order-three rational map, the mean angle π/4 the slope-1 median,
 floats exact on integer turns below 2⁵³ and 2 to 4 times as accurate as angles on random chains. The q equal-weight cuts
-from Re(1 + it)^q with no π, exact to q = 64, and every rational slope but the corner with an irrational share (SHR,
-2,203 slopes; Niven).
+from Re(1 + it)^q with no π, exact to q = 64, and every rational slope but home and the corner with an irrational share
+(SHR, 2,203 slopes; Niven).
 
 On the sphere (SHS): the Gibbs vector, the median cap slope √3 (the hat-box), about twice the float accuracy of angles
 or Rodrigues matrices; the mean polar angle 1 radian, slope 1.557, 10% off √3.
@@ -6471,8 +6517,9 @@ vantage adds a logarithm a boost; RAP), the dial in integers (GPD to TRC), cosmi
 rate against a total (R1597), how much of B is counted (R1608), the far field's estimate (R1609); and every interval
 below.
 
-*Readings*: TNS, SHF, QFC, quantum's weirdness (16 paradoxes classed blind, about 7 dissolving, 6 numbers no framing
-touches; QCL). *A different number for the same question*: empty, four candidates searched and found stated.
+*Readings*: TNS, SHF, QFC, quantum's weirdness (16 paradoxes, classed twice, the second time blind: the two agree that 7
+dissolve and that 6 are numbers no framing touches, and part on 3, which killed the prediction that they would agree;
+QCL). *A different number for the same question*: empty, four candidates searched and found stated.
 
 Under the kinds lies the K relation space against the N relation space (R1658, R1666), a framing, not a number.
 
@@ -6491,22 +6538,27 @@ Beside the flaws, its contribution: it gives mass a geometry (R1640, R1641).
 B:
 
 - *The carried route declares what it cannot check* (a prior on distance, every quoted σ). The read's parallax interval
-  held 65.6% to 69.3% against a nominal 68.3%, where Bailer-Jones et al.'s held 25.2% to 52.4% (SPX); across 32
-  globular clusters (175,368 members) the read held 66.6% to 69.3% at every fractional error, its misses even, while
-  the prior held 51.6%, 28.6% and 6.7% at fractional errors of 1 to 2, 2 to 5 and past 5, short in all 27 clusters at 6
-  kpc or more (GCP). Huchra's 583 values of the Hubble constant: median 68, inverse-variance mean 66.4, eight formal
-  errors below, 25% of entries beyond 2σ (HMD). On 172 PDG quantities the weighted mean is nearer in 0.628 but its 1σ
-  interval holds 0.471 against 0.683 (KNV). On 46 trials of G, the proton radius and the neutron lifetime the order
-  interval holds 0.848 against a nominal 0.751, the weighted mean 0.370, Birge-scaled 0.478, at 3.5 to 9.3 times the
-  width (CCV).
+  held 65.6% to 69.3% against a nominal 68.3% at fractional errors from 0.2 up, where Bailer-Jones et al.'s held 25.2%
+  to 52.4% from 1 up (SPX); across 32 globular clusters (175,368 members) the read held 66.6% to 69.3% at every
+  fractional error above a half, its misses even (65.3% from 0.2 to 0.5 and 53.5% below 0.2, where the error of the
+  cluster's own distance and the survey's small faults count), while the prior held 51.6%, 28.6% and 6.7% at fractional
+  errors of 1 to 2, 2 to 5 and past 5, short in all 27 clusters at 6 kpc or more (GCP). Huchra's 583 values of the
+  Hubble constant: median 68, inverse-variance mean 66.4, eight formal errors below, 25% of entries beyond 2σ (HMD). On
+  46 trials of G, the proton radius and the neutron lifetime the order interval holds 0.848 against a nominal 0.751, the
+  weighted mean 0.370, Birge-scaled 0.478, at 3.5 to 9.3 times the width (CCV).
 - *The sample is contaminated.* A convergent point at 0.74° with a tenth field stars against least squares' 17.65°
-  (CPV); on four dwarf spheroidals with a tenth foreground, the quartiles 7% to 10% off and the likelihood 66% to 73%
-  high (DSV); on 252 planets, 20 beyond 3σ against 0.67 expected, the median nearer in 14 (EXM).
+  (CPV); on two dwarf spheroidals of four, those with about a tenth foreground, the quartiles 7% to 10% off and the
+  likelihood 66% to 73% high, while on the two with 2 and 3 in a hundred the likelihood was nearer, and three
+  predictions were killed (DSV); on 252 planets, 20 beyond 3σ against 0.67 expected, the median nearer in 14 of the 20,
+  which does not clear chance (0.058) (EXM).
 - *The arithmetic is the question*: CBU, HPX, DRN, PSV, VSK, the dial in integers.
 
 Where the errors are honest and the sample clean the carried route matched or won: EXM's core (nearer in 0.544, 1σ
 holding 0.722), DSV's clean members, OCB's six open clusters (the prior 73.9% to 78.8% against the read's 67.7% to
-71.3%), the bit's price in AUG, CRS and XTL. GCP and OCB are the cleanest pair: the read held 67% to 71% in halo and
+71.3%), the bit's price in AUG, CRS and XTL. It did on KNV's 172 particle-physics quantities as well, scored against
+values known later, where the errors are not honest. The weighted mean is the nearer in 0.628. Its 1σ interval holds
+0.471 against a nominal 0.683, and the median's own 0.599 against 0.821, short by as much; that the median would hold
+where the mean fails was predicted, and killed. GCP and OCB are the cleanest pair: the read held 67% to 71% in halo and
 disc alike, while the prior ran from 7% to 79% by where its length lay. Each win is classical in theory (Neyman, Huber,
 Boscovich); the series' part is that the three conditions follow from one thing, the K relation space against the N
 relation space.
@@ -6536,13 +6588,12 @@ The one claim the classical account does not make is a physical K, a free number
 none (§4; R1877), and measured orbits bound any that is put in (§15; TCK).
 
 So the read–write cycle stands as a complete π-free reformulation, adequate wherever it has been taken, that as stated
-predicts nothing of its own. Two numbers named elsewhere are not the cycle's: ACT's K ≈ 4.807·N (§13) was worked out
-ahead from the classical pull of a row of masses, so the classical account gives it too, and Ω_m = 1/π is a registered
-prediction whose derivation is not accepted (the closing).
+predicts nothing of its own. Two numbers named elsewhere are not the cycle's: ACT's K, 4.807·N for its first layout
+(§13), was worked out ahead from the classical pull of a row of masses, so the classical account gives it too, and Ω_m =
+1/π is a registered prediction whose derivation is not accepted (the closing).
 
-It becomes testable when a thing's K is named before its data by two routes physics does not already tie (R1802,
-R1805); ACT's K, named ahead, shows that naming ahead is not enough. Until then no
-run is planned on it.
+It becomes testable when a thing's K is named before its data by two routes physics does not already tie (R1802, R1805);
+ACT's K, named ahead, shows that naming ahead is not enough.
 
 ---
 
@@ -6554,18 +6605,18 @@ large body of work (R1650): its failed mean and its median (Poisson 1824; Cauchy
 
 **What is ours** is the framing, and first the assembly: relation space prior to geometry (R1682), a read as one
 relation with its thumb at 1, however many facings there are (§2; R1761, R1764), read and write as the two acts on it,
-the Cauchy as the stage, derived from the single vantage and held as a read where classical takes it as the law of a
-record (§2; R1699), and the K relation space against the N relation space (R1658, R1666). The stage is configured, by
-the shape held whole in how many facings there are and by the read in K, and the paint is the same under every
-configuration (§2; R1732, R1769).
+the Cauchy as the stage, the weight that comes with the read's K places (§3; R1878), held as a read's where classical
+takes it as the law of a record (§2; R1699), and the K relation space against the N relation space (R1658, R1666). The
+stage is configured, by the shape held whole in how many facings there are and by the read in K, and the paint is the
+same under every configuration (§2; R1732, R1769).
 
-Then comes a chain from one premise, the single vantage (§5; R1716, R1719). Its finite capacity closes into a ring by
-the join, from inside, with no total and no N (R1704, R1711). The ring rolled along a row gives the arithmetic of whole
-numbers (§5, §6a), and the Cauchy comes with its K places and their steps, all together and none first: it is the
-read's mechanism, said as a weight (§3; R1878). The order is the reverse of the classical one, which takes the circle
-as given or builds it from the whole numbers already had (R1717). The chain is not from nothing, and §5 names what it
-puts in, a third possible and K places on every read (R1819, R1830). Every piece is classical; as an assembly and a
-derivation it is new, on a thin search (R1806).
+Then comes a chain from the single vantage and what the first page puts in (§5; R1716, R1719). The vantage's finite
+capacity closes into a ring by the join, from inside, with no total and no N (R1704, R1711). The ring rolled along a row
+gives the arithmetic of whole numbers (§5, §6a), and the Cauchy comes with its K places and their steps, all together
+and none first: it is the read's mechanism, said as a weight (§3; R1878). The order is the reverse of the classical one,
+which takes the circle as given or builds it from the whole numbers already had (R1717). The chain is not from nothing,
+and §5 names what it puts in, a third possible and K places on every read (R1819, R1830). Every piece is classical; as
+an assembly and a derivation it is new, on a thin search (R1806).
 
 There is a mechanism besides, for driving the thumb (§5a; R1756): any a and b that something acts on alike, tied so
 that a + b = 1, a thumb driven by which way they tip to where they are level, and the ring of K counted in it, with no
@@ -6578,11 +6629,12 @@ search. Neither the chain nor the mechanism gives a new number (R1698).
 together, 0.3027 ± 0.0036 in flat ΛCDM, it is 4.3σ off. It is to be killed if more than 3σ off on DESI's five-year data
 with Euclid and Roman, and today's best combination is already past that (physics §12.2).
 
-Small results not found in print, each from one snippet-depth search and so unconfirmed: K ≈ 4.807·N where a row of
-masses parts from its smear (ACT); the law of ln ρ symmetric about ln c (PRX); the linear term ln(1 + 1/√2)·k in the
-Grassmannian corner probability (GRS); the orbit as a wrapped-Cauchy stage times the payload r/a (ORB); the Cauchy as
-the only law on slopes unchanged by tangent addition of one fixed rational slope other than 0 and ±1 (Niven; Weyl and
-Kronecker's unique ergodicity; the Cayley map; four searches, 17 December).
+Small results not found in print, each from one snippet-depth search and so unconfirmed: the K, in proportion to N, at
+which a row of N masses parts from its smear, 4.807·N for the layout tried first (ACT); that a source's light pairs at
+two distances where the law of ln ρ is symmetric about ln c, ρ its outline's distance from the foot (PRX, §13); the
+linear term ln(1 + 1/√2)·k in the Grassmannian corner probability (GRS); the orbit as a wrapped-Cauchy stage times the
+payload r/a (ORB); the Cauchy as the only law on slopes unchanged by tangent addition of one fixed rational slope other
+than 0 and ±1 (Niven; Weyl and Kronecker's unique ergodicity; the Cayley map; four searches, 17 December).
 
 **Searched for.** On 10 and 11 December 2026, on the web, read as the searches' summaries and no paper read whole
 (physics §13.4), so thin. The assembly was not found stated for: the π-free path, in eleven searches (Wildberger,
@@ -6635,7 +6687,7 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
   left uncounted or a part kept (R1746, R1748, R1750); half of the second is shown.
 - *How things aggregate*, faces cancelling or giving a collective face: physics, no mechanism proposed (R1671). With it
   goes what makes some things count as one (§2; R1763, R1764).
-- *A test of the first kind*: a different number for the same question, the data choosing. None yet.
+- *A different number for the same question*, the data choosing: the last kind of seam in §16, and none yet.
 - *Joinings with no gap.* Orders (R792) and maps between reads (R825, R826) are different structures: an order has no
   cycle, a map has an inverse and can cycle, and two quarter turns of space joined in the two orders land 120° apart.
   That the maps are the Möbius maps is conditional on the four premises of the next item (ORD illustrates it, nine
@@ -6653,9 +6705,10 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
   extent, and read as ticks still to come it is bookkeeping (R1243). Found by a blind classification (BCL run 2).
   Open: whether relations between standpoints need a name of their own, and whether the rapidity is always recoverable
   from one sky.
-- *Is the thing read put on the nexus?* The best thumb puts it there; that is a "should", not a claim about any
+- *Is the thing read put on the nexus?* At a scale chosen to suit it, it is; that is a "should", not a claim about any
   instrument.
-- *The cycle without a shared tick* (RWC runs 3 and 4): whether a read carrying more closes the budget.
+- *The cycle without a shared tick* (RWC runs 3 and 4): whether a read that carries more closes the momentum's budget,
+  as a shared tick does.
 - *Small ones in physics* (physics §12.2): why the counts by light give 1.2; a ratio against an angle in looming (θ/θ̇
   overstating by π/2 at the corner); a calibration as one shift (a parallax zero-point); and a scale test generalised
   as a test for convention.
@@ -6664,14 +6717,15 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
   carried interval widened to match the read's (CCV).
 - *Why the cycle should yield the most*, a whole bit a pass (§15).
 
-**Code and data.** Every check cited is in this repository (reportbase/wander). A code XXX names a run, its plan
-written before it was run, `plans/xxx-plan.md`, and its scripts, `runs/xxx/`; the short exact checks have no code and
-are cited by their script; the run-by-run record is in `papers/reads-and-writes-runs.md`. The known physics sorted by
-the same tests is *Reads and Writes in Physics* (`papers/reads-and-writes-physics.md`). Pages, beside those named
-below: `read.html`, `crosshairs.html`, `heat-cube.html`, `euler.html`, `approach.html`, `slide-rule.html`,
-`byte-synthesis.html`, `ttc.html`, `ring.html`, `dial-bridge.html`, `thumb-sphere.html`, `sky-city.html`. The read as
-a control: reportbase/calendar (`dial.js`). The engines: `pool-engine.js` and `swarm-engine.js`. The rewrite's map and
-checklist: `plans/rw-relation-space-outline.md`; the records it was written from: `papers/archive/rw/`.
+**Code and data.** Every check cited is in this repository (reportbase/wander). A code XXX names a run, its plan written
+before it was run, `plans/xxx-plan.md`, and its scripts, `runs/xxx/`; the short exact checks have no code and are cited
+by their script; POL's scripts are in `plans/pol/`, and CMU's lists in `plans/cmu/`; the run-by-run record is in
+`papers/reads-and-writes-runs.md`. The known physics sorted by the same tests is *Reads and Writes in Physics*
+(`papers/reads-and-writes-physics.md`). Pages, beside those named below: `read.html`, `crosshairs.html`,
+`heat-cube.html`, `euler.html`, `approach.html`, `slide-rule.html`, `byte-synthesis.html`, `ttc.html`, `ring.html`,
+`dial-bridge.html`, `thumb-sphere.html`, `sky-city.html`. The read as a control: reportbase/calendar (`dial.js`). The
+engines: `pool-engine.js` and `swarm-engine.js`. The rewrite's map and checklist: `plans/rw-relation-space-outline.md`;
+the records it was written from: `papers/archive/rw/`.
 
 ## How this paper is kept
 

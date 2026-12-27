@@ -1851,3 +1851,14 @@ what the row said, which end is which and that each is a part of its greatest. N
 *27 December 2026, and last: the swing is off the first page (Tom: "remove the swing from the first page's table too").
 The rows "No third possible" and "No mixture" say that there is such a pair, and point to §2's "Which pairs a third
 could join" for it, where the swing is worked. What each row says is left, and how sure, is as it was.*
+
+*27 December 2026: Part III read cold, 68 repairs made, and R1891 and R1892 recorded (Tom: "yes", of both;
+`plans/part-3-cold.md`). §12 opens with the ratio of two channels, says which weights have no mean, and gives KDT, GSC,
+CCA and SMN at the sizes measured. §13 says what a disc's two members are, gives ACT's K as a law with its x said, and
+has the kills of DUO, BNT and BWL. §14 has the balls' ratio run out to the horizon, PEB's two runs apart with all their
+kills, and 33 laws as notation. §15 says what a finite tick does with every letter named, has the least tick for a bit
+in words, holds ERA's figures at the settings as stated beside those with the allowance, and tells the kills of NTS,
+WRI, CRS, XTL and FDD. §15b has R1891 and R1892, and says which edges come back. §16 has MEM's condition, moves KNV to
+the runs the carried route matched or won, and gives SPX, GCP, DSV and EXM where they held. The Closing starts its chain
+from the vantage and what the first page puts in. C6a.4, C6a.12, C12.2, C12.4, C13.6, C15.6, C15.15, C15.16, C15.17,
+C16.6 and C16.9 are changed. No premise is moved.*

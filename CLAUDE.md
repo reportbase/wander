@@ -173,6 +173,8 @@ ruling stands. A new rule goes at the top of its group in both files: here in a 
 in full. The short lines use the current words; a line kept from before 20 Dec 2026 has h, v, H, V, "heat" and "sweep".
 
 ### The sweep, the read and Ω
+- A prime ratio is one relation that is not two composed, nothing being taken out of what the two give. Beside home and the horizon, which are turns themselves, the nexus is the one relation that is its own mirror up to a turn. (R1892, rewording R1775, R1781 and R1785)
+- A thumb that is a fraction splits the same primes as the thumb 1, those 4k + 1, apart from any that divide it. A thumb whose square is not the square of a fraction splits others: √3 splits 7, 13 and 19, and not 5 or 17. (R1891, changing R1776)
 - The picked point is the nexus, where the thumb laid from home ends. The density map is centred at home, the direction faced, and not on the picked point. What is had is the whole relation space, with its map on it, never one point in it. The point straight in front, one thumb off, is at home. (R1889, changing R1590)
 - Relations that recombine a and b and leave no ratio where it was are the turn's kind, not the turn alone. Two numbers are free: a scale, the thumb, 1 because neither is preferred, and α, 0 because all b lies across from all a. With both the weight is the Cauchy. Never say one number is free, nor that only the turn reaches every way of standing. (R1887, correcting R1686)
 - The beam, the plank and the wall drive the thumb: where they come level is where the thumb ends, and home stays where it was. So none of them sets the next read. That is the write's: home goes to the middle of the kept place, which is put in. (R1886, changing R1654)
@@ -247,8 +249,8 @@ in full. The short lines use the current words; a line kept from before 20 Dec 2
 - 2 is a square at p = 8k ± 1, where the p-fold carries the eighth turn to itself or back. Say "doubling" for the lemma's count, never "the handover". (R1779)
 - The nexus is the eighth turn and the stage's middle, said as one fact, and its norm is the prime 2. (R1778)
 - The quarter turn at a prime is the horizon: the prime ratio is the horizon seen from its prime. The quarter turn is a relation's and not a ratio's; on ratios the horizon is a half turn. (R1777)
-- 3, 7, 11, … have no prime ratio because their ring of turnings holds no quarter turn. A thumb of t splits the same primes as the thumb 1, those 4k + 1, said of p dividing some a² + t², never of p = a² + t²b². (R1776)
-- A prime ratio is one relation that is not two composed, and its prime is that relation held against its own mirror, a² + b². Never say the relation makes the primes, or where primes are made; cite Eckert 1984 and Tan 1996. (R1775)
+- 3, 7, 11, … have no prime ratio because their ring of turnings holds no quarter turn. A thumb that is a fraction splits the same primes as the thumb 1, those 4k + 1 (R1891), said of p dividing some a² + t², never of p = a² + t²b². (R1776)
+- A prime ratio is one relation that is not two composed (nothing taken out, R1892), and its prime is that relation held against its own mirror, a² + b². Never say the relation makes the primes, or where primes are made; cite Eckert 1984 and Tan 1996. (R1775)
 - What tells two reads how they face is how a paint leans, the world's and the play's, never the stage's; a paint the same as its mirror tells nothing. The weak interaction stays out of the paper. (R1773)
 - A read in space is home and one place across; the hemisphere is the reads toward every place across, taken together, never averaged. Never call its density a read's, say "one vantage, one read" of space, or say one read gives a direction (it takes two). (R1772)
 - A read's orientation by itself is no fact; how orientations stand to each other is, by something in common. Never say a read has one of its own to be found, nor that the stage, the paint or the write gives one. (R1771)
