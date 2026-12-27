@@ -91,8 +91,8 @@ still even on a smaller sphere, so the pair still has every turn in its own plan
 the pair's read should not move.
 
 It did not. In every third, for every n from 3 to 8, the pair's slots and median stood inside their bands, the worst at
-0.97. Held in direction, the other members leave the pair alone. Held in share, they do not. The members are
-independent of one another as facings and not as fractions of a whole.
+0.97. Held in direction, the other members leave the pair alone. Held in share, they do not. How the pair stands is
+independent of the others' part in directions, and not in fractions of a whole.
 
 ## What it does for the thesis
 

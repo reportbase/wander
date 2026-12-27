@@ -36,6 +36,10 @@ put right; if one turns up again, the paper's side stands):
 - *A facing is the relation space* (31, 42, 43). A facing is a member as kept reads count it (R1823); the relation space is
   every way relation a and relation b stand (R1733, R1817). An essay that says facings force the thumb to be 1 has the
   reason wrong: a and b have no size and neither is preferred.
+- *Whatever stays the same under every configuration is the paint* (59; put right on 27 December). The paint does, and so do
+  a pair's law, its nexus and its thumb, which are the stage's (R1888).
+- *The turn is the one way to recombine a and b that reaches its ends* (57; put right on 27 December). Its kind has two
+  numbers free, and all b lying across from all a sets the second (R1887).
 - *The read sets how many members there are* (59, 60). The number belongs to the shape held whole, and no read can
   tell it; K is the read's (R1769). The heading both cite, "Configured by the read", is now "The shape, member by
   member" in the paper's §2.
@@ -515,7 +519,6 @@ nothing of its own (see 49, D). C: 0.
 ## 57 A whole number of teeth
 
 - **low, B. l.100–101.** "which lays slots by handovers alone, lays the capacities whose price is a power of 2, and no others." Halving alone lays K = 2, 4, 8, ...; K = 3, 6 and 12 also have a price that is a power of 2 and are not reached by halving. The essay says it right at l.227 ("The handover buys the powers of 2"). Fix: "lays the capacities that are powers of 2, and no others; other square roots lay the rest whose price is a power of 2, as √3 lays six" (the paper's §6a wording).
-- **low, B. l.223–225.** "The one composition that reaches its ends has the whole numbers in it". The essay's own lemniscate (l.159–161, l.230 "Any composition that reaches its ends leaves a pair") is another. Fix: "A composition that reaches its ends has...".
 - C: 0 links wrong.
 
 ## 58 The cut and the chord

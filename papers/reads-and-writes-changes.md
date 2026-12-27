@@ -1801,3 +1801,14 @@ humidity's cycle at Jena is said to fall short of its own movement's depth, and 
 a relation space is put in, once. The calibration's staircase leaves home where it is, so it is not the first page's way
 to a K. C1.1, C1.5, C1.6, C1.7, C1.11, C5a.2, C5a.3, C5a.8 and C5a.9 are changed and C5a.10 is new. No premise is
 moved.*
+
+*27 December 2026: §2 read cold, 39 repairs made, and R1887 and R1888 recorded (Tom: "yes, make the repairs and record
+both rulings"; `plans/section-2-cold.md`). "Where the weight comes from" has two numbers free and not one, the thumb and
+α, and says what sets each; *relating* is the kind and *the turn* the one rule. "The stage is what is configured": what
+a configuration changes is the stage's, and what stays the same is not thereby the paint's. "What each premise gives" is
+told in the ratio, where the lemniscate's nexus is 1. A pair is left where a composition leaves no place where it was,
+negative ratios counted, and not wherever the total from home to the horizon is finite. A pendulum does not lie between
+the two swings. The closing list has that places alike weigh alike among what is put in. The K slots' widths are a
+read's own and no longer a page's look. The first page's row "Places not all alike", §3 "What breaks with what" and
+§15's lemniscate have a line each in keeping. C2.5, C2.8, C2.10, C2.20 and C2.21 are changed and C2.34 is new. No
+premise is moved.*

@@ -648,12 +648,12 @@ the section 5 repairs"): twenty-five places, all repaired, the figures behind th
 whole record's two uses, *freed*, and what "spread evenly over its place" means in each passage.*
 
 *`plans/section-2-cold.md`, `runs/section-2-cold/check.py` (26 Dec 2026, Tom, asked whether to read §2 cold: "yes, read
-section 2 cold"): the weight's section read whole for the first time, by a Claude new to it and by the one that keeps the
-paper. A list, with nothing in the paper changed yet: two points for Tom, with wordings, and 39 repairs. The two: relations
-that recombine a and b and leave no ratio where it was have two numbers free and not one, so 1/(1 + s + s²) is among them
-beside the Cauchy (R1686); and what stays the same under every configuration is not only the paint, since a pair's law
-does (R1732). Among the repairs, a pendulum does not lie between the two swings, and the lemniscate's nexus is at the ratio
-1 as every pair's is.*
+section 2 cold"): the weight's section read whole for the first time, by a Claude new to it and by the one that keeps
+the paper. 39 repairs, made on 27 December, and two points for Tom, ruled as R1887 and R1888 (Tom: "yes, make the
+repairs and record both rulings"). The two: relations that recombine a and b and leave no ratio where it was have two
+numbers free and not one, so 1/(1 + s + s²) is among them beside the Cauchy (R1686); and what stays the same under every
+configuration is not only the paint, since a pair's law does (R1732). Among the repairs, a pendulum does not lie between
+the two swings, and the lemniscate's nexus is at the ratio 1 as every pair's is.*
 
 *`plans/section-1-5a-cold.md`, `runs/section-1-5a-cold/check.py` (26 Dec 2026, Tom, asked whether to read §1 and §5a cold:
 "yes"): the definition and the mechanism read by a Claude new to them and by the one that keeps the paper. 32 repairs, all

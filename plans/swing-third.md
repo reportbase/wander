@@ -37,9 +37,11 @@ third could join it.
   thing's motion and not only a formula.
 - The swing's size does not enter this either: a wider swing of the same kind has the same shape and another pace.
 
-**A real pendulum** lies between, by how wide it swings. The edge a quarter of the way, 0.41421 where the pull is in
-proportion, is 0.41422 out to 1 degree, 0.4148 out to 10, 0.419 out to 30, 0.466 out to 90 and 0.911 out to 179. So
-its size does enter, and it is a and b only as the swing gets small.
+**A real pendulum** does not lie between (this said it did, until 27 December 2026; `plans/section-2-cold.md`). The edge
+a quarter of the way, 0.41421 where the pull is in proportion, is 0.41422 out to 1 degree, 0.4148 out to 10, 0.419 out
+to 30, 0.466 out to 90 and 0.911 out to 179. So its size does enter, and it is a and b only as the swing gets small.
+These are by the sine of half its angle, and they go the other way from the cube's 0.3646. By its rate it goes toward
+the cube, meets it at 90 and goes past (`runs/section-2-cold/check.py`).
 
 ## The other examples
 

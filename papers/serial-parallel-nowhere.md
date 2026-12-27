@@ -10643,6 +10643,28 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1888** (27 Dec 2026; Tom: the same words, of the same question). **What a configuration changes is the stage's
+  and never the paint's, and the paint is the same under every configuration. It does not go the other way. A pair's
+  law, its nexus and its thumb are the same under every count and every K too, and they are the stage's. What is the
+  stage's is what asks nothing of what is pointed at.** R1732's clean reason had a second half, that whatever stays
+  the same under every configuration is the paint. By it the Cauchy would be paint, since MEM measured a pair's median
+  and K slots the same for 2 to 8 members. The test goes one way: what changes with the configuration is the stage's,
+  and what does not is settled by R1705. That the paint does not care how many members there are stands (Tom's words
+  of 21 December), and so does that every total is a configuration's (R1639). It corrects R1732 and R1769. No premise
+  moves. No new number (R1698).
+- **R1887** (27 Dec 2026; Tom: "yes, make the repairs and record both rulings", asked whether to make the 39 repairs
+  to §2 and to record the two wordings drafted with them). **Relations that recombine a and b, and leave no ratio
+  where it was, are the turn's kind and not the turn alone. Two numbers are free in them. One is a scale, the thumb,
+  and it is 1 because neither a nor b is preferred. The other is α, twice how far a and b are the same stuff, and it
+  is 0 because all b is what lies across from all a. With both, the weight is the Cauchy.** R1686 called the turn's
+  rule the one linear recombination of a and b that reaches every way of standing, and R1751 let that be said where
+  negative shares are counted. Counting them is not enough. (s + t + st)/(1 − st), of weight 1/(1 + s + s²),
+  recombines a and b, repeats and runs backwards, leaves no ratio where it was, prefers neither name, leaves a pair
+  and keeps fractions; its horizon composed with itself is −1 and not home (exact, `runs/section-2-cold/check.py`). §3
+  and the first page had it right already. What sets α is that the K steps change nothing but the names (R1819,
+  R1830), or for a pair read by itself a peak at home. The Cauchy is still the weight of relations composed, and the
+  linear rule is still put in for a pair, or comes out where a third is possible. The three kinds are classical. No
+  premise moves. No new number (R1698).
 - **R1886** (26 Dec 2026; Tom: "yes", asked whether to make the 32 repairs to §1 and §5a and to record the wording
   drafted with them). **The beam, the plank and the wall are ways to drive the thumb. Where they come level is where
   the thumb ends, and home stays where it was. So none of them sets the next read. That is the write's: home goes to
@@ -15734,6 +15756,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   leaves home where it is (R1746, R1874). C1.1, C1.5, C1.6, C1.7, C1.11, C5a.2, C5a.3, C5a.8 and C5a.9 changed, C5a.10
   new; both rules files, with R1654's, R1692's, R1752's, R1753's, R1755's, R1756's, R1758's, R1759's and R1768's rules
   put right; essay 43. No premise moves.
+- **R1887 and R1888 recorded, and section 2 read cold** (27 Dec 2026; Tom: "yes, read section 2 cold"; "yes, make the
+  repairs and record both rulings"). *Reads and Writes* §2, a line each of the first page, §3 and §15: 39 repairs,
+  listed in `plans/section-2-cold.md`. A finite total from home to the horizon does not mean a pair is left, as two
+  buckets show. The lemniscate's nexus is at the ratio 1 as every pair's is; √(√2 − 1) is a height, and as a height
+  the turn's is 1/√2. A pendulum does not lie between the swing in proportion and the cube's. What is put in for the
+  weight, that places alike weigh alike, is in the section's closing list. A package counts as one from outside, and
+  no read makes it so (R1772, against a clause of R1764). The middle for twenty facings is 6.34, and the arc's route
+  to the total is off by 1.4 parts in a hundred at forty points. C2.5, C2.8, C2.10, C2.20 and C2.21 changed, C2.34
+  new; both rules files, with R1619's, R1686's, R1732's, R1751's, R1764's and R1769's rules put right; essays 21, 40,
+  57, 59 and 60; four plans, each with a dated note. No premise moves.
 - **Sections 3 and 4 read cold** (26 Dec 2026; Tom: "yes, read sections 3 and 4 cold"; "yes, make the repairs and draft the
   four wordings"; no ruling). *Reads and Writes* §3, §4 and a sentence of §5: 29 repairs, listed in
   `plans/section-3-4-cold.md`. One number was wrong by a factor of two, R1802's 75% choice, 3.29√n and not 1.65√n; that every

@@ -209,7 +209,7 @@ is worked out, and what is open. The open cells are where to push.
 | **Crossing reads that near ones can pass by**, so that there can be a fourth member | Two reads need not cross, and it takes three numbers to tell a place. Each read still has its K places, and the Cauchy is still the density on it. | §2, "One number" (R1844); exact, classical | None seen. No read is changed by it, and a, b and c among themselves stand as before. |
 | **No read between most places**, near ones among them | Reads in three directions only, on a ring of rings. Each has its K places at every K, and a, b and c can each lie across from the others. What lies across from a home is three places and no read; no mixture, no Cauchy. | §2, "One read between any two" (R1840); exact | None seen. Said of near places alone the clause gives all the rest, by an argument no mathematician has read. |
 | **No side counted**, with three members | The triangle of a, b and c with none negative. It has no K places alike, and two reads need not cross in it. Each pair can still be read by itself, by mixture and the change of names, and keeps its Cauchy; that no place is preferred, nearness and mixture no longer come out. | §2, "Which side each stands on"; exact | None seen. |
-| **Places not all alike** | Any density the exchange keeps. The nexus is still its median. | §2 (R1686); exact | What sets one, if a thing has it. |
+| **Places not all alike** | Any density the exchange keeps, if its whole is finite. The nexus is still its median. | §2 (R1686); exact | What sets one, if a thing has it. |
 | **One K only**, no other and no cycle, of a pair alone | The K edges, and nothing between them. A density can agree with the Cauchy at K = 2, 4 and 8 and part from it at 3, 5 and 16. | `runs/one-page/drop.py`; exact | None seen: that a third is possible closes it (§2, "One premise in place of two"), and so does the cycle repeating by §5's handover, which is the turn's own. |
 | **No last place**, K without end | The relation space itself: no slot, no bit, no quantization loss. | §3, §4 (R1804, R1707); by definition | None seen. |
 | **Nothing keeps a place** | Reads, with no record, no order and no cycle. | §4, §5; by definition | What does the keeping in general (R1713). |
@@ -461,39 +461,40 @@ relation space has, and so its freedoms, its weight and its total, belongs to th
 
 ## 2. The weight on a relation space
 
-The section begins from the one relation a read has, and takes the rest as what follows from it. It goes in four parts:
-the one relation, its thumb and its weight, with what is plain of the weight (the nexus its median, no mean, its total,
-its charts); where the weight comes from, and what each part of the two things the first page puts in does there; the
-one function's two uses; and what more members add, which is the shape held whole and nothing to a read.
+The section begins from the one relation a read has, and then says what is put in to give it a weight. It goes in four
+parts: the one relation, its thumb and its weight, with what is plain of the weight (the nexus its median, no mean, its
+total, its charts); where the weight comes from, and what each part of the two things the first page puts in does there;
+the one function's two uses; and what more members add, which is the shape held whole and nothing to a read.
 
 **One relation.** A read has a home and what lies across from it, and that is one relation, however many facings there
 are (R1764). It has nothing else (R1817). Read from home toward any one place across, it is the same Cauchy with its
 middle at 1, whether there are two facings or twenty (checked in `runs/closing-thumb/check.py`; for any pair in MEM,
 below). So no one read can tell how many there are, and what is said of a and b here is said of every read. Which member
 is home comes with the orientation, which is §5's (R1744, R1770, R1771), and never from relation space, which prefers
-none. Many reads, from different homes, may tell the number when they are kept together. Those are **kept reads**, and
-the number is theirs to say and not a read's (R1823).
+none. Many reads, from one home or from several, may tell the number when they are kept together. Those are **kept
+reads**, and the number is theirs to say and not a read's (R1823).
 
-So a facing is bookkeeping: how many there are, how they are packaged and what they total belong to kept reads, never
-to a read (R1817, R1807). Nor is it one write's, since a write keeps one slot and says nothing of a count. The total
-follows from the count, and where π is in it, it is declared (R1639). Any assembly of facings, however many and
-however packaged, is one relation to a read: from a member or a package as home, toward any place across, its K slots
-are even and its quantization loss is the same at every K, for two facings or twenty (`runs/facings-write/check.py`).
-The parts and their count are not hard to see in a read; they are not in it. Kept reads tell the count: m of them have
-min(m + 1, n) free directions, so n facings are told by the first read that those already kept fix, after at least n
-reads, and only as finely as the reads' loss allows, the gap that marks n closing as K falls and as n grows, so that K
-must grow as √n to tell it (§4, "The loss and the count of facings"; R1808). How they are packaged no kept reads tell,
-since packaging changes only which directions are named, and that is in the key kept with them (§11, "What no record
+So a facing is bookkeeping. Kept reads tell how many there are, and no read has it (R1817, R1807). The count and what it
+totals are the shape's, held whole (R1769), and how the facings are packaged is in the key. Nor is it one write's, since
+a write keeps one slot and says nothing of a count. The total follows from the count, and where π is in it, it is
+declared (R1639). Any assembly of facings, however many and however packaged, is one relation to a read: from a member
+or a package as home, toward any place across, its K slots are even and its quantization loss is the same at every K,
+for two facings or twenty (`runs/facings-write/check.py`). The parts and their count are not hard to see in a read; they
+are not in it. Kept reads tell the count: with home's own direction counted, m of them from one home name min(m + 1, n)
+directions, none fixed by the others, so n facings are told by the first read that those already kept fix, after at
+least n reads, and only as finely as the reads' loss allows, the gap that marks n closing as K falls and as n grows, so
+that K must grow as √n to tell it (§4, "The loss and the count of facings"; R1808). How they are packaged no kept reads
+tell, since that changes only which directions are named, and it is in the key kept with them (§11, "What no record
 tells"). In a classical word, one read is Student's t with one degree of freedom, the Cauchy, whatever the number of
 facings, and home against every place across, totalled and taken √(n − 1) times, is the t with n − 1: the count is the
 total's degrees of freedom and no read's. A paint carries a trace of it only where its parts are not Gaussian, and the
 trace fades as parts are added; a Gaussian paint with its members unequal moves only the thumb. The arithmetic is
-classical (a ratio of two components under spherical symmetry is the Cauchy in any dimension, and one component
-against all the rest the t with n − 1; Cacoullos 2014), and so is the wall, met from outside as an indeterminacy of
-methods that try to get the parts back from a mix: factor analysis's rotation, ICA's Gaussian sources (Comon 1994),
-and the theorem that disentangling needs assumptions put in (Locatello et al. 2019). Placing the wall in the read
-itself, with the count sorted to kept reads and the parts to the paint, was not found on a thin search of its own
-(`plans/facings-search.md`): new as a framing on that search (R1806). It gives no number (R1698).
+classical (a ratio of two components under spherical symmetry is the Cauchy in any dimension, and one component against
+all the rest the t with n − 1; Cacoullos 2014), and so is the wall, met from outside as an indeterminacy of methods that
+try to get the parts back from a mix: factor analysis's rotation, ICA's Gaussian sources (Comon 1994), and the theorem
+that disentangling needs assumptions put in (Locatello et al. 2019). Placing the wall in the read itself, with the count
+sorted to kept reads and the parts to the paint, was not found on a thin search of its own (`plans/facings-search.md`):
+new as a framing on that search (R1806). It gives no number (R1698).
 
 **Its thumb is 1.** One of a counts as one of b, because nothing in the relation could say otherwise (R1761, R1817). a
 and b have no size, so there is no unit in which one of a could count as two of b. And neither is preferred (§5, "The
@@ -530,9 +531,10 @@ it (R1560, R1636, R1693). What is laid on the stage, the paint and whatever happ
 **The nexus is the stage's median.** The nexus is there before any weight (§1). A median is where half of a weight lies
 on each side, and it needs the weight. Under the density the two are one place: the exchange carries the weight below
 the nexus onto the weight above it, so half the weight lies on each side of s = 1, with no total taken; the halves are
-equal because the exchange swaps them. So it is for every weight the exchange keeps, not the Cauchy alone, whatever
-stuff a and b are, and the nexus is found by every read (R1580). "Median" with no owner named is the paint's: where half
-of what arrives falls on each side, the play's, which need not be the nexus (R1718).
+equal because the exchange swaps them. So it is for every weight the exchange keeps whose whole is finite, not the
+Cauchy alone, whatever stuff a and b are, and every read's thumb, laid from home, ends there (R1822). "Median" with no
+owner named is the paint's: where half of what arrives falls on each side, the play's, which need not be the nexus
+(R1718).
 
 The nexus is not the place of greatest density (R1752). That a and b are equal is known with no density laid and with no
 idea of what the paint is. Where the density is greatest depends on the chart: at home per unit of the ratio, at the
@@ -549,31 +551,31 @@ The sample median estimates the Cauchy's centre with asymptotic efficiency 8/π�
 
 is a proper integral: both ends are reached, a = 0 is an ordinary end of the chord, and no infinity is declared. Its
 value is the one number that does not depend on the chart, 1.5707963…, which the angle's chart names π/2. Writing the
-decimals does not remove π: evaluating the total is a completion, by a limit or a transcendental call, and that is
-where π enters a relation space, and the only place (R1633, R1639). The read's own operations, the density, its ratios,
-the nexus and the composition of ratios ("Where the weight comes from", below), stay rational. The total has two routes
-and one number: integrated on the chord, each point a fraction, float64 rounding is reached at 20 Gauss–Legendre points
-(12 when split at the nexus), exact Simpson error falling as m⁻⁶; by the round trip through a hemisphere's arc it is
-still 0.014 off at 40 points, about 1/n (SWD run 1). The result does not change, only the route. Whole, a relation
-space totals this one number, whatever the two things are and whatever it points at (R1728).
+decimals does not remove π: evaluating the total is a completion, by a limit or a transcendental call, and that is where
+π enters a relation space, and the only place (R1633, R1639). The π in a read's quantization loss is this one, a place
+being the total over K. The read's own operations, the density, its ratios, the nexus and the composition of ratios
+("Where the weight comes from", below), stay rational. The total has two routes and one number: integrated on the chord,
+each point a fraction, float64 rounding is reached at 20 Gauss–Legendre points (12 when split at the nexus), exact
+Simpson error falling as m⁻⁶; by the round trip through a hemisphere's arc it is still off by 1.4 parts in a hundred at
+40 points, falling about as 1/n (SWD run 1). The result does not change, only the route. A pair's relation space, whole,
+totals this one number, whatever the two things are and whatever it points at (R1728).
 
-**Charts.** The same weight in other coordinates: per unit of s it is 1/(1 + s²), steepest descent at s = 1/√3; per
-unit of ln s it is flat at the nexus; in log-odds it is the hyperbolic secant, Jeffreys's prior, 1/√(x(1 − x)) on a
-share x, at twice the scale (R1643); in the angle's chart, which the dual vantage uses, it is flat, and every
-coordinate is then an inverse-trigonometric function of the ratio, every nonzero fraction's coordinate
-transcendental (Lindemann–Weierstrass; home the one exception), a rational multiple of π only at s = 0 and s = 1
-(Niven). The rational charts pay π once, at a declared total; the angle's chart pays a transcendental in the coordinate
-at every point but home (R1619). Geometry's charts are Part II's.
+**Charts.** The same weight in other coordinates: per unit of s it is 1/(1 + s²), steepest descent at s = 1/√3; per unit
+of ln s, which is the log-odds of b's share, it is the hyperbolic secant, greatest at the nexus, and Jeffreys's prior,
+1/√(x(1 − x)) on a share x, is the same curve twice as wide (R1643); in the angle's chart, which the dual vantage uses,
+it is even all along, and every coordinate is then an inverse-trigonometric function of the ratio, every nonzero
+fraction's coordinate transcendental (Lindemann–Weierstrass; home the one exception), a rational multiple of π only at s
+= 0 and s = 1 (Niven). The rational charts pay π once, at a declared total; the angle's chart pays a transcendental in
+the coordinate at every fraction but home (R1619). Geometry's charts are Part II's.
 
 **On shares the density is mild.** Per unit of b's share x the density is 1/(a² + b²): 1 at both ends and 2 at the
-nexus, so K slots of equal weight laid on the chord differ in width by at most 2 to 1 (on the page, 1.13 to 1 with the
-look (§3) facing the nexus at K = 8, 1.88 to 1 with it through the join, where all b meets all a (§5), at K = 16). What
-crowds the ends is the slope, not the weight: b/a = 2ⁿ stands at the share 2ⁿ/(1 + 2ⁿ), so the doublings bunch against
-the ends of any drawing in shares, each taking about half the room of the one before. Drawn instead on a semicircle at
-r·(b² − a², 2ab)/(a² + b²), the circle's rational parametrisation (classical), equal arc is equal weight with no angle
-computed: the arc from home is 2·arctan(b/a), whose step is 2·ds/(1 + s²). Laying shares evenly round a semicircle
-would need cos πx at every point, the dual vantage's price. *A relation space* draws both, the hemisphere and the
-chord.
+nexus, so K slots of equal weight laid on the chord differ in width by at most 2 to 1: by 1.67 to 1 at K = 8 and 1.82 to
+1 at K = 16, nearing 2. What crowds the ends is the slope, not the weight: b/a = 2ⁿ stands at the share 2ⁿ/(1 + 2ⁿ), so
+the doublings bunch against the ends of any drawing in shares, each taking less room than the one before, and nearing
+half of it. Drawn instead on a semicircle at r·(b² − a², 2ab)/(a² + b²), the circle's rational parametrisation
+(classical), equal arc is equal weight with no angle computed: the arc from home is 2·arctan(b/a), whose step is 2·ds/(1
++ s²). Laying shares evenly round a semicircle would need cos πx at every point, the dual vantage's price. The page
+`relation-space.html` draws both, the hemisphere and the chord.
 
 **Four ways two parts fill a whole.** The chord, a + b = 1, is how two parts stand end to end, and it is the relation
 space's own frame. Three other forms are set by other ways of standing: the arc, a² + b² = 1, for one thing's two legs
@@ -582,37 +584,47 @@ and its inverse. How the parts stand decides the form, never the fit (R1617, R16
 predicted). The arc is the dual vantage's drawing of the same weight (§6); the chord does not lose the Cauchy.
 
 **What it rests on.** The weight is a premise, the even turn's, and is named as one (R1645, R1646). Where a third is
-possible the premise is only that places alike weigh alike, and the law then comes out (R1850, below). The rest of
-this passage is of a pair alone. Without an angle it can be stated as the one smooth rational weight that the exchange
-and one bit's cycle leave unchanged: within the Cauchy family CBU checked that the doubling w ↦ ±w² (k = 2) keeps only
-it, and its uniqueness over all densities is classical (Chin, Jung and Markowsky 2019; its identity checked in CBU run
-2). Jaynes's method of transformation groups is the anchor: the measure a group of undetectable changes leaves
-unmoved, here the exchange and the doubling.
+possible the weight's own premise, beside what is put in for the read, is that places alike weigh alike, and the law
+then comes out (R1850, below). The rest of this passage is of a pair alone. Without an angle it can be stated as the one
+smooth rational weight that the exchange and the handover leave unchanged: within the Cauchy family CBU checked that the
+doubling, a ratio composed with itself (s ⊕ s, below), keeps only it, and its uniqueness over all densities is classical
+(Chin, Jung and Markowsky 2019; its identity checked in CBU run 2). Jaynes's method of transformation groups is the
+anchor: the measure a group of undetectable changes leaves unmoved, here the turns. The exchange and the doubling do the
+like for a pair, though the doubling belongs to no group, being two to one.
 
-Two more statements of the same premise come from the cycle (§5): the weight every other weight is carried to, pass by
-pass (OBP), and, among the laws the handover keeps, the one under which a pass yields a whole bit, each of the 2ⁿ
-slots cut by the nexus and its preimages carrying 2⁻ⁿ of the weight (Parry 1964; Zdunik 1990); another fold, the tent
-on the chord, gives Bayes–Laplace, the weight even in the share x, 1/(1 + s)² per unit of s, a whole bit too, so the
-handover itself carries the premise (R1686). The last is stated in a and b alone, with no chart; the familiar
-maximum-entropy statement on the line (Kapur) needs a constraint that is the angle's chart in disguise, the dual
-vantage's (§15).
+Two more statements of the same premise come from the handover (§5): the weight every other weight with a density is
+carried to, pass by pass (OBP), and, among the laws the handover keeps, the one under which a pass yields a whole bit,
+each of the 2ⁿ slots cut by the nexus and its preimages carrying 2⁻ⁿ of the weight (Parry 1964; Zdunik 1990); another
+fold, the tent on the chord, gives Bayes–Laplace, the weight even in the share x, 1/(1 + s)² per unit of s, a whole bit
+too, so the handover itself carries the premise (R1686). That a pass yields a whole bit is stated in a and b alone, with
+no chart; the familiar maximum-entropy statement on the line (Kapur) needs a constraint that is the angle's chart in
+disguise, the dual vantage's (§15).
 
-Each moves the premise; none removes it. What is the relation space's own, needing no premise, is the pair, the ends,
-the nexus and the exchange (§1); the weight is laid on them.
+Each moves the premise; none removes it. What is the relation space's own, needing no premise about a weight, is the
+pair, the ends, the nexus and the exchange (§1); the weight is laid on them.
 
-**Where the weight comes from.** The premise can be stated in a and b with no angle, as two (R1686). *Relations compose
+**Where the weight comes from.** The premise can be stated in a and b with no angle (R1686, R1887). *Relations compose
 by recombining their two parts*: a′ = pa + qb, b′ = ra + ub, which moves the ratio by a fractional-linear map. A way of
 composing that can be repeated and run backwards is one of three kinds (classical: the one-parameter subgroups of PSL(2,
 ℝ)): adding, s ↦ s + t, which leaves unchanged the weight even in s; scaling, s ↦ ts, whose weight is 1/s; and relating,
-s ⊕ t = (s + t)/(1 − st), whose weight is 1/(1 + s²). *The composition reaches every way of standing, the ends
-included*, and leaves no ratio where it was, negative ones counted: only relating does. Adding never moves the horizon
-and scaling never moves either end; relating carries home to t and the horizon to −1/t, and s ⊕ ∞ = −1/s is the exchange
-with the ratio's sign turned. So the density is the weight of relations composed. It comes with no constant, and its one
-free number is a scale, the thumb, at whose end the nexus sits, and nothing in the two premises sets it. It is 1 because
-neither a nor b is preferred, and amounts move it ("Its thumb is 1", above; §5a). The handover of §5 is a relation
-composed with itself, s ⊕ s. The angle, the circle and π are a drawing of this composition at B = A (§6). The three
-kinds and their weights are classical; the derivation in a and b, begun from the thumb, is the series'
-(`plans/cauchy-own-terms.md`).
+of which the turn is s ⊕ t = (s + t)/(1 − st), whose weight is 1/(1 + s²). *The composition reaches every way of
+standing, the ends included*, and leaves no ratio where it was, negative ones counted: only relating does. Adding never
+moves the horizon and scaling never moves either end; the turn carries home to t and the horizon to −1/t, and s ⊕ ∞ =
+−1/s is the exchange with the ratio's sign turned.
+
+Relations that recombine a and b, and leave no ratio where it was, are the turn's kind and not the turn alone (R1887).
+Two numbers are free in them. One is a scale, the thumb, at whose end the nexus sits, and it is 1 because neither a nor
+b is preferred; amounts move it ("Its thumb is 1", above; §5a). The other is α, twice how far a and b are the same stuff
+(§3, "What α is"), and it is 0 because all b is what lies across from all a. With both, the weight is the Cauchy, with
+no constant. Leave α at 1, and the rule is (s + t + st)/(1 − st) and the weight 1/(1 + s + s²). It leaves no ratio where
+it was and prefers neither name, and its horizon composed with itself is −1 and not home (exact,
+`runs/section-2-cold/check.py`). What sets α at 0 is that K steps change nothing but the names, which the first page
+puts in, or for a pair read by itself a peak at home (§3, "A renaming in place of the peak").
+
+So the density is the weight of relations composed, all b lying across from all a. From here on ⊕ is the turn's, and to
+relate two ratios is to compose them by it. The handover of §5 is a relation composed with itself, s ⊕ s. The angle, the
+circle and π are a drawing of this composition at B = A (§6). The three kinds and their weights are classical; the
+derivation in a and b, begun from the thumb, is the series' (`plans/cauchy-own-terms.md`).
 
 **What a negative ratio is.** Relating two ratios can go past the horizon. With 2 and 1 the pairs compose to (1, 2)(1,
 1) = (−1, 3), a ratio of −3, though a and b are never negative (§1). The −3 is not a way a and b can stand. It says that
@@ -636,49 +648,56 @@ pair, and the pair is the relation space's own two ends (§5). In it the two are
 turned; the edge between them is the nexus; and which of the two it was is the sign of a − b, the K = 2 read's slot
 (§3).
 
-Read back on the ring, where the two ends are one place, the two are s and s ⊕ 1, a nexus apart: 1/2 and 3 both land
-on 4/3. It is the same pair and the same bit, which side of the nexus. With the which kept, nothing is lost: s ↦
-(which, s ⊕ s) is one to one. No weight, total or π is used in any of this.
+Read back on the ring, where the two ends are one place, the two are s and s ⊕ 1, a nexus apart: 1/2 and 3 both land on
+4/3. It is another pair, a nexus apart and not a horizon apart, and the same bit, which side of the nexus. (With the
+sign kept 1/2 goes with −2, and −2 read back is 1/2 itself.) With the which kept, nothing is lost: s ↦ (which, s ⊕ s) is
+one to one. No weight, total or π is used in any of this.
 
 Adding and scaling leave nothing: 2s and, on ratios, s² are one to one, and neither has a far end that composes with
-itself to home. For a composition that can be repeated and run backwards these are one fact said four ways (classical:
-such a composition is a line or a circle): it reaches both ends; its weight's integral is proper; some way of standing
-other than home, composed with itself, is home; composed with itself it is two to one. So a pair is left exactly where
-the weight's total is proper, and the two premises that give the density give the pair.
+itself to home. For a composition that can be repeated and run backwards these are one fact said four ways, negative
+ratios counted (classical: such a composition is a line or a circle): it reaches every way of standing and leaves none
+where it was; its weight's total, taken right round, is finite; some way of standing other than home, composed with
+itself, is home; composed with itself it is two to one. So a pair is left exactly where that total is finite, and what
+gives the density gives the pair. A finite total from home to the horizon is not enough: two buckets have one, and
+composed with themselves they are one to one and leave no pair (exact).
 
 The weight says what becomes of the pair. Under the density f, with T the handover, each of the two ratios that land on
 T(s) carries exactly half of what stands there, f(s)/|T′(s)| = f(T(s))/2, a rational identity: the stage is the same
 after, and which of the two is fair and independent of what remains (§5, §15). Under another weight the exchange keeps,
-the first which is fair and the stage is changed; under one it does not keep, the which leans. So the stage carries no
-mark of which and cannot give it back: it is kept apart from the stage or it is gone, and kept, it is the slot a cycle
-keeps (§4). Which of the two is kept, and that anything keeps it, are not the composition's. The weight forces no write;
-the composition whose weight it is leaves the pair a write keeps one of. The identities were checked in exact fractions
-on 1,960 ratios held as pairs (`plans/far-end-twice.md`). Each fact is classical: the circle's members of finite order,
-the squaring map's degree, the doubling's fair digits, had under one law only (Parry 1964). The statement in a and b,
-the bit's two values as the relation space's two ends, from the density's own premises, is the series', and was not
-searched for.
+the first which is fair and the stage is changed; under one it does not keep, the which leans, at some places if not
+over all. So the stage carries no mark of which and cannot give it back: it is kept apart from the stage or it is gone,
+and kept, it is the slot a cycle keeps (§4). Which of the two is kept, and that anything keeps it, are not the
+composition's. The weight forces no write; the composition whose weight it is leaves the pair a write keeps one of. The
+identities were checked in exact fractions on 1,960 ratios held as pairs (`plans/far-end-twice.md`). Each fact is
+classical: the circle's members of finite order, the squaring map's degree, the doubling's fair digits, had under one
+law only (Parry 1964). The statement in a and b, the bit's two values as the relation space's two ends, from the
+density's own premises, is the series', and was not searched for.
 
-**What each premise gives.** The two premises do separate work, and a composition that keeps the second without the
-first shows which gives what. The lemniscate's weight, dr/√(1 − r⁴) on r from 0 to 1, composes: r ⊕ t = (r√(1 − t⁴) +
-t√(1 − r⁴))/(1 + r²t²). Its total is proper, 1.311029, and its far end composed with itself is home. So it leaves a
-pair as relating does: the pair is the second premise's, any composition's that reaches its ends. But its law is no
-recombination of two parts; it has roots in it. A fraction composed with itself is then no fraction (1/2 gives
-4√15/17; a fraction would need q⁴ − p⁴ a square, which Fermat's descent allows only at the ends), and its nexus, the
-edge of two equal slots, is √(√2 − 1), of degree 4, where relating's is the fraction 1.
+**What each premise gives.** The premises do separate work, and a composition that keeps the second without the first
+shows which gives what. The lemniscate's weight, dr/√(1 − r⁴) on r from 0 to 1, composes: r ⊕ t = (r√(1 − t⁴) + t√(1 −
+r⁴))/(1 + r²t²). Its total is proper, 1.311029, and its far end composed with itself is home. So it leaves a pair as the
+turn does: the pair is the second premise's, any composition's that leaves no place where it was. But its law is no
+recombination of two parts; it has roots in it. Here r is a height, and the ratio is that height over the one across
+from it, √((1 − r²)/(1 + r²)). In the ratio 1/2 composed with itself is 4√41/15, where the turn's is 4/3, and no
+fraction between the ends has a fraction for its double: it would need p⁴ + 6p²q² + q⁴ a square, and then two fourth
+powers whose sum is twice a square, which happens only when the two are alike (classical). Its nexus is at the ratio 1
+as the turn's is, and as that of every weight the exchange keeps.
 
-What the first premise gives is what a count can name: fractions that compose to fractions, the nexus at a fraction,
-the K = 2 read exact (§3) and the prime ratios (§15b). A law that is a ratio of polynomials is (s + t + αst)/(1 + βst),
-a recombination of the two parts, and it is adding, scaling or relating as α² + 4β is zero, above zero or below it;
-only when it is below is there no ratio that composing leaves where it was. Negative ratios have to be counted here.
-With α = 2 and β = −1, b gains what a loses: that law reaches both ends and leaves only the ratio −1 where it was,
-which is no way a and b can stand. What rules it out among a and b themselves is that its density has no peak (§3, "The
-read by itself").
+What the first premise gives is what a count can name: fractions that compose to fractions, and the prime ratios (§15b).
+The nexus at 1, and so the K = 2 read exact (§3), is the exchange's and both have it. A law that is a ratio of
+polynomials is (s + t + αst)/(1 + βst), a recombination of the two parts, and it is adding, scaling or relating as α² +
+4β is zero, above zero or below it; only when it is below is there no ratio that composing leaves where it was. Negative
+ratios have to be counted here. With α = 2 and β = −1, b gains what a loses: that law reaches both ends and leaves only
+the ratio −1 where it was, which is no way a and b can stand, and it leaves no pair. What rules it out among a and b
+themselves is that its density has no peak (§3, "The read by itself").
 
-The pair, then, is not the Cauchy's alone; the pair together with the fractions is. Each piece is classical (Fagnano
-1718; Euler; Abel 1827; Fermat; Coleman and McGuinness 1991 for the ratio law's form and its three kinds, cited and
-not worked). Setting the lemniscate beside the two premises is the series': the circle and the lemniscate are often
-set side by side (Eisenstein 1845 does it for reciprocity), and a search found the contrast nowhere tied to the
-Cauchy's weight or to the pair (`plans/calibrated-capacity.md` §7, §8).
+The pair, then, is not the Cauchy's alone, and neither is the pair together with the fractions: at α = 1 ("Where the
+weight comes from", above) 1/2 and −5/4 both land on 5/3. With the thumb at 1, what is the Cauchy's alone is the two of
+them and that the pair is the relation space's own two ends. Each piece is classical (Fagnano 1718; Euler; Abel 1827;
+Fermat; Coleman and McGuinness 1991 for the ratio law's form and its three kinds, cited and not worked). Setting the
+lemniscate beside the premises is the series': the circle and the lemniscate are often set side by side (Eisenstein 1845
+does it for reciprocity), and a search found the contrast nowhere tied to the Cauchy's weight or to the pair
+(`plans/calibrated-capacity.md` §7, §8).
 
 **What the first premise comes out of.** Two members by themselves do not force it: any increasing map that keeps the
 exchange gives a composition that reaches both ends, the lemniscate's among them. With three it comes out of two
@@ -733,12 +752,12 @@ standard words, the real projective plane with its rotations). First come the tw
 third, then what the K places give, then what comes out with it, and last what is left when less is put in.
 
 The places of three members are a surface in one piece with no edge, which comes out ("One number"). A *step* is a
-read's own move, and a *move* is of the whole, takes reads to reads and makes no jump. Where the steps are said to
-take something along, so does any move made of them, and a stretch, which takes reads to reads too, is not one. Some
-passages ask K places of every read, and some only of the reads between a, b and c; each says which. An *argued*
-result is an argument on paper, resting on named theorems, read for a break by a second Claude, any gap found since
-mended, and by no mathematician. An *exact* one is checked in fractions or symbols by the script named. The pieces are
-classical throughout; where no search is spoken of, whether they had been put to this use was not searched for.
+read's own move, and a *move* is of the whole, takes reads to reads and makes no jump. Where the steps are said to take
+something along, so does any move made of them, and no stretch is made of such steps, though a stretch takes reads to
+reads too. Some passages ask K places of every read, and some only of the reads between a, b and c; each says which. An
+*argued* result is an argument on paper, resting on named theorems, read for a break by a second Claude, any gap found
+since mended, and by no mathematician. An *exact* one is checked in fractions or symbols by the script named. The pieces
+are classical throughout; where no search is spoken of, whether they had been put to this use was not searched for.
 
 *One number* (R1837). The first thing put in also says that one number, b/a, tells how a and b stand, with all a and
 all b among its values. So a read is a line of places in one piece. This has to be said. There is another relation
@@ -867,9 +886,10 @@ on the place across: it lies half way between two of the read's own. With three 
 b, b to b − a, and that home; between a and b the law is 1/(1 + s + s²), which is the Cauchy named by two places that
 do not lie across from each other, and across from a is −2, half way between b and b − a (exact).
 
-So what the even count gives is that the place across is one of the read's own places. That is what lets a read leave
-a bit, home or across, and what makes K, half the count, a whole number. For a pair with no third the even count is
-still needed: with an odd one nothing lies across, and any rule its steps keep will do.
+So what the even count gives is that the place across is one of the read's own places. That is what lets a read leave a
+bit, at K = 2 the half next to home or the half next to what lies across, and what makes K, half the count, a whole
+number. For a pair with no third the even count is still needed: with an odd one nothing lies across, and any rule its
+steps keep will do.
 
 The argument, in short, sorts the reads into lots as the last one sorts places. No lot is one read, since every read
 through some place would then be kept, too many to count. No lot is a line of reads: the step of one of them, taken
@@ -921,13 +941,13 @@ half has the cosine (1 + cos(π/2K))/2, and that never comes home for any K of 2
 any place as near as you like to any other, and exactly to it with the moves they come near
 (`plans/preferred-place.md`).
 
-A place can be preferred only where a read is without its K places. If only the read about c has them, c can stand
-apart, and how it stands to the other two follows any law at all. The pair about it keeps its Cauchy, the same at
-every share of c, and does not notice. If no read has them and only the names are alike, the pair keeps its nexus as
-median and nothing else, and its other places move with how much of c there is. This rests on "alike" being said by a
-move (next). K places by the lemniscate's rule on all three reads do not keep nearness, so such steps do not take
-reads to reads (computed, not proved). (Classical: the finite families of turns in space;
-`runs/preferred-place/check.py`.)
+A place can be preferred only where a read is without its K places. If only the read about c has them, for every K, c
+can stand apart, and how it stands to the other two follows any law at all. The pair about it keeps its Cauchy, the same
+at every share of c, and does not notice. (With them for one K it keeps that K's edges and no more.) If no read has them
+and only the names are alike, the pair keeps its nexus as median and nothing else, and its other places move with how
+much of c there is. This rests on "alike" being said by a move (next). K places by the lemniscate's rule on all three
+reads do not keep nearness, so such steps do not take reads to reads (computed, not proved). (Classical: the finite
+families of turns in space; `runs/preferred-place/check.py`.)
 
 *What a move has to keep* (R1826). A move takes reads to reads. That it makes no jump is put in, and that it keeps how
 near two places are need not be. Where crossing names the ratios, the steps between members are turns of a and b, of b
@@ -976,10 +996,10 @@ picks one. What lies across from a home, at one reach every way round, turns asi
 r, and so is a read only on the ball at a quarter turn. There α is 0, the quarter turn takes (a, b) to (−b, a), and
 the law is the Cauchy.
 
-One K is enough here, where a pair by itself needs any K or the cycle repeating: at K = 2 the nexuses are places of
-their own, and a move that keeps them and a, b and c keeps every place. Two buckets fall out with nothing said of
-"different", since the reach from a to b is not the reach from a to the middle of b and c. Checked in symbols and
-fractions (`runs/possible-third/check.py`, `plans/possible-third.md`).
+One K is enough here, where a pair by itself needs every K, or the cycle repeating by §5's handover, which is the turn's
+own: at K = 2 the nexuses are places of their own, and a move that keeps them and a, b and c keeps every place. Two
+buckets fall out with nothing said of "different", since the reach from a to b is not the reach from a to the middle of
+b and c. Checked in symbols and fractions (`runs/possible-third/check.py`, `plans/possible-third.md`).
 
 *One place across* (R1828). That second part can be cut down to one place on each read: *on each read every place has
 one other across from it, and each is across from the other.* It cannot go with nothing in its place. Say only that
@@ -1016,12 +1036,13 @@ sides counted (R1827): in the triangle alone a place where a, b and c are all pr
 
 *The read on the twisted band.* The third kind shows why the K places are asked of every read. In the case worked
 crossing names the ratios, and every place is like every other. From one home there are reads of three sorts. On a
-closed read the law is the Cauchy, 1/(1 + s²), with its K places at every K: nothing on it says that it is on a band
-and not on the ball. On an open read the law is 1/(1 − s²), and on the two reads that part the closed from the open it
-is 1, the same everywhere. Both have weight without end, so no K places hold such a read whole, and going on by one
-step never comes home and never comes to what would lie across. So on this family of stages three things go together,
-on each read: that it closes, that a place on it has one across, and that K places can hold it whole. The three laws
-are the turn's, the boost's and the shift's (§3), here on one stage and out of one home.
+closed read the law is the Cauchy, 1/(1 + s²), with its K places at every K: nothing on it says that it is on a band and
+not on the ball. On an open read the law is 1/(1 − s²), and on the two reads that part the closed from the open it is 1,
+the same everywhere. Both have weight without end, so no K places hold such a read whole, and going on by one step never
+comes home and never comes to what would lie across. So on this family of stages three things go together, on each read:
+that it closes, that a place on it has one across, and that K places can hold it whole. The three laws are those of
+relating, scaling and adding ("Where the weight comes from", above), or the turn, the boost and the shift, here on one
+stage and out of one home.
 
 What is lost is not in any one read. What lies across from a home, over all its closed reads, is a single open read,
 so it is not read as any other is, and three members cannot each lie across from the others. And go 2K steps along one
@@ -1029,11 +1050,11 @@ closed read, which bring each of its places home, and then 2K along another: som
 and its places run off toward an edge that is not there. On the ball the same steps only turn it.
 
 The band has the laws no other stage has. Three members alike have α above −1 on the ball, since they stand less than
-a third of the way round from each other; at −1 all three are on one read; and between −2 and −1 they are on the band,
-every read between them closed. At α = −7/4 and K = 2 (exact) any two places have one read between them, no member is
-preferred, and the K places between members are alike by a move. What is wanting is the place across: the K steps take
-b on to αb − a, and other reads have no K places that hold them. In standard words the surface is de Sitter's in two
-dimensions, opposite places one (`plans/twisted-band.md`, `runs/twisted-band/check.py`).
+120 degrees from each other; at −1 all three are on one read; and between −2 and −1 they are on the band, every read
+between them closed. At α = −7/4 and K = 2 (exact) any two places have one read between them, no member is preferred,
+and the K places between members are alike by a move. What is wanting is the place across: the K steps take b on to αb −
+a, and other reads have no K places that hold them. In standard words the surface is de Sitter's in two dimensions,
+opposite places one (`plans/twisted-band.md`, `runs/twisted-band/check.py`).
 
 *Which pairs a third could join.* Say a pair has mixture, and that K steps change nothing but the names. Then the step
 is a turn by one K-th of a quarter round, and a turn of two can always stand beside a third whose part it leaves alone
@@ -1044,13 +1065,15 @@ for a pair (R1819; `plans/swing-third.md`).
 The swing shows both kinds. Where its pull grows in proportion to its height, height and rate turn evenly into each
 other. A third could join them, though the swing has none: a magnet's pointing, turned about one direction, has this
 very pair across it, each part the other's rate, with the third part beside them. Where the pull grows as the cube of
-the height, take the height now and the height a quarter round on. Neither is preferred, K places are alike in time,
-the nexus is the median, and a quarter round changes nothing but the names. But the heights add by the lemniscate's
-rule ("What each premise gives", above), with its edges at 0.168, 0.365 and 0.624, and no third could join. A pendulum
-lies between, by how wide it swings. How a thing moves is its play and not the stage (R1636, R1695), and a read lays K
-equal places over the cubic swing too, in which its time falls unevenly, as paint may. So the swings say nothing for
-or against mixture in the read; they show that the other premises do not bring it with them
-(`runs/swing-third/check.py`).
+the height, take the height now and the height a quarter round on. Neither is preferred, K places are alike in time, the
+nexus is the median, and a quarter round changes nothing but the names. But the heights add by the lemniscate's rule
+("What each premise gives", above), with its edges at 0.168, 0.365 and 0.624, and no third could join. A pendulum has
+the first only as its swing gets small. By its height, the angle, it goes off the other way from the cube: the edge a
+quarter of the way is 0.414 where the pull is in proportion, 0.365 for the cube, and 0.432 for a pendulum swinging 90
+degrees each way. By its rate it goes toward the cube, meets it there at 90 degrees, and goes past
+(`runs/section-2-cold/check.py`). How a thing moves is its play and not the stage (R1636, R1695), and a read lays K
+equal places over the cubic swing too, in which its time falls unevenly, as paint may. So the swings say nothing for or
+against mixture in the read; they show that the other premises do not bring it with them (`runs/swing-third/check.py`).
 
 **One function, two uses.** The classical Cauchy is the baseline: every fact and number here agrees with it, and a
 statement that did not would be a fault (R1699). Classical statistics takes the Cauchy as a write, the law of a record:
@@ -1086,24 +1109,24 @@ painted, by a paint that stood still as by one that moved. That is as far as the
 that a record is kept, why a draw lands where it does, or that anything in the paint changed. The classical routes are
 listed as known; the derivation from the thumb was searched for and not found stated (`plans/far-end-twice.md`).
 
-**More facings: the shape held whole.** The number of facings shows only when every place across from home is added up
-at once: the middle is then not at 1 but at 1.73 with three facings, 2.26 with four and 6.35 with twenty. So it is in
-all the reads from one home taken together, and in none of them (§10; R1772). What it is the number of is the shape held
-whole, the dual vantage's, and what follows is about that. Taken √(n − 1) times, home against every place across is
-Student's t with n − 1 degrees of freedom, so the count is the total's and no read's ("One relation" above; R1807).
+**More facings: the shape held whole.** Add up every place across from home at once, and the number of facings shows:
+the middle is then not at 1 but at 1.73 with three facings, 2.26 with four and 6.34 with twenty. So it is in all the
+reads from one home taken together, and in none of them (§10; R1772). It counts the members of the shape held whole, the
+dual vantage's, and what follows is about that shape. Taken √(n − 1) times, home against every place across is Student's
+t with n − 1 degrees of freedom, so the count is the total's and no read's ("One relation" above; R1807).
 
 **The shape, member by member.** Build a relation space one member at a time. One thing full or empty by itself is one
 freedom, a share from 0 to 1, the quarter turn, π/2 in the share's angle. A second adds a partner and no freedom, the
-chord, still one share. A third adds one, the triangle (§1). With n members the relation space is every way n shares
-stand that total 1, n − 1 freedoms (classically the simplex).
+chord, still one share. A third adds one, the triangle (§1). With n members, two or more, the relation space is every
+way n shares stand that total 1, n − 1 freedoms (classically the simplex).
 
 *The weight and the total.* The weight on that relation space is 1/|x|ⁿ per unit, |x| the root of the sum of their
 squares: 1 where one member is full and the rest empty, greatest at the nexus where all are equal, 2 for two and 3√3 for
 three. Its total is the all-positive share of the sphere of n directions, 2π^(n/2)/Γ(n/2)/2ⁿ: π/2 for two, π/2 again for
 three (an octant, 4π/8), π²/8 for four, π²/12 for five.
 
-*Counted by facings.* At π/2 each, one is π/2, two π, four 2π, eight 4π, the sphere held whole, and the count stops
-there because the next orthant is π²/8.
+*Counted by facings.* This is another count, of pieces laid side by side at π/2 each and not of members (R1733). One is
+π/2, two π, four 2π, eight 4π, the sphere held whole, and the count stops there because the next orthant is π²/8.
 
 *The count makes the shape.* With the members alike and joined whole, each pointing either way, all that is left to
 choose is how many there are. One member is two opposite points; two are the circle, four pieces; three are the sphere,
@@ -1126,14 +1149,13 @@ ratios from 0.58 to 1.73 for two against two and from 0.92 to 1.09 for sixty-fou
 so look settled against each other, which is averaging. So packaging adds; reads taken one inside another multiply, and
 there the primes split them (§15b, R1795).
 
-*A package that counts as one* is made so from outside relation space, and a read does it, all that lies across from its
-home standing as one. The thumb between packages is then 1, whole stands to whole as a stands to b, and the Cauchy is
-the same at every level, without end. But a is now the greatest 53% of the time and b and c 23% each. The members are
-not alike, and who was packaged with whom has been added, which nothing in relation space could have said. Packages of
-one inside another go outward as the cycle goes inward, where a slot kept is laid out as a whole relation space (§5),
-and they give shapes the count does not: a ring whose every place is a ring is a torus. What makes some things count as
-one where no read has set a home is a question about the world, how things aggregate (R1671), and two finished systems
-with nothing tying them are still two amounts (§1).
+*A package that counts as one* is made so from outside relation space. The thumb between packages is then 1, whole
+stands to whole as a stands to b, and the Cauchy is the same at every level, without end. But a is now the greatest 53%
+of the time and b and c 23% each. The members are not alike, and who was packaged with whom has been added, which
+nothing in relation space could have said. Packages of one inside another go outward as a cycle by the handover goes
+inward, where a slot kept is laid out as a whole relation space (§5), and they give shapes the count does not: a ring
+whose every place is a ring is a torus. What makes some things count as one is a question about the world, how things
+aggregate (R1671), and two finished systems with nothing tying them are still two amounts (§1).
 
 *The stage is what is configured.* The stage's configuration has two parts, and they have different owners (R1769).
 The count of facings, how it is counted, the freedoms, the weight over all of them and the total belong to the shape
@@ -1142,32 +1164,37 @@ number of facings nor can tell it (above; R1764). The paint is whatever shows up
 same under every configuration: the paint has no reason to care whether the relation space has one member or eight
 (R1732).
 
-That gives the split a clean reason. Whatever a configuration changes is the stage, and whatever stays the same under
-every configuration is the paint. So every total, π included, is a configuration's and never the paint's, the
-completion said for every count (R1639), and no data settle the configuration, as none settle the weight (R1695). "The
-stage is fixed" means the same whatever is played, and a configuration, the shape's or the read's, is never the
-paint's to set.
+That gives the split a clean reason. What a configuration changes is the stage's and never the paint's, and the paint is
+the same under every configuration. It does not go the other way (R1888). A pair's law, its nexus and its thumb are the
+same under every count and every K too, and they are the stage's. What is the stage's is what asks nothing of what is
+pointed at (R1705). So every total, π included, is a configuration's and never the paint's, the completion said for
+every count (R1639), and no data settle the configuration, as none settle the weight (R1695). "The stage is fixed" means
+the same whatever is played, and a configuration, the shape's or the read's, is never the paint's to set.
 
 **Measured (MEM).** The read of a pair does not change with the number of members: for n = 2 to 8, a million places
 each, the pair's median and its K slots (K = 2 to 64, laid from the map alone) stand within bands sized beforehand from
 simulated whole samples, while one member's being the greatest (1/n), the total and one member's median share change
 with n as the configuration's own (MEM run 1). The same holds with the others held in direction (x₃/|x| in thirds, run
 2) and fails with their share of the whole held (x₃/Σx in thirds, run 1, killed, by up to 10.5 times the band): in
-directions the members are independent of one another, in shares they are not. A reproduction, the classical fact the
-turn-invariance of the even weight on directions (`plans/mem-plan.md`).
+directions how a pair stands is independent of the others' part, and in shares it is not. A reproduction, the classical
+fact the turn-invariance of the even weight on directions (`plans/mem-plan.md`).
 
-This is the half of R1732 that is not true by definition, and the one place the count reaches into a pair is where a
-whole, the dual vantage's, has been put in (essay 60).
+That the paint is the same under every count is partly true by definition. That a pair's read is the same is not, and
+this measured it. The one place the count reaches into a pair is where a whole, the dual vantage's, has been put in
+(essay 60).
 
-**What is put in, what is not known, and what is ours.** Two things are put in, premises and not choices: that a third
-is possible, and that every read has K places of its own that hold it whole, K steps ending at what lies across and K
-more coming home (R1819, R1830). That each place on a read has one other across from it, and that no place is preferred,
-no member among them, come out, with a, b and c named so that each lies across from the others. Said of a pair alone,
-the second is that the K steps change nothing but the names, and the first then comes to the same as mixture, that a
-read is every mixture of a and b; together they say that a and b recombine by the turn (R1741, R1742, R1819). One thing
-is not known: why a shape held whole has the members it has. A read's orientation is not a second (§5; R1770, R1771).
-Why a shape has its members is no question a read can put (R1764), and its reason is not in the paint, which is the same
-under every count, nor in the total, which follows from the count.
+**What is put in, what is not known, and what is ours.** Two things are put in for the read, premises and not choices:
+that a third is possible, and that every read has K places of its own that hold it whole, K steps ending at what lies
+across and K more coming home, the steps taking what lies across along with the reads (R1819, R1830, R1850). One more is
+put in for the weight, and without it there is none: that places alike weigh alike (R1850). That each place on a read
+has one other across from it is said in the K places. That it changes without a jump and is, over all reads, one read
+comes out, and so does that no place is preferred, no member among them, with a, b and c named so that each lies across
+from the others. Said of a pair alone, the K places are that the K steps change nothing but the names, and a possible
+third then comes to the same as mixture, that a read is every mixture of a and b; together they say that a and b
+recombine by the turn (R1741, R1742, R1819). One thing is not known: why a shape held whole has the members it has. A
+read's orientation is not a second (§5; R1770, R1771). Why a shape has its members is no question a read can put
+(R1764), and its reason is not in the paint, which is the same under every count, nor in the total, which follows from
+the count.
 
 a, b and c are three members standing relative to each other, the triangle's π/2 that configuration's total. Counted as
 facings, π/2 each and laid side by side, they are another configuration (R1733), and which count is meant is for the key
@@ -1285,8 +1312,8 @@ The relation's own law, joined, keeps all six. No row loses one thing alone, and
   places (the first page). In a pair either can go without the other: the second row prefers a name and no place, and
   the third a place and no name.
 - *The nexus says least of the law.* Half the weight lies on each side of it in four rows of the five, as it does under
-  every weight the exchange keeps (§2, "The nexus is the stage's median"). The K = 2 read's one edge is the nexus, so
-  three of the four other laws pass there.
+  every weight the exchange keeps whose whole is finite (§2, "The nexus is the stage's median"). The K = 2 read's one
+  edge is the nexus, so three of the four other laws pass there.
 - *The last statement goes in every row.* It has to. That K steps change nothing but the names is what is put in for a
   pair, with mixture (the first page), and those two leave the relation's law and no other. The K places at every K
   leave no other either, but one K does not show it: the wave passes there at 2, 4 and 8, and in the last column at 2
@@ -6033,8 +6060,8 @@ the slope taken from the nexus.
 2003).
 
 *The lemniscate reaches its end and has no fractions.* It is worked in §2, "What each premise gives". So the pair and
-the whole-number throttle are any composition's that reaches its end, and the fractions, with the prime ratios and the
-nexus at a fraction, are relating's.
+the whole-number throttle are any composition's that leaves no place where it was, and the fractions, with the prime
+ratios, are what recombining a and b gives.
 
 **The same density at a prime.** The identity that makes the density the weight relating leaves unchanged is algebra,
 so it holds however size is taken, so long as size respects multiplying. Take size at a prime p, a number small as p

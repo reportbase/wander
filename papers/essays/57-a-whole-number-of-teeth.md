@@ -160,21 +160,23 @@ Take the weight dr/√(1 − r⁴) on r from 0 to 1. Its total is proper, 1.3110
 law Fagnano and Euler found. Its far end composed with itself is home. So it has everything the pair needed: it leaves
 a pair, and whole numbers throttle it.
 
-What it lacks is fractions. Its law has square roots in it. One half composed with itself is 4√15/17. No fraction
-between its ends stays a fraction when composed with itself. That would need q⁴ − p⁴ to be a square, which Fermat
-showed happens only at the ends. Its corner is √(√2 − 1), a root of degree 4, where relating's corner is the fraction
-1.
+What it lacks is fractions. Its law has square roots in it. Told as a ratio, one part over the other, one half
+composed with itself is 4√41/15, where the turn's is 4/3. No fraction between its ends stays a fraction when composed
+with itself. That would need p⁴ + 6p²q² + q⁴ to be a square, which happens only at the ends. Its corner is at the ratio
+1, as the turn's is: that is the exchange's, and both have it.
 
-So the two premises of R1686 do separate work. Reaching the ends gives the pair, to any composition that does it.
-Recombining the two parts linearly gives the fractions: the corner at a fraction, the K = 2 read exact, the prime
-shares. A law that is a ratio of polynomials is
+So the two premises of R1686 do separate work. Leaving no place where it was gives the pair, to any composition that
+does it. Recombining the two parts linearly gives the fractions and the prime shares. A law that is a ratio of
+polynomials is
 
   (s + t + αst)/(1 + βst)
 
 and it is adding, scaling or relating as α² + 4β is zero, above zero or below it (Coleman and McGuinness 1991). Of the
-three, relating alone reaches its ends.
+three, relating alone leaves no ratio where it was, negative ones counted. It has a number of its own still free, α, and
+is the Cauchy's where all b lies across from all a, at α = 0 (R1887).
 
-The pair is not the Cauchy's alone. The pair together with the fractions is.
+The pair is not the Cauchy's alone, and neither is the pair together with the fractions: at α = 1, 1/2 and −5/4 both
+land on 5/3. What is the Cauchy's alone among these, its thumb at 1, is that the pair is the two ends as well.
 
 ## Three parties, and four
 
@@ -221,14 +223,15 @@ Counted apart, it is not so until the third power. The note had it right. The qu
 ## What it taught
 
 The count is whole because the composition closes. This is the lesson I would keep. A discrete capacity does not have
-to be brought to a continuous map from outside. The one composition that reaches its ends has the whole numbers in it,
-as its only throttles, and has the pair in it, as what its least throttle cannot hold. And it need not flow.
+to be brought to a continuous map from outside. A composition that leaves no place where it was has the whole numbers in
+it, as its only throttles, and has the pair in it, as what its least throttle cannot hold. And it need not flow.
 
 Calibrating has a price list, and it is Euler's. Two is free. The handover buys the powers of 2. Six is the best buy.
 Counting calibrates too, with no roots, and pays a fixed 0.42 bits for it.
 
-The pair and the fractions have different sources. Any composition that reaches its ends leaves a pair. Only one whose
-law recombines its two parts keeps fractions as fractions. The Cauchy is where both hold.
+The pair and the fractions have different sources. Any composition that leaves no place where it was leaves a pair. Only
+one whose law recombines its two parts keeps fractions as fractions. The Cauchy is where both hold and the pair is the
+two ends.
 
 The cycle is a pair's, with a reason: the two that land together carry equal weights only when the parties are two.
 
