@@ -2111,6 +2111,10 @@ out, the write holds on any line, so the sentence now says that, that the page's
 that with a third the line has to turn for home to come near a thing off it. §10, the state page, C0.4, C10.16 and
 C10.17 follow. One thing put in is taken away again; no figure is changed.*
 
+*27 December 2026, and after that: `nexus-home.html` shows §2's "How far a home is from the nexus", C2.47, as well (Tom,
+asked whether to add a button to change the ball and the box over and a hanger that can be made faulty: "yes, add it to
+the page"). The passage names it. Nothing else in the paper is changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

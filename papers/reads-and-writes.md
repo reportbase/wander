@@ -709,8 +709,8 @@ other's place, as two loads on a beam can. A fault that goes with one of the thi
 And a home a step off is not the only fault there is. Where one side counts l times, so that a name is preferred, they
 leave s(l² − 1)/(l(1 + s²)) from the nexus. That is greatest where the two are level, and falls as they grow unlike. So
 one pair cannot tell the two faults apart, and a second pair, less alike, can. Exact (`runs/nexus-facts/check.py`,
-section 11), and old: weighers know it as Gauss's double weighing (the name from one web search, no source opened). The
-reading was not searched for.
+section 11), and old: weighers know it as Gauss's double weighing (the name from one web search, no source opened).
+`nexus-home.html` changes the two over on a hanger that is true, or has either fault. The reading was not searched for.
 
 **Four ways two parts fill a whole.** The chord, a + b = 1, is how two parts stand end to end, and it is the relation
 space's own frame. Three other forms are set by other ways of standing: the arc, a² + b² = 1, for one thing's two legs
