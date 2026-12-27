@@ -1219,6 +1219,14 @@ and 25 on a round top, a block's far parts come to 0.51 and not 0.50, a steady t
 All were made the same day and the wording recorded as R1895 (Tom: "Repair and record both"). The check's output is
 beside it, in seventeen seconds.*
 
+*`plans/section-10-11-cold.md`, `runs/section-10-11-cold/check.py` (27 Dec 2026, Tom, asked whether to read §10 and §11
+cold: "yes"): space and the numbers' owners, read by the Claude that keeps the paper alone, the two helpers having
+stopped at a usage limit, so the citations were not looked up. Two points for Tom, with wordings drafted: R1919's "the
+rest never", where the run went a hundred acts, and §11's key, which gives the rule for the place across with no word of
+R1919. Four repairs: "under the handover" said where the next place is even, "kept reads tell" twice, the small loop's
+letters, and Niven's shares said of slopes. Lambert's chart, first taken for two measures in one sentence, stands.
+Output in `check.txt`, a second.*
+
 *`plans/opening-claims-cold.md`, `runs/opening-claims-cold/check.py`, `runs/opening-claims-cold/new_rows.py` (27 Dec
 2026, Tom, asked whether to read them cold: "yes, read the Opening and the claims page cold"): the first page and the
 Opening of *Reads and Writes*, and the claims page's head and its 348 rows, each row held against its paragraph, by

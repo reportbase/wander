@@ -1,0 +1,25 @@
+1. Three loops, two turns of 10 and 10 degrees, square axes
+   formula Θ = 1.7409 deg, αβ sinφ = 1.7453 deg
+   loop u, v, -u, -v composed: Θ = 1.7409 deg
+2. Turn and stretch, α = 0.3, c = 2
+   ζ = 0.2086, |α ln c| = 0.2079
+3. Small loop at ε: returned turn against 2ε²(g₂ × g₁)
+   ε=0.01 loop g = [ 1.9996001e-06 -1.9996001e-06 -1.9996001e-04]; 2(g₂×g₁) with g = εu, εv: [ 0.      0.     -0.0002]; 2ε²(v×u): same
+   ε=0.001 loop g = [ 1.999996e-09 -1.999996e-09 -1.999996e-06]; 2(g₂×g₁) with g = εu, εv: [ 0.e+00  0.e+00 -2.e-06]; 2ε²(v×u): same
+4. Two quarter turns, the two orders
+   [ 1.  1. -1.] [1. 1. 1.]
+5. Lambert equal-area chart, scale factors at angular distance c from its centre
+   c=30: radial 0.9659, across 1.0353, ratio 1.0718
+   c=60: radial 0.8660, across 1.1547, ratio 1.3333
+   c=90: radial 0.7071, across 1.4142, ratio 2.0000
+6. Doubling map from 3/7
+   step 11: denominator 4975 binary digits
+   step 12: denominator 9950 binary digits
+7. Niven: tan at rational angles is rational only at 0, 1 and the horizon; chord share s/(1+s) then 0, 1/2, 1;
+   the Cauchy's share 1/(1+s^2) at 30 and 60 degrees: 0.75 0.2500000000000001
+8. Euler: 1000 reads of π/1000
+   lands at -1.00495 +1.04e-05 i, length 1.00495
+9. Machin by ⊕
+   120/119 1
+10. Screen of half-width slope 1.2 on 16:9
+   1.7771 sr, 0.2828 of 2π
